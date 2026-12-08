@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) "transport vehicle" means a goods carriage or a public service vehicle;
 (o) words and expressions used but not defined in this Act and defined in the Motor Vehicles Act, 1988, shall have the respective meaning assigned to them in that Act;
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 68]]
-
 ## Provision 3
 
 3. Power to exempt— (1) The State Government may, by rule or notified order, subject to such conditions and for such period, as may be specified, exempt, either wholly or partially, any motor vehicle or class of motor vehicles from,—
@@ -60,13 +56,6 @@ Provided that the tax so levied shall not exceed the tax which would otherwise b
 (4) *** 4-A. Levy of special tax in respect of certain Vehicles.—Save as otherwise provided by or under this Act no public service vehicle covered by temporary permit issued for the conveyance of passengers on special occasions, such as to and from fair and religious gatherings or to carry marriage parties, tourist parties or such other reserved parties by whatever name called shall be operated in public place in Uttar Pradesh unless in addition to tax under Section 4, the special tax at such rate as may be notified by the State Government has been paid in respect thereof.
 5. ***
 
-## Provision 6
-
-6. Additional tax on public service vehicle—Save as otherwise provided in this Act or the rules made thereunder, no public service vehicle owned or controlled by State Transport Undertaking shall be operated in any public place in Uttar Pradesh unless an additional tax as may be notified by the State Government in addition to tax payable under Section 4 has been paid in respect thereof.
-7. ***
-1. Ins. by U.P. Act No. 18 of 2009 (w.e.f. 28.10.2009)
-2. Omitted by U.P. Act No. 18 of 2009 (w.e.f. 28-10-2009). Prior to omission, it stood as under:
-
 ## Provision 5
 
 5. Additional tax on goods carriages—(1) Save as otherwise provided by or under this Act no goods carriage shall be operated in any public place in Uttar Pradesh, unless there has been paid in respect thereof, in addition to the tax payable under Section 4, an additional tax at the rate applicable to such goods carriage specified, as the case may be, in—
@@ -78,16 +67,6 @@ Provided that the State Government may, by notification, increase by not more th
 (1) shall, notwithstanding anything contained in the said sub-section, be in accordance with the terms and conditions of such agreement:
 Provided that the additional tax so levied shall not exceed the additional tax which could otherwise been levied under this Act.
 3. Subs. by U.P. Act No. 18 of 2009 (w.e.f. 28.10.2009). Prior to substitution, it stood as under:
-6. Additional tax on public service vehicle.-(1) Save as otherwise provided in this Act or the rules made thereunder, no public service vehicle, Subs. by U.P. Act No. 21 of 2004 other than those owned or controlled by a State Transport undertaking shall be operated in any public place in Uttar Pradesh unless there has been paid in respect thereof, in addition to the tax payable under Section 4, an additional tax at the rate applicable to such public service vehicle specified in the Fourth Schedule:
-Provided that the State Government may, by notification, increase by not more than fifty per cent, the rates of additional tax specified in the said Schedule. Subs. by U.P. Act No. 21 of 2004."(1-A) Save as otherwise provided in this Act, no Motor Vehicle registered, or adapted to carry more than nine persons excluding the driver shall be kept for use without a permit Section 66 of the Motor Vehicles Act, 1988 unless there has been paid in respect thereof in addition to the tax payable under Section 4, an additional tax payable in respect of that category of vehicle under clause (c) of Article V of the Fourth Schedule:
-Provided that the provisions of this sub-section of this sub-section shall be apply to a Motor Vehicle referred to in sub-section (3) of Section 66 of the said Act".
-(2) The additional tax in respect of a public service vehicle *owned or controlled by the *Subs. by U.P.
-4. Section 7 omitted by U.P. Act No. 18 of 2009 (w.e.f. 28.10.2009). Prior to omission, it stood as under:
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 66]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
 
 ## Provision 7
 
@@ -183,6 +162,9 @@ Provided that no court shall, except for reasons to be recorded in writing, impo
 20. Recovery of tax—(1) Arrears of any tax or additional tax or penalty payable under this Act shall be recoverable as arrears of land revenue.
 (2) The tax, the additional tax and penalty payable under this Act shall be first charge on the motor vehicle including its accessories, in respect whereof it is due.
 (3) The Taxation Officer shall raise a demand in the form as may be prescribed, from the owner or operator, as the case may be, for the arrears of tax and additional tax and penalty of each year, which shall also include the arrears of tax, additional tax or penalty, if any, of preceding years.
+
+## Provision 21
+
 21. Power to enforce attendance of witnesses etc. - The appellate authority, or the Taxation Officer making any inquiry under this Act shall have all such powers as are vested in a civil court while trying a civil suit, in respect of,-
 (a) the summoning and enforcing of attendance of witnesses, and examining them on oath or affirmation or otherwise and the issue of commission or request to examine witnesses;
 (b) compelling anyone for the production of any document; and

@@ -337,7 +337,3 @@ Provided that, the nomination of a candidate shall not be rejected merely on the
 22. The result of the elections shall also be recorded in the minute book of the Town Vending Committee and attested by returning officer and shall also be notified immediately on the notice board of the Town Vending Committee.
 23. In case of equality of votes, the returning officer shall declare the election result by tossing coin.
 
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 25]]
-

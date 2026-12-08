@@ -56,11 +56,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Explanation.—A member of the Institute who is a whole-time salaried employee of any person shall not be deemed to be in practice within the meaning of this sub-section.
 CHAPTER II THE INSTITUTE OF COST *** ACCOUNTANTS
 
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 4]]
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-
 ## Provision 3
 
 3. Incorporation of the Institute.—(1) All persons whose names are entered in the Register at the commencement of this Act and all persons who may hereafter have their names entered in the Register under the provisions of this Act, so long as they continue to have their names borne on the said Register, are hereby constituted a body corporate by the name of the Institute of Cost Accountants of India, and all such persons shall be known as members of the Institute.
@@ -336,10 +331,6 @@ Provided that the Council may constitute more Disciplinary Committees as and whe
 
 22A. Constitution of Appellate Authority.—The Appellate Authority constituted under sub-section (1) of section 22A of the Chartered Accountants Act, 1949(38 of 1949), shall be deemed to be the Appellate Authority for the purposes of this Act subject to the modification that for clause (b) of said sub-section (1), the following clause had been substituted, namely:— “(b) the Central Government shall, by notification appoint two part-time members from amongst the persons who have been members of the Council of the Institute of Cost Accountants of India for at least one full term and who is not a sitting member of the Council;”.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 22A]]
-
 ## Provision 22B
 
 22B. Term of office of members of Authority.—A person appointed as a member shall hold office for a term of three years from the date on which he enters upon his office or until he attains the age of sixty-two years, whichever is earlier.
@@ -347,10 +338,6 @@ Provided that the Council may constitute more Disciplinary Committees as and whe
 ## Provision 22C
 
 22C. Procedure, etc., of Authority.—The provisions of section 22C, section 22D and section 22F of the Chartered Accountants Act, 1949(38 of 1949) shall apply to the Authority in relation to allowances and terms and conditions of service of its Chairperson and members and in the discharge of its functions under this Act as they apply to it in the discharge of its functions under the Chartered Accountants Act, 1949.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 22F]]
 
 ## Provision 22D
 
@@ -471,10 +458,6 @@ MISCELLANEOUS
 ## Provision 34
 
 34. Coordination Committee.—The Coordination Committee constituted under section 9A of the Chartered Accountants Act, 1949 (38 of 1949), shall be deemed to be the Coordination Committee for the purposes of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 9A]]
 
 ## Provision 35
 

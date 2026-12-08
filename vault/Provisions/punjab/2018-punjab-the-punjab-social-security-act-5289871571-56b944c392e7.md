@@ -46,10 +46,6 @@ Provided that the Government may by notification, exempt a person or a class of 
 (5) The Fund may receive Corporate Social Responsibility Contributions as per Schedule VII under section 135 of the Companies Act, 2013 for the purposes ofthis Act and such contributions shall also be deposited in the Fund account as per sub-section (3) of section 7 pf the Act.
 (6) The Fund may also receivecontributions from individuals, partnership firms or companies under the Companies Act, 2013.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 135]]
-
 ## Provision 5
 
 5. f Fund.—(1) The Fund shall be applied for the social services as defined in Purposes clause (h) of section 2.
@@ -85,8 +81,4 @@ Provided that the Government may by notification, exempt a person or a class of 
 Provided that no such order shall be made after the expiry of a period of two years from the date of commencement of this Act. Repeal and 15. (1) The Punjab Social Security Act, 2000 (Punjab Act No.1 1 of 2000), saving. is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the Act referred to in sub—section (1), shall be deemed to have been done or taken under the corresponding provisions of this Act.
 VIVEK PURI, Secretary to Government of Punjab, Department of Legal and Legislative Affairs. I487/04-2018/Pb. Govt. Press, S.A.S. Nagar
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 135]]
 

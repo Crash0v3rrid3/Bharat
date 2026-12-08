@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 COMMISSION FOR AIR QUALITY MANAGEMENT IN NATIONAL CAPITAL REGION AND ADJOINING AREAS
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-national-capital-region-planning-board-act-e129805224-16879f1cc4ba#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of Commission.—(1) The Central Government shall, by notification in the Official Gazette, constitute a body to be known as the Commission for Air Quality Management in National Capital Region and Adjoining Areas to exercise the powers conferred upon, and to perform the functions assigned to, that Commission under this Act.
@@ -290,6 +286,9 @@ MISCELLANEOUS
 (i) the form in which annual statement of accounts shall be prepared under sub-section (1) of section 17;
 (j) any other matter which has to be, or may be, prescribed.
 (3) Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 26
+
 26. Power of Commission to make regulations.---(1) Subject to the provisions of this Act and the rules made thereunder, the Commission may, with the previous approval of the Central Government, by notification, make regulations to carry out the provisions of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:—
 (a) the procedure to be followed by the Commission under sub-section (2) of section 10;
@@ -304,6 +303,9 @@ MISCELLANEOUS
 27. Power to remove difficulties.—(1) If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act as appear to it to be necessary or expedient for removing the difficulty:
 Provided that no order shall be made under this section after the expiry of a period of two years from the commencement of this Act.
 (2) Every order made under this section shall, as soon as may be after it is made, be laid before each House of Parliament.
+
+## Provision 28
+
 28. Act to have overriding effect.---(1) The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law for the time being in force, any document, judgment, order, bye-law, rule, regulation, notification having the force of law in the territory of India.
 (2) Notwithstanding anything contained in any other law for the time being in force or any judgment or any order of any Court and subject to the provisions of this Act, upon the notification of the constitution of the Commission under section 3, no other individual or body or authority constituted either under a law enacted by Parliament, or by a State, or appointed or nominated in terms of any judicial order, shall act upon or have jurisdiction in relation to the matters covered by this Act.
 

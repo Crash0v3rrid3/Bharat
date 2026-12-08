@@ -11,9 +11,20 @@ Original: [[Statutes/central/2021-prasar-bharati-broadcasting-corporation-of-ind
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Application.- These regulations shall apply to the posts specified in column (1) of the Schedule annexed to these regulations.
+
 ## Provision 3
 
 3. Number of posts, classification and level in pay matrix. – The number of posts, their classification and level in the pay matrix shall be as specified in columns (2) to (4) of the Schedule annexed to these regulations.
+
+## Provision 6
+
+6. Disqualification. - No person, -
+(a) who has entered into or contracted a marriage with a person having a spouse living; or
+(b) who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to the said post:
+Provided that the Corporation may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage, and that there are grounds for so doing, exempt any person from the operation of this regulation.
 
 ## Provision 7
 

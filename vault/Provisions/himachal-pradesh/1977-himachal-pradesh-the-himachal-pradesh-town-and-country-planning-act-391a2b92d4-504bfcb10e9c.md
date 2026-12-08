@@ -80,6 +80,11 @@ CHAPTER-II
 DIRECTOR OF
 TOWN AND COUNTRY PLANNING
 
+**Citation candidates**
+
+- [[Provisions/additional/act/state-himachal-pradesh/34b257f8be5c6764-332a18395157#Provision 3]]
+- [[Provisions/additional/act/state-himachal-pradesh/bab08e561cc02e2b-0039061123f4#Provision 3]]
+
 ## Provision 3
 
 3. Director and other officers.—(1) After the commencement of this Act the State Government shall by notification in the Official Gazette, appoint an officer for the purpose of carrying out function assigned to him under this Act, as the Director of Town and Country Planning for the State and may appoint such other categories of officers as it may deem fit.
@@ -708,6 +713,9 @@ Provided that if such person intends to withdraw his application at the processi
 Provided that when decision is pending on an application for renewal of registration, no such presumption shall be made, if business is carried on after the expiry of the period of registration of certificate. 78h. Maintenance of accounts and records.-
 (1) Every promoter or estate agent shall maintain such accounts, registers and records in such form and manner as may be prescribed.
 (2) The Director shall maintain such register as may be prescribed showing sufficient particulars of all cases in which license under section 78p or certificate of registration under this Chapter is granted or refused by him and the said register shall be available for inspection without charges by all interested persons and such persons shall be entitled to have extract there from on payment of fee as may be determined by the Director. 78i. Audit.-The promoter or estate agent shall get his accounts audited after the close of every financial year by a Chartered Accountant, and shall produce a statement of accounts duly certified and signed by such Chartered Accountant in the manner prescribed and it shall be verified during the audit that amounts collected for a particular purpose are not utilized for any other purpose. 78j. Periodical returns.-Every promoter or estate agent shall submit to the Director such periodical returns as may be prescribed. 78k. Inspection.-For the purpose of satisfying itself, that the requirements of this Act and the rules made thereunder or the terms and conditions of the certificate of registration granted under this Chapter or licence granted under section 78p of this Act of a promoter or an estate agent are duly complied with, the Director may inspect or cause to be inspected, at any time during business hours, any accounts or records of a promoter or an estate agent relating to such business.
+
+## Provision 781
+
 781. Essentiality Certificate.-A promoter who needs to arrange land for any project from private land owners shall have to obtain essentiality certificate from the Government. 78m. No Objection Certificate.-In case the intended area of development falls outside Town and Country Planning areas, the promoter concerned shall be required to obtain No Objection Certificate from Director before applying for essentiality certificate. *CHAPTER-IX-B
 REGULATION OF PROMOTION, CONSTRUCTION, SALE, TRANSFER AND
 MANAGEMENT OF APARTMENTS, PLOTS AND PROPERTIES 78n. General liabilities of promoter. –
@@ -859,10 +867,6 @@ Provided that-
 
 82. Members and officers to be 45 of 186 public servants Suit and other proceedings.—Every member and every officer of any authority established under this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 83. No suit, prosecution or other legal proceedings shall lie against any person for anything which is in good faith done or intended to be done under this Act or any rule made thereunder. *83-A. Restriction on grant of Electricity, Water or Sewerage connection-No electricity, water or sewerage connection shall be given to any person within the planning or Special area constituted under the Act unless a No Objection Certificate has been obtained by such person from the Director or the Special Area Development Authority, as the case may be. **“Provided that the service providing authorities shall disconnect the service connections forthwith of a building or a land, in case any deviations from approved plan or un-authorized constructions is brought to the notice of such authorities by the Director or officer vested with the powers of the Director.”
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 84
 

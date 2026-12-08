@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title and commencement.–
 (1) These rules may be called the Companies (Significant Beneficial Owners) Rules, 2018.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.-
 (1) In these rules, unless the context otherwise requires,-
 (a) “Act” means the Companies Act, 2013 (18 of 2013);
@@ -30,13 +33,25 @@ Explanation I. - For the purpose of this clause, the significant beneficial owne
 (iv) where the member is a trust (through trustee), the identification of beneficial owner(s) shall include identification of the author of the trust, the trustee, the beneficiaries with not less than ten per cent. interest in the trust and any other natural person exercising ultimate effective control over the trust through a chain of control or ownership;
 Explanation II.—It is hereby clarified that instruments in the form of global depository receipts, compulsorily convertible preference shares or compulsorily convertible debentures shall be treated as ‘shares’ for the purpose of this clause;
 (2) Words and expressions used in these rules but not defined and defined in the Act or in Companies (Specification of Definitions Details) Rules, 2014 shall have the meanings respectively assigned to them in the Act and the said Rules.
+
+## Provision 3
+
 3. Declaration of significant beneficial ownership in shares under section 90.-
 (1) Every significant beneficial owner shall file a declaration in Form No. BEN-1 to the company in which he holds the significant beneficial ownership on the date of commencement of these rules within ninety days from such commencement and within thirty days in case of any change in his significant beneficial ownership.
 (2) Every individual, who, after the commencement of these rules, acquires significant beneficial ownership in a company, shall file a declaration in Form No. BEN-1 to the company, within thirty days of acquiring such significant beneficial ownership or in case of any change in such ownership.
+
+## Provision 4
+
 4. Return of significant beneficial owners in shares.-Where any declaration under rule 3 is received by the company, it shall file a return in Form No. BEN-2 with the Registrar in respect of such declaration, within a period of thirty days from the date of receipt of declaration by it, along with the fees as prescribed in Companies (Registration offices and fees) Rules, 2014.
+
+## Provision 5
+
 5. Register of significant beneficial owners.-
 (1) The company shall maintain a register of significant beneficial owners in Form No. BEN-3.
 (2) The register shall be open for inspection during business hours, at such reasonable time of not less than two hours, on every working day as the board may decide, by any member of the company on payment of such fee as may be specified by the company but not exceeding fifty rupees for each inspection.
+
+## Provision 6
+
 6. Notice seeking information about significant beneficial owners.-A company shall give notice seeking information in accordance with under sub-section (5) of section 90, in Form No. BEN-4.
 
 ## Provision 7
@@ -46,6 +61,9 @@ Explanation II.—It is hereby clarified that instruments in the form of global 
 (b) suspension of the right to receive dividend in relation to the shares in question;
 (c) suspension of voting rights in relation to the shares in question;
 (d) any other restriction on all or any of the rights attached with the shares in question.
+
+## Provision 8
+
 8. Non-Applicability.-These rules are not made applicable to the holding of shares of companies/body corporates, in case of pooled investment vehicles/investment funds such as Mutual Funds, Alterative Investment Funds (AIFs), Real Estate Investment Trusts(REITs) and Infrastructure Investment Trusts (InvITs) regulated under SEBI Act. Annexure Form No. BEN-1 Declaration by the beneficial owner who holds or acquires significant beneficial ownership in shares Pursuant to section 90(1) of the Companies Act, 2013 and rule 3(1)/3(2) To-Name of the company: Registered office address:
 1. Particulars of the shares in which significant beneficial interest is held by the person making declaration: i) Class of shares: ii) Number and percentage of shares: iii) Shares/ securities in physical form (cid:1) Distinctive numbers: From.......... To........... (cid:1) Certificate No.: (cid:1) Folio No. iv) Shares/ securities in Demat form (cid:1) DP ID/ Client ID: (cid:1) No. of shares: (cid:1)Any other: v) Nominal value of shares: vi) Paid up value of shares:
 2. Particulars of the holder of the significant beneficial interest PAN * Sl. No. Name of the Address and E- Date of Birth/ Age Father’s/ Mother’s/ Beneficial Owner mail id Spouse’s name
@@ -83,8 +101,4 @@ CERTIFICATE I hereby certify that the significant beneficial interest in the sha
 7. Documents, terms and conditions or any other particulars regarding the BO ownership
 8. Reason for not filing declaration in Form No. BEN-4.
 9. Any other information incidental to or relevant or in your possession or knowledge to enable the company to evaluate this matter The abovementioned particulars should be submitted in writing to the registered address of the company not later than 30 days of the date of this notice failing which the company shall proceed in the matter without further notice as per the provisions of the Act. Name & signature (Person authorized to issue notice) *Delete whichever is not applicable F.No. 1/1/2018 CL-V K.V.R.MURTY, Jt. Secy.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 

@@ -41,10 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (q) “waste management area/site” means any area/site selected by the Government where the Corporation may develop plots of land and/or build buildings/facilities and make them available for waste management;
 (r) The expression “land” and the expression ―person interested‖ shall have the same meaning respectively assigned to them in section 3 of the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 (Central Act No. 30 of 2013). Chapter II
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and incorporation.— (1) For the purpose of securing and assisting in the orderly establishment and development of facilities for scientific management of various types of wastes, there shall be established by the Government, by notification in the Official Gazette, a Corporation by the name, the Goa Waste Management Corporation.
@@ -312,10 +308,6 @@ Provided that the local authority which were receiving house tax from the occupa
 (3) Where a document is served on a firm in accordance with this section, the document shall be deemed to be served on each partner.
 (4) For the purpose of enabling any document to be served on the owner of any property, the occupier (if any), of the property may be required by notice in writing by the Government or the Corporation, as the case may be, to state the name and address of the owner thereof.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 39
 
 39. Public notices how to be made known.— Every public notice given under this Act or any rule made hereunder shall be in writing over the signature of the officer concerned and shall be widely made known in the locality to ‗be affected thereby affixing copies thereof in conspicuous public places, within the said locality, or by publishing the same by beat of drum or by advertisement in a local newspaper, or by any two or more of these means, and by any other means that the officer may think fit.
@@ -392,10 +384,6 @@ Provided that a consultation with the Corporation shall not be necessary on the 
 ## Provision 52
 
 52. Directors, officers and staff of Corporation to be public servants.— All directors, officers and servants of the Corporation shall, when acting or purporting to act in pursuance of any of the provisions of this Act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 53
 

@@ -144,7 +144,6 @@ Provided that one member of the Tribunal shall be appointed from each of the afo
 **Citation candidates**
 
 - [[Provisions/punjab/2005-punjab-the-punjab-vat-act-bd91bc1e1f-b5c8f0414518#Provision 16]]
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 5
 
@@ -237,10 +236,6 @@ Provided that such stock is out of the purchases made within twelve months prior
 (4) Excess amount of input tax credit, if any, after adjustment under sub-section (2) and (3), may be carried over to subsequent tax period or at the option of taxable person, on application being made in the prescribed manner, be refunded in accordance with the provisions of this Act.
 (5) The net tax payable for a tax period by a person, liable to pay tax, but not registered under this Act, shall be equal to the output tax, payable for the said tax period as per the provisions of this Act and no input tax credit shall be admissible to him.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 16
 
 16. Tax frll goods.—No tax shall be payable on the sale of goods specified in Schedule-A and no person including a taxable person or a registered person shall charge tax on the sale of goods which are declared tax free goods under this section.
@@ -302,10 +297,6 @@ PROCEDURE AND ADMINISTRATION OF TAX Rlturns.
 (3) Every person shall, in such manner, as may be prescribed, pay into a Government Treasury or any bank authorized to transact Government business or at the District Excise and Taxation Office, the full amount of tax due from him as per provisions of this Act and shall furnish along with the returns, receipt from such Treasury or Bank or District Excise and Taxation Office, as the case may be, showing the payment of such amount:
 Provided that no payment of such amount shall be accepted at the District Excise and Taxation Office, except through a bank draft or crossed cheque drawn on a local Scheduled Bank in favour of the designated officer.
 (4) If any person referred to in sub-sections (1) and (2), discovers any bonafide error or omission in any return furnished by him, he may rectify such error or omission in the return, due to be filed immediately following the detection of such error or omission. If such rectification results in a higher amount of tax to be due than the original return, it shall be accompanied by a receipt for payment of the additional amount of tax, payable along-with the interest at the rate specified under this Act for the period of delay, in the manner prescribed in sub-section (3). No such rectification shall, however, be allowed after the end of the financial year immediately following the year to which the rectification relates or issue of a notice for audit or assessment whichever, is earlier. Where such rectification results in excess amount of tax having been paid than due, such excess tax shall be refundable on application as per provisions of this Act and the rules framed thereunder. No adjustment shall, however, be allowed for such excess payment.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 27
 

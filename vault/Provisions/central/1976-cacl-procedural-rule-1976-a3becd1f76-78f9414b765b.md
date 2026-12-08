@@ -22,6 +22,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) "*fafW # «rr<<fa- #<m wfsrf^TTr, 1927 (1927 TT 17) wfafo |i (*r) "srefo" I *fafore *ft STTTT 4 tf swrcr (1) % wa^r Tfor %^r storr. ^rr^nr *rrefr wfaScr $; ?>ui (*) "assHrfW % srefa wi mmrafor s#tshr I 1 ^nrjrr ^ nw f^ ^1 %WH f&fwrf^faRr %"R°ft ?i ^dVrm^ |,:-^ (^r) ?rftrfiT 5f far^t fcfw 'PT J|Nf ^r ?rftf?r * TCT »r A. flfafa vt nOT.-^rfafa fan fa fad wtff ^ PHI*"*
 (ar) wf ^?n ^pfvfrr, ^fe ?n ffProfacraT ^1 »rR?r % •OTITII—fir 3(1') 7T*7 i?rTT717: f?7T 1, 1976,/71?r 20, 1898 3061 = ^ - = - = * = -^ Sea ^^ • " ' ' i !! '•' WHSF '" 7T*7,-771 7 7> 7$ 77 Tlfa %'Fltf 7T ^Tcpff Htfif (2) 77F7-7T77 ^ 17T57 fdH^ftrd f > 1:— £ T77 7? 71? <Tf' gtT 777 '17 77T7 77T TfTT f ftRFWT 7f (l^) ST575T ^ f7?7T' ^ ?T#T 717T7 7?t 7T f777 21 7' rrfcrf^fejc^ TTTTT |, ?7^ *t 7t 7t i?7 ft, i? 7TT7 ' Wi i fafoz 7f7t 5PT 717f7T7 ^t 751T 77T7T;
 
+## Provision 20
+
+20. ftnEifwf. --*rfaf?r SRT tVi, IRJ rr% feftpRF, fisrr «rc ffcrtj ftrRTfwf %**••? if ^frrfcrfecT fan* ^rnnt 1 *Ft % frq fffa% *t fatft *ft Ssr if ^ f wr ft* % farr f>tft *ft surfer ^t srrq%<T 3R H%Trr fa^ ^% sqfacr q<r i£% % jpraR (iii) fsrcr ^smff if ?TWR SRT TOT irrfy-jcr ^ 5irar | 3^rif nr-?R!pR> ^w rr^ Trpr^-w^R-faRrif ^r ^ -R %rm i
+(iv) srefar- »rTFir ?r ir? ?rqtTT ^f ^rr^rr far, if? ^ *mrr
+
 ## Provision 22
 
 22. siflfafk.—*rfqf=r, SPT^ T> fafirc fe# mftrcr *fq?qr # 5rr?fr ^ fa: f&vz wv-z ^ ?t 75 crrTflt crT^rr yfr ^T ^r qr wwraff spt OTPftr *Rif fr*rT ^T «R fast? ^% % % T, fpFffr |, rfr ^T ^gt-^ff 3<r?r*q- ^r "iff, ^TTrfr fe^t^ ^r g^f? 1 *«rrtft i5T*rgrr *r*q fa*fr sre>R apV, >r^r zn 3fa*r ^r-*Tfirf?rqt fawr fa^5 3TT% cr*rr 5ftcr% g-nft qT^rmf ^r fan;, orsr jT^r Jrrr«T fz^? ^R *T%riT I s'n-ria- ^t ?f, iff<T «rrrr gTTffr fe^ 5FT ^Tf^nT strq- ^'rrrr 1

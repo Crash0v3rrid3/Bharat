@@ -91,6 +91,9 @@ Provided that the University may, subject to the previous sanction of the and pa
 (6) The Chancellor shall exercise such other powers and perform such other Amendment of section 10, Rajasthan Act No. 15 of 2002 functions as may be conferred upon or vested in him by or under this Act. 10.Inspection or inquiry and direction by the Chancellor - (1) Where an inspection or inquiry has been ordered by the Chancellor of the University under sub-section (4) Deleted s ub section (4) &(5) of Section (9) according to Amendment Bill 2015 or (5) or section 9, the University may depute one of its officers to represent it, in such
 (4) The Chancellor may cause an inspection by such person or persons as he inspection or enquiry. may nomina te, of the University and its building, centres, libraries, museums, (2) The result of the inspection or inquiry and the advice, if any, of the workshops, equipments and examinations and also of any institution, college or hostel Chancellor shall be communicated by the Chancellor to the Vice-Chancellor. administere d, controlled or maintained by the University as well as of the examination, (3) The result and the advice referred to in sub-section (2) shall be teaching and other work conducted by the University. communicated by the Vice-Chancellor with his comments to the Board of
 (5) The Chancellor may cause an enquiry into any matter related to Management for such action as the Board may propose to take and the action so taken administrati on or the financés of the University. shall be communicated to the Chancellor through Vice-Chancellor.
+
+## Provision 10
+
 10. Visitation.- (1) The Chancellor shall have the right to cause an inspection, to be (4) Where the Board of Managemen t fails, within reasonable time, to take given by the Chancellor or does not take action to the satisfaction of the Chancellor, a
 (a) of the University, its buildings, laboratories, libraries, museums, workshops and direction may be issued by the Chancellor and the Board of Management shall comply equipments; or with such direction. CHAPTER III
 (b) of any college, institution or hostel maintained by the University; or
@@ -104,6 +107,9 @@ AUTHORITIES OF THE UNIVERSITY
 (iii) Faculties, cause an inspection or inquiry to be made and the University shall be entitled to be
 (iv) Board of Studies, represented at such inspection or inquiry. (v) Finance and Accounts Committee,
 (4) The Chancellor shall communicate to the University his views with reference to (vi) Board for Sports and Student Welfare, and the result of such inspection or inquiry and may, after ascertaining the opinion of the (vii) Such other Bodies of the University as may be declared by the Statutes to be the authorities of the University.
+
+## Provision 12
+
 12. Board of Management. - (1) There shall be a Board of Management of the University which shall be the principal executive body of the (c) to make, amend or repeal Statutes and Ordinances, subject to approval by the University. The Chancellor, as soon as the first Vice-Chancellor is appointed, take Chancellor, action to constitute such Board in accordance with the provisions of this Act. (d) to control and supervise all administrative, affair of the University,
 (2) The Board shall consist of the following members, namely - (e) to hold, control and arrange for administration of assets and properties of the
 (a) The Vice-Chancellor-Chairman; University,
@@ -137,6 +143,9 @@ AUTHORITIES OF THE UNIVERSITY
 (za) to cause an inquiry to be made in respect of any matter concerning the proper consider and make recommendations regarding new proposals for conduct, working and finances of colleges institutions or department of the creation of posts of teachers and other academic staff required by the University; University;
 (zb) to enforce discipline in teachers, officers, employees and students; and (f) to make proposals to the Board of Management for the institution of
 (zc) to do all such acts as are necessary to carry out the object of the University. fellowships, traveling fellowships, scholarships, studentship, medals
+
+## Provision 14
+
 14. Academic Council.- (1) The academic Council shall be responsible for and prizes and make rules for their awards;
 (g) to prescribe qualifications and norms for appointment of paper setters, laying down the academic policies in regard to maintenance and improvement of examiners, moderators and others, concerned with the conduct of standards of teaching, research and collaboration programme in academic matters and examinations; evaluation of work load of the teachers.
 (h) to appoint committees to review periodically the utility and
@@ -249,6 +258,9 @@ STATUTES, ORDINANCES AND RULES proceedings of the Board of Management on matters
 (c) keep watch on the progress/of collection of revenue and advice the Vice- (f) acceptance and management of bequests, donations and endowments; Chancellor on the methods to be employed for collection; (g) procedure at meetings of the authorities of the University and for the
 (d) Deleted clause according to Amendment Bill No.15 of 2015. transaction of their business;
 (e) ensure that the register of buildings, land, equipment and machinery are (h) qualifications of professors, readers, lecturers and teachers in affiliated maintained upto-date and that the stock-taking of equipments and other colleges and recognised and approved institutions; consumable materials in all officer's, colleges, workshops and stores of the (i) all matters which by this Act are to be or may be prescribed by the Statutes. University is conducted regularly;
+
+## Provision 32
+
 32. Making, amendment, operation and repeal of Statutes. -
 (f) purpose to the Vice-Chancellor that explanation be called for unauthorized
 (1) The Statules may be made by the Board of Management or may be amended expenditure or other financial irregularities from any academic member of or repealed or, added to by Statutes made by the Board of Management, in the the University; manner here in after provided.
@@ -297,6 +309,9 @@ Provided that no Ordinances concerning admission to the University or to its (f)
 (c) give due consideration to the request, if any, made by the applicant for a shall grant or refuse the application or any part thereof. Where the application or any reconsideration of any of the conditions conveyed to him; part thereof is granted, the Academic Council shall specify the subjects and courses of
 (d) record it's opinion on the question whether the application should be granted instruction in respect of which the institution is recognized and make a report to that or refused other in whole or in part, stating the result of any enquiry under effect to the Board of Management at its next succeeding meeting. Where the clauses (a) and (b). application or any part thereof is refused, the grounds of such refusal shall be stated.
 (4) The Registrar shall submit the application and all proceedings to the State
+
+## Provision 38
+
 38. Approval of institutions.- (1) The Academic Council shall have the power Government, which, after such inquiry as may appear to it to be necessary, to approve an institution as an approved institution for specialized studies, laboratory shall grant or refuse the application or any part thereof. work, internship, research or other academic work in the Indian System of Medicine
 (5) Where the application or any part thereof is granted the order of the State under the guidance of a single qualified teacher. Government shall specify the courses of instruction in respect of which the
 (2) An institution which desires to have such approval shall send a letter of college is affiliated and where the application of any part thereof is refused, application to the Registrar and shall give full information in the letter of the grounds of such refusal shall be stated. application in respect of the following matters, namely:-
@@ -306,17 +321,29 @@ Provided that no Ordinances concerning admission to the University or to its (f)
 (c) accommodation, equipment, library facilities and the number of students
 (7) An application under sub-section (1) may be withdrawn at any time before an for whom provision has been made or is proposed to be made; order is made under sub-section (4).
 (d) fees levied or proposed to be levied and the financial provision made for
+
+## Provision 36
+
 36. Extension of affiliation.- Where a College desires to add to the courses of capital expenditure on buildings and equipment and for the continued instruction in respect of which it is affiliated, the procedure prescribed by section 35 maintenance and efficient working of the institution. shall, so far as may be, be followed.
 (3) Before taking the application into consideration the Academic Council may call
+
+## Provision 37
+
 37. Recognition of institutions of research and specialized studies.- for any further information, which it may deem necessary.
 (1) The Academic Council shall have the power to recognize as a recognized (4) If the Academic Council decides to take the application into consideration, it institution any institution of research or specialized studies in Indian System of may direct a local inquiry to be made by a competent person or persons Medicine other than a college. authorised by it in this behalf. After considering the report made as a result of
 (2) An institution which desires to have such recognition shall send letter of such local inquiry and making such further inquiry as may appear to it to be application to the Registrar and shall give full information in the letter of necessary, the Academic Council shall grant or refuse the application or any part application in respect of the following matters, namely:- thereof. Where the application or any part thereof is granted, the Academic
 (a) constitution and personnel of the managing body; Council shall specify the subjects and courses of instruction in respect of which
 (b) subjects and courses in regard to which recognition is sought; the institution is approved and make a report to that effect to the Board of
 (c) accommodation, equipment, library facilities and the number of students for Management at its next succeeding meeting. Where the application or any part whom provision has been or is proposed to be made; thereof is refused, the grounds of such refusal shall be stated.
+
+## Provision 39
+
 39. Inspection of college and reports.- (1) Every affiliated college, necessary, shall make such order as it deems fit and communicate it to the Board recognized institution and approved institution shall furnish such reports, returns and of Management. other information as the Academic Council may require to enable it to judge the (7) Where by an order made, under sub-section (6), the rights conferred by efficiency of the college or institution. affiliation are withdrawn in whole or in part or modified, the grounds for such
 (2) The Academic Council shall cause every such college or institution to be inspected withdrawal or modification shall be stated in the order. from time to time by one or more competent persons authorized by it in this 41. Withdrawal of recognition or approval- (1) The rights conferred on an behalf. institution by recognition or approval may be withdrawn or suspended for any period
 (3) The Academic Council may call upon any college or institution so inspected to by the Academic Council, if the institution has failed to observe any conditions of its take, within a specified period, such action as may appear to it to be necessary in recognition or approval or the work assigned to it, is conducted in a manner which is respect of any of the matters referred to in sub-section (1) of section 35, sub- prejudicial to the interests of education, or the teacher recognized by the University section (2) of section 37, or as the case may be, sub-section (2) of section 38. leaves the institution.
+
+## Provision 40
+
 40. Withdrawal of affiliation.- (1) The rights conferred on a college by (2) Before making an order under sub-section (1) in respect of any recognised or affiliation may be withdrawn in whole or in part or modified if the college has failed to approved institution, the Academic Council shall by notice in writing, call curry out any of the provisions of sub-section (1) of section 35 or the college has failed upon the institution to show cause within one month from the date of the to observe any of the conditions of its affiliation or the college is conducted in a receipt of the notice, why such an order should not be made. The period so manner which is prejudicial to the interests of education. given for showing the cause may, if necessary, be extended by the Academic
 (2) A motion for the withdrawal or the modification of such rights shall be initiated Council. only in the Academic Council The member of the Academic Council who (3) On receipt of the explanation, if any, made by the institution in reply to the intends to move such a motion shall give notice of it and shall state in writing notice, and where no such reply is received, on the expiry of the period the grounds on which it is made. referred to in sub-section (2), the Academic Council shall, after such inquiry,
 (3) Before taking the said motion into consideration, the Academic Council shall if any, as may appear to it to be necessary, decide whether the recognition or send a copy of the notice and written statement mentioned in sub-section (2) to approval should be withdrawn or as the case may be, suspended and make an the Principal of the college concerned together with intimation that any order accordingly. representation in writing submitted within a period specified in such intimation on behalf of the college, will be considered by the Academic Council. CHAPTER VII
@@ -364,8 +391,4 @@ Explanation: - For the purposes of this section any person who is appointed by t
 60. Legal proceedings -- All suits and other legal proceedings by or against the University shall be instituted, prosecuted or defended on behalf of the University by the registrar or any other officer specifically nominated in this behalf by the Vice-Chancellor.
 61. Power to remove difficulties -- If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by notification in the Official Gazette, make such order, consistent with provisions of this Act, as may appear to it to be necessary or expedient:
 Provided that no such order shall be made after the expiry of three years from the commencement of this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

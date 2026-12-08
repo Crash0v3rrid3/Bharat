@@ -81,7 +81,3 @@ AJAY TYAGI
 CHAIRMAN
 SECURITIES AND EXCHANGE BOARD OF INDIA
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-

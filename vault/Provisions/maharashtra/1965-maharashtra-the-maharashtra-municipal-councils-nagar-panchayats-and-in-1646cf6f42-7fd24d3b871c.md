@@ -570,7 +570,6 @@ Provided that, the State Government may, by notification in the Official Gazette
 
 **Citation candidates**
 
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 88]]
 - [[Provisions/maharashtra/1965-maharashtra-the-maharashtra-municipal-councils-nagar-panchayats-and-in-1646cf6f42-7fd24d3b871c#Provision 293]]
 
 ## Provision 49A
@@ -1605,10 +1604,6 @@ Explanation.—For the purposes of this section “ecologically beneficial schem
 (2) On receipt of any such notice, the Chief Officer may, if he thinks it necessary, require the production of the instrument of transfer, if any, or a copy thereof obtained under section 57 of the ** Registration Act, 1908.
 (3) The transfer of the title of any person primarily liable to the payment of property tax shall not be recorded by the Chief Officer in the assessment book unless the property taxes due in respect of the property sought to be transferred are fully paid before giving such notice.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 57]]
-
 ## Provision 131
 
 131. In absence of notice, liability to taxes to continue on original holder.—(1) Every person primarily liable for the payment of a tax on buildings or lands or both who transfers his title to or over such building or land or both without giving notice of such transfer to the Chief Officer as aforesaid shall, in addition to any other liability which he incurs through such neglect, continue to be liable for the payment of the said tax on the building or land or both until he gives such notice, or until the transfer shall have been recorded by the Council.
@@ -1974,10 +1969,6 @@ Provided that, if within half an hour of the time fixed for the meeting of the C
 (2) Notwithstanding anything contained in this Act, no appeal against fixing of rateable value or the capital value, as the case may be, or tax fixed or charged under this Act shall lie to the Property Tax Appeal Committee constituted under sub-section (2) of section 169, when the subject matter of such rateable value, or the capital value or tax fixed or charged under this Act is under consideration of the Municipal Property Tax Board and where any such appeal is already preferred or revision under section 171 is al-ready made the same shall, upon proceedings being intiated by the Board, stand transferred to, and be dealt with by, the Municipal Property Tax Board.
 CHAPTER XI STREETS AND OPEN SPACES.
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/2011-maharashtra-the-maharashtra-municipal-property-tax-board-act-56a2be5f85-7ba397ad7e32]]
-
 ## Provision 173
 
 173. Powers in respect of public streets.—(1) It shall be lawful for a Council—
@@ -2273,10 +2264,6 @@ Provided that, nothing in this section shall apply to the area declared as slum 
 (i) it is preferred within twenty-one days from the date of receipt of notice of such demand;
 (ii) the amount for which demand is made is deposited with the Council and a true copy of the receipt showing that the amount has been so deposited accompanies the appeal.
 (7) In case the appeal is decided in favour of the appellant and the amount of expenses deposited with the Council is more than the amount payable by the appellant, the Chief Officer shall adjust the excess amount with interest at 6.25 per cent. per annum from the date on which the amount is so deposited by the appellant, towards the property tax payable by the owner in respect of such building thereafter.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1971-maharashtra-the-maharashtra-slum-areas-improvement-clearance-and-redev-1cb84b627e-e5152e929cb1#Provision 4]]
 
 ## Provision 194B
 
@@ -3100,10 +3087,6 @@ Provided that —
 (2) Every Councillor shall be deemed to be a public servant within the meaning of clause (c) of section 2 of the Prevention of Corruption Act, 1988.
 302A. Notwithstanding anything contained in section 197 of the Code of Criminal Procedure, 1973 and section 19 of the Prevention of Corruption Act, 1988, in case of Councillor, the State Government shall be competent to accord previous sanction as required under the said sections 197 and 19.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 303
 
 303. Bar of suits against Coun- cil, its officers, servants, etc. for acts done in good faith.—No suit shall lie in respect of anything in good faith done or intended to be done under this Act, against the Collector, the Director, the Regional Director or any other officer of the State Government or any Council or against any committee constituted under this Act, or against any officer or servant of a Council or against any person acting under and in accordance with the directions of any such Council, committee, officer or servant or of a Magistrate.
@@ -3122,7 +3105,6 @@ Provided that —
 
 **Citation candidates**
 
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
 - [[Provisions/maharashtra/1965-maharashtra-the-maharashtra-municipal-councils-nagar-panchayats-and-in-1646cf6f42-7fd24d3b871c#Provision 96]]
 
 ## Provision 305

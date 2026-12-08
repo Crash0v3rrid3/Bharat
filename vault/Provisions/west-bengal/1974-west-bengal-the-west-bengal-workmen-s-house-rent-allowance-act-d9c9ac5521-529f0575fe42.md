@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) "workman" has the same meaning as assigned to it in clause
 (s) of section 2 of the Industrial Disputes Act, 1947.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-
 ## Provision 3
 
 3. Controlling authority.—The State Government may, by notification, appoint any officer not below the rank of Labour Officer, to be the controlling authority who shall be responsible for the administration of this Act and different controlling authorities may be appointed for different areas.

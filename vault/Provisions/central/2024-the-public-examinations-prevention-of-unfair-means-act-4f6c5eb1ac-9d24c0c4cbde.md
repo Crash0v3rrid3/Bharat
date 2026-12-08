@@ -38,12 +38,6 @@ Explanation.—For the purposes of this clause, it is clarified that “company�
 CHAPTER II
 UNFAIR MEANS AND OFFENCES
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Unfair means.—The unfair means relating to the conduct of a public examination shall include any act or omission done or caused to be done by any person or group of persons or institutions, and include but not be restricted to, any of the following acts for monetary or wrongful gain—

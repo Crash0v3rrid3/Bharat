@@ -70,12 +70,6 @@ CHAPTER II
 KSHETTRA PANCHAYATS AND ZILA PANCHAYATS
 KSHETTRA PANCHAYATS
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/uttarakhand/1904-uttarakhand-the-united-provinces-land-revenue-act-f377312b1e-e25193c7e554]]
-- [[Statutes/uttarakhand/1947-uttarakhand-the-united-provinces-panchayat-raj-act-3c2550f592-a0f23a17cdef]]
-
 ## Provision 3
 
 3. Division of Rural Areas into Khands – The State Government shall by notification in the Gazette divide the rural area of each district into Khands specifying each Khand by a name and the limits or constituents of its area and may likewise change the names or make modifications in the areas and limits of the Khands by including therein or excluding there from areas or create new Khands.
@@ -114,10 +108,6 @@ Explanation – It is clarified that nothing in this section shall prevent the p
 (2) The electoral roll for the territorial constituency of a Kshettra Panchayat shall consist of the electoral rolls prepared under Section 9 of the United Provinces Panchayat Raj Act, 1947 for all territorial constituencies of a Gram Panchayat or Gram Panchayats comprised within the territorial constituency of the Kshettra Panchayat and it shall not be necessary to prepare or revise separately the electoral roll for any such territorial constituency of a Kshettra Panchayat;
 Provided that any correction, deletion or addition made in the electoral roll after the last date for making nominations for any election to the Kshettra Panchayat and before the completion of that election shall not be taken into consideration for the purposes of that election. 6-C. Right to vote etc. – Except as otherwise provided by or under this Act, every person whose name is, for the time being, included in the electoral roll for the territorial constituency of a Kshettra Panchayat shall be entitled to vote at any election there to and be eligible for election to the membership or of any office in the Kshettra Panchayat;
 Provided that a person who has not completed the age of twenty-one years shall not be qualified to be elected as member or office bearer of the Kshettra Panchayat.
-
-**Citation candidates**
-
-- [[Statutes/uttarakhand/1947-uttarakhand-the-united-provinces-panchayat-raj-act-3c2550f592-a0f23a17cdef]]
 
 ## Provision 7
 
@@ -918,15 +908,15 @@ Provided that a Zila Panchayat or a Panchayat shall earmark parts of the fund re
 100. Zila Panchayat to be local authority under the Local Authorities Loans Act, 1914 – (1) A Zila Panchayat shall be deemed to be a local authority as defined in the Local Authorities Loans Act, 1914 (Act IX of 1914), and shall be subject to all its provisions and the rules made thereunder for the purpose of borrowing money under that Act.
 (2) Subject to the provisions of Section 31 of the Reserve Bank of India Act, 1934 (Act II of 1934) and with the previous sanction of the State Government a Zila Panchayat may raise loans in the open market by the issue of debentures in the manner and for the objects and subject to the conditions, including the condition of maintaining a sinking fund, to be prescribed by rules.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 31]]
-
 ## Provision 101
 
 101. Custody and investment of fund – (1) The Zila Nidhi or Kshettra Nidhi shall be kept in the Government Treasury or sub-treasury or in the Bank to which the Government treasury business has been made over or with the previous sanction of State Government in one or more of the Scheduled Banks or Co-operative Banks specified by it in thisbehalf.
 (2) In places where there is no such treasury or Bank, the Zila Nidhi or the KshettraNidhimaybekeptwithaBanker,orpersonactingasaBankerwhohasgiven Ins. by U.P. Act No. 9 of1994. security for safe custody and repayment on demand of the fund so kept as the State Government may in each case think sufficient.
 (3) Nothing in the foregoing provisions of this section shall be deemed to preclude a Zila Panchayat or Kshettra Panchayat from investing, with the previous sanction of the State Government, in any of the securities described in Section 20 of the Indian Trusts Act, 1882 (Act II of 1882), or placing on fixed deposit with the State Bank of India or with any other authority or institution any portion of its fund which is not required for immediateexpenditure. 101-A. Withdrawal from and disbursement of the fund of Kshettra Panchayat – All withdrawal of moneys from the fund of the Kshettra Panchayat and disbursement thereof shall be made jointly by the Pramukh and the Khand Vikas Adhikari.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 102
 
@@ -1961,10 +1951,6 @@ Provided, secondly, that inc case any order or direction referred to in Section 
 (2) Any decision of the Collector awarding compensation shall be subject to a right of the applicant for compensation to require reference to the District Judge in accordance with the procedure set forth in Section 18 of Land Acquisition Act 1894 (Act 1 of1894).
 (3) In cases in which compensation is claimed in respect of land, the Collector and the District Judge shall, as far as may be, observe the procedure prescribed by the said Act for proceedings in respect of compensation for the acquisition of land acquired for publicpurpose.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 256
 
 256. Decision of disputes between authorities – (1) Should a dispute arise between a Zila Panchayat or a Kshettra Panchayat and any other local authority on any matter in which they are jointly interested, such dispute shall be referred to the State Government whose decision shall befinal.
@@ -2094,10 +2080,6 @@ TRANSITORY PROVISIONS, REPEALS AND AMENDMENTS
 
 273. Amendments – The enactments named in Schedule VIII shall be amended in the manner and to the extent specified in thatSchedule.
 Provided that the amendment of Section 37 of the United Provinces Panchayat Raj Act, 1947 (U.P. Act XXVI of 1947), shall take effect from such date as may be specified by the State Government by notification in the Gazette and different dates may be specified in respect of differentdistricts.
-
-**Citation candidates**
-
-- [[Statutes/uttarakhand/1947-uttarakhand-the-united-provinces-panchayat-raj-act-3c2550f592-a0f23a17cdef]]
 
 ## Provision 274
 

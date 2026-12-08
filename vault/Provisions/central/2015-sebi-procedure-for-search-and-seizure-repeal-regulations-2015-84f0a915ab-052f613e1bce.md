@@ -240,6 +240,6 @@ SECURITIES AND EXCHANGE BOARD OF INDIA
 
 **Citation candidates**
 
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92F]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 11C]]
+- [[Additional Documents/rules/central/13f832608259c6a0-560cf352afcd]]
+- [[Provisions/additional/rules/central/13f832608259c6a0-560cf352afcd#Provision 4]]
 

@@ -19,10 +19,6 @@ Provided that the provisions of this Act shall not extend to the whole of, or to
 Provided further that the provisions of this Act shall not extend to the whole of, or to any area included within the limits of, Kolkata, which, immediately before the 4th day of January, 1984, being the date of coming into force of the Kolkata Municipal Corporation Act, 1980, was West Ben. comprised in any municipality.
 (3) It shall come into 'force on such date as the State Government may, by notification, appoint.
 
-**Citation candidates**
-
-- [[Statutes/west-bengal/1980-west-bengal-the-howrah-municipal-corporation-act-34e698e037-5b2906b43f01]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless there is anything repugnant in the subject or context,—
@@ -42,7 +38,6 @@ Provided further that the provisions of this Act shall not extend to the whole o
 
 **Citation candidates**
 
-- [[Provisions/west-bengal/1973-west-bengal-the-west-bengal-panchayat-act-56fb083664-d789ad21f517#Provision 2]]
 - [[Provisions/west-bengal/2001-west-bengal-the-west-bengal-thika-tenancy-acquisition-and-regulation-a-4db20ca30c-516407643edc#Provision 6]]
 
 ## Provision 3
@@ -65,10 +60,6 @@ Provided also that nothing contained in this section shall prevent the State Gov
 (a) residential and business purposes for themselves and the Bharatias under them; and
 (b) essential common facilities like common pathway, common bath, toilet, water supply, drainage, sewerage, lighting and similar other purposes:
 Provided that the thika tenants holding directly under the State under sub-section (1), shall obtain a no objection certificate from the Controller before making any pucca construction or changing the nature, character and dimension of an existing structure on the land, irrespective of the area of the land. -- (6) The thika tenant holding directly under the State under sub-section ( ), shall be liable to pay rent to the State Government at such rate and in such manner as may be prescribed. Act, 2001. West Ben. Act (Chapter IL—Acquisition of lands comprised in thika tenancies and the rights of landlords in such lands.—Section 6.)
-
-**Citation candidates**
-
-- [[Statutes/west-bengal/1980-west-bengal-the-howrah-municipal-corporation-act-34e698e037-5b2906b43f01]]
 
 ## Provision 6
 
@@ -162,10 +153,6 @@ Explanation.—In this section, 'proceeding' means any proceeding drawn by a Con
 Provided that nothing contained in this section shall apply to any land under the control or possession of bank.
 Explanation.—For the purposes of this section, a bank is one as defined in section 2(e) of the Reserve Bank of India Act, 1934. of.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-
 ## Provision 16
 
 16. Restriction or exclusion of the Act by agreement.—Nothing in any contract between a thika tenant and a Bharatia made after the commencement of this Act shall take away, or limit, the rights of such tenant or Bharatia as provided for in this Act, and any contract which is made in contravention of, or which is inconsistent with, any of the provisions of this Act shall be void and without effect to the extent of such contravention or inconsistency, as the case may be.
@@ -209,10 +196,6 @@ Provided that no premises shall be entered under clause (a) or clause (b) withou
 (2) Without prejudice to the generality of the provisions of Chapter VII and Chapter VITIA of the West Bengal Land Reforms Act, 1955, the names of Bharatias and thika tenants, the right of every Bharatia in respect of the concerned tenant, the duration and incident of tenancies with area involved in' each case, rent payable by each thika tenant and each Bharatia, and the area occupied by each Bharatia shall be incorporated in such record-of-rights.
 (3) The State Government may, if it thinks fit, direct that such record-of-rights shall be revised or prepared only in respect of lands to which section 5 of this Act applies..
 (4) Notwithstanding anything contained in sub-section (5) of section 51 of the West Bengal Land Reforms Act, 1955, there shall be a separate khatian for each thika tenant or tenant of other lands holding directly under the State, but the lands owned by such thika tenant or tenant of other lands as a raiyat shall not be incorporated in such khatian.
-
-**Citation candidates**
-
-- [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818]]
 
 ## Provision 24
 

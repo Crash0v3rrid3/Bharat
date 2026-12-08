@@ -44,10 +44,6 @@ Explanation:- Water shall not cease to be "private water" within the meaning of 
 CHAPTER II
 PROTECTION OF FISH
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 3]]
-
 ## Provision 3
 
 3. Prohibition against destruction of fish by explosive.—No person shall use any dynamite or other explosive substance in any water with intent thereby to catch or destroy the fish therein.

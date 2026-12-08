@@ -11,12 +11,19 @@ Original: [[Statutes/chhattisgarh/2010-chhattisgarh-the-chhattisgarh-rajbhasha-c
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Hllflllc{~·~ ~ -,Ttt tt 0~ 6ll~Wjfm, it. m. -cmmt', ~ -'ffiqq_ ~========== 9€ \11 ~-PI~ ◊:nuf.:p:rq ( ~<I> ~ ) . ~J\.l -P I~ &-if~ ~ ~ Tfo-1. wn m. . ~~a:i v:ci ~ ~ cfi144i,<-1 ~ qi -. - -, ·:.,'";:4-:.:f.:.." '.,. Ji~,:,:<lft:-~. ~ ~ ,;,,4 ~ -.. · 31~ ~ ~ . _p.:;..:;_c,1·~.. ~-~ ~-. ~<; F: f~{.:'~.. r ~z:
+
 ## Provision 16
 
 16. -~ i • •• • ).—~.;~ ~ ~-~q;y-~~-~-~,lffilro
 18. {l~d;:~TT~l,~ ~~g4y.1 ciiBl. <ill~-+ ( ) ~alf! 3lf~ 1cg ( ~ 20 ~2010) WU a=i ~ cn -q-ri:qn 3ffi ~ ciiT "fl1TIJ mcm:n fcrrat«TT a:i ~. ~ ~ fua;"m cfiT'=! (1W ~ fi;:n:) ~ 3laro=t, 3-r-Jffur-i offl <!,Rna;,i ~. ~ o ffl ~. ~, i;ra;1'VR, ~ 111'.IT ~3 -TT -a;- lTI'tmf il 1hl1fP I~ 1 QI< ll..J f cfi '4TtlT cnT ~ ~ ~ ·~~ -~:-
 1. (1).•.
 (2) ~ ful<lTT ~ t?dh-111<; ~ ~ 'ITT711. I ' \ ( 3 ) ,i (<i) "3WlflT. ~ 3lf~ i. 3lf~ q;) tITTT 3 ~ a:rcrifu: TJfcra mtht~,~ <1'-if\{fl!U 1 . '3WIT1T;.,,.,· . I . l ( ii) '. I l .i
+
+## Provision 3
+
 3. ( 1 ) ~ WITT, ~ 3ifuf:ri:rq ii, ~ ~ cl,l Tfll ~ ~ ~ T~ ~ ~ mt! ~ ~ cfiT/11. . ( 2) 3TT<TTTI "Qcf> 31V-Tl\1' ii'~~~~~~ 3ffl ii, ~&re~ ~ ~ :_-; ( ) 'Cf<!'iJ fcITT:rl 'fl~. r<WlU ~ ~-< ) ~ mm ~ ~ o1ffeRI cm '3"Clma < ) ii.-,,Aforn ~..:!i·..l~i m ~ ~ -er, <IR ~&lm:-
 (en) >1'TTft=f f<cttf<-1~1 efl "Tm~; Tt~~Tf<llit; cm m·m ~ ~ ~ • ),I: •._\:: • • J' ~ -~~if,~-~. -31Uf~~~~1R~-¥r'-~ ~ ~-~~ fcITT:rr ~ q;'J ~ i i ~< fil gf<tdS'ffl ~ -. m ~Rm~.~ ~ ~ ~ ~ 3taim ~~-
 (4) • 3lut~q~qil~~~\fai'f~3Rmf'C!.ciw:rr~~mm.~fq;-a: ~-~ ~ ( ) wi:r mfl':l, ~-<ITT-~ 3'.ff~ ~ <ti..f 'cl fcn-w 3ifttf.#m. ~ if, 3TTffTTf 317?.Wl ~ ffl if,~-~ ~ IBQ. ~ ii..... . ' ( ) 3lf~:!:<{ 3Bi cf.4"Grf<~. ~ ~ 3TimlJ ~ ~ %n s{ t ~~ ~ ~ 'TT{ v:a Rr m i 'f~ffwn mfm:ft mm~ <ii ~ mcm.GRJ fcrml'-<;:/ -;;mi_. 'fl"R· ~ ~~.mm,". 3TPWl ~ TJo-! -q' ~ ~ f'.tfc@<l'I ~ fcrot1R ~ ~ llm{ in. 3TIWI ~ ~ <n q;14itr~r m m. :;t,l 7fil'TI. . ( ) f-ffertl 11m ~ '3nm um ~ w~ m·. ii, sm 31f~ ~-( ) ~ i i ~ <f;1 -:;nQTil n~ ~ tr,:r-n ~ ~<li'G il q;-q ~ ~ ~ -~ -~ ( 4 } 3WTT1l -a;~ "fl ~ 3 ~~@fun f.:rcK-:1 1TT, '7fT ~ ~ fu:t f-nra ~ fl m. <li'1"fl~21 ~~R<llll<TI aWTTT1cn1~~¥ITT~~1. ~ JrvrQ~-n ~ -rnir ~ '&i° ~ --o. ~ om-<:ffmi zj-q:; ~~it~~ it ~lffi m-:rr ~ -~ ~ 'I.TT ~ (S ) ("©) 3WWl GTU ~ ~ -rrt f<nm m ~ ~ mi:tfu ~ ~ <lil "'RRrn ~~ffn!_: ,'. ( 'Er) . ( 6) ~~~~if~~--m~-m~ ~~q;)<!>l<f~-~~qlfflq; ~~cm~--fttrri. ~ ~ fui:! _~ mf~. tl q;q ~ ~.o? K<rn ~ ~1:i if~;;;11ci>1fNi ~-3Tit:m -qr ~q, <ti14q1~l-~\•n. ~.:·... ( 'l:fic<f )...:
@@ -27,8 +34,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 19. ( 1 ) ~ 3lf~: ~ -~ Cffi,<611-lff.qd ~ ~ ~~~ iRT -m;rft_ ( ) ~m~ ~3 * @ - ~ 'T IB~~wn:af-r<lt!.r-rc);-~_~ i~~<-0~1~ ~ fcrm, ~ q'( & ~-• '... ' ~. ~ 2 ~ 2010 ~TT<WI.;{..~. ~o 10 ( ~ 20 B'l 2010) cF. a:iil~=i-"1 ~R ~ ~ mf~~ ~11.1 Sl<hl~ia ~ ";Jfi('!I ~rn~ ii;~ ~ -:rrG ~ n~ ~n<~ll:ttth, m. m. ( ) CHHATTTSGARII OF'FICIA L LANGUAGE COMMISSI ON ACT,
 CONTENTS Sections Title. I. Short title, extent and commencemen.
 2. Definiti_ons. + • ' • •••.. • ••;.,'!
+
+## Provision 4
+
 4. T. er ' m o. f offic. e an. d conditions of Service of Cha.irptr. ~ 'n a~d M. ember. ~ ..,, • •. ' • t::::{Z;!~ ~·> t:} '.i l f,.. -• 1 L · .. ·..:•::/r-!~.-..:~.--:.... __, :1_4. Powers and ·9.0:uC$ of Secretary.. Annual Report.':., · •l •: •:;:·~:.:t:1~:I~~:, ~/\!~·• ~
 16. Anoual Repo ! i:t ~ric f L -•. b ~!.,...:, l; i ~• d;. i: f:, ~•• e:•p~. o•. rt to:be laid. 1 ·17. Chairperson~,:Members and ~taff of Commiss.ion to be,public servants. ,,i:;o:~:·{;;;:;::;~lt~ om issiO,. •.;:r,{:,: }' s *e.J
+
+## Provision 18
+
 18. m Power-tg m ake rules·. + CHH,.:ffllS(~ARt l.ACT CHHATTISGAIHI OFFICI.-\L LANGUAGE COMMISSIO.N AC:r. 2010 An Ad to c<111stituk tlH: •·Chhatlis;;arh Oflicial Language Commission" with the ,bjcc:t to preserve, prC\:ail;111d dcvefoi> the state's tradition of ideas;1nd di.c complete or ,inguistic v.iricty of the state and to encourage tile tr:tdjtional language Chhatlisgarhi tit rough linguistic studics, rcsc"rch and documentation. creations and tr:1nslations, conscr v;ition, puhlic::itions, suggestions and recommendations. as also ·tow;irds pro111oting the use of the language in Govern merit. 8c ii !!O:lCted by th<.: Chhanisgarh Lcgislatun: in tit,.; Sixty lirst ycar or thi: Rcpuhlic o l Im.-:. as Coll<I\VS''.-Shorl 1itk. extent This Acr may he ~afk<l the Chha\tisgarh Orlici;,l Language Co1111nissioo Act, I. ·2010.,,..,,,•...
 (2) .into puhlication in It s(wll contc forcc_'(n~11_1·th,.;' d:111.: or i1s the Ofiici,'11 Gaz~lle. ;/~~:lit.{:.::. • .rn~;·,,,,., th.:: Chairper.s (}n:.·: ~ ·(I')
 (g) Th..: State Governnicn°i shall <.'on~litull":.hmly 1n bi.: known as 'Chha11i;g:irh O lfo;i.-il LL1ngu~gc c·o1111_11issi<m/lbhit;1sil:1 Ayo:; lO.cxcrcht:' the powers. or

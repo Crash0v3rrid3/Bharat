@@ -116,3 +116,7 @@ Provided that the owner or occupier of agriculture land in the areas covered und
 (a) the provisions of section 8 of the Telangana General Clauses Act, 1891 shall apply;
 (b) all the outstanding arrears from individuals/ institutions under the Andhra Pradesh Non-Agricultural Lands Assessment Act, 1963 as on the date of commencement of this Act shall be recovered under the provisions of the Telangana Revenue Recovery Act, 1864.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
+

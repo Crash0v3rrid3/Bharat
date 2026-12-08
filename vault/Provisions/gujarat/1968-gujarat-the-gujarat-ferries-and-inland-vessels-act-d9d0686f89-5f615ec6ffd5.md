@@ -122,10 +122,6 @@ Provided that the State Government may, by notification in the Official Gazette,
 17B. In this Act, "vessel" shall include anything made for the conveyance by water of human beings, animals or property.
 17C. Nothing in section 14A to 14G and 17A and 17B shall apply in respect of any vessel plying on sea or on tidal waters or in any major port, or in respect of any inland steam-vessel as defined in sub-section (1) of section 2 of the Inland Steam-vessels Act, 1917, or in respect of any vessel plying under a licence issued in exercise of the powers conferred by section 6 of the Indian Ports Act, 1908.
 
-**Citation candidates**
-
-- [[Statutes/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93]]
-
 ## Provision 18
 
 18. Short title.—This Act may be cited as the Bombay Ferries and Inland Vessels Act, 1868.

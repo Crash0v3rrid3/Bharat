@@ -53,73 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) (2) (3)
 1. !rnJ1lR "-I ~smJ11"{-{
 2. ~ft§lcl&cfi:ift!llcl&cfi
-3. cl&141<.'5 c.ftf-1 • cl\9141<.'5 mr~arn 4. ~~Jm"-mIRI ~"-m 5. 484 (11) u;w,~2931Tmr2~9 ~~-1-5/2008/38-~.-'lmf*~* ~ 348 *m (3) *~Jt~~<.fitaiftHl~-11 ~~ * « 1-5/2008 / 38-~, cfil ~ ~,n;1q~q f.~ ~ ~ ~ !l'fiffl fcfim ' f@T t. * « ~'ifte•i$ ~ ~;ni:r om ~.~~lljiiR, i. cftfffl, Raipur, the 29th August2009
-NOTIFICATION No. F-1-5/2008/38-2.- In exercise of the powers conferred by clause (a) of Rule 12 of the Chhattisgarh Private Universities ( Establishment and Operation) Rules, 2005, the State Government hereby makes the following-Regulation for Chhattisgarh Private Universities Regulatory Commission, namely:-REGULATION.
-CHAPTER - 1: PRELIMINARY
-1. Short Title and Commencement:- (a) These Regulations may be called the Chhattisgarh Private Universities Regulatory Commission ( Recruitment and conditions of service of officers and employ ees) Regulations, 2009; ·
-(b) It extends to the whole the State of Chhattisgarh;
-(c) It shall come into force on the date of its publication in the official gazette.
-2. Scope of Application:- Without prejudice to generality of the provisions contained in the Chhattisgarh Civil Services ( General Conditions of Service) Recruitment Rules, 1961, these rules shall apply -Sec~etary and every employees of Service.
-3. Definitions:- In these regulations,,unless the context otherwise requires:-
-(a) "Act" means the Chhattisgarh Private Universities ( Establi:1hmenl-and Operation)·Act, 2005;
-(b), "Appointing Authority "means the Appointing Autllority ·as specified in Schedule - Ill to (c ) "Commission " means the Regulatory Commission established under Section 36 of the Act; - (d) "Higher Education." means the Higher Education Department of the State of Chhattisgarh;
-(e) "Chairman "means the Chairman of the Commission;
-(f) " Member " means the Member of the Commission;
-(g) " Secretary " means the Secretary of the Commission;
-(h) "Year " means financial year ( 1st April to 31 st March); 484 (12) mfle•,ip~~, ~ 31:wrra 2009 · (i) " Existing Employee " means an employee of the Commission who is in the service of the Commission on the date of enforcement of this Regulation;
-(j) " Fresh Employee " means an employee recruited under the provisions of this Regulation;
-(k) "Words" and " Expressions " used but not defined in the Regulation shall carry the meaning as have been assigned to them In the Chhattisgarh Private Universities ( Establishment and Operation ) Act, 2005 and the Chhattisgarh Private Universities ( Establishment and Opera tion) Rules, 2005; (I) " Schedule " means the Schedule appended to these Regulation.
-CHAPTER - II: CATEGORISATION AND NUMBER OF POSTS (
-4. Categorization and strength of Officers and Employees:- (a) The number, and categories of officers and employees of the Commission shall be as specified in Schedule - I and II; ·(b)- Subject to the approval of the State Government, the Commission may from time to time, change, increase, reduce, abolish, or re-categorize the officers and employees specified iri Schedule 1 and II·;
-(c) The Commission may also appoint on contract basis, for any suitable period, Advisors and avail of the services of Consultants, to assist the Commission, on such remuneration and other terms and conditions as may be decided by the Commission.
-5. Filling up of the posts:- Nothing in sub-cla_use (a) of regulation 4 shall be construed as requiring the Commission to have the officers/employees serving in all ~he categories of posts at all times. ·
-CHAPTER - 111: PLACEMENT
-6. Placement of OfficerstEmployees:- (a) Subject to exigencies of service or availability of posts. an officer/employee may be placed in any post other than the post to which he has been appointed, depending on his qualification and suitability corresponding to his grade. However, the concerned officer/ employee shall have no right of regular service on that, i.e. the other post. He will have lien on the original post; . '. \
-(b). Any officer or employee may be required to hold more than one post for which no extra remuneration may be paid.
-CHAPTER-IV
-RECRUITMENT AND OTHER CONDITIONS OF SERVICE
-7. Mode of Appointment:- (a)The existing employees of the Commission will be deemed to have been appointed under the provisions of this Regulation;
-(b).The mode of appointment of fresh officer/ employee will be as follows:-
-(i) Direct recruitment;.
-(ii) Promotion; ·
-(iii) Deputation from he. State Government/ Higher Education Department / Govt. undertakings, and
-(iv) ·Contract
-(c) The method of recruitment of officers and employees shall be as specified in Part-A and Part -B of Schedule -II. ·
-(d) The appointing authority, disciplinary authority, appellate authority and reviewin~ authority in respect of officers and employees of the Commission, shall be as specified in Schedule - Ill.
-(e) The complete details of existing employees/ persons employed by the Commission P,rior to · commencement of this regulation 2009, are specified in Schedule - I.
-(f) The _qualification and experience required for various posts shall be as prescribed in Schedule. - IV. However, the Commission after recording reasons in writing, may relax the eligibility criteria for appointment, in respect of posts and persons, in appropriate cases.
-(g) All appointment shall be subject to verification of characterand antecedents as may be de ·. clded by the Commission from time to lime. '
-8. Constitution of Selection Committee:- (a) There shall be a Selection Committee to consider and recommend candidates for appointment by direct recruitment to the posts mentioned in Part -A of Schedule - II, C9nsisting of the following:- ·
-(i) Chairman of the Commission a~ its Chairman;
-(ii) Member of the Commission, and
-(iii) One or more experts/ specialists of the subjects to be nominated by the Commission as members; and (M Senior most officer of the Commission will be the Convenor of the Committee.
-(b) · There shall be a Selection Committee to consider and recommend candidates forappbintment by direct recruitment to the posts mentioned in Part - B of Schedule - II which shall consist of the following:- ·
-(i) · Senor most Member as its Chairman;
-(ii) · Secretary I Sr. Most Officer, and (ii!) Dy. Director as Member;
-(iv) Dy. Direc_::tor or any other officer nominated by the Chairman will be the convenor of the Committee.
-(c) (i) The recommendation of the Selection Committee shall be final and remain valid for · a period of 6 months or for~ longer period as may be decided by the Commission. . (ii) The Committee may in.suitable cases recommend higher pay than the pay which a post carries or at a higher stage in the pay scale of the post for consideration of the Committee.
-(d). The Commission may lay down the procedure to be followed by the Selection Com:11ittee.
-9. Age Limit:~ The age limit for direct recruitment to the posts of Jr. Accounts Officer, Assistant Pro grammer, S~ographer Grade- Ill, Accountant, Data Entry Operator, Steno Typist, Assistant Grade - Ill, Driver, Peon and simJlar categories of employees shall be as per the prevailing rules of the State Government. The age limit for other posts to be filled by direct recruitment may be decided by the Commission keeping in view the years of professional experience required for the post.
-10. Application:-The Commission may decide the number of vacancies to be filled by direct appoint rnent and may invite applications from candidates eligible for appointment through advertisement in news papers·or caUfor names of eligible candidates from Employment Exchange.
-11. Certificates:-The candidates for direct recruitment to any post in the Commission shall submit application alongwith the following documents:-( )
-(a) The evidence of possessing the requisite educational qualification and experience.
-(b) Certificate"of character and conduct from the educational institution last attended in case of first appointment or from the concerned Government / Public Sector Undertaking if he has served in these;
-(c) Certificate from the competent authority as per the' rules of the State Government, in ca:se. of candidates belonging to S.C., S.T., O.B.C., or any other reserved category.
-12. Processing of Applicat.ion:-After scrutiny, the Commission shall consider all the valid applications · and shall interview the short-listed candidates. The number of candidates to be called for interview may be decided taking into account the number of.vacancies for which recruitment is.being made. . Selection of Candidates:-The Selection Committee shall recommend the candidates in order of merit to the appointing authority.
-14. Appointment:- (a) All appointments shall be made on the basis of merit, as recommended by the Selection Committee;
-(b) Every candidate selected for appointment, having not been in the service of Government I Govt. undertaking, shall be appointed subject to their medical fitness to be certified by a · Medical Board as may be appointed by the Commission and character verification as per clause 7(f) mentioned above.
-15. Probation:- (a) All existing employees and direct' recruits shall be on probation for a period of two years from the date of _their appointment. ·
-(b) During the period of probation, the officers and employees shall be entitled for earned leave, extra-ordinary leave and medical leave at par with such provisions applicable to the officers and employees of the State Government of equivalent rank. However, the period of unautho rized abs.ence during the service shall not be included in the probation period.
-(c) If a direct recruit has not completed his period of probation to the satisfaction of the a Commission, the Commission may extend the period of probation upto maximum period of one year in one or more installments. If the performance, during the extended period also, is not found to be up to the mark, his services shall be liable for ten:nination.
-(d) The Commission may dispense with the services of a probationer after one month's notice.
-(e) If a person serving in the Government or in a Public Sector Undertaking is selected for appointment in· the Commission, he may be allowed to keep his lien on the post held just before joining, till confirmation in the Commission.
-16. Reservation of Vacancy:- Nothing these regulations shall affect the reservation of posts and relax ations in age limit, qualifications etc. required to be provided for ca('ldidates belonging to S.C., S:T.,
-0. B.C, or minority/ other categories of persons in accordance with the rules and orders issued by the State Government from time to time in this regard.
-17. Training:- (a) All officers and employees may be required to undergo such training or orientation course conducted in-house and/ or outside, as may be prescribed by the Commission.
-(b) Officers/ employees required to undergo training/orientation may be required to execute a bond to serve the Commission for such period as may be prescribed which shall not exceed 12 months for every one month of training subject to a maximum period o{ two years, after completing the training or course. 464-{JS)
-18. Promotion:- (a) The posts which may be filled by promotion and the cnannel of promotion is as given in Schedule - V;
-(b) All promotions shall be on the basis of merit assessed generally from performance as reflected in the confidential reports of the last five years. Selection of candidates for promotion shall be made _by the same Selectio_!l Committee as constituted in clause 8 of these regulations for the selection of direct recruits.
-19. Retirement:- Officers/ employees shall retire from the service of the Commission on attaining the age of superannuation ln accordance with the prevailing rules of the State Government.
 
 ## Provision 20
 
@@ -185,10 +118,4 @@ POSTS WHICH MAY BE FILLED BY PROMOTION AND CHANNEL OF PROMOTION Sf.No. Promotion
 (1) (2) (3) (4)
 1. Programmer Assistant Programmer 5 Years
 2. Stenographer', Grade I Stenographer, Grade Ill 5 Years \
-
-## Provision 3
-
-3. i,-,\. '\.,1, ' ~.—Accountant.Grade I Accountant 5 Years ' ,' '
-4. Asst. Programmer Data Entry O~erator 5 Years
-5. Assistant.Grade II Assistant.Grade Ill 5 Years
 

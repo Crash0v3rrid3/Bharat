@@ -11,6 +11,31 @@ Original: [[Statutes/central/2012-the-salary-allowances-and-the-other-terms-and-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.- In these rules, unless the context otherwise requires,-
+(a) "Act" means the Information Technology Act, 2000 (21 of 2000); ti<*9 GX/13-3-
+(b) "Director General" means the Director General appointed under sub-section
+(2) of section 70B of the Act;
+(c) "ICERT" means Indian Computer Emergency Response Team notified under sub-section (1) of section 70B of the Act.
+
+## Provision 3
+
+3. Educational qualifications and experience.- No person shall be appointed as a Director General unless he has,-
+(i) (a) Doctprate in Science/Engineering and fifteen years' experience out of which five years should be at senior management level in Information Technology (IT) or related sectors; or
+(b) Master's Degree in Science or Engineering or Technology and eighteen years' experience out of which five years should be at senior mahagement level in Information Technology (IT) or related sectors; or (c ) Bachelor's Degree in Engineering or Technology and twenty years' experience out of which five years should be at senior management level in Information Technology (IT) or related sectors; and
+(ii) a minimum of two years' experience in the area of cyber security, guiding teams in handling cyber security incidents, interface with information security auditors and other security agencies.
+
+## Provision 4
+
+4. Terms and conditions of service of the Director General.- The Director General shall hold office for a period of five years, and shall be eligible for re-appointment:
+Provided that no person shall hold office beyond the age of 65 years.
+
+## Provision 5
+
+5. Pay and allowances.- The Director General shall be paid the pay and allowances as admissible to an Additional Secretary to the Government of India including all the benefits that an Additional Secretary is entitled to:
+Provided that the pay and allowances of such a Director General shall be reduced by gross amount of pension and pension equivalent of gratuity or employer's contribution to the Contributory Provident Fund or any other form of retirement benefits, if any, drawn by him.
+
 ## Provision 6
 
 6. Provident Fund.— The Director General, Indian Computer Emergency Response Team shall be governed by the provision of the Contributory Provident Fund (India) Rules, 1962 and is not entitled to subscribe under General Provident Fund.

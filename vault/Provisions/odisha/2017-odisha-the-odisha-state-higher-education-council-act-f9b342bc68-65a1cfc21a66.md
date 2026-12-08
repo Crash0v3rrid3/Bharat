@@ -175,10 +175,6 @@ MISCELLANEOUS
 
 16. Chairperson, Vice- Chairperson, Members, Officers and other employees of the of 1860. Council to be public servant.—The Chairperson, Vice-Chairperson, Members, Officers and other employees of the Council shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 17
 
 17. Protection of action taken in good faith.—No suit, prosecution or other legal proceedings shall lie against the Chairperson, Vice-Chairperson, Members, Officers and other employees of the Council for anything which is in good faith done or intended to be done under this Act.

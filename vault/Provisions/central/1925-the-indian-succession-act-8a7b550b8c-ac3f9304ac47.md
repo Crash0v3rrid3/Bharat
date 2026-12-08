@@ -2065,10 +2065,6 @@ Provided that nothing contained in this section shall be deemed to prevent the g
 (2) If the petition contains any averment which the person verifying it knows or believes to be false, or does not believe to be true, that person shall be deemed to have committed an offence under section 198 of the Indian Penal Code, 1860 (45 of 1860).
 (3) Application for such a certificate may be made in respect of any debt or debts due to the deceased creditor or in respect of portions thereof.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 373
 
 373. Procedure on application.—(1) If the District Judge is satisfied that there is ground for entertaining the application, he shall fix a day for the hearing thereof and cause notice of the application and of the day fixed for the hearing—

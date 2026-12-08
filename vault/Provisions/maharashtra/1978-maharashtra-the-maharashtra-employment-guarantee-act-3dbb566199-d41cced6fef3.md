@@ -175,10 +175,6 @@ Provided that, if, in the opinion of State Government, it is necessary to provid
 26. Provisions for regular inspection and supervision of works by quality control teams to ensure proper quality of work as well as to ensure that the total wages paid for the completion of the work is as per the quality and quantity of work done.
 27. The State Government shall take steps to organize, either through its own machinery or working with Civil Society Organisations, the workers into formal groups or labour collectives to improve their participation in implementation and to ensure provision of entitlements provided under the Act. Maharashtra Employment Guarantee Act, 1977 27
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 4]]
-
 ## Provision 28
 
 28. Establish an effective grievance redressal mechanism consisting of,—

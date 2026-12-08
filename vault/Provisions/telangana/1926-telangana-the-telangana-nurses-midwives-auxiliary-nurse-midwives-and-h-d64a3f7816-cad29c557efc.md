@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) No subsidy shall be paid by the State Government or by a local authority to any medical practitioner who employs a person who is not registered under this Act;
 Provided that in the case of the territories specified in the section 3 of the Andhra Pradesh Reorganisation Act, 2014, the provision of sub-section (2) shall apply after the expiration of one year from the commencement of the Andhra Pradesh Nurses, Midwives, Auxiliary Nursing-Midwives and Health Vistors Act, 1926 and Rules (Telangana Adaptation Order, 2015).
 
-**Citation candidates**
-
-- [[Provisions/central/2014-the-andhra-pradesh-reorganisation-act-28bd88bfc5-5d2b42b7919c#Provision 3]]
-
 ## Provision 11
 
 11. Rules by the State Government.—(1) The State Government may, after previous publication, make rules to carry out all or any of the purposes of this Act not inconsistent therewith.

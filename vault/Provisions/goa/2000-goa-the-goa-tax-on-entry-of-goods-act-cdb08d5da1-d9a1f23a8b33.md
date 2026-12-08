@@ -137,10 +137,6 @@ Provided that every dealer who is a manufacturer who brings or causes to be brou
 (3) No dealer who is already registered under the Goa Value Added Tax Act, 2005 (Goa Act 9 of 2005), shall be required to pay registration or renewal fee under this Act.
 (4) Nothing contained in this section shall apply to any State Government or the Central Government.
 
-**Citation candidates**
-
-- [[Statutes/goa/2005-goa-the-goa-value-added-tax-act-68b1fc47b5-5c422d598a41]]
-
 ## Provision 8A
 
 8A. Provision for registration, returns, payment of tax, assessment, levy of penalty, etc., for transporters of goods.— (1) Every transporter who transports the goods for delivery into the local area and liable to pay tax under this Act shall get himself registered under this Act in the manner as may be prescribed. (2) The provisions as regards to returns, payment of tax, assessment, re-assessment, levy of penalty, appeals, review, revision, recovery, etc., specified in the Act for a dealer shall mutatis mutandis be applicable to the transporter..
@@ -427,10 +423,6 @@ Provided further that accounts, registers, records and other documents so seized
 (9) Where such officer or other officer to whom the matter is referred, upon such verification is of the opinion that there is a non-compliance with sub-section (2), punishable under sub-section (4), he may, proceed against such goods in the custody of the carrier, or the person-in-charge of vehicle or the godown in accordance with sub-section (4) of this section.
 (10) Where the officer-in-charge of the check post or any empowered officer has issued a notice for contravention of any of the provisions of this section, further proceedings in pursuance to such notice may, subject to such conditions and in such manner as may be prescribed, be continued by any other officer empowered by the Commissioner in this behalf, from the stage at which it is pending.
 
-**Citation candidates**
-
-- [[Statutes/goa/2005-goa-the-goa-value-added-tax-act-68b1fc47b5-5c422d598a41]]
-
 ## Provision 38
 
 38. Transit of goods by road through the State and issue of transit pass.— (1) When a vehicle coming from any place outside the State and bound for any other place outside the State and carrying goods taxable under this Act, passes through the State, the driver or any other person-in-charge of such vehicle shall furnish the necessary information and obtain a transit pass in duplicate containing such particulars as may be prescribed from the officer-in-charge of the first check post or barrier after his entry into the State.
@@ -507,10 +499,6 @@ Provided that before issuing any direction for payment of penalty under this sub
 Explanation.— (1) For the purposes of this section, the expression ―export out of the territory of India" shall have the meaning assigned to it under the provisions of sub- section
 (1) of section 5 of the Central Sales Tax Act, 1956 (Central Act 74 of 1956).
 (2) The burden of proving that any goods were sold in the course of export out of the territory of India shall be on the registered dealer.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 49
 

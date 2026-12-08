@@ -167,10 +167,7 @@ Provided that such price shall not be lower than the amount determined by applyi
 
 **Citation candidates**
 
-- [[Provisions/central/1951-the-state-financial-corporations-act-eaa5ab60a4-76d2e99ae23e#Provision 46]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 31]]
-- [[Provisions/central/2018-the-fugitive-economic-offenders-act-caa8676713-60c6468854b4#Provision 12]]
+- [[Additional Documents/rules/central/131d2aeda58e6ad4-2f2daddd1e9a]]
 
 ## Provision 9
 
@@ -199,10 +196,6 @@ Provided that in case the requisite compliance is not made by such date, the acq
 (b) the average of the weekly high and low of the closing prices of such securities quoted on the stock exchange during the two weeks preceding the relevant date; and
 (c) the volume-weighted average market price for a period of sixty trading days preceding the date of the public announcement, as traded on the stock exchange where the maximum volume of trading in the shares of the company whose securities are being offered as consideration, are recorded during the six-month period prior to relevant date and the ratio of exchange of shares shall be duly certified by an independent merchant banker (other than the manager to the open offer) or an independent chartered accountant having a minimum experience of ten years.
 Explanation.— For the purposes of this sub-regulation, the “relevant date” shall be the thirtieth day prior to the date on which the meeting of shareholders is held to consider the proposed issue of shares under sub-section (1A) of Section 81 of the Companies Act, 2013 (18 of 2013). General exemptions.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 81]]
 
 ## Provision 10
 
@@ -322,11 +315,8 @@ Explanation.— It is clarified that in the event the acquirer does not succeed 
 
 **Citation candidates**
 
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 106]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 247]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 47]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 68]]
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 31]]
+- [[Additional Documents/rules/central/248e22b0bc7130ed-3e4de783c817]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 18]]
 
 ## Provision 15
 

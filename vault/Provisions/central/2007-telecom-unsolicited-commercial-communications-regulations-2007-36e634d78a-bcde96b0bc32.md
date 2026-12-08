@@ -87,28 +87,55 @@ NOTIFICATION New Delhi, the 17th March, 2008 No. 15-2/2008-RE.------------------
 6. After Chapter IV of the principal regulations, the following Chapter shall be inserted, namely:-“CHAPTER IVA
 INQUIRY AND PROVISION FOR FINANCIAL DISINCENTIVE FOR SENDING
 UNSOLICITED COMMERCIAL COMMUNICATIONS
+
+## Provision 17A
+
 17A. Consequences for failure of service providers to stop unsolicited commercial communications.------If any service provider contravenes the provisions of regulation 15 or regulation 16 or regulation 17, it shall, without prejudice to the terms and conditions of its licence or any penalty which may be imposed under its licence, or provisions contained in clause (b) of sub-regulation (3) of regulation 16 or the provisions of the Act or rules or regulations or orders made, or, directions issued, thereunder, be liable to pay an amount, by way of financial disincentive, not exceeding five thousand rupees and in case of second or subsequent such contravention, to pay an amount not exceeding twenty thousand rupees for each such contravention, as the Authority may, by Order under regulation 17H, direct.
+
+## Provision 17B
+
 17B. Factors to be taken into account by the Authority for deciding the amount of financial disincentive.---While deciding the amount of financial disincentive under regulation 17A, the Authority shall have due regard to the extent of inconvenience caused to the consumer and the repetitive nature of non-compliance of the provisions of regulation 15 or regulation 16 or regulation 17, as the case may be, by the service provider.
+
+## Provision 17C
+
 17C. Power of Authority to order inquiry.-----Where the Authority or the Chairperson, (hereinafter referred to as "appointing authority") has reasonable ground to believe that any service provider has contravened the provisions of regulation 15 or regulation 16 or regulation 17, it may, by order in writing, direct the inquiry committee to inquire into the contravention of the provisions of regulation 15 or regulation 16 or regulation 17, as the case may be and as may be specified by the appointing authority, and, to report thereon to the Authority.
+
+## Provision 17D
+
 17D. Composition of inquiry committee.------- (1) The inquiry committee, for the purpose of holding inquiry as referred to in regulation 17C,shall consist of three officers not below the rank of Advisor in the Authority comprising of,---
 (a) one representative from the Regulatory Enforcement Division in the Authority;
 (b) one representative from the Legal Division in the Authority;
 (c) one representative from any other Division in the Authority, as may be nominated by the appointing authority:
 Provided that an Advisor in the Authority, dealing with the case being inquired into, or, directed to be inquired into, shall not be nominated by the appointing authority as member of the inquiry committee in that case.
 (2) If, for reasons other than temporary absence, any vacancy occurs in the office of any member of the inquiry committee, then, the appointing authority shall nominate another officer not below the rank of Advisor in the Authority to fill the vacancy and the proceedings may be continued before the inquiry committee from the stage at which the vacancy is filled by such nomination.
+
+## Provision 17E
+
 17E. Procedure for holding inquiry for determining contravention of the provisions of regulation 15 or regulation 16 or regulation 17.----(1) In holding an inquiry for the purpose of determining contravention of the provisions of regulation 15 or regulation 16 or regulation 17, the inquiry committee shall, in the first instance, issue a notice to the concerned service provider requiring him to show cause within such period as may be specified in the notice (being not less than fourteen days from the date of service thereof).
 (2) Every notice, under sub-regulation (1) to any service provider referred to in that sub-regulation, shall indicate the details of contravention of the provisions of regulation 15 or regulation 16 or regulation 17, as the case may be, alleged to have been made by it.
 (3) If, after considering the cause, if any, shown by such service provider, the inquiry committee is of the opinion that the concerned service provider should be heard in person, it shall issue a notice fixing a date for the appearance of that service provider through his authorised representative.
 (4) The inquiry committee shall give an opportunity to the concerned service provider referred to in sub-regulation (1) to produce such documents or other material as it may consider relevant to the inquiry.
 (5) If an authorised representative of any service provider fails, neglects or refuses to appear as required by sub-regulation (3) before the inquiry committee, it may proceed with the inquiry in the absence of such authorised representative after recording the reasons for doing so.
+
+## Provision 17F
+
 17F. Report of inquiry committee.----(1) After the conclusion of the inquiry under regulation 17E, the inquiry committee shall prepare a report indicating whether the service provider referred to in regulation 17C has contravened the provisions of regulation 15 or regulation 16 or regulation 17, as the case may be, and submit such report to the Authority.
 (2) Every report made under sub-regulation (1) shall specify the provisions of regulation 15 or regulation 16 or regulation 17, which has been contravened and shall contain brief reasons for such conclusion and such report shall be dated and signed by all the members of the inquiry committee.
+
+## Provision 17G
+
 17G. Service of notices.---The notices referred to in sub-regulations (1) and (3) of regulation 17E shall be served on the concerned service provider in the following manner, that is to say,-
 (a) by delivering or tendering it to that service provider or his duly authorised representative; or
 (b) by sending it to the concerned service provider by registered post with acknowledgement due to the address of its place of business or at its registered office.
+
+## Provision 17H
+
 17H. Order for payment of amount by way of financial disincentive by Authority on report of inquiry committee.----- (1) The Authority may, after considering the report of the inquiry committee, by order, direct the service provider, which violated the provisions of regulation 15 or regulation 16 or regulation 17, as the case may be, to pay such amount, subject to the provisions of regulation 17A, by way of financial disincentive, as may be specified in the order:
 Provided that no order for payment of any amount by way of financial disincentive shall be made by the Authority unless the concerned service provider had been given a reasonable opportunity of representing against the findings in the report of the inquiry committee.
 (2) The Authority shall be guided by the principles of natural justice for the purposes of making an order for payment of any amount, by way of financial disincentive, under these regulations.
+
+## Provision 17I
+
 17I. Deposit of amount payable by way of financial disincentive under these regulations.--The amount payable by way of financial disincentive under these regulations shall be remitted to such head of account as may be mentioned in the order for payment of such amount under these regulations.”.
 7. In the Form of undertaking annexed to the principal regulations, in item (c), for the words “This is a commercial message, if you do not want to receive further messages, please register with your service provider’s Do Not Call List”, the letters and words “Pls speak to your operator if U do not want commercial msgs’’ shall be substituted. (R.K. Arnold) Secretary Note.1.— The principal regulations were published in the Gazette of India, Extraordinary, Part III, Section 4 vide notification number No. 101--- 60/2006-MN dated the 5th June, 2007. Note.2.--The Explanatory Memorandum explains the objects and reasons of the Telecom Unsolicited Commercial Communications(Amendment) Regulations, 2007.
 EXPLANATORY MEMORANDUM Background: The Telecom Regulatory Authority of India (the Authority) had made the “Telecom Unsolicited Commercial Communications Regulation, 2007 (4 of 2007)” on the 5th June, 2007 for curbing the unwanted telemarketing calls and thereby reduce the nuisance and inconvenience to the subscribers of basic telephone or cellular mobile telephone services from the unsolicited tele-marketing calls/messages.
@@ -175,9 +202,4 @@ THE TELECOM UNSOLICITED COMMERCIAL COMMUNICATIONS (SECOND AMENDMENT) REGULATIONS
 16. While the forwarding of the complaints by a service provider beyond the period of seven days as specified in the said regulation is a violation of the said sub-regulation, the same cannot be allowed to be taken as an excuse for not taking action on such complaints by the Originating Access Provider. Therefore, there is need to incorporate suitable provisions mandating that even in case of complaints forwarded after the expiry of the period of seven days as specified, the Originating Access Provider shall take action in terms of the provisions of sub-regulations (3) and (4) of regulation 16 so as to ensure that no complaint which has been made to a service provider is accordance with sub-regulation (1) goes unredressed.
 4. During the course of monitoring of implementation of the principal regulations, it has been observed by the Authority that there is also a need to specify time limits for handling complaints by the Originating Access Provider or the service provider (in case such service provider itself is the Originating Access Provider) and for communication of the result of investigation and the action taken on the basis of the complaint to the subscriber who made the complaint. Accordingly, suitable provisions have been incorporated in the present amendment to the principal regulations providing for time limits to be specified by the Authority under a direction under section 13 of the TRAI Act, 1997 for these purposes.
 5. Further, it has been brought to the notice of the Authority that requirement of forwarding of call detail records (CDR) is acting as hindrance to the timely forwarding of complaints and that the insistence of some of the service providers on the forwarding of call detail records before accepting UCC complaints, results in a situation where timely redressal of the complaints becomes difficult. In view of this, clause (c) of sub-regulation (2) has been suitably modified removing the mandatory requirement of sending/forwarding CDRs with each and every forwarding complaint and mandating the forwarding of details of the complaint including the date of lodging of the complaint and the particulars of the unsolicited commercial communication as furnished by the complainant under sub-regulation (1) and other relevant information and documents in respect of the complaint to the Originating Access Provider along with the complaint. However, the present amendment mandates the service provider and the Originating Access Provider to maintain the records of the complaints and their redressal which would obviously include relevant call detail records.
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 11]]
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14A]]
 

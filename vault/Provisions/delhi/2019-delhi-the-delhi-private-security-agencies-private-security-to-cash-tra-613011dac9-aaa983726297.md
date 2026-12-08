@@ -28,6 +28,9 @@ Explanation – For the purposes of this clause, “Bank card” includes credit
 (e) “private security” or “private security agency” shall have the same meaning as assigned to it in clause (f) or clause (g) of section 2 of the Act;
 (f) “Schedule” means a Schedule appended to these rules.
 (g) “DPSA (R) Rules-2009” means the Delhi Private Security Agencies (Regulation) Rules-2009.
+
+## Provision 3
+
 3. Private Security for cash transportation activities, etc.-
 (1) No private security shall be provided by the private security agency for cash transportation activities unless he holds a license under the Delhi Private Security Agencies (Regulation) Rules-2009 & PSARAct-2005.
 (2) For the purpose of providing private security for cash transportation activities, a contract may be entered into between,- (a) a private security agency holding a license under the Act and the bank concerned; or

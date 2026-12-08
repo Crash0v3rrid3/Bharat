@@ -48,11 +48,6 @@ Explanation.— For the purpose of this clause—
 (r) “title holder” means a person or his successors in interest who were conferred or given the title by the erstwhile Portuguese Government/regime;
 (s) “Tribunal” means the Administrative Tribunal constituted under the Goa Administrative Tribunal Act, 1965 (Act No. 6 of 1965).
 
-**Citation candidates**
-
-- [[Provisions/goa/1964-goa-the-goa-daman-and-diu-agricultural-tenancy-act-381d05e5a4-99add70f0358#Provision 2]]
-- [[Statutes/goa/1976-goa-the-goa-daman-and-diu-mundkars-protection-from-eviction-act-1e19c2d4f2-90815e609917]]
-
 ## Provision 3
 
 3. Abolition of proprietary and other rights.— (1) Notwithstanding anything to the contrary contained in any Usage, Settlement, Contract, Grant, Sanad, order or any other instrument, or order, Judgment or Decree of any Court or Notification or any law for the time being in force, and save as the Alvara granted under the Decree No. 3602 dated 24-11-1917 and land granted under the Code, on and from the appointed date —

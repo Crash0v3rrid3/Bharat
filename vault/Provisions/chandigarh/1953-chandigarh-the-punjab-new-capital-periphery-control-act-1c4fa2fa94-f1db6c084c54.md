@@ -30,10 +30,6 @@ CONTROL
 (6) “road” means a metalled or unmetalled road, whether a throughfare or not, accessible to the public and maintained by the State Government or by a local authority; and
 (7) the expression “to erect or re-erect any building” has the same meaning as is assigned to it in clause (5) of section 3 of the Punjab Municipal Act, 1911 (Act No. 3 of 1911).
 
-**Citation candidates**
-
-- [[Statutes/punjab/1911-punjab-the-punjab-municipal-act-22db1f5392-d986c4c800b6]]
-
 ## Provision 3
 
 3. Declaration of controlled area.—(1) The State Government may by notification in the Official Gazette declare the whole or any part of the area to which this Act extends to be a controlled area for the purposes of this Act.

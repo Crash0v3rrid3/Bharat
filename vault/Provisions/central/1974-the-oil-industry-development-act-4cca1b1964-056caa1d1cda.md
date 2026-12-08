@@ -138,10 +138,6 @@ Provided further that unless the Board intimates the court that it will not appe
 (13) Nothing in this section shall be construed, where proceedings for liquidation or in insolvency in respect of the oil industrial concern or other person have commenced before an application is made under sub-section (1) as giving to the Board any preference over the other creditors of the concern or other person not conferred on it by any other law.
 (14) For the removal of doubts, it is hereby declared that any court competent to grant an ad interim injunction under this section shall also have the power to appoint a receiver and to exercise all other powers incidental thereto.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 69]]
-
 ## Provision 10
 
 10. Power of Board to appoint Directors of oil industrial concern.—When the management of an oil industrial concern is taken over by the Board, the Board may, by order notified in the Official Gazette, appoint as many persons as it thinks fit to be the Directors of that concern and nothing in the Companies Act, 1956 (1 of 1956) or in any law or instrument relating to the concern, in so far as it makes, in relation to a Director, any provision for the holding of any share qualification, age limit, restrictions on the number of directorships, retirement by rotation or removal from office shall apply to any Director appointed by the Board under this section.

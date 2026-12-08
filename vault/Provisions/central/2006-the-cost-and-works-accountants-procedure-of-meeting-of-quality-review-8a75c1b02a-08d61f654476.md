@@ -11,6 +11,66 @@ Original: [[Statutes/central/2006-the-cost-and-works-accountants-procedure-of-me
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions. -
+(l) In these Rules; unless the context otherwise requires,
+(a) ‘‘Act’’ means the Cost and Works Accountants Act, 1959;
+(b) ‘‘Board’’ means the Quality Review Board formed under sub-section (1) of Section 29A of the Act;
+(c) ‘‘Council’’ means the Council constituted under Section 9 of the Act;
+(d) ‘‘Institute’’ mean the Institute of Cost Accountants of India set up under the Act.
+(2) Words and expressions used but not defined in these Rules and defined in the Act shall have the same meaning as assigned to them in the Act.
+
+## Provision 3
+
+3. Procedure for Meetings of the Board.-
+(1) All meetings of the Board shall, ordinarily, be held at the headquarters of the Institute.
+(2) The date and time of any meeting shall be fixed by the Chairperson;
+Provided that a notice of not less than 15 days before the scheduled date of every such meeting shall be given by the Chairperson or any person so authorised by him to the other members of the Board:
+Provided further that.the Chairperson, for reasons to be recorded in writing, may call for a meeting at a shorter notice:
+Provided also that not more than six months shall elapse between any two meetings.
+(3) The quorum for transaction of any business at a meeting of the Board shall be of three members, of which at least one must be nominated by the Central Government under Sub-section (3) of Section 29A of the Act.
+(4) The Chairperson shall chair all the meetings of the Board:
+Provided that in the absence of Chairperson, the members shall elect any of the members present on the day of the meeting to chair the meeting.
+(5) All questions which come up before any meeting of the Board shall be decided by a majority of the member present and voting, and in the event of an equality of votes, the Chairperson or in his absence, the member presiding, shall have a sccond or casting vote.
+
+## Provision 4
+
+4. Transaction of Business. - The business of the Board shall ordinarily be transacted at a meeting of the Board.
+
+## Provision 5
+
+5. Agenda for the Board meeting. -
+(1) The agenda for a meeting of the Board shall be decided by the Chairperson,
+(2) Any matter referred to it by the Central Government or the Council shall be included in the agenda for the meeting of the Board within time limits specified; if any, in such a reference.
+(3) The Chairperson may, in appropriate cases, circulate the agenda note and related papers on any issue among members of the Board for resolution by circulation.
+Provided that if three members of the Board require that any question be decided at a meeting, the Chairperson shall withdraw the papers from circulation and have the question determined at a meeting of the Board.
+(4) A decision taken by the circulation of the papers shall be communicated to all the members and shall be noted at the next meeting of the Board.
+
+## Provision 6
+
+6. Procedures to be followed by the Board.- In the discharge of its functions, the Board may:
+(a) on its own or through any specialized arrangement set up under the Institute, evaluate and review the quality of work and services provided by the members of the Institute in such manner as it may decide;
+(2) lay down the procedure of evaluation criteria to evaluate various services being provided by the members of the Institute and to select, in such manner and form as it may decide, the individuals and firms rendering such services for review;
+(c) call for information from the Institute, the Council or its Committees, members, clients of members or other persons or organisations in such form and manner as it may decide, and may also give a hearing to them;
+Provided that where the Board does not receive the information called for by it from any Member of the Institute, the Board may request the Institute to obtain the information from such Member and furnish the same to the Board:
+Provided further that where the Board does not receive the information called for by it from any company registered under the Companies Act, 1956 (1 of 1956), the Board may request the Central Government, the Ministry of Corporate Affairs for assistance in obtaining the Information.
+(d) invite experts to provide expert/technical advice or opinion or analysis or any matter or issue which the Board may feel relevant for the purpose of assessing the quality of work and services offered by the members of the Institute;
+(e) make recommendations to the Council to guide the members of the Institute to improve their professional competence and qualifications, quality of work and services offered and adherence to various statutory and other regulatory requirements and other matters related thereto.
+
+## Provision 7
+
+7. Assistance to the Board. - The Institute shall set up a specialised technical unit to -
+(a) provide secretarial assistance, as required, to the Board in the discharge of its functions;
+(b) to assist the Board in carrying out review of quality of services provided by the Members.
+
+## Provision 8
+
+8. Terms and conditions of service of the Chairperson and Members of the Board.-
+(1) The tenure of the Chairperson and Members of the Board other than the Members nominated by the Central Government shall be four years.
+(2) The Chairperson and other members of the Board shall be part time members.
+(3) No Chairperson or member of the Board shall be removed or withdrawn except as provided under Rule 10.
+
 ## Provision 9
 
 9. Travelling and other allowances.—(1) The Chairperson and other Members of the Board, while on tour, shall be entitled to travel as per the following category, namely: ‘‘(A) By Air
@@ -21,6 +81,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) The Chairperson and other Members of the Board who are Government servants whose place of residence is the same as the venue of the meeting, for local travels undertaken in connection with the Board functions, shall be provided local conveyance or shall be reimbursed the actual conveyance expenses incurred for travel by taxi including air-conditioned cab and in case they use their own car, rupees ten per kilometer.
 (iv) The Chairperson and other Members of the Board who are Government servants shall be entitled to daily allowances as admissible to them in their official capacity as per Central Civil Services (Revised Pay), Rules, 2008.
 (v) The experts invited by the Board under rule 6, shall be entitled to travel by economy class if travelling by air and by AC first class if travelling by train and shall be entitled to allowances as specified under item (ii) of sub-rule (2) and they may also be paid fees as may be determined by the Chairperson which shall not exceed five thousand rupees, for advice on each matter referred to them.
+
+## Provision 10
+
 10. Resignation, Removal and filling up of casual vacancy.-
 (l) The Chairperson and each Member of the Board shall cease to remain the Chairperson or Member, as the case may be, in case of his resignation or removal.
 (2) The Chairperson or a Member of the Board may resign his office by a notice in writing under his hand addressed to the Central Government which shall he effective from the date of resignation.
@@ -31,5 +94,8 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) he, in the opinion of the Central Government, is unable to discharge his function or perform his duties; or
 (e) he has been held guilty by any civil or criminal court for an offence which is punishable with imprisonment for a term exceeding six months.
 (4) A casual vacancy in the Board shall be filled by the Central Government, from out of the category in which such vacancy occurs.
+
+## Provision 11
+
 11. Residuary provision. - Matters relating to the terms and conditions of services and allowances of the Chairperson and other members of the Board, the place of meetings and the procedure to be adopted in meetings of the Board; with respect to which no express provisions has been made in these rules shall be referred in each case to the Central Government for its decision and the decision of the Central Government thereon shall be binding on the Board, the Chairperson and other members.
 

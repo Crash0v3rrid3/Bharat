@@ -84,10 +84,6 @@ Provided that if the land has not been assessed the amount of compensation shall
 Explanation.— for the purposes of this section the “market value” shall mean the value as estimated in accordance with the provisions of sub-section (1) of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894) in so far as the said provisions may be applicable.
 (2) Every award made under sub-section (1) shall be in the form prescribed in section 26 of the Land Acquisition Act, 1894 (I of 1894), and the provisions of the said Act shall, so far as may be, apply to the making of such award.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 11
 
 11. Appeal against Collector’s award.— An appeal shall lie against an award of the Collector to the Maharashtra Revenue Tribunal constituted under the Bombay Revenue Tribunal Act, 1957 (Bom. XXXI of 1958), notwithstanding anything contained in the said Act.
@@ -127,10 +123,6 @@ Explanation.— for the purposes of this section the “market value” shall me
 (3) An appeal shall lie from the said award to the Maharashtra Revenue Tribunal.
 (4) The provisions of sections 10 to 16 (both inclusive) shall, so far as may be, apply to the proceedings in respect of such award or appeal, as the case may be.
 (5) Nothing in this section shall entitle any person to compensation on the ground that any inam village or inam land which has wholly or partially exempt from the payment of land revenue has been under the provisions of this Act made subject to the payment of full assessment in accordance with the provisions of the Code.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 17A
 

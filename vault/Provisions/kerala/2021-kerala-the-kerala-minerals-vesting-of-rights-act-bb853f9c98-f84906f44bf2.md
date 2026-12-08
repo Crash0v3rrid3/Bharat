@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) “prescribed” means prescribed by rules made under this Act;
 (d) “State” means the State of Kerala.
 
-**Citation candidates**
-
-- [[Statutes/central/1957-the-mines-and-minerals-development-and-regulation-act-426fe92f41-9e49bcbc06f3]]
-
 ## Provision 3
 
 3. Vesting of minerals.—Notwithstanding anything contained in any other law or in any judgment or decree or order of any court or proclamation, all rights in the minerals in the soil and subsoil of all lands of whatsoever ownership or tenure shall stand vested in and shall be subject to the control of the Government from the date of commencement of this Act.

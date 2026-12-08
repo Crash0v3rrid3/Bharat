@@ -11,6 +11,57 @@ Original: [[Statutes/central/2017-bureau-of-energy-efficiency-particulars-and-ma
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1)These regulations may be called the Bureau of Energy Efficiency (Particulars and Manner of their Display on Labels of Room Air Conditioners) Regulations, 2017.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 3
+
+3. Particulars to be displayed on the labels. - (1) On every room air conditioner, the following particulars shall be displayed on its label, namely:-
+(a) the logo of the Bureau of Energy Efficiency;
+(b) the appliance or type of air conditioner;
+(c) the name of manufacturer or importer and brand;
+(d) the model and year of manufacturing or import;
+(e) cooling capacity (hundred per cent.) in Watts;
+(f) cooling capacity (fifty per cent.) in Watts;
+(g) electricity consumption in units per year;
+(h) variable speed compressor;
+(i) heat pump;
+(j) Indian seasonal energy efficiency ratio;
+(k) label period;
+(l) star level; and
+(m) unique series code.
+(2) The design, colour, size and content of label shall be as specified in the Schedule annexed to these regulations.
+
+## Provision 5
+
+5. Manner of display of label. - (1) Every manufacturer, seller or trader shall display on every room air conditioner a label at the time of sale and the label shall be either adhere to, or be attached as a swing tag, on it.
+(2) For units not on display, the label may be attached to the exterior of the casing of the air-conditioner and the label may be attached to the unit when the unit is removed from its packaging or the label may be included as a part of the documentation given to the customer or user.
+
+## Provision 6
+
+6. Permission for display of label.- (1) No label shall be affixed on a room air conditioner without the permission of the Bureau.
+(2) Company registration.- For the purposes of obtaining permission of the Bureau, every brand shall be registered separately as specified in Form I – (A), accompanied by a label security fee of one lakh rupees, payable by demand draft drawn in favour of the Bureau of Energy Efficiency, New Delhi or by any other acceptable electronic mode of payment:
+Provided that in case of small scale industry, the label security fee shall be twenty five thousand rupees only.
+(3) Model registration.- Every application of the permittee under sub-regulation (2) shall be accompanied by—
+(a) an application fee of two thousand rupees per model, payable by demand draft drawn in favour of the Bureau of Energy Efficiency, New Delhi or by any other acceptable electronic mode of payment; and
+(b) documents specified in Form I – (B).
+
+## Provision 7
+
+7. Grant of permission. - (1) On receipt of an application under regulation 6 and after being satisfied that all requirements therein are complied with, the Bureau may, within a period as specified in its Manual on standards and labelling, subject to such terms and conditions as specified in regulation 8, –
+(a) register the brand in Form II-(A) or in electronic form; and
+(b) grant permission for affixing label on room air conditioner in Form II-(B) or in electronic form.
+(2) The Bureau shall maintain a register in Form III and enter the name of permittee therein.
+(3) The permission granted under sub-regulation (1) shall be valid for the duration for which the star level specified by the energy consumption standard as notified by the Central Government under clause (a) of section 14 is in force.
+(4) An application for renewal of permission may be made by the permittee six months before its expiry and shall be accompanied by a fee of rupees one thousand payable in the form of demand draft or electronic mode in favour of the Bureau of Energy Efficiency, New Delhi:
+Provided that no application for renewal shall be allowed if it is made one month before its expiry.
+(5) On receipt of application for renewal under sub-regulation (4) and after being satisfied that all requirements are complied with, the Bureau may, within a period of one month from the date of such receipt, renew permission in Form II – (B).
+(6) No application shall be renewed after expiry of validity period, in which case the permittee may make a fresh application.
+(7) The permittee who seeks permission for continuance to affix label on the existing model of the room air conditioner from the date from which the revised star level comes into force shall submit a declaration according to Form IV.
+(8) The permittee shall seek permission to affix a label afresh, if a new model of the room air conditioner is to be launched synchronizing with the revised star level, and application for such permission shall be made six months in advance of coming into force of the revised star level.
+
 ## Provision 8
 
 8. Terms and conditions for display of particulars on label. -Every permittee, seller or trader shall comply with the following terms and conditions in displaying the particulars on label, namely:—
@@ -22,10 +73,19 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) the permittee shall furnish to the Bureau a statement containing details of production of labelled equipment and the accrued labelling fee due for each quarter within the following month of the close of each quarter of the financial year;
 (g) the permittee shall furnish to the Bureau an updated list of authorised distributors, dealers, retailers and sellers appointed to sell their labelled products by 30th day of April of each year;
 (h) the permittee, seller or trader shall comply with such other terms and conditions which the Bureau may specify including those contained in Manual of the Bureau on Standards and Labelling.
+
+## Provision 9
+
 9. Label Fee. - (1) Every permittee shall pay to the Bureau a label fee of rupees thirty on each label affixed on the room air conditioner.
 (2) The label fee specified under sub-regulation (1) shall be paid annually within one month from the date of closure of each financial year:
 Provided that on failure to pay the label fee within the period so specified, the Bureau may recover the amount due with interest thereon at ten per cent. per annum from the label security fee made under sub-regulation (2) of regulation 6 and if the total amount of labeling fee is not recovered within one year of the last date of payment, the Bureau may cancel all labels granted to the permittee and publish the name of the permittee in the newspapers as a defaulter.
+
+## Provision 10
+
 10. Refund of Label Security Fee. - Subject to the proviso to sub-regulation (2) of regulation 9, a permittee shall be entitled to refund of the label security fee on ceasing to manufacture room air conditioner.
+
+## Provision 11
+
 11. Verification by the Bureau. - (1) The Bureau may, either suo motu, or on a complaint received by it, carry out verification to ensure that the room air conditioner conforms to the star level and other particulars displayed on its label and that it complies with the other terms and conditions of permission. All tests including the power consumption, capacity tests and maximum operating condition tests shall be conducted by the Bureau or through its designated agency in balanced ambient calorimeters for the purpose of verification and challenge testing.
 (2) For the purpose of verification, samples shall be picked up at random by the Bureau or its designated agency from the manufacturing facility, warehouse or the retail outlet as it deems fit.
 (3) Where, upon a complaint received under sub-regulation (1), the Bureau is required to carry out verification by challenge testing the room air conditioner in an independent laboratory duly accredited by the National Accreditation Board for Testing and Calibration Laboratories, and a notice shall be issued to the permittee in Form V for carrying out such testing and the complainant shall be called upon to deposit, such expenses relating to sample cost, testing, transportation and other incidental expenses with the Bureau, within such time, as may be determined by Bureau. If the sample drawn under challenge testing fails, all expenses as specified shall be reimbursed by the permittee to the Bureau and the Bureau shall refund the aforesaid expenses to the complainant; and where the equipment passes the challenge test, then the expenses deposited by the complainant shall be forfeited.
@@ -116,9 +176,4 @@ SEAL OF FIRM Annexure See para 2 of Form I – (A)
 4. Model Details: Model or family of models (if applicable) Model name/model number Base model Child models
 5. Specimen of the label to be affixed on the room air conditioner is shown below: (Annex separate specimen for family of models (if applicable)) Date Signature …………………………… Name ……………………………….. Designation …………………………. For and on behalf of………………… ………………………………………. (Name of the firm) Seal of the Firm ………………… FORM II – (A) See regulation 7 (1) (a) Permission for registration of brand of room air conditioners under the Bureau of Energy Efficiency (Particulars and Manner of their Display on Label of Room Air Conditioner) Regulations, 2017 New Delhi, dated.................. To
 1. Pursuant to the provisions of regulation 7 of the Bureau of Energy Efficiency (Particulars and Manner of their Display on Labels of Room Air Conditioners) Regulations, 2017, the Bureau hereby permits you to register your brand as per details of approvals set out in Annexure to this letter.
-
-## Provision 4
-
-4. Other Details (if applicable): Date………. Yours faithfully (Secretary) Bureau of Energy Efficiency FORM II – (B) See regulation 7 (1) (b) Permission/renewal of permission to affix label on room air conditioners under the Bureau of Energy Efficiency (Particulars and Manner of their Display on Label of Room Air Conditioner) Regulations, 2017 New Delhi, dated.................. To
-1. Pursuant to the provisions of regulation 7 of the Bureau of Energy Efficiency (Particulars and Manner of their Display on Labels of Room air conditioners) Regulations, 2017, the Bureau hereby permits you to affix label as per details of approvals set out in the Annexure to this letter.
 

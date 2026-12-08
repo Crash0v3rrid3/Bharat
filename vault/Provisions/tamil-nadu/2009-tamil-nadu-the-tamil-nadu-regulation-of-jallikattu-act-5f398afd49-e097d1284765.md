@@ -11,12 +11,20 @@ Original: [[Statutes/tamil-nadu/2009-tamil-nadu-the-tamil-nadu-regulation-of-jal
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) This Act may be called the Tamil Nadu Regulation of Jallikattu Act, 2009.
+(2) It shall come into force on such date, as the State Government may, by notification, appoint.
+
 ## Provision 2
 
 2. Definitions. - (1) In this Act, unless the context otherwise requires,—
 (a) "Collector" means the Collector of a District and includes any officer specially appointed by the Government to perform the functions of the Collector under this Act;
 (b) "Government" means the State Government;
 (c) "Jallikattu" includes "manjuvirattu", "oormaadu", "vadamadu", "erudhu vidum vizha" and all such events involving taming of bulls.
+
+## Provision 3
+
 3. Regulation of Jallikattu. - (1) Notwithstanding anything contained in any other law for the time being in force or in any judgement, or decree or order of any court or other authority, no person shall conduct "Jallikattu" (hereinafter referred to in this Act as "the event") without prior written permission of the Collector.
 (2) No permission under sub-section (1) shall be granted to any person, to conduct the event, unless the Collector satisfies himself that,—
 (i) the event is conducted during the months from January to May of a year;
@@ -28,6 +36,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) subject to such conditions and restrictions as may be specified therein.
 (4) A permission granted under sub-section (1) may be withdrawn or modified by the Collector at any time prior to the conduct of the event, after giving a reasonable opportunity of hearing to the person organising the event:
 Provided that the permission may be withdrawn or modified by the Collector without giving a reasonable opportunity to the person organising the event if the Collector is satisfied, for reasons to be recorded in writing, that immediate action is necessary.
+
+## Provision 4
+
 4. Responsibility of organiser. - Every person who organises the event shall,-
 (i) take all precautionary steps for the orderly conduct of the event;
 (ii) inform in writing to the Collector thirty days prior to the date of the event and obtain his permission;
@@ -56,13 +67,31 @@ Provided that nothing in this clause, shall be deemed to make the Government or 
 (x) ensure the presence of Animal Welfare activists representing the Animal Welfare Board established under the Prevention of Cruelty to Animals Act, 1960 (Central Act 59 of 1960). during the conduct of the event;
 (xi) videograph the entire event and provide the same to the Government or any other authority as and when required; and
 (xii) make all such other arrangements as may be prescribed.
+
+## Provision 6
+
 6. Appeal. - (1) Where the Collector refuses to give permission under sub-section (1) of section 3, any person aggrieved by such order of refusal may file an appeal to the Government within a period of fifteen days from the date on which such order is communicated to him:
 Provided that the Government may entertain an appeal after the expiry of the said period of fifteen days if it is satisfied that the appellant has sufficient cause for not preferring an appeal within the period of fifteen days.
 (2) On receipt of the appeal under sub-section (1), the Government shall after examining the case and after giving the appellant an opportunity of being heard pass such order as they deem fit.
+
+## Provision 7
+
 7. Penalty. - Whoever contravenes the provisions of this Act shall, on conviction, be punishable with imprisonment which may extend to one year, or with fine which may extend to ten thousand rupees or with both.
+
+## Provision 8
+
 8. Protection of action taken in good faith. - No suit, prosecution or other legal proceedings shall lie against any person for anything which is in good faith done or intended to be done in pursuance of this Act or a rule or order made thereunder.
+
+## Provision 9
+
 9. Power to remove difficulties. - If any difficulty arises in giving effect to the provisions of this Act, the Government may by order published in the Tamil Nadu Government Gazette make such provisions, not inconsistent with the provisions of this Act, as appear to them to be necessary or expedient for removing the difficulties.
+
+## Provision 10
+
 10. Operation of other laws not affected. - The provisions of this Act shall be in addition to and not in derogation of any other law for the time being in force.
+
+## Provision 11
+
 11. Power to make rules. - (1) The Government may make rules for carrying out all or any of the purposes of this Act.
 (2) (a) All rules made under this Act shall be published in the Tamil Nadu Government Gazette and unless they are expressed to come into force on a particular day shall come into force on the day on which they are so published.
 (b) All notifications issued under this Act shall, unless they are expressed to come into force on a particular day, come into force on the day on which they are so published.

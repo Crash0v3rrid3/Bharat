@@ -373,7 +373,7 @@ RATES OF DEAD RENT
 
 **Citation candidates**
 
-- [[Statutes/central/2004-the-colliery-control-rules-2004-ee63ef69e9-cc2bc6c93339]]
+- [[Provisions/central/2004-the-colliery-control-rules-2004-ee63ef69e9-cc2bc6c93339#Provision 3]]
 
 ## Provision 1
 

@@ -31,7 +31,3 @@ NOTIFICATION New Delhi, the 7th June, 2010 G.S.R. 481(E).—In exercise of the p
 (2) Any person seeking inspection of the Register shall make an application for the purpose to the officer designated for the purpose by the Board detailing in the application, the information sought.
 (3) The officer designated under sub-regulation (2) shall allow inspection of the Register and also make available extracts of the relevant portions of the Register on payment Charges) Regulations, 2007. 179 et le-2 General If any dispute arises with regard to the interpretation of any of the provisions of these regulations, the decision of the Board shall be final and binding. Name of the Entity: Type of Firm - Public limited company / Private limited company / Partnership firm / Proprietorship firm Date of incorporation and date of certificate of Address of registered office: Contact details — Name, Designation, Office addresses, Details of activity for which the entity is registered/authorized: Authorised capacity (wherever applicable) Registration reference document number and date: re 3(i) AT BT UAT: SATAN Details of the individual/company intending to inspect/obtain certified copy of Register 1 Name of the entity / person 4 Identification proof and residence proof (in case of an individual person) a) | Purpose of seeking the information b) | Details of fee deposited by Demand Draft F. No. S-Admn/II/8/200 RATAN P. WATA
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-petroleum-and-natural-gas-regulatory-board-act-c71c02b6a5-db406dadc9dc#Provision 61]]
-

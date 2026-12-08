@@ -50,6 +50,5 @@ THE SCHEDULE (See when 9) Acts The Travancore—Cochin Public Accounlants Act, l
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
 - [[Provisions/kerala/1963-kerala-the-kerala-public-accountants-act-b96b96f585-7a536d6fc5ee#Provision 2]]
 

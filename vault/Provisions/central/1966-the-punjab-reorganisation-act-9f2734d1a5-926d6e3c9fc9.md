@@ -311,10 +311,6 @@ Explanation.—Where any expenditure on capital works or other capital outlays c
 (6) Where a sinking fund or depreciation fund is maintained by the existing State of Punjab for the repayment of any loan raised by it other than a loan referred to in sub-section (3), the securities held in respect of the investments made from that fund shall be divided between the successor States in the same proportion as the public debt referred to in sub-section (4).
 (7) In this section, the expression “Government security” means a security created and issued by a State Government for the purpose of raising a public loan and having any of the forms specified in, or prescribed under clause (2) of section 2 of the Public Debt Act, 1944 (18 of 1944).
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-
 ## Provision 55
 
 55. Refund of taxes collected in excess.—The liability of the existing State of Punjab to refund any tax or duty on property, including land revenue, collected in excess shall be the liability of the successor State in whose territories the property is situated, and the liability of the existing State of Punjab to refund any other tax or duty collected in excess shall be the liability of the successor State in whose territories the place of assessment of that tax or duty is included.
@@ -419,10 +415,6 @@ Provided that where a scheme includes any proposal regarding the transfer of ass
 
 71. Provision as to co-operative banks.—Notwithstanding anything contained in section 22 of the Banking Regulation Act, 1949 (10 of 1949), where on account of the reorganisation of the existing State of Punjab, a co-operative bank is newly formed on the appointed day or within three months thereof in any of the successor States, it may commence and conduct banking business without obtaining a licence under that section from the Reserve Bank of India, until it is granted such a licence or until it is informed by the Reserve Bank of India that such a licence cannot be granted to it;
 Provided that such bank applies to the Reserve Bank of India for such a licence within a period of three months from the date of formation of the bank.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
 
 ## Provision 72
 
@@ -602,10 +594,6 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 86. Amendment of Act 37 of 1956.—In clause (a) of section 15 of the States Reorganisation Act, 1956,—
 (i) for the word “Punjab”, the words “Haryana, Punjab” shall be substituted;
 (ii) for the words “and Himachal Pradesh”, the words “Himachal Pradesh and Chandigarh” shall be substituted.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 87
 

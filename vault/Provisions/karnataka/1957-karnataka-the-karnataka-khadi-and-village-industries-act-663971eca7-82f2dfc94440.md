@@ -11,6 +11,13 @@ Original: [[Statutes/karnataka/1957-karnataka-the-karnataka-khadi-and-village-in
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title extent, commencement and repeal.- (1) This Act may be called the Karnataka Khadi and Village Industries Act, 1956.
+(2) It extends to the whole of the State of Karnataka.
+(3) It shall come into force in such areas from such dates as the State Government may by notification in the Karnataka Gazette specify.
+(4) On the coming into force of this Act in the Belgaum Area, the Bombay Village Industries Act, 1954 (Bombay Act No. XLI of 1954), shall stand repealed and on the coming into force of this Act in the Gulbarga Area, the Hyderabad Khadi and Village Industries Act, 1955 (Hyderabad Act No. X of 1955), shall stand repealed.
+
 ## Provision 2
 
 2. Definitions.- In this Act, unless there is anything repugnant in the subject or context.—
@@ -20,6 +27,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) “Regulations” means regulations made under this Act;
 (v) “village industry” means the Khadi Industry and any industry specified in the Schedule to this Act.
 CHAPTER II ESTABLISHMENT AND CONSTITUTION OF THE BOARD.
+
+## Provision 3
+
 3. Incorporation of the Board.- (1) With effect from such date as the State Government may, by notification in the Karnataka Gazette appoint in this behalf, there shall be established for the purposes of this Act, a Board by the name of the Karnataka State Khadi and Village Industries Board.
 (2) The Board shall be a body corporate having perpetual succession and a common seal and may sue and be sued in its corporate name and shall be competent to acquire and hold property both movable and immovable and to contract and do all things necessary for the purposes of this Act.
 
@@ -68,16 +78,37 @@ Provided that a person shall not be disqualified under clauses (f) and (g), or b
 (2) No order of removal under sub-section (1) shall be made, unless the non-official member concerned has been given an opportunity to submit his explanation to the State Government:
 Provided that a non-official member may be suspended by the State Government pending an enquiry against him.
 (3) A non-official member who has been removed under clause (c) or (f) of sub-section (1) shall not be eligible for appointment to the Board as non-official member or in any other capacity.
+
+## Provision 7
+
 7. Vacancy of non-official members.- If a non-official member tenders his resignation in writing to the State Government, and if it is accepted by the State Government, he shall cease to be a non-official member from the date of such acceptance.
+
+## Provision 7A
+
 7A. Filling of a casual vacancy.- Where a vacancy occurs on account of removal, resignation, death or otherwise of a person appointed as a non-official member, the vacancy shall be filled by the State Government by appointment of a new non-official member and the person so appointed shall hold office for the remainder of the term of the non-official member in whose place he is appointed.
+
+## Provision 8
+
 8. Proceedings presumed to be good and valid.- No act or proceeding of the Board shall be invalidated merely by reason of any vacancy in its membership on account of resignation, death or removal.
+
+## Provision 9
+
 9. Appointment of members of staff of Board and conditions of their service.- (1) The State Government shall appoint an officer not below the rank of a Deputy Commissioner of a District to be the Chief Executive Officer of the Board.
 (2) The State Government may, from among officers of the Central Government or the State Government appoint a Financial Adviser and Chief Accounts Officer to the Board x x x.
 (3) The remuneration, allowances and conditions of service of the Chief Executive Officer and the Financial Adviser and Chief Accounts Officer shall be such as the State Government may specify, and their remuneration and allowances shall be paid from the funds of the Board.
 (4) Subject to such rules as may be prescribed, the Board may appoint such members of the staff as it may consider necessary.
 (5) The remuneration, allowances and other conditions of service of the members of the staff of the Board shall be such as may be prescribed.
+
+## Provision 10
+
 10. Appointments of Committees.- Subject to any rules made under section 31, the Board may from time to time appoint one or more Committees for the purpose of securing efficient discharge of its functions and in particular for the purpose of securing that the said functions are exercised with due regard to the circumstances and requirements of any particular village industry. Such Committees may be appointed for any particular area.
+
+## Provision 11
+
 11. Meeting of the Board.- The Board shall meet and shall from time to time make arrangements with respect to the date, time, notice, management and adjournment of its meetings as it thinks fit. Such meeting shall be held at least once in every two months.
+
+## Provision 12
+
 12. Power to make contracts.- (1) The Board may enter into and perform all such contracts as it may consider necessary or expedient for carrying out any of the purposes of this Act and every contract shall be made on behalf of the Board by the Chairman:
 Provided that,—
 (a) no contract involving an expenditure of rupees one lakh and more shall be made without the previous sanction of the State Government,
@@ -86,6 +117,9 @@ Provided that,—
 (2) Every contract made by the Chairman on behalf of the Board shall, subject to the provisions of this section, be entered into in such manner and form as may be prescribed.
 (3) A contract not executed in the manner provided in this section and the rules made thereunder shall not be binding on the Board.
 CHAPTER III FUNCTIONS AND THE POWERS OF THE BOARD.
+
+## Provision 13
+
 13. Functions of the Board.- (1) It shall be the duty of the Board to organise, develop and regulate village industries and perform such functions as the State Government may prescribe from time to time.
 (2) Without prejudice to the generality of the provisions of sub-section (1) the Board shall, subject to such regulations as may be made by it, discharge and perform all or any of the following duties and functions, namely:—
 (a) to start, encourage, assist and carry on village industries and to carry on trade or business in such industries and in matters incidental to such trade or business;
@@ -108,43 +142,100 @@ Provided that in the case of immovable property the aforesaid powers shall be ex
 (ii) to incur expenditure and undertake works in any area in the State for the framing and execution of such scheme as it may consider necessary for the purpose of carrying out the provisions of this Act or as may be entrusted to it by the State Government and the Khadi and Village Industries Commission, subject to the provisions of this Act and the rules made thereunder;
 (iii) to sanction loans, grants and subventions, subject to such rules as may be prescribed.
 CHAPTER IV PREPARATION AND SUBMISSION OF PROGRAMMES.
+
+## Provision 15
+
 15. Preparation and submission of annual programme.- (1) In each year, the Board shall prepare and forward to the State Government a programme of work in such form and before such date as the State Government may determine.
 (2) The programme shall contain,—
 (a) such particulars of the scheme which the Board proposes to execute whether in part or in whole during the next year;
 (b) particulars of any work or undertaking which the Board proposes to organise during the next year for the purposes of carrying out its functions under this Act; and
 (c) such other particulars as may be prescribed.
+
+## Provision 16
+
 16. Sanction of programme.- The State Government may approve and sanction the programme in whole or with such modifications as it deems fit.
+
+## Provision 17
+
 17. Supplementary programme.- The Board may prepare and forward a supplementary programme for the sanction of the State Government in such form and before such date as the State Government may prescribe and the provisions of section 15 shall apply to such supplementary programme.
 CHAPTER V FINANCE, ACCOUNTS, AUDIT AND DEBTS.
+
+## Provision 18
+
 18. Transfer of property.- The State Government may transfer to the Board, buildings, land or any other property whether movable or immovable, for use and management by the Board on such conditions as the State Government may deem fit, for the purposes of this Act.
+
+## Provision 19
+
 19. Expenditure and contracts made before the establishment of the Board.- All debts and expenditure incurred, all contracts entered into and all matters and things engaged to be done by, with or for the State Government, in connection with or for the purposes of this Act before and up to the date of the establishment of the Board shall be deemed to have been respectively incurred, entered into or engaged to be done by, with or for the Board, and all suits, and other legal proceedings instituted by or against the State Government in respect thereof shall be deemed to be instituted and continued as such by or against the Board, as the case may be.
+
+## Provision 20
+
 20. Subventions and loans to the Board.- (1) The Government may, from time to time, make subventions and grants to the Board for the purposes of this Act on such terms and conditions as the State Government may determine in each case.
 (2) The Board may, from time to time, with the previous sanction of the State Government and subject to the provisions of this Act and such conditions as the State Government may determine, borrow any sum required for the purposes of this Act.
+
+## Provision 21
+
 21. Funds of the Board.- (1) The Board shall have its own fund and all receipts of the Board shall be credited thereto and all payments by the Board shall be met therefrom.
 (2) The Board may accept grants, subventions, donations and gifts from State and Central Governments or the Khadi and Village Industries Commission or a local authority or any body or association, whether incorporated or not, or an individual for all or any of the purpose of this Act.
 (3) The Board may receive loans from State and Central Governments or the Khadi and Village Industries Commission or a local authority or a co-operative bank registered under any law governing co-operative societies in the State or a bank included in the Second Schedule to the Reserve Bank of India Act, 1934 or the State Bank of India constituted under the State Bank of India Act, 1955 or a subsidiary bank as defined in the State Bank of India (Subsidiary Banks), Act, 1959, or a corresponding new bank constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970.
 (4) All money belonging to the fund of the Board shall be deposited in such manner as the State Government may, by special or general order, direct.
 (5) The accounts of the Board shall be operated upon by such officers jointly or individually as may be authorised by the Board.
+
+## Provision 22
+
 22. Application of fund and property.- All property, fund and other assets of the Board shall be held and applied by it subject to the provisions and for the purposes of this Act.
+
+## Provision 22A
+
 22A. Recovery of moneys due to the Board as arrears of land revenue.-
 (1) Where any sum of rupees one lakh and above is payable to the Board under any agreement, express or implied or otherwise, however, by any person, is not paid on or before the due date and remaining in arrears after fifteen days from the date of service of a notice of demand on such person by the Chief Executive Officer or any other officer authorised by the Board in that behalf, may be recovered in any one or more of the following ways namely:-
 (a) as an arrear of land revenue, on the written application of Chief Executive Officer or any officer authorised by the Board in this behalf certifying under his hand indicating the sum due to the Board to the Deputy Commissioner of any district in which proceedings are required to be taken.
 (b) by destraint and sale of the movable and immovable property of such person by any Officer authorised under the Karnataka Land Revenue Act 1964 and rules made thereunder.
+
+## Provision 23
+
 23. Budget.- The Board shall, on such date as may be fixed by the State Government, prepare and submit to the State Government the budget for the next financial year showing estimated receipts and expenditure on capital and revenue accounts according to the programme.
+
+## Provision 24
+
 24. Sanction of budget.- The State Government may sanction the budget submitted to it with such modifications as it deems proper.
+
+## Provision 25
+
 25. Supplementary budget.- The Board may submit a supplementary budget for the sanction of the State Government in such form and before such date as the State Government may prescribe and the provisions of section 23 shall apply to such supplementary budget.
+
+## Provision 26
+
 26. Annual Report.- The Board shall prepare and forward to the State Government in such manner as may be prescribed, an annual report within three months from the end of the financial year giving a complete account of its activities during the previous financial year. Every such report shall be laid before each House of the State Legislature as soon as may be after it is received by the State Government.
+
+## Provision 27
+
 27. Further report, statistics and returns.- The Board shall, before such date and at such intervals and in such manner as the State Government may from time to time direct, submit to the State Government a report on such matters and such statistics and such returns as the State Government may direct.
+
+## Provision 28
+
 28. Accounts and Audit.- The accounts of the Board shall be maintained and an annual statement of accounts shall be prepared in such manner as may be prescribed. Such accounts shall be audited by an Auditor appointed by the State Government.
 CHAPTER VI
 MISCELLANEOUS
+
+## Provision 29
+
 29. Members of the Board and Members of staff of the Board to be public servants.- Members of the Board and members of the staff of the Board shall be deemed when acting or purporting to act in pursuance of any of the provisions of this Act to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act XLV of 1860).
+
+## Provision 30
+
 30. Protection of action taken under this Act.- No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or purported to be done under this Act.
+
+## Provision 30A
+
 30A. Dissolution of the Board.- (1) The State Government may, by notification in the official Gazette, declare that with effect from such date as may be specified in the notification, the Board shall be dissolved and thereupon the Board shall be deemed to be dissolved and accordingly the Board and any committee constituted by the Board shall cease to function.
 (2) On and from the said date,—
 (a) all properties and funds which immediately before the said date were in possession of the Board for the purpose of this Act shall vest in the State Government;
 (b) all members shall vacate office as members of the Board; and
 (c) all rights, obligations and liabilities (including any liabilities under any contract) of the Board shall become the rights, obligations and liabilities of the State Government.
+
+## Provision 31
+
 31. Rules.- (1) The State Government may, by notification in the Karnataka Gazette, make rules for carrying out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing powers such rules may provide for all or any of the following matters, namely:—
 (a) the term of office and the terms and conditions of service of the Chairman and other members of the Board under section 4;
@@ -159,14 +250,23 @@ MISCELLANEOUS
 (j) any other matter which is or may be prescribed under this Act.
 (2A) A rule under this Act may be made with retrospective effect and when such a rule is made the reasons for making the rule shall be specified in a statement laid before both the Houses of the State Legislature. Subject to any modification made under sub-section (3), every rule made under this Act shall have effect as if enacted in this Act.
 (3) Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 32
+
 32. Regulations.- (1) The Board may, with the previous sanction of the State Government, make regulations by notification in the Karnataka Gazette, consistent with this Act and the rules made thereunder.
 (2) In particular and without prejudice to the generality of the foregoing power the Board may make regulations providing for:—
 (a) the procedure and disposal of its business;
 (b) functions and duties of the members of the staff of the Board;
 (c) functions of the committees and the procedure to be followed by such committees in the discharge of their functions;
 (d) conditions subject to which the Board may discharge or perform duties under sub-section (2) of section 13.
+
+## Provision 33
+
 33. Amendment of Schedule.- (1) The State Government may, by notification in the Karnataka Gazette, modify the Schedule to this Act by addition thereto or omission therefrom of any industry.
 (2) Every notification under sub-section (1) shall be laid as soon as may be after it is issued before each House of the State Legislature while it is in session, for a total period of one month which may be comprised in one session or in two or more sessions and if before the expiry of that period, either House of the State Legislature makes any modification in the notification or directs that the notification shall not have effect and if the modification or direction is agreed to by the other House, the notification shall thereafter have effect only in such modified form or be of no effect, as the case may be.
+
+## Provision 34
+
 34. Saving.- Nothing in this Act shall be deemed to apply to any industry declared to be scheduled industry under the Industries (Development and Regulation) Act, 1951 (Central Act LXV of 1951) or to affect any of the provisions of the said Act.
 35. xx xx xx
 SCHEDULE. I. KHADI SECTOR
@@ -251,8 +351,4 @@ VIII RURAL ELECTRONICS
 (ii) Video Products e.g. TV sets
 (iii) Other Electronic products, including sub-assemblies e.g. Calculators Electronic Gas Lighters Electronic Lanterns / Torches Electronic Clocks and Alaram Time-pieces Electronic Fan Regulators Voltage Stabilisers Audio / Video Tapes Loud Speakers Battery Eliminators Adapters Inverters, Converters Mechanical TV Turners Gang Condensers Trimmer Capacitors RF / IF Coils.
 NOTIFICATION I Bangalore, 16th September 1957 No. CI 7 KHD 57. In exercise of the powers conferred by sub-section (3) of Section I of the Mysore Khadi and Village Industries Act, 1956 (Mysore Act 7 of 1957), the Government of Mysore is pleased to direct that the said Act shall come into force on the 18th day of September 1957 (18-9-1957) in the area of the whole of the State of Mysore excluding the Bombay Area and the Hyderabad Area. By Order and in the name of the Governor of Mysore, (M. VASUDEVA RAO) Secretary to Government, Commerce and Industries Department. (Published in the Mysore Gazette (Extraordinary) Part IV-2C as No. 273, dated 16-9-1957.) II Bangalore, the 3rd June 1959 (Jyeishta 13, Saka Era 1881) (No. CI 31, KHD 57 (III)). In exercise of the powers conferred by sub-section (3) of Section 1 of the Mysore Khadi and Village Industries Act, 1956 (Mysore Act 7 of 1957), the Government of Mysore hereby specified 15th February, 1959 as the date on which the said Act shall come into force in the Bombay area. By Order and in the name of the Governor of Mysore, (B. M. ABU BAKER) Secretary to Government, Commerce and Industries Department. (Obtained from compilation of Statutory Rules orders and Notifications by Government under State and Central Acts- 1959.) III Bangalore, 28th August 1959 (Bhadrapada 6, Saka Era 1881) (No. CI 31 KHD 57 (III)). In exercise of the powers conferred by sub-section (3) of Section 1 of the Mysore Khadi and Village Industries Act, 1956 (Mysore Act 7 of 1957), the Government of Mysore hereby specified 1st August 1959 as the date on which the said Act shall come into force in the Hyderabad area. By Order and in the name of the Governor of Mysore, (B. M. ABU BAKER) Secretary to Government, Commerce and Industries Department. IV Bangalore, dated 6th August 1990. No. CI 67 SLV 89 S. O. 679.- In exercise of the powers conferred by sub-section (1) of section 33 of the Karnataka Khadi and Village Industries Act 1956 (Karnataka Act 7 of 1957), the Government of Karnataka hereby further modifies the schedule to the said Act to regroup certain entries thereof as follows:— The existing schedule to the Karnataka Kadhi and Village Industries Act, 1958 (Karnataka Act 7 of 1957) is regrouped with certain additions as hereunder:-Note.- Schedule as in the body of the Act. By Order and in the name of the Governor of Karnataka, (S.G. PRABHU) Under Secretary to Government, Commerce and Industries Department. (SSI Section)
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

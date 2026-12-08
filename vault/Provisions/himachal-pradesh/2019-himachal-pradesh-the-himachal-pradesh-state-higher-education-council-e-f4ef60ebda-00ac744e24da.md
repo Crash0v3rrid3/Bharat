@@ -166,10 +166,6 @@ Provided that such resignation shall take effect from the date on which such res
 
 19. Members, officers and employees of Council to be public servant.—The members, officers and employees of the Council shall be deemed to be public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 20
 
 20. Power to make regulations.—The Council may make such regulations, as may be required and are not inconsistent with the provisions of this Act.

@@ -369,6 +369,10 @@ Provided that every licence, permit, pass or authorization shall be granted only
 (2) Where a licence, permit, pass or authorization held by any person is cancelled, under sub-section (1), the authority aforesaid may cancel any other licence, permit or pass or authorization granted or deemed to have been granted to such person under this Act.
 (3) Notwithstanding anything contained in this section, the State Government may, for reasons to be recorded in writing, suspend or cancel any licence, permit, pass or authorization.
 
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
+
 ## Provision 55
 
 55. Holder of licence, etc., not entitled to compensation or refund or fee for cancellation or suspension thereof. Cancellation for other reasons.—No holder of a licence, permit, pass or authorization shall be entitled to any compensation for the cancellation or suspension of the licence, permit, pass or authorization under section 54 nor to a refund of any fee or deposit made in respect thereof.
@@ -789,10 +793,6 @@ Provided further that where one and the same person is permitted—
 CHAPTER IX. Powers and duties of officers and procedure.
 115. Notwithstanding anything contained in section 32 of the Code of Criminal Procedure, 1898, * it shall be lawful for any Presidency Magistrate or any Magistrate of the First Class to pass any sentence authorized by this Act in exercise of his powers under section 32 of the said Code, provided that the fine shall not exceed three thousand rupees.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 74]]
-
 ## Provision 116
 
 116. Procedure to be V of followed by 1898. Magistrates. Tender of pardon to accomplice.—In all trials for offences under this Act, the Magistrate shall follow the procedure prescribed in the Code of Criminal Procedure, 1898 * for the trial of summary cases in which an appeal lies.
@@ -968,10 +968,6 @@ Explanation.—For the purposes of this section “inhabitants” shall include 
 (2) If a riot or unlawful assembly is imminent or takes place it shall be lawful for any Executive Magistrate or Police Officer who is present to direct that such place shall be closed and kept closed for such period as he thinks fit and in the absence of any Executive Magistrate or Police Officer the person referred to in sub-section (1) shall himself close such place.
 (3) Any order given under this section shall be final.
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1951-daman-and-diu-the-bombay-police-act-d7939e2ec7-eda0ba018edf]]
-
 ## Provision 143
 
 143. Power of State Government to make rules.—(1) The State Government may make rules for the purpose of carrying out the provisions of this Act or any other law for the time being in force relating to excise revenues.
@@ -1105,4 +1101,8 @@ SCHEDULE II. See section 148 Year No. Short title Extent of repeal
 (1) (2) (3) (4) 1890 IV The Bombay District 1. In section 46— Police Act, 1890. (a) in sub-section (4), for clauses
 (i) and (iii), the following clause shall be substituted, namely:— “(ii) section 65 or 68 of the Bombay Prohibition Act, 1949”;
 (b) in sub-section (6), for the word and figures “under the Bombay Abkari Act, 1878, or the Opium Act, 1878,” the words and figure “under the Bombay Prohibition Act, 1949” shall be substituted.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-maharashtra/835ad497b8ddae98-1c2c31edbe2c]]
 

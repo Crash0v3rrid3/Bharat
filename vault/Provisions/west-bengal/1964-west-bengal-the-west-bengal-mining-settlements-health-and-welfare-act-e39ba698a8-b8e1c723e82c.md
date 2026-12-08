@@ -45,10 +45,6 @@ Provided that if the State Government thinks fit so to do for special reasons to
 (5) The term of four years referred to in sub-section
 (4), or, if the said term is extended under the proviso to that sub-section then, the term so extended, shall be held to include any period which may elapse between the expiry of the said term or extended term, as the case may be, and the date of the first meeting of the newly formed Board at which a quorum is present. $. The State Government shall appoint two of the members of a Board to be the Chairman and the Vice. Chairman respectively of the Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 76]]
-
 ## Provision 9
 
 9. esigns. ion of the hairman, ice- hairman nd other embers f the oard and illing of asual soeneles.—(1) The Chairman or the Vice-Chairman or any other member of a Board may resign his office by giving notice in writing—

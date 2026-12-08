@@ -405,7 +405,3 @@ Provided that, no notification or order under this section shall be made after t
 (2) Every rule made under this Act shall be laid as soon as may be after it is made before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule. India. H.R.BHARDWAJ
 GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka, K. DWARAKANATH BABU Secretary to Government(I/C) Department of Parliamentary Affairs and Legislation.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-

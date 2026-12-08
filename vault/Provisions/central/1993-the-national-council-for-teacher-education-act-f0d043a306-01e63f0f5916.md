@@ -48,10 +48,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF THE COUNCIL
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Establishment of the Council.—(1) With effect from such date as the Central Government may, by notification in the Official Gazette, appoint, there shall be established a Council to be called the National Council for Teacher Education.
@@ -80,10 +76,6 @@ ESTABLISHMENT OF THE COUNCIL
 (o) three Members of Parliament of whom one shall be nominated by the Chairman of the Council of States and two by the Speaker of the House of the People;
 (p) three Members to be appointed by the Central Government from amongst teachers of primary and secondary education and teachers of recognised institutions.
 (5) It is hereby declared that the office of the Member of the Council shall not disqualify its holder for being chosen as or for being a member of either House of Parliament.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
 
 ## Provision 4
 

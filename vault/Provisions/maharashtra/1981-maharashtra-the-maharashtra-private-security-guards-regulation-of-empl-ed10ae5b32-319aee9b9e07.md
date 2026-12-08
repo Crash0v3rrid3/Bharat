@@ -38,11 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) any sum paid to the Security Guard to defray special expenses entailed on him by the nature of his employment; or
 (v) any gratuity payable on discharge.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1948-gujarat-the-bombay-shops-and-establishments-act-4a168ade6b-8edd9aaa59e8#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Scheme for ensuring regular employment of Security Guards.—(1) For the purpose of ensuring an adequate supply and full and proper utlilization of Security Guards in factories and establishments, and generally for making better provision for the terms and conditions of employment of such workers, the State Government may by means of one or more Schemes provide for the registration of principal employers, and Security Guards in any factory or establishment and provide for the terms and conditions of employment of registered Security Guards and make provision for the general welfare of such Security Guards.

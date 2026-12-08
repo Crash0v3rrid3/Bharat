@@ -38,10 +38,6 @@ CHAPTER II Rights of Agriculturist! to alienate land/ interest in lan d in favou
 (2) A declaration made under sub-section (1) may be varied from time to time by the agricul­ turis t with the consent of the bank in whose favour the declaration has been made. Such variation shall tak e effect from such date on which the variation, if it has been an original declaration, would have effect under section 9.
 CHAPTER III Charges and Mortgages in favour of banks and their priorities. Removal of - Notwithstanding anything to the contrary disability in contained in the Assam Co-operative Societies Act, creation of 1949 (Act 1 of 1950) or any other law for the time charges a d being in force and notwithstanding that any land mortgager. i therein stands already charged or mor­ tgaged to a Co-operative Society it shall be lawful 304 TH E AS SA M GAZE TT E,' EX TR AO RD INAR Y, MAY 2, 1»?? for an agriculturist to create a charge or mortgage x on such land or interest therein in favour of a bank as security for any financial assistance given to the agriculturists by the bank. Aiiuxiiy ui <
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 8
 
 8. (1) Notwithstanding anything to the contrary mortgages in ai ny law for the time being in force,—

@@ -171,10 +171,6 @@ Provided that, in the case of any person whose name does not appear in the lates
 (ti) to grant a medical or physical fitness certificate required by any law or rule to be signed or authenticated by a duly qualified medical practitioner or medical officer;
 (c) to give evidence at any inquest or in any court of law as an expert under- section 45 of the Indian Evidence Act, 1872.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 38
 
 38. omoeo- athic racti- ioners ther than hose regis- red under art A of he egister ot eligible r certain ppoint- ents.—Except with the special sanction of the State Govern-ment; no Homoeopathic practitioner other than a registered Homoeopathic practitioner whose name is entered in Part A of the Register shall be competent to hold any appointment as a physician, medical officer or teacher, in any Homoeopathic hospital, asylum, infirmary, dispensary, or lying-in-hospital, t which is supported wholly or partially by grants made by the State Government, the Council, or a local authority, or in.any Homoeopathic educational institution which is so supported or which is affiliated under clause (1) of section f 18:

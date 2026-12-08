@@ -47,7 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 - [[Provisions/himachal-pradesh/2013-himachal-pradesh-the-apg-alakh-prakash-goyal-shimla-university-establi-cd10d42abb-79bf3dfe2114#Provision 18]]
 - [[Provisions/himachal-pradesh/2013-himachal-pradesh-the-apg-alakh-prakash-goyal-shimla-university-establi-cd10d42abb-79bf3dfe2114#Provision 19]]
-- [[Statutes/himachal-pradesh/2011-himachal-pradesh-the-himachal-pradesh-private-educational-institutions-fd6c822d3b-3ca760fab10e]]
 
 ## Provision 3
 

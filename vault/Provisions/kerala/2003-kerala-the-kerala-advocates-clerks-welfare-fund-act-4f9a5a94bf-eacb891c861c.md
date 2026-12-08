@@ -38,11 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (q) “stamp” means the Kerala Advocates’ Clerks Welfare Fund Stamp printed and distributed under section 14;
 (r) “vakkalath” means a vakalathnama, memorandum of appearance or any other document by which an advocate is empowered to appear and plead before any court, tribunal or authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 17]]
-- [[Provisions/kerala/1980-kerala-the-kerala-advocates-welfare-fund-act-3240f9fb86-8cc94d9dcb98#Provision 13]]
-
 ## Provision 3
 
 3. Advocates' Clerks Welfare Fund.—(1) The Government shall, as soon as may be after the commencement of this Act, by notification, constitute a fund to be called the Kerala Advocates’ Clerks Welfare Fund.
@@ -57,10 +52,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) any amount transferred from the legal benefit fund under sub-section
 (3) of section 76 of the Kerala Court Fees and Suits Valuation Act, 1959;
 (i) any grants, loans or advances granted by the Central Government or the State Government or any institution or organisation.
-
-**Citation candidates**
-
-- [[Statutes/kerala/1960-kerala-the-kerala-court-fees-and-suits-valuation-act-221f464f8c-2a68779b6cc3]]
 
 ## Provision 4
 
@@ -265,8 +256,4 @@ Provided that the Committee shall not pass any order adversely affecting any per
 ## Provision 27
 
 27. Amendment of Act 10 of 1960.—Notwithstanding anything contained in section 76 of the Kerala Court Fees and Suits Valuation Act, 1959 (10 of 1960), an amount equal to thirty per cent of the legal benefit fund collected under the said section shall be transferred every year to the Fund constituted under this Act.
-
-**Citation candidates**
-
-- [[Statutes/kerala/1960-kerala-the-kerala-court-fees-and-suits-valuation-act-221f464f8c-2a68779b6cc3]]
 

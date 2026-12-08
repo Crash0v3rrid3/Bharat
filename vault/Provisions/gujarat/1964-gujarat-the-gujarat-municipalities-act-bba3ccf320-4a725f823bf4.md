@@ -865,10 +865,6 @@ Provided that the municipality shall not be liable under this section for the ma
 Provided that the municipality shall not be liable under this section for the maintenance and treatment of any lunatic or leper in any such asylum, hospital or house as aforesaid, unless such lunatic or leper, immediately previous to his admission thereto, has been resident in the municipal borough for atleast one year:
 Provided further that where an application is made to the High Court or a District Court under the provisions of section 88 of the Indian Lunacy Act, 1912, no order for the payment of the cost of maintenance of the lunatic by a municipality shall be made without an opportunity being given to such municipality to show that the lunatic has an estate applicable to his maintenance or that there is a person legally bound, and having the means, to maintain him. The officer in charge of any asylum to which lunatics for whose maintenance and treatment a municipality is liable under this section are admitted shall maintain a clear account of the cost of maintenance and treatment incurred on account of each lunatic detained in the asylum and shall furnish a copy thereof to the municipality on application.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 88]]
-
 ## Provision 90
 
 90. Analysis and inspection of water supplied through pipes.—If any municipality supplies water through pipes, it shall take such steps, at such intervals, and on payment of such fees, as may be determined by a general or special order made by the State Government to ascertain the condition of the water so supplied, by inspection and analysis at a laboratory approved by the State Government in that behalf;
@@ -1517,6 +1513,10 @@ Provided that he first obtains the written permission of the chief officer, and 
 (5) The provision as aforesaid made under sub-section (1) or sub-section (2) shall not be deemed to be a permanent structure for the purpose of clause (b) of sub-section (1) of section 13 of the Bombay Rents, Hotel and Lodging House Rates Control Act, 1947.
 Explanation. — For the purpose of this section "water closet" means a closet used as a privy in which discharges are pushed in or carried off by water, and includes an acqua privy, gas plant, latrine attached with gas plant, a closet of type known as P.R. A.I. (Planning Research Action Institute) type, septic tank type, hand flush type, bore hole type, clap trap type or any other type which the State Government may, by notification in the Official Gazette, specify.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/6349030bef4b43f1-47e2bcea25a3]]
+
 ## Provision 168
 
 168. Power to require owners to keep drains, etc. in proper order or to demolish or close privy or cesspool.—(1) All sewers, drains, privies, water-closets, urinals, house-gullies and cesspools within a municipal borough shall, unless, constructed, at the cost of the municipality, be altered, repaired, cleaned and kept in proper order at the costs and charge of the owners of the lands or buildings to which they belong, or for the use of which they have been constructed or continued; and the chief officer subject to the control of the executive committee may by written notice require any such owner to alter, repair, and put the same in good order in such manner as he may think fit.
@@ -1786,10 +1786,6 @@ Provided that nothing in this section shall be held to apply to locomotive engin
 (a) may at all reasonable times enter into any place for the purpose of inspecting and may inspect any animals, carcasses, meat, poultry, game, flesh, fish, fruit, vegetables, corn, bread, flour, milk, ghee, butter or other articles intended for human food or drink or for medicine, whether exposed or hawked about for sale, or deposited in or brought to any place for the purpose of sale or of preparation for sale or may enter into and inspect any place used as a slaughter-house, and may examine anything which may be therein; and
 (b) in case any such animals, carcasses, or other articles before mentioned appear to be diseased or unsound or unwholesome or unfit for human food or drink or medicine may seize the same. Any article which is of perishable nature may under the orders of the president, vice-president, chairman, of the executive committee or chief officer, if in his opinion it is diseased, unsound, unwholesome or unfit for human food, drink or medicine be forthwith destroyed. Every animal and every article which is not of a perishable nature, if seized as aforesaid, shall be taken before a Magistrate. If it appears to the Magistrate upon sufficient evidence that any such animal or article is diseased or unsound or unwholesome or unfit for human food, drink or medicine, the owner or person in whose possession it was found, not being merely a bailee or carrier thereof, shall, if in such case the provisions of section 273 of the Indian Penal Code, 1860 do not apply, be punished with fine which may extend to two hundred rupees and the Magistrate shall cause such animal or article to be destroyed or to be so disposed of as to prevent its being exposed for sale or use for human food or drink or medicine.
 (2) In all prosecutions under this section the Magistrate shall refuse to issue a summons for the attendance of any person accused of an offence against its provisions unless the summons is applied for within a reasonable time from the alleged date of the offence of which such person is accused.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 212
 

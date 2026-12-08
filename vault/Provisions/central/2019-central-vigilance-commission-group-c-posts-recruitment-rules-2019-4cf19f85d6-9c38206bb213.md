@@ -16,7 +16,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title and commencement –
 (1) These rules may be called the Central Vigilance Commission, Group ‘C’ Posts, Recruitment Rules, 2019.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Application. - These rules shall apply to the posts specified in the column 1 of the Schedule annexed to these rules.
+
+## Provision 3
+
 3. Number of post, classification and level in pay matrix. - The number of posts, their classification and the level in pay matrix attached there to shall be as specified in columns 2 to 4 of the said Schedule.
 
 ## Provision 4

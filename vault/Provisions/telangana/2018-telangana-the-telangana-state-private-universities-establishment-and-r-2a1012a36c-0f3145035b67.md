@@ -28,10 +28,6 @@ ESTABLISHMENT OF UNIVERSITY
 
 **Citation candidates**
 
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 4]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 3]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 - [[Provisions/telangana/2018-telangana-the-telangana-state-private-universities-establishment-and-r-2a1012a36c-0f3145035b67#Provision 3]]
 
 ## Provision 3

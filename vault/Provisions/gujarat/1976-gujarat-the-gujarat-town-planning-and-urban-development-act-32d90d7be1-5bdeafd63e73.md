@@ -788,10 +788,6 @@ Provided that the payment made by the appropriate authority on account or the va
 (3) If the owner of a plot fails to exercise the option on or before the date specified in a notice issued to him in that behalf by the appropriate authority, he shall be deemed to have exercised the option of paying contribution in installments and the interest on the contribution shall be calculated from the date specified in the notice, being the date before which he was required to exercise the option.
 (4) Where two or more plots included in the final scheme are of the same ownership the net amount payable by such owner under the provisions of this Act shall be distributed over his several plots in proportion to the increments which is estimated to accrue in respect of each plot unless the owner and the appropriate authority agree to a different method of distribution.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 49]]
-
 ## Provision 88
 
 88. Power of appropriate authority to make agreement.—(1) The appropriate authority shall be competent to make any agreement with any person in respect of any matter which is to be provided for in a town planning scheme, subject to the power of the State Government to modify or disallow such agreement and unless it is otherwise expressly provided therein, such agreement shall take effect on and after the day on which the town planning scheme comes into force.
@@ -1000,6 +996,10 @@ Explanation.- For the purposes of this section-
 ## Provision 117A
 
 117A. Application of provision of section 65 of Bom. Vof 1879. Gujarat Land Revenue Code, 1879.—In respect of the land which is included in the scheme sanctioned under section 65, the provisions of section 65 of the Gujarat Land-Revenue Code, 1879, in so far as obtaining the permission of the Collector for the use of the agricultural land into any non-agriculture purpose is concerned, shall be applicable as per general or specific orders of the State Government made in this behalf.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/b9cf63af809c84fe-299d7f16a84c]]
 
 ## Provision 118
 

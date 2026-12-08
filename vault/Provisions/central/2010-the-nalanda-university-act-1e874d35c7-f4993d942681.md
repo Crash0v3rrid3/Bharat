@@ -207,10 +207,6 @@ Provided that the decision of the authority concerned shall remain suspended dur
 
 21. Privileges and immunities of academic staff, etc.—The members of the academic staff and, where applicable, their dependents or members of the family, shall enjoy such privileges and immunities as the Central Government may, after entering into an agreement with the University, notify under section 3 of the United Nations (Privileges and Immunities) Act, 1947 (46 of 1947).
 
-**Citation candidates**
-
-- [[Provisions/central/1947-the-united-nations-privileges-and-immunities-act-57fafb2ea3-9af52c6b53a6#Provision 3]]
-
 ## Provision 22
 
 22. Authorities of the University.—The following shall be the authorities of the University:—

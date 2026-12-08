@@ -258,7 +258,3 @@ NOTIFICATIONS I Bangalore, dated 11th December, 1963. No. RD 278 VAD 63 In exerc
 1. 18 OF 1961 - Act has come into force in areas of Hebri village other than Seethanadi and in Nadpal village of Karkal Taluk, South Kanara District with effect from 26th day of December, 1963 and in other areas w.e.f. 1-2-2000
 2. KAL Order 1973 Title, Preamble, w.e.f. 1.11.1973 1(1) (2) Amendments (Section-wise) Sections Act No. and year Remarks Title, Preamble KAL Order 1973 w.e.f. 1.11.1973 1(1)(2) KAL Order 1973 w.e.f. 1.11.1973
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-

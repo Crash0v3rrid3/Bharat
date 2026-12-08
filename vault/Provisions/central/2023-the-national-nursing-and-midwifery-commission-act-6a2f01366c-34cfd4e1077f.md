@@ -67,10 +67,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 NATIONAL NURSING AND MIDWIFERY COMMISSION
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. National Nursing and Midwifery Commission.—(1) The Central Government shall constitute a Commission, to be known as the National Nursing and Midwifery Commission, with effect from such date as it may, by notification, appoint, for exercising such powers and discharging such duties as are laid down under this Act.
@@ -347,10 +343,6 @@ REGISTRATION
 (6) Every State Commission shall maintain and regularly update, in digital form, the State Register for Nursing Professionals and Midwifery Professionals and the State Register for Nursing Associates and Midwifery Associates in the specified digital format and supply a physical copy of the same to the Nursing and Midwifery Ethics and Registration Board within three months of the commencement of this Act.
 (7) The Nursing and Midwifery Ethics and Registration Board shall ensure dynamic and electronic synchronisation of the National Register and the State Registers in such a manner that any change in one register is automatically reflected in the other register.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 74]]
-
 ## Provision 26
 
 26. Rights of persons to have licence to practice and to be enrolled in National Register or State Register for Nursing and Midwifery Professionals and their obligations thereto.—(1) Any person having a recognised nursing and midwifery qualification shall have his name and qualifications enrolled in the National Register or the State Register for Nursing and Midwifery Professionals, as the case may be, and shall be granted a licence to practice in such manner and following such procedures, as may be specified by regulations:
@@ -368,10 +360,6 @@ Provided that a foreign citizen who is enrolled in his country as a nursing and 
 (2) Any person who contravenes any of the provisions of this section shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to five lakh rupees, or with both.
 CHAPTER VI
 RECOGNITION OF NURSING AND MIDWIFERY QUALIFICATIONS
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 42]]
 
 ## Provision 28
 

@@ -56,7 +56,3 @@ THE MADHYA PRADESH CINEMAS (REGULATION) ACT, esnictions on powers of 5.. ( 1) Th
 10. The State Government may, by order in writing, Puwer to exempt. exempt, subject to such conditions and restrictions as it may im-pose, 'l:w cinematograph exhibition or class of cinematograph exhibitions from any of the provisions of this Act or of any rules made thereunder.
 11. The Cinematograph Act, 1918 (II of 1918), in so Repeal. far as it relates to matters other than the sanctioning of cinemato-/<I'aph films, is hereby repealed.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 7]]
-

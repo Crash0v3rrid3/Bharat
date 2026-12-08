@@ -32,6 +32,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. Design.- The design of the coins shall be as under:—
 (i) ONE HUNDRED RUPEES OBVERSE: right periphery flanked with the word “INDIA” in English, and it shall also bear the Rupee symbol “`” and denominational value “100” in the international numerals below the Lion Capitol. REVERSE: inscription “BIRTH CENTENARY OF RANI GAIDINLIU” in English, and the year’s figure “1915-2015” shall be written below the portrait in international numerals.
 (ii) FIVE RUPEES OBVERSE: right periphery flanked with the word “INDIA” in English, and it shall also bear the Rupee symbol “`” and denominational value “5” in the international numerals below the Lion Capitol. REVERSE: inscription “BIRTH CENTENARY OF RANI GAIDINLIU” in English, and the year’s figure “1915-2015” shall be written below the portrait in international numerals.
+
+## Provision 5
+
 5. Standard weight and remedy allowed.- The standard weight of the coins of the following denominations, coined to commemorate the occasion of “BIRTH CENTENARY OF RANI GAIDINLIU” and the remedy allowed in making of such coins shall be as specified in the Table below:— TABLE Remedy allowed Denomination of Standard weight In composition In standard coin weight
 (1) (2) (3) (4) 1/500th plus or minus for Silver, 1/100th plus or minus, that is to say the Silver content that is to say, the weight One Hundred Rupees 35 Grams may vary from 498 to 502 per could vary from 34.65 1000. grams to 35.35 grams. 1/100th plus or minus for Copper 1/40th plus or minus, that and Zinc, that is to say Copper is to say, the weight could vary from 74 per cent to could vary from 5.85 Five 76 per cent. and Zinc from 19 grams to 6.15 grams. 6 Grams Rupees per cent to 21 per cent and 1/200th plus or minus for Nickel that is to say Nickel could vary from 4.5 per cent to 5.5 per cent. F. No. 02/21/2014-Coin PANKAJ GUPTA, Under Secy. (SPMC & Coin)
 

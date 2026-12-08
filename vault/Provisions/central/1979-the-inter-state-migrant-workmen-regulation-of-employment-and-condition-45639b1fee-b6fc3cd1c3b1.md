@@ -52,11 +52,6 @@ Explanation.—For the purposes of sub-clause (iii) of this clause, the expressi
 CHAPTER II
 REGISTRATION OF ESTABLISHMENTS EMPLOYING INTER-STATE MIGRANT WORKMEN
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-
 ## Provision 3
 
 3. Appointment of registering officers.—The appropriate Government may, by order notified in the Official Gazette,—

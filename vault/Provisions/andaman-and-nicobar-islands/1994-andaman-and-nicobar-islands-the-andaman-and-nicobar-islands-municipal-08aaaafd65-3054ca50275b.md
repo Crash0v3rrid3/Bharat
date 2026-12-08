@@ -143,6 +143,9 @@ Provided rurt.ner that no such tax snaIl be
 (h) a liqhting rate not exc~ling three per ProVJded that such rate shall not be levied
 (j) ret.ee for general conservemcv or house scavenq inq on such scale terme and conditions' as I to time;
 (k) a fee for qrant f permiSS<1(l to errect a building other than ~ hut; the Administrator. this R~11ation or any other law for the time being in force, the property belonginq to this Requlation, all t X S. rates, fees, or ceases which were beinq lawfully levied before the c~lncement of this Regulaticn shall,until S IOO other provision ie' made under this Regulatioll, continue to be levied ar:d collected. in the same manner in which they were being levied and collected before such ccmencenent.
+
+## Provision 81
+
 81. (1) Every Municipality shall,bc!fore the procedure in imposing any tax, obeerve prescribed in this section. ------ --_ ---~-------------~------~---------~ (2) The Municipality shall. py a,rel30lution passed. at a special ~ting trame, uropoee specifying th following particulars,namely:- __
 (a) the nature of the tax having r&lard to the provisions of section 80:
 (b) the persons or claas of persons WhaD, and the description of property or other taxable things or the circumstances in respect: of. Which, the tax is proposed to be levied;:

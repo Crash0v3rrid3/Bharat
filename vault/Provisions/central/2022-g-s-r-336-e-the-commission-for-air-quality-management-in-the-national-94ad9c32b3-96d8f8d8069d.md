@@ -11,19 +11,23 @@ Original: [[Statutes/central/2022-g-s-r-336-e-the-commission-for-air-quality-man
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
+## Provision 2
 
-1. Short title and commencement,—(1) These rules may be called the Commission for Air Quality Management in the National Capital Region and Adjoining Areas (Form of Annual Statement of Accounts) Rules, 2022.
-(2) They shall come into force on the date of their publication in the Official Gazette.
 2. Definitions.- (1) In these rules, unless the context otherwise requires,-
 (a) “Act” means the Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021 (29 of 2021);
 (b) “Form” means a Form appended to these rules;
 (c) “Schedule” means a Schedule annexed to these rules;
 (d) “year” means the financial year beginning on 1st April and ending on 31st March of the year immediately following.
 (2) Words and expressions used herein and not defined but defined in the Act shall have the same meanings as assigned to them in the said Act.
+
+## Provision 3
+
 3. Annual Statement of Accounts and other relevant records.-(1) The Commission shall, at the end of each financial year, prepare its annual statement of accounts and records in Form ‟A‟ (Balance Sheet), Form „B‟ (Income and Expenditure) and Form „C‟ (Receipt and Payment) and in the Schedule annexed to these rules.
 (2) The Commission shall forward the annual statement of accounts and other relevant records to the Comptroller and Auditor General of India or any other person appointed by him in his behalf at such intervals as may be specified by him.
 (3) The Annual Statement of Accounts of the Commission, as certified by the Comptroller and Auditor general of India or any other person appointed by him in his behalf, together with the audit report thereon after adoption by the Commission shall be forwarded to the Central Government for laying before both Houses of the Parliament.
+
+## Provision 4
+
 4. Maintenance of accounts etc.- The Commission shall preserve the Balance Sheet, Income and Expenditure Account and Receipt and Payment Account referred to in sub-rule(1) of rule 3 for a minimum period of five years following the financial year to which they relate. F. No. Q-15014or09or2021-CPA NARESH PAL GANGWAR, Jt. Secy. FORM A See rule 3(1) The Commission for Air Quality Management in National Capital Region and Adjoining Areas Balance Sheet As at 31st March 20___ (Amount Rs.) Particulars Schedules Current Previous Year Year
 (1) (2) (3) (4) (5) CORPUS or CAPITAL FUND and LIABILITIES 1 Corpus or Capital Fund 1 2 Reserves and Surplus 2 3 Earmarked or Endowment Funds 3 4 Secured Loans and Borrowings 4 5 Unsecured Loans and Borrowings 5 6 Deferred Credit Liabilities 6 7 Current Liabilities and Provisions 7 TOTAL ASSETS 1 Fixed Assets 8 Investments - From Earmarkedor 2 Endowment Funds 9 3 Investments - Others 10 4 Current Assets, Loans and Advances 11 5 Miscellaneous Expenditure (to the extent not written of or adjusted) TOTAL Significant Accounting Policies 24 Contingent Liabilities and Notes on Accounts 25
 NOTES ON ACCOUNTS FORMING PART OF THE ACCOUNTS Note: All Schedules to Balance Sheet shall form part of Account. Place: New Delhi Date: FORM B See rule 3(1) The Commission for Air Quality Management in National Capital Region and Adjoining Areas Income and Expenditure account for the year ended at 31st March 20__ (Amount Rs.) Current Previous Particulars Schedule Year Year
@@ -99,15 +103,4 @@ SIGNIFICANT ACCOUNTING POLICIES (Illustrative)
 8. LEASE Lease rentals are expensed with reference to lease terms.
 9. RETIREMENT BENEFITS Liability towards gratuity payable on death or retirement of employees is accrued based on actuarial valuation. Provision for accumulated leave encashment benefit to the employees is accrued and computed on the assumption that employees are entitled to receive the benefit as at each year end.
 SCHEDULE-25 CONTINGENT LIABILITIES AND NOTES ON ACCOUNTS (Illustrative)
-1. CONTINGENT LIABILITIES Claims against the Entity not acknowledged as debts - Rs……………… (PreviousyearRs………………) In respect of: - Bank guarantees given by or on behalf of the Entity - Rs. (Previous year Rs.___________________). - Letters of Credit opened by Bank on behalf of the Entity - Rs. (Previous year Rs._______________). - Bills discounted with banks Rs.___________________ (PreviousyearRs._____________________). Disputed demands in respect of Income Tax, Sales Tax and Municipal Tax. In respect claims from parties for non-execution of orders, but contested by the Entity -Rs. (Previous year Rs._________________). The Commission has a future obligation to pay the sanctioned amount for various research and training programmes, subject to fulfillment of certain terms and conditions. Therefore, it has been treated as contingent liability against which liability may arise to pay in future. Following are the respective programmes: 1 Research on Air Quality Management ______________ 2 Training ______________ Total ______________
-2. CAPITAL COMMITMENTS Estimated value of contracts remaining to be executed on capital account and not provided for(net of advances) Rs.(Previous year Rs. ).
-3. LEASE OBLIGATIONS Future obligations for rentals under finance lease arrangements for plant and machinery amount to Rs. (Previous year Rs._ ).
-4. CURRENTASSETS,LOANSANDADVANCES
-(i) In the opinion of the Management, the current assets, loans and advances have a value on realization in the ordinary course of business, equal at least to the aggregate amount shown in the Balance Sheet.
-(ii) Loans and advances paid up to the F.Y. ending ________ to various Govt. Departments, staff and others of Rs. _______ are adjustable against expenses and under settlement by concern department.
-5. TAXATION In view of there being no taxable income under Income-Tax Act 1961, no provision for Income tax has been considered necessary.
-6. FOREIGNCURRENCYTRANSACTIONS Value of Imports calculated on C.I.F Basis: - Purchase of finished Goods - Raw Materials and Components(Including intransit) - Capital Goods - Stores, Spares and Consumables Expenditure in foreign currency: - Travel - Remittances and Interest payment to Financial Institutions or Banks in Foreign Currency - Other expenditure: - Commission on Sales - Legal and Professional Expenses - Miscellaneous Expenses - Earnings Value of Exports on FOB basis
-7. Remuneration to auditors: As Auditors - Taxation matters - For Management services - For certification - Others
-8. Corresponding figures for the previous year have been regrouped or rearranged, wherever necessary.
-9. Schedules 1 to 25 are annexed to and form an integral part of the Balance Sheet as at_______ and the Income and Expenditure Account for the year ended on that date.
 

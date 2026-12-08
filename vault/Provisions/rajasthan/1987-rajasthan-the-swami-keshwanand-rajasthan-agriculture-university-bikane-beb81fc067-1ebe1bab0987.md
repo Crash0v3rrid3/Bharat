@@ -11,104 +11,6 @@ Original: [[Statutes/rajasthan/1987-rajasthan-the-swami-keshwanand-rajasthan-agr
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title and commencement. –(1) This Act may be called The Swami Keshwanand Rajasthan Agriculture University, Bikaner Act, 1987
-(2) It shall and shall be deemed to have come into force on such date as the State Government may, by notification in the Official Gazette, appoint.
-2. Definitions -In this Act, unless the context otherwise requires,--
-(a) "Academic Council" means the Academic Council of the University as constituted under section 12;
-(b) "agriculture" means and includes the basic and allied sciences of soil and water management, crop production including production of all the garden crops, animal husbandry including veterinary science and dairy science, fisheries, forestry including farm forestry, home science, agricultural engineering and technology marketing, processing, co-operaton, land use and management and the economic and social uplift of the rural people;
-(c) "appointed day" means the date appointed under sub-section (2) of section 1 for the coming into force of this Act;
-(d) "Authority" means an Authority of the University as specified in section 10;
-(e) "Board" means the Board of Management of the University as constituted under section 11;
-(f) "college" means a constituent college of the University under the direct control and management of the Board or of the Principal Executive Officer of the University whether located at the headquarters of the University or elsewhere and includes each of the campuses of a college;
-(g) "employee" means any person appointed in or by the University, other than a teacher of the University;
-(h) "Extension Programme" means the educational activities concerned with the training of farmers and other groups serving agriculture in improved agricultural practices and the various phases of scientific technology related to agriculture and agriculture production and marketing;
-(i) "faculty" means members of the teaching, research and extension staff of a college or division of the university having the rank of Assistant Professor and above;
-(j) "Government" means the Government of the State of Rajasthan;
-(k) "hostel" means a place to residence for students of the University maintained or recognised by the University either as a part of or separate from a college;
-(l) "Officer" means an officer of the University as specified in section 18 or otherwise in the employment of the University designated as an officer in the Statutes;
-(m) "Ordinance" or "ordinance of the University" shall mean an ordinance made under section 30;
-(n) "Prescribed" means as prescribed by the Statutes of the University;
-(o) "Principal" means the Chief Executive Officer of a college which is or has been or is to be taken over as a constituent college of the University;
-(p) "Regulations" means the regulations and procedures made for the operation and functioning of the Authorities specified in section 10 and includes the provisions made by the Academic Council for the establishment or maintenance of the academic standards of the University and the provisions for the conduct of the staff and students;
-(q) "State" means the State of Rajasthan;
-(r) "Statutes" means the Statutes of the University governing the matters of policy and procedure in the University as contained in the Schedule and as amended from time to time;
-(s) "student" means a person enrolled in the University for taking a course of study for a degree, diploma, certificate of other academic distinction;
-(t) "teacher" means a professor, reader or lecturer or any other person appointed or recognised by the University for imparting instructions to students or guiding research work or engaged for giving training or instructions in an extension programme and includes a person declared by the Statutes to be a teacher; and
-(u) "University" means The Swami Keshwanand Rajasthan Agriculture University, Bikaner constituted under this Act.
-CHAPTER - II Nature, Objects and Admission
-3. University to be a body corporate (1) There shall be constituted in the State of Rajasthan a University by the name of The Swami Keshwanand Rajasthan Agriculture University, Bikaner.
-(2) The University shall consist of a Chancellor, a Vice-Chancellor, a Board of Management, an Academic Council and other authorities and officers as specified in this Act or in the Statutes.
-(3) The University shall be a body corporate having perpetual succession and a common seal and may sue or be sued by its corporate name.
-(4) The University shall be competent to acquire, hold, manage, lease, sell or otherwise transfer any movable or immovable property including trust property which may be vested in or acquired by the University and may also borrow moneys from the Central Government, the State Government or any financial institution approved by the Government. The University may enter into a contract and do all other acts or things which are necessary for the purposes of this Act.
-(5) In all suits and proceedings by or against the University, the pleadings shall be signed and verified by the officer authorised by the Vice-Chancellor.
-(6) The headquarters of the University shall be at Bikaner. It shall have such colleges, campuses and affiliated institutions as may be determined by the State Government, by notification in the Official Gazette, on the appointed day and from time to time.
-4. Jurisdiction--(1) The territorial jurisdiction of the University shall for the purpose of teaching, research and extension in the field of agriculture, be the whole of the State of Rajasthan.
-(2) The University shall be competent to conduct a programme for the training of field extension workers and to run extension or training centres for agriculture.
-(3) All colleges, research stations, extension centres and other institutions functioning under the direct control of supervision of the University shall be the constituent units of the University under its complete management and control.
-5. Objects of the University-- The University shall extend and regulate its functions for the following objects, namely:-
-(a) for imparting education in agriculture and allied and different branches of study;
-(b) for the advancement of learning and research work in agriculture and allied sciences;
-(c) for undertaking extension education programmes specially for the rural people of the State of Rajasthan; and
-(d) for such other work activity or project as the University may deem proper to undertake in order to achieve the objects for which it has been established.
-6. Admission-- (1) The University shall, subject to the provisions of this Act and the Statutes, be open to all persons who fulfill the prescribed academic standards for admission and are not below the minimum standards prescribed in this behalf.
-(2) The University shall admit to any course of study such number of students that can be accommodated in the faculty or college or department of the University in accordance with the directions of the Academic Council.
-(3) The University shall reserve such seats in a course of study for the candidates belonging to scheduled castes and scheduled tribes and the candidates from other States of India as may be determined by the Government from time to time. The University may lay down the minimum standards specifically in respect of such candidates.
-CHAPTER – III Powers and Functions of the University and the Chancellor
-7. Powers and Functions of the University-- (1) The University shall exercise the powers and perform the functions as under:-
-(a) to provide for instructions in agriculture and allied branches of learning;
-(b) to facilitate research in agriculture and allied branches of learning;
-(c) to disseminate the findings of research and technical information through extension programmes;
-(d) to give degrees, diplomas, certificates and other academic distinctions including honorary degrees;
-(e) to conduct courses of study and to hold examinations and tests;
-(f) to provide lectures, training and instructions to field workers, farmers and others who are not enrolled as regular students of the University;
-(g) to co-ordinate with other Universities, institutions, organisations and authorities in order to carry out the purposes of this Act and to achieve the objects specified in section 5;
-(h) to run and maintain colleges, institutions, laboratories, centres, libraries, research stations, museums, etc.;
-(i) to create posts in teaching research and extension programme and to appoint persons to such posts;
-(j) to create administrative and other posts and to appoint persons to such posts;
-(k) to institute and award fellowships, scholarships, prizes, etc. in accordance with the Statutes;
-(l) to build, maintain and manage buildings, offices residences, hostels, etc. for teachers, students, officers and staff;
-(m) to fix and collect fees and other charges as may be prescribed;
-(n) to enforce and maintain discipline among the teachers, students, officers and staff and to make necessary arrangements in order to promote their welfare and to improve their service conditions; and
-(o) to do all other acts and things which may be necessary to further the objects of the University or which are incidental or ancillary to achieve those objects.
-8. Chancellor --(1) The Governor of the State shall be the ex-officio Chancellor of the University.
-(2) The Chancellor may give any direction, take any action and do any thing as may be necessary under the provisions of this Act and the Statutes.
-9. Power to order inspection or enquiry--(1) The Chancellor shall have power to order an inspection, by such person as he may appoint, of the University and its buildings, research stations, laboratories, centres, libraries, museums, workshops and equipments and also of any institution, college or hostel administered, controlled or maintained by the University. An inspection or enquiry may also be made, as directed by the Chancellor, into the teaching or other work conducted by or under the auspices of the University or any matter connected with the administration or the finances of the University.
-(2) The Chancellor shall, before ordering an inspection or enquiry, give a notice to the University in this behalf. The University may appoint a person as its representative for being present and be heard at the inspection or enquiry.
-(3) The Chancellor may communicate to the University his views on the result of the inspection or enquiry and may, after obtaining the comments of the University, advise the University on the action to be taken within a period fixed by him.
-(4) The University shall, within the period so fixed, send a report to the Chancellor about the action taken or proposed to be taken with respect to the advice given by the Chancellor under sub-section (3).
-(5) The Chancellor may, where action is not taken by the University in accordance with the advice given by him under sub-section (3), issue directions, as he may deem fit, and the University shall be bound to comply with such directions.
-(6) Where the Chancellor is of the opinion that the affairs of the University are not being conducted in furtherance of its objects or in accordance with the provision of this Act so as to maintain the standards of teaching, examination, research or extension programme, he may call upon it to send comments or explanation in this behalf. In case the University fails to send, or sends unsatisfactory, comments or explanation, the Chancellor may issue such instructions as may appear to be necessary or desirable.
-(7) The University shall furnish such information relating to its administration as the Chancellor may require.
-CHAPTER – IV Authorities of the University
-10. Authorities--The following shall be the authorities of the University, namely:-
-(a) Board of Management;
-(b) Academic Council;
-(c) Board of Studies for each Faculty and Post-graduate studies; and
-(d) Such other body as may be declared by the Statutes to be the Authority of the University.
-11. Board of Management-- (1) The Vice-Chancellor shall, as soon as may be after the appointed day, order the constitution of the Board of Management in accordance with the provisions of the statutes.
-(2) The Board shall consist of such members, exercise such powers and perform such functions as may be prescribed.
-12. Academic Council--(1) There shall be an Academic Council of the University which shall be in charge of the academic affairs of the University and shall, subject to the provisions of this Act and the Statutes, supervise control and regulate the standards of instructions and examinations in the University and all matters connected with education training and research.
-(2) The Vice-Chancellor shall, as soon as may be after the appointed day, order the constitution of the Academic Council in accordance with the provisions of the Statutes.
-(3) The Academic Council shall consist of such members, exercise such powers and perform such functions as may be prescribed.
-13. Board of Studies--(1) There shall be a Board of Studies in each faculty and for Post-graduate studies.
-(2) A Board of studies shall be constituted in the manner, consist of such members, exercise such powers and perform such functions as may be prescribed.
-14. Other Authority-- A body declared by the Statutes to be the Authority of the University of the University under clause (d) of section 10 shall be constituted in the manner, consist of such members, exercise such powers and perform such functions as may be prescribed.
-15. Dispute relating to appointment as member--If any dispute arises as to whether any person was duly nominated elected or appointed to any Authority, the matter may be referred to the Chancellor whose decision thereon shall be final.
-16. Temporary vacancy in the Authority--Any temporary vacancy, other than that of an ex-officio member, in any Authority shall, as soon as may be, be filled in the same manner as has been prescribed for nomination, election or appointment in the case of a permanent vacancy. The person filling the temporary vacancy shall become a member of such Authority for the residue of the term for which the person whose place he fills would have been a member.
-17. Vacancy not to invalidate a proceeding--No act or proceeding of any Authority shall be called in question or held to be invalid merely be reason of any vacancy of membership in such Authority.
-CHAPTER - V Officers of the University
-18. Officers of the university--The following shall be the officers of the University namely:-
-(a) Vice-Chancellor;
-(b) Pro Vice-Chancellor;
-(c) Registrar;
-(d) Comptroller:
-(e) all Directors;
-(f) all Deans;
-(g) Librarian; and
-(h) any other person declared by the Statutes to be the officer of the University.
-
 ## Provision 19
 
 19. Vice-Chancellor--(1) The Vice-Chancellor shall be a whole-time paid officer of the University and shall be appointed by the Chancellor in consultation with the State Government upon the recommendation of a Selection Committee consisting of –
@@ -227,8 +129,13 @@ Provided that no such order shall be made after the expiry of three years from t
 LAW (LEGISLATIVE DRAFTING) DEPARTMENT (GROUP-II)
 NOTIFICATION Jaipur, October 6, 2021 No. F. 2(27)Vidhi/2/2019.- In pursuance of Clause (3) of Article 348 of the Constitution of India, the Governor is pleased to authorise the publication in the Rajasthan Gazette of the following translation in the English language of Swami Keshwanand Rajasthan Krishi Vishwavidyalaya, Bikaner (Sanshodhan) Adhiniyam, 2020 (2021 Ka Adhiniyam Sankhyank 15):-(Authorised English Translation)
 THE SWAMI KESHWANAND RAJASTHAN AGRICULTURE UNIVERSITY, BIKANER (AMENDMENT) ACT, 2020 (Act No. 15 of 2021) (Received the assent of the Governor on the 5th day of October, 2021) An Act further to amend the Swami Keshwanand Rajasthan Agriculture University, Bikaner Act, 1987. Be it enacted by the Rajasthan State Legislature in the Seventy-second Year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Swami Keshwanand Rajasthan Agriculture University, Bikaner (Amendment) Act, 2020.
-(2) It shall come into force at once.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
+## Provision 2
+
 2. Amendment of section 19, Rajasthan Act No. 39 of 1987.- For the existing section 19 of the Swami Keshwanand Rajasthan Agriculture University, Bikaner Act, 1987(Act No. 39 of 1987), hereinafter referred to as the principal Act, the following shall be substituted, namely:-“19. The Vice-Chancellor.- (1) The Vice-Chancellor shall be a whole-time paid officer of the University.
 (2) No person shall be eligible to be appointed as Vice-Chancellor unless he is, a distinguished academician in agriculture education having a minimum of ten years experience as Professor in a University or college or ten years experience in an equivalent position in a reputed research and/ or academic administrative organization and, of a highest level of competence, integrity, morals and institutional commitment.
 (3) The Vice-Chancellor shall be appointed by the Chancellor in consultation with the State Government from amongst the persons included in the panel recommended by the Search Committee consisting of-
@@ -253,6 +160,9 @@ Provided that the same person shall be eligible for reappointment for a second t
 (a) leave on full pay at the rate of one day for every eleven days of active service; and
 (b) leave on half pay at the rate of twenty days for each completed year of service:
 Provided that leave on half pay may be commuted as leave on full pay on production of medical certificate.”.
+
+## Provision 3
+
 3. Insertion of new sections 19-A and 19-B, Rajasthan Act No. 39 of 1987.- After section 19, so amended and before the existing section 20 of the principal Act, the following shall be inserted, namely:-“19-A. Removal of Vice-Chancellor.- (1) Notwithstanding anything contained in this Act, if at any time, on the report of the State Government or otherwise, in the opinion of the Chancellor, the Vice-Chancellor wilfully omits or refuses to carry out the provisions of this Act or abuses the powers vested in him or if otherwise appears to the Chancellor that the continuance of the Vice-Chancellor in office is detrimental to the interest of the University, the Chancellor may, in consultation with the State Government, after making such inquiry as he deems proper, by order, remove the Vice-Chancellor:
 Provided that the Chancellor may, in consultation with the State Government, at any time before making such order, place the Vice-Chancellor under suspension, pending enquiry:
 Provided further that no order shall be made by the Chancellor unless the Vice-Chancellor has been given a reasonable opportunity of showing cause against the action proposed to be taken against him.

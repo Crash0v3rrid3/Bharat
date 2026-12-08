@@ -68,7 +68,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 RAMESH CHANDRA PANDA
 SECRETARY TO GOVERNMENT 63
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-

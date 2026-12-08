@@ -11,6 +11,121 @@ Original: [[Statutes/central/1996-the-chemical-accident-emergency-planning-prepa
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short Title and Commencement.-
+(1) These rules may be called the Chemical Accidents (Emergency Planning, Preparedness and Response) Rules, 1996.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 3
+
+3. Constitution of Central Crisis Group.-
+(1) The Central Government shall constitute a Central Crisis Group for management of chemical accidents and set up a Crisis Alert System in accordance with the provisions of Rule-4 within thirty days from the date of the commencement of these rules.
+(2) The composition of the Central Crisis Group shall be as specified in Schedule 5.
+(3) The Central Crisis Group shall meet at least once in six months and follow such procedure for transaction of business as it deems fit.
+(4) Notwithstanding anything contained in sub-rule (2), the Central Crisis Group may co-opt any person whose assistance or advice is considered useful in performing any of its functions to participate in the deliberations of any of its meetings.
+
+## Provision 4
+
+4. Constitution of Crisis Alert System.-The Central Government shall,-
+(a) set up a functional control room at such place as it deems fit;
+(b) set up an information net working system with the State and district control rooms;
+(c) appoint adequate staff and experts to man the functional control room;
+(d) publish a list of Major Accident Hazard installations;
+(e) publish a list of major chemical accidents in chronological order;
+(f) publish a list of members of the Central, State and District Crisis Groups;
+(g) take measures to create awareness amongst the public with a view to preventing chemical accidents.
+
+## Provision 5
+
+5. Functions of the Central Crisis Group.-
+(1) The Central Crisis Group shall be the apex body to deal with major chemical accidents and to provide expert guidance for handling major chemical accidents.
+(2) Without prejudice to the functions specified under sub-rule (1), the Central Crisis Group shall, -
+(a) continuously monitor the post-accident situation arising out of a major chemical accident and suggest measures for prevention and to check recurrence of such accidents;
+(b) conduct post-accident analysis of such major chemical accidents and evaluate responses;
+(c) review district off-site emergency plans with a view to examine its adequacy in accordance with the Manufacture, Storage and Import of Hazardous Chemicals, Rules, and suggest measures to reduce risks in the Industrial pockets;
+(d) review the progress reports submitted by the State Crisis Groups;
+(e) respond to queries addressed to it by the State Crisis Groups and the District Crisis Groups;
+(f) publish a State-wise list of experts and officials who are concerned with the handling of chemical accidents;
+(g) render, in the event of a chemical accident in a State, all financial and infrastructural help as may be necessary.
+
+## Provision 6
+
+6. Constitution of State Crisis Group.-
+(1) The State Government shall constitute a State Crisis Group for management of chemical accidents within thirty days from the date of the commencement of these rules.
+(2) The composition of the State Crisis Group shall be as specified in Schedule 6.
+(3) The State Crisis Group shall meet at least once in three months and follow such procedure for transaction of business as it deems fit.
+(4) Notwithstanding anything contained in sub-rule (2), the State Crisis Group may co-opt any person whose assistance or advice is considered useful in performing any of its functions, to participate in the deliberation of any of its meetings.
+
+## Provision 7
+
+7. Functions of the State Crisis Group.-
+(1) The State Crisis Group shall be the apex body in the State to deal with major chemical accidents and to provide expert guidance for handling major chemical accidents.
+(2) Without prejudice to the functions specified under sub-rule (1), the State Crisis Group shall,-
+(a) review all district off-site emergency plans in the State with a view to examine its adequacy in accordance with the Manufacture, Storage and Import of Hazardous Chemicals, Rules and forward a report to the Central Crisis Group once in three months;
+(b) assist the State Government in managing chemical accidents at a site;
+(c) assist the State Government in the planning, preparedness and mitigation of major chemical accidents at a site in the State;
+(d) continuously monitor the post accident situation arising out of a major chemical accident in the State and forward a report to the Central Crisis group;
+(e) review the progress report submitted by the District Crisis groups;
+(f) respond to queries addressed to it by the District Crisis groups;
+(g) publish a list of experts and officials in the State who are concerned with the management of chemical accidents.
+
+## Provision 8
+
+8. Constitution of the District and Local Crisis Group.-
+(1) The State Government shall cause to be constituted within thirty days from the date of commencement of these rules,-
+(a) District Crisis Groups;
+(b) Local Crisis Groups;
+(2) The composition of the District Crisis Group and the Local Crisis Groups shall be as specified in Schedule 7 and 8 respectively.
+(3) The District Crisis Group shall meet every forty five days and send a report to the State Crisis Group;
+(4) The Local Crisis Group shall meet every month and forward a copy of the proceedings to the District Crisis Group.
+
+## Provision 9
+
+9. Functions of the District Crisis Group.-
+(1) The District Crisis Group shall be the apex body in the district to deal with major chemical accidents and to provide expert guidance for handling chemical accidents;
+(2) Without prejudice to the functions specified under sub-rule (1), the District Crisis Group shall,-
+(a) assist in the preparation of the district off-site emergency plan;
+(b) review all the on-site emergency plans prepared by the occupier of Major Accident Hazards installation for the preparation of the district off-site emergency plan;
+(c) assist the district administration in the management of chemical accidents at a site lying within the district;
+(d) continuously monitor every chemical accident;
+(e) ensure continuous information flow from the district to the Central and State Crisis Group regarding accident situation and mitigation efforts;
+(f) forward a report of the chemical accident within fifteen days to the State Crisis Group;
+(g) conduct at least one full scale mock-drill of a chemical accident at a site each year and forward a report of the strength and the weakness of the plan to the State Crisis Group.
+
+## Provision 10
+
+10. Functions of the Local Crisis Group.-
+(1) The Local Crisis Group shall be the body in the industrial pocket to deal with chemical accidents and coordinate efforts in planning, preparedness and mitigation of a chemical accident;
+(2) Without prejudice to the functions specified under sub-rule (1), the Local Crisis Group shall,-
+(a) prepare local emergency plan for the industrial pocket;
+(b) ensure dovetailing of the local emergency plan with the district off-site emergency plan;
+(c) train personnel involved in chemical accident management;
+(d) educate the population likely to be affected in a chemical accident about the remedies and existing preparedness in the area;
+(e) conduct at least one full scale mock-drill of a chemical accident at a site every six months forward a report to the District Crisis Group;
+(f) respond to all public inquiries on the subject.
+
+## Provision 11
+
+11. Powers of the Members of the Central, State and District Crisis Groups.-
+(1) The Members of the Central Crisis Group, State Crisis Groups and District Crisis Groups shall be deemed to be persons empowered by the Central Government in this behalf under sub-section (1) of section 10 of the Environment (Protection) Act, 1986.
+
+## Provision 12
+
+12. Aid and Assistance for the Functioning of the District and Local Crisis Groups.-
+(1) The Major Accident Hazard installations in the industrial pockets in the district shall aid, assist and facilitate functioning of the District Crisis Group;
+(2) The Major Accident Hazard installations in the industrial pockets shall also aid, assist and facilitate the functioning of the Local Crisis Group.
+
+## Provision 13
+
+13. Information to the Public.-
+(1) The Central Crisis Groups shall provide information on request regarding chemical accident prevention, preparedness and mitigation in the country;
+(2) The State Crisis Group shall provide information on request regarding chemical accident prevention, preparedness and mitigation to the public in the State;
+(3) The Local Crisis Group shall provide information regarding possible chemical accident at a site in the industrial pocket and related information to the public on request;
+(4) The Local Crisis Group shall assist the Major Accident Hazard installations in the industrial pocket in taking appropriate steps to inform persons likely to be affected by a chemical accident.
+SCHEDULE-1 See rule 2(b) & 2(j) PART – 1
+(a) Toxic Chemicals: - Chemicals having the following values of acute toxicity and which owing to their physical and chemical properties, are capable of producing major accident hazards: Sl. Degree of Oral Toxicity Dermal Inhalation No. Toxicity LD 50(mg/kg) Toxicity toxicity by (Dermal LD50) dust & mists (mg/kg) ( mg/l) 1 Extremely 1-50 1-200 0.1-0.5 toxic
+
 ## Provision 91
 
 91. Chloroaniline, –2

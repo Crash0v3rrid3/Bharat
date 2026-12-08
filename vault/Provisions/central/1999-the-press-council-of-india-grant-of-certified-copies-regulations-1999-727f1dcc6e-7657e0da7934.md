@@ -53,7 +53,3 @@ NOTIFICATION New Delhi, the 1st October, 1999 PRESS COUNCIL OF INDIA (GRANT OF C
 ANNEXURE-I S.No. Dare of Amount and Name of the Date and the Date of delivery Signature of the application the number of applicant balance amount of the copy person the Postal of copying fee Order deposited
 (1) (1) (3) (4) (5) (6) (7)
 
-**Citation candidates**
-
-- [[Provisions/central/1978-the-press-council-act-cab45df72d-be688d7bf27d#Provision 26]]
-

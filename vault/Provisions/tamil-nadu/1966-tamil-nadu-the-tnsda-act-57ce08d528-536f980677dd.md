@@ -45,10 +45,6 @@ MISCELLANEOUS
 1. The Government may, by notification, authorize any Officer or authority subordinate to them to exercise any one or more of the powers vested in them by or under this Act, except the power to make rules under any of the provisions of this Act, and may in like manner withdraw such authority.
 2. The exercise of any powers delegated under sub section I shall be subject to such restrictions and conditions as may be prescribed or as may be specified in the notification and also to control and revision by the Government or by such officer or authority subordinate to them as may be empowered by them in this behalf. The Government shall also have power to control and revise the acts of proceedings of any officer or authority so empowered.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
-
 ## Provision 29
 
 29. Penalties -1. Whoever – i. destroys, removes, injures, alters, defaces, imperils or misuses protected monument, or encroaches upon or build on such monument or site thereof, or ….20 ii. being the owner or occupier of a protected monument, contravenes an order made under sub-section 1 of section 8 or under sub-section 1 of section 9, or iii. removes from a protected monument any sculpture, carving, image, bas-relief, inscription or other like object, or iv. does any act in contravention of sub-section 1 of section 18. shall be punishable with imprisonment for a term which may extend to three months or with fine which may extend to five thousand rupees or with both.

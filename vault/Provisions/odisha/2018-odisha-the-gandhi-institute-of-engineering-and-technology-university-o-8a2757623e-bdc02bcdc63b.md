@@ -51,10 +51,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE UNIVERSITY
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and incorporation.—(1) Subject to provisions of section 5 with effect from such date as the State Government may, by notification, appoint in this behalf ( herein after referred to as the appointed date), there shall be established in the State of Odisha a non-affiliating Unitary University at Kharling in Gunupur Tahasil in the district of Rayagada by the name of “Gandhi Institute of Engineering and Technology University, Odisha” after Corpus Fund is set up by the Sponsoring Body in accordance with the provisions of section 45.

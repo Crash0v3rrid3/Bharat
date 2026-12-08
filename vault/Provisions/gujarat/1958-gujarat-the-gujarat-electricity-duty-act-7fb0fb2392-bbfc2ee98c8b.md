@@ -40,10 +40,6 @@ Explanation III.–For the purpose of this clause, an undertaking engaged in the
 (ii) an area in regard to which a notification has been issued under section 305A of the said Act, the population of which as ascertained at the last preceding census of which the relevant figures have been published does not exceed five thousand; * * * * * *
 (f) “urban area” means an area which is not a rural area.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 14]]
-
 ## Provision 3
 
 3. Duty on units of energy consumed.—(1) Subject to the provisions of sub-section (2) (2AA), (2AAA), (2B) and (3), there shall be levied and paid to the State Government a duty on the consumption of electricity (hereinafter in this Act referred to as “electricity duty”) at the rates specified below:-
@@ -93,10 +89,6 @@ Provided that where the licensee has been unable to recover his dues for the ene
 (b) allow deferment of payment of electricity duty under such circumstances, on such conditions and for such period not exceeding five years in aggregate, if deferment is allowed for hundered per cent. of the payment liability of electricity duty and not exceeding seven years in aggregate, if deferment is allowed for fifty per cent. of the payment liability of electricity duty as may be prescribed.
 (4) The licensee, or as the case may be, the person supplying energy free of charge shall be entitled to a rebate of such amount as may from time to time be determined by the State Government, regard being had to the cost of collection of the duty incurred by such licensee, or person supplying energy free of charge.
 (5) Every licensee who uses energy and every person, not being a licensee, who generates energy for his own use shall pay to the State Government at the time and in the manner prescribed the proper electricity duty payable under this Act on the units of energy consumed by him.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
 
 ## Provision 5
 
@@ -237,6 +229,5 @@ PART II Where any dispute arises—
 
 **Citation candidates**
 
-- [[Provisions/gujarat/1947-gujarat-the-gujarat-primary-education-act-5122e4f9be-da139e7dfbf3#Provision 2]]
 - [[Statutes/gujarat/1973-gujarat-the-gujarat-secondary-and-higher-secondary-education-act-549a853fb3-a2546ef90435]]
 

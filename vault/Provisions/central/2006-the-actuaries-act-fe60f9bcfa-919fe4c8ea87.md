@@ -237,10 +237,6 @@ Explanation.—The expression "public financial institution" means a financial i
 CHAPTER III
 REGISTER OF MEMBERS
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-
 ## Provision 23
 
 23. Register.—(1) The Council shall maintain in the specified manner a register of the members of the Institute.
@@ -311,10 +307,6 @@ APPEALS
 32. Constitution of Appellate Authority.—The Appellate Authority constituted under sub-section
 (1) of section 22A of the Chartered Accountants Act, 1949 (38 of 1949), shall be deemed to be the Appellate Authority for the purposes of this Act subject to the modification that for clause (b) of said sub-section (1), the following clause had been substituted, namely:— “(b) the Central Government shall, by notification, appoint two part-time Members from amongst the persons who have been members of the Council of the Institute of Actuaries for at least one full term and who are not sitting members of the Council;”.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 22A]]
-
 ## Provision 33
 
 33. Term of office of Members of Authority.—A person appointed as a Member shall hold office for a term of three years from the date on which he enters upon his office or until he attains the age of sixty-seven years, whichever is earlier.
@@ -322,10 +314,6 @@ APPEALS
 ## Provision 34
 
 34. Allowances, conditions of service of Members and procedure, etc., of Authority.—The provisions of section 22C, section 22D and section 22F of the Chartered Accountants Act, 1949 (38 of 1949) shall apply to the Authority in relation to allowances and terms and conditions of service of its Chairperson and members, and in discharge of its functions under this Act as they apply to it in the discharge of its functions under the Chartered Accountants Act, 1949.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 22F]]
 
 ## Provision 35
 

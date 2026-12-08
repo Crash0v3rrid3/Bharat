@@ -84,6 +84,9 @@ Provided also that while preparing the annual plan for the next financial year, 
 (ix) Place the audited accounts along with an annual report before the Governing Council for its approval within sixty days of closure of financial year;
 (x) Do all other things which are necessary for smooth functioning and management of the trust; and
 (xi) Lay down the procedure for the functioning of the trust; Provided that prior to implementation of such procedure, same has to be approved by the State Government.
+
+## Provision 13
+
 13. Trust Fund.- (1) The Trust fund of the District Mineral Foundation Trust shall include the following namely:-
 (i) The initial settlement of Rs. 1,000/- (Rupees one thousand only) made by the Government;
 (ii) Any grant, contribution or other moneys received from the Government or from any other agency, institution of person;
@@ -176,6 +179,9 @@ Explanation:For the purpose of this clause unutilized fund means the balance tru
 (i) clause (i) of sub-rule (7) to the State Mineral Fund shall be made within fifteen days from the date of commencement of the Rajasthan District Mineral Foundation Trust (Amendment) Rules, 2020; and
 (ii) clause (ii) of sub-rule (7) to the State Mineral Fund shall be made from the month in which Trust is liable for transfer of fund latest by the 10th day of the next month:
 Provided that the installments for the month of April, May and June, 2020, if liable for transfer, shall be transferred upto 15th July, 2020.
+
+## Provision 16
+
 16. Agencies to be engaged by the Trust for execution of the proposal.- (1) The District Mineral Foundation Trust may engage any agency of the Government and assign any specific proposal/project to be carried out through such agency.
 (2) The trust may also empanel qualified agencies e.g. Non-Government Organization who are working in the field. However, as far as possible, priority shall be given to agency of the Government working in the same field.
 17. Charging of Expenses- The trustees shall be entailed to charge the trust fund with the following expenses, namely:-
@@ -184,10 +190,6 @@ Provided that the installments for the month of April, May and June, 2020, if li
 (c) All expenses in connection with any legal proceedings by or against the trustee concerning the affairs of the trust including professional fees and costs of any legal advisor.
 (d) All legal and statutory expenses incurred in the operation or execution of the trust including all levies, duties and other charges paid/payable in connection with the affairs of the trust.
 (e) All expenses in connection with the holding of its meetings and other proceedings as per the norms of the State Government.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
 
 ## Provision 18
 

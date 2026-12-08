@@ -90,10 +90,6 @@ THE FUND
 (3) The Bank shall nominate one of the trustees to be the Chairman of the Board of trustees. The Bank shall also nominate a trustee to be an alternate Chairman who shall act as Chairman in the absence of the Chairman.
 (4) The term of appointment of trustee shall be for a period of three years and the Bank may re-appoint a trustee who has already completed his term; provided that no trustee shall be appointed for more than two terms.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-
 ## Provision 9
 
 9. Trustees to carry out the directions of the Bank – The trustees shall comply with all such directions as may be given by the Bank for the proper functioning of the Fund.
@@ -470,9 +466,4 @@ Provided that on and from the 1st day of May 2005, in respect of employees who r
 3. It is certified that no employee/officer of Canara Bank is likely to be affected adversely by the Notification being given retrospective effect.
 EXPLANATORY MEMORANDUM FOR THE CLAUSES WHICH HAVE
 RETROSPECTIVE EFFECT The Regulations which have been given retrospective effect are as per the agreed terms and conditions of the settlements and Joint Notes signed between the Indian Banks’ Association on behalf of member banks on the basis of specific mandate given by the respective banks in this regard and apex level workmen unions and officers’ associations of the banks. Therefore, interests of no person shall be adversely affected by such retrospective effect. I Disclaimer: Though utmost care has been taken during the preparation of this Document on " Canara Bank (Employees') Pension Regulations, 1995”, the Bank reserves the right to rectify inadvertent errors, if any.
-
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

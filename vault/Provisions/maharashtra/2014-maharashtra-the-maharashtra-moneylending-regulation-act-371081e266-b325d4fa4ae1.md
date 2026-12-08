@@ -90,13 +90,6 @@ Explanation.—The expression “ tenant ” shall have the meaning assigned to 
 (vi) a factory owner, but does not include an artisan or a person who sells his agricultural produce or cattle or buys agricultural produce or cattle for his use.
 Explanation.— For the purposes of this clause, an “artisan” means a person who does not employ more than ten workers in a manufacturing process on any one day of the twelve months immediately preceding.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 56]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of Registrar General and other officers to assist him.— (1) The State Government may, by notification in the Official Gazette, appoint the Registrar General of Money-Lending and such number of Divisional Registrars, District Registrars and Assistant Registrars as it thinks proper.

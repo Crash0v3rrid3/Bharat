@@ -170,10 +170,6 @@ Provided that no person shall be compelled for the purpose of any investigation 
 (a) as might prejudice the security or defence or international relations of India (including India’s relations with the Government of any other country or with any international organization); or
 (b) as might involve the disclosure of proceedings of the Council of Ministers of the Government or any Committee of that Council; and for the purpose of this sub-section a certificate issued by the Chief Secretary to the Government certifying that any information, answer or portion of a document is of the nature specified in clause (a) or clause (b) shall be binding and conclusive.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 12
 
 12. Reports of Lokayukta and Upa-Lokayukta.—(1) If, after investigation of any allegation in respect of any action under this Act, the Lokayukta or Upa-Lokayukta is satisfied that such allegation is substantiated either, wholly or partly, he shall by a report in writing, communicate his findings and recommendations along with the relevant documents, materials or other evidence to the competent authority.
@@ -263,8 +259,4 @@ Provided that the Lokayukta may entrust investigation of any such action (being 
 20. Power to make rules.
 21. Removal of doubts. 21-A. Lokayukta, Upa-Lokayukta, Officers and employees of the Lokayukta to be Public Servants.
 22. Savings. FIRST SCHEDULE. SECOND SCHEDULE (omitted).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

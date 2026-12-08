@@ -11,6 +11,132 @@ Original: [[Statutes/rajasthan/2022-rajasthan-the-rajasthan-poisons-possession-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 18A
+
+18A. Power to remove difficulties.- If any difficulty arises in giving effect to the provisions of these rules, the State Government may, by order published in Official Gazette, make provisions not inconsistent with the provisions of the Act and these rules, as may appear to be necessary for removing the difficulty 19 Repeal and Savings.- (1) The Rajasthan Poisons Rules, 1972 is here by repealed:
+Provided that such repeal shall not -
+(i) affect anything done or any action taken under the rules, so repealed; or
+(ii) affect obligation or liability acquired, accrued or incurred under the rules, so repealed; or
+(iii) affect penalty, forfeiture or punishment incurred in respect of any offence committed under the rules, so repealed; or
+(iv) affect any investigation, legal proceeding or remedy in respect of such obligation, liability, penalty, forfeiture or punishment as aforesaid. and shall be deemed to have been done or taken under these rules and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed as if these rules had not been promulgated.
+SCHEDULE-I (see rule 3) List of Poisons These are the Poisons required in the treatment of Human Ailments and should be sold only by authorized sellers of Poisons (registered Pharmacists)
+1. Alkaloids, all poisonous alkaloids (including the following either of synthetic or of vegetable origin), their salts, simple or complex, their quaternary compounds and all other poisonous derivatives of alkaloids.
+2. Aconite, alkaloids of their salts, and preparations thereof; except substances containing less than 0.02 per cent of the alkaloids of aconite.
+3. Atropine, its salts; and preparations thereof; except substances containing less than 0.15 per cent of atropine or not more than 1.0 per cent of atropine methonitrate.
+4. Belladonna, alkaloids of; and all preparations or admixtures (except Belladonna plasters) containing 0.15 or more per cent of Belladonna alkaloids calculated as Hyoscyamine.
+5. Brucine, except substances containing less than 0.2% of Brucine.
+6. Calabar bean, alkaloids of; and all preparations or admixtures thereof containing 0.2 or more per cent of alkaloids, of calabar bean.
+7. Cocaine and other Coca alkaloids of and all preparations of admixtures there of containing 0.1 or more per cent of coca alkaloids.
+8. Colchicum, alkaloids of except substances containing less than 0.5 per cent of the alkaloids of Colchicum calculated as colchicine.
+9. Dhatura herb and seeds, preparations or admixtures of Dhatura (except substances containing less than 0.15 per cent of the alkaloids of Datura), calculated as hyoscyamine and also preparations for the relief of asthma in the form of cigarettes, smoking mixture or fumigants.
+10. Diamorphine, its salts.
+11. Ecgonine, its esters and all preparations and admixtures thereof; except substances containing less than the equivalent of 0.1 per cent of ecgonine.
+12. Emetine, except substances containing less than 1 per cent of Emetine.
+13. Ergot, its alkaloids; extracts of Ergot and tinctures 01% Ergot, alkaloids.
+14. Gelsemium, alkaloids of; except substances containing less than 0.1 per cent of the alkaloids of gelsemium.
+15. Homatropine, except substances containing less than 0.15 per cent of homatropine.
+16. Hyoscine, its salts; and preparations or admixtures thereof; except substances containing less than 0.15 per cent of hyoscine.
+17. Hyoscyamus, its alkaloids, their salts; and their preparation or admixtures except substances containing less than 0.15 per cent of the alkaloids of hyoscyamus calculated as hyoscyamine.
+18. Jaborandi, alkaloids of; except substances containing less than 0.5 per cent of the alkaloids of Jaborandi.
+19. Nux vomica and all substances, preparations or admixtures containing
+0. 2 per cent or more of strychnine.
+20. Substances containing less than 0.5 per cent of the alkaloids of lobelia.
+21. Opium and all substances, prepartions or admixtures containing 0.2 per cent or more of morphine calculated as anhydrous morphine.
+22. Parathion and all preparations thereof (manufacturers should put a lable with the following words in bold red letters):- “Caution-It is highly dangerous to use this product for domestic purposes. It may cause death.”
+23. Pethidine, its salts and preparations thereof.
+24. Rauwolfia, alkaloids of.
+25. Solanaceous alkaloids, not otherwise included in this schedule, except substances containing less than 0.5 per cent of solanaceous alkaloids calculated as hyoscyamine.
+26. Antimony, chlorides of, oxides of and sulphides of; antimonates, antimonite organic compounds of antimony and preparations of antimony except (i) substances containing less than the equivalent of 0.01 per cent of antimony trioxide; and (ii) chlorides of antimony in polishes
+27. Arsenic, halides of, oxides of, sulphides of; arsenates, arsenites, acetoarsenates, thioarsenates, organic compounds of arsenic and ~ preparations of arsenic (except substances containing less than the equivalent of 0.01 per cent of arsenic trioxide and except dentifrices containing less than 0.5 per cent of Acetarsal).
+28. Barbituric acid; its salts; derivatives of barbituric acid; their salts; compounds of barbituric acid; its salts, its derivatives; their salts with other substance, and all poisonous urethanes and ureides.
+29. Cannabis, the resin of cannabis; galenical preparations of cannabis, extracts of cannabis, tinctures of cannabis, cannabin tannate.
+30. Cantharides, cantharidin, cantharidates and all poisonous derivatives thereof; expect substances containing less than the equivalent of 0.01 per cent of cantharidin.
+31. Chloral hydrate and its preparations.
+32. Chloroform except substances containing less than 10 per cent of chloroform.
+33. Coculus indicus (Kakamari).
+34. Creosote from wood except substances containing less than 50 per cent of creosote from wood.
+35. Croton: seeds of and oil of.
+36. Digitalis, glycosides of, other active principles of digitalis, except substances containing les than one unit of activity (as defined in. the I.P.) in two grams of the substance.
+37. Hydrocyanic acid except substances containing less than 0.15 per cent of hydrocyanic acid (HCN); all poisonous cyanides except substances containing less than the equivalent of 0.1 per cent of hydrocyanic acid (HCN); double cyanides of mercury and zinc.
+38. Lead acetates; expect substances containing less and 4 per cent of lead acetate; compounds of lead with acids from fixed oils.
+39. Meprobamate.
+40. Mercury oxides (Red, Yellow or Black) of; nitrates of mercury' except substances containing less than the equivalent of 3 per cent of mercury (Hg); Mercuric Chloride except substances containing less/ than 1 per cent of Mercuric Chloride; Mercuric Ammonium Chloride; Potassium Mercuric Iodides; expect substances containing less than the equivalent of 1 per cent of Mercury Iodide; organic compounds of Mercury which contain a ethyl group directly linked to the Mercury except substances not being aerosols containing less than the equivalent of 0.2 per cent of Mercury (Hg); Mercuric Oxycyanides; Mercuric Thiocyanate.
+41. Prussic acid and its preparations or admixtures containing 0.1 per cent of more of prussic acid.
+42. Savin, its oil and their preparations or admixtures.
+43. Strophanthus,strophathin, glycosides of strophanthus,strophanthus liq. And tinct.
+44. Sulphonal and alkyl sulphonals.
+45. Tartar emetic and all preparations and admixtures containing one or more per cent of tartar emetic.
+46. Argemone, seeds and oil.
+47. Picrotoxin. Note: Preparations containing any of the above poisons are also covered by this list.
+SCHEDULE-II (see rule 3) These are the poisons which are in common use for domestic, Agricultural or Commercial purposes
+1. All oxides of Mercury.
+2. Acricid
+3. Afalon, or Diuron, or 3-1 (3,4-Dichlorophenyl)-1-1 Dimethyl Urea.
+4. Almonds, essential oil of (unless deprived of prussic acid).
+5. Alpha-Naphthyl-Thiourea and all preparations thereof:
+6. Ammonia (except substances not being solutions of Ammonia or preparations containing solutions of Ammonia; substances containing less than 5 per cent weight in weight of Ammonia (NH3), refrigerators and smelling bottles).
+7. Aramite.
+8. Aresin 3-(p-chloropheny1)-1 Dimethyl Urea.
+9. Arsenic metal Arsenic trisulphides (yellow arsenic) of; arsenious oxide(white arsenic), calcium arsenates, calcium arsenites, copper aceto-arsenite(Paris green), copper arsenites, copper arsenates(Scheet‟ s green),liquor arsenicalis(fowlers solution),arsenic hydrochloride,Arsenic chloride,Arsenic bromide,Red Arsenic(Arsenic disulphide),gauripe shaman, lead arsenate, potassium arsenites, sodium arsenates, sodium arsenites, sodium thioarsenates.
+10. Barium all salts of except Barium sulphate.
+11. Baytex.
+12. Brestan-Triphenythin acetate.
+13. Cantharides tincture of and all vesicating liquid preparations or admixtures of tincture of cantharides.
+14. Carbolic acid and liquid preparations of carbolic acid and its homologues, containing more than 3 per cent of those substances, except preparations for use as sheep-wash, or for any other purpose in connection with agriculture or horticulture contained in a closed vessel, distinctly labelled with the word “Poisonous the name and address of the seller, and a notice of the special purposes for which the preparations are intended.
+15. Chlorodinitro-Benzene (Dinitrochloro-Benzene).
+16. Chloroform, and all preparations or admixtures containing more than 20 per cent of chloroform.
+17. Chloronitro-Benzene (Orthonitrochloro-Benzene, metanitro-chl-oro-Benzene, paranitrochloro-Benzene), Chloro-ortho-toluidine.
+18. Chlordane.
+19. Corrosive acids such as glacial acetic acid, chloro sulphonic acid, formic acid, hydrazoic acid, hydriodic acid, hydrobromic acid, hydrochloric acid, hydrofluoric acid, nitric acid, perchloric acid, picric acid, sulphuric acid, trichloro acetic acid, etc.
+20. Copper oxychloride.
+21. Cuprous oxide
+22. Cupric acetate.
+23. Cyanogen gas.
+24. Cyanides, that is to say, liquid hydrocyanic acid and all preparations thereof, sodium cyanides and all preparations thereof, potassium cyanides and all preparations thereof, calcium cyanides and all preparations thereof.
+25. Diazinon Phosphorothioic acid-O-O-diethyl-O- (2)-isopropyl-6 methyl-4 pyrimidinyl and all preparations containing it.
+26. Dinitrobenzenes „(Ortho-dinitrobenzene, metadinitrobenzene, para-dinitrobenzene).
+27. Dinitro cresols, their compounds with a metal or a base.
+28. Dinitronaphthols, dinitrophenols and their salts, dinitrothymols.
+29. Dinitrotoluenes.
+30. 4,6-Dinitro orthocresol.
+31. E. D. C. T. mixture,
+32. Ethoxy ethyl mercury chloride and all preparations thereof.
+33. Ethyl mercury chloride and all preparations thereof.
+34. Ethyl mercury phosphate and all preparation thereof.
+35. Formaldehyde.
+36. Higher alcohols, that is to say, amyl alcohol, butyl alcohol, capryl alcohol, and any other substances containing these higher alcohols such as fusel oil.
+37. Hexaethyl-tetra phosphate.
+38. Heptachlor.
+39. Lead arsenate.
+40. Litharge (lead monoxide).
+41. M.C.P.A 2- methyl-4-chlorphenoxy acetic acid.
+42. Mercuric iodides, organic compounds of mercury, expect compounds which contain a methyl group directly linked to the mercury atom.
+43. Mercuric sulphocyanide.
+44. Metasystox, -o--2-(ethylthio) ethyl-O-dimethy phosphorothioate.
+45. Methanol (Methyl alcohol) and all preparations or admixtures of methanol (Methyl alcohol).
+46. Methyl bromide and all preparations thereof.
+47. Naphthyl-thiourea and all preparations thereof.
+48. Nicotine.
+49. Nitrobenzene.
+50. Oxalic acid and metallic oxalates,sodium oxalate, potassium oxalate, ammonium oxalate.
+51. Phenols (any members of the series of phenols of which the molecular composition varies from member to member by one atom of carbon and two atoms of hydrogen), halogen derivatives of phenols and compounds of phenol with a metal except (i) substances containing less than 1per cent of phenol, and (ii) nasal sprays, mouth washes, pastilles, lozenges, capsules, pessaries, ointments or suppositories containing less than 2.5 per cent of phenol.
+52. Phenyl mercuric acetate all preparations thereof.
+53. Phenyl mercuric chloride and all preparations thereof.
+54. Phenyl mercuriurea and all preparations thereof.
+55. Phosphorous white, Phosphorous red,Phosphorous yellow.
+56. Poppies, all preparation of, excepting red poppy petals and syrup of red poppies (Papaver rhoeas).
+57. Potassium hydroxide and all preparations thereof containing more than 12 per cent of potassium hydroxide.
+58. Precipitated, white denatured spirit.
+59. Sodium chloropenthathionate or sodium pentachlorophenate.
+60. Sodium hydroxide and all preparations thereof containing more than 12 per cent of sodium hydroxide.
+61. Sodium nitrate, sodium nitrite.
+62. Spirit denatured.
+63. Sulphonal and its homologues whether containing 50 per cent methyl alcohol described as trional, tetronal, or by other trade name, mark or designation.
+64. Strychnine, strychnine nitrate, strychnine sulphate strychnine hydrochloride, liquor strychnine hydrochloride and all its solutions and preparations containing 0.2% or more of strychnine
+65. Systox
+66. Tetra ethyl pyrophosphate and all preparations thereof.
+67. Thimet; 0.0 diethyl-S-ethyl mercapto methyl phosphorodithioate.
+
 ## Provision 68
 
 68. Thiodan –hexa chlorbicyclohepyen-bisoxy-methylenesulfite.
@@ -82,9 +208,4 @@ CONDITIONS
 7. Copy plan of the premises
 8. Documents pertaining to the right of possession of the premises
 9. Name of the poison proposed to be sold: (Applicant should furnish three copies of self-attested photographs along with the application) By order of the Governor, (A.Mukhopadhaya) Additional Chief Secretary to the government
-
-**Citation candidates**
-
-- [[Provisions/central/1919-the-poisons-act-ced2f5f4d4-2494f9882b61#Provision 6]]
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 18]]
 

@@ -196,8 +196,3 @@ Provided further that nothing in this section shall empower the State Government
 Provided that no such order shall be made under this section after the expiry of three years from the commencement of this Act.
 (2) Every order made under this section shall be laid, as soon as may be after it is made, before each House of Legislature. M. SRIHARI BABU, Secretary to Government (I/c), Law Department.
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-

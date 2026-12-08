@@ -230,17 +230,6 @@ Provided that for the purposes of Chapter IV, a woman who is or was an employee 
 (i) a commissioning mother who as biological mother wishes to have a child and prefers to get embryo implanted in any other woman;
 (ii) a woman who legally adopts a child of up to three months of age.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 3]]
-- [[Provisions/central/1948-the-oilfields-regulation-and-development-act-5aed4dc36e-28307dc8b031#Provision 3]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Provisions/central/1976-the-sales-promotion-employees-conditions-of-service-act-1352fcdf90-5f933ee5dbfe#Provision 2]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Provisions/central/2002-the-metro-railways-operation-and-maintenance-act-d31cd36846-9eaadfe5495d#Provision 2]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 149]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Registration and cancellation of an establishment.—(1) Every establishment to which this Code applies shall be electronically or otherwise, registered within such time and in such manner as may be prescribed by the Central Government:
@@ -853,7 +842,7 @@ Explanation 3.— For the purposes of this section, it is clarified that in the 
 
 **Citation candidates**
 
-- [[Statutes/punjab/1955-punjab-the-working-journalists-and-other-newspaper-employees-condition-bbbd330bbe-62a4555103e0]]
+- [[Provisions/punjab/1955-punjab-the-working-journalists-and-other-newspaper-employees-condition-bbbd330bbe-62a4555103e0#Provision 2]]
 
 ## Provision 54
 
@@ -915,11 +904,6 @@ Provided that different dates may be appointed for different establishments or c
 (4) The appropriate Government may provide for the composition of the Board of Trustees of the approved gratuity fund and for the recovery by the competent authority of the amount of the gratuity payable to an employee from the insurer with whom an insurance has been taken under sub-section (1), or as the case may be, the Board of Trustees of the approved gratuity fund, in such manner as may be prescribed.
 (5) Where an employer fails to make any payment by way of premium in respect of the insurance referred to in sub-section (1) or by way of contribution to an approved gratuity fund referred to in sub-section (2), he shall be liable to pay the amount of gratuity due under this Chapter (including interest, if any, for delayed payments) forthwith to the competent authority.
 Explanation.— In this section, “approved gratuity fund” shall have the same meaning as assigned to it in sub-section (5) of section 2 of the Income-tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 
 ## Provision 58
 
@@ -1133,10 +1117,6 @@ Provided that no such order prejudicial to any person shall be made unless such 
 (9) Where the competent authority varies any order under sub-section (8) by reason of the fact that payment of compensation to any person has been obtained by fraud, impersonation or other improper means, any amount so paid to or on behalf of such person may be recovered in the manner as specified in sub-section (10).
 (10) The competent authority may recover as an arrear of land revenue any amount referred to in sub-section (9), and for such purpose the competent authority shall be deemed to be a public officer within the meaning of section 5 of the Revenue Recovery Act, 1890 (1 of 1890).
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-revenue-recovery-act-d1cdb51544-4ade1cfd1d69#Provision 5]]
-
 ## Provision 82
 
 82. Notice and claim.—(1) No claim for compensation shall be entertained by a competent authority unless notice of the accident has been given in the manner hereinafter provided as soon as practicable after the happening thereof and unless the claim is preferred before him within two years of the occurrence of the accident or, in case of death, within two years from the date of death:
@@ -1299,10 +1279,6 @@ Provided also that no appeal by an employer under clause (a) shall lie unless th
 CHAPTER VIII
 SOCIAL SECURITY AND CESS IN RESPECT OF BUILDING AND
 OTHER CONSTRUCTION WORKERS
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
 
 ## Provision 100
 
@@ -1782,11 +1758,6 @@ MISCELLANEOUS
 Provided that any foreigner employee shall obtain and submit Aadhaar number for establishing his identity, as soon as possible, on becoming resident within the meaning of clause (v) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).
 (2) For the purposes of sub-section (1), the Aadhaar number issued to an individual shall be in accordance with the provisions of section 3 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 3]]
-
 ## Provision 143
 
 143. Power to exempt establishment.—(1)Notwithstanding anything contained in this Code, the appropriate Government may, by notification, and subject to the conditions which may include the eligibility conditions to be fulfilled prior to grant of exemption and the conditions to be complied with after exemption, as may be prescribed by the Central Government in this behalf, grant exemption to an establishment or class of establishments (including factory or other establishments under the control of Central Government or State Government or local bodies) or employees or class of employees, from any or all of the provisions of this Code or the scheme framed thereunder as may be specified in the notification and may renew for further period such exemption by like notification:
@@ -1866,14 +1837,6 @@ Provided further that the manner to ascertain misuse of any benefit under this s
 (iv) the Medical Benefit Council constituted under section 10 of the Employees' State Insurance Act, 1948 (34 of 1948);
 (v) the Standing Committee of the Corporation constituted under section 8 of the Employees' State Insurance Act, 1948 (34 of 1948); and
 (vi) the Board constituted under sub-section (1) of section 18 of the Building and Other Construction Workers (Regulation of Employment and Condition of Service) Act, 1996, shall, after the commencement of this Code, continue to exercise the powers and discharge the functions of the corresponding organisations under this Code, respectively, the Central Board of Trustees for Employees Provident Fund constituted under section 4, the Executive Committee constituted under sub-section (3) of section 4, the Employees State Insurance Corporation, constituted under section 5, the Medical Benefit Committee constituted under sub-section (5) of section 5, the Standing Committee constituted under sub-section (3) of section 5, Building Workers' Welfare Board constituted under sub-section (1) of section 7, as if such organisations constituted or, as the case may be, established under such repealed enactments, had been constituted under the respective provisions of this Code, till such corresponding organisations are constituted under this Code or till their respective time period under the repealed enactments expire, whichever is earlier.
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-employees-state-insurance-act-18b85b3326-d3aa10c089e3#Provision 10]]
-- [[Provisions/central/1948-the-employees-state-insurance-act-18b85b3326-d3aa10c089e3#Provision 3]]
-- [[Provisions/central/1948-the-employees-state-insurance-act-18b85b3326-d3aa10c089e3#Provision 8]]
-- [[Provisions/central/1952-the-employees-provident-funds-and-miscellaneous-provisions-act-ba09e9c89d-a521bb469e76#Provision 5A]]
-- [[Provisions/central/1952-the-employees-provident-funds-and-miscellaneous-provisions-act-ba09e9c89d-a521bb469e76#Provision 5AA]]
 
 ## Provision 154
 
@@ -2202,11 +2165,4 @@ PARTIAL DISABLEMENT Serial Description of Injury Percentage of No. loss of earni
 25. Loss of all toes of one foot through the metatarso- 20 phalangeal joint Other injuries
 26. Loss of one eye, without complications, the other being 40 normal
 27. Loss of vision of one eye, without complications or 30 disfigurement of eye-ball, the other being normal
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 197]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 

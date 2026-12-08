@@ -43,16 +43,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 8
 
 8. Updating of the Site Notification ----- Where an activity has been reported in accordance with sub –rule (1) of rule 7 and the occupier makes a change in it (including an increase or decrease in the maximum quantity of a hazardous chemical to which this rule applies, which is, or is liable to be, at the site or in the pipeline or at the cessation of the activity) which affects the particulars specified in that report or any subsequent report made under this Rule, the Occupier shall forthwith furnish a further report to the Inspector and the Chief Inspector.
+
+## Provision 9
+
 9. Transitional Provision. ----- ****
-10. Safety Reports and Safety Audit Reports. ------- (1) Subject to sub-rules (2) and
-(3), an Occupier shall not undertake any industrial activity or isolated storage to which this rule applies, unless he has prepared a safety report on that industrial activity containing the information specified in Schedule 8 and has sent a copy of that report to the Chief Inspector atleast ninety days before commencing that activity.
-(2) The occupiers of both the new and the existing industrial activity or isolated storages shall arrange to carry out safety audit by a competent agency to be accredited by an Accreditation Board of Safety Auditors or recognizes for the purposes as competent in the opinion of the Chief Inspector and such safety auditing shall be carried out as follows: ------
-(a) Internally, once in a year by a team of suitable plant personnel:
-Provided that the year in which an external audit is carried out, internal audit need not be carried out for that year.
-(b) Externally, once in two years by a competent agency accredited in this behalf.
-(3) The occupier within 30 days of the completion of the safety audit, shall send a report to the Chief Inspector with respect to the implementation of the audit recommendations.
+
+## Provision 11
+
 11. Updating of safety reports under rule 10. ----- (1) Where an occupier has made a safety report in accordance with sub-rule (1) of rule 10, he shall not make any modification to the industrial activity or isolated storage to which that safety report relates which could materially affect the particulars in that report, unless he has made a further report to take account of these modifications and has sent a copy of that report to the Inspector and the Chief Inspector atleast 90 days before making those modifications.
 (2) Where an occupier has made a report in accordance with rule 10 and sub-rule (1) above and that industrial activity or the isolated storage is continuing the occupier shall within three years from the date of the last such report, make a further report which shall have regard in particular to new technical knowledge which has affected particulars in the previous report relating to safety and hazard assessment, and shall within 30 days or such longer time as the Inspector and the Chief Inspector may specify in writing, send a copy of the report to the Inspector and the Chief Inspector.
+
+## Provision 12
+
 12. Requirement for further information to be sent to the Inspector or the Chief Inspector.---Where in accordance with rules 10 and 11, an occupier has sent safety report and safety audit report relating to an industrial activity or isolated storage to the Inspector or the Chief Inspector, the Inspector or the Chief Inspector, may, by a notice served on the occupier require him to provide such additional information as may be specified in the notice and the occupier shall sent that information to the Inspector or Chief Inspector within 90 days.
 
 ## Provision 13
@@ -64,13 +66,28 @@ Provided that the year in which an external audit is carried out, internal audit
 (b) within 90 days of coming into operation of these Rules in case of an existing industrial activity or isolated storage.
 (4) The occupier shall ensure that a mock drill of the on-site emergency is conducted atleast once in every six months.
 (5) A detailed report of a mock drill conducted under sub-rule (4) shall be made immediately available to the Inspector or the Chief Inspector.
+
+## Provision 14
+
 14. Preparation of off-site emergency plans. -------****
+
+## Provision 15
+
 15. Information to be given to persons liable to be affected by a major accident.----- (1) The occupier shall take appropriate steps to inform persons outside the site who are likely to be in an area which may be affected by a major accident about ------
 (a) the nature of the major accident hazard; and
 (b) the safety measures and the ‘Do’s ‘ and ‘Don’ts ‘ which should be adopted in the event of a major accident.
 (2) The occupier shall take the steps required under sub-rule (1) to inform persons about and industrial activity or isolated storage before that activity is commenced, except that in respect of an existing industrial activity or isolated storage, the occupier shall comply with the requirements of sub-rule (1) within 90 days of coming into operation of these Rules.
+
+## Provision 16
+
 16. Disclosure of information.------- Where for the purpose of evaluating information notified under Rules 5,7 to 15, the Inspector or the Chief Inspector discloses that information to some other person, that other person shall not use that information, for any purpose except for a purpose of the Inspector or the Chief Inspector disclosing it, as the case may be, and before disclosing that information, the Inspector or the Chief Inspector, as the case may be, shall inform that other person of this obligations under this rule.
+
+## Provision 17
+
 17. Improvement notice.----- ***
+
+## Provision 18
+
 18. Power to amend Schedules.------- The State government may, at any time, by notification amend the Schedules.
 SCHEDULE 1 See rule 2(a) (i), 3 (1), 4(1) (a) and 4 (2) Part -I
 (a) Toxic Chemicals: Chemicals having the following values of acute toxicity and which owing to their physical and chemical properties are capable of producing major accident hazards: S.No. Toxicity Oral toxicity Dermal toxicity Inhalation toxicity LD 50(mg/kg) LD 50 (mg/kg) LC 50(mg/liter)
@@ -1058,48 +1075,4 @@ INFORMATION TO BE FURNISHED IN A SAFETY REPORT
 (c) protection zones (explosion protection, separation distances),
 (d) accessibility of plant,
 (e) maximum number of persons working on the site and particularly of those persons exposed to the hazard.
-
-## Provision 4
-
-4. Description of the hazardous chemicals, namely —
-(a) chemicals (quantities, substance data on physical and chemical properties, safety-related data on explosive limits, flash-point, thermal stability, toxicological data and threshold limit values, lethal concentration),
-(b) the form in which the chemicals may occur on into which they may be transformed in the event of abnormal conditions,
-(c) the degree of purity of the hazardous chemicals.
-
-## Provision 10
-
-10. Information on the mitigation of major accidents, namely: —
-(a) fire brigade,
-(b) alarm systems,
-(c) emergency plan containing system of organisation used to fight the emergency, the alarm and the communication routes, guidelines for fighting the emergency, examples of possible accident sequences,
-(d) co-ordination with the District Collector or the District Emergency authority and its off-site emergency plan,
-(e) notification of the nature and scope of the hazard in the event of an accident.
-(f) antidotes in the event of a release of a hazardous chemical.
-SCHEDULE 9 See rule 13(1) Details to be furnished in the on-site emergency plan 1. Name and address of the person furnishing the information:
-2. Key personnel of the organisation and responsibilities assigned to them in case of an emergency:
-
-## Provision 6
-
-6. Details about the site —
-(a) Location of dangerous substances.
-(b) Seat of key personnel.
-(c) Emergency control room.
-
-## Provision 7
-
-7. Description of hazardous chemicals at plant site — Chemicals (quantities and toxicological data). a)
-(b) Transformation if any which could occur
-(c) Purity of hazardous chemicals.
-8. Likely dangers to the plant: 9. Enumerate effects of,--
-(a) Stress and strain caused during normal operation;
-(b) fire and explosion inside the plant and effect if any, of fire and explosion outside. 10. Details regarding,--
-(a) warning alarm and safety and security systems, alarm and hazard control plans in line with
-(b) disaster control and hazard control planning, ensuring the necessary technical and organizational precautions, reliable measuring instruments, control units and servicing of such equipments;
-(c) precautions in designing the foundation and load-bearing parts of the building,
-(d)
-(e) continuous surveillance of operations,
-(f) maintenance and repair work according to generally rules of good engineering practices,
-11. Details of communication facilities available during emergency and those required for an off-site emergency
-12. Details of fire-fighting and other facilities available and those required for an off-site emergency
-13. Details of first aid and hospital services available and its adequacy:
 

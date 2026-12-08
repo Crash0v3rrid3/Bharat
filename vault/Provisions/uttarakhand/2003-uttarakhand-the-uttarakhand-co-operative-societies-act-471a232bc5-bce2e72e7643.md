@@ -818,10 +818,6 @@ Provided that, if a part of the amount borrowed by a member is paid, the Uttarak
 (1), and there upon the sub-Registrar shall file the copy in Book no.1 in accordance with the provisions of sub-section (1).
 (4) Notwithstanding anything contained in the Registration Act, 1908 it shall not be necessary for the borrower member, the Trustee or for any officer of Uttarakhand State co-operative Bank to appear in person or by agent at any registration office in any proceedings connected with the registration of any instrument executed by him in his official capacity or to sign as provided in section 58 of the said Act. Revenue 152. Where a copy of the document creating charge, or mortgage has been sent Register for for registration under section 151, the bank shall also send a copy of such noting of charge document to the Tehsildar or such other official as may be designated in this behalf by the State Government. The Tehsildar or other official shall make a note of the particulars of such charge, or mortgage in a register maintained for this purpose. The Register shall be in such form and inspection thereof shall be allowed and copies or extracts there from issued in such manner and on payment of such fee as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-
 ## Provision 153
 
 153. Section 102, 103, 104 of the Transfer of Property Act, 1882, to apply to notices this Act Mortgages executed by manager of Joint Hindu Families.—The provision of section 102 and 103 of the Transfer of property Act, 1882 and of any rules made by the High Court under section 104 of the said Act for carrying out the purposed of the said sections, shall apply, so far as may be, in respect of all notices to be served under this Act.
@@ -841,10 +837,6 @@ Provided that, if a part of the amount borrowed by a member is paid, the Uttarak
 (f) investment of moneys realized from mortgagors; and
 (g) generally for any other matter in respect of which the Board considers that the provisions should be made for carrying out the purpose of this Chapter:
 Provided that the regulations framed under section 157 shall be subject to the approval of State Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
 
 ## Provision 158
 

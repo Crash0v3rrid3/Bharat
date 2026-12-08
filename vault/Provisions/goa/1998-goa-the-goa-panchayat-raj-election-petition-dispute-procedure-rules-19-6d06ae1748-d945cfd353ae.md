@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) “Returned candidate” means a candidate declared elected at Village Panchayat election;
 (h) “Words and expressions” used but are not defined in these rules shall have the same meaning as assigned to them under the Act.
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1965-daman-and-diu-the-goa-administrative-tribunal-act-8674a27cdb-db4431e2fe47]]
-
 ## Provision 3
 
 3. Election Petition.— No election shall be called in question except by a election petition which shall contain such concise statement and contents as specified under section 17 of the Act and shall be accompanied by an affidavit in the form appended to these rules in support of the allegations of such corrupt practices indulged by the returned candidate, and shall be presented in accordance with the provisions of these rules.

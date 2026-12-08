@@ -117,12 +117,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (69) “Works” includes electric line, and any building, plant, machinery apparatus and any other thing of whatever description required to transmit, distribute or supply electricity to the public and to carry into effect the objects of a licence or sanction granted under the Act or any other law for the time being in force. ELECTRICITY ACT, 2010
 PART II State Electricity Policy and Plan
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 2]]
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 27]]
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 73]]
-
 ## Provision 3
 
 3. State Electricity Policy and Plan.––(1) The Government shall, from time to time, prepare the State Electricity Policy and Tariff Policy, in light of National Electricity Policy and Tariff Policy, for development of the power system based on optimal utilization of resources such as coal, natural gas, nuclear substances or materials, hydro and renewable sources of energy.
@@ -147,10 +141,6 @@ PART III Generation of Electricity
 ## Provision 7
 
 7. Generating company and requirement for setting up of generating stations.—Any generating company may establish, operate and maintain a generating station without obtaining a licence under the Act if it complies with the technical standards relating to connectivity with the grid referred to in clause (b) of section 73 of the Electricity Act, 2003 (Central).
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 73]]
 
 ## Provision 8
 

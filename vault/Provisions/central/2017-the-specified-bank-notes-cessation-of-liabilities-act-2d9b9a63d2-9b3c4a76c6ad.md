@@ -26,17 +26,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “specified bank note” means a bank note of the denominational value of five hundred rupees or one thousand rupees of the series existing on or before the 8th day of November, 2016.
 (2) The words and expressions used and not defined in this Act but defined in the Reserve Bank of India Act, 1934 (2 of 1934) or the Banking Regulation Act, 1949 (10 of 1949) shall have the meanings respectively assigned to them in those Acts.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 3
 
 3. Specified bank notes to cease to be liability of Reserve Bank or Central Government.—On and from the appointed day, notwithstanding anything contained in the Reserve Bank of India Act, 1934 (2 of 1934) or any other law for the time being in force, the specified bank notes which have ceased to be legal tender, in view of the notification of the Government of India in the Ministry of Finance, number S.O. 3407(E), dated the 8th November, 2016, issued under sub-section (2) of section 26 of the Reserve Bank of India Act, 1934, shall cease to be liabilities of the Reserve Bank under section 34 and shall cease to have the guarantee of the Central Government under sub-section (1) of section 26 of the said Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 26]]
 
 ## Provision 4
 

@@ -652,10 +652,6 @@ CHAPTERX. FINANCE.
 (d) any sum borrowed from the Banks with the permission of the State Government.
 (3) The University Fund shall be kept in any corresponding new bank constituted under s of 1970. section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970, II ofl. or Scheduled Bank as defined in the Reserve Bank oflndia Act, 1934, or in a co-operative bank approved by the State Government for the purpose or invested in securities authorised Ilofl. by the Indian Trusts Act, 1882, at the discretion of the Executive Council.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 54
 
 54. Annual Accounts and Financial estimates.—(1) The annual Accounts of the University shall be prepared under the direction of the Executive Council and shall be submitted to the State Government for audit.

@@ -15,7 +15,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.—(1) These rules may be called the Coinage (Issue of Commemorative Coin on the occasion of 400th Birth Anniversary of Sri Guru Tegh Bahadur Ji) Rules, 2022.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Denomination of Coin. - The coin of Four Hundred Rupees denomination shall only be coined at the Mint for issue under the authority of the Central Government to commemorate on the occasion of “400th Birth Anniversary of Sri Guru Tegh Bahadur Ji”.
+
+## Provision 3
+
 3. Dimension and composition of coin.- The coin of the above denomination mentioned in rule 2 shall conform to the following dimensions and composition, namely:-Denomination Shape and outside Number of Metal Composition of the coin diameter Serrations
 (1) (2) (3) (4) Quaternary Alloy Silver - 50 Percent Circular Four Hundred Rupees 200 Copper - 40 Percent 44 millimeters Nickel - 05 Percent Zinc - 05 Percent
 4. Design- The design of the coin shall be as specified in the First Schedule to these rules.

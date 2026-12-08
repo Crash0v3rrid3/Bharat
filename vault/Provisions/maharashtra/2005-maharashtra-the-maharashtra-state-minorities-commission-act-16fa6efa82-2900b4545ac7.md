@@ -104,10 +104,6 @@ Provided that, if any matter specified in sub-section (1) is undertaken by the N
 CHAPTER IV
 FINANCE, ACCOUNTS AND AUDIT
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-national-commission-for-minorities-act-4c049b4ce4-06e42e55f5ec#Provision 3]]
-
 ## Provision 11
 
 11. Budget of Commission and grants by Government.— (1) The Commission shall prepare every year before such date and in such form, as may be prescribed, a budget estimate of its income and expenditure for the financial year to commence on the first day of April next following and shall forward it to the Government.

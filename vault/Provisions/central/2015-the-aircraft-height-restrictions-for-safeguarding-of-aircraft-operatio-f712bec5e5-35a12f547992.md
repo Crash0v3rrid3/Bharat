@@ -11,13 +11,6 @@ Original: [[Statutes/central/2015-the-aircraft-height-restrictions-for-safeguard
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 4
-
-4. Restrictions on constructions, erections, trees, etc.–– (1) No structure shall be constructed or erected, or any tree planted or grown on any land within a radius not exceeding twenty kilometers from the Aerodrome Reference Point of the civil and defence aerodromes, as specified in Schedule III to Schedule VII, without obtaining a No Objection Certificate for the height clearance, except in cases specified in sub-rule (2) of rule 7.
-(2) No structure shall be constructed or erected, or any tree planted or grown on any land within the areas specified in Schedule I of the civil and defence aerodromes, as listed in Schedule III to Schedule VII, except for essential navigational aids and other installations required for aeronautical purposes.
-(3) No structure higher than the height specified in Schedule II, shall be constructed or erected and no tree, which is likely to grow or ordinarily grows higher than the height specified in the said Schedule shall be planted on any land within a radius of twenty kilometers from the Aerodrome Reference Point.
-(4) The level roads and level railway lines within one kilometer of the airport boundary wall shall also be subject to issuance of the No Objection Certificate.
-
 ## Provision 5
 
 5. Issuance of No Objection Certificate.–– (1) The No Objection Certificate in respect of civil aerodromes shall be issued by the designated officer on behalf of the Central Government in respect of civil aerodromes.

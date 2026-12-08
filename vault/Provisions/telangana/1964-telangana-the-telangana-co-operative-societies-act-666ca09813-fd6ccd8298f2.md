@@ -661,10 +661,6 @@ Provided that when the total amount so transferred becomes equal to the amount o
 (e) donation of moneys, not exceeding ten per cent of the net profits to be utilised within the area of operation of the society for any charitable purpose as defined in section 2 of the Charitable Endowments Act 1890:
 Provided that such moneys may be utilised with the permission of the Registrar for any such purpose outside the area of operation of the society.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 46
 
 46. Investment of funds.—A society may by a resolution of majority of committee with due care and diligence, invest or deposit its funds which are not immediately required for the business of the society-
@@ -676,6 +672,10 @@ Provided that such moneys may be utilised with the permission of the Registrar f
 Provided that every primary agricultural credit society and every Co-operative Central Bank shall invest or deposit in each co-operative year towards the bad debts reserve of the said society or bank, a sum equal to one-fourth per centum of the amount granted by it as short term loans or medium term loans to its members during the co-operative year from out of the amounts borrowed by it from other co-operative financial institutions for granting such loans; so however that no such investment or deposit shall be necessary when the total amount so invested or deposited towards bad debts reserve becomes equal to the total amount of bad debts of the society as estimated by the auditor appointed under section 50.
 Explanation.- For purposes of this section, sub-section
 (3) of section 47 and section 71, the expression ―primary agricultural credit society‖ means a society referred to in clause (i) of Explanation to section 36.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 47
 
@@ -1379,10 +1379,6 @@ Provided that where the order of winding up is cancelled, the provisions of this
 129. The provisions of the Companies Act, 2013, Telangana shops and Establishment Act, 1988, shall not apply to societies.
 129A. The Registrar or any person authorised by him to recover any amount or to execute any orders issued or decisions taken under any of the provisions of this Act and every officer and employee of a society shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 130
 
 130. Power to make rules.—(1) The Government may, by notification published in the Telangana Gazette, make rules for carrying out all or any of the purposes of this Act for the whole or any part of the State and for any class of societies.
@@ -1402,6 +1398,10 @@ Provided that before passing any order under this sub-section, the person likely
 (3) the Andhra Pradesh (Telangana Area) Co-operative Societies Act, 1952, are hereby repealed:
 Provided that any society existing at the commencement of this Act which has been registered or deemed to have been registered under the relevant repealed Act shall be deemed to have been registered under this Act; and the bye-laws of such society shall, so far as they are not inconsistent with the provisions of this Act or the rules made thereunder, continue to be in force until altered or rescinded in accordance with the provisions of this Act and the rules made thereunder:
 Provided further that section 8 of the Telangana General Clauses Act, 1891 shall be applicable in respect of the repeal of the said enactments and sections 8 and 18 of the said Act shall be applicable as if the said enactments had been repealed and re-enacted by a Telangana Act.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 
 ## Provision 133
 

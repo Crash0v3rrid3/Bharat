@@ -45,10 +45,6 @@ Explanation.—For the purpose of this rule, the period of deputation including 
 (v) publications in journals, especially in journals of education of national and international repute;
 (vi) demonstrated administrative, organisational and leadership capability.
 
-**Citation candidates**
-
-- [[Provisions/central/1993-the-national-council-for-teacher-education-act-f0d043a306-01e63f0f5916#Provision 3]]
-
 ## Provision 6
 
 6. The composition of Selection Committee.—The selection shall be made on the recommendation of the Selection Committee consisting of—

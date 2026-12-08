@@ -48,9 +48,3 @@ MINIMUM REQUIREMENTS OF ACADEMIC QUALIFICATIONS, TEACHING, RESEARCH AND INDUSTRY
 (iii) If a class or division is not awarded at Master level, a minimum of 60 % marks in aggregate or equivalent cumulative grade point average shall be considered equivalent to first class or division, as the case may be.
 (iv) The existing teaching faculty working on regular basis can be appointed in any other Pharmacy College/ Institution on the same post from which such faculty member retired / relieved, however, promotions of such faculty member shall be governed by these regulations. ARCHNA MUDGAL, Registrar-cum-Secy. ADVT. III/4/Exty./101/14
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 12]]
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 13]]
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 36]]
-

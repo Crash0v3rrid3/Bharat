@@ -51,10 +51,6 @@ Explanation.— The Government may, on the request of the landowner, agree to gi
 Provided that no award has been made by the Collector under section 11 of the Land Acquisition Act, 1894 (Central Act 1 of 1894), or section 10 of the Land Acquisition Act (Hyderabad Act IX of 1309 F.) before such commencement.
 Explanation.— In this section, the expressions „commencement of this Act‟ and „before such commence-ment‟ shall in relation to the distircts of NaIgonda and Khammam, mean the date on which the Nagarjunasagar Project (Acquisition of Land) (Andhra Pradesh Amendment) Act, 1959, comes into force.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 5
 
 5. Power to make rules.—(1) The Government may, by notification in the Telangana Gazette make rules to carry out the purposes of this Act.

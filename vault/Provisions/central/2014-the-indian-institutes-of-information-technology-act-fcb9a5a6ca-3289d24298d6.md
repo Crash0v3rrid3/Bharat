@@ -477,10 +477,6 @@ MISCELLANEOUS
 
 47. Institute to be public authority under Right to Information Act.—The provisions of the Right to Information Act, 2005 (22 of 2005) shall apply to each Institute, defined in clause (h) of section 2 of the Right to Information Act, 2005.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 2]]
-
 ## Provision 48
 
 48. Transitional provisions.—(1) Notwithstanding anything contained in this Act—

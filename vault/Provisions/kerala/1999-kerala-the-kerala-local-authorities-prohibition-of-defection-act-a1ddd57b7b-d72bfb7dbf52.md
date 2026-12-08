@@ -38,10 +38,6 @@ Explanation.—A member who stood as a candidate in an election with the support
 (xvi) “Village Panchayat” means the Village Panchayat constituted under the Kerala Panchayat Raj Act, 1994 (13 of 1994);
 (xvii) The words and expressions used but not defined in this Act, and defined in the Kerala Panchayat Raj Act, 1994 (13 of 1994) or in the Kerala Municipality Act, 1994 (20 of 1994) shall have the meanings respectively assigned to them in those Acts.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
-
 ## Provision 3
 
 3. Disqualification on ground of defection.— (1) Notwithstanding anything contained in the Kerala Panchayat Raj Act, 1994 (13 of 1994), or in the Kerala Municipality Act, 1994 (20 of 1994), or in any other law for the time being in force, subject to the other provisions of this Act,—
@@ -72,10 +68,6 @@ Explanation. For the purpose of this section an elected member of a local author
 (d) requisitioning any public record or copy thereof from any court or office;
 (e) issuing commission for taking evidence from witnesses or documents.
 (3) The State Election Commission shall be deemed to be a Civil Court and every proceeding before the Commission shall be deemed to be judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 6
 

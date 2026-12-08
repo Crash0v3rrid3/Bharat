@@ -222,15 +222,6 @@ Explanation. - For the purposes of this Act, each of the territories specified i
 CHAPTER II
 ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92A]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 7
 
 7. (1) For the purposes of this Act, the expression “supply” includes–– Scope of supply.
@@ -563,10 +554,6 @@ Provided that the application for revocation of cancellation of registration sha
 CHAPTER- VII
 TAX INVOICE, CREDIT AND DEBIT NOTES
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-
 ## Provision 31
 
 31. (1) A registered person supplying taxable goods shall, Tax invoice. before or at the time of, ––
@@ -839,10 +826,6 @@ Explanation.—For the purposes of this section,––
 Provided that where any claim of refund arises from an order passed by an adjudicating authority or Appellate Authority or Appellate Tribunal or court which has attained finality and the same is not refunded within sixty days from the date of receipt of application filed consequent to such order, interest at such rate not exceeding nine per cent. as may be notified by the Government on the recommendations of the Council shall be payable in respect of such refund from the date immediately after the expiry of sixty days from the date of receipt of application till the date of refund.
 Explanation.––For the purposes of this section, where any order of refund is made by an Appellate Authority, Appellate Tribunal or any court against an order of the proper officer under sub-section (5) of section 54, the order passed by the Appellate Authority, Appellate Tribunal or by the court shall be deemed to be an order passed under the said sub-section (5).
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 57
 
 57. The Government shall constitute a Fund, to be called the Consumer Consumer Welfare Fund and there shall be credited to the Fund,–– Welfare Fund.
@@ -1047,10 +1030,6 @@ Provided that where any partner retires from the firm, he or the firm, shall int
 Provided further that if no such intimation is given within one month from the date of retirement, the liability of such partner under the first proviso shall continue until the date on which such intimation is received by the Commissioner.
 91. Where the business in respect of which any tax, interest or Liability of penalty is payable under this Act is carried on by any guardian, guardians, trustees trustee or agent of a minor or other incapacitated person on behalf etc. of and for the benefit of such minor or other incapacitated person, the tax, interest or penalty shall be levied upon and recoverable from such guardian, trustee or agentin like manner and to the same extent as it would be determined and recoverable from any such minor or other incapacitated person, as if he were a major or capacitated person and as if he were conducting the business himself, and all the provisions of this Act or the rules made thereunder shall apply accordingly.
 92. Where the estate or any portion of the estate of a taxable Liability of Court person owning a business in respect of which any tax, interest or of Wards, etc. penalty is payable under this Act is under the control of the Court of Wards, the Administrator General, the Official Trustee or any receiver or manager (including any person, whatever be his designation, who in fact manages the business) appointed by or under any order of a court, the tax, interest or penalty shall be levied upon and be recoverable from such Court of Wards, Administrator General, Official Trustee, receiver or manager in like manner and to the same extent as it would be determined and be recoverable from the taxable person as if he were conducting the business himself, and all the provisions of this Act or the rules made thereunder shall apply accordingly.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 93
 
@@ -1527,10 +1506,6 @@ Explanation. - For the purposes of job work, input includes intermediate goods a
 (ii) that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;
 (b) admit the document in evidence notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 145
 
 145. (1) Notwithstanding anything contained in any other law for the time Admissibility being in force, — of micro films, facsimile
@@ -1650,13 +1625,6 @@ WITHOUT CONSIDERATION
 1. Permanent transfer or disposal of business assets where input tax credit has been availed on such assets.
 2. Supply of goods or services or both between related persons or between distinct persons as specified in section 25, when made in the course or furtherance of business:
 Provided that gifts not exceeding fifty thousand rupees in value in a financial year by an employer to an employee shall not be treated as supply of goods or services or both.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 6
 

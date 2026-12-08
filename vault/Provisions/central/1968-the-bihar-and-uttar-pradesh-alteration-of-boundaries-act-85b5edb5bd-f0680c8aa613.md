@@ -63,10 +63,6 @@ Provided that in the process of such demarcation, the said authority shall have 
 PART III
 REPRESENTATION IN THE LEGISLATURES
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-bihar-and-west-bengal-transfer-of-territories-act-d796212666-36724e21369f#Provision 3]]
-
 ## Provision 5
 
 5. Construction of Delimitation Orders.—As from the appointed day, any reference in any order relating to delimitation of parliamentary constituencies, assembly constituencies or council constituencies—

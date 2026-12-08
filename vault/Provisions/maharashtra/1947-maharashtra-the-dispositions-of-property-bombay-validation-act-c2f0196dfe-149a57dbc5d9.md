@@ -26,11 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Validation of certain dispositions.— (1) The following provisions of law shall not apply and shall be deemed never to have applied to the dispositions of property contained in or made by the instruments mentioned in section 2, namely, (a) section 13 of the Transfer of Property Act, 1882 (IV of 1882), and (b) section 113 of the Indian Succession Act, 1925 (XXXIX of 1925).
 (2) To the dispositions of property contained in or made by the instruments mentioned in section 2 the enactments mentioned in the first column of the Schedule to the Act shall apply, and shall be deemed to have always applied, with the omissions and modifications specified in the second column of the Schedule.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 13]]
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 113]]
-
 ## Provision 4
 
 4. Saving.— Nothing in this Act shall be deemed to affect or prejudice in any way any right, title or interest accrued to any person under a final decree or order of a competent court or acquired by any person for valuable consideration before the coming into force of this Act.

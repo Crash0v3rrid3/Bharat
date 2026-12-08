@@ -94,31 +94,6 @@ GAZETTE THE OF_INDIA: EXTRAORDINARY ~ ‘ PA " Over denture by Allen ‘ sawawp 
 2. Orthodontics-Current Principles 85 Techniques- Graber 85
 3. Orthodontic Cephalometry- Athenasiou
 
-## Provision 6
-
-6. Dentofacial Orthopedics with Functional Appliances- Graber Petrovic 85 Rakosi -. Orthodontic Treatment with Removable Appliances— Issacson 85 M.Houston UB8. Mixed dentition treatment - James Mc’Namara
-BLIC HEALTH DENTISTRY Dentistry, dental practice and community by Striffler DF pwsaaefiseg Primary preventive dentistry by Harris N 85 Christen AG Community dental health by Jong AW Principles of dental public health vol. 1 part 1852 vol.2 by Dunning 3M Dental public health: an introduction to community dentistry by Slack G.l. Fluoride n dentistry by Fejerskar 0k 85 Etal Ed Fluorides 85 dental caries by Tiwari A ' Text book of preventive and social medicine by Mahajan BK 85 Gupta Mc Dental health education by Who Expert Committee
-10. Metabolism and toxicity of fluoride vol I by Whitford GM.
-1. Epidemiology bio-statistics and preventive medicine by Jekel JF Etal
-12. Introduction to oral preventive medicine: a programme for the first clinical experience by Muhlemann HR . Text book of preventive medicine by Stallard CE ‘
-14. -Handbook of dental jurisprudence and risk management by Pollack BR ED . Fluorides and human health‘ by World Health Organisation 1111341 war-ism: 3111mm l. Appropriate use of fluorides for human health by Murry JJ ED
-17. Community health by Green LW
-18. Prevention of dental diseases by Murry JJ ED
-19. Color atlas of forensic dentistry by Whittaker DK 85 DAC Donald DG
-20. Health research design and methodology by Okolo EN
-21. Oxford text book of public health vol.3 by Holland WW 85, Et Al._ '
-22. Guidelines for drinking water quality vol 1 recommendations by WHO
-23. Introduction to Biostatistics by Mahajan B K.
-24. Guidelines for drinking water quality vol 2 health ‘criterial 85 other supporting information by WHO '
-25. Dentistry, dental practiCe and the community by Burt BA 85 Et Al
-26. Occupational hazards to dental staff by Scully C
-27. Forensic dentistry by Cameron JM
-28. Research methodology: methods 85 techniques Kothari R
-29. Law 85 ethics in dentistry by Shear J 85 Walters L
-30. Health research methodology. a guide for training in research methods (western pacific education action series no.5) by WHO
-31. Community oral health by Pine CM
-32. Parks text book of preventive and social medicine by Park K
-
 ## Provision 33
 
 33. Epidemiology, bio—statistics and preventive medicineby Katz Dl

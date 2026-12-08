@@ -71,7 +71,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) As soon as may be, but not later than three months from the date of receipt of the New Town Development Programme from the New Town Development Authority under rule 10, the Government shall either approve the New Town Development Plan or shall approve it with such modifications as they may consider necessary or may return the New Town Developemnt Plan to the New Town Development Authority to modify the plan or to prepare a fresh plan as directed. Amended vide G.O.Ms.No.454 dt. 6.4.88
 (2) If the Government has ordered any material modification in the New Town Development Plan, the New Town Development Authority shall carry out such modifications and resubmit the plan within three months or within such time as the Government may permit.
 (3) In case, the Government have ordered the preparation of a fresh plan, the New Town Development Authority shall prepare a fresh plan in accordance with such directions as may be given in this behalf and submit to Government after following the procedure and time limit prescribed under these rules.
+
+## Provision 12
+
 12. Republication of notification under section 30.- Within one month from the date of the publication of the notification under section 30 in the Tamil Nadu Government Gazette, the New Town Development Authority shall republish the same in the manner prescribed in rule 14.
+
+## Provision 13
+
 13. Variation or revocation of New Town Development Plan.- (1) The Government shall publish a draft of the notification proposed to be issued by them under sub-section (4) of section 32:-in the Tamil Nadu Government Gazette. in case the whole or any portion of the area included in the plan is situated in any district outside the city of Madras also in the district Gazettes concerned.
 (2) The Government shall also communicate copies of the draft notification to the New Town Development Authority, Municipal Council as well as to every local authority within whose limits any portion of the area included in the New Town Development Plan is situated. The New Town Development Authority shall within ten days of the receipt of the copy of the draft notification republish it in the manner prescribed under rule 14.
 
@@ -111,5 +117,6 @@ AMENDMENT In the said notification, in the preamble, for the expression, “sect
 
 **Citation candidates**
 
-- [[Statutes/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-town-and-country-planning-act-c2a86cfe0d-6f254cc72eba]]
+- [[Provisions/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-town-and-country-planning-act-c2a86cfe0d-6f254cc72eba#Provision 122]]
+- [[Provisions/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-town-and-country-planning-act-c2a86cfe0d-6f254cc72eba#Provision 26]]
 

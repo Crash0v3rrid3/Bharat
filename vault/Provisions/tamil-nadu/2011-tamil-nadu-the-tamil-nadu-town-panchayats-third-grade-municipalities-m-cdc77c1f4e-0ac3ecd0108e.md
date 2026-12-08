@@ -89,7 +89,3 @@ RESCISSION OF NOTIFICATIONS NOTIFICATION-I. G.O.Ms.No. 63, Municipal Administrat
 PRINTED AND PUBLISHED BY THE DIRECTOR OF STATIONERY AND PRINTING, CHENNAI
 ON BEHALF OF THE GOVERNMENT OF TAMIL NADU
 
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1920-tamil-nadu-the-tamil-nadu-district-municipalities-act-a257a27648-7f1310adfd97#Provision 303]]
-

@@ -184,10 +184,6 @@ Provided that no member shall be removed under this clause unless he has been gi
 (3) The terms and conditions of appointment of the auditor shall be as prescribed.
 (4) The auditor shall send a copy of his report together with audited copy of the accounts to the Board which shall forward the same alongwith its comments thereof to the Government.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 139]]
-
 ## Provision 17
 
 17. Application for clearance.— (1) All applications for clearances shall be submitted to the Board in such form, in such manner, accompanied with such fees, as may be prescribed.
@@ -247,10 +243,6 @@ Provided that no member shall be removed under this clause unless he has been gi
 ## Provision 27
 
 27. Members, officers and employees of the Board, constituted under this Act to be public servants.— All the members of the Board constituted under this Act and all officers and other employees of such Board when acting or purporting to act in pursuance of any provisions of this Act or the rules made or orders or directions issued thereunder shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 28
 

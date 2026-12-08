@@ -55,10 +55,6 @@ ESTABLISHMENT OF THE BOARD
 (8) Subject to any rules made under this Act, the Board may constitute a Standing Committee consisting of the General Manager of the Board, Financial Adviser to the Board and three other members of the Board.
 (9) The Standing Committee constituted under sub-section (8) shall perform, exercise and discharge such of the functions, powers and duties of the Board as may be prescribed or as may be delegated to it by the Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1971-the-north-eastern-council-act-cf5b069e1e-8692b9de031a#Provision 3]]
-
 ## Provision 5
 
 5. Conditions of service of members.—The term of office of the members (other than the ex officio members) and other conditions of service of the members shall be such as may be prescribed.

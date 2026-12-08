@@ -51,13 +51,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 REGULATION OF ADMISSIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Eligibility for admission.— (1) The eligibility conditions and requirements for admission to a professional course at any Private Professional Educational Institution shall be such as may be notified by the Government from time to time, but shall not be less than, those stipulated by the appropriate authority.

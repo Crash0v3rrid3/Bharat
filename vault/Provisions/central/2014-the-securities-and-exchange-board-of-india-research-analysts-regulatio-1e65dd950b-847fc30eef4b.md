@@ -291,9 +291,5 @@ SECURITIES AND EXCHANGE BOARD OF INDIA
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 - [[Provisions/central/1996-the-securities-and-exchange-board-of-india-mutual-funds-regulations-19-2ffd9a4055-c6f8e7e6373c#Provision 2]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 

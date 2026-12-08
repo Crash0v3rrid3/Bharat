@@ -80,16 +80,6 @@ Provided that the person nominated or elected, as the case may be, shall hold of
 (9) The functions of the National Council may be exercised notwithstanding any vacancy therein.
 (10) The Central Government shall appoint such person to be the Secretary of the National Council as the Central Government may prescribe, and may provide the National Council with such other secretarial and other staff as the Central Government considers necessary.
 
-**Citation candidates**
-
-- [[Provisions/central/1947-the-indian-nursing-council-act-1e68c8ffa3-14b1432f12e9#Provision 3]]
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 3]]
-- [[Provisions/central/1971-the-north-eastern-council-act-cf5b069e1e-8692b9de031a#Provision 3]]
-- [[Provisions/chandigarh/1973-chandigarh-the-homoeopathy-central-council-act-9b71726343-71c0ae9cb5a7#Provision 3]]
-- [[Provisions/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1#Provision 3]]
-- [[Statutes/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e]]
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 4
 
 4. Disqualifications for appointment as member.—A person shall be disqualified for being appointed as a member of the National Council if he—

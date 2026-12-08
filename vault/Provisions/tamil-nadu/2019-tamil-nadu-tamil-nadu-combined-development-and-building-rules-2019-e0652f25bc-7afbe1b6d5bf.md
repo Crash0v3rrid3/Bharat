@@ -11,34 +11,11 @@ Original: [[Statutes/tamil-nadu/2019-tamil-nadu-tamil-nadu-combined-development-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 7
-
-7. Scrutiny fees.— (1) Scrutiny Fee means a fee for scrutinizing the applications, collected from the applicant along with the plan or revised plan or modified plan submitted by the applicant.
-(2) Every application for planning permission shall be accompanied by a scrutiny fee as calculated in the following manner:
-(i) (a) Plans submitted along with planning permission applications per sq.m. of floor area of the building Rs.2.00
-(b) Ist revised plan per sq.m. of floor area of the building Rs.1.00
-(c) 2nd revised plan per sq.m. of floor area of the building Rs.0.40
-(d) 3rd revised plan per sq.m. of floor area of the building Rs.0.20
-(e) Subsequent revised plans Nil
-(ii) Layouts/subdivisions, reconstitutions per sq.m. of land area Rs. 1.50
-(iii) Re-classifications (lumpsum) Rs.30,000 (for CMA) Rs.20,000 (for other areas)
-(3) In case of layouts or subdivisions or site approval applications, the rates of scrutiny fee shall be prescribed and notified by the Government from time to time
-(4) The Executive Authority of the Local Body may, for scrutinising the applications for Building Permit shall collect scrutiny fee from the applicants, along with the plan or revised plan or modified plan submitted by the applicant, at the rates as may be prescribed and notified by the Government from time to time
-(5) Scrutiny fee shall not be collected for Residential Projects where the size of dwelling units for Economically Weaker Section does not exceed 40 sq.m in plinth area each
-(6) In the case of reclassification the cost of publication of reclassification in Newspapers and Govt. gazette. (if the actual cost exceeds the said amount, the excess amount is also payable by the applicant)
-(7) Any other charges as levied by the competent authority from time to time.
-
 ## Provision 09
 
 09. Non-urban Non-urban Non – urban only in Chennai Metropolitan Area
 10. Agricultural use Agricultural use Agricultural use
 11. Urbanisable -- Urbanisable use (only in Chennai Metropolitan Area)
-
-## Provision 27
-
-27. Requirement for site approval.—
-(1) Location of Building.— Every person, who construct, reconstruct, or alters or add a building shall whenever the site is within 15 meters of any tank, reservoir, water-course, river or fresh water channel carryout such measure as may be necessary or as the competent authority subject to such guidelines issued by Government from time to time may direct, for the purpose of preventing any contamination of or any risk of the drainage of building passing into, such tank, reservoir, water-course, river or fresh water channel or such other rules in force.
-(2) Reconstitution Deed.— If a development is proposed in more than one plot or site proposing amalgamation or reconstitution of the individual sites into one site, then Reconstitution Deed in the format and manner prescribed by the competent authority shall be furnished by the applicant,
 
 ## Provision 28
 

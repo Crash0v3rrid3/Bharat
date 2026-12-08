@@ -48,7 +48,6 @@ E BADDI UNIVERSITY OF EMERGING SCIENCES AND TECHNOLOGY the students by whatever 
 
 - [[Provisions/himachal-pradesh/2009-himachal-pradesh-the-baddi-university-of-emerging-sciences-and-technol-d0dcc03741-ca8078d2ffcd#Provision 18]]
 - [[Provisions/himachal-pradesh/2009-himachal-pradesh-the-baddi-university-of-emerging-sciences-and-technol-d0dcc03741-ca8078d2ffcd#Provision 19]]
-- [[Statutes/himachal-pradesh/2011-himachal-pradesh-the-himachal-pradesh-private-educational-institutions-fd6c822d3b-3ca760fab10e]]
 
 ## Provision 3
 

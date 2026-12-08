@@ -79,10 +79,6 @@ Provided that in the case of any land in respect of which no land revenue is pay
 (5) If the occupant of the homestead to whom a certificate of ownership has been issued under sub-section
 (3) fails to deposit any installment of the price within the time specified in the said certificate, the installment which has become due shall, on an application made in this regard by that land owner to the authorised officer, be recovered from the occupant of the homestead as an arrear of land revenue.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1967-telangana-the-telangana-land-revenue-enhancement-act-f65eca27bc-77d5bf5fbc67#Provision 2]]
-
 ## Provision 7
 
 7. Disputes to be decided by the authorised officer.—If any dispute arises between the land owner and an occupant of homestead regarding any matter governed by the provisions of this Act including any dispute as to whether or not any landless agriculturists or agricultural labourer or artisan, was occupying any dwelling house on the date of commencement of this Act, such dispute shall be decided by the authorised officer, after following such procedure as may be prescribed.

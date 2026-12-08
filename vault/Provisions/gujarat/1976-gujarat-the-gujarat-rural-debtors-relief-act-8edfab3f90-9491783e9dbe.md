@@ -737,6 +737,9 @@ THE SCHEDULE See Section 2 (g) and (p) District in Taluka or Mahal in Name of th
 62. Mulusan, 63. Lodhi, 64. Kalodhi,
 65. Rakhav. 66. Dhanasara, 67. Dharusan,
 68. Endla, 69. Vayad, 70. Ghacheli,
+
+## Provision 71
+
 71. Kanosan, 72. Abluva, 73. Deliathara. - Patan All other villages 1.21 2.43 Sidhpur 1. Hisor, 2. Chandensar, 3. Dethli, 1.32 2.63
 4. Kholwada, 5. Sidhpur, 6. Kot,
 7. Mudana, 8. Sandesari, 9. Kukhasan,

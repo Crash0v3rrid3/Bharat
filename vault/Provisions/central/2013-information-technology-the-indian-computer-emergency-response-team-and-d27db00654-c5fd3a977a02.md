@@ -36,11 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (p) "Vulnerability" means the existence of a flaw or weakness in hardware or software of a computer resource that can be exploited resulting in their adverse or different functioning other than the intended functions.
 (2) Words and expressions used in these rules but not defined and defined in the Act shall have the same meaning as is assigned to them in the Act. J. Location.— The Indian Computer Emergency Response Team (hereinafter referred in these Rules as CERT-In) shall function at Department of Electronics and Information Technology, Ministry of Communications and Information Technology and shall be located at "Electronics Niketan", 6, CGO Complex, Lodhi Road, New Delhi -110003.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 43]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 4
 
 4. Authority.— CERT-In shall be a part and under the administrative control of the Department of Electronics and Information Technology, Ministry of Communications and Information Technology?
@@ -123,10 +118,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) For cyber security, CERT-In may take recourse for monitoring and collection of traffic data in accordance with the provisions of section 69B of the Information Technology Act, 2000 and Rules notified thereunder.
 (3) Format for submission of information.— The information sought by CERT-In shall be submitted within the duration and in the format provided alongwith the communication sent for seeking the information.
 (4) Manner of seeking and submission of information.— CERT-In may seek the information through digitally signed email, fax or registered postal mail. The information shall be submitted to CERT-ln through any suitable communication channel such as digitally signed email, fax, registered postal letters, Read only Compact Disc or Read only Digital Versatile Disc, depending upon the volume of information and as specified by CERT-In. CERT-In may also provide a secure upload facility on their server to the individual Point of Contact as defined in Rule 17.
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 69B]]
 
 ## Provision 15
 

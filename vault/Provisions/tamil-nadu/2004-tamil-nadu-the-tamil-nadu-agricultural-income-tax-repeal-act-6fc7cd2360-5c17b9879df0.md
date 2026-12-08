@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.—(1) This Act may be called the Tamil Nadu Agricultural Income-tax (Repeal) Act, 2004.
 (2) It shall be deemed to have come into force on the 1st day of April 2004.
+
+## Provision 2
+
 2. Repeal and saving. - (1) The Tamil Nadu Agricultural Income-tax Act, 1955 (Tamil Nadu Act V of 1955) (hereinafter referred to as the repealed Act) is hereby repealed:
 Provided that such repeal shall not-
 (a) affect anything done or any offence committed, or any fine or penalty incurred or any proceeding begun before the commencement of this Act; or

@@ -43,9 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 25]]
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
 - [[Provisions/west-bengal/1994-west-bengal-the-west-bengal-state-election-commission-act-f80a990efa-7fe0fe6b3703#Provision 3]]
 
 ## Provision 3
@@ -423,10 +420,6 @@ CHAPTER VII The poll
 (b) countermand the election in that constituency, provided the Commission is satisfied that in view of the large number of polling stations or places involved in booth capturing, the result of the election is likely to be affected, or that booth capturing had affected counting of votes in such manner as to affect the result of the election.
 Explanation.—In this section, "booth capturing" shall have the of _ (cid:9) same meaning as in section 135A of the Representation of the People Act, 1951.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 135A]]
-
 ## Provision 64
 
 64. Manner of voting at elections.—At every election where a poll is taken, votes shall be given by ballot in such manner as may be precribed, and no votes shall be received by proxy.
@@ -468,10 +461,6 @@ Explanation IL—For the removal of doubt, it is hereby declared that any expend
 (2) The account shall contain such particulars as may be notified by the Commission.
 (3) The total of the said expenditure shall not exceed such amount as may be notified by the Commission.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 73
 
 73. Lodging of account with the District Municipal Election Officer.—Every contesting candidate at an election shall, within thirty days from the date of election of the returned candidate or, if there are more than one returned candidate at the election and the dates of their elections are different, the latter of those two dates, lodge with the District Municipal Election Officer on account of his election expenses which shall be a true copy of the account kept by him or by his election agent under secan 72.
@@ -500,10 +489,6 @@ Provided further that if only two candidates contested such election, the petiti
 (c) the result of the election has been vitiated by any offence punishable under the West Bengal Local Bodies (Electoral Act X of Offences and Miscellaneous Provisions) Act, 1952, he shall set aside the election of such candidate, if he has been elected, and may, if the election is set aside for any cause which is the result of any act of a candidate or his agent, declare that candidate to be disqualified for the purpose of a fresh election caused by such setting aside:
 Provided that if the District Judge in setting aside the election holds a candidate guilty of any corrupt practice, he may declare such candidate disqualified for contesting an election to a Municipality for a period not exceeding six years.
 Explanation.—A person shall be deemed to have committed an offence of corrupt practice if he commits an act relating to a corrupt practice within the meaning of section 123 of the Representation of the People Act, 1951.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
 
 ## Provision 77
 

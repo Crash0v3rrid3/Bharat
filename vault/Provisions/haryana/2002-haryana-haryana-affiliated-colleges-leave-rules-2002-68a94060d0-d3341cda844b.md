@@ -50,6 +50,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) .is rristituttort 'ret:(') {rr rY u Crvtl lirtr e sPeoialist in l:uch tliseltse: pntvided that rhis concessitut will uc adnuslble only Lu dlose employCes rvho have been in cootinuous servrce fur a petiod exceLldlllg onc Ye{rr;
 (v) Six mol)ths extrnorclinau'y leavc as (i) above);
 (vr) thrirry six nronths to enatrle hinr to join some Post elsewhere; ' -- - p.p - " y ", i o ti " " d !9 nga oppli* for the post y.*.t-Tj:l""ce willi the piiimissiori of the Competent A'uthpri ty' -{:1:T.tt
+
+## Provision 21
+
 21. (1) An'ernployee on earned leavi shall Y",*:ul:o::l:it".oo Leavc. i;ih.;"y'd."wu by him irmnediately before procee leave' salary <fy L .-. <./ F-{RYA.I\A GOW. GAZ' (EXTRA.), OC-|. 28, ?0o2 L (KRTK. 6' 1924 SAK,A)
 (2) An errlployee on half Pay leave is enlitled to leave sdlary equal to hall-the amoiurl speciEed in sub-rule (l'):
 (1) Arr emPloyee ol conuDuted leave is enLi'tled to Ieave slrlrlJ e(lu?il o (l;' fhe +mount admissibte under rub-rule ( 4) Ar employee on exlraordinary leave is not eotitled to any leave saliIry.

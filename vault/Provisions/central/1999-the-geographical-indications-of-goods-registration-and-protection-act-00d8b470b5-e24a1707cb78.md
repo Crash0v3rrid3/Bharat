@@ -53,10 +53,6 @@ THE REGISTER AND CONDITIONS FOR REGISTRATION
 3. Registrar of Geographical Indications.—(1) The Controller-General of Patents, Designs and Trade Marks appointed under sub-section (1) of section 3 of the Trade Marks Act, 1999, shall be the Registrar of Geographical Indications.
 (2) The Central Government may appoint such officers with such designations as it thinks fit for the purpose of discharging, under the superintendence and direction of the Registrar, such functions of the Registrar under this Act, as he may from time to time authorise them to discharge.
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 3]]
-
 ## Provision 4
 
 4. Power of Registrar to withdraw or transfer cases, etc.—Without prejudice to the generality of the provisions of sub-section (2) of section 3, the Registrar may, by order in writing and for reasons to be recorded therein, withdraw any matter pending before an officer appointed under the said sub-section (2) and deal with such matter himself either de novo or from the stage it was so withdrawn or transfer the same to another officer so appointed who may, subject to special directions in the order of transfer, proceed with the matter either de novo or from the stage it was so transferred.
@@ -548,10 +544,6 @@ Explanation.—For the purposes of sub-section (2), “person” includes the re
 (3) No notification under this section shall be issued, unless application is made for its issue by persons or associations substantially representing the interests of dealers in, or manufacturers, producers, or users of, the goods concerned, or unless the Central Government is otherwise convinced that it is necessary in the public interest to issue the notification, with or without such inquiry, as the Central Government may consider necessary.
 (4) The provisions of section 23 of the General Clauses Act, 1897 (10 of 1897) shall apply to the issue of a notification under this section as they apply to the making of a rule or bye-law the making of which is subject to the condition of previous publication.
 (5) A notification under this section shall not apply to goods made or produced beyond the limits of India and imported into India, if in respect of those goods, the Commissioner of Customs is satisfied at the time of importation that they are intended for exportation whether after transhipment in or transit through India or otherwise.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 
 ## Provision 72
 

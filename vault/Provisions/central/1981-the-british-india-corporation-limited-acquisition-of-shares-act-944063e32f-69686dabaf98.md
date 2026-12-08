@@ -42,10 +42,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ACQUISITION OF THE SHARES OF THE COMPANY
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
-
 ## Provision 3
 
 3. Transfer and vesting of shares of the Company in the Central Government.—(1) On the appointed day, all the shares of the Company shall, by virtue of this Act, stand transferred to, and vest in, the Central Government.

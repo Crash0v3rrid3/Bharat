@@ -185,10 +185,6 @@ Provided further that the said registered person shall furnish a statement, in s
 (v) such invoices or other prescribed documents were issued not earlier than twelve months immediately preceding the appointed day.
 (7) The amount of credit under sub-sections (3), (4) and (6) shall be calculated in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 19
 
 19. Transitional provisions relating to job work.—(1) Where any inputs received at a place of business had been desptached as such or desptached after being partially processed to a job worker for further processing, testing, repair, reconditioning or any other purpose in accordance with the provisions of existing law prior to the appointed day and such inputs are returned to the said place on or after the appointed day, no tax shall be payable if such inputs, after completion of the job work or otherwise, are returned to the said place within six months from the appointed day:

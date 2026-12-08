@@ -186,11 +186,6 @@ ENTITLEMENT TO LEGAL SERVICES
 (g) in custody, including custody in a protective home within the meaning of clause (g) of section 2 of the Immoral Traffic (Prevention) Act, 1956 (104 of 1956), or in a juvenile home within the meaning of clause (j) of section 2 of the Juvenile Justice Act, 1986 (53 of 1986), or in a psychiatric hospital or psychiatric nursing home within the meaning of clause (g) of section 2 of the Mental Health Act, 1987 (14 of 1987); or
 (h) in receipt of annual income less than rupees nine thousand or such other higher amount as may be prescribed by the State Government, if the case is before a court other than the Supreme Court, and less than rupees twelve thousand or such other higher amount as may be prescribed by the Central Government, if the case is before the Supreme Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-immoral-traffic-prevention-act-57c4c61c71-4cb2ee8fa3d8#Provision 2]]
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 13
 
 13. Entitlement of legal services.—(1) Persons who satisfy all or any of the criteria specified in section 12 shall be entitled to receive legal services provided that the concerned Authority is satisfied that such person has a prima facie case to prosecute or to defend.

@@ -76,6 +76,10 @@ BOARD OF MAJOR PORT AUTHORITY
 Provided that until the constitution of the Board of Major Port Authority, the Board of Trustees constituted under section 3 of the Major Port Trusts Act, 1963 (38 of 1963) shall continue to function and shall cease to exist immediately after the constitution of the Board under this Act.
 (2) The Board of each Major Port Authority constituted under this Act shall be a permanent body having perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold or dispose of property, both movable and immovable, and to contract, and shall, by the said name, sue or be sued.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/232300a596919cc1-1e6659228db8#Provision 3]]
+
 ## Provision 4
 
 4. Qualifications of Chairperson, Deputy Chairperson and Members of Board.—(1) The Chairperson and Deputy Chairperson of the Board shall be appointed by the Central Government on the recommendation of a Selection Committee consisting of such persons and in such manner, as may be prescribed.
@@ -288,11 +292,6 @@ Provided further that any such authorisation by the Board shall be subject to th
 (3) Notwithstanding anything contained in this section, controlled goods may be sold at such time and in such manner as the Central Government may direct.
 Explanation.-- For the purposes of this section, the expression “controlled goods” means the goods, the price or disposal of which is regulated under any law for the time being in force.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 150]]
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 48]]
-
 ## Provision 31
 
 31. Recovery of rates and charges by distraint of vessel.—(1) If the master of any vessel in respect of which any rates or penalties are payable under this Act, or under any regulations or orders made in pursuance thereof, refuses or neglects to pay the same or any part thereof on demand, the Board on its own or on request of the concessionaire appointed by the Board under the Public Private Partnership project, may distrain or arrest such vessel and the tackle, apparel and furniture belonging thereto, or any part thereof, and detain the same until the amount so due to the Board or such concessionaire, together with such further amount as may accrue for any period during which the vessel is under distraint or arrest, is paid.
@@ -322,10 +321,6 @@ Provided further that all monies so borrowed by temporary overdrafts or otherwis
 ## Provision 34
 
 34. Endorsements to be made on security itself.—Notwithstanding anything contained in section 15 of the Negotiable Instruments Act, 1881 (26 of 1881), no endorsement of a port security, which is transferable by endorsement, shall be valid unless made by the signature of the holder inscribed on the back of the security itself.
-
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 15]]
 
 ## Provision 35
 
@@ -470,6 +465,10 @@ Provided that the retirement benefits of such person shall not be altered by the
 (2) The head office of the Adjudicatory Board shall be at such a place as may be notified by the Central Government:
 Provided that the Adjudicatory Board may hold its sittings at such other places as the Presiding Officer may decide from time to time, having taken into consideration the convenience to decide the disputes referred to it.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/232300a596919cc1-1e6659228db8#Provision 47A]]
+
 ## Provision 55
 
 55. Composition of Adjudicatory Board.—The Adjudicatory Board shall consist of a Presiding Officer and two other members, as may be appointed by the Central Government.
@@ -592,10 +591,6 @@ Explanation.— For the purposes of this section, the expression "premises" mean
 (2) The manner of utilisation of funds for the Corporate Social Responsibility shall be such, as may be prescribed.
 Explanation.—For the purposes of this section, the expression "Corporate Social Responsibility" means the activities, to be undertaken by the concerned Major Port, as referred to in sub-section (1) and section 135 of the Companies Act, 2013 (18 of 2013).
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 135]]
-
 ## Provision 71
 
 71. Power of Central Government to make rules.—(1) The Central Government may, by notification, make rules for carrying out the provisions of this Act.
@@ -660,10 +655,6 @@ Provided that no such order shall be made in respect of a Major Port after the e
 (h) any inspection, investigation or inquiry ordered to be done under the repealed Major Port Trusts Act, 1963 (38 of 1963) shall continue to be proceeded with as if such inspection, investigation or inquiry has been ordered under the corresponding provisions of this Act; and
 (i) the application of this Act to the port of Mumbai, the Bombay Port Trust Act, 1879 (6 of 1879) and the port of Kolkata, the Calcutta Port Act, 1890 (3 of 1890), in so far as the said Acts apply to municipal assessment of the properties of the port of Mumbai and port of Kolkata and matters connected therewith, shall continue to so apply.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal of the Major Port Trusts Act, 1963 (38 of 1963).
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 76
 

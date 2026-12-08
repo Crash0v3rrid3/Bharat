@@ -138,10 +138,6 @@ PROCEDURE IN CRIMINAL CASES
 (2) Notwithstanding anything contained in sub-section (1), in a criminal proceeding before the Gram Nyayalaya, the complainant may engage an advocate of his choice at his expense to present the case of prosecution with the leave of the Gram Nyayalaya.
 (3) The State Legal Services Authority, constituted under section 6 of the Legal Services Authorities Act, 1987 (39 of 1987) shall prepare a panel of advocates and assign at least two of them to be attached to each Gram Nyayalaya so that their services may be provided by the Gram Nyayalaya to the accused unable to engage an advocate.
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-legal-services-authorities-act-fb1b641c1d-dd8e789e0dd8#Provision 6]]
-
 ## Provision 22
 
 22. Pronouncement of judgment.— (1) The judgment in every trial shall be pronounced by the Nyayadhikari in open court immediately after the termination of the trial or at any subsequent time, not exceeding fifteen days, of which notice shall be given to the parties.
@@ -325,8 +321,4 @@ PART II CLAIMS AND DISPUTES UNDER THE CENTRAL ACTS NOTIFIED UNDER SUB-SECTION (1
 BY THE CENTRAL GOVERNMENT (To be notified by the Central Government)
 PART III CLAIMS AND DISPUTES UNDER THE STATE ACTS NOTIFIED UNDER SUB-SECTION (3) OF SECTION 14 BY
 THE STATE GOVERNMENT (To be notified by the State Government)
-
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 20]]
 

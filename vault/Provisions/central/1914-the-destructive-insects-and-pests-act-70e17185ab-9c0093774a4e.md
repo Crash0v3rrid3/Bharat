@@ -33,6 +33,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Operation of notification under section 3.—A notification under section 3 shall operate as if it had been issued under section 19 of the Sea Customs Act, 1878 (8 of 1878), and the officers of Customs at every port shall have the same powers in respect of any article with regard to the importation of which such a notification has been issued as they have for the time being in respect of any article the importation of which is regulated, restricted or prohibited by the law relating to Sea Customs, and the law for the time being in force relating to Sea Customs or any such article shall apply accordingly.
 
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
+
 ## Provision 4A
 
 4A. Power of Central Government to regulate or prohibit transport from State to State of insects or articles likely to infect.—The Central Government may, by notification in the Official Gazette, prohibit or regulate, subject to such conditions as the Central Government may impose, the export from a State or the transport from one State to another State *** of any article or class of articles likely to cause infection to any crop or of insects generally or any class of insects.

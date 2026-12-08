@@ -257,10 +257,6 @@ Provided that the additional tax shall not be levied on the sale of,-
 (3) Every notification issued under sub-section (2) shall be laid for not less than thirty days before the State Legislature as soon as possible after it is issued and shall be subject to rescission by the State Legislature or to such modifications as the State Legislature may make, during the session in which it is so laid or session immediately following. Any rescission or modification so made by the State Legislature shall be published in the Official Gazette, and shall thereupon take effect.
 7A. For the purpose of proper identification of the goods, the State Government may by rules, assign the HSN code to each of the goods specified in the Schedules and different codes may be assigned to different goods covered under the same entry in the Schedules.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 8
 
 8. Adjustments in tax.—(1) The provisions of sub-section (2) shall apply where, in relation to the sales of taxable goods by any registered dealer-
@@ -855,6 +851,9 @@ Explanation.-- In this section,-
 (2) If the driver or person-in-charge of such vehicle, boat or animal fails to deliver such transit pass, or goods in vehicle, boat or animal are not found in accordance with the transit pass, at the place of exit from State, it shall be presumed that goods carried thereby are sold within the State and he shall be liable to pay tax and penalty not exceeding one and one-half times the amount of tax as may be determined, after giving a reasonable opportunity of being heard, on such sale in accordance with provisions of this Act. Furnishing 70. (1) Notwithstanding anything to the contrary contained in any law for the of time being in force every owner or lessee of a cold storage, warehouse, information godown or any such place, who stores therein taxable goods for hire or by owners of reward shall maintain or cause to be maintained a correct and complete cold storage, account indicating the full particulars of the person whose goods are stored warehouses, in such places and the quantity, value and date of delivery of such goods. d
 (2) Such accounts shall, on demand, be produced before the Commissioner or any officer authorised in this behalf who may take or cause to be taken such extracts therefrom or require such extracts to be furnished as he may consider necessary.
 (3) If any owner or lessee of a cold storage, warehouse, godown or any other such place, who stores goods for hire or reward, contravenes any of the provisions of sub-section (1) or sub-section (2) in a manner likely to lead to evasion of any tax payable under this Act, the Commissioner may, without prejudice to any other action which may be taken against such owner or lessee under any other provision of this Act direct, after giving an opportunity of being heard, that such owner or lessee shall pay by way of penalty not exceeding the amount of tax leviable on the goods in respect of which default is committed under sub-section (1) or (2).
+
+## Provision 70A
+
 70A. (1) The Commissioner may, for the purpose of this Act, by an order Furnishing of in writing.-information
 (a) require any person including an officer of a Bank, Post Office or such other by others. institution, to furnish information in relation to such matters which in his. opinion is likely to be useful or relevant in proceedings under this Act;
 (b) require any person,--
@@ -1159,8 +1158,4 @@ Explanation.-- For the purpose of this Schedule,--
 (i) any inflammable hydro-carbon (including any mixture of hydro-carbons or any liquid containing hydro-carbons) which is capable of being used for providing reasonable efficient motive power for any form of motor vehicle or vessel of any kind of aircraft; and
 (ii) power alcohol, that is, ethyl alcohol of any grade (including such alcohol when denatured or otherwise treated), which is either by itself or in admixture with any such hydro-carbon, is capable of being used as aforesaid but does not include such form of inflammable hydrocarbon materials as the State Government may, by notification in the Official Gazette, specify in this behalf;
 (b) the rate of tax in column 3 indicates that the tax on goods to which entry relates shall be charged on the basis of sale price of the respective goods.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

@@ -36,10 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (u) "University" means any of the Universities constituted or established, as the case may be, under— West Ben. Act (i) the Jadavpur University Act, 1955, West Ben. Act (ii) the Burdwan University Act, 1959, West Ben. Act (iii) the Kalyani University Act, 1960, West Ben. Act (iv) the North Bengal University Act, 1961, West Ben. Act (v) the Rabindra Bharati Act, 1961, and West Ben. Act (vi) the Calcutta University Act, 1966;
 (o) "University Entrance course" means a course of study leading to a certificate of a university, the conferment of which on a student qualifies him for admission to a diploma or degree course instituted by such University or by the Government or by a Statutory Body.
 
-**Citation candidates**
-
-- [[Statutes/west-bengal/1963-west-bengal-the-west-bengal-board-of-secondary-education-act-43014fa044-01701516b18d]]
-
 ## Provision 3
 
 3. Discontinuance of admission of students for prosecution of study in Pre- University course, University Entrance course and Three-Year degree course.—Notwithstanding anything to the contrary contained in the Jadavpur University Act, 1955, the Burdwan University Act, 1959, the Kalyani University Act, 1960, the North Bengal University Act, 1961, the Rabindra Bharati Act, 1961, or the Calcutta University Act, 1966, or the Statutes, the Ordinances, the Regulations or the West Ben. Act Rules made thereunder, or the West Bengal Board of Secondary V of. Education Act, 1963, or the West Bengal Council of Higher West Ben. Act Secondary Education Act, 1975, or in any direction of the State 29 Prosecution of Study ) Act, 1978. West Ben. Act (Section 3.)
@@ -54,10 +50,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. Higher Secondary unit of a college to function as an integral part of such college.—Notwithstanding anything to the contrary contained in the XXXII' of Jadavpur University Act, 1955, the Burdwan University Act, 1959, . the Kalyani University Act, 1960, the North Bengal University West Ben. Act Act, 1961, the Rabindra Bharati Act, 1961, or the Calcutta University Act, 1966, or the Statutes, the Ordinances, the Regulations or the Rules made thereunder, or the West Bengal Council of Higher Secondary Education Act, 1975 or the rules made thereunder, if, in XXVII of any college, there is a separate unit for providing instruction for . Higher Secondary course of the Council, such unit shall function West Ben. Act as an integral part of such college under the one and the same XXIX of. Governing Body of such college:
 Provided that such integration shall not affect the powers and functions of the Council in respect of Higher Secondary Education West Ben. Act enumerated in clauses (a) to (k) and (p) of sub-section (2) of section 21 of the West Bengal Council of Higher Secondary Education Act, 1975. Secondary Education" shall have the
 Explanation.—"Higher same meaning as in the West Bengal Council of Higher Secondary Education Act, 1975.
-
-**Citation candidates**
-
-- [[Statutes/west-bengal/1975-west-bengal-the-west-bengal-council-of-higher-secondary-education-act-be323123ad-a81b85c098dd]]
 
 ## Provision 5
 

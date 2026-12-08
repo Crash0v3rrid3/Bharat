@@ -33,6 +33,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) the form and penod wlthm whach the return of collectiOn of cess as to be furnashed under sectiOn 16;
 (h) any other matter whtch has to be or may be prescnbed
 (3) Every rule made under th1s Act shall be laxd, as soon as may be after 1t ts made, before the Legislative Assembly, whale tt ts an session, for a total penod of fourteen days whtch may be compnsed m one sessmn or m two successave sesstons, and tf before the exp1ry of the sess1on m wh1ch 1t so la1d IS or the sesswn 1mmed1ately followmg, the Legislative Assembly makes any modtficatwn m the rule or dectdes that the rule should not be made, the rule shall thereafter have effect only m such modafied form or be of no effect, as the case may be; so however that any such modificatiOn or annulfllent shall be ~-wathout preJudice to the vahdtty.of anythmg prevwusly done under that rule. 0 -
+
+## Provision 21
+
 21. Repeal and Savmgs.-(l) The Kerala Ftshennen's and Alhed Wotkers' Welfare Cess Ordmance, 2007 (19 of 2007) 1s hereby repealed {
 (2) Notw1thstandang such repeal, anythmg done or deemed to have been t done or any actwn taken or deemed to have been taken under the satd t Ordinance shall be deemed to have been done or taken under th1s Act.
 

@@ -80,6 +80,10 @@ Provided that in Calcutta the valuation shall remain in force in such groups of 
 
 13. Preparation of municipal assessment book and assessment list.—The Board shall cause to be prepared the municipal assessment book referred to in section 185 of the Calcutta Municipal Act, 1951 and the assessment list referred to in section 136 of the Bengal Municipal Act, 1932 and the powers of the Commissioner Ben Act VI of of the Calcutta Corporation or the members of the Municipal. Corporation of Chandernagore or of the Commissioners at a meeting in a municipality to amend the municipal assessment book or the assessment list shall be exercised by the Board.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-west-bengal/d69fb2362a5e207c-da63274d2db7]]
+
 ## Provision 14
 
 14. Application for review.—(1) Any person who is dissatisfied with the amount assessed upon him or with the valuation of or assessment on land or building or who disputes his occupation of the land or building or his liability to be assessed may apply to the Board to review the amount of assessment or valuation or to exempt him from the assessment of rate.

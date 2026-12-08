@@ -153,10 +153,6 @@ MISCELLANEOUS
 
 14. Blocking of online money gaming service.— In case of failure to comply with the provisions of section 5, section 6 and section 7, notwithstanding anything contained in this Act or in section 69A of the Information Technology Act, 2000, any information generated, transmitted, received or hosted in any computer resource in relation to online money gaming service shall be liable to be blocked for access by the public in such manner as provided in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 69A]]
-
 ## Provision 15
 
 15. Power to investigate offences.— Notwithstanding anything contained in this Act or in any other law for the time being in force, the Central Government may, by notification, authorise any officer or class of officers of the Central Government, Authority or State Government to exercise the powers of investigation in respect of offences under this Act.

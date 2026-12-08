@@ -49,7 +49,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/jammu-and-kashmir/1970-jammu-and-kashmir-the-jammu-and-kashmir-development-act-8d9e560c74-2e227fc6718a#Provision 3]]
 - [[Provisions/ladakh/1988-ladakh-the-jammu-and-kashmir-control-of-building-operations-act-a40c19bec6-6dc769496999#Provision 3]]
 
 ## Provision 3

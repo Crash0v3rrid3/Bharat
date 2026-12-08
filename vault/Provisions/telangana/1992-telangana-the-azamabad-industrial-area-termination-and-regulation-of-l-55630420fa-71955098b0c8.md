@@ -42,10 +42,6 @@ Explanation: For the purpose of this Act, where a lessee enters into a partnersh
 (3) The Lessees specified in sub-section (2) may, in lieu of renewal of lease, opt for free-hold rights in respect of the demised plots of land by paying a price equivalent to 75% of the market value as specified for the area in market value guidelines under section 47 (a) of the Indian Stamp Act, 1899.
 (4) Upon the termination of the leases or other arrangement in respect of the plot under sub-section (1) the rights and liabilities as between the parties to the lease or other arrangement in respect of plot shall cease and determine, but any amount due to the Government from the aforesaid person under the lease or other arrangement so terminated shall be recovered as an arrear of land revenue.
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-
 ## Provision 4
 
 4. Application for fresh lease.—(1) On termination of lease or other arrangements made under clause (a) of sub-section (1) of section 3, a person in occupation and running an industry on the appointed date may apply for a fresh lease in the manner prescribed.

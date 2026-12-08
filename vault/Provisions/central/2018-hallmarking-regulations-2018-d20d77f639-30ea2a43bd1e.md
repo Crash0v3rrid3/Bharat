@@ -20,6 +20,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “rules” means the Bureau of Indian Standards Rules, 2017;
 (e) “Schedule” means the Schedule annexed to these regulations.
 (2) The words and expressions used herein and not defined, but defined in the Act, shall have the same meaning as assigned to them in the Act. Chapter I Grant, Operation, Renewal and Cancellation of Certificate of Registration
+
+## Provision 3
+
 3. Application for certificate of registration. - (1) A jeweller shall apply for grant of certificate of registration to sell precious metal articles notified under sub-section (1) of section 14 of the Act.
 (2) The application under sub-regulation (1) shall be made to the Bureau in Form-I, annexed to these regulations, along with the fee specified in the Schedule-I.
 (3) The application form shall be signed by the applicant or by any other person authorised in this regard.
@@ -37,6 +40,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (10) The applicant may furnish his reply with necessary documents and may request for hearing either in person or through a representative authorised by him within fourteen days from the date of receipt of the notice.
 (11) The decision of the Bureau with the grounds of rejection shall be communicated in writing to the applicant.
 (12) The application fee shall not be refundable in case of rejection of the application under sub-regulation (9).
+
+## Provision 4
+
 4. Grant of certificate of registration. - (1) The Bureau may grant certificate of registration,-
 (a) if the application is found in order; and
 (b) on payment of registration fee specified in Schedule-I.
@@ -44,6 +50,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) The details of the certificate of registration shall be hosted on the website of the Bureau.
 (4) The certificate of registration shall be valid for the premises mentioned in the certificate of registration.
 (5) The certificate of registration shall be subject to terms and conditions specified in regulation 5.
+
+## Provision 5
+
 5. Terms and conditions of certificate of registration. - (1) The registered jeweller shall be responsible for purity and fineness of the hallmarked precious metal articles sold by it.
 (2) The registered jeweller may sell hallmarked precious metal articles, which are marked with the identification mark of any other jeweller, provided evidence of purchase or authorisation in any other form is available with him.
 (3) The registered jeweller getting the article hallmarked shall be responsible for purity and fineness of such article.
@@ -61,10 +70,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (15) The registered jeweller shall display prominently in the sales outlet the original certificate of registration issued by the Bureau for sale of hallmarked articles and other display requirements as stipulated by the Bureau.
 (16) The Bureau may alter, during the validity of the certificate of registration, any terms and conditions of the certificate of registration by giving thirty days’ notice to the registered jeweller.
 (17) The violation of terms and conditions, may lead to the cancellation of the certificate of registration.
-6. Renewal of certificate of registration. - (1) The registered jeweller shall submit renewal application in Form-III annexed to these regulations to the Bureau along with fee as specified in Schedule-I before thirty days of the expiry of the validity of certificate of registration.
-(2) In case renewal application is received before the expiry of validity,-
-(a) the certificate of registration may be renewed for a period of five years; or
-(b) the decision on renewal of the certificate of registration may be kept under deferment up to three months, if certificate of registration is being considered for cancellation or non-renewal and the decision of deferment shall be informed to the registered jeweller with instructions to stop the sale of hallmarked precious metal articles and stop getting precious metal articles hallmarked.
+
+## Provision 7
+
 7. Cancellation or non-renewal of certificate of registration. - (1) The Bureau may cancel or not renew a certificate of registration, if,-
 (a) any declaration made by the jeweller is found to be false or incorrect;
 (b) registered jeweller has violated any of the terms and conditions of the certificate of registration;
@@ -83,6 +91,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (11) The jeweller shall return the original certificate of registration document to the Bureau in the event of its surrender, cancellation or non-renewal and shall ensure defacing of the hallmark from the precious metal articles available in stock.
 (12) In the event of cancellation, non-renewal or the jeweller opting to surrender the certificate of registration, the jeweller shall forthwith destroy all publicity material such as handbills, pamphlets and letterheads, through which the jeweller claims to be the registered jeweller for selling hallmarked precious metal articles.
 (13) A registered jeweller, who has been convicted under the provisions of the Act, shall not be eligible to apply for certificate of registration for a cooling period of one year from the date of such conviction. Chapter II Grant, Operation, Renewal, Suspension and Cancellation of Recognition of Assaying and Hallmarking Centre
+
+## Provision 8
+
 8. Application for recognition. - (1) Any assaying centre set up in accordance with a relevant Indian Standard may apply for grant of recognition to operate as assaying and hallmarking centre.
 (2) The application shall be made in the Form-IV annexed to these regulations to the Bureau along with the fee specified in Schedule-II accompanied by self-certified copy of the following documents, namely:-
 (a) proof of the establishment of the firm or company;
@@ -105,15 +116,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (10) The decision of the Bureau with the grounds of rejection shall be communicated in writing to the applicant.
 (11) An applicant or a person convicted under the provisions of the Act shall not be eligible to apply for a cooling period of one year from the date of such conviction.
 (12) The application fee shall not be refundable in case of rejection of the application under sub-regulation (7).
-9. Grant of recognition. - (1) The Bureau shall grant recognition,-
-(a) on satisfaction that the Centre has the necessary infrastructure and competence as per the relevant standard for carrying out assaying and hallmarking of the precious metal articles; and
-(b) on payment of recognition fee and assessment fee as specified in Schedule-II.
-(2) The certificate of recognition shall be issued in Form-VI annexed to these regulation, giving scope of recognition.
-(3) The assaying and hallmarking centre may request for change in scope of recognition.
-(4) On receipt of an application under sub-regulation (3), the Bureau may examine the request, carry out assessment, as required for considering the change of scope.
-(5) The recognition granted under this regulation shall be valid for a period of three years.
-(6) The details of assaying and hallmarking centres recognised by the Bureau shall be hosted on its website.
-(7) The recognition of assaying and hallmarking centre shall be subject to the terms and conditions as provided in regulation 10.
+
+## Provision 10
+
 10. Terms and conditions of recognized of assaying and hallmarking centre. - (1) The assaying and hallmarking centre shall be responsible for determination of purity and fineness of the precious metal articles hallmarked by it.
 (2) The assaying and hallmarking centre shall inform the Bureau whenever there is any change in the management, premises or name and address of the Centre.
 (3) The assaying and hallmarking centre shall inform the Bureau of any changes in machinery, equipment, assaying personnel, non-availability of certified reference materials or breakdown of any major equipment affecting sampling, assaying and hallmarking activities.
@@ -128,6 +133,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (12) The assaying and hallmarking centre shall co-operate with the authorised representative of the Bureau for the purpose of conducting assessment, in production of relevant records and for inspection and testing of the precious metal articles available with the the centre.
 (13) The Bureau may alter any terms and conditions of the recognition during the period of the validity of the recognition by giving thirty day’s notice to the assaying and hallmarking centre.
 (14) The violation of terms and conditions may lead to the cancellation of the recognition.
+
+## Provision 11
+
 11. Renewal of recognition. - (1) The assaying and hallmarking centre shall submit application for renewal of recognition in Form-VII annexed to these regulations, along with fee as specified in Schedule-II, and self-certified copy of the following documents, namely:-
 (a) proof of the establishment of the firm or company;
 (b) proof of the address of the premises;
@@ -143,6 +151,9 @@ Provided that the assaying and hallmarking centre shall not have the right to us
 (6) In case renewal application along with requisite fee and documents is not received within such period of deferment, the recognition shall stand expired.
 (7) The decision on renewal of the recognition may be kept under deferment up to six months from the date of its validity, if recognition is under suspension, or being considered for suspension, cancellation or non-renewal.
 (8) The decision of deferment shall be informed to the centre in writing with instructions to stop hallmarking of precious metal articles.
+
+## Provision 12
+
 12. Suspension of recognition. - (1) If, at any time, there is difficulty in assaying and hallmarking of the precious metal articles or in the event of test equipment getting out of order or due to natural calamities or a lock out declared by the management; or directed by a competent court or statutory authority, the assaying and hallmarking centre shall inform it to the Bureau immediately.
 (2) As soon as the events which caused the suspension have been removed, the intimation of revocation of the suspension of operations shall be sent to the Bureau immediately.
 (3) If, at any time, the Bureau has sufficient evidence that the assaying and hallmarking may not be conforming to the Indian Standard, the assaying and hallmarking centre shall be directed to suspend its operation and such evidence may not be limited to, but may include one or more of the following, namely:-
@@ -160,6 +171,9 @@ Provided that the assaying and hallmarking centre shall not have the right to us
 (a) has taken necessary actions;
 (b) deposited assessment fee as specified in Schedule -II; and
 (c) has provided sufficient evidence to establish competence of the centre as per the relevant standard for assaying and hallmarking of precious metal articles.
+
+## Provision 13
+
 13. Cancellation or non-renewal of recognition.- (1) The Bureau may cancel or not renew the recognition of an assaying and hallmarking centre for any of the following reason, namely:-
 (a) any declaration made by the assaying and hallmarking centre is found to be false or incorrect;
 (b) assaying and hallmarking centre has violated any of the terms and conditions of the recognition;
@@ -180,6 +194,9 @@ Provided that the assaying and hallmarking centre shall not have the right to us
 (10) When recognition has been suspended, cancelled, not renewed or expired, the Bureau shall host the particulars of the recognition so suspended, cancelled, not renewed or expired on its website.
 (11) The assaying and hallmarking centre shall return the original recognition document to the Bureau in the event of its surrender, non-renewal or cancellation.
 (12) In the event of cancellation, non-renewal or assaying and hallmarking centre opting to surrender the recognition, the centre shall forthwith destroy all publicity material such as handbills, pamphlets and letterheads, through which the assaying and hallmarking centre claims recognition from the Bureau. Chapter- III Grant, Operation, Renewal and Cancellation of Licence for Refinery or Mint
+
+## Provision 14
+
 14. Application for licence to use hallmark. - (1) Any manufacturer engaged in refining by aqua- regia or electrolytic process or minting of precious metals, as the case may be, shall apply for a grant of licence under these regulations.
 (2) The application under sub-regulation (1) shall be made in Form-VIII annexed to these regulations along with fee specified in Schedule-V.
 (3) The application shall be accompanied by self-certified copy of the following documents, namely:-
@@ -212,6 +229,9 @@ Provided that the assaying and hallmarking centre shall not have the right to us
 (11) The decision of the Bureau with the grounds of rejection shall be communicated in writing to the applicant.
 (12) An applicant or a person convicted under the provisions of the Act shall not be eligible to apply for a cooling period of one year from the date of such conviction.
 (13) The application fee shall not be refundable in case of rejection of application under sub-regulation (8).
+
+## Provision 15
+
 15. Grant of licence.- (1) The Bureau shall grant licence,-
 (a) on satisfaction of the Bureau that the applicant has the necessary infrastructure and competence for manufacturing and testing of refined precious metal as per the relevant Indian Standard;
 (b) if the refined precious metal conform to the relevant Indian standard;
@@ -223,6 +243,9 @@ Provided that the assaying and hallmarking centre shall not have the right to us
 (6) The licence granted under this regulation shall be valid for a period of one year.
 (7) The details of all licences issued by the Bureau shall be hosted on its website.
 (8) The licence shall be subject to terms and conditions as provided in regulation 16.
+
+## Provision 16
+
 16. Terms and conditions of licence.- (1) The licensee shall be responsible for fineness of the hallmarked refined precious metal manufactured by it.
 (2) The licensee shall inform the Bureau whenever there is any change in the management, premises or name and address of the firm.
 (3) The licensee shall inform the Bureau of any changes in machinery, equipment, assaying personnel, non-availability of certified reference materials or breakdown of any major equipment affecting sampling, assaying and hallmarking activities.
@@ -236,6 +259,9 @@ Provided that the assaying and hallmarking centre shall not have the right to us
 (11) The licensee shall be liable to pay compensation for any shortage in fineness as per rules.
 (12) The Bureau may alter any terms and conditions of the licence during the period of the validity of the licence by giving thirty days’ notice to the licensee.
 (13) The violation of the above terms and conditions may lead to the cancellation of the licence.
+
+## Provision 17
+
 17. Renewal of licence. - (1) The licensee shall submit application for renewal of licence in Form-XIII annexed to these regulations accompanied by fee as specified in Schedule-V.
 (2) The application for renewal shall be made before sixty days from the date of expiry of the licence.
 (3) The Bureau may, on receipt of application from a licensee, renew the licence for a maximum period of two years in Form-XIV annexed to these regulations.
@@ -247,6 +273,9 @@ Provided that the licensee shall not have the right to use hallmark till licence
 (8) The decision on renewal of the licence may be kept under deferment up to six months, if licence is under suspension, or being considered for suspension, cancellation or non-renewal.
 (9) The decision of deferment shall be informed to the licensee in writing with instructions to stop marking and sale of the refined precious metal with hallmark.
 (10) The licensee shall confirm to the Bureau about compliance of its order.
+
+## Provision 18
+
 18. Suspension of licence. - (1) If, at any time, there is difficulty in maintaining the conformity of the refined precious metal to the Standard or the testing equipment goes out of order or due to natural calamities or a lock out declared by the management; or, closure of operations directed by a competent court or statutory authority, the marking of the refined precious metal shall be stopped by the licensee under intimation to the Bureau.
 (2) The marking may be resumed as soon as the defects are removed and information of such resumption of the marking shall be sent to the Bureau immediately.
 (3) If, at any time, there is sufficient evidence that the refined precious metal carrying the hallmark may not be conforming to the relevant Standard, the Bureau may suspend the licence and shall direct to stop marking refined precious metal with hallmark and stop sale of hallmarked refined precious metal and such evidence may not be limited to, but may include one or more of the following, namely:-
@@ -425,83 +454,4 @@ Provided that the licensee shall not have the right to use hallmark till licence
 1. 1 Name of the Centre Complete Address (clearly indicate prominent landmark and attach location plan) Telephone / FAX / Email
 1. 2 Complete address of the Registered Office (if different from 1.1 above) Telephone / FAX / Email
 1. 3 Type of Ownership Proprietorship / Partnership / Limited Company / Government / PSU
-
-## Provision 1
-
-1. 4 Premises of the Centre and its Legal Identity Document authenticating premises of the centre in case of any change (otherwise confirm – no change) (enclose self-attested copy of document) Document establishing legal identity of the centre in case of any change (otherwise confirm – no change) (enclose self-attested copy of document)
-2. Recognition
-2. 1 Validity of the Recognition (applicable in case of renewal of recognition)
-3. Scope of Recognition
-3. 1 Existing Scope of Recognition (specify details as per Gold / Silver / Gold & Silver Both guidelines)
-3. 2 Any change proposed in the scope of recognition. If yes, please Yes / No indicate details.
-4. Management Structure of the Centre
-4. 1 Name & Designation of Owner/Chief Executive of the Applicant Telephone / FAX / Email
-4. 2 Name & Designation of the person responsible for the Quality System Management in the Centre
-5. Employees/Personnel
-5. 1 Total number of employees in the centre
-5. 2 Department-wise details with name, designation, qualification, experience, training details, etc. (attach separate sheet as per the following format) Department Name Designation Qualification Experience Training Name of deputy, if any Details
-6. Test Equipment/ Instruments and Test facilities
-6. 1 Clause wise list of test equipment/facilities including consumables, water & electricity supply with back up as per the following format (please attach separate sheet) Sl. IS No. & Method of Test Facility Model/Type/ Range, Accuracy Calibration (if and as Remarks, Test (if and applicable) No. Clause Ref. (Equipment, Serial no. and Least Count If any as Ref. Materiall and make (if applicable) etc.) and as applicable) Range Least Validity Traceability Count
-7. Centre Premises/Layout
-7. 1 Total space available & Space of Assay room (in Sq feet)
-7. 2 Layout plan of the centre indicating testing area, office etc. (attach Layout Plan)
-8. Centre’s Quality Management System
-8. 1 Details of Quality Manual implemented in the Assaying & Hallmarking Centre (Document No, Issue No & date) (copy of Quality manual to be enclosed, if revised)
-8. 2 Is your centre accredited as per IS/ISO/ IEC 17025 If yes, date of Yes / No validity of accreditation
-9. Details of Payment (refer to the fee applicable for AHCs)
-9. 1 Amount
-9. 2 Name of the Bank
-9. 3 DD No./UTR No./Bank Challan No.
-
-## Provision 9
-
-9. 4 Date 10 Any other information which the centre may like to provide Declaration – This is to declare that I have read and understood provisions of Bureau of Indian Standards Act, 2016, Bureau of Indian Standards Rules 2017 and Bureau of Indian Standards (Hallmarking) Regulations 2018 and guidelines for conformity assessment scheme for Assaying and Hallmarking (A and H) Centre and undertake to abide by them. Signature Name Designation (Proprietor/Partner/Director) Date: Seal Place: Form-VIII (refer sub-regulation (2) of regulation 14) Bureau of Indian Standards Application for Grant of Licence to use the Hallmark
-1. Full Name of Firm:
-2. (a) Office Address: with Pin Code, District and State Tel: Fax: E mail: (With STD Code) (With STD Code)
-(b) Factory Address: with Pin Code, District and State Tel: Fax: E mail: (With STD Code) (With STD Code)
-3. Correspondence Address: Office/Factory
-4. Details of Management: Name Designation
-(i)
-(ii)
-(iii)
-5. Details of Quality Control Personnel and Assayer: Name Designation
-(i)
-(ii)
-(iii)
-6. Details of Contact Person: Name: Mobile: e-mail:
-7. Details of Firm:Large /MSME:
-8. Licence applied for: This application is being made to use the BIS Hallmark on: Product IS/Part/Sec./Year Variety to be covered 9. Units of Production Present Installed capacity Qty. value
-10. (a) Any other BIS Licence held: Yes / No
-(b) If yes, give details: Licence No: Product: IS No.:
-11. Details of Previous Cancellation/Convictions, if any,:
-12. Details of Payment: Demand draft / Net Banking / Bank Challan (Please refer to the fees applicable for jewellers) Amount Name of Bank Demand draft No. /UTR No. / Bank Date Challan No. (in Rs.)
-13. I/We undertake that we shall strictly follow the provisions of Bureau of Indian Standards Act, 2016 Bureau of Indian Standards Rules 2017, Bureau of Indian Standards (Hallmarking) Regulations 2018 and guidelines for conformity assessment scheme issued thereunder upon grant of licence by BIS. Signature (Proprietor/Partner/Director) Name Designation Seal of Firm Date: Place: Form-IX (refer clause (h) of sub-regulation (3) of regulation 14) Declaration regarding Manufacturing Machinery No entry to be crossed
-1. Application/Licence No:
-2. Name/Address Sl. Machinery Make/ Production capacity per Number Remarks No. day, if applicable Identification No. Note: Attach extra sheet, if required I hereby declare that the machinery details of which given I have verified the availability of the above mentioned above are available with us machinery during my inspection. I also declare that I will send prior intimation to BIS whenever any machinery is not available due to any reason. Sig. of BIS I.O. ___________________________ Signature of Firm’s Representative Name Designation Name Date of verification Designation Date Form X (refer clause (i) of sub-regulation (3) of regulation 14) Declaration regarding Test Equipment No entry to be crossed 1..Application/Licence No:
-2. Name/Address Sl. Test Equipment/Chemicals Least Count & Range Valid Calibration Tests Used in Remarks No. and Identification Numbers (Where applicable) (Where required) with Clause (Indicate (Where applicable) Yes/No Reference number of Equipment) Note: Attach extra sheet, if required I hereby declare that the testing equipments details of I have verified the availability of the above mentioned testing which given above are available with us equipments during my inspection. I also declare that I will send prior intimation to BIS whenever any testing equipment is not available due to Sig. of BIS I.O. ___________________________ any reason. Name Signature of Firm’s Representative Designation Date of verification Name Designation Date Form-XI (refer sub-regulation (3) of regulation 15) Bureau of Indian Standards Licence for the use of Hallmark Licence No. HM/L— By virtue of the power conferred on it by the Bureau of Indian Standards Act, 2016 (11 of 2016) the Bureau hereby grants licence to M/s (hereinafter called 'the Licensee) this Licence to use the Hallmark set out in the first column of the Schedule hereto, upon or in respect of the varieties set out in the third column of the said Schedule which is manufactured in accordance with/conforms to the related Indian Standard(s) referred to in the second column of the said Schedule as from time to time amended or revised. The marking fee shall be as specified in the fourth column of the said schedule. Schedule Hallmark Indian Standard Scope of Licence (3) Marking Fee
-(1) (2) (4) ` ____ per unit for the _____ units, with a minimum marking fee of ` ______ /-during an operative period of one year Unit - _______ Minimum marking fee for one operative year payable in advance which will be carried over to next renewal(s)
-2. This Licence shall operate in accordance with the provisions laid down in Bureau of Indian Standards Act, 2016, Bureau of Indian Standards Rules, 2017, Bureau of Indian Standards Hallmarking Regulations, 2018 and guidelines for conformity assessment scheme issued thereunder.
-3. This Certificate shall be valid from ------- to -------and may be renewed in accordance with the said Regulations. Signed, Sealed and Dated this..................... day of................... month of year............................ for Bureau of Indian Standards Name and Signature of Designated Authority Form XII (refer sub-regulation (5) of regulation 15) Bureau of Indian Standards Attachment to Licence No. HM/L-............................. HM/L- Name of the Licensee with the Name of the Product Indian Standard No. Factory Address Endorsement No....... Dated.... The following addition/deletion of variety/varieties has (have) been approved by the Bureau with effect from Consequent upon the above changes, the revised scope of licence in Column (3) of the table in the schedule of the licence is amended as follows: Other conditions of the licence remain the same. Signature of Designated Authority (Name of Designated Authority) Form - XIII (refer sub-regulation (1) of regulation 17) Application for Renewal of Licence Head................... Branch Office Bureau of Indian Standards Dear Sir/Madam, I/we, carrying on business at............................................................................................. ......................................................................................................................... (Full factory and office address) apply for renewal of Licence No.HM/L.............................granted by the Bureau under Bureau of Indian Standards Act, 2016, and the Rules and Regulations framed thereunder, as amended from time to time, for a further period from............................. to................................, the conditions being the same as stipulated in the aforesaid licence and amended from time to time.
-2. Details of production of goods bearing BIS Hallmark effected under the licence are given in the report of performance (Annex II) placed overleaf duly authenticated by CEO/authorised signatory of our company.
-3. I/We are enclosing herewith Receipt No.___________dated ________________ for (cid:1)___________ towards the following dues:
-(i) Renewal application fee `
-(ii) Annual Licence fee ` per year rate
-(iii) Marking fee calculated on unit-rate basis (item 3 of the Report overleaf) or Minimum Marking Fee, whichever is higher
-(iv) Previous dues/Other fee (as per BIS notice) if any.
-(v) Total amount ` Signature Date Name Designation Seal of Firm For and on behalf of Annexure to Form - XIII Report of Performance (Period to be covered by the Report being...................................... to …….......................................) Name of Product................................... Indian Standard No.............................. Licence No. – HM/L—
-1. Total production of the article(s)
-2. Production covered with BIS hallmark and its approximate value
-2. 1 Quantity ________
-2. 2 Value(`) ________
-3. Calculation of marking fee:
-3. 1 Unit __________________________
-3. 2 Marking-Fee per unit __________________________
-3. 3 Marking fee obtained by multiplying unit rates as at 3.2 with quantity as at 2.1
-3. 4 Minimum Marking Fee __________________________
-4. Quantity not covered with BIS Hallmark, if any, and the reasons for such non-coverage
-5. Names and addresses of all purchasers of BIS certified goods including Union/State Government Ministry/Department/Undertaking etc. (if applicable)
-
-## Provision 6
-
-6. Month-wise Production statement for the period mentioned Note: Attach separate sheet, if required Form – XIV ( refer sub-regulation (3) of regulation 17) Bureau of Indian Standards Attachment to Licence No. HM/L-............................. HM/L- Name of the Licensee with the Factory Name of the Product Indian Standard No. Address Endorsement No....... Dated.... Whereas, the licence was valid upto …………………….., *And, whereas the renewal was deferred till …………… and licensee was not allowed to use or apply the Standard Mark from ………………. to …………………. (*Strike out, if not applicable), Now, consequent upon renewal, the validity of the licence given in the schedule of the original licence/endorsement No. ….. has been extended from …………………. to ………………… Other conditions of the licence remain the same. Signature of Designated Authority (Name of Designated Authority) H. L. Upendar, Scientist G & DDG (CA & PP&C) ADVT. III/4/Exty./103/18-19
 

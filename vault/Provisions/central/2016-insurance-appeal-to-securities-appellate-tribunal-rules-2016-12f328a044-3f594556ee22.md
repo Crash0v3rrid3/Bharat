@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “section” means a section of the Act.
 (2) Words and expressions used in these rules and not defined, but defined in the Act or in the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999), shall have the meanings as assigned to them in those Acts.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15L]]
-
 ## Provision 3
 
 3. Form and procedure of appeal.—(1) A memorandum of appeal shall be in Form 1 and may be filed in person before the registry of the Appellate Tribunal or sent by registered post addressed to the Registrar.

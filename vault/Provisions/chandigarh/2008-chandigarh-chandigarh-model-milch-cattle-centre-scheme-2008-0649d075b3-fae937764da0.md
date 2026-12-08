@@ -68,16 +68,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 32. The Administrator, Union Territory. Chandigarh may relax all or any of the provisions of this scheme for reasons to be recorded in writing in public inter­ est. FORM‘A’ Application for allotment of a site under Chandigarh Model Milch Cattle Centre Scheme, 2008 Tn The Commissioner, Municipal Corporation/Director, Animal Husbandry, Chandigarh. Sir, L..............................son/daughter/wife of.............................(in block letters), resident of.......................... hereby apply for allotment of a site in the Model Milch Cattle Centre,............................. on license fee basis.
 2. I undertake to pay the rent at the rate prescribed by the Chandigarh Administration from time to time and nlso undertake that shall abide by the terms and conditions of lease and applicable rules.
 
-## Provision 3
-
-3. 1 am the bona fide resident of Chandigarh and has completed 18 years of age. My present address is.......................... I am enclosing following documents as proof of residence and age:— (D
-(2)
-4. 1 am running a dairy at present at..........................and have the following head of milch cattle: 418 Chandigarh Model Milch Cattle Centre Scheme, 2008
-(a) Buffaloes...........................
-(b) Cows.....................
-5. 1 am not the employee of Ccntral/State Government or its Boards/ Corpo­ ration.
-6. I or any of my family members have not availed the benefit of such scheme in the past.
-7. 1 enclose herewith a demand draft No.............................dated.............for the amount of Rs........................... equivalent to three months rent as security, payable to the Municipal Corporation, Chandigarh/Director, Animal Husbandly, Chandigarh and payable at..........................bank, Chandigarh.
-DECLARATION I,........................... son/wife/daughter of Shri...........................solemnly de­ clare that the above information is true to my knowledge and belief and nothing has been concealed.
-2. 1 do understand in clear terms that in case the information made available by me or any part thereof is found to be false, the license made in my favour shall be liable to be cancelled and in the event of cancellation, I shall have no claim whatsoever for damages etc. against the Central Government or the Chandigarh Administration on this account. 3, I,,.............the above named hereby declare that I have carefully read and understood the terms and conditions of the Chandigarh Model Milch Cattle Centre Scheme, 2008 and also the provisions of the Capital ofPunjab (De­ velopment and Regulation) Act, 1952, as amended up to date and rules framed thereunder and do hereby agree to abide by them. Yours faithfully, Dated: (Signature of the applicant) Address for correspondence.
-

@@ -95,10 +95,6 @@ Explanation.—For the purposes of this section, “scheme’’ includes any in
 (g) in case of trans-boundary forestry or environmental implication of diversion of forest land for non-forest purposes in a particular State, if found expedient and necessary by the National Authority, it may, in consultation with the concerned Sate Authorities order that such sum as may be justified for reparation of the trans-boundary effects, be transferred to State Fund of such State or States;
 (h) State Authority shall release monies to agencies identified for execution of activities in pre-determined installments as per the annual plan of operation finalised by steering committee of such State Authority and executive committee of the National Authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-wild-life-protection-act-6fb7baf21b-58ddc80892d1#Provision 5A]]
-
 ## Provision 7
 
 7. Accounting procedure.—The accounting procedure to regulate the manner of crediting the monies to the National Fund and State Fund in a year shall be in such manner as may be prescribed.

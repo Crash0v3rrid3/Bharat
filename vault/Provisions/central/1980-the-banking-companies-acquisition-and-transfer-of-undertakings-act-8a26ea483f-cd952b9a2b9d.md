@@ -30,10 +30,6 @@ CHAPTER II
 TRANSFER OF THE UNDERTAKINGS OF EXISTING BANKS AND SHARE CAPITALS OF THE CORRESPONDING
 NEW BANKS
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 42]]
-
 ## Provision 3
 
 3. Establishment of corresponding new banks and business thereof.—(1) On the commencement of this Act, there shall be constituted such corresponding new banks as are specified in column 2 of the First Schedule.
@@ -78,12 +74,6 @@ Provided that nothing in this sub-section shall apply to shares held with a depo
 (iii) If no agreement can be reached on any matter referred to in clause (ii), or if a dispute arises between the corresponding new bank and the Reserve Bank as to the interpretation of any agreement between them, the matter shall be referred to the Central Government and the decision of the Central Government thereon shall be final.
 (iv) The corresponding new bank may transact any business or perform any functions entrusted to it under clause (i), by itself or through any agent approved by the Reserve Bank.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 17]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-
 ## Provision 3A
 
 3A. Trust not to be entered on the register.—Notwithstanding anything contained in sub-section (2F) of section 3, no notice of any trust, express, implied or constructive, shall be entered on the register, or be receivable, by the corresponding new bank:
@@ -93,11 +83,6 @@ Provided that nothing in this section shall apply to a depository in respect of 
 
 3B. Register of beneficial owners.—The register of benificial owners maintained by a depository under section 11 of the Depositories Act, 1996 (22 of 1996), shall be deemed to be a register of shareholders for the purposes of this act.
 Explanation.—For the purposes of section 3, section 3A and this section, the expressions “benificial owner”, “depository” and “registered owner” shall have the meanings respectively assigned to them in clauses (a), (e) and (j) of sub-section (1) of section 2 of the Depositories Act, 1996.
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 11]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 4
 
@@ -194,11 +179,6 @@ Explanation I.—In this section, “banking institution” means a banking comp
 Explanation II.—For the purposes of this section, the expression “corresponding new bank” shall include a corresponding new bank within the meaning of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970).
 (6) Every scheme made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the scheme or both Houses agree that the scheme should not be made, the scheme shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that scheme.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 54AA]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-
 ## Provision 9A
 
 9A. Power of Reserve Bank to appoint additional director.—(1) If the Reserve Bank is of the opinion that in the interest of banking policy or in the public interest or in the interests of the corresponding new bank or its depositors, it is necessary so to do, it may, from time to time, by order in writing, appoint, with effect from such date as may be specified in the order, one or more persons to hold office as additional directors of the corresponding new bank.
@@ -270,10 +250,6 @@ Explanation.—In this sub-section, the expression “dividend which remains unp
 12A. Bonus.—(1) No officer or other employee other than an employee within the meaning of clause (13) of section 2 of the Payment of Bonus Act, 1965 (21 of 1965) of a corresponding new bank shall be entitled to be paid any bonus.
 (2) No employee of a corresponding new bank, being an employee within the meaning of clause (13) of section 2 of the Payment of Bonus Act, 1965 (21 of 1965), shall be entitled to be paid any bonus except in accordance with the provisions of that Act.
 (3) The provisions of this section shall have effect notwithstanding any judgment, decree or order of any court, tribunal or other authority and notwithstanding anything contained in any other provision of this Act or in the Industrial Disputes Act, 1947 (14 of 1947), or any other law for the time being in force or any practice, usage or custom or any contract, agreement, settlement, award or other instrument.
-
-**Citation candidates**
-
-- [[Provisions/central/1965-the-payment-of-bonus-act-5f78b07dd2-344bd9df9fc8#Provision 2]]
 
 ## Provision 13
 

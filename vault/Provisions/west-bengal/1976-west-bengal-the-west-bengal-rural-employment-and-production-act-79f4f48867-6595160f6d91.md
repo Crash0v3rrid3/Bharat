@@ -29,10 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. urcharge n land evenue. West Ben. Act X of 1956.—(1) On and from the commencement of this Act, a surcharge on land revenue shall be lrvied and collected annually at the rate of thirty per cent. of the revenue payable under section 23B of the West Bengal Land Reforms Act, 1955 in respect of the holding or holdings situated in an irrigated area and fifteen percent. of such revenue payable in respect of the holding or holdings situated in a non-irrigated area.
 (2) The provisions of the West Bengal Land Reforms Act, 1955, shall, as far as possible, apply to the assessment, levy and collection of the surcharge. 77 The West Bengal Rural Employment and Production Act, 1976. West Ben. Act XIV of 1976. (Sections 4-7.)
 
-**Citation candidates**
-
-- [[Provisions/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818#Provision 23B]]
-
 ## Provision 4
 
 4. Rural employment cess.—(1) On and from the commencement of this Act, all immovable properties on which road and public work cesses are assessed according to the provisions of the Cess Act, 1880, shall be liable to the payment Ben. Act IX of rural employment cess:(cid:9)
@@ -41,10 +37,6 @@ Provided that no raiyat who is exempted from paying revenue in respect of his ho
 (a) in respect of lands, at the rate of six paise on each rupee of development value thereof;
 (b) in respect of coal mines, at the rate of fifty paise on each tonne of coal on the annual despatches therefrom;
 (c) in respect of mines other than coal mines and quarries, at the rate of six paise on each rupee of annual net profits thereof.
-
-**Citation candidates**
-
-- [[Provisions/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818#Provision 23B]]
 
 ## Provision 5
 

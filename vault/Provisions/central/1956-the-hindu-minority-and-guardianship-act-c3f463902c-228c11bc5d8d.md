@@ -80,10 +80,6 @@ Explanation.—In this section, the expressions “father” and “mother” do
 (c) an appeal shall lie from an order of the court refusing permission to the natural guardian to do any of the Acts mentioned in sub-section (2) of this section to the court to which appeals ordinarily lie from the decisions of that court.
 (6) In this section, “Court” means the city civil court or a district court or a court empowered under section 4A of the Guardians and Wards Act, 1890 (8 of 1890), within the local limits of whose jurisdiction the immovable property in respect of which the application is made is situate, and where the immovable property is situate within the jurisdiction of more than one such court, means the court within the local limits of whose jurisdiction any portion of the property is situate.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-guardians-and-wards-act-64736f19b9-5b0d56e9a685#Provision 4A]]
-
 ## Provision 9
 
 9. Testamentary guardians and their powers.—(1) A Hindu father entitled to act as the natural guardian of his minor legitimate children may, by will appoint a guardian for any of them in respect of the minor’s person or in respect of the minor’s property (other than the undivided interest referred to in section 12) or in respect of both.

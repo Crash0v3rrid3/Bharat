@@ -305,10 +305,6 @@ MISCELLANEOUS
 35. Powers of Committee to issue Pilgrim Passes and levy fees.—(1) The Committee shall have the power to issue a travel document called “Pilgrim Pass” to a Haj pilgrim for his departure from India as a bona fide pilgrim to Saudi Arabia and the said Pilgrim shall be deemed to be exempted from the provisions of section 3 of the Passports Act, 1967 (15 of 1967).
 (2) Notwithstanding anything contained in the Passports Act, 1967 (15 of 1967), the Central Government may, in consultation with the Committee, levy such fees for registration of Haj pilgrims, issuance of Pilgrim Pass by the Committee and other related matters, as may be prescribed in connection with rendering of such services.
 
-**Citation candidates**
-
-- [[Provisions/central/1967-the-passports-act-f08d524548-3b0a25f45ec7#Provision 3]]
-
 ## Provision 36
 
 36. Supersession of Committee.—(1) If, in the opinion of the Central Government, the Committee is unable to perform, or persistently makes default in the performance of the duties imposed on it by or under this Act or exceeds or abuses its powers, the Central Government may, by an order published, together with a statement of the reasons therefor, in the Official Gazette, supersede it for such period as may be specified in the order:

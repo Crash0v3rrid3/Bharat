@@ -64,10 +64,6 @@ Provided that the Central Government may, from time to time, notify such other c
 (3) An Aadhaar number, in physical or electronic form subject to authentication and other conditions, as may be specified by regulations, may be accepted as proof of identity of the Aadhaar number holder for any purpose.
 Explanation.— For the purposes of this sub-section, the expression “electronic form” shall have the same meaning as assigned to it in clause (r) of sub-section (1) of section 2 of the Information Technology Act, 2000.
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 5
 
 5. Special measures for issuance of Aadhaar number to certain category of persons. Update of certain information.—The Authority shall take special measures to issue Aadhaar number to women, children, senior citizens, persons with disability, unskilled and unorganised workers, nomadic tribes or to such other persons who do not have any permanent dwelling house and such other categories of individuals as may be specified by regulations.
@@ -139,10 +135,6 @@ Provided that nothing contained in this clause shall apply to any employment und
 (b) act, for or on behalf of any person or organisation in connection with any specific proceeding or transaction or negotiation or a case to which the Authority is a party and with respect to which the Chairperson or such Member had, before cessation of office, acted for or provided advice to, the Authority;
 (c) give advice to any person using information which was obtained in his capacity as the Chairperson or a Member and being unavailable to or not being able to be made available to the public; or
 (d) enter, for a period of three years from his last day in office, into a contract of service with, accept an appointment to a board of directors of, or accept an offer of employment with, an entity with which he had direct and significant official dealings during his term of office.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 17
 
@@ -285,11 +277,6 @@ Explanation.— For the purposes of this section, the expressions—
 (3) On receipt of any request under sub-section (1) or sub-section (2), the Authority may, if it is satisfied, make such alteration as may be required in the record relating to such Aadhaar number holder and intimate such alteration to the concerned Aadhaar number holder.
 (4) No identity information in the Central Identities Data Repository shall be altered except in the manner provided in this Act or regulations made in this behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 43A]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 32
 
 32. Access to own information and records of requests for authentication.—(1) The Authority shall maintain authentication records in such manner and for such period as may be specified by regulations.
@@ -333,10 +320,6 @@ OFFENCES AND PENALTIES
 (i) steals, conceals, destroys or alters or causes any person to steal, conceal, destroy or alter any computer source code used by the Authority with an intention to cause damage, shall be punishable with imprisonment for a term which may extend to three years and shall also be liable to a fine which shall not be less than ten lakh rupees.
 Explanation.— For the purposes of this section, the expressions “computer contaminant”, “computer virus” and “damage” shall have the meanings respectively assigned to them in the Explanation to section 43 of the Information Technology Act, 2000, and the expression “computer source code” shall have the meaning assigned to it in the
 Explanation to section 65 of the said Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 43]]
 
 ## Provision 39
 

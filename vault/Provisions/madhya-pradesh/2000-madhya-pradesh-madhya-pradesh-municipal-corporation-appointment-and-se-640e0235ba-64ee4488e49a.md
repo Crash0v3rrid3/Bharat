@@ -57,6 +57,9 @@ Provided that, the Corporation may in consultation with the State Government, ap
 (4) (f;) (6) ( ) (2) ( ) (7)
 49. Electrician 5200-20200+ 100 -Grade pay percent 1900
 50. Driver (heavy 5200-20200 33 - - Remaining 67 percent by Vehicle) Class A Grade pay percent contract service. 1900
+
+## Provision 51
+
 51. Driver (Light 5200-20200+ 33. - Remairung 67 percent by Vehicle) Class B Grade;:>ay percent contract service. 1900
 52. Chief Sanitary 15600-39100+ - 100 -Officer (~r<lclepay percent 6GOO I ---sa Sanitary Officer J: - + - 100 -Grade pay percent 5100 I I --+-
 54. Assistant ~;anitary 9"100-34800+ 50 i.iO -Officer (;rilue pay _ percent percent 4200
@@ -78,10 +81,16 @@ Provided that, the Corporation may in consultation with the State Government, ap
 69. E-Governru lee 15600-39100+ - ' 100 -Officer Grade pay. percent 6600 Assistant E- 15600-39100+
 70. 100 - -Governance Grade pay I percent Officer 5400 I
 71. Chief Community 15600-39100+ - 100 -Development Grade pay percent Officer 5400 7~. Community 9300-34800+. 100 -Development Grade pay percent, I Organizer 4200 \
+
+## Provision 73
+
 73. Assistant 9300-34800+. - Remaining 50 percent post
 50. \ Community Grade pay. percent filled accordance with Development 3200 provision of rule 5, from Organizer COlmnunity organizer w.)rking in District Urban Development Authority who have 10 years I of experience: _j
 SCHEDULE-II see rule 5 (2) Qualification for Direct Recruitment. S.No. Designation Educational Qualifications
 (1) (2) (3)
+
+## Provision 1
+
 1. Assistant Commissioner Bachelor Degree f'..om a Recognized University. --- I----
 2. Assistant Public Relations Bachelor Deg-ee from a Recognized University and Officer Master Degree or Diploma in Journalism
 3. Assistant Librarian B.Lib. from a recognized University
@@ -123,6 +132,9 @@ SCHEDULE-II see rule 5 (2) Qualification for Direct Recruitment. S.No. Designati
 11. Law Officer Chief Law Officer 5 Years.
 12. Assistant Law Officer Law Officer 5 Years
 13. Assistant Librarian Librarian 5 Years
+
+## Provision 14
+
 14. Sport Officer Assistanl Support 5 Years Officer r------. --IS. Fire Officer Chief Fire Officer 5 Years I I
 16. Assistant Fire Officer Fire Officer 5 Years
 17. Leading Fireman Assistant Fire Officer 5 Years
@@ -139,6 +151,9 @@ SCHEDULE-II see rule 5 (2) Qualification for Direct Recruitment. S.No. Designati
 27. Gardner Garden Supervisor 10 years provide that he is at least iou. I class P~\Ss
 28. As sistant Revenue I Revenue Officer 5 Years Oficer I ~ ~, ~ ~ S.No. Nama of Post from Name of post to Minimum year Remarks if any which promotion to be which promotion is service required on made to be made the post shown in column (2) for promotion to the post shown in column (3)' -_ ~'-( ) (2) ( ) (4) (5)
 29. Chief Revenue Assistant Revenue 5 Yean; Inspector Officer
+
+## Provision 30
+
 30. Revenue Inspector Chief Revenue 5 Years Inspector . Deputy Revenue Revenue Inspector 5 Years Inspector -~ '--.-
 32. Assistant Revenue Deputy Revenue 5 Years t-Inspector Inspector'
 33. Assistant Accounts Accounts Officer 5 Years Officer . Accountant Assistant Accounts 5 Years Officer . Assistant Accountant/ Accountant 5 vears and J Cashier accounts training pass

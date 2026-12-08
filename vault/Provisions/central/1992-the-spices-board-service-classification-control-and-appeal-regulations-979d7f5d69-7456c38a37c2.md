@@ -74,10 +74,6 @@ APPOINTING AUTHORITIES
 (i) "Service" means the se^ice under the rities specified in this behalf in the Schedule. Board; PART—IV
 (j) "The pay" or "Scale of pay" of a post SUSPENSION means ihe pay or scale of pay attached tc that post. 6. Suspension.—(I) The Appointing Authority ot any authority Co whieh it i subordinate or the Disci plinary Authority or any other authority empowered
 
-**Citation candidates**
-
-- [[Provisions/central/1986-the-spices-board-act-745a71bec1-e7f1c75a9aa5#Provision 4]]
-
 ## Provision 3
 
 3. Application.—(1) These regulations shall in that behalf b|/ the Chairman by general or special apply to all the Board's employees, but shflll not order, may place a Board's employe^ under suspen apply to— l sion:—

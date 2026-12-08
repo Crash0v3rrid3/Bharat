@@ -11,6 +11,55 @@ Original: [[Statutes/central/2022-forest-conservation-rules-2022-published-on-28
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) These rules may be called the Forest (Conservation) Rules, 2022.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions. - (1) In these rules, unless the context otherwise requires, -
+(a) “Accredited Compensatory Afforestation” means a system of proactive afforestation to be used for obtaining prior approval under section 2 of the Act.
+(b) "Act" means the Forest (Conservation) Act, 1980 (69 of 1980);
+(c) “Advisory Committee” means the Advisory Committee constituted under section 3 of the Act;
+(d) “Chairperson" means the Chairperson of the Advisory Committee;
+(e) “Compensatory Afforestation” means afforestation done in lieu of the diversion of forest land for non-forest purpose under the Act;
+(f) “Compensatory Levies” includes all money and funds specified in clauses (iii) and (iv) of sub-section (3) of section 4 of the Compensatory Afforestation Fund Act, 2016 (38 of 2016);
+(g) “Conservator of Forests” means Conservator of Forests, Chief Conservator of Forests, the Regional Chief Conservator of Forests or an officer equivalent to Conservator of Forests appointed by the State Government or Union territory Administration to hold the charge of a forest circle having jurisdiction over the forest land for which the prior approval of the Central Government is required;
+(h) “dereservation” means an order issued by the State Government or Union territory Administration or any authority thereof, for change in the legal status of a land statutorily or otherwise recognised as forest to any other category of land;
+(i) “diversion” means an order issued by the State Government or Union territory Administration or any authority thereof for the use of any forest land for non-forest purpose or assignment of a lease of any forest land for non-forest purpose;
+(j) "District Collector" means an officer appointed by the State Government or the Union territory Administration, as the case may be, and includes District Collector, Deputy Commissioner, to hold the charge of the Administration of the revenue district having jurisdiction over the forest land for which the prior approval of the Central Government under the Act is required;
+(k) “Divisional Forest Officer” means Divisional Forest Officer, Deputy Conservator of Forests or an officer equivalent to the Divisional Forest Officer or Deputy Conservator of Forests appointed by the State Government or Union territory Administration to hold the charge of a Forest Division having jurisdiction over the forest land for which the prior approval of the Central Government under the Act is required;
+(l) “Integrated Regional Office” means an Integrated Regional Office established by, and controlled under the Central Government for the purpose of these rules;
+(m) “Land bank” means the lands identified or earmarked, as the case may be, by the State Government and Union territory Administration for raising Compensatory Afforestation in lieu of forest land proposed for diversion or diverted under the Act;
+(n) “Linear project” means project involving linear diversion of forest land for the purposes such as roads, pipelines, railways, transmission lines, etc.;
+(o) “Member" means a Member of the Advisory Committee and includes the Chairperson;
+(p) “member” means a member of the Regional Empowered Committee or Project Screening Committee and includes the chairperson of the Regional Empowered Committee or Project Screening Committee, as the case may be;
+(q) “National Working Plan Code” means a code prepared by the Central Government for the preparation of Working Plans;
+(r) “Nodal Officer” means any officer not below the rank of Additional Principal Chief Conservator of Forests, authorised by the State Government or Union territory Administration, as the case may be, or the senior most officer in the Forest Department of the concerned Union territory, if there is no post of Additional Principal Chief Conservator of Forests or above in the Department, for the purpose of implementation of Act and rules thereof and to deal with and to make correspondence with the Central Government, in the matter of forest conservation;
+(s) “Project Screening Committee” means the Project Screening Committee constituted under rule 8 to screen project proposals for use of forest land for the non-forest purpose for making recommendations to the State Government or Union territory Administration, as the case may be;
+(t) “Regional Empowered Committee” means the Regional Empowered Committee constituted under sub-rule (1) of rule 6;
+(u) “Regional Officer” means head of the Integrated Regional Office appointed by the Central Government;
+(v) “section" means a section of the Act;
+(w) “Survey” means any activity to be taken up prior to initiating commissioning of a project or any activity undertaken for the purpose of exploring, locating or proving mineral deposits including coal, petroleum and natural gas before carrying out actual mining in the forest land, that includes survey, investigation, prospecting, exploration, including drilling therefor, etc.;
+(x) “user agency” means any person, organisation or legal entity or company or Department of the Central Government or State Government or Union territory Administration making a request for dereservation, diversion or assignment of lease of forest land under the provisions of the Act or the rules made thereunder;
+(y) “Working Plan” means the document prepared as per the provisions of the National Working Plan Code published by the Central Government from time to time and having prescriptions for scientific management of the forests of a particular Forest Division for a specified period;
+(2) Words and expressions used herein and not defined in these rules but defined in the Act shall have the same meaning as respectively assigned to them in the Act.
+
+## Provision 3
+
+3. Constitution of Advisory Committee. - (1) The Central Government may, by an Order, constitute an Advisory Committee to advise with regards to (i) grant of approval under section 2 in respect of proposals referred under sub-clause (b) of clause 5 of rule 9; and (ii) any matter connected with the conservation of forests referred to the Advisory Committee by the Central Government.
+(2) The Advisory Committee shall consist of the following persons, namely: -
+(1) (2) (3)
+1. Director General of Forests, Ministry of Environment, Forest and Climate Change Chairperson;
+2. Additional Director General of Forests (Forest Conservation), Ministry of Member; Environment, Forest and Climate Change
+3. Additional Director General of Forests (Wildlife), Ministry of Environment, Forest and Member; Climate Change
+4. Additional Commissioner (Soil Conservation), Ministry of Agriculture and Farmers’ Member; Welfare
+5. Three experts to be nominated by the Central Government representing one each from Non-official the fields of ecology, engineering and development economics Members;
+6. Inspector General of Forests dealing with Forest Conservation Member-Secretary.
+(3) The Chairperson may co-opt the domain experts as special invitees to a meeting of the Advisory Committee.
+(4) The Chairperson shall preside over the meeting of the Advisory Committee and in his absence, the Additional Director General of Forests (Forest Conservation), Ministry of Environment, Forest and Climate Change shall preside over the meeting.
+
 ## Provision 4
 
 4. Terms and conditions of non-official Members of the Advisory Committee. – The terms and conditions of the non-official Members of the Advisory Committee shall be as follows, namely:-
@@ -20,12 +69,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) any vacancy caused by any reason mentioned in clauses (b) and (c) shall be filled by the Central Government for the remaining term of two years; and
 (e) the non-official Members of the Advisory Committee shall be entitled to a travelling allowance and daily allowance as are admissible to an officer of the Government of India holding Group ‘A’ post carrying the same scale of pay:
 Provided that the payment of travelling allowance and daily allowance to a member who is a Member of the Parliament or a Member of a State Legislature shall be regulated in accordance with the Salary, Allowances and Pension of Members of Parliament Act, 1954 (30 of 1954) or the respective provisions of law pertaining to the member of the concerned State Legislature, as the case may be.
+
+## Provision 5
+
 5. Conduct of business of the Advisory Committee.- The Advisory Committee shall conduct its business as follows, namely:-
 (a) the Chairperson shall call the meeting of the Committee whenever considered necessary, but not less than once a month;
 (b) the meeting of the Committee shall ordinarily be held at New Delhi provided that in a case where the Chairperson is satisfied that inspection of site of forest land proposed to be used for non-forest purposes shall be necessary or expedient in connection with the consideration of the proposal referred to the Committee, he may direct that the meeting of the Committee to be held at a place other than New Delhi from where such inspection of site is required;
 (c) every question upon which the Central Government is required to be advised shall be considered in the meeting of the Committee, provided that in urgent cases, the Chairperson may direct those documents may be circulated and sent to the members for their opinion within the stipulated time;
 (d) the quorum of the meeting of the Committee shall be five including the Chairperson; and
 (e) the user agency may be allowed to remain present in the meeting of the Advisory Committee for such duration as may be necessary to furnish such information or clarify any issue which may pertain to it.
+
+## Provision 6
+
 6. Constitution of Regional Empowered Committee. - (1) The Central Government may, by an Order, constitute a Regional Empowered Committee at each of the Integrated Regional Offices to examine proposals referred to under sub-clause (a) of clause 5 of rule 9 and grant approval or rejection of proposals under section 2.
 (2) The Regional Empowered Committee at each of the Integrated Regional Offices shall consist of the following persons, namely: -
 (1) (2) (3)
@@ -42,6 +97,9 @@ Provided that the payment of travelling allowance and daily allowance to a membe
 (b) and (c) shall be filled by the Central Government for the remaining term of two years; and
 (e) the non-official members of the Regional Empowered Committee shall be entitled to a travelling allowance and daily allowance as are admissible to an officer of the Government of India holding Group ‘A’ post carrying the same scale of pay:
 Provided that the payment of travelling allowance and daily allowance to a member who is a Member of the Parliament or a Member of a State Legislature shall be regulated in accordance with the Salary, Allowances and Pension of Members of Parliament Act, 1954 (30 of 1954) or the respective provisions of law pertaining to the member of the concerned State Legislature, as the case may be.
+
+## Provision 7
+
 7. Conduct of Business of Regional Empowered Committee. - The Advisory Committee shall conduct its business as follows, namely:-
 (a) the chairperson of the Regional Empowered Committee shall hold the meeting whenever considered necessary, but not less than twice a month;
 (b) the meetings of the Regional Empowered Committee shall be held at the headquarters of the Integrated Regional Office:
@@ -51,6 +109,9 @@ Provided that where the chairperson of the Regional Empowered Committee is satis
 Provided that in urgent case, the chairperson of the Regional Empowered Committee may direct that documents may be circulated and sent to the members of the Regional Empowered Committee for their opinion within the stipulated time;
 (e) the quorum of the meeting of the Regional Empowered Committee shall be three; and
 (f) the user agency may be allowed to remain present for such duration during a meeting as may be necessary to furnish such information or clarify any issue which may pertain to it.
+
+## Provision 8
+
 8. Constitution of Project Screening Committee. - (1) The State Government and Union territory Administration may, by an Order, constitute a Project Screening Committee to examine the completeness of the proposal submitted under clauses (i), (ii) or (iii) of section 2 of the Act.
 (2) The Project Screening Committee shall consist of the following persons, namely:-
 (1) (2) (3)
@@ -61,6 +122,9 @@ Provided that in urgent case, the chairperson of the Regional Empowered Committe
 5. Divisional Forest Officer in the office of Nodal Officer member -secretary.
 (3) The Project Screening Committee shall meet at least twice every month and the quorum of the meeting of the Project Screening Committee shall be three.
 (4) The Project Screening Committee shall, after examination of the proposals, make recommendation to the State Government or Union territory Administration, as the case may be.
+
+## Provision 9
+
 9. Proposals for Prior Approval of the Central Government.- (1) The approval shall be accorded by the Central Government in two stages, namely (i) ‘In- Principle’ approval; and (ii) ‘Final’ approval.
 (2) The user agency shall make an application to the State Government or Union territory Administration for approval of the Central Government under section 2 of the Act for dereservation of forest land, use of forest land for non-forest purposes or for assignment of lease, in the specified online Forms, to be notified by the Central Government.
 (3) The copy of the proposal shall be simultaneously forwarded to the concerned Divisional Forest Officers, District Collectors, Conservator of Forests, Chief Conservator of Forests and the Nodal Officer of the State Government or Union territory Administration each of whom shall independently and separately undertake preliminary examination of the completeness of documentation of the proposal for the purpose of examination by the Project Screening Committee.
@@ -115,6 +179,9 @@ Provided the Central Government may, for the reasons to be recorded in writing, 
 (2) any other specific condition that the Central Government may deem fit to have been complied with.
 (e) after issue of final approval under sub- clause (ii) of clause (b) and Gazette notification under sub-clause (i) of clause (c), the concerned forest land may be handed over or assigned, as the case may be, to the user agency by the State Government or Union territory Administration;
 (f) the concerned Integrated Regional Office shall monitor the compliance of all conditions imposed at the time of granting ‘In-Principle’ approval and the State Government or Union territory Administration and the user agency shall also monitor, at least once every year, the compliance of conditions imposed during ‘In-Principle’ approval and upload the monitoring report in the online portal.
+
+## Provision 10
+
 10. Proposal seeking prior approval of the Central Government for working plan.- (1) (a) The Nodal Officer of the State Government or Union territory Administration shall submit the draft Working Plan of a Forest Division, duly prepared in accordance with the provisions of the National Working Plan Code, along with the recommendation of the State Consultative Committee, in the online portal for prior approval of the Central Government;
 (b) the draft Working Plan shall include, inter alia, details of forest land diverted, corresponding Compensatory Afforestation lands and status of afforestation thereon;
 (c) the draft Working Plan submitted to the Central Government shall be examined by the concerned Integrated Regional Office for its conformity with National Working Plan Code, the National Forest Policy, 1988 and the Integrated Regional Office may accord prior approval to the draft Working Plan along with conditions or without conditions or accord ‘In-Principle’ approval along with modification of the provision contained in the draft Working Plan and for a period as it deems fit, or reject the same by recording the reasons therefor;
@@ -125,6 +192,9 @@ Provided the Central Government may, for the reasons to be recorded in writing, 
 (b) proposals received under clause (a) of sub-rule (1) shall be examined by the Integrated Regional Office and may grant ‘In-Principle’ approval after enquiry or reject the same by recording the reasons thereof;
 (c) proposals involving whole or part of forest land bearing a canopy density of 0.4 or more or proposals involving clear-felling of forest land of size more than twenty hectares in plains and ten hectares in hills irrespective of canopy density, shall be forwarded to the Regional Empowered Committee and the Regional Empowered Committee shall deal in the manner specified under these rules and while examining the proposal, the Integrated Regional Office shall ensure that the final decision is in conformity with the National Forest Policy, 1988, and the National Working Plan Code;
 Explanation.- For the purpose of these rules “clear-felling of forest land” means removal of all natural vegetation in whatever form occurring, by felling, uprooting or burning them and removing them from the forest land over one hectare in size or more, but other types of felling of trees of specified size or species, including their selection felling or coppice felling shall not be considered as clear felling.
+
+## Provision 11
+
 11. Creation of Compensatory Afforestation.- (1) (a) An user agency shall provide land which is neither notified as forest under the Indian Forest Act, 1927 (16 of 1927) or any other law nor managed as forest by the Forest Department and it shall also bear the cost of raising Compensatory Afforestation over such land and the requirement of Compensatory Afforestation land shall be as per the Schedule I annexed to these rules:
 Provided that in case the non-forest land or portion thereof provided by the user agency is not fit for raising Compensatory Afforestation of a specified density, then additional Compensatory Afforestation shall be raised on a degraded notified or unclassed forest land under the management control of the Forest Department which is twice in size of such shortfall in the given Compensatory Afforestation land and the user agency shall also bear the additional cost on such account:
 Provided further that if the non-forest land being made available for Compensatory Afforestation already bears vegetation of 0.4 canopy density or more, there shall not be an additional requirement of planting of trees on such land but a programme for improvement of the forest crop shall be implemented by the Forest Department in a time-bound manner:
@@ -151,6 +221,9 @@ Provided further that Accredited Compensatory Afforestation over land of any siz
 (f) Accredited Compensatory Afforestation earned out of vacation of non-forest lands on account of voluntary relocation of a village from a National Park, Wildlife Sanctuary or Tiger Reserve and designated or identified tiger or wildlife corridors shall qualify for Compensatory Afforestation as per Schedule –I annexed to these rules, and this provision may also be used by a user agency in lieu of Compensatory Afforestation under sub-rule (1);
 (g) Accredited Compensatory Afforestation identified under this rule shall be demarcated with concrete pillars of suitable size and handed over, free from all encumbrances to Forest Department of the State Government or Union territory Administration and the same shall be notified as Protected Forest under section 29 of Indian Forest Act, 1927 or under the provision of any other law for the time being in force before the Final approval is granted under the Act;
 (h) The Central Government may issue detailed guidelines on creation of Accredited Compensatory Afforestation, its stock registry and management for the purpose of its swap for Compensatory Afforestation land and cost of maintenance thereof up to a period specified by the Central Government.
+
+## Provision 12
+
 12. General Instructions.-
 (1) Felling of trees on forest lands approved for use for the non-forest purpose under these rules shall be restricted to a bare minimum and to an unavoidable number and shall be done under the supervision of the local Forest Department and the forest produce obtained therefrom shall be handed over to the local Forest Department for disposal in the manner specified by the State Government or Union territory Administration which shall give preference to distribution to local villagers for meeting their domestic bonafide requirement.
 (2) Forest land diverted for non-forest purpose under these rules shall be appropriately surveyed jointly by the user agency and the Forest Department or the land-owning Department, demarcated on the ground by way of appropriate permanent boundary marks at the cost of the user agency and handed over by the Forest Department or land-owning Department to the user agency prior to starting of any non-forest use.
@@ -180,8 +253,4 @@ SCHEDULE-II See rule 8 (2) and rule 9(4) Time Period of examination of proposals
 4. More than 40 and upto 100 Mining 90
 5. More than 100 All usage (except mining) 120
 6. More than 100 Mining 150 Note-1: Time period (working days) counted from the date of final submission of proposal as accepted by the Project Screening Committee see rule 9(4) (e). Note-2: Project Screening Committee or the Divisional Forest Officer shall examine a proposal only after an approved special plan, such as Wildlife Management Plan, Catchment Area Treatment Plan Stream/River Protection Plan, etc., if specified at the time of screening of proposal under clause (h) of sub-rule (4) of rule 9, has been submitted to the concerned authorities. Note-3: All proposals related to mining and proposals other than mining involving forest area upto 5 ha specified under sub clause (j) of clause (4) of rule 9, shall be processed within maximum working days of 45 and 30, respectively. F. No. FC- 11/118/2021-FC RAMESH KUMAR PANDEY, Inspector General of Forests
-
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 29]]
 

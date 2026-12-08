@@ -75,6 +75,9 @@ Provided that where the auditor prefers an appeal against the order of the Autho
 (2) If, within thirty days of the order passed under rule 11, the auditor neither pays the penalty nor appeals against the order, the Authority shall, without prejudice to any other action, inform about such non-compliance to every company or body corporate (including those not covered by rule 3) in which the auditor is functioning as auditor and every such company or body corporate shall appoint a new auditor in accordance with the provisions of the Act.
 (3) Where the order passed under rule 11 imposes a penalty on the auditor or debars the auditor from practice, the order shall be sent to every company or body corporate in which the auditor is functioning as auditor.
 (4) Where the order passed under rule 11 debars the auditor from practice or the order under sub-rule (2) is passed, the order shall be sent to every company or body corporate (including those not covered by rule 3) in which the auditor is functioning as auditor and every such company or body corporate shall appoint a new auditor in accordance with the provisions of the Act.
+
+## Provision 13
+
 13. Punishment in case of non-compliance.- If a company or any officer of a company or an auditor or any other person contravenes any of the provisions of these rules, the company and every officer of the company who is in default or the auditor or such other person shall be punishable as per the provisions of section 450 of the Act.
 14. Role of chairperson and full-time members.─ All matters related to, investigation, monitoring, enforcement and disciplinary proceedings shall be examined and decided by the chairperson or any one or more of the full-time members, acting through one of the Divisions.
 15. Advisory committees, study groups and task forces.─ For the effective performance of its functions under the Act, the Authority may constitute advisory committees, study groups and task forces.

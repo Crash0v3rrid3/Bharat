@@ -53,11 +53,6 @@ Explanation.—For the purposes of this clause, "the person who has the ultimate
 (iv) any person temporarily employed in the plantation in any work relating to the construction, development or maintenance of buildings, roads, bridges, drains or canals;
 (l) “young person” means a person who is either a child or an adolescent.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 2]]
-- [[Statutes/daman-and-diu/1916-daman-and-diu-the-indian-medical-degrees-act-b199c05b14-3995feec21df]]
-
 ## Provision 3
 
 3. Reference to time of day.—In this Act, references to time of day are references to Indian Standard Time being five and a half hours ahead of Greenwich Mean Time:
@@ -220,10 +215,6 @@ Provided that the requirement of continuous service of six months under this cla
 (3) No application for compensation under this section shall be entertained unless it is made within six months of the collapse of the house:
 Provided that the Commissioner may, if he is satisfied that the applicant was prevented by sufficient cause from making the application within the aforesaid period of six months, entertain such application within a further period of six months.
 Explanation.—In this section, the expression “dependant” has the meaning assigned to it in clause (d) of section 2 of the Workmen's Compensation Act, 1923 (8 of 1923).
-
-**Citation candidates**
-
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
 
 ## Provision 16D
 
@@ -490,8 +481,4 @@ Provided that the date to be specified under clause (3) of section 23 of the Gen
 (k) the hours of work for a normal working day for the purpose of wages and overtime;
 (l) any other matter which is required to be, or may be, prescribed.
 (3) Every rule made by the State Government under this Act shall, as soon as may be after it is made, be laid before the State Legislature.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 

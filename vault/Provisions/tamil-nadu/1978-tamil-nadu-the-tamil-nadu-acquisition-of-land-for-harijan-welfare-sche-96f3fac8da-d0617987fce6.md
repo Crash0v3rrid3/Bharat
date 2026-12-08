@@ -11,6 +11,24 @@ Original: [[Statutes/tamil-nadu/1978-tamil-nadu-the-tamil-nadu-acquisition-of-la
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Decleration.- It is hereby declared that this Act is for giving effect to the policy of the state towards securing the principles laid down in part IV and in particular article 46 of Constitution.
+(a) “Building” includes a house, out—house, stable, |atrine,shed, hut,wa|| and any other such structure, whether of masonry, bricks, wood, mud, metal or any
+(b) “Corporation” means a company or corporation owned or controlled by the
+(0) “Court” means-
+(i) in the City of Madras, the Madras City Civil Court;
+(ii) elsewhere, the Subordinate Judge’s Court having jurisdiction, and ifthere is no such Subordinate Judge’s Court, the District Court having jurisdiction;
+(d) “Government“ means the State Government;
+(e) “Land" includes building and benefits to arise out of land and things attached to the earth or permanently fastened to anything attached to the earth;
+(f) “Harijans” means members of the Scheduled Castes and include Scheduled
+Explanation—(1) “Scheduled Castes” means the castes, races or tribes or parts of, or groups within, castes, races or tribes specified in the Constitution (Scheduled amended by the Scheduled Castes and Scheduled Tribes Order (Amendment) Act, 1976 (Central Act 108 of 1976).
+(2) “Scheduled Tribes” means the tribes or triba| communities, or parts of, or groups within, tribes or triba| communities, specified in the Constitution (Scheduled Tribes) Order, 1950 made by the President under article 342 of the Constitution as amended by the Scheduled Castes and Scheduled Tribes Order (Amendment) Act, 1976 (Central Act 108 of 1976).
+(g) “Harijan Welfare Scheme” means any scheme for provision of house—sites for Harijans for constructing, extending or improving any dwelling house for Harijans or for providing any burial or burning grounds for Harijans or for providing any pathway leading to such dwelling house, burial or burning grounds, or for providing any other amenity for the benefit of Harijans;
+(h) “Owner” includes any person, who is receiving or is entitled to receive the rent of any land or building, whether on his own account or on behalf of himself and others
+(i) “Person Interested” in relation to any land or building, includes any person claiming, or entitled to claim, an interest in the amount payable on account of the acquisition of that land or building underthis Act;
+(j) “Prescribed Authority” means any authority or Officer authorised by the Government in this regard, by notification.
+
 ## Provision 4
 
 4. Power to acquire land — (1) Where the District Collector is satisfied that for the purpose of any Harijan Welfare Scheme, it is necessary to acquire any land, he may acquire the land by publishing in the District Gazette a notice to the effect that he has decided to acquire the land in pursuance of this section.
@@ -21,6 +39,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 5
 
 5. Land acquired to vest in Government free from all encumbrances.—when a notice under sub-section (1) of section 4 is published in the District Gazette, the land to published vest absolutely in the Government free from all encumbrances.
+
+## Provision 6
+
 6. Right to receive amount.- Every person having any interest in any land acquired underthis Act shall be entitled to receive and be paid an amount as hereinafter provided.
 
 ## Provision 7
@@ -40,6 +61,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) any increase to the value of the other land of the person interested likely to accrue from the use to which the land acquired will be put;
 (9) any increase to the value ofthe land by reason ofthe use thereof in a manner which is detrimental to the health ofthe occupants of the land orto the public health;
 (h) any outlay or improvement, on or disposal of, the land acquired, commenced, made or effected without the sanction of the prescribed authority after the date of the publication ofthe notice undersub-section (1) of section 4.
+
+## Provision 9
+
 9. Appeal against order of amount determined.- Any person who does not agree to the amount determined by the prescribed authority under sub-section (2) of section 7 may prefer an appeal to the Court within such period as may be prescribed.
 
 ## Provision 10
@@ -78,6 +102,9 @@ Provided that where the balance of the amount due in any instalment is less than
 
 16. Deltgation of functions.—The Government may, by notification in the Tamil Nadu Government Gazette, direct that any power conferred or any duty imposed on them by this Act except the powerto make rules, shall, in such circumstances and discharged also by the District Collector.
 Explanation.—For the purpose ofthis section, “District Collector” shall include the District Revenue Officer.
+
+## Provision 17
+
 17. Bar of jurisdiction of Civil Coun‘s.-Save as othen/vise expressly provided in this Act, no Civil Court shall have jurisdiction in respect of any matter which the Government are orthe District Collector orthe prescribed authority is, empowered by or under this Act, to determine and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.
 
 ## Provision 18

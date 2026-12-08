@@ -37,11 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) (i) the word "employment exchange" shall have meaning assigned to it in the Employment Exchanges (Compulsory Notification of Vacancies) Act, 1959;
 (ii) other words and expressions used but not defined in this Act shall have meanings respectively assigned to them in the Factories Act, 1948.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 10]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Obligation of ocupier to employ persons registered as physically handicapped in factory.—(1) Every occupier of an existing factory to which this Act applies shall allocate such number of vacancies for employment of persons registered as physically handicapped, as is not less than one half percent, or such higher percent, not exceeding one as may be prescribed of the number of workers so working.

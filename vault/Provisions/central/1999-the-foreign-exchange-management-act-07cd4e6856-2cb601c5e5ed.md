@@ -86,13 +86,6 @@ Provided that different dates may be appointed for different provisions of this 
 CHAPTER II
 REGULATION AND MANAGEMENT OF FOREIGN EXCHANGE
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 28A]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 3
 
 3. Dealing in foreign exchange, etc.—Save as otherwise provided in this Act, rules or regulations made thereunder, or with the general or special permission of the Reserve Bank, no person shall—
@@ -259,10 +252,6 @@ Provided that the Special Director (Appeals) may entertain an appeal after the e
 
 18. Appellate Tribunal.—The Appellate Tribunal constituted under sub-section (1) of section 12 of the Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976 (13 of 1976), shall, on and from the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), be the Appellate Tribunal for the purposes of this Act and the said Appellate Tribunal shall exercise the jurisdiction, powers and authority conferred on it by or under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-smugglers-and-foreign-exchange-manipulators-forfeiture-of-property-5d59600586-c92ec5314fff#Provision 12]]
-
 ## Provision 19
 
 19. Appeal to Appellate Tribunal—(1) Save as provided in sub-section (2), the Central Government or any person aggrieved by an order made by an Adjudicating Authority, other than those referred to in sub-section (1) of section 17, or the Special Director (Appeals), may prefer an appeal to the Appellate Tribunal:
@@ -325,10 +314,6 @@ Provided that where any appeal could not be disposed of within the said period o
 ## Provision 33
 
 33. Officers and employees etc., to be public servant. — The Adjudicating Authority, Competent Authority and the Special Director (Appeals) and other officers and employees of the Special Director (Appeals) shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 34
 
@@ -418,11 +403,6 @@ Provided that a legal representative of the deceased shall be liable only to the
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
-
 ## Provision 45
 
 45. Removal of difficulties.—(1) If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, do anything not inconsistent with the provisions of this Act for the purpose of removing the difficulty:
@@ -477,8 +457,4 @@ Provided that no such order shall be made under this section after the expiry of
 (c) every appeal from any decision or order of the Appellate Board under sub-section (3) or sub-section (4) of section 52 of the repealed Act shall, if not filed before the commencement of this Act, be filled before the High Court within a period of sixty days of such commencement:
 Provided that the High Court may entertain such appeal after the expiry of the said period of sixty days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within the said period.
 (6) Save as otherwise provided in sub-section (3), the mention of particular matters in sub-sections (2), (4) and (5) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

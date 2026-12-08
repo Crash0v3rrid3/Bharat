@@ -79,10 +79,6 @@ Provided that nothing in this sub-section shall render any person elected to any
 
 10A. Election of Councils.— The superintendence, direction and control of the preparation of electoral rolls for, and the conduct of, all elections to the Council shall be vested in the State Election Commission constituted under {section 237 of the Goa Panchayat Raj Act, 1994(Act 14 of 1994 )}.
 
-**Citation candidates**
-
-- [[Provisions/goa/1994-goa-the-goa-panchayat-raj-act-20082841f6-df3060c67707#Provision 237]]
-
 ## Provision 11
 
 11. List of voters.— (1) The electoral roll of the Goa, Daman and Diu Legislative Assembly prepared under the provisions of the Representation of the People Act, 1950, and for the time being in force on such date as XLIII of. the State Election Commission may by general or special order notify in this behalf (being a date not earlier than one month from such notification) for such constituency of the Assembly or any part thereof as is included in the municipal area, shall be divided into different sections corresponding to the different wards in the municipal area; and a printed copy of each section of the roll so divided and authenticated by such officer shall be the list of voters for each ward. The ward lists shall collectively be deemed to be the municipal voters’ list.
@@ -528,7 +524,6 @@ Provided further that, where an application is made to the High Court or a Distr
 
 **Citation candidates**
 
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 88]]
 - [[Provisions/daman-and-diu/1968-daman-and-diu-the-goa-municipalities-act-39542f3237-31a87f054032#Provision 278]]
 
 ## Provision 52
@@ -1683,10 +1678,6 @@ Provided further that every such interim order shall, if it is not vacated earli
 184F. Preparation of development plan.— Every Council shall prepare every year a development plan and submit it to the District Planning Committee constituted under section 239 of the Goa Panchayat Raj Act, 1994 ( Act 14 of 1994 ).
 184G. omitted
 
-**Citation candidates**
-
-- [[Provisions/goa/1994-goa-the-goa-panchayat-raj-act-20082841f6-df3060c67707#Provision 239]]
-
 ## Provision 185
 
 185. Powers of Chief Officer and Council to refuse permission.— (1) When a person has given notice to the Chief Officer under sub-section (2) of the last preceding section in regard to his intention to construct a building, it shall be lawful to the Chief Officer to refuse the permission applied for—
@@ -2517,7 +2508,6 @@ Provided that —
 
 **Citation candidates**
 
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
 - [[Provisions/daman-and-diu/1968-daman-and-diu-the-goa-municipalities-act-39542f3237-31a87f054032#Provision 92]]
 
 ## Provision 290
@@ -2786,6 +2776,9 @@ Provided that, in an emergency, the Chief Officer may authorise any person to en
 ## Provision 322
 
 322. Power to grant expost facto sanction.— Where by or under this Act, the previous sanction of any authority is required in respect of any staff or expenditure and such previous sanction is not obtained, such authority may accord ex-post facto sanction, if it is satisfied that such action was bonafide and has not caused or is not likely to cause injury to any person or that the action taken was in public interest. ‘322A. Powers for preparation of plans etc.— The Council shall prepare plans for economic development and social justice and perform the functions and implement schemes as may be entrusted to it including those in relation to the matters listed in the X Schedule.
+
+## Provision 322B
+
 322B. Constitution of Development Committee.- (1) Every Council shall constitute a Development Committee consisting of such number of members not exceeding seven as may be prescribed.
 (2) The Committee constituted shall carry out responsibilities as may be prescribed including those in relation to the matters listed in the X schedule.’
 
@@ -2976,6 +2969,5 @@ Explanations: i) Where in any area/establishment/scheduled employment, wages fix
 
 **Citation candidates**
 
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 5]]
 - [[Provisions/goa/1968-goa-the-goa-daman-and-diu-municipalities-act-f1557e60ab-d23f29b40090#Provision 73]]
 

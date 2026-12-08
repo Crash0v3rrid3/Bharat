@@ -11,10 +11,8 @@ Original: [[Statutes/karnataka/2010-karnataka-the-karnataka-state-higher-educati
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
+## Provision 2
 
-1. Short title and commencement.– (1) This Act may be called the Karnataka State Higher Education Council Act, 2010.
-(2) It shall come into force on such date as the State Government, may by notification, appoint. (This Act has come into force w.e.f.9.8.2010 by Notification No.ED 179 URC 2010, Dated:09.08.2010.)
 2. Definitions. -In this Act, unless the context otherwise requires,-
 (a) “Chairman” means the Chairman of the Council;
 (b) “College” means any College or any institution maintained or approved by, or affiliated to, any University and providing courses of study for admission to the examination of the University and includes autonomous college;
@@ -36,6 +34,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (r) “Vice-Chairman” means the Vice-Chairman of the Council.
 CHAPTER - II
 CONSTITUTION, POWERS AND FUNCTIONS OF THE COUNCIL
+
+## Provision 3
+
 3. Constitution of the Council.- (1) The Government shall constitute the Council to be called the Karnataka State Higher Education Council, which shall consist of the following, namely:-
 (i) The Minister in charge of the Higher Education Chairman
 (ii) An eminent educationist who is or has been the Vice-Chairman Vice-Chancellor of the university or member of any apex body of Higher education nominated by the Government
@@ -57,6 +58,9 @@ CONSTITUTION, POWERS AND FUNCTIONS OF THE COUNCIL
 (xix) The Commissioner for Pre-University Board. Ex-officio member
 (2) The Council shall be a body corporate by the name aforesaid, having perpetual succession and a common seal and shall by the said name sue and be sued.
 (3) The headquarters of the Council shall be at Bangalore.
+
+## Provision 4
+
 4. Disqualifications.- (1) No person shall be qualified for nomination or to continue as a member of the Council, if on the date of such nomination he is,-
 (a) of unsound mind or a deaf, mute; or
 (b) adjudicated as an un-discharged insolvent;
@@ -67,6 +71,9 @@ CONSTITUTION, POWERS AND FUNCTIONS OF THE COUNCIL
 (1), the decision of the Government shall be final.
 (3) Save as otherwise provided in this Act, no person who is not a graduate of any University established by law shall be eligible for nomination as a member of the Council under this Act.
 (4) Notwithstanding anything contained in this Act but save as otherwise provided, any employee of the University, both teaching and non-teaching or ministerial or any person in the management of an affiliated college in whatever capacity shall not be eligible for nomination as member of the Council under this Act.
+
+## Provision 5
+
 5. Powers and functions of the Council.- The powers and functions of the Council shall be as follows, namely:-A. General Functions:-
 (i) It shall render advice to the Government, Universities and other institutions of higher education in the State;
 (ii) It shall co-ordinate the roles of the Government, Universities and apex regulatory agencies in higher education within the State;
@@ -98,26 +105,44 @@ CONSTITUTION, POWERS AND FUNCTIONS OF THE COUNCIL
 (iii) It shall give such directions as may be necessary for effective functioning of the Executive Committee in accordance with its objectives;
 (iv) It shall frame regulations in accordance with this Act and the rules made there under;
 (v) It shall have such other powers as may be prescribed for the effective implementation of the programmes for the furtherance of the objectives of this Act.
+
+## Provision 6
+
 6. The Chairman.- (1) The Chairman shall have the right to call for report on any matter pertaining to the affairs of the Council and offer suggestions for the improvement of the functioning of the Council.
 (2) The Chairman shall preside over the meetings of the Council XXX.
 1. Omitted by Act 42 of 2017 w.e.f. 05.09.2017.
+
+## Provision 7
+
 7. The Vice-Chairman.- (1) The Vice-Chairman shall preside over the meeting of the Executive Committee. The Vice-Chairman in absence of the Chairman shall also preside over the meetings of the Council with permission of the Chairman.
 (2) The Vice-Chairman shall exercise such other powers and perform such other functions as may be prescribed.
 (3) The Vice-Chairman or any other member other than an ex-officio member or any other person subject to sections 3 and 4 is deemed fit for the post shall be appointed by the Government ordinarily for a term of five years or until he attains the age of seventy years whichever is earlier and he shall not be eligible for reappointment for a second term.
 Provided that a person who has not attained the age of seventy years shall be eligible to be appointed as the Vice-Chairman.
 1. Substituted by Act 42 of 2017 w.e.f. 05.09.2017.
+
+## Provision 8
+
 8. The Executive Director.- (1) A senior administrative officer, serving or retired, not below the rank of a Principal Secretary to the State Government, having aptitude and experience in the field of education or who is or has been a Vice-Chancellor or a Professor with not less than ten years of experience shall be appointed by the Government as the Executive Director of the Council.
 (2) The Executive Director shall be appointed by the Government ordinarily for a term of five years or until he attains the age of sixty five years whichever is earlier and he shall not be eligible for reappointment for a second term.
 Provided that a person who has not attained the age of sixty-five years shall be eligible to be appointed as the Executive Director.
 (3) The Executive Director shall be the Executive officer and responsible for the co-ordination of the functions of the Council.
 (4) The Executive Director shall exercise such powers and perform such functions as may be prescribed.
 1. Substituted by Act 42 of 2017 w.e.f. 05.09.2017.
+
+## Provision 9
+
 9. Term of the Council.- The term of the Council shall be for a period of five years. The Government shall re-constitute the Council once in every five years:
 Provided that in the event of delay in the constitution of the new Council, the existing Council may continue for a period of six months from the date of expiry of the term or till the reconstitution of new council whichever is earlier.
+
+## Provision 10
+
 10. Meetings of the Council.- (1) The Council shall meet as often as may be necessary, at such time and place and observe such rules of procedure as may be provided in the regulations, but it shall meet at least twice a year.
 (2) It shall have power to act, notwithstanding any vacancy in the membership or any defect in the constitution thereof, and the proceedings of the Council shall be valid notwithstanding that some person, who was not entitled to be a member, had attended, or otherwise had taken part in the proceedings of the Council.
 (3) The meeting of the Council shall be convened by the Executive Director on the advice of the Chairman.
 (4) The quorum of the meeting of the Council shall be one third of the total members of the Council. The decisions of the meeting may be taken by simple majority of those present and voting.
+
+## Provision 11
+
 11. Terms and conditions of the Vice-Chairman, the Executive Director and members.- (1) The Vice-Chairman, Executive Director or any Member, may in writing under his signature, addressed to the Chairman, resign his membership to the Council:
 Provided that he shall continue to hold such office until his resignation is accepted and communicated in writing.
 (2) The salaries, allowances and other perquisites payable to the Vice Chairman shall be the same as that of a Vice Chancellor of a University.
@@ -126,11 +151,20 @@ Provided that he shall continue to hold such office until his resignation is acc
 (5) The non-official member shall be eligible for such rate of travelling allowance, daily allowance and sitting fee as may be prescribed.
 (6) Subject to the provisions of this section, the other terms and conditions of service of the Vice-Chairman, Executive Director and Members shall be such as may be prescribed.
 1. Substituted by Act 42 of 2017 w.e.f. 05.09.2017.
+
+## Provision 12
+
 12. Removal from Membership of the Council.- (1) If, at any time, it appears to the Government that a member appointed or nominated has proved himself to be unfit to hold office or has been guilty of misconduct or neglect which in the opinion of the Government renders his removal from the membership of the Council, as expedient, the Government may, after giving such member, a reasonable opportunity of showing cause as to why he shall not be removed from the Council and after examining the same decide whether to continue or remove such member, as the case may be, from his membership and in case of such removal from the membership of the Council it shall be made by notification.
 (2) The Vice-Chairman or the Executive Director shall not be removed except by an order of the State Government passed on the ground of willful omission or refusal to carry out the provisions of this Act or Rules or Regulations made there under or for abuse of the powers vested in him after consideration of the report of an inquiry ordered by the State Government in this behalf.
+
+## Provision 13
+
 13. Filling up of casual vacancy.- If a casual vacancy arises in the office of a nominated or appointed Member, either by reason of his death, resignation, removal or otherwise, such vacancy shall be filled up by the Government by nomination or appointment as the case may be and such Member shall hold office only for the remainder of the term of the Member in whose place he was nominated or appointed.
 CHAPTER - III
 THE EXECUTIVE COMMITTEE
+
+## Provision 14
+
 14. The Executive Committee.- There shall be an Executive Committee for the Council which shall consist of the following members, namely:-
 (i) the Vice-Chairman of the council; - Head of the Executive Committee
 (ii) the Executive Director; - Member-Secretary
@@ -139,6 +173,9 @@ THE EXECUTIVE COMMITTEE
 (v) the Principal Secretary to Government, Higher Education Department, - Ex-officio member
 (vi) the Principal Secretary to the Government, Medical Education Department, - Ex-officio member
 1. Substituted by Act 42 of 2017 w.e.f. 05.09.2017.
+
+## Provision 15
+
 15. Powers and functions of the Executive Committee.- The Executive Committee shall have the following powers and perform the following functions, namely:-
 (i) It shall be competent to take decisions on behalf of the Council, subject to the concurrence of the Council in all matters with policy implications:
 Provided that in urgent circumstances the Executive Committee may take a decision subject to ratification by the Council;
@@ -154,12 +191,21 @@ Provided that in urgent circumstances the Executive Committee may take a decisio
 1. Substituted by Act 42 of 2017 w.e.f. 05.09.2017.
 CHAPTER - IV
 DIRECTIONS BY THE GOVERNMENT
+
+## Provision 17
+
 17. Directions by the Government.- On the recommendation of the Council, or suo-moto the Government may, direct any university with such modification as may be necessary to implement the reforms in such manner as may be specified therein. Notwithstanding anything contained in any law for the time being in force, it shall be obligatory on the part of the university to implement the directions given by the Government and to report the action taken to the Government and the council accordingly. The council shall review from time to time the compliance by the universities, of the direction given by the Government.
 CHAPTER - V
 FUNDS OF THE COUNCIL
+
+## Provision 18
+
 18. Funds of the Council.- (1) The funds of the Council shall include all sums which may, from time to time, be paid to it by the Government and all other receipts including any sum from the Central Government, the University Grants Commission or any other authority, institutions or person.
 (2) The Government may pay to the Council every financial year such sums as may be considered necessary for the functioning of the Council and for the discharge of its responsibilities and duties.
 (3) All expenditure incurred by the Council under or for the purposes of this Act shall be defrayed from out of the Fund and any surplus remaining, after such expenditure has been met, shall be invested in such manner as may be prescribed.
+
+## Provision 19
+
 19. Annual Accounts and Audit.- (1) The accounts of the Council shall be maintained in such manner and in such form as may be prescribed.
 (2) The Council shall prepare an annual statement of accounts in such form and in such manner as may be prescribed.
 (3) The accounts of the Council shall be audited once in a year by such auditor as the Government may appoint in this behalf.
@@ -167,22 +213,44 @@ FUNDS OF THE COUNCIL
 (5) The Council shall take appropriate action forthwith to remedy any defect or irregularity that may be pointed out in the audit report.
 (6) The accounts of the Council as certified by the auditor together with the audit report along with the remarks of the Council thereon shall be forwarded to the Government within such time as may be prescribed.
 (7) The Government shall, as soon as may be after the receipt of the annual accounts together with the audit report under sub-section (6), cause the same to be laid before both the Houses of Legislature.
+
+## Provision 20
+
 20. Annual Report.- (1) The Council shall prepare for every year a report of its activities under this Act during that year and submit the report to the Government.
 (2) The Government shall, as soon as may be after the receipt of a report under sub-section (1), cause the same to be laid before both the Houses of Legislature.
 CHAPTER - VI
 MISCELLANEOUS
+
+## Provision 21
+
 21. Protection of acts done in good faith.- No suit, prosecution or other legal proceeding shall lie against the Council or any member or officer or employee of the Council for anything which is done or intended to be done in good faith in pursuance of the provisions of this Act or any rules or regulations made there under.
+
+## Provision 22
+
 22. Staff of the Council.- The Council shall, with prior approval of the Government appoint such officers and staff, as it deems necessary for the discharge of its functions under this Act. The terms and conditions of service of the officers and staff of the Council shall be such as may be specified in the regulations to be framed by the Council.
+
+## Provision 23
+
 23. Members and Staff of the Council to be public servants.- The Chairman, Vice-Chairman, Members, Officers and Staff of the Council shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act or any rule or regulation or order or direction made or issued under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code (Central Act 45 of 1860).
+
+## Provision 24
+
 24. Power to make regulations.- The Council may, with prior approval of the Government, make regulations not inconsistent with the provisions of this Act and rules made thereunder for carrying out all or any of the purposes of this Act.
+
+## Provision 25
+
 25. Power to make rules.- (1) The Government may by notification make rules, for carrying out all or any of the purposes of this Act.
 (2) Every rule made under this Act shall be laid as soon as may be after it is made before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 26
+
 26. Power to remove difficulties.- (1) If any difficulty arises in giving effect to the provisions of this Act, the Government may, by order, as occasion may require, do anything not inconsistent with the provisions of this Act which appears to them to be necessary or expedient for the purpose of removing the difficulty.
 (2) Every order issued under sub-section (1) shall, as soon as may be after it is made be laid before both the Houses of Legislature.
+
+## Provision 27
+
 27. Amendment of Karnataka Act 29 of 2001.- In the Karnataka State Universities Act, 2000 (Karnataka Act 29 of 2001), section 72 shall be omitted. under clause (3) of Article 348 of the Constitution of India. H.R.BHARDWAJ
 GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka, G.K. BOREGOWDA KARNATAKA ACT NO. 42 OF 2017 )
 THE KARNATAKA STATE HIGHER EDUCATION COUNCIL (AMENDMENT) ACT, 2017
 An Act to amend the Karnataka State Higher Education Council Act, 2010. Whereas it is expedient to amend the Karnataka State Higher Education Council Act, 2010 (Karnataka Act 26 of 2010) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in sixty-eighth year of the Republic of India as follows:
-1. Short title and commencement.- (1) This Act may be called the Karnataka State Higher Education Council (Amendment) Act, 2017.
-(2) It shall come into force at once. Sections 6,7,8,11,14 and 16 is Incorporated in the Principal Act.
 

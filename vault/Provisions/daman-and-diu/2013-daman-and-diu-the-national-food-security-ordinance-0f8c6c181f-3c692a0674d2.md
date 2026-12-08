@@ -54,11 +54,6 @@ Provided that ail pregnant women and lactating mothers in regular employment wit
 Provided that for children below the age of six months, SERIES - I No.: 0 DATED: 23RDA UGUST, exclusive breast feeding shall be promoted; (bj in the case of children, up to class VlII or within the age group of six to fourteen years. whichever is appliable, one midday meal, Crec of charge, everyday. except on school holidays. in all schools run by local bodies, Govemrnent and Government aided schools, so as to meet the nutritional standards specified in Schedule 11. ( ) Every school, referred to in clause (b) of sub-section ( I ), and unganwadi shall have facilities for cooking meals, drinking water and sanitarian:
 Provided that in urbau areas facilities of ~ntralisfdk itchens for cooking meals may be used, wherever required, as per the guidelines issued by the Central Government.
 
-**Citation candidates**
-
-- [[Provisions/central/2007-the-maintenance-and-welfare-of-parents-and-senior-citizens-act-2d9d7ad2de-25a11f66f98f#Provision 2]]
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 6
 
 6. n n o n ~ d onmr of numuon.—The State Govcmment shall, through the local angunwadi. identify ~ v. and provide meals, free of charge, to children who suffer Gorn rnm malnutrition, so as to meet the nutritional standards specified in Schedule . The State Governments shall implement schemes covering h~l entitlements under sections 4, 5 and seaiod 6 in accordance with the guidelines, including wn sharing, between the Central Government and entitl the State Governments in such manner as may be prescribed by thc Central Government.
@@ -270,6 +265,9 @@ SUBSDISEDPR ICES UXDERTARGETED PUBLIC DISTRIBUTION SYSTEM Eligible households sh
 (ii) the derived minimum support price for rice, as the case may be. SERIES - I No.: 08 DATED: 23RDA UGUST, 2013. See sections 4(a),5 (1) and 61 Nu~itionals randmds: The nuhitional standards for children in the age group of 6 months to years, age group of 3 to 6 years and pregnant and lacrating women required to lx met by providing .Take Home Rations'l or nutritious hot cooked meal or ready to eat meal in accordance with the Integrated Child Development Services Scheme and nutritional standards for children in lower and upper primary elassesunder the Mid Day Meal Scheme are as follows: Serial Category Type of Calories Protein number I 2 3 5 Children (6 months to Take Home 500 12-15 Ration Children (3 to 6 years) Morning Snack 500 12-15 and Hot Cooked Meal
 I I I I I Children (6 months to 6 Take Home I 800 20-25 years) who are Ration man&rished
 4. Lower primary classes Hot Cooked Meal 450 12
+
+## Provision 5
+
 5. Upper primary classes Hot Cooked Meal 700 20 1 Pregnant women and 1 Take Home 600 18-20 I . Lactating snorhem Ration I Note: I -Ener-gv Dense Foodfom/ied with micronutrients as per per cenf. of Recommended Dietary Allowance. Note: 2.-The provisions of the Food Safety and Standards Act, 2006 (34 of 2006) and any other law for the rime being in firce shall apply Meals referred lo in this Schedule. ME: Xuxritional standar& are norified lo provide balanced die and nufrifiofi~o~&~ in fenns of the calorie corn. prorein value and micronlrnienrs specified SERIES I NO.: 08 DATED: 23RD AUGUST, 2013.
 SCHEDULE I11 (See section j I)
 PROVISIONS FOR ADVANCING FOOD SECURITY ( ) Kevjtalisation of Agriculture

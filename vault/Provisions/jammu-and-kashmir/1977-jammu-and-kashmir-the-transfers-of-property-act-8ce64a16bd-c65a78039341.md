@@ -36,6 +36,10 @@ Explanation II.–Any person acquiring any immoveable property or any share or i
 Explanation III.–A person shall be deemed to have had notice of any fact if his agent acquires notice thereof whilst acting on his behalf in the course of business to which that fact is material:
 Provided that, if the agent fraudulently conceals the fact, the principal shall not be charged with notice thereof as against any person who was a party to or otherwise cognizant of the fraud.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation/central/f3d7761d0c2cc7b2-89b568ed8f96#Provision 30]]
+
 ## Provision 4
 
 4. Enactments relating to contracts to be taken as part of Contract Act.—The chapters and section of this Act which relate to contracts shall be taken as part of the Contract Act, 1977. And section 54, paragraphs 2 and 3, 59, 107 and 123 shall be read as supplemental to the Registration Act, 1977. THE TRANSFERS OF PROPERTY ACT, ( A. D.)
@@ -744,6 +748,10 @@ Explanation.—The expression “mercantile documents of title to goods” inclu
 (4) No person who has obtained a transfer of immovable property referred to in sub-section (1) shall apply for and obtain from any Revenue or Settlement Officer or Court any alteration in any existing entry in any Settlement Record or paper, unless such person produces before such officer or Court a duly executed registered instrument the registration whereof has been completed in the manner specified in sub-section (1). And no such officer or Court shall alter or cause to be altered any such entry except upon the production of an instrument registered in the aforesaid manner:
 Provided that nothing in this section applies to a lease of agricultural land for one year or to a lease of any other land for a period not exceeding seven years:
 Provided also that nothing in sub-sections (3) and (4) shall be deemed to apply to transfers by will or by any rule of intestate succession or by the operation of the law of survivorship.
+
+**Citation candidates**
+
+- [[Provisions/additional/legislation/central/f3d7761d0c2cc7b2-89b568ed8f96#Provision 61]]
 
 ## Provision 139
 

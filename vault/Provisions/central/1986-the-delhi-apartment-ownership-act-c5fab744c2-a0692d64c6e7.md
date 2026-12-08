@@ -121,11 +121,6 @@ Provided that the consideration for such fresh allotment shall not be more than 
 (12) For the removal of doubts, it is hereby declared that no work in any apartment by the owner thereof shall be deemed to be a breach of the terms of the sub-lease in respect of the land on which the multi-storeyed building containing such apartment has been constructed unless the work is prohibited by section 11.
 Explanation.—In this section, “approved bank” means the State Bank of India constituted under section 3 of the State Bank of India Act, 1955 (23 of 1955), or a subsidiary bank constituted under section 3 of the State Bank of India (Subsidiary Banks) Act, 1959 (38 of 1959), or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980).
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 9
 
 9. Purchasers or persons taking lease of apartments from apartment owners to execute an undertaking.—Notwithstanding anything contained in the Transfer of Property Act, 1882 (4 of 1882), or in any other law for the time being in the force, any person acquiring any apartment from any apartment owner by gift, exchange, purchase or otherwise, or taking lease of an apartment from an apartment owner for a period of thirty years or more, shall,—

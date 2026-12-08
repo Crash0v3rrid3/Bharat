@@ -148,10 +148,6 @@ CHAPTER IV
 POWER OF GOVERNMENT TO FACILITATE AND ENFORCE
 EFFICIENT USE OF ENERGY AND ITS CONSERVATION
 
-**Citation candidates**
-
-- [[Provisions/central/2001-the-energy-conservation-act-3bba3d9836-3223f127c184#Provision 14]]
-
 ## Provision 12
 
 12. Power of Government to enforce efficient use of energy and its conservation.—The Government may, by notification, in consultation with the Bureau,—
@@ -182,10 +178,6 @@ Provided that the Government may prescribe different norms and standards for dif
 (t) take all measures necessary to create awareness and disseminate information for efficient use of energy and its conservation;
 (u) arrange and organize training of personnel and specialists in the techniques for efficient use of energy and its conservation; and
 (v) take steps to encourage preferential treatment for use of energy efficient equipment or appliance.
-
-**Citation candidates**
-
-- [[Provisions/central/2001-the-energy-conservation-act-3bba3d9836-3223f127c184#Provision 14]]
 
 ## Provision 13
 

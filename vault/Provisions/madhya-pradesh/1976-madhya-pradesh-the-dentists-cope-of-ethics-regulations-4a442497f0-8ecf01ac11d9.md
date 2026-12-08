@@ -53,6 +53,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 MADHYA PRADESH ACT No. -1(5 of 1973 THE MADHYA PRADESH UPCI1ARJKA, PRASAVIKA, SAHAI UPCUARIKA-PRASAVIKA TATIIA SWASTllYA I’ARIDAKSIIAK KEGLSTRIKARAN ADIUNIYAM, 1972 'EARLE OE CONTENTS Sections,.,; i
 1. Short title, extent and commencement, i?. Definitions.
 3. 1 ncorpoLiliun of Nurses Registration Council. 'I. Constitution of Council.
+
+## Provision 5
+
 5. President and Vice-President Of tlic Council. -.. 6. ‘Mode ot election.
 7. Term of oflicc of Vice-President and Members of Council. S3 wralhrW4On-pr. isTnarc 1973 3673 v (j. (1) Au election under clauses (h), (i), (j) and (k) of suit- w<,,!<’ oC section (1) of see!ion 4 shall be conducted by the Council and election, an election under clauses (g), (!) and (in) of sub-section (I) of sccLton 4 shall be conducted by the bodies referred to therein in Llic prescribed manner.
 (2) If any of the bodies referred lo in clauses (g), (I) and

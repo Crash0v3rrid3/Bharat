@@ -419,11 +419,6 @@ Provided further that the first proviso shall not be applicable in a case where 
 CHAPTER IX
 OFFENCES, PENALTIES AND PROCEDURE
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 83]]
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 84]]
-
 ## Provision 56
 
 56. Penalty for infringement of layout-design.—Any person who contravenes knowingly and wilfully any of the provisions of section 18 shall be punishable with imprisonment for a term which may extend to three years, or with fine which shall not be less than fifty thousand rupees but which may extend to ten lakh rupees, or with both.

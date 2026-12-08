@@ -75,10 +75,6 @@ REPRESENTATION IN THE LEGISLATURES The Council of States
 (a) it shall be deemed to be the Legislative Assembly of the State of Arunachal Pradesh duly constituted under the Constitution and shall be competent to discharge all the functions of a Legislative Assembly of a State under the Constitution; and
 (b) the members thereof, referred to in clause (a) of sub-section (1), shall be deemed to be the members of the Legislative Assembly of the State of Arunachal Pradesh duly elected under the Constitution.
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 12
 
 12. Speaker and Deputy Speaker.—The persons who immediately before the appointed day are the Speaker and the Deputy Speaker of the Legislative Assembly of the Union territory of Arunachal Pradesh, shall be the Speaker and the Deputy Speaker, respectively, of the provisional Legislative Assembly of the State of Arunachal Pradesh on and from that day.
@@ -197,10 +193,6 @@ Provided that the Governor of Arunachal Pradesh may, after the appointed day, au
 (2) The Governor may, by order,—
 (a) declare any expenditure incurred out of the Consolidated Fund of the existing Union territory of Arunachal Pradesh on any service in respect of any period prior to the appointed day during the financial year 1986-87 or in respect of any earlier financial year in excess of the amount granted for that service and for that year as disclosed in the reports referred to in sub-section (1) to have been duly authorised, and
 (b) provide for any action to be taken on any matter arising out of the said reports.
-
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
 
 ## Provision 32
 

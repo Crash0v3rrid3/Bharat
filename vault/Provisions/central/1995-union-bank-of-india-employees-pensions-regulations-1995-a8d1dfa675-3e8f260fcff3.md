@@ -152,11 +152,6 @@ Explanation – For the purpose of this clause, the expression “employment und
 (3) Pension including family pension shall be payable for the day on which its recipient dies.
 Provided that pension including family pension to those who opted to join the Bank Employees’ Pension Scheme on or after the 27th April, 2010 shall be payable with effect from the 27th November, 2009. (as per Pension (Amendment) Regulations, 2017)
 
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 53
 
 53. Currency in which pension is payable – All pension admissible under these Regulations shall be payable in rupees in India only.

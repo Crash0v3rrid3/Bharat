@@ -11,6 +11,33 @@ Original: [[Statutes/karnataka/2022-karnataka-the-karnataka-state-civil-services
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Title and commencement.-(1) These rules may be called Karnataka State Civil Services (Regulation of Transfer of Principal and Lecturers) Rules, 2022.
+(2) They shall come into force from the date of their final publication in the official Gazette.
+
+## Provision 2
+
+2. Definitions.- (1) In these rules unless the context otherwise requires,-
+(a) ‘Act' means the Karnataka State Civil services (Regulation of Transfer of Teachers) Act, 2020;
+(b) ‘Child’ means unmarried and dependent child of the Principal or Lecturer;
+(c) ‘Section’ means section of the Act;
+(d) ‘Vacant Posts’ means a post of a Principal and a Lecturer of a particular subject, as the case may be, which is vacant and is required as per norms specified by the Government from time to time.
+(e) Pupil – Lecturer ratio shall be 160:1 for subjects with practicals and 320:1 for non practical subjects.
+(f) Work load means number of teaching hours prescribed per lecturer i.e. 24 hours per week for subjects with practicals and 20 hours for subjects without practicals. For example: Science subjects having two sections with 80 students each will have 08 hours for theory and 16 hours for practical (02 hours per batch of 20 students).
+(g) Minimum Period of service means a continuous service of three years in a Government Pre University College.
+(h) Request Transfer means permitting a Principal or a Lecturer to select place in the zone classified on basis of student strength.
+(i) Redeployment and Rationalization Transfer means transfer of Lecturer from existing college where there is insufficient or no workload to a Government PU College where there is a vacancy or additional requirement due to additional work load based on student strength.
+(j) ‘Zone’ means, -
+(i) Zone-A, consisting of areas falling within the limits of BBMP, all Mahanagara-Palikas and District Headquarters.
+(ii) Zone-B, consisting of areas falling within the limits of all NagaraPalikas, Nagara-Sabha, Pura-Sabha, Pattana-Panchayat, notified areas, Town-Panchayath areas and Taluk Headquarters (Notified in the Karnataka Municipal Corporation Act 1976 (1977 of Karnataka Act – 14).
+(iii) Zone-C, consisting of areas other than the areas falling under Zone-A and Zone-B.
+(2) Words and expressions used but not defined in these rules shall have the same meaning assigned to them in the Act.
+
+## Provision 3
+
+3. Transfer Process Controlling Officer and Competent Authority. -The Director of Pre University Education Department is the Transfer Process Controlling Officer and the Competent Authority for transfer of Principals and Lecturers.
+
 ## Provision 4
 
 4. Weighted Score` of a Principal / Lecturer. –
@@ -22,8 +49,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) The Joint Director (Admin) or any officer not below the rank of Deputy Director shall verify each application of correction or objection and pass a necessary order by accepting or rejecting the application with valid justifications and publish the same on the departmental website by 15th of February.
 (g) After the order is passed by the Joint Director (Admin), he shall publish the final weighted scores on the website. Once the final weighted scores are published, the same shall be freezed till the completion of the transfer process.
 (h) If the above process is not being completed in the month of January and February due to unavoidable reasons, the same shall be completed prior to the publication of transfer schedule.
+
+## Provision 5
+
 5. Transfer Limits.- The transfer limit specified under sub-section (1) of section 7 of the Act shall be further divided into various category of transfers as follows, namely;-Sl No Type of Transfer Sub-limit 1 Request Transfer (General) (For Ten Percent Principals) 2 Request Transfer (General) (For Ten Percent Lecturers) (percentage of the working strength of concerned category of Lecturer in the relevant subject)
 Provided that, the Redeployment and transfer due to Rationalization of Lecturer Transfer (Excess Transfer) and mutual transfers shall not be accounted for the purpose of the sub-limits.
+
+## Provision 6
+
 6. Transfer Schedule.-(1) The transfers shall normally be taken up in the month of April and May of every year.
 (2) The Government, on recommendations of the Transfer Process Controlling Officer if deems fit may permit the transfers to be taken up even after the time limit specified in sub-rule (1).
 (3) Every year the Transfer Process Controlling Officer shall publish the time table for transfer process having the following major steps, namely:-
@@ -40,18 +73,36 @@ Provided that, the Redeployment and transfer due to Rationalization of Lecturer 
 (k) Notification of revised vacant posts along with deemed vacancies;
 (l) Request transfers; and
 (m) Mutual transfers. NOTE: “Redeployment and Rationalization of Lecturers” shall be taken up every alternate year.
+
+## Provision 7
+
 7. Special Counseling.- Whatever is contained in the said rules, before the first transfer process as per Karnataka Civil Services (Regulation of Teachers‟ Transfer) (Second Amendment) Act, 2021 dated 18-01-2022 (hereafter called 2022 Ordinance 6), special counselling can be held as per the instructions detailed in the Ordinance dated 18-01-2022. Lecturers transferred and reported on the basis of Compulsory Transfer held in the year 2018-19 may be given a place within the unit of seniority. Lecturers must be given a chance to choose place within the unit of seniority as one time measure before all other forms of transfers, subject to the availability of vacancies, in the following manner: 1) Authority which conducted Compulsory Transfer in the year 2018-19 will conduct current counselling process. 2) Transfer Controlling Officer will announce (issue) counselling timetable and guidelines. 3) Before announcing time table, list of available vacancies for Special Counselling must be announced. 4) Thereafter, online applications for Special Counselling may be invited from the affected Lecturers as explained in Compulsory Transfer in the year 2018- 19 Ordinance 6 of year 2022. 5) Affected Lecturers will have to submit request application for Special Counselling online. 6) Applications thus received online must be serialized as per their seniority on the basis of rules related to counselling order 2018-19 and must be finalized after receiving objections. 7) Affected Lecturers must be counseled based on their serial number in the seniority list. Lecturers must be given chance to choose place within the unit of seniority.
+
+## Provision 8
+
 8. Re-Deployment of Sanctioned post.-Every alternate year the sanctioned posts shall be rationalized college wise depending on the student strength. The excess posts shall be redeployed to needy colleges as per the procedure notified by the Department for this purpose. After the completion of the process, the Director of Pre University Education Department shall issue orders with respect to sanctioned posts in each college for that academic year.
 9. Notification of vacant posts: - After redeployment of posts, the Director of Pre University Education Department shall notify subject wise vacancy position.
+
+## Provision 10
+
 10. Notification of draft list of Lecturers to be transferred under Rationalization Transfer.-The draft list of Lecturers to be transferred either under Rationalization Transfer shall be notified by the Director of Pre University Education Department.-
 (i) While preparing draft list of Lecturers to be transferred under Rationalization, if in a particular subject lecturer post in that college is in excess, then for such a post in such a subject “senior most‟ Lecturer of that subject working in that college shall be included in the list.
+
+## Provision 11
+
 11. Exemptions and Priorities.- (1) Exemptions under rationalization transfers and priority for request transfers shall be complied on the basis of conditions specified in section 10.
 (2) The certificates to be produced in claim of exemptions / provided further that priorities are as follows, namely:-Sl No Exemption or Priority claim Supporting documents 1 Principal / Lecturer or spouse or Certificate from the District child suffering from terminal Medical Board illness or Serious ailments for which treatment is not available within the taluk or Principal / Lecturer or spouse or children having disability of 40% or more 2 Widow or „Widower Principal / Death Certificate of the spouse Lecturer with dependent and Magistrate Affidavit children‟ regarding not having remarried 3 Divorcee Principal / Lecturer Court decree and Magistrate with dependent children Affidavit regarding dependent children and not having remarried. In case of Muslims Khula-Naama or Talaq-Naama or Talaq-emubarat issued by Masjid committee and Magistrate Affidavit regarding dependent children and not having remarried 4 Principal / Lecturer with spouse Certificate from the being current or former soldier Commanding Officer or the or Permanently disabled or Director, Sainik Welfare Board deceased soldier of Indian Defence Forces or Para military forces 5 Principal / Lecturer being Certificate from the appointing married to an employee of a authority of the spouse. Central Government or State Government or Aided Institution 6 Female Principal / Lecturers To be verified from SATS / aged fifty years or Male Principal Departmental Portal / Lecturers aged fifty five years 7 Pregnant Principal / Lecturer or Certificate from the District a female Principal / Lecturer Medical Board with a child less than one year
+
+## Provision 12
+
 12. Inviting application for request transfer and exemption from Rationalization transfer.-Every Principal / Lecturer who has completed minimum period of service shall be provided an opportunity to make an online application for request transfer and / or for exemption from Rationalization Transfer within the time limit notified by the Transfer Process Controlling Officer,-
 (i) The Principal / Lecturer while making an application for request transfer can also seek priority under any of the categories specified in section 10 of the Act along with relevant documents under rule 11;
 (ii) The application for exemption from Rationalization Transfer shall also be claimed online along with relevant documents specified in rule 11.
 (iii) If the priority or exemption is not claimed within the time limit, then it shall not be considered at a later stage; and
 (iv) Principals / Lecturers identified for transfer under Rationalization Transfers may also apply for Request Transfer. Their eligibility and weighted score shall be considered based on their working college prior to Rationalization Transfer.
+
+## Provision 13
+
 13. Finalization of `List of Principals / Lecturers to be exempted` and `List of Principal / Lecturers to be given priority.-
 (i) After the final date prescribed for making application for request transfer and application for exemptions under rationalization transfer, the Joint Director (Admin) of Pre University Education Department shall verify each application of priority or exemption.
 (ii) The Joint Director (Admin) of Pre University Education Department shall come to conclusion of eligible cases of priority or exemption on the basis of submission of documents specified under rule 10.
@@ -70,12 +121,24 @@ Provided that, the Redeployment and transfer due to Rationalization of Lecturer 
 (a) final Priority list; and
 (b) final Exemption list.
 (viii) Any Principal / Lecturer aggrieved by the order may approach the Grievance Redressal Committee as per section 9 within three working days from the date of publication of the order.
+
+## Provision 14
+
 14. Preparation and Publication of final list of Lecturers to be transferred under Rationalization.-(1) After finalizing list of Lecturers to be exempted under Rationalization, the senior most Lecturer of that subject in the college shall be considered for transfer under rationalization, excluding the Lecturers to be exempted. If all the Lecturers of that subject become eligible for exemption from rationalization, then the senior most Lecturer excluding Lecturers with Serious Illness or Physical Disability shall be considered, irrespective of exemption clause.
 (2) After following due procedure laid down in sub-rule (1) the Director of Pre University Education Department shall publish final list of Lecturers to be transferred under Rationalization.
+
+## Provision 15
+
 15. Rationalization of Lecturers.-(1) Order of priority shall be followed for transfer of Lecturer under rationalization.
 (2) The Lecturers who are in the final list of Rationalization shall be transferred to the vacant posts available in zone C. If any Lecturer refuses to take the vacant post or abstains from process of counseling, the transfer authority shall transfer such Lecturer through dummy counseling after completion of counseling process.
 (3) If `Serious Illness or Physical Disability`` Lecturers are identified as excess, then while transferring such Lecturers the transferring authority shall provide them first priority in the process of counseling irrespective of weighted score.
+
+## Provision 16
+
 16. Notification of revised vacant posts.- In the year in which Rationalization is taken up, the Director of Pre University Education Department shall publish the subject-wise vacancies after Rationalization process.
+
+## Provision 17
+
 17. General Request transfers.-
 (i) Based on the applications received for the request transfers, final priority list for different categories as specified under section 10 of the Act and general category shall be prepared and published by the Competent Authority on the transfer portal.
 (ii) Within each category the priority shall be decided based on the conditions prescribed for priority under section 10.
@@ -83,8 +146,17 @@ Provided that, the Redeployment and transfer due to Rationalization of Lecturer 
 (iv) The counseling for transfers shall be taken up in the sequence under clauses (i) to (v) of sub-section (1) of section 10 and general category.
 (v) The Principals appearing for counseling may choose such a vacancy where the subject taught by him/her is there in that college. If such a vacancy is not available, then he/she may choose any vacancy. The Lecturers appearing for counseling may choose any vacancy. The transferring authority shall issue computer generated transfer order in the counseling centre itself. If no suitable vacancy is available the Principal / Lecturer may choose to continue in the existing post. An Undertaking to this effect from the Principal / Lecturer shall be taken by the transfer authority at the counseling centre itself. However, if vacancy is once chosen it shall not be modified or cancelled.
 (vi) The counseling process will be conducted separately for Principals and Lecturers.
+
+## Provision 18
+
 18. Conduct of transfers. - All transfers shall be carried out only through the online computerized counseling process.
+
+## Provision 19
+
 19. Completion of counseling. - The exercise of transfer through computerized counseling process under Request transfers shall be continued till the upper limit of number of transfers under rule 5 is reached or till all the applicants are exhausted within the time frame communicated by the transfer Process Controlling Officer.
+
+## Provision 20
+
 20. Mutual transfers.-
 (i) Eligibility:
 (a) Must have completed minimum seven years service.
@@ -93,17 +165,35 @@ Provided that, the Redeployment and transfer due to Rationalization of Lecturer 
 (d) Both Principal/Lecturers seeking mutual transfer shall apply within the prescribed time on the Principal/Lecturer Transfer Portal in the manner specified by the Transfer Process Controlling Officer linking their applications through KGID numbers of each other.
 (ii) The Competent Authority shall publish final list of eligible cases.
 (iii) Mutual Transfer can be availed only once in the entire service of Principal/Lecturer.
+
+## Provision 21
+
 21. Issue of orders.-The Competent Authority shall issue computer generated transfer order to the concerned Principal / Lecturer on the same day of the counseling.
+
+## Provision 22
+
 22. Display on the Notice Board. - After completion of each type of transfer the list of the Principal / Lecturers transferred, indicating the places of transfers against their names shall also be displayed on the notice board. No transfer shall be made after the list is displayed.
+
+## Provision 23
+
 23. Responsibility of the Officers.-The Competent Authority concerned shall ensure that the provisions of these rules are observed while effecting transfers and they shall be personally held responsible for any deviations and disciplinary action shall be taken to impose major penalty against such officers.
+
+## Provision 24
+
 24. Transfers after the general transfers. - The Director of Pre University Education Department is empowered to affect the transfer of Principal / Lecturers during the academic year only in the following cases namely:- (i) transfer in lieu of suspension when disciplinary action are pending;
 (ii) after completion of general transfers if any of the posts specified remains vacant, the Government may post an eligible Principal / Lecturer as mentioned in rule-25; and (iii) the posts of Assistant Director in offices of the Director of Pre University Education Department.
+
+## Provision 25
+
 25. Public Interest transfers for places which have not been opted by any Lecturer if required. - After completion of general transfers, where no Lecturer has opted for a place in the process of counseling and it is required to be filled based on student Lecturer ratio and in public interest, the State Government may transfer any Lecturer to such place who has completed minimum period of service subject to the following conditions namely;-
 (i) such transfer is only from the Colleges having surplus Lecturers based on student Lecturers ratio;
 (ii) such transfer shall be on the recommendation of the Director of Pre University Education;
 (iii) The Competent Authority shall publish the list of vacancies to which nobody has opted during the process of counseling and to be filled in accordance with student Lecturer ratio under this rule immediately after completion of general transfer. The Competent Authority shall make transfer to such vacancies so notified after completion of General transfers in accordance with this rule and any violation shall be viewed and treated seriously;
 (iv) the Competent Authority shall maintain and publish the statistics of such surplus Lecturers, subject-wise and college wise; and
 (v) Students Achievement Tracking System (SATS) data and the online portal data shall be utilized for assessing students and Lecturer strength and ratio between them and for other related statistical information prevailing in colleges.
+
+## Provision 26
+
 26. Repeal and Savings.- The Karnataka State Civil Services (Regulation of transfer of Lecturers) Rules, 2017, are hereby repealed:
 Provided that, such repeal shall not affect,-
 (a) Anything done or any action taken under the said rules; or
@@ -175,8 +265,4 @@ GOVERNOR OF KARNATAKA (PADMINI S.N) Under Secretary to Government (Pre-universit
 (iv) ಷಕ್ಷಭ ಪ್ರ ಧಿರ್ಕಯವು ಅೆಂತ್ಸ ಹೆಚ್ಚು ಴ರಿ ಉ಩ರ್ನೆ ಷಔಯ ಅೆಂಕ್ತ-ಅೆಂವಖಳನ್ನನ ವಿಶಮವಾರು ಭತ್ತತ ರ್ಕಲೇಜುವಾರು ನಿ಴ಾಹಿಷಬೇಕು ಭತ್ತತ ಩ರ ಔಟಿಷಬೇಕು, ಭತ್ತತ
 (v) ವಿದಾೆ ರ್ಥಾಖಳ ಸಾಧರ್ನ ಩ರ್/ಟ್ರ್ರ ೆ ಕ್ತೆಂಗ್ ಸಿಷಟ ಮ್ (SATS) ಮಾಹಿತಿ/ಡೇಟ ಭತ್ತತ ಜಾಲ ತಾಣದ ಮಾಹಿತಿಮನ್ನನ /ಆನ್ ಲೈನ್ ರ್ೇಟಾಲ್ ಡೇಟ್ರ್಴ನ್ನನ ಮೌಲೆ ಮಾ಩ನ ಮಾಡಲು ಫಳಷಲಾಗುವುದು.
 26. ರದೆ ತಿ ಮತ್ತು ಉಳಿತಾಯ. ಔರ್ನಾಟಔ ರಾಜ್ೆ ಸಿವಿಲ್ ಸ೅ವೄಖಳ (ಉ಩ರ್ನೆ ಷಔಯ ಴ರ್ಗಾ಴ಣೆ ನಿಯಂತ್ರ ಣ ) ನಿಮಭಖಳು, 2017 ಅನ್ನನ ಈ ಮೂಲಔ ಯದುದ ಗಳಷಲಾಗಿದೆ: ಩ರಂತ್ತ, ಅೆಂತ್ಸ ಯದದ ತಿಯು ಊಜಿಾತ್ವಾಗುವುದಿಲಾ, ಎ) ಈ ನಿಮಭಖಳ ಅಡಿಮಲ್ಲಾ ಮಾಡಿದ ಯಾವುರ್ದ ಕ್ತರ ಯ್ದ ಅರ್ವಾ ಯಾವುರ್ದ ಔರ ಭ ಅರ್ವಾ (ಬಿ) ಮ೅ಲೆ ತಿಳಸಿದ ನಿಮಭಖಳಗೂ ಮನಿನ ನ ಩ರ ಕ್ತರ ಯ್ದ ಅರ್ವಾ ಯಾವುರ್ದ ರ್ಕಯಾಾಚಯಣೆ ಅರ್ವಾ ಅದಯ ಅಡಿಮಲ್ಲಾ ಅನ್ನಬವಿಸಿದ ಯಾವುರ್ದ ಕ್ತರ ಯ್ದ; ಅರ್ವಾ (ಸಿ) ಹೇಳಲಾದ ನಿಮಭಖಳ ಅಡಿಮಲ್ಲಾ ಩ಡೆದ, ಸಂಚಿತ್ ಅರ್ವಾ ಉೆಂಟ್ರ್ದ ಯಾವುರ್ದಸಕುೆ, ಷ಴ಲತ್ತತ, ಬಾದೆ ಅರ್ವಾ ಹೊಣೆರ್ಗರಿಕ್; ಅರ್ವಾ (ಡಿ) ಹೇಳದ ನಿಮಭಖಳ ಅಡಿಮಲ್ಲಾ ಮಾಡಿದ ಯಾವುರ್ದ ಅ಩ರಾಧಕ್ೆ ಸಂಬಂದಿಸಿದಂತೆ ಉೆಂಟ್ರ್ದ ಯಾವುರ್ದ ದಂಡ ಅರ್ವಾ ಶಿಕ್ಷ: ಮೆಂದು಴ರೆದು ಔರ್ನಾಟಔ ಸಾಮಾನೆ ಶಯತ್ತತ ಖಳ ರ್ಕಯಿದೆ, 1899 ಯ (1899 ಯ ಅಧಿನಿಮಭ |||) ವಿಭಾಖ 6 ಯ ನಿಬಂಧನೆಖಳು ಮ೅ಲೆ ಹೇಳದ ನಿಮಭಖಳ ಯದದ ತಿಗೆ ಅನಾ ಯಿಸುತ್ತ ವೄ. ಔರ್ನಾಟಔ ರಾಜ್ೆ ಪ್ಲಯ ಆಜಾಾ ನ್ನಸಾಯ ಭತ್ತತ ಅ಴ಯ ಹೆಷರಿನಲ್ಲಾ (ಪದಮ ನಿ.ಎಸ್.ಎನ್) ಷರ್ಕಾಯದ ಅಧಿೇನ ರ್ಕಮಾದಶಿಾ ಶಿಕ್ಷಣ ಇಲಾಖ್ಯ (಩ದವಿಪೂ಴ಾ)
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 

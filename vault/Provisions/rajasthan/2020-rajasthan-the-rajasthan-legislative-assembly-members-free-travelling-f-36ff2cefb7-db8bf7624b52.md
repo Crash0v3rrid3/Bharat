@@ -11,6 +11,11 @@ Original: [[Statutes/rajasthan/2020-rajasthan-the-rajasthan-legislative-assembly
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Rajasthan Legislative Assembly Members (Free Traveling Facilities) (Amendment) Rules, 2020.
+(2) They shall come into force with immediate effect. In these rules, unless the subject or context
+
 ## Provision 2
 
 2. Definitions.— otherwise requires,-

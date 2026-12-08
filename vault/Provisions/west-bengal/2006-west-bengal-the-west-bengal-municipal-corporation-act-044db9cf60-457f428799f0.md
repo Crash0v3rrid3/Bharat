@@ -11,6 +11,438 @@ Original: [[Statutes/west-bengal/2006-west-bengal-the-west-bengal-municipal-corp
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Declaration of intention to constitute Corporation area. (cid:9) 2 THE KOLKATA GAZETTE; EXTRAORDINARY, MAY 29, 2008(cid:9) PART III The West Bengal Municipal Corporation Act, 2006.-• Section
+4. Publication of declaration.
+5. Consideration of objection.
+6. Constitution of Corporation area.
+7. Power to determine number of wards in a Corporation area.
+8. Power to abolish, or to alter the limits of, Corporation area.
+CHAPTER III Municipal authorities
+9. Municipal authorities.
+10. Corporation.
+11. Constitution of Board of Councillors.
+12. Election to Corporation.
+13. Terms of office of Councillors.
+14. Disqualification for being a Councillor on change of political party.
+15. Leader of the Opposition.
+1. 6. Oath of allegiance to be taken by Councillors.
+17. Election of Mayor and Chairman.
+18. Term of office of Mayor and Chairman.
+19. Constitution of Mayor-in-Council.
+20. Term of office of Deputy Mayor and other members of Mayor-in-Council.
+21. Municipal Accounts Comittee.
+22. Borough Committee.
+23. Ward Committee.
+24. Constitution of Standing Committees.
+25. Functions of the Standing Comittee.
+26. Education Committee.
+27. Poor Fund Committee.
+28. Remuneration and facilities of Mayor, Chairman, Deputy Mayor, members of Mayor-in-Council, Leader of the Opposition, Chairman of Borough Committee, the Councillor and members of Committee.
+29. Appointment of Special Committee.
+CHAPTER IV A. Officers and other employees of Corporation
+30. Officers of Corporation.
+31. Code of Conduct for the elected functionaries.
+32. Salary and other conditions of service of Commissioner and other officers appointed by State Government.
+33. Establishment of Corporation.
+34. Appointment.
+35. Compulsory retirement of officers and oft-- employeeq of Corporation.
+36. Terms and conditions of service of officers and other employees of Corporation. B. Municipal Service Commission
+37. Constitution of Muicipal Service Commission.
+38. Payment of salaries and allowances of Chairman and other members, and officers and other employees, of Municipal Service Commission.
+39. Selection of personnel. C. Municipal Vigilance Authority
+40. Municipal Vigilance Authority. PART. I THE KOLKATA GAZETTE, EX (cid:9)FRAORDINARY, MAY 29, 2008(cid:9) 3 The West Bengal Municipal Corporation Act, 2006. Section D. Powers and functions of municipal authorities and officers of Corporation
+41. Powers and functions of Mayor-in-Council.
+42. Powers and functions of Mayor.
+43. Deputy' Mayor to act as Mayor or Chairman or to discharge the functions of Mayor or Chairman during casual vacancy in the office of Mayor or Chairman or during the absence of Mayor or Chairman.
+44. Powers and functions of Commissioner.
+45. Powers and functions of Secretary.
+46. Financial powers of Board of Councillors, Mayor-in-Council and Commissioner.
+47. Delegation of powers and functions.
+48. Doubts as to powers or functions of municipal authorities.
+CHAPTER V Conduct of business
+49. Nomination of panel of Presiding Officers.
+50. Meeting.
+51. First meeting of Corporation after general election.
+52. Notice of meeting.
+53. List of business.
+54. Quorum.
+55. Presiding Officer of meeting of Corporation.
+56. Discussion on urgent public matters.
+57. Questions on matter relating to administration.
+58. Statement on matter relating to administration.
+59. Circulation of minutes of proceedings and inspection of minutes of proceedings.
+CHAPTER VI Control
+60. Power of State Government to dissolve Corporation.
+61. Consequences of dissolution.
+PART III
+FINANCE
+CHAPTER VII Municipal Fund, Budget, Loans, Accounts and Audit
+62. Municipal Fund.
+63. Application of Municipal Fund.
+64. Expenditure on physical assets outside Corporation area.
+65. Operation of bank account.
+66. Approval of State Government in respect of work etc. estimated to cost more than rupees twenty-five lakhs.
+67. Payment not to be made out of Municipal Fund unless covered by budget grant.
+68. Procedure when money, not covered by budget grant, is paid.
+69. Annual budget.
+70. Financial assistance by State Government.
+71. Power of Corporation to raise loan.
+72. Limit to power to raise loan. (cid:9) 4 THE KOLKATA GAZE' 1E, EXTRAORDINARY, MAY 29, 2008(cid:9) PART III The West Bengal Municipal Corporation Act, 2006. Section
+73. Power of Corporation to open credit account with bank.
+74. Repayment of loan.
+75. Form and effect of debenture.
+76. Sinking Fund.
+77. Investment of amount of Sinking Fund.
+78. Application of Sinking Fund.
+79. Statement of investment.
+80. Annual examination of Sinking Fund.
+81. Power of Corporation to borrow money from State Government.
+82. Attachment of Municipal Fund for securing any payment into Sinking Fund.
+83. Accounts to be kept by Finance Officer.
+84. Internal audit of accounts by Chief Auditor.
+85. Report by Chief Auditor.
+86. Rules of internal audit.
+87. Appointment of auditors.
+88. Report and information to be furnished by auditors.
+89. Mayor-in-Council to remove defects and to report to Corporation.
+90. Power of auditors to disallow, to surcharge, and to charge.
+91. Reference of reports to Municipal Accounts Committee.
+92. Right of appeal to Civil Court or State Government.
+93. Payment of certified amount.
+94. Cost payable out of Municipal Fund.
+95. Effect of non-payment of certified amount.
+96. Power of State Government to make rules.
+PART IV
+CHAPTER VIII Powers and functions of Corporation
+97. Obligatory functions of Corporation.
+98. Discretionary functions of Corporation.
+99. Transfer of functions of State Government.
+100. Power to transfer any function of Corporation under the Act to any organization.
+101. Powers of the Corporation to enter into any business or venture.
+PART V
+CHAPTER IX Municipal Taxation A. Tax and fee
+102. Power to impose tax.
+103. Levy of fee on congregation.
+104. Levy of fee on tourist.
+105. Levy of special conservancy charge.
+106. Levy of administrative or special cleansing charges.
+107. Levy of fee, charge, etc. PART (cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 29, 2008(cid:9) 5 The West Bengal Municipal Corporation Act, 2006. Section B. Rating and valuation
+108. Property tax on land and building.
+109. Levy of surcharge.
+110. Exemption of diplomatic mission.
+111. Exemption of Central Government property.
+112. Exemption of holding exclusively used for public worship etc.
+113. Exemption of holding exclusively used for public charity or medical relief or education of the poor, free of charge.
+114. Exemption of holding used by educational institution.
+115. Exemption of properties of ex-serviceman.
+116. Power to reduce property tax in case of excessive hardship.
+117. Remission on account of vacant holding.
+118. Exemption of holding of low valuation.
+119. Determination of annual valuation.
+120. Determination of annual valuation of holding exempted from property tax.
+121. Unit of assessment. C. Valuation and assessment list
+122. Periodic assessment.
+123. Preparation of valuation and assessment list.
+124. Publication of assessment list.
+125. Application for review.
+126. Hearing of objection by Review Committee.
+127. Amendment or alteration of assessment list.
+128. Addition to assessment list.
+129. Intimation to Valuation Board regarding addition to, or alteration in, assessment list.
+130. Submission of return and inspection of holding for purpose of assessment.
+131. Transfer of title of land or building.
+132. Self-assessment and submission of return. 133.. Levy of surcharge on transfer of land.
+134. Incidence of property tax on land and building.
+135. Cases of annual value of land or building exceeding the amount of rent thereof.
+136. Recovery of sum due on account of property tax on land and building from occupier.
+137. Payment of property tax in quarterly instalment.
+138. Property tax in bustee.
+139. Person liable to pay surcharge to recover it from occupier.
+140. Default of payment of property tax. D. Profession, trade and calling
+141. Certificate of enlistment for profession, trade and calling. E. Tax on advertisement
+142. Tax on advertisement.
+143. Licence for use of site for the purpose of advertisement.
+144. Prohibition of advertisement without payment of tax.
+145. Presumption in case of contravention.
+146. Power of Commissioner in case of contravention.
+147. Exception. The West Bengal Municipal Corporation Act, 2006. Section F. Tax on cart, carriage and animal
+148. Tax on cart, carriage and animal.
+149. Rate of tax.
+150. Tax on whom leviable.
+151. Licence.
+152. Power of Corporation to compound for tax.
+153. Power to make regulations providing for the manner of imposition etc. of tax. G. Toll L.54. Levy of toll. H. Ferry(cid:9) •
+155. Provision in regard to ferry.
+CHAPTER X A. Payment and recovery of tax
+156. Manner of recovery of tax under this Act.
+157. Time and manner of payment of tax.
+158. Presentation of bill.
+159. Notice of demand and notice fee.
+160. Penalty in case of default of payment of tax.
+161. Recovery of tax.
+162. Distress.
+163. Disposal of distrained property and attachment and sale of recoverable property.
+164. Recovery of tax from person about to leave Corporation area.
+165. Recovery under Ben. Act III of 1913.
+166. Distraint not unlawful for want of form.
+167. Occupier to pay rent towards satisfaction of property tax.
+168. Recovery of tax from unauthorised occupier of land or building.
+169. Recovery of property tax on land and building or any other tax or charge when owner of land or premises is unknown or ownership is disputed.
+170. Tax not invalid for defect of form.
+171. Cancellation of irrecoverable dues. B. Recovery of property tax on lands and buildings by person primarily liable to pay such tax to Corporation
+172. Apportionment of property tax on lands and buildings by person primarily liable to pay such tax.
+173. Mode of recovery.
+174. Property tax on land and building to be first charge on premises.
+PART VI Civic SERVICES
+CHAPTER XI Water-supply and drainage A. General
+175. Definitions.
+PART III(cid:9) THE KOLKATA• GAZETTE, EXTRAQRDINARY, MAY 29, 2008(cid:9) The West Bengal Municipal Corporation Act, 2006. Section B. Functions in relation.to water-supply
+176. Duty of Corporation to supply water.
+177. Supply of unfiltered water.
+178. Water supply to huts or bustees.
+179. Water supply through hydrants, stand-posts or other conveniences. 180. Supply of water for domestic purpose not to include supply of water for certain other purpose.
+181. Power to supply water for non-domestic purpose.
+182. Supply of water to ship.
+183. Supply of water to areas adjacent to Corporation area.
+184. Presumption as to supply of water.
+185. Presumption as to washing of vehicles. C. Planning, construction, operation, maintenance and management of waterworks
+186. Proprietary rights of Corporation over subsoil water resource.
+187. Power of Corporation relating to waterworks.
+188. Commissioner to manage waterworks.
+189. Power of access to waterworks.
+190. Inspection of waterworks by person appointed by State Government.
+191. Purity of water for domestic purpose. ,D. Tube-well
+192. Prohibition regarding sinking of tube-well.
+193. Direction by Commissioner to sink tube-well in some cases.
+194. Commissioner to maintain a register of tube-well sunk in Corpofation area. E. Water-supply mains and connection to premises
+195. Power to lay mains.
+196. Power to lay. service mains etc.
+197. Provision for fire-hydrant.
+198. Power of Commissioner to allow connection of premises to service mains.
+199. Power of Commissioner to require separate supply-pipe.
+200. Stopcock.
+201. Water-pipe etc. not to be placed where water will be polluted.
+202. Supply-pipe to be kept in efficient repair. 203. Taking charge of supply-pipes and water-fittings by Commissioner and vesting thereof in Corporation.
+204. Municipal Water-supply, Sewerage and Drainage Code. F. Water meter
+205. Power of Corporation to establish block meter.
+206. Power of Commissioner to provide water meter.
+207. Presumption as to correctness of water meter.
+208. Prohibition of fraud on water meter.
+209. Payment for supply of water on the basis of readings shown by water meter.
+210. Exemption from payment of fee for supply of water. The West Bengal Municipal Corporation Act, 2006. Section G. General provisions regarding water-supply and uses of water supplied
+211. Presmises constructed or reconstructed after the commencement of this Act not to be occupied without arrangement for water-supply.
+212. Power to require water-supply to be taken.
+213. Power to close, or to restrict the use of water from, polluted sources of supply.
+214. Power to require filling up of well.
+215. Power of Corporation to require owner of premises to set up pump etc.
+216. Filtered water supplied for domestic purpose not to be used for non-domestic purpose.
+217. Use of unfiltered water.
+218. Prohibition of waste or misuse of water.
+219. Power to enter premises to detect waste or misuse of water.
+220. Power to cut off or turn off supply of water to premises.
+221. Joint and several liability of owner and occupier for offence in relation to water-supply. H. Drainage and sewerage
+222. Public drain and drain in, alongside, or under, public street to vest in Corporation.
+223. Drain etc. constructed, erected or set up in premises at charge of Municipal Fund, to vest in Corporation.
+224. Private street etc. not to be constructed over municipal drain without permission.
+225. Power of the Commissioner to levy fees for drainage and sewerage service. I. Drainage of premises
+226. Right of owner or occupier of premises to empty his house-drain into municipal drain.
+227. Connection with municipal drain not to be made except in conformity with section 226.
+228. House-drain, closed cesspool, etc.
+229. Grouping or combination of house-drains and enforcement of drainage in undrained premises.
+230. Municipal drain may communicate with public drain etc.
+231. Certain matters not to be passed on to municipal drain.
+232. Placing or carrying any pipe etc., over, under or across any immovable property.
+233. Placing and maintenance of aqueduct etc., over, under or across any immovable property.
+234. Map of underground utilities. J. Privies, urinals, and bathing and washing places
+235. Power of Corporation to provide and maintain public privies and urinals.
+236. Licence for public toilets and urinals.
+237. Conversion of service privies into sanitary toilets etc.
+238. Privy, urinal and other accommodation in premises for twenty or more labourers or workmen.
+239. Provisions for privy and urinal accommodation in premises intended for human habitation. K. Cesspools and other filth receptacles
+240. Position of cesspools.
+241. House drains etc. to be subject to survey and control of Corporation.
+242. Power of Corporation to grant licence to plumbers.
+243. Prevention of mosquito breeding.
+PART III}(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 29, 2008(cid:9) 9 The West Bengal Municipal Corporation Act, 2006. Section
+CHAPTER XII Streets and public places
+244. Vesting of public street in Corporation.
+245. Functions of Commissioner in respect of public street.
+246. Power of Corporation to make new public street etc.
+247. Power of Commissioner to remove or alter obstruction, encroachment or projection.
+248. Power of Commissioner to remove anything erected, deposited or hawked in contravention of the Act.
+249. Prohibition of tethering of animal and milking of cattle.
+250. Power to specify building line and street alignment.
+251. Power of Commissioner to authorise temporary construction on, or temporary closure of, part of public street.
+252. Rights of way for underground utilities.
+253. Closure of public street for parking purpose.
+254. Owner's obligation to make street while disposing of any land.
+255. Private street to be public street.
+256. Prohibition of making new street. Lighting
+257. Provision for lighting of public street, square, market and building.
+CHAPTER XIII Fire prevention and fire safety
+258. Arrangement for fire prevention and fire safety.
+PART VII
+CHAPTER XIV Buildings
+259. Definitions.
+260. Municipal Building Committee.
+261. Use of land for erection of new building.
+262. Application for sanction for erection or re-erection of building.
+263. Sanction or provisional sanction or refusal of sanction for erection of building.
+264. Validity and duration of permission for erection or construction of structure or building under West Ben. Act XXII of 1993 or West Ben. Act XLI of 1973.
+265. Commencement and completion of building vis-a-vis validity period of sanction.
+266. Order of demolition of building or stoppage of erection of building and appeal or execution of work.
+267. Prohibition on change of use of building.
+268. Power to order demolition of buildings, dangerous, ruinious or unfit for human habitation.
+269. Licensed Building Surveyor.
+270. Rules regulating use etc. of building.
+271. Power to regulate future construction of building in any particular street or locality.
+272. Power to prohibit change of authorised use of building.
+273. Licence to be obtained for use of premises for non-residential purpose.
+274. Power to prevent use of premises for specified purpose in particular area for reasons pf environment.
+275. Approval of building site and sanction of plan for erection of building. 10(cid:9) THE KOT,KATA GAZETTE,, EXTRAORDINARY,- MAY 29, 2008(cid:9) PART III The West Bengal Municipal; Corporation Act, 2006. Section
+276. Purpose of use of building and conditions of erection or re-erection of building.
+277. Sanction of building plan and permission to execute work.
+278. Sanction or permission to be deemed to have been granted in case of default in according sanction or permission.
+279. Notice to Commissioner before commencement of work.
+280. Grounds on which sanction may be refused.
+281. Period for completion of building or work..
+282. Completion certificate.
+283. Power to refuse sanction or to impose restrictions. etc. in case of buildinz at corner of street.
+284. Power to prevent the use of inflammable materials for building, etc. (cid:9) 285 Provisions of this chapter not to apply in certain cases of addition and alteration.
+286. Power of the Commissioner to cancel permission on the gr6und of metarial misrepresantation by appi Lint.
+287. Unauthorised construction.
+288. Power to stop excavation.
+289. Power to stop unauthorised construction.
+290. Power to require alteration of existing building.
+291. Maintenance of building.
+292. Premission for establishment of theatres, circuses, exhibitions and places of public amusement.
+293. Conditions for grant of permission.
+294. Power to fix lamps, brackets, etc. to the buildings.
+295. Construction of building in contravention of provisions of the Act or the rules made thereunder.
+CHAPTER XV Bustee
+296. Power to define and alter limits of bustee.
+297. Preparation of improvement scheme for bustee.
+298. Power to acquire the right of user in land or around bustee.
+299. Sanction of building plan for permanent construction etc. in a bustee.
+PART VIII
+CHAPTER XVI-Solid waste
+300. Collection, removal and disposal of soild waste.
+CHAPTER XVII Environmental precautions
+301. Procedure in the case of building deemed unfit for human habitation.
+302. Warehouse, godown, etc. not to be established without permission.
+303. Factory etc. not to be established etc. without permission of Commissioner.
+304. Eating-house etc. not to be kept without licence.
+305. Control of theatre, circus and place of public amusement.
+306. Power of Commissioner to stop use of premises when used without or otherwise than in conformity with terms of licence.
+CHAPTER XVIII Market and slaughterhouse
+307. Power to provide and maintain municipal inarket, slaughterhouse and stockyard.
+308. Power of Commissioner to grant licence for private market etc.
+309. Licence for trade or business of butcher and sale of meat etc. outside municipal market or private market.
+310. Levy of stallage rent and fee.
+PART III(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 29, 2008(cid:9) 11 The West Bengal Municipal Corporation Act, 2006. Section
+311. Depot for sale of essential commodities.
+312. Licence for hawking etc.
+313. Licence for sale of fish, poultry, etc.
+314. Power to seize food etc.
+315. Commercial projects of Corporation. Food and drug
+316. Registration of manufactory.
+317. Prohibition of adulteration in place where butter, ghee, etc. are manufactured_ or stored.
+318. Place of manufacture, preparation, etc. for sale of any drug or food to be open to inspection.
+319. Licence for keeping shop or place for retail sale of drug.
+320. Corporation to take measures for prevention and checking of dangerous disease.
+321. Obligation to give information about dangerous disease.
+CHAPTER XIX Restraint of infection
+322. Power of Commissioner to inspect places and to take measures to prevent spread of dangerous disease.
+323. Power of Commissioner to disinfect building, tank, pool or well.
+324. Measures to prevent spread of dangerous disease.
+CHAPTER XX Registration of births and deaths and disposal of the dead
+325. Registration of births and deaths.
+326. Information about birth.
+327. Information about finding new-born child.
+328. Information about death.
+329. Medical practitioner to certify cause of death.
+330. Duties of police in regard to unclaimed corpse.
+331. Sextons etc. not to bury etc. corpse.
+332. Registration of places for disposal of the dead.
+CHAPTER XXI Preparation of Draft Development Plan
+333. Preparation of Draft Development Plan.
+334. Financial statement in regard to Draft Development Plan.
+335. Modification of Draft Development Plan.
+336. Annual Development Plan. The West Bengal Municipal Corporation Act, 2006.
+CHAPTER XXII Corporation in hill areas A. Special provisions Section
+337. Application of the Act to Corporation in hill areas.
+338. Extension of definitions of "drain" and "masonry building".
+339. Definitions. B. Roads
+340. Absolute closing of public road.
+341. Power to close private road.
+342. Power to close temporarily public road or part of public road for repair or other purpose.
+343. Control over private road and bridge.
+344. Control over construction or alteration of private road.
+345. Reconstruction etc. of private road.
+346. Providing waterway on private road or enlargement of waterway on private road.
+347. Rules as to construction etc. of private road etc.
+348. Removal of obstruction on public road or private road or drain-. C Drains
+349. Control over construction, or alteration, of private drain.
+350. Reconstruction, repair, etc. of private drain, roof-gutter, etc.
+351. Power to require owner of land or building to provide drain.
+352. Combination of drainage of land or building belonging to different owners. D. Safety of hillside etc.
+353. Building etc. threatening stability or security of hillside or bank or immovable property thereon.
+354. Safety of building threatened by hillside or bank.
+355. Construction etc. of revetment etc. on, or turfing or sloping of, private land.
+356. Execution of work in combination.
+357. Construction, re-construction, 'etc. of revetment, retaining wall, etc. on private land.
+358. Rules of construction etc. of revetment etc. E. Control over occupation of building
+359. Prohibition of occupation of unsafe or insanitary building. F. Regulations
+360. Power of Corporation to make regulations for hill areas.
+CHAPTER XXIII Rules and regulations
+361. Power to make rules.
+362. Power of Corporation to make regulations.
+PART III(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 29, 2008(cid:9) 13 The West Bengal Municipal Corporation Act, 2006. Section
+363. Penalty for breach of regulations.
+364. Power of State Government to cancel or to modify regulations.
+365. Power to amend Schedule.
+CHAPTER XXIV Delegation, co-ordination and control
+366. Delegation of power by the State Government.
+367. Supervision by Director of Local Bodies.
+368. Power of State Government to call for document, return or information from Commissioner or any officer of Corporation.
+369. Inspection of works or institution constructed or maintained by Corporation, or register, book, etc. of Corporation, by officers of State Government.
+370. Power of State Government to annul proceedings etc. of Corporation or to prohibit passing of order etc. by Corporation.
+371. Directions by the State Government.
+372. Power of State Government to require Corporation to perform its duty in case of default.
+373. Special provision in case of prohibitory order of court.
+374. Co-ordination of planning and development.
+375. Meeting of citizens within the jurisdiction of Borough Committee.
+376. Members, and officers and other employees to be public servants.
+377. Power of State Government to direct officers and other employees of State Government to work under Corporation.
+378. Power of State Government to require Corporation to avail of services of Municipal Engineering Directorate etc.
+379. Corporation to participate in training and research programmes of Institute of Local Government and Urban Studies.
+380. Financial and technical help to Corporation by Hill Council in hill areas.
+381. Appointment of officer of State Government for Corporation to provide support service to Corporation.
+382. Dispute.
+383. Savings as to certain suits and proceedings.
+CHAPTER XXV Miscellaneous provisions
+384. Penalties.
+385. Acquisition of property.
+386. Inventory of property.
+387. Disposal of property.
+388. Entry and inspection.
+389. Police-officers to assist the Corporation, Commissioner, etc.
+390. Removal of difficulty.
+391. Notice etc. to fix time.
+392. Signature on notice etc. to be stamped.
+393. Notice etc. to be served or issued by officer or other employee of Corporation or by any person authorised by Commissioner.
+394. Service of notice etc.
+395. Cognizance of offences.
+396. Limitation of time for prosecution.
+397. Admissibility of document or entry as evidence.
+398. Councillors and Commissioner of Corporation to be public servants. The West Bengal Municipal Corporation Act, 2006. Section
+399. Occupier to carry out work in "place of owner.
+400. Prohibition of nuisance.
+401. Power of Commissioner to remove dangerous building etc.
+402. Heritage Conservation Committee.
+
 ## Provision 403
 
 403. Cessation of application of West Ben. Act XLI of 1973, West Ben. Act XXII of 1993, West Ben. Act XXX of 1990, West Ben. Act XXXI of 1990, West Ben. Act XXXII of 1990, and West Ben. Act LIII of 1994. Schedule—I. Parts of plant or of combination of plant and machinery not to be excluded in determining the annual value of a holding comprising land and building. Schedule—II. Professions, trades and callings. Schedule—III. Rate of tax on advertisement. Schedule—IV. Purposes for which premises may not be used without licence. Schedule—V. Penalties. III(cid:9) THE KOLKATA GAZETtE, EXTRAORDINARY, MAY 29, 2008(cid:9) 15 West Bengal Act XXXIX of 2006
@@ -1266,12 +1698,6 @@ Provided further that in respect of any building or execution of any work, if su
 (6) The Mayor-in-Council may refer any other matter, included in this chapter, to the Committee for its scrutiny and recommendation.
 (7) The Mayor-in-Council may consider the recommendations of the Committee and, the case of any modification, alteration or cancellation of the same, may record the reasons thereof in writing.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-architects-act-1a20e46a09-c414cea710ce#Provision 3]]
-- [[Statutes/west-bengal/1950-west-bengal-the-west-bengal-fire-services-act-935cca6139-732b1dfe603f]]
-- [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818]]
-
 ## Provision 261
 
 261. Use of land for erection of new building.—No person shall use any piece of land as a site for erection of a new building except in accordance with the provisions of this Act and the rules and the regulations made thereunder in relation to such use of land and erection of building.
@@ -1532,10 +1958,6 @@ PART III(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, MAY 29, 2008(cid:9) (Part Vi
 (h) scheme for control of pollution relating to water, soil, air, noise and odour;
 (i) scheme for acquisition of land for the purpose of ensuring that the benefit of development activities are reaped by the public institutions for community-welfare and not by private individuals for speculative grains.
 (3) If the preceding Draft Development Plan has not been fully implemented, a statement shall be annexed with the Draft Development Plan, showing the quantum of work not implemented and the reason of such non-implementation.
-
-**Citation candidates**
-
-- [[Provisions/central/1969-the-registration-of-births-and-deaths-act-ccd88b4dae-052e28dde46b#Provision 13]]
 
 ## Provision 334
 

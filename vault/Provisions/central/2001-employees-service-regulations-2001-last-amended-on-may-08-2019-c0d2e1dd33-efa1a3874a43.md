@@ -386,7 +386,7 @@ Provided further that an employee may obtain a loan from a cooperative credit so
 
 **Citation candidates**
 
-- [[Provisions/central/2014-the-lokpal-and-lokayuktas-act-0bd9b50498-f9a20a9f5ef0#Provision 44]]
+- [[Provisions/additional/rules/central/b7b022ee63ea95ad-96a49dbc6ffe#Provision 2]]
 
 ## Provision 72
 
@@ -604,8 +604,4 @@ SCHEDULE {Refer Clause (b) and clause (d)of Sub Regulation (4) of Regulation (6)
 2. Reservations: a) Reservation, relaxation of age limit and other concessions required to be provided for candidates belonging to the Scheduled Caste, Scheduled Tribes, other backward classes, Ex-Service men and other special categories of persons shall be as applicable in terms of orders/guidelines etc. issued by the Central Government from time to time. b) In every selection committee constituted for the purpose of the recruitment, an officer of appropriate rank belonging to the Scheduled Caste or Scheduled Tribe may also be inducted as a member in case no member of selection committee belongs to Scheduled caste or Schedule Tribe.
 3. Advertisement of Vacancies: Vacancies in the Board to be filled by direct recruitment, not being campus recruitment shall be notified in the following manner: a) In relation to direct recruitment of posts except as specified in clause (b) below, it shall be notified by advertisement in atleast three leading daily national news papers, with a view to cover the maximum area of the country. b) In relation to such posts to which the law relating to employment exchanges is applicable, by notifying the concerned employment exchange with a request to nominate five candidates against each vacancy. In case, the candidates nominated by the employment exchange fail to satisfy the requirement of selection, the vacancies shall be filled subject to the provisions of the law applicable to such employment exchanges, by issuing advertisement as per Clause (a) above.
 4. Medical Fitness and Verification of Antecedents on initial appointment in the Board: a) A candidate, except in the case of appointments by deputation or by promotion, will be required to undergo medical tests as per prescribed standards to satisfy the appointing Authority of his medical fitness. b) The antecedents of a candidate, except in the case of appointments by deputation or by promotion, will be verified as per the prescribed procedure and the said verification shall be completed during the period of probation.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 13]]
 

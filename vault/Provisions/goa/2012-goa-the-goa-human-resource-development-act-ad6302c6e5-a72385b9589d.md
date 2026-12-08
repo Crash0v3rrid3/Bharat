@@ -262,10 +262,6 @@ Provided that, consultation with the Corporation shall not be necessary on the f
 
 34. Directors, officers and staff of Corporation to be public servants.— All directors, officers and servants of the Corporation shall, when acting or purporting to act in pursuance of any of the provisions of this Act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 35
 
 35. Power to remove doubts and difficulties.— (1) If any doubt or difficulty arises in giving effect to the provisions of this Act, the Government may, by order published in the Official Gazette, make provisions or give such direction not inconsistent with the express provisions of this Act, as may appear to it to be necessary or expedient for the removal of the doubt or difficulty:

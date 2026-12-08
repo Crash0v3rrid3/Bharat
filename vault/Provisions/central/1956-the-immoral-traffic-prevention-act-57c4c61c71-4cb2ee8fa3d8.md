@@ -102,10 +102,6 @@ Explanation.—For the purposes of this sub-section, “hotel” shall have the 
 (4) Where a notification is issued under sub-section (3) in respect of any area or areas, the State Government shall define the limits of such area or areas in the notification with reasonable certainty.
 (5) No such notification shall be issued so as to have effect from a date earlier than the expiry of a period of ninety days after the date on which it is issued.
 
-**Citation candidates**
-
-- [[Provisions/central/1980-the-hotel-receipts-tax-act-232edef996-4e0efa519360#Provision 2]]
-
 ## Provision 8
 
 8. Seducing or soliciting for purpose of prostitution.—Whoever, in any public place or within sight of, and in such manner as to be seen or heard from any public place, whether from within any building or house or not—

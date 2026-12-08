@@ -317,10 +317,6 @@ Provided that, the State Government may, by notification in the Official Gazette
 (iv) the Indian Medical Council Act, 1956.
 (2) No person other than a practitioner registered under any of the laws specified in sub-section (1) shall be qualified to give evidence at any inquest or in any Court of law as an expert under section 45 of the Indian Evidence Act 1872 on any matter relating to medicine, surgery or midwifery.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 32
 
 32. Conferring, granting or issuing colourable imitations of degrees, diplomas or licences to be an offence.—(1) Save as otherwise expressly provided in any special law for the time being in force, no person other than-

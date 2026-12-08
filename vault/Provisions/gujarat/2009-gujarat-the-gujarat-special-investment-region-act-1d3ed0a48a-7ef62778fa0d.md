@@ -54,7 +54,6 @@ PART IV GUJARAT GOVERNMENT GAZETTE. EX., 3-3-09 3-5
 
 **Citation candidates**
 
-- [[Statutes/gujarat/1993-gujarat-the-gujarat-panchayats-act-8f817a3d37-581242e994f3]]
 - [[Statutes/gujarat/1999-gujarat-the-gujarat-infrastructure-development-act-8c75f82f01-36cd2ab49025]]
 
 ## Provision 7

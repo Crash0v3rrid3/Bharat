@@ -114,10 +114,6 @@ Illustration
 (b) where he makes a contract with a person whose mental capacity is temporarily or permanently affected by reason of age, illness, or mental or bodily distress.
 (3) Where a person who is in a position to dominate the will of another, enters into a contract with him, and the transaction appears, on the face of it or on the evidence adduced, to be unconscionable, the burden of proving that such contract was not induced by undue influence shall lie upon the person in a position to dominate the will of the other. Nothing in this sub-section shall affect the provisions of section 111 of the Indian Evidence Act, 1872 (1 of 1872).
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 111]]
-
 ## Provision 17
 
 17. “Fraud” defined.—“Fraud” means and includes any of the following acts committed by a party to a contract, or with his connivance, or by his agent, with intent to deceive another party thereto of his agent, or to induce him to enter into the contract:—
@@ -236,11 +232,6 @@ Explanation.—(i) In Exception 3, the expression “bank” means—
 (f) “a Co-operative Bank” as defined in clause (cci) of section 5 of the Banking Regulation Act, 1949(10 of 1949);
 (g) “a multi-State co-operative bank” as defined in clause (cciiia) of section 5 of the Banking Regulation Act, 1949(10 of 1949); and
 (ii) In Exception 3, the expression “a financial institution” means any public financial institution within the meaning of section 4A of the Companies Act, 1956(1 of 1956).
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
 
 ## Provision 29
 

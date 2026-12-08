@@ -39,8 +39,14 @@ Provided that the nominated authority may enter into and inspect any building or
 (2) The nominated authority shall be provided with all possible assistance by the owner or occupier, as the case may be, -of the building or premises for carrying out the inspection under sub-section (1).
 (3) When any building or premises used as a human dwelling is entered under sub-section
 (1) due regard shall be paid to the social and religious sentiments of the occupiers; and before any apartment in the actual occupancy of any woman, who according to the custon does not appear in public, is entered under sub-section (1), notice shall be given to her that she is at liberty to withdraw and every reasonable facility shall be afforded to her for withdrawing.
+
+## Provision 4
+
 4. Measures for prevention and fire safety.-(1) The nominated authority shall, after the completion of the inspection of the building or premises under Section 3, record its views on the deviations from or the contraventions of, the building bye-laws with regard to the fire prevention and fire safety measures and inadequacy of such measures provided therein with reference to the height of the building or the nature of activities carried on in such building or premises and issue a notice to the owner or occupier of such building or premises directing him to undertake such measures as may be specified in the notice.
 (2) The nominated authority shall also give a report of any inspection made by it under Section 3 to the District Magistrate.
+
+## Provision 5
+
 5. Power to seal buildings or premises.-(1) Where on receipt of a report from the nominated authority under sub-section (2) of Section 4, it appears to the District Magistrate that the condition of any building or premises is dangerous to life of property, he shall without prejudice to any action taken under Section 8 by order, require the person in possession or occupation of such building or premises to remove themselves from such building or premises forthwith.
 (2) If an order made by the District Magistrate under sub-section (1) is not complied with, the District Magistrate may direct any Police Officer having such jurisdiction in the area to remove such persons from the building or premises and such officer shall comply with such directions.
 (3) After the removal of the persons under sub-section (1) or sub-section (2), as the case may be, the District Magistrate shall seal the building or premises.
@@ -97,10 +103,6 @@ Explanation.—For the purposes of this section,
 
 16. Officer to be public servant.—Every Officer acting under the provisions of this Act, shall be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code, 1860 (Act No. 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 17
 
 17. Power to make rules.—1) The State Government may, by notification, make rules for carrying out the provisions of this Act.
@@ -109,6 +111,9 @@ Explanation.—For the purposes of this section,
 (b) the minimum standards for the fire prevention and fire safety measures;
 (c) the form in which an appeal shall be made and the fees that shall accompany such appeal under sub-section (2) of Section 9;
 (d) any other matter which is required to be or may be, provided by rules.
+
+## Provision 18
+
 18. Repeal and saving.-(1) The Uttar Pradesh Fire Prevention and Fire Safety Ordinance, 2005 (U. P. Ordinance No. 5 of 2005) is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the provisions of the Ordinance referred to in sub-section (1) shall be deemed to have been done or taken under this Act, as if the provisions of this Act were in force at all material times.
 

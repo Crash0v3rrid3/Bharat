@@ -176,10 +176,6 @@ Provided that no member shall be removed under sub-section
 29. Members, officers and employees to be public servants. Power to remove difficulties.—All members, officers and employees of the Aayog shall be deemed while acting or purporting to act in pursuance of any provisions of this Act to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 30. If any difficulty arises in giving effect to the provisions of this Act, the Government may, by order do anything not inconsistent with such provision which appears to it to be necessary or expedient for the purpose of removing the difficulty.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 31
 
 31. Protection of action taken in good faith. Power to make rules.—No suit, prosecution or other legal proceedings shall lie against any member, officer or employee of the Aayog for anything which is in good faith done or intended to be done under this Act.

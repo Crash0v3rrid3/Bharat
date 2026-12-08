@@ -604,10 +604,6 @@ Provided further that the Commissioner may notify the website in which the parti
 (5) Provisions of sub-sections (3), (7), (8), (9) and (10) of section 48 shall mutatis mutandis apply to such detention of goods as they apply to goods seized under that section.
 (6) Notwithstanding anything contained in sections 50 and this section, the State Government may, in public interest and for sufficient reasons, relax the requirement of furnishing of declaration or certificate referred to in aforesaid sections to such extent as it may notify.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-
 ## Provision 52
 
 52. Provisions for goods passing through the state Provisions for goods passing.—When a vehicle coming from any place outside the state and bound for any other place outside the state, and carrying goods referred to in sub-section (1) of section 50,passes through the state, the driver or other person in charge of such vehicle shall carry such documents as may be prescribed failing which it shall be presumed that the goods carried thereby are meant for sale within the State by the owner or person in charge of the vehicle;
@@ -1001,11 +997,6 @@ SCHEDULE-II (See clause (a) of sub -section-(1) of section-4 of the Uttar Prades
 73. Lignite.
 74. Lime, lime stone, dolomite & other white washing materials not elsewhere mentioned in any other schedule
 75. Linear alkyl benzene, L.A.B. Sulphonic Acid, Alfa Olefin Sulphonate.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 76
 

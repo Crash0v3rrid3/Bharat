@@ -11,6 +11,35 @@ Original: [[Statutes/punjab/2006-punjab-the-saw-mills-rules-de3da05326-e701aeb62
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) These rules may be called The Punjab Regulation of Wood Based Industries Rules, 2019.
+(2) They shall extend to the whole of the State of Punjab.
+(3) They shall come into force on and with effect from the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.-(1) In these rules, unless the context otherwise requires,
+(a) 'Act' means the Indian Forest Act, 1927 (Central Act No. 16 of 1927); PUNJAB GOVT. GAZ., DECEMBER 13, 2019 (AGHN 22, 1941 SAKA)
+(b) 'Charcoal' means a form of carbon derived from incomplete combustion of wood derived from a tree;
+(c) 'Divisional Forest Officer' means the incharge of any of the Territorial Forest Divisions;
+(d) 'Form' means the Form appended to these rules;
+(e) 'Industrial Estate/Park' means an Industrial area or Estate or Park set up by the Government or Private Agency for establishment or promotion of Industries after seeking approval of its layout plan from the competent authority;
+(f) 'License' means the license issued to wood based units under these rules;
+(g) 'Principal Chief Conservator of Forests' means a Forest officer of the rank of Principal Chief Conservator of Forests (Head of Forest Force) in the State;
+(h) 'Primary units' include units which use or store unprocessed wood such as saw mills, peelers, chipping units (having drum chipper which can process round logs) and shall also include the units which are categorised as primary units by the State Level Committee from time to time;
+(i) 'Registration' means the registration of wood based units under these rules;
+(j) 'Round log' means a piece of wood in its natural form, having mid girth of thirty centimetres or more over bark and it will include such round log even after its bark has been removed or its surface has been dressed;
+(k) 'Saw Mill' means plants and machinery in a fixed structure or enclosure and the premises in which or in any part thereof, for conversion of round logs into sawn timber;
+(l) 'Sawn Timber' means beams, scantlings, planks, battons and such other products obtained from sawing of a round log but does not include finished products;
+(m) 'Secondary units' meansthose units which take wood from primary units for further storage and processing such as mills that produce PUNJAB GOVT. GAZ., DECEMBER 13, 2019 671 (AGHN 22, 1941 SAKA) Medium Density Fibreboard, Particle Board, Block Board, Paper Pulp, Rayon, plywood pasting units without peeling, Katha Bhatties using boilers conforming to Indian Boiler Regulations (IBR) etc. and shall also include the units which are categorised as secondary units by the State Level Committee from time to time;
+(n) 'State Government' means, the Government of the State of Punjab in the Department of Forests and Wildlife Preservation;
+(o) 'State Level Committee (SLC)' means a Committee constituted underrule 3 of these rules;
+(p) 'Veneer Mill’ means plants and machinery and the premises in which or in any part thereof, conversion into required size, slicing, peeling, fashioning of round logs is undertaken;
+(q) 'Wood Based Industry' also referred to as WBI means any industry, which processes wood as its raw material (Sawmills/veneer units/ plywood units/ pulp units/katha units/charcoal making unit/transit depots/timber depots/furniture or any other type of wood based units converting round logs); and
+(r) 'Year' means a financial year.
+(2) The words and expressions used but not defined in these rules but defined in the Act or the relevant local Forest Act as applicable in the State of Punjab and the rules framed thereunder, shall have the meaning assigned to them in such Act or rules.
+
 ## Provision 4
 
 4. Section 76.—Powers and functions of the State Level Committee.- Following shall be the powers and functions of the State Level Committee, namely:-
@@ -132,6 +161,9 @@ Provided that in case it is extended, not more than three months' extension shal
 ## Provision 18
 
 18. Section 32.—Rules not to apply in certain cases.-Nothing contained in these rules shall apply to the ordinary operations of domestic carpentry, furniture units, wooden toy and handicraft making units and firewood depots, PUNJAB GOVT. GAZ., DECEMBER 13, 2019 683 (AGHN 22, 1941 SAKA) which do not use or have the facility for sawing, converting, cutting and processing round log.
+
+## Provision 19
+
 19. Repeal and savings.-The Punjab Regulation of Saw Mills, Veneer and Plywood Industries Rules, 2006, are hereby repealed:
 Provided that any order issued or any action taken under the rules, so repealed, shall be deemed to have been issued or taken under the corresponding provisions of these rules. 684 PUNJAB GOVT. GAZ., DECEMBER 13, 2019 (AGHN 22, 1941 SAKA)
 FORM - I (See rule 8) Photograph of applicant To The Divisional Forest Officer, ………………………………………. ………………………………………. Sub: Application to issue License to establish/renew/expand/operate theWood Based Industries.

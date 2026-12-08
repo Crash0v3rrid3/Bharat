@@ -11,6 +11,21 @@ Original: [[Statutes/jharkhand/2002-jharkhand-the-jharkhand-khadi-and-village-in
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.-(1) This Act may be called the Jharkhand Khadi and Village Industries Act, 1956. (2.) It extends to the whole of the State of Jharkhand.
+(3). It shall come into force on such date as as the State Government may, by notification in the Official Gazette, appoint.
+2. Definition- In this Act, unless there is anything repugnant in the subject or context, -
+(a) “Board” means the Jharkhand State Khadi and Village Industries Board established under Section 3;
+(b) “Chairman” means the Chairman of the Board appointed under Section 4 of the Act;
+(c) “Chief Executive Officer” means the Chief Executive Officer of the Board appointed under Section 4 of the Act;
+(d) “Commission” means the Khadi and Village Industries Commission established under Section 4 of the Khadi and village Industries Commission Act, 1956 (61 of 1956);
+(e) “Financial Adviser” means the Financial Adviser to the Board appointed under Section 4 of the Act’
+(f) “Khadi” means any cloth woven on handlooms in India form cotton, silk or woolen yarn handspun in India, or form a mixture of any two or all of the yarns;
+(g) “prescribed” means prescribed by rules made under this Act; and
+(h) (i) “Village Industries” means all or any of the industries specified in the schedule of this Act, and shall include such other industry as the State Government may, by notification in the Official Gazette, specify in this behalf;
+(ii) any other industry specified in the Schedule to the Khadi and Village Industries Commission Act, 1956 (61 of 1956). Jharkhand Local Acts Chapter II Establishment, Constitution and Dissolution of the Board
+
 ## Provision 3
 
 3. Establishment of the Board. – (1) As soon as may be after the coming into force of this Act, there shall be established, for the purpose of this Act by the State Government of Board to be Called the Jharkhand State Khadi and Village Industries Board.
@@ -69,10 +84,22 @@ Provided further that the provisions of clauses (a) and (b) of this section shal
 (2) No order of removal under sub-section (1) shall be made, unless the member concerned has been given an opportunity to submit his explanation to State Government:
 Provided that a member may be suspended by the State Government pending an inquiry against him.
 (3) A member who has been removed under clause (c) of (f) of sub-section (1) shall not be eligible for appointment to the Board as member or in any other capacity.”+
+
+## Provision 8
+
 8. Filling of casual vacancies.- If any of the non-official members of the Board is unable, by reason of his death, resignation, removal or otherwise, to complete his full term of office, the vacancy so caused shall be filled by the appointment of another person and such person shall remain member for the unexpired portion of the term for which the member, in whose place such person as appointed, would otherwise have continued in office.
+
+## Provision 9
+
 9. Validity of Proceedings.- No act or proceedings of the Board Shall be deemed to be invalid only by reason the existence of a vacancy in the Board or any defect or irregularity in the appointment of member or the constitution of the Board.
+
+## Provision 10
+
 10. Appointment of members of staff of Board and conditions of their service.-(1) The Board may subject to the approval of the State Government, appoint such number of officers and servants as it may consider necessary.
 (2) The remuneration, allowances and other conditions of service of the officers and servants of the Board shall be such as may be determined by regulations made by the Board.
+
+## Provision 11
+
 11. Constitution of the Advisory Council.- (1) To advice and assist the Board in the discharge of the functions under this Act, the State Government may, by notification in the Official Gazette, constitute an Advisory Council to be called the JharkhandKhadi and Village Industries Advisory Council consisting of the Chairman and besides the members of the Board, such number of other members, not exceeding twenty-one as are, in the opinion of the State Government, interested in the development of Khadi and Village Industries.
 (2) The Chairman of the Board Shall be the Chairman of the Advisory Council.
 (3) The terms of office of the other members of the Advisory Council Shall be three years form the date of publication of their names in the Official Gazette.
@@ -84,6 +111,9 @@ Provided that the President of the Board may also be the Chairman of the Advisor
 Provided that the State Government may, if it thinks expedient, dissolve, at any time, the Advisory Council or accept the resignation of any member of the Advisory Council or direct that any person shall cease to be a member thereof; and any such action of the State Government shall not be questioned in any Court.
 (3) The business of the Advisory Council shall be conducted in such manner as may be prescribed.
 (4) The non-official members of the Advisory Council shall be paid such allowances from the funds of the Board as may be prescribed.”+
+
+## Provision 12
+
 12. Conduct of business of the Board.- (1) The Board shall have its Head Office at Ranchi and subordinate offices at such other places as the State Government may be notification determine.
 (2) (i) The Board shall meet at such time and place and every meeting of the Board shall be summoned in such manner as may be determined by regulations made by the Board:
 Provided that the Chairman whenever he thinks fit may call special meetings.
@@ -92,6 +122,9 @@ Provided that the Chairman whenever he thinks fit may call special meetings.
 (4) The minutes of the proceedings of every meeting shall be recorded in a book to be provided for the purpose.
 (5) A copy of the minutes of the proceedings of every meeting shall be forth with forwarded to the State Government or to such authority as the State Government may direct. Ed.- Prior to Substitution by Act 11 of 1982, sub-secs. (1) and (2) of S. 8 read as follows: *“(1) The Board shall have an office at Patna or at such other place as the State Government may, in consultation with the Board, by notification, determine and shall meet at such time and place; and every meeting of the Board shall be summoned in such manner, as may be determined by Regulations made be the Board:
 Provided that the President may, whenever he thinks fit, can call special meetings.”+ *“(2) Every meeting shall be presided over by the President, and in his absence the members present shall elect one of their member to preside at the meeting.”+
+
+## Provision 13
+
 13. Dissolution of the Board.- (1) If at any time the State Government is satisfied that-
 (a) the Board has, without reasonable cause or excuse, made default in the performance of its duties or the discharge of its functions, imposed by or under this Act, or exceeded or abused its powers, or
 (b) circumstances have so arisen that the Board is rendered unable or may be rendered unable to discharge its functions under this Act, or
@@ -103,6 +136,9 @@ Provided that the President may, whenever he thinks fit, can call special meetin
 (b) circumstances have so arisen that the Board is rendered unable or may be rendered unable to discharge its functions under this Act, or
 (c) (c) it is otherwise expedient or necessary to dissolve the Board, the State Government may, by notification in the Official Gazette, dissolve the Board and declare that the duties, powers and functions of the Board shall, during the period of dissolution, be performed, exercised and discharged by such person or authority, as may be specified in the notification.
 (2) The State Government may reconstitute the Board in accordance with the provisions of Section 4. 13 A.Effect of the dissolution of the Board. – On the Board ceasing to exist by dissolution under Section 13; Jharkhand Local Acts Chapter III Functions and powers of the Board
+
+## Provision 14
+
 14. Functions of Board.- (1) It shall be the duty of the Board to organize, develop and regulate khadi and village industries and perform such other functions as the State Government may prescribe form time to time.
 (2) Without prejudice to the generality of the provisions of sub-section (1), the Board shall, in particular, discharge and perform all or any of the following duties and functions, namely:-
 (a) to start, encourage, assist and carry on khadi and village industries;
@@ -119,6 +155,9 @@ Provided that the President may, whenever he thinks fit, can call special meetin
 (j) to maintain or assist in the maintenance of institutions for the development of khadi or village industries; and
 (k) to discharge such other duties and to perform such other functions as the State Government may direct for the purpose of carrying out the objects of this Act.
 (3) The Board shall ordinarily consult the Advisory Council constituted under Section 11 with respect to the discharge of its functions under this Act. Bihar Khadi and Village Industries Act, 1956 Ed.- Prior to Substitution by Act 11 of 1982, sub-secs. (2)(b) of S. 14 read as follows: "(b) to help the people by providing them with work in their homes and to give them monetary help;”+ Comments & Case-Law Persons appointed by the BRKGB under different “KhadiBhawans” for discharging its functions u/s 14 are employees of the Board. Although funds are provided by the State on requisition by the Board u/s 16 and 24, payment of salary and retrial benefits is responsibility of the Board. It cannot delay payment of such legal dues on the ground of non-availability of funds. Board was directed to send fresh requisition of additional funds and pay post retiral dues on receipt of funds from the State Government. (Mohan Prasad Singh vs. State of Bihar, 2000(2) PJLJR 185) Tripti Narayan Singh vs. B.R.K.G.B. 2000(2) PLJR 185.
+
+## Provision 15
+
 15. General powers of Board.- The Board shall, for the purposed of carrying out its functions under this Act, have the following powers, namely:-
 (i) to acquire and hold such movable and immovable property as it deems necessary and to lease, sell or otherwise transfer any such property:
 Provided that in the case of immovable property such power shall be exercised with the previous sanction of the State Government;

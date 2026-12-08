@@ -42,10 +42,6 @@ Provided that no duty shall be leviable on the units of energy consumed by the G
 4. Payment of duty.— (1) Every consumer shall pay the duty to the Government at such time and in such manner as may be prescribed.
 (2) Where any person fails or neglects to pay the duty, at the time and in the manner as prescribed, the Department may, without prejudice to its right to recover the amount under section 6, deduct such amount of duty from the amount, if any, deposited by the consumer with the Department and if such amount cannot be realized then, after giving not less than fifteen clear days’ notice in writing to such person, cut off the supply of energy to such person; and the Department may, for that purpose, exercise the powers conferred on a licensee by sub-section (1) of section 56 of the Electricity Act, 2003 (Central Act 36 of 2003), for recovery of duty from such person.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 56]]
-
 ## Provision 5
 
 5. Crediting proceeds of duty.— The proceeds of the duty collected under section 3 of this Act shall be credited to the Government treasury and shall be utilised by the Department to create infrastructure for, and maintain, public lighting and to settle the bills towards the energy consumed for the public lighting, in the State of Goa.

@@ -148,10 +148,6 @@ CHAPTER III Entitlement to Legal Services
 LEGAL SERVICES AUTHORITIES ACT, within the meaning of clause (g) of section 2 of the Mental Health Act, 1987; or
 (h) in receipt of annual income less than rupees nine thousand or such other higher amount as may be prescribed by the Government, if the case is before a court other than the Supreme Court, and less than rupees twelve thousand or such other higher amount as may be prescribed by the Government, if the case is before the Supreme Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-immoral-traffic-prevention-act-57c4c61c71-4cb2ee8fa3d8#Provision 2]]
-
 ## Provision 13
 
 13. Entitlement to legal services. ––(1) Persons who satisfy all or any of the criteria specified in section 12 shall be entitled to receive legal service provided that the concerned Authority is satisfied that such person has a prima facie case to prosecute or to defend.

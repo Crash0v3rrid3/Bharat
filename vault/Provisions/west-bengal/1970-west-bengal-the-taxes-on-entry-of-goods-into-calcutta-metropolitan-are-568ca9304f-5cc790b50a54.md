@@ -140,6 +140,12 @@ THE SCHEDULE (See sections 2 and 6) (cid:9) (cid:9) Serial No. Spe'effied goods.
 1. Coffee, coffee seeds 2 paise per kilogram.
 2. Dates, dry.. 75 paise per 50 kilograms.
 
+## Provision 10
+
+10. Wines, spirits, beer 7 per cent. ad valorem. Glass 11.-Animals
+11. Buffaloes, cows, horses, oxen, calves Its.2 per head (56 pais° per hetet for calves).
+12. Goats, lamhS, Sheep, kids of goats, lambs or sheep 25 raise per hsad.
+
 ## Provision 13
 
 13. Pigs(cid:9) • •(cid:9) t'16 poise pat head. (6(cid:9) The Taxes on Entry of Goods into Calcutta Metropolitan Area Act, 1970. (cid:9) Serial No. Specified goods.(cid:9) Rate of tax. (cid:9) 1 2 CLASS M.—Articles for industrial use and articles used for fuel, lighting, washing and polishing .41.--Articles for industrial use and articles used for fuel
@@ -182,6 +188,9 @@ Provided that nothing hereinbefore -contained shall include kerosene and crude o
 42. (a) Timber, ballies, cane(cid:9).. 5 per cent. ad valorem
 (b) Doors, frames, furniture, pegs, staircases, windows, other articles made of timber, ballies, cane(cid:9) • •(cid:9)..(cid:9).(cid:9)..(cid:9) • • Do.
 (c) Sandalwood, articles made of such wood(cid:9).. Do. Yellow earth, earth of any other kind except
+
+## Provision 43
+
 43. 7 paise per 50 kilograms.-red earth.. of personal use, household goods, perfumes and toilet requisites A. Articles of personal use
 44. (a) Beads of all sorts..(cid:9).. • • 2 per cent. ad valorem. Do.
 (b) Broaches, hairpins, garters, suspenders Do.

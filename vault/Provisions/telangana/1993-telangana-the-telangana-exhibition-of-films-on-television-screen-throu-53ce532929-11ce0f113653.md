@@ -101,19 +101,11 @@ Provided that no direction issued under this section shall require any licensee 
 (2) Every person keeping a Video library licensed under this Act shall, in respect of each film in the possession, produce when demanded by any officer of and above the rank of Sub-Inspector of Police in this behalf a letter of the copyright of the cinematograph film under section 17 of the Copyright Act, 1957 and in case such copyright has been assigned under section 18 of the said Act, from the assignee of such copyright.
 (3) Every person licensed under the Act, either to sell or to record recorded video cassettes or VCDs or DVDs shall in respect of each recorded video cassette or VCDs or DVDs in his possession, produce when demanded by any Officer of and above the rank of Sub-Inspector of Police in this behalf a letter of consent from the person who is the first owner of the copyright of the recorded video cassette under section 17 of the Copyright Act, 1957 and in case such copyright has been assigned under section 18 of the said Act, from the assignee of such copyright.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 17]]
-
 ## Provision 9
 
 9. Licensee to exhibit only certified films.—(1) No person licensed under the Act to exhibit films on television screen through video cassette recorders or V.C.Ds or D.V.Ds shall exhibit or permit to be exhibited, any film other than a film which has been certified as suitable for public exhibition by the authority constituted under section 3 of the Cinematograph Act, 1952 and which, when exhibited, displays the prescribed mark of that authority and has not been altered or tampered with in any way since such mark was affixed thereto.
 (2) No person licensed under this Act for keeping a video library shall sell, let on hire, distribute, exchange or put into circulation in any manner whatsoever any film other than a film which has been certified as specified in sub-section (1).
 (3) No person licensed under the Act, for selling recorded video cassettes or V.C.Ds or D.V.Ds shall sell, let on hire, distribute, exchange or put into circulation in any manner whatsoever any recorded video cassette or V.C.Ds or D.V.Ds containing a film which has not been certified as specified in sub-section (1).
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 3]]
 
 ## Provision 10
 
@@ -128,6 +120,10 @@ Provided that the Government or the licensing authority may review their own ord
 (2) If the licensing authority is satisfied either on a reference made to it in this behalf or otherwise, that,-
 (a) a licence granted under this Act has been obtained by misrepresentation or fraud as to an essential fact, or
 (b) the licensee has, without reasonable cause, failed to comply with any of the provisions of this Act, or of the rules made thereunder or any of the terms and conditions of the licence, then without prejudice to any other penalty to which the licensee may be liable under this Act, the licensing authority may, after giving the licensee an opportunity of, showing cause, revoke or suspend the licence, by an order in writing specifying the reasons therefor and communicate the same to the licensee.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-telangana/fe922d43d709e1f9-7fa00d4567f6]]
 
 ## Provision 12
 

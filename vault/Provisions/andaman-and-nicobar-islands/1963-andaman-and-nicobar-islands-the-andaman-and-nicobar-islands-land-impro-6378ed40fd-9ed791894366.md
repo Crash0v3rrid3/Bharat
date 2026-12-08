@@ -76,5 +76,8 @@ NOTIFICATION Port Blair, tlte th June, 1969 Jyautlta 22,. No. 69 69 F. 43-20 63-
 ANDAMAN
 AND NICOBAR
 GAZETTE af(il\:tl(OI ? g ll@rij? Published By Authority '""'""'V'V""'VV?.,..,,.""'--"""'J"V'V'\""'??V'V'tJ?vv? No. Port Blair, Wednesday, April 14, 1971/Chaitra 24, 1893. ?Ff cf? Acfi'Tffl S1!11iij '1 ir? au lf cfd-ij F-i 4: 1 t {1lf q)i ?,?Aim 14, 1971/? 24.. do 56/71/'iif• ?o 43-20/69/70-fil'11f(fIll)-arollllir tr I' ?R ? e·• C•srttf? l ? i M i " l ti ' l " J ' ' ' « N.... fl { T 'i U l J i? f j fo ? l l e • f i U. 9 f r ? 3 ' ' i i / l f 7 i ' ), 0 ff f l:? ? ?:- (1963 18 Q - ll. 9 'i ? T -1 2 r 9 m ) 70, ? ? t f l l I f f T iT f U ir ar?,t m ii T tU ? j ? ? ? ? ? ff i l i', l ? f o i ? T ? ?o ?a c ' 4 r 1 ! a 1 A l 1 l f f> f " u ) rT i 1 i ? l 1 {, lf \ lO f ' i R r " R - 1 ? 7 ? fR ' I', ' . ?, ? ?"r f.niml lmf'!(, "1i ? . ? mcl'Ulr,ffll!c ? m i/1J?mftir;r,q)i ?ZR . ? li T? m-m:. ?'Rf (if61f8l'Gl'illir) . ffl-fimrar, atGg fFJ ? f.,<t>)ifRlfrm?
+
+## Provision 7
+
 7. ? ffl"R, arvtirr.r ? f.Tit;TcI s T r? T mr-r "!fir?-ai?, arucirA (firT r.tlff'larRm??, m.. m?".- ? i1-'fiT3frn, ('11)lft'"'llf\?'ir ffiT ? ?t?-rrarl IR? !Riff am:? ?ffl !Ritr I ??... ?- ? '"1&', I Price: Rupee One and T,oe,. ty-five Paiae only.
 

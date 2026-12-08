@@ -43,10 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II.
 RIGHTS OF AGRICULTURISTS TO ALIENATE LAND IN FAVOUR OF BANKS.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 3
 
 3. Removal of restrictions on alienation of land by agriculturists in favour of banks.—Notwithstanding anything contained in any law for the time being in force or in any custom or usage having the force of law, restricting the right of an agriculturist to alienate his land or any of this interest therein, it shall be lawful for an agriculturist to mortgage, or create a charge on; his land or any interest therein, in favour of a bank for the purpose of obtaining financial assistance from that bank.
@@ -82,10 +78,6 @@ Explanation.—For the purposes of this section, the expression "term loan for d
 ## Provision 8
 
 8. Exemption from XVI of 1908. registration of charge or mortgage in favour of bank.—Notwithstanding anything contained in the Registration Act, 1908, it shall not be necessary to register a charge in respect of which a declaration has been made under sub-section (1)of section 5, or in respect of which a variation has been made under sub-section (2) of that section, or a mortgage executed by an agriculturist in favour of a bank and such charge, variation or mortgage shall have effect from the date it is created or made, provided that the bank sends within such time and in such manner as may be prescribed, a copy of the instrument whereby the charge, variation or mortgage is created or made to the Registering Officer within the local limits of whose jurisdiction the whole or any part of the property charged or mortgaged is situated, and such Registering Officer shall file a copy or copies, as the case may be, in his Book No. 1 prescribed under section 51 of the Registration Act, 1908.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
 
 ## Provision 9
 
@@ -126,6 +118,10 @@ Provided that no such land or interest herein shall be sought to be sold by publ
 ## Provision 14
 
 14. Guj. XXVII of Land not vesting 1961. in Government to be charged for unrecovered dues in certain cases.—Where by an order made by a Tribunal under section 21 of the Gujarat Agricultural Lands Ceiling Act, 1960, any portion of land on which mortgage or charge is created in favour of a bank is declared as surplus land and the amount of compensation apportioned to the bank under section 24 of that Act in respect of the mortgage or charge on the land declared as surplus is less than the amount due from the agriculturist on account of the financial assistance given to the agriculturist by the bank, then notwithstanding anything contained in any law for the time being in force, the balance of the amount due shall be a charge on the portion of the land which the agriculturist is entitled to hold under the order made under section 21 of that Act.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-gujarat/73af6144f2711458-a7c22a792f7d]]
 
 ## Provision 15
 
@@ -181,10 +177,6 @@ MISCELLLANEOUS
 ## Provision 25
 
 25. XXXII of Modified 1956. application of section 8 of Act XXXII of 1956.—Section 8 of the Hindu Minority and Guardianship Act, 1956, shall apply to mortgages in favour of a bank, subject to the modification that reference to the Court therein shall be construed as reference to the Collector or his nominee, and the appeal against the order of the Collector or his nominee shall lie to the State Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
 
 ## Provision 26
 

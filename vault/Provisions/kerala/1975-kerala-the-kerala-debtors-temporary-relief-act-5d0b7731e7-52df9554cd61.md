@@ -68,11 +68,6 @@ Explanation II.—For the purposes of this section, a suit in which a decree in 
 Provided that a suit or decree for possession of land shall not be deemed to be a suit for recovery of, or a decree in respect of, a debt by reason merely of mesne profits being also prayed for or included in such suit or decree
 Explanation llI.—Nothing in this section shall debar a decree-holder from enforcmg reliefs other than in respect of a debt, where the decree contains independent reliefs
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 55]]
-- [[Statutes/kerala/1964-kerala-the-kerala-land-reforms-act-5c14b77df3-649967aabc65]]
-
 ## Provision 4
 
 4. Presumption as to transfer of immovable property of debtor.—(1) Every transfer of imm0vable property made by a debtor entitled to the benefits of section 3, made during the period mentioned in that section shall, inany suit or other proceedings With respect to such transfer, be presumed, until the contrary is proved, to have been made With intent to defeat or delay the creditors of the transferor.

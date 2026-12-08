@@ -71,7 +71,3 @@ Provided that such surrender or withdrawal, as the case may be, shall take effec
 (2) No suit or legal proceedings shall lie against the Government, or the Commission, or the Institution Deemed to be University, or an Officer of the Institution Deemed to be University, or a member of the authority of the Institution Deemed to be University, in respect of anything done or purported or intended to be done in pursuance of any of these Regulations.
 21. Removal of Difficulty UGC reserves the right to remove difficulty/ies in the course of implementation of these regulations in consultation with the Government of India, Ministry of Human Resource Development.
 
-**Citation candidates**
-
-- [[Provisions/central/1860-the-societies-registration-act-d861cc6927-fc83e74ad38d#Provision 6]]
-

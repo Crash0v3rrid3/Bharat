@@ -256,7 +256,3 @@ Provided that section 6 of the Karnataka General Clauses Act 1899 ( Karnataka Ac
 NOTIFICATION (N. K. SRINIVASAMURTHY) .) cts, namely.-Amendments (Chronological) Sl. Act No. Sections Amended Remarks No. and Year 1 24 of 1964 - The Act has come into force from 8.1.1970 vide notification No. HD 8 PRH 66 dated
 31. 12.1969. 2 KAL Order, Title, Preamble, 1(1)(2)(3)(j)(i), 1973 4, 11(2),25, 32 Amendments (Section-wise) Sections No and Year of the Act Remarks Title, Preamble KAL Order, 1973 w.e.f. 01.11.1973 1(1)(2)(3)(j)(i) KAL Order, 1973 w.e.f. 01.11.1973 4 KAL Order, 1973 w.e.f. 01.11.1973 11(2) KAL Order, 1973 w.e.f. 01.11.1973 25 KAL Order, 1973 w.e.f. 01.11.1973 32 KAL Order, 1973 w.e.f. 01.11.1973
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-

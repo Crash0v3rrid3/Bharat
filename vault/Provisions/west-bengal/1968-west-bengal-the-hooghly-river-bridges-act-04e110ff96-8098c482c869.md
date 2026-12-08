@@ -16,10 +16,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. title a-.—(1) This Act may be called the Hooghly River Bridges Act, 1968.
 (2) It shall apply to the port of Calcutta as defined, from tion. 1 of. time to time, under section 5 of the Indian Ports Act, 1908.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 5]]
-
 ## Provision 2
 
 2. tions.—In this Act, unless the context otherwise rcquires,—

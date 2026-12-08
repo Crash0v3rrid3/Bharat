@@ -57,11 +57,6 @@ REGULATION OF ACCESS TO BIOLOGICAL RESOURCES
 (i) not incorporated or registered in India; or
 (ii) incorporated or registered in India under any law for the time being in force, which is controlled by a foreigner within the meaning of clause (27) of section 2 of the Companies Act, 2013 (18 of 2013).
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 4
 
 4. Results of research not to be transferred to certain persons without approval of National Biodiversity Authority.— No person or entity shall share or transfer any result of the research on any biological resource occurring in, or obtained or accessed from, India or traditional knowledge associated thereto, for monetary consideration or otherwise, to a person or body corporate referred to in sub-section
@@ -481,17 +476,9 @@ Provided that the High Court may, if it is satisfied that the appellant was prev
 Provided further that nothing contained in this section shall apply on and from the commencement of the National Green Tribunal Act, 2010 (19 of 2010):
 Provided also that any appeal pending before the High Court, before the commencement of the National Green Tribunal Act, 2010 (19 of 2010), shall continue to be heard and disposed of by the High Court as if the National Green Tribunal had not been established under section 3 of the National Green Tribunal Act, 2010.
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
-
 ## Provision 52A
 
 52A. Appeal to National Green Tribunal.—Any person aggrieved by any determination of benefit sharing or order of the National Biodiversity Authority or a State Biodiversity Board under this Act, on or after the commencement of the National Green Tribunal Act, 2010 (19 of 2010), may file an appeal to the National Green Tribunal establishment under section 3 of the National Green Tribunal Act, 2010, in accordance with the provisions of that Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
 
 ## Provision 53
 
@@ -515,10 +502,6 @@ Provided that no such penalty shall be imposed without giving the person concern
 (3) Any person aggrieved by the order made by the adjudicating officer under sub-section (2) may prefer an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010 (19 of 2010).
 (4) Every appeal under sub-section (3) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person.
 (5) The National Green Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such order as it thinks fit, confirming, modifying or setting aside the order appealed against.
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
 
 ## Provision 55B
 

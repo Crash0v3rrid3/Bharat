@@ -87,10 +87,6 @@ Explanation—In this clause the expression "vehicle" means any vehicle used or 
 (7) The issuing of any circular, placard or poster having a reference to the election which does not bear the name and address of the printer and publisher thereof.
 (8) Any other practice which the Central Government may by rules specify to be a corrupt practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 23
 
 23. Maintenance of secrecy of voting.—(1) Every officer or clerk, agent or other person who performs any duty in connection with the recording or counting of votes at an election shall maintain and aid in maintaining the secrecy of the voting and shall not (except for some purpose authorised by or under any law) communicate to any person any information calculated to violate such secrecy.
@@ -1285,10 +1281,6 @@ Provided that the Commissioner may, with the approval of the Standing Committee,
 (a) section 27 of the Indian Stamp Act, 1899 (2 of 1899), as in force in Delhi shall be read as if it specifically required the particulars to be set forth separately in respect of property situated within and without Delhi;
 (b) section 64 of the said Act shall be read as if it referred to the Corporation as well as the Government. Tax on building applications payable along with the application for sanction of building plans
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-
 ## Provision 149
 
 149. Tax on building applications.—(1) Save as otherwise provided in this Act, the Corporation shall levy a tax on buildings at such rates not exceeding those specified in the Sixth Schedule, as the Corporation shall determine.
@@ -1511,10 +1503,6 @@ Provided that—
 
 188. Payment to survivors of joint payees.—When any debenture or security issued under this Act is payable to two or more persons jointly, and either or any of them dies, then notwithstanding anything in section 45 of the Indian Contract Act, 1872 (9 of 1872), the debenture or security shall be payable to the survivor or survivors of such person:
 Provided that nothing in this section shall affect any claim by the legal representative of a deceased person against such survivor or survivors.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 189
 

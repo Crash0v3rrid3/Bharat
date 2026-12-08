@@ -59,11 +59,6 @@ Explanation.—An associate or a fellow of the Institute who is a salaried emplo
 CHAPTER II
 THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 4]]
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-
 ## Provision 3
 
 3. Incorporation of the Institute.—(1) All persons whose names are entered in the Register at the commencement of this Act and all persons who may hereafter have their names entered in the Register under the provisions of this Act, so long as they continue to have their names borne on the said Register, are hereby constituted a body corporate by the name of the Institute of Chartered Accountants of India, and all such persons shall be known as members of the Institute.

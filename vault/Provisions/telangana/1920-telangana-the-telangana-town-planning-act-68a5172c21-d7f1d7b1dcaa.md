@@ -230,10 +230,6 @@ CHAPTER VII. LAND ACQUISITION.
 
 34. Notification under section 14 to have effect as declaration under section 6, Land Acquisition Act. Central Act I of 1894.—In cases falling under clause (b) of section 33 a notification under section 14 shall, notwithstanding anything contained in the Land Acquisition Act, 1894, operate in respect of any land for the purposes of the scheme as a declaration under section 6 of the said Act and no further declaration shall be necessary, but it shall not be incumbent on the *State Government, or officer authorized in that behalf, to take immediate steps for the acquisition of such land. Provided that if the land is not acquired within three years from the date of the notification, it shall cease to have effect as a declaration under section 6 of the Land Acquisition Act, 1894.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 35
 
 35. Sections 15, 23 and 24 of Land Acquisition Act superseded. Central Act I of 1894.—(1) The provisions of sections 15, 23 and 24 of the Land Acquisition Act, 1894, shall have no application in cases falling under clause (b) of section 33.
@@ -387,10 +383,6 @@ Provided that when the *State Government propose to take action under the forego
 
 51. Procedure if trust fails to make any payment in respect of loans.—(1) If the trust fails to repay any loan taken in pursuance of section 50 or any interest or costs due in respect thereof, according to the conditions of the loan, the Accountant-General, Telangana shall make such payment; and the chairman of the municipal council shall forthwith pay from the municipal fund to the said Accountant-General a sum equivalent to the sum paid by him; and the *State Government may attach the income of the trust and thereupon the provisions of section 5 of the Local Authorities Loans Act, 1914, shall, with all necessary modifications, be deemed to apply.
 (2) Whenever the chairman of a municipal council has made any payment to the Accountant-General under sub-section (1) the *State Government shall so far as possible, reimburse the municipal council out of the income attached under that sub-section.
-
-**Citation candidates**
-
-- [[Provisions/central/1914-the-local-authorities-loans-act-f625acd5b1-e2121e18ed61#Provision 5]]
 
 ## Provision 52
 

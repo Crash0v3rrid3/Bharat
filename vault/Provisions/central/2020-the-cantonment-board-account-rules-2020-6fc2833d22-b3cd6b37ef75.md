@@ -14,6 +14,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 3
 
 3. Effect of close holidays.–Whenever in these rules, any action or proceeding is directed or allowed to be done on a certain day or within a specified period, then, if the office is closed on that day or on the last day of the specified period, the action or proceeding shall be deemed to have been done in due time, if it is done on the next working day.
+
+## Provision 4
+
 4. Money payable to be rounded off to the nearest multiple of a rupee.-(1) All amounts paid shall be rounded off to the nearest rupee; an amount of fifty paise or more shall be rounded off to the next higher rupee and while an amount below fifty paise shall be rounded off to the immediately lower rupee:
 Provided that such rounding off shall not apply to any receipt of revenue by the Board or demands against the Board which are fixed by or under any law for the time being in force:
 Provided further that where applicable, the rounding off of the fraction of a rupee shall be done only in respect of the net amount payable or receivable on a bill and not in respect of the individual items of claims or adjustments in bill.
@@ -374,6 +377,9 @@ ACCOUNTING OF INCOME
 
 57. Income other than taxes for which no demand is raised.–(1) In regard to other incomes which are recognised and recorded as income, but for which no demand is raised, the person intending to make such payment shall seek approval from the Head of Revenue Department or an authorised officer and upon the said officer validating the amount so tendered to the Board, he shall forward a copy of such approval to the accountant, who shall on the basis of such approval, record the income in the Accounting Software System.
 (2) A copy of the said entry into the Accounting Software System duly authorised by the accountant shall be forwarded to the cashier, who shall thereupon accept payment from the person tendering the same in accordance with procedure specified in sub rule (1).
+
+## Provision 58
+
 58. Point of recognition of income.-(1) In regard to the incomes against which the demand is raised, the point of recognition shall be as specified below:-Type of demand raised or income accrued Point of recording income Property tax and other taxes As and when the demand is raised. Lease or rent As and when it becomes due for collection. Water charges As and when the demand is raised Other income As and when it becomes due for collection.
 (2) In regard to charges, fees and other revenues collected either on the basis of applications received or on the happening of a contingency, the point of recognition shall be as specified below:– Point of recording income Type of fees or charges (recording to be at the earliest occurrence) Licence Fees As and when licence is granted. Building processing fee, betterment fee or As and when permission is granted. written permission fees Hire of cantonment property As and when it becomes due for collection based on application received from the party and the orders passed thereon by the competent authority. Licence fee on advertisement As and when such right or permission is granted. Sale of night soil and compost, etc. On actual collection or as and when it becomes due for collection. Miscellaneous sales and any fees imposed As and when the demand is raised based on an order or when it under section 67 of the Act (Including sale of becomes due for collection or on actual collection, as the case distrained property, roadside trees, stores and may be. materials, product of lands and gardens, street sweepings, vehicle entry fee, octroi, toll tax, copying fee, transit fee, etc.)
 
@@ -593,6 +599,9 @@ Provided that when the last working day happens to be a holiday, the pay of the 
 ## Provision 93
 
 93. Production of last pay certificate.– In the case of officials transferred to the service of the Board from Government service or service under another Board or local authority and drawing pay for the first time from the Board, payment shall be made only on production of last pay certificate.
+
+## Provision 94
+
 94. Arrears bills. - Arrears pay shall not be drawn in the ordinary monthly bill, but in a separate bill, the amount claimed for each month being entered separately with a quotation of the bill from which the charge was omitted or withheld or on which it was refunded by deduction, or of any special order granting with retrospective effect a new allowance and such bills may be paid at any time and may include as many items as are necessary.
 
 ## Provision 95
@@ -836,6 +845,9 @@ FIXED ASSETS
 ## Provision 141
 
 141. Revenue expenditure on fixed assets.– Revenue expenditure in the nature of repairs and maintenance incurred to maintain the asset and sustain its functioning such that the benefit likely to be derived from such expenditure resulting in increasing its utility, useful life or benefit for a period normally less than three years, shall be debited to the appropriate expense account.
+
+## Provision 142
+
 142. Revaluation of fixed assets.-(1) Fixed assets are recorded at cost less depreciation till date and if revalued, the increase in net book value arising on revaluation shall be credited to a reserve account under the respective fund as “Revaluation Reserve” and decrease in net book value arising on revaluation of fixed assets shall be charged to income and expenditure account under the head "Loss on Revaluation of Fixed Asset".
 (2) If the fixed assets are revalued, depreciation shall be provided on the basis of the revalued figures and the amount of additional depreciation arising due to revaluation of asset shall be transferred to the income and expenditure account from revaluation reserve account.
 
@@ -1237,6 +1249,9 @@ Provided that fees for the audit of accounts of the Board by the Defence Account
 (2) Where any of the matters referred to in clause (a) or (b) or (c) of sub-rule(1) is answered adversely or with qualification, the auditor's report shall state the reason for the same and give the financial impact of such qualification.
 (3) Where an audit note referred to in rule 199 has not been settled as on the date of audit report in regard to any of the observations or objections contained in such note, the said note or a summary thereof, as may be considered appropriate by the auditor, shall also be given as an annexure to the audit report.
 (4) The audit report along with the annexures thereto and the financial statements dealt with in the audit report shall be submitted to the President by the Chief Executive Officer along with a copy each to the Principal Controller of Defence Accounts, the Command and to the Principal Director and the President shall thereafter convene a meeting of the Board to consider and adopt the duly audited financial statements and such meeting shall be held not later than four months from the end of the financial year or first month from the receipt of the audit report, whichever is later.
+
+## Provision 202
+
 202. Infructuous expenditure.- Infructuous expenditure already incurred shall be allowed to stand in the accounts but the irregularity in respect thereof shall not be condoned or recovery waived except with the previous sanction of the Central Government:
 Provided that,-
 (a) where the amount of such expenditure does not exceed fifty thousand rupees in any individual case, the irregularity may be condoned or recovery waived by the Principal Director; and

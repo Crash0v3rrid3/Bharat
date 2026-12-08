@@ -306,10 +306,6 @@ CHAPTER VII. University Funds and Accounts.
 (b) any contribution or grant made by the Central Government or any State Government, or the University Grants of,(cid:9) Commission established under section 4 of the University Grants Commission Act, 1956, or any like authority or any local authority or the Indian Council of Agricultural Research, and
 (c) other receipts.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 29
 
 29. Other funds.—The University may have such other funds as may be prescribed by Statutes.

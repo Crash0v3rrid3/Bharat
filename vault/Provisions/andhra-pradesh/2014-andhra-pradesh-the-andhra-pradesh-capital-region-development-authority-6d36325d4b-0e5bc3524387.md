@@ -412,10 +412,6 @@ Provided further that, the marginal realignment of road network proposed in the 
 (5) Notwithstanding anything contained under this Act, the Government may, after making such inquiry as it deems necessary, by notification, require the Authority to make development scheme in respect of any area within the capital region which conforms to the provisions of this Act.
 (6) For the purposes of the provisions of the Act, the requisition made by the Government through a notification shall be deemed to be the declaration of intention to make a scheme.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 44
 
 44. Provisions of the development scheme: The development scheme may make provisions for any of the following matters, namely,—
@@ -1005,8 +1001,4 @@ TRANSITIONAL AND SAVINGS PROVISIONS
 (3) In any written law and in any document, unless the context otherwise requires, any reference to the former Authority shall be construed as a reference to the Authority.
 5. Certain plans already prepared and sanctioned are deemed to have been prepared and sanctioned under the Act. (1) Any General Town Planning Scheme prepared under the Andhra Pradesh Town Planning Act, 1920, or any other Statutory Development Plan or Master Plan prepared under the Andhra Pradesh Urban Areas (Development) Act, 1975 or Andhra Pradesh Municipalities Act, 1965 for the capital region and published by the Local body or Urban Development Authority concerned and sanctioned by the Government before commencement of the Act, shall continue to be in force unless prepared afresh and superseded or revised under this Act.
 (2) Any Detailed Town Planning Scheme prepared under the Andhra Pradesh Town Planning Act, 1920, or any other Statutory Area Development Plan or Zonal Development Plan prepared under the Andhra Pradesh Urban Areas (Development) Act, 1975 or Andhra Pradesh Municipalities Act, 1965 for the total or part of the capital region and published by the Local body or Urban Development Authority concerned and sanctioned by the Government before commencement of the Act, shall continue to be in force unless prepared afresh and superseded or revised under the Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 50]]
 

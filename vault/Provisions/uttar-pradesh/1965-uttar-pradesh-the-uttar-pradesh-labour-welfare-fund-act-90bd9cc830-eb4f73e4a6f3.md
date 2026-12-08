@@ -55,10 +55,6 @@ Provided that the term of office of a member nominated to fill a casual vacancy 
 (7) The quorum to constitute a meeting of the Board shall be one-fifth of the total
 Provided that when it becomes necessary to postpone any, business at the meeting for want of quorum, the Chairman shall adjourn the meeting to another date, and the business postponed for want of the quorum shall be meeting to a subsequent date, on such subsequent date, notwithstanding any deficiency in the number of members present.!
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 5
 
 5. Disqualification -s and removal.—(1) No person shall be nominated or shall continue to be a member of the Board if he-
@@ -83,10 +79,6 @@ UNPAID ACCUMULATIONS AND APPLICATION OF FUND
 (8) If the authority aforesaid is satisfied that a claim in respect of any amount out paid by the Board to the person or persons mentioned in such order and thereupon the Board shall make the payment accordingly. The decision of the authority, subject to the result of appeal, if any, under sub-section (9) shall be final.
 (9) Ifaclaim for payment out of the unpaid accumulations is refused the claimant shall have a right of appeal before the District Judge of the District in which the establishment is situate. The appeal shall lie within sixty days from the date of the order of the authority. The decision of the District Judge in such appeal shall be final.
 (10) Out of the unpaid accumulations in respect of which claims have been invited the time specified in sub-section (6) or in respect of which the claims filed as aforesaid have been finally rejected, shall be deemed to be the abandoned property and shall vest in the State as bona vacantia and shall be deemed to be transferred to and form part of the Fund.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 
 ## Provision 7
 

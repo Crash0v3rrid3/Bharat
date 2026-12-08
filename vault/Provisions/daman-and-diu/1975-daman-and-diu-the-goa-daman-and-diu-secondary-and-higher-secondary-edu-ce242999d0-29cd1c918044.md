@@ -247,10 +247,6 @@ Provided that the Board may in the interest of the candidates notify such amendm
 (3) The Board shall supply to all schools, recognized by them one copy each of the Rules and the syllabus with amendments one copy each of the bound sets of question papers with which the school is primarily concerned and a printed copy of results of the final examination as and when published.
 (4) For the supply of the publications mentioned in clause (3) above the Board shall charge a fee of Rs. 25/- in addition to registration fee as prescribed under Rule 23. The school concerned shall pay the fee so charged to the Board annually, when called upon to do so by the Secretary and in any case not later than 31st July of each year.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 27
 
 27. Qualification of paper –setters, translators chairman of the panels of paper setters, moderators, senior examiners and examiners for S.S.C. Exam shall be as follows: 1) A person to be appointed as paper-setter or moderators in a subject should fulfill the following condition:-i. He should ordinarily have offered that subject for the degree Examination, if a Headmaster or a teacher or a member of the teaching staff of a recognized Secondary School or Training Institution; ii. He should ordinarily be a Master’s Degree holder in the subject, if a member of the teaching staff of or a Demonstrator in a Higher Secondary School or a College; iii. He should ordinarily have at least 10 years experience of teaching the subject to the top classes viz. IX and or X of a Secondary School or any of the classes in a college or a Higher Secondary School or recognized Training Institution for Primary or Secondary Teachers; iv. He should ordinarily have experience as an Examiner for at least five times at Secondary School Certificate or Higher Secondary School Certificate Examination held by any Examination body during the preceding 10 years; v. He should ordinarily be a person who has not been out of touch with the teaching of the subject to the top classes (IX and /or X) in a Secondary School or any of the classes in a Higher Secondary School or College or recognized Training Institutions for more than 3 preceding years. vi. In addition to the above,a person to be appointed as Chairman of the panel of Paper-setters for moderating a question paper should ordinarily have experience of setting a question paper in the subject at least thrice during the preceding ten 10 years. 2) No person shall ordinarily be eligible for appointment as an Examiner in a subject unless:-i. He holds a degree in that subject and if a member of the teaching staff or a College or a Higher Secondary School; ii. He has at least 5 years teaching experience of teaching the subject; iii. He has at least 5 years experience as a demonstrator in that Subject in a college or a teacher in a Higher Secondary School in that subject,if he has a Master’s degree or a second class degree 10 years experience if he has a pass class degree. iv. He has the experience of teaching that subject to the top classes (i.e. IX and/or X) of a Secondary School if a teacher or a member of the teaching staff or Training Institution for at least 5 years,if he is trained graduate and for atleast 10 years,if he is an untrained graduate. v. He is not ordinarily out of touch with the teaching of that subject to the top classes (i.e IX and/or X) in a Secondary School or any of the classes in a College or a Higher secondary school or a recognized Note:-
@@ -260,6 +256,64 @@ Provided that the Board may in the interest of the candidates notify such amendm
 (1) Application for appointment as paper-setters etc. shall ordinarily be invited by the Board in such manner and by such dates as may be determined by the Board.
 (2) (a) All such applications shall be scrutinized by the respective Boards of Studies for determining the eligibility or otherwise of each applicant for appointment as paper-setter,etc. in accordance,with the qualification ,teaching experience,etc.prescribed under the Rule 27 and disqualifications prescribed under the Rule 28 and a list of all applications eligible under the said rules shall be prepared and submitted to the Examination Committee for consideration.
 (b) The Examination Committee shall then prepare panel of paper setters, translators in such manner as may be determined by the Board and recommend names of suitable experts as the Chairman of Panel of Paper-Setters (other than those who are applicants referred to in sub-clause 1) above for setting and moderating the question papers and arrange the panels of Moderators, Senior Examiners and Examiners proposed in such manner as may be determined by the Board and recommend them with or without modifications. 1) The Executive Council shall consider the panels referred to above and appoint the requisite number of Paper-Setters, Translators, Chairmen of the Panels of Paper-Setters and Examiners in such manner as may be laid down by the Board. Duties and responsibilities of the paper-setters, etc. 1) Chief Paper-Setters: - In addition to his original duty as one of the paper-setters he will co-ordinate the work of paper-setting within specified time and see that question papers finally set is completely free from any mistake or error in general and incorrectness of the subject matter in particular. 2) Each paper-setter appointed for setting a question paper in a subject will be responsible for evolving a question paper along with its model answer as per approved pattern or design given by the Board. 3) Translator will be responsible for translating the question paper in a correct and unambiguous language, without the least deviation from the original question paper set in English. 4) Examiner will be responsible for assessing the answer scripts allotted to him strictly in accordance with the model answer and subject to instructions given to him by his moderator for his work. He will prepare the mark-list himself. 5) Moderators will moderate a prescribed quota of answer scripts assessed by the examiners allotted to him by ascertaining that assessment is being carried out by each examiner according to the scheme of marking and the model answer.He will also co-ordinate their work. 6) Dy. Moderator – He will supervise and control the moderation work of the moderators allotted to him and will himself moderate prescribed quota of answer books. Deputy Moderators will in turn work under the general control and supervision of the Chief Moderator who is finally responsible to the Board for timely errorless assessment of the answer books in his subjects and submission of mark lists to the Board’s office.
+
+## Provision 51
+
+51. Government ‘s interpretation to be final.----- If any question arises regarding the interpretation of any of the provisions of rules 48 to 50, the matter may be referred by the Board to the Government whose decision shall be final.” APPENDIX ‘A’ (vide rule 15) Secondary School Certificate Examination Conducted by the Board Subjects and number of Papers and Practicals for the Examination To qualify for the S.S. Certificate, a candidate must pass at one and the same Examination or in accordance with the provisions of Rule 34 for the grant of exemptions-separately (i) in each of the six subjects under the Compulsory Group and (ii) must have secured at least C+ grade in the optional subjects (excepting Branch 2 Technical, wherein a candidate must secure a minimum of 35% marks in each of the two subjects) and (iii) also in the two school examination subjects, as follows:-I- For Examination conducted by the Board: (along with examination in practicals).
+(1) First Language
+(2) Second Language
+(3) Third Language. Note: Pattern of study of language is as set out in Appendix ‘B’ Other three subjects viz:-
+(4). Mathematics (Algebra, Geometry, Arithmetic). Note: The course of Arithmetic will be completed at the end of Std. VIII and it will not form a part of compulsory Mathematics for the S.S.C. Examination.-
+(5). Science (Physics, Chemistry, Biology).
+(6). Social Sciences (History, Civics, Geography). II- For School Examination: (Excepting the subjects under Branch-2 Technical, the examination of which will be taken by the Board). Optional Subjects: (Candidates shall have to select one branch out of the six branches). The following are the branches of the optional subjects: Branch 1’: Miscellaneous
+(a). Miscellaneous subjects (anyone)
+(b). Work-Experience (One Project from each of the two clusters ‘A’ and ‘B’). Branch’2’: Technical-(Two). Branch ‘3’: Commerce-(Two). Branch ‘4’: Agriculture-(Two). Branch ’5’: Fine Arts – (One)-Theory and Practical –100 marks each. III- for School Certificate Examination:
+(1). Physical Education and
+(2). One of the following:
+(i). Social Service.
+(ii). Scouting / Guiding.
+(iii). N.C.C. (Wherever facilities are available). (These two subjects will not be subjects for the S.S.C. Examination. But the candidate will not be held eligible to appear for the S.S.C. Examination unless he produces a Certificate of having satisfactorily completed the courses in these two subjects). The names of the individual subjects to be taken according to the above scheme are shown below along with the number of Paper, duration of papers and maximum marks: Duration Maximum Name of the Subject No. of papers and praticals if any of papers marks 1 2 I. Subjects for the Board’s Examination Compulsory Subjects (Six)
+(1). First Language One of the following Language-Marathi One 3 Hours 100 English Urdu
+(2). Second Language One of the following Languages---Hindi (composite One 100 with Marathi or 3 Hours Sanskrit) Marathi (composite with Hindi) English
+(3). Third Language One of the following languages-English Marathi Hindi Urdu One 100 3 Hours Sanskrit Ardhamagadhi German French Portuguese
+(4) Mathematics One 2½ 75 150 Algebra One 2½ 75 Geometry Theory
+(5) Science One 2 hours Practicals Physics One 2 hours 40 10 Chemistry One 2 hours 40 10 150 Biology 40 10 1 2 3 4
+(6) Social Sciences 60 One 2½ hours History and civics 100 One 2 hours Geography 40 II. Subjects for the Schools Examination Optional Subjects Branch 1: Miscellaneous
+(a) Miscellaneous subjects (Any one)
+(b) Work Experience (One project from each of the two Clusters A and B) Miscellaneous subjects (Any one) Economics One 100 Home Science One 50 One Practical 50
+3. Military Studies One One Practical 60
+4. Typewriting (English or Marathi) One Practical 100
+5. History and Appreciation of Art (Theory) One 100
+6. Music (Indian or European) One 50
+7. Any Modern Indian Language or Modern European Language or Classical Language (Not being studied by the pupil in the core)
+(b) Work Experience: One from each of the two Clusters A and B carrying 100 marks Cluster A
+1. Use of Common Tools
+2. Maintenance and Production of School Science Apparatus
+3. Maintenance and Elementary Repairs of Radios
+4. Preparation of Plastic Articles
+5. Batik Art
+6. Preparation of Suit Cases
+7. Maintenance and Elementary Repairs of Time Pieces
+8. Elementary Plumbing
+9. Maintenance and Elementary Repairs of Water Pumps
+10. Elementary Chemical Technology
+11. Maintenance & Preparation of Teaching Leaning Aids
+12. Needle Work, Embroidery, Knitting and Crochet Cluster B
+1. Farm Operations
+2. Poultry
+3. Preparation of Bread and Biscuits
+4. Pisciculture
+5. Horticulture
+6. Bee Keeping
+7. Preparation of Nutritious Food
+8. Marine Fisheries
+9. Animal Management Branch 2: Technical (Two) Theory Marks Duration Practical Years work Total
+1. Work-shop Technology 40 2 hours 30 Marks 30 Marks 100 Marks
+2. Any One of the following three subjects: Engineering, Science 40 2 hours 20 Marks 20 Marks 100 Marks (Mech.& Elect.) Mechanical Electrical 20 Marks (Engineering Drawing) Engineering, Science 40 2 hours 30 Marks 30 Marks 100 Marks (Elec.& radio) Electrical & Radio Eng. (2 Journals) Engineering, Science 40 2 hours 30 Marks 30 Marks 100 Marks (Civil)-(Surveying & Building Construction) (Only Surveying) Civil Engg. drawing Branch 3: Commerce (Two) Theory Years Marks Duration Practical Total work
+1. (a) Elements of Book-Keeping 75 (Question Paper I ) 75 200 Marks
+(b) Elements of Commerce (Question Paper II) 50
+2. Typewriting (English or Marathi) Branch 4. Agriculture (Two)
+1. Soil Tillage & Crop Husbandry 50 25 25 100 Marks (Question Paper I)
 
 ## Provision 12
 
@@ -276,18 +330,6 @@ Provided that the Board may in the interest of the candidates notify such amendm
 (2) The Board shall identify and requisition the educational institutions to be utilised as centres/sub-centres for the conduct of examination.
 (3) The educational institutions identified as the centres/sub-centres for public examination shall spare the infrastructure available in the school and extend full co-operation for smooth conduct of examination.
 (4) The candidates shall ordinarily select the examination centre which is nearest one from the school. However, it shall be competent for the Chairman to permit candidates to opt for any other centre on written request through the head of the school. Such permission has to be obtained prior to submission of application for examination.
-15. Eligibility condition for regular candidates to appear for the examination. -
-(1) The students shall enroll themselves for secondary/higher secondary courses, while seeking admission to std. VIII / XI, by paying the specified enrolment fees through the Head of the institution.
-(2) The students who have completed their studies of final standard of secondary (i.e. Std. X ) and higher secondary courses (i.e. Std. XII ) shall be held eligible to appear for the higher secondary school certificate examination provided he/she has –
-(a) Put in 75% of attendance of total working days from the opening day of the academic year till the date which is twenty days prior to the commencement of practical/oral examinations, whichever is earlier, in case of March examinations and from the opening day of the second term till the date which is twenty days prior to the commencement of practical/oral examinations, whichever is earlier, in case of October examinations.
-(b) Completed the course of studies specified for the final standard and the practicals of the subjects involving practical work.
-(c) Been given a certificate by the head of the institution that he/she is fit as regards character for admission to public examination.
-(3) The change of subjects shall be allowed to desiring regular students either upto second term of standard XI or the first term of standard XII.
-(4) Every candidate shall abide by the instruction which the Board may issue from time to time regarding submission of application forms, admission to the examination hall and discipline during the examination, etc. Any breach of such instructions shall render a candidate liable for action under relevant rule.
-
-## Provision 15
-
-15. Condonation of attendance. – The chairman shall be competent on request, supported by reasonable ground through the head of the institutions, to condone the deficiency in attendance of such students as per the norms laid down by the Board.
 
 ## Provision 16
 
@@ -524,71 +566,8 @@ Provided that the permission to include question to include question paper set f
 
 49. Duties of the other staff – The Board shall specify the qualification, eligibility conditions, powers, duties and responsibilities of other staff appointed in the work of conduct of examination separately in the Manual for conduct of examination.
 
-## Provision 50
+## Provision 54
 
-50. Action in special cases –
-(1) If a candidate does not have the admission Card or if the admission card does not bear the signature of the head of the sponsoring institute or the signature of the candidate, or if the admission card is not attested by the head of sponsoring institution, Deputy Conductor shall satisfy himself/herself about the candidate’s identity by such inquiries, as may be needed to corroborate the information available from the center list and other sources/candidates and issue a letter for admission of such candidates after obtaining a written statement from the candidate, explaining the circumstances causing him/her to be unable to present the admission card.
-(2) (a) If the seat number of any candidate is not traceable in the centre list, a provisional seat number, prefixing the name of the centre shall be allotted (e.g. Mapusa –1) by the Conductor to the candidate with instructions to write the same provisional seat number on all the answer-books and supplements.
-(b) The Conductor shall intimate such cases immediately to the Secretary, informing full name to the candidate, full name of the sponsoring school, subjects offered by the candidate for the examination and the provisional seat number allotted by the Conductor.
-(3) When two or more candidates present the admission card bearing the same seat number, the candidate whose name is shown in the centre list against the said seat number shall be allowed to write that seat number on his/her answer-book and the other candidate shall be allotted a provisional seat numbers as stated at (2) (a) above.
-(4) The application of the handicapped candidates fulfilling the eligibility criteria, supported by authentic medical certificates and recommended by the head of the institution shall be considered.
-(5) The handicapped candidates shall be entitled to the following concessions/facilities –
-(a) Option for nearest centre.
-(b) Extra time to answer the paper not exceeding 30 minutes.
-(c) Use of a person as a writer-cum-reader, who shall have studied one standard below than the examination for which the candidate is appearing. On such a claim and on advance payment of remuneration for writer-cum-reader the Conductor/Deputy Conductor shall arrange for a writer. A writer shall not be allowed in subjects in which the practical work is required to be performed by the candidate himself/herself. e.g. shorthand, typewriting, art, drawing, etc.
-(d) Any other concession allowed by the Board.
-(6) The blind candidates, on their request shall be allowed to use type-writers, provided that such candidates shall make their own arrangement of the typewriting machines.
-(7) Blind candidates shall be allowed to use template for drawing diagrams.
-(8) The handicapped candidates shall produce the letter granting the permission for availing such facilities before the authorities of examination, whenever required.
-(9) The Conductor shall conduct the examination as per the norms laid down by the Board. If any candidate/s adopts any unfair means to answer the examination detrimental to the laid down norms, such cases shall be dealt with as per the norms and instructions in this regard down by the Board.
-(10) The Deputy Conductor shall instruct the Supervisors to exercise utmost vigilance in order to detect any attempts of copying, communication with other candidates or with outsiders, transfer of answer-book/supplements, transfer of copying material or communication through any other means by the candidates and bringing and possessing manuscript, notes, note-books, text-books, guide-books, maps, mini-computers, calculators, etc.
-(11) The Deputy Conductor shall instruct the supervisors to bring to his/her notice all cases of attempts of unfair means and oral communication on the part of the candidate immediately.
-(12) On detecting such offences, the Deputy Conductor shall obtain a written explanation from the candidate confessing and explaining the act of copying or communication committed by the candidate or having possession of books or notebooks or written copying material in whatsoever form. The explanation of the candidate shall be countersigned by the Supervisor.
-(13) The Deputy Conductor shall collect the copying material found with the candidate, attest the same, obtain signature from the candidate on the said material and report the matter to the Conductor immediately.
-(14) The Deputy Conductor in consultation with the Conductor shall then expel the candidate from the examination hall after collecting the answer book of the said candidate. The answer book so collected shall be packed in a separate envelope labeled “Malpractice Case”.
-(15) A candidate so expelled, shall not be readmitted under any circumstances, to the examination for writing remaining part of paper or the remaining part of the examination.
-(16) The Deputy Conductor shall prepare a report immediately on each of such cases of expulsion, categorically mentioning therein that the concerned candidate has been expelled from the examination hall and that he/she shall not be re-admitted for the remaining part of the examination.
-(17) The Deputy Conductor shall forward the report through the Conductor to the Secretary alongwith the following documents –
-(a) Copying material recovered from the candidate duly signed by the candidate and attested by the concerned Supervisor and the Deputy Conductor.
-(b) Statement of the candidate countersigned by the Supervisor and the Deputy Conductor.
-(c) Answer book of the candidate packed in a separate envelope labeled as “Malpractice Case”.
-(18) In case the candidate refuses to co-operate in giving the written explanation or to sign on the copying material recovered from him/her, he/she shall be orally informed about the punishment without even further inquiry as per provisions to that effect. The report of such cases shall be signed by both, the Supervisor and Deputy Conductor.
-(19) All the detected/suspected cases of impersonation shall be reported immediately to the Conductor through the Deputy Conductor.
-(20) Before taking final action in the cases of impersonation, the Conductor shall satisfy himself/herself-
-(a) by making necessary inquiries as may be deemed fit, to disclose the identity of the candidate.
-(b) by obtaining signature of the alleged impersonator and by comparing it with that on the admission Card. by checking whether any tampering is done on the admission Card. by any other means as may be deemed suitable
-(21) After being satisfied fully that there is a prima-facie case of impersonation, the Conductor shall hand over the impersonator to the competent police authorities for further necessary action.
-(22) It shall be noted invariably that before taking final action, the Conductor shall make discrete inquires very carefully, so that under any circumstances, no innocent candidate is handed over to the police authorities.
-(23) The Conductor shall collect information about the name and occupation of the impersonator.
-(24) The conductor shall prepare a report immediately in all such cases giving details about the impersonator and the details about the candidate such as seat number, name of the candidate, subject in which the impersonator has attended the examination, etc. and forward it to the Secretary of the Board.
-(25) When a candidate is found to be threatening the Supervisor or the other staff appointed for the examination or assaulting them or damaging the property at the center/sub-centre or misbehaving with the staff in whatsoever manner, the Conductor/Deputy Conductor shall hand over such candidates immediately to the police authorities or expel from examination hall.
-(26) The Conductor/Deputy Conductor shall obtain the statement of the supervisor or the concerned staff and from two neighbouring candidates corroborating the nature of the offence committed by the expelled candidate.
-(27) The Conductor shall prepare a detailed report on such case immediately and submit it to the Secretary alongwith the statement mentioned in sub-rule (26) above.
-(28) When a candidate who is caught red-handed in resorting unfair means, runs away from the examination hall, following actions shall be taken-
-(a) A statement from the two neighbouring candidate shall be obtained to the effect that they have witnessed the act of running away.
-(b) The Supervisor shall make a report to the Deputy Conductor who in turn shall report to the Conductor about running away of the concerned candidate.
-(c) The Conductor shall forward a report to the Secretary about the case, alongwith the documents mentioned at (a) above.
-(d) Such a candidate shall not be admitted for the examination if he/she comes to appear for any subsequent paper.
-(29) If a candidate runs away from the examination hall with his/her answer-book, the same action as stated in sub-rule (28) above shall be taken. however, the report of the supervisor and the statement of two neighbouring candidates shall categorically mention that the concerned candidate has run away from the examination hall with his/her answer book.
-51. Vigilance Committee-The Board shall appoint a Vigilance Committee/s to overview the conduct of S.S.C./H.S.S.C. Examinations through the surprise visits to the centers/sub-centres of examinations and to check the malpractices, if any, adopted during the conduct of examination. The Vigilance Committee/s shall,-
-(a) overview the conduct of examination through visits;
-(b) check the malpractice, if any, adopted during the conduct of examination and report such case to the Secretary;
-(c) help to have an additional check in conduct of examination;
-(d) bring to the notice of the Board any lapses, if detected, during the conduct of examination;
-(e) suggest to the Board ways and means for further improvements in the examination system
-(3) The Vigilance Committee shall make visits according to the norms laid by the Board, bring the cases needing urgent action to the notice of the concerned Conductor/Deputy Conductor/Block Supervisor and submit their reports to the Board accordingly with the suggestions, if any, for improvement.
-52. Schedule of punishment for malpractice in the examination-
-(1) The case of malpractices reported by the Conductor of the examination shall be placed before the Executive Council by the Secretary. The Executive Council shall conduct inquiry in the cases by appointing a sub-committee which shall investigate into the cases as stared by the Board.
-(2) The Board shall specify the norms according to the schedule of punishment for inquiry into the malpractice cases.
-(3) The decisions of the Executive Council in the cases of malpractice shall be implemented under intimation to the concerned candidate and the heads of the schools.
-(4) The decisions of the Executive Council regarding malpractice cases shall be reported to the Board for information. Chapter VI Procedure for assessment
-53. Collection of answer books when coding is not done- Collection of answer-books and delivery at the assessment camp shall be as follows in case of S.S.C. if the anwer-books are not coded.
-(1) The Board shall appoint an official by an order not below the rank of Lower Division Clerk to collect and deliver the answer-papers.
-(2) The Board shall specify the norms and procedure for collection and delivery of the answer-books.
-(3) The schedule for collection of answer-books shall be circulated to all the conductors of examination indicating the names of the authorized officials appointed for collection of the answer-papers with their specimen signature duly attested by the Secretary of the Board.
-(4) The representative of the Board who shall collect the sealed packets of the answer-books from the examination center shall acknowledge the receipt of the packets in specified form signed by him on behalf of the Board which shall be countersigned by the Conductor.
-(5) The officials appointed to collect the answer-books from the examination centers shall directly deliver the sealed packets of answer-books to the camp officer appointed for the purpose at the assessment camp against authentic acknowledgment receipt.
-(6) The Camp Officer and the Custodians of the Board shall be responsible for the safe custody of the answer-books under overall supervision of the Observer.
 54. Collection of answer-books when coding is done- Collection of answer-books and delivery at the assessment camp shall be done as follows when the answer-books are coded, in case of H.S.S.C.-The schedule for collection of answer-books shall be circulated to all the conductors of examination indicating the names of the authorised officials appointed for collection of answer papers with their specimen signature duly attested by the Secretary of the Board. The representative of the Board who shall collect the sealed packets of the answer books packets from the examination centers shall acknowledge the receipt of the packets in specified form signed by him on behalf of the Board which shall be countersigned by the Conductor. In order to carry out the work of coding of answer-books for H.S.S.C. Examination the Secretary shall appoint by name and designation the persons who shall act as-
 (a) The Coding Officer;
 (b) The Shuffling Officer;
@@ -737,6 +716,9 @@ Provided that the permission to include question to include question paper set f
 (10) While handing over the mark lists, he/she shall open sealed envelopes in presence of the camp observer. After verification of mark-lists by the Board’s officer, he/she shall seal the mark-lists jointly with Board’s Officer and hand them over to the Board’s Officer.
 (11) He/She shall bring the irregularities of urgent nature to the notice of the camp observer and shall sort them out immediately. The irregularities requiring the attention of the Board shall immediately be brought to the notice of the secretary.
 (12) After the entire assessment work at the camp is completed the camp officer, camp observer and the custodians shall jointly bring the answer-books to the Board’s office and the answer-books shall be kept in the specially designated rooms at the Board’s office, the doors of which shall be sealed jointly by the concerned Assistant Secretary and the Custodian.
+
+## Provision 68
+
 68. Duties and responsibilities of the Custodian of answer-books.-
 (1) The Assessment Camp Custodian shall perform his/her duties as per norms laid down by the Board under the supervision of the camp officer.
 (2) The custodian of answer-books shall be jointly responsible with Camp Officer and Camp Observer for the issue and collection of answer-books to the chief of the subject everyday and for the safe custody of answer-books during the assessment period. He/She shall be jointly responsible with the concerned Assistant Secretary of the Board when the papers of the said subjects are stored in the custody of the Board. He/She shall maintain the necessary records of receipt of answer-books to his/her custody from the examination centers/coding camp.

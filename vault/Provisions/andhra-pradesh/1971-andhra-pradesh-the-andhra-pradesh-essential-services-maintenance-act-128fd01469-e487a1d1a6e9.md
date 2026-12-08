@@ -34,6 +34,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) no person employed in any essential service to which the order relates shall go or remain on strike;
 (b) any strike declared or commenced, whether before or after the issue of the order, by persons employed in any such service shall be illegal.
 4. Penalty for illegal strikes - Any person who commences a strike which is illegal under this Act or goes or remains on, or otherwise takes part in, any such strike shall be punished with imprisonment for a term which may extend to six months, or with fine which may extend to two hundred rupees, or with both.
+
+## Provision 5
+
 5. Penalty for instigation etc. - Any person who instigates, or incites other persons to take part in, or otherwise acts in furtherance of, a strike which is illegal under this Act, shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to one thousand rupees, or with both.
 6. Penalty for giving financial aid to illegal strikes - Any person who knowingly extends or supplies any money in furtherance or support of a strike which is illegal under this Act, shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to one thousand rupees, or with both.
 7. Power to arrest without warrant - Notwithstanding anything in the Code of Criminal Procedure, 1898 (Central Act 5 of 1898), any police officer may arrest without warrant any person who is reasonably suspected of having committed any offence under this Act.

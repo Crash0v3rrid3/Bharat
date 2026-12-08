@@ -327,10 +327,6 @@ MISCELLANEOUS
 30. Certain privileges of persons enrolled on Parts A and B of the Register.— (1) No Acupuncture practitioner, other than a registered Acupuncture practitioner whose name is entered in Parts A and B of the Register, shall be competent to hold any appointment as a medical officer in Acupuncture or teacher in any Acupuncture hospital, asylum, infirmary, dispensary or lying-in-hospital set up under any law for the time being in force or in any Affiliated Acupuncture institution.
 (2) An Acupuncture practitioner registered in Part A of the Register shall be entitled to give an opinion in any matter relating to Acupuncture system of therapy at any inquest or in any court of law as expert under section 45 of the Indian Evidence Act, 1872 (I of 1872).
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 31
 
 31. Control of manufacture, storage and sale of Acupuncture instruments.— Subject to the provisions of any other law for the time being in force relating to instruments, the State Government shall have the power to regulate and control, by a general or special order published in the Official Gazette, the manufacture, storage or sale of Acupuncture instruments by the grant of licenses to manufactures, stockiest and sellers on such conditions as may be prescribed.

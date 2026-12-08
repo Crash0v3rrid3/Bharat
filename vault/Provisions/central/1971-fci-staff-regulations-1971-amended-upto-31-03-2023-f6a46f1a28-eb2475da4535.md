@@ -39,6 +39,9 @@ PART-IX-ENGINEERING CADRE Sl. Description Scale of Mode of Promotion Direct recr
 19. @Commerc 450-15- Direct - - (1) Diploma, preferably Degree in 30 - && ial Artist 555-20- 100% Commercial Art from a recognized 675-25- institution. Effective 850 from
 (2) Three years‘ experience in a 9.8.1971 preparation of design, lay-outs, etc.
 20. @Chemist 450-15- Promotion Selection 3 years as B.Sc. (Hons.) or equivalent in 28 - && 555-20- 100%, Asstt. Chemistry, with 2 years‘ experience 675-25- failing Chemist in Chemical Analysis of food-stuffs Effective 850 which from direct 9.8.1971 recruitment
+
+## Provision 21
+
 21. @Jr. -do- Direct - - Diploma in Oil Technology with 2 28 - && Engineer 100% years‘ experience in Chemical (Production process plant. Particularly solvent ) extraction plant of continue type. Effective from OR 20.3.197 Degree of B. Tech. (Oil & Fats) with 6 one year experience
 22. @Senior -do- Promotion Non- 3 years as Matriculation, Higher qualification 31 - && Storekeepe 100% Selection Store- shall be preferred. 7 years‘ r failing keeper experience in Stores(Engg.) which involving custody, preservation and Effective direct issue including keeping accounts from recruitment and inventory. Should be capable of 28.7.197 giving guidance to store- 6 keeper/Store Clerk
 23. @Productio 425-15- Promotion - Boiler - 30 - && Page | 152 n 560-20- 100%, Attendant/ Supervisor 700 failing Mechanic-which cum- Effective direct operator/El from recruitment ectrician- 3.1.1976 cum-operator, subject to passing diploma in Mechanical /Electrical/ Production/ Processing Technology and with a minimum total experience of 5 years in processing/ production units (Drying units for the purpose will be treated as Production/ Processing Units).

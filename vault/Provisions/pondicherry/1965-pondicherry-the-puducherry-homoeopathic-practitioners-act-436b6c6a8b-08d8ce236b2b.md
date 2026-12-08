@@ -29,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Every person who possesses any of the qualifications recognised by any law for the time being in force in India or in any part thereof for practicing the Homoeopathic system of medicine may be registered as a Practitioner of Homoeopathic system of medicine in the Union territory of Puducherry, on payment of such registration fee as may be prescribed by Government by notification in the Gazette.
 (3) Such registered practitioner shall be entitled to recover in due course of law in respect of such practice any expenses, charges in respect of medicaments or other appliances or any fees to which he may be entitled.
 (4) Whenever the Director of Medical Services refuses to register a person as a practitioner in the Homoeopathic system of medicine, an appeal shall be made to Government in the Health Department.
+
+## Provision 4
+
 4. Right of registered practitioner. -- A practitioner shall be eligible to hold any appointment as a physician or other medical officer in any Homoeopathic dispensary, hospital or infirmary supported by or receiving a grant from the Government or local authority and treating patients according to the Homoeopathic system of medicine or any public establishment, body or institution dealing with such system of medicine.
 
 ## Provision 5
@@ -53,8 +56,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 9. Power to make rules. – (1) The Government may, by notification in the Official Gazette, make rules for the purpose of carrying into effect the provisions of this Act.
 (2) The rules made under this section shall be subject to the conditions of previous publication, and the date to be specified under clause (3) of section 23 of the General Clauses Act, 1897 (10 of 1897), shall not be less than one month from the date on which the draft of the proposed rules was published.
 (3) All rules made under this Act shall, as soon as may be after it is made, be laid before the Legislative Assembly of Puducherry while it is in session for a total period of not less than fourteen days which may be comprised in one session or in two successive sessions, and if before the expiry of the session in which it is so laid or the sessions aforesaid, the Assembly makes any modification in the rule or decides that the rule should not be made, the rule shall thereafter have effect, only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 

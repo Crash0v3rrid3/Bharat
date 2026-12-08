@@ -114,7 +114,3 @@ THE SECOND SCHEDULE (See proviso to section 3) Exemptions
 Explanation.—(1) For the purposes of exemption (6) in the premises a1 referred to in article (2) of the First Schedule every 10 watts shall be deem-ed to consume one and a half units in a month. ly
 (2) For the purposes of exemption (7), whether more than fifteen units ;is or, as.the case may be, twenty-five units, of energy have been, used in any 3y one month in any shop or tenement for which there is no meter or sub-meter shall be determined by dividing the total number of units supplied ite during that month to such shops or tenements in the building by the II number of such shops or tenements therein. tly he V. V: GIRT, mt P resident-. as les N. D. P. NAMBOODIRIPAD, on, Jt. Secy. to the Govt. of India. eh on, tial esi-
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-

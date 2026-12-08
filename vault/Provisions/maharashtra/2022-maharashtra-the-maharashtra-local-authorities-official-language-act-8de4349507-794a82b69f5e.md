@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) ―State Government‖ means the Government of Maharashtra;
 (j) ―State Marathi Language Committee‖ means a State Marathi Language Committee constituted under section 5C of the Maharashtra Official Languages Act, 1964 (Mah. V of 1965).
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1965-maharashtra-the-maharashtra-official-languages-act-7621ba07d2-11e273ded4ad]]
-
 ## Provision 3
 
 3. Official language of Local Authorities.— (1) The official language of all the Local Authorities in the State of Maharashtra shall be Marathi. Except the official purposes specified in sub-section (2), Marathi shall be the language to be used for all official purposes as well as purposes related to the public interface and public interest in all offices of the Local Authority, including,–

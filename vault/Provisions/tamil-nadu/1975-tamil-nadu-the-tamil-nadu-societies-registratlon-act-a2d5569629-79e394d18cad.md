@@ -34,11 +34,6 @@ CHAPTER II CONSTITUTION AND REGISTRATION. . (1) Subject to the provisions of sub
 (3) Nothing in this section shall apply to any society which has for its object the promotion of religion, athle-tics or sports (including indoor games).
 (4) Nothing contained in this Act shall be deemed to require the registration under this Act of any society formed, established, registered or incorporated under any other law.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 3]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 5]]
-
 ## Provision 5
 
 5. Any society which has for its object—
@@ -267,9 +262,4 @@ Provided that in relation to the territories specified in the Second Schedule to
 5. For every copy or extract of any *For every page Document in the custody of the Registrar Rs.10.
 6. For a search of documents *Hundred Rupees referred to in items 3 to 5 if the year of registration of the society is not given in the application.
 7. For an appeal under sub *Thousand Rupees section (5) or an apphcation under sub-section (6) of section 44 or for an appeal under sub-section (1) of sec-tion 45. *Substituted by Tamil Nadu Act No.24 of 2011, published in Tamil Nadu Government Gazette Extraordinary No.368, dated 27th September 2011, part IV, section 12 to take effect from 14th October 2011 by G.O.Ms.No.124, dated 12th October 2011.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 7]]
 

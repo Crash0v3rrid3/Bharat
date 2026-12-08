@@ -65,12 +65,6 @@ Provided that the State Government may, with the approval of the Central Governm
 (iv) any gratuity payable on the termination of service;
 (o) “woman” means a woman employed, whether directly or through any agency, for wages in any establishment.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 4
 
 4. Employment of, or work by, women prohibited during certain periods.—(1) No employer shall knowingly employ a woman in any establishment during the six weeks immediately following the day of her delivery, miscarriage or medical termination of pregnancy.
@@ -258,10 +252,6 @@ Provided that where under any such award, agreement, contract of service or othe
 29. Amendment of Act 69 of 1951.—In section 32 of the Plantations Labour Act, 1951.
 (a) in sub-section (1), the letter and brackets “(a)” before the words “in the case of sickness”, the word “and” after the words “sickness allowance” and clause (b) shall be omitted;
 (b) in sub-section (2), the words “or maternity” shall be omitted.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 32]]
 
 ## Provision 30
 

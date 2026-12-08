@@ -23,11 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) "part-time member" means the part-time member of the Authority referred to in clause (c) of Section 4 of the Act;
 (c) words and expressions used herein and not defined but defined in the Act shall have the meanings respectively assigned to them in the Act.
 
-## Provision 3
-
-3. Meeting allowance. —A part-time member shall be entitled to receive an allowance of twenty thousand rupees only, for a meeting of the Authority attended by him:
-Provided that where a Government officer is appointed as a part-time member, he shall not be paid any allowance for attending a meeting of the Authority.
-
 ## Provision 4
 
 4. Conveyance Allowance.—A part-time member shall, for attending a meeting of the Authority, be reimbursed Air-conditioned taxi charges of upto fifty kilometers or the actual expenses incurred by him, whichever is less and the reimbursement shall be claimed on self-certification basis, in case conveyance has not been provided by the Authority.

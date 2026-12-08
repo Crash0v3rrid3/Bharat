@@ -50,10 +50,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The provisions of section 23 of the General Clauses Act, 1897 (10 of 1897), shall apply to the exercise of a power given by sub-section (1) as they apply to the exercise of a power given by a Central Act to make rules subject to the condition of previous publication.
 (3) The Government may direct the port authority of any port to prepare, in accordance with such instructions as may from time to time be given to it, one or more draft schemes for the port, and the port authority shall comply with such direction.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-
 ## Provision 5
 
 5. Advisory Committees.—(1) The Government may, or if it decides to make any scheme under section 4, shall, constitute an Advisory Committee, to advise upon such matters arising out of the administration of this Act or any scheme made thereunder as the Government may refer to it for advice.

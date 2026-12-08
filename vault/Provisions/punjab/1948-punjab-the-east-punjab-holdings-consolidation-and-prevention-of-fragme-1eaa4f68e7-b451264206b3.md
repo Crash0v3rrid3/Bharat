@@ -110,7 +110,3 @@ CONSOLIDATION OF HOLDINGS
 Provided that no claim for compensation on account of extinction or diminution of the right of public highway, over such road, street, lane, path channel, drain, tank, pasture or other land reserved for common purposes shall be entertained.
 (4) The Consolidation Officer shall, after considering the objections, if any, made to the proposal, submit it with such amendments, if any, as he may consider necessary, to the settlement officer (Consolidation) together with the objections received, his recommendation thereon and a statement of the amounts of compensation, if any, which in his opinion are payable, and of the persons by whom and the persons to whom such re-compensation is payable. The decision of the Settlement Officer (Consolidation), on the proposal and regarding the amount of compensation and persons by whom such compensation if any is Payable, shall be final.
 
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-land-revenue-act-401ad33887-14628fa7c683#Provision 31]]
-

@@ -15,7 +15,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. — (1) These regulations may be called the Domestic Leased Circuits Regulations, 2007.
 (2) They shall come into force on their publication in the Official Gazette.
+
+## Provision 2
+
 2. Applicability.------ These regulations shall be applicable to every service provider who can access the subscribers directly for provision of Leased Circuits under the terms and conditions of its licence.
+
+## Provision 3
+
 3. Definitions. --In these regulations, unless the context otherwise requires,-
 (a) “Act” means the Telecom Regulatory Authority of India Act, 1997 (24 of 1997);
 (b) “Authority” means the Telecom Regulatory Authority of India established under sub-section (1) of section 3 of the Act;
@@ -36,6 +42,9 @@ CHAPTER II
 PROCEDURE RELATING TO PROVISION OF DOMESTIC
 LEASED CIRCUITS OR LOCAL LEAD OF
 DOMESTIC LEASED CIRCUIT
+
+## Provision 4
+
 4. Request for Provision of Domestic Leased Circuits or Local Lead of Domestic Leased Circuit.------ (1)Any specified service provider,--
 (a) who has an obligation under a contract with its subscriber or has any other arrangement with its subscriber to provide Domestic Leased Circuits; and
 (b) who does not have adequate Domestic Leased Circuits or resources for to provide the same under such contract or arrangement, may make a request in writing to any other specified service provider for providing Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be.
@@ -46,19 +55,31 @@ DOMESTIC LEASED CIRCUIT
 (c) the period of lease of the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, to be acquired;
 (d) technical information relating to Domestic Leased Circuits or Local Lead of Domestic Leased Circuit to be acquired ( including its type, capacity, or bandwidth);
 (e) other relevant details.
+
+## Provision 5
+
 5. Obligation of the specified service provider, to whom request has been made under regulation 4, to provide Domestic Leased Circuits or Local Lead of Domestic Leased Circuit(s).------ (1) The specified service provider to whom request has been made under regulation 4 for provision of the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit(s), as the case may be, shall, within thirty days of receipt of such request, send to the specified service provider who made such request(hereafter referred to as the requesting specified service provider),------
 (a) a confirmation of its ability to provide the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be;
 (b) a demand note giving therein the relevant details ( including charges and payment schedule), in case the other specified service provider to whom request has been made under regulation 4, confirms its ability to provide the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be;
 (c) details of payment schedule for providing the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be;
 (d) likely date of provisioning of the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, by the specified service provider.
 (2) In case it is not feasible for a specified service provider, to whom request has been made under regulation 4, to provide the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, to the requesting specified service provider, due to reason of non-availability of capacity or technical non-feasibility, the specified service provider shall, within thirty days after the receipt of the request, intimate the same in writing indicating the reasons thereof to the requesting specified service provider.
+
+## Provision 6
+
 6. Maintenance of records in certain cases.------ In case a specified service provider, to whom request has been made under regulation 4 to provide the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, is unable to provide the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, and intimates the reasons thereof to the requesting specified service provider, the service provider, to whom request has been made under regulation 4, shall, maintain record of each such case mentioning therein the reasons thereof and such records shall be maintained for all such cases for a period of one year beginning from the date of such intimation.
 CHAPTER III
 RATES FOR PROVISION OF DOMESTIC
 LEASED CIRCUITS OR LOCAL
 LEAD OF DOMESTIC LEASED CIRCUIT
+
+## Provision 7
+
 7. Tariff for Domestic Leased Circuits or Local Lead of Domestic Leased Circuit.-------- (1)The rates for the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, provided by a specified service provider to another specified service provider under these regulations other than those cases falling under sub-regulation (2) and regulation 8 shall be such as specified under Schedule IV to the Telecommunication Tariff Order 1999, or, as may be notified by the Authority under sub-section (2) of section 11 of the Act, as the case may be.
 (2) In case the rates for the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit as referred to in sub- regulation(1) have not been specified under the Schedule IV to the Telecommunication Tariff Order 1999, or, notified by the Authority under sub-section (2) of section 11 of the Act, the rates in such a case for the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit provided by a specified service provider to another specified service provider under these regulations shall be such as may be mutually agreed upon between such service providers.
+
+## Provision 8
+
 8. Provision for Domestic Leased Circuits or Local Lead of Domestic Leased Circuit on “Rent and Guarantee Terms” or “Special Construction basis” or “Contribution basis in certain cases.------(1) In case, the specified service provider, to whom request has been made under regulation 4,-
 (a) is unable to provide the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, to the requesting specified service provider who made such request, due to reason of non-availability of capacity or technical non-feasibility;
 (b) has intimated to the requesting specified service provider, the reasons thereof under sub-regulation (2) of regulation 5, the specified service provider, to whom request has been made under regulation 4, shall give an option to the requesting specified service provider to acquire the Domestic Leased Circuits or Local Lead of Domestic Leased Circuit, as the case may be, on “Rent and Guarantee Terms” or “Special Construction basis” or “Contribution basis” as may be offered by it to the requesting specified service provider.
@@ -70,6 +91,9 @@ CHAPTER IV
 SECURITY RELATING TO DOMESTIC
 LEASED CIRCUITS OR LOCAL
 LEAD OF DOMESTIC LEASED CIRCUIT
+
+## Provision 9
+
 9. Security and monitoring arrangements (including lawful interception) in relation to Domestic Leased Circuits.------- (1) A specified service provider, who owns the resources and provides the Domestic Leased Circuits to the subscriber, shall, without prejudice to any other law for the time being in force and the terms and conditions of its licence or any other instructions issued by the Government or any of its authorities or agencies or any liability of such subscriber,----
 (a) be responsible for bona fide use of its Domestic Leased Circuits so provided and be responsible for any misuse thereof;
 (b) be responsible for security and monitoring arrangements for Domestic Leased Circuits(including lawful interception) so provided to the subscriber.
@@ -84,10 +108,6 @@ LEAD OF DOMESTIC LEASED CIRCUIT
 CHAPTER V
 MISCELLENEOUS
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-
 ## Provision 10
 
 10. These regulations not to apply in certain cases. –Nothing contained in these regulations shall apply to any --
@@ -98,6 +118,9 @@ MISCELLENEOUS
 ## Provision 11
 
 11. Application of other laws not barred. –The provisions of these regulations shall be in addition to, and not in derogation of, any other law for the time being in force.
+
+## Provision 12
+
 12. Inspection and Auditing.----- (1) The Authority may, if it considers it expedient so to do, and to ensure compliance of the provisions of these regulations, by order in writing, direct any of its officers or employees or through one or more persons appointed by the Authority to inspect any the records maintained under regulation 6, and submit to the Authority a report in respect of such inspection.
 (2) The Authority, if it considers it expedient so to do, may require any specified service provider to whom a request has been made under regulation 4, to,--
 (a) get the records maintained under regulation 6 audited through one or more officers or persons appointed by the Authority and submit the report in respect of such audit to the Authority;

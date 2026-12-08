@@ -88,11 +88,6 @@ Provided that nothing contained in this section shall authorize the composition 
 (b) any other offence punishable with fine only, or
 (2) a procedure, under section 107 or section 109 of the Code of Criminal Procedure, 1973, pending before a Magistrate on the date of commencement of this Act from before “December 31, 2015” shall abate. Vide the Uttar Pradesh Act 35 of 1979, s. 9, and amended by Uttar Pradesh Act 29 of 2016 and 9 of 2018.
 
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 34]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 15
 
 15. Penalty for subsequent offence.— Whoever, having been convicted of an offence punishable under section 3 or section 4 of this Act, shall again be guilty of any offence punishable under either of such sections, shall be subject for every such subsequent offence to double the amount of punishment to which he would have been liable for the first commission of an offence of the same description:

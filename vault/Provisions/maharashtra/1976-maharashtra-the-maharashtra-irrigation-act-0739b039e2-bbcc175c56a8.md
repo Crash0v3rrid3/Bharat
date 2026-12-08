@@ -353,10 +353,6 @@ OBTAINING LABOUR FOR CANALS ON EMERGENCIES Procedure 90. (1) Whenever it appears
 PART X
 PENALTIES
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 176]]
-
 ## Provision 93
 
 93. (1) Whoever voluntarily and without proper authority— Penalty for

@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (12) “tenant” means a person who holds any Mehwassi land from a Mehwassi or an inferior holder as tenant, within the meaning of that term as defined in the Bombay Tenancy and Agriculture Lands Act, 1948 (Bom. LXVII of 1948), but does not including a permanent tenant;
 (13) words and expressions used but not defined in this Regulation, shall have the meaning assigned to them in the Bombay Land Revenue Code, 1879 (Bom. V of 1879), and the Bombay Tenancy and Agricultural Lands Act, 1948 (LXVII of 1948).
 
-**Citation candidates**
-
-- [[Statutes/central/1960-the-bombay-reorganisation-act-1f07f6d229-6a721b3872c5]]
-
 ## Provision 3
 
 3. Preparation of list of permanent tenants of Mehwassi lands.— (1) As soon as may be after the appointed day, the Mamlatdar shall cause a list of permanent tenants to be prepared for entry in the Record of Rights in accordance with Chapter XA of the Code.
@@ -117,10 +113,6 @@ Provided that, if the land has not been assessed the amount of compensation shal
 (c) If there be any trees or structures on the land, the compensation shall be the market value of such trees or structures, as the case may be.
 Explanation.— For the purpose of this section “market value” shall mean the value as estimated in accordance with the provisions of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894) in so far as the said provisions may be applicable.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 11
 
 11. Method of awarding compensation.— (1) Any Mehwassi entitled to compensation under section 10 may make an application therefor to the Collector in the prescribed form, within prescribed period.
@@ -138,10 +130,6 @@ Explanation.— For the purpose of this section “market value” shall mean th
 (a) The Collector appointed under section 8 of the Code, if the award does not exceed twenty-five thousand rupees, or
 (b) the commissions, if the award exceeds twenty-five thousand rupees.
 (3) Where the officer making such award is a Collector appointed under section 8 of the Code, and the amount of such award exceeds twenty-five thousand rupees, then such award shall not be made without the previous approval of the Commissioner.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 14
 

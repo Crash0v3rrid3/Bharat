@@ -88,6 +88,9 @@ Provided that the Manufactory Officer may permit such minor alterations to build
 ## Provision 13
 
 13. Manufactory premises to be enclosed.—The manufactory premises shall be enclosed by a compound wall with sufficient protection to prevent undue access from outside into manufactory premises. There shall not be more than one entrance and one exit.
+
+## Provision 14
+
 14. Maintenance of receptacles.- ***(a)(i) No receptacle, vat or other vessel shall be used in the manufactory, unless it has been gauged.
 (ii) The gauging shall be made by the Department of Weights and Measures under the provisions of the Standards of Weights and Measures (Enforcement) Act, 1985 (Central Act 54 of 1985) and the rules made thereunder.
 (iii) The gauging certificate issued by the Department of Weights and Measures shall be got attested by the Joint Commissioner of Prohibition and Excise, Chennai or any other officer authorized by the Commissioner.
@@ -98,6 +101,9 @@ Provided that the Manufactory Officer may permit such minor alterations to build
 (d) **** (Omitted by ibid.)
 (e) Vats used for storage of spirit and Indian-made foreign spirits shall be made of wood, stainless steel or any other material permitted by the Commissioner from time to time, and shall be fixed firmly to the ground. Vats used for storage of spirit and Indian-made foreign spirits shall not be injurious to health and be made of wood, stainless steel or any other material permitted from time to time. Vats intended for curing or maturing of Indian Made Foreign Spirits shall be made of wood or stainless steel. ** All the vats shall be of regular shape and shall be provided with proper arrangement for gauging as approved by the Department of Weights and Measures, with rods or glasses, with scales and tables showing the number of litres contained in them, to every tenth of a centimeter by either wet or dry or any other method of gauging as the Department of Weights and Measures decide to apply.
 (f) Every vessel shall be so fixed as to admit proper examination of its contents and as to drain the contents entirely from the vessel without the vessel being moved and shall not be altered in shape, position or capacity within seven days notice to the Manufactory Officer.
+
+## Provision 15
+
 15. Stock of rectified spirit.- (1) The quantity of rectified spirit required for the manufactory shall be fixed by the Commissioner, from time to time and it shall be drawn from the distillery fixed by the Commissioner. The licensee shall obtain the stock from the approved distillery on indents duly countersigned by the Manufactory Officer.
 (2) The stock of spirit when received at the manufactory shall be verified by the Manufactory Officer by volume and strength or for the quantity of pure alcohol in it and taken to the storage vats for spirit. The Manufactory Officer shall furnish a certificate of such verification with the result to the Distillery Officer concerned and shall keep a register showing the details of stock indented, passed by the distillery and the stock as received in the manufactory.
 (3) No allowance for any loss in transit from the distillery to the blending unit shall be ordinarily allowed:
@@ -121,11 +127,17 @@ Explanation:— For the purpose of this sub-rule, the term ―batch‖ means the
 (2) The strength of the establishment to be maintained for supervision of the operations at the manufactory shall ordinarily be one Excise Officer, one Excise Inspector and three Excise Guards, but the Commissioner may with the previous sanction of the Government increase or reduce the strength of the staff if he considers it necessary.
 (3) Every licensee shall pay the cost of the establishment including the allowances, leave salary and pension contribution for every month in advance.
 (4) Every licensee shall provide suitable residential accommodation to the satisfaction of the Commissioner to the staff, at rents not exceeding 10 per cent of the pay of the staff. * 16-A Inspection.- Notwithstanding anything contained in these rules and the exercise of similar powers by the Assistant Commissioner of prohibition and Excise, the Revenue Divisional Officers are authorized in their jurisdiction, to inspect the licences issued under these rules, and enter into and inspect the manufactory to check the accounts, take stocks, test the strength of any liquor that may be kept in the manufactory, take samples of such liquor for chemical test of analysis and exercise all such powers as may be deemed necessary to ensure that the licensee conforms to the terms and conditions of the licence granted to him.
+
+## Provision 17
+
 17. Import.-(1) A licensee may under bond, without prior payment of duty:
 (i) import rectified spirit; or
 (ii) procure rectified spirit from distilleries in the State. 2) Rectified spirit which does not conform to Indian Standard specifications shall not be imported or procured. 3) All consignments of spirits obtained by licensee shall be verified by volume and strength jointly by the Manufactory Officer and the licensee or his authorised agent. The net quantity received will be taken into account and verification for report sent to the Manufactory Officer and the Assistant Commissioner of Prohibition and Excise in order that duty may be collected on the excess shortage, if any in transit. The drums showing excess wastage if they are found to have been tampered with or if the wastages exceeds twice the wastage ordinarily allowed as transit wastage must be retained at the licensed premises for inspection of the Assistant Commissioner of Prohibition and Excise or other officer deputed by the Commissioner in this behalf. The spirits should be vatted immediately or within one day of the verification. If one or two drums be held over for want of storage capacity in the vat, the verification should be completed and the unvatted spirits kept in the drum.
 (4) The actual stock found on verification shall be entered in the stock register of spirits in Form-3.
 (5) An allowance of not more than one half of one percent will be made for wastage in transit in the case of spirits allowed to be imported or obtained from the distilleries in the State. The licensee shall pay duty at the rate prescribed under the Tamil Nadu Rectified Spirit Rules, 1959 for any wastage in excess of the allowance made where such losses could not be accounted for, to the satisfaction of Assistant Commissioner of Prohibition and Excise.
+
+## Provision 18
+
 18. Blending.- (1) Spirit required for compounding and blending shall be issued from the spirit store on requisition from the licensee in Form-4.
 (2) Indian-made foreign spirits must be coloured to resemble foreign liquor, the name of which it bears, No colouring matter shall be added to compound gin. *(3) No flavouring or colouring matter other than the one permitted under the Fruit Production Order, 1955 shall be added to the spirits.
 (4) As the strength of spirits is observed in the process of compounding, only the original strength of spirit shall be taken into account for changing duty.
@@ -138,6 +150,9 @@ Explanation:— For the purpose of this sub-rule, the term ―batch‖ means the
 (11) A record of blending and maturing operations shall be kept in Form-6.
 (12) No wastage shall be allowed in compounding or filtering. But an allowance of not more than one half of one percent shall be allowed in blending or maturing. * Any deficiency in excess, of the above limit shall be charged with duty at such a rate as applicable to Indian-made foreign spirits:
 Provided that the wastage shall be calculated on the quantity of Indian-made foreign spirit and not on its strength. **(13)The materials like water, flavoring essence and coloring matter used in the manufacture shall conform to the standards laid down in Prevention of Food Adulteration Act, 1954 or those laid down by Bureau of Indian Standards. No ingredients noxious to health shall be used in compounding, blending and bottling. The water used shall be of pure quality. It shall be got analysed by Government Chief Water Analyst once in a quarter and declared fit for human consumption. ***(14) The Indian-made foreign spirits shall be permitted to be passed for use from the manufactory, only when it has a minimum strength of 35 degree u.p. for Gin and 25 degree u.p. for all other kinds of spirits.
+
+## Provision 19
+
 19. Bottling.-(1) Bottling of spirits shall be carried out in the bottling room.
 (2) In bottling, the use of bottles of such capacity as are fixed by the Commissioner shall be allowed.
 (3) Omitted
@@ -162,10 +177,16 @@ Provided that the wastage shall be calculated on the quantity of Indian-made for
 21. ** Substituted by G.O.Ms.No.27, P&E (II), dated 01.04.2007.—Security Deposit:- (1) Every licensee shall make a deposit of a sum not exceeding **six lakhs of rupees as may be fixed by the Commissioner by way of security for the due observance of the terms and conditions of licence.
 (2) Every licensee shall execute an agreement binding himself, his heirs, legal representatives and assigns to observe all the conditions of licence and to reimburse the Government with the entire amount of duty and fee leviable on the quantity of spirit removed without prepayment of duty and fee and hypothecating the land, buildings and apparatus therein as security for the payment of all sums which may become due to the State Government. In lieu of executing the hypothecation deed, the licensee may deposit in cash or Government securities endorsed in favour of the Commissioner or any officer authorized by him for such value as the Commissioner may direct.
 (3) The bond referred to in sub-rule (2) shall remain in force until cancelled and shall be in such form as may be prescribed from time to time by the Commissioner.
+
+## Provision 22
+
 22. Payment of excise duty and ***Import fee.- (1) An excise duty at such rate as the State Government may prescribe from time to time, shall be paid by the licensee on the stock of Indian-made foreign spirits issued from a blending unit for local consumption within the Stage.
 (2) An excise duty at such rate as the State Government may prescribe from time to time, shall be paid by the person holding export permit for the stock of Indian-made foreign spirits exported to other States.
 (3) ****Omitted
 (4) An ****import fee of rupees five per bulk litre shall be paid by the licensee on the stocks of concentrates ****and special spirits and at the rate of Re.1/-(Rupee one only) per bulk litre on stocks of rectified spirit, neutral alcohol or silent spirit, absolute alcohol and denatured spirit imported for the manufacture of Indian-made foreign spirits. 22-A. Omitted 22-B. Alteration or modification of composition of spirit.-The licensee shall alter or modify the composition of spirit of each of the varieties of Indian-made foreign spirits for which the Commissioner has fixed a price, only after due information to the Commissioner.
+
+## Provision 23
+
 23. Accounts and registers.- (1) Every licensee shall maintain such accounts as may be specified by the Commissioner and such accounts shall be made available for inspection by the Manufactory Officer or other officers of Excise Department not below the rank of an Assistant Commissioner.
 (2) Every licensee shall preserve the permits, bills, invoices and registers and accounts relating to the transactions for a period of five years after the lapse of the year to which it relates.
 
@@ -178,6 +199,9 @@ Provided that the wastage shall be calculated on the quantity of Indian-made for
 (iv) the receipt of application for release of finished products;
 (v) the putting and taking away of lock tickets; and
 (vi) his night visits and all other actions taken by him with reference to his duties. He shall maintain a parallel set of account prescribed for maintenance by the licensee. When more than one officer is employed, each officer enter in consecutive order, the record of operations conducted by him and initial each entry. At the close of the week, a copy of the diary shall be submitted to the Assistant Commissioner of Prohibition and Excise punctually every Monday morning, together with the lock tickets which have been taken off during the week and their counterfoils. Superior officers inspecting the unit should invariably initial the diary, after entry of such remarks as they find necessary and should append to their initials, the hour and date of their visits.
+
+## Provision 25
+
 25. General conditions applicable to licensees.- (1) Every licence granted under the rules shall be for a period not exceeding one year, but in no case shall such period extend beyond the 31st March of the year following the year in which the licence is granted.
 (2) The licensee shall not sell, lease, rent or otherwise transfer the privilege granted to him under the licence without the previous sanction of the Commissioner. Before according the sanction, the Commissioner shall obtain the prior approval of the Government.
 (3) In case of neglect or refusal to make the deposit or to execute the agreement referred to in rule 21 within ten days on which the approval of his application for the licence has been communicated to him, such approval may be withdrawn, the licence rejected and the fee already deposited shall be forfeited. *(3-A) The licensee shall not manufacture Indian-made foreign spirits in excess of such quantity as may be fixed by the Government from time to time. **(3-B) No licensee shall manufacture any brand of Indian-made Foreign Spirits other than that specified in the licence or enter into any collaboration with any person for the manufacture of Indian Made Foreign Spirits, without the previous sanction of the Commissioner. ―, and (3-C) **Omitted
@@ -187,11 +211,17 @@ Provided that the wastage shall be calculated on the quantity of Indian-made for
 (7) No licensee shall carry on the process of purification of spirit by distillation, any blending, compounding, maturing or bottling operation unless previous intimation of the date on which and the time during which such operations are proposed to be carried out is given to the Manufactory Officer.
 (8) Every licensee shall allow the Manufactory Officer to test, measure or gauge the stocks of spirits whenever he deems necessary.
 (9) A licensee whose licence is suspended or cancelled or not renewed after expiry of its period, shall not dispose of the stock held by him except on the orders of the Commissioner.
+
+## Provision 26
+
 26. Imposition of fine or cancellation of licence not a bar to prosecution.- Forfeiture of security deposit or cancellation of the licence shall not relieve the licensee from liability of being prosecuted for any specific offence committed by him against the Act.
 
 ## Provision 27
 
 27. ** Omitted by SRO A-33 (e)/83.—Omitted
+
+## Provision 28
+
 28. Suspension or cancellation of licence.- (1) The Commissioner may without prejudice to any other proceedings which may be taken against the licensee by an order in writing, suspend or cancel the licence or forfeit the deposit made under these rules, if the licensee or any person in his employment contravenes any of the provisions of the Act or the rules made thereunder or the conditions of the licence, provided that before proceeding under this rule the Commissioner shall give the licensee a notice in writing stating the grounds on which it is proposed to take action against him and requiring him to show cause against it within such time not ordinarily exceeding 14 days as may be specified in the notice.
 (2) The licensee shall not be entitled to claim any compensation on account of suspension or cancellation or non-renewal of the licence.
 (3) Nothwithstanding anything contained in the said sub-rule (1), the Commissioner may cancel a licence without any notice if the licensee is adjudged as an insolvent by a competent court.
@@ -199,8 +229,17 @@ Provided that the wastage shall be calculated on the quantity of Indian-made for
 ## Provision 29
 
 29. Government no liable for loss of spirit. – The Government shall not be held responsible for the destruction or loss damage of any spirits stored in the blending unit by fire or theft or by gauging or by any other cause whatsoever. In case of fire or other accident, the Manufactory Officer shall immediately attend and open the manufactory, if necessary at any hour, by day or night.
+
+## Provision 30
+
 30. Licensee to inform Excise Officer of certain matters.-Every licensee shall report to the Excise Officer all instances which come to his knowledge that any person empowered by him in the transport, storage and sale of India-made foreign spirits has committed any breach of any provisions of the Act of rules.
+
+## Provision 31
+
 31. Disposal of the stock of spirits, etc., in the event of the licence being cancelled, etc.- On the expiry of the licence or if the licence is cancelled or suspended, the balance of the stock of spirit in all form and of Indian-made foreign spirits in the blending unit shall be disposed of in such manner as the Commissioner may direct. The cost of Excise establishment at the blending unit till the disposal of the spirits and Indian-made foreign spirits shall be recovered from the licensee.
+
+## Provision 32
+
 32. Licensee to abide by orders of Commissioner, etc.- The licensee shall be bound by all additional general rules relating to the manufacture of Indian-made foreign spirits which may hereafter be made and by all special orders issued by the Commissioner from time to time, and he shall cause all persons employed by him in the transport and sale of Indian- made foreign spirit, to obey all such rules and orders.
 
 ## Provision 33
@@ -210,6 +249,9 @@ Provided that the wastage shall be calculated on the quantity of Indian-made for
 ## Provision 34
 
 34. Certain provisions of Act to apply to breach of rules.— The provisions of sections 13 and 14. Chapter V of the Act shall apply mutatis mutandis to be breach of all or any of these rules.
+
+## Provision 35
+
 35. Power to exempt.-- The Government may, by notification, subject to such conditions, if any, as the Government may specify in such notification exempt, whether prospectively or retrospectively, any person or class of persons from the operation of these rules. FORM NO.1 (See rule 4) Application for licence to manufacture Indian-made Foreign Spirits (Delete the portion not applicable) To The Commissioner and Secretary to Government, Prohibition and Excise Department. Fort St George, Chennai – 600 009. Through the Commissioner of Prohibition and Excise, Chennai – 600 005. Sir, I /We …………………………. of……………………………………. ( here enter address) request that I/ We may be granted / privilege the accompanying licence of manufacturing Indian- made foreign spirits during the Year ending on the 31st March 20…. may be renewed for period I/ We furnish below the particulars required under rule 5 of the Tamil Nadu Indian-made Foreign Spirits (Manufacture) Rules, 1981:-
 (a) (i) Solvency of the applicant. In the case of private individual the personal solvency of the applicant with details of property owned.
 (ii) Whether a solvency certificate from the Tahsildar or Independent Deputy Tahsildar is enclosed.

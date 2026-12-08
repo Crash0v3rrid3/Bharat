@@ -53,10 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 METRO RAILWAY ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-national-capital-region-planning-board-act-e129805224-16879f1cc4ba#Provision 2]]
-
 ## Provision 3
 
 3. General Manager.—The Central Government may, for the purposes of this Act, appoint a General Manager for every metro railway.
@@ -110,10 +106,6 @@ Explanation.—For the purposes of this sub-section, where the substance of the 
 (2) Every objection under sub-section (1) shall be made to the competent authority in writing and shall set out the grounds thereof and the competent authority shall give the objector an opportunity of being heard, either in person or by an agent or by a legal practitioner, and may, after hearing all such objections and after making such further enquiry, if any, as the competent authority thinks necessary, by order, either allow or disallow the objections.
 Explanation.—For the purposes of this sub-section “legal practitioner” has the same meaning as in clause (i) of sub-section (1) of section 2 of the Advocates Act, 1961 (25 of 1961).
 (3) Any order made by the competent authority under sub-section (2) shall be final.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 10
 
@@ -262,10 +254,6 @@ Provided that before issuing any notification under this clause, the Central Gov
 (ii) if it cannot be delivered or tendered, by delivering or tendering it to the agent of such owner or person or any adult male member of the family of such owner or person or by affixing a copy thereof on the outer door or on some conspicuous part of the premises in which such owner or person is known to have last resided or carried on business or personally worked for gain; or failing service by these means;
 (iii) by post.
 (5) Every person shall be bound to comply with any direction contained in any notification issued under sub-section (1).
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-requisitioning-and-acquisition-of-immovable-property-act-3c7c1bf41f-27bbd26b4bb2#Provision 3]]
 
 ## Provision 22
 

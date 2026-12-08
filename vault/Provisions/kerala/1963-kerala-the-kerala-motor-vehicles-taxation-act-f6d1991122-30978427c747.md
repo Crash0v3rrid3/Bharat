@@ -175,7 +175,3 @@ SCHEDULE 1 See Section 3 (1) Maximum quantify tax For vehicles For ul/m Chm of z
 (1) Vehicles exceeding 9,000 kg. but not exceeding 9,500 kg. in laden weight 575‘00 90000 (1:) Vehicles exceeding 9,500 kg. but not exceeding 10,500 kg. in laden weight 625-00 975-00
 (1) Vehicles exceeding 10,500 kg. in laden weigh!. 725-00 1,125-00 c? 4:7-
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
-

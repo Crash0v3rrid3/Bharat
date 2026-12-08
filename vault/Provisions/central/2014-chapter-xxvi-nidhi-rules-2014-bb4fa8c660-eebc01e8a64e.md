@@ -205,10 +205,6 @@ Provided that the total loans against immovable property excluding mortgage loan
 Provided that such securities duly discharged shall be pledged with Nidhi and the maturity date of such securities shall not fall beyond the loan period or one year whichever is earlier:
 Provided further that in the case of loan against fixed deposits, the period of loan shall not exceed the unexpired period of the fixed deposits.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 69]]
-
 ## Provision 16
 
 16. Rate of interest.—The rate of interest to be charged on any loan given by a Nidhi shall not exceed seven and half per cent above the highest rate of interest offered on deposits by Nidhi and shall be calculated on reducing balance method:
@@ -221,6 +217,9 @@ Provided that Nidhi shall charge the same rate of interest on the borrowers in r
 (3) The Director shall be eligible for re-appointment only after the expiration of two years of ceasing to be a Director.
 (4) Where the tenure of any Director in any case had already been extended by the Central Government, it shall terminate on expiry of such extended tenure.
 (5) The person to be appointed as a Director shall comply with the requirements of sub-section (4) of Section 152 of the Act and shall not have been disqualified from appointment as provided in section 164 of the Act.
+
+## Provision 18
+
 18. Dividend.- A Nidhi shall not declare dividend exceeding twenty five per cent or such higher amount as may be specifically approved by the Regional Director for reasons to be recorded in writing and further subject to the following conditions, namely:—
 (a) an equal amount is transferred to General Reserve;
 (b) there has been no default in repayment of matured deposits and interest; and
@@ -270,6 +269,9 @@ Explanation.- For the purposes of this rule, the term ‘loan to value ratio’ 
 23. Power to enforce compliance.—(1) For the purposes of enforcing compliance with these rules, the Registrar of companies may call for such information or returns from Nidhi as he deems necessary and may engage the services of chartered accountants, company secretaries in practice, cost accountants, or any firm thereof from time to time for assisting him in the discharge of his duties.
 (2) In respect of any Nidhi which has violated these rules or has failed to function in terms of the Memorandum and Articles of Association, the concerned Regional Director may appoint a Special Officer to take over the management of Nidhi and such Special Officer shall function as per the guidelines given by such Regional Director:
 Provided that an opportunity of being heard shall be given to the concerned Nidhi by the Regional Director before appointing any Special Officer.
+
+## Provision 24
+
 24. Penalty for non-compliance.- If a company falling under rule 2 contravenes any of the provisions of the rules prescribed herein, the company and every officer of the company who is in default shall be punishable with fine which may extend to five thousand rupees, and where the contravention is a continuing one, with a further fine which may extend to five hundred rupees for every day after the first during which the contravention continues. Annexure Form NDH-1 Return of Statutory Compliances Pursuant to sub rule (2) of rule 5 of Nidhi Rules, 2014
 1. Corporate Identification Number (CIN) of Nidhi:
 2. (a) Name of the Nidhi:
@@ -338,8 +340,4 @@ HALF YEARLY RETURN (All information shall be furnished for the half year ended 3
 (a) Outstanding at the beginning of the half year
 (b) Redeemed during the period
 (c) Outstanding at the end of the half year Verification I am authorized by the Board of Directors of the Company vide resolution no…………. dated…………… to sign this form and declare that all the requirements of Companies Act, 2013 (18 of 2013) and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given hereinabove is true, correct and complete including the attachments to this form and nothing material has been suppressed. It is hereby further certified that the professional (Name and Type i.e. C.A/CS/CWA/ to Given) certifying this form has been duly engaged for this purpose. To be digitally signed by Designation (to be given) DIN of the person signing the form Certificate by practicing professional I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 (18 of 2013) and rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars including attachment(s) from the original records maintained by the Company (name of Nidhi) which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed. I further certify that; a. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order: b. All the required attachments have been completely and legibly attached to this form; c. It is understood that I shall be liable for action under Section 448 of the Companies Act, 2013 for wrong certification, if any found at any stage. Signature Chartered Accountant/ Cost Accountant/Company Secretary in practice whether Associate or Fellow Membership No. and also CP No. Note: This eform has been taken on file maintained by the Registrar of Companies through electronic mode and on the basis of statement of correctness given by the filing company. Attention is also drawn to provisions of Section 448 which provide for punishment for false statement and certification. F. No. 1/24/2013-CL-V RENUKA KUMAR, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 448]]
 

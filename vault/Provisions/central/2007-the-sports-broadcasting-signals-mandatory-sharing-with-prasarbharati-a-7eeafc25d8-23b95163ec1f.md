@@ -58,10 +58,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 MANDATORY SHARING OF SPORTS BROADCASTING SIGNALS WITH PRASAR BHARATI
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-prasar-bharati-broadcasting-corporation-of-india-act-b0030135fd-2986f7522e26#Provision 3]]
-
 ## Provision 3
 
 3. Mandatory sharing of certain sports broadcasting signals.–(1) No content rights owner or holder and no television or radio broadcasting service provider shall carry a live television broadcast on any cable or Direct-to-Home network or radio commentary broadcast in India of sporting events of national importance, unless it simultaneously shares the live broadcasting signal, without its advertisements, with the Prasar Bharati to enable them to re-transmit the same on its terrestrial networks and Direct-to-Home networks in such manner and on such terms and conditions as may be specified.

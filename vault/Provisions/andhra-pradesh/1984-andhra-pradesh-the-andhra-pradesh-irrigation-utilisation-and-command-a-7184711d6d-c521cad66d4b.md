@@ -105,6 +105,9 @@ Provided that the members including the President of the Pipe Committee shall co
 (f) to supervise the irrigation system with a view to preventing waste of water and damage to the system;
 (g) to perform such other functions as may be prescribed.
 6. Irrigation Officer to carry out works on failure of pipe committee - If the pipe committee fails to carry out obligations on behalf of the land holders as required by or under this act, the Irrigation Officer may, after giving notice to the pipe committee, carryout the said obligations and recover the costs thereof from the land holders in the manner provided in section 5.
+
+## Provision 7
+
 7. Power to constitute board committees, etc. - The Government may, in order to carry out the purposes of this Act, by notification constitute such board, committee or other body for one or more command areas or any parts thereof as may be specified therein; and invest the board, committee or body so constituted with such powers and functions as they may deem fit.
 CHAPTER III
 OBLIGATIONS OF LAND HOLDERS

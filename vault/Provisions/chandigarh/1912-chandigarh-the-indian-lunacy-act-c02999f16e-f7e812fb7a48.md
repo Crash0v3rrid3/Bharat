@@ -39,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 PART II Reception, Care and Treatment of Lunatics
 CHAPTER II Reception of Lunatics
 
-**Citation candidates**
-
-- [[Provisions/central/1900-the-prisoners-act-726284621c-23c0ac5ba126#Provision 30]]
-
 ## Provision 4
 
 4. Reception of persons in asylum.—(1) No person other than a criminal lunatic or a lunatic so found by inquisition shall be received or detained in an asylum without a reception order save as provided by sections 8, 16 and 98:
@@ -74,6 +70,9 @@ Provided that any person in charge of an asylum may, with the consent of two of 
 ## Provision 8
 
 8. Detention of lunatic pending enquiry.—Upon the presentation of the petition, the Magistrate may make such order as he thinks fit for the suitable custody of the alleged lunatic pending the conclusion of the enquiry.
+
+## Provision 9
+
 9. Consideration of petition.-The petition shall be considered in private in the presence of the petitioner, the alleged lunatic (unless the Magistrate in his discretion otherwise directs), any person appointed by the alleged lunatic to represent him and such other persons as the Magistrate thinks fit.
 
 ## Provision 10
@@ -166,11 +165,6 @@ Provided that no reception order shall continue to have effect—
 ## Provision 24
 
 24. Reception and detention of criminal lunatics.—An order under section 330 or sections 335 and 336 of the Code of Criminal Procedure, 1973. or under section 30 of the Prisoners Act, 1900 or under section 145 of the Army Act, 1950 (46 of 1950), directing the reception of a criminal lunatic into any asylum which is prescribed for the reception of a criminal lunatic shall be sufficient authority for the reception and detention of any person named therein in such asylum or any other asylum to which he may be lawfully transferred. Reception after inquisition
-
-**Citation candidates**
-
-- [[Provisions/central/1900-the-prisoners-act-726284621c-23c0ac5ba126#Provision 30]]
-- [[Provisions/central/1950-the-army-act-0f928169cf-9e1c72453312#Provision 145]]
 
 ## Provision 25
 
@@ -319,7 +313,13 @@ Provided that no manager so appointed shall without the permission of the Court�
 
 52. Dissolution and disposal of property of partnership on a member becoming lunatic.—(I) Where a person, being a member of a partnership firm, is found to be a lunatic, the Court may, on the application of the other particulars, or of any person who appears to the Court to be entitled to require the same, dissolve the partnership.
 (2) Upon such dissolution, or upon a dissolution by decree of Court or otherwise by due course of law, the manager of the estate may, in the name and on behalf of the lunatic, join with the other partners in disposing of the partnership property upon such terms, and shall do all such acts for carrying into effect the dissolution of the partnership as the Court shall think proper.
+
+## Provision 53
+
 53. Disposal of business premises.-Where a lunatic has been engaged in business the Court may, if it appears to be for the lunatic's benefit that the business premises should be disposed of, order the manager of the estate to sell and dispose of the same, and the moneys arising from such sale shall be applied in such manner as the Court may direct.
+
+## Provision 54
+
 54. Manager may dispose of lease.-Where a lunatic is entitled to a lease or under-lease, and it appears to be for the benefit of his estate that it should be disposed of, the manager of the estate may, by order of the Court surrender assign or otherwise dispose of the same to such person for such valuable or nominal consideration, and upon such terms, as the Court thinks fit.
 
 ## Provision 55
@@ -424,6 +424,9 @@ Provided that no manager so appointed shall without the permission of the Court-
 ## Provision 79
 
 79. Relative may sue for an account.—Any relative of a lunatic may with the leave of the District Court sue for an account from any manager appointed under this chapter, or from any such person after his removal from office or trust, or from his legal representative in case of his death, in respect of any estate then or formerly under his care or management or of any sums of money or other property received by him on account of such estate.
+
+## Provision 80
+
 80. Removal of managers and guardians. -(1) The District Court, for any sufficient cause, may remove any manager appointed by it not being the Curator, and may appoint such Curator or any other fit person in his place, and may compel the person so removed to make over the property in his hands to his successor, and to account to such successor for all money received or disbursed by him.
 (2) The Court may also for any sufficient cause, remove any guardian of the person of the lunatic appointed by it, and may appoint any other fit person in his place.
 (3) The Collector, for any sufficient cause, may remove any manager of the estate of a lunatic or guardian of the person of a lunatic appointed by him, and may appoint any other fit person in place of such manager or guardian; and the District Court, on the application of the Collector, may compel any manager removed under this section to make over the property and all accounts in his hands to his successor for all money received or disbursed by him.
@@ -431,6 +434,9 @@ Provided that no manager so appointed shall without the permission of the Court-
 ## Provision 81
 
 81. Penalty on manager for refusing to deliver accounts or property.—The District Court may impose a fine not exceeding five hundred rupees on any manager of the estate of a lunatic who wilfully neglects or refuses to deliver his accounts or any property in his hands within the time fixed by the Court, and may realize such fine as if it were a sum due under a decree of the Court, and may also commit the recusant to the civil jail until he delivers such accounts or property.
+
+## Provision 82
+
 82. Proceedings in lunacy to cease or to be set aside if the court finds that the unsoundness of mind has ceased.-(l) When any person has been found under this chapter to be of unsound mind and it is subsequently shown to me District Court that there is reason to believe that such unsoundness of mind ceased, such Court may make an order for inquiring whether such person is still of unsound mind and incapable of managing himself and his affairs.
 (2) The inquiry, shall, as far as may be, be conducted in the same manner as if prescribed in this chapter for an inquisition into the unsoundness of mind of an alleged lunatic, and if it is found that the unsoundness of mind ceased, me Court shall order all proceedings in the lunacy to cease or to be set aside on such terms and conditions as to the Court may seem fit.
 
@@ -439,6 +445,9 @@ Provided that no manager so appointed shall without the permission of the Court-
 83. Appeals.—An appeal shall lie to the High Court from any order made by a District Court, under this chapter.
 PART IV Miscellaneous
 CHAPTER VI Establishment of Asylums
+
+## Provision 84
+
 84. State Government may establish or licence the establishment of asylums. -The aState Government may establish or licence the establishment of asylums at such places as it thinks fit if it is satisfied that provision has been or will be made for the curative treatment therein of persons suffering from mental diseases. 84-A. Power to cancel licence if provision for curative treatment is insufficient.—If in any licensed asylum no provision for curative treatment has been made, or the State Government considers that the provision made is insufficient, the State Government may require the person in charge of the asylum to take such measures for making or supplementing such provision as it may deem necessary, and, if such person does not comply with the requisition within a reasonable time, the State Government may revoke licence.
 
 ## Provision 85
@@ -476,6 +485,9 @@ Provided that an order directing recovery out of such estate shall be made only 
 (2) In the case of any such lunatic under detention immediately before the commencement of Part III of the Government of India Act, 1935 (26 Geo. 5 c. 2), the amount payable by State Government on account of the cost of his maintenance shall be determined in accordance with any general or special orders of the President-in-Council in force immediately before that date and applicable to his case. 89-B. Incidence of costs of maintenance payable by Government.-(1) When under the provisions of this Act the cost of the maintenance of a lunatic is payable by the Government, then such cost shall be payable—
 (a) in the case of a lunatic not domiciled in India by the State Government of the State in which the reception order or the order under Sec. 25, as the case may be, was made; and
 (b) in the case of a lunatic domiciled in "India, by the State Government of the State in which the lunatic has last resided for a period of five years before the reception order or the order under Sec. 25, as the case may, be, was made; or, if the lunatic has not been resident in any one State for such period, by the State Government of the State in which such order was made.
+
+## Provision 90
+
 90. Saving of liability of relatives to maintain lunatic.-The liability of any relative or person to maintain any lunatic shall not be taken away or affected by any provision contained in this Act.
 CHAPTER VIII Rules
 

@@ -229,10 +229,6 @@ Explanation.-An act or offence is said to be committed in consequence of abetmen
 
 42. ve. 45.—Any person who without Just cause fails to communicate information Fal.lure to g in his possession regarding an outbreak of fire shall be deemed to have f. committed an offence punishable under section 176 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 43
 
 43. ilfully rescue.—Any person who wilfully obstructs or interferes with any member of Penalty for the Fire Service who is engaged in firefighting operations, shall be punished obstructing with imprisonment for a term which may extend to three months, or with fine operations. which may extend, to five thousand rupees, or with both. 11-26 GUJARAT GOVERNMENT GAZETTE, Ex, 01-04-2013 PART-IV rtport. 44. Any person who knowingly gives or causes to be given a false report of the outbreak of a fire to any person authorised to receive such report by means of a statement, message or otherwise shall be punished with imprisonment which may extend to three months or with fine which may extend to one thousand rupees, or with both. ncebya 45. (1) Where an offence punishable under this Act has been committed by mpany. a company, every person who, at the time the offence was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:

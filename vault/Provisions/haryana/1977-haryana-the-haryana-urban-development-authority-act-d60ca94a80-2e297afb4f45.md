@@ -32,6 +32,9 @@ CHAPTER M CONSTITUTION OFLOCAX,DEVELOP$BhTAUTHORfTIES
 66. Filling of vacancies. URBAN DEVELOPMENT AUTHORIT)': Havana Act
 67. Meetingofvacancies.
 69. Temporary association of persons.
+
+## Provision 70
+
 70. Validation of acts and proceedings. . StaE . Object of the Local Development Authority. '. Master plan for the development area. - -. Sector development plans. I. Submission of plans to the S&te Govemmcni Iur approval. 7'6. Procedure to be follaived in the preparation and approval cf ~1.n. I I. Date ofc oiimience=ciit of plan. 7 3. Maintenance and improvement of facade of certain buildings arterial roads. . Amendment of Plan. EC. Een:e!o;::?er:: sf !a& b- f l:c !or.! dpve!oped =en.
 82. Permission or refusal in respect of uses of I and and buildings.
 83. Applicability of Haryana Act 8 of. . Application of certain existing provisions. . Trader ofassets, liabilities, powers etc. to Local Deveiopmeoi Authulity.
@@ -330,10 +333,6 @@ Provided further that where any land belonging to the Government has been grante
 Provided h a t t he State Government may, By notification in the Oficial Gazette, enhance, the aforementionedp ercentage of the increase in the stamp duty upto five percent. ( ) All coIlection resulting from the said increase shall, after deduction of incidental expenses, ifany, be allocated and paid bythe State Government in its discretion either to the Local Development Authority alone or as the case may be, in such proportion as may fiom time to time bc determined, in such manner and in accordance %vitb such principles as the State Government may notify in the Official Gmxtte.
 (3) For purpose of this section, section 27 of the Indian Stamp Act, 1899, shall be read as if it specifically required the particulars referred to
 URBAN DEVELOPMENT AUTHOMR 1:H aryana Act therein to be separately set forth in respect of property within thc Local Development Authority and property situated outside such area. ( ) For the purposes of this section, section 64 of the Indian Stamp Act, 1899 shall be so read and construed as if it referrcd to the Local Development Authority as well as to the State Government.
-
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
 
 ## Provision 98
 

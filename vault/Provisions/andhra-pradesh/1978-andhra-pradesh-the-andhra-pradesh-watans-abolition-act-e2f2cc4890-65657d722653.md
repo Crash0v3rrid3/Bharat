@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (j) ‘watandar’ or ‘holder of a watan’ means a person who has been recognised by the competent authority to have a right to hold a watan.
 (2) The words and expressions used and not defined in this Act but defined in the Andhra Pradesh (Telangana Area) Land Revenue Act, 1317 F (Act VIII of 1317 F)., shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 3
 
 3. Abolition of certain watans together with the right to hold office and the incidents thereof – (1) With effect on and from the appointed day, notwithstanding anything in any law, custom, usage, settlement, grant, sanad or order-
@@ -64,10 +60,6 @@ Explanation:- (a) In calculating the average scale of remuneration, three immedi
 (1) If any person is aggrieved consequent on the extinguishment or modification of any rights to, or interest in his property and if no amount for such extinguishment or modification has been provided for in this Act such person may apply to the Collector for payment of an amount therefor.
 (2) An application under sub-section (1) shall be made to the Collector in the prescribed form and within the prescribed time.
 (3) The Collector shall, on receipt of such application and after holding an enquiry in the prescribed manner, make an award determining the amount payable in the manner and according to the method provided for in sub-section (1) of section 23 and section 24 of the Land Acquisition Act, 1894 (Central Act 1 of 1894).
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 6
 

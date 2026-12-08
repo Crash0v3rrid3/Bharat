@@ -63,10 +63,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 9. Officers to be public servants.– All officers appointed or authorised to act under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 10
 
 10. Power to make Rules.– (1) The Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.

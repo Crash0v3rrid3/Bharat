@@ -293,12 +293,6 @@ THIRD SCHEDULE Part-A Securities and Exchange Board of India (Depositories and P
 CODE OF CONDUCT FOR PARTICIPANTS
 1. A participant shall make all efforts to protect the interests of investors.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 16]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 3]]
-
 ## Provision 2
 
 2. A participant shall always endeavour to—

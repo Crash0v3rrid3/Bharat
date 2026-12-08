@@ -11,6 +11,18 @@ Original: [[Statutes/central/2003-the-telecom-regulatory-authority-of-india-cont
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and Commencement.- (1) These Rules may be called the Telecom Regulatory Authority of India (Contributory Provident Fund) Rules, 2003.
+(2) They shall be deemed to have come into force on the date of their publication in the Official Gazette.
+
+## Provision 3
+
+3. Constitution of the Fund. - (1) The Authority shall constitute a Fund to be called The Telecom Regulatory Authority of India Contributory Provident Fund.
+(2) The Fund shall be maintained in rupees.
+(3) All sums paid into the Fund under these rules shall be credited to an account named “The Telecom Regulatory Authority of India Contributory Provident Fund.”
+(4) The Fund shall constitute an irrevocable trust for the benefit of the subscribers.
+
 ## Provision 4
 
 4. Assets of the Fund.– The Fund shall consist of.-
@@ -19,22 +31,37 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) balance transferred from any other Provident Fund where such transfers are authorised by the Board;
 (d) money lapsed to the Fund in accordance with the provisions of these rules; and
 (e) securities purchased with Fund accretions and any capital gains arising from the transfer of capital assets of the Fund.
+
+## Provision 5
+
 5. Administration of Funds and audit.- (1) The total amounts received as the Authority‟s contributions and towards the subscriber‟s subscriptions to the Fund shall be credited to respective accounts.
 (2) All amount lapsed to the Fund and not profits or losses, if any, from the sale of the investments, shall be transferred to the „Lapsed Account‟.
 (3) All interests, rent and other income accrued or realised, as the case may be, shall be credited to an account to be called the „Interest Income Account‟.
 (4) All moneys belonging to the Fund shall be invested in the manner as specified in the orders / instructions issued by the Government of India in the Ministry of Finance from time to time or in the manner specified under provisions of Indian Trust Act, 1882 (2 of 1882).
 (1) The accounts of the Fund shall be audited by the authority auditing the accounts of the Authority.
+
+## Provision 6
+
 6. Management of the Fund.- (1) The Custody, control and management of the Fund shall be vested in the Board consisting of the following persons: -
 (a) Adviser(Administration and Legal) who shall be the ex-officio President;
 (b) Deputy Adviser (Finance and Accounts) who shall be ex-officio Trustee;
 (c) Deputy Adviser(Administration and Legal) who shall be ex-officio Trustee;
 (d) Two representatives of the employees of Authority of which one shall be a from Authority‟s staff cadre from division other than Administration and Legal Division, and the other shall be female representative of the employees of the Authority to be nominated by the Chairperson.
 (2) An officer from the Finance and Accounts Wing of the Authority, nominated by the Chairperson, shall be the Secretary. The Secretary shall have the assistance of such staff provided by the Authority as the Chairperson may, from time to time, determine. It shall be the duty of the Secretary to convene meetings of the Board, to keep records thereof, take necessary steps to ensure proper maintenance of accounts and to carry out the decisions of the Board.
+
+## Provision 7
+
 7. Term of Office of the Board of Trustees.- (1). Every Trustee, other than an ex-officio trustee, shall subject to these rules hold office for a period of two years commencing from the date on which the nomination is made.
 (2) Where any casual vacancy occurs in the office of a Trustee (other than an ex-officio Trustee), the Chairperson may nominate a subscriber of the Fund as Trustee to fill such vacancy and any Trustee so nominated shall hold office for the unexpired term of office of the Trustee in whose place he is so nominated.
 (3) An outgoing Trustee shall be eligible for re-nomination.
+
+## Provision 8
+
 8. Resignation and cession of Trustee.- (1) A trustee other than ex- officio Trustees, may resign his office by a letter addressed to the Chairperson and his office shall become vacant from the date on which the resignation is accepted by the Chairperson.
 (2) If a Trustee other than an ex-officio Trustee fails to attend three consecutive meetings of the Board, without obtaining leave of absence from the President, he shall cease to be a Trustee, provided that the Board may of its own motion or on an application made by such Trustee in this behalf restore a Trustee to his office if it is satisfied that there were reasonable grounds for the absence.
+
+## Provision 9
+
 9. Disqualification for the Trusteeship and removal.- (1) A person shall be disqualified for being a Trustee,-
 (a) if he is an un-discharged insolvent;
 (b) if he is declared to be of unsound mind by a competent court;
@@ -43,6 +70,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) If any question arises whether any person is disqualified under sub-rule (1), it shall be referred to the Chairperson whose decision on the question shall be final.
 (3) The Authority may, if in its opinion that such Trustee has ceased to represent the interest which he purports to represent on the Board in terms of clause (d) of sub-rule
 (1) of rule 6 after giving him reasonable opportunity of making any representation against the proposed action, remove any Trustee from his office.
+
+## Provision 10
+
 10. Meetings and Quorum.- (1) The Board shall meet at New Delhi at such time as may be appointed in this behalf by the President. The President may, whenever he thinks fit, and shall within 15 days of the receipt of a requisition in writing from not less than two Trustees, call for a meeting of the Board.
 (1) Notice of not less than fifteen days in respect of a meeting of the Board shall be given to every trustee:
 Provided that when the President calls for a meeting for consideration of any matter which in his opinion is urgent at a notice shorter than fifteen days such shorter notice shall be deemed to be sufficient notice for the purpose of this rule.
@@ -51,10 +81,23 @@ Provided that when the President calls for a meeting for consideration of any ma
 (d) of sub-rule(1) of rule 6 of this rule.
 (5) If at any meeting a quorum is not present, the President shall adjourn the meeting to a date not later than 7 days from the date of original meeting, informing the Trustees of the time and place of adjourned meeting and it shall thereupon be lawful to dispose of the business at such adjourned meeting irrespective of the number of Trustees present thereat.
 (6) Every question considered at a meeting of the Board shall be decided by a majority of votes of the Trustees present and voting and in the event of an equality of votes and President shall exercise a second or casting vote.
+
+**Citation candidates**
+
+- [[Provisions/central/2003-the-telecom-regulatory-authority-of-india-contributory-provident-fund-f4ee4b3a34-35396c25ce69#Provision 6]]
+
+## Provision 11
+
 11. Minutes of the Meeting.- (1) The minutes of the meeting of the Board shall be kept by the Secretary of the Board. On the confirmation of such minutes with or without modifications at the next meeting of the Board, the minutes so confirmed shall be recorded in the minute book and signed by the President and the minutes so recorded and so signed shall be the proof of the correctness thereof.
 (2) No act or proceedings of the Board shall be deemed to be invalid by reason merely of any vacancy in or any defect in the constitution of the Board.
 (3) No Trustee shall be responsible or chargeable otherwise than in respect of money and security actually received by him notwithstanding his signature to any receipt for the sake of confirmation and he shall be answerable and accountable only for his acts, neglects or defaults and not for those of any other Trustee not of any Bankers, Broker or other person with whom any fund or the investments representing the same may be deposited or upon whose advice or opinion the Trustees may act nor shall he be answerable for the insufficiency or deficiencies of any securities nor for any other loss howsoever arising save such as happens through his own willful default.
+
+## Provision 12
+
 12. Fees and Allowances.- All expenses relating to Fund shall not be charged to the Fund.
+
+## Provision 13
+
 13. Conditions of eligibility.- (1) These rules shall apply to the Chairperson, whole time Members and every employee of the Authority who.-
 (a) has been appointed to its cadres or appointed on contract before these rules came into force; or
 (b) may be appointed by the Authority after these rules came into force.
@@ -62,6 +105,9 @@ Provided that when the President calls for a meeting for consideration of any ma
 (2) The pensioners and superannuated persons of the State Government or Central Government Department or Corporation established under Central Government or State Acts may become subscribers of the Fund from the date of their appointment:
 Provided that their employment is not for less than one year or is extended for one year or more or terms of their appointment provide for Contributory Provident Fund facility.
 (4) The persons appointed on contract basis shall not be eligible to become subscriber of the Fund unless their contracts of appointment specifically provide for the same.
+
+## Provision 14
+
 14. Nominations.- (1 ) A subscriber shall, at the time of joining the Fund, send to the Secretary through the Senior Research Officer (Administration and Legal), of the Authority, a nomination Form as specified in the Schedule-I conferring on one or more persons the right to receive the amount that may stand to his credit in the Fund in the event of his death, before that amount has become payable or having become payable has not been paid:
 Provided that, if at the time of making the nomination the subscriber has a family, the nomination shall not be in favour of any person or persons other than the members of his family:
 Provided further that the nomination made by the subscriber in respect of any other provident fund to which he was subscribing before joining the Fund shall, if the amount to his credit in such other fund has been transferred to his credit in this Fund, be deemed to be a nomination duly made under this rule until he makes a nomination in accordance with this rule.
@@ -73,6 +119,9 @@ Provided further that the nomination made by the subscriber in respect of any ot
 Provided that if at the time of making the nomination the subscriber has only one member of the family, he shall provide in the nomination that the right conferred upon the alternate nominee under clause(a) shall become invalid in the event of his subsequently acquiring other member or members in his family.
 (5) Immediately on the death of a nominee in respect of whom no special provision has been made in the nomination under clause (a) of sub-rule(4) or on the occurrence of any event by reason of which the nomination becomes invalid in pursuance of clause (b) of sub-rule(4) or the proviso thereto, the subscriber shall send to the Secretary a notice in writing canceling the nomination, together with a fresh nomination made in accordance with the provisions of this rule.
 (6) Every nomination made, and every notice of cancellation given by a subscriber shall, to the extent that it is valid, take effect on the date on which it is received by the Secretary.
+
+## Provision 15
+
 15. Subscriber’s Accounts.- (1)An account shall be opened in the name of each subscriber which shall be shown-
 (i) his subscriptions;
 (ii) contributions made under rule by the Authority to his account;
@@ -82,6 +131,9 @@ Provided that if at the time of making the nomination the subscriber has only on
 (2) As soon as may be after the close of the year, every subscriber shall be supplied by the Secretary with a statement of his accounts showing therein the opening balances for the year of subscriptions and contributions to the credit of his account including interest thereon; the amount of subscriptions and contributions for the year, the interest credited to his account for the year and the total amounts of subscriptions and contributions including interest thereon, to his credit at the end of the year.
 (3) Every subscriber shall send to the Secretary the acceptance of the statement of his account duly signed by him after satisfying himself as to the correctness of the entries made therein, not later than two months from the date of receipt thereof.
 (4) An abstract for the year of the individual account of each subscriber in respect of whom a return is required to be furnished under the Income Tax Rules, 1962 shall be furnished to the Income Tax Officer concerned in such form and within such dates as may be required by the provisions of that rules.
+
+## Provision 16
+
 16. Conditions of subscriptions.-(1)Every subscriber shall subscribe monthly to the Fund when on duty or foreign service but not during a period of suspension:
 Provided that a subscriber on reinstatement after a period passed under suspension shall be allowed the option of paying in one sum, or in installments, any sum not exceeding the maximum amount of arrears of subscriptions payable for that period. Note.- A subscriber need not subscribe during a period treated as dies non.
 (2) A subscriber may, at his option, not subscribe during leave, by a written communication to the Secretary which either does not carry any leave salary or carries leave salary equal to or less than half pay or half average pay.
@@ -90,6 +142,9 @@ Provided that a subscriber on reinstatement after a period passed under suspensi
 (b) if he is not an officer who draws his own pay bills, by written communication to the Secretary before he proceeds on leave, and failure to make due and timely intimation shall be deemed to constitute an election to subscribe. The option of a subscriber intimated under this sub-rule shall be final.
 (4) A subscriber who has withdrawn the amount standing to his credit in the Fund under rule 28 shall not subscribe to the Fund after such withdrawal unless he returns to duty.
 (5) Notwithstanding anything contained in sub-rule(1), a subscriber shall not subscribe to the Fund for the month in which he quits service unless, before the commencement of the said month, he communicates to the Secretary in writing his option to subscribe for the said month.
+
+## Provision 17
+
 17. Rates of subscription.-(1)The amount of subscription shall be fixed by the subscriber himself, subject to the following conditions, namely:-
 (a) it shall be expressed in whole rupees;
 (b) it may be any sum, so expressed not less than ten per cent of the emolument and not more than his emoluments.
@@ -114,6 +169,9 @@ Provided that, if the emoluments of the subscriber are of a fluctuating nature, 
 (c) reduced and enhanced as aforesaid:
 Provided that when the amount of subscription is so reduced it shall not be less than the minimum amount specified in sub-rule(1):
 Provided further that if a subscriber is on leave without pay or leave on half pay or half average pay for a part of a calendar month and he has elected not to subscribe during such leave, the amount of subscription payable shall be proportionate to the number of days spent on duty including leave, if any, other than those referred to above.
+
+## Provision 18
+
 18. Contribution by Authority.- (1) The Authority shall with effect from the 31st March of each year, make a contribution to the account of each subscriber:
 Provided that if a subscriber quits the service or dies during a year contribution shall be credited to his account for the period between the close of the preceding year and the date of the casualty:
 Provided further that no contribution shall be payable in respect of any period for which the subscriber is permitted under the rules not to, or does not, subscribe to the Fund.
@@ -124,10 +182,16 @@ Provided that if, through oversight or otherwise, the amount subscribed is less 
 (5) If a subscriber elect to pay arrears of subscriptions in respect of period of suspension, the emoluments or portion of emoluments which may be allowed for that period on reinstatement, shall, for the purpose of this rule, be deemed to be emoluments drawn on duty.
 (6) The amount of any contribution payable in respect of a period of foreign service shall, unless it is recovered from the foreign employer, be recovered by Authority from the subscriber.
 (7) Subscriptions and contribution shall be rounded to the nearest rupee (fifty paise or more to be counted as the next higher rupee).
+
+## Provision 19
+
 19. Transfer to Foreign Service or deputation out of India and Realization of subscriptions.- (1) When a subscriber is transferred to foreign service or sent on deputation out of India, he shall remain subject to the rules of the Fund in the same manner as if he were not so transferred or sent on deputation.
 (2) When emoluments are drawn while on foreign service or on deputation, the recovery of the subscriptions on account of these emoluments and the principal of advances shall be made from the emoluments themselves.
 (3) When emoluments are drawn from any other source, the subscriber shall forward his dues monthly to the Secretary:
 Provided that in the case of a subscriber on deputation to a body corporate, owned or controlled by Government, the subscriptions shall be recovered and forwarded to the Secretary by such body.
+
+## Provision 20
+
 20. Interest.- (1) The Authority shall pay to the credit of the account of a subscriber interest, at such rate as the Central Government may from time to time specify for the payment of interest on subscriptions to the General Provident Fund on the amount to his credit in the Fund.
 (2) Interest shall be credited with effect from the 31st March of each year in the following manner:-
 (i) on the amount to the credit of a subscriber on the 31st March of the preceding year, less any sums withdrawn during the current year – interest for twelve months;
@@ -148,6 +212,9 @@ Provided further that where a subscriber on deputation to a body corporate, owne
 (7) In case a subscriber is found to have drawn from the Fund an amount in excess of the amount standing to his credit on the date of the drawl, the overdrawn amount, irrespective of whether the overdrawal occurred in the course of an advance or a withdrawal or the final payment from the Fund, shall be repaid by him with interest thereon in one lump sum, or in default, be ordered to be recovered by deduction in one lump sum, from the emoluments of the subscriber. If the total amount to be recovered is more than half of the subscriber‟s emoluments, recoveries shall be made in monthly installments of moieties of his emoluments till the entire amount together with interest, is recovered. For this sub-rule the rate of interest to be charged on overdrawn amount would be 2 ½ per cent over and above the normal rate of Provident Fund balance under sub- rule(1). The interest realised on the overdrawn amount shall be credited to a ‘Interest Income Account’ and be disposed off for the benefit of the staff in such a manner as the Board may decide.
 CHAPTER III
 ADVANCES FROM THE FUND
+
+## Provision 21
+
 21. Advances from the Fund.- (1) The sanctioning authority, as specified in Schedule II, may sanction the payment to any subscriber of an advance consisting of a sum of whole rupees and not exceeding in amount three months‟ pay or half the amount of subscription and interest thereon standing to the credit of the subscriber in the Fund, whichever is less, for one more of the following purposes:-
 (a) to pay expenses in connection with the illness, confinement or a disability, including where necessary, the travelling expenses of the subscriber and members of his family or any person actually dependent on him:
 (b) to meet the cost of higher education, including where necessary, the travelling expenses of the subscriber and members of his family or any person actually dependent on him in the following cases, namely:-
@@ -162,10 +229,16 @@ ADVANCES FROM THE FUND
 Provided that an advance shall in no case exceed the amount of subscriptions and interest thereon standing to the credit of the subscriber in the Fund.
 (4) When an advance is sanctioned under sub-rule (3) before repayment of the last installment of any previous advance is completed the balance of any previous advance not recovered shall be added to the advance so sanctioned and the installment for recovery shall be fixed with reference to the consolidated amount.
 (5) After sanctioning the advance, the amount shall be drawn on an authorization from the Secretary in case where the application for final payment had been forwarded to the Secretary under clause (ii) sub-rule (3) of rule 32.
+
+## Provision 22
+
 22. Recovery of Advance.- (1) An advance shall be recovered from the subscriber in such number of equal monthly installments as the sanctioning authority may direct; but such number shall not be less than twelve unless the subscriber so elects and not more than thirty six. A subscriber may, at his option, make repayment of more than one installment in any month. The amount of each installment shall be fixed in terms of whole rupees, the amount of advance being raised or reduced if necessary to admit of such fixation of installments.
 (2) Recovery shall be made in the manner as specified in sub-rules (2) and (3) of rule19 for the realisation of subscriptions, and shall commence with the issue of pay for the month following the one in which the advance was drawn. Recovery shall not be made, except with the subscriber‟s consent, while he is in receipt of subsistence grant or is on leave for ten days or more in a calendar month which either does not carry any leave salary or carries leave salary equal to or less than half pay or half average pay, as the case may be. The recovery may be postponed, on the subscriber‟s written request, by the sanctioning authority during the recovery of an advance of pay granted to the subscriber. ( 3) If an advance has been granted to a subscriber and drawn by him and the advance is subsequently disallowed before repayment is completed, the whole or balance of the amount withdrawn shall forthwith be repaid by the subscriber to the Fund, or in default, be ordered by the Secretary to be recovered by deduction from the emoluments of the subscriber in a lump sum or in monthly installments not exceeding twelve as may be directed by the authority competent to sanction an advance for the grant of which, special reasons are required under sub-rule (2) of rule 21;
 Provided that, before such advance is disallowed, the subscriber shall be given an opportunity to explain to the sanctioning authority in writing within fifteen days of the receipt of the communication why the repayment shall not be enforced and if an explanation is submitted by the subscriber, within the period of fifteen days, it shall be referred to the Chairperson for decisions; and if no explanation within the said period is submitted by him, the repayment of the advance shall be enforced in the manner prescribed in this sub-rule
 (4) Recoveries made under this rules shall be credited as they are made to the subscriber‟s account in the Fund.
+
+## Provision 23
+
 23. Wrongful use of advance.- Notwithstanding anything contained in these rules, if the Board has reason to doubt that money drawn as an advance from the Fund under rule 21 has been utilised for a purpose other than for which sanction was given to the drawal of the money, he shall communicate to the subscriber the reasons for its doubt and require him to explain in writing and within fifteen days of the receipt of such communication whether the advance has been utilised for the purpose for which sanction was given to the drawal of the money. If the Board is not satisfied with the explanation furnished by the subscriber within the said period of fifteen days, the sanctioning authority shall direct the subscriber to repay the amount in question to the Fund forthwith or, in default, order the amount to be recovered by deduction in one sum from the emoluments of the subscriber even if he be on leave. If, however, the total amount to be repaid be more than half the subscriber‟s pay, recoveries shall be made in monthly installments of moieties of his pay till the entire amount is repaid by him. Note.- The term “emoluments” in this rule does not include subsistence grant.
 
 ## Provision 24
@@ -183,6 +256,9 @@ Provided that, before such advance is disallowed, the subscriber shall be given 
 (d) renovating, additions or alterations or upkeep of an ancestral house at a place other than the place of duty or to a house built with the assistance of loan from Authority at a place other than the place of duty; (C ) Within twelve months before the date of subscriber‟s retirement on superannuation from the amount of subscription and interest thereon standing to the credit in the Fund, without linking to any purpose. (D) Once during the course of a financial year, an amount equivalent to one year‟s subscription paid for by the subscriber towards any Group Insurance Scheme for the Authority employees on self-financing and contributory basis. Note 1.- Withdrawal under sub-clause (a), (c) or (d) of clause (B) shall be sanctioned only after a subscriber has submitted a plan of the house to be constructed or of the additions or alterations to be made, duly approved by the local municipal body of the area where the site or house is situated and only in cases where the plan actually got to be approved. Note 2.- The amount of withdrawal sanctioned under sub-clause(b) of clause(B) shall not exceed ¾th of the balance on date of application together with the amount of the previous withdrawal under sub-clause (a), reduced by the amount of previous withdrawal. The formula to be followed is: ¾ of (the balance as on date plus amount of previous withdrawal (s) for the house in question) minus the amount of the previous withdrawal (s). Note 3.- Withdrawal under sub-clause(a) or (d) of clause (B) shall also be allowed where the house-site or house is in the name of wife or husband provided she or he is the first nominee to receive Provident Fund money in the nomination made by the subscriber. Note 4.- Only one withdrawal shall be allowed for the same purpose under this rule. But marriage or education of different children or illness on different occasion‟s or a further addition or alternation to a house or flat covered by a fresh plan duly approved by the local municipal body of the area where the house or flat is situated shall not be treated as the same purpose. Second or subsequent withdrawal under sub-clause (a) or (d) of clause (B) for completion of the same house shall be allowed up to the limit laid down under Note 2. Note 5.- A withdrawal under this rule shall not be sanctioned if an advance under rule 21 is being sanctioned for the same purpose and at the same time.
 (2) Whenever a subscriber is in a position to satisfy the sanctioning authority about the amount standing to his credit in the Fund Account with reference to the latest available statement of Fund Account together with the evidence of subsequent contribution, the sanctioning authority may itself sanction withdrawal within the prescribed limits, as in the case of a refundable advance. In doing so, the sanctioning authority shall take into account any withdrawal or refundable advance already sanctioned by it in favour of the subscriber. Where, however, the subscriber is not in a position to satisfy the sanctioning authority about the amount standing to his credit or where there is any doubt about the admissibility of the withdrawal applied for, a reference may be made to the Secretary by the sanctioning authority for ascertaining the amount standing to the credit of the subscriber with a view to enable the sanctioning authority to determine the admissibility of the amount of withdrawal. The sanction for the withdrawal should prominently indicate the Fund Account Number and the Secretary maintaining the accounts and a copy of the sanction should invariably be endorsed to the Secretary. The sanctioning authority shall be responsible to ensure that an acknowledgement is obtained from the Secretary that the sanction for withdrawal has been noted in the ledger account of the subscriber. In case the Secretary reports that the withdrawal as sanctioned is in excess of the amount to the credit of the subscriber or otherwise inadmissible, the sum withdrawn by the subscriber shall forth-with be repaid in one lump sum by the subscriber to the Fund and in default of such repayment, it shall be ordered by the sanctioning authority to be recovered form his emoluments either in a lump sum or in such number of monthly installments as my be determined by the Chairperson.
 (3) After sanctioning the withdrawal, the amount shall be drawn on an authorization from the Secretary in cases where the application for final payment had been forwarded to the Secretary under clause(ii) of sub-rule(3) of rule 32.
+
+## Provision 25
+
 25. Conditions for withdrawal.-(1) Any sum withdrawn by a subscriber at any one time for one or more of the purposes specified in rule 24 from the amount standing to his credit in the Fund shall not ordinarily exceed one-half of the amount of subscriptions and interest thereon standing to the credit of the subscriber in the Fund or six months pay, whichever is less. The sanctioning authority may, however, sanction the withdrawal of an amount in excess of this limit up to ¾th in the case of withdrawal under sub-clause (A) and 90 per cent in the case of withdrawal under clause(B) of sub-rule(1) of rule 24 of the amount of subscriptions and interest thereon standing to the credit of the subscriber in the Fund having due regard to:-
 (i) the object for which the withdrawal is being made;
 (ii) the status of the subscriber; and
@@ -204,7 +280,13 @@ Explanation.- For the purpose of these sub-rule “betrothal ceremony” and “
 (6) (i ) In case of withdrawal for upkeep of house, etc., withdrawal can be admitted subject to the condition that the subscriber submits a certificate to the effect that the items of work to be carried out by him do not require the approval of local or municipal authority; and
 (ii) Withdrawal is permissible in cases where the ancestral house has not been transferred in the name of the subscriber subject to production of proof by the subscriber that he or she is one of the inheritors or nominees to receive the share of the property;
 (7) Courses of study for which advances/withdrawals may be given under rule 21 or rule 24 shall be specified by the Authority. The Authority shall maintain a list of such courses and review it from time to time, at its discretion.
+
+## Provision 26
+
 26. Conversion of an advance into a withdrawal.- A subscriber, who has already drawn or may draw in future an advance under rule 21 for any of the purposes specified in sub-rule(1) of rule 24, may convert, at his discretion by written request addressed to the Secretary, the balance outstanding against it into a final withdrawal on his satisfying the conditions laid down in rules 24 and 25. Note 1.- For the purposes of sub-rue (1) of rule 25, the amount of subscription with interest thereon standing to the credit of the subscriber in the account at the time of conversion plus the outstanding amount of advance shall be taken as the balance. Each withdrawal shall be treated as a separate one and the same principle shall apply in the event of more than one conversion.
+
+## Provision 27
+
 27. Final withdrawal of accumulations in the Fund. - When a subscriber quits the service, the amount standing to his credit in the Fund shall, subject to any deduction under rule 31, become payable to him:
 Provided that a subscriber, who has been dismissed from the service and is subsequently reinstated in the service shall, if required to do so by the Authority repay any amount paid to him from the Fund in pursuance of this rule, with interest thereon at the rate provided in rule 20 in the manner specified in the proviso to rule. The amount so repaid shall be credited to his account in the Fund, the part which represents his subscriptions and interest thereon, and the part which represents Authority‟s contribution with interest thereon, being accounted for in the manner specified in rule 15.
 Explanation No.I. A subscriber, other than one who is appointed on contract or one who has retired from service and is subsequently re-employed, with or without a break in service, shall not be deemed to quit the service, when he is transferred without any break in service to a new post either under the Central Government or a State Government (in which he is governed by another set of Provident Fund Rules) and without retaining any connection with his former post. In such a case, his subscription and the Authority‟s contribution together with interest thereon shall be transferred-
@@ -212,10 +294,16 @@ Explanation No.I. A subscriber, other than one who is appointed on contract or o
 (b) to a new account under the State Government concerned if the new post is under a State Government and the State Government consents, by general or special order, to such transfer of his subscriptions, the Authority‟s contribution and interest. NOTE: Transfers shall include cases of resignation from service in order to take up appointment in either under the Central Government or a State Government without any break and with permission of the Authority. In case there has been a break in service it shall be limited to the joining time allowed on transfer to a different station. The same shall hold good in cases of retrenchments followed by immediate employment whether under the same or different Government.
 Explanation No.II. When a subscriber, other than one who is appointed on contract or one who has retired from service is subsequently re-employed, is transferred without any break, to the service under a body corporate owned or controlled by Government, or an autonomous Organisation, registered under the Societies Registration Act, 1860, the amount of subscriptions and the Authority‟s contribution together with interest thereon, shall not be paid to him but shall be transferred with the consent of that body, to his new Provident Fund Account under the body. Transfers shall include cases of resignation from service in order to take up appointment under a body corporate owned or controlled by Government or an autonomous Organisation, registered under the Societies Registration Act, 1860, without any break and with proper permission of the Authority. The time taken to join the new post shall not be treated as a break in service if it does not exceed the joining time admissible to a subscriber on transfer from one post to another:
 Provided that the amount of subscription and the Authority‟s contribution together with interest thereon, of a subscriber opting for service under a Public Enterprise may, if he so desires, be transferred to his new Provident Fund Account under the Enterprise if the concerned Enterprise also agrees to such transfer. If, however, the subscriber does not desire the transfer or the concerned Enterprise does not operate a Provident Fund, the amount aforesaid shall be refunded to the subscriber.
+
+## Provision 28
+
 28. Retirement of Subscriber.- When a subscriber-
 (a) has proceeded on leave preparatory to retirement or if he is employed in a vacation department, on leave preparatory to retirement combined with vacation, or
 (b) while on leave, has been permitted to retire or declared by a competent medical authority to be unfit for further service, the amount of subscription and interest thereon standing to his credit in the Fund shall, upon application made by him in that behalf to the Secretary, become payable to the subscriber:
 Provided that the subscriber, if he returns to duty, shall, except where the Authority decides otherwise, repay to the Fund for credit to his account, the amount paid to him from the Fund in pursuance of this rule with interest thereon at the rate provided in rule 20 in cash or securities or partly in cash and partly in securities, by installment or otherwise, by recovery from his emoluments or otherwise, as may be directed by the authority competent to sanction an advance for the grant of which, special reasons are required under sub-rule (2) of rule 21.
+
+## Provision 29
+
 29. Procedure on death of a subscriber. - Subject to any deduction under rule 31, on the death of a subscriber before the amount standing to his credit has become payable, or where the amount has become payable, before payment has been made:
 (i) When subscriber leaves a family-
 (a) if a nomination made by the subscriber in accordance with the provisions of rule in favour of a member or members of his family subsists, the amount standing to his credit in the Fund or the part thereof to which the nomination relates shall become payable to his nominee or nominees in the proportion specified in the nomination.
@@ -232,11 +320,17 @@ Provided that when any subscriber is so dismissed, any amount due under a liabil
 Provided that when any subscriber resigning or retiring from the service of the Authority is under a liability incurred by him to the Authority, the trustee shall irrespective of the duration of his service pay the Authority out of the balance at his credit in the fund any amount due by him to the Authority (not exceeding in any case the sums contributed by the Authority to his account in the fund and any interest credited to his account on the sums so contributed.).
 (3) If any subscriber ceases to serve the Authority before completion of a service of five years in case of any appointment other than appointment on contract or one year in case of appointment on contract, as the case may be, in terms of sub-rule 2 with the Authority he shall be entitled to receive only the amount of his own subscriptions to the fund with the interest credited thereon to the date of his severing his connection with the Authority.
 (4) No subscriber shall be entitled to receive payment of any share of the contribution of the Authority to the fund until he shall have served the Authority for a period of five years in case of any appointment other than appointment on contract or one year in case of appointment on contract in terms of sub rule notwithstanding that a share thereof may have been credited to his account in the books of the fund, but the trustees may in their absolute discretion authorise such payment if a subscriber is compelled to retire before completing five years‟ service owing to any cause beyond his control.
+
+## Provision 31
+
 31. Deductions.- Subject to the condition that no deduction may be made which reduces the credit by more than the amount of any contribution by the Authority with interest thereon credited under rules 18 and 20, before the amount standing to the credit of the subscriber in the Fund is paid out of the Fund, (A) the Chairperson may direct the deduction therefrom and payment to the Authority of,-
 (i) all amounts representing such contribution and interest, if the subscriber is dismissed from service due to misconduct, insolvency or inefficiency:
 Provided that where the Chairperson is satisfied that such deduction would cause exceptional hardship to the subscriber, he may, by order, exempt from such deduction an amount not exceeding two-third of the amount of such contribution and interest which would have been payable to the subscriber, if he had retired on medical grounds:
 Provided further that if any such order of dismissal is subsequently cancelled, the amount so deduced shall, on his reinstatement in the service be replaced to his credit in the Fund.
 (ii) all amounts representing such contribution and interest, if the subscriber within five years of the commencement of his service as such or who has been appointed on contract for a fixed term or under a statute for a fixed term, within one year of the commencement of his service as such, resigns from the service or ceases to be an employee under Authority or otherwise than by reason of death, superannuation, or a declaration by a competent medical authority that he is unfit for further service, or the abolition of the post or the reduction of establishment. (B). the Chairperson may direct the deduction therefrom and payment to the Authority of any amount due under a liability incurred by a subscriber to the Authority.
+
+## Provision 32
+
 32. Manner of payment of amount in the Fund.- (1) When the amount standing to the credit of a subscriber in the Fund or the balance thereof after any deduction under rule 31 becomes payable, it shall be the duty of the Secretary after satisfying himself when no such deduction has been directed under that rule, that no deduction is to be made, to make payment on receipt of a written application in this behalf as provided in sub-rule(3).
 (2) If the person to whom, under these rules, any amount is to be paid, assigned or reassigned or delivered, is a lunatic for whose estate a manager has been appointed in this behalf under the Indian Lunacy Act 1912, the payment or reassignment or delivery shall be made to such manager and not to the lunatic:
 Provided that where no manager has been appointed and the person to whom the sum is payable is certified by a Magistrate to be a lunatic, the payment shall under the orders of the Collector be made in terms of sub-section (1) of section 95 of the Indian Lunacy Act, 1912, to the person having charge of such lunatic and the Secretary shall pay only the amount which he thinks fit to the person having charge of the lunatic and the surplus, if any, or such part thereof, as he thinks fit, shall be paid for the maintenance of such members of the lunatic‟s family as are dependent on him for maintenance.
@@ -257,6 +351,9 @@ Provided that where no manager has been appointed and the person to whom the sum
 (a) the balance at the end of March, shall include the annual interest credited in terms under rule; and
 (b) if the last of the aforesaid 36 months is not March, the balance at the end of said last month shall include interest in respect of the period from the beginning of the financial year in which death occurs to the end of the said last month. NOTE 2 – In case of persons appointed on tenure basis and in the case of re-employed pensioners, service rendered from the date of such appointment on re-employment, as the case may be, only shall count for purposes of this rule. NOTE 3 – Revised rates based on Fifth Pay Commission not available. The pay-scale shown are pre-revised pay-scales.
 34. Relaxation of the provisions of the rules in individual cases - When the Chairperson is satisfied that the operation of any of these rules causes or is likely to cause undue hardship to a subscriber, he may, notwithstanding anything contained in these rules, deal with the case of such subscriber in such manner as may appear to it to be just and equitable.
+
+## Provision 35
+
 35. Validation of contribution to the contribution made by the Authority and the subscriber, etc.- Notwithstanding anything contained in these rules, the contribution to the Contributory Provident Fund made by the Authority and the subscriber and the amounts credited to the suspense account before commencement of these rules shall be deemed to have been made to the Fund and amounts credited to such account under these rules.
 SCHEDULE I See rule 14 (1)
 FORM OF NOMINATION Account No………………. I ……………………….…....hereby nominate the person(s) mentioned below who is/are member(s)/non-member(s) of my family as defined in clause (j) of sub-rule (1) of rule 2 of the of Telecom Regulatory Authority of India (Contributory Provident Fund) Rules, 2003, to receive the amount that may stand to my credit in the Fund as indicated below, in the event of my death before that amount has become payable or having become payable has not been paid. Name Relation- Age of the Share Contingencie Name, address If the and ship with nominee(s) payable s on the and nominee address of the to each happening of relationship of is not a the Subscriber nominee which the the person(s) if subscriber nominees nomination any to whom of the
@@ -276,17 +373,4 @@ Provided that if a subscriber by notice in writing to the Secretary expresses he
 SCHEDULE II (see rule 21) (AUTHORITIES COMPETENT TO GRANT
 TEMPORARY ADVANCES)
 1. An advance for the grant of which special reasons are not required under sub rule (2) of rule 21 may be sanctioned by the authority competent to grant an advance of pay on transfer under rule 222 of the General Financial Rules, 1963, or if the applicant is competent to sanction the advance of pay to himself on transfer, by the administrative authority next higher to the applicant.
-2. An advance for grant of which special reasons are required under sub rule (2) of rule may be sanctioned by Secretary of Telecom Regulatory Authority of India. F. No. 10/17/99-TCO (P.K. Tiwari) Deputy Secretary (Restg.) REGD. NO. D. L.- / GI/ ( )
-MINISTRY OF COMMUNICATIONS (Department of Telecommunications)
-NOTIFICATION New Delhi, the 26th July, 2017 G.S.R. 963(E).—In exercise of the powers conferred by clause (ca) of sub-section (2) of section 35 of the Telecom Regulatory Authority of India Act, 1997 (24 of 1997), the Central Government hereby makes the following rules to amend the Telecom Regulatory Authority of India (Contributory Provident Fund) Rules, 2003, namely;—
-(1) Short title and commencement.—
-(1) These rules may be called the Telecom Regulatory Authority of India (Contributory Provident Fund) (Amendment) Rules, 2017.
-(2) They shall come into force from the date of their publication in the Official Gazette.
-(2) In the Telecom Regulatory Authority of India (Contributory Provident Fund) Rules, 2003, in rule 13 in sub-rule (1), after clause (b), the following provisos shall be inserted, namely:— “Provided that nothing contained in these rules shall apply to the employees of the Authority (except Chairperson and members) appointed on or after the 1st day of January, 2004.
-Provided further that the employees of the Authority (except Chairperson and members) appointed on or after the 1st day of January, 2004 shall be governed by the National Pension System regulated under the provisions of the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013). F. No. l0-32/2011-Restg. AMIT YADAV, Jt. Secy. (Admin) Note: The principal rules were published in the Gazette of India vide G.BM, 333(E), dated 10th April, 2003.
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 35]]
-- [[Statutes/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48]]
 

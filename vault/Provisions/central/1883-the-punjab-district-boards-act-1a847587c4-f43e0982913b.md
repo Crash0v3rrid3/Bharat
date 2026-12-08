@@ -152,6 +152,10 @@ Provided that the Local Government may direct in any such case that the vacancy 
 (3) The Local Government may cancel or modify any direction given by it under sub-section (2).
 (4) A district board shall, so far as the funds at its disposal permit, make due provision for all matters placed under its control or administration by or under this section.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/a54c734d007bbe14-c52925468d18]]
+
 ## Provision 21
 
 21. Duties of local board.—(1) The Local Government, or, subject to the control of the Local Government, a district board, may direct that, within the area subject to the authority of a local board, any matter placed under the control and administration of the district board by or under section 20 shall be transferred to the control and administration of the local board.

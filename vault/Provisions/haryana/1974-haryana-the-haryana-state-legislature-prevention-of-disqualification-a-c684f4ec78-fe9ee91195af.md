@@ -28,7 +28,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (t) Deputy Minister.
 4. The Punjab State Legislature (Prevention of Disqualification) Act* 1952, in its application to the State of Haryana, is hereby repealed. A. N. A.OGARWAL, Under Secretary to Government, Haryana, Legislative Department. 16914 LR(H),,Govt. Press, Chd.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1961-punjab-the-punjab-agricultural-produce-markets-act-0e2bd6a280-97d4aa85013c]]
-

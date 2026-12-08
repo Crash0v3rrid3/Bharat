@@ -138,6 +138,7 @@ GENERAL PROVISIONS AS TO FOOD
 
 **Citation candidates**
 
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 - [[Provisions/chhattisgarh/1954-chhattisgarh-the-prevention-of-food-adulteration-act-6e618dac41-856b08fe2690#Provision 16]]
 - [[Provisions/chhattisgarh/1954-chhattisgarh-the-prevention-of-food-adulteration-act-6e618dac41-856b08fe2690#Provision 5]]
 

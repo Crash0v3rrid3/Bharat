@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Assimilation of laws.—(1) All laws which immediately before the appointed day extend to, or are in force in the scheduled areas shall on that day cease to be in force in the scheduled areas except as respects things done or omitted to be done before that day, and for the removal of doubts, it is herby declared that section 6 of the General Clauses Act, 1897 (10 of 1897) shall apply in relation to such successor as it applies in relation to the repeal of an enactment by a Central Act.
 (2) All laws which immediately before the appointed day extend to, or in force in, the Khasi and Jaintia Hills District shall as from that day extend to and be in force in the scheduled areas.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 4
 
 4. Removal of difficulties.—If any difficulty arises in relation to the transition under section 3 from one law or group of laws to another law or group of laws, the Central Government may, by order notified in the Official Gazette, make such provisions as it considers necessary for the removal of the difficulty.

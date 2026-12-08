@@ -11,6 +11,11 @@ Original: [[Statutes/central/2005-notification-issued-by-government-notifying-nc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-(1) These rules may be called the National Commission for Minority Educational Institutions (Annual Report) Rules, 2005.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions.- In these rules, unless the context otherwise requires,—

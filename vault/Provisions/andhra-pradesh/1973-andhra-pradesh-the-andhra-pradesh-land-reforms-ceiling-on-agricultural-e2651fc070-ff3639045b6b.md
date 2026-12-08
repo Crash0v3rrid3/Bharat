@@ -40,10 +40,6 @@ Provided that as far as may be practicable, not less than one half of the total 
 (2) For the purposes of determining whether any transaction of the nature referred to in sub-section (1) in relation to a land situated in this State, took place on or after the notified date, the date on which the document relating to such transaction was registered shall, notwithstanding anything in section 47 of the Registration Act, 1908 (Central Act 16 of 1908), be deemed to be the date on which the transaction took place, whether such document was registered within or outside the State.
 (3) The provisions of sub-section (1) shall apply to any transaction of the nature referred to therein in execution of a decree or order of a civil court or of any award or order of any other authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 47]]
-
 ## Provision 18
 
 18. Declaration of future acquisitions – (1) Where on or after the notified date there takes place-
@@ -133,8 +129,4 @@ SECOND SCHEDULE See section 15
 Explanation: In this Act, 'land revenue' means the land revenue as defined in clause (f) of section 2 of the Andhra Pradesh Land Revenue Enhancement Act, 1967 (Acts of 1967) or as determined under that Act together with additional land revenue as levied under that Act as on the notified date:
 Provided that in the case of land registered as dry in the land revenue accounts but deemed to be wet land under this Act or vice versa the land revenue in respect of the land so deemed shall be the same as for similar wet or dry land in the vicinity as the case may be;
 Provided further that in the case of any land in respect of which no land revenue is payable, the land revenue ill respect of such land shall be the same as the land revenue payable for similar land in the vicinity.
-
-**Citation candidates**
-
-- [[Statutes/andhra-pradesh/1967-andhra-pradesh-the-andhra-pradesh-land-revenue-enhancement-act-d528497a72-e8b97e55558f]]
 

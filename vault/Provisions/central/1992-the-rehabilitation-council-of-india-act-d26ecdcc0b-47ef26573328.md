@@ -45,10 +45,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE REHABILITATION COUNCIL OF INDIA
 
-**Citation candidates**
-
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 3
 
 3. Constitution and incorporation of Rehabilitation Council of India.—(1) With effect from such date as the Central Government may, by notification, appoint in this behalf, there shall be constituted for the purposes of this Act a Council to be called the Rehabilitation Council of India.
@@ -140,10 +136,6 @@ FUNCTIONS OF THE COUNCIL
 Provided that if a person possesses the recognised rehabilitation professional qualifications on the date of commencement of this Act, he shall be deemed to be an enrolled rehabilitation professional for a period of six months from such commencement, and if he has made an application for enrolment on the Register within said period of six months, till such application is disposed of.
 (2A) Notwithstanding anything contained in sub-section (2), any person being a doctor or a paramedic in the field of physical medicine and rehabilitation, orthopaedics, ear, nose or throat (ENT), ophthalmology or psychiatry, employed or working in any hospital or establishment owned or controlled by the Central Government or a State Government or any other body funded by the Central or a State Government and notified by the Central Government, may discharge the functions referred to in clauses (a) to (d) of that sub-section.
 (3) Any person who acts in contravention of any provision of sub-section (2) shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to one thousand rupees, or with both.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 14
 

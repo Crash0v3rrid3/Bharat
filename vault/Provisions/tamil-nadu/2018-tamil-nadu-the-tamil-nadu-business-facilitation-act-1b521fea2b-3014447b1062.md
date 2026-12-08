@@ -24,10 +24,6 @@ WHEREAS it is expedient to provide for time-bound processing of applications and
 BE it enacted by the Legislative Assembly of the State of Tamil Nadu in the Sixty-eighth Year of the Republic of India as follows:—
 CHAPTER I. PRELIMINARY.
 
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1920-tamil-nadu-the-tamil-nadu-district-municipalities-act-a257a27648-7f1310adfd97#Provision 83]]
-
 ## Provision 7
 
 7. Application for clearances and incentives. Power to call for additional information.—Applications for clearances and incentives prescribed under section 6, shall be submitted through single window portal with such fee, including the fee payable to the Nodal Agency as may be prescribed and in such manner as may be prescribed.

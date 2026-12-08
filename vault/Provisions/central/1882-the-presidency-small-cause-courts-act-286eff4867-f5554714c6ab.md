@@ -37,10 +37,6 @@ CONSTITUTION AND OFFICERS OF THE COURT
 
 6. Court to be deemed under superintendence, etc., of High Court.—The Small Cause Court shall be deemed to be a Court subject to the superintendence of the High Court of Judicature at Fort William, Madras or Bombay, as the case may be, within the meaning of the Letters Patent, respectively, dated the twenty eighth day of December, 1865, for such High Courts, and within the meaning of the Code of Civil Procedure (14 of 1882) and to be a court subordinate to the High Court within the meaning of section 6 of the Legal Practitioners Act, 1879 (18 of 1879), and the High Court shall have, in respect of the Small Cause Court, the same powers as it has under the twenty-fourth and twenty-fifth of Victoria, Chapter 104, section 15, in respect of Courts subject to its appellate jurisdiction.
 
-**Citation candidates**
-
-- [[Statutes/central/1879-the-legal-practitioners-act-3cc8d9e39a-2c7ba84df284]]
-
 ## Provision 7
 
 7. Appointment of Judges.—There shall be appointed from time to time a Chief Judge of the Small Cause Court and as many other Judges as the State Government thinks fit.
@@ -202,10 +198,6 @@ Provided that a document may be returned at any time before any of such events o
 ## Provision 32
 
 32. Minors may sue in certain cases as if of full age.—Notwithstanding anything contained in the Code of Civil Procedure (14 of 1882) as applied by this Act, any minor may institute a suit for any sum of money, not exceeding five hundred rupees, which may be due to him under section 70 of the Indian Contract Act, 1872 (9 of 1872), for wages or piecework or for work as a servant, in the same manner as if he were of full age.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 70]]
 
 ## Provision 33
 

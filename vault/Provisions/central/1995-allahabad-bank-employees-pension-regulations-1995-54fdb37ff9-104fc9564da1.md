@@ -22,94 +22,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 19. yf^m 4 srcftcT aw^r *T TURT:- f M* g ?^ grcr;?jfcf?r Pigj^r # Step q# fcp 4 oRiaor 4 ezjefter 3mfir ^t TOHT a#^ #3T sp vsxr 4 ept fj*F?fr i
 20. ftfctft <$ $P fc tfPT eft TJft -ficPlfc^P #3T Ep> WTf;-f3T?F ftp 4 q ftf%zPT oJPJ, # $,^ ffaft 3f^J #ep $> ^eRPT 2JT ?WP4eFT q? %?ft SRI fef # ^ffjft ^~q # m^Mffr, %? T? cp4gif? 4, $$l 354qift gRT $f=fa J ^ ft ^5 mm q? 51 W^5cf T<>^ft <R ftfW fajtft <p»farft q? q? ftfjftrc cIPJ ^ ^TT i
 21. fteRR eft 3fr?f& > cjjfgf cfftcT x^t ^ #?H fe?ft epsfatft # f^cWT # STifft S ^WM! 3^ #9T % fi&J ^ f?p g ?^ W IT g?r %CIR cw *? 5uq4t tS^ft eft^i? TRW yitoift cf^ i
-22. 4m(m m wmm-.-
-1. fotff <p4wft ^ % *t *3I ^ eWTOJT e^t qi 3^% qcXg€ cf feq 3fl^ 21T See? 3fT^ W #31 mfRl q? OT# ^ fttseft #qi wwf! ^ vsrnpft slk qf^oiPTfc^q %$Pm *tm$ ^ &? S #P #W i^f #ft i •2. fTP#tfic? JFicff efit ! * p^ ftstft fe g54wr^ ept #5T 4 egTOFT mffi ^ %m ^t siqf^f xOT # cf5) qrfSfcT sigqf^Jfcr §5^t, #5if%cjf^r eft ang q? q|w% q? #n%aT w t f e f i wl i 1) WJCPTX £p ftqwsfrr f ^T ?R=erR 4 qi fe.4 *k 3 #f &3I 4 WFncRur, q^ $# WFllcRnr m 3T^3I ?T5W 9TfiJW«f! gRJ c%pfef 4 feqi iqf $ I. q) ?5TFncT?ui q? <?cp tRf # ^ tp q? mi$vm q^ 5>T ?wq i
-3. gq-f^rasr (2) 4 sicifcfe fotft wr ^ ^ f? 4t ftg^r qrfif^ft f*rr §^€t tit sif?Prfcr # arafe ^
-4. 35) -for siRcfe 4 fe??t sftifH ftfllBs g q ^r % smra 4 fcp^fr fep epjfgift §RI eft n| #gr ^ ^ 3icrf§qT % -#? cp eqqw^T ept ^cicTS *5TO f?Pqr ^ n^ ^ft? ezjcraFT # q^ c^T #cIT g^ SI^P #51" ^HT rJ"^ fr*fl fe *"4i:!^t 35 ^"OT srfVra 4 ?vriici 4 wi &\ fc »"KTJf %\ft $OT 4 gtj wrq-Kw ^ ?rs.y 4, gfaf*c *v A v&l ')<\ fe 354tr(ft!tr ^ arwn^a e^^t *T ^T? w*m fhm *n -rwar $ 1
-23. f^ffl e-rji 4 gfcTH^r^ $1.vjfva s- >ri?j^ ^ m ft^fr ar-3 ras^fl r-tew JTI ?W-T <F) f ^r *W 4 tf^faj^ ^fafl ar-ri t^R^ err -?ii) cn^Tf i~<tf,n ^ 3? <tw 4 $?H *i OUI-^H 3,^1 w \Tc?r £ 3ttT ^ -tot ft' (?JK $-T ftrf^prf & qcg;-ift g)V| cjo4=irft «?: (:s) & i^\' f&fcq ^ ? ^ ^ Tratf^trcr trvi^ WCT 4 ^^ * i^4T difU'i ^ -i^ t$i •*?$ $ vt^ fer 5#4 r>rt &r efT^rr ijr-tr f ^ i f e' ^ i
-25. wt 4 fe?4 #1^1 4 qf^Ppci $\ twfti s- i ra 4 fctft 3f ^ ^TC^T 4 sr^^ifl 45t nftfPi^r ^T arcfSr i^l inTiT ^ ^s \4qr <a ^.TT 4 cPf ^fn?4t 1 q-73 J^;i<^ si^f>; ^'fr ^ri^r f%f ^T gfcifp^T * w, wW) 3 f^f^-)4l ^ f ^m 7 ^ ^i-i^r^OT (35) ' ^^ ^ {rR =TE? ) cuf^^ <j?r ^ OT-I ^31 WOT 4 a^f-fl $m $\ ym t l t^ ^ &rfb$> or ea i^Ktf^ !2 THE GAZETTEOF INDIA: EXTRAORDINARY FART HI- SEC 4 3T?fefJ "JfaT JPT >$ fl5T W 3<f $t $ ! TOJ us ift t% fc^ft sftfwft crft IT? 'RURW atft ar^lu sMt sm STO #n UT <w ^ *ftra 4 ^ff PUR? A ftjflte ^T ^T 7?? 3W t%5UT TOT P ft? !?FT ^3T Iff ^ ^T f^r 3^ pfjjq cR tRpj^f gr^oj $ i IR§ JT? Mt % fefff ^OT UT qs & ^TOSJ 4 ^ft pRTT, f 3M ??T ftt%R cfj TtJTv^ 3qeP*I ^ ^ ^ fa WW fc 3ljHl^i 7T «FTT^ ^TT^t I
-27. ?8TT$ 3&T2PTf?tcfJ 3TTOR W cBt T^ ^ c£t WTT:-
-(1) $& Ef^cferrfT cp *CT^ 4 "ft T^ Wl^ ^ V* t^SF ^ $K ^ 3{?FPTfeTET5 3TTeTR T? % ePT &TT 4 Pt41%r err 3te Tftw PrRr 4 3f^T=T JT^ *&T en, ?T& SRT **r$ si^mf!^ snoR q? ^ ^ ^ &JT J^t 1°HT,;l,Fft HT ftfej q>T ^ ?T W& #?l fllfkS fl ^#35 t^ 6" ^i 4 ^ GfP^ft I
-(2) ft?H ^ WW 3\ ?tWIT & vTifaff fc f^f OT-fat^W (1) 4 Gf^Tt^T 3^Titf *t GT&F &7T qftfife 4 & 3PJflR 3WJTfor cR STTM^t I
-28. ar^T^TT fan:- arfSfaffiar 3TH $& sr^mfr ept TOR #t ^ iT tfi #5T ftf^iFit' zrr OT^M 4 ftf^rf^e 3TTg yw ciT^r q? TtarfrsRr JOT $ i
-29. <f$f*&45 ^aif^ijRf q? q?pi:
-(1) q?cft ^TqTR, 1993 ^ HT OT% q?ETTcT cfufal^ & tfftT ttf EBY 3Ti&P &3T <jft =J5?% &5 q?WRT f^fft "A fl^nr jj? f^rgf^r qrt^mft srff eiw ^ JT^ drf TM ^ f?rt%T ^ RT ^7 #rr Pr^ ^r TT^TT, tRg IT? 3q faftiPT 'jtrTt^rgt^r q^ JJT ft^fr 4 artJTJH ^ Sc^T q? ^ cp^rrft ^ m ETC ^ ^ ^TT 5W cfSP t% ?Tg WHldRd stt tR ?IT "?Rfr ^te^t CR t{RcT 4 ?FT CR ERT JPTlfMR q^ =J3trr ^Et JT5^ cIcTT -3^ c M ^ S C T ^ t r ^ ^ ^ T q ^ t ^ T q ^ c f e r ^, q^g n? ^t fip IT? gq-f2rt%*T ^ ch^tiifl ^r wi ^f ?>Tr sit ^ ft^-tt ^ w r^ f^tiR nr wq^ft t& & mm ITT ET5q=ff UT ?TWT 2TT f%KT 4, *# lip P m% ^T UT ^ff, A TO^ -?^r ?T 3TFTf^cT #T ^ fc^ ^T t^PjtoT *TM ?WT qfrtPrgf^r q? ^, tRg JT? OT RRiiH OT Ep^rrft ctfi ^ -"^ ^FTT ^ RIRJTH 2 $> s^5 (1) ip ar^TR *T*Tsn TZTT P I
-(2) gq-ffi^RTT (1) ^ artftn ^t T3 ^ff^ff ^ t i i R^ ^ sg^rr fc t%? % f ^r grtonft ^ ^ft^rt •HPT in—"BTO4 *iroi ift TMq^r: 3ranwr 13 q?g *iftf ftgfiSr qitorft 3IM ?#RT 3 ftftftte 3rqfa # mtf$t $ q?^ ^qiRgd ^ fi^ 3^ $% ^ 5^PR ^ (PTfIT ft eft &JT ftqH 3W 3Tqf?t q5t ?fflRt cflt cllftBI $ CTHFft ?!t CTI^ft I
-3. {35) gq fnRiJM (1) A f^rftte Jpfcuft Ry$i QTfSicprft qft *u JPROT qcM 5? feeler 3?^w EP? ^PHT ftp +qt&p ^qiR^Ri ip f^v cfr=f Hm ^r epq zpl ^JEHT ?jjftq5T? EP? ?ft en?, 5? *ft 'JuiW'jU| ^ fraR ^ ^^ ^ ^ *^ ^ ra^r ^ ^ ! p^ ^ a ^ ta q? ftrar? w ?TJPTT 3ft? RyERi arftqtft ??r ?tf q? #r qfttt qlt ^CPTT ?Wf 3tq$rr ?pt f$\B& EP? Tiq^ ftp Epjfaift T^HI EP dfa qtfft;?Wra ito ^t q?^ 3?qHt q?R qy ftp?ft »FT 2p ^TPffltPM q> fet? 3TT^^T ^ Ep? ^g^TT I yrRjiPi^ qft aniwcp ?JERT eft ft, $& 3TfStq5R> fr RiRtki 3ijHlm & ffor 3rq=fr ^ RT qrq?r ^ & ?IVIII q?g JJS ftp ^ RT qnM M 5p f?ttj 3Fj?ta ^qiRqfl eST 3twRta m?^sf tf q?$ ftpw GJI^III
-(5) 5?T ftrf^W fc 3Rffr ^ft&iP ^q ^t ^qiRqv) ?Rqi£ Jpifmft E^t 3?*P T^TT ??T ?Icf !P 3TefrT ??ct g? 3rf?ig5?R qfi qq" ^f 3PTf?T£p 3iqf?r ip foKj fl5I^ cip^ft ftp g?T {f>4uifl gRI qlt q| gicT 3?^p ^rqr ftpTfl Mt 5W ^ ?1?ft?T q^ ^ <s$m ^ ^ft 3ft? 5?R} U? arf^qfqaT sSt ai?1?3 £ art =rtfT sm^ft i
-(6) W fqRw qr 3Iifn ^qiRgoi ^Rqi^ JP4^I^ eJ?T q>PT ^r fqRjJHl ^P RlR-MH 2 fc W*S (q) q5 3?«JH ZWmftHlfod 3fRW qf?elft?IJif q? 3Trarf?d iWt 3f|? ^J ^t, sff ftp 3^Pl a #T ^qT 4 qra qq" >?t arRlzp =I#f ^Mt, q? 3F^ft q?FT q?t ^Pl^l fy f?Kj qcB q^ iPI^R* RiTcH JPT ?£p^R =^fT ^n I
-30. 3WERT q>R
-(1) ^ wAvM qst 3Twm q>FT qqpT qlt orr ?FWt, (?p) fStaR = ^ wf ew q^f qlt ^qr 4lt ft, afr? (?3) sfT q??ft ^rq^ir? 1993 qit qr ^ ?# qw aft ftptft ^ *\\Ww> qi HiiRtiP W&Q qj qJRDI ^tqiftqjr §3n ft f^RH ^ \ftqj qr f^rr ^ ^q ^ 3^^} ^TT ftrm ft |
-(2) araqcf q>FT q? f^ arftRTT ep?%cTr *4«ll>Tl % 5RT aij^ftd ftftpfW 3Tf%Pl?l SRT f^T W\ 3Rrofer ?W«Jt siq^^t g*im qar q?gfr q^H 1
-(3) 3TgF % 5RT 3FJifrftcr RrftPM 3rf?tTT7lft q^tji-O q J t O T q ^ ^ f ^ t R q s q s r f c j ^ T s r e j r, JJ5IT qf?*FT qi^ q5rf q? 3ipt ?tqr ^g ?g?«r EJtfotf q5? fei ft eft qft; q? JPRJ EP^TI ?H?aT $ eft, ^ R^<K qq; q? ?)qr 4 Tan on mxn ft 3fi? eiftt q? R^ei? qq q? ?cn spr q^ ^IRFT =^T ft eft g^t ap?iqcT q?F qqpr tfit on WRcft ft 1
-(4) &IT fcj 3TCTOF m R l f ^l OTM m OT ms =l#f fejl 3^ OT % 3TTtef $H STPflH SPT q^ TOJcT ^ 2R?IT $ Rfr WFf OTt^mfr SfSt $H TO !fr GJHJfflf} jjt ffe 3?T^P &p JRT 3 ^ f cf fflfcm artetft % TOT OTR% ^TI TOTT * i
-(5) *m iTftea fe SRI 3rg*jtfar f&fooHi 3if?ra5r c^ fSfer fe A srfcv PMPid * g?r& a^m % WPC deleft 3TTtep tft 3TTg cfiT v^MOil^ ^rjf i
-31. aj*4i TW.
-(1) $& ep4t)i^1 EfJT, fSfft &IT ^ q^gcT Tl&HT 5|HI * HI SETHI SIRU * HI t ^ ft &JT STCRT fit GfRft &, q?R tfTH^ST $ snt^ft: tR^ q^cgfr qytf ?H &JT tf S£T% HI &TT Wl EP^t ^ f^j ^STT Olftrjpjft ?t 3WRR grtorft, uft-
-(i) $rfr HqwjRi, &n st ?erar stmr HI &n ^nf^r 1 *rtfre 1993 *rt nr ^wfr qwrcr tflt 1$ *, 3?R
-(ii) iroii fata: ^r tf ftrarc % grr% fc HVH * at, ^ffttoprffitf ftsf £ anRiw &$rm irar *t3R
-(2) m ft%R (1) ^ q^qj fe TH>T *%TT agfru *rar yr ftf^mT * ftftnr 36 * 3TH>T *t$H -^iflH q>R til ^OT ^t W ^ (iHl I
-32. TOP^f # n % fa: *wqqtf &#PJT% *?PT ^ »4t||fm JPT *t smtft 3ft,
-(35) ^^IcR 571 ntf Jfr &R Ef5^ gtfll tf,
-(0) efa>f&T 4 TOf$ ^ T %T &} & fe ft an^I fe ZffRnr HI &fl ftfljpff HI STTSUCT 4 ftftflte
-(1) qM TW 1993 c^ HI OT^ tWM 3^?IRH ^4 3iqte ftpRR^ HI ? R# ip 3igW7 ?MPI grfSfePrct qtfuRi q^r 5W ^r ^ q>H !ft on ^pdt * oft 3^ in qVr ^ eft f^ ^ ^ 1 ^ 3^ ^n*t atPmrf ^ ' f y ft * ?irfH5 iP> g^t ^ 5 cl OT ^ q?H ^ tffa ^ ^, nft qg 3PH«IT 3rfHHf% tR 31^3 JP> $rft q?R im qw ^ 1 HI aiRcTicpi ?ft ?lf^ JPI 5HW 55^ ^ ^ ) f 9 |^ ^T RlftH4T ^P 3nJH ^F?%T ipf yfiJuw q>PT * !J5H MPT in—wm 4 TOITI <N4H: 3TOTOKT 15
-(3) zraif^ff?t, 3tT ftf^ltPT (1) 3T tt RlA-W (2) fr 3refH, i f t ^ zu 05FT zBt T$ qVff G^OT #T # P^dTSPT OT<J «fJT WW $ 3W ^ $4t I
-34. 01.01.1986 £ 31.10.1993 fr tffa <tolRl<1 5T *jcT t|>*falR<tf & Wta 4 <JfH W <J>5>* *fFT tPT
-(1) 1 opWft, 1986 3fr? 31 aflf^re, 1993 *P fW #P tfr &JT tf f ^ jftsirT <p4*JI>n 1 ^flfa? 1993 tf q?Fr & f^J PPT $4 I
-(2) foftm 3 & OT-RIRW (7) 4 3wfSfe gmWf erer w%r ^ «p4*rtft JPT g^ 1 1^7,1993 # R>H ipl qp* ^1 I 3J«M 6
-35. q^FT e^t ww:-
-(1) 1 opratf, 1986 ^ in 3^ TOTCT fog 31, awjre 1987 fr gjf >frwpRgM erj^tnf^jT * tfta 4 gjr <J*FT afr? 3j?iftcM ten erst cjf^re 1 4 foj• »nj gs fr FJ?TR aj^pjcpr four ^m^ i
-(2) &for Jrf ^ 3F^T 3T&P &IT 15ft gfitf & qroicf *!JI ftPwfl qf ^^ fc gq*ejf * 3jijfa cn^ft 1
-(3) («fl) 3lf?)f><W tfcH, SWTJTfr 5TCT 3?rpft &JT fc 3ta*PT W W* J^IT OW ft^f ^ ^tft #t (?3) 3)RlRcRl 4?H sfr WW q? q^ J^rtf 7HKT *\$ (ft on^ft I WkflWUC- $tf OT ftfopr * giftsR fc fSfej »Wff $ * iff* 3Tftta * eft Mf^JT ftfo 4 3TCT5FT f^f fiJftT ftfflR ?UIT 1DHI jfit OIEft $ ^FRTUT 3Fj3&r $ I
-(4) aq^m aq fita (2) all? aq ftrPw (3) ^ w ^ qfwvfifcr 4?H 9^ ftftofl 4 ftftfae ^W q?H & 3Tefl=r ^ 5^ tfffi 1
-(6) (55) ftffer qfl *> 3i*p ^Jiq/rg5^r^q?^fogiwirij|5t ar^r? ^ir <jfr m^r * q?ro ^uf ^ ^ wf #»hiiRiif gy qro^ 4 ?FT *t ^JPT gq ftftzpr (2) 3^7 (3) * artfa 3^ ?FT *t ww ^ a^qicr 4?it4)3ft?1%>!ft4r^rFTaww;T ftf^piT 4 ftftfe =^m >PT *t ww * qw ^ ?Mt 1 (?a) 5^ ftftq*ff A fatft *RT in $& jq Mt, arwm 4?H sfst w, g ^r fan eBt g?r
-(7) ?*r ftRqiT fc 3l«fH 3tfa*T ^q # araqiffcr q>R #t *=M qjpf **q<M eqiRT sffi GTi^ft 3fr? qft 4>PT 3 *iqq, W q^ "HIT tf fit $3 m& wmi *q<J A qorfPRcT foqr GTT^TT I
-36. ^fflT fan:- °q/IcB q?H qlt im $B VH>R &ft -•aft w, 3ftr (?3) q$?ft W*R, 1993 ^ q^ >Afl|Rq«l ^ aftrjrjrf^cjj tfljfarff eft spm A ^V # qiftfl * q^ tfcrcra,
-(1) q??ff WIR j 993 jtff qj g^ q^j^ ^ q i f l^ ^^ a l ^ i f^ ef,i\t\\{ $ft=r q^fatft #t TT 3 ?TOT tff tfta ^qq. qfcPTRT, 3fa
-(q) q?off =rtRrc, 1993 ^ qi rfr <m® M\tyrt ?W qrtf 3taflr%j> gpfcufr tf?r s?n 4 d dt "enTf^FT ^qq oftr *TRT
-37. *rtfnr$ TOcr.-
-(1) ^ q?PT qi g^ q>FT ST 3T?m q?B qr 3T^RqT ^fi^T q? *#qr$ ?T?<T q f t f^ II A
-(2) *T#H$ *TOT, fl^flqwiT fr q?qj<T Mt, qof JJFj T q?FT q? 3FJ3Tra ^ 5fiq/fr I
-38. afRra qforfSfeff ^ fcHj ^r urn ^t amfq qn arqttwir.-
-(1) altera MRdfSjqf fr gqWr & f&y "jfaff t^r trrs Jfr 3mf?t z^T ww >AfliR^ & artta ^ fcft sriq/fr i
-(2) *$twfcp taiP^ia qr wra^f ^ a i R^ fr J^ 4, 3 to qf^fSnaT in gqfan fr f^ $ qr fo 5Ri "WHiigjf &rrR^tr faqr qqr ^ i
-(3) q^egfit qr &u ^ KK? OTPT qr art^raTzJ >CT ^r ^tuR^ctJ 7jf $m miftt in md A atm on^ qr arRqrq" ^ R ^ t oi qr #rr wrrRt ?f5t ar^s ^t ^ orr^ft i
-(4) qt^ ^rr ip 3tf?w ^ JTO ip t to Efpfnrft f^rr fcn armrRW ^ q? ^ fr £ argqf^r m $ qr Reifoi ^ * 3jfk OT grafir c^r qoprr ^ r a r ^ ^ q q ^ t ^ ^ ^ f it altor qfoftt&qf $>\ TDH q^cf ?PW wmim g^ft qr Rot^r er?r 3^ m® m) f^frw 4 =rtff f?rqr OTI^TT 31k ^ TRT ^ q?ci J^ g?Ht # wrfij gwf 4rR?id SIR tft snT^ft i HIT III—WS 4 Wf ^fiT "O^P: >-STgTWT 17 3TUM 7 g^r toff
-(1) ^t fyPw*fl 4 3farf?fa: 3qrof q? yfct^r y^ur sief f^nr qfc ^Awft <fil gcg -(g5) ^ q^ jfit t^rc ^rai q^ft tftf & q ro $# &, 31 (?g) t^p qtf $t f^RcR %T <jft 'M ^ ^ itafi $. q?g ^"fita EtJ'4trifl sfft <&n 4 qi q?," q? f^t^r fft £ 3 ti q^ fe SRT s^fiKfl f?tf&5r?Tr 3rfeytft SRT wfN $t T| eft 3tt? 37t fe 4 r ^H & f?r^ y-rycRf tfrfaf ftw ^rr en, id (T) tfgr ft$Rr & qroRT 3ft? *? ^ sft tnftw «tf top *IJ a ^m TST qr ?ST an, efr gs qrwft ZRT $g~%> g ^f fopr ^PT <??P?r? tflrr, F R#T ?2w cw -SJWRW ^Rr^^ ill & FJVTP few w^\ 1
-(2) g^ ?FT $t Tc^r *rri%T5 ^T q? ^m !pt on^ft 3ft? ijcf ^ 4 CTW sfit ^ 4t aft? srsf g^ $?rr $, JP*T ^r gsq sncT s*f $t fr&R ^w 3^r $> q^M;^RICT 4 ^ ?t srRft t at g?g^ TFT EfJt 5* GftftcT 7?r ^lor ?it q^ie M # 3?rg sm ^r STRTI,;=f ^ sfl "ft s^ ^r,;?^r ^ft i
-(ii) ^qiP^IVi ^ qwM <OTwft Si ^ &i ^n 4, ^ oq RrPraH ^ ^ T? (JP) -or ^5 (s) ip 3^ WIT f^) (i) v^r f&tft cP^r'l fe eft CF«^ R gf^wr 3TfSfmT, 1923 (1923 ^ 8) w ?nf?*cT J^ifrr ?, TTM $, ^ ^em ^ft i (II) gq 5P5 (i) if sreJt^f ?\CT qcfjR 3rawftcr g^sr q^r ^ (s*) 4 af^rt^cr 3r?rt% ^ t?t^ ?fei ^fft,
-(n) ^sfs {^) A PtRSv aratBl ?i*rra ?to ^ qwra mj § T ^, t%it ^H ^ra qi qjs (a) & artfft g^ q>FT ft?r ^ ^, OT fqPiiiH (i) qj 3Rft=T a r^ s? q? 3^ ^R ^T e^f^T? ?WT I
-(gj) frjTCT in fi?R cfit ^?rr 4, ^ UT g/TftfaT? ^t fufR5 m>, ^A $ sfr 'ft q?^ ^r, (®) 3^ *t ^?rr 4, ^3w a^ % <^ q ^ ff ^ j ^ s n g e r j r ^ e t c ^ m T s rR
-(q) 3rft$!%f g ^ ^ t e O T ^ o w c R f j f ^ p q? vvrtM erf ^ aqg zfst ^ ?> sneft *H GW fim ftp ^TRR fW T#f tfr * n, ^A $ rir ift q*^ $, ypft i q&j qfc ffoft ipfcrft JPJ g* HT g3J ffctft >fl^p f&pR w arciiOT £ # $3 * nr ?n?tfap 'pq ^ iroWr zrr STOW s, f3r?r?t fip q? Tfsfm ^ ^. • j n g q j r ^ f ^ f l w ' ft onftpWfo A ormtf I tit ^r <p HT g^ft ?Pt 3n«ftiH $^ $m ftHfdRSitf wH & ap-fto ^ ^ tf&r F>ft, aisfa $
-(1) sjft $?rr g^ qr g^T cpjfaifl fc ?r 3T aritor * FT 4 tf <?P $ ^ 3nw 4 g?ga ^hfrr *M <fera sq ftfam (1) £p wis (3) A ftaffte CPH 4 sitrawr ^tHf qfl fW orr^rr sra m Rp etfifcr crou^r *T?TFT nftftar ^q ^t f&p?ifq ar JWRT gsi ur ifft fc ms A ^a w ^l ^ ft 3fo 3^ 3n^toR ^g $41,
-(ii) oft iHf^jp f^BK w ama^r ?r rc^ m ?itftfop *rq $ ft^siq m aw yep <t a r to sfatf # ?ft ij-i^t SFT sft ?rfk?r <p «Pr: 4 q>FT fpi ?teRi fo'>3T snvTT aft? ST't ** Jfcfte TOH *rff g>j* OTFT <r>ft f^fl sro g^rct slip s^te ?i?H $t qi3?T w ?r 5) ^TRft ? i mtm $ 53^ q?H tpi ^ ro f^iiit ^rr^fT npfr ti? mtmts rtt i ftchcHpidi 6t qftct $tft § % its ortHt ^ i l^ gHTfSfe cp.^n 4 aw^J ? aft? ^p fet^j" fe SRT sT^jtrier
-(v) <$ fpt in g^t 05 stew 6" ^E^T 1! g^ $m qM JPT^IM KrtW^ 2?T ffor ^sicp cp qrtuH ^" <^ q?i-T Mw gs or q^T yrfnp S t^ q fe SIFT argqtfer fttfoorr 3ff2iajift $ 5^ ariwi w ^ tRM-q^ ijt un^ft 1 ^ rmrat A "^TEP HT g^ HI gsft ZPT H? cpfe ?VTT t% q? q?Hqj" qm ^; $f H? qi^Ji-qy
-(si) tfj(3 Qftt%f?rqFt-T JP^T: aptn ^ Rwr 5 1 («T) g^ft *T WIT tf wm -wft f^jrs ^rfl gan I 1
-(5) ^?rapT irSt 5 5^ q?FT g^rfr opq ^ arfte ^ ?pq A ?t^H ?Mt 3ft? tppt^ajre $3H ?W asp g^ q?H ^ T ^ j q r ^ ^ i ^ f t y T J i a E P t lp g ^t witssa? ^J^TFT g^ q>H qr^ «P f^j aw-* T^T rt vsncft 1 q^ JF? 555^ q?!^ in w;m gsirf «P> ftp^i GTRTT $, ^?? ??i^i TO gq foPtew (1) ^;?3^5 (*i) 4 q tw ^tftf ^ feHT snqqr i q?g OTP? ?# vw eft fJf^ft ^r> ?fcrff #t qpffif ^ ?&fr £ ~d?T a^pr 'HFT ^t TTCTR ^ ^ farr cnvTr afR oifff ttf4f stoi^ $t qra?rr:r#f ?p?ff ft trgf ^55^ 4>r^ iwftetfel, 3TTPfT qnrer ?ttTR 3T fc, qerrf^rfr, wrs (*g) j<f ?W5 (if) 1 ifi q^ arat^ % ^ ^ RJ 4 ?R #t sgs^rc ?MI atlr OT srofa ^;«PTrf^r ^ q? 3?# dte ^Prsa %m 3^ ?FI ^ 4'ojft ^ % qra ^ tt i
-(3) GTtf ^r ter $H forftrc fr tftffa 3T4£Rfp <w 4^? EF! ^ * ^ arrowy ^ ftR-T tf?flip etfl £ <pp eft >jeg ^ra5T?r 4 JJT ^fliR^f^l fc qwier tf weft % eft ^ g^farfr ejvr ^nra gsjsi qV-f, HTOT-ft3rr?r, 3C^?GM qfa m qeft ^ st&r ^r4t 3ft? qf3r ir q?4t St JJ^J $&, r-R JJCT RPK RST & THW 4
-(35) 3^ g^R«M ^CTFT m mrf ftfwr 39 *i? gqr f<tfto*r (3) & arcs (?>) & ?q 5303 (i) & WJ$
-(a) JTT OT ?su (i) A 3f^TR)?r ?^f q? # 35^ 4>pf( cr?r qr^ sr; qi^ I' nt ^ gf>4ti:Rifl cfjr irraci sff iJWft ^?, 1993 ^ q?ef ?^lPr<JW tft <^ ?qT:? qftf ?ft *^ qf?T TTCf fPP ?ftt^T ^ ft ifR ^ * 4 i J l f^ ipt ^Td <?ff q?sf| ^R 1993 E^ qj 3?^P qroicr ^iPiijccf ^ JR> ETT vPi^f?f "j?g ^r ^ §, ^TT ?HT cgt wf ^<w ^n? v^m m$ ^ ?>"q^r gtff *TT5 cjip ?flf^T iWf I (*g) sift tfH? q>PiT ftRyn 39 id 3q firpRFr (3) $> wrs (Ef>) ^ aq o^5 (I) 4 571 73U3 {73) qr ^q ^ gq ftf^w (i) 4 sfrcrf^Ttf ??lf q? g^ 4 ?H ?f*^r ^ sridt & dt a?r ^ " 4 "^ sst vm oft q^=ft:!T'TO? 1993 6' <3jf ^ n f ^ ^r T TT err ui w?racr 4 g?r^ ^ ^r n^ eft, ^TT q?r-fl *t ?^ ^t ? ?R qfer ?"TJ) yfer wr a^P sfifar ^t4t 3ft? ^ Jjr4yrft cR *TT«RT ^ q??n =rcte? 1993 ^t IF g?^K ^m$ ^ i R q «i ^f ^rar * zrr t^rw^t >jcg ^l n? Z, w T^PT nr? psn? 3TT5 $ ?M qfcT H I^ acp TflPfer ^r4t i
-(4) Jjftr EiHf 3 5^ 4 ?H tlrr^w 39 ^ gq f^rniq^ (i) 4 5f^rt%T <? q? ?fer ^ st ^pfeift ^ q??ft ^ TW 1993 fc qjt >AqiPiq«i ^r ITT >itaw>ici 4 3?iifit ^eg ^ ^t WIT 4 4?n fft ?^M ^ $^r? ^ ?ff TTCTRT ?rq^r yRV I RI era?' vtfTFrer ^ ft 3ft? a^r ST^TTTT alt STPW eft tretft •TsrsR 1993 ^1 gr g ?^ qwrfr ^ftpfer tf4t 1 q^g zrft ftirai ^t Q5t| g w ? cM sfaFT ^ ^ eft 3 ?# 3t?T ^t g^ q?H;siqn?T =r^f ^Hr f ro *r? SFU q?g u? % 5R $?r qspT? #t ^TFT ir ? Wf ??T f&rer UT ft«rqT3ft <pt g^ ?PT ^ am JT? ?fei ^ ?get !! ?w n? ?;piT cnqTjcT T#f ?Wt » r t^ ITS ^T %TCTT UT ftwrrart ^m ait ^# f ^j T= M qj^r ?f4t,
-(3) S^r gq fqPuw 4 irar oqsftta q? f?ram gsjj q?H w ATO A gxjs ^ ^P >?t arftos *^raf o*t ^ffl i
-(7) (^ 3T^ flfctft ^tffccff or TOq q^feft sfr gra tft 3neft $ atk s? arq^ =qrf;^ ^q *t q>ra qfcf ^T ftwii eSte GTicn ST un?ft *, Piwfll ^ qr aif&p *tan 3; utf ^ qsqgkt q?r TORT ^ g^ toff gSTC^M qfl 3&J *Mt q^g vwi?p q? ^ft ?faH qq WOT ^ I
-(31) <sj$ g^recfaft arfjjvt ^<ft ?m 951 STOW ^ <? iw I ssf ^ ^ S^ ^^ ^ ^^ ^ ql-wfq* ^kifWJ ^ ?t^q ^ftt I
-(8) yft gsjq *?FT & f?ftj qre yf JIT atftrnftrr g* ararc? M eBt tf ontft I at gs^r q?H ?m Ttew tfW qra ft^ft sifq% q? g^r q^lsir^t *6t ???JT EFT^ w HI ^I wq?m & ^m ZPI amtq CTTRIT srrar $ cff jp? fen vimjqi ^k sMwft cBt *ifg zPt ?n;fte ^ g^f fop g^ ip ap^i qra ^s^raf q?t ?f^T ^ft i q^fatfl q^t q/g zSt mtus ^ gi^f q?H ?feq tffft i
-(n) gq ?sro3- pa) aft? (a) fc 3q?m f^?ft q^ifwft ^ ^wr%f^r qi q?^^ OT?^ ^g q* ^i ^toTcfr W&m 8
-(1) ^ fpqntft ^inyw ^?fem & f?t<j awfl q>n q? ^ f?ra^ P^ ^r 3nf?W7 -m & ^Ri*fl«^ui •rivi<fl<iwi & fi^j 51 eft ^ q?H git ^p % i^ •HFT aisjfa arf?iq5aq ?ftqi Ep> gqerf^r SR wrar ^ amqr ffl^ft W TV 17 19.28 43 15.15 18 19.20 44 14.90 19 19.11 45 14.64 20 19.01 46 14.37 21 18.91 47 14.10 22 18.81 48 13.82 23 18.70 49 13.54 24 18.59 50 13.25 25 18.57 51 12.95 26 18.34 52 12.66 27 18.21 53 12.35 28 18.07 54 12.05 29 17.92 55 11.70 30 17.78 56 11.42 31 17.62 57 11.10 32 17.46 58 10.78. 33 17.29 59 10.46 34 17.11 60 10.13 61 9.81 35 16.92 62 9.48 36 16.72 63 9.15 37 16.52 64 8.82 38 16.31 65 0.50 39 16.09 66 8.17 40 15.87 67 7.85 41 15.64 68 7.53 42 15.40 69 7.22 70 6.91 78 4.65 71 6.60 79 4.40 72 6.30 80 4.17 73 6.01 81 3.94 74 5.72 82 3.72 75 5.44 83 3.52 76 5.17 84 3.32 77 4.90 85 3.13 fecquft
-(1) <m§m wtft fcFTHt'ft ?f?t sFicft spq fctfSr q* a ^t arrcj i& wr 4 ^ ^ w tim if> ^r 3 ari^ts^ ?H tollw ^ 5?fMt * i sppm q^ sft ang q? ^IPPJW #raiet Jfrfftift & *m^ *t wigltya ^ 10.46 q ?m gsq fc, afK oft *r? awft &rr R$at ^ ^^ 'tftfR 3rq=ft JTT%P q?Ft
-(2) zrf$ cFfartt f^ra^r mJ) * ?H cU arpnci "HFT *PT wreftwft ftjqi $, tfvitfWRui <fr arffog $ 15 951 qra $, *M Rii^^ti ssffa STTBWP *n?l $ft, uft antem tfwftwn fc f?tq. a n ^t ^ t i R ^t ^ oifta ?t y$ ^ & MICR &rt fc, <ft nft far q^P^fft ^toiRqRi ^t qcfi q & qmra $m fr <eknrfltiwui
-(i) 5^ ftf^pfl & ftPm 30 ^ artffr 3twMeti tf?FT q? staiAgfti &TT $, *ir
-(ii) 5=t ftPupff is ftftiR 31 ^ atsf^t 3Fjef5qr TOit vra JPM $, m
-(iii) % SRT 3fPrai ^q ^ ^nRqoi f^tt TUT * 3ft? RIPWH 33 ^ anfrt atPraiil -^qiRijf^i q>H qt^
-(5) ^ ftwft ipjfcnfl *t «m 4 -l III—-SF5 4 VR?T ^ vmi: smynw 23 (!P) 5lt 3TfMfcfT m V\ ^f^fi 3TTCIR q? ^lR<jRl ifcm ^fllPl^Rl i© atfft fc ^ q>PT & WRllwui %> %J 3T1^T ^?cn £, 4?FT fm ?RT?toRni ^qiRqfol ifst cTpfta & 3fa> TO $t OR>I 9^ 31iai(cl<*> ^TTI CR§ JJ? % ftftiFT 29 ^T ftRzR (3) gRT ?IT%T Jpfalft 3TC^ft q>H & Rt^ft WT & *RRffa^T ^Tto % WTRT fSRJ ^ q | R^ eft cflfte tf ^ *tf cfir iftcR lift q? faff fc *RT?te?UT fc f ^j 3TT^T Vm\ t eft <foff JPT *RF?ftoROT WPT W%prft 6RT W^ffa??^ fc f^ 3TT^T 5TCT fa? GJT} e^t 3 R^ ?Pt 3Tlc4f?l!fl tfRT I
-(n) 5ft 3rf?mt^n q? in ^fefcfr. 3miR q? <AciR<jcci ^ B? TT tfw^cf ^tnR-gsi & JH irft TO &n£pjfat cf5t enftar ^ ^ ^ ^ TO wwWww & fet^r STT^TT tfrzn i d) ten w d^llwui fa SRT wyfrfer RiRbcNHi arf?^ift 5RT R R Mk OWT q?r ^t cTR^sr ^ 3)icijf?i# tfnr I (EI) off q??ft ^ 1 7, 1993 fc ^ ^qiRqocl fit TJW & 3tR cjjt ^T RRlWf & ajsfpf SlTRtcT ^F> fc ftocq CM gzfm ^?ar t, nfc RIR^JM (3) ^ <T RIRUH (1) ?gu ^ (®i) gm f^RRf^ awf?J ^ ifoR ^l*n*^ui ^ f^ 3n^=f sr^cTr ^ dt q>n JPf ^igfk^ui q?cft =14^, 1993 ^ 3 1 1 ^^ ?W i ^iR^cd 5t W %, vft ftRiJH 3 % gq ft%W (2) ?3tJS & (^ ^ ftftRfe 3mf?I fc ifl?R 3TT^T !JRclT ^ dt q?B EPT ?R17ffeRur 3^7 V^lRjkti ^ E^T eMto ^ St?P HKJ ^ RH 3<l^cl0 ?t on?fr ^ zrf^ ijcT ib4tii^1 *r g >^ £i?r RTF^FT 3 % OT RRw (5) fc cjws (g?) 4 ftf^iRic (O) fSR^t JITOT RlR^ 30 & 3TefFT 3 IW q?Ff Jfl RlRlW 31 tp 3Rfrl 31^pqT -qm ZJT RfRil-H 33 ^ 3reft=r 3rf^n ^qiR<jl^ q?pr 3^3? £, fapr ETST ?Rref|g^u fa SRT a^tfer RlRh^i 3(f?^mft 5RT f^ ^ RiRbwii wi q^ ^ arfRj ^ 3nc4f?PP jtor i 3T«-"3JFT 9
-42. *?Pf ZJ5T ^HKft <HSN<v\ ^ 3T#T ^FTT:- ?=T ftR^pff ^ 31#T q>R <f>\ W&T> *3jjft 3fr? 3^ fr&R ftlt 5(1^ iff ^ ffcrfista Wf UF ^ ft Rp viffal A *RI4<U| IPTT 7# I
-43. fan ^u si geyi^i IP^TT > *rft <tf$ tor=T>TMt fSp^ffr *WR artRW in 3THRTtiT£p ^m>^\ *n <JWWTMI HI wecjuf IPT «P^ & f?t^ R i ^i wmi TOT P *n ft**ft TWTC 3rquR JPI st^t qrar TOT $ elf
-44. mmitm SRT sftrRrtsJ > ^ ^ faFrHVft fawft surarcro SRI ffoft IWR 3rq*w its f^ <ihRl.fi SPOT TOT ?, SPT J P R^ -m^itHa «St $fft stqfatli ^r tftfSra f^pro zts) WJR 4 ^a^r ^ srntft i
 
-## Provision 45
+## Provision 47
 
-45. ^ ^ 3 7 q ^ % t ^ ^ % f f ^: — t ^ r ^ ^ " q i t r $ ^ ^ 1 * r f t ^ 4 4% ffriiffmi^ flto 3TpTOKt <*<^ifl ( ^ i r cn T^ ariter) T^TP<^HH, 1976/1982 ^I UHSM 3 ftpHRw "srRfnqr ^T 3PJWT'T^TTf I R R^ q^ farrow ur ^ITR^P tpRfmlM ?TR^T EP! T $ ST or?! f^pfta spT^rrfW K?T ^ I, q?f 3^P> sft on wp%i?ft arfaperc fan its «RT*R a^tfcR fcp sp) aryrfcl s^r, qwfaTtW in wwx tffi <R 3rgjn?i fcu orr^rr^ ^rrf ^ wrat & WWVJH its attffa <?t arr^ft t%^g sft wrf?T its f$y zpq !p? f^n TOT $ m ?te TCT^JT TOT $ elf ^ ?Rj?ff ^nff zfiT Gn^r/ft i miiltiif^T ^TITTRT =Ttff ^r snett J! i w m iw ^m *i4ciifW( ^ wrra ^ ^ w *i4qifM ip f^rr ep 3fRpf f?pm STT^TT i t>Rft ^ft tP^nrf ^ ^T «Pf orrt qTfft *FT TTRI JPT witflvm g-^T Ttfc "',TFTR cf?f ?CPH ?r f?pqr ssrn^n i vs) "*Mt? ^"TT T^ " its 3tcfter ^n 3rq?m anen ^ f^Rrt ?nwStq 3^ »ricT art^pro, 1923 (1923 *PT 19) its arRi^ ^ mm 3fcW'M ? i («0 "'WR 3firaR q^" ip 3tepter tfitl ><T mwpm #53 ^ qr ?^PcT W? HI fcp^ff &gr Bra, TTTO gra ^ eft, ?r^f*reT TT wrsz JP^TI 9 f^Ri ^ t% wi miRw if> fert q? or ^?IT ^ g^w <R ufci<jcH mm q^ 1
 47. ftrnpftq qr "inf^Tcp cfjRhrif&'iif in sftn q?H cm ?M?nEm?w -.-<$$ cM^iifl t%icm ffc^ fctwffq m ^TftcjfrcT Em cufta cH q ?^ ^fft cwiliii^f ?tf^icT Em q^ # <^ft jpRfsnf^if & 'ftwntfa w\ fc
 48. &P cpt qjtnl n^ tH-^cft jrPf cm cr^ft:
 1. iffct f Wr f^THFft^r qr -qifqcf> cm4cii^l 4 fcWt q?Fr>Mt cm srq^ft ?taT Em srcrfSr & qkFT n^ft? •#ft & CTTR^T fe cm 5^ en-wsrdt ?rPr cf> f?p? ^m 5rt%m^ ?wft ^T ^r- UT fcmrft i ^ R R^ t ^ n ? fe f^f^ft 3{fcR OTC^T cm m fe cm^t ^r i^J 4^ ^r q^m^ t%qr smjqr i trcg q? aft? t% fcTHFftcT chicjciiffiiji qft cmfoifr Ef> ifrmm 4 ^m Em q^ £ eft Em+ernft ^ cF^r c7ic^ giRicmft gM g^ $$ gem? ^ ^gy ^ITVTT $K "p f?mqT SJIT^TT qpff <t>^\{\ ^T 4 q^ ir? aft? 4t fcp iff^ CTJ^ fctHFftcT qy ^ 1^ cm4ciTfM cM^i>fl ^ ^rar Emer 4 grw ^f cm i^ # dt ferfl ^f one; t^R qi ^?ft E^=TT cm «fTO 5ft Emq^tT^t ?tf^icT fcRrj 5^ cm arftef ^
@@ -234,6 +149,9 @@ SCHEDULE of the Act; ( f) "Board" means the Board of Directors of the Bank;
 (zf) all other words and expressions used in these regulations but not defined, and defined in the Act or the Service Regulations or Settlements shall have the same meanings respectively assigned to them in the Act, the Service Regulations or Settlement, as the case may be. 2395 GI/95
 CHAPTER II
 APPLICATION AND ELIGIBILITY
+
+## Provision 3
+
 3. Application. -These regulations shall apply to employees who,-
 (1) (a) were in the service of the Bank on or after the 1st day of January, 1986 but had retired before the 1st day of November, 1993; and
 (b) exercise an option in writing within one hundred and twenty days from the notified date to become member of the Fund; and
@@ -258,16 +176,28 @@ Provided further that the family of such a deceased employee shall apply in writ
 (a) exercise an option in writing within one hundred and twenty days from the notified date to become a member of the Fund; and
 (b) refund within sixty days of the expiry of the said period of one hundred and twenty days specified in clause (a) above the entire amount of the Bank's contribution to the Provident Fund, including interest accrued thereon together with a further simple interest at the rate of six per cent per annum from the date of settlement of the Provident Fund account of the employee till the date of refund of the aforesaid amount to the Bank;
 (9) Notwithstanding anything contained in sub-regulations (1), (2), (3), (5) and (8) an option exercised before the notified date by an employee or the family of a deceased employee in pursuance of the settlement shall be deemed to be an option for the purpose of this Chapter if such an employee or the family of the deceased employee refund within sixty days from the notified date, the amount of the Bank's contribution to the Provident Fund including interest accrued thereon together with a further simple interest in accordance with the provisions of this Chapter and in case employer's contribution of Provident Fund has not been received from Provident Fund Trust, has authorised or authorises within sixty days from the notified date, the trustees of the Provident Fund of the Bank to transfer the entire contributions of the Bank to the Provident Fund including interest accrued thereon in accordance with the provisions of this Chapter to the credit of the Fund constituted for this purpose under Regulation 5.
+
+## Provision 4
+
 4. Option to subscribe to the Provident Fund. -
 (1) Notwithstanding anything contained in sub-regulation (4) of Regulation 3, an employee who joins the service of the Bank on or after the notified date at the age of thirty-five years or more, may, within a period of ninety days from the date of his appointment, elect, to forego his right to pension, whereupon these regulations shall not apply to him.
 (2) The option referred to in sub-regulation (1) and Regulation 3, once exercised, shall be final.
 CHAPTER III
 THE FUND
+
+## Provision 5
+
 5. Constitution of the Fund. -
 (1) The Bank shall constitute a Fund to be called the "Allahabad Bank (Employees') Pension Fund" under an irrevocable trust within oneirtmdred twenty days from the notified date.
 (2) The Fund shall have for its sole purpose the provision of the payment of pension or family pension in accordance with these regulations to the employee or his family.
 (3) The Bank shall be a contributor to the Fund and shall ensure that sufficient sums are placed in it to enable the trustees to make due payments to beneficiaries under these regulations.
+
+## Provision 6
+
 6. Liability of the Provident Fund Trust. -The Provident Fund trust shall, immediately after the constitution of the Fund, transfer to the Allahabad Bank (Employees') Pension Fund, the accumulated balance of the contribution of the Bank to the Provident Fund and interest accrued thereon upto the date of such transfer in respect of every employee.
+
+## Provision 7
+
 7. Composition of the Fund. -The Fund shall consist of the following, namely, -
 (a) the contribution by the Bank at the rate often per cent per month of the pay of the employee;
 (b) the accumulated contributions of the Bank to the Provident Fund and interest accrued thereon upto the date of such transfer in respect of the employees;
@@ -282,42 +212,68 @@ THE FUND
 (3) The Bank shall nominate one of the trustees to be the Chairman of the Board of Trustees. The Bank shall also nominate a trustee to be an alternate Chairman who shall act as Chairman in the absence of the Chairman. Trustees to carry out the directions of the Bank. -The trustees shall comply with all such directions as may be given by the Bank for the proper functioning of the Fund. Books of accounts of the Fund. -
 (1) The accounts of the Fund shall contain the particulars of all financial transactions relating to the fund in such form as may be specified by the Bank. Within one hundred and eighty days from the closing of each financial year, the •rust shall prepare a financial statement of the trust indicating therein the general account of assets and liabilities of the trust and forward a copy of the same to the Bank.
 (3) The accounts of the fund shall be audited in accordance with the provisions of Section 10 of the Act.
+
+## Provision 11
+
 11. Actuarial investigation of the Fund. -The Bank shall cause an investigation to be made by an Actuary into the financial condition of the Fund every financial year.on the 31st day of March, and make such additional annual contributions to the Fund as may be required to secure payment of the benefits under these regulations:
 Provided that the Bank shall cause an investigation to be made by an Actuary into the financial condition of the Fund, as on the 31st day of March immediately following the financial year in which the Fund is constituted.
+
+## Provision 12
+
 12. Investment of the Fund. -All moneys contributed to the Fund or received or accruing after that date by way of interest or otherwise to the Fund, may be deposited in a Post Office Savings Bank Account in India or in a current account with any scheduled bank or utilised in accordance with the provisions of the Indian Trust Act, 1882 (2 of 1882).
 13. Payment out of the fund:-The payment of benefits by the trust shall be administered for grant of pensionary benefits to the employees of the Bank or the family pension to the familes of the deceased employees of the Bank.
 CHAPTER IV
 QUALIFYING SERVICE
+
+## Provision 14
+
 14. Qualifying service.-Subject to the other conditions contained in these regulations, an employee who has rendered a minimum of ten years of service in the Bank on the date of his retirement or the date on which he is deemed to have retired shall qualify for pension.
+
+## Provision 15
+
 15. Commencement of qualifying service.-Subject to the provisions- contained in these regulations, qualifying service of an employee shall commence from the date he takes charge of the post to which he is first appointed on a permanent basis.
+
+## Provision 16
+
 16. Counting of service on probation. -Service on probation against a post in the Bank if followed by confirmation in the same or any other post shall qualify.
+
+## Provision 17
+
 17. Counting of periods spent on leave. -All leave during service in the Bank for which leave salary is payable shall count as qualifying service:
 Provided that extraordinary leave on loss of pay shall not count as qualifying service except when the sanctioning authority has directed that such leave not exceeding twelve months during the entire service, may count as service for all purposes including pension.
+
+## Provision 18
+
 18. Broken period of service of less than one year.-If the period of service of an employee includes broken period of service less than one year, then if such broken period is more than six months, it shall be treated as one year and if such broken period is six months or less, it shall be ignored.
+
+## Provision 19
+
 19. Counting of period spent on training. -Period spent by an employee on training in the Bank immediately before his appointment shall count as qualifying service.
+
+## Provision 20
+
 20. Counting of past service In the erstwhile bank. -In the case of an employee who is permanently transferrred to a service in the Bank from any other bank on merger, amalgamation of any other bank with the Bank to which these regulations apply, the continuous service rendered by such an employee in any other bank on permanent basis, if any, followed without interruption, by permanent appointment, or the continuous service rendered under that bank in a permanent capacity, as the case may be, shall qualify:
 Provided that nothing contained in this regulation shall apply to any such employee who is appointed on contract basis or on daily wage basis or on consolidated wages.
+
+## Provision 21
+
 21. Period of suspension. -Period of suspension of an employee pending inquiry shall count for qualifying service where, on conclusion of such inquiry, he has been fully exonerated or the suspension is held to be wholly unjustified, and in other cases, the period of suspension shall not count as qualifying service unless the Competent Authority passing the orders under the Service Regulations or Discipline and Appeal Regulations or Settlements governing such cases expressly declares at the time that it shall count to such extent as such authority may declare.
-22. Forfeiture of service.-
-(1) Resignation or dismissal or removal or termination of an employee from the service of the Bank shall entail forfeiture of his entire past service and consequently shall not qualify for pensionary benefits;
-(2) An Interruption in the service of a Bank employee entails forfeiture of his past service, except in the following cases, namely:-
-(a) authorised leave of absence;
-(b) suspension,where it is immediately followed by reinstatement, whether in the same or a different past, or where the Bank employee dies or is permitted to retire or Is retired on attaining the age of compulsory retirement while under suspension;
-(c) transfer to non-qualifying service in an establishment under the control of the Government or Bank if such transfer has been ordered by a competent authority in the public interest;
-(d) joining time while on transfer from one post to another. 3) Notwithstanding anything contained in sub-regulation (2), the appointing authority may, by order.commute retrospectively the periods of absence without leave as extraordinary leave.
-(4) (a) In the absence of a specific indication to the contrary in the service record, an interruption between two spells of service rendered by a bank employee shall be treated as automatically condoned and the pre-mterruption service treated as qualifying service; fb) Nothing in clause (a) shall apply to interruption caused by resignation, dismissal or removal from service or for participation in a strike: 2386 GI/95
-Provided that before making an entry in the service record of the Bank employee regarding forefeiture of past service because of his participation in strike, an opportunity of representation may be given to such bank employees.
+
+## Provision 23
+
 23. Period of deputation to foreign service.-An employee deputed on foreign service to the United Nations or any other foreign body or organisation may at his option,-
 (a) pay pension contribution in respect of his foreign service and count such service as qualifying service under these regulations; or
 (b) avail of the retirement benefits admissible under the rules of the foreign employer and not count such service as qualifying service under these regulations:
 Provided that where an employee opts for clause (b), retirement benefits shall be payable to him in India in rupees from such date and in such manner as the Bank may, by order specify.
+
+## Provision 24
+
 24. Military service.-An employee who has rendered military service before appointment in the Bank shall continue to draw the military pension, if any, and military service rendered by the employee shall not count as qualifying service for pension
+
+## Provision 25
+
 25. Period of deputation to an organisation in India.-Period of deputation of an employee to another organisation in India will count as qualifying service:
 Provided the organisation to which he is deputed or the employee pays the pensionary contributions at the rates specified in sub-regulation (a) of Regulation 7 of these regulations or at the rates specified by the Bank at the time of deputation, whichever is higher to the Bank.
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
 
 ## Provision 26
 
@@ -328,6 +284,9 @@ Provided the organisation to which he is deputed or the employee pays the pensio
 Provided that this concession shall not be admissible to an employee unless his actual qualifying service at the time he quits the service in the Bank is not less than ten years;
 Provided further that this concession shall be admissible if the recruitment rules in respect of the said service or post contain specific provision that the service or post is one which carries benefit of this regulation;
 Provided also that the recruitment rules in respect of any service or post which carries the benefit of this regulation shall be made with the approval of the Central Government.
+
+## Provision 27
+
 27. Counting of service rendered on permanent part-time basis.-
 (1) In case of an employee who was employed on scale wages and on a permanent part-time basis in the service of Bank and was contributing to the Provident Fund, such service rendered by him on a permanent part-time basis from the date he became a member of the Provident Fund shall be counted as qualifying service.
 (2) The length of qualifying service of the employee referred to in sub-regulation (1) for the purpose of calculating the amount of pension shall be determined in accordance with Appendix IV,
@@ -380,71 +339,9 @@ Explanation:- For the pufpose of this sub-regulation "allowances"means allowance
 (b) rupees one hundred and twenty five per month in respect of a part-time employee who had retired before the 1st day of November, 1993;
 (c) rupees seven hundred and twenty per month in respect of an employee other than part-time employee who retires on or after the 1st day of November, 1993; and
 (d) rupees two hundred and forty per month in respect of a part-time employee who retires on or after the 1st day of November, 1993.
-37. Dearness Rellef.-
-(1) Dearness- relief shall be granted on basic pension or family pension or invalid pension or on compassionate allowance in accordance with the rates specified in Appendix II.
-(2) Dearness relief shall be allowed on full basic pension even after commutation.
-38. Determination of the period of ten months for average emoluments.-
-(1) The period of the proceeding ten months for the purpose of average emoluments shall be reckoned from the date of retirement.
-(2) In the case of voluntary retirement or premature retirement, the period of the preceeding ten months for the purpose of average emoluments shall be reckoned from the date on which the employee voluntarily retires or is premature retired by the Bank.
-(3) In the case of dismissal or removal or compulsory retirement or termination of service, the period of the preceeding ten months for the purpose of average emoluments shall be reckoned from the date on which the employee is dismissed or removed ©r compulsorily retired or terminated by the Bank.
-(4) If during the last ten months ef the service, an employee had been absent from duty on extraordinary leave on loss of pay or had been under suspension and the period whereof does net count as service, the aforesaid period of extraordinary leave or suspension shall not be taken into account in the calculation of the average emoluments and an equal period before the ten months shall be included. 2386 GI/95
-CHAPTER VII
-FAMILY PENSION Family Pension.-
-(1) Without prejudice to the provisions contained in these regulations where an employee dies-
-(a) after completion of one year of continuous service; or
-(b) before completion of one year of continuous service provided the deceased employee concerned immediately prior to his appointment to the service or post was examined by a medical officer approved by the Bank and declared fit for employment in the Bank; or
-(c) after retirement from service and was on the date of death in receipt of a pension, or compassionate allowance; the family of the deceased shall be entitled to family pension, the amount of which shall be determined in accordance with Appendix III.
-(2) The amount, of family pension shall be fixed at monthly rates and be expressed in whole rupees and where the family pension contains a fraction of a rupee, it shall be rounded off to the next higher rupee;
-Provided that in no case a family pension in excess of the maximum prescribed under these regulations shall be allowed.
-(3) (a) (i) Where an employee WHO is not governed by the Workmen's Compensation Act, 1923 (8 of 1923), dies while in service after having rendered not less than seven years' continuous sarvice, the rate of family pension payable to the family shall be equal to fifty per cent of the pay last drawn or twice the family pension admissible under sub -regulation (1), whichever is less, and the amount so admissible shall be payable from the date following the date of death of the employee for a period of seven years or for a period uplo the date on which the deceased employee would have attained the age of sixty five years had he survived, whichever is less;
-(ii) In the event of death of an employee after retirement, the family pension as determined under clause (a) or clause (b) of this sub-regulation shall be payable for a period of seven years or for a period upto the date on which the retired deceased employee would have attained the age of sixty five years had he survived, whichever is less;
-(b) (i) Where an employee, who is governed by the Workmen's Compensation Act, 1923 (8 of 1923), dies while in service after having rendeied not loss than seven years' continuous service, the rate of family pension payable to the family shall be equal to fifty per cent of the pay last drawn or one and half times the family pension admissible under sub-reguiation (1), whichever is less;
-(ii) The family pension so determined under sub-clause (i) shall be payable for the period mentioned in clause (a);
-(c) after the expiry of the period referred to in clause (a), the family, in receipt of family pension under that clause or clause (b) shall be entitled to family pension at the rate admissible under sub-regulation (i).
-(4) Notwithstanding anything contained in these regulations where the family of a deceased employee opts for pension in accordance with sub-regulation (5) of Regulation 3 or is governed by the provisions contained in sub-regulation (6) or
-(7) or (8) of Regulation 3, such family of the deceased shall be eligible for family pension under these regulations. Period of payment of family pension.-
-(1) The period for which family pension is payable shall be,
-(a) in the case of a widow or a widower, upto the date of death or remarriage, whichever is earlier;
-(b) in the case of a son, until he attains the age of twenty-five years; and
-(c) in the case of an unmarried daughter, until she attains the age of twenty-five years or until she gets married, whichever is earlier:
-Provided that if the son or daughter of an employee is suffering from any disorder or disability of mind or is physically crippled or disabled so as to render him or her unable to earn a living even affer attaining the age of twenty-five years, the family pension shall be payable to such son or daughter for life subject to the following conditions, namely:-(I) if such son or daughter Is one among two or more children of the employee, the family pension shall be initially payable to the minor children in the order set out in clause (e) of sub-regulation (1) until the last minor child attains the age of twenty-five years and thereafter the family pension shall be resumed in favour of the son or daughter suffering from disorder or disability of mind or who is physically crippled or disabled and shall be payable to him or her for life;
-(ii) If there are more than one such children suffering from disorder or disability of mind or who are physically crippled or disabled, the family pension shall be paid in the order of their birth and the younger of them will get the family pension only after the elder next above him or her ceases to be eligible:
-Provided that where the family pension is payable to such twin children it shall be paid in the manner set out in clause(f)of sub-regulation (1);
-(iii) the family pension shall be" paid to such son or daughter through the guardian as if he or she were a minor except in the case of a physically crippled son or daughter who has attained the age of majority;
-(iv) before allowing the family pension for life to any such son or daughter, the Competent Authority shall satisfy that the handicap is of such a nature as to prevent him or her from earning his or her livelihood and the same shall be evidenced by a certificate obtained from a medical officer approved by the Bank, setting out, as far as possible, the exact mental or physical condition of the child;
-(v) the person receiving the family pension as guardian of such son or daughter or such son or daughter not receiving the family pension through a guardian shall produce every three years a certificate from a medical officer approved by the Bank to the effect that he-or she continues to suffer from disorder or disability of mind or continues to be physically crippled or disabled. W^
-Explanation: The grant of family pension to disabled children beyond the age limit specified in this regulation is subject to the following conditions, namely:-
-(i) a daughter shall become ineligible for family pension under this sub-regulation from the date she gets married;
-(ii) the family pension payable to such son or daughter shall be stopped if he or she starts earning his or her livelihood. In such cases it shall be the duty of the guardian or son or daughter to furnish a certificate to the Bank every month that-(A) he or she has not started earning his or her livelihood; (B) In case of daughter that she has not yet married;
-(d) if a deceased employee or a pensioner leaves behind a widow or widower, the family pension shall become payable to the widow or widower, failing which to the eflgible child;
-(e) family pension to the children shall be payable in the order of their birth and the younger of them shall not be eligible for family pension unless the elder next above him or her has become ineligible for the grant of family pension:
-Provided that where the family pension is payable to twin children it shall be paid in the manner set out in clause (f) of the sub-regulation (1);
-(f) where the family pension is payable to twin children It shall be paid to such children in equal shares;
-Provided that where one such child ceases to be eligible, his or her share shall revert to the other child and where both of them cease to be eligible, the family pension shall be payable to the next eligible single child or twin children, as the case may be. Where a deceased employee or a pensioneY leaves behind more children than one, the eldest eligible child shall be entitled to family pension for the period mentioned in clauses (b) or (c) of sub-regulation (1), as the case may be, ana after the expiry of that period the next child shall become eligible for the grant of family pension.
-(3) Where family pension is granted under this regulation to a minor, it shall be payable to the guardian on behalf of the minx>r.
-(4) In case both wife and husband are employees of the Bank and are governed by the provisions of this regulation and one of them dies while in service or after retirement, the family pension in respect of the deceased shall be payable to the surviving husband or wife and in the event of death of the husband or wife, the surviving child or children shall be granted the two family pensions in respect of the deceased parents subject to the limits specified below, namely, —
-(a) if the surviving child or children is or are eligible to draw two family pensions at the rates mentioned in sub-clause (i) of clause (a) and sub clause (i) of clause (b) of sub-regulation (3) of Regulation 39, the amount of both pensions shall be limited to two thousand five hundred rupees only per mensem in respect of employees who retired or died while in service prior to the 1st day of November, 1993 and four thousand eight hundred rupees per mensem only in respect of employees who retired or died on or after the 1st day of November, 1993;
-(b) if one of the family pensions ceases to be payable at the rates mentioned in sub clause (i) of clause (a) or sub-clause (i) of clause (b) of sub -regulation (3) of Regulation 39 and in lieu thereof the family pension.at the rate mentioned in sub-regulation (1) of Regulation 39 becomes payable, the amount of both the pensions shall also be limited to two thousand five hundred rupees per mensem In respect of employees who retired or died while in service prior to the 1st day of November, 1993 and four thousand eight hundred rupees per mensem in respect of employees who retired or died on or after the 1st day of November, 1993;
-(c) if both the family pensions are payable at the rate mentioned in sub-regulation (1) of Regulation 39 the amount of the two pensions shall be limited to one thousand two hundred and fifty rupees per mensem in the case of employees who retired or died while in service prior to the 1st day of November, 1993 and two thousand four hundred rupees per mensem in respect of employees who retired or died on or after the 1st day of November, 1993.
-(5) (a) where family pension is payable to more widows than one, the family pension shall be paid to the widows in equal shares;
-(b) on the death of a widow, her share of the family pension shall become payable to her eligible child;
-Provided that if the widow is not survived by any child, her share of the family pension shall not lapse but shall be payable to the other widows in equal shares,or if there is only one such other widow, in full, to her;
-(c) where the deceased employee or pensioner is survived by a widow but has left behind eligible child or children from another wife who is not alive, the eligible child or children shall be entitled to the share of family pension which the mother would have received if she had been alive at the time of the death of the employee or pensioner:
-Provided that on the share or shares of family pension payable to such a child or children or to a widow or widows ceasing to be payable, such share or shares shall not lapse, but shall be payable to the other widow or widows or to other child or children otherwise eligible, in equal shares, or if there is only one widow or child, in full, to such widow or child;
-(d) where the family pension is payable to twin children, it shall be paid to such children in the manner specified in clause (f) of sub-regulation (1) above;
-(e) except as provided in this sub-regulation the family pension shall not be payable to more than one member of the family at the same time.
-(6) Where a female employee or male employee dies leaving behind a judicially separated husband or widow and no child or children, the family pension in respect of the deceased shall be payable to the person surviving;
-Provided that where in a case the judicial separation is granted on the ground of adultery and the death of the employee takes place during the period of such judicial separation, the family pension shall not be payable to the person surviving if such person surviving was held guilty of committing adultery. •> •. ' "' • • — " — -" -~ •———~—' •
-(7) (a) where a female employee or male employee dies leaving behind a judicially separated husband or widow with a child or children, the family pension payable in respect of the deceased shall be payable to the surviving person provided he or she is the guardian of such child or children;
-(b) where the surviving person has ceased to be the guardian of such child or children, such family pension shall be payable to the person who is the actual guardian of such child or children.
-(8) If the son or unmarried daughter eligible for the grant of family pension has attained the age of eighteen years, the family pension may be paid to such son or unmarried daughter directly.
-(9) (a) If a person who, in the event of death of an employee while in service, is eligible to receive family pension under these regulations, is charged with the offence of murdering the employee or for abetting in the commission of euch an offence, the claim of such a person,including other eligible member or members of the family to receive the family pension,shall remain suspended till the conclusion of the criminal proceedings instituted against him;
-(b) If on the conclusion of the criminal proceedings referred to in clause (a), the person concerned -
-(i) is convicted for the murder or abetting in the murder of the employee, such a person shall be debarred from receiving the family pension which shall be payable to the other eligible member of the family, from the date of death of the employee;
-(ii) is acquitted of the charge of murder or abetting in the murder of the employee, the family pension shall be payable to such a person from the date of death of the bank employee;
-(c) the provisions of sub-clauses (a) and (b) shall also apply for the family pension becoming payable on the death of an employee after his retirement.
-CHAPTER VIII
-COMMUTATION
+
+## Provision 41
+
 41. Commutation.-(1J An employee shall be entitled to commute for a lump sum payment of a fraction not exceeding one-third of his pension:
 Provided that in respect of an employee who is governed by sub-regulation (5) of Regulation 3 of these regulations, the family of such employee shall also be entitled to commute for a lump sum payment a fraction not exceeding one-third of the pension admissible to the employee.
 (2) An employee shall indicate the fraction of pension which he desires to commute and may either indicate the maximum limit of one-third pension or such lower limit as he may desire to commute.
@@ -470,55 +367,36 @@ Provided that the employee governed by sub-regulation (3) of Regulation 29 shall
 CHAPTER IX
 GENERAL CONDITIONS Pension subject to future good conduct.-Future good conduct shall be an implied condition of every grant of pension and its continuance under, these regulations. W i t h h o l d s^ r withdrawal of pension.-The Competent Authority may, by order in writing, withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, if the pensioner is convicted of a serious crime or criminal breach of trust or forgery or acting fradulently or is found guilty of grave misconduct;
 Provided that where a part of pension is withheld or withdrawn, the amount of sucn pension shall not be reduced below the minimum pension per mensem payable under these regulations. Conviction by Court.-Where a pensioner is convicted of a serious crime by a Court of Law, action shall be taken in the light of the judgement of the court relating to such conviction.
-45. Pensioner guilty of grave misconduct. -In a case not falling under Regulation 44 if the competent Authority considers that the pensioner is prima facie guilty of grave misconduct, it shall, before passing an order, follow the procedure speci fied in Allahabad Bank, Officer Employees' (Discipline and appeal) Regulations, 1976 ui in Settle ment as the case may be.
-46. Provisional Pension
-(1) An employee who has retired on attaining the age of superannuation or otherwise and against whom any departmental or judicial proceedings are instituted or where departmental proceedings are continued, a provisional pension, equal to the maximum pension which would have been admissible to him, would be allowed subject to adjustment against final retirement benefits sanc tioned to him, upon conclusion of the proceedings but no recovery shall be made where the pen sion finally sanctioned is less than the provisional pension or the pension is reduced or withhold etc., either permanently or for a specified period.
-(2) In such cases the gratuity shall not be paid to such an employees until the conclusion of the proceedings against him. the gratuity shall be paid to him on conclusion of the proceedings sub ject to the decision of the proceedings. Any recoveries to be made from an employee shall be adjusted against the amount of gratuity payable.
-Explanation. - In this chapter,
-(a) the expression "serious crime" includes a crime involving an offence under Official Secrets Act, 1923 (19 of 1923);
-(b) the expression "grave misconduct" includes the communication or disclosure of any secret official code or password or any sketch, plan, model, article, note, documents or information, such as is mentioned in section 5 of the Official secrets act, 1923 (19 of 1923) which was obtained while holding office in the bank so as tc prejudicially affect the interests of the general public or the security of the State.
-(c) the expression " fraudulently" shall have the meaning assigned to it under section 25 of the Indian Penal Code, 1860 (45 of 1860);
-(d) the expression "criminal breach of trust" shall have the meaning assigned to it under section 405 of the Indian Penal Code, 1860 (45 of 1860); GI/ A T the expression "forgery" shall have the meaning assigned to it under section 463 of the Indian Penal Code, 1860 (45 of 1860). Commutation of pension during departmental or Judicial proceedings.-An employee against whom departmental or judicial proceedings have been instituted before the date of his retirment or a person against whom such proceedings are instituted after the date of his retirement shall not be eligible to commute a fraction of his provisional pensioner pension, as the case may be, authorised under these regulations during the pendency of such proceedings. Recovery of Pecuniary loss caused to the Bank.-
-(1) The Competent Authority may withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, and order recovery from pension of the whole or part of any pecuniary loss caused to the Bank if in any departmental or judicial proceedings the pensioner is found guilty of grave misconduct or negligence or criminal breach of trust or forgery or acts done fraudulently during the period of his service;
-Provided that the Board shall be consulted before any final orders <i!0 passed;
-Provided further that departmental proceedings, if instituted while the employee was in service, shall, after the retirement,of the employee, be depmpfj to be proceedings under these regulations and shall be continued and cor.c!'i',f?'i by the authority by which they were commenced in the same manner as if th'-' employee had continued in service;
-Provided also that no departmental or judicial proceedings, if not initiated while the employee was in service, shall be instituted in respect of a cause of action which arose or in respect of an event which took place more than four years before such institution.
-(2) Where the Competent Authority orders recovery of pecuniary loss from the pension, the recovery shall not ordinarily be made at a rate exceeding one-third of the pension admissible on the date of retirement of the employee;
-Provided that where a part of pension is withheld or withdrawn, the amount of pension drawn by a pensioner shall not be less than the minimum pension payable under these regulations. Recovery of Bank's dues.-The Bank shall be entitled to recover the dues to the Bank on account of housing loans, advances, licence fees, other recoveries and recoveries due to staff co-operative credit society from the commutation value of the pension or the pension or the family pension. Commercial employment after retirement.-
-(1) if a pensioner who immediately before his retirement was holding the post of an officer and wishes to accept any commercial employment before the expiry of two years from the date of his retirement, he shall obtain the previous sanction of the Bank to such acceptance:
-(2) Subject to the provision of sub-regulation (3), the Bank may, by order in writing,on the application by a pensioner, grant,subject to such conditions, if any, as it may deem necessary, permission, or refuse, for reasons to be recorded in the order, permission to such pensioner to take up the commercial employment specified in the application.
-(3) In granting or refusing permission under sub-regulation (2) to a pensioner for taking up any commercial employement, the Bank shall have regard to the following factors, namely:-
-(a) the nature of the employment proposed to be taken up and the antecedents of the employer;
-(b) whether his duties in the employment which he proposes to take up might be such as to bring him into conflict with the Bank;
-(c) whether the pensioner while in service had any such dealing with the employer under whom he proposes to seek employment as it might afford a reasonable basis for the suspicion that such pensioner had shown favours to such employer;
-(d) whether the duties of the commercial employment proposed involve liaison or contact work with Bank;
-(e) whether his commercial duties will be such that his previous official position or knowledge or experience under Bank could be used to give the proposed employer an unfair advantage;
-(f) the emoluments offered by the proposed employer; and
-(g) any other relevant factor. Where within a period of sixty days of the date of receipt of an application under sub-regulation (3), the Bank does not refuse to grant the permission applied for or does not communicate the refusal to the applicant, the Bank shall be deemed to have granted the permission applied for:
-Provided that in any case where defective or insufficient information is furnished by the applicant and it becomes necessary for the Bank to seek further clarifications or information from him, the period of sixty days shall be counted from the date on which the defects have been removed or complete information has been furnished by the applicant. Where the Bank grants the permission applied for subject to any conditions or refuses such permission, the applicant may, within thirty days of the receipt of the order of the Bank to that effect, make a representation against any such condition or refusal and the Bank may make such orders thereon as it deems fit:
-Provided that no order other than an order cancelling such condition or granting such permission without any conditions shall be made under this sub-regulation without giving the pensioner making the representation an opportunity to show cause against the order proposed to be made. If any pensioner takes up any commercial employment at any time before the expiry of two years from the date of his retirement without the prior permission of the Bank or commits a breach of any condition subject to such permission to take up any commercial employment has been granted to him under this regulation, it shall be competent for the Bank to declare by order in writing and for reasons to be recorded therein that he shall not be entitled to the whole or such part of the pension and for such periods as may be specified in the order;
-Provided that no such order shall be made without giving the pensioner concerned an opportunity of show cause against such declaration:
-Provided further that in making any order under this sub-regulation, the Bank shall have regrd to the following factors namely: -
-(i) the financial circumstances of the pensioner concerned; TFT III—WTS *TR?T ^T <WTO: WINKUI
-(ii) the nature of.and the emoluments from, the commercial employment taker up by the pensioner concerned, and;
-(iii) any other relevant factor.
-(7) Every order passed by the Bank under this regulation shall be communicated to the pensioner concerned.
-(8) In this regulation, the expression "commercial employment" means -
-(i) an employment in any capacity including that of an agent, under a company (including a banking company), co-operative society, firm or individual engaged in trading, commercial, industrial, financial or professional business and includes also a directorship of such company (including a banking company), and partnership of such firm but does not include employment under a body corporate, wholly or substantially owned or controlled by the Central Government or a State Government;
-(ii) setting up practice, either independently or as a partner of a firm, as advisor or consultant in matters in respect of which the pensioner -(A) has no professional qualifications and the matters in respect of which the practice is to be set up or is carried on are relatable to his official knowledge or experience, or (B) has professional qualifications but the matters in respect of which such practice is to be set up are such as are likely to give his clients an 4unfair advantage by reason of his previous official position, or (C) has to undertake work involving liaison or contact with the offices or officers of the Bank.
-Explanation.- For the purpose of this clause, the expression "employment under a co-operative society" includes the holding of any office,whether elective or otherwise, such as that of President, Chairman, Manager, Secretary, Treasurer and the like,by whatever name called in such society.
+
+## Provision 51
+
 51. Nomination.-
 (1) The trust shall allow every employee governed by these regulations to make a nomination conferring on one or more persons the right to receive the amount of pensionary benefits under these regulations in the event of his death before that amount becomes payable or, having become payable, has not been paid. Such nomination shall be made in such form as may be specified by the Bank from time to time.
 (2) If any employee nominates more than one person under sub-regulation (1), he shall, in his nomination, specify the amount or share payable to each of the nominees in such a manner as to cover the whole of the amount of the pensionary benefits that may be payable in the event of his death.
 (3) A nomination made by an employee may, at any time, be modified or revoked by him after giving a written notice to the trust of his intention of doing so in such form as the Bank may from time to time specify.
 (4) A nomination or its revocation or its modification shall take effect to the extent it is valid on the date on which it is received by the Trust.
+
+## Provision 52
+
 52. Date from which pension becomes payable. -
 (1) Except in the case of an employee to whom the provisions of Regulation 43 and Regulation 46 apply a pension other than the family pension shall become payable from the date following the date on which an employee retires.
 (2) Family pension shall become payable from the date following the date of death of the employee or the pensioner.
 (3) Pension including family pension shall be payable for the day on which its recipient dies.
+
+## Provision 53
+
 53. Currency in which pension is payable. -All pensions admissible under these regulations shall be payable in rupees in India only.
+
+## Provision 54
+
 54. Manner of payment of pension. -A pension fixed at a monthly rate shall be payable monthly on or after the first day of the following month.
+
+## Provision 55
+
 55. Power to issue instructions.-The Chairman and Managing Director of the Bank may from time to time issue instructions as may be considered necessary or expedient for the implementation of these regulations.
+
+## Provision 56
+
 56. Residuary provisions.-In case of doubt, in the matter of application of these regulations, regard may be had to the corresponding provisions of Central Civil Services Rules, 1972 or Central Civil Services (Commutation of Pension) Rules, 1981 applicable for Central Government employees with such exceptions and modifications as the Bank, with the previous sanction of the Central Government, may from time to time, determine. Sd/-P. N. RATTAN, General Manager
 APPENDIX -(See Regulation 35) The formula of updating basic pension and additional pension in respect of employees who retired between the 1st day of January, 1986 and the 31st day of October, 1987 shall be as under: A. 1. Basic pension shall be increased by an amount of;
 (a) 50 per cent of first Rs.1000 of Rs the average emoluments reckonable for pension.
@@ -561,9 +439,4 @@ APPENDIX - HI ( S ee R e g u l a t i on 39) The ordinary rates of family pension
 (2) Scale of pay for the purpose of calculation of family pension as above shall be the aggregate of "Pay" as defined in sub-clause (r) of Regulation 2 and "allowances" as defined in the explanation to sub-regulation (3) of Regulation 33.
 (3) In the case of a part-time employee, the minimum amount of family pension and maximum amount of family pension shall be in proportion to the rate of scale wages drawn by the em ployee.
 APPENDIX - IV (See Regulation 27) Actual service on scale Length of corresponding wages rendered on qualifying service for each permanent part-time year of service rendered on basis in one week permanent part-time basis for calculating the amount of pension Six hours or more but One third of a year upto 13 hours; More than 13 hours but One half of a year upto 19 hours; More than 19 hours but Three fourth of a year upto 29 hours; More than 29 hours One year Sd/— P. N. RATTAN, General Manager 2395 GI/95
-
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

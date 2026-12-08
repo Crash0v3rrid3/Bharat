@@ -155,10 +155,6 @@ CHAPTER VI AMENDMENT TO THE INCOME-TAX ACT, 1961
 CHAPTER VII
 AMENDMENTS TO THE CUSTOMS ACT,
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 252A]]
-
 ## Provision 12
 
 12. Amendment of Act 52 of 1962.—In the Customs Act, 1962,—
@@ -211,19 +207,11 @@ AMENDMENT TO THE SMUGGLERS AND FOREIGN EXCHANGE MANIPULATORS (FORFEITURE OF PROP
 CHAPTER X
 AMENDMENT TO THE ADMINISTRATIVE TRIBUNALS ACT,
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-smugglers-and-foreign-exchange-manipulators-forfeiture-of-property-5d59600586-c92ec5314fff#Provision 12A]]
-
 ## Provision 15
 
 15. Amendment of Act 13 of 1985.—In section 10B of the Administrative Tribunals Act, 1985, for the words and figures “Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of the section 184 of that Act”, the words and figures “the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act” shall be substituted.
 CHAPTER XI
 AMENDMENT TO THE RAILWAY CLAIMS TRIBUNAL ACT,
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 10B]]
 
 ## Provision 16
 
@@ -231,19 +219,11 @@ AMENDMENT TO THE RAILWAY CLAIMS TRIBUNAL ACT,
 CHAPTER XII
 AMENDMENT TO THE SECURITIES AND EXCHANGE BOARD OF INDIA ACT,
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-railway-claims-tribunal-act-a74d494e59-ff6b8cdd5b10#Provision 9A]]
-
 ## Provision 17
 
 17. Amendment of Act 15 of 1992.—In section 15QA of the Securities and Exchange Board of India Act, 1992, for the words and figures “Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of the section 184 of that Act”, the words and figures “the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act” shall be substituted.
 CHAPTER XIII
 AMENDMENT TO THE RECOVERY OF DEBTS AND BANKRUPTCY ACT,
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15QA]]
 
 ## Provision 18
 
@@ -275,10 +255,6 @@ AMENDMENT TO THE TELECOM REGULATORY AUTHORITY OF INDIA ACT,
 20. Amendment of Act 24 of 1997.—In section 14GA of the Telecom Regulatory Authority of India Act, 1997, for the words and figures “Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of section 184 of that Act”, the words and figures “the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act” shall be substituted.
 CHAPTER XVI
 AMENDMENTS TO THE TRADE MARKS ACT,
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14GA]]
 
 ## Provision 21
 
@@ -399,10 +375,6 @@ AMENDMENT TO THE ELECTRICITY ACT,
 CHAPTER XXI
 AMENDMENT TO THE ARMED FORCE TRIBUNAL ACT,
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 117A]]
-
 ## Provision 26
 
 26. Amendment of Act 55 of 2007.—In section 9A of the Armed Force Tribunal Act, 2007, for the words and figures “Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of the section 184 of that Act”, the words and figures “the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act” shall be substituted.
@@ -415,19 +387,11 @@ AMENDMENT TO THE NATIONAL GREEN TRIBUNAL ACT,
 CHAPTER XXIII
 AMENDMENT TO THE COMPANIES ACT,
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 10A]]
-
 ## Provision 28
 
 28. Amendment of Act 18 of 2013.—In section 417A of the Companies Act, 2013, for the words and figures “Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of the section 184 of that Act”, the words and figures “the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act” shall be substituted.
 CHAPTER XXIV
 AMENDMENT TO THE FINANCE ACT,
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 29
 
@@ -440,10 +404,6 @@ AMENDMENT TO THE CONSUMER PROTECTION ACT,
 30. Amendment of Act 35 of 2019.—In section 55 of the Consumer Protection Act, 2019, after sub-section (1), the following sub-section shall be inserted, namely:— “(1A) Notwithstanding anything contained in sub-section (1), the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the President and other members of the National Commission appointed after the commencement of the Tribunal Reforms Act, 2021, shall be governed by the provisions of the said Act.”.
 CHAPTER XXVI
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/2019-the-consumer-protection-act-ecbc1e17f6-08a3ee96cacd#Provision 55]]
 
 ## Provision 31
 

@@ -152,6 +152,9 @@ ENFORCEMENT AND INSPECTIO N
 (3) An order empowering a local authority under sub - section (1) may at any time cancelled b y the Government.
 (4) To enable Government to exercise effective control over a local authority in the performance of the duties entrusted to it under this Act, Government may authorise any officer, not below the rank of a labour officer, to supervise the enforcement of this Act within the area subject to the jurisdiction of the local authority and for this purpose such officer shall have all the power of an Inspector under this chapter.
 35. Power to make bye - law s -- A local authority empowered under section 34 to enforce t he pro visions of this Act ma y, with the previous sanction of the Government, make b ye - laws not inconsistent with the provisions of the Act, or the rules or orders made b y the Government thereunder, for the purpose of carrying out the pro visions of this Act.
+
+## Provision 36
+
 36. Submission of annual report, etc. -- It shall be the duty of ever y local authority empowered under section 34 to submit within three months after the close of the year to the government a report on the working of the Act within the local area under its jurisdiction during such year. It s hall submit to the Government from time to time such annual or periodical returns as ma y be prescribed.
 37. Delegation -- (1) The Government may, by order, direct that an y power other than the power to make rules under section 59, or any duty which is conferred or imposed on the State Government, b y this Act, shall in such circumstances and under such conditions, if any, as ma y be specified in that direction be exercised or discharged b y an y officer or authority subordinate to it.
 (2) Nothing in this Act shall derogate from the right of the Government to exercise any or all the functions delegated to any local Authority or officer subordinate to it.
@@ -186,10 +189,6 @@ OFFENCES AND PENALTIES
 (f) If in any establishment there is any contravention of any section, rule or order for which no specific punishment is provided in t his Act; the employer and the manager shall, on conviction, each be punished with fine which shall not be less than fifty rupees and which ma y ext end to five hundred rupees.
 Provided that if the contravention of the provisions of sub- section (2) and (5) of section 6 is continued after the expiry of the tenth day after conviction, the employer shall on conviction be punished with a further fine which ma y extend to fifty rupees for each d ay o n which the contravention is so continued;
 45. Contravention of section 10 -- If any person contravenes, the provisions of section 10 he shall, on conviction, be punished with fine which may extend to one hundred rupees.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 46
 

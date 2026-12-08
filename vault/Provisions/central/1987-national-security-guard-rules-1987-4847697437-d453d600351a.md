@@ -897,7 +897,3 @@ APPENDIX-XV (Rule 45,61 & 168) Forms of summons to witnesses
 (b) In the case of a Security guard court. Whereas a Security Guard Court has been ordered to assemble at………………..on…………the day of……………….19…………….for the trial of……………of the…………….Unit…….. I do hereby summon and require you A B. to attend as a witness before the said Court at………………………on the……………day of…………..19……………….at hours ( and to bring with you the documents hereafter mentioned, namely……………………………) and so to attend from day to day untill you shall be duly discharged, whereof you fail at your peril said. Given under my hand at…………on the…………day of …………….. (Signature) Convening Officer (or Judge Attorney or presiding officer of the Court or Commander of the accused.
 (c) In the case of a Court of Inquiry. Whereas a Court of Inquiry has been ordered to assemble at………………..on…………the day of……………….19…………….to inquire into circumstances under which…………………………………………………..…..I do hereby summon and require you A B. to attend as a witness before the said Court of Inquiry at… …… ……………on the……………day of…………..19……………….at hours ( and to bring with you the documents hereafter mentioned, namely……………………………) and so to attend from day to day unit you shall be duly discharged, whereof you fail at your peril. Given under my hand at……..on the……….day of……………….. ( Signature ) Presiding Officer or Commander Of the Unit No.K.16011/3/86-NSG V. K. JAIN, Jt Secy.
 
-**Citation candidates**
-
-- [[Provisions/central/1986-the-national-security-guard-act-8f5c278515-bea6ad4e1441#Provision 102]]
-

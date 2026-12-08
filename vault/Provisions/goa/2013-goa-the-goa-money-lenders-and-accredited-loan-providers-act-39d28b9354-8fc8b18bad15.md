@@ -69,10 +69,6 @@ Explanation:— For the purposes of sub-clause (xvi), “trader” means a perso
 (u) “State” means the State of Goa.
 CHAPTER II Appointment and Powers of Registering Authority, Registration of Money lenders etc.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of Registering Authority.—The Government may, by notification in the Official Gazette, appoint such persons, whether public officers or not, as it thinks proper, to be registering authorities of the money lenders and accredited loan providers for the purposes of this Act and may define the areas within which each such authority shall exercise its powers and perform its duties.
@@ -251,10 +247,6 @@ CHAPTER VIII Miscellaneous
 ## Provision 27
 
 27. Every officer to be public servant.—Every officer of the Government and every person acting under the provisions of this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 28
 

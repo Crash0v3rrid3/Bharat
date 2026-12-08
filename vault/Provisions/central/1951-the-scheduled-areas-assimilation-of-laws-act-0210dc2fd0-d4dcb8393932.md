@@ -29,10 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) All laws which immediately before the appointed day extend to, or are in force in, the Darrang district of the State of Assam shall as from that day extend to, or, as the case may be, come into force in, the areas specified in paragraph 1 of the Schedule.
 (3) All laws which immediately before the appointed day extend to, or are in force in, the Lakhimpur district of the State of Assam shall as from that day extend to, or, as the case may be, come into force in, the areas specified in paragraphs 2 and 3 of the Schedule.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 4
 
 4. Transitional provisions.—Notwithstanding anything contained in section 3, the Central Government of the State of Assam may, by order, direct that during such period, not exceeding twelve months from the appointed day, as may be specified in the order, any law which immediately before the appointed day was in force in the scheduled areas, shall be deemed to have continued to be in force therein or any specified part thereof, and may further likewise direct that any law which would have extended to, or come into force in, the scheduled areas on the appointed day, shall not be deemed to have extended thereto or come into force therein or any specified part thereof.

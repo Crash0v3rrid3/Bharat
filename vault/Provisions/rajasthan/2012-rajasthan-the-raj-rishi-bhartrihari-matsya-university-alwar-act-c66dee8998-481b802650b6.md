@@ -11,6 +11,46 @@ Original: [[Statutes/rajasthan/2012-rajasthan-the-raj-rishi-bhartrihari-matsya-u
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 5
+
+5. Objects of the University.- The University shall be deemed to have been established and incorporated for the purpose, among others, of-
+(i) making provision for imparting education in different branches of learning; and
+(ii) furthering the prosecution of research in all branches of learning.
+
+## Provision 6
+
+6. Admission to the University.- (1.) The University shall, subject to the provisions of this Act, Statutes, Ordinances and Regulations, be open to all persons.
+(2) Nothing contained in sub-section (1) shall require the University-
+(a) to admit to any course of study any person who d o e s n o t p o s se ss th e p resc rib ed acad emi c qualification or standard; or
+(b) to retain on the rolls of the University any student whose academic record is below the minimum standard required for the award of a degree, diploma or other academic distinction; or
+(c) to admit any person or retain any student whose conduct is prejudicial to the interests or discipline of the University or the rights and privileges of other students and employees; or
+(d) to admit to any course of study students larger in number than those prescribed.
+(3) Subject to the provisions of sub-section (2), reservation of seats in admission for the students belonging to the Scheduled Castes, Scheduled Tribes and Backward Classes and women students shall be made in accordance with the provisions of any law for the time being in force or in accordance with the policy of the State Government.
+7. Pow ers a nd functio ns of the Univ ersity. The University shall have the following powers and functions, namely:-
+(a) to, provide for instruction in various branches of learning as the University may deem fit;
+(b) to make provision for research and advancement of knowledge and dissemination of the findings of research and knowledge;
+(c) to institute and confer degrees, diplomas and other academic distinction;
+(d) to confer honorary degrees or other distinctions;
+(e) to admit colleges, institutions and institutes not maintained by the University, to the privileges of the University,,and to withdraw all or any of these privileges;
+(f) to confer autonomous status on a college, institution or department, as the case may be, subject to such conditions as may be laid down in this Act or as may be prescribed by the Statutes and to withdraw the autonomy;
+(g) to cooperate with other University and authorities in such manner and for such purpose as the University may determine;
+(h) to institute teaching, research and other posts required by the University and to make appointments thereto;
+(i) to create administrative, ministerial and other necessary posts and make appointments thereto;
+(j) to institute and award fellowships (including travelling fellowships), scholarships and prizes;
+(k) to institute and maintain residential accommodation for the students of the University;
+(l) to demand and receive such fees and other charges as may be prescribed;
+(m) to supervise and control the residential accommodation for students and to regulate the discipline of the students of the University and to make arrangements for promoting their health and welfare; and
+(n) to do all such acts and things, whether incidental to the powers aforesaid or not, as may be requisite in order to further the objects of the University
+
+## Provision 8
+
+8. Chancellor.- (1) The Governor of the State of Rajasthan shall, by virtue of his or her office, be the Chancellor of the University.
+(2) The Chancellor shall be the Head of the University and shall, when present, preside at the convocations thereof and confer degrees, diplomas or other academic distinctions upon persons entitled to receive them.
+(3) The Chancellor may of his or her own motion or on application call for and examine the record of any officer or authority of the University in respect of any proceeding to satisfy himself or herself as to the regularity of such proceeding or the correctness, legality or propriety of any decision taken or order made therein; and if in any case, it appears to the Chancellor that any such decision or order should be modified, annulled, reversed or remitted for reconsideration, he or she may pass orders accordingly:
+Provided that every application to the Chancellor for the exercise of the powers under this section shall be preferred within three months from the date on which the proceeding, decision or order to which the application relates was communicated to the applicant:
+Provided further that no order prejudicial to any person shall be passed unless such person has been given an opportunity of making his representation.
+(4) The Chancellor shall exercise such other powers and perform such other functions as may be conferred on or assigned to him or her by or under this Act.
+
 ## Provision 9
 
 9. Visitation.- (1) The Chancellor -shall have the right to cause an inspection, to be made by such person or persons, as he or she may direct —
@@ -24,6 +64,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) The University shall, within the time limit so fixed, report to the Chancellor the action taken or proposed to be taken on the advice tendered by the Chancellor.
 (6) If the University does not take, action within the time limit fixed, or if the action taken by the University is, in the opinion of the Chancellor, not satisfactory, the Chancellor may, after considering any explanation offered or representation made by the University, issue such direction as he or she may deem fit and the University shall comply with such direction.
 (7) If the University does not comply with such direction issued as per sub-section (6) within such time as may be fixed in that behalf by the Chancellor, the Chancellor shall at his or her discretion have power to appoint any person or body to implement such direction and make such order as may be necessary for the expenses thereof.
+
+## Provision 10
+
 10. Officers and Authorities of the University.- The following shall be the officers and authorities of the University; namely:-
 (a) Officers of the University-( i) th e Vice -Ch an cello r; ( ii) t h e R e g i s t r a r; ( iii) t h e C o m p t r o l l e r; ( i v) the Estate Officer; ( v) th e Dean o f Studen t Welfare; ( vi) th e Dean s o f Faculties; and ( vii ) such other persons in the service of the University as may be declared by the Statutes to be the officers of the University.
 (b) Authorities of the University-
@@ -62,6 +105,9 @@ Provided that the Chancellor may, in consultation with the State Government, at 
 (2) During the pendency or in contemplation, of any inquiry referred to in sub-section (1) the Chancellor may, in consultation with the State Government order that till further order-
 (a) such Vice-Chancellor shall refrain from performing the functions of the office of the Vice-Chancellor, but shall continue to get the emoluments to which he was otherwise entitled;
 (b) the functions of the office of the Vice-Chancellor shall be performed by the person specified in the order.
+
+## Provision 12
+
 12. Powers and duties of the Vice-Chancellor.- (1) The Vice-Chancellor shall be the principal executive and academic officer of the University and shall, in the absence of the Chancellor, preside at the convocations of the University.
 (2) The Vice-Chancellor shall be ex-officio Chairman of the Board and Academic Council.
 (3) The Vice-Chancellor shall be responsible for presenting to the Board for its deliberations and consideration matters of concern to the University. He or she shall have power to convene the meetings of the Board and the Academic Council and such other authorities and bodies as may be prescribed.
@@ -71,6 +117,9 @@ Provided that the Chancellor may, in consultation with the State Government, at 
 (7) Where any action taken by the Vice-Chancellor under sub-section (6) affects any person in the service of the University to his disadvantage, such person may prefer an appeal to the Board within thirty days of the date on which the action is communicated to him.
 (8) Subject as aforesaid, the Vice-Chancellor shall give effect to the orders of the Board regarding the appointment, suspension and dismissal of officers, teachers and other employees of the University.
 (9) The Vice-Chancellor shall be responsible for close coordination and integration of teaching, research and other work and shall exercise such other powers as may be prescribed.
+
+## Provision 13
+
 13. Registrar.- (1) The Registrar shall be the Chief Administrative Officer of the University. He or she shall work directly under the superintendence, direction and control of the Vice-Chancellor.
 (2) Notwithstanding anything contained in this Act or any other law for the time being in force, the Registrar shall be appointed by the State Government on deputation from amongst the officers of the Rajasthan Administrative Service (not below selection scale).
 (3) The Registrar shall be the ex-officio Secretary to the Board, the Academic Council and any other authority declared by the Statutes to be the Authority of the University.
@@ -81,6 +130,9 @@ Provided that the Chancellor may, in consultation with the State Government, at 
 (ii) After examining the note of dissent reported under sub-clause
 (i); the Chancellor or the officer authorized in this behalf by him or her, may make such interim or final order as he or she thinks fit, which shall be binding on the University:
 Provided that if no such interim or final order is passed within a period of thirty days from the date of receipt of the dissent note, the Board or, as the case may be, Vice-Chancellor may proceed with the proceedings or the resolution or, as the case may be, the order as if the dissent note was not put up. ( ) The Registrar shall be responsible to ensure the compliance of the provisions of section 41. ( ) The Registrar shall exercise such powers and perform such other functions and discharge such other duties as may be prescribed or required of him or her from time to time by the Vice-Chancellor or by the Board.
+
+## Provision 14
+
 14. Comptroller.-(1) The Comptroller shall be the principal finance, accounts and audit officer of the University. He or she shall work directly under the control of the Vice-Chancellor.
 (2) Notwithstanding anything contained in this Act or any other law for the time being in force, the Comptroller shall be appointed by the State Government on deputation from amongst the officers of the Rajasthan Accounts Service (not below selection scale).
 (3) The Comptroller shall be the ex-officio Member-Secretary to the Finance Committee.
@@ -99,6 +151,9 @@ Provided that the Comptroller shall not incur any expenditure or make any invest
 (g) disallow any expenditure which may contravene the terms of any Statute or for which provision is required to be made by a Statute but has not been made;
 (h) call from any office, laboratory, college or institution maintained by the University, any information or returns as he or she may consider necessary for the exercise of his or her powers, performance of his or her functions or discharge of his or her duties; and
 (i) ensure the compliance of the provisions of sections 33, 34 and 35.
+
+## Provision 15
+
 15. Estate Officer and Dean of Student Welfare.- (1) The Board may appoint any one or more of the following officers, namely:-
 (a) the Estate Officer; and
 (b) the Dean of Student Welfare.
@@ -110,9 +165,15 @@ Provided that the Comptroller shall not incur any expenditure or make any invest
 (d) to supervise the extra-curricular activities of the students;
 (e) to assist in the placement of the graduates of the University; and
 (f) to organize and maintain contact with the alumni of the University.
+
+## Provision 16
+
 16. Deans of faculties and their functions.- (1) There shall be a Dean of each faculty.
 (2) The Deans of faculties shall be appointed by the Vice-Chancellor in a manner as may be prescribed.
 (3) The Deans shall perform such functions as may be prescribed by the Statutes.
+
+## Provision 17
+
 17. Other Officers and employees.- The mode of appointment and the functions of other officers mentioned in clause
 (a) of section 10 and of the employees of the University shall be as provided in this Act or as prescribed by Statutes, Ordinances and Regulations. . Remuneration of officers and employees.- No officer or employee of the University shall be offered nor shall he or she accept any remuneration for any work in the University save as may be provided for in the Statutes. . Constitution and composition of the Board of Management.-
 (1) The Board shall be the highest executive body of the University and shall consist of the following members, namely:-(I) the Vice-Chancellor of the University- Chairman; (II) Ex-officio Members-
@@ -131,6 +192,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (3) The Chairman of the Board shall perform such functions and exercise such powers as are provided in this Act or as may be prescribed.
 (4) The members shall serve without any additional pay but shall be entitled to daily allowance and travelling expenses as may be prescribed.
 (5) The minutes of meeting of the Board shall be recorded and maintained by the Member-Secretary of the Board.
+
+## Provision 20
+
 20. Duties and functions of the Board.- The duties and functions of the Board shall be as follows:-
 (a) to approve and sanction the budget of the University;
 (b) to acquire, to dispose of, to hold and to control the property and funds of the University and issue any general or special direction on behalf of the University;
@@ -144,6 +208,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (j) to meet at such times and as often as it deems necessary, provided however, that the regular meeting of the Board shall be held at least once in every three months;
 (k) to make Statutes, Ordinances and Regulations in the manner prescribed in this Act for smooth functioning of the University; and
 (l) to regulate and determine all matters concerning the University in accordance with this Act and the Statutes and to exercise such powers and to discharge such duties as may be conferred or imposed on it by this Act and the Statutes.
+
+## Provision 21
+
 21. Academic Council.- (1) There shall be an Academic Council of the University, consisting of the following as members, namely:-
 (a) the Vice-Chancellor-Ex-officio Chairman;
 (b) Deans of Faculties;
@@ -158,6 +225,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (k) one teacher other than the Principals, from an affiliated college having a minimum ten years experience in teaching degree or post-graduate classes to be nominated by the State Government; and
 (1) the Registrar of the University, Member-Secretary.
 (2) The term of office of nominated members shall be two years.
+
+## Provision 22
+
 22. Functions of the Academic Council.- (1) The Academic Council shall be incharge of the academic affairs of the University and shall subject to the provisions of this Act and the Statutes and Ordinances made thereunder have control over, and be responsible for the maintenance of standards of instructions, education and examinations and for the requirements for the award of degrees and diplomas.
 (2) The Academic Council shall exercise such other powers and perform such other duties as may be conferred of imposed upon it by the Statutes and shall advise the Vice-Chancellor on all academic matters.
 23. Composition and functions of the faculties:- (1) There shall be such faculties in the University as may be prescribed by the Statutes.
@@ -168,8 +238,14 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (d) one Post-graduate College Principal and one Postgraduate Department Head in each subject of the Faculty from affiliated colleges, nominated by the State Government; and
 (e) two External experts nominated by the Academic Council.
 3. The Faculty shall perform such functions as may be prescribed by the Statutes.
+
+## Provision 24
+
 24. Board of Studies.- (1) There shall be such number of Boards of Studies as may be determined by the Statutes.
 (2) A Board of Studies shall be constituted in the manner, consist of such members, exercise such powers and perform such functions as may be prescribed.
+
+## Provision 25
+
 25. Finance Committee.- (1) The Finance Committee shall consist of the following members, namely:-
 (a) the Vice-Chancellor, who shall be the Chairman of the Committee;
 (b) the Principal Secretary to the Government of Rajasthan, Finance Department, or his nominee not below the rank of Deputy to the Government of Rajasthan;
@@ -180,6 +256,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (g) the Comptroller, who shall be the Member-Secretary of the Committee.
 2. The term of office of the members nominated under clauses (d) and
 (e) shall be two years.
+
+## Provision 26
+
 26. Functions of Finance Committee.- Subject to the other provisions of this Act, the Finance Committee shall broadly perform the following functions, namely:-
 (i) to examine the annual accounts and annual budget estimates of the University and to advise the Board thereon;
 (ii) to review from time to time the financial position of the University;
@@ -189,13 +268,28 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (vi) to make recommendations to the Board on all proposals involving expenditure for which no provision has been made in the budget or for which expenditure in excess of the amount provided in the budget needs to be incurred;
 (vii) to examine all proposals relating to the revision of pay-scales, upgradation of the scales and those items which are not included in the budget prior to placing before the Board; and
 (viii) to exercise such other powers and perform such other functions as may be conferred or imposed upon it by the Regulations.
+
+## Provision 27
+
 27. Teaching of the University.- (1) All teaching recognized by the University shall be conducted in the University departments or in colleges, institutes and institutions.
 (2) The authorities responsible for organizing such teaching shall be such as may be prescribed.
 (3) The courses of study and curricula shall be such as may be prescribed by Ordinances and, subject thereto, by the Regulations.
+
+## Provision 28
+
 28. Teachers and Officers of the University.- (1) The appointment of teachers and officers of the University shall be made in accordance with provisions of the Rajasthan Universities Teachers and Officers (Selection for Appointment) Act, 1974 (Act No, 18 of 1974).
 (2) Except in cases provided for by the Statutes, teachers and officers of the University shall be appointed under a written contract. The contract shall be lodged with the Vice-Chancellor and a copy thereof shall be furnished to the teacher or officer concerned. The contract shall not be inconsistent with the provisions of this Act and the Statutes for the time being in force in relation to the conditions of service.
+
+## Provision 29
+
 29. Age of retirement.- Subject to any provision in the Statutes to the contrary or any directions or policy of the State Government in this regard, all the employees of the University shall ordinarily retire from service upon attaining the age of sixty years.
+
+## Provision 30
+
 30. Pension or provident fund.- (1) For the benefit of its officers, teachers, clerical staff and other employees, the University shall constitute, in such manner and subject to such conditions as may be prescribed, such pension, gratuity, insurance and provident fund as it may deem fit. ( ) The provisions of the Provident Funds Act, 1925 (Central Act No. 19 of 1925), shall apply to a fund or an insurance scheme as if it were a State Government fund or scheme and the University shall contribute to or invest in such fund or scheme. ( ) Provision shall be made in the Statutes to ensure that staff members transferred from employment in the service of the State shall have their accrued service benefits protected upon such transfer.
+
+## Provision 31
+
 31. Conferment of autonomous status.- (1) An affiliated college or a recognized institution or a University Department may be conferred the autonomous status by the University in the matter of admission of students, prescribing the courses of studies, imparting instructions and training, holding of examinations and the powers to make necessary rules for the purpose.
 (2) The Board shall for the purpose of satisfying itself about the standards of education in such a college, institution or department may direct an enquiry to be made in the prescribed manner by a standing committee consisting of such persons as are deemed fit.
 (3) On receipt of the report of the said committee and the recommendations of the Academic Council thereon, the Board on being satisfied, shall refer the matter to the University Grants Commission and the State Government to obtain their concurrence.
@@ -211,9 +305,15 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (8) The autonomous college, institution or department shall appoint such committees as may be prescribed for the proper management relating to academic, financial and administrative affairs.
 (9) Every autonomous college, institution or department shall furnish such reports, returns and other information as the Board may require from time to time.
 (10) The Board shall cause every autonomous college, institution or department to be inspected from time to time.
+
+## Provision 32
+
 32. Withdrawal of autonomous status.- (1) The conferment of autonomous status may be withdrawn by the University if the college, institution or department has failed to observe any of the conditions of its conferment or the efficiency thereof has so deteriorated that in the interest of education it is necessary to do so.
 (2) Before an order under sub-section (1) is made, the Board shall, by one month's notice in writing, call upon the college, institution or department to show cause why such an order should not be made.
 (3) On receipt of the explanation, if any, made by the college, institution or department in reply to the notice, the Board shall, after consulting the Academic Council and the University Grants Commission report the matter to the State Government. ( ) The State Government shall, after such further enquiry, if any, as may be deemed fit, record its opinion in the matter and convey its decision to the University and the University shall thereupon make such order as it deems fit. ( ) Where in the case of an autonomous college, institution or department, the autonomous status conferred under section 31 is withdrawn by an order made under sub-section (4), such college, institution or department, as the case may be, shall cease to have an autonomous status from the date specified in the order.
+
+## Provision 33
+
 33. University fund.- (1) The University shall establish, maintain and administer a fund to be called the University fund.
 (2) The following moneys shall form part of and be paid into, the University fund, namely:-
 (a) any contribution or grant by the State Government;
@@ -223,12 +323,18 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (3) The matters to which the fund may be applied and appropriated shall be those prescribed by this Act or the Statutes.
 (4) All expenses incurred under and in pursuance of any provision contained in this Act shall be met out of the University fund.
 (5) The University shall have power to borrow, on the security of the University properties and with the concurrence of the State Government money for the purposes of the University.
+
+## Provision 34
+
 34. Accounts and audit.- (1) The annual accounts and balance sheet of the University shall be prepared by the Comptroller under the direction of the Vice-Chancellor and all moneys accruing to or received by the University from whatever source and all amount disbursed or paid shall be entered in the accounts.
 (2) The Comptroller shall, before such date as may be prescribed by the Statutes, prepare the annual financial estimates for the ensuing year.
 (3) The annual accounts and the annual financial estimates prepared by the Comptroller shall be placed before the Board together with the remarks of the Finance Committee for approval and the Board may pass resolution with reference thereto and communicate the same to the Comptroller who shall take action in accordance therewith.
 (4) The annual accounts shall be audited in the prescribed manner by such auditors as the State Government may direct and the cost of such audit shall be a charge on the University fund.
 (5) The accounts when audited shall be printed and copies thereof, together with the audit report, shall be submitted by the Vice-Chancellor to the Board which shall forward them to the State Government with such comments as may be deemed necessary.
 (6) The University shall settle objections raised in the audit and carry out such instructions as may be issued by the State Government on the audit report.
+
+## Provision 35
+
 35. Control of the State Government.- Where the State Government funds are involved, the University shall abide by the terms and conditions attached to the sanction of such funds which may inter alia include prior permission of the State Government in respect of the following, namely:-
 (a) creation of the new posts of teachers, officers or other employees;
 (b) revision of the pay, allowances, post-retirement benefits and other benefits to its teachers, officers and other employees;
@@ -238,14 +344,23 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (f) incur expenditure on any development work from the funds received from the State Government for any purposes other than for which the funds are received; and
 (g) take any decision resulting in increased financial liability, direct or indirect, for the State Government.
 Explanation.- The above conditions shall also apply in respect of the posts created from any other fund, which may, in the long term, be likely to cause financial implications to the State Government.
+
+## Provision 36
+
 36. Assumption of financial control by the State Government as emergency measure.- (l) The State Government shall have the right to cause an inquiry to be made, by such person or persons as it may direct, and to issue directions to the University, in respect of any matter connected with the finances of the University, where State Government funds are concerned.
 (2) If the State Government is satisfied that owing to mal-administration or financial mismanagement in the University a situation has arisen whereby financial stability of the University has become insecure, it may by a notification, declare that the finances of the University shall be subject to the control of the State Government and shall issue such other directions as it may deem fit for the purpose and the same shall be binding on the University.
+
+## Provision 37
+
 37. Supplementary provisions relating to membership.-(1) All casual vacancies among the members (other than ex-officio members) of any authority or body of the University shall be filled as soon as possible by appointment, nomination or election according as the member whose place became vacant was appointed, nominated or elected and the person appointed, nominated or elected to a casual vacancy shall be a member of such authority or body for the residuary period of the term for which the person whose place he fills would have continued but for the vacancy.
 (2) A person who holds any office in the University by virtue of his holding any other office of the University or otherwise shall hold such office as long as he holds the other office and thereafter till his successor is duly nominated, appointed or elected, as the case may be.
 (3) The Board may remove any person not being an officer of the University from membership of any authority or body or any employee of the University on the grounds that such person or employee has been convicted of an offence involving moral turpitude or for taking part in subversive activities or for indulging in any act or acts unbecoming of the prestige of the University:
 Provided that no such person or employee shall be removed under this sub-section unless he has been afforded a reasonable opportunity of showing cause why he should not be so removed and such cause has been considered by the Board:
 Provided further that prior approval of the State Government will be necessary for taking such action against a member of any authority or body of the University, nominated by the State Government.
 (4) If any question arises regarding any person who has been appointed, nominated or elected, as or is entitled to be, a member of any authority of the University subordinate to the Board or regarding any decision of the Board under this Act and the Statutes, the matter shall be referred to the Chancellor for his or her decision, and the decision of the Chancellor shall be final.
+
+## Provision 38
+
 38. Proceedings of the University authorities and bodies not to be invalidated by reason of any vacancy.- No act or proceeding of any authority or body of the University shall be invalidated by reason of the existence of a vacancy among its members or by reason of some person having taken part in the proceedings who is subsequently found not to have been entitled to do so. . Reference to Government officers to be construed in case of change of designation as reference to corresponding offices.- Where any provision of this Act or of the Statutes, Ordinances or Regulations refer to an officer of the State Government by designation, then if that designation is altered or that office ceases to exist, the reference shall be construed as a reference to the altered designation, or as the case may be, to such corresponding officer as the State Government directs. . Power to obtain information.- Notwithstanding anything contained in this Act or any other law for the time being in force, the State Government may, by order in writing, call for any information from the University on any matter relating to the affairs of the University and, the University shall, if such information is available with it, furnish the State Government with such information within a reasonable period. . Annual Report.- The Annual Report of the University shall be prepared under the direction of the Vice-Chancellor and circulated among the members of the Board one month before the annual meeting of the Board at which it is to be considered. The Annual Report, as approved by the Board, shall be sent to the State Government for being laid on the table of the House of the State Legislature. . Statutes.- Subject to the provisions of this Act, the Statutes may provide for any matter and shall, in particular, provide for the following:-
 (a) the constitution, powers and duties of the authorities of the University;
 (b) the appointment, nomination or election and continuance in office of the members o f t h e authorities of the University and all other matters relating to these authorities for which it may be necessary or desirable to provide;
@@ -259,22 +374,34 @@ Provided further that prior approval of the State Government will be necessary f
 (j) the number and emoluments of teachers of the University and the preparation and maintenance of a record of their services and activities;
 (k) the remuneration and allowances including travelling and daily allowances to be paid to persons employed in the business of the University; and
 (l) all other matters which by this Act are required to be or may be provided for or prescribed otherwise than by the Act and Regulations.
+
+## Provision 43
+
 43. Statutes how made.- (1) The Statutes may be made, amended or repealed by the Board in the manner hereinafter provided.
 (2) The Board may take into consideration the draft of a Statute either at its own motion or on a proposal by any authority of the University.
 (3) The Board, if it thinks necessary, may also obtain the opinion of any officer authority or body of the University in regard to any draft Statute, which is before it for consideration.
 (4) Every Statute passed by the Board shall be submitted to the Chancellor who may give or withhold his assent thereto or send it back to the Board for reconsideration.
 (5) No Statute passed by the Board shall be valid or shall come into force until assented to by the Chancellor.
 (6) Notwithstanding anything contained in the foregoing sub-section, the Chancellor may, either suo motu or on the advice of the State Government, direct the University to make provisions in the Statutes in respect of any matter specified by him Or her and if the Board fails to implement such a direction within sixty days of its receipt, the Chancellor may, after considering the reasons, if any communicated by the Board for its inability to comply with such direction, make or amend the Statutes suitably.
+
+## Provision 44
+
 44. Ordinances.- Subject to the provisions of this Act and the Statutes, the Ordinances may provide for all or any of the following matters, namely:-
 (a) the courses of study, admission or enrolment of students, fee, qualifications or conditions requisite for any degree, diploma, certificate or fellowship;
 (b) the conduct of examinations including the appointments of examiners and their terms and conditions;
 (c) the conditions for residing in any hostel or other place of residence run or maintained by the University, the levying of charges therefore and other related matters;
 (d) the recognition and supervision of hostels not run or maintained by the University; and
 (e) any other matter required by this Act or the Statutes to be dealt by or under the Ordinances of the University.
+
+## Provision 45
+
 45. Ordinances how made.- (1) The Board may make, amend or repeal Ordinances in the manner hereinafter provided.
 (2) No Ordinances concerning the academic matter shall be made by the Board unless a draft thereof has been proposed by the Academic Council.
 (3) The Board shall not have the power to amend any draft proposed by the Academic Council under sub-section (2), but may reject or return it to the Academic Council for reconsideration, in part or in whole, together with any amendments which the Board may suggest.
 (4) All Ordinances made by the Board shall have effect from such date as it may direct, but every Ordinance so made shall be submitted to the Chancellor within two weeks. The Chancellor shall have the power to direct the Board, within four weeks of the receipt of the Ordinance to suspend its operation, and he or she shall, as soon as possible, inform the Board of his or her objection to it. He or she may after receiving the comments of the Board, either withdraw the order suspending the Ordinance or disallow the Ordinance and his or her decision shall be final.
+
+## Provision 46
+
 46. Regulations.- (1) Every authority of the University may make Regulations consistent with this Act and the Statutes and Ordinances-
 (a) laying down the procedure to be observed at their meetings and the number of members required to form a quorum;
 (b) providing for all matters which by this Act and the Statutes or Ordinances are to be provided for by that authority by the Regulations; and
@@ -284,10 +411,22 @@ Provided further that prior approval of the State Government will be necessary f
 (a) any officer, teacher, employee or servant,
 (b) any movable or immovable property situated in the jurisdictional area of this University or any rights or interest therein, and
 (c) any fund, grant, contribution, donation, aid or benefaction received, accrued or promised, from the University of Rajasthan or any other University to this University on such terms and conditions as may be specified in the orders.
+
+## Provision 49
+
 49. Transitory provisions.- (1) All Statutes, Ordinances and Regulations made under the University of Rajasthan Act, 1946 shall, in so far as they are not inconsistent with the provisions of this Act, be deemed to have been made under this. Act and shall continue to be in force until they are superseded or modified by the Statutes, Ordinances or Regulations made under this Act.
 (2) All notices and orders, made or issued by any authority under the University of Rajasthan Act, 1946 shall, in so far as they are not inconsistent with the provisions of this Act, be deemed to have been made or issued by the corresponding authority under this Act and shall continue to be in force until they are superseded or modified under this Act.
+
+## Provision 50
+
 50. Temporary arrangements.- (1) At any time after the commencement of this Act and until such time as the authorities of the University are duly constituted, any officer of the University may be appointed by the Vice-Chancellor, with the prior approval of the Chancellor, to carry on the duties of any such authority. (2 ) The Vice-Chancellor may make temporary appointments subject to the approval of the Board at its next meeting, following the making of such appointment.
+
+## Provision 51
+
 51. Residuary provisions.-The Board shall have the authority to deal with any matter pertaining to the University and not specifically dealt with in this Act. The decision of the Board on all such matters shall, subject to revision by the Chancellor, be final and shall not be liable to be challenged in any Court or Tribunal.
+
+## Provision 52
+
 52. Removal of difficulties.- (1) The State Government may for the purpose of removing any difficulties, in the area and in matters covered by this Act, by order published in the Official Gazette,-
 (a) direct that this Act shall during such period as may be specified in the order take effect subject to such adaptations whether by way of modification, addition or omission consistent with this Act, as it may deem fit to be necessary or expedient, or
 (b) give such directions as appear to it to be necessary for the removal of such difficulties that may arise in giving effect to the provisions of this Act, or
@@ -299,64 +438,4 @@ Provided that no such order shall be made after twelve months from the date of t
 LAW (LEGISLATIVE DRAFTIG) DEPARTMENT (GROUP-II)
 NOTIFICATION Jaipur, July 4, 2014 No. F. 2 (14) Vidhi/2/2014.-In pursuance of Clause (3) of Article 348 of the Constitution of India, the Governor is pleased to authorise the publication in the Rajasthan Gazette of the following translation in the English language of MatsyaVishwavidyalaya, Alwar (Naam Parivartan) Adhiniyam, 2014 (2014 Ka Adhiniyam Sankhyank 11):-(Authorised English Translation)
 THE MATSYA UNIVERSITY, ALWAR (CHANGE OF NAME) ACT, 2014 (Act No. 11 of 2014) Received the assent of the Governor on the 3rd day of July, 2014 An Act to change the name of the Matsya University, Alwar and to make certain amendments in the Matsya University, Alwar Act, 2012. Be it enacted by the Rajasthan State Legislature in the Sixty-fifth Year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Matsya University, Alwar (Change of Name) Act, 2014.
-(2) It shall come into force at once.
-2. Change of name of the Matsya University, Alwar.-
-(1) The name of the Matsya University, Alwar incorporated under the Matsya University, Alwar Act, 2012 (Act No. 27 of 2012), hereinafter referred to as the principal Act, shall, as from the date of commencement of this Act, be the Raj Rishi Bhartrihari Matsya University, Alwar.
-(2) Any reference to the Matsya University, Alwar in any law for the time being in force or in any indenture, instrument or other documents shall be read and construed as a reference to that University under its name as altered by this Act.
-(3) Nothing in this Act shall affect the continuity of the corporate status of the said University.
-3. Amendment.-(1) As from the date of commencement of this Act, the principal Act shall stand amended to the extent and in the manner specified in the Schedule to this Act.
-(2) The provisions of sub-section (1) shall be without prejudice to the generality of the provisions of section 2.
-
-## Provision 4
-
-4. Citation of the principal Act.—The principal Act may be cited as the Raj Rishi Bhartrihari Matsya University, Alwar Act, 2012.
-THE SCHEDULE (See section 3) Long Title.-In long title, for the existing expression "Matsya University at Alwar", the expression "Raj Rishi Bhartrihari Matsya University at Alwar" shall be substituted. Section 1.- in sub-section (1), for the existing expression "the Matsya University, Alwar", the expression "the Raj Rishi Bhartrihari Matsya University, Alwar" shall be substituted. Section 2.-For the existing clause (o), the following clause shall be substituted, namely:-""(o) "University" means the Raj Rishi Bhartrihari Matsya University, Alwar incorporated under section 3;" Section.- In sub-section (1), for the existing expression "the Matsya University, Alwar ", the expression "the Raj Rishi-Bhartrihari Matsya University, Alwar" shall be substituted. izdk’k xqIrk, Principal Secretary to the Government. 4 Government Central Press Jaipur. jktLFkku jkt&i= RAJASTHAN GAZETTE fo’ks"kkad oS’kkk 15’kqØokj 'kkds 1939&ebZ 5 2017 jktLFkku fo/kku eaMy ds vf/kfu;eA vf/klwpuk t;iqj ebZ 5 2017 fuEukafdr vf/kfu;e ftls jkT;iky egksn; dh vuqefr fnukad 04 ebZ 2017 dks izkIr gqbZ,rn~}kjk loZlk/kkj.k dh lwpukFkZ izdkf’kr fd;k tkrk gS%& jkt _f"k HkrZ`gfj eRL; fo’ofo|ky; vyoj vf/kfu;e 2012 dks vkSj la’kksf/kr djus ds fy, vf/kfu;eA Hkkjr x.kjkT; ds vM+lBosa o"kZ es a jktLFkku jkT; fo/kku&e.My fuEufyfkr vf/kfu;e cukrk gS%& 2- 2012 ds jktLFkku vf/kfu;e l-a 27 dh /kkjk 11 dk la’kks/ku-& jkt _f"k HkrZ`gfj eRL; fo’ofo|ky; vyoj vf/kfu;e 2012 ¼2012 dk vf/kfu;e l-a 27½ dh fo|eku /kkjk 11 ds LFkku ij fuEufyfkr izfrLFkkfir fd;k tk;sxk vFkkZr~%& ik= ugha gksxk tc rd fd og fo’ofo|ky;;k egkfo|ky; esa vkpk;Z ds:Ik esa U;wure 10 o"kZ dk vuqHko jku s okyk;k fdlh Hkh izfrf"Br 'kks/k vkSj@;k 'kS{kf.kd iz’kklfud laxBu esa fdlh led{k in ij nl o"kZ dk vuqHko jkus okyk dksbZ iz;kr f’k{kkfon~ ugha gSA }kjk flQkfj’k fd;s x;s iSuy esa lfEefyr O;fä;ksa esa ls jkT; ljdkj ds ijke’kZ ls dqykf/kifr }kjk fu;qä fd;k tk;sxk& ,d O;fä( dqykf/kifr buesa ls fdlh,d O;fä dks lfefr dk v/;{k fu;qä djsxkA f’k{kk {ks= dk dksbZ fo;kr O;fä gh kkstchu lfefr ds lnL; ds:Ik esa ukefunsZf’kr fd;s tkus ds fy;s ik= gksxkA djsxh vkSj flQkfj’k djsxhA yksd lwpuk ds ek/;e ls ik= O;fä;ksa ls vkosnu vkeaf=r djsxh vkSj dqyifr ds :Ik esa fu;qDr fd;s tkus okys O;fä;ksa ds ukeksa ij fopkj djrs le; kkstchu lfefr 'kS{kf.kd mRÑ"Vrk ns’k esa mPprj f’k{kk iz.kkyh esa izn’kZu vkSj 'kS{kf.kd rFkk iz’kklfud 'kklu esa Ik;kZIr vuqHko dks mfpr egRo nsxh vkSj blds fu"d"kksaZ dks yskc) djsxh vkSj mUgsa dqykf/kifr dks izLrqr fd;s tkus okys iSuy ds lkFk jksxhA gS rhu o"kZ;k lÙkj o"kZ dh vk;q izkIr dj ysus rd buesa ls tks Hkh igys gks gksxh% fd;s tk;saA blds vfrfjä og fo’ofo|ky; }kjk la/kkfjr fu%’kqYd lqlfTtr fuokl vkSj,slh vU; ifjyfC/k;ksa dk gdnkj gksxk tks fofgr dh tk;saA tkus;k mldh inkof/k lekIr gks tkus ds dkj.k gks tk;s rks og fjfä dkepykÅ O;oLFkk dh tk;sxhA vko’;d gks rc dqy&lfpo ekeys dh fjiksVZ rqjar dqykf/kifr dks djsxk tks jkT; ljdkj dh lykg ls dqyifr in ds d`R;ka s ds jkT;&fo’ofo|ky; ds fdlh Hkh vU; dqyifr }kjk fuoZgu ds fy, bartke djsxkA ftldks og inHkkj ls eqä gksus dk bPNqd gks de ls de lkB fnol iwoZ dqykf/kifr dks izLrqr djds dj ldsxkA dh tk;s vkSj ftldh lwpuk dqyifr dks nh tk;sA Hkh vU; egkfo|ky; laLFkk;k fo’ofo|ky; esa fu;ksftr Fkk ogka og ml Hkfo"; fuf/k esa va’knku djuk tkjh jk ldsxk ftldk og,sls fu;kstu esa lnL; Fkk vkSj fo’ofo|ky; ml “fo"; fuf/k esa,sls O;fä ds ysks esa va’knku djsxkA dk lnL; jgk gks ogka fo’ofo|ky;,slh Ldhe esa vko’;d va’knku djxs kA HkÙks dk gdnkj gksxkA nj ls iw.kZ osru ij NqV~Vh( vkSj NqV~Vh% ijUrq fpfdRlk izek.ki= izLrqr djus ij v/kZoSrfud NqV~Vh dks iw.kZoSrfud NqV~Vh esa:ikUrfjr fd;k tk ldsxkA vf/kdkjh gksxk vkSj fo’ofo|ky; ds dk;Zdyki dk lexz i;Zos{k.k vkSj fu;a=.k djsxkA mls,slh leLr 'kfä;ka gksaxh tks bl vf/kfu;e vkSj ifjfu;eksa ds mica/kksa ds lgh&lgh vuqikyu ds fy, vko’;d gksaA ÑR; dk ikyu gks ftldk iz;ksx;k ikyu fdlh Hkh izkf/kdj.k }kjk bl vf/kfu;e;k ifjfu;eksa ds v/khu fd;k tk;s% ijUrq,slh dk;ZokbZ dh fjiksVZ,sls izkf/kdj.k dks vuqeksnu ds fy, dh tk;sxh tks ml fo"k; ij lkekU; vuqØe esa dk;Zokgh djrk% ijUrq;g vkSj fd;fn og dk;ZokbZ ftldh fd bl izdkj fjiksVZ dh x;h gS cksMZ ls brj,sls izkf/kdj.k }kjk vuqeksfnr u dh tk;s rks og fo"k; cksMZ dks funsZf’kr fd;k tk;sxk ftldk fofu’p; vafre gksxk vkSj cksMZ ds gh,slk izkf/kdj.k gksus dh n’kk esa og fo"k; dqykf/kifr dks funsZf’kr fd;k tk;sxk ftldk fofu’p; vafre gksxkA dh x;h dksbZ Hkh dkjZokbZ;k vkns’k fo’ofo|ky; ds fgr eas ugha gS;k,sls izkf/kdj.k dh 'kfä;k sa ds ckgj gS izkf/kdj.k l s mldh dk;ZokbZ;k vkns’k dk iqufoZyksdu djus dh vis{kk dj ldsxkA;fn izkf/kdj.k ml rkjhk ls ftldks fd dqyifr us,slh vis{kk dh gS lkB fnol ds Hkhrj&Hkhrj viuh dkjZokbZ;k vkns’k dk iquZfoyksdu djus ls bUdkj dj nsrk gS;k blesa vlQy jgrk gS rks og fo"k; vafre fofu’p; ds fy, cksMZ;k;FkkfLFkfr dqykf/kifr dks funsZf’kr fd;k tk ldsxkA^^ eukst dqekj O;kl izeqk ’kklu lfpoA
-LAW (LEGISLATIVE DRAFTING) DEPARTMENT (GROUP-II)
-NOTIFICATION Jaipur, May 05, 2017 No. F. 2 (13) Vidhi/2/2017.-ln pursuance of Clause (3) of Article 348 of the Constitution of India, the Governor is pleased to authorise the publication in the Rajasthan Gazette of the following translation in the English language of the Raj Rishi Bhartrihari Matsya Vishwavidyalaya, Alwar (Sanshodhan) Adhiniyam, 2017 (2017 ka Adhiniyam Shankhyank 13):-(Authorised English Translation)
-THE RAJ RISHI BHARTRIHARI MATSYA UNIVERSITY, ALWAR (AMENDMENT) ACT, (Received the assent of the Governor on the 4th day of May, 2017) An Act further to amend the the Raj Rishi Bhartrihari Matsya University, Alwar Act, 2012. Be it enacted by the Rajasthan State Legislature in the Sixty-eight Year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Raj Rishi Bhartrihari Matsya University, Alwar (Amendment) Act, 2017,
-(2) It shall come into force at once. Amendment in section 11, Rajasthan Act No. 27 of 2012.- For the existing section 11 of the Raj Rishi Bhartrihari Matsya University, Alwar Act, 2012 (Act No. 27 of 2012), the following shall be substituted, namely:-"11. Vice-Chancellor.- (1) The Vice-Chancellor shall be a whole time paid officer of the University.
-(2) No person shall be eligible to be appointed as Vice-Chancellor unless he is a distinguished academician having a minimum of ten years experience as Professor in a University or College or ten years experience in an equivalent position in a reputed research and/or academic administrative organization.
-(3) The Vice-Chancellor shall be appointed by the Chancellor in consultation with the State Government from amongst the persons included in the panel recommended by the Search Committee consisting of —
-(a) one person nominated by the Board;
-(b) one person nominated by the Chairman, University Grants Commission;
-(c) one person nominated by the Chancellor; and
-(d) one person nominated by the State Government, and the Chancellor shall appoint one of these persons to be the Chairman of the Committee.
-(4) An eminent person in the sphere of higher education not connected with the University and its colleges shall only be eligible to be nominated as the member of the Search Committee.
-(5) The Search Committee shall prepare and recommend a panel of not less than three persons and not more than five persons to be appointed as Vice-Chancellor.
-(6) For the purpose of selection of the Vice-Chancellor, the Search Committee shall invite applications from eligible persons through a public notice and while considering the names of persons to be appointed as Vice-Chancellor, the Search Committee shall give proper weightage to academic excellence, exposure to the higher education system in the country, and adequate experience in academic and administrative governance and record its findings in writing and enclose the same with the panel to be submitted to the Chancellor.
-(7) The term of the office of the Vice-Chancellor shall be three years from the date on which he enters upon his office or until he attains the age of seventy years, whichever is earlier:
-Provided that the same person shall be eligible for reappointment for a second term.
-(8) The Vice-Chancellor shall receive such pay and allowances as may be determined by the State Government. In addition to it, he shall be entitled to free furnished residence maintained by the University and such other perquisites as may be prescribed.
-(9) When a permanent vacancy in the office of the Vice-Chancellor occurs by reason of his death, resignation, removal or the expiry of his term of office, it shall be filled by the Chancellor in accordance with sub-section (3), and for so long as it is not so filled, stop-gap arrangement shall be made by him under and in accordance with sub-section (10).
-(10) When a temporary vacancy in the office of the Vice-Chancellor occurs by reason of leave, suspension or otherwise or when a stop-gap arrangement is necessary under sub-section (9), the Registrar shall forthwith report the matter to the Chancellor who shall make, on the advice of the State Government, arrangement for the carrying on of the function of the office of the Vice-Chancellor by any other Vice-Chancellor of a State University.
-(11) The Vice-Chancellor may at any time relinquish office by submitting, not less than sixty days in advance of the date on which he wishes to be relieved, his resignation to the Chancellor.
-(12) Such resignation shall take effect from the date determined by the Chancellor and conveyed to the Vice-Chancellor.
-(13) Where a person appointed as the Vice-Chancellor was in employment before such appointment in any other college, institution or University, he may continue to contribute to the provident fund of which he was a member in such employment and the University shall contribute to the account of such person in that provident fund.
-(14) Where the Vice-Chancellor had been in his previous employment, a member of any insurance or pension scheme, the University shall make a necessary contribution to such scheme.
-(15) The Vice-Chancellor shall be entitled to travelling and daily allowance at such rates as may be fixed by the Board.
-(16) The Vice-Chancellor shall be entitled to leave as under:-
-(a) leave on full pay at the rate of one day for every eleven days of active service; and
-(b) leave on half pay at the rate of twenty days for each completed year of service:
-Provided that leave on half pay may be commuted as leave on full pay on production of medical certificate.
-(17) The Vice-Chancellor shall be the principal academic, administrative and executive officer of the University and shall exercise overall supervision and control over the affairs of the University. He shall have all such powers as may be necessary for true observance of the provisions of this Act and Statutes.
-(18) The Vice-Chancellor shall, where immediate action is called for, have power to make an order so as to exercise any power or perform any function which is exercised or performed by any Authority under this Act or the Statutes:
-Provided that such action shall be reported to the Authority as would have in the ordinary course dealt with the matter for approval:
-Provided further that if the action so reported is not approved by such Authority not being the Board, the matter shall be referred to the Board, whose decision shall be final and in case of the Authority being the Board, the matter shall be referred to the Chancellor whose decision shall be final.
-(19) The Vice-Chancellor may, on being satisfied that any action taken or order made by any Authority is not in the interest of the University or beyond the powers of such Authority, require the Authority to review its action or order. In case the Authority refuses or fails to review its action or order within sixty days of the date on which the Vice-Chancellor has so required, the matter may be referred to the Board or to the Chancellor, as the case may be, for final decision." eukst dqekj O;kl Principal Secretary to the Government. 9 Government Central Press, Jaipur. jktLFkku jkt&i= RAJASTHAN GAZETTE fo’ks"kkad Jko.k 25’kqØokj 'kkds 1941&vxLr 16 2019 jktLFkku fo/kku eaMy ds vf/kfu;eA vf/klwpuk t;iqj vxLr 14 2019 vf/kfu;e ftls jkT;iky egksn;k dh vuqefr fnukad 14 vxLr 2019 dks izkIr gqbZ,rn~}kjk loZlk/kkj.k dh lwpukFkZ izdkf’kr fd;k tkrk gS%& fo’ofon~~;ky;ksa dh fof/k;ksa dks vkSj la’kksf/kr djus ds fy, vf/kfu;eA Hkkjr x.kjkT; ds lRrjo sa o"kZ esa jktLFkku jkT; fo/kku&e.My fuEufyfkr vf/kfu;e cukrk gS%& 2- ifjHkk"kk,a-& bl vf/kfu;e esa tc rd fd lanHkZ ls vU;Fkk visf{kr u gks& vfHkizsr gS( vkSj mfYyfkr izR;sd fo’ofo|ky; dh fof/k ds lkeus LrEHk l-a 4 esa;Fkk mfYyfkr /kkjk ugha gksxk tc rd fd og fdlh fo’ofo|ky;;k egkfo|ky; esa vkpk;Z d s:i esa U;wure nl o"kZ dk vuqHko jku s okyk;k fdlh izfrf"Br ’kks/k vkSj@;k 'kS{kf.kd iz’kklfud laxBu esa fdlh led{k in ij nl o"kZ dk vuqHko jkus okyk vkSj l{kerk lR;fu"Bk uSfrd vkpkj vkSj laLFkkfud izfrc)rk ds mPpre Lrj okyk dksbZ iz;kr f’k{kkfon~ u gksA^^( vkSj lkeus LrEHk la- 4 esa;Fkk mfYyfkr fon~;eku /kkjk ds i’pkr~ LrEHk l-a 5 esa;Fkk mfYyfkr u;h /kkjk var%LFkkfir dh tk;sxh vFkkZr~%& gq, Hkh jkT; ljdkj dh fjiksVZ ij;k vU;Fkk;fn fdlh Hkh le; dqykf/kifr dh jk; esa dqyifr bl vf/kfu;e ds mica/kka s dk dk;kZUo;u djus esa tkucw>dj yksi;k badkj djrk gS;k mlesa fufgr ’kfDr;ksa dk nq:i;ksx djrk gS;k;fn dqykf/kifr dks vU;Fkk;g izrhr gksrk gS fd dqyifr dk in ij cus jguk fo’ofo|ky; ds fgr ds fy, gkfudj gS rks dqykf/kifr jkT; ljdkj ds ijke’kZ ls,slh tkap dju s ds i’pkr~ tks og mfpr le>s vkns’k }kjk dqyifr dks gVk ldsxk% ijUrq dqykf/kifr jkT; ljdkj ds ijke’kZ ls,slk vkns’k djus ls iwoZ tkap yfEcr jgus ds nkSjku dqyifr dks fdlh Hkh le; fuyafcr dj ldsxk% ijUrq;g vkSj fd dqykf/kifr }kjk dksbZ Hkh vkns’k rc rd ugha fd;k tk;sxk tc rd fd dqyifr dks mlds fo:) dh tkus okyh izLrkfor dkjZokbZ ds fo:) gsrqd nf’kZr djus dk;qfDr;qDr volj iznku ugha dj fn;k x;k gksA /;ku esa jkrs gq, dqykf/kifr jkT; ljdkj ds ijke’kZ ls;g vkns’k ns ldsxk fd vxys vkns’k rd& jgsxk fdUrq og mu ifjyfC/k;ksa dks izkIr djrk jgsxk ftudk og vU;Fkk gdnkj Fkk( fd;k tk;sxkA^^ egkohj izlkn 'kekZ izeqk 'kklu lfpoA
-LAW (LEGISLATIVE DRAFTIG) DEPARTMENT (GROUP-II)
-NOTIFICATION Jaipur, August 14, 2019 No. F. 2 (13) Vidhi/2/2014.-In pursuance of Clause (3) of Article 348 of the Constitution of India, the Governor is pleased to authorise the publication in the Rajasthan Gazette of the following translation in the English language of Vishwavidhalayon Kee Vidhiyan (Sanshodhan) Adhiniyam, 2019 (2019 Ka Adhiniyam Sankhyank 17):-(Authorised English Translation) THE UNIVERSITIES’ LAWS (AMENDMENT) ACT, (Act No. 17 of 2019) Received the assent of the Governor on the 14th day of August, 2019 An Act further to amend the Universities Laws. Be it enacted by the Rajasthan State Legislature in the Seventieth Year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Universities Laws (Amendment) Act, 2019.
-(2) It shall come into force at once.
-2. Definitions.- In this Act, unless the context otherwise requires.-
-(a) “University Law” means a University Act specified in the Schedule: and
-(b) “Schedule” means the Schedule to this Act.
-3. Amendment of Universities’ Laws.- (i) The existing sub-section (2) of the section as mentioned in Column No. 4 against each of the Universities’ Laws as mentioned in Column No. 2 of the Schedule, shall be substituted by the following namely:-“(2) No person shall be eligible to be appointed as Vice-Chancellor unless he is, a distinguished academician having a minimum of ten years experience as professor in a University or College or ten year experience in an equivalent position in a reputed research and or academic administrative organization and of highest level of competence, integrity, morals and institutional commitment.”; and
-(ii) after the existing section as mentioned in Column No. 4 against each of the Universities’ Laws as mentioned in Column No. 2 of the Schedule, new section as mentioned in Column No. 5 shall be inserted, namely:-“Removal of Vice-Chancellor.- (1) Notwithstanding anything contained in the Act, if at any time on the report of the State Government or otherwise, in the opinion of the Chancellor, the Vice-Chancellor willfully omits or refuses to carry out the provisions of this Act or abuses the powers vested in him, or if otherwise appears to the Chancellor that the continuance of the Vice-Chancellor in office is detrimental to the interest of the University, the Chancellor may in consultation with the State Government, after making such inquiry as he deems proper, by order, remove the Vice-Chancellor:
-Provided that the Chancellor may, in consultation with the State Government at any time before making such order, place the Vice-Chancellor under suspension, pending enquiry;
-Provided further that no order shall be made by the Chancellor unless the Vice-Chancellor has been given a reasonable opportunity of showing cause against the action proposed to be taken against him.
-(2) During the pendency or in contemplation of any inquiry referred to in sub-section (1) the Chancellor may, in consultation with the State Government order that till further order-
-(a) such Vice-Chancellor shall refrain from performing the functions of the office of the Vice-Chancellor, but shall continue to get the emoluments to which he was otherwise entitled;
-(b) the functions of the office of the Vice-Chancellor shall be performed by the person specified in the order.” egkohj izlkn ’kekZ, Principal Secretary to the Government. Government Central Press Jaipur.
 

@@ -122,7 +122,3 @@ Provided that where the Public Prosecutor so applies any proceedings or part the
 (1) The Uttar Pradesh Gangsters and Anti-Social Activities (Prevention) Ordinance, 1986, is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the Ordinance referred to in sub-section (1) shall be deemed to have been done or taken under the corresponding provision of this Act as if the provisions of this Act were in force at all material times.
 
-**Citation candidates**
-
-- [[Provisions/central/1867-the-public-gambling-act-7ecd66e5df-91820a0ab1dc#Provision 3]]
-

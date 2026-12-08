@@ -165,9 +165,7 @@ GENERAL OBLIGATIONS Obligations of the company for all buy-back procedure:
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/2011-the-securities-and-exchange-board-of-india-substantial-acquisition-of-4dd3ad2c2c-8c883a8d7473#Provision 2]]
+- [[Provisions/additional/rules/central/b7b022ee63ea95ad-96a49dbc6ffe#Provision 2]]
 
 ## Provision 24
 

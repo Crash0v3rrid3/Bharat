@@ -230,10 +230,6 @@ Provided that, no such fee shall be repaid if the amount of fee paid does not ex
 (2) The State Government may, from time to time, by order, provide for repayment to the plaintiffs, petitioners, complaints under section 138 of the Negotiable Instruments Act, 1881 (26 of 1881), appellants or respondents of any part of the fee paid by them on plaints, petitions, complaints under section 138 of the Negotiable Instruments Act, 1881 (26 of 1881), appeals or cross objections, in suits complaints under section 138 of the Negotiable Instruments Act, 1881 (26 of 1881), proceedings or appeals disposed of under such circumstances and subject to such conditions as may be specified in the order.
 Explanation.— For the purpose of this section, effective hearing shall exclude the dates when the appeal is merely adjourned without being heard or argued.
 
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 138]]
-
 ## Provision 44
 
 44. Admission in criminal cases of documents for which proper fee has not been paid.— Whenever the filing or exhibition in a Criminal Court of a document in respect of which the proper fee has not been paid is, in the opinion of the presiding Judge, necessary to prevent a failure of justice, nothing contained in section 5 shall be deemed to prohibit such filing or exhibition.
@@ -401,8 +397,4 @@ SCHEDULE IV. (See section 49.) Laws repealed. Year Number Law Extent of Repeal
 (1) (2) (3) (4) 1870 VII The Court-fees Act, The whole, in so far as it 1870, in its application to relates to entries 3 and the pre-Reorganisation 66 of List II and entry 47 State of Bombay, of List III in the Seventh excluding the transferred Schedule to the territories and to the Constitution of India. Vidarbha region and the Kutch area of the State of Bombay. 1870 VII The Court-fees Act, 1870, The whole, in so far as it as modified and applied to relates to entries 3 and the Saurashtra area of the 66 of List II and entry 47 State of Bombay by the of List III in the Seventh State of Saurashtra Schedule to the (Application of Central Constitution of India. and Bombay Acts) Ordinance, 1948. 1324 VI The Hyderabad Court The whole, in so far as it Fasali. Fees Act, in its relates to entries 3 and application to the 66 of List II and entry 47 Hyderabad area of the of List III in the Seventh State of Bombay. Schedule to the Constitution of India. 1932 II The Bombay Finance Section 2A and Part III Act, 1932. containing sections 12, 13 and 14.
 SCHEDULE V. (See section 50.) Laws amended. Year Number Law Extent of Amendment
 (1) (2) (3) (4) 1887 VII The Suits Valuation Act, In section 9, the words 1887, in its application to and figures “of the the pre-Reorganisation Court-fees Act, 1870, State of Bombay, and” shall be deleted. excluding the transferred territories and to the Vidarbha Region and the Kutch area of the State of Bombay. 1887 VII The Suits Valuation Act, In section 9, the words 1887, as modified and and figures “of the applied to the Saurashtra Court-fees Act, 1870, area of the State of and” shall be deleted. Bombay by the State of Saurashtra (Application of Central and Bombay Acts) Ordinance, 1948.
-
-**Citation candidates**
-
-- [[Statutes/delhi/1986-delhi-the-bombay-labour-welfare-fund-act-e0a2e255ee-2b1b87202464]]
 

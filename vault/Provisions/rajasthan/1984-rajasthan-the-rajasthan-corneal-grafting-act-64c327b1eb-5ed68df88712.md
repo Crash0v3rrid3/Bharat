@@ -17,6 +17,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) This Act may be called the Rajasthan Corneal Grafting Act, 1982.
 (2) It extends to the whole of the State of Rajasthan.
 (3) It shall come into force on such date and in such area or areas as the State Government may, by notification in the Official Gazette, appoint in this behalf and different dates may be—………………….. ' THE RAJASTHAN CORNEAL ORA'-TING ACT, 19S2
+
+## Provision 2
+
 2. Definitions.- In this Act. unless the context otherwise require:-
 (a) "approved, institution" means a hospital or a medical teaching or research institution for therapeutic purposes approved by tire State Government for the purposes of this Act;
 (b) "near relative" in relation to a deceased person means any of following relatives of the deceased. namely, wife, husband, parent, son, daughter, brother and sister and includes any other person who is related to the deceased—
@@ -24,6 +27,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) by marriage either with the deceased or with any relative specially mentioned in this clause or with any other relative within aforesaid degrees:
 (c) "registered medical practitioner (ophthalmic)” means medical practitioner who possesses any recognised medical qualifications defined in clause (h) of section 2 of the Indian Medical Council Act, 1956, and possesses a post-graduate qualification in Ophthalmology or a certificate showing that he had received training in enucleation procedure in the Ophthalmic Department of a hospital or teaching institution for therapeutic purposes approved by the State Government in this behalf and who is enrolled on a State Medical Register as defined in clause (k) of the said section:
 (d) “unclaimed body" means the body of a deceased person who has no near relative or which has not been claimed by any of his near relatives within such time as may be prescribed.
+
+## Provision 3
+
 3. Removal of eyes of deceased person.-
 (1) If at any time, any person has expressed a request in writing, in the presence of two or more witnesses of whom at least one shall be a near relative of such person that his eyes be used for therapeutic or research purposes after his death, the person lawfully in possession of his body after his death, may, unless such request had been subsequently withdrawn, authorise in writing the removal of the eyes from the body for the said purposes.
 (2) Where any such request has been expressed by any person orally in the presence of two or more witnesses during his last illness, the person lawfully, in possession of the body of the deceased may, unless he has reason to believe that the request was subsequently withdraws, authorise in writing the removal of the eyes from the body for the purposes aforesaid.

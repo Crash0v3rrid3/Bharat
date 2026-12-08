@@ -48,11 +48,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (8) “prescribed” means prescribed by rules made under this Act;
 (10) all other words and expressions used herein but not defined and defined in the Income-tax Act shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 42]]
-- [[Provisions/central/1951-the-state-financial-corporations-act-eaa5ab60a4-76d2e99ae23e#Provision 46]]
-
 ## Provision 3
 
 3. Tax authorities.— (1) The income-tax authorities specified in section 116 of the Income-tax Act shall be the interest-tax authorities for the purposes of this Act.

@@ -55,10 +55,6 @@ Provided that the Government may, either prospectively or retrospectively, by no
 (3) Every person other than a licensee who generates energy for his own use shall pay to the Government at the time and in the manner prescribed, the proper duty payable under this Act on the units of energy consumed by him.
 (4) Notwithstanding anything contained in the foregoing sub-sections, where the Department is satisfied that there is a bonafide mistake on the part of a person in paying the proper duty, on account of wrong meter reading or misclassification of consumption falling under any particular part or clause in the Schedule, the Department may, at any time, by order and with prior approval of the Government, waive or write off, with retrospective effect, the recovery of the amount of the duty or any part thereof due at the proper rate and of the amount of interest, if any, payable for delayed payment under section 9.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 5
 
 5. Person consuming energy, etc. to keep books of account and submit returns.— Every person who is liable to pay proper duty under sub-section (3) of section 4 shall, save in respect of energy exempt from duty under sub-section (2) of section 3, keep books of account in the prescribed form and submit to the Department, returns in such form and at such times as may be prescribed, showing the units of energy consumed by him and the amount of the duty payable thereon and recovered or paid by him under section 4.

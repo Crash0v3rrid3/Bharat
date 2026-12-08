@@ -38,11 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) after the words and figures “section 4 of the States Reorganisation Act, 1956”, the words, brackets and figures “and the Second Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959,” shall be inserted; and
 (ii) for the words, brackets, letters and figures “and the territories specified in clause (b) of sub-section (1) of section 5, section 6 and clause (d) of sub-section (1) of section 7 of the States Reorganisation Act, 1956”, the following shall be substituted, namely:— “the territories specified in clause (b) of sub-section (1) of section 5, section 6 and clause (d) of sub-section (1) of section 7 of the States Reorganisation Act, 1956 and the territories specified in the First Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959”.
 
-**Citation candidates**
-
-- [[Statutes/central/1953-the-andhra-state-act-efee9027f0-4505ac95274e]]
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 7
 
 7. Saving powers of State Government.—Nothing in the foregoing provisions of this Part shall be deemed to affect the power of the State Government of Andhra Pradesh or Madras to alter after the appointed day the name, extent or boundaries of any district, taluk, firka or village in the State.

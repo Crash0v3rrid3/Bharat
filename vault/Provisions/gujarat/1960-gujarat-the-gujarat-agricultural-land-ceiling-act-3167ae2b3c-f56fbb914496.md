@@ -98,10 +98,6 @@ Explanation.-In clause (d), the expressions "Ruler" and "Indian State" shall hav
 (30) "Tribunal" means the Agricultural Lands Tribunal constituted for any area under the relevant tenancy law and where in any part of the State of Gujarat the relevant tenancy law does not provide for the constitution of the Tribunal, such officer not below the rank of a Mamlatdar as the State Government may appoint to be the Tribunal for any area in that part of the State of Gujarat;
 (31) words and expressions used in this Act but not defined shall have the meanings assigned to them in the * * Code.
 
-**Citation candidates**
-
-- [[Statutes/dadra-and-nagar-haveli-and-daman-and-diu/1947-dadra-and-nagar-haveli-and-daman-and-diu-the-bombay-prevention-of-frag-272d0113b8-bbc4b1ab7d31]]
-
 ## Provision 4
 
 4. Delimitation of local areas.—There shall be classes of local areas in the State as specified in Schedule I and the local areas falling in each such class shall be as respectively specified in Schedule II.
@@ -341,6 +337,10 @@ Provided that no such record shall be called for after the expiry of one year fr
 
 68. Endla, 69. Vayad, 70. Ghacheli, 71. Kanosan, 72. Abluva, 73. Deliathara. Sami.. The following villages: —
 
+## Provision 63
+
+63. Bhetali, 64. Nava (B), Sabarkatha Bhiloda 65. Vankaner, 66. Hintodra. 67. Bhuta wad, 68. -Concld. Dholwani, 69. Math Bolundra, 70. Bolundra, 71. Ubsal, 72. Silasan, 73. Takatuka, 74. Meru, 75. Jesingpur, 76. Dhambalia, 77. Napda (K), 78. Napda (J), 79. Khiloda 80. Sadpur, 81. Vajapur, 82. Kadavia, 83. Vandial, 84. Brahmpuri, 85. Lalpur, 86. Asal, 87. Gadadar, 88. Jalia, 89. Vagadar, 90. Sunokh, 91. Vansera, 92.Vanta. Malpur.. All villages of the taluka other than those included in local area H. Modasa..All villages of the taluka other than those included in local area D. Idar.. All villages of the taluka other than those included in local area D. Mehsana Sami.. All Villages of the taluka other than those included in local area D. Harij.. The follwoing villages: —
+
 ## Provision 61
 
 61. Vinayakypura, 62. Jamiyatpura, 63. Agol, 64. Jesangpura, 65. Delia, 66. Panthoda, 67. Vlavdi, 68. Ishwarpura, 69. Kalyanpura, 70. Palli. Kalol...The following villages; —
@@ -407,18 +407,4 @@ Provided that no such record shall be called for after the expiry of one year fr
 10. Suka- wala, 11. Vankia, 12. Sukhpar, 13. Lalka,
 14. Khambhala. Surendranagar All villages of the district. Jamnagar All villages of the district other than those included in local areas F and G. Rajkot Morvi All villages of the taluka. Vankaner All villages of the taluka. Maliya All villlages of the Mahal. Rajkot All villages of the taluka. Padadhari All villages of the Mahal. Lodhika All villages of the Mahal. Kotda-Sanghani..All villages of the Mahal. Jasdan... The following villages: —
 1. Gadhala, 2. Bhadli, 3. Somalpur, 4. Vanala, 5. Sanala, 6. Belda, 7. Sartanpur, 8. Ankadiya, 9. Patiyali, 10. Veraval. Junagadh Ranavav All villages of the mahal other than those included in local area G. Porbandar.. All villages of the taluka other than those included in local area G. Kutch Lakhpat All villages of the taluka other than those included in local area G. Bhuj The following villages; —
-1. Baukha, Udhajawala, 2. Bhakhari Mod, 3. Bhakhari Notiar, 4. Bhakhar Traya, 5. Dhosa, 6. Dharampur, 7. Kamaguna, 8. Makanpur, 9. Natharkui, 10. Piyarko, Kutch Bhuj 11. Saiyadpar, 12. Vehro, 13. Vichhio, 14. -concld. Chuddak, 15. Gandher, 16. Baukhasa- raawala, 17. Lehr, 18. Reladi Moti, 19. Reladi Nani. Nakhatrana..The following villages: —
-1. Charakhada, 2. Ludbai, 3. Unthongadi, 4. Bhimsar,
-5. Dador, 6. Than, 7. Bandira, 8. Bharapar Badapatha, 9. Bhunjai Nani, 10. Bhunjai Moti, 11. Chhadi, 12. Dhoro 13. Fulay, 14. Gajansar, 15. Bhojraj wandh, 16. Jalay, 17. Jesharwandh, 18. Kharadia, 19. Lavari, 20. Tal. Abdasa. The following villages: —
-1. Jana, 2. Kosa, 3. Mohadi, 4. Mokhaya, 5 Akari Moti, 6. Akari Nani, 7. Fulay, 8. Goyla, 9. Golay, 10. Hotniay, 11. Isah- Wandh, 12. Jabra Wandh, 13. Janzadia, 14. Kalar Wandh, 15. Kero--Wandh, 16. Kuwapadhar, 17. Rampar, 18. Rev- Wandh, 19. Reru Wandh, 20. Rohara, 21. Salama Wandh, 22. Sarangawadi, 23. Viga- Padhar, 24. Vagoth, 25. Vayor, 26. Bela Wandh, 27. Ber Moti, 28. Boha, 29. Charo Padi, 30. Changwandh, 31. Dadar Wandh, 32. Aida, 33. Ashapar, 34. Butta, 35. Charopadi, 36. Chhasara, 37. Joglay, 38. Kha- ranta, 39. Muthiar, 40. Lakhapar, 41.Sekha- ran Pir, 42. Ramwado, 43. Sujapar, 44. Thambdi, 45. Ukir, 46. Valsara, 47. Ber Nani, 48. Valasar, 49. Berachia, 50. Bharapar Dhuffiwali, 51. Rav, 52. Laiyara.
-PART IX Local Areas Falling in Class J. District Taluka or Mahal Villages Banaskantha Wav..All villages of the taluka. Santalpur..All villages of the taluka. Tharad..All villages of the taluka. Radhanpur..All villages of the taluka. Deodar..All villages of the taluka. Dhanera..All villages of the taluka. Danta..All villages of the taluka other than those included in local area H. Kutch Khawda..All villages of the mahal. Khadir.. All villages of the mahal.
-SCHEDULE III. Enactments amended (See section 54) Year No. Short title Extent of amendment 1 2 3 4 1948 LXVII The Bombay 1. In section 5, after sub-section (2), the Tenancy and following sub-section shall be inserted, Agricultural namely: — Lands Act, 1948 Guj. (3) Where in any case the ceiling area as XXVII determined under the provisions of the of 1961, Gujarat Agricultural Lands Ceiling Act. 1960 as in force for the time being is less than the ceiling area specified in this section, then, notwithstanding anything contained in this section the ceiling area of land as determined under the said Act shall be the ceiling area for the purposes of this Act." 2 Section 34 shall be deleted. 3 Section 35 shall be deleted. 4 In section 36, the words and figures "notwithstanding the restrictions imposed under section 34 and 35" shall be deleted. 5 In section 43-A, in sub-section (1), the figures "34. 35" shall be deleted. District Taluka or Mahal Villages 1958 XCIX The Bombay 1. For section 81, the following shall be Tenancy and substituted, namely: — Agricultural Lands (Vidarbha Region and Kutch Area) Act, 1958. Assumption of "81.(1) Where any land has been declared management of to be surplus land under any of the Surplus land and provisions of this Act, the State Government payments of shall be deemed to have assumed the compensation management of such land for a public therefore. purpose from the date of the declaration.
-(2) In this section "public purpose" includes settlement of landless cultivators' development of co-operative organisations and increasing the efficiency of cultivation and management.
-(3) The amount of compensation payable for the assumption of management of a surplus land shall consist of a recurring payment of a sum equal to the reasonable rent to be determined in accordance with the provisions of section 12 and of a further sum equal to one-half of such reasonable rent to compensate the holder of surplus land for all or any of the following matters, namely: — Year No. Short title Extent of amendment 1 2 3 4
-(i) pecuniary loss due to assumption of management:
-(ii) expenses on account of vacating the land, the management of which has been assumed;
-(iii) expenses on account of reoccupy- ing the land on the termination of the management;
-(iv) damage, if any, caused to the land during the period of management including the expenses that may have to be incurred for restoring the land to the condition in which it was at the time of the assumption of management:
-Provided that where such surplus land was held by the holder as a tenant, one-third of the compensation shall be paid to such holder and the balance shall be paid to the person from whom the land was held as tenant by such holder."
-2. In section 82 the words, brackets and figures "On the publication of an order under sub-section (8) of section 81" shall be deleted.
 

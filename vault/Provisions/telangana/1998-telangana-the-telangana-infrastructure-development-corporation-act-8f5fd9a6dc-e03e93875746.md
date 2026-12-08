@@ -441,10 +441,6 @@ Explanation:- for the purposes of this section,-
 
 64. Chairman, Managing Director, Members and Officers etc. to be Public Servants.—The Chairman, Members, Managing Director, Officers, Employees and Servants on deputation to or of the Corporation as the case may be, shall, while acting or purporting to act in pursuance of any of the provisions of this Act, or rules or regulations made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 65
 
 65. Effect of provisions inconsistent with other laws. Power to make rules.—The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law.

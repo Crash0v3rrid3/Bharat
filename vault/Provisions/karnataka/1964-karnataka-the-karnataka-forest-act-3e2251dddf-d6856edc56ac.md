@@ -11,12 +11,6 @@ Original: [[Statutes/karnataka/1964-karnataka-the-karnataka-forest-act-3e2251ddd
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.— (1) This Act may be called the Karnataka Forest Act, 1963.
-(2) It extends to the whole of the State of Karnataka.
-(3) It shall come into force on such date as the State Government may, by notification, appoint.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -77,12 +71,6 @@ Explanation.—For the purpose of clause (b) it shall be sufficient to describe 
 (b) setting forth the substance of the provisions of section 6;
 (c) explaining the consequences which, as hereinafter provided, will ensue on such forest being constituted a reserved forest; and
 (d) fixing a period of not less than three months from the date of publishing such proclamation, and requiring every person claiming any right or making any claim referred to or mentioned in section 4, either to present to such officer within such period a written notice specifying or to appear before him within such period and state the nature of such right or claim (if any) and in either case to produce all documents in support thereof. The Forest Settlement Officer shall also serve a notice to the same effect on every known or reputed owner or occupier of any land included in or adjoining the land proposed to be constituted a reserved forest or on his recognised agent or manager. Such notice may be sent by registered post to persons residing beyond the limits of the district in which such land is situate.
-
-## Provision 6
-
-6. Bar of accrual of forest rights.—(1) After the issue of a notification under section 4, no right shall be acquired in or over the land comprised in such notification, except by succession or under a grant or contract in writing made or entered into by or on behalf of the Government or some person in whom such right, or power to create such right, was vested when the notification was issued; and on such land no new house shall be built or plantation formed, no fresh clearings for cultivation or for any other purpose shall be made and no trees shall be cut for the purpose of trade or manufacture except as hereinafter provided. No patta or right of occupancy shall without the previous sanction of the State Government be granted, in respect of such land, and every patta or right of occupancy granted without such sanction shall be null and void.
-(2) Nothing in this section shall be deemed to prohibit any act done under the written permission of the Forest Settlement Officer.
-(3) No civil court shall, between the dates of publication of the notification under section 4 and of the final notification to be issued under section 17 entertain any suit to establish any right in or over any land or to the forest produce of any land included in the notification under section 4.
 
 ## Provision 7
 
@@ -501,10 +489,6 @@ CATTLE TRESPASS
 
 60. Application of Cattle Trespass Act, 1871.—Cattle trespassing in a reserved forest or village forest, or in a portion of a district forest which has been lawfully closed to grazing under the provisions of section 33, shall be deemed to be cattle doing damage to a public plantation within the meaning of section 11 of the Cattle Trespass Act, 1871, and may be seized and impounded as such by any Forest Officer or Police Officer.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 11]]
-
 ## Provision 61
 
 61. Power to alter fines fixed under that Act.—The State Government may, by notification, direct that, in lieu of the fines fixed under section 12 of the Cattle Trespass Act, 1871, there shall be levied for each head of cattle impounded under section 60 of this Act such fines as it deems fit, but not exceeding the following, that is to say:— For each elephant... Twenty rupees For each buffalo or camel... Four rupees For each horse, mare, gelding, pony, colt, filly, mule, bull, cow, bullock or heifer.... Two rupees For each calf, ass, pig, ram, ewe, sheep, lamb, goat or kid... One rupee
@@ -513,7 +497,6 @@ PENALTIES AND PROCEDURE
 
 **Citation candidates**
 
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 12]]
 - [[Provisions/karnataka/1964-karnataka-the-karnataka-forest-act-3e2251dddf-d6856edc56ac#Provision 60]]
 
 ## Provision 62
@@ -524,10 +507,19 @@ PENALTIES AND PROCEDURE
 (a) where the offence on account of which the seizure has been made is in respect of timber, ivory, gulmavu (machilus macrantha) bark, dalchini bark, halmaddi (exudation of ailanthus malabaricum), canes, firewood or charcoal which is the property of the State Government or in respect of sandalwood, to the concerned authorised Officer under section 71A; and
 (b) in other cases, to the magistrate having jurisdiction to try the offence on account of which the seizure has been made;
 Provided that when the forest produce with respect to which such offence is believed to have been committed is the property of Government, and the offender is unknown, it shall be sufficient if the officer makes, as soon as may be, a report of the circumstances to his official superior.
+
+## Provision 62A
+
 62A. Powers of Forest Officer in the matter of Investigation.- (1) Any Forest Officer not below the rank of a Range Forest Officer and within such specified area as the State Government may, by notification specify, may as regards offences under this Act exercise powers conferred on an Officer incharge of a police station by the provision of the Code of Criminal Procedure, 1973:
 Provided that any such power shall be subject to such restrictions and modifications, if any, as the State Government may specify.
 (2) For the purpose of section 156 of the Code of Criminal Procedure, 1973, the area in regard to which the forest Officer is empowered under sub-section (1), shall be deemed to be a police station and such Officer shall be deemed to be the Officer-incharge of such station.
+
+## Provision 62B
+
 62B. Report by Investigation Officer.- If on any investigation by a Forest Officer empowered under sub-section (1) of section 62A, it appears that there is sufficient evidence to justify the prosecution of the accused person, the investigating officer shall submit a report (which shall, for the purposes of section 190 of the Code of Criminal Procedure, be deemed to be a police report) to a Magistrate having jurisdiction to enquire into or try the case and empowered to take congnizance of offences on police reports.
+
+## Provision 62C
+
 62C. Certificate of Forest Officer to be an evidence.- Any document purporting to be a certificate under the hand of a Forest Officer not below the rank of a Range Forest Officer who has undergone training in the examination of forest produce and who is so authorised by the State Government in this behalf in respect of forest produce, submitted to him for examination and report, may be used as evidence of the facts stated in such certificate in any proceedings under this Act; but the court may, if it things fit, and shall on the application of the prosecution or the accused person summon and examine any such Forest Officer as to the subject matter of his certificate.
 
 ## Provision 63
@@ -631,6 +623,9 @@ Provided that no order prejudicial to a person shall be passed under this sectio
 ## Provision 76
 
 76. Power to prevent commission of offence.—Every Forest Officer and Police Officer shall prevent, and may interfere for the purpose of preventing the commission of any forest offence.
+
+## Provision 76A
+
 76A. Prevention of Commission of offences etc.,.- Any forest officer may if necessary use as much force and do as much injury to persons and property to prevent the commission of any offence under this Act under Chapter VI of the Wild Life (Protection) Act, 1972, or to apprehend any person who has committed or is engaged in commission of any offence under the said Acts, or for seizure of any weapons, vehicles, cart, boat, any other conveyance, tools, or any other things used to commit offence under the said Acts or to carry, transport, conceal or keep the forest produce in respect of which the offence is committed.
 
 ## Provision 77
@@ -680,9 +675,18 @@ Explanation.—For the purpose of this section,—
 (b) “Director” in relation to a firm, means a partner in the firm.
 CHAPTER X
 PROVISIONS RELATING TO SANDALWOOD
+
+## Provision 83
+
 83. Rights of certain persons entitled to sandal trees.- (1) All persons who by the terms of their sannads, grants, or by judicial decision or otherwise are, prior to the commencement of this Act, legally entitled to the sandal trees in their lands shall not fell or sell such sandal tree or convert or dress sandal wood obtained from such tree or possess, store, transport or sell the sandal wood so obtained except in accordance with the provisions of the rules made under this Act.
 (2) On or after the commencement of the Karnataka Forest (Amendment) Act, 2001 every occupant or holder of land shall be legally entitled to the sandal tree in his land except where such sandal tree is declared to be the property of the State Government in any grant, lease, contract or other instrument, but such occupant or holder shall not fell or sell such sandal tree or convert or dress sandal wood obtained from such tree or posses, store, transport or sell the sandal wood so obtained except in accordance with the provisions of the rules made under this Act.
+
+## Provision 84
+
 84. Presumption in case of sandal wood.- Wherein any proceedings taken under this Act or in consequence of anything done under this Act or under any law for the time being in force, a question arises as to whether any Sandalwood is the property of the State Government, it shall until the contrary is proved be presumed to be the property of the State Government and in case of any prosecution, the burden of proving the contrary shall lie on the accused.”
+
+## Provision 85
+
 85. Responsibility of occupants and holders of land for the preservation of sandal trees etc.- Every occupant or holder of land or any other person referred to in section 83 shall preserve all sandal trees growing in his land, and shall in the event of its theft, at once, report such fact to the nearest Forest Officer or Police Officer.
 
 ## Provision 86
@@ -796,18 +800,15 @@ Explanation: (3) For the removal of doubts, it is hereby declared that Forest De
 (f) sustaining Joint Forest Planning and Management activities and the Village Forest Committees/eco development committees;
 (g) rehabilitation and resettlement of people from interior forest areas;
 (h) such other activities relating to Forest development or management or wild life protection and management as may be notified by the State Government from time to time
+
+## Provision 98C
+
 98C. Power of State Government to exempt or reduce Forest Development fee.- (1) The State Government may, if in its opinion it is necessary in public interest so to do, by notification and subject to such restrictions and conditions and for such period as may be specified in the notification, exempt or reduce either prospectively or retrospectively the forest Development fee payable under this Act, by any specified class of persons or in respect of any specified forest produce;
 (2) The State Government may, by notification cancel or vary any notification issued under sub-section (1).
 (3) Where any restriction or condition specified under sub-section (1) is contravened or is not observed by a person or a declaration furnished under the said sub-section is found to be wrong, then such person shall be liable to pay by way of penalty an amount equal to twice the difference between the fee payable at the rates specified by or under the Act and the fee paid at the rates specified under the notification on the consideration of such forest produce in respect of which such contravention or non-observance has taken place or a wrong declaration is furnished:
 Provided that before taking action under the sub-section the person shall be given a reasonable opportunity of being heard."
 4. For the removal of doubts it is hereby declared that, the levy assessment and collection of Forest Development tax under the principal Act as amended by this Act or any rules, notification, order letter or guidelines shall be deemed to have always been levied and collected as Forest Development Fee.
 5. No penal proceedings shall be commenced against any person for any contravention of the provisions of chapter XIA of the Principal Act that may arise as a consequence of the retrospective amendments made by this Act.
-6. Validation of Levy and collection of any amount as Forest Development Tax or Fee.- Notwithstanding anything contained in any judgment, decree or order of any Court, Tribunal or other authority to the contrary levy, assessment or collection of any amount as tax or fee on Forest produce as Forest development Tax or fee made or purporting to have been made and any action or thing taken or done (including any notices or orders issued or assessment made) and all proceedings held and any levy and collection of tax, fee or amount purported to have been collected by way of tax or fee in relation to such levy assessment or collection under the provisions of the Principal Act or any rules, notification, order, guidelines or letters before the commencement of this Act shall be and shall be deemed to be valid and effective for all purposes as if such levy, assessment or collection or action or thing had been made, taken or done under the Principal Act as amended by this Act and accordingly:-
-(a) all acts, proceedings or things done or any action taken by the Government or as the case may be the Forest Department officers in connection with the levy, assessment or collection of any amount as forest Development tax or Forest Development fee for all purposes be deemed to be, and to have always been made done or taken in accordance with law;
-(b) no suit or other proceedings shall be maintained or continued in any Court or Tribunal or before any authority for the refund of any such tax or fee; and
-(c) no Court shall enforce any decree or order directing the refund of any such tax or fee.
-CHAPTER XII
-MISCELLANEOUS
 
 ## Provision 99
 
@@ -972,10 +973,6 @@ Provided that no such share shall be confiscated until the person entitled there
 
 111. Land required under this Act to be deemed to be needed for a public purpose under the Land Acquisition Act.—Whenever it appears to the State Government that any land is required for any of the purposes of this Act, such land shall be deemed to be needed for a public purpose within the meaning of section 4 of the Land Acquisition Act, 1894.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 112
 
 112. Recovery of penalties due under bond.—(1) When any person, in accordance with any provision of this Act, or in compliance with any rule made thereunder binds himself by any bond or instrument to perform any duty or act, or covenants by any bond or instrument that he, or that he and his servants and agents will abstain from any act, the whole sum mentioned in such bond or instrument as the amount to be paid in case of a contravention of the conditions thereof may, notwithstanding anything in section 74 of the Indian Contract Act, 1872, be recovered from him in case of such contravention as if it were an arrear of land revenue.
@@ -984,10 +981,6 @@ Provided that no such share shall be confiscated until the person entitled there
 (b) as to the sum to be paid for such contravention;
 (c) as to the person or persons liable to pay such sum; the question shall be referred to and (after giving notice to the person concerned and after considering his objections, if any) be decided by an officer not below the rank of a Deputy Conservator of Forest authorised by the State Government in this behalf. The person aggrieved by the decision of such officer may, within a period of sixty days from the date of such decision, appeal to the State Government or such other appellate authority as the State Government may by notification, appoint in this behalf. The decision of such officer, subject to an appeal to the appellate authority, and the decision of the appellate authority on such appeal, shall be final.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 74]]
-
 ## Provision 113
 
 113. Forest Officers deemed to be public servants.—All Forest Officers shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code.
@@ -995,6 +988,9 @@ Provided that no such share shall be confiscated until the person entitled there
 ## Provision 114
 
 114. Indemnity for acts done in good faith.—No suit, prosecution or other legal proceeding shall lie against any Forest Officer for anything done or omitted to be done by him in good faith under this Act or the rules or orders made thereunder.
+
+## Provision 114A
+
 114A. Suits or prosecution in respect of acts done under colour of duty not to be entertained without sanction of the State Government.-
 (1) In any case of alleged offence or of wrong alleged to have been committed by any Forest Officer, by any act done under colour or in excess of any such duty or authority under this Act, or wherein it shall appear to the court that offence if committed was of the character aforesaid, the prosecution or suit shall not be entertained except with the previous sanction of the State Government.
 (2) In the case of an intended suit on account of such wrong as aforesaid, the person intending to sue shall be bound to give to the alleged wrongdoer one month's notice atleast of the intended suit with sufficient description of the wrong complained of, failing which such suit shall be dismissed.
@@ -1024,9 +1020,8 @@ Provided further that, subject to the preceding proviso, anything done or any ac
 118. Power to remove difficulties.—If any difficulty arises in giving effect to the provisions of this Act in consequence of the transition to the said provisions from the provisions of the Acts in force immediately before the commencement of this Act, the State Government may, by notification, make such provisions as appear to it to be necessary or expedient for removing the difficulty.
 NOTIFICATIONS I Bangalore, dated 1st March, 1969. No. AFD 2 FAD 69. S.O. 491.—In exercise of the powers conferred by sub-section (3) of section 1 of the Mysore Forest Act, 1963 (Mysore Act 5 of 1964) the Government of Mysore hereby appoints the 1st June 1969 as the date on which the said Act shall come into force. By Order and in the name of the Governor of Mysore, (S. BALASUBRAMANYAN) Under Secretary. (Published in the Karnataka Gazette Part IV—2-C (ii) dated 13-3-1969.) II Bangalore, dated 4th September, 1974. No. AFD 130 FDP 74 (I). G.S.R. 256.—In exercise of the powers conferred by sub-section (2) of section 1 of the Karnataka Forest (Amendment) Act, 1974, (Karnataka Act No. 23 of 1974), the Government of Karnataka hereby appoints the 16th day of September 1974 as the date on which the said Act shall come into force. By Order and in the name of the Governor of Karnataka, (S. SHYAM SUNDER) Special Officer and Ex-Officio Deputy Secretary to Government, Agriculture and Forest Department. (Published in the Karnataka Gazette Part IV—2-C (ii) dated 12th September 1974 at page 963.) III Forest, Environment and Ecology Secretariat Notification No. FEE 16 FSW 2001, Bangalore, Dated 5th September, 2002 In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Forest (Amendment) Act, 2001 (Karnataka Act, 20 of 2001), the Government of Karnataka hereby appoints the 5th September 2002 to be the day on which the said Act shall come into force. By order and in the name of the Governor of Karnataka, K.V. Jayalakshmi Under Secretary to Government, Forest, Environment and Ecology Department. KARNATAKA ACT NO 41 OF 2015 (First Published in the Karnataka Gazette Extra-ordinary on the Twenty third day of December 2015) THE KARNATAKA FOREST (AMENDMENT) ACT, 2015 (Received the assent of the Governor on the Twenty first day of December 2015)
 An Act further to amend the Karnataka Forest Act, 1963. Whereas it is expedient further to amend the Karnataka Forest Act, 1963 (Karnataka Act 5 of 1964), for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty sixth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Forest (Amendment) Act, 2015.
-(2) It shall come into force at once. KARNATAKA ACT NO 23 OF 2016 (First Published in the Karnataka Gazette Extra-ordinary on the Twenty Seventh day of July, 2016) THE KARNATAKA FOREST (AMENDMENT) ACT, 2016 (Received the assent of the Governor on the Twenty Sixth day of July, 2016)
-An Act further to amend the Karnataka Forest Act, 1963. Whereas it is expedient further to amend the Karnataka Forest Act, 1963 (Karnataka Act 5 of 1964), for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-seventh year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Forest (Amendment) Act, 2016.
-(2) It shall come into force at once.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/state-karnataka/eebae7e35eecfae1-89d385da353f]]
 

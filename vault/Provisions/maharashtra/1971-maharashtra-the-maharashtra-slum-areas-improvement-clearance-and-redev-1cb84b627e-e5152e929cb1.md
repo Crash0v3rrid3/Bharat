@@ -250,12 +250,6 @@ Explanation.— For the purposes of this sub-section, the expression “Bank” 
 (3) Such accounts shall be operated by such officers of the Slum Rehabilitation Authority as may be authorised by it in this behalf.
 (4) Notwithstanding anything contained in sub-sections (2) and (3), the Slum Rehabilitation Authority may keep on hand such sum as it thinks fit, for its day to day transactions, subject to such limits and conditions as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 3N
 
 3N. Grants, subventions, loans and advances to Slum Rehabilitation Authority.— The State Government may, after due appropriation made by the State Legislature by law in this behalf, make such grants, subventions, loans and advances to the Slum Rehabilitation Authority as it may deem necessary for the performance of the functions of the Slum Rehabilitation Authority under this Act; and all grants, subventions, loans and advances made shall be on such terms and conditions as the State Government may determine.
@@ -395,10 +389,6 @@ Explanation.— For the purposes of clause (b), the expression “buildings” s
 (5) On expiry of the period of fifteen days as aforesaid the Tribunal shall fix a day for hearing the appeal and inform the appellant about the same by letter under certificate of posting and the residents of the slum area by displaying the notice of hearing at some conspicuous place in the slum area and upon hearing the appellant and the residents or representative of their association in the slum area, if present, or on considering the written objections, if any, made by such residents or association, if absent, the Tribunal may, subject to the provisions of sub-section (6), make an order either confirming, modifying or rescinding the declaration; and the decision of the Tribunal shall be final.
 Explanation.— For the purposes of sub-section (4) and this sub-section, the expression “any association of residents in the slum area” means a society, if any, of such residents registered under the Societies Registration Act, 1860 (XXI of 1860) or under the Maharashtra Co-operative Societies Act, 1960 (Mah. XXI of 1961).
 (6) While deciding the appeal the Tribunal shall ignore the works of improvement executed in such slum area by any agency of the Government or any local authority after the declaration thereof as such slum area by the Competent Authority under sub-section (1).
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1977-maharashtra-the-maharashtra-housing-and-area-development-act-38590fa2dd-e353749fb7f1]]
 
 ## Provision 4A
 
@@ -575,12 +565,6 @@ AND DISTRESS WARRANTS
 (iv) any other factors, if any, as may be prescribed.
 (b) If, within a period of six months from the date of receipt of any application for permission under clause (c) of sub-section (1), or clause (b) of sub-section (1A) the Competent Authority does not refuse to grant the permission, it shall be deemed to have been granted at the expiration of such period.
 (5) Where the Competent Authority refuses to grant the permission under any of the clauses of sub-section (1) or (1A) it shall record a brief statement of the reasons for such refusal, and furnish a copy thereof to the applicant.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-presidency-small-cause-courts-act-286eff4867-f5554714c6ab#Provision 53]]
-- [[Provisions/maharashtra/1975-maharashtra-the-maharashtra-vacant-lands-prohibition-of-unauthorised-o-5bd4371e27-2379ee189fd3#Provision 2]]
-- [[Statutes/central/1887-the-provincial-small-cause-courts-act-64a9c26f40-56e5e7dabcac]]
 
 ## Provision 23
 

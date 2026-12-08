@@ -20,10 +20,6 @@ Provided that on the first constitution of the Council after its establishment t
 (4) An elected President or Vice-President may resign his office by a notice in writing addressed to the Council and shall be deemed to have vacated office on such resigna-tion being accepted by the Council at a meeting.
 (5) Any casual vacancy in the office of the President or the Vice-President caused by death, resignation, removal or otherwise shall be filled by appointment, or election, as the case may be, and the person so appointed or elected shall hold office for the unexpired period of the term of office of the President or Vice-President whose place he fills.
 
-## Provision 6
-
-6. Appoint. merit of members, etc., in default of election, Election of members, etc.—In default of any election in accordance with the provisions of this Act and of the rules made thereunder the State Government shall appoint a President, a Vice-President or a member, as the case may be.
-
 ## Provision 7
 
 7. Any election to be held under the provisions of this Act shall be held at such time and place and in such manner as may be prescribed. (cid:9) The West Bengal Veterinary Practitioners Act; 1960. (Chapter II.—West Bengal Veterinary Council.— Sections 8-12.) Disqualifi-

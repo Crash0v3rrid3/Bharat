@@ -31,6 +31,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 66. ~q,j~ ~ 1,66,03,000 0 1,66,03,000
 67. 1.'ll'I> f.;qfur q;i,j- 'ffl ~ 23,00,00,000 0 23,00,00,000 t;;ft 5,18,55,000 0 5,18,55,000
 68. 31,f,;qR-,l ~ 3q4'1;,,11 it mif>ra 1.'fi'I> f.;qfur t;;ft 1,48,00,000 0 1,48,00,000 q;i,j-,m, 79, f-qfififfii -~ fci'll'l it ~ o!l<I ~ 16,50,68,000 0 16,50,68,000
+
+## Provision 80
+
 80. ' fu<m,;r ~ J,ij miai! q;j f.TTi\,j ~. ima; \ 19,36,01,000 0 1, 19,36,01,000 81, " -"l"Wf f.rmi 'lil f.TTft,i mrmm. ~u;-;-«:q 17,60,00,000 0 17,60,00,000 _- 3,00,00,000 (} 3,00,00,000 tr.! ~ miai! q;j f.TTft,j ~ -. ~.;.. --------<ITlJ ~ 4,69,42,64,300 18, 19,196 ,t;,ft 49,57,0~,300 ·o ' ~<lllJ• 5, 18,99,72,600 18,19,196 3T%i >J~~•T~ ~. ~ 4 2005.368 (1) ( 1) (2) (3) m m ~ . 'fl'ti
 13. · ~. 19,09,51,300 O' 19,09,51,300 14.. 4'{!%.''H fc!'l!l'I 'tj;jfmr o!f!I ~ 35,00,000 0 35,00,000
 15. 31:!ififd;;imr,n ii\" ~ m),f ~ ~ 1,75,00,000 0 1,75,00,000 4'1;,,11.a•fd ~,j;;nt@\ U-. "ffi'!llai'f q;'\ffiTll~. t,;ft.

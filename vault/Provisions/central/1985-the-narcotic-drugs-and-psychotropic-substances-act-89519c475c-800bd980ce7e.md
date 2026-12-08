@@ -827,10 +827,6 @@ Provided further that if the office of the Chairman is vacant by reason of his d
 (5) The Appellate Tribunal may regulate its own procedure.
 (6) On application to the Appellate Tribunal and on payment of the prescribed fee, the Tribunal may allow a party to any appeal or any person authorised in his behalf by such party to inspect at any time during office hours, any relevant records and registers of the Tribunal and obtain a certified copy of any part thereof.
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-smugglers-and-foreign-exchange-manipulators-forfeiture-of-property-5d59600586-c92ec5314fff#Provision 12]]
-
 ## Provision 68P
 
 68P. Notice or order not to be invalid for error in description.—No notice issued or served, no declaration made, and no order passed, under this Chapter shall be deemed to be invalid by reason of any error in the description of the property or person mentioned therein if such property or person is identifiable from the description so mentioned.
@@ -917,10 +913,6 @@ MISCELLANEOUS
 
 72. Recovery of sums due to Government.—(1) In respect of any licence fee or other sum of any kind payable to the Central Government or to the State Government under any of the provisions of this Act or of any rule or order made thereunder, the officer of the Central Government or the State Government, as the case may be, who is empowered to require the payment of such sum, may deduct the amount of such sum from any money owing to the person from whom such sum may be recoverable or due or may recover such amount or sum by attachment and sale of the goods belonging to such persons and if the amount of the same is not so recovered, the same may be recovered from the person or from his surety (if any) as if it were an arrears of land revenue.
 (2) When any person, in compliance with any rule made under this Act, gives a bond (other than a bond under section 34 and section 39) for the performance of any act, or for his abstention from any act, such performance or abstention shall be deemed to be a public duty within the meaning of section 74 of the Indian Contract Act, 1872 (9 of 1872); and upon breach of the conditions of such bond by him, the whole sum named therein as the amount to be paid in case of such breach may be recovered from him or from his surety (if any) as if it were an arrears of land revenue.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 74]]
 
 ## Provision 73
 

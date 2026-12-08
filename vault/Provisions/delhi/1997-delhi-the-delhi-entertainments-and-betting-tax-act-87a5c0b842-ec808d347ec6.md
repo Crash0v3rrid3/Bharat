@@ -278,7 +278,3 @@ MISCELLANEOUS
 (1) If any difficulty arises in giving effect to the provisions of this Act, the Government may, by general or special order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as appear to it to be necessary or expedient for the removal of the difficulty: PROVIDED that no such order shall be made after the expiration of one year from the commencement of this Act.
 (2) Every order made under sub-section (1) shall be laid, as soon as may be after it is made, before the House of the Legislative Assembly of the National Capital Territory of Delhi while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, the house agrees in making any modification in the order or the House agrees that the order should not be made, the order shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that order.
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-

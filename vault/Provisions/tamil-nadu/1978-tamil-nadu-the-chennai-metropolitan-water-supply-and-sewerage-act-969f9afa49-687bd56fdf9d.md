@@ -108,8 +108,6 @@ ESTABLISHMENT OF THE BOARD AND ITS POWERS AND FUNCTIONS
 **Citation candidates**
 
 - [[Provisions/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-town-and-country-planning-act-c2a86cfe0d-6f254cc72eba#Provision 2]]
-- [[Statutes/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-slum-areas-improvement-and-clearance-act-055671a929-310514fca5de]]
-- [[Statutes/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-water-supply-and-drainage-board-act-4e58755e3a-6e50ddea2b1d]]
 
 ## Provision 7
 
@@ -282,6 +280,9 @@ Provided that a. in the case of
 (2). The annual value of the premises for the purposes of levy of taxes mentioned in section 34 shall be assessed by such authority as may be prescribed. The Government shall have power to make rules regarding the manner in which, the person or persons, by whom and the intervals at which the total of the estimated value of the premises and the amount to be deducted for depreciation shall be estimated or revised in any case or class of cases to which clause (a) of the proviso to sub-section (1) applies.
 (3). Till such time as the annual valuation of land and buildings is determined under this Act, the annual value of land and buildings for the purposes of this Act, shall be the annual value as assessed by a Municipal Corporation, Municipality, Panchayat or other like authority.
 (4). Where water tax or drainage tax is comprised in the property tax or house tax levied and collected by the existing authority such existing authority shall reduce the property tax or house tax by an amount equal to the amount attributable to water tax and drainage tax.
+
+## Provision 36
+
 36. Restriction on the Levy of taxes.- The taxes mentioned in section 34 shall not be levied on any land exclusively used for agricultural purposes unless water is supplied by the Board for such purposes to that land.
 37. Budgets
 (1). The Finance Director shall, in each year, prepare a revenue budget for the next ensuing year and the succeeding two years showing the estimated income and expenditure and place it before the Board for adoption.
@@ -314,6 +315,9 @@ Provided that a. in the case of
 (b). adopt or execute any maintenance work in any scheme or plan in respect of water works or sewerage works irrespective of the cost of such maintenance work.
 (c). adopt or execute any scheme or plan with the assistance of any financial institution such as Housing and Urban Development Corporation, where the fund is not routed through the Government.
 (d). sanction not exceeding two and half times of the Budget Estimate after deducting the value of the spill over in respect of Government assisted plan programmes under the Chennai Transmission and Distribution System. Sub-Section-(3) of Section 40 shall come into force with effect from `1.2.99 (G.O.Ms.No.30 of MAWS Department dated 29.1.1999).
+
+## Provision 41
+
 41. Power to write off irrecoverable amount. - The Board may write off any amount or sum whatsoever due or payable to it, if in its opinion, such amount or sum is irrecoverable.
 Provided that the Board shall, before writing off such an amount exceeding twenty-five thousand rupees, obtain the sanction of the Government.
 CHAPTER VI:
@@ -385,6 +389,9 @@ Provided that references in those sections to the Commissioner shall be construe
 1. Without the permission of the authorised authority, no building, wall or other structures shall be newly erected and no street shall be constructed over any Board‘s water main.
 2. If any building, wall or other structure be so erected or any street be so constructed the authorised authority may, with the approval of the Board, cause the same to be removed or otherwise dealt with as it shall appear fit and the expenses thereby incurred shall be paid by the person contravening the provisions of sub-section(1).
 3. Nothing in this section shall apply to the Central Government.
+
+## Provision 54
+
 54. Prevention of pollution, etc.-It shall not be lawful for any person to.
 1. bathe in any tank, reservoir, conduit, fountain, well or other place set apart by the Board, or by the owner thereof, for drinking purposes
 2. wash or cause any animal or thing to be washed in any such place.
@@ -422,10 +429,19 @@ Provided that-
 1. When under the provisions of this Act, the owner of any premises may be required to carry out any work, the occupier of the said premises may be required, instead, to carry out such work and the occupier shall be bound to comply with the requirement:
 Provided that except in the case of a special agreement to be contrary, such occupier may deduct the amount of the expenses reasonably incurred or paid by him in carrying out such work from the rent or any other amount payable by him to the
 2. The owner and occupier of the premises shall be jointly and severally liable for payment of all the sums referred to in sections 44, 45, 46, 47, 48, 49, 56 and 57.
+
+## Provision 63
+
 63. Board‘s power to carry pipes, sewers, etc., and to maintain works.- The Board or the authorised authority may carry any pipe, main, sewer or channel of any kind to establish or maintain any system of water supply or sewerage, through, across, under, over or up the side of any land or building, and may place and maintain contrivances to support pipes, mains, sewers and channels, and may do all acts necessary or expedient for repairing or maintaining any such pipe, main, sewer or channel or contrivances in an effective manner for the purpose for which it is intended to be used or for removing the same:
 Provided that such work shall be done so as to cause the lease practicable nuisance or inconvenience to any person:
 Provided further that the Board shall pay compensation to any person who sustains damage by the exercise of such power.
+
+## Provision 64
+
 64. Work beyond the Chennai Metropolitan Area.-The Board may, in the execution and for the purposes of any works beyond the limits of the Chennai Metropolitan Area, exercise all the power which it may exercise within that area throughout the line of territory through which conduits, channels, pipes, works and the like run or are situated, and over any lake, reservoir or other source from which a supply of water for the use of that area is derived, and over all lands at a distance not exceeding one kilometre beyond the high water-level of any such lake or reservoir, and over any lands used for sewage farms, sewage disposal tanks, filters and other works connected with the sewerage of that area.
+
+## Provision 65
+
 65. Vesting of materials in pipes, sewers, etc., and Board‘s power to dispose off same.-All things or materials in, or caused to be carried into or by, the Board‘s mains, pipes, or sewers, as the case may be, shall be the property of the Board and it shall be lawful for the Board to treat or reclaim such things or materials and to put to use or dispose off, the same, as so treated or reclaimed or otherwise, in such manner as it may deem fit.
 66. Power to carry out works, remove encroachments, sell unclaimed materials, etc.
 1. It shall be lawful for the Board
@@ -476,10 +492,6 @@ MISCELLANEOUS
 Explanation - For the purposes of this section a. "Company" means any body corporate and includes a firm, society or other association of individuals; and b. "director" in relation to
 (i) a firm, means a partner in the firm.
 (ii) a society or other association of individuals, means the person who is entrusted under the rules of the society or other association, with the management of the affairs of the society or other association, as the case may be.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
 
 ## Provision 78A
 

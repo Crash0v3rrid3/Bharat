@@ -46,6 +46,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE AIRPORTS AUTHORITY OF INDIA
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation-act/central/8bcf22e1f3e41493-37a9ba3fcf49#Provision 2]]
+
 ## Provision 3
 
 3. Constitution and incorporation of the Authority.—(1) With effect from the appointed day, the Central Government shall, by notification in the Official Gazette, constitute an Authority to be called the Airports Authority of India.
@@ -229,11 +233,6 @@ Explanation.—In this sub-clause “aircraft” does not include an aircraft be
 (a) funding or financing the costs of upgradation, expansion or development of the airport at which the fee is collected; or
 (b) establishment or development of a new airport in lieu of the airport referred to in clause (a); or
 (c) investment in the equity in respect of shares to be subscribed by the Authority in companies engaged in establishing, owning, developing, operating or maintaining a private airport in lieu of the airport referred to in clause (a) or advancement of loans to such companies or other persons engaged in such activities.
-
-**Citation candidates**
-
-- [[Provisions/central/2008-the-airports-economic-regulatory-authority-of-india-act-ed3e76b112-e8debd6d50d0#Provision 13]]
-- [[Statutes/central/2008-the-airports-economic-regulatory-authority-of-india-act-ed3e76b112-e8debd6d50d0]]
 
 ## Provision 23
 

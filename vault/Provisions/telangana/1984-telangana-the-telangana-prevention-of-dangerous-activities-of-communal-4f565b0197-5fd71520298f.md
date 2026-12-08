@@ -88,6 +88,10 @@ Provided that the period specified in the order made by the Government under thi
 13. Revocation of detention order. Act 1 of 1891.—(1) Without prejudice to the provisions of section 15 of the Telangana General Clauses Act, 1891 a detention order may at any time, be revoked or modified by the Government, notwithstanding that the order has been made by an officer mentioned in sub-section (2) of section 3.
 (2) The revocation of expiry of a detention order shall not bar the making of fresh detention order under section 3 aganist the same person, in any case, where fresh facts have arisen after the date of revocation or expiry, on which the Government or an officer, as the case may be, are or is satisfied that such an order should be made.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
+
 ## Provision 14
 
 14. Temporary release of persons detained.—(1) The Government may, at any time, direct that any person detained in pursuance of a detention order may be released for any specified period either without conditions or upon such conditions specified in the direction as that person accepts and may at any time cancel his release.

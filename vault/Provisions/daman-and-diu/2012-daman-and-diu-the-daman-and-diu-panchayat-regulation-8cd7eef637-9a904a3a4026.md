@@ -11,19 +11,6 @@ Original: [[Statutes/daman-and-diu/2012-daman-and-diu-the-daman-and-diu-panchaya
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 4
-
-4. omposition f Gram abha.—A Gram Sabha shall consist of persons registered in the electoral rolls relating to a village or group of villages comprising the Panchayat area:
-Provided that a person shall be disqualified for being a member of the Gram Sabha if he is-
-(c) of unsound mind and stands so declared by competent court; and
-(d) not ordinarily a resident within the village for which the Gram Sabha is constituted.
-Explanation.- For the purpose of this section, a person shall be deemed to be ordinarily resident in a village if he has been ordinarily residing in such village or is in possession of a dwelling house therein ready for occupation.
-
-## Provision 5
-
-5. Incorporation of Gram Sabha.—Every Gram Sabha shall, by tltesname notified e Official Gazette,under be a body corporate having pe rpetual succession and th sesl and shall subject to such restrictions and conditions as may be imposed by or under this Regulation, have power , and to enter hold, administer and transfer property, both movable and immovable to acquire, into a contract and shall, by the said name, sue or be sued:
-Provided that the powers and duties of the Gram Sabha shall, save as otherwise expressly provided in this Regulation, be exercised, performed and discharged by the Gram Panchayat constituted under sub-section (1) of section 12.
-
 ## Provision 6
 
 6. Alteration in area of Gram Sabha.—(1) The Administrator may, after such inquiry as he thinks necessary and in , at any time by notification consultation with the Gram Sabha or the Gram Sabhas concerned in the Official Gazette,-
@@ -556,28 +543,27 @@ THE FOURTH SCHEDULE Matters on which the President and the Vice-President may be
 7. Proposal relating to its taxes.
 8. Any other matter on which Administrator may like to consult. EXTRAORDINARY No. DATED: 17 AUGU TH
 THE FIFTH SCHEDULE (See sections 14 and 58) Provisions as to disqualification on ground of defection.
+
+## Provision 1
+
 1. Interpretation.-In this Schedule, unless the context otherwise requires,-
 (a) "Panchayat" means an institution (by whatever name called) of self Government constituted under article 243B for the rural areas;
 (b) "Gram Panchayat" in relation to a member of a Panchayat belonging to any political party in accordance with the provisions of paragraph 2 or paragraph 3, means the group consisting of all the members of that Panchayat for the time being belonging to that political party in accordance with the said provisions;
 (c) "original political party," in relation to a member of a Panchayat means the political party to which he belongs for the purposes of subparagraph ( 1) of paragraph 2;
 (a) "paragraph" means a paragraph of this Schedule.
+
+## Provision 2
+
 2. Disqualification on ground of defection.-(l) Subject to the provisions of paragraph 3, a member of a Panchayat belonging to any political party shall be disqualified for being a member of the Panchayat-
 (a) if he has voluntarily given up his membership of such political party; or
 (b) if he votes or abstains from voting in such Panchayat contrary to any direction issued by the political party to which he belongs or by any person or authority authorised by it in this behalf, without obtaining, in either case, the prior permission of such political party, person or authority and such voting or abstention has not been condoned by such political party, person or authority within fifteen days from the date of such voting or abstention.
 (2) An elected member of a Panchayat who has been elected as such otherwise than as a candidate set up by any political party shall be disqualified for being a member of the Panchayat if he joins any political party after such election. . (3) Notwithstanding anything contained in the foregoing provisions of this paragraph, a peson who, on the commencement of the Daman and Diu Panchayat Regulations, 2012, is a member of a Panchayat shall,-(I) where he was a member of a political party immediately before such commencement, be deemed, for the purposes of sub-paragraph (1) of this paragraph, to have been elected as a member of such Panchayat as a candidate set up by such political party;
 (ii) in any other case, be deemed to be an elected member of the Panchayat who has been elected as such otherwise than as a candidate set up by any political party for the purposes of sub-paragraph (2) of this paragraph.
+
+## Provision 3
+
 3. Disqualification on ground of defection not to apply in case of merger.- (1) A member of a Panchayat shall not be disqualified under sub-paragraph ( 1) of paragraph 2, where his original political party merges with another political party and he claims that he and any other members of his original political party-
 (a) have become members of such other political party or, as the case may be, of a new political party formed by such merger, or
 (b) have not accepted the merger and opted to function as a separate group, and from the time of such merger, such other political party or new political party or group, as the case may be, shall be deemed to be the political party to which he belongs for the purposes of sub-paragraph (I) of paragraph 2 and to be his original political party for the purposes of this sub-paragraph. DATED: 17T" AUGUST, 2012.
 (2) For the purposes of sub-paragraph (/) of this paragraph, the merger of the original political party of a member of a Panchayat shall be deemed to have taken place if, and only if, not less than two-thirds of the members of such political party in the Panchayat concerned have agreed to such merger.
-4. Decision on questions as to disqualification on ground of defection.---(/) If any. question arises as to whether a member of a Panchayat has become subject to disqualification under this Schedule, the question shall be referred for the decision of the Administrator and his decision thereon shall be final.
-(2) Before giving any decision on any such question, the Administrator shall obtain the opinion of the Election Commission appointed under section 185 of the Andaman and Nicobar Islands (Panchayat) Regulation, 1994 (1 of 1994) and shall act according to such opinion.
-5. Rules.-The Administrator may make rules for giving effect to the provisions of this Schedule, and in particular, and without prejudice to the generality of the foregoing, such rules may provide for-
-(b) the report which the leader of a political party in relation to a member of a Panchayat shall furnish with regard to any condonation of the nature referred to in clause (b) of sub-paragraph (1) of paragraph 2 in respect of such member, the time within which and the authority to whom such report shall be furnished;
-(c) the report, which a political party shall furnish with regard to admission to such political party of any members of the Panchayat and the officer of the Panchayat to whom such report shall be furnished; and
-(d) the procedure for deciding any question referred to in paragraph 4 including the procedure for any inquiry which may be made for the purpose of deciding such question.
-PRATIBHA DEVISINGH PATIL, V.K. BHASIN, Daman 22 nd August, 2012, 31 Sravana 1934 (Saka)
-OFFICIAL GAZETTE
-STI-M TRIM U.T. ADMINISTRATION OF DAMAN & DIU U. T. ADMINISTRATION OF DAMAN & DIU Office of the Special Secretary ( PRI), Secretariat, Daman No. 4/21 /SPL.Sec( PRI)/2012 -13/86 Dated: 22/08/2012.
-NOTIFICATION In exercise of the Powers conferred by Section 1(3) of the Daman and Diu Panchayat Regulation, 2012, the Administrator of U. T. of Daman and Diu hereby notify the 17th day of August, 2012 as the date on which the Daman and Diu Panchayat Regulation, 2012 shall come into force. By order and in the name of the Administrator of Daman & Diu. Sd/-( Kishore Bamania) Deputy Secretary (PRI) Secretariat, Daman.
 

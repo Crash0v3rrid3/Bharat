@@ -181,3 +181,7 @@ Explanation:— In this section the expression “corresponding courts” means 
 
 36. Removal of difficulties.— If any difficulty arises in giving effect to the provisions of this Act, the Government in consultation with the High Court may, by order, published in the Official Gazette, make such provisions or give such directions (not inconsistent with the provisions of this Act) as may appear to the Government to be necessary for the removal of the difficulty. Secretariat, P. B. VENKATASUBRAMANIAN, Panjim, Secretary to the Government of Goa, October 25, 1965. Daman and Diu. Law Department Notification LD/N/25/66 In exercise of the powers conferred by sub-section (3) of section 1 of the Goa, Daman and Diu Civil Courts Act, 1965, the Administrator of Goa, Daman and Diu is hereby pleased to appoint the 15th day of June, 1966 as the date on which the said Act shall come into force in the Union Territory of Goa, Daman and Diu. By order and in the name of the Administrator of Goa, Daman and Diu. Kant Desai, Under Secretary. Panjim, 30th May, 1966.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/state-goa/aa0e92a897b424e0-077908d57d94#Provision 1]]
+

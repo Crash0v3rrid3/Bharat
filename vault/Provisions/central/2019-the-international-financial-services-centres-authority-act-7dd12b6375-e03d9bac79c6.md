@@ -20,10 +20,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 2. Application.—This Act shall apply to the International Financial Services Centres set up under section 18 of the Special Economic Zones Act, 2005 (28 of 2005).
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-
 ## Provision 3
 
 3. Definitions.—(1) In this Act, unless the context otherwise requires,—
@@ -61,11 +57,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Words and expressions used and not defined in this Act but defined in the Acts specified under column (3) of the First Schedule to this Act shall have the meanings respectively assigned to them in those Acts.
 CHAPTER II
 ESTABLISHMENT OF AUTHORITY
-
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
 
 ## Provision 4
 
@@ -356,8 +347,4 @@ AMENDMENT TO THE PAYMENT AND SETTLEMENT SYSTEMS ACT, ( OF ) Insertion of new sec
 PART XIV AMENDMENT TO THE PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY ACT, 2013 (23 OF 2013) Insertion of new section after section 50.—After section 50, the following section shall be inserted, ely:— “50A. Powers of Authority not to apply to International Financial Services Centre.— withstanding anything contained in any other law for the time being in force, the powers exercisable he Authority under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, o far as regulation of financial products, financial services and financial institutions that are permitted in International Financial Services Centres are concerned.”. 21
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
 

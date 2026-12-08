@@ -146,10 +146,6 @@ THE UNIVERSITY
 (2) The University shall be a body corporate, shall have perpetual succession and a common seal and shall sue and be sued by the said name.
 (3) The headquarters of the University shall be located within the limits of the Annamalai Nagar or in any place within a radius of sixteen kilometres around those limits.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 4
 
 4. Objects and powers of the University The University shall have the following objects and powers, namely:—

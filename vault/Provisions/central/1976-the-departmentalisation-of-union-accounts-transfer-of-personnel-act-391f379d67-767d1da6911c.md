@@ -26,6 +26,10 @@ Provided further that nothing in this sub-section shall affect the right of any 
 (4) Every officer or employee transferred under sub-section (1) shall be entitled to be appointed to a post carrying a scale of pay not less favourable than that of the post which he held immediately before the date of such transfer and in the same capacity (whether substantive or officiating) in which he held the post last mentioned:
 Provided that if immediately before the date of such transfer any such officer or employee is officiating in a higher post in the Indian Audit and Accounts Department either in a leave vacancy or in any other vacancy of a specified duration, his pay, on transfer, shall be protected for the unexpired period of such vacancy.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/d18d1d2b32522d63-e31877eee198#Provision 10]]
+
 ## Provision 3
 
 3. Repeal and saving.—(1) The Departmentalisation of Union Accounts (Transfer of Personnel) Ordinance, 1976 (2 of 1976), is hereby repealed.

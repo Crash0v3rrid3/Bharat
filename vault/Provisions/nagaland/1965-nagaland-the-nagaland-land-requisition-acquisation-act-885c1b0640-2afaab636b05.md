@@ -45,7 +45,3 @@ Provided that in determining the amount of compensation whether in the case of a
 (a) no suit or other proceeding shall be maintained or continued in any Court against the State Government of any officer for the release of any land so requisitioned or acquired or for payment of any damages; and
 (b) no Court shall enforce a decree or order directing the release of any land so requisitioned or acquired or for the payment of any damages.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

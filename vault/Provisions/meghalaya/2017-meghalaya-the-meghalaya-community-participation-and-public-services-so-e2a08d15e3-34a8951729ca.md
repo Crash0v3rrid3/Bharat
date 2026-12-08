@@ -119,10 +119,6 @@ GAZETTE OF MEGHALAYA (EXTRAORDINARY) APRIL, them to enjoy the benefits conferred
 (6) The District Social Audit Coordinator shall ensure that the relevant records shall be placed in Public view prior to the conduct of the Social Audit at the Village level.
 (7) Wide publicity of the Social Audit Calendar and Public Hearings shall be ensured, including the social audit reports, and action taken reports being placed in the public domain.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 4]]
-
 ## Provision 18
 
 18. Corrective Actions and Grievance Redress.—(1) The Public Hearing shall decide the timelines and responsibility is entrusted to the concerned department or officer or stakeholder for effective redress of the grievances raised therein and for initiating time bound corrective measures on the findings.

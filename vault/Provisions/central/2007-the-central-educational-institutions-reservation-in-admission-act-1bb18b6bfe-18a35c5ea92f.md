@@ -32,10 +32,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ib) “State seats”, in relation to a Central Educational Institution, means such seats, if any, out of the annual permitted strength in each branch of study or faculty as are earmarked to be filled from amongst the eligible students of the State in which such institution is situated;
 (j) “teaching or instruction in any branch of study” means teaching or instruction in a branch of study leading to three principal levels of qualifications at bachelor (undergraduate) masters (postgraduate) and doctoral levels.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 3
 
 3. Reservation of seats in Central Educational Institutions.—The reservation of seats in admission and its extent in a Central Educational Institution shall be provided in the following manner, namely:—

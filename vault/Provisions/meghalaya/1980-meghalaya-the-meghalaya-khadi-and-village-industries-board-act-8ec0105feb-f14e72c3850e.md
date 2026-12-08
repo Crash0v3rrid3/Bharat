@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 MEGHALAYA KHADI AND VILLAGE INDUSTRIES BOARD
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-khadi-and-village-industries-commission-act-8b7f927285-4b9b10485172#Provision 4]]
-
 ## Provision 3
 
 3. Establishment & Incorporation of.—(1) With effect from such date as the Government may by oard. notification fix in this behalf, there shall be established a Board to be called the Meghalaya Khadi and Village Industries.

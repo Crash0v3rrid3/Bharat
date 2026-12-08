@@ -605,8 +605,3 @@ SCHEDULE See Section 3
 (i) FOREST PRODUCTS
 1. Gum 2. Wood 3. Tendu leaves 4. Lac 5. Reetha 6. Catechu 7. Resin
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 4]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

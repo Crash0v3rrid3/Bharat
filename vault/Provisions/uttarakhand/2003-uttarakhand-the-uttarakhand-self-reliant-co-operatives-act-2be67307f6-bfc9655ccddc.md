@@ -356,10 +356,6 @@ FINANCE
 (2) Such of its funds as are not needed for use in its business, a co-operative may invest or deposit, outside its business, in any manner specified in Section 11
 (5) of the Income Tax Act, 1961.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 39
 
 39. Disposal of surplus.—(1) Surplus, if any, arising out of the business of a co-operative in a financial year may be used in one or more of the following ways:

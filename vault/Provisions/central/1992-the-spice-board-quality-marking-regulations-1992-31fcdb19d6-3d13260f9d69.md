@@ -29,7 +29,3 @@ NOTIFICATION New Delhi, the 31st December, 1997 G.S.R.1(E)—In exercise of the 
 1. (1) These regulations may be called the Spices Board (Quality Marking) (Amendment) Regulations, 1997; *
 (2) They shall come into force from the date of their publication in the Official Gazette.
 
-**Citation candidates**
-
-- [[Provisions/central/1986-the-spices-board-act-745a71bec1-e7f1c75a9aa5#Provision 39]]
-

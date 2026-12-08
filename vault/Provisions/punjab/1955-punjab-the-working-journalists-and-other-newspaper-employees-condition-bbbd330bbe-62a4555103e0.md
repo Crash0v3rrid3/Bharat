@@ -11,6 +11,46 @@ Original: [[Statutes/punjab/1955-punjab-the-working-journalists-and-other-newspa
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-- (1) This Act may be called the Working Journalists and Other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955.
+(2) It extends to the whole of India ***
+
+## Provision 2
+
+2. Definitions.-- In this Act, unless the context otherwise requires-
+(a)”Board” means –
+(i) in relation to working journalists, the Wage Board constituted under section 9; and
+(ii) in relation to non-journalists newspaper employees, the Wage Board constituted under section 13-C;
+(b) “newspaper” means any printed periodical work containing public news or comments on public news and includes such other class of printed periodical work as may, from time to time, be notified in this behalf by the Central Government in the Official Gazette;
+(c) “newspaper employee” means any working journalist, and includes any other person employed to do any work in or in relation to any newspaper establishment;
+(d) “newspaper establishment” means an establishment under the control of any person or body of persons, whether incorporated or not, for the production or publication of one or more newspaper or for conducting any news agency or syndicate; and includes newspaper establishments specified as one establishment under the Schedule.
+Explanation: - For the purposes of this clause-
+(a) different departments, branches and centres of newspaper establishments shall be treated as parts thereof,-
+(b) a printing press shall be deemed to be a newspaper establishment if the principal business thereof is to print newspaper
+(dd) “non-journalist newspaper employee” means a person employed to do any work in, or in relation to, any newspaper establishment, but does not include any such person who-
+(i) is a working journalist, or
+(ii) is employed mainly in a managerial or administrative capacity, or
+(iii) being employed in a supervisory capacity, performs either by the nature of the duties attached to his office or by reason of the powers vested in him, functions mainly of a managerial nature;
+(e) “prescribed” means prescribed by rules made under this Act;
+(ee) Tribunal means-
+(i) in relation to working journalists, the Tribunal constituted under sec. 13-AA; and
+(ii) in relation to non-journalists newspaper employees, the Tribunal constituted under sec. 13-DD
+(eee) “wages” means all remuneration capable of being expressed in terms of money, which would, if the terms of employment, expressed or implied, were fulfilled, be payable to a newspaper employee in respect of his employment or of work done in such employment, and includes-
+(i) such allowances (including dearness allowance) as the newspaper employee is for the time being entitled to;
+(ii) the value of any house accommodation, or of supply of light, water, medical attendance or other amenity or of any service or of any concessional supply of foodgrains or other articles;
+(iii) any traveling concession, but does not include-
+(a) any bonus;
+(b) any contribution paid or payable by the employer to any person fund or provident fund or for the benefit of the newspaper employee under any law for the time being in force;
+(c) any gratuity payable on the termination of his service.
+Explanation- In this clause, the term “wages” shall also include new allowances, if any, of any description fixed from time to time.
+(f) “working journalist” means a person whose principal avocation is that of a journalist and who is employed as such, either whole-time or part-time, in, or in relation to, one or more newspaper establishment and includes an editor, a leader, writer, news-editor, sub-editor, feature-writer, copy-tester, reporter, correspondent, cartoonist, news-photographer and proof-reader, but does not include any such person who --
+(i) is employed mainly in a managerial or administrative capacity; or
+(ii) being employed in a supervisory capacity, performs, either by the nature of the duties attached to his office or by reason of the powers vested in him, function mainly of a managerial nature:
+(g) all words and expressions used by not defined in this Act and defined in the Industrial Disputes Act, 1947 (XIV of 1947), shall have the meanings respectively assigned to them in that Act.
+CHAPTER II
+WORKING JOURNALISTS
+
 ## Provision 3
 
 3. Act XIV of 1947 to apply to working journalists. –- (1) The provisions of the Industrial Dispute Act, 1947 (XIV of 1947). as in force for the time being, shall, subject to the modification specified in sub-section (2), apply to, or in relation to, working journalists as they apply to, or in relation to, workmen within the meaning of the Act.
@@ -101,44 +141,6 @@ Provided that before making any such modifications, the Central Government shall
 (b) refer the recommendations or any part thereof to the Board in which case, the Central Government shall consider its further recommendations and make an order either in terms of the recommendations with such modifications of the nature referred to in sub-section (1) as it thinks fit.
 (3) Every order made by the Central Government under this section shall be published in the official Gazette together with the recommendations of that Board relating to the order and order shall come into operation on the date of publication or on such date, whether prospectively or retrospectively, as may be specified in the order.
 
-## Provision 13
-
-13. Working Journalists entitled to wages at rates not less than those specified in the order.— On the coming into operation of an order of the Central Government under Sec.12 every working journalist shall be entitled to be paid by his employer wages in the rate which shall, in no case, be less than the rate of wages specified in the order.
-13. A. Power of Government to fix interim rates of wages.-- (1) Notwithstanding anything contained in this Act, where the Central Government is of opinion that it is necessary so to do, it may, after consultation with the Board, by notification in the official Gazette, fix interim rates of wages in respect of working journalists.
-(2) Any interim rates of wages so fixed shall be binding on all employers, in relation to newspaper establishment and every working journalist shall be entitled to be paid wages at a rate which shall, in no case, be less than the interim rates of wages fixed under sub-section (1).
-(3) Any interim rates of wages fixed under sub-section (1) shall remain in force until the order of the Central Government under Sec. 12 comes into operation. 13-AA. Constitution of Tribunal for fixing or revising rates of wages in respect of working journalists.-- Notwithstanding anything contained in this Act, where the Central Government is of opinion that the Board constituted under Sec.9 for the purpose of fixing or revising rates of wages in respect of working journalist under this Act had not been able to function (for any reason whatsoever) effectively, and in the circumstances, it is necessary so to do, it may, be notification in the official Gazette, Gazette, constitute a Tribunal, which shall consist of a person who is or has been, a Judge of a High Court or the Supreme Court for the purpose of fixing or revising rates of wages in respect of working journalists under this Act.
-(2) The provisions of Secs. 10 to 13-A shall apply to, and in relation to, the Tribunal constituted under sub-section (1) of the section, the Central Government and working journalists, subject to the modifications that –
-(a) the references to the Board therein, wherever they occur, shall be construed as references to the Tribunal:
-(b) in sub-section (3) of Sec. 11 –
-(i) the reference to the office of Chairman or any other member of the Board shall be construed as a reference to the office of the person constituting the Tribunal: and
-(ii) the reference to Sec. 9 shall be construed as a reference to sub-section (1) of this section; and
-(c) the reference in Sec. 13 and Sec.13-A to Sec.12 shall be construed as reference to Sec. 12 read with this section.
-(3) The Tribunal, in discharging its functions under this Act, may act on the evidence recorded by the Wage Board or partly recorded by the Wage Board and partly recorded by itself:
-Provided that if the Tribunal is of opinion that further examination of any of the witnesses whose evidence has already been recorded is necessary in the interests of justice it may re-summon any such witness, and after such further examination, cross-examination and re-examination, if any, as it may permit, the witness shall be discharged.
-(4) On the constitution of a Tribunal under sub-section (1) the Board constituted under Sec. 9 and functioning immediately before such constitution shall cease to exist and the members constituting that Board shall be deemed to have vacated their offices:
-Provided that any interim rates of wages fixed by the Central Government under Sec. 13-A in respect of working journalists, and in force immediately before the constitution of the Tribunal shall remain in force until the order of the Central Government under Sec. 12 read with this section comes into operation.
-CHAPTER II –A Non-journalist Newspaper Employees 13-B. Fixation or revision of rates of wages of non-journalist newspaper employees. – (1) The Central Government may, in the manner hereinafter provided, --
-(a) fix rates of wages in respect of non-journalist newspaper employees; and
-(b) revise, from time to time, at such intervals as it may think fit, the rates of wages fixed under this section.
-(2) The rates of wages may be fixed or revised by the Central Government in respect of non-journalist newspaper employees for time work and for piece work. 13-C. Wage Board for revising rates of wages in respect of non-journalist newspaper employees.—For the purpose of fixing or revising rates of wages in respect of non-journalist newspaper employees under this Act, the Central Government shall, as and when necessary, constitute a Wage Board which shall consist of –
-(a) two persons representing employers in relation to newspaper establishment;
-(b) two persons representing non-journalist newspaper employees; and
-(c) three independent persons, one of whom shall be a person who is or has been, a Judge of a High Court or the Supreme Court and who shall be appointed by that Government as the Chairman thereof. 13-D. Application of certain provisions.—The provisions of Secs. 10 to 13-A shall apply to, and in relation to, the Board constituted under Sec. 13-C, the Central Government and non-journalist newspaper employees, subject to the modifications that –
-(a) the references to the Board and working journalists therein, wherever they occur, shall be construed respectively as references to the Board constituted under Sec. 13-C and to non-journalist newspaper employees.
-(b) the references in sub-section (3) of Sec. 11 to Sec. 9 shall be construed as a reference to Sec. 13-C; and
-(c) the reference in Sec. 13 and Sec. 13-A to Sec. 12 shall be construed as a reference to Sec. 12 read with this section. 13-DD. Constitution of Tribunal for fixing or revising rates of wages in respect of non-journalist newspaper employees.—(1) Notwithstanding anything contained in this Act, where the Central Government is of opinion that the Board constituted under Sec.13-C for the purpose of fixing or revising rates of wages in respect of non-journalist newspaper employees under this Act has not been able to function (for any reason whatsoever) effectively, and in the circumstances, it is necessary to do it may, by notification in the official Gazette, constitute a tribunal which shall consist of a person who is, or has been, a Judge of a High Court or the Supreme Court, for the purpose of fixing or revising rates of wages in respect of non-journalist newspaper employees under this Act.
-(2) The provisions of Sec. 10 to 13-A shall apply to, and in relation to, the Tribunal constituted under sub-section (1) of this section, the Central Government and non-journalist newspaper employees, subject to the modifications that—
-(a) the references to the Board and working journalists therein, wherever they occur, shall be construed respectively as references to the Tribunal and to non-journalist newspaper employees;
-(b) in sub-section (3) of Sec. 11—
-(i) the reference to the office of Chairman or any other member of the Board shall be construed as a reference to the office of the person constituting the Tribunal;
-(ii) the reference to Sec. 9 shall be construed as a reference to sub-section (1) of this section; and
-(c) the reference in Sec. 13 and Sec. 13-A to Sec. 12 shall be construed as references to Sec. 12 read with this section;
-(3) The Tribunal, in discharging its functions under this Act, may act on the evidence recorded by the Wage Board or partly recorded by the Wage Board and partly recorded by itself;
-Provided that if Tribunal is of opinion that further, examination of any of the witnesses whose evidence has already been recorded is, necessary in the interests of justice, it may re-summon any such witness, and after such further examination, cross-examination and re-examination, if any, as it may permit, the witness shall be discharged.
-(4) On the constitution of A Tribunal under sub-section (1) the Board constituted under Sec. 13-D in respect of non-journalist newspaper employees and in force immediately before such constitution shall cease to exist and the members constituting that Board shall be deemed to have vacated their offices:
-Provided that any interim rates of wages fixed by the Central Government under Sec. 13-A read with Sec. 13- D in respect of non-journalist newspaper employees and in force immediately before the constitution of the Tribunal shall remain in force until the order of the Central Government under Sec. 12 read with this section comes into operation.
-CHAPTER III Application of certain Acts to Newspaper Employees
-
 ## Provision 14
 
 14. Act XX of 1946 to apply to newspaper establishment.—The provisions of the Industrial Employment (Standing Orders) Act, 1946 (XX of 1946), as in force for the time being, shall apply to every newspaper establishment wherein twenty or more newspaper employees are employed or were employed on any day of the preceding twelve months as if such newspaper establishment were an industrial establishment to which the aforesaid Act has been applied by a notification under sub-section (3) of Sec. 1 thereof, and as if a newspaper employee were a workman within the meaning of that Act.
@@ -164,6 +166,9 @@ Provided that where under any such award, agreement, contact of service or other
 (e) exercise such other powers as may be prescribed.
 (3) Every Inspector shall be deemed to be a public servant within the meaning of the Indian Penal Code, 1860 (45 of 1860)
 (4) Any person required to produce any documents or thing or to give information by an Inspector under sub-section (2) shall be legally bound to do so
+
+## Provision 18
+
 18. Penalty.- (1) If any employer contravenes any of the provisions of this Act or any rule or order made thereunder, he shall be punishable with fine which may extend to two hundred rupees. (1-A) Whoever, having been convicted of any offence under this Act, is again convicted of an offence involving the contravention of the same provision shall be punishable with fine which may extend to five hundred rupees. (1-B) where an offence has been committed by a company, every person who, at the time offence was committed, was in charge of, and was reasonable to, the company for the conduct of the business of the company as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly.
 Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in this section, if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence. (1-C) Notwithstanding anything contained in sub-section (1-B), where an offence under this section has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or that the commission of the offence is attributable to, any gross negligence on this part of any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of such offence shall be liable to be proceeded against and punished accordingly. (1-D) for the purposes of this section. –
 (a) “company” means any body corporate and includes a firm or other association of individuals: and

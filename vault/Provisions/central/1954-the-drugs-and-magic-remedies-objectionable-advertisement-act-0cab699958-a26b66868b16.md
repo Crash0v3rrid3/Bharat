@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) the printing of the advertisement,
 (ii) the publication of any advertisement outside the territories to which this Act extends by or at the instance of a person residing within the said territories;
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1916-daman-and-diu-the-indian-medical-degrees-act-b199c05b14-3995feec21df]]
-
 ## Provision 3
 
 3. Prohibition of advertisement of certain drugs for treatment of certain diseases and disorders.—Subject to the provisions of this Act, no person shall take any part in the publication of any advertisement referring to any drug in terms which suggest or are calculated to lead to the use of that drug for—
@@ -63,6 +59,10 @@ Provided that no such rule shall be made except—
 ## Provision 6
 
 6. Prohibition of import into, and export from, India of certain advertisements.—No person shall import into, or export from, the territories to which this Act extends any documents containing an advertisement of the nature referred to in section 3 or in section 4 or section 5, and any document containing any such advertisements shall be deemed to be goods of which the import or export has been prohibited under section 19 of the Sea Customs Act, 1878 (8 of 1878), and all the provisions of that Act shall have effect accordingly, except that section 183 thereof shall have effect as if for the word „shall‟ therein the word „may‟ were substituted.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 
 ## Provision 7
 

@@ -331,10 +331,6 @@ MISCELLANEOUS
 (3) The court fees for the application filed before the Rent Authority shall be same as that of an interlocutory application presented in a civil court. 42.. Members, etc., to be public servants. Protectio n of. action taken iin good faith.—Every member of Rent Authority, Rent Court and Rent Tribunal appointed under this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code,1860 (45 of 1860)
 43. No suit, prosecution or other legal proceeding shall lie against any person, Rent Authority, Rent Court or Rent Tribunal in respect of anything which is in good faith done or intended to be done in pursuance of this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 44
 
 44. Power to make rules.—(1) The State Government/Union territory Administration may, subject to the condition of previous publication, make rules for carrying out the provisions of this Act.

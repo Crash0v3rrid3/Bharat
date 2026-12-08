@@ -103,10 +103,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) levy a cess at such rates as may be determined by the Government from time to time, by notification in the Official Gazette, but not exceeding two percent of “sale price” as defined in clause (ad) of section 2 of the Goa Value Added Tax Act, 2005 (Goa Act 9 of 2005) of such items, marketed in non-biodegradable packaging material, including bottles and containers, as may be mentioned in such notification, which shall be utilized for implementation of solid waste management schemes including segregation, collection, safe disposal and re-cycling of non-biodegradable waste material and also to promote the sale and use of biodegradable packaging material, bags and containers;.
 (j) specify by notification in the Official Gazette the manner of assessment, levy and collection of cess under clause (i).
 
-**Citation candidates**
-
-- [[Statutes/goa/2005-goa-the-goa-value-added-tax-act-68b1fc47b5-5c422d598a41]]
-
 ## Provision 8
 
 8. Penalties.— (1) Save as provided in section 5A of this Act, whoever is guilty of any act or intentional omission in contravention of any of the provisions of this Act, or of any rules, notification or order made, issued or given under this Act, shall be punishable with imprisonment for a term which may extend to one month or with fine which may extend to rupees five thousand, or with both.

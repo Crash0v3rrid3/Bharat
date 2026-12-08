@@ -15,14 +15,41 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. (1) Short title and commencement.– This Order may be called, the Regulation of Polychlorinated Biphenyls Order, 2016.
 (2) It shall come into force on the date of its final publication in the Official Gazette.
+
+## Provision 2
+
 2. Manufacture, Import and ban of Polychlorinated Biphenyls.- The manufacture and import of the Polychlorinated Biphenyls in India shall be banned from the date of final publication of this Order.
+
+## Provision 3
+
 3. Ban on Import of Polychlorinated Biphenyls containing equipment.- The import of Polychlorinated Biphenyls containing equipment shall be banned from the date of final publication of this Order.
+
+## Provision 4
+
 4. Import, export or trade of Polychlorinated Biphenyls contaminated equipment.- The import, export or trade of Polychlorinated Biphenyls contaminated equipment shall be regulated as per the provisions of the Hazardous Wastes (Management, Handling and Transboundary Movement) Rules, 2008.
+
+## Provision 5
+
 5. Prohibition of Polychlorinated Biphenyls.- The use of Polychlorinated Biphenyls in any form shall be completely prohibited by 31st December, 2025.
+
+## Provision 6
+
 6. Safety measures.- The use of Polychlorinated Biphenyls containing equipment shall be permitted for their certified life time or 31st December 2025, whichever is earlier, provided that they are maintained properly without possibility of leakage or release of Polychlorinated Biphenyls to environment.
+
+## Provision 7
+
 7. The number, quantity and equipment, etc.- The occupier shall declare the total quantity of Polychlorinated Biphenyls, the number of Polychlorinated Biphenyls containing equipment and Polychlorinated Biphenyls contaminated equipment which are in use and their stockpiles, as per Polychlorinated Biphenyls inventory form as per Form ‘A’, to the Ministry of Environment, Forest and Climate Change, Government of India, within one year from the date of final publication of this Order.
+
+## Provision 8
+
 8. Precaution.- The occupier shall not drain or discharge Polychlorinated Biphenyls directly or indirectly on land, in surface water or effluent treatment plant from defective, out of use Polychlorinated Biphenyls containing or contaminated equipment or in use Polychlorinated Biphenyls containing equipment.
+
+## Provision 9
+
 9. Disposal of Polychlorinated Biphenyls.- The waste Polychlorinated Biphenyls or Polychlorinated Biphenyls contaminated equipment shall be disposed of as per the provisions of the Hazardous Wastes (Management, Handling and Transboundary Movement) Rules, 2008 by 31st December, 2028. Stockpiles of Polychlorinated Biphenyls if any shall be destroyed in environment beneficial manner by 31st December, 2028.
+
+## Provision 10
+
 10. Use of Polychlorinated Biphenyls for scientific purpose.- Notwithstanding anything contained in the foregoing paragraphs, Polychlorinated Biphenyls may be used, sold and imported in quantities as required for research and development activities in Central Universities, Council of Scientific and Industrial Research Laboratories, Government Institutions or Central Power Research Institute after the concurrence of the Ministry of Environment, Forest and Climate Change, Government of India.
 Explanation. - For the purpose of this notification.-
 (a) Polychlorinated Biphenyls containing equipment shall mean any equipment that contains 0.05 per cent or more Polychlorinated Biphenyls by weight (i.e. Polychlorinated Biphenyls ≥ 500 mg/kg).

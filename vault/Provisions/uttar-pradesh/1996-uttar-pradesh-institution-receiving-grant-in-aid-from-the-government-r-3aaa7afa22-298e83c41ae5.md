@@ -67,6 +67,9 @@ Provided that where there two or more feeding posts-
 (3) The selection committee shall consider the cases of the candidates on the basis of the records referred to in sub-regulation (2) and, if it considers necessary, it may interview the candidates also.
 (4) The selection committee shall prepare a list of selected candidates in order of seniority and forward the same to the appointing authority. 18- Combined selection List- If in any year of recruitment appointment are to be made both by direct recruitment and by promotion a combined select list shall be prepared by taking the names of candidate from the relevant list, in such manner that the prescribed percentage is maintained the first name in the list being of the person appointed by promotion.
 PART V- Appointment, Probation, Confirmation and Seniority
+
+## Provision 19
+
 19. Appointment.- (1) Subject to the provisions of sub-regulation (2), the appointing authority shall make appointments by taking the name of candidates in the order in which they sand in the lists prepared under regulations 14, 16, 17 or 18 as the case may be.
 (2) Where in any year of recruitment, appointments are to be made both by direct recruitment and by promotion, regular appointments shall not be made unless selections are made from both the sources and a combined list is prepared in accordance with regulation 18.
 (3) If more than one order of appointment are issued in respect of any one selection, a combined order shall also be issued mentioning the names of the persons in the order of seniority as determined in the selection or as the case maybe, as it stood in the cadre from which they are promoted. If the appointments are made both by, direct recruitment and by promotion name shall be arranged in accordance with the order referred in regulation 18.
@@ -169,6 +172,9 @@ Provided that copy of the report of the enquiry officer need not be furnished un
 (7) A representation against an adverse remarks in the Character roll may be made to the committee of management whose decision thereon shall be final.
 (8) Service book and the character roll shall be maintained by and kept in custody of the principal in the case of an employee other the Principal and by the Chairman of the committee the Management in the case of the Principal.
 (9) An employee of an institution shall be allowed to examine his service book at any time if he so desires to satisfy that it is being properly maintained. He will sign against each entry in the service book regarding annual increment promotion, transfer and any interruption such as leave, in his service shall be noted with full details of its duration. All entries in the service book shall be attested by the Principal in the case of an employee other than the Principal and by the Chairman of the Committee of Management in the case of the Principal. The service book of the employee of the institution shall be handed over to him on his retirement or termination of service after making an entry to that effect in the service book.
+
+## Provision 36
+
 36. Prohibition of tution.- No Principal and teacher shall engage themselves in a private tution.
 
 ## Provision 37

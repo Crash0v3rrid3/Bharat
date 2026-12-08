@@ -58,7 +58,6 @@ Provided that such application is made for lands already included in the irrigat
 **Citation candidates**
 
 - [[Provisions/manipur/1978-manipur-the-manipur-irrigation-act-85faf3ba27-89d428cde42a#Provision 11]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 23
 

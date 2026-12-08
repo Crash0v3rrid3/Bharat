@@ -55,10 +55,6 @@ Provided that nothing in this section shall be deemed to prohibit a licensee und
 (c) Where a Pawn Broker is any other association of individuals, not required, to be registered under the Indian Companies Act, 1956, a separate licence shall be obtained by each such individual in his name describing himself as a member of the association:
 Provided that nothing contained in this sub-section shall affect the operation of section 69 of the Indian Partnership Act, 1932.
 
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 69]]
-
 ## Provision 4
 
 4. Granting and refusal of licence.—(1) Every application for a Pawn Broker’s licence shall be in writing and shall be made to the licensing authority in such manner and accompanied by such licence fee as may be prescribed.
@@ -158,10 +154,6 @@ Explanation:- For the purpose of this sub-section, the value of the pledge shall
 
 16. Appointment of Inspectors and their powers.—(1) The Government or any authority or officer empowered by them in this behalf may, by notification, appoint one or more persons possessing such qualifications as may be prescribed to be the Inspectors for the purpose of this Act and specify in such notification the local limits of their jurisdiction.
 (2) Every Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 17
 
@@ -312,4 +304,8 @@ Provided that no order under this section adversely affecting a person shall be 
 (i) The Andhra Pradesh (Andhra Area) Pawn Brokers Act. 1943;
 (ii) The provisions relating to pawn Broking contained in the Andhra Pradesh (Telangana Area) Money Lenders Act, 1349 F:
 Provided that section 8 of the Telangana General Clauses Act, 1891 shall be applicable in respect of the repeal of the said enactments and sections 8 and 18 of the said Act shall be applicable as if the said enactments had been repealed and re-enacted by a Telangana Act.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 

@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title, extent & commencement. – (1) These Rules may be called the “Bihar Filaria Control Technical Personnel Cadre Rules, 2016”.
 (2) It shall extend to the whole State of Bihar.
 (3) It shall come into force at once.
+
+## Provision 2
+
 2. Definitions. - In these Rules, unless it is otherwise required in the subject or context:-
 (i) ‘Government’ means State Government of Bihar;
 (ii) ‘Department’ means The Health Department;

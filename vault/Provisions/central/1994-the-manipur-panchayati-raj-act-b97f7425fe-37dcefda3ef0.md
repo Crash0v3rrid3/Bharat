@@ -122,10 +122,6 @@ Explanation.—For the purpose of this sub-section, the expression “ordinarily
 Provided that the name of any person struck-off from the electoral roll by reason of disqualification under clause (c) of sub-section (2) of section 3 shall forthwith be re-instated if such person ceases to become disqualified.
 (5) An appeal shall be made within such time and in such manner and to such authority as may be prescribed against any order passed under sub-sections (2) and (4).
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
-
 ## Provision 14
 
 14. Incorporation of Gram Panchayat.—Every Gram Panchayat shall, by the name notified in the Official Gazette under section 13, be a body corporate having perpetual succession and a common seal with power to acquire, hold and dispose of property and to enter into contracts, and shall, by the said name sue and be sued.

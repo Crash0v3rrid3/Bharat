@@ -197,10 +197,6 @@ CHAPTER VI Generation and supply of electricity
 (6) The electricity duty will be waived in full, without any restriction of period in respect of all the industries and other establishments to be set up in a Special Economic Zone.
 CHAPTER VII Environment related issues
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 2]]
-
 ## Provision 26
 
 26. Environmental clearances, etc.—(1) The Development Commissioner may, upon delegation of powers by the West Bengal Pollution Control Board (hereinafter referred to as the "Board"), grant clearance and consent in the prescribed manner under the provisions of the Water (Prevention and Control of Pollution) Act, 1974, the Air (Prevention and Control of Pollution) Act, 1981, and the Environment (Protection) Act, 1986, to establish and operate units and activities M a Special Economic Zone, under such terms and conditions as may be decided by the Board from time to time.
@@ -225,10 +221,6 @@ CHAPTER IX Miscellaneous
 28. Declaration of Special Eco- nomic Zone as Industrial Township. West Ben. Act XXII of 1993.—(1) The Governor having regard to the area of a Special Economic Zone and municipal services to be provided, may by notification, declare such Special Economic Zone to be an Industrial Township, in accordance with the provisions of the West Bengal Municipal Act, 1993, and upon such declaration, the provisions of the West Bengal Municipal Act, 1993, shall apply with such incidental and consequential modifications as the State Government may specify in such notification.
 (2) Notwithstanding anything contained in clause (b) of sub-section (1) of section 385B of the West Bengal Municipal Act, 1993, in every industrial township so declared under sub-section (1), the concerned authority shall also perform the functions of an Industrial Township Authority as specified in the West Bengal Municipal Act, 1993.
 (3) Upon the publication of such notification, the provisions of the West Bengal Town and Country (Planning and Development) Act, 1979, and the rules, regulations, notifications, if any, framed thereunder, shall have no application in the area of a Special Economic Zone.
-
-**Citation candidates**
-
-- [[Statutes/west-bengal/1993-west-bengal-the-west-bengal-municipal-act-7ac5f702c4-de642ea146bc]]
 
 ## Provision 29
 

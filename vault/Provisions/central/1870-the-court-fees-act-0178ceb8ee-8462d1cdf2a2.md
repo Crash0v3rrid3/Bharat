@@ -73,10 +73,6 @@ STATE AMENDMENT Orissa Amendment of section 13.—In the Court-fees Act, 1870 (7
 (i) In sub-section (1) as so renumbered, for the words and figures “ the Code of Civil Procedure” and “section 351 of the same Code”, the words and figures “ the Code Civil Procedure, 1908” and “rule 23 of Order XLI of the First Schedule to the said Code” shall respectively be substituted; and
 (ii) After sub-section (1) as so renumbered, the following new sub-section shall be inserted, namely:— “(2) Where a compromise or settlement has been arrived at, by a Lok Adalat in a case referred to it under sub-section (1) of section 20 of the Legal Services Authorities Act, 1987 (39 of 1987), the Court by which the case was so referred to the Lok Adalat shall grant a certificate to the party or every party to the case who paid any court-fee in that case, authorizing him to receive back from the Collector the full amount of the fee so paid.”. Vide Orissa Act 7 of 2002, s. 2 Tripura Amendment of Section 13.—In section 13 of the principal Act, the expression “the Appellate Court shall grant to the appellant a certificate, authorizing him to receive back from the Collector the full amount of fee paid on the memorandum of appeal”, shall be substituted with the expression “the Appellate Court shall grant to the appellant a certificate, authorizing him to receive back from the Collector or by way of electronic transfer in such manner as may be prescribed, the full amount of fee paid on the memorandum of appeal”. Vide Tripura Act 17 of 2020, s. 2
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-legal-services-authorities-act-fb1b641c1d-dd8e789e0dd8#Provision 20]]
-
 ## Provision 14
 
 14. Refund of fee on application for review of judgment.—Where an application for a review of judgment is presented on or after the ninetieth day from the date of the decree, the Court, unless the delay was caused by the applicant’s laches, may, in its discretion, grant him a certificate authorizing him to receive back from the Collector so much of the fee paid on the application as exceeds the fee which would have been payable had it been presented before such day. Tripura Amendment of Section 14.—In Section 14 of the principal Act, the expression “grant him a certificate authorizing him to receive back from the Collector so much of the fee paid on the application as exceeds the fee which would have been payable had it been presented before such day”, shall be substituted with the expression “grant him a certificate authorizing him to receive back from the Collector or by way of electronic transfer in such manner as may be prescribed, so much of the fee paid on the application as exceeds the fee which would have been payable had it been presented before such day.” Vide Tripura Act 17 of 2020, s. 3
@@ -344,10 +340,6 @@ STATE AMENDMENT Orissa Amendment of Article 1 of Schedule II of Act VII of 1870.
 (i) to alter or set aside a summary Fifteen rupees. decision or order of any of the Civil Courts not established by Letters Patent or of any Revenue Court; Fifteen rupees.
 (ii) to alter or cancel any entry in a register of the names of the Fifteen rupees. proprietors of revenue –paying estates;
 (iii) for relief under section 14 Endowment Act, 1868 (XX of 1868), or under section 91 of the Code of Civil Procedure, 1908. When the plaint is Ten rupees. prescribed to, or the memorandum of
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 6]]
 
 ## Provision 17A
 

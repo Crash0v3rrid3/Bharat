@@ -354,10 +354,6 @@ CHAPTER VII
 SUPPLEMENTAL PROVISIONS TO SECURE SAFETY OF TRAFFIC AND PREVENTION OF DAMAGE
 TO HIGHWAYS
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1957-karnataka-the-karnataka-motor-vehicles-taxation-act-234918af72-f88f92e5d590]]
-
 ## Provision 49
 
 49. Prevention of obstruction of view of persons using any highway.—(1) Whenever the Highway Authority is of opinion that it is necessary for the prevention of danger arising from obstruction of the view of persons using any highway, especially at any bend or corner of the highway, it may, save as otherwise provided in section 11, serve a notice upon the owner or occupier of land alongside or at the bend or corner of such highway to alter within such time and in such manner as may be specified in the notice, the height or character of any existing wall (not being a wall forming part of a permanent structure), fence, hedge, tree, advertisement post, bill board or any other object thereon, so as to cause it to conform with any requirements specified in the notice.

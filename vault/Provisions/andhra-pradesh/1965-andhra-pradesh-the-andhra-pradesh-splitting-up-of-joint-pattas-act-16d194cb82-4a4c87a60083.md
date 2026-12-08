@@ -52,5 +52,8 @@ Provided that no order adversely affecting any party shall be passed under this 
 (a) the form and contents of pattas;
 (b) the fees to be paid in respect of application for the issue of certified copies of pattas.
 (3) Every rule made under this section shall, immediately after it is made, be laid before each House of the State Legislature if it is in session, and if it is not in session, in the session immediately following, for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if, before the expiration of the session in which it so laid or the session immediately following both Houses agree in making any modification in the rule or in the annulment of the rule, the rule shall thereafter have effect only in such modified form or shall stand annulled, as the case may be, so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 10
+
 10. Act to override other laws, contracts etc. - The provisions of this Act shall have effect notwithstanding anything inconsistent therewith in any other law, custom, usage or agreement for the time being in force.
 

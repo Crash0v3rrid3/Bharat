@@ -87,10 +87,6 @@ Provided that if question arises whether any person is a serving member of the a
 CHAPTER II
 G P R T ENERAL ROVISIONS EGARDING ENANCIES.
 
-**Citation candidates**
-
-- [[Statutes/dadra-and-nagar-haveli-and-daman-and-diu/1947-dadra-and-nagar-haveli-and-daman-and-diu-the-bombay-prevention-of-frag-272d0113b8-bbc4b1ab7d31]]
-
 ## Provision 3
 
 3. IV of Application 1882. of Chapter V of Transfer of Properties Act.—The provisions of Chapter V of the Transfer of Property Act, 1882, shall, in so far as they are, not inconsistent with the provisions of this Act, apply to the tenancies and leases of land to which this Act applies.
@@ -110,10 +106,6 @@ Explanation II.–– For the purpose of this sub-section, the expression “cir
 (3) Notwithstanding anything contained in sub-clause (a) of clause (ii) of sub-section (1) of section 32H, the purchase price in such cases shall be 200 times the assessment.
 4A. For the purposes of this Act, a person shall be recognized to be a protected tenant, if such person has been deemed to be a protected tenant under sections 3, 3A and 4 of the Bombay Tenancy Act, 1939, referred to in Schedule I to this Act.
 4B. No tenancy of any land other than the tenancy of the land duly sanctioned under section 36 or section 36A of the Maharashtra Land Revenue Code, 1966 shall be terminated merely on the ground that the period fixed by agreement or usage for its duration has expired.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 36A]]
 
 ## Provision 5
 
@@ -426,10 +418,6 @@ Provided that, the area so chosen shall not, as far as may be practicable, be ot
 
 32D. When tenants deemed to Bom. LXII have of 1947. purchased fragments.—(1) If the land held on tenancy is only a fragment, the tenant shall be deemed to have purchased such fragment under section 32 notwithstanding anything contained in the  Bombay Prevention of Fragmentation and Consolidation of Holdings Act, 1947.
 (2) If the tenancy of the land is attached to a holding or part thereof under section 29A of the  Bombay Prevention of Fragmentation and Consolidation of Holdings Act, 1947, the tenant shall notwithstanding anything to the contrary con-tained in that Act, be deemed, in the circumstances set out in section 32, to have purchased the land held on such tenancy.
-
-**Citation candidates**
-
-- [[Statutes/dadra-and-nagar-haveli-and-daman-and-diu/1947-dadra-and-nagar-haveli-and-daman-and-diu-the-bombay-prevention-of-frag-272d0113b8-bbc4b1ab7d31]]
 
 ## Provision 32E
 
@@ -1040,10 +1028,6 @@ Provided that any order to be issued to village officers under sub-section (2) o
 Provided that such order shall not be executed till the expiry of the period of appeal or, as the case may be, of application for revision as provided in section 79.
 (3) An order or decision of the Mamlatdar in execution proceedings conducted under sub-section (2), subject to appeal (if any) to the Collector, shall be final.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1906-maharashtra-the-mamlatdar-s-courts-act-bed8b9ff10-3ec75bb8f3bb#Provision 21]]
-
 ## Provision 73A
 
 73A. (1) For the purposes of an inquiry under sub-section (3A) of section 29 the Collector shall have the same powers as are vested in courts in respect of thefollowing matters under the Code of Civil Procedure, 1908, in trying a suit, namely:––
@@ -1335,10 +1319,6 @@ Provided that the provisions of this sub-section shall not apply to any person w
 88CC. Notwithstanding anything contained in this Act, a person who does not belong to a Scheduled Tribe shall, after the commencement of the Maharashtra Land Revenue Code and Tenancy Laws (Amendment) Act, 1974, not have the right to purchase under this Act the land duly leased to him with the previous sanction of the Collector under the provisions of section 36 or section 36A of the Maharashtra Land Revenue Code, 1966.
 88CA. Nothing in sections 32 to 32R (both inclusive), 33A, 33B and 33C shall apply to land held as inam or watan for service useful to Government but not assigned as remuneration to the person actually performing such service for the time being under section 23 of the Bombay Hereditary Offices Act, 1874, or any other law for the time being in force.
 88CB. Nothing in sections 32 to 32R (both inclusive) shall apply, or shall be deemed ever to have applied to any land held as saranjam on the date of the commencement of the Bombay Tenancy and Agricultural Lands (Amendment) Act, 1962.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 36A]]
 
 ## Provision 88D
 

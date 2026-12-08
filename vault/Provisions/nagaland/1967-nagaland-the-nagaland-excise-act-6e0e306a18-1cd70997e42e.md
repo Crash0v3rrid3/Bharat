@@ -172,7 +172,3 @@ BOND TO ABSTAIN FROM THE COMMISSION OF OFFENCE
 UNDER THIS ACT (See Section 68)
 WHEREAS I (name), inhabitant of (place), have been called upon to enter into a bond to abstain from the commission of offences under section 53, section 54, section 55, section 56, and section 61 of the Nagaland Excise Act, 1967, for the term of I hereby bind myself not to commit any such offence during the said term and, in case of my making default therein, I hereby bind myself to forfeit to the State Government the sum of rupees Dated this day of 19 (Signature) (Where a bond with sureties is to be executed, add-) We do hereby declare ourselves sureties for the above named that he will abstain from the commission of offence, under section 53, section 54, section 55, section 56 and section 61 of the Nagaland Excise Act, 1967, during the said term; and, in case of his making default therein, we bind ourselves, jointly and severally, to forfeit to the State Government, the sum of rupees. Dated this date of 19 (Signature)
 
-**Citation candidates**
-
-- [[Statutes/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631]]
-

@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “prescribed” means prescribed by rules made under this Act;
 (f) “women” includes female-child or adolescent girl.
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 3]]
-
 ## Provision 3
 
 3. Constitution of commission.— (1) The State Government shall, by notification in the Official Gazette, constitute a body to be known as “the Maharashtra State Commission for Women” to exercise the powers conferred on and to perform the functions assigned to it under this Act.

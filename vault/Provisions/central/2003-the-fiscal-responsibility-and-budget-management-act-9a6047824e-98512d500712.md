@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (cb) ‘‘real output growth’’ means growth in real gross domestic product;
 (d) “Reserve Bank” means the Reserve Bank of India constituted under sub-section (1) of section 3 of the Reserve Bank of India Act, 1934 (2 of 1934);
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 3
 
 3. Fiscal policy statements to be laid before Parliament.—(1) The Central Government shall lay in each financial year before both Houses of Parliament the following statements of fiscal policy along with the annual financial statement and demands for grants except the Medium-term Expenditure Framework Statement, namely:—
@@ -87,10 +83,6 @@ Provided that exceeding annual fiscal deficit target due to ground or grounds of
 Provided that any advances made by the Reserve Bank to meet temporary excess cash disbursement over cash receipts in any financial year shall be repayable in accordance with the provisions contained in sub-section (5) of section 17 of the Reserve Bank of India Act, 1934(2 of 1934).
 (3) Notwithstanding anything contained in sub-section (1), the Reserve Bank may subscribe to the primary issues of Central Government Securities due to ground or grounds specified in the proviso to sub-section (2) of section 4.
 (4) Notwithstanding anything contained in sub-section (1), the Reserve Bank may buy and sell the Central Government securities in the secondary market or converts Central Government Securities held by it with other Securities of the Central Government as mutually agreed between the Reserve Bank and the Central Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 17]]
 
 ## Provision 6
 

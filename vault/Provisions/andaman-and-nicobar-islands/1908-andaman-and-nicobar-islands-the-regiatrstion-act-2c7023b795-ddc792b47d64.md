@@ -134,10 +134,6 @@ Provided that the State Government may, by order published in the Official Gazet
 Explanation.—A document purporting or operating to effect a contract for the sale of immovable property shall not be deemed to require or ever to have required registration by reason only of the fact that such document contains a recital of the payment of any earnest money or of the whole or any part of the purchase money.
 (3) Authorities to adopt a son, executed after the 1st day of January, 1872, and not conferred by a will, shall also be registered.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
-
 ## Provision 18
 
 18. Documents of which registration is optional.—Any of the following documents may be registered under this Act, namely:—
@@ -251,10 +247,6 @@ Explanation.—In this sub-section “India” means India, as defined in clause
 (3) To obtain evidence as to the voluntary nature of the execution, the Registrar or Sub-Registrar or Magistrate may either himself go to the house of the person purporting to be the principal, or to the jail in which he is confined, and examine him, or issue a commission for his examination.
 (4) Any power-of-attorney mentioned in this section may be proved by the production of it without further proof when it purports on the face of it to have been executed before and authenticated by the person or Court hereinbefore mentioned in that behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 34
 
 34. Enquiry before registration by registering officer.—(1) Subject to the provisions contained in this Part and in sections 41, 43, 45, 69, 75, 77, 88 and 89, no document shall be registered under this Act, unless the persons executing such document, or their representatives, assigns or agents authorised as aforesaid, appear before the registering officer within the time allowed for presentation under sections 23, 24, 25 and 26:
@@ -350,10 +342,6 @@ OF THE EFFECTS OF REGISTRATION AND NON-REGISTRATION
 
 48. Registered documents relating to property when to take effect against oral agreements.— All non-testamentary documents duly registered under this Act, and relating to any property, whether movable or immovable, shall take effect against any order agreement or declaration relating to such property, unless where the agreement or declaration has been accompanied or followed by delivery of possession and the same constitutes a valid transfer under any law for the time being in force:
 Provided that a mortgage as defined in section 58 of the Transfer of Property Act, 1882 (4 of 1882), shall take effect against any mortgage-deed subsequently executed and registered which relates to the same property.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 58]]
 
 ## Provision 49
 

@@ -81,10 +81,6 @@ Explanation: For the purposes of this regulation,—
 (i) A ―bank‖ shall mean a banking company as defined under section 5 of the Banking Regulation Act, 1949 (10 of 1949), and the corresponding new bank set up under the Banking Companies (Acquisition and Transfer of Undertaking) Act, 1970 (5 of 1970), and the Banking Companies (Acquisition and Transfer of Undertaking) Act, 1980 (40 of 1980), State Bank of India Act, 1955 (23 of 1955) and State Bank of India (Subsidiary Banks) Act, 1959 (38 of 1959).
 (ii) A ―public financial institution‖ shall have the same meaning as assigned to the term under section 4A of the Companies Act, 1956 (1 of 1956) and shall include Industrial Development Corporations and Financial Corporations established by the Central Government or State Governments, as the case may be. Maintenance of books of account, records etc.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 14
 
 14. (1) Every merchant banker shall keep and maintain the following books of account, records and documents namely:—

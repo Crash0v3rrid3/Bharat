@@ -11,6 +11,11 @@ Original: [[Statutes/central/2020-the-institute-of-teaching-and-research-in-ayur
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.---(1) This Act may be called the Institute of Teaching and Research in Ayurveda Act, 2020.
+(2) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint and different dates may be appointed for different provisions of this Act.
+
 ## Provision 2
 
 2. Declaration of institute of Teaching and Research in Ayurveda as an institution of national importance.—It is hereby declared that the Institute of Teaching and Research in Ayurveda incorporated under this Act shall be an institution of national importance.
@@ -83,6 +88,9 @@ Provided that if the alteration so made is not acceptable to such employee, his 
 8. President of Institute.—(1) There shall be a President of the Institute who shall be nominated by the Central Government from among the members other than the Director of the Institute.
 (2) The President shall exercise such powers and discharge such functions as are laid down in this Act or as may be prescribed.
 (3) The President and other members shall receive such allowances from the Institute as may be prescribed.
+
+## Provision 9
+
 9. Meetings of Institute.---The Institute shall hold its first meeting at such time and place as may be appointed by the Central Government and shall observe such rules of procedure in regard to the transaction of business at the first meeting as may be laid down by that Government, and thereafter, the Institute shall meet at such times and places and observe such rules of procedure in regard to the transaction of business at its meetings (including quoram) as may be specified by regulations.
 
 ## Provision 10

@@ -15,26 +15,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 32. mfimwm$mmw,a§mmm~ Wflmm$wfimm$wmwafifiwmfifimwm afivwfimafimwmwfimagufiwfimwmfiwmwwfimz ($)WfiHWW$WWW$WfiWW$WW-$Wfi Wfiaafiammwfiwfimafi§$m$mfiaafifimwaafi 31911 (wmsfiaflmmnmafiWHEwg—afimfiwm afimmfiafiammm awmgmfiawwmwmmMmmmwmwmm. mfimwmmammfimmmmmmfiqfimfiafifi wwwfimél ‘ wanna
 
-## Provision 33
-
-33. 1%?fiuafiamavqfiavfifimmmfifiw— WMWWHWWfiWWfifiWfiWWfiWWfiW (W) GEWEW?I~
-(i) fifiwfiwmmmfimfimwafivfiafimé;
-(ii) mm,am,wmwmmnmmm; (mmmmmmmmmmawmfiwfimwmfimmm;
-(iv)11?$du311?3i1a€¥aiIBW—h;
-(v) a:e111~71fi1ma=1; (vommsfiqwmmwmmmvfimmwmmfimfifim W; (viommmmmfiama1mmmmwmfimfimmmmafimm afivamafia1firqm‘s17fi; (Winwmarmaémfc‘mfimmmfim11fimmfi Wmmawfifi qsfisfimfiafi-fiqafiamfim;
-(ix)§qafiv1av1a1fima1mzmafiawmfimaw; (fiwmfiwfifimzfirmsfivmfimfimafim;
-(xi) Wfifimnflwmmwwwfiwmmwmmmfififiwfim 317131711; "
-(xii) mmmmWWwWWWfi-mfimwm%; @Wmmfifiifiml
-(a) 331%??-(0WWfimmifiWa—wafiwwmma1wmfimafiw 2171111181121; ’ (imagnafiamfiwwéffimmmgqafifimmm; (finmfimsfivmfififivfifimmfismwafivfifi;
-(iv)%fimmfimsfivfiwmmafiwmmfiamm%fiufiaw11 21111111131; (WWW mfiafiwmsfivfisfiififimafimmwmmfifimm; '
-(vii) wfimmmfiafiafiafim; (Vunaaaamwwmmwmm; ;31“1'\' mmmmmmwmmmmmmmw
-(x) sfimfiwmfi$mfiqwmmmml mmmfimwfimzfifiwmfifiafl; Wmfifimfivfifivm$ww$fiwafiaafi$mfi Wmfiazwm mfimffisfifiumfifivm$wma$mffififififima1mwwaagmwm wéfififiammfiafiafiwfimmmafimfi:afivagmara1$m~m mmmmmmmmmammmm; (mmmmmafiamfifiammmwfimifiwm,mm 3912511161 _ ’ gfifiafim; (masawnsfiqmamfiwfigflmmfimefizmfiammafiufiumzfimafi mméfifkfimm$wfiwmmfifiqwmmfimamm (@gvfifimfia1mmmfifimwwfifiafifimfisfiwa1mfimwfi €191; GU — (KNEEHIEEIPPDLIKV. ! Adoigigifigflaflwmflfimgflflwfififififimwfimwgmfl mo gfiaafiflgwgmflflw Amvflmisafififiwfifizsm? @Qflfigfimwaqufiawflw, @Eflflflfififififlm?gmuwwmflflmflwww @EfldgflfifififlmwgflamimflwmwmflA Asvmfimflamfiuiaflflaaflfiaflflmflfiflmadwmmmaflmaafiafim gafinfiuw. gnaw um.n&3%nflfl-gingmwfimdmfi$§$mafiwgfimfiwggfiflflmflfimflw imamwflgmfimefiwmmflflfifiafimflafififlfiwwflmwfldfiflfiwfi_ ma.gmnmwfinmfin Evgmfimaawfifimwaflgmmmnfimaflasggmadmafimmfi Egmfiwmfiflgmwnflsflmwgflflflwflfldflflmflfiflg H-AflmmfiinflsflmwfiagmA ”dammoo\1fiflfiafi$m$w vafigfififiififlfiflfiggfi.m§mfi%_ wmhwflfinmflan fimfifififlgfisfigflimfiwfifiaflwflflfidfignfiafl “flag: fiflmgflfigfiflfimfigfififlmflflwefimagfi afififiafiwflafifigmimwfiagfififlgfi fimgwmfifigggfiafifimgEfiawfiggsfiwmfifi EEE%E_ gfiwgfifiafifgmgggagggwgagE .ESE FFWMAE: VNEEBEEEEzsEpru 1 E § E M & § @ E § E E E T E E figfiggggfiggfigmmfiéggfiggm 1 g 5 fl E fi Em g g fi %_ gmfigflmwfifiwgggwfiwgggfigfiE g gg w g fi g g g g fi. w fi fi fi g r fi eS fi fl fi m g E g fiE m m g m g fi m mo a é w E fi V w fi fi EE a E fi A fi fi figgwgfigéfigmfifigfiggfiggE gpfigfimfimgggfigfifi#gfiafiwgggfigflwfifiE E ég E g % fi E g E é E fl % w § fl % gfi E E %E gfi E g E fi E g ggwE ggwawfimufifigsflwr-fifigfifigfiggggfiggfigmfigfi ., gfiffifigfimfiwégrfigfirfiwfifiagwwgm?E2. gwmgnmsgk fi w g g m g m p fiw g m fi g g w u wm fi fi fi fi fi g f fifl m w fi fi g g g fifi g v fi g fl E g ficfiggwflE figwfimmfiufi fiafig-fififiwxgfirgfiggfi &: HE . % dmgflgnflfimflwgwfimflflflfifigflflwfiégfifimfiafiy gflflgfififififigfigawfiflfiflafiaggflfifigsfifl fiwgafiflgfiflflmflaaingmfiagmfimwfigga“ Advgggflfigafifiggfififiafifiwiimafifigfig . %.-flfienwfiaamfigfldwnmflmmwmwmmfimfiaflwfigfimmflmefiam Swfiawmfiflfimgfififiafiwfififigfiafiflfi fliflwfi%§_ fivafigfidefififiwafiaafiafimgflaflmmfimfigfi. Emamiwflmflflflwmfimgfligmflfififlmwfladflfimmwfifigflfim man. 2a. Agnmafifiwmw ~33"? % A .Qflmflflfl u.gflmmflfinfigaafiflflmmfiw pmmflaafiwflflgfiflgdflgd § § % i § § £ § § m fl n " m d fi ‘TT‘T II——'@U’<-ar 3(1) fl u i i g fl m fi S & Q 1 & 3 g s g u fi g s d fl i S a % m ? fi g i g m w § fl % fi d § fl % w w $ fi fi m m % w § m . i fi n m £ m g s fl & E 3 % £ E ? W E N 3 5m % 3: : 3 3:5 3 1 ” ~ « 9 $ « m.. 1 a M_. N A M J f a ? g fi m g fl m m w fl fl g m m fi a m a fl a fi fl m w fl m a a fl w w a E fi % : w 2 fi m. @ w 3 wggmfififipmaér.ENfiEfiEEfiEmEfivEw gfigmggfifigfifiwfigmfigfiéwfiggm???vE mo fiwE wmflr 5* E agfifiwfifififififiwfiéfizgg xfimafiggfiwE wfigfigggfifiE&E fiEEwfifiwfiufisfiwfisgfiw EEEEE%_ afiwafifiamfiwfifigwgfiwgmggsmwfifiwrfimwa. «EEE%13%_ WWEWM&V EE%........................ ?VE WKWEUIEE« \ EEégEEEwEWWEEEEEEEEEEEL EEF :%5 E ma (1311mm iii) (ammmafiammqfiavumm) WWW, 2011111113‘1211141211312‘1131131'1) W flaw
-1. 619111%151311'1121171..................... ' 2.121161%! 3W
-4. 331%(fimvgafl.........'........ 51151113211111?
-6. 311111121me.............. 19E:mm EB E E n 5555, EF gwwwwwwA vnafiuampag. 8= fianufifisfiwEA E.w..................................... »a....................................:32 pu 55:..................... 55E:2:...................... BEEEEEEEEEZ. E ",E amE m
-MINISTRY OF COMMERCE AND INDUSTRY NOTIFICATION ' GSR. 213(E).—-ln exercise of the powers conferred by clause (1) of sub— section (1A) of section 28A of the Boilers Act, 1923 (5 of 1923), the Central
-CHAPTER—I
-
 ## Provision 1
 
 1. Short title and commencement.—
@@ -163,36 +143,6 @@ ELIGIBILITY CRITERIA
 (c) has worked for not less than two years as Fireman or Assistant Fireman with second class Boiler Attendant certificate of competency under the charge of first class Boiler Attendant on boiler having heating surface of more than fifty square meters.
 CHAPTER VIII
 SYLLABUS FOR EXAMINATION
-33. Syllabus fer Second Class Boiler Attendant.-A eandidate, in order to be qualified for a certificate of competency of the Second
-(i) the working and management of a steam boiler and economiser;
-(ii) the use and purpose of the various valves, cocks, mountings and fittings ',
-(iii) the precautions to be taken and procedure to be observed before starting fires and when raising steam;
-(iv) the use of a feed pump and injector;
-(v) the reading of the pressure gauge;
-(vi) the need for periodical cleaning and pure water supply and for prevention of scale or other deposits on heating surfaces;
-(vii) the need for periodical inspection of boilers and the manner in which they should be prepared for thorough inspection, hydraulic test and steam test;
-(viii) the precautions to be taken before entering or allowing any person to enter
-(ix) the use of the best means of firing for the prevention of smoke; (X) the danger ofwater lodging in steam pipes and the precautions to be observed in draining; fracinre of ftrrnaces or flat plates or bursting of tubes or of any accident to a boiler or steam pipe»;
-(xii) precautions to be taken when starting an economiser to work after a period of (Xiii) ~procedure to be adopted in bringing an eeonomiser into commission and also he is able —
-(i) to stoke a boiler including cleaning and banking fires in a workmanlike manner;
-(ii) to show how avoidable smoke may be prevented;
-(iii) to blow through md test the correctness ofwater gauge glasses and test cocks;
-(iv) to replace a gauge glass and show how a false water-level might be shown; i (V) to ease a safety valve and use a blow down cook or valve; 1—ave'3(i) WWW:BTHIW y. i 31
-(vi) to adjust a high steam and low water safety valve and renew a fusible Slug;
-(vii) to pack pnrnp or valve chest glands;
-(viii) to grind and adjust cocks and valves;
-(ix) to take a feed pump or injector to pieces and replace in working order; and
-(x) to handle the appliances provided for keeping the economiser clean. A candidate, in order to be qualified for a certificate of competency of the First Class, shall satisfy the examiners that in addition to the subjects specified for candidates for certificate of competency of the Second Class, he has at least a rudimentary knowledge of the principal elementary facts relating to combustion, heat and steam; and that he is able
-(a) the working and management of steam boilers, super heaters and economizer;
-(b) the use and purpose of 'various valves, cocks, mounting fitting and other mountings fitting and other safety devices;
-(d) answer to question on fact relating to combustion,.heat and steam and calculate consumption of coal and water and quantity of steam that may be generated from a given grate area of heating surface under the various systems of draught, the significance of principal appliance in use for the prevention of smoke and the principle on which they work and give description of the principal the need for periodical cleaning, the methods used for prevention of scale or other deposits of heating surfaces and the necessity for maintaining a certain PH the precautions to be taken for starting a boiler and economizer from cold or the procedure to be adopted in putting an eeonomizer out of commission while the methods adopted for the achievement bf fuel economy and theme of the principal causes and effects of corrosion and incrustation and the usual remedies employed; the principles on which feed pumps and injectors work; the principles on which appliances for the prevention of smoke works; and the purpose of super-heaters, economizers, feed heaters, feed filters, forced and induced draft appliances and mechanical stokers. 36. 38 C\
-CHAPTER 1x MODE '6F EXAMINATION Examination for certificate of competency as 11 Boiler attendant shall be of such nature as to test the practical ability and technical knowledge of the candidates to be in charge of steam generating Boilers. Subjects for Examinationsr Examination shall be conducted in the, following manner:-
-(a) An oral examination to answer questions pertaining to Boiler Practice; and
-(b) if required by the examiner to demonstrate in the examination room or in a workshop his ability to carry out the practical aspects of his duties in 11 Boiler Fee for Examination.—
-(1) A candidate for examination for certificate of competency shall pay the fee as follows:— -(:1) Examination for First Class Certificate: Rs.500/—(Rupees five hundred only);
-(b) Examination for Second Class Certificate: Rs.300/—(Rupees three hundred only)
-(2) Fee shall bepaid by treasury challan or such other mode as the Government may notify in this behalf. Refund of Fee.— A candidate once admitted to an examination under these rules shall not be entitled to any refund of fee. When a candidate is unavoidably absent from the examination on the date fixed, the Chairman may allow him to appear without payment of a second fee at the Fee of candidate found ineligible.— A candidate who has paid the examination fee but is found ineligible for an asaqflH—f
-CHAPTER X GRANT OF CERTIFICATES. be notified in the State or Union Territory Official Gazette and he shall be granted a J A certificate of competency as a Boiler Attendant shall be in Form ‘B’ or Form ‘C’ as applicable. Application for endorsement on a certificate.— An application for endorsement in the certificate for validity in a State or Union Territory
 
 ## Provision 43
 

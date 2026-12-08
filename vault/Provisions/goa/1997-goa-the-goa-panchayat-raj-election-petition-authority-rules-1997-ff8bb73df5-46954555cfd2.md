@@ -26,10 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “Pleader” means any person entitled to appear and plead for another in a civil court within the State of Goa;
 (f) “Words and expression” which are not defined under these Rules shall have the same meaning as assigned to them under the Act. -2-
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1965-daman-and-diu-the-goa-administrative-tribunal-act-8674a27cdb-db4431e2fe47]]
-
 ## Provision 3
 
 3. Election Petition Authority:— The President of the Goa Administrative Tribunal shall be the authority to hear the election petition and to decide the same after conducting trial as per the procedure laid down under sections 16 to 25 of the Act. By order and in the name of the Governor of Goa. G. G. Kambli, Director of Panchayats & Ex-Officio Jt. Secretary to the Government. Panaji, 20th January, 1997.

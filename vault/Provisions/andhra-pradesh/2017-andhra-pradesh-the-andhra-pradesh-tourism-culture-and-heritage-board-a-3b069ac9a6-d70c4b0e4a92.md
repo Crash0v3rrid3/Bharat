@@ -319,12 +319,6 @@ Provided further that the Government shall take into consideration of any sugges
 48. Repeal of Ordinance No. 6 of 2016-The Andhra Pradesh Tourism, Culture and Heritage Board Ordinance, 2016 is here by repealed.
 FIRST SCHEDULE (see Section 3)
 PROCEEDINGS
-1. Temporary Chairman or Vice Chairman. --The Chairman may appoint Vice Chairman to be temporary Chairman or any member to be temporary Vice Chairman during the temporary incapacity from illness or otherwise, or during the temporary absence from India of the Chairman or the Vice Chairman, as the case may be.
-2. Vacation of office of member. The office of a member shall be vacated if the member becomes in any manner disqualified for membership of the Board;
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 4
 
@@ -374,9 +368,4 @@ FINANCIAL PROVISIONS
 14. The Government shall as soon as practicable cause a copy of the audited financial statements and of the report of the auditor to be presented to State Legislature.
 THIRD SCHEDULE (See Section 47)
 TRANSFER OF ASSETS, LIABILITIES, FUNCTIONS AND EMPLOYEES
-
-## Provision 1
-
-1. Transfer of assets and liabilities —As from the date of commencement of this Act all the lands, buildings and other property movable and immovable, vested in the erstwhile department immediately before that date and all assets, rights and interests vested in, and all outstanding debts, liabilities and obligations incurred by, the erstwhile department in connection therewith, shall be transferred to and shall vest in the Authority or Commission without further assurance.
-2. Existing agreements, etc. All deeds, bonds, agreements, instruments and working arrangements, subsisting immediately before the date of commencement of this Act, affecting any of the property, rights, interests, liabilities and obligations transferred to or vested in the Authority or Commission under this Act shall continue in force on and after that date and shall be enforceable by or against the Authority or Commission as if, instead of the erstwhile department or a person acting on behalf of the erstwhile department, the Authority or Commission had been named therein or had been a party thereto.
 

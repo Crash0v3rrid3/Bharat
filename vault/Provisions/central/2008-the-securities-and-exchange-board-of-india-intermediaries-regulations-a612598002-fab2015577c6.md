@@ -132,6 +132,9 @@ Provided further that such bench shall be presided by the senior most amongst th
 (e) take such other action including the action relating to any records or documents and securities or money of the investors that may be in custody or control of such person, within the time period and in the manner, as may be required under the relevant regulations or as may be directed by the Board while passing order under this Chapter or otherwise. Appeal to Securities Appellate Tribunal
 33. The person aggrieved by an order under these regulations may prefer an appeal to the Securities Appellate Tribunal against such order in accordance with the provisions of section 15T of the Act and Rules prescribed in this regards.
 CHAPTER VA
+
+## Provision 33A
+
 33A. Situations when summary procedure to be followed. -Notwithstanding anything contained in these regulations, any proceedings initiated under Chapter III of the erstwhile Securities and Exchange Board of India (Procedure for Holding Enquiry by Enquiry Officer and Imposing Penalty) Regulations, 2002 (repealed vide notification No. LAD-NRO/GN/2008/11/126538 dated May 26, 2008) prior to the coming into force of these regulations, shall be disposed of in accordance with the provisions of this chapter.
 33B. Procedure to be followed under this chapter
 (1) The Chairman or member may appoint an officer of the Board, not below the rank of Assistant General Manager or Assistant Legal Advisor for giving his recommendation after following the procedure under this regulation in respect of the proceedings referred to in regulation 33A:
@@ -142,6 +145,9 @@ Provided that the officer may extend the time mentioned under sub-regulation (2)
 (4) If the intermediary makes submission within the said period, the officer shall, after considering the submission so made, submit a report to the Chairman or the member, as the case may be, and may recommend taking of any action under regulation 27 as he considers appropriate in the circumstances of the case and shall give reasons for recommending such action.
 (5) The Chairman or the member, as the case may be, after receipt of recommendations from the officer under sub-regulation (3) or sub-regulation (4), shall pass such orders as he may deem appropriate.
 (6) The Chairman or the member may pass a common order in respect of a number of intermediaries where the subject matter in question is substantially the same or similar in nature.
+
+## Provision 33C
+
 33C. Publication of order. - The Board shall issue a press release in respect of an order under this chapter in at least two newspapers of which at least one shall have nationwide circulation and shall also put the order on the website of the Board.
 CHAPTER VI
 MISCELLANEOUS Manner of service of notice and order and publication of order.

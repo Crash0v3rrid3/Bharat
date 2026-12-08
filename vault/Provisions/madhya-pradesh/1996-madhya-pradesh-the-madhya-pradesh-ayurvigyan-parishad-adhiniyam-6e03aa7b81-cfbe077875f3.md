@@ -11,6 +11,77 @@ Original: [[Statutes/madhya-pradesh/1996-madhya-pradesh-the-madhya-pradesh-ayurv
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 0
+
+0. ).. ' (\). 0),. -•) ■>, X •> i i jrnsfan i. ziwr i. "w 7 w afa^norz,' fa. xi. iff’-rz, ?rafu -\ k
+MADHYA PRADESH AYURVIGYAN PARISHAD ADHINIYAM, 1987
+MADHYA PRADESH ACT No. 11 of 1990
+THE MADHYA PRADESH AYURVIGYAN PARISHAD w ADHINIYAM, 1987.
+TABLE OF CONTENTS Scclions:
+CHAPTER I—PRELIMINARY
+1. Shfeit title extent and commencement.
+2. Definitions. ' '
+CHAPTER II—CONSTITUTION OF THE COUNCIL AND APPOINT­ MENT OF REGISTRAR AND OTHER OFFICERS AND SERVANTS.
+3. Incorporation of State Medical Council. 3.
+4. Constitution, of Council.
+5. Mode of Election..
+6. Restriction on nomination or membership. 7.. Terms of office of members.
+8. Meeting of Council.
+9. Allowances to President, Vice-President and Members.of the Council.
+10. Registrar and others officers.
+CHAPTER III—PREPARATION AND MAINTENANCE OF
+STATE MEDICAL REGISTER
+11. Preparation of Register.
+12. Maintenance of Register. 13.. Registration of additional qualifications.
+14. Privileges of registered practitioner. •. '-S';'-' ■ L-'b
+15. Power of Council to prohibit entry or to direct removal from State Medical Register.. '',
+16. Alteration of State Medical Register by Council.
+
+## Provision 17
+
+17. Procedure in enquiries. -L Lib -
+18. Appeal against decision of council. 31
+CHAPTER IV—COUNCIL FUND ■ ■' 'VR.., b'33#-L'--3 20/ Objects to which' Council Fund may be applied. - ' 3 ■33
+CHAPTER V—MISCELLANEOUS 21, Prohibition from practice except as provided iii this Act or- Central Act No. l(fe of 1956.;-k 22; Control by State Government. ’
+23. Information to bei furnished by Council and publication thereof.
+24. Penalty? *
+25. Vacancy not to invalidate proceedings, etc. 26; Protection of action taken in good faith.
+27. Power to make rules by State Government.
+
+## Provision 28
+
+28. Power to make regulations by Council. -
+CHAPTER VI— REPPEAL AND TRANSITIONAL PROVISIONS
+29. Transitional provisions. 30- General provisions applicable to medical, practitioners. 3L Repeal and other consequences. '■
+SCHEDULE- A ? ' /;. ? 't'/L - > -MADl-IYA PRADESH ACT No. 11 of 1990
+THE MADHYA PRADESH AYURVIGYAN PARISIIAD ADHINIYAM, 1987. Received assent of the President on the 10th July 1990; assent first published in the “Madhya Pradesh Gazette (Extra-ordinary)”, dated the 24th July, 1990.
+An Act to consolidate and amend the laws relating to registration, of practitioners of medicine in Madhya Pradesh, and to make provisions for constitution of the Medical Council for the State and for matters connected therewith. Be it enacted by the Madhya Pradesh Legislature in the Thirty-Eighth; Year of the Republic of India as follows:—
+CHAPTER I—PRELIMINARY ort title 1. (1) This Act may be called the Madhya Pradesh Ayurvigyan Parishad tent and Adhiniyani, 1987.
+(2) It extends to the whole of Madhya Pradesh.
+(3) It shall come into force on such date as’tthe State Government may, by notification, appoint. finitions. 2. In this Act, unless the context otherwise requires,—
+(a) “Council” means the Madhya Pradesh Ayurvigyan Parishad established under section 3;
+(b) “Indian Medical Register” means the register maintained by the Medical Council of India under section. 21 of the Iridian Medical Council Act, 1956 (No. 102 of 1956);
+(c) “Medicine”, means modern scientific medicine in all its branches > and includes surgery and obstetrics, but does not include veteri­ nary medicine and surgery; (dr “recognised medical qualification” means—•
+(i) any of the medical qualifications for the time being, included in the Schedules to the Indian Medical Council Act, 1956 (No. 102 of 1.956);
+(ii) any of the medical qualifications specified in the Schexlule;
+(e) “registered practitioner" means any person enrolled on the Stale Medical Register under the Provisions of this Act; (') “regulation” means a regulation made under section 28;
+(g) “State Medical Register” means a register maintained under Section, IT.
+CHAPTER H- CONSTITUTION OF THE COUNCIL AND APPOINT­ MENT OF REGISTRAR AND OTHER OFFICERS AND SERVANTS. corporate ■ >i 3. (1) The. State Government shall, as soon as may be, establish, by. tate Medical • notification a Medical Council for the State with effect from such date.as ouncil. may be specified therein. ■. •: ' X trupturr ggt Prtra 2 4 cpnc 1990 1441
+(2) The Council shall be a txxly corporate by the name of the Madhya Pradesh Ayurvigyan Parishad and shall have perpetual succession and a common seal with power to acquire and hold property, both movable and immovable, and subject to the provisions of this Act to transfer any property held by it and to contract and do all other things necessary for the purposes of its constitution and may sue and be sued in its corporate name:
+Provided that the council shall not transfer any property held by it by way of sale, mortgage, lease or otherwise or borrow money from any person or agency without the previous permission of the State Government.
+(1) The Council shall consist of the following members, namely Constitution ot Council
+(a) five members elected from amongst themselves by persons enrolled on the State Medical Register;
+(b) five members to be nominated by the State Government as follows —
+(i) one representative of the Indian Medical Association, Madhya Pradesh State Branch out of the panel of five persons to be proposed by the State Branch of the said Association;
+(ii) one member from amongst the member of Medical faculties of the Universities in the State; ' (iii) two members from amongst the Madhya Pradesh Health Services holding class I post out of whom one shall be a lady doctor;
+(iv) a Dean of one of the Government medical colleges in the State;
+(c) Director Medical Services, Madhya Pradesh.
+(2) The Director of Medical Services shall be the President of the Council and the Dean shall be the Vice-President of the Council.
+(3) The name of every person elected or nominated under sub-section (1) shall be published in the Gazette and the members shall enter and shall, for the purposes of their term, be deemed to have entered upon their respective offices with effect from the date df such publication.
+(4) The Vice-President shall perform such duties and exercise such powers of the President as may be assigned to him by the President.
+5. (b) An election under clause Caj of sub-section (1) of Section (4) Mode of shall be conducted by the Council in accordance with such rules as may be Elfection. made by the State Government in this behalf.
+(2) Where any dispute arises regarding any election to the Council, it shall be referred to the State Government in such manner and within such period as may be prescribed and t3ie Sdecisjon of the State Government thereon shall be final and binding (. ( ( (
+
 ## Provision 6
 
 6. No person shall be eligible for election or nomination under ■( Section 4,— (
@@ -43,10 +114,6 @@ Provided that appointments to the posts, the minimum pay of which is j<s. 1820.0
 (5) The Registrar and other employees appointed by the Council under this section shall be deemed to be public servants within the meaning of Section 21 of the Indian Penal Code, 1860 (45 of 1860).
 CHAPTER III—PREPARATION AND MA1NTENANEC OF
 STATE MEDICAL REGISTER
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 11
 

@@ -11,156 +11,35 @@ Original: [[Statutes/central/2011-legal-metrology-national-standards-rules-2011-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 20
+## Provision 2
 
-20. ".—~ 3tR" ~ - (1) 1TUricf; eli ~ ~ ~ R ~ 3t .:J.:J. ~~~' ra~retS:c: qc; ~ g-; 3CFc ~ R ~ ~ dTUfiq; eli ~ {l1H11TIM'ffi=r ~ .:J '".:J.:J -~ 1TUricf; CfiT ~ ~ I .:J { 2} ~ eft{ tR ~ ~ R ra~re6C dlOliCf 3tR" 3Ci1<fi ~T: ".:J".:J ~ CflT ~ fcf;m ~; ~ ~ 3tR" ~ ~ ~ ~ R ~;;:n:rr ~ ~ aT( T *~, ~ ${i" ~ ~ dW" ~ eli ~ * ~~ ~ CfiT lF1trT.~ ~ ~ ~ crrfrnr ~ ~ crtt ~ 3fCrtU fcf;m ~ ~I tS:el R. f <h{OI - ~ ~ ~ ~TT f:;l{lCflI ~ 3Q~1l1H (2) TT" {'--a-( -r-it R l"'+~ ~ ~ eli:mfr.rr fcf;m ~ ~ ~ ~ ~ dTUfiq; ~ ~ ~ .:J.:J.:J ~, ~ ~ ~, m-3fCrtU ~ ~ fcgr ~ ~ 3fCrtU ~ ~ dTUfiq; CflT -c;nITdr ~ ~ I .:J.:J 21 irRT ~ ~ n:rrrr - iITC: m mq ~ ~ ~ ~ ~ n:rrrr m -c;n ~ i11~<h 3tR" '>IhMl1Cfl ~ eli <;I4l"l1Tl eli fi1cmr c);cr-~ll ffiCfiR eli .:J a:rtr 311T11H1C;1eTlIi ~ fcf;m ~I .:J n-~ 3(ii) m
-22. ~ 3ilRIII~q:- (1) cfw~ mqm, f4i<>fjd)ICR CfiT ~ c~("qrcT1 cF m<:r ~ m ~<'I)d)ICR CfiT ~ ~ 3ilR1Q~q Cf'{ClIQJfl 3ft{ fch<'l,d)ICR cF 3iRdll{)~ JliRIII~q cF ~ it 3f~TdliS~4 -..:ric Y.R m ~ ID"U ~ qfu~ Cf1l IIICRlfO'Iifl ~ ~ ~ ~ ~ ~m, ~ ~#I tf;'r ..:> ~~~I m<:r ~ ~ ~ _ (2) ~ ~ ~ CfiT ~ c~("qrcT1 ~.c); CfiT Vcfi ..:> «m ~ 3ilRIII~q ~ ifl'tClIQdfi Ri'flch ~~ 3i;kH~'I'S:~~ iilTC 3ft{ mq ..:> - " 00 '>ICRlfO'Iifl ~ 3ft{ ~ ~ ~ ~lmT, ~ ~ tf;'r 3ff3m:rr ~ ~I .mma=rr,
-23. 6fTC 3ft{ mq cF ~ mcrrcfi't cF J1amiUT ~- (1) ~ ~ ..:> cF 3-lli1=r tR 6fTC 3fR roll cF ~ ~ cF iflI41;:a~Ci, ~, ~, ~, ~, QCi13("qlt\ ~.mt:l~ch'lCfi{OI ~ ~ ~ cF 3("(1{C\I~("a ..:>..:>..:> WIT ~ ~ ~TTMT CfiT I
-(2) ij)~~ ~, 3Q~~A (1) ~ fa~R\SC: mfr <:IT ~ fctIIl<.IT tf;'r m.r ~, ~ ~ ~ ~lmT tT lRft ftq)t <:IT ~ ~T ~ ~, ~~mrn~1
-24. 81 $ifll$4l tR:mtTTf«:r 6fTC 3fR CRTtT cF ~ mcrrcfi't CfiT flq;f 3ft{ ~ *" ~ _ (1) ~ ~ ~rrro am; 3ffi ~ ~ ~ ~ TQG 3fR ~ ~ ~ 3fR 3("(1{t\I~("cn CfiT ~a~Ci ~, iilTC roq J"t~I'flJJl<'lCi <:IT 31(1:(j~~ ~ mq ~ ~ ~ ~ ~ tR tf;'r 7f$ lllq;ln~f.3fTtm" tR ~I
-(2) ~ ~ flq;f 3fR ~ ~ 1N 6fTC 3fR mq cF ~ ~: flJ"tCi1~Q ~I ..:> m
-(3) ?lc~J"tICi ~ f1t;:crt' 3fIUR $CfiI$4l cF ~ ~ tf;'r ~ cF '>I41\51Cic1F ~ ~ ~ w:ITmlmT--~ ~.m trearr.m (~) m 3qfcMl q;)- ~ ~ m CfI{IC!fJf'Im ~ ~ q;)- qCi'1"'("4IR(1 ~ m M ~ ~~ t;l4~"1Ci'1c\; ~ lfl'Cn4Cfi ~ ~, 3fR (~ itTC 3fR "iIT4" A~I'tiJ41 ('!Ci'1GRT ~ 311"",,R(1 ~ ~ CfIT ATCI'1' 3fcn1'Tft; ~ m Cfi{IQfJf'I 3fR ~ m ~ ~ m ~ m ~ ~ 3f(1{~'{'l1l ~ c\; ~ ~ CfI{IQfJf'l1 ~ m
-(4) 1%(if'dJ*lii ~CfIT;nrr~ &I ~ (~"4ri * c\; t;I:l(I"1Ci'1c\; ~ ~ ~ ~m>IT * 1%(if);Ulii * ~ ~CfiIfi'lCfl ATCI'1' 31'Q'tl'RUT ~ &j'CfftIT 1%(if),Wii 3fR ~ 3f(:Hli{Yli ~ ~ 1%(>fHJI~ CfIT ~ ~ ~'tiCflI ~ ;nrr ~ ~ 3fCftlIfu; ~;rrm ~:ffi ¢lclliilCi'1 CfIT ~ ~ ~I * ~ ~ ~ * m
-(5) &I("4cnr:t 3fR 31C~i'"1q,{Cf$I CflI$41 c\; t;I:l(I"1G'{i ~ ~ ~ ~ ~m>IT ~ ~, m ~ ~ m *3Qf~CfI,{ m~~ ~ ~ ~ 3fR ~ lr.mT tR.mt. r{ $CfiI$41 $ ~ ~ 3CI'1'c\i ATCI'1' 3fR ~~ 3fcn1'Tft; q:;tfJft I
-25. 31IRt;I",q ~ ~ 3ffitta:rr 3fR ~ - (1) 1%(>f)"Jlii ij:;r ~ ~ 3fR 3fR ~ ~ ~ 31IRt;I",q 3-fi=lI" ~, 3qfCfI,{ ~m>IT ~ ~ 3rl1Rm· ~ $tt I
-(2) 1%(if)'UlA CfIT ~ 3tIRt;I~q 3fR ~ 3-fi=lI" ~ ~, ~ ~rr 3QfCfI,{ 3fR ~ CfiI~CfI(1: ~ $ 31Ci'1'ti'{ul ~ ~ ~ ~ 3fR ~ ~ ~ ~ 311"4i ~ ~, ~ itTC 3fR i'fTtT JOI~1'tiJ41('!Ci'1m 3f (1{1'{'Ill ~ i'fTtT ~ ~ "lIT ~ GRT 7ff<5<:f ~ 3-fi=lI" ~ ~ lr.mT tR "1Tft CfIt 1
-(3) ~ 3Qf.!lllA (2) ~ f.!IRlcsc 3f(1'<1'{'14 'fiaI6crl GRT ~ ~r "1Tft;:r fcf;Q" ~ mr~~~~tmmr'ti~fA, ~ ~~, ~~, ~ ~.m ~rr 3QfCfI't 3fR c\; ~ ~ $ ~ q;)- 'fiCflfi'l(1 CR" 'ti;fJIJf'l1 ~ ~ ~
-(4) ~ ~ ~m>IT, ~ lfl'Cn4Cfi ~, ~ ~ $ ~.tIlRSI~q, ~ ~ q;)- itTC 3fR "iIT4" A~I 'tit?A ('!Ci'1~ Rl q:;1~ ~rr $ 3fG"ffift 31Ci'1'tiu{ I ~ ~ ~ 311"4i 3fR ~ ~ 3fR ~ i'fTtT $ ~ 3Q4Cf(1 31(1:{j¢t!4 ~ c\; ~ a ~ ~ a ~ ~r 3fCI'1"fUq:;- $ CfiIfi'lCfl ~ tR CfI{1QJill
-(5) ~ 3t1R\«;f'f\ql 3ftt ~ ~ ~ ~;rr.; ~ ~ ~l 'm 00 ~ JrTif ~ lIT 3i(1:ti~4 i1lC 3ftt rotr ~ Gm fllJ"tlCijaffr(1" ~ mm· ~ 3fTtm" til 't1t{l ~ ~m;rr Gm tilJ"ti.f..a,~ 3ftt ~ ~ ~l 'm mt JiJiit Cfl)' ~4(1CfiIft:lCfi, ~..., ~ 3ft ~TT ~ ~ ~ qh:r crtU ~ ~ iirt ~ Cfltat)'1
-(6) q~ J"t (5) ~ Jra..r.,nR" ~;rr.; ~r ~ mt ~ ~ t,.ij(' J"t ~ ~~~~~~I ~4 ~T, fttn4Cfi 3ftt CfiI:QCfiIf! ~
-26. ~T ~ - '~T IJ"tTci1Cfi' 4'a" ~ ~ ifTC lIT rotr ~ W ~ ~ ~ at ~ faJl4Cfi ~ ~ tic-4lQif ~ ~ cl;~4 fI~CfiH 00 lIT ~ ~ ~ lIT Fcl~rn(1 ~ ~ ~I
-27. ~C'1"j4Cfi ~ - '~C'114Cfi ~' 4'a" ~ m;:rq; ifTC lIT rotr ~ W ~ * * ~ ~ ~ ~ at ~ CfiI:QCfiIf! ~ flc-4lQif mcfiR 3ft1CIT ~ mcfiR 00 lIT ~ ~ ~ lIT FclfOOlf$i('1 ~ ~ ~I 28 CfiI:QCfiIf! ~ - 'CfiI:QCfiIf! 4'a" ~ m;:rq; i1lC lIT rotr CfiT W ~ ~ ~ ~ ~1~4 * JiIR«;f=t\Q.~T m;:rq; lIT ~ ~ Jim~Cf(1 ~ ~ i1lC lIT IJ"tTtr fI("'4IQif ~ ~ ~ mcfiR m ~ fI{CfiI{ 00 lIT ~ f.mt<:r ~ lIT Fcl~rn(1 ~ ~ ~I
-29. ~ ~ C:Cfifll<'l 00 ~ ~ * ~ - aif (icfi f* cl;...~. 4 mcfiR mT JfG=<Tm FclPrlR6C if q;-t. ?lC4IJ"tIC1i3tR ~ ~r. ~c:fIRJCfi om CfiI:QCfiI:flRr.iicf> 3ftt am(=JT ~ ffiC'114Cfi om CfiI:QCfiIf! m;:rq; ~ mcfiR cf;'r ~..., ~ C:Cfitili'i
-30. ~ ~ ~r. fac:fl4Cfi 3ftt Cfil:QCfiI:fl m;:rq; m ~ - (1) cl;...t.111 mcfiR 00 mt ~ til ~ C$ -&Cfi' ~. ~ ~r. ffirllllCfi 3ftt CfiI:QCfiI:fl m ~ ~. at ~ ~ «;f4)"'if ~ ~ ~ mcfiR 00 ~ ~, cl; ~ ~T ~ ~~ ~ cf;'r ~I THE GAZEITE OF INDIA: EXTRAORDINARY PARTli---SEC 3(ii)l * ~
-(2) ~ ~;qrq fchm;:r:fl~lii m ~irifI~ ~ Gm ~ tA4l\ilii fa~RlI:e ~ ~ ~m;rr a.fr ~ ~r, ~('ftllCfi Jftt Cfil'4Cfilfl ~ * ~ ~* 31'l'Cn<lCfi" ~. ~r ~ ~ 'f(iIT F( { tR";qrq fctmir ~ 'f(iIT ~~*~m~1
-(3) 3l'm=r fl'(CfiI{ ~ ~ ~ eCfitil<>l a.fr ~ 29 ~RlSe ~ ~;aqletrl * ~ ~ ~r, Jftt m ~ ~('ft lICfi CfiI~CfiIf'i d1Tifcifi I
-31. ~r, ~cfllICfi 3fk CfiI~Cfilfl ~ fk41qii ~ ~* ~ 3fk tfrt _ ~ ~r d1Tifcifi ~ ~ ~ 'f(iIT ID'U. ~ ~ cfu:r Cftt .~~. $ ~ ~ tR" ti('":qlfq(i 3fk ~JOIIfU1("~1 ~I
-(2) ~ ~(1"i4Cfi ~ CfiT ~r ~ ~ 'f(iIT* ID'U ~ ~ ~ ~ ct ~ Jir(i{IC'i -err flJOIfi)("I ~r ~ cf,'r ~ ti('":qlfQ("I ~I ~ ~
-(3) ~ CfiI~Cfilfl d1Tifcifi CfiT ~ 'f(iIT:m;R- ~ ~ $ ID'U ~ ~(114Cfi ~ m ~ t, Qq; ri ~~ ct- 31r("l{IR tR";HJOIfu("l"ft(1"I<{Cfi ~ ~ R.:> ffi>1iiT ti,:z:ufq("l ~ I ~
-32. ~r ft\1')jllCfi 3tR CfiI~Cfir:ft ~ CfiT ~ - ~,~f~, ~ ~ ftcfl4Cfi d1Tifcifi 3tR ~ CfiI~Cfilfl ~,:n:r ~ tR".fclTm- ~ ~ m:rcr ~ ~ ~ ~ nm iJTm ~, ~ ("I"Cti * ~ ~ l ~tJT~ 'f(iIT GRT ~ m:r:z:r tR" \iI1tr ~ mr ~lcJ; ~&I..c..ti ~I ~ ~ Jttt ~ ~ (~ ~) ~,
-33. ~ 3ft{ c1l1i{fITIllT - (1) iif1C 1988 ( ~ ~ ~ ~mo 3CFrf ~ ~ mIT ~) em ~ mr fa'l'tTftrrf<li-<rr ~rlf ttl ~ ~ ~ <fiT fa'l1hrl~fB(1tR )l}ffif ~ $IT:_ (Cfi) 3CFrf ~ <fiT ~ ~ m ~ 3ftt)a;;;it ~ ~ m ~ ~ <fiT ffiq- fiifimdJ<IT m~~~;.m., (~) 3Cfn ~.m.ft<rr ft:{i, ~ m q }"( ~ ~, fin~. ~ m 3("c'HMril('"q; m * ~ ~ * ~ ~~ (dT) 3Cfn ~ m! ~ JrC:rm.T ~TTfi.(:r, ~ m <i.s; JftfCIT ('ET) ~.apr~rt ~ ~~ ~ ~~.. ~fin~, GfTt:<r(=IT, ~, ~'Rr\Rf. ~ntFri cts ~ m q;14al~ lIT 3tmi -.., 3tR W ~ ~, ~ Cf)1~al~ m ~ 3ftrcff ~ fcI:;"(.r aT ~ ~I ~ 3tR mt ~ ~~, ~ m ~ ~ ~ ~ ar ~ ~ 3'frf fitm:IT ~ fcI&fiJs(i ~ ~ mrr I rr
-(2) ~ ~ ~ '$ ~ 3fr ~ dTm m cf;T ~ ~ q:iI~ m fcf;cr ~ '$ fm! (ikq~(i <IT q?f <if ~ '¥, ~ ~. ~ crltFl!WlJi~. ~ m 311U1 fc\';m f~. iflc 3fit;mtT '$ fclWl.m(=lIJIT, c~1i5lnm 3ffi 31141(iCfi' cf;T 3iil ~ft!?f, {WH{,ICf){OI, .:> cm:uT GTm:m ~, ~"iRr,.3:fCftI'RUT, 3i11A1C\iI, 3'frf fitm:IT $ ~ aRt, fa'm d1m *" ~ ~ ~ ~ f<!pm mrr~. ~ 3'frf ~ '$ ~ ~ <=IT ~ ~ 3tR:nft V<fiR ~ ~, 1fIiIl <t ~ lit<mT '$~~ 34"ii'tit '$ ~ aRt fcf;cr, f?;Q" maT fcm! mr ~ I
-(3) ~ ~ '$ 3"4iitr. <:(lll~~ ~ ~ -:U-f ~ ~ q:;)- ~ mr ~ m ~ <IT ~ ~ '$ ~ tR ~ ifIC ~ cf;T fclfa1J(I(iIJIT, 3i141(=1Cfil, *" ~ c~1(_;lnm, 1A'{H1(1Cf)cllJIT cf;T firl ~~. #7lf<;fiCf){OI 3Cfif lit<mT '$ ~ ~ .:> mr ~ ~ tR '{ tlT ~ ~"iITC ~ ~ tR ~ ~.3fV.;)RRUT it. 3fiI.: C >:ITf ~:{f3I:t{'ICf),{ol tR ~ ~I
-(4) ~ ~ '$ ~ H 3'frf lit<mT '$ ~ ~.-4141<>14 it ~ ~~fcIlU"<l1 ~ ~ cr4141614 it ~ m ~ ~ ~ 1fIiIl <t ~ fcltR\Ci ~ ~ mr tITI *" ~ ~ ~~
-(5) ~ 3Cfif ~ <:IT ~ ffiCfiT{ ~ cf;T ~ Cfil$ *" ~ ~ 3flfR;r ~ 3<tCfiT ~ ~ ~ lit<mT '$ ~ cf;T ~ ~ ~I ~~ (~12 ~) ~~3ft{~~ m<:r." ~ (~: 1.,"JOl(1N ~ ~ ~ - '8lHctN q;lur ~ ~ rad) ~ ~ 1~M c\; if ~!?rgm c\; tm flJOlt1(\f q;)ur;:;IT qftfQ q;t:mq ~ ftym c\; iR ~;R-~~~I
-2. ao:r q;)ur ~ ~ ao:r q;)ur cfi'r ~ fe~Bll,,", ~I (~: sr) f"~\1Bll,,", ~ ao:r CflTar ~ * * ~ ;:;IT ~ ~ ~.:<:r;R- ~M~ tR ~ <t ~;;r q;t 'Cf<Jl' cfi'r tmct ~ * * w.r ~ ~ ~ iR1iR CfiTCCTI ~I ~~ (~13~ C21C"tfrrt ~ ~ ~ qcftq; .:) 3lm I (~: rrr') em- ~ ~ em- met q;r ~ ~ ~ vq; ~ ~I
-2. ~~~-~~~ e;:r~~1 (1TcftcJ;: rrr') ma e;:r ~ ~ ~ q;r ~ ~ ~ ~ vq; ~ ~I
-3. ~ ~ ~-~ ~ ~ ~ ~I (-c;rcfrcn: Hz) lHz= l/1s. rad/s) ~ ~ ~ ~ ~ ~ q;r, ~ ~ ~ ~ tR tp ~ ~, ~ em- ~
-5. q;)on"" (=CRUT ~ ~-iif')unll (=CRUT ~ ~ ~ ~ ~I (1TcftcJ;: rad/s') ~ ~ ern- ~ ~ ~ ~ ¥ ~ q;r, ~ ~ ~ ~ tR ~J Cfi)uft:CkCl\(OI ~, ~ QCf'+qktHCf' ~ JlffitHl<Ff tR ~ CR ~ ~ tR ~ ~ m:cr.r "(J'Cfi" nq; tprcfr ~ I
-6. ~ 3ftl tm <tit ~ - ~ 3ftl tm <tit ~ ~ ~ ~ ~I (~: m/s or rns") ~ t;ffit ~ ~ JlffitHl<Ff ~ q;r tm(~) ~ ~ Q++qktHCfi ~ ~ CR ~ ~ ~ tn~"(J'Cfi" ~ R' trcfi ~ ~ ~J
-7. ~ <tit ~---TCRUT <tit ~ ~ ~ cf.,t ~ MI ( 1Tcftq;: m/s or ms") ClJfftd ~ ~ ~ ~ CllffiJOlIO'i ~ q;r (=CRUT ~ ~ QCf'+qktHCf' qRq~<Ff JlffiAIO'i R' ~ CR ~ ~ ~ tn'il'R "(J'Cfi" ~ R' "(J'Cfi" ~ t;ffit ~ <tit ~ tR 3ftr.fr ~ ita(ifC'fl ~ I
-8. El.~rfI~ ~ <tit ~ - El.0\rfI~ ~ <tit ~ ~ <tit aB ~ ~I (11cfIcf;: - ) ~ <tit tm ~ "(J'Cfi" ~ ~ ~ ~ <tit 'iu\cr1"i~ ~ ~ ~ "(J'Cfi" ~
-9. c=Wr ~ ~ ~-c=Wr ~ ~ ~ ~ ~ aB ~ "(J'Cfi" ~I (~: mol) ~ <tit tm ~ "(J'Cfi" QCf'Cloff mf;,(ol ~ ~ ~ ~ ~ ~ ~ ~ cfi'r ~TT # "(J'Cfi" RR:t ~ iRTiR ~ # mt ~ ~I
-10. ~r ~ ~ ~~J~iH(11 ~ ~ - t.TCfinr ~ ~ ~~CllhHdl ~ ~ 3ft RR:t ~ tm ~ Qq ~I (~: m-) ~ <tit tm ~ "(J'Cfi" ~ ~r ~ ~ E~CllhH(11 ~ ~tf4i) ~ ~ ~ 31qc\(1<FfICfi~ J4'Jt.<:rir # Qq RR:t ~ I ~: 1 - ~ ~ q:;)- \\ ~ ~ " m "SI4)CC, " 3ft ~ ~ ~I ~: 2- ~ aB ~ mol ~ ~ ctidr ~ ~ ~ ~ tfr m1r ~·f?cdl~:q~cCtlflT ~ ~I ~. ~ ~ 3<fC=f ~ CfiT t;nWr fc);m ~ ~ ~ 1% ~ cttrr mr ~~ ~ <1f ~fttclllhHctT tl 31TC1T-2 4i.~Ch ~ ~ c.<;")'GiTj ~v"fllv
-1. ~ 3th" ?\C4JOfI01 ~ ctrr ~ - ~ 3th" ?\C4JOfI01 ~ ctrr ~ ~(>jhJlJOf ~ tTcif ~ ~1. (.~: kg/m or Kgm- ) ~ tTcif ~ ~(>j)'UIJOf ~ ~ cn=c=r CfiT ~ ~ QtiCflI ~ ~ ~ .;) ~(>j)dJIJOf ~ 3th" q~JOflol lTcfl tTcif ~ ~,
-2. tii?ioT ctrr ~ - tii?ioT ~ ~ ~MtlJIJOf ~ m:r ~ ~I (~: kg/m or Kgm- ) ctrr ~(>f)dJIJOf ~ tTcif ~ ~ ~ ~ t:ffi;r tiltr¢lctl ~ ~ ~ f?; m:r ~ ~ 3th" dTQ" ~ Q01Cfil ~ lTcfl ?\c4JOfI01 lTcfl ~(>j)dJlffi ~I
-3. f(>j" ~ ~--iI<'f ~ ~ ~ ~ I ( ~: N) d" a ~ ~ (_ff; f(>j" ~ ~ lTcfl ~M JOf ~ c4JOf 101 q:;)- lTcfl ~ -.;ffi't en)- ~ 1 N = 1 kg. 1m/s ( 1Tcftcf;: Nm) " m-u " " irr ~ ~ trtT ~, ~ 3ITt ¢\c4JOfIcrt qftm:Jur Cfit ~ ~, ~ HktCl(i .;) m = lTcfl ~ ~ ~ tit Cfit ~ ~I 1 N.m m.kg.s-* ~ RocqOl - f(>j" ~ 3iTtTOT ctrr ~ ~ (j) JT ~ fti.mtT ~ ~ ~ " " Nm ~I trr.nt
-5. ~ ~ ~ - ~ ~ ~ qlf<fiC4 I (~: Pa) QIf<fiC4 (_ff; ~ ~ ~ lTcfl qat ~ ~ tiffict C4 ~ tit ~ q"{ 3'ti" ~ tit Cfi(>f lTcfl ~ " f(>j" ST<>RlT ~ I 1 Pa = 1 N/m.;) or 1 N.m·2 'WT n-~ 3(ii)
-6. c=rrr;; flIA~ c:fi)- ~ - c:r.;.:r flIAt;Q c:fi)- ~ ~ ql'f4if;(if ~ I ( ~: MPa or M N/m2) c=rrr;; flfAt;Q ~ flal-.:.'ij cn>r ~ ~ ~ ~ ~ fllAlrif fii'llftr ,em.:» CfijC tR ~ f*v ~ tR ~ ~ fjf; ~~. 3fCij'll~ em- J{N ~ ~ 3fl'iT ~ ~ tR ~ ~ ~I
-7. ~ tlf'li1(1T c:fi)- ~~ tlf'li1(1T c:fi)- ~ QlfCfI(if ~ ~I (~: Pa.S) qJf(fiC"l ~ ~ ~ ~ c:fi)- ~ tlf'li1(1T ~ ~ ~ ~ ~ c:fi)- flAC'lC"I ~ q't ~ dlfc!l~ft.t '"QCfi ~ ~ Arran Grn: 3fCfriii em ~ Cfi«ft ~, ~& ~ flAliirrct~, ~ "QCfi ~ c:fi)- ~ q't ~, ~ l!Cf; ~ ~-qfc!I- ~q,os $ ~ ~ ~ ~I = 1 Pa. s 1 Pa.1 m 1m/s
-8. tli:dlfc!lq:; tlf'li1(1T cf;'r ~<ltII~-~I"alfc!lCfi t~ c:fi)- ~ cnt ~ -qfc!I-~ Wftl (1Tcftq;: m /s or m.s- ) cnt ~ -qfc!I- ~ ~ ~ ~ <fir ~1i:dlfc!lCfjt~ ~ QfI*' ~ .:» rn t~ "QCfi QlfCfIC"l ~ ~ 3fR ~ tTci ~ ~<>dttlIA tl = 1 m 1 Pa.1s 15" 1kg/m3 g. ~ ( c:nq cf;)" ~Ch~ - ~ ~ <fir ~ ~ -qfc!I- ~ Wftl (1Tcftq;: N/m), *" ~ ~ ~ ~~~ ~. f1nt>~(i61TCi ~ ~ l!Cf; ~ ~ cn>r &m:m ~, em:m ~ ~ ~ M~,~ ~ "QCfi ~ ~ q't q~' ~ ~~. ~ t, 3fiit7r <fi{Cft ~ I * m ~ *
-10. ChTt, ~ 3fR ~ Q~Alol <fir ~ - ~, CflT<t. ~ror cfi"r ~ ¥ ~I (1Tcftq;: J) m t em ~ VCfi;::lIP1 rnr fci;.qr dR:IT ~;;;IT JfCijIAmal ~. Grn: c:fi) = ~rr ~ lJq; ~ <f;)' ~ (i'i,ji' m>m=rr tl 1J 1N.1m.
-11. t~, ~\%<Ol ~ JtR ~ ~ ~ _ ~rfctc;, ~~~Ol ~ 3fR~<fir~~~I(~:W) THE GAZElTE OF INDIA: EXTRAORDINARY PARTII-SEC. ~ ~ cfi'r l}lfr- ~ ~ ~ ~ ~ ~ VCf; ¥ ~~ QCfl~41("J'iCfl <i7r~~M~1 = 1 W 1 J/1s.
-12. ~ ~ cfi'r ~ - ~ ~ ct'r ~ u;r ~ ~ ~ ~I (~: m /s or m.s- ) rr u;r ~ ~ ~ lrcJ; urr ~ cF QCfl~qkfHCfl ~ CflT ~ ~ q:;re- ~ lrcJ; ~ ~ gcU~(1 ~ ~I ..:I
-13. ?\c:Q4Hlcrf) ~ cfi'r ~ - ?lc:Q4Hlcrfi ~ ~ ~ ~<'iIClJI4H ~ ~ ~I (~: kg/s or kg.s- ) cF ~<'iIClJlfH ~ ~ ~ ?\c:Q4Hlrt ~ ~ ~ ~<'iIClJlfH VCf; ~4ktACfl ~ ~ ~ rr ~ mr M q:;re- trcfi ~ ~ ~Cfl~rl ~1.
-14. ~ ~ ct'r ~- ~ 3m«iai ct'r ~ urr ~ ~ ~<'iIfI.ll4H ~I (~: m /kg) u;r ~ ~ ~(q1dJlfH ~ ~ ~ tfh;:r CflT ~ 3mtctrt" ~ urr ~ 3fk Q'8CfiI ~ ~ ?lc:QfHlrt lrcJ; ~(q~dJlfH ~I 3ITdT 3 ~ ~ ~ c:Q,4cr::rt ~ ..:I
-1. Q~Ic(j cf;'t ~ Q~I41 cf;'t ~ ~ ~ ~fM:trt ~I (~: J/K) ac~;r ~ ~~Vf ~ Cfl)- 'tT<J;" ~ ~ ~ iRTiR" ~ q;)- ~ ~ ~ cF ~ ~ ~ Q"'~ltft ~ ~ Cfl)- ~ ~ ~ ~ ~ ~fM:trt c=rrq ~ (114fHI01 q( ~ ~, ~ ~ ~ ~ ~ ~ 3101HfifHo~:a ..:I..:I q~CjArt;;; ~I
-2. ~ Q~) cf;'t ~ - ~ Q"'~) ct'r ~ ~ gklfcti<'t)ClJIJOI ~fM:tGf ~I ~: JI (kg.K). ~ ~ ~(q)CIJlfH ~fM:tCl"l Vc:Ii fcti(q)dJlJOI cF ~ ?\c:QJOIICii~ ~ Q.,.~hfl ~ ~ lrcJ; ~fM:trt q( C'lClII(1H (1lqCllklCfi (1lqShfH q( Vc:Ii ac;r ~ "-ifmR ~ ~ CR(fr ~ ~ ctir ~ ~ ~ ~ 3101HfiJOlofl:a ..:I..:I q~CjA01;;; ~I 3..~ UTfu:rr ~ ~ - ~ UTfurr cf;'t ~ ac;r t;ffit cl1fM:trt ~ I " (~:J/K). ~ ~ ~PCICii ~ ~ CR=n ~ ~ UTfu:rr ~, ~ ~:;rnr ~ ~ -~' iRT'iR" 3iQ1T ~ d=IT:iIT ~ (11q fli fHCfi (11qSflJOl CfiT ~ ~PCICii (iCfi iIGT ~ ~I ~~~~¥~
-4. ~~~~ __ ~('I)";liJ"i ~PCIcrr ~I ~: JI (kg.K) ~~ ~ 1%('I)".lIJOl chPCICii l.TCf; ~ Cf'f~(i f:*l1tiCfiI ~c4AlCii ~ 1%(ij)d.lIA ~~, ~ ~ ~~, ~ ¥ iTUiR" 3iQ1T ~ d=IT:iIT ~ ~ ~ (1lqSflA CfiT ~ chPCICii (iCfi ifGT ~ ~I . 5. fl_f(1 3iQ1T ~ ~- fl_f(1 ~ ~ ~, ~ ~ 1%('!)".lIA ~I(~: J/kg) * ~ 1%<'!)"JIA ~ *~ fcl:;('I1dJlJOl qna8Cii ~, ~ ('1lqJOllrt tJt iQ:IT ~CiiJOl CfiT ~ ~ ~I ¥ ~
-6. ~ ~ ~ ~- ~ ~ ~ ~. 1%('I)".l11l"i ~I ( ~: J/kg) CffiJ ~ ~ ~ ~ ~ ~ fcl:;c>i1'IJIJO~f fcl:;('IhJlJOl ~ ~ CfiT M ~ ~ ~ ~ ~ ~ lfi(1nCfi ~ ~I
-7. ~ ~1('ICfi(1r ~ ~ - 3i"tQ:IT iJi(i1Cfi(11 ~ ~, arc ~ ~ chRZart ~I trc=frcf;: WI (m.K)J arc ~ ~ chPCICii ~ ~ QfC=r ~ ~ iJi<>tCfictl ~, ~ ~RZaCl'i ~ cJ 3IQilfllfHCfi ctlqAlCii.3r.TR" ~ till"ilrct'( tiJOlct<'ii, ~ ~ ~ q;r ~ ~ em ~ ~ m ~ q;r ~~'(Ol ~ 3(=qrcii ~ ~I = 1 W/m.K 1W/m2 1K11m *'" ~ ¥ ~
-8. ~ ~ ~ ~ - ~ 'ElCii(=q u;:r ~ ~I (trc=frcf;: J/m ) ~ ~ u;:r ~ ~ 'C,rq; u;:r ~ qnAIOi ~ ~ ~c'4OHICii ~ ¥ ~ ~ CfiT ~ 'ElCii(=q ~, f\;1ticfll ~ fcl:;{ I ~ 'C,rq; I * *'" ~ -arc ~ crat ~ ~I (~: W/m2) THE GAZEITE OF INDIA: EXTRAORDINARY
-PARTII--wRlct.,~ ~, crat~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ at ~ ~ Cfif faPct;'(Uj CRCiT ~I 3UdT 4 ~ 3ftt .:.:.:I
-1. ~ ~ ~ 3ftt ~ ~ ~ ~ - ~ ~ ~ 3ftt ~ ~ ~ ~~~I (~:C). mr ~ ~ ~ ".:I ~~I 1 C = 1 A1s
-2. ~ ~ ~ ~ ~ _ ~ ~ ~ ~ ~ ~ gfct ~ ~ ~ I ('W'Cfrq;: C/m ) m ~ W ~ ~ ".:I ~ ~ ~ ~ m; ~ ~ Cfif ~ 3ftt R;)tfCfi'( ~ 'QCt; ~ 0'"1
-3. ~ rt(>fCftf ~ ~ ~ _ ~ ~ ~ ~ ~ ~ gfct crat~ Wftl (~: ~~crat~~~~~~~~~~~ ".:I cm>t tfAI01"rt'H ~, f.!tcno ~ ~ ~ 11fct crat~ atr ~ 'QCli Cf)(> MJ ~iRTiR~ ~~~M~I "
-4. ~ <r.ml, ~ fcmq 3ftt ~ ~ ifi'r ~ ~ _ ~ BifTq, ~ fcmq 3ftt ~ * ~ ern-. ~ ~ cffi;c ~I (~: * V). um ~ ~ ~ ~ ~ ~ cl; iInr*cl; ~ Cfit ~ ~ ~, ~ ~ ~3IT ~ tit:r tTfcf:c; ~ ~ ctTC iR'Tif{ ~ I 1V=1W/1A. m ~ ~ ~- ~ m ~ ~ ~ . ~ cffi;c gfct ~ ~I( ~: VIm) m ~ ~ ~ ~~ ~ cffi;c ~ ~ ~ Cffii R ~ ~ ~.~ ~ 'R.: ' I QCt; ~ CfiT ern- 3f4rrt Cfi«fr ~I.:I " 1V= 1 N 1m 1C . ~~~~-~~~~~~J (~:O) * ~ * ~ ~. (C*f;OSCR't) ~3IT ifitT. ~ ~ • ~ ~ ~ ~3IT ifitT trq; atR ~ ~ ~ trq; Qfi44{ ~ tlT t. ~ ~cU1tC1 ~ Cf;crsCR{ ~ FchlC1C!I~CfI il(i:f CfIT.3fftm" if ~I = '" 1 0 1 V 11A. iJl<'ICfI("CI ~ ~ - iJl<'ICf;("C! ~ ~ fi'>jJ:)rff ~ (~: S) t fi"iArtI ~ ~ CfIT iJl(>ICfI("CI ~ffCf;1 t;ffitUtr trq; 3fl:r ~J. = = 1 S 1 0. 1 n tnftc:r ~ ~ - trrfu:r ~ ~ tRs ~I (~: F) * ~ * t ~ tRs ~:HElrtCfl ifitT ~ ~ tnfu:rr trcJi ~ m t Fcroc=r m;;t tR ~ trq; cffi;G CfIT ~ 3("qr:ti ~ .;) 1 F = 1C 11V ~~frn<:rr ~ ~ - ~~ ~ ~ ~ ~ RTct ~I (~: F/m). t ~ ~ ~;;.1R:t lhl AA.<rR ~ ~fr<;rru trcJi;;.1R:t ~ ~ CI'fCofr ~ am-fffAlrtl....(H ~ ~ ~ cnt;;.1R:t ahr tR trcJi tRs ~ urfu:rr tl !){Cf;,C! ~ ~ - !){CfI,C! ~ ~ ~ ~I (~: H) t ~ ~ ~ ~ qfttrtr CfIT ~ !)(Cf;("CI trcJi Q.P:fl4{ ~ ~ ~ * * ~ ~ fcro<:r um trcJi ~q"fACfI ~ llCfl cffi;c CfIT fcRm CI'@ii if<'f .;).;) ttm ~ tl 1 H = 1V.1s 1A iJklCf;~fr<;rru cf;)' ~- iJklCfI~~ cf;)' ~ ~ ~;;.1R:t ~I .;).;) (~: HIm) t ~ ~ ~;;.1R:t ~ lhl ~ ~ ~fi<'I(:rr trcJi cnT ~ ahq;c;r ;;> ~ 'HfAC1(>1 ~ftc Cf;OsCfc{ ~ trcJi ~ ~ ~ ~ fi'tn ~, ~'H4i'I ~ a-I JfR ~ llCfl ~ cf;)' ~ llCfl ~ CfIT ~ (Cf;("CI m iJkl41lll ~ iJkl4i'lli Q'(Cf;("CI ~ cf;)' ~- iJkl4i'lli ~ ~ m.;).;).;) iJ,kl4i'lli Q'(CfI("CI CfIT ~ chR' ~I (~: Wb) chR ~ t ~ ~ ~ ~:nT i1k14i'1l Lt(>lCffl qfttrtr ~ ~ tR ~ .;).;) trcJi ~ ~ QCfI~qkfACfI ~ 4"«" 'EICJ CfI"{ ~rr<T CfI"{ ~ ~ ot ~ ~ ~ cffi;c CfIT fcro<; ~ if<'I' ~ q;t I .;) = 1 Wb 1 V.1s PART II-S
-13. =ctRlifil;q ~ lftt =ctRlifil;q ~ trOi(=q ~ ~ __ =ctRlifil;q ~ l ~ ~ ~ =~ctRi4i"r;q- ~ 'Ef,ifc=q ~ ~ ~ ~I (~: T) ~ ~ (ICfl~qkfliCf; =ctRi4?J4 ~ ~ ~ TJCfi cr.rt ~ 4?J" ~ ~ ffi:rfiT l\tT ~ ~ ~ ~ 1:ff ~ ~ 1:ff ~ SV tTcfl chrt =~cRt i4lJ;q ~ 3("4;;;;:' Cfl'tffi ~ 1 . m =~ctRl4?J4 ahr ~-t 4i"r" ~ - 't~lRl4il;q m-t 4i"r' ~ Q~q;q< QfclJ·i'lct tmftr (~: Nm or Am-) • m ~ ~ ~ ~ QffiJO{je:~ ~ 'Q'~q;q{ = ~ ctRl4lJ4 i1~('fICfjHRl~os~ ~fl4?J" qft-fu tTcfl ~ 4i"r" ~, ~ ~ tR "lJ'Cf; Q~q;q{ ~rfcf'.o 4?J" trm ~ ~ 3,qlnrr ~ ~ ~ tTcfl ~ ~ ~ <frU ~ GRT ~ ° tw Jffi=IT ~t> ~ iTldI l,;q dl) ('jICfll{ ~ ~ CflTrl CflT ~ ~ Jftt qgt Rl~OS{ CflT 3J1ff 3ft ~ ~I
-15. tmT ~ 4?J" ~ - tlRT t:J'iTj'(=q 4?J" ~ Q~q;qt ~ cr.rt ~ ~,. lIf:q;q{ ~ CfdT ~ ~ ~&lq;1{ ~ ~ emr ua:rc=q t, ~ ~ Qfl:q;q~ f!EliTleir 4i"r" emr TJCfi tm ~ ~ f!flieit"4 ~ 4i"r" ~ ~ ~ ~ ~, ('j,JOOiSlICfllI\{tT R tmT ~ ~ 4i"r" ~rr ~, Qq;~qkfliq; Qa,~C1' ~~r 3lm 5 ~:c"':4il~ fafi\;,(ul ~ ~r ~ ~ Clf("4cr=;;f ~ ~ ~ ~
-1. ~f4i~or ~ 4?J" ~ - ~fcHor cfurc:rr 4?J" ~, crrc ~ fe~~;qo; ~ (~:W/sr). crrc ~ fe~~;qiTl ~ W(1fif~ 4?J" ~f4i~Of ~ ~ ~ l:_Tq; RH3<lliTl" ~ uvr Cfitur tR 'Qq;~qkfliq; ftffi" ~ l:_Tq; CfTC filf4i:{or ~ 3,f!r:;)ei ~r . Fch'( fUlct ~ ~ 4i"r' ~ - Fch'(fUlei ~ me;; 4i"r" ~ CfTC ~ ad~Ji1c~tmftl (~: C1TC~ cnT ~ ~ QTC fa1'4;,(OI tfMCRr ID'U 3(,"qCi"Tf 1'4;,(0101 ~, ~ ~ q;rt ~ ~ ~ QCfl't'\ql('"<HCfl~ ~ fa("l~Ci 3fCfd'1l ~ ~rc;;'6I'("I ~, tR 3(,"qCi"Tf ~ ~I 3'tR (1) 3fT ~ em: ~ cnT ~
-3. faf4i,(ol ~ ~ - faf;;,(OI ~ ~ feH~~01 ~I (~: W/m.sr) em: ~ crir ~ me; R~B~Ci ~ CflT faf4i,(ol ~ ~ ~ ~ ~ ~ ~ crir ~ ~ ~ em: R~B~Ci QCfi faf4i,(ol ~ ~I
-4. \i4)ffiA~CiI ~ ~- \i4)ffiA<t("l'· ~ ~ 4;o-g(>l ~ crir ~ ~ (~: cd/m2) <ho-g(>ll ~ q;rt ~ ~ QCfi crir ~ ~ tllHCi(>l ~ tR ~ ~ m ~ m c;j(>lAlICflI'(,,":ziIffiA~ctl ~ ~'ffcfi),,"~~ffiACi cfrn<:rr nr tIT c;j(>IAll CflF( '{i\'q" ~ ~ <hCig1_(>II I
-5. \T4~ffiA~ ~ ~ ~-,,"~~f2lA~ ~ ~ ~ QCfi ~ ~I (~:Im) ~ ~,,"~~mA~ ~ ~ ~ ~ feU~~01 ~ V<fi ElCi1Cf011) ~ ~ ..:> 4;o-g(>l J:ziIffiA~CiI CI'l'"R ~ fila:c;;mct ~ 36fiG)ct ~ ~I = 1 1m 1 cd. 1 sr
-6. c;jc!'lfC'a ~ ~ ~ - l)OIc!'IfG:1 ~ ~ ~ ~ ~I (~: Ix) ~ ~ ~ CI'l'"R r,rcftqo; CJl(>lCf'ff ~ 3(,"qlRct r,rcftqo; ~ ~ QCfi crir ..:> tIT ~ ~ ~ ~ tR ~ faCif):ct I = 1 Ix 1 Iml 1m ~6 3f1~01Cfllfi faf;,(OI ~ ~ C4("\iCi"Tf ~ ..:>
-1. 'fffsF;~("I1 (tB<rr 'fffsF;~ctl) ~ ~ - 'fffsF;~ctl (f;--Rt tB<rr ~ m) ~ ~~~(~:Bq) ~ ~ ~ ~ mt=r ~ ~ 'fffsF;~CiI ~ ~ QCfi ~ ~ QCfi Cfl«fr 't'\qkCi,(ol <IT ~ 'ffShIHOI lffi ~I " 1 8q = 1/1.s 24 THE GAZETIE OF INDIA: EXTRAORDINARY
-2. ~ftfit ~ ~ ~- ~ftfit:T ~ ~ ~ d} ~ JIt Jq; ~ ~ f;c;i1dJltIi ~ 'fItliC"l~ ~I (Q(frq;-: Gy) ~ d} Fcfilfr Jq; f;~hJIIH ~ ~ ~ 3rCnrcf ~ ~ ~ftfit ~ M ~ ~ ¥ ~ ~ JiI4ifCflI:f! ~f;{Or ~ Jq; ~rfcfi; ~ill~C"I ~ ~ ~, t = 1 Gy 1 J/1 kg 3tm 7 I1ffitct; ~'fII;qif 3fk J1101~Cfi.JitRl4il ~ ~ C4("4ril ~ ~
-1. ~ ~ tI'fniIT *t:tHCF¢IC"I*Jt ~- ~ cf;'r ~ cf;'r 'fI1~("I1 cf;'r ~ tI'f)c;:r ~ u;:r ~ ~I (Q(frq;-: mOl/m ) t ~ tI'ft;r tARt' u;:r Fcfilfr ~ tffi;r *t 'fI1~C"Ir 'fI~ CF(>f ~ Qq; tf; ~ ~ 3ftt ~ ~ CfiT 'QCfj tI'f)c;:r ~{jlHlif ~ I.;)
-2. ~ ~ *t ~- ~ ~ cf;'r ~ ¥ t;ffi=t tI'f)c;:r ~I. (Q(frq;-: J/mol) ¥ t;ffi=t tI'ft;r, Fcfilfr 'QCfj tI'f)c;:r crffi ~ *t ~ ~ ~ t ~ Qq; ¥ cf;'r ~~ ~I
-3. ~ Qcr~lcfl *t ~ - ~ Q~J41 ~ ~ ¥ tARt' ~ ~pqcrr ~ I (~: J/moI.K) ¥ tARt' tI'f)c;:r il;fRtif Fcfilfr th:ft W:rm ~C4t1ilif ~ *t ~ Qcr~141~ Rl ~ Jq; tI'f)c;:r CfiT ~ 'QCfj il;~irl ~ ("IIq'If Cfi ("IJqIHlirl tit Qq; ~ ~ " il'mR 3ilS'6U c;f;'r m;rr t;nt:n CR('IT ~ ~ ~ RiT ~ ~ ~ Cflt$" S'3fl' ~, Ji1&itlioft q~qAcrr err
-4. ~ i'Q T ~ cR ~ - ~ 3ilS'6U ~ ~ ~ ¥ tARt' tI'f)c;:r 4ifRtii ~I (l;J(=fR1:j/moI.K) ~ ~ ~ <t;t~f cf;'r ~ ~ ~ ~ ~~ ~ ¥ ~ il'mR cf;'r ~ IHRT ~ ctT4' ~ ("Ilqtlilirl ~ 'QCfj 4i~crr ~ ~ q;rc:rr ~ I 25 ~~ (~*14~) SI 'l.a(>lJ01Cfll O1'l'*d, q~Jilul*.JI ~ tl' ~.JItl' SI qC§(>IJ01l 3q:l(JJI " m~ -SI'!_a(>lilil1Cfll 01'l'd, q~lHlol '!_at>lilil1Cfl 01'l'd, q~IHIOI 3fh" a ~ ~ ~-1 ~ ~ 1flr ~I * ~1 qat>lClil O1'l'd, -~ qftlHlol 3fh" ~ " -, I q " a(>lClCi"lCf;<tiT, Q " a(4d01Cf; <tiT qfttHlol I 9,.a(4C101Cfi<tiT ~ 01'l'd I I exa 10 E peta 10':> p i tera 10'" T _g_iga 10'" G me_g_a 10° M kilo 10.) 1 K hecta 10" I H ~ deca 10 I da dec; 10- I d ~ cent; i 10-" c mMiIIi I 10-.) m i micro 10- i ~ nano 10-n I _Pico 10- I 1'_ femto L I 10-f atto I 10-a -e>tI (4k1I$ ifr ~ ~ ~ Q1'ACf;1 ~ m ~, ~ ~ 9,.a(>fdCi"lCf;c ~ ~ "em" ~ arar ~, ~ 1% rr$" ~ ~ ~I ~ tlCi"lI"ACfI ~ 3 ( cFi iI'GTCfit ~ ifr * ~ liITl:ff ifr ~ ~ ~I ~ t;fCliR ~ 'QCfi ~ m ~ ~ ~ 'kg' mlT ~(4I:q;:;IT 'H"CfiCIT ~ 3ti lklHCf; ~ 3 ~ ~ q"'(" Kg ~ crrr' ~ ~ Cfi«1T ~I Kg/cm = kg 10- m = 10 kg/m = ~ ~ g/cm 1000 kg/m
-PARTII-SE
-2. ~~ ~$Cfll$'lfl* ~c); ~ ~ ti:ziJratHfcf;-Q- ~-.: (Cfl") ~aC'ld01Cfl * ~ ifm* ~ ~ ~ ~ ~ ~ ~ ~ ~I sramr( m (7Jf) tf4t\Ji ~ ~ TUJq; 3'Q" TUJq; CflT ~ .:).:) * ~ ~ * ~ ti'4)ratH ~ (iT) qaC'ld01Cfi c); ~ ~ \J1RTd1T, " ~ ~ $X ~ ~3-TT ~ 3tR ~(ilCfl~ "QCfi rr$" ~ trcfr<f; ~ Cfl«r .:).:) ~~~~~*~ti4lratH ~~~~~~ .:) ~~iJ;1~1 3. ~ ~ GfWc.f ~ ~-tidIOlO1I J:t.~ ~ ~ c); ~ ll3ft qfh"llOI S .:).:) ~;R- ~ fcf;-Q- ~ 3-tR 10 3fCfi" CflT trrci'f ~ WTT I 4. ~ q"aC'ld01Cfl ~ ~ c); ~ ~ mc=rjq; ~ ~ Cfl«rr ~ .:) ~ ~ c); d11JTCfi ~ 3'Q" ~ c); tm q;T mc=rjq; mr ~ ~ .:).:) <m:rr ~I Nict 1 em = 10- m ~ ~ 1 crrr' = 10- m 3-tR 1 crn' = 10 m'
-5. ~ ~ ~ ~ ~-~ ~ ~ c); TUJq; ~ ~ .:).:).:) ~ ~ ~ tr qa(>fd01Cfi CflT ~ ~ ~.sfR ~ qa(>ld01Cfi CflT " " ~~~I.:) ~ * ~ mlJm. tR nm (nano metre) ~I * ~ . ¢lc'lUII01 ~ Qa(>ld01Cfi CflT ~ - ~ Gffii c); ~ ~ 3ft" ~ " .:) " ~..,:) ¥'"fl'v ~~ dfUTCfi" m dTU'JCll cf;I n:TG1T 'd1Tl1' ~~ ~ ~ Q"a(>ldOiCfi ~$Cfi{ .:).:) ~~I ~ ~JldJICR (mg) ~ ~ CR"$f;l fc\;(>I)aJICR(lJkg);;:r ~, .:) * ~ _ . ~: (1) CRT3rCflT .:) mr.:r (~) ~ (Cfl") 3mU ~ ~ ~ ~. m;t tr ~'t\'fqTQ;R- ~ ~ ~ ~ Jfml CflT 3Q41dl ~ mrr ~; (7Jf) GI~q~Oi;R- ~ ~; .:) (dT)~ ( cF tfc."* ~ ~ ~;;:r ~, ~ ~ ~ fcmCR' (~ 3-tR c); ~~, *'" m- ~
-(tr) fcRft 4fhilOl 31"ff:1c4~C'f dt ~ ~;m:r ~ GlTC;" trn 3it{ 3fq;-;m:r C'f"trr ~ ~ QCfi ~ ~ CR ~ ~ I cm-) rot JreiU dt ~ Fcmr
-(2) iITC <IT CJW:f ~ ~ ~ (MI<>f{ .;) crm:r ~ crm:r II ~ ~ ~ ~ ~ ~ CR 7f<rr ~ ~ ~ .;).;) .3fm ~ (~Cf'>'C(>f")~I ~ m-~ s-~ A - QCI=q4{ Wb-m
-8. ~CRdJUT;1-(1)~~~~~<IT~~~~ .;).;).;) Gm nrcrrr ~ ~ ~ ( 'if dJUT;1 em fa:I<hr QR?l C'f ~ dt II fcRft lTcfj dt .;) ~~~~~; m. N, N. m, Nm -ch:f ~ -aT
-(2) iITC <IT CJW:f ~ ~ ~ CR 344)dl ~ ~ 'l,J('tdGiCfl ~ t;l{frq;- ~ ~ ~ cw;t:In:f ~ ~ ~ ftinr 1m'rsr ~ Gffifr ~I ~ '~~' ~ ~ 'fiT fm;fr ~ Wi II ~ ~ ~ Qv 'mN' if Q&Cfl{ Nm <IT m.N ~ ~I em ~
-9. ~CflI~4'i CR ~ - (1) aq ~ ~ ~ nrcrrr 1JCfi" ~ II ~ ~ ~ ~ ~ err em m dt II fa:lfhrlQR?lC'f ~ QCfi ~~~: em m/s <IT m 3th" S-l ~ 'UJCJl ms- Q&Cfl{ I .;)
-(2) m ~ ~ ~Qv p.3fm CflT j44)dl ~ ~ ~I ~ kmph,if Q&Cfl{ km/h or km.h- ~I
-(3) ~ 3fT ~rr dt lhT fi~;jjGi ~ 1JCfi" ~ ~ dt QCfi II ~ em ~ ~IQsfl (.matQCfl l1Cfrcf;) ~ ~ ~, aq CfCf;" ~ ~ ~ Qv Cfl) ltoCfl if J1 C'ffc§ltc fcf;v dW ~ I ~ m/s <ITm.s- ~ ~ m/s/s if ~J .;) *" ~ (PAR ~,
-(4). \J1R:('!Mr ~Oil\tACf; 'Q (=f <IT Cfl)cs6Cfll Cf;T 34;qhr ~ ~ m.kg/(s.A) <IT m.kg.s-3A- ~I ~ m.kg/s3A iii ~I .;) *" ~ -Jfit
-10. 4ftoiltAl' (1) 34~Cfc=r~, d'J"OlCf; 34alolCfi ~ ".;) .;).;) fml ~ ~ ~ ~ ~ ~ ~ ~ ~ \J1ralT ~ ~ 3 3fit tm ~.;) ~:g4"tACfj ~ 0.1 1000 ~ ~I ~ 61
-1. 2 x 104N~12 kN ~ ~ ~ 61
-0. 00394 m ~ 3.94 mm ~ ~ ~ 61 1401 Pa ~ 1.401 kPa ~ ~ ~
-3. 1 x 1O- s ~ 31 ns ~ ar ~ 61 *" ~ ~ ~ m
-(2) 4fttAloi ~ ~ <IT ~ ~ ~ ~ ~ " m.n- ~ ~ ~ .;) ~ t:R ~ ~ ~ '{!Cf;- ~*"tJUrtq;- Cf;T ~ ~. " " ~ ~ ~ Cfiti ~g4ktACfj ~" 0.1 ~ 1000 If'tm ~ ~ ~ Cf4T iii ~I.;)
-(3) ~ $::7flf;j4fr ~ ~ ~ ~ _ ~ ~ ~ ~ 11I<>flttilc{ Sl<IJ\J1CA ~ ~ ~ Cf;T ~ ~ ~I ~m*,,~_ 11. *" ~ ~* *" ~ ~ ~ ~ Jttt ~ ~ ~ ~ 3fq; ~ G~rnNq ~ ~ ~ ~ cf; ~ ~ (S
-(2) 3fq;t CflT (fio:r ~m ~ ~ ~ ~ CRct ~rnNCr ~ ~ ~ CRct ~ \J1llim c=rm ~ Jttt.m.t-fcttm tm ~~~I ~ Jttt 3211 468.022 82 ~
-3. 211.468.022.82 <IT 3,211.468.022.82 iii ~I (~ 15~) ;;:wr, 3iCi14'(Cfi m cJOk4G=1i1$Cfil$m ~ mtT ~ ~ ~ ~ ~ "J" .::> ~ $Cfll$:tli .::>
-1. ~ cf;'r ~ ~ - (1) ~ ~ ~ ~ ~ fcMfh1ffiUg(1 ~ J J ~:-
-(i) fHcrtc ~ 60 ~ ~ ~ Wrr (~: min),
-(ii) tkT ~ 3600 ~:aT 60 fHcrtc CfiT WIT (~: h), 3.ftt
-(iii) ~ ~ 86000 ~:aT 24 tit CflT WIT ( ~: d) m ~ ~,;;m ~fCf) Cfi~U5'(:aT d)ClI)I1:tlCi Cfi~U5'( ~ -TOffif{ ~I .::>
-2. ~IH(1('1 Cfl)ur cf;'r ~ ~ - HH(1('1 Cfl)ur ~ ~ ~ ~ J J M ~-fcMfh1ffiUg(1
-(i) f5a;ft- ~ TT/180 ~ ( ~: 0) ~ ~ ~I
-(ii) fHcrtc ~ TTl10800 ~m (1/60) 3.ftt ( ~: ') ~ ~~,
-(iii)~ ~TT/648000~m(1/60){ ~:") ~ ~ ~I
-3. ~ cf;'r ~ ~-(1)~ CfiT ~ ~ ~ ~I J J m=r ~ (~:1) ~I ~ CfiT 1fc:fl r:;;;JtI{Cli 31m ~I = = 11 1 drrr' 10- m crttr ~
-(2) IHI4IHICi ~ Cfif:aT ~ ~ ~ CfiT 34:a)ClI -;;mmT1
-4. "c:tlIH 1Ci cf;'r 3iCi1<11(1 ~ - (1) " c:tl IH1Ci cf;'r ~ ~ c;:r ~ .::> J ( ~: t) 1 c;:r 1000 f;('I)d)IIH ~ GRniR ~I
-(2) c;:r ~ mtT c):;a(;r cftmT ~ ~ fclfcMR;lSC I{d ('I ClCi1Cfi~ u~," "-wrr', udftm "and "W' CfiT ~ ~ ';;JtT ~I (PARI II· S trimft ~ " (fatm:r 16~..;) ) ~)15r~3fit~~
-1. ~ ~ ~)15r ~ - ~ $<'lCf{IGi GRT ~ ~ ~ nn)15r ~ $<'lCf{IO'i cffi;c ~ ( ~: eV) $~Cf{IO'i cffi;c ~ ~ ~ cffi;c ~ ~ ~ ~ tR fcRft $~Cf<;IO'i ..;) GRT~~~I 1 eV = 1.602 17733 x 10- J
-2. 4{<RIOI ~ ~ fin)15r ~ - fcRft 4{<RIOI ~ ~ ~)15r ~ (lch'JCfift 4{<Rlol ~ ~ ~ ( ~: u) (lcfi'JCfift 4{<RIOI ~ ~ crOQCf<>ft4t C 4{<RIOI ~ ~ 1/12 Jf~r ~ ~~~I = 1 u 1.660 5402 x 10- kg
-3. ftHcfi'J4 ~ ~ ~ nn)15r ~ - (1) ftl,(cf;)OQ ~ ~ ~ nn)15r ~ '<09Jh<>ft ~ ~ ( ~: AU) ¢ ~ a:mmr ftlus '<09JI~<>ft ~ ~ ~ 4 ftSfi<RI CR' ~ ~ ¢\q4<H10'i ~ ~ 1("ftICfiH qftt:m ~ ~ ~ ~ ~ f\J)tI® ~ Cfl)oftOQ em-
-0. 017 202 098 950 ~ QklRO'i ~ ~ (~) 86400 $~q,ftCfi ~ cnr ~I = 1 AU 149600 x 10 m fecquft: ftl{cfi'JOQ ¢ ~~ ~ 3ift{~csttOQ ~ 6l (ICfi~ql"HCfi;:rtf ~, m ~ uA, Au Jfir ~~AE ~. ¢ ~~
-(2) ftl{cfi'JOQ ~)1!r ~ 41'{:8Cfi ~ (~: pc) cnr 41'(:Aq; Q«" ~ ~, ~ tR;rnJ I~<>fOt Q~ mY" ~ ~ CifiT Cifi)ur ~~I 1 pc = 206 265 Au = 30857 10 m. X tJ8t~ (~17~) ~.fq1tct ~ 3f~I4'I ~ 3tR ~
-1. ~ ~ ~ ~ - ~ 8i41(if4i'1 ~ 3q413f ~ ~ ~ ~ ~ ~ ~ ~ I ~ ~ 1852 #ft clit ~ eli iRliR ~I clit ~ - ~ 3tR ~
-2. ~ ~:8i4I(if4i'1 ~ 3q41dl ~ ~ ~ ~ clit ~ o:rrc ~ I a:rrc Qql ~ ~ t;ffi rkr eli iRliR ~ tl .:> 1 ~ ~ = (1852 I 3600) mIs, .:> ~ • mffi:
-0. 514444 m/s. 3 ~r ~ ~ ~<t ~ ~-(1) -c;rcmr ~ otrr ~<t ~ ~ t:iJlf~1H W1T1. ( ~: A). t:idlf~1H 0.1 ~Crl'Ji1c{ ~ 6ffiGR tl 1A = 0.1nm = W- m 4 ~ mq- clit ~ - (1) 3i_-m ~ ~ ~ ~ ~ ~ ''!J<R' ~ (~:a) aprr.ID ~ em- em-rr. '~' 10 ~ ~ ~ q;r ~ = = 1 a dam 10 m
-(2)3i_-m ~ ~ ~ ~ ~ ~ ~<R:<H~ (~: ha) ~.m ~ ~Gfe4< 100 ~ (ifCl=G1I$ clit Cfdl q;r ~ ~I =.:> 1 ha = 1hm 10 m rftlrtT ~ ~ Fclf~g6C
-(3) q<§(ifdCrlCfitr3R lIT ~Gfe4{ ~ mu ~ ~ eITcitl.:> "".:>
-5. ~ "'1~Cfl(11 ffi ~ ~~ "'1~Cfi(11 ffi ~ ~ \ifIat ~ (~:b) m \ifIat 100 Cfdl ~CI=e:)Ji'k{ eli ~ ~ "'1~Cfi(11 ~I 1 b = 10- m
-6. ~ cf; CJGf ~ ~ - ~ eli ~ ~ ~ iITt ~ (~: bar) srT{' 100 000 q,fCfic>if eli iiRTiR ~I 7 ~ ClllIfHOs(if ~ - ~ ~ClI""IT1l1lHm~5~(if 101 325 qlf(fi(if ~I .:>.:> ~ ClllIfHOS(if ifTC 3tR mq- ~ ~ mtmur flJOOCR (if'" ~ fa~g6c .:> ~ ~rfficf;.mfto fHlt.<:r ~ rn>r tR cmr il'l ~ ~I .:>.:> HIE GAZETTE OF INDIA: EXTRAORDINARY *" 8 *" ~ ~~ ~ Cf;R*U"r (=CRUT cfi't ~)"tr ~- 31,,-~ 3i'tt 3"1- ~;R- 3q;q)ar ~ Cf;RUr (=CRUT cfi't ~)"tr ~ ~ ~ d'h;r / Jfrn ~ em- ~ ~ armrr ~I 9 ~'Ilof.Rif r'J.f#!,,'IT llfsl;",1f ~ ~ __ ~4)Qf.Rq r'J.f#!'I'IT flfS);4(1T cfi't ~ ~ ~, (~: Ci) t ~ ~ " fiI;<It ~~<ilQf.Rif W"ilM$" ~ ~ "ITiJr lIf!t ~ j4u<,," ~ 3.7x 10 <:IT = 1 Ci 3.7x 1010Sq tl 10 3"""C.d;l~o:irT:Tf cfi't ~- 3l:-{j;I~if d=I"rn cfi't ~ ~crc:/r;r ~I (~:R) vm t, R>r.r, JIT'I"'Hft ftll1i<{Df ~ Njl<:<r "ITiJr;;IT "'" 11i<<>Il<lIl1 ~cm'"l'o:r ~ CfT4" cfi't d=I"rn;R- Vcli ~ t;JCJ;"R ~ ~ cm;r ~~.~ 2.58 x ~ 10- ~ " ~ * c) ";- 3fI"1ra 3,qa=crr Cfit, ~ ~ q;(>fCffr cfi't ~ElCTf(1Tcm:r cfi't = 1iT:Tf fcinr ~ q."t mrn-;R- ~ ~ I ~ 11 ~ ~ ~ -- ~ ~ ~ l1i<oII>il<:r lIf!t tier oPftl (llifiq, • kmlh) f.I;(>f)"k:r lIf!t tier "Ifulrn <!ttr 'liT ~ ~,;, f.irmr "'" <!ttr <;;i ~ ~ QCfl~qkJ:1q; ~;R- llitlfNa ~ ~, ( cf ~ Tcfj tit;R- Tcfj fchMJfIc:{ *t ¢ R<r ~~I 12 ~)-or l1r.f <I> ~C"OIlI<r ~ ~ -- ~)-or l1r.f <I> ~"""'<r ~ ~ ~ It;R f.I;(>f)<JIOIl" <I> qjq ~ !Wr <I> iRJO:r ';, $'IT'IiT 3Q*'r ~, >J\cft 3iR = ~S1~4"rc=;:rr c);- cfllVlG4q;- ~ ~ c);- fcinr ~ ~ I Ie 200mg 13 """0Il., <I> ~)-or 3Q<ililf ~ ~ -- i\&!0Ilr.r <I> ~)-or 3q'llilf ~ ~ Fctqc<>r ~ I (~: q) ""* f<tci"or 100 11i<<><IJllOll" <I> <mt iIT>rr I fiRi" or 3r.!ror,:oreq1<:,," JIt< or.r ~ ~ ~ 'ITIOIPl hrr ~ ~ ",IUIf.l:'Iij; <I> fffir f.l;,rr !T"Q>Jr I ~~ (~18~ fcn~ rrmf ~ ~.~.~. ~ rm:r r.,------ ~, 3l~'l.~-q; 'IT «j,C"'<':'" ~=I~>if ~ ~ 111 erR erg 1 erg = 10- J J2 ) qyne d_yn 1 c!yn = 10"5N 13l_poise P = 1 P-1d_y_ns/em:.!0.1 Pa.s J4 ) stokes st l_1st = 1 emLls = 10-4mL/s J5,_g_auss _g_s 11 Gs = 10'" T
-(6) oersted oe r- f Oe = 1000 AIm I 4rr J7 maxwell Mx; 1 Mx= 10"sWb J8 stilb sb 1 sb = 1 cd/crn" = 10 cd/m" J.9)_e_hot..e_h _J_Qh= 10 Ix 3ITOcft ~ (~18~ J1cHI~~~ ~ cf; ~ cf; ~ I ~ <liT 011>1 'iff, 31<r 'i,q; 'IT c<t...~.., if ~ ~ m;;:r ~ 1 fermi= 1 fm = 10"'0 m ~ i (2) m 1 torr = 101325 Pa I 760
-(3) ~~~d. lil ~(kgf. ) 1 kgf = 9.806 65 N '-(4) ~(eal) 1 cal = 4. 1868 J H,S) -. _. 6) ~(X unit)" = = 1 X ~ 1.002 10-6nm ~
-(7) ~(st) ••• 1 st = 1 rrr'
-(8) 7TTm(y) J 1 Y = 1nT = 10- T J.9 1 y I = , 1 y_ 1l:!g = 10- kg
-(10) i lI * ~ ~ 'IT'~ q;r ~ (~ cf; dTUTtR" sat J1(1ll~lI flJOOOtA( 1956)."..l c:rm ** ~ fcn~ ~ 'C!cRl, ~ ~ at.<l ~ ~ cf; f ***~ fcn~ ~ ~ ~ cf; fmr. ~ cf;'r ~ tft"1. = G1tcft ~ (~19~ I ~ "'_._,_ I ~ I I ma; I I I I _j_ I mtmuT fil4d jif; ~ fil4diCfi kl:::----r-c-~-· rfil:::--:~:-C'f-~-::---;r-if;-,~-r-~:::--d-:' ------,i-::2~9-=.97;,-:;9;:;;;2;-:-45:;:-;8::--~--"--.m-s~. I_" fS~~ I -:-~~--~------t------;-;5;-:. 7;;;8~83~;8~2~63;;-;(-::=:-O:5-12r°:e:7-::)-v--r--=t--<-'l:----11>-::--::-::-::---~ ~BI{el .---ra--. trGlTOT ~ diCifi ~ fj'(,tlO1iqfa;:'l ctjQ;. 7.29735308(33) Y&loce /h ~, I ",ra('f),,", ~d:H:{'tI iQ; - i a- --r-11:;-;;3;-:;7:-;.0;-;;-3;;-;59~8~9:;:-5(~6-;-:1);---+-------j'-::-:=-=---1 ~~~K~~-~---hR~.---~I:l:;-;;0~9~7~37;3~1~.5~M7(~1~3)-~~--~~~-~ ~.r, R..c 3.2898419499(39) R.hc 2.1798741(13) C --------+--------+---------:--:-:-::-:--:----+_:_-,---.r, ~~V R..hc/{e} --._,'r--- ~056981(81) iIR f:t;;:m, a/4TTR. a, I 0.529177249(24) ~~Jrr ~ ~~3=lJrr I M(e),Me == f.48579903(13) 10"kg/mol q:;j;J:qcrr Rtlr ~, h/mec Ac 0:023 = 2.42631058(22) 10""'m Ac/2rr=aao a"'/4rrRao Ac 0.089
-3. 8615932~.{3~ i~fiI~oqfHil(i ~~~JOi ~, re 10-'''m 0.089 -i
-2. 81794092(38) 10-"'m
-0. 13 ~stmr~, ae
-0. 66524616(18) 10--'''m''' i
-0. 27 -----rf ~ ---;I-~-e ~~;~~~ ~I~~ 928.47701(31) .",,~ " '" I Co 0;.. ! ~eluB 1 001 159 652 11 193(10 1 X10-~~(>f~l~# I ~J~N. 1838.282000(37) I
-0. 020 ~ • ~~~Irr ~Rf*,~ ~ ae
-1. 159652193(10) 10-" ,0.0086 ~ lJe/~B-1 ~ I ~~~Jrr g- ffi=q, 2(1+a~) ge
-2. 002319304386(20) 1 x 10-" ~~~Irr-~Jm;r ~Rf4il<f '.:I.:I ~J~IJ 206.766967(30)
-0. 15 ~~ ~Cf{r;;;-ID&o; ~ Rf4ll~ ~J~p .:I 658.2106881(66)
-10. 010 • ~~ 1l I 1 , ~Jmi ~Jmi ~3=l; mlJ 1.8835327(11 ) 10-""kg,. 0 _.6. 1 _---- - j ~ j ~~Cf{I" cffi;c #, m~c2/{e} 0.1134289131171 u 0.15
-105. 658389(34} MeV ~Jmi-~~Jo; ~c~3=lJo; mlJ/me I 206.768262(30)
-0. 32 '1 I
-0. 15 ~ i ~3fIif ~ ~c~;J:jJrr M(~}.MIJ
-1. 134289 13(17) 10"'kg/mol ~ ~k1c#i)~ 3m1ot 0.15 em..-..:I ' " J.l1J 4.4904514(15) 10''''''Jr' ttCllrl~rr #, 0.33 lJi~B 4.84197097(71) 10-" ~~t ttCllrlc)rr # 0.15 J-I1J/lJN 8.8905981(13) 1!3tIii ~Rfcf;)~, JmTOt, 0.15 alJ
-1. 1659230(84) .:I " 10-" ~ ~IJ/(eh/2m~)J-1 7.2 1!Jmi 9-ffi=q,2(1+alJ) g~
-2. 002331846(17) ~3ffii-~ ~4:1~ JmrOt 0.0084 ~lJ/lJp
-3. 18334547(47) 3r.ifm.:I " 0.15 ~ ~~c~;J:jIOi mp
-1. 6726231 (10) 10-'" kg
-0. 59 !-In /!-Is 1.04187563(25) " IE GAZEITE OF INDIA: EXTRAORDINARY = t;;::::;~-~I:~t:. --=II',\ItU ~ II S;IC:, (ii)I 1;:-;1~_~L~t~8 i 4:9=(I:_I -- I --~~ I i 024 I........ I..._.._.,_. I. ~g~-~~.-.::~~;:=_:_~~>Tkg=~--1~ '%-'''-~~~=:==+m; _-rf !:~; --r--: -Ji ~~2 -I~ ~c >i"i >t, --- 875 6j339(5~j) /MiN --·-1 ~ -$~; •.;;,;,-- tm;;im. -13670.483614(75)-
-0. 020--, I~ I I II Im;7iii; T 10:003-'-1999007496(6). ~ '"'" ~- _JM(~,M,-p~i355:lij4(24) ~Tii:r2Tk9Tmol0t0i2----1 ~ ~CHltcfi)'lf ~, /Cf43307375( 15) /10- JT:r---, 0.34---------am- ilCilcAdaf I PJ I ~ 10.4669754479(91) r 10- ! 0,619-- - -- - -. 1 "1~~<.~"ol<ir~--- iii,-/IJ. - TO 857438230(24) i- -- -- - to()28 ---or -~ ~ {_fi-~~-~,y,;f-10~-i~'-~'1-0:466434-5460(91).__!-10:'3....· o.oTg----- --r-~---_....._._. L._--i o.oli------: ~ ~ ! ~d -- / - ~ - p ~lm10-~30=7~0122035(51) --I f.,)-<iiii;f;-- - ---_- _L '- -.- ---.- L. --....-! mOIT--To.s-g -- -- -, 3i1i1M~fil~rlr;--~=~=~~-Ir~~~~~~_-. j_-~:~~~~3~_6~_(36.)' OLJ T10:2Tkg----II-o.s-g-----l. ~ = ~ ~.' m, i,.: 1.6605402(.10.) m, 1/12mC C). / I I ~cil~lii cftR ~. mu c /{e}-t-----1931:49432(28~-tMev---IO:30----1 I ~ fil~(1iCf; '---IF---l'96485~309(29-).... Cmol:r-' 10.30 --i I ~ ~ fil:lmiCf;.._~..NAh~~· i - 3. 9Q3f323(36).---.=~O-.1DJsmor-:-.t! 0.0ll.9-'--i r-:---:----=---:--- J~NAhc __.1 0.1196265~i11L__ -J__Jm~orl_ 0.0~9 I >ffi;R" >Ilf f.l~"iq; fk R 18.314510(70) l1I J O m - o: r'K" 8.4 i iI'IRtlA.,. f.l~"iq; R/NA 1 380658(1_2_J_ J K-' 18.5 --1 ~A~)" cft<;:c ~. k/{e} -p.617385(73) 10- eVK-' 8.4 ~ ~. klh 12.083674(18) i 10 HzK- 8.4 ~ ~.m ~, k/hc 69.50387(59) m- K-=r 8.4 ~ 3mfc1oi (~r ihf) Vm 22.41410(19) 1I Llmol 8.4 1 R~ I no 2.686763(23) 8.5 NANm I r T=273.15K, p=100 kPa I v: 22.71108(19) Llmol 8.4 ! I I ! ~-$ -1.151693(21) 18 fa)lIcti<h(~!ff SJR I ~ I i fa)lIcti<h" 5/2 + In ((2rrmukT1/i) -1.164856(21) 18 . I' I kT /po} i IT=1k 100 r. I I. Po = kPa ~ i po = 101 325 Pa ! I r l '~ (rr /60 J~~b3c:~ -- ---~------11-;:;--:~·~=:-=:---1---::-::::n:;--:-:--r---+-=-:::-:::-----I l ~f:;(ul ~lIcti<h I C1 3.7417749(22) I. I ,- 2 - rrhc -------.-.- --.------i, --·--r-::-:-:-=-:::-:-:--=:--+-:-:::------+-::---::-----I ~ I ~fcl;'{UI ~lIcti<h, C2 0.01438769(12) I hc/k I t~~~J~?_:-±l--------+-----+-•;;:m-~rr..;:r. J-TTt " rOt ~ ~~T q~UIld ~ 'fI"t.l~a, fcl;"m;;jl(=IT ~I ~ '" illk1~lI - -.;) 51$cn<'f ~ ~ 'fI1hR{!I ~ ~ 3i\( H=qf;llli ~ ~T ~ct{UI ~ ~ .;) mcrr, = 51$cn<'f ~ ct,'fId4ICrl ~ I ~~T IJd IJp + IJn, ~ 'ticfllll'>lC; ~I .. ~ tm1fUJ 31ft cf:I" ~r "QCfi q'{d4IUI~<h mr cf:I" ~ 5 = 50 + 3/2 RhAr - Rln(p/po) + 3/2 Rln (T/K) mr !r dT<fr tl ~ ~ ~ '>I4)"'CrlI~ fa)k"lfci:lffiI('l ~ ~ 3tnmT fcl;"m JJTT.mT:-.;) ctlqJiICrl tft rotfr;nt Q<>¥)~<'f ~ ~ ~ ~ ~i ~ "%Vol" ~I ({!I") ~ 3tt'<' ~<>¥)$<'f ~ ~J!IOT cf:I" '~C:UIHICrl mT Qc><fi)~iC'fl '>lit<'f('ll, ~~ c); .;).;) ~cljJiICrl" ~I ~ GT l;JiI(>ICiT31t ~ tro- 3th- Q(>'ef;e);(>f ~ flt;;r ~ £lC;:J(=q ~ tro- 3f erAti tit ~ ~;q),*iJ~ 3fcr cHh{'l'll' O(>'ef;'re;(>jtH~dT~F(fUlm ~ O(>'ef;)e;(>j~Rt tR 3fer{~~4 liD ~q)J~~r 22 ~ ~I
-2. ~ ifit Cfiohctl ~:gql(j -(Cfi) ~ Cfiohrtr ~ _ farcAfatz a:rrt ~ 3ftfro:r qzy.t ~ ~ Jt T(>IT mrr, fa rcAfa l'>c JfT"CfiR" ~ CTf(>f qfm 6RT ~ mr Jth:rc:r a:rrfit:T C'lI'Rl 3fh- iIT(>f e<m <l ~ fcI;m \jffrtf t I ~ Cfio){<"Ir m ~ ~ ~ R ~ Cl'loh <"I ~ Cf;( ~k4lqOi.3fit.m~Jttra:r tR (. 3fcr(1{~($~4 ~lfllfhr ~O 9~(iJJ"JT ~ arvafr,, • " (~) tRcf; fq{~5 4"T ~ Cfio){ctr ~ - ~ fq{I~5 ~ <l;-t, t:.ITt:rr, ~ ~ CfiTor 136 tR !4;N)d.lIJi Jt 3f0i~4CfCi 3m" qij- 3Ttr <l;-mflt:r ~ <l tialfUlct mq ~ ~ ~ mr 31m ~.;). ~;) tR t;ITq:r ~ m ~ tl ~ Jt ~.3ffi" fq{~5 Cl'lohctl ~ Cl'lo){<"IJ 6"lIOi4llCfiff ~k4lqirf Jffi~Jttra:r tR 3fcr<"l{~($t'l ~q)I~~r 00 10 ~ ~ arvaf ( r. l .;) (dT) {ICfi~(>f Cfiohrtr ~:- ~ ~ qim tR <l;- a:rrt qij- ~ ~Oi<"lR t t. a:rrt ( cfi ~ ~ 3fh- ~ er'4,_Oi<"lR31ft ( cfi CfTtRf (>IT:qf ~ mq- ~ YIC','y.;) (. ~ Jt ~~ ~ <l ~ ~ tl {ICfi~(if 8 ~ tR {1Cl'l~(>j Cfioh<"ll ffi:rr ~ Jt {ICfi~(>j 8 Cl'lo){rtr 6"lIOich)Cfiff -&s c);- ~k'414Oi 3-W ~ftt:r.rr tR YIcr(1{lls:tm ~q)I~~r ti"o 11 ~ ~I (. ~ ~ {ICfi~(>f C ~ tR {1Cl'l~(>f Cfioh <"I ~ ~ Jt {ICfi~(>f ~ Cfiohctr diIOich)CfiCi ~ ~k4lqOi" 3tR ~fttra:r tR 3-T<"I{)'{'J4 00 12 (iffd"f ~ JrT"C!dfr, (.
-3. ~ <l;- Effi;IT Jt RlOU6"lIOi ~.mr <l;- ~ ~ ll;ahfOil;& Pl<hTfR:tffilff GT " ~ JTUTiq;'f R <l ~ QCfi" ~ fcl;m ~ ~:_ .;) ~ ~ 4"T ~ ~ 61nIT (oS) (Cfi") f3dj'r ~ ~ c);- tffi;r R ~C'46"llo:r mr RlOU6"lI01~" ~ ~~TffrtT tl ~ ~ fW:n:r ~ Jt fttcrn" ~1$$);Ak;O~ ~ ~ ~ ~r «IS: 7324-1974» (iii" ( cfi ~ ~. ~ ( cfi ~TCfi" (fctfttq:; mtr ~) m fctfttq:; rnrr ~ Jicr<"l<1'{'J4:Hd160i" ~@I~3i ~ ~ <'fiT <t=rrl (t!J") 3i{Hll\~'lI' ~ m:01" 'R ~ ~ ~ fcA<hi1R:tffilff ~ Jt ~ ~ ~ t:-3i<"l{I($~'4 ~ mo:r CflT 100° S ~ ~ 311$:ffre:)q 198 (fa:taTrt" Jt IJ-
-546. 2271 mm("f<dl~~) ~ ~ tID ~ ~ t;rq;"f~r mr IlQ41R:tff ~~ ~ IJ' Gm ~ ~ ~I ~ ~ ~~ ~ Jt ~ tfrvlT ~ tffi;r ~ 200.000 -----"_.,, m ~. ~ mm ~ ~ fa1q;(>f 20.00oC ~ ~ C1IQJ411H tR m dTm ~ JT\"{ ~ 'flllHltr<Ol ~ tffi;r ~ l1fR 100.000 em" ~Ti& mm:r ~ ~;A- ~ <mr 61..J..J
-26. 0160 mF. ~ CfiT 26.0160 m CfiT ¢\c<OltHlfil 26.000 ClJI"IH' ~ ~ 6 ~ ~ mm:r ..J 20°C cl;' C11QJ4IC * 1i JtR 50 l1fR~1(1 cfit ~ * ~ mr tR * 101325 QlfCfi(>{ ct- ~ CJif ~ CIT<T 8000 kg/m ~ ~ mr arzr cffi;rr dTm ~. ..J..J 3fil: ~ crr<:r cnr ~ 1.2 kglm errml
-4. ~ mbrr:- ~ ~ ~ (iIQJ4Ia:j' *tR flJ4C1(>{ ~ ~ t:m<=f(>{" ct-3"tR:H C1 fCct ~ CITiif 'ft ~ (11q fH lai tR cm: ~* r ffi {jfH 1CIi ~ ~ ~ ell 'fC1ffiCfl ~~. mm ~ ~ ~, ~ CJif cnr f<i QT( ' 6 1 ~ l1fR~lC1C1T cl;' ~ ~Ti&;A- ~ fchm
+2. qftq,q,~.-~ f.:!<.ll:if -q, ~ "(jqi m~ tt 3P=r1!lT w:rra:m l' m-
+(qi) II m~" ~ M~ l={Tq fcGR 3W.tf.rlrG, 2009 (20 I0 <fiT I) a:rf~ t; m
+(19).. ~" ~ ~ mm-r \ill ~ fcIR1I{e;11 <:IT ~ it lJ'fiH cfi 1:fi'02.l cfi L1ft:rmGf of, ~ ~ ~ ~ \lIT ~ ~ ct ~ 7.ff ~ "'1GJ~ <TI ~ fiiswrIT <f; ~ cF "TT >~ m ~ cf; ~ 31lq~tlCf) I ~: 1RJm 3lr:1CflltlMl ~ <tt fsft:r:ri, ~ <fiT >Iftrnd, afu: <fiT ~, ~ cf; ~ ~. I
+(11) "~~" ~ ~ ~ m~ t \ill ~ ~ 11T'1 ct '!.r:1 ~ cf; ~ "11"1'1fiJI(fI'~ am ~ -q m '!.r:1 Slfd'{{Cf) ~ cf; ~ ~ <TI ~, <:IT ~ cf; "l'CflllrJI(i'ji~ ~ ~ m~ ~ m 1"llJ. I II)
+PART II--SEC fq&tiCh,(UI 1- &kqo:Tl ~, ~ fcn)'lsr ~ Jfit ~ ~ (~ ..;) 'Ci4J$(liI' RtfiChr ~ ~ 'N' ) ~ ~ ~ c~("q,,",-iI $Chl$~ q;)' ~ (>f ifrC m;mtf ~ ~ fI,(C4rllqaCfi ~ ~ ~ ~ ~ ~ ~ ~ ~~; f4~Ch,(UT 2- q'RJOIIUI ~ fctm:m ~ ~ (~ 3iqamrl fI~ilChICh, ~ ~, ~ ql{CliR4rll m ~ q,(l~tlrliCfi)' 3fcf;T GRT ..;) ~ ~ ~ ~I ~ c;~IT:m ~ ~ ~ ~ ~ $ChI$4' <fiT ~ ~ Jfit 3fcf;T ~ ~ ~ ~~; ~ -..;) (t:r) " ifTC Jfit;mtf "{ JOIt\lfI<hAC4i., ~ ~ ql4Sfl vc ~ Rt\lfI<hAC4i1 ~ ~, ~ 3ftfIiT ~ ~qna8i ~ ~ dIm fv1f1Cfl) 3lf«1 ~ 1957 ~ JiaflChI,( fcf;m; m ~ ifTC Jfit;mtf CfiT 3irrl,('lt{'l i1~ffi" ~ ~ ~Ti1" s,<f~ ~ (U) " i( '( ~ fctfUq;;mtf fctmif ~ " ~ ~Ti1" $"1.fel~1 ~ 3iIJfill$"'~r.;:r ~Tiffi" ~ A~)(>II\J1"j ~,1955 ~ ~ ftufCIrl 3idlill$"'~Ti1" A~'I(>lI:Jfl~ ~ ~ ~ 31ml ~ 1956 it JiaflCfiI,( ~; (U:) " ~(>l)d)IR CfiT 3irrl'll~lI 3i1R;t;l~q,,~qftfI" ~ 1989 ~ iITC.3tR T " "{ 31Fll)Rt('l ~ ~-~Ti1" mr ~.3tR iITC Jfit;mq ~ 3irrl:tt~~4 ~ it;;rnr ~ Tm ~ ~.mwt=r ~; ("~f) ifrC Jfit;mtf ~ "$ChI$4~ ~ 3ir(1'l{I~?'I4 ~.' ~ ~ ~ " ~ ~fC:JOI $rC:'l~~1'Gi(>t"-g- ~~fI " fv1f1ChI 3ir(1'lcl~?'I4 ~ ~ "SI" ~ iITC 3-l'R mtr Re;IflJ"A (>Iii rnr (i " ~ mrr ~; fq~Ch'lOI _ "SI " q;)' ~ $ChI$4t cf; cfrrr q;ri\' R ~ ~ dTm ~,~:-
+(1).3frtm ~; Jfit
+(2) e~("qo:Tl ~; Jfit 3 rr ~ (~)..~ ~ " ~ mt ~ ~ ~,~ M SI ~ 31m;f ~ 3tR l Jq ~ ~Tif 00 SI ~ ~ muRUT 3Q4)"1 ~ ft:ttJ FiICi:1('i1 t'r ~ ~ 3tR m.r ~; 3iCi1iilC"l ~ mt ~ ~ ~, ~ ~ t'r ~ ~ ~ ~ (P) " ~ ~" ~ ~ ~mT ~ 1fOT ~ CfiT ~ ~ ~, 3Ci1" dlOliCfil ~ ~k1rnffilC"l 'HfA:iffiC"l ~:-
+(i) 3il141UlCh m:crrr, ~ ~ ~ ~ ~ ~ Qn14lfCi'1Ch ~ m.;) ~ ~ ~ ~ m:crrr CfiT m 3fiUq:; ~ QfiFiloN ~ m ~ ~, ffi'tr ~r 3C;lt'1{UI ~ dl~("aICh~UI ~, c.tiT em .mTa-,
+(ii) ~ ~ ~ (q{141 1, 3fUT.mTa-) ~ ~~ft ~ ~ ~ ~~ft ~ ~ m ~ ~, 3C;lt'I{Or ~ ffi'tr ~ ~,~~~, mt
+(iii) ~qlcr(1{ ~ GMChI ~ ~ ~ ~ ~ $ChI$4~ .;) ~ ~ ~:Wi wm>r (~{liflcA) CfiT ~ ~ ~ ffi'tr ~ dTm ~, 3C;I(HOI ~ ~ @ClI)~lI ~q;I~:dl ~ ~ ~qlcr(1{ "JfOlCfi 3tR ~ CFT QI{;8Ch ~(>l)CI~IFi CFT Q{141 1 ?\c4141Ci ~, .;) t, iv):it ~~ tfGJtn ~ ~ ~ CFT crtfr;:r ~ 3C;lfI{OI ~ ( ~, ~ ill(4Cfi(1!, fclge&c ~, ~; cF g. ~ 0) "SI ~ (OidCi1Cfi' ~ ~ ~ ~ a:m:1 ~ ~ ~ ( " " 3tR mt ~ 3tR SI ~ ~CfiI$4'i ~ ~~ ~ 34" ~ ~ ~ ~ ~ ~ t. ~.:l.:l ifTC ~ m 14t'1lf1JOOi1(OiCi1m 3i-cr(.1..{....I.,..,..{Ie.&4... p.,~ fcriUq;" m ~ ~ m c:la:IT ~ 00 ~.314'QTCJ m 3Qlcr(1{OI~ ft:ttJ ~ ~ ~ ~ ~ ~ SI ~ ~ ~ ~ ~ ~ ~ .;).;) m.r ~I 1hr ~ ~ 6 ~
+(5) " ~~ ~ " ~ SI ~ ~ ~ fillHlo-4Ci: ~ ~iflFa1Cfl ~ ~ ~ ~ ~ ~ ~ ~~! SI ~ .:> tr -*R $Cfll$m ~ ~ ~ $<fi1$1I1 ~ ~ ~ ~ ~ t;ITC(i ~ ~ 6 3tR $fiffi Q ~ trq:;--m ~ ~ aT ~ I ma:r (~~) ~ fqcst'l<fi{OI - $(>lCf~ICii ~ CflT $(>lCf<;IO'"~l ~ ~ ~ QI4)fJl<fi ~ ~ ~ lHICiiC;0s tR ~ Cfi«1T ~; (a-) " 3t1'i{Cfl ~' ~ anc <IT HJtr CflT ~ ~ ~,~ ~, ~ anc lfR-mq- JOtf5FHM(4Cii mr m ~ ~ ~Fa1glZ ~ ~ 7r<:rr ~I m ~~ fqEt1<fi{OI: JiO'"lq{Cfl ~ CfiT ~ c<!kqNj ~ aT ~; ~".:I
+(ur) "~" ~ 3fm <IT ~ ~ ~ ~ ~ ~ ~ <IT ~ ~ ~ fi{(4(1IQaCfl )Jttf( ~ ~ ~ ~ <IT faFa1glZ ~ ~ ~ " ".:> ~~, «(1),,~ ~ ~ ~~tC1 ~ " ~ 1hr anc 1IT HJtr ~ ~ 6 ~ (=k'ffJOt ~ ft;ttr anc 3-fR HJtr JOt~I'ffM(4O'"l mr SI $<fi1$4'i ~ ~ ~ ~ ~ ft;ttr JOIrt4C1 I ~ ~I
+(1) anc <IT HJtr CfiT ~ ~ ~ l1Iollffi4i ~ $CflI$41 tR.mtITftc=r ~I (q;) anc 3ffi HJtr tR J1e;I'ffM(>fO'"l mr ~ ~ fflQlI~~1t ~ ~ ~ lfR 3tr(1;(jl\~"a ~; (~) ~ 3t'-a~CfC1 ~ ~ 3tr(1;(j~4 ~ J1lqRl iflCii ~ GRT ~ ~ fflQlI~~rr ~ ~ ~ ~; . (1) ~ ~ JntfR ~ - ~ ~ 31fUR ~ 1flTI ~I
+(2) "1flv.. f};cclili -86 q{<RIOr cfi 2pJO mt 5ds ~ cfi tro 4HClI<RiIi cfi ." ~ fa fch'(o I ~ ~ ~ 1650763.73 <itn" at.-t cfi ~ ~ ~I . (1) ~&llRliIi CfiT f(tlR ~ - ~cJ:llRliI1" ~ 3ntm" ~ * ~<'i~<Ul1R ~I
+(2) ~&l<RI;:r ~ ~ " ~('i~;I)iJOl " ~; ~ ~t>fIcWIR 3'I...C. "I{'I'{'IJ:I 3'I1R;1)I1~4 , • ~c<L1J1liicfi m ~I
+6. (1) ~ CfiT 3ntm" ~ - ~ CfiT 3f11lR ~ ~ ~I ~(2),,~* " fl')R!<L1IR- 133 q{JOlIOl cfi ~k1C"1JOl ~ cfi cJ ~~ m.<:T "1f<Hii ~ fa;{OI ~ 9 192 631, 770 3'IIa~CfiI(>l cf;'r wrlU ~I
+7. (1) ~ mu CfiT 3ntm" ~ 31Tll'Tfu ~--~ mu q:;r.mt.l"R ~ Q<I=cfI<L~1I{ urrr ~ ~ ~ ~
+(2) "QcfI<L*1{" ~ ~ a ( C"lICfiI{ 31~ CfiTC cf;'r 3'I:8'l~C"I ~ cJ ~ ~1<RI;rjiC"l{ ~ill(>ll'.fll ~ ~ fc.f;m ':J*fRTI ~, Gt{lCfl~ ctr." "QC i ~ cf;'r tf{ ~ ~ WT ~ ~ ( tIT ~ cJii1l fi ill<4"hl tru 2 X 10-* ~ ~ ~ ~ (>lAtI~ if(> ~ ~I
+8. 3\'*11 d 1ffiCfi (iTl ~ J{ tIT{ ~-( 1) 3\'*11 d 1ffiCfi (iTl ~ f(tlR ~ c);f;aili ~I ~I
+(3) C);~iIi q:;r ~ 3'I...C. "I{I(>l <:IT (=IT " ~ ~ CfiT ~r ~ 3fr fc.f;m ~ ~ I ~ * (5) ~ ~:f)Re{l<L1{l ~ ~ C"l14JOllili 3'I...C. "I'<I(>l <:IT filc;::;;:rm Cf * iT ~ ~ 3fr ~ aT ~ ~, ~ ~ ~fHI;tj~ ~ <\:It~ ~I s« em ~ ~ ~ ~
+(2),,~ " 101 325 ~ ~ mfui ~JOi~t("l em ~ ~ ~ ~ c~R:G11i ~ ("IlqlilG1 tf{ f<Rfr Cfl~ICflI ~ 1/600,000 (>lMf ~TTdt~~~1 10 (1) ~ m;rr ~ 311UR ~ - ~ m;rr ~ 311UR ~ ~ ~I
+(2) "~ " f<Rfr ~ ~ ~ ~ m;rr ~ Fvm* ¢ ~ ~ ~~.~ 6 ~ ~ 12 ~ 0.012 f:l<'l)a)IIi dt q'(AIOI..., ~ 61
+(3);jfif ~ CfiT ~ fct;<n ~ 6, ( f ~ ~ CfiT 3iqfta("\cr1~4 ~ (l ra~Rl\C:: ~ ~ ~ <l q'(liIOJ, 3fUj,.m:ac;:r, $~Cf?IG1, {G=<:T CfiUT "lIT ~ CflUlT ~ ~ ~ ~ ~ 61 "
+11. ~. ~ ~ - ~ fo1m:rr dt, ~ ~ 3fr..~.. qc; Cf1T ~ ~ • ~ ~ qft II Ii ~ Slct~<tikliCf; ~ dt fct;<n dT<rr ~, qt:f W qc; Cf1T 31U NdTTm ~ fct; ~ ~ "c4li10i CfiT ~..., CR" ~ 61 * ~ ~ ra~Rl\C:: ~
+
+## Provision 5
+
 5. ph c=r;r ~ ut>r f'1$~\jjCli ~ fll<r¢\C11 ~ '>IkJ("fl<R cnr (>{tlJIOIC'fl f\5lflCflI 3m-TR" 10 tl fq~Cfl{OI ~ 0.14 ~ ~1$~1Cf(>{)f)Cfl ID=("f ut>r 10'1 ~ cfit f'1$~1\jjCli 3tT:a<i1 fll..-¢\c*tl ~ JtR 'f!Cf;T ph m;;:r 1.4 61 ~ ~ 0.001 ~ f'1$~)Cf(>f)fiCfl,W=("f tffi;r 10- ~ <fiT e; I$~I \jjCli ~ ~ JT\"{ 3WfiT ph m;;:r 3 6 I 1fi. ~. ~ ~ 9((1)/2010 11Ti ~ ~.;wn: l1f;:.rq
 MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION (Department of Consumer Affairs)
 NOTIFICATION S.O. 211(E).-In exercise of the powers conferred by sub-section (1) read with clauses (a), (b), (d) and (e) of sub-section (2) of section 52 of the Legal Metrology Act, 2009 (1 of 2010), the Central Government hereby makes the following rules, namely:-
@@ -211,39 +90,66 @@ UNITS OF WEIGHT OR MEASURE
 (3) The Kelvin shall also be used for expressing the interval or difference of temperature.
 (4) Zero degree Celsius corresponds to 273.15 kelvin.
 (5) The degree Celsius may also be used for expressing the interval or difference of temperature, unit degree CelSiusbeing equal to unit Kelvin.
+
+## Provision 9
+
 9. (l) Base unit of luminous intensity.- The base unit of luminous intensity shall be the candela.
 (2) The "candela" is the luminous intensity, in the perpendicular direction, of a surface of 1/600,000 square metre of a black body at the temperature of freezing platinum under a pressure of 101 325 newtons per square metre,
+
+## Provision 10
+
 10. (1) Base unit of amount of substance.- The base unit of amount of substance shall be the mole.
 (2) The "mole" is the amount of substance of a system which contains as many elementary entities as there are atoms in 0.012 kilogram of carbon 12.
 (3) When the mole is used, the elementary entities shall invariably be specified and may be atoms, molecules, ions, electrons, other particles, or specified groups of such particles...
-11. Rules of Construction.- In these rules, wherever the expression 'weight' has been used as symbolising the quantity of matter, such expression shall be construed as representing mass.
-12. Supplementary Units.- The units defined and specified in the First Schedule shall be the supplementary units and the symbol assigned to each such units in that Schedule shall be the symbol of that unit.
-13. Derived units.- The units defined and specified in the Second Schedule shall be derived units and the symbol assiqned to each such unit in that Schedule shall be the symbol of that unit and no other units shall be used for the entities specified in the Second Schedule except for the purpose of scientific or technological research.
+
+## Provision 14
+
 14. Decimal multiples and sub-multiples of units.- (1) Decimal multiples and sub-multiples of base, supplementary, derived or other units shall be formed, unlessothelWisesPecified,by Usingeither the full name,or symbolof the 51-prefix specified in the Third Schedule.
 (2) The 51-prefixesshall be used in the manner sPecified in the Third Schedule.
+
+## Provision 15
+
 15. Permitted units.- (I) The units specifiedin the Fourth Schedulemay be usedalon!} Withthe 51 units, subject to such limitationsas are specifiedin that Schedule.
 (2) The multiples and sub-multiples of the units of time and plane angle specifiedin the Fourth Scheduleshall be formed only in the manner specifiedin the Schedule.
+
+## Provision 16
+
 16. Speda' units.-(I) The units specifiedin the Fifth Scheduleshall be usedin Suchmanner that their values may be expressedin terms of such 51 units or combination of SI units, as may be appropriate.
 (2) The multiples and Sub-multiples of the units specified in the Fifth ,Scheduleshall be formed with the help of 51 prefixes specified in the Third Schedule.
+
+## Provision 17
+
 17. Temporarily alX1!r>ted units.- The unit of weight or measurespeCifiedin the Sixth Schedulemay also be used, subject to the condition that the Central Governmentshall, at least once in every ten years after the commencementof these rules, review the need, or othelWise,for the continuancefor general Useof such units: 49
 Provided that such review may be undertaken earlier by the Central Government either on its own motion or on the basis of a recommendation made by the General Conference on Weights and Measures, or the International Organisation of Legal Metrology.
+
+## Provision 18
+
 18. Units which should be progressively discontinued.- (1) Subject to sub-rule (2), the,centimetre or gram or second units specified in the Seventh Schedule, and the units of weights and measures specified in the Eighth Schedule (being units outside the SI), shall not ordinarily be used except for the purpose of scientific and technological research and no such unit shall ordinarily be used for the purpose of imparting education.
 (2) The use of the units specified in the Seventh Schedule or, as the cas•e may be, in the Eighth Schedule, shall not be used in any field except in the field of scientific and technological research.
 (3) While using the units specified in the Seventh Schedule, or, as the case may be, the Eighth Schedule for the purpose of sCientific and technological research, such units shall be used only with the corresponding symbols specified in the Schedules aforesaid.
+
+## Provision 19
+
 19. Physical constants.- The physical constants specified in the Ninth Schedule and their corresponding numerical values shall be used for all purposes except for the purpose of research connected with the determination of their values.
-20. Coefficient and symbol.- (1) Coefficients include the terms defined and specified in the Tenth Schedule; the symbol assigned to any such coefficient in that Schedule shall be the symbol of such coefficient.
-(2) Ordinarily, the coefficient and their respective symbols specified in the Tenth Schedule shall be used:
-Provided that any coefficient which is not specified in the Tenth Schedule but which corresponds to any coefficient specified in that Schedule, may be used for a period of five years from the commencement of these rules:
-Provided further where any new coefficient added in the Tenth Schedule, any coefficient corresponding to the coefficient so added may be used for a period of five years from the date of addition of such coefficient.
-(3) On the expiry of the period of aforesaid five years, the use of coefficient and their respective symbols as specified in the Tenth Schedule shall be compulsory
-Explanation- In the case of a coefficient the use of which is permissible under any of the provisos to sub-rule (2), the symbol, if any, attached to such coefficient may also be used for the same period for which the corresponding coefficient is permitted to be used.
+
+## Provision 21
+
 21. Formation of new units.- No new unit or weight or measure shall be formed or used except for the purpose of scientific and technological research, without the previous approval of the Central Government.
 CHAPTER III
 NATIONAL STANDARDS
+
+## Provision 22
+
 22. National prototypes.- (1) The Central Government shall, for the purpose of deriving the value of kilogram, cause to be prepared a national prototype of the kilogram and shall cause its accuracy to be certified by the International Bureau of Weights and Measures equivalent to the international prototype of kilogram and shall thereupon deposit the same in the custody of the National Physical Laboratory, New Delhi.
 (2) The Central Government shall, for the purpose of deriving the value of metre, cause to be prepared a national prototype of the metre and shall cause rts accuracy to be certified by the International Bureau of Weights and Measures and shall thereupon deposit the same in the custody of the National Physical Laboratory, New Delhi.
+
+## Provision 23
+
 23. Custody, maintenance, etc. of national standards of weights and measures.- (1) The work relating to the realisation, establishment, custody, maintenance, determination, reproduction and updating of national standards of weights and measures shall, on the commencement of these rules, be the responsibility of the National Physical Laboratory.
 (2) The Central Government may call for such reports from, or issue such directions to, the National Physical Laboratory as it may think fit, in relation to all or any of the matters specified in sub-rule (1). THE GAZFlTE OF INDIA: EXTRAORDINARY PART II SI
+
+## Provision 24
+
 24. Realisation and establishment of the national standards of weights and measures based on 51 units.-(l) The National Physical Laboratory shall discharge the responsibility of realising and establishing the national standards of weights and measures on the basis of recommendations made from time to time, by the General Conference on Weights and Measures or the International Organisation of Legal Metrology, as the case may be.
 (2) The standards of weights and measures, so realised and established, shall be self-consistent.
 (3) For the purpose of establishing the national standards for the base units other than of mass, the National Physical Laboratory shall-
@@ -251,6 +157,9 @@ NATIONAL STANDARDS
 (b) determine or cause to be determined the value of the national standards as recommended by the General Conference on Weights and Measures and inter compare them, or cause to be inter compared, with the corresponding international standards
 (4) For the purpose of deriving the value of the kilogram, the National Physical Laboratory shall arrange the periodical determination of the value of the national prototype of the kilogram and the value of which is so determined, shall be the national standards of mass.
 (5) For the purpose of establishing the national standards for the derived and supplementary units the National Physical Laboratory shall prepare such standards, or objects or equipments, or both and determine periodically their value and accuracy in relation to the national standards of base units. -===============================
+
+## Provision 25
+
 25. Custody and maintenance of prototype standards.-(l) The national prototype of the kilogram and other standards, equipments and objects shall remainin the custodyof the NationalPhysicalLaboratory,New Delhi.
 (2) The national prototype of the kilogram and every other national standard, standard equipments and objects shall be maintained and realised periodically in accordancewith such instructions as the General Conferenceon Weightsand Measuresor the International Organisationof Legal(lIetrologyor any organisationconstituted by either of them may issuefrom time to time.
 (3) Where no instructionshave been issuedby the International Organisation referred to in sub-rule (2), any ConsultativeCommitteeconstituted may compile instructionsfor the proper maintenanceof national prototype, national standartis, standardsequipmentsand objects.
@@ -260,10 +169,25 @@ IPART II--SE Laboratory shall publish such values periodically but in any case a
 (6) The value determined in accordance with sub-rule (5) shall be deemed to represent the higher obtainable accuracy of such value in the country.
 CHAPTER IV
 REFERENCE, SECONDARY AND WORKING STANDARDS
+
+## Provision 26
+
 26. Reference Standard.- The expression "reference standard" means set of standard weight or measure which is made or manufactured by or on behalf of the Central Government for the verification of any secondary standard.
+
+## Provision 27
+
 27. Secondary Standard.- The expression "secondary standard" means set of standard weight or measure which is made or manufactured by or on behalf of the Central Government or State Government for the verification of any working standard.
+
+## Provision 28
+
 28. Working Standard.- The expression "working standard" means set of standard weight or measure which is made or manufactured by or on behalf of the Central Government or State Government for the verification of any standard weight or measure, other than national prototype, reference standard or secondary standards.
+
+## Provision 29
+
 29. Standards which are to be fabricated by the Mint.- Unless otherwise spedtled by the Central Government, all the reference, secondary and working 55 standards of mass and length and secondary and working standards of capacity shall be fabricated by the Metrological Wing of the Government of India Mint in Mumbai.
+
+## Provision 30
+
 30. Places where reference, secondary and working standards be kept.-
 (1) There shall be established by the Central Government, at such places as it may think lit, Reference Standard Laboratories for maintaining -su.ch reference, secondary and working standards as may be needed by the Central Government for the purpose of the Act.
 (2) The Indian Institute of Legal Metrology or any other Laboratory specified by the Central Government for this purpose may also maintain such reference, secondary and working standards, as may be necessary, for their functioning as a Metrological Laboratory of the level of a Reference Standard Laboratory.
@@ -273,7 +197,13 @@ REFERENCE, SECONDARY AND WORKING STANDARDS
 Provided that in the case of length measures such interval shall not exceed five years. =--
 (2) Every secondary standard shall be verified against the appropriate reference standard by the ReferenceStandard Laboratory, at an interval not exceedingtwo years.
 (3) Every working standard shall be verified against the appropriate secondary standard, by any of the laboratorieswhere secondarystandardsare maintained,at an interval not exceedingone year.
+
+## Provision 32
+
 32. Maintenance of Reference, Secondary and Working Standards.- Every reference standard, every secondary standard and every working standard, irrespective of the place where they are kept, shall be maintained as far as practicable in accordance with the guidelines issued by the NationalPhysical Laboratoryfrom time to time.
+
+## Provision 33
+
 33. Repeal and savings.- (1) The Standardsof Weightsand Measures(National Standards) Rules, 1988 (herein under referred to as the said rules) are hereby repealed.
 Providedthat such repealshall not affect:
 (a) the previous operations of the said rules or anything done or omitted to be dOrleor suffered therein; or
@@ -358,63 +288,10 @@ ILLUSTRATION Write m.kg/(s.A) or m.kg.s· A but not m.kg/s A
 (2) In a table of values for the same quantity or in a discussion of such values within a given context the same integral multiple or sub-multiple of a unit may be used for all items, even when some of the numerical values may be outside the range of 0 1 to 1000
 (3) For the purpose of expression of dimensions in mechanical engineering drawings only the millimetre.shall be used.
 
-**Citation candidates**
+## Provision 7
 
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 52]]
-
-## Provision 11
-
-11. II--SI(, 3(ii).—= I PAin Expression of Numbers _
-(1) To express numbers in connection with units of weights and measures, the dot shall be used to separate the integral part of numbers from the decimal part,
-(2) Numbers shall be divided in groups of three starting from the decimal point in order to faCilitate regarding and neither dots nor commas shall be inserted in the space between such group of numbers,
-ILLUSTRA TION Write 3211 468,02282 Not 3,211.468,022,82 or 3,211,468,022,82 THE FOURTH SCHEDULi • (See rule 15) Units Permitted to be used with base, Supplementary or Derived Units 1 Permitted units of time - (1) The permitted units in relation to time shall be as follows, namely: _ '
-(i) the minute, equal to 60 second (Symbol: min),
-(ii) the hour, equal to 3600 seconds or 60 minutes (Symbol: h), and
-(iii) the day, equal to 86,000 seconds or 24 hours (Symbol: d) The week, month and year shall correspond to the saka Calendar or the Gregonan calendar, 2, Permitted units of plane angle - The permitted units in relation to plane angle shall be as follows, namely: _
-(i) The degree, equal to rr/ radian (Symbol: 0),
-(ii) The minute, equal to rr/l radian or ( / ) (Symbol: ), and
-(iii) The second equal to rr/ radian or ( / ) (Symbol: ), 3 Permitted unit of volume - (1) The permitted unit of volume shall be litre (Symbol: I), The litre shall be equal to one thousand part of the cubic metre = 1 I = 1 dm:' 10- m
-(2) The litre shall not be used for work involving precise measurements Permitted unit of mass - (1) The permitted unit of mass shall be the tonne (Symbol: t). The tonne shall be equal to 1000 kilograms
-(2) Only the prefixes "kilo", "mega", "giga" and "tera" specified in the Third Schedule may be used with the tonne,
-THE FIFTH SCHEDULE (See Rule 16) SpeCial Units and their Symbols 1, Speciet unit of energy -The special unit of energy acquired by an electron shall be the electron volt. (Symbol: eV) The electron volt is the energy acquired by an electron in paSsing through a potential difference of one volt in vacuum 1 eV = 1 602 177 33 x 10 J
-2. Special unit of atomic mass- The special unit of mass of an atom shall be unified atomic mass unit. (Symbol u) The unified atomic mass unit is equal to the fraction 1/12 of the mass of an atom of the nucleus C 1 u = 1.6605402 x 10. kg
-3. Special units of stellar distance - (1) The first special unit of stellar distance shall be the astronomical unit. (Symbol: AU) The astronomical unit of distance is the length of the radius of the unperturbed circular orbit of a body of negligible mass moving round the Sun with a sidereal angular velocity of 0.017 202 098 950 radian per day of 86 400 ephemeris seconds. = 1 AU 149600 x 10 m Note: The symbol for stellar distance is not internationally uniform, for example the symbol used for stellar distance is uA in France, Au in England and AE in Germany.
-(2) The second special unit of stellar distance shall be parsec. (Symbol pc) The parsec is the distance at which one astronomical unit subtends an angle of one second of arc. = = 1 pc 206265 Au 30857 X 10 m.
-THE SIXTH SCHEDULE (See Rule 17) Temporarily accepted Units
-1. Unit of nautical distance - The unit of distance for use in marine and aerial navigation shall be the nautical mile is equal to a distance of 1852 metres.
-2. Unit of nautical velocity - The unit of nautical velocity for use in marine and aerial navigation shall be the knot. The knot is the velocity equal to one nautical mile per hour. = 1 kont (1852 13600) m/s, i.e 0514444 rn/s.
-3. Unit of wavelength of /ight-(1)The unit of wavelength of light shall be the angstrom. (Symbol: A) The angstrom is equal to 0.1 nanometre. 1A = 0.1nm = 10· m
-4. Unit of land measurement - (1) The first unit for measurement of land area shall be the 'are' (Symbol. a) The 'are' is the area of a square with sides of length 10 metres.
-(2) The second unit for measurement of land area shall be hectare (Symbol: ha) The hectare is the area of a square with sides of length 100 metres. 1 ha = 1hm = 10 m
-(3) The prefixes specified in the Third Schedule shall not be used with the 'are' or hectare.
-5. Unit of nuclear cross-section-The unit of nuclear crosS-section shall be the bam. (Symbol: b) The barn is the nuclear crOSS-sectionarea equal to 100 SQuarefemtometres. = 1 b 10-28m
-6. ( U S n ym it o bo f l p: r b e a s r s ) ure of flUid- The unit of pressure of fluid shall be the bar The bar shall be equal to 100 000 pascals 7. b U e ni 1 t 0 o 1 f 3 s 2 ta 5 n p d a a s r c d al a s t. mosphere- The unit of Standard atmosphere shall The standard atmosphere is the pressure exerted by air at mean sea level under the standard conditions -s~ecified by the General Conference on Weights and Measures.
-8. Special unit for acceleration due to gravity _ The Special unit for acceleration due to graVity for use in geodesey and geophYSics shall be the gal. (Symbol: Gal). The gal is equal to 1/100 metre per second square. . Unit of activity of radio-nuclides- The unit of activity of radio-nuclides' shall be the curie. (Symbol Ci) The curie is the quantity of any radioactive nuclide in which the number of disintegrations per second is 3.7)( 10 or 1 Ci = 3.7x 10 Sq
-0. Unit of exposure dose - The unit of exposure dose shall be the roentgen. (Symbol: R) The roentgen;s the exposure dose of an ionizing radiation which can produce in a quantity of air having a mass of one kilogram, ions of the same Sign carrying a total charge 2.58 x 10- coulomb, the density of energy flux being the same throughout the quantity of air taken. R = 2.58x10-4 Clkg Unit of velocity - The unit of velocity shall be kilometre per hour. (Symbol: kmlh) The kilo~e per hour is the velocity of a bOdy in kmilootmioentrew i h n ic o h ne W h h o e u n r. set in a uniform traverses a distance of one Unit of mass of special value - The unit of mass of special value shall be the caret. (Symbol: c) The caret is equal to five thOUsandth part of the kilogram It shall be sutsoendesf.o.r commercial transaCtions in diamonds, pearls and precious = tc 200mg Unit of mass for speCialuse - The unit ot mass for special use shall be the quintal. (Symbol: q) The quintal is equal to 100 kilograms. The qUintal may be USedin large commerCial transactions in food grain, farm produce and other consumer commodities.
-THE SEVENTH SCHEDULE (See rule 18) C.G.S units with special names • is value is that of the 'IT' calorie (5th International Conference on Properties of Steam, London, 1956) ,o* This soectat unit was employed to express wavelengths of X-rays *** This special unit was used to measure firewood
-PARTII-SEC
-THE NINTH SCHEDULE (See Rule 19) Important Physical Constants ! Quantity Symbol Value I Units Relative 1 Uncertainty J I ppm)
-GENERAL CONSTANTS Universal Constants speed of 'ight in vacuum c J299792458 ms- l i permeability of vacuum 1-10 I 4rr x 10- NA·t: (exact) I (exact) i, f12566370614.. 10- NA2 , permittivity of vacuum i1~-I i i i Eo =8.8 o 54187817 ~.. • I, 10'u Frn' (exact) Newtonian constant of i graVitation G 6.67259(85) 110- 128 i m kg- s· : Planck constant UI} electron volts, hi {e! Ih 6.6260755( 40) ! 10'J4Js, 0.60 I I hi (2rr) Ii --.- 4 1 0 1 5 3 4 5 5 6 7 6 2 9 6 ~ 6 1 ( 2 6 j 3 ) '1 1 O 0 ev J s s 0 0 6 3 0 0 I in electron volts h / {e 6.5821220120j_ 1O- eVs 0.30 Planck mass, m, (!:lEIG~ ---.---.-------+0i 2.17671(14) 10- kg 64 : ~ h P i l m anc c k = le (h n G gt / h c ) / I. Ip r !.1.61605(10) i_fO- m.~ 64 ' --._-( J J P J la ~ n = c - k time _1_ t ' 539056(34)..,. 1O- s 164 -"-(hG/~=) / _ - ----ELECTROMAGNETIC CONSTANTS ~entary charge-'_ e 1.6-02-1--7-73-~-4-~-)_--1-01--.'1-i""yc----,_l-0-.3-0---eth 2.41798836(72), /.10 AJ 10.30 I SWb 206783461(61) 10-1 f- ~ ---.~.f;~~~:;U;~X~~~:~_ -- ~' i -+- -----i:::--c:-=-----j ! 4~~. -.767(14~) ~'H.'. V' J ~antized Hall conductanc~ e Ih 3.87404614(17). 10' S.__ ~0.045 l.J:!!e Bohr magneton, IJB i 9.2740154(31) I 1O-<!4Jr 0.34 'eli/2me ~ I in electron volts, 5.78838263(52) 10 -:> eVT· 0.089 ~B/~ __.._. _. j. I J_!ll:!_ertz,lJB~. - i~=::+l 39962418142) I W"Hzp--l 030 J in wavenumbers, J..lB/hc_. _ 46.686437(14) _ I m' r': t 0.30 in kelvinsc.!JB/k
-0. 6717099(57) Kr' 8.5 ~rtz, I-IN~_b__ _ 0.089
 7. 6225914_(_23l__ i MHzr' 0.30 J ~in wavenuf"!1bE!r:.?~N/h£.-- ------ 2.54262281(77), 10- m-' r I in kelvins,~ _ --1. ------r:658246(31) --rw-4Krl 0.30 !
 8. 5F------1 ---A-TO.M.I.C:C.O.N.S_TA_NTS~--~ ---75 ; fine-structure constant., a I 729735308(33) ; ~lJoce2/h 10045 i inverse fine-structure I 137.0359895(61) constant 0.045 ! RYdberp, constant. 10973731.534(13) ; ~meca Ih 0.0012 , in hertz, Rooc 3.2898419499(39) I 10 Hz 0.0012 i in joules. Roohc I 2.1798~41(13~,1Q"OJ 0.60 I in eV. Roohcl{e} 136056981(81) leV 0.30 r Bohr radius. a/4lTR.. a, 0.529177249(24) I 1Q-10m 0.045 nCT;{e} i I 939.56563(28l _ i Mev I 0.30 mass ra~-io=bmnl me_ 11838.683662(40) -L-i 0.022 ass_Latio m, I mp ~01378404(9) ~ 0.009 ss ___ _M(n), f\.'1n..1008664904(~ ___+_!Q;:5kg/mol
 0. 014 ! Ac,n I 1 31959110(12) • 10 -m
 0. 089 J:: C 116~-- =tAc, n 2.10019445(19)
-0. 089 moment _I:!n 0.96623707(40) /10-"° rr' s.; 0.41 I I:!n I ~B 1 04187563(25) _ I 10-J 0.24 --'---_----I;~.-++g~~-- i 1=CP--i g~:=----~e~~~~:::I:.;,~~ej~~;~: netiC I moment ratio !,: +- I I ! neutron-protonmagnetic --nJn-T~;----tO.68497934(16f --+ 024-----1 i moment ratio......__._.....___. J__________ __ ~
-DEUTRERON i deuteron mass lr:!:l_Q_ L}.3435860(20)---: 1O. kg; 0.59 ~ . -.-.1---
-12. 013553214(24) i U 10.012 --- i lIn electron mass, m~L_/ i 1875.61339(57): MeV i 0.30 ! ~~~eron-electron mass i md/ me /3670483014(75) --.--L I 0.020 ! --I I _ I deuteron-proton mass---Tmd / mp --I-T999007496(6) 0.003 "~~:~:=~entJ~~'~!!~~= ratIo i~e:~~~:,:~~e~~r1eti-c--t-g-~~~t~~-~7~t~~~~6~~h--'g~~~ -.L16~--------1 --j : moment ratio. i! I ---1 j deutron-proton magnetic I IJd / IJp I 0 3070 122035(51) 0.017: moment ratio ! I. I ---l ! -:-_--:- -_-=---pj::f'lSlCO-CHEMICCAOl NS:rOOS-------.-:--.-------L morr 1 ~og.adro constant _ 1INA, L 16 022J 3367(36) 10 I ! 0.59 atomic mass constant m, 11.6605402(10) ! 10- kg 0.59 ' = rn, 1/12m(12C) m:-c2fe '-T f: - --.. '-: M-ev ------- - -t i 6.30--------1 i :-in electronvolts, --r93f494322a --.-.-,-:_~~~D-648K369~~--~:: i molar Planck constant fNAh ! 3.99031323(36), '1Q-l(jJSmorrn.:.~ J I NAhc O,1196265811l_' Jm mOrT _~089 I 1 I LD1olar~s constant _: R 8314510(7QL__ Jmol"K- 8.4. I k/{~.. f -.: ~ --L-~:~__..J.~-~-.___ __~; ; in wavenum~~j~_k_7h~ __ r6g-~()~~I($·9.) ---~~:TK~_'_--molar volume (ideal gas). I Vm i 2241410(19) Llmol 184 I " ! ~~i.15 K Ip=101325Pa. ! --I ---'T ; Loschmidtconstant~-'- no 26S-Er763(-23)----; NANm I ---Tv~------' T 2-i7110aTfg) T=273.15K, p=100"kPa" Llmol ~~~~~~~! i I jSJR -- T1S---'- ----j i e~~~~:~~o-ns-ta-n--t Tn-5-1693(-2-1-) -- --- -.......... - ---I constant)" I : -- 5 -- / - 2 -- + In {(2ITm --- u.- k -- T -- l - /h ' ) \Jff-----'" +I, -1 1 -- 6. 4856(21. ) _-kT /po} I 18 I T = 1 k, L _ = 100 kPa ~l4 THE GAZEITE OF INDIA: EXTRAORDINARY ---T ---~---------_--.--. I ~~e~a~~~~r:,:a~nconstant:ta ---- ----1567051 (19)-- --tw;m ' (rr2/602k4/h3c i I I-'--rc;---'--~~~~~diatiOnconstant· -t--=7-3:-.;-4::-:~17:::7:-:-4-;_-;;:9 -;1:(02-;;-::2m:-;--) _--=-0-=.6:-:-0--~- - --. - - I ----:;:-;-__ i second radiation constant, i C 1001438769(12) ! mK. 8.4 tI hc/k I _ I' ! Wien displacement law b 2.897756(24) _1O- mK 8.4 ! constant,.' ~b::--A"m-ax-T-::--'-------j------j----------+----i C /.... . The scalar magnitude of the neutron moment is listed here. The neutron magnetic dipole is directed oppositely to that of the proton..and corresponds to the dipole associaled with a spinning negative charge distribution. The vector sum lid:: lip + lin, is approximately satisfied. " The entropy of an ideal monoatomic gas of relative atomic weight Ar is given by S:: So+ 3/2 RhAr - RIA(p/po)+ 3/2 Rln (T/K)
-THE TENTH SCHEDULE (See Rule 20) The fOllowingco-efficients shall be used for the purpose of these rules: _
-1. Alcoholic strength - (a) The "alcoholic strength by volume" of a mixture of water and alcohol is the ratio of the volume of alcohol, measured at 200C, contained in the mixture to the total volume of the mixture measured at the same temperature The symbol is "%Vol".
-(b) The "alcoholic strength by mass" of a mixture of water and alcohol is the ratio of the mass of alcohol contained in the mixture to the total mass of the mixture. The symbol is "%mass". For the purpose of the inter-relation between these two strengths and between the density of the aqueous solution of alcohol, the International Recommendation No. 22 on Alcoholometry, together with the International Alcoholometric Tables, shall be used.
-2. Hardness numbers for materials - (a) Brinel/ Hardness Number _ A number related to the size of the permanent impression made by a ball indenter of specIfied size, pressed into the surface of the material under a specified load. The surface area of the impression is determined from the average measured diameter of the rim of the impression and from the ball diameter. In reporting Brinell hardness number, the International Recommendation No.9, on Verification and Calibration of Brine" Hardness Standards Blocks, shall be used
-(b) Diamond Pyramid or Vickers Hardness Number _ A number obtained by dividing the load in kilograms applied to a square-based pyramidal diamond indenter having included face angles of 136° by the surface area of the impression calculated from the measured diagonal of the impression. In reporting·diamond pyramid hardness, the International Recommendation No. 10, on Verification and Calibration of Vickers Hardness Standards BlOcks, shalf be used.
-(c) Rockwell Hardness NUmber - A number derived from net increase in depth of impression as the load on an indenter is increased from a fixed minimum load to high load and then returned to the minimum load. In reporting Rockwell hardness number on Rockwell B scale, the International Recommendation No, 11, on Verification and Calibration of Rockwell B Hardness Standardised Blocks, shall be used. Similarly, in reporting Rockwell hardness number on Rockwell C scale, the International Recommendation No. 12, on Verification and Calibration of Rockwell C Hardness Standardised Blocks, shall be used
-3. For the purpose of determining the sugar content present in the sugar solutions either of the two following coefficients may be used. Degree Brix or sugar degree (oS):_
-(a) Degree Brix is the percentage of sucrose present by mass in the sugar solution. In reporting the degree Brix, Indian Standard specification for Brix hydrometers: (IS 7324-1974) shall be used, till such time, the Director of Legal Metrology or the International Organisation of Legal Metrology prepares such document. ~ •
-(b) Sugar degree on the international sugar scale is defined as follows:-The 100° S point of the International Sugar Scale is fixed by the optical rotation 'IJ' undergone by the polarized light of the green line of the mercury isotope 198 (1J-546.2271mm in vacuum). When passing through a 200.000 mm length of sucrose solution in pure water, kept at a temperature of
-20. 000C.and containing 26.0160 g, weighed in a vacuum of pure sucrose per
-100. 000 em" of solution 'normal' sugar solution. A mass of 26.0160 9 of sucrose corresponds to 26.000 9 when this sucrose is weighed in air by means of weights with a density of 8000 kg/m fn air, at a standard pressure of 101325 Pascal, at a temperature of 20°C and a relative humidity of 50%. the density of this air therefore being 1.2 kg/m.
-4. Relative Humidity - It is the ratio of the actual vapour pressure of water vapours present in air at the temperature of measurement of the saturation vapour pressure over a plane liquid water surface at the same temperature. This is expressed as a pure number as percentage.
-5. ph is the logarithm to the base 10 of the inverse ofthe hydrogen ion concentration in a dilute ionic solution
-Explanation. A 0.04 molar hydrochloric acid solution will have hydrogen ion concentration of 10- mol and its ph value is 1.4. Similarly. 0.001 mol hydrochloric acid solution will have the hydrogen ion concentration of 10- mol and its ph value is 3. F. No.WM-9(6)/2010-Pt RAKESH KACKER, Addl. Secy.
 

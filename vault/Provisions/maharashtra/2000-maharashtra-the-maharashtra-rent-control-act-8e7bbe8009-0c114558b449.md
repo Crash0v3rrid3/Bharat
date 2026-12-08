@@ -102,10 +102,6 @@ Provided that, nothing in this section shall apply to,—
 (a) the premises referred to in sections 20 and 21;
 (b) the premises which are constructed or reconstructed in any housing scheme, undertaken by Government or the Maharashtra Housing and Area Development Authority or by any of its Boards established under section 18 of the Maharashtra Housing and Area XVIII of Development Act, 1976.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-
 ## Provision 7
 
 7. In this Act, unless there is anything repugnant to the subject or Definitions. context,—

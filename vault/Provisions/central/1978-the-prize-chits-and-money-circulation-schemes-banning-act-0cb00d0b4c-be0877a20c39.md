@@ -97,13 +97,6 @@ Explanation.—For the purposes of this section—
 (c) a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949), or a banking institution notified by the Central Government under section 51 of that Act or the State Bank of India constituted under section 3 of the State Bank of India Act, 1955 (23 of 1955), or a subsidiary bank constituted under section 3 of the State Bank of India (Subsidiary Banks) Act, 1959 (38 of 1959), or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), or a Regional Rural Bank established under section 3 of the Regional Rural Banks Act, 1976 (21 of 1976), or a co-operative bank as defined in clause (bii) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934); or
 (d) any charitable or educational institution notified in this behalf by the State Government, in consultation with the Reserve Bank.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-
 ## Provision 12
 
 12. Transitional provisions.—(1) Notwithstanding anything contained in this Act, a person conducting a prize chit or money circulation scheme at the commencement of this Act may continue to conduct such chit or scheme for such period as may be necessary for the winding up of the business relating to such chit or scheme, so however that such period shall not in any case extend beyond a period of two years from such commencement:

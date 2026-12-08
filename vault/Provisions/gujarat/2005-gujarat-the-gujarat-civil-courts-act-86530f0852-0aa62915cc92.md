@@ -156,10 +156,6 @@ MISCELLANEOUS
 (6) Notwithstanding the appointment of a vacation judge every civil court in the district shall, during the period it is adjourned for any vacation, be deemed to be closed for the purpose of section 4 of the Limitation Act, 1963.
 (7) On the reopening of any civil court after any vacation all suits, appeals and other proceedings pending before the vacation judge shall stand transferred to the civil court concerned in which it would have been instituted or pending but for the appointment of the vacation judge any decree, order or proceedings passed by the vacation judge shall be deemed to be a decree, order or proceeding passed by the court concerned.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 4]]
-
 ## Provision 23
 
 23. Subordination of civil courts.—(1) Subject to the other provisions of this Act and the rules and any other law for the time being in force, all civil courts in a district including the staff thereof shall, subject to the control of the High Court, be subordinate to the Court of District Judge.

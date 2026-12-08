@@ -144,10 +144,6 @@ MISCELLANEOUS
 
 14. Chairperson, Members and Employees of the Board to be public servants.—The Chairperson, members and employees of the Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 15
 
 15. Protection of action taken in good faith.—No suit, or prosecution or other legal proceeding shall lie against the Board, the Chairperson or any member or Secretary or any other officer or employee of the Board acting under the direction of the Board in respect of anything which is done or purported to be done in good faith under this Act.

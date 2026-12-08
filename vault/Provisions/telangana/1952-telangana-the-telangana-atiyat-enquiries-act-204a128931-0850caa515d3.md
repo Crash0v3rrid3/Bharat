@@ -39,10 +39,6 @@ Provided that claims to succession arising after the completion of Atiyat inquir
 (2) In the case of Atiyat grants specified in sub-clauses
 (ii) to (vi) of clause (b) of sub-section (1) of section 2, all Atiyat enquiries, enquiries as to claims to succession to, or any right, title or interest therein and matters ancillary thereto shall be held in Atiyat Courts in accordance with the provisions of this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/2014-the-andhra-pradesh-reorganisation-act-28bd88bfc5-5d2b42b7919c]]
-
 ## Provision 4
 
 4. Enquires as to Atiyat Grants in Jagirs.—Notwithstanding anything contained in section 3, continuance of Atiyat grants in the erstwhile Jagir areas or granted by erstwhile Jagirdars shall be subject to inquiries made for that purpose and for confirmation in accordance with rules made under this Act.

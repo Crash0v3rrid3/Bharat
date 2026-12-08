@@ -50,7 +50,3 @@ THE SCHEDULE (See section 2)
 20. The General Insurance Business (Nationalisation) Act, 1972 (57 of 1972).
 21. The Industries (Development and Regulation) Act, 1951 (65 of 1951).
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 63]]
-

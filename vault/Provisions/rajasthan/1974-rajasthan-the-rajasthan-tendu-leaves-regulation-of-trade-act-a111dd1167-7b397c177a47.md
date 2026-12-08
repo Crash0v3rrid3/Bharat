@@ -11,9 +11,37 @@ Original: [[Statutes/rajasthan/1974-rajasthan-the-rajasthan-tendu-leaves-regulat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) This Act may be called the Rajasthan Tendu Leaves (Regulation of Trade) Act. 1974.
+(2) It extends to the whole of the State of Rajasthan.
+(3) It shall come into force in such area or areas and on such date or dates as the State Government may, by notification in the official Gazette, specify.
+
+## Provision 2
+
+2. Definitions. - In this Act unless the context otherwise requires: -
+(a) “agent” means an agent appointed under section 4;
+(b) “Committee” means an Advisory Committee constituted of one or more forest divisions under sub-section (1) of section 6;
+(c) “Grower of tendu leaves” means, - (i) in respect of tendu plants grown in areas as may, from time to time, be constituted as reserved protected forests under the Rajasthan Forest Act, 1953 (Rajasthan Act XIII of 1953), the State Government;
+(ii) in respect of tendu plants grown in Panchayat areas as defined in clause (7) of section 88 of the Rajasthan Panchayat Act, 1953 (Rajasthan Act XXI of 1953). State Government; and
+(iii) In respect of tendu plants grown in areas not covered by sub-cluse (i) and (ii):-1 (A) The State Government, where the tendu plant is grown on unoccupied land as defined in clause (27) of section 5 of the Rajasthan Tenancy Act, 1955 or on pasture land as defined in clause (28) of section 5 of the said Act; (B) The land holder or the tenant grow as the case may be in a unit on which the tendu plants and includes every person who, from time to time, clams title to such tendu plants through him; (C) The Bhoodan holder under the Rajasthan Bhoodan Yagna Act, 1954 (Rajasthan Act XVI of 1954) and Gramdan Kisan under the Rajasthan Gramdan Act. 1971 (Rajasthan Act XII of 1971). As the case may be, in a unit on which the tendu plants grow and includes every person who, from time to time, claims title to such tendu plants through him;
+(d) “licensed vendor” in relation to tendu leaves means a person to whom licence is granted under section 13 for retail sale of such leaves;
+(e) “retail sale” means a sale of tendu leaves not exceeding such quantity as the State Government may, by notification in the official Gazette. Specify in respect of such leaves;
+(f) “specified area” means the area specified in the notification under sub-section 1;
+(g) “tenant” shall have the same meaning as is assigned to this expression by clause (43) of section 5 of the Rajasthan Tenancy Act, 1955;
+(h) “unit” means a sub-division of a specified area constituted into a unit under section 3;
+(i) Words and expressions used but not defined in this Act and defined in the Rajasthan Forest Act. 1953 (Rajasthan Act. XIII of 1953) shall have the same meaning respectively for the purpose of this Act, as assigned to them in that Act;
+
+## Provision 3
+
+3. Constitution of units. - The State Government may divide every specified area into such number of units as it may deem fit.
+
 ## Provision 4
 
 4. Appointment of agents. – (1) The State Government may, for the purpose of purchase of, and trade in, tendu leaves on its behalf appoint one or more agents in respect of different units and any such agent may be appointed in respect of more than one unit. (2) The terms, conditions and the procedure for appointment of agents shall be such as may be prescribed.
+
+## Provision 5
+
 5. Restriction on purchase or transport of tendu leaves. - (1) on this issue of a notification under sub-section (3) of section 1 in any area, no person other than;
 (a) The State Government;
 (b) An officer of the State Government authorized in writing in that behalf; or
@@ -25,17 +53,26 @@ Explanation III –A person having no interest in the holding who was acquired a
 (a) a grower of Tendu Leaves may transport his leaves from any place within the unit wherein leaves have grown to any other place in that unit; and
 (b) tendu leaves purchased from the State Government or any officer of agent specified in the said sun-section by any person for manufacture of bidis within the State or by any person for sale outside the State or by the licensed vendor may be transported by such person or such vendor outside the unit in accordance with the terms and condition of a permit to be issued in that behalf by such authority and in such manner as may be prescribed.
 (3) Any person desiring to sell tendu leaves may sell them to the aforesaid Government Officer or agent at any deport situated within the said unit; Provided that the State Government, the Government Officer or agent shall not be bound to repurchase tendu leaves once sold to it.
+
+## Provision 6
+
 6. Constitution of advisory committee.- (1) the State Government shall, for each year commencing on the 1st day of July and ending on the 30th day of June next following constitute an Advisory Committee for one or more forest divisions in the state consisting of not more than five members as may be notified by the State Government from time to time for the purpose of advising the State Government in the matter of fixation, from time to time, of a fair and reasonable price of tendu leaves at which tendu leaves may be purchased by the State Government or its authorized officer or agent as are offered for sale in such division or divisions in accordance with the provisions of this Act; Provided that one of the members shall be from amongst the traders of tendu leaves or manufacturers of bidis and one member shall be from amongst the member of the Vidhan Sabha representing the area.
 (2) It shall also be the duty of the committee to advise the State Government on such other matters as may be referred to it by the State Government.
 (3) The business of the committee shall be conducted in such manner as may be prescribed
 (4) The member of the committee shall be entitled to such allowances as may be prescribed.
 (5) The committee shall tender its advice to the State Government within such period as the State Government may, for each Committee, specify in this behalf.
+
+## Provision 7
+
 7. State Government to fix price in consultation with committee.- The State Government shall, after consultation with the committee constituted under section 6, fix the price 3 at which tendu leaves shall be purchased by it or any of its authorized officer or agent from growers of tendu leaves during the year for which the committee in constituted under sub-section (1)of section 6 and shall publish the same in the Official Gazette and in such other manner as may be prescribed and the price so fixed shall not be altered during the year to which the price relates; Provided that, if the committee falls to tender advice within the period specified under sub-section (5) of section 6 or such further period not exceeding fifteen days as the State Government may allow, the State Government may proceed to fix the price without consultation with the committee; Provided further that different prices may be fixed foe different units, and in so doing regard shall be had amongst other things to:-
 (a) Prices of tendu leaves obtained or fixed under this Act or any other enactment during the preceding three years in respect of the area comprised in the unit;
 (b) The quality of the tendu leaves grown in the unit;
 (c) Transport facilities available in the unit;
 (d) The cost of transport; and
 (e) The general level of wages for unskilled labour prevalent in the unit.
+
+## Provision 8
+
 8. Opening of depots and publication of price lists, etc, at the depot.-There shall be set up in each unit such number of depots, and at such places, as the State Government may, taking into consideration the convenience of the growers of tendu leaves, direct and a price list of tendu leave fixed by the State Government under section 7 and the hours of business shall be prominently displayed on a notice board kept for the purpose at every such depot.
 
 ## Provision 9
@@ -51,26 +88,59 @@ Provided that in the case of any dispute, the Divisional Forest Officer or such 
 ## Provision 10
 
 10. Registration. – Every grower of tendu leaves other than the State Government, shall, if the quantity of leaves grown by him during a year is likely to exceed such quantity as may be prescribed get himself registered in the prescribed manner.
+
+## Provision 11
+
 11. Registration of manufacturer of bidis and exporters of tendu leaves. - (1) Every manufactures of bidis and every exporter of tendu leaves shall get himself registered within such period, on payment of such fee and in such manner as may be prescribed. (2) Every manufactures of bidis and every exporter of tendu leaves registered under subsection (1) shall furnish such declarations, accounts and returns in such forms and to such officer and at such intervals as may be prescribed.
+
+## Provision 12
+
 12. Disposal of tendu leaves. - Tendu Leaves purchased by the State Government or by its officer or agent under this Act shall be sold or otherwise disposed of in such manner as the State Government may direct.
+
+## Provision 13
+
 13. Retail sale of tendu leaves. - (1) No person shall engage himself in retail sale of tendu leaves except under a license granted under this section.
 (2) The State Government may, for the purpose of facilitating retail sale of tendu leaves within the state; grant license to as many persons as it may deem fit.
 (3) Any person who desires to engage himself in retail sale of tendu leaves shall make an application in such form, to such authority and in such manner as may be prescribed.
+
+## Provision 14
+
 14. Delegation of powers. - The State Government may, by order, delegate any of its powers or functions under this Act or the rules made there under to any officer or authority not below the rank of an Assistant Conservator of Forest who shall exercise or perform the same, subject to such conditions and restriction as the State Government may specify in the order. 5
+
+## Provision 15
+
 15. Power of entry, search, seizure, etc.- (1) Any Forest Officer not below the rank of a Forester or any police officer not below the rank of an Assistant Sub-Inspector or any person authorized by the State Government may with a view to securing compliance with the provisions of this Act or the rules made there under or to satisfying himself that said provisions have been complied with;
 (i) stop and search any person, boat or vehicle intended to be used for the transport of tendu leaves;
 (ii) enter and search any place;
 (iii) seize tender leaves in respect of which he suspects that any provision of this Act or the rules made there under has been is being or is about to be contravened along with the receptacle containing such leaves, or the vehicle or boats used in carrying such leaves.
 (2) The provisions of section 100 of the Code Criminal Procedure, 1973 (Central Act 2 of 1974) relating to search and seizure, shall so far as may be, apply to searches and seizures under this section
+
+## Provision 16
+
 16. Penalty. - if any person contravenes any of the provisions of this Act or the rules made there under. (a) The shall be punishable with imprisonment which may extend to one year or with fine which may extend to five hundred rupees or with: and
 (b) The tendu leaves in respect of which such contravention has been made or such part thereof as the court may deem fit shall be forfeited to the Government; Provided that if the Court is of the opinion that it is not necessary to direct forfeiture in respect of the whole, or any part of the leaves, as the case may be, it may, for reasons to be recorded refrain from doing so.
+
+## Provision 17
+
 17. Attempts and abetment. - Any person who attempts to contravene or abets the contravention of any provision of this Act or the rules made there under shall be deemed to have contravened such provision.
+
+## Provision 18
+
 18. Cognizance of offences.- No court shall cognizance of any offence punishable under this Act except on a report in writing of the constituting such offence made by any Forest Officer not below the rank of a Divisional Forest Officer or by any other officer as may be authorized by the Government in this behalf
+
+## Provision 19
+
 19. Compounding offences. - (1) The State Government may, by notification, empower a Forest officer to accept from any person against whom a reasonable suspicions exists that he has committed an offence punishable this Act, a sum of money by way of compensation for the offence which such person is suspected to have committed.
 (2) On the payment of such sum of money to such officer the suspected persons shall be discharged the property, other than tendu leaves, if any, seized shall be released, and on further proceeding shall be taken against such person of property. 6
 (3) A Forest Officer shall not be empowered under this Act unless he is a Forest Officer, of a rank not inferior to that of a Divisional Forest Officer, and the sum of money accepted as compensation under sub-section (1) shall in no case exceed the sum of one thousand rupees.
+
+## Provision 20
+
 20. Savings in respect of acts done in good faith. - (1) No suit, prosecution or other legal proceedings shall he against any person for anything which is in good faith done or intended to be so done in pursuance of this Act or the rules made there under.
 (2) No suit or other legal proceedings shall lie against the State Government for any damage caused or likely to be caused or any injury suffered or likely to be suffered by virtue of the provisions of this Act or by anything which is in good faith done or intended to be so done in pursuance of this Act or the rules made thereunder.
+
+## Provision 21
+
 21. Power to make rules. - (1) the State Government may subject to the condition of previous publication, make rules to carry out all or any of the provisions of this Act.
 (2) In particular and without prejudice of generality of the foregoing powers, such rules may provide for all or any of the following matters, namely:-
 (a) The terms, condition and the procedure for appointment of agents under section 4; (b) The terms and conditions of a permit subject to which tendu leaves may be transported, the authority by which and the manner in which such permit shall be issued under clause
@@ -86,6 +156,9 @@ Provided that in the case of any dispute, the Divisional Forest Officer or such 
 (h) The form in which, the authority to whom and the manner in which an application under sub-section (3) of section 13 shall be made; 7
 (i) Any other matter which is either expressly or impliedly required to be prescribed under this Act.
 (3) Every rule made under this Act, shall be laid as soon as may be after it is made, before the House of the State Legislature while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, the House agrees in making any modification In the rule or the House agrees that the rules should not be made, and notifies such decision in the Official Gazette, the rules shall from the date of publication of such notification have effect only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 22
+
 22. Rajasthan Forest Act, 1953 and other laws not to apply to tendu leaves for purposes covered under this Act.-(1)Nothing contained in the Rajasthan Forest Act, 1953 (Rajasthan Act XIII of 1953) shall apply to tendu leaves in respect of matters for which provisions are contained In this Act.
 (2) Nothing contained in any other law, rule, order or in any other thing having a force of law in any part of the State shall apply to tendu leaves in respect of matters for which provisions are contained in this Act.
 23. Removal of difficulties:- If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order, do anything not inconsistent with such provisions, which appear to it to be necessary or expedient for the purpose of removing the difficulty.

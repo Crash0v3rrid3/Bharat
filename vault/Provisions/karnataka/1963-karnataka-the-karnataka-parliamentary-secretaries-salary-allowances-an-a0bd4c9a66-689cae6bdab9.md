@@ -22,9 +22,21 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) “Parliamentary Secretary” means a member of the Karnataka Legislative Assembly or the Karnataka Legislative Council appointed as a Parliamentary Secretary by the Chief Minister;
 (b) “prescribed” means prescribed by rules made under this Act;
 (c) x x x
+
+## Provision 3
+
 3. Salary and allowances of Parliamentary Secretary.- A Parliamentary Secretary shall be entitled to such salaries and allowances as are admissible to a Minister, Minister of State or a Deputy Minister under the Karnataka Minister's Salaries and Allowances Act, 1956, as may be specified by the Government from time to time
+
+## Provision 4
+
 4. Parliamentary Secretary not to draw salaries and allowances as member.- A Parliamentary Secretary shall not, while he draws salary and allowances for his office, be entitled to any salary and allowances as a member of Legislative Assembly or Legislative Council, as the case may be
+
+## Provision 5
+
 5. Functions and duties of Parliamentary Secretary.- The funtions and duties of a Parliamentary Secretary shall be such as may be specified by the Chief Minister or a Minister to whom he is the Parliamentary Secretary
+
+## Provision 6
+
 6. Oath of Office and of Secrecy.- Before a Parliamentary Secretary enters upon his office, the Chief Minister shall administer to him the oath of office and of secrecy according to such form as may be specified by the Government in this behalf.
 
 ## Provision 7

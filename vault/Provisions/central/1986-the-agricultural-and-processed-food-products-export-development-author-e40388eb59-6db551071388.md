@@ -204,10 +204,6 @@ CONTROL BY THE CENTRAL GOVERNMENT
 (2) All Scheduled products to which any order under sub-section (1) applies, shall be deemed to be goods of which the export has been prohibited under section 11 of the Customs Act, 1962 (52 of 1962), and all the provisions of that Act shall have effect accordingly.
 (3) If any person contravenes any order made under sub-section (1), he shall, without prejudice to any confiscation or penalty to which he may be liable under the provisions of the Customs Act, 1962 (52 of 1962), as applied by sub-section (2), be punishable with imprisonment for a term which may extend to one year, or with fine, or with both.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
-
 ## Provision 20
 
 20. Directions by the Central Government.—The Authority shall carry out such directions as may be issued to it from time to time by the Central Government for the efficient administration of this Act.

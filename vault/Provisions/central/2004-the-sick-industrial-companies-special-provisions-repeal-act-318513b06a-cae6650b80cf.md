@@ -23,6 +23,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) “Board'' means the Board for Industrial and Financial Reconstruction established under section 4 of the Sick Industrial Companies (Special Provisions) Act, 1985 (1 of 1986);
 (c) words and expressions used herein and not defined but defined in the Sick Industrial Companies (Special Provisions) Act, 1985 (1 of1986), shall have the meanings respectively assigned to them in that Act.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 4]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 5]]
+
 ## Provision 3
 
 3. Repeal of Act 1 of 1986 and dissolution of Appellate Authority and Board.—The Sick Industrial Companies (Special Provisions) Act, 1985(hereinafter referred to as the repealed enactment) is hereby repealed and the Appellate Authority and the Board stand dissolved.
@@ -48,7 +53,7 @@ Provided also that in case, the statutory period within which an appeal was allo
 
 **Citation candidates**
 
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 31]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 18]]
 
 ## Provision 5
 
@@ -62,10 +67,6 @@ Provided also that in case, the statutory period within which an appeal was allo
 (g) affect any principle or rule of law, or established jurisdiction, form or course of pleading, practice or procedure, or existing usage, custom, privilege, restriction, exemption, office or appointment, notwithstanding that the same respectively may have been in any manner affirmed or recognised or derived by, in, or from, the repealed enactment;
 (h) revive or restore any jurisdiction, office, custom, liability, right, title, privilege, restriction, exemption, usage, practice, procedure or other matter or thing not now existing or in force.
 (2) Save as otherwise provided in section 4 and in sub-section (1) of this section, the mention of particular matters in the said section and sub-section shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 6
 

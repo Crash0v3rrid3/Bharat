@@ -138,6 +138,9 @@ AND ADDITIONAL COUNTERVAILING DUTY
 27. Prohibition of cutting down or destroying excise trees - No person shall without the permission of the Collector or such officer as may be empowered by the Government in this behalf, cut down or destroy any excise tree XXXXX. Such permission may be given subject to such conditions and on payment of such fees as may be prescribed.
 CHAPTER VI
 LICENCES AND PERMITS
+
+## Provision 28
+
 28. Form and conditions of licence, etc. - (1) Every permit issued or licence granted under this Act shall be issued or granted on payment of such fees, for such period, subject to such restrictions and conditions, and shall be in such form and shall contain such particulars, as may prescribed.
 (2) The conditions prescribed under sub-section (1) may include provision of accommodation by the licensee to excise officers at the licenced premises on the payment of rent or other charges for such accommodation at or near the licensed premises and the payment of the costs, charges and expenses (including the salaries and allowances of the excise officers) which the Government may incur in connection with the supervision to ensure compliance with the provisions of this Act, the rules made thereunder and the licence.
 29. Power to take security and counterpart agreement - Subject to such rules as may be prescribed, any authority granting licence under this Act may require the licensee-
@@ -145,6 +148,9 @@ LICENCES AND PERMITS
 (b) to execute a counterpart agreement in conformity with the tenor of his licence.
 30. Technical defects, irregularities and omissions - (1) No licence granted under this Act shall be deemed to be invalid by reason merely of any technical defect, irregularity or omission in the licence or in any proceedings taken prior to the grant thereof.
 (2) The decision of the Commissioner as to what is a technical defect, irregularity or omission, shall be final.
+
+## Provision 31
+
 31. Power to cancel or suspend licence, etc. - (1) Subject to such restrictions as may be prescribed, the authority granting any licence or permit under this Act irrespective of the period to which the license or permit relates,-
 (a) if any duty or fee payable by the holder thereof is not duly paid; or
 (b) in the event of any breach by the holder thereof, or by any of his servants or by any one acting on his behalf with his express or implied permission, of any of the terms and conditions thereof; or
@@ -175,6 +181,9 @@ OFFENCES AND PENALTIES
 (a) (b) (e) (f) (h) and (i) with imprisonment for a term which shall not be less than six months and which may extend upto one year and with fine which may extend upto rupees ten thousand.
 35. Penalty for rendering denatured spirit fit for human consumption -Whoever renders or attempts to render fit for human consumption any spirit, which has been denatured or has in his possession any spirit in respect of which he knows or has reason to believe that any such attempt has been made, shall on conviction, be punished with imprisonment for a term which shall not be less than two years but which shall not exceed five years and with fine which may extend to five thousand rupees.
 Explanation - For the purposes of this section it shall be presumed, unless and until the contrary is proved, that any spirit, which is proved on chemical analysis to contain any quantity of any of the prescribed denaturants, is or contains or has been derived from denatured spirit.
+
+## Provision 36
+
 36. Penalty for misconduct of licensees, etc. - (1) Whoever being the holder of a licence or permit granted or issued under this Act or being in the employ of such holder and acting on his behalf,-
 (a) fails to produce such licence or permit on demand by any excise officer or any other officer duly empowered to make such demand; or
 (b) wilfully does or omits to do anything in breach of any of the conditions of his licence or permit not otherwise provided in this Act; or
@@ -251,10 +260,6 @@ Provided that no such order shall be made until the expiration of one month, fro
 46D. Order of confiscation not to interfere with other -punishments. The order of confiscation under sub-section (2) of section 46 or section 46B shall not prevent from initiation of criminal proceedings against the accused under this Act. The result of criminal proceedings either acquittal or conviction or otherwise under the provisions of this Act, will have no bearing on the order of confiscation passed under this Act.
 46E. Bar of jurisdiction - Central Act 2 of 1974.Notwithstanding anything contained in the Code of Criminal Procedure, 1973 when the Deputy Commissioner of Prohibition and Excise or the appellate authority is seized with the matter under this Act, no court shall entertain any application in respect of excisable articles, any package, covering, receptacle, any animal, vehicle or other conveyance used in carrying such articles as far as its release, confiscation is concerned and the jurisdiction of the Deputy Commissioner of Prohibition and Excise or the appellate authority with regard to the disposal of the same shall be exclusive.
 46F. Property confiscated when to vest in Government - When an order of confiscation of any property has been passed under section 46 and such order has become final in respect of the whole or any portion of such property, such property or portion thereof, as the case may be, shall vest in Government free from all encumbrances.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 47
 

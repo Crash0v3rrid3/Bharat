@@ -11,6 +11,52 @@ Original: [[Statutes/tamil-nadu/1983-tamil-nadu-the-tamil-nadu-co-operative-soci
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 46
+
+46. Register of members. __ Any register or list of members or shares kept by any registered society shall be prima facie evidence of any of the following particulars entered therein, namely.-
+(a) the date on which the name of any person was entered in such register or list as a member; and
+(b) the date on which any such person ceased to be a member.
+47. Proof of entries in societies’ books.__ (1) A copy of any entry in a book of a registered society regularly kept in the course of business shall, if certified in such manner as may be prescribed, be received in any suit or legal proceeding as prima facie evidence of the existence of such entry, and shall be admitted as evidence of the matters, transactions and accounts therein recorded in every case where, and to the same extent, as the original entry itself is admissible.
+(2) No officer or liquidator of a registered society and no officer in whose office the books of a registered society are deposited after liquidation shall, in any legal proceeding to which the society or the liquidator is not a party, be compelled to produce any of the society’s books the contents of which can be proved under sub-section (1), or to appear as a witness to prove the matters, transactions and accounts therein recorded, unless by order of the Court or the arbitrator made for a special cause.
+48. Deduction from salary, wages or gratuity.__ (1) A member of a registered society may execute an agreement in favour of that society providing that-
+(a) his employer or the officer disbursing his salary or wages shall be competent, on a requisition in writing from the society to deduct every month from the salary or wages payable to him such amount as may be specified in the requisition towards the amount; and
+(b) if he ceases to be an employee, his employer shall be competent on a requisition in writing from the society to deduct from the gratuity payable to such employee such amount as may be specified in the requisition towards the entire balance, due by him to the society in respect of any debt or other demand owing by the member to the society.
+(2) (a) Where any such agreement as is referred to in sub-section (1) has been executed by a member of a registered society, the employer or the officer disbursing the salary or wages of such member shall, on receipt of a requisition from the society, make the deduction from the salary or wages or the gratuity, as the case may be, payable to the member in accordance with the requisition, and pay, within a period of fourteen days from the date on which such deduction is made in respect of any society or class of societies, the amount so deducted to the society.
+(b) Where the amount to be deducted in any month in accordance with the requisition made by a society, or where a requisition has been made by two or more societies in respect of the same person, the total amount to be deducted in accordance with all the requisitions exceeds one-half of his gross salary or wages for the month, the employer or the officer disbursing the salary or wages shall deduct from the salary or wages of such person only a sum representing one-half of his gross salary or wages for the month. The amount deducted shall, where deductions have been made against requisitions received from two or more societies, be paid by the employer or the officer disbursing the salary or wages to all the societies in proportion to the amounts to be deducted according to their requisitions:
+Provided that where any amount is due to such class of registered societies as may be prescribed, the entire net salary or wages for the month or such portion thereof as may be prescribed in respect of any such class of societies may be deducted and paid as aforesaid.
+(c) Where a requisition has been made by two or more societies for deduction from the gratuity in respect of the same person, the amount deducted from the gratuity shall be paid by the employer to all the societies in proportion to the amounts to be deducted according to their requisitions.
+(3) The employer or the officer disbursing the salary or wages shall maintain such registers as may be prescribed.
+(4) The provisions of this section shall apply to all such agreements of the nature referred to in sub-section (1) as are in force at the commencement of this Act and also to agreements of the said nature executed by the members of any society registered or deemed to be registered in any other State having receiprocal arrangements with the State of Tamil Nadu.
+(5) The requisition in writing from any society registered or deemed to be registered in any other State having reciprocal arrangements with the State of Tamil Nadu in respect of a member of that society who, for the time being is employed in the State of Tamil Nadu, received by his employer or the officer disbursing the salary or wages of such member, shall be acted upon as if such requisition had been made by a society registered in the State of Tamil Nadu and the provisions of sub-section (2) in so far as it applies to a requisition made under sub-section (1) shall apply to requisition made under this sub-section.
+(6) If any employer or the officer disbursing the salary or wages of any such member as is referred to in sub-section (1) or sub-section (5), fails to comply with any of the provisions of this section, he shall be punishable with fine which may extend to five thousand rupees and in the case of a continuing offence, with further fine of five hundred rupees for each day on which the offence is continued after conviction therefor.
+(7) The provisions of this section shall apply notwithstanding any law to the contrary for the time being in force.
+(8) Without prejudice to any other mode of recovery which is being taken or may be taken under this Act or any other law for the time being in force, any sum deducted under sub-section (2) or sub-section (5) but not paid to the society within a period of fourteen days on which such deduction is made may be recovered together with the interest at such rate as may be prescribed from the date of such deduction and the costs involved in such recovery as if it were an arrear of land revenue and for the purposes of such recovery, the Registrar shall have the powers of a Collector under the Tamil Nadu Revenue Recovery Act, 1864 (Tamil Nadu Act II of 1864).
+(9) Nothing contained in this section shall apply to establishments under a railway administration operating any railway as defined in clause (20) of Article 366 of the Constitution.
+Explanation.__ For the purpose of this section and the Explanation under clause (a) of section 143 “State having reciprocal arrangements with the State of Tamil Nadu” means such State having reciprocal arrangements as the Government may, by notification, specify in this behalf.
+49. Exemption from compulsory registration of the instruments relating to share and debentures of registered society.__ Nothing in clauses (b) and (c) of sub-section (1) of section 17 of the Registration Act, 1908 (Central Act XVI of 1908), shall apply to –
+(1) any instrument relating to shares in a registered society, notwithstanding that the assets of such society consist in whole or in part of immovable property; or
+(2) any debenture issued by any such society and not creating declaring, assigning, limiting or extinguishing any right, title or interest to or in immovable property except in so far as it entitles the holder thereof to the security afforded by a registered instrument whereby the society has mortgaged, conveyed or otherwise transferred the whole or part of its immovable property or any interest therein to trustees, upon trust for the benefit of the holders of such debentures; or
+(3) any endorsement upon, or transfer of, any debenture issued by any such society.
+50. Recovery of moneys due to registered society as arrears of land revenue.__(1) Without prejudice to any other mode of recovery which is being taken or may be taken under this Act or any other law for the time being in force, any moneys due to a registered society may be recovered as if it were an arrear of land revenue, and for the purposes of such recovery the Registrar shall have the powers of a Collector under the Tamil Nadu Revenue Recovery Act, 1864 (Tamil Nadu Act II of 1864).
+(2) Where any moneys due to any registered society is recoverable from any person and the immovable property of such person is brought to sale under the provisions of the Tamil Nadu Revenue Recovery Act, 1864 (Tamil Nadu Act II of 1864) and the registered society is the purchaser at such sale, the provisions of section 36 of the said Act shall apply to such sale as if the third and fourth clauses of the said section 36 were omitted.
+51. Powers to exempt from stamp duty and registration fee.__ The Government, by notification, may, in the case of any registered society or class of registered societies, remit-
+(a) the stamp duty not being the stamp duty referred to in clause (a) of sub-section (2) of section 9 of the Indian Stamp Act, 1899 (Central Act II of 1899), with which, under any law for the time being in force, instruments executed by or on behalf of or in favour of a registered society or by an officer or member and relating to the business of such society or any class of such instruments or decisions, awards or orders of the Registrar or arbitrators under this Act are respectively chargeable; and
+(b) any fee payable under the law of registration for the time being in force.
+CHAPTER VI. STATE AID TO REGISTERED SOCIETIES.
+52. Investment by Government in registered societies.__(1) The Government may subscribe directly to the share capital of a registered society.
+(2) Notwithstanding any agreement to the contrary, the Government shall not be entitled to any dividend on the shares taken by them with any such registered society at a rate higher than that at which such dividend is payable in respect of any other share in that society.
+53. Provision of funds by Government to apex society.__ The Government may, subject to appropriation by law, provide moneys to a registered society (hereafter in this chapter referred to as the apex society) for the purchase of shares in other registered societies.
+54. Partnership of Government with apex society.__(1) An apex society which is provided with moneys by the Government under section 53 shall, with such moneys, establish a fund to be called the “Principal State Partnership Fund”.
+(2) An apex society shall utilize the Principal State Partnership Fund for the purpose of –
+(a) directly purchasing shares in other registered societies;
+(b) providing moneys to a registered society (hereafter in this chapter referred to as the central society) to enable that society to purchase shares in other registered societies (hereafter in this chapter referred to as the primary societies)
+(c) making payments to the Government in accordance with the provisions of this chapter; and for no other purpose.
+55. Subsidiary State Partnership Fund.__(1) A Central society which is provided with moneys, by an apex society from the Principal State Partnership Fund shall, with such moneys, establish a fund to be called the “Subsidiary State Partnership Fund”.
+(2) A central society shall utilize the Subsidiary State Partnership Fund for the purpose of –
+(a) purchasing shares in primary societies;
+(b) making payments to the apex society in accordance with the provisions of this chapter; and for no other purpose.
+56. Approval of Government for purchase of shares.__ No shares shall be purchased in a registered society from the moneys in the Principal State Partnership Fund or the Subsidiary State Partnership Fund except with the previous approval in writing of the Government.
+
 ## Provision 57
 
 57. Liability to be limited in respect of certain shares. __Where shares are purchased in a registered society by –
@@ -70,6 +116,10 @@ Provided also that in the case of any registered society with accumulated losses
 Explanation __For the purpose of this section “current profit” means the notional net profit of the registered society for the current year without taking into account the accumulated loss at the end of the previous year.
 70. Expenditure from funds. __No registered society shall incur any expenditure out of its funds for any purpose not directly connected with the management or business of that society or on advertisement except in accordance with the rules made in this behalf.
 71. Properties not to be misused.__ No property of a registered society, whether movable or immovable shall be used or allowed to be used except in accordance with the provisions of this Act, the rules and the by-laws.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 72
 
@@ -268,6 +318,10 @@ Provided that no dispute relating to, or in connections with any election shall 
 (b) Notwithstanding anything contained in clause (a), the Registrar may admit a dispute after the expiry of the period of limitation if the applicant satisfies the Registrar that he had sufficient cause for not referring the dispute within such period and the dispute so admitted shall be a dispute which shall not be barred on the ground that the period of limitation has expired.
 CHAPTER XI. INSURED CO-OPERATIVE BANKS.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation/state-tamil-nadu/b828ffd24ef277ff-429c1eb052eb#Provision 41]]
+
 ## Provision 91
 
 91. Order for winding up, division, amalgamation, etc., of insured co-operative bank not to be made without sanction of Reserve Bank of India.__ Notwithstanding anything contained in this Act, in the case of an insured co-operative bank –
@@ -362,6 +416,9 @@ CHAPTER XIII. LIFT IRRIGATION SOCIETIES.
 107. Prohibition against withdrawal of membership.__ Notwithstanding anything contained in this Act or in any other law for the time being in force, no member of a lift irrigation society shall, so long as he continues to own the land for which water is supplied by the lift irrigation society or any portion thereof, be entitled to withdraw his membership:
 Provided that the lift irrigation society may, subject to such conditions as may be prescribed, permit any member to withdraw.
 108. Regulation of supply of water.__ The board of a lift irrigation society shall have the right to regulate the supply of water from the works of the society in accordance with such regulations as may be made by the board in this behalf with the approval of the Registrar.
+
+## Provision 109
+
 109. Admission of transferees of land and heirs, etc., as members.__ Where a member of a lift irrigation society.-
 (i) sells or otherwise transfers any land for which water is supplied by the lift irrigation society or any portion thereof; or
 (ii) dies; the transferee, or the heir or the legal representative, as the case may be, shall, if he is qualified for membership of such society on application made in the form, if any, prescribed for the purpose, be admitted by the board as a member of the lift irrigation society:
@@ -419,6 +476,9 @@ Provided that, the rights of the primary agriculture and rural development bank 
 125. Mortgage not to be questioned on insolvency of mortgagor.__ Notwithstanding anything contained in the Presidency Towns Insolvency Act, 1909 (Central Act III of 1909) or the Provincial Insolvency Act, 1920 (Central Act V of 1920), a mortgage executed in favour of a primary agriculture and rural development bank shall not be called in question in any insolvency proceedings on the ground that it was not executed in good faith for valuable consideration or on the ground that it was executed in order to give the primary agriculture and rural development bank a preference over the other creditors of the mortgagor.
 126. Priority of mortgage over other claims.__ (1) A mortgage executed in favour of a primary agriculture and rural development bank shall have priority over any claim of the Government arising from a loan under the Land Improvement Loans Act, 1883 (Central Act XIX of 1883) granted after the execution of the mortgage.
 (2) Without prejudice to the provisions of sub-section (1) and notwithstanding anything contained in this Act or in any other law for the time being in force, a mortgage executed in favour of a primary agriculture and rural development bank shall, subject to the claim of the Government in respect of land revenue, have priority over all other claims against the property secured by such mortgage.
+
+## Provision 127
+
 127. Verification of encumbrances.- Every primary agriculture and rural development bank shall, before advancing any loan on the security of any immovable property, verify encumbrances, if any, for-
 (i) a period of thirteen years immediately preceding the date of application for such loan; and
 (ii) a further period on and from the date of such application up to four months from the date of execution of the mortgage.
@@ -565,6 +625,9 @@ Provided that no sale shall be ordered under this section unless the member or p
 148. Recovery of sums due to Government.__ (1) All sums due from a registered society or from an officer, former officer, member or past or deceased member of a registered society as such to the Government including any costs awarded to the Government in any proceeding under this Act may, without prejudice to any other mode of recovery provided by or under this Act, be recovered in the same manner as arrears of land revenue and for the purposes of such recovery, the Registrar shall have the powers of a Collector under the Tamil Nadu Revenue Recovery Act, 1864 (Tamil Nadu Act II of 1864).
 (2) Sums due from a registered society to the Government and recoverable under sub-section (1) may be recovered, firstly, from the property of the registered society, secondly, in the case of a society the liability of the members of which is limited from the members, past members or the estates of deceased members subject to the limit of their liability and thirdly, in the case of other societies from the members, past members or the estates of deceased members.
 Provided that the liability of the past members and of the estates of deceased members shall in all cases be subject to the provisions of section 31.
+
+## Provision 149
+
 149. Powers of financing bank to proceed against the members of registered society.- (1) Where a member of a registered society has committed default in the payment any debt due by him to such society, such society shall take action for the recovery of the debt within such time as may be prescribed.
 (2) Where any registered society is unable to pay its debts due to the financing bank by reason of its members committing default in the payment of debts due to such society and if such society fails to take action for the recovery of the debt within the period prescribed under sub-section (1) or in the opinion of the financing bank to which the society is indebted the action taken by such society is not adequate the financing bank may, without prejudice to any other mode of recovery which is being taken or may be taken and after giving such society an opportunity of making its representation, take action against such defaulting members for the recovery of the debts.
 (3) Where the financing bank takes action against the defaulting member the provisions of the Act, the rules and the by-laws shall apply as if all reference to the registered society or its board in the said provisions were references to the financing bank.
@@ -577,12 +640,6 @@ CHAPTER XVII. APPEALS, REVISION AND REVIEW.
 (2) Each Tribunal shall consist of one or more persons possessing such qualifications as may be prescribed:
 Provided that at least one person shall be a judicial officer not below the rank of a Sub-ordinate Judge.
 (3) Each Tribunal shall have such jurisdiction and over such area, as the Government may, by notification, from time to time, determine.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 56]]
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 3]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
 
 ## Provision 152
 

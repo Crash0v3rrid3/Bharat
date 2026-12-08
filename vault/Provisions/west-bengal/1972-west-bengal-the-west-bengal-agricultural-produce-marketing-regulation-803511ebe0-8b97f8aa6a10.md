@@ -190,11 +190,6 @@ Provided that a market committee may, if it so decides, compound the offence in 
 (2) No court shall take cognizance of any offence under this Act except with the previous sanction of such authority as may be prescribed.
 35. Subject to the other provisions of this Act the State Government Power t may delegate any of its powers or functions under this Act to the Director.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 36
 
 36. gal.—(1) The State Government may constitute a Board to be known West Be as West Bengal State Marketing Board, in such manner and with such number of official and non-official members, as may be prescribed. Board.

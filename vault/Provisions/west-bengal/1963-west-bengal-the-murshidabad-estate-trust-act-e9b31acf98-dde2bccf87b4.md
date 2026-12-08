@@ -103,7 +103,3 @@ Provided that if the beneficiaries of the trust properties fail to nominate any 
 (a) sub-section (1) of section 3 of that Act, and
 (b) section 32 of the Land Acquisition Act, 1894, as formed part of the Murshidabad Estate immediately before the commencement of this Act and are situated in West Bengal 'or in any place outside West Bengal. II. All moneys awarded or payable under the Land Acquisition Act, 1894 or the West Bengal Estates Acquisi-tion Act, 1953, as compensation for the acquisition of any of the immovable properties referred to in item I mentioned above. 8(cid:9) The Murshidabad Estate (Trust) Ad, 1963. (The Schedule.) III. All moneys received in West Bengal as income from, or compensation.for requisition or acquisition of, such of the properties referred to in item I mentioned above as are situated in any place outside West Bengal. WEGP-63/4.460A-5M
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

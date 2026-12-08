@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.– (1) These regulations may be called the Bureau of Energy Efficiency (Powers and Duties of Director-General of the Bureau) Regulations, 2017.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.- (1) In these regulations, unless the context otherwise requires,--
 (a) “Act” means the Energy Conservation Act, 2001 (52 of 2001);
 (b) “Bureau” means the Bureau of Energy Efficiency established under sub-section (1) of section 3 of the Act;

@@ -24,7 +24,7 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Statutes/kerala/1961-kerala-the-kerala-municipalities-act-bb00fb3365-b396371420ca]]
+- [[Provisions/kerala/1961-kerala-the-kerala-municipalities-act-bb00fb3365-b396371420ca#Provision 124]]
 
 ## Provision 5
 

@@ -83,6 +83,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. 11Tt IH— (cid:9) 4(cid:9) TTT i F:(cid:9) 1R"1(cid:9) S •()(cid:9) T zff e,,wi(cid:9) dd * fT7 wqo -qft 7r wt q 1Tf591*; ()(cid:9) *(cid:9) i(cid:9) i ( ) q 1aPii (i) * 3Tfti zr 3rrr () f (cid:9) T 3&T f i; ()(cid:9) it (cid:9) fu TMT (cid:9) i(cid:9) Etr?f (cid:9) ( ) 3TT PI T M &fr(cid:9) rr
 26. 3iiici4cb ITiV\ Zbt(cid:9) 31T,(cid:9) *(cid:9) 4?Ti5T(cid:9) T iI -(cid:9) * tRM(cid:9) -n f &th.4(cid:9) fi ii t,(cid:9) i ThD( z(cid:9) i qTdT t f f5t 9Ictccl70- IT T MPi M iTlT(cid:9) ZZMT TMT ft(cid:9) 3t(cid:9) iii(cid:9) i (cid:9) T 3TftU15 ITC1 wmf 1T3(cid:9) T(cid:9) cci TT 3iii'i TT(cid:9) I Zf~ 9T T(cid:9) W(cid:9) 31flT t 9 tJ I çj ci cl f T(cid:9) Ri PiI(cid:9) T(cid:9) TM f (cid:9):(cid:9) I I • &rthr(cid:9) ir,(cid:9) RiRi d TRT(cid:9) iuI(cid:9) * f (cid:9) ci(cid:9) i(cid:9) I . (3) irt inim(cid:9) 1i (i)(cid:9) (2) * &T(cid:9) TrT ZIT MRiPI T 3iIii(cid:9) l5iT t TT () 1T11(cid:9) ft (cid:9) i i(cid:9) iqjc tu RT wgT rrm T TT;(cid:9) S () 4T1*T(cid:9) 9Tt 1 MRiI(cid:9) ft fi°t(cid:9) tf (cid:9) * 1ic, vTrA w 3i(cid:9) 7rt(cid:9) icii I
 28. TIV1PT. &i*r, Te(cid:9) 3U1 f (cid:9) irr (cid:9) 4rr t irfi(cid:9) icu l5
+
+## Provision 29
+
 29. 31T(cid:9) TT TWcbUi i(cid:9) ft ft. -
 (i) 3TffRP(cid:9) E1Tt 36 4ft 3TZ1 (i) tR 7RiJ7 TqT(cid:9) f<T,(cid:9) T1t, fft cc rr ft WO -qeTrRot, f cb 4. e *(cid:9) i15 3T (cid:9) t5Tt (cid:9) (cid:9) tR fni(cid:9) fkm cii(cid:9) l(cid:9) TT(cid:9) TT 'd'1c TTfI w rI
 (2) (i) It(cid:9) RITM z, f(cid:9) f9t i&i(cid:9) wWp rfttf zn fff(cid:9) f t# -qffq 44(cid:9) wr (cid:9) r f1(cid:9) * fn q,1 4111i 1(cid:9) 1Pii 30 3TtT(cid:9): I')1(cid:9) ul(cid:9) zji R1ci T(cid:9) ff(cid:9) 3ffftT um fT t1T I
@@ -105,80 +108,37 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (13) i1(cid:9) i 7TcT T(cid:9) i'i(cid:9) fZfft i4 f5T TmT t(cid:9) 14I4) T 31 gCc aiT1TT(cid:9) T 'J1III f,m tJ cii4ciuf 11 (cid:9) i(cid:9) r* z41T, "RPN1 35 * 3(cid:9) t4114 &f" uiu1I 3(cid:9) ct1(cid:9) fR(cid:9) fspicp'I r i I
 (14) Zft 3rrth'i * 3TT(cid:9) c-1cik #7 fT 7Tzff (cid:9) 31TZT 3ITT T f ~rft zff O * 51(cid:9) 1T I(cid:9) $1(cid:9) T w 1' f51T 7I -m, Fwii.i r4(cid:9) "ffj 35(cid:9) 3f -Fd tm 3ft (cid:9) Zb wwrt(cid:9) ii m 4114,41t -It(cid:9) t 3TfR(cid:9) iPifici fn iiiii(cid:9) IT(cid:9) (13) tjf (cid:9) f (cid:9) rr VfffF cpciufi * tHt aTf# Rr (cid:9) TOT iiii I
 (15) ic 3tT 3Tf1(cid:9) 1TT 17(cid:9) (i) * 3TtThT 3fl'T &fT(cid:9) T cii4(cid:9) U1 17(cid:9) mi (3) * irth•i ri IuIId(cid:9) ffttm zff (cid:9) T 3Tf1fr (cid:9) c1T1 36(cid:9) (3) It 3TftT 'rr*T(cid:9) iicii * fi(cid:9) iu TM(cid:9) 1Iii t II Zff (cid:9) ri TM t 3cç(cid:9) fldI v917 T4m (cid:9) cjci(cid:9) &(cid:9) * f1t 3Ti i * fr(cid:9) i'ig t (cid:9) -m cti zff 17(cid:9) (3) *(cid:9) 3uPT M f~zhf~ld fft(cid:9) i(cid:9) ir(cid:9) 11iii * 3P11(cid:9) 1, (cid:9) T1T1T, j1IcI {1(cid:9) T 11(cid:9) * 3TftE aTTJRTffTmT cbIqI t TT(cid:9) * fT 31T?TR RT9T 77M 31ffT(cid:9) um 17(cid:9) (3) It(cid:9) iTT Pd(cid:9) T 3T1(cid:9) 11TT 36(cid:9) (3) * ct '1II *(cid:9) 97 7Tt ftlt 11 RI 'I44)c1I 5T 3e14l f5T 5W1T t 1. iifift(cid:9) 1 'i(cid:9) i VftT(cid:9) I(cid:9) * f (cid:9) waff tm I
-36. 311*3111 5T 3fflcl. fPi1e tfI(cid:9) 3TT(cid:9) Ii'*(cid:9) Ici *(cid:9) tp . c Iu W(cid:9) tTUI 31W 39t 111IIIc Rft. -
-(i) 1f'i 35 * * 3TTh7(cid:9) 31TZ?PT (cid:9) 1I9I(cid:9) t347(cid:9) 4IciI11i * r(cid:9) *(cid:9) Pi WRr (cid:9) TrfT rnd PPN1 51 # T4I1Pt1(cid:9) TWT(cid:9) R ciIgII*(cid:9) lIi fT(cid:9) 3TfTT(cid:9) 31T(cid:9) I
-(2) &rT(cid:9) ri
-(i)(cid:9) fT(cid:9) rf (cid:9)(cid:9)
-(3) stM RT TUTM MR q M ft rifmr fc TIWP qxf (i) zff 04NPJIH (2) rfi w (cid:9) it &(cid:9) fR T(cid:9) Pii mfT fl rr t T'A 31t (cid:9) 3T *(cid:9) I
-(4) f 7t TfT M lPticb i(cid:9) iff (cid:9) T ZO UT(cid:9) TT T (cid:9) ftit WRM(cid:9) frfra &(cid:9) (i) ffTft T ~ w MTT 1T (cid:9) ffi S(cid:9) 31 rth'it wqm, rfrI(cid:9) wftt ri(cid:9) qI clI jj *(cid:9) * M i TP1(cid:9) rft9it TFt (cid:9) c(cid:9) E
-39. i(cid:9) i1i * wq A mmWa f (cid:9) * L fr(cid:9) A fbTT WM(cid:9) i f (cid:9) z(cid:9) vri 'i,(cid:9) i(cid:9) i -i(cid:9) fI 1 t(cid:9) N (cid:9) (cid:9) 3t,(cid:9) n%if, tizirt * u Iccb,(cid:9) f1m fjfkfzt * rr zii f (cid:9) i WTT~ftifi ':Rfi(cid:9) i(cid:9) -4T rg(cid:9) ni(cid:9) i ql(cid:9) u I . i' kl M TMM. fif (cid:9) z(cid:9) f1t c51*1 zht ZT(cid:9) fl(cid:9) ?(cid:9) DT jfl (cid:9) fn(cid:9) F cicfl Z
-(i) TfTfr *(cid:9) ifif, &rthi u(cid:9) iitic 3rn.1Tfr (cid:9) ii(cid:9) f1TF1 cp I (cid:9) TT nr fT 5lT WtM
-(15) ici1i f5i 311(cid:9) RicRtui, cfli(cid:9) f011(cid:9) * f Ifd T.(cid:9) ciPict F 31ftt, ft.ici PfT zl Tswrfm(cid:9) èi f r, 'fl kclI- RHO *(cid:9) rUI lwz cii () f T~ft q fflt ff (cid:9) i ui 4m tfku fi rii t,(cid:9) 1 ir (cid:9) * ie * -\ --(cid:9)(cid:9)(cid:9)(cid:9) E1IH—'41(cid:9) TM WU1'T5E: 3T1T%1TfUT(cid:9) 17 1sk (cid:9) T 3ff (cid:9) T(cid:9) I1I(cid:9) 3Tft (cid:9) fr T(cid:9) ii*Rk(cid:9) 1Ti tm f5(cid:9) 3T(cid:9) 1 CIPIC 3ffR () f (cid:9) zrf (cid:9),(cid:9) f (cid:9) T TmTff1(cid:9) 1I .(cid:9) iff (cid:9) Rtu t, fiic(cid:9) ii(cid:9) iin UTf fi ((cid:9) Ric(cid:9) u(cid:9) iRi it lii-i(cid:9) ir(cid:9) si(cid:9) r fJ Ic(cid:9) ( r ) ()(cid:9) cjI, f (cid:9) 1i1(cid:9) i fclf~m -4 * ftrt Rt*T f1ZlT TMT ()(cid:9) pi(cid:9) Tt f (cid:9) i t f (cid:9) rrfi,(cid:9) I'Uc (cid:9) Zu fft &frs(cid:9) ii1(cid:9) rf *(cid:9) ciic-iF(cid:9) ii(cid:9) iciRci 1(cid:9) dI c1ic1l T '3tILu1fl PT fzu T ZI M I. qft.t I i\j(cid:9) ()(cid:9) ciik (cid:9) f (cid:9) 1fld (cid:9) TTT(cid:9) T1 {1Rd 11t, m(cid:9) I1{Id I(cid:9), () C1TT 22-(cid:9) f (cid:9) cftIPj ct, 3TfR(cid:9) 34cI(cid:9) lçc'Uj Ic11 () TT - - 3f!tM T\91T(cid:9) t#C M () WT - - 3fPT(cid:9) * ( E1TT - 31T TxFM&17 t *1(cid:9) 95 IT97 r1r&5(cid:9) I
-(5) zrf (cid:9) zrif.i, &rthr i(cid:9) ){cb 18(cid:9).TIIE GAZETTE OF INDIA: EXTRAORDINARY(cid:9) PART III—SEC. ( ) ifft 3T1T 71T(cid:9) Pict, Znft T9 tM 3MVM MT- jJflt 7T9TT * fT(cid:9) ici f (cid:9) *(cid:9) af (cid:9) i TiT T(cid:9) fF1T 1T
-(i) WRkTfk tm m(cid:9) iti Th ffi(cid:9) r i uz ii mm3r gm Mem fn rim I ft' rr E7 tri 745 zft (cid:9) in w 7 m I
-(3) t rrRki
-(4) rtirt (cid:9) i v2m &i1i t frr 7iTTT 3N zrg ti3t * fxfra tT f Rif'd fi vflH *(cid:9) &fif (cid:9) i(cid:9) &ft ( ) TTth T *(cid:9) T (cid:9) 1 I14T *(cid:9) * T(cid:9) 1ffN, ( TT ) * aTEftff Pictci fbt ñ(cid:9) ff Zff~wt Zff MfT,(cid:9) I I ZFk IfT% fs(cid:9) ii c'i i M Icti fi rzn RT Rircici Mf1I 31%11, ( T ) Ict tITT (cid:9) RdRc mfrr IGM T foh W(cid:9) f4m TM t *(cid:9) u
-(6) rIi trft 3t7zn T1rr(cid:9) iRl u icr Mn fi i i(cid:9) ifr *, f (cid:9) zrr (cid:9) TM *, 1fT 1TR tt 4 (cid:9) W I
-(7) nrfil, &rziri zn -t (cid:9) i(cid:9) tbT Qj(cid:9) I f'3r&t_lf3'rt 3MMftM, gPCIç.I T 1 TU 1I1I 7MT t,(cid:9) f5
-(s) zrrfr, 3irth'T T(cid:9) i T (cid:9) ic1(cid:9) c Yf* I, gRcic'i T 1knr (cid:9) 3dc(cid:9) * T; !(cid:9) TT* I ( ) 7t(cid:9) in(cid:9) * f (cid:9) C(cid:9) ftii Tm t(cid:9) * T vrrr'r 'tIcl;e fii vIRII, RICIN(cid:9) -TT1, 3ITth'T ZIT(cid:9) Piici -aft 3T~qt
-(rn)(cid:9) r fPii k f (cid:9) r (cid:9) ii(cid:9) iPi1i * f (cid:9) rr, MI I 59T T(cid:9) ic'iRlci W\9 T. &Ifr * I(cid:9) clj 3ft &(cid:9) 014,41ft4i * *cIT,(cid:9) iii ci (cid:9) TrcUf zi-r (cid:9) zit tI-tc(cid:9) 3ft f r fu TM I
-(ii) uthM' u i Pii, ci*kfui * &n *(cid:9) r, irf (cid:9) iiz * fi (cid:9) flr1kWW VP,7, (cid:9) IIN * Zff W4-f t . &gil•Tr(cid:9) 3i1fcii TT RT I5RT. P1T,(cid:9) 3TM (cid:9) 1T *(cid:9) fi TMT (cid:9) 3fl'T f ft i(cid:9) iT trr(cid:9) kc t w w t WT Zf(cid:9) i ic ~f tATr5T(cid:9) T it(cid:9) 3TrT, c fI5(cid:9) wrawt *(cid:9) fi 5i clI,(cid:9) T(cid:9) i1T jc ) m wqu(cid:9) 71 c')llI I - 4 1ifci5(cid:9) *(cid:9) 31Rqm f5T '.Hii I.
-44. ft(cid:9) R Z-4ft *n* ZA rRa.
-(i)(cid:9) ffti(cid:9) I (cid:9) ur 'rri(cid:9) m IZMO Frrr(cid:9) Ii'* frt(cid:9) 'wic I ifzff icu, &rth * t(cid:9) fzj(cid:9) krt u(cid:9) T,(cid:9) 3TtPT VU Ptq * ft qRillct< dI t,(cid:9) ?1 fki
-(3) ?2rrfTI 37?PT ii(cid:9) iPc, f t Vf,M f 3rfri(cid:9) 31p2pT WT IcP,(cid:9) TfTt, qufJ(cid:9) T 31T*IT TTT(cid:9) * (Tff*) t(cid:9) * fr(cid:9) 41ii ti ()(cid:9) fr(cid:9) i
-(i)(cid:9) c(cid:9) cti(cid:9) if #(cid:9) nfui(cid:9) * iui, wMfitit, aim T(cid:9) Tf f(cid:9) f *(cid:9) ()(cid:9) fTT(cid:9) 1 t(cid:9) 3TZftT r j 6 fjcr * cpIc 4k (cid:9) t(cid:9) uf-r, 37zh i (cid:9) ()(cid:9) ()(cid:9) ((cid:9) f(cid:9) 34T(cid:9) TU Zt Tt TT?Tftu. c cTFW am * ( ) t{f ( ) T(cid:9) rfi(cid:9) &rthi(cid:9) ?i tdPll Zn TZiPT TUT(cid:9) IP'(cid:9) 1i1(cid:9) fft(cid:9) rn &r (cid:9) i:~F T *(cid:9) ft(cid:9) q fkn(cid:9) rr (cid:9) rft inT 111 w4vam t 31(cid:9) * izfti qfl ftrq BftZT ziRl'I'T Zn TIth wrm(cid:9) q r ifl
-(3) tiffkr (i)(cid:9) fi ( )(cid:9) t &ft(cid:9) riff(cid:9) &rth'i i TR vm w4qq f(cid:9) Zn* fft WF(cid:9) rr 3V= 9t T t t t cflii rr% zu icn I
-(4) T1(1), Zn(cid:9) &TZPI t I Igi(cid:9) fr t "4i"* (cid:9) fcici fn wm I
-(5) 11(cid:9) ( )(cid:9) Zn(cid:9) ( ) * 31thr q4i.i mr ZI1TT, 37?PT Zn 9I1TcP i?t qgm witm
-(6) zniifi, &rztrq Zfl(cid:9) i1ci,(cid:9) I i ( )(cid:9) Pcftj cp i.j'(cid:9) r 3T (cid:9) ?5T 11 PT 30(cid:9) 31T(cid:9) fcc Rft w(cid:9) * 3f (cid:9) 4It 74, t I ()(cid:9) (cid:9) * f?T(cid:9) &(cid:9) ii(cid:9) u fm ZnT1, ?FTr Zn(cid:9) ici cI' elierzB iii vTr cfl(cid:9) I IdI c 9 1zn 'JHII, Rii Zrf (cid:9) f(cid:9) ig WRO(cid:9) TTfft. 4rthT ZtI(cid:9) mi * f(cid:9) d . ftAt M11&(cid:9) Li (cid:9) f(cid:9) nfr(cid:9) i.
-(i) &ff(cid:9) TFI *(cid:9) * Tft(cid:9) f fft mi•__t(cid:9) fi 7m(cid:9) 1 I
-(2) mfu(cid:9) TT rc75R T15T rfff(cid:9) k T TawimZ1T 4 cI, c H IH-' fmi mu * I ( ) UZh T * TT MW * ii% * * 1r f(cid:9) * f TfXT MRrPr (cid:9) ri fTt c i(cid:9) t iifl
-47. 31TdPT it 1T lbi4ql(cid:9) M. -1qI_1(cid:9) 3I11 *(cid:9) 7i(cid:9) uj • 31TZu1'T (cid:9) NT 01 4 qI1(cid:9) P1 I q, 1 4 q I Wi U?5 7ffm tt rthi fi () urm(cid:9) ci(cid:9) rui ftt) q'rt iTFcni(cid:9) rt *pit t ()(cid:9) TIT(cid:9) i1I-lcPIi 'i&T(cid:9) T (TI) ciI1j(cid:9) 5T (cid:9) 3t)(cid:9) 3f'1U '1t4If; ()31TT9I
-48. 3T1T1r(cid:9) ufr(cid:9) f (cid:9) i1ii. -, 3TfkZT(cid:9) TIfT 3ffT(cid:9) ii 3fl(cid:9) T fi TR 7W -fft f477 'MI II,(cid:9) f 3ITthT(cid:9) *11 -I I (cid:9) t9(cid:9) cl-I I?c 1(cid:9) T w @ (cid:9) TT M Z5TUT 1T3(cid:9) 91 9(cid:9) 3ft 3fit *(cid:9) '1c,I lm1I T(cid:9) 3(cid:9) 9 f (cid:9) TT
-(2) II(cid:9) i(cid:9) (i) *(cid:9) rrfif, * f9(cid:9) I5TT T3T(cid:9) 9T urt Tf (cid:9) T(cid:9) I51(cid:9) T3(cid:9) 9T IT%(cid:9) R 9T(cid:9) ft(cid:9) *(cid:9) f'i1(cid:9) T 'MIII I
-(3) 3Tztpi, N ttcpu(cid:9) 41Rc *(cid:9) TFf (cid:9) irfi(cid:9) *(cid:9) T 11t(cid:9) * frt q,k cl(cid:9) iii
-49. NROPM 4 1T1 19 ZA 9,cmm (i) *(cid:9) (iii) t 3ft(cid:9) -
-(i)(cid:9) 19 ft(cid:9) (1) *(cid:9) () * 3T9 VT 3TZ IT2T 50,000 Tqt (cid:9) *(cid:9) rz T(cid:9) -t tM I
-(2)(cid:9) fTT, fr(cid:9) ic(cid:9) ii c4I1,(cid:9) TTT fII 3IT?1T IF 3TTZi'PT it 3IT1 TT TqMT T -t(cid:9) II "tWFt ITTT(cid:9), T f (cid:9) - 110066 fi -m #Urr&(cid:9) # UTM. • 19880021001876(cid:9) cIIcb H41Iñ-19 I?TT (i1Lj) pT (cid:9)(cid:9)
-50. fT°T(cid:9) MrrRl(cid:9). -Ci)(cid:9) 1414 (cid:9) T83T(cid:9), &FT f (cid:9) 3I1(cid:9) if (cid:9) rr 111(cid:9) rrkn tr rtf (cid:9) tti i 'ITI (cid:9) iiiii'i
-(2) cti I(cid:9) * TIffWFt (cid:9) ft(cid:9) 0(cid:9) IT I
-51. aTthiI WT f4ft C I%kI'i ZA ".iia W7M. -
-(i) 37T, M*U 3Tft 3TPOWM n f4A 3F4 it-ift fw(cid:9) rzui - It IZPW q,jgjf (cid:9) Z (cid:9) Nc1I(cid:9) ft fft(cid:9) E1T(cid:9) 3-'-c? -ZIT qft Iftt63n nir 0 U icif Z5T(cid:9) 49(cid:9) TT(cid:9) 1Cff
-(2) i(cid:9) fIfT(cid:9) *n, iRicI z(cid:9) TPTT(cid:9) qIcpi(cid:9) t 3TrZ1PT(cid:9) TfT col4olt4i 4 iciI(cid:9) frt Tffl 'cii I
-(3) cbIdzft 3TTffM TT tffff 4R T 31T ITt U1T MRI(cid:9) uthii 1iPi{t f (cid:9) ui mr (cid:9) mr (3)(cid:9) thi Wt 1u(cid:9) z(cid:9) cpu(cid:9) fu, r riT UzftM * 4M, 3fl T1NcU(cid:9) Pffq ii1ci qy ft5T1TR tm I qm zfi 4ffi - A wmfta 151 7f m, ft (cid:9) tc(cid:9) TR1(cid:9) ci Rci I'i i '-'iIII 30 &RT 3TTZfl fIWT Z tO Th-r?1(cid:9) 5T fT fu w i(cid:9) I (cid:9) I
-(2) IfiP(cid:9) WT t (cid:9) ITT (2) 1 WCWZT (6) * 3T(cid:9) I1eU 11I1d(cid:9) ?3T fi 3TI(cid:9) t(cid:9) cttFici fi 7III
-(3) WRM W (cid:9) rm f (cid:9) Pi 3uT(cid:9) u(cid:9) I 3ITth '.tI'II 3(cid:9) fP1(cid:9) ii I (f4td) III-19n (cid:9) W(cid:9) T rrq: T TUT(cid:9)
-THE COMPETITION COMMISSION OF INDIA
-NOTIFICATION New Delhi, the 21st May, 2009 No. R. IRegefleraI/NOti/ -CCt.-(cid:9) exercise of the powers conferred by section 64 of iipetitior At, 2002 (12 of 253) the Competition Commission of India hereby makes the .(cid:9) following regulations, namely: -
-(1) These regulations may be called the Cripetition Commission of India (Gne) Regulations. 2009.
-(2) They shall come into force on the date of their publication in the Official Gazette.
-(1)(cid:9) In these regulations, unless the context otherwise requires, -
-(a) "Act" means the Competition Act, 2002 (12 of 2003)
-(b) 'Chairperson' means the Chairperson appointed under sub-seclon (1) of section 8 of the Act;
-(c) "Commission" means the Competition Commission of India estbished under sub-section (1) of section 7o the Act;
-(d) "counsel" means a legal practitioner or a chartered accouritara or a company secretary or a cost accountant as defined in the explanation to section 35 of the Act;
-(e) "Director General" means the Director General appointed under sub-section (1) of section 16 of the Act and includes any Additional, Joint, Deputy or Assistant Directors General appointed under that section;
-(f) "expert" means an expert engaged to assist the Commission under sub-section (3) of section 17 of the Act or an expert called upon to assist the Commission in any inquiry or proceeding under sub-section (3) of section 36 of the Act;.
-(g) 'media" includes newspapers, magazines, periodicals, journals, radio, cinema, television and internet;
-(h) 'ordinary meeting", shall have the same meaning as assigned to it in the Competition Commission of India (Meetings for Transaction of Business) ,Regulations, 2009;
-(i) "Party" includes a consumer or an enterprise or a person defined in clauses (f), (h) and (I) of section 2 of the Act respectively, or an information provider, or a consumer association or a trade association or the Director General defined in clauses (g) of section 2 of the Act, or the Central Government or any State Government or any statutory authority, as the case may be, and shall include an enterprise against whom any inquiry or proceeding is instituted, and shall also include any person permitted to join the proceedings or an intervener; U)(cid:9) "reference" means a refer?nce-
-(i) received in the Commission from the Central Government or a State Government or a statutory authority under clause (b) of sub-section (1) of section 19 of the Act, or
-(ii) received in the Commission from a statutory authority under section 21 of the Act for opinion, or
-(in) sent to a statutory authority for opinion by the Commission under section 21A of the Act, or
-(iv) received in the Commission from the Central Government or a State Government for opinion under sub-section (1) of section 49 of the Act.
-(k)(cid:9) "Secretary" means the Secretary appointed under sub-section (1) of section 17 of the Act and includes an officer of the Commission authorized by the Chairperson to function as Secretary: (I)(cid:9) "Tribunal' means Competition Appellate Tribunal established under sub-section (1) of section 53A of the Act;
-(m)(cid:9) "working day" for the office of the Commission at New Delhi or any other office of the Commission means the day on which Jt functions but does not include Saturday or Sunday or any other day which is declared to be a public holiday by the Central Government under the Negotiable Instruments Act, 1881 (26 of 1881 )for New Delhi or for such other place, as the case may be.
-(2)(cid:9) Words and expressions used but not defined in these regulations, shall have the same meanings respectively assigned to them in the Act or in the Companies Act, 1956 (1 of 1956), as the case may be.
+
+## Provision 3
+
 3. Powers to determine procedure in certain circumstances. -In a situation not provided for in these regulations, the Commission may, for reasons to be recorded in writing, determine the procedure in a particular case.
+
+## Provision 4
+
 4. Seal and emblem. -The official seal and emblem of the Commission shall be such as indicated by a drawing given in Annexure.
+
+## Provision 5
+
 5. Language of the Commission. -The language of the Commission shall be English.
+
+## Provision 6
+
 6. Filing of documents in Hindi. -Notwithstanding anything contained in these regulations, the parties may file documents drawn up in Hindi, if they, so desire:
 Provided that no information, reference or other papers contained in any language other than English shall be accepted by the Commission unless the same is accompanied by a true translation thereof, in English as stipulated in regulation 7.
+
+## Provision 7
+
 7. Translation of documents. -{ 'RPT 1111- 7T9 41(cid:9) TM 'T tFPT: TT TRUT(cid:9) Documents that are not filed in English shall be translated into English by a translator approved by the Commission, from time to time:
 Provided that a translation, which is agreed to by all the parties to the proceedings, may, be acceoted by the Commis'sion, in appropriate cases, as a true translation.
+
+## Provision 8
+
 8. Holidays to be observed by the Commission. -
 (1) The head office of the Commission shall observe, besides Saturday and Sunday, holidays as declared by the Central Government at Delhi under the Negotiable Instruments Act, 1881 (26 of 1881).
 (2) Any other office of the Commission at places other than Delhi shall observe, besides Saturday and(cid:9) Sunday,(cid:9) holidays as declared by the Central Government under the Negotiable Instruments Act,1881(26 of 1881) for such place.
+
+## Provision 9
+
 9. Computation of time. -
 (1) Where a period of time dates from a given day, act or event is rescribèd by or allowed under these regulations for doing an act or taking a proceeding, the time shall be reckoned exclusive of the said day, or of the day of the act or event, from which the time runs.
 (2) Where the time prescribed by or allowed under these regulations for doing an act or taking a proceeding expires on a Saturday or Sunday or 'on a day on which the office of the Commission is closed, the act may he done or the. proceeding may be taken on the first. day following the Saturday, Sunday or the day on which that office is closed. Contents of information or the reference. -
@@ -210,11 +170,17 @@ Provided that a translation, which is agreed to by all the parties to the procee
 (1) Information or reference or responses thereto to the Commission shall be presented to the Secretary or to an officer authorized in this behalf by the Secretary, in person or sent by registered post or courier service or facsimile transmission addressed to the Secretary or to such authorized officer.
 (2) Any separate or additional document(s) that a party to the proceedings wishes to rely upon in support of it's information, or reference shall be filed in the form of a "Paper Book", at least seven days prior to the date of the ordinary meeting, after serving the copies of the said document(s) on the other parties to the proceedings, with documentary proof of such service. Such documents shall be serially numbered, prefaced by an index and shall be supported by a verification.
 (3) An inform ation(s) or reference sent by post or courier service or facsimile transmission under sub-regulation (1) shall be deemed to have been presented to the Secretary or to the officer authorized by the Secretary, on the day on which it is received in the office of the Secretary or the authorized officer, as the case maybe.
+
+## Provision 13
+
 13. (cid:9) Procedure for filing of information or reference in electronic form. -Subject to the provisions of regulation 12, information or a reference to the Commission may be sent by a person or an enterprise to the Secretary in an electronic form duly authenticated with digital signature by the subscriber as and when so desired by the Commission through a public notice.
 Explanation - For the purpose of this regulation, -
 (a) "digital signature" means the digital signature as defined under clause (p) of section 2 of the Information Technology Act, 2000 (21 Of 2000);
 (b) "electronic form" with reference to an information or a document means the electronic form as defined under clause (r ) of section 2 of the Information Technology Act, 2000 (21 Of 2000);
 (c) "subscriber" means the subscriber as defined under clause (zg) of section 2 of the 'information Technology Act, 2000 (21 of 2000).
+
+## Provision 14
+
 14. (cid:9) Powers and functions of the Secretary. -
 (1)(cid:9) The Secretary shall have the custody of records of the Commission and shall exercise such other functions as may be assigned by the Chairperson. .(cid:9) (2)(cid:9) Subject to the Competition Commission of India (Meetings for Transaction of Business) Regulations, 2009, the Secretary shall circulate to all concerned, the date, time and place of each meeting, as per the directions of the Chairperson.
 (3)(cid:9) The Secretary shall be the nodal officer on behalf of the Commission for,
@@ -252,6 +218,9 @@ Explanation - For the purpose of this regulation, -
 (r) to ensure confidentiality of documents or evidences or statements or any analysis as per these regulations, by keeping them in safe custody; (cid:9)(cid:9)(cid:9) I I WT Iii— (cid:9) 4(cid:9) 'lWT T I'1:(cid:9) 29
 (s) to undertake maintenance of records including weeding out of records in accordance with retention schedule in force and in accordance with directions of the Chairperson issued from time to time;
 (t) to file complaint before the Chief Metropolitan Magistrate, Delhi for non-compliancewith the orders or directions of the Commission under sub-section (3) of section 42 of the Act if so directed by the Commission.
+
+## Provision 15
+
 15. (cid:9) Procedure for scrutiny of information or reference. -
 (1)(cid:9) Each information or (cid:9) reference received in the Commission shall be scrutinized by the Secretary to check whether it conforms to these regulations and the defects, if any, shall be communicated to the party within a reasonable time not exceeding, -
 (a) fifteen days in case of an information or reference received under clause (b) of sub-section (1) of section 19 of the Act; or
@@ -265,18 +234,33 @@ Provided that the Central Government or the State Government or the Statutory Au
 (5)(cid:9) Nothing contained herein above shall preclude the Commission from using the contents of such information or reference in any manner as may be deemed fit, for inquiring into any possible contravention of any provision of the Act:
 Provided that the time taken in removing the defects in such references shall not count towards the period of sixty days provided for giving of opinion by the Commission in sub-section (2) of section 21 or sub-section
 (1) of section 49 of the Act, as the case may be.
+
+## Provision 16
+
 16. (cid:9) Opinion on existence of prima fade case. -
 (1)(cid:9) The Secretary, after scrutiny and removal of defects, if any, in an information or reference, as the case may be, shall place the same before the Commission to form its opinion on existence of a prima fade case. (cid:9)(cid:9)
 (2) In cases of alleged anti-competitive agreements and/or abuse of dominant position, the Commission shall, as far as possible, record its opinion on existence of a prima fade case within sixty days.
 (3) The Commission shall, as far as possible, hold its first ordinary meeting to consider whether prima facie case exists, within fifteen days of the date of placement of the matter by the Secretary under sub -regulation (1).
+
+## Provision 17
+
 17. (cid:9) Preliminary conference. -
 (1) The Commission may, if it deems necessary, call for a preliminary conference to form an opinion whether a prima fade case exists.
 (2) The Commission may invite the information provider and such other person as Is necessary for the preliminary conference.
 (3) A preliminary conference need not follow formal rules of procedure.
+
+## Provision 18
+
 18. (cid:9) Issue of direction to cause investigation on prima fade case. -
 (1) 1Where the Commission is of the opinion that a prima fade case exists, the Secretary shall convey the directions of the Commission to the Director General to investigate the matter and furnish a report to the Commission on or before the date specified therein.
 (2) A direction of investigation to the Director General shall be deemed to be the commencement of an inquiry under section 26 of the Act.
+
+## Provision 19
+
 19. (cid:9) Communication of order when no prima fade case found. -If the Commission is of the opinion that there exists no prima fade case, the Secretary shall send a copy of the order of the Commission regarding closure of the matter forthwith to the Central Government or the State Government or the Statutory Authority or the parties concerned, as the case may be, as provided in sub-section (2) of section 26 of the Act.
+
+## Provision 20
+
 20. (cid:9) Investigation by Director General.-
 (1) The Secretary shall, while conveying the directions of the Commission under regulation 18, send a copy of the information or reference, as the case may be, With all other documents or materials or affidavits or statements which have been filed either along with the said information or reference or at the time of preliminary conference, to the Director General.
 (2) The Commission shall direct the Director General to submit a report within such time as is reasonable to collect relevant data, record statements, afford opportunity for cross-examination of, witnesses and to carry out. other necessary analysis in the circumstances of the particular case.
@@ -284,6 +268,9 @@ Provided that the time taken in removing the defects in such references shall no
 (4) The report of the Director General shall contain his findings on each of the allegations made in the information or, reference, as the case may be, together with all evidences or documents or statements or analyses collected during the investigation.
 (5) Eight copies of the report of the Director General, along with a soft copy in document format, shall be forwarded to the Secretary within the time specified by the Commission:
 Provided that the Secretary may ask for more copies of the report as and when required. n—.i(cid:9) 4J(cid:9) RT T r5Tq:(cid:9) 31 (6y(cid:9) If the Commission, on consideration of the report, is of the opinion that further investigation is called for, it may direct the Director Generto make further investigation and submit a supplementary report on specific issues within a reasonable time to be specified in its direction.
+
+## Provision 21
+
 21. (cid:9) Procedure for inquiry under section 26 of the Act. -
 (1)(cid:9) On receipt of the report of the Director General, the Secretary shall place the said report before the Commission for further orders and, in accordance with the direction of the Commission, forward copies thereof to the Central Government or the State Government or statutory authority or the parties concerned, as the case may be.
 (2) If the report of the Director General finds no contravention of the provisions of the Act, the Secretary shall convey the directions of the Commission for inviting objections or suggestions from the Central Government or the State Government or the statutory authority, or from the parties concerned, as the case may be on such report of the Director General.
@@ -295,6 +282,9 @@ Explanation. For the purpose of this sub-regulation, the word 'officer" shall in
 (8) On(cid:9) consideration(cid:9) of(cid:9) the(cid:9) objections(cid:9) or(cid:9) suggestions(cid:9) from(cid:9) the(cid:9) Central Government or the State Government or the statutory authority or the parties concerned, or the report of further investigation or further inquiries, as the case may be,(cid:9) if the Commission is of the opinion that further inquiry is called for, the Secretary shall fix the meeting of the Commission for consideration thereof, after issue of notice as per regulation 22, to the Central Government or the State Government or the statutory authority or the parties concerned, as the case may be.
 (9)(cid:9) The Secretary shall keep the Director General Informed of the dates of the meetings of the Commissiot for Inquiry under sub-section (7) or sub-section
 (8) of section 26 of the Act for appearing in person or through any of his officers in accordance with the provisions of section 35 of the Act.
+
+## Provision 22
+
 22. (cid:9) Mode of service of notice, eta. -
 (1) Every notice or other document required to be served on or delivered to any person, under these regulations, may be served personally or sent by registered post, or by speed post or by courier, service at the address furnished by him or her or it for service, or at the place where the person ordinarily resides or carries on business or occupation or works for gain.
 (2) Additionally, this may also be sent through facsimile transmission or by electronic mail. The facsimile transmission shall contain a cover page giving details of the sender, the subject, date of transmission, and the recipient's name and telephone number.
@@ -312,10 +302,6 @@ Provided that t etary may, through public announcement, increase or decrease the
 (3) On an application made by a party, admitted to the proceedings under sub-regulation (1) or sub-regulation (2), the Secretary shall furnish to the person or enterprise, as the case may be, joined or substituted as parties, copies of such documents preyiously filed in the matter by other parties as may be decided by the Commission within ten days of the order.
 (4) No order under sub-regulation (1) or sub-regulation (2) shall affect any prior steps taken in the proceedings.
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 25
 
 25. (cid:9) Power of Commission to permit a person or enterprise to take part in proceedings. —
@@ -330,11 +316,20 @@ Provided that t etary may, through public announcement, increase or decrease the
 (4)(cid:9) On an order made under sub-regulation ( ), -
 (a) on an application made by a party, Secretary shall furnish to the person or enterprise permitted to participate in the proceedings, copies of such documents previously filed In the matter by other parties as may be decided by the Commission within ten days of the order;
 (b) the person or enterprise permitted to participate in the proceedings shall furnish copies of all documents filed under sub-regulation (3) to all other parties to the proceedings within ten days of the order.
+
+## Provision 26
+
 26. Power to strike out unnecessary party. -The Commission may, on an application by a party to the proceedings before it, during an ordinary meeting, stating that no relief has been claimed by or against him or that no relief has to be granted to or against him, permit the striking out of such party from the proceedings.
+
+## Provision 27
+
 27. Power of Commission to join multiple information. -
 (1)(cid:9) At any time after receipt of an information or a reference or an application, the Commission, if satisfied that the matter raised in any information or reference or application received subsequently is directly and substantially similar, may consolidate two or more similar information or references or applications, as the case may be, for consideration.
 (2)' At any time after receipt of an information or a reference for investigation from mission under sub-section (1) of section 26 of the Act, the Director N satisfied, that the matter raised in any information or reference subsequently for investigation from the Commission is directly and ally similar, may request the Commission to consolidate such similar on or references, as the case may be, for common investigation. Commission consolidates two or more information or references or iation or references, as the case may be, shall parately identified by its own docket number, idation of information or references by the Director General may continue to investigate the I ant of information. -ment of any information, upon an application made shall not be allowed if it substantially changes the d scope of the informal Icing suDmissions or arguments by parties before Commission. ion (1) of section 36 of the Act, the parties to the I zed representatives, asthe case may be, shall the ea rliest opportunity whether they would make i arguments during the course of an inquiry under the parties to the proceedings or their authorized nay be, have chosen to file written arguments they )pies thereof to all parties to the proceedings iall submit proof of the receipt by ll parties to the efore the fixed data of consideration of the matter by the (cid:9) j "IN HI_ 1 4(cid:9) WT T T:(cid:9) 35_
 (2)(cid:9) Subject to sub-regulation (I), the Commission may fix or limit'the time during which the oral submissions or written arguments shall be addressed or filed by the parties or their authorized representatives, as the case may be, before it and may proceed to decide a matter. in the absence of the party which does not abide by such timings as per regulation 30.
+
+## Provision 30
+
 30. (cid:9) Power of the Commission to continue proceedings in absence of party. -
 (1) Where on the day fixed for any particular matter during an ordinary meeting, including the day of the meeting re-fixed on adjournment, if any party or parties to the proceeding do not appear even after service of notice or having noted the date, the Commission may decide to continue proceedings in the absence of party or parties, as the case may be, and pass appropriate orders as it deems fit.
 (2) If any party refuses access to or otherwise does not provide necessary information within the stipulated time or significantly impedes investigation, the Commission may pass such order as it may deem fit on the basis of available facts.
@@ -345,6 +340,9 @@ Provided that t etary may, through public announcement, increase or decrease the
 (1) Every order of the Commission shall be signed and dated by the Members including a dissenting note by the dissenting Member, if that be the case. S
 (2) Every order or decision of the Commission shall, as far as practicable, be made within twenty-one working days from the date of conclusion of final arguments.
 (3) A copy of the order duly certified by the Secretary or such other officer authorized by the Secretary shall be served on the parties to the proceeding as proVided in regulation 22 within four weeks of the date of the order.
+
+## Provision 33
+
 33. (cid:9) Reference from statutory authority or the Central Government or a State Government. -
 (1) A reference from statutory authority under section 21 of the Act or The Central Government or State Government under section of the Act for opinion made to the Commission shall contain such particulars as may be specified by the Commission.(cid:9).
 (2) Without prejudice to sub-regulation (1), a reference from statutory authority under section 21 of the Act, shall contain:-
@@ -370,6 +368,9 @@ Provided that t etary may, through public announcement, increase or decrease the
 (2) Where the statutory authority seeks additional information in the reference made, the Secretary shall, as far as practicable, provide such additional information to the concerned statutory authority within fifteen days of receipt of the same from the statutory authority.
 (3) In case the opinion is not received from the statutory authority within sixty days of forwarding a reference under sub-regulation (1) or sub-regulation (2), the Secretary shall place the matter during an ordinary meeting of the Commission for further orders;
 (4) On receipt of the opinion from the statutory authority by sub-section (2) of section 21A of the Act, the Secretary shall place the same during an ordinary meeting of the Commission for orders.
+
+## Provision 35
+
 35. (cid:9) Confidentiality. -.
 (1) The Commission shall maintain confidentiality of the identity of an informant on a request made to it in writing.
 (2) Any party may submit a request in writing to the Commission or the Director General, as the case may be, that a document or documents, or a part or parts thereof, be treated confidential.
@@ -386,18 +387,32 @@ Provided that t etary may, through public announcement, increase or decrease the
 (d) the ease or difficulty with which the information could be acquired or duplicated by others.
 (10)(cid:9) ln case, l Vector General has rejected the request of the party made under sub-regL (2), the party may approach the Commission for a decision regardin fidential treatment.
 (11). Where t rector General or the Commission has rejected the request for confiden eatment of a document or documents or a part or parts thereof tried the party of its intention, such document or documents or (cid:9) or thereof shall, subject to sub-regulation (13), not be treated as If the party is unwilling to make the document or documents or a part or parts thereof public despite the Commission or the Director General having reached a decision that confidential treatment is not warranted, subject to any orders to the contrary that the Commission may pass under section 57 of the Act, such document or documents or part or parts thereof shall be returned to the party and the information contained the (cid:9) shall-be disregarded. The document or documents or a part or parts thereof that have been granted confidential treatment under this regulation shall be segregated from the public record and secured in a sealed envelope or any other appropriate container, bearing the title, the docket number,o f the proceeding, the notation "confidential record under regulation 35" and the date op which confidential treatmertt expires. If the Commission includes in any order or decision or opinion, information that has been granted confidential treatment under this regulation, the Commission shall file two versions of the order or decision or opinion. The public version shall omit the confidential information that appears in the complete version, be marked "subject to confidentiality requirements under regulation 35" on the first page, shall be served upon the parties, and shall be included in the public record of the proceeding. The complete version shall be placed in the confidential record of the proceeding as provided in sub-regulation (13). Any person or, party, including any officer or employee appointed by the Commission under sub-section (1) of section 17 of the Act and any expert or professional engaged by the Commission under sub -section (3) of section 17 of the Act or any expert called upon to assist the Commission under sub-section (3) of section 36 of the Act privy to the contents of the document or documents or a part or parts thereof that have been granted confidential treatment under this regulation shall maintain confidentiality of the same and shall not use or disclose or deal with such confidential information for any other purpose other than the purposes of the Act or any other law for the time being in force: breach of confidentiality by any officer or employee of led under sub-section (1) of section 17 of the Act shall (cid:9) constitute a initiation of disciplinary proceedings under the relevant (cid:9) rules or regi. the case may be: (cid:9) Pro ier that breach of confidentiality by any expert or nreFnc,e ipsnat by the Commission under sub-section (3) of section 17 (cid:9)(cid:9) wr(cid:9) 41(cid:9) TM W TPM:(cid:9) 39 of the Act or any expert called upon to assist the Commission under sub-section (3) of section 36 of the Act shall be sufficient ground for termination of the engagement or contract, as the case may be.
-36. (cid:9) Compliance of orders of Commission. -The Commission shall have power to direct the parties concerned to file an affidavit of compliance of its order or such other documents in the manner specified in its order.
+
+## Provision 37
+
 37. (cid:9) Inspection and certified copies of 'documents. -
 (1) Subject to the provisions of regulation 35, a party to any proceeding of an ordinary meeting of the Commission may on an application in writing in that behalf, addressed to the Secretary, be allowed to inspect or obtain copies of the documents or records submitted during proceedings on payment of fee as specified in regulation 51.'
 (2) The Commission may, on an application of a person, who is not a party to the proceedings, on sufficient cause demonstrated, allow such person inspection of documents or records mentioned in sub-regulation (1) on payment of fee as specified in regulation 51.
 (3) An inspection shall be allowed only in the presence of an officer so authorized by the Secretary:
 Provided that the inspection of documents or copying thereof as per sub-regulation (1) or sub-regulation (2) shall be allowed under the supervision of and subject to the time limits to be specified by the Secretary or an officer authorized by him in this behalf.
 (4) An officer of the Central or State Government or the Director General or a statutory authority shall be allowed inspection and obtain copies of documents or records mentioned in sub-regulation (1) on. making written request to the • Secretary for the purpose.
+
+## Provision 38
+
 38. (cid:9) Dress code for participating in ordinary meetings of Commission. -
 (1) The Members, officers and employees of the Commission, the Director General, parties to any proceeding and their counsels shall attend the ordinary meetings of the Commission in the national dress or in lounge suit or jacket with tie. Ladies may wear jacket over sari or saiwar kameez.
 (2) Where a counsel belongs to a profession which has prescribed a dress for appearing in their professional capacity before any Court, Tribunal or such .(cid:9) authority, he or she may appear in that dress and attend the ordinary meetings of the Commission.
+
+## Provision 39
+
 39. (cid:9) Continuation of proceedings after death of a party or adjudication of a party as insolvent. -Where a party to a proceeding in an ordinary meeting of the Commission dies or is • adjudged insolvent or, in the case of a company, being wound up, the proceeding shall not abate and may be continued by or against the executor, administrator or other legal representative of the parties or by or against the assignee, receiver or liquidator, as the case may be.
+
+## Provision 40
+
 40. (cid:9) Effect of non-compliance. -Failure to comply with any requirement of these regulations shall not invalidate any proceeding, merely by reason of such failure, unless the Commission is of the view that such failure has resulted in miscarriage of justice.
+
+## Provision 41
+
 41. (cid:9) Taking of evidence. -
 (1) Subject to the provisions of the Act, the Commission or the Director General, as the case may be, may determine the manner in which evidence may be adduced in the proceedings before them.
 (2) Without prejudice to sub-regulation (1), the Commission or the Director General for the purpose of inquiry or investigation, as the case may be, may -
@@ -442,10 +457,16 @@ Provided that the inspection of documents or copying thereof as per sub-regulati
 (2) Such document may be produced or such witness examined or such evidence adduced either before the Commission or before such authority as the Commission may direct.
 (3) If the document is directed to be produced or witness examined or evidence adduced before any authority, he or she shall comply with the direction of the Commission and after compliance send the document, the record of the deposition of the witness or the record of the evidence adduced, to the Commission.
 (4) Additional evidence/document shall be made available by the Commission to the parties to the proceedings other than the, party adducing the evidence and (cid:9) -(cid:9) -(cid:9) - -(cid:9) -(cid:9) - -TlTT III-Wn 41(cid:9) IT(cid:9) T tI' M: 3TMMTq (cid:9) 43. they may be afforded an opportunity to rebut the contents of the said additional evidence.
+
+## Provision 44
+
 44. (cid:9) Power of Commission to call for information etc. -
 (1) The Commission may, at any time before passing orders in a proceeding, require any of the-.parties or any other person whom the Commission considers appropriate, to produce such documents or other material objects as evidence as the Commission may consider necessary for the purpose of enabling it to pass orders.
 (2) The Commission or the Director General, as the case may be, may direct the summoning of the witnesses, discovery and production of any document or other material objects producible in evidence, requisition of any public record from any office, examination by an officer of the Commission the books, accounts or other documents or information in the custody or control of any person which the Commission considers relevant for the purpose.
 (3) The Commission or the Director General, as the case may be, at any time, summon and enforce the attendance of any person and examine him, or cause .(cid:9) him to be examined on oath.
+
+## Provision 45
+
 45. (cid:9) Power of Commission or Director General to issue commissions for examination of witnesses or documents. -
 (1)(cid:9) Subject to the provisions of clause (d) of sub-section (2) of section. 36 and sub-section (2) of section 41 of the Act, the Commission or the Director General, as the case may be, either on its or his own motion or on an application made by a party to any proceeding before the Commission or the Director General, may issue a commission for the examination on questionnaires or otherwise of the specified witness (es), -
 (a) residing within India;
@@ -465,35 +486,27 @@ Provided that the inspection of documents or copying thereof as per sub-regulati
 (3)- No misconduct on the Df any authorized representative, appearing for and on behalf of any p iuring continuance of a proceeding before the Commission shall b rmitted and the Commission in appropriate circumstances, for re to be recorded in writing, may pass necessary (cid:9) 41(cid:9) TM (cid:9) rqi: 3TMWM(cid:9) orders debarring the representative, guilty of misconduct, from appearing, in the proceedings before the Commission in future or till such time as the Commission deems necessary.
 (4)(cid:9) In the event of the misconduct being committed by any counsel, the Secretary, if so directed uy the Commission shall forward a complaint to this effect in writing to the Bar Council of the State of which the legal practitioner is member or the Institute of Chartered Accountants of India or the Institute of Company Secretaries of India or the Institute of Cost and Works Accountants of India, as the case may be.
 Explanation.—For the purpose of this regulation, word "misconduct" shall include causing prejudice to or interfering with or attempting to interfere with, the due process of any proceeding or obstructing or attempting to obstruct, the compliance or execution of any order or direction of the Commission, in any manner, or using defamatory language or behaving defiantly or attempting to undermine or undermining the prestige of any Member or Officer of the Commission in any manner whatsoever.
-47. (cid:9) Proceedings before Commission not to be open to public. -Except where the Commission may so direct, for reasons to be recorded, the proceedings before the Commission, during an ordinary meeting, shall not be open to public. In taking the decision to open the proceedings to public, the Commission may take into account all or any of the following matters namely: -
-(a) whether disclosure to public does not cause significant harm to a party;
-(b) degree of inhibition or encouragement in providing information in public;
-(c) efficient and proper conduct of proceeding;
-(d) resource of the Commission.
-48. (cid:9) Procedure for imposition of penalty under the Act. -
-(1) Notwithstanding anything to the contrary contained in any rules or regulations. framed under the Act, no order or direction imposing a penalty under the Act shall be made unless the person or the enterprise or a party to the proceeding, during an ordinary meeting of the Commission, has been given a show cause notice and reasonable opportunity to represent his or her or its case before the Commission.
-(2) In case the Commission decides to issue show cause notice to any person or enterprise or a party to the proceedings, as the case may be, under sub-regulation (1), the Secretary shall issue a show cause notice giving not less than fifteen days asking for submission of the explanation in writing within the period stipulated in the notice.
-(3) The Commission shall, on receipt of the explanation, and after oral hearing if granted, proceed to decide the matter of imposition of penalty on the facts and: circumstances of the case.
+
+## Provision 49
+
 49. (cid:9) Fee under clause (a) of sub-section (1) of section 19 of the Act. -
 (1) Each information received under clause (a) of sub-section (1) of section 19 of the Act or otherwise shall be accompanied by proof of having paid the fee of rupees fifty thousand.
 (2) The fee may be increased or decreased on the basis of annual notification of Cost Inflation Index by the Central Board of Direct Taxes, Department of (cid:9) Revenue, Ministry of Finance by an order of the Commission.
 (3)(cid:9) The fee can be paid either by tendering demand draft or pay order or banker's cheque, payable in favour of Competition Commission of India (Competition Fund), New Delhi or through Electronic Clearance Service (ECS) by direct remittance to the Competition Commission of India (Competition Fund), Account No. 1988002100187687 with "Punjab National Bank, Bhikaji Cama Place, New Delhi-1 I0066".
-50. (cid:9) Inspection and copying charges. -
-(1) A party to the proceedings, on application, may be allowed inspection of records relating to its case by the Secretary, on such conditions as may be specified, on payment of rupees one thousand per day per case.
-(2) Copying charges for the parties to the proceedings shall be rupees fifty per page.
-51. (cid:9) Empanelment of special counsel by Commission. -
-(1) The Commission may draw up a panel of legal practitioners or chartered accountants or company secretaries or cost accountants to assist in proceedings before the Competition Appellate Tribunal or any other quasi judicial body or Court.
-(2) The Director General may call upon the legal practitioners or chartered accountants or company secretaries or cost accountants from the panel for assistance in the proceedings before the Commission, if so required.
-(3) The remuneration payable and other allowances and compensation admiss:ble to counsel shall be specified in consultation with the Commission.
+
+## Provision 52
+
 52. (cid:9) Inviting experts of eminence to assist Commission. -Without preudicé to sub-section (3) of section 36 of the Act, or guidelines tsued thereunder, the Commission may invite experts of eminence to assist the Commission in discharging of its functions under the Act on such terms and conditions and at such times as may be decided by the Commission:
 Provided that the Commission shall have absolute discretion as regards the evaluation of expertise or eminence of those invited to assist the Commission.
+
+## Provision 53
+
 53. (cid:9) Publication. -
 (1) The Commission may cause publication of a brief summary or the full text of its orders or decisions in the media, if it so desires in the interest of public, but shall have regard to the business secrets of the persons concerned and may direct deletion of such portions of the orders or decisions as it deems fit.
 (2) A summary of all orders or decisions made by the Commission under sub-section (2) or sub-section (6) of section 26 of the Act directing the closure of the matter, as the case may be, shall be published on the web site of the Commission.
 (3) It shall be the duty of the Secretary to publish the orders or decisions referred to in this regulation.
+
+## Provision 54
+
 54. (cid:9) Removal of difficulty. -. In the matter of implementation of these regulations, if any, doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon shall be binding. 1T (cid:9) T TFATR: 3TUTRJT eal S. L ADVT I II/ Printed by the Manager, Govt. of India Press, Ring Road, Mayapuri, New Delhi-I 10064 and Published by the Controller of Publications, Delhi-I 10054. 0
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 57]]
 

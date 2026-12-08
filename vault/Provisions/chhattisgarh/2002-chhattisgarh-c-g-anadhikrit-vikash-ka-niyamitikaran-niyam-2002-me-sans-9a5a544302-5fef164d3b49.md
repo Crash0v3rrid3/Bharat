@@ -14,6 +14,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 2
 
 2. II, I.—~ 'tj;j~ ff
+
+## Provision 3
+
 3. ~ '1fiT f<mur, ~ ~. -l'R ffflT .fl.AT, ~ ~l'<'IR: -i.lfflRT 'i.
 4. r.R'1l f1<1f"lfd<fi(Oj ~;TU,rm 1'fiTT i ~~~~-~-
 6. ~ it <ffi'll'f.imlfl it, \fi<:1(-q~ mml <t>l <O~fq<fi '(lffl. "dlU1ll: ~ <t,7 &Will/l ( ~ <fiT ~ 11ll ~ '«IT) "11R: 3 IO (2) Raipur, the 28th June 2003

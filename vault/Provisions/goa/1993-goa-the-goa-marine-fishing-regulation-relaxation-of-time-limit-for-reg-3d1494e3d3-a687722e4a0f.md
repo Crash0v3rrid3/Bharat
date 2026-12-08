@@ -21,10 +21,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 2. Relaxation of time limit for registration of unregistered fishing vessels.— Notwithstanding anything contained in clauses (a) and (b) of sub-section (2) of section 12 of the Goa, Daman and Diu Marine Fishing Regulation Act, 1980 (Act 3 of 1981) (hereinafter referred to as the “said Act”),— i) every application for registration of the fishing vessels under the said Act shall be made by the owner of the unregistered fishing vessel, with relevant documents, within ninety days from the date of coming into force of this Act, ii) the authorized officer as defined in the said Act, shall consider all the applications which have been received by him after the expiry of the stipulated period under clause (b) of sub-section (2) of section 12 of the said Act, and in case such applications meet with all the requisite requirements, register the same under the said Act on payment of penalty charges of Rs. 2000/- for vessels upto 50 H. P. and Rs. 5000/- for vessels above 50 H. P.
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1981-daman-and-diu-the-goa-daman-and-diu-marine-fishing-regulation-act-3d5c089612-f696c6e3931b]]
-
 ## Provision 3
 
 3. Repeal and saving.— (1) The Goa Marine Fishing Regulation (Relaxation of Time Limit for Registration of Vessels) Ordinance, 2001 (Ordinance No. 9 of 2001), is hereby repealed.

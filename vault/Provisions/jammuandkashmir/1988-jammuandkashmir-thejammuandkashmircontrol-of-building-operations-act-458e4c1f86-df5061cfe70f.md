@@ -52,7 +52,6 @@ CONTROL OF BUILDING OPERATIONS ACT,
 
 **Citation candidates**
 
-- [[Provisions/jammu-and-kashmir/1970-jammu-and-kashmir-the-jammu-and-kashmir-development-act-8d9e560c74-2e227fc6718a#Provision 3]]
 - [[Provisions/jammuandkashmir/1988-jammuandkashmir-thejammuandkashmircontrol-of-building-operations-act-458e4c1f86-df5061cfe70f#Provision 3]]
 
 ## Provision 3

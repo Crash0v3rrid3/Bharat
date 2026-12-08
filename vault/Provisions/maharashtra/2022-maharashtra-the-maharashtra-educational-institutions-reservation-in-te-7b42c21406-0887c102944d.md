@@ -41,10 +41,6 @@ Explanation to clause (6) of article 15 of the Constitution of India;
 (n) “Special Backward Category” means socially and educationally backward classes of citizens declared as Special Backward Category by the Government;
 (o) “teachers’ cadre” means a class of all the teachers of an Educational Institution, regardless of the branch of study or faculty, who are remunerated at the same grade of pay, excluding any allowance or bonus.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 3
 
 3. Reservation of posts in recruitments in Educational Institutions.— (1) Notwithstanding anything contained in any other law for the time being in force, there shall be reservation of posts in direct recruitment out of the sanctioned strength in teachers’ cadre in an Educational Institution to the extent and in the manner as may be specified by the State Government by notification in the Official Gazette.

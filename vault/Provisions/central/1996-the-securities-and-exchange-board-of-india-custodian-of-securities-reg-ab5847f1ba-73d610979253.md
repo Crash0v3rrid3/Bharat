@@ -52,10 +52,6 @@ Provided that the Board may, in special cases, where it is of the opinion that i
 5. (1) The Board may require the applicant to furnish such further information or clarification regarding matters relevant to the activities of a custodian for the purpose of consideration of the application.
 (2) The applicant or his authorised representative shall, if so required, appear before the Board for personal representation, in connection with the grant of certificate. Consideration of application for grant of certificate.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-
 ## Provision 6
 
 6. (1) For the purpose of the grant of a certificate the Board shall take into account all matters which are relevant to the activities of a custodian and in particular, whether:—
@@ -249,8 +245,4 @@ CODE OF CONDUCT
 10. Every custodian shall exercise due diligence in safe-keeping and administration of the assets of his clients in his custody for which he is acting as custodian.
 11. (a) A custodian or any of his employees shall not render, directly or indirectly any investment advice about any security in the publicly accessible media, whether real-time or non-real-time, unless a disclosure of his interest including long or short position in the said security has been made, while rendering such advice.
 (b) In case an employee of the custodian is rendering such advice, he shall also disclose the interest of his dependent family members and employer including their long or short position in the said security, while rendering such advice.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 

@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) “State Government”, in relation to a Union territory, means the administrator thereof;
 (g) any reference in this Act to a law which is not in force in the State of Jammu and Kashmir shall, in relation to that State, be construed as a reference to the corresponding law, if any, in force in that State.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 2]]
-
 ## Provision 3
 
 3. Power to make orders detaining certain persons.—(1) The Central Government or the State Government or any officer of the Central Government, not below the rank of a Joint Secretary to that Government, specially empowered for the purposes of this section by that Government, or any officer of a State Government, not below the rank of a Secretary to that Government, specially empowered for the purposes of this section by that Government, may, if satisfied, with respect to any person (including a foreigner), that, with a view to preventing him from acting in any manner prejudicial to the conservation or augmentation of foreign exchange or with a view to preventing him from—
@@ -43,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that no order of detention shall be made on any of the grounds specified in this sub-section on which an order of detention may be made under section 3 of the Prevention of Illicit Traffic in Narcotic Drugs and Psychotropic Substances Act, 1988 or under section 3 of the Jammu and Kashmir Prevention of Illicit Traffic in Narcotic Drugs and Psychotropic Substances Ordinance, 1988 (J & K Ordinance 1 of 1988).
 (2) When any order of detention is made by a State Government or by an officer empowered by a State Government, the State Government shall, within ten days, forward to the Central Government a report in respect of the order.
 (3) For the purposes of clause (5) of article 22 of the Constitution, the communication to a person detained in pursuance of a detention order of the grounds on which the order has been made shall be made as soon as may be after the detention, but ordinarily not later than five days, and in exceptional circumstances and for reasons to be recorded in writing, not later than fifteen days, from the date of detention.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-illicit-traffic-in-narcotic-drugs-and-psychotropic-s-584d7f1b4a-b7b84488f8d9#Provision 3]]
 
 ## Provision 4
 
@@ -113,10 +105,6 @@ Explanation 2.—For the purposes of Explanation 1, “customs airport” and �
 (2) for the words “eleven weeks”, the words “five months and three weeks” shall be substituted;
 (iii) in clause (f), for the words “for the detention”, at both the places where they occur, the words “for the continued detention” shall be substituted.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 2]]
-
 ## Provision 10
 
 10. Maximum period of detention.—The maximum period for which any person may be detained in pursuance of any detention order to which the provisions of section 9 do not apply and which has been confirmed under clause (f) of section 8 shall be a period of one year from the date of detention or the specified period, whichever period expires later and the maximum period for which any person may be detained in pursuance of any detention order to which the provisions of section 9 apply and which has been confirmed under clause (f) of section 8 read with sub-section (2) of section 9 shall be a period of two years from the date of detention or the specified period, whichever period expires later:
@@ -136,10 +124,6 @@ Provided that nothing contained in this sub-section shall affect the power of th
 (a) notwithstanding that the order has been made by an officer of a State Government, by that State Government or by the Central Government;
 (b) notwithstanding that the order has been made by an officer of the Central Government or by a State Government, by the Central Government.
 (2) The revocation of a detention order shall not bar the making of another detention order under section 3 against the same person.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 21]]
 
 ## Provision 12
 

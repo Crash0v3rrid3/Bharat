@@ -88,10 +88,6 @@ AND CONSULTANTS
 12. Protection of action taken in good faith. Officers to be public servants.—No suit, prosecution or other legal proceeding shall lie against any person in respect of anything which is in good faith done or intended to be done under or in pursuance of this Act or any rules made thereunder.
 13. Every officer and official acting under or in pursuance of the provisions of this Act or any rules made thereunder shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 14
 
 14. Procedure.—In all enquiries and proceedings under this Act, the Collector shall have such powers and follow such procedure, as may be prescribed.

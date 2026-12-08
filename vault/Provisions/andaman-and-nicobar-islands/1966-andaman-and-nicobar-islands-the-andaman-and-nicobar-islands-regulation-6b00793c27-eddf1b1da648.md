@@ -54,6 +54,9 @@ Provided that any such rules may be made without previous .publication, if the D
 (a) for the first offence, with imprisonment for a term which may extend to one month, or with fine which may extend to two hundred rupees, or with both, and
 (b) for a subsequent offence, with imprisonment for a term which may extend to six months and with fine which may extend to five hundred rupees; and
 (iv) in the case of contravention ' abetment of contraven tion of any rule made under any other clause of sub-section (1) of section 3, with fine which may extend to fifty rupees.
+
+## Provision 5
+
 5. Notwithstanding anything contained in the Code of Criminal Offences ~f~~r~ bailable and triable by a magistrate of the second class. magls, trate. on 231 G Ex.-2 - _. - - -==-=~========== Prosecu G. Nothing in this Regulation shall be construed to prevent any offences person from being prosecuted and punished under any other law under for any act made punishable by this Regulation or from bemg pro laws not sL'Cutea and punished under this Regulation for any act made punish able under any other law, provided that all such cases shall be £' bject to the provisions of section 403 of the Code of Criminal 5 of 1898. Procedure, 1898.
 7. No suit, prosecution or other legal proceeding shall lie against taken in the Chief Commissioner or any officer or authority of the Union territory of the Andaman and Nicobar Islands for anything which in IS good faith done or intended to be done in pursuance of this Regulation Or anv rule made thereunder. S. RADHAKRISHNAN, President. S. P. SEN-VARMA, Secy. to the Gavt. flJ Indil.
 

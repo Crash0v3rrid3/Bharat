@@ -50,10 +50,6 @@ Provided that the previous year, in case of acquisition of undisclosed asset out
 CHAPTER II
 BASIS OF CHARGE
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Charge of tax.—(1) There shall be charged on every assessee for every assessment year commencing on or after the 1st day of April, 2016, subject to the provisions of this Act, a tax in respect of his total undisclosed foreign income and asset of the previous year at the rate of thirty per cent. of such undisclosed income and asset:
@@ -376,20 +372,12 @@ Provided that an order enhancing the assessment or penalty shall not be made unl
 (a) ―liquidator‖ in relation to a company which is being wound up, whether under the orders of a court or otherwise, shall include a receiver of the assets of the company;
 (b) ―workmen‘s dues‖ shall have the meaning assigned to it in section 325 of the Companies Act, 2013 (18 of 2013).
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 35
 
 35. Liability of manager of a company.—(1) Every person being a manager at any time during the financial year shall be jointly and severally liable for the payment of any amount due under this Act in respect of the company for the financial year, if the amount cannot be recovered from the company.
 (2) The provisions of sub-section (1) shall not apply, if the manager proves that non-recovery cannot be attributed to any neglect, misfeasance or breach of duty on his part in relation to the affairs of the company.
 (3) The provisions of this section shall prevail over anything to the contrary contained in the Companies Act, 2013 (18 of 2013).
 (4) In this section, ―manager‖ shall include a managing director and both shall have the meaning respectively assigned to them in clause (53) and clause (54) of section 2 of the Companies Act, 2013 (18 of 2013).
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 36
 
@@ -614,10 +602,6 @@ TAX COMPLIANCE FOR UNDISCLOSED FOREIGN INCOME AND ASSETS
 Explanation.—Where a declaration under section 59 is made by a firm, the assets referred to in clause (I) or, as the case may be, the amount referred to in clause (II) shall not be taken into account in computing the net wealth of any partner of the firm or, as the case may be, in determining the value of the interest of any partner in the firm.
 (2) The provisions of sub-section (1) shall not apply unless the conditions specified in sub-sections (1) and (2) of section 63 are fulfilled by the declarant.
 
-**Citation candidates**
-
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
-
 ## Provision 70
 
 70. Applicability of certain provisions of Income-tax Act and of Chapter V of Wealth-tax Act.— The provisions of Chapter XV of the Income-tax Act relating to liability in special cases and of section 189 of that Act or of Chapter V of the Wealth-tax Act, 1957 (27 of 1957) relating to liability to assessment in special cases shall, so far as may be, apply in relation to proceedings under this Chapter as they apply in relation to proceedings under the Income-tax Act or, as the case may be, the Wealth-tax Act.
@@ -638,10 +622,6 @@ Provided that—
 (ii) where a search has been conducted under section 132 or requisition has been made under section 132A or a survey has been carried out under section 133A of the Income-tax Act in a previous year and a notice under sub-section (2) of section 143 for the assessment year relevant to such previous year or a notice under section 153A or under section 153C of the said Act for an assessment year relevant to any previous year prior to such previous year has not been issued and the time for issuance of such notice has not expired; or
 (iii) where any information has been received by the competent authority under an agreement entered into by the Central Government under section 90 or section 90A of the Income-tax Act in respect of such undisclosed asset.
 Explanation.—For the purpose of this sub-clause asset shall include a bank account whether having any balance or not.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-special-court-trial-of-offences-relating-to-transactions-in-securi-64a9dfa1d0-d85cf96b493c#Provision 3]]
 
 ## Provision 72
 
@@ -671,10 +651,6 @@ GENERAL PROVISIONS
 (d) by any other means of transmission of documents, including fax message or electronic mail message, as may be prescribed.
 (2) The Board may make rules providing for the addresses including the address for electronic mail or electronic mail message to which the communication referred to in sub-section (1) may be delivered or transmitted to the person named therein.
 (3) In this section, the expressions ―electronic mail‖ and ―electronic mail message‖ shall have the same meanings as assigned to them in the Explanation to section 66A of the Information Technology Act, 2000 (21 of 2000).
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 66A]]
 
 ## Provision 75
 
@@ -716,10 +692,6 @@ GENERAL PROVISIONS
 (ii) in case of clause (b) of sub-section (4), the period for which the legal practitioner or an accountant is not entitled to practice.
 (6) A person shall not be allowed to appear as an authorised representative, if he has committed any fraud or misrepresented the facts which resulted in loss to the revenue and that person has been declared as such by an order of the Principal Chief Commissioner or the Chief Commissioner.
 Explanation.—In this section, ―accountant‖ means a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949) who holds a valid certificate of practice under sub-section (1) of section 6 of that Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
 
 ## Provision 79
 
@@ -780,10 +752,6 @@ Provided that no such order shall be made after the expiry of a period of two ye
 87. Amendment of section 2 of Act 54 of 1963.—In section 2 of the Central Boards of Revenue Act, 1963, in sub-clause (1) of clause (c),—
 (a) in item (vii), the word ―and‖ occurring at the end shall be omitted; and
 (b) after item (ix) as so amended, the following item shall be inserted, namely:— ―(x) the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015; and‖
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-central-boards-of-revenue-act-59925f5f02-b8633d1020e9#Provision 2]]
 
 ## Provision 88
 

@@ -189,6 +189,10 @@ Provided that, with the general or special sanction of the Registrar, a register
 (e) in any other mode permitted by the rules.
 (2) Any investments or deposits made before the commencement of this Act which would have been valid if this Act had been in force are hereby ratified and confirmed. 8
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 33
 
 33. Funds not to be divided by way of profit.—No part of the funds of a registered society shall be divided by way of bonus or dividend or otherwise among its members:
@@ -199,10 +203,6 @@ Provided also that in the case of a society with unlimited liability no distribu
 
 34. Contribution to charitable purpose.—Any registered society may, with the sanction of the Registrar, after one-fourth of the net profits in any year has been carried to a reserve fund, contribute an amount not exceeding ten per cent. of the remaining net profits to any charitable purpose, as defined in section 2 of the Charitable Endowments Act, 1890 (1 of 1890).
 INSPECTION OF AFFAIRS
-
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
 
 ## Provision 35
 

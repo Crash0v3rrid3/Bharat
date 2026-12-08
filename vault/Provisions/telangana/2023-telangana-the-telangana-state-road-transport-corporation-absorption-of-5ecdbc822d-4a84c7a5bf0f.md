@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) “Notification” means a notification published in the Telangana Gazette.
 (v) “TSRTC” means the Telangana State Road Transport Corporation established under section 3 of the Road Transport Corporations Act, 1950;
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 3]]
-
 ## Provision 3
 
 3. Absorption of TSRTC Employees. Act. No. 14 of 1997.—Notwithstanding anything to the contrary contained in the Telangana Prohibition of Absorption of Employees of State Government Public Sector Undertakings into Public Service Act, 1997, on and from the date of commencement of this Act, all the employees of the TSRTC shall stand absorbed into Government service into such department, as may be notified by the Government.

@@ -130,10 +130,6 @@ Provided that the Commission may, to facilitate global mobility and employabilit
 CHAPTER III
 DENTAL ADVISORY COUNCIL
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-national-medical-commission-act-a6fc3a8b35-aaf5eab8879a#Provision 14]]
-
 ## Provision 11
 
 11. Constitution and composition of Dental Advisory Council.—(1) The Central Government shall constitute an advisory body to be known as the Dental Advisory Council.
@@ -176,10 +172,6 @@ NATIONAL EXAMINATION
 Provided that the designated authority appointed or nominated by the Central Government shall conduct the common counselling for all India seats and the designated authority of the State Government shall conduct the common counselling for the seats at the State level.
 CHAPTER V
 NATIONAL EXIT TEST (DENTAL)
-
-**Citation candidates**
-
-- [[Provisions/central/2019-the-national-medical-commission-act-a6fc3a8b35-aaf5eab8879a#Provision 14]]
 
 ## Provision 15
 
@@ -347,10 +339,6 @@ NATIONAL REGISTER AND STATE REGISTER
 (7) Every State Dental Council shall maintain and regularly update the State Register for Dentists and the State Register for dental auxiliaries in the specified electronic format and supply a physical copy of the same to the Ethics and Dental Registration Board within three months of the commencement of this Act.
 (8) The Ethics and Dental Registration Board shall ensure electronic synchronisation of the National Register and the State Registers in such manner that any change in one register is automatically reflected in the other register.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 74]]
-
 ## Provision 31
 
 31. Rights of persons to have licence to practice and to be enrolled in National Register or State Register and their obligations thereto.—(1) Any person who qualifies the National Exit Test (Dental) held under section 15 shall be granted a licence to practice dentistry and shall have his name and qualifications enrolled in the National Register or a State Register, as the case may be:
@@ -369,10 +357,6 @@ Provided that a foreign citizen who is enrolled in his country as a dentist in a
 (2) Any person who contravenes any of the provisions of this section shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to five lakh rupees or with both.
 CHAPTER IX
 RECOGNITION OF DENTAL QUALIFICATIONS
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 33
 

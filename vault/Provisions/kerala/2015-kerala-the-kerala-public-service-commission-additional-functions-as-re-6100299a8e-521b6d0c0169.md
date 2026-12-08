@@ -33,8 +33,6 @@ Provided that the Government shall, before taking a decision against the advise 
 **Citation candidates**
 
 - [[Statutes/kerala/1971-kerala-the-kerala-agricultural-university-act-7544c47b96-a3f53cae3a92]]
-- [[Statutes/kerala/2010-kerala-the-kerala-university-of-health-sciences-act-1d172122aa-af59840d61bc]]
-- [[Statutes/kerala/2011-kerala-the-kerala-veterinary-and-animal-sciences-university-act-4493b1db7a-316248a8ed0f]]
 
 ## Provision 4
 

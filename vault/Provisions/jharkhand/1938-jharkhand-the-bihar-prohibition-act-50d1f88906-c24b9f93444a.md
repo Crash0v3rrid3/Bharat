@@ -71,6 +71,9 @@ CHAPTER II Establishment and control.
 (ii) Such Prohibition committees shall –
 (a) exercise and perform the prescribed powers and duties, and
 (b) generally assist the Collector or other Prohibition authority in charge of the district, as the case may be, in carrying out the objects of this Act.
+
+## Provision 5
+
 5. Appointment of Prohibition authorities and their powers and duties.- (1) The authorities specified in sub-section (1) of section 4 shall be appointed by the Governor and shall exercise and perform in the prescribed areas the prescribed powers and duties, and their conditions of powers and duties, and their conditions of service (in the case of authorities other than honorary authorities) and their relation to each other shall be such as may be prescribed.
 (2) The Provincial Government may, at any time, by notification withdraw from any of the said authorities any or all of the powers referred to in sub-section (1).
 
@@ -115,22 +118,37 @@ CHAPTER III. Prohibitions and penalties
 (b) bottles talras for sale,
 (c) sells or buys talras, or
 (d) consumes talras except at a place specified in a permit granted for the sale of talras under clause (b) of sub-section (1) of section 31;
+
+## Provision 12
+
 12. Prohibition of import, export, transport, sale, etc., of tari.- Whoever-
 (a) imports, exports, transports or possesses tari;
 (b) bottles tari for sale;
 (c) sells or buys tari; or
 (d) consumes tari; Appendices shall be punishable with imprisonment of either description which may extend to six months or with five which may extend to one thousand rupees, or with both.
+
+## Provision 13
+
 13. Prohibition of tapping of tari-producing trees and drawing of tari.-Whoever-
 (a) taps any tari-producing tree or permits to be tapped any tari producing tree belonging to him or in his possession; or
 (b) draws tari from any tree or permits tari to be drawn from any tree Belonging to him or his possession; Shall be punishable with imprisonment of either description which may extend to six months, or with fine which may extend to one thousand rupees, or with both.
+
+## Provision 14
+
 14. Exception.-Nothing contained in sections 8,9,10,11,12 or 13 shall apply to any act, done under and in accordance with the provisions of this Act, or the terms of any rule, notification or order, license or permit issued. there under.
 
 ## Provision 15
 
 15. Presumption on prosecutions under section 9 or 10. – It may be presumed until the contrary is proved, that a person accused of any offence under clause (e) of section 9, or clause (c) of sub-section (1) section 10 has committed such offence in respect of any stills, utensils. Implement or apparatus whatsoever for the manufacture of liquor or any intoxicating drug or any such materials as are ordinarily used for the manufacture of liquor or any intoxicating drug for the possession of which he is unable to account satisfactorily.
 16. Permits to dispose of certain articles when Act, brought into force in any area- When the provision of sections 8,9,10,11 or 12 are brought into force in any area, the Provincial Government may issue a permit to any person who was lawfully in possession on the day before such section was so brought into force of any article, the possession or sale of which is prohibited by the said section, to possess and sell such articles within such period and subject to such condition as may be specified in the permit.
+
+## Provision 17
+
 17. Permits to manufacture liquor.- Provincial Government may issue a permit to any person to manufacture liquor in any distillery and to sell or export any liquor so manufactured to such persons or to such areas and subject to such condition as may be specified in the permit.
 18. Punishment for rendering or attempting to render denatured spirit fit for human consumption- Whoever renders or attempts to render fit for human consumption any sprit, whether manufactured in India or not, which has been denatured, or has, in his possession, any spirit in respect of which he knows or has reason to believe that any such attempt has been made, shall be punishable with imprisonment of either description which may extend to six months, or with fine which may extend to one thousand rupees, or with both. For the purposes of this section, it shall be presumed, until the contrary is proved, that any sprit which is proved on chemical analysis to contains any quantity of any of the prescribed denaturants is or contains or has been derived from denatured spirit.
+
+## Provision 19
+
 19. Prohibition of advertisement.- Whoever prints or publishes in any newspaper, book, leaflet, booklet or any other single or periodical publication or otherwise displays or distributes any advertisement or other matter commending, soliciting the use of, or offering any liquor, tari or intoxicating drug other than liquor, tari or drugs exempted under section 28 shall be punished with fine which may extend to one thousand rupees: Excise Laws of Bihar
 Provided that this section shall not apply to –
 (a) catalogues or price lists which may be generally or specially approved by the Prohibition Commissioner;
@@ -144,6 +162,9 @@ Provided that this section shall not apply to –
 (b) vexatiously and unnecessarily seized the property of any person on the pretence of seizing or searching for anything liable to confiscation under this Act, or
 (c) vexatiously and unnecessarily detains, searches or arrests any person, or
 (d) in any other way maliciously exceeds or abuses his lawful powers, shall be punishable with imprisonment of either description which may extend to six months, or with fine which may extend to five hundred rupees, or with both.
+
+## Provision 21
+
 21. punishment for vexatious delay.- Any officer or person exercising powers under this Act, who vexatiously and unnecessarily delays forwarding to the officer in charge of the nearest police station as required by section 39 any person arrested or any article seized under this Act, shall be punishable with imprisonment of either description which may extend to six months, or with fine which may extend to five hundred rupees, or with both.
 
 ## Provision 22
@@ -153,9 +174,18 @@ Provided that this section shall not apply to –
 (b) abets the escape of any person arrested under this Act, or
 (c) abets the commission of any offence against this Act, and Any other officer of the Crown or of a local body who abets the commission of any offence against this Act, shall be punishable with imprisonment of either description which may extend to six months, or with time which may extend to five hundred rupees, or with both.
 23. Punishment for offences not otherwise provided for- Whoever is guilty of any willful Act, or intentional commission in contravention of the provisions of this Act, or of any rule, notification or order made or any permit or license issued there under and not otherwise provided for in this Act, shall be punishable with fine which may extend to two hundred rupees.
+
+## Provision 24
+
 24. Punishment for abetment of offences against the Act.- Where any offence against this Act, is committed in any area in which it is in force, whoever commits, or attempts to commit, or abets the commission of, any of the Acts, making up the offence shall be liable to be punished therefore, whether such commission, attempt or abetment takes place within or outside such area.
+
+## Provision 25
+
 25. Things liable to confiscation.- When an offence has been committed against this Act, the liquor, tari, talras, intoxicating drug, materials, still, utensils, implement, or apparatus in respect of or by means of which the offence was. Appendices committed shall be liable to confiscation along with the receptacles, packages, covering, animals, vessels, carts or other vehicles used to hold or carry the same:
 Provided that no animal, vessel, cart or other vehicle as aforesaid shall be liable to confiscation unless the owner thereof is proved to have been implicated in the commission of the offence.
+
+## Provision 26
+
 26. Confiscation how ordered.- (1) When the offender is convicted or when the person charged with an offence against this Act, is acquitted, but the Court decides that anything is liable to confiscation such confiscation may be ordered by the Court.
 (2) When an offence against this Act, has been committed but the offender is not known or cannot be found, or when anything liable to confiscation under this Act, and not in the possession of any person cannot be satisfactorily accounted for, the case shall be inquired into and determined by the Magistrate or Prohibition authority, and the Magistrate or such Prohibition authority may order such confiscation:
 Provided that no such order shall be made until the expiration of three months from the date of seizing the things intended to be confiscated or without hearing the persons, if any, claiming any right thereto, and evidence, if any, which they may produce in support of their claims.
@@ -164,6 +194,9 @@ Provided that no such order shall be made until the expiration of three months f
 
 27. Offences under the Act, to be cognizable. – All offences under this Act, shall be cognizable, and subject to the provisions of this Act, the provisions of the Code of Criminal Procedure, 1898 (V of 1898), with respect to cognizable offences shall apply to them.
 CHAPTER IV Exemptions and Licenses.
+
+## Provision 28
+
 28. Power to notify exemptions.- (1) The Governor may, by notification and subject to such conditions as may be specified in such notification, exempt tari or any specified liquor or intoxicating drug or article containing such liquor or drug from the observance of all or any of the provisions of this Act, on the ground that such liquor, drug or article is required for a medicinal, scientific, industrial or such like purpose.
 (2) When issuing a notification under sub-section (1), the Governor shall have power to provide that a breach of any of the conditions subject to which the exemption is granted shall be punishable with imprisonment of either description which may extend to six months, or with fine which may extend to one thousand rupees, or with both.
 
@@ -173,6 +206,9 @@ CHAPTER IV Exemptions and Licenses.
 (a) to liquor or intoxicating drugs in the possession of bonafide travelers coming from an area in which this Act, is not in force and going to an area in which this Act, is not in force while such travelers are passing through any area in which this Act, is in force, if such liquor or intoxicating drugs are intended for the personal use of such travelers;
 Provided that a person shall not be deemed to be a traveler for the purposes of this clause if he remains in an area in which this Act is in force for a period exceeding forty-eight hours exclusive of the time taken in travelling through such area; and Excise Laws of Bihar
 (b) to lawful consignments of liquor or intoxicating drugs carried by a railway administration or by any steamer, ferry or other means of transport through or into any area in which this Act, is in force.
+
+## Provision 30
+
 30. License for bonafide medicinal or other purposes.- The Provincial Government or, subject to the control of the Provincial Government, the Collector may issue licenses to any person or in respect of any institution, whether under the management of Government or not, for the manufacture, export, import, transport, sale or possession of any liquor, intoxicating drug or article containing such liquor or drug, on the ground that such liquor, drug or article is required by such person or in respect of such institution for a bonafide medicinal, scientific, industrial or such like purpose:
 Provided that when any liquor, intoxicating drug or article containing such liquor or drug has been obtained by any person for a bonafide medicinal purpose from any person or institution licensed to sell the same under this section, it shall not be necessary for such person to obtain a license for the possession of the same.
 
@@ -182,11 +218,20 @@ Provided that when any liquor, intoxicating drug or article containing such liqu
 (a) license for the tapping of any Palmyra or date palm tree for juice intended be used as talras or for the manufacture of gur; or
 (b) Permits for the possession, transport or sale of talras.
 (2) When a permit is granted under clause (b) of sub-section (1) for the sale of talras, any person may consume talras sold in accordance with such permit at the place specified in such permit.
+
+## Provision 32
+
 32. Permits and license.-The Provincial Government or any officer empowered by them in this behalf may grant-
 (a) permits authorizing any person to consume and possess for personal consumption any liquor or intoxicating drug;
 (b) licences to any institution to possess liquor and issue it to such of its members as hold permits under clause (a); and
 (c) licences to any person in charge of restaurants attached to a railway train, steamer or ferry to possess liquor and serve it to bonafide passenger travelling by such train, steamer or ferry.
+
+## Provision 33
+
 33. Exemption of liquor required for religious purposes.- The Provincial Government may, by notification, declare that liquor or intoxication drug required by persons other than Musalmans for bonafide religious purposes to be specified in such notification shall be exempt from all or any of the provisions of this Act, subject to such conditions and restrictions as may be specified in such notification.
+
+## Provision 34
+
 34. Exemption in case of Christians on religious grounds.- The privisions of this Act, shall not apply to the brewing, possession or use of wine by Roman Catholics and members of the Church of England for the purposes of mass and Holy Communication in such quantity, to such an extent and under such condition as may be prescribed by the Provincial Government.
 35. Form and conditions of licences and permits- Every licence or permit granted under section 30, 31 or 32 shall-
 (1) be granted on payment of such fees, if any, for such period, and subject to such restriction and limitations and on such conditions.
@@ -206,18 +251,39 @@ Provided that when any liquor, intoxicating drug or article containing such liqu
 
 37. Penalty for breach of the conditions of licence and permits. – In the event of any breach by the holder of any licence or permit granted under sections 30, 31 or 32 or by his servants or by any one acting with his express or implied permission on his behalf, of any or the terms or conditions of such licence or permit, such holder shall, in addition to the cancellation or suspension of the licence or permit granted to him, be punishable with imprisonment of either description which may extend to six months, or with fine which may extend to one thousand rupees, or with both, unless he shall establish that all due and reasonable precautions were exercised by him to prevent any such breach. Any person who commits any such breach shall, whether he acts, with/without the permission of the holder of the licence or permit, be liable to the same punishment.
 CHAPTER V Powers, Duties and Procedure of Officers, etc.
+
+## Provision 38
+
 38. Prohibition authorities may be vested with powers of officer in charge of police station.- The Provincial Government may, by notification, invest any of the Prohibition authorities specified in section 4 with all or any of the powers or duties conferred or imposed by the code of Criminal Procedure, 1898 (V of 1898), on the officer in charge of a police-station in respect of investigations, arrests, searches, seizures and detention in custody for offences under this Act, and may, in such notification, specify the area within which such authority shall exercise such power:
 Provided that such power shall not be conferred on any officer whose rank is lower than that of sub-inspector.
+
+## Provision 39
+
 39. Arrest of offenders, seizure of contraband liquor and articles without warrant.- (1) Any officer or person authorized by the Provincial Government in this behalf may-
 (a) arrest without warrant any person committing within his view an offence punishable under sections 8,9,10,11,12 or 13;
 (b) seize and detain any tari, liquor, intoxicating drug or other article which he has reason to believe to be liable to confiscation under this Act; and shall when he so seizes such article, give to the person from whom such article is seized a receipt for the same; Excise Laws of Bihar
 Provided that if the officer or person making the arrest under this section is not empowered to admit to bail, such officer or person may, if he is satisfied as to the identity of the person arrested, release him on his executing a bond in an amount not exceeding two hundred rupees for his appearance before a Police officer or Magistrate having jurisdiction to inquire into the case or forthwith forward him to the nearest Police-station.
 (2) Any person authorized by the Provincial Government under this section, who seized or detains any article under clause (b) of sub-section (1) shall forward such article without unnecessary delay to the officer in charge of the nearest police-station.
+
+## Provision 40
+
 40. Duty of officials of all departments and local bodies to assist.- Every officer of the Crown and every officer or servant of a local body shall be legally bound to assist any Prohibition authority or Police Officer in Carrying out the provisions of this Act.
+
+## Provision 41
+
 41. Offences to be reported etc.- Every village chaukidar and dafadar shall be bound to give immediate information at the nearest police station or to a Prohibition authority of any breach of any of the provisions of this Act which may come to his knowledge; and all such officers and servants shall be bound to take all reasonable measures in their power to prevent the commission of any such branches which they may know or have reason to believe are about or likely to be committed.
+
+## Provision 42
+
 42. Landholders and others to give information.- Every person who occupies any land or building or who is a landlord of an estate, residing in the village, on or in which there shall be any tapping for tari or manufacture of any liquor or intoxicating drug not authorized by a permit or license issued under this Act, shall, in the absence of reasonable excuse, be bound to give notice of the same to a magistrate or to a Prohibition authority or to an officer of the Police as soon as such tapping or manufacture shall have come to his knowledge.
+
+## Provision 43
+
 43. When attendance of witnesses to be dispensed with, and procedure in such cases.- A Police Officer or any Prohibition authority vested with the powers of an officer in charge of a police-station shall, instead of summoning to appear before him any person who, from sickness or other infirmity, may be unable so to do or whom, by reason of rank or sex, it may not be proper to summon, proceed to the residence of such person and thereto require him to answer such questions as he may consider necessary with respect to such inquiry; and such person shall be bound so to answer accordingly.
 CHAPTER VI Rules and Notifications.
+
+## Provision 44
+
 44. Power to make rules.- (1) The provincial Government may make rules for the purpose of carrying into effect the provisions of this Act.
 (2) In particular and without prejudice to the generality of the foregoing provision, the Provincial Government may make rules-
 (a) For the issue and cancellation of licences and permits and the enforcement of the conditions thereof and the fees to be paid for such licences and permits;
@@ -233,8 +299,14 @@ CHAPTER VI Rules and Notifications.
 (k) for the grant of travelling and other allowances to witnesses, and of compensation for loss of time to persons who are arrested and released on the ground that they have been improperly arrested and to persons charged before a Magistrate with offences under this Act and acquitted;
 (l) for the disposal of articles confiscated and of the proceeds thereof; and
 (m) prescribing the quantity and the extent to which and the conditions under which wine may be brewed, possessed or used for the purposes of section 34.
+
+## Provision 45
+
 45. Effect of rules on publication.- All rules made under this Act shall be published in the Bihar Gazette and, upon such publication, shall have effect as if enacted under this Act.
 CHAPTER VII Legal Proceedings
+
+## Provision 46
+
 46. Actions against the Crown, etc.- No action shall lie against the Crown or against any Prohibition authority or Prohibition Committee, or against any Police or other Officer, for damages in any Civil Court for act in good faith done or ordered to be done in pursuance of this Act.
 THE SCHEDULE (See Section 2) Provision of this Enactment repealed. Extent of repeal. Act brought into force. Excise Laws of Bihar 1 2 3 Section 8 … The Bihar and Orissa Excise Act So far as they relate 1915 and all enactments, other to liquor. than the Dangerous Drugs Act, 1930 amending the Bihar and Orissa Excise Act, 1915. Section 9 … The Bihar and Orissa Excise Act, So far as they relate 1915, and all enactments, other to liquor. than the Dangerous Drugs Act, 1930, amending the Bihar and Orissa Excise Act, 1915. Section 10 … The Bihar and Orissa Excise Act, so far as they relate to 1915, and all enactments amending intoxicating drugs. the said Act. Section 11… The Bihar and Orissa Excise Act, So far as they relate 1915, and all enactments amending to tari. the said Act. Section 12… The Bihar and Orissa Excise Act, So far as they relate 1915, and all enactments amending to tari. the said Act.
 

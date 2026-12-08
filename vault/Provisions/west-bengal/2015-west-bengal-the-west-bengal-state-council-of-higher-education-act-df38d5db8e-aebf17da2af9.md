@@ -179,7 +179,3 @@ PART III(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, JUNE 29, 2015 (cid:9) 15 Edu
 (3) Anything done or intended to be done by the Council immediately before coming into operation of this Act, and in pursuance of the erstwhile West Bengal State Council of Higher Education Act, 1994 and any rules, regulations or orders made thereunder, shall unless repugnant to the provisions of this Act, continue to be valid, unless otherwise modified.
 (4) All moneys and other properties and all rights, liabilities and interests of whatever kind, owned by, vested in, used, enjoyed or possessed by, or held in trust by or for, the Council constituted under the erstwhile West Bengal State Council of Higher Education Act, 1994 as well as all liabilities legally subsisting against the Council shall continue with the Council under this Act, unless otherwise provided. By order of the Governor, MADHUMATI MI I'RA, Secy. to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

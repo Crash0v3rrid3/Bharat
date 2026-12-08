@@ -11,6 +11,10 @@ Original: [[Statutes/madhya-pradesh/2017-madhya-pradesh-f-a-3-83-2017-l-v-154-bh
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 6
+
+6. ' Amount ofRefund ' Act Tax Interest Penalty Fees Others Total Clainied(Rs.) ~ -. -’ ' Central tax ,State /-UT tax Integrated tax Cess " Total '
+
 ## Provision 7
 
 7. Grounds ofRefund (a) Excess balance in Electronic Cash Ledger Claim (select from (b) Exports of services— with payment oftax drop down) ' ' (6) "11111151; 01' goods / services- without payment oftax (accumulated ITC) ((1) TC accumulated due to inverted tax structureunder clause (ii) of first proviso to section 54(3)

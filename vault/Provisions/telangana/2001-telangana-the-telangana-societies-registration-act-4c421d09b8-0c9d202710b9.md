@@ -38,19 +38,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER - II
 REGISTRATION OF SOCIETIES
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 3]]
-
 ## Provision 3
 
 3. Societies which may be registered under this Act.—(1) Any seven or more persons forming a society which has for its object the promotion of art, fine art, charity, crafts, religion, sports (excluding games of chance), literature, culture, science, political education, philosophy or diffusion of any knowledge or any public purpose may be registered under this Act.
 (2) No society of which a firm, whether registered or not or an unincorporated association of individuals is a member shall be registered under this Act.
 (3) Nothing contained in sub-section (2) shall preclude the registration under this Act of a society on the ground that a partner as defined in section 4 of the Indian Partnership Act, 1932, or a member of an unincorporated Association of individuals is, in his individual capacity, a member of the society.
-
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 4]]
 
 ## Provision 4
 

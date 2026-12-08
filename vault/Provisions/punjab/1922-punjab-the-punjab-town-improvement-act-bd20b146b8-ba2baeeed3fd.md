@@ -341,10 +341,6 @@ Provided that the trust may, at any time before the Collector section, be subseq
 (b) the said Act shall be subject to the further modifications indica the 'State Government, the appointment may be made by the 'State in the Schedule to this Act; Government.
 (c) the president of the tribunal shall have power to summon 61. Each member of the tribunal shall receive such remuneration, enforce the attendance of witnesses, and to compel the producti either by way of monthly salary or by way of fees, or partly in one of those of documents, by the same means and (so far as may be) in ways and partly in the other, as the 'State Government may prescribe. same manner as is provided in the case of a civil court under t
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 62
 
 62. v Officers and of 1908. servants of tribunals.—( ) The president of the tribunal shall, from time to.time, prepare Code of Civil Procedure, 1908; and a statement showing-
@@ -408,10 +404,6 @@ Provided that, unless in the OpInIOn of the State Government, the proceedings of
 (x) for regulating the grant of leave of absence, leave allowances and
 CHAPTERVIll acting allowances to the officers and servants of the. trust and of the tribunal; RULES
 (xi) for establishing and maintaining a provident or annuity fund, for
-
-**Citation candidates**
-
-- [[Provisions/central/1914-the-local-authorities-loans-act-f625acd5b1-e2121e18ed61#Provision 5]]
 
 ## Provision 73
 

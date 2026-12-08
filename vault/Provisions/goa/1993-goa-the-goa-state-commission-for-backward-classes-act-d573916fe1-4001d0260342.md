@@ -117,10 +117,6 @@ CHAPTER V Miscellaneous
 
 16. Chairperson, members and employees of the Commission to be public servants.— The Chairperson, members and employees of the Commission shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 17
 
 17. Power to make rules.— (1) The State Government may, by notification in the Official Gazette, make rules for carrying out the provisions of this Act.

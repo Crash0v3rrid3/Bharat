@@ -140,6 +140,9 @@ Provided further that the sums set apart annually in respect of each or any of t
 ## Provision 18
 
 18. Custody and disposal of confiscated/unclaimed property.— Subject to such regulations as the Authority may make in this behalf, the Authority shall provide for securing the safe custody and disposal of any property thereby giving valid title to the person who has purchased it, which is confiscated under any provision of law or is found unclaimed lying on any premises belonging to the Authority.
+
+## Provision 19
+
 19. Power of Government to supersede Authority.-- (1) If, at any time, the Government is of opinion-
 (a) that the Authority is unable to discharge the functions and duties imposed on it by or under the provisions of this Act; or
 (b) that the Authority has persistently defaulted in complying with any direction issued by the Government under this Act or in the discharge of the functions and duties imposed on it by or under the provisions of this Act and as a result of default the financial position of the Authority or the administration of an integrated check-post has deteriorated;

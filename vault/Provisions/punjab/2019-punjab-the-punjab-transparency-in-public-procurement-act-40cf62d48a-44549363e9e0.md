@@ -69,10 +69,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) procurement by a procuring entity under clause (b) to clause (f) of sub-section (2) of section 3 from its subsidiary company or joint venture company in which such procuring entity has more than fifty percent share; and
 (f) any other procurement, as may be notified by the State Government. Chapter II General principles of public procurement
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-disaster-management-act-07072d654b-6b9f86d556e6#Provision 2]]
-
 ## Provision 5
 
 5. Fundamental principles.—(1) In relation to a public procurement, the procuring entity shall have the responsibility and accountability to,-
@@ -526,10 +522,6 @@ Provided the requirement of such trials, sample testing or additional methods of
 ## Provision 46
 
 46. Officers and employees to be public servants.—Every officer or employee of a procuring entity or any member of a committee constituted under this Act, acting under or in pursuance of the provisions of this Act or rules, guidelines, orders or notifications made thereunder, shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act No. 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 47
 

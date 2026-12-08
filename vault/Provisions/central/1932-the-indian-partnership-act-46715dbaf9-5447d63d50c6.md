@@ -72,10 +72,6 @@ RELATIONS OF PARTNERS TO ONE ANOTHER
 11. Determination of rights and duties of partners by contract between the partners. Agreements in restraint of trade.—(1) Subject to the provisions of this Act, the mutual rights and duties of the partners of a firm may be determined by contract between the partners, and such contract may be expressed or may be implied by a course of dealing. Such contract may be varied by consent of all the partners, and such consent may be expressed or may be implied by a course of dealing.
 (2) Notwithstanding anything contained in section 27 of the Indian Contract Act, 1872 (9 of 1872), such contracts may provide that a partner shall not carry on any business other than that of the firm while he is a partner.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 27]]
-
 ## Provision 12
 
 12. The conduct of the business.—Subject to contract between the partners—
@@ -230,10 +226,6 @@ Provided that a retired partner is not liable to any third party who deals with 
 (c) solicit the custom of persons who were dealing with the firm before he ceased to be a partner.
 (2) A partner may make an agreement with his partners that on ceasing to be a partner he will not carry on any business similar to that of the firm within a specified period or within specified local limits; and, notwithstanding anything contained in section 27 of the Indian Contract Act, 1872 (9 of 1872), such agreement shall be valid if the restrictions imposed are reasonable.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 27]]
-
 ## Provision 37
 
 37. Right of outgoing partner in certain cases to share subsequent profits.—Where any member of a firm has died or otherwise ceased to be a partner, and the surviving or continuing partners carry on the business of the firm with the property of the firm without any final settlement of accounts as between them and the outgoing partner or his estate, then, in the absence of a contract to the contrary, the outgoing partner or his estate is entitled at the option of himself or his representatives to such share of the profits made since he ceased to be a partner as may be attributable to the use of his share of the property of the firm or to interest at the rate of six per cent. per annum on the amount of his share in the property of the firm:
@@ -340,10 +332,6 @@ Provided that where any partner or his representative has bought the goodwill of
 
 54. Agreements in restraint of trade.—Partners may, upon or in anticipation of the dissolution of the firm, make an agreement that some or all of them will not carry on a business similar to that of the firm within a specified period or within specified local limits; and notwithstanding anything contained in section 27 of the Indian Contract Act, 1872 (9 of 1872), such agreement shall be valid if the restrictions imposed are reasonable.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 27]]
-
 ## Provision 55
 
 55. Sale of goodwill after dissolution. Rights of buyer and seller of goodwill. Agreements in restraint of trade.—(1) In settling the accounts of a firm after dissolution, the goodwill shall, subject to contract between the partners, be included in the assets, and it may be sold either separately or along with other property of the firm.
@@ -354,10 +342,6 @@ Provided that where any partner or his representative has bought the goodwill of
 (3) Any partner may, upon the sale of the goodwill of a firm, make an agreement with the buyer that such partner will not carry on any business similar to that of the firm within a specified period or within specified local limits, and, notwithstanding anything contained in section 27 of the Indian Contract Act, 1872 (9 of 1872), such agreement shall be valid if the restrictions imposed are reasonable.
 CHAPTER VII
 REGISTRATION OF FIRMS
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 27]]
 
 ## Provision 56
 
@@ -437,10 +421,6 @@ STATE AMENDMENT Uttarakhand Amendment of section 68.—In Principal Act, sub-sec
 (a) to firms or to partners in firms which have no place of business in the territories to which this Act extends, or whose places of business in the said territories are situated in areas to which, by notification under section 56, this Chapter does not apply, or
 (b) to any suit or claim of set-off not exceeding one hundred rupees in value which, in the Presidency-towns, is not of a kind specified in section 19 of the Presidency Small Cause Courts Act, 1882 (15 of 1882), or, outside the Presidency-towns, is not of a kind specified in the Second Schedule to the Provincial Small Cause Courts Act, 1887 (9 of 1887), or to any proceeding in execution or other proceeding incidental to or arising from any such suit or claim.
 STATE AMENDMENT Maharashtra Substitution of section 69A of IX of 1932.--For section 69A of the principal Act, the following section shall be substituted, namely:--"69A. Charges for delay in compliance of section 60, 61, 62 or 63.--If any statement, intimation or notice under section 60, 61, 62 or as the case may be, 63, in respect of any registered firm is not sent or given to the Registrar, within the period specified in that section, the Registrar may, make suitable amendments in the records relating to the firm, upon payment of charges for delay in sending or giving the same, at the rate of rupees two thousand per year or part thereof in respect of the period between the date of expiry of the period specified in that section and the date of making the payment.”. Vide Maharashtra Act 16 of 2018, s. 3
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-presidency-small-cause-courts-act-286eff4867-f5554714c6ab#Provision 19]]
 
 ## Provision 70
 

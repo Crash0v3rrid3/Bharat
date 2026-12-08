@@ -380,10 +380,6 @@ GENERAL . No suit or other legal proceedings shall lie against any officer or·e
 
 54. Vice-Chancellor and other officers to be public servants.—The Vice-Chancellor, Registrar, Finance Officer and other employees oft he University, shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, statutes, ordinance or regulation, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 55
 
 55. Continuance of statutes, ordinances and regulations.—Until statutes, ordinances and regulations are made under this Act, the statutes, ordinances and regulations, framed under the relevant laws, and in force immediately before the commencement of this Act, shal I, subject to such adaptations or modifications, as may be made therein by the Vice Chancellor with the endorsement of the Board of Management and approval of Chancellor, in so far as they are not in-consistent with the provisions of this Act, be deemed to be the statutes, ordinances and regulations, made undet this Act.

@@ -58,7 +58,13 @@ Explanation.- For the purposes of this sub-section, family means,-
 (iii) father and mother in the case of an unmarried person.” ++(4) The family pension payable under sub-section (3) shall also be payable to the family of a person who was a Member and died at any time before the 9th day of February, 2007:
 Provided that no such family pension shall be payable if the person entitled is a sitting Member of the Parliament or Legislative Assembly of a State or Union Territory or is drawing pension as ex-MP or MLA or as retired official from Central/State/Union Territory Government:
 Provided further that no person shall be entitled to claim arrears of any family pension under this sub-section in respect of a period before the 9th of February, 2007.
+
+## Provision 10A
+
 10A. Advance for purchase of conveyance.- There may be paid to a member by way of repayable advance such sum of money not exceeding fifty thousand rupees for motor-car and ten thousand rupees for motor-cycle, as may be determined by rules made in this behalf under section 11 for the purchase of a conveyance.
+
+## Provision 11
+
 11. Power to make rules.- (1) The Government may, by notification in the official gazette, make rules for carrying out the purposes of this Act.
 (2) All rules made under this Act, shall, as soon as possible after they are made, be placed on the table of the Assembly and shall be subject to such modification by way of amendments of repeal, as the Assembly may make within fourteen days on which the House actually sits either in the same session or in more than one session ++Amended vide Act No.4 of 2013 and this amendment shall be deemed to have come into force w.e.f 09.02.2007.
 FIRST SCHEDULE (See section 7)

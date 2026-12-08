@@ -53,11 +53,6 @@ Provided also that the Government may, in respect of any motor vehicle or class 
 (iv) Motor car priced above Rs. 60.00 lakhs — Rs. 1,,25,000/-.
 Explanation:— For the purposes of this section, the expression ―motor car‖ shall have the same meaning as assigned to it in clause (26) of section 2 of the Motor Vehicles Act, 1988 (Central Act 59 of 1988), as amended from time to time, and expression ―a new luxury motor car‖ shall mean a newly purchased motor car priced Rs. 10 lakhs or above.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 56]]
-
 ## Provision 4
 
 4. Payment of tax.— (1) The tax levied under section 3 shall be paid in advance a year by every registered owner, or person having possession or control of the motor vehicle and on such payment, he shall be granted a tax licence:

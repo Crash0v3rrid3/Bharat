@@ -11,6 +11,70 @@ Original: [[Statutes/jharkhand/2000-jharkhand-the-jharkhand-state-housing-board-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. --- (1) This Act may be called the Bihar State Housing Board Act, 1982.
+(2) It extends to the whole of the state of Bihar:
+Provided that house-building activities of the Coal Mines Labour Housing Board under the Coal Mines Labour Welfare Funds Act, 1947 (Act 32 of 1947) and similar house-building activities of the Mica Mines and Iron Ore Mines Welfare Funds will remain outside the scope of the Housing Board.
+(3) It shall come into force at once.
+
+## Provision 2
+
+2. Definitions. - In this Act unless there is anything repugnant it the subject or context.-
+(1) "adjoining area" means such area as may be specified to be and adjoining area under section 29:
+(2) "appointed day" in relation to any area. Means the day on which this Act comes into force in that area:
+(3) "Board" the Bihar State Housing Board constituted under section 3; a g e
+(4) "Board premises" means any premises belonging to or vesting in, the Board or taken on lease by the Board or any premises which is entrusted to the Board under this Act for management and use for the purposes of this Act;
+(5) "building" means house, outhouse, stable,shed, hut (other than a hut made of mud appurtenant to or situated in a cultivated field in any area outside the limit of a city municipality, town area or notified area) or other enclosure or structure, whether or masonry, bricks, wood, mud, metal or any other material whatsoever, and whether used as a human dwelling or other wise and includes any veranda, platform plinth, staircase, doorstep or wall including compound wall other than a boundary wall of a garden or of agricultural land not appurtenant to a house but does not include a tent or other such portable temporary shelter; g e
+(6) "building materials" means such commodities or articles as are specified to be building materials for the purposes of this Act by the State Government by notification in the official Gazette:
+(7) "bye-laws" means bye-laws made under Section 116;
+(8) "Chairman" Means the Chairman of the Board"
+(9) "Managing Director "Means the Managing Director of the Board:
+(10) "Committee" means any committee appointed under section 13;
+(11) "competent authority" means any person or authority authorised by the Government by notification to perform the functions of the competent authority under Chapter IX for such area as may be specified in the notification;
+(12) "Government" means the State Government;
+(13) "housing or improvement scheme "means a scheme framed under this Act and includes any one of the types of schemes referred to in section 28;
+(14) "land" includes benefits to arise out of land, and things attached to the earth or permanently fastened to anything attached to the earth"
+(15) "member" means the member of the Board, and includes the Chairman of the Board;
+(16) "municipality" means any area to which the Bihar and Orissa Municipal Act, 1922(B. &O. Act VII of 1922) applied and includes any area comprised within the limits of a municipal corporation established and constituted under any law for the time being in force and a notified area constituted under XIV of the Bihar and Orissa Municipal Act, 1922 (B.& O. Act VII of 1922)
+Explanation.----- A municipality includes a notified area constituted under chapter XIV of The Bihar and Orissa Municipal Act, 1922 (B. & O. Act VII of 1922).
+(17) "owner" includes the person for the time being receiving or entitled to receive, whether on his own account or as agent trustee, guardian, manager or receiver for another person or for any religious or charitable purpose the rents or profits of the property in connection with which the word is used;
+(18) "premises" means any land or building or part of a building and includes- (1) the garden, grounds and outhouses, if any appurtaining to such building or part of a building a g e
+1. The garden, grounds and outhouses, if any appurtaining to such building or part of building.
+2. any fittings affixed to such building or part of a building for the more beneficial enjoyment thereof; and
+3. roadside land adjoining park, garden, roads, drains, water lines, sewer lines or area or vacant plot adjoining thereto;
+(19) "prescribed' means prescribed by rules made under this Act;
+(20) "regulations" means the regulations made under this Act;
+(21) "rules" means the rules made under this Act;
+(22) "secretary" means the person for the time being appointed by the state Government to discharge the function of the secretary to the Board;
+(23) "state" means the State of Bihar
+(24) "tribunal" means the tribunal constituted under section 52;
+(25) "unit" means a Housing unit established under section 21;
+(26) "year" means the financial year; and
+(27) Excepting clauses (6) and (17) references to a "city" or "municipality" shall be construed as including references to areas lying within a distance of five kilometres beyond the limits of such city or municipality.
+CHAPTER II
+ESTABLISHMENT OF THE BOARD
+
+## Provision 4
+
+4. Constitution of the Board. - (1) The Board shall consist of the following members. Namely:-
+(a) A Chairman appointed by the State Government.
+(b) A Managing Director appointed by the State Government, (C) A Secretary appointed by the State Government, who shall be the Member Secretary of the Board, | P a g
+(d) Secretary to Government of Bihar, housing Department or the representative ----- ex – officio.
+(e) Finance Commissioner or a representative nominated by him who will not be an officer below the rank of Special Secretary or Additional Secretary –ex officio,
+(f) Special Secretary to Government of Bihar, Planning Department – ex-officio,
+(g) Chief Engineer, Public Health Engineering Department –Ex-officio
+(h) Chief Engineer, Housing Board- ex-officio
+(j) Four non –official member, having knowledge of Housing Problems in the State and Special qualification in this respect, appointed by the State Government
+(2) The appointment of Chairman and members specified in clauses (a) to (j) of sub-section (1) shall be notified in the Bihar Gazette.
+
+## Provision 4A
+
+4A. Constitution of an Executive Committee.- - There shall be an Executive Committee consisting of five members including the Managing Director who shall be the Chairman of the Committee. Other four members shall be the following:-
+(i) One non-official member nominated by the State Government ort of the non – official members of the Board.
+(ii) Chief Engineer of the Housing Board; and
+(iii) Two members nominated by the State Government out of the remaining ex-officio members of the Board.
+
 ## Provision 5
 
 5. Disqualification for appointment as member of the Board – (1) A person shall be disqualified for being appointed as, and for being a member of the Board if he-
@@ -29,6 +93,9 @@ Provided that nothing contained in clause (c) shall apply to the Chairman.
 (iv) The occasional sale to the Board to a value not exceeding two thousand rupees in any one year, of any article in which he or the incorporated company regularly trades.
 (3) A person shall not also be disqualified under clause (d) or clause (e) of sub section (1) or be deemed to have any share or interest in incorporated company which has any share or interest in any contract or employment will, by on behalf of the Board, the board by reason only of his being a share holder of such company:
 Provided that such person discloses to the Government the nature and extent of the Shares held by him.
+
+## Provision 6
+
 6. Term of office of Chairman and non-official members.-(1) Subject to the provisions of section 10 the term of office of members including the Chairman but not including the ex-officio members shall be three years commencing on the data on which their appointment is notified:
 Provided in case of an official Chairman he shall be deemed to have vacated his office on transfer, resignation or retirement:
 Provided further that the State Government may by notification extend the said period by an period not exceeding six months.
@@ -39,6 +106,9 @@ Provided in the event of non-official person being appointed as Chairman, he sha
 8. Leave of absence of the Chairman and Managing Director and appointment of acting Chairman- (1) The Government may, from time to time, grant to the Chairman and Managing Director such leave as may be admissible under the rules.
 (2) whenever the Chairman is out of the state and the period of his absence exceeds 15 days or the Chairman for some reasons, is unable to perform his duties or for some reasons the post of Chairman is vacant, or the Chairman has resigned from his post, the Managing Director shall perform all the duties of the Chairman till such time that regular appointment is not made to the post of the Chairman under the provisions of this Act.
 (3) The Chairman and Managing Director shall draw their tour programme with the approval of the State Government.
+
+## Provision 9
+
 9. Removal of the Chairman and other non-official members. - (1) If at any time it appears to the Government that the Chairman has shown himself to be unsuitable for his office or has been guilty of any misconduct or neglect which renders his removal expedient, they may notification, remove the Chairman from office.
 (2) The Government may, by notification, remover any non-official members from office-
 (a) If he has, without the permission of the Board, been absent for more than three consecutive meeting of the Board, or
@@ -82,12 +152,18 @@ Provided that no Committee shall consist of less than three and more than seven 
 (2) If any member or any person associated with the Board under section 12 or any member of a Committee appointed under section 13 has, directly or indirection, any beneficial interest in any land situated in an area comprised in any housing or improvement scheme framed under this Act or in an area in which it is proposed to acquire land for any of the purpose of this Act –
 (i) He shall at a meeting relating to such area of the Board or any Committee inform the person presiding of the nature of such interest, and
 (ii) Nothing in sub-section (2) shall prevent any member or any person associated with the board under section 12 or any member of a Committee appointed under section 13form voting on or taking part in, the discussion of any resolution or question relating to any subject other than a subject referred to in that sub-section.
+
+## Provision 15
+
 15. Act of the Board or Committee no to be invalidated by any infirmity, etc. - No Act done or proceedings taken under the Act by the Board or any Committee shall be invalidated merely on the ground.
 (a) Of any vacancy or defect in the constitution of the Board or the Committee; or
 (b) Of any defect or irregularity in the appointed of a person acting as a member thereof; or
 (c) Of any defect or irregularity in such act or proceeding not affecting the merits of the case.
 CHAPTER IV
 OFFICERS AND EMPLOYEES
+
+## Provision 16
+
 16. Appointment of officers and employees. ------ (1) The Board shall have a Chairman, a Managing Director, a Secretary, a Housing Chief Engineer, a Chief Accounts Officers and such other officers and employees, as it considers necessary for the efficient performance of its functions.
 (2) (a) The appointment of the Chairman, Managing Director, Secretary, the Housing Chief Engineer and Chief Account and employees of the Board shall be made by the Board,
 (b) The Secretary to the Board shall perform the following functions:-
@@ -100,6 +176,9 @@ OFFICERS AND EMPLOYEES
 (ii) The Board shall have power to create posts in its establishment the maximum pay- scale which does not exceed rupees one thousand five hundred and eighty per month provided the appointment to a post above the monthly income of rupees eight hundred and forty will be made in consolation with the Public Service Commission of the State.
 (iii) (a) The Managing Director may appoint temporarily for a period not exceeding three months, such officers or employees, as may, in his opinion, be required for the purposes of this Act, and the employment of whom for any particular work has not been prohibited by any resolution of the Board. The Managing Director shall not appoint or extend the services of any such officer beyond three months without the prior approval of the Board and the prior sanction of the Government.
 (b) Every appointment made under clause (a) shall be reported by the Managing Director to the Board at its next meeting.
+
+## Provision 17
+
 17. Conditions of service of officers and employees of the Board.- The remuneration and other conditions of service of the Managing Director, Secretary, Housing Chief Engineer, Chief Accounts Officer other Officers and employees of the Board shall be such as may be prescribed by regulations approved by the Government.
 18. Promotion and punishment of the officers and employees of Board. | P a g
 (1) subject to any regulation made under section 19 the power of making promotions to posts in the service of the Board, fining,withholding promotions from reducing, suspending, emoting or dismissing such officers and employees for any breach of departmental rules or discipline or for carelessness, unfitness neglect of duty or misconduct, and of discharging such officers and employees from the service of the Board for any other sufficient reasons shall be exercised by the following authorities, namely:-
@@ -113,6 +192,9 @@ Provided further also that it shall not be necessary to consult State Public Ser
 (a) To the Board, if the order was passed by the Managing Director, and
 (b) to the Government, if the order was passed by the Board: provided that in all cases the order of the Government shall be final
 (3) For the purposes of this section, an order of suspension only shall not be deemed to be an order of punishment.
+
+## Provision 19
+
 19. Service regulations. - Subject to the provisions of this Act, the Board shall with the previous approval of the Government, make regulations-
 (a) fixing the salary and allowances of the Chairman, Managing director, Secretary, chief Engineer, chief Accounts Officer and other officers and employees of the Board;
 (b) Fixing the amount and nature of the security to be furnished by an officer or employee of the Board from whom it may be deemed expedient to require security;
@@ -125,6 +207,9 @@ Provided that it shall be at the discretion of the Board to determine whether al
 (a) the number,designation and grades of the officers and employees other than employees who are paid by the day or whose pay is charged to temporary work, home it considers necessary and proper to employ for the purposes of the Act,
 (b) The amount and nature of the salary, fees and allowances to be paid to each such officer and employee, and
 (c) The contributions payable under section 105 in respect of each such officer and employee.
+
+## Provision 21
+
 21. Housing Units.- (1) The board may with the previous approval Government establish by resolution a Housing Unit for any city or for any other area for the efficient performance of its function in that area:
 (2) Every Housing Unit shall form part of the establishment of the Board and shall consist of such officers and servants as may be admissible according to standards prescribed by the government.
 (3) Every Housing Unit shall be under the charge of an officer who shall exercise such power and perform such duties and functions which may be assigned to him by the Managing Director under section 22 of the Act. Such officer shall be under administrative control of the Managing Director
@@ -136,24 +221,42 @@ Provided that –
 (c) The Managing Director with the prior approval of the Board may delegate any of his powers, duties and functions under section 18.
 (3) The exercise of discharge by any officer of any powers, duties or functions delegated to him under sub-sections(2) shall be subject to such restrictions and limitations as may be imposed by the Managing Director and shall also be subject to his control and revision.
 (4) Against any order of the nature, referred to in sub-section (2) of section 18 passed by officer to whom the Managing Director's powers in that behalf has been delegated, an appeal shall lie to the Board, and if the Managing Director has himself revised the order of such officer, an appeal shall lie to the Board against the order of the Managing Director.
+
+## Provision 23
+
 23. Power to set aside resolution or order of the Board.- The Government may stay or set aside any resolution of the Board or any order of the Managing Director or the Board, if in the opinion of the resolution or order is in excess of the power conferred by law, or is not in consonance with the public interest.
 CHAPTER V
 EXECUTION OF CONTRACTS
+
+## Provision 24
+
 24. Execution of Contracts and approval of estimates.- (1) The Board may enter into and perform such contracts as it may consider necessary or expedient for carrying out any of the purposes of this Act.
 (2) Every contract shall be accepted and executed on behalf of the Board by the Managing Director or if so, authorised by the Board, by the Chief Engineer, Superintending Engineer or Executive Engineer provided that the Board shall determine the maximum value of contracts to be executed and sanctioned by such authorised officers.
 (3) Administrative approval for execution of schemes or for the expenditure for carrying out any of the purposes of this Act, shall be accorded-
 (a) by the Managing Director amount not exceeding rupees fifty thousand,
 (b) by the Board, amount exceeding rupees fifty thousand but administrative approval for schemes as per expenditure exceeding rupees two hundred lakhs shall not be accorded without the prior approval of the State Government.
 (4) Sub-sections (2) and (3) shall apply to every variation or abandonment of a contract or estimate, as well as to original contract or estimate.
+
+## Provision 25
+
 25. Delegation of Board's power to sanction contracts.-(1) Subject to any rules that may be made in that behalf, the Board may, by order delegate any of its powers under section 24 to the Managing Director or to any other officer of the Board.
 (2) The exercise of any powers delegated under this section shall be subject to such restrictions, limitations and conditions and to such control by the Board as may be specified in the order.
+
+## Provision 26
+
 26. Further Provisions as the execution of contracts.-(1) every contract by the managing Director on behalf of the Board shall subject to the provisions of this section be entered into in such manner and form as may be prescribed.
 (2) A contract not executed as provided in this section and rules made thereunder shall not be binding on the Board.
 CHAPTER VI
 FUNCTIONS AND POWERS OF THE BOARD
+
+## Provision 27
+
 27. Power and duties of the Board to undertake housing improvement schemes and their expenditure.-(1) Subject to the provisions of this Act and Subject to the control of the Government the Board may from time to time incur expenditure and undertake work, in any area in which this Act is in force for the framing and execution of such housing schemes as it may consider necessary.
 (2) Government may, on such terms and conditions as he may think fit to impose, entrust to the Board the framing and execution of any housing or improvement scheme whether provided for by this Act or not, and the Board shall thereupon undertake the framing and execution of such scheme as it it had been provided for by this Act.
 (3) The Board may, on such terms and conditions as may be agreed upon and with the previous approval of the State Government, take over for execution any housing or improvement scheme on behalf of a local authority or co-operative society on behalf of an employer when the houses are to be built mainly for the residence of the employees of the concerned local authority, members of the co-operative society or employess of the employers and the Board shall execute such scheme as it had been provided for by this Act.
+
+## Provision 28
+
 28. Types of schemes.- (1) The Board shall undertake the following types of housing and improvement scheme:-
 (a) The integrated Subsidised Housing Scheme for industrial worker and the economically weaker sections of the community;
 (b) The Low Income Group Housing Scheme;
@@ -226,14 +329,26 @@ Provided that if the variation of any housing scheme /schemes involves any expen
 38. Compensation in respect of land vested in the board-(1) where any land situated within the jurisdiction of local authority vests in the Board under the provisions of section 37 and the Board makes a declaration that such land will be retained by the Board only until it reverts in the local authority as part of a street or an open space under section 43, no compensation shall be payable by the Board to the local authority in respect of that land.
 (2) Where any land or building vests in the Board under the provisions of section 37 and no declaration is made under-section (1) in respect of the land, the Board shall pay the local authority as compensation a sum equal to the value of such land or building.
 (3) If, in any case, where the Board has made a declaration in respect of any land under sub-section (1) and the Board retains or disposes of the land contrary to the terms of the declaration and the land does not revert in the local authority, the Board shall pay to the local authority, compensation in respect of such land in accordance with the provisions of sub-section (2).
+
+## Provision 39
+
 39. Power of Board to divert or close Public Street vested in It.-(1) The Board my divert, discontinue the public use of, or permanently close any public street vested in it or any part thereof.
 (2) Whenever the Board discontinues the public use of, or permanently closes, any public street vested in it or any part thereof, it shall, as far as practicable, provide some other reasonable means of access in lieu thereof for the use but those entitled to the use of such street or part thereof any pay, reasonable compensation to every person who is entitled, otherwise than as a mere member of the public, to use such street or part as a means of access and has suffered damage from such discontinuance or closure.
 (3) In determining the compensation payable to any person under subsection (2) the Board shall make allowance for any benefit accruing to him from the construction, provision or improvement of any other public street at or about the same time the public street or part thereof, on account of which the compensation is paid, is discontinued or closed.
 (4) When any public street vested in the Board is permanently closed under sub-section (2) the Board may sell or lease out so much of the same as is no longer required.
+
+## Provision 40
+
 40. Reference to Tribunal in case of dispute.- If there is any dispute as to where any compensation is payable or as to the amount of compensation payable under section 38 or section 39 the matter shall be referred to the Tribunal, whose decision shall be final.
+
+## Provision 41
+
 41. Bar to application of certain laws of a local authority regarding closure.- (1) Such of the provisions of the Bihar and Orissa Municipal Act, 1922 (B & O.Act VIII of 1922), the Patna Municipal Corporation Act, 1951 (Bihar Act 13 of 1952) and Bihar Panchayat Raj Act, 1947. (Bihar Act 4 of 1947 as relate to maintenance or repairs of public streets, closure of public street or parts thereof, diverting or turning public street or parts thereof, and to disposal of the land which is no longer required when any public street is permanently closed shall not apply to any street which is vested in the Board.
 (2). Such of the provision of the enactments, specified in sub-section (1) as relate to temporary closure of streets, precautions during repairs of streets and prosecution against removal of bars and lights shall not apply to the board when any drain or premised vested in the local authority is opened or broken up the Board or any public street is under construction by the Board.
 42. Repair of streets vested in the Board:- Whenever the Board allows any street vested in it to be used for public traffic it shall keep the street in good repair and do all things necessary for the safety and convenience of persons using it.
+
+## Provision 43
+
 43. Transferring streets laid out or altered and open space provided by the Board under a housing or an improvement scheme.- (1) The Board may hand over any road or street to the local authority concerned after giving a month’s notice, when-
 (a) any such road or street laid out altered by the Board has been duly levelled, metalled, flagged channelled, sewered, and drained in the manner provided in the scheme sanctioned by the Board or the Government;
 (b) Water and other sanitary conveniences have duly been provided in such streets.
@@ -242,8 +357,14 @@ Provided that if the variation of any housing scheme /schemes involves any expen
 (3) When any open space for the purposes of ventilation or recreation has been provided by the Board in executing a housing or improvement scheme, it shall, on completion, be transferred to the local authority concerned by a resolution of the Board and it shall thereupon vest in the local authority concerned and thereafter be maintained by that local authority at its expense;
 Provided that the local authority may require the Board before and such open space is so transferred to enclose, level, turf, drain and lay out such space and provide footpath therein and, if necessary to provide lamps and other apparatus for lighting it.
 (4) If any difference of opinion arises between the Board and the local authority in respect of any matter referred to in the foregoing provisions of this section, the matter shall be referred to the Government whose decision shall be final.
+
+## Provision 44
+
 44. Prevention or restriction of traffic in street vested in the Board during progress of work.- (1) When any work which may lawfully be done, is being executed by the any street vested in it the Board may direct that such street shall during the progress of such work, be either wholly or partially closed to traffic of any specified description.
 (2) When any such direction has been given the Board shall set up in a conspicuous position in or near the street an order prohibiting traffic to the extent so directed, and fix such bars, chains, or posts across or in the street as it may think proper for preventing or restricting traffic therein.
+
+## Provision 45
+
 45. Other duties of the Board.- It shall also be the duty of the Board to take measures with a view-
 (1) To plan and co-ordinate all housing activities in the State and to ensure expeditious and efficient implementation of housing or improvement schemes in the State;
 (2) To provide technical advice and scrutinise all projects under housing or improvement schemes sponsored or assisted by the central or State Government;
@@ -255,34 +376,67 @@ Provided that the local authority may require the Board before and such open spa
 (a) Unification, simplification and standardisation of building materials;
 (b) encouraging pre-fabrication and mass production of house components; (C) organising or undertaking the production of building materials for residential or non-residential housing, and
 (d) securing a steady and sufficient supply of work mentioned in the work of construction of building.
+
+## Provision 46
+
 46. Reconstitution of Plots.- A housing scheme may provide-
 (a) For the formation of a reconstituted plot by the alteration of the boundaries of an original plot;
 (b) with the consent of the owners, that two or more original plots each of which is held in ownership separately or jointly shall, with or without alteration of boundaries be held in ownership in common as a reconstituted plot;
 (c) For the allotment of plot to any owner dispossessed of land in furtherance of the housing scheme; and
 (d) For transfer of ownership of a plot from one person to another with the consent of such persons.
+
+## Provision 47
+
 47. Supervision and centage charge.- The Board may include in the cost of any housing or improvement scheme framed by it or any other work undertaken by it, supervision and centage charge at such rates as may be fixed by it:
 Provided that the rate so fixed shall not be more than twelve and a half percent of the cost of the scheme or work.
+
+## Provision 48
+
 48. Power to exempt.- The Government may, by notification, exempt, subject to such conditions and restrictions as may be specified in such notification, any housing or improvement scheme, or class of housing or improvement scheme from all or any of the provisions of this Chapter.
 CHAPTER VII
 ACQUISITION AND DISPOSAL OF LAND
 49. Power to acquire land- Any land or any interest there in required by the Board for any of the purposes of this Act may be acquired under the provisions of the Land Acquisition Act. 1894 ( Act of 1894 ) as amended in its application to the State which for this purpose shall be subject to the modification specified in the Schedule to this Act, and the acquisition of any land or interest therein for the purpose of this Act, shall deemed to be acquisition for a public purpose within the meaning of the Land Acquisition Act.
+
+## Provision 50
+
 50. Power to purchase or lease by agreement.- The Board may enter into agreement with any person for the acquisition from him by purchase, lease or exchange, or any land or any interest therein which may be acquired under Section 49:
 Provided that if the value of such land interest exceeds fifty thousand rupees, the Board shall not enter into such agreement without the previous approval of the Government.
+
+## Provision 51
+
 51. Power to dispose of land.- Subject to any rules made by the government under this Act, the Board may retain, or may lease, sell exchange or otherwise dispose of any land, building or other property vesting in it and situated in the area comprised in Housing Scheme.
 CHAPTER VIII
 CONSTITUTION OF TRIBUNAL AND ITS FUNCTIONS
+
+## Provision 52
+
 52. Constitution of a Tribunal for certain purposes.- (1) Notwithstanding anything contained in the Land Acquisition Act 1894 (Act of 1894) the Government may constitute tribunal for the purpose of performing the functions of the court with reference to the acquisition of land for the Board under the said Act to and for deciding such other matters as may be prescribed.
 (2) The Tribunal shall consist of one member only who shall be a judicial officer not below the rank of a District Judge appointed by the government in this behalf.
 (3) The Tribunal shall have the same powers as are vested in a civil court under the code f civil procedure, 1908 (Act 5 of 1908).
 (4) The proceeding before the tribunal shall be deemed to be judicial proceedings within the meaning of sections 193 228 of the India Penal Code (Act 45 of 1839).
+
+## Provision 53
+
 53. Officers and servants of the Tribunal.- The Tribunal may, with the previous sanction of the Government, appoint such officers and servants as it considers necessary for carrying on its business, and the remuneration and other conditions of service of such officers and servants shall be such as may be prescribed.
+
+## Provision 54
+
 54. Payments by Board on account of Tribunal.- The amount necessary for the payment of remuneration, salaries, allowances and other contributions payable to the judicial officer appointed as the tribunal and of the officers and servants of the Tribunal shall be paid out of the funds of the Board.
+
+## Provision 55
+
 55. Power to make rules for Tribunal.- (1) the Tribunal may, from time to time, with the previous sanction of the State Government, make rules not repugnant to the Code of Civil Procedure, 1908 (Act 5 of 1908) for the conduct of business by the Tribunal.
 (2) All such rules shall be published in the official Gazette.
+
+## Provision 56
+
 56. Appeals from award of Tribunal.- (1) Notwithstanding anything to the contrary in the Land Acquisition Act, 1894 (Act 1 of 1894), the award of the Tribunal in relation to the acquisition of land shall be deemed to be the award of the court under the said Act.
 (2) Any person who does not agree to the amount of the compensation awarded by the Tribunal for the land acquired for the Board under the Land Acquisition Act 1894 (Act. 1 of 1894) or to the persons to whom it is payable or to the apportionment of the compensation among these persons may, within sixty days from the date of the award of the tribunal, prefer and appeal to the High Court:
 Provided that the High Court may entertain the appeal after the expiry of the said period of sixty days, if it is satisfied that the appellant was prevented by sufficient cause from filling the appeal in time.
 (3) Any award of the Tribunal referred to in sub-section (1) sub-section (2) and any decision of the tribunal on any matter referred to it under this Act shall be final and shall not be liable to be questioned in any court of law.
+
+## Provision 57
+
 57. Enforcement of the award or order of the Tribunal.- every award of the Tribunal and every order made by the Tribunal for the payment of money, for the delivery of possession or removal of any structures shall be enforced by the District Court in the jurisdiction of which the land comprised in the scheme is situated as if it were a decree of the Court.
 CHAPTER IX
 EVICTION FROM AND RECOVERY OF RENT AND
@@ -291,6 +445,9 @@ DAMAGES RELATING TO BOARD PREMISES
 (a) Shall not apply nor shall be deemed to have ever applied to any land or building belonging to or vesting in the Board under or for the purposes of this Act;
 (b) Shall not apply nor shall be deemed to have ever applied as against the Board to any tenancies or other like relationship created by the Board in respect of such land or buildings:
 (c) but shall apply to any land to or building based to the Board: Provided that nothing in this section shall permit the eviction of a person in occupation of any accommodation from before the date of its acquisition by the Board save in accordance with the provisions of that Act or of Section 59.
+
+## Provision 59
+
 59. Summary procedure for eviction and recovery of rents.- (1) Notwithstanding anything contained in the transfer of Property Act, 1882 (Act 1 of 1882), the Code of civil Procedure, 1908 (Act 5 of 1908) or any other law for the time being in force, if competent authority is of opinion-
 (a) That the person authorised to occupy and Board premises has-
 (i) Not paid rent lawfully due from him in respect of such premises for a period of not less than three months; or (II) Sub-let, without the permission in writing of the Board, the whole or any part of such premises, or (III) Committed, or is committing any act contrary to the provisions of clause (O) of section 108 of the Transfer of Property Act, 1882 (Act 4 of 1882): or (IV) Made or is making material alteration to, alteration to alteration in such premises without the previous written permission of the Board, or (V) Otherwise acted in contravention of any of the terms, expressed or implied, under which he is authorised to occupy such premises, or
@@ -310,23 +467,38 @@ DAMAGES RELATING TO BOARD PREMISES
 (9) Any arrears of rent or damages ordered to be paid under sub-section (5) may be recovered as arrears of land revenue.
 Explanation:--For the purposes of this section, a person continuing in occupation of any Board premises after the authority under which or the capacity in Which he was allowed to occupy the premises has been duly determined or as the case may be, has ceased shall also be deemed to be an “unauthorised occupation”, and a person shall not merely by reason of the fact that he had paid any amount as rent be deemed to be in authorised occupation. kou &fuekZ.k,oa vkokl foHkkx vf/klwpuk la021 fofo?k &vfiy 1189&2165½ 6 vDVwcj 1989& fcgkj jkT; vkokl cksMZ vf/kfu;e 1982 dh /kkjk 59 ds vf/ku cksMZ ds ifjlj ls csnkyh v xku olwyh vkfn lEcU?kh izok/kkuks ds vuqlkj lxar rFkk vko”;d dkjZokbZ djus ds fufeÙk l{ke inkf/kdkjh kfDr;ka iznr gS fcgkj jkT; vkokl ckMsZ vf?kfu;e 1982 dh /kkjk 60 ds vUrxZr /kkjk 59 ds v/khu l{ke inkf/kd s fdlh vkns”k ls O;fFkr fdlh O;fDr dh vksj ls vihy fd;s tku ij,sls vihy &oknks dh lwuokbZ gsrw vf/klpq a;k 21 fofo/k&vihy 1189&798 ds }kjk Jh jke izlkn lkg mi&lfpo Hkou&fuekZu,oa vkokl foHkkx dks vf/k ;k x;k FkkA vc lE;d fopkjksijkUr mDr vf/klpwuk dks voØfer djrs gq, fcgkj jkT; vkokl vf/kfu;e 19 fuek.Zk,oa vkokl foHkkx dks vf/kfu;e dh /kkjk 60 ds vuqlkj l{e inkf/kdkjh ds fdlh vkns”k ls O;fFkr fd fDr dh vksj ls vihy fd;s tkus ij,sls vihy oknks dks lquokbZ djus gsrq vxys vkns”k rd izkf?kd`r djrh gSA½ 59 A. Recovery of rent, premium or any kind of dues, or damages- any amount due to the Board by way of rent, premium, instalment, recovery of damages, or any other dues be recoverable under the Bihar and Orissa Public Demands Recovery Act, 1914(Act 4 of 1914).
 59B. Prior to the enforcement of this section cases filed under Bihar Governmnet Premises ( Rent, Recovery and Eviction) Act, 1956 (Bihar Act 20 of 1956) will be deemed to have been filed under the provisions of this section.
+
+## Provision 60
+
 60. Appeal.- (1) Any person aggrieved by an order of the competent Authority under section 59 may, within one month from the date of service of the notice of such order, prefer an appeal to the Government or any officer duly authorised by the Government:
 Provided that the Government or any officer dully authorised by the Government may entertain the appeal after the expiry of the said period of one month it they are satisfied that the appellants was prevented by sufficient cause from filing the appeal in time.
 (2) On receipt of an appeal under sub-section(1), the Government or any officer duly authorised by the Government may, after calling for a report from the competent Authority and after making such further inquiry, it any as may be necessary pass such orders as they think fit and such orders shall be final.
 (3) On such appeal being preferred, the Government or any officer duly authorised by the Government may stay the execution of the Competent Authority, for such period and on such conditions as they think fit.
+
+## Provision 61
+
 61. Recovery of rent through deduction from salary or wages.- (1) if any Board premises are let out to a person who is employed by the Government or a local authority or in a factory or industrial establishment, he may execute an agreement in such form as may be prescribed in favour of the Board Providing that the Government or the local authority or other employer as the case may be, by whom he is employed, shall be competent to deduct from the salary or wages payable to him such amount as may be specified in the agreement and to pay the amount so deducted to the Board in satisfaction of the rent due to him in respect of such premises.
 (2) On the execution of such agreement, the Government or Local authority or other employer, as the case may be, shall, if so required by the Board in writing, make the deduction from the salary or wages of the employee in accordance with the agreement and pay the amount so deducted to the Board, nothwithstanding anything contained in the payment of Wages Act, 1936 (Act 4 of 1936).
 (3) The deduction of any amount under sub-section (2) shall operate as a complete discharge of the liability of the employee to the Board in respect of the amount so deducted.
 Explanation.- The terms "factory" and "industrial establishment" shall have the meaning respectively assigned to them by the Payment of Wages Act, 1936 ( Act 4 of 1936).
+
+## Provision 62
+
 62. Bar of jurisdiction of Courts.- No order made by the Government or the Competent Authority in the exercise of any power conferred by or under this Chapter shall be called in question in any Court and no in junction shall be granted by any Court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Chapter.
 CHAPTER X
 FINANCE
+
+## Provision 63
+
 63. Debts and expenditure, etc., till the Board is established.- (1) All debts and expenditures incurred, all contracts entered into all matters and things engaged to be done by, with or for the Government for the purpose of Department of Housing, Government of Bihar, created by Appointment Department Government Resolution no. Camp.- 243/55A- 135, dated Ranchi, the 27th July 1955, before and up to the date of the establishment of the Board Under this Act shall be deemed to have been incurred, entered into or engaged to be done by, with be instituted by or against the Government shall be continued or instituted by or against the Board, as the case may be.
 (2) All expenditure which the Government shall, not later than six months from the date of the establishment of the Board, declared to have been incurred on capital account in connection with the purposes of this Act shall be deemed to be a loan advanced to the Board on the date of such declaration:
 Provided that Government may extend the said period six months to a period not exceeding two years by a notification in the official Gazette.
 (3) All the properties, right, assets and liabilities of the Department of Housing, Government of Bihar, referred to in sub-section (1) for the purposes referred to in the Government Resolution specified in the said sub-section and all assets acquired by expenditure referred to in sub-section(2) shall upon the declaration made by the Government under sub-section(2) shall stand transferred to the Board for the purposes of this Act.
 (4) All proceedings under the Land Acquisition Act, 1894, (Act 1 of 1894) pending on the date of the coming into force of this Act in any area for the acquisition of Land situated in the said area for the purposes of the Department of Housing, Government of Bihar, referred to in sub-section (1) shall be deemed to be proceedings for acquisition of such land for the purposes of Board Under this Act.
 Explanation.- For the papooses of this "legal proceeding" includes any proceeding under the Land Acquisition Act, 1894 ( Act 1 of 1894).
+
+## Provision 64
+
 64. Board's fund.- (1) the Board shall have a fund called the "Housing Board Fund".
 (2) The Board may accept grants, subventions, donations and gifts from the Central or State Government or a local authority or individual or body, whether incorporated or not, for all or any of the purposes of this Act.
 (3) The Government may every year make a grant to the Board to enable it to meet the deficit in its administrative expense:
@@ -334,29 +506,46 @@ Provided that the grant so made, as may be specified by the notification by the 
 (4) All moneys received by or on behalf of the Board by virtue of this Act, all proceeds of land or any other kind of property sold by the Board, all rents, and all interests, profits and other moneys accruing to the Board, shall constitute the Housing Board- Fund.
 (5) Except as otherwise directed by the Government, all moneys forming part of the fund of the Board shall be deposited in the Reserve Bank of India constituted under the Reserve bank of India Act, 1934(Act 2 of 1934) or the state Bank of India constituted under the State Bank of India Act, 1955(Act no. 23 of 1955) or a Bank specified in column 2 of the First schedule to the Banking Companies (Acquisition and Transfer undertaking) Act, 1970(Act 5 of 1970) as amended from time to time or invested in such securities as may be approved by the Government.
 (6) Such account shall be operated upon by such officers as may be authorised by the Board.
+
+## Provision 65
+
 65. Application of the Fund.- (1) All property, the Housing Board Fund, and all other assess vesting in the Board shall be held and applied by it, and repayment of loans, payment of interest on the market borrowing of the Board and Government and other loan shall be the first charge on the Board Funds.
 (2) Subject to the budget provision and availability of funds, expenditure shall be incurred out of Board's fund by the Board or by any authority empowered by the Board for execution of schemes or carrying out any purpose of this act which has been duly sanctioned under the provision of this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1882-the-transfer-of-property-act-724150ffa8-183423182876]]
 
 ## Provision 66
 
 66. Expenditure in case of urgency. – (1) where in the opinion of the Board circumstances of extreme urgency have arisen, it shall be lawful for the Board to make, for purposes of this Act in any year expenditure not exceeding five thousand rupees notwithstanding the fact that such expenditure has not been included in its annual programme or supplementary programme mentioned by the Government.
 (2) Where any sum is spent under circumstances of extreme urgency as provided in sub-section(1), report thereof indicating the source from which it is proposed to meet the expenditure shall be made by the Board as soon as practicable to the Government.
+
+## Provision 67
+
 67. Appropriation from one head to another.- The Board may within the Budget sanctioned by the Government approved appropriations not exceeding five thousand rupees from on sub-head to another and from one minor head to another under the same major head and submit a statement of such re-appropriations the Government.
+
+## Provision 68
+
 68. Subventions and loans to the Board.-(1)The Government may, from time to time, make subventions to the Board for the purposes of this Act on such terms and conditions as the Government may determine.
 (2) The Government may from time to time advance loans to the Board on such terms and conditions and conditions not inconsistent with the provisions of the this Act as the Government may determine
+
+## Provision 69
+
 69. Powers of the Board to borrow and lend.-(1) The Board may, from time to time, with the previous sanction of the Government and subject to the provisions of this Act and to such conditions as may be prescribed on this behalf may borrow any sum required for the purposes of this Act on guarantee of the state Government or on Bank guarantee or mortgaging its properties.
 (2) The rules made by the Government for the purposes of this section may empower the Board to borrow by the issue of debenture and to make arrangements with bankers.
 (3) All debentures issued by the Board shall be in such form as the Board, with the sanction of the sanction of the Government may from time to time determine.
 (4) Every debenture shall be signed by the managing Director and one other, member of the Board.
 (5) Loans borrowed and debentures issued under this section shall be guaranteed by the Government as to the repayment of principal and the payment of interest as such rate as may be fixed by the Government.
 (6) Subject to the provisions of this Act, and to such conditions and limitations as may be prescribed, the Board may out of its funds grants loans and advances on such terms and conditions as it may determine, to any Co-operative society registered or deemed to be registered under the law relating to Co-operative societies for the time being in force in the state or to any other Person for for the constructions of houses.
+
+## Provision 70
+
 70. Establishment and maintenance of sinking funds.-(1) whenever a loan has to be repaid from a sinking fund, the Board shall establish such a fund and shall pay into it every year until the loan is repaid, a sum so calculated that if regularly paid throughout the period agreed upon by the Board, it would, with accumulations in the way of compound interest be sufficient after payment of all expenses, to pay of the loan at the end of that period.
 (2) The rate of interest on the basis of which the sum referred to in sub- section(1) shall be calculated shall be such as may be prescribed.
+
+## Provision 71
+
 71. Power to discontinue payments into sinking fund.- Notwithstanding anything contained in section 70, if at any time, the sum standing at credit of sinking fund established from repayment of any loan is of such amount that if allowed to accumulate at the rate of interest prescribed under sub-section(2) of that section, it will be sufficient to repay the loan at the end of period agreed upon by the Board, then the Board may, with the permission of the Government, discontinue further annual payment into such fund.
+
+## Provision 72
+
 72. Investment of sinking Fund.-All moneys paid into any sinking fund shall as soon as possible, be invested by the Board in-
 (a) Government securities, or
 (b) Securities guaranteed by the Central or State Government, or
@@ -365,10 +554,16 @@ Provided that the grant so made, as may be specified by the notification by the 
 (e) fixed deposit in the State Bank of India or any Bank specified in column 2 of the first schedule to the Banking companies(Aquisition and Transfer of undertaking)Act, 1970(Act V of 1970) as amended from time to time in the name of the Housing Board to be held by it in trust for the repayment of the loan for which the sinking fund was established.
 (2) All dividends and other sum received in respect of any such investment shall as soon as section(1). Page-39
 (3) Any investment made under this section may, from time to time, subjects to the provision of sub-section(1) be varied or transposed.
+
+## Provision 73
+
 73. Payment by cheque.-(1) No payment shall be made by the Bank, out of account of the " Housing Board Fund" referred to in section 64 except upon cheque signed-
 (a) by the Managing Director and Secretary to the Board or
 (b) in the event of the illness or occasional absence by reason or leave of the managing Director by any member or any authority empowered by Managing Director in his place and in the event of illness, or occasional absence or leave of the secretary, by Chief Accounts Officer appointed by the State Government.
 (2) Payment of any sum due by the Board exceeding one hundred rupees in amount shall be made by means of a cheque, and not in any other form.
+
+## Provision 74
+
 74. Duty of Managing Director and others before signing cheque.- Before the managing Director or any member or the secretary to the Board signs a cheque under section 73 he must satisfy himself that the sum for which such cheque is drawn is required for a purpose or work specifically sanctioned by the Board.
 75. Keeping of capital account and revenue account-(1) The Board shall keep a capital account and a revenue account.
 (2) The capital account shall show separately all expenditure incurred by the Board on each housing or improvement scheme.
@@ -376,11 +571,17 @@ Provided that the grant so made, as may be specified by the notification by the 
 (2) The Board shall cause its accounts to be audited annually by such person as the Government may direct, and that person shall have the right to demands the production of books, accounts and connected vouchers, documents and papers and to inspect any of the offices of the Board.
 (3) As soon as the accounts of the Board have been audited, the Board shall send a copy thereof together with a copy of the report of the auditor thereon to the Government and shall cause the accounts to be published in the prescribed manner and place copies thereof on sale at a reasonable price.
 (4) The Board shall comply with such directions as the Government may after perusal of the report of the auditor think fit of issue.
+
+## Provision 77
+
 77. Concurrent and special audit of accounts.-(1) Notwithstanding anything contained in section 76 the Government may order that there shall be a concurrent audit of the account of the Board by such person as it thinks fit.
 (2) The Government may also direct a special audit to be made by such person as it thinks fit of the accounts of the Board relating to any particular transaction or a class of transactions of to a particular period.
 (3) When an order is made under sub-section (1) or (2) the Board shall present or cause to be presented for audit such accounts and shall furnish to the Person appointed under sub-section(1) or (2) such, information as the said person may require for the purpose of audit and remedy or cause to be remedied the defects pointed out by such person, unless they are condoned by the Government.
 CHAPTER XI
 PENAL TIES AND PROCEDURES
+
+## Provision 78
+
 78. Penalty for unauthorised construction without approval or construction in violation of provision of rule/regulations.-(1) No person shall in the area in which the Board undertakes a housing scheme or execution of any of the schemes under section 28, erect, re-erect, construct, add to or alter any building or wall or commence to do so either on land or building owned by him or allotted to him by the Board without prior sanction of the Managing Director by submitting a plan showing the propose construction and provided that proposed construction is in conformity with rules, regulations and bye-laws framed under the provision of this Act.
 (2) The Managing Director may raise objections if any under the provisions of rules, regulations or bye-laws constituted under the Act on any plan showing the proposed construction received for his approval under the provisions of sub-section(1) within 3 months from the date of receipt of such plan and approve after the objections are met:
 Provided that the minimum time limit for approval of plan shall not exceed period of six months from the date of its receipt. should the Managing Director neglect or omit for six months after the objections under sub-section
@@ -391,24 +592,45 @@ Provided that the minimum time limit for approval of plan shall not exceed perio
 Provided that no such order shall be made unless the owner or the person concerned has been given reasonable opportunity to show cause why the orders should not be made.
 (6) Any person aggrieved by the order passed under section 78 (5) may within 30 days from the date notice of such order prefer an appeal to the tribunal constituted under section 52 and the tribunal may, after hearing the parties to the appeal, dispose of the appeal and the decision of the tribunal shall be final and conclusive.
 (7) If any person obstructs or molests any officer or employee of the Board or any other person authorised under the Act in the performance or execution by such person of his duty or of anything which he is empowered or required to do by virtue of or in consequence of this Act, or any rule or regulation made there under, he shall on being proved guilty, be punished with imprisonments which may extend up to six month, or with fine, which may extend up to rupees two thousand or with both.
+
+## Provision 79
+
 79. Penalty for failure to comply with requisition made auditor.-If any person fails to comply with any requisition made by the auditor under section 76, he shall be publishable-
 (a) with fine which may extend to one hundred rupees, and
 (b) in case of a continuing failure, with fine which may extend to fifty rupees for each day after the first day, during which the failure continues.
+
+## Provision 80
+
 80. Penalty for obstructing contractor or removing mark.- If any person-
 (a) Obstructs or molests any person with whom managing Director has entered into a contract on behalf of the Board, in the performance or execution by such person of his duty or of anything which he is empowered or required to do by virtue of or in consequence of this Act or any rule or regulation made there under, or
 (b) removes, any mark set up for the purpose of indicating any level or direction necessary to the execution or works authorised by this Act or any rule or regulation made or scheme sanctioned there under, he shall on correction be punished with imprisonment for a term which may extend to three months or with fine which may extend to five hundred rupees or with both.
+
+## Provision 81
+
 81. Penalty for breach of the provisions of this Act.- whoever contravenes any of the provisions of this Act or any rule, regulation or by-laws made or scheme sanctioned there under shall if no other penalty is provided for such contravention, be punishable-
 (a) with fine which may extend to two hundred rupees, and
 (b) in case of a continuing contravention, with fine which may extend to one hundred rupees for each day after the first day during which the contravention continue.
+
+## Provision 82
+
 82. Compensation to be paid by offenders for damage caused by them.-
 (1) when any person is convicted of any offences under this Act or any rule or regulation made there under the magistrate convicting such person may, on application, made in this behalf, by the Board or by its officer or employee authorised by it in this behalf call upon person forthwith to show cause as to why he should not pay compensation to the Board for the damage caused by his act or omission in respect of which he is convicted.
 (2) The magistrate shall record and consider any cause which such person may show and if the magistrate, after making such inquiry as he may think fit is satisfied that such person is liable to pay compensation, may direct that compensation to such amount not exceeding three thousand rupees as he may determine, be paid by such person to the Board.
 (3) The amount of compensation directed to be paid under sub-section (2), shall, if it be not paid forthwith be recovered as if it were as fine imposed by the magistrate on such person.
+
+## Provision 83
+
 83. Penalty for contravention of bye-laws.- whoever contravenes a bye-law made under section 116 shall, on conviction, be punished with imprisonment for a term, which may extend to six months or with fine which may extend to one thousand rupees or with both. 83 A. in addition to and without prejudice to the right available to the Board under the provisions of this Act or any other law or rules in force the Board shall be entitled to be following by way damages.-(1) Any person who without any right or written permission of the Board continues in possession of a building belonging to the Board after termination of his tenancy in respect to it shall be liable to pay damages equal to three time of rent payable immediately before the termination of the tenancy.
 (2) Any person who without any right or written permission of the Board continues in possession of any land of the Board after termination of his tenancy in respect of it, shall be liable to pay damages at the rate of rupees twenty per hundred square metre of the area of land per day until delivery of possession of the vacant land to the Board.
 (3) Any person who takes possession of any land or building of the Board without any right or written permission of the Board and/or continues with such possession shall be liable to pay damages at the rate of rupees twenty per day for each one hundred square metre of land area, in case of land and at the rate of rupees fifty per day for each hundred square metres of build up area of each floor of the building, in case of building.
 (4) Where the tenant sublets the building or any part thereof belonging to the Board in contravention of the terms of tenancy his tenancy shall stand terminated with effect from the date of subletting and both the tenant and sub-tenant shall be liable to pay damages jointly and severally to the Board at a rate equal to three times the rate of rent payable for building immediately before the termination.
+
+## Provision 84
+
 84. Penalty for obstructing exercise of powers.- Any person who obstructs the lawful exercise of any power conferred by or under Chapter IX shall, on conviction, be punished with imprisonment of six months or a fine extending to rupees two thousand or with both.
+
+## Provision 85
+
 85. Punishment for acquiring share or interest in contract, etc, with the Board.- If any member, or any officer or employees of the Board acquires, directly or indirectly, by himself or by any partner, employer, olr employee, otherwise than as such member, officer or employee any share or interest in any contract on employment by or on behalf of, the Board not being a share or interest which under section 5 is permissible for a member to have without being, thereby disqualified for being appointed as a member be deemed to have committed the offence made punishable by rule 168 of the Indian Penal Code ( Act 45 of 1860).
 
 ## Provision 86
@@ -425,6 +647,9 @@ Explanation.- For the purposes of the section-
 87. Procedure. –(1) No court shall take cognizance of any offence punishable under this Act or any rule or regulation made thereunder unless complaint of such offence is made within twelve months next after the commission thereof:
 Provided that the court may take cognizance even after expiry of twelve months if it is satisfied that the complainant was, due to sufficient reasons, prevented from filing the complaint in time.
 (2) No court inferior to that of a judicial magistrate of the First Class shall try any offence punishable under this Act.
+
+## Provision 88
+
 88. Duties of police officers.- It shall be the duty of every police officer- the provisions of this Act or any rule made there under.
 (a) to co-operate with Managing director for carrying into effect and enforcing the provisions of this Act or any rule made there under.
 (b) to communicate without delay to the proper officer or servant of the Board any information which he receives of a design to commit or of the commission of any offence against the Act or any rule made thereunder, and
@@ -434,6 +659,9 @@ Provided that the court may take cognizance even after expiry of twelve months i
 
 89. Arrest of Offenders –(1) Every police officer shall arrest any person who commits in this view any offence against this Act or any rule made thereunder if the name and address of such person be ujnknown to him or if such person on demand declines to give his name and address or gives a name or address which such officer has reason to believe to be false.
 (2) The person so arrested shall without unavoidable delay, be produced before the Magistrate authorised to try the offence for which the arrest has been made, then no person so arrested shall be detained in custody for a period exceeding twenty-four hours without an order from the aforementioned Magistrate.
+
+## Provision 90
+
 90. Power of the Managing Director as to institution, composition etc. Of legal proceedings and obtaining legal advice.- The Managing Director may, subject ot the control of the Board-
 (a) institute, defend or withdraw from legal proceeding under this Act or any rules or regulations made thereunder;
 (b) Compound any offence against this Act or any rules or regulations made thereunder which under any law for the time being in force or the rule prescribed by the Government, may lawfully be compounded;
@@ -441,17 +669,29 @@ Provided that the court may take cognizance even after expiry of twelve months i
 (d) Obtain such legal advice and assistance as he may, from time to time think it necessary or expedient to obtain or as may be desired by the Board to obtain for Any of the purposes referred to in the foregoing clauses of this section, or for securing the lawful exercise or discharge of any power or duty vested in or imposed upon the Board or any officer of servant of the Board.
 91. Protection of action taken in good faith- No suit, prosecution or other legal proceeding shall lie against the Government, the Board or any committee thereof or any officer or servant of the government or the Board for anything, which is in good faith done or intended to be done in pursuance of Act or any rule or regulation made there under.
 92. Notice of suit against Board, etc- No suit shall be instituted against the Board, or any member, or any officer or employee of the Board or any person acting under the direction of the Board or of the Managing Director or of any officer or employee of the Board in respect of any act done or intended to be done under this Act or any rule or regulation made there under until the expiration of sixty days next after written notice has been delivered left at the Board’s office or the place of abode of such officer, servant or person stating the cause of action, the name and place of abode of the intending plaintiff, and the relief which he claims, and the plaint must contain a statement that such notice has been so delivered or left.
+
+## Provision 93
+
 93. Proof of consent, etc. Of Board or Managing Director, officers or employees of the Board.-Whenever, under this Act or any rule or regulation made there under, the doing or the omission to do anything or the validity of anything depends upon the approval, sanction, consent, concurrence, declaration, opinion, or satisfaction of-
 (a) The Board or the Managing Director, or
 (b) any officer or servant of the Board, a written document signed in case ( a ) by the Managing Director, and in case (b) by the said officer or servant, conveying or setting forth such approval, sanction, consent, concurrence, declaration, opinion or satisfaction shall be sufficient evidence of such approval, sanction, consent, concurrence, declaration, opinion, or satisfaction.
 94. Mode of proof of documents of the Board- (1) A copy of an entry in any register, or of any receipt, application, plan notice, order, or other document in the possession of the Board shall, if duly certified by an officer authorised in this behalf received as prima facie evidence of the entry or document and be admitted as evidence of the matter of transaction therein recorded in every case where, and to the same extent as the original entry of document would, if produced, have been admissible to prove such matters.
+
+## Provision 95
+
 95. Copies from assessment books to be furnished by local authorities to Board.- The chide executive officer of a local authority shall, at the request of the Managing director, furnish him with a copy of or an extract form any assessment list of the local authority.
 96. Power of Managing director to direct removal of unauthorised erection etc within street alignment, etc- (1) The Managing Director may by a written notice require the owner for the time being of the wall or building referred to in section 78 to stop further work on such wall or building and to alter or demolish the same in such manner and within such time as may be specified in the notice.
 (2) Where the alteration or demolition directed by any such notice is not carried out as directed therein, the Managing Directed may cause the wall or building or portion thereof to be altered or demolished, as the case may be, and he may recover the expenses incurred in so doing from the owner for the time being in such manner as may be prescribed.
+
+## Provision 97
+
 97. General power of the Board to pay compensation.- in any case not otherwise expressly provided for in this Act the Board may pay reasonable compensation to any person who sustains damages by reasons of the exercise of any of the powers vested by or under this Act in the Board or the Managing Director or any officer or servant of the Board.
 98. Public notices how to be made known- Even public given under this Act or any rule or regulation made hereunder shall be in writing over the signature of the Managing director and shall be widely made known in the locality to be affected thereby affixing copies thereof in conspicuous public places within the said locality to be affected thereby affixing opines thereof in conspicuous public places within the said locality, or by publishing the same by beat of drum or any advertisement in leading daily newspapers or by any two or more of these means and also by affixture in the notice board of the Board’s office or sub-office and by any other means that the Managing Director may think fit.
 99. Newspapers in which advertisements or notice are to be published- Whenever it is provided by this Act or any rule or regulation made there under that notice shall be given by advertisement in leading daily newspaper, or that a notification of an information shall be published in leading daily newspapers such notice, notification or information shall be inserted if practicable in at least two English daily newspapers and one dial newspaper published in Hindi.
 100. Stamping signature on notices or bills- Every notice or bill which is required by this Act or by any rule or regulation made there under to bear the signature of the Managing Director or any other member or of any officer or servant of the Board shall be deemed to be properly signed if it bears facsimile of the signature of the managing director or such other member or of such officer of servant, as the case may be, stamped there under.
+
+## Provision 101
+
 101. Service how to be effected.- When any notice, bill or other documents is required by the Act or any rule or regulation made there under to be served upon or issued or presented to any person, such service, issue or presentation shall be effected-
 (a) By giving or tendering such document to such person, or
 (b) if such person is not found, by leaving such document at his last known place of abode or by giving or tendering the same to some adult member or servant of his family, or
@@ -489,6 +729,9 @@ MISCELLANEOUS
 (2) The Government may give any local authority such directions as in their opinion are necessary or expedient for carrying out the purposes of this act after giving an opportunity to the local authoring the said objections, and it shall thereupon be the duty of the local authority to comply with such directions.
 109. Powers of Government to give directions to Board and local authorities- (1) The government may give the Board such directions as in their opinion are necessary or expedient for carrying out the purposes of the Act, and thereupon it shall be the duty of the Board to comply with such directions.
 (2) the Government may give any local authority such directions as in their opinion are necessary or expedient for carrying out the purposes of this Act after giving an opportunity to the local authority concerned to state its objections, if any to such directions and after considering the said objections, and it shall thereupon be the duty of the local authority to comply with such directions.
+
+## Provision 110
+
 110. Supersession of the Board.-
 (1) If the government are of opinion that the Board is unable to perform, or has persistently made default in performance of the duty imposed on it by or under this Act or has exceeded or abused its powers, they may, by notification supersede the Board for such period as may be specified in the notification:
 Provided that before issuing a notification under this sub-section, the government shall by notice require the Board to show cause within such period as may be specified in the notice why it should not be superseded and shall consider the explanations and objections, if any, of the Board.
@@ -557,15 +800,6 @@ RULES AND REGULATIONS
 THE SCHEDULE Further modification in the Land Acquisition Act,1894(Act 1 to 1894) in its application to the State.
 1. Amendment of section 3 of the said Act:- After clause (ee) of section 3 of the Land Acquisition Act, 1894(1 to 1894) (hereinafter in this schedule referred to as “the said Act”) in its application to the state,the following shall be deemed to be inserted,namely:-“(eee)the expression ‘local authority’ includes the Bihar state Housing Board established under section 3 of the Bihar state housing board third ordinance, 1974”.
 2. In section 15 of the said Act,for the word and figures “and 24” the figures word and letter “24 and 24-A” shall be deemed to be substituted.
-
-## Provision 3
-
-3. Amendment of section 17 of the said Act- in section 17 of the said Act – For the existing sub –section (1) the following sub-section shall be deemed to be substituted,namely:-“(1) Whenever the Government so direct in the interest of the expeditious execution of a housing or improvement scheme under the Bihar state housing board made,may on the expiration of fifteen days from the publication of the notice mentioned in sub-section (1) of section 3 take possession of any land needed for this purpose of the said Act and such land shall thereupon vest absolutely in the Government free from all encumbrances,”
-(i) In sub-section(3) after the word and figures “section 24 “ the words figures and letter “ or section 24-A” shall be deemed to be inserted;
-(ii) Sub- section (4) shall be deemed to be omitted. 4.After section 17 of the said Act,the following section shall be deemed to be inserted namely:-17-A. transfer of land to board.- in every case referred to section 16 or section 17 the collector shall, upon payment of the cost acquisition, make overcharge of the land to the board and the land shall thereupon vest in the board subject to the liability of the board to pay any further costs which may be incurred on account of its acquisition".
-5. in section 23 of the said act, to sub-section (2), the following proviso shall be deemed to be added, namely "provided that this sub-section shall not apply where the land acquired as situated in area which is declared by the government to be a congested or slum area and the land is not in the actual possession of the owner".
-6. for clause seventhly of section 24 of the said act the following clause shall be deemed to be substituted, namely:-"seventhly any outlay on additions or improvements to land acquired which was incurred after the date with reference to which the market value is to be determined unless such additions or improvements were necessary for the maintenance of any building in a proper state of repair."
-7. After section 24 of the said act, the following section shall be deemed to be inserted namely
 
 ## Provision 24A
 

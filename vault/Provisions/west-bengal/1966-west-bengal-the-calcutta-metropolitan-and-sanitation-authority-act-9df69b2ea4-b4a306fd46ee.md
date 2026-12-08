@@ -11,6 +11,15 @@ Original: [[Statutes/west-bengal/1966-west-bengal-the-calcutta-metropolitan-and-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. (1) With effect.' a tri ich date as the State Government "gam_ by notification, appoint in dist. behalf, there shall be lifighted Rif`(cid:9) t a Metropolitan District an Authority the name ofthe(cid:9) Me(cid:9),Wathr and Sanitation. ---.....„, Authority.
+(2) The Authority shall be a body corporate having perpetual succession and a common seal, and shall by the said name sue and be sued. The Calcutta Metropolitan Water and Sanitation Authority 3 XIII of 1966. (Chapter It—Establishment and Constitution of the Authority. —Sections 4, 5.)
+4. (1) The Authority shall consist of--- Conistita-tion of the
+(i) a Board of Directors, and Antliorit
+(ii) a General Council.
+(2) All action taken by the Authority shall be expressed to be taken in the name of the Authority, and orders and other instruments made and executed in the name of the Authority shall be authenticated by affixing the seal of the Authority and signature of the Chairman or any other Director authorised in this behalf by the Board.
+
 ## Provision 5
 
 5. (1) The Board of Directors mentioned in section 4 shall Board of consist of six Directors, namely:— Directors.
@@ -262,6 +271,7 @@ Provided that before entering upon such land or building notice of the intention
 
 **Citation candidates**
 
+- [[Additional Documents/act/state-west-bengal/5f72cea25bd95e9e-b3b4d1e24d9f]]
 - [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-premises-tenancy-act-de7390786b-e38d4da72486]]
 
 ## Provision 74

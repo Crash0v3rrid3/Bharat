@@ -35,10 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Every officer subordinate to the Commissioner of Police in the City of Tiruppur shall, in the exercise and performance of any powers and duties, which he is empowered to exercise or perform under sub-section (1), be subject to the general control of the said Commissioner of Police in the same manner and to the same extent as an Executive Magistrate appointed under section 20 of the said Code would be subject to the general control of the District Magistrate appointed under that section.
 (3) The Commissioner of Police in the City of Tiruppur or any officer subordinate to the Commissioner, shall not be subject, in the exercise and performance of any powers and duties which he is empowered to exercise and perform under sub-section (1), to the general control of the District Magistrate appointed under section 20 of the said Code.
 
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/2008-tamil-nadu-the-tiruppur-city-municipal-corporation-act-0c5d46163d-7f2d8f72f692#Provision 2]]
-
 ## Provision 5
 
 5. Police force functioning in the City of Tiruppur immediately before the appointed day to be deemed to be police force constituted under the City Police Act as extended.—(1) The police force functioning in the City of Tiruppur immediately before the appointed day (hereinafter in this section referred to as the existing police force) shall, on the appointed day, be deemed to be the police force constituted for the City of Tiruppur under the City Police Act as extended by this Act and every member of the existing police force holding the office mentioned in column (1) of the Schedule immediately before the appointed day shall be deemed to be appointed, on such appointed day, to the office mentioned in the corresponding entry in column (2) of that Schedule.

@@ -43,10 +43,6 @@ Provided that in cases where the supply of energy to a consumer is regulated by 
 5. Collection and payment of alum-m} duly let/zed on swimmers.— (1 Every licensee shall collect and pay to the Government at the time and in the manner prescribed, the electricity duty payable under section 4 of this Act on the units of energy consumed by every consumer to whom energy is supplied by him. The duty so payable shall be a first charge on the amounts recoverable by the licensee for the energy consumed, and shall be a debt due by him to the Government.
 (2) When any consumer fails or neglects to pay at the time and in the manner prescribed, the amount of electricity duty due from him, the licensee may, without prqudice to the right of the Government to recover the amount under section 8, after giving not less than seven clear days‘ notice in writing to such consumer, cut ofl‘supply ofcncrgy conferred on a licensee by subsection (l) of section 24 of the Indian Electricity Act, 1910, for the recovery of any charge or sum due in respect of energy supplied by him.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 6
 
 6. Bank: (3/ accaunt, eta—Every licensee shall keep books. of account, in the prescribed form and submit to the Government or to the prescribed officer returns in such form and at such times as may be prescribed showing the units of energy consumed by him or supplied by him to each consumer, as the case may be, and the amount of duty payable thereon and recovered or paid by him under this Act, or show-ing such other particulars as may be prescribed.
@@ -95,8 +91,4 @@ SCHEDULE Column (1) Column (2) Column (3) Item Class qfCannmer: Ram: of Duty
 1. Domestic and Commercial con-sumers consuming energy for purposes like lighting and com-bined installation of lights and 10 per cent of the fans, radios, refrigerators, small price of energy indi-cookers, air conditioning plants, cated in the invoice. heaters, pumps, all electric homes, cinematograph installa-tions and motion picture studios. Public Lighting. Nil. Consumers ofenergy for agricul- 10 per cent of the price ture purposes. of energy indicated in the invoice. INDusrRuu. consuimks.
 (a) Consumer: taking supply of l per cent of the price energy at points below ll KV. of energy indicated in
 (b) Consumers taking supply of 20 per cent of the price energy at ll RV. and above. of energy indicated in the invoice.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
 

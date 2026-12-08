@@ -11,6 +11,45 @@ Original: [[Statutes/delhi/2017-delhi-10-2017-seeks-to-amend-dgst-rules-notifica
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 30
+
+30. Value of supply of goods or services or both based on cost.-Where the value of a supply of goods or services or both is not determinable by any ofthe preceding rules of this Chapter, the value shall be one hundred and ten percent of the cost of production or manufacture or the cost of acquisition of such goods or the cost of provision of such services.
+
+## Provision 31
+
+31. Residual method for determination of value of supply of goods or services or both.-Where the value of supply of goods or services or both cannot be determined under rules 27 to 30, the same shall be determined using reasonable means consistent with the principles and the general provisions of section 15 and the provisions of this Chapter:
+Provided that in the case of supply of services, the supplier may opt for this rule, ignoring rule 30. . Determination of value in respect of certain supplies.— (1) Notwithstanding anything contained in the provisions ofthis Chapter, the value in respect of supplies specified below shall, at the option of the supplier, be determined in the manner provided hereinafter.
+(2) The value of supply of services in relation to the purchase or sale of foreign currency, including money changing, shall be determined by the supplier of services in the following manner, namely:—
+(a) for a currency, when exchanged from, or to, Indian Rupees, the value shall be equal to the difference in the buying rate or the selling rate, as the case may be, and the Reserve Bank ofIndia reference rate for that currency at that time, multiplied by the total units ofcurrency:
+Provided that in case where the Reserve Bank ofIndia reference rate for a currency is not available, the value shall be one per cent. of the gross amount of Indian Rupees provided or received by the person changing the money:
+Provided further that in case where neither of the currencies exchanged is Indian Rupees, the value shall be equal to one per cent. of the lesser of the two amounts the person changing the money would have received by converting any of the two currencies into Indian Rupee on that day at the reference rate provided by the Reserve Bank of India.
+Provided also that a person supplying the services may exercise the option to ascertain the value in terms of clause (b) for a financial year and such option shall not be withdrawn during the remaining part ofthat financial year.
+(b) at the option of the supplier of services, the value in relation to the supply of foreign currency, including money changing, shall be deemed to be—
+(i) one per cent. ofthe gross amount of currency exchanged for an amount up to one lakh rupees, subject to a minimum amount of two hundred and fifty rupees;
+(ii) one thousand rupees and half of a per cent. of the gross amount of currency exchanged for an amount exceeding one lakh rupees and up to ten lakh rupees, and
+(iii) five thousand and five hundred rupees and one tenth of a per cent. ofthe gross amount of currency exchanged for an amount exceeding ten lakh rupees, subject to a maximum amount of sixty thousand rupees.
+(3) The value of the supply of services in relation to booking of tickets for travel by air provided by an air travel agent shall be deemed to be an amount calculated at the rate of five per cent. ofthe basic fare in the case of domestic bookings, and at the rate often per cent. of the basic fare in the case ofinternational bookings of passage for travel by air.
+Explanation.— For the purposes of this sub-rule, the expression “basic fare” means that part ofthe air fare on which commission is normally paid to the air travel agent by the airlines.
+(4) The value ofsupply of services in relation to life insurance business shall be,—
+(a) the gross premium charged from a policy holder reduced by the amount allocated for investment, or savings on behalf ofthe policy holder, if such an amount is intimated to the policy holder at the time of supply of service;
+(b) in case of single premium annuity policies other than (a), ten per cent. ofsingle premium charged from the policy holder; or
+(c) in all other cases, twenty five per cent. of the premium charged from the policy holder in the first year and twelve and a half per cent. of the premium charged from the policy holder in subsequent years:
+Provided that nothing contained in this subvrule shall apply where the entire premium paid by the policy holder is only towards the risk cover in life insurance.
+(5) Where a taxable supply is provided by a person dealing in buying and selling of second hand goods i.e., used goods as such or after such minor processing which does not change the nature of the goods and where no input tax credit has been availed on the purchase of" such goods, the value of supply shall be the difference between the selling price and the purchase price and where the value ofsuch supply is negative, it shall be ignored:
+Provided that the purchase value of goods repossessed from a defaulting borrower, who is not registered, for the purpose of recovery ofa loan or debt shall be deemed to be the purchase price of such goods by the defaulting borrower reduced by five percentage points for every quarter or part thereof, between the date of purchase and the date of disposal by the person making such repossession.
+(6) The value ofa token, or a voucher, or a coupon, or a stamp (other than postage stamp) which is redeemable against a supply of" goods or services or both shall be equal to the money value of the goods or services or both redeemable against such token, voucher, coupon, or stamp.
+(7) The value of" taxable services provided by such class of service providers as may be notified by the Government, on the recommendations of the Council, as referred to in paragraph 2 of Schedule I ofthe said Act between distinct persons as referred to in section 25, where input tax credit is available, shall be deemed to be NIL.
+33. Value of supply of services in case of pure agent: Notwithstanding anything contained in the provisions ofthis Chapter, the expenditure or costs incurred by a supplier as a pure agent of the recipient of supply shall be excluded from the value of supply, if all the following conditions are satisfied, namely,—
+(i) the supplier acts as a pure agent of the recipient of the supply, when he makes the payment to the third party on authorisation by such recipient;
+(ii) the payment made by the pure agent on behalf ofthe recipient of supply has been separately indicated in the invoice issued by the pure agent to the recipient of service; and
+(iii) the supplies procured by the pure agent from the third party as a pure agent of the recipient of supply are in addition to the services he supplies on his own account.
+Explanation.- For the purposes of this rule, the expression “pure agent” means a person who—
+(a) enters into a contractual agreement with the recipient of supply to act as his pure agent to incur expenditure or costs in the course of supply of goods or services or both;
+(b) neither intends to hold nor holds any title to the goods or services or both so procured or supplied as pure agent ofthe recipient of supply;
+(c) does not use for his own interest such goods or services so procured; and
+(d) receives only the actual amount incurred to procure such goods or services in addition to the amount received for supply he provides on his own account.
+Illustration.- Corporate services firm A is engaged to handle the legal work pertaining to the incorporation of Company B. Other than its service fees, A also recovers from B, registration fee and approval fee for the name of the company paid to the Registrar of Companies.The fees charged by the Registrar of Companies for the registration and approval ofthe name are compulsorily levied on B A is merely acting as a pure agent in the payment of those fees‘ Therefore, A’s recovery of such expenses is a disbursement and not part ofthe value ofsupply made by A to B. . Rate of exchange of currency, other than Indian rupees, for determination of The rate of exchange for the determination of the value of taxable goods or services or both shall be the applicable reference rate for that currency as determined by the Reserve Bank of lndia on the date of time of supply in respect of such supply in terms of section 12 or, as the case may be, section 13 of the Act.
+
 ## Provision 35
 
 35. Value of supply inclusive of integrated tax, central tax, State tax, Union territory tax—Where the value of supply is inclusive of integrated tax or, as the case may be, central tax, State tax, Union territory tax, the tax amount shall be determined in the following manner, namely,-'l‘ax amount = (Value inclusive of taxes X tax rate in % of IGST or, as the case may be, CGST, SGST or UTGST) + (100+ sum of tax rates, as applicable, in %)
@@ -36,6 +75,9 @@ Provided that the value of supplies made without consideration as specified in S
 (3) The registered person shall be liable to pay interest at the rate notified under sub-section
 (l) of section 50 for the period starting from the date of availing credit on such supplies till the date when thc amount added to the output tax liability, as mentioned in sub-rule (2), is paid.
 (4) The time limit specified in sub-section (4) of section 16 shall not apply to a claim for re availing of any credit, in accordance with the provisions of the Act or the provisions of this Chapter, that had been reversed earliert
+
+## Provision 38
+
 38. Claim of credit by a banking company or a financial institution.- A banking company or a financial institution, including a non-banking financial company, engaged in the supply of services by way of accepting deposits or extending loans or advances that chooses not to comply with the provisions of sub-section (2) of section 17, in accordance with the option permitted under subsection (4) of that section, shall follow the following procedure, namely,—
 (a) the said company or institution shall not avail the credit of,-
 (i) the tax paid on inputs and input services that are used for non-business purposes; and
@@ -74,6 +116,9 @@ Provided that the value of supplies made without consideration as specified in S
 (e) the input tax credit claimed in accordance with the provisions of clauses (c) and
 (d) of subsection (1) of section 18 shall be verified with the corresponding details furnished by the corresponding supplier in FORM GSTR—l or as the case may be, in FORM GSTR— 4, on the common portal.
 (2) The amount of credit in the case of supply of capital goods or plant and machinery, for the purposes of sub-section (6) ofsection 18, shall be calculated by reducing the input tax on the said goods at the rate of five percentage points for every quarter or part thereof from the date of the issue of the invoice for such goods.
+
+## Provision 41
+
 41. Transfer of credit on sale, merger, amalgamation, lease or transfer of a business.- (1) A registered person shall, in the event of sale, merger, de-merger, amalgamation, lease or transfer or change in the ownership of business for any reason, furnish the details of sale, merger, de»merger, amalgamation, lease or transfer of business, in FORM GST TC-02, electronically on the common portal along with a request for transfer ofunutilized input tax credit lying in his electronic credit ledger to the transferee:
 Provided that in the case of demerger, the input tax credit shall be apportioned in the ratio of the value of assets ofthe new units as specified in the demerger scheme.
 (2) The transferor shall also submit a copy of a certificate issued by a practicing chartered accountant or cost accountant certifying that the sale, merger, de-merger, amalgamation, lease or transfer of business has been done with a specific provision for the transfer of liabilities.
@@ -101,6 +146,9 @@ Provided that where the amount of input tax relating to inputs or input services
 (2) The input tax credit determined under sub—rule (1) shall be calculated finally for the financial year before the due date for furnishing of the return for the month of September following the end of the financial year to which such credit relates, in the manner specified in the said sub—rule and—
 (a) where the aggregate of the amounts calculated finally in respect of ‘D1’ and ‘D2’ exceeds the aggregate ofthe amounts determined under sub—rule (1) in respect of ‘D;’ and ‘Dz’, such excess shall be added to the output tax liability of the registered person in the month not later than the month of September following the end of the financial year to which such credit relates and the said person shall be liable to pay interest on the said excess amount at the rate specified in sub—section (1) of section 50 for the period starting from the first day of April of the succeeding financial year till the date of payment; or
 (b) where the aggregate of the amounts determined under sub-rule (1) in respect of ‘D1’ and ‘D2’ exceeds the aggregate of the amounts calculated finally in respect of ‘D1’ and ‘Dz’, such excess amount shall be claimed as credit by the registered person in his return for a month not later than the month of September following the end of the financial year to which such credit relates.
+
+## Provision 43
+
 43. Manner of determination ofinput tax credit in respect of capital goods and reversal thereof in certain cases.- (1) Subject to the provisions of subsection (3) of section 16, the input tax credit in respect of capital goods, which attract the provisions of subsections (1) and (2) of section 17, being partly used for the purposes of business and partly for other purposes, or partly used for effecting taxable supplies including zero rated supplies and partly for effecting exempt supplies, shall be attributed to the purposes of business or for effecting taxable supplies in the following manner, namely,-
 (a) the amount of input tax in respect of capital goods used or intended to be used exclusively for non—business purposes or used or intended to be used exclusively for effecting exempt supplies shall be indicated in FORM GSTR—2 and shall not be credited to his electronic credit ledger;
 (b) the amount of input tax in respect of capital goods used or intended to be used exclusively for effecting supplies other than exempted supplies but including zero— rated supplies shall be indicated in FORM GSTR—Z and shall be credited to the electronic credit ledger;
@@ -266,6 +314,9 @@ Provided that where the Input Service Distributor is an office ofa banking compa
 (b) the supplier shall issue a delivery challan for each of the subsequent consignments, giving reference ofthe invoice;
 (0) each consignment shall be accompanied by copies of the corresponding delivery challan along with a duly certified copy ofthe invoice; and
 (d) the original copy ofthe invoice shall be sent along with the last consignment. Chapter VII Accounts and Records
+
+## Provision 56
+
 56. Maintenance of accounts by registered persons.- (1) Every registered person shall keep-and maintain, in addition to the particulars mentioned in sub-section (I) of section 35, a true and correct account of the goods or services imported or exported or of supplies attracting payment of tax on reverse charge along with the relevant documents, including invoices, bills of supply, delivery challans, credit notes, debit notes, receipt vouchers, payment vouchers and refund vouchers.
 (2) Every registered person, other than a person paying tax under section 10, shall maintain the accounts of stock in respect of goods received and supplied by him, and such accounts shall contain particulars of the opening balance, receipt, supply, goods lost, stolen, destroyed, written off or disposed of by way of gift or free sample and the balance of stock including raw materials, finished goods, scrap and wastage thereof.
 (3) Every registered person shall keep and maintain a separate account of advances received, paid and adjustments made thereto.
@@ -295,6 +346,9 @@ Provided that where the Input Service Distributor is an office ofa banking compa
 (e) the names and addresses of suppliers from whom he received goods or services.
 (15) The records under the provisions of this Chapter may be maintained in electronic form and the record so maintained shall be authenticated by means ofa digital signature. (l6) Accounts maintained by the registered person together with all the invoices, bills of supply, credit and debit notes, and delivery challans relating to stocks, deliveries, inward supply and outward supply shall be preserved for the period as provided in section 36 and shall, where such accounts and documents are maintained manually, be kept at every related place of business mentioned in the certificate of registration and shall be accessible at every related place ofbusiness where such accounts and documents are maintained digitally. (i 7) Any person having custody over the goods in the capacity ofa carrier or a clearing and forwarding agent for delivery or dispatch thereof to a recipient on behalf of any registered person shall maintain true and correct records in respect of such goods handled by him on behalf of such registered person and shall produce the details thereof as and when required by the proper officer.
 (18) Every registered person shall, on demand, produce the books of accounts which he is required to maintain under any law for the time being in force.
+
+## Provision 57
+
 57. Generation and maintenance of electronic records.- (1) Proper electronic back-up of records shall be maintained and preserved in such manner that, in the event of destruction of such records due to accidents or natural causes, the information can be restored within a reasonable period oftime.
 (2) The registered person maintaining electronic records shall produce, on demand, the relevant records or documents, duly authenticated by him, in hard copy or in any electronically readable format.
 (3) Where the accounts and records are stored electronically by any registered person, he shall, on demand, provide the details ofsuch files, passwords of such tiles and explanation for codes used, where necessary, for access and any other information which is required for such access along with a sample copy in print form of the information stored in such files.
@@ -346,10 +400,6 @@ Provided that where the Input Service Distributor is an office ofa banking compa
 (4) A registered person, claiming rcfund of any balance in the electronic cash ledger in accordance with the provisions of sub—section (6) of section 49, may claim such refund in Part B of the return in FORM GSTR-3 and such return shall be deemed to be an application filed under section 54.
 (5) Where the time limit for furnishing of details in FORM GSTR-l under section 37 and in FORM GSTR-2 under section 38 has been extended and the circumstances so warrant, return in FORM GSTR-3B, in lieu of FORM GSTR-3, may be furnished in such manner and subject to such conditions as may be notified by the Commissioner.
 
-**Citation candidates**
-
-- [[Provisions/central/2017-the-integrated-goods-and-services-tax-act-96954e6e2e-618b2bbfc2d1#Provision 14]]
-
 ## Provision 62
 
 62. Form and manner of submission of quarterly return by the composition supplier.— (1) Every registered person paying tax under section 10 shall, on the basis of details contained in FORM GSTR-4A, and where required, after adding, correcting or deleting the details, furnish the quanerly return in FORM GSTR—4 electronically through the common portal, either directly or through a Facilitation Centre notified by the Commissioner.
@@ -364,7 +414,13 @@ Explanation: For the purposes of this sub-rule, it is hereby declared that the p
 ## Provision 63
 
 63. Form and manner of submission of return by non-resident taxable person.— Every registered non—resident taxable person shall furnish a return in FORM GSTR—S electronically through the common portal, either directly or through a Facilitation Centre notified by the Commissioner, including therein the details of outward supplies and inward supplies and shall pay the tax, interest, penalty, fees or any other amount payable under the Act or the provisions of this Chapter within twenty days after the end of a tax period or within seven days after the last day of the validity period of registration, whichever is earlier.
+
+## Provision 64
+
 64. Form and manner of submission of return by persons providing onlinc information and database access or retrieval serviccs.- Every registered person providing online information and data base access or retrieval services from a place outside India to a person in India other than a registered person shall file return in FORM GSTR-SA on or before the twentieth day of the month succeeding the calendar month or part thereof.
+
+## Provision 65
+
 65. Form and manner of submission of return by an Input Service Distributor.-Every Input Service Distributor shall, on the basis of details contained in FORM GSTR-6A, and where required, after adding, correcting or deleting the details, furnish electronically the return in FORM GSTR—6, containing the details of tax invoices on which credit has been received and those issued under section 20, through the common portal either directly or from a Facilitation Centre notified by the Commissioner. source- (1) Every registered person required to deduct tax at source under section 51 (hereafter in this rule referred to as deductor) shall furnish a return in FORM GSTR—7 electronically through the common portal either directly or from a Facilitation Centre notified by the Commissioner.
 (2) The details furnished by the deductor under sub-rule (1) shall be made available electronically to each ofthe suppliers in Part C of FORM GSTR-ZA and FORM—GSTR— 4A on the common portal after the due date of filing of FORM GSTR~7.
 (3) The certificate referred to in sub-section (3) of section 51 shall be made available electronically to the deductee on the common portal in FORM GSTR—7A on the basis ofthe return furnished under sub—rule (1).
@@ -441,6 +497,9 @@ Provided further that the Commissioner may, on the recommendations of the Counci
 (2) A supplier to whom any discrepancy is made available under sub«rule (I) may make suitable rectifications in the statement of outward supplies to be furnished for the month in which the discrepancy is made available.
 (3) An operator to whom any discrepancy is made available under sub—rule (1) may make suitable rectifications in the statement to be furnished for the month in which the discrepancy is made available.
 (4) Where the discrepancy is not rectified under sub—rule (2) or sub~rule (3), an amount to the extent of discrepancy shall be added to the output tax liability ofthe supplier in his return in FORM GSTR—3 for the month succeeding the month in which the details of discrepancy are made available and such addition to the output tax liability and interest payable thereon shall be made available to the supplier electronically on the common portal in FORM GST MIS—3.
+
+## Provision 80
+
 80. Annual return.- (1) Every registered person, other than an lnput Service Distributor, a person paying tax under section 51 or section 52, a casual taxable person and a non-resident taxable person, shall furnish an annual return as specified under sub-section (1) of section electronically in FORM GSTR—9 through the common portal either directly or through a Facilitation Centre notified by the Commissioner:
 Provided that a person paying tax under section 10 shall furnish the annual return in FORM GSTR-9A.
 (1) Every electronic commerce operator required to collect tax at source under section 52 shall furnish annual statement referred to in sub-section (5) of the said section in FORM ' GSTR..
@@ -539,6 +598,9 @@ Provided that the mandate form shall be valid for a period of fifteen days from 
 (12) A registered person shall, upon noticing any discrepancy in his electronic cash ledger, communicate the same to the officer exercising jurisdiction in the matter, through the common portal in FORM GST PMT—04.
 Explanation 1.~ The refund shall be deemed to be rejected ifthe appeal is finally rejected.
 Explanation.— For the purposes of this rule, it is hereby clarified that a refund shall be deemed to be rejected, ifthe appeal is finally rejected or ifthe claimant gives an undertaking to the proper officer that he shall not file an appeal.
+
+## Provision 88
+
 88. Identification number for each transaction.- (1) A unique identification number shall be generated at the common portal for each debit or credit to the electronic cash or credit ledger, as the case may be.
 (2) The unique identification number relating to discharge of any liability shall be indicated in the corresponding entry in the electronic liability register.
 (3) A unique identification number shall be generated at the common portal for each credit in the electronic liability register for reasons other than those covered under sub-rule
@@ -585,6 +647,9 @@ Explanation.— For the purposes of this sub rule, the expressions “Net ITC”
 (2) The proper officer, after scrutiny of the claim and the evidence submitted in support thereof and on being primafacie satisfied that the amount claimed as refund under sub»rule
 (1) is due to the applicant in accordance with the provisions of sub—section (6) of section 54, shall make an order in FORM GST RFD—04, sanctioning the amount of refund due to the said applicant on a provisional basis within a period not exceeding seven days from the date of the acknowledgement under sub—rule (1) or sub-rule (2) of rule 90.
 (3) The proper officer shall issue a payment advice in FORM GST RFD<05 for thc amount sanctioned under sub-rule (2) and the same shall be electronically credited to any of the bank accounts of the applicant mentioned in his registration particulars and as specified in the application for refund.
+
+## Provision 92
+
 92. Order sanctioning refund.- (1) Where, upon examination of the application, the proper officer is satisfied that a refund under sub-section (5) of section 54 is due and payable to the applicant, he shall make an order in FORM GST RFD-06 sanctioning the amount of refund to which the applicant is entitled, mentioning therein the amount, if any, refunded to him on a provisional basis under sub—section (6) of section 54, amount adjusted against any outstanding demand under the Act or under any existing law and the balance amount refundable:
 Provided that in cases where the amount of refund is completely adjusted against any outstanding demand under the Act or under any existing law, an order giving details of the adjustment shall be issued in Part A of FORM GST RFD—07.
 (2) Where the proper officer or the Commissioner is of the opinion that the amount of refund is liable to be withheld under the provisions of sub—section (10) or, as the case may be, sub-section (11) of section 54, he shall pass an order in Part B of FORM GST RFD—07 informing him the reasons for withholding of such refund.
@@ -595,6 +660,9 @@ Provided that no application for refund shall be rejected without giving the app
 93. Credit of the amount of rejected refund claim.~ (1) Where any deficiencies have been communicated under sub-rule (3) of rule 90, the amount debited under sub-rule (3) of rule 89 shall be ie-credited to the electronic credit ledger.
 (2) Where any amount claimed as refund is rejected under rule 92, either fully or partly, the amount debited, to the extent of rejection, shall be re—credited to the electronic credit ledger by an order made in FORM GST PMT—03.
 Explanation.— For the purposes of this rule, a refund shall be deemed to be rejected, if the appeal is finally rejected or if the claimant gives an undertaking in writing to the proper officer that he shall not file an appeal.
+
+## Provision 94
+
 94. Order sanctioning interest on delayed refunds.- Where any interest is due and payable to the applicant under section 56, the proper officer shall make an order along with a payment advice in FORM GST RFD-05, specifying therein the amount of refund which is delayed, the period of delay for which interest is payable and the amount of interest payable, and such amount of interest shall be electronically credited to any of the bank accounts of the applicant mentioned in his registration particulars and as specified in the application for refund.
 
 ## Provision 95
@@ -656,6 +724,9 @@ Explanation.- For the purposes of this rule, the expression “amount” shall i
 (5) The proper officer shall issue a notice in FORM GS'I‘ ASMT-06, calling for information and records required for finalization of assessment under sub-section (3) of section 60 and shall issue a final assessment order, specifying the amount payable by the registered person or the amount refundable, if any, in FORM GST ASMT-07.
 (6) The applicant may file an application in FORM GST ASMT- 08 for the release of the security furnished under sub-rule (4) after issue ofthe order under sub-rule (5).
 (7) The proper officer shall release the security furnished under sub-rule (4), after ensuring that the applicant has paid the amount specified in sub—rule (5) andvissue an order in FORM GST ASMT—09 within a period of seven working days from the date of the receipt of the application under sub—rule (6).
+
+## Provision 99
+
 99. Scrutiny of returns.- (1) Where any return furnished by a registered person is selected for scrutiny, the proper officer shall scrutinize the same in accordance with the provisions of section 61 with reference to the information available with him, and in case of any discrepancy, he shall issue a notice to the said person in FORM GST ASMT-lO, informing him ofsuch discrepancy and seeking his explanation thereto within such time, not exceeding thirty days from the date of service of the notice or such further period as may be permitted by him and also, where possible, quantifying the amount of tax, interest and any other amount payable in relation to such discrepancy.
 (2) The registered person may accept the discrepancy mentioned in the notice issued under sub—rule (1), and pay the 'tax, interest and any other amount arising from such discrepancy and inform the same or furnish an explanation for the discrepancy in FORM GST ASMT-11 to the proper officer.
 (3) Where the explanation furnished by the registered person or the information submitted under sub-rule (2) is found to be acceptable, the proper officer shall inform him accordingly in FORM GST ASMT—12.
@@ -677,12 +748,18 @@ Explanation.- For the purposes of this rule, the expression “amount” shall i
 
 102. Special Audit.- (1) Where Special audit is required to be conducted in accordance with the provisions of section 66, the officer referred to in the said section shall issue a direction in FORM GST ADT—03 to the registered person to get his records audited by a chartered accountant or a cost accountant specified in the said direction.
 (2) On conclusion of the special audit, the registered person shall be informed of the findings ofthe special audit in FORM GST ADT-04. Chapter ~ XII Advance Ruling
+
+## Provision 103
+
 103. Qualification and appointment of members of the Authority for Advance Ruling.-The Central Government and the State Government shall appoint officer of the rank of Joint Commissioner as member ofthe Authority for Advance Ruling.
 
 ## Provision 104
 
 104. Form and manner of application to the Authority for Advance Ruling.— (I) An application for obtaining an advance ruling under sub-section (1) of section 97 shall be made on the common portal in FORM GST ARA-01 and shall be accompanied by a fee of five thousand rupees, to be deposited in the manner specified in section 49.
 (2) The application referred to in sub—rule (1), the verification contained therein and all the relevant documents accompanying such application shall be signed in the manner specified in rule 26.
+
+## Provision 105
+
 105. Certification of copies of advance rulings pronounced by the Authority.- A copy of the advance ruling shall be certified to be a true copy of its original by any member ofthe Authority for Advance Ruling. . Form and manner of appeal to the Appellate Authority for Advance Ruling.-
 (1) An appeal against the advance ruling issued under sub-section (6) of section 98 shall be made by an applicant on the common portal in FORM GST ARA-02 and shall be accompanied by a fee of ten thousand rupees to be deposited in the manner specified in section 49.
 (2) An appeal against the advance ruling issued under sub-section (6) of section 98 shall be made by the concerned officer or the jurisdictional officer referred to in section 100 on the common portal in FORM GST ARA- and no fee shall be payable by the said officer for filing the appeal.
@@ -697,6 +774,9 @@ Explanation.- For the purposes of this rule, the expression “amount” shall i
 (3) A certified copy of the decision or order appealed against shall be submitted within seven days of filing the appeal under sub-rule (1) and a final acknowledgement, indicating appeal number shall be issued thereafter in FORM GST APL—02 by the Appellate Authority or an officer authorised by him in this behalf:
 Provided that where the certified copy of the decision or order is submitted within seven days from the date of filing the FORM GST APL-Ol, the date of filing of the appeal shall be the date of the issue of the provisional acknowledgement and where the said copy is submitted after seven days, the date of filing of the appeal; shall be the date of the submission of such copy.
 Explanation.— For the provisions of this rule, the appeal shall be treated as filed only when the final acknowledgement, indicating the appeal number, is issued.
+
+## Provision 109
+
 109. Application to the Appellate Authority.- (1) An application to the Appellate Authority under sub-section (2) of section 107 shall be made in FORM GST APL-03, along with the relevant documents, either electronically or otherwise as may be notified by the Commissioner.
 (2) A certified copy of the decision or order appealed against shall be submitted within seven days of the filing the application under sub-rule (1) and an appeal number shall be generated by the Appellate Authority or an officer authorised by him in this behalf.
 
@@ -728,6 +808,9 @@ Explanation— For the purposes of this rule, the appeal shall be treated as fil
 (a) to examine the evidence or document or to cross-examine any witness produced by the appellant; or
 (b) to produce any evidence or any witness in rebuttal of the evidence produced by the appellant under sub~ru1e (l).
 (4) Nothing contained in this rule shall affect the power of the Appellate Authority or the Appellate Tribunal to direct the production of any document, or the examination of any witness, to enable it to dispose ofthe appeal.
+
+## Provision 113
+
 113. Order of Appellate Authority or Appellate Tribunal.- (1) The Appellate Authority shall, along with its order under sub-section (ll) of section 107, issue a summary of the order in FORM GST APL-04 clearly indicating the final amount of demand confirmed.
 (2) The jurisdictional officer shall issue a statement in FORM GST APL-04 clearly indicating the final amount of demand confirmed by the Appellate Tribunal. . Appeal to the High Court.- (1) An appeal to the High Court under sub-section (1) of section 1 17 shall be filed in FORM GST APL-08.
 (2) The grounds of appeal and the form ofverification as contained in FORM GST APL-08 shall be signed in the manner specified in rule 26.
@@ -735,6 +818,9 @@ Explanation— For the purposes of this rule, the appeal shall be treated as fil
 ## Provision 115
 
 115. Demand confirmed by the Court.— Thejurisdictional officer shall issue a statement in FORM GST APL-04 clearly indicating the final amount of demand confirmed by the High Court or, as the case may be, the Supreme Court.
+
+## Provision 116
+
 116. Disqualification for misconduct of an authorised representative.- Where an authorised representative, other than those referred to in clause (b) or clause (c) of sub-section (2) of section 116 is found, upon an enquiry into the matter, guilty of misconduct in connection with any proceedings under the Act, the Commissioner may, after providing him an opportunity of being heard, disqualify him from appearing as an authorised representative. Chapter XIV Transitional Provisions . Tax or duty credit carried forward under any existing law or on goods held in stock on the appointed day.- (1) Every registered person entitled to take credit of input tax under section shall, within ninety days of the appointed day, submit a declaration electronically in FORM GST TRAN-1, duly signed, on the common portal specifying therein, separately, the‘amount of input tax credit/to which he is entitled under the provisions ofthe said section:
 Provided that the Commissioner may, on the recommendations of the Council, extend the period of ninety days by a further period not exceeding ninety days:
 Provided that in the case of a claim under sub-section (1) of section 140, the application shall specify separately—
@@ -763,18 +849,20 @@ Provided that where integrated tax is paid on such goods, the amount of credit s
 (iv) the amount of credit allowed shall be credited to the electronic credit ledger of the applicant maintained in FORM GST PMT—2 on the Common Portal.
 (v) the stock of goods on which the credit is availed is so stored that it can be easily identified by the registered person.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 118
 
 118. Declaration to be made under clause (c) of sub-section (11) ofsection 142.— Every person to whom the provision of clause (c) of sub—section (11) of section 142 applies, shall within a period of ninety.days of the appointed day, submit a declaration electronically in FORM GST TRAN-l furnishing the proportion of supply on which Value Added Tax or service tax has been paid before the appointed day but the supply is made after the appointed day, and the Input Tax Credit admissible thereon.
+
+## Provision 119
+
 119. Declaration of stock held by a principal and agent.- Every person to whom the provisions of sub-section(1 4) of section 142 apply shall, within ninety days ofthe appointed day, submit a declaration electronically in FORM GST TRAN-1, specifying therein, the stock of the inputs, semi-finished goods or finished goods, as applicable, held by him on the appointed day.
 
 ## Provision 120
 
 120. Details of goods sent on approval basis.- Every person having sent goods on approval under the existing law and to whom sub—section (12) of section 142 applies shall, within ninety days of the appointed day, submit details of such goods sent on approval in FORM GST TRAN-I.
+
+## Provision 121
+
 121. Recovery of credit wrongly availed.- The amount credited under sub-rule (3) of rule 117 may be verified and proceedings under section or, as the case may be, section 74 shall be initiated in respect of any credit wrongly availed, whether wholly or partly‘ Chapter XV Anti-Profiteering
 
 ## Provision 122
@@ -794,6 +882,9 @@ Provided that where a retired officer is selected as a Technical Member, he shal
 Provided that person shall not be selected as the Chairman, if he has attained the age of sixty—two years.
 (5) The Technical Member of the Authority shall hold office for a term of two years from the date on which he enters upon his office, or until he attains the age of sixty—five years, whichever is earlier and shall be eligible for reappointment: ‘
 Provided that person shall not be selected as a Technical Member if he has attained the age ofsixty-two years. . Secretary to the Authority.- The Additional Director General of Safeguards under the Board shall be the Secretary to the Authority.
+
+## Provision 126
+
 126. Power to determine the methodology and procedure.- The Authority may determine the methodology and procedure for determination as to whether the reduction in rate of tax on the supply of goods or services or the benefit of input tax credit has been passed on by the registered person to the recipient by way of commensurate reduction in prices. . Duties of the Authority.- It shall be the duty ofthe Authority,-
 (i) to.determine whether any reduction in rate of tax on any supply of goods or services or the benefit of the input tax credit has been passed on to the recipient by way ofcommensurate reduction in prices;
 (ii) to identify the registered person who has not passed on the benefit of reduction in rate of tax on supply of goods or services or the benefit ofinput tax credit to the recipient by way of commensurate reduction in prices;
@@ -807,6 +898,9 @@ Provided that person shall not be selected as a Technical Member if he has attai
 
 128. Examination of application by the Standing Committee and Screening Committee.— (1) The Standing Committee shall, within a period of two months from the date of receipt of a written application, in such form and manner as may be specified by it, from an interested party or from a Commissioner or any other person, examine the accuracy and adequacy of the evidence provided in the application to determine whether there is prima-facie evidence to support the claim of the applicant that the benefit of reduction in rate of tax on any supply of goods or services or the benefit of input tax credit has not been passed on to the recipient by way of commensurate reduction in prices.
 (2) All applications from interested parties on issues of local nature shall first be examined by the State level Screening Committee and the Screening Committee shall, upon being satisfied that the supplier has contravened the provisions of section 17, forward the application with its recommendations to the Standing Committee for further action,
+
+## Provision 129
+
 129. Initiation and conduct of proceedings.- (1) Where the Standing Committee is satisfied that there is aprima-facie evidence to show that the supplier has not passed on the benefit of reduction in rate of tax on the supply of goods or services or the benefit of input tax credit to the recipient by way of commensurate reduction in prices, it shall refer the matter to Director General of Safeguards for a detailed investigation
 (2) The Director General of Safeguards shall conduct investigation and collect evidence necessary to determine whether the benefit of reduction in rate of tax on any supply of goods or services or the benefit ofthe input tax credit has been passed on to the recipient by way of commensurate reduction in prices.
 (3) The Director General of Safeguards shall, before initiation of investigation, issue a notice to the interested parties containing, inter alia, information on the following, namely:—
@@ -817,6 +911,9 @@ Provided that person shall not be selected as a Technical Member if he has attai
 (5) The Director General of Safeguards shall make available the evidence presented to it by one interested party to the other interested parties, participating in the proceedings.
 (6) The Director General of Safeguards shall complete the investigation within a period of three months of receipt of reference from the Standing Committee or within such extended period not exceeding a further period of three months for reasons to be recorded in writing as allowed by the Standing Committee and, upon completion ofthe investigation, furnish to the Authority a report of its findings, along with the relevant records. . Confidentiality of information.- (1) Notwithstanding anything contained in sub— rules (3) and (5) of rule 129 and sub-rule (2) of rule l, the provisions of section 11 ofthe Right to Information Act, 2005 (22 of 2005), shall apply mutatis mutandis to the disclosure of any information which is provided on a confidential basis.
 (2) The Director General of Safeguards may require the parties Providing information on confidential basis to furnish non‘confidential summary thereof and if, in the opinion of the party providing such information, the said information cannot be summarised, such party may submit to the Director General of Safeguards a statement of reasons as to why summarisation is not possible. . Cooperation with other agencies or statutory authorities: Where the Director General of Safeguards deems fit, he may seek opinion of any other agency or statutory authorities in discharge of his duties.
+
+## Provision 132
+
 132. Power to summon persons to give evidence and produce documents.- (1) The Director General of Safeguards, or an officer authorised by him in this behalf, shall be deemed to be the proper officer to exercise power to summon any person whose attendance he considers necessary either to give evidence or to produce a document or any other thing under section 70 and shall have power in any inquiry in the same manner, as provided in the case ofa civil court under the provisions ofthe Code ofCivil Procedure, 1908 (5 of l908).
 (2) Every such inquiry referred to in sub-rule (l) shall be deemed to be a judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of l860) . Order ofthe Authority.-(1)Thc Authority shall, within a period of three months from the date of receipt of the report from the Director General of Safeguards determine whether a registered person has passed on the benefit of reduction in rate of tax on the supply of goods or services or the benefit of input tax credit to the recipient by way of commensurate reduction in prices.
 (2) An opportunity of hearing shall be granted to the interested parties by the Authority where any request is received in writing from such interested parties.
@@ -825,9 +922,21 @@ Provided that person shall not be selected as a Technical Member if he has attai
 (b) return to the recipient, an amount equivalent to the amount not passed on by way of commensurate reduction in prices along with interest at the rate of eighteen per cent. from the date of collection of higher amount till the date of return of such amount or recovery of the amount including interest not returned, as the case may be, in case the eligible person does not claim retum of the amount or is not identifiable, and depositing the same in the Fund referred to in section 57;
 (c) imposition of penalty as specified under the Act; and
 (d) cancellation of registration under the Act.
+
+## Provision 134
+
 134. Decision to be taken by the majority.- If the Members of the Authority differ in opinion on any point, the point shall be decided according to the opinion ofthe majority.
+
+## Provision 135
+
 135. Compliance by the registered person.- Any order passed by the Authority under these rules shall be immediately complied with by the registered person failing which action shall be initiated to recover the amount in accordance with the provisions of the Integrated Goods and Services Tax Act or the Central Goods and Services Tax Act or the Union respective States, as the case may be.
+
+## Provision 136
+
 136. Monitoring of the order.- The Authority may require any authority of central tax, State tax or Union territory tax to monitor implementation of the order passed by it.
+
+## Provision 137
+
 137. Tenure of Authority.- The Authority shall cease to exist after the expiry of two years from the date on which the Chairman enters upon his office unless the Council recommends otherwise.
 Explanation.~ For the purposes of this Chapter,
 (a) “Authority” means the National Anti—profiteering Authority constituted under rule 122;

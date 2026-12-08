@@ -83,10 +83,6 @@ Provided that in the case of any emergency, such meeting may be convened with no
 (2) The accounts of the Trust Committee together with the certificate of audit and the audit report shall be forwarded to the Bar Council by the Trust Committee and the Bar Council may, on receipt of the certificate and the audit report, give such directions to the Trust Committee as it may deem fit.
 (3) The Trust Committee shall comply with the instructions contained in the audit report, and the directions of the Bar Council under sub-section (2).
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-
 ## Provision 14
 
 14. Secretary of Trust Committee and his powers and duties.—(1) The Secretary of the Bar Council shall be the ex officio Secretary of the Trust Committee. In the absence of the Secretary, the Assistant Secretary of the Bar Council shall act as the ex officio Secretary of the Trust Committee.
@@ -172,10 +168,6 @@ Provided that where under sub-section (4), for the remaining fraction of years, 
 (6) An application for payment from the Fund shall be made to the Trust Committee in such form as may be prescribed.
 (7) Where a member of the Fund voluntarily withdraws from practice within five years of his admission to the Fund, he shall be entitled to the refund of the annual subscription to the Fund paid by him under section 19 on an application to the Trust Committee made by him in such form as may be prescribed.
 (8) The Trust Committee shall, on receipt of an application under sub-section (7), dispose of the same after such enquiry as it deems necessary.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 24
 

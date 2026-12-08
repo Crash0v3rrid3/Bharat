@@ -38,6 +38,9 @@ Provided dint notwithstanding the expiry of his term, such member shall continue
 (iii) is name is removed from the Slate Register under section 17. (") If any t|iieslion, dispute or doubt arises wlicihcr a vacancy has occurred under sub-section (2), it "shall be decided by the Stale Government and its decision shall be final.
 (4) A casual vacancy in (he Council shall be filled by elec­ tion or nominal ion. as the case may be, and die person elected or nominated io (ill lhc vacancy shall hold office fur the un­ expired term of his predecessor. .■v ■v Ciy J •gqTa-,f^rpir 15 qvfr^t 1973 5r ■ MADllYA PRADESH ACT / v No. 4G ol 1973 > I M H f f i m w Received the assent of the President on th« r..t.,, published in the " Madhya Prinlcsh Git!, '^ T ? bCr 973’ as,c,lt,ilsl . 15ill November |973.j y CSh Alette - (Extraordinary) dated tile A” lr ^ 1 3 »,aT S f t a esrSS x fiA S -tie and lor mailers connected therewith.
 PART I—PRELIMINARY • t a r L / ^ r n a v i H 1 3 “ ' ^ Pradesh U p.Start title, commence-S r-lh y a Paridaislink **’ * merit.'! 2- In Hi is Act, unless the context otherwise requires,-™ S. ^ ' Z ^ T ? PK. d ‘ d“ e “ tl,c s,aU: GOT-
+
+## Provision 2
+
 2. In this Act, unless llte context olhcmi.se requires,- DeLiUlon. - (a) "Council" means_ the Madhya Pradesh Nurses Rerns-. Nation Council, established under section 3; S
 (h) "Nurse*' includes a male nurse; ~ *
 (c) "recognised qualification" means any o f,the nualifica turns included m the Schedule to the Indian Nurs inK Council Act, 1947 (No. 48 of 1947); N

@@ -52,10 +52,6 @@ Provided also that the Government may, in respect of any motor vehicle or class 
 (e) Medium Commercial Vehicle (goods and passen-Rs. 600/- per annum ger)
 (f) Heavy Motor Vehicles (goods and passenger) Rs. 1000/- per annum
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 41]]
-
 ## Provision 4
 
 4. Payment of tax.— (1) The tax levied under section 3 shall be paid in advance a year by every registered owner, or person having possession or control of the motor vehicle and on such payment, he shall be granted a tax licence:

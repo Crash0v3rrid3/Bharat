@@ -86,7 +86,3 @@ Provided that no such order shall be made under this section after the expiry of
 (2) Every rule made under this section shall be laid, as soon as may be after it is made, before the House of the State Legislature while it is in session for a total period of ten days, which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session in which it is so laid or the successive sessions aforesaid, the House agrees in making any modification in the rule or the House agrees that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be. However, any such modification or annulment shall be without prejudice to the validity of anything previously done or omitted to be done under that rule.
 VIVEK PURI, Department of Legal and Legislative Affairs.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

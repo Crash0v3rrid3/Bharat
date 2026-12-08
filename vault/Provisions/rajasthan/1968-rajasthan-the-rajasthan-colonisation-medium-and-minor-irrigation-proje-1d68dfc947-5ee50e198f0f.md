@@ -11,6 +11,16 @@ Original: [[Statutes/rajasthan/1968-rajasthan-the-rajasthan-colonisation-medium-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, Extent and Commencement.- (1) These Rules may be called the Rajasthan Colonisation (Medium and Minor Irrigation projects Government Lands Allotment) Rules, 1968.
+(2) They shall apply to such areas to which the Rajasthan Colonisation Act, 1954 (Act No. 27 of 1954) has been applied by the State Government under clause (ii) of section 2 of the said Act and which are served by a medium or minor irrigation project.
+(3) They shall come into force on the date of their publication in the Rajasthan Rajpatra.
+
+## Provision 2
+
+2. Revocation.- The Rajasthan Colonisation (Medium and Minor Irrigation projects Government Lands Allotment) Rules, 1957 are hereby revoked but not so as to affect anything done or action taken under the rules so revoked.
+
 ## Provision 3
 
 3. Interpretation.- In these Rules, unless there is anything repugnant in the subject or context –
@@ -33,18 +43,33 @@ Provided further that the following categories of persons shall not be deemed to
 2. Added by Notfn. No. F.4(19) Rev./Col./76, dt. 27.08.1976.
 3. Added by Notfn. No. F.4(10) Rev./Col./75, dt. 27.12.1982.
 4. Added by Notfn. No. F.4(25) Rev./Col./77, dt. 10.11.1982.
+
+## Provision 4
+
 4. Application of General Colony Conditions.- The Rajasthan Colonisation (General Colony) Conditions, 1955, issued under sub-section (2) of section 7 of the Act shall mutatis mutandis, apply to all allotments of land made under these rules.
+
+## Provision 5
+
 5. Person eligible to allotment of Government Lands.- The persons eligible to allotment of Government lands under these rules shall be-
 (a) landless persons of the village. Tehsil or the District respectibely, identified as beneficiaries of the Integrated Rural Development Programme.
 (b) landless persons.
 (c) displaced agriculturist.
 (d) Panchayat and Panchayat Samitis.
+
+## Provision 6
+
 6. Reservation.- (1) Out of the Government lands in Medium and Minor Irrigation Projects Area land upto 25% shall be reserved for allotment at reserve price to:-
 (i) Panchayat Samitis and Panchayats;
 (ii) Members of Scheduled Castes and Scheduled Tribes.
 (2) The remaining land shall be disposed of by allotment to displaced agriculturists and landless persons but the State Government may reserve any area in any Medium or Minor Irrigation Project for auction.
+
+## Provision 7
+
 7. Persons not eligible to allotment of Government Land.- (1) No allotment of Government land shall be made to any displaced agriculturist or person even though his lands may been acquired in connection with the project if his total holding after such acquisition exceeds the ceiling limit fixed by any law for the time being in force.
 (2) The claims of such persons for compensation may be settled by cash payment.
+
+## Provision 8
+
 8. Allotment and its terms.- (1) No person shall be entitled as of right to allotment of Government land under these rules or to the acquisition of tenancy rights.
 (2) Subject to the control of the Stale Government, the Collector shall, before making allotment of Government land, declare by written order, the conditions specified in these rules subject to which the land allotted shall be held.
 1. Substituted by Notfn. No. F.4(25) Rev./Col./77, dt. 10.11.1982.
@@ -54,7 +79,13 @@ Provided further that the following categories of persons shall not be deemed to
 5. Substituted by Notfn. No. F.4(2) Rev./Col./76, dt. 9.10.1985.
 6. Substituted by Notfn. No. F.4(9) Rev./Col./83, dt. 09.09.1983. (2-a) In case where allotment of land is made to a married Agriculturist, the allotment shall be in the joint name of both husband and wife and the allottees in such case shall be deemed to be joint allottees.
 (3) Allotments of Government land under these rules shall be subject to the terms and conditions specified in the Rajasthan Colonisation (General Colony) Conditions, 1955 and the allottee shall be eligible to the conferment of Khatedari rights in accordance with the said conditions.
+
+## Provision 9
+
 9. Lands not available for allotment under these Rules.- The commanded lands falling within the Municipal limits of any town or city shall not be disposed of under these Rules.
+
+## Provision 10
+
 10. Priorities In allotment.- (1) Except in cases falling under rule 6, the following order of priority shall be observed in the allotment of Government land under these Rules:-
 (i) displaced agriculturists;
 (ii) landless persons.
@@ -63,8 +94,14 @@ Provided further that the following categories of persons shall not be deemed to
 (ii) landless of the adjoining villages;
 (iii) landless of the same Tehsil;
 Provided that a landless person who does not hold any tenure land anywhere in Rajasthan or such land as he holds is less than 2 / acres of irrigated land or 5 acres of unirrigated land shall be given preference within the category specified in sub-rule (2) which appertains to him.
+
+## Provision 11
+
 11. Procedure for allotment.- (1) The allotting authority shall before taking up the allotment in any particular area issue under its signatures a public notice in Form-I inviting applications for allotment form displaced agriculturists and landless persons within a time fixed therein.
 (2) Copies of the said public notice shall be affixed on the notice board of the office of the allotting authority and office of the Tehsil concerned, and in a conspicuous place in the village concerned and the same shall also be proclaimed by beat of drum in the village or villages in which lands to be allotted are situated.
+
+## Provision 12
+
 12. Application for allotment.- (1) Within one month from the date of publication of the public notice under sub-rule (1) of rule, any person eligible to allotment of Government land on permanent basis under these Rules, may submit to the Tehsildar of his area an application in writing in Form-II for such allotment:
 1. Inserted by Notfn. F.4(3) Col./2001, dt. 23.10.2002.
 2. Added by Notfn. F.4(10) Rev./Col./75, dt. 27.12.1982.
@@ -76,6 +113,9 @@ Provided that the state Government may by notification reduce the period of one 
 (3) The Tehsildar shall submit within such time as may be fixed by the Allotting Authority, all applications with his report on each of them to the allotting authority.
 (4) On the grant of the applications, the allotting authority shall issue an allotment order to the applicant and will deliver possession of the land allotted to him.
 (5) Applications received after due date or made by persons who are not eligible to allotment under these Rules shall be rejected.
+
+## Provision 13
+
 13. Allotments to be in consultation with the Advisory Committee.- (1) All allotments shall be made by the allotting authority in consultation with an Advisory Committee consisting of:-
 (a) the member of the Rajasthan Legislative Assembly in whose constituency the land is situated;
 (b) the Pradhan of the Panchayat Samiti in whose jurisdiction the land is situated or a nominee of such Samiti;
@@ -98,12 +138,21 @@ Provided further that the State Government may by notification reduce the notice
 1. Added by Notfn. No. 4(15) Col./88, dt. 07.06.2002.
 2. Added by Notfn. No. F.4(12) Rev./Col./76, dt. 15.04.1976.
 3. Substituted by Notfn. No. published in Raj. Gaz. Pt. IV dt. 20.04.1972.
+
+## Provision 14
+
 14. Allotment to displaced agriculturists.- (1) So far as possible, land of the same quality and value as may have been acquired from a particular displaced agriculturist shall be allotted to him.
 (2) Any claims remaining unsatisfied due to paucity of land may be satisfied by payment of cash compensation.
+
+## Provision 15
+
 15. Rules of computation and allotment.- (1) For purpose of computation of area, 1 bigha of irrigated land shall be deemed to be equal to 3 bighas of Barani or culturable follow land.
 (2) A joint family shall, for purposes of existing holdings or for allotment of land under these rules, be deemed to one person and dealt with accordingly.
 (3) When a Khata is held by two or more persons as co-tenants, for purposes of computing the area held by each co-tenant or the area to the allotment of which each of them is eligible, each co-tenant shall be deemed to be in possession only of so much of area of the joint Khata as falls to his share.
 (4) While making allotment, as far as may be possible, compact blocks shall be assigned to each allottee.
+
+## Provision 16
+
 16. Scale of allotment.- The following shall be the scale of allotment:-
 (i) Landless persons and members of Scheduled Castes and Scheduled Tribes- 10 acres of commanded land.
 (ii) Panchayat Samiti-upto 50 acres commanded land for the establishment of a seed multiplication farm, or for general agricultural development, subject to the conditions that the Panchayat Samiti shall pay the reserve price regularly and pay the other dues and shall use the land for the purposes for which it is allotted.
@@ -113,6 +162,9 @@ Provided further that the State Government may by notification reduce the notice
 (iv)(a) The small patches of Government land up to 2 acres or less shall be allotted to a tenant of contiguous field or holding by charging the market price provided that the land covered by such small patch is not recorded as Pasture land, or Cremation ground or Burial ground or Play ground or land acquired for public purpose.
 (b) The total area of land already held by such tenant together with the area of small patch or strip shall not exceed the ceiling area applicable to such Khatedar tenant.
 (c) In case there are more than one Khatedar tenant applying for the allotment of such patch or strip of land, the allotment shall be done by drawal of lots amongst them.
+
+## Provision 17
+
 17. Fixation of Scales of Reserve Price.- (1) Subject to the general or specific directions of the State Government, the Collector shall fix the scales of reserve price in accordance with this rule which shall be charged from the allottees of Government land under these rules.
 (2) The reserve price for each class of Government land shall be equal to 50% of the prevailing market prices of irrigated land of the same said class.
 Provided that for the allotment of land in Tribal Area Sub-Plan (TSP), 25% of the reserve price shall be charged from the allottees belonging to Scheduled Castes and Scheduled Tribes:
@@ -139,11 +191,23 @@ Provided that no such order, to the prejudice of any person, shall be passed wit
 2. Substituted by Notfn. No. F.4(3) Col./2001, dt. 24.04.2001.
 3. Added by Notfn. No. F.24(449)Rev./Col./72, dt. 23.05.1972.
 4. Inserted by Notfn. No. F.4(9) Rev./Col./83, dt. 28.08.1985.
+
+## Provision 18
+
 18. Power of Government to allot lands.- Nothing contained in these Rules shall at any time and in any manner, limit the powers of the Government in the Colonisation Department to dispose of any Government land in any manner it deems fit:
 Provided that Government may delegate the powers of allotment in any case or a class of cases under this rule to the Colonisation Commissioner or the Collector or to any other prescribed authority, subject to such terms and conditions as may be prescribed in this behalf.
+
+## Provision 19
+
 19. Disposal of Government land by auction.- The State Government may, instead of disposing of all available Government land by allotment, order that the whole or a certain proportion thereof to be specified by it, shall be sold by public auction in which event the provisions contained in rules 20 to 22 of the Rajasthan Colonisation (Bhakra Project Government Lands Allotment and Sale) Rules, 1955 shall, mutatis mutandis apply to such sales by auction.
+
+## Provision 20
+
 20. Appeal and Revision.- (1) Any person aggrieved by an order passed by the Allotting Authority may, within 30 days of the date of such order, appeal to the Revenue Appellate Authority.
 (2) Any person aggrieved by an order of the Revenue Appellate Authority may within 60 days of the date of such order, file revision to the Board of Revenue for Rajasthan. 20-A. Any person against whom an order cancelling his allotment of land has been passed or whose application for allotment of lands has been rejected by the Allotting Authority, and such order or decision of the Allotting Authority has been upheld in the first appeal, shall, if he prefers a second appeal or a revision, deposit 25% of the reserve price of such land as security in the Government Treasury and furnish copy of the treasury challan with the memo of Appeal, Revision or Review. In case of his failure to make such deposit the second appeal or the revision or review shall not be entertained.
+
+## Provision 21
+
 21. Regularisation of certain cases of trespassers.- (1) Notwithstanding anything contained in these rules, and subject to the specific or general directions of the Government, the allotting authority may, on the advice of the Advisory Committee, instead of ejecting a trespasser from the land occupied by him, allow him to retain possession of the whole, or part of such land to which he would have been entitled to allotment under these rules:
 Provided that:-
 (a) he is a landless agriculturist and the total area of land held by him together with the area of the land so regularized shall not exceed 10 acres of command land. (For purposes of computing the total area of his holding, his notional share in the joint holding of his family shall also be taken into consideration), and
@@ -153,6 +217,9 @@ Provided that:-
 4. Added by Notification No. F.4(2) Rev./Col./76, dt. 22.09.1981.
 (b) he has been in continuous possession of the trespassed land prior to 01.01.2000 or prior to the date on which the area was declared to be a colony, whichever is earlier.
 (2) Upon regularization in the manner indicated in sub-rule (1), the trespasser shall be deemed to have been allotted the land so regularized under these rules and shall be governed by the terms and conditions prescribed in these rules, and shall be bound to pay twice the amount of the reserve price fixed under rule 17.
+
+## Provision 22
+
 22. Allotment of lease holders.- Notwithstanding anything contained in these rules and subject to the specific or general directions of the Government, all persons who were allotted land on lease basis under and in accordance with notification No. 6(84) Rev.-II/53, dated 02.12.1953, and have been in continuous possession of land and are still in possession of such land shall be eligible for allotment under these rules, if the total area of land held by him together with the area of land so allotted shall not exceed ten acre of Command Land (for purpose of computing the total area of his holding his notional share in the joint holding of his family shall be taken into consideration) on payment of reserve price fixed under Rule 17. Other terms and conditions of allotment prescribed in these rules shall be applicable on such allotment. FORM-I See rule 11(i) Public Notice Whereas …………………………………… Bighas of Government lands situated in village ………………………. Of Tehsil ………………………… is available for allotment for agricultural purposes under the Rajasthan Colonisation (Medium and Minor Irrigation Projects Government Lands Allotment) Rules, 1968, this public notice is hereby issued under rule 11(i) of the said rules and all concerned are hereby informed that any person who wishes to apply for allotment of any of the lands available for allotment should apply to the Tehsildar concerned within one month of the publication of this notice in the prescribed form. The list of the lands available for the allotment may be seen at the Tehsil Office during office hours on any working day between the date of this public notice and the date of expiry of the period for submission of application. Issued under my hand and the seal of this office …………………………… day of ………………… Signature and designation of allotting authority
 1. Substituted by Notfn. No. F.4(15) Col./88, dt. 11.01.2008.
 2. Inserted by Notfn. No. F.4(15)Col./88, dt. 04.06.2002.

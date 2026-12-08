@@ -193,10 +193,6 @@ CHAPTER IV Miscellaneous
 (1) after the expiration of the period for which he was ordered to be detained, and the time during which a beggar is confined in a mental hospital or leper asylum under that sub-section shall be reckoned as part of the period for which he may have been ordered by the Court to be detained:
 Provided that where the removal of a beggar due to unsoundness of mind or leprosy is immediately necessary it shall be open to the authorities of the Institution in which the beggar is detained to apply to a Court, having jurisdiction under the Indian Lunacy Act, 1912, or under the provisions of the of. Legislative Diploma No. 430, dated the 18th August, 1930, as the case may be, for an immediate order of committal to a mental hospital or a leper asylum until such time as the orders of the Government be obtained in the matter.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 31]]
-
 ## Provision 27
 
 27. Arrest of person escaping from Receiving Centre or Certified Institution.— Any person who leaves a Receiving Centre or a Certified Institution without the permission of the Superintendent thereof, or fails to return thereto after the expiry of the period of absence permitted under sub-section (1) of section 22, may be arrested by any police officer without warrant or by an officer of the Receiving Centre or Certified Institution authorised in this behalf by the Government and sent back to the Receiving Centre or Certified Institution, as the case may be.
@@ -219,10 +215,6 @@ Provided that no person shall be transferred under this section to any part of I
 (2) The police officer or other person effecting the arrest may remove such animal to any infirmary appointed under section 35 of the Prevention of Cruelty to Animals Act, 1960, for detention therein pending its production of. before a Court.
 (3) The Court before which the person found begging is brought may direct that the animal shall be treated and cared for in such infirmary until it is fit for discharge or that it shall be sent to a pinjrapole, or if the veterinary officer-in-charge of the area in which the animal is found or such other veterinary officer as has been authorised by the rules made under section 38 of the Prevention of Cruelty to Animals Act, 1960, certified that the sore, wound, of. injury, deformity or disease of the animal is incurable or cannot be removed without cruelty, that it shall be destroyed and the Court may also order that, after release from the infirmary, the animal may be confiscated.
 (4) An animal sent for care and treatment to an infirmary, shall not, unless the Court directs that it shall be sent to a pinjrapole or that it shall be destroyed, be released from such place except upon a certificate of its fitness for discharge issued by the veterinary officer-in-charge of the area in which the infirmary is situated or such other veterinary officer as has been authorised by rules made under section 38 of the Prevention of Cruelty to Animals Act, 1960. of.
-
-**Citation candidates**
-
-- [[Statutes/central/1960-the-prevention-of-cruelty-to-animals-act-7bbf56e686-77e7c32a788a]]
 
 ## Provision 31
 

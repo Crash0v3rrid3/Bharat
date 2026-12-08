@@ -93,7 +93,6 @@ PUBLIC UNIVERSITIES
 
 **Citation candidates**
 
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 - [[Provisions/maharashtra/2017-maharashtra-the-maharashtra-public-universities-act-763847983a-ba1b333dd7a5#Provision 76]]
 - [[Provisions/maharashtra/2017-maharashtra-the-maharashtra-public-universities-act-763847983a-ba1b333dd7a5#Provision 97]]
 

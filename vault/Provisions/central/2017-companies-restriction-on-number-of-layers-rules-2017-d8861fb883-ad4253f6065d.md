@@ -39,7 +39,3 @@ Provided further that for computing the number of layers under this rule, one la
 (1) the information of the subsidiaries and the layers as contained in the form is true, correct and complete and no information has been suppressed or concealed.
 (2) I have read the provisions of section 448 and 449 of Companies Act, 2013 which provide for punishment for false statement and punishment for false evidence respectively. To be digitally signed by Director DSC Director Identification Number of the Director Date: Place: F. No. 01/13/2013 CL-V (Vol.III) AMARDEEP SINGH BHATIA, Jt. Secy.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-

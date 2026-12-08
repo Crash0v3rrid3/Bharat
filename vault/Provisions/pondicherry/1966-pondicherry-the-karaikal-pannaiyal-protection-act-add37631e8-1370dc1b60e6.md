@@ -33,6 +33,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Act to override contract and other laws, etc. – The provisions of this Act -
 (a) shall have effect, notwithstanding anything to the contrary contained in any pre-existing law, custom, usage, agreement or decree or order of Court, but,
 (b) shall not apply in respect of the land held by a land-owner if the total extent of land held by him does not exceed one veli (6-2/3 acres) which is either wet land or dry land irrigated from any Government source or three velis (20 acres) of dry land not irrigated from Government source.
+
+## Provision 4
+
 4. Appointment of Conciliation Officers. -- The Government or any authority empowered by him in this behalf may, by order, appoint any person for any area specified therein, to be a Conciliation Officer for the purpose of performing the functions entrusted to a Conciliation Officer by this Act.
 
 ## Provision 5
@@ -80,6 +83,9 @@ Explanation. -- In this section “member of the Armed Forces” means a person 
 9. Adjudication of disputes. – (1) Save as otherwise expressly provided in this act, any dispute between a landowner and a pannaiyal including any matter which affects their mutual harmonious relationship in the cultivation of land, or any question which may arise as to the payment or non-payment of any wages shall, on application by any party, be decided by Conciliation Officer.
 (2) Against any award passed by a Conciliation Officer under sub-section (3) of section 8 or under clause (b) of sub-section (3) of section 8-A or any final order passed by a Conciliation Officer under clause (a) of sub-section (3) of section 8-A or under sub-section (1) of this section, an appeal shall lie to the Revenue Court within thirty days of the passing of the award or order, as the case may be, unless the Court in the special circumstances of any case, condones the delay in preferring the appeal within that time; and the decision of the Revenue Court in that matter shall be final.
 (3) Every application under sub-section (1) and every memorandum of appeal under sub-section (2) shall bear a court-fee stamp of one rupee.
+
+## Provision 10
+
 10. Bar of jurisdiction of Civil and Administrative Court. - No Civil Court or Administrative Court shall entertain any suit or other proceeding to set aside or modify any order, decision or award passed by any Revenue Court, Conciliation Officer, or other authority under this Act or in respect of any other matter falling within its or his scope.
 
 ## Provision 11

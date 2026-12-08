@@ -1,0 +1,157 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:kanoon:41f0ac04dd11ec6766c9cafa2954ebdce64abf75522cd273479a5cb56f5e828c"
+source_text_sha256: "9417ea2888dbe098f216bd05c4038b8fdb1ad237f26320bce90a3fa0a9ac3590"
+---
+
+# Merchant Shipping (Levy of Seamen’s Welfare Fee) Rules, 1974
+
+Original: [[Additional Documents/rules/central/bb3fcfcc78c8ff3b-9417ea2888db]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1.
+Short title and application – (1) **These rules may be called the Merchant Shipping (Levy of Seamen’s Welfare Fee) Rules, 1974.**
+(2) They shall come into force from the date of their publication in the official Gazettee i.e. 27[th] July, 1974.
+(3) The shall apply to every ship engaging any seaman under section 100 and section 114 of the Act.
+
+## Provision 2
+
+2.
+Definition – In these rules, unless the context otherwise requires:-
+-
+(a) “Act” means the Merchant Shipping Act, 1958 (44 of 1958).
+-
+(b) “Proper officer” means the Shipping Master, Bombay or any other officer so appointed by the Central Government by a notification published in the official Gazette;
+-
+(c) “Schedule” means Schedule to these rules;
+-
+(d) “Seafarers Welfare Fund Society” means the society registered under the Societies Registration Act, 1860, (21 of 1860);
+-
+(e) “Shipping master” includes an office-in-charge of the office specified by a notification under sub-section (3) of section II of the Act for conducting the whole or any part of the business of the shipping office; and
+-
+(f) “Year” means a financial year commencing from the first day of April in each year.
+
+## Provision 3
+
+3. Levy and collection of Seamen’s Welfare fees – (1) There shall be levied and collected on each seaman engaged under section 100 or under section 114 of the Act, a fee at the rate of five rupees per year (hereinafter referred to as annual fee) for the purpose of providing amenities to seamen and for the welfare of seamen.
+(2) The annual fee shall be payable to the proper officer by the master, owner or agent of a ship and it shall be payable on every seaman held in engagement by the master, owner or agent of such ship on the commencement of each year:
+Provided that in the year of commencement of those rules the annual fee shall be payable on every seaman held in engagement by the master, owner or agent of a ship on the commencement of these rules.
+(3) The annual fee shall become payable from the first day of the year and shall be paid not later than the thirty-first day of May of that year:
+Provided that in the year of commencement of these rules the annual fee shall be paid within sixty days from the commencement of these rules.
+(4) The annual fee shall be paid by the master, owner or agent of a ship to the proper officer by cheque crossed account payee in favour of the proper officer who shall deposit the same within seven days through challan into the treasury for credit to the revenue receipt head “XI—Mercantile Marine—Seamen’s Welfare Fee.”
+(5) For every payment of annual fee received by the proper officer there shall be issued a receipt in the form specified in Schedule I.
+(6) Every master, owner or agent of a ship shall, on the request of the proper officer, furnish such information as are necessary for the proper implementation of these rules.
+(7) Notwithstanding anything contained in sub-rule (1), in the year of commencement of these rules, the annual fee payable under these rules shall be rupees five per seaman irrespective of the commencement of those rules.
+
+## Provision 4
+
+4. Voluntary contributions.—Any funds collected, prior to the date of commencement of these rules, from masters, owners or agents of ships as a result of any collective agreement between such masters, owners or agents and the National Welfare Board for Seafarers or as a result of any voluntary contribution made by such masters, owners or agents for the purposes of welfare of seafarers in their employ,
+shall, on commencement of these rules, be brought on the books of the proper officer and be disbursed in the like manner as if they were collected under the provisions of rule 3.
+
+## Provision 5
+
+5. Security for payment of annual fee in respect of Seamen engaged on ships other than Indian ships.—(1) The master, owner or agent of a ship other than an Indian ship shall give to the proper officer a bond with the security from an approved person resident in India for such amount as may be fixed by the proper officer and every such bond shall be conditioned for the full payment of the annual fee due from the master, owner or agent of the ship, with expenses, if any, incurred in the recovery of the annual fee:
+Provided that the proper officer shall waive the requirement of this sub-rule in respect of owners of ships who employ seamen from India and have a Company Roster of their own.
+(2) Any bond executed by the master or owner of other than an Indian ship under sub-section (3) of section 1 14 or any security given by the agent of any such ship under the proviso to that sub-section may be deemed to be a sufficient bond or, as the case may be, a security for the purpose of sub-rule (1):
+Provided that any existing bond furnished under sub-section (3) of section 1 14 of the Act shall be deemed to be a bond under this rule.
+(3) Where any bond or security referred to in sub-rule (2) is given to any shipping master who is not appointed as a proper officer under these rules, he shall transmit necessary particulars of the said bond or security to the proper officer as soon after any such bond is executed or, as the case may be, security is accepted.
+(4) Any bond executed or security given under this rule shall be enforceable by any competent court in the same manner as if they had been given to it.
+(5) Where any bond or security is enforced by a competent court, the court may decide as to the costs of the proceedings and the person from whom and the extent to which such costs shall be recovered and treated as expenses under these rules.
+
+## Provision 6
+
+6. Determination of disputes as to the liability for payment.— If any dispute arises as to the amounts due for payment under these rules in respect of any ship or as to the liability for payment of such amounts, the dispute shall, on an application made by either of the disputing parties, be decided by the Director-
+General after giving a hearing to the opposite party, and his decision shall be binding on both the parties.
+
+## Provision 7
+
+7. Refusal for port clearance.—(l) Where any master, owner or agent of a ship fails to make payment of annual fee due from him within the time fixed under rule 3, the proper officer shall serve a notice on the master, owner or agent of the ship concerned calling upon him to pay the fee within thirty days from the date of such notice, where after he may communicate the particulars of the defaulter to the Collector of Customs who shall not grant port clearance of the ship until the amount of annual fee due in respect of that ship, including the expenses of collecting such a fee have been paid or until adequate security for payment thereof under rule 5 has been furnished to his satisfaction.
+(2) If any ship in respect of which annual fee is payable at any port leaves such port without the amount referred to in sub-rule (1) having been paid, the Collector of Customs. may by writing require the Collector of Customs at any other port to which the ship may proceed, or in which she may be, to recover the said amount.
+(3) Any Collector of Customs to whom a requisition is sent under sub-rule (2) shall proceed to recover the said amounts as if it were payable under these rules at the port at which he is the Customs Collector and the Certificate of the Collector of Customs at the port at which the said amount became payable, stating that amount payable shall be sufficient proof in any proceedings under these rules that such amount is payable.
+(4) The Collector of Customs shall, on recovery of the amount referred to in sub-rule (3), issue to the person paying the same a receipt in the form specified in Schedule I and shall forward the same together with the other papers, if any, to the proper officer through the Collector of Customs at the port at which the said amount became payable.
+
+## Provision 8
+
+8. Receipts and Expenditure.—(l) The amount of annual fee collected under these rules shall be credited to the Consolidated Fund of India under the revenue receipt head “XI—Mercantile Marine—Seamen’s Welfare Fee”.
+(2) The Central Government may determine the cost of collection of the annual fees for every year and after deducting such costs from the gross collection referred to in sub-rule (1). the net proceeds shall be paid to the Seafarer’s Welfare Fund Society after due appropriation by the Parliament.
+(3) All payments made under sub-rule (2) shall be debited to the expenditure head “54—Mercantile Marine—Contributions/ Payments on account of Seamen’s Welfare Fee”.
+
+## Provision 9
+
+9. Refund of excess payments.—(1) Where annual fee paid by the master, owner or agent of ship is in excess of the amount due from him under these rules, the excess amount shall be refunded if claim there for is preferred before expiry of twentyfour months from the date of payment. No such claim shall be entertained if it is preferred after expiry of twenty four months from the date of payment
+-
+(2) Any refund made under sub-rule (1) shall be adjusted under the Head “XI— Mercantile Marine Deduct Refunds”.
+
+## Provision 10
+
+10. Maintenance of Accounts – For the proper accounting of the annual fees collected and payment made to the Seafarer’s Welfare Fund Society the proper officer shall maintain proforma account in the form specified in Schedule II.
+
+## Provision 11
+
+11. Penalties —Any person who contravenes. any provision of these rules or fails to comply with any provision thereof shall be guilty of an offence and shall be punishable with fine which may extend to one thousand rupees and when the breach is a continuing one with a further fine which may extend to fifty rupees for every day after the first during which the breach continues. -
+SCHEDULE I
+FORM OF RECEIPT [Rules 3(5) and 7(4) ]
+1.
+Port at which Seamen’s Welfare Fee has been paid.
+2.
+Port at which seamen are registered.
+3.
+Amount paid: in words:
+-
+in figures Rs……………
+4.
+Date on which amount became payable.
+5.
+Date on which amount was actually paid.
+6.
+(a) Name of the Vessel
+-
+(b) Tonnage
+-
+(c) Number of Seamen signed on Articles as members of the Crew.
+-
+(d) Any other description in respect of payments made.
+7.
+Name and address of the person making payment on behalf of the master.
+Owner or agent of the ship.
+Signature of the proper Officer The Collector of Customs
+Date: Officer authorised under sub-rule (5) of rule 3 or sub-rule (4) of rule 7.
+SCHEDULE II
+PROFORMA ACCOUNT FOR THE YEAR
+(Rule 10)
+a) Seamen’s Welfare Fee dues from the owners in respect of
+-
+(i) Arrears.
+-
+(ii) Current year.
+-
+b) Seamen’s Welfare Fee actually collected in respect of
+-
+(i) Arrears.
+-
+(ii) Current Year.
+-
+(c) Securities, if any, held for effecting payment of levy, under rule 5 in respect of
+-
+(i) Past Payment.
+-
+(ii) Current Payment.
+-
+(d) Refund of excess payment under rule-9.
+-
+(e) Cost of collection as determined by the Central Government.
+-
+(f) Miscellaneous expenditure, if any.
+-
+(g) Amount of levy paid to the Seafarers’ Welfare Fund Society by Central
+Signature of the proper Officer
+Officer authorized under sub. rule (2) of
+rule 3.
+Date:
+[14-MT(17)/67}
+(V. V. SUBRARMANYAM) DEPUTY SECRETARY TO THE GOVT. OF INDIA
+

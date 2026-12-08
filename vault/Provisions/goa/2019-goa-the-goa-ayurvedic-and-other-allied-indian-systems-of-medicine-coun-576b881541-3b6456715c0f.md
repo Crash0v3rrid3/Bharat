@@ -54,7 +54,6 @@ CHAPTER II
 - [[Provisions/goa/2019-goa-the-goa-ayurvedic-and-other-allied-indian-systems-of-medicine-coun-576b881541-3b6456715c0f#Provision 3]]
 - [[Provisions/goa/2019-goa-the-goa-ayurvedic-and-other-allied-indian-systems-of-medicine-coun-576b881541-3b6456715c0f#Provision 47]]
 - [[Provisions/goa/2019-goa-the-goa-ayurvedic-and-other-allied-indian-systems-of-medicine-coun-576b881541-3b6456715c0f#Provision 48]]
-- [[Provisions/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1#Provision 2]]
 
 ## Provision 3
 
@@ -187,10 +186,6 @@ Provided further that the powers of the Council to punish, dismiss, discharge an
 (4) All questions of recruitment, promotion, leave, and other conditions of service relating to staff of the Council shall be governed by rules, framed by the Government.
 (5) The Registrar or any other officer or servant appointed shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 22
 
 22. Order by Council for maintenance of register.— (1) The Council shall, as soon as may be after the commencement of this Act and from time to time as occasion may require, make orders regulating the maintenance of a register.
@@ -308,10 +303,6 @@ CHAPTER VI Privileges and Rights of Registered Practitioners
 (a) sign or authenticate a birth or death certificate required by any law or rule to be signed or authenticated by a duly qualified Ayurvedic System of Medicine or other Allied Indian Systems of Medicine practitioner;
 (b) sign or authenticate a medical or fitness certificate required by any law or rule to be signed or authenticated by duly qualified practitioner of Ayurvedic System of medicine or other Allied Indian Systems of Medicine;
 (c) give evidence at any inquest or in any court of law as an expert under section 45 of the Indian Evidence Act, 1872 (Central Act 1 of 1872) or on any matter relating to Ayurvedic System of Medicine or other Allied Indian Systems of Medicine.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 38
 

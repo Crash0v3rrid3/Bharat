@@ -631,10 +631,6 @@ Provided that such reduction or remission shall not unless renewed by the Corpor
 (4) In every appeal, the costs shall be in the discretion of the court.
 (5) Costs awarded under this section to the Cor­ poration shall be recoverable by the Corporation as an arrear of tax due from the appellant. (6j If the Corporation fails to pay any costs awarded to an appellant within ten days after the date of the order for payment thereof, the court may order the Commissioner to pay the amount to the appellannt.
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-
 ## Provision 272
 
 272. No person—• tions of offen­ (a) shall throw or place any rubbish, offensive matter or sewage on any street or in any place not provided or appointed for the purposes under the provisions of this Act; and
@@ -697,6 +693,17 @@ Provided that where in the opinion of the Com­ missioner immediate measures are
 296. (1) Where the Commissioner, after making Power to or causing to be made local enquiry is of opinion that require clo­ any burning or burial ground has' become offensive sing of any burning or to, or dangerous, to the health of person residing b u r ia l in the neighbourhood, he may, with the previous ground. sanction of the Standing Committee, by notice in writing, require the owner, or person in charge of such ground to close the same from such date as may be specified in the notice.
 (2) No corpses shall be burnt or buried at the burning or burial ground in respect of which a notice has been issued under this section. Provision 297. If the existing places of the disposal of disposal of sufficient it shall provide other fit and convenient dead. places for the disposal of the dead either within or without city:
 Provided that all such places shall be managed or approved by the Corporation. D isposal o f Dead Anim als
+
+## Provision 307
+
+307. (1) On the occasion of a fire in the city any Power of fire magistrate or any member of a fire brigade, maintained by the Government or the Corporation, then and other person ■.. -... for suppre- there directing the operations of men belonging to sion of fire, the brigade or any police officer, not below the ra nk of Sub-Inspector, may— fa) remove or order the removal of any person who by his presence interfere with or impedes the operation for extinguishing the fire or for saving life or property;
+(b) close any street or passage in or near which any fire is burning;
+(c) for the purpose of extinguishing the fire, break into or through or pull down, or cause to be broken into or through or pulled down, or use for the passage of hoses or other appliances, any premises;
+(d) cause mains and pipes to be shut off so as to give greater pressure of water in or near the place where the fire has occurred;
+(e) call on the person in charge of any fire engine to render such assistance as may be possible; and
+(g) generally, take such other measure as may be appearing necessary for the prevention and extinction of fire.
+(2) On the occasion of a fire all persons assisting the fire brigade whether voluntarily or otherwise shall be under the officer in charge of the fire brigade and shall obey all orders and directions given by such officer.
+(3) No person shall be liable to pay damages in respect of anything in good faith done or in­ tended to be done under sub-section (1) of this section.
 
 ## Provision 308
 
@@ -1148,7 +1155,6 @@ THE FIRST SCHEDULE (Set Section 167) Rates of Taxes leviable on Vehicles, Animal
 **Citation candidates**
 
 - [[Provisions/assam/1973-assam-the-gauhati-municipal-corporation-act-bdd228858a-38f9a3a4a8c1#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 1
 

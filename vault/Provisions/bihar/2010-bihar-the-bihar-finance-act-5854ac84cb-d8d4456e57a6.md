@@ -19,10 +19,6 @@ PART- II Amendment in Bihar Motor Vehicles Taxation Act, 1994
 5. Amendment of Section 5 of Bihar Motor Vehicles Taxation Act, 1994 (Bihar Act 8 of 1994). (I) After Section 5(3) a new sub-section (4) shall be inserted in the following way namely-"(4): A rebate of fifty percent of total tax payable, including Additional Tax, shall be allowed on all motor vehicles which fall under the definition of 'Battery Operated Vehicle' as defined in the Central Motor Vehicles Rules, 1989." (II) After Section 5(4) a new sub-section (5) shall be inserted in the following way namely-"(5): A rebate of fifty percent of total tax payable, including Additional Tax, shall be allowed on such stage carriages not more than one year old from the date of first registration at the time of applying for the rebate, with seating capacity not less than 13 persons and plying on routes within the limits of Municipal Corporation as notified by the Government of Bihar.
 Provided that this rebate shall not be available for such vehicles more than ten years old from the date of first registration." (III) After Section 5(5) a new sub-section (6) shall be inserted in the following way namely-"(6): A “Green Tax” at the rate of ten percent of tax payable, including Additional Tax, shall be payable by every owner of a registered transport vehicle more than 12 years old except on three wheelers, tractors and trailers."
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 24]]
-
 ## Provision 6
 
 6. Amendment of Section 7 of Bihar Motor Vehicles Taxation Act, 1994 (Bihar Act 8 of 1994).—After Section 7(7) a new sub-section (8) shall be inserted in the following way namely-"(8): (a) One-time tax for the life time of the vehicle shall be levied on tractors used or kept for use for other than agricultural purpose at the rate of one percent of the cost of the vehicle excluding Value Added Tax.
@@ -42,6 +38,9 @@ SCHEDULE I PART C See sub-section (3) of Section 7
 ## Provision 9
 
 9. Amendment of Schedule II of Bihar Motor Vehicle Taxation Act, 1994 (Bihar Act 8 of 1994).—The following parts of Schedule II shall be deleted from Bihar Motor Vehicle Act,1994-Serial No.
+
+## Provision 1
+
 1. -Rebate ---- - deleted 2(a). -------------- - deleted.
 3. -Rebate ---- - deleted
 PART- III AMENDMENT IN BIHAR ENTERTAINMENT TAX ACT, 1948

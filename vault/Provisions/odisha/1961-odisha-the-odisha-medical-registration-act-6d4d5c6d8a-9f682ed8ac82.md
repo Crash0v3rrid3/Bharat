@@ -25,6 +25,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 29. Removal of fraudulent and incorrect entries . Appml to.the Council from decision of Registrar
 31. Appeal to the state Government from decision of Council..
 32. Noti= of death a& remoM of'n ame fmm the regiski
+
+## Provision 33
+
 33. P d t y o n u&egktersd pars- ~eprcsen* that he is t o g i s t d . Penalty for failure to surrender o e f i & of iegktrhtion '. -. -..
 35. Commction of niferesces in Acts to Madial ~ractitio&q
 36. Unregistered persons not to hold c e h ap point-

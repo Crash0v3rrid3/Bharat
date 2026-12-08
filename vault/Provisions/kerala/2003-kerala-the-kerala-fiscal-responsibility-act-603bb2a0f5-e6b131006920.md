@@ -57,6 +57,9 @@ Provided that the Government shall have the power to reserve any such informatio
 (2) In particular and without prejudice to the generality of the foregoing provision the Government shall at the time of presentation of annual budget disclose in such manner as may be prescribed,-
 (a) the significant changes in the accounting standards, policies and practices affecting or likely to affect the compliance of the prescribed fiscal indicators;
 (b) as far as practicable, all outstanding contractual liabilities, revenue demands raised, but not realized, committed liability in respect of major works and supply contracts, losses incurred in providing public goods and services, off budget borrowings and contingent liabilities created by way of guarantees having potential budgetary implications.
+
+## Provision 6
+
 6. Public Expenditure Review Committee.- (1) As soon as may be after the commencement of the Act, the Government may, by notification in the Gazette appointed a Committee to be called ‘Public Expenditure Review Committee’.
 (2) The Committee shall consists of not more than five members who are having expertise in the fields of Finance, Economic Management, Planning, Accounts and Audit and Law.
 (3) The members of the Committee shall be appointed by the Government on the recommendation of the Selection Committee consisting of Chief Minister, Finance Minister and the Leader of the Opposition.
@@ -67,6 +70,9 @@ Provided that the Government shall have the power to reserve any such informatio
 
 8. Measures to enforce compliance – (1) The Government shall specify in the annual budget the contingent measures that it would take to control the increase in deficit beyond certain specified levels during the coming year. Whenever there is either shortfall in revenue or excess of expenditure over specified levels during the course of the year, the Government shall take steps either to make proportionate reduction in the voted expenditure authorised from the consolidated Fund or to increase the revenue and in case such reduction being made it shall be without affecting the amount charged thereon. Triggers as well as corrective actions that shall be initiated upon activation of triggers shall also be the integral part of the budget.
 (2) The Finance Minister of the State shall make a statement in the Legislative Assembly explaining any deviation in meeting the obligation of the Government under this Act and shall further explain whether the deviation is substantial and relates to the actual or the potential budgetary outcome and state the remedial measures that the Government propose to take in this regard.
+
+## Provision 9
+
 9. Power to make rules.- (1) The Government may, by notification in the Gazette, make rules for the purpose of carrying into effect the provisions of this Act.
 (2) Every rules made under this Act shall be laid, as soon as may be after it is made, before the Legislative Assembly while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions and if, before the expiry of the session in which it is so laid or the session immediately following, the Legislative Assembly makes any modification in the rule or decides that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
 10. Protection of action taken in good faith-No suit, prosecution or other legal proceeding shall lie against the Government or the Committee or any Officer of the Government or any member of the Committee for anything which in good faith done or intended to the done under this Act or the rules made thereunder.

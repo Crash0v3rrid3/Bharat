@@ -116,10 +116,6 @@ Provided nothing in this sub-section shall prevent the Government form establish
 (3) shall be subject to previous publication.
 CHAPTER - II. The Municipal Constitution. Municipal Authorities.
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1976-maharashtra-the-urban-land-ceiling-and-regulation-act-dc2eaab763-df8a0edf0ee0]]
-
 ## Provision 4
 
 4. Municipal authorities charged with the execution of the Act.—The Municipal authorities charged with carrying out the provisions of this Act are:—
@@ -351,10 +347,6 @@ Provided that nothing in this clause shall apply to a person who, for the time b
 (vi) the occasional letting out on hire to or hiring from the Corporation of any article for an amount not exceeding in the aggregate in any financial year rupees one thousand;
 (c) occupying as a tenant for the purpose of residence any premises belonging to the Corporation.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1975-telangana-the-telangana-urban-areas-development-act-3f74ea4c7a-cad74a9cf285#Provision 3]]
-
 ## Provision 23
 
 23. Disqualification for continuing as #member.—(1) A #member shall cease to be a #member if he-
@@ -377,10 +369,6 @@ Provided that a #member shall not be so restored more than twice during his term
 (2) XXX
 (3) The said judge, after making such inquiry as he deems necessary, shall determine whether or not such person is disqualified and his decision shall be final.
 (4) Pending such decision, the #member shall be entitled to act as if he was not disqualified. Conduct of Elections.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1993-telangana-the-telangana-scheduled-castes-scheduled-tribes-and-backward-43c53d7f0d-aa77f88748c5#Provision 5]]
 
 ## Provision 24
 
@@ -1010,10 +998,6 @@ Provided further that where an application is made to the High Court under the p
 Provided also that the rates determined by the Government under this section shall not exceed half the total cost of maintenance and treatment incurred per head on account of the lunatics for whose maintenance and treatment the Corporation shall be liable under this section.
 (2) The Officer-in-Charge of an asylum, hospital or house to which lunatics for whose maintenance and treatment the Corporation is liable under this section are admitted shall maintain a clear account of the cost of maintenance and treatment incurred on account of such persons detained in the asylum, hospital or house and shall furnish a copy thereof to the Corporation.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 88]]
-
 ## Provision 115
 
 115. Matters which may be provided for by Corporation at its discretion.—The Corporation may provide from time to time, either wholly or partly, for all or any of the following matters, namely:—
@@ -1398,17 +1382,9 @@ Explanation.— For the purposes of this sub-section the expression ‗final dec
 (2) Nothing herein contained shall affect any claim which the representative of the deceased person may have against the survivor or survivors in respect of the debenture jointly payable to him or them and the deceased.
 (3) This section shall apply whether the death of the person to whom the debenture or security was jointly payable occurred or occurs before or after this section comes into force.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 165
 
 165. Power of one or two or more joint holders to grant receipts.—Notwithstanding anything in section 45 of the Indian Contract Act, 1872, when two or more persons are joint holders of any debenture issued under this Act, any one of those persons may give an effectual receipt for any interest or dividend payable in respect of such debenture unless notice to the contrary has been given to the Commissioner by any other of the holders.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 166
 
@@ -1737,10 +1713,6 @@ Provided that the said tax shall not be levied in respect of any premises situat
 208. Form of notice.—(1) The notice to be given under the last preceding section shall be in the Form 1 or 2, as the case may be, of Schedule F and shall state clearly and correctly all the particulars required by the said form.
 (2) On receipt of any such notice, the Commissioner may, if he thinks it necessary require the production, of the instrument of transfer, if any or of a copy thereof obtained under section 57 of the Registration Act, 1908 (Central) or any evidence acceptable to the Commissioner on the point of the title of the deceased person being transferred to him as heir or otherwise.
 (3) No such notice shall be deemed to be validly given unless the property taxes due at the date of notice in respect of the premises to which it relates have been paid and unless such fee as may from time to time be fixed by the Standing Committee for the acceptance of such notice has been paid.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 57]]
 
 ## Provision 209
 
@@ -4265,10 +4237,6 @@ Provided that—
 
 638. Power to summon witnesses.—The Commissioner shall have the power of a Civil Court for the purpose of enforcing the attendance of witnesses and compelling the production of documents and every person required by the Commissioner to furnish any information shall be legally bound to do so within the meaning of section 176 of the Indian Penal Code, 1860. Enforcement of orders to execute works, etc.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 639
 
 639. Works, etc., which any person is required to execute may in certain cases be executed by the Commissioner at such person‘s cost.—(1) When any requisition or order is made, by written notice, by the Commissioner or by any municipal officer, empowered under section 119 in his behalf, under any section, sub-section or clause of this Act, mentioned in sub-section (2), a reasonable period shall be specified in such notice for carrying such requisition or order into effect, and if, within the period so specified, such requisition or order or any portion of such requisition or order is not complied with, Commissioner may take such measures or cause such work to be executed or such thing to be done as shall, in his opinion, be necessary for giving due effect to the requisition or order so made; and, unless it is in this Act otherwise expressly provided, the expenses thereof shall be paid by the person or by any one of the persons to whom such requisition or order was addressed.
@@ -4573,10 +4541,6 @@ CHAPTER XXII. Supplemental Provisions.
 ## Provision 680
 
 680. #Members, etc., to be deemed to be public servants.—The Commissioner and Deputy Commissioner and every #member and every officer or servant appointed under this Act and every person appointed to make a valuation under sub-section (1) of section 285, and every contractor or agent for the collection of any Municipal Tax and every servant or other person employed by any such contractor or agent, shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 681
 

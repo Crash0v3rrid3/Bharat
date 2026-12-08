@@ -11,6 +11,29 @@ Original: [[Statutes/central/2016-companies-removal-of-names-of-companies-from-t
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 3
+
+3. Removal of name of company from the Register on suo-motu basis.- (1) The Registrar of Companies may remove the name of a company from the register of companies in terms of sub-section (1) of section 248 of the Act:
+Provided that following categories of companies shall not be removed from the register of companies under this rule and rule 4, namely:-
+(i) listed companies;
+(ii) companies that have been delisted due to non-compliance of listing regulations or listing agreement or any other statutory laws;
+(iii) vanishing companies;
+(iv) companies where inspection or investigation is ordered and being carried out or actions on such order are yet to be taken up or were completed but prosecutions arising out of such inspection or investigation are pending in the Court;
+(v) companies where notices under section 234 of the Companies Act, 1956 (1 of 1956) or section 206 or section 207 of the Act have been issued by the Registrar or Inspector and reply thereto is pending or report under section 208 has not yet been submitted or follow up of instructions on report under section 208 is pending or where any prosecution arising out of such inquiry or scrutiny, if any, is pending with the Court;
+(vi) companies against which any prosecution for an offence is pending in any court;
+(vii) companies whose application for compounding is pending before the competent authority for compounding the offences committed by the company or any of its officers in default;
+(viii) companies, which have accepted public deposits which are either outstanding or the company is in default in repayment of the same;
+(ix) companies having charges which are pending for satisfaction; and
+(x) companies registered under section 25 of the Companies Act, 1956 or section 8 of the Act.
+Explanation.- For the purposes of clause (iii), the expression “vanishing company” means a company, registered under the Act or previous company law or any other law for the time being in force and listed with Stock Exchange which has failed to file its returns with the Registrar of Companies and Stock Exchange for a consecutive period of two years, and is not maintaining its registered office at the address notified with the Registrar of Companies or Stock Exchange and none of its directors are traceable.
+(2) For the purpose of sub-rule (1), the Registrar shall give a notice in writing in Form STK 1 which shall be sent to all the directors of the company at the addresses available on record, by registered post with acknowledgement due or by speed post.
+(3) The notice shall contain the reasons on which the name of the company is to be removed from the register of companies and shall seek representations, if any, against the proposed action from the company and its Directors along with the copies of relevant documents, if any, within a period of thirty days from the date of the notice.
+
 ## Provision 4
 
 4. Application for removal of name of company.—(1) An application for removal of name of the company under sub-section (2) of section 248 shall be made in Form STK-2 along with the fee of five thousand rupees.
@@ -33,6 +56,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 5. Manner of filing of application.– (1) The application in Form STK 2 shall be signed by a director duly authorised by the Board in their behalf.
 (2) Where the director concerned does not have a registered digital signature certificate, a physical copy of the form duly filled in shall be signed manually by the director duly authorised in that behalf and shall be attached with the Form STK 2 while uploading the form.
+
+## Provision 6
+
 6. Form to be certified.- The Form STK 2 shall be certified by a Chartered Accountant in whole time practice or Company Secretary in whole time Practice or Cost Accountant in whole time practice, as the case may be.
 
 ## Provision 7
@@ -44,6 +70,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that in case of any application made under sub-section (2) of section 248 of the Act, the company shall also place the application on its website, if any, till the disposal of the application.
 (2) The Registrar of Companies shall, simultaneously intimate the concerned regulatory authorities regulating the company, viz, the Income-tax authorities, central excise authorities and service-tax authorities having jurisdiction over the company, about the proposed action of removal or striking off the names of such companies and seek objections, if any, to be furnished within a period of thirty days from the date of issue of the letter of intimation and if no objections are received within thirty days from the respective authority, it shall be presumed that they have no objections to the proposed action of striking off or removal of name.
 8. Manner of notarisation, appostilisation or consularisation of indemnity bond and declaration in case of foreign nationals or non-resident Indians:- For the purposes of these rules, if the person is a foreign national or non-resident Indian, the indemnity bond, and declaration shall be notarised or appostilised or consularised.
+
+## Provision 9
+
 9. Notice of striking off and dissolution of company. - The Registrar shall cause a notice under sub-section (5) of section 248 of striking off the name of the company from the register of companies and its dissolution to be published in the Official Gazette in Form STK 7 and the same shall also be placed on the official website of the Ministry of Corporate Affairs.
 
 ## Provision 10
@@ -115,45 +144,4 @@ AFFIDAVIT (to be given individually by every Director) Pursuant to sub section (
 (v) The Company ………………… (mention name of the Company) does not have any assets and liabilities as on date.
 (vi) The Company has been inoperative from the date of its incorporation/The Company commenced business/operations/commercial activity after incorporation but has been inoperative for the past……………….. year(s) due to following reasons………… (give the reasons here).
 (vii) As on date, the Company does not have any dues towards Income Tax/Sales Tax/Central Excise/Banks and Financial Institutions; and other Central or State Government Departments/Authorities or any Local Authorities.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 248]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 251]]
-
-## Provision 2
-
-2. I further affirm that –
-(i) No inquiry, technical scrutiny, inspection or investigation is ordered or pending against the company;
-(ii) No prosecution or any compounding application for any offence under the Act or under any of the other Acts is pending against the company or against the undersigned;
-(iii) The company is neither listed nor delisted for non-compliance of listing agreement;
-(iv) The company is not a company incorporated for charitable purposes under section 8 of the Companies Act, 2013 or section 25 of the Companies Act, 1956;
-(v) The company does not have any management disputes or there is no litigation pending with regard to management or shareholding of the company;
-(vi) No order is in operation staying filing of the documents by a court or tribunal or any other competent authority;
-(vii) The company is not prevented from making the applications for strike off as mentioned in section 249 of the Act. I solemnly state that the contents of this affidavit are true to the best of my knowledge and belief and that it conceals nothing and that no part of it is false. Signature:_____________________ (Deponent) Verification:-I verify that the contents of this affidavit are true to the best of my knowledge and belief. Place: Signature______________________ (Deponent) Date: Note: Attention is also drawn to provisions of section 449 which provide for punishment for false evidence. FORM No. STK - 5
-PUBLIC NOTICE Pursuant to sub-section (1) and sub-section (4) of section 248 of the Companies Act, 2013 and rule 7 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016
-GOVERNMENT OF INDIA
-MINISTRY OF CORPORATE AFFAIRS Office of the Registrar Of Companies (Address of RoC) Public Notice No.--------------- Date:------------Reference: In the matter of striking off of companies under section 248 (1) of the Companies Act, 2013, of M/s._____________, M/s. ___________, M/s_______
-1. Notice is hereby given that the Registrar of Companies has a reasonable cause to believe that -
-(i) The following companies have not commenced business within one year of their incorporation. M/s__________________________ (indicate names of companies) M/s__________________________
-(ii) The following companies have not been carrying on any business or operation for a period of two immediately preceding financial years and have not made any application within such period for obtaining the status of dormant company under section 455. M/s. _____________________________ M/s. _____________________________ (indicate name of companies) And, therefore, proposes to remove/strike off the names of the above mentioned companies from the register of companies and dissolve them unless a cause is shown to the contrary, within thirty days from the date of this notice.
-2. Any person objecting to the proposed removal/striking off of name of the companies from the register of companies may send his/her objection to the office address mentioned hereabove within thirty days from the date of publication of this notice. Registrar of Companies FORM No. STK – 6
-PUBLIC NOTICE Pursuant to sub-section (2) and sub-section (4) of section 248 of the Companies Act, 2013 and rule 7 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016
-GOVERNMENT OF INDIA
-MINISTRY OF CORPORATE AFFAIRS Office of the Registrar Of Companies (Address of RoC) Public Notice No.--------------- Date:------------Reference: In the matter of striking off or removal of names of companies under section 248 (2) of the Companies Act, 2013 in respect of:
-1. M/s._____________,
-2. M/s. _____________,
-3. M/s______________ Notice is hereby given that the Registrar of Companies had received applications from the above mentioned companies under section 248(2) of the Companies Act, 2013 for removal of its/their name (s) from the register of companies either on the ground that they have failed to commence business within one year of their incorporation or on the ground that the company (ies) is/are not carrying on any business or operation for a period of two immediately preceding financial years and has/have not made any application (s) within such period for obtaining the status of a dormant company under section 455 of the Companies Act, 2013 or the company(ies) have obtained the status of dormant company, but it/they do not wish to continue its/their registration as companies and have, therefore, requested for removal/strike off of its/their names from the register of companies.
-(2) Accordingly, the Registrar of Companies proposes to remove or strike off the names of the above mentioned companies from the Register of Companies.
-(3) Any person objecting to the proposed removal or striking off of name of the companies from the register of companies may send his or her objection to the office address mentioned here above within thirty days from the date of publication of this notice. Registrar of Companies FORM No. STK - 7
-NOTICE OF STRIKING OFF AND DISSOLUTION Pursuant to sub-section (5) of section 248 of the Companies Act, 2013 and rule 9 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016
-GOVERNMENT OF INDIA
-MINISTRY OF CORPORATE AFFAIRS Office of the Registrar Of Companies (Address of RoC) Dated:------------Reference: In the matter of Companies Act, 2013 and of M/s -------------------------------------------,
-CIN ----------------This is with respect to this Office’s Notice No. _______ dated _______ application (Form STK 2) dated ------------- vide SRN ……………………... and notice in form STK 5 issued on dated ____________. Notice is hereby published that pursuant to sub-section (5) of Section 248 of the Companies Act, 2013 the name of M/s----------------------- has this day of ………………….. been struck off the register of companies and the said Company is dissolved. Registrar of Companies Registrar of Companies/Additional Registrar of Companies/Joint Registrar of Companies/Deputy Registrar of Companies/Assistant Registrar of Companies Mailing Address of the company as per record available in Registrar of Companies office: M/s ------------------------------------F. No. 1/28/2013-CL.V AMARDEEP SINGH BHATIA, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 248]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 455]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 

@@ -43,6 +43,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Explanation 1.—"Calcutta" shall mean the town of Calcutta as defined in section 3 of the Calcutta Police Act, 1866. Ben. Act IV
 Explanation LL—For the removal of doubt, it is hereby declared that for the purposes of this Act, the District Magistrate, South 24-Parganas, or the Additional District Magistrate, South 24-Parganas, authorised by the District Magistrate, South 24-Parganas, under clause (b) of this section, shall have jurisdiction over Calcutta.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
+
 ## Provision 6
 
 6. Procedure of issue of certificate.—A certificate under this Act may be issued on application by the person requiring the certificate under this Act in such form and manner, and upon production of such evidence, as may be prescribed. 380 XXXVIII of 1994.1 (Sections 7-9.)

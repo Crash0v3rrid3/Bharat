@@ -44,10 +44,6 @@ Provided that if such Chairperson or member is also a member of the State Legisl
 CHAPTER-II
 ESTABLISHMENT OF LOKAYUKTA
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 3]]
-
 ## Provision 3
 
 3. Establishment of Lokayukta.—(1) After the commencement of this Act, the Government shall, by notification, establish, for the purpose of this Act, a body called the Lokayukta for the State of Odisha.
@@ -173,10 +169,6 @@ Provided that no action under this section shall be taken in case of a person se
 (4) No matter in respect of which a complaint has been made to the Lokayukta under this Act shall be referred for inquiry under the Commissions of Inquiry Act, 1952.
 Explanation.— For the removal of doubts, it is hereby declared that a complaint under this Act shall only relate to a period during which the public servant was holding or serving in that capacity.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 15
 
 15. Matters pending before any court or committee or 49 of authority for inquiry 1988. not to be affected.—In case any matter or proceeding related to allegation of corruption under the Prevention of Corruption Act, 1988 has been pending before any Court or Committee of the Legislative Assembly of the State or before any other authority prior to commencement of this Act or prior to commencement of any inquiry after the commencement of this Act, such matter or proceeding shall be continued before such court, committee or authority, except the matter pending before the Lokpal under the Odisha Lokpal and Lokayuktas Act, 1995 which shall be disposed of by the Lokayukta.
@@ -280,10 +272,6 @@ Provided that where any document is required to be returned, the Lokayukta or th
 Provided that such commission, in case of a witness, shall be issued only where the witness, in the opinion of the Lokayukta, is not in a position to attend the proceeding before the Lokayukta; and
 (vi) such other matters as may be prescribed.
 (2) Any proceeding before the Lokayukta shall be deemed to be a judicial proceeding within the meaning of section 193 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 28
 
@@ -434,10 +422,6 @@ OFFENCES AND PENALTIES
 (6) Nothing contained in this section shall apply in case of complaints made in good faith.
 Explanation.—For the purpose of this sub-section, the expression "good faith" means any act believed or done by a person in good faith with due care, caution and sense of responsibility or by mistake of fact believing himself justified by law under section 79 of the Indian Penal Code,1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 47
 
 47. False complaint made by society or association of persons or trust.—(1) Where any offence under sub-section (1) of section 46 has been committed by any society or association of persons or trust (whether registered or not), every person who, at the time the offence was committed, was directly in charge of, and was responsible to, the society or association of persons or trust, for the conduct of the business or affairs or activities of the society or association of persons or trust as well as such society or association of persons or trust shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
@@ -461,10 +445,6 @@ MISCELLANEOUS
 ## Provision 51
 
 51. Members, officers and employees of Lokayukta to be public servants. 45 of 1860.—The Chairperson, Members, officers and other employees of the Lokayukta shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code,1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 52
 

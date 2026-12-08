@@ -87,10 +87,6 @@ PAYMENT OF AMOUNTS
 (5) For the removal of doubts, it is hereby declared that the liabilities of the Company in relation to the textile undertakings which have vested in the Central Government under section 3 shall be discharged from the amount referred to in section 8 and also from the amounts determined under sub-sections (1), (2) and (3), in accordance with the rights and interests of the creditors of the Company.
 CHAPTER IV MANAGEMENT, ETC., OF THE TEXTILE UNDERTAKINGS
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 18AA]]
-
 ## Provision 10
 
 10. Management, etc., of the textile undertakings.—The National Textile Corporation or any person which that Corporation may, by order in writing, specify, shall be entitled to exercise the powers of general superintendence, direction, control and management of the affairs and business of a textile undertaking, the right, title and interest of the Company in relation to which have vested in that Corporation under sub-section (2) of section 3, and do all such things as the Company is authorised to exercise and do.
@@ -141,10 +137,6 @@ COMMISSIONER OF PAYMENTS
 (2) The National Textile Corporation may make a claim to the Commissioner with regard to every payment made by it as the authorised person in relation to a textile undertaking after the appointed day but before the date on which the Ordinance was promulgated for discharging any liability of the Company in relation to any period prior to the appointed day, and every such claim shall have priority, in accordance with the priorities attaching, under this Act, to the matter in relation to which such liability has been discharged by the authorised person.
 (3) Save as otherwise provided in this Act, the liabilities in relation to a textile undertaking in respect of any period prior to the appointed day which have not been discharged by the authorised person shall be the liabilities of the Company.
 Explanation.—For the purposes of this section, “authorised person” means the person authorised to take over the management of any textile undertaking in pursuance of the order of the Government of India in the late Ministry of Industrial Development No. S.O. 265(E), dated the 13th April, 1978, issued under clause (a) of sub-section (1) of section 18AA of the Industries (Development and Regulation) Act, 1951 (65 of 1951).
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 18AA]]
 
 ## Provision 18
 

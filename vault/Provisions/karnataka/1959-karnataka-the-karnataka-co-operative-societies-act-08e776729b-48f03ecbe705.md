@@ -34,6 +34,9 @@ Provided that nothing in this clause shall apply to admission of individuals as 
 (k) ‘Tribunal’ means the tribunal constituted under the Karnataka Appellate Tribunal Act, 1976 (Karnataka Act 10 of 1976
 (l) references to any enactment or provision of law not in force in any Area of the State of Karnataka shall be construed as references to the corresponding enactment or provision of law, if any, in force in that Area.
 CHAPTER IA AUTHORITIES AND APPELLATE TRIBUNAL.
+
+## Provision 2A
+
 2A. Registrar, Additional Registrars, Joint Registrars, Deputy Registrars,State Representatives and Assistant Registrars.- (1) The State Government may appoint a person to be the Registrar of Co-operative Societies for the State.
 (2) The State Government may appoint as many Additional Registrars of Co-operative Societies, Joint Registrars of Co-operative Societies, Deputy Registrars of Co-operative Societies,State Representatives, and Assistant Registrars of Co-operative Societies either as officiating or otherwise as it thinks fit for the purpose of assisting the Registrar.
 (3) The State Government may appoint such other officers with such designations as it deems fit to assist the Registrar.
@@ -46,6 +49,9 @@ Provided that the power vested in the State Government and the Registrar under t
 (ii) to appear, represent, act and plead;
 (iii) to receive notices and other processes; and
 (iv) to do all other acts connected with such proceedings, on behalf of the State Government or any officer appointed under this Act.
+
+## Provision 2AA
+
 2AA. Director of Co-operative Audit, Additional Director of Co-operative Audit, Joint Directors of Co-operative Audit, Deputy Directors of Co-operative Audit and Assistant Directors of Co-operative Audit.- (1) The State Government may appoint a person to be the Director of Co-operative Audit of Co-operative Societies for the State
 (2) The State Government may appoint an Additional Director of Co-operative Audit of co-operative societies and as many Joint Directors of Co-operative Audit, Deputy Directors of Co-operative Audit and Assistant Directors of Co-operative Audit, of co-operative societies, as it thinks fit for the purpose of assisting the Director of Co-operative Audit.
 (3) The State Government may appoint such other officers with such designations as it deems fit to assist the Director of Co-operative Audit.
@@ -56,11 +62,20 @@ Provided that the power vested in the State Government and the Director of Co-op
 2B. x x x
 CHAPTER II REGISTRATION OF CO-OPERATIVE SOCIETIES.
 3. x x x1
+
+## Provision 4
+
 4. Societies which may be registered.- Subject to the provisions of this Act, a co-operative society which has as its objects the promotion of the economic interests or general welfare of its members, or of the public, in accordance with co-operative principles, or a co-operative society established with the object of facilitating the operations of such a society, may be registered under this Act:
 Provided that no co-operative society shall be registered if it is likely to be economically unsound, or the registration of which may have an adverse effect on development of the co-operative movement.
+
+## Provision 5
+
 5. Registration with limited or unlimited liability.- (1) A co-operative society may be registered with or without limited liability:
 Provided that the liability of a co-operative society of which any member is a co-operative society, shall be limited.
 (2) The word ‘limited’ or its equivalent in any Indian language shall be the last word in the name of a co-operative society registered under this Act with limited liability.
+
+## Provision 6
+
 6. Application for registration of co-operative societies.- (1) An application for the registration of a co-operative society shall be made to the Registrar in such form and after complying with such formalities as may be prescribed; and the applicants shall furnish to him all such information about the society as he may require.
 (2) Every such application shall conform to the following requirements, namely:—
 (a) the application shall be accompanied by five copies of the proposed bye-laws of the co-operative society;
@@ -71,11 +86,6 @@ Explanation.—For the purpose of this clause family in relation to a person mea
 (e) the application shall be signed by every one of the applicants who is an individual and by a person duly authorized on behalf of any co-operative society which is an applicant.
 (f) the application shall be accompanied by such fee as may be prescribed and different fees may be prescribed for different class or classes of co-operative societies.
 (g) in the case of the co-operative which intends to convert itself into a Co-operative Society under this Act, the application shall be accompanied by a resolution of the general meeting of such Co-operative approving such conversion
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
 
 ## Provision 7
 
@@ -88,11 +98,23 @@ Explanation.—For the purpose of this clause family in relation to a person mea
 (2) If the Registrar is unable to dispose of such application within the period specified in sub-section (1), the society and the bye-laws shall be deemed to have been registered.
 (3) Where the Registrar refuses to register a proposed co-operative society, he shall forthwith communicate his decision, with the reasons therefor, to the person making the application and if there be more than one to the person who has signed first in the application.
 (4) The Registrar shall maintain a register of all co-operative societies registered or deemed to be registered under this Act.
+
+## Provision 8
+
 8. Registration certificate.- Where a co-operative society is registered or is deemed to be registered under this Act, the Registrar shall issue a Certificate of Registration signed by him, which shall be conclusive evidence that the co-operative society therein mentioned is a co-operative society duly registered or is deemed to be registered under this Act.
+
+## Provision 9
+
 9. Co-operative societies to be bodies corporate.- The registration of a co-operative society shall render it a body corporate by the name under which it is registered having perpetual succession and a common seal, and with power to hold property, enter into contracts, institute and defend suits and other legal proceedings and to do all things necessary for the purposes for which it was constituted.
+
+## Provision 10
+
 10. Change of name of co-operative society.- (1) A co-operative society may, by an amendment of its bye-laws, change its name.
 (2) Where a co-operative society changes its name, the Registrar shall enter the new name on the register of co-operative societies in the place of the former name and shall amend the certificate of registration accordingly.
 (3) The change of name of a co-operative society shall not affect any rights or obligations of the co-operative society, or render defective any legal proceedings by or against it; and any legal proceedings which might have been continued or commenced by or against the society by its former name may be continued or commenced by its new name.
+
+## Provision 11
+
 11. Change of liability.- (1) Subject to the provisions of this Act and the rules, a co-operative society may, by an amendment of its bye-laws, change the form or extent of its liability.
 (2) When a co-operative society has passed a resolution to change the form or extent of its liability, it shall give notice thereof in writing to all its members and creditors and notwithstanding any bye-law or contract to the contrary, any member or creditor shall, during a period of one month from the date of service of the notice upon him, have the option of withdrawing his shares, deposits or loans, as the case may be.
 (3) Any member or creditor who does not exercise his option within the period specified in sub-section (2) shall be deemed to have assented to the change.
@@ -113,6 +135,9 @@ Provided that every cooperative society shall make amendments to its bye-laws in
 (4) Where the Registrar refuses to register an amendment of the bye-laws of a co-operative society, he shall communicate the order of refusal, together with the reasons therefor, to the society.
 (5) If it appears to the Registrar that any amendment of the bye-laws of a Co-operative Society is necessary or desirable in the interest of such society or to give effect to the provisions of the Act made thereunder, the Registrar may, by order, may direct the Co-operative Society, to make the amendment proposed by him in such manner as may be prescribed and within such time as he may specify.
 (6) If such amendment is not made by the Co-operative Society within time specified in the said order, notwithstanding anything contained in the Act, the Registrar may, aftergiving the Co-operative Society an opportunity of being heard, register the said amendment and forward a copy thereof to the Co-operative Society along with a certificate signed by him which shall be conclusive evidence that the amendment has been duly registered.
+
+## Provision 13
+
 13. When amendments of bye-laws come into force.- Subject to any appellate order under section 106, an amendment of the bye-laws of a co-operative society shall unless it is expressed to come into operation on a particular day, come into force on the day on which it is registered.
 
 ## Provision 14
@@ -130,20 +155,25 @@ Provided that in the case of a co-operative bank, the Registrar shall not approv
 (b) all claims of members and creditors who exercise the option referred to in sub-section (4) within the period specified therein, have been met in full.
 (7) Where a resolution passed by a co-operative society under this section involves the transfer of any assets and liabilities, the resolution shall, notwithstanding anything contained in any law for the time being in force, be a sufficient conveyance to vest the assets and liabilities in the transferee without any further assurance.
 14A. XXX
+
+## Provision 14B
+
 14B. Registrar to prepare scheme for amalgamation of co-operative banks in certain areas.- (1) Where an order of moratorium has been made by the Central Government under sub-section (2) of section 45 of the Banking Regulation Act, 1949 (Central Act 10 of 1949) in respect of a co-operative bank, the Registrar may, during the period of moratorium, prepare a scheme,—
 (i) for the re-organization of the co-operative bank; or
 (ii) for the amalgamation of the co-operative bank with any other co-operative bank.
 (2) No such scheme shall be given effect to unless it has been sanctioned by the Reserve Bank.
+
+## Provision 14C
+
 14C. Liability of co-operative bank to the Deposit Insurance Corporation.- Notwithstanding anything contained in section 14 or other provision of this Act, where a co-operative bank being an insured bank within the meaning of the Deposit Insurance Corporation Act, 1961 (Central Act 47 of 1961) is amalgamated or re-organized and the Deposit Insurance Corporation has become liable to pay to the depositors of the insured bank under sub-section (2) of section 16 of that Act, the bank with which such insured bank is amalgamated or the new co-operative bank formed after such amalgamation or, as the case may be, the insured bank or transferee bank shall be under an obligation to repay the Deposit Insurance Corporation in the circumstances, to the extent and in the manner referred to in section 21 of the Deposit Insurance Corporation Act, 1961.
+
+## Provision 15
+
 15. Cancellation of registration certificates of co-operative societies in certain cases.- (1) Where the whole of the assets and liabilities of a co-operative society are transferred to another co-operative society in accordance with the provisions of section 14, or section 14A the registration of the first mentioned co-operative society shall stand cancelled and that society shall be deemed to have been dissolved and shall cease to exist as a corporate body.
 (2) Where two or more co-operative societies are amalgamated into a new co-operative society in accordance with the provisions of section 14, or section 14A the registration of each of the amalgamating societies shall stand cancelled on the registration of the new society and each such society shall be deemed to have been dissolved and shall cease to exist as a corporate body.
 (3) Where a co-operative society is divided into two or more co-operative societies in accordance with the provisions of section 14, or section 14A the registration of that society shall stand cancelled on the registration of the new societies, and that society shall be deemed to have been dissolved and shall cease to exist as a corporate body.
 CHAPTER III
 MEMBERS OF CO-OPERATIVE SOCIETIES AND THEIR RIGHTS AND LIABILITIES.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 45]]
 
 ## Provision 16
 
@@ -191,6 +221,9 @@ Explanation.—In this sub-section “banking company” shall have the same mea
 (2) A nominal member shall not be entitled to any share in any form whatsoever in the assets or profits of the society and a nominal member who is an individual shall not also be entitled to become an office bearer of the society.
 (3) An associate member may hold shares but shall not be entitled to become an office bearer of the society.
 (4) Save as provided in this section, a nominal or associate member shall have such privileges and rights of a member and be subject to such liabilities of a member, as may be specified in the bye-laws of the society.
+
+## Provision 18A
+
 18A. Cessation of membership.- A person shall cease to be a member of a co-operative society,-
 (a) in the case of an individual, on his or her,-
 (i) death;
@@ -204,7 +237,13 @@ Explanation.—In this sub-section “banking company” shall have the same mea
 (ii) the Co-operative Society which nominated him as a representative, withdraws his nomination; or
 (iii) the board of the Co-operative Society of which he is a member has been removed under section 30, or a special officer appointed under section 31; and
 (iv) the Co-operative Society of which he is the representative has been liquidated.
+
+## Provision 19
+
 19. Member not to exercise rights till due payment made.- Save as otherwise provided in sub-section (8) of section 16, no member of a co-operative society shall exercise the rights of a member unless he has made such payment to the society in respect of membership or has acquired such interest in the society, as may be specified in the bye-laws. 19A- Access to information.- Every member of a cooperative society shall have access to the books, information and accounts of the cooperative society kept in regular transaction of its business with such member
+
+## Provision 20
+
 20. Votes of members.- (1) No member, no representative or no delegate of a society shall have more than one vote in the general meeting or in the election of the members of the *board* of the co-operative society. XXX
 (2) The following shall not have the right to vote at a general meeting or an election of the members of the *board* of the co-operative society in which they are members, namely:—
 (a) a nominal or associate member; (a-i) an individual member who is a defaulter; (a-ii) members admitted as per clauses (d), (e), (f) and (g) of sub-section (1) of section 16, who are defaulters; (a-iii) a person who has become member of a society not later than twelve months prior to the date of such meeting or election
@@ -221,6 +260,9 @@ Provided that in case of members in sub-clauses (a-iv) and (a-v), such members s
 (c) x x x
 Explanation.—A member shall be deemed to be a defaulter if he has failed to pay the arrears of any kind due by him to the society as borrower, or has failed to pay any other amount due by him to the society at least fifteen days before the date of the general meeting or the date of election of the members of the *board* after a notice of not less than thirty days in this behalf has been issued to him.
 (3) An Agricultural Credit Society which is a member of the concerned District Central Co-operative Bank, but has been permitted by the Registrar to raise loan from another financing agency for the purpose of financing its members shall not have a right to vote at a meeting of such District Central Co-operative Bank.
+
+## Provision 21
+
 21. Manner of exercising vote.- (1) Every member, every representative, every delegate and every nominee shall exercise his vote in person and not by proxy at a general meeting or an election of the members of the *board* of a cooperative society
 Explanation: For the purposes of section 20 and this section and wherever else it occurs, the word ‘delegate’ means a member of a cooperative society to represent that society in other cooperative societies.
 (2) Notwithstanding anything contained in sub-section (1),—
@@ -229,12 +271,18 @@ Provided that where a new *board* has been elected to a cooperative society, suc
 (b) where the Life Insurance Corporation of India, the State Warehousing Corporation or such other institutions approved by the State Government or a market *board* or a local authority or a firm, or a self-help group a company or any other body corporate constituted under any law for the time being in force is a member of a co-operative society, a person nominated by such institution, market *board* or local authority or a firm, or a self-help group a company or any other body corporate constituted under any law for the time being in force, may vote on its behalf in the general meeting or the election of the members of the *board* of the society;
 (3) A member once nominated by the board of a Co-operative Society under clause (a) of sub-section (2) to vote on its behalf in any meeting of any other Co-operative Society shall not be changed except by a resolution passed with substantial reasons in a board meeting by a two third majority of the members present and voting in such meeting.However a Co-operative Society shall not nominate or appoint any member of the board to vote on behalf of it in more than two co-operative societies.
 22. x x x
+
+## Provision 23
+
 23. Restrictions on transfers of shares or interest.- (1) x x x
 1. Omitted by Act 25 of 1998 w.e.f. 15.08.1998.
 (2) No transfer by a member of his share or interest in a co-operative society shall be valid unless,—
 (a) the member has held such share or interest for not less than one year;
 (b) the transfer is made to a member of the society; and
 (c) the transfer is approved by the *board* of the society.
+
+## Provision 23A
+
 23A. Refund of value of share.- (1) If an individual member of a co-operative society, the principal object of which is to advance agricultural loans is not indebted to such society, then, the value of all except one of the shares held by him shall, on his application, be refunded to him.
 (2) If the amount of debt due by such member to the co-operative society is equal to or less than the value of all except one share held by him in such society, then, on the application of such member, the value of such number of shares as are required to discharge the amount of debt may be adjusted in full discharge of such debt and the value of the remaining share, except one, shall be refunded to him thereupon the share certificates relating thereto shall be cancelled.
 
@@ -250,20 +298,32 @@ Provided further that nothing in this sub-section shall prevent a minor or a per
 (2) Notwithstanding anything contained in sub-section (1), any such nominee, heir or legal representative, as the case may be, may require the society to pay to him the value of the share or interest of the deceased member ascertained in accordance with the rules.
 (3) A co-operative society may pay all other moneys due to the deceased member from the society to such nominee, heir or legal representative, as the case may be.
 (4) All transfers and payments made by a co-operative society in accordance with the provisions of this section shall be valid and effective against any demand made upon the society by any other person.
+
+## Provision 25
+
 25. Liability of past member and estate of deceased member.- (1) Subject to the provisions of sub-section (2), the liability of a past member or of the estate of a deceased member of a co-operative society for the debts of the society as they existed,—
 (a) in the case of a past member, on the date on which he ceased to be a member; and
 (b) in the case of a deceased member, on the date of his death, shall continue for a period of two years from such date.
 (2) Where a co-operative society is ordered to be wound up under section 72, the liability of a past member or of the estate of a deceased member who ceased to be a member or died within two years immediately preceding the date of the order of winding up, shall continue until the entire liquidation proceedings are completed, but such liability shall extend only to the debts of the society as they existed on the date of his ceasing to be a member or death, as the case may be.
 CHAPTER IV MANAGEMENT OF CO-OPERATIVE SOCIETIES.
+
+## Provision 26
+
 26. Final authority in a co-operative society.- (1) Subject to the provisions of this Act, the rules and the bye-laws, the final authority of a co-operative society shall vest in the general body of members:
 Provided that nothing contained in this sub-section shall affect the exercise by a *board* or any office bearer of a registered co-operative society of any power conferred on such *board* or such office bearer by this Act or the rules or the bye-laws.
 (2) Notwithstanding anything contained in sub-section (1),—
 (a) where the area of operation of a co-operative society is not less than the area that may be prescribed; or
 (b) where a co-operative society consists of not less than the number of members that may be prescribed, the general body of a cooperative society may amend its byelaws providing for the constitution of a smaller body consisting of such number of the members of the co-operative society as may be prescribed, elected in accordance with the rules (hereinafter referred to as the representative general body) to exercise all or any of the powers of the general body as may be specified in the bye-laws and any reference, by whatever form or words in this Act to the general body or a meeting thereof shall have effect as if such reference were a reference to the representative general body or a meeting thereof, as the case may be.
 (3)- The amendments of the bye-laws made under sub-section (2) shall be sent to the Registrar for approval under section 12.
+
+## Provision 26A
+
 26A. Partnership of Co-operative Societies.- (1) Any two or more co-operative socieities may, by resolution, passed by three-fourth majority of the members present and after voting at a general meeting of each of such co-operative societies, may enter into partnership to carry out any one or more specific business. xxx A written notice of the date of general meeting shall be given to each member before ten clear days of such meeting.
 Provided that no such partnership shall be entered into without prior permission of the Registrar in the case of an assisted society and of the Reserve Bank of India in the case of a Co-operative Bank
 (2) Nothing in the Indian Partnership Act, 1932 (Central Act 9 of 1932) shall apply to such partnership.
+
+## Provision 26B
+
 26B. Collaboration by Co-operative Societies.- (1) Any co-operative society or co-operative societies may enter into collaboration with any Government undertaking or any other undertaking approved by the State Government to carry out any one or more specified business provided in the bye-laws of such society or societies including industrial investment, financial aid or marketing and management expertise. xxx
 Provided that no such partnership shall be entered into without prior permission of the Registrar in the case of an assisted society and of the Reserve Bank of India in the case of a Co-operative Bank2
 (2) Before approving such schemes of collaboration under sub-section
@@ -301,6 +361,9 @@ Provided that the quorum for a representative general meeting shall not be less 
 (a) by attending three out of the last five annual general meetings;
 (b) by utilizing every year such minimum services or facilities offered by the society as may be specified in the byelaws.
 Provided that if a member fails to utilize the minimum services or fails to attend the minimum meetings, he shall lose his right to vote, for a period of three years.
+
+## Provision 27B
+
 27B. Returns to be filed with the Registrar.- The board of every cooperative society shall file the following returns, within six months of the close of every cooperative year with the Registrar,-
 (a) annual report of activities of the society;
 (b) audited statements of accounts;
@@ -309,8 +372,14 @@ Provided that if a member fails to utilize the minimum services or fails to atte
 (e) declaration regarding the date of holding of the general body meeting and conduct of elections when due;
 (f) misappropriation or embezzlement of funds, if any, and action taken against the persons responsible for the same including the civil, criminal and disciplinary actions; and
 (g) any other information required by the Registrar in pursuance of any of the provisions of the Act,
+
+## Provision 28
+
 28. Special general meeting.- (1) The *board* of a co-operative society may, at any time, call a special general meeting of the society and shall call such meeting within one month after the receipt of a requisition in writing from the Registrar or from XXX one fifth of the total number of members XXX to transact a specified business.
 (2) If a special general meeting of a co-operative society is not called in accordance with the requisition referred to in sub-section (1), the Registrar or any person authorized by him in this behalf, shall have the power to call such meeting and that meeting shall be deemed to be a meeting called by the *board* and shall have power to transact all business which can be transacted at the annual general meeting under the bye-laws of the society and such other business as is specially mentioned in the requisition made by the Registrar.
+
+## Provision 28A
+
 28A. Management of co-operative societies vest in the *board*.- (1) The management of a co-operative society shall vest in a *board* constituted in accordance with this Act, the rules and the bye-laws of such society. The *board* shall exercise such powers, discharge such duties and perform such functions as may be conferred or imposed upon it by this Act, the rules and the bye-laws.
 (2) The *board* of a co-operative society shall consist of not less than eleven but not exceeding the number of members specified below excluding XXX the Chief Executive, namely:—
 (i) in case of a primary society and a secondary society whose area of operation extends to,-
@@ -347,6 +416,9 @@ Provided that the person so nominated as a member of a cooperative society shall
 (5) If the new *board* is not constituted under section 29A, on the date of expiry of the term of office of the *board* or if the elections are not held within the time limits specified in Section 39A, the Registrar or any other officer within whose jurisdiction the society is situated, and who is authorized by the Registrar, shall be deemed to have assumed charge as Administrator and he shall, for all purposes function as such *board* of management. The Administrator shall, subject to the control of the Registrar, exercise all the powers and perform all the functions of the *board* of the co-operative society or any office bearer of the co-operative society and take all such actions as may be required, in the interest of the co-operative society.
 Provided that the Registrar shall appoint an administrator to a Co-operative Society or each of the co-operative Societies formed after amalgamation or reorganization or division in accordance with section 14 for a period of three months and the administrator so appointed shall arrange for holding elections to a *board* of such Co-operative Society or Societies as the case may be
 (6) The members of the *board* shall elect from among themselves the office bearers of the co-operative society. The election of the office bearers shall be by secret ballot.
+
+## Provision 28B
+
 28B. *board* to arrange for election.- (1) The election of a board, be conducted before the expiry of the term of the board.
 (2) The members of the *board* who have failed to make arrangements for election within the time limit specified in section 39A, shall be deemed to have vacated their office on the last day of the time limit so specified and such members shall not be eligible for election as members of the *board* for a period of five years from the date of expiry of their term.
 (3) The Administrator who shall assume charge under sub-section (5) of section 28A, shall, as early as possible but within a period of six months arrange for the constitution of a new *board* of the society in accordance with the Act, rules and the bye-laws.
@@ -372,14 +444,23 @@ Provided that the Administrator so appointed shall not continue for a period bey
 (r) to convene annual general meeting in time and special general meetings whenever necessary and on requisition;
 (s) to frame regulations necessary for the proper and effective functioning of the society;
 (t) to take such other measures or to do such other acts as may be required under this Act, the rules or as may be specified in the byelaws or as may be delegated by the general body.
+
+## Provision 28D
+
 28D. Foreign tours by members, directors, office-bearers and employees of a cooperative societies.- The Members, directors, office-bearers and the employees of a Co-operative Society shall not undertake foreign tours at the expense of the Co-operative Society without prior approval of the Government.
 29. XXX
+
+## Provision 29A
+
 29A. Commencement of term of office.- (1) The term of office of the members of the *board* shall commence on the date on which the majority of the elected members of the *board* assume office or the term of the out going *board* expires, whichever is later.
 (2) Notwithstanding anything contained in this Act or the rules or the bye-laws of a co-operative society, the *board* shall be deemed to be duly constituted when the majority of the elected members of the *board* are available to function as members of the *board* after the x x x election.
 (3) The *board* deemed to be constituted under sub-section (2) shall be competent to exercise all the powers and perform all the functions of the *board* of the co-operative society.
 (4) x x x
 (5) x x x
 (6) x x x
+
+## Provision 29B
+
 29B. Resignation of member of a board or office-bearer of a Co-operative Society.- A member of the board of a Co-operative Society or an office-bearer of a Co-operative Society, may resign his membership of the board or as an office-bearer of a society, as the case may be, in writing under his hand addressed to the Chief Executive and it shall become vacant on the expiry of fifteen days from the date of such communication unless within the said period of fifteen days such member of the board or office bearer withdraws such resignation in writing under his hand and addressed to the Chief Executive. The Chief Executive shall place the letter of resignation before the meeting of the board convened next after the communication of such letter. If the member who has resigned, is a nominated member of the society, the chief executive shall inform the nominating society immediately on receipt of the resignation letter.
 
 ## Provision 29C
@@ -429,6 +510,13 @@ Provided that no order shall be made under this sub-section unless a reasonable 
 (10) No director of a cooperative society shall be eligible for being elected or appointed or continued as a delegate of another society, if he suffers from any disqualification mentioned in sub-section (1). The provisions of sub-section (8) shall, mutatis-mutandis, apply.
 (11) No member of a cooperative society shall be eligible for being elected or appointed or continued as a representative, if he suffers from any disqualification mentioned in sub-section (1) other than clauses (m) and (n) thereof. The provisions of sub-section (8) shall, mutatis-mutandis, apply
 29D. x x x
+
+**Citation candidates**
+
+- [[Provisions/karnataka/1959-karnataka-the-karnataka-co-operative-societies-act-08e776729b-48f03ecbe705#Provision 39K]]
+
+## Provision 29E
+
 29E. Filling up of casual vacancy in the office of members of the *board*.- Any vacancy in the office of members of the *board* of a co-operative society by reason of death, resignation, removal or otherwise, shall be filled up in such manner as may be specified in the bye-laws of such society.
 Provided that the cooperative election commission shall conduct the election to fill up any vacancy in the office of the director of the board if the remaining term of office of the board is more than half of its original term.
 Provided further that the board may fill up a casual vacancy on the board by nomination out of the same class of members in respect of which the casual vacancy has arisen, if the remaining term of office of the board is less than half of its original term
@@ -443,6 +531,9 @@ Provided also that, if the board fails to fill up such casual vacancy within thr
 (6)
 (7)
 (8) XXX
+
+## Provision 29G
+
 29G. Appointment of Chief Executive.- (1) For every co-operative society there shall be a Chief Executive who shall XXX be appointed and be removable by the society:
 Provided that,— Subject to such rules as may be prescribed, in case of an assisted society other than a society in co-operative credit structure the Government or the Registrar shall have power to appoint and remove the Chief Executives; and
 Provided further that a society in co-operative credit structure shall have the option of getting the chief executive appointed by requesting the Government or the Registrar, as the case may be.
@@ -492,9 +583,15 @@ Provided that no member of the board, removed shall, be eligible for being elect
 (i) if he is appointed on full time basis, his pay and other allowances shall be borne by the cooperative society. The service rules applicable to him in the department or organization shall continue to govern his service as administrator of the society;
 (ii) if he is appointed as administrator in addition to his regular post, he shall be paid remuneration at the rate of ten percent of his basic pay out of the funds of the cooperative society. The service rules applicable to him in the department or organization shall continue to govern his service as administrator of the society
 30B. XXX
+
+## Provision 30B
+
 30B. Powers to give direction in public interest.- (1) Where the State Government is satisfied that in public interest and for the purposes of securing proper implementation of co-operative and other development programmes approved or undertaken by the State Government or for specially safeguarding the interest of the members belonging to the Scheduled Castes, Scheduled Tribes and other Backward Classes and ensuring reservation to persons belonging to such Castes, Tribes or Classes in the services under the Co-operative Societies, it is necessary to issue directions to any class of Co-operative Societies generally or to any Co-operative Society or Co-operative Societies in particular, it may issue directions from time to time and all such Co-opertaive Socities or the Co-operative Society concerned shall be bound to comply with such directions.
 (2) The State Government may modify or cancel any directions issued under sub-section (1) and in modifying or cancelling such directions may impose such conditions as it mat deem fit.
 (3) The State Government may by notification, delegate its powers under this section to the Registrar subject to such restrictions and conditions as may be specified in the notification.
+
+## Provision 31
+
 31. Appointment of Special Officer by the Registrar.- (1) Where the Registrar is of the opinion that a co-operative society is not functioning in accordance with the provisions of the Act, rules or bye-laws on account of the number of members of the *board* falling short of the required number to form a quorum due to disqualification, resignation or death or removal of a member XXX the Registrar may, notwithstanding anything contained in this Act, rules or bye-laws, by order appoint a Special Officer for such co-operative society, for such period not exceeding six months. The Registrar may XXX for the reasons to be recorded in writing extend the period of such appointment for a further period of six months at a time and in any case such extension shall not exceed one year in the aggregate
 (2) Before making an order under sub-section (1), it shall not be necessary for the Registrar to give any co-operative society or person likely to be affected by such order, an opportunity to state its or his objection, if any.
 (3) On the issue of the order under sub-section (1),—
@@ -503,19 +600,21 @@ Provided that no member of the board, removed shall, be eligible for being elect
 (4) The Special Officer shall, subject to the control of the Registrar, exercise and perform all the powers and functions of the *board* of the co-operative society or any office bearer of the co-operative society and take all such actions as may be required in the interest of the co-operative society.
 (5) The Special Officer shall, before the expiry of his term, arrange for constitution of a new *board* for the co-operative society in accordance with the Act, rules and its bye-laws
 Provided that the Special Officer so appointed shall not continue for a period beyond three months in respect of a society in cooperative credit structure.
+
+## Provision 31A
+
 31A. Delivery of possession of records and properties of the co-operative societies.- (1) Where a new *board* is elected or an Administrator or Special Officer is appointed by the Registrar or where the co-operative society is ordered to be wound up and a liquidator is appointed under this Act, and such new *board*, Administrator or Special Officer or Liquidator is resisted in, or prevented from obtaining possession of the books, accounts, documents, securities, cash and other properties, whether movable or immovable of the co-operative society (hereinafter in this section referred to as the records and properties of the society) by the previous *board* or superseded *board* or by the *board* of the society which has been ordered to be taken over or to be wound up, or a person who is not entitled to be in possession of the records and properties of the society, the Registrar may, on application by the new *board* or Administrator or Special Officer or Liquidator, if satisfied, authorize in the prescribed form setting forth the reasons therefore any officer subordinate to him not below the rank of a Senior Inspector of co-operative societies, to enter, search or break open any premises or place where such records and properties of the co-operative societies are kept and to seize any such records and properties of the co-operative society and to cause them to be delivered to the new *board*, Administrator or Special Officer or Liquidator.
 (2) For the purpose of the proceedings under sub-section (1), the authorization aforesaid shall be conclusive evidence that the records and properties to which it relates belong to the co-operative society.
 (3) The provisions of sections 100, 101 and 102 of the Code of Criminal Procedure, 1973 relating to searches and seizures shall mutatis mutandis apply to searches and seizures under this section.
 (4) The provision of sub-sections (1), (2) and (3) shall mutatis mutandis apply, if necessary records and properties of a co-operative society are not made available for purpose of inspection, inquiry or audit under this Act or for taking charge of office by the Chief Executive or any other employee.3
 CHAPTER V PRIVILEGES OF CO-OPERATIVE SOCIETIES.
+
+## Provision 32
+
 32. First charge of co-operative society on certain assets.- (1) Notwithstanding anything contained in any law for the time being in force, but subject to any prior claim of the Government in respect of land revenue or any money recoverable as land revenue, any debt or outstanding demand owing to a co-operative society by any member or past member or deceased member shall be a first charge upon the crops and other agricultural produce, cattle, fodder for cattle, agricultural or industrial implements or machinery, raw materials for manufacture and any finished products manufactured from such raw materials, belonging to such member, past member or forming part of the estate of the deceased member, as the case may be.
 (2) No person shall transfer any property, which is subject to a charge under sub-section (1) except with the previous permission in writing of the co-operative society which holds the charge.
 (3) Notwithstanding anything contained in any law for the time being in force, any transfer of property made in contravention of the provisions of sub-section (2) shall be void.
 (4) The charge created under sub-section (1) shall be available as against any claim of the Government arising from a loan granted under the Karnataka Land Improvement Loans Act, 1963 or the Karnataka Agriculturists Loans Act, 1963, after the grant of the loan by the society.
-
-**Citation candidates**
-
-- [[Provisions/karnataka/1959-karnataka-the-karnataka-co-operative-societies-act-08e776729b-48f03ecbe705#Provision 39K]]
 
 ## Provision 33
 
@@ -538,6 +637,9 @@ Explanation.—For the purpose of this section,—
 (2) ‘co-operative society’ shall mean a co-operative society of which majority of the members are agriculturists and which is,—
 (a) a credit society the primary object of which is to obtain credit for its members; or
 (b) any other class of society specified in this behalf by the State Government by general or special order.
+
+## Provision 34
+
 34. Deduction from salary to meet society's claim in certain cases.-
 (1) Notwithstanding anything contained in any law for the time being in force, a member of a co-operative society may execute an agreement in favour of the society providing that his employer shall be competent to deduct from the salary or wages payable to him by the employer, such amount as may be specified in the agreement, and to pay the amount so deducted to the society in satisfaction of any debt or other demand owing by the member to the society.
 Provided that the employee shall obtain prior concurrence in writing of the employer agreeing to deduct from his salary or wages such an amount as specified in such agreement.
@@ -545,15 +647,11 @@ Provided further that the liability of the employer shall be limited to the exte
 Provided also that the board of the cooperative society shall determine the amount of loan and the number of instalments to be granted to the employee in such a manner that the total of all deductions including the deduction on account of the loan instalment alongwith interest thereon shall not exceed fifty percent of the salary of the employee
 (2) On the execution of such an agreement the employer shall, if so required by the co-operative society by requisition in writing and so long as such debt or demand or any part of it remains unpaid, make the deduction in accordance with the agreement and pay the amounts so deducted to the society within fourteen days from the date of the deduction.
 (3) Nothing contained in this section shall apply to persons employed in railways as defined in Article 366 of the Constitution, mines and oil fields.
+
+## Provision 35
+
 35. Charge and set off in respect of shares or interest of members in the capital of a co-operative society.- A co-operative society shall have a charge upon the share or interest in the capital and on the deposits of a member or a past member and on any dividend, bonus or profits payable to a member or a past member in respect of any debt or outstanding demand owing to the co-operative society and may set off any sum credited or payable to a member towards payment of any such debt or outstanding demand:
 Provided that no financing bank to which a co-operative society is affiliated shall have a charge upon any sum invested in the financing bank as reserve fund by the society if the bank is not the sole creditor of the society, or be entitled to set off any such sum credited or payable to the society towards any debt due from such society.
-36. Shares or interest not liable to attachment.- Subject to the provisions of section 35 the share or interest of a member in the capital of a co-operative society shall not be liable to attachment or sale under any decree or order of a court in respect of any debt or liability incurred by such member or past member, and an official assignee or a receiver under any law relating to insolvency shall not be entitled to, or have any claim on, such share or interest.
-37. Exemption from certain taxes, duties and fees.- The State Government, if in its opinion it is necessary in public interest so to do, may, by notification in the official Gazette, and subject to such restrictions and conditions as may be specified in such notification, reduce or exempt in respect of any class of co-operative societies,—
-(a) the tax payable under the Karnataka Agricultural Income-tax Act, 1957 ( Karnataka Act 22 of 1957) for the time being in force;
-(b) the tax payable under the Karnataka Sales Tax Act, 1957 (Karnataka Act 25 of 1957);
-(c) the duties with which any instrument executed by or on behalf of a co-operative society or by an officer or member thereof and relating to the business of such society, or any class of such instruments or in respect of any award or order made under this Act, are chargeable under the Karnataka Stamp Act, 1957 ( Karnataka Act 34 of 1957) for the time being in force;
-(d) the fees payable in respect of any document under the Karnataka Court-Fees and Suits Valuation Act, 1958 ( Karnataka Act 16 of 1958) for the time being in force;
-(e) any fee payable under the Indian Registration Act, 1908 (Central Act XVI of 1908) for the time being in force.
 
 ## Provision 38
 
@@ -562,6 +660,9 @@ Provided that no financing bank to which a co-operative society is affiliated sh
 (b) any debentures issued by any such society and not creating, declaring, assigning, limiting or extinguishing any right, title or interest to or in immoveable property except in so far as it entitles the holder to the security afforded by a registered instrument whereby the society has mortgaged, conveyed or otherwise transferred the whole or part of its immoveable property or any interest therein to trustees upon trust for the benefit of the holders of such debentures, or
 (c) any endorsement upon or transfer of any other debenture issued by any such society.
 Provided that the exemption from compulsory registration of instrument shall not apply to instruments which is intended to transfer or in effect transfers the right title or interest in immovable property executed by or in favour of House Building Co-operative Societies, registered under this Act.
+
+## Provision 39
+
 39. Registration of documents executed on behalf of co-operative societies.- (1) Notwithstanding anything contained in the Indian Registration Act, 1908 (Central Act XVI of 1908), it shall not be necessary for any member of a *board*, Chief Executive or other office bearer of a co-operative society or any officer of the Department of Co-operation to appear in person or by agent at any registration office in any proceeding connected with the registration of any instrument executed by him in his official capacity on behalf of a co-operative society or to sign as provided in section 58 of that Act.
 (2) Where any instrument is so executed, the registering officer to whom such instrument is presented for registration may, if he thinks fit, refer to such member, secretary or officer for information respecting the same, and on being satisfied of the execution thereof, shall register the instrument.
 CHAPTER V-A ELECTION OF MEMBERS OF THE *BOARD*S OF CO-OPERATIVE
@@ -596,6 +697,9 @@ Provided that the cooperative election commission may start the preparatory work
 (a) inform the cooperative election authority about the expiry of its term of office at least six months before the date of expiry of such term;
 (b) furnish such books, records and information as the authority may require as per the calendar prescribed by the Cooperative Election Commission; and
 (c) provide all necessary help, assistance and cooperation for the smooth preparation of electoral rolls for and the conduct of elections.
+
+## Provision 39B
+
 39B. Cost of conducting elections.- The expenses of holding any election, including the payment of traveling allowances, dearness allowances and other remuneration, if any, to the persons appointed to exercise the powers and perform the duties in respect of the election shall be borne by the co-operative society concerned.
 
 ## Provision 39C
@@ -612,8 +716,14 @@ Explanation.—In this clause, the expression “vehicle” means any vehicle us
 (vii) the holding of any meeting at which intoxicating liquors are served;
 (viii) the issuing of any circular, placard or poster having reference to the election which does not bear the name and address of the printer and publisher thereof:
 (ix) any other practice which the State Government may by rule specify to be a corrupt practice.
+
+## Provision 39D
+
 39D. Maintenance of secrecy of voting.- (1) Every officer, clerk, agent or other person who performs any duty in connection with the recording or counting of votes at an election shall maintain and aid in maintaining the secrecy of the voting and shall not (except for some purpose authorized by or under any law) communicate to any person any information calculated to violate such secrecy.
 (2) Any person who contravenes the provisions of sub-section (1) shall on conviction, be punished with imprisonment for a term which may extend to three months or with fine or with both.
+
+## Provision 39E
+
 39E. Officers etc. at election not to act for candidates or to influence voting.- (1) No person who is a returning officer, or an assistant returning officer or a presiding or polling officer at an election or an officer or clerk appointed by the returning officer or the presiding officer to perform any duty in connection with an election shall in the conduct or the management of the election do any act (other than the giving of vote) for the furtherance of the prospects of the election of a candidate.
 (2) No such person as aforesaid, and no member of a police force, shall endeavour,—
 (a) to persuade any person to give his vote at an election; or
@@ -621,6 +731,9 @@ Explanation.—In this clause, the expression “vehicle” means any vehicle us
 (c) to dissuade any person at an election in any manner.
 (3) Any person who contravenes the provisions of sub-section (1) or sub-section (2) shall, on conviction, be punished with imprisonment for a term which may extend to six months or with fine or with both.
 (4) An offence punishable under sub-section (3) shall be cognizable.
+
+## Provision 39F
+
 39F. Prohibition of canvassing in or near polling station.- (1) No person shall, on the date or dates on which a poll is taken at any polling station commit any of the following acts within the polling station or in any public or private place within a distance of one hundred meters of the polling station, namely:—
 (a) canvassing for votes; or
 (b) soliciting the vote of any elector; or
@@ -638,14 +751,23 @@ Explanation.—In this clause, the expression “vehicle” means any vehicle us
 (2) Any person, who contravenes or willfully aids or abets the contravention of the provisions of sub-section (1) shall, on conviction, be punished with imprisonment for a term which may extend to three months or with fine or with both.
 (3) If the Presiding Officer of a polling station has reason to believe that any person is committing or has committed an offence punishable under this section, he may direct any police officer to arrest such person, and thereupon the police officer shall arrest him.
 (4) Any police officer may take such steps and use such force, as may be reasonably necessary for preventing any contravention of the provisions of sub-section (1) and may seize any apparatus used for such contravention.
+
+## Provision 39H
+
 39H. Penalty for misconduct at the polling station.- (1) Any person who during hours fixed for the poll at any polling station misconducts himself or fails to obey the lawful directions of the Presiding Officer, may be removed from the polling station by the Presiding Officer or by any Police Officer on duty or by any person authorized in this behalf by such Presiding Officer.
 (2) The powers conferred by sub-section (1) shall not be exercised so as to prevent any elector who is otherwise entitled to vote at a polling station from having an opportunity of voting at that station.
 (3) If any person who has been so removed from a polling station re-enters the polling station without the permission of the Presiding Officer, he shall, on conviction be punished with imprisonment for a term which may extend to three months, or with fine, or with both.
 (4) An offence punishable under sub-section (3) shall be cognizable.
+
+## Provision 39I
+
 39I. Breaches of official duty in connection with election.- (1) If any person to whom this section applies is without reasonable cause guilty of any act or omission in breach of his official duty, he shall, on conviction be punished with fine which may extend to five hundred rupees.
 (2) XXX
 (3) XXX
 (4) The persons to whom this section applies are the returning officers, assistant returning officers, presiding officers, polling officers and any other person appointed to perform any duty in connection with the receipt of nomination or withdrawal of candidature or the recording or counting of votes at an election and the expression “official duty” shall for the purpose of this section be construed accordingly, but shall not include duties imposed otherwise than by or under this Act.
+
+## Provision 39J
+
 39J. Removal of ballot papers from polling station to be an offence.-
 (1) Any person who at any election fraudulently takes or attempts to take a ballot paper out of a polling station, or willfully aids or abets the doing of any such act, shall on conviction be punished with imprisonment for a term which may extend to one year or with fine which may extend to five hundred rupees or with both.
 (2) If the Presiding Officer of a polling station has reason to believe that any person is committing or has committed an offence punishable under sub-section (1) such officer may, before such person leaves the polling station arrest or direct a police officer to arrest such person and may search such person or cause him to be searched by a police officer:
@@ -669,19 +791,37 @@ Provided that when it is necessary to cause a woman to be searched, the search s
 (3) For the purposes of this section, a person shall be deemed to be on official duty, if his duty is to take part in the conduct of an election or part of an election including the counting of votes or to be responsible after an election for the used ballot papers and other documents in connection with such election, but the expression “official duty” shall not include any duty imposed otherwise than by or under this Act.
 (4) An offence punishable under sub-section (2) shall be cognizable.
 CHAPTER VI STATE AID TO CO-OPERATIVE SOCIETIES.
+
+## Provision 40
+
 40. Promotion of co-operative movement.- It shall be the duty of the State Government to encourage and promote the co-operative movement including encouragement of co-operative farming in the State and to take such steps in this direction as may be necessary.
+
+## Provision 41
+
 41. Direct partnership of State Government in co-operative societies.- (1) The State Government may subscribe directly to the share capital of a co-operative society with limited liability.
 (2) Notwithstanding any agreement to the contrary, the State Government shall not be entitled to a dividend on the shares of any such co-operative society at a rate higher than that at which such dividend is payable to any other shareholder of the society.
+
+## Provision 42
+
 42. Indirect partnership of State Government in co-operative societies.- The State Government may, subject to appropriation by law, provide moneys to a co-operative society (hereinafter in this Chapter referred to as apex society) for the purchase of shares in other co-operative societies with limited liability.
+
+## Provision 43
+
 43. Principal State Partnership Fund.- (1) An apex society which is provided with moneys by the State Government under section 42 shall, with such moneys, establish a Fund to be called the ‘Principal State Partnership Fund’.
 (2) An apex society shall utilise the ‘Principal State Partnership Fund’ for the purpose of,—
 (a) directly purchasing shares in other co-operative societies with limited liability;
 (b) providing moneys to a co-operative society (hereinafter in this Chapter referred to as central society) to enable that society to purchase shares in other co-operative societies with limited liability (hereinafter in this Chapter referred to as primary societies);
 (c) making payments to the State Government in accordance with the provisions of this Chapter; and for no other purpose.
+
+## Provision 44
+
 44. Subsidiary State Partnership Fund.- (1) A central society which is provided with moneys by an apex society from the ‘Principal State Partnership Fund’ shall, with such moneys, establish a Fund to be called the ‘Subsidiary State Partnership Fund’.
 (2) A central society shall utilise the ‘Subsidiary State Partnership Fund’ for the purpose of,—
 (a) purchasing shares in primary societies;
 (b) making payments to the apex society in accordance with the provisions of this Chapter; and for no other purpose.
+
+## Provision 45
+
 45. Approval of State Government for purchase of shares.- No shares shall be purchased in a co-operative society from the moneys in the ‘Principal State Partnership Fund’ or the ‘Subsidiary State Partnership Fund,’ except with the previous approval in writing of the State Government.
 
 ## Provision 46
@@ -689,16 +829,31 @@ CHAPTER VI STATE AID TO CO-OPERATIVE SOCIETIES.
 46. Liability to be limited in respect of certain shares.- Where any shares are purchased in a co-operative society by,—
 (a) the State Government; or
 (b) an apex society or a central society from the ‘Principal State Partnership Fund’ or the ‘Subsidiary State Partnership Fund’ as the case may be, the liability in respect of such shares shall, in the event of the co-operative society being wound up, be limited to the amount paid in respect of such shares.
+
+## Provision 47
+
 47. Restriction on amount of dividend.- An apex society which has purchased shares in other co-operative societies from the moneys in the ‘Principal State Partnership Fund’ and a central society which has purchased shares in the primary societies from the moneys in the ‘Subsidiary State Partnership Fund’ shall be entitled only to such dividend on the said shares as is declared by the society concerned and is payable to other shareholders of that society.
+
+## Provision 48
+
 48. Indemnity of apex and central societies.- (1) If a co-operative society in which shares are purchased from the ‘Principal State Partnership Fund’, is wound up or dissolved, the State Government shall not have any claim against the apex society which purchased the shares, in respect of any loss arising from such purchase; but the State Government shall be entitled to any moneys received by the apex society in liquidation proceedings or on dissolution, as the case may be.
 (2) If a co-operative society in which shares are purchased from the ‘Subsidiary State Partnership Fund’ is wound up or is dissolved, neither the State Government nor the apex society shall have any claim against the central society which purchased the shares, in respect of any loss arising from such purchase; but the apex society shall be entitled to any moneys received by the central society in liquidation proceedings or on dissolution, as the case may be, and such moneys shall be credited to the ‘Principal State Partnership Fund’.
+
+## Provision 49
+
 49. Disposal of share capital and dividend, etc.- (1) All moneys received by an apex society in respect of shares of other co-operative societies purchased from the moneys in the ‘Principal State Partnership Fund’ on redemption of such shares or by way of dividends or otherwise, shall in the first instance be credited to that Fund.
 (2) All moneys received by a central society in respect of shares of primary societies purchased from the moneys in the ‘Subsidiary State Partnership Fund’ on redemption of such shares or by way of dividend or otherwise, shall in the first instance be credited to that Fund and then transferred to the apex society which shall credit them to the ‘Principal State Partnership Fund’.
 (3) All moneys and dividends referred to in sub-section (1) and sub-section (2) shall, notwithstanding that the share stands in the name of the apex society or the central society, as the case may be, be paid to the State Government.
 (4) Save as provided in sub-section (3), the State Government shall not be entitled to any other return on the moneys provided by it to an apex society under section 42.
+
+## Provision 50
+
 50. Disposal of 'Principal State Partnership Fund' and 'Subsidiary State Partnership Fund' on winding up of an apex or a central society.-
 (1) If an apex society which has established a ‘Principal State Partnership Fund’ is wound up or is dissolved, all moneys to the credit of, or payable to, that Fund shall be paid to the State Government.
 (2) If a central society which has established a ‘Subsidiary State Partnership Fund’ is wound up or is dissolved all moneys, to the credit of, or payable to, that Fund shall be paid and credited to the ‘Principal State Partnership Fund’ from which it received moneys under clause (b) of sub-section (2) of section 43.
+
+## Provision 51
+
 51. Principal State Partnership Fund and Subsidiary State Partnership Fund not to form part of assets.- Any amount to the credit of a ‘Principal State Partnership Fund’ or a ‘Subsidiary State Partnership Fund’ shall not form part of the assets of the apex society or the central society, as the case may be.
 
 ## Provision 52
@@ -717,8 +872,14 @@ CHAPTER VI STATE AID TO CO-OPERATIVE SOCIETIES.
 (e) give financial assistance in any other form, including subsidies, to any co-operative society.
 53A. XXX
 54. XXX
+
+## Provision 55
+
 55. Provisions of this Chapter to override other laws.- The provisions of sections 42 to 54 of this Chapter shall have effect notwithstanding anything inconsistent therewith contained in this Act or any other law for the time being in force.
 CHAPTER VII. PROPERTIES AND FUNDS OF CO-OPERATIVE SOCIETIES.
+
+## Provision 56
+
 56. Mobilisation of Funds.- (1) A co-operative society may mobilise funds in the form of share capital, deposits, debentures, loans and other contributions from,-
 (i) its members; or
 (ii) its depositors; or
@@ -726,6 +887,9 @@ CHAPTER VII. PROPERTIES AND FUNDS OF CO-OPERATIVE SOCIETIES.
 (2) No part of the funds, other than the net profits of a co-operative society, shall be paid by way of bonus or dividend or otherwise distributed among its members:
 Provided that a member may be paid such remuneration, allowances or honoraria at such rate as may be specified in the bye-laws for any services rendered by him to such co-operative society.
 Provided further that no director shall be paid travelling allowance, daily allowance or such other allowances or fees for attending meetings of the board or committees or sub-committees or for performing any other functions as a director at a rate higher than the maximum rate specified in the byelaws for the purpose, having regard to the financial position and profitability of the society
+
+## Provision 57
+
 57. Net profits and their disposal.- (1) The net profits of co-operative societies shall be determined in accordance with such rules as may be prescribed and different rules may be made for different classes of co-operative societies.
 (2) A co-operative society shall, out of its net profit in any year transfer an amount not being less than twenty-five per cent of the profits to the reserve fund.
 (2A) A Co-operative Society shall, from out of the balance of its net profits, contribute two percent to the Co-operative Education Fund to be administered by the Karnataka State Co-operative Federation Limited, Bangalore.
@@ -747,10 +911,6 @@ Provided that the bonus payable in any year to any employee shall not exceed two
 (4) The cooperative education fund shall be maintained and administered by the Karnataka State Cooperative Federation Limited for such programmes and in such manner as may be prescribed.
 (5) No expenditure out of the cooperative education fund shall be incurred without the approval of an advisory committee constituted for the purpose as prescribed
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 58
 
 58. Investment of funds.- A co-operative society may invest or deposit its funds,—
@@ -761,13 +921,29 @@ Provided that the bonus payable in any year to any employee shall not exceed two
 (e) with any scheduled bank XXX regulated by the Reserve Bank of its choice and approved by the general body of that society till the date of the next annual general body meeting.
 Provided that, if a Co-operative Society invest or deposit outside the area of operation of the such society prior permission shall be obtained from the Registrar. XXX
 Provided further that in the case of a Co-operative Bank, such investment shall be made in accordance with the instructions and directives issued by the Reserve Bank from time to time.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
+## Provision 59
+
 59. Restrictions on borrowings.- (1) A co-operative society shall receive deposits and loans only to such extent and under such conditions XXX as may be specified in the bye-laws.
 (2) Notwithstanding anything contained in sub-section (1), the general body of a cooperative society shall have power to permit the society to borrow from a credit agency subject to such conditions as may be stipulated in the resolution of the general body.
 Provided that such resolution is valid till the date of the next annual general meeting
+
+## Provision 60
+
 60. Restrictions on loans.- (1) A co-operative society shall not make a loan to any person other than a member:
 Provided that XXX a co-operative society may make loans to another co-operative society.
 (2) Notwithstanding anything contained in sub-section (1), a co-operative society may make a loan to a depositor on the security of his deposit.
+
+## Provision 61
+
 61. Restrictions on other transactions with non-members.- Save as is provided in sections 59 and 60, the transactions of a co-operative society with persons other than members shall be subject to such restrictions, if any, as may be prescribed.
+
+## Provision 62
+
 62. Provident Fund.- (1) A co-operative society may establish a contributory Provident Fund for the benefit of its employees to which shall be credited all contributions made by the employees and society in accordance with the bye-laws of the society.
 (2) A contributory Provident Fund established by a co-operative society under sub-section (1),—
 (a) shall not be used in the business of the society;
@@ -816,6 +992,9 @@ Provided that such re-audit shall be ordered only when there is a prima-facie ca
 (20) The Director of Cooperative Audit shall maintain a list of cooperative societies districtwise, the list of working societies, the list of societies whose accounts are audited, the list of societies whose accounts are not audited within the prescribed time and the reasons therefor. He shall co-ordinate with the cooperative societies and the auditors or auditing firms and ensure the completion of audit of accounts of all the cooperative societies in time every year.
 Explanation: For the purpose of this section,- (i) ‘Auditor’ means an auditor or an officer of the Department of Cooperative Audit who has passed, in addition to the graduation or post graduation degree, Higher Diploma in Cooperative Management / Diploma in Cooperative Audit / General Diploma in Cooperative management and who has completed the period of probation successfully and who has a working knowledge of the kannada language; or a Chartered Accountant within the meaning of the Chartered Accountants Act, 1949 who shall have a fair knowledge of the functioning of the cooperative societies and shall have an experience of at least three years in auditing of which the auditor would like to be included in the panel and chartered accountants shall have working knowledge of the Kannada language. “or a Cost Accountant within the meaning of Cost and Works Accountant Act, 1959, who shall have fair knowledge of the functioning of the Co-operative societies and an experience of atleast three years in auditing and working knowledge of Kannada language
 (ii) ‘Auditing firm’ means a firm of more than one Chartered Accountant within the meaning of the Chartered Accountants Act, 1949 or a firm of more than one Cost Accountant within the meaning of Cost and Works Accountant Act, 1959 who or which shall have a fair knowledge of the functioning of the cooperative societies and shall have an experience of at least three years in auditing of which the auditing firm would like to be included in the panel and chartered accountants shall have working knowledge of the Kannada language.
+
+## Provision 64
+
 64. Inquiry by Registrar.- (1) The Registrar may, of his own motion, by himself or by a person authorized by him, by order in writing, hold an inquiry into any matter specified in the order touching the constitution, working and financial condition of a co-operative society.
 (2) An inquiry of the nature referred to in sub-section (1) shall be held on the application of,—
 (a) a co-operative society to which the society concerned is affiliated;
@@ -832,6 +1011,9 @@ Provided that the State Government shall, on a report made by the Registrar, sha
 (4A) On receipt of the inquiry report and the result of the inquiry from the Registrar, it shall be the responsibility of the board to initiate immediate necessary action for rectification of deficits, if any, therein and place the report before the annual general meeting or a special general meeting convened for the purpose at the earliest.
 Provided that the general body of the cooperative society shall not be competent to pass a resolution negativing the findings of the inquiry
 (5) If the result of the inquiry held under sub-section (1) discloses any defects in the working of the society, the society shall within forty five days from the date of the receipt of the inquiry report and communication of the result of the inquiry explain to the Registrar the defects or the irregularities pointed out in the inquiry and take steps to rectify the defects and remedy the irregularities and report to the Registrar the action taken by it thereon. The Registrar may also make an order directing the society or its office bearers to take such action, as may be specified in the order to remedy the defects within the time specified therein.
+
+## Provision 65
+
 65. Inspection of books of a co-operative society.- (1) The Registrar may of his own motion, or on the application of a creditor of a co-operative society, inspect or direct any person authorized by him by order in writing in this behalf, to inspect the books of the society:
 Provided that no such inspection shall be made on the application of a creditor unless the applicant,—
 (a) satisfies the Registrar that the debt is a sum then due, and that he has demanded payment thereof and has not received satisfaction within a reasonable time; and
@@ -842,20 +1024,38 @@ Provided that no such inspection shall be made on the application of a creditor 
 (2A) On receipt of the inspection report and the result of the inspection from the Registrar, it shall be the responsibility of the board to initiate necessary action for rectification of defects, if any, therein and place the report before the annual general meeting or a special general meeting convened for the purpose at the earliest.
 Provided that the general body of the cooperative society shall not be competent to pass a resolution negativing the findings of the inspection
 (3) If the result of the inspection held under sub-section (1) discloses any defects in the working of the society, the society shall within forty five days from the date of the receipt of the inspection report and communication of the result of the inspection explain to the Registrar the defects or the irregularities pointed out in the inspection and take steps to rectify the defects and remedy the irregularities and report to the Registrar the action taken by it thereon. The Registrar may also make an order directing the society or its office bearers to take such action, as may be specified in the order to remedy the defects within the time specified therein.
+
+## Provision 65A
+
 65A. Report of inquiry, inspection and final report to be made available to a credit agency.- The Registrar shall draw the attention of a credit agency financing a co-operative society to the defects noticed in any inquiry or inspection of such co-operative society and shall also supply a copy of each of such inquiry or inspection report, if demanded in writing by such credit agency.
 Explanation.—For the purpose of this section and section 65B credit agency includes a financing Bank.
+
+## Provision 65B
+
 65B. Inspection of books of co-operative society by a credit agency.- (1) A credit agency shall have the right to inspect the books of any co-operative society which has either applied to the credit agency for financial assistance or is indebted to it.
 (2) The inspection may be made either by an officer of the credit agency or a member of its paid staff authorized by the credit agency as competent to undertake such inspection.
 (3) The officer or member so inspecting shall, at all reasonable times, have free access to the books, account, document, securities, cash and other properties belonging to or in the custody of the co-operative society and may also call for such information, statements and returns as may be necessary to ascertain the financial conditions of the co-operative society, and to ensure security of the sums lent to it by the credit agency;
+
+## Provision 66
+
 66. Power to seize books and property.- If any officer or person conducting audit under section 63, inquiry under section 64 or inspection under section 65, or otherwise has reason to believe that any books or other property of the society have been tampered with or are likely to be tampered with, if left with the society with a view to eliminate or efface or change or manipulate any evidence which may be deemed necessary by such officer or person in connection with the proof of any defect or irregularities noticed by him during the course of audit, inquiry or inspection, he shall have power to seize and impound such books or property in such manner and for such period as may be prescribed.
+
+## Provision 67
+
 67. Costs of Inquiry.- Where an inquiry is held under section 64 or an inspection is made under section 65 on the application of a creditor, the Registrar may apportion the costs, or such part of the costs, as he may deem fit, between the co-operative society to which the society concerned is affiliated, the society, the members or creditor demanding an inquiry or inspection, and the office bearers or former office bearers of the society:
 Provided that,—
 (a) no order of apportionment of the costs shall be made under this section unless the society or the person sought to be made liable to pay the costs thereunder has had a reasonable opportunity of being heard;
 (b) the Registrar shall state in writing the grounds on which the costs are apportioned.
+
+## Provision 68
+
 68. Order by the Registrar.- (1) The Registrar may make an order directing the co-operative society or its office bearers to take such action as may be specified in the order within the time mentioned therein to rectify the defects and remedy the irregularities disclosed in XXX the inquiry under section 64 or inspection under section and 65B.
 (2) A report about rectification of defects by the co-operative society shall be sent by the *board* of such society periodically till all such defects are rectified to the Registrar, the credit agency and the financial Bank, and where the defects were pointed out in the audit, to the Director of Co-operative Audit.
 (3) When the Registrar makes an order under sub-section (1) to remedy the defects disclosed in the inquiry or inspection, he shall send a copy of the order alongwith the result of the inquiry or inspection as the case may be, to the Director of Co-operative Audit who shall inform the society auditor or auditing firm auditing the accounts of the society for incorporation such results in the next audit report and financial statements wherever necessary.
 Explanation: x x x
+
+## Provision 69
+
 69. Surcharge.- (1) If in the course of an audit, inquiry, inspection or the winding up of a Co-operative society, it is found that the *board* of Management of such society or the President, Vice-President, the Chairman, Vice-Chairman or any other member of the *board* of Management including Government nominees and ex-officio members or any person who is or was entrusted with the organization or management of such co-operative society or who is or has at any time been an officer or an employee of a co-operative society has made any payment contrary to the Act, the rules or the bye-laws or has caused any deficiency in the assets of the co-operative society by breach of trust or x x x negligence or has misappropriated or fraudulently retained any money or other property belonging to such Co-operative society, the Registrar may, of his own motion or on an application of the *board*, Liquidator or any creditor, frame charges against such person or persons and after giving such person and in the case of a deceased person, to his representative who inherits his estate, an opportunity of making representation, make an order requiring him to pay or restore the money or property or any part thereof with interest at such rate as he may determine or to contribute such sum to the assets of the co-operative society by way of compensation to such extent as he may consider just and equitable.
 (2) This section shall apply, notwithstanding that the act is one for which the person concerned may be criminally liable.
 (3) The order made by the Registrar under sub-section (1) may also provide for recovery of cost of surcharge proceeding from the person against whom the order is made at such rate and in such manner as may be prescribed.
@@ -863,6 +1063,9 @@ Explanation: x x x
 Provided that the State Government shall, on a report made by the Registrar, may extend the period beyond eighteen months if it is satisfied that, there are genuine/valid grounds for such extension
 CHAPTER IX
 SETTLEMENT OF DISPUTES
+
+## Provision 70
+
 70. Disputes which may be referred to Registrar for decision.- (1) Notwithstanding anything contained in any law for the time being in force, if any dispute touching the constitution, management, or the business of a co-operative society XXX arises,—
 (a) among members, past members and persons claiming through members, past members and deceased members, or
 (b) between a member, past member or person claiming through a member, past member or deceased member and the society, its *board* or any officer, agent or employee of the society, or
@@ -877,6 +1080,9 @@ SETTLEMENT OF DISPUTES
 (3) If any question arises whether a dispute referred to the Registrar under this section is a dispute touching the constitution, management or the business of a co-operative society, the decision thereon of the Registrar shall be final and shall not be called in question in any court.
 (4)XXX
 (5) XXX
+
+## Provision 70A
+
 70A. Period of limitation.- (1) No dispute under section 70 shall be entertained unless it is referred to the Registrar within six years from the date of the cause of action:
 Provided that a dispute relating to the election of a member, President, Vice-President, or other Office-bearer shall be referred to the Registrar within thirty days from the date of declaration of the result of the election.
 (2) Notwithstanding anything contained in sub-section (1), the Registrar may entertain a dispute referred after the period specified in sub-section (1) if he is satisfied that the person making the reference had sufficient cause for not making the reference within that period.
@@ -895,11 +1101,20 @@ Provided that a dispute relating to the disciplinary action against or service c
 (4) Notwithstanding anything contained in section 70, when any dispute under clause (a) or (b) of sub-section (1) of the said section is referred for decision to the Registrar, and the Registrar is satisfied on an application by the society concerned that in the interest of the society it is necessary for an effective decision of the dispute to implead persons who cannot be made parties to the dispute in proceedings before him, he may permit the society to institute a regular suit in a Civil Court having jurisdiction and the Civil Court shall be competent to entertain such suit.
 (5) The dispute under sub-section(1) shall be decided within a period of twelve months excluding the period of stay granted by the Court if any. However, the Registrar may for reasons to be recorded in writing extend the said period not exceeding eighteen months.
 Provided that the State Government shall, on a report made by the Registrar, may extend the period beyond eighteen months if it is satisfied that, there are genuine/valid grounds for such extension
+
+## Provision 71A
+
 71A. Powers of financing bank to proceed against members of a co-operative society for the recovery of money due to it from such society.- (1) If a co-operative society is unable to pay its debts to a financing bank by reason of its members committing default in the payment of moneys due by them, the financing bank may direct the *board* of such co-operative society to take proceedings against such members under section 70 or to initiate proceedings under section 101, as the case may be, and if the *board* fails to do so within a period of ninety days from the date of receipt of such direction, the financing bank itself may proceed against such members under section 70 or section 101, as the case may be, in which case, the provisions of this Act, the rules or the bye-laws shall apply as if all references to the co-operative society or its *board* in the said provisions were references to the financing bank.
 (2) Where a financing bank has obtained a decree or decision against a co-operative society in respect of money due to it from the co-operative society, the financing bank may proceed to recover such moneys, first, from the assets of the co-operative society and, secondly, from the members of such co-operative society to the extent of their debts to the society.
+
+## Provision 71B
+
 71B. Powers of credit agency to proceed against members of a co-operative society for the recovery of money due to it from such society.- (1) If a co-operative society is unable to pay its debts to a credit agency by reason of its members committing default in the payment of the moneys due by them, the credit agency may direct the *board* of such co-operative society to take proceedings against such member under section 70 or initiate proceedings under section 101, as the case may be, and if the *board* fails to do so within a period of ninety days from the date of receipt of such direction the credit agency may itself proceed against such defaulting members under section 70 or section 101, as the case may be, in which case, the provisions of the Act, the rules or the bye-laws shall apply as if all references to the co-operative society or its *board* in the said provisions, were reference to the credit agency.
 (2) Where a credit agency has obtained a decree or award against a co-operative society in respect of money due to it from the co-operative society the credit agency may proceed to recover such moneys firstly from the assets of the co-operative society and secondly from the members of the co-operative society to the extent of their debts due to the society.
 CHAPTER X WINDING UP AND DISSOLUTION OF CO-OPERATIVE SOCIETIES.
+
+## Provision 72
+
 72. Winding up of co-operative societies.- (1) If the Registrar after an audit has been conducted under section 63 or an inquiry has been held under section 64 or an inspection has been made under section 65 or on receipt of an application made by not less than three-fourths of the members of a co-operative society, is of opinion that the society ought to be wound up, he may, after giving the society an opportunity of making its representation, issue an order directing it to be wound up.
 (2) The Registrar may, of his own motion, make an order directing the winding up of a co-operative society,—
 (a) where the number of members of the society has been reduced to less than the minimum number required for registration of the co-operative society; or
@@ -908,13 +1123,25 @@ CHAPTER X WINDING UP AND DISSOLUTION OF CO-OPERATIVE SOCIETIES.
 (3) The Registrar may cancel an order for the winding up of a co-operative society, at any time, in any case where, in his opinion, the society should continue to exist.
 (4) Notwithstanding anything contained in this section, no co-operative bank shall be wound up or an order for winding up shall be cancelled except with the previous sanction in writing of the Reserve Bank.
 (5) Notwithstanding anything in this section, the Registrar shall make an order for the winding up of a cooperative society, if the general body of the society, by a resolution passed by two thirds majority of the members present and voting in a general meeting decides for the winding up of that society
+
+## Provision 72A
+
 72A. Winding up of a co-operative bank if so, required by the Reserve Bank.- Notwithstanding anything to the contrary contained in this Act, the Registrar shall make an order for winding up of a co-operative bank, if so required by the Reserve Bank in the circumstances mentioned in section 13D of the Deposit Insurance Corporation Act, 1961 (Central Act 47 of 1961).
+
+## Provision 72B
+
 72B. Reimbursement to the Deposit Insurance Corporation by the Liquidators.- Where a co-operative bank being an insured bank within the meaning of the Deposit Insurance Corporation Act, 1961, is wound up or taken into liquidation and the Deposit Insurance Corporation has become liable to the depositors of the insured bank under sub-section (1) of section 16 of that Act, the Deposit Insurance Corporation shall be reimbursed by the liquidator or such other person in the circumstances, to the extent and in the manner provided in section 21 of the Deposit Insurance Corporation Act, 1961.
+
+## Provision 73
+
 73. Liquidator.- (1) Where the Registrar has made an order under section 72 for the winding up of a co-operative society, he may appoint a Liquidator for the purpose and fix his remuneration.
 (2) A Liquidator shall, on appointment, take into his custody or under his control all the property, effects and actionable claims to which the society is or appears to be entitled and shall take such steps as he may deem necessary or expedient, to prevent loss or deterioration of, or damage to such property, effects and claims.
 (3) Where an appeal is preferred under section 106, an order of winding up of a co-operative society made under section 72 shall not operate thereafter until the order is confirmed in appeal:
 Provided that the Liquidator shall continue to have custody or control of the property, effects and actionable claims mentioned in sub-section (2) and have authority to take the steps referred to in that sub-section.
 (4) Where an order of winding up of a co-operative society is set-aside in appeal, the property, effects and actionable claims of the society shall revest in the society.
+
+## Provision 74
+
 74. Powers of Liquidator.- (1) Subject to any rules made in this behalf, the whole of the assets of a co-operative society in respect of which an order for winding up has been made, shall vest in the Liquidator appointed under section 73 from the date on which the order takes effect and the Liquidator shall have power to realise such assets by sale or otherwise.
 (2) Such Liquidator shall also have power, subject to the control of the Registrar,—
 (a) to institute and defend suits and other legal proceedings on behalf of the co-operative society by the name of his office;
@@ -928,6 +1155,9 @@ Provided that the Liquidator shall continue to have custody or control of the pr
 (i) to make any compromise or arrangement with creditors or persons claiming to be creditors or having or alleging to have any claim, present or future, whereby the society may be rendered liable; and
 (j) to compromise all calls or liabilities to call and debts and liabilities capable of resulting in debts and all claims present or future, certain or contingent, subsisting or supposed to subsist between the society and a contributory or alleged contributory or other debtor or person apprehending liability to the co-operative society and all questions in any way relating to or affecting the assets or the winding up of the society on such terms as may be agreed and take any security for the discharge of any such call, liability, debt or claim and give a complete discharge in respect thereof.
 (3) When the affairs of a co-operative society have been wound up, the Liquidator shall make a report to the Registrar and deposit the records of the society in such place as the Registrar may direct.
+
+## Provision 75
+
 75. Cancellation of registration of a co-operative society.- Where in respect of a co-operative society which has been ordered to be wound up under section 72, no Liquidator has been appointed under section 73 after two months from the date of such order, or if an appeal has been filed, from the date of confirmation of the order in appeal, or where the affairs of a co-operative society in respect of which a Liquidator has been appointed under section 73, have been wound up, the Registrar shall make an order canceling the registration of the society and the society shall be deemed to be dissolved and shall cease to exist as a corporate body from the date of such order of cancellation.
 CHAPTER XI AGRICULTURE AND RURAL DEVELOPMENT BANKS.
 
@@ -938,15 +1168,30 @@ CHAPTER XI AGRICULTURE AND RURAL DEVELOPMENT BANKS.
 (b) XXX
 (c) XXX
 (d) ‘Trustee’ means the Trustee referred to in section 77,
+
+## Provision 76A
+
 76A. Application of Chapter to Agriculture and Rural Development Banks.- This Chapter shall apply to co-operative banks advancing loans, either on the security or mortgage of lands or by hypothecation of the agricultural machinery or other assets, created out of the loan for the purposes as may be notified by the Government in this behalf from time to time.
+
+## Provision 76B
+
 76B. State and other Agriculture and Rural Development Banks.-
 (1) There shall be a State Agriculture and Rural Development Bank for the State of Karnataka, and as many Agriculture and Rural Development Banks as may be deemed necessary.
 (2) A reference to Land Mortgage Bank in any law, or instrument, for the time being in force in the State, shall, with effect from the commencement of the Karnataka Co-operative Societies (Amendment) Act, 1964, be construed as a reference to a Land Development Bank upto the date of commencement of the Karnataka Co-operative Societies (Amendment) Act, 1984 and thereafter as Agriculture and Rural Development Bank within the meaning of this Chapter.
 (3) With effect from the commencement of the Karnataka Co-operative Societies (Amendment) Act, 1964 and until such time as the names of the Land Mortgage Banks and societies functioning in the State at the commencement of the said Act are changed into Land Development Banks, all acts done by them or mortgages and other documents executed by them, or in their favour, and all suits and other proceedings filed by or against them shall be deemed to have been done, executed or filed, as the case may be, by or against them as Land Development Banks.
 (4) With effect from the date of commencement of the Karnataka Co-operative Societies (Amendment) Act, 1984 and until such time as the names of the Land Mortgage Banks and Land Development Banks functioning in the State at the commencement of the said Act are changed as Agriculture and Rural Development Banks, notwithstanding anything contained in sub-section (3), all acts done by them or mortgages and documents executed by them, or in their favour and all suits and other proceedings filed by or against them shall be deemed to have been done, executed or filed as the case may be, by or against them as Agriculture and Rural Development Banks.
+
+## Provision 77
+
 77. Appointment of Trustee and his powers and functions.- (1) The Registrar, or where the State Government appoints any other person in this behalf, such person, shall be the Trustee for the purpose of securing the fulfillment of the obligations of the State Agriculture and Rural Development Bank to the holders of debentures issued by the Board.
 (2) The powers and functions of the Trustee shall be governed by the provisions of this Act and by the instrument of trust executed between the Bank and the Trustee as modified from time to time by mutual agreement between the Board and the Trustee.
+
+## Provision 78
+
 78. Trustee to be a corporation sole.- The Trustee appointed under section 77 shall be a corporation sole by the name of the Trustee for the debentures and as such shall have perpetual succession and a common seal and in its corporate name shall sue and be sued.
+
+## Provision 79
+
 79. Issue of debentures.- (1) With the previous sanction of the State Government and the Trustee, and subject to such terms and conditions as the State Government may impose, the State Agriculture and Rural Development Bank in 1 the discharge of its function as a Agriculture and Rural Development Bank may issue debentures of such denominations or take loans, for such period, and at such rates of interest, as it may deem expedient on the security of,—
 (a) mortgage or mortgages or the hypothecation of the agricultural machinery or on the basis of charges created on the lands of the borrowers under section 33 or other assets created out of the loan already held; or
 (aa) Charges already created under section 33 on the land owned by members or on the interest in the land held by such members as tenants;
@@ -972,6 +1217,9 @@ CHAPTER XI AGRICULTURE AND RURAL DEVELOPMENT BANKS.
 (a) all such mortgages and assets as are referred to in clause (a) of sub-section (3) of section 79;
 (b) the amount paid under such mortgages and remaining in the hands of the Board or of the Trustee; and
 (c) the other properties of the State Agriculture and Rural Development Bank.
+
+## Provision 81
+
 81. Guarantee by State Government of principal of, and interest on, debentures.- (1) The principal of, and interest on, the debentures issued under section 79 shall, in respect of such maximum amount as may be fixed by the State Government and subject to such conditions as it may think fit to impose, carry the guarantee of the State Government.
 (2) The State Government may, subject to any law of the Legislature of the State, increase the maximum amount of any guarantee given under sub-section (1).
 (3) The State Government may, after consulting the Board and the Trustee,—
@@ -979,42 +1227,87 @@ CHAPTER XI AGRICULTURE AND RURAL DEVELOPMENT BANKS.
 (b) by notice of not less than fourteen days in such of the principal newspapers in the State and of other States in India as the State Government may select in this behalf; discontinue any guarantee given by it or restrict the maximum amount thereof or modify the conditions, subject to which it is given, with effect from a specified date, not being earlier than six months from the date of publication of the notification in the official Gazette:
 Provided that the withdrawal, restriction or modification of any guarantee under this sub-section, shall not in any way affect the guarantee carried by any debentures issued prior to the date on which such withdrawal, restriction or modification takes effect.
 (4) Every notification and notice referred to in sub-section (3) shall, where the maximum amount of the guarantee is to be restricted, or the conditions subject to which the guarantee is given are to be modified, set forth precisely the scope and effect of the restriction or modification, as the case may be.
+
+## Provision 82
+
 82. Other guarantees by State Government.- (1) The State Government may by general or special order authorize the grant of loans to members by the State Agriculture and Rural Development Bank or the Agriculture and Rural Development Banks for the development of land in excess of the loans to which such members may be entitled on the basis of the value of the lands determined in accordance with the principles of valuation approved by the State Government such excess not exceeding such limits as may be specified in such order.
 1. Substituted by Act 5 of 1984 w.e.f. 09.01.1984.
 (2) In respect of loans granted in accordance with sub-section (1), the State Government may guarantee for a specified period the repayment of the loan to the extent of the excess granted to the members.
+
+## Provision 82A
+
 82A. Powers of Land Development Banks to advance loans and to hold lands.- Subject to the provisions of this Act and the rules made thereunder, it shall be competent for the Agriculture and Rural Development Banks to advance loans for the purposes referred to in section 76A, and to hold lands the possession of which is transferred to them under the provisions of this Chapter.
+
+## Provision 82B
+
 82B. Mode of dealing with applications for loans.- (1) When an application for a loan is made for any of the purposes mentioned in section 76A, a public notice shall be given of the application in such manner as may be prescribed calling upon all persons interested to present their objections to the loan, if any, in person, at a time and place fixed therein. The State Government may, from time to time, prescribe the persons by whom such public notice shall be given and the manner in which the objections shall be heard and disposed of.
 (2) The prescribed officer shall consider every objection submitted under sub-section (1) and make an order in writing either upholding or overruling it:
 Provided that, when the question raised by an objection is in the opinion of the officer one of such a nature that it cannot be satisfactorily decided except by a civil court, he shall postpone the proceedings on the application until the question has been so decided.
 (3) A notice under sub-section (1), published in the manner prescribed, shall, for the purpose of this Act be deemed to be proper notice to all persons having or claiming interest in the land to be improved, or offered as security for the loan.
 (4) Subject to such rules as may be prescribed, the Agriculture and Rural Development Banks shall consider such application after due enquiry for the purpose of making loans under this Chapter.
+
+## Provision 82C
+
 82C. Order granting loan conclusive of certain matters.- A written order by the Agriculture and Rural Development Bank, or persons or *board*s authorized under the bye-laws of the Bank to make loans for all or any of the purposes specified in section 76A, granting, either before or after the commencement of the Karnataka Co-operative Societies (Amendment) Act, 1964, a loan to or with the consent of a person mentioned therein, for the purpose of carrying out the work specified therein for the benefit of the land or for the productive purpose specified therein, shall for the purposes of this Act be conclusive of the following matters, that is to say,—
 (a) that the work described or the purpose for which the loan is granted, is an improvement or productive purpose, as the case may be, within the meaning of section 76A;
 (b) that the person had at the date of the order a right to make such an improvement or incur expenditure for productive purpose, as the case may be; and
 (c) that the improvement is one benefiting the land specified and productive purpose concerns the land offered in security, or any part thereof as may be relevant.
+
+## Provision 83
+
 83. Priority of mortgage over certain claims.- (1) A mortgage executed in favour of a Agriculture and Rural Development Bank shall have priority over any claim of the Government arising from a loan under the Karnataka Land Improvement Loans Act, 1963 (Karnataka Act 16 of 1963) or the Karnataka Agriculturists Loan, Act, 1963 (Karnataka Act 17 of 1963) granted after the execution of the mortgage.
 (2) Notwithstanding anything contained in the Karnataka Land Reforms Act, 1961, where a mortgage in favour of a Agriculture and Rural Development Bank is in respect of land in which a tenant purchaser or tenant has an interest, the mortgage may be against the security of such interest and the rights of the mortgagee shall not be affected by the failure of the tenant purchaser or tenant to comply with the requirements of the said Act and the sale of the land and his interest therein under the said Act shall be subject to the prior charge of the Agriculture and Rural Development Bank.
+
+## Provision 84
+
 84. Right of Agriculture and Rural Development Bank or of the State Agriculture and Rural Development Bank to purchase mortgaged property.- (1) Notwithstanding anything contained in any law for the time being in force, it shall be lawful for the State Agriculture and Rural Development Bank or an Agriculture and Rural Development Bank to purchase any mortgaged property sold under this Chapter, and the property so purchased shall be disposed of by such bank by sale within such period as may be fixed by the Trustee.
 (2) Nothing in any law fixing a maximum limit of agricultural holding shall apply to the acquisition of land by an Agriculture and Rural Development Bank or the State Agriculture and Rural Development Bank under sub-section (1).
+
+## Provision 85
+
 85. Mortgages executed in favour of Agriculture and Rural Development Bank to stand vested in State Agriculture and Rural Development Bank.- The mortgages executed in favour of, and all other assets transferred to an Agriculture and Rural Development Bank by the members thereof shall, with effect from the date of such execution or transfer, be deemed to have been transferred by such Agriculture and Rural Development Bank to the State Agriculture and Rural Development Bank and shall vest in the Trustee.
+
+## Provision 85A
+
 85A. Registration of mortgage or lease in favour of Land Development Banks.- Notwithstanding anything contained in the Indian Registration Act, 1908, it shall not be necessary to register mortgages or leases executed in favour of the Agriculture and Rural Development Banks, provided that the Agriculture and Rural Development Bank concerned sends within such time and in such manner as may be prescribed, a copy of the instrument whereby immoveable property is mortgaged or leased to the Registering Officer within the local limits of whose jurisdiction the whole or any part of the property mortgaged or as the case may be, leased, is situate, and such Registering Officer shall file a copy or copies as the case may be in his Book No. 1 prescribed under section 51 of the Indian Registration Act, 1908.
+
+## Provision 86
+
 86. Power of Agriculture and Rural Development Bank to receive moneys and grant discharges.- Notwithstanding that a mortgage executed in favour of an Agriculture and Rural Development Bank has been transferred, or is deemed under the provisions of section 85 to have been transferred, to the State Agriculture and Rural Development Bank,—
 (a) all moneys due under the mortgage shall, in the absence of any specific direction to the contrary issued by the Board or Trustee and communicated to the mortgagor, be payable to the Agriculture and Rural Development Bank and such payment shall be as valid as if the mortgage had not been so transferred; and
 (b) the Agriculture and Rural Development Bank shall, in the absence of any specific direction to the contrary issued by the Board or Trustee and communicated to the Agriculture and Rural Development Bank, be entitled to sue on the mortgage or take any other proceeding for the recovery of the moneys due under the mortgage.
+
+## Provision 86A
+
 86A. Recovery of Loans by development banks.- All loans granted by the Agriculture and Rural Development Bank, all interests (if any) chargeable thereon, and costs (if any), incurred in making the same, shall when they become due, be recoverable by the Agriculture and Rural Development Bank concerned.
+
+## Provision 87
+
 87. Right of Agriculture and Rural Development Bank to pay prior debts of mortgagor.- (1) Where a mortgage is executed in favour of an Agriculture and Rural Development Bank for payment of prior debts of the mortgagor, the Bank may, notwithstanding the provisions of sections 83 and 84 of the Transfer of Property Act, 1882, (Central Act IV of 1882) by notice in writing, require any person to whom any such debt is due, to receive payment of such debt or part thereof from the bank at its registered office within such period as may be specified in the notice.
 (2) Where any such person fails to receive such notice or such payment, such debt or part thereof, as the case may be, shall cease to carry interest from the expiration of the period specified in the notice:
 Provided that where there is a dispute as regards the amount of any such debt, the person to whom such debt is due shall be bound to receive payment of the amount offered by the Agriculture and Rural Development Bank towards the debt, but such receipt shall not prejudice the right, if any, of such person, to recover the balance claimed by him.
 (3) For purposes of determining the particulars of prior debts referred to in sub-section (1), any officer of the State Agriculture and Rural Development Bank or of the Agriculture and Rural Development Bank, authorised in this behalf by the State Government by notification in the official Gazette, may, subject to such restrictions, limitations and conditions as may be prescribed, by order in writing require any person to whom any such prior debt may be due, to furnish any information or any document relating to such debt, and thereupon such person shall furnish the information or document so required.
+
+## Provision 87A
+
 87A. Mortgages executed by managers of joint Hindu families.-(1) Mortgages, in respect of loans by an Agriculture and Rural Development Bank or the State Agriculture and Rural Development Bank either before or after the commencement of the Karnataka Co-operative Societies (Amendment) Act, 1964 by the manager of a joint Hindu family for the improvement of agricultural land or of the methods of cultivation, or for financing any other means to increase the productivity of the land, or for the purchase of land, shall be binding on every member of such joint Hindu family, notwithstanding any law to the contrary.
 (2) In other cases, where a mortgage executed in favour of an Agriculture and Rural Development Bank or State Agriculture and Rural Development Bank either before or after the commencement of the Karnataka Co-operative Societies (Amendment) Act, 1964, is called in question on the ground that it was executed by the manager of a joint Hindu family for a purpose not binding on the members (whether such members have attained majority or not) thereof, the burden of proving the same shall, notwithstanding any law to the contrary, lie on the party alleging it.
+
+## Provision 87B
+
 87B. Restrictions on lease.- (1) Notwithstanding anything contained in the Transfer of Property Act, 1882 or any other law for the time being in force, no mortgagor of property mortgaged to a Agriculture and Rural Development Bank, shall except with the prior consent in writing of the Bank, and subject to such terms and conditions as the Bank may impose, lease or create any tenancy rights on any such property:
 Provided that the rights of the Agriculture and Rural Development Bank shall be enforceable against the tenant purchaser, the lessee or the tenant, as the case may be, as if he himself were a mortgagor.
 (2) Where land mortgaged with possession to an Agriculture and Rural Development Bank, is in actual possession of a tenant, the mortgagor or the Agriculture and Rural Development Bank shall give notice to the tenant to pay rent to the Agriculture and Rural Development Bank during the currency of the lease and the mortgage, and on such notice being given, the tenant shall be deemed to have attorned to the Agriculture and Rural Development Bank.
+
+## Provision 88
+
 88. Distraint - When to be made.- (1) If any instalment payable under a mortgage executed in favour of an Agriculture and Rural Development Bank or any part of such instalment has remained unpaid for more than one month from the date on which it fell due, the *board* may, in addition to any other remedy available to the Bank, apply to the Registrar for the recovery of such installment or part thereof by distraint and sale of the produce of the mortgaged land including the standing crops thereon.
 (2) On receipt of such application, the Registrar may, notwithstanding anything contained in the Transfer of Property Act, 1882, (Central Act IV of 1882) take action in the manner prescribed for the purpose of distraining and selling such produce:
 Provided that no distraint shall be made after the expiry of thirty six months from the date on which the instalment fell due.
 (3) The value of the property distrained shall be, as nearly as possible, equal to the amount due and the expenses of the distraint and the costs of the sale.
+
+## Provision 89
+
 89. Power of sale when to be exercised.- (1) Notwithstanding anything contained in the Transfer of Property Act, 1882 (Central Act IV of 1882), where a power of sale without the intervention of the court is expressly conferred on the Agriculture and Rural Development Bank by the mortgage deed, the *board* of such Bank or any person authorized by such *board* in this behalf shall, in case of default of payment of the mortgage money or any part thereof, have power, in addition to any other remedy available to the Bank, to bring the mortgaged property to sale without the intervention of the court.
 (2) No such power shall be exercised unless and until,—
 (a) the Board has previously authorized the exercise of the power conferred by sub-section (1), after hearing the objections, if any, of the mortgagor;
@@ -1025,51 +1318,105 @@ Provided that no distraint shall be made after the expiry of thirty six months f
 (iv) any creditor of the mortgagor who has in a suit for the administration of his estate obtained a decree for sale of the mortgaged property; and
 (c) default has been made in payment of such mortgage money or part thereof for three months after such service.
 (3) Notwithstanding anything contained in any law for the time being in force, it shall be lawful for an Agriculture and Rural Development Bank or the State Agriculture and Rural Development Bank to purchase any mortgaged property sold under this Chapter.
+
+## Provision 89A
+
 89A. Confirmation of sale.- (1) On effecting the sale by an Agriculture and Rural Development Bank under section 89, the bank shall, in the prescribed manner submit to the State Agriculture and Rural Development Bank and the Registrar a report setting forth the manner in which the sale has been effected and the result of the sale, and the State Agriculture and Rural Development Bank may, with the approval of the Registrar, confirm the sale or cancel it.
 (2) Where the sale is effected by the State Agriculture and Rural Development Bank or the Trustee under section 89, the State Agriculture and Rural Development Bank or the Trustee, as the case may be, shall in the prescribed manner submit to the Registrar a report setting forth the manner in which the sale has been effected and the result of the sale, and the Registrar may confirm or cancel the sale.
+
+## Provision 89B
+
 89B. Disposal of sale-proceeds.- The proceeds of every sale effected under section 89 and confirmed under section 89A, shall be applied first in payment of all costs, charges and expenses incurred in connection with the sale or attempted sales, secondly in payment of any or all interest due on account of the mortgage in consequences whereof the mortgage property was sold, and thirdly in payment of the principal due on account of the mortgage including costs and charges incidental to the recovery. If there remain any residue from the proceeds of sale, the same shall be paid to the person proving himself interested in the property sold, or if there are more such persons than one, then to such persons upon their joint receipt or according to their respective interest therein, as may be determined by the Agriculture and Rural Development Bank:
 Provided that before any such payments are made the unsecured dues owing,-
 (a) from the mortgagor to the Agriculture and Rural Development Bank may be adjusted, and
 (b) from any member or past member to whom the mortgagor is indebted may also be adjusted under the written authority given by such member and past member and after holding such inquiry as may be deemed necessary.
+
+## Provision 89C
+
 89C. Certificate to purchase, delivery of property and title of purchaser.- (1) Where a sale of mortgaged property has become absolute under section 89A and the sale-proceeds, have been received in full by the Agriculture and Rural Development Bank, the bank shall grant a certificate to the purchaser in the prescribed form certifying the property sold, the sale-price, the date of its sale, the name of the person who at the time of the sale is declared to be the purchaser, and the date on which the sale became absolute; and upon the production of such certificate the Sub-Registrar appointed under the Indian Registration Act, 1908, within the limits of whose jurisdiction the whole or any part of the property specified in the certificate is situated, shall enter the contents of such certificate in his register relating to immovable property.
 (2) (a) Where the mortgaged property sold is in the occupancy of the mortgagor, or of some person on his behalf, or some person claiming under a title created by the mortgagor, subsequent to the mortgage in favour of the State Agriculture and Rural Development Bank or an Agriculture and Rural Development Bank and a certificate in respect thereof has been granted under the foregoing sub-section, the Deputy Commissioner shall, on the application of the purchaser, order delivery to be made by putting such purchaser or any person whom he may appoint to receive delivery on his behalf, in possession of the property.
 (b) Where the property sold is in the occupancy of a tenant or other person entitled to occupy the same, and a certificate in respect thereof has been granted under the foregoing sub-section, the Deputy Commissioner shall, on the application of the purchaser and after notice to such tenants or other persons, order the delivery to be made by affixing copy of the certificate of sale in a conspicuous place on the property and proclaiming to the occupant by beat of drum or other customary mode at some convenient place, that the right, title and interest of the mortgagor have been transferred to the purchaser.
 (3) Where any property is sold in the exercise or purported exercise of a power of sale under section 89, the title of the purchaser shall not be questioned on the ground that the circumstances required for authorizing the sale had not arisen, or due notice of the sale was not given, or the power of sale was otherwise improperly or irregularly exercised:
 Provided that any person who suffers damage on account of unauthorized, improper or irregular exercise of such power shall have a remedy in damages against the Agriculture and Rural Development Bank.
+
+## Provision 89D
+
 89D. Recovery of loans on certificate by Registrar.- (1) Notwithstanding anything contained in sections 70 and 71, on an application made by an Agriculture and Rural Development Bank for the recovery of arrears of any sum advanced by it to any of its members and on its furnishing a statement of accounts in respect of the arrears, the Registrar may, after making such enquiries as he deems fit, grant a certificate for the recovery of the amount stated therein to be due as arrears.
 (2) A certificate by the Registrar under sub-section (1) shall be final and conclusive as to the arrears due. The arrears stated to be due therein shall be recoverable according to the law for the time being in force for the recovery of arrears of land revenue.
 (3) It shall be lawful to the Deputy Commissioner to take precautionary measures authorized by section 188 of the Karnataka Land Revenue Act, 1964 or any law or provision corresponding thereto for the time being in force until the arrears due to the Agriculture and Rural Development Bank together with interest and any incidental charges incurred in the recovery of such arrears, are paid or security for payment of such arrears, is furnished to the satisfaction of the Registrar.
 (4) It shall be competent for the Registrar or a person authorized by him to direct conditional attachment of the property of the mortgagor until the arrears due to the Agriculture and Rural Development Bank together with interest and incidental charges incurred in recovery of such arrears, are paid or security for payment of such arrears is furnished to the satisfaction of the Registrar and the provisions of section 95 shall apply mutatis mutandis to conditional attachment of any property made or to be made under this section.
+
+## Provision 89E
+
 89E. Deputy Commissioner to make recoveries during a certain period.- (1) During such period as the State Government may by general or special order notify in the official Gazette, it shall be competent for the Deputy Commissioner on application being made to him in that behalf by an Agriculture and Rural Development Bank, to recover all sums due to the Agriculture and Rural Development Bank (including the cost of such recovery).
 (2) Any amount due to an Agriculture and Rural Development Bank shall be recoverable by the Deputy Commissioner or any officer specially authorised by the Deputy Commissioner in this behalf, in all or any of the following modes, namely:—
 (a) from the borrower—as if they were arrears of land revenue due by him;
 (b) out of the land for the benefit of which the loan has been granted according to the procedure for the realization of land revenue by the sale of immovable property;
 (c) from a surety (if any) as if they were arrears of land revenue due by him;
 (d) out of the property comprised in the collateral security (if any) according to the procedure for the realization of land revenue by the sale of immovable property.
+
+## Provision 89F
+
 89F. Officers of banks not to bid at sales.- At any sale of movable or immovable property, held under the provisions of this Chapter, no officer or employee of an Agriculture and Rural Development Bank or the State Agriculture and Rural Development Bank, except on behalf of the bank of which he is an officer or an employee, and no person having any duty to perform in connection with such sale, shall either directly or indirectly bid for or acquire or attempt to acquire any interest in such property.
+
+## Provision 89G
+
 89G. Section 40 of Bombay Act 28 of 1947 not to apply to alienation in favour of Land Development Banks.- Nothing contained in section 40 of the Bombay Agricultural Debtors Relief Act, 1947, or any corresponding law for the time being in force in any part of the State shall apply to any alienation in favour of the Agriculture and Rural Development Bank.
+
+## Provision 89H
+
 89H. Provision for Guarantee Funds to meet certain losses.- (1) It shall be competent for the State Government to constitute one or more Guarantee Funds on such terms and conditions as it may deem fit, for the purpose of meeting losses that might arise as a result of loans being made by the Agriculture and Rural Development Bank on titles to immovable property subsequently found to be defective or for any other purpose under this Chapter, for which in the opinion of the State Government, it is necessary to provide for or create a separate Guarantee Fund.
 (2) The State Agriculture and Rural Development Bank and the Agriculture and Rural Development Bank shall contribute to such funds at such rate as may be prescribed, and the constitution, maintenance and utilisation of such Funds shall be governed by such rules as may be made by the State Government in this behalf.
+
+## Provision 90
+
 90. Powers of Agriculture and Rural Development Bank where mortgaged property is destroyed or security becomes insufficient.-Where any property mortgaged to an Agriculture and Rural Development Bank is wholly or partially destroyed or the security is rendered insufficient and the mortgagor, having been given a reasonable opportunity by the *board* of the Agriculture and Rural Development Bank, of providing further security enough to render the whole security sufficient or of repaying such portion of the loan as may be determined by the *board*, has failed to provide such security or to repay such portion of the loan, the whole of the loan shall be deemed to fall due at once and the *board* shall be entitled to take action against the mortgagor under section 88 or section 89 for the recovery thereof.
 Explanation.—A security is insufficient within the meaning of this section unless the value of the mortgaged property exceeds the amount for the time being due on the mortgage by such proportion as may be specified in the bye-laws of the Agriculture and Rural Development Bank.
+
+## Provision 91
+
 91. Power of Board or of Trustee to distrain and sell property, etc.-
 (1) The Board or the Trustee may direct the *board* of an Agriculture and Rural Development Bank to take action against a defaulter under section 88, section 89 or section 90 and if the *board* neglects or fails to do so, the Board or the Trustee may take such action.
 (2) (a) Where such action is taken by the Board, the provisions of this Chapter and of any rules or regulations made in this behalf shall apply in respect thereto as if all references to the Agriculture and Rural Development Bank and to its *board* in the said provisions were references to the State Agriculture and Rural Development Bank and the Board, respectively.
 (b) Where such action is taken by the Trustee, the provisions of this Act and of any rules or regulations made thereunder shall apply in respect thereto as if all references to the Agriculture and Rural Development Bank or to its *board* in the said provisions were references to the Trustee.
+
+## Provision 92
+
 92. Title of purchaser not to be questioned on the ground of irregularity, etc.- Where any property is sold in the exercise or purported exercise of a power of sale under section 89, the title of the purchaser shall not be questioned on the ground that,—
 (a) the circumstances required for authorizing the sale had not arisen, or
 (b) the power of sale was otherwise improperly or irregularly exercised; but any person who has suffered any damage by an unauthorized, improper or irregular exercise of any such power shall have a remedy in damages against the Agriculture and Rural Development Bank.
+
+## Provision 93
+
 93. Mortgage not to be questioned on insolvency of mortgagor.-Notwithstanding anything contained in any law relating to insolvency, a mortgage executed in favour of an Agriculture and Rural Development Bank shall not be called in question on the ground that it was not executed in good faith for valuable consideration or on the ground that it was executed in order to give the Agriculture and Rural Development Bank a preference over the other creditors of the mortgagor.
+
+## Provision 94
+
 94. Appointment of receiver and his powers.- (1) The Board may, on the application of an Agriculture and Rural Development Bank and under circumstances in which the power of sale conferred by section 89 may be exercised, appoint in writing a receiver of the produce and income of the mortgaged property or any part thereof and such receiver shall be entitled either to take possession of the property or collect its produce and income, as the case may be, to retain out of any money realised by him, his expenses of management including his remuneration, if any, as fixed by the Board, and to apply the balance in accordance with the provisions of sub-section (8) of section 69-A of the Transfer of Property Act, 1882 (Central Act IV of 1882).
 (2) A receiver appointed under sub-section (1) may, for sufficient cause and on application made by the mortgagor, be removed by the Board.
 (3) A vacancy in the office of the receiver may be filled up by the Board.
 (4) Nothing in this section shall empower the Board to appoint a receiver where the mortgaged property is already in the possession of a receiver appointed by a civil court.
+
+## Provision 95
+
 95. Mortgagor's powers to lease.- (1) Notwithstanding anything contained in the Transfer of Property Act, 1882 (Central Act IV of 1882), or any other law for the time being in force, a mortgagor shall not grant a lease of the mortgaged property for a period exceeding five years.
 (2) Any lease granted in contravention of the provisions of sub-section (1) shall be void.
+
+## Provision 96
+
 96. Delegation of certain powers by Board.- The Board may, if it thinks fit, delegate all or any of its powers under sections 89, 91 and 94 to an executive *board* constituted by it and consisting of two or more of its members.
+
+## Provision 97
+
 97. Sections 102, 103 and 104 of the Transfer of Property Act, 1882, to apply to notices under this Chapter.- The provisions of sections 102 and 103 of the Transfer of Property Act 1882 (Central Act IV of 1882), and of any rules made by the High Court under section 104 of that Act for carrying out the purposes of the said sections, shall apply, so far as may be, in respect of all notices to be served under this Chapter.
+
+## Provision 97A
+
 97A. Constitution of a common cadre for the employees of primary agriculture and rural development banks.- (1) Notwithstanding anything contained in this Act, rules or the bye-laws, where the Registrar, in the interest of a co-operative movement considers that the creation of a common cadre of employees for primary agriculture and rural development banks which are affiliated to State Agriculture and Rural Development Bank is necessary, he shall authorize the State Agriculture and Rural Development Bank to make regulation as may be necessary to exercise the power of appointment, transfer and disciplinary action in respect of such category of employees of Primary Co-operative Agricultural and Rural Development (PCARD) Bank as may be specified by him. Where the Karnataka State Co-operative Agricultural and Rural Development (KASCARD) Bank is so authorized by the Registrar, the affiliated Primary Co-operative Agricultural and Rural Development (PCARD) Bank shall not have powers to deal with such category of employees except to the extent such regulations may permit.
 (2) The Registrar shall also have power to require the Primary Co-operative Agricultural and Rural Development (PCARD) Banks to make contribution of such sum every year towards expenditure, as the Karnataka State Co-operative Agricultural and Rural Development (KASCARD) Bank is likely to incur for the purpose. If any Primary Co-operative Agricultural and Rural Development (PCARD) Bank fails to pay the said sum, the Registrar or such Officer as may be specified by him within the time specified by him, on the application of the Karnataka State Co-operative Agricultural and Rural Development Bank, and after such enquiry as he may consider necessary, make an order requiring the Primary Co-operative Agricultural and Rural Development (PCARD) Bank to pay the amount, and every such order shall be enforceable against such Primary Co-operative Agricultural and Rural Development (PCARD) Bank, as if it were an award under section 71.
+
+## Provision 98
+
 98. Power to Board of State Agriculture and Rural Development Bank to supervise Agriculture and Rural Development Bank and make regulations.- The Board of the State Agriculture and Rural Development Bank shall have a general power of supervision over Agriculture and Rural Development Bank and may, with the previous sanction of the State Government, by notification in the official Gazette make regulations, not inconsistent with this Act or the rules made thereunder, for all or any of the following matters, namely:—
 (a) for the inspection of the account books and proceedings of Agriculture and Rural Development Bank;
 (b) for the submission of returns and reports by such banks in respect of their transactions;
@@ -1082,10 +1429,22 @@ Explanation.—A security is insufficient within the meaning of this section unl
 (i) generally, for the purpose of safeguarding the interest of the parties, furtherance of activities of such banks, and carrying out the purposes of this Chapter. Chapter XI-A
 SPECIAL PROVISIONS APPLICABLE TO SOCIETIES IN CO-
 OPERATIVE CREDIT STRUCTURE
+
+## Provision 98A
+
 98A. Application of this Chapter.- This chapter shall apply only to co-operative societies in co-operative credit structure.
+
+## Provision 98B
+
 98B. Overriding effect of Chapter XIA.- Notwithstanding anything contrary or inconsistent contained in any other chapter of this Act or rules framed there under or bye-laws of any co-operative society or orders issued there under, the provisions of this chapter shall have overriding effect except the provisions of sections 12, 16, 17, 19A, 20, 27, 27A, 27B, 28, 28A, 28C, 28D 29C, 29E, 29F, 29G, 30, 30B 31, 39A, 39AA, 56, 57A, 63, 64, 65, 70, 72, 108 & 109 and 121 in respect of societies in co-operative credit structure.
+
+## Provision 98C
+
 98C. Approval of bye-laws.- (1) The bye-laws or any amendment to the bye-laws of a co-operative credit structure society shall be registered by the Registrar within thirty days from the date of receipt of the application.
 (2) If the Registrar is satisfied that the proposed bye-laws or the amendments to the bye-laws are contrary to the provisions of the Act and the rules made thereunder, he shall reject the same after recording reasons thereon within thirty days from the date of receipt of the application.
+
+## Provision 98D
+
 98D. Ensuring membership to Depositors.- (1) Every person or group holding a minimum deposit of rupees five thousand for a continuous period of one year in a primary agricultural credit co-operative society shall become a member of the society by subscribing the minimum share capital specified in the bye-laws and shall have full membership with voting rights:
 Provided that a person having deposit of less than rupees five thousand for a period of less than one year shall remain a nominal member.
 (2) A borrower group shall become a member of a primary agricultural credit cooperative society under sub-section (1) of section 16 by subscribing the prescribed share capital specified in the bye-laws and shall have full voting rights.
@@ -1100,20 +1459,47 @@ Provided that in the case of the State Co-operative Bank & a Central Co-operativ
 (iii) XXX;
 (iv) the internal checks and control systems, appointment of auditors, compensation for the audit and other internal administrative issues; and
 (v) the borrowing from any financial institution regulated by the Reserve Bank of India, keeping in mind the interest of the society and its members."
+
+## Provision 98F
+
 98F. Limit on State Government's subscription.- The State Government's subscription in the share capital of any Society under the Co-operative Credit Structure shall not exceed twenty-five percent of the total paid up share capital of such society.
 Provided that the State Government may further reduce its contribution or such society shall have option to further repay the subscription of the State Government and if the society intends to repay the subscription of the State Government, it shall not be prevented from doing so by the State Government.
+
+## Provision 98G
+
 98G. Restriction on number of Government Nominees.- (1) Where the Government has subscribed to share capital, there shall be only one nominee of the State Government in the *board* of the State Cooperative Bank or a Central Cooperative Bank or the State Agriculture and Rural Development Bank or a Agriculture and Rural Development Bank.
 (2) There shall be no nominee of the State Government in the *board* of a primary agricultural credit cooperative society irrespective of whether the State Government has subscribed to the share capital of such society or not.
+
+## Provision 98H
+
 98H. Freedom for affiliation or disaffiliation with a federal society.- (1) A Co-operative Credit Structure society registered under Karnataka Co-operative Societies Act, 1959 shall be eligible to become a member of a Federal cooperative or a Secondary co-operative registered under the provisions of Karnataka Souharda Sahakari Act, 1997.
 (2) A co-operative registered under Karnataka Souharda Sahakari Act, 1997 may become the member of a Federal society or a Secondary society registered under the Karnataka Cooperative Societies Act 1959.
 (3) A co-operative society under the Co-operative Credit Structure shall be at liberty to affiliate or disaffiliate with any Federal society or a Secondary society of its choice keeping in view the financial position of the Federal society or the Secondary society.
 Provided that a resolution approving such affiliation or disaffiliation with a Federal society or a Secondary society shall be passed in the annual general meeting held for the purpose with three fourths majority of the total members.
 Provided further that before dis-affiliation, the society shall discharge its financial liability, if any, to the society from whom it is dis-affiliating.
+
+## Provision 98I
+
 98I. Restriction regarding area of operation.- A co-operative society under Co-operative Credit Structure shall have the freedom of entry and exit at any tier and there shall be no mandatory restrictions of geographical boundaries for the conduct of its business operations.
+
+## Provision 98J
+
 98J. Freedom of investment and deposit.- A co-operative Society under the Co-operative Credit Structure may, subject to the guidelines of the Reserve Bank, if any, invest or deposit its funds in any Bank or financial institution regulated by the Reserve Bank and not necessarily in the federal society to which it is affiliated.
+
+## Provision 98K
+
 98K. Freedom of borrowings.- A co-operative society under Co-operative Credit Structure may obtain loans from any Bank or financial institution regulated by the Reserve Bank and refinance from National Bank or any other financial institution directly or through any Reserve Bank regulated financial institutions and not necessarily from the federal society to which it is affiliated.
+
+## Provision 98L
+
 98L. Guidelines for payment of dividend.- A primary agricultural credit cooperative society may pay dividend in accordance with the guidelines framed by the Registrar in consultation with the National Bank.
+
+## Provision 98M
+
 98M. Contribution to any fund.- The Registrar shall have no powers to direct any co-operative society in Co-operative Credit Structure to contribute to any funds other than those required for improving its net worth or own funds.
+
+## Provision 98N
+
 98N. Disqualification of members of the *board* of Co-operative Credit Structure.- (1) No person shall be nominated or co-opted or allowed to continue as a member of the *board* of a society in co-operative credit structure, if he.-
 (i) is a person who represents a society other than a primary agricultural credit cooperative society or a Agriculture and Rural Development Bank on the *board* of a Central Co-operative Bank or the State Co-operative Bank or the State Agriculture and Rural Development Bank, if such society which he represents has committed a default towards the payments of such Bank on intimation of such defaults by the Chief Executive of the bank concerned;
 (ii) is a person who is a defaulter to discharge the liabilities to a primary agricultural credit cooperative society or a Agriculture and Rural Development Bank or represents a primary agricultural credit cooperative society or a Agriculture and Rural Development Bank on the *board* of a Central Co-operative Bank or the State Cooperative Bank or the State Agriculture and Rural Development Bank, if such society which he represents has committed a default towards the payments of such Bank on intimation of such defaults by the Chief Executive of the bank concerned;
@@ -1124,27 +1510,57 @@ Provided further that before dis-affiliation, the society shall discharge its fi
 (d) who has directly or indirectly, any interest in any subsisting contract made with the society or in any property sold or purchased by the society or in any other transaction of the society, except in any investment made in, or any loan taken from the society, or
 (e) against whom any proceeding for surcharge under section 69 relating to any cooperative society is pending, or
 (f) against whom a criminal proceeding relating to any transaction of a any co-operative society is pending in which cognizance has been taken.
+
+## Provision 98O
+
 98O. Applicability of Section 20 and Section 29C to the election of a new *board*.- The provisions of section 20 and section 29C shall be applicable for election of a new *board* of a society in co-operative credit structure.
 98P. XXX
+
+## Provision 98Q
+
 98Q. Elections.- (1) The election to the *board* of a co-operative society under the Co-operative Credit Structure shall be conducted in accordance with the provisions of the sub-section (2) of section 39A and in case of supersession of the *board* of such co-operative society, the election shall be conducted within two months from the date of supersession:
 Provided that in circumstances beyond control, the State Government may allow holding of such elections within a period not exceeding six months from the date of supersession.
 (2) A member of the *board* of a Primary Agriculture Credit Cooperative Society which has been superseded under this Act shall not be eligible to be re-elected, re-appointed, re-nominated or re-co-opted as a member of the *board* for a period of four consecutive years from the date of supersession.
+
+## Provision 98R
+
 98R. The Prudential norms.- The prudential norms including Capital to Risk Weighted Assets Ratio shall be prescribed by the Registrar for all the Primary Agricultural Credit Cooperative Societies in consultation with the National Bank.
+
+## Provision 98S
+
 98S. Removal of Directors and Chief Executive Officers.- (1) The members of the *board* or chief executive officers of the State Co-operative Bank and Central Co-operative Banks shall fulfill the criteria stipulated by the Reserve Bank for the time being in force.
 (2) A member of the *board* of the State Cooperative Bank or a Central Co- operative Bank or a person holding the post of chief executive officer who does not fulfill the criteria stipulated by the Reserve Bank shall be treated as ineligible for such post and if such person is holding the post, he shall be removed by the Registrar or the appointing authority, as the case may be, within two months of being so advised by the Reserve Bank or the National Bank. However, the existing elected members of the *board* holding their post as such members on the date of the commencement of Karnataka Cooperative Societies (Amendment) Act 2009 shall continue to hold their offices till the expiry of their remaining term.
 98T. XXX
+
+## Provision 98U
+
 98U. Audit of accounts.- The State Co-operative Bank and a Central Co-operative Bank shall cause audit and certification of its accounts by a Chartered Accountant selected by it from the panel approved by the National Bank.
+
+## Provision 98V
+
 98V. Special audit of Co-operative Credit Structure.- The Director of Co-operative Audit shall arrange to conduct the special audit of the State Cooperative Bank or Central Co-operative Banks on the request of the Reserve Bank in the manner and form stipulated by the Reserve Bank and also arrange to furnish a copy of the report of such special audit to the Reserve Bank and National Bank within the time stipulated. The provisions relating to audit of accounts made under this Act shall also apply to such special audit.
+
+## Provision 98W
+
 98W. Restriction for using the word 'Bank'. - No primary agricultural credit society or its federation or association shall, except those which are permitted to act as a Bank under the Banking Regulation Act, 1949 (Central Act 10 of 1949), be registered with the word 'Bank', 'Banker', 'Banking' or any other derivative of the word 'Bank' in its registered name or shall use the same as a part of its name:
 Provided that where any primary agricultural credit society or its federation or association, except those which are permitted to act as a Bank under the Banking Regulation Act, 1949 (Central Act 10 of 1949), has been registered with the word 'Bank' or any of its derivatives as a part of its name or has been using the same as a part of its name before the commencement of the Karnataka Co-operative Societies (Amendment) Act 2009, it shall within three months from the date of such commencement, change its name so as to remove the word 'Bank' or its derivative, if any, from its name:
 Provided further that where any such society fails to comply with the above provisions within the period specified therein, the Registrar shall order the winding up of such society after giving a reasonable time and opportunity to the *board* of such society for complying with the above provisions.
+
+## Provision 98X
+
 98X. Implementation of regulatory prescriptions of Reserve Bank.- (1) The Registrar shall ensure the implementation of regulatory prescription given by the Reserve Bank, including recommendation for supersession of the *board* and winding up of the State Co-operative Bank and Central Co-operative Banks, within one month from the date of receipt of the advice from the Reserve Bank or within such time as may be permitted by the Reserve Bank.
 (2) The Registrar shall, on being advised by the Reserve Bank for supersession or winding up, ensure that the administrator or the liquidator as the case may be, is appointed within one month from the date of receipt of the advice from the Reserve Bank or within such time as may be permitted by the Reserve Bank.
 (3) If, in the opinion of the Reserve Bank or the National Bank, the chief executive officer of the State Co-operative Bank or a Central Co-operative bank does not fulfill eligibility criteria specified by the Reserve Bank, the Registrar shall direct compliance of the orders of the Reserve Bank or, as the case may be, the National Bank within two months of being so advised by the Reserve Bank or the National Bank.
 (4) If in the opinion of the Reserve Bank or the National Bank, a person has been co-opted as a member of the *board* of the State Cooperative Bank or a Central Cooperative Bank without having the requisite special knowledge or experience in such fields as may be stipulated by the Reserve Bank, the Registrar shall, on being advised by the Reserve Bank or the National Bank, direct compliance of the orders of the Reserve Bank or, as the case may be, the National Bank within two months of being so advised by the Reserve Bank or the National Bank. 98Y XXX
 CHAPTER XII EXECUTION OF AWARDS, DECREES, ORDERS AND DECISIONS.
+
+## Provision 99
+
 99. Enforcement of charge.- Notwithstanding anything contained in Chapter IX, or any other law for the time being in force, but without prejudice to any other mode of recovery provided in this Act, the Registrar or any person subordinate to him empowered by the Registrar in this behalf, may, on the application of a co-operative society, make an order directing the payment of any debt or outstanding demand due to the society by any member or past or deceased member, by sale of the property which is subject to a charge under sub-section (1) of section 32:
 Provided that no order shall be made under this section, unless the member, past member or the nominee, heir or legal representative of the deceased member, has been served with a notice of the application and has failed to pay the debt or outstanding demand within seven days from the date of such service.
+
+## Provision 100
+
 100. Recovery of moneys due to Societies.- (1) Notwithstanding anything contained in Chapter IX or any other law for the time being in force, on an application made by an approved society for the recovery of arrears of any sum advanced by it to any of its members on account of the financing of crops or seasonal finance and on its furnishing a statement of accounts in respect of the arrears, the Registrar may, after making an enquiry in such manner as may be prescribed, grant a certificate for the recovery of the amount stated therein to be due as arrears:
 Provided that if the determination of the amount due from any person to the society depends upon decisions on complicated questions of fact or law, the Registrar shall dispose of the case in accordance with the provisions of section 71 as if it were a dispute referred to him for decision under secstion 70.
 (2) A certificate granted by the Registrar under sub-section (1) shall be final and conclusive. The arrears stated to be due therein shall be recoverable as arrears of land revenue or according to the procedure provided in section 101:
@@ -1154,6 +1570,9 @@ Explanation.—For the purpose of this section,—
 (i) “approved society” shall mean a society of such class of societies declared to be approved societies for purposes of this section by rules;
 (ii) “financing of crops” shall mean advancing of loans for the raising of crops during the ploughing season or later for ploughing, weeding, harvesting, purchase of seeds, manure or for such other purposes XXX such loans being repayable during the season when the crops for which the loans were advanced are harvested;
 (iii) "seasonal finance" shall mean the advancing of loans for the purposes enumerated in item (ii) above, such loans being repayable on or before the 31st March following or such other date as may be specified by the financing bank or the credit agency.
+
+## Provision 101
+
 101. Execution of orders, etc.- (1) Every order made by the Registrar under sub-section (1) of section 69 or under section 99, every decision or award made under section 71, every order made by the Liquidator under section 74 and every order made by the Tribunal under sections 105 and 107, and every order made under section 106 or 108 shall subject to any other provision of this Act be binding on the person or co-operative society against whom the order, decision or award has been obtained or passed and shall, if not carried out,—
 (a) on a certificate signed by the Registrar, or any person authorized by him in this behalf, be deemed to be a decree of a civil court and shall be executed in the same manner as a decree of such court; or
 (b) be executed according to the law and under the rules for the time being in force for the recovery of arrears of land revenue:
@@ -1167,23 +1586,41 @@ Provided that where the Registrar or the authorized person considers that the cl
 (ii) Where, upon the said investigation, the Registrar or the authorized person is satisfied that for the reason stated in the claim or objection, such property was not, at the date of the attachment, in the possession of the person or co-operative society against whom the order, decision or award has been obtained or passed (hereinafter in this section referred to as the “judgment-debtor”) or of some person in trust for the judgement-debtor or in the occupancy of a tenant or other person paying rent to the judgement-debtor or that, being in the possession of the judgement-debtor at the said date, it was so in his possession, not in his own account or as his own property, but on account of or in trust for some other person, or partly on his own account and partly on account of some other person, the Registrar or the authorized person shall make an order releasing the property, wholly or to such extent as he thinks fit, from attachment.
 (iii) Where the Registrar or the authorized person is satisfied that the property was, on the said date, in the possession of the judgement-debtor as his own property and not on account of any other person, or was in the occupancy of a tenant or other person paying rent to him, the Registrar or the authorized person shall disallow the claim;
 (iv) Where a claim or an objection is preferred, the party against whom an order is made may within a period of one year from the date of such order, institute a suit in a civil court to establish the right which he claims to the property in dispute; but, subject to the result of such suit, if any, the order of the Registrar or the authorized person shall be conclusive.
+
+## Provision 101A
+
 101A. Transfer of property made after issue of certificate void against co-operative society.- Any private transfer or delivery of, or encumbrance or charge on, property made or created after the issue of the certificate of the Registrar or any person authorized by him in this behalf under section 101 shall be null and void as against the co-operative society on whose application the said certificate was issued.
+
+## Provision 101B
+
 101B. Transfer of property which cannot be sold.- (1) When in any execution of an order sought to be executed under section 101, any property cannot be sold for want of buyers, if such property is in the occupancy of the defaulter, or of some person on his behalf or of some person claiming under a title created by the defaulter after the issue of the certificate by the Registrar or any person authorized by him under section 101, the Court, or the Deputy Commissioner or the Registrar, as the case may be, may, notwithstanding anything contained in any law for the time being in force, direct that the said property or any portion thereof shall be transferred in the manner prescribed, to the co-operative society which has applied for the execution of the said order.
 (2) Where property is transferred to the co-operative society under sub-section (1) or where the property is sold under section 101, the Court, the Deputy Commissioner or the Registrar, as the case may be, may in accordance with the rules place the society or the purchaser, as the case may be, in possession of the property transferred or sold.
 (3) Subject to such rules as may be made in this behalf, and to any rights, encumbrances, charges or equities lawfully subsisting in favour of any person, such property or portion thereof shall be held under sub-section
 (1) by the said society on such terms and conditions as may be agreed upon between the Court, the Deputy Commissioner or the Registrar, as the case may be, and the said society.
 (4) Subject to the general or special orders of the State Government, the Deputy Commissioner or the Registrar may delegate to an officer not below the rank of an Assistant Commissioner or an Assistant Registrar, the powers exercisable by the Deputy Commissioner or the Registrar under this section.
 101C. x x x
+
+## Provision 102
+
 102. Registrar or person empowered by him to be a civil court for certain purposes.- The Registrar or any person empowered by him in this behalf shall be deemed, when exercising any powers under this Act for the recovery of any amount by the attachment and sale or by sale without attachment of any property, or when passing any orders on any application made to him for such recovery or for taking a step-in-aid of such recovery, to be a civil court for the purposes of Article 182 of the First Schedule to the Limitation Act, 1963).
+
+## Provision 103
+
 103. Attachment of property before award or order.- (1) If the Registrar is satisfied on an application, report, enquiry or otherwise, that any person with intent to delay or obstruct the enforcement of any order, decision or award that may be made against him under the provisions of this Act,—
 (a) is about to dispose of the whole or any part of his property, or
 (b) is about to remove the whole or any part of his property from the jurisdiction of the Registrar, the Arbitrator or Liquidator, as the case may be, he may, unless adequate security is furnished, direct the attachment of the said property; and such attachment shall have the same effect as if made by a competent civil court.
 (2) Where the Registrar directs attachment of the property under sub-section (1), he shall issue a notice calling upon the person whose property is so attached to furnish security which he thinks adequate within a specified period; and if the person fails to provide the security so demanded, the Registrar may confirm the order and after the decision in the dispute or the completion of the proceedings referred to in the foregoing sub-section may direct the disposal of the property so attached towards the claim if awarded.
 (3) Attachment made under this section shall not affect the rights, subsisting prior to the attachment of the property, of persons not parties to the proceedings in connection with which the attachment is made, or bar any person holding a decree against the person whose property is so attached from applying for the sale of the property under attachment in execution of such decree.
+
+## Provision 104
+
 104. Recovery of sums due to Government.- (1) All sums due from a co-operative society or from an office bearer or member or past member of a co-operative society as such to Government including any costs awarded to Government under any provision of this Act, may, on a certificate issued by the Registrar or the Director of Co-operative Audit in this behalf, be recovered in the same manner as arrears of land revenue.
 (2) Sums due from a society to Government and recoverable under sub-section (1) may be recovered, firstly, from the property of the society; secondly, in the case of a society the liability of the members of which is limited, from the members, past members or the estates of deceased members, subject to the limit of their liability; and, thirdly, in the case of other societies, from the members, past members or the estates of deceased members:
 Provided that the liability of past members and the estates of deceased members shall in all cases be subject to the provisions of section 25.
 (3) Notwithstanding anything contained in the preceding sub-sections, the audit fee due from a co-operative society may also be recovered in such manner as may be prescribed.
+
+## Provision 104A
+
 104A. Application of this Chapter to Co-operative Societies in other States.- The provisions of this Chapter and all rules made under this Act relating to, or in any manner connected with the recovery of the sum, specified in section 103 shall apply with such modifications if any, as may be directed by the State Government in regard to the recovery of like sums due to co-operative societies registered or deemed to be registered under any law for the time being in force in any State in India notified in this behalf by the State Government in the official Gazette as if such co-operative societies had been registered in the State of Karnataka under this Act.
 CHAPTER XIII APPEALS, REVISION AND REVIEW.
 
@@ -1197,6 +1634,9 @@ CHAPTER XIII APPEALS, REVISION AND REVIEW.
 (e) any order made under section 103 with a view to preventing any delay or obstruction in the execution of any order, decision or award that may be made under sections 69 and 71; or
 (f) any order passed under section 69; may, within sixty days from the date of the decision, award or order, as the case may be, appeal to the Tribunal.
 (2) No appeal against an order, decision or award for payment of money shall be considered by the Appellate Authority under sub-section(1) unless it is accompanied by satisfactory proof for having deposited with the concerned society twenty five percent of the amount due in terms of the order, decision or award. After the disposal of the appeal, the amount so deposited shall be adjusted towards the amount payable by the appellant and in case no amount is required to be paid by the Appellant, the amount so deposited shall be refunded to him by the Society.
+
+## Provision 105A
+
 105A. Appeals relating to admission of members to societies.- (1) Any person who has made an application for admission as a member under sub-section (3) of section 16 may appeal to the Registrar against any refusal of the co-operative society to admit him as a member or against any failure on its part within the period referred to in sub-section (4) of section 16 to admit him as a member or to send a notice of its refusal to admit.
 (2) Every appeal under sub-section (1) shall be made by a petition in writing within sixty days by the person seeking admission of the communication of refusal, or within sixty days on which the admission shall be deemed to have been refused under sub-section (4) of section 16 as the case may be. x x x
 (3) The Registrar shall after giving a notice to the Co-operative Society and also to the person seeking admission, and giving a reasonable opportunity of being heard, pass such orders as deemed fit. The Co-operative Society shall give effect to the decision within fifteen days of the receipt of the order.
@@ -1234,7 +1674,13 @@ Explanation.- x x x
 (5) The appeal shall be decided within a period of twelve months excluding the period of stay granted by a Court if any. However, the Registrar may for the reasons to be recorded in writing extend the period not exceeding eighteen months.
 Provided that the State Government shall, on a report made by the Registrar, may extend the period beyond eighteen months if it is satisfied that, there are genuine/valid grounds for such extension.
 (6) No appeal against an order for execution of an order, decision or award for payment of money shall be entertained by the Appellate Authority under sub-section(1) unless it is accompanied by satisfactory proof for having deposited with the concerned society, twenty five percent of the amount in terms of the order, decision or award. After the disposal of the appeal, the amount so deposited shall be adjusted towards the amount payable by the appellant and in case no amount is required to be paid by the Appellant, the amount so deposited shall be refunded to him by the Society.
+
+## Provision 107
+
 107. Revision by Tribunal.- Subjects to the provisions of section 108A, the Tribunal may suo motu or on application of any person aggrieved call for and examine the record of any proceedings in which an appeal lies to it for the purpose of satisfying itself as to the legality or propriety of any decision or order passed and if in any case it shall appear to the Tribunal that any such decision or order should be modified, annulled or revised, the Tribunal may pass such order thereon as it may deem fit.
+
+## Provision 108
+
 108. Powers of revision of State Government.- Subject to the provisions of section 108A, the State Government suo motu at any time, and, on application of any person aggrieved, within a period of six months from the date of any order, may call for and examine the record of any case or proceedings of any officer subordinate to it except those subject to appeal or revision by the Tribunal or those in respect of which an appeal has been made to the State Government or other authorities under section 106 and the State Government after such enquiry as it deems fit is satisfied that the order of the officer is contrary to law and has resulted in a miscarriage of justice, pass such orders thereon as the State Government deems just:
 Provided that no order shall be made to the prejudice of any person under this section unless he has been given a reasonable opportunity of being heard.
 
@@ -1245,6 +1691,9 @@ Provided that no order shall be made to the prejudice of any person under this s
 (ii) a scheme of amalgamation or reorganization of a co-operative bank is given effect to; or
 (iii) an order for the removal of the *board* and the appointment of an Administrator and Special Officer in respect of a co-operative bank, has been made, there shall be no appeal or revision against such order or action and the sanction or requisition of the Reserve Bank shall not be liable to be called in question in any court of law.
 CHAPTER XIV oFFENCES AND PENALTIES.
+
+## Provision 109
+
 109. Offences.- (1) Any person other than a co-operative society carrying on business under any name or title of which the word “Co-operative” or its equivalent in any Indian language, is part, without the sanction of the State Government, shall be punishable with a fine which may extend to two thousand rupees.
 (1A) If default is made in giving effect to the order of the Registrar within the period specified in sub-section (3) of section 105A, the co-operative society and every office bearer of the society who is in default shall be punishable with fine which may extend to one thousand rupees or with further fine which may extend to one hundred rupees for every day after the first during which the default continues.
 (2) Any member or past member or the nominee, heir or legal representative of a deceased member of a co-operative society who contravenes the provisions of section 32 or 33 by disposing of any property in respect of which the society is entitled to have a first charge under that section or do any other act to the prejudice of such claim, shall be punishable with fine which may extend to five thousand rupees.
@@ -1280,6 +1729,9 @@ CHAPTER XIV oFFENCES AND PENALTIES.
 (19) Every member of the board who and the chief executive who fail to file annual returns with the Registrar as per section 27B shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to five thousand rupees or with both;
 (20) Every member of the board which fails and the chief executive who fails to provide necessary books, records and information within time and assist the cooperative election commission for the conduct of elections within the time stipulated under section 39AA shall be punishable with imprisonment for a term of six months or with fine of ten thousand rupees or with both;
 (21) Any person who, before, during or after the election of the members of the board or office-bearers, adopts any corrupt practice under section 39C or commits any electoral offences under section 39K shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to ten thousand rupees or with both.
+
+## Provision 110
+
 110. Offences by Companies.- (1) Where an offence under sub-section
 (1) or sub-section (4) of section 109 or under any rule has been committed by a company, every person who, at the time the offence was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
 Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in the aforesaid sub-section or in any rules, if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.
@@ -1287,10 +1739,16 @@ Provided that nothing contained in this sub-section shall render any such person
 Explanation.—For the purposes of this section,—
 (a) “company” means a body corporate, and includes a firm or other association of individuals; and
 (b) “director” in relation to a firm means a partner of the firm.
+
+## Provision 110A
+
 110A. Power to compound offences.- (1) The Registrar may accept from any person against whom a reasonable suspicion exists that he has committed any offence punishable under sub-sections (1), (1A), (2), (5), (7),
 (9), (13) and (14) of section except an offence in respect of contravention of section 63 sum of money not exceeding one thousand rupees by way of composition for the offence which such person is suspected to have committed.
 (1A) The Director of Co-operative Audit may accept from any person against whom a reasonable suspicion exists that he has committed an offence in respect of contravention of section 63 punishable under sub-section (9) of section 109, a sum of money not exceeding one thousand rupees by way of composition for the offence which such person is suspected to have committed.
 (2) On the payment of such money to the Registrar or the Director of Co-operative Audit, as the case may be the suspected person if in custody, shall be discharged, the property, if any, seized shall be released and no further proceeding shall be taken against such person or property.
+
+## Provision 111
+
 111. Cognizance of offences.- (1) No court inferior to that of a Magistrate of the First Class shall try any offence under this Act.
 (2) No prosecution shall be instituted under this Act without the previous sanction of,-
 (a) the Director of Co-operative Audit in respect of matters arising out of audit other than matters relating to co-operative credit structure society;
@@ -1301,14 +1759,29 @@ Provided that no sanction of the Registrar or the Director of Cooperative Audit 
 (ii) if the Director of Co-operative Audit or the Registrar, as the case may be is satisfied that the person concerned has acted in good faith.
 CHAPTER XV
 MISCELLANEOUS 111-A. x x x 111-B. Preservation of records.- The books and every records of a co-operative society shall be preserved for such period as the Registrar may from time to time by general or special order direct. A list of records destroyed shall be prepared and kept by the Chief Executive.
+
+## Provision 112
+
 112. Prohibition against the use of the word "Co-operative".- No person other than a co-operative society shall trade or carry on business under any name or title of which the word “co-operative” or its equivalent in any Indian language is part:
 Provided that nothing in this section shall apply to the use by any person or his successor in interest of any name or title under which he carried on business at the date on which the Co-operative Societies Act, 1912 (Central Act II of 1912), came into operation.
+
+## Provision 113
+
 113. Address of a co-operative society.- (1) Every co-operative society shall have an office and address registered in accordance with the rules to which all notices and communications may be sent and shall send to the Registrar notice of any change thereof within thirty days of the change.
 (2) All the meetings including the general body meetings of a co-operative society shall be held in its registered office:
 Provided that any such meeting may, XXX be held at any other place within the same city, town or village where the registered office is situated if there is no sufficient accommodation to hold such meeting in the registered office.
+
+## Provision 114
+
 114. Copy of Act, rules and bye-laws to be open to inspection.-Every co-operative society shall keep a copy of this Act, the rules and its bye-laws open to inspection free of charge at all reasonable times at the registered office of the society.
 115. x x x
+
+## Provision 116
+
 116. Orders to be pronounced.- Every order, decision or award made or given by the Registrar, or any officer or other person or a Liquidator, under this Act, shall be pronounced on the day on which the case is finally heard or on some future day of which due notice shall be given to the parties.
+
+## Provision 117
+
 117. Procedure for settlement of disputes and power of the Registrar or any other person to whom a dispute is referred for decision under section 70.- (1) The Registrar or any other person to whom a dispute is referred for decision under section 70, hearing a dispute under section 71 shall hear the dispute in the manner prescribed, and shall have power to summon and enforce attendance of witnesses including the parties interested or any of them and to compel them to give evidence on oath, affirmation or affidavit, and to compel the production of documents by the same means and as far as possible in the same manner, as is provided in the case of a civil court by the Code of Civil Procedure, 1908.
 (2) XXX
 (3) (a) If the Registrar or any other person to whom a dispute is referred is satisfied that a person, whether he be a member of the co-operative society or not, has acquired any interest in the property of a person who is a party to a dispute, he may order that the person who has acquired the interest in the property may join as a party to the dispute; and any decision that may be passed on the reference by the Registrar or his nominee or any other person shall be binding on the party so joined, in the same manner as if he were an original party to the dispute.
@@ -1325,8 +1798,17 @@ Provided that any such meeting may, XXX be held at any other place within the sa
 (d) any matter concerning the winding up and the dissolution of a co-operative society.
 (2) While a co-operative society is being wound up, no suit or other legal proceedings relating to the business of such society shall be proceeded with, or instituted against, the Liquidator as such or against the society or any member thereof, except by leave of the Registrar and subject to such terms as he may impose.
 (3) Save as provided in this Act, no order, decision or award made under this Act shall be questioned in any court on any ground whatsoever.
+
+## Provision 119
+
 119. Application of Limitation Act.- The provisions of sections 4, 5, 12 and 14 of the Indian Limitation Act, 1908, shall be applicable to the filing of any appeal or application for revision under this Act.
+
+## Provision 120
+
 120. Power to exempt societies from conditions of registration.-Notwithstanding anything contained in this Act, the State Government may, by special order published in the official Gazette in each case and subject to such conditions, if any, as it may impose, exempt any co-operative society from any of the requirements of this Act as to registration.
+
+## Provision 121
+
 121. Power to exempt societies.- The State Government may, by general or special order published in the Official Gazette, exempt any co-operative society or any class of societies from any of the provisions of this Act, or may direct that such provisions shall apply to such society or class of societies with such modifications as may be specified in the order
 
 ## Provision 122
@@ -1334,9 +1816,15 @@ Provided that any such meeting may, XXX be held at any other place within the sa
 122. Register of Members.- Any register or list of members or shares kept by any co-operative society shall be prima facie evidence of any of the following particulars entered therein:—
 (a) the date on which the name of any person was entered in such register or list as a member;
 (b) the date on which any such person ceased to be a member.
+
+## Provision 123
+
 123. Proof of entries in co-operative societies, books.- (1) A copy of any entry in a book of a co-operative society regularly kept in the course of its business, shall, if certified in such manner as may be prescribed, be received in any suit or legal proceedings as prima facie evidence of such entry and shall be admitted as evidence of the matters, transactions and accounts therein recorded in the same manner and to the same extent as the original entry itself is admissible.
 (2) A co-operative society may grant copies of any document obtained and kept by it in the course of its business, or of any entries in such document; and any copy so granted shall, when certified in such manner as may be prescribed, be admissible in evidence for any purpose in the same manner and to the same extent as the original document, or the entries therein, as the case may be.
 (3) No office bearer of a co-operative society and no office bearer in whose office the books of a co-operative society are deposited after liquidation shall, in any legal proceedings to which the society or the Liquidator is not a party, be compelled to produce any of the society’s books or documents the contents of which can be proved under this section, or to appear as a witness to prove the matters, transactions and accounts therein recorded, except under order of the court, Tribunal or the Arbitrator made for special cause.
+
+## Provision 124
+
 124. Service of notice under the Act.- Every notice or order issued or made under this Act may be served on any person, by properly addressing it to the last known place of residence or business of such person prepaying and posting by registered post a letter containing the notice or order and unless the contrary is proved, such service shall be deemed to have been effected at the time at which the letter would be delivered in the ordinary course
 Provided that a notice relating to any meeting or election of a Co-operative society, other than the meeting convened for the purpose of election of office bearers, shall be published on the notice boards of the society at its registered office and its branches, and,-
 (a) sent by bulk posting at places wherever the facility is available; or
@@ -1344,14 +1832,35 @@ Provided that a notice relating to any meeting or election of a Co-operative soc
 (c) sent by ordinary post and published in,-
 (i) one Kannada news paper having wider circulation at places where the co-operative societies whose area of operation is less than a district, are situated or
 (ii) one Kannada newspaper and one English newspaper having wider circulation at places where the co-operative societies, whose area of operation extends to a district and above and to the whole of the state, are situated
+
+## Provision 125
+
 125. Notice necessary in suits.- No suit shall be instituted against a co-operative society or any of its officers in respect of any act touching the constitution, management or the business of the society until the expiration of two months next after notice in writing has been delivered to the Registrar, or left at his office, stating the cause of action, the name, description and place of residence of the plaintiff and the relief which he claims; and the plaint shall contain a statement that such notice has been so delivered or left.
+
+## Provision 126
+
 126. Acts of co-operative societies not to be invalidated by certain defects.- No act of a co-operative society or any *board* or of any officer shall be deemed to be invalid by reason only of the existence of any defect in the constitution of the society or the *board* or in the appointment or election of an officer or on the ground that such officer was disqualified for his appointment.
 126A. x x x
+
+## Provision 127
+
 127. Indemnity.- No suit, prosecution or other legal proceedings shall lie against the Registrar or any person subordinate to him or acting on his authority or the Director of Co-operative Audit or any other person subordinate to him acting on his authority or against the new *board* of the co-operative society or the Administrator or the Special Officer appointed under section 30 or section 30A in respect of anything in good faith done or purporting to have been done under this Act.
+
+## Provision 127A
+
 127A. Office bearers, members and employees of co-operative societies to be public servants.- Every office bearer of a co-operative society, every member of a *board* and every employee of a co-operative society including sale and recovery officers shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code.
+
+## Provision 128
+
 128. Companies Act, 1956, not to apply.- The provisions of the Companies Act, 1956 (Central Act 1 of 1956), shall not apply to co-operative societies.
 128A. XXX
+
+## Provision 128B
+
 128B. Duties of police officer.- It shall be the duty of every police officer to assist the Registrar or any person subordinate to the Registrar reasonably demanding his aid for the lawful exercise of any power vesting in the Registrar or such person under this Act or any rule or bye-law made thereunder.
+
+## Provision 129
+
 129. Powers to make rules.- (1) The State Government may, for the whole or any part of the State and for any class of co-operative societies, after previous publication, by notification in the official Gazette, make rules to carry out the purpose of this Act.
 (2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—
 (a) the applicant to whom the order refusing the registration of a co-operative society may be sent by the Registrar;
@@ -1403,50 +1912,35 @@ Provided that a notice relating to any meeting or election of a Co-operative soc
 (ll) any other matter necessary for giving effect to the purposes of this Act.
 (3) In making a rule under this section, the State Government may provide that a person guilty of a breach thereof shall be punishable with fine which may extend to two hundred rupees.
 (4) A rule under this Act may be made with retrospective effect and when such a rule is made the reasons for making the rule shall be specified in a statement laid before both Houses of the State Legislature. Subject to any modification made under section 130, every rule made under this Act shall have effect as if enacted in this Act.
+
+## Provision 129A
+
 129A. Model bye-laws.- (1) In respect of any of the matters specified in the rules made in accordance with clause (c) of sub-section (2) of section 129, the Registrar may by notification, make model bye-laws and different model bye-laws may be made for different classes of societies.
 (2) The Registrar may by order direct any co-operative society or class or classes of co-operative societies to adopt the model bye-laws in respect of any matter within such period not being less than three months from the date of receipt of the direction by the society.
 (3) If a co-operative society fails to take any action for adopting the model bye-laws with or without modifications, the Registrar may by order declare that the said model bye-laws shall be deemed to have been adopted by such society from such date as may be specified in such order and such bye-laws come into force accordingly.
+
+## Provision 130
+
 130. Rules and orders to be laid before State Legislature.- Every notification issued under sections 37, 54 and 132, every order made under sections 120 and 121, and every rule made under section 129 shall, as soon as may be, after it is issued or made be laid before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more sessions and if before the expiry of the said period, either House of the State Legislature makes any modification in the notification, order or rule or directs that the notification, order or rule shall not have effect and if the modification or direction is agreed to by the other House, the notification, order or rule shall thereafter have effect only in such modified form or be of no effect, as the case may be.
+
+## Provision 131
+
 131. Repeal and savings.- The Bombay Co-operative Societies Act, 1925 (Bombay Act VII of 1925) as in force in the Belgaum Area, the Madras Co-operative Societies Act, 1932 (Madras Act IV of 1932) and the Madras Co-operative Land Mortgage Banks Act, 1934 (Madras Act X of 1934) as in force in the Mangalore and Kollegal Area, the Coorg Co-operative Societies Act, 1936 (Coorg Act II of 1936) as in force in Coorg District, the Mysore Co-operative Societies Act, 1948 (Mysore Act LII of 1948), as in force in the Mysore Area the Hyderabad Co-operative Societies Act, 1952 (Hyderabad Act XVI of 1952), and the Hyderabad Co-operative Land Mortgage Banks Act, 1349 F (Hyderabad Act II of 1349 Fasli) as in force in the Gulbarga Area, are hereby repealed:
 Provided that any co-operative society existing on the date of commencement of this Act which has been registered or deemed to be registered under any of the aforesaid repealed enactments shall be deemed to be registered under this Act; and the bye-laws of such society shall so far as they are not inconsistent with the provisions of this Act or the rules made thereunder, continue in force until altered or rescinded in accordance with the provisions of this Act and the rules made thereunder:
 Provided further that subject to the preceding proviso section 6 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899) shall be applicable in respect of the repeal of the said enactments and sections 8 and 24 of the said Act shall be applicable as if the said enactments had been repealed and re-enacted by a Karnataka Act.
+
+## Provision 132
+
 132. Power to remove difficulties.- (1) If any difficulty arises in giving effect to the provisions of this Act or clarifications if any in consequence of the transition to the said provisions from the provisions of the Acts in force immediately before the commencement of this Act, the State Government, may, by notification in the official Gazette, make such provisions as appear to it to be necessary or expedient for removing the difficulty.
 (2) If any difficulty arises in giving effect to the provisions of this Act (otherwise than in relation to the transition from the provisions of the Acts in force before the commencement of this Act), the State Government may by notification make such provisions, not inconsistent with the purposes of this Act, as appear to it to be necessary or expedient for removing the difficulty. KARNATAKA ACT NO. 06 OF 2010
 THE KARNATAKA CO-OPERATIVE SOCIETIES (AMENDMENT) ACT, 2010
 An Act further to amend the Karnataka Co-operative Societies Act, 1959. Whereas it is expedient to amend the Karnataka Co-operative Societies Act, 1959 (Karnataka Act 11 of 1959) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty first year of the republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Co-operative Societies (Amendment) Act, 2010.
-(2) Sections 2, 3, 4, 6, 8, 9, 12, 13, 14, 15, 16, 17, 18, 19, 21, 28, 29, 30 excluding section 98D sought to be inserted therein 33, 34 and 35 shall be deemed to have come into force with effect from the third day of November, 2009. Sections 1, 5, 7, 10, 11, 20, 22, 23, 24, 25, 26, 27, 31, 32 and 37 shall come into force at once. Section 98D sought to be inserted by section 30 shall come into force on such date as the State Government may by notification in the Official Gazette, appoint.” (Section 2 to 35 incorporated in the principal Act)
-36. Power to remove difficulty.- (1) If any difficulty arises in giving effect to the provisions of the Principal Act as amended by this Act, the State Government may, by notification in the Official Gazette, make such provisions as appears to it to be necessary or expedient for removing the difficulty:
-Provided that no such notification shall be issued under this section after the expiry of two years from the date of commencement of the relevant provision under the Karnataka Co-operative Societies (Amendment) Act, 2010.
-(2) Every notification issued under this section shall, as soon as may be, after it is made, be laid before the State Legislature.
-37. Repeal and Savings.- (1) The Karnataka Co-operative Societies (Amendment) Ordinance, 2009 (Karnataka Ordinance No. 8 of 2009) is hereby repealed.
-(2) Notwithstanding such repeal anything done or any action taken under the principal Act as amended by the said Ordinance, shall be deemed to have been done or taken under the Principal Act as amended by this Act.
-NOTIFICATION I Bangalore, dated the 25th May, 1960. No. A & F 21 CAD 59 (II) In exercise of powers conferred by sub-section (3) of Section 1 of the Mysore Co-operative Societies Act, 1959 (Mysore Act 11 of 1959), the Government of Mysore hereby appoint the 1st day of June 1960, as the date on which the said Act shall come into force. By Order and in the name of the Governor of Mysore, (B. BEERAPPA) Secretary to Government, Agriculture and Forest Department. II Bangalore, dated 22nd–23rd June, 1965.No. DPC 88 CBA 64. S.O. 2640.—In exercise of the powers conferred by sub-section (2) of Section 1 of the Mysore Co-operative Societies (Amendment) Act, 1964 (Mysore Act 40 of 1964), the Government of Mysore hereby appoints the Twenty-sixth day of June 1965, as the date on which the said Act shall come into force. By Order and in the name of the Govenor of Mysore, (L. S. GAI) Under Secretary. III Bangalore, dated 11th April 1968 No. DPC 257 CMD 65 S.O. 526.—In exercise of the powers conferred by sub-section (3) of Section 1 of the Mysore Agricultural Produce Marketing (Regulation) Act, 1966 (Mysore Act 27 of 1966), the Government of Mysore hereby appoints the first day of May 1968, as the date on which the said Act, shall come into force. (Published in Karnataka Gazette, Extraordinary, PART IV—2C(ii) No. 314, dated 11th April, 1968.) IV Bangalore, dated the 30th December 1967 No. FD 421 CSL 67. S.O. 2511.—In exercise of the powers conferred by sub-section (2) of Section 1 of the Mysore Sales Tax (Amendment) Act, 1967 (Act No. 16 of 1967), the, Government of Mysore hereby appoints the 1st day of January 1968, as the date on which all the provisions of the said Act shall come into force. By Order and in the name of the Governor of Mysore, (N. S. BHARATH) Deputy Secretary to Government Finance Department. V Bangalore, dated 17th July 1975. No. PD 87 PCM 71 S.O. 2050.—In exercise of the powers conferred by sub-section (3) of Section 1 of the Karnataka Agricultural Credit Operations and Miscellaneous Provisions Act, 1974 (Karnataka Act 2 of 1975), the Government of Karnataka hereby appoints the Seventeenth day of July 1975 as the date on which the said Act shall come into force in the whole of the State of Karnataka. By Order and in the name of the Governor of Karnataka, (DHIRENDRA SINGH) Deputy Secretary to Government, Planning Department. VI Bangalore, dated the 23rd September 1975 No. RDC 322 CEA 75 S.O. 3077.—In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Co-operative Societies (Amendment) Act, 1975 (Karnataka Act No. 39 of 1975), the Government of Karnataka hereby appoints the twenty-third day of September 1975 as the date on which the said Act shall come into force. By Order and in the name of the Governor of Karnataka, (C. S. HUBLI) Deputy Secretary to Government, Rural Development and Co-operation Department. (Published as S.O. 3077 in Part-IV 23 (ii) of Gazette Extraordinary dated
-23. 09.75 as No. 3471.) VII Bangalore, dated 12th August 1998. No. CMW 131 CLM 98 In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Co-operative Societies (Amendment) Act, 1997 (Karnataka Act 25 of 1998), the Government of Karnataka hereby appoints the fifteenth day of August 1998 to be the day from which all the provisions of the said Act, except provisions of Section 6(2)(iv) inserted by Section 5, Section 29G inserted by Section 29, Section 39A (3) inserted by Section 36, Section 69(3) inserted by Section 46 and Section 111A omitted by Section 61 of the said Act, shall come into force. By Order and in the name of the Governor of Karnataka, Officer on Special Duty, Co-operation Department. VIII Bangalore, dated 27th October 1998. No. CMW 131 CLM 98 In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Co-operative Societies (Amendment) Act, 1997 (Karnataka Act 25 of 1998), the Government of Karnataka hereby appoints the twenty seventh day of October 1998 to be the day from which the provisions of section 6(2) (iv) inserted by section 5; section 29G inserted by section 29, section 39A (3) inserted by section 36, section 69 (3) inserted by section 46 and section 111A omitted by section 61 of the said Act, shall come into force. By Order and in the name of the Governor of Karnataka, (M.R. RANGANATH) Officer on Special Duty, Co-operation Department. IX Bangalore, dated 20th June 2000. No. CMW 60 CLM 99 In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Co-operative Societies (Second Amendment) Act, 1997 (Karnataka Act 2 of 2000), the Government of Karnataka hereby appoints the twentieth day of June 2000 to be the day from which all the provisions of the said Act, except the provisions of section 26A and section 26B inserted by section 2 of the said Act shall come into force. By Order and in the name of the Governor of Karnataka, (LIZZIE PHILIPS) Officer on Special Duty, Co-operation Department. X Bangalore dated 2nd June, 2003 No. CMW 90 CLM 2003 In exercise of the powers conferred by sub-section (2) of section of the Karnataka Co-operative Societies (Second Amendment) Act, 1997 (Karnataka Act No.2 of 2000), the Government of Karnataka hereby appoints the 31st of May, 2003 to be the date from which the provisions of Section 26A and Section 26B inserted by Section 2 of the said Act shall come into force. By Order and in the name of the Governor of Karnataka, R.S. Huchachary Officer on Special Duty, Co-operation Department. XI Bangalore dated 5th September, 2001 No. CMW 48 CLM 2001 (Published in Karnataka Gazette Part-IV-A Extraordinary No.1648 dated:
-07. 09.2001) In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Co-operative Societies (Second Amendment) Act, 2000 (Karnataka Act 24 of 2001), the Government of Karnataka hereby appoints the fifth day of September 2001 to be the day from which all the provisions of the said Act, shall come into force. By Order and in the name of the Governor of Karnataka, (LIZZIE PHILIPS) Officer on Special Duty, Co-operation Department. XII XIII Bangalore dated 10th February 2011 No. CO 24 CLM 2011 (Published in Karnataka Gazette Part-IV-A Extraordinary No.215 dated:
-11. 02.2011) In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Co-operative Societies (Amendment) Act, 2011 (Karnataka Act No. 4 of 2011), the Government of Karnataka, hereby appoints the 10th day of February 2011 to be the date on which all the provisions of this Act shall come into force. By Order and in the name of the Governor of Karnataka, (R.S. NULI) Officer on Special Duty & Ex-officio Joint Secretary to Government Co-operation Department. KARNATAKA ACT NO. 28 OF 2012
-THE KARNATAKA CO-OPERATIVE SOCIETIES (SECOND AMENDMENT) ACT, 2010 An Act, further to amend the Karnataka Co-operative Societies Act, 1959. Whereas it is expedient to amend the Karnataka Co-operative Societies Act, 1959 (Karnataka Act 11 of 1959) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty first year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Co-operative Societies (Second Amendment) Act, 2010.
-(2) It shall come into force on such date as the State Government may, by notification, appoint. Sectioon 14A is incorported in the Principal Act, Co-operation Secretariat Notification No.Co 164 CLM 2012, Banglore, Dated:8.02.2013 In execise of the powers conferred by sub-section (2) of section 1 of the Karnataka Co-Operetive Societies (Amendment) Act 2012 (Karnataka Act No. 3 of 2013), the Government of Karnataka hereby appoints 11th February 2013 to be the date from which the provisions of the Act shall come in to force. By order and name of the Governer of Karnataka, G.S. RAMANAREDDY Officer on Special duty & Ex-officio Joint Secretary to Government Co-operation Department. KARNATAKA ACT NO.03 OF 2013
-THE KARNATAKA CO-OPERATIVE SOCIETIES (AMENDMENT) ACT, 2012
-An Act further to amend the Karnataka Co-operative Societies Act, 1959. Whereas it is expedient further to amend the Karnataka Cooperative Societies Act, 1959 (Karnataka Act, No 11 of 1959) for the purposes hereinafter appearing. Be it enacted by the Karnataka State Legislature in the sixty third year of the Republic of India as follows:-
-1. Short title and commencement.-This Act may be called the Karnataka Co-operative Societies (Amendment) Act, 2012.
-(2) It shall come into force on such date as the State Government may, by notification, appoint.
-C,, C, A, F, G,,, A, AA, A,, A,,,,,,,,
+
+## Provision 54
+
 54. Power to remove difficulties.-(1) If any difficulty arises in giving effect to the amendments made by this Act, the State Government may, by order published in the official Gazette, make such provisions not inconsistent with the provisions of the Principal Act, and the Constitution (ninety seventh amendment) Act,, 2011 as appear to it to be necessary or expedient for removing the difficulty.
 Provided that no such order shall be made under this section after the expiry of two years from the date of commencement of this Act,-
 (2) Every order made under this section shall, as soon as may be, after it is made, be laid before the State Legislature. By Order and in the name of the Governor of Karnataka, G.K. BOREGOWDA Secretary to Government, Department of Parliamentary Affairs and Legislation KARNATAKA ACT NO. 35 OF 2014 )
 THE KARNATAKA CO-OPERATIVE SOCIETIES (AMENDMENT) ACT, 2014
 An Act further to amend the Karnataka Co-operative Societies Act, 1959. Whereas it is expedient further to amend the Karnataka Co-operative Societies Act, 1959 (Karnataka Act No.11 oBf 1959) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-fifth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Co-operative Societies (Amendment) Act, 2014.
-(2) It shall come into force at once. By Order and in the name of the Governor of Karnataka S.B. GUNJIGAVI Secretary to Government Department of Parliamentary Affairs KARNATAKA ACT NO. OF
-THE KARNATAKA CO-OPERATIVE SOCIETIES (SECOND AMENDMENT) ACT,
-An Act further to amend the Karnataka Co-operative Societies Act, 1959. Whereas it is expedient further to amend the Karnataka Co-operative Societies Act, 1959 (Karnataka Act No 11 of 1959) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty seventh year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Co-operative Societies (Second Amendment) Act, 2016
-(2) It shall come into force at once.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-- [[Statutes/karnataka/1975-karnataka-the-karnataka-agricultural-credit-operations-and-miscellaneo-612263cc0d-977c0d76d93a]]
 

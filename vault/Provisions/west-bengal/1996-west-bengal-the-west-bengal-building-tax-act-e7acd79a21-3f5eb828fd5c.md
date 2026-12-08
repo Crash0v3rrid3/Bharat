@@ -36,7 +36,6 @@ Explanation.—"Any year" shall mean the year during which a building or part th
 
 **Citation candidates**
 
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
 - [[Statutes/west-bengal/1994-west-bengal-the-west-bengal-sales-tax-act-f728c00423-6424095df9d0]]
 
 ## Provision 3

@@ -285,10 +285,6 @@ APCS ACT
 (5) It shall be competent for the Registrar to withdraw any inquiry from the officer to whom it is entrusted, and to hold the inquiry himself or entrust it to any other person as be deems fit.
 85. The Registrar, or any person, authorized by general or special order in Inspection of this behalf by him, may inspect a Cooperative Society. For the purpose the societies. of inspection, the Registrar or the person so authorized by him shall at all times have access to all books, accounts, papers, vouchers, securities, stock and other property of the society and may in the event of serious irregularities discovered during inspection taken them into custody and shall have power to verify the cash balance of the society and subject to the general or special order of the Registrar to call a committee meeting, general meeting, Every Officer or member of the society shall furnish such information with regard to the working of the society as the Registrar or the person making such inspection may require.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 86
 
 86. (1) On the application of a creditor of a society who – Inspection of books of
@@ -431,10 +427,6 @@ APCS ACT
 CHAPTER – XI Offences and Penalties
 116. (1) No person, other than a society registered or deemed to be Prohibition of use of the registered, under this Act, and a person or his successor in interest word co-of any name of title under which he traded or carried on business at operative. the date on which this Act comes into force, shall without the sanction of the Government, function, trade or carry on business under any name or title of which the word “Co-operative”, or its equivalent in any India language, forms part.
 (2) Every person contravening the provisions of the foregoing sub-section Offences. shall on conviction, be punished with fine which may extend to five hundred rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
 
 ## Provision 117
 
@@ -632,10 +624,4 @@ E ARUNACHAL PRA
 OOPERATIVE SOCIE ACT 1978 (AS AMENDED UPTO 31ST JULY 2
 GOVERNMENT OF ARUNACHAL PRADESH
 DEPARTMENT OF COOPERATION 2014 Printed at Directorate of Printing 735/2014-Dy.Registrar (Co-operative)-200-10-2014.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 11]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
 

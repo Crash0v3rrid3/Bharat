@@ -175,10 +175,6 @@ Provided that no such penalty shall be imposed without giving the person concern
 (3) The Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such order as it thinks fit, confirming, modifying or setting aside the order appealed against.
 (4) Where an appeal is preferred against any order of the adjudicating officer under sub-section (1), such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal ten per cent. of the amount of the penalty imposed by the adjudicating officer.
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
-
 ## Provision 16
 
 16. Offences by companies.—Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 1-4-2024).

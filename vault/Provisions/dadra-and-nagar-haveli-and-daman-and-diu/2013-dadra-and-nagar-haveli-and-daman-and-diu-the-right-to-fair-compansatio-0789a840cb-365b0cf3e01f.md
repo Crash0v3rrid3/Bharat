@@ -126,10 +126,6 @@ CHAPTER II
 DETERMINATION OF SOCIAL IMPACT AND PUBLIC PURPOSE A.—PRELIMINARY INVESTIGATION FOR DETERMINATION OF SOCIAL IMPACT AND
 PUBLIC PURPOSE
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-provisions-of-the-panchayats-extension-to-the-scheduled-areas-act-7b84ab725e-b1e7e0b5518b#Provision 2]]
-
 ## Provision 4
 
 4. Preparation of Social Impact Assessment study.–(1) Whenever the appropriate Government intends to acquire land for a public purpose, it shall consult the concerned Panchayat, Municipality or Municipal Corporation, as the case may be, at village level or ward level, in the affected area and carry out a Social Impact Assessment study in consultation with them, in such manner and from such date as may be specified by such Government by notification.
@@ -930,8 +926,4 @@ OMPENSATION FOR LAND OWNERS The following components shall constitute the minimu
 5. Solatium Equivalent to one hundred per cent. of the market value of land mentioned against serial number 1 multiplied by the factor specified against serial number 2 for rural areas or serial number 3 for urban areas plus value of assets attached to land or building against serial number 4 under column (2).
 6. Final award in rural areas Market value of land mentioned against serial number 1 multiplied by the factor specified against serial number 2 plus value of assets attached to land or building mentioned against serial number 4 under column (2) plus solatium mentioned against serial number 5 under column (2).
 7. Final award in urban areas Market value of land mentioned against serial number 1 multiplied by the factor specified against serial number 3 plus value of assets attached to land or building mentioned against serial number 4 under column (2) plus solatium mentioned against serial number 5 under column (2).
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

@@ -20,6 +20,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that the Government may, by notification, apply the provisions of this Act to any industrial establishment employing such number or workmen less than fifty * as may be specified in the notification.
 (4) It shall come into force on such date as the Government may, by notification, appoint:
 Provided that nothing contained in this Act shall apply to any industrial establishment until the expiry of a period of two years from the date of its establishment. Application of provisions of Tamil Nadu Industrial Establishments (Conferment of Permanent Status to Workmen) Act to certain establishments. G.O.Ms.No.2043, Labour and Employment, 24th September, 1982 (Puratasi 8, Thunthubi, Tiruvalluvar Aandu 2013 *No. II (2)/LE/5527/82 ---- In exercise of the powers conferred by the proviso to sub-section (3) of section 1 of the Tamil Nadu Industrial Establishments (Conferment of Permanent Status to Workmen) Act, 1981 (Tamil Nadu Act 46 of 1981), the Governor of Tamil Nadu hereby applies the provisions of the said Act to all industrial establishments (not being an establishment of a seasonal character or in which work is performed only intermittently) in which not less than twenty workers were employed on any day of the preceding twelve months.
+
+**Citation candidates**
+
+- [[Provisions/additional/legislation/state-tamil-nadu/40e04ffbaafd5ab5-f51c06de3970#Provision 1]]
+
+## Provision 2
+
 2. Definitions.--- In this Act, unless the context otherwise requires,--
 (1) “employer” means the owner of an industrial establishment to which this Act for the time being applies and includes--
 (a) in a factory, any person named under clause (f) of sub section
@@ -40,13 +47,6 @@ Provided that nothing contained in this Act shall apply to any industrial establ
 (b) who is employed mainly in managerial or administrative capacity; or
 (c) who, being employed in a supervisory capacity, draws wages exceeding three thousand and five hundred rupees per mensem or exercises, either by the nature of the duties attached to the office or by reason of the powers vested in him, functions mainly of a managerial nature.
 Explanation.—“Badli workman” means a workman who is employed in an industrial establishment in the place of another workman whose name is borne on the muster rolls of the establishment.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1966-the-beedi-and-cigar-workers-conditions-of-employment-act-baab4a0f1c-c16599b67f66#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-- [[Statutes/central/1961-the-motor-transport-workers-act-2ad6c167e6-9ee80dcc345b]]
 
 ## Provision 3
 
@@ -70,6 +70,9 @@ Explanation II. – For the purposes of this section, ‘law’ includes any awa
 (a) enter at all reasonable times and with such assistants, if any, who are persons in the service of the Government or of any local authority as he thinks fit to take with him, any industrial establishment;
 (b) make such examination of the industrial establishment and of any registers, records and notices and take on the spot or elsewhere the evidence of such person as he may deem necessary, for carrying out the purposes of this Act: and
 (c) exercise such other powers as may be necessary for carrying out the purpose of this Act.
+
+## Provision 6
+
 6. Penalties.- (1) Every employer who contravenes the provisions of section 3 shall be punishable with fine which may extend to five thousand rupees and in the case of continuing offence with a further fine which may extend to two hundred rupees for every day after the first during which the offence continues.
 (2) Every employer who contravenes the provisions of any rule made under section 10 shall be punishable, for a first offence, with fine which may extend to five hundred rupees, and for a subsequent offence, with fine which may extend to one thousand rupees)
 (3) No prosecution for an offence punishable under the section shall be instituted except with the previous sanction of the prescribed authority*.
@@ -77,8 +80,17 @@ Explanation II. – For the purposes of this section, ‘law’ includes any awa
 ## Provision 7
 
 7. Act not to apply to workmen employed in certain industrial establishment. – Nothing contained in this Act shall apply to workmen employed in an industrial establishment engaged in the construction of buildings, bridges, roads, canals, dams or other construction work whether structural, mechanical or electrical.
+
+## Provision 8
+
 8. Cognizance of offence.- No court inferior to that of a metropolitan magistrate or a judicial magistrate of the first class shall try any offence under this Act.
+
+## Provision 9
+
 9. Power to exempt.- The Government may, by notification, exempt conditionally or unconditionally any employer or class of employers or any industrial establishment or class of industrial establishment from the provisions of this Act.
+
+## Provision 10
+
 10. Power to make rules.- (1) The Government may make rules to carry out the purposes of this Act.
 (2) All rules made under this Act shall be published in the Tamil Nadu Government Gazette, and unless they are expressed to come into force on a particular day, shall come into force on the day on which they are so published.
 (3) All notification issued under this Act shall, unless they are expressed to come into force on a particular day, l come into force on the day on which they are published.

@@ -81,10 +81,6 @@ CHAPTER II
 PROHIBITION OF CERTAIN AGREEMENTS, ABUSE OF DOMINANT POSITION AND REGULATION OF
 COMBINATIONS Prohibition of agreements
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Anti-competitive agreements.—(1) No enterprise or association of enterprises or person or association of persons shall enter into any agreement in respect of production, supply, distribution, storage, acquisition or control of goods or provision of services, which causes or is likely to cause an appreciable adverse effect on competition within India.
@@ -181,11 +177,6 @@ Explanation to section 115AD of the Income-tax Act, 1961(43 of 1961);
 CHAPTER III
 COMPETITION COMMISSION OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 115AD]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 7
 
 7. Establishment of Commission.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Commission to be called the “Competition Commission of India”.
@@ -237,10 +228,6 @@ Provided that the Chairperson or a Member shall, unless he is permitted by the C
 (b) any person who appears or has appeared before the Commission under section 35.
 (2) Notwithstanding anything contained in section 35, the Chairperson or any other Member after retirement or otherwise ceasing to be in service for any reason shall not represent for any person or enterprise before the Commission:
 Provided that nothing contained in this section shall apply to any employment under the Central Government or a State Government or local authority or in any statutory authority or any corporation established by or under any Central, State or Provincial Act or a Government company as defined in clause (45) of section 2 of the Companies Act, 2013 (18 of 2013).
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 13
 
@@ -478,11 +465,6 @@ Explanation.—For the purposes of this section,—
 (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
 (2) Without prejudice to sub-section (1), a party may call upon experts from the fields of economics, commerce, international trade or from any other discipline to provide an expert opinion in connection with any matter related to a case.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-
 ## Provision 36
 
 36. Power of Commission to regulate its own procedure.—(1) In the discharge of its functions, the Commission shall be guided by the principles of natural justice and, subject to the other provisions of this Act and of any rules made by the Central Government, the Commission shall have the powers to regulate its own procedure.
@@ -520,7 +502,6 @@ DUTIES OF DIRECTOR GENERAL
 
 **Citation candidates**
 
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 220]]
 - [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 53B]]
 
 ## Provision 41
@@ -695,7 +676,6 @@ APPELLATE TRIBUNAL
 - [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 46]]
 - [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 53N]]
 - [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 53Q]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 410]]
 
 ## Provision 53B
 
@@ -927,8 +907,4 @@ Provided that all investigations or proceedings, relating to unfair trade practi
 (8) All investigations or proceedings relating to unfair trade practices referred to in clause (x) of sub-section (1) of section 36A of the Monopolies and Restrictive Trade Practices Act, 1969 (54 of 1969), and pending before the Director General of Investigation and Registration on or before the commencement of this Act shall, on such commencement, stand transferred to the Competition Commission of India and the Competition Commission of India may conduct or order for conduct of such investigation in the manner as it deems fit.
 (9) Save as otherwise provided under sub-sections (3) to (8), all cases or proceedings pending before the Monopolies and Restrictive Trade Practices Commission shall abate.
 (10) The mention of the particular matters referred to in sub-sections (3) to (8) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

@@ -11,6 +11,15 @@ Original: [[Statutes/tripura/1989-tripura-the-compliance-of-various-orders-9a54a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 70
+
+70. Register of sheets along Indo-Bangl- G.O.\No, 18 Ni desh boundary line. -
+71. Inking of sheets in blue cobalt after G.O.j§No. 40 ime | the bujharat stage Lette dated | (21912683 | 118
+72. Care in preservation of maps and. Mem dt. 28-3-80 41430 is and fixation of liability. | | { i en
+73. Details tobe mentioned in marginof Mem@dt. 1-3-83 | + LT {i sheets. et ean i 74, Survey and plotting of boundary. Memb dt. 14-12-83 “eat "4 i pillers along the Bangladesh boundary, re Ht c L. FOREST LANDS i He
+75. Categorisation of the land of Forest G.O§No. 20 re ee | Deptt. F
+716. Recording of land of Forest villagers | Memp dt. 17.1.79 es; allotted by Forest Deptt. rah
+
 ## Provision 77
 
 77. Recording of “erst-while’’ protected Memb dt. 18.10.84 » 80 forest area. Lette— dated | st Teg

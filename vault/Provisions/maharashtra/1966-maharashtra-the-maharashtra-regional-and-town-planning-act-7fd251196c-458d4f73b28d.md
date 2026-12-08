@@ -589,10 +589,6 @@ Provided that—
 (2) Where permission is revoked or modified by an order made under sub-section (1) and any owner claims within the time and in the manner prescribed, compensation for the expenditure incurred in carrying out the development in accordance with such permission which has been rendered abortive by the revocation or modification, the Planning Authority shall, after giving the owner reasonable opportunity of being heard by the Town Planning Officer, and after considering his report, assess and offer, subject to the provisions of section 19, such compensation to the owner as it thinks fit.
 (3) If the owner does not accept the compensation and gives notice, within such time as may be prescribed, of his refusal to accept, the Planning Authority shall refer the matter for the adjudication of the court; and the decision of the court shall be final and be binding on the owner and Planning Authority. UNAUTHORISED DEVELOPMENT.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 2]]
-
 ## Provision 52
 
 52. (1) Any person who, whether at his own instance or at the instance of any other Penalty for person commences, undertakes or carries out development or institutes, or changes the unauthorised use of any land—
@@ -1132,11 +1128,7 @@ Provided that, if the agreement is modified by the State Government, either part
 
 **Citation candidates**
 
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 19]]
 - [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d#Provision 2]]
-- [[Statutes/maharashtra/1963-maharashtra-the-maharashtra-ownership-flats-regulation-of-the-promotio-2cbc1d8123-2916e9f3895f]]
 
 ## Provision 164
 

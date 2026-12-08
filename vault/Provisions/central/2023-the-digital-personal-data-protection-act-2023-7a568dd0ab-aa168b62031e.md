@@ -61,10 +61,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (za) “specified purpose” means the purpose mentioned in the notice given by the Data Fiduciary to the Data Principal in accordance with the provisions of this Act and the rules made thereunder; and
 (zb) “State” means the State as defined under article 12 of the Constitution.
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14]]
-
 ## Provision 3
 
 3. Application of Act.—Subject to the provisions of this Act, it shall—
@@ -237,10 +233,6 @@ Explanation.—For the purposes of this sub-section, the term “startup” mean
 CHAPTER V
 DATA PROTECTION BOARD OF INDIA
 
-**Citation candidates**
-
-- [[Statutes/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48]]
-
 ## Provision 18
 
 18. Establishment of Board.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Board to be called the Data Protection Board of India.
@@ -344,11 +336,6 @@ APPEAL AND ALTERNATE DISPUTE RESOLUTION
 (8) Without prejudice to the provisions of section 14A and section 16 of the Telecom Regulatory Authority of India Act, 1997, the Appellate Tribunal shall deal with an appeal under this section in accordance with such procedure as may be prescribed.
 (9) Where an appeal is filed against the orders of the Appellate Tribunal under this Act, the provisions of section 18 of the Telecom Regulatory Authority of India Act, 1997 shall apply.
 (10) In respect of appeals filed under the provisions of this Act, the Appellate Tribunal shall, as far as practicable, function as a digital office, with the receipt of appeal, hearing and pronouncement of decisions in respect of the same being digital by design.
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 16]]
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 18]]
 
 ## Provision 30
 
@@ -480,9 +467,4 @@ THE SCHEDULE See section 33 (1) Sl. No. Breach of provisions of this Act or rule
 4. Breach in observance of additional obligations of May extend to one Significant Data Fiduciary under section 10. hundred and fifty crore rupees.
 5. Breach in observance of the duties under section 15. May extend to ten thousand rupees.
 6. Breach of any term of voluntary undertaking accepted by Up to the extent the Board under section 32. applicable for the breach in respect of which the proceedings under section 28 were instituted.
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14]]
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 8]]
 

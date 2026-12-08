@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 23. j.—::c11ft:lcfi lfi'::lll~<f>I'<:- <!Ufq, Jl+11Fcb Elm 20. 21. 22 ~ 25 "".\.IJ'""qi:.t=1-1::n tr xs~ ~a ~- ~ ~ er; 3Rf7lcf 'Crrfffi fcITT:rr mfr ~ ~ ~ 31Wl'T cnl' 7f<ft ~ ~ c:t,J~cfl{ ~ ~ cfi 3TWm Plgcfct 3T:!.TcfT <'f:fR ~ m ~ m w ll I TfZIT ~ ~ m v'fRl" *r Tf<ft <P1t ~i.l"i. . cf>1 f<ITTfr 'I*f! 31 i:; I c'I ct Tf cf> I ~q I { <ii ~ ¥fTm. U'fT ft cf>ct I ~*. 3'lTx vf'frr fcl;' '3rffl mxr !,I I q'ef 1-11 'If \3 f&.I ~ a ~. 'Q"R fcITTfr 'lfl' ~ fu-x'ltT i't ~ t 'lft' 3Pfu:;i ~ <5t U'fT ft ct> cf! I.
 24. ~~~e)::- ~ ~ ~ 'WxT 2 3ffi 7 <ii.'.:ll:;(i.Ui:; (~) ~ (3ITT) If '3f&.i~a ~ 'lft' ft'<cf>I~ cf>4ill:ft, ~- ~ ~ 3f.!rclT 3lmIT &I fcrct 'q"< ~ 'lfl'.x-l U:, "1, '{!"1 q I { ~ ~ cf> Ii,.fl cf> I~ q I { ~ <5t U'fT ~<mfr. ft1fJ;j ~ 3Tfe'if.ilt'1 ~ ~ 3ffl7tct- i1""11T1Z Tl\! f.n:ri:r'i <ii 31j*II'< fcn:H)· ~ ~ <ii ~ ~ ~ <5t ~ ftrq't ~ I Cffl' ~ ~ <ii
+
+## Provision 25
+
 25. '3"ecf.-lfFl.llc'l<.I 411"1~ cfiT ~qi(U):- (1) mxT 20 3ffl<n'f fcl-,xfr 'lft' ~ <ii ~~cf>'<OI 6RT 'Q'Tfw 1?Ff <ii 90 ~ <ii 3'TG"x, <IT, t. ~ fttiflJ; ~ lf ~ i:ntw fcl>m -rm 3'11?.l<IT 3-11gcffi. fc:tR!la 311~i:;'i ~. ~ ~ ~ <ii ~ ~*. ~ tffl 3-IT<Tci'i ~ &RT sr fcl>m rrar ~- >R cm ~ m ~ 3-l"R ~ 31Tc.~ cf>li"l \3c-&El'i '3'ITT'IT t, ftt '<1 cf> ~.-lf Ill 1 ~ cf> x o I cf>1 '\3"tt:/;:.;q 141 c'l ll 'If ~ ~ v1F1 <5t t 3Jiq;ilfi:fil'II l'l~ ~ I
 (2) 3TTI"'<'. fc:t Ril l'I ~ 'ff ~ ~ "11 '1 q I $1 cl>T'<'O'Jl 'ff..-lf I <11 ~ i:IH o I ~ -e:m ~ ~ * ' Qx fc.-crn *~ j{ 1RT <P'x t ID 31(4,c:;.-fi:f,af. 'Q"R ~<ii~ m -1z.:11 3'TG'x. m 45 (i!) 3flFfT sn ~ c:; -1 cfTQ"R c?! 'fl c1> m ~ 3-1~ \Fi'r 311 ~ c:;.:i c, ct I ~ qmfT t. ~ ~ t, i3'ITTf; m ~ crH1<11,rm i:ifR:r '3"ff crrcm cf>x ~ ~.~ * ~ ~ (.fr) ~ 3-1'1.~<QR'llfi.-lfiltl<'i<l Tf 3Pfu:;i cITlR fcl>m U'fT ftcfidl ~ I
 (3) 3-l"R \3Ql:ll'<I (2) cf; 3-lji.Uc; (.fr) cf; 3IB'7IB ~ 311~c;"1 ~ mfu 'Qx '\3'ttf "'41<.llt'llt ~ <ITff 'ff ~ ~ 'ITT"i'lT ~ ftl> ~ 3-1'1."!l<QR'I \lJllt\il 'g, cm- ~ ~ ~ ~ ~ ~ ~ ~ "'-11 <II~ <I> I'< O 1 '\ "ciq;:.;q I I~ m I c'l < I cf>1 cm-3HH'l I Rc:-1 ~ cf>6 'ft<l>t;IT ~*- 3-ftx ~ <11~a,1 ct; ~ -crx if'ff "'-lllll~cf>'<o, m ~ c;J<R ~ <.rR ~ 711: 3tj'<·II'< 3-HN11Ra cR ~ GilQ<lf I
@@ -64,18 +67,30 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 35. I I I I.—~ 9'1 Fc-t l'.19, q<9q~oiC"I q(' ' - R ~119ftlm' 'ffftm ~ Slft'l~ln
 36. ft;rcre:, ~ ZIB ~~i, i:Yx - li R i t' ~ ~ m ~-l<!T G"'{ SI Rm a 3itx- ~ mfc:m 3iR 'if'Cf ~. °Q"q'{i { ~ "1 :;m;:;i
+
+## Provision 37
+
 37. ~ C"I ~ ~ >l~~lcl 38..-1.g.fl~ ~..fm. ~en'~·,;;.i'<'llfi"!\t Gfl 9.~~,a 3in:rc:l. 3ITT 3R.:r2il1i Jj ~
 39. i:n.fc'f, 1'!loT'c'l ~C('l,:i:rr.l<°f c!l~i:.'\ti.:i:: ' vii~ 4> G<'i. f?t ~ I fl z....., l~ x C. ".. X... 1. 111 -.si I~ cfi ~Cfl.;gq;'1~feq z.c'R,, ~., fi!i Zfi 3ITT~ c!li,R'I, 3i'R >;i '9 I;:, e 'fcT"! m.,q ~-,,,/i . CJ f;l; q, c-1 c}'I. 61<-41C61 q fcltj 4 Cj c}H. 'tfR 'SITTfmi. ~ 'llfc.l <l>l "11 5<I>,:i 3-lc'fTT,:,1'{<1<'11 <"1 " 1. ""fft.r1T ~-f<'f<-1 f.'I <ff! ~ z-t '!!l~ C:I,p:fT "ITT . 41 J:u~w..l ~ q 3ITTR ~ <;1Rl~lcl
 42. ~ I II f.g cti, ~ ~ <l>R".;:;\'N. ~Vq,R ~ <;jffi~l<'i 'Q'; ~3ITT Ri4~41 cJTiPI. ~ 3ITT ~ q;:cil)h:J<-1 cJTiPI <1fa:1~<1 -&. ~ti-~ 3ITT -m'i 'Q'; €i ft-m. I 43. 4 c"ti itJ f;l; 4 I <;! ' li.i ' i <l'c'I 3ITT 3fR R'. 5r<!ITT cfi,;;m- <;1R;~1e1 ~'1di ere~ .. ra~,<1
 44. 11nc1<n'"~ fflmofl rro1"'1 GB
 45. ~ Rn"lcril R;rn;- $41-:Ccif -S ~~tlR "'EITT" <;jffi~le1 ~05 <fr 31 j'<i"l"I II q'; "1T'T ~<fr~ T-f 97 -.j t
+
+## Provision 46
+
 46. '<."ll~cfi crl1- 't'll'l- p 4 ) 1, ~ i:! ' I C":.. g.... ~ ~ en~ "Ix-I 'tfR <;!~l~lcl 47 G ' l c:~111-~ f-: l q ~. - cfi ~ !:,( t'!,.tjO j crl1- vl1i:! i:h" -i ' q ~ ~ !,I fi'I ~ l<I ;aq ~'(
 48. ~fmJi ~c,..trq • w "4 lm "lT <. I - - T r. o(T'cc'l ~ 3ITT cflC'( ~~Tei 3ITT cfi._<'R ~
 49. ~f.'lc~ ~ 3ITT fq;~-..r G{-.. Ri~l<'i ~f.'M 1ffiPf
+
+## Provision 50
+
 50. ~ Slfel~l<'i -~ 51 't'll~fefq;cfi...,·5;.:h:. ~ l ~ 311'<:lcfi<'l. G<1.. Ri~l<I ~c-i ~ h<"I, q q, 'j ft-c q;:,.-'<'5...<ic:(1. rt $ f,.'Ie q;, C 'l ...,·,;.._i'ic;, ~1. 3ITT fll !jfe fq; q; ~~ c",l <il 1' ~ ,=:Jq q)'(Oj ~ t
 52. <'Wfcffi('<t). ~ R:l~'l cfi ~ <fl' ~'<IT ~ !,I Fe, ~Ii:! 53.,1-.ft V<nR cfi ~3ITT 11 ' 1 C::'{l rrfr;sl; rn,. <Ti ~ ~ <;!R\~1<1 ~<li'R q<R1' '(1 ~ ". $41%41 3ITT R,qfl!,41 ~ ~<' '
 54. ~ Gfl.. Fc!~l<'i ' I 55. c=l-:::l lcncc ~"WI' 31f.lM<1 e "'I I <ii. 3ITT a J~ lcn,.... G<i.. fa~l<'i flq,q:,v. ft:r7m.,1 Le.JI 45c:- ~ ~- R1 11~c. <I "'I I q;~ cfi R1111 R <'l'l i.ii. 3ITT;,R:I (ll~jqic,, ~ ~11~<>1 t. ~-<~R,,., ~ tl?:IR c!R9" <i; fui~ 31f.'I Mo I ci =n <.()" I 56 S:i't1~~1'9 cm. "1T ~ ~ m'IT.?f !. 'fffmr G<i <;jf<l~le1 57 3l·9~C~'-C.:s "'11<R '<'I '<'II~ (~)..frc:"'cG! ~ SI Ri ~m ~<l<'ll~O'fx. -q'fcR' ~"cr,- fq RI«>: 4 3ITT s: l '<1 ' f>i t\,
 58. q "I '(.:f f<'r 3ITT r,l'?~lv ' l'',-' ~.s ~ ~ gfi'l~le1 me mr R:l> s.Ri
+
+## Provision 59
+
 59. ~ ~.-2(11, q.-c"HI. ~ I ·frl ~ ~le1 I s;i'<'lfq~l'9 'Oqcnxo1 m,, Ri 60 c11i)i ~ !,I ~l<I . ~ "IBPr, ~ im;n:;r, ~ 3l'R . ~ m"ic ~ (Fclm-r) fct>rrrr. $l I\: <sl -s I ~. Pi"4il'4,a ~ ~ $lx<s "-s '<lv<Q <' <fi ~ "{' ~ srn !; < > ! < if ~ (J harkhand Act No. 11, 20 I I) The Jharkhand Entry Tax on Consum ption or Use of Goods Act, 2011
 An Act to provide for the levy of tax on the entry of certain goods from outside the State into the local areas of the State of Jharkhand for consumption or use in local areas. Whereas it is expedient to create a fund for the purpose of development of trade, infrastructure, commerce and industry of the local area(s) and as such provide for the levy of tax on entry of certain goods into the local areas of the State of Jharkhand for consumption or use therein; Be, it enacted in the Sixty Two year of the Republic of India, by the Legislature of Jharkhand, as follows: -' I. Short title, extent and commencement - (1). This Act may be called the Jharkhand Entry Tax on Consumption or Use of Goods Act, 2011.
 (2) It extends to all local areas in Jharkhand, '
@@ -300,7 +315,5 @@ SCHEDULE (See Section 3(1)} SI. For Consumption or Use Rote of Tax No I 2 3 I AC
 
 **Citation candidates**
 
-- [[Provisions/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89#Provision 11]]
-- [[Provisions/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89#Provision 4]]
-- [[Provisions/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89#Provision 60]]
+- [[Additional Documents/rules/state-jharkhand/3cd2309e38b47d9c-6117ffe0823e]]
 

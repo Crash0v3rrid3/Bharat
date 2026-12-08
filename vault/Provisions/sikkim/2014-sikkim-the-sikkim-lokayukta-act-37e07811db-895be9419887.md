@@ -91,10 +91,6 @@ Provided that no action under this section shall be taken in case of a person se
 CHAPTER-VII
 PROCEDURE IN RESPECT OF PRELIMINARY INQUIRY AND INVESTIGATION
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 14
 
 14. Provisions relating to complaints and preliminary inquiry and investigation.—(1) The Lokayukta, on receipt at a complaint, it it decides to proceed further, may order-
@@ -163,10 +159,6 @@ Provided that such commission, in case of a witness, shall be issued only where 
 (vi) such other matters as may be prescribed.
 (2) Any proceeding before the Lokayukta shall be deemed to be a judicial proceeding within the meaning of section 193 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 22
 
 22. Power of the Lo k ayu k t a to u t ilIzc sc rvi ccs o f o ffi c crs of the Government.—( ) The Lokayukta may, for the purpose of conducting any preliminary inquiry or investigation, utilize the services of any oHicer or organization or iovestioatioo agency of the Government. ( ) For the purpose of preliminary inquiry or investigating into any matter pertaining to such inquiry or ·investigation, any oHicer or organization or agency whose services are utilized under sub-section (1) may, subject to the suoenruendence and direction of the Lokayukta, -
@@ -222,10 +214,6 @@ SPECIAL COURTS
 CHAPTER-X
 COMPLAINTS AGAINST CHAIRPERSON, MEMBERS AND OFFICIALS OF THE
 LOKAYUKTA
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 3]]
 
 ## Provision 30
 
@@ -341,8 +329,4 @@ BE it enacted by the Legislature of Sikkim in the Sixty-ninth Year of the Republ
 (3) No Court shall take cognizance of an offence under sub-section
 (1) or sub-section (2), except by a Court of competent jurisdiction and unless the complaint is made by the Public Prosecutor of the Lokayukta or by an officer authorized by the Lokayukta. Amendment of 5. In the said Act, after Section 45, the following proviso shall be Section 45 inserted, namely;-
 Provided that cases which were instituted or registered prior to the commencement of this Act involving ingredients of the Prevention of Corruption Act, 1988 and the investigation in respect of those cases are still pending, the Lokayukta may order for conducting and continuing the investigation under its supervision. K.C. Barphungpa (SSJS) L.R-cu m-Secretary Law Department UENT AMENDMENTS TO THE SIKKIM LOKAYUKTA ACT, (ACT NO. OF ) AMENDED AND UPDATED UPTO SEPTEMBER,
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

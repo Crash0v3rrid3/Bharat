@@ -46,7 +46,3 @@ Explanation —-“ Repair” includes annual white-wash­ ing and recolouring. 
 (a) any decision given, order made, anything done, any action taken or any proceedings commenced under any of the provisions of the Act repealed and in force immediately before the commencement of this Act shall, in so far as they are not inconsistent with the provisions of this Act, continue in force and shall be deemed to have been given, made, dene, taken or commenced under the corresponding provisions of this A ct;
 (b) if a decree or order has been made by any Court under the provisions of the Act repealed, fixing the rent of anv house then the rent so fixed shall be liable to be refixed under the corresponding provisions of this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1882-the-transfer-of-property-act-724150ffa8-183423182876]]
-

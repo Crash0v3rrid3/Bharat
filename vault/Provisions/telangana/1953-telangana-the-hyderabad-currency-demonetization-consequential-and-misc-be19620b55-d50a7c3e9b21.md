@@ -31,6 +31,10 @@ Illustration.—Referesces to O.S. Rs.7 in any law or other matters mentioned in
 
 4. Amendment of section 2, Act III of 1308 F. Act III of 1308 F.—Section 2 of the Telangana General Clauses Act, 1308 F. shall be amended as follows:-For clause (22) in the said section the following clause shall be substituted, namely:— “(22) „rupee‟ means a rupee in I.G. Currency and fractional denominations of a rupee shall be construed accordingly”.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation/state-telangana/7b9e3679846666ea-55bfdd1cedcd#Provision 2]]
+
 ## Provision 5
 
 5. Removal of difficulties.—If any difficulty arises in the application of this Act and in the transition from O.S. Currency to I.G. Currency the Government may by notification in the Official Gazette make such provisions as it considers necessary for the removal of the difficulty.

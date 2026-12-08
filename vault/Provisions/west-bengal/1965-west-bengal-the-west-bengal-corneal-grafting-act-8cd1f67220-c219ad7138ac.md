@@ -11,6 +11,19 @@ Original: [[Statutes/west-bengal/1965-west-bengal-the-west-bengal-corneal-grafti
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. (1) This Act may be called the West Bengal Corneal Short title Grafting Act, 1965. -(cid:9) extent and
+(2) It extends to the whole of West Bengal.(cid:9)
+(3) This section shall come into force at once and the remaining provisions of this Ac,t shall come into force in such. area and on such date as the State 'Government may, by notification in the Official Gazette, appoint and different dates may be appointed for this purpose in respect of different areas.
+2. In this A(it, unless there is anything repugnant in the Definitir DA, subject or context, ' (.1) `.`approved institution" means any hospital or other institution approved by the State Government by notification in the Official Gazette for the purposes of this Act;
+(2) "authorised medical practitioner" means a medical practitioner possessing any of the medical qualifications included in the Schedules to the Indian Medical Council Act, 19'56, registered under any law for the time being in force in any State regulating the registration of practitioners of medicine and attached to, or employed in, an approved institution; 2(cid:9) The West Bengal Corneal Grafting Act, 1965. West Ben. Apt (Section 3.)
+(3) "near relative" in relation to a deceased. person means any of the following 'relatives of the deceased, that is to wife, husband, parent, son, daughter; brother and. sister and includes any other person who is related to the deceased—
+(i) by lineal consanguinity within three degrees, or by collateral consanguinity within four degrees, or
+(ii) by marriage with any of the aforesaid relatives.
+Explanation.—In this clause the expressions "lineal consanguinity" and "collateral consanguinity" have the same meanings, respectively, as in the Indian Succession Act, 1925;
+(4) "prescribed" means prescribed by rules made under this Act.
+
 ## Provision 3
 
 3. Authority for rem°. v,1 of eyes of deceased persons.—. Save as hereinafter otherwise provided in this Act,—

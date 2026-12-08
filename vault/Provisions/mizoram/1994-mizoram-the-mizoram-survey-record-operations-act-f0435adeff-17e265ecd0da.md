@@ -74,15 +74,6 @@ SURVEY AND RECORD OPERATION Power of the 4. Subject to the control of the Govern
 (2) The patta pass book shall also contain information regarding the payment of land revenue in respect of the land held and other State Government dues of the holder or, as the case may be, land and the areas of crop sown in it as shown in the village records, and such other particulars as may be prescribed.
 (3) The patta pass book shall be prepared, issued and maintained in accor-dance with the rule made by the State Government in that behalf, such rules may provide for fees to be charged for preparing, issuing and maintaining the book.
 
-## Provision 18
-
-18. Obligation fo fur- nish information.—(1) Any person whose rights and interest of liabilities are required to have been entered in any record or register under this Act or any other Act which is operated by the Revenue Department shall be bound, on the requisition of any officer engaged in compiling or registering the record or register, to furnish or produce for his inspection within thirty days from the date of such requisition, all such information or documents needed for the correct compilation or revision thereof, as may be within his knowledge or in his possession or power.
-(2) An officer to whom any information is furnished or before whom any docu-ments is produced in accordance with a requisition under sub-section (1) shall at once give a written acknowledgement thereof to the person furnishing or producing the same or may return the same immediately after keeping a copy of it, if necessary, and shall endorse on any such documents a note under his signature stating the fact of its producing and the date thereof. Ex-52/1994 - 8 -
-(3) Any person who fails to furnish information or produce the documents re-quired by sub-section (1) within the period specified in the said sub-section shall be liable to pay a penalty not exceeding one thousand rupees, as may be fixed by the competent authority and the amount payable as penalty shall be recoverable as an arrear of land revenue:
-Provided that no penalty shall be imposed under this sub-section without giving to the person concerned a reasonable opportunity to be heard. Construction and 19. It shall be lawful for any officer authorised in this behalf to specify or cause to be repair of boundary constructed, laid out, maintained or repaired, boundary marks of villages or survey marks numbers or sub-divisions or Survey Stations and to assess all charges in-curred thereby and an interest on any land which has been surveyed under this Act. responsibilities for 20. (1) Every registered land holder shall be responsible for the“Tities for main-m a i n t a i n i n g maintenance and good repair of the boundary marks of his“taining boun holding and boundary marks for any changes reasonably incurred on account“dary marks“of the same by the Sur-vey Officer or such other authority as“may be prescribed, if such marks are injured, destroyed,“altered, removed or disrepaired.
-(2) It shall be the duty of the village council to prevent the destruction or unauthorised alteration of the village boundary marks. Penalty for re- 21. Any person wilfully erasing, removing or damaging or altering a boundary marks moving boundary shall, on conviction, be punishable with imprisonment for a term which may extend to marks one year or with fine not exceeding one thousand rupees or with botn. Survey fee 22. The holder of any land or premises or any person who have interested in the land which has been surveyed under this Act shall be liable to pay to the Officer or authority incharge of the survey a survey fee at such rate and in such manner within such time and to such extent as the State Government may prescribe. Any Survey fee not so paid shall be recoverable as an arrear of land revenue. Register of muta- 23. There shall be maintained for every village a register of mutation in such form as tion may be prescribed. Acquisition of 24. (1) Any person acquiring by succession, survivorship. inheritance, partition, pur-right to be re- chase, exchange, mortgage, gift, lease or otherwise, any right in land, shall report in ported writing his acquisition of such right to the competent authority within three months from the date of such acquisition, and the said officer shall at once give a written acknowledgement of the receipt of the report of the person making it!; - 9 - Ex-52/1994
-Provided that where the person acquiring the right is a minor or otherwise dis-qualified, his guardian or other person having charge of his property shall make the report to the competent authority.
-
 ## Provision 25
 
 25. Register of dis- puted cases.—(1) There shall be maintained for every village a register of disputed cases in such form as may be prescribed.
@@ -164,22 +155,4 @@ CHAPTER - II SURVEY & RECORD OPERATIONS
 15. Attestation of entries and decision of disputes.
 16. Completion of Survey and record operations to be notified.
 17. Patta Pass Book.
-18. Obligation to furnish information. - 15 - Ex-52/1994
-19. Construction and repair of boundary marks.
-20. Responsibilities for maintaining boundary marks.
-21. Penalty for removing boundary marks.
-22. Survey fees.
-23. Register for mutations.
-24. Acquisitions of right to be reported.
-25. Register of disputed cases.
-26. Maintenance of maps and records.
-27. Inspection and grant of copies of extracts from maps, registers and other documents.
-28. Cancellation of Patta Pass Book.
-CHAPTER-III
-MISCELLANEOUS PROVISION
-29. Power to exempt from operation of the Act.
-30. Collection and recovery of amount due under the Act and Rules.
-31. Officers to have the power of a Civil Court in certain matters.
-32. Immunity for acts done or purporting to be done in good faith.
-33. Power to make rules. Published and Issued by Controller, Printing & Stationery Department, Government of Mizoram Printed at the Mizoram Government Press, Aizawl.
 

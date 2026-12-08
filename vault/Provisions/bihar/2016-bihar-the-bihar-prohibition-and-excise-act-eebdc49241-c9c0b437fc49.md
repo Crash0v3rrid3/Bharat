@@ -11,6 +11,13 @@ Original: [[Statutes/bihar/2016-bihar-the-bihar-prohibition-and-excise-act-eebdc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and Commencement.-
+(1) This Act may be called the BIHAR PROHIBITION AND EXCISE ACT, 2016.
+(2) It shall extend to the whole of the State of Bihar.
+(3) It shall come into force on the day of its publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions-In this Act, unless otherwise required in the context—
@@ -348,10 +355,6 @@ Explanation: -“Possession” here means the possession by any family or member
 (iv) if as a result of such an act, no injury is caused, with imprisonment which shall not be less than eight years but which may extend to ten years and fine which shall not be less than one lakh rupees but may extend to five lakh rupees.
 Explanation 1 – For the purpose of this section the expression “grievous hurt” shall have the same meaning as in section 320 of the Indian Penal Code, 1860 (XLV of 1860).
 Explanation 2:-“Possession” here means the possession by any family or member of that family and includes the knowledge of possession where any member of a family or the family itself know that such possession is illegal, whether it is in his or her own possession or with some other member of the family.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 35
 

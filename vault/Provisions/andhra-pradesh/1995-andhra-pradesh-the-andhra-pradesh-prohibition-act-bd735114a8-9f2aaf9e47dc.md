@@ -48,11 +48,6 @@ CHAPTER-III
 PROHIBITION AND PENALTIES
 7. Prohibition of selling, buying and consumption of liquor - The selling, buying, being in possession and consumption of liquor, otherwise than in accordance with the provisions of this Act, or as the case may be, the Andhra Pradesh Excise Act, 1968 (Act 17 of 1968) is hereby prohibited.
 
-**Citation candidates**
-
-- [[Provisions/andhra-pradesh/1968-andhra-pradesh-the-andhra-pradesh-excise-act-0a87b7e201-497814771df9#Provision 5]]
-- [[Statutes/andhra-pradesh/1968-andhra-pradesh-the-andhra-pradesh-excise-act-0a87b7e201-497814771df9]]
-
 ## Provision 7A
 
 7A. Prohibition of Production etc., of arrack – The production, manufacture, storage, possession, collection, purchase, sale and transport of arrack is hereby prohibited. “7-B. Prohibition of Boot Legging Activities: The manufacturing, transporting, setting, buying, importing, exporting or storing of any alcoholic liquor and supplying or transporting of any raw materials for the manufacture of alcoholic liquor illegally or clandestinely, otherwise than in accordance with the provisions of the A.P. Excise Act, 1968 is hereby prohibited.”
@@ -74,6 +69,9 @@ Explanation:- For the purposes of this section “intoxication” means a state 
 Provided that where the property so seized is a liquor produced or manufactured in contravention of this Act, such liquor shall not be released but shall be disposed of in such manner as may be prescribed:
 Provided further that such sum of money shall not be accepted from any person who is reasonably suspected of having committed an offence under sub-clause (i) of clause (b) of section 8 without the prior approval of the Commissioner of Prohibition and Excise and/ or Commissioner of Special Enforcement Bureau.
 (2) On the payment by the person the sum of money or the value or both, as the case may be, such person, if in custody shall be set at liberty, and all the property seized may be released and no proceedings shall be instituted or continued against such person in any Criminal Court. The acceptance of compensation shall be deemed to amount to an acquittal and in no case any further proceedings be taken against such person or property with reference to the same act.
+
+## Provision 12
+
 12. Things liable to confiscation. - Without prejudice to the powers of the Excise Officers under section 46 of the Andhra Pradesh Excise Act, 1968 (Act 17 of 1968), in case in which an offence has been committed against this Act, the liquor by means of which the offence has been committed shall be liable to confiscation along with the receptacles, pages, coverings, animals, vessels, carts or other vehicles used to hold or carry the same.
 13. Confiscation of things by prohibition and Excise Officers in certain cases - (1) Notwithstanding anything contained in this Act or in any other law law for the time being in force where, anything liable for confiscation under section 12 is seized and detained under the provisions of this Act, the officer seizing and detaining such property shall without any unreasonable delay, produce the said seized property before the Deputy Commissioner of Prohibition and Excise and/or the Deputy Commissioner of Special Enforcement Bureau and/or the Superintendent of Police or Executive Magistrate who has jurisdiction over the area.
 (2) On production of the said seized property under sub-section (1), the Deputy Commissioner of Prohibition and Excise and / or the Deputy Commissioner of Special Enforcement Bureau and / or the Superintendent of Police or Executive Magistrate if satisfied that an offence under this Act has been committed may whether or not a prosecution is instituted for the commission of such an offence, order confiscation of such property:
@@ -94,10 +92,6 @@ Provided that no such order shall be made until the expiration of one month, fro
 13D. Order of confiscation not to interfere with other punishments: The order of confiscation under sub-section (2) of section 13 or section 13B shall not prevent from initiation of criminal proceedings against the accused under this Act. The result of criminal proceedings either acquittal or conviction or otherwise under the provisions of this Act, will have no bearing on the order of confiscation passed under this Act.
 13E. Bar of Jurisdiction: Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (Central Act II of 1974) when the Deputy Commissioner of Prohibition and Excise or the appellate authority is seized with the matter under this Act, no Court shall entertain any application in respect of liquor, any receptacle, package, covering, any animal, cart, vehicle or other conveyance used in carrying such liquor as far as its release, or confiscation is concerned and the jurisdiction of the Deputy Commissioner of Prohibition and Excise or the appellate authority with regard to the disposal of the same shall be exclusive.
 13F. Property confiscated when to vest in Government: When an order for confiscation of any property has been passed under section 13 or section 13B and such order has become final in respect of the whole or any portion of such property, such property or portion thereof, as the case may be, shall vest in Government free from all encumbrances.
-
-**Citation candidates**
-
-- [[Statutes/andhra-pradesh/1968-andhra-pradesh-the-andhra-pradesh-excise-act-0a87b7e201-497814771df9]]
 
 ## Provision 14
 

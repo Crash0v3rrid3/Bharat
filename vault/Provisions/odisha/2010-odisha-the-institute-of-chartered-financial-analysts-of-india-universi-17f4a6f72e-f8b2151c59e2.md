@@ -66,10 +66,6 @@ Provided that no notification shall be made unless a High Power Committee consti
 (3) The University shall be a body corporate having perpetual succession and common seal with powers, subject to the provisions of this Act, to acquire, own and dispose of property, and to contract and to do all things necessary for the purposes of this Act, and shall sue and be sued by the same name.
 (4) In all the suits and other legal proceedings by or against such University, the pleadings shall be signed and verified by the Registrar and all processes in such suits and proceedings shall be issued to and be served on the Registrar.
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 3]]
-
 ## Provision 7
 
 7. University not to be entitled to financial assistance.—The University shall be unitary, self-financing and shall neither make a demand nor shall be entitled to any grant-in-aid or any other financial assistance from the State Government or any other body or corporation owned or controlled by the State Government.

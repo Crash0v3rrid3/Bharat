@@ -11,6 +11,10 @@ Original: [[Statutes/maharashtra/1960-maharashtra-the-bombay-homoeopathic-practi
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 441
+
+441. 1.-. PPrroovivsiisoionsn srreeggaardridnign gRRegeigstisratrrsa.rs D.eDleelteetde dbby yMMaha.h.116 6oof f1199888,8,ss..440.0. 43.: Provisions regarding recognised. Institutions. Deleted by Mah. 16 of 1988, s. 40.
+
 ## Provision 44
 
 44. Vesting of rights, duties, etc. Deleted by Mah. 16 of 1988, s. 40. — 45. If -any difficulty arises in giving effect to the provisions of this Act, I. | ‘enetn tffoor rtthhee ppuurrpposoes eoof frreemmovoivnign gtthhee ddififffiicculutyl.t y. gAmeendtme nt 4{46. The enactments mentioned i in column 2 of the Second Schedule shall

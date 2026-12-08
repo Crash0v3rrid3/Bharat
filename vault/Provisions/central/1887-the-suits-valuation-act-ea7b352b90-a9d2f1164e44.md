@@ -41,10 +41,6 @@ SUITS RELATING TO LAND
 PART II
 OTHER SUITS
 
-**Citation candidates**
-
-- [[Provisions/central/1873-the-madras-civil-courts-act-cf26bf3c61-098c02b1ac28#Provision 14]]
-
 ## Provision 7
 
 7. Extent and commencement of Part II.—This Part *** shall come into force on the first day of July, 1887.

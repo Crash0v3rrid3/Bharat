@@ -37,12 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) ‘’micro enterprise’’ means the micro enterprises as defined in clause (h) of section 2 of the Micro, Small and Medium Enterprises Development Act, 2006 (27 0f 2006).
 (2) All other words and expressions used in these rules but not defined shall have the meanings respectively assigned to them in the Insurance Act, 1938 and the Insurance Regulatory and Development Authority Act, 1999.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 64C]]
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 2]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-
 ## Provision 5
 
 5. Executive Council of Insurers.—

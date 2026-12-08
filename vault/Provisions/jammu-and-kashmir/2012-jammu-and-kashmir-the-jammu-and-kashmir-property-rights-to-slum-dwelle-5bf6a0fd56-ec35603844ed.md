@@ -61,10 +61,6 @@ PROPERTY RIGHTS TO SLUM DWELLERS ACT,
 PROPERTY RIGHTS TO SLUM DWELLERS ACT,
 CHAPTER II Property Rights
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1970-jammu-and-kashmir-the-jammu-and-kashmir-development-act-8d9e560c74-2e227fc6718a#Provision 3]]
-
 ## Provision 3
 
 3. Property Rights in the form of dwelling space. ––(1) Notwithstanding anything contained in any law for the time being in force, every landless person who is permanent resident of the State and lives in a slum area in any city or urban area as on 01-01-2010 shall be entitled to a dwelling house at an affordable cost.

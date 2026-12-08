@@ -37,11 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) “State Government”, in relation to a Union territory, means the Administrator thereof;
 (h) words and expressions used herein but not defined, and defined in the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985), have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 2]]
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 7]]
-
 ## Provision 3
 
 3. Power to make orders detaining certain persons.—(1) The Central Government or a State Government, or any officer of the Central Government, not below the rank of a Joint Secretary to that Government, specially empowered for the purposes of this section by that Government, or any officer of a State Government, not below the rank of a Secretary to that Government, specially empowered for the purposes of this section by that Government, may, if satisfied, with respect to any person (including a foreigner) that, with a view to preventing him from engaging in illicit traffic in narcotic drugs and psychotropic substances, it is necessary so to do, make an order directing that such person be detained.
@@ -117,10 +112,6 @@ Explanation 2.—For the purposes of Explanation 1, “customs station” has th
 (b) for the words “eleven weeks”, the words “five months and three weeks” shall be substituted;
 (iii) in clause (f), for the words “for the detention”, at both the places where they occur, the words “for the continued detention” shall be substituted.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 2]]
-
 ## Provision 11
 
 11. Maximum period of detention.—The maximum period for which any person may be detained in pursuance of any detention order to which the provisions of section 10 do not apply and which has been confirmed under clause (f) of section 9 shall be one year from the date of detention, and the maximum period for which any person may be detained in pursuance of any detention order to which the provisions of section 10 apply and which has been confirmed under clause (f) of section 9, read with sub-section (2) of section 10, shall be two years from the date of detention:
@@ -132,10 +123,6 @@ Provided that nothing contained in this section shall affect the power of approp
 (a) notwithstanding that the order has been made by an officer of a State Government, by that State Government or by the Central Government;
 (b) notwithstanding that the order has been made by an officer of the Central Government or by a State Government, by the Central Government.
 (2) The revocation of a detention order shall not bar the making of another detention order under section 3 against the same person.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 21]]
 
 ## Provision 13
 

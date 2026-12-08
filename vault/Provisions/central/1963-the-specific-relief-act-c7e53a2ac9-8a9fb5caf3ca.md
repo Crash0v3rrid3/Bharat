@@ -26,6 +26,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “trustee” includes every person holding property in trust;
 (e) all other words and expressions used herein but not defined, and defined in the Indian Contract Act, 1872 (9 of 1872), have the meanings respectively assigned to them in that Act.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation-act/central/1680fc9521470689-0b8f7c063d89#Provision 3]]
+
 ## Provision 3
 
 3. Savings.—Except as otherwise provided herein, nothing in this Act shall be deemed—
@@ -208,10 +212,6 @@ Provided that the said period may be extended for a further period not exceeding
 Provided that where the plaintiff has not claimed any such compensation in the plaint, the court shall, at any stage of the proceeding, allow him to amend the plaint on such terms as may be just, for including a claim for such compensation.
 Explanation.—The circumstances that the contract has become incapable of specific performance does not preclude the court from exercising the jurisdiction conferred by this section.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 73]]
-
 ## Provision 22
 
 22. Power to grant relief for possession, partition, refund of earnest money, etc.—(1) Notwithstanding anything to the contrary contained in the Code of Civil Procedure,1908 (5 of 1908), any person suing for the specific performance of a contract for the transfer of immovable property may, in an appropriate case, ask for—
@@ -300,10 +300,6 @@ CANCELLATION OF INSTRUMENTS
 (b) that the agreement sought to be enforced against him in the suit is void by reason of his not having been competent to contract under section 11 of the Indian Contract Act, 1872 (9 of 1872), the court may, if the defendant has received any benefit under the agreement from the other party, require him to restore, so far as may be, such benefit to that party, to the extent to which he or his estate has benefited thereby.
 CHAPTER VI
 DECLARATORY DECREES
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 11]]
 
 ## Provision 34
 
@@ -407,8 +403,4 @@ THE SCHEDULE Sl. No. Category Infrastructure Sub-Sectors 1 2 3
 (i) Cold chain (including cold room facility for farm level pre-cooling, for preservation or storage of agriculture and allied produce, marine products and meat)
 (j) Affordable Housing (including a housing project using at least 50% of the Floor Area Ratio (FAR)/Floor Space Index (FSI) for dwelling units with carpet area of not more than 60 square meters
 Explanation.—For the purposes of this sub-clause, the term “carpet area” shall have the same meaning as assigned to it in clause (k) of section 2 of the Real Estate (Regulation and Development) Act, 2016 (16 of 2016).
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-real-estate-regulation-and-development-act-a3595ec264-cfc9580feb4b#Provision 2]]
 

@@ -249,10 +249,6 @@ Provided that the conditions of service shall not be varied to his disadvantage 
 (p) fixation of remuneration and other facilities to be allowed to the office bearers in connection with duties performed and meetings attended in their capacity as such;
 (2) The office bearers of the Committee dissolved under Sub-Section (1) shall not be eligible for being chosen as office bearer of any Society until expiry of a period of two years from the date of such dissolution.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 31
 
 31. Nominees of the Government on the Committee of a Soci-ety:– (1) Where the State Government or Central Government,-
@@ -457,10 +453,6 @@ WINDING UP AND DISSOLUTION OF SOCIETIES
 (c) a charitable purpose as defined in Section 2 of the Charitable Endowments Act, 1890 (6 of 1890);
 (d) any union of Co-operative Societies, the object of which is the development of the Co-operative movement; and
 (e) reserve fund of a new Society, if and when established with the same object and the same area of operation as of the Society wound up.
-
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
 
 ## Provision 77
 

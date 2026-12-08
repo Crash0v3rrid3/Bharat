@@ -11,6 +11,11 @@ Original: [[Statutes/central/2015-the-coinage-of-one-hundred-rupees-and-ten-rupe
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Coinage of One Hundred Rupees and Ten Rupees coins to commemorate the occasion of 475TH BIRTH ANNIVERSARY OF MAHARANA PRATAP Rules, 2015.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Denomination of coins.-The coins of the following denominations shall also be coined at the Mint for issue under the authority of the Central Government on the occasion of “475TH BIRTH ANNIVERSARY OF MAHARANA PRATAP”, namely:—

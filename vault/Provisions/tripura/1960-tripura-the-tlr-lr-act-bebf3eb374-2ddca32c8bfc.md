@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) It shall come into force on and from the date of its publication in the official Gazette.
 2. Sub-section (d) of Section 2 of the Tripura Land Revenue and Land Reforms Act, 1960 (hereinafter referred to as the principal Act), shall be substituted with the following, namely:-"District Magistrate & Collector" means the District Magistrate & Collector of the District and includes any officer appointed. by the State Government to exercise and perform all or any of the powers and functions of a District Magistrate & Collector under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1960-the-tripura-land-revenue-and-land-reforms-act-7e6b75a030-8a57db48731a#Provision 2]]
-
 ## Provision 3
 
 3. Amendment of Section 4.—Sub-section (1) of section 4 of the Principal Act shall be substituted with the following:-"(1). The Government or such other officer, as may be authorized by the Government in this behalf, may appoint the following classes of revenue officers namely:-
@@ -61,8 +57,4 @@ BE it enacted by the Tripura Legislative Assembly in the Seventy -first year of 
 (i) This may be called "The Tripura Land Revenue and Land Reforms (Eleventh Amendment) Act, 2020".
 (ii) It shall come into force on and from the date of its publication in the Tripura Gazette.
 2. Addition of a new proviso: Below the provision to sub-section (1) of section 178 of the Tripura land Revenue-and Land Reforms Act, 1960 the following new proviso shall be I inserted, namely. "Provided further that, any land, being used for growing tea or purpose ancillary to or extension of the cultivation of tea, in respect of which exemption has been granted, may be allowed to exploit tourism potential within the land for growing 'tea plantations from any future date, but the land meant for such tea tourism shall not exceed five _percent of the total land area, subject to an upper limit of twenty acres. Civil constructions, only for the purpose of such tea tourism may be done in such area, which shall not exceed 3.5 acres within the above limit and the remaining area should be kept open for landscaping and other beautification work". (SOPAN CHAUDHURI B
-
-**Citation candidates**
-
-- [[Provisions/central/1960-the-tripura-land-revenue-and-land-reforms-act-7e6b75a030-8a57db48731a#Provision 178]]
 

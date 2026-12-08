@@ -170,7 +170,3 @@ SCHEDULE II See section 7 (1) Category of projects and Infrastructure Sub-Sector
 (j) Affordable Housing (including a housing project using at least 50% of the Floor Area Ratio (FAR)/Floor Space Index (FSI) for dwelling units with carpet area of not more than 60 square meters.
 Explanation.— For the purposes of the item (j), the term “carpet area” shall have the meaning assigned to it in clause (k) of section 2 of the Real Estate (Regulation and Development) Act, 2016 (16 of 2016).
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-real-estate-regulation-and-development-act-a3595ec264-cfc9580feb4b#Provision 2]]
-

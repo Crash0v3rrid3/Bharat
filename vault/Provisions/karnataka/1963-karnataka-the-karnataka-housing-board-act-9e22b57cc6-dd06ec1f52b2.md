@@ -11,12 +11,6 @@ Original: [[Statutes/karnataka/1963-karnataka-the-karnataka-housing-board-act-9e
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.—(1) This Act may be called the Karnataka Housing Board Act, 1962.
-(2) It extends to the whole of the State of Karnataka.
-(3) It shall come into force on such date as the State Government may, by notification, appoint.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -159,6 +153,9 @@ Provided that,-
 (2) The Board may, by notification, direct that any power exercisable by it under this Act except the power to make regulations may also be exercised by the Housing Commissioner or such other officer of the Board as may be specified in the notification subject to such restrictions and conditions as may be specified therein.
 CHAPTER III
 HOUSING SCHEMES AND LAND DEVELOPMENT SCHEMES
+
+## Provision 17
+
 17. Duty of the Board to undertake housing schemes, land development schemes, infrastructure development, building construction schemes, schemes under joint venture or public private partnership.- Subject to the provisions of this Act and the rules made in this behalf and control of the State Government, the Board may incur expenditure and undertake works in any area for the framing and execution of such housing schemes, land development schemes, infrastructure development, construction and disposal of the commercial premises and building construction schemes as it may consider necessary or as may be entrusted to it by the State Government or overnment undertakings or under joint venture or public private partnership arrangements subject to such conditions as may be prescribed.
 
 ## Provision 18
@@ -202,6 +199,9 @@ HOUSING SCHEMES AND LAND DEVELOPMENT SCHEMES
 (b) the particulars of any undertaking which the Board proposes to organise or execute during the next year for the purpose of the production of building materials; and
 (c) such other particulars as may be prescribed.
 (4) The budget shall contain a statement showing the estimated receipts and expenditure on capital and revenue accounts for the next year.
+
+## Provision 20
+
 20. Sanction to programme and budget.- The State Government may sanction the programme and the budget forwarded to it with such modifications as it deems fit.
 
 ## Provision 21
@@ -288,6 +288,9 @@ Provided that no such variation shall be made if it involves an expenditure in e
 (4) The exercise or discharge of any of the powers or functions delegated under sub-section (3) shall be subject to such limitations, conditions and control, as may be laid down by the Board or the Housing Commissioner, as the case may be.
 CHAPTER IV
 ACQUISITION AND DISPOSAL OF LAND
+
+## Provision 33
+
 33. Power to purchase land, lease, exchange or procuring by agreement.- (1) The Board may enter into an agreement for purchase of the Land from any person or take on lease or exchange any land required for the purposes of a housing scheme or land development scheme or any interest in such land or for compensating the owners of any such right in respect of any deprivation or interference therewith subject to such terms and conditions as may be prescribed. Provided that Subject to such rules, as may be prescribed, the previous approval of the State Government is necessary in case of purchase or exchange or sharing basis of land in lieu of compensation in respect of project involving land worth more than rupees two hundred and fifty lakhs or lease for more than ten years.
 (2) The Board may take steps for compulsory acquisition of any land or any interest therein through the State Government required for the execution of a housing scheme or land development scheme in accordance with the procedure provided in the Right to fair compensation and transparency in land acquisition, rehabilitation and resettlement Act, 2013 (Central Act 30 of 2013).
 (3) The Board may procure land by purchase or exchange or sharing of land in lieu of compensation subject to such rules as may be prescribed provide link roads, for water resources, sewage treatment plants, providing infrastructure like roads, power, water civic amenities in the execution of a housing scheme or land development scheme, construction projects and urban infrastructure purposes even when such procurement is on behalf of Government agencies.
@@ -467,10 +470,6 @@ LABOUR HOUSING
 (d) ‘working class’ includes mechanics, artisans, labourers and others working for wages, hawkers, persons not working for wages but working at some trade or handicraft without employing others, except members of their own family and persons other than domestic servants whose income in any case does not exceed on an average one hundred and twenty-five rupees a month, and the families of any such persons who may be residing with them.
 (2) In determining for the purposes of this Chapter, whether a house is fit for human habitation, regard shall be had to the extent, if any, to which by reason of disrepair or sanitary defects, the house falls short of any municipal bye-laws or laws in operation in the area in which such house is situated, or of any other provision of law for the time being in force in such area dealing with the construction and drainage of new buildings and the laying out and the construction of new streets or of general standard of housing accommodation for working classes in such area.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 58
 
 58. Duty of the Board to undertake labour housing schemes.—(1) It shall be the duty of the Board to provide for the welfare of labour by providing proper houses for employees as near as possible to their place of work of such types and designs in accordance with such schemes as the State Government may approve.
@@ -611,6 +610,9 @@ Provided that it shall be open to the State Government to direct a valuation to 
 (a) for the management and use of buildings constructed under any housing scheme;
 (b) the principles to be followed in allotment of tenements and premises;
 (c) for regulating its procedure and the disposal of its business.
+
+## Provision 76A
+
 76A. Power of the Board to make bulk allotment.- Not withstanding anything contained in this Act or land development scheme sanctioned under this Act, the Board may, subject to such restrictions, conditions and after limitation as may be prescribed, make bulk allotment with prior approval of the Government by sale, lease or otherwise of sites developed, houses or flats constructed by it or belonging to it or vested in it or acquired by it for the purpose of any development scheme,-
 (i) to the State Government; or
 (ii) to the Central Government; or
@@ -689,6 +691,4 @@ Provided that no such declaration shall be made by the State Government unless a
 (c) subject to the provisions of the preceding clause, the provisions of sections 6 and 24 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899), shall be applicable in respect of the repeal of the Acts specified in clause (a).
 NOTIFICATIONS I (K. KHADER MOHIEDDIN) II In exercise of the powers conferred by Section 1(2) of the Karnataka Housing Board (Amendment) Act, 1988 (Karnataka Act 8 of 1988) the Government of Karnataka hereby appoint 1st May 1988 as the day on which the Karnataka Housing Board (Amendment) Act 1988 shall c ome into force. By Order and in the name of the Governor of Karnataka, (R. ASWARTHNARAYANA RAO) Under Secretary to Government, Housing & Urban Development Department (H). III Bangalore, dated 28th December 1999 No DOH 349 KHB 99 In exercise of the powers conferred by sub-section (2) of section 1 of the Karnataka Housing b oard (Amendment) Act, 1998 (Karnataka Act No.13 of 1999), the Government of Karnataka hereby appoint 31st day of December 1999 as the day on which the said Act shall come into force. By Order and in the name of the Governor of Karnataka, (D. KRISHNAIAH) Under Secretary to Government, Housing Development. KARNATAKA ACT NO. 24 OF 2016 THE KARNATAKA HOUSING BOARD (AMENDMENT) ACT, 2016
 An Act further to amend the Karnataka Housing Board Act, 1962. Whereas it is expedient further to amend the Karnataka Housing Board Act, 1962 (Karnataka Act 10 of 1963) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-seventh year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Housing Board (Amendment) Act, 2016.
-(2) It shall come into force at once
 

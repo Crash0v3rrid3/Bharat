@@ -18,10 +18,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 DENTAL COUNCIL OF INDIA
 NOTIFICATION New Delhi, the 4th July, 2017 No. DE-22-2017.— In exercise of the powers conferred upon the Dental Council of India under Section 20 of the Dentists Act, 1948, the Dental Council of India, with the previous sanction of the Central Government, hereby makes the following Amendments to the existing Principal “Dental Council of India (Establishment of New Dental Colleges, Opening of New of Higher Course of Study or Training and Increase of Admission Capacity in Dental Colleges) Regulations, 2006” published and notified in Part III, Section 4 of the Gazette of India, Extraordinary, dated
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e#Provision 20]]
-
 ## Provision 12
 
 12. 01.2016:–
@@ -37,17 +33,9 @@ NOTIFICATION New Delhi, the 4th July, 2017 No. DE-22-2017.— In exercise of the
 DENTAL COUNCIL OF INDIA
 NOTIFICATION New Delhi, the 28th June, 2017 No. DE-22-2017.— In exercise of the powers conferred upon the Dental Council of India under Section 20 of the Dentists Act, 1948, the Dental Council of India, with the previous sanction of the Central Government, hereby makes the following Amendment to the existing Principle “DCI (Establishment of New Opening of New Dental College, Opening of New or Higher Course of Study or Training and Increase of Admission Capacity in Dental Colleges) Regulations, 2006”, published in Part III, Section 4 of the Gazette of India, Extraordinary, dated 12.01.2006 namely:—
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e#Provision 20]]
-
 ## Provision 16
 
 16. 01.2006, 21.02.2006, 03.11.2006, 22.05.2012, 11.03.2016. REGD. NO. D. L.- / III— ’ ubZ fnYyh 3 vDrwcj 2017 Hkkx&III ds k.M&4 esa fnukad 12-01-2016 dk s çdkf”kr gq;s Fks esa ls fuEufyfkr vgZrk dlkSVh ds fcUn q 13ch tSlk fd mleas fufgr gS dks gVk;k tkrk gSA dks uhps fn;s ijUrdq }kjk çfrLFkkfir fd;k tkrk gS %& GI/ ( ) c<k+ u s ds fy;s bldh vko”;drk ugha gSAß MkWñ lC;lkph lkgk lfpo vf/klwpuk ds ek/;e ls Hkkjr ljdkj ds vlk/kkj.k jkti= ds Hkkx&III ds k.M&4 eas çdkf”kr vkSj fnukad 16-01-2006 21-02-2006 03-11-2006 22-05-2012 11-03-2016 05-07-2017 05-07-2017 dh vf/klwpuk ds ek/;e ls la”kksf/kr fd;s x;s FksA
 DENTAL COUNCIL OF INDIA
 NOTIFICATION New Delhi, the 3rd October, 2017 No. DE-22(12)-2017.— In exercise of the powers conferred upon the Dental Council of India under Section 20 of the Dentists Act, 1948, the Dental Council of India, with the previous sanction of the Central Government, hereby makes the following Amendment to the existing Principle “DCI (Establishment of New Opening of New Dental College, Opening of New or Higher Course of Study or Training and Increase of Admission Capacity in Dental Colleges) Regulations, 2006”, published in Part III, Section 4 of the Gazette of India, Extraordinary, dated 12.01.2006 namely: —
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e#Provision 20]]
 

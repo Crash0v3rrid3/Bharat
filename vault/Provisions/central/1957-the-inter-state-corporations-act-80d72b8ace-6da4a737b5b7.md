@@ -19,10 +19,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 2. Definition.—In this Act, “inter-State corporation” means any body corporate constituted under any of the Acts specified in the Schedule and functioning in two or more States by virtue of section 109 of the States Reorganisation Act, 1956 (37 of 1956), or of any other enactment relating to reorganisation of States.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 3
 
 3. Power of State Governments to frame schemes.—If it appears to the Government of a State in any part of which an inter-State corporation is functioning that the inter-State corporation should be reconstituted and reorganised as one or more inter-State corporations or that it should be dissolved, the State Government may frame a scheme for such reconstitution and reorganisation or such dissolution, as the case may be, including proposals regarding the transfer of the assets, rights and liabilities of the inter-State corporation to any other corporations or State Governments and the transfer or re-employment of employees of the inter-State corporation and forward the scheme to the Central Government.
@@ -43,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) Every order made under this section shall be published in the Official Gazette and the Act under which the inter-State corporation was constituted shall have effect subject to the provisions of the order and the adaptations and modifications made thereby until altered, repealed or amended by the competent Legislature of a State.
 (5) Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the order or both Houses agree that the order should not be made, the order shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that order.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 5
 
 5. Power of Central Government to add to the Schedule.—The Central Government may, by notification in the Official Gazette, specify in the Schedule any Act under which a body corporate constituted for a State is functioning in two or more States by virtue of section 109 of the States Reorganisation Act, 1956 (37 of 1956), or of any other enactment relating to reorganisation of States and on the issue of such notification, the Schedule shall be deemed to be amended by the inclusion of the said Act therein.
@@ -62,8 +54,4 @@ THE SCHEDULE (See sections 2 and 5)
 9. The Hyderabad Nurses, Midwives and Health Visitors’ Registration Act, 1951 (Hyd. XIX of 1951).
 10. The Hyderabad Khadi and Village Industries Board Act, 1955 (Hyd. XII of 1955)
 11. The Madhya Pradesh Bhudan Yagna Act, 1953 (M. P. XV of 1953).
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 

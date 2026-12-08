@@ -59,13 +59,6 @@ IMPORT OF DRUGS AND COSMETICS
 
 10A. Power of Central Government to prohibit import of drugs and cosmetics in public interest.—Without prejudice to any other provision contained in this Chapter, if the Central Government is satisfied that the use of any drug or cosmetic is likely to involve any risk to human beings or animals or that any drug does not have the therapeutic value claimed for it or contains ingredients and in such quantity for which there is no therapeutic justification and that in the public interest it is necessary or expedient so to do then, that Government may, by notification in the Official Gazette, prohibit the import of such drug or cosmetic.
 
-## Provision 16
-
-16. Standards of quality.— (1) For the purposes of this Chapter, the expression “standard quality” means—
-(a) in relation to a drug, that the drug complies with the standard set out in the Second Schedule, and
-(b) in relation to a cosmetic, that the cosmetic complies with such standard as may be prescribed.
-(2) The Central Government, after consultation with the Board and after giving by notification in the Official Gazette not less than three months’ notice of its intention so to do, may by a like notification add to or otherwise amend the Second Schedule for the purposes of this Chapter, and thereupon the Second Schedule shall be deemed to be amended accordingly. 10 Drugs and Cosmetics Act, 1940
-
 ## Provision 17A
 
 17A. Adulterated drugs.—For the purposes of this Chapter, a drug shall be deemed to be adulterated,—
@@ -436,6 +429,9 @@ Provided that the licensing authority may refuse to grant a licence in Form 10-A
 (i) his conviction under the Act or these Rules or the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985) or the rules made thereunder;
 (ii) previous suspension or cancellation of the licence granted to him; he is not a fit person to whom licence shall be granted.
 (2) Any person who is aggrieved by the order passed by the licensing authority under this Rule may, within thirty days of the receipt of the order, appeal to the Central Government and the Central Government may after such enquiry into the matter as it considers necessary and after giving the appellant an opportunity for making a representation in the matter, make such orders in relation thereto as it thinks fit.
+
+## Provision 25B
+
 25B. Registration Certificate for import of drugs manufactured by one manufacturer.--(1) A single application may be made, and a single Registration Certificate in Form 41 may be issued in respect of the import of more than one drug or class of drugs, manufactured by the same manufacturer:
 Provided that the drug or classes of drugs, are manufactured at one factory or more than one factory functioning conjointly as a single manufacturing unit:
 Provided further that if a single manufacturer has two or more factories situated in different places manufacturing the same or different drugs, separate Registration Certificates shall be required in respect of the drugs manufactured by each such factory.
@@ -520,6 +516,9 @@ Provided that the requirements as to the academic qualifications shall not apply
 53. Prohibition of disclosure of information.___ Except for the purposes of official business or when required by a Court of Law, an Inspector shall not, without the sanction in writing of his official superior, disclose to any person any information acquired by him in the course of his official duties.
 54. Form of order not to dispose of stock.___ An order in writing by an Inspector under clause (c) of section 22 of the Act requiring a person not to dispose of any stock in his possession shall be in Form 15.
 54A. Prohibition of sale.__ No person in possession of a drug or cosmetic in respect of which an Inspector has made an order under clause (c) of sub-section (1) of section 22 of the Act shall in contravention of that order sell or otherwise dispose of any stock of such drug or cosmetic.
+
+## Provision 55
+
 55. Forms of receipts for seized drug, cosmetic, record register, document or any other material object.-- A receipt by an Inspector for the stock of any drug or cosmetic or for any record, register, document or any other material object seized by him under clause (c) or clause (cc) of sub-section (1) of section 22 of the Act shall be in Form 16.
 
 ## Provision 55A
@@ -768,6 +767,9 @@ Explanation. ⎯For the purpose of this rule a loan licence means a licence whic
 (3) Subject to the provisions of sub-rule (2), application for manufacture of more than ten items for each category of drug on a loan licence shall be accompanied by an additional fee of rupees three hundred per additional item specified in Schedule M and Schedule M-III.
 (4) If the Licensing Authority is satisfied that a loan licence is defaced, damaged or lost or otherwise rendered useless, he may, on payment of a fee of rupees one thousand issue a duplicate licence.
 70. Form of licence to repack or manufacture drugs other than those specified in Schedules C and C(1). ⎯Licences for repacking of drugs against application in Form 24-B shall be granted in Form 25-B, licences for manufacture of drugs included in Schedule X and against application in Form 24-F shall be granted in Form 25-F and licences for manufacture of drugs against application in Form 24 shall be granted in Form 25. 70-A. Form of loan licence to manufacture for sale or for distribution of drugs other than those specified in Schedules C, C(1) and X.⎯A loan licence to manufacture for sale or for distribution or drugs other than those specified in Schedules C, C(1) and X shall be issued in Form 25-A.
+
+## Provision 71
+
 71. Conditions for the grant or renewal of a licence in Form or Form 25-F.⎯Before a licence in Form or Form 25-F is granted or renewed, the following conditions shall be complied with by the applicant.-
 (1) The manufacture shall be conducted under the active direction and personal supervision of competent technical staff consisting at least of one person who is a whole-time employee and who is__
 (a) a graduate in Pharmacy or Pharmaceutical Chemistry of a University established in India by law or has an equivalent qualification recognised and notified by the Central Government for such purpose and has had at least eighteen months practical experience after the graduation in the manufacture of drugs. This period of experience may, however, be reduced by six months if the person has undergone training in manufacture of drugs for a period of six months during his University course; or
@@ -891,6 +893,9 @@ Explanation. −For the purpose of this rule a loan licence means a licence whic
 (2) The licensing authority, shall, before the grant of a loan licence, satisfy himself that the manufacturing unit has adequate equipment, staff, capacity for manufacture and facilities for testing to undertake the manufacture on behalf of the applicant for a loan licence.
 (3) Subject to the provisions of sub-rule (2), the application for manufacture of more than ten items of each category of drugs on a loan license, shall be accompanied by an additional fee at the rate of rupees three hundred for each additional item of drugs.
 (4) If the licensing authority is satisfied that a loan licence is defaced, damaged or lost, he may, on payment of a fee of rupees one thousand, issue a duplicate copy of loan licence.
+
+## Provision 76
+
 76. Forms of licence to manufacture drugs specified in Schedules C and C(1), excluding those specified in Part XB and Schedule X, or drugs specified in Schedules C, C(1) and X and the conditions for the grant or renewal of such licences.- A licence to manufacture for sale or for distribution of drugs specified in Schedules C and C(1) other than Large Volume Parenterals, Sera and Vaccines, drugs specified in Part X B and Schedule X shall be issued in Form 28 and a licence to manufacture for sale or distribution of drugs specified under Schedules C and C(1) (other than Large Volume Parenterals, Sera and Vaccines, drugs specified in Part X-B) and Schedule X shall be issued in Form 28-B. A licence to manufacture for sale or for distribution of Large Volume Parenterals, Sera and Vaccines shall be issued in Form 28-D. Before a licence in Form 28 or Form 28-B or Form 28-D is granted or renewed, the following conditions shall be complied with by the applicant.
 (1) The manufacture will be conducted under the active direction and personal supervision of competent technical staff consisting at least of one person who is a whole time employee and who is____
 (a) a graduate in Pharmacy or Pharmaceutical Chemistry of a University established in India by law or has an equivalent qualification recognized and notified by the Central Government for such purpose and has had at least eighteen months’ practical experience after the graduation in the manufacture of drugs to which this licence applies; this period of experience may however be reduced by six months if the person has undergone training in manufacture of drugs to which the licence applies for a period of six months during his University course; or
@@ -1050,10 +1055,6 @@ Provided that if the application for renewal of a licence in force is made befor
 Provided that caramel may be added to combination of Homoeopathic preparations with syrup base;
 (f) records shall be maintained of Homoeopathic medicines containing alcohol and the quantities sold together with names and addresses of parties to whom sold. Such records shall be maintained for a period of five years.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1973-chandigarh-the-homoeopathy-central-council-act-9b71726343-71c0ae9cb5a7#Provision 2]]
-
 ## Provision 85HH
 
 85HH. Additional information to be furnished by an applicant for the licence or a licensee to the Licensing Authority.–The applicant for the grant of licence or any other person granted a licence under this Part shall, on demand, furnish to the Licensing Authority, before the grant of the licence or during the period the licence is in force, as the case may be, documentary evidence in respect of the ownership or occupation in rental or other basis of the premises, specified in the application for licence or in the licence granted, constitution of the firm or any other relevant matters which may be required for the purpose of verifying the correctness of the statements made by the applicant or the licensee, while applying for or after obtaining the licence, as the case may be. 85-I. Cancellation and suspension of licences.– (1) The Licensing Autority may, after giving the licensee an opportunity to show cause why such an order should not be passed, by an order in writing stating the reasons therefor, cancel a licence issued under this Part or suspend it for such period as he thinks fit, either wholly or in respect of some of the substances to which it relates if, in his opinion, the licensee has failed to comply with any of the conditions of the licence or with any provisions of the Act or Rules made thereunder.
@@ -1176,6 +1177,9 @@ Explanation.— For the purpose of this rule, the date of expiry shall be in ter
 (3) The container of a medicine made up ready only for treatment of an animal shall be labelled conspicuously with the words ‘Not for human use; for animal treatment only’ and shall bear a symbol depicting the head of a domestic animal.
 (4) The container of a medicine prepared for treatment of human ailments shall if the medicine contains industrial methylated spirit, indicate this fact on the label and be labelled with the words: “For External Use only”.
 (5) Substances specified in Schedule X in bulk form shall bear a label wherein the symbol as specified in sub-Rule (1) shall be given conspicuously in red letters.
+
+## Provision 102
+
 102. Non-Sterile Surgical Ligature and Suture.- Every container of, and wrapper enclosing surgical ligature or suture other than a ligature or suture offered or intended to be offered for sale as sterile, shall bear a label on which are printed or written in a conspicuous manner in indelible red ink the words “Non-sterile surgical ligature (suture) – not to be used for operations upon the human body unless efficiently sterilized”.
 103. * * * * *
 (2) The name and address of the manufacturer shall be printed on the label of the container of a patent or proprietary medicine.
@@ -1205,6 +1209,9 @@ Provided that the provisions of the pack sizes covered under this rule shall not
 8. Pack sizes of large volume Intravenous Fluids:
 Provided also that pack sizes of any of the new drug as and when approved by the Licensing Authority appointed under Rule 21 and if not covered under this rule, shall be examined for the purpose of approval with the specific justification by the said Licensing Authority:
 Provided further that Oxytocin injection meant for sale shall be in single unit blister pack only:
+
+## Provision 105A
+
 105A. Packings of drugs specified in Schedule X.- The drugs specified in Schedule X shall be marketed in packings not exceeding-
 (i) 100 unit doses in the case of tablets/capsules;
 (ii) 300 ml in the case of oral liquid preparations; and
@@ -1335,6 +1342,9 @@ Provided that the Licensing Authority shall, where the data provided or generate
 (3) When applying for approval to manufacture a new drug under sub-rule (1) or its preparations, to the State Licensing Authority, an applicant shall produce along with his application, evidence that the drug for the manufacture of which application is made has already been approved by the Licensing Authority mentioned in Rule 21:
 Provided that the requirement of submitting the results of local clinical trials may not be necessary if the drug is of such nature that the Licensing Authority may, in public interest, decide to grant such permission on the basis of data available from other countries:
 Provided further that the submission of requirements relating to Animal Toxicology, Reproduction studies, Teratogenic studies, Perinatal studies, Mutagenicity and Carnicogenicity may be modified or relaxed in case of new drugs approved and marketed for several years in other countries if he is satisfied that there is adequate published evidence regarding the safety of the drug, subject to the other provisions of these rules.
+
+## Provision 122D
+
 122D. Permission to import or manufacture fixed dose combination.- (1) An application for permission to import or manufacture fixed dose combination of two or more drugs as defined in clause (c) of rule 122-E shall be made to the Licensing Authority as defined in clause (b) of Rule 21 in Form 44, accompanied by a fee of fifteen thousand rupees and shall be accompanied by such information and data as is required in Appendix VI of Schedule Y.
 (2) The Licensing Authority after being satisfied that the fixed dose combination if approved to be imported or manufactured as finished formulation shall be effective and safe for use in the country, shall issue permission in Form 45 or Form 46, as the case may be, subject to the conditions stated therein:
 Provided that the Licensing Authority shall, where the data provided or generated on the fixed dose combination is inadequate, intimate the applicant in writing, and the conditions which shall be satisfied before grant of approval/permission could be considered.
@@ -1348,9 +1358,21 @@ Provided further that no fee shall be required to be paid along with the applica
 (3) The Licensing Authority after being satisfied with the clinical trials, shall grant permission in Form 45 or Form 45-A or Form 46 or Form 46-A, as the case may be, subject to the conditions stated therein:
 Provided that the Licensing Authority shall, where the data provided on the clinical trials is inadequate, intimate the applicant in writing, within six months from the date of such intimation or such extended period, not exceeding a further period of six months, as the Licensing Authority may, for reasons to be recorded in writing, permit, intimating the conditions which shall be satisfied before permission could be considered.
 Explanation.−For the purpose of these rules Investigational New Drug means a new chemical entity or a product having therapeutic indication but which have never been earlier tested on human beings.
+
+## Provision 122DAA
+
 122DAA. Definition of Clinical trial.--For the purpose of this Part, “Clinical trial” means a systematic study of new drug(s) in human subject(s) to generate data for discovering and/or verifying the clinical, pharmacological (including pharmacodynamic and pharmacokinetic) and /or adverse effects with the objective of determining safety and / or efficacy of the new drug.
+
+## Provision 122DB
+
 122DB. Suspension or cancellation of Permission/Approval.- If the importer or manufacturer under this Part fails to comply with any of the conditions of the permission or approval, the Licensing Authority may, after giving an opportunity to show cause why such an order should not be passed, by an order in writing stating the reasons therefor, suspend or cancel it.
+
+## Provision 122DC
+
 122DC. Appeal.- Any person aggrieved by an order passed by the Licensing Authority under this Part, may within sixty days from the date of such order, appeal to the Central Government, and the Central Government may, after such enquiry into the matter as is considered necessary, pass such order in relation thereto as it thinks fit.
+
+## Provision 122E
+
 122E. Definition of new drug.- For the purpose of this Part, new drug shall mean and include-
 (a) A drug, as defined in the Act including bulk drug substance which has not been used in the country to any significant extent under the conditions prescribed, recommended or suggested in the labelling thereof and has not been recognized as effective and safe by the licensing authority mentioned under rule 21 for the proposed claims:
 Provided that the limited use, if any, has been with the permission of the licensing authority.
@@ -1364,6 +1386,9 @@ REQUIREMENTS FOR THE COLLECTION, STORAGE,PROCESSING
 AND DISTRIBUTION OF WHOLE HUMAN BLOOD,HUMAN BLOOD
 COMPONENTS BY BLOOD BANKS ANDMANUFACTURE OF
 BLOOD PRODUCTS
+
+## Provision 122EA
+
 122EA. Definitions.- (1) In this Part and in the Forms contained in Schedule A and in Part XII-B and Part XII-C of Schedule F, unless there is anything repugnant in the subject or context−
 (a) “apheresis” means the process by which blood drawn from a donor, after separating plasma or platelets, or leucocytes, is re-transfused simultaneously into the said donor;
 (b) “autologous blood” means the blood drawn from the patient for re-transfusion unto himself later on;
@@ -1401,12 +1426,30 @@ Explanation.- For the purposes of this condition, the experience in Blood Bank f
 (iii) The applicant shall provide and maintain adequate technical staff as specified in Schedule F, Part XII-B and/or XII-C.
 (iv) The applicant shall provide adequate arrangements for storage of whole human blood, human blood components and blood products.
 (v) The applicant shall furnish to the Licensing Authority, if required to do so, data on the stability of whole human blood, its components or blood products which are likely to deteriorate, for fixing the date of expiry which shall be printed on the labels of such products on the basis of the data so furnished.
+
+## Provision 122H
+
 122H. Duration of licence.- An original licence in Form 28-C or Form 28-E or a renewed licence in Form 26-G or Form 26-I unless sooner suspended or cancelled shall be valid for a period of five years on and from the date on which it is granted or renewed.
+
+## Provision 122I
+
 122I. Inspection before grant or renewal of licence for operation of Blood Bank, processing of whole human blood for components and manufacture of blood products.-Before a licence in Form 28-C or Form 28-E is granted or a renewal of licence in form 26G or Form 26-I is made, as the case may be, the Licensing Authority or the Central Licence Approving Authority, as the case may be, shall cause the establishment in which Blood Bank is proposed to be operated/whole human blood for components is processed/ blood products are manufactured to be inspected by one or more Inspectors, appointed under the Act and/or along with the Expert in the field concerned. The Inspector or Inspectors shall examine all portions of the premises and appliances/equipments and inspect the process of manufacture intended to be employed or being employed along with the means to be employed or being employed for operation of blood bank/processing of whole human blood for components/manufacture of blood products together with their testing facilities and also enquire into the professional qualification of the expert staff and other technical staff to be employed.
+
+## Provision 122J
+
 122J. Report by Inspector.-The Inspector or Inspectors shall forward a detailed descriptive report giving his findings on each aspect of inspection along with his recommendation in accordance with the provisions of rule 122-I to the Licensing Authority or to the Central Licence Approving Authority.
+
+## Provision 122K
+
 122K. Further application after rejection.- If within a period of six months from the rejection of application of a licence the applicant informs the Licensing Authority that the conditions laid down have been satisfied and deposits an inspection fee of rupees two hundred and fifty the Licensing Authority may, if after causing further inspection to be made is satisfied that the conditions for the grant or renewal of a licence have been complied with, shall grant or renew the licence in Form 28-C or Form 28-E:
 Provided that in the case of a drug notified by the Central Government under rule 68-A, the application, together with the inspection report and the Form of licence (in triplicate to be granted or renewed), duly completed shall be sent, to the Central Licence Approving Authority, who may approve the same and return it to the Licensing Authority for issue of the licence.
+
+## Provision 122L
+
 122L. Delegation of powers by the Central Licence Approving Authority.- The Central Licence Approving Authority may, with the approval of the Central Government, by notification delegate his powers of signing licences and any other power under rules to persons under his control having same qualifications as prescribed for Controlling Authority under rule 50-A, for such areas and for such periods as may be specified.
+
+## Provision 122M
+
 122M. Provision for appeal to the State Government by a party whose licence has not been granted or renewed.- Any person who is aggrieved by the order passed by the Licensing Authority or Central Licence Approving Authority, as the case may be, may within thirty days from the date of receipt of such order, appeal to the State Government or Central Government, as the case may be, after such enquiry into the matter as it considers necessary and after giving the said person an opportunity for representing his view in the matter may pass such order in relation thereto as it thinks fit. 122-N. Additional information to be furnished by an applicant for licence or by a licensee to the Licensing Authority.- The applicant for the grant of licence or any person granted a licence under the Part shall, on demand furnish to the Licensing Authority, before the grant of the licence or during the period the licence is in force, as the case may be, documentary evidence in respect of the ownership or occupation, rental or other basis of the premises, specified in the application for licence or in the licence granted, constitution of the firm or any other relevant matter, which may be required for the purpose of verifying the correctness of the statement made by the applicant or the licensee, while applying for or after obtaining the licence, as the case may be. 122-O. Cancellation and suspension of licences.− (1) The Licensing Authority or Central Licence Approving Authority may for such licences granted or renewed by him after giving the licensee an opportunity to show cause why such an order should not be passed by an order in writing stating the reason thereof, cancel a licence issued under this part or suspend it for such period as he thinks fit, either wholly or in respect of some of the substances to which it relates or direct the licensee to stop collection, storage, processing, manufacture and distribution of the said substances and thereupon order the destruction of substances and stocks thereof in the presence of an Inspector, if in his opinion, the licensee has failed to comply with any of the conditions of the licence or with any provisions of the Act or Rules thereunder.
 (2) A licensee whose licence has been suspended or cancelled may, within three months of the date of the order under sub-rule (1) prefer an appeal against the order to the State Government or Central Government, which shall decide the same. 122-P. Conditions of licence.- A licence in Form 28-C, Form 28-E, Form 26-G or Form 26-I shall be subject to the special conditions set out in Schedule F, Part XII-B and Part XII-C, as the case may be, which relate to the substance in respect of which the licence is granted or renewed and to the following general conditions, namely:-
 (i) (a) The licensee shall provide and maintain adequate staff, plant and premises for the proper operation of a Blood Bank for processing whole human blood, its components and/or manufacture of blood products.
@@ -1449,7 +1492,13 @@ STANDARDS
 ## Provision 124B
 
 124B. Standards for patent or proprietary medicines.— The standards for patent or proprietary medicines shall be those laid down in Schedule V and such medicines shall also comply with the standards laid down in the Second Schedule to the Act.
+
+## Provision 124C
+
 124C. Standards for Surgical Dressings.-The standards for Surgical Dressings shall be such as are laid down in Schedule F (II).
+
+## Provision 124D
+
 124D. Standards for Sterilised Umbilical tapes.- The standards for Sterilised Umbilical tapes shall be as laid down in Schedule F(III).
 
 ## Provision 125
@@ -1487,6 +1536,9 @@ Provided that the importer may within thirty days of receipt of the report make 
 ## Provision 133
 
 133. Import through points of entry—No cosmetic shall be imported into India except through the points of entry specified in rule 43A.
+
+## Provision 134
+
 134. Cosmetic to contain Dyes, Colours and Pigments.- No Cosmetic shall contain Dyes, Colours and Pigments other than those specified by the Bureau of Indian Standards (IS:4707 Part 1 as amended) and Schedule Q. The permitted Synthetic Organic Colours and Natural Organic Colours used in the Cosmetic shall not contain more than:-
 (i) 2 parts per million of arsenic calculated as arsenic trioxide.
 (ii) 20 parts per million of lead calculated as lead.
@@ -1534,15 +1586,27 @@ Explanation.--For the purpose of this rule a ‘loan licence’ means a licence,
 (5) The applicant shall either--
 (i) provide and maintain adequate staff, premises and laboratory equipment for testing the cosmetic manufactured, and the raw materials used in the manufacture; or
 (ii) make arrangements with some institution approved by the Licensing Authority under Part XV (A) of these rules for such tests to be regularly carried out in this behalf by the institution. 139-A. Form of licence to manufacture cosmetics for sale or for distribution.—A licence to manufacture cosmetics for sale or for distribution against application in Form 31, shall be granted in Form 32. 139AA..Inspection before grant or renewal of licence.- Before a licence under this Part is granted or renewed in Form 32, Form 32-A or Form 33, the Licensing Authority shall cause the establishment, in which the manufacture is proposed to be conducted or being conducted, to be inspected by one or more Inspectors appointed under the Act. The Inspector or Inspectors shall examine all portions of the premises, plant and appliances and also inspect the process of manufacture intended to be employed or being employed along with the means to be employed or being employed for standardizing and testing the substances to be manufactured and enquire into the professional qualifications of the technical staff to be employed. He shall also examine and verify the statements made in the application in regard to their correctness, and the capability of the applicant to comply with the requirements of competent technical staff, manufacturing plant, testing equipments and the requirements of plant and equipments as laid down in Schedule M-II read with requirements of maintenance of records as laid down in Schedule U-1.
+
+## Provision 139AB
+
 139AB. Report by Inspector.- The Inspector or Inspectors shall forward a detailed descriptive report giving his or their findings on each aspect of inspection along with his or their recommendations after completion of his or their inspection to the Licensing Authority.
+
+## Provision 139AC
+
 139AC. Grant or refusal of licence.- (1) If the Licensing Authority after such further enquiry, if any, as he may consider necessary is satisfied that the requirements of the rules under the Act have been complied with and that the conditions of the licence and the rules under the Act shall be observed, he shall grant or renew a licence in form 32, Form 32-A or Form 33.
 (2) If the Licensing Authority is not so satisfied, he shall reject the application and shall inform the applicant of the reasons for such rejection and of the conditions which must be satisfied before a licence can be granted or renewed and shall supply the applicant with a copy of inspection report.
 
 ## Provision 139AD
 
 139AD. Further application after rejection.–If within a period of six months from the rejection of an application for a licence, the applicant informs the Licensing Authority that the conditions laid down have been fulfilled and deposits an inspection fee of rupees two hundred and fifty, the Licensing Authority may, if, after causing further inspection to be made, he is satisfied that the conditions for the grant of licence have been complied with, issue a licence in Form 32, Form 32-A or Form 33.
+
+## Provision 139AE
+
 139AE. Appeal to the State Government.- Any person who is aggrieved by the order passed by the Licensing Authority refusing to grant or renew a licence under this Part may, within ninety days from the date of receipt of such order, appeal to the State Government and the State Government may, after such enquiry into the matter as is considered necessary and after giving the said person an opportunity for representing the case, pass such order as it thinks fit.
 139B. Form of loan licence to manufacture cosmetics for sale or for distribution.−A loan licence to manufacture cosmetics for sale or for distribution against application in Form 31-A shall be granted in Form 32-A.
+
+## Provision 140
+
 140. Duration of licence.- An original licence or a renewed licence shall unless sooner suspended or cancelled be valid for a period of five years on and from the date on which it is granted or renewed:
 Provided that if the application for renewal of a licence in force is made before its expiry or if the application is made within six months of its expiry, after payment of additional fee, the licence shall continue to be in force until orders are passed on the application and the licence shall be deemed to have expired, if application for its renewal is not made within six months of its expiry.
 141. Certificate of renewal.−The certificate of renewal of a licence in Form 32 shall be issued in Form 33.
@@ -1578,6 +1642,9 @@ Provided that clauses (b-1) and (c) shall not apply to the manufacture of soap a
 (f) The licensee shall maintain an Inspection Book in Form 35 to enable an Inspector to record his impressions and the defects noticed.
 143. Cancellation and suspension of licence.−(1) The Licensing Authority may, after giving the licensee an opportunity to show cause why such an order should not be passed, by an order in writing stating the reasons therefor, cancel a licence issued under this Part or suspend it for such period as he thinks fit, either wholly or in respect of some of the substances to which it relates, if in his opinion, the licensee has failed to comply with any of the conditions of the licence or with any provisions of the Act or the rules made thereunder.
 (2) A licensee whose license has been suspended or cancelled may appeal within a period of three months from the date of the order to the State Government which shall after considering the appeal, pass orders, and such orders shall be final.
+
+## Provision 144
+
 144. Prohibition of manufacture of cosmetics containing colours other than those prescribed.- No Cosmetic shall be manufactured which contains Dyes, Colours and Pigments other than the one specified by the Bureau of Indian Standards (IS: 4707 Part I as amended) and Schedule Q. The permitted Synthetic Organic colours and Natural Organic colours used in the Cosmetic shall not contain more than−
 (i) 2 parts per million of arsenic calculated as arsenic trioxide.
 (ii) 20 parts per million of lead calculated as lead.
@@ -1596,8 +1663,14 @@ Provided further that the following cautionary note shall be printed and shall a
 ## Provision 145A
 
 145A. Form of intimation for purpose of taking samples of cosmetics.—Where an Inspector takes a sample of a cosmetic for the purpose of test or analysis, he shall intimate such purpose in writing in Form 17 to the person from whom he takes it.
+
+## Provision 145AA
+
 145AA. Form of receipt of samples of cosmetics where fair price tendered is refused.-Where the fair price, for the samples of Cosmetics taken for the purpose of test or analysis, tendered under sub-section (1) of section 23 has been refused, the Inspector shall tender a receipt therefor to the person from whom the said samples have been taken as specified in Form 17-A.
 145B. Form of receipt for seized cosmetics.−A receipt by an Inspector for the stock of any cosmetic seized under clause (c) of sub-section (1) of section 22 of the Act shall be in Form 15.
+
+## Provision 145BA
+
 145BA. Manner of certifying copies of seized documents.-The Drugs Inspector shall return the documents, seized by him under clause (cc), or produced before him under clause
 (cca), of sub-section (1) of section 22 of the Act, within a period of twenty days of the date of such seizure or production, to the person from whom they were seized or, as the case may be, the person who produced them, after copies thereof or extracts therefrom have been signed by the Drugs Inspector concerned and the person from whom they were seized, or, as the case may be, who produced such records. 145C Form of order not to dispose of stocks of cosmetics—An order in writing by an Inspector under clause (c) of sub-section (1) of section 22 of the Act requiring a person not to dispose of any stock of cosmetics in his possession shall be in Form 15. 145D Prohibition of manufacture of cosmetics containing mercury compounds.–No cosmetics containing mercury compounds shall be manufactured.
 PART XV
@@ -1709,10 +1782,6 @@ Provided that if an application for the renewal of an approval in Form 37 is mad
 PART XVI
 MANUFACTURE FOR SALE OF AYURVEDIC (INCLUDING SIDDHA) OR UNANI DRUGS
 
-## Provision 151
-
-151. Manufacture on more than one set of premises.—If Ayurvedic (including Siddha) or Unani drugs are manufactured on more than one set of premises, a separate application shall be made and a separate licence shall be obtained in respect of each such set of premises.
-
 ## Provision 152
 
 152. Licensing Authorities.—For the purpose of this Part the State Government shall appoint such Licensing Authorities and for such areas as may be specified in this behalf by notification in the Official Gazette.
@@ -1808,6 +1877,9 @@ AYURVEDIC, SIDDHA AND UNANI DRUGS 160-A. Application for grant of approval for t
 Provided that the applicant shall furnish to the approving authority such additional information as may be required by it in connection with the application in Form 47:
 Provided further that if the applicant applies for renewal of approval after its expiry but within six months of such expiry, the inspection fee payable shall be six thousand rupees plus an additional inspection fee at the rate of one thousand rupees per month in the case of testing of Ayurvedic, Siddha and Unani drugs specified in First Schedule to the Act.
 Explanation. - For the purpose of this Part, the words “Ayurvedic, Siddha and Unani drugs” shall also mean and include the raw materials used in the manufacture of Ayurvedic, Siddha and Unani drugs, as the case may be.
+
+## Provision 160B
+
 160B. Form in which approval to be granted for carrying out tests on Ayurvedic, Siddha and Unani drugs on behalf of licensees for manufacture of Ayurvedic, Siddha and Unani drugs and conditions for grant or renewal of such approval.-- (1) Approval for carrying out such tests of identity, purity, quality and strength of Ayurvedic, Siddha and Unani drugs as may be required under the provisions of these rules, on behalf of licensee for manufacture of Ayurvedic, Siddha and Unani drugs shall be granted in Form 48.
 (2) Before approval in Form 48 is granted or renewed, the following conditions shall be complied with by the applicants, namely: -
 (i) The premises where the tests are carried out shall be well lighted and properly ventilated except where the nature of tests of any Ayurvedic, Siddha and Unani drug warrants otherwise. Wherever necessary, the premises shall be air-conditioned so as to maintain the accuracy and functioning of laboratory instruments or to enable the performance of special tests such as sterility tests and microbiological tests.
@@ -1874,6 +1946,9 @@ Provided further that separate section shall be provided for (i) Chemistry, (ii)
 (5) The testing of Ayurvedic, Siddha and Unani drugs, as the case may be, for identity, purity, quality and strength shall be carried out by persons whose qualifications and experience of testing are adequate as stated in clause (b) of sub-rule (2).
 (6) The applicant shall provide books of standards recognized under the provisions of the Act and the rules made thereunder and such books of reference as may be required in connection with the testing or analysis of the products for the testing of which approval is applied for.
 (7) The applicant shall provide list of standard Ayurvedic, Siddha and Unani drugs (Reference samples) recognized under the provisions of the Act and rules made thereunder and such reference samples kept in the laboratory may be required in connection with the testing or analysis of the products of which approval is applied for.
+
+## Provision 160C
+
 160C. Duration of approval. - An approval granted in Form 48 or renewed in Form 49 unless sooner suspended or withdrawn, shall be valid for a period of three years from the date on which it is granted or renewed:
 Provided that if an application for the renewal of an approval in Form 40 is made before its expiry or if the application is made within six months of its expiry after the payment of the additional inspection fee, the approval shall continue to be in force until orders to the contrary are passed on the application and approval shall be deemed to have expired if the application for renewal is not made within six months of expiry.
 
@@ -1884,9 +1959,18 @@ Provided that if an application for the renewal of an approval in Form 40 is mad
 ## Provision 160F
 
 160F. Report of inspection.— The Inspectors appointed by the Central Government as stated in Rule 160-E shall forward to the approving authority a detailed report of the results of the inspection.
+
+## Provision 160G
+
 160G. Procedure of approving authority. - (1) If the approving authority after such further enquiry, if any, as it may consider necessary, is satisfied that the requirements of the rules made under the Act have been complied with and that the conditions of the approval and the rules made under the Act have been observed, it shall grant approval in Form 48.
 (2) If the approving authority is not satisfied, it shall reject the application and shall inform the applicant of the reasons for such rejection and of the conditions which shall be satisfied before approval could be granted.
+
+## Provision 160H
+
 160H. Application after rejection. - If within a period of six months from the rejection of an application for approval, the applicant informs the approving authority that the conditions laid down have been satisfied and deposits inspection fee of two thousand rupees, the approving authority may, if, after causing a further inspection to be made and after being satisfied that the conditions for grant of approval have been complied with, grant the approval in Form 48. 160-I. Renewal. - On an application being made for renewal, the approving authority shall, after causing an inspection to be made and if satisfied that the conditions of the approval and the rules made under the Act have been complied with, shall issue a certificate of renewal in Form 49.
+
+## Provision 160J
+
 160J. Withdrawal and suspension of approvals. - (1) The approving authority may, after giving the approved laboratory an opportunity to show cause why such an order should not be passed, by an order in writing stating the reasons therefor, withdraw an approval granted under this Part or suspend it for such period as it thinks fit either wholly or in respect of testing of some of the categories of Ayurvedic, Siddha and Unani drugs to which it relates, if in his opinion the approved laboratory had failed to comply with any of the conditions of the approval or with any provision of the Act or the rules made thereunder.
 (2) Any approved laboratory, whose approval has been suspended or withdrawn, may, within three months of the date of the order of suspension or withdrawal, appeal to the State Government which shall dispose of the appeal in consultation with a panel of competent persons appointed by the Department of Indian Systems of Medicine & Homoeopathy, Government of India in this behalf and notified in the Official Gazette.
 PART XVII
@@ -1915,6 +1999,9 @@ Provided that if the list of ingredients contained in the medicine is large and 
 (i) Mritsanjivani Sura 16 per cent 30 ml.
 (ii) Mahadrakshasava 16 per cent 120 ml.
 (4) Nothing in these rules shall be deemed to require the labelling of any transparent cover or of any wrapper case or other covering used solely for the purpose of packing, transport or delivery.
+
+## Provision 161A
+
 161A. Exemption in labeling and packing, provisions for export of Ayurvedic (including Siddha) and Unani drugs.- (1) Labels and packages or containers of Ayurvedic, Siddha and Unani drugs for export may be adopted to meet the specific requirements of the law of the country to which the said drug is to be exported, but the following particulars shall appear in conspicuous position on the container in which drug is packed and on every other covering in which that container is packed, namely:
 (a) Name of the Ayurvedic, Siddha and Unani drug (Single or compound formulations;
 (b) the name, address of the manufacturer and the number of licence under which the drug has been manufactured;
@@ -1969,6 +2056,9 @@ FOR AYURVEDIC (INCLUDING SIDDHA) OR UNANI DRUGS
 (c) has a diploma in Ayurveda, Siddha or Unani Systems, as the case may be, granted by a State Government or an Institution recognized by the Central Government or a State Government for this purpose.
 PART XIX
 STANDARDS OF AYURVEDIC, SIDDHA AND UNANI DRUGS
+
+## Provision 168
+
 168. Standards to be complied with in manufacture for sale or for distribution of Ayurvedic, Siddha and Unani Drugs.-Class of Drugs Standards to be complied with
 1. * * * drugs included in Ayurvedic The standards for identity, purity and strength as Pharmacopoeia. given in the editions of Ayurvedic Pharmacopoeia of India for the time being in force.
 2. Asavas and Arishtas The upper limit of alcohol as self generated alcohol should not exceed 12% v/v excepting those that are otherwise notified by the Central Government from time to time.
@@ -1977,8 +2067,4 @@ SCHEDULE A FORM 1 (See rule 4) Memorandum to the Central Drugs Laboratory Serial
 (3) Particulars of offence alleged...................................................................
 (4) Matter on which opinion is required.......................................
 (5) A fee of Rs.................has been deposited in Court. Date.................... ……............. Magistrate FORM 2 (See rule 6) Certificate of test or analysis by the Central Drugs Laboratory Certified that the sample bearing number....................................... ……………….. purporting to be a sample of................................................... received on.................... with memorandum No................................................................dated.................................... from ...............................................has been tested/analysed and that the result of such test / analysis is as stated below.
-
-**Citation candidates**
-
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 25]]
 

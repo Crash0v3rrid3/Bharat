@@ -44,10 +44,6 @@ Provided that different dates may be appointed for different provisions of this 
 CHAPTER II
 NATIONAL COMMISSION FOR INDIAN SYSTEM OF MEDICINE
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of National Commission for Indian System of Medicine.—(1) The Central Government shall, by notification, constitute a Commission, to be known as the National Commission for Indian System of Medicine, to exercise the powers conferred upon, and to perform the functions assigned to it, under this Act.
@@ -385,10 +381,6 @@ Provided further that a foreign citizen who is enrolled in his country as a prac
 CHAPTER VI
 RECOGNITION OF QUALIFICATIONS OF INDIAN SYSTEM OF MEDICINE
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 35
 
 35. Recognition of qualifications granted by Universities or medical institutions in India.––(1) The medical qualifications in Indian System of Medicine at undergraduate or postgraduate or super-speciality level granted by any University or medical institution in India shall be listed and maintained by the Board of Ayurveda or the Board of Unani, Siddha and Sowa-Rigpa, as the case may be, in such manner as may be specified by regulations and such medical qualification shall be a recognised medical qualification for the purposes of this Act.
@@ -610,10 +602,6 @@ Provided that any officer or other employee who has been, immediately before the
 Provided further that any officer, expert, professional or other employee who has been, immediately before the dissolution of the Central Council of Indian Medicine employed on regular basis or on contractual basis by the Council, shall cease to be such officer, expert, professional or other employees of the Central Council and shall be entitled to such compensation for the premature termination of his employment, which shall not be less than three months’ pay and allowances, as may be prescribed.
 (4) Notwithstanding the repeal of the aforesaid enactment, any order made, any licence to practice issued, any registration made, any permission to start new medical institution or to start higher course of studies or to increase in the admission capacity granted, any recognition of medical qualifications granted, under the Indian Medicine Central Council Act, 1970 (48 of 1970) which are in force as on the date of commencement of this Act shall continue to be in force till the date of their expiry for all purposes, as if they had been issued or granted under the provisions of this Act or the rules or regulations made thereunder.
 (5) Notwithstanding the expiration of the period for reconstitution of the Central Council under section 3A of the Indian Medicine Central Council Act, 1970 (48 of 1970), as inserted by the Indian Medicine Central Council (Amendment) Act, 2020 (25 of 2020), all acts done by the Board of Governors constituted under sub-section (4) of that section and all the powers and functions of the Central Council exercised and performed by it under the repealed Act, as amended by the Indian Medicine Central Council (Amendment) Ordinance, 2021 (Ord. 5 of 2021), immediately before the commencement of this Act, shall be deemed to have been done or taken under the provisions of this Act and shall continue in force accordingly unless and until superseded by anything done or by any action taken under this Act.
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1]]
 
 ## Provision 59
 

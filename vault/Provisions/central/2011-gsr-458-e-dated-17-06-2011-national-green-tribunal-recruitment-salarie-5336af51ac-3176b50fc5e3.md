@@ -11,6 +11,20 @@ Original: [[Statutes/central/2011-gsr-458-e-dated-17-06-2011-national-green-trib
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 11
+
+11. t%=3i * ( ) Hr^^rft ^rar cH «T -. - tf*H tr^ ^ (TI ^RH ^ )) ^htft^frftoj uir^ 5t^ uitcfcuii 5> ten; gn^'^n ~$t£t *rai f*^ ^ar^ 5ie^ ouUw<ii ^> fwi 4f<M^rd #&5> 3frt 3Rt anfat^ TiT "W 51 3n^?fi ^ 3TJ5TR ^RiBI^ %n^t ^ f^I 40 54 fetPT:- atf^-^tn arrorfta 5v^ 5> ftnj ftufore>
+2. f%*St ^ WTtft ^ 3tH f5TO5? aFJ3TC 3 ttRMIHM m^ta ^nw 5 sr«if^cfi % a r r^ ura 5>^t ^ forq 55t 4ffS "*r<fi fei; ufrt ttr^ tuti&tfi tfe HR )W $T srafti, Ttft 5?l uJtjft: *i<fl tfttfl A'Tt m wi-iR* oilaHifi 5ft 3?rt ^t ^m ^Wt 5t ^ i nWfltfi BRI **R ^H 5ifl i((l *l aravi^rfi ( ) (») ( ) Hr^H^t ^rai 100% ^M> ^ 5Ri ftra^ ^ ^t WB^ M< wfclPt^f^l efRl I ( ) •aiij:rft ^rm THE GAZETTE OV INDIA: EXTRAORDINARY PrtR7 II—Sir. 3(i) 4ftf&jfflqf *i TOT a te («)
+(13) WJ? '0' aft? wg 'ir' f^rnfk sftnfir Trftm dgftt.^;?5rXJ iSs^fajiSferipl i. cTPJ^ ^Tffr i) arftrwi 957 areusr w wana SUA -rwPnJfSier ^iRim *rew - 3rarcr I)) *Hfqcb*U| * 3W& gRI HlflPW&cf f t mn ^W - ?T?OT 0) ~^r (3) ' (4) (5)
+12. ^ 31 *1 (2011) cTPJ ^ 9TcTT ^r=T #5-2, 9300 - ?rr^ ^H stm 34800 TO (^5 ^cR 5400) T? *rfesfa fen ^T ~^Mt iRft ffo; urr=T5rS"aif5tri!ii sfef en;3 rrg-^irr
+(6) W pfPJ ^lH ^IcTT fTT, ^ ^IcTT OTI ?frcft T?fl fcf srr^ gr£ nififercfi a>T rfMffl aft draft, Htft aft T3jft: "Weft tfttft ^"ft IT jft=ffft foT? f^f^FT TRJ ft tff&iS •WgcTfT* jft^cJ *rfij iBt^ FT I 5RI *JT BI^f^3f3tf/3T?^H=I 5RI eTO7 ftfifcT arfsfrai aft ??rr ^f PTPJ ?Wi ur ^#f ) isf?wr sm v^ «n^ stre^ <??f ifff urUfcraar w (9) (to) p T P j;^ ^frTT c f p j^ ?T3T 100% SfWrT SRT ftps* T ST Wf>4 <K JtldR^lM SRI 1 IWI —W3 3(i)l iiret ZR TtwFi: arawirt ^~dri/iiIril^^tw/3ii)ScH~Bra TS * ?w *( ^ ^fftSt ut-i^"MM^/nl<iM^(*i/airt?R t%m vanpir ( ) ^TT 4800TO) $ ^ TR 8 3$ Praflra *far ^^ m^ atfttwfl i <R)«T villi "i 3)f ^f;
+(li) 3n4lti<9<{H W •HHcJirM *t t R^ 3fR ^TJT 3nd ^ Wtliil ffo tj^tsnn <j ton 3f 3<R ^Ri?, ^SI 3JR ?tal 3ipft*l ift, mil*! ton smrnt
+(12) (13) anj^f ^rar fl^? 'a' SIR flJJ^ T tffHI'flil (Tt-^ra WRfiT N-Hfl HMRiRad PR:-i) affair ?t)T a?E!i«i in arew 5Ri nnPtSftitf **iiRigj wi - 3raw ii) ST^RR"! 3) 3T&JS gRT HHft5ftlti ftsfasl lHcRq - W&8 iii) ^R«i ij<ii<iffl $IR <H itaicw *n J?I*I -wASIM - ASW iv) aifUflwi 9) ^ftrf^R - t\<i-Q iw&t ire "W^t WSOI *fl*w &<wt* art? tte ^d-t/ 44MHM
+(1) » (3) (4) (5)
+13. ^<WI*N 5 * (2011) ^fPil^f ^FcTI 3tR *B-1, 5200 - ^R "7? 20200 TO C&Sfcff 2400?*) TR iiRfl^H %nr ^n ?MI i# t*i sttf ai^ wfiftrat 3> frnj strj-^ni ?SWI wfl ftt; ^ i% m^ arfa^l * tin; artHm ^WirS" 3ft? 3RI <H$dUJ ~$T w ft^wi - 3TT*J-^taT aTWTREI 3R^ ^ %J ftuiiil* aw # ft i?ft f%<r WTT^ a?3 aif^nJi * *f*ft ^T 4^M: *T# ?itet ^rft OT jff^TTtT f^irf fif&a 3115 aft? sftfdtb aTgaftj wind SRI *tl J?fttR3f9tT/3TPlfH ERT tTSj! Rf*F=T ^•sRl*j| BRI t% ^tre 3i^ 1^ T& sjf?i?RirfT W W w e n ^ lS FTfTF 100% ?M i<ff grcr ftra* ^ ^t ?TCR T? JjfclH^Rd gRT 1 w WRH^R^:- f%?ft HWdiuiki ffojfieiw*! ?> mfear if ?=TTW sfft feft aRa; ^ arfepr?) frr^H ( ) («) "El U t7(23)/2010-'flmH/HH^1Jll ~?f. •w-iUi ^, Tfg^g «ftw
+MINISTRY OF ENVIRONMENT AND FORESTS
+NOTIFICATION New Delhi, the 17th June, 2011 The National Green Tribunal (Recruitment, Salaries and other Terms and Conditions of Service of Officers and other Employees) Rules, 2011 G.S.R 458 (E).—In exercise of powers conferred by Section 12 and Section 13 read with Section 35(h) of the National Green Tribunal Act, 2010(19of 201Q),the Central Government hereby makes the following rules, namely:—
+
 ## Provision 1
 
 1. Short title and commencement.—(1) These rules may be called the National Green Tribunal (Recruitment, Salaries and other Terms and Conditions of Service of Officers and other Employees) Rules. 2011.
@@ -62,9 +76,21 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 13
 
 13. Conditions of service.— The conditions of service of the officers and other employees of the Tribunal in matters of pay. Allowances, Leave, Provident fund, age of superannuation, pension and retirement benefits, medical facilities and other conditions of service, shall be regulated in accordance with such rules and regulations as are for the time being applicable to officers and employees belonging to Group A, Group B and Group C, as the case may be, of the corresponding scales of pay of the Central Government stationed at those places.
+
+## Provision 14
+
 14. Disqualification. - No Person, -i) who has entered into or contracted a marriage with a person having a spouse living; or ii) who having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to the said post.
+
+## Provision 15
+
 15. Accommodation.- The officers and employees of the Tribunal shall be eligible for House Rent Allowance as admissible to officers and employees belonging to Group A, Group B and Group C, as the case may be, of the corresponding scales of pay of the Central Government stationed at those places.
+
+## Provision 16
+
 16. Saving.- Nothing in these rules shall affect reservations, relaxation of age limit and other concessions required to be provided to the Scheduled Castes, the Scheduled Tribes, Other Backward Class and other special categories of persons in accordance with the orders issued by the Central Government from time to time in this regard.
+
+## Provision 17
+
 17. Other conditions of service. - Other conditions of service of the officers and employees of the Tribunal, for which no specific provisions have been provided, shall be regulated in accordance with such rules as are, from time to time, applicable to officers and employees belonging to Group A, Group B and Group C, as the case may be, of the corresponding scales of pay of the Central Government stationed at those places. Name of 1 Number of Classification Pay Band Whether Age limit for direct recrui the Post ' Post and Grade selection Pa// Scale post ornon of Pay selection j Post i 1 \2 3 • 4 5 6
 2. Deputy j '4(2011} Not Applicable PB-3; Not Not Applicable Registrar •, Rs. 15600- applicable i 39100 GP-j 7600) Method of recruitment whether by In case of recruitment by promotion/depu:ation/absorptipn If Departm direct recruitment or by promotion grades from which promotion/deputation/absorption, to be exists what or by deputation/absorption and made percentage of vacancies to be field by various methods 10 11 12 100% by deputation. Deputation:-Officers possessing Degree in Law from a Group 'A recognised University and holding Committee
 (a) analogous post on regular basis in Central Government/ of:-State Government/ Courts/Tribunals, or ij Ciairpers

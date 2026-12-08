@@ -112,10 +112,6 @@ INCIDENCE AND LEVY OF TAX
 (5) A dealer registered under the Central Sales Tax Act, 1956 (Central Act No.74 of 1956) who is not liable to pay tax under sub–sections (1) to (4), shall nevertheless be liable to pay tax in accordance with the provisions of this Act.
 (6) Notwithstanding anything contained in this Act, a dealer registered under this Act shall so long as his certificate of registration remains in force, be liable to pay tax, irrespective of his turnover.
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 4
 
 4. Levy of tax and its rate. – (1) Subject to the other provisions of this Act and the provisions of the Central Sales Tax Act, 1956 (Central Act No. 74 of 1956), the tax payable by a dealer under this Act, shall be at such point or points, as may be prescribed, in the series of sales by successive dealers and shall be levied on the taxable turnover of sale of goods specified in Schedule III to Schedule VI at the rate mentioned against each of such goods in the said Schedules.
@@ -277,11 +273,20 @@ Explanation.- For the purpose of this clause, "first point in the series of sale
 21. Filing of return.– (1) Every registered dealer shall assess his liability under this Act, and shall furnish return, for such period, in such form and manner, and within such time and with such late fee not exceeding fifty thousand rupees, for delayed furnishing of returns, as may be prescribed, to the assessing authority or to the officer authorized by the Commissioner.
 (2) Any person or a dealer as may be required by a notice to do so by the Assessing authority or by an officer authorized by the Commissioner in this behalf, shall furnish return for such period in such form and manner and within such time as may be specified.
 (3) Notwithstanding anything contained in sub–section (1), where "the Commissioner" is of the opinion that it is expedient in the public interest so to do may by a notification in the Official Gazette extend the date of submission of the returns or may dispense with the requirement of filing any or all the returns by a dealer or class of dealers.
+
+## Provision 22
+
 22. Assessment on failure to deposit tax or submit return or audit report.- (1) Where a dealer has failed to deposit tax in accordance with the provisions of section 20 within the notified period or has failed to submit a return in accordance with the provisions of section 21, or an audit report in accordance with the provisions of section 73, within the prescribed period, the assessing authority or the officer authorized by the Commissioner shall, without prejudice to the penal provisions in this Act, after making such enquiry as it may consider necessary and after giving the dealer a reasonable opportunity of being heard, assess tax for that period to the best of his judgment.
 (2) The tax assessed in sub-section (1), after adjustment of input tax credit and the amount deposited in advance in this behalf, if any, shall be payable by the dealer within thirty days from the date of service of the notice of demand. However, the assessing authority or the officer authorized by the Commissioner, after recording reasons in writing, may reduce such period.
 (3) The tax deposited under sub-section (2) shall be adjusted in the assessment for the relevant period.
 (4) No order under this section shall be passed after the last date of submission of annual return for that year.
+
+## Provision 23
+
 23. Self Assessment.- Every registered dealer who has furnished, all the returns under the provisions of section 21 or audit report as contemplated in section 73 along with all the returns under section 21, for the year, before issuance of any notice under sub-section (2) of section 24, shall, subject to the provisions of section 24, be deemed to have been assessed on the basis of such returns and such audit report, as the case may be.
+
+## Provision 24
+
 24. Assessment. - (1) Assessment of a dealer shall be for a year and it shall be made after the last date of furnishing of annual return for the year. However, the assessment of a closed business may be made immediately after its closure.
 (2) Every return furnished by a registered dealer shall be subject to such scrutiny as may be determined by the Commissioner, to verify its correctness, and if any error is detected in any return or returns, the assessing authority or the officer authorized by the Commissioner shall serve a notice in the prescribed form to the dealer for rectification of the errors and the dealer may file a revised return within such period as specified therein.
 (3) Where the dealer, in pursuance of the notice issued under subsection (2),-
@@ -493,6 +498,9 @@ Explanation.– For the purposes of this section dealer includes a person from w
 (a) the dealer is under financial hardship and is not in position to make full payment of the demand; or
 (b) to do otherwise would cause genuine hardship to the dealer.
 (2) Every order made under this section shall be final and shall not be called in question by any civil court or any other authority. “51A. Power of State Government to waive penalty and interest in certain cases-Notwithstanding anything contained in this Act, the State Government in the public interest, by notification in Official Gazette, may reduce or waive any amount of “interest or penalty or late specified in the notification.”
+
+## Provision 51B
+
 51B. Rebate of tax.- Notwithstanding anything contained in this Act, if the State Government is of the opinion that it is expedient in the public interest so to do, it may, by notification in the Official Gazette, and subject to such conditions as may be specified therein, allow, whether prospectively or retrospectively, a rebate up to the full amount of tax to such dealers or class of dealers as may be specified in the notification.
 
 ## Provision 52
@@ -752,6 +760,9 @@ Explanation.– For the purposes of this section any transaction involving buyin
 (3) Where any clearing or forwarding agent violates any of the provisions of sub–section (1) or sub–section (2), the Assistant Commissioner or the Commercial Taxes Officer, as the case may be, may, after affording a reasonable opportunity of being heard, direct him to pay an amount by way of penalty,–
 (a) in case of violation of provisions of sub–section (1), not more than Rs. 2000 /– and not less than Rs. 1000/–; and
 (b) in case of violation of provisions of sub–section (2), equal to the amount of tax leviable at the full rate on the value of the goods in respect of which violation has been made.
+
+## Provision 80A
+
 80A. Liability to furnish information by certain persons.-
 (1) Any person who-
 (i) effects sale or purchase within the State of Rajasthan, or places offer for sale or purchases as to be accessible, visible or audible within the State of Rajasthan, through electronic media; or

@@ -26,6 +26,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “value” with reference to a suit or original proceedings means the amount or value of the subject matter of such suit or original proceedings.
 CHAPTER II
 CONSTITUTION OF CIVIL COURTS
+
+## Provision 3
+
 3. Classes of Civil Courts. - (1) In addition to the Courts established under any other law for the time being in force, there shall be the following classes of Courts, namely:-
 (1) The Court of the Principal District Judge;
 (2) xxx
@@ -65,6 +68,9 @@ Provided that the State Government may, on the recommendation of the High Court,
 
 8. Appointment of additional Judges.—(1) An Additional Judge or Judges to the Court of Principal District Judge, District Judge, Civil Judge, Senior Division or Civil Judge, Junior Division may, whenever it appears necessary or expedient, be appointed to the Court of Principal District Judge or District Judge or Civil Judge Class I or Civil Judge, Junior Division, as the case may be, and such Additional Judge shall exercise the jurisdiction of the Court to which he is appointed and the powers of the Judge thereof, subject to any general or special orders of the authority by which he is appointed as to the Class or Value of the Suit which he may try, hear or determine.
 (2) An officer may be appointed an Additional Judge of one or more Courts and an Officer who is a Judge of one Court may be appointed an Additional Judge of another Court or of other Courts.
+
+## Provision 9
+
 9. Power to invest certain Civil Courts with Small Cause Court jurisdiction.-(1) The High Court may, by a notification, invest any civil Court with the powers of a Court of Small Causes under the law for the time being in force in any area relating to the Court of Small Causes. Such power shall be exercisable in cases arising within the limits of the Court’s jurisdiction or in any specified area within such limits.
 (2) The value of suits of s mall cause nature shall not exceed one thou s and rupees in the case of the Court of a District Judge, five hundred rupees in the case of the Court of a Civil Judge, Senior Division and two hundred rupees in the case of the Court of a Civil Judge, Junior Division.
 
@@ -78,10 +84,6 @@ Provided that the State Government may, on the recommendation of the High Court,
 (2) Notwithstanding anything contained in Section 388 of the Indian Succession Act, 1925 (No. XXXIX of 1925), the High Court may, by general or special order, invest any Judge Inferior in grade to the Principal District Judge with power to exercise the functions of a Principal District Judge under Part X of that Act.
 (3) The District Judge may withdraw any such proceeding taken cognizance of by, or transferred to, a Civil Judge Class I under his control, and may either dispose it of himself or transfer it to any other competent Court.
 (4) Proceedings taken cognizance of by, or transferred to, a Civil Judge, Senior Division under this section shall be disposed of by him, in accordance with the law and rules applicable to like proceedings in the Court of the Principal District Judge.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 388]]
 
 ## Provision 11
 
@@ -120,12 +122,18 @@ Provided that, except insofar as it may affect the exclusive jurisdiction of a C
 (2) Any judicial act in any suit, appeal or proceeding, instituted in a Court of competent jurisdiction, shall not be invalid only by reason of the fact that such institution was not in accordance with the order of distribution of business referred to in sub-section ( 1).
 (3) Whenever, it appears to any Court, as is referred to in sub-section (2) that institution of any suit, appeal or proceeding, pending before it, was not in conformity with the order of distribution of business made under sub-section (1), it shall submit the record of such suit, appeal or proceeding, as the case may be, to the District Judge for appropriate orders, and the Principal D is tri ct Judge in relation thereto may pass orders either transferring the concerned record to proper Court as per order of distribution of business or otherwise to any other Court of competent jurisdiction.
 (4) In distribution of civil business under sub-section (1), the Principal District Judge shall be guided by such principles as the High Court may, by rules, prescribe.
+
+## Provision 16
+
 16. Judges not to try cases in which they are personally interested.- (1) No Judge of a Court under this Act shall hear or determine any suit, appeal or other proceeding to which he is a party or in which he is directly or indirectly interested.
 (2) If any such suit, appeal or other proceeding comes before any Civil Court in the district or before an Additional Judge of such Court, the Judge shall refer the case alongwith the record thereof and his report regarding the attending circumstances to the Principal District Judge, who may either dispose of such case himself or subject to the limits of pecuniary jurisdiction, make it over or transfer it to another Court or Additional Judge to any of the Courts in the district, as the case may be, for disposal.
 (3) If any such suit, appeal or other proceeding comes before the Principal District Judge himself, he may either make over such case to any Additional Judge of his Court, or transmit the record alongwith his comments on the attending circumstance s to the High Court for appropriate orders.
 CHAPTER V
 MISCELLANEOUS PROVISIONS
 17. Repealed by M.P. Act 5 of 1979.
+
+## Provision 18
+
 18. Temporary vacancy in the office of the Principal District Judge.-In the event of death of a Principal District Judge or his absence from civil district on leave or in the event of his being prevented from performing his duties by illness or other cause, senior most judge, according to cadre seniority as per hierarchy of the cadres, shall assume charge of the Principal District Court, without interruption to his ordinary duties; and while so in charge, shall perform the duties of a Principal District Judge with respect to the filing of suits and appeals, receiving pleadings, petitions, execution of processes, return of writs and the like; and shall further have power and jurisdiction to dispose of emergent interlocutory matters of such nature, as the High Court may by rules prescribe and the Judge so incharge shall continue in such charge until the office of the Principal District Judge has been resumed or assumed by an officer duly appointed thereto.
 
 ## Provision 19

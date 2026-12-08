@@ -286,10 +286,6 @@ Provided that any money remaining unutilised shall be transferred to the endowme
 
 34. Institute to be public authority under the Right to Information Act, 2005.—The provisions of the Right to Information Act, 2005 (22 of 2005) shall apply to the Institute, as if it were a public authority as defined in clause (h) of section 2 of the Right to Information Act, 2005.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 2]]
-
 ## Provision 35
 
 35. Power of Central Government to make rules.—(1) The Central Government may, by notification, make rules to carry out the purposes of this Act.

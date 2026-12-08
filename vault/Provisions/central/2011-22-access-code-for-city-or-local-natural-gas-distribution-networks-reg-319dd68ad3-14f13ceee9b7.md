@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. l) q;r. ~.—(;Q'1\?ifillil\ ,,~:- •' _;:{;,:_ -. -__ -:,.._, _.,,_. _, ___ '".. (~ ~~•$'4~.. '. \.,· ",/.- -;-.; -~~-;;111.!};-•.-; - ~ - ltK ~•n<UhW 1'1tA4f1~4 ~ •. .( a') -- ~. ~ i~ • '. - - -, - ' _-, '._ • '<: I·. ' ' ' - _) ' _,,;. - ~... • • -·.>O; vt,r.tft-t'«.tl*tbi.... ' ' ' - ': ~ ' • ' '· -.911>: %) ' '•' -- ·. \. , L;: I., · '_, •,>', ----~--~--' .,,.,,.,, ' ' ' ' ' -~·tn!f 9th Martll, 20~1 ' F, No. !Mdlnn.ni/812010.~~~thtpowersconferred'by~ion,61. of the _ , Petroleum aild Natural G~ Regiil~ Boardfct. _ ~ (19 of;!?<J ); the Petroleuin and Natural $8' ~~ al;d-fl~~h$,,,..~ng reQutatt,on$;namely.:-, - - _·\: - -- ~. -. ' - -. --. - ~ _.- --,,-' ' ' ' \ t11k { 1) These rag_vtotlons. ·may \:)ecdlfed Pefroletim and -_ Natural Gas RegufQtory,.Board (Ac~s$,'Code ror City or LocofNatural Gas -:. -' - -,_ < ' - • -_. ~
 (2) - These l'E,!!gUfations shQlt:~'-Jnto force on the pate_ of their pubfic9fienin the, ptt:iek:B,~ette_. -· ' -.., - _
+
+## Provision 2
+
 2. Deflnlllohs. -I -Onles~the ~ontexf ... - ' ',- - ':~ -, ', '. -
 (a) -- "access •anaei•nt"': rneanS-'' a - con ~- tract, befween the qvthori~d entity and•~- shiP,~r, defining the, ter~s and conditions to for access entry poinJ'copddty.exit point e:ap'ctcity.--and CNG _ exit point copacity on ·~ clty or local natural' gas distribution
 Provided ttl,o t 'access diTangement- shall be based on access lily arran9Srrienf 91.J~elin:es lsSt)ed the Board:.. _P rovicled further that f~ capqdty webhosted shall be the' av~ilable cqpacity; - · ' meek ono Act, 2006; ' -.. ' ' ', .. ' '. ' ". ', ' '. - --... -,' -,
@@ -72,6 +75,9 @@ Provided that the threshold limit for such elements shall be as specified in Sch
 (5)' Corinectl~ity to, the authbris$ci ·~iffy •from' m~g pPints within shipper scope shall be provided and cost shall be bOine by the one who :•a:?,,. citi· ~Ni,s:~.' f; At ·dnd ship~,W8Afto ~~fff,~/:Otitff·~.if (::arFttd$0'ond t>Y the shiwers... '. cost of ~~afiQn ShQ!lbe 90fr;le 9. shollbe~Pff:~m.th~.~..« ~ Gnri!lfhe~ ~ ~~~~~'~-~~tv,-~tl:;~~~ k>r. _, _ sc~ ~ts·~'idf~,•l;iJll•wm&te tor enfity~.fime.tPtfJ~O~~.~~,qp;~ng~,;.; ·.• ~-. pro-<h,~ t!2~~i!~~~-l~$!:-~~'ier~9. ~9ntiti~.t?,9~~ ?n the ' "' · ,<+1M;!f "" ' ( 3 ) T ~ - '": ~ "-',~".-, ~ ..,..._"-'"''""-"'~ '-'',_.,.. ~ _,\_.. ' ' ,,.,~ ' " '" ' " ' "'' ~-'" ! ~' @ ~· , J ~ •' •t h·.-e. gas chrQlllClfogr~ ~;.~~aet:f t>eiWfien the:authorised sNJlper enfity ond the in.th4il ac~• ~angement.
 Provided that -.,f.'·~~Jt.rrie~,~\4J:~s<?~:~.-ot~as b~ the relevant domestic. customers and ~c n~ff h shall be , ~~e,.. ~~r:\~~X~,~9,f,.!~·'9R, or, ev~ P,tl~p,g.c;:y~le as per · thf:f~thbdo!Ogy~~e~~ ir\,~9(.:~S,q'Q"q~Q&m~t: -,.
 (q) for CNG. the daily o'ff toke of gas shqH be m(iOS'Ui-ecfinl:ilogram ~~h·.1'1ro"19tf~~;fr~~l~~tt~~~~~,~~;(~:~fi:~ I ' ·).' '',,-
+
+## Provision 11
+
 11. Chm..L Pr6vid~.tt\gl, thif" Vilotifi$:{~~lri(>t' ijft,Cl¢t' aoY ot~'.tf\~ge in terms access cbde:':..,·..•. '.. '''....,. of tt,e pro\li~orts c~tQi~dii-i ,.,,. '. -;. ' -. '.... pay o~!q$,J)efJhe c9n~pc:;:teqj~~m$At be~ ~,.shippers and ( ) The co~es~l)Stidr~sfdr'~,~ Sfc;#sh(ftbe~'.t,<>fl:le product of the' C'dni~n l:tt<:Jl'gif)dn'et lhe SUr\i'Qf ·the relevant CNG exit points '
 Provided that this quaqtity c:io.s nqt attract any other charge in •.; > • >. i:~ ~~~~:~m;1;a~~~= . •:.,,,- ! - -'. - '•' ( )The authoriSed entity shal{~;~~to~~ity up to or regulation 20 or there is an emergency 0s s~edinregolaffOri 21., ; -,~~ -cmor9$$
 (2) The authorised.entity shalt J)Gy to·~ shlJ)per. qs OQreed in the access arrangement. in case the llUthori5d·'.~titv is tmable to provide capacity ·UP to the scheduled ~rdity~ Uljllesi thei:e IS a planned maintenance as specified in regulation 19 ~there is a forcemajeure - ·. ' .. Overrun charges. tor I 1l The meth()ljc>logy c<;11cu1Clfioii. oft~: ~v~,q~ty for o shipper
@@ -89,7 +95,17 @@ Provided that fie shipper shatl nc>tbe ~ed to pay aAY charges for deviotk>ns inb
 (3) The authorised entity shall take steps to restore normal operation of the network as soon as reasonably possible after an emergency and the restoration of services to the various customer segments in case of emergenc~s ~r disruptions or intern,1ptions in the city.o r local natural gas distribution network shall be carried out in the· foffowing order of (a} domestic PNG customers: - -- ~- - --------------
 (b) ess~~ic$$~.~ milfc.~.)~iC);.
 (d) Others, ( J All documentoti6n. informOtion, d(Jf(:I; stJbmissions ond · comi'nents disclosed Of delivered whether in writing or otherwise by any entity to the authorised et'ltity, ~ortoqny.oft\er party either i(lconnection of with or in conseq\Jence of.... ~ements these ~tattoos shall be regarded and treatE!d. <i'IS confidential and.shall not be.. disclosed onv either in tun or'i1Qrt cif bl' all of. ttte documentation. information. data. submissiOns Ond comments 'including the corifents' and copies ~~·.
+
+**Citation candidates**
+
+- [[Provisions/central/2011-22-access-code-for-city-or-local-natural-gas-distribution-networks-reg-319dd68ad3-14f13ceee9b7#Provision 4]]
+
+## Provision 23
+
 23. Mlscelloneous. -: ~. ( J The Bo~rc;I shQll h?ve po.wer.·.to iss. u.e c~fications with. regard to the. se regulations al\d in case of any dis'pllfe, the clorifk:otion giyen by the Board shaU be fiitat and binding. · ( ) If any cftSpute arises with rEtgQ!ds.t the interpretation of any of the. provisions ofihese ~egulqti<:>ns, thedecision of the aoard<'Shollbe finol. ~'tr .· {see regl)latiori 2 n I tn l Convebtott:fOnnulo for cOIMlttinG m0ss el CNG fnfo....... ~· '.. -- \ J. • Natural Gas (MM&TU)::: Mass'of CNG (Kg) x GCV x.~x · . ) Where,
+
+## Provision 1
+
 1. p:::: Density of Natural Gas at STP (k~/Sm3J, :.~.n Standard Temperature and Pressure.:... as defined by IUPAC of 32 = bf:lr = n Pa= 10·6N/mm 10-s::o. 10201<p1m:::: 1.02x1ci fJ1 H26 ' -. -.. ·,
 2. G CV= Gross' Calorific Val~e in (Kcal/Sm3J.
 3. GCV and p shall be froril hombgenoLis zone to be defined by the authorised entity upfront from time to time.. ''fs'wtt (seereguldtlpn 5fl) and 5(7)} Formal for pubic cons.....~ IJQ...o n Cllyor local • IGS..,,, -· . natutol nelW'Olk·..... ~-· .. '

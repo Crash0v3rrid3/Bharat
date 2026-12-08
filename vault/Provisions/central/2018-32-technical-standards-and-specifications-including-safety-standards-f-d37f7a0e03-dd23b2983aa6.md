@@ -508,6 +508,9 @@ TYPE FREQUEMCY AGENCY General Inspection Daily Operating personnel Twice in a qu
 (v) Ensure a 9 kg DCP Fire Extinguisher is available near the LPG Dispenser;
 (vi) Connect Nozzle to avoid cross threading; and
 (vii) In case of any leakage or fire observed, press the “EMERGENCY STOP” button on the LPG Dispenser.
+
+## Provision 11
+
 11. 0 List of Standards or Guidelines referred to in Schedule 2 shall be as given in Annexure V. VANDANA SHARMA, Secy. ADVT.-III/4/Exty./365/18
 ANNEXURE- I
 ANNEXURE - II Annexure - III

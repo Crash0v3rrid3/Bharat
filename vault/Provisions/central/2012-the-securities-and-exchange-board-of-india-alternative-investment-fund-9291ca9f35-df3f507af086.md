@@ -93,14 +93,6 @@ Explanation.─ For the purpose of this clause, Alternative Investment Funds suc
 (8) The Board may, in the interest of the investors, issue directions with regard to the transfer of records, documents or securities or disposal of investments relating to its activities as an Alternative Investment Fund.
 (9) The Board may, in order to protect the interests of investors, appoint any person to take charge of records, documents, securities and for this purpose, also determine the terms and conditions of such an appointment. Eligibility Criteria.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 3]]
-- [[Provisions/central/2011-the-securities-and-exchange-board-of-india-substantial-acquisition-of-4dd3ad2c2c-8c883a8d7473#Provision 2]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 4
 
 4. For the purpose of the grant of certificate to an applicant, the Board shall consider the following conditions for eligibility, namely, —
@@ -363,10 +355,6 @@ Provided that if directed to do so by the Board, he may submit an interim report
 CHAPTER VI
 PROCEDURE FOR ACTION IN CASE OF DEFAULT Liability for action in case of default.
 
-**Citation candidates**
-
-- [[Provisions/central/2011-the-securities-and-exchange-board-of-india-substantial-acquisition-of-4dd3ad2c2c-8c883a8d7473#Provision 2]]
-
 ## Provision 35
 
 35. (1) An Alternative Investment Fund which—
@@ -493,9 +481,4 @@ Provided that such equity shares shall be locked in for a period of at least one
 (ii) In regulation 10, in sub-regulation (4), in clause (f) the words “venture capital fund” wherever occurring shall be replaced with the words “venture capital fund or Category I Alternative Investment Fund”. U.K. SINHA
 CHAIRMAN
 SECURITIES AND EXCHANGE BOARD OF INDIA
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 19]]
 

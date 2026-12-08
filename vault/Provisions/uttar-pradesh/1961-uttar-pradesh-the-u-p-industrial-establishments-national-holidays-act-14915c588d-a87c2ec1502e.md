@@ -42,10 +42,6 @@ Explanation — Where an employee is paid wages by the day, or at piece rates, h
 4. (1) The State Government may, by notification in the Gazette, of Inspectors appoint any person or class of persons, as it may deem fit, to be Inspectors for the purposes of this Act.
 (2) Every Inspector appointed under this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 5
 
 5. Subject to any rules made by the State Government in this Inspectors behalf, an Inspector may, by himself, or with such assistants as he deems necessary —

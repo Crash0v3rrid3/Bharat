@@ -67,10 +67,6 @@ Provided that the Deputy Commissioner and Assistant Commissioner shall not exerc
 (3) For the purpose of facilitating the application of the provisions of the Hyderabad City Police Act, 1348 F., to the Warangal Commissionerate, the Government may, by notification, make such adaptations and modifications of the said Act and rules, notifications, regulations, orders, directions made thereunder whether by way of repealing, amending or suspending any provision thereof as may be necessary or expedient and thereupon the said Act and the rules, notifications, regulations, orders and directions made thereunder, shall apply to the Warangal Commissionerate, subject to the adaptation and modifications so made.
 (4) Notwithstanding that no provision or insufficient provision has been made under sub-section (3) for the adaptation of the provisions of the said Act, rules, notifications, regulations, orders and directions made thereunder, any Court, Tribunal or authority, required or empowered to enforce those provisions may, for the purpose of facilitating their application to the Commissionerate, construe these provisions in such manner, without affecting the substance as may be necessary or proper in regard to the matter before the Court, Tribunal or Authority.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1348-telangana-the-hyderabad-city-police-act-955e32d2f6-8e66b1f91e3d#Provision 47]]
-
 ## Provision 8
 
 8. Power to remove difficulty.—(1) If any difficulty arises in giving effect to the provisions of this Act, the Government may, by notification in the Telangana Gazette do anything not inconsistent with such provisions which appear to them to be expedient or necessary for the purpose of removing the difficulty.

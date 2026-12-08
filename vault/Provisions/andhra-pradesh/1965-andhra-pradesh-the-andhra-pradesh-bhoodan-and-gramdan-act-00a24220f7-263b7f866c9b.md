@@ -19,6 +19,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) set apart lands for the general good of the community as may be specified in the rules;
 (d) make advances either in kind or in cash to persons to whom lands are allotted and recover these advances;
 (e) carry out measures for the improvement of the methods of cultivation, the reclamation of waste lands and such other purposes as may be specified in the rules.
+
+## Provision 21
+
 21. Acts of Gram Sabha or its committee not to be invalidated by informality, etc. - No act of a Gram Sabha or any committee thereof shall be deemed to be invalid by reason only of defect in the constitution of the Gram Sabha or the Committee.
 
 ## Provision 22
@@ -61,6 +64,9 @@ MISCELLANEOUS
 Provided that a person who had not filed objection under section 13 and who was not present or represented in the proceedings before the Tahsildar or the Revenue Divisional Officer under section 13 or section 28, may institute a suit within three months from the date of publication of the order under sub-section
 (5) of section 13.
 30. Grantee or allottee of land not to be a tenant - No person to whom any land is granted by the Board or is allotted by a Gram Sabha under this Act shall be deemed to be a tenant in respect of such land for the purpose of any law relating to tenancy for the time being in force.
+
+## Provision 31
+
 31. Exemption of stamp duty and registration fee etc. - Every declaration and any grant or allotment of land made or deemed to have been made under this Act shall be, and be deemed always to have been, exempt from the payment of fee for encumbrance certificate, stamp duty, registration fee and fee for the attestation of power of attorney under sub-section (2) of section 33 of the Indian Registration Act, 1908.
 32. Act to over ride other laws - The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law for the time being in force.
 33. Power to make regulations - (1) The Board may, with the previous sanction of the Government, by notification in the Andhra Pradesh Gazette make regulations not inconsistent with this Act and the rules made thereunder, to provide for the conduct of its business and all other matters for which provision is necessary and expedient for the purpose of enabling it to discharge its functions under this Act.

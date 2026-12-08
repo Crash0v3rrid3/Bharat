@@ -18,6 +18,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The Government may make rules to provide for--
 (a) the correction of entries made in the register and the addition of new entries, if necessary,
 (b) The supply of copies of entries made in the register on payment of the prescribed fee.
+
+## Provision 14
+
 14. Power of survey, etc.- (1) If, in the opinion of the Cane Commissioner, it is necessary for the purposes of section 15 that a survey of the area from which a cane grower supplies cane to a factory should be made, he may by order provide for a survey of such area to be made in such manner and by such officers as may be prescribed.
 (2) (a) The cost of survey under sub-section (1) shall be recovered in such proportion as may be prescribed from--
 (i) the occupier of the factory;
@@ -148,8 +151,4 @@ Provided that nothing in this paragraph shall apply in the case of a co-operativ
 (i) for the purchase of cane grown in a factory zone by any person or factory other than the factory for which such zone has been declared; and
 (ii) for the sale of cane grown in a factory zone to any person or factory other than the factory for which such zone has been declared.
 9. When a registered cane grower commits a breach of agreement entered into by him with an occupier of a factory for the supply of cane to the factory, his name shall be liable to be removed from the register of cane growers maintained under Section 13 for a period of three crushing seasons and such removal shall be without prejudice to any other action to which he may be liable under this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
 

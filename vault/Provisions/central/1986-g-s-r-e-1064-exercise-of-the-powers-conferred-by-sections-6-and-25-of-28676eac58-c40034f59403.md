@@ -24,7 +24,3 @@ NOTIFICATION New Delhi, the 24th October, 2018 G.S.R.(E) 1064.—The following d
 LINER SYSTEM SPECIFICATIONS The non-permeable lining system shall be constructed by using well graded, highly impervious clay or geosynthetic liners such as Geosynthetic Clay Liners (GCL), High Density Poly Ethylene (HDPE) or a combination of both and shall achieve an in-situ coefficient of permeability of less than 1x107 cm/sec. The compacted clay liner must have a minimum of thickness of 300 mm (or two compacted layers of 150 mm minimum permeability criteria.
 LAGOON SPECIFICATION The effluent storage facilities/lagoons/solar evaporation ponds shall be located above high flood level mark of the nearby stream, rivulet etc. with below mentioned free board and away from any water body/stream at a distance as specified below: Free Board (cm) 60 Distance (m) 100 E. No. Q-15017/26/2007-CPW DR. A. SENTHIL VEL, Scientist ‘G’ Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3,Sub-section (i) vide number S.0. 844 (E), dated the 19" November, 1986 and lastly amended vide notification G.S.R. S93(E), dated the 28" June, 2018. and Published by the Controller of Publications, Delhi-110054. Digitally signed ALOK by ALOKKUMAR Date: 2018.10.26 KU MA R 1;;;5;27 +05'30"
 
-**Citation candidates**
-
-- [[Statutes/central/1986-environment-protection-rules-1986-0ce2d0b438-3d31c1596bfa]]
-

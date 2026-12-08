@@ -289,7 +289,3 @@ Provided that no such Scheme shall contain provisions creating monopoly in favou
 (6) ensure that the powers and duties of the Committee of Management and its office bearers are clearly defined;
 (7) Provide for the maintenance and security of property belonging to the institution and also for the utilization of its funds and for the regular checking and auditing of accounts. gksxhA izR;k;kstu dh “kfDr;fn dksbZ gks lhfer vkSj Li’V:i ls ifjHkkf’kr gksxh A “kfDr;k¡ vkSj drZO; Li’V:i ls ifjHkkf’kr gksa ( mi;ksx dju s dh Hkh vkSj yskka s dh fu;fer tkap vkSj yskk ijh{kk dh Hkh O;oLFkk gksxhA
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

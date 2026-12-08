@@ -55,6 +55,10 @@ Explanation.— For the purposes of these rules, “voting through electronic me
 (h) the time within which the chairperson of the meeting is required to report the result of the meeting to the Tribunal; and
 (i) such other matters as the Tribunal may deem necessary.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/131d2aeda58e6ad4-2f2daddd1e9a#Provision 20]]
+
 ## Provision 6
 
 6. Notice of meeting.— (1) Where a meeting of any class or classes of creditors or members has been directed to be convened, the notice of the meeting pursuant to the order of the Tribunal to be given in the manner provided in sub-section (3) of section 230 of the Act shall be in Form No. CAA.2 and shall be sent individually to each of the creditors or members.
@@ -111,10 +115,6 @@ Explanation – For the purposes of these rules it is clarified that-
 (x) details of approvals, sanctions or no-objection(s), if any, from regulatory or any other governmental authorities required, received or pending for the proposed scheme of compromise or arrangement.
 (xi) a statement to the effect that the persons to whom the notice is sent may vote in the meeting either in person or by proxies, or where applicable, by voting through electronic means.
 Explanation- For the purposes of this rule, disclosure required to be made by a company shall be made in respect of all the companies, which are part of the compromise or arrangement.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 133]]
 
 ## Provision 7
 
@@ -441,10 +441,4 @@ ANNEXURE Statement of assets and liabilities as at ………. Name of the compan
 4. Offer document shall contain a statement by or on behalf of transferee company disclosing the steps it has taken to ensure that necessary cash will be available;
 5. Details of change of name, registered office and objects of the transferee company;
 6. Details of change of name, registered office and objects of the transferor company. F. No. 2/31/CAA/2013/-CL-V AMARDEEP SINGH BHATIA, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 230]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 233]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 235]]
 

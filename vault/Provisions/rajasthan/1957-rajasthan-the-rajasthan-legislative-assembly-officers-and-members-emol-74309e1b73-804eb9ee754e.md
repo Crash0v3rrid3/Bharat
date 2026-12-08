@@ -24,10 +24,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) ‘‘State’’ means the State of Rajasthan as formed by section 10 of the States Reorganisation Act, 1956 (Central Act 37 of 1956).
 (2) The provision of the Rajasthan General Clauses Act, 1955 (Rajasthan Act, 8 of 1955) in force in the pre-reorganisation State of Rajasthan shall, as far as may be, apply mutatis mutandis Rom. Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 3
 
 3. — (1) There shall be paid— Salaries of Officers.
@@ -37,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. Salaries of Members Assembly of the State shall be entitled to receive a salary of@ Fourty thousand rupees per mensem with effect from 1st April, 2019@ or with effect from the date on which the declaration of the result of his election to the Rajasthan Legislative Assembly is published in the Official Gazette under section 67 of the Representation of the People Act, 1951 (Central Act 43 of 1951), whichever may be later, until he ceases to be such member:
 Provided that no member shall claim such salary unless he makes and subscribes the oath or affirmation of his office under Article 188 of the Constitution: ( )
 Provided further that such salary shall be liable to such deductions for continued absence or other cause as may be provided in the rules made by the State Government in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 67]]
 
 ## Provision 4A
 
@@ -126,17 +118,29 @@ Provided further that until rates are prescribed under clause (a), travelling al
 (3) Every member shall be entitled to transit facilities to bring his wife or her husband, as the case may be, from the place where such member ordinarily resides to Jaipur and back once during every session of the Rajasthan Legislative Assembly at Government cost in the same class to which the member is entitled to travel.
 (4) For the purpose of sub-section (1), a member shall be deemed to have attended a meeting of the Rajasthan Legislative Assembly on any day during any session if after having come to Jaipur to attend such meeting, he or she has been prevented from actually attending it on that day on account of illness or in obedience to an order of a court:
 Provided that according to the final order of the court the member was not disqualified from attending such meeting on the day on which he or she has been so prevented from attending it by the order of the court.
+
+## Provision 8A
+
 8A. Every member shall Free transit by road transport service.-be provided with two free non-transferable passes which would entitle him and any other person accompanying the member to travel at any time by the Rajasthan State Road Transport Corporation service on whichever route it operates in such class of accommodation and subject to such conditions as may be prescribed:
 Provided that nothing contained in this section shall be construed as disentitling a member to any travelling allowances to which he is otherwise entitled under the provisions of this Act. ( )
 (1) Every
+
+## Provision 8B
+
 8B. Free Railway travelling facilities to Members.-member shall be entitled to receive reimbursement of actual fare of any Journey undertaken by him, either alone or with persons accompanying him, within the territory of India in any class of railway, air, ship or steamer, subject to a maximum limit of rupees @three lakh in a financial year w.e.f. 1.4.2019, in such manner and subject to such conditions as may be prescribed by rules made in this behalf. "(1A) A member shall be entitled to receive, from out of the amount available in the relevant year under sub-section (1), reimbursement of amount equivalent to actual fare of journey abroad by air, ship or steamer paid by him, either alone or with persons accompanying him after upproval of his request for such journey being accorded by the Speaker of the Legislative Assembly. Such journey shall be subject to compliance of guidelines issued and/or rules made relating to permission of such journey abroad, by the Government of India and State Government, from time to time.", and
 (2) Where the total amount of reimbursement received in a financial year under sub-section (1) is less than rupees @three lakh, the amount by which the amount of reimbursement is less than @three lakh shall be carried forward in next financial year or years and the member shall be entitled to utilize such amount at any time before expiry of his term as member.
 (3) Where a Member entitled to receive travelling allowance under section 8, chooses to travel by air, ship or steamer, he shall be entitled to surrender such part of the facility provided by sub-section (1) as is equivalent to the difference between the air, ship or steamer fare actually paid by him and the railway fare to which he is entitled under that section and receive the cash equivalent of the facility so surrendered: #"(4) A member entitled to receive travelling allowance under section 8 shall be entitled to receive reimbursement of amount equivalent to actual fare of any journey abroad undertaken by him by air, ship or steamer paid by him. either alone or with persons accompanying him, for study-tour of the Committee with the prior approval of the Speaker of the ( ) Legislative Assembly on surrendering such part of the facility provided by sub-section (1) Such journey shall be subject to compliance of guide-lines issued and/or rules made relating to permission of such journey abroad, by the Government of India and State Government, from time to time. #(5) Where a member entitled to receive travelling allowance under section 8, chooses to travel on his own will, for study-tour of the Committee, either alone or with persons accompanying him within the territory of India in any class of air, ship or steamer, he shall be entitled to surrender such part of the facility provided by sub-section (1) as is equivalent to the air, ship or steamer fare actually paid by him and receive the cash equivalent of the facility so surrendered. #(6) Where a member entitled to receive travelling allowance under section 8 chooses to travel with the prior approval of Speaker, for study-tour of the Committee, either alone or with persons accompanying him within the territory of India in any class of air, ship or steamer, he shall be entitled to surrender such part of the facility provided by sub-section (1) as is equivalent to the difference between the air, ship or steamer fair actually paid by him and the railway fare to which he is entitled under that section and receive the cash equivalent of the facility so surrendered. #(7) Where a member entitled to receive travelling allowance under section 8 chooses to travel, with the prior approval of Speaker, for study-tour of the Committee, either alone or with persons accompanying him, such places which are not connected to with road or rail within the territory of India in any class of air, ship or steamer, he shall be entitled to surrender such part of the facility provided by sub-section (1) as is equivalent to air, ship or steamer fare actually paid by him and receive the cash equivalent to the facility so surrendered:" ( )
 Provided that aggregate amount so paid either as railway fare or in respect of air, fare or as the difference between the air fare and the railway fare or as or in respect of any of them shall not exceed rupees @three lakh within a financial year. For the purposes of this section, a member shall
 Explanation.-include a Minister as defined in the Rajasthan Ministers’ Salaries Act, 1956 (Act No. 43 of 1956) and an Officer of the Legislative Assembly for the State as defined in this Act.
 (1) A member shall be entitled to
+
+## Provision 8C
+
 8C. Constituency Allowance.-receive the Constituency Allowance of rupees ##Seventy thousand per month.
 (2) For the avoidance of doubts, it is hereby declared that the Constituency Allowance admissible under sub-section (1) shall be in addition to, and not in derogation of, any other allowances or facilities admissible (whether in cash or kind) under the Act. ( )
+
+## Provision 8D
+
 8D. Secretarial Assistance to members.- Every member shall be provided with an employee, drawing pay in a Grade Pay not exceeding the Grade Pay No. 9 as specified in the Rajasthan Civil Services (Revised Pay) Rules, 2008, by the revenue department of the State Government as secretarial assistance or, at the option of the member, a lump sum amount of ##thirty thousand rupees per mensem shall be paid to the member in lieu of the secretarial assistance. @"8-E. Telephone allowance to members.- With effect from 1st April, 2019, there shall be paid to every member a telephone allowance of two thousand five hundred rupees per mensem".
 
 ## Provision 9
@@ -149,6 +153,9 @@ Provided that such house rent allowance shall be admissible to members residing 
 (b) supply of furniture, electricity and water, during the period of allotment of Government residential accommodation under clause (ii-a) in accordance with the provisions of this section. ( ) @"(iii) reimbursement of expenditure on furniture to the extent of eighty thousand rupees to a member residing at Jaipur in the Government accommodation or in the accommodation owned or hired by him with effect form 1st April, 2019 or from the date of occupation of such accommodation, which-ever is later, in such manner and subject to such conditions as may be prescribed by rules made in this behalf."
 (3) Every Member shall immediately after the expiration of the period referred to in clause (ii-a) of the Explanation below sub-section (1) vacate the Government residential accommodation allotted to him, failing which, notwithstanding anything contained in the Rajasthan Public Premises (Eviction of Unauthorised Occupants) Act, 1964 (Rajasthan Act No. 2 of 1965) or any other law for the time being in force, an officer authorised by the State Government in this behalf may take possession of such residential accommodation together with the furniture referred to in clause (iii) of the explanation aforesaid and may for the purpose use such force as may be necessary in the circumstances. For the purpose of this sub-section, ‘Member’
 Explanation.— includes a person who has ceased to be a Member or an officer referred to in sub-section (1) of section 6 A as a ‘said officer’. ( )
+
+## Provision 9A
+
 9A. Every Chairman of a Amenities to Chairmen of Committees.-Committee of the Legislative Assembly shall be entitled to a free telephone and such other postal facilities as may be prescribed. For the purpose of this section, “Committee of the
 Explanation.— Legislative Assembly” means any Committee which is appointed, elected or nominated by or under the Rules of Procedure and Conduct of Business in the Rajasthan Legislative Assembly.
 
@@ -170,10 +177,22 @@ Explanation.— Legislative Assembly” means any Committee which is appointed, 
 (ff) prescribe the rules for drawing pension and the form in which certificates, if any, shall be furnished by any person for the purpose of claiming any pension under this Act; and
 (g) lay down such other matters as may be or are required to be prescribed by this Act.
 (3) Any rule under this Act may be made so as to have retrospective effect from such date, not earlier than the date of commencement of this Act, as the State Government may, by notification in the Official Gazette, appoint. Nothing in this Act or in the rule made thereunder
+
+## Provision 12
+
 12. Savings.-shall prevent any Officer or Member of the Legislative Assembly or any Minister from receiving or being entitled to receive in addition to the salaries and allowances to which he is entitled in accordance with law, any pension, allowance or salary lawfully permissible to him as a retired Government servant or otherwise. Notwithstanding
+
+## Provision 12A
+
 12A. Option to draw allowances at lesser rates.-anything contained in this Act, a member who does not wish to draw allowances at the rates admissible to him under this Act, as amended from time to time, may draw such allowances at such rates as in force on such day as he may elect by notice in writing addressed to the Speaker.
 (1) The Rajasthan Legislative Assembly
+
+## Provision 13
+
 13. Repeal and Savings.-(Officers and Members Emoluments) Ordinance, 1956 (Rajasthan Ordinance No. IX of 1956) is hereby repealed.
 (2) The said repeal shall not affect the rules made under the Rajasthan Legislative Assembly (Officers and Members Emoluments) Act, 1952 (Rajasthan Act XV of 1952), in force in the pre-reorganisation State of Rajasthan and such rules as in force immediately before the appointed day shall continue to be in force and shall be deemed, until new rules are made under this Act, to have been made thereunder. ( )
+
+## Provision 14
+
 14. Regulation of certain payments on accouen t of th Notwithstanding anything contained in the Rajasthan concessions.-Legislative Assembly (Officers and Members Emoluments) Act, 1952 (Rajasthan Act XV of 1952) of the pre-reorganisation State of Rajasthan, all sums of money paid or payable for and on behalf of an Officer of the Legislative Assembly whose salary and allowances were governed by the said Act on account of the consumption of electricity and water at his residence shall, subject to the limits specified in section 6A, be deemed to have been properly and lawfully paid or payable and no demand shall be made on any such Officer for the refund of the whole or any portion of such payment.
 

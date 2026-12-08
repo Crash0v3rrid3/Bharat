@@ -52,10 +52,6 @@ Explanation. – If provision is made for sanitary, washing, bathing or other co
 (ii) where the land under development admeasures forty hectares or more at one place, continuous, unbroken and uninterrupted;
 (zf) “utility area” means dry balconies, flower beds, cupboard niches, elevation boxes, decks, pocket terraces, open spaces, and the like, within or attached to a flat.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d#Provision 2]]
-
 ## Provision 3
 
 3. Disclosures to be made by promoter.—(1) Notwithstanding anything contained in any other law for the time being in force, a promoter who intends to construct or is constructing or constructs a block or building of flats, which is not for his personal use, shall, in all transactions with persons intending to take or taking one or more of such flats, be liable to give or produce, or cause to be given or produced, the information and the documents mentioned hereinafter in this section and also as may be prescribed.
@@ -124,10 +120,6 @@ Provided that, on presenting a document for registration, as aforesaid, if the p
 ## Provision 10
 
 10. Effect of non- registration of agreement.—Where an agreement for sale entered into under sub-section (1) of section 9, remains unregistered for any reason, then, notwithstanding anything contained in any law for the time being in force, or in any judgment, decree or order of any Court, it may be received as evidence of a contract in a suit for specific performance under Chapter II of the Specific Relief Act, 1963, or as evidence of part performance of a contract for the purposes of section 53A of the Transfer of Property Act, 1882, or as evidence of any collateral transaction not required to be effected by registered instrument.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
 
 ## Provision 11
 

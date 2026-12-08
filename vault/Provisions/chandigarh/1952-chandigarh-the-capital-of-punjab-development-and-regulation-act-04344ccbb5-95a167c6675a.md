@@ -11,6 +11,28 @@ Original: [[Statutes/chandigarh/1952-chandigarh-the-capital-of-punjab-developmen
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short, title, extent and commencement. -
+(1) This Act may be called the Capital of Punjab (Development and Regulation) Act, 1952.
+(2) It extends to the City of Chandigarh which shall comprise the areas of the site of the Capital of Punjab as notified by the Government of Punjab before the Ist November, 1966 and to such areas as may be notified by the Central Government from time to time.
+(3) It shall come into force at once.
+2. Definitions - In this Act, unless the context otherwise requires, -
+(a) "Advertisement" means any word, letter, model, sign, placard, board, notice, device or representation in any manner whatsoever, wholly or in part intended for the purpose of advertisement, announcement or direction, and includes any structure used or adapted for the display of advertisements;
+(b) "amenity" includes roads, water-supply, street, lighting, drainage, sewerage, public building, horticulture, landscaping and any other public utility service provided at Chandigarh
+(c) "building" means any construction or part of a construction which is transferred by the 'Central Government under section 3 and which is intended to be used for residential, commercial, industrial or other purposes, whether in actual use or not, and includes any out-house, stable, cattle shed and garage and also includes any building erected on any land transferred by the Central Government under section 3;
+(d) "Chandigarh" means the areas to which this Act extends;
+(e) "Chief Administrator" means an officer appointed as such by the Central Government by notification in the official Gazette, to perform the functions of the Chief Administrator under this Act;
+(f) "erect a building" has the same meaning as "erect or re-erect any building" in the Punjab Municipal Act, 1911 (Punjab Act Ill of 1911);
+(g) "Estate Officer" means a person appointed as such by the Central Government by notification in the official Gazette, to perform the functions of the Estate Officer under this Act;
+(h) "occupier" means a person (including a firm or other body of individuals, whether incorporated or not) who occupies a site or building transferred under this Act and includes his successors and assigns;
+(i) "prescribed" means prescribed by rules made under this Act; 0)"site" means any land which is transferred by the Central Government under section 3;
+(k) "transferee" means a person (including a firm or. other body of individuals, whether incorporated or not) to whom a site or building is transferred in any manner whatsoever, under this Act and includes his successors and assigns;
+(1) "workshop" means any building or place in which or within the compound of which any manual labour is employed or utilised in aid of, or incidental to, any process for the following purposes:
+(i) the making of any article or part thereof;
+(ii) the altering, repairing, ornamenting or finishing of any article; or
+(iii) the adapting for sale of any article;
+
 ## Provision 3
 
 3. Power of Central Government in respect of transfer of land and building in Chandigarh. –
@@ -44,6 +66,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) the ventilation of' rooms, the position and dimensions of' rooms, or projections beyond the outer faces of external walls of a building and of doors or windows;
 (h) any other matter in furtherance of the proper regulation of erection, completion and occupation of buildings;
 (i) the certificate necessary and incidental to the submission of building plans, amended plans and completion reports.
+
+## Provision 6
+
 6. Power to require proper maintenance of site or bugding. - If it appears to the Chief Administrator that the condition or use of any site or building is prejudicially affecting the proper planning of, or the amenities in, any part of Chandigarh or the interests of the general public there, he may serve on the transferee or occupier of that site or building a notice requiring him to take such steps and within such period as may be specified in the notice and thereafter to maintain it in such a manner as may be specified therein.
 
 ## Provision 7
@@ -58,6 +83,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) affect the previous operation of the substituted section or anything duly done or suffered thereunder; or
 (b) affect any right, privilege obligation or liability acquired, accrued or incurred under the substituted section; or
 (c) affect any penalty, forfeiture, punishment incurred in respect of any offence committed against substituted section; affect any investigation, legal proceedings or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment as aforesaid and any such investigation, legal proceedings or remedy may he instituted, continued or enforced, and any such privilege, forfeiture or punishment may he imposed and if this substitution has not been made.
+
+## Provision 8
+
 8. Imposition of penalty and mode of recovery of arrears.-
 (1) Where any transferee makes any default in the payment of any rent due in respect of any lease of any site or building or both, as the case may be under section 3, or where any transferee or occupier makes any default in the payment of any fee or tax levied under section 7, the Estate Officer may direct that in addition to the amount of arrears, a sum not exceeding that amount shall be recovered from the transferee or occupier, as the case may be, by way of penalty;
 Provided that no such direction shall be made unless the person affected thereby has been given a reasonable opportunity of being heard in the matter.
@@ -75,14 +103,23 @@ Provided that the Chief Administrator may entertain the appeal after the expiry 
 (3) The Chief Administrator may, either on his own motion or on an application received in this behalf, at any time call for the record of any proceeding in which the Estate Officer has passed an order for the purpose of satisfying himself as to the legality or propriety of such order and may pass such order in relation thereto as he thinks fit:
 Provided that Chief Administrator shall not pass an order under this section prejudicial to any person without giving him a reasonable opportunity of being heard.
 (4) Where a person is aggrieved by any order of the Chief Administrator, deciding a case under sub-section (2) or sub-section (3), he may, within thirty days of the date of communication to him of such decision, make an application in writing to the Central Government for revision against the said decision; and the Central Government may confirm, alter or rescind the decision of the Chief Administrator.
+
+## Provision 11
+
 11. Preservation and planting of trees. - If it appears to the Chief Administiator that it is necessary or expedient to preserve or plant trees generally or of specified kind in Chandigarh, he may, by notification in the Official Gazette make an Order (hereinafter referred to as the Trees Preservation Order) with respect to trees generally or such kind of trees, as may be specified in that order, and such order may regulate, restrict or prohibit. -
 (a) the cutting down, topping, lopping or wilful destruction of trees, except with the previous permission of the Chief Administrator; and -
 (b) The planting and replanting of any trees or kinds of trees in any site or location therein as may be specified in the order.
+
+## Provision 12
+
 12. Control of advertisements. - If it appears to the Chief Administrator that it is necessary or expedient to restrict or regulate the display. of advertisements in Chandigarh he may, by notification in the Official Gazette, make an order (hereinafter referred to as the Advertisements Control Order) restricting or regulating the display of advertisements and such order may provide -
 (a) for regulating the dimensions appearance and position of advertisements which mav be displayed, the sites on which such advertisements may be displayed, and the manner in which they are to be affixed to land or building;
 (b) for requiring the permission of the Chief Administrator to be obtained for the display of advertisements;
 (c) for enabling the Chief Administrator to require the removal of anv advertisement which is being displayed in contravention of the order or the discontinuance of the use for the display of advertisements of any site which is being used for that purpose in contravention of the order;
 (d) for fees to be charged for advertisements at places specified in the order.
+
+## Provision 13
+
 13. Penalty for contravention of directions, etc. - Any person who contravenes the provisions of sub-section (2) of Section 4 or section 6 shall, on conviction, be punishable with fine which may extend to five hundred rupees and to a further fine which may extend to twenty rupees for each day during which the offence is proved to have continued after the first day.
 
 ## Provision 14
@@ -90,15 +127,30 @@ Provided that Chief Administrator shall not pass an order under this section pre
 14. Penalty for Contravention of Trees Preservation Order and Advertisements Control Order. –
 (1) If any person contravenes any provision of the Trees Preservation Order or the Advertisements Control Order, he shall, on conviction, be punishable with fine, which may extend to five hundred rupees, and whoever after having been convicted of the contravention of any provision of either of the said Order continues to contravene the said provisions, shall, on a subsequent conviction, be punishable with fine, as aforesaid and to a further fine which may extend to twenty rupees for each day of continued contravention, after the previous date of conviction.
 (2) The Court while passing an order under sub-section (1) may direct that any tree or part thereof or any material used for advertisement, which is the subject of the contravention shall be forfeited to the Central Government or impose a fine of an amount which shall be equivalent to the value thereof.
+
+## Provision 15
+
 15. Penalty for breach of rules. - Except as otherwise provided for in this Act, any contravention of any of the rules framed thereunder shall be punishable with fine which may extend to five hundred rupees, and in case of a continuing contravention, with an additional fine, which may extend to twenty rupees, for each day during which such contravention continues after the first conviction and the Court while passmg any sentence on conviction of any person for the contravention of any rule, may direct that any property or part thereof in respect of which the rule has been contravened, shall be forfeited to the Central Government. "Illustration. - Where an unauthorised structure has been constructed or any obnoxious material or substance is collected or heaped on a site in any unauthorised rnanner or where an advertisement board has been set up in contravention of the Advertisements Control Order, such structure, material substance or board shall be liable to forfeiture, and not the site or budding on. which the same may be located or fixed:
 Provided that if a building is begun, erected or re-erected in contravention of any of the building rules, the Chief Administrator for shall be competent to require the building to be altered or demolished by a writtennotice delivered to- the owner thereof within six months of its having begun or having been completed, as the case' may be. Such notice shall also specify the period during -which such alteration or demolition has to be completed and if the notice is not complied with, the Chief Administrator shall be competent to demolish the said building at the expense of the owner:
 Provided further that the Chief Administrator may, instead of requiring the alteration or demolition of any such building accept by way of compensation such sum as he may deem reasonable.
+
+## Provision 16
+
 16. Registration and licensing of architects, engineers and plumbers, etc. - No architect or engineer who does not possess the qualifications, as detailed in the First Schedule appended to this Act, shall be considered as duly qualified; and no person other than a duly qualified architect or engineer or any plumber shall be competent to certify any plan or completion of a building, or engage in any plumbing works, as the case may be, unless registered and licensed by the Chief Administrator.
+
+## Provision 17
+
 17. Power of entry on buildings or land. - The Chief Administrator, may authorise any person after giving twenty-four hours notice to the occupier, or if there be no occupier, to the owner of any building or land, at any time between sunrise and sunset –
 (a) to enter on and to survey, and to take levels or measurements of any buildings or land;
 (b) to enter into any building or on any land for the purpose of examining works under construction, or of ascertaining the course of sewers or drains;
 (c) to enter into any building or on any land for the purpose of ascertaining whether any building is being or has been erected or re- erected without sanction or in contravention of any sanction given under this Act or the rules made thereunder and to take such measurements and do any other such acts as may be necessary for such purpose.
+
+## Provision 18
+
 18. Procedure for prosecution. - No court shall take cognizance of any offence punishable under this Act or any rule made thereunder except on the complaint of, or upon information given by, the Chief administrator or any other person authorised by.him in this behalf.
+
+## Provision 19
+
 19. Bar of jurisdiction. - No court shall have jurisdiction to entertain any suit or proceeding in respect of the recovery of any arrears or penalty under section 8 or. in respect of the resumption of any site or building, or both, as the case may be, under section 8-A or the forfeiture of any money under that section or in respect of any order made, by the Central Government or any other authority in the exercise of any power conferred by or under this Act.
 
 ## Provision 20
@@ -129,6 +181,9 @@ Provided further that the Chief Administrator may, instead of requiring the alte
 (j) the form and manner in which appeals and application under this Act may be filed and the court fees leviable on such appeals and applications;
 (k) the matters referred to in sub-section (2) of section 5.
 (1) any other matter which has to be or may be prescribed. (Omitted).
+
+## Provision 23
+
 23. Repeal. - The Capital of Puniab (Development and Regulation) Act, 1952 (President's Act V of 1952), is hereby repealed:
 Provided that any appointment, notification, order scheme, rule, form or by-law, made or issued under the repealed Act shall, so far as it is not inconsistent with the provisions of this Act, continue in force and shall be deemed to have been made or issued under the provisions of this Act, as if this Act was in force at the time.
 THE FIRST SCHEDULE

@@ -147,10 +147,6 @@ Provided that such resolution shall be subject to the provisions of the respecti
 (a) for the amalgamation of the co-operative bank with any other co-operative bank; or
 (b) for the reorganisation of the co-operative bank.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 45]]
-
 ## Provision 19
 
 19. Promotion of subsidiary institution.—(1) Any multi-State co-operative society may, by a resolution passed at general meeting by a majority of members present and voting, promote one or more subsidiary institutions, which may be registered under any law for the time being in force, for the furtherance of its stated objects.
@@ -166,10 +162,6 @@ Explanation.—For the purposes of this section,—
 ## Provision 20
 
 20. Liability of a co-operative bank to deposit insurance and credit guarantee corporation.— Notwithstanding anything contained in section 17 or any other provision of this Act, where a co-operative bank, being an insured bank within the meaning of the Deposit Insurance and Credit Guarantee Corporation Act,1961 (47 of 1961), is amalgamated or reorganised and the Deposit Insurance Corporation has become liable to pay to the depositors of the insured bank under sub-section (2) of section 16 of that Act, the bank with which such insured bank is amalgamated or the new co-operative bank formed after such amalgamation, or, as the case may be, the insured bank or transferee bank shall be under an obligation to repay to the Deposit Insurance Corporation in the circumstances, to the extent and in the manner referred to in section 21 of the Deposit Insurance and Credit Guarantee Corporation Act, 1961.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 21]]
 
 ## Provision 21
 
@@ -238,10 +230,6 @@ MEMBERS OF MULTI-STATE CO-OPERATIVE SOCIETIES AND THEIR DUTIES, RIGHTS AND LIABI
 (4) Every application for admission as a member of a multi-State co-operative society shall be disposed of by such society within a period of four months from the date of receipt of the application, and the decision of such society on the application shall be communicated to the applicant within fifteen days from the date of such decision:
 Provided that if the application is not disposed of within the period aforesaid, or the decision is not communicated within a period of fifteen days of the expiry of the aforesaid period of four months, the multi-State co-operative society shall be deemed to have made a decision, on the date of expiry of such period, refusing admission to the applicant.
 (5) It shall be the duty of every member of a multi-State co-operative society to promote and protect the interests and objects of such society.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 11]]
 
 ## Provision 26
 
@@ -432,10 +420,6 @@ Provided that no member shall be declared ineligible under this sub-section unle
 (f) to get the audit of the society conducted within six months of the close of the financial year to which such account relate:
 Provided that before taking any action under this sub-section, he shall be given an opportunity of being heard by the Central Registrar.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 44
 
 44. Prohibition to hold office of chairperson or president or vice-chairperson or vice-president in certain cases.—(1) No member of a board shall be eligible to be elected as the chairperson or president or vice-chairperson or vice-president of a multi-State co-operative society if such member is a Minister in the Central Government or a State Government.
@@ -490,10 +474,6 @@ Provided that the Chairperson, Vice-Chairperson or Member shall, unless he is pe
 
 45F. Restriction of reemployment.—The Chairperson, Vice-Chairperson and Member of the Authority, on ceasing to hold office shall not, for a period of two years, accept any employment (including as consultant or otherwise) in any co-operative society:
 Provided that nothing contained in this section shall apply to any employment under the Central Government or in any State Government or any Corporation established by or under any Central or State Act or a Government Company as defined under clause (45) of section 2 of the Companies Act, 2013 (18 of 2013).
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 45G
 
@@ -665,10 +645,6 @@ PRIVILEGES OF MULTI-STATE CO-OPERATIVE SOCIETIES
 (b) any debenture issued by any such society and not creating, declaring, assigning, limiting or extinguishing any right, title or interest to or in immovable property, except in so far as it entitles the holder thereof to the security afforded by a registered instrument whereby the society has mortgaged, conveyed or otherwise transferred the whole or part of its immovable property or any interest therein to trustees upon trust for the benefit of the holders of such debentures; or
 (c) an endorsement upon transfer of any debenture issued by any such society.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-
 ## Provision 60
 
 60. Deduction from salary to meet multi-State co-operative society’ s claim in certain cases.—(1) Notwithstanding anything contained in any law for the time being in force, a member of a multi-State co-operative society may execute an agreement in favour of that society providing that his employer disbursing his salary or wages shall be competent to deduct every month from the salary or wages payable to him, such amount as may be specified in the agreement and to pay the amount so deducted to the society in satisfaction of any debt or other demand the member owes to the society.
@@ -707,10 +683,6 @@ Provided further that in the case of such multi-State co-operative societies as 
 (c) donation of amounts not exceeding five per cent. of the net profits for any purpose connected with the development of co-operative movement or charitable purpose as defined in section 2 of the Charitable Endowments Act, 1890 (6 of 1890);
 (d) payment of ex gratia amount to employees of the multi-State co-operative society to the extent and in the manner specified in the bye-laws.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 63A
 
 63A. Establishment of Co-operative Rehabilitation, Reconstruction and Development Fund. — ( ) The Central Government shall establish a Fund, to be called the Co-operative Rehabilitation, Reconstruction and Development Fund for revival of sick multi-State co-operative societies as referred to in section 63B and for development purposes in such manner as may be determined by it and there shall be credited to such Fund annually by multi-State co-operative societies which are in profit for the preceding three financial years one crore rupees or one per cent. of the net profits of such multi-State co-operative society, whichever is less.
@@ -743,11 +715,6 @@ Explanation.––For the purposes of this clause, the expression,—
 (i) “scheduled bank” shall have the same meaning as assigned to it in clause (e) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934); and
 (ii) “nationalised bank” means a corresponding new bank constituted under sub-section (1) of section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) and the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980); or
 (f) in such other manner as may be determined by the Central Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
 
 ## Provision 65
 
@@ -856,10 +823,6 @@ Explanation.—For the purposes of this sub-section, any sums paid by the multi-
 Provided that until such standards of auditing and accounting are specified, the auditing and accounting standards specified by the Institute of Chartered Accountants of India constituted by sub-section (1) of section 3 of the Chartered Accountants Act, 1949 shall be deemed to be the standards of auditing and accounting:
 Provided further that the multi-State co-operative banks shall adopt the standards of accounting and auditing, if any, laid down by the Reserve Bank.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 3]]
-
 ## Provision 74
 
 74. Signature of audit report, etc.—Only the person appointed as an auditor of the multi-State co-operative society shall sign the auditor’s report, or sign or authenticate any other document of the multi-State co-operative society required by law to be signed or authenticated by the auditor.
@@ -887,10 +850,6 @@ Provided that the special auditor shall, instead of making his report to the mem
 (6) On receipt of the report of the special auditor, the Central Government may take such action on the report as it considers necessary in accordance with the provisions of this Act or any other law for the time being in force:
 Provided that if the Central Government does not take any action on the report within four months from the date of its receipt, that Government shall send to the multi-State co-operative society either a copy of, or relevant extract from, the report with its comments thereon and require the multi-State co-operative society either to circulate that copy or those extracts to the members or to have such copy or extracts read before the multi-State co-operative society at its next general meeting.
 (7) The expenses of, and incidental to, any special audit under this section (including the remuneration of the special auditor) shall be determined by the Central Government which determination shall be final and paid by the multi-State co-operative society and in default of such payment, shall be recoverable from the multi-State co-operative society as an arrear of land revenue.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
 
 ## Provision 78
 
@@ -1000,10 +959,6 @@ Explanation.—For the purposes of this proviso, the expression “institutional
 ## Provision 87
 
 87. Winding up of co-operative bank at the direction of Reserve Bank.—Notwithstanding anything to the contrary contained elsewhere in this Act, the Central Registrar shall make an order for the winding up of a co-operative bank, if so required by the Reserve Bank in the circumstances mentioned in section 13D of the Deposit Insurance and Credit Guarantee Corporation Act, 1961 (47 of 1961).
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 13D]]
 
 ## Provision 88
 

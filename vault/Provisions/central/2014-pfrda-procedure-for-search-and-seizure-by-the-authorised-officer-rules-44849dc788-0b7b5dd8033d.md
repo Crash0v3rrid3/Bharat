@@ -74,5 +74,5 @@ Provided that, if any such building or place is an apartment in actual occupancy
 
 **Citation candidates**
 
-- [[Provisions/central/2013-the-pension-fund-regulatory-and-development-authority-act-73cc167136-66ebb9032df4#Provision 17]]
+- [[Provisions/additional/rules/central/9656132be559c939-ae0c46f7c515#Provision 5]]
 

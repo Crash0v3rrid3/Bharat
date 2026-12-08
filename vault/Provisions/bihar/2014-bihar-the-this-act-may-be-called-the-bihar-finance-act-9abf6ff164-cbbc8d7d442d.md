@@ -26,6 +26,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Amendment of section 7 of Bihar Motor Vehicle Taxation Act, 1994.—Sub section (8) of section 7 of the said Act shall be substituted by the following:– “(8) One time tax for the life time of the vehicle shall be levied on tractor at the rate of 4.5% of the cost of the tractor excluding Value Added Tax.
 Provided that no road tax shall be levied at the time of registration of trailer of the tractor.
 
+**Citation candidates**
+
+- [[Additional Documents/notification/state-bihar/a55d8f8dc0b9bfdf-f0ea628e12cb]]
+
 ## Provision 4
 
 4. Amendment in Schedule-1 of the Bihar Motor Vehicle Taxation Act, 1994, — Serial no.-3(a)(ii) of Part-C of schedule-1 of the said Act of 1994 Shall be substituted by the following: -"(ii) One time tax @ 7% of the vehicle cost, excluding VAT, shall be levied at the time of registration for a period of 15 years for taxi/maxi cab/motor cab.

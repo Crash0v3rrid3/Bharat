@@ -69,10 +69,6 @@ CHAPTER III Prevention of subversive acts
 (2) The provisions of sub-section (1) shall apply in relation to any omission on the part of a person to do anything which he is under a duty imposed on him by any law or an order of any competent authority to do, as they apply to the doing of any act by a person.
 (3) If any person contravenes any of the provisions of this section, he shall be punishable with imprisonment for a term which may extend to seven years, or with fine, or with both.
 
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 2]]
-
 ## Provision 9
 
 9. or e.—If any person commits any subversive act, he shall be punishable Penalty with imprisonment for a term which may extend to ten years, or with fine, or with both.
@@ -146,6 +142,11 @@ Provided that every such search shall be made with due regard to decency and tha
 (2) Any police officer authorised in this behalf by general or special order of a Deputy Commissioner of Police in Calcutta and the Superin-tendent of Police elsewhere, may enter and search any place, vessel, vehicle, aircraft or animal and, for that purpose, stop any vessel, vehicle, aircraft or animal and may seize any commodity, article or thing (including any vessel, vehicle, aircraft or animal) which, he has reason to believe, has been, is being or is about to be, used for committing any subversive act.
 Explanation.-In this sub-section "Calcutta" means the town of Ben. Act IV Calcutta as defined in section 3 of the Calcutta Police Act, 1866, together of. (Chapter V1.—Supplementary and Procedural.—Seetions 20, 21) Ben. Act II with the suburbs of Calcutta as defined by notification under section 1 of the Calcutta Suburban Police Act, 1866.
 (3) Anything seized under sub-section (1) shall be conveyed and any commodity, article or thing (including any vessel, vehicle, aircraft or animal) seized under sub-section (2) shall be reported, without delay before a Magistrate who may give such directions as to the temporary custody thereof as he may think fit, so, however, that where no prose-cution in respect thereof is instituted within a period, in his opinion, reasonable, the Magistrate may, subject to the provision of any other law for the time being in force, give such orders as to the final disposal thereof as he deems expedient.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-west-bengal/51784a4676891d89-4589c6e3f196]]
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
 
 ## Provision 20
 

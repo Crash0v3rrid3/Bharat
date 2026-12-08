@@ -54,7 +54,3 @@ PART III Functions of Securities and Exchange Board of India in respect of matte
 (m) Other functions: (Mention other functions carried out by Securities and Exchange Board of India in securities market).
 PART IV Organisational matters of the Securities and Exchange Board of India Notification: No. GSR 373(E), dated 7-4-1994.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 11]]
-

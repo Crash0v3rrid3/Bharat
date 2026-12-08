@@ -88,10 +88,6 @@ Provided that the value of the shares to be subscribed by the State Government s
 (5) The shares of the Corporation shall not be transfer-able except in accordance with such rules as may be made under this Act.
 (6) The Corporation may at any time, with the previous approval of the State Government, redeem the shares issued to the other parties in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 20
 
 20. Additional capital.—If after the issue of shares under sub-section (2) of section 19, the Corporation requires any further capital, the Corporation may, with the previous sanction of the State Government, raise such additional capital by the issue of new shares and the provisions of sub-sections (3), (4), (5) and (6) of section 19 shall apply mutatis mutandis to such shares.

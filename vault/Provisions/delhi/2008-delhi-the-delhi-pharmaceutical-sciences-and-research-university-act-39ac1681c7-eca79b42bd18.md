@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.—(1) This Act Professors, Associate Professors and Assistant may be called the Delhi Pharmaceutical Sciences and Professors, Lecturers and such other persons Research University Act, 2008 as may be appointed for imparting instruction or conducting research in the University and
 (2) It shall come into force on such date as the are designated as teachers by the Statutes. Government may, by notification in the Official Gazette, appoint. (r) "University" means the Delhi Pharmaceutical
+
+## Provision 2
+
 2. Definitions.--In this Act, unless the context Sciences and Research University as incorporated otherwise requires,-- under this Act;
 (a) "Academic Council" means the Council of the (s) " Vice-Chancellor" means the Vice-Chancellor University; of the University;
 (b) "academic staff" means such categories of staff 3. Incorporation.—(1) With effect from such date as are designated by the Statutes to be the as the Government may, by notification in the Official academic staff of the University; Gazette, appoint, there shall be established a University by

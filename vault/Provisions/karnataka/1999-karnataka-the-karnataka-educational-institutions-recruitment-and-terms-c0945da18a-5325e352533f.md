@@ -29,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) ‘Local body’ means a duly constituted Zilla Panchayat, Taluk Panchayat, Grama Panchayat or Municipal Corporation or Municipal Council or a Town Panchayat or any other body notified by the Government from time to time as a local body for purposes of grant-in-aid under these Rules.
 (i) ‘Section’ means a section of the Act.
 (2) Words used but not defined in these rules shall have the meaning assigned to them in the Act or as the case may be in the Karnataka Civil Services Rules or the rules made or deemed to have been made under the Karnataka State Civil Services Act, 1978 (Karnataka Act 14 of 1990).
+
+## Provision 3
+
 3. Qualification and conditions of service of employees.- (1) Subject to the other provisions in these rules:
 (a) The categories of posts, the staffing pattern and the qualifications for recruitment to posts in an Institution shall be as specified in Annexure III, IV and V. In respect of employees other than teachers, the prescribed qualifications for recruitment, etc. in Institutions shall be the same as those applicable for the corresponding category of employees in Government Educational Institutions. The procedure for selection of candidates to posts identified for recruitment shall be as specified in Annexure-I and the procedure for filling up of the post of Head Master and Head Mistress in High schools shall be specified in Annexure VI.
 (b) Subject to the financial capacity of the State Government the salary of employees in respect of posts admitted into aid in recognised private educational institutions receiving aid from the State Government shall generally be the same as those applicable for the corresponding category of employees in government educational institutions as per orders issued by the State Government in respect of this category of employees from time to time.
@@ -36,6 +39,9 @@ Provided that no employees of an aided Institution shall be entitled to the bene
 (c) Subject to the financial capacity of the State Government pensionary benefits is admissible to aided employees of aided institution as per the provisions of Triple Benefit Scheme Rules and gratuity is admissible as per the orders issued by the government from time to time.
 Provided that in respect of employees appointed prior to 1.1.86, pension and gratuity is admissible if management contribution of 3% is paid upto the period of 4.9.86.
 (2) The State Government may vary the qualification, method of recruitment and conditions of service from time to time.
+
+## Provision 3A
+
 3A. Salary in respect of appointments made in contravention of rules etc,.- Where the management commits any wrongful act or makes any default in appointment of any person or appoints any person contrary to these rules, salary of such person shall be paid by the management from its own fund and not from the financial assistance from the State Government.
 4. Age:- No employee who is not within the age limit prescribed for recruitment to the corresponding posts in government educational institutions shall be eligible for appointment to any post in any Institution.
 5. Schedule of employment: (a) Every private educational institution shall maintain a schedule of employment as per seniority indicating therein the name, qualification, scale of pay and other particulars in respect of each employee, in Form-1.
@@ -319,10 +325,6 @@ PRIMARY SCHOOLS The minimum strength that is actual student attendance in each c
 9. Whether appointment approved or not
 10. Date of approval & reference.
 11. If approved, whether it is with aid or without aid details to be furnished.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1995-karnataka-the-karnataka-education-act-6b104bb86b-369ed7345b3a]]
 
 ## Provision 12
 

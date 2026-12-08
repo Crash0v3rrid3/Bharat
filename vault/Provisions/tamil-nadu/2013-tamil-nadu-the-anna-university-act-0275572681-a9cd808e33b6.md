@@ -151,6 +151,6 @@ Provided that the person so norninated shall not be a mernber of any of ihe auth
 
 **Citation candidates**
 
-- [[Provisions/tamil-nadu/1965-tamil-nadu-the-madurai-kamaraj-university-act-27a459057e-a3e63e99015d#Provision 11]]
-- [[Statutes/tamil-nadu/1997-tamil-nadu-the-periyar-university-act-8448dbaf85-47bed7ebfd0f]]
+- [[Additional Documents/act/state-tamil-nadu/b15d2553ed1023d0-8e1e703976db]]
+- [[Provisions/additional/act/state-tamil-nadu/0e562f27adbd06ee-5cd83a08c82d#Provision 12]]
 

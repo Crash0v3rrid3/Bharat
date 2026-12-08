@@ -11,6 +11,11 @@ Original: [[Statutes/central/2015-the-coinage-of-five-hundred-rupees-and-ten-rup
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Coinage of Five Hundred Rupees and Ten Rupees coins to commemorate the occasion of 3rd INDIA-AFRICA FORUM SUMMIT Rules, 2015.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Denomination of coins.- The coins of the following denominations shall also be coined at the Mint for issue under the authority of the Central Government on the occasion of 3rd INDIA-AFRICA FORUM SUMMIT, namely:—
@@ -21,6 +26,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Dimension and composition of coins.- The coins of the denominations mentioned in rule 2 shall conform to the following dimensions and composition, namely:— Denomination Shape and outside Number of Metal composition of the coin diameter serrations
 (1) (2) (3) (4) Quaternary Alloy Silver - 50 per cent. Circular Five Hundred Rupees 200 Copper - 40 per cent. 44 millimeter Nickel - 05 per cent. Zinc - 05 per cent. Outer ring (Aluminium Bronze) Copper - 92 per cent. Circular Aluminum - 06 per cent. Ten 27 millimeter --- Nickel - 02 per cent. Rupees (Bi- metallic) Center piece (Cupro Nickel) Copper – 75 per cent. Nickel – 25 per cent.
+
+## Provision 4
+
 4. Design.- The design of the coins shall be as under:-
 (i) FIVE HUNDRED RUPEES OBVERSE: the word “INDIA” in English, and it shall also bear the Rupee symbol “`” and denominational value “500” in international numerals below the Lion Capitol. REVERSE: The face of coin shall bear the face of Lion in the centre and overlapping outline maps of India and South Africa over periphery shall bear the inscription “3RD INDIA - AFRICA FORUM SUMMIT” in English. The year’s figure “2015” shall be written below the portrait in international numerals.
 (ii) TEN RUPEES OBVERSE: the word “INDIA” in English, and it shall also bear the Rupee symbol “`” and denominational value “10” in international numerals below the Lion Capitol. REVERSE: The face of coin shall bear the face of Lion in the centre and overlapping outline maps of India and South Africa over periphery shall bear the inscription “3RD INDIA - AFRICA FORUM SUMMIT” in English. The year’s figure “2015” shall be written below the portrait in international numerals.

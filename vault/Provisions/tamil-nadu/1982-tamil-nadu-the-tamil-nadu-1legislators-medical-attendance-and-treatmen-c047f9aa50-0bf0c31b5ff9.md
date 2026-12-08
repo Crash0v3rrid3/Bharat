@@ -47,10 +47,6 @@ Provided that the former Members referred to in this sub-rule shall be entitled 
 Provided further that the medical concessions conferred under this rule shall be extended to the members of the family of the person referred to in this rule.
 Provided also that in the event of death of the member of the Legislative Assembly or the Council or former member of Legislative Assembly or the Council, the medical concession conferred under this rule shall also be extended to the members of the family of such member or the former member; 3-A. Death of former Member:—In the event of the death of the former Member after the commencement of the fi nancial year, the proportionate amount of medical allowance for the period the former Member lives in the fi nancial year due till the date of his death shall be paid to his legal heirs.
 
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1964-tamil-nadu-the-tamil-nadu-legislative-assembly-medical-attendance-and-68fd788991-2d5432fbc49a#Provision 4]]
-
 ## Provision 4
 
 4. Claim and payment of medical allowance:—Medical allowance shall be claimed by the Authorised Offi cer in forms A and B appended to these rules in the month of March of every fi nancial year, without any claim being preferred by the former Members and credited to the Accounts of the former Members in the Bank by means of a Crossed Account Payee cheque. The Bank shall furnish a receipt for the amount received.

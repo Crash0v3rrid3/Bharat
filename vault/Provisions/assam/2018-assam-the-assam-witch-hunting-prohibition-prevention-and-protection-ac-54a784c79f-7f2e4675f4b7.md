@@ -57,10 +57,6 @@ HE ASSAM GAZETTE, EXTRAORDINARY, JUNE, the offender from legal punishment, or wi
 
 13. Punishment for Central attempt to Act 45 of commit offences 1860.—Whoever attempts to commit any offence under this Act and does any act towards such commission shall be punishable as per the provisions of section 511 of the Indian Penal Code, 1860,
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 14
 
 14. Punishment for abetment of offence.—(1) Whoever abets any offence under this Act, shall be punished with the same punishment provided for that offence under the relevant provisions of this Act.
@@ -75,10 +71,6 @@ HE ASSAM GAZETTE, EXTRAORDINARY, JUNE, the offender from legal punishment, or wi
 ## Provision 18
 
 18. Punishment for non-payment of fine Act No. of186C.—An offender, wilfully or otherwise, failing to pay the fine Ordered by the Court, shall be liable to undergo imprisonment as provided under section 64 of the Indian Penal Code, 1860
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 19
 

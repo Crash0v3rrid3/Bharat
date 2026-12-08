@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) in the paragraph relating to the territories of the State of Uttar Pradesh, after the words, brackets and figures “clause (a) of sub-section (1) of section 3 of the Bihar and Uttar Pradesh (Alteration of Boundaries) Act, 1968 (24 of 1968), the following shall be inserted, namely:— “and the territories specified in section 3 of the Uttar Pradesh Reorganisation Act, 2000”;
 (b) after entry 26, the following entry shall be inserted, namely:— “27. Uttaranchal: The territories specified in section 3 of the Uttar Pradesh Reorganisation Act, 2000.”.
 
-**Citation candidates**
-
-- [[Provisions/central/1968-the-bihar-and-uttar-pradesh-alteration-of-boundaries-act-85b5edb5bd-f0680c8aa613#Provision 3]]
-
 ## Provision 6
 
 6. Saving powers of State Governments.—Nothing in the foregoing provisions of this Part shall be deemed to affect the power of the Government of Uttar Pradesh or Uttaranchal to alter, after the appointed day, the name, area or boundaries of any district or other territorial division in the State.
@@ -297,10 +293,6 @@ Provided that till such orders are issued, the liabilities on account of Public 
 (5) Where a sinking fund or a depreciation fund is maintained by the existing State of Uttar Pradesh for repayment of any loan raised by it, the securities held in respect of investments made from that fund shall be divided between the successor States of Uttar Pradesh and Uttaranchal in the same proportion in which the total public debt is divided between the two States under this section.
 (6) In this section, the expression “Government security” means a security created and issued by a State Government for the purpose of raising a public loan and having any of the forms specified in, or prescribed under, clause (2) of section 2 of the Public Debt Act, 1944 (18 of 1944).
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-
 ## Provision 50
 
 50. Floating Debt.—The liability of the State of Uttar Pradesh in respect of any floating loan to provide short-term finance to any commercial undertaking shall be the liability of the State in whose territories the undertaking is located.
@@ -418,10 +410,6 @@ Provided that the Central Government may, after consultation with the successor 
 (2) No tolls, entrance fees or other charges of a like nature shall be levied after the appointed day in respect of any transport vehicle for its operations in any of the successor States under any such permit, if such vehicle was, immediately before that day, exempt from the payment of any such toll, entrance fees or other charges for its operations in the transferred territory:
 Provided that the Central Government may, after consultation with the State Government or Governments concerned, authorise the levy of any such toll, entrance fees or other charges, as the case may be:
 Provided further that the provisions of this sub-section shall not be applicable where any such tolls, entrance fees or other charges of a like nature is leviable for the use of any road or bridge which is constructed or developed for commercial purpose by the State Government, an undertaking of the State Government, a joint undertaking in which the State Government is a shareholder or a private sector.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 89]]
 
 ## Provision 69
 
@@ -562,10 +550,6 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 ## Provision 85
 
 85. Amendment of section 15 of Act 37 of 1956.—On and from the appointed day, in section 15 of the States Reorganisation Act, 1956, in clause (b), for the words “Uttar Pradesh and Madhya Pradesh”, the words “Uttar Pradesh, Uttaranchal and Madhya Pradesh” shall be substituted.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 86
 

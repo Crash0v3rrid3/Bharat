@@ -11,6 +11,26 @@ Original: [[Statutes/central/2017-the-coinage-issue-of-commemorative-coins-on-th
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Coinage (Issue of Commemorative coins on the occasion of 150th Birth Anniversary of Shrimad Rajchandra) Rules, 2017.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Denomination of coins.- The coins of the following denominations shall also be coined at the Mint for issue under the authority of the Central Government to commemorate the occasion of “150th BIRTH ANNIVERSARY OF SHRIMAD RAJCHANDRA”, namely:-
+(1) One Hundred Fifty Rupees; and
+(2) Ten Rupees.
+
+## Provision 3
+
+3. Dimension and composition of coins.- The coins of the denominations mentioned in rule 2 shall conform to the following dimensions and composition, namely:-Denomination Shape and outside Number of Metal Composition of the coin diameter Serrations
+(1) (2) (3) (4) One Hundred Fifty Rupees Circular 200 Quaternary Alloy 44 millimeter Silver - 50 per cent Copper - 40 per cent Nickel - 05 per cent Zinc - 05 per cent Outer Ring Ten Rupees Circular (Aluminium Bronze) 27 millimeter Nil Copper - 92 per cent (Bi- metallic) Aluminium - 06 per cent Nickel - 02 per cent Center Piece (Cupro Nickel) Copper – 75 per cent Nickel – 25 per cent
+
+## Provision 4
+
+4. Design.- The design of the coins shall be as specified in the First Schedule to these Rules.
+
 ## Provision 5
 
 5. Standard weight and remedy allowed.– The standard weight of the coins of the following denominations, coined to commemorate the occasion of “150th Birth Anniversary of Shrimad Rajchandra” and the remedy allowed in making of such coins shall be as specified in the Second Schedule to these rules. The First Schedule (See Rule 4)

@@ -63,7 +63,7 @@ REQUIREMENT AS TO PERMIT
 
 **Citation candidates**
 
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
+- [[Provisions/additional/legislation-act/central/8bcf22e1f3e41493-37a9ba3fcf49#Provision 2]]
 
 ## Provision 4
 

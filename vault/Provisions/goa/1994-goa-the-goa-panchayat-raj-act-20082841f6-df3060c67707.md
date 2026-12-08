@@ -54,10 +54,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (21) “Zilla Panchayat” means a Zilla Panchayat established under this Act.
 CHAPTER II Gram Sabha – Constitution of Panchayats
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 2]]
-
 ## Provision 3
 
 3. Declaration of Panchayat areas and establishment of Panchayats.— (1) After making such inquiry as may be necessary, the Government may, by notification, declare a local area, comprising of a village or a group of villages or any part or parts thereof, or a combination of any two or more of them to be a Panchayat area for the purposes of this Act and also specify its headquarters.
@@ -263,10 +259,6 @@ Explanation:— In this clause, the expression “vehicle” means any vehicle u
 (vii) the holding of any meeting at which intoxicating liquors are served;
 (viii) the issuing of any circular, placard or poster having reference to the election which does not bear the name and address of the printer and publisher thereof;
 (ix) any other practice which the Government may by rule specify to be a corrupt practice.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
 
 ## Provision 24
 
@@ -1730,10 +1722,6 @@ Provided further that nothing in this section shall apply to any person who, wit
 (2) If any person to whom any notice is given under sub-section (1), tenders the amount to the plaintiff before the suit is instituted and if the plaintiff does not recover in any such action more than the amount so tendered, he shall not recover any costs incurred after such tender and the defendant shall be entitled to costs as from the date of tender.
 (3) When the defendant in any suit is a member, Officer or servant of such Panchayat, or Zilla Panchayat or any person acting under its direction, the Secretary or Chief Executive Officer, as the case may be, shall determine whether defence shall be undertaken by such Panchayat or Zilla Panchayat and be paid for out of its fund.
 (4) Nothing in this section shall be deemed to apply to any suit instituted under section 38 of the Specific Relief Act, 1963 (Central Act 47 of 1963).
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
 
 ## Provision 222
 

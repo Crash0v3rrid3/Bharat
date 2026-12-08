@@ -69,10 +69,6 @@ FUNCTIONS OF THE COMMISSION function 1 s 0,. na (1 m ) ely T: h - e Commission s
 CHAPTER-IV
 FINANCE, ACCOUNTS AND AUDIT . 11. (l) Th~ G~vernment shall, after due appropriation made by Legislature by law m this behalf, pay to the Commission by way of grants or budgetary sup~ort out of consolidated funds of the State for being utilized for the purposes of this Act. . (2) The ~ommission may spend such sums as it thinks fit for performing the functions under this Act, and such sums shall be treated as HARYANA GOVT. GAZ. (EXTRA.), OCT. 15, 20 12 271 (ASVN. 23, 1934 SAKA) expenditure payable out of the grants or budgetary support referred to in sub section ( 1). A
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 3]]
-
 ## Provision 12
 
 12. counts and dit.—(I) The Commission shall maintain proper accounts and other a relevant records and prepare an annual statement of accounts in such form as may be prescribed by the Government.

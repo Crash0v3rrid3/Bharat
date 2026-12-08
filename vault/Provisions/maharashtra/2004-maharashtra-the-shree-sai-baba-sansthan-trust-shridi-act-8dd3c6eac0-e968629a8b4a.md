@@ -33,11 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (l) “Trust Fund” means the fund of the Sansthan Trust constituted under section 20;
 (m) words or expressions used in this Act, but not defined, shall have the meanings, respectively assigned to them in the Bombay Public Trusts Act, 1950 (Bom. XXIX of 1950).
 
-## Provision 3
-
-3. Reconstitution of Sansthan Trust and transfer to and vesting of properties in that Trust.— (1) On the appointed day, in place of the public trust registered under the Bombay Public Trusts Act, 1950 (Bom. XXIX of 1950), by the name of “Shirdi Sansthan of Shri Sai Baba” at Shirdi, District Ahmednagar (hereinafter referred to as “the erstwhile trust”), a trust by the name of “the Shree Sai Baba Sansthan Trust (Shirdi)”, shall be deemed to be re-constituted under this Act.
-(2) On the appointed day, all the properties, whether movable or immovable (including all assets, rights, liabilities and obligations) of the erstwhile trust shall, by virtue of this Act, stand transferred to and vested in, the Sansthan Trust and the Executive Officer shall, on behalf of the Committee, be entitled to their possession and management from that day.
-
 ## Provision 4
 
 4. Transfer of possession of properties to Sansthan Trust.— (1) The Board of Management of the erstwhile trust and every other person in possession of any immovable property of the erstwhile trust, which has vested under section 3 in the Sansthan Trust, shall hand over possession thereof, alongwith movable property thereon with a full inventory, to the Executive Officer on behalf of the Committee forthwith but in any case not later than one month or such longer period as may be allowed by the Committee, in writing.
@@ -213,10 +208,6 @@ Provided that, such person has attained eighteen years of the age and is devotee
 (3) All moneys and other valuable articles belonging to the Trust fund shall be deposited or kept only in the Nationalised Bank or Banks or be invested in “the public securities” as defined in clause
 (12) of section 2 of the Bombay Public Trusts Act, 1950 (Bom. XXIX of 1950).
 (4) The Trust Fund shall be operated by a member or an officer authorised by the Committee in such manner and subject to such conditions as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1950-gujarat-the-bombay-public-trusts-act-d5c3457ca8-db24ca80ce25#Provision 2]]
 
 ## Provision 21
 

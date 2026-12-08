@@ -41,11 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (r) “suspension of practice” means voluntary suspension of practice as an Advocate or suspension by the Bar Council for misconduct.
 CHAPTER II Constitution and management of Advocates Welfare Fund
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 17]]
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 3]]
-
 ## Provision 3
 
 3. Constitution of Fund.— (1) The Government shall constitute a fund called the Goa Advocates‘ Welfare Fund.
@@ -236,10 +231,6 @@ Provided further that nothing contained in this section shall apply to Governmen
 25. Cancellation of stamps.– Every stamp affixed to a Vakalatnama under sub-section
 (3) of section 22 shall be cancelled in the manner provided in section 30 of the Court-Fees Act, 1870 (Central Act 7 of 1870).
 CHAPTER VI Miscellaneous
-
-**Citation candidates**
-
-- [[Provisions/central/1870-the-court-fees-act-0178ceb8ee-8462d1cdf2a2#Provision 30]]
 
 ## Provision 26
 

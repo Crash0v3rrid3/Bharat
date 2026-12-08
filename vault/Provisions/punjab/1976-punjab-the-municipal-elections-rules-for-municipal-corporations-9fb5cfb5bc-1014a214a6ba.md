@@ -39,6 +39,9 @@ SCHEDULE~l Number ot' seats Seats reserved for Seat number. reserved for Remarks
 
 4. --.._.——__, H (" ‘ E'l'cILfliuu I'-.ImI't-1'E‘I'\'—.CIU:UII I fith.E.1e'¢":iirn . '.. -~ £; - _' '-. 2' ’ . - "A .a;,'r_'v - I: A1polngNo ‘ Ludhxam.513as " ' if.,_‘ Eben” 11:.erch for SChcduled 'M1‘81117E1uc11c5nm '- Czistcs. q: ..1 18111 E1EC11’311 At-DOE!“ No.53,Ju1arndhaf 1811) E1cg1io‘n 5; con reservcd a. -fo ,‘.
 1. 9111 Elec1ion i _g :9111 E18C110n 9_111.E1cctlon ss- 21111111511; .20111 Ebciion 59 Jalandh Elcc‘zioni
+
+## Provision 20
+
 20. 111 60 Ludhiana: 20111 1316611011" 'I ' I. I I,.- IE: 61 Amritsarf ‘ 2111121111,” ' ' ‘ -‘ ' 62 Jalanaharg'g ‘ 5.1.«1E1ccnou LUdhana ' Elgction ’ Amrxtsar _ _: 1. 22211;;,ElcCUmy : ' ‘ : I_.I Jala‘pdh'a,.: i.I '1':f.;221{c1f111‘cc11bn ~ ~ 66 LUdhiBlfvla‘fiE-r: I '; nd E1cc1‘iun A 67 Amfifsai'r‘. ‘ A. *.23rd Elucti1>n 613111135111}? I 13111111011 20rd 69 '.-Lud_1_1i'aflnr.,_ 3 12m ’Electidn thEILCH'm' th EILCLIOH OIthE!chtinIn I:'lI.-1§c(0n tIn.EIg_c.Itjon }! Y’“:’ } E'Iccl Election Eluclim) EIcc-th‘n '1‘chan rlectm I 261hicffl'lcé-i-iofi:I 7237,1113}: Jeri-ms-2.:.—7.”?fhifijicai6it;. $8th Eneeiia‘gi 29‘er{Erid’iou g;slaw-1.5311? 239:3;5‘133‘5 ” fifle’c‘u'csu ig-n-sz;¥'1>;0'5-.~3‘ s:.- Eilactfijo‘uiii " 7524,1111. 131993110512 dhus b‘ccn rcs'1’vcdIor‘ Jalandhur ' 'gchudulcd Castes! Ludhxaaa Amritsar "3' '-Jalandhar' No_. Atpoint .I261j11'LIoc1mn: .~:;_;\,‘74rd:,c11assve‘_s‘_, ~. 1271 Elccuon vm‘ .\t point No..93Ludhiana I has bgm “served 19Woman. » ”-é‘i 3 ii ' L ' v'm. 3i" ,.....m.m,...nw» % ’ / -m'vv-—'wr -.-—v--n—-W'!‘"" —‘1—V'-‘rvv~l v .«ha—u..."~—_..'J"' “mum-li’z, MA '-.1;921s SEhI-elcctioh 1f251h1e1e N. _K.A .IP1inQipa1 Secretarty-LR(P)-—Govt. , MM»? - A " PUNJAB GOVT GAZ. (EXTRAW) JULY 20,2007 239 (ASADHA 29 1929 SAKA)
 GOVERNMENT OF PUNJAB
 DEPARTMENT

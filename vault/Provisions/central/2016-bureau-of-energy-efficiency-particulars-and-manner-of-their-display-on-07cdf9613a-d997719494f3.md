@@ -11,16 +11,44 @@ Original: [[Statutes/central/2016-bureau-of-energy-efficiency-particulars-and-ma
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
+## Provision 1I
 
-1. aErw - W M TT 414 / #1341' W' ttigt Ivr a3rvF al-7/ q(cid:9) Ai 191h 1 47 44 (cid:9) (cid:9) 12 THE GAZE I It OF INDIA. EXTRAORDINARY PART III—SEC. 4 w. #. 1113T IT #1"4 Tru s Tug thfd# ligr f2u4114 WM/ 4 1M.I T 41,1 TT T-f lircff 7ZT( (cid:9) nor trqn W• snl TT m--f 97-d- 7=ITT Trioi itt#Tr /USW 41-7EK ft.(cid:9) 1. 5. / IT n Ifdd FIT54 4) tot (f (cid:9).at. zTT 7I1(cid:9) cr (4. #1) (44 41.1 44) m-Af (#. ft.) (4 WT. 4. / at Tnd TrreT) OGBT PR Tftell CLIBT RR
-2. *WW 5ft .3,41-14, ATV n'i M / diigiCii, /WIT. Wr9TIT iff -C9. TT 971/#%41. BIZ c14Ci tti~•1 TT MBA ,I Tr t'irti. PH.1 tr arf T-Af TiErd(ft. af. t srft qtf) .101 ft am%
-3. TK-T (cid:9) zIrl 'T (-1411q Tik IM1 ceps 171'1:117T (cid:9) *3(cid:9) s1<.1 TT •I TV, q)*E4 7R1r171T 7RIT tl :TfirIFP Annual Energy Model No. I Year: ABC / E00( Consumption (kWhrfear) Equipment Type: CRT/ LCD I LED I Plasma Pi Screen Size(cid:9):Centimetre )0-E E 88* 'Under test Conditions when tested m a A c c c tu o a r l d e a n n e c rg e y w c i o th n s r u e m le p v t a io n n t s w t i a t n d d e a p r e d n s d (cid:9) U.1 8 POWER SAVINGS GUIDE label Paed: on how the equipment is used.(cid:9) m 11 trW,t,:4)Gael tiFT *13. itGT 1TZiT t(cid:9) Vffr2dlfdwtig((cid:9) (cid:9) *. GT3-3fd.u 7TUTtI 4.,14(1(cid:9).11o1*(cid:9) I h1UWIT0.0 (cid:9) *t(cid:9) (z ETfk(r, s.i(cid:9) 4t1- ti 7Tkaiv.l 41(1 11,711(cid:9) pRtrr (cid:9) ifITAT (cid:9) CII TRIRTT (cid:9) qTR (cid:9) trlaTR (cid:9) *f ‘3.41 Az* (cid:9) (th-4 9-rr) tb-4 ft (cid:9).‹. (cid:9)
-SITIT III ti 7 37 (-4 n44-I (2) .17-4f < ial.0it r.-R-r T4- wk 40- divit.ti(q,",c w. aff-d-za- 4. Az- arwtirrT' vr 91-rr airr si'it,bt t IRIT Pfaff zrr 3-4f w-dr 3r-A- f4rfr*(cid:9) 1 /4. arwt- 42 (44 eq.4, r -d-r, ftt(cid:9) fl Tfrika. TIM '''V ff armor II(cid:9),a 9-4 *T., Trw, rb1-9. -., Rrr,,sivi,77- arl-r-,-i(s-qi it1r(cid:9) t zrt t twr 4., f-49-, =f-fr 0 zrt ally 114;lq,i ifild.) t A
-(1) (2) (3) (4) (5) (6) (7) ki VRIft (St fi(cid:9),,.. ART arr-d-<ff tw TI Tim (i(cid:9) 4i k VIZ (.6-k)I1 5(cid:9) i„ kffo.rTzr (0,11(-)(cid:9) a et. tiogowt ti(cid:9) cii(cid:9) (AP): 011.1‘9.) 4 srp:r (7111- 1:1104:)itsrrFrft 31.07,9 t-trfr tr TT7r*Wtk zrt(cid:9) qot 3rfasiftl-
-(8) (9) (10) (11) srATfddle qi* q (. C,:k (cid:9) q qt*fik r- V(cid:9) q art (Tr4(cid:9) 4iiz Trw fe, R I ' mqiu, 47(cid:9).4011 e TR -A- itidTVE4 ( trIknrift tioqq it ( t) Ttigrr *fk srlur Btuttzr: (II (to *fkrr, srmr 4-e4zr It**;qPq 0 ITIr(cid:9). tft,(cid:9) 11'-4:
-(12) (13) (14) ( ) HIV 1414,44 7 TT - q (7) (cid:9), rgitri Trrr(cid:9) < Tr eitt 01.0 arp-r*wrft Tr4- 441-Tri-ir Trk Thlizirr Or- Tfim-41.-19- *ft, I:N*77744l ri(cid:9) a TT TIT zrq w{71d- f(cid:9)d,q Art O
 1I. 4qPif.41.1 /arprEnTT4*?.-(cid:9) T(') rota: w-Af cicii akt- (IR (cid:9) t c f WC # - Rf.*t (cid:9) akttn) (cid:9) avi, 20161 (cid:9) WITIft izr( kiff (cid:9) TitEr 4-49.91Trktrosgli*f4R du(cid:9) . 11Vr «.1 zrr tr r tk-rr R-14 * 34-4r 4,01 Tr ter, txrk tiRcli 4 4.1tGilt Trk (cid:9) Twed,411doi Tr* fafaNSai (cid:9) 604 Erdi (cid:9) t ("T(cid:9) rrr 7-fislcxSa fr fdflf"Ni) fdPq(cid:9) 14 2016 4 (cid:9) urr zry-rr fdP11,e. 4.Fr 241idn.i yr (cid:9) Ci(cid:9) ft q f aidci.t,1(cid:9) Qt.14 (cid:9) 4 s`44-41-RR" if 7-NM (cid:9) 1., Trzff argar (ditqinqxii*T wrrr (cid:9) tr-dr) arrtrr-d PA! Trzrr W.3711. TONT (cid:9) nillve (cid:9) did(cid:9) R,d siv.a.to (cid:9) *44tr it.0 *39449*ARC (cid:9) P *1411No 1.44.11 Trzrr PTT) tim . mR(cid:9) *4-4u 4 krtt cta(cid:9) i ( r-r, + Racf.i(cid:9) *19-fraTur *at1-- R) ft OW (cid:9) t
+
+## Provision 3
+
+3. Particulars to be displayed on label.- (1) On every colour television, the following particulars shall be displayed on its label, namely:-
+(a) the logo of the Bureau of Energy Efficiency;
+(b) name of manufacturer or importer and brand;
+(c) screen size in centimeter;
+(d) model number and year of manufacturing or import;
+(e) equipment type; annual electricity consumption in kWh per year;
+(g) star level;
+(h) label period; and
+(i) unique series code. (cid:9) NM III —mss 4 %Itill 7T +.1,3144: 3iAlrlrZsl(cid:9) I9
+(2) The design, colour, size and content of label shall be as specified in the Schedule annexed to these regulations.
+
+## Provision 6
+
+6. Permission for display of label.-(1) No star label shall be affixed on a colour television without obtaining the prior permission of the Bureau.
+(2) For the purpose of obtaining permission of the Bureau under sub-regulation (1), an application shall be made in Form-I and in electronic form:
+Provided that separate application shall be made for each model of colour television.
+(3) Every application under sub-regulation (2) shall be accompanied by —
+(a) an application fee of two thousand rupees, payable by demand draft in favour of Bureau of Energy Efficiency. New Delhi or by any acceptable electronic mode of payment;
+(c) a label security fee of one lakh rupees, payable by demand draft in favour of the Bureau of Energy Efficiency, New Delhi; or by any acceptable electronic mode of payment:
+Provided that in case of small scale industry, label security fee shall be only twenty-five thousand rupees; and
+(c) documents specified in Form 1.
+
+## Provision 7
+
+7. Grant of permission.-(1) On receipt of an application under regulation 6 and after being satisfied that all requirements therein are complied with, the Bureau may, within a period of one month from the date of such receipt, grant, subject to such terms and conditions as/are specified in regulation 8, permission for affixing label on colour television in Form II or in electronic form.
+(2) The Bureau shall maintain a register in Form HI and enter the name of the permittee therein.
+(3) The permission so granted under sub-regulation (1) shall be valid for such period till which the star level specified by the energy consumption standard as notified by the Central Government under clause (a) of section 14 is in force.
+(4) An application for renewal of permission shall be made by the permittee from six months but not later than three months before its expiry and shall be accompanied by a fee of one thousand rupees payable in the form of demand draft or electronic mode in favour of the Bureau of Energy Efficiency, New Delhi.
+(5) No application shall be renewed after expiry of validity period, in which case the permittee shall make a fresh application. (cid:9)
+(6) On receipt of application for renewal under sub-regulation (4) and after being satisfied that all requirements are complied with, the Bureau may, within a period of one month from the date of such receipt, renew permission in Form H.
+(7) The permittee who seeks permission for continuance to affix label on the existing model of the colour television from the date from which the revised star level comes into force, shall submit only a declaration in Form IV.
+(8) The permittee shall seek permission to affix label afresh, if new model of the colour television is planned to be launched to synchronize with the revised star level and application for such permission may be made six months in advance of coming into force of the revised star level.
 
 ## Provision 8
 
@@ -33,10 +61,13 @@ SITIT III ti 7 37 (-4 n44-I (2) .17-4f < ial.0it r.-R-r T4- wk 40- divit.ti(q,",
 (f) the permittee shall furnish to the Bureau a statement containing details of production of labelled equipment and the accrued labeling fee due for each quarter within the following month of the close of each quarter of the financial year;
 (g) the permittee shall furnish to the Bureau an updated list of authorised distributors, dealers, retailers, sellers appointed to sell their labelled products by 30th day of April of each year;
 (h) the permittee, trader and seller shall comply with such other terms and conditions which the Bureau may specify including those contained in the Bureau's Manual on Standard and Labelling.
-9. Label fee.-(l) Every permiuee shall pay to the Bureau a label fee of ten rupees for each label affixed on the colour television.
-(2)(cid:9) The label fee specified under sub-regulation (1) shall be paid annually within one month from the date of closure of each financial year:
-Provided that on failure to pay the label fee within the period so specified, the Bureau may recover the amount due with interest thereon at ten per cent. per annum from the label security deposit made under clause (b) of sub-regulation (3) of regulation 6 and if complete labeling fees are not recovered within one year of the last date of submission, the Bureau may cancel all labels granted to the permittee and publish the name of the permittee in the newspapers as a defaulter.
+
+## Provision 10
+
 10. Refund of label security deposit.- Subject to the provisions of sub-regulation (2) of regulation 9, a permittee shall be entitled to a refund of the label security fee, on ceasing to manufacture colour television.
+
+## Provision 11
+
 11. Verification by Bureau.- (1) The Bureau or its designated agency may, either sun mntu, or on a complaint received by it, carry out verification to ensure that the colour television conforms to the star level and other particulars displayed on its label and that it complies with the other terms and conditions of permission.
 (2) For the purpose of verification, samples shall be picked up at random by Bureau or its designated agency from the manufacturing facility, warehouse or the retail oulet as it deems fit.
 (3) Where, upon a complaint received under sub-regulation (1), the Bureau is required to carry out verification by challenge testing the colour television in an independent laboratory duly accredited by National Accreditation Board for Testing and Calibration Laboratories, a notice shall be issued to the permittee for carrying out such testing and the complainant shall be culled upon to deposit, such expenses relating to testing, transportation and other incidental expenses with the Bureau, within such time, as may be determined by Bureau, and if the sample drawn under challenge 1:111t 111—fig 4(cid:9) 111T8 WI' ovum I: HINIM 21 testing fails, all expenses towards the cost of sample, transportation of sample and the testing charges shall be reimbursed by the permittee to the Bureau and the Bureau shall refund the aforesaid expenses to the complainant; and where the equipment passes the challenge test, then the expenses deposited by the complainant shall stand forfeited.

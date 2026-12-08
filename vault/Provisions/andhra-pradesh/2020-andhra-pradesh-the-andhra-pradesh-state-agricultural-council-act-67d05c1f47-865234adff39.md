@@ -167,10 +167,6 @@ PRACTITIONERS REGISTER
 (d) to publish the Register in the Andhra Pradesh Gazette in such manner as may be prescribed.
 (4) Such Register shall be deemed to be a public document within the meaning of section 74 of the Indian Evidence Act, 1872 (Central Act No.1 of 1872).
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 74]]
-
 ## Provision 25
 
 25. Preparation of the first register – (1) For the purposes of preparing the first Andhra Pradesh State Agricultural/Horticultural Practitioners Register, the Government shall, by notification, constitute a Registration Committee consisting of three persons holding Agricultural/Horticultural qualification and also appoint a person holding Agricultural/Horticultural qualification who shall act as Secretary of the Committee.
@@ -262,10 +258,6 @@ MISCELLANEOUS
 Provided that no such order shall be made after the expiry of a period of two years from the date of commencement of this Act.
 43. Power of Government to give directions - The Government may, from time to time, issue such directions not inconsistent with the provisions of this Act, to the Council as it may deem fit for giving effect to the provisions of this Act and the Council shall comply with such directions.
 44. Officers to be public servants - The members of the Council and other officers and employees appointed under this Act shall be deemed to be the public servants within the meaning of section 21 of the Indian Penal Code,1860 (Central Act No.45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 45
 

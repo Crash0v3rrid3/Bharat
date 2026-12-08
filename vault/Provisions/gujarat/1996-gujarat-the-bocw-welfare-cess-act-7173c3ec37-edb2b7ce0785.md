@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) “prescribed” means prescribed by rules made under this Act;
 (d) words and expressions used herein but not defined and defined in the Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996 (27 of 1996) shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-building-and-other-construction-workers-regulation-of-employment-a-2752dd29a9-a9d4dfc05117#Provision 18]]
-
 ## Provision 3
 
 3. Levy and collection of cess.—(1) There shall be levied and collected a cess for the purposes of the Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996 (27 of 1996), at such rate not exceeding two per cent. but not less than one per cent. of the cost of construction incurred by an employer, as the Central Government may, by notification in the Official Gazette, from time to time specify.

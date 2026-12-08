@@ -11,6 +11,20 @@ Original: [[Statutes/central/1981-the-gujarat-essential-services-maintenance-act
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 7
+
+7. Section 4,5 or 6 in addition +o disap action. - Tee GusArar Essentiar Servioss Matsrmxaxo Aon, 1972. Amented by Guj. 34 of 1980.
+An Act to provide for the maintenance of certain essential services and the normal life of the community, ’ It is hereby enacted in the Twenty-third Year of tho Republic of India a follows:— Act, 1) (I 7 ) 2. A Short title,
+(2) It extends to the whole of the Stat e of Gujarat.” SRL Ey e S x o t m e i n i t e ng a s n s d
+(3) It shall come into forco:at once. - (a) essential service” means,—
+(9) all employment under the State Government (including all officers and servantsof the State Legislature Secretariat and of the High Court);
+(6) any other employment or class of employment connected with matters ment or class of employment would prejudicially affect the: maintenance of any public utility service, the public safety or the maintenance of
+(b) “strike” moans the cossation of work by a body of persons employad in any essential s0Tvie acting in combination or a concerted refusal or a havo bean so employed to continue to work or te accept employment, and includes— Cat ‘ H- -2 Gujarat Tssential Services Maintenance Act, 1972 1972:Guj. 23
+(1) shall De laid bofore the State Logislature immodiately aftorit is made if itis in sossion, and on the first day of tho commencement of tho nox sossion of of forty days from the dato of its boing so laid or from tho Eats Ss State Legislaturo.
+(2) An Order mad under sub-section (Z) shall be published in such manner of the porsons affected by the Order.
+(3) An ‘Order made under sub-section (7) shall be in force for six months only, but the State Government may, by & like Order, extend it for any period necessary or expediont so to do.:
+(b) any strike declared or commonced, whothor before or after the issue -of the Order, by persons employed in any such sorvico shall be illegal.
+
 ## Provision 4
 
 4. Penalty for illegal strikes.—Any person who commences a strike which is illogal under this Act or or with fine which may oxtend to two hundred rupees, or with both.

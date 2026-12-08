@@ -285,7 +285,13 @@ PREPARATION OF PLATING MEDIUM AND POURING Same as 2.3.3, 2.3.4, 2.3.5 & 2.3.6 of
 4. 2. Colony counting aids: Same as 4.2 of 1 A of part B of schedule-II Counting Counting the tubes or plates which have turned blue in colour after inoculation and ascertain the presence of pellicles in undisturbed medium. To determine usual contamination on the same examine doubtful objects carefully. Count all plates/ tubes which have turned blue and consider them for the purpose of calculation. Count such type of tubes/ plates and tally this count with MPN table Annexure-E to get the number of cells per gram of the carrier. MPN table value x Dilution level Azospirillum Count/g of carrier = Dry mass of product
 1. D. MEDTHOD OF ANALYSIS OF PHOSPHATE SOLUBLISING BACTERIAL
 BIO-FERTILISER
+
+## Provision 1
+
 1. Apparatus. - same as 1 A of Part B of schedule-I
+
+## Provision 2
+
 2. Reagents. - 2.1. Medium Use a plating medium of the following composition: Glucose 10.0 g Tri-calcium phosphate 5.0 g Ammonium sulphate 0.5 g Magnesium sulphate 0.1 g Sodium Chloride 0.2 g Yeast extract 0.5 g Manganese sulphate Trace Ferrous sulphate Trace Distilled water 1000 ml Agar 15.0 g PH adjusted to 7 +/- 0.2
 2. 2. Sterilising & preparation procedure for plates: Same as 2.3.1 and 2.3.2 of 1 A of Part B of schedule-II preparation of plating medium and pouring: Same as 2.3.3, 2.3.4, 2.3.5 & 2.3.6 of 1 A of part B of schedule-II.
 3. PREPARATION OF SERIAL DILUTION FOR PLATE COUNTS: Same as 1 B of part B of schedule-II

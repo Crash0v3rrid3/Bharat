@@ -73,6 +73,5 @@ Provided that, no such order shall be made after the expiry of a period of two y
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 2]]
-- [[Statutes/meghalaya/2005-meghalaya-the-meghalaya-value-added-tax-act-103f130066-16f15b5c5e65]]
+- [[Additional Documents/act/state-meghalaya/907fe491117d1beb-47ee21330452]]
 

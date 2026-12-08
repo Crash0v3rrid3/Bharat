@@ -11,6 +11,15 @@ Original: [[Statutes/mizoram/2013-mizoram-the-mizoram-fire-service-act-30e3e35ec
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 6
+
+6. Appointment of members of the Force: The Director or such other officer of the force as the State Government may authorize in this behalf shall appoint members of the force in accordance with the rules made under this Act. - 3 - Ex-220/2013
+7. Issue of Certificate to member of the Force:
+(1) Every person shall, on appointment to the force, receive a certificate in the prescribed form under the seal of the Director or an officer authorized in this behalf by the State Government, and thereupon such person shall have the powers, functions and privileges of a member of the force under this Act.
+(2) The Certificate referred to in sub-section (1) shall cease to have effect when the person named therein ceases for any reason to be a member of the force, and on his ceasing to be such member, he shall forthwith surrender the certificate to any officer empowered to receive the same.
+(3) During any term of suspension, the powers, functions, and privileges vested in any member of the force shall be in abeyance, but such member shall continue to be subject to the same discipline and penalties as he would have been if he had not been suspended.
+8. Auxiliary Fire Force: Whenever the State Government feels that it is necessary to augment the force, it may raise an auxiliary force by enrolment of volunteers for such areas and on such terms and conditions as it may deem fit.
+
 ## Provision 9
 
 9. Power of State Government to make orders: The State Government may from time to time make such general or special orders as it may deem fit –
@@ -80,6 +89,9 @@ PENALTIES
 24. False Report: Any person who knowingly gives or causes to be given a false report of the out-break of a fire to any person authorized to receive such report by means of a statement, message or otherwise shall be punished with imprisonment for three months or with fine not exceeding five thousand rupees or with both.
 CHAPTER – 5
 GENERAL AND MISCELLANEOUS
+
+## Provision 25
+
 25. Training Centres: The State Government may establish and maintain one or more training centres in the state for providing courses of instruction in the prevention and extinguishment of fire and may close down or re-establish any such centre. - 7 - Ex-220/2013
 26. Bar to other employment: No member of the force shall engage in any employment or office whatsoever other than his duties under this Act unless expressly permitted to do so by the Director.
 27. Transfer to other area: The Director or any officer authorized by the State Government in this behalf may, on the occasion of a fire or other emergency in any neighbouring area in which this Act is not in force, order the dispatch of the members of the force with necessary appliances and equipments to carry on fire fighting operations in such neighbouring area and thereupon all the provisions of this Act and the rules made thereunder shall apply to such area, during the period of fire or emergency or during such period as the Director may specify.

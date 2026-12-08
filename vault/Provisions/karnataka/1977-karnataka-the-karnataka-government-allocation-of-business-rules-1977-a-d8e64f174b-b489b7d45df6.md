@@ -401,11 +401,6 @@ DEPARTMENT A. Area Development Programme
 5. Drought Prone Area Programme.
 6. Bilateral Scheme for Area Development.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 58]]
-- [[Statutes/maharashtra/1976-maharashtra-the-urban-land-ceiling-and-regulation-act-dc2eaab763-df8a0edf0ee0]]
-
 ## Provision 1
 
 1. Certified Schools, after –care associations, Juvenile Delinquency, Probation of Offenders etc.,

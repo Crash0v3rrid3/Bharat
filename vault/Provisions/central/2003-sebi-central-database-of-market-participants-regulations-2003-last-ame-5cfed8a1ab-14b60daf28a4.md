@@ -67,7 +67,7 @@ REQUIREMENT OF OBTAINING UNIQUE IDENTIFICATION NUMBERS Unique Identification Num
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
+- [[Provisions/additional/rules/central/cd3f81bf51d946ac-e998b0a04182#Provision 2]]
 
 ## Provision 4
 

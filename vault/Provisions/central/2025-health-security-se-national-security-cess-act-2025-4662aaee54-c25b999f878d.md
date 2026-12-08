@@ -45,11 +45,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 TAXABLE PERSON
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 129]]
-- [[Provisions/central/1963-the-central-boards-of-revenue-act-59925f5f02-b8633d1020e9#Provision 3]]
-
 ## Provision 3
 
 3. Taxable person.—(1) For the purposes of this Act, “taxable person” means any person who owns, possesses, operates, manages, or is otherwise in control of the machine or undertakes any process by which specified goods are manufactured or produced, whether directly or through job-workers, employees, hired labour, or through any other person acting on his behalf under any arrangement.
@@ -162,12 +157,6 @@ AUDIT AND ASSESSMENT
 (d) cost audit report, if any, under section 148 of the Companies Act, 2013;
 (e) the income-tax audit report, if any, under section 44AB of the Income-tax Act, 1961; and
 (f) any other relevant record, for the scrutiny by such officer or audit party, within a period not exceeding fifteen working days from the day when such demand is made, or such further period as may be allowed by the said officer or the audit party.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 267]]
 
 ## Provision 15
 
@@ -352,10 +341,6 @@ REVISION AND APPEALS
 (6) The Appellate Tribunal shall send a copy of every order passed under this section to the proper officer and the other party to the appeal.
 (7) The provisions of sub-sections (1), (2), (5) and (6) of section 129C of the Customs Act, 1962, shall apply to the Appellate Tribunal in the discharge of its functions under this Act as they apply to it in the discharge of its functions under the Customs Act, 1962.
 (8) The President or any other member of the Appellate Tribunal authorised in this behalf by the President may, sitting singly, dispose of any case which has been allotted to the Bench of which he is a member, where the amount of cess or fine or penalty involved, does not exceed fifty lakh rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 129C]]
 
 ## Provision 31
 

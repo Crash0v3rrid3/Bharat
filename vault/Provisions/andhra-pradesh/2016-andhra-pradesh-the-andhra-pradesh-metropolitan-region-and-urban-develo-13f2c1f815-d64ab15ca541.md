@@ -848,10 +848,6 @@ DEVELOPMENT FEE AND CHARGES
 (4) The Metropolitan Commissioner / Vice-Chairperson may allow the development charges to be remitted in phase-wise manner in case of phase-wise development, subject to the payment of the development charges as per the prevailing rates as on the date of release of phase wise permission.
 (5) The development charges including the penal interest for the delayed payment up to the date of realization shall be collected from such person or his successor-in-interest in such land and/or building as arrears of land revenue. For calculating the penal interest, such interest rates as being levied by the State Bank of India shall be adopted.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 50]]
-
 ## Provision 102
 
 102. Levy of user charges –

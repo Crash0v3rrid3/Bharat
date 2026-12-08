@@ -110,15 +110,6 @@ Provided that the rate of tax on packing materials or containers shall be the sa
 (2) Subject to such conditions as it may impose, the Government may, if it considers it necessary so to do in the public interest, by notification, specify a lower rate of tax than rate of tax specified under clauses (a) to (a') of sub-section (I).
 (3) Every notification made under sub-section (2) shall be laid, as soon as may he after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry ofthe session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or both Houses agree that the notification should not be made, the notification shall thereafter have effect only in such modified form or be of no effect, as the case may be, so, however, that, any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification.
 
-## Provision 5
-
-5. Determination oftaxable iumovs.—(1) For the purposes of this Regulation, taxable turnover means the turnover of a dealer during the tax period which remains after deducting therefrom-
-(a) thb turnover of sales not liable to tax under section 7; and
-(b) the turnover of sales of such goods which are exempt under section 6.
-(2) (a) In the case of turnover arising from the execution of a works contract, the taxable turnover means so much of turnover which represents the price and other charges in relation to goods in such works contract subject to such conditions as may be prescribed.
-(b) Wheretheamount ofpriceand other charges in relation tothe goods in such contract is not ascertainable from the terms and conditions of the contract, the amount of such price and other charges shall be calculated as the sale price stipulated in the contract as reduced by the prescribed percentage,
-Explanation.-For the removal of doubts, it is hereby declared that where an amount is paid or received prior to the date of commencement of this Regulation in respect of a sale or purchase occurring after the date of commencement of this Regulation, and the person calculates hisrturnover or turnover of purchases based on amounts paid and received, the amount shall be treated as forming part of the person's turnover or turnover of purchases in the tax period in which the sale or purchase occurs.
-
 ## Provision 6
 
 6. Sale ofccrtsin goods exempt from levy of lax:.—(1) The sale of goods specified in the First Schedule shall be exempt from tax:
@@ -374,10 +365,6 @@ Provided that where the Commissioner has reason to believe that tax was not paid
 (12) If, on assessment or reassessment, the provisional refund granted under sub-seetion (2) is found to be in excess, then the excess shall be recovered as if it is tax due from the dealer under this Regulation.
 (13) In a case the excess amount of tax has been refunded under sub-section (3), the interest shall be payable on such excess amount at the rate of two per cent. per month from the date ofgrant ofprovisional refund till the date ofassessment or reassessment, as the case' may be.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 39
 
 39. power to withhold refund in certain cases.—(1) Whereaperson is entitled to arefund and any proceeding under this Regulation is pending against him, or a notice under section 58 had been issued and assessment or re-assessment in pursuance of the notice is pending and the Commissioner is ofthe opinion that payment ofsuch refund is likelyto adversely affect the revenue and that it may not be possible to !e&gver the amount later, the Commissior~emr ay for reasons to be recorded in writing, eitheg~btaina security equal to the amount to be refunded to the person or withhold the refund till such time the proceeding or the assessment or re-assessment has been concluded or made.
@@ -485,17 +472,6 @@ Provided that where any such partner retires from the firm, he shall intimate th
 ## Provision 55
 
 55. Liability of guardians, bustee& etc.—Where the business in respect of which tax is payable under this Regulation is carried on by, or is in the charge of any guardian, trustee or agent of a minor or other incapacitated person on his behalf and for the benefit of such minor or other incapacitated person, the tax, interest or penalty shall be levied upon and recoverable from such guardian, trustee or agent, as the case may be, in like manner and to the same extent as it would be assessed upon and recoverable from any such minor or other incapacitated person, if he were of full age and o m u n d mind and if he were conducting the business himself, and all the provisions of this Regulation shall, so far as may be, apply accordingly. -34-SERIES - I No.: 05 DATED isTH AUGUST, 2005.
-56. Where the estate or any portion of the estate 0f.a dealer o\.-ning a business in 1.iabiliLyof ' respect of vihich tax is payable under this Regulation is under the conb.01 of the Court of &ufiof Wards, theAdminishator-General, the OfficialTrusteeor any receiver ormanager(including W?dss*. any person, whatever be his designation, who in fact manages the business) appointed by or under any order of a court, thetax, interest oi penalty shall be leviedupon and be recoverable from such Court of Wards, Adminishator-General, Official T~steer,e ceiver or manager in like manner and to the same extent as it would be assessable upon and be recoverabie from the dealer if he were conductingtheb usiness himself, and all the provisions ofthis Regulation shall, so far as may be, apply accordingly.
-57. (1) Where a dealer is a firm or an association of persons or a Hindu undivided Liability in family, and such firm, association or family has discontinued business- other cpses.
-(a) the tax payable under this Regulation, by such firm, association or family up to the date of such discontinuance may be assessed as if no such discontinuance had taken place; and
-(b) every person who was at the time of such discontinuance a partner of such firm, or a member of such association or family, shall, notwithstanding such discontinuance, be liable jointly and severally for the payment of tax assessed and penalty imposed and payable by such firm, association or family, whether such tax, interest or penalty has been assessed prior to or after such discontinuance, and subject as aforesaid, the provisions of this Regulation shall, so far as may be, apply as ifevely such person or partner or member were himself a dealer:
-Provided that where the partner of a firm liable to pay such tax, interest or penalty, dies, the provisions of sub-section ( ) shall, so far as may be,apply.
-(2) Where a change has occurred in the constitution of a firm or an association of persons, the partners of the firm or members of the as so cia ti or^ as it existed before and as it exists after its reconstitution shall, without prejudice to the provisions of section 54, jointly and severally be liable to pay tax, interest or penalty due from such fum or association for any period before its re-constitution,
-(3) The provisions of sub-section (I) shall, so far as may be, apply where the dealer, being a firm or association of persons is dissolved or, being a Hindu undivided family, has effected partition with respect to the business carried on by it and accordingly references in that sub-section to discontinuance shall be conshued as references to dissolution or, as the case may be, to partition.
-(4) Where a dealer liable to pay tax under this Regulation dies, t h e w
-(a) ifa business carried on by the dealer is continued after his death by his legal representative or any other person, such legal representative or other person, shall be liable to pay the tax, interest or penalty due from the dealer under this Regulation, whether such tax, interest or penalty had been assessed before his death but has remained unpaid, or is assessed after his death;
-(b) if the business carried on by the dealer is discontinued after his death, his legal representative shall be liable to pay out of the estate of the deceased, to the extent the estate is capable of meeting the charge, the tax, interest or penalty due from the dealer under this Regulation, whether such tax, interest or penalty had been assessed before his death buthas remained unpaid, or is assessed after his death, and the provisions ofthis Regulation shall, so far as may be, apply to such legal represehtative or other person as if he were the dealer himself &planation.- For the purposes ofthis section "legal representative" has the meaning 1908. assigned to it in clause (11) of section 2 of the Code of Civil Procedure, 1908. -35-SERIES I No.: 05 DATED isTH AUGUST, 2005.
-CHAPTER X
 
 ## Provision 58
 
@@ -921,6 +897,67 @@ THE FIRST SCHEDULE * (See section 6) List of Exempfed Goods Serial GOODS Number.
 25. National Flag.'
 26. organic manure...
 
+## Provision 105
+
+105. Normal Paraffin. Butadine. Bitumen. Flurine, chlorine, bromine and iodine. Sulphur, sublimed or precipitated, colloidal sulphur: Carbon (carbon blacks and other forms of carbon). -~ Hydrogen, rare gases & other no-etals. Alkali or alkaline earth metals. Hydrogen chloride. Sulphuric acid and anhydrides.. Nitric acid, sulphonitric acids. Diphosphorous penataoxide, phosphoric acid. Oxides of boron, boric acids. Halides and halide oxides of non-metals. Sulphides of non-metals. Ammonia, anhydrous. Sodium hydroxide (causticsoda), potassium hydroxide (caustic potash) and soda ash. Hydroxide and peroxide of magnesium. Aluminum hydroxide. Chromium oxides and hydroxides.. ~ h g a n e soex ides. Iron oxides a7d hidroxides.. Cobalt oxides and hydrbxides. Titanium oxides. Hydrazine and hydroxylamine and their inorganic salts. - -- -. Ffurides, fluorosilicates; chlorides, chloride oxides. Chlorate and perchlorates, Bromates. Sulphides, Polysulphides. Dithionites and sulphoxylates. " SERIES - I No.: 05 DATED HTHA UGUST, 2005.
+135. Sulphites, thiosulphates.
+136. Copper sulphate.
+137. Nitrites, nitrates.
+138. Phosphinates, phosphonates.
+139. Carbonates, pe:oxocarbonates.
+140. Cyanides, cyanide oxides.
+141. Fulminates, cyanates and thiocyanates.
+142. Borates, peroxoborates.
+143. Sodium dischromate.
+144. Potassium dischromate.
+145. Radioactive cliemical elements.
+146. Isotopes and compounds.
+147. Compounds, inbrganic or organic of raie &h metals.
+148. Phosphides,whether or not chemically defined.
+149. Calcium carbides.
+150. Ethylene, Propylene. 15 1. Cyclic Hydrocarbons.
+152. Halogenated derivatives of Hydrocarbons. Sulphonated, nitrated or nitrosated derivative; of hydrocarbons. Methanol. Dl-Ethylene Glycol, Mono--Ethylene Glycol. Cyclic alcohols. Halogenated, sulphonated derivatives of products. Ethers, ether-alcohols, ether-phenols.. ' Expoxides, epoxyalcohols, epoxyethers. Ethylene'Oxide. Acetals and hemiacetals. Aldehydes whether or not with other oxygen fu,iction. Halogenated, sulphonated, nitrated derivstives of phenolsalcohols.
+164. Saturated acyclic monocarboxylic acids.
+165. Unsaturated acyclic monocarboxylic acids.
+166. Polycarboxylic acids.
+167. Carboxylic acids.
+168. Phosphoric ester and their salts.
+169. Esters of other inorganic acids.
+170. Amine-function compounds.
+171. Oxygen-function amino--compounds. SERIES I No.: 05 DATED laTHA UGUST, 2005.
+172. Quaternary ammonium salts and hydroxides.
+173. Carboxyamidefunction compounds.
+174. Carboxyamide+unction compounds including saccharin and its salts.
+175. Nitrile-function compounds.
+176. Di-, Am- or amxy--compounds.
+177. Organic derivatives of hydrazine or of hydroxylamine.
+178. O r g ~ o s u l p h ucro mpounds.
+179. Ethylene Diamine Tetra Acetic Acid.
+180. Heterocyclic compounds with oxygen heteroatom(s) only..
+181. ~eteroc~clciocm pounds with nitrogen heteroatom(s) only.
+182. Nucleic acids and their salts.
+183. Sulphonamides.
+184. Glycosides, natural or reproduced by synthesis and their salts.
+185. Vegetable alkaloids,natural or reproduced by synthesis and their salts.
+186. Tanning extracts of vegetable origin.
+187. Synthetic organic tanning substances.
+188. Colouring matter of vegetable or animal origin.
+189. Synthetic organic colouring matter.
+190. Colour lakes.
+191. Glass frit and other glass.
+192. Printed driers.
+193. Casein, Caseinates.
+194. Enzymes, Prepared enzymes.
+195. Artificial graphite.
+196. Activated carbon.
+197. Residual lyes from manufacturing of wood pulp.
+198. Rosin and resin acids and derivatives.
+199. wood tar, wood tar oils.
+200. Finishing agents, fixing of dye-stuffs.
+201. Prepared rubber accelerators.
+202. Reducers and blanket wash or roller wash.
+203. Reaction initiators, reaction accelerators. . 204. Mixed alkylbenzeoes.
+
 ## Provision 205
 
 205. \.—Chemical elements doped,
@@ -988,4 +1025,50 @@ THE FIFTII SCHEDULE See sub-section (I) of sectio11411 Serial List of Organisati
 13. BELARUS. The Embassy of Belarus in India. Purcha-ss maae tor its diplomatic and administrative/technical perso~neflo r official as well as personal use.
 14. BELGIUM. H.E. the Ambassador of Belgium in India. The Embassy of Belgium in India The Diplomatic 0fficers.of theBelgium ~mbassyin India.. 1 -
 SERIES I DATED 1sTHA UGUST, 2005. BHUTAN.. The Royal Bhutan Mission for s l e s intended for official use of Mission.. The Representative of Bhutan for sales intended for persona: use. The Diplomatic Officers of the Royal Bhutan Mission for sales intended for personal use. BRAZLL. The Embassy of the Federative Republic of Brazil in India. The Diplomatic Officers (including their spouses) of the Embassy of Federative Republic of Brazil in India. -.. BRITAIN. The High Commission for Britain in lndia (all sales for official use). TheDiplomatic Officers (including their spouses) of the High Commission for Britain in India (sales of imported goods from bonded stocks only); BRUNEI D~RUSSALAM. Embassy of Brunei Darussalam on the purchases made by its Diplomats for Official as well as personal use. BULGARIA. H.E. the Ambassador of the Peoples Republic of Bulgaria in India. The Embassy of the Peoples Republic of Bulgaria in India. ! The Diplomatic Officers (includingtheir spouses) of the Embassy of the Peoples Republic of Bulgaria in India. CANADA. H.E. the High Commissioner for Canadian in India. The Diplomatic Officers of the Canada High Cohunission. The Canadian High Commission. CENTRAL AFRICA. The Embassy of the Central African Empire.(for sales intended for official use). The Diplomatic Officers (including their spouses) ofthe Embassy ofthe Central African Empire (for sales intended for their personal use). CHINA. H.E. the Chinese Ambaisador in India. The Embassy of the Peoples Republic of China. The Diplomatic offickrs of the Chinese Embassy in India COLUMBIA. The Embassy of Columbia in India. .C OMBODIA. H.E. the Ambassador of ~ombodiain India.. ' The Embassy of eombodia in India. The Diplomatic Officers (including their spouses).of thk Embassy of Combodia :. in lndia. Officials of the COMMISSI'ON OF THE EUROPEAN COMMUNITIES for setting up their office. (B) Personnel of the delegation holding diplomatic status (other than Indian nationals and persons permanently resident in lndia Employed by the said Commission). COMMON EDUCATIONAL MEDIA CENTRE FOR ASIA. Common Educational Media Centre on the purchase made for oEcial,use and by its President and Vice-President for personal use. 1 SERIES - I No.:
+
+## Provision 77
+
+77. NICARAGUA. The Embassy of Nicaragua on all its ofiicial purchase as well as the purchases made by its officials for their personal use. -82-*. SERIES - I No.: 05 DATED isTH AUGUST, 2005, . NIGERIA. H.E. the High Commission of the Federal Republic of Nigeria in India. The High Commission for the Federal Republic of ~ i ~ e r i a. The Diplomatic OEcers of the High Commission for the Federal Republic of Nigeria in India. : NORWAY. H.E. the Norwegian Ambassador in India. The Royal Norwegian Embassy in India. The Diplomatic Oficers (including their spouses) of the Royal Norwegian Embassy in India.
+80. OMAN. 'The Embassy of Sultanate of Oman and its Diplomatic Officers. . PAKISTAN.. ' ' The Embassy of Pakistan in India. The Diplomatic Officers (including their spouses) ofthe Embassy of Pakistan in India. . PANAMA. The Embassy of Panama and its Diplomatic Off~cersin respect of purchases made from bonded stores only.
+83. PHILIPPINES. H.E. the Ambassador of the Philippines in India. The Embassy of Philippines in India, and The Diplomatic Officers (including their spouses) of the Embassy of the Philippines in India.
+84. PLO. The Embassy of the Palestine Liberation Organisation (for sales intended for official use). The Diplomatic OEcers (including their spouses) ofthe Embassy ofthe Palestine Liberation Organisation (for sales intended for personal use).
+85. POLAND. The Embassy ofthe Polish Peoples Republic and their Diplomatic Olficers.
+86. PORTUGAL. The Embassy of Portugal in India. The Diplon~aticO fficers (including their spouses) of the Embassy of Portugal in India (for sales intended for their personal use). . QATAR. The Embassy of the State of Qatar. The Diplomatic Oficers of the Embassy of the State of Qatar, and their spouses for sales intended for their personal use. . ROMANIA. H.E. the Ambassador ofthe Socialist Republic ofRomania inJndia. ,The En~hassyo fthe Socialist Republic of Romania in India. The Diplomatic Oficers (including their spouses) ofthe Embassy ofthe Socialist Republic of Romania.
+
+## Provision 89
+
+89. RUSSIA. TheEmbassy ofthe Russian Federation on the purchases made by theDiplomats for official and personal use. -83-SERIES - I No.: 05. DATED 1 8 A~UG UST, 2005.
+90. RWANDA... ~mb.&j':of ~epubliocf dwanda on the purchaqes made by diploiakc and . adminishativd technical personnel for official as well as peisonal use. ~
+1. SAHRAWI ARAB DEMOCRATIC~~PUBLIC. The Embassy of Sahrawi Arab Democratic ~ e ~ u b i i c. The Diplom~ticOfficerso fthe Embassy of Sahrawi Arab ~emocratiRc epublic.
+92. SAUDIAR~BIA... H.E. the ~mbassadoro f Saudi Arabia in India. The Embassy of Saudi Arabia in India. The~i~loniatoifcfi cers (inclcding theirhpouses) ofthe Embassy of~aud~i r a b i a . in India. 9 SENEGAL. The Embassy of Republic of the Senegal'in lnbla (for sales inbnded for the official use of the Embassy). The Diplomatic Officers (including their spouses) the Embassy of the Republic of senegalin India (for sales intended for personal use). 94.. SINGAPORE... The iligh'Co&ission for Singapore. Their Diplomatic Oficess.
+95. SLOVAK REPUBLIC. EmbSssy of Slovak Republic on the purchase made by its diplomats for official as well as for personal use of their officials.
+96. SOMALIA. .# The Embassy of Somalia in India (fir sales iutetided for~officiaul se). The DiplomaticOfficers (including their spouses) ofihe Embassy ofthe Somalia0 in India (for sales intended for their personal use). ; SOUTH AFRICA. Embassy of South Africa on the purchase made by !ts diplomats for official as well as for personal use.
+98. SOUTH WEST AFRICAN PEOPLES ORGANISATION (SWAPO). ~mbassyo f souih West Afri~an~~eiopOlergsa nisation (SWAPO>-~a~l l its . official purchases and the purchases mgde by its oflicials for their personal use.
+99. SPAIN. H.E. the.hbassador of Spain in India. The Embassy of Spain in 1udi.a. The Diplomatic Officers ofthe Embassy of Spain in India.
+100. SRI LANKA. .I The High Commission for the Democratic Socialist Republic of Sri Lanka for purchase made for its official use as yell by dipl.gmats.
+101. SUDAN. The Embassy of Democratic Republic of Sudan in India.. The Diplon~aticO fficers (including their spouses) of tlie Embassy of the. Democratic Republic of Sudan in India....: (~xeni~tioexnt ended to purchases from placds'other than bonded stocks).
+102. SURINAME. The Embassy ofRepublic of Suriname on the purchases made for official use as well as personal'use of the diplomats. SERIES - I No.: 05 DATED 1 8 A~UG UST, 2005. SWEDEN. The Royal Swedish Embassy in India (for its official purchases). Th? Diplomatic Officers of the Royal Swedish Embassy in lndia (for their personal use). SWlTZERLAND. Embassy of Switzerland on the purchase made by its diplomats for official as well as for personal use oftheir officials. SYRIA. The Embassy of the Syrian Arab Republic & their Diplomatic Officers. THAILAND. The Royal Thai Embassy in India. The ~iplomati~c fficers(includingth eir spouses) of the Royal Thai Embassy in Ndia. TRINIDAD. The High Commission for Trinidad and Tobago in lndia. The members of the Diplomatic Staff ofthe said High Commission. (Exemption restricted to (i) sale intended for theofficial use ofthe Commission and (ii) sale intended for personal use). TUNISIA. The Embassy of Tunisia on the purchases made by its Diplomats for official as well as personal use.
+TURKEY, Embassy ofTurkey on the purchase made by its diplomats for official as well as for personal use. UAE. The Embassy of the United Arab Emirates, for its official use. The Diplomatic OfFicers of theEmbassy ofthe United Arab Emirates, and their spouses for sales intended for their personal use. UGANDA. The High Commission for the Republic of Uganda inIndia; The Diplomatic officers (including their spouses) of the High Commission for the Republic of Uganda in India. UKRAINE. Embassy of Ukraine in on the purchase made by its diplomats. for okcial well as for personal use.
+UNITED NATIONS DEVELOPMENT PROGRAMME The Regional OEce for India, Nepal ~e~lon,'~ran,~f~haniasntda nP akistan of T@ UNITED NATIONS ECONOMIC COMMISSION FOR ASIA and Fai East (Division of Social Affairs).
+UNITED NATIONS EDUCATION SCIENTIFIC AND CULTURAL
+ORGANISATION Uh'ITED NATIOXS EDUCATIONAL SCIENTIFIC AND CULTURAL
+ORGANISATION RESEARCH CENTRE ON SOCIAL AND ECONOMIC DEVELOPMENT IN SOUTHERN ASIA. UNITED NATIONS FOOD AND AGRICULTURAL ORGANISATION. UNITED NATIONS HIGH COMMISSION FOR REFUGEES. (Exemption.f or official use only). ~ SERIES - I No.: 05 UNITED NATIONS INFORMATION CENTRE. UNITEDNATIONSI NTEF~JATIONALCHILDREENMNESR GENCY FUND.
+OBSERVERS UNITED NATIONS MILITARY.GROUP. IN INDIA AND-PAKISTAN... UNITED NATIONS OFFICE'$OR POPULATION STUDIES. . - ' ~. The Regional Office of the UNITED NATIONS WORLD HEALTH ORGANISATION for South East Asia;(for sales intended for official use). (B) The Regional Director (including his spouse of the United Nations World Health Organisation for South East Asia, (for sales intended for personaluse).
+UNITED STATES AGENCY -FOR INTERNATIONAL REVELOPMENT MISSION.' United States Agency for International ~evelopnlenMt ission and Employees -other!hanthe locally recruited sraffoftheunited StatesAgency for International Developtnent Mission. \ URUGUAY. H.C. the Ambassador of the Oriental Republic of Uruguay in India. The Embassy of the Oriental Republic of Uruguay in India. The Diplomatic Officers (including their spouses) of the Oriental Republic of Uruguay in India. USA. The Embassy of the U.S.A. in India. H.E. thehbassador of the U,S.A. in India. The Diplomatic Officers( including their spouses and dependents) ofthe Embassy of U.S.A. in India. RUSSIAN FEDERATION. H.E. Thehbassador of the Russian Federation in India. The Embassy of the Russian Federation in India. The Diplonlatic Officers of the Embassy of Russian Federation in India, UZBEKISTAN. The ~ m b a sosf~~ e ~ u b loifc U zbekistan in on the purchase madeby its diplomats for official as well as for personal use. VIETNAM (DEMOCRATIC REPUBLIC). H.E. the Ambassador of the Democratic Republic of Vietnam in India. The Embassy of the Democratic Republic of Vietnam in India. The Diplomatic Offlcers (including their spouses) of the Embassy of the Democratic ~epubiiocf Vietnam in India. VIETNAM (REPUBLIC). The Counsel General of the Republic of Vietnam in India. Thy Consulate General of the Republic of Vietnam in India. The Consular officei of the Consulate General of the Republic of Vietnam in India... VENEZUELA. The Embassy of Vegezuela in India. The Diplomatic Officers (including their spouses) of the Embassy of Venezuela in India. YEMEN.. ' The Embassy ofthe peoples ~emocraticR epublic ofYemen in India. The Diplomatic Officers (including their spouses) of the ~inbassyo f Peoples Democratic Republic of Yemen in India. SERIES - I NO.: 05 DATED 18'" AUGUST, 2005.
+133. YUGOSLAVIA The Embassy of the Socialist Federal Republic ofYugoslavia in India. The Diplomatic Ofticers (including their spouses) of the Embassy of Federal Republic of Yugoslavia in India,
+134. ZAIRE. H.E. thehbassador of the Republic of Zaire in India. The Embassy of the Republic ofZaire in India. TheDiplomaticO~ce&(includingth eir spouses) ofthe Embassy oftheRepublic of Zaire in India. (exemption restricted to goods from bonded stores only).
+135. ZAMBIA. The High Commission of ~ a m b i a j nIn dia (for sales intended for ofticial use). The Diplomatic Oficers (including their spouses) of the Zambian High Commission in India (for sales intended for personal use). (exemption is restricted to goods manufactured or produced in India and not imported from out of lndia).
+
+## Provision 136
+
+136. ZIMBABVE. The Zimbabve High Commission for its official purchases only upon certification of the Head of Mission Charged Affairs. -87-SERIES - I No.: 05 DATED lsT" AUGUST, 2005.
+THE SIXTH SCHEDULE See clause (b) of sub-section (2) of section 91 List of non-creditable gooh Serial Number. Description of non-creditable goods . Subject to clauses 2 and 3 of this Schedule, the following goods shall be "non-creditable goods" for the purposes of this Regulation:
+(1) Motor vehicles designed for transporting fewer than eight passengers, motor cycles, motor scooters and other motorised two-wheeled vehicles;
+(ii) Fuels in the form of petrol, diesel and kerosene, LPG, CNG, coal;
+(iii) Conventional clothing and footwear, clothing fabrics;
+(iv) Food for human consumption;
+(v) Beverages for human consumptioa;
+(vi) Goods designed, and used predominantly for, the provision of entertainment including televisibn receivers, video cassette players, radios, stereo systems, audio cassette player, CD players, DVD players, computer game consoles and computer games, cameras of any kind; (vit') Air conditioners other than those used for manufacturing purposes; and
+(viil) Tobacco in any form and tobacco products. '2. Any item in clause other than Item (ii) shall not be treated as non-creditable goods ifthe item is purchased by aregistered dealer for the purpose of re-sale in an unmodified form or use,as raw material for processing or manufacturing of goods for sale by him in Dadra and NagarHaveli in the ordinary course of his business.
+3. Fuel ptem (ii) ofclause I shall not be treated asnon-&editablegoods ifthe purchaser is licenved as a dealer in fuel products and purchases the fuel in commercial quantities for resale. A. P. I. ADDUL KALAM, President. I T. K. VISWANATHAN, Secy. to the Govt. of India,
 

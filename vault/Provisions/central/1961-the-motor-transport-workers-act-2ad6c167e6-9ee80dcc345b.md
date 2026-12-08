@@ -288,7 +288,3 @@ Provided that the date to be specified under clause (3) of section 23 of the Gen
 (o) any other mater which has to be, or may be, prescribed.
 (3) Every rule made by the State Government under this Act, shall be laid, as soon as it is made, before the State Legislature.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-

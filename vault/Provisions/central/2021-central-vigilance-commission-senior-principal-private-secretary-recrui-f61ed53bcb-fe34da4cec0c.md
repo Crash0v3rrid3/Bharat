@@ -11,6 +11,11 @@ Original: [[Statutes/central/2021-central-vigilance-commission-senior-principal-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Central Vigilance Commission (Senior Principal Private Secretary) Recruitment Rules, 2021.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Number of posts, classification and pay level in the pay matrix.– The number of posts, its classification and pay level in the pay matrix attached thereto shall be as specified in columns (2) to (4) of the aforesaid Schedule annexed to these rules.
@@ -18,6 +23,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 3
 
 3. Method of recruitment, age-limit and qualifications, etc,.– The method of recruitment, age limit, qualifications and other matters relating thereto shall be as specified in columns (5) to (13) of the aforesaid schedule.
+
+## Provision 4
+
 4. Disqualification.- No person,-
 (a) who has entered into or contracted a marriage with a person having a spouse living; or
 (b) who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to any of the said post:

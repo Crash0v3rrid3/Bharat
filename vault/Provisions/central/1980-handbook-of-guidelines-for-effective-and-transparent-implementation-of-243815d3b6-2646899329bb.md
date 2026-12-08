@@ -276,10 +276,6 @@ SAMPLE FORMAT at of certificate of non-availability of land for compensatory aff
 14. Zoo 15%
 3. 6 Vide their order dated 5th October 2015 the Apex Court ordered to transfer various applications for exemption from payment of NPV to the MoEF&CC for consideration in accordance with law as expeditiously as possible.
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 2]]
-
 ## Provision 3
 
 3. 7 The latest ISFR of FSI may be followed for determination of density for the purpose of NPV rates. Chapter 4 General Approval under Section 2(ii) of FCA – Development of Critical Public &Strategic Defence Infrastructure
@@ -802,9 +798,4 @@ TO WHOMSOEVER IT, MAY CONCERN In compliance of the Rule 6(3)(e) of the Forest (C
 18. The forest land proposed to be diverted shall under no circumstances be transferred to any other agencies, department or person without prior approval of Central Government.
 19. Violation of any of these conditions will amount to violation of Forest (Conservation) Act, 1980 and action would be taken as per the MoEF&CC Guideline F. No. 11-42/2017-FC dt 29/01/2018.
 20. Any other condition that the Ministry of Environment, Forests & Climate Change may stipulate from time to time in the interest of conservation, protection and development of forests &wildlife. The State Government shall ensure compliance of all the above conditions.
-
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 29]]
-- [[Provisions/central/1972-the-wild-life-protection-act-6fb7baf21b-58ddc80892d1#Provision 35]]
 

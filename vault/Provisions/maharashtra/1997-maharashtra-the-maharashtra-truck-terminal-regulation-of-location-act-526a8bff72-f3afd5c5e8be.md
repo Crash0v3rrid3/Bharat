@@ -75,10 +75,6 @@ DECLARATIONOF CONTROL AREAAND ESTABLISHMENTOF TRUCK TERMINAL AUTHORITY
 CHAPTER III
 CONSTITUTION OF TRUCK TERMINAL AUTHORITY
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 93]]
-
 ## Provision 9
 
 9. Constitution of Authority.—(1) The Authority shall consist of a Chairman, a Chief Executive Officer and seven other members—all appointed by the State Government.

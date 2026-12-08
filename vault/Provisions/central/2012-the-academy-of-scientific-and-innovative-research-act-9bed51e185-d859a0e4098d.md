@@ -121,10 +121,6 @@ Provided that no such grants, benefactions, donations, gifts, bequests and trans
 (2) The Academy shall make special provision for the employment or admission of women, persons with disabilities or of persons belonging to the weaker sections of the society and, in particular, of the Scheduled Castes, the Scheduled Tribes and the other socially and educationally backward classes of citizens and any exemption from making such reservation under the proviso to clause (b) of section 4 of the Central Educational Institutions (Reservation in Admission) Act, 2006 (5 of 2007) shall not be applicable to the Academy:
 Provided that no such special provision shall be made on the ground of domicile.
 
-**Citation candidates**
-
-- [[Provisions/central/2007-the-central-educational-institutions-reservation-in-admission-act-1bb18b6bfe-18a35c5ea92f#Provision 4]]
-
 ## Provision 10
 
 10. Authorities of Academy.—The following shall be the authorities of the Academy, namely:—
@@ -294,10 +290,6 @@ Provided that no person shall be selected or nominated as Director unless such p
 27. Audit of accounts and its publication.—(1) The accounts of the Academy shall, without prejudice to the provisions contained in the Comptroller and Auditor-Generals (Duties, Powers and Conditions of Service) Act, 1971 (56 of 1971), be audited by auditors who may be appointed by the Board for the term of one year and such auditors shall be eligible for re-appointment.
 (2) No person shall be eligible to be appointed as an auditor under sub-section (1) unless he is a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949), and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act.
 (3) The accounts of the Academy shall, after the completion of the audit under sub-section (1) and submission thereof to the Board and the Council of Scientific and Industrial Research be published on the website of the Academy.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
 
 ## Provision 28
 

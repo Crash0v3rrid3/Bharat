@@ -98,10 +98,6 @@ Provided that any court convicting any person for such contravention shall, in d
 (2) no public officer shall be compelled to disclose any fact or to produce any document when he considers that the public interest would suffer by the disclosure of such fact or the production of such document although such fact or document may be relevant to any of the matters contained in the order.
 Explanation.— For the purposes of this Act, an authentic copy of the order means a copy certified in a manner prescribed under section 76 of the Indian Evidence Act, 1872, or if this Act requires that the order be published in the Official Gazette, a copy of the Official Gazette relating to the publication of the order.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 12
 
 12. Publication and service of orders made under this Act.—(1) Save as otherwise provided by or under this Act, every order made under this Act shall—

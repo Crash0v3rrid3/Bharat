@@ -31,9 +31,8 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) Where the paid up sum assured of the policy exclusive of attached bonuses and the guaranteed additions, if any (under Micro Insurance and Health Insurance Business) is less than Rupees One Hundred.
 (c) Where paid up sum insured takes the form of an annuity of less than Rupees Two Hundred Fifty per month.
 4. A life insurance policy may be terminated after expiry of revival period by paying the surrender value if the paid up sum assured of the policy is less than as specified under 3 (b) (vii) above.
+
+## Provision 5
+
 5. The Authority may issue instructions for payment of surrender value under extraordinary circumstances. T. S. VIJAYAN, Chairman ADVT.-III/4/Exty/161/15/211
-
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 

@@ -11,12 +11,6 @@ Original: [[Statutes/karnataka/1964-karnataka-the-karnataka-civil-courts-act-b6d
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.—(1) This Act may be called the Karnataka Civil Courts Act, 1964.
-(2) It extends to the whole of State of Karnataka except the City of Bangalore.1
-(3) It shall come into force on such date as the State Government may, by notification, appoint.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -34,11 +28,14 @@ ESTABLISHMENT AND CONSTITUTION OF CIVIL COURTS
 ## Provision 3
 
 3. Class and designation of Civil Courts.—There shall be three classes of Civil Courts subordinate to the High Court, namely, (1) the District Court; (2) the Court of a Senior Civil Judge 1; and (3) the Court of a Civil Judge.
-4. Establishment of a District Court for a district.- (1) There shall be a District Court for each district:
-Provided that the State Government may, in consultation with the High Court, establish a District Court, for more than one district.
-(2) Each District Court shall be presided over by a District Judge.
+
+## Provision 5
+
 5. Appointment of Additional District Judges.- (1) The State Government may, on the recommendation of the High Court, appoint one or more Additional District Judges to a District Court for such period as it may deem necessary.
 (2) The Additional District Judge so appointed shall, subject to the general or special orders of the High Court, discharge all or any of the functions of the District Judge under this Act, or any other law for the time being in force, which the District Judge may assign to him, and in the discharge of those functions, he shall exercise the same powers as the District Judge.
+
+## Provision 6
+
 6. Establishment of Court of a Senior Civil Judge.- (1) There shall be a Court of a Senior Civil Judge for each district: 12
 Provided that the State Government may, in consultation with the High Court, establish such a Court for part of a district, or for more than one district, as the case may be.
 (2) Each Court of a Senior Civil Judge shall be presided over by a Senior Civil Judge.
@@ -57,6 +54,9 @@ Provided that the State Government may, in consultation with the High Court, est
 9. Distribution of work when more than one Judge is appointed to a Court.—(1) When more than one Senior Civil Judge is appointed to the Court of a Senior Civil Judge, or more than one Civil Judge is appointed to a Court of a Civil Judge, one of the Senior Civil Judge or one of the Civil Judge, shall be appointed as the Principal Senior Civil Judge or the Principal Civil Judge and the others Additional Senior Civil Judges or Additional Civil Judge, as the case may be.
 (2) Each of the Judges appointed to the Court of a Senior Civil Judge1 or a Court of a Civil Judge may exercise all or any of the powers conferred on such Court by this Act or any other law for the time being in force. 13
 (3) Subject to the general or special orders of the District Judge, the Principal Senior Civil Judge or the Principal Civil Judge may, from time to time, make such arrangements as he thinks fit, for the distribution of the business of the Court among the various Senior Civil Judges or Civil Judges thereof.
+
+## Provision 10
+
 10. Locality of Courts.- (1) The place or places at which every Civil Court under this Act shall be held shall be fixed and may from time to time be altered, by the State Government in consultation with the High Court.
 (2) The places at which the said Courts are being held immediately prior to the appointed day, shall, until an order is made under sub-section (1), be deemed to be the places fixed under sub-section (1).
 (3) The places fixed for any Court under this section shall be deemed to be within the local limits of the jurisdiction of that Court.
@@ -87,6 +87,10 @@ JURISDICTION
 (3) Until notifications are issued under sub-section (1) or sub-section (2), the existing local limits of jurisdiction of every Civil Court shall be deemed to have been fixed under this Act.
 (4) Where the local limits of the jurisdiction of any District Court, Court of a Senior Civil Judge or Court of a Civil Judge is varied by a notification issued under sub-section (1) or sub-section (2), the High Court may make such orders as it may consider necessary for the transfer of suits, applications, appeals and other proceedings pending in any such court.1
 
+**Citation candidates**
+
+- [[Provisions/karnataka/1964-karnataka-the-karnataka-civil-courts-act-b6d9e118d3-4473b3d5ec73#Provision 6]]
+
 ## Provision 14
 
 14. Jurisdiction of District Court.—(1) The District Court shall be deemed to be the principal Civil Court of original jurisdiction within the local limits of its jurisdiction.
@@ -113,11 +117,6 @@ JURISDICTION
 19. Appeals from Senior Civil Judge).—Appeals from the decrees and orders passed by a Senior Civil Judge in original suits and proceedings of a civil nature, shall, when such appeals are allowed by law, lie,—
 (1) to the District Court, when the amount or value of the subject-matter of the original suit or proceeding does not exceed ten lakh rupees;
 (2) to the High Court, in other cases.
-20. Appeals from Civil Judge.- Appeals from the decrees and orders passed by a Civil Judge in original suits and proceedings of a civil nature, shall, when such appeals are allowed by law, lie to the Court of a Senior Civil Judge. 16
-20. Appeals from Munsiff.- (1) Appeals from the decrees and orders passed by a Munsiff in original suits and proceedings of a civil nature, shall, when such appeals are allowed by law, lie,-
-(i) to the Court of the Civil Judge, when the amount or value of the subject matter of the original suit or proceedings is not more than five thousand rupees;
-(ii) to the District Court, in other cases.
-(2) Not withstanding anything contained in sub-section (1), but subject to the general or special orders of the High Court, the District Court may, at any stage, withdraw any appeal pending before a Court of the Civil Judge subordinate to it and dispose of the same, and in respect of such appeal, the District Court shall, for the purpose of this Act, be deemed to be the competent appellate Court
 
 ## Provision 21
 
@@ -193,10 +192,6 @@ MISCELLANEOUS
 (7) On the reopening of the District Court, a Court of a Senior Civil Judge or a Court of a Civil Judge after any vacation, all suits, appeals and other proceedings pending in the Court of the Vacation District Judge or Vacation Senior Civil Judge which, but for this section, would have been instituted or pending in such District Court, Court of a Senior Civil Judge or Court of a Civil Judge, as the case may be, shall stand transferred to such District Court, Court of a Senior Civil Judge or Court of Civil Judge, and any decree, order or proceeding passed by the Vacation District Judge or the Vacation Senior Civil Judge shall, after such transfer, be deemed to be a decree, order or proceeding passed by the Court concerned.
 (8) Notwithstanding the provisions of sub-section (7), any appeal from the decree or order of the Court of the Vacation District Judge or the Vacation Senior Civil Judge shall, when such appeal is allowed by law, lie to the High Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 4]]
-
 ## Provision 29
 
 29. Repeal and savings.—(1) On and from the appointed day the enactments specified in the Schedule to this Act shall stand repealed:
@@ -223,10 +218,6 @@ Provided that such repeal shall not affect the previous operation of the enactme
 (j) if in respect of any suit or proceedings disposed of before the appointed day, an appeal lies to the District Court instead of an appeal to 25 the High Court, the period of limitation for preferring the appeal to the District Court shall be the same as for preferring the appeal to the High Court.
 (3) If there be any doubt as to which Court any suit, appeal or proceeding shall stand transferred or as to which Court any appeal shall be preferred in accordance with the provisions of sub-section (2) the Court designated by the High Court shall be the Court to which such suit, appeal or proceeding shall be transferred or such appeal shall be preferred, and the decision of the High Court shall be final.
 
-**Citation candidates**
-
-- [[Provisions/central/1869-the-bombay-civil-courts-act-4e316890dc-835e1606b275#Provision 23]]
-
 ## Provision 30
 
 30. Substitution of the expression “Civil Judge” and “Munsiff” for other expressions in certain laws in force.—In any law or rule, notification or order in force, for the expressions in column (1) below, the expressions in the corresponding entry in column (2) shall be substituted:— Column Column
@@ -244,11 +235,4 @@ NOTIFICATIONS I Bangalore, dated 19th May, 1964 No. HD 51 CAD 64. S. O. 725.—I
 THE KARNATAKA SMALL CAUSE COURTS AND CERTAIN OTHER
 LAW (AMENDMENT) ACT, 2015 (Received the assent of the Governor on the first day of August, 2015)
 An Act further to amend the Karnataka Small Cause Courts Act, 1964 and the Karnataka Civil Courts Act, 1964. Whereas it is expedient further to amend the Karnataka Small Cause Courts Act, 1964 (Karnataka Act 11 of 1964) and the Karnataka Civil Courts Act, 1964 (Karnataka Act 21 of 1964) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-sixth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Small Cause Courts and certain other law (Amendment) Act, 2015.
-(2) It shall come into force at once.
-4. Pending cases not to be affected.- Notwithstanding anything contained in this Act, all suits, appeals or revision and other proceedings connected therewith pending before Small Cause Courts and Civil Courts, on the date of commencement of the Karnataka Small Cause Courts and Certain Other Law (Amendment) Act, 2015 shall be continued and disposed of by the said courts in which they are pending as if the amendment made under this Act has not been made". By Order and in the name of the Governor of Karnataka, S.B. GUNJIGAVI Secretary to Government Department of Parliamentary Affairs
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1980-karnataka-the-bangalore-city-civil-court-act-5d3191418c-53a739009d49]]
 

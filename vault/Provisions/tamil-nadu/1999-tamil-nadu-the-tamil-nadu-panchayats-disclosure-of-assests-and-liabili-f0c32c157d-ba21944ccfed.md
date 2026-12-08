@@ -11,6 +11,14 @@ Original: [[Statutes/tamil-nadu/1999-tamil-nadu-the-tamil-nadu-panchayats-disclo
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title.- These Rules may be called the Tamil Nadu Panchayats (Disclosure of Assets and Liabilities by President, Vice-President and Members of Village Panchayat) Rules. 1999.
+
+## Provision 2
+
+2. Definition.- In these Rules, unless the context otherwise requires, “member of the family” means person related whether by blood or marriage to the Chairman, vice-Chairman and members of District Panchayat or his wife or her husband and wholly dependent on such Chairman, Vice-Chairman and members.
+
 ## Provision 3
 
 3. Periodical disclosure of assets of Chairman, Vice-Chairman, and members of District Panchayat.- The Chairman, Vice-Chairman and every member of a Village District Panchayat shall –
@@ -18,8 +26,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) thereafter, at intervals of every twelve months ending with the 31st day of March, furnish in duplicate to the Village Panchayat in the Form appended to these Rules a return of-
 (i) all properties owned, acquired or inherited by hum or his family members including their liabilities; and
 (ii) all properties held on lease or mortgage either in his own name of in the name of his family members, including their liabilities together with details of the means by which, or the sources from which, such property was acquired or inherited.
+
+## Provision 4
+
 4. Returns to be placed at the meeting and to be public document.- (1) After the receipt of the return specified in Rule 3, the Executive Authority shall, cause it be placed at the meeting of the Village Panchayat, and send a copy to the Inspector.
 (2) Such return shall be deemed to be a public document and the Executive Authority, with the permission of the village Panchayat, may, subject to such condition including payment of fees specified in Rule 5 give to any person on demand a copy of such return.
+
+## Provision 5
+
 5. Fee for furnishing return.- The fee for furnishing a copy of any return or part thereof shall be ten rupees or the amount to be fixed by the by the Government from time to time.
 RAMESH CHANDRA PANDA
 SECRETARY TO GOVERNMENT

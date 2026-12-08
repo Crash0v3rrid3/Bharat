@@ -91,10 +91,6 @@ CHAPTER III Control of eviction of tenants
 (4) Notwithstanding anything in any other law for the time being in force, no proceeding for the recovery of possession of any premises on any of the grounds as aforesaid, except on the ground mentioned in clause (e) of sub-section (1), shall be instituted by the landlord unless he has given to the tenant one month's notice expiring with a month of the tenancy.
 (5) Notwithstanding anything contained in this Act or in any other law for the time being in force, no suit or proceeding shall be instituted by the landlord within two years from the date of commencement of this Act for recovery of possession of any premises to which the provisions West Ben. of the West Bengal Premises Tenancy Act, 1956 did apply but the provisions of this Act do not apply.
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-soldiers-litigation-act-be4fe1a485-127b4bb4a60c#Provision 7]]
-
 ## Provision 7
 
 7. When a tenant can get the benefit of protection against eviction.—(1) (a) On a proceeding being instituted by the landlord for eviction on any of the grounds referred to in section 6, the tenant shall, subject to the provisions of sub-section (2) of this section, pay to the landlord or deposit with the Controller all arrears of rent, calculated at the rate at which it was last paid and up to the end of the month previous to that in which the payment is made together with interest at the rate of ten per cent per annum.
@@ -301,10 +297,6 @@ Provided that the amount which the tenant may so deduct or recover in any year s
 (3) On such permission being given, the landlord or the owner, as the case may be, shall, notwithstanding anything contained in any other law for the time being in force, be deemed to have given the-requisite consent under sub-section (2),of section 12 of the Indian Electricity Act, 1910, and the licensee shall not be liable to the landlord or the owner for trespass for the steps taken for the supply of electricity in accordance with the provisions of this section.
 CHAPTER X Appointment of Controller and other officers
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 38
 
 38. Appointment of Controller, Additional Controller, Deputy Controller and Registrar.—(1) The State Government may, by notification, appoint a person to be the Controller for any area or part of any area to which this Act extends to exercise the powers and discharge the duties of the Controller in accordance with the provisions of this Act in such area or part.
@@ -341,6 +333,9 @@ CHAPTER X Appointment of Controller and other officers
 ## Provision 40
 
 40. Application of the. Lim Limitation Act, 1963 to proceedings and appeals. Bar to proceedings.—Subject to the provisions of this Act relating to limitation, the provisions of the Limitation Act, 1963, shall apply to proceedings and of. appeals under this Act.
+
+## Provision 41
+
 41. No suit, prosecution or other legal proceeding shall lie against any officer of the Government for anything in good faith done or intended to be done under this Act and the rules made thereunder.-
 
 ## Provision 42

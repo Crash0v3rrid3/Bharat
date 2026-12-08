@@ -190,10 +190,6 @@ MISCELLANEOUS
 
 16. Public Servant.—The Authority and every officer or person exercising his functions on its behalf shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 17
 
 17. Power to remove doubts and difficulties.—If any doubt or difficulty arises in giving effect to the provisions of this Act or in the interpretation of any of any its provisions, the Government may by order, make provision or give such direction, not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for the removal of the doubt or difficulty.

@@ -11,6 +11,10 @@ Original: [[Statutes/tamil-nadu/1999-tamil-nadu-the-tamil-nadu-panchayats-use-of
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title.- These Rules may be called the Tamil Nadu Panchayats (Use of Facsimile of Signatures of the Executive Authority, Commissioner and Secretary of Panchayats) Rules, 1999.
+
 ## Provision 2
 
 2. Use of Facsimile. – (1) Every licence, permission, notice, bill, schedule, summons or other document which is required by the Tamil Nadu Panchayats Act, 1994 (Tamil Nadu Act 21 of 1994), or by any Rule, bye-law or regulation made there under to bear the signature of the, Executive Authority or Commissioner or Secretary or any Officer of a Panchayat, as the case may be. It shall be deemed to be properly signed if it bears a facsimile of the Signature of the Executive Authority or Commissioner or Secretary or such Officer, as the case may be.

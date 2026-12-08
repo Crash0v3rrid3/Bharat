@@ -144,10 +144,6 @@ Provided that an inter-State migrant worker may register himself as an inter-Sta
 Provided further that the workers who have migrated from one State to any other State and are self-employed in that other State may also register themselves on that portal.
 Explanation.—For the purposes of this sub-section, the expression "Aadhaar" shall have the same meaning as assigned to it in clause (a) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-
 ## Provision 22
 
 22. Safety Committee and safety officers.—(1) The appropriate Government may, by general or special order, require any establishment or class of establishments to constitute in the prescribed manner a Safety Committee consisting of representatives of employers and workers engaged in such establishment in such manner that the number of representatives of workers on the Committee shall not be less than the number of representatives of the employer and the representatives of the workers shall be chosen in such manner and for such purpose as may be prescribed by the appropriate Government.
@@ -600,10 +596,6 @@ Provided that in the case of trainees, other than apprentices, prior approval of
 Explanation.—In this section, "apprentice" means an apprentice as defined in clause (a) of section 2 of the Apprentices Act, 1961.
 71. The Central Government may make rules to provide for exemption to certain persons or category of persons employed in mines from the provisions of sub-section (1) of section 25, sub-section (1) of section 26, section 30 and sub-section (1) of section 31.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-apprentices-act-06bec18642-c59c8854a6ad#Provision 2]]
-
 ## Provision 72
 
 72. Establishment, maintenance of rescue services and vocational training.—The Central Government may prescribe vocational training and rescue and recovery services for persons employed in a mine.
@@ -928,10 +920,6 @@ SOCIAL SECURITY FUND
 Explanation.—For the purpose of this section the expression "unorganised worker" shall have the same meaning as is assigned to it under clause (m) of section 2 of the Unorganised Workers Social Security Act, 2008.
 CHAPTER XIV
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/2008-the-unorganised-workers-social-security-act-56ceec7e97-cdcf0499e9d4#Provision 2]]
 
 ## Provision 116
 
@@ -1305,8 +1293,4 @@ Provided further that before the Central Government approves the draft bye-laws,
 (3) Notwithstanding repeal under sub-section (1), anything done or any action taken under the enactments so repealed (including any rule, regulation, bye-laws, notification, nomination, appointment, order or direction made thereunder) shall be deemed to have been done or taken under the corresponding provisions of this Code and shall remain in force to the extent they are not contrary to the provisions of this Code till they are repealed by the Central Government.
 (4) Without prejudice to the provisions of sub-section (2), provisions of section 6 of the General Clauses Act, 1897 shall apply to the repeal of such enactments.
 THE FIRST SCHEDULE See section 2(za) List of Industries involving hazardous processes:
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

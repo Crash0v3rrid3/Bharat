@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. d ent.—(1) This Act may be called the Haryana Official Language (Amendment) Act, 2020. Short title a
 (2) It shall come into force on such date, as the State Government may, by Notification in the Official Gazette, appoint.
+
+## Provision 2
+
 2. After Section 3 of the Haryana Official Language Act, 1969, the following section shall be Insertion of inserted namely:- Section -A “3-A. Use of Hindi in Courts and Tribunals.- (1) In all Civil Courts and Criminal Courts in Haryana subordinate to the High Court of Punjab and Haryana, all Revenue Courts and Rent Tribunals or any other court or tribunal constituted by the State Government, work shall be done in the Hindi language.
 (2) The State Government shall provide the requisite infrastructure and training of staff within six months of the commencement of the Haryana Official Language (Amendment) Act, 2020.
 Explanation: For the purpose of this section, the words ‘Civil Court’ and ‘Criminal Court’ shall have the same meaning as respectively assigned to them in the Code of Civil Procedure. 1908 (Central Act 5 of 1908) and the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).”.

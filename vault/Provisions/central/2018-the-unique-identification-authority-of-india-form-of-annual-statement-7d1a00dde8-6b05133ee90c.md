@@ -11,11 +11,6 @@ Original: [[Statutes/central/2018-the-unique-identification-authority-of-india-f
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title and commencement.—(1) These rules may be called the Unique Identification Authority of India (Form of Annual Statement of Accounts) Rules, 2018.
-(2) They shall come into force on the date of their publication in the Official Gazette.
-
 ## Provision 2
 
 2. Definitions.— (1) In these rules, unless the context otherwise requires,—
@@ -23,6 +18,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) “Form” means Form annexed to these rules;
 (c) “Schedule” means the Schedule annexed to these rules;
 (2) Words and expressions used and not defined in these rules, but defined in the Act shall have the meanings respectively assigned to them in the Act.
+
+## Provision 3
+
 3. Annual statement of accounts and other relevant records. - (1) At the expiration of a period of twelve months ending with the 31st March of every year, the Authority shall prepare its annual statement of accounts and records in Form 'A', Form 'B' and Form 'C' and the Schedules annexed to these rules.
 (2) The approved statement of accounts of the Authority shall be forwarded by the Authority to the Comptroller and Auditor General of India or any other person appointed by him on his behalf within three months after the expiry of the year for the purposes of audit.
 (3) The annual statement of accounts of the Authority, as certified by the Comptroller and Auditor General of India or any other person appointed by him on his behalf, together with the audit report thereon after adoption by the Authority shall be forwarded to the Central Government for laying before both the Houses of Parliament.
@@ -275,6 +273,9 @@ SCHEDULE 22 See Form B Unique Identification Authority of India Operational Expe
 2. Technology Operations a. Office Expenses b. Rent, Rates & Taxes c. Professional Services/Managed Service Provider Cost
 3. Logistics and Other Communication a. Printing Cost b. Dispatch Cost c. TFN/Contact Centre Cost d. Grievance Handling Operators e. Other Charges
 4. Aadhaar Enabled Applications a. ICT Assistance to States/UTs b. Micro ATM Assistance c. Development of Aadhaar based Applications d. AEA/ State Resource Person e. Other Charges
+
+## Provision 5
+
 5. Other Support Operations a. D. M. S. b. D. M. S. - QC c. GRCP d. Training & Testing/ Certification
 6. UBCC Operations a. OE b. OAE c. Grants in Aid
 7. Physical Security a. Salaries b. Office Expenses c. Rent, Rates & Taxes d. Other Charges
@@ -316,15 +317,4 @@ SCHEDULE 25 See Form A and Form B Unique Identification Authority of India Signi
 SCHEDULE 26 See Form A and Form B Unique Identification Authority of India Contingent Liabilities And Notes On Accounts (Illustrative) Forming part of Accounts for the year ended at 31st March 20___
 1. CONTINGENT LIABILITIES
 1. 1Claims against the Entity not acknowledged as debts - ₹________(Previous year ₹ _______).
-1. 2 In respect of: - Bank guarantees given by/on behalf of the Entity ₹ ______ (Previous year ₹ ______). - Letters of Credit opened by Bank on behalf of the Entity ₹ _____ (Previous year ₹_______). - Bills discounted with banks ₹_________ (Previous year ₹ ________)
-1. 3 Disputed demands in respect of: - Income-tax ₹_____________(Previous year ₹ __________). - Service-tax ₹ _____________(Previous year ₹ __________). - Municipal Taxes ₹ _________(Previous year ₹ __________).
-1. 4 In respect of claims from parties for non-execution of orders, but contested by the Entity ₹ ______________ (Previous year ₹ _________).
-2. CAPITAL COMMITMENTS Estimated value of contracts remaining to be executed on capital account and not provided for (net of advances) ₹ __________ (Previous year ₹ __________)
-3. LEASE OBLIGATIONS Future obligations for rentals under finance lease arrangements for plant and machinery amount to ₹ ___________ (Previous year ₹ _________).
-4. CURRENT ASSETS, LOANS AND ADVANCES In the opinion of the Management, the current assets, loans and advances have a value on realization in the ordinary course of business, equal at least to the aggregate amount shown in the Balance Sheet.
-5. TAXATION In view of there being no taxable income under Income-tax Act 1961, no provision for Income tax has been considerably necessary.
-6. FOREIGN CURRENCY TRANSACTIONS Transactions in foreign currencies are accounted at the prevailing exchange rates at the date of transactions.
-7. REMUNERATION TO AUDITORS As Auditors - Taxation matters - For Management services - For certification - Others
-8. Corresponding figures for the previous year have been regrouped/ rearranged, wherever necessary.
-9. Schedules 1 to 26 are annexed to, and form an integral part of the Balance Sheet as at 31st March..………., the Income and Expenditure Account and the Receipts and Payments Account for the year ended on that date.
 

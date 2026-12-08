@@ -45,10 +45,6 @@ Explanation.—A report made by a police officer in a case which discloses, afte
 (x) ―warrant-case‖ means a case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years;
 (y) words and expressions used herein and not defined but defined in the Indian Penal Code (45 of 1860) have the meanings respectively assigned to them in that Code.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 20]]
-
 ## Provision 3
 
 3. Construction of references.—(1) In this Code,—
@@ -733,10 +729,6 @@ PROCESSES TO COMPEL THE PRODUCTION OF THINGS A.—Summons to produce
 (f) obscene objects referred to in section 292 of the Indian Penal Code (45 of 1860);
 (g) instruments or materials used for the production of any of the articles mentioned in clauses (a) to (f).
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
-
 ## Provision 95
 
 95. Power to declare certain publications forfeited and to issue search-warrants for the same.—(1) Where—
@@ -1326,20 +1318,11 @@ Provided that when any witness is called for the prosecution in such inquiry or 
 (2) Nothing in this section shall be deemed to apply to any statement falling within the provisions of clause (1) of section 32 of the Indian Evidence Act, 1872 (1 of 1872); or to affect the provisions of section 27 of that Act.
 Explanation.—An omission to state a fact or circumstance in the statement referred to in sub-section (1) may amount to contradiction if the same appears to be significant and otherwise relevant having regard to the context in which such omission occurs and whether any omission amounts to a contradiction in the particular context shall be a question of fact.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 145]]
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 32]]
-
 ## Provision 163
 
 163. No inducement to be offered.—(1) No police officer or other person in authority shall offer or make, or cause to be offered or made, any such inducement, threat or promise as is mentioned in section 24 of the Indian Evidence Act, 1872 (1 of 1872).
 (2) But no police officer or other person shall prevent, by any caution or otherwise, any person from making in the course of any investigation under this Chapter any statement which he may be disposed to make of his own free will:
 Provided that nothing in this sub-section shall affect the provisions of sub-section (4) of section 164.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 24]]
 
 ## Provision 164
 
@@ -1355,10 +1338,6 @@ Provided that if the person making the statement is temporarily or permanently m
 Provided further that if the person making the statement is temporarily or permanently mentally or physically disabled, the statement made by the person, with the assistance of an interpreter or a special educator, shall be videographed.
 (b) A statement recorded under clause (a) of a person, who is temporarily or permanently mentally or physically disabled, shall be considered a statement in lieu of examination-in-chief, as specified in section 137 of the Indian Evidence Act, 1872 (1 of 1872) such that the maker of the statement can be cross-examined on such statement, without the need for recording the same at the time of trial.
 (6) The Magistrate recording a confession or statement under this section shall forward it to the Magistrate by whom the case is to be inquired into or tried.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 137]]
 
 ## Provision 164A
 
@@ -2108,10 +2087,6 @@ SUMMARY TRIALS
 (ix) any offence constituted by an act in respect of which a complaint may be made under section 20 of the Cattle-trespass Act, 1871 (1 of 1871).
 (2) When, in the course of a summary trial it appears to the Magistrate that the nature of the case is such that it is undesirable to try it summarily, the Magistrate shall recall any witnesses who may have been examined and proceed to re-hear the case in the manner provided by this Code.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 20]]
-
 ## Provision 261
 
 261. Summary trial by Magistrate of the second class.—The High Court may confer on any Magistrate invested with the powers of a Magistrate of the second class power to try summarily any offence which is punishable only with fine or with imprisonment for a term not exceeding six months with or without fine, and any abetment of or attempt to commit any such offence.
@@ -2352,10 +2327,6 @@ Provided that where the examination of the President or the Vice-President of In
 288. Return of commission.—(1) After any commission issued under section 284 has been duly executed, it shall be returned, together with the deposition of the witness examined thereunder, to the Court or Magistrate issuing the commission; and the commission, the return thereto and the deposition shall be open at all reasonable times to inspection of the parties, and may, subject to all just exceptions, be read in evidence in the case by either party, and shall form part of the record.
 (2) Any deposition so taken, if it satisfies the conditions prescribed by section 33 of the Indian Evidence Act, 1872 (1 of 1872), may also be received in evidence at any subsequent stage of the case before another Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 33]]
-
 ## Provision 289
 
 289. Adjournment of proceeding.—In every case in which a commission is issued under section 284, the inquiry, trial or other proceeding may be adjourned for a specified time reasonably sufficient for the execution and return of the commission.
@@ -2452,7 +2423,6 @@ Illustrations
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 26]]
 - [[Provisions/delhi/1974-delhi-the-code-of-criminal-procedure-act-5d8e1e2ffc-abe1176e2016#Provision 188]]
 
 ## Provision 301
@@ -3672,10 +3642,6 @@ IRREGULAR PROCEEDINGS
 
 463. Non-compliance with provisions of section 164 or section 281.—(1) If any Court before which a confession or other statement of an accused person recorded, or purporting to be recorded under section 164 or section 281, is tendered, or has been received, in evidence finds that any of the provisions of either of such sections have not been complied with by the Magistrate recording the statement, it may, notwithstanding anything contained in section 91 of the Indian Evidence Act, 1872 (1 of 1872), take evidence in regard to such non-compliance, and may, if satisfied that such non-compliance has not injured the accused in his defence on the merits and that he duly made the statement recorded, admit such statement.
 (2) The provisions of this section apply to Courts of appeal, reference and revision.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 91]]
 
 ## Provision 464
 

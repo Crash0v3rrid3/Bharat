@@ -82,12 +82,7 @@ PARTICULARS OF THE GUARANTOR
 
 **Citation candidates**
 
-- [[Provisions/central/1993-the-recovery-of-debts-and-bankruptcy-act-2bfb811c2d-901b7a7ad5ff#Provision 22]]
-- [[Provisions/central/1993-the-recovery-of-debts-and-bankruptcy-act-2bfb811c2d-901b7a7ad5ff#Provision 3]]
-- [[Provisions/central/1993-the-recovery-of-debts-and-bankruptcy-act-2bfb811c2d-901b7a7ad5ff#Provision 36]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 408]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 469]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
+- [[Additional Documents/act/central/c8ff2eda84099955-2088f06de333]]
 
 ## Provision 15
 
@@ -168,10 +163,6 @@ PARTICULARS OF APPLICANT
 2. Date of birth and e-mail address
 3. Contact number(s) Home Mobile Business
 4. Identification number of creditor Aadhaar CIN PAN GSTIN number
-
-**Citation candidates**
-
-- [[Statutes/central/2019-insolvency-and-bankruptcy-board-of-india-bankruptcy-process-for-person-86b6fe27a6-74731f57bf6d]]
 
 ## Provision 5
 
@@ -272,10 +263,6 @@ CLAIM WITH PROOF BY A CREDITOR Under rule 12 of the Insolvency and Bankruptcy (A
 9. Details of any retention of title arrangements in respect of goods or properties to which the claim refers
 10. Details of the bank account to which the amount of the claim or any part thereof can be transferred pursuant to a repayment plan
 11. Details of any security held (including value and date when it was given)
-
-**Citation candidates**
-
-- [[Statutes/central/2019-insolvency-and-bankruptcy-board-of-india-bankruptcy-process-for-person-86b6fe27a6-74731f57bf6d]]
 
 ## Provision 12
 

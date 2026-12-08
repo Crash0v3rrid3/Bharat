@@ -11,11 +11,26 @@ Original: [[Statutes/central/1996-cocoa-beans-grading-and-marking-rules-1996-cfc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.- In these rules, unless the context (see rule 5(1) otherwise requires._ Design on AGMARK label)
+(a) "Agricultural Marketing Adviser" means the Agricultural Marketing Adviser to the Government of India;
+(b) "Authorised Packer" means a person or a body of persons who has been granted a certificate of authorisation to grade and mark the Cocoa Beans in accordance with the grade standards and procedure prescribed under these rules;
+(c) "Certificate of Authorisation " means a certificate issued under the provisions of the General Grading and Marking Rules, 1988 authorizing a person or body of persons to grade and mark Cocoa Beans with the grade designation marks;
+(d) "Schedule" means a Schedule annexed to these rules.
+3. Grade designations- The grade designation to indicate the quality of Cocoa Beans shall be as laid down in column (1) of the Schedule-II.
+
 ## Provision 4
 
 4. Definition of quality.-The quality indicated by the SCHEDULE –I (b) grade designations shall be as laid down against each See rule 5(2) grade designation in columns (2) to (8) of the Grade designation mark Schedule-II. (Design of AGMARK replica)
+
+## Provision 5
+
 5. Grade designation Marks.- The grade designation mark shall consist of: ( I ) a label specifying name of the commodity, grade designation and bearing a design consisting of an outline map of India with the word ‘AGMARK’ and the figure of rising sun resembling the one as laid down in the Schedule I (a) or
 2. "Agmark replica" consisting of a design incorporating the number of certificate of authorisation, the word "Agmark" name of the commodity and grade designation resembling NAME OF COMMODITY ………………………………. the one as laid down in the Schedule -I (b); GRADE ……………………………
+
+## Provision 6
+
 6. Method of packing.- (a) Name and address of the packer,
 (1) Cocoa beans shall be packed in clean, sound (b) Date of packing in month and year, and new bags of cartons or pouches with lining
 (c) Place of packing, material or in such other packages as may be approved by the Agricultural Marketing (d) Year of harvest, Adviser, from time to time;
@@ -25,6 +40,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) Each package shall be securely closed in the or food; manner specified by the Agricultural Marketing Adviser; (4) The Authorised packer may, after obtaining prior approval of the Agricultural Marketing
 (4) Each package shall contain Cocoa beans of one Adviser or any other officer duly authorised by grade only; him in this regard mark his private trade marks
 (5) The net weight of the Cocoa beans packed in a on the packages, provided that the private trade container shall be 25gms, 50 gms, 100 gms, mark does not represent a quality or grade of 200 gms, 500 gms, 1 kg and there after in cocoa beans different from that indicated by the multiples of 1 kg as per packaged commodities grade designation mark on the packages. Rules, 1977 of Weight and Measures Act. 1976
+
+## Provision 8
+
 8. Special conditions for grant of certificate of as amended from time to time; authorisation.-
 (6) Suitable number of small packages containing In addition to the general conditions specified in sub cocoa beans of the same grade designation and rule (8) of rule 3 of the General Grading and Marking from the same lot, may be packed in a master Rules, 1988 the following shall be the additional container. conditions for grant of certificate of authorisation for
 7. Method of Marking. grading and marking of Cocoa beans under these rules, namely:-

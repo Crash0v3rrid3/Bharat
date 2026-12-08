@@ -11,6 +11,88 @@ Original: [[Statutes/uttar-pradesh/1953-uttar-pradesh-the-u-p-sugar-and-power-al
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. -(1) This Act may be called the Uttar Pradesh Sugar and Power Alcohol Industries Labour Welfare and Development Fund Act, 1950.
+(2) It extends to the whole of Uttar Pradesh.
+(3) It shall come into force on such date as may be prescribed by notification In the Official Gazette. 1- This Act has been enforced w.e.f., the First day of September, 1951 vide Section 2 of U.P. Act. XXVII of 1953. 2- For Statement of Objects and Reasons, please see U.P. Gazette Extra-ordinary, dated 5th August. 1950. LAW RELATING TO SUGAR INDUSTRIES IN U.P.
+
+## Provision 2
+
+2. Definitions. -In this Act, unless there is anything repugnant in the subject or context-
+(a) "Advisory Committee" means the Advisory Committee constituted under Section 12.
+(b) Central Government" shall have the meaning assigned to it in the General Clauses Act, 1897.
+(c) "Commissioner" means the Labour Welfare Commissioner appointed under Section 13, and includes any officer authorized in writing by the Commissioner to exercise any of his functions under this Act;
+(d) "Factory" has the meaning assigned to it in the Factories Act, 1948;
+(e) "Fund" means the U.P. Sugar and Power Alcohol Industries Labour Welfare and Development Fund constituted under Section 3:
+(f) "Housing Board" means the Labour Housing Board constituted under Section 10:
+(g) "Prescribed" means prescribed by rules made under this Act; and.
+(h) "State Government" means the Government of Uttar Pradesh.
+
+## Provision 3
+
+3. Establishment of the U.P. Sugar and Power Alcohol Industries Labour Welfare Fund.-
+(1) There shall be established by the State Government a Fund called the U.P. Sugar and Power Alcohol Industries Labour Welfare and Development Fund.
+(2) The Fund shall be maintained in the prescribed manner in the Reserve Bank of India, or with the permission of the State Government in a Scheduled Bank.
+(3) All sums acquired or to be acquired, or to be paid for and on behalf of the Fund shall be paid by the Collective Agencies as may be prescribed. in the account of the Fund in the Reserve Bank of India. Kanpur or the Scheduled Bank as the case may be.
+(4) The Fund shall consist of three separate accounts, viz.;
+(a) Housing Account,
+(b) General Welfare Account,
+(c) Development Account.
+(5) There shall be credited to each Account-
+(i) such money or moneys as may be allotted to the account from out of the resources of the Fund by the State Government from time to time by notification in the Official Gazette;
+(ii) any grants made thereto by the State Government;
+(iii) any contributions made thereto by any other person or persons: and
+(iv) charges fees or other moneys paid or payable to such account in such manner as may be prescribed:
+Provided that there shall be credited to the Housing Account, further-THE U.P. SUGAR & POWER ALCO. IND. LAB, WEL. & DEV. FUND ACT,
+(a) rents, if any, realised from housing accommodation constructed out of such account.
+(b) any other money received by the Housing Board.
+(6) All other moneys received for and on account of the Fund shall be apportioned and credited to each of the aforesaid accounts in the prescribed manner.
+4. Purpose for which the Fund may be utilized. (1) The Fund shall be utilized for the purpose of financing measures promoting the welfare of labour employed in the sugar and power alcohol Industries, including housing provision of dispensary services and the development generally of the sugar and power alcohol Industries.
+(2) Without prejudice to the generality of the foregoing provisions, the money in each account of the Fund may be utilized to defray: (A) Housing Account.-(a) The cost of erecting, maintaining, repairing housing accommodation for labour employed in the sugar -and power alcohol Industries and of providing services and facilities connected therewith;
+(b) the cost of preparing schemes, and acquiring any land or purchasing any property required, for the purposes referred to in Clause (a);
+(c) the grant, subject to the previous approval, of the State Government, to a local authority, housing society or the owner, agent or manager of a sugar or power alcohol factory of money in aid of any scheme approved by the Housing Board for the purposes referred to In clauses (a) and (b):
+(d) the allowances, If any, of members of the Housing Board and the amounts desirable to the account under sub-section (1);
+(e) any other expenditure which the State Government directs to be defrayed out of the Housing Account of the Fund. (B) General Welfare Account.-(a) The cost of measures for the benefit of labour employed in the sugar and power alcohol industries directed towards-
+(i) the improvement of health and sanitation, the prevention of disease, the provision of medical facilities, maternity and the improvement of existing medical facilities, including the provision and maintenance of dispensary services In sugar and power alcohol factories, the owners of which do not receive grants-In-ad under sub-section (3), the promotion of Industrial hygiene, and the undertaking of medico-social investigation;
+(ii) the provision of water supplies and facilities for washing and the Improvement of existing supplies and facilities.
+(ii) the provision and improvement of educational facilities including libraries, reading rooms, community wireless listening:
+(iv) the improvement of the standard of living, including nutrition, amelioration or social conditions and the provision of recreational facilities. LAW RELATING TO SUGAR INDUSTRIES IN UP.
+(v) the provision of transport to and from work.
+(b) the allowances, if any, of the members of the Advisory Committee and the amounts debatable to the account under sub- section (1);
+(c) any other expenditure which the State Government directs to be defrayed out of the General Welfare Account of the Fund. (C) Development Account. -(a) The cost of providing facilities for imparting technical education and training connected with the manufacture of sugar, alcohol and products derived therefrom. including the growing of sugarcane, and the utilisation of byproducts of both industries.
+(b) the cost of providing facilities of all kinds for research connected with the growing of sugarcane and the manufacture and utilization above-mentioned, including the financing of pilot and large-scale trials.
+(c) the cost of providing facilities generally for the development of the sugar and alcohol industries Including the building of roads and the provision of facilities for irrigation.
+(3) Notwithstanding anything contained in sub-section (1) the State Government may, out of the General Welfare Account of the Fund, pay annually, grant-in-aid to such of the owner of sugar and power alcohol factories as maintain, to the satisfaction of the Commissioner, dispensary services of the prescribed standard for the benefit of the labour employed in their factories, so however that the amount payable as grant-in-aid to the owner of a concern shall be determined from time to time, by the prescribed authority in the prescribed manner:
+Provided that no grant-in-aid shall be payable in respect of any dispensary service maintained by the owner of the sugar and power alcohol factories. if the amount expended thereon, as determined by the prescribed authority is less than the prescribed sum.
+
+## Provision 5
+
+5. Expenditure from the fund.- (1) The following expenditure shall be debit able to the Fund:
+(a) all expenditure incurred in connexion with any of the purposes mentioned in Section 4;.
+(b) the cost of administering the Fund and the salaries and allowances, if any, of the Commissioner, Inspectors, Welfare Officers and other staff appointed to supervise or carry out measures financed from the Fund.
+(2) The expenditure debit able to the Fund shall be apportioned between and debited to each account of the Fund in such manner as may be prescribed.
+(3) The State Government shall have power to decide whether any expenditure is or is not debit able to the Housing Account or the General Welfare Account or the Development Account of the Fund, and its decision shall be final.
+(4) Before incurring any expenditure from the Fund, other than expenditure of a routine or urgent nature the State Government or, as the case may be, the Housing Board, shall consult the Advisory Committee. THE U.P. SUGAR & POWER ALCO. IND, LAB. WEL & DEV. FUND ACT,
+(5) The State Government may, from time to time. give such directions as it thinks fit in respect of expenditure from the Fund,
+
+## Provision 6
+
+6. Administration and management of the Fund.- The- management, administration, control and custody of the Fund and the application and payment therefrom shall be in accordance with the rules framed by the State Government.
+
+## Provision 7
+
+7. Audit of accounts.- The accounts of the Fund shall be audited annually by a person appointed in this behalf by the State Government and a copy of the report shall be sent to the State Government and the Advisory Committee: The audit report shall be considered by the authority managing the Fund and the action taken thereon shall be intimated to the State Government.
+
+## Provision 8
+
+8. Publication of accounts and expenditure.- The State, Government shall publish in the official Gazette each year in the month of February an estimate of receipts Into and expenditure from the Fund together with a statement of accounts and a report of the activities financed during the previous year from the accounts of the Fund:
+Provided that. when Fund is constituted for the first time such publication may be delayed until and including the month of June next following such constitution.
+
+## Provision 9
+
+9. Investment of moneys in the Fund.-The State Government may, from time to time, Invest any portion of the Fund in securities of the Central Government or in such other securities, Including fixed deposits in banks, as it thinks fit and may dispose of such Investment or vary them for others of a like nature.
+
 ## Provision 10
 
 10. U.P. Sugar and Power Alcohol Labour Housing Board.— (1) The State Government shall, by notification in the official Gazette, constitute a U.P. Sugar and Power Alcohol Labour Housing Board to prepare and to carry out, subject to the previous approval of the State Government, schemes financed from the Housing Account of the Fund for the provision of suitable housing accommodation for labour employed in the sugar and power alcohol industries and carry out the other functions of the Housing Board under this Act.
@@ -31,9 +113,15 @@ Provided further that where, in case of any person who is by virtue of a remissi
 (2) The members of the Advisory Committee shall be appointed by the State Government and shall be of such number and chosen in such manner as may be prescribed:
 Provided that the Advisory Committee shall include an equal number of members representing Government, the owners of sugar and power alcohol factories and workmen employed in them.
 (3) The Chairman of the Advisory Committee shall be appointed by the State Government.
+
+## Provision 13
+
 13. Appointment and powers of officers.- (1) The State Government may appoint a Labour Welfare Commissioner and such number of Inspectors, Welfare Officers and other staff, as it thinks fit, to supervise and carry out measures financed from the Fund.
 (2) Any person so appointed shall be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code.
 (3) The Commissioner or any Inspector or Welfare Officer may, with such assistance, if any, as he thinks fit, enter at all reasonable times any place which he considers it necessary to enter for the purpose of supervising or carrying out the measures financed from the Fund, and may do therein anything necessary for the proper discharge of his duties.
+
+## Provision 14
+
 14. Power to make rules.- (1) The State Government may, by notification in the official Gazette, and subject to the condition of previous publication, make rules to carry into effect the purposes of this Act.
 (2) Without prejudice to the generality of the foregoing power, rules made under this section may provide for-
 (i) the composition of the Housing Board, the manner in which its members shall be chosen, the term of office of its members, the allowances, if any, payable to them and the manner in which the Housing Board shall conduct its business, including the number of members necessary to form a quorum at a meeting thereof; LAW RELATING TO SUGAR INDUSTRIES IN U.P.

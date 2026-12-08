@@ -41,13 +41,6 @@ STATE AMENDMENT Uttarakhand Amendment of section 2.—In the Registration Act, 1
 PART II
 OF THE REGISTRATION-ESTABLISHMENT
 
-## Provision 3
-
-3. Inspector-General of Registration.—(1) The State Government shall appoint an officer to be the Inspector-General of Registration for the territories subject to such Government:
-Provided that the State Government may, instead of making such appointment, direct that all or any of the powers and duties hereinafter conferred and imposed upon the Inspector-General shall be exercised and performed by such officer or officers, and within such local limits, as the State Government appoints in this behalf.
-(2) Any Inspector-General may hold simultaneously any other office under the Government.
-STATE AMENDMENT Uttarakhand Amendment of section 3.—Sub-section (3) of section 3 of the Principal Act, shall be substituted as follows; namely:--"(3) The State Government may appoint one or more Additional Inspector General of Registration, Deputy Inspectors General of Registration and Assistant Inspector General of Registration for the territories subject to such Government and may prescribe the duties of such officers and authorize them to exercise and perform all or any of the powers and duties of the Inspector General of Registration." Vide Uttarakhand Act 24 of 2014, s. 3 Uttar Pradesh Amendment of section 3.—In section 3 of the principal Act, in sub-section (3), for the words, Additional Inspector-General of Registration and Deputy Inspector General of Registration”, the words, “Additional Inspector-General of Registration, Deputy Inspector-General of Registration and Assistant Inspector-General of Registration” shall be substituted. Vide Uttar Pradesh Act 36 of 2001, s. 3
-
 ## Provision 4
 
 4. Branch Inspector-General of Sindh.—Rep.by the Government of India (Adaptation of Indian Laws) Order, 1937.
@@ -161,10 +154,6 @@ STATE AMENDMENT Kerala Amendment of section 17. –In section 17 of the Registra
 (b) after clause (j), the following clause shall be added, namely:--“(k) sale certificate issued by any competent officer or authority under any central Act or State Act for the time being in force.”;
 (ii) in sub-section (2), clause (xii) shall be deleted. Vide Gujarat Act 4 of 2020, s. 2
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
-
 ## Provision 18
 
 18. Documents of which registration is optional.—Any of the following documents may be registered under this Act, namely:—
@@ -176,7 +165,6 @@ STATE AMENDMENT Kerala Amendment of section 17. –In section 17 of the Registra
 (e) wills; and
 (f) all other documents not required by section 17 to be registered.
 STATE AMENDMENT Himachal Pradesh
-3. Insertion of new section 18A.- In the Indian Registration Act, 1908 (16 of 1908) (hereinafter referred to as the principal Act), after section 18, the following section shall be inserted, namely; “18-A. Documents for registration to be accompanied by a true copy.- Notwithstanding anything contained in this Act, the registering officer shall refuse to register any document presented to him for registration unless such document is accompanied by a true copy thereof.” Vide Himachal Pradesh Act 2 of 1969, s. 3 Tripura Insertion of new section 18A.—In the Registration Act, 1908 (hereinafter referred to as the principal Act), after section 18, the following section shall be inserted, namely:-
 
 ## Provision 19
 
@@ -325,10 +313,6 @@ Explanation.—In this sub-section “India” means India, as defined in clause
 (2) In the case of every such person the Registrar or Sub-Registrar or Magistrate, as the case may be, if satisfied that the power-of-attorney has been voluntarily executed by the person purporting to be the principal, may attest the same without requiring his personal attendance at the office or Court aforesaid.
 (3) To obtain evidence as to the voluntary nature of the execution, the Registrar or Sub-Registrar or Magistrate may either himself go to the house of the person purporting to be the principal, or to the jail in which he is confined, and examine him, or issue a commission for his examination.
 (4) Any power-of-attorney mentioned in this section may be proved by the production of it without further proof when it purports on the face of it to have been executed before and authenticated by the person or Court hereinbefore mentioned in that behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
 
 ## Provision 34
 
@@ -718,10 +702,6 @@ Provided further that no such certificate shall be granted after the expiry of a
 (2) The fee payable under sub-section (1) may be recovered as an arrear of land revenue.” Vide Karnataka Act 28 of 1975, s. 2 Karnataka Insertion of new Part after Part XIII-After Part XIII of the principal Act, the following Part shall be inserted, namely:-“PART XIII-A
 OF DEED WRITERS
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1957-karnataka-the-karnataka-stamp-act-9554270b90-166b7f85710e]]
-
 ## Provision 80A
 
 80A. Powers to frame and publish lists of touts.—(1) Every Registrar of district as regards his own office and the offices subordinate thereto and every Sub-Divisional Magistrate as regards the registration offices within his own jurisdiction may frame and publish lists of persons proved to his satisfaction or to the satisfaction of any Sub-Registrar as provided in section 80B, by evidence of general repute or otherwise, habitually to act as touts, and may, from time to time, alter and amend such lists.
@@ -879,12 +859,6 @@ Provided that if the property so mortgaged falls within the jurisdiction of more
 (2) If, the person who has mortgaged the property as aforesaid fails to file a notice within 30 days as referred to in sub-section (1) before the registering officer or officers, as the case may be and enters into any transaction in relation to of affecting the immovable property which is subject matter of the mortgage, with a third party, such a transaction shall be void and the third party shall be entitled to refund any amount paid by him together with interest at twelve per cent. from the date of payment and also to compensation for any damages suffered by him, from the transferor.
 (3) The amount recoverable by such transferee as specified in sub-section (2) shall be a charge on the interest of the mortgagor, in the mortgaged property:
 Provided that, nothing in this section shall apply to the instruments of agreement relating to mortgage by deposit of title deeds which are duly registered under the provisions of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 58]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-- [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 5]]
 
 ## Provision 89C
 

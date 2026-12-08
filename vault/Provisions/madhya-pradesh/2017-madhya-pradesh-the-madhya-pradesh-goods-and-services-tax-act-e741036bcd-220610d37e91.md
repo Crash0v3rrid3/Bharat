@@ -633,13 +633,6 @@ Explanation.- For the purposes ofthis Act, each of the territories specified in 
 CHAPTERII
 ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/2017-the-integrated-goods-and-services-tax-act-96954e6e2e-618b2bbfc2d1#Provision 6]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 7
 
 7. (1) For the purposes of this Act, the expression Scope of supply. “supply” includes—
@@ -1066,10 +1059,6 @@ Provided that no suchrectification of any omission or incorrect particulars shal
 CHAPTER X
 PAYMENTOF TAX
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 49
 
 49. tax, ty and.—(1) Every deposit made towards tax, interest, penalty, Payment o fee or any other amount by a person by internet interest, pena banking or by using credit or debit cards or National other amounts. Electronic Fund Transfer or Real Time Gross Settlement or by such other mode and subject to such conditions and restrictions as may be prescribed, shall. person to be maintained in such manner as may be prescribed.
@@ -1310,10 +1299,6 @@ Provided that no such adjournmentshall be granted for more than three times to a
 (11) An issue on which the Appellate Authority or the Appellate Tribunal or the High Court has given its decision which is prejudicial to the interest of revenue in some other proceedings and an appeal to the Appellate Tribunal or the High Court or the Supreme Court against such decision of the Appellate Authority or the Appellate Tribunal or the High Court is pending, the period spent between the date of the decision of the Appellate Authority and that of the Appellate Tribunal or the date of decision of the Appellate Tribunal and that of the High Court or the date of the decision of the High Court and that of the Supreme Court shall be excluded in computing the period referred to in sub-section (10) of section 73 or sub-section (10) of section 74 where proceedings are initiated by way of issue of a show causenotice underthe said sections.
 (12) Notwithstanding anything contained in section 73 or section 74, where any amount of self-assessed tax in accordance with a return furnished partly, or any amount of interest payable on such tax remains unpaid, the same shall be recovered underthe provisions of section 79.
 (13) Where any penalty is imposed under section 73 or section 74, no penalty for the same act or omission shall be imposed on the same person under any other provision of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 76
 
@@ -1851,10 +1836,6 @@ Explanation. - For the purposes of job work, input includes intermediate goodsar
 (0) a person to whom a Unique Identity Number has been granted under sub-section (9) of section
 (p) any other person as may be specified, on the recommendations of the Council, by the Government, who is responsible for maintaining record of registration or statement of accounts or any periodic return or document containing details of payment of tax and other details of transaction of goods or services or both or transactions related to a bank account or consumption of electricity or transaction of purchase, sale or exchangeof -goodsor property or right or interest in a property under any law for the time being in force, shall furnish an information return of the same in respect of such periods, within such time, in such form and manner and to such authority or agency as maybeprescribed. by him in this behalf, considers that the information furnished in the information return is defective, he may intimate the defect to the person who has furnished such information return and give him an opportunity of rectifying the defect within a period of thirty days from the date of Heer usa, feat 12 FA 2017 such intimation or within such further period which, on an application made in this behalf, the said authority may allow and if the defect is not rectified within the said period of thirty days or, notwithstanding anything contained in any other provisions of this Act, such information return shall be treated as not furnished and the provisions of this Act shall apply.
 (3) Where a person who is required to furnish information return has not furnished the same section (2), the said authority may serve upon him a notice requiring furnishing of such information return within a period not exceeding ninety days from the date of service of the notice and such person shall furnish the information return.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
 
 ## Provision 151
 

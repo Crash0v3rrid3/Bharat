@@ -19,6 +19,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Form “B”— Undertaking by the person acquiring the apartment. 19
 UTTAR PRADESH SHASHAN AWAS EVAM SAHARI NIYOJAN ANUBHAG-1 In pursuance of the provisions of clause (3) of article 348 of the Constitution of India, the Governor is pleased to order the publication of the following English translation of Notification no. 3975/8-1-11-
+
+## Provision 115D
+
 115D. A./02T.C.-I dated 16 November, 2011
 NOTIFICATION No. 3975/8-1-11-115D.A./02T.C.-I Lucknow: Dated 16 November, 2011 In exercise of the powers conferred by section 30 of the Uttar Pradesh Apartment (Promotion of Construction, Ownership and Maintenance) Act, 2010, the Governor of Uttar Pradesh hereby makes the following rules, namely,:– The Uttar Pradesh Apartment (Promotion of Construction, Ownership and Maintenance) Rules, 2011 Short Title and 1. (1)These rules may be called The Uttar Pradesh commencement Apartment (Promotion of Construction, Ownership and Maintenance) Rules, 2011.
 (2) They shall come into force with effect from the date of their publication in the Gazette. Definitions 2. (1) In these rules, unless the context otherwise requires,–

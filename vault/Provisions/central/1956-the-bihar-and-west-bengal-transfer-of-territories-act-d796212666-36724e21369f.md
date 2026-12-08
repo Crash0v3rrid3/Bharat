@@ -51,6 +51,10 @@ Provided further that from the point where the first-mentioned highway meets the
 PART III
 REPRESENTATION IN THE LEGISLATURES Council of States
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation/central/7991ed400daac7fa-f5d06cd2baa7#Provision 2]]
+
 ## Provision 5
 
 5. Amendment of Fourth Schedule to the Constitution.—As from the appointed day, in the Fourth Schedule to the Constitution, in the Table of Seats, for the entries in the second column relating, to Bihar and West Bengal, the entries “22” and “16” shall, respectively, be substituted.
@@ -186,10 +190,6 @@ Provided that—
 Provided that for the purposes of such division, only expenditure on assets for which capital accounts have been kept shall be taken into account.
 (3) Where a sinking fund or depreciation fund is maintained by Bihar for the repayment for any loan raised by it, the securities held in respect of investments made from that fund shall be divided between Bihar and West Bengal in the same proportion as the public debt referred to in sub-section (2).
 (4) In this section, the expression “Government security means a security created and issued for the purpose of raising a public loan and having any of the forms specified or prescribed under clause (2) of section 2 of the Public Debt Act, 1944 (18 of 1944).
-
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
 
 ## Provision 29
 

@@ -831,10 +831,6 @@ Provided that an officer or employee shall be given an opportunity to opt for th
 114. Members, Officers and employees of the Board to be public servants.—(1) All members, officers and employees of the Board shall be deemed, when acting or purporting to act in pursuance of the provisions of this Act or any rule or regulation made thereunder, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 and the Prevention of Corruption Act, 1988 for the time being in force.
 (2) The words „State Government‟ and „Government‟ in section 161 of the Indian Penal Code, 1860 shall for the purposes of sub-section (1) be deemed to include the Board.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 115
 
 115. Protection of action done in good faith.—(1) No suit or prosecution shall be entertained in any court against the Board or against any officer or employee of the Board or against any person acting under the order or direction of the Board or any officer or employee of the Board for anything which is in good faith done or intended to be done under this Act or any rule or regulation, made thereunder.

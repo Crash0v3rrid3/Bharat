@@ -11,18 +11,6 @@ Original: [[Statutes/central/1986-central-warehousing-corporation-staff-regulati
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 8
-
-8. f^r^r ^1 xtfa:—(1) fwr ffr ^rr « Pr/rfer •rc^i ^ (% SJ?PT (2). (3), (4) afre (5).% fimftiRt %^i qftftrfe-2 % firftf^r ^ <rsff sft vp^ % ^i^ite^m; % fe cprr Krfirar ^rr ^5 fsr«% ^ r q^ ^ *ft xpffy % feq jfsn; f%tr ^ | t^ ^ ^ ^ fv w ^ ^nsKR era Hrerar ^r H^TT^RI fon *wr
-(1) ^ ^Kjfcnrn: fe?pst ^rw H iBrai w a^rroTJTff W?WF" |, J'Rfr Ttor sprer
-(a) PnrfT =PT &qr ^ jrtaOwfixr '^tr^TnGff % **rrf #"? ?r srmfrr era; % Prt*j *it feir =IT «3>*u i =nw 'sre <PK. for- £wfer srrftrmt rrrr % fkftfe: ^ if ^f, <fi w xrw ^ ^sif <rt% ?r %^?r q% ^^anit era" 5r srrrfara ^rff =R fon^ for q^ jru<tf<.-t> <fe % ^r?^i (t cnn *rr<t ERMt =f0" frfipr 3? fe$ ftfoctfk <jfe # ^ gg sit ftrPrer ^c ^%irr qt< grnst w ^ ^«i ^rr^n
-(3) ^ fqfwff 5j feat (ftytm % ^ l ? ^^ t%xfi ^.Tir^ff^. wa- % ^v&t 3T5Rf ft^sr'r- a*« scfepf ^s- % P r^ fern ^r:5^i §t, ^ frityiWft, fi^t Pr={t «3 % &{m % w?fe % feq, stfefJrd^r sr?j;
-(9) %^W tnkr feit Trar ^P3m »T^T Prw^t ^§ tT'roa % fiw fsnw ^fej traced ,« ^ f er ^ fee 5t^ S^CWT TJTT %\, ^ (Mfl(«ft{ fT sror q^T ft^i: * sni-treaifta fen cnn, ftgtr^fW ^ 1 . 9:'<i^8irt ^ r fa ^ fen srfeqi - UH^RE?.fen ferr, n^V feife3- ^ ^ g-e^ cr^ err^r ^ f - i? •R ti^Rr. fegi..m - ^fenn
-(4) tjfefhn trefe ^r ' ^ nr "fet%^ <J<J %• iunw «i^sff srg ftferfw fen =nw 1 1% g fejfej & 3^, ftprfer sfirsrfr gro srew few ^rr ^nii 1
-(5) =r|t fegt s^rr& ^-finft q< SPC feirfear ?R5r, f^ftv^r ^rr~^r'fen s^t^w ?fi fe^fer ^t% % sfe ?5 fe# T< T< ^fefe^^r irpmV fefesffa ^ ^ fen «^r <Eter f^w sra st Sranr ^T ^ w n: srfafe^fer TC *rf%fes?q- ft^r *ft-crn^t i ^t' eft w sr^n: trwr^ft ^r ^ t r ot srfgfe^fej TC afeafsra >crwr <?<u % ^ sr ^ sftefe =rfe?>3T n^n fe^sr ^ eft, ift^ttr ^ craftr % sfcT ^t ^tn^ft 1 ci^nfe, w% qfe*ddi «n: "JTUR ^f <rttrr aft g^r fre
-(2) qfefes 2^^M<r»iid ==ra^ <ref%twa^ sft^fa jfreftaar.^f ^n^rr ^c?ft ^Vnt J n^ft ^ ' ii ^ ^a^r { 3) " S*ft sf^fipff 5T ^9 $Wt*F? % fen: «PP ^T . srfa^iTt % ^ii5T ^xfi ^t«ft fe% ?r^ E^ZV % fen « *ifeg wr gfefa ?rcr fe^crc few^rrnTr sfk g fe^epp ^tf srcr, 'cnprfSpff ^ =^m % £3, inftT'T 3.- srpsrc sfk =nf*re*r- ^FY *rRi-MJ"4c;i ^t" 3TC<r srrct fen ^ *nui <ui x&f&M 12- %^r % fen ?rft^:—fe^r % trdW fe^f!
-(1) feqw % wfta %wtf tFfgfes snfar, *Fj$faa =p|f *fr &^r ^?ft ^# 1 ^n«4ifd 3JY5: %&i swft % fen s r r c s r — fw - 13. sifirerof:—-g^ft ^^ifoff ^ w «Rfir % ist %w *J fe^ferJif qr?:% *f *F£jfea Bnfesft, fen nw sftrew ^ra- ^PC^T jftjir sfH: n^" T:&enn sia^jfea: 3W=nfetff zftx tp*r-aifepft' % s^pff % ^in»ft-1 " , •' ?-:-: fefaaaT afK w^r ftnwa st ^nnw » s^Q ' -. --:•
-
 ## Provision 00
 
 00. 0Tgft 0010 0 at s5r00T0T artr 0 -•SCRTH =10 00C0 0^07 I ( 4) ^ ft f%0T «h0MJ<t 0T ?T0T & 00=500 ^X% 0T f?T0 0it 0itf wfartftg mfer ^prrera" % f%0t 5 4- t00Tf % 07=r; 0 «f0r0ncDf:—( 1) =*Jf 0t t0f0?00 ^ 0f<.«ii0t0w 0T 30% e ra OTrca" 0rc ?t 0j0^qft f Wt 0% 5=50 0T ?0t- % J00if 0T 30ir 0ft ^10. 0T i0j 0tfa ^ T: 0Y ^ 0T ft ^n? afk «r^-0T^0T T3TB00 q?0t 0T - fti000 0fe 0tf |; 3frC - vrnrPFF Hifew^t, 010^0 %t 0f0fl0ta0f 0^ ^ 0 10 =fJf0^T gtt f lj f wt ?P0 % f00Tf 0T 500 0ft 0i^0T 1 fm <rx 0 0 ^r 0^0, fer% n mfer 0=00: oftr^ra" 0X^5 0f f% 0T0 f00SRT 0tf 30 35T? 30f0f000 %t 0f 0t, vpi 3fK 5fr 0^0 ^0 ft«00 %t 0fr ( l) - T. f%f *r ( ). ftafecT %•. lt " f 0W0r(t ?0 05fS00 f%ir ^T0 JJT. ^ T0 =0T0 % 0JT ?00raT0 ft =rr>? eft -Hs#*i# ^t.^ST. f00Tf 0r 330 sfR?r 0it <ii<t*a 0 t00T00 JufH00<t g ra f ^ f r f ^r r?^ TI ^IT %*n"-f^__ 0^: ferr 00f 00srr =01001 007 gr ^rfc q70?r ft%
@@ -64,6 +52,10 @@ CHAPTER—I of die appointing authority;
 
 28. Pay Fixation of Deputatlonists-—The pay of (iii) All leave, except extra-ordinary leave taken otherwise than on the ground of a deptftationLst shall be regulated in ac sickness supported by a medicap certificate, cordance with his terms, of deputation as shall count for increment in the time scale mutually agreed upon between the Lending applicable to the post in which the em authority and the Corporation subject to ployee was working at the time he pro the condition that in no case the benefit ceeded on leave: accruing to a deputationist shall exceed the limits prescribed by the Genital Gov ernmenl in this regard, from time fo time. Provided that the Managing Director sr- may, if he is satisfied that the extra-ordin
 
+## Provision 34
+
+34. Joining time on transfer and pay during ment shall be regulated in accordance with joining time.-r-Every employee on transfer from one station to another shall be entitled to" such Joining time and lo such pay during the period of Joining as <iv) An cmplcvee in Croup 'B' or 'C or *D" per provisions contained in Central Civil Services who has been stagnatrnc Or put at the (Joining Time!) Rules, 1979, as amended from time maximum of the scale of his vav for two to. time. "-.. years or more mav he granted an adftoe . increment equivalent to the rate of in 35. Travelling AUowancs on Tour- and Transfer.— crement last drawn by him in his existing The Board of Directors may prescribe from time to IC32 GT/8S —7 -(iv) Furnishing false inforrnation;regarding name, time the rates at which and the conditions subject to age, father's name, qualificaOon, ability or which travelling allowance may be paid to the em previous service or -any. -other matter ger ployees in connection with journeys undertaken by mane to the employment at the lime of em them on tour or. transfer in the service of the Corpo ployment or during the course - of emp ration. loyment.
+
 ## Provision 36
 
 36. Leave Travel,Concession Encashment.—Encash
@@ -92,15 +84,6 @@ CONDUCT, DISCIPLINE AND APPEAL
 
 46. Unauthorised Communication of Information.— ._.(ip,No_ employee of-the Corporation- shah', esccpt 6) No employee shall, except in accordance with any i •with' the" previous sanction of the competent autho general or special order of the Corjioratien or in the rity or the prescribed authority, -or in the bonafide performance in good faith of the duties assigned to discharge of his duties, participate in a radio broad him, communicate, -directly or indirectly, any official M cast or contribute any article or write any letter document or any part thereof to any. officer or other .either ia.his o«n' name or ationymously, pseudouy- employee, or any other pefrson to whom he is not m o d s r y o r. in the Dame of any other person to. any authorised to cpmmtmicatc such document or infor-newspaper or periodical: '*" matiorxv ' i
 Provided that no such sanction shall he required
-
-## Provision 47
-
-47. Gifts.—(i) Save as otherwise provided In these if i n ch broadcast or such contribution is of a.purely - regulations, no employee of the Corporation shall literacy,-artistic or scientific character-" accept or-permit any member of bis family or any other-person acting-oil his behalf,.to aoccpt any gift. 4 4. Criticism of Government and the Corpora ~fe any-document pubfishe'd-nnder. his name, or in the Explanarron.: The expression- "gift" shall include name of ahy other person or.ra.any communication free tieaj^ytt,-?3033^-lo3^agA3r other service or any to^tfae.jpfess.:or any public utterances, make any other pecuniary ndvanlago -when prOT^rled by * any :statement.'which s— ' ' '. "-.-•-? person other than a hear relative or a personal friend Laving no. official dealings with.-the employee- any other law for the time being-in forcc^or any co- l-operative society for commercial purposes: Note: An employee-of.the Corporation shall . avoid acceptance" of lavish or frequent hos Provided that an employee of the Corporation may pitality from any individual or firm having take part in the registration, promotion cr manage official dealings with him.. I ment of a consumer or a house building co-operauve society substantially for the benefit of employees of
-(ii) On occasions such as weddings, anniversaries, the Corporation registered under the Co-operative. funerals or religious functions, when ihe making of Societies Act, 19J2T2 of 1912) or any other law in gibs is ia conformity with the prevailing religious or force, or of a literary, scientific or charitable society social practices, an employee of the Corporation may registered under the Societies.Registration Act, I860 accept gifts from his.near relatives but he shall make (21 of 1860) or any corresponding law in force. a report to the competent authority if the value of
-(iv) No employee of the Corporation may accept the gift exceeds Rs. 500}-. - -. any fee or any pecuniary advantage for any work done
-(iii) On such occasions as.ate specified in sub- by him for any public body or any private person regulation (ii) an employee of the Corporation may without the sanction of the competent authority. accept gifts from his. personal -friends having no offi . 50. Investment, Lending and Borrowing.—-No em cial dealings with him, but he shall make a report to ployee shall, save in the ordinary course of business the competent authority if the value of any such gift with a bank, the Life Insurance Corporation of Ind.a exceeds Rs. 250J-. or a firm qf standing, borrow money from or land money to or otherwise place himself under pecuniary
-(iv) In any other case, an employee of the Corpo obligation to any person with whom he has or is ration shall not accept oz permit any other member likely to have official dealings or.permit any such of his family or any other person acting on his be borrowing, leading or pecuniary obligation in his half to accept any gift without the sanction of the name- or for his benefit or for the benefit of arty mem competent authority if the value thereof exceeds ber of his family. Rs. 250f-:
-Provided that when more than one gift lias been 51. Insolvency and Habitual Indebtedness.—(i) An received from the same person or firm within a period employee of the Corporation sliall avoid habitual in of 12 months, the matter shall he reported to the debtedness unless he proves that such indebtedness competent authority if the aggregate value of the or insolvency is the result of circumstances beyond gifts exceed Rs. 250J-. his control and does not proceed from extravagance or dissipation.
 
 ## Provision 48
 
@@ -284,10 +267,6 @@ GENERAL MANAGEMENT CADRE I. General Mamger Group "A' Rs. 2000-125/2-2500 Select.
 ## Provision 88
 
 88. 0-40-ZOOOr ar'.ffc. -40-1200 ".; ^.-_.*;.-. 3TCT *Rff % VP&f q 3r3feT3 Sif^S 3W^ftiIT i^aTP TtfT 7 6 ' - • 9 - 10, J £nrpr/?brr arfVr- -HWj Pr' 9o-- -$*Wg «? p :V <j ( Jc^fcft: — ^ f t f i P W f r r or 28-2-1986 ^ arfogTTT^. *ft- t * ? ^, €t. /14-4f^n.
-2. *f. #T_ *«F^: €t.fl4~4/r-ZT\ ftRftr 10-0-67 5 3- *f.-tft_ S«3r.HT./l4-4/p*n. fcrfc I&-G-S?
-CENTRAL WAREHOUSING (A Govi. of India Undertaking'}-. " New Delhi, tbc Z9th January. 1988 i. -j NOTIFICATION - -.. -...... No.CWC/XTV-4/E&<ts:—In exercise ofthcpovvtscOofaixtid by section 42 of ^ W < H ^ o « u as -G 1. 0) 1TibJw>egul<tioas ray be called (he CcaJral W^rc^t^j^CnrporaTfe'^iafiJ (fourth Amcndrocal)Reguialioos, 1988- J ' '•'.-$&-:-• '• •'-- '"??*:X~_i--'---~ *v ' -' • ) .... > r • ohuio relating theitto^tlic f o n o ^ g ^ M f l ^ ^ i a a ' d S j l r k s r e i a l i ng thaelosh^"& feci ted," nanwly:—.. " • • "- - - ": ^r Namaoflhepbst Cbsslficaiioa -No. of posts Scale of pay Whether - -' Jvfctfacxl of' selection'- •"* -trcniitnicut post or Boa- >i-5" '^l-''" selection, post;.^---. -, '-•-I -1-"4A. JuniorTechnical Gfoup^B^ 2 - Rs. 650;3O-74O- Selection - Deputation Exajwiner 35-8IO-EB-35-EB-40,1200. ': - - ' * ?.?f. ?. ^ -.? In case of icciuitoem by Educational and Ago limit foi Whether a g e '" Remarks promotion/deputation, post other.«jBalfJBcations directreett. -," JimitAnd other from which to bo roado "i eqtiired'fbi direct " '• qualifications .- - ?*•?'". - - • •.-. "^'?'?PP'yto .-•-•'- jo 11 Dopotstloa: Not applicable Nil.' Suitable- officers (TOID Ccouel Public Woifcs Departiacnt/ Military Engineering Service/ Public Scctoi Undertakings, -under the Govt- of India having atloast two • years - _- -experience in Civil Constu-truction Worts at the level of Assistant Engineer or cqaivalcnt rank.. - " ***t* < V,fc"TARTI^A^^ra^>cr^onridHflriagcr NOr:-^Hi9 ^"'sbbie^icntly-'-aiijcndcd vide:-*"' '"',;"-:''"- *-'"-?*!?~:i""":r''.'•'*.".
-1. No. OVvQrO_TOnVV--44/fEfesUtt. dfteetteedd II--44--BB77,; '.*•"•
-2. No^CWG/XpiM^lt daJcd;T9^6-S7-
 
 ## Provision 11
 
@@ -296,63 +275,6 @@ CENTRAL WAREHOUSING (A Govi. of India Undertaking'}-. " New Delhi, tbc Z9th Janu
 9. f iw #. SBS£. gV M / 4 ( W: ft=ri<: 26-10-1990
 12. ^"Jir <fl. ?Wl Vfr l.4J4^gS ft^ 08-02-1991 t ANTRAL WAUEHOUSING CORPORATION (A GoA-t o! India Undertaking^
 NOTIFICATION New IDolf.:. the 17th May, 199! 42 or the WivrihouMij; Cursors:nns Act, 1962 (58 of 1^62), the Centra! Warehousing Corporal ion. with itic prior sanction of *oc Central Government, hereby, make; the following regulations further to amend the Central Ware housing Corjioraiion (Staff} Regulations, 1986, namely - —
-1. (I) These regulations may he called the Ccntr.il Warehousing Corpora tion (Sta'I), Thirteenth Amendment Regulations, 1991. - H T~
-(2) They shall come into force on the date of their publication in the Official Gazette. II. In regulation 52 of ibc Central Warehousing Corporation (Staff) Regulations, 1986, to sub-regulation (iii), for the letters and figures 'Rs. 2,500", the words, letters and figures "Rsjo;000 l-n case of Group "A* and group 'B' employees and Ri. i.OOO in case of Group *C" 2nd Group *D' employees" shall be substituted. R. N. DAS, Managing Director. Note -—The Principal regulations were notified vide No. CWC|X1V-4| fcsft. dated 28-2-1986 and sul<seqeently amended vide:
-1. No. CWC|XlV-4jEstt. dated 1-4-1987.
-2. No. CWC!XiV-4;E:ftt. dated 19-6-1987.
-3. No. CWCjXrV-4'Fstt, dated 19-6-1987.
-4. No. CWC!XlV-4{E'tt_ dated 29-1-1988.
-5. No. CWCIXlV-4Estt. dated 24^)6-1988.
-6. No. CWcixiV-4|Rcctt. dated 9-6-1989.
-7. No. CWCjXIV-4(Recti dated 24-11-1989. S. No. CWCJxrV-4|Rcctt dated 15-10-1990.
-9. No. CWC;XIV-4!Rcrtt. dated 26-10-1990.
-10. No. CWC:XIV-4|Rcctt. dated 30-11-1990.
-11. No. CWC!XrV-4iReett. dated 21-12-1990.
-12. No. CWC!XIV-4;Reclt. dated 8-2-1991. m )"h f r ^ ^ d o - p c^ \\8-. &ntf *i rt. (rT<r<.1-127 RKGUmSRED NO. O <D.N-> 127
-E X T R A O R D I N A RY PART M-^Sec»ioc 4 rUBLISREI) BY A l / T H O R nY « 41) No. 41 NEW DELHI, FRIDAY, OCTOBER 4, 1991/ASVINA 12, 1913 Scpnmlc I'aging is given lo this Part in order (hat i< may be filed HS a separate compilation ffS ffc*ft. 4 IT^ffT, 1991 i- fi) w PrT=r<r*ii *> i^fpt 'irrt-q f-p;t (=r»r<TCt) ^Vr^Jt ^sfrflT M m, issi T^I arrq^r i Tr^tr wrr;r:--2000- 125/ 2- ^renn era afH *Ps«rt mat 2350 «i<3 era 1 25?3Gr/91 <*> ~ \ \ 9-THB GAZETTE OF INDIA: EXTRAORMNARY PART HL—SBC. U 11 tsv* rrprn^i V* {2) *=zrc «T*TT/trarCt aw $ -oaten: crftufai % « T* 3 *4 >a "PW 'a. trtfisw; wfwar *5<r-*" >;. isoo- T<J=> («") 7s sfora stafa era tnur tF=wr attft aiff sr<i 1 <s f wr^ijt tifsmHt wftpj'ai/tra a^ere/avrWFP vft-Prafra n" fetfti •t=nwtvrr wfax TVT *<T& HfaPrflpFT IT WPii'dt't •:
-(1) ^aW awrt/awrft awi a aqn Peat ai-crd Ppw/flT*ni apn/wf*rf*** fui^anr* srret wffJar wn a f fs <F; T* e f w it:—awr Pjtea 28-2-1986 <t sm at. rt?a_ gtj 1 i-i|niw SRI trfisfffsra Pes 1^ ^."ffai ST< ^ pp=rt?rf«a SRT
-1. "«*. f=c^- A./l^-4/WPFrt {5RHT J-4-57
-2. *. t ^. «Tr./i*-</pm:itfiFrnr 19- 6-87
-3. at. **w. *./j.4-.</|«irmfipn* is-6-87
-5. «ft. **w. aV/i^x/wrrafiaW 2<-6-88
-6. aV. r»cj_. al/i <-4/tKFl ppjte 9-e-ss
-7. at. x*w. at.fn-^HrflBate 2<-i>-88 - I Z o-13 €l. t^J. -ft./M-t/^Sffen: 17-5-91
-CENTRAL WAREHOUSING CORPORATION (A GOVT. OF INDIA UNDERTAKING)
-NOTIFICATION New Delhi, the 4th Oct, (991 No.CWC/XlW4/Rectt-—Io exercise of the powers conferred by section 42 of the Warehousing Cojfe poratipn. Act; 1961 (58 of 1962), the Central. Warehousing Corporation, with tfao prior approval of the Central Government, hereby, makes the-following regulations further, to amend the Central Warehousing Corppration (Staff) Regulations, 1986, namely:— I. (I) These regulations may be called the Central Warehousing Corporation (Staff) (fourteenth Amend ment) Regulations, 1991.
-(2) They shall come into force on the date of their publication in the official Gazette.
-
-## Provision 5
-
-5. No. CV/CjXrV-4}Estt. dated 24-06-SS '•, -- 12-8-4 THE GAZHTTE OF INDIA: EXTRAORDINARY (P*XT HI—Sec. 4J
-6. No. CWC!XlV-4|Rcctt dated 09-06-89 ?. No. CWCjXlV-4(Recti o'atcd 24-11-89
-8. No. CWCjXlV-4'Recti dated 19-10-90
-9. No. C WQ XI V-4| Recti dated 26-10-90
-10. No.'CWCiXIV-4|Rectt dated 30-11-90
-11. No. CWC!XIV-4|Recil dated 21-12-90
-12. No. CWC;XIV-4!Rec!t dated 03-02-91
-13. No. CWCIXIV-4fRccU dated 17-05-91
-14. No. CWC|XlV-4|Rectt dated 0-1-10-91
-15. No. CWC|XIV-4lRccit dated 1S.12-92 * ' Printed by the Manager. Gov:, of India Press, Ring Road, New, Delfai-llb064 and Published by the Controller of- Publications, Dolbi-110054. 1993 Yj~ \ (\CtT\cr*^d <Yrvy^h - "2-3-*f?re§f- Tt- '{^-'•33004/93. •;:,:-i r; JtKOD. NO.- DJL.-33004/9J * • >. ? •• m.z PART itl—Section <( rOW-lSHED BY AOTHOR1I V «. No. 8J NEW DELHI, WEDNESDAY, FEBRUARY J7, 1993/MAGHA 28, I 9H <na KI-V *r TV=T TO *rwj ?3 sTfii ?f ?ar?nf fee q<t awr wspj ^ <rsr *r $cpjra»c Paging is given lo rt><3 I'art iu Older tha< it may bo filed as s " -' separate cwuipDfrtion sro wftfe: *jfc fife «qrsranS 51 1 fwfijfe* (>«ra flX-CTt S3 3T^T) *V Bgwar « B ^.— *i fear. 17 <r.;wtl. 1993 «ftlfWT, J 962 ( 1562 TT S8) ^ BTO <2 ZTJJ SWT nfetfl fl^^n afi fife ar*5^?t ^t fewj aw i =ra 15-Pprn (pKsxa i^sii nwci fwr (**?I^nf) firfwj. issi; •ni^ «%s ^=1% ITS TO ^ wlar* ^m-i =csf ? 1 "(6) <w=nri t=nm % fed *r=*r =s#wi «A H^ruai;? 413 GI/92 J) • 3o-% v H«.:.-'.-•. \.: r ymi CAZhTTB OF INDIA: EXTRAORDINARY - PART —SEC. -i) ibaofi:— "(vi) The employees may lake the assistance Of any other employee of tho Corporation but shall not CWJ ptftTI a. * K*9../l4-4/?4TTrr ffan; 2S-2-19S6;'." engage a legal practitioner for the purpose unless the person, nominated by tho disciplinary authority fs a legal practitioner. The employees may uisct take tho assistance of any retired employee of jhe CorporBtioo subject Jo the following conditions;—" I. Sf. 81- c=5$. WI./n-4/t«."ITTI isSTO: •11-04-37
-(a) the employee concerned- should have retired from t w. aV. ^ f jv wr./i;«/wrpn fc=r4V~iVo6rS7' the service of the Central Warehousing Corpora ;i. a. at; w a£ si!fu-<|?iR?ir ftrre iwo6-s? tion; -employee who is a legal practitioner unless the authority is a legal practitioner; 7- O. *&. Ve^,-- aS./l-t-4,\Wt f<Aftf 24-1 1-S9 fc) the retired employee should not have io any man ner been associated with the ense at investigation si =r. a>. r=rf. wr./i-j-4f*ai fcrrc uno-su stage or othrrwise. in bis of5cial capacity; and shall satisfy the Inquiring Officer that lie does i i - a. at. S=F$. si./n-j/agi fofT 21-12-flo not have more ilan five cases in hand including the case in qucsiioa."
-
-## Provision 9
-
-9. «"t..^I.m./)4-"4/jral J<=IT<P 26-1&-J990' of special pay being treated, as part.-.of " '-' - -»•. -.. " - •• ' -I. -, basic pay on promotion to, a higher post . shall be.admissible, provided the total'_ of. •-'?:-" "— •- '•,• -.,;*r-v '- "''.' '*-" *. the broken periods lakrn-together is " n ot > '.' '" less lhao three j>cars. - In other cases''the.
-11. %lS^J.H>./l4-4/»rat f<^I^ 21-12-1990- pay in the time scale of the "higher. post_ shall be fixed," "under the - normal irulcs.'
-12. BL3r^J.fii./l4-4/»raf f?=lt?r-8-2-1991 with r:fcrcncc to the basic pay drawn" 'in the" lower post (excluding the special pay); where this' results in drop in emoluments, 13- ai.?SW.Hir./l4-4/«raT fiFTR: 17-S-1991 the difference between <he pay so fixed and the pay plus special pay drawn in the
-14. ai-3?<^_gi./j<.</qS l^ri« 4-I(H991 lower ros< shall fee allowed in \hc form'of personal nay to be absorbed in future in 16- «V.3V?0.3l./l4-4/^at i53K: 29-12-1992 (iii) In cases referred to in sub-clause (ii) it - should be certiScd that the employee-• • pay in the lower post but for the promo J *.* ) » I ' ~> ? - 1 3 9- J TH£. C AZETTE OF INDIA: EXTRAORDINARY-^. I PART IU—Sac. J
-(b) When (lie special pay b tot in lieu-tjf n substantively the lower post carrying special pay in separate higher scale of pay •— lieu of a Scparat: higher scale. This exemption shall not be available to employees with substantive posi In a case where 'he special pay drawn by " an tion in a cadre and holding a post carrying a special employee in Ihc lower post is noj in lieu of a sepa pay io lieu of a separate higher scale ia rhc cadre rate higher scale, protection o( special pay on pro as confirmation of officers in the cadre is nol made motion to another post shall bo subject to the fol against individual post. The condition of drawol of lowing conditions, nnnicly:— special pay in such posts continuously for not less
-(i) The special pay graat'd for specific addi- than three years shall be applied in those cases. lions to duty or for arduous nature of work --.lull be protected «?ri promotion by I!-. Tltc certificate of continued drnwal of special grating u personal pay equal Jo die duTcr- pay but for promotion in cases, wher; special pay-- ence between pay plus,:pccial pay drawn is in lieu of a higher scale of pay and has been in the iowcr posl and the pay du; in ihc drawn continuously for al IcasWthrcc years, shall higher post on the basis of the basic pay be dispensed with. In other cases, such a certificate in the lower pos'. shall be insisted upon. (iij It iuti%i be-certified mm but for his ap 111. It may happen that u senior person promoted pointment 10 the other post, the employee to the higher posl before completing three years in would have continue-.! to dra\v special the special pay post draws less pay than his junior puy- who is promoted after completing three years in the
-(iii) The protection shall-finlv be for so long as special pay post. Where such cases occur, lli; pay the employee could) have continued to of the senior shall be stepped up to the level of pay draw tlic special pov of the junior from the date of promotion' of "lit; loiter, provided the junior was not drawing a higher fiv) The personal pay shall be absorbed in pay than the senior from time to time in the lower subsequent increases <•? pay. po»t and the lower and higher posts held bV the junior and the senior bclonfc- to the same cadre. (_v) The fallowing types (if special pay shall not be taken into aeic-unt for fixation of NOTE 3:— pay in the high;r post:— In cases where Ihc special pay in rcsp:ct of the
-(a) si>ccial pay drawn in a tenure post; same post.has been enhanced during the preceding three years of the dale of promotion, the rale of
-(b) special pay granted;or service in parti special pay to be taken inlo account for purpose of cular localities pti account of remote tixniion of rwy in 'he higher posts, shall be the ono ness tmhcalihincv:. severity of climate, drawn immediately before the dutc of promotion, etc., like Andcman: Special Pay, In subject to the fulfilment of other conditions govern ner Lines Specjal Pay etc. ing fixation of pay in th: higher post, fs laid down
-(c) Deputation (Duty) Allowance or spe in various orders issued from time to tunc. cial pay drawn in lici U»cr;of_ B- B. PATANA1K. Personnel Manager Is'OTE 1:— Note;—The principal regulations were notified Special pay.of Cashiers. Co.iptists and Machine in the Gazelle of India vide Notification No. C W C| Operators shall not be treated *• special pay in lieu XlV-4|Estt. dated 28-02-1986 and subsequent^ of a higher scale of pay. amended vide:— Accoiding to sub-clause (|i) of clause (a) of sub- 1. OVC/XIV-4/Esti. dated 1-4-1937. regulation (i). ihc special pny in lieu of a higher 2. CWC/XIV-4/Estt. dated 19-6-I9R7. scale.•.luMild- have been drawn continuously for o 3. CWC/XlV-4/Estl. dated 19-6-1987 minimum period of three yc?.zs. on the date of pro 4. CWC/XIV-4/Fstt. dnted 29-1-1983. motion for it lo he treated ns part of basic pay. It 5. CWC/XlV-4/Esll. dated 24r6-l_? R is clarified that v. here such S"ccinl pay has been C. CWClXIV-4lRcctt. " dated ! 9-6-1989 drawn fur a miii'tiuini pcrhjd "c f three years without
-7. CWClXiy-4lRcclt... dated 24-11-19H0 break in mote than tine post within the same cadre or department, the total period shall be taken in:o 8. CWClXIV-4lRccH. dated 19-10-l990 account. In ca-'cs where Ihc quantum of special 9. CWClXlV-4!Rccit. dated 26-10-1990 pay drawn in different posts shall be taken into ac 1 I. CWCXlV-4lRectL dated "21-12-1990 count for the purpose of flxltian of pay in the hig 12 CWClXlV-4Rccti. dated 8-2-1991 her post..». •..
-
-## Provision 18
-
-18. %.M-ftV14-4—naf Icpire 18-03-9-1
-(c) sexually coloured remarks;
 
 ## Provision 19
 
@@ -403,23 +325,6 @@ NOTIFICATION New Delhi, the 28th January, 2005 JVo. CWOXIV-4/Rcctc-— In exerci
 25. CWC/XIV-4/Reclt. Dated 2.12.2002
 26. CWC/XlV-4/Rectt. Dated 27.22004
 
-**Citation candidates**
-
-- [[Statutes/central/1962-the-warehousing-corporations-act-3450dcb7cf-f50ab8328600]]
-
-## Provision 10
-
-10. ?TlS^;libl4-4»#fir-ira30-n-1990 31li'<t:—
-11. XftS^Ttt./W -4 -#^^-21-12-1990 "(ii) *ra (i) ^ 3 3 ^ -w (ifi) * -sRrfa3n ^ 12- ^ 3 ^ ^ 1 4 -4 S^f fi3FT 8-2-1991 ijiTi^n^Tiaftcs^iig irosBjOT-xniK^^ anuria an^ 13. XltS^xS/14-4 H#frn^17-S -1991
-14. ^lS«?^.50l714T4Mal"ft:lP5 4-10-1991 3jqfij git fe^^ir % i r^ if %=??to xngm sra ^^ f¥wf ni
-15. TJts^XlL/14-^lS3rf%:ira'18-12-1992
-16. Tfl.^*$."&/14-4-Miff ^TRV 29-12-1992 aft. ^fl. •HRCR, xgre^Rra («wPIiv)
-17. lib^3.xft./14~4 -H3ifiara 17-2-1993/15-12-1993 tfem-Jn/IV/3f«roOT1O3/200S IS. lfl.S5f^.^l/14^4M;cr5fiai«S-3-1994 - 195' /
-19. iS-'Sse'i-'al-14-4 K3tft?tFfi 28-3-1995 rules and orders issued by the Central Government in respect of trcatrncit of period of suspension in respect of •jo. AT^^^./I4-^-K#f<nF*> 14-11-1995 Central Government employees."
-21. «L,SSg^fft./14-4'SaTfi7JFE30-4-1996 O. P. BH ARATI. General Manager (Personnel)
-22. #.^E^.^ft'714-4 Heft fi3IT7J8-5-1998 AD VT43iyrV/E.xty 7103/2005 Note: The Principal regulations werepubtfshed in
-23. ^.^^.^jt/14-4 M3lfif=ir519-4-1999 the Gazette of India, Extraordinary, Parl-ni,Section 4 vide
-
 ## Provision 0
 
 0. P. BHARATL General Manage; (Personnel) tADVrnWV/BayJl 03/2006} -199-Note:—The iPrincipal regulations were published'in the Gazette of India, Extraordinary, Part-Ill,. Section 4 vide No. CWC/XIV-4/Estt. Datqd 28.2.1986 and subsequently amended vide:-
@@ -457,4 +362,12 @@ NOTIFICATION New Delhi, the 28th January, 2005 JVo. CWOXIV-4/Rcctc-— In exerci
 24. ifigSz^kJlfr* ^fi^*10-06-1999/**30-06-1999 L 2(v-lft"5^^/14-4 ^ t >^ 27-02-2004
 27. 1ft<Jar^W14~4 ^Si%Tf^*30-<>7-2004/s*31-07-2004
 29. •*fUsf*J.'at/14-4 ^t^TPS*01-O2-2O06/*'O8-O2-:2O06 30- *5Use^tlU14-4 •mr f^jRj * -03-2006T* 10-04-2006
+
+## Provision 23
+
+23. GWOXJV-4'RcciJ.Dalcd*19-04-1999^''2(.-4-1999
+24. CWCVXrV-4/P.ecit. Dated * 10-06-: 999;** 30-6-1999
+25. CWC/XI V-4/Reoti Dated * 2-12-2(1027**05-12-2002 26 C\VC/XT\M/Reca. Dated 27-02-2004.
+27. C\VC'XlV-4/Usca.Datcd*30-07-20{l4/**3i-07-2004 28 CWC/XlV-4/RccM.Dated * 28-01 -2(X)5/** 11 02-2005
+29. 0^3^4&m&m^*&l^Wfa!^M^%^
 

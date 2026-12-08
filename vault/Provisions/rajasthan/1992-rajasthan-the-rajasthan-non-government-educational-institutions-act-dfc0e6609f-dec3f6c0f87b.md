@@ -144,10 +144,6 @@ CHAPTER-VIII or purporting to be done, or for any damage caused by any action ta
 39. aifizfimétmfiefifinfianflmufimw.~ mmfifimm W WW fififlfififlfifififi'flififififififififimfifififiifii 3?. Removal of difl'iculties - If any difficulty arises in giving fifiqfifififi‘flmfitmmfiflfififfifimflimgfififigmfi emwmemmwmeemhmmmemm effect to the provisions of this Act, the State Government may, by general or special order published in the Official Gazette, give such fitmfié than. mmmmmmmweml 30 mm 111 nmfi 1111111111211 aifitfinri, 1939 Elm 410.7113. $111143 memfitmmfiihfiimaififian, 1989 31
 40. Overridingeffect ofthe Act - The provisions ofthisAet shall instrument having effect by virtue of any law. receiving aid outofState funds by making special provision
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 40
 
 40. 31fi1fiunanaw1fifima‘m— 111 Wham, e111 1ft forthe advancement ofsocially and educational1y backward Wahwmmmmfimfiwmmhfigqfimnfiefll classes ofeitiaens and the Scheduled Castes and Scheduled ' 41. Courts not to grant injunction - Notwithstanding anything

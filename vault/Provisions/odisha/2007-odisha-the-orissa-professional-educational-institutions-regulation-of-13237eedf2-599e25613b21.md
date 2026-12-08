@@ -92,10 +92,6 @@ Provided that no such member shall be removed from the body without being given 
 (c) receiving evidence on affidavit and issuing commissions for the examination of witnesses and for local inspections.
 (12) Any proceeding before such body shall be deemed to be a judicial proceeding within the meaning of Sections 193 and 228 and for the purpose of Section 196 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 5
 
 5. Prohibition of Capitation fee.—(1) No capitation fee shall be collected by a professional educational institution, sponsored institution or by any person who is in charge of the management of such institution, from any candidate in consideration of his admission to or continuance in any course of study or his promotion to higher class in such institution under the management.
@@ -144,10 +140,6 @@ Explanation. - For the purpose of removal of doubt, it is declared that clause (
 Explanation. - The expression "expenditure on Administration and Maintenance" means and includes Salaries, Dearness Allowance and other Allowances, if any and benefits like Provident Fund, Gratuity, Insurance, etc. of the teachers and other members of the staff of the Professional Educational Institution required under any regulations or resolutions or norms or guidelines or notification or orders of the State Government/ BPUT/AICTE as the case may be.
 (2) The Fee Structure Committee may determine different fees in respect of different courses of professional education being offered at different institutions depending upon the facilities available and for this purpose it may place similarly placed institutions in broad groups:
 Provided that the Fee Structure Committee may allow such institution to collect a higher rate of fee from NRI and the fee so collected over and above the fee determined for other students in that institution shall be utilized for awarding freeship.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 8
 

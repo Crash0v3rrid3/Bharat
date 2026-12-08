@@ -98,6 +98,9 @@ Provided h a t as many Presidency Magistntes, as may be considered necessary, ma
 2. Magiskale of the first class. 2. Judicial Magiskale of the first class.
 3. Sub-divisional Magisirate. 3. Sub-divisional Judicial Magislrale. . Magiarate of the second 4. Judicial Magistrate of Lhe class. second class. . Magistrate of Ihe third class. 5. Judicial Magislratc of h e lhird class.
 6. Magistrale. 6. Judicial Magisirale.".
+
+## Provision 19
+
 19. In section 29B.-
 (a) ror the words "a Disrria Magisimle or a Chief Presidency Magistrate, or by any Magistrate specially empowered by the Slate Govemmcnt," the words ''a Sub-divisional Judicial Magistrate or a Chief Presidency Magistmtc, or any other Judicial Magismarc specjaIly empowered by the Slate Government in consultation with the High Court" shall be
 (b) For h e w ords "exercise all or any OF \he powers conremd thereby", Lhe words "by such persons" sharl be subsliruled. The West Bengal Separation of Jridicial arrd Evc~crrii~~e WCSB~c n. Act
@@ -116,6 +119,9 @@ Provided furlher lhal if any Judicial Magistra~eoC the first class has, prior to
 22. In section 33,-
 (1) in the marginal note, for the word "Magistrates", the words "Judicial Magistntcs" shall be substitured;
 (2) in sub-section (I), for the words "any Magistrac". ~ hwco rds "any Judicial Magiskale" shall be substiluled.
+
+## Provision 23
+
 23. ln section 34.-
 (1) in he marginal notc, for he words "District Magistrates", the words "Judicial Magisuates" shall bc substituttd;
 (2) For the words "Court of a Magismleu, the words "COUII of a Judicial Magistrate" shall be subslimled. The Wesl Berl~alS eparatio~lo f Judicial and Ereerrlive F~~nctionAsc r, 1970. . In cIause (b) of the proviso lo sub-section (2) of section 35, for h e words "a Magistrate", in the two places where hey occur. he words "a Judicial Magistrate" shall be substituted.
@@ -177,6 +183,9 @@ Provided furlher lhal if any Judicial Magistra~eoC the first class has, prior to
 (1) in sub-scclions (1) and ( ), Ibr the words "Sub-divisional Magismrc", the words"Sub-divisional ExecutiveMagislnte" shall be substiluted; The West Be~rgalS eparatior~o f Jt~rliciala ud Execrrtive VIII of 1970.1 .: (2) in sub-scction (S), for the words "Sub-divisional Magistrate * or Magistrate OF he firs class, and any Magistnte", the words "Sub-divisional Executive Magisrate or Execulive Magistrate of the Firsr class, and any othcr Executive Magistrate" shall be subsu tuted.
 63. In sub-seclion (1) o l scction 186, for h e words "a Dislricl Magistratc, a Sub-divisional Magistrate, or, if he is spccialIy empowered in his behalf by thc State Govem~nenla, Magistrate of the IIrstcla5s", the words "Su b-divisional Judicial Maginra~e,or.i ihe is specially empowered in his behalfby the StateGovemment in consul~a!ion wil h the High Coun, a Judicial Magistnle of the firs class" shall be substitulcd.
 64. Insub-seclion( 1) olsection 187, forthe words"~islrict~ agisrate, such Magistrate sllall send the person mestcd to the Districl or Sub-divisional Magistrate", he words "Sub-divisional Judicial Magisirate, such Magismale shall send the person firresled to the Sub-divisional Judicia t Magistrale" shall be substituted.
+
+## Provision 65
+
 65. In section 190.-
 (1) in sub-sec~on( I ), for the words "Dia~ricM~ agismale or Sub-divisional Magistrate, and any orher", ~ h wc o rds "Sub-divisional Judicial Magistrate. and any other Judicial" shall be subsrituted;
 (2) aftcr sub-section (I), the following sub-scclion shall be instried, namely:--"(I A) Any District Magistratc or Sub-divisional Executive Magismte or any other Execulive Magistrate or the first or secondclass specially empowered in this behat f by upon information received from any person other than a police officer, or upon his own howledge or suspicion, that such offence has been commi~ted.";
@@ -282,6 +291,9 @@ Provided furlher lhal if any Judicial Magistra~eoC the first class has, prior to
 (1) for the word "Magisrate", wherever it occurs except in the expression "Presidency Magistrate", the words "Judicial Magistr~te",a nd for the words "Any Magistrate", wherever they occur, the words "Any Judicial Magistra~e"s hall be substimled: rile Wesr Betigal Sepamtiotr of Jrrdicial and ELrecutive F~ulcrionAs ct. 1970. West Ben. Act (Sclredr~le.)
 (2) for h ee ntry against section 124A,t he following enhy shall "Court of Session, Chief Presidency Magistrate or Sub-divisional Judicial Magistrate or Judicial Magistrate of the first class specially empowered by the State govern men^ in this behalf in consullalion with the High Court.";
 (3) in e n 4 relating to sec~ion 76, for the words "Dislrict Magismre", the words "Sub-divisional Judicial Magistrate" shall be subslimled. m,
+
+## Provision 127
+
 127. For Schedule the following Schedule shall be subsdtuled, namely:-"SCHEDULE 111 (See secrion 36.) Ordinary Powers of Stale Magistrales A.-JUDICIAL MAGISTRATES I.--Ordinary Powers of a Judicial Magistrate of he third class.
 (1) Power to arrest or direct h e a rresr of, and commit lo custody, a person committing an offence in his presence, seclion &I.
 (2) Power lo arresl, or direct the arrest in his presence of, rn offender, secuon 65.
@@ -377,6 +389,9 @@ Provided furlher lhal if any Judicial Magistra~eoC the first class has, prior to
 111. -Powers wi~11w hich a Judicial Magiante of the third class may be invested. ( 1) Power to ry juvcnilc offenders, sechon 298.
 (2) Power ro take cognizance OF offences upon complaint, section (L)(a).
 (3) Power take coguiznnct: af orfences under police-reports, seclion l)(b).
+
+## Provision 1V
+
 1V. -Powers with which a Sub-divisional Judicial Magiskatc may be invested. Power lo call for records. section 435. Polvcrs will which Judicial Magistral- may bc invesled by the Sessions Judgc. I.-Powers with which a Judicial Magismre of h e f irst calss may be invested. 11 ) Power to take cognizance of offences upon complajnt, seclian 190(l )a).
 (2) Power lo rake cognizance of offences upon policc-reports, section 190(1)(b). Tlre I'(ust Ber~gulS uporariu~io f Jrtdicial und E~ecrtrive FfutcriotrsA ct..
 11. -Powers w i ~ hw hich a Judicial Magistra~eo f the second class may be inves~ed.

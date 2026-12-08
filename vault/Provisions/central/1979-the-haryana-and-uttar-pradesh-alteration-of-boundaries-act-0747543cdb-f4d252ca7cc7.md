@@ -60,11 +60,6 @@ ALTERATION OF BOUNDARIES
 PART III
 REPRESENTATION IN THE LEGISLATURES
 
-**Citation candidates**
-
-- [[Provisions/central/1968-the-bihar-and-uttar-pradesh-alteration-of-boundaries-act-85b5edb5bd-f0680c8aa613#Provision 3]]
-- [[Statutes/central/1966-the-punjab-reorganisation-act-9f2734d1a5-926d6e3c9fc9]]
-
 ## Provision 6
 
 6. Construction of delimitation orders.—As from the appointed day, any reference in any order relating to delimitation of parliamentary constituencies, assembly constituencies or council constituencies—

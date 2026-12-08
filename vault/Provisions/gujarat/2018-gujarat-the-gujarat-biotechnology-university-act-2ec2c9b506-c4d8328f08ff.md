@@ -267,6 +267,9 @@ FINANCE AND ACCOUNTS ity 30. (I) The University shall establish and maintain a F
 (5) The accounts of the University shall be audited by an internal auditor who shall be Chartered Accountant or a firm of Chartered Accountants appointed by the Board, to ensure concurrent audit of all books of accounts and such periodic internal audit repo11s shall be placed before the Board for review.
 (6) The University shall prepare for each financial year an annual report containing such particulars as the Board may specify and submit the same to the Board on or before such date as may be prescribed. The J3oar<l shall consider such report and may pass resolutions thereon.
 (7) The copy of the annual repo along with the resolution of the Board thereon shall be submitted to the State Government.
+
+## Provision 32
+
 32. (I) The University shall, with the approval of the Board, constitute Pension, provid~nt for the benefit of its officers, teachers and other employees, in such GUJARAT GOVERNMENT GAZETTE, EX. - -manner and subject to such conditions as may be prescribed, such schemes of pension, provident fund and insurance as it may deem fit, and also aid in establisbmc.ot and supp01t of the associations, institutions, funds, trusts and conveyance calculated lo the benefit of the officers, teachers and other employees of the University.
 (2) Where any such providem fund has been constituted, the provisions of the Provident Funds Act, 1925 shall apply to Sllch fond as if it were a Government Provident Fund.
 CHAPTER V

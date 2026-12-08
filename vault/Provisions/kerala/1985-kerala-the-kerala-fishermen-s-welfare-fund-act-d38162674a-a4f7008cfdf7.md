@@ -131,10 +131,6 @@ Explanation—For the purposes of this sub-section, the expressions, “schedule
 Provided that an application for revision under this sub-section shall be made within thirty days from the date on which the order was communicated to the applicant:
 Provided further that no order shall be passed under this Imb'section without giving the person who may be affected thereby, an opportunity to be heard.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 13
 
 13. Provisional assessment and collection of advance contribution—(1) Every person liable to pay 'contribution under section 4 shall, pending determination under section 12 of the amount due from him, pay every month by way of advance contribution an amount equivalent to one-twelfth of the amount payable annually by him according to the latest determination under the said section:

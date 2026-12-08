@@ -174,10 +174,6 @@ CHAPTER VI Miscellaneous
 
 29. Modified application of section 8 of Act 32 of 1956.— Section 8 of the Hindu minority and Guardianship Act, 1956 shall apply to mortgages in favour of a bank subject to the modification that reference to the court there in shall be construed as reference to the Collector or his nominee and the appeal against the order the Collector or his nominee shall lie to the Board of Revenue.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-
 ## Provision 30
 
 30. power of State Government to make rules.— The State Government may make Rules to provide for all matters for which provision is necessary or expedient for the purpose of giving effect to the provisions of this Act and all such rules shall be published in the Official Gazette.
@@ -186,4 +182,8 @@ CHAPTER VI Miscellaneous
 
 31. Repeal and Savings.— (1) The Rajasthan Agricultural Credit Operations (Removal of Difficulties) Ordinance, 1974 (Ordinance No. 13 of 1974) is hereby repealed.
 (2) Notwithstanding the repeal of the said Ordinance anything done or any action taken under it, shall be deemed to have been done or taken under this Act. Schedule Declaration Under Section 6(1) I................ aged................ years residing at............... being desirous of availing myself of financial assistance from the.................... Bank make this declaration as required by section 6 (1) of the Rajasthan Agricultural Credit Operations (Removal of Difficulties) Act, 1974 that I................... own/have interest as a tenant in the land specified below, and I hereby create a charge on the said land/interest as a tenant in the land specified below, and I hereby create a charge on the said land/interest in land in favour of the bank for securing the financial assistance which the bank may make and for all future assistance, if any, which the bank may make and for all future assistance, if any, which the bank may make to me together with interest and cost and expenses thereon. Na Na Na Kha Are Share Bound Assessm Approxi Encumbra Rema me me me sra a of aries ent mate nces, if rks, if of of of No. Decla South, value any any villa Teh distr rant North, ge sil ict West, Acr Acres Rup Pai Nat Amo East es/ / ees sa ure unt Big Bigha has s In witness whereof, I Shri............... hereunder set my hand this..................... day of.................. in the year........ 200............ and............... Signature of declarant. Witness Signed and delivered by the above named in the presence of: — 1........ 2........ Attested by Forwarded with compliments to the Sub-Registrar with a request to record the particulars of the charge................. created under the declaration in his office. Manager/Agent.............. .....................Bank Place.................. Forwarded with compliments to the Tehsildar with a request to included the particulars of the charge..................... created under the declaration in the record of Rights and to return to the Bank of its record, Sub-Registrar, .............. Tehsil Place............... Returned with compliments to the manager/Agent.............. Bank,................ place. The Charge created under the declaration is duly included in the Record of Rights on the.............. day of............. 200................
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-rajasthan/ecc5c2d89e22a17d-8dc87353d838]]
 

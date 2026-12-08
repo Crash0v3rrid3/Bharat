@@ -295,10 +295,6 @@ Explanation. —For the purposes of this section, the expressions—
 (i) “retrieval” means a procedure of removing oocytes from the ovaries of a woman;
 (ii) “screening” means the genetic test performed on embryos produced through in-vitro fertilisation.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-
 ## Provision 28
 
 28. Storage and handling of human gametes and embryos. — (1) The standards for the storage and handling of gametes, gonadal tissues and human embryos in respect of their security, recording and identification shall be such as may be prescribed.

@@ -11,11 +11,6 @@ Original: [[Statutes/central/2014-chapter-iii-the-companies-prospectus-and-allot
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title and commencement.—(1) These rules may be called the Companies (Prospectus and Allotment of Securities) Rules, 2014.
-(2) They shall come into force on the 1st day of April, 2014.
-
 ## Provision 2
 
 2. Definitions.— (1) In these rules, unless the context otherwise requires,—
@@ -27,80 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) “section” means section of the Act;
 (2) Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014, shall have the meanings respectively assigned to them in the Act or in the said Rules.
 
-## Provision 3
-
-3. Information to be stated in the prospectus.— (1) The Prospectus to be issued shall contain—
-(a) the names, addresses and contact details of the corporate office of the issuer company, compliance officer of the issuer company, merchant bankers and co-managers to the issue, registrar to the issue, bankers to the issue, stock brokers to the issue, credit rating agency for the issue, arrangers, if any, of the instrument, names and addresses of such other persons as may be specified by the Securities and Exchange Board in its regulations;
-(b) the dates relating to opening and closing of the issue;
-(c) a declaration which shall be made by the Board or the Committee authorised by the Board in the prospectus that the allotment letters shall be issued or application money shall be refunded within fifteen days from the closure of the issue or such lesser time as may be specified by Securities and Exchange Board or else the application money shall be refunded to the applicants forthwith, failing which interest shall be due to be paid to the applicants at the rate of fifteen per cent. per annum for the delayed period.
-(d) a statement given by the Board that all monies received out of the issue shall be transferred to a separate bank account maintained with a Scheduled Bank;
-(e) the details of all utilized and unutilised monies out of the monies collected in the previous issue made by way of public offer shall be disclosed and continued to be disclosed in the balance sheet till the time any part of the proceeds of such previous issue remains unutilized indicating the purpose for which such monies have been utilized, and the securities or other forms of financial assets in which such unutilized monies have been invested;
-(f) the names, addresses, telephone numbers, fax numbers and e-mail addresses of the underwriters and the amount underwritten by them;
-(g) the consent of trustees, solicitors or advocates, merchant bankers to the issue, registrar to the issue, lenders and experts;
-(2) The capital structure of the company shall be presented in the following manner, namely:—
-(i) (a) the authorised, issued, subscribed and paid up capital (number of securities, description and aggregate nominal value);
-(b) the size of the present issue;
-(c) the paid up capital-(A) after the issue; (B) after conversion of convertible instruments (if applicable);
-(d) the share premium account (before and after the issue);
-(ii) the details of the existing share capital of the issuer company in a tabular form, indicating therein with regard to each allotment, the date of allotment, the number of shares allotted, the face value of the shares allotted, the price and the form of consideration:
-Provided that in the case of an initial public offer of an existing company, the details regarding individual allotment shall be given from the date of incorporation of the issuer and in the case of a listed issuer company, the details shall be given for five years immediately preceding the date of filing of the prospectus:
-Provided that the issuer company shall also disclose the number and price at which each of the allotments were made in the last two years preceding the date of the prospectus separately indicating the allotments made for considerations other than cash and the details of the consideration in each case.
-(3) The prospectus to be issued shall contain the following particulars, namely:—
-(a) the objects of the issue;
-(b) the purpose for which there is a requirement of funds;
-(c) the funding plan (means of finance);
-(d) the summary of the project appraisal report (if any);
-(e) the schedule of implementation of the project;
-(f) the interim use of funds, if any
-(4) The prospectus to be issued shall contain the following details and disclosures, namely:—
-(i) the details of any litigation or legal action pending or taken by any Ministry or Department of the Government or a statutory authority against any promoter of the issuer company during the last five years immediately preceding the year of the issue of the prospectus and any direction issued by such Ministry or Department or statutory authority upon conclusion of such litigation or legal action shall be disclosed;
-(ii) the details of pending litigation involving the issuer, promoter, director, subsidiaries, group companies or any other person, whose outcome could have material adverse effect on the position of the issuer;
-(iii) the details of pending proceedings initiated against the issuer company for economic offences;
-(iv) the details of default and non-payment of statutory dues etc.
-(5) The details of directors including their appointment and remuneration, and particulars of the nature and extent of their interests in the company shall be disclosed in the following manner, namely:—
-(i) the name, designation, Director Identification Number (DIN), age, address, period of directorship, details of other directorships;
-(ii) the remuneration payable or paid to the director by the issuer company, its subsidiary and associate company; shareholding of the director in the company including any stock options; shareholding in subsidiaries and associate companies; appointment of any relatives to an office or place of profit;
-(iii) the full particulars of the nature and extent of interest, if any, of every director:
-(a) in the promotion of the issuer company; or
-(b) in any immoveable property acquired by the issuer company in the two years preceding the date of the Prospectus or any immoveable property proposed to be acquired by it.
-(iv) where the interest of such a director consists in being a member of a firm or company, the nature and extent of his interest in the firm or company, with a statement of all sums paid or agreed to be paid to him or to the firm or company in cash or shares or otherwise by any person either to induce him to become, or to help him qualify as a director, or otherwise for services rendered by him or by the firm or company, in connection with the promotion or formation of the issuer company shall be disclosed.
-(6) The sources of promoters’ contribution, if any, shall be disclosed in the following manner, namely:—
-(i) the total shareholding of the promoters, clearly stating the name of the promoter, nature of issue, date of allotment, number of shares, face value, issue price or consideration, source of funds contributed, date when the shares were made fully paid up, percentage of the total pre and post issue capital;
-(ii) the proceeds out of the sale of shares of the company and shares of its subsidiary companies previously held by each of the promoters;
-(iii) the disclosure for sources of promoters contribution shall also include the particulars of name, address and the amount so raised as loan, financial assistance etc, if any, by promoters for making such contributions and in case of own sources, complete details thereof.
-
-## Provision 7
-
-7. Variation in terms of contracts referred to in the prospectus or objects for which prospectus was issued.—
-(1) where the company has raised money from public through prospectus and has any unutilized amount out of the money so raised, it shall not vary the terms of contracts referred to in the prospectus or objects for which the prospectus was issued except by passing a special resolution through postal ballot and the notice of the proposed special resolution shall contain the following particulars, namely:—
-(a) the original purpose or object of the Issue;
-(b) the total money raised;
-(c) the money utilised for the objects of the company stated in the prospectus;
-(d) the extent of achievement of proposed objects(that is fifty percent, sixty percent, etc);
-(e) the unutilised amount out of the money so raised through prospectus,
-(f) the particulars of the proposed variation in the terms of contracts referred to in the prospectus or objects for which prospectus was issued;
-(g) the reason and justification for seeking variation;
-(h) the proposed time limit within which the proposed varied objects would be achieved;
-(i) the clause-wise details as specified in sub-rule (3) of rule 3 as was required with respect to the originally proposed objects of the issue;
-(j) the risk factors pertaining to the new objects; and
-(k) the other relevant information which is necessary for the members to take an informed decision on the proposed resolution.
-(2) The advertisement of the notice for getting the resolution passed for varying the terms of any contract referred to in the prospectus or altering the objects for which the prospectus was issued, shall be in Form PAS-1 and such advertisement shall be published simultaneously with dispatch of Postal Ballot Notices to Shareholders.
-(3) The notice shall also be placed on the web-site of the company, if any.
-
-## Provision 8
-
-8. Offer of Sale by Members.— (1) The provisions of Part I of Chapter III namely “Prospectus and Allotment of Securities” and rules made there under shall be applicable to an offer of sale referred to in section 28 except for the following, namely:-
-(a) the provisions relating to minimum subscription;
-(b) the provisions for minimum application value;
-(c) the provisions requiring any statement to be made by the Board of directors in respect of the utilization of money; and
-(d) any other provision or information which cannot be compiled or gathered by the offeror, with detailed justifications for not being able to comply with such provisions.
-(2) The prospectus issued under section 28 shall disclose the name of the person or persons or entity bearing the cost of making the offer of sale along with reasons.
-
-## Provision 9
-
-9. Dematerialisation of securities.—The promoters of every public company making a public offer of any convertible securities may hold such securities only in dematerialised form:
-Provided that the entire holding of convertible securities of the company by the promoters held in physical form up to the date of the initial public offer shall be converted into dematerialised form before such offer is made and thereafter such promoter shareholding shall be held in dematerialized form only.
-
 ## Provision 10
 
 10. Shelf prospectus and Information Memorandum.—The information memorandum shall be prepared in Form PAS-2 and filed with the Registrar along with the fee as provided in the Companies (Registration Offices and Fees) Rules, 2014 within one month prior to the issue of a second or subsequent offer of securities under the shelf prospectus.
@@ -109,6 +30,9 @@ Provided that the entire holding of convertible securities of the company by the
 
 11. Refund of Application Money.— (1) If the stated minimum amount has not been subscribed and the sum payable on application is not received within the period specified therein, then the application money shall be repaid within a period of fifteen days from the closure of the issue and if any such money is not so repaid within such period, the directors of the company who are officers in default shall jointly and severally be liable to repay that money with interest at the rate of fifteen percent per annum.
 (2) The application money to be refunded shall be credited only to the bank account from which the subscription was remitted.
+
+## Provision 12
+
 12. Return of Allotment.- (1) Whenever a company having a share capital makes any allotment of its securities, the company shall, within thirty days thereafter, file with the Registrar a return of allotment in Form PAS-3, along with the fee as specified in the Companies (Registration Offices and Fees) Rules, 2014.
 (2) There shall be attached to the Form PAS-3 a list of allottees stating their names, address, occupation, if any, and number of securities allotted to each of the allottees and the list shall be certified by the signatory of the Form PAS-3 as being complete and correct as per the records of the company.
 (3) In the case of securities (not being bonus shares) allotted as fully or partly paid up for consideration other than cash, there shall be attached to the Form PAS-3 a copy of the contract, duly stamped, pursuant to which the securities have been allotted together with any contract of sale if relating to a property or an asset, or a contract for services or other consideration.
@@ -117,10 +41,6 @@ Provided that the entire holding of convertible securities of the company by the
 (6) In the case of issue of bonus shares, a copy of the resolution passed in the general meeting authorizing the issue of such shares shall be attached to the Form PAS-3.
 (7) In case the shares have been issued in pursuance of clause (c) of sub-section (1) of section 62 by a company other than a listed company whose equity shares or convertible preference shares are listed on any recognised stock exchange, there shall be attached to Form PAS-3, the valuation report of the registered valuer.
 Explanation.- Pending notification of sub-section (1) of section 247 of the Act and finalisation of qualifications and experience of valuers, valuation of stocks, shares, debentures, securities etc. shall be conducted by an independent merchant banker who is registered with the Securities and Exchange Board of India or an independent chartered accountant in practice having a minimum experience of ten years.
-
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
 
 ## Provision 13
 

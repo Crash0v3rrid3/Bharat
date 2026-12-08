@@ -80,10 +80,6 @@ Provided that “significant-risk” shall not include—
 CHAPTER II
 PROHIBITION OF CERTAIN ACTS
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-protection-of-women-from-domestic-violence-act-0c8c8283b8-021a1dc19039#Provision 2]]
-
 ## Provision 3
 
 3. Prohibition of discrimination.—No person shall discriminate against the protected person on any ground including any of the following, namely:—

@@ -18,6 +18,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) at four pies in the rupee, if the share of a brother is Rs.S,OOO or less. B.-In the case of every individual, firm and other association of persons other than Com· panics)-Rate 1, On the first Rs.l,SOO of Nil. total income. . On the next Rs.3,500 of Nine pies m total income. the rupee.
 3. On the next Rs.S,000 of One anna and total income. three pies in the rupee. Rs.s,ooo
 4. On the next of Two annas in total income. the rupee:. lttdian-3 annas Price: Eng Rate
+
+## Provision 5
+
 5. On the balance of total Two annas and income. six pies in the rupee. C.- In the case of every Company-On the whole total income Two anna• and six pies in the rupee.
 Provided always that-
 (a) No agricultural income-tax shall be payable on a total agricultural in come which does not exceed Rs.3,000 and

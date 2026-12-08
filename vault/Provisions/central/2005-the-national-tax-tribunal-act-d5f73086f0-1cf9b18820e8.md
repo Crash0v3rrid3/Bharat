@@ -80,10 +80,6 @@ Explanation.—For the purposes of this section,—
 (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (b) “legal practitioner” means an advocate, a vakil or any attorney of any High Court, and includes a pleader in practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-
 ## Provision 14
 
 14. Member to act as Chairperson or to discharge his functions in certain circumstances.—(1) In the event of any vacancy in the office of the Chairperson by reason of his death, resignation or otherwise, the Central Government may designate the senior-most Member to act as the Chairperson until the day on which a Chairperson, appointed in accordance with the provisions of this Act to fill such vacancy, enters upon his office.

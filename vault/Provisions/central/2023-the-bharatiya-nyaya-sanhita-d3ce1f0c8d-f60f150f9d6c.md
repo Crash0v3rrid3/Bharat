@@ -105,12 +105,6 @@ Illustration. A sets fire, by night, to an inhabited house in a large town, for 
 (38) “gaining wrongfully” and “losing wrongfully”.—A person is said to gain wrongfully when such person retains wrongfully, as well as when such person acquires wrongfully. A person is said to lose wrongfully when such person is wrongfully kept out of any property, as well as when such person is wrongfully deprived of property; and
 (39) words and expressions used but not defined in this Sanhita but defined in the Information Technology Act, 2000 (21 of 2000) and the Bharatiya Nagarik Suraksha Sanhita, 2023 shall have the meanings respectively assigned to them in that Act and Sanhita.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-- [[Provisions/central/2019-the-transgender-persons-protection-of-rights-act-b03ae05f63-2766fd872aa4#Provision 2]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. General explanations.—(1) Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled “General Exceptions”, though those exceptions are not repeated in such definition, penal provision, or Illustration.
@@ -153,10 +147,6 @@ OF PUNISHMENTS
 Explanation.—For the purposes of this section the expression “appropriate Government” means, —
 (a) in cases where the sentence is a sentence of death or is for an offence against any law relating to a matter to which the executive power of the Union extends, the Central Government; and
 (b) in cases where the sentence (whether of death or not) is for an offence against any law relating to a matter to which the executive power of the State extends, the Government of the State within which the offender is sentenced.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 474]]
 
 ## Provision 6
 
@@ -688,10 +678,6 @@ Provided that such conduct shall not amount to stalking if the man who pursued i
 80. Dowry death.—(1) Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry, such death shall be called “dowry death”, and such husband or relative shall be deemed to have caused her death.
 Explanation.—For the purposes of this sub-section, “dowry” shall have the same meaning as in section 2 of the Dowry Prohibition Act, 1961 (28 of 1961).
 (2) Whoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-dowry-prohibition-act-6890d58833-2a6cd1d338ef#Provision 2]]
 
 ## Provision 81
 
@@ -1309,10 +1295,6 @@ Explanation.—For the purposes of this Chapter,—
 (4) a person commits the offence of counterfeiting coin who intending to practise deception, or knowing it to be likely that deception will thereby be practised, causes a genuine coin to appear like a different coin; and
 (5) the offence of “counterfeiting coin” includes diminishing the weight or alteration of the composition, or alteration of the appearance of the coin.
 
-**Citation candidates**
-
-- [[Provisions/central/2011-the-coinage-act-6b0250e2bb-ee4842107aaa#Provision 2]]
-
 ## Provision 179
 
 179. Using as genuine, forged or counterfeit coin, Government stamp, currency-notes or bank-notes.—Whoever imports or exports, or sells or delivers to, or buys or receives from, any other person, or otherwise traffics or uses as genuine, any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.
@@ -1444,17 +1426,9 @@ Illustration. A, being an officer directed by law to take property in execution,
 (b) knowingly disobeys, to the prejudice of any person, any other direction of the law regulating the manner in which he shall conduct such investigation; or
 (c) fails to record any information given to him under sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 in relation to cognizable offence punishable under section 64, section 65, section 66, section 67, section 68, section 70, section 71, section 74, section 76, section 77, section 79, section 124, section 143 or section 144, shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 173]]
-
 ## Provision 200
 
 200. Punishment for non-treatment of victim.—Whoever, being in charge of a hospital, public or private, whether run by the Central Government, the State Government, local bodies or any other person, contravenes the provisions of section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment for a term which may extend to one year, or with fine, or with both.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 397]]
 
 ## Provision 201
 
@@ -1503,10 +1477,6 @@ Illustrations.
 
 209. Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023.—Whoever fails to appear at the specified place and the specified time as required by a proclamation published under sub-section (1) of section 84 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both, or with community service, and where a declaration has been made under sub-section (4) of that section pronouncing him as a proclaimed offender, he shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 84]]
-
 ## Provision 210
 
 210. Omission to produce document or electronic record to public servant by person legally bound to produce it.—Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, as such, intentionally omits so to produce or deliver up the same,—
@@ -1520,10 +1490,6 @@ Illustration. A, being legally bound to produce a document before a District Cou
 (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both;
 (b) where the notice or information required to be given respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both;
 (c) where the notice or information required to be given is required by an order passed under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023 with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 394]]
 
 ## Provision 212
 
@@ -2141,10 +2107,6 @@ Illustrations.
 (4) Whoever, being a clerk or servant or employed as a clerk or servant, and being in any manner entrusted in such capacity with property, or with any dominion over property, commits criminal breach of trust in respect of that property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.
 (5) Whoever, being in any manner entrusted with property, or with any dominion over property in his capacity of a public servant or in the way of his business as a banker, merchant, factor, broker, attorney or agent commits criminal breach of trust in respect of that property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Of receiving stolen property
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-employees-provident-funds-and-miscellaneous-provisions-act-ba09e9c89d-a521bb469e76#Provision 17]]
-
 ## Provision 317
 
 317. Stolen property.—(1) Property, the possession whereof has been transferred by theft or extortion or robbery or cheating, and property which has been criminally misappropriated or in respect of which criminal breach of trust has been committed, is designated as stolen property, whether the transfer has been made, or the misappropriation or breach of trust has been committed, within or without India, but, if such property subsequently comes into the possession of a person legally entitled to the possession thereof, it then ceases to be stolen property.
@@ -2329,10 +2291,6 @@ Explanation 2.—The making of a false document in the name of a fictitious pers
 Illustration. A draws a bill of exchange upon a fictitious person, and fraudulently accepts the bill in the name of such fictitious person with intent to negotiate it. A commits forgery.
 Explanation 3.—For the purposes of this section, the expression “affixing electronic signature” shall have the meaning assigned to it in clause (d) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000).
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 336
 
 336. Forgery.—(1) Whoever makes any false document or false electronic record or part of a document or electronic record, with intent to cause damage or injury, to the public or to any person, or to support any claim or title, or to cause any person to part with property, or to enter into any express or implied contract, or with intent to commit fraud or that fraud may be committed, commits forgery.
@@ -2344,10 +2302,6 @@ Explanation 3.—For the purposes of this section, the expression “affixing el
 
 337. Forgery of record of Court or of public register, etc.—Whoever forges a document or an electronic record, purporting to be a record or proceeding of or in a Court or an identity document issued by Government including voter identity card or Aadhaar Card, or a register of birth, marriage or burial, or a register kept by a public servant as such, or a certificate or document purporting to be made by a public servant in his official capacity, or an authority to institute or defend a suit, or to take any proceedings therein, or to confess judgment, or a power of attorney, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.
 Explanation.—For the purposes of this section, “register” includes any list, data or record of any entries maintained in the electronic form as defined in clause (r) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000).
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 338
 
@@ -2505,8 +2459,4 @@ REPEAL AND SAVINGS
 (e) any proceeding, investigation or remedy in respect of any such penalty or punishment as aforesaid, and any such proceeding or remedy may be instituted, continued or enforced, and any such penalty may be imposed as if that Code had not been repealed.
 (3) Notwithstanding such repeal, anything done or any action taken under the said Code shall be deemed to have been done or taken under the corresponding provisions of this Sanhita.
 (4) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of the repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

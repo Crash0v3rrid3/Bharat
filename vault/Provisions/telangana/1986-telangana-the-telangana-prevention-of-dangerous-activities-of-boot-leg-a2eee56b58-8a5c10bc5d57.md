@@ -45,10 +45,6 @@ Explanation:- For the purpose of this clause public order shall be deemed to hav
 (w) “Cyber Crime Offender” means a person who commits or abets the commission of offences punishable under the Information Technology Act, 2000;
 (x) “White collar offender” or “Financial Offender” means a person who commits or abets the commission of offences punishable under the Telangana Protection of Depositors of Financial Establishment Act, 1999 or under sections 406 to 409 or 417 to 420 or under Chapter XVIII of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 3
 
 3. Power to make orders detaining certain persons.—(1) The Government may, if satisfied with respect to any boot-legger, dacoit, drug-offender, goonda, immoral traffic offender Land-Grabber, Spurious Seed Offender, Insecticide Offender, Fertilizer Offender, Food Adulteration Offender, Fake Document Offender, Scheduled Commodities Offender, Forest Offender, Gaming Offender, Sexual Offender, Explosive Substances Offender, Arms Offender, Cyber Crime Offender and White Collar or Financial Offender that with a view to preventing him from acting in any manner prejudicial to the maintenance of public order, it is necessary so to do, make an order directing that such person be detained.
@@ -114,6 +110,10 @@ Provided that the period specified in the order made by the Government under thi
 
 14. Revocation of detention order. Act 1 of 1891.—(1) Without prejudice to the provisions of section 15 of the Telangana General Clauses Act, 1891 a detention order may, at any time, be revoked or modified by the Government, notwithstanding that the order has been made by an officer mentioned in sub-section (2) of section 3.
 (2) The revocation or expiry of a detention order shall not bar the making of a fresh detention order under section 3 against the same person, in any case, where fresh facts have arisen after the date of revocation or expiry, on which the Government or an Officer, as the case may be, are or is satisfied that such an order should be made.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 
 ## Provision 15
 

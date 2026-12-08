@@ -169,10 +169,6 @@ DELIMITATIONOF CONSTITUENCIES
 39. Assembly constituencies.―For the purpose of elections to the Legislative Assembly of the Union territory, the Union territory shall be divided into single-member assembly constituencies in accordance with the provisions of this Part in such manner that the population of each of the constituencies shall, so far as practicable, be the same throughout the Union territory.
 40. Representation of Pondicherry in the House of the People.―There shall be allotted one seat to the Union territory of Pondicherry in the House of the People and that Union territory shall form one parliamentary constituency.
 
-**Citation candidates**
-
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 3]]
-
 ## Provision 41
 
 41. Duties of Delimitation Commission.―(1) It shall be the duty of the Delimitation Commission—
@@ -231,10 +227,6 @@ Provided that none of the associate members shall have a right to vote or sign a
 (8) Every order made under sub-section (6) and every notification issued under sub-section (7) shall be laid as soon as may be after 722B it is made or issued before the House of the People and the Legislative Assembly of the Union territory of Arunachal Pradesh.
 (9) All things done, and all steps taken, before the commencement of this Act in the Union territory of Arunachal Pradesh with a view to delimiting the territorial constituencies of that Union territory for purposes of elections to the Legislative Assembly of that Union territory shall, in so far as they are in conformity with the foregoing provisions of this section, be deemed to have been done or taken under those provisions as if these provisions were in force at the time such things were done or such steps were taken. 22
 
-**Citation candidates**
-
-- [[Statutes/central/1971-the-north-eastern-areas-reorganisation-act-3212a39872-811124dc8e98]]
-
 ## Provision 43D
 
 43D. Special provision for determination of constituencies in the Legislative Assembly of Goa, Daman and Diu for Scheduled Castes and Scheduled Tribes.―(1) The Election Commission shall determine on the basis of the latest census figures—
@@ -269,10 +261,6 @@ Provided that, in case of difference of opinion between the Administrator and hi
 (4) Before a Minister enters upon his office, the Administrator shall administer to him the oaths of office and of secrecy according to the forms set out for the purpose in the First Schedule.
 (5) A Minister who for any period of six consecutive months is not a member of the Legislative Assembly of the Union territory shall at the expiration of that period cease to be a Minister.
 (6) The salaries and allowances of Ministers shall be such as the Legislative Assembly of the Union territory may from time to time by law determine, and until the Legislative Assembly so determines, shall be determined by the Administrator with the approval of the President.
-
-**Citation candidates**
-
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 10]]
 
 ## Provision 46
 
@@ -314,10 +302,6 @@ Explanation.―In this sub-section, the expression “date of election” has th
 54A. Provision as to provisional Legislative Assembly of Arunachal Pradesh.―(1) Notwithstanding anything contained in this Act (including provisions relating to the strength of the Legislative Assembly of the Union territory of Arunachal Pradesh), until the Legislative Assembly of the Union territory of Arunachal Pradesh has been duly constituted and summoned to meet for the first session under and in accordance with the provisions of this Act, there shall be a provisional Legislative Assembly which shall consist of members, being those persons referred to in clauses (b), (c) and (d) of section 3 of the North-East Frontier Agency (Administration) Supplementary Regulation, 1971 (4 of 1971) and who are functioning, immediately before the commencement of this Act in the Union territory of Arunachal Pradesh, as members of the Pradesh Council constituted under the said section 3.
 (2) The term of office of the members of the provisional Legislative Assembly shall expire immediately before the first meeting of the Legislative Assembly duly constituted after the first general election to that Assembly.
 (3) The provisional Legislative Assembly constituted under this section shall, for so long as it is in existence, be deemed to be the Legislative Assembly duly constituted under this Act and accordingly the other provisions of this Act, so far as may be, apply in relation to the provisional Legislative Assembly as they apply in relation to the Legislative Assembly.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 67A]]
 
 ## Provision 55
 
@@ -375,8 +359,4 @@ ENACTMENTS AMENDED Year Number Short title Amendments
 (ii) for the words and figure “Part II of this Act”, the words and figures “Part II of this Act, and sections 4 and 14 of the Government of Union territories Act, 1963” shall be substituted. In section 55, the words and figures “or under the Government of Union Territories Act, 1963, as the case may be.” Shall be added at the end. In section 100, in clause (a) of sub-section (1), after the words “this Act”, the words and figures “or the Government of Union Territories Act, 1963.” Shall be inserted. 1956 37 The States In section 15 of the States Reorganisation Act, 1956,― Reorganisation Act,
 (i) in clause (d), after the words “Maharashtra”, the words “and the 1956 Union territories of Dadra and Nagar Haveli and Goa, Daman and Diu” shall be inserted;
 (ii) in clause (e), after the words “Kerala”, the words “and the Union territory of Pondicherry” shall be inserted. 34
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 

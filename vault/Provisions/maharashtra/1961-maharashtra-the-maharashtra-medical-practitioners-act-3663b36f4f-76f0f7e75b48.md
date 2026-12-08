@@ -52,10 +52,6 @@ Explanation.––In this sub-section––
 CHAPTER II
 CONSTITUTION, FUNCTIONS AND POWERS OF THE COUNCIL
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1#Provision 2]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Council and dissolution of existing Board and Faculty, and Director to function as Administrator temporarily.— (1)(a) On the date of commencement of the Maharashtra Medical Practitioners (Amendment) Act, 1982 (Mah. XXIII of 1982), a Council to be called ―the Maharashtra Council of Indian Medicine‖ shall be deemed to have been established.
@@ -181,10 +177,6 @@ Provided that, the number of vacancies shall at any time not exceed six in numbe
 (s) to exercise such other powers and perform such other duties and functions as are laid down in this Act, or may be prescribed by rules.
 15. * * * * *
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1#Provision 36]]
-
 ## Provision 16
 
 16. Registrar and other employees of the Council.— (1) The State Government shall, after consulting the Council appoint a Registrar, who shall be the Executive Officer of the Council. The The salary, allowances and other conditions of service of the Registrar shall be such as may be prescribed by the State Government.
@@ -242,10 +234,6 @@ REGISTRATION OF PRACTITIONERS
 
 18. Enlisted practitioner’s deemed to be registered practitioners on 30th September 1976.— (1) Every person, who on the 30th day of September 1976, that is, the day immediately preceding the date of coming into force of section 17 of the Indian Medicine Central Council Act, 1970 (48 of 1970), was an enlisted practitioner under this Act shall be deemed to have become a registered practitioner under this Act, on that day and to have become a person enrolled on the State Register for the purposes of the said section 17. His name shall be entered by the Registrar in the register maintained under this Act with effect from that day, without such person being required to make any application or to pay any fee.
 (2) Every person whose name is entered in the register under sub-section (1) shall be given a certificate of registration in the form prescribed by rules, on the payment of a fee of fifteen rupees.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1#Provision 17]]
 
 ## Provision 18A
 
@@ -457,10 +445,6 @@ Provided that, when the contravention is continued after the order of conviction
 (iii) the Bomaby Homoeopathic and Biochemic Practitioners Act, 1959 (Bom. XII of 1960) or any other law for the time being in force in relation to the qualification and registration of Homoeopathic or Biochemic Practitioners in any part of the State; or
 (iv) the Indian Medical Council Act, 1956 (CII of 1956).
 (2) Notwithstanding anything contained in any law for the time being in force, no person other than a practitioner registered under any of the laws specified in sub-section (1) shall be qualified to give evidence at any inquest or in any Court of law as an expert under section 45 of the Indian Evidence Act, 1872 (1 of 1872), on any matter relating to medicine, surgery or midwifery.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 35
 

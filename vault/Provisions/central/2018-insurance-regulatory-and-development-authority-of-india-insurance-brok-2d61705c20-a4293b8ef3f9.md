@@ -280,11 +280,6 @@ Explanation- For the purposes of this regulation the expression “chartered acc
 (2) The expenses and costs of such an investigation shall be recovered by the Authority from the insurance broker whose affairs had been caused to be investigated. Chapter – IV
 ONLINE SALES, TELEMARKETING AND DISTANCE MARKETING
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-actuaries-act-fe60f9bcfa-919fe4c8ea87#Provision 2]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
-
 ## Provision 44
 
 44. Sale of Insurance Online –

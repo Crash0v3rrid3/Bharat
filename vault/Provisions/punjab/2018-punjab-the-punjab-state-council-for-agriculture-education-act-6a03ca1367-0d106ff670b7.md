@@ -201,10 +201,6 @@ Provided that the resolution, the execution of which is suspended by the Governm
 18. Members of the Council to be public servants.—(1) All members, officers and employees of the Council shall be deemed, while acting or purporting to act in pursuance of any provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 (2) Every person entrusted with the duties of supervision or conducting inspection work at any institution which is affiliated or seeking affiliation to the Council, shall during the period of such inspection as well as for a period of one month prior to the date of commencement of and two months after the closing of such inspection, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860). PUNJAB GOVT. GAZ. (EXTRA), JANUARY 2, 2018 13 (PAUSA 12, 1939 SAKA)
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 19
 
 19. Protection of action taken in good faith.—No suit, prosecution or other legal proceedings shall lie against the Council or its authorities, officers or any employee of the Council for anything which is done or intended to be done in good faith under this Act or the rules or the regulations made thereunder.

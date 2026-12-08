@@ -71,10 +71,6 @@ Provided that the Collector shall not pass such order until the expiry of the pe
 Provided that no licence shall be cancelled or suspended nor renewal thereof shall be prohibited without giving the money-lender an opportunity to defend.
 (b) The Collector may, during the period for an appeal, either of his own motion or on the application of an interested party review his own order, provided an appeal therefrom is not pending before the Board of Revenue. An appeal from an order of the Collector shall lie to the Board of Revenue whose decision shall be final.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 15]]
-
 ## Provision 5
 
 5. Money lenders to maintain accounts and to furnish statements thereof to debtors.—(1) A money-lender shall,–

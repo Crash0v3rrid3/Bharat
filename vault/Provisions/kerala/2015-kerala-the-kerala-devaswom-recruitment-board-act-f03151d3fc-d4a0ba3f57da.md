@@ -78,10 +78,6 @@ MISCELLANEOUS
 
 15. Chairperson. Members and Employees of the Board to be public servants.— The Chairperson, Members and Employees of the Board shall be deemed to be public servants within the meaning of Section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 16
 
 16. Powers to remove difficulties.— (1) If any difficulty arises in giving effect 318 TRAVANCORE-COCHIN HINDU RELIGIOUS INSTITUTIONS ACT& RULES (cid:9) 5.17 to the provisions of this Act, the Government may, by order published in the Gazette, make provisions not inconsistent with the provisions of this Act which appear to it to be necessary or expedient for removing such difficulty:

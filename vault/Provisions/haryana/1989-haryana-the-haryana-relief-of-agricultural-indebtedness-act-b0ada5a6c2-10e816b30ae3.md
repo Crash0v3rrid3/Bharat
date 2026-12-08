@@ -61,11 +61,6 @@ Explanation – The term debtor includes an agriculturist notwithstanding, he ha
 (hhh) “principal” means and includes such sum or sums of money taken on loan at one time or from time to time less interest accruing thereon;
 (i) “rural artisan” means a person who does not own any agricultural land and whose principal means of livelihood is production or repair of traditional tools, implements and other articles or things used for agriculture or purposes ancillary thereto and also a person who normally earns his livelihood by practising a craft either by his own labour or by the labour of the members of his family in rural area.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 2]]
-
 ## Provision 3
 
 3. Discharge of debt.—Notwithstanding anything contained in any enactment for the time being in force or in any contract or other instrument having the force of law,-

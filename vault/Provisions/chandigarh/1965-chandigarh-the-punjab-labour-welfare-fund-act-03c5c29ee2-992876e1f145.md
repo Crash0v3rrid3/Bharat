@@ -28,6 +28,23 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that a member norninatcd to W1 a casual vacancy shall hold office for the unexpired portran of the term of office of the member in whose place thc former is nominated.
 (2) A member of the Board, including the Chairman themf, may resign his ofice by notifying in writing his intention to do so to the State Govemmcnt., and on such mi gation being accepted by the state Governmen4 he shall be deemed to have,vacated,hiosf lice. ( ) Tf a vacancy arises in the office of the Chairman or a member of thc Board, whether by death, resignation, removal or o t h d s e. the vacancy shaI be filled up by the State Government in accordance with the provisions of section. 1965: Pb. Act 171 LABOUR WELFARE FUND ( ) An outgoing, member, including the Chairman shall be eligible for re-nomination. , ' '7A.N otwithstanding anything to the conuary contained in this Members Act, the members of the Board shall hold office during the pleasure of the hold offi State Government.
 
+## Provision 9A
+
+9A. ( I ) Every employee shall contribute one rupee per month to theFundandcvqemployershall,jnrespectofeachsuchemployee,mntribute two rupees per month to the Fund.. -, Fxp~anatio~~.-Fothr e purpose of sub-secuon ( I )," 'employee"m eans an employee on the register of an establ'ishment on the last working day of the month. -
+(2) Every employer shall pay to the Fund both his contribution and the contribution of thc employee before the 31st aecember of every year by crossed cheque or demand draft in favour of WeIfare Cc)mmissiuner.
+(3) The employer shall be entitled 'to recover from the employee the employee's con^ bution by deduction from his wages and not otherwise: ~rbvided'thanto such deduction shall be made in excees of the amount of the contribution pay~bleb y such employee: '
+Providedf urther that if through inadveitence & 6n account of some other reason, no suc h deduction been made from the wages of an employee for any monlh, such deduction may: lx mi& from the wages of such employee in any subsequent month after intimation in writing to the employee and the Inspect or: 420 LABOUR WELFARE FUND I965: Pb. Act 17
+Provided further that it shall be no excuse for the employer for non-payment of contribution to the ~ u n tdha t he had not deducted the conlri bution of theemployee horn his wages. Vesting and 10. ( I ) The Fund shall vest in, and be held and applied by, the' applicationof Board as Lrustees subject to the-p,mvisionsa nd for the purposes of I Fund. this Act. The moneys therein shall be utilized by the Board to defray .the cost of carrying out measures which may be specified by the State Government from time to time to promote Ihe welfare of labour and of their dependents. ( )W ithout prejudice to the gcnerali ty of subsection (I), the money in the Fund may be utilized by the Board to defray expenditure on the following:-
+(a) community and social education centers including reading mmsBiid libraries; -\
+(b) community neccssj ties;
+(c) gamcs and sports; (dl excursions, tours and holiday homes;
+(e) entertainment and other foms of recreation; fl h o m e i n d u s ~ e s m d s u b ~ i d i ~ w ~ ~ a t i ~ ~ ~ f ~ r w b m e n a n d unemployed persons;
+(g) corporate activities of a social nature; (I$ cost of administering this Act including the alIowmces, if' any, payable to the Chairman and members of the Board and the salaries and allowances of thestaff appointed for the purposes of this Act; and {i) such otherobjccts as would in the opinion of the State Govemrnent improve h es tandard of living and ameliorate Pmvided that the Fund shall not be utilized in financing any measure which the employer is required under any law for rhe time being in force to
+Provided further that unpaid accumulations and fincs shall be paid to the Board and be expended by it under t h s Act notwithstanding 1965: Pb. Act 171 LABOUR WELFARE FUND . anything contained in the Payment of Wages Act, 1936, or any other law for rhe rime being in force.
+(3) The Board may, with h e a pproval of the State Government make a grant of theFund to any local authority or any other body except an employerin aid of any activity for the welfare of labour and of their dependents approvedb y the State Government. ( ) If a ny question ariw w he,ther any parhcular expendi ture is or is nor debatable to the Fund, the matter shall be referred to the State Government and the decisions of the State Government on such reference shall be final.
+(5) Ttshd!helawful fortheBoardtocontinueanyactivityfinwced from the welfare fund of any establishment if che said hnd is duIy bansferred to the Board.. -, I I. T h e ~mday, wilh hepn;vjous siclionof lhe ~Lae~ovemmenPt,o and subject to the provisions of this ~ cantd t o such conditions as lo may be specifid S TI this behalf, borrow any sum required for the purposes of this Act.
+12. Where the Fund or any portion thereof cannot be applied for some ln time for the purpases of this Act, the ~ o i shdal l invest the same in such Fu mnnncr andin such securities as may be presc&ed.
+
 ## Provision 13
 
 13. ero f Stare ernmcnl ro e directions he Boud.—The State Government may give-heB oard such &dons as in its Po opinion are necessary or expedient in connection wirh expendi ture from the Go Fund or for canyi ng out the other purposes of his Act;a nd it shall be the gi duty of the Board to comply with such directions.
@@ -55,6 +72,11 @@ Provided that a member norninatcd to W1 a casual vacancy shall hold office for t
 ## Provision 1
 
 1. SB~fl'itlc.—This Act may bc cnlIcil thc Pr;~.rj;lbL nllour Wclfnrc Ft rr; iHar!rilna
+
+## Provision 4
+
+4. In sectinn 9.4 of t l ~ cp rincipal Act.--(il in sub-section (I ). for the words "one r~tpcc"a nd "two rupees". suhstitu~cd;
+(ii):itiel- sub-sectinn (3). rlle fi>llnxving s~zb-scctions hall be added a thc cnd, n:irncly:-"(4) t\ny ctnploycr who faits rt: jxry the conrributinn arnounl witliin i\ pcriod of one ~urroilT~r c-)m.b.: cli~tcs pccilicd under ~ t l t j -sccrirm (2). stii~llb c l~abre % pay inlcrcst at thc rale of ~wclvc perccnt pcr;ltinutn I'rc>zr\ rlic said diile ~ l r ~ rsiul cll timc the amoirni
 
 ## Provision 5
 

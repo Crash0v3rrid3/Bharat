@@ -98,7 +98,13 @@ Provided that if sufficient number of suitable or eligible candidates are not av
 (ii)(a) Training qualification of two years B.T.C. Urdu special training course and teacher eligibility test passed, conducted by the Government of Uttar Pradesh or by the Government of India.
 (b) Diploma in Teaching from Aligarh Muslim University (for teaching Urdu) and teacher eligibility test conducted by the Government or by the Government of India. or
 (c) Mualim-e-Urdu Degree obtained before August 11, 1997 (for teaching Urdu) and Teacher Eligibility Test passed conducted by the Government or by the Government of India.
+
+## Provision 9
+
 9. Reservations. - Reservation for the candidates belonging to the Scheduled Castes, Scheduled Tribes, Backward Classes, dependants of freedom fighters, ex-servicemen and other categories shall be in accordance with the Uttar Pradesh Act and the orders of the State Government in force at the time of recruitment.
+
+## Provision 10
+
 10. Relaxation for ex-servicemen and certain other categories. - Relaxation, if any, from the maximum age-limit, educational qualifications or/and any procedural requirements of recruitment in favour of the ex-servicemen, disabled military personnel, dependants of military personnel dying in action, dependants of board's servants dying in harness and sportsmen shall be in accordance with the general rules or orders of the Government in this behalf in force at the time of recruitment.
 11. Character - The character of a candidate for direct recruitment to a post in the service must be such as to render him suitable in all respects for employment in the service. The appointing authority shall satisfy itself on this point. Note- Persons dismissed by the Union Government or by a State Government or by a local authority or a Corporation or body owned or controlled by the Union Government or a State Government shall be ineligible for employment. Persons convicted of an offence involving moral turpitude shall also be ineligible.
 12. Marital status - A male candidate who has more than one wife living or a female candidate who has married a person already having a wife living, shall not be eligible for appointment to the service:
@@ -152,6 +158,9 @@ Provided that a person working as Shiksha Mitra in Junior Basic Schools run by B
 22. Seniority - (1) The seniority of a teacher in a cadre shall be determined by the date of his appointment in a substantive capacity:
 Provided that, if two or more persons are appointed on the same date their seniority shall be determined in which their names appear in the list referred to in Rule 17 or 17-A or 18, as the case may be. Note - A candidate selected by direct recruitment may lose his seniority, if he fails to join without valid reasons when a vacancy is offered to him whether the reasons in any particular case are valid or not shall be decided by the appointing authority.
 (2) The seniority of a teacher who has been transferred from one local area to another in accordance with the provisions of Rule 21 shall be placed at the bottom of the list of teachers of the corresponding class or category pertaining to the local area to which he has been transferred, as on the date of orders for transfer are passed, such a persons shall not be entitled to any compensation.
+
+## Provision 23
+
 23. Probation. - (1) All persons on appointment in a substantive vacancy shall be placed on probation for a period of one year.
 (2) The appointing authority may allow continuous service, rendered in an officiating or temporary capacity on a post included in the cadre of the service or on any other higher post under the Board to be taken into account for the purpose of computing the period of probation.
 (3) The appointing authority may for reasons to be recorded, extend the period of probation in individual cases specifying the exact date up to which the extension is granted. Such extension shall not ordinarily exceed two years.

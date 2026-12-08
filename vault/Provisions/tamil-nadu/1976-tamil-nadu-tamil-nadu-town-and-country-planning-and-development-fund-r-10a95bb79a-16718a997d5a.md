@@ -19,10 +19,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 2. Secretary to Government, Finance Department or his nominee – Member
 
-## Provision 3
-
-3. Secretary to Government, Planning and Development Department or his nominee – Member.
-
 ## Provision 4
 
 4. Secretary to Government, Rural Development Department or his nominee – Member

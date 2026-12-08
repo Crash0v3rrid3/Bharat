@@ -39,10 +39,6 @@ Explanation.––for the purposes of this clause “acts of unlawful interferen
 CHAPTER II
 HIJACKING AND CONNECTED OFFENCES
 
-**Citation candidates**
-
-- [[Provisions/central/2008-the-national-investigation-agency-act-cef2cf87ff-48162d4e5abb#Provision 3]]
-
 ## Provision 3
 
 3. Hijacking.––(1) Whoever unlawfully and intentionally seizes or exercises control of an aircraft in service by force or threat thereof, or by coercion, or by any other form of intimidation, or by any technological means, commits the offence of hijacking.
@@ -91,10 +87,6 @@ HIJACKING AND CONNECTED OFFENCES
 8. Designated Court.––(1) For the purpose of providing for speedy trial, the State Government shall, with the concurrence of the Chief Justice of the High Court, by notification, specify a Court of Sessions to be a Designated Court for such area or areas as may be specified in the notification.
 (2) Notwithstanding the provisions of sub-section (1), the Special Court Constituted undersection 11 or, as the case may be, under section 22 of the National Investigation Agency Act, 2008 (34 of 2008) shall be the Designated Court for the purposes of this Act in case where the power of arrest, investigation and prosecution is exercised by the Agency under sub-section (1) of section 6.
 (3) Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), a Designated Court shall, as far as practicable, hold the trial on a day-to-day basis.
-
-**Citation candidates**
-
-- [[Provisions/central/2008-the-national-investigation-agency-act-cef2cf87ff-48162d4e5abb#Provision 22]]
 
 ## Provision 9
 

@@ -11,6 +11,12 @@ Original: [[Statutes/central/2010-merchant-shipping-prevention-of-pollution-by-s
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-
+(1) These rules may be called the merchant shipping (prevention of pollution by sewage from ships) rules, 2010.
+(2) They shall come into force on the date of their publication in the official gazette.
+
 ## Provision 2
 
 2. Definitions. –
@@ -28,6 +34,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) "person" includes the member of the crew and the passenger;
 (l) "section" means section of the act;
 (m) “sewage" shall have the same meaning as assigned to it in the explanation to sub-section (3) of section 356c;
+
+## Provision 3
+
 3. Obligation to prevent pollution of sea by sewage. -
 (1) The following ships engaged in voyages shall be under obligation to prevent pollution of sea by sewage from ships and shall comply with the provisions of these rules, namely:-
 (a) New ships of four hundred gross tonnage and above;
@@ -38,6 +47,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that provisions of rule 11 shall not apply to-
 (a) The discharge of sewage from a ship is necessary for the purpose of securing the safety of the ship and those on board, or for saving life at sea; or
 (b) The discharge of sewage results from damage to the ship or its equipment provided all reasonable precautions have been taken before and after the occurrence of such damage for the purpose of preventing or minimizing the discharge.
+
+## Provision 4
+
 4. Surveys. -
 (1) Every ship specified under sub-rule (1) of rule 3 shall be subject to the following surveys, namely:-
 (a) An initial survey shall be conducted before the ship is put in service or before the certificate required under rule 5 is issued for the first time and such initial survey shall include a complete survey of its structure, equipment, systems, fittings, arrangements and material so as to ensure that they fully comply with the requirements of these rules.
@@ -53,6 +65,9 @@ Provided that provisions of rule 11 shall not apply to-
 (7) The condition of the ship and its equipment shall be maintained in such manner as to conform to the provisions of the convention so that the ship shall remain, in all respects, fit to proceed to sea without presenting any unreasonable threat of harm to the marine environment.
 (8) After any survey of the ship under sub-rule (1) has been completed, no change shall be made in the structure, equipment, systems, fittings, arrangements or material covered by such survey without the sanction of the central government except any direct replacement of such equipment and fittings.
 (9) Whenever an accident occurs to a ship or a defect is discovered which substantially affects the integrity of the ship or the efficiency or completeness of its equipment as required by these rules, the master or owner of the ship shall report at the earliest opportunity to the central government, who shall cause investigations to be initiated by the surveyor or the authorized person to determine whether a survey as required by sub-rule (1) is necessary: provided that if the ship is in the port of another state party, the master or owner shall also report immediately to the appropriate authorities of that port state and the surveyor or the authorized person shall also ascertain that such report has been made.
+
+## Provision 5
+
 5. Issue or endorsement of certificate. -
 (1) After an initial survey or, as the case may be, a renewal survey in accordance with the provisions of rule 4, an international sewage pollution prevention certificate shall be issued to any ship which is engaged in voyages to ports or offshore terminals under the jurisdiction of other state parties to the convention and in the case of existing ships, such requirement shall apply five years after the date of 27th September, 2003.
 (2) The certificate refer to in sub-rule (1) shall be issued or endorsed by the central government and in every case; it shall assume full responsibility for such certificate.
@@ -60,11 +75,20 @@ Provided that provisions of rule 11 shall not apply to-
 (4) a certificate issued under sub-rule (3) shall contain a statement that it has been issued at the request of the government of the state party and such certificate shall have the same effect as if it was issued by that government.
 (5) No international sewage pollution prevention certificate shall be issued to a ship which is entitled to fly the flag of a state, which is not a party.
 (6) The central government shall issue an Indian sewage pollution prevention certificate to any ship which is engaged in voyages to ports or offshore terminals in Indian waters and in the case of existing ships, such requirement shall apply five years after the date of 27th September, 2003.
+
+## Provision 6
+
 6. Issue or endorsement of a certificate by another government. -
 (1) The government of a state party to the convention may, on the request of the central government, cause a ship to be surveyed and if satisfied that the provisions of the convention are complied with, issue or authorise the issue of an international sewage pollution prevention certificate to that ship and where appropriate, endorse or authorise the endorsement of that certificate on the ship in accordance with these rules.
 (2) A copy of the certificate and a copy of the survey report shall be transmitted to the central government requesting the survey.
 (3) A certificate so issued under sub-rule (1) shall contain a statement to the effect that it has been issued at the request of the central government and it shall have the same force and receive the same recognition as the certificate issued under rule 5
+
+## Provision 7
+
 7. Form of certificate. -the international sewage pollution prevention certificate shall be in form i and the Indian sewage pollution prevention certificate shall be in form-ii.
+
+## Provision 8
+
 8. Duration and validity of certificate. -
 (1) The international sewage pollution prevention certificate or, as the case may be, the Indian sewage pollution prevention certificate shall be issued valid for a maximum period of five years.
 (2) Notwithstanding anything contained in sub-rule (1), when the renewal survey is completed-
@@ -80,6 +104,9 @@ Provided that provisions of rule 11 shall not apply to-
 (b) Upon a transfer of the ship to the flag of another, state party:
 (1) Provided that no new certificate shall be issued by any government required to do so unless it is fully satisfied that the ship is in full compliance of the requirements of sub-rules
 (7) and (8) of rule 4: provided further that in the case of a transfer between state parties, if a request is made within three months after such transfer has taken place, the government of the state party whose flag the ship was formerly entitled to fly shall, as soon as possible, transmit to the central government copies of the certificate carried by the ship before such transfer and copies of survey reports, if available.
+
+## Provision 9
+
 9. Sewage systems. -every ship specified in rule 3 which is under obligation to comply with the provisions of these rules shall be equipped with one of the following sewage systems, namely:-
 (1) A sewage treatment plant, of the type approved by the central government, after taking into consideration the standards and test methods developed by the international maritime organisation; or
 (2) A sewage comminuting and disinfecting system, approved by the central government: provided that such system shall be fitted with such facilities for temporary storage of sewage when the ship is less than three nautical miles from the nearest land; or
@@ -90,6 +117,9 @@ Provided that provisions of rule 11 shall not apply to-
 10. Standard discharge connections. – (1) to enable pipes of reception facilities to be connected with the ship’s discharge pipelines, both lines shall be fitted with a standard discharge connection, in accordance with the following table, namely:-Table Standard dimensions of flanges for discharge connections Description Dimension Outside diameter 210mm Inner diameter According to pipe outside diameter Bolt circle diameter 170mm Slots in flange 4 holes, 18 mm in diameter, equidistantly placed on a bolt circle of the above diameter, slotted to the flange periphery with the slot width of 18 mm Flange thickness 16 mm Bolts and nuts; quantity and diameter 4, each of 16 mm in diameter and of suitable length The flange is designed to accept pipes up to a maximum internal diameter of 100mm and shall be of steel or other equivalent material having a flat face and this flange, together with a suitable gasket, shall be suitable for a service pressure of 600kpa:
 Provided that for ships having a moulded depth of 5m, and less, the inner diameter of the discharge connection may be 38mm.
 (2) For ships in dedicated trades, i.e., passenger ferries, its discharge pipeline may, alternatively, be fitted with a discharge connection such as quick connection couplings, with the approval of the central government.
+
+## Provision 11
+
 11. Discharge of sewage. -
 (1) Subject to the provisions of rule 3, the discharge of sewage into the sea is prohibited, except under the following circumstances, namely:-
 (1) The ship is discharging comminuted and disinfected sewage using such system as specified under clause (b) of rule 9 at a distance of more than three nautical miles from the nearest land, or sewage which is not comminuted or disinfected at a distance of more than twelve nautical miles from the nearest land:
@@ -99,11 +129,23 @@ Provided further that the rate of discharge shall be approved by the central gov
 (i) The test results of the plant are laid down in the ship's international sewage pollution prevention certificate; and
 (ii) The effluent shall not produce visible floating solids nor cause discolouration of the surrounding water.
 (2) When the sewage is mixed with wastes or waste water, the provisions of the convention applicable to other wastes other than sewage shall also be complied with, in addition to the requirements of these rules.
+
+## Provision 12
+
 12. Reception facilities. -the central government shall ensure the provision of facilities at the ports and terminals for the reception of sewage without causing undue delay to ships, in accordance with the provisions of section 356-i.
+
+## Provision 13
+
 13. Control on operational requirements.-
 (1) During inspection of a foreign ship in Indian port under section 356g, the surveyor, or as the case may be, any other person authorized thereunder, has clear grounds to believe that the master or crew of that ship are not familiar with operational requirements and procedures relating to the prevention of pollution by sewage, the director-general or any officer authorised by him, shall, on the recommendation of the surveyor or the authorized person, take such steps as provided in section 356h.
 (2) Nothing in this rule shall be construed to limit the rights and obligations of the central government carrying out control over operational requirements specifically provided for in the convention.
+
+## Provision 14
+
 14. Fees.- the fee as specified in the schedule shall be levied for the purposes of conducting surveys under these rules.
+
+## Provision 15
+
 15. Penalty.- whoever contravenes any of the provisions of these rules shall be punished with fine in accordance with the provisions of clause (b) of subsection (2) of section 458. FORM-I (See rule 7) International Sewage Pollution Prevention Certificate Issued under the provisions of the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the Protocol of 1978 relating thereto, as amended (hereinafter referred to as “the Convention”), under the authority of the Government of India. By ………………………………………………………………………………………………………………………………………………………………… (full designation of the competent person or organization authorized under the provisions of the Convention) Particulars of ship1 Name of ship …….………………………………………………………………………………………………………………………………………… Distinctive number of letters ………………….…………………………………………………………………………………………………… Port of registry ……………….…………………………………………………………………………………………………………………………… Gross tonnage …….………………………………………………………………………………………………………………………………………. Number of persons which the ship is certified to carry …………….…………………………………………………………………. …………………………………………………………………………………………………….………………………………………………………………. IMO Number New/existing ship* Date on which keel was laid or ship was at a similar stage of construction or, where applicable, date on which work for a conversion or an alteration or modification of a major character was commenced …………………………………………………………………………………………………………………………………………………………………… THIS IS TO CERTIFY:
 1. That the ship is equipped with a sewage treatment plant/comminuter/holding tank* and a discharge pipeline in compliance with regulations 9 and 10 of Annex IV of the Convention as follows:
 1. 1 Description of the sewage treatment plant: Type of sewage treatment plant …..……………………………………………………………………………………. Name of manufacturer ……………………………………………….............………………………………………….. The sewage treatment plant is certified by the Central Government to meet th effluent standards as provided for in resolution MEPC.2 (VI).

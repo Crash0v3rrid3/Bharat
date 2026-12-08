@@ -28,10 +28,6 @@ Provided that such a person shall not be deemed to have taken up permanent resid
 (i) merely by reason his residing there on account of his being appointed in the Civil, Military, Naval, Air Force service of the Government of India;
 (ii) merely on account of he being appointed by the Government of a foreign country as its representative and residing as such in Goa in pursuance of such appointment nor shall any other person residing with such representative as part of his family or as servant.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-goa-daman-and-diu-administration-act-ca4316b52c-0cf7f680db8c#Provision 5]]
-
 ## Provision 2
 
 2. Definitions.— In this Act, unless the context otherwise requires,—
@@ -2460,10 +2456,6 @@ CHAPTER XLIV Confirmation of partition
 (e) outstanding debts due by the inheritance or heirs including their approval and mode of payment;
 (f) order confirming the partitions.
 (3) A party to an inventory proceeding may file a certified copy of the partition decree with the Registering Officer under the Registration Act, 1908 (16 of 1908), within the local limits of whose jurisdiction the whole or any part of the assets is situated and such officer shall file such decree in Book No.1 maintained under section 51 of the Registration Act, 1908 (16 of 1908).
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
 
 ## Provision 443
 

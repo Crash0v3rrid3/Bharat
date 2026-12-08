@@ -11,12 +11,6 @@ Original: [[Statutes/karnataka/1964-karnataka-the-karnataka-small-cause-courts-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.—(1) This Act may be called 1 1 the Karnataka Small Cause Courts Act, 1964. 1 1
-(2) It extends to the whole of the State of Karnataka. 1 1
-(3) It shall come into force on such date as the State Government may, by notification, appoint.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires— 1
@@ -33,11 +27,6 @@ CONSTITUTION OF COURTS OF SMALL CAUSES
 ## Provision 3
 
 3. Establishment of Courts of Small Causes.—The State Government may, in consultation with the High Court, establish by notification a Court of Small Causes at any place and define the local limits of its jurisdiction.
-
-## Provision 4
-
-4. Judge.—When a Court of Small Causes has been established under section 3, the High Court shall by notification appoint a Civil Judge as a Judge of the Court: 1
-Provided that, in the City of Bangalore, the High Court may appoint a District Judge who shall be called the Chief Judge of the Court of Small 2 Causes.
 
 ## Provision 5
 
@@ -257,12 +246,4 @@ NOTIFICATIONS I Bangalore, dated the 24th June, 1964 No. HD 63 CAD 64 S.O. 903.�
 THE KARNATAKA SMALL CAUSE COURTS AND CERTAIN OTHER
 LAW (AMENDMENT) ACT, 2015 (Received the assent of the Governor on the first day of August, 2015)
 An Act further to amend the Karnataka Small Cause Courts Act, 1964 and the Karnataka Civil Courts Act, 1964. Whereas it is expedient further to amend the Karnataka Small Cause Courts Act, 1964 (Karnataka Act 11 of 1964) and the Karnataka Civil Courts Act, 1964 (Karnataka Act 21 of 1964) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-sixth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Small Cause Courts and certain other law (Amendment) Act, 2015.
-(2) It shall come into force at once.
-4. Pending cases not to be affected.- Notwithstanding anything contained in this Act, all suits, appeals or revision and other proceedings connected therewith pending before Small Cause Courts and Civil Courts, on the date of commencement of the Karnataka Small Cause Courts and Certain Other Law (Amendment) Act, 2015 shall be continued and disposed of by the said courts in which they are pending as if the amendment made under this Act has not been made". By Order and in the name of the Governor of Karnataka, S.B. GUNJIGAVI Secretary to Government Department of Parliamentary Affairs
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 361]]
-- [[Statutes/karnataka/1980-karnataka-the-bangalore-city-civil-court-act-5d3191418c-53a739009d49]]
 

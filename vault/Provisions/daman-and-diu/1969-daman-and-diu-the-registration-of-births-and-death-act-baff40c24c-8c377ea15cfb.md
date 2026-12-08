@@ -123,10 +123,6 @@ MAINTENANCE OF RECORDS AND STATISTICS
 Provided that no extract relating to any death, issued to any person, shall disclose the particulars regarding the cause of death as entered in the register.
 (2) All extracts given under this section shall be certified by the Registrar or any other officer authorised by the State Government to give such extracts as provided in section 76 of the Indian Evidence Act, 1872 (1 of 1872), and shall be admissible in evidence for the purpose of proving the birth or death to which the entry relates.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 18
 
 18. Inspection of registration offices.—The registration offices shall be inspected and the registers kept therein shall be examined in such manner and by such authority as may be specified by the District Registrar.

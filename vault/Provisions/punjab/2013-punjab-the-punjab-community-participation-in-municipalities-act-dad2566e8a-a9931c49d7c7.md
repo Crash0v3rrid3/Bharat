@@ -33,8 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 - [[Provisions/punjab/2013-punjab-the-punjab-community-participation-in-municipalities-act-dad2566e8a-a9931c49d7c7#Provision 10]]
 - [[Provisions/punjab/2013-punjab-the-punjab-community-participation-in-municipalities-act-dad2566e8a-a9931c49d7c7#Provision 4]]
-- [[Statutes/chandigarh/1976-chandigarh-the-punjab-municipal-corporation-act-875b44fef4-cc3be8db90cc]]
-- [[Statutes/punjab/1911-punjab-the-punjab-municipal-act-22db1f5392-d986c4c800b6]]
 
 ## Provision 3
 
@@ -49,7 +47,6 @@ Provided that no person shall be nominated as a Representativ:, if he is PUNJAB 
 **Citation candidates**
 
 - [[Provisions/punjab/2013-punjab-the-punjab-community-participation-in-municipalities-act-dad2566e8a-a9931c49d7c7#Provision 3]]
-- [[Statutes/punjab/1994-punjab-the-punjab-state-election-commission-act-afee260c1d-defc3abf7788]]
 
 ## Provision 5
 
@@ -108,7 +105,6 @@ Provided further that in case of equality of votes of elected Councillors or the
 **Citation candidates**
 
 - [[Provisions/punjab/2013-punjab-the-punjab-community-participation-in-municipalities-act-dad2566e8a-a9931c49d7c7#Provision 4]]
-- [[Statutes/chandigarh/1976-chandigarh-the-punjab-municipal-corporation-act-875b44fef4-cc3be8db90cc]]
 
 ## Provision 11
 

@@ -11,10 +11,8 @@ Original: [[Statutes/karnataka/2010-karnataka-the-university-of-horticultural-sc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
+## Provision 2
 
-1. Short title and commencement –(1) This Act may be called the University of Horticultural Sciences Act, 2009.
-(2) It shall be deemed to have come into force with effect from 22nd day of November 2008.
 2. Definitions.- In this Act, unless the context otherwise requires,-
 (1) “Academic Council” means the Academic Council of the University;
 (2) “Affiliated college” means a college or an Institution within the University jurisdiction and affiliated to the University in accordance with the statutes prescribed and providing courses of study for admission to the examination for Degrees, Diplomas or other academic distinctions of the University;
@@ -81,17 +79,26 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (39) “Vignana Kendras” means Thotagarike Vignana Kendra (TVK), Krishi Vignana Kendra (KVK).
 CHAPTER - II
 THE UNIVERSITY
+
+## Provision 3
+
 3. Establishment and incorporation of the University.- (1) As soon as from the date of commencement of this Act there shall be an University established in the State by the name “ University of Horticultural Sciences.”
 (2) The University shall be a corporate body having perpetual succession and a common seal and shall sue and be sued by its name.
 (3) The University shall consist of a Chancellor, a Vice-Chancellor, Board of Management, Academic Council, Research Council, Extension Education Council and other authorities and officers and constituent bodies as set forth in this Act or as provided in the Statutes.
 (4) The University shall be competent to acquire and hold property, both movable and immovable, to lease, sell or otherwise transfer any movable or immovable property which may have become vested or have been acquired by it for the purpose of the University with the prior approval of the State Government and to borrow money from the Central Government, State Government or any other approved sources and do all other things necessary for the purpose of this Act.
 (5) In all suits and other legal proceedings by or against the University, the pleading shall be signed and verified and all processes in such suits and proceedings shall be issued to and served on the Registrar.
 (6) The Headquarters of the University shall be at Bagalkot.
+
+## Provision 4
+
 4. Territorial jurisdiction and constituent bodies.- (1) With respect to teaching at the University or college level, research and extension education programmes in the field of horticulture, defined in this Act, the territorial jurisdiction and responsibility of this University shall except Shimoga, Chitradurga, Chickamagalur, Udupi, Dakshina Kannada, Kodagu and Davanagere Districts extend to the State of Karnataka.
 (2) On and from the date of establishment of the University, no new college imparting education in Horticulture shall be established except as a constituent or affiliated college of the University.
 (3) All Horticulture Colleges, Horticultural Research Stations, Thotagarike Vignan Kendras and other institutions coming under the jurisdiction and authority of the University shall come in as constituent units of the University under the full management and control of the University officers and authorities. No unit shall be recognized as an affiliated college unless otherwise recognized as affiliated college by the University.
 (4) The University may assume responsibility for the establishment, development including research, extension and operations of its constituent bodies in the territorial jurisdiction and abroad as may be required
 (5) University may have collaboration of academic programmes for research projects having multi disciplinary approach with other Universities or reputed Universities in India and abroad.
+
+## Provision 5
+
 5. Objectives of the University.- The University shall be deemed to have been established and incorporated with the following objects, namely:-
 (a) To make provision for imparting education towards development of quality human resource in different branches of study as stated under clause (19) of section 2;
 (b) To further the advancement of learning including distance education and conducting of research, particularly in horticulture and other allied sciences;
@@ -105,6 +112,9 @@ Provided further that nothing in this section shall be deemed to require the Uni
 Explanation: For the purpose of this sub-section, -
 (i) ‘Agriculturist’ means a person who as owner holds land and whose main source of income is from personal cultivation of land and includes any person whose principal means of livelihood is from manual labour in agricultural lands; and
 (ii) ‘Freedom fighter’ means a person of the category declared by the Government from time to time as such.
+
+## Provision 7
+
 7. Powers and Functions of the University.- The University shall have the following powers and functions, namely:-
 (1) to provide for undergraduate and postgraduate instructions in horticulture and other allied branches of learning as the University may deem fit;
 (2) to provide for conducting of research in horticulture and allied branches of learning;
@@ -126,6 +136,9 @@ Provided that no donations from a foreign country, foreign foundation or from an
 (17) to allow the university to admit to its privileges the institutions functioning outside India;
 (18) to grant affiliation to private horticultural institutions to conduct instruction in horticulture and allied sciences as decided under various statutes;
 (19) to do all such acts and things whether incidental to the powers aforesaid or not as may be required in furtherance of the objects of the university.
+
+## Provision 8
+
 8. Transfer of certain Colleges, Institutions and employees of the University.- (1) Notwithstanding anything contained in the Karnataka Universities of Agricultural Sciences Act, 1963 (Karnataka Act 22 of 1963), the colleges, research stations, All India Co-ordinated Research Projects on horticultural crops and other institutions and also the farms of State Departments of Horticulture and Agriculture specified in the schedule-I and the attached hostels and other buildings together with the articles of furniture, libraries, books, laboratory, stores, instruments, apparatus, appliances and equipments, revolving funds and all other property both movable and immovable owned and managed by the University of Agricultural Sciences, Dharwad and the University of Agricultural Sciences, Bangalore and the State Government prior to the specified date shall along with all the properties, assets, liabilities and obligations stand transferred to, and vest in, the University.
 (2) Any student of a college or institution specified in sub-section (1), who was studying for any final examination of the University of Agricultural Sciences, Bangalore or the University of Agricultural Sciences, Dharwad, as the case may be, prior to the specified date, shall be permitted to complete his course, and the concerned University shall make arrangements for holding such students, examinations.
 (3) If the University of Agricultural Sciences, Bangalore and University of Agricultural Sciences, Dharwad have prior to the specified date held any examination, the result of which has been declared and degree relating thereto has not been conferred or issued or the results of any such examination have not been declared though the course requirements are completed, then the University of Agricultural Sciences, Bangalore and the University of Agricultural Sciences, Dharwad as the case may be, declare the results and confer the degree.
@@ -138,6 +151,9 @@ Provided further that no person employed by the State Government but working in 
 (8) The Post-Graduate Education in Horticulture will continue at GKVK Campus under the University of Agricultural Sciences, Bangalore till a notification is issued in this behalf by the State Government.
 (9) The required faculty for the University out of the Horticulture Division from the University of Agricultural Sciences of GKVK Campus shall be determined by the State Government.
 (10) The infra-structure of the Horticulture Division, consisting of 125 acres of the GKVK campus shall be transferred to the Horticulture University by a notification to be issued in this behalf by the State Government.
+
+## Provision 9
+
 9. Inspection and control.- (1) The Chancellor shall, if so requested by the Government or may, suo moto cause an inspection to be made by such person or persons as he may direct, of the University, its Buildings, Laboratories, Libraries, Museums, Hostels, Workshops and Equipment and any institution maintained, administered, recognized or approved by the University and also of the examinations, teaching and other work conducted or done by the University, and to cause an inspection or an inquiry to be made in like manner in respect of any matter connected with the University.
 (2) The person or persons directed to make an inspection or inquiry under sub-section (1) shall have access for that purpose to the concerned institutions and premises and to such accounts or other records as may be necessary.
 (3) Such person or persons shall submit a report of the inspection or inquiry to the Chancellor and shall forward a copy thereof to the Government.
@@ -149,9 +165,15 @@ Provided further that no person employed by the State Government but working in 
 (9) The University shall furnish such information relating to the administration of the University as the Chancellor may require.
 (10) The State Government may, by order published in the official Gazette, annul any order, notifications, resolution or any Proceedings of the University, which, in its opinion, is not in conformity with the provisions of this Act, or the statutes, regulations or ordinances or is otherwise inconsistent with the policy of the State Government:
 Provided that before making any such order, the State Government shall call upon the University to show cause why such an order shall not be made and if any cause is shown within a reasonable time, shall consider the same.
+
+## Provision 10
+
 10. Power to issue directions.- The Chancellor may either suo moto or on the recommendation of the State Government issue such directions as may be necessary or expedient in the interest of both administration and academic functioning of the University and in particular to ensure peace and tranquility and to protect the property and finances.
 CHAPTER - III
 AUTHORITIES OF THE UNIVERSITY
+
+## Provision 11
+
 11. Authorities of the University.- The following shall be the authorities of the University, namely:-
 (1) Board of Management;
 (2) Academic Council;
@@ -159,6 +181,9 @@ AUTHORITIES OF THE UNIVERSITY
 (4) Extension Education Council;
 (5) Faculties including post graduate studies and their Board of Studies;
 (6) Such other Bodies of University as may be declared by the Statutes to be authorities of the University.
+
+## Provision 12
+
 12. The Board of Management and its constitution.- (1) The Chancellor shall, as soon as may constitute the Board of Management.
 (2) The Board of Management shall consist of the following:-
 (i) The Vice-Chancellor who shall be the Chairperson;
@@ -181,6 +206,9 @@ Provided that if a meeting of the Board is adjourned for want of quorum, no quor
 (6) The members of the Board other than the officers of the University shall not be entitled to any remuneration for the performance of their functions under this Act except such daily and traveling allowances as may be prescribed.
 (7) The Board may for the purpose of consultation invite any person having experience or special knowledge in any subject under consideration to attend its meeting. Such person may speak or otherwise take part in the proceedings of such meeting but shall not be entitled to vote. Any person so invited shall be entitled to such allowances for attending the meeting as may be prescribed.
 (8) Ordinarily, the Board shall meet at least once in every three months on such dates as may be fixed by the Vice-Chancellor. However, the Vice-Chancellor may whenever he thinks fit or shall, upon the requisition in writing signed by not less than one half of the members of the Board, convene a special meeting of the Board.
+
+## Provision 13
+
 13. Powers and functions of the Board.- (1) Subject to the provisions of this Act and the Statutes, the Board shall be the Chief Executive Body of the University and shall manage and supervise the properties and activities of the University and shall be responsible for the conduct of all administrative affairs of the University, not otherwise provided for in this Act.
 (2) Without prejudice to the generality of the provisions of sub-section (1) the Board shall exercise and discharge the following powers and functions, namely:-
 (i) to consider and approve the financial estimates and the budget of the University;
@@ -198,6 +226,9 @@ Provided that if a meeting of the Board is adjourned for want of quorum, no quor
 (xiii) to create teaching and non-teaching posts with approval of the State Government;
 (xiv) to approve the recommendations for appointment of officers, teachers and other employees of the University of the rank of Assistant Professor and above, in the prescribed manner;
 (xv) To consider and approve of any of the board item by circulation under emergency situation.
+
+## Provision 14
+
 14. Academic Council.- (1) The Academic Council shall consist of the following members namely:-
 (i) The Vice-Chancellor - Chairperson;
 (ii) The Directors of Research and Extension Education;
@@ -215,6 +246,9 @@ Provided that if a meeting of the Board is adjourned for want of quorum, no quor
 Provided that if a meeting of the Academic Council is adjourned for want of quorum, no quorum shall be necessary at the next meeting for transaction of the same business.
 (5) Any member nominated to the Academic Council shall be liable to be removed from such membership at any time by the Vice-Chancellor on the ground of misbehaviour, misconduct or otherwise after holding an enquiry.
 (6) Ordinarily the Academic Council shall meet at least once in every three months on such date as may be fixed by the Vice-Chancellor. However, special meeting of the Academic Council may be called by the Vice-Chancellor.
+
+## Provision 15
+
 15. Powers and functions of the Academic Council.- (1) The Academic Council shall subject to the provisions of this Act and the Statutes have power to make regulations for specifying all courses of Study and determining curricula, and shall have general control on teaching and other educational programmes within the University, and shall be responsible for the maintenance of standards thereof.
 (2) The Academic Council shall have power to make regulations consistent with this Act and the Statutes relating to all academic matters subject to its control and to amend or repeal such regulations. Without prejudice to the generality of the provisions of sub-section (1), the Academic Council shall exercise the following powers and function namely:-
 (i) to advise the Board and Vice-Chancellor on all academic matters including the control and management of libraries;
@@ -227,6 +261,9 @@ Provided that if a meeting of the Academic Council is adjourned for want of quor
 (viii) to make recommendations regarding the qualifications to be prescribed for teachers and service personnel in the University;
 (ix) to consider and approve Memorandum of Understanding and Memorandum of Agreement with educational, research, corporate and other institutions;
 (x) to exercise such other powers and perform such other functions as may be conferred or imposed on it under the provisions of this Act, by the Board or the Vice-Chancellor.
+
+## Provision 16
+
 16. Research Council.- There shall be a Research Council consisting of the following members namely:-
 (i) The Vice-Chancellor-Chairperson;
 (ii) The Director of Horticulture,
@@ -247,6 +284,9 @@ Provided that if a meeting of the Academic Council is adjourned for want of quor
 (xvii) Managing Director, Horticulture Produce growers Co-operative Marketing Society; (xviii) Registrar;
 (xix) One Dean/Principal of affiliated college to be nominated by the Vice-Chancellor;
 (xx) Director of Research – Member Secretary All Members of the Research Council other than the ex-officio members shall hold office for a term of two years and shall not be eligible for re-nomination to any of the authorities of the University.
+
+## Provision 17
+
 17. Functions of Research Council.- The Research Council shall consider and make recommendations in respect of;-
 (i) Research programmes and projects undertaken or to be undertaken by the various University units in the field of Horticulture and other allied Sciences with a view to promote effective co-ordination;
 (ii) Physical, fiscal and administrative facilities required for implementing research projects;
@@ -254,6 +294,9 @@ Provided that if a meeting of the Academic Council is adjourned for want of quor
 (iv) Integration of research, extension, teaching and participation of research workers in teaching and extension education programme;
 (v) Foster and Co-ordinate public – private partnership in research;
 (vi) any other matter pertaining to research programmes which may be referred to it by the Vice-Chancellor or the Board or any other authority of the University.
+
+## Provision 18
+
 18. Extension Education Council.- (1) There shall be an Extension Education Council consisting of the following members namely:-
 (i) Vice-Chancellor – Chairperson;
 (ii) The Director of Horticulture, Government of Karnataka or his nominee not below the rank of Joint Director;
@@ -285,6 +328,9 @@ Provided that if a meeting of the Academic Council is adjourned for want of quor
 (h) Karnataka State Seed Certification Agency.
 (xxii) Director of Extension – Member Secretary.
 (2) All Members of the Extension Education Council other than the ex-officio members shall hold office for a term of two years and shall not be eligible for re-nomination to any of the authorities of the University.
+
+## Provision 19
+
 19. Functions of the Extension Council.- The Extension Council shall consider and make recommendations in respect of,-
 (i) the Extension Education Programmes and Projects of the University;
 (ii) co-ordination of Extension Education activities for improvement of Horticulture and allied branches and for the development of rural Communities;
@@ -293,6 +339,9 @@ Provided that if a meeting of the Academic Council is adjourned for want of quor
 (v) methodology of Extension Education;
 (vi) evaluation of the Horticulture / Thotagarike Vignana Kendra / Extension education unit functions;
 (vii) Any other matter referred to it by the Vice-Chancellor or Board or any other authority of the University.
+
+## Provision 20
+
 20. Board of Studies, composition and functions.- (1) There shall be a separate Board of Studies for Under Graduate and Post Graduate programs. The powers and functions of the Board of Studies shall be as prescribed by the Statutes.
 (2) The composition of the Board of Studies for Under Graduate programs shall be as under:-
 (i) The Director of Education – Chairperson;
@@ -327,7 +376,13 @@ Provided that if a meeting of the Academic Council is adjourned for want of quor
 (i) To review the post graduate and diploma teaching programmes and suggest improvements thereof;
 (ii) To consider the recommendations of the committee of courses, curricula or similar body, as constituted by the Board of Studies and to place the same before the Academic Council for consideration and approval;
 (iii) To discharge such other functions as may be assigned to it by the Academic Council or Vice-Chancellor.
+
+## Provision 21
+
 21. Constitution of Committees.- Every Authority shall have the power to appoint committees which may unless otherwise provided in this Act or the Statutes consist of the members of the authority and such other persons as it may deem fit.
+
+## Provision 22
+
 22. Provision in relation to Vacancy in the Membership of Authorities.- (1) Save as otherwise provided in this Act, if any members other than ex-officio member of any authority or body of the University is unable by reason of his death, resignation, removal or otherwise to complete his full term of office, the vacancy so caused shall as soon as convenient, be filled by the appointment, nomination or co-option, as the case may be and the person so appointed, nominated or co-opted shall fill such vacancy for the un-expired portion of the term for which the member in whose place such person is appointed, nominated or co-opted would otherwise have continued in office.
 (2) The Board may remove any person from membership of any authority or body of the University on the ground that such person have been convicted of any offence involving moral turpitude or conduct not befitting the office held by the concerned member with the approval of the Chancellor, except that prior approval of the Chancellor shall not be necessary where such a person has been convicted by a competent Court of law:
 Provided that no such order shall be made against any person without giving reasonable opportunity of being heard.
@@ -335,11 +390,17 @@ Provided that no such order shall be made against any person without giving reas
 (4) Whenever any person becomes a Member of any authority or body of the University by virtue of the office held by him, he shall forthwith cease to be a member of such authority or body if he/she ceases to hold such office before the expiry of the term of his membership:
 Provided that he shall not be deemed to have ceased to hold his office merely by reason of his proceeding on leave for a period not exceeding four months.
 (5) Any member, other than an ex-officio member of any authority or body of the University may resign his office by letter addressed to the Vice-Chancellor and such resignation shall take effect from the date, on which the same is accepted.
+
+## Provision 23
+
 23. Validity and protection of acts.- (1) No act or proceeding of any authority or body of the University shall be invalid by reason of the existence of any vacancy among its members or by reason of some person having taken part in the proceedings who is subsequently found to have been not entitled to do so.
 (2) Save as otherwise provided in this Act, all the acts done or orders made in good faith by the University or any of its authorities shall be final and no suit shall be instituted against or damages claimed from the University or its authority for anything done or purported to have been done in pursuance of this Act or the Statutes or the Regulations.
 (3) No suit or other legal proceeding shall lie against any officer or other employee of the University in respect of anything which is in good faith done or intended to be done in pursuance of this Act or any Statutes made there under.
 CHAPTER - IV
 OFFICERS OF THE UNIVERSITY
+
+## Provision 24
+
 24. Officers of the University.- The following shall be the officers of the University namely:
 (1) The Chancellor
 (2) Pro-Chancellor
@@ -351,15 +412,24 @@ OFFICERS OF THE UNIVERSITY
 (8) The University Librarian
 (9) Such other persons in the service of the University as may be declared by the Statutes to be the Officers of the University
 (10) The Comptroller
+
+## Provision 25
+
 25. The Chancellor.- (1) The Governor of the State of Karnataka shall by virtue of his office be the Chancellor of the University.
 (2) The Chancellor shall be the Head of the University and shall when present, preside at the convocation of the University.
 (3) Every proposal to confer an honorary degree shall be subject to the confirmation of the Chancellor, with the approval of the Board of Management.
 (4) The Chancellor may by an order in writing annul any order or proceeding of the officer or authority of the University which is not in conformity with this Act and Statutes:
 Provided that before making any such order he shall call upon the officer or authority concerned to show cause why such an order should not be made and if any cause is shown within the time specified in this behalf, he shall consider the same.
 (5) The Chancellor shall exercise such other powers and discharge such other duties as are conferred or imposed on him by this Act or the Statutes.
+
+## Provision 26
+
 26. The Pro-Chancellor.- (1) The Minister for Horticulture for the State of Karnataka shall by virtue of his office be the Pro-Chancellor of the University.
 (2) The Pro-Chancellor shall exercise such powers and discharge such functions of the Chancellor as may be conferred on him by or under this Act or under the Statutes. He shall also exercise such other powers and discharge such other functions of the Chancellor as the Chancellor may by order in writing delegate to the Pro-Chancellor and such delegation may be subject to such restrictions as may be specified in such order.
 (3) He shall preside over the convocation in the absence of Chancellor.
+
+## Provision 27
+
 27. The Vice-Chancellor.- (1) The Vice-Chancellor shall be a whole time officer of the University.
 (2) The State Government shall constitute a Search Committee consisting of the following persons, namely:-
 (i) Director General, ICAR
@@ -374,9 +444,15 @@ Provided that the Chancellor may with the concurrence of the State Government ca
 (7) The Vice-Chancellor may relinquish his office by resignation in writing under his hand addressed to the Chancellor which shall be delivered to the Chancellor normally 60 days prior to the date on which the Vice-Chancellor wishes to be relieved from his office, but the Chancellor may relieve him earlier.
 (8) In the event of a temporary vacancy of the post of Vice-Chancellor or in his absence on leave or for any other reason, Director of Education and in the absence of Director of Education, Registrar or senior most Director of the University, at the Head Quarters with the approval of the Chancellor, may perform the duties of the Vice-Chancellor for a period not exceeding six months.
 (9) The Vice-Chancellor shall not be removed from his office except by order of the Chancellor passed on the ground of misbehaviour or incapacity or if it appears to the Chancellor that the continuance of the Vice-Chancellor in office is detrimental to the interests of the University, after due inquiry by such person who is or has been a Judge of High Court to be nominated by the Chancellor in which the Vice-Chancellor, shall have an opportunity of making his representation.
+
+## Provision 28
+
 28. The Special Officer.- (1) The Government shall appoint an officer to be called as Special Officer.
 (2) The Special Officer appointed under sub-section (1), shall take necessary steps to establish the University and shall exercise such of the powers and perform such of the functions of the University as Vice-Chancellor, as may be specified by the State Government.
 (3) The Special Officer shall hold office till the first Vice-Chancellor is appointed.
+
+## Provision 29
+
 29. Powers and Duties of the Vice-Chancellor.- (1) The Vice-Chancellor shall be the principal executive academic officer of the University and ex-officio Chairperson of the Board, Academic Council and other authorities and shall in the absence of the Chancellor and Pro-Chancellor preside at the Convocation of the University and confer degrees on persons entitled to receive them.
 (2) The Vice-Chancellor shall exercise general control over the affairs of the University and shall be responsible for the maintenance of discipline in the University.
 (3) The Vice-Chancellor shall convene meetings of the Board, Academic Council, Research Council and Extension Education Council.
@@ -389,9 +465,15 @@ Provided that the Chancellor may with the concurrence of the State Government ca
 (10) Subject to the provisions of the preceding sub-section the Vice-Chancellor shall give effect to the decisions of the Board regarding the appointments, promotions and dismissal of officers, teachers and other employees of the University.
 (11) The Vice-Chancellor shall be responsible for the proper administration of the affairs of the University and for a close co-ordination and integration of teaching, research and extension education.
 (12) The Vice-Chancellor shall exercise such other powers and perform such other duties as are conferred or imposed upon him under the provisions of this Act and Statutes.
+
+## Provision 30
+
 30. General terms and Conditions of Other officers of the University.- (1) The officers of the University referred to in clause (4) to (9) of section 24 shall be appointed by the Vice-Chancellor with the approval of the concerned authority of the University on such terms and conditions as may be prescribed:
 Provided that the Vice-Chancellor may make appointments of such officers as a temporary measure under intimation to the concerned authority of the University.
 (2) The officers of the University referred to in clauses (4) to (10) of section 24 shall not be offered nor shall they accept any remuneration for any work in the University save as such as may be provided for by the Statutes or other orders regulating their salaries, allowances and other conditions of service.
+
+## Provision 31
+
 31. Directors, Deans, Registrar, Comptroller etc,.-
 (1) Director of Education,-
 (a) He shall be responsible for coordinating teaching, research and extension programmes of the University. He will be concerned with the policy matters and system regarding resident instruction in the University and development of educational technology and teachers training programme. He shall also oversee examinations.
@@ -420,21 +502,36 @@ Provided that the Vice-Chancellor may make appointments of such officers as a te
 (c) The Comptroller shall, subject to the control of the Finance Committee, exercise such powers and perform such functions as may be prescribed by the Statutes and the Regulations or as may be required from time to time by the Vice-Chancellor or the Registrar. He shall be ex-officio Member of the Academic Council, and the ex-officio Member Secretary of the Finance Committee.
 CHAPTER V
 EDUCATION, RESEARCH AND EXTENSION
+
+## Provision 32
+
 32. Education.- (1) Subject to provisions of this Act, Education in the University shall include Bachelor’s. Master’s and Doctoral degree programmes and short-term diploma /certificate courses in the disciplines of Horticulture and allied sciences as prescribed.
 (2) The Educational programmes would maintain congruence with the State and National policies.
 (3) The University shall put in place initiatives for e-learning, distributed/distance education, Information and Communication Technology – enabled knowledge sharing etc.
 (4) Programmes of Horticultural education should aim at producing competent and skilled graduates and post-graduates.
+
+## Provision 33
+
 33. Research.- (1) Subject to the provisions of this Act and the Statutes in the University shall carry on strategic, basic and applied research in Horticulture and allied subjects.
 (2) The University through its research organization shall be the principal agency of control over research activities in Horticulture and other allied branches in its jurisdiction.
 (3) The University with the concurrence of Government may establish Regional Zonal Research Stations and Sub-Stations in different agro-climatic zones in its territorial jurisdiction for the conduct of research including operational research.
+
+## Provision 34
+
 34. Extension education.- (1) Extension education programmes shall be established in the University and shall subject to the provisions of this Act and the Statutes, ensure technology assessment and refinement and facilitate adoption of technology based on research findings to farmers and others for accelerated Horticultural growth. It shall conduct demonstrations and training programmes for the benefit of various stakeholders. Extension shall be co-ordinated with various units of the University and other appropriate agencies of the Centre and the State.
 (2) The University shall be responsible for developing models of Horticultural Extension in the State.
+
+## Provision 35
+
 35. Integration of teaching, research and extension.- (1) In consultation with the appropriate officers of the University, the Vice-Chancellor shall be responsible for taking such steps as may be necessary for the full integration of teaching, research and extension activities of the University.
 (2) Every faculty member borne on teaching cadre shall devote 30% of the time in an academic year for undertaking research and or extension apart from teaching. Likewise a faculty member borne on research or extension shall spend 30% of time in teaching or extension or research as the case may be.
 (3) All teaching, research and extension staff located in the college shall be under the administrative control of Dean of the College and technical control of Director (Research) and Director (Extension) as the case may be.
 (4) The University shall develop its programme of research and extension keeping in view the regional needs of the State and provide the appropriate technological backstopping, to the Government and other stakeholders.
 CHAPTER - VI
 FUNDS AND ACCOUNTS
+
+## Provision 36
+
 36. The University Funds.- (1) The University shall have a general fund to which shall be credited,-
 (a) Its income from fees, endowments and grants if any, and income from properties of the University including hostel, experimental stations and farms;
 (b) Contribution or grants made by the Government on such conditions as are consistent with the provisions of this Act;
@@ -442,23 +539,44 @@ FUNDS AND ACCOUNTS
 (2) The University shall have a fund called Foundation Fund to which shall be credited contributions and grants made by the Central Government or the State Government or any approved agency and such other sums as may be specified by the Board. The Board may as and when necessary retransfer such amount as may be specified, from the Foundation Fund to the General Fund, in the manner prescribed.
 (3) The University shall furnish statement of accounts, reports and other particulars to the Government relating to any grant made by the Government and shall take such action and furnish such statements, accounts, reports and other particulars relating to the utilization of any grant within such time and manner as the Government may direct.
 (4) It shall be competent for the University in furtherance of its objects to accept the grants from the Government or any other State Government or the Central Government or Statutory Bodies or endowments or donations under such conditions as my be agreed upon between the Universities and the grant or donor.
+
+## Provision 37
+
 37. Management of Funds.- The General Fund, Foundation Fund and other funds of the University shall be managed according to the provisions laid down by the Statutes.
+
+## Provision 38
+
 38. Power of Government to order Auditing.- The Government shall have the power at any time to order an audit of the accounts of the University by such auditors as it may direct.
+
+## Provision 39
+
 39. Financial Estimates.- (1) The Vice-Chancellor shall cause to be prepared the financial estimates of the University for the ensuing year and submit the same to the board for its approval.
 (2) The Board may approve the financial estimates subject to such modification as it deems fit, and no expenditure shall be incurred except in accordance with the financial estimates as approved by the Board.
+
+## Provision 40
+
 40. Accounts and Audit.- (1) The annual statement of accounts of the University based on double entry system of accounting shall be prepared by the Comptroller under the direction of the Vice-Chancellor and all moneys accruing to or received by the University from whatever source and all amounts disbursed or paid by the University shall be entered in the accounts.
 (2) The annual accounts and the balance sheet shall be submitted by the Vice-Chancellor to the Government, which shall cause an audit to be carried out by such persons as it may appoint in this behalf. The accounts when audited shall be printed and copies thereof, together with the audit report, shall be presented by the Vice-Chancellor to the Board and the Chancellor.
 (3) The Board shall submit a copy of the accounts and the report to the Government along with a Statement of the action taken by the University on the audit report, and the Government shall cause the same to be laid before both Houses of the State Legislature.
 (4) The University shall cause to issue an audit utilization certificate in respect of Schemes and KVKs/TVKs sponsored by ICAR, GOI and other projects \ institutions certified by a Charted Accountant.
+
+## Provision 41
+
 41. Provident Fund, Pension and Insurance.- (1) With the prior approval of the Government, the University shall constitute for the benefit of its officers, teachers, ministerial staff and other employees, in such manner and subject to such conditions as may be prescribed, such pension, gratuity, insurance or provident fund, contributory pension fund and any other such funds as it may deem fit.
 (2) The Government may declare the provisions of the Provident Funds Act 1925 (Central Act 19 of 1925) shall apply to the provident fund or pension fund so constituted by the University as if they were Government provident funds.
 Provided that the University shall have power in consultation with Finance Committee and the Board to invest provident fund amount in such manner as it may determine.
+
+## Provision 42
+
 42. Government Grants.- (1) The State Government shall, every year, make non-lapsable lump sum grants to the University namely:-
 (i) A grant not less than the estimated expenditure of pay and allowances of the staff contingencies, supplies and services of the University for proper functioning of University;
 (ii) A grant to meet such additional items of expenditure recurring and non-recurring as the State Government may deem necessary for the proper functioning of the University.
 (2) The State Government shall also make a non-lapsable lump sum grant to the University in respect of schemes included in the Five year Plans and transferred for implementation by the University, of an amount equal to the net outlay as shown in the annual plan after deducting the anticipated assistance from the Central Government and other agencies sponsoring such schemes.
 (3) The University shall furnish statements, accounts, reports and other particulars as the State Government may require before any grant is made by the Government, and shall take such action and furnish such statements, accounts, reports and other particulars relating to the utilization of any grant, within such time and in such manner as the State Government may direct.
 (4) It shall be competent for the University in furtherance of its objects to accept grants from the Government of Karnataka or any other State Government or the Central Government or statutory bodies and endowments or donations under such conditions as may be agreed upon between the University and the grantor or donor.
+
+## Provision 43
+
 43. Finance Committee.- (1) The Board shall constitute a Finance Committee consisting of the following members, namely:-
 (i) The Vice-Chancellor - Chairperson;
 (ii) The Principal Secretary to Government, Finance Department or his nominee not below the rank of a Deputy Secretary;
@@ -474,6 +592,9 @@ Provided that the University shall have power in consultation with Finance Commi
 (v) To make suitable recommendations to the Board for cost recovery mechanism for both research and teaching to further improve the financial strength of the University.
 CHAPTER - VII
 AFFILIATION OF COLLEGES AND RECOGNITION OF INSTITUTIONS
+
+## Provision 44
+
 44. Affiliation of Colleges.- (1) Colleges within the University area shall on satisfying the conditions specified in this section be affiliated to the University as affiliated colleges of the University on the recommendations made by the State Government.
 (2) The Registrar shall notify atleast in two leading newspapers, one in English and one in Kannada, inviting applications for affiliation of new colleges, new courses in the existing affiliated colleges, new subjects in the affiliated colleges and also variation in the sanctioned intake fixing the last date for receipt of applications. The advertisement shall also contain such other particulars as may be required by the University and also specify the amount of fee for affiliation with a specific indication where the college requires to obtain the approval or recognition of the ICAR / or such other authorities to that effect.
 (3) A college applying for affiliation to the University shall send an application to the Registrar within the time limit stipulated in the advertisement furnishing the information with respect to the following namely:
@@ -501,15 +622,27 @@ AFFILIATION OF COLLEGES AND RECOGNITION OF INSTITUTIONS
 (16) Any application made under sub-section (1) may be withdrawn by the applicant at any time before an order is made under sub-section (12).
 (17) Renewal of affiliation or continuation of affiliation for each academic year for the existing courses of study and extension of affiliation for follow-on courses, excluding new courses, may be granted by the Board in consultation with the Academic Council in the same manner as applicable for grant of fresh affiliation.
 (18) The intake in respect of each of the courses of study shall be determined on an yearly basis by the State Government.
+
+## Provision 45
+
 45. Restriction on admission of students in a new college.- (1) Admission of students shall not be made by a new college seeking affiliation to any University or by an existing college seeking affiliation to a new course of study or in excess of the stipulated intake, unless, as the case may be affiliation has been granted by the University to a new college or to a new course in the existing affiliated college in respect of such a course of study or for variation of the stipulated intake.
 (2) If any Institution which contravenes the provisions of sub-section (1) shall be liable for action under the Karnataka Prohibition of Admissions of Students to Un-recognized and Un-affiliated Educational Institutions Act, 1992 (Karnataka Act 7 of 1993).
+
+## Provision 46
+
 46. Restriction for appearance in the examinations.- A Student whose admission has become invalid or whose admission has not been approved by the University or who has been admitted to a college or course of study in excess of the prescribed intake shall not be eligible to appear for the examination conducted by either the College or the University.
+
+## Provision 47
+
 47. Permanent Affiliation.- (1) A College which was affiliated continuously for a period of not less than five years and fulfilled all the conditions of affiliation and attained the academic excellence and the administrative standards on an average stipulated by the University from time to time shall be eligible for grant of permanent affiliation.
 (2) The provisions of section 44 shall mutatis mutandis apply for sanction of permanent affiliation.
 (3) A College permanently affiliated to the University shall be subject to review of its functioning both administratively and academically from time to time by the University and the State Government, at least once in a period of five years.
 (4) Notwithstanding anything contained in the preceding sub-sections, if a permanently affiliated college fails to fulfill any of the conditions specified in sub-section (1), the permanent affiliation shall be revoked:
 Provided that permanent affiliation shall not be revoked unless an opportunity is afforded by the University to the college concerned:
 Provided further that on revocation of the permanent affiliation, the concerned college shall seek temporary continuation of affiliation on yearly basis.
+
+## Provision 48
+
 48. Withdrawal of Affiliation.-(1) The rights conferred on a college by affiliation, either temporary or permanent, may be withdrawn in whole or in part or modified, if the college has failed to comply with any of the provisions of this Act or the college has failed to comply with any of the conditions of the affiliation or the college conducted in a manner prejudicial to the interest of the education.
 (2) A motion for the withdrawal or the modification of such rights shall be initiated only in the meeting of the Board. Any member of the Board, including ex-officio member who intends to move such a motion shall give a notice of it in writing setting out the grounds on which such a motion is made.
 (3) Before taking the said motion into consideration, the Board shall send a copy of the said notice to the principal of the College concerned specifically intimating that any representation in writing on the motion shall be submitted by the College within a period to be specified in such intimation and the same will be considered by the Board.
@@ -521,20 +654,32 @@ Provided further that on revocation of the permanent affiliation, the concerned 
 (9) The State Government may, after such further enquiry, as may appear to it to be necessary, direct the University to withdraw the affiliation in whole or in part or as modified and as applicable from a particular academic year or to reject the proposal.
 (10) The University shall on receipt of such direction pass formal order in accordance with such direction.
 (11) The students of a college, the affiliation of which has been withdrawn in whole or in part shall be accommodated in the nearby colleges by the University by increasing the intake in respect of a particular course of study to the extent of such students to be accommodated. All the documents in respect of such students shall be transferred from the college in respect of which the affiliation has been withdrawn to the college to which they are transferred by the University.
+
+## Provision 49
+
 49. Voluntary closure of College or Course.- (1) The management of any college which intends to close down the college or a course in view of its incapacity or financial viability or breakdown of the management, shall give a notice in writing of not less than three months prior to the intended closure of the college to the University and to the State Government, stating the reasons therefor.
 (2) The application for closure of the college or a course shall be considered by the Academic Council and the Board and they shall pass appropriate resolutions thereon.
 (3) The Registrar shall transmit the application and the resolutions of the Academic Council and the Board to the State Government which shall on consideration of the same issue directions to the University either to permit the closure or to reject the closure and the University shall on receipt of such directions pass orders accordingly.
 (4) The management shall not close down the college or a course during the currency of the academic year, and until the annual examinations conducted by the University in respect of the course of study are over and a formal order, issued by the University to do so.
 (5) The students of such college which has been permitted to close the college or a course shall on transfer be accommodated in the nearby colleges by the University by increasing the intake in respect of particular course of study to the extent of such students to be accommodated from such closed college and all documents in respect of each student shall be transmitted, to the College in which such students are admitted.
 (6) If within ninety days after the expiry of the term of notice under sub-section (1). the State Government does not issue any direction either permitting or rejecting the closure, it shall be deemed subject to the provisions of sub-section (4), that the management is permitted to close the college or the course as the case may be.
+
+## Provision 50
+
 50. Recognition of certain Institutions.- (1) Any institution situated within or outside the University area other than a college which conducts research or specified studies or specialized studies may be recognized by the Board as a recognized institution for such purpose and in such manner and subject to such conditions as may be prescribed by the Statute.
 (2) Such recognition may be withdrawn either in whole or in part or modified in such manner and for such reasons as may be prescribed by the Statutes.
+
+## Provision 51
+
 51. Inspection of Colleges.- (1) Every affiliated college including permanently affiliated college shall furnish to the Registrar such reports, returns and other information as the Board in consultation with Academic Council may require to judge the efficiency of the college and the academic quality achieved.
 (2) The Board shall cause every such college to be inspected from time to time by a Committee constituted for the purpose.
 (3) The Board may call upon any college so inspected to take within a specified period such action as may appear to it to be necessary in respect of any matters.
 (4) Every College shall comply with the directions of the University issued from time to time in respect of all matters relating to academic and administrative and matters ancillary thereto.
 CHAPTER - VIII
 STATUTES AND REGULATIONS
+
+## Provision 52
+
 52. Statutes.- Subject to the provisions of this Act, the Statutes of the University may provide for any matter connected with the affairs of the University and shall, in particular, provide for the following, namely:-
 (1) Constitution, powers and duties of the Authorities;
 (2) Creation, composition and functions of other bodies or committees, necessary or desirable for improving the academic life of the University;
@@ -549,9 +694,15 @@ STATUTES AND REGULATIONS
 (11) Management of colleges, Centres, Divisions, Departments, Zonal and Regional Stations, Thotagarike Vignana Kendras or other Institutions founded or maintained by the University;
 (12) Constitution of Selection Committees for appointment of officers, teachers and other employees of the University;
 (13) All other matters, which by this Act are to be provided by the Statutes.
+
+## Provision 53
+
 53. Statutes How Made.- (1) Any statute may be made, amended or repealed by the Board in the manner herein after provided.
 (2) Statutes under this Act shall be proposed by the Board and submitted to the Chancellor through the Government for his assent and shall be given effect to only after the assent published in the Official Gazette.
 (3) All the Statutes made under this Act shall be published in the Official Gazette.
+
+## Provision 54
+
 54. Regulations.- (1) The Authorities of the University may make regulations consistent with this Act and the Statutes for;-
 (a) Laying down the procedure for their meetings and the number of members required to form the quorum;
 (b) Providing for matters which by this Act or the Statutes are to be regulated by Regulations;
@@ -574,30 +725,63 @@ STATUTES AND REGULATIONS
 (m) Recognition and management of hostels maintained by the University.
 CHAPTER - IX
 MISCELLANEOUS
+
+## Provision 55
+
 55. Savings of Validity of acts and proceedings.- No act done or proceedings taken under this Act shall be questioned merely on the ground,-
 (i) of any vacancy or defect in the constitution of any Authority; or
 (ii) of any defect or irregularity in such act or proceeding not affecting the merits of the case.
+
+## Provision 56
+
 56. Residence of Students.- The students shall reside in the accommodation maintained by the University or approved by the Vice-Chancellor subject to such conditions as may be prescribed. However, the Vice- Chancellor or an authorized officer of the University may permit the students to reside with their parents or in private accommodations when no such accommodation is available with the University.
 57. Annual Report: The annual report of the University shall be prepared by the Registrar or any other officer under the directions of the Vice-Chancellor ordinarily within six months from the close of the Financial year and circulated to the members of the Board one month before the meeting at which it is to be considered. The Board shall after consideration of the annual report forward a copy thereof to the Government, which shall be laid before both Houses of the Legislature.
 58. Delegation of Powers: The Vice-Chancellor may, by Order, delegate the powers exercisable by him under this Act or the Statutes made there under, to any authority, officer, heads of colleges, departments, institutions or units or office subject to such conditions and restrictions as the Vice-Chancellor may deem proper.
+
+## Provision 59
+
 59. Constitution of ad-hoc committees.- Notwithstanding anything in this Act, and until such time as the authorities or bodies of the Universities are duly constituted in accordance with the provisions of this Act or Statues or regulations, the Vice-Chancellor may, subject to the prior approval of the Chancellor, appoint committees temporarily to exercise, perform, and discharge any of the powers, functions and duties of such authorities or bodies under this Act or statues or regulations.
+
+## Provision 60
+
 60. Disputes as to constitutions of Authorities or Bodies.- If any question arises as to whether any person has been duly appointed or is entitled to be member of any authority or other body of University, the matter shall be referred to the Chancellor whose decision thereon shall be final:
 Provided that before taking any such decision, the Chancellor shall give the person affected thereby reasonable opportunity of being heard.
+
+## Provision 61
+
 61. Appointment of University Review Commission.- (1) The Chancellor shall once in every five years constitute a Commission to review the working of the University and to make recommendations.
 (2) The Commission shall consist of not less than three eminent educationists in the field of Horticulture Sciences, one of whom shall be the Chairman, appointed by the Chancellor on the recommendation of the State Government.
 (3) The terms and conditions of appointment of the members shall be such as the Chancellor may determine.
 (4) The Commission shall, after holding such enquiry as it deems fit, make its recommendations to the Chancellor and to the State Government.
 (5) The Chancellor may, in consultation with the State Government, take such action on the recommendations, as he deems fit.
 (6) The State Government shall lay a copy of the recommendations together with a memorandum indicating the action taken before both Houses of the State Legislature.
+
+## Provision 62
+
 62. Appointment to posts in connection with the affairs of the University.- (1) Subject to the provisions of this Act and the Statutes appointment to posts and services in connection with the affairs of the University may be made by the Vice-Chancellor with the approval of such authority as may be prescribed:
 Provided that such approval of the Board shall not be necessary in respect of appointment of posts carrying scales of pay lower than the pay scale of an Assistant Professor under teaching and ‘A’ group of employees under non teaching staff.
 (2) Notwithstanding anything contained in this Act and until such time as the Statutes are made or the authorities of the University are constituted, appointments to posts and services in connection with the affairs of the University may be made by the Vice-Chancellor on such terms and conditions as may be approved by the Chancellor.
+
+## Provision 63
+
 63. Transitory Provisions.- Notwithstanding anything contained in this Act, the Vice-Chancellor may, with the previous approval of the Chancellor discharge all or any of the functions of the University for the purpose of carrying out the provisions of this Act and for that purpose may exercise any powers or perform any duties which by this Act are to be exercised or performed by any Authority or body of the University until such authority or body comes in to existence as provided by this Act or the Statutes or regulations.
+
+## Provision 64
+
 64. Protection of act done in good faith.- No suit or other legal proceeding shall lie against, and no damages shall be claimed from, the University or its authorities, bodies, officers or other employees for anything which is in good faith done or intended to be done in pursuance of this Act, the Statutes, or Regulations made there under.
+
+## Provision 65
+
 65. Power to remove difficulties.- (1) If any difficulty arises as to the first constitution or reconstitution of any authority or body of the University or giving effect to the provisions of this Act, the Government may by notification, make such provision not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for removing the difficulty.
 Provided that no such notification shall be issued after the expiry of five years from the date of commencement of this Act.
 (2) Every notification issued under sub-section (1) and every order issued under sub section (9) of section 8 shall be laid as soon as may be after it is issued, before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more sessions, and if before the expiry of the said period, either House of the State Legislature makes any modification in any notification or directs that any notification shall not have effect, and if the modification or direction is agreed to by the other House such notification shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification.
+
+## Provision 66
+
 66. Legal proceeding.- All suits and other legal proceedings by or against the University shall be instituted, prosecuted or defended on behalf of the University by the Registrar or any other officer empowered in this behalf by the Vice-Chancellor.
+
+## Provision 67
+
 67. Repeal and savings.- (1) The University of Horticultural Sciences Ordinance, 2009 (Karnataka Ordinance 3 of 2009 ) is hereby repealed.
 (2) Notwithstanding such repeal anything done or any action taken under the said ordinance shall be deemed to have been done or taken under this Act.
 SCHEDULE see section 2(30) I. University of Agricultural Sciences, Bangalore
@@ -617,8 +801,4 @@ SCHEDULE see section 2(30) I. University of Agricultural Sciences, Bangalore
 8. Bagalkot Horticulture College. the Constitution of India. H.R.BHARDWAJ
 GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka G.K. BOREGOWDA Secretary to Government Department of Parliamentary Affairs & Legislation KARNATAKA ACT NO. 24 OF 2015 (First Published in the Karnataka Gazette Extra-ordinary on the twenty-third day of May, 2015) THE UNIVERSITY OF HORTICULTURAL SCIENCES (AMENDMENT) ACT, 2015 (Received the assent of the Governor on the eighteenth day of May, 2015)
 An Act further to amend the University of Horticultural Sciences Act, 2009. Whereas, it is expedient further to amend the University of Horticultural Sciences Act, 2009 (Karnataka Act 11 of 2010) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty-sixth Year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the University of Horticultural Sciences (Amendment) Act, 2015.
-(2) It shall come into force at once.
-VAJUBHAI VALA
-GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka S.B. GUNJIGAVI Secretary to Government, Department of Parliamentary Affairs.
 

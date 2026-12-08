@@ -187,10 +187,6 @@ Explanation. ––“Minor Veterinary Services” means the rendering of prelim
 (d) be entitled to give evidence at any inquest or in any court of law as an expert under section 45 of the Indian Evidence Act, 1872, on any matter relating to veterinary practice. VETERINARY COUNCIL ACT,. 17
 CHAPTER V Discipline
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 27
 
 27. Professional conduct. ––(1) The Council mutatis mutandis shall adopt the Veterinary Council of India (standards of professional conduct and etiquettes, regulations and a code of ethics) for veterinary practitioners.

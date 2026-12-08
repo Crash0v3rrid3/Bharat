@@ -21,21 +21,28 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) recoveries may be made, in accordance with the provisions of sub-section (u) of Section 2 read with the provisions of Section 3 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005), of all amounts which could have been collected as tax under the said Act by reason of amendment made in sub-section (u) of Section 2 by this Act but which had not been collected.
 (ii) For the removal of doubts, it is hereby declared that no act or omission on the part of any person shall be punishable as an offence which would not have been so punishable if this section had not come into force.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 2]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 3]]
-
 ## Provision 3
 
 3. Amendment in Sub-Section (1) of Section 62 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005) – (1) Sub Section (1) of Section 62 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005) shall be substituted by the following, namely— “62. Transportation of goods through State of Bihar.— (1) If any consignment of goods is being transported by road from a place outside the State of Bihar to another such place and the vehicle carrying the consignment passes through the territory of the State, the driver or any other person in-charge of the vehicle shall obtain transit permission in the prescribed manner from the authority of the first check-post falling en route after entry into the State and shall surrender the same transit permission to the authority of the last check-post before leaving the State and in the event failure to do so within such time of leaving the first check-post falling en route, being a time not earlier than twenty four hours but not later than seventy two hours, as the Commissioner may by notification specify, it shall be deemed that goods so transported have been sold by the owner or the person in-charge of the vehicle within the State of Bihar.”
+
+## Provision 4
+
 4. Insertion of a new section 46A in the Bihar Value Added Tax Act, 2005 (Act 27 of 2005).- After section 46 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005), the following new section 46A shall be inserted, namely:-“46A. Recovery Cell- (1) The State Government may, by an order published in official gazette, constitute such number of recovery cells as required and it shall consist of such personnel and such number of officers and such hierarchy of supervision and control as may be specified by the State Government in the said order
 Provided that if authorities appointed under sub section(1) of section 10 are specified as such they shall, without prejudice to the powers under sub section(1) of section 10, exercise the powers of an authority under section 39, section 46 and section 47 for carrying out the purposes of this Act.
 (2) The State Government may, by an order published in the official Gazette, vest the power of an officer in-charge of a police station under the code of the Criminal procedure, 1973, (2 of 1974) and with such other powers under different Acts, as it may consider necessary to any officer of the Recovery cell.
 (3) The Commissioner may, by an order published in the official Gazette, authorize an officer of the Recovery Cell to exercise the powers of an authority appointed under section 10 in cases of the matters specified in the order.
 (4) The Recovery Cell shall function under the control & supervision of the Commissioner, and perform such duties as may be assigned to it by the Commissioner.”
+
+## Provision 5
+
 5. Amendment in section 11 of the Bihar value Added Tax Act, 2005 (Act 27 of 2005).- Immediately after the word “section 10” in section 11 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005), the words and figures “or section 46A” shall be added.
+
+## Provision 6
+
 6. Amendment in section 12 of the Bihar value Added Tax Act, 2005 (Act 27 of 2005).- Immediately after the word “section 10” in sub-section (1) of section 12 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005), the words and figures “or section 46A” shall be added.
+
+## Provision 7
+
 7. Amendment in section 46 of the Bihar value Added Tax Act, 2005 (Act 27 of 2005).- Immediately after the words “all provisions” in sub-section (2)of section 46 of the Bihar Value Added Tax Act, 2005 (Act 27 of 2005), the words “and rules” shall be added. Part-2 Amendment in the Bihar tax on Entry of Goods into Local Areas for Consumption, Use or Sale Therein Act, 1993 (Bihar Act 16 of 1993).
 8. Amendment in Section 2 of the Bihar tax on Entry of Goods into Local Areas for Consumption, Use or Sale Therein Act, 1993 (Bihar Act 16 of 1993)-
 (1) The words “the Bihar Finance Act,1981” in clause (a) of sub section (1) of section 2 of the Bihar tax on Entry of Goods into Local Areas for Consumption, Use or Sale Therein Act, 1993 (Bihar Act 16 of 1993) shall be substituted by the words and figures “the Bihar Value Added Tax Act, 2005”.
@@ -62,11 +69,9 @@ Explanation III- Every person engaged in the business of supplying or delivering
 
 **Citation candidates**
 
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 11]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 12]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 46]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 62]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 7]]
+- [[Additional Documents/act/state-bihar/285e2bc7a653a801-06faa393c13d]]
+- [[Provisions/additional/act/state-bihar/285e2bc7a653a801-06faa393c13d#Provision 2]]
+- [[Provisions/additional/act/state-bihar/285e2bc7a653a801-06faa393c13d#Provision 3]]
 
 ## Provision 11
 
@@ -83,11 +88,17 @@ Explanation III- Every person engaged in the business of supplying or delivering
 
 **Citation candidates**
 
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 40]]
+- [[Additional Documents/act/state-bihar/285e2bc7a653a801-06faa393c13d]]
+- [[Provisions/additional/act/state-bihar/285e2bc7a653a801-06faa393c13d#Provision 7]]
 
 ## Provision 13
 
 13. Substitution of Section 8 of the Bihar Tax on Entry of Goods into Local Areas for Consumption, Use or Sale therein Act, 1993 (Bihar Act 16 of 1993)— Section 8 of the Bihar Tax on Entry of Goods into Local Areas for Consumption, Use or Sale therein Act, 1993 (Bihar Act 16 of 1993) shall be substituted by the following: "8. Application of the provisions of the Bihar Value added Tax Act, 2005 (Act 27 of 2005) and Rules made thereunder.—Subject to other provisions of this Act and the Rules framed thereunder, the authority empowered to scrutinize returns, audit, survey, assess, reassess, collect and enforce payment of tax, interest, fine and penalty payable by a dealer under the Bihar Value Added Tax Act, 2005 (Act 27 of 2005) may scrutinize returns, audit, survey, assess, reassess, collect and take action for payment of tax, interest, fine and penalty payable under this Act and for this purpose they may exercise all or any of the powers assigned to them under the said Act and Rule made thereunder for the time being in force including the provisions relating to returns, audit, survey, assessment, reassessment, escaped assessment, recovery of tax, scrutiny of returns, interest, fine and penalty, special mode of recovery, maintenance of accounts, inspection, search and seizure liability in representative character, tax refund, appeal, revision and reviews, statement of cases to the High Court, appeal before the High Court, compounding of offences and other miscellaneous matters, the provisions of the said Act shall mutatis mutandis apply accordingly." PART-3 AMENDMENT IN SECTION-4 OF THE BIHAR FINANCE ACT 2014(Bihar Act 15, 2014), WHICH IS RELATED TO BIHAR MOTOR VEHICLE TAXATION ACT, 1994
 14. Amendment in section 4 of The Bihar Finance act 2014 (Bihar Act 15,2014) By order of the Governor of Bihar,
 MANOJ KUMAR, Joint Secretary to the Government. Website: http://egazette.bih.nic.in
+
+**Citation candidates**
+
+- [[Provisions/additional/act/state-bihar/285e2bc7a653a801-06faa393c13d#Provision 8]]
+- [[Provisions/additional/act/state-bihar/9b76f1678b72f76a-0a50b412197f#Provision 4]]
 

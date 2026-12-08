@@ -58,6 +58,9 @@ Explanation.- (i) “Chemical tanker” means a ship constructed or adapted for 
 (y) “viscosity” includes High-viscosity substance and Low-viscosity substance.
 Explanation.- (i) “high-viscosity substance” means a noxious liquid substance in category X or Y with a viscosity equal to or greater than 50 mPa.s at the unloading temperature;
 (ii) “low viscosity substance” means a noxious liquid substance which is not a high- viscosity substance
+
+## Provision 2
+
 2. Obligation to prevent pollution of sea by noxious liquid substances.-- (1) Unless otherwise expressly provided, all ships certified to carry Noxious Liquid Substances in Bulk shall be under obligation to prevent pollution of sea by noxious liquid substances and for that purpose comply with the provisions of these rules.
 (2) Where a cargo subject to the provisions of the Merchant Shipping (Prevention of Pollution by Oil from Ships) Rules, 2009 is carried in a cargo space of an NLS tanker, the requirements provided under the said Merchant Shipping (Prevention of Pollution by Oil from Ships) Rules shall also apply.
 
@@ -68,6 +71,9 @@ Explanation.- (i) “high-viscosity substance” means a noxious liquid substanc
 (b) Results from damage to a ship or its equipment provided that all reasonable precautions for the purpose of preventing or minimizing such discharge have been taken after the occurrence of the damage or discovery of the discharge and except where the owner or the master has acted either with intent to cause the damage, or recklessly with knowledge that the damage would probably result; or
 (c) Is approved by the Central Government, when being used for the purpose of combating specific pollution incidents in order to minimize the damage from pollution:
 Provided that any such discharge shall be subject to the approval of any Government in whose jurisdiction it is contemplated such discharge shall occur.
+
+## Provision 4
+
 4. Exemptions.-- (1) Where the provisions relating to carriage are required to be amended on account of upgrading of the categorization of a substance, the following shall apply, namely:-
 (a) Where any amendment to these rules and the International Bulk Chemical Code or the Bulk Chemical Code involves changes to the structure, equipment and fittings due to the upgrading of the requirements for the carriage of certain substances, the Central Government may, having regard to each substance, either modify the requirements for their carriage or delay application of such requirements, to ships constructed before such amendment has come into force, for a specified period, if it deems that application of such amendments is unreasonable or impracticable;
 (b) When the Central Government relaxes application of amended rules under clause (a), it shall submit a report giving details of the ship or ships concerned, the cargoes certified to carry, the trade in which each ship is engaged and the justification for such relaxation, to the Organization for circulation to the State Parties for their information and appropriate action, if any, and reflect such relaxation on the Certificate referred to in rules 7 or 9;
@@ -91,6 +97,9 @@ Provided that any such discharge shall be subject to the approval of any Governm
 (ii) the particulars of the exemption;
 (d) the ship carries a Manual approved by the Central Government; and
 (e) in the case of ships engaged in voyages to ports or terminals under the jurisdiction of other States Parties, the Central Government communicates to the Organization, for circulation to the State Parties, particulars of the exemptions, for their information and appropriate action, if any.
+
+## Provision 5
+
 5. Equivalents.-- (1) The Central Government may allow any fitting, material, appliance or apparatus to be fitted in a ship as an alternative to that required by these rules if such fitting, material, appliance or apparatus is at least as effective as that required by these rules:
 Provided that this authority of the Central Government shall not extend to the substitution of operational methods to effect the control of discharge of Noxious Liquid Substances as equivalent to those design and construction features which are prescribed by these rules.
 (2) Where the Central Government allows a fitting, material, appliance or apparatus as an alternative under sub-rule (1), it shall communicate to the Organization particulars thereof, for circulation to the State Parties, for their information and appropriate action, if any:
@@ -102,6 +111,9 @@ Provided that this authority of the Central Government shall not extend to the s
 (e) be provided with a Manual, approved by the Central Government or by a certifying authority duly authorized, ensuring that no operational mixing of cargo residues and water shall occur and that no cargo residues shall remain in the tank after applying the ventilation procedures prescribed in the Manual.
 CHAPTER-II
 CATEGORIZATION OF NOXIOUS LIQUID SUBSTANCES
+
+## Provision 6
+
 6. Categorization and listing of Noxious Liquid Substances and other substances.--(1) For the purpose of these rules, noxious liquid substances shall be divided into four categories as follows, namely:-
 (a) Category X: Category X is the category of noxious liquid substances which, if discharged into sea from tank cleaning or de-ballasting operations, are deemed to present a major hazard to either marine resources or human health and justify its prohibition from discharge into the marine environment;
 (b) Category Y: Category Y is the category of noxious liquid substances which, if discharged into the sea from tank cleaning or de-ballasting operations, are deemed to present a hazard to either marine resources or human health or cause harm to amenities or other legitimate uses of the sea and justify a limitation on the quality and quantity of its discharge into the marine environment;
@@ -112,7 +124,13 @@ CATEGORIZATION OF NOXIOUS LIQUID SUBSTANCES
 Provided that the Central Government shall as soon as may be but not later than thirty days after such agreement has been reached, notify the Organization and provide details of the substance and the provisional assessment for annual circulation to all State Parties for their information.
 CHAPTER III
 SURVEYS AND CERTIFICATION
+
+## Provision 7
+
 7. Survey and certification of chemical tankers.- Notwithstanding the provisions of rules 8,9, and 10, chemical tankers which have been surveyed by the Surveyors or, as the case may be, authorized persons and certified by the Central Government or, as the case may be, the State Parties, in accordance with the provisions of the International Bulk Chemical Code or the Bulk Chemical Code, as applicable, shall deemed to have complied with the provisions of the said rules, and the certificate issued under that Code shall have the same force and receive the same recognition as the certificate issued under rule 9.
+
+## Provision 8
+
 8. Surveys. - (1) Ships carrying noxious liquid substances in bulk shall be subject to the surveys specified below, namely:-
 (a) an initial survey shall be conducted before the ship is put in service or before the Certificate required under rule 9 is issued for the first time and such survey shall include a complete survey of its structure, equipment, systems, fittings, arrangements and material so as to ensure that they fully comply with the requirements of these rules;
 (b) a renewal survey shall be conducted at an interval not exceeding five years except where the provisions of sub-rules (2), (5), (6) or (7) of rule 10 are applicable and the renewal survey shall be such as to ensure that the structure, equipment, systems, fittings, arrangements and materials fully comply with the requirements of these rules.
@@ -145,6 +163,9 @@ Provided that the Certificate so issued shall contain a statement to the effect 
 Provided that a Certificate so issued shall contained to the effect that it has been issued at the request of the Central Government and it shall have the same force and receive the same recognition as the Certificate is issued under sub-rule (1).
 (5) No International Pollution Prevention Certificate for Carriage of Noxious Liquid Substances in Bulk shall be issued to a ship which is entitled to fly the flag of a State which is not a party to the Convention.
 (6) The Central Government shall issue an Indian Pollution Prevention Certificate for Carriage of Noxious Liquid Substances in Bulk in Form-II to any ship which is engaged in voyages to ports or offshore terminals in Indian waters.
+
+## Provision 10
+
 10. Duration and validity of Certificate.-- (1) The International Pollution Prevention Certificate for the carriage of Noxious Liquid Substances in Bulk or, as the case may be, the Indian Pollution Prevention Certificate for the carriage of Noxious Liquid Substances in Bulk issued under rule 9 shall be valid for a period of five years.
 (2) Notwithstanding anything contained in sub-rule (1), when the renewal survey is completed –
 (a) within three months before the expiry date of the existing certificate, the new certificate issued shall be valid from the date of completion of such renewal survey for a maximum period of five years from the date of expiry of the existing certificate;
@@ -199,6 +220,9 @@ DESIGN, CONSTRUCTION, ARRANGEMENT AND EQUIPMENT
 (11) Although these rules do not require the fitting of dedicated slop tanks, slop tanks may be needed for certain washing procedures and cargo tanks may be used as slop tanks.
 CHAPTER V
 OPERATIONAL DISCHARGES OF RESIDUES OF NOXIOUS LIQUID SUBSTANCES
+
+## Provision 13
+
 13. Control of discharges of residues of noxious liquid substances. --- Subject to the provisions of rule 3, the control of discharges of residues of noxious liquid substances or ballast water, tank washings or other mixtures containing such substances shall be in compliance with the following requirements, namely:-
 (a) Discharge provisions-
 (i) The discharge into the sea of residues of substances assigned to Category X, Y or Z or of Those provisionally assessed as such or ballast water tank washings or other mixtures Containing such substances shall be prohibited unless such discharges are made in full Compliance with the applicable operational requirements contained in these rules;
@@ -231,8 +255,14 @@ Provided that it has been confirmed in writing that a reception facility at that
 Provided that the ship is not less than twelve nautical miles from the nearest land and in water that is not less than twenty-five meters deep and the required degree of cleanliness has been achieved when a pre-wash as specified in Schedule- IV has been carried out and the tank has been subsequently washed with a complete cycle of the cleaning machine for ships built before 1st July, 1994 or with a water quantity not less than that calculated with k=1.0;
 (iii) The discharge into the sea of clean or segregated ballast shall not be subject to the Requirements of these rules;
 (i) Discharges in the Antarctic Area-(A) Antarctic Area means the sea area south of latitude 60° S: (B) In the Antarctic Area any discharge into the sea of noxious liquid substances or mixtures containing such substances is prohibited.
+
+## Provision 14
+
 14. Procedures and Arrangements Manual. --- (1) Every ship certified to carry substances of Category X, Y or Z shall have on board a Manual approved by the Central Government and such Manual shall have a standard format as in Schedule- II.
 (2) The main purpose of the Manual is to identify for the ship’s officers the physical arrangements and all the operational procedures with respect to cargo handling, tank cleaning, slops handling and cargo tank ballasting and de-ballasting which must be followed in order to comply with the requirements of these rules.
+
+## Provision 15
+
 15. Cargo record book.---- (1) Every ship to which these rules apply shall be provided with a Cargo Record Book, whether as part of the ship’s official logbook or otherwise, in Form-III.
 (2) After completion of any operation specified in the Form-III, the operation shall be promptly recorded in the Cargo Record Book.
 (3) In the event of an accidental discharge of a noxious liquid substance or a mixture containing such a substance or a discharge under the provisions of rule 3, an entry shall be made in the Cargo Record Book stating the circumstances of, and the reason for, such discharge.
@@ -264,6 +294,9 @@ PREVENTION OF POLLUTION ARISING FROM AN INCIDENT INVOLVING NOXIOUS LIQUID SUSTAN
 (3) In the case of ships to which the provisions of the Merchant Shipping (Prevention of Pollution by Oil from Ships) Rules, 2009 also applies, such a plan may be combined with the shipboard oil pollution emergency plan required there under and in such case, the title of such a plan shall be “Shipboard marine pollution emergency plan”.
 CHAPTER VIII
 RECEPTION FACILITIES
+
+## Provision 18
+
 18. Reception facilities and cargo unloading terminal arrangements.- (1) The Central Government shall ensure the provision of reception facilities according to the needs of ships using its ports, terminals or repair ports as follows, namely:-a) Ports and terminals involved in ships’ cargo handling shall have adequate facilities for the reception of residues and mixtures containing such residues of noxious liquid substances resulting from compliance with these rules, without undue delay for the ships involved; b) Ship repair ports undertaking repairs to NLS tankers shall provide facilities adequate for the reception of residues and mixtures containing noxious liquid substances for ships calling at that port.
 (2) The Central Government shall determine the types of facilities provided for the purpose of sub-rule (1) at each cargo loading and unloading port, terminal and ship repair port in its territories and notify the Organization thereof.
 (3) The Central Govern, collectively with the State Party or Parties, the coastlines of which border on any given special area, shall agree and establish a date, by which time, the requirement of sub-rule (1) shall be fulfilled and from which date the requirements of rule 13 in respect of such special area shall take effect, and notify the Organization of the date so established, at least six months in advance of that date, for enabling the Organization to promptly notify all State Parties of that date.

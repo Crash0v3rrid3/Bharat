@@ -370,10 +370,6 @@ Provided that the Two Point Character Certificate shall not be issued to the fol
 7. V P.G.5 Results of comprehensive qualifying written examination
 8. VI P.G.6 Results of comprehensive qualifying oral examination
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 26]]
-
 ## Provision 9
 
 9. VIIA P.G.7-A Certificate – I

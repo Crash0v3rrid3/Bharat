@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Application.—(1) This Act shall apply to all minerals in the offshore areas including any mineral prescribed by notification under clause (g) of sub-section (1) of section 2 of the Atomic Energy Act, 1962 (33 of 1962) except mineral oils and hydrocarbons related thereto.
 (2) Except as otherwise provided in this Act, the provisions of this Act shall be in addition to, and not in derogation of, any other law for the time being in force in the offshore areas.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-atomic-energy-act-18cb51f0cc-ee2e7dfb5860#Provision 2]]
-
 ## Provision 4
 
 4. Definitions.—In this Act, unless the context otherwise requires,—
@@ -63,10 +59,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 GENERAL PROVISIONS FOR ACQUISITION OF OPERATING RIGHTS IN THE OFFSHORE AREAS
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 5
 
 5. Reconnaissance, exploration or production to be under permit, licence or lease.—(1) No person shall undertake any reconnaissance operation, exploration operation or production operation in the offshore areas, except under and in accordance with the prescribed terms and conditions of a reconnaissance permit, a composite licence, or an exploration licence, or a production lease, granted under this Act and the rules made thereunder:
@@ -85,10 +77,6 @@ Provided that nothing in this sub-section shall apply to any reconnaissance oper
 (b) satisfies such conditions as may be prescribed:
 Provided that no exploration licence, or composite licence, or production lease shall be granted for an area to any person other than the Government, a Government company or a corporation, in respect of any minerals specified in Part B of the First Schedule to the Mines and Minerals (Development and Regulation) Act, 1957 (67 of 1957), subject to such conditions and manner as may be prescribed, where the grade of such mineral in such area is equal to or greater than such threshold value as the Central Government may, by notification in the Official Gazette, specify:
 Provided further that no production lease shall be granted in respect of any part of the offshore area, unless the existence of mineral resources in such offshore area has been adequately established in accordance with such parameters as may be prescribed.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 7
 

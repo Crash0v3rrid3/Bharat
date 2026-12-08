@@ -11,6 +11,12 @@ Original: [[Statutes/rajasthan/1975-rajasthan-the-rajasthan-control-of-goondas-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) This Act may be called the Rajasthan Control of Goondas Act, 1975.
+(2) It extends to the whole of the State of Rajasthan.
+(3) It shall come into force at once.
+
 ## Provision 2
 
 2. Definition. - In this Act, unless there is anything repugnant in the subject or context—
@@ -43,9 +49,15 @@ Explanation—The words 'habitual' or 'habituated' wherever used in relation to 
 (ii) prohibit or restrict possession or use by him of any such article as may be specified in the order;
 (iii) direct him otherwise to conduct himself in such manner as may be specified in the order; until the expiration of such period, not exceeding six months as may be specified in the order.
 4. Permission to return temporarily - The District Magistrate may, by an order, permit any person in respect of whom an order has been made under clause (a) of sub¬section (3) of Section 3 to enter or return, for a temporary period, into or to the area from which he was directed to remove himself, subject to such conditions as the District Magistrate may specify and may at any time rescind any such permission.
+
+## Provision 5
+
 5. Extension of period of order. - The District Magistrate may after giving, except where for reasons to be recorded in writing lie is satisfied that it is impracticable so to do, to the person concerned an opportunity of making a representation in that behalf, extend from time to time in the interest of the general public, the period specified in the order made under Section 3, the period so extended shall in no case exceed two years in the aggregate.
 6. Appeal - Any person aggrieved by an order made under Section 3, Section 4 or Section 5 may appeal to the Tribunal within fifteen days from the date of such order. (2) The appellant or his counsel shall not be entitled to inspect or to be informed of any record which was not disclosed to him at the inquiry, if any, held under Section 3.
 (3) The Tribunal may either confirm the order, with or without modification, or set it aside, and may, pending disposal or the appeal, stay the operation of the order subject to such terms, if any, as he thinks fit.
+
+## Provision 7
+
 7. Recognizance for certain purpose. - (1) The District Magistrate or the Tribunal may for the purpose of:
 (a) securing the attendance of any person against whom an order is proposed to be made Section 3 or has been made but its operation has been stayed under Section 6; or
 (b) securing the due observance of any direction requirement, prohibition, restriction or condition specified in an order made in respect of any person under Section 3, Section 4, Section 5 or Section 6, require such person to enter into a bond, with or without sureties, and the provisions of the Code shall mutatis mutandis apply in relation to such bond as they apply in relation to bonds executed or required to be executed under the said Code.
@@ -53,7 +65,13 @@ Explanation—The words 'habitual' or 'habituated' wherever used in relation to 
 (a) The District Magistrate while issuing notice to any person under sub-section (1) of Section 3 may issue a warrant for his arrest with endorsement thereon of a direction in terms of the provisions of Section 71 of the said Code and the provisions of Sections 70 to 86 and Sections 87 to 89 of the said Code shall, so far as may be, apply in relation to such warrant as if the District Magistrate were the court of a Magistrate;
 (b) If any person who is required to execute a bond for the observance of any direction, requirement, prohibition, restriction or condition fails to do so, he shall be committed to person or, if he is already in prison, be detained in prison until the person for which the direction, requirement, prohibition, restriction or condition operate or until within such period he executes the bonds with or without sureties as the case may be. in terns of the order. and the provisions of Sec. 119 to 124 of the said Code shall mutatis mutandrs apply as if the District Magistrate or the Tribunal were the court of a Magistrate;
 (c) Section 445, 446, 447 and 448 of the said Code shall mutatis mutandis apply in relation to all bonds executed under this section as if the District Magistrate or the 'Tribunal were the court of a Magistrate.
+
+## Provision 8
+
 8. Nature of Evidence. - The District Magistrate or the Tribunal, may for the purpose of satisfying it self as to whether the conditions necessary for the making or confirmation of an order under Section 3 or section 6 exist or not, take into consideration any evidence which he considers to have probative value, and the provisions of the Indian Evidence Act, 1872, shall not apply.
+
+## Provision 9
+
 9. Rescission of order. - The District Magistrate or the Tribunal may at any time rescind an order made under Section 3, whether or not such order was confirmed on appeal under Section 6.
 10. Punishment for contravention of orders under Section 3 to 6 - Whoever contravenes any order made under Section 3, Section 4, Section 5 or Section 6 shall be punishable with rigorous imprisonment for a term which may extend to three years but shall not be less than six months and shall also be liable to fine.
 11. Forcible removal of external Goonda re-entering etc. in contravention of order - (1) Where, after an order is made against a person under Section 3, Section 4, Section 5 or Section 6, such person:

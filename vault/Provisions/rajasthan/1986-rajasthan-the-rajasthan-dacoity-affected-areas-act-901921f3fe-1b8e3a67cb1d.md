@@ -26,10 +26,6 @@ CHAPTER II Dacoity-Affected area and Constitution of Special Courts
 4. Person assisting the police to be public servant - (1) Person, who assists the police in giving information or is engaged in assisting the police by giving information relating to the commission of a scheduled offence or is assisting in the investigation of such offence, shall, for the purposes of this Act, be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code, 1860 (Central Act XLV of 1860).
 (2) A certificate issued by the Superintendent of Police to the effect that the person mentioned therein is a person who is engaged in assisting the police for the purposes specified in sub-section (1) shall be conclusive proof of the facts stated therein.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 5
 
 5. Regulation of grant of bail - Notwithstanding anything contained in the Code, no person accused or convicted of a scheduled offence shall, if in a custody, be released on bail or on his bond, unless—

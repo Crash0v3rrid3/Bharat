@@ -91,11 +91,6 @@ GENERAL DEFINITIONS
 (50) Writing.— expressions referring to “writing” shall be construed as including references to printing, lithography, photography and other modes of representing or reproducing words or figures in a visible form on any substance; and
 (51) Year.— “year” shall mean a year reckoned according to the British calendar.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-- [[Statutes/central/1960-the-bombay-reorganisation-act-1f07f6d229-6a721b3872c5]]
-
 ## Provision 4
 
 4. Application of certain foregoing definitions to previous Bombay Acts.— The definitions in section 3 of the following words— that is to say, “abet”, “affidavit”, * * Bombay area of the State of Maharashtra “Chapter”, “City of Bombay”, “Collector”, “Commissioner”, “good faith”, “Greater Bombay”, * * *, Hyderabad area of the State of Bombay, * * * * “immoveable property”, “Magistrate”, “month”, “moveable property”, “oath”, “part”, “person”, pre-reorganisation State of Bombay, * * * *, * * * “Schedule”, “section” State of Bombay, State of Maharashtra, “swear”, transferred territories, “vessel”, Vidarbha region, or Madhya Pradesh area, or Vidarbha area, of the State of Bombay, “writing”, and “year” apply also, unless there is anything repugnant in the subject or context, to all Bombay Acts made before the commencement of this Act.

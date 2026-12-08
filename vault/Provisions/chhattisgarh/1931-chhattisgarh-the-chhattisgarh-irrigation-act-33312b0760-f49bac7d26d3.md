@@ -52,10 +52,6 @@ Provided that he shall not reverse or vary any order so as to affect adversely t
 25. The Canal Officer conducting an enquiry in the disch arge of his duties under this Act, or the rules made thereunder shall have the powers of a civil court under the Code of Civil Procedure, 1908 ( V of of 1908), for the purposes of receiving evidence, administering oathes, enforcing the attendance of witness and compelling the discovery and production of documents and all such proceedings under this Act and the rules made thereunder shall be deemed to be judicial proceedings within the meaning of section 228 of the Indian Penal Code, 1860 (No. 45 of 1860).
 CHAPTER-III RIGI-J TS IN 111A TER
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 26
 
 26. Government's right in water,.—All rights in the water of any river, natural stream or natural drainage channel, natural lake or other natural collection -of water shall vest in the Government, except to the extent to which rights may have been acquired in water affected by a notification published under section 27 prior to the publication of such notification.
@@ -79,10 +75,6 @@ THE MADHYA PRADESH IRRIGATION ACT,
 (d) do all other acts necessary for the proper prosecution of any inquiry relatinng to any existing or projec ted canal or water-course under the charge of the said canal officer;
 (e) where otherwise such inquiry cannot be completed, cut down and clear away any part of any standing crop, fence or jungle; and '{j) enter up on any land or building for the purpose of inspecting or regulating the use of the water suppli ed, or of measuring the lands irrigated thereby or chargeable with canal revenue and of doing all things necessary for the proper regulation and management of any canal:
 Provided that, if such canal officer or person pro s;isod to enter into any building or any enclosed court to a attached dwelling-house, he shall give the occupier of such building or court at least three days, notice in writing of his intention to do so. (21 After entry under this section, the canal officer shall, befor: leaving, tender compensation for any damage which may have been caused by any proceeding under this section; and in case of dispute as to the sufficiency of the amount so tendered, he shall refer the matter for decision by the Collectorl such decision shall be final, and no suit shall lie in a civil court to have it set aside or modified..
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-indian-easements-act-797aed076f-e305ff99a3e3#Provision 16]]
 
 ## Provision 32
 
@@ -227,10 +219,6 @@ CHAPTER-VI-B IRR/GA TION CESS '58-L. (I) In addition to the water rates or other
 Provided that having regard to the potentiality of per ennial or seasonal supply of water from a canal different rates may be fixed for different canals. · .(2) The irrigation cess shall be payable by every perman ent holder or occupier of land in the irrigable command of the canal. 58~M. Subject to the rules made under this Act, the State Government may, by notification reduce or remit the whole or any' part of the irrigation cess levied under section 58-L.
 CHAPTER-VII
 COLLECTION OF CANAL REVENUE
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
 
 ## Provision 59
 
@@ -401,10 +389,6 @@ THE MADHYA PRADESH IRRIGATION ACT,
 (j) causes or knowingly and wilfully permits animals to graze or be tethered upon the bank or border of any canal after such grazing or tethering has been prohibited by a canal officer;
 (k) removes or injures any tree, bush, grass or other vegetation growin on any canal; or ( l) cases himself on the banks or in the channel of a canal; shall on complaint made by a canal officer-
 (i) be punishable in respect of offences mentioned in clauses (a) to (h)), with imprisonment which may extend to six months or with fine which may MADHYA PRADESH IRRIGATION AC \ -extend to one thousand rupees or with both, and ,.vhen the offence is a continuing one, with an addi tional fine not exceeding twenty rupees for every day after the first during which the offence has been persisted in; and (i i) be punishable in respect of offences mentioned in-. clauses (i) to (!) with fine which may extend to one hundred rupees and if the same person is sub sequently convicted for a like offence he shall be liable for imprisonment which may extend to one month for each such subsequent con viction. I
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 95
 

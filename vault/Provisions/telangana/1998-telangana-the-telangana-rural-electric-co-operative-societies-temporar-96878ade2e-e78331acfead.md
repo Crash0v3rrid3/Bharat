@@ -28,6 +28,5 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/telangana/1964-telangana-the-telangana-co-operative-societies-act-666ca09813-fd6ccd8298f2#Provision 32]]
 - [[Provisions/telangana/1998-telangana-the-telangana-rural-electric-co-operative-societies-temporar-96878ade2e-e78331acfead#Provision 2]]
 

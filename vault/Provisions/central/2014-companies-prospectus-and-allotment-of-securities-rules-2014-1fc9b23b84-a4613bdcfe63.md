@@ -161,10 +161,6 @@ Provided that the entire holding of convertible securities of the company by the
 (7) In case the shares have been issued in pursuance of clause (c) of sub-section (1) of section 62 by a company other than a listed company whose equity shares or convertible preference shares are listed on any recognised stock exchange, there shall be attached to Form PAS-3, the valuation report of the registered valuer.
 Explanation.—Pending notification of sub-section (1) of section 247 of the Act and finalisation of qualifications and experience of valuers, valuation of stocks, shares, debentures, securities etc. shall be conducted by an independent merchant banker who is registered with the Securities and Exchange Board of India or an independent chartered accountant in practice having a minimum experience of ten years. Payment of commission.
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-
 ## Provision 13
 
 13. A company may pay commission to any person in connection with the subscription or procurement of subscription to its securities, whether absolute or conditional, subject to the following conditions, namely:—

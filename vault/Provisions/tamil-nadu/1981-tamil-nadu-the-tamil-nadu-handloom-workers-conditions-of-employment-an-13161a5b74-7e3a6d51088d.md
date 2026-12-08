@@ -46,10 +46,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (s) "young person" means a person who has completed sixteen years of age but has not completed eighteen years of age.
 CHAPTER II Licensing of Industrial Premises
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Industrial premises to be licensed.— Save as otherwise provided in this Act, no employer shall use or allow to be used any place or premises as an industrial premises unless he holds a valid licence issued under this Act and no such premises shall be used except in accordance with the terms and conditions of such licence.
@@ -71,6 +67,9 @@ Provided that if any application for a licence or for renewal of the licence is 
 (5) The competent authority may, after giving the holder of a licence an opportunity of being heard, cancel or suspend any licence granted or renewed under this Act, if it appears to such authority that such licence has been obtained by misrepresentation or fraud or that the licensee has contravened or failed to comply with any of the provisions of this Act or the rules made thereunder or any of the terms and conditions of the licence.
 (6) The Government may issue in writing to the competent authority such directions as the Government may consider necessary in respect of any matter relating to the grant or renewal of licences under this section.
 (7) Subject to the foregoing provisions of this section, the competent authority may grant or renew licences under this Act on such terms and conditions as it may determine and where the competent authority refuses to grant or renew any licence, it shall do so by an order in writing communicated to the applicant giving the reasons for such refusal within a reasonable time.
+
+## Provision 5
+
 5. Appeals. - Any person aggrieved by the decision or order of the competent authority refusing to grant or renew a licence or cancelling or suspending a licence under section 4 may, within thirty days of receipt of the said order and on payment of such fees, not exceeding twenty rupees, as may be prescribed, appeal to such authority as the Government may, by notification, specify in this behalf, and such authority may, by an order in writing either confirm, modify or reverse any order refusing to grant or renew a licence or renew a licence or suspending or cancelling a licence. The order of such appellate authority shall be final and binding ami shall not be questioned in any Court of Law.
 CHAPTER III Appointment of Inspectors, Etc.
 
@@ -234,10 +233,6 @@ CHAPTER VI Industrial Relations
 ## Provision 34
 
 34. Deduction in wages.— No employer shall effect any deduction from the earned wages of any employee excepting the deductions authorised under section 7 of the Payment of Wages Act, 1936 (Central Act IV of 1936). Any such unauthorised deduction shall be a valid disability giving rise to a dispute.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 7]]
 
 ## Provision 35
 

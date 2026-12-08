@@ -143,9 +143,3 @@ Provided that the Central Government may, if in the special circumstances of any
 (ii) allow periods of residence or service earlier than fifteen years before the date of the application to be reckoned in computing the aggregate mentioned in clause (d) above.
 THE FOURTH SCHEDULE. Omitted by the Citizenship (Amendment) Act, 2005 (32 of 2005), s. 5 (w.e.f. 28-6-2005).
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 6]]
-- [[Provisions/central/1969-the-registration-of-births-and-deaths-act-ccd88b4dae-052e28dde46b#Provision 3]]
-

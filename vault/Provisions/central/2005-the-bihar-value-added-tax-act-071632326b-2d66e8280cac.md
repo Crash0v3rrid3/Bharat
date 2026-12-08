@@ -102,10 +102,6 @@ Explanation II.—Where goods are sold by way of transfer of right to use such g
 CHAPTER II
 INCIDENCE OF TAX
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 3
 
 3. Charge of tax.—(1) Every dealer who is registered under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, shall be liable, on or after the commencement of this Act, to pay tax under this Act on sale or purchase, made by him.
@@ -223,10 +219,6 @@ Provided further that if the Commissioner is of the opinion that it is necessary
 CHAPTER IV
 RATE OF TAX AND POINT OF LEVY
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 13
 
 13. Point or points in series of sales at which sales tax shall be levied.—(1)(a) Subject to the provisions of sections 16 and 17, tax on sale of goods (other than goods specified in Schedule IV) shall be levied at each point in a series of sales in the State of Bihar by a dealer liable to pay tax under this Act.
@@ -294,10 +286,6 @@ Provided also that no credit of input tax shall be allowed in respect of capital
 Provided that the input tax credit on account of capital assets shall be allowed only to the extent and in the manner prescribed.
 (2) The organisations specified in the Schedule V to this Act shall be entitled to claim a refund of tax paid on goods purchased in the State of Bihar, subject to such restrictions and conditions as may be prescribed and such organisation shall be entitled to a refund of the same only on an application made to the prescribed authority within such time and in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-
 ## Provision 18
 
 18. Rate of tax on packing materials and containers.—Notwithstanding anything contained in section 14, where any goods packed in any container or packing material are sold or purchased, the container or packing material in which such goods are so packed shall be deemed to have been sold or purchased along with such goods and the tax under sections 3, 4 and 5 shall be levied on the sale or purchase of such container or packing material (whether such packing materials or containers are separately charged for or not) at the rate of tax applicable to the sale or the purchase, as the case may be, of such goods:
@@ -314,10 +302,6 @@ Provided that dealers registered under the Bihar Finance Act, 1981 (Bihar Act 5 
 Provided further that a dealer, who exclusively sells or purchases, goods mentioned in Schedule I, shall not be liable for registration.
 (3) Every dealer registered under sub-section (1) of section 7 of the Central Sales Tax Act, 1956 (74 of 1956), shall apply for and obtain a certificate of registration, notwithstanding whether such dealer is not liable to pay tax under this Act.
 (4) Where the prescribed authority, at any time after the grant of the certificate of registration, is satisfied upon an inquiry, that the particulars mentioned in the application are incorrect or the applicant has suppressed or misrepresented certain material facts, he shall, after giving the applicant an opportunity of being heard, and after recording reasons therefor, cancel the certificate of registration granted to him.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 7]]
 
 ## Provision 20
 
@@ -526,10 +510,6 @@ Provided further that no deduction under sub-section (1) shall be made from the 
 (5) The person making the deduction shall issue a certificate, in the form and manner prescribed, containing such particulars as may be required to be mentioned therein, to the works contractor or person from whose bill or invoice such deduction has been made and such certificate shall be deemed to be a valid discharge of liability in terms of provisions of sub-section (9) of section 24 to the extent of amount of deduction made under sub-section (1).
 (6) If any person contravenes any or all of the provisions of sub-sections (1), (2) and (5), the prescribed authority shall, after giving a reasonable opportunity of being heard, by order in writing direct that such person shall pay by way of penalty, a sum not exceeding twice the amount of tax deductible or deducted and not deposited in the Government Treasury.
 (7) The provisions of sections 39 and 47 shall, mutatis mutandis, apply for recovery of any amount of tax deducted but not deposited into the Government Treasury or any penalty imposed under this section.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 42
 
@@ -956,11 +936,6 @@ Explanation.—For the purposes of this section,—
 (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-
 ## Provision 88
 
 88. Change of an incumbent of an office.—Whenever, in respect of any proceeding under this Act, any person or authority appointed under section 10 ceases to exercise jurisdiction and is succeeded by another person who has and exercises jurisdiction, the person so succeeding may continue the proceeding from the stage at which the proceeding was left by his predecessor:
@@ -1096,10 +1071,6 @@ Provided that any appeal or any revision arising out of any order under the Biha
 (3) All rules, orders and appointments made, notifications published, certificates granted, powers conferred and other things done under the said Act and in force on the commencement of this Act, shall, so far as they are not inconsistent with or until they are not modified, superseded or cancelled under this Act, be deemed to have been respectively made, published, granted, conferred or done under this Act.
 (4) Save as otherwise provided in sub-sections (2) and (3), the mention of particular matters in those sub-sections shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 95
 
 95. Declaration of stock of goods held on 1st April, 2005.—Every dealer who was registered under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, or who makes an application for registration as a dealer on the 1st day of April, 2005 shall declare such details regarding the stock of goods held by him on the 31st March, 2005 in such manner and with such particulars and within such time and to such authority, as may be prescribed.
@@ -1121,8 +1092,6 @@ Provided that any appeal or any revision arising out of any order under the Biha
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 - [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 13]]
 
 ## Provision 97
@@ -1206,8 +1175,4 @@ PART I Serial Goods Number
 23. Cumin seed.
 24. Declared goods under section 14 of the Central Sales Tax Act, 1956 (74 of 1956) except goods mentioned in clauses (iia), (vii), (viii), (ix) and (x) of that section.
 25. De-oiled cake. Serial Goods Number
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

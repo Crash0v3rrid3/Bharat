@@ -11,6 +11,17 @@ Original: [[Statutes/west-bengal/1950-west-bengal-the-west-bengal-security-act-7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 41
+
+41. Indemnity for acts, etc., done after the expiry of the West Bengal Security Act, 1948 or the West Bengal Security Ordinance, 1949. West Bengal Act XIX of 1950 THE WEST BENGAL SECURITY ACT, 1950. -Passed by the West Bengal Legislature.
+An Act to make special provision for the maintenance of public order by the prevention of illegal acquisition, possession or use of arms, the suppression of subversive movements endangering communal,harmony or the safety or stability of the State and the suppression of goondas and for maintaining supplies and services essential to the life of the community.
+WHEREAS it is expedient to make special provision for the maintenance of public order by the prevention of illegal acquisition, possession or use of arms, the suppression of subversive movements endangering communal harmony or the safety or stability of the State and the suppression of goondas and for maintaining supplies and services essential to the life of the community; It is bereby enacted as follows:—
+CHAPTER I. PREmaxARY.
+1. (1) This Act may be called the West Bengal Security Short Act, 1950.(cid:9) title,
+(2) It extends to the whole of West Bengal.(cid:9) commence-
+(3) It shall be deemed to have come into force on the meat and 26th day of January, 1950.(cid:9)
+(4) It shall remain in force for a period of three years from the date on which it comes into force.
+
 ## Provision 2
 
 2. In this Act unless there is anything repugnant in Definitions. the subject or context,— (I) "essential commodity" means food, water, fuel, light or power and includes such other thing as may be declared by the State Government by notification to be essential for the life of the community;
@@ -133,6 +144,10 @@ CHAPTER IV. PUBLIC SAFETY AND ORDER.
 (3) In this section "Calcutta" means the town of Calcutta as defined in section 3 of the Calcutta Police Act, 1866, to- Ben. gether with the suburbs of Calcutta as defined by notifica- INT of tion under section 1 of the Calcutta Suburban Police Act, Ben. 1866.(cid:9) end-(cid:9) 18. In sections 127 and 128 of the Code of Criminal at of (cid:9) Procedure 1898, for the words "or officer in charge of a Act V t ons police-station" the words "or any police officer of or above 189g. of the the rank of a head constable" shall be substituted. ntrol of (cid:9) 19. (1) The State Government may, by general or ces-(cid:9) special order, prohibit, restrict or impose conditions upon, the holding of or taking part in processions, meetings or assemblies which, in its opinion, are likely to disturb the communal peace or to endanger the safety or stability of the State.
 (2) Any police officer may take such steps, and use such force, as may be reasonably necessary for securing compli-ance with any order made under this section.
 (3) If any person contravenes any order made under this section, he shall be punishable with imprisonment for a term which may extend to three years or with fine or with both.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
 
 ## Provision 20
 

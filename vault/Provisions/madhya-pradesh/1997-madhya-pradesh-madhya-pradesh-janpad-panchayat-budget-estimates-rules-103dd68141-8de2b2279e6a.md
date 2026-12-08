@@ -18,22 +18,49 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 22. Sanction of supplementary Budget.
 23. Budget Heads.
 24. Budget Heads and Budget Code not to be changed. 25 Reneal and SaVIlgl' _..__..__ _ _ ___. ~ ~ •__•__ • _. __._. _ L.. _.• _ MADHYA PRADESH JANAPADA pANCHAYAT (BUDGET ESTIMATES) RULES, 1997 patra Ext. dated - -, p. ( jj-In exercise of the powers conferred by sub-section (1) of Section 95 read.with suo- section (1) of Section 73 of the Madhya Pradesh Panchayat Raj Adhiniyam, 1993 (No.1 of 1994), the State Government hereby makes follOwingrul~s,.the' same having been previously published as required by sub-section\ (3)of the Section 95 of the said Act. namely:-.
+
+## Provision 1
+
 1. Short title.-These rules may be called the Madhya Pre.desh Janapada Panchayat (Budget Estimates) Rules, 1997. I ! .__._...2. Defini~ions.-In these rules, unless the.conte~~therwise requires,-
 (a) "Act"means the Madhya Pradesh Panchayat Raj Adhiniyam. 1993 (No.1 of 1994); (PR) JANAPADA PAN. (BUDGET ESTIMATES) RULES, R.3
 (b) "Financial Year" means the year commencing on the First day of April, and ending on 31st March of the succeeding calendar year;
 (c) "Form"means a form appended to these rules; a
 (d) "Section" means Section of the Act; ( "Chief Executive Officer" means the Chief Executive Officer of Janapada Panchayat.
+
+## Provision 3
+
 3. Intimation by the Government and Zila Panchayat of Probable Funds.-(l) The Janapada Panchayat shall prepare budget on realistic basis.
 (i) The concerned departments of the Government will intimate directly or through their District Officers to the Zila Panchayat the amounts likelyto be allotted to the Zila Panchayator where possible to each J anap~da Panchayat in the District. for the functions assigned to J anapada Panchayats by those depart-men.ts by end of August at the latest..'
 (ii) The Zila Panchayat will workout the likely allotment or share of each J anapada Panchayat under different schemes and inform the J anapada Panchayat before the 15th September of . each year..
+
+## Provision 4
+
 4. Preparation of Statement of funds by the General Administra-tion Committee.-The General Administration Committee ofthe Janapada Panchayat. constituted under Section 47 (i) of the Act. shall prepare a statement of funds likely to be available including the Grant-in-Aid ex-, p'ect~.ctl<?_~reeceived from the various departments of the Government for the functions' as~dgnedby thenft<fthe'Janapada Panchayat;for the next year under different heads and for different programmes in Form JP-BE-l and communicate the sanle to the other Standing Committees of the Janapada Panchayat before the 15th October of each year. . 5. Preparation of the Estimates for activities by the Standing .Committee.-Every standing Committee of the Janapada Panchayat shall. in relation to the subject assigned to it. estimate its requirement of fund for each activity for the ensuing year by the 7th Novemberkeeping in view the availability of funds indicated by.the GenerillAdministration Commit-tee ofthe J anapada Panchayat. The estimates so prepared' shall be sent to the General Administration Committee for scrutiny before the 15th November of each year.
+
+## Provision 6
+
 6. Scrutiny of estimates and Inclusion of the requirement in the Next Annual Budget.-The General Administration Committee of the J anapada Panchayat shall scrutinise the estiIilates of the' programmes received from the different standing Committees from financial point of view and shall submit their views to the Janapada Panchayat by the end of. November. The Janapada Panchayat shall. then, take provisional decisions for including the various req~irements in the annual. budget to be framed for the next-year and shall cOlmnunicatethem to the concerned standing Committee before the 15th December of each year. . Break up for different activities.-Each standing Committee shall break.up the provisions communicated under rule 6 for different activities by the end of December, each year. '
+
+## Provision 8
+
 8. Preparation of Panchayat wise break up of programmes by the Chief Executive Officer.-The Chief Executive Officer shall, in consult-ation with the extension officer concerned and the village level workers prepare a further Panchayat-wise break up of the programmes including R.14 JANAPADA PAN. (BUDGET ESTIMATES) RULES, (PR) • supplies etc. to be communicated to the Gram Panchayat before the 15th January of each year..
+
+## Provision 9
+
 9. Submission of Consolidated programme by the villag'~ level worker.-The village level workers shall. bbtain a copy of the village program-mes as !pay be finalised by the Gram Panchayat and submit a consolidated programme for his circle before the 15th February. of each year. The programme shall be consolidated under the following heads.-
 (i) Aided programmes;
 (ii) Self help programme.
+
+## Provision 10
+
 10. Scrutiny of the programmes submitted by the Village. Level Workers.-The Chief Executive Officer shall place the final Programme received from each village level workers before the concerned standing Committees of the Janapada Panchayat which shall scrutinise them and submit to the J anapada Panchayat with their comments before the '25th February, of each year Modification. if necessary. shall ordinarily be suggested only in aided programmes. . \ 11. Preparation of Budget.-The Chief Executive Officer after ex-amination of the proposals, about the programmes for the ensuing year, received from the various standing committees shall on or before the lOth day of January of each year cause to be prepared and laid before the. General AdministratIon Committee of the J anapada Panchayat an es-timate of the Income and Expenditure of the Janapada Panchayat for the next financial year in form JP- BE-II.. '12. Budget._Notes.-The basis on which the estimates.in the budget _.-. - -. -have been made shall be shown in detail in budget notes which' shall Form an appendix to the budget.. '.
+
+## Provision 13
+
 13. Government grant to be exhibited separately in t.he opening and closing balance. -The estimated opening and clOSingbal~c~s shall show separately the un-expended amount of specihc purpose. grants Funds or loans received from the State Government or Zila Panchayat, or from other sources, at the beginning and at the end respectively of the fmancial year.
+
+## Provision 14
+
 14. Guidelines for preparation of budgetestimate.-The Following points sl1all_l:>et~~.n Jl!.to consideration while framing the estimate of Income and Expenditure for the next financial year;-( ) The estimate of income should be exhaustive and cautious and provide for the collections of entire lokns outstanding and those falling due ~ during the financial year;.. :; (it) Estimate should be as close and accurate as possible. A saving in f.an estimate is as much a financial irregularity as an excess; j (iii)The estimate of Income shall Deba,s~d on a cQmparison of the last L1 two years Income and in case of fixed income upon actual demand inclusive of any arrears due and the probability of their rea1isation~
 (tv) The estimation of Grant must be on realistic basis., ~ (v).The estimate of expenditUre of fixed establishments as well as fixed CN monthly recuning cl:larges on account <'tf rent allowances etc.. shall be made according to the actual sanctioned scale,. irrespective of savings and shall ~ .provide for the gross sanctioned pay without d.eduction of Income Tax etc. ~ (vi) For contingent expenditure, the estimate shall be based upon the t-'--. average actual eXpenditure for the past two years. exclusive of any special H rs::g items of expenditure that may have been incurred during these years. (PR) JANAPADA PAN. (BUDGET ESTIMATES) RULES, R.15
 (vii) Funds allotted by Government or Zila Panchayat for specific functions shall be provided only for tl?-osefunctions without any divertion for other purposes.
@@ -42,13 +69,24 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (x) Variations of more then twenty percent between the figures of the budget year and those of the previous year should be adequately explained.
 (xi) The estimated amount in the budget should be rounded off to the nearest multi~ Ie of thousand. For example Rs. 4800 should be noted as Rs. 5000 and Rs. 4120 as Rs. 4000.
 (xii) Due account should be taken of contributions from people and institutions, for aided and self keeping programme.
-15. Circulation among members.-The Chief Executive Officer shall :2irculate the budget estimates, after consideration by the General Ad-ministration Cummittee to the members of the Janapada Panchayat not later then 20th January of each year.
+
+## Provision 16
+
 16. Consideration and Approval of Budget estimates.-(i) The J anapada Panchayat shall consider and approve the budget estimates before the 30th day of January of each year and submit the same to the Pr~scribed Officer for final approval latest by the lOth February, of each year. - (ti) On receipt of budget. estimates from. the J anapada.Panchayat; the Prescribed Officershall examine the budget estimates and shall communicate its approval, with or without modifications before 15th day of March of each year. A copy of the budget must also be sent to the District Panchayat Officer. . Provision in the budget is not a sanction. -The sanctioning of the budget shall not by itselfbe deemed to authorise the Janapada Panchayat to the incurring of all the expenditure provided therein unless the in-I diviclual scheme or items with.details or expenditure and staff have been ,I I already approved by the J anapada Panchayat or any other competent :1 authority. Broadly these details should be got approved before the budget ,)I is sanctioned bilt if any item 'is prop'osed"to be taken-up. at a'laterstage-. I. the detaIled sanction shall be in verviably obtained before any expenditure is incurred on that item. Orders of the competent authority for the. sanction of any item included in the budget shall be immediately obtained ,:1 , I before any expenditure is incurred on that item. ~~ 18. Expenditure in excess of Budget allotment.-No Janapada Panchayat shall have authority to incur any expenditure on. any item which is not included in the budget. For any expenditure in excess of budget allotment, the source froJ;I1which money required for the proposed expcnditure is to be funded shall be indicated. Whenever a sanction of any authority is requires for.any proposed expenditure such sanction shall be .obtained by the J.anapada Panchayat before incurring the expenditure. . Lapsing of Budget grants.-The provision made in the budaet sh.P lapse at the end of the year to which it relates and no par: of it r~maining. .un-expended at the end of the year shall be utiliser. unless it is provided in the budget again in the next year. - -,- --, : I 20. Re-appropriation.-The alT''"''.::iLprovided in the budget as sanc-tioned, can be appropri"~(:.<.l Form. No. JPBE-III by the Janapadc. Forms JANAPADA PAN. (BUDGET ESTIMATES) RULES, (PR) Panchayat from one head to another, subject to.the following conditions:-
 (i) Funds given by Zila Panch.y:lt Government or other authorities,,. institutions, etc. for special schemes by way of grants or loans should not be diverted and reappropriated in any circumstances for any other scheme without the approval of the funding agency authority concemed.
 (ii) The proposed re-appropriation must be sanctioned by the Janapada Panchayat at a meeting and,.
 (iii) Such re-appropriation of the funds shall be intimated to the Zila Panchayat and District Panchayat Officer within 15 days of the decision . by the J anapada Panchayat.
+
+## Provision 21
+
 21. Supplementary Budget.-Whe:-e at any time during the year, it is felt that the provisions made in the budget may not be adequate and expenditure are likely to exceed the provisions or so:ne expenditure is likely to be incurred for which no provision was made in the budget, the General Administration Committee, shall prepare a supplemer...tary budget in form No. JPBE-N and Place it before the Janapada Panchayat for consideration and approval. The supplementary budgetproposal, shell there after be sent to the Zila Panchayat for sanction. alongwith a detailed report justifYing the proposed additional demands. A copy of the sanctioned supplementary budget shall also be sent to Zila Panchayat office of the District. . Sanction of supplementary Budget.-The Zila Panchayat shall examine the supplementary budget proposal and shall communicate its sanction with or without modifications to the Janapad Panchayat within 15 days of its Teceipt, or bi 31st March whichev.er is earlier.
+
+## Provision 23
+
 23. Budget Heads.-All the provisions proposed for the various expen-diture and income must be made under the approved budget heads and budget code given in Form No. JPBE-U. . Budget Heads and Budget Code not ~o be changed.-No change shall be made in the prescribed.list of budget heads and Qudget code numbers without the approval of th~ State Government and the same heads shall be used in all accounts maintained by the Janapad Panchayat.
+
+## Provision 25
+
 25. Repeal and Saving.-All rules ~orresponding to the~e rule~ inforce immediately before the commencemer..t of these rules are hereby repealed:
 Provided that any order made action taken under the rules so repealed shall be deemed to have been made or taken under the cor-responding prOVIsions of these rules. FORM NO. J.P-B-E-I (See Rule 4) .........JANAP ADA PANCHAYAT..'~.... DIS'l'lUC1'.... Statement of probable availability of fund for the period 1st April ~..To 31st March. S.No. Source of prob- name of the Budgetory able receipts Scheme. provision for the current year 2 3. (PR) JANAFADA PAN. (BUDGET ESTIMATES) RULES, Forms. Expenditure in- Revised es- Probable Remarks curred till date timate for the receipts for the current year next year 5 6 Chief Executive Officer Date. FORM No. J.P-B-E.II (See Rule 11) ........ JAN APAD PANCHA YAT DISTRICT. Statements of probable Receipts and expenditure of Janapada Panchayat District for the period 1st April to 31st March. Q) " u::Qc) -' -' '" '" i C/) Q::) CO I' /,. 2 3 5 8 I
 I RECEIPTS I, JI. ,Ii,. 1. 5000 OPENING BAL\\"CE~ AS ON 1st APRIL • I

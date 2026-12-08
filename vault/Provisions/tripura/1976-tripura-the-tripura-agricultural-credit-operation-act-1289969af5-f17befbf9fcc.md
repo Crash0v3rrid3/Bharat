@@ -37,10 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) "financial assistance" for the purpose of this Act means assistance granted by way of loans, advances, gurantee or otherwise for agricultural purpose.
 CHAPTER--II Rights of agriculturists to alienate land/ interest in land in favour of banks
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 3
 
 3. Definition. Removal of restriction on aliena- tion.—Notwithstanding anything contained in any law for the time being in force or any custom or tradition, it shall be lawful for an agriculturist whose rights of alienation of land or of any interest therein are restricted to alienate the land or his interest therein, including by creation of a charge or mortgage on such land or interest in favour of a bank or a Co-operative Society for the purpose of obtaining financial assistance.
@@ -166,10 +162,6 @@ CHAPTER VI Miscellaneous
 
 28. Modified ap- plication of section 8 of Act 32 of 1976.—Section 8 of the Hindu Minority and Guardianship Act, 1956, shall apply to mortgage in favour of a bank subject to the modification that refer-ence to the court therein shall be construed as reference to the Collector or his nominee and the appeal against the order of the Collector or his nominee shall lie to the Commissioner.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-
 ## Provision 29
 
 29. Power to ma- ke rules.—(1) The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act. 12
@@ -182,4 +174,8 @@ CHAPTER VI Miscellaneous
 SCHEDULE Declaration under section 6(1) I,...................................................................... (aged................................ years) residing at....................................................................being desirousof availing myself of financial assistance from the...............................Bank make this declaration as required by the section 6(1) of the Tripura Agricultural Credit Operations Act, 1976, that I, .................................................... own/have interests as a uner-raiyat in the land specified below, and I hereby create a charge on the said land/interest in land in favour of the bank for securing the financial assistance which the bank may make and for all future assist-ance, if any, which the bank make to me together with interest and costs and expenses thereon. Name of Name of Name of Khatian No. Boundaries Area village. Sub-Division. District. Plot Plot South North Hect. Area Area No. share East West area Land Revenue Approximate Encumbrances, Remarks, and cess value if any. if any Rs. paise Nature Amount In witness whereof, I, Shri...................................hereunder set my hand this...............................day of................................ in the year one thousand nine hundred and............................................. Witnesses Signed and delivered by the above named in the presence of:--
 (1)
 (2) Signature of declarant Attested by Forwarded with compliments to the Village Officer with a request to include the particulars of the charges............... created under the declaration in the Record-of-rights and to return to the bank for its record. Manager/Agent. ......................Bank 14 Returned with compliments to the Manager/Agent...................... Bank. The charge created under the declaration is duly included in the Record of Rights on the................. day of..................... 19................................ Village Officer. Forwarded with compliments to the Sub-Registrar with a request to record the par-ticulars of the charge........................ created under the declaration in his office. Manager/Agent. ................. Bank.... Place...................... Returned with compliments to the Manager/Agent.....................Bank. The charge under the declaration is duly recorded. Sub-Registrar. ~~~~*~~~~
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-tripura/7061774624d04a02-1bcfdd68e633]]
 

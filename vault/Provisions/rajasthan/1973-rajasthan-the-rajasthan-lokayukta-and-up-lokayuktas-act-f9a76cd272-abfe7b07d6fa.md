@@ -11,6 +11,60 @@ Original: [[Statutes/rajasthan/1973-rajasthan-the-rajasthan-lokayukta-and-up-lok
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Rajasthan Lokayukta and Up-Lokayuktas Act, 1973.
+(2) It extends to the whole of the State of Rajasthan.
+(3) It shall be deemed to have come into force on the 3rd day of February, 1973.
+
+## Provision 2
+
+2. Definitions.- In this Act, unless the context otherwise requires,-
+(a) “action” means action taken by way of decision, recommendation or finding or in any other manner and includes failure to act; and all other expressions connoting action shall be construed accordingly;
+(b) “allegation” in relation to a public servant, means any affirmation that such public servant,-
+(i) has abused his position as such to obtain any gain or favour himself or to any other person or to cause undue harm or hardship to any other person,
+(ii) was actuated in the discharge of his functions as such public servant by personal interest or improper or corrupt motives, or
+(iii) is guilty of corruption, or lack of integrity in his capacity as such public servant;
+(c) “competent authority” in relation to a public servant, means,-
+(i) in the case of a Minister The Chief Minister or Secretary
+(ii) in the case of any other Such authority public servant as may be prescribed;
+(d) “Lokayukta” means a person appointed as the Lokayukta under section 3, and shall also include a person nominated under clause (c) of sub-section (2) of section 5;
+(e) “Up-Lokayukta” means a person appointed as an Up-Lokayukta under section 3;
+(f) “Minister” means a member (other than the Chief Minister) of the Council of Ministers, by whatever name called, for the State of Rajasthan, that is to say, a Minister, Minister of State and Deputy Minister;
+(g) “officer” means a person appointed to a public service or post in connection with the affairs of the State of Rajasthan;
+(h) “prescribed” means prescribed by rules made under this Act;
+(i) “public servant” denotes a person falling under any of the descriptions hereinafter following, namely:-
+(i) every Minister referred to in clause (f);
+(ii) every officer referred to in clause (g);
+(iii) (a) every Pramukh and Up-Pramukh of a Zila Parishad, Pradhan and Up-Pradhan of a Panchyat Samiti, and Chairman of any Standing Committee, constituted by or under the Rajasthan Panchayati Raj Act, 1994 (Act No. 13 of 1994),
+(b) every Mayor and Deputy Mayor of a Municipal Corporation, President and Vice-President of a Municipal Council, Chairman and Vice-Chairman of a Municipal Board and Chairman of any Committee, constituted or deemed to be constituted by or under the Rajasthan Municipalities Act, 1959 (Rajasthan Act 38 of 1959);
+(iv) every person in the service or pay of,-
+(a) any local authority in the State of Rajasthan which, is notified by the State Government in this behalf in the Official Gazette,
+(b) any corporation (not being a local authority) established by or under a State Act and owned or controlled by the State Government,
+(c) any Government company within the meaning of section 617 of the Companies Act, 1956 (Central Act 1 of 1956), in which not less than fifty-one per cent of the paid-up share capital is held by the State Government or any company which is a subsidiary of a company in which not less than fifty-one per cent of the paid-up share capital is held by the State Government,
+(d) any society registered under the Rajasthan Societies Registration Act, 1958 (Rajasthan Act 28 of 1958), which is subject to the control of the State Government and which is notified by that Government in this behalf in the Official Gazette;
+(j) “Secretary” means a Secretary to the Government of Rajasthan and includes a Special Secretary, an Additional Secretary and a Joint Secretary.
+
+## Provision 3
+
+3. Appointment of Lokayukta and Up-Lokayuktas.- (1) For the purpose of conducting investigations in accordance with the provisions of this Act, the Governor shall, by warrant under his hand and seal, appoint a person to be known as the Lokayukta and may, by similar warrant, appoint one or more persons to be known as the Up-Lokayukta or Up-Lokayuktas:
+Provided that,-
+(a) the Lokayukta shall be appointed after consultation with the Chief Justice of the High Court and the Leader of the Opposition in the Legislative Assembly, or if there be no such Leader, a person elected in this behalf by the Members of the Opposition in that House in such manner as the Speaker may direct;
+(b) the Up-Lokayukta or Up-Lokayuktas shall be appointed after consultation with the Lokayukta:
+Provided further that the first Up-Lokayukta shall be the person who is holding the office of Vigilance Commissioner immediately before the commencement of this Act.
+(2) Every person appointed as the Lokayukta or an Up-Lokayukta shall, before entering upon his office, make and subscribe, before the Governor, or some persons appointed in that behalf by him, an oath or affirmation in the form set out for the purpose in the First Schedule.
+(3) The Up-Lokayuktas shall be subject to the administrative control of the Lokayukta and, in Particular, for the purpose of convenient disposal of investigations under this Act, the Lokayukta may issue such general or special directions as he may consider necessary to the Up-Lokayuktas:
+Provided that, nothing in this sub-section shall be construed to authorize the Lokayukta to question any finding, conclusion or recommendation of an Up-Lokayukta.
+
+## Provision 4
+
+4. Lokayukta or Up-Lokayukta to hold no other office.- The Lokayukta or an Up-Lokayukta shall not be a member of Parliament or a member of the Legislature of any State and shall not hold any office of the trust or profit (other than his Office as the Lokayukta or, as the case may be, an Up-Lokayukta); or be connected with any political party or carry on any business or practice any profession and accordingly before he enters upon his office, a person appointed as the Lokayukta or, as the case may be, an Up-Lokayukta, shall,-
+(a) if he is a member of Parliament or of the Legislature of any State, resign such membership; or
+(b) if he holds any office of trust or profit, resign from such office; or
+(c) if he is connected with any political party, sever his connection with it; or
+(d) if he is carrying on any business, sever his connection (short of divesting himself of ownership) with the conduct and management of such business; or
+(e) it he is practising any profession, suspend practice of such profession.
+
 ## Provision 5
 
 5. Term of office and other conditions of service of Lokayukta and Up-Lokayuktas.– (1) Every person appointed as the Lokayukta or an Up-Lokayukta shall hold office for a term of five years from the date on which he enters upon his office:
@@ -33,12 +87,18 @@ Provided further that if the Lokayukta or an Up-Lokayukta at the time of his app
 (a) By the amount of that pension, and
 (b) if he has, before such appointment, received in lieu of a portion of the pension due to him in respect of such previous service, the commuted value thereof by the amount of that portion of pension, and
 (c) if he has, before such appointment, received a retirement gratuity in respect of such previous service by the pension equivalent of that gratuity.
+
+## Provision 6
+
 6. Removal of Lokayukta or Up-Lokayukta.- (1) Subject to the provisions of Article 311 of the Constitution, the Lokayukta or an Up-Lokayukta may be removed from his office by the Governor on the ground of misbehavior or incapacity, and on no other ground:
 Provided that the inquiry required to be held under clause (2) of the said article before such removal-
 (i) in respect of Lokayukta shall only be held by a person appointed by the Governor being a person who is or has been a Judge of the Supreme Court or a Chief Justice of a High Court; and
 (ii) in respect of an Up-Lokayukta shall be held by a person appointed by the Governor being a person who is or has been a Judge of the Supreme Court or who is or has been a Judge of High Court.
 (2) The person appointed under the proviso to sub-section (1), shall submit the report of his inquiry to the Governor who shall, as soon as may be, cause it to be laid before the House of the State Legislature.
 (3) Notwithstanding anything contained in sub-section (1) the Governor shall not remove the Lokayukta or an Up-Lokayukta unless an address by the House of the State Legislature supported by a majority of the total membership of that House and a majority of not less than two-thirds of the members of that House present and voting, has been presented to the Governor in the same session for such removal.
+
+## Provision 7
+
 7. Matters which may be investigated by Lokayukta or Up-Lokayukta.- (1) Subject to the provisions of this Act, the Lokayukta may investigate any action which is taken by, or with the general or specific approval of,-
 (i) a Minister or a Secretary; or
 (ii) any public servant referred to in sub-clause (iii) of clause (i) of section 2; or
@@ -47,15 +107,24 @@ Provided that the inquiry required to be held under clause (2) of the said artic
 (3) Notwithstanding anything contained in sub-section (2) the Lokayukta may, for reasons to be recorded in writing, investigate any action which may be investigated by an Up-Lokayukta under that subsection whether or not a complaint has been made to the Lokayukta in respect of such action.
 (4) Where two or more Up-Lokayuktas are appointed under this Act, the Lokayukta may, by general or special order, assign to each of them matters which may be investigated by them under this Act:
 Provided that, no investigation made by an Up-Lokayukta under this Act and no action taken or thing done by him in respect of such investigation shall be open to question on the ground only that such investigation relates to a matter which is not assigned to him by such order.
+
+## Provision 8
+
 8. Matters not subject to investigation.- (1) The Lokayukta or an Up-Lokayukta shall not investigate any action,-
 (a) in respect of which a formal and public inquiry has been ordered under the Public Servants (Inquiries) Act, 1850 (Central Act 37 of 1850), with the prior concurrence of the Lokayukta; or
 (b) in respect of a matter which has been referred for inquiry under the Commissions of Inquiry Act, 1952 (Central Act 60 of 1952) with the prior concurrence of the Lokayukta.
 (2) The Lokayukta or an Up-Lokayukta shall not investigate any complaint which is excluded from his jurisdiction by virtue of a notification issued under section 19.
 (3) The Lokayukta or an Up-Lokayukta shall not investigate any complaint involving an allegation, if the complaint is made after the expiry of five years from the date on which the action complained against is alleged to have taken place.
+
+## Provision 9
+
 9. Provisions relating to complaints.- (1) Subject to the provisions of this Act, a complaint may be made under this Act to the Lokayukta or an Up-Lokayukta in the case of an allegation, by any person other than a public servant:
 Provided that, where the person aggrieved is dead or is for any reason unable to act for himself, the complaint may be made by any person who in law represents his estate or, as the case may be, by any person who is authorised by him in this behalf.
 (2) Every complaint shall be made is such form and shall be accompanied by such affidavits as may be prescribed.
 (3) Notwithstanding anything contained in any other enactment, any letter written to the Lokayukta or an Up-Lokayukta by a person in police custody, or in gaol or in any asylum or other place for instance persons shall be forwarded to the addressee unopened and without delay by the police officer or other person in-charge of such gaol, asylum or other place and the Lokayukta or Up-Lokayukta, as the case may be, if satisfied that it is necessary so to do, treat such letter as a complaint made in accordance with the provisions of sub section (2).
+
+## Provision 10
+
 10. Procedure in respect of investigations.- (1) Where the Lokayukta or an Up-Lokayukta proposes (after making such preliminary inquiry as he deems fit) to conduct any investigation under this Act, he-
 (a) shall forward a copy of the complaint or, in the case of any investigation which he proposes to conduct on his own motion, a statement setting out the grounds therefor, to the public servant concerned and the competent authority concerned;
 (b) shall afford to the public servant concerned an opportunity to offer his comments on such complaint or statement; and
@@ -69,6 +138,9 @@ Provided that, the Lokayukta or an Up-Lokayukta may conduct any investigation re
 (c) other remedies are available to the complainant and in the circumstances of the case it would the more proper for the complainant to avail of such remedies.
 (5) In any case where the Lokayukta or an Up-Lokayukta decides not to entertain a complaint or to discontinue any investigation in respect of a complaint, he shall record his reasons therefor and communicate the same to the complainant and the public servant concerned.
 (6) The conduct of an investigation under this Act, in respect of any action shall not affect such action, or any power or duty of any public servant to take further action with respect to any matter subject to the investigation.
+
+## Provision 11
+
 11. Evidence.- (1) Subject to the provisions of this section for the purpose of any investigation (including the preliminary inquiry, if any, before such investigation) under this Act, the Lokayukta or an Up-Lokayukta may require any public servant or any other person who in his opinion is able to furnish information or produce documents relevant to the investigation to furnish any such information or produce any such document.
 (2) For the purpose of any such investigation (including preliminary inquiry), the Lokayukta or an Up-Lokayukta shall have all the powers of a civil court while trying a suit under the Code of Civil procedure, 1908 (Central Act 5 of 1908), in respect of the following matters, namely:-
 (a) summoning and enforcing the attendance of any person and examining him on oath;
@@ -84,6 +156,9 @@ Provided that, the Lokayukta or an Up-Lokayukta may conduct any investigation re
 (b) as might involve the disclosure of proceedings of the Cabinet of the State Government or any Committee of that Cabinet, and for the purpose of this sub-section a certificate issued by the Chief Secretary certifying that any information, answer or portion of a document is of the nature specified in clause (a) or clause
 (b), shall be binding and conclusive.
 (6) Subject to the provisions of sub-section (4) no person shall be compelled for the purposes of investigation under this Act to give any evidence or produce any document which he could not be compelled to give or produce in proceedings before a Court.
+
+## Provision 12
+
 12. Reports of Lokayukta and Up-Lokayuktas.- (1) If, after investigation of any action in respect of which a complaint involving an allegation has been or can be or could have been made, the Lokayukta or an Up-Lokayukta is satisfied that such allegation can be substantiated either wholly or partly, he shall report in writing communicate his findings and recommendations along with the relevant documents, material and other evidence to the competent authority.
 (2) The competent authority shall examine the report forwarded to it under sub-section
 (1) and intimate within three months of the date of receipt of the report, the Lokayukta or, as the case may be, the Up-Lokayukta, the action taken or proposed to be taken on the basics of the report.
@@ -91,40 +166,67 @@ Provided that, the Lokayukta or an Up-Lokayukta may conduct any investigation re
 (4) The Lokayukta and the Up-Lokayukta shall present annually a consolidated report on the performance of their functions under this Act to the Governor.
 (5) On receipt of a special report under sub-section (3) or the annual report under sub-section (4), the Governor shall cause a copy thereof together with an explanatory memorandum to be laid before the House of the State Legislature.
 (6) Subject to the provisions of sub-section (2) of section 10, the Lokayukta may at his discretion make available, from time to time, the substance of cases closed or otherwise disposed of by him or by an Up-Lokayukta, which may appear to him to be of general public, academic or professional interest, in such manner and to such persons as he may deem appropriate.
+
+## Provision 13
+
 13. Prosecution for false complaint.- (1) Notwithstanding anything contained in section 10 or any other provisions of this Act, whoever wilfully or maliciously makes any false complaint under this act shall, on conviction, be punished with imprisonment for a term which may extend to three years and shall also be liable to fine.
 (2) No court, except a court of Magistrate, First Class subordinate to the High Court, shall take cognizance of the offence under subsection (1).
 (3) No such court shall take cognizance of such offence as aforesaid except on a complaint made by a person against whom false complaint was made after obtaining the previous sanction of the Lokayukta or Up-Lokayukta, as the case may be.
 (4) The prosecution in relation to a complaint made under subsection (3) shall be conducted by the Public Prosecutor and all expenses connected with such prosecution shall be borne by the State Government.
 (5) Such court, on conviction of the person making false complaint, may award, out of the amount of fine, to the complainant such amount of compensation as it thinks fit.
+
+## Provision 14
+
 14. Staff of Lokayukta and Up-Lokayuktas.-(1) The Lokayukta may appoint, or authorise an Up-Lokayukta or any officer subordinate to the Lokyaukta or an Up-Lokayukta to appoint, officers and other employees to assist the Lokayukta and the Up-Lokayuktas in the discharge of their functions under this Act.
 (2) The categories of officers and employees who may be appointed under sub-section
 (1), their salaries, allowances and other conditions of service and the administrative powers of the Lokayukta and Up-Lokayuktas shall be such as may be prescribed, after consultation with the Lokayuktas
 (3) Without prejudice to the provisions of sub-section (1), the Lokayukta or an Up-Lokayukta may for the purpose of conducting investigations under this Act utilise the services of-
 (i) any officer or investigation agency of the State or Central Government with the concurrence of that Government; or
 (ii) any other person or agency.
+
+## Provision 15
+
 15. Secrecy of information.- (1) Any information, obtained by the Lokayukta or the Up-Lokayukta or members of their staff in the course of, or for the purposes of any investigation under this Act, andany evidence recorded or collected in connection with such information, shall, subject to the provisions of the proviso to sub-section (2) of section 10, be treated as confidential and notwithstanding anything contained in the Indian Evidence Act, 1872 (Central Act 1 of 1872), no Court shall be entitled to compel the Lokayukta or an Up-Lokayukta or any public servant to give evidence relating to such information or produce the evidence so recorded or collected.
 (2) Nothing in sub-section (1) shall apply to the disclosure of any information or particulars,-
 (a) for purposes of the investigation or any report to be made thereon or for any action or proceedings to be taken on such report; or
 (b) for purposes of any proceedings for an offence under the Official Secrets Act, 1923 (Central Act 19 of 1923), or an offence of giving or fabricating false evidence under the Indian Penal code 1860 (Central Act 45 of 1860) or for purposes of any trial of an offence under section 13 or any proceedings under section 16; or
 (c) for such other purposes as may be prescribed.
 (3) An officer or other authority prescribed in this behalf may give notice in writing to the Lokayukta or an Up-Lokayukta, as the case may be, with respect to any document or information specified in the notice or any class of documents so specified that in the opinion of the State Government the disclosure of the documents or information or of documents or information of that class would be contrary to public interest and where such a notice is given, nothing in this Act shall be construed as authorising or requiring the Lokayukta the Up-Lokayukta or any member of their staff, unless the Lokayukta or the Up-Lokayukta for reasons to be recorded is of the opinion that disclosure of such document or information involves no public interest to communicate to any person any document or information specified in the notice or any document or information of a class so specified.
+
+## Provision 16
+
 16. Intentional insult or interruption to, or bringing into disrepute Lokayukta or Up-Lokayukta.- (1) Whoever intentionally offers any insult or causes any interruption to the Lokayukta or an Up-Lokayukta while the Lokayukta or the Up-Lokayukta is conducting any investigation under this Act, shall on conviction, be punished with sim-ple imprisonment for a term which may extent to six months, or with fine, or with both.
 (2) Whoever, by words spoken or intended to be read, makes or publishes any statement or does any other act which is calculated to bring the Lokayukta or an Up-Lokayukta into disrepute, shall on conviction, be punished with simple imprisonment for a term which may extend to six months, or with fine, or with both.
 (3) The provisions of section 198 B of the Code of Criminal Procedure, 1898 (Central Act 5 of 1898), shall apply in relation to an offence under sub-section (1) or sub-section (2) as they apply in relation to an offence referred to in sub-section (1) of the said section 198 B, subject to the modification that no complaint in respect of such offence shall be made by the Public Prosecutor except with the previous sanction:-
 (a) in the case of an offence against the Lokayukta, of the Lokayukta
 (b) in the case of an offence against an Up-Lokayukta, of the Up-Lokayukta concerned.
+
+## Provision 17
+
 17. Protection.- (1) No suit, prosecution or other legal proceedings shall lie against the Lokayukta or the Up-Lokayukta or against any officer, employee, agency or person referred to in section 14 in respect of any thing which is in good faith done or intended to be done under this Act.
 (2) No proceedings of the Lokayukta or the Up-Lokayukta shall be held bad for want of form and except on the ground of jurisdiction no proceedings or decision of the Lokayukta or the Up-Lokayukta shall be liable to be challenged, reviewed, quashed or called in question in any court.
+
+## Provision 18
+
 18. Conferment of additional functions on Lokayukta, and Up-Lokayuktas etc.-
 (1) The Governor may, by notification published in the official Gazette, and after consultation with the Lokayukta, confer on the Lokayukta or an Up-Lokayukta, as the case may be, such additional function in relation to the eradication of corruption as may be specified in the notification.
 (2) The Governor may, by order in writing and after consultation with the Lokayukta, confer on the Lokayukta or an Up-Lokayuta such powers of a supervisory nature over agencies, authorities or officers setup, constituted or appointed by State Government for the eradication of corruption.
 (3) The Governor may, by order in writing and subject to such conditions and limitations as may be specified in the order, require the Lokayukta to investigate any action (being action in respect of which a complaint may be made under this Act, to the Lokayukta or an Up-Lokayukta), and notwithstanding anything contained in this Act the Lokayukta shall comply with such order:
 Provided that, the Lokayukta may entrust investigation of any such action (being action in respect of which a complaint may be made under this Act to an Up-Lokayukta) to an Up-Lokayukta.
 (4) When any additional functions are conferred on the Lokayukta or an Up-Lokayukta under sub-section (1), or when the Lokayukta or an Up-Lokayukta is to investigate any action under sub-section (3), the Lokayukta or Up-Lokayukta shall exercise the same powers and discharge the same functions as he would in the case of any investigation made on a complaint involving an allegation and the provisions of this Act shall apply accordingly.
+
+## Provision 19
+
 19. Power to exclude complaints against certain classes of public servant.- (1) The State Government may on the recommendations of the Lokayukta and on being satisfied that it is necessary or expedient in the public interest so to do, exclude, by notification in the Official Gazette complaints, involving allegations against persons belonging to any class of public servants specified in the notification from the jurisdiction of the Lokayukta, or, as the case may be, Up-Lokayukta:
 Provided that, no such notification shall be issued in respect of public servants of gazetted rank.
 (2) Every notification issued under sub-section (1) shall be laid as soon as may be after it is issued before the House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session for in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, the House agrees in making any modification in the notification or the House agrees that the notification should not be made, and notifies such decision in the Official Gazette, the notification shall from the date of publication of such decision have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done by virtue of the notification.
+
+## Provision 20
+
 20. Power to delegate.- The Lokayukta or an Up-Lokayukta may, by a general or special order in writing direct that any powers conferred or duties imposed on him by or under this Act (except the powers to make reports to the Governor under section 12) may also be exercised or discharged by such of the officers, employees or agencies referred to in section 14, as may be specified in the order.
+
+## Provision 21
+
 21. Power to make rules.- (1) The Governor may, by notification in the Official Gazette, make rules for the purpose of carrying into effect the provisions of this Act.
 (2) In particular, and without prejudice to the generality of the foregoing provisions, such rules may provide for-
 (a) the authorities for the purpose required to be prescribed under sub-clause (ii) of clause (c) of section 2;
@@ -133,6 +235,9 @@ Provided that, no such notification shall be issued in respect of public servant
 (d) the powers of a civil court which may be exercised by the Lokayukta or an Up-Lokayukta;
 (e) any other matter which is to be or may be prescribed or in respect of which this Act makes no provision or makes insufficient provision and provision is in the opinion of the Governor necessary for the proper implementation of this Act.
 (3) Every rule made under this Act shall be laid as soon as may be after is it made, before the House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, the House agrees in making any modification in the rule or the House agrees that the rule should not be made, and notifies such decision in the Official Gazette, the rule shall from the date of publication of such notification have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 22
+
 22. Removal of doubts.- For the removal of doubts it is hereby declared that nothing in this Act shall be construed to authorise the Lokayukta or an Up-Lokayukta to investigate any allegation against-
 (a) the Chief justice or any Judge of the High Court or a member of Judicial Service as defined in clause (b) of Article 236 of the Constitution;
 (b) any officer or servant of any court in India;
@@ -140,12 +245,11 @@ Provided that, no such notification shall be issued in respect of public servant
 (d) the Chairman or a member of the Rajasthan Public Service Commission;
 (e) the Chief Election Commissioner, the Election Commissioners and the Regional Commissioners referred to in Article 324 of the Constitution and the Chief Electoral Officer, Rajasthan State;
 (f) any member of the Secretariat staff of the Rajasthan Legislative Assembly.
+
+## Provision 23
+
 23. Repeal and saving.- (1) The Rajasthan Lokayukta and Up-Lokayutka Ordinance, 1973 (Ordinance No. 3 of 1973) is hereby repealed.
 (2) Notwithstanding the repeal of the said Ordinance, anything done or any action taken under it, shall be deemed to have been done or taken under this Act.
 (3) The provisions of this Act shall be in addition to the provisions of any other enactment or any rule of law under which remedy in any other manner is available to a person making a complaint under this Act and nothing under this Act shall limit or effect the right of such person to avail of such remedy.
 THE FIRST SCHEDULE See Section 3(2) I......................... having been appointed Lokayukta/Up-Lokayukta do swear in the name of God/solemnly affirm that I will bear faith and allegiance to the Constitution of India as by law established, and I will duly and faithfully and to the best of my ability, knowledge and judgment perform the duties of my office without fear and favour, affection or ill will. X X X
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

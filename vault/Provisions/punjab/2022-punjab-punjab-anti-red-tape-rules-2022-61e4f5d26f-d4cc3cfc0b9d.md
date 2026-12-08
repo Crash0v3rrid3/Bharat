@@ -11,6 +11,11 @@ Original: [[Statutes/punjab/2022-punjab-punjab-anti-red-tape-rules-2022-61e4f5d2
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Punjab Anti Red Tape Rules, 2022.
+(2) They shall come into force on and with effect from the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions.– (1) In these rules, unless the context otherwise requires,-

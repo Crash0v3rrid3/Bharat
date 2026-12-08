@@ -11,6 +11,12 @@ Original: [[Statutes/rajasthan/1995-rajasthan-the-rajasthan-bovine-animal-prohib
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.-(1) This Act may be called the Rajasthan Bovine Animal (Prohibition of Slaughter and Regulation of Temporary Migration or Export) Act, 1995.
+(2) It extends to the whole of the State of Rajasthan.
+(3) It shall come into force at once.
+
 ## Provision 2
 
 2. Definitions.-In this Act, unless the context otherwise requires,–
@@ -39,10 +45,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) the person who prepares Railway Receipts at a Railway Station;
 (c) the consignee to whom the livestock is to be delivered; and
 (d) in any other case, the person carrying or accompanying the livestock.
-
-**Citation candidates**
-
-- [[Provisions/rajasthan/1956-rajasthan-the-rajasthan-land-revenue-act-2a032db59d-e0f7976c5222#Provision 17]]
 
 ## Provision 3
 
@@ -124,10 +126,6 @@ Explanation.–For the purpose of this section grevious injury shall include,–
 ## Provision 13
 
 13. Person exercising powers under this Act deemed to be public servant.– All persons exercising powers under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 14
 

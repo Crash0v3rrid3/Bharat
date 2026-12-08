@@ -11,6 +11,70 @@ Original: [[Statutes/central/2017-annual-statement-of-accounts-and-records-rules
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) These Rules may be called the Petroleum and Natural Gas Regulatory Board (Annual Statement of Accounts and Records) Rules, 2017.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.- (1) In these rules, unless the context otherwise requires, -
+(a) "Act" means the Petroleum and Natural Gas Regulatory Board Act, 2006 (19 of 2006);
+(b) "Audit Officer” means the Comptroller and Auditor General of India or any person appointed by him in connection with the audit of accounts of the Board".
+(c) "Board", means the Petroleum and Natural Gas Regulatory Board established under sub-section (1) of section 3 of the Act;
+(d) "Chairperson", means the Chairperson of the Board appointed under section 4 of the Act;
+(e) "form", means the form to these rules;
+(f) "Member”, means a Member of the Board appointed under section 4 of the Act;
+(g) "Secretary", means the Secretary of the Board appointed under section 10 of the Act;
+(h) “Schedule”, means a schedule appended to these rules;
+(2) All other words and expressions used in these rules but not defined and defined in the Act shall have the same meanings respectively assigned to them in the Act.
+
+## Provision 3
+
+3. Annual Statement of Accounts and other relevant records.- (1) At the end of a period of twelve months ending on 31st March of every year, the Board shall prepare the following financial statements along with necessary Schedules, Notes on Accounts and significant accounting policies in accordance with the notes and instructions for compilation of financial statements prescribed by the Government of India, Ministry of Finance, Controller General of Accounts: (Ii) Receipts and Payment Account in Form –A.
+(ii) Income and Expenditure Account in Form-B; and
+(iii) Balance Sheet in Form - C
+(2) The Secretary of the Board shall supervise the maintenance of the accounts of the Board, the compilation of financial statement and return, and shall ensure that all accounts, books, connected vouchers and other documents and papers of the Board required by the Audit Officer for the purpose of auditing the accounts of the Board are placed at the disposal of that officer.
+(3) The Annual Statement of Accounts will be placed before the Board for approval before submission to Comptroller Auditor General of India for certification.
+(4) The Annual Statement of Accounts duly approved by the Board and after certification by the Comptroller and Auditor General of India or his authorised representative, shall be submitted by the Secretary of the Board to the Central Government on or before 30th April of the following year to which the account relate.
+(5) The Annual Statement of Accounts shall be submitted to the Audit Officer on or before the 30th June following the year to which the accounts relate and the Audit Officer shall audit the accounts of the Board and report thereon.
+(6) The Board shall, on receipt of the audit report, rectify any defect or irregularity pointed out therein and report to the Central Government and the Audit Officer about the action taken by it thereon.
+
+## Provision 4
+
+4. Permanent records.- The Board shall retain the Balance Sheet, Income and Expenditure Account and Receipts and Payments Account prepared under rule 3 as permanent records.
+
+## Provision 5
+
+5. Authorized Signatory.- The Balance Sheet, Income and Expenditure Account, Receipts and Payments Account, Notes on accounts and significant accounting policies mentioned in rule 3 above shall be signed by the Secretary or Member-in-charge of finance and accounts and the Chairperson. F. No.P-23011/24/2007-Mkt/GP) ASHISH CHATTERJEE, Jt. Secy. FORM – A Receipts and Payments Account For the year ended (In Rupees) A/c Receipts Current Previous A/c Payments Current Previous Code year year code year year As on As on As on As on
+1. To Balance Brought down: 13 By Chairperson and Members:
+1. 1 To Bank 13.1 By Pay and Allowances
+1. 2 To Cash in hand 13.2 By Other benefits 2 To Fee, Charges and Fine 13.3 By Travelling expenses:
+2. 1 To Fees 13.3.1 By Overseas
+2. 2 To Charges 13.3.2 By Domestic
+2. 3 To Fines 14 By Officers:
+2. 4 To Others (specify) 14.1 By Pay and Allowances 3 To Grants: 14.2 By Retirement benefits
+3. 1 To Accounts with Government 14.3 By Other benefits
+3. 2 To Others (specify) 14.4 By Travelling expenses: 4 To Gifts 14.4.1 By Overseas 5 To Seminars and conferences 14.4.2 By Domestic 6 To Sale of Publications 15 By Staff: 7 To Income on investments and Deposits 15.1 By Pay and Allowances
+7. 1 To Income on investments 15.2 By Retirement benefits
+7. 2 To Income on Deposits 15.3 By Other benefits 8 To Loans: 15.4 By Travelling expenses:
+8. 1 To Government 15.4.1 By Overseas
+8. 2 To Others (specify) 15.4.2 By Domestic 9 To Sale of Assets 16 By Hire of Conveyance 10 To Sale of Investments 17 By Wages 11 To Recoveries from pay bills 18 By Overtime A/c Receipts Current Previous A/c Payments Current Previous code year As year code year As year on As on on As on
+11. 1 To Loans and Advances Principal Amount 19 By Honorarium
+11. 2 To Interest on Loans and Advances 20 By Other office expenses
+11. 3 To Miscellaneous 21 By Expenditure on Research 51 To Others (specify) 22 By Consultation expenses 23 By Seminars and conferences 24 By Publications of PNGRB 25 By Rent and Taxes 26 By Interest on Loans 27 By Promotional Expenses 28 By Membership fee 29 By Subscription 30 By Purchase of Fixed Assets (specify) 31 By Investments and Deposits
+31. 1 By Investments
+31. 2 By Deposits 32 By Security Deposits 33 By Loans and Advances to:
+33. 1 By Employees
+33. 1.1 By Bearing Interest
+33. 1.2 By Not bearing Interest
+33. 2 By Suppliers/contractors
+33. 3 By Others (specify) 34 By Repayment of loan 35 By Others By Leave Salary and Pension
+35. 1 Contribution
+35. 2 By Audit Fee
+35. 3 By Misc: 36 By Balance carried down:
+36. 1 By Bank
+
 ## Provision 36
 
 36. 2 By Cash in hand Total Total Advisor Secretary Member(s) Chairperson FORM – B Income and Expenditure Account st st for the period 1 April to 31 March (In Rupees) A/c Expenditure Schedule Current Previous A/c Income Current Previous Code year year code year year As on As on Schedule As on As on 13 To Chairperson and Members 2 By Fee, Charges and Fine A

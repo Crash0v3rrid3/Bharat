@@ -44,7 +44,3 @@ Provided that in cases where an Insurer commences operations in the second half 
 6. 1 Every insurer shall submit a return, as part of the financial returns to be submitted under the Insurance Regulatory and Development Authority(Preparation of Financial Statements and Auditors Report of Insurance Companies) Regulations, 2002 as modified from time to time, the Rural and Social Sector obligations specified under these Regulations and disclose the level of compliance achieved during the said year. Such reporting shall form part of the ‘Notes to the Accounts’.
 POWER TO REMOVE DIFFICULTIES AND ISSUE CLARIFICATIONS 7 In order to remove any doubts or the difficulties that may arise in the application or interpretation of any of the provisions of these regulations, the Chairperson of the Authority may issue appropriate clarifications or guidelines as and when deemed necessary. T. S. VIJAYAN, Chairman ADVT. III /4/Exty./161/15
 
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-

@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.—(1) These regulations may be called the Pension Fund Regulatory and Development Authority (Exits and Withdrawals under the National Pension System) Regulations, 2015. "The regulations aim at providing an effective mechanism in the interest of subscribers, upon exit or withdrawal from the National Pension System, including the conditions, purpose, frequency and limits for withdrawals from individual pension account, as also the conditions, subject to which a subscriber shall exit from the National Pension System and purchase an annuity thereupon."
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.- (1) In these regulations, unless the context otherwise requires,-
 (a) “Act” means the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013);
 (b) “accumulated pension wealth” means the monetary value of the pension investments accumulated in the Permanent Retirement Account of a subscriber under the National Pension System;
@@ -29,6 +32,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Words and expressions used and not defined in these regulations but defined in the Act shall have the meanings assigned to them in the Act.
 CHAPTER II
 EXIT FROM NATIONAL PENSION SYSTEM For the purpose of exit from the National Pension System, the subscribers are categorized and defined as, (1) Government sector, (2) All citizens including corporate sector and (3) NPS- Lite and Swavalamban subscribers. The exit regulations specified hereunder shall apply accordingly to the category to which the subscribers.
+
+## Provision 3
+
 3. Exit from National Pension System for government sector subscribers.-A government sector subscriber shall exit from the National Pension System in the manners specified hereunder, namely:-
 (a) Where the subscriber who, upon attaining the age of superannuation as prescribed by the service rules applicable to him or her, retires, then at least forty per cent. out of the accumulated pension wealth of such subscriber shall be mandatorily utilized for purchase of annuity providing for a monthly or any other periodical pension and the balance of the accumulated pension wealth, after such utilization, shall be paid to the subscriber in lump sum:
 Provided that,-
@@ -53,6 +59,9 @@ Provided that,-
 (a). living dependent mother of the deceased subscriber;
 (b) living dependent father of the deceased subscriber. After the coverage of all such members, the purchase price shall be returned to the surviving children of the subscriber and in absence of children, the legal heirs of the subscriber as applicable.
 (ii) Provided further that if the accumulated pension wealth in the permanent retirement account of the subscriber at the time of his death is equal to or less than two lakh rupees, the nominee or legal heirs as the case may be, shall have the option to withdraw the entire accumulated pension wealth without requiring to purchase any annuity and upon such exercise of this option the right of the family members to receive any pension or other amounts under the National Pension System shall extinguish;
+
+## Provision 4
+
 4. Exit from National Pension System by citizens, including corporate sector subscribers.- Any subscriber, including a corporate sector subscriber, registered under the National Pension System, shall exit from the National Pension System in the manner specified hereunder, namely:-
 (a) where a subscriber attains the age of sixty years or superannuates in accordance with the service rules applicable to such subscriber, at least forty percent out of the accumulated pension wealth of such subscriber shall be mandatorily utilized for purchase of annuity providing for a monthly or any other periodical pension and the balance of the accumulated pension wealth, after such utilization, shall be paid to the subscriber in lump sum. In case, the accumulated pension wealth of the subscriber is equal to or less than a sum of two lakh rupees, the subscriber shall have the option to withdraw the entire accumulated pension wealth without purchasing any annuity:
 Provided that,-
@@ -67,6 +76,9 @@ Provided further that if the accumulated pension wealth in the Permanent Retirem
 Provided that,-
 (i) the nominee or family members of the deceased subscriber shall have the option to purchase any of the annuities being offered upon exit, if they so desire, while applying for withdrawal of benefits on account of deceased subscribers’ Permanent Retirement Account;
 (ii) in case, the nomination is not registered by the deceased subscriber before his death, the accumulated pension wealth shall be paid to the family members on the basis of the legal heir certificate issued by the Revenue authorities of the State concerned or the succession certificate issued by a court of competent jurisdiction.
+
+## Provision 5
+
 5. Exit from National Pension System by NPS-Lite and Swavalamban subscribers.-Any subscriber registered under National Pension System as NPS-Lite or Swavalamban subscriber, can exit from the National Pension System, in the manner specified hereunder, namely:-
 (a) Upon a subscriber, attaining the age of sixty years, at least forty percent of the accumulated pension wealth of such subscriber shall be mandatorily utilized for purchase of annuity providing for a monthly or any other periodical pension and the balance of the accumulated pension wealth, after such utilization, shall be paid to the subscriber in lump sum:
 Provided that,-
@@ -78,6 +90,9 @@ Provided that subject to the provisions of this clause, where the accumulated pe
 Provided further that the migration of Swavalamban subscriber or subscribers to any other pension scheme of Government of India and as approved by the Authority shall not be deemed as an exit and withdrawal for the purposes of these regulations.
 (c) where a subscriber who, before attaining the age of sixty years, dies, the entire accumulated pension wealth of the subscriber shall be paid to the nominee, or the legal heir of such subscriber and there shall not be any condition of mandatory purchase of annuity and provision of a monthly or periodical pension and there shall not be any requirement of the annuitisation of the accumulated pension wealth of such deceased subscriber. The nominee or family members of the deceased subscriber shall have the option to purchase any of the annuities being offered upon exit, if they so desire:
 Provided that, where a nomination is not registered by the subscriber before his death, the accumulated pension wealth of such subscriber shall be paid to the family members on the basis of the legal heir certificate issued by the Revenue authorities of the State concerned or the succession certificate issued by a court of competent jurisdiction.
+
+## Provision 6
+
 6. Conditions to apply for exit and withdrawal.- A subscriber registered under the National Pension System shall not exit therefrom, and no withdrawal from the accumulated pension wealth in the Tier-1 of the Permanent Retirement Account of such subscriber shall be permitted, except as specified hereunder, namely:-
 (a) no pension or accumulated pension wealth in Tier-I account of the Permanent Retirement Account of the subscriber under the National Pension System on account of past or present services, shall be liable to seizure, attachment or sequestration by process of any court at the instance of a creditor, for any demand against the subscriber, or in the satisfaction of a decree or order of any such Court except where the National Pension System Trust or its authorised representative has accorded prior sanction for assignment of the pension wealth accumulated in the pension account of the subscriber, which shall be restricted to such limit as prescribed in Regulation 8;
 (b) any assignment, pledge, contract, order, sale or security of any kind made by any subscriber of the National Pension System, with respect to any benefit receivable by him or her under the National Pension System, or in respect of any money payable at or on account of any such benefit to such subscriber under the National Pension System, or for giving or assigning any future interest therein shall be null and void except where the National Pension System Trust or its authorized representative has accorded prior permission for such assignment of the pension wealth accumulated in the pension account of the subscriber and which shall be restricted to such limit as prescribed in Regulation 8 to which the assignment was agreed or approved by the National Pension System Trust or its authorised representative;
@@ -90,8 +105,14 @@ Provided that, where a nomination is not registered by the subscriber before his
 (h) for a subscriber, exiting from Tier-I account under the National Pension System, the amounts lying in the Tier-II account shall also be monetized and closed simultaneously upon payment of the eligible benefit;
 CHAPTER III
 WITHDRAWALS, PURPOSE, FREQUENCY AND LIMITS UNDER NATIONAL PENSION SYSTEM
+
+## Provision 7
+
 7. Conditions of withdrawals under National Pension System.- The National Pension System Trust or the central recordkeeping agency acting on behalf of the National Pension System Trust or any other entity authorized by the Authority for the purpose, may on receipt of an application for withdrawal from a subscriber in the specified form and subject to fulfillment of conditions so specified may allow withdrawal from the National Pension System in the mode and manner permitted under these regulations, guidelines, circulars, orders or notifications issued by the Authority from time to time:
 Provided that the subscriber shall be required to submit the application form for withdrawal, specified for the purpose, along with documents, so specified and comply with the requirements contained in the operational guidelines issued by the Authority with respect to the permissible withdrawals under the National Pension System.
+
+## Provision 8
+
 8. The following withdrawals shall be permitted under National Pension System.- (1) A partial withdrawal of accumulated pension wealth of the subscriber, not exceeding twenty-five per cent. of the contributions made by the subscriber and excluding contribution made by employer, if any, at any time before exit from National Pension System subject to the terms and conditions, purpose, frequency and limits specified below:-(A) Purpose: A subscriber on the date of submission of the withdrawal form, shall be permitted to withdraw not exceeding twenty-five percent of the contributions made by such subscriber to his individual pension account, for any of the following purposes only:-
 (a) for Higher education of his or her children including a legally adopted child
 (b) for the marriage of his or her children, including a legally adopted child;
@@ -117,19 +138,31 @@ Provided that the subscriber shall be required to submit the application form fo
 (d), the request for withdrawal may be submitted, through any family member of such subscriber.
 (2) A subscriber having a valid and active Tier-II account of the Permanent Retirement Account can withdraw the accumulated wealth either in full or part, at any time by applying for such withdrawal, on such application form and in such mode and manner, as may be specified by the Authority in this behalf. There shall be no limit on such withdrawals till the account has sufficient amount of accumulated pension wealth to take care of the applicable charges and the withdrawal amount:
 Provided that the Tier-II account shall stand automatically closed at the time of exit of the subscriber from the National Pension System, even if an application so specified for the purpose has not been received from the subscriber, and the accumulated wealth in such account shall be transferred to the bank account provided by the subscriber, while submitting his application for exit from the National Pension System.
+
+## Provision 9
+
 9. Withdrawal process.- (1) The National Pension System Trust or any other intermediary or entity authorized by the Authority for the said purpose shall be responsible for processing and authorizing approving the withdrawal and exit claims lodged by the subscriber in accordance with the provisions of the Act, these regulations, directions, guidelines issued by the Authority and the Pension Fund Regulatory and Development Authority (National Pension System Trust) Regulations, 2015, where applicable. The National Pension System Trust shall frame suitable operational processes or guidelines for facilitating withdrawals and Exit of subscribers from National Pension System.
 CHAPTER IV
 ANNUITY PURCHASE AND ANNUITY SERVICE PROVIDERS
+
+## Provision 10
+
 10. Conditions of annuity purchase upon exit.- (1) The subscriber, at the time of exit, shall mandatorily purchase an annuity providing for a monthly or periodical annuity or pension as specified in these regulations. Such annuity shall be purchased from an annuity service provider who is empanelled by the Authority.
 (2) The exercise of option of the annuity and the type thereof shall be made by the subscriber at the time of exit from the National Pension System, unless otherwise specified by the Authority through circulars, notifications or guidelines issued by it from time to time.
 (3) Once an annuity is purchased, the option of cancellation and reinvestment with another annuity service provider or in another annuity scheme shall not be allowed unless the same is within the time limit specified by the annuity service provider, for the free look period as provided in the terms of the annuity contract or as specifically provided by the Insurance Regulatory and Development Authority.
 (4) The subscriber shall have an option to choose from various types of annuities, provided by the annuity service provider and the annuity so chosen shall be provided by the empanelled annuity service provider.
 (5) There shall be a default annuity service provider and a default annuity scheme for the benefit of subscribers exiting from the National Pension System. The information on the default annuity service provider and default annuity scheme applicable shall be such as may be specified by the Authority and placed on its website, apart from communicating to the subscriber through circulars, guidelines or notification issued by it. Such default annuity scheme shall not be available or applicable in the case of Government subscribers covered under regulation 3.
+
+## Provision 11
+
 11. Empanelment of annuity service providers.- (1) On and from the commencement of these regulations, an applicant, meeting the eligibility criteria as specified in these regulations for grant of an empanelment certificate to act as an empanelled annuity service provider, shall make an application in the specified form accompanied by a empanelment fee referred to in sub-regulation (2) and such documents in support thereon, as may be specified by the Authority.
 (2) One time empanelment fee of rupees one lakh, shall be submitted along with the application, to the Authority. The empanelment fee shall be realized by the Authority within fifteen days from the date of sending intimation of grant of certificate of empanelment under regulation 17:
 Provided that every empanelled annuity service provider shall, at the time of renewal of empanelment certificate pay such renewal fees, if any, as may be specified by the Authority, from time to time through a circular, order or notification issued by it.
 (3) An application, not complete in all respects and not conforming to the instructions specified in the application form and these regulations shall be rejected. Provided that, before rejecting any such application, the applicant shall be given a reasonable opportunity to withdraw or complete the application in all respects and rectify the errors, if any. The Authority may seek such additional information for disposal of the application from the Applicant as may be deemed relevant.
 (4) An annuity service provider empanelled by the Interim Pension Fund Regulatory and Development Authority prior to the commencement of these regulations, may continue to act as such, for a period of ninety days from the notification of these regulations or, if it makes an application for grant of empanelment till the disposal of its application by the Authority.
+
+## Provision 12
+
 12. Eligibility criteria for grant of certificate.- (1) The following shall be the eligibility criteria for any applicant to act as an empanelled annuity service provider:-
 (a) any Life Insurance Company registered and regulated by the Insurance Regulatory and Development Authority and dealing with annuity products in the domestic market for the last three years;
 (b) the applicant having a minimum net worth of rupees two hundred and fifty crores;
@@ -137,12 +170,24 @@ Provided that every empanelled annuity service provider shall, at the time of re
 (d) not barred from dealing with or selling annuity products in the market by the Insurance Regulatory and Development Authority;
 (e) any other criteria as may be specified by the Authority from time to time through resolutions, notifications, circulars, guidelines, norms or memoranda.
 (2) The Authority reserves the right to waive or modify some or all of the above criteria for reasons to be recorded in writing.
+
+## Provision 13
+
 13. Disclosure of information.- (1) The Authority, having regard to the interest of the subscribers may, have the right to disclose to the public, of the information on the application made by the applicant.
 (2) Any material change in the information furnished to the Authority while making the application for empanelment or subsequently shall be intimated to the Authority by the annuity service provider promptly but not later than thirty days of the occurrence of such change.
+
+## Provision 14
+
 14. Furnishing of information and clarification.- (1) The Authority may require the applicant to furnish any further information or clarification, for the purpose of disposal of the application for empanelment, and, thereafter, in regard to any other matter as may be deemed necessary by the Authority. The applicant or its principal officer shall, if so required, appear before the Authority for a personal representation in connection with the application;
 (2) The applicant shall furnish such information and clarification to the satisfaction of the Authority, within the time specified in this regard by the Authority.
+
+## Provision 15
+
 15. Verification of information.- (1) While considering the application and the information furnished by the applicant and its eligibility, the Authority may, if it so desires, verify the information in any manner, as it deems necessary, including by physical verification of documents, office space, and inspection of the availability of office space, infrastructure, and technological support which the applicant is required to have.
 (2) For the purpose of verification of information, the Authority may appoint any person including any of its officers or an auditor or an external agency.
+
+## Provision 16
+
 16. Consideration of application.- (1) For considering the eligibility of the applicant and grant of certificate of empanelment to such applicant, the Authority shall take into account all matters which it deems relevant to the activities in the pension sector and the National Pension System, including but not limited to the following:-
 (a) whether the applicant or any of its associates have in the past been refused grant of empanelment certificate by any of the financial sector regulators in India including the Reserve Bank of India, the Securities and Exchange Board of India, the Insurance Regulatory and Development Authority and the Authority and if so, the ground for such refusal;
 (b) whether the applicant has in the past five years been imposed with penalties by any of the financial regulators such as the Reserve Bank of India, the Securities and Exchange Board of India, the Insurance Regulatory and Development Authority and the Authority or by a court of law or tribunal, on matters concerning violation of provisions of the laws, the regulations made or directions, guidelines and circulars issued by the respective regulator and if so, the ground for such refusal;
@@ -159,6 +204,9 @@ Provided that every empanelled annuity service provider shall, at the time of re
 (4) Before rejecting an application, the applicant shall be given an opportunity in writing to make good the deficiencies within the time specified by the Authority, for the purpose:
 Provided that where an application is rejected for the reason that it contains false or misleading information, no such opportunity may be given and the applicant shall not make any application for grant of certificate under these regulations or any other regulations for a period of one year from the date of such rejection.
 (5) An application for grant of certificate of empanelment, under these regulations, which is complete in all respects, shall be disposed of by the Authority, within a period of sixty days from the date of receipt of such request.
+
+## Provision 17
+
 17. Procedure for grant of certificate of empanelment.- (1) The Authority on being satisfied that the applicant is eligible, shall grant a certificate of empanelment in the form specified in Annexure III and send an intimation to the applicant in this regard:
 Provided that where a pending proceeding before the Authority or any court or tribunal may result in the suspension or cancellation of the certificate, the Authority may give a conditional certificate of empanelment.
 (2) Within thirty working days of the date of receipt of certificate of empanelment, the annuity service provider shall enter into an agreement with the National Pension System Trust or the central recordkeeping agency for the purpose of operationalization of the process for purchase of annuities by the subscribers of the National Pension System.
@@ -180,10 +228,19 @@ Provided that the Authority may impose such other and further conditions as it m
 (b) make provisions as regards liability incurred or assumed by the annuity service provider, if any;
 (c) take such other action, within the time limit and in the manner, as may be required under the relevant regulations or as may be directed by the Authority.
 (2) While refusing grant of certificate of empanelment under these regulations to an annuity service provider, the Authority may impose such conditions upon the annuity service provider as it deems fit for protection of interest of the subscribers and such conditions shall be complied with.
+
+## Provision 20
+
 20. Period of validity of certificate of empanelment.- (1) Subject to compliance with the provisions of the Act, these regulations, the certificate granted to an annuity service provider shall be valid unless surrendered by it or suspended or cancelled in accordance with these regulations.
 (2) An Annuity Service Provider who has been granted a certificate of empanelment, to keep such empanelment in force, shall pay a fee of rupees twenty-five thousand within ninety days before the expiry of five years from the date of first empanelment or date of the payment of fee last accepted by the Authority, by way of making an application in the specified form to the Authority.
+
+## Provision 21
+
 21. Exemptions in certain cases from eligibility criteria.- (1) If any of the applicants does not fulfill any of the eligibility criteria as specified for the annuity service provider, it may request the Authority through an application seeking exemption from such criteria.
 (2) The Authority, if in its opinion feels, that the non-fulfillment of the eligibility conditions of which relaxation is sought would not prejudicially affect the interest of the subscribers, and such relaxation would not hamper orderly development of the pension sector and more specifically the National Pension System, it may grant exemption from some of the criteria to such entity for reasons to be recorded in writing. The Authority may in such circumstances impose such additional conditions as it may deem fit for grant of empanelment..
+
+## Provision 22
+
 22. Duties and responsibilities of empanelled annuity service providers.- (1) The main functions of a empanelled annuity service provider is,-
 (a) to provide different kinds of immediate annuities to the subscribers at the time of exit from the National Pension System;
 (b) to provide minimum immediate annuity variants options as required by the Authority and to be able to provide any new variant as required by the Authority from time to time in the interest of subscribers in conformity with the Insurance Act, 1938 (4 of 1938) and the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999), and the rules, regulations and guidelines made thereunder;
@@ -202,23 +259,53 @@ Provided that the Authority may impose such other and further conditions as it m
 (4) The handling of subscriber requests such as receiving, processing and effecting requests from the subscribers for change in address, nomination or any other activity in connection with the annuity contract entered into by the annuity service provider.
 (5) The annuity service provider shall be responsible for receiving from, and resolving the, grievances of subscribers under the National Pension System who had purchased the annuity from it and follow them up till their redressal in accordance with the grievance redressal guidelines or regulations for insurers issued by the Insurance Regulatory and Development Authority.
 (6) Any complaint from a subscriber relating to the services provided shall be dealt by the annuity service provider and settled in accordance with the provisions of the Insurance Regulatory and Development Authority, Act 1999 (41 of 1999), and the rules and regulations made thereunder, by the annuity service provider under intimation to the National Pension System Trust. This shall be without prejudice to the powers of the Authority to cancel or suspend the empanelment of the annuity service provider or take such other measures as deemed necessary in the subscriber’s interest.
+
+## Provision 23
+
 23. Fees and charges to be charged from the subscribers.- There shall not be any additional fees or charges other than the premium as approved by the Insurance Regulatory and Development Authority for the product but excluding any taxes imposed by the Government. There shall not be any additional intermediation expense or charge for the product issued to the subscribers.
+
+## Provision 24
+
 24. Appointment of compliance officer.- (1) Each annuity service provider shall appoint a compliance officer who shall be responsible for monitoring compliance of duties of annuity service provider as provided under these regulations and any other rules, regulations, guidelines issued by the Insurance Regulatory and Development Authority and for redressal of grievances reported by the subscribers who have purchased the annuities from the annuity service provider upon exit from the National Pension System. The name and details of such compliance officer shall be intimated to the Authority within thirty days of such appointment.
 (2) The compliance officer shall be responsible for activities related to the coordination with other entities in the National Pension System like the National Pension System Trust, the central recordkeeping agency, Trustee Bank or any other specific entity connected with annuity purchases or any activity related to it.
+
+## Provision 25
+
 25. Code of conduct.-The empanelled annuity service provider shall at all times observe the code of conduct for insurers or any other similar rules, guidelines or regulations specified by the Insurance Regulatory and Development Authority for fair dealing in activities related to the annuity purchase by subscribers.
+
+## Provision 26
+
 26. Power of the Authority to take up any of the matters associated with Insurance Regulatory and Development Authority.-In order to remove any difficulties in the annuity purchase, grievances arising out of annuity purchase or any other matter associated with annuity purchase by subscribers under the National Pension System, the Authority may take up the matter directly with the Insurance Regulatory and Development Authority.
+
+## Provision 27
+
 27. Confidentiality.- The empanelled annuity service provider shall maintain absolute confidentiality with respect to all records, data and information received by it under the National Pension System including information received from a subscriber. The annuity service provider shall not, without the prior permission of the Authority, produce or share such data or information as evidence, or for any other purpose, except as required by the due process of law.
+
+## Provision 28
+
 28. Cancellation of empanelment.-The Authority may cancel the empanelment of an annuity service provider, after giving a reasonable opportunity of hearing and for reasons to be recorded in writing.
 CHAPTER V
 INSPECTION AND AUDIT
+
+## Provision 29
+
 29. Inspection and audit.-(1) The powers of the Authority with respect to audit and inspection of intermediaries entrusted with the functions of managing the withdrawals from the National Pension System shall be in accordance with the regulations governing the specific intermediaries under the National Pension System.
 CHAPTER VI
 INQUIRY
+
+## Provision 30
+
 30. Conduct of inquiry.- (1) The inquiry proceedings and action in case of default shall be in accordance with the regulations governing the specific intermediaries like the National Pension System Trust, the central recordkeeping agency or any other intermediary.
 (2) Where the default involves, the National Pension System Trust, the central recordkeeping agency and or any other intermediary, a common inquiry may be held for the purpose.
 CHAPTER VII
 MISCELLANEOUS
+
+## Provision 31
+
 31. Prevention of fraud or mismanagement.-The National Pension System Trust or the central recordkeeping agency or the annuity service provider or any other intermediary or entity entrusted with the functions of managing the withdrawals from the National Pension System by the Authority shall take all possible steps to prevent fraud or mismanagement of the withdrawals of the subscribers upon exit from the National Pension System.
+
+## Provision 32
+
 32. Nomination.-Notwithstanding anything contained in these regulations or in any other law for the time being in force, a subscriber, at the time of joining the National Pension System is required to make a nomination, in the specified form, conferring on one or more persons the right to receive the amount that may stand to his or her credit in the accumulated wealth or fund in the event of his or her death, before that amount becomes payable or having become payable has not been paid. The nominee or nominees, as the case may be, shall be entitled, on the death of the subscriber, to receive, to the exclusion of all other persons, all such moneys which have so remained unpaid:
 Provided that,-
 (i) if the nominee predeceases the subscriber, the nomination shall so far as it relates to the right conferred upon the said nominee, become void and of no effect;
@@ -237,11 +324,32 @@ Explanation I -- For the purposes of this chapter,-
 (i) in relation to a male subscriber, means his legally wedded wife, his children, whether married or unmarried, his dependent parents and his deceased son’s widow and children;
 (ii) in relation to a female subscriber, means her legally wedded husband, her children, whether married or unmarried, her dependent parents, her husband’s dependent parents and her deceased son’s widow and children;
 Explanation II -- In either of the above two cases, if the child of a subscriber or as the case may be, the child of a deceased son of the subscriber has been adopted by another person and if, under the personal law of the adopter, adoption is legally recognized, such a child shall be considered as excluded from the family of the subscriber.
+
+## Provision 33
+
 33. Submission of withdrawal application.-A subscriber seeking withdrawal from Tier-I account of the National Pension System shall submit his withdrawal application along with the requirements mentioned thereon to the central recordkeeping agency as per the operational withdrawal and exit guidelines issued by the Authority from time to time.
+
+## Provision 34
+
 34. Requirement of submission of documents.-A subscriber seeking withdrawal from Tier-I account of the National Pension System shall submit all the documents as specified on the withdrawal application form. The withdrawal application forms applicable to various categories of the subscribers shall be as per the forms provided by the Authority from time to time.
+
+## Provision 35
+
 35. Providing bank account details.-A subscriber seeking withdrawal from Tier-I account of the National Pension System shall provide the Bank details mandatorily apart from Aadhar card or PAN card issued by Income-Tax Department, whichever is available in the section provided in the withdrawal form in order to provide credit of the National Pension System claim amount directly in to their Bank accounts.
+
+## Provision 36
+
 36. Mode of payments under National Pension System.-All payments pertaining to withdrawals under National Pension System shall be made through electronic transfer only and the withdrawal amount shall be directly credited to the subscriber or claimant’s bank account as furnished in the withdrawal form.
+
+## Provision 37
+
 37. Stoppage of last three months deductions by employer.-Contributions deductions under the National Pension System made by the employers from the salary of such subscriber shall be stopped at least three months prior to the date of superannuation,, as may be applicable, to ensure that the exit and withdrawal of the subscriber is smooth and effective. The employer shall settle directly the said last three months contributions at their end with the concerned employee..
+
+## Provision 38
+
 38. Reports and disclosures.-The annuity service provider, the National Pension System Trust or the central recordkeeping agency shall submit such information and reports as required by the Authority in the mode, manner and frequency as specified by the Authority from time to time.
+
+## Provision 39
+
 39. Power of the Authority to issue directions and clarifications.-The Authority shall have power to issue necessary directions, restricting the provisions relating to withdrawals and exit, as the case may be, under these regulations, so as to comply with any requirements to move from any other pension or superannuation schemes not covered under the Act, to the National Pension System. The Authority may issue clarifications and guidelines in order to remove any difficulties in the application or interpretation of these regulations. ADVT-III/4/Exty./203/49/15 HEMANT G. CONTRACTOR, Chairperson
 

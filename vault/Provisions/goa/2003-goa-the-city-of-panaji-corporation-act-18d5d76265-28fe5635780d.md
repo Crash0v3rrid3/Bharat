@@ -2557,10 +2557,6 @@ Provided that if the name of any one of such owners or occupiers has been entere
 
 365. Councillors and Municipal Officers, etc., to be deemed public servants.— Every officer or servant in the employment of the Corporation whether for the whole or part of his time, and every Councillor of the Corporation shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 and for the purposes of the Prevention of Corruption Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 366
 
 366. Prohibition of obstruction to municipal contractors.— No person shall obstruct or molest any person with whom the Commissioner has entered into a contract, in the performance or execution of his duty, or of anything which he is empowered or required to do by virtue or in consequence of this Act or any rule or bye-law made thereunder.

@@ -75,12 +75,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 AUTHORITIES TO BE APPOINTED OR CONSTITUTED UNDER THE ACT
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 2]]
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 20]]
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of Director and other officers.—(1) The Central Government may, for the purposes of this Act, appoint,—
@@ -371,10 +365,6 @@ Explanation.—For the purposes of this section, it shall be sufficient to descr
 (f) in the case of the stoppage of a public way or a common pasture, the Collector may, with the previous sanction of the State Government, provide for an alternative public way or common pasture, as far as may be practicable or convenient.
 Explanation.—The expression “Authority” referred to in clause (e), shall mean the Land Acquisition, Rehabilitation and Resettlement Authority established under section 51 of the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 (30 of 2013).
 (2) The acquisition under this Act of any land or interest therein shall be deemed to be acquisition for a public purpose.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 51]]
 
 ## Provision 25A
 

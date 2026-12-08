@@ -32,14 +32,13 @@ Explanation. – For the purposes of this clause,
 (m) “threshold value” means the grade of atomic mineral, specified as percentage of weight of the prescribed substances contained in the ore, to be specified and notified by the Department from time to time in Schedule A as the threshold value for the particular atomic mineral occurring as such or in association with one or more minerals; and
 (n) “Total Heavy Mineral” means the minerals which comprises of Ilmenite, Rutile, Zircon, Monazite, Sillimanite, Leucoxene and Garnet.
 (2) The words and expressions used in these rules but not defined herein shall have the same meanings as assigned to them in the Act, the rules made thereunder or the Atomic Energy Act, 1962 (33 of 1962), as the case may be.
+
+## Provision 3
+
 3. Applicability.-(1) These rules shall apply only to mineral concessions relating to atomic minerals occurring as such or in association with one or more other minerals, provided the grade of such atomic minerals is equal to or more than the threshold value.
 (2) Mineral concessions relating to atomic minerals where the gradeof atomic mineral contained in the ore is less than the threshold value will be governed, mutatis mutandis, by the provisions of the Minerals (Other than Atomic and Hydrocarbons Energy Minerals) Concession Rules, 2016, in force.
 (3) A determination regarding applicability of these rules pursuant to assessment of threshold value against the evidence of mineral contents shall be made by the Directorate in accordance with the provisions of sub-rule (5) of rule 4 or sub-rule (3) of rule 6, as the case may be.
 (4) If one or more atomic minerals occur in association with other minerals but the grade of atomic minerals is less than the threshold value, then any atomic minerals resulting from mining operations, processing or beneficiation shall be handled and disposed of in accordance with directives issued by the Department regarding conservation of atomic minerals and the directives issued by the Atomic Energy Regulatory Board regarding radiological safety.
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-atomic-energy-act-18cb51f0cc-ee2e7dfb5860#Provision 27]]
 
 ## Provision 4
 
@@ -144,10 +143,6 @@ Provided that any modification of the mining plan shall be approved by the Direc
 (3) The lessee shall ensure that the mining plan is prepared in accordance with the format specified by the Directorate in this regard.
 CHAPTER IV
 TERMS AND CONDITIONS OF A MINING LEASE
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
 
 ## Provision 10
 
@@ -322,6 +317,9 @@ Provided that the lessee shall be liable to pay.–
 
 22. Charging of royalty in case of minerals subjected to processing.–(1) If processing of run-of-mine mineral is carried out within the leased area, then, royalty shall be chargeable on the processed mineral removed from the leased area.
 (2) If the run-of-mine mineral is removed from the leased area to a processing plant which is located outside the leased area, then, royalty shall be chargeable on the unprocessed run-of-mine mineral and not on the processed product.
+
+## Provision 23
+
 23. Manner of payment of royalty on minerals on ad valorem basis.- (1)Every owner of mine, his agent, manager, employee, contractor or sub-lessee shall compute the amount of royalty on minerals where such royalty is charged on ad valorem basis in accordance with the provisions of sub-rule (2).
 (2) For all atomic minerals in Part-B of the First Schedule to the Act, the State-wise sale prices for different minerals as published by the Department shall be the sale price for computation of royalty in respect of any mineral produced any time during a month in any mine in that State, and the royalty shall be computed as per the formula given below: Royalty = ∑ Sale price of mineral (grade wise and State-wise) published by Department of Atomic Energy/ Indian Bureau of Mines / State GovernmentX Rate of royalty (in percentage) X Total quantity of mineral of a particular grade dispatched (removed from the lease area):
 Provided that if for a particular mineral, the information for a State for a particular month is not published by the State Government and the Department the latest information available for that mineral in the State shall be considered, failing which the latest information for all India for the mineral shall be considered.
@@ -355,6 +353,9 @@ MISCELLANEOUS
 
 26. Power to rectify apparent mistakes.–Any clerical or arithmetical mistake in any order passed by the Government or any other authority or officer under these rules and any error arising therein from accidental, inadvertent slip or omission, may, within two years from the date of the order, be corrected by the Government, authority or officer, as the case may be:
 Provided that no order prejudicial to any person shall be passed unless he has been given a reasonable opportunity of being heard.
+
+## Provision 27
+
 27. Copies of leases and annual returns to be supplied to Government.-(1) A copy of every mining lease granted under these rules shall be supplied by each State Government within two months of such grant or renewal to the Director of the Directorate and the Director General Mines Safety.
 (2) A consolidated annual return of all mining leases granted under these rules shall also be supplied by each State Government to the Director, Atomic Minerals Directorate, Hyderabad and the Director General Mines Safety in such form as may be specified by him, not later than the 30th day of June following the year to which the return relates.
 
@@ -376,6 +377,9 @@ Provided that no order prejudicial to any person shall be passed unless he has b
 
 31. Geophysical data to be supplied to Department.– (1) A holder of mining lease or a person conducting prospecting operations, as the case may be, shall furnish all information pertaining to investigations of atomic minerals collected by him during the course of exploration and mining operations to the Director, Atomic Minerals Directorate for Exploration and Research, Hyderabad, Director General, Geological Survey of India, and to the Director of Geology and Mining of the State, in which the mining operations are carried on.
 (2) The data or information referred to in sub-rule (1) shall be furnished every year reckoned from the date of commencement of the period of the mining lease.
+
+## Provision 32
+
 32. Registers.-A register of mining leases granted under these rules shall be maintained by the State Government in the format specified in Schedule G, which shall be accessed by the Directorate, the Department and the Board, whenever required, for the purpose of ensuring conservation of atomic minerals, and enforcing radiological safety regulations, respectively.
 
 ## Provision 33
@@ -468,93 +472,4 @@ WHEREAS A. Name, a government company/corporationincorporated in India under the
 14. The Bank is liable to pay the guaranteed amount or any part thereof under this bank guarantee only and only if the State serves upon the Bank a written claim or demand on or before the Expiry Date. Dated the day day of month year. In witness whereof the Bank, through its authorized officer, has set its hand and stamp. (Signature) (Name and Designation) (Bank Stamp)
 SCHEDULE D
 FORMAT OF MINING LEASE DEED See rule 6(9)(a) This deed for grant of a mining lease (“Lease”) is made by and between the following: PARTIES: 1 The Governor of State, acting through Department of Mines and Geology of the State (the “State Government”). AND Name of the Lessee a government company/corporation incorporated in India under the Companies Act, 2013 with corporate identity number CIN, whose registered office is at address of registered office, India and principal place of business is at address of principal place of business, if different from registered office (the “Lessee”). BACKGROUND: A. The lessee has completed the requirements under the Mines and Minerals (Development and Regulation) Act, 1957 (“Act”) and these rules for grant of a mining lease. B. Accordingly, the State Government is now executing this deed for grant of a lease to the lessee in consideration of the fee, royalties, covenants and agreements hereinafter reserved and contained on the part of the Lessee to be paid, observed and performed.
-1. DEFINITIONS.-The expressions used in this lease shall have the same meaning as ascribed to them under the Act and these rules.
-2. GRANT OF LEASE
-2. 1. The State Government hereby grants the lease to the lessee over an area described in Schedule E (“Lease Area”) for conducting mining operations for a period of time period, commencing from date of commencement with respect to following mineral(s), name of the minerals (“Minerals”).
-2. 2. The lease shall be with respect to all those the mines beds/veins seams of the Minerals situated lying and being in or under the Lease Area.
-2. 3. Subject to the lessee paying the royalties and making other payments required to be paid and observing and performing all the covenants and agreements herein contained and on the part of the lessee to be observed and performed shall and may quietly hold and enjoy the rights and premises of the lease area for and during the term hereby granted without any unlawful interruption from or by the State Government, or any person rightfully claiming under it.
-3. RIGHTS AND OBLIGATIONS
-3. 1. The rights and obligations of the State Government and the lessee shall be as specified in the Act and these rules and the Mine Development and Production Agreement dated date.
-3. 2. Without prejudice to the generality of the foregoing,
-(a) the lessee shall:
-(i) at all times comply with the provisions of the Act and these rules and any other applicable law;
-(ii) make prompt payment of royalty and any other payment required to be made by the lessee;
-(iii) pay such compensation as may be assessed by lawful authority in accordance with the law in force on the subject for all damage, injury, or disturbance which may be done by the lessee in exercise of the powers granted by this lease and to indemnify and keep indemnified fully and completely the State Government against all claims which may be by any person or persons in respect of any such damage, injury or disturbance and all costs and expenses in connection therewith;
-(iv) take measures, at his own expense, for the protection of environment like planting of trees, reclamation of mined land, use of pollution-control devices, and such other measures as may be prescribed by the Central or State Government from time to time;
-(v) without delay send to the Deputy Commissioner/Collector and the Department, a report of any accident causing death or serious bodily injury or serious injury to property or seriously affecting or endangering life or property which may occur in the course of the operations under this lease;
-(vi) weigh or cause to be weighed or measured upon some part of the lease area all minerals from time to time won from the lease area, with number of days prior notice being given to the Deputy Commissioner/Collector every such measuring or weighing in order that he or some person on his behalf may be present thereat;
-(vii) submit to the State Government and the Department a full report of the work done by the lessee and disclose all information acquired by the lessee in the course of the operations carried on under this lease regarding the geology and mineral resources of the area covered by the lease; and
-(viii) pay stamp duty and registration charges as may be applicable in respect of this deed.
-(b) the State Government shall:
-(i) have the right to appropriate any performance security provided by the lessee in accordance with terms of such performance security and require the lessee to replenish the performance security. In case the performance security has been provided through a security deposit after termination of the lease and fulfilment of all obligations of the lessee, such security deposit shall be returned to the lessee after appropriate deductions. It is clarified that the security deposit shall not carry any interest; and
-(ii) have the right to carry out or perform any work or matters which in accordance with the covenants in that behalf are to be carried out or performed by the lessee, but have not been so carried out or performed within the time specified In that behalf, and the lessee shall pay the State Government on demand all expenses which shall be incurred in such carrying out or performance of the same.
-3. 3. In the event of the existence of a state of war or emergency (of which existence the President of India shall be the sole judge and a notification to this effect in the Gazette of India shall be conclusive proof) the State Government with the consent of the Central Government shall from time to time and at all times during the said term have the right (to be exercised by a notice in writing to the lessee/lessees) forthwith take possession and control of the works, plant, machinery and premises of the Lessee on or in connection with the lease area or the operations under this lease and during such possession or control, the lessee shall conform to and obey all directions given by or on behalf of the Central Government or State Government regarding the use of employment of such works, plants, premises and minerals, provided that fair compensation, which shall be determined in default of agreement by the State Government shall be paid to the lessee for all loss or damage sustained by him/them by reason or in consequence of the exercises of the powers conferred by this clause and provided also that the exercise of such power shall not terminate the said term hereby granted or affect the terms and provisions of this clause.
-3. 4. Every notice required to be given to the lessee shall be given in writing to such person as may be nominated by the lessee and such nomination shall be informed to the State Government in writing. If no such nomination is made then the notice shall be goven to the lessee by registered post/speed post addressed to the Lessee at the address shown in the application for the lease or at such other address in India as the lessee may designate from time to time and every such service shall be deemed to be proper and valid service upon the lessee and shall not be questioned or challenged by him.
-4. GOVERNING LAW This lease and all questions of its interpretation shall be construed in accordance with the laws of India. In the event of any dispute in relation to the this lease and in respect of all matters touching the relationship of the lessee and the State Government, suits of petitions shall be filed in civil courts at name of the city) and it is hereby expressly agreed that neither party shall file a suit or appeal or bring any actions at any place other than the courts named above. In witness whereof there presents have been executed at the name of place on date.
-SCHEDULE E
-FORMAT OF APPLICATION FOR REVISION OR PASSING OF ORDER See rule 24(1) To Address I/We submit the following application for revision / passing of an order which has not been passed within the required time period. S. No. Details of Item Particulars
-1. Name of applicant (In case of a firm or other association of individuals, provide names of each person constituting the firm or the association of individuals, as the case may be.)
-2. Address of the Applicant (In case of a firm or other association of individuals, provide addresses of each person constituting the firm or the association of individuals, as the case may be.)
-3. Status of the applicant • Individual • Firm • Other association of individuals • Company Purpose of the application
-4. (Review of an order passed / Request for passing of an order where such an order has not been passed within the time period specified)
-5. In case of review of an order, date of communication of the order to the applicant; or In case of request for passing of an order, the date on which the time period for passing such order expired.
-6. Application fee payable
-7. Name of bank, demand draft or challan number with date, through which application fee has been paid.
-8. Mineral or minerals for which the application is filed
-9. Details of area with respect to which the application in filed
-10. Whether the application is filed within the specified time period. Yes/No
-11. If not, the reasons for not presenting it within the specified limit and seeking condonation of delay.
-12. Name and complete address of the party/parties impleaded
-13. Number of copies of petition attached (Petition is to be submitted in triplicate if no party is impleaded. Besides these, for each party impleaded one additional copy is to be enclosed)
-14. Grounds of revision I/We do hereby declare that the particulars furnished above are correct and am/are ready to furnish any other details, as may be required by you. Yours faithfully, Place: Date: Signature of the applicant Instructions to applicants.-(a)The application must be signed by a duly authorized representative of the applicant, in case the applicant is a company. In case the applicant is an individual, the applicant must personally sign the application. In case of a firm or association of individuals, all the persons constituting the firm or association of individuals shall sign the application.
-(b) The corporate authorisation of the authorised signatory of the applicant (which is a company) must be enclosed with the application. Any change in such corporate authorisation must be immediately intimated to the State Government.
-SCHEDULE F
-NOTICE OF CHANGE IN PARTICULARS See rule 28 To
-1. Department of Atomic Energy, Anushakti Bhawan, Mumbai
-2. State Government Concerned
-IMPORTANT Notice in this Form shall be sent so as to reach concerned authorities within sixty days of the date of change in name and address
-1. (i) Name(s) of the mineral (s) worked
-(ii) Name(s) of other minerals if any, for which lease has been granted:
-2. (i) Name of the mine
-(ii) Change in the name of mines, if any: (Indicate old name and reason of change)
-3. (i) Name and address of the lessee/owner:
-(ii) Change in Name and address of the lessee/owner (Indicate old name and reason of change)
-4. Particulars of the Mining Lease:
-(i) Date of execution:
-(ii) Period: ____________ Years, from _____________ to_______________
-(iii) Areas under lease:_________________ hectares/acres
-5. Location of the Mining Lease:
-(i) Village_____________Distt.______________Taluka/Tahsil_______________
-(ii) Post Office _________ Police Station __________ Distt._______________
-(iii) Nearest railway station ______________ Distance ____________________
-(iv) Nearest Rest House/Dak Bungalow _________________________
-6. Particulars of Agent: Name and address:
-7. Particulars of the Manager of the mine: Name and address
-8. Particulars of Mining Engineer employed in the mines:
-(i) Name and address:
-(ii) Qualification:
-(iii) Date of appointment:
-(iv) Status of employment: Whole time Part time
-9. Letter No. and date through which the mining plan was approved by the Atomic Minerals for Directorate for Exploration and Research No. of Approval Letter and date of Approval:
-10. Any other specific information Place: Signature: Date: Name in full: Designation: Owner/Agent/ Manager/ Mining Engineer (Strike out the items which are not applicable)
-SCHEDULE G
-REGISTER OF MINING LEASES See rule 32 S. No. Details of Item Particulars
-1. Serial No.
-2. Name of applicant (In case of a firm or other association of individuals, provide names of each person constituting the firm or the association of individuals, as the case may be.)
-3. Address of the applicant (In case of a firm or other association of individuals, provide addresses of each person constituting the firm or the association of individuals, as the case may be.)
-4. Status of the applicant • Individual • Firm • Other association of individuals • Company
-5. Date of application
-6. Date on which application was received by Receiving Officer
-7. Number and date of grant of lease
-8. Date of execution of mining lease
-9. Details of area District Village Taluka Khasra No. Geo co-ordinates of the area as per Differential Geographical Positioning System. Survey of India Toposheet number
-10. Mineral (s) for which the mining lease has been granted
-11. Mineral or minerals added to the mining lease with date
-12. Extent of the area for which mining lease has been granted (Ha)
-13. Period for which granted
-14. Date and period of renewal
-15. Date of change together with details of change that take place in name, or other particulars of the holder of mining lease.
-16. Date from which the area is available for re-grant
-17. Remarks, if any
-18. Signature of the officer. No. 1/16/2015-M.VI R. SRIDHARAN, Addl. Secy.
 

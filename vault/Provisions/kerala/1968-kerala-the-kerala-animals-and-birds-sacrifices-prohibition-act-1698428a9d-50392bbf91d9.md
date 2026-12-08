@@ -46,7 +46,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 8. Repeal.—The Madras Animals and Birds Sacrifices Prohibition Act, 1950 (XXXII of 1950), as in force in the Malabar district referred to in subesection (2) of section 5 of the States Reorganisation Act, 1956 (Central Act 37 of 1956) and the Travancore-Cochin Animals and Birds Sacrifices Prohibition Act, 1953 (VII of 1953), are hereby repealed. Mare ae wee Ge ! 3/3—6a
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
-

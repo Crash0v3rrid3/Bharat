@@ -83,6 +83,9 @@ Provided further that an educational agency aggrieved by the decision of the com
 ## Provision 12
 
 12. Private colleges to furnish returns etc.–– Every private college shall within such time as may be fixed by the competent authority furnish such returns, statistics and any other information as the competent authority may from time to time require.
+
+## Provision 13
+
 13. Maintenance of accounts in aided colleges. - (1) The Government shall prescribe the manner in which the accounts of aided colleges shall be maintained.
 (2) Violation of sub-section (1) by an aided college shall render it liable to suspension of grant-in-aid facility.
 

@@ -40,10 +40,6 @@ Explanation.—For the purposes of this sub-section, the expression “Governmen
 
 2A. Appeal to National Green Tribunal.—Any person aggrieved, by an order or decision of the State Government or other authority made under section 2, on or after the commencement of the National Green Tribunal Act, 2010, may file an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010, in accordance with the provisions of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
-
 ## Provision 3
 
 3. Constitution of Advisory Committee.—The Central Government may constitute a Committee consisting of such number of persons as it may deem fit to advise that Government with regard to—

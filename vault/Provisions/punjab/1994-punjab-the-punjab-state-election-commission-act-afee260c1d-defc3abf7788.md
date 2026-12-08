@@ -11,6 +11,121 @@ Original: [[Statutes/punjab/1994-punjab-the-punjab-state-election-commission-act
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-- (1) This Act may be called the Punjab State Election Commission Act,1994.
+(2) It shall come into force at once.
+CHAPTER I
+PRELIMINARY
+
+## Provision 2
+
+2. Definitions.-- In this Act unless the context otherwise requires -
+(a) “candidate" means a person who has been nominated as a candidate for any election;
+(b) “constituency” means an area of a Panchayat or a Municipality delimited as a constituency for the purpose of elections to these bodies;
+(c) "costs” means all costs, charges and expenses of, or incidental to the proceedings in an election petition;
+(d) “disqualified”means disqualified for being chosen as a member of a panchayat or a Municipality;
+(e) "District Planning Committee" means the committee constituted under Article 243 ZD of the Constitution of India;
+(f) “Election Commission" means the Election Commission constituted under section 3;
+(g) "Election Commissione”' means the Election Commissioner appointed under section 4;
+(h) "elector" in relation to a constituency means a person whose name is entered in the electoral roll of that constituency for the time being in force and who is not subject to any of the disqualifications specified in sectioni 1;
+(i) "electoral right" means the right of a person to stand or not to stand as, or to withdraw or not to withdraw from being, a candidate or to vote or refrain from voting at an election;
+(j) “Financial Commissioner” shall mean the Financial Commissioner appointed as such under the Punjab Land Revenue Act, 1687;
+(k) “Governor” means the Governor of the State of Punjab; (I) “High Court” means the High Court of the State of Punjab and Haryana;
+(m) “Metropolitan Planning Committee" means the Committee constituted under Article 243 ZE of the Constitution of India;
+(n) “Municipality" means an institution of self-government constituted under Article 243 Q of the Constitution of India;
+(o) "Panchayat' means an institution of self-government constituted under Article 243 9 of the Constitution of India;
+(p) "prescribed" means prescribed by rules made under this Act;
+(q) "prescribed authority" means the authority prescribed as such under the rules made under this Act;
+(r) "qualifying date" in, relation to the preparation or revision of every electoral roll means the First day of January of the year in which it is so prepared or revised;
+(s) “returned candidate” means a candidate whose name has been published under Section 70 as duly elected;
+(t) “section" means a section of this Act;
+(u) “State” means the State of Punjab;
+(v) “State Government” means the Government of the State of Punjab;
+(w) “sign" in relation to a person who is unable to write his name means an authentic sign in such manner, as may be prescribed;
+(x) 'Ward Committee" means a Committee constituted under Article 243 S of the Constitution of India.
+CHAPTER II
+STATE ELECTION COMMISSION
+
+## Provision 3
+
+3. Election to Panchayats and Municipalities.-- (I) The State Government shall by notification in the Official Gazette establish a State Election Commission (hereinafter referred to as the Election Commission) for the superintendence, direction and control of the preparation of the electoral roll for, and the conduct of all elections to Panchayats and Municipalities.
+(2) The Election Commission established under sub-section (I), shall consist of a State Election Commissioner (hereinafter called the Election Commissioner) to be appointed by the Governor,
+(3) The State Government may by notification in the Official Gazette, also entrust to the Election Commission for the conduct of elections to any other body or nodies to be constituted under the Constitution of India or under any other law for the time being in force.
+
+## Provision 4
+
+4. Qualification for appointment as Election Commissioner.-- (1) The Governor shall, by notification in the Official Gazette, appoint -
+(i) An officer of the State Government not below the age of fifty-five years and of the rank of Financial Commissioner, or the Principal Secretary to the State Government having service as such for a minimum period of two years; or
+(ii) a serving or retired Judge of the High Court as Election Commissioner:
+Provided that no officer, who has attained such age of superannuation, as may from time to time be fixed by the State Government, shall be appointed as Election Commissioner
+(2) On ceasing to hold office of Election Commissioner, he snail be ineligible for any further appointment under the State Government.
+CHAPTER III
+CONDITIONS OF SERVICE OF THE ELECTION 5 Salary—There shall be paid to the Election Commissioner a salary which is equal to the salary of a Judge of a High Court:
+Provided that if a person who immediately before the date of assuming office as the Election Commissioner, was in receipt of, or, being eligible so to do, had opted to draw, a pension (other than a disability or wound pension) in respect of any previous service under the Government of India or under the Government of a State, his salary in respect of service as the Election Commissioner shall be reduced -
+(a) by the amount of that pension
+(b) by the amount of the commuted value in respect of previous service if any that he had, before assuming office received, in lieu of a portion of the pension due to him.
+
+## Provision 6
+
+6. Term of Office.-- (I) The Election Commissioner shall hold office for a term of five years from the date he assumes his office:
+Provided that where the Election Commissioner attains the age of 'sixty-five years) before the expiry of the said term of five years, he shall vacate his office on the date on which he attains the said age:
+Provided further that the Election Commissioner may, at anytime, by writing under his hand, addressed to the Governor, resign his office.
+(2) The Election Commissioner shall not be removed from his office except in like manner and on the like grounds as a Judge of a High Court.
+
+## Provision 7
+
+7. Leave.-- (1) A person, who immediately before the date of assuming office as the Election Commissioner, was in the service of the State Government, may be granted during his tenure of office as the Election Commissioner, leave in accordance with the rules for the time being applicable to the services to which he belonged before such date and he shall be entitled to carry forward the amount of leave standing at his credit on such date, notwithstanding anything contained in Section 8.
+(2) The power to grant or refuse leave to the Election Commissioner and to revoke or curtail leave granted to him shall vest with the Governor.
+
+## Provision 8
+
+8. Pension payable to the Election Commissioner.-- (1) A person who, immediately before the date of assuming office as the Election Commissioner was in the service of the State Government, shall be deemed to have retired from that service on the date on which he assumes office as the Election Commissioner and his service as Election Commissioner shall be reckoned as continuing service counting for pension in the service to which he belonged.
+(2) Where the Election Commissioner demits office, whether in the manner specified in sub-section (3) or by resignation, he shall on such demission be entitled to,-
+(a) a pension which is equal to the pension payable to a Judge of a High Court in accordance with the provisions of Part III of the First Schedule to the High Court Judges (Conditions of Service) Act! 1954; (Central Act XXVIII of 1954);
+(b) such pension (including commutation of pension), family pension and gratuity, as are admissible to a Judge of the High Court under the said Act! and the rules made there under.
+(3) Except where the Election Commissioner demits office by resignation, he shall be deemed for the purposes of this Act, to have demitted his office, if, -
+(a) he has completed the term of office specified in section 6; or
+(b) he has attained the age of sixty-two years; or
+(c) his demission from office is medically certified to be necessitated by ill-health
+
+## Provision 9
+
+9. Right to subscribe to Genera; Provident Fund.-- The Election Commissioner shall be entitled to subscribe to the General Provident Fund of the Stat? of Punjab.
+
+## Provision 10
+
+10. Other conditions of service.-- Save as otherwise provided in this Act, the conditions of service relating to travelling allowances, rent-free accommodation and exemption from payment of income lax on the value of such rent free accommodation, conveyance facility, sumptuary allowances, medical facility and sun other conditions of service, as are, for the time being, applicable to a Judge of High Court under Chapter IV of the High Court Judges (Conditions of Service) Act 1954! (Central Act XXVIII of 1954) and the rules made thereunder, shall so far as may be, apply to the Election Commissioner.
+CHAPTER IV
+DISQALIFICATIONS
+
+## Provision 11
+
+11. Disqualifications for membership of a Panchayat or a Municipality.-- A person shall be disqualified for being chosen as, and for being a member of a Panchayat or a Municipality, -
+(a) if he is not a citizen of India, or has voluntarily acquired the citizenship of a foreign State, or is under any acknowledgement of allegiance or adherence to a foreign State; or
+(b) if he is of unsound mind and stands so declared by a competent court; Or
+(c) if he is an undischarged insolvent; or
+(d) if he has in proceedings for questioning the validity or regularity of an election, been found guilty of any corrupt practice; or
+(e) if he has been found guilty of any offence punishable under Section 153A or section 171E or section 171F or section 376cr section 373A or section 376B or section 376C or section 376D or section 498A Or section 505 of the Indian Penal Code, 1960 or any offence punishable under Chapter XIII of this Act unless a period of six years has elapsed since the date of such conviction; or
+(f) if he holds an office of profit under a Panchayat or a Municipality; or
+(g) if he holds an office of profit under the Government of India or any State Government: or
+(h) if he is interested in any subsisting contract made with, or any work being done for! that Panchayat or Municipality except as a shareholder (other than a Director) in an incorporated company or as a member of a co-operative society; or (I) if he is retained or employed in any professional capacity either personally or in the name of a firm in which he is a partner, or with which he is engaged in a professional capacity, in connection with any cause or proceeding in which the Panchayat or the Municipality is interested or concerned; or
+(j) if he, having held any office under the State Government or any Panchayat or any Municipality or any other State level authority or any Government company or any corporate body owned or controlled by the State Government or Government of India, has been dismissed from service unless a period of four years has elapsed since his dismissal; or
+(k) if he is so disqualified by or under any law for the time being in force for the purposes of elections to the Legislature of Punjab State:
+Provided that no person shall be disqualified on the ground that he is less than twenty five years of age, if he has attained the age of twenty one years; or
+(l) if he has been convicted of any offence involving moral turpitude or an offence implying of any defect in the character of a member as defined in clause (zg) of section 2 of the Punjab Panchayati Raj Act, 1994 (Punjab Act No. 9 of 1994) or a member of the Municipality unless a period of five years has elapsed since his conviction; or
+(m) if he is registered as a habitual offender under the Punjab Habitual Offenders (Control and Reform) Act, 1952 (Punjab Act No. 12 of 1952), or any other law for the time being in force; or
+(n) if he has been convicted of an offence under the Protection of Civil Rights Act, 1955 (Central Act No 22 of 1955), within a period of five years immediately preceding the last date of the filing of the nomination papers: or
+(o) if he is a whole-time salaried employee of any local authority, Statutory Corporation or Board or a Co-operative Society registered under the Punjab Cc-operative Societies Act, 1961 (Punjab Act No ) of 1961) or of the State Government or the Central Government: or
+(p) if he has been notified as disqualified for appointment as public servant except on medical grounds; or
+(q) if he has not paid the arrears of tax imposed by the Panchayat or the Municipality, as the case may be; or
+(r) if he is in un-authorized occupation of property belonging to any local authority; or
+(s) if he is a member of either House of the Parliament or of the Legislature of Punjab State:
+Provided that a member of either House of the Parliament or the Legislature of Punjab State may be elected as a member as defined in clause (zg) of section 2 of the Punjab Panchayati Raj Act, 1994 (Punjab Act 14o.9 of 1994) or as a member of the Municipality, if, alongwith his nomination paper, he gives undertaking to the effect that he shall resign the membership of either House of the Parliament or of the Legislature of Punjab State, as the case may be, and so resigns before taking the oath or making affirmation for taking over the office as such member,or
+(t) if he refuses to act, or becomes, in the opinion of the State Government, incapable of acting, or has been declared a bankrupt or an insolvent or has been convicted of any such offence or subjected by a criminal court to any such order as implies, in the opinion of the State Government, a defect of character which unfits him to be a member of the Panchayat or the Municipality; or
+(u) if he has been declared, by notification, to be disqualified for employment in, or has been dismissed from, the public service and the reason for the disqualification or dismissal is such as implies in the opinion of the State Government a defect of character which unfits him to be a member of the Panchayat or the Municipality; or
+(v) if being a legal practitioner, he acts or appears in any legal proceeding on behalf of any person against the Panchayat or the Municipality, or on behalf of or against the State Government, where in the opinion of the State Government, such action or appearance is contrary to the interest of the Panchayat or the Municipality.
+
 ## Provision 12
 
 12. State Government to decide disputes regarding disqualification.—
@@ -19,20 +134,41 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER V
 ADMINISTRATIVE MACHINERY
 FOR THE CODUCT OF ELECTIONS
+
+## Provision 13
+
 13. Appointment of Deputy Election Commissioner and Secretary to Election Commission.-- (I) The State Government may appoint one or more than one Deputy Election Commissioners to assist the Election Commissioner in the discharge of his duties under this Act and the rules made thereunder and may also appoint Secretary to the Election Commission.
 (2) The term of appointment and other conditions of service of the Deputy Election Commissioner and the Secretary to the Election Commission appointed under sub-section (I), shall be such, as may be prescribed.
 (3) The functions of the Election Commissioner under the Constitution and this Act and the rules made there under, may, subject to such general or special directions, if any, as may be given by the Election Commission in this behalf, be performed also by the Deputy Election Commissioner, or by the Secretary to the Election Commission.
+
+## Provision 14
+
 14. District Electoral Officer.-- (1) There shall be for each district! a District Electoral Officer who shall be such officer of the State Government as the Election Commissioner may, in consultation with the State Government, designate or nominate in this behalf
 (2) Subject to the superintendence, direction and control of the Election Commission, the District Electoral Officer shall supervise the preparation, revision and correction of all electoral rolls in the district.
 (3) The District Electoral Officer shall also perform such other functions, as may be entrusted to him by the Election Commission.
+
+## Provision 15
+
 15. Electoral Registration Officer.-- (1) The electoral rolls for each Panchayat or Municipality shall be prepared and revised by an Electoral Registration Officer who shall be such Officer of the State Government or of a local authority, as the Election Commission may, in consultation with the Government, designate or nominate in this behalf
 (2) An Electoral Registration Officer may subject to any restriction, as may be prescribed, employ such persons as he thinks fit for the preparation and revision of the electoral rolls for the Panchayats or the Municipalities.
+
+## Provision 16
+
 16. Returning Officer.-- (1) For every constituency! for every election to fill a seat or seats in a Panchayat or a Municipality, the Election Commission shall, in consultation with the State Government, designate or nominate an officer of the State Government or of a local authority as a Returning Officer or one or more Assistant Returning Officers'
 Provided that the Election Commission may designate or nominate the same person to be the Returning Officer or Assistant Returning Officer for more than one constituency
 (2) Every Assistant Returning Officer shall, subject to the control of the Returning Officer, be competent to perform all or any of the functions of the Returning Officer.
 Provided that no Assistant Returning Officer shall perform any of the functions of the Returning Officer which relate to the scrutiny of nominations, unless the Returning Officer is unavoidably prevented from performing such functions and it is necessary in the public interest to perform such functions.
+
+## Provision 17
+
 17. Returning Officer to include Assistant Returning Officers.-- Reference in this Ac-to the Returning Officer shall, unless the context otherwise requires, be deemed to include an Assistant Returning Officer performing any function, which he is authorised to perform under section 16.
+
+## Provision 18
+
 18. General duty of the Returning Officers.-- It shall be the general duty of the Returning Officer at any election to do all such acts and things, as may be necessary for effectually conducting the ejection in the manner provided under this Act and the rules or orders made there under.
+
+## Provision 19
+
 19. Provision for polling stations for constituencies.-- The District Electoral Officer shall, with the previous approval of the Election Commission, provide a sufficient number of polling stations for every constituency, the whole or greater part of which lies within his jurisdiction, and shall publish in such manner as the Election Commission may direct, a list showing the polling stations so provided and the polling areas or groups of voters for which they have respectively been provided.
 
 ## Provision 20
@@ -44,6 +180,9 @@ Provided further that nothing in this sub-section shall prevent the District Ele
 (3) If the Presiding Officer, owing to illness or other unavoidable cause, absents himself from the polling station, his functions shall be performed by such Polling Officer, as has been authorised by the District Electoral Officer to perform such functions during such absence.
 (4) Reference in this Act to the Presiding Officer shall, unless the context otherwise requires, be deemed to include any person performing any function which he is authorised to perform under sub-section (2) or sub-section (3), as the case may be. -
 21. Duties of Presiding Officer,-- It shall be the general duty of the Presiding Officer at a polling station to keep order there at and to see that the poll is fairly taken.
+
+## Provision 22
+
 22. Duties of a Polling Officer.-- It shall be the duty of the Polling Officer at the polling station to assist the Presiding Officer for such station in the performance of his functions.
 23. District Electoral Officer, Electoral Registration Officer, Returning Officer, Assistant Returning Officer, Presiding Officer and Polling Officer deemed to be on deputation to the Election Commission,-- District Electoral Officer, Electoral Registration Officer, Returning Officer, Assistant Returning Officer, Presiding Officer, Polling Officer and any other officer, appointed under this Chapter, and any Police Officer designated as such for the time being by the State Government, for the conduct of any election shall be deemed to be on deputation to the Election Commission for the period commencing on and from the date of the notification calling for such election and ending with the date of declaration of the results of such election and accordingly, such officer shall, during that period, be subject to the control, superintendence and discipline of the Election Commission.
 CHAPTER VI
@@ -52,6 +191,9 @@ ELECTORAL ROLLS FOR CONSTITUENCIES
 ## Provision 24
 
 24. Electoral Rolls for every constituency— For every Panchayat and Municipality there shall be an electoral roll which shall be prepared in accordance with the provisions of this Act, under the superintendence, direction and control of the Election Commission.
+
+## Provision 25
+
 25. Disqualification for registration in an electoral roll.-- A person shall be disqualified for registration in an electoral roll, if he-
 (a) is not a citizen of India; or
 (b) is of unsound mind, and stand so declared by a competent court; or
@@ -63,14 +205,23 @@ ELECTORAL ROLLS FOR CONSTITUENCIES
 (iv) the Terrorist and Disruptive Activities (Prevention) Act, 1987; or (v ) the Religious Institutions (Prevention of Misuse) Act, 1988; or
 (vi) any law providing for the prevention of profiteering and hoarding; or
 (vii) any law relating to the adulteration of food or drugs.
+
+## Provision 26
+
 26. No person to be registered in more than one constituency. - No person shall be entitled to be registered in the electoral roll for more than one constituency
 
 ## Provision 27
 
 27. No person to be registered more than once in any constituency.— No person shall be entitled to be registered in the electoral roll for any constituency more than once.
+
+## Provision 28
+
 28. Conditions of registration. - Subject to the foregoing provisions of this Chapter, every person who, -
 (a) is not less than eighteen years of age on the qualifying date; and
 (b) is ordinarily resident in a constituency; shall be entitled to be registered in the electoral roll for that constituency.
+
+## Provision 29
+
 29. Meaning of ordinarily resident.-- (1) For the purposes of this section a person shall not be deemed to be ordinarily resident in a constituency on the ground only that he owns or is in possession of, a dwelling house in that constituency.
 (2) A person absenting himself temporarily from his place of ordinary residence shall not by reason thereof cease to be ordinarily resident therefrom.
 (3) A member of Parliament or of the State Legislature shall not during the term of his office cease to be ordinarily resident in his constituency by reason of his absence from that constituency in connection with duties as such member.
@@ -86,6 +237,9 @@ ELECTORAL ROLLS FOR CONSTITUENCIES
 (b) being a member of a force to which the provisions of the Army Act, 1950 (Central Act 46 of 1950) have been made applicable whether with or without modifications; or
 (c) being a member of an Armed Police of the State, who is serving outside the State; or
 (d) on being a person who is employed under the State Government, on a post outside India.
+
+## Provision 30
+
 30. Preparation and revision of electoral rolls.-- (1) The electoral roll for each constituency shall be prepared in the prescribed manner by reference to the qualifying dale and shall come into force immediately upon its final publication in accordance with the rules made under this Act.
 (2) The electoral roll for each constituency,--
 (a) shall unless otherwise directed by the Election Commission for reasons to be recorded in writing, be revised in the prescribed manner by reference to the qualifying date--(I) before each general election to a Panchayat or a Municipality; and
@@ -102,22 +256,43 @@ Provided that subject to the provisions of this Act, the electoral roll for the 
 (b) should be transposed to another place in the roll on the ground that the person concerned has changed his place of ordinary residence within the constituency; or
 (c) should be deleted on the ground that the person concerned is dead or has ceased to be ordinarily resident in the constituency or is otherwise not entitled to be registered in that roll. the Electoral Registration Officer, shall, subject to such general or special directions, if any, as may be given by the Election Commission in this behalf, amend, transpose or delete the entry:
 Provided that before taking any action on a ground specified under clause (a) or clause (b) or under clause to), except in the case of death of a person, the Electoral Registration Officer shall give the person concerned a reasonable opportunity of being heard in respect of the action proposed to be taken in relation to him.
+
+## Provision 32
+
 32. Inclusion of names in electoral rolls.-- (I) Any person whose name is not included in the electoral roll of a constituency, may apply to the Electoral Registration Officer for the inclusion of his name in that roll.
 (2) The Electoral Registration Officer shall, if satisfied that the applicant is entitled to be registered in the electoral roll, direct his name to be included therein:
 Provided that if the applicant is registered in the electoral roll of any other constituency, the Electoral Registration Officer of that constituency shall inform the Electoral Registration Officer of the constituency in which the applicant should have actually been registered and that officer shall, on receipt of the information, strike off the applicant's name from that roll.
 (3) No amendment, transposition or deletion of any entry shall be made under section 30 and no direction for the inclusion of a name in the electoral roll of a constituency shall be given under this section, after the last date for making nominations for an election in that constituency and before the completion of that election.
+
+## Provision 33
+
 33. Appeals.-- An appeal against the order of the Electoral Registration Officer made under section 31 or section 32 shall lie to the Election Commission in such manner and within such time, as may be prescribed in this behalf.
+
+## Provision 34
+
 34. Fee for applications and appeals.-- Every application under section 31 or section 32 and every appeal under section 33 shall be accompanied by the prescribed fee which shall, in no case, be refunded.
 CHAPTER VII
 CONDUCT OF ELECTIONS
+
+## Provision 35
+
 35. Appointment of dates for nominations, etc.-- As soon as the notification calling upon a constituency to elect a member or members is issued, the Election Commission shall, by notification in the Official Gazette, appoint --
 (a) the last date for making nominations, which shall be the 'Third day after the date of publication of the first mentioned notification, or, if that day is a public holiday, the next succeeding day which is not a public holiday;
 (b) the date for the scrutiny of nominations, which shall be the day immediately following the last date for making nominations or, if that day is a public holiday, the next succeeding day which is not a public holiday;
 (c) the last date for the withdrawal of candidatures, which shall be the 1(First day) after the date for the scrutiny of nominations or, if that day is a public holiday, the next succeeding day which is not a public holiday;
 (d) the date or dates on which a poll shall, if necessary, be taken, which or the first of which shall be a date not earlier than the 'Seventh day but not later than the Tenth day after the last date for the withdrawal of the candidatures; and
 (e) the date before which the election shall be completed.
+
+## Provision 36
+
 36. Public notice of election.-- On the issue of a notification under section 35 the Returning Officer shall give public notice of the intended election in such form and manner, as may be prescribed, inviting nominations of candidates for such election and specifying the place at which the nomination papers are to be delivered.
+
+## Provision 37
+
 37. Nomination of candidates for election.-- Any person maybe nominated as a candidate for election to fill a seat if he is qualified to be chosen to fill that seat under the provisions of this Act.
+
+## Provision 38
+
 38. Presentation of nomination paper and requirements for a valid nomination.-- (1) On or before the date appointed under clause (a) of section 35, each candidate shall, either in person or by his proposer, between the hours of eleven O'clock in the forenoon and three O'clock in the afternoon deliver to the Returning Officer at the place specified in this behalf in the notice issued under Section 36, a nomination paper completed in the prescribed form and signed by the candidate and by an elector of the constituency as proposer:
 Provided that no nomination paper shall be delivered to the Returning Officer on a day which is a public holiday.
 (2) In a constituency where any seat is reserved, a candidate shall not be deemed to be qualified to be chosen to fill that seat unless his nomination paper contains a declaration by him specifying the particular caste of which he is a member and the area in relation to which that caste is a Schedule Caste of the State.
@@ -126,10 +301,19 @@ Provided that no nomination paper shall be delivered to the Returning Officer on
 Provided that no misnomer or inaccurate description or clerical or technical or printing error in regard to the name of the candidate or his proposer or any other person, or in regard to any place, mentioned in the electoral roll or the nomination paper and no clerical or technical or printing error in regard to the electoral rolls numbers of any such person in the electoral roll or the nomination paper, shall affect the full operation of the electoral roll or the nomination paper with respect to such person or place in any case where the descript on in regard to the name of the person or place is such as to be commonly understood; and the Returning Officer shall permit any such misnomer or inaccurate description or clerical or technical or printing error to be corrected and where necessary direct that any such misnomer, inaccurate descript on, clerical or technical or printing error in the electoral roll or in the nomination paper shall be overlooked.
 (5) Nothing in this section shall prevent any candidate from being nominated by more than one nomination paper:
 Provided that not more than four nomination papers shall be presented by or on behalf of any candidate or accepted by the Returning Officer for election in the same constituency.
+
+## Provision 39
+
 39. Deposits.-- (1) A candidate shall not be deemed to be duly nominated for electior from a constituency unless he deposits or causes to be deposited a prescribed amount for an election to a Panchayat or a Municipality:
 Provided that where a candidate has been nominated by more than one nomination papers for election in the same constituency, not more than one deposit shall be required by him under this sub-section.
 (2) Any sum required to be deposited under sub-section (1), shall not be deemed to have been deposited under that sub-section unless at the time of delivery of the nomination paper under sub-section (1) of section 38, the candidate has either deposited or caused to be deposited that sum with the Returning Officer in cash or enclosed with the nomination paper a receipt showing that the said sum has been deposited by him or on his behalf in a Government Treasury.
+
+## Provision 40
+
 40. Notice of nominations and the time and place for their scrutiny.-- The Returning Officer shall on receiving the nomination paper under sub-section (1) of section 38, inform the person or persons delivering the same of the date, time and place fixed for the scrutiny of nominations and shall enter on the nomination paper its serial number and shall sign thereon a certificate stating the date on which and the hour at which the nomination paper has been delivered to him, and shall as soon as may be, thereafter, cause to be affixed in some conspicuous place in his office, a notice of the nomination containing descriptions similar to those contained in the nomination paper, both of the candidate and of the proposer.
+
+## Provision 41
+
 41. Scrutiny of nominations.-- (1) On the date fixed for the scrutiny of nominations under section 35, the candidates, their election agents, one proposer of each candidate and one other person duly authorised in writing by each candidate, but no other person, may attend at such time and place as the Returning Officer may appoint, and the Returning Officer shall give them all reasonable facilities for examining the nomination papers of all candidates which have been delivered within the time and in the manner laid down in section 38.
 (2) The Returning Officer shall then examine the nomination papers and shall decide all objections which may be made to any nomination and may, either on such objection or on his own motion, after such summary inquiry, if any, as he thinks necessary, reject the nomination on any of the following grounds, namely:--
 (a) that on the date fixed for the scrutiny of nominations, the candidate either is not qualified or is disqualified for being chosen to fill the seat under this Act; or
@@ -139,14 +323,26 @@ Provided that where a candidate has been nominated by more than one nomination p
 (5) The Returning Officer shall endorse on each nomination paper his decision accepting or rejecting the same and, if the nomination paper is rejected, shall record in writing a brief statement of his reasons for such rejection.
 (6) For the purposes of this section, a certified copy of an entry in the electoral roll for the time being in force of the constituency shalt be conclusive evidence of the fact that the person referred to in that entry is an elector for that constituency, unless it is proved that he is subject to a disqualification specified under this Act.
 (7) Immediately after all the nomination papers have been scrutinised and decisions accepting or rejecting the same have been recorded, the Returning Officer shall prepare a list of validly nominated candidates, that is to say, candidates whose nominations have been found valid, and affix it to the notice board of his office
+
+## Provision 42
+
 42. Withdrawal of candidature.-- (1) Any candidate may withdraw his candidature by a notice in writing which shall contain such particulars, as may be prescribed and shall be subscribed by him and delivered before three O'clock in the afternoon on the day fixed under clause (c) of section 35 to the Returning Officer either by such candidate in person or by his proposer, or election agent who has been authorised in this behalf in writing by such candidate.
 (2) No person who has given a notice of withdrawal of his candidature under sub-section (I), shall be allowed to cancel the notice.
 (3) The Returning Officer shall, on being satisfied as to the genuineness of a notice of withdrawal and identity of the person delivering it under sub-section (1), cause the notice to be affixed in some conspicuous place in his office.
+
+## Provision 43
+
 43. Publication of list of contesting candidates.-- (I) Immediately after the expiry of the period within which candidatures may be withdrawn under subsection (I) of section 42. the Returning Officer shall prepare and publish in such form and manner, as may be prescribed, a list of contesting candidates, that is to say, candidates who were included in the list of validly nominated candidates and who have not withdrawn their candidatures within the said period.
 (2) The list referred to in sub-section (I) shall contain the names in alphabetical order and the addresses of the contesting candidates as given in the nomination papers together with such other particulars as may be prescribed.
 CHAPTER VIII
 AGENTS OF THE CONTESTING CANDIDATES
+
+## Provision 44
+
 44. Election agents.-- A candidate at an election may appoint in the prescribed manner any one person other than himself to be his election agent and whel any such appointment is made, notice of the appointment shall be given in the prescribed manner to the Returning Officer.
+
+## Provision 45
+
 45. Disqualification for being an election agent.-- Any person who is for the time being disqualified under the Constitution of India or under this Act for being a member of a Panchayat or a Municipality or for voting at elections, shall so long as the disqualification subsists, also be disqualified for being an election agent at any election.
 
 ## Provision 46
@@ -154,14 +350,29 @@ AGENTS OF THE CONTESTING CANDIDATES
 46. Revocation of the appointment, or death of an election agent.— (I) Any revocation of the appoinsment of an election agent, shall be signed by the candidate, and shall operate from the date on which it is lodged with the Returning Officer.
 (2) In the event of such a revocation or of the death of an election agent whether that event occurs before or during the election, the candidate may appoint in the prescribed manner another person to be his election agent and when such appointment is made, notice of the appointment shall be given in the prescribed manner to the Returning Officer.
 47. Appointment of polling agents-- A contesting candidate or his election agent may appoint in the prescribed manner such number of agents and relief agents as may be prescribed to act as polling agents of such candidate at each polling station provided under section 19.
+
+## Provision 48
+
 48. Appointment of counting agents. -- A contesting candidate or his election agent may appoint in the prescribed manner one or more persons but not exceeding such number, as may be prescribed, to be present, as his counting agent or agents at the counting of votes and when any such appointment is made, notice of the appointment shall be given in the prescribed manner to the Returning Officer,
+
+## Provision 49
+
 49. Revocation of the appointment or death, of a polling agent or counting agent.--
 (1) Any revocation of the appointment of a polling agent shall be signed by the candidate or his election agent and shall operate from the date on which it is lodged with such officer, as may be prescribed, and in the event of such a revocation or of the death of a polling agent, before the close of the poll, the candidate or his election agent, may appoint in the prescribed manner another polling agent at any time before the poll is closed and shall forthwith give notice of such appointment in the prescribed manner to such officer, as may be prescribed.
 (2) Any revocation of the appointment of a counting agent shall be signed by the candidate or his election agent and shall operate from the date on which it is lodged with the Returning Officer, and in the event of such a revocation or of the death of a counting agent, before the commencement of the counting of votes, the candidate or his election agent may appoint in the prescribed manner another counting agent at any time before the counting of votes is commenced and shall forthwith give notice of such appointment in the prescribed manner to the Returning Officer,
+
+## Provision 50
+
 50. Functions of polling agents and counting agents.-- (1) A polling agent may perform such functions in connection with the poll, as are authorised by or under this Act, to be performed by a polling agent.
 (2) A counting agent may perform such functions in connection with the counting of votes as are authorised by or under this Act, to be performed by a counting agent.
+
+## Provision 51
+
 51. Attendance of a contesting candidate or his election agent at polling stations, and performance by him of the functions of a polling agent or counting agent.-- (1) At every election where a poll is taken, each contesting candidate at such election and his election agent shall have a right to be present at any polling station provided under section 19 for the taking of the poll.
 (2) A contesting candidate or his election agent may himself do any act or thing which any polling agent or the counting agent of such contesting candidate. if appointed, would have been authorised by or under this act to do! or may assist any polling agent or the counting agent of such contesting candidate in doing any such actor thing.
+
+## Provision 52
+
 52. Non-attendance of polling or counting agents.-- Where any actor thing is required or authorised by or under this Act to be done in the presence of the polling or counting agents, the non-attendance of any such agent or agents at the time and place appointed for the purpose, shall not, if the act or thing is otherwise duly done, invalidate the actor thing done.
 CHAPTER IX
 GENERAL PROCEDURE AT ELECTIONS
@@ -171,20 +382,35 @@ GENERAL PROCEDURE AT ELECTIONS
 53. Death of candidates before poll— If a candidate whose nomination has been fould valid on scrutiny under section 41 and who has not withdrawn his candidature under section 42 dies and a report of his death is received before the publication of the list of contesting candidates under section 43, or if a contesting candidate dies and a report of his death is received before the commencement of the poll, the Returning Officer shall, upon being satisfied of the fact of the death of the candidate, countermand the poll and report the fact to the Election Commission and also to the prescribed authority and all proceedings with reference to the ejection, shall be commenced afresh in all respect as if for a new election:
 Provided that no further nomination shall be necessary in the case of a person who was a contesting candidate at the time of the countermanding of the poll:
 Provided further that no person who has given a notice of withdrawal of his candidature under sub-section (1) of section 42 before the countermanding of the poll, shall be in-eligible for being nominated as a candidate for the election after such countermanding.
+
+## Provision 54
+
 54. Procedure in contested and uncontested elections.-- (1) If the number of contesting candidates is more than the number of seats to be filled, a poll shall be taken.
 (2) If the number of such candidates is equal to the number of seats to be filled, the Returning Officer shall forthwith declare all such candidates to be duly elected to fill those seats.
 (3) If the number of such candidates is less than the number of seats to be filled, the Returning Officer shall forthwith declare all such candidates to be elected and the Election Commission shall, by notification in the Official Gazette, call upon the constituency or the elected members, to elect a person or persons to fill the remaining seat or seats, as the case may be:
 Provided that where the constituency or the elected members having already been called upon under this sub-section, has or have failed to elect a person or the requisite number of persons, as the case may be, to fill the vacancy or vacancies, the Election Commission shall not be bound to call again upon the constituency, or such members to elect a person or persons until it is satisfied that if called upon again, there will be no such failure on the part of the constituency of such members
+
+## Provision 55
+
 55. Eligibility of members of Scheduled Castes to hold seats not reserved for those castes.-- For the avoidance of doubt, it is hereby declared that a member of the Scheduled Castes shall not be disqualified to hold a seat not reserved for members of those castes, if he is otherwise qualified to hold such seat under the Constitution of India and this Act.
 56. Casual vacancies in the Panchayats and Municipalities-- (1) When the seat of a member elected to the Panchayat or Municipality becomes vacant or is declared vacant or his election to the Panchayat or Municipality as the case may be, is declared void, the Election Commission shall subject to the provisions of sub-section (2), by a notification in the Official Gazette, call upon the concerned Panchayat or Municipality to elect a person for the purpose of filling the vacancy so caused before such date as may be specified in the notification, and the provisions of this Act and of the rules and orders made there under shall apply, as far as may be, in relation to the election of a member to fill such vacancy.
 (2) If the vacancy so caused be a vacancy in a seat reserved in any such constituency for the Scheduled Castes, Backward Classes or the Women, as the case may be, the notification issued under sub-section (I), shall specify that the person to fill that vacancy shall belong to the category of persons to which the vacancy relates.
 CHAPTER X
 THE POLL
+
+## Provision 57
+
 57. Fixing time for poll.-- The Election Commission shall fix the hours during which the poll will be taken; and the hours so fixed shall be published in such manner, as may be prescribed:
 Provided that the total period allotted on any one day for polling at an election, shall not be less than eight hours.
+
+## Provision 58
+
 58. Adjournment of poll in emergencies.-- (1) If at any election, the proceedings at any polling station provided under section 19 are interrupted or obstructed by any riot or violence, or if at an election it is not possible to take the poll at any polling station on account of any natural calamity or any other sufficient cause, the concerned Presiding Officer or the Returning Officer, as the case may be, shall announce an adjournment of the poll to a date to be notified la:er by the Election Commission and where the poll is so adjourned by a Presiding Officer, he shall forthwith inform the concerned Returning officer.
 (2) Whenever a poll is adjourned under sub-section (I), the Returning Officer shall immediately report the circumstances to the prescribed authority and the Election Commission and the Returning Officer shall, as soon as may be, with the previous approval of the Election Commission, appoint the day on which the poll shall be taken, and fix the polling station or place at which and the hours during which, the poll shall be taken and shall not count the votes cast at suoh election until such adjourned poll As completed.
 (3) In every such case as aforesaid, the Returning Officer shall notify in such mariner, as the Election Commission may direct, the date, place and hours of polling fixed under subsection (2)
+
+## Provision 59
+
 59. Fresh poll in the case of destructions etc. of ballot boxes.--(1) If at any election,-
 (a) any ballot box used at a polling station or at a place fixed for the poll is unlawfully taken out of the custody of the Presiding Officer or the Returning Officer, or is accidentally or intentionally destroyed or lost, or is damaged or tampered with, to such an extent, that the result of the poll at that polling station, or place cannot be ascertained; or
 (b) any voting machine develops a mechanical failure during the recording of votes; or
@@ -193,6 +419,9 @@ Provided that the total period allotted on any one day for polling at an electio
 (a) declare the poll at that polling station or place to be void and shall appoint a day, and fix the hours, for taking a fresh poll at that polling station or place and notify the day so appointed and the hours so fixed in such manner, as it may deem fit; or
 (b) if satisfied that the result of a fresh poll at that polling station or place will not in any way affect the result of the election or that the mechanical failure of the voting machine or the error or irregularity in procedure is not material; issue such direction to the Returning Officer, as it may deem proper for the further conduct and completion of the election.
 (3) The provisions of the Act and the rules or orders made there under shall apply to every such fresh poll as they apply to the original poll,
+
+## Provision 60
+
 60. Adjournment of poll or countermanding of election on the ground of booth capturing.-- (1) If at any election--
 (a) booth capturing has taken place at a polling station or at a place fixed for the poll (hereinafter in this section referred to as a place) in such a manner that the result of the poll at that place cannot be ascertained, Of
 (b) booth capturing has taken place in any place for counting of votes in such a manner that the result of the counting at that place cannot be ascertained; the Returning Officer shall forthwith report the matter to the Ejection Commission
@@ -200,7 +429,13 @@ Provided that the total period allotted on any one day for polling at an electio
 (a) declare that the poll at that place shall be void and appoint a day, and fix the hours for taking fresh poll at that place and notify the date so appointed and hours so fixed in such manner as it may deem fit; or
 (b) if satisfied that in view of the large number of places involved in booth capturing, the result of the election is likely to be affected, or that booth capturing had affected counting of votes in such a manner as to affect the result of the ejection; countermand the election in that constituency
 Explanation.- In this section, the expression "booth capturing" shall have the same meaning as is assigned to it in section 123.
+
+## Provision 61
+
 61. Mannar of voting at elections.-- At every election where a poll is taken, votes she I be given by ballot in such manner, as may be prescribed, and no vote shall be received by proxy.
+
+## Provision 62
+
 62. special procedure for voting by certain persons.-- Without prejudice to the generality of the provisions contained in section 61, provision may be made in the rules made under this Act for enabling,-
 (a) any person to whom the provisions of sub-section (5) or sub-section 7) of section 29 of this Act apply;
 (b) any person subjected to preventive detention under any law for the:ime being in force; to give his vote by postal ballot and not in any other manner, at an election in a constituency where a poll is taken, subject to the fulfillment of such requirements as may be specified in the rules.
@@ -208,8 +443,18 @@ Explanation.- In this section, the expression "booth capturing" shall have the s
 (a) for the marking with indelible ink of the thumb or any other finger of every elector who applies for a ballot paper or papers for the purpose of voting at a polling station before delivery of such paper or papers to him;
 (b) for the production before the Presiding Officer or a Polling Officer by every such elector his identity card, if issued, before the delivery of a sallot paper or papers is made to him; and
 (c) for prohibiting the delivery of any ballot paper to any person for voting at a polling station, if such person at the time of applying for ballot paper has such a mark on his thumb or any other finger or does not produce on demand his identity card, if issued before the Presiding Officer or Polling Officer.
+
+**Citation candidates**
+
+- [[Provisions/punjab/1994-punjab-the-punjab-state-election-commission-act-afee260c1d-defc3abf7788#Provision 29]]
+
+## Provision 64
+
 64. Voting machines at elections.-- Notwithstanding anything contained in this Act Cr the rules made thereunder, the giving and recording of votes by voting mechines shall be In such a manner, as may be prescribed or as the Election Commission may, having regard to the circumstances of each case, specify.
 Explanation.- For the purposes of this section, voting machines means any mact'ine or apparatus whether operated electronically or otherwise, used for giving or recording of votes and any reference to a ballot box or ballot paper in this Ac or the rules made thereunder, shall save as otherwise provided, be construed as including a reference to such voting machine wherever such voting machine is used at any election.
+
+## Provision 65
+
 65. Right to vote. - (1) Except as otherwise provided in this Act and the rules made thereunder, every person who is, for the time being entered in the electoral roll of any constituency, shall be entitled to vote in that constituency.
 (2) No person shall vote at an election, if he is subject to any of the disqualifications referred to in section 25.
 (3) No person shall vote in more than one constituency.
@@ -218,25 +463,52 @@ Explanation.- For the purposes of this section, voting machines means any mact'i
 Provided that nothing in this sub-section shall apply to a person subjected to preventive detention under any law for the time being in force.
 CHAPTER XI
 COUNTING OF VOTES
+
+## Provision 66
+
 66. Counting of votes.-- At every election where a poll is taken, votes shall be counted by or under the supervision and direction of, the Returning Officer, and each contesting candidate, his election agent and his counting agents, shall have a right to be present at the time of counting.
+
+## Provision 67
+
 67. Destruction, loss etc. of ballot paper at the time of counting.-- (1) If at any time before the counting of votes is completed, any ballot papers used at a polling station or at a place fixed for the poll are unlawfully taken out of the custody of the Returning Officer or are accidentally or intentionally destroyed or lost or Ere damaged or tampered with, to such an extent that the result of the poll at that polling station or place cannot be ascertained, the Returning Officer shall forthwith report the matter to the Election Commission.
 (2) The Election Commission shall, after taking all material circumstances into account, either—
 (a) direct that the counting of votes shall be stopped or declare the poll at the polling station or place to be void and appoint a day and fix the hours, for taking a fresh poll at that polling station or place and notify the date so appointed and hours so fixed in such manner, as it may deem fit; or
 (b) if satisfied that the result of a fresh poll at that polling station or place will not, in any way, affect the result of the election, issue such directions to the Returning Officer, as it may, deem proper for the resumption and completion of the counting and for the further conduct and completion of the election in relation to which the votes have been counted.
 (3) The provisions of this Act and of any rules or orders made thereunder shall apply to every fresh poll ordered to be taken under clause (a) of subsection (2) as they apply to the original poll.
+
+## Provision 68
+
 68. Equality of votes.-- If, after the counting of the votes is completed, and the addition of one vote will entitle any of those candidates to be declared elected, the Returning Officer- shall forthwith decide between those candidates by lot and proceed as if the candidate on whom the lot falls had received an additional.
 69. Declaration of results-- When the counting of the votes has been completed, the Returning Officer shall, in the absence of any direction by the Election Commission to the contrary, forthwith declare the result of the election in the manner provided by this Actor the rules made there under.
+
+## Provision 70
+
 70. Report of the results.-- As soon as may be. after the result of an election has been declared under section 69, the Returning Officer shall report the result te the Election Commission.
+
+## Provision 71
+
 71. Publication of results.-- Where a general election is held for the purpose of constituting anew Panchayat or Municipality, there shall be notified by the Election Commission in the Official Gazette, as soon as may be, after the result of the elections in all the Panchayats or the Municipalities, other than those ii which the poll could not be taken for any reason on the date originally fixed under clause (d) of section 35 or for which the time for completion of the election has been extended under the provisions of section 138, have been declare I by the Returning Officer under the provisions of section 54 or, as the case may be section 69, the names of members elected for those Panchayats or Muncipalities and upon the issue of such notification, that Panchayat or Municipality, as the case may be shall be deemed to be duly constituted:
 Provided that the issue of such notification shall not be deemed--(a) to preclude-
 (i) the taking of the poll and the completion of the election in Panchayat or Municipality in which the poll could not be taken for any reason on the dale originally fixed under clause (d) of section 35; or
 (ii) the completion of the election in a Panchayat or a Municipality for which time has been extended under the provisions of section 138.
+
+## Provision 72
+
 72. Date of election of candidate.-- For the purposes of this Act, the date on wnich a candidate is declared by the Returning Officer to be elected, shall be the date of election of that candidate.
 CHAPTER XII
 ELECTION PETITIONS
+
+## Provision 73
+
 73. Setting up of Election Tribunals.-- (1) There shall be constituted by the State Government, in consultation with the Election Commission, for each district or part thereof! an Election Tribunal at the district or sub-divisional headquarters
 (2) The State Government shall, by notification in the official gazette, appoin an LAS or PCS or a Class I Officer of the State Government having adequate administrative, legal or magisterial experience, as the Presiding Officer of an Election Tribunal.
+
+## Provision 74
+
 74. Election petitions.-- No election shall be called in question except by an election petition presented in accordance with the provisions of this Chapter.
+
+## Provision 75
+
 75. Election Tribunal to try election petitions.-- (I) Only the Election Tribunal having jurisdiction shall have the power to adjudicate upon the election petitions.
 (2) The Election Tribunal in its discretion may, in the interests of justice or convenience, try an election petition wholly or partly, at a place other than its specified headquarters.
 
@@ -260,6 +532,9 @@ ELECTION PETITIONS
 Provided that where the petitioner alleges any corrupt practice, the petition shall be accompanied by an affidavit in the prescribed form in support of the allegation of such corrupt practice and the relevant particulars thereof.
 (2) Any schedule or annexure to the petition shall also be signed by the petitionr 2ed verified in the same manner as the petition.
 79. Relief that may be claimed by the petitioner-- A petitioner may, in addition tc claiming a declaration that the election of all or any of the returned candidates is void, claim further declaration that he himself or any other candidate may be declared as duly elected.
+
+## Provision 80
+
 80. Trial of election petitions.-- (1) The Election Tribunal shall dismiss an election petition which does not comply with the provisions of section 76 or section 77 or section 103.
 Explanation.-- An order of the Election Tribunal dismissing an election petition under this sub-section, shall be deemed to be an order made under clause (a) of section 87.
 (2) Where more than one election petitions are presented to the Election Tribunal in respect of the same matter, the Presiding Officer of the Election Tribunal may, in his discretion, try them separately or 'none or more groups.
@@ -274,14 +549,29 @@ Explanation-- For the purposes of this sub-section and of section 86, the trial 
 81. Procedure before the Election Tribunal.— (1) Subject to the provisions of this Act and of the rules made thereunder, every election petition shall be tried by the Election Tribunal, as nearly as may be, in accordance with the procedure contained in the Code of Civil Procedure! 1908! (Central Act 5 of 1908) to the trial of suits:
 Provided that the Election Tribunal shall have the discretion to refuse, for reasons to be recorded in writing, to examine any witness or witnesses, if it is of the opinion that the evidence of such witness or witnesses is not material for the decision of the election petition or that the party tendering such witness or witnesses is doing so on frivolous grounds or with a view to delay the proceedings of the election petition
 (2) The provisions of the Indian Evidence Act, 1872 (Central Act 1 of 1672) shall, subject to the provisions of this Act, be deemed to apply in all respects to the trial of an election petition
+
+## Provision 82
+
 82. Documentary evidence.-- Notwithstanding anything contained in any other lav to the contrary, no document Shall be inadmissible in evidence at the trial of an election petition on the ground that it is not duly stamped or registered
+
+## Provision 83
+
 83. Secrecy of voting not to be infringed.-- No witness or other person shall be required to state for whom he has voted at an election.
+
+## Provision 84
+
 84. Answering of criminating question and certificate of indemnity.- (1) No witness shalt be excused from answering any question as to any matter relevant to a matter in issue in the trial of an election petition upon the ground that the answer to such question may criminate or may tend to criminate him, or that it may expose or may tend to expose him to any penalty or forfeiture:
 Provided that—
 (a) a witness, who answers truly all questions which he is required to answer, shall be entitled to receive a certificate of indemnity from the Election Tribunal; and
 (b) an answer given by a witness to a question put by or before the Election Tribunal, shall not, except in the case of any criminal proceedings for per-jury in respect of the evidence, be admissible in evidence against him in any civil or criminal proceedings.
 (2) When a certificate of indemnity has been granted to any witness, it may be pleaded by him in any court and shall be a full and complete defence to or upon any charge under Chapter IX- A of the Indian Penal Code. 1860 (Central Act 45 of 1860) or Chapter XIV of this Act arising out of the matter to which such certificate relates, but it shall not be deemed to relieve him from any disqualification in connection with an election imposed by this Act or any other law for the time being in force.
+
+## Provision 85
+
 85. Expenses of witness.-- The reasonable expenses incurred by any person in attending the trial of an election petition to give evidence, may be allowed by the Election Tribunal to such person and shall unless the Election Tribunal otherwise directs, be deemed to be part of the costs.
+
+## Provision 86
+
 86. Recrimination when seat claimed.-- (1) When in an election petition a declaration that any candidate other than the returned candidate has been duly elected, is claimed, the returned candidate or any other party may given evidence to prove that the election of such candidate would have been void, if he had been the returned candidate and petition had been presented calling in question his election:
 Provided that the returned candidate or such other party, as aforesaid, shall not be entitled to give such evidence unless he has, within fourteen days, from the date of commencement of the trial, given a notice to the Election Tribunal of his intention to do so and has also given the security and the further security referred to in sections 103 and 104 respectively.
 (2) Every notice referred to in sub-section (1), shall be accompanied by the statement and the relevant particulars required under section 78 in the case of an election petition and shall be signed and verified in the like manner.
@@ -318,9 +608,15 @@ Provided that a person who is not a party to the petition, shall not be named in
 (b) that the candidate and his election agent took all reasonable means for preventing the commission of corrupt practices at the election: and (C) that in all other respects, the election was free from any corrupt practice on the part of the candidate or any of his agent; then the Erection Tribunal may decide that the election of the returned candidate is not void.
 (3) In his section, the expression 'agent' has the same meaning as assigned to it in
 Explanation (1) given under clause (9) of section 108 but does not include election agent.
+
+## Provision 90
+
 90. Grounds for which a candidate other than the returned candidate may be declared to have been elected.- If any person who has tiled an election petition has, in addition to calling in question the election of the returned candidate, claimed a declaration that he himself or any other candidate has been duly elected and the Election Tribunal is of the opinion,—
 (a) that in fact the petitioner or such other candidate received a majority of the valid votes; or
 (b) that but for the votes obtained by the returned candidate by corrupt practices, the petitioner or such 0th-' candidate would have obtained a majority of the valid votes; the Election Tribunal shall, after declaring the election of the returned candidate to be void, declare the petitioner or such other candidate, as the case may be to have been duly elected.
+
+## Provision 91
+
 91. Procedure in case of an equality of votes.-- If during the trial of an election petition, it appears that there is an equality of votes between any candidate at the election and that the addition of a vote would entitle any of those candidates to be declared elected, then,--
 (a) any decision made by the Returning Officer under the provisions of this Act shall in so far as it determines the question between those candidates, be effective also for the purposes of the final decision of the election petition; and
 (b) if that question is not determined by such a decision, the Election Tribunal shall decide between them by lot and proceed as if the one on whom the lot then falls, has received an additional vote.
@@ -328,20 +624,32 @@ Explanation (1) given under clause (9) of section 108 but does not include elect
 ## Provision 92
 
 92. Communication of orders of the Tribunal— The Election Tribunal shall, as soon as may be, after the conclusion of the trial of an election petition, intimate the substance of the decision to the Election Commission and as soon as way be thereafter, shall forward to the Election Commission, an authenticated copy of the decision.
+
+## Provision 93
+
 93. Transmission of order to the prescribed authority etc. and Its publication.-- As soon as may be, after the receipt of any order made by the Election Tribunal under section 87 or section 88, the Election Commission shall forward copies of the order to the prescribed authority and shall cause the order to be published in the Official Gazette.
 
 ## Provision 94
 
 94. Effect of orders of the Tribunal.– (1) Subject to the provisions contained in section 101 relating to the stay of operation of an order of the Election Tribunal, every such order shall take effect as soon as it is pronounced by the Election Tribunal.
 (2) Where by an order under section 87, the election of a returned candidate is declared to be void, acts and proceedings in which that candidate has, participated as a member of a Panchayat or a Municipality before the date of such declaration shall not be invalidated by reason of that order, nor shall such candidate be subjected to any liability or penalty on the ground of such participation.
+
+## Provision 95
+
 95. Withdrawal of election petitions.-- (1) An election petition may be withdrawn only with the permission of the Election Tribunal.
 (2) Where an application for withdrawal is made under sub-section (1), notice thereof fixing a date for the hearing of the application, shall be given to all the toncerned parties to the election petition and shall be published in the Official Gazette.
+
+## Provision 96
+
 96. Procedure for withdrawal of election petitions.-- (1) If there are more petitioners than one, no application to withdraw an election petition shall be made except with the consent of all the petitioners.
 (2) No application for withdrawal shall be allowed if, in the opinion of the Election Tribunal, such application has been induced by any bargain or consideration which ought not to have been allowed.
 (3) if the application is allowed.-
 (a) the petitioner shall be ordered to pay the costs to the respondents incurred or such portion thereof, as the Election Tribunal may think fit:
 (b) the Election Tribunal shall direct that the notice of withdrawal shall he published in the Official Gazette and in such other manner, as it may specify and thereupon the notice shall be published accordingly;
 (c) a person who might himself have been a petitioner, may, within fourteen days of such publication, apply to be substituted as petitioner in place of the party withdrawing, and upon compliance with the conditions, if any, as to security, shall be entitled to be so substituted and to continue the proceedings upon such terms and conditions, as the Election Tribunal may deem fit.
+
+## Provision 97
+
 97. Report of withdrawal by the Tribunal to the Election Commission.--When an application for withdrawal is allowed by the Election Tribunal and no person has been substituted as petitioner under clause (c) of sub-section (3) of section 96 in place of the party withdrawing, the Election Tribunal shall report the fact to the Election Commission and thereupon the Election Commission shall publish the report in the Official Gazette.
 
 ## Provision 98
@@ -349,10 +657,19 @@ Explanation (1) given under clause (9) of section 108 but does not include elect
 98. Abatement of election petitions.— (I) An election petition shall abate only on the death of the sole petitioner or of the survivor of several petitioners.
 (2) Where an election petition abates under sub-section (I). the Election Tribunal shall cause the fact to be published in such manner, as it may deem fit
 (3) Any person who might himself have been a petitioner, may, within fourteen days of such publication, apply to be substituted as petitioner and upon compliance with the conditions, if any, as to security, shall be entitled to be so substituted and to continue the proceedings upon such terms and conditions, as the Election Tribunal may deem fit.
+
+## Provision 99
+
 99. Abatement or substitution on death of respondent.-- If before the conclusion of the trial of an election petition the sole respondent dies or he gives notice that he does not intend to oppose the petition or any of the respondents dies or he gives notice that there is no other respondent who is opposing the petition, the Election Tribunal shall cause notice of such event to be published in the Official Gazette, and thereupon Any person who might have been a petitioner, may. within fourteen days of such publication, apply to be substituted in place of such respondent to oppose the petition and shall be entitled to continue the proceedings upon such terms and conditions as the Election Tribunal may think fit.
+
+## Provision 100
+
 100. Appeal to High Court.-- (1) Notwithstanding anything contained in any other law for the time being in force, an appeal shall lie to the High Court on any question whether it pertains to law or fact from every order made by an Election Tribunal under section 87 or section 88.
 (2) An appeal under this Chapter shall be preferred, within a period of thirty days from the date of the order of the Election Tribunal passed under section 87 or section 88:
 Provided that the High Court may entertain an appeal after the expiry of the said period of thirty days, if it is satisfied that the appellant had sufficient cause for not preferring the appeal within such period.
+
+## Provision 101
+
 101. Application for stay of operation of order.-- (1) An application may be made to the Election Tribunal for stay of operation of an order made by it under section 87 or section 88 before the expiry of the period allowed for appealing therefrom and the Election Tribunal may, on sufficient cause being shown and on such terms and conditions, as it may think fit, stay the operation of the order, but no application for stay shall be made to the Election Tribunal after an appeal has been preferred to the High Court.
 (2) Where an appeal has been preferred against an order made under section 87 or section 88. the High Court may, on sufficient cause being shown and on such terms and conditions, as it may think fit, stay the operation of the order appealed from.
 (3) When the operation of an order is stayed by the Election Tribunal or, as the case may be, by the High Court, the order shall be deemed never to have taken effect under sub-section (1) of section 94 and a copy of the stay order shall immediately be sent by the Election Tribunal or, as the case may be, by the High Court to the Election Commission.
@@ -364,6 +681,9 @@ Provided that the High Court may entertain an appeal after the expiry of the sai
 (3) On the receipt of the decision, the Election Commission shall.—
 (a) forward copies, thereof to the authorities to which copies of the order of the Election Tribunal were forwarded under section 92; and
 (b) cause the decision to be published in the Official Gazette.
+
+## Provision 103
+
 103. Security for costs.-- (1) At the time of presenting an election petition, the petitioner shall deposit in the Election Tribunal such sum, as may be prescribed as security for the costs of the petition.
 (2) During the course of the trial of an election petition, the Election Tribunal may, at any time, call upon the petitioner to give such further security for costs, as it may direct.
 
@@ -371,8 +691,14 @@ Provided that the High Court may entertain an appeal after the expiry of the sai
 
 104. Security for costs from a respondent.— No person shall be entitled to be loired as a respondent under sub-section (3) of section 80 unless he has given such security for costs as the Election Tribunal may direct.
 105. Costs- shall be in the discretion of the Tribunal.Provided that where a petition is dismissed under clause (a) of section 87, the returned candidate shall be entitled to the costs incurred by him in contesting the petition and accordingly the Election Tribunal shall make an order for costs in favour of the returned candidate.
+
+## Provision 106
+
 106. Payment of costs out of security deposited and return of such deposits.-- (I) If in any order as to costs under the provisions of this Chapter, there is a direction for payment of costs by any party to any person such costs shall, If these have not already been paid, be paid in full, or so far as possible. out of the security deposit and the further security deposit, if any, made by such party under this Chapter on an application made in writing in that behalf, within a period of one year from the date of such order, to the Election Tribunal by the person in whose favour the costs have been awarded.
 (2) If there is any balance of the security deposits referred to in sub-section (1), is left after making payment of the costs referred to in that sub-section, such balance or where no costs have been awarded or no application, as aforesaid has been made within the said period of one year, the whole of the said security deposits, may, on an application made in that behalf in writing to the Election Tribunal by the person by whom the deposits have been made, or if such person dies after making such deposits, by the legal representative of such person, be returned to the said person or to his legal representative, as the case may be.
+
+## Provision 107
+
 107. Execution of orders as to costs.-. Any order as to costs under the provisions of this Chapter may be produced before a court of original jurisdiction within the local limits of whose jurisdiction any person directed by such order to pay any sum of money, has a place of residence or of business, and such court shall execute the order or cause the same to be executed in the same manner and by the same procedure, as if it were a decree for the payment of money made by itself in a suit:
 Provided that where any such costs or any portion thereof can be recovered by an application made under sub-section (I) of section 106, no application shall lie under this section within a period of one year from the date of such order unless it is for the recovery of the balance of any costs which has been left unrealised after an application has been made under that sub-section owing to the insufficiency of the amount of security deposits referred to in that sub-section.
 CHAPTER XIII
@@ -426,6 +752,9 @@ Explanation—(4) For the purpose of clause (9), Booth capturing" shah have the 
 
 110. Prohibition of public meetings on the day preceding the election day and on the election day.—(1) No person shall convene, hold or attend any public meeting In any polling area during the period of forty-eight hours ending with the hour fixed for the conclusion of the poll for any election in that polling area.
 (2) Any person who contravenes the provisions of sub-section (1), shall be punishable with fine which may extend to two hundred and fifty rupees.
+
+## Provision 111
+
 111. Disturbances at election meetings.-- (1) Any person who at a public meeting to which this section applies acts, or incites others to act, in a disorderly manner for the purposes of preventing the transaction of the business for which the meeting was called together, shall be punishable with imprisonment for a term which may extend to three months or with fine which may extend to one thousand rupees, or with both,
 (2) The provisions of this section applies to any public meeting of a political character held in any constituency between the date of the issue of a notification under this Act calling upon the constituency to elect a member or members and the date an which such election is held.
 (3) If any police officer reasonably suspects any person of committing an offence under sub-section (1), he may, if requested so to do by the Chairman of the meeting, require that person to declare to him immediately his name and address and, if that person refuses or fails so to declare his name and address, or if the police officer reasonably suspects him to giving a false name and address, the police officer may arrest him without warrant.
@@ -439,8 +768,14 @@ Explanation—(4) For the purpose of clause (9), Booth capturing" shah have the 
 (a) any process for multiplying copies of a document, other than copying it by hand, shall be deemed to be printing and the expression printer' shall be construed accordingly; and
 (b) election pamphlet or poster means any printed pamphlet, hand-bill or other document distributed for the purposes of promoting or prejudicing the election of a candidate or group of candidates of any playcard or poster having reference to an election, but does not include any hand-bill, playcard or poster merely announcing the date, time, place and other particulars of an election meeting or routine instructions to election agents or workers.
 (4) Any person who contravenes any of the provisions of sub-section (1) or sub-section 2, shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to two thousand rupees, or with both.
+
+## Provision 113
+
 113. Maintenance of secrecy of voting.-- (1) Every officer, clerk, agent, or other person who performs any duty in connection with the recording or counting of votes at an election, shall maintain, and aid in maintaining, the secrecy of the voting and shall not (except for some purposes authorised by or under ally law), communicate to any person any information calculated to violate such secrecy.
 (2) Any person who contravenes the provisions of sub-section (1), shall be punishable with imprisonment for a term which may extend to three months or with fine or with both.
+
+## Provision 114
+
 114. Officers, etc. at elections not to act for candidates or to influence voting.-- (1) No person who is a District Electoral Officer or a Returning Officer, or an Assistant Returning Officer, or a Presiding Officer or a Polling Officer at an election, or an Officer or Clerk appointed by the Returning Officer or the Presiding Officer to perform any duty in connection with an election shall in the conduct or the management of the election do any act (other than the giving of vote) for the furtherance of the prospects of the election of a candidate.
 (2) No such person as aforesaid, and no member of a police force, shall endeavor,--
 (a) to persuade any person to give his vote at an election; or
@@ -448,6 +783,9 @@ Explanation—(4) For the purpose of clause (9), Booth capturing" shah have the 
 (c) to influence the voting of any person at an election in any manner.
 (3) Any person who contravenes the provisions of sub-section (1) or subsection (2), shall be punishable with imprisonment which may extend to six months or with fine or with both.
 (4) An offence punishable under sub-section (3), shall be cognizable.
+
+## Provision 115
+
 115. Prohibition of canvassing in or near polling station.-- (1) No person shall, on the date or dates on which a poll is taken at any polling station, commit any of the following acts within the polling station or in any public or private place within a distance of one hundred meters of the polling station namely--
 (a) canvassing for votes; or
 (b) soliciting the vote of any elector; or
@@ -456,6 +794,9 @@ Explanation—(4) For the purpose of clause (9), Booth capturing" shah have the 
 (e) exhibiting any notice or sign (other than an official notice) relating to the elections.
 (2) Any person who contravenes the provisions of sub-section(1), shall be punishable with fine which may extend to two hundred and fifty rupees.
 (3) An offence punishable under this section, shall be cognizable.
+
+## Provision 116
+
 116. Penalty for disorderly conduct in or near a polling station.-- (1) No person shall, on the date or dates on which a poll is taken at any polling station,--
 (a) use or operate within or at the entrance of the polling station, or in any public or private place or in the neighborhood thereof, any apparatus for amplifying or reproducing the human voice, such as a megaphone or a loudspeaker; or
 (b) shout, or otherwise act in a disorderly manner, within or at the entrance of the polling station or in any public or private place or in the neighborhood thereof, so as to cause annoyance to any person visiting the polling station for the poll, so as to interfere with the work of the officers and other persons on duty at the polling station.
@@ -465,8 +806,17 @@ Explanation—(4) For the purpose of clause (9), Booth capturing" shah have the 
 (2) The power conferred by sub-section (1). shall not be exercised so as to prevent any elector who is otherwise entitled to vote at a polling station from having an opportunity of voting at that station
 (3) If any person who has been so removed from a polling station, reenters the polling station without the permission of the Presiding Officer, he shall be,p unishabe with imprisonment for a term which may extend to three months, or with fine, or with both
 (4) An offence punishable under sub-section (3), shall be cognizable.
+
+## Provision 118
+
 118. Penalty for failure to observe procedure for voting.-- If any elector to whom a ballot paper has been issued, refuses to observe the procedure prescribed for voting, the ballot paper issued to him shall be liable for cancellation
+
+## Provision 119
+
 119. Penalty for illegal hiring or procuring of conveyance at elections.-- It any person is guilty of any such corrupt practice, as is specified in clause (7) of section 1) or in connection with an election, he shall be punishable with fine which may extend to one thousand rupees
+
+## Provision 120
+
 120. Breach of official duty in connection with elections.-- (1) If any person to whom this section applies, is, without reasonable cause, guilty of any act or omission in the breach of his official duty he shall be punishable with fine, which may extend to five hundred rupees
 (2) An offence punishable under sub-section (1) shall be cognizable.
 (3) No suitor other legal proceedings shall lie against any such person for damages in respect of any such actor omission as aforesaid.
@@ -490,6 +840,9 @@ Explanation. - For the purposes of this section booth capturing' includes, among
 (c) threatening any elector and preventing him from going to the polling station or a place fixed for the poll to cast his vote;
 (d) seizure of a place for counting of votes by any person or persons, making the concerned authorities to surrender the ballot papers or voting machines and the doing of anything which affects the orderly counting of votes;
 (e) doing by any person in the service of a Government, of all or any of the aforesaid activities, or aiding or conniving at, any such activity in furtherance of the prospect of the election of a candidate.
+
+## Provision 124
+
 124. Other offences and penalties.-- (1) A person shall be guilty of an electoral offence if at any election he, -
 (a) fraudulently defaces or destroys any nomination paper; or
 (b) fraudulently defaces, destroys or removes any list, notice or other documents affixed by or under the authority of a Returning Officer; or
@@ -507,6 +860,9 @@ CHAPTER XIV
 POWER OF ELECTION COMMISSION IN
 CONNECTION WITH INQUIRIES AS TO DISQUALIFICATION
 OF MEMBERS
+
+## Provision 125
+
 125. Power of Election CommIssion.-- (1) Where in connection with the tendering of any opinion to the State Government under section 12. the Election Commission considers it necessary or proper to make an inquiry and the Election Commision is satisfied that on the basis of the affidavits filed and the documents produced in such enquiry by the parties concerned of their own accord, it cannot come to a decisive opinion on the matter which is being inquired into, the Election Commission shall have, for the purpose of such inquiry, the powers of a Civil Court, while trying a suit under the Code of Civil Procedure, 1908 (central Act 5 of 1908) in respect of the following matters, namely
 (a) summoning and enforcing the attendance of any person and examining him on oath;
 (b) requiring the discovery and production of any documents or other material object producible as evidence; -
@@ -517,17 +873,19 @@ OF MEMBERS
 (3) The Election Commission shall be deemed to be a Civil Court and when any such offence as described in section 175, section 178, section 179, section 180 or section 228 of the Indian Penal Code, 1860 (Central Act 45 of 1860) is committed in the view or presence of the Election Commission, the Election Commission may. after recording the facts constituting the offence and the statement of the accused, forward the case to a Magistrate having jurisdiction to try the same and the Magistrate to whom any such case is forwarded, shall proceed to hear the complaint against the accused as if the order for forwarding the case to the said Magistrate had been made under section 482 of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
 (4) Any proceeding before the Election Commission shall be deemed to be judicial proceedings with the meaning of sections 193 and 228 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 126
 
 126. Statement made by person to the Election Commission— No statement by a person in the course of giving evidence before the Election Commission shall be used against him in any civil or criminal proceeding except a prosecution for giving false evidence by such statement:
 Provided that the statement -
 (a) is made in reply to a question which he is required by the Election Commission to answer; and
 (b) is relevant to the subject-matter of the inquiry.
+
+## Provision 127
+
 127. Procedure to be followed by the Election Commission.-- The Election Commission shall have the power to regulate its awn procedure, including the fixing of places and times of its sittidgs and deciding whether to sit in public or in private,
+
+## Provision 128
+
 128. Protection of action taken in good faith.-- No suit, prosecution or other legal proceedings shall lie against the Election Commission or any person acting under the direction of the Election Commission in respect of anything which is done in good faith or intended to be done in pursuance of the foregoing provisions of this Chapter or of any order made thereunder or in respect of the tendering of any opinion by the Election Commission to the State Government or in respect of the publication, by or under the authority of the Election Commission of any such opinion, paper or proceedings.
 CHAPTER XV
 MISCELLANEOUS
@@ -546,6 +904,9 @@ MISCELLANEOUS
 (a) In this section --
 (a) 'premises" means any land, building or part of a building and includes a hut, shed or other structure or any part thereof;
 (b) 'vehicle' means any vehicle used or capable of being used for the purpose of road transport, whether propelled by mechanical power or otherwise.
+
+## Provision 131
+
 131. Payment of compensation.-- (I) Whenever in pursuance of the provisions of section 130. the State Government requisitions any premises, there shall be paid to the persons interested, compensation, the amount of which shall be determined by taking into consideration the following factors, namely (I) the rent payable in respect of the premises or if no rent is so payable, the rent payable for similar premises in the locality; and
 (ii) if as a result of the requisition of the premises, the person interested is compelled to change his residence or place of business, the reasonable expenses, if any, incidental to such change:
 Provided that where any person being aggrieved by the amount of compensation so determined makes an application within the prescribed time to the State Government for referring the matter to an arbitrator, the amount of compensation to be paid shall be such, as the arbitrator appointed in this behalf by the State Government, may determine:
@@ -554,7 +915,13 @@ Explanation- In this sub-section, the expression person interested means the per
 (2) Whenever in pursuance of section 130, the State Government requisitions any vehicle, vessel or animal, there shall be paid to the owner thereof, compensation, the amount of which shall be determined by the State Government on the basis of the fares or rates prevailing in the locality for the hire of such vehicle, vessel or animal:
 Provided that where the owner of such vehicle, vessel or animal being aggrieved by the amount of compensation so determined, makes an application within the prescribed time to the State Government or referring the matter to an arbitrator the amount of compensation to be paid shall be such, as the arbitrator appointed In this behalf by the State Government may determine:
 Provided farther that where immediately before the requisitioning, the vehicle or vessel or animal was by virtue of a hire-purchase agreement in the possession of a person other than the owner, the amount determined under this sub-section as the total compensation payable in respect of the requisition, shall be apportioned between that person and the owner in such manner as they may agree upon, and in default of agreement, in such manner, as the arbitrator appointed by the State Government in this behalf, may decide.
+
+## Provision 132
+
 132. Power to obtain information.-- The State Government may' with a view to requisitioning any properly under section 130 or determining the compensation payable under section 131, by an order, require any person to furnish to such authority, as may be specified in the order, such information relating to such property in his possession as may be so specified.
+
+## Provision 133
+
 133. Powers of entry into and inspection of premises, etc.-- (1) Any person authorised in this behalf by the State Government, may enter into any premises and inspect such premises and any vehicle, vessel or animal therein for the purpose of determining whether, and if so, in what manner, an order under section 130 should be made in relation to such premises, vehicle, vessel or animal, or with a view to securing compliance with any order made under that section.
 (2) In this section, the expressions "premises" and "vehicle have the same meaning as in section 130.
 
@@ -562,15 +929,27 @@ Provided farther that where immediately before the requisitioning, the vehicle o
 
 134. Eviction from requisitioned premises.— (1) Any person remaining in possession of any requisitioned premises in contravention of any order made under section 130, may be summarily evicted from the premises by any officer empowered by the State Government in this behalf.
 (2) Any officer so empowered, may after giving tc any woman not appearing in public, reasonable warning and facility to withdraw, remove or open any lock or bolt or break open any door of any building or do any other act necessary for effecting such eviction.
+
+## Provision 135
+
 135. Release of premises from requisition.-- (1) When any premises requisitioned under section 130 are to be released from requisition, the possession thereof shall be delivered to the person from whom such possession was taken at the ':ime when the premises were requisitioned, or if there were no such person to the person deemed by the State Government to be the owner of such premises, and such delivery of possession shall be a full discharge of the State Government from all liabilities in respect of such delivery, but shall not prejudice any right in respect of the premises which any other person may be entitled by due process of law to enforce against the person to whom possessing of the premises is so delivered.
 (2) Where the person to whom possession of any premises requisitioned under section 130 is to be given under sub-section (1), cannot be found or is not re2dlly ascertainable or has no agent or any other person empowered to accept delivery on his behalf, the State Government shall cause a notice declaring that such premises are released from requisition to be affixed on some conspicuous part of such premises and publish that notice in the Official Gazette
 (3) When a notice referred to in sub-section (2), is published in the Official Gazette, the premises specified in such notice shall cease to be subject to requisi:ion on and from the date of such publication and be deemed to have been celivered to the person entitled to the possession thereof and the State Government shall not be liable for any compensation or other claim in respect of such premises for any period after the said date.
+
+## Provision 136
+
 136. Delegation of functions of the State Government with regard to requisitioning.-- The State Government may, by notification in the Official Gazette, direct that any powers conferred or any duty imposed on the State Government by any of the provisions of sections 132 to 135 shall under such conditions, if any, as may be specified in the direction, be exercised or discharged by such officer or class of officers, as may be so specified.
+
+## Provision 137
+
 137. Penalty for contravention of any order regarding requisitioning.-- If any p€rson contravenes any order made under section 130 or section 132, he shall be punishable with imprisonment for a term which may extend to one year or with fine or with both
 
 ## Provision 138
 
 138. Extension of time for completion of election— The Election Commission may for sufficient reasons to be recorded in writing, extend the time for completion of any election by making an amendment to this effect in the notification issued under section 35.
+
+## Provision 139
+
 139. Power to make rules.-- (1) The State Government may, after consul tation with the Election Commission, by notification in the Official Gazette, make rules for carrying out the purposes of this Act,
 (2) In particular, and without prejudice to the generality of the foregoing provisions, such rules may provide for all or any of the following matters, namely
 (a) the duties of the Presiding Officers and Polling Officers at polling stations;
@@ -597,10 +976,22 @@ Provided farther that where immediately before the requisitioning, the vehicle o
 (x) service conditions of the Presiding Officers of Election Tribunals and officers and employees of the Election Commission;
 (y) any other matter required to be prescribed by or under this Act.
 (3) Every rule made tinder this Act shall be laid as soon as may be, after it is made before the State Legislature while it is in session for a total period of ten days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or successive sessions aforesaid, the State Legislature agrees in making any modification in the rule or the State Legislature agrees that the rule should not be made, the rule shall thereafter have effect only in such modified form or Je of no effect, as the case may be, however, that any such moificati3n or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 140
+
 140. Jurisdiction of civil courts barred.-- No civil court shall have jurisdiction to question the legality of any action taken or of any decision given by the Returninc Officer or by any other person appointed under this Act in connecticn with an election.
+
+## Provision 141
+
 141. Power to remove difficulties.-- (1) If any difficulty arises in giving effect to the provisions of this Act, or by reason of anything contained in this Act in relation to any other enactment for the time being inforce. the State Government may, as occasion arises, by order, direct that this Act shall during such period as may be specified in the order but not extending beyond the expiry of two years from the date of commencement of this Act have effect subject to such adaptation whether by way of modification, addition or omission as it may deem necessary to and expedient.
 (2) Every order made under sub-section (I) shall as soon as may be, after it is made, be laid before the State Legislature.
+
+## Provision 142
+
 142. Over-riding effect.-- The provisions of this Act shall have overriding effect not withstanding anything inconsistent therewith contained in any other law for the time being in force relating to the conduct of elections to the Panchayats or Municipalities or any incidental matter thereto.
+
+## Provision 143
+
 143. Repeal and savings.-- (1) The provisions of any State Law corresponding to the provisions of this Act are hereby repealed:
 Provided that such repeal shall not affect -
 (a) the previous operation of the corresponding provisions of any State Law so repealed or anything duly done or suffered there under; or

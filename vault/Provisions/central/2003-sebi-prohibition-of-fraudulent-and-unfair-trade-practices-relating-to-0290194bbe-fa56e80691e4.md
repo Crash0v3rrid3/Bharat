@@ -37,10 +37,6 @@ CHAPTER II
 PROHIBITION OF FRAUDULENT AND UNFAIR TRADE
 PRACTICES RELATING TO THE SECURITIES MARKET
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-
 ## Provision 3
 
 3. Prohibition of certain dealings in securities No person shall directly or indirectly—

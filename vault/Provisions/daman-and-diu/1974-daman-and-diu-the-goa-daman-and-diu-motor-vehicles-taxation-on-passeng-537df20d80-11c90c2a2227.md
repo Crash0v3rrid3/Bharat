@@ -115,10 +115,6 @@ Explanation:— For the purposes of this section,—
 
 19. Officers to be public servants.— All officers acting under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860) and the Prevention of Corruption Act, 1947 (Central Act 2 of 1947).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 20
 
 20. Bar of certain proceedings.— (1) No prosecution or other proceedings shall be instituted in a criminal court without the previous sanction of the Government against any officer or servant of the Government, for any act done or purporting to be done under this Act.
@@ -161,8 +157,4 @@ Explanation:— Where stage carriage is permitted to carry standing passengers, 
 (b) omitted
 (2). An application for the grant or renewal of permission to pay the composition fee mentioned above, shall be made not less than fifteen days before the commencement of the period for which the tax is intended to be compounded, provided that the Tax Officer may, in any case, for reasons to be recorded by him in writing, permit the application to be made not later than fifteen days from such commencement; and the application shall be accompanied by a receipt evidencing the payment into a Government treasury of the composition fee.
 PURAN SINGH, Secretariat, Secretary to the Government of Panaji-Goa. Goa, Daman and Diu 18th May, 1994. Law and Judiciary Dept. Manual of Goa Laws (Vol. III) – 192 – Motor Vehicles (Taxation on Passengers and Goods) Act OFFICIAL GAZETTE — GOVT. OF GOA (II) in PART ‘B’, under item (B),— The Goa Motor Vehicles (Taxation on Passengers and Goods) inserted, namely:— (Amendment) Act, 2012 (Goa Act 10 of 2012) 22-8-2012 AN further to amend the Goa, Daman and Diu Motor Vehicles (Taxation on Passengers and Goods) Act, 1974 (Act 7 of 1974). Be it enacted by the Legislative Assembly of Goa in the Sixty-third Year of the Republic of India, as follows:—
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
 

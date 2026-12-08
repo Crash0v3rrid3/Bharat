@@ -116,10 +116,6 @@ Explanation 2.—For the purposes of this section,—
 Explanation 3.—For the removal of doubts, it is hereby declared that the profits and gains derived from on site development of computer software (including services for development of software) outside India shall be deemed to be the profits and gains derived from the export of computer software outside India.
 Explanation 4.—For the purposes of this section, “manufacture or produce” shall include the cutting and polishing of precious and semi-precious stones.
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 10AA
 
 10AA. Special provisions in respect of newly established Units in Special Economic Zones.—(1) Subject to the provisions of this section, in computing the total income of an assessee, being an entrepreneur as referred to in clause (j) of section 2 of the Special Economic Zones Act, 2005, from his Unit, who begins to manufacture or produce articles or things or provide any services during the previous year relevant to any assessment year commencing on or after the 1st day of April, 2006, a deduction of—
@@ -165,10 +161,6 @@ Explanation 1.—For the purposes of this section,—
 (v) “Special Economic Zone” and “Unit” shall have the same meanings as assigned to them under clauses (za) and (zc) of section 2 of the Special Economic Zones Act, 2005.
 Explanation 2.—For the removal of doubts, it is hereby declared that the profits and gains derived from on site development of computer software (including services for development of software) outside India shall be deemed to be the profits and gains derived from the export of computer software outside India.
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 10B
 
 10B. Special provisions in respect of newly established hundred per cent. export-oriented undertakings.— (1) Subject to the provisions of this section, a deduction of such profits and gains as are derived by a hundred per cent. export-oriented undertaking from the export of articles or things or computer software for a period of ten consecutive assessment years beginning with the assessment year relevant to the previous year in which the undertaking begins to manufacture or produce articles or things or computer software, as the case may be, shall be allowed from the total income of the assessee:
@@ -207,10 +199,6 @@ Explanation 2.—For the purposes of this section,—
 (v) “relevant assessment years” means any assessment years falling within a period of ten consecutive assessment years, referred to in this section.
 Explanation 3.—For the removal of doubts, it is hereby declared that the profits and gains derived from on site development of computer software (including services for development of software) outside India shall be deemed to be the profits and gains derived from the export of computer software outside India.
 Explanation 4.—For the purposes of this section, “manufacture or produce” shall include the cutting and polishing of precious and semi-precious stones.
-
-**Citation candidates**
-
-- [[Statutes/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142]]
 
 ## Provision 10BA
 
@@ -310,12 +298,6 @@ Provided further that if the treasurer of such political party or any other pers
 Provided also that such political party furnishes a return of income for the previous year in accordance with the provisions of sub-section (4B) of section 139 on or before the due date under that section.
 Explanation.—For the purposes of this section, “political party” means a political party registered under section 29A of the Representation of the People Act, 1951 (43 of 1951).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 31]]
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29C]]
-
 ## Provision 13B
 
 13B. Special provisions relating to voluntary contributions received by electoral trust.—Any voluntary contributions received by an electoral trust shall not be included in the total income of the previous year of such electoral trust, if—
@@ -323,10 +305,6 @@ Explanation.—For the purposes of this section, “political party” means a p
 (b) such electoral trust functions in accordance with the rules made by the Central Government.
 CHAPTER IV
 COMPUTATION OF TOTAL INCOME Heads of income
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
 
 ## Provision 14A
 
@@ -421,10 +399,6 @@ Provided that nothing contained in sub-section (1) shall entitle the assessee to
 (b) a new ship or new aircraft acquired or any new machinery or plant installed after the 31st day of March, 1988, but before such date as the Central Government, if it considers necessary or expedient so to do, may, by notification in the Official Gazette, specify in this behalf.
 (8C) Subject to the provisions of clause (ii) of sub-section (3), where a deduction has been allowed to an assessee under sub-section (1) in any assessment year, no deduction shall be allowed to the assessee under section 32AB in the said assessment year (hereinafter referred to as the initial assessment year) and a block of further period of four years beginning with the assessment year immediately succeeding the initial assessment year.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 32AB
 
 32AB. Investment deposit account.—(1) Subject to the other provisions of this section, where an assessee, whose total income includes income chargeable to tax under the head “Profits and gains of business or profession”, has, out of such income,—
@@ -482,11 +456,6 @@ Explanation.—In this section,—
 (b) “Development Bank” means—
 (i) in the case of an assessee carrying on business of growing and manufacturing tea in India, the National Bank for Agriculture and Rural Development established under section 3 of the National Bank for Agriculture and Rural Development Act, 1981 (61 of 1981);
 (ii) in the case of other assessees, the Industrial Development Bank of India established under the Industrial Development Bank of India Act, 1964 (18 of 1964) and includes such bank or institution as may be specified in the scheme in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-- [[Statutes/central/1953-the-tea-act-b6a96ed7d6-a5482e997d23]]
 
 ## Provision 32AC
 
@@ -602,13 +571,6 @@ Explanation.—In this section,—
 (aa) “National Bank” means the National Bank for Agriculture and Rural Development established under section 3 of the National Bank for Agriculture and Rural Development Act, 1981 (61 of 1981);
 (ab) “Rubber Board” means the Rubber Board constituted under sub-section (1) of section 4 of the Rubber Act, 1947 (24 of 1947);
 (b) “Tea Board” means the Tea Board established under section 4 of the Tea Act, 1953 (29 of 1953).
-
-**Citation candidates**
-
-- [[Provisions/central/1942-the-coffee-act-ccbc4549e8-5eca2c1cd459#Provision 4]]
-- [[Provisions/central/1947-the-rubber-act-2269f3cdcd-627d1009b300#Provision 4]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-- [[Statutes/central/1953-the-tea-act-b6a96ed7d6-a5482e997d23]]
 
 ## Provision 33ABA
 
@@ -852,7 +814,7 @@ Provided that the expenditure incurred, wholly and exclusively, for the purposes
 
 **Citation candidates**
 
-- [[Provisions/central/2006-the-petroleum-and-natural-gas-regulatory-board-act-c71c02b6a5-db406dadc9dc#Provision 3]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 17]]
 
 ## Provision 35B
 
@@ -1036,10 +998,6 @@ Explanation 1.—In this section, unless the context otherwise requires,—
 Explanation 2.—Where the whole or any part of the liability aforesaid is met, not by the assessee, but, directly or indirectly, by any other person or authority, the liability so met shall not be taken into account for the purposes of this section.
 Explanation 3.—Where the assessee has entered into a contract with an authorised dealer as defined in section 2 of the Foreign Exchange Management Act, 1999 (42 of 1999), for providing him with a specified sum in a foreign currency on or after a stipulated future date at the rate of exchange specified in the contract to enable him to meet the whole or any part of the liability aforesaid, the amount, if any, to be added to, or deducted from, the actual cost of the asset or the amount of expenditure of a capital nature or, as the case may be, the cost of acquisition of the capital asset under this section shall, in respect of so much of the sum specified in the contract as is available for discharging the liability aforesaid, be computed with reference to the rate of exchange specified therein.
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-
 ## Provision 43AA
 
 43AA. Taxation of foreign exchange fluctuation.—(1) Subject to the provisions of section 43A, any gain or loss arising on account of any change in foreign exchange rates shall be treated as income or loss, as the case may be, and such gain or loss shall be computed in accordance with the income computation and disclosure standards notified under sub-section (2) of section 145.
@@ -1074,10 +1032,6 @@ Explanation 4.—For the purposes of this section,—
 (c) “State industrial investment corporation” means a Government company within the meaning of section 617 of the Companies Act, 1956 (1 of 1956), engaged in the business of providing long-term finance for industrial projects and eligible for deduction under clause (viii) of sub-section (1) ofsection 36.
 (d) “co-operative bank”, primary agricultural credit society” and “primary co-operative agricultural and rural development bank” shall have the meanings respectively assigned to them in the
 Explanation to sub-section (4) of section 80P.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-state-financial-corporations-act-eaa5ab60a4-76d2e99ae23e#Provision 46]]
 
 ## Provision 43C
 
@@ -1119,12 +1073,6 @@ Explanation.—For the purposes of this section,—
 (f) “State industrial investment corporation” means a Government company within the meaning of section 617 of the Companies Act, 1956 (1 of 1956), engaged in the business of providing long-term finance for industrial projects.
 (g) “co-operative bank”, “primary agricultural credit society” and “primary co-operative agricultural and rural development bank” shall have the meanings respectively assigned to them in the
 Explanation to sub-section (4) of section 80P.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-state-financial-corporations-act-eaa5ab60a4-76d2e99ae23e#Provision 46]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 3]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 31]]
 
 ## Provision 44A
 
@@ -1183,10 +1131,6 @@ Explanation.—For the purposes of this section,—
 (i) any business except the business of plying, hiring or leasing goods carriages referred to in section 44AE; and
 (ii) whose total turnover or gross receipts in the previous year does not exceed an amount of two crore rupees.
 
-**Citation candidates**
-
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-
 ## Provision 44ADA
 
 44ADA. Special provision for computing profits and gains of profession on presumptive basis.—(1) Notwithstanding anything contained in sections 28 to 43C, in the case of an assessee, being a resident in India, who is engaged in a profession referred to in sub-section (1) of section 44AAand whose total gross receipts do not exceed fifty lakh rupees in a previous year, a sum equal to fifty per cent. of the total gross receipts of the assessee in the previous year on account of such profession or, as the case may be, a sum higher than the aforesaid sum claimed to have been earned by the assessee, shall be deemed to be the profits and gains of such profession chargeable to tax under the head “Profits and gains of business or profession”.
@@ -1211,10 +1155,6 @@ Explanation.—For the purposes of this section,—
 (a) the expressions “goods carriage”, “gross vehicle weight” and “unladen weight” shall have the respective meanings assigned to them in section 2 of the Motor Vehicles Act, 1988;
 (aa) the expression “heavy goods vehicle” means any goods carriage, the gross vehicle weight of which exceeds 12000 kilograms;’
 (b) anassessee, who is in possession of a goods carriage, whether taken on hire purchase or on instalments and for which the whole or part of the amount payable is still due, shall be deemed to be the owner of such goods carriage.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
 
 ## Provision 44AF
 
@@ -1334,10 +1274,6 @@ Explanation.—For the purposes of this section,—
 (i) one or more co-operative banks to which the undertaking of the demerged co-operative bank is transferred in a demerger; or
 (ii) any co-operative bank formed as a result of demerger. E. — Capital gains
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 46A
 
 46A. Capital gains on purchase by company of its own shares or other specified securities.— Where a shareholder or a holder of other specified securities receives any consideration from any company for purchase of its own shares or other specified securities held by such shareholder or holder of other specified securities, then, subject to the provisions of section 48, the difference between the cost of acquisition and the value of consideration received by the shareholder or the holder of other specified securities, as the case may be, shall be deemed to be the capital gains arising to such shareholder or the holder of other specified securities, as the case may be, in the year in which such shares or other specified securities were purchased by the company.
@@ -1382,11 +1318,6 @@ Provided also that where the value adopted or assessed or assessable by the stam
 Explanation 1.—For the purposes of this section, “Valuation Officer” shall have the same meaning as in clause (r) of section 2 of the Wealth-tax Act, 1957 (27 of 1957).
 Explanation 2.—For the purposes of this section, the expression “assessable” means the price which the stamp valuation authority would have, notwithstanding anything to the contrary contained in any other law for the time being in force, adopted or assessed, if it were referred to such authority for the purposes of the payment of stamp duty.
 (3) Subject to the provisions contained in sub-section (2), where the value ascertained under sub-section (2) exceeds the value adopted or assessed or assessable by the stamp valuation authority referred to in sub-section (1), the value so adopted or assessed or assessable by such authority shall be taken as the full value of the consideration received or accruing as a result of the transfer.
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449#Provision 37]]
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
 
 ## Provision 50CA
 
@@ -1464,11 +1395,6 @@ Explanation 2.—In a case where the original asset is transferred after the 28t
 (3) Where the cost of the equity shares referred to in sub-clause (va) of clause (a) of
 Explanation 1 below sub-section (1) is taken into account for the purposes of clause (a) or clause (b) of sub-section (1) ***, a deduction with reference to such cost shall not be allowed under section 80CC.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 3]]
-
 ## Provision 54EA
 
 54EA. Capital gain on transfer of long-term capital assets not to be charged in the case of investment in specified securities.—(1) Where the capital gain arises from the transfer of a long-term capital asset before the 1st day of April, 2000 (the capital asset so transferred being hereafter in this section referred to as the original asset) and the assessee has, at any time within a period of six months after the date of such transfer, invested the whole or any part of the net consideration in any of the bonds, debentures, shares of a public company or units of any mutual fund referred to in clause (23D) of section 10,specified by the Board in this behalf by notification in the Official Gazette (such assets hereafter in this section referred to as the specified securities), the capital gain shall be dealt with in accordance with the following provisions of this section, that is to say,—
@@ -1514,10 +1440,6 @@ Provided that where any bond has been notified before the 1st day of April, 2007
 (ba) “long-term specified asset” for making any investment under this section,––
 (i) on or after the 1st day of April, 2007 but before the 1st day of April, 2018, means any bond, redeemable after three years and issued on or after the 1st day of April, 2007 but before the 1st day of April, 2018;
 (ii) on or after the 1st day of April, 2018, means any bond, redeemable after five years and issued on or after the 1st day of April, 2018, by the National Highways Authority of India constituted under section 3 of the National Highways Authority of India Act, 1988 or by the Rural Electrification Corporation Limited, a company formed and registered under the Companies Act, 1956 or any other bond notified in the Official Gazette by the Central Government in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-national-highways-authority-of-india-act-bf34d1a3b7-cb3b4066d59d#Provision 3]]
 
 ## Provision 54ED
 
@@ -1652,11 +1574,6 @@ Provided that where the compensation in respect of transfer of the original asse
 (ii) that having regard to the nature of the asset and other relevant circumstances, it is necessary so to do, and where any such reference is made, the provisions of sub-sections (2), (3), (4), (5) and (6) of section 16A, clauses (ha) and (i) of sub-section (1) and sub-sections (3A) and (4) of section 23, sub-section (5) of section 24, section 34AA, section 35 and section 37 of the Wealth-tax Act, 1957 (27 of 1957), shall with the necessary modifications, apply in relation to such reference as they apply in relation to a reference made by the Assessing Officer under sub-section (1) of section 16A of that Act.
 Explanation.—In this section, “Valuation Officer” has the same meaning, as in clause (r) of section 2 of the Wealth-tax Act, 1957 (27 of 1957).
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449#Provision 37]]
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
-
 ## Provision 67A
 
 67A. Method of computing a member's share in income of association of persons or body of individuals.—(1) In computing the total income of an assessee who is a member of an association of persons or a body of individuals wherein the shares of the members are determinate and known other than a company or a cooperative society or a society registered under the Societies Registration Act, 1860 (21 of 1860), or under any law corresponding to that Act in force in any part of India, whether the net result of the computation of the total income of such association or body is a profit or a loss, his share (whether a net profit or net loss) shall be computed as follows, namely:—
@@ -1731,12 +1648,6 @@ Provided that if any of the conditions laid down in the proviso to clause (xiiib
 (b) “unabsorbed depreciation” means so much of the allowance for depreciation of the predecessor firm or the proprietary concern or the private company or unlisted public company before conversion into limited liability partnership or the amalgamating company or the demerged company, as the case may be, which remains to be allowed and which would have been allowed to the predecessor firm or the proprietary concern or the company or amalgamating company or demerged company, as the case may be, under the provisions of this Act, if the reorganisation of business or conversion or amalgamation or demerger had not taken place;
 (c) “specified bank” means the State Bank of India constituted under the State Bank of India Act, 1955 (23 of 1955) or a subsidiary bank as defined in the State Bank of India (Subsidiary Banks) Act, 1959 (38 of 1959) or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) or under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980).
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 72AA
 
 72AA. Provisions relating to carry forward and set-off of accumulated loss and unabsorbed depreciation allowance in scheme of amalgamation of banking company in certain cases.— Notwithstanding anything contained in sub-clauses (i) to (iii) of clause (1B) of section 2 or section 72A where there has been an amalgamation of a banking company with any other banking institution under a scheme sanctioned and brought into force by the Central Government under sub-section (7) of section 45 of the Banking Regulation Act, 1949 (10 of 1949), the accumulated loss and the unabsorbed depreciation of such banking company shall be deemed to be the loss or, as the case may be, allowance for depreciation of such banking institution for the previous year in which the scheme of amalgamation was brought into force and other provisions of this Act relating to set-off and carry forward of loss and allowance for depreciation shall apply accordingly.
@@ -1745,11 +1656,6 @@ Explanation.—For the purposes of this section,—
 (ii) “banking company” shall have the same meaning assigned to it in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);
 (iii) “banking institution” shall have the same meaning assigned to it in sub-section (15) of section 45 of the Banking Regulation Act, 1949 (10 of 1949);
 (iv) “unabsorbed depreciation” means so much of the allowance for depreciation of the amalgamating banking company which remains to be allowed and which would have been allowed to such banking company if amalgamation had not taken place.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 45]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 
 ## Provision 72AB
 
@@ -1928,14 +1834,6 @@ Provided that the amount liable to tax shall not include the following amounts, 
 (vii) “specified company” means a company as referred to in clause (h) of section 2 of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002 (58 of 2002);
 (viii) “transfer” shall be deemed to include also the transactions referred to in clause (f) of section 269UA.
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 3]]
-- [[Provisions/central/2002-the-unit-trust-of-india-transfer-of-undertaking-and-repeal-act-edbc24e8ef-e82b698f8d6a#Provision 2]]
-
 ## Provision 80CC
 
 80CC. Deduction in respect of investment in certain new shares.—Omitted by the Finance (No. 2) Act, 1996 (33 of 1996), s. 22 (w.e.f. 1-4-1993).
@@ -2051,11 +1949,6 @@ Explanation.—For the purposes of this sub-section,—
 Explanation.—For the purposes of this section,—
 (i) ”senior citizen” means an individual resident in India who is of the age of sixty years or more at any time during the relevant previous year; * * * * *
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-general-insurance-business-nationalisation-act-15d21c15ed-f1c8ec27cb78#Provision 9]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-
 ## Provision 80DD
 
 80DD. Deduction in respect of maintenance including medical treatment of a dependant who is a person with disability.— (1) Where an assessee, being an individual or a Hindu undivided family, who is a resident in India, has, during the previous year,—
@@ -2083,12 +1976,6 @@ Explanation.—For the purposes of this section,—
 (ii) a person with severe disability referred to in clause (o) of section 2 of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999 (44 of 1999);
 (h) “specified company” means a company as referred to in clause (h) of section 2 of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002 (58 of 2002).
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-national-trust-for-welfare-of-persons-with-autism-cerebral-palsy-m-22f744c7a9-d526a0c084fc#Provision 2]]
-- [[Provisions/central/2002-the-unit-trust-of-india-transfer-of-undertaking-and-repeal-act-edbc24e8ef-e82b698f8d6a#Provision 2]]
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 80DDB
 
 80DDB. Deduction in respect of medical treatment, etc.—Where an assessee who is resident in India has, during the previous year, actually paid any amount for the medical treatment of such disease or ailment as may be specified in the rules made in this behalf by the Board—
@@ -2103,10 +1990,6 @@ Explanation.—For the purposes of this section,—
 (b) in the case of a Hindu undivided family, a member of the Hindu undivided family, dependant wholly or mainly on such individual or Hindu undivided family for his support and maintenance;
 (iii) “insurer” shall have the meaning assigned to it in clause (9) of section 2 of the Insurance Act, 1938 (4 of 1938);
 (iv) “senior citizen” means an individual resident in India who is of the age of sixty years or more at any time during the relevant previous year;
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
 
 ## Provision 80E
 
@@ -2209,12 +2092,6 @@ Explanation 3.—In this section, “charitable purpose” does not include any 
 Explanation 4.—For the purposes of this section, an association or institution having as its object the control, supervision, regulation or encouragement in India of such games or sports as the Central Government may, by notification in the Official Gazette, specify in this behalf, shall be deemed to be an institution established in India for a charitable purpose.
 Explanation 5.—For the removal of doubts, it is hereby declared that no deduction shall be allowed under this section in respect of any donation unless such donation is of a sum of money.
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 7A]]
-- [[Provisions/central/1999-the-national-trust-for-welfare-of-persons-with-autism-cerebral-palsy-m-22f744c7a9-d526a0c084fc#Provision 3]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 135]]
-
 ## Provision 80GG
 
 80GG. Deductions in respect of rents paid.—In computing the total income of an assessee, not being an assessee having any income falling within clause (13A) of section 10, there shall be deducted any expenditure incurred by him in excess of ten per cent of his total income towards payment of rent (by whatever name called) in respect of any furnished or unfurnished accommodation occupied by him for the purposes of his own residence, to the extent to which such excess expenditure does not exceed five thousand rupees per month or twenty-five per cent of his total income for the year, whichever is less, and subject to such other conditions or limitations as may be prescribed, having regard to the area or place in which such accommodation is situated and other relevant considerations:
@@ -2263,10 +2140,6 @@ Explanation.—For the removal of doubts, it is hereby declared that for the pur
 80GGC. Deduction in respect of contributions given by any person to political parties.—In computing the total income of an assessee, being any person, except local authority and every artificial juridical person wholly or partly funded by the Government, there shall be deducted any amount of contribution made by him, in the previous year, to a political party or an electoral trust:
 Provided that no deduction shall be allowed under this section in respect of any sum contributed by way of cash.
 Explanation.—For the purposes of sections 80GGB and 80GGC, “political party” means a political party registered under section 29A of the Representation of the People Act, 1951 (43 of 1951). C.—Deductions in respect of certain incomes
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
 
 ## Provision 80H
 
@@ -2323,10 +2196,6 @@ Explanation.—For the purposes of this section,—
 (i) an area which is comprised within the jurisdiction of a municipality (whether known as a municipality, municipal corporation, notified area committee, town area committee, town committee or by any other name) or a cantonment board and which has a population of not less than ten thousand according to the last preceding census of which the relevant figures have been published before the first day of the previous year; or
 (ii) an area within such distance, not being more than fifteen kilometres from the local limits of any municipality or cantonment board referred to in sub-clause (i), as the Central Government may, having regard to the stage of development of such area (including the extent of, and scope for, urbanisation of such area) and other relevant considerations specify in this behalf by notification in the Official Gazette;
 (b) an industrial undertaking shall be deemed to be a small-scale industrial undertaking which is, on the last day of the previous year, regarded as a small-scale industrial undertaking under section 11B of the Industries (Development and Regulation) Act, 1951 (65 of 1951).
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 11B]]
 
 ## Provision 80HHB
 
@@ -2437,10 +2306,6 @@ Provided that in relation to any assessment year commencing on or after the 1st 
 (d) “supporting manufacturer” means a person being an Indian company or a person (other than a company) resident in India, manufacturing (including processing) goods or merchandise and selling such goods or merchandise to an Export House or a Trading House for the purposes of export;
 (e) “special economic zone” shall have the meaning assigned to it in clause (viii) of the Explanation 2 to section 10A.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 50]]
-
 ## Provision 80HHD
 
 80HHD. Deduction in respect of earnings in convertible foreign exchange.—(1) Where an assessee, being an Indian company or a person (other than a company) resident in India, is engaged in the business of a hotel or of a tour operator, approved by the prescribed authorityin this behalf or of a travel agent, there shall, in accordance with and subject to the provisions of this section, be allowed, in computing the total income of the assessee—
@@ -2487,11 +2352,6 @@ Explanation.—For the purposes of this section,—
 (e) “eligible issue of capital” means an issue made by a public company formed and registered in India and the entire proceeds of the issue is utilised wholly and exclusively for the purpose of carrying on the business of—
 (i) setting up and running of new hotels approved by the prescribed authority; or
 (ii) providing such new facility for the growth of tourism in India, as the Central Government may, by notification in the Official Gazette, specify.
-
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 32]]
 
 ## Provision 80HHE
 
@@ -2940,15 +2800,6 @@ Explanation.—The provisions of Explanations 1 and 2 to sub-section (3) of sect
 20. South Goa Goa
 21. Darjeeling West Bengal
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 11B]]
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 3]]
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 2]]
-- [[Provisions/central/2016-the-real-estate-regulation-and-development-act-a3595ec264-cfc9580feb4b#Provision 2]]
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-
 ## Provision 80J
 
 80J. Deduction in respect of profits and gains from newly established industrial undertakings or ships or hotel business in certain cases.—Omitted by the Finance (No. 2) Act, 1996 (33 of 1996), s. 29 (w.r.e.f. 1-4-1989).
@@ -3010,13 +2861,6 @@ Explanation.—For the purposes of this section,—
 (b) “scheduled bank” shall have the same meaning as assigned to it in clause (e) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934);
 (c) “Special Economic Zone” shall have the same meaning as assigned to it in clause (za) of section 2 of the Special Economic Zones Act, 2005;
 (d) “Unit” shall have the same meaning as assigned to it in clause (zc) of section 2 of the Special Economic Zones Act, 2005.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 23]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 6]]
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
 
 ## Provision 80M
 
@@ -3200,10 +3044,6 @@ Explanation.—For the purposes of this section,—
 80T. Deduction in respect of long-term capital gains in the case of assessees other than companies. Omitted by the Finance Act, 1987 (11 of 1987), s. 38 (w.e.f. 1-4-1988). Original section was inserted by the Finance (No. 2) Act, 1967 (20 of 1967), s. 33 and the Third Schedule (w.e.f. 1-4-1968) in replacement of section 114.
 80TT. Deduction in respect of winnings from lottery. Omitted by the Finance Act, 1986 (23 of 1986), s. 24 (w.e.f. 1-4-1987). Original section was inserted by the Finance Act, 1972 (16 of 1972), s. 22 (w.e.f. 1-4-1972) and amended by the Finance (No. 2) Act, 1980, (w.e.f. 1-4-1981). CA.—Deductions in respect of other incomes
 
-**Citation candidates**
-
-- [[Statutes/central/1970-the-patents-act-2a1b42cc21-bf0d218f54be]]
-
 ## Provision 80TTA
 
 80TTA. Deduction in respect of interest on deposits in savings account.—(1) Where the gross total income of an assesse (other than the assessee referred to in section 80TTB), being an individual or a Hindu undivided family, includes any income by way of interest on deposits (not being time deposits) in a savings account with—
@@ -3215,6 +3055,10 @@ Explanation.—For the purposes of this section,—
 (2) Where the income referred to in this section is derived from any deposit in a savings account held by, or on behalf of, a firm, an association of persons or a body of individuals, no deduction shall be allowed under this section in respect of such income in computing the total income of any partner of the firm or any member of the association or any individual of the body.
 Explanation.—For the purposes of this section, “time deposits” means the deposits repayable on expiry of fixed periods.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/68b80da2d8f66d17-7c6f9d97076a#Provision 2]]
+
 ## Provision 80TTB
 
 80TTB. Deduction in respect of interest on deposits in case of senior citizens.—(1) Where the gross total income of an assessee, being a senior citizen, includes any income by way of interest on deposits with—
@@ -3225,6 +3069,10 @@ Explanation.—For the purposes of this section, “time deposits” means the d
 (ii) in any other case, fifty thousand rupees.
 (2) Where the income referred to in sub-section (1) is derived from any deposit held by, or on behalf of, a firm, an association of persons or a body of individuals, no deduction shall be allowed under this section in respect of such income in computing the total income of any partner of the firm or any member of the association or any individual of the body.
 Explanation.—For the purposes of this section, “senior citizen” means an individual resident in India who is of the age of sixty years or more at any time during the relevant previous year. D.—Other deductions
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/68b80da2d8f66d17-7c6f9d97076a#Provision 2]]
 
 ## Provision 80U
 
@@ -3247,11 +3095,6 @@ RESTRICTION ON CERTAIN DEDUCTIONS IN THE CASE OF COMPANIES Chapter VI-B, omitted
 CHAPTER VII
 INCOMES FORMING PART OF TOTAL INCOME ON WHICH NO INCOME-TAX IS PAYABLE
 81. to 85C. Omitted by the Finance (No. 2) Act, 1967 (20 of 1967), s. 33 and the Third Schedule (w.e.f. 1-4-1968). Provisions of sections 81, 82, 83, 84, 85, 85A, 85B and 85C were incorporated from the same date in sections 80P, 80Q, 10(29), 80J (now omitted), 80K (now omitted), 80M (now omitted), 80N (now omitted) and 80-O, respectively.
-
-**Citation candidates**
-
-- [[Provisions/central/1999-the-national-trust-for-welfare-of-persons-with-autism-cerebral-palsy-m-22f744c7a9-d526a0c084fc#Provision 2]]
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
 
 ## Provision 87A
 
@@ -3695,10 +3538,6 @@ Explanation.—For the purposes of this section,—
 (c) “recognised stock exchange” shall have the meaning assigned to it in clause (ii) of the
 Explanation 1 to sub-section (5) of section 43.
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 112
 
 112. Tax on long-term capital gains.—(1) Where the total income of an assessee includes any income, arising from the transfer of a long-term capital asset, which is chargeable under the head “Capital gains”, the tax payable by the assessee on the total income shall be the aggregate of,—
@@ -3725,10 +3564,6 @@ Explanation.—For the purposes of this sub-section,—
 (2) Where the gross total income of an assessee includes any income arising from the transfer of a long-term capital asset, the gross total income shall be reduced by the amount of such income and the deduction under Chapter VI-A shall be allowed as if the gross total income as so reduced were the gross total income of the assessee.
 (3) Where the total income of an assessee includes any income arising from the transfer of a long-term capital asset, the total income shall be reduced by the amount of such income and the rebate under section 88 shall be allowed from the income-tax on the total income as so reduced.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-
 ## Provision 112A
 
 112A. Tax on longterm capital gains in certain cases.—(1) Notwithstanding anything contained in section 112, the tax payable by an assessee on his total income shall be determined in accordance with the provisions of sub-section (2), if—
@@ -3753,10 +3588,6 @@ Provided that the percentage of equity shareholding or unit held in respect of t
 (b) “International Financial Services Centre” shall have the meaning assigned to it in clause (q) of section 2 of the Special Economic Zones Act, 2005;
 (c) “recognised stock exchange” shall have the meaning assigned to it in clause (ii) of
 Explanation 1 to clause (5) of section 43.
-
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
 
 ## Provision 113
 
@@ -3894,10 +3725,6 @@ Provided that in case of income arising from the transfer of a long-term capital
 Explanation.—For the purposes of this section,—
 (a) the expression “Foreign Institutional Investor” means such investor as the Central Government may, by notification in the Official Gazette, specify in this behalf;
 (b) the expression “securities” shall have the meaning assigned to it in clause (h) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956).
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
 
 ## Provision 115B
 
@@ -4040,10 +3867,6 @@ Explanation.—A person shall be deemed to be of Indian origin if he, or either 
 (iv) any security of the Central Government as defined in clause (2) of section 2 of the Public Debt Act, 1944 (18 of 1944);
 (v) such other assets as the Central Government may specify in this behalf by notification in the Official Gazette.
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-
 ## Provision 115D
 
 115D. Special provision for computation of total income of non-residents.—(1) No deduction in respect of any expenditure or allowance shall be allowed under any provision of this Act in computing the investment income of a non-resident Indian.
@@ -4135,6 +3958,11 @@ Explanation.—For the purposes of this clause, “net worth” shall have the m
 (ix) the amount of profits eligible for deduction under section 80HHE, computed under sub-section (3) of that section.
 (3) Nothing contained in sub-section (1) shall affect the determination of the amounts in relation to the relevant previous year to be carried forward to the subsequent year or years under the provisions of sub-section (2) of section 32 or sub-section (3) of section 32A or clause (ii) of sub-section (1) of section 72 or section 73 or section 74 or sub-section (3) of section 74A.
 (4) Save as otherwise provided in this section, all other provisions of this Act shall apply to every assessee, being a company, mentioned in this section.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 17]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 3]]
 
 ## Provision 115JAA
 
@@ -4247,11 +4075,8 @@ SPECIAL PROVISIONS RELATING TO CERTAIN PERSONS OTHER THAN A COMPANY
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 129]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 210]]
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-- [[Statutes/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 17]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 3]]
 
 ## Provision 115JC
 
@@ -4300,10 +4125,6 @@ Provided that where the amount of tax credit in respect of any income-tax paid i
 CHAPTER XIIBB
 SPECIAL PROVISIONS RELATING TO CONVERSION OF INDIAN BRANCH OF A FOREIGN BANK INTO A
 SUBSIDIARY COMPANY
-
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
 
 ## Provision 115JG
 
@@ -4376,10 +4197,6 @@ Explanation.—For the purposes of this sub-section,—
 (b) “unit” means a unit established in an International Financial Services Centre, on or after the 1st day of April, 2016;
 (c) “convertible foreign exchange” means foreign exchange which is for the time being treated by the Reserve Bank of India as convertible foreign exchange for the purposes of the Foreign Exchange Management Act, 1999 (42 of 1999) and the rules made thereunder.
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 115P
 
 115P. Interest payable for non-payment of tax by domestic companies.—Where the principal officer of a domestic company and the company fails to pay the whole or any part of the tax on distributed profits referred to in sub-section (1) of section 115-O, within the time allowed under sub-section (3) of that section, he or it shall be liable to pay simple interest at the rate of one per cent. for every month or part thereof on the amount of such tax for the period beginning on the date immediately after the last date on which such tax was payable and ending with the date on which the tax is actually paid.
@@ -4442,10 +4259,6 @@ Explanation.—For the purposes of this sub-section,—
 
 115S. Interest payable for non-payment of tax.—Where the person responsible for making payment of the income distributed by the specified company as referred to in clause (h) of section 2 of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002 (58 of 2002) or a Mutual Fund and the specified company or the Mutual Fund, as the case may be, fails to pay the whole or any part of the tax referred to in sub-section (1) or sub-section (2) of section 115R, within the time allowed under sub-section (3) of that section, he or it shall be liable to pay simple interest at the rate of one per cent. every month or part thereof on the amount of such tax for the period beginning on the date immediately after the last date on which such tax was payable and ending with the date on which the tax is actually paid.
 
-**Citation candidates**
-
-- [[Provisions/central/2002-the-unit-trust-of-india-transfer-of-undertaking-and-repeal-act-edbc24e8ef-e82b698f8d6a#Provision 2]]
-
 ## Provision 115T
 
 115T. Unit Trust of India or Mutual Fund to be an assessee in default.—If any person responsible for making payment of the income distributed by the specified company as referred to in clause (h) of section 2 of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002 (58 of 2002) or a Mutual Fund and the specified company or the Mutual Fund, as the case may be, does not pay tax, as is referred to in sub-section (1) or sub-section (2) of section 115R, then, he or it shall be deemed to be an assessee in default in respect of the amount of tax payable by him or it and all the provisions of this Act for the collection and recovery of income-tax shall apply.
@@ -4458,10 +4271,6 @@ Explanation.—For the purposes of this Chapter,—
 CHAPTER XIIEA
 SPECIAL PROVISIONS RELATING TO TAX ON DISTRIBUTED
 INCOME BY SECURITISATION TRUSTS
-
-**Citation candidates**
-
-- [[Provisions/central/2002-the-unit-trust-of-india-transfer-of-undertaking-and-repeal-act-edbc24e8ef-e82b698f8d6a#Provision 2]]
 
 ## Provision 115TA
 
@@ -4501,10 +4310,6 @@ Explanation.—For the purposes of this Chapter,—
 CHAPTER XIIEB
 SPECIAL PROVISIONS RELATING TO TAX ON ACCRETED INCOME OF CERTAIN TRUSTS AND
 INSTITUTIONS
-
-**Citation candidates**
-
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 2]]
 
 ## Provision 115TD
 
@@ -4622,10 +4427,6 @@ SPECIAL PROVISIONS RELATING TO INCOME OF SHIPPING COMPANIES A.—Meaning of cert
 (l) “tonnage tax company” means a qualifying company in relation to which tonnage tax option is in force;
 (m) “tonnage tax scheme” means a scheme for computation of profits and gains of business of operating qualifying ships under the provisions of this Chapter. B.—Computation of tonnage income from business of operating qualifying ships
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 115VA
 
 115VA. Computation of profits and gains from the business of operating qualifying ships.— Notwithstanding anything to the contrary contained in sections 28 to 43C, in the case of a company, the income from the business of operating qualifying ships, may, at its option, be computed in accordance with the provisions of this Chapter and such income shall be deemed to be the profits and gains of such business chargeable to tax under the head “Profits and gains of business or profession”.
@@ -4657,10 +4458,6 @@ Explanation.—For the purposes of this section, “place of effective managemen
 (v) harbour and river ferries;
 (vi) offshore installations;
 (viii) a qualifying ship which is used as a fishing vessel for a period of more than thirty days during a previous year.
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
 
 ## Provision 115VE
 
@@ -4848,10 +4645,6 @@ Explanation.—For the purposes of this section, “accountant” shall have the
 (b) having a length of twenty-four metres or more, an international tonnage certificate issued under the provisions of the Convention on Tonnage Measurement of Ships, 1969, as specified in the Merchant Shipping (Tonnage Measurement of Ship) Rules, 1987 made under the Merchant Shipping Act, 1958 (44 of 1958);
 (ii) in case of ships registered outside India, a licence issued by the Director-General of Shipping under section 406 or section 407 of the Merchant Shipping Act, 1958 (44 of 1958) specifying the net tonnage on the basis of Tonnage Certificate issued by the Flag State Administration where the ship is registered or any other evidence acceptable to the Director-General of Shipping produced by the ship owner while seeking permission for chartering in the ship. E.—Amalgamation and demerger of shipping companies
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 115VY
 
 115VY. Amalgamation.—Where there has been an amalgamation of a company with another company or companies, then, subject to the other provisions of this section, the provisions relating to the tonnage tax scheme shall, as far as may be, apply to the amalgamated company if it is a qualifying company:
@@ -4901,10 +4694,6 @@ INCOME-TAX ON FRINGE BENEFITS A.—Meaning of certain expressions
 Provided that any person eligible for exemption under clause (23C) of section 10 or registered under section 12AA or a political party registered under section 29A of the Representation of the People Act, 1951 (43 of 1951) shall not be deemed to be an employer for the purposes of this Chapter;
 (b) “fringe benefit tax” or “tax” means the tax chargeable under section 115WA. B.—Basis of charge
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
-
 ## Provision 115WA
 
 115WA. Charge of fringe benefit tax.—(1) In addition to the income-tax charged under this Act, there shall be charged for every assessment year commencing on or after the 1st day of April, 2006, additional income-tax (in this Act referred to as fringe benefit tax) in respect of the fringe benefits provided or deemed to have been provided by an employer to his employees during the previous year at the rate of thirty per cent on the value of such fringe benefits.
@@ -4942,10 +4731,6 @@ Explanation.—For the purposes of this clause, any expenditure incurred or paym
 (v) sponsor a sportsman, being an employee; or
 (vi) organise sports events for employees, shall not be considered as expenditure for employees’ welfare; (F) conveyance; *** (G) use of hotel, boarding and lodging facilities; (H) repair, running (including fuel), maintenance of motor cars and the amount of depreciation thereon; (I) repair, running (including fuel) and maintenance of aircrafts and the amount of depreciation thereon; (J) use of telephone (including mobile phone) other than expenditure on leased telephone lines; (L) festival celebrations; (M) use of health club and similar facilities; (N) use of any other club facilities; (O) gifts; and (P) scholarships; (Q) tour and travel (including foreign travel).
 (3) For the purposes of sub-section (1), the privilege, service, facility or amenity does not include perquisites in respect of which tax is paid or payable by the employee or any benefit or amenity in the nature of free or subsidised transport or any such allowance provided by the employer to his employees for journeys by the employees from their residence to the place of work or such place of work to the place of residence.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
 
 ## Provision 115WC
 
@@ -5251,7 +5036,6 @@ Explanation 2.—In this section, the word “proceeding” means any proceeding
 
 - [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 131]]
 - [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 142]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 132A
 
@@ -5372,10 +5156,6 @@ Explanation.—In this section, the term “proceeding” shall have the meaning
 CHAPTER XIV
 PROCEDURE FOR ASSESSMENT
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-
 ## Provision 139
 
 139. Return of income.— (1) Every person,—
@@ -5468,10 +5248,6 @@ Provided that where the return is not accompanied by proof of the tax, if any, c
 (e) where the accounts of the assessee have been audited, the return is accompanied by copies of the audited profit and loss account and balance sheet and the auditor’s report and, where an audit of cost accounts of the assessee has been conducted under section 233B of the Companies Act, 1956 (1 of 1956), also the report under that section;
 (f) where regular books of account are not maintained by the assessee, the return is accompanied by a statement indicating the amounts of turnover or, as the case may be, gross receipts, gross profit, expenses and net profit of the business or profession and the basis on which such amounts have been computed, and also disclosing the amounts of total sundry debtors, sundry creditors, stock-in-trade and cash balance as at the end of the previous year.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-
 ## Provision 139A
 
 139A. Permanent account number.—(1) Every person,—
@@ -5538,10 +5314,6 @@ Explanation.—For the purposes of this section, the expressions—
 (i) “Aadhaar number”, “Enrolment” and “resident” shall have the same meanings respectively assigned to them in clauses (a), (m) and (v) of section 2 of the Aadhaar (Targeted Delivery of Financial and other Subsidies, Benefits and Services) Act, 2016;
 (ii) “Enrolment ID” means a 28 digit Enrolment Identification Number issued to a resident at the time of enrolment.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-
 ## Provision 139B
 
 139B. Scheme for submission of returns through Tax Return Preparers.—(1) For the purpose of enabling any specified class or classes of persons in preparing and furnishing returns of income, the Board may, without prejudice to the provisions of section 139, frame a Scheme, by notification in the Official Gazette, providing that such persons may furnish their returns of income through a Tax Return Preparer authorised to act as such under the Scheme.
@@ -5594,10 +5366,6 @@ Explanation.––For the purposes of this clause the expressions “insolvency 
 (dd) in the case of a political party referred to in sub-section (4B) of section 139, by the chief executive officer of such party (whether such chief executive officer is known as secretary or by any other designation);
 (e) in the case of any other association, by any member of the association or the principal officer thereof; and
 (f) in the case of any other person, by that person or by some person competent to act on his behalf.
-
-**Citation candidates**
-
-- [[Statutes/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48]]
 
 ## Provision 140A
 
@@ -5665,11 +5433,6 @@ Provided that where any direction for audit under sub-section (2A) is issued by 
 (6) The Valuation Officer shall send a copy of the report of the estimate made under sub-section (4) or sub-section (5), as the case may be, to the Assessing Officer and the assessee, within a period of six months from the end of the month in which a reference is made under sub-section (1).
 (7) The Assessing Officer may, on receipt of the report from the Valuation Officer, and after giving the assessee an opportunity of being heard, take into account such report in making the assessment or reassessment.
 Explanation.—In this section, “Valuation Officer” has the same meaning as in clause (r) of section 2 of the Wealth-tax Act, 1957 (27 of 1957).
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449#Provision 38A]]
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
 
 ## Provision 143
 
@@ -5843,10 +5606,6 @@ Explanation 2.—For the purposes of this section,—
 (b) “recognised stock exchange” shall have the meaning assigned to it in clause (ii) of
 Explanation 1 to clause (5) of section 43;
 (c) “scheduled bank” shall have the meaning assigned to it in clause (ii) of the Explanation to clause (viia) of sub-section (1) of section 36.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 145B
 
@@ -6612,19 +6371,11 @@ Provided that this sub-section shall not in any case have the effect of reducing
 (5) Where any contribution made by an employer, including interest on such contributions, if any, in an approved superannuation fund is paid to the employee, tax on the amount so paid shall be deducted by the trustees of the fund to the extent provided in rule 6 of Part B of the Fourth Schedule.
 (6) For the purposes of deduction of tax on salary payable in foreign currency, the value in rupees of such salary shall be calculated at the prescribedrate of exchange.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 192A
 
 192A. Payment of accumulated balance due to an employee.—Notwithstanding anything contained in this Act, the trustees of the Employees’ Provident Fund Scheme, 1952, framed under section 5 of the Employees’ Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952) or any person authorised under the scheme to make payment of accumulated balance due to employees, shall, in a case where the accumulated balance due to an employee participating in a recognised provident fund is includible in his total income owing to the provisions of rule 8 of Part A of the Fourth Schedule not being applicable, at the time of payment of the accumulated balance due to the employee, deduct income-tax thereon at the rate of ten per cent:
 Provided that no deduction under this section shall be made where the amount of such payment or, as the case may be, the aggregate amount of such payment to the payee is less than fifty thousand rupees:
 Provided further that any person entitled to receive any amount on which tax is deductible under this section shall furnish his Permanent Account Number to the person responsible for deducting such tax, failing which tax shall be deducted at the maximum marginal rate.
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-employees-provident-funds-and-miscellaneous-provisions-act-ba09e9c89d-a521bb469e76#Provision 5]]
 
 ## Provision 193
 
@@ -6646,10 +6397,6 @@ Provided that nothing contained in this clause shall apply to the interest excee
 (ix) any interest payable on any security issued by a company, where such security is in dematerialised form and is listed on a recognised stock exchange in India in accordance with the Securities Contracts (Regulation) Act, 1956 (42 of 1956) and the rules made thereunder.
 Explanation ***.—For the purposes of this section, where any income by way of interest on securities is credited to any account, whether called “Interest payable account” or “Suspense account” or by any other name, in the books of account of the person liable to pay such income, such crediting shall be deemed to be credit of such income to the account of the payee and the provisions of this section shall apply accordingly.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-general-insurance-business-nationalisation-act-15d21c15ed-f1c8ec27cb78#Provision 16]]
-
 ## Provision 194
 
 194. Dividends.—The principal officer of an Indian company or a company which has made the prescribed arrangements for the declaration and payment of dividends (including dividends on preference shares) within India, shall, before making any payment in cash or before issuing any cheque or warrant in respect of any dividend or before making any distribution or payment to a shareholder, who is resident in India, of any dividend within the meaning of sub-clause (a) or sub-clause (b) or sub-clause (c) or sub-clause (d) or sub-clause (e) of clause (22) of section 2, deduct from the amount of such dividend, income-tax *** at the rates in force:
@@ -6661,10 +6408,6 @@ Provided further that the provisions of this section shall not apply to such inc
 (b) the General Insurance Corporation of India (hereafter in this proviso referred to as the Corporation) or to any of the four companies (hereafter in this proviso referred to as such company), formed by virtue of the schemes framed under sub-section (1) of section 16 of the General Insurance Business (Nationalisation) Act, 1972 (57 of 1972), in respect of any shares owned by the Corporation or such company or in which the Corporation or such company has full beneficial interest;
 (c) any other insurer in respect of any shares owned by it or in which it has full beneficial interest:
 Provided also that no such deduction shall be made in respect of any dividends referred to in section 115-O.
-
-**Citation candidates**
-
-- [[Provisions/central/1972-the-general-insurance-business-nationalisation-act-15d21c15ed-f1c8ec27cb78#Provision 16]]
 
 ## Provision 194A
 
@@ -6749,10 +6492,6 @@ Explanation.—For the purposes of this section,—
 (d) catering;
 (e) manufacturing or supplying a product according to the requirement or specification of a customer by using material purchased from such customer, but does not include manufacturing or supplying a product according to the requirement or specification of a customer by using material purchased from a person, other than such customer.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 194D
 
 194D. Insurance commission.—Any person responsible for paying to a resident any income by way of remuneration or reward, whether by way of commission or otherwise, for soliciting or procuring insurance business (including business relating to the continuance, renewal or revival of policies of insurance) shall, at the time of credit of such income to the account of the payee or at the time of payment thereof in cash or by issue of a cheque or draft or by any other mode, whichever is earlier, deduct income-tax thereon at the rates in force:
@@ -6820,10 +6559,6 @@ Explanation.—For the purposes of this section,—
 (4) In a case where the tax is required to be deducted as per the provisions of section 206AA, such deduction shall not exceed the amount of rent payable for the last month of the previous year or the last month of the tenancy, as the case may be.
 Explanation.—For the purposes of this section, “rent” means any payment, by whatever name called, under any lease, sub-lease, tenancy or any other agreement or arrangement for the use of any land or building or both. 194-IC. Payment under specified agreement.—Notwithstanding anything contained in section 194-IA, any person responsible for paying to a resident any sum by way of consideration, not being consideration in kind, under the agreement referred to in sub-section (5A) of section 45, shall at the time of credit of such sum to the account of the payee or at the time of payment thereof in cash or by issue of a cheque or draft or by any other mode, whichever is earlier, deduct an amount equal to ten per cent. of such sum as income-tax thereon.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-
 ## Provision 194J
 
 194J. Fees for professional or technical services.—(1) Any person, not being an individual or a Hindu undivided family, who is responsible for paying to a resident any sum by way of—
@@ -6864,10 +6599,6 @@ Provided further that no deduction shall be made under this section where such p
 Explanation.—For the purposes of this section,—
 (i) “agricultural land” means agricultural land in India including land situate in any area referred to in items (a) and (b) of sub-clause (iii) of clause (14) of section 2;
 (ii) “immovable property” means any land (other than agricultural land) or any building or part of a building.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 96]]
 
 ## Provision 194LB
 
@@ -6913,10 +6644,6 @@ Explanation.—For the purpose of this section—
 (a) “foreign currency” shall have the meaning assigned to it in clause (m) of section 2 of the Foreign Exchange Management Act, 1999 (42 of 1999);
 (b) ”specified company” means an Indian company.
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-
 ## Provision 194LD
 
 194LD. Income by way of interest on certain bonds and Government securities.—(1) Any person who is responsible for paying to a person being a Foreign Institutional Investor or a Qualified Foreign Investor, any income by way of interest referred to in sub-section (2), shall, at the time of credit of such income to the account of the payee or at the time of payment of such income in cash or by the issue of a cheque or draft or by any other mode, whichever is earlier, deduct income-tax thereon at the rate of five per cent.
@@ -6928,11 +6655,6 @@ Explanation.—For the purpose of this section,—
 (a) “Foreign Institutional Investor” shall have the meaning assigned to it in clause (a) of the Explanation to section 115AD;
 (b) “Government security” shall have the meaning assigned to it in clause (b) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956);
 (c) “Qualified Foreign Investor” shall have the meaning assigned to it in the Circular No. Cir/IMD/DF/14/2011, dated the 9th August, 2011, as amended from time to time, issued by the Securities and Exchange Board of India, under section 11 of the Securities and Exchange Board of India Act, 1992 (15 of 1992).
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 11]]
 
 ## Provision 195
 
@@ -7007,10 +6729,6 @@ Explanation.—For the purposes of this sub-section “Offshore Banking Unit” 
 (1E) Notwithstanding anything contained in this Chapter, no deduction of tax shall be made from any payment to any person for, or on behalf of, the New Pension System Trust referred to in clause (44) of section 10.
 (1F) Notwithstanding anything contained in this Chapter, no deduction of tax shall be made from such specified payment to such institution, association or body or class of institutions, associations or bodies as may be notified by the Central Government in the Official Gazette, in this behalf.
 (2) The person responsible for paying any income of the nature referred to in sub-section (1) or sub-section (1A) or sub-section (1C) shall deliver or cause to be delivered to the Principal Chief Commissioner or Chief Commissioner or Principal Commissioner or Commissioner one copy of the declaration referred to in sub-section (1) or sub-section (1A) or sub-section (1C) on or before the seventh day of the month next following the month in which the declaration is furnished to him.
-
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
 
 ## Provision 198
 
@@ -7104,10 +6822,6 @@ Explanation.—For the purposes of this section, the expression “accountant”
 Explanation.—For the purposes of this section,—
 (a) “non-resident Indian” and “foreign exchange asset” shall have the meanings assigned to them in Chapter XII-A;
 (b) “authorised person” shall have the meaning assigned to it in clause (c) of section 2 of the Foreign Exchange Management Act, 1999 (42 of 1999).
-
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
 
 ## Provision 205
 
@@ -7367,10 +7081,6 @@ Provided also that where any application is pending as on the 1st day of June, 2
 (6) Where an assessee has presented an appeal under section or section 246A the Assessing Officer may, in his discretion and subject to such conditions as he may think fit to impose in the circumstances of the case, treat the assessee as not being in default in respect of the amount in dispute in the appeal, even though the time for payment has expired, as long as such appeal remains undisposed of.
 (7) Where an assessee has been assessed in respect of income arising outside India in a country the laws of which prohibit or restrict the remittance of money to India, the Assessing Officer shall not treat the assessee as in default in respect of that part of the tax which is due in respect of that amount of his income which, by reason of such prohibition or restriction, cannot be brought into India, and shall continue to treat the assessee as not in default in respect of such part of the tax until the prohibition or restriction is removed.
 Explanation.—For the purposes of this section, income shall be deemed to have been brought into India if it has been utilised or could have been utilised for the purposes of any expenditure actually incurred by the assessee outside India or if the income, whether capitalised or not, has been brought into India in any form.
-
-**Citation candidates**
-
-- [[Provisions/central/1964-the-taxation-laws-continuation-and-validation-of-recovery-proceedings-a8e65bdd35-48ba00b37d27#Provision 3]]
 
 ## Provision 221
 
@@ -7937,8 +7647,7 @@ Provided that the Chairman, Vice-Chairman and Member appointed before the commen
 
 **Citation candidates**
 
-- [[Provisions/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74#Provision 23A]]
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 28E]]
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 245P
 
@@ -8140,6 +7849,10 @@ Explanation.—For the purposes of this sub-section,—
 
 252A. Qualifications, terms and conditions of service of President, Vice-President and Member.—Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the President, Vice-President and other Members of the Appellate Tribunal appointed after the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall be governed by the provisions of section 184 of that Act:
 Provided that the President, Vice-President and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 (7 of 2017) had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 253
 
@@ -8378,10 +8091,6 @@ Explanation.—For the purposes of this sub-clause, a lease which provides for t
 (ii) in relation to any immovable property of the nature referred to in sub-clause (ii) of clause
 (e), means the doing of anything (whether by way of transfer of shares in a co-operative society or company or by way of any agreement or arrangement or in any other manner whatsoever) which has the effect of transferring, or enabling the enjoyment of, such property.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
-
 ## Provision 269AB
 
 269AB. Registration of certain transactions.—(1) The following transactions, that is to say,—
@@ -8391,10 +8100,6 @@ Explanation.—For the purposes of this sub-clause, a lease which provides for t
 (a) be in the prescribed form;
 (b) set forth such particulars as may be prescribed; and
 (c) be verified in the prescribed manner, and registered with the competent authority, in such manner and within such time as may be prescribed, by each of the parties to such transaction or by any of the parties to such transaction acting on behalf of himself and on behalf of the other parties.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
 
 ## Provision 269B
 
@@ -8513,10 +8218,6 @@ Provided that in a case where, under the agreement between the parties concerned
 (a) under clause (iii) of sub-section (1) of section 271, for concealing the particulars or furnishing inaccurate particulars of so much of his income as is utilised by him for paying to the transferor, by way of consideration for the property, any amount in excess of the apparent consideration for the property, notwithstanding that such amount is included in the income of the transferee;
 (b) under clause (iii) of sub-section (1) of section 18 of the Wealth-tax Act, 1957 (27 of 1957), for concealing the particulars or furnishing inaccurate particulars of so much of his assets as are utilised by him for paying to the transferor, by way of consideration for the property, any amount in excess of the apparent consideration for the property, notwithstanding that such assets are included in the net wealth of the transferee.
 
-**Citation candidates**
-
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
-
 ## Provision 269K
 
 269K. Payment or deposit of compensation.—(1) The amount of compensation payable in accordance with the provisions of section 269J for the acquisition of any immovable property shall be tendered to the person or persons entitled thereto, as soon as may be, after the property becomes vested in the Central Government under sub-section (4) of section 269-I:
@@ -8538,11 +8239,6 @@ Provided that nothing herein contained shall affect the liability of any person 
 (3) If in an appeal under section 269G against the order for acquisition of any immovable property, the fair market value of such property is in dispute, the Appellate Tribunal shall, on a request being made in this behalf by the competent authority, give an opportunity of being heard to any Valuation Officer nominated for the purpose by the competent authority.
 Explanation.—In this section, “Valuation Officer” has the same meaning as in clause (r) of section 2 of the Wealth-tax Act, 1957 (27 of 1957).
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449#Provision 38A]]
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
-
 ## Provision 269M
 
 269M. Powers of competent authority.—The competent authority shall have, for the purposes of this Chapter, all the powers that a Principal Commissioner or Commissioner has, for the purposes of this Act, under section 131.
@@ -8559,10 +8255,6 @@ Explanation.—In this section,—
 Explanation.—In this section,—
 (i) “authorised representative” has the same meaning as in section 288;
 (ii) “registered valuer” has the same meaning as in clause (oaa) of section 2 of the Wealth-tax Act, 1957 (27 of 1957).
-
-**Citation candidates**
-
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
 
 ## Provision 269P
 
@@ -8610,10 +8302,6 @@ Explanation.—For the purposes of this section,—
 (ii) “co-operative bank” shall have the same meaning as assigned to it in Part V of the Banking Regulation Act, 1949 (10 of 1949);
 (iii) “loan or deposit” means loan or deposit of money;
 (iv) “specified sum” means any sum of money receivable, whether as advance or otherwise, in relation to transfer of an immovable property, whether or not the transfer takes place.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 269ST
 
@@ -8685,10 +8373,6 @@ Explanation.—For the purposes of this sub-clause, “land, building, part of a
 (i) in relation to any immovable property referred to in sub-clause (i) of clause (d), means transfer of such property by way of sale or exchange or lease for a term of not less than twelve years, and includes allowing the possession of such property to be taken or retained in part performance of a contract of the nature referred to in section 53A of the Transfer of Property Act, 1882 (4 of 1882).
 Explanation.—For the purposes of this sub-clause, a lease which provides for the extension of the term thereof by a further term or terms shall be deemed to be a lease for a term of not less than twelve years, if the aggregate of the term for which such lease is to be granted and the further term or terms for which it can be so extended is not less than twelve years;
 (ii) in relation to any immovable property of the nature referred to in sub-clause (ii) of clause (d), means the doing of anything (whether by way of admitting as a member of or by way of transfer of shares in a co-operative society or company or other association of persons or by way of any agreement or arrangement or in any other manner whatsoever) which has the effect of transferring, or enabling the enjoyment of, such property.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
 
 ## Provision 269UB
 
@@ -9075,11 +8759,6 @@ Explanation.––For the purposes of this section,—
 (a) “accountant” means an accountant referred to in the Explanation below sub-section (2) of section 288;
 (b) “merchant banker” means Category I merchant banker registered with the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992.
 (c) “registered valuer” means a person defined in clause (oaa) of section 2 of the Wealth-tax Act, 1957.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
 
 ## Provision 272
 
@@ -9494,10 +9173,6 @@ Provided that where the Assessing Officer is satisfied that a guarantee from a s
 (9) Where the Assessing Officer is satisfied that the guarantee referred to in sub-section (3) is not required any more to protect the interests of the revenue, he shall release that guarantee forthwith.
 Explanation.—For the purposes of this section, the expression “scheduled bank” shall mean a bank included in the Second Schedule to the Reserve Bank of India Act, 1934 (2 of 1934).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45]]
-
 ## Provision 282
 
 282. Service of notice generally.—(1) The service of a notice or summon or requisition or order or any other communication under this Act (hereafter in this section referred to as “communication”) may be made by delivering or transmitting a copy thereof, to the person therein named,—
@@ -9507,10 +9182,6 @@ Explanation.—For the purposes of this section, the expression “scheduled ban
 (d) by any other means of transmission of documents as provided by rules made by the Board in this behalf.
 (2) The Board may make rules providing for the addresses (including the address for electronic mail or electronic mail message) to which the communication referred to in sub-section (1) may be delivered or transmitted to the person therein named.
 Explanation.—For the purposes of this section, the expressions “electronic mail” and “electronic mail message” shall have the meanings as assigned to them in Explanation to section 66A of the Information Technology Act, 2000 (21 of 2000).
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 66A]]
 
 ## Provision 282A
 
@@ -9577,11 +9248,7 @@ Provided further that the value or, as the case may be, the aggregate value of s
 
 **Citation candidates**
 
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
+- [[Provisions/additional/act/central/68b80da2d8f66d17-7c6f9d97076a#Provision 2]]
 
 ## Provision 286
 
@@ -9651,10 +9318,6 @@ Explanation.—In the case of a firm, company or other association of persons, t
 287A. Appearance by registered valuer in certain matters.—Any assessee who is entitled or required to attend before any income-tax authority or the Appellate Tribunal in connection with any matter relating to the valuation of any asset, otherwise than when required under section 131 to attend personally for examination on oath or affirmation, may attend by a registered valuer.
 Explanation.—In this section, “registered valuer” has the same meaning as in clause (oaa) of section 2 of the Wealth-tax Act, 1957 (27 of 1957).
 
-**Citation candidates**
-
-- [[Statutes/central/1957-the-wealth-tax-act-7b8e644ed5-1f8c93ccd449]]
-
 ## Provision 288
 
 288. Appearance by authorised representative.—(1) Any assessee who is entitled or required to attend before any income-tax authority or the Appellate Tribunal in connection with any proceeding under this Act otherwise than when required under section 131 to attend personally for examination on oath or affirmation, may, subject to the other provisions of this section, attend by an authorised representative.
@@ -9704,11 +9367,6 @@ Explanation.—For the purposes of this section, “relative” in relation to a
 (e) any lineal ascendant or descendant of the spouse of the individual;
 (f) spouse of a person referred to in clause (b), clause (c), clause (d) or clause (e);
 (g) any lineal descendant of a brother or sister of either the individual or the spouse of the individual.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
 
 ## Provision 288A
 

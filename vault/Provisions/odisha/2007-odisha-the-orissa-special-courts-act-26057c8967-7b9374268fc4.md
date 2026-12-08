@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF SPECIAL COURTS
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 13]]
-
 ## Provision 3
 
 3. Establish- ment of Special Courts.—(1) The State Government shall, for the purpose of speedy trial of offence, by notification, establish as many Courts as considered adequate to be called Special Courts.

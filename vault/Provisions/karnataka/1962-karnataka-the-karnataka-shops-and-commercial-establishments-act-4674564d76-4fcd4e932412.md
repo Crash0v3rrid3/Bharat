@@ -274,12 +274,6 @@ Provided that no person shall be required under this section to answer any quest
 
 28. Inspectors to be public servants.—Every person appointed or declared under section 26 to be an Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.
 
-## Provision 29
-
-29. Employer to produce registers, records, etc., for inspection.— Every employer shall on demand, produce for inspection of an Inspector, all registers, records and notices required to be kept under and for the purposes of this Act.
-CHAPTER VIII
-OFFENCES, PENALTIES AND PROCEDURE
-
 ## Provision 30
 
 30. Penalties.—(1) Whoever contravenes any of the provisions of section 4, 5, 6, 6A 7, 9, 10, 11, 12, 13, 15, 16, x x x 25 and 39, shall, on conviction, be punished with fine, which, for a first offence, may extend to one thousand rupees and, for a second or any subsequent offence, may extend to two thousand rupees.
@@ -349,10 +343,6 @@ Provided that where misconduct of an employee is brought on record with proof at
 
 42. Repeal and savings.—The Bombay Shops and Establishments Act, 1948 (Bombay Act LXXIX of 1948), as in force in the Belgaum Area, the Hyderabad Shops and Establishments Act, 1951 (Hyderabad Act X of 1951), as in force in the Gulbarga Area, the Madras Shops and Establishments Act, 1947 (Madras Act XXXVI of 1947), as in force in the Mangalore and Kollegal Area, and the Mysore Shops and Establishments Act, 1948 (Mysore Act II of 1948), as in force in the Mysore Area, are hereby repealed:
 Provided that section 6 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899) shall be applicable in respect of such repeal and sections 8 and 24 of the said Act shall be applicable as if the said Acts had been repealed and re-enacted by this Act.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 
 ## Provision 43
 

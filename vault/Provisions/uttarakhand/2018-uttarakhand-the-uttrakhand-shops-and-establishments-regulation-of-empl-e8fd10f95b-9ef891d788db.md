@@ -164,7 +164,3 @@ Provided that, no such order shall be made after the expiry of the period of two
 (2) Notwithstanding such repeal anything done or any action taken under the said Act shall be deemed to have been done or taken under this Act is not in consistent of the provision of this Act.
 (3) The details of special matters in this section for the purpose of affect of this repeal shall not be determined contradictory of general use or affected to him of the provision of section 6 of the General Clauses Act, 1897.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

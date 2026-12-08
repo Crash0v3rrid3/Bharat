@@ -11,9 +11,24 @@ Original: [[Statutes/central/2015-punjab-street-vendors-protection-of-livelihood
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.- (1) In these rules, unless the context otherwise requires,-
+(a) "Act" means the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Central Act No. 7 of 2014)
+(b) "Director'' means the Director. Local Government, Punjab;
+(c) "financial year" means a year beginning on the 1 st April and ending on 31• March;
+(d) "Form" means a Form appended to these rules: r
+(e) "section" means a section of 'ci Act;
+(f) "State Government" means th. Government of the Stale of Punjab in the Department of Local Go\'ernmen'; and
+(g) "urban area" means an area:.1;.:,1g within the jurisdiction of a Municipal Corporation, a Municipal Council or a Nagar Panchayat.
+(2) The words and expressions used in these rules, but not defined, shall have the same meanings as assigned to those words and expressions in the Act.
+
 ## Provision 3
 
 3. Serticn,s 4 and 36.—Age for street vending.· No person shall be issued a certificate of vending under section 4. unless he has completed the age of eighteen years.
+
+## Provision 4
+
 4. Appeal ftom decision of Town Vending Committee.- (1) Any person. who is aggrieved by any decision of the Town Vending Committee with respect to issue of certificate of vending under section 6 or cancellation or suspension of certificale of,ending under section 10, may file an appeat to the local authority concerned, in \Wiling by way of application, in Form I on plain paper, within a period of thi · days from the date of such decision.
 (2) A self attested copy of toe d. i:;:;iibn under appeal shall be annexed with the application of appeal by the a ''.>'- ant.
 (3) No appeal shall be entertai.-,<i!o by the local authority unless a fee of rupees fifty is deposited in cash in the office of the local authority against a receipt and a copy thereof is also annexed with the application of appeal.
@@ -21,6 +36,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that the local authority may, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time, entertain an appeal, after the expiry of the period stipulated for preferring appeal under this rule.
 (5) The appeal filed before a loca I authority under sub-rule ( 1) or entertained by a local authority under sub-rule (4) shall be disposed of by it within a period of thirty days from the datf, of receipt of such appeal:
 Provided that before dispo�ing of the appeal, an opportunity of hearing shall be provided to the appellan '..
+
+## Provision 5
+
 5. Dispute Redressal Committee.- (1) In each District. there shall be a Sections 20 committee to be known as the Dispute Redressal Committee consisting of illld.�I, the following·-
 (a);i Chairperson. wi has been a civil judge or a judicial magistrate;
 (b) two Members, on� a retired officer. who had experience of Sections20 and 36 s e rv i n g i n a M u n i c i;:, a l C o r p o r a t i o n o r a M u n i c i p a l C o u n c i l o r a Nagar Panchayat for at/east ten years and the second. a social worker. who had t�en doing social work for more than ten years, who are nominated as such by the Regional Deputy Director Urban Local Bodies concerned.
@@ -57,6 +75,9 @@ Provided that any member of iile Town Vending Committee may raise o' any objecti
 Provided that no quorum shall be necessary for a meeting held for an adjourned meeting for want of quorum.
 (10) The decisions shall be taken by Town Vending Committee by majority of members present in the meeting.
 (11) The Chairperson and each member of Town Vending Committee shall be entitled to lumpsum amount of rupees five hundred per meeting of the Town Vending Committee, the expenditure whereof shall be borne by tho local authority
+
+## Provision 8
+
 8. Functions of the Town Vending Committee.- The functions of the Town Vending Committee shall be to.
 (a) conduct survey of street vendors within the area under its jurisdiction and subsequent survey to be carried out atleast once in every five years under section 3;
 (b) issue of certificates ot vending under section 4;
@@ -66,15 +87,30 @@ Provided that no quorum shall be necessary for a meeting held for an adjourned m
 (f) make recommenda:.,ms to the local authority for identifi ca tion of 'no vending zones';
 (g) maintenance of record of street vendors; and
 (h) do any other function. which the local authority may assign to it.
+
+## Provision 9
+
 9. Temporary association of persons with Town Vending Committee. -(1} A Town Vending Committee may, with the consent of the chairperson, temporarily associate with itself any person, it may desire, for assistance or advice, for carrying out its functions property and adequately in accordance with provisions of the Act and these rules.
 (2) The person(s) temporarily associated under sub-rule (1) shall be paid similar amount as is paid to mem�rs of the Town Vending Committee under sub-rule ( 11) of rule 7 for alter.ding a meeting.
+
+## Provision 10
+
 10. Employees for Town Vendirig Committee. - (1) Every Town Vending Committee shall be provided s;;il number of employees from the local authority, as may be determine... by the Chairperson from time to time keeping in view the workload to be hi:. • 1dled by the Town Vending Committee.
 (2) The employees determined under sub-rule ( 1) shall be provided out of the existing strength of the employees of the local authority, who shall be paid salaries etc. out of the fund of the local authority.
+
+## Provision 11
+
 11. Maintenance of record of Street Vendors.- Every Town Vending Committee shall maintain up to date record of registered street vendors and street vendors to whom certificate of vending has been issued in a register containing serial number, name, father's name, address, mobile number etc, stall allotted, nature of business carried out, category of street vending, along with other such details of the street vendors as may be considered necessary, in a register to be maintained by it.
 (2) The register mentloned in sub-fule (1) shall be maintained in the office of Town Vending Committee and shall be open to inspection by the public.
+
+## Provision 12
+
 12. Returns.- Every Town Vendi11g Committee shall furnish the following i. ',!'.! returns to the State Government to the local authority within one month of closure of a financial year:-(i} the details of meetings helci, along'with proceedings of each meeting; and
 (ii) the details of the functions p;.:rfc,rmed during the financial year under review.
 13. Manner of publication of summary of scheme by local authority.­ The summary of scheme finalized and notified under section 38, besides its publication in two newspapers of Punjabi language having wide circulation in the locality, shall be notified at the notice board of the local authority.
+
+## Provision 14
+
 14. Interpretation and removal of difficulties.- For the purposes of interpretation of the provisions of these rules or removing any difficulty in implementing the provisions of these rules. the Director. in the case of a Municipal Corporation and respec,tive Regional Deputy Director of Urban Local Government in the case of �Aunicipal Councils or Nagar Panchayats shall be the authority to interpret orJ9 resolve the difficulty. FORM I see rule 4 APPLfCAT ION OF APPEAL No....... of...........• )()(}( Appellant Versus Respondent Particulars
 1. Name
 2. Age alongwith proof of date of birth

@@ -34,10 +34,6 @@ Explanation IL—For the purposes of this Act, debt includes all kinds of mortga
 (g) "marginal farmer" means a farmer who owns land measuring not more than one hectare;
 (h) "small farmer" means a farmer who owns land measuring more than one hectare, but less than two hectares. The West Bengal Rural Indebtedness Relief Act, 1975. XXXVII of 1975. (Sections 3-5.)
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 3
 
 3. (I) Notwithstanding anything contained in any other law for the Stay of time being in force or in any contract, custom or usage to the contrary, 'tits' etc. with effect from the date of commencement of this Act,—

@@ -21,10 +21,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) Notwithstanding anything contained in sub-sections (3) and (4), the State Government may, by notification, declare that the provisions of this Act other than this section and sections 2 and 15 shall cease to be in force in any area on such date as may be specified in such notification, and thereupon the Karnataka Excise Act, 1965 Karnataka Act 21 of 1966) and the rules, orders and notifications made or issued or deemed to be made or issued thereunder shall extend to such area and shall come into force therein with effect on and from such date, and this Act other than this section and sections 2 and 15, shall stand repealed in such area and the provisions of section 6 of the Karnataka General Clauses Act, 1899, shall apply accordingly:
 Provided that the issue of a notification under this sub-section shall not preclude the State Government from issuing a notification under clause (b) of sub-section (4) bringing the provisions of this Act into force in such local area.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -384,6 +380,10 @@ Provided that every licence, permit, pass or authorisation shall be granted only
 (c) in the event of any breach by the holder of such licence, permit, pass or authorisation or by his servants or by any one acting with his express or implied permission on his behalf of any of the terms and conditions of such licence, permit, pass or authorisation or of any licence, permit, pass or authorisation previously held by the holder;
 (d) if the holder thereof or any person in the employ of such holder or any person acting with his express or implied permission on his behalf, is convicted of any offence under this Act, or if the holder of the licence, pass, permit or authorisation is convicted of any cognizable and non-bailable offence or of any offence under the Dangerous Drugs Act, 1930 (Central Act II of 1930), or under the Trade and Merchandise Marks Act, 1958 (Central Act 43 of 1958), or any offence punishable under sections 482 to 489 (both inclusive) of the Indian Penal Code, or any offence punishable under Article 8 of the Schedule to section 167 of the Sea Customs Act, 1878 (Central Act VIII of 1878).
 (2) Where a licence, permit, pass or authorisation held by any person is cancelled under sub-section (1), the authority aforesaid may cancel any other licence, permit, pass or authorisation granted or deemed to have been granted to such person under this Act.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 
 ## Provision 46
 
@@ -868,10 +868,6 @@ MISCELLANEOUS
 
 119. Prohibition Officer deemed Police Officer for purposes of section 125 of Evidence Act.—A Prohibition Officer shall be deemed to be a Police Officer within the meaning of this Act for the purposes of section 125 of the Indian Evidence Act, 1872.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 125]]
-
 ## Provision 120
 
 120. Proceeding in case of default of person admitted on bail to appear before Prohibition Officer.—When, by reason of default at appearance of a person bailed to appear before a Police or Prohibition Officer, such officer is of opinion that proceedings should be taken to compel payment of the penalty or penalties mentioned in the bond of the person bailed or of the surety or sureties, he shall forward the bond to the Magistrate having jurisdiction to inquire into or try the offence of which the person bailed was accused, and the Magistrate shall proceed to enforce payment of the penalty or penalties in the manner provided by the Code of Criminal Procedure, 1898, for the recovery of penalties in the like case of the default of appearance by a person bailed to appear before his own court.
@@ -1002,10 +998,6 @@ Provided that such repeal shall not affect—
 (d) any investigation, legal proceeding or remedy in respect of such right, privilege, obligation, liability, penalty, forfeiture or punishment as aforesaid;
 (e) the levy of any duty or fee and the recovery of any duty or fee leviable under any such enactment; and any such investigation, legal proceeding or remedy may be instituted or enforced and any such penalty, forfeiture, or punishment may be imposed, and any such duty or fee may be levied or recovered, as if such enactment had not been repealed:
 Provided further, but subject to the preceding proviso, any appointment, notification, notice, order, rule or form made or issued under any such enactment shall continue to be in force and deemed to have been made or issued under this Act, unless and until it is superseded by anything done or any action taken under this Act, notwithstanding the fact that the authority competent to make or issue such notification, notice, order, rule or form is different from that authorised in the enactment repealed and notwithstanding also that such notification, notice, order, rule or form was made or issued in a different form or name.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 
 ## Provision 130
 

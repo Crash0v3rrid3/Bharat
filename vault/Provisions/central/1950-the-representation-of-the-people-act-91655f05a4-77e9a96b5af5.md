@@ -83,11 +83,6 @@ Explanation.—In this sub-section “Bhutia” includes Chumbipa, Dopthapa, Duk
 (2) As soon as may be, after the said Order is received by the Central Government or by the Government of a State, that Government shall cause it to be laid before the House of the People or, as the case may be, the Legislative Assembly of the State.
 (3) The consolidation under sub-section (1) of the orders referred to in sub-section (5) of section 4, or as the case may be, sub-section (3) of section 7 shall not, as provided in sub-section (5) of section 10 of the Delimitation Act, 2002 (33 of 2002), affect the representation in, and the territorial constituencies of, the House of the People or the Legislative Assembly of the State existing on the date of publication in the Gazette of India of any such order or orders as may be relevant.
 
-**Citation candidates**
-
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 10]]
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 10A]]
-
 ## Provision 8A
 
 8A. Delimitation of Parliamentary and Assembly Constituencies in the States of Arunachal Pradesh, Assam, Manipur or Nagaland.—(1) If the President is satisfied that the situation and the conditions prevailing in the States of Arunachal Pradesh, Assam, Manipur or Nagaland are conducive for the conduct of delimitation exercise, he may, by order, rescind the deferment order issued under the provisions of section 10A of the Delimitation Act, 2002 (33 of 2002) in relation to that State, and provide for the conduct of delimitation exercise in the State by the Election Commission.
@@ -108,11 +103,6 @@ Explanation.—In this sub-section “Bhutia” includes Chumbipa, Dopthapa, Duk
 (e) after considering all objections and suggestions which may have been received by it before the date so specified, determine, by order, the delimitation of parliamentary and assembly constituencies in the State and also the constituency or constituencies in which seats shall be reserved, if any, for the Scheduled Castes and the Scheduled Tribes and cause such order to be published in the Official Gazette; and, upon such publication, the order shall have the force of law and shall not be called in question in any court and the Delimitation of Parliamentary and Assembly Constituencies Order, 2008 shall be deemed to have been amended accordingly.
 (6) Every order made under sub-sections (1) and (2) and clause (e) of sub-section (5) shall be laid before each House of Parliament.
 (7) Every order made under sub-sections (1) and (3) and clause (e) of sub-section (5) shall, as soon as may be after it is published under that sub-section, be laid before the Legislative Assembly of the State concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 10A]]
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 9]]
 
 ## Provision 9
 
@@ -287,10 +277,6 @@ Provided that the electoral registration officer may also require the Aadhaar nu
 (6) No application for inclusion of name in the electoral roll shall be denied and no entries in the electoral roll shall be deleted for inability of an individual to furnish or intimate Aadhaar number due to such sufficient cause as may be prescribed:
 Provided that such individual may be allowed to furnish such other alternate documents as may be prescribed.
 Explanation.—For the purposes of this section, the expression "Aadhaar number" shall have the same meaning as assigned to it in clause (a) of Section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
 
 ## Provision 24
 

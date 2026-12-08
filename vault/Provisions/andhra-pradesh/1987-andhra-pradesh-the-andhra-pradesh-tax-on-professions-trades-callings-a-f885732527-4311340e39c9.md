@@ -11,6 +11,24 @@ Original: [[Statutes/andhra-pradesh/1987-andhra-pradesh-the-andhra-pradesh-tax-o
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 13
+
+13. Recovery of tax, etc. - The arrears of tax, penalty, interest or any other amount due under this Act, shall be recoverable as an arrear of land revenue.
+14. Appointment of collecting agents - (1) The Government may, for carrying out the purposes of this Act, appoint any government department officer, or local authority as its agent (hereinafter called "the collecting agent") who shall be responsible for the collection of the tax under this Act, from such assessees or class of assessees as may be prescribed and thereupon it shall be the duty of such collecting agent to carryout the functions under this Act, in such manner as may be prescribed and to render full and complete account of the tax collected, to the Commissioner in such manner and at such time as may be prescribed.
+(2) The collecting agent and every officer authorised by it in this behalf shall, for the purposes of collection of the tax, have all the powers of the assessing authority and also any other powers that may be prescribed.
+(3) A Local authority appointed as a collecting agent under sub-section (1), shall be paid such collection charges as may be determined by the Government.
+(4) It shall be lawful for the Commissioner or any Officer duly authorised by him, to have access to and to require production and examination of books, registers, account or documents maintained or required to be maintained by the collecting agent for the purposes of this Act and the collecting agent shall, whenever called upon so to do produce such books, registers, accounts or documents for inspection.
+15. Appeals - (1) Any assessee **** aggrieved by any order passed by any assessing authority under the provisions of this Act, ***, may within thirty days from the date on which the order was served on him, appeal to the appellate authority:
+Provided that the appellate authority may for sufficient cause shown admit an appeal preferred after the expiry of the period of thirty days aforesaid.
+(2) No appeal shall be entertained unless 12.5% of the amount of disputed tax or penalty or interest besides the admitted tax, in full, is paid.
+(3) The appeal shall be in such form and verified in such manner, as may be prescribed.
+(4) The appellate authority may after giving the appellant an opportunity of being heard and subject to such rules of procedure as may be prescribed:-
+(a) confirm, reduce, enhance or annual or otherwise modify the assessment, penalty or interest as the case may be;
+(b) set aside the assessment, penalty or interest as the case may be and direct the assessing authority to pass a fresh order after such further inquiry as may be directed; or
+(c) pass such other orders as it may thick fit.
+(5) Before passing orders under sub-section (4), the appellate authority may make such inquiry as it deems fit or remand the case to any subordinate officer or authority for an inquiry and report on any specified point or points.
+(6) Every order passed in appeal under this section shall, subject to the provisions of section 16, be final.
+
 ## Provision 16
 
 16. Revision – (1) The Commissioner may, call for and examine the record of the proceeding of any order made by the assessing authority, or the appellate authority for the purpose of satisfying himself as to the legality or propriety of such order and pass such order not prejudicial to the interests of revenue.

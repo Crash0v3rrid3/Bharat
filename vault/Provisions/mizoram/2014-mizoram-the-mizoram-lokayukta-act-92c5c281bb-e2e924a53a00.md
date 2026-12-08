@@ -85,10 +85,6 @@ Provided that he may—
 (a) by writing under his hand addressed to the Governor, resign his office; or
 (b) be removed from his office in the manner provided under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 3]]
-
 ## Provision 7
 
 7. Salary and Allowances of Chairperson and Members: The salary, allowances and other conditions of service of—
@@ -183,10 +179,6 @@ Provided that the Lokayukta may extend the said period by a further period not e
 (10) The Lokayukta may retain the original records and evidences, which are likely to be required in the process of preliminary inquiry or investigation or conduct of a case by it or by the Special Court.
 (11) Save as otherwise provided, the manner and procedure of conducting a preliminary inquiry or investigation (including such material and documents to be made available to the public servant) under this Act, shall be such as may be specified by regulations.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 20
 
 20. Inquiry into the conduct of person other than the accused: If, at any stage of the proceeding, the Lokayukta—
@@ -203,11 +195,6 @@ Provided that the Lokayukta may extend the said period by a further period not e
 24. Transparency in Lokayukta organization: The Lokayukta shall maintain complete transparency in its functioning and shall ensure that full records of any investigation or inquiry conducted under this Act after its conclusion is made public by being put on a public web site. The Lokayukta will also ensure effective implementation of Section 4 of the Right to Information Act, 2005 for transparency within Lokayukta except for items those covered under Section 8 of the Right to Information Act, 2005.
 CHAPTER- VII
 POWERS OF LOKAYUKTA
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 4]]
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 8]]
 
 ## Provision 25
 

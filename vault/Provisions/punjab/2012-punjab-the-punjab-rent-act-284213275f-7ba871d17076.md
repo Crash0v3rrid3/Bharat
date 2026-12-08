@@ -67,10 +67,6 @@ Explanation.-If all partners the firm as on the date of hiring the premises leav
 (iv) of the dissolution of the corporate body other than a company in case the tenant is such a corporate body.
 CHAPTER II RENT
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 107]]
-
 ## Provision 6
 
 6. Basic Rent and base Year.—(1) For all the existing tanancies, rent being paid and accepted (agree rent) shall be considered as "Basic Rent", and the year from wlhich it is being paid shall be the base year or year of occupation:
@@ -120,7 +116,6 @@ Provided further that if the increase is because of improvement, addition or str
 
 **Citation candidates**
 
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 106]]
 - [[Provisions/punjab/2012-punjab-the-punjab-rent-act-284213275f-7ba871d17076#Provision 8]]
 
 ## Provision 12
@@ -212,10 +207,6 @@ Provided that, in case of such part-eviction, the rent and other charges payable
 (b) is a dependent or a member of any armed forces who had been killed in action and the premises let out by such members are required for the residential or non-residential use of the family of such member, such person, his spouse or his dependent son or daughter, as the case may be,may, within one year from the date of his release or retirement from such or armed forces or, as the case may be, the date of death such member, or within a period of one years from the date of commencement of this Act, whichever is latter, apply to the Rent Authority for recovery of immediate possession of such premises.
 (2) Where a person is member of any of the armed forces and has a period of less than one year preceding the date of his retirement and the premises let out by him, his spouse cr his dependent son or dauthter, as the case may be, are required for his own residential or non-residential use after his retirement, he, his spouse of his dependent son or dauthter as the case may be, may at any time within a period of one year before the date of hi retirement, apply to the Rent authority for recovery of immediate possessi of such premises.
 (3) Where the person his spouse or his dependent son or daughter referred to in sub-section (1) or sub section (2) has let out more than one premises, it shall be open to him his spouse or his dependent son or daughte; as the case may be, to make an application under the sub-section in respect of one premises, each for residential and non-residential purposes.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 106]]
 
 ## Provision 23
 
@@ -531,10 +522,6 @@ MISCELLANEOUS
 ## Provision 69
 
 69. Rent Autirities to be public servants.—All Rent Authorities and Additional Rent Authorities appointed under this Act shall be deemed to be public servants within the meaning in section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 70
 

@@ -320,8 +320,5 @@ PART III(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 31, 2006(cid:9) 25 (Sec
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 35]]
 - [[Provisions/west-bengal/1994-west-bengal-the-west-bengal-sales-tax-act-f728c00423-6424095df9d0#Provision 66]]
 

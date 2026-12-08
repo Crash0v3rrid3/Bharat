@@ -77,10 +77,6 @@ Provided that in so far as a victim in an offence of rape is concerned, “child
 (za) ‘Differently Abled Children’ includes children with disabilities, learning difficulties and associated disorders like Autism.
 (zb) The words “complaint”, “bailable offence”, “non-bailable offence”, “cognizable offence”, “charge-sheet”, “police report”, “warrant”, “search warrant”, “remand”, “trial”, “Judicial Magistrate”, “District Magistrate”, “offence”, “compounding”, “officer in charge of Police Station” and “Cognizance” shall have the same meaning as assigned to them under the Code of Criminal Procedure, 1973 ( Act 2 of 1974).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 3
 
 3. Rights of the Child.— (1) The State shall ensure that children are protected from child abuse, sexual offences, child trafficking, child prostitution and violation of their rights against exploitation and that they are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity.

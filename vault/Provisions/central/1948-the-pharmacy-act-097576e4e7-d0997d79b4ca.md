@@ -41,12 +41,6 @@ Provided that where on account of the territorial changes brought about by the r
 CHAPTER II
 THE PHARMACY COUNCIL OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-- [[Statutes/daman-and-diu/1916-daman-and-diu-the-indian-medical-degrees-act-b199c05b14-3995feec21df]]
-
 ## Provision 3
 
 3. Constitution and composition of Central Council.—The Central Government shall, as soon as may be, constitute a Central Council consisting of the following members, namely:—

@@ -56,13 +56,6 @@ Provided that in relation to any such establishment owned by the Central Governm
 (5) any sum paid to the employed person to defray special expenses entailed on him by the nature of his employment; or
 (6) any gratuity payable on the termination of employment in cases other than those specified in sub-clause (d).
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Responsibility for payment of wages.—(1) Every employer shall be responsible for the payment of all wages required to be paid under this Act to persons employed by him and in case of persons employed,—
@@ -72,10 +65,6 @@ Provided that in relation to any such establishment owned by the Central Governm
 (d) in the case of contractor, a person designated by such contractor who is directly under his charge; and
 (e) in any other case, a person designated by the employer as a person responsible for complying with the provisions of the Act, the person so named, the person responsible to the employer, the person so nominated or the person so designated, as the case may be, shall be responsible for such payment.
 (2) Notwithstanding anything contained in sub-section (1), it shall be the responsibility of the employer to make payment of all wages required to be made under this Act in case the contractor or the person designated by the employer fails to make such payment.
-
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 4
 
@@ -138,10 +127,6 @@ Explanation—The word “services” in this clause does not include the supply
 (ii) in any other case, fifty per cent. of such wages:
 Provided that where the total deductions authorised under sub-section (2) exceed seventy-five per cent. or, as the case may be, fifty per cent. of the wages, the excess may be recovered in such manner as may be prescribed.
 (4) Nothing contained in this section shall be construed as precluding the employer from recovering from the wages of the employed person or otherwise any amount payable by such person under any law for the time being in force other than the Railways Act, 1989 (24 of 1989).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 8
 
@@ -209,10 +194,6 @@ Explanation.—For the purposes of this section, an employed person shall be dee
 Provided that no person shall be compelled under this sub-section to answer any question or make any statement tending to incriminate himself.
 (4A) The provisions of the Code of Criminal Procedure, 1973 (2 of 1974) shall, so far as may be, apply to any search or seizure under this sub-section as they apply to any search or seizure made under the authority of a warrant issued under section 94 of the said Code.
 (5) Every Inspector shall be deemed to be a public servant within the meaning of the Indian Penal Code (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 14A
 
@@ -371,8 +352,4 @@ Provided that for the purpose of sub-section, no cognizance shall be taken of an
 (5) All rules made under this section shall be subject to the condition of previous publication, and the date to be specified under clause (3) of section 23 of the General Clauses Act, 1897 (10 of 1897), shall not be less than three months from the date on which the draft of the proposed rules was published.
 (6) Every rule made by the Central Government under this section shall be laid, as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid both Houses agree in making any modification in the rule, or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
 (7) All rules made under this section by the State Government shall, as soon as possible after they are made, be laid before the State Legislature.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 

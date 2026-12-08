@@ -54,10 +54,6 @@ Provided that clauses (a) (d) and (e) shall not apply to any person in the servi
 (h) the power to compound offences;
 (i) the delegation of his powers by the Chief Conservator of Forests.
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 2]]
-
 ## Provision 11
 
 11. Penalties.—(1) Whoever does any act in contravention of any of the provisions of this Act, or of any rules made under this Act, shall be punishable with imprisonment for a term which may extend to one month, or fine which may extend to five hundred rupees or both.

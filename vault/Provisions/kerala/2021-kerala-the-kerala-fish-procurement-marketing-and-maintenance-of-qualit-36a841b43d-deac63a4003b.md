@@ -11,6 +11,98 @@ Original: [[Statutes/kerala/2021-kerala-the-kerala-fish-procurement-marketing-an
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) This Act may be called the Kerala Fish Procurement, Marketing and Maintenance of Quality Act, 2021.
+(2) It shall be deemed to have come into force on the 24th day of September, 2021.
+
+## Provision 2
+
+2. Definitions.-In this Act, unless the context otherwise requires,-
+(a) “Adjudicating Officer” means an officer authorised by the Government under sub-section (1) of section 26 of this Act;
+(b) “Appellate Authority” means the District Collector having jurisdiction over the district concerned;
+(c) “auction commission” means the amount or fish realised from fish sellers as service charge for the auction conducted or for providing facilities for conducting auction;
+(d) “auctioneer” means the person who has obtained a valid licence for fish auctioning under section 5;
+(e) “Authorised Officer” means an officer of the rank of Assistant Director in the Fisheries Department having jurisdiction over that area, authorised by the Government by notification, for exercising the powers and for performing the duties assigned under this Act;
+(f) “chilled storage” means the facility to store fish chilled at low temperature on commercial basis;
+(g) “transportation facility” means mechanised vehicle used for the distribution of fish through road, on commercial basis;
+(h) “fish” means all aquatic animals which are edible and having economic and commercial value;
+(i) “fishing” means catching, collecting, attracting or chasing fish by adopting any means;
+(j) “Fish Landing Centre Management Society” means the society constituted under section 7 of this Act for the management and maintenance of a landing centre;
+(k) “Fish Market Management Society” means the society constituted under section 11 of this Act for the management and maintenance of a market;
+(l) “fisherman” means a person engaged mainly in fishing for livelihood;
+(m) “Government” means the Government of Kerala;
+(n) “harbour” means the place with necessary infrastructure for landing fishing vessels and for unloading and handling fish safely and hygienically;
+(o) “Harbour Management Society” means the society constituted under section 9 of this Act for the management and maintenance of a fishing harbour;
+(p) “ice plant” means the establishment producing ice industrially/ commercially for keeping fish without being spoiled;
+(q) “landing centre” means the place notified under section 3 of this Act, where fish can be brought directly from the sea to the shore;
+(r) “market” means the place notified under section 3 of this Act where marketing or transferring of fish is carried out for domestic consumption or exporting other than landing centre, harbour, shop room, booth and fish farm;
+(s) “notification” means a notification published in the official gazette;
+(t) “prescribed” means prescribed by rules made under this Act;
+(u) “pre-processing” means beheading, separation of meat, removal of gills, removal of entrails, removal of scales etc of fish
+(v) “pre-processing” centre” means an establishment, place or premise set up for doing pre-processing of fish industrially / commercially;
+(w) “processing” means canning, pickling, cooking, drying, marinading, freezing, drying by smoking or preparing fish for marketing in similar manner;
+(x) “processing centre” means an establishment, place or premise set up for processing fish commercially;
+(y) “State Level Fish Quality Maintenance Committee” means the Committee constituted as per section 16;
+(z) “user fee” means the fees realised from persons, institutions and vehicles towards the utilization or use of infrastructure arranged by the Government or Local Self Government Institutions in the landing centre, harbour or market;
+(za) “vessel” means a vehicle used for fishing or transporting fish by water.
+
+**Citation candidates**
+
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 11]]
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 26]]
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 3]]
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 7]]
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 9]]
+
+## Provision 3
+
+3. Power to declare landing centre, harbour and market.-(1) Notwithstanding anything contained in any other law for the time being in force, the Government may, by notification, declare landing centre, harbour and market, from time to time, for the purposes of this Act;
+(2) The Government may, by notification, specify the standards of physical infrastructure of landing centre, harbour and market.
+
+## Provision 4
+
+4. Regulating of fish auctioning.- (1) No person shall conduct fish auctioning through places other than the landing centre, harbour and market which are notified as per sub-section
+(1) of section 3 of this Act;
+Provided that nothing in this sub-section prevents the fishermen from directly marketing the fish without auction.
+(2) No person who has not obtained licence under section 5 of this Act shall conduct fish auctioning in landing centre, harbour or market:
+Provided that in any special circumstance, the Authorised Officer may grant licence in the prescribed manner, on the basis of the recommendation of the Harbour Management Society / Fish Landing Centre Management Society concerned, for engaging in fish auctioning temporarily outside the landing centre, harbour or market notified by the Government.
+(3) The manner of conducting fish auctioning and allied activities shall be, in the prescribed manner.
+(4) An amount not exceeding five percent of the amount of auction may be realised as auction commission, in the manner prescribed.
+(5) The auction commission realised as per sub-section (4), may be apportioned as follows, namely:—
+(a) Fish Landing Centre /Fishing Harbour
+(i) to the Auctioneer- twenty percentage;
+(ii) to the Harbour Management Society/ Fish Landing Centre Management Society- twenty percentage;
+(iii) to return to the fishermen concerned as annual production bonus- forty percentage.
+(iv) to the societies taking part in the auction-twenty percentage.
+(b) Fish Market
+(i) to the Auctioneer- twenty percentage;
+(ii) to the Fish Market Management Society- twenty percentage;
+(iii) to the Fishermen Welfare Fund Board for carrying out welfare activities- thirty percentage.
+(iv) to the Local Self Government Institutions/ owner of the market- thirty percentage.
+(6) No person, including the auctioneer, shall realise any other benefits of any kind, as money or otherwise, in connection with fish auctioning.
+(7) The auction shall be conducted on the basis of the number or weight of fish or the number of box or basket in which they contain.
+(8) Any person who has availed loan from the Fishermen Development Welfare Co-operative Society for acquiring fishing equipments shall not engage in fish auctioning except through the auctioneer deputed by the said society.
+(9) Any person who contravenes any of the provisions of this section shall be subjected to penal actions under section 30 of this Act.
+
+**Citation candidates**
+
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 3]]
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 30]]
+- [[Provisions/kerala/2021-kerala-the-kerala-fish-procurement-marketing-and-maintenance-of-qualit-36a841b43d-deac63a4003b#Provision 5]]
+
+## Provision 5
+
+5. Licence for auctioneer.-(1) For obtaining licence for conducting fish auctioning in landing centre, harbour and market, a person shall submit such application as prescribed, before the Authorised Officer of that area.
+(2) An application under sub-section (1) shall be submitted with required details and remitting such fee as prescribed, along with the recommendation of the Fish Landing Centre Management Society or Harbour Management Society or Fish Market Management Society, as the case may be, constituted in the place where he intends to engage in auction or the Fisherman Development Welfare Co-operative Society existing in that area.
+(3) On receipt of an application under sub-section (1), the Authorised Officer shall, after conducting or causing to be conducted necessary enquiry and on the basis of such criteria as may be prescribed, either grant licence for conducting fish auctioning or reject the application, within thirty days from the date of receipt of application.
+(4) For obtaining licence, the applicant shall remit security deposit of prescribed amount, in the manner prescribed.
+(5) The licence granted under sub-section (3) shall be in such form as prescribed and the name of the fish landing centre/harbour/market for which the licence is granted and the district in which it is situated shall be recorded in it.
+(6) In case an application submitted under sub-section (1) is rejected, said information shall be intimated to the applicant in writing along with the reason for rejection, within thirty days from the date of receipt of the application.
+(7) The auctioneer shall have right to conduct auction only at the place recorded in the licence.
+(8) The licence granted under this section shall be valid for a period of three years, unless cancelled or suspended.
+(9) A licence obtained under sub-section (3) may be renewed, by complying the procedure to be followed for obtaining a new licence and by remitting such fee as may be prescribed, before its expiry.
+
 ## Provision 6
 
 6. Conditions to be complied with by the auctioneer.—(1) Subject to the provisions of this Act and the rules made thereunder, the auctioneer shall comply with the following conditions, namely:—
@@ -257,6 +349,9 @@ Provided that no licence/ permit shall be cancelled or suspended or amended or n
 (3) If the places inspected under sub-section (2) are not functioning in accordance with the provisions of this Act, the Inspecting Officer shall give direction to the person or the establishment concerned to stop functioning and close down the same within a fixed time, in the manner as may be prescribed.
 (4) If stale, infected, chemicals/ toxic substance added or sub-standard fish is found on inspection, the Inspecting Officer shall have the power to seize and destroy it in the manner as may be prescribed. Provided the reason for seizure/destruction shall be given in writing to the person or the institution concerned.
 (5) After taking action under sub-sections (3) and (4), the Inspecting Officer shall urgently report its details to the Adjudicating Officer in the manner prescribed.
+
+## Provision 26
+
 26. Adjudication.-(1) The Government may, by notification, authorise an officer of the Fisheries Department not below the rank of Deputy Director, having jurisdiction over that district, as Adjudicating Officer for exercising the powers and performing the functions given under this Act.
 (2) The Adjudicating Officer shall, on receipt of a report from the Inspecting officer under sub-section (5) of section 25, hold an enquiry into the matters mentioned in the report if necessary in the manner as may be prescribed, after giving all the parties concerned a reasonable opportunity of being heard.
 (3) On an action taken under sub-section (2), if the adjudicating officer is satisfied that a person has contravened the provisions of sections 13 or 18 or the fish handled was stale or contain germs or added chemical or toxic substance or of substandard quality, that person shall be subjected to fine and action under section 29 of this Act.

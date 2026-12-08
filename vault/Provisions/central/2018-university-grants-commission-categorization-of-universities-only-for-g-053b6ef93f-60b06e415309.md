@@ -71,7 +71,3 @@ Provided further that if such university regains back its earlier higher status,
 9. Graded Autonomy Regulations vis-à-vis other Regulations The provisions mentioned in the clause 4 and 5 of the Regulations i.e. dimensions of autonomy for Category-I Universities and Category-II Universities respectively, shall prevail in case of any inconsistent/conflicting provisions in the other UGC Regulations.
 10. Removal of Difficulties UGC reserves the right to remove difficulty/difficulties in the course of implementation of these Regulations in consultation with the Government of India /Ministry of Human Resource Development. P. K. THAKUR, Secy. ADVT.-III/4/Exty./427/17
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 12B]]
-

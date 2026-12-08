@@ -11,6 +11,29 @@ Original: [[Statutes/central/2011-central-electricity-authority-safety-requireme
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 11
+
+11. W!ITT i;rfua,ur, -:ill•l~cficil Jfr, 3.--cl<.lrl; . q\'{fichc: clTT furlm am 1ilmT >T JJ;e-<.1ichrl; . ~ ~; 31R JlfJT;
+16. 3-l11TTct' ~ THE·GAZETIE OF INDIA: EXTRAORDrNARY PART III-SEC. 4) 17..· ~ lTT cf>1<l 11' ~: (<Ii) ~; (W) ~; (;JJ) qjJ<1" -~ cfif ~; -<l -~ (U) -~ c!i~ 3Qfili{; <~ 3WlT<l'r B'l~-<11; s3TT ~; fcf).clc<lic-ll '(19,).:c-J"<1 -~ (If.clR.fl;,...,)q.Pfcjh..'JI ); ffl
+18. ~ cllc-llcf{UI: (<ll) lla'JTCci 3f!'{ 3'ffCITc1" l;fqif~f; (W} ~~; m:r wr ~; 3ITT (;JJ) (',1\il<!il{<!i ( tf) ~ fc fch{ o I; <:s),/-lcllc1c; (<T) ~ F/.lTi'f;
+19. qf,);'.fi cfiOl-4 HH-4 ci 31R;l)m <l WfITT; ~~~<B"Wffl; 20. m
+21. ~-Wlci" c); <B" Wffl;
+22. Qflclfci, mil 3Qf<!i,1 31R ~ fclJ.tio 3Qf<!i{f -QT R~\'r;:=R'r c); qzjm al" Wffl:
+23. ~cti;r<TTJTotWlflT; fcr¥ 2 4. 3 q f<!i,1 cfi qzjm;ir WlflT, ~ f<I;-,- '
+(i) 3Qf<!i{ cfif 3i_flJ-Qihci;
+(ii) -.ra-o!R, qf:!011\Jl,il fffcf;t ~. $c1{:!i>lc{ $,<11R; lTT·m <l ~;
+(iii) $,,.{:!i>Jc,1 cfi qfc'lg1q;;:r, ci,gcR,;fi c); -i~. aJ-qfta, ~ ~ 3ITT ~~Tei ~J-Q{,/-l ~ cF c;'RT;;:r ~ 1:R. <!il<1<1i{UI:
+(v) ~-Qci{oll$,;rS ci,gcR,{ <TT 311cR'-~ 'JJl c!T<ffi <ITT &l<'lcil <TT ~; a:isRut
+(vi) ~c}(-41;
+(vii) R'L<T di<"Cc11/~ ili<"Ccil/3© ~ 4'1(>ca 3Qf<!i{I <Iii ~; m:r <'t .•( viii) i:nr.'Q1n.s:i:r~ 3Qf<!i{; 1~~:m; 25. 2 6. · ~ c); f:m.clci' ot WlflT;
+27. '3oR mo1t R~TfciT 3ITT ~ -qi '.H'tll<'lci R 'f!{lf!T;
+28. wrtl 3Qf<!i,1 <ITT '3oR <il c;'RT;;:r WlflT;
+29. wm 3Qf<!i{ cfi ~;,Jfi:f <Iii 3TTcffet 3iR m;
+30. ~ cm>!'r a'fQlrc,fr <fil tl{icsi;
+31. ills-tlils c); ~ WIITT:
+32. ~ c), ~ WIITT:
+33. ~ 3ffi ~ ch qjc'tjq{Uj <A' ffl qzj" ~ WIITT:
+
 ## Provision 34
 
 34. '.—fcl:Phlcl c);- ~ WIITT:
@@ -35,37 +58,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 2. ~ ~. i:r~ ~ 3ffi ~ f:tio!T WIITT: cnTm at.fiqlctcl ~): ar
 5. djjjilJI, JicJITVI cf~ ~itc "$ifbr wm: 6.;:;fR mm 3tk ~ W®: ~WiJlT*ffl*~: 7.
 8. ~ $<'fTihT ~ ~-~ 3,'i.11$41;it ~ 1R 1Jih' W1" ~ ~ -i), ~ WIITT;
-9. ij_, flij ('j c $ fc;j-t, 3 Q,g<!-ct WIITT Qf<l'; 10..-~~ ~ - ~ c), QRDIIJH-cl.-Q ~ clT<'fi ~3TT cf, 1;8:rrcl' .,m wi:,r <ITT <wr cf, ~ 3 4'$</i:1 QT<T 1· ~ - 2 tRlf.'14.Jl 5 ~ i ' '. .-<i_cidJl ~ ~ 11il1(>lc m nsr--m c)) ~ wi:,r ~.r ~-1.r l?;cr om wi:,r ~ $ PIJ-ciQ\'ma WB:lf 3llT<T flf.FJ!Qa ~;;mm,~ m * nsr-m cfiT<t
-1. 3Qf<I>, fy, 11ilmc c)) ~ ~ i;rrr:r ~ ~ ~:
-2. \8J-Oa ~ R'Jq,1\{~ft $ ~ ~ ~-zjf,rq, 3Qf<li{l i\) \lilli>ki m.r nsr-m Wffi;
-3. GftlT1f.lfe:5a cfh" WIRT: m.r
-4. ~~TT<>IT ~ WIRT; m s. qR:!-ii.fic.Jl ~ cj;T ~ ~. vi.fic1'lcfi,01 fc'lqc:1c:
-6. 3Qcfii-f,, \+clil41§; ~ ~ ~ <lf WIRT;
-(cfi) ~ cfiT<t cf, ~ ~: ci.sri fclagc-J.14 3Qcfi,01 ~ 8,1.ie (;rmg;TJ: (<IT) fcl¢J"Jl<l 3Qcfi{DI _q {' cfiTR cfi{cIT; (UJ nsr-m <'l' ~ ~ ~'1:r; (~l 3'uT cl'1""c:a c=rm 3TTci 3uf c11""c:a ~ 31"ITTn fcl>gc-JJ4 ~ ir> ITT <# cfiT<t ('i:T) cfiT<t ~ cj;T {ii Jl ic ficj; (~ ~ fc'lzjf:la 3i'\r fclillQa fc'lzjf:la 3Qf</i{l 1R cfiT<t cfi{clT; m
-(of):!-i ~1 fy;a <'ll'j ~ m ~ 3 q f<!i, 1R cfi{clT; C~l trfcl;t WI'{, qR011f.i:!~1, Jll$flli'lc,, rl ~ ~. m q!{u11f.i:!~. mRUT ITcP<IT $,<llfu: {' ffl cfi{clT; (c.J fctJ-cl-, JJt<fJT, 3'uT c11""c:a c=rm 3@ 3uf c11""c:a mi'!' 3Qfi.fi,1 4Z <IT cf, f.'lcfic cfiT<t cfi{clT;
-(o) 3Qf<l>,1 qi)- 3@ 3'uT cJ1""c:a c=rm FcJ c1'1cZa l;!UlT\'fr <'l' ~ m ~ c), fe1v i;rfu;m I T m-= 4 J 15
-1. ~. q¢", ~ <JTiaT ( ~ ct,f) $,<llR. dl W&TT; z. mJITc, cf> ~ ~ f ~ W&TTI r i c3r Eln<ie;'t; ·
-1. s:,<lillfe1c ~ ~ 3Qf<h,1 z. BfiTi'f 3TTcRUJT om U<lTci" ~ <~ ~ ) q;r 0f-,(1ID<l"I
-1. fmTqft ~ <fi ~ W&TT 3m<r; Z. ~ cf> clcRT ~ cri"ilT <liT fc'rtra,uy ci"m 0f-,(1ID<l";
-3. ~ cl?i" <TT~ci" cf> ~ Jl1c1ds;
-4. ~ ~ cf> ahrr c!it cJJftcfi{DJ ~ fc!;" flld-llc-<l !ITT" ~ ~ ~',,;
-5. 00 c'fi:i a;;1f?ia;
-6. ~ ill" (mTT ~ ).3-l<h>llcficl:
-7. cj-ij-~ $,!_J,<'lc.{ qi" l@T ~;
-8. 3-ftf;-~ ~ <liT m, fuac'Jij{ fct~(WJT;
-9. ~ ~ cl?i" 0f-0fTcl" ~;
-10. c!il;i:\{c ~ <R cfil;i:\{a $,!_J,<'lc.,1 c3r ~ ~ $,!_J,<'lc.,1 cl?i" ~ cf> ~ W&TT; tJc
-11. ~ c!'iT f-, (1filq; * m
-12. a@i•1c Q"cfil<TT cfiJ<T W&TT' ~ - 3 tRlf.l<iJl 9 (2) ~
-1. <':m>i" Q""{".3-llQlc'lc!ili'! ~ <!GfclT c!i1" lITTm ufu:r ~ fl<!ic'!" c!l"ill fl":l-lT mzr ~3'!Tfucr 3TTOTci" ~ ~ fc.lqcc'J cf> Rlc!iRla fc!i<rr ~. ~ fc!;-,-(c!i") fl":l-lT ~~cf>~ Jcj, fl"JlTcl": (cnl ~ ~ ilTTfr 3TTJT: (<ll") q ft:o 11 \Ji il <lE" ilTTfr 3lTJT I 16 Tiffi GAZETTE OF INDIA: EXTRAORDINARY PART III-SEC, 4 (<lf) r!TQ"'fc'R.f, 3,Ql&l ~ zy; ftRr fu~~: (<li") cliT<!eIT t>~ I "1<1 3-ITT" ~ ~ Jr 3-lfdf; f¾ll <Fi>l'lftc o=R. ~.:ttfc'l<if:la fu:ncT il1" m ~ trn- <ITT~: ~ ~ tjic.-j") zy; m ~c u1q,fc'lc/i JR, <ITT fu:ncT 3fR ~ lf.C'l.fcl:Ji(Q 3,Q,i-.-j clil&lci ~ cl'>! n.f<.Jilc 3-ITT" 3ITJT; {EI) "crlm ~ ~ m-;rr ~ E,1$!l!l<i1"1 JR, <ITT ITTWT ~ lf.('{.fcj,iiQ 1TTfr ;;rr 3i'R m 3lfCfR'f ~ 3,Q.-i ~ Rl.fC.Jik 3ITJT ~ <ITT qc'f ~ t
-(5) qfl>Qcp $ ~ c!iT tficc'IT: ('tfl qfl>Qcp ~ ~ at IB:./-lf.Tc.1fcl.fq;'1c; · (U:l ~ ~ ah, c/iT<lc>IT ~. "1Nm 31~ wfRr u1q,fc1c/i ~ a:isRUT ITT "1" ~ 3ITJT <ITT ~ I (<ff) ~ ~ 3,Qlc.<1 ~ $ ftRr fu~~: (c/i") Qlcl{E,13fl Jr lTTcfl" mcIT; :Ji. (<lf) fl<! <'I <1 I c;rrJ 31':frn,<11 m il1" ~· iTQTci" ~ ~ ~ ~ 3-TTQRf ~ ~ crm ~ 3fR 3TTtRJ ~ ~ il1" ftRr.:11cffet,ii arr ~: iffeR=r, m · (s.) ~ i;r~im. 31./--Qc-lli>l <);- ~ 3-ITT" ~;ii".;JIQlcic/ili>l il1" m t1E>1<1a ~ at.:11aM"1a E,T; * ~. ('tf) -:ililToJl $ ~ $ <JR ~ 3WIRi ~ · tRr cji"{ ~ c:m;fr t:lc<1T3TT 3-ITT" ~3TT $ ~mfclcr.fcR'Q, v1'11ToJ1 fu~~ c=rv.r mHm < 'i" 31 i C f!"' " < 'i" <1Jt v " c/i fl at <ff4t E>'t; (U:).f:m,f $ ~ fcrcwrr: (il ct m;JlE,T 3-TTQRf ~ s,qi-tj E> " ~ ~: 3fR
-(ii) TT{ffi, fc'jzj,101 cji"lff ~cjifi,:Qcji ITQTcf fclzj,101 c/i"lff; 17
-(iii) ~ fcnt:a:f cill" -lTQR'f ~ cl, fi;r1r ~ Qc.l,:f ~ cl, ~ cr,, 't11J-lic1ic; rn m tR ~ ~ elm l.ifrHcllc/i HH<.li-TI Jfl. ~ en! Tcl<J{OJ: ( i) Hll <.li-1 (dil"31T 3fr, fcl ~ <>i IQ cl ~ fcrcRur);
-(ii) ~ (dil"31T 3ffi" a@RUT li<fiR);
-(iii) <Wlsft ~a,r ~ Q,f; 3-lf4R1 ~ ~ f.lQci-1 c);- RW 3-TTJtj ~fdii- " 3ffi" f;;:<.j" wtrm3fi <ITT ~ m~ Rlfctii-f 3-ITT J-H-Qcll<>l ~3fi cITT Fcl< { 3f)-{ ~ Q<.JlCclcll; ' _jj I Q f cl c/i I <>i cl> ~'<llc'( <li" fs!i I ch <>i I Q: ({if);,Jf'cf c/iTclT 3ffi" f-1 cl I { en SQT<lT ~ ~ cn{clT; (;Jf).itITT cJc!T ~ qi"{cTT; (U);,Jf'cf cill" ftcnt 3ffi" ~ 4To!clT- ~ cn{o'TT; (~);,Jf'cf cill" ftcnt cill" Ri'-hl~~rr c/il chl<llW<lcl m; rn ('Tl c);- afrc:R m:rrfuo <-<.J fth<.J1 cfiT ':!fl J1fl; rn (l};) cm- lJ<if: ~ <liyITI.I\ ~ ~ fu, ~ mTI'1"1 J ' CEN'IRAL ELECIRICITY AUTHORITY
-NOTIFICATION F.No.CEAITEID/MP/R/,.-ln exercise of the powers conferred by section 171 read with clause (c) of section 73 of the Electricity Act, 2003 (36 of 2003), the Central Electricity Authority hereby makes the following regulations, namely:-
+
+## Provision 1
+
 1. Short title and commencement.- (1) These regulations niay be called the Operation and Maintenance of Electrical Plants and Electric Lines) Regulations, 2011.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.- ( ) In these regulations, unless the context otherwise requires,-
 (a) "Act" means the Electricity Act, 2003;
 (b) "contractor" means a person or an agency who undertakes to produce a given result, not merely su.pply of goods. or articles of manufacture but including civil works or erection of equipment or testing and commissioning of equipment or operation and maintenance of equipment and includes a sub-contractor;
@@ -73,7 +73,13 @@ NOTIFICATION F.No.CEAITEID/MP/R/,.-ln exercise of the powers conferred by sectio
 (i) "Occupier" as defined in the Factories Act, 1948 (63 of 1948);
 (ii) "Employer'' as defined in the Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996 (27 of 1996).
 (2) Words and expressions used herein and not defined but defined in the Act shall have the meanings respectively assigned to them in the Act.
+
+## Provision 3
+
 3. Regulations not in derogation of any other law.- The provisions of these regulations shall be in addition to and hot in derogation of the provisions of any other law for the time being in_ force.
+
+## Provision 4
+
 4. Safety provisions relating to Owner.- (1) The Owner shall make safety an integral part of work processes to ensure safety for employees including employees of contractor, sub-contractor as well as visitors.
 (2) The Owner shall obtain accreditation of electric plants and electric lines with IS-18001 certification.
 (3) The Owner shall obtain above mentioned certification for all the existing electrical plants and electric lines and those under construction within two years from the date of coming into force of these regulations and for new installations within two years from the date of commencement of construction. ·
@@ -90,7 +96,9 @@ NOTIFICATION F.No.CEAITEID/MP/R/,.-ln exercise of the powers conferred by sectio
 (k) formulating emergency management plan for quickly and effectively dealing with probable emergencies that may arise on site as well as off- site; (I) establishing methodology for internal and external audit of safety management system;
 (m) establishing system for periodic monitoring and review of the safety system by the management;
 (n) overseeing the safety performance of contractors.
-5. Safety manual.- Safety manual referred to in clause (c) of sub-regulation (4) of regulation 4 shall be site specific but for similar installations, common safety manual may be prepared and made applicable to such installations and these safety manuals shall cover the matters identified in Schedule-I and Schedule-II annexed to these regulations.
+
+## Provision 6
+
 6. Safety officer and safety committee.- (1) (a) The Owner shall appoint one qualified safety officer where the · number of employees, including contract workers, exceeds •five hundred and where the number of employees is less than five hundred, a suitable officer shall be designated as safety officer:
 Provided that where number of employees exceeds one thousand. one more safety officer shall be appointed for every additional one thousand employees.
 (b) A person shall not be eligible for appointment as a safety officer unless he is qualified,- -
@@ -106,6 +114,9 @@ Provided that where number of employees exceeds one thousand. one more safety of
 Provided that where number of employees, including contract workers, is two hundred and fifty or less, the safety committee · shall be constituted by the Owner for a group of electrical plants or electric lines, as the case may be.
 (b) The safety committee shall promote co-operation between the workers and the management for maintaining proper safety and health at work place.
 (c) The safety committee shall meet at least once in a month during construction stage and once in three months_ during operation and maintenance of electrical plants and electric lines and the decisions and recommendations of the safety committee shall be complied with by the Owner within the time limit as decided by the safety committee.
+
+## Provision 7
+
 7. Safety provisions relating to contractor.- (1)The Owner shall incorporate the safety provisions in the contract document which are required to be complied by the contractor's employees during execution of the contract to facilitate safe working during execution of the work.
 (2) The contractor shall observe the safety requirements as laid down in the contract and in case of sub-contract, it shall be the responsibility of main contractor that all safety requirements are followed by the employees and staff of the sub- contractor.
 (3) The contractor employing two hundred employees or more, including contract workers, shall have a safety co-ordinator in order to ensure the implementation of safety requirements of the contract and a contractor with lesser number of employees, including contract workers, shall nominate one of his employees to act as safety co-ordinator who shall liaise with the safety officer on matters relating to safety and his name shall be displayed on the notice board at a prominent place at the work site.
@@ -113,30 +124,9 @@ Provided that where number of employees, including contract workers, is two hund
 (5) In case of any accident, the contractor shall immediately submit a statement of the same to the Owner and the safety officer, containing the details of the accident, any injury or casualities, extent of property damage and remedial action taken to prevent recurrence and in addition, the contractor shall submit a monthly statement of the accidents to the Owner at the end of each month. III-= l . Reporting of accidents.- The cases of outage of an electrical plant or an electric line of following nominal rating due to any accident related to any equipment e.g. fire,· explosion of pressure piping or pressure vessel, implosion, emission of hazardous chemicals, collapse of transmission tower, flooding of power house area, shall be reported to the Authority within twenty four hours, whether or not any death or disablement is caused to any person,-
 (a) Thermal generating units 200 MW and above;
 (b) Hydro-electric generating units 50 MW and above; (c ) Electric lines/ sub-stations 132kV and above.
-9. Emergency management plan.- (1) An on-site emergency management plan shall be formulated for thermal generating plant, hydro-electric generating plant, sub-station and group of electric lines for quickly and effectively dealing with probable emergencies like fire, explosion, gas leakages, landslides, floods, earthquakes, storms, cyclones, hurricanes, and crisis situations arising in the event of strikes, terrorist threats, attacks and sabotages, bomb threats and explosions and reducing response time.
-(2) The provisions to be made for the on-site emergency management plan shall conform to the Schedule -Ill annexed to these regulations.
-(3) The on-site emergency management plan shall be prepared by the Owner of electrical plants and electric lines before the commencement of · trial operation except that for existing electrical plants and electric lines, the on-site emergency management plan shall be prepared within ninety days from the date of coming into force of these regulations:
-Provided that in case of construction of electrical plants and electric lines, emergency action plan shall be prepared, before commencement of construction activity, to handle emergencies like fire, explosion, collapse of lifting appliances and transport equipment, collapse of building or structures, gas leakages, land slides, floods, earthquakes, storms, cyclones, hurricanes and crisis situations arising in the event of strikes, terrorist threats, attacks arid sabotages, bomb threats and explosions.
-(4) The Owner shall ensure that a mock drill of the on-site emergency management plan is conducted at least once every six months.
-(5) The Owner shall arrange to furnish to the District Collector the information pertaining to industrial activities under his control, including the nature, exient and likely effects of off-site possible major accidents as 1,vei! as any additional information which the District Collector may require in this regard and the minimum information to be furnished by the Owner is given as under:-.TIIE GAZETTE OF INDIA: EXTRAORDINARY PART III-SE
-(a) detarls of the key employees of the emergency team and their responsibilities;
-(b) liaisoning arrangements with neighbourhood organisations;
-(c) risk assessment information giving possible nature of incidents, events, mis-happenings which may give rise to emergency conditions in the vicinity of the premises, risk analysis and impact assessment;
-(d) information regarding type of hazardous chemicals and fuels at plant site,-
-(i) chemicals (quantities and toxicological data);
-(ii) fuels (quantities and storage method);
-(ii) material safety data sheets;
-(e) internal and external communication plan in case of emergency;
-(f) details of facilities available at site,
-(i) fire fighting equipment;
-(ii) details of diesel generating sets and dewatering facilities available;
-(iii) rescue equipment available;
-(iv) medical resources available;
-(v) type of vehicles, mobile cranes, dumpers etc.;
-(vi) list of contractors and details of resources available with them;
-(vii) list of private caterers providing canteen facility;
-(viii) list of emergency material suppliers like tents, pumps, diesel generating sets, tarpaulins etc.;
-(ix) waterresources available.
+
+## Provision 10
+
 10. Medical facilities.- (1)The Owner shall provide medical facilities,
 (a) to prevent and control occupational diseases;
 (b) to prevent and reduce disability;
@@ -313,8 +303,4 @@ Provided that where less than two hundred workers are employed, the Owner may ma
 (iv) Preparation of enquiry report and suggestion scheme; {v) Implementation of enquiry report recommendations;
 (vi) Rehabilitation of affected persons within plant;
 (vii) To re-start the plant. ./
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 73]]
 

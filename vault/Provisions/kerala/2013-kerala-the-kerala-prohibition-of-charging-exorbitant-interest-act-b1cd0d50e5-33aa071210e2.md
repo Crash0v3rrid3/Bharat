@@ -29,6 +29,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) "thandal" means interest which will work out to an interest rate more than that specified under sub-section (1) of section 7 of the Kerala Money-Lenders Act, 1958 (35 of 1958) which is to be recovered daily along with the part of the loan amount;
 (2) Words and expressions used but not defined in this Act and defined in the Kerala Money-Lenders Act, 1958 (35 of 1958) shall have the meanings respectively assigned to them in that Act.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-kerala/eb5dd76a7cee7c8e-a21c0e4da58e]]
+
 ## Provision 3
 
 3. Prohibition of charging exorbitant interest.—No person shall charge exorbitant interest on any loan advanced by him.
@@ -42,6 +46,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 5. Deposit of money and presentation of petition before the Court and the procedure related thereto.—(1) A debtor may deposit the money due in respect of loan received by him from any person together with interest at the rate specified under sub-section (1) of section 7 of the Kerala Money-Lenders Act, 1958 (35 of 1958) into the Court, having jurisdiction, along with a petition to record that the amount deposited is in full or in part satisfaction of the loan including the interest thereon, as the case may be.
 (2) The Court shall, on receipt of a petition under sub-section (1), refer a copy of the petition to the person mentioned in the petition, directing him to give his version of the case within a period of fifteen days or within such other time as may be granted by the Court. The Court may, after due inquiry and after considering the versions of the parties, pass orders recording the satisfaction of the loan and interest thereon in full or in part, as the case may be.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-kerala/eb5dd76a7cee7c8e-a21c0e4da58e]]
+
 ## Provision 6
 
 6. Restoration of possession of property.— The Court may, on filing a petition by the debtor, order the restoration of possession of property, whether movable or immovable, if any, taken possession by any person towards repayment of the loan advanced to him or interest thereon.
@@ -50,9 +58,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 7. Voluntary disclosure.—Any person who charges exorbitant interest may, within one month from the date of coming into force of this Act, file a petition before the Court disclosing his intention to charge only the rate specified under sub-section (1) of section 7 of the Kerala Money-Lenders Act, 1958 (35 of 1958) on the loan advanced by him and on such disclosure, the interest in respect of such loan shall be as specified under sub-section (1) of section 7 of the said Act and no prosecution for the offences under this Act shall be instituted in respect of such loan.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-kerala/eb5dd76a7cee7c8e-a21c0e4da58e]]
+
 ## Provision 8
 
 8. Adjustment of interest.— The Court may, on petition filed by the debtor for settlement of loan, including the interest thereon, pass an order for the adjustment of the interest, if any, paid by the debtor, over and above the rate of interest specified under sub-section (1) of section 7 of the Kerala Money-Lenders Act, 1958 (35 of 1958), towards the loan.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-kerala/eb5dd76a7cee7c8e-a21c0e4da58e]]
 
 ## Provision 9
 

@@ -53,10 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) “State” means the State of Haryana;
 (o) “State Government” means the Government of the State of Haryana.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 3
 
 3. Appointment of Lokayukta.—(1) For the purpose of conducting investigations in accordance with the provisions of this Act, the Governor shall, by warrant under his hand and seal, appoint a person to be known as the Lokayukta:
@@ -147,10 +143,6 @@ Provided that the State Government may withhold the production of any record or 
 (v) issuing commissions for the examination of witnesses or documents:
 Provided that no person, without the prior permission of the appropriate Government shall be required or authorised by virtue of the provisions contained in this Act to furnish any such information or answer any such question or produce so much of any document as might involve the disclosure of any information or production of any document which is punishable under the provisions of the Official Secrets Act, 1923.
 (2) Any proceeding before the Lokayukta shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 of Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 15
 

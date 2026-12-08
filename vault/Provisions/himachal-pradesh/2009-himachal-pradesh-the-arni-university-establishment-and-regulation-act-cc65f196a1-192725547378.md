@@ -358,6 +358,9 @@ Provided that if, for any reason, whatsoever, the University is unable to finall
 ## Provision 35
 
 35. Convocation.—The convocation of the University shall be held in every academic year in the manner as may be specified by the statutes for conferring degrees, diplomas or for any other purpose.
+
+## Provision 36
+
 36. Accreditation of the University.- The University shall obtain accreditation fromthe National Council of Assessment and Accreditation (NAAC), Bangalore, as per theguidelines issued by the National Assessment and Accreditation Council from time totime and inform the Government and such other regulating bodies which are connectedwith the courses taken up by the University about the grade provided by NAAC to theUniversity and the University shall get renewed such accreditation after such period as may be prescribed.
 
 ## Provision 37

@@ -113,7 +113,3 @@ Provided that ten members of the Council shall be from the State and five member
 KULDIP JAIN,
 SECRETARY TO GOVERNMENT HARYANA, LAW AND LEGISLATIVE DEPARTMENT.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

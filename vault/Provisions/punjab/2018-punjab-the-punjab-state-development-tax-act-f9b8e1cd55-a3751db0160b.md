@@ -53,10 +53,6 @@ Explanation.- Regular basis means a period exceeding one hundred and eighty days
 (r) “Tribunal” means the Tribunal constituted under section 4 of the Punjab Value Added Tax Act, 2005; and
 (s) "year" means the financial year of the Government of Punjab.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Appointment of Appellate Authority, Commissioner and other officers.—(1) For carrying out the purposes of this Act, the Government may appoint an Appellate Authority, an officer to be the Commissioner and such other officers to assist him as it may deem fit.

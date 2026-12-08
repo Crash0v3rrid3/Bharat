@@ -11,6 +11,52 @@ Original: [[Statutes/west-bengal/1950-west-bengal-the-west-bengal-secondary-educ
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 26
+
+26. Examinations Committee. 27-. Syllabus Committee. --qt.:: Technical Education Committee.
+29. Physical Education Committee.
+30. Appeal Committee.
+31. Other Committees.
+32. Term of office of members of the Executive Council and of the Committee's.
+CHAPTER IV. FUNCTIONS OF THE BOARD AND THE EXECUTIVE COUNCIL. Section.
+33. Duty to make suitable provision for Secondary Education.
+34. Development Plan.
+35. Effect of Development Plan.
+36. Powers of the Board.
+37. Powers of the Executive Council.
+38. Powers and duties of the President. ii(cid:9) The West Bengal Secondary Education Act,
+CHAPTER V. Maim:Nos. Section.
+39. Meetings of the Board.
+40. Meetings of the Executive Council.
+CHAPTER VI. FINANCE AND AUDIT.
+41. Annual report and budget estimate.
+42. Liability of the State Government.
+43. Annual grant to the University of Calcutta.
+44. Secondary Education Fund.
+45. Application of the Secondary Education Fund.
+46. Accounts.
+47. Audit.
+48. Audit report.
+49. Disallowance, charge and certificate.
+50. Objections to accounts.
+51. Appeal.
+52. Payment of certified sums.
+CHAPTER VII. SUPPLEMEATTAL PROVISIONS.
+53. Board to furnish information.
+54. Power of the State Government to suspend proceedings.
+55. Power of the State Government to reconstitute the Board.
+56. Certain persons to be deemed to be public servants.
+57. Indemnity.
+58. Powers of Tribunals.
+59. Savings.
+60. Special provisions for election by University.
+61. Transitory provisions.
+62. Power of the State Government to make rules. West Bengal Act XXXVII of 1950
+THE WEST BENGAL SECONDARY EDUCATION ACT, Passed by the West Bengal Legislature.
+An Act to provide for the regulation, control and development of Secondary Education in West Bengal.
+WHEREAS it is expedient to provide for the regulation, control and development of Secondary Education in West Bengal; It is hereby enacted as follows:—
+CHAPTER I. PRELIMINARY.
+
 ## Provision 1
 
 1. Short etixtlteent and corn- mence, meat.—(1) This Act may be called the West Bengal Secondary Education Act, 1950.
@@ -511,10 +557,6 @@ Provided that the State Government may at any time direct that any sum certified
 (b) in any other case, as a public demand.
 (3) The Collector of Calcutta shall, for the purpose of section 5 of the Bengal Public Demands Recovery Act, 1913, be deemed to be the person to whom such demand is payable and he shall pay to the Board any sum recovered by him in respect of any such demand.
 CHAPTER VII. SUPPLEMENTAL PROVISIONS.
-
-**Citation candidates**
-
-- [[Statutes/arunachal-pradesh/1913-arunachal-pradesh-the-bengal-public-demands-recovery-act-9e7a4f3e06-9898599c8fff]]
 
 ## Provision 53
 

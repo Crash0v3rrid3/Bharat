@@ -75,7 +75,3 @@ Explanation.—For the purposes of this sub-section, date of publication of the 
 14. Provisions not to apply to mines. Repeal and savings.—Nothing in this Act shall apply to a mine as defined in clause (i) of.(cid:9) of sub-section (1) of section 2 of the Mines Act, 1952. West Ren. 15. (1) The West Bengal Restriction on Construction in Unsafe Ord. IV of Areas Ordinance, 1979, is hereby repealed.
 (2) Anything done or any action taken under the West Bengal Restriction on Construction in Unsafe Areas Ordinance, 1979, shall be deemed to have been validly done or taken under this Act as if this Act had commenced on the 13th day of June, 1979. 217
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-

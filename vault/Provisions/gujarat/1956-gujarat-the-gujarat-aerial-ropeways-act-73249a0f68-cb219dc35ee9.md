@@ -76,10 +76,6 @@ AERIAL ROPEWAYS FOR PUBLIC TRAFFIC Procedure and Preliminary Investigation.
 8. Sanction to preliminary investigation.—(1) Subject to the provisions of this Act, and of section 4 of the Land Acquisition Act, 1894, the State Government may accord sanction to the intending promoter to make such surveys as may be necessary, and require him to submit such detailed estimates, plans, sections and specification and further information as it may think necessary for the full consideration of the proposal.
 (2) The intending promoter shall not be entitled to claim any compensation from the State Government for any expense incurred under this section in the event of his application being refused. Orders Authorizing the Construction of Ropeways.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 9
 
 9. Order authorizing construction and contents of such order.—(1) The State Government may, on application made by any intending promoter, and after due consideration of the details supplied in accordance with section 8, publish in the Official Gazette a draft of proposed order authorizing the construction by, or on behalf of, such promoter, subject to such restrictions and conditions as the State Government may think proper, of an aerial ropeway within any area, or along any route specified in such order-
@@ -252,10 +248,6 @@ Explanation.- For the purposes of this Act, if a promoter is not a company withi
 
 32. Temporary occupation of land in case of private aerial ropeway.—If land to be occupied temporarily in accordance with the provisions of sub-section (1) of sections 30 on behalf of the promoter of an aerial ropeway for private traffic, and if the State Government, on the application of the promoter, so directs, then the provisions of Part VI of the Land Acquisition Act, 1894, shall apply to such occupation, subject to the provisions that, notwithstanding anything contained in section 36 of the Land Acquisition Act, 1894, the occupation payable to the persons interested in such land shall be fixed with due regard to any additional loss or inconvenience caused to them by reason of such period of occupation, including loss caused by the interruption of the getting of minerals by reasons of such occupation.
 CHAPTER V. OFFENCES, PENALTIES AND ARREST.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 33
 

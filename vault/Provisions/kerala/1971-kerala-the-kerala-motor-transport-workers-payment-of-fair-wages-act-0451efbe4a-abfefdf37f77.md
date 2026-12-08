@@ -11,6 +11,10 @@ Original: [[Statutes/kerala/1971-kerala-the-kerala-motor-transport-workers-payme
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Amendment of section. - In the Kerala Motor Transport Wo rkers' Payment of Fair Wages Act, 1971 (23 of 1971) (hereinafter referred to as the principal Act), in section 3, after the proviso the follow ing proviso shall be inserted, namely: -"Provided further that the arreEs of fair wages payable by an employer by viriue of the Kerala Motor Transport Workers' Payment of Fair Wages (Amendment) Act, 1988 for any period prior to the date of publication of the said Act shall be paid before the expiry of three months after the date of such publication, in not more than three monthly instalments."
+
 ## Provision 3
 
 3. Substitution of Schedule A.— In the principal Act, for Schedule A, the following Schedule shall be substituted, namely -"SCHEDULE A Class of Employers I 600-8-640-10-690-12-750 (Employers owning 25 or less than 25 vehicles) II 620-10-670-12-730..15805 lilA - - - - - 8-860 ills - - - - - -IV 670-1.5-745-18-835-21-940 V 690-17-775-20-875-23-990 710-18-800-21-905-25-VI 1030

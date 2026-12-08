@@ -68,11 +68,17 @@ Provided further that where the Director General is the Appointing Authority, ap
 Provided that the maximum age-limit for appointment on deputation basis shall not exceed fifty-six years on the closing date of the receipt of the application:
 Provided further that the period of such deputation shall not ordinarily exceed three years and the maximum period of deputation shall be five years;
 (2) The candidates who fulfill the prescribed requirements and are shortlisted by the Screening Committee constituted under sub-clause (a) of clause (iv) of sub-regulation (1) of regulation 5 shall be called for selection.
+
+## Provision 7
+
 7. Promotions. - (1) For the purpose of promotion, -
 (i) a post shall be either a selection or a non-selection post as given in the column (5) of the Schedule appended to these regulations;
 (ii) promotion to a selection post shall be with due regard to seniority and the appropriate Selection Committee shall judge the suitability of eligible employees within the zone of consideration in accordance with the procedure laid down by the Executive Committee from time to time, for promotion taking into account the record of service including Annual Performance Appraisal Reports and recommend the order in which promotions may be made;
 (iii) promotion to a non-selection post shall be made, on the basis of seniority subject to rejection of unfit as determined from the record of service including Annual Performance Appraisal Reports, by the appropriate Selection Committee;
 (2) The employees concerned under these regulations shall be entitled to the grant of financial up-gradations under the Modified Assured Career Progression Scheme as admissible to the employees of the Central Government, as per the guidelines laid down by Central Government from time to time.
+
+## Provision 8
+
 8. Appointing Authority. - (1) Appointments to all posts shall be made by the Appointing Authority on the recommendations of the Selection Committees as given in regulation 9:
 Provided that appointments to all posts of the level of Deputy Director General shall be made with the approval of the Central Government:
 Provided further that the appointment to the post of Chief Vigilance Officer on deputation basis requiring approval of the Central Government shall not be referred to the Selection Committee;
@@ -99,9 +105,18 @@ Provided further that the appointment to the post of Chief Vigilance Officer on 
 (4) The composition of Screening Committee for the purpose of considering and recommending the cases for grant of financial up-gradations under Modified Assured Career Progression Scheme and Non-Functional Grade under these regulations shall be the same as respective Selection Committee;
 (5) The recommendations of respective Selection Committees shall be submitted to the Director General for approval.
 Provided that the Selection Committee given at sub-regulation (2) and (3) shall consist of two members belonging to the Scheduled Caste or the Scheduled Tribe or the Other Backward Classes or a Minority community or Women, of whom one shall be from the Scheduled Caste or the Scheduled Tribe.
+
+## Provision 10
+
 10. Categories of posts and their authorised strength. - The categories of posts and their authorized strength shall be such as may, from time to time, be determined by the Executive Committee with the approval of the Central Government.
+
+## Provision 11
+
 11. Power to relax. - Where the Bureau is of the opinion that it is necessary or expedient so to do, it may, for reasons to be recorded in writing, relax any of the provisions of these regulations in respect of any class or category of persons:
 Provided that the approval of Central Government shall be taken for such relaxation before it is implemented.
+
+## Provision 12
+
 12. Savings. - Nothing in these regulations shall affect reservations, relaxation of age-limit and other concessions required to be provided for the Scheduled Castes, the Scheduled Tribes, Other Backward Classes, Ex-servicemen, Persons with Disability and other special categories of persons in accordance with the orders issued by the Central Government from time to time in this regard.
 
 ## Provision 13

@@ -129,10 +129,6 @@ Provided further that a person appointed in a department, performing agency func
 Provided also that the said rules shall, in their application to the members of the Secretariat staff of the Governor, be construed as if the functions of the Government under those rules were the functions of the Governor.
 1. Subs by Tamil Nadu Act 34 of 2019 S.3 (w.e.f. 11.10.2017) 10
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-rights-of-persons-with-disabilities-act-54cbc6f40b-a04d69af8a26#Provision 57]]
-
 ## Provision 6
 
 6. Cadre.—The permanent cadre of each service, class, category and grade shall be determined by the Government.
@@ -359,10 +355,6 @@ Provided also that the reserve list shall be operated even against the vacancies
 (g) Notwithstanding anything contained in this section and in the Special Rules for various State and Subordinate Services, the rule of reservation shall not apply to the appointments on compassionate grounds.
 (h) Notwithstanding anything contained in this section, in order to restore the representation of Scheduled Castes and Scheduled Tribes in a service, where their representation is less than eighteen per cent and one per cent, respectively, each department shall furnish such vacancies treating them as shortfall vacancies of Scheduled Castes and Scheduled Tribes in the lowest level of posts in each of the Groups A,B,C and D, besides the posts of Junior Assistants, Typist and Steno-Typist Grade III in the Tamil Nadu Ministerial Service and the Tamil Nadu Judicial Ministerial Service, to the Government and the Government, in turn, shall inform the same to the recruiting agencies for notifying the vacancies for direct recruitment as a one time measure: 27
 Provided that reservation for Women, Differently abled person and Ex-servicemen shall not apply to the said recruitment.
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-rights-of-persons-with-disabilities-act-54cbc6f40b-a04d69af8a26#Provision 33]]
 
 ## Provision 28
 

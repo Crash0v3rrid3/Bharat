@@ -83,10 +83,6 @@ Explanation.—For the purposes of this clause, “road transport service” mea
 (48) “unladen weight” means the weight of a vehicle or trailer including all equipment ordinarily used with the vehicle or trailer when working, but excluding the weight of a driver or attendant; and where alternative parts or bodies are used the unladen weight of the vehicle means the weight of the vehicle with the heaviest such alternative part or body;
 (49) “weight” means the total weight transmitted for the time being by the wheels of a vehicle to the surface on which the vehicle rests or moves.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 3]]
-
 ## Provision 2A
 
 2A. e-cart and e-rickshaw.—(1) Save as otherwise provided in the proviso to sub-section (1) of section 7 and sub-section (10) of section 9, the provisions of this Act shall apply to e-cart and e-rickshaw.
@@ -1517,10 +1513,6 @@ Provided that such maximum speed shall in no case exceed the maximum fixed for a
 Provided that no such notification is necessary if any restriction under this section is to remain in force for not more than one month.
 (3) Nothing in this section shall apply to any vehicle registered under section 60 while it is being used in the execution of military manoeuvres within the area and during the period specified in the notification under sub-section (1) of section 2 of the Manoeuvres, Field Firing and Artillery Practice Act, 1938 (5 of 1938).
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-manoeuvres-field-firing-and-artillery-practice-act-3141976803-c27454a1ef25#Provision 2]]
-
 ## Provision 113
 
 113. Limits of weight and limitations on use.—(1) The State Government may prescribe the conditions for the issue of permits for transport vehicles by the State or Regional Transport Authorities and may prohibit or restrict the use of such vehicles in any area or route.
@@ -1782,10 +1774,6 @@ INSURANCE OF MOTOR VEHICLES AGAINST THIRD PARTY RISKS
 (h) “reciprocating country” means any such country as may on the basis of reciprocity be notified by the Central Government in the Official Gazette to be a reciprocating country for the purposes of this Act;
 (i) “third party” includes the Government, the driver and any other co-worker on a transport vehicle.
 
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-
 ## Provision 146
 
 146. Necessity for insurance against third party risks. —(1) No person shall use, except as a passenger, or cause or allow any other person to use, a motor vehicle in a public place, unless there is in force, in relation to the use of the vehicle by that person or that other person, as the case may be, a policy of insurance complying with the requirements of this Chapter:
@@ -1851,10 +1839,6 @@ Explanation.—For the purposes of this section,—
 (c) “liability covered by the terms of the policy” means the liability which is covered by the policy or which would be so covered but for the fact that the insurer is entitled to avoid or cancel or has avoided or cancelled the policy; and
 (d) “material fact” and “material particular” mean, respectively, a fact or particular of such a nature as to influence the judgment of a prudent insurer in determining whether he shall take the risk and, if so, at what premium and on what conditions.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 64VB]]
-
 ## Provision 151
 
 151. Rights of third party against insurers on insolvency of insured. — (1) Where under any contract of insurance affected in accordance with the provisions of this Chapter, a person is insured against liabilities which he may incur to third party, then—
@@ -1887,10 +1871,6 @@ Explanation.—For the purposes of this section,—
 ## Provision 155
 
 155. Effect of death on certain causes of action. —Notwithstanding anything contained in section 306 of the Indian Succession Act, 1925, (39 of 1925) the death of a person in whose favour a certificate of insurance had been issued, if it occurs after the happening of an event which has given rise to a claim under the provisions of this Chapter, shall not be a bar to the survival of any cause of action arising out of such event against his estate or against the insurer.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 306]]
 
 ## Provision 156
 
@@ -2201,10 +2181,6 @@ Explanation.—For the purpose of this section,—
 (a) has, in his blood, alcohol exceeding 30 mg. per 100 ml. of blood detected in a test by a breath analyser, or in any other test including a laboratory test, or
 (b) is under the influence of a drug to such an extent as to be incapable of exercising proper control over the vehicle, shall be punishable for the first offence with imprisonment for a term which may extend to six months, or with fine of ten thousand rupees, or with both; and for a second or subsequent offence, *** with imprisonment for term which may extend to two years, or with fine of fifteen thousand rupees, or with both.
 Explanation.—For the purposes of this section, the expression “drug” means any intoxicant other than alcohol, natural or synthetic, or any natural material or any salt, or preparation of such substance or material as may be notified by the Central Government under this Act and includes a narcotic drug and psychotropic substance as defined in clause (xiv) and clause (xxiii) of section 2 of the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985). - - ).
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 2]]
 
 ## Provision 186
 
@@ -2597,7 +2573,6 @@ Provided that no such order shall be made after the expiry of a period of three 
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 - [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 100]]
 - [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 41]]
 

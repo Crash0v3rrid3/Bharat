@@ -11,6 +11,12 @@ Original: [[Statutes/punjab/2017-punjab-punjab-real-estate-regulatory-authority-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 16
+
+16. Certified copy.-U} A copy of the final order shall be given to the parties free of cost, in person or through registered post. It shall be signed on the last page, carry the Authority's seal on every page, and also show the date of dispatch of the order. In case a party requires an extra copy, it shall be issued to it duly certified by the Secretary or the Authorized Officer on payment of such fee as may be determined from time to time. g% 3) Certified copies of any miscellaneous order passed by the Authority shall be supplied on payment of such fee as may be determined by the Authority from time to time.
+17. Inspection of records:- Parties or their representatives can inspect the records of any matter by filing an application on payment of such fee as may be determined by the Authority from time to time.
+8. Filing of criminal complaint:- Wherever a complaint is required to be filed by the Authority under sub-section (1) of section 80, it may authorize its Secretary or any other officer to file the complaint.
+
 ## Provision 19
 
 19. Dismissal of frivolous or vexatious complaints: — Where a complaint is dismissed by the writing make an order that the complainant shall pay to the opposite party such cost and compensation, as may be specified in the order.
@@ -33,6 +39,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 27
 
 27. Effect of non-compliance:— Failure to comply with any requirement of the Regulations shall not invalidate any proceeding merely by reason of such failure unless the Authority is of the view that such failure has resulted in miscarriage of justice.
+
+## Provision 28
+
 28. Miscellaneous.-M In all proceedings before the Authority or an Adjudicating Officer, the provisions of the Code of Civil Procedure, 1908, except those that are specifically mentioned in the Act, Rules, or these Regulations will not be applicable. ©) A complainant may either appear in person or authorize any other person to represent his case before the Authority or Adjudicating Officer and to do all or any of the acts for the purpose.
 Provided that the person appearing on behalf of any person in any proceeding
 Provided further that if such representative is a legal practitioner, he shall file a Vakalatnama in the prevailing format. 3) The fees collected for inspection of the documents and supply of certified copies shall be deposited in the Real Estate Regulatory Fund constituted under Section 75 of the Central Act no. 16 of 2016. @ The Authority and any Adjudicating Officer shall endeavour to decide cases filed by or against senior citizens, persons with disabilities, and widows in an expeditious %9\/\4 ~ Form sce Regulation 22 BEFORE THE REAL ESTATE REGULATORY AUTHORITY, PUNJAB or

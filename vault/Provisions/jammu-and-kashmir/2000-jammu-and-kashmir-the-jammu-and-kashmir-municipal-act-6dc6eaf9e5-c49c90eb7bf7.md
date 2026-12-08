@@ -87,7 +87,6 @@ CHAPTER – II Classification of Municipalities and Municipal Area
 
 **Citation candidates**
 
-- [[Provisions/jammu-and-kashmir/1989-jammu-and-kashmir-the-jammu-and-kashmir-panchayati-raj-act-8930a9a8e5-345c0ed97374#Provision 45]]
 - [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-act-6dc6eaf9e5-c49c90eb7bf7#Provision 22]]
 - [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-act-6dc6eaf9e5-c49c90eb7bf7#Provision 306]]
 - [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-act-6dc6eaf9e5-c49c90eb7bf7#Provision 35]]
@@ -146,10 +145,6 @@ Provided further the Government may, after giving a reasonable notice of not les
 (3) Where any municipal area is abolished under sub-section (1) and subsequently the area comprising the municipal area so abolished is declared to be a Halqa under clause (j) of sub-section (1) of section 2 of the Jammu and Kashmir Panchayati Raj Act, 1989, the assets and liabilities referred to in sub-section (2) shall vest in the Halqa Panchayat of the Halqa from the date of its establishment under sub-section (1) of section 4 of the Jammu and Kashmir Panchayati Raj Act, 1989.
 Explanation.––For the purposes of this sub-section, the assets shall include all arrears of tax, toll, cesses, rates, dues and fees imposed under this Act or rule or any bye-law which fell due to the municipality of the municipal area immediately before the date of its abolition and the same shall be recoverable by the Director Urban Local Bodies.
 CHAPTER – III Municipalities
-
-**Citation candidates**
-
-- [[Statutes/jammu-and-kashmir/1989-jammu-and-kashmir-the-jammu-and-kashmir-panchayati-raj-act-8930a9a8e5-345c0ed97374]]
 
 ## Provision 10
 
@@ -549,18 +544,9 @@ Provided that no expenditure shall be incurred out of the municipal fund unless 
 (2) In places where there is no such treasury or sub-treasury or nationalised bank or co-operative bank or scheduled bank or bank or a post office, the municipal fund, may, with the previous sanction of the Deputy Commissioner, be deposited with any banker, or persons acting as a banker, and who has given such security for the safe custody and repayment on demand of the fund so deposited as the Deputy Commissioner may in each case think sufficient.
 Explanation:––In this section the expression “co-operative bank” shall mean a co-operative bank which holds a licence for carrying on banking business issued by the Reserve Bank of India under section 22 of the Banking Regulation Act, 1949.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 56
 
 56. Power to deposit and invest surplus funds.–– It shall be lawful for the municipality to deposit at interest in any of the co-operative bank or scheduled banks as defined in section 2 of the Reserve Bank of India Act, 1934, or in a post office, any surplus funds which may not be required for current charges and to invest such funds in the securities of the Central Government and such other public securities as the Government may specify in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
 
 ## Provision 57
 
@@ -903,6 +889,9 @@ CHAPTER –– VIII Extinction and prevention of fire
 (f) generally take such measures as may appear necessary for the preservation of life and property. When any Government building is endangered by such a fire, the officer of the Public Works Department for the time being incharge of the building may exercise the powers conferred on Executive Magistrate by this sub-section.
 (2) No person shall be liable to pay damages for any act done by him under sub-section (1) in good faith.
 (3) Any damage done in the exercise of a power conferred or a duty imposed by this section shall be deemed to be damaged by fire within the meaning of any policy of insurance against fire.
+
+## Provision 99
+
 99. Observance of rules and regulations. -The power conferred by the last foregoing section shall be subject to such rules and regulations, asmay be framed by the Government under any law for the time being in force.
 CHAPTER – IX Water supply
 
@@ -1981,10 +1970,6 @@ CHAPTER – XV Development Plans and District Planning and Development Board
 (b) consult such institutions and organisations as the State Government may by order specify.
 (4) The Chairperson of every District Planning and Development Board shall forward the development plan, as recommended by such committee to the Government.
 CHAPTER – XVI Control
-
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1989-jammu-and-kashmir-the-jammu-and-kashmir-panchayati-raj-act-8930a9a8e5-345c0ed97374#Provision 45]]
 
 ## Provision 263
 

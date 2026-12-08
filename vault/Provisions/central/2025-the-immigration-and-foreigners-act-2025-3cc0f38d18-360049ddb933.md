@@ -58,10 +58,6 @@ Provided further that the decision of the Immigration Officer in this regard sha
 (4) The Immigration Officer may seize a passport or other travel document of any person which has been declared as lost or stolen or considered as damaged or forged or fraudulently obtained or on the direction of the passport issuing authority or courts.
 (5) The overall supervision, direction and control on visa and related matters shall vest in and be exercised by the Central Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1967-the-passports-act-f08d524548-3b0a25f45ec7#Provision 3]]
-
 ## Provision 4
 
 4. Immigration posts for entry or exit.—(1) The Central Government may notify the designated immigration posts for entry into or exit from India at such places as may be specified.
@@ -231,19 +227,11 @@ Provided that the sum so specified shall not, in any case, exceed the maximum am
 (5) Where the compounding of an offence is made after the institution of prosecution or during trial, such compounding shall be brought by the authority specified for such compounding in writing, to the notice of the court in which the prosecution or trial is pending and on such notice of the compounding of offences being given, the individual or the company or the organisation or any officer or employee in relation to whom the offence is so compounded shall be discharged.
 (6) For the purposes of this section, any second or subsequent offence committed after the expiry of a period of three years from the date on which the offence was previously compounded, shall be deemed to be a first offence. Sec. 1 THE GAZETTE OF IN1D1IA EXTRAORDINARY 11
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 45]]
-
 ## Provision 26
 
 26. Power to arrest.—Any officer of police, not below the rank of a Head Constable may arrest without warrant any person who has contravened or against whom a reasonable suspicion exists that he has contravened section 3 or any rule or order made thereof and the provisions of section 58 of the Bharatiya Nagarik Suraksha Sanhita, 2023 shall, so far as may be, apply in the case of any such arrest.
 CHAPTER VI
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 58]]
 
 ## Provision 27
 
@@ -311,8 +299,4 @@ Provided that no such order shall be made under this section after the expiry of
 36. Repeal and 34 of 1920. saving. 16 of 1939. 31 of 1946. 52 of 2000.—(1) The Passport (Entry into India) Act, 1920, the Registration of Foreigners Act, 1939, the Foreigners Act, 1946 and the Immigration (Carriers’ Liability) Act, 2000 (hereinafter referred to as repealed Acts) are hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken or purported to have been done or taken, including any rules, orders, directions, instructions, regulations or any proceedings made or issued or taken or given or any penalty or fine imposed under the repealed Acts shall, in so far as it is not inconsistent with the provision of this Act, be deemed to have been done or taken under the corresponding provisions of this Act.
 (3) The mention of the particular matters referred to in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 with regard to the effect of repeal. DR. RAJIV MANI, The above Bill has been passed by the Houses of Parliament. Secretary to the Govt. of India. Dated the Chairman. I assent to this Bill. LOADED BY THE MANAGER, GOVERNMENT OF INDIA PRESS, MINTO ROAD, NEW DELHI– DatedA tNhDe PUBLISHED BY THE CONTROLLER OF PUBLICATIONS, DELHI– P.resident. (S )— - -.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

@@ -90,10 +90,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 14. Unauthorised Constructions or Appeals.—Unauthorised erections or appeals under section 340 of the Cantonments Act 2006 (41 of 2006). Dilapidated or derelict buildings.
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 340]]
-
 ## Provision 15
 
 15. Medical or Public Health.—(a) Whether arrangements for vaccination, inoculation and control of epidemics are adequate? Are these properly coordinated with the military authorities?
@@ -201,8 +197,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 35. General. F. No. 14(3)/2016-D(Q&C) MANISH THAKUR, Jt. Secy.
 NOTIFICATION New Delhi, the 3rd May, 2017 S.R.O. 7(E).—In exercise of the powers conferred by clause (b) of sub-section (1) and sub-section (4) of Section 13 of the Cantonments Act, 2006 (41 of 2006), the Central Government, on being satisfied that for the administration of the Khasyol Cantonment, where the term of the varied Board shall expire on 5th June, 2017, it is desirable to keep the constitution of the Khasyol Cantonment Board varied, hereby makes a declaration to extend the term of office of the said Board for a further period of one year from 6th June, 2017 to 5th June, 2018 or until further orders, whichever is earlier. F. No. 14(2)/2012-D(Q&C)/Vol. II) MANISH THAKUR, Jt. Secy.
 NOTIFICATION New Delhi, the 3rd May, 2017 S.R.O. 8(E).—In exercise of the powers conferred by clause (b) of sub-section (1) and sub-Section (4) of Section 13 of the Cantonments Act, 2006 (41 of 2006), the Central Government, on being satisfied that for the administration of the Pachmarhi Cantonment, where the term of the varied Board shall expire on 5th June, 2017, it is desirable to keep the constitution of the Pachmarhi Cantonment Board varied, hereby makes a declaration to extend the term of office of the said Board for a further period from the 6th June, 2017 to 31st December, 2017 or till the date of constitution of the Board, whichever is earlier. F. No. 14(2)/2012-D(Q&C)/Vol. II) MANISH THAKUR, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 13]]
 

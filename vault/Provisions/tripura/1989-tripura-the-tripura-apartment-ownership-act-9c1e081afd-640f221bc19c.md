@@ -144,10 +144,6 @@ Provided that no apartment and the percentage of undivided interest in the commo
 16. Instruments of declaration etc. compulsorily registrable.—(1) All instruments relating to the declaration or any amendment thereto referred to in Section 12 or the withdrawal or a property from the provisions of this Act referred to in Section 15 or the instrument referred to in sub-section (3) of Section 5 shall be deemed to be instruments compulsorily registrable within the meaning of Cl. (b) of sub-section (1) of Section 17 of the Registration Act, 1908 (16 of 1908).
 (2) The withdrawal provided for in Section 15 shall in no way bar the subsequent re-submission of the property to the provisions of this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-
 ## Provision 17
 
 17. Bye-laws.—(1) Every property shall be administered in accordance with such bye-laws as may be framed by the competent authority with the prior approval of the State Government.
@@ -200,8 +196,4 @@ Provided that no apartment and the percentage of undivided interest in the commo
 ## Provision 25
 
 25. Removal of doubts.—For the removal of doubts it is hereby, declared that the provisions of Section 4 of the Transfer of Property Act, 1882 shall, in so far as they are not inconsistent with the provisions of the Act, apply to every apartment together with its undivided interest in the common areas and facilities as those provisions apply in relation to any other immovable property.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 4]]
 

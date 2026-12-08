@@ -36,21 +36,6 @@ Provided further that a person appointed on contract or on tenure basis for a pe
 
 4. Classification of posts. – The posts in the Bureau shall be classified into Group ‗A‘, Group ‗B‘ and Group ‗C‘ in accordance with the classification of Civil Services and posts under the Central Government as per the provisions of the Central Civil Services (Classification, Control and Appeal) Rules, 1965, as amended from time to time.
 
-## Provision 5
-
-5. Appointments. – (1) No person shall be eligible for initial appointment to any post, unless–
-(a) he has attained the age of eighteen years; and
-(b) he is citizen of India or belongs to such category of persons as may be eligible for appointment under the Central Government.
-(2) No person shall be initially appointed to a post by direct recruitment on whole time basis for a period exceeding three months, unless he produces a medical certificate of fitness.
-(3) The standard of physical fitness and the competent medical authorities to examine the fitness of the candidates for such appointment shall be determined by the Director General for each group of posts on the basis of the practice prevailing in the Central Government from time to time.
-(4) The appointing authority shall satisfy himself that the character and antecedents of a candidate selected for first appointment in the Bureau are such as do not render him unsuitable for appointment and the Procedure to be followed in this behalf shall be determined by the Director General in consultation with the Executive Committee on the basis of the instructions issued by the Central Government from time to time.
-(5) No person, –
-(a) who has entered into or contracted a marriage with a person having a spouse living, or
-(b) who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to any post:
-Provided that the Director General may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage, and that there are other grounds for so doing, exempt any person from the operation of this sub-regulation.
-(6) Appointments to various categories of posts shall be subject to such reservations and other concessions including relaxation of age limit, for the Scheduled Castes, the Scheduled Tribes, Other Backward Classes, Ex-servicemen, Persons with Disability or any other category of persons as may be specified by the Central Government from time to time in this regard:
-Provided that the upper age limit may be relaxed in case of officers and employees of the Bureau upto the age of fifty years for posts for which the prescribed age limit is less than fifty years, and by five years for posts for which the prescribed age limit is fifty years or more.
-
 ## Provision 6
 
 6. Creation of posts. – The Executive Committee may create from time to time such number of posts as it may consider necessary for the efficient discharge of its function under the Act with the approval of the Central Government.
@@ -103,14 +88,6 @@ Provided further that in case of matters governed by the Central Civil Services,
 2. Level 14, 13 A, 13 6500 rupees 5100 rupees 1200 rupees
 3. Level 9 to 12 4200 rupees 3300 rupees 1000 rupees
 4. Level 6 to 8 1800 rupees 1500 rupees 800 rupees
-5. Level 5 and below 1000 rupees 600 rupees 500 rupees Note. - The Actual expenditure on staying accommodation subject to the ceiling rates indicated above on production of receipt and the rates are excluding taxes or Government levies which shall be extra at actuals.
-(b) the charges for travel within the city at touring station are reimbursable restricted to the rates notified by concerned Directorate of Transport;
-(c) all other Travelling allowance rules shall be the same as applicable in Government of India.
-(d) per diem allowance for the duration of the foreign tours on the following rates: Pay Level Per diem allowance for Per diem allowance for Per diem allowance for United States of America other countries (excluding SAARC member and countries in the SAARC member countries) countries continent of Europe Above Level United States Dollars 450 United States Dollars 350 per United States Dollars 300 14 per day day per day Level 14, 13A United States Dollars 400 United States Dollars 300 per United States Dollars 250 and 13 per day day per day Below Level United States Dollars 350 United States Dollars 250 per United States Dollars 200 13 per day day per day The rates of per diem allowance mentioned above are subject to the following conditions, namely:
-(i) the per diem would be consolidated amount limited to actuals, subject to production of vouchers covering room rent, official telephone calls and daily allowance at the rates admissible from time to time to Central Government employee.
-(ii) in case, only free lodging (accommodation) is provided or both boarding and lodging are provided, the daily allowance at rates admissible to Central Government employee will be applicable.
-(5) The facility of Leave travel concessions as applicable to the employees of the Bureau shall be the same as applicable to the employees of the Central Government.
-(6) The employees in Group ‗C‘ and all non-gazetted employees in Group ‗B‘ shall be entitled to Non-productivity Linked Bonus (ad-hoc bonus) as applicable to the employees of the Central Government.
 
 ## Provision 13
 

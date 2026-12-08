@@ -132,10 +132,6 @@ Explanation.—For the purposes of this section and section 19, the expression �
 CHAPTER IV
 ACTIVITIES OF INSTITUTION
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 17
 
 17. Functions and powers of Institution.—(1) The Institution shall perform the following functions and exercise the following powers, namely:—
@@ -181,10 +177,6 @@ ACTIVITIES OF INSTITUTION
 (2) The Institution shall not make loans or advances to any person or body of persons of which any of the directors of the Institution is a proprietor, partner, director, employee or guarantor, or in which one or more directors of the Institution hold substantial interest.
 (3) Sub-section (2) shall not apply to any borrower if any director of the Institution is nominated by the Institution or the Central Government as director on the Board of such borrower or is elected on the Board of such borrower by virtue of shares held in the borrower by the Institution.
 Explanation.— For the purpose of this section, “substantial interest” in relation to a borrower, means the beneficial interest held by one or more of the directors of the Institution or by any relative of such director as defined in clause (77) of section 2 of the Companies Act, 2013 (18 of 2013) whether singly or taken together, in the shares of the borrower, and the aggregate amount paid-up on which either exceeds fifty lakhs rupees or two per cent. of the paid-up share capital of the borrower, whichever is lesser or such other threshold as may be prescribed.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 19
 
@@ -251,10 +243,6 @@ Provided that the sums to be transferred under this sub-section shall not be les
 (3) The auditors may, in relation to such accounts, examine any director or any officer or other employee of the Institution and shall be entitled to require from the Board or officers or other employees of the Institution such information and explanation as they may think necessary for the performance of their duties.
 (4) The auditors shall make a report to the Institution upon the annual balance-sheet and accounts examined by them and in every such report they shall state whether in their opinion the balance-sheet is a full and fair balance-sheet containing all necessary particulars and properly drawn up so as to exhibit a true and fair view of the state of affairs of the Institution and in case they had called for any explanation or information from the Board or any officer or other employee of the Institution, whether it has been given and whether it is satisfactory.
 (5) The Institution shall furnish to the Central Government and the Reserve Bank within four months from the date on which its accounts are closed and balanced, a copy of its balance-sheet and accounts together with a copy of the auditor's report and a report of the working of the Institution during the relevant year, and the Central Government shall, as soon as may be after they are received by it, cause the same to be laid before each House of Parliament.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
 
 ## Provision 27
 

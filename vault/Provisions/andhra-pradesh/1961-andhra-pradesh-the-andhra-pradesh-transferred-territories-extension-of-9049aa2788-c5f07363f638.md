@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) ‘Andhra area’ means the territories specified in sub-section (1) of section 3 of the Andhra State Act, 1953 (Central Act 30 of 1953);
 (2) ‘transferred territories’ means the territories specified in the First Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959 (Central Act 56 of 1959).
 
-**Citation candidates**
-
-- [[Statutes/central/1953-the-andhra-state-act-efee9027f0-4505ac95274e]]
-
 ## Provision 3
 
 3. Extension of Andhra Pradesh Act XXXV of 1959 and Acts XIV of 1920 and X of 1950 to the transferred territories – The following Acts, namely:-

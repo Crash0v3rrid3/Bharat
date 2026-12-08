@@ -45,7 +45,3 @@ LAMBARDARI ACT,
 7. Repeal and Savings.—(1) With effect from the commencement of this Act, sub-sectin (3) of section 8 of the Jammu and Kashmir Chowkidari Act, 1956, sub-section (1) of section 16 of the Jammu and Kashmir Kacharai Act, 2011 and section 20 of the Jammu and Kashmir Land Revenue Act Svt. 1996 shall stand repealed.
 (2) Notwithstanding such repeal, anything done or any action taken (in-cluding any appointment or rule made, notification, instruction, direction or order issued) under any provision of law repealed under sub-section (1) which is not inconsistent with any provision of this Act or the rules made thereunder shall be deemed to have been done or taken under the provisions of this Act and shall continue to be in force accordingly until repealed or modified either expressly or by implication by or under this Act.
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1956-jammu-and-kashmir-the-jammu-and-kashmir-chowkidari-act-4e04d3962f-7060989a5218#Provision 8]]
-

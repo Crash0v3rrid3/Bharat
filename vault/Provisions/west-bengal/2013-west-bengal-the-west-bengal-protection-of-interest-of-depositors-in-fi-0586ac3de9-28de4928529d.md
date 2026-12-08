@@ -138,7 +138,3 @@ PART IV(cid:9) THE KOLKATA GAZEI 1E, EXTRAORDINARY, MAY 14, 2015(cid:9) 15 in Fi
 Provided that no such order shall be made after the expiry of a period of two years from the date of commencement of this Act. By order of the Governor,
 MADHUMATI MITRA, Secy. to the Govt of West Bengal, Law Department
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-commissions-of-inquiry-act-1be4eefd95-09bbfa6e4679#Provision 3]]
-

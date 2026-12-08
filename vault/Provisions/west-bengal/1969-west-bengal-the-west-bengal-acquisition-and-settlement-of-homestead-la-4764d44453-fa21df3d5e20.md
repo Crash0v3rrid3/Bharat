@@ -48,6 +48,9 @@ Provided that no such inquiry shall 'be started after the expiry of two years fr
 (a) summoning and enforcing the attend-We of any persOn. 'and examining him on oath;
 (b) _requiring the discovery and production of documents;
 (a) receiving evidence on. affidavits.
+
+## Provision 6
+
 6. If the Collector is satisfied on an inquiry under Demarco.-section 5 that an occupier has constructed a homestead on tion the land in his possession and has been residing therein fo f tt_h e continuously-for the period referred to in section 4, he shall ana make an order for demarcating such land or where such land exceeds.0334 hectare, for demarcating.0334 hectare of such land on which the homestead has been constructed.
 7. (1) After demarcation of the land under section 6 Acqui-the Collector shall, by publishing in the Oj7lcial.Gazette _ttTinb'th and in such other manner as may be prescribed a notice in conueotyor. this behalf, acquire the land so demarcated with effect from such date as may be specified in the notice.
 (2) When a notice is published under sub-section (1) in respect of any land such land shall, with effect from the date specified in the notice, vest absolutely in. the State Government free from all encumbrances.
@@ -95,5 +98,8 @@ Provided that such occupier shall not be liable to pay any revenue or rent for s
 
 16. Ilepealai est Ben savings. rd. VII f 1969.—(1) The West Bengal Acquisition and Settlement Homestead Land Ordinance, 1969, is hereby repealed.(cid:9)
 (2) Anything done or any action taken under the West Bengal Acquisition and_ Settlement of Homestead Land Ordinance, 1969, shall be deemed to have been validly done or taken under this Act as if this Act had commenced on the
+
+## Provision 22
+
 22. nd day of May, 1969. - A- B
 

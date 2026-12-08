@@ -185,7 +185,3 @@ REMARKS OF THE DISTRICT REVENUE OFFICER
 2. Need for the Licence in the locality:
 3. Quantity recommended: At a time In a quarter In a year Denatured Spirit Methylated Spirit: Methyl Alcohol Varnish
 
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1937-tamil-nadu-the-tamil-nadu-prohibition-act-88414d7b5b-30c33ff9d196#Provision 54]]
-

@@ -47,10 +47,6 @@ Provided that them that staff of the officers and tout: shall be taken over who 
 (r) to further entrepreneurial ability among its students;
 (s) to educate the public with regard to the requirement of. and opportunities in the profession of Fine Arts. Design. urban planning and architecture. film and Television and its responsibilities and service to the society.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-architects-act-1a20e46a09-c414cea710ce#Provision 3]]
-
 ## Provision 7
 
 7. tun-u n. “f” mm.—The University shall be open to all persons irrespective of sex. race. lln-vmuy creed. religion. caste or class; and no test or condition shall beimposed as to “ m "“ m mi- mm “ religion, belief or profession in admitting or appointing members. students. teachers. workers or in any other connection whatsoever and no benefacnon shall be accepted which in the opinion of the authorities of the University involves conditions or obligations opposed to the spirit and objectives of this provision:

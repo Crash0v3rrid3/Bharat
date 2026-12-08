@@ -416,6 +416,10 @@ Provided that where there has been an appeal under sub-clause (i) and it has bee
 (g) The order of re-grant made under clause (f) shall, on application made to the Collector within the time prescribed, be executed by him in the manner prescribed.
 (h) Nothing in this section shall affect the operation of section 40. 40
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-tamil-nadu/3a6d3d2b27efde81-a0d5345fd859]]
+
 ## Provision 42
 
 42. Office-holders and servants of religious institutions not to be in possession of jewels, etc., except under conditions.—Notwithstanding anything contained in any scheme settled or deemed to have been settled under this Act or in any decree or order of a Court or any custom or usage to the contrary, no office-holder or servant of a religious institution or other person shall have the right to be in possession of the jewels or other valuable belonging to the religious institution except under such conditions and safeguards as the Commissioner may, by general or special order, direct.
@@ -1061,10 +1065,6 @@ DEVASWOM FUND 97-A. Maintenance of Incorporated Devaswoms out of Devaswoms Fund.
 1. This expression was substituted for the expression “Madras Hindu Religious and charitable Endowments Administration Fund” to paragraph 3(1) of, and the Schedule to, the Tamil Nadu Adaptation of Laws Order, 1970. 86 97-C. Devaswom Surplus Fund and its administration.—The unspent balance of each year out of the Devaswoms Fund referred to in section 97-B or such portion of it, as may be determined by the Board of Trustees constituted under clause (b) of sub-section (1) of section 47 and approved by the Commissioner shall be added on to the dev Surplus Fund. The Devaswom Surplus Fund shall be administered, subject to the direction and control of the Commissioner. 97-D. Devaswom properties.—Immovable properties entered or classed in the revenue records and Devaswom Vaga or Devaswom poramboke and such other Pandaravaka lands as are in the possession or enjoyment of the Incorporated Devaswom after the 30th Meenam, 1097 corresponding to the 12th April, 1922 shall be dealt with as Devaswom properties. The provisions of the Tamil Nadu Land Encroachment Act, 1905 (Tamil Nadu Act III of 1905) shall be applicable to Devaswoms lands as in the case of Government lands. 97-E. Unincorporated Devaswom.—The properties and Funds of the Unincorporated Devaswom shall be kept distinct and separate as heretofore and shall not be utilized except for the purposes of those Devaswoms.
 Explanation I.—The sum of eighteen thousand rupees paid annually by the Government to the Board of Trustees constituted under clause (b) of sub-section (1) of section 47 by virtue of section 14 of the kanyakumari Sree Pandaravaka Lands (Abolition and Converstion into Ryotwari) Act, 1964, (Tamil Nadu Act 31 of 1964) shall be deemed to be the funds of the Unincorporated Devaswoms mentioned in Part II of Schedule II. Explanaiton II.—The sum of two thousand rupees paid annually by the Government to the Board of Trustees constituted under clause (b) of sub-section (1) of section 47 by virtue of section 28 of the Kanyakumari Sreepadam Lands (Abolition and Converstion into Ryotwari) Act, 1972 (Tamil Nadu Act II of 1973), shall be deemed to be the funds of the Unincorporated Devaswoms mentioned in Part II of Schedule II.
 CHAPTER – XI MISCELLANEOUS.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 98
 

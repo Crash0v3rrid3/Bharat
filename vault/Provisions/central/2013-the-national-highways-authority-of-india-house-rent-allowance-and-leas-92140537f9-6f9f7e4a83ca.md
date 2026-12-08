@@ -32,6 +32,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 7. Recovery of rent:- Where an officer or employee has been provided with residential accommodation by the Authority, ten per cent of his basic pay shall be deducted from his salary as his contribution towards the rent and he shall not be entitled to any House Rent Allowance admissible under these regulations.
 8. Residuary matters:- Matters with respect to which no specific provision has been made in these regulations shall be regulated in accordance with the guidelines issued by the Department of Public Enterprises with regard to the payment of House Rent Allowance to the employees or the central public enterprises, as amended from time to time.
 9. Power to interpret:- If any question arises regarding the interpretation of any or all the provisions of these regulations, the decision of the Chairman shall be final.
+
+## Provision 10
+
 10. Power to relax:- The Chairman, may relax any or all the provisions contained in these regulations, after recording reasons for relaxing in writing. NARENDRA KUMAR, Member (Administration) ADVT.-III/4/Exty./122/13 Explanatory Memorandum The Authority, in its meeting held on 22.10.2013, has decided to give retrospective effect to these Regulations from the date of their approval in the respective meetings of the Authority. These Regulations have been made effective from 1.4.1996 as per the decision of the Authority taken in its meeting held on 4.4.1997. It is certified that no officer or employee of the Authority is likely to be adversely affected by giving retrospective effect to these Regulations. Anything done or omitted to be done, prior to notification of this amendment, shall not be affected by promulgation of this amendment.
 FORM - I See regulation 3(2)
 STAMP PAPER
@@ -84,8 +87,6 @@ NOTIFICATION
 
 **Citation candidates**
 
-- [[Provisions/central/1988-the-national-highways-authority-of-india-act-bf34d1a3b7-cb3b4066d59d#Provision 3]]
-- [[Provisions/central/1988-the-national-highways-authority-of-india-act-bf34d1a3b7-cb3b4066d59d#Provision 9]]
 - [[Provisions/central/1997-national-highways-authority-of-india-house-rent-allowance-and-leased-a-74d0e2d09e-d053ea435415#Provision 1]]
 - [[Statutes/central/1997-national-highways-authority-of-india-house-rent-allowance-and-leased-a-74d0e2d09e-d053ea435415]]
 

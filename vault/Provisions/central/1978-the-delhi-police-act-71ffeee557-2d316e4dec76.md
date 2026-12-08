@@ -267,10 +267,6 @@ Provided that nothing in this section and no licence or certificate of registrat
 Provided that any such regulation may be made without previous publication if the Commissioner of Police is satisfied that circumstances exist which render it necessary that such regulation should be brought into force at once.
 (4) If any regulation made under this section relates to any matter with respect to which there is a provision in any law, rule or bye-law of the Corporation or of any other municipal or local authority in relation to public health, convenience or safety of the locality such regulation shall be subject to such law, rule or bye-law.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-
 ## Provision 29
 
 29. Power to give directions to the public.—The Commissioner of Police and, subject to the orders, if any, made by the Commissioner of Police, every police officer not inferior in rank to an Inspector, may from time to time as occasion may arise, but not so as to contravene any regulation made under section 28 or any law, rule, or bye-law referred to in sub-section (4) of that section, give all such orders either orally or in writing as may be necessary to—
@@ -349,10 +345,6 @@ Provided further that the Commissioner of Police or any officer authorised by hi
 (3) All such regulations shall be deemed to be rules for the purposes of section 23 of the General Clauses Act, 1897 (10 of 1897) and shall be subject to the conditions of previous publication and the date to be specified under clause (3) of that section shall not be earlier than two months from the date on which the draft of the proposed regulations is published.
 CHAPTER V
 SPECIAL MEASURES FOR MAINTENANCE OF PUBLIC ORDER AND SECURITY OF STATE
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 
 ## Provision 38
 
@@ -439,10 +431,8 @@ Explanation.—A person who during a period within one year immediately precedin
 
 **Citation candidates**
 
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 135]]
 - [[Provisions/central/1978-the-delhi-police-act-71ffeee557-2d316e4dec76#Provision 107]]
-- [[Statutes/central/1959-the-arms-act-b629434678-21d48197bfec]]
-- [[Statutes/maharashtra/1959-maharashtra-the-bombay-prevention-of-begging-act-ec79334428-45f772e89931]]
+- [[Provisions/maharashtra/1959-maharashtra-the-bombay-prevention-of-begging-act-ec79334428-45f772e89931#Provision 11]]
 
 ## Provision 49
 
@@ -636,17 +626,9 @@ Provided that the police officer may, instead of taking the animal to a veterina
 Provided that the police officer may take the animal for detention in a dispensary or any suitable place approved by the Administrator by general or special order and the animal shall thereupon be detained there until its production before a Metropolitan Magistrate.
 (2) Where an animal is detained in a dispensary, infirmary or other place under sub-section (1), the animal shall be produced before a Metropolitan Magistrate with the least possible delay and in any case within a period not exceeding three days from the date on which it was so detained.
 
-**Citation candidates**
-
-- [[Statutes/central/1960-the-prevention-of-cruelty-to-animals-act-7bbf56e686-77e7c32a788a]]
-
 ## Provision 74
 
 74. Powers of Metropolitan Magistrate to return animal to person from whose possession it was taken.—When the animal is brought before a Metropolitan Magistrate under section 73, the Magistrate may direct the animal to be returned to the person from whose possession it was taken on such person giving security to the satisfaction of the Metropolitan Magistrate binding himself to produce the animal when required or may direct that the animal shall be sent for treatment and care to an infirmary and be detained there as provided in section 35 of the Prevention of Cruelty to Animals Act, 1960 (59 of 1960) or may make such order as he thinks fit regarding the disposal or custody or production of the animal.
-
-**Citation candidates**
-
-- [[Statutes/central/1960-the-prevention-of-cruelty-to-animals-act-7bbf56e686-77e7c32a788a]]
 
 ## Provision 75
 
@@ -655,10 +637,6 @@ Provided that the police officer may take the animal for detention in a dispensa
 ## Provision 76
 
 76. Animal to be dealt with under Act 59 of 1960.—When under section 73, a police officer takes an animal for detention in a dispensary or infirmary or other place before its production before a Metropolitan Magistrate or a Metropolitan Magistrate directs its further detention in an infirmary, sub-sections (3) to (7) (both inclusive) of section 35 of the Prevention of Cruelty to Animals Act, 1960 shall, as far as may be, apply in relation to the detention of animal (including the cost of transport, maintenance and treatment of the animal) in the dispensary, infirmary or other place.
-
-**Citation candidates**
-
-- [[Statutes/central/1960-the-prevention-of-cruelty-to-animals-act-7bbf56e686-77e7c32a788a]]
 
 ## Provision 77
 
@@ -1115,8 +1093,4 @@ SCHEDULE III (See section 150) Posts to which the officers of the Delhi police s
 4. Assistant Inspector General of Police. Deputy Commissioner of Police.
 5. Additional Superintendent of Police. Additional Deputy Commissioner of Police. 6, Assistant Superintendent of Police. Assistant Commissioner of Police.
 7. Deputy Superintendent of Police. Assistant Commissioner of Police.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-punjab-laws-act-ebb0346080-13f4d4b53c2e#Provision 40]]
 

@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 2. Application.—(1) These Regulations lay down the minimum standards of instruction for the grant of Certificate or Diploma or Degree, through online mode, delivered through interactive technology using internet.
 (2) These Regulations shall apply to a University referred to under clause (f) of section 2 of the University Grants Commission Act, 1956 (3 of 1956), an Institution deemed to be University under section 3 of the said Act or a University established under any State Act, which are imparting higher education or research therein by means of conducting regular classes or through Open and Distance Learning systems or through online education system that result in grant of Degree or Diploma or Certificate, in various Courses or Programmes other than Courses or Programmes in engineering, law, medicine, dental, pharmacy, nursing, architecture, physiotherapy, applied arts and such other Courses or Programmes not permitted to be offered through online or Open and Distance Learning mode by any other statutory or regulatory body or council.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Definitions.—In these Regulations, unless the context otherwise requires,—
@@ -77,6 +73,9 @@ Provided that the Online Course or Programme requiring Practical or laboratory c
 (b) Learner Registration - through a web application with supporting documents;
 (c) Payment Gateway –using Digital Payment system;
 (d) Learning Management System - which tracks the delivery of a Course or Programme, learner's engagement, assessment, results, and reporting supported by analytical tools that can help the teachers to extract and use the relevant reports; iv) with ability to conduct examinations either using technology-enabled online test with all the security arrangements ensuring transparency and credibility of the examinations, or through the Proctored Examination.
+
+## Provision 5
+
 5. Application for the Online Courses or Programmes.- (1) An eligible Higher Educational Institution shall submit proposal for offering Online Courses or Programmes to the Commission through online application, as per the time schedule as laid down by the Commission from time to time.
 (2) The application form shall contain the following details, namely:-
 (i) the approval of the statutory bodies under its Act or Memorandum of Association governing the Higher Educational Institution for offering the Course or Programme in Online mode;

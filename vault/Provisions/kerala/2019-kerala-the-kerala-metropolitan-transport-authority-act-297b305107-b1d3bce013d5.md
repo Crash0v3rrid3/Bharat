@@ -324,10 +324,6 @@ Provided that,—
 
 38. Members and officers to be public servants.—Every member and every officer and other employee of the Authority shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 39
 
 39. Power to delegate.—The Authority may, by notification in the Official Gazette, delegate any power exercisable by it or any of its officers under this Act, except the power to make regulations.

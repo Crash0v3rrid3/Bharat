@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “reviewing authority” means the authority specified as such in the Schedule, I annexed to these rules.
 PART II – CONDUCT
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 4
 
 4. General – (1) Every employee shall at all times -

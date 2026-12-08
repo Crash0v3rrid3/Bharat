@@ -17,6 +17,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The Deputy Examiner of Local Accounts and the Assistant Examiner of Local Accounts shall exercise such powers and perform such functions of the Examiner of Local Accounts as the State Government may, by notification, assign.
 (3) The Examiner of Local Accounts may, with the approval of the State Government, appoint such number of Auditors of Local Fund as he considers necessary.
 5. Auditor to be deemed to be public servant- An auditor shall, for the purpose of the powers and duties conferred and imposed on him by or under this Act, be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code.
+
+## Provision 6
+
 6. Power of auditor to require production of documents and attendance of persons concerned, etc.- For the purpose of any audit, an auditor may-
 (a) by summons in writing or by letter require the production before him of any document which he may deem necessary for the proper conduct of the audit;
 (b) by summons in writing require a whole-time paid servant of the Local Authority accountable for, or having the custody or control of any such document to appear in person before him at any such audit; and

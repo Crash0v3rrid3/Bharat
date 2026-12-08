@@ -128,7 +128,3 @@ Provided further that in cases where the name change has been effected based on 
 Provided also that the provisions of the Regulations including terms and conditions of declaration for release of new electricity connection shall also be applicable to new consumer and the Licensee.
 (v) If the change of applicant’s name is not effected within two billing cycles, the consumer shall be entitled to seek and the Licensee shall be liable to pay the compensation as specified in Schedule-I of the Regulations.” MAHENDER SINGH, Secy. Note: The Principal Regulations were published on 17th August, 2017 in the Delhi Gazette, Extraordinary, Part III at N.C.T.D. No. 218, First Amendment Regulations were published on 16th February, 2018 in the Delhi Gazette, Extraordinary, Part III at N.C.T.D. No. 447, Second Amendment Regulations were published on 15th October, 2018 in the Delhi Gazette, Extraordinary, Part III at N.C.T.D. No. 633 and Third Amendment Regulations were published on 31st December, 2018 in the Delhi Gazette, Extraordinary, Part III at N.C.T.D. No. 697.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 108]]
-

@@ -11,6 +11,10 @@ Original: [[Statutes/tamil-nadu/1999-tamil-nadu-the-tamil-nadu-panchayats-power-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title.- These Rules may be called the Tamil Nadu Panchayats (Power to call for information on any matter) Rules, 1999.
+
 ## Provision 2
 
 2. Definition. – In these Rules, unless the context otherwise requires, “Act” means the Tamil Nadu Panchayats Act, 1994 (Tamil Nadu Act 21 of 1994).

@@ -11,6 +11,398 @@ Original: [[Statutes/central/1974-co-option-of-members-rules-1974-79884c9e07-123
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and conimenccmcnt.-(l) These rules may be called the Delhi Sikh Gurdwara Management Committee (Co-option of Members) Rules, 1974.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. Definition: In these rules, unless the context omerwise requires-
+(a) "Act" means the Delhi Sikh Gurdwara Act, 1971 (82 of 1971);
+(b) "Committee" means the Delhi Sikh Gurdwara Management Committee established under section 3;
+(c) "Continuing candidate" means any candidate not elected and not excluded from the poll at any given time;
+(d) "count" means-
+(i) all the operations involved in the counting of the first preference recorded for candidates; or
+(ii) all the operations involved in the transfer of the surplus of an elected candidate; or DELHI GAZETTE EXTRAORDINARY |PART IV
+(iii) all the operations involved in the transfer of the total value of votes of an excluded candidate;
+(e) "Director" means the Director Gurdwara Elections appointed by the Administrator under section 13;
+(f) "elected member" means a member of the Committee elected under the provision of clause (a) of section 4;
+(g) "Election officer" means the Election Officer as defined in the Delhi Sikh Gurdwara Management Committee (Election of Members) Rules, 1974;
+(h) "exhausted paper" means a ballot paper on which no further preference is recorded for a continuing candidate, provided that a paper shall also the deemed to have become exhausted whenever-
+(i) the names of two or more candidates, whether continuing or not are marked following with the same figure and are next in order of preference; or
+(ii) the name of the candidate next in order of preference, whether continuing or not, is marked by a figure not following consecutively after some other figure on the ballot paper or by two or more figures;
+(i) "first preference" means the figure 1 set opposite the name of a candidate; "second preference" means the figure 2 set opposite the name of a candidate; and "third preference" means the figure 3 set opposite the name of a candidate, and so on;
+(j) "Form" means a Form appended to these rules, and includes a translation thereof in Punjabi in Gurmukhi Script.
+(k) "original vote" in relation to any candidate means a vote derived from the ballot paper on which a first preference is recorded for such candidate;
+(1) "Polling Station" means the place of meeting appointed by the Director for co-option of members under section 14;
+(m) "Section" means a section of the Act.
+(n) "surplus" means the number by which the value of the votes, original and transferred, of any candidate exceeds the quota;
+(o) "transferred vote" in relation to any candidate, means a vote the value or the part of the value of which is credited to such candidate and which is derived from a ballot paper on which a second or a subsequent preference is recorded for such candidate; and
+(p) "unexhausted paper" means a ballot paper on which a further preference is recorded for a continuing candidate.
+PART IV | DELHI GAZETTE EXTRAORDINARY J
+PART II
+
+## Provision 3
+
+3. Co-option of members.-(I) At the meeting of the elected members, convened by the Director under section 14, the Director shall proceed for the co-option of-
+(i) the Head Priests of the four Akal Takhat Sahibs mentioned in sub-clause (ii) of Clause (b) of section 4; • (ii) the nominee of the Shiromani Gurdwara Prabhandhak Committee, Amritsar;
+(iii) member (s) by draw of lots out of the Presidents of the registered Singh Sabhas: and
+(iv) member (s) to represent the Sikh Community of Delhi. as required by sub-clause (ii), (iii), (0 and (iv) respectively of clause (b) of Section 4.
+(2) Qualification of co-opted members:- The qualifications specified for members of the Committee under Section 10 of the Act shall mutatis mutandis be applicable to co-opted members. If there is any doubt or complaint that any of the co-opted members does not fulfil the aforesaid qualifications, the Director, after conducting such enquiry as he may deem fit, if satisfied that such co-opted member does not fulfil the qualifications, may disqualify such co-opted member and such co-opted member shall cease to be a member | of the Committee.
+4. Attendence of members: The Director shall record the attendence of the members present in the ' meeting and no elected member shall be admitted to the meeting after commencement and during the proceeding for co-option under sub-clause (iv) of clause (b) of section 4. I
+5. Procedure of co-option under sub-clause (ii) and (iii) of clause (b) of section 4:- The Administrative Officer of the Delhi Sikh Gurdwara Board and after the constitution of the Delhi Sikh ' Gurdwara Management Committee, of such Committee, shall communicate in writing: (I) the names of Head Priest of each of tiie four Akal Takhats Sahib mentioned in sub-clause
+(ii) of clause (b) of section 4; and I 00 the name and address of the nominee of Shiromani Gurdwara Parbandhak Committee, Amritsar, to the Director, on the day fixed for co-option of members but before the hour fixed for the meeting I under section 14.
+(2) The Director shall, at the meeting convened under section 14 read out the names of the Head Priest ) ofeach one of the four Akal Takhats Sahib and call upon the members present in the meeting to propose the name ofeach one of the Head Priest, and on the name being so proposed, the Director shall declare him in the meeting to be duly coH>pted
+(3) After co-option, if any, referred to in sub-rule (2), the Director shall read out the name of the nominee of the Shiromani Gurdwara Parbandhak Committee, Amritsar and call upon the members present in 4 DELHI GAZETTE EXTRAORDINARY | PART IV the meeting to propose the name of the said nominee and on the name of the said nominee being proposed. the Director shall declare him in the meeting to be duly co-opted.
+(4) The Director shall, as soon as possible, after such declaration, cause to be published in the Delhi Gazette, the names of persons co-opted as members under sub-clause (ii) or sub-clause (iii) of clause (b) of Section 4. PART in
+6. Register of Presidents of registered Singh Sabhas:- (1) For the purpose of co-option of member
+(s) from amongst the Presidents of the registered Singh Sabhas of Delhi -
+(a) the Election Officer shall maintain a list of registered Singh Sabhas of Delhi and President thereof in a register in Form C -1 in the manner prescribed by these rules.
+(b) in order to enable the Election Officer to maintain the register in Form C -1, the Registrar of Firms and Societies, Delhi shall -
+(i) intimate to the Election Officer the names and addresses of the registered Singh Sabhas of Delhi and the names of the President of such Singh Sabhas as on 1st January 1974 and shall thereafter also inform the Election Officer from time to time immediately about every change in the list of such registered Singh Sabhas and /or names and addresses of the President of such Singh Sabhas.
+(ii) also in every subsequent year, intimate to him the names and addresses of the registered Singh Sabhas of Delhi and the names and addresses of the President of such Singh Sabhas on the 1st January of that year and shall thereafter also inform the Election Officer from time to time immediately about every change in the list of such registered Singh Sabhas and/ or the Presidents thereof.
+(2) The President of every such registered Singh Sabha shall be entitled to be registered in the afore mentioned list in the manner prescribed by these rules whose names have been received up to the date of the counting of votes of general election of members to the Delhi Sikh Gurdwaras Management Committee from the Registrar of Firms and Societies of Delhi.
+(3) The Election Officer shall, on receipt of information about changers), strike out from the register in Form C-I the names of persons who have ceased to be and include therein the name and addresses of persons who have become President of a registered Singh Sabha of Delhi and similarly strike out and /or include the name of a registered Singh Sabha.
+(4) The Election officer shall-
+(i).When so directed by the Director, prepare a list in Form C-II from register in Form C-l, of the President of the registered Singh Sabhas of Delhi:
+Provided that he shall not include the name of such president of a registered Singh Sabha of Delhi, who is an elected member of the Committee.
+Provided further that in case of a casual vacancy, the name of a person who is already an elected or a co-opted member of the Committee shall not be included in the list in Form C-II,
+PART IV I DELHI GAZETTE EXTRAORDINARY 5
+(ii) display, on the date the Director may specify, the list in Form C-II on the notice board of his office and send a copy thereof to the Delhi Sikh Gurdwara Board and after the constitution of the Delhi Sikh Gurdwara Management Committee to the office of the Committee for display on the notice board of the Board/Committee.
+
+## Provision 7
+
+7. Objection to a name in the List.- (1) An objection, to any name in the list, whether the person is qualified or not qualified shall lie to the Election Officer:
+Provided that no objection shall lie unless it is filed with the Election Officer within three days of publication of the list in Form C-II.
+(2) Every objection to the inclusion of name shall be ta) in Form C-I1I
+(b) preferred only by a person who is an elected member of the Committee.
+(3) Every objection shall either be presented to the Election Officer or such other officer as may be designated by him in this behalf;
+(4) The Election Officer shall-
+(a) maintain in duplicate the list in Form C-l V entering therein the particulars of every objection as and when it is received by him; and
+(b) keep exhibited one copy of such list on a notice board in his office.
+(5) Any objection which is not lodged within the prescribed period, or in the form and manner, herein specified, shall be rejected by the Election Officer.
+(6) If the Election Officer is satisfied as to the validity of any objection, he may allow it without further enquiry after the expiry of three days from the date on which it is entered in the list exhibited by him under clause (b) of sub-rule (4):
+Provided that where before any such objection has been allowed, a demand for enquiry has been made in writing to the Election officer by any elected member, it shall not be allowed without further enquiry.
+(7) where an objection is not disposed of under sub-rule (5) or sub-rule (6), the Election Officer shall-
+(a) specify in the list exhibited by him under clause (b) of sub-rule (4). the date, time and place of hearing of the objection;
+(b) give notice of hearing -
+(i) in die case of an objection to the inclusion of a name to the objector in Form C-V and to the person objected to in Form C-VI; and
+(ii) in the case of an objection to particular or particulars in an entry to the objector in Form C-VII; and 6 DELHI GAZETTE EXTRAORDINARY |PARTIV
+(c) cause the notice under sub-clause (b) served either personally or by post under a certificate of posting or by affixing it to the person's residence or last known residence in Delhi.
+(8) (a) The Election officer shall hold a summary inquiry into every objection in respect of which notice has been given under sub-rule (7) and shall record his decision thereon.
+(b) At the hearing, the objector and the persons objected to and any other person who, in the opinion of the Election officer, is likely to be of assistance to him, shall be entitled to appear and be heard.
+(c) The Election Officer may in his discretion-
+(i) require any objector or person objected to, to appear in person before him;
+(ii) require that the evidence tendered by any person shall be given on oath and administer an oath for the purpose.
+(9) if it appears to the Election Officer that owing to inadvertence or error during preparation of the list in Form C-II, the name of any President of a registered Singh Sabha has been left out of it and that remedial action should be taken under this sub-rule, the Election Officer shall-(a> prepare a list in Form C-Vm of the name(s) and other details of such Presidents);
+(b) exhibit on the notice board of his office a copy of the list in Form C-VIII together whh a notice as to the date, time and place at which the inclusion of these names in the list shall be considered, and also publish the list and notice in such other manner as he may think fit; and
+(c) after considering any verbal or written objection that may be preferred by an elected member decide whether all or any of the names should be included in the list in Form C-II.
+(10) if it appears to the Election Officer mat owing to inadvertence or error or omerwise, the names of dead person have been included in the list in Form C-II and that remedial action should be taken under this sub-rule, the Election Officer shall-
+(a) prepare a list in Form C-IX of the names and other details of such Presidents;
+(b) exhibit on the notice board of his office a copy of the list together with a notice as to die date, time and place at which the question of deletion of these names from the list io Form C-II will be considered, and also publish the list and die notice in such otfier manner as be may think fit; and
+(c) after considering any verbal or written objections mat may be preferred, decide whether ail or any of the names should be deleted from die list in Form C-II. CART IV | DELHI GAZETTE EXTRAORDINARY 7 (II) The Election Officer shall thereaftcr-
+(i) prepare a list of amendments to carry out his decisions under sub-rules (6), (8), (9) and
+(10) and to correct any clerical or typing error or other inaccuracies subsequently discovered in the list; and
+(ii) publish the list in Form C-II, together with the list of amendments by making a complete copy thereof available for inspection and displaying a notice in Form C -X at his office.
+(iii) The Election officer shall for the convenience of all concerned, integrate, subject to any general or special direction issued by the Director in this behalf, the list C-II and the list of amendments by drawing out a list in Form C-II-B by including the names with all particulars relating to such Presidents, in such a way that no change shall be made in the process of such integration in the name of any such person or in any particulars relating to any such person as given in die list in Form C-II or in the list of amendments.
+8. Display of LisL- (1) if intimation of any change in the list of Singh Sabha(s) and or the Presidents) thereof is received from the Registrar, Firms and Societies after the publication of the list in Form C-II under clause (ii) of sub-rule (4) of rule 6, the Election Officer shall, if necessary soon after the publication of the list under sub-clause (ii) of clause (a) of sub-rule (11) of rule 7, display on the notice board of bis office, a list in Form C-II-A, containing the names of such Presidents of die registered Singh Sabhas of Delhi and send a copy to the Delhi Sikh Gurdwara Board and after the constitution of the Committee, to the office of the Committee for display at the notice board of die Board/Committee.
+(2) The Election Officer shall immediately after the preparation of a list in Form C-II-B and C-II-A forward the same to the Director.
+
+## Provision 9
+
+9. Disposal of objection by the Director.- (1) If any objection is raised in the meeting called under section 14 wiui regard to any name entered in the list C-II-A, the Director shall dispose of the objection and in doing so he may hold a summary enquiry and shall record his decision thereon and integrate the names entered in C-II-A, in accordance wim his orders, in the list in Form C-II-B prepared under sub-rule (1 l)(b) of rule 7.
+(2) If it appears to die Director immediately before the draw of lots tiiat die names of any dead persons have been included in die list in Form C-II-B and that remedial action should be taken, die Director shall, after considering any verbal or written objections mat may be preferred, decide whemer any name may be deleted and in accordance wim his decision effect necessary changes in die list in Form C-II-B.
+(3) The list prepared under sub-rule (1 l)(b) of rule 7 wim changes, if any affected under sub-rule (I) or sub-rule (2) shall be the list for co-option of members under sub-clause (i) of clause (b) of section 4 and also m case Of causal vacancy or vacancies tor co-option of a member or two members from amongst the Presidents of die registered Singh Sabhas.
+10. (I) The Director or any ouier Officer/official aumorised by him shall-
+(a) have die names of the President of die registered Singh Sabhas of Delhi entered in a list in Form C-II-C from the list referred to in sub-rule (3) of rule 9; and s DELHI GAZETTE EXTRAORDINARY |PART IV
+(b) in the meeting write the serial number of each such President of the registered Singh Sabhas on similar slips of paper and the slip shall be folded so as to prevent recognition and shall mix them.
+(2) The lots shall be drawn at random by the Director or in his presence by an official/officer authorised by him for the purpose.
+(3) The Director shall announce the result of the draw by lots after recording the same in form C-XI.
+(4) The Director shall, as soon as possible, after such announcement of the draw of lots, cause to be published in the Delhi Gazette, the declaration(s) containing the names (s)of the person(s) co-opted as members) under sub-clause (i) of clause (b) of section 4.
+PART IV Co-option of members under sub-clause (iv) of clause (b) of Section 4
+11. Appointment of dates for nomination, etc- For the Election of two members under sub-clause
+(iv) of clause (b) of section 4, the Director shall by notification in the Delhi Gazette, appoint-
+(a) the last date for making nomination or if that day is a public holiday, the next succeeding day, which is not a public holiday.
+(b) the date for the scrutiny of nomination, which shall be the date immediately following the last date for making nomination or, if that day is a public holiday, the next succeeding day which is not a public holiday;
+(c) the last date for the withdrawal of the candidature which shall be the second day after the date of the scrutiny of nomination or if that day is a public holiday,the next succeeding day which is not a public holiday;
+(d) the date on which meeting for the co-option of members shall take place.
+
+## Provision 12
+
+12. Nomination paper.- (1) on the issue of a notification under rule 11, the Director shall give public notice of the intended election in Form C-XII, inviting nominations of candidates for such election and specifying the place at which the nomination papers are to be delivered, which shall be published by displaying it at the notice board of his office and copy of which shall be forwarded to the office of the Delhi Sikh Gurdwara Board, and after the constitution of the Committee to the office of the Committee, for the information of the elected members of the Committee by its display on its notice board. (?) on or before the date appointed under clause fa) of rule 11. the candidate shall, either in person or by his proposer, between the hours of eleven O'clock in the forenoon and three O'clock in the afternoon delivers to the Director at the place specified in this behalf in the notice issued under this rule, a nomination paper complete in Form C-XIII and subscribed by the candidate himself, as consenting to the nomination and signed by the member as proposer: PARTIV1 DELHI GAZETTE EXTRAORDINARY 9
+Provided that no nomination paper shall be delivered to the Director on a day which is a public holiday.
+(3) Nothing in this rule shall prevent any candidate from being nominated by more than one nomination paper:
+Provided that not more than four nomination paper shall be presented by or on behalf of any candidate or accepted by the Director.
+(4) Any person may be nominated as a candidate by an elected member for election to fill a seat, if he is qualified to be chosen to fill that seat under the provision of the Act.
+(5) The Director shall, on receiving the nomination papers under sub-rule (4), inform the person or person delivering the same of the date, time and place fixed for the scrutiny of nominations and shall enter on the nomination paper, its serial number and shall sign thereon a certificate stating the date on which and the hour at which the nomination paper has been delivered to him; and shall as soon as may be thereafter cause to be affixed in some conspicuous place in his office in Form C-XIV a notice of the nomination containing descriptions similar to those contained in the nomination paper, both of the candidate and of the proposer.
+(6) On the date fixed for the scrutiny of nominations under rule 11, the candidate and one proposer for each candidate, but no. other person, may attend at such time and place as has been specified in the notice issued under sub-rule (5) and the Director shall give them all reasonable facilities for examining the nomination paper of all candidates which have been delivered within the time and in the manner laid down in sub-rule (2).
+(7) The Director shall then examine the nominations papers and shall decide all objections which may be made to any nomination and may, either on such objection or on his own motion, after such summary inquiry, if any, as he thinks necessary, reject any nomination on any of the following grounds:-
+(a) that on the date fixed for the scrutiny of nomination, the candidate either is not qualified or is disqualified for being chosen as a member under the Act; or
+(b) that there has been a failure to comply with any of the provisions of sub-rule
+(2) or (4); or.
+(c) that the signatures of the candidates or the proposer on the nomination paper is not genuine.
+(8) ' The Director shall hold the scrutiny on the date appointed in this behalf under clause (b) of rule 11 and shall not allow any adjournment of the proceedings except when such proceeding are interrupted
+Provided that in case an objection is raised by the Director or is made by any other person, the rTErlatr concerned may be allowed time to rebut it not later than the day following the date fixed for scrutiny and the Director shall record his decisions on the date to which the proceeding have been adjourned. 10 DELHI GAZETTE EXTRAORDINARY | PART IV
+(9) The Director shall endorse on each nomination paper his decision accepting or rejecting the same, and. if the nomination paper is rejected, shall record in writing a brief statement of his reasons for such rejection.
+(10) Immediately after all the nomination papers have been scrutinised and decisions accepting or rejecting the same have been recorded, the Director shall prepare in Form C-XV a list of validly nominated candidates, that is to say, candidates whose nominations have been found valid and affix it to his notice board.
+(11) The Director's decision on the question whether a candidate should or should not be included in the list of validly nominated candidate shall be final:
+Provided that nothing contained in clause (b) or clause (c) of sub-rule (7) shall be deemed to authorise the rejection of the nomination of any candidate on the ground of any irregularly in respect of a nomination paper if the candidate has been duly nominated by means of another nomination paper in respect of which no irregularity has been committed:
+Provided further that the Director shall not reject any nomination paper on the ground of any defect which is not of a substantial character.
+(12) the names of every such candidate shall be shown in the said list as it appears in his nomination paper:
+Provided that if a candidate considers that bis name is incorrectly spelt or is otherwise incorrectly shown in his nomination paper or is different from the name by which he is popularly known, he may, at any time before the list of contesting candidate is prepared, furnish in writing to the Director the proper form and the spelling of his name and the Director shall, on being satisfied as to the genuineness of request, make the necessary correction or alteration in the list in Form C-XV and adopt that form and spelling in the list of contesting candidates.
+(13) (i) Any candidate may withdraw his candidature by a notice in writing in Form C-XV! which shall be subscribed by him and delivered before three O'clock in the afternoon on the day fixed under clause (c) of rule 11 to the Director either by such candidate in person or by his proposer.
+(ii) on receipt of such notice, the Director shall note thereon the date and time at which it was delivered.
+(iii) No person who has given a notice of withdrawal of his candidature under clause (i) shall be allowed to cancel the notice.
+(iv) The Director shall on being satisfied as to the genuineness of a notice of withdrawal and the identity of the person delivering it under clause (i ), cause the notice to be affixed in Form C-XV1I in some conspicuous place in his office.
+(14) (i) Immediately after the expiry of the period within which candidature may be withdrawn under sub-rule (13) (i), the Director shall prepare in Form C-XVIH a list of contesting candidates, that is to say, candidates who were included in the list of validly nominated candidates and who have not withdrawn their candidature within the said period:
+Provided that if a candidate whose nomination has been accepted under sub-rule (9) and who has not withdrawn his candidature under sub-rule (13) (i) dies and the report of his death is received before the
+PART IV | DELHI GAZETTE EXTRAORDINARY 11 publication oFthe list of contesting candidates, the Director shall, on being satisfied of the fact of the death of the candidate, not include his name in the list of contesting candidates.
+(ii) The said list shall contain the names in alphabetical order and the addresses of the contesting candidates and the other particulars, as given in the nomination papers. The alphabetical order shall be determined with reference to the surnames of the candidates having surnames and the names proper of other candidates.
+(iii) if the list is prepared in more languages than one, the names of candidates therein shall be arranged alphabetically according to the script of such one of those languages as the Director may decide.
+(15) The Director shall immediately after its preparation cause a copy of the list of candidates to be affixed in some conspicuous place in his office. 12 A. The elected members subject to preventive detention, shall, subject to their fulfilling the requirements bere-in-after specified, be entitled to vote through special arrangement
+(1) The Superintendent, District Jail, Delhi shall not later than one week, or such shorterperiod as the Director may allow, before the date of election, ascertain and intimate to the Director the names of elected members, if any, subjected to preventive detention together with the addresses, the Gurdwara ward number and name from which elected and the particulars about their place (s) of detention.
+(2) Any elected member subjected to preventive detention may not later than one week, or such shorter period as the Director may allow, before the date of election, send an intimation to the Director that he wishes to vote by special arrangement, specifying his name, address, the Gurdwara Election Ward number and name from which elected and place of detention in Delhi.
+(3) The Director shall issue the ballot paper to every such elected member subjected to Preventive detention whose name has been intimated to him under sub-rule (1) or under sub-rule
+(2)-12 B. (1) The said ballot paper shall be in such form as prescribed here in after.
+(2) The names of the candidates shall be arranged on the ballot paper as provided here in after
+(3) If two or more candidates bear the same name, they shall be distinguished by the addition of their occupation or residence or in some other manner. 12 C (1) A ballot paper shall be sent by special arrangement as may be decided, to the elector together with: -• (a) a declaration in Form C-XXIV
+(b) a cover in Form C-XXV
+(c) a large cover addressed to the Director Gurdwara Elections in Form C-XXVI: and
+(d) instructions for the guidance of the elector in Form XXVII.
+Provided that the Director may cause the ballot paper and Forms, to be delivered to such voter personally through the Superintendent, District Jail, Delhi.
+(2) The Director shall at the same time: -DELHI GAZETTE EXTRAORDINARY | PART IV record against the name of the elected member, the last two digits of ihe serial number of the ballot paper in the marked copy of the list of the elected members and
+(b) ensure that the elector is not allowed to vote at the polling station.
+(3) Every officer under whose care or through whom a ballot paper is sent shall ensure its Delivery to the addressee without delay.
+(4) After ballot papers have been issued to all the electors entitled to vote by special arrangement, the Director shall seal up in a packet the marked copy of the list of elected members and record on the packet a brief description of its contents and the date on which it is sealed. 12 D. (1) An elector under preventive detention who has received a ballot paper in accordance with the instructions contained in part I of Form C-XXVN and then enclose it in the cover in Form C-XXV.
+(2) The elector shall sign the declaration in Form C-XXIV in the presence of, and have the signatures attested by the Superintendent of the Jail or Commandant of the Detention camp where the elector is under detention. 12 E. (1) If an elector is unable through blindness or other physical infirmity to record his vote on a ballot paper and sign the declaration, he shall take the ballot paper, together with the declaration and the cover received by biro to an officer competent to attest his signatures under sub-rule (2) of rule 12-D and request the officer to record his vote and sign the declaration on his behalf.
+(2) Such officer shall thereupon mark the ballot paper in accordance with the wishes of the elector in his presence, sign the declaration on his behalf and complete the appropriate certificate contained in Form C-XXIV. 12 F (I) When a ballot paper and other papers sent under rule 12 C are for any reason returned undelivered in sufficient time, the Director may re-issue them or cause them to be delivered to the elector personally by special arrangement on a request being made by him.
+(2) If any elector has inadvertently dealt with the ballot paper or any of the other papers sent to him under rule 12-C in such a manner that they cannot conveniently be used, a second set of papers shall be issued to him after he has returned the spoilt papers and satisfied the Director of the inadvertence.
+(3) The Director shall cancel the spoilt papers so returned and keep them in a separate packet after noting thereon the particulars of the elector and the serial numbers of the cancelled 12 G. (I) After an elector has recorded his vote and made his declaration under rule 12-D or rule 12-E, he shall return the ballot papers and declaration to the Director in accordance with the instructions communicated to him in Part-II of Form C-XXVII so as to reach the Director before the hour fixed for the commencement of poll on the date fixed for the poll.
+(2) The Superintendent of District Jail, Delhi or the Commandant of the detention camp in which the elector is under detention shall, if so requested by the elector, arrange to send the envelope containing the ballot paper and the declaration by special arrangement to the
+PART IV I DELHI GAZETTE EXTRAORDINARY IJ Director so as to reach the Director before the time fixed for the commencement of poll on the date fixed for the poll.
+(3) If any cover containing a ballot paper is received by the Director after the expiry of the time fixed in sub-rule (I), he shall note thereon the date and time of its receipt and shall keep all such covers together in a separate packet.
+(4) The Director shall keep in safe custody until the commencement of the counting of votes all covers containing ballot papers received by him. 12 H. (1) The Director shall after the poll is over first deal with the postal ballot papers in the manner hereinafter provided.
+(2) No cover in Form C-XXV1 received by the Director after the expiry of the time fixed in that behalf shall be opened and no vote contained in any such cover shall be counted.
+(3) The other covers shall be opened one after another and as each cover is opened, the Director shall first scrutinise the declaration in Form C-XXIV contained therein.
+(4) If the said declaration is not found, or has not been duly signed and attested, or is otherwise substantially defective, or if the serial number of the ballot paper as entered in it differs from the serial number endorsed on the cover in Form-XXV, that cover shall not be opened and after making an appropriate endorsement thereon, the Director shall reject the ballot paper therein contained..
+(5) Each cover so endorsed and declaration received with it shall be replaced the cover in Form C-XXVI and all such covers in Form C-XXVI shall be kept in a separate packet which shall be sealed and on which shall be recorded the particulars of the elections, the date of counting and a brief description of its contents.
+(6) The Director shall then place all the declaration in Form C-XXIV which he has found to be in order in a separate packet which shall be sealed before any cover in Form C-XXV is opened and on which shall be recorded tlie particulars referred in sub-rule (5).
+(7) The cover in Form C-XXV not already dealt with under the foregoing provisions of this rule shall then be opened one after another and the Director shall scrutinise each ballot paper as provided in rule 28 and decide the validity of the vote recorded thereon. 13k The Director shall at the meeting convened under section 14 proceeds for the co-option of a member/members from amongst the contesting candidates in the manner prescribed by these rules.
+
+## Provision 14
+
+14. Death of contesting candidate before poll. - If a contesting candidate dies after the publication of the list in Form C-XVIH and the report of his death is received before the commencement of tie poll and the Director is satisfied of the fact of the death of the candidate, proceedings shall be taken in accordance with provision of rule 15. 14 DELHI GAZETTE EXTRAORDINARY | PART IV
+
+## Provision 15
+
+15. Procedure in contesting and uncontested elections. - (1) If the number of contesting candidates is two or if in case of casual vacancy/vacancies Ihe number of such candidate (s) is equal to the number of vacancy/vacancies, the Director shall announce the name (s) of such candidate (s) and declare him/them in the meeting to be duly co-opted.
+(2) (i) If the number of contesting candidates is less than two or if in case of casual vacancy/vacancies the number of candidate is less than the number of vacancy/vacancies to be filled, the Director shall call upon the members present in the meeting to propose name of any person to represent the Sikh community of Delhi, if he is qualified to be chosen as a member under the Act; and if any other member present seconds such a proposal, the Director shall require the member proposing the name to produce a certificate signed by the person so nominated and attested by a Magistrate to the effect that he agreed to such nomination, and if such a certificate is produced, he shall add the name of the person so nominated in a list in the alphabetical orders in Form C-XVI1I of the contesting candidates:
+Provided that if an objection is raised to the nomination of any candidate, the Director may make a summary enquiry and shall not enter the name of candidate in the list of contesting candidates if he is not satisfied that the candidate represents the Sikh community of Delhi and is not disqualified under sub-section
+(1) of section 10.
+(ii) The Director's decision on the question whether a candidate should or should not be included in the list of duly nominated candidates shall be final.
+(3) If the number of candidates exceeds two or if in the case of casual vacancy/vacancies the number of candidates exceeds the number of vacancy/vacancies to be filled, the Director shall adjourn the meeting for a sufficient interval to enable suitable arrangements for voting to be made.
+
+## Provision 16
+
+16. Inspection of ballot box. - (1) when the meeting reassembles, the Director shall immediately before the commencement of the poll, allow the members to inspect the ballot box to be used at the poll and demonstrate it to them that it is empty.
+(2) Each elected member shall be provided with ballot paper in Form C-XX.
+
+## Provision 17
+
+17. Ballot paper. -Every ballot paper shall contain the names of the candidates in alphabetical order.
+
+## Provision 18
+
+18. Conduct of Election. - (1) The election shall be conducted by the method of proportional representation by means of a single transferable vote as described in these rules.
+(2) If any member is unable to write, he may cause any other member to record his vote for him in the manner prescribed.
+
+## Provision 19
+
+19. Vote. - (1) every elected member shall have only one vote at an election irrespective of the number of seats to be filled.
+(2) The voting shall be by ballot.
+PART IV | DELHI GAZETTE EXTRAORDINARY 15
+
+## Provision 20
+
+20. Issue of ballot papers to electors. -(1) Every ballot paper before it is issued to an elected member shall be serially numbered, stamped on the back with such distinguishing mark as the Director may decide and every ballot paper, before it is issued, shall be signed in full on its back by the Director.
+(2) At the time of issuing a ballot paper to an elected member, the polling officer appointed by the Director shall mark the name of the elected member in the list of members present to indicate that a ballot paper has been issued to him by recording therein the serial number of the ballot paper issued to that elector.
+(3) No elected member present in the polling station shall note down the serial numbers of the ballot paper issued to particular elected members.
+21. Voting: - (1) when an elected member has received a ballot paper, he shall signify in the manner provided by these rules, for whom he desires to vote.
+(2) After recording his vote each elected member shall fold the ballot paper and place it in the ballot box provided for the purpose.
+22. Preferences to be exercised: - An elected member in giving his vote: -
+(a) shall place on his ballot paper the figure I in the space opposite the name of the candidates for whom he wishes to vote in the first instance;
+(b) may, in addition, place on bis ballot paper the figure 2, or the figures 2 and 3 or the figures 2,3, and 4 and so on in the space opposite the names of other candidates in the Order of his preference.
+23. Manner of recording of votes: - Every elected member on receiving a ballot paper shall forthwith-
+(a) Proceed into one of the polling compartments provided for the purpose of recording votes.
+(b) there record his vote in accordance with the instructions set out on the ballot paper.
+(c) fold up his ballot paper so as to conceals his vote;
+(d) if required, show to the Director the signatures of the Director on the ballot paper,
+(c) iiucrt the ballot paper 30 folded up into the ballot box.
+24. Recording of vote of blind or infirm elected member- If an elected member is unable through blindness or other physical infirmity to record his vote without assistance, the Director shall permit the elected member to take with him a companion of not less than twenty- one years of age to the voting compartment for recording the vote on the ballot paper on his behalf and in accordance with his wish and if necessary for folding die ballot paper so as to conceal die vote and inserting it into the ballot box:-
+Provided that no person shall be permitted to act as the companion of more than one elected member at a poll. 16 DELHI GAZETTE EXTRAORDINARY |PART IV
+Provided further that before any person is permitted to act as the companion of an elected member on any poll under this rule, the person shall be required to declare that he will keep secret the vote recorded by him on behalf of the elected member.
+(2) The Director shall keep record in Form C-XXI of all cases under this rule.
+25. Director's entry into the polling compartment during the poll (1) If the Director has reason to suspect that an elected member who has entered a voting compartment has remained therein unduly long, he shall enter the voting compartment and take such steps as may be necessary to ensure the smooth and prompt running of the poll.
+(2) Whenever the Director enters polling Compartment under this rule, he shall be accompanied by such of the elected members as he may desire to do so.
+26. Spoilt and returned ballot papers- If an elected member inadvertently spoils a ballot paper he may return it to the Director who shall, if satisfied of such inadvertence give him another ballot paper and retain the spoiled paper, and this spoiled paper shall immediately be cancelled.
+27. Invalid ballot paper- A ballot paper shall be invalid on which-
+(a) an elected member, signs his name or writes any word or makes any marks by which it becomes recognisable; or
+(b) the figure 1 is not marked; or
+(c) the figure I is set opposite the name of more than one candidate; or
+(d) the figure I and some other figure is set opposite the name of same candidate; or
+(e) Which is unmarked or void for uncertainty. Counting:
+
+## Provision 28
+
+28. Scrutiny and opening of ballot box (es). - (I) As soon as the poll is over the Director shall:
+(a) after having first dealt with the covers containing the ballot papers under special arrangement in the manner prescribed by rule 12-H, open the ballot box (es), take out from each box and count the ballot papers contained therein; and record their number in a statement;
+(b) Scrutinize the ballot papers taken out of the ballot box (es); and
+(c) Separate die ballot papers, which he deems valid from tfiose, which he rejects as invalid endorsing on each of the latter the word "Rejected" and the ground of Rejection.
+PART IV| DELHI GAZETTE EXTRAORDINARY 17
+
+## Provision 29
+
+29. Arrangements of valid ballot papers in parcels. - after rejecting the ballot papers which are invalid, the Director shall-
+(a) arrange the remaining ballot paper in parcels according to the First preference recorded for each candidate;
+(b) Count and record the number of papers in each parcels and the total number; and
+(c) Credit to each candidate die value of die papers in his parcel.
+
+## Provision 30
+
+30. Counting of votes where only one seat is to be filled. - (1) At any election where only one seat is to be filled, every valid ballot paper shall be deemed to be of the value of 1 at each count, and die quota sufficient to secure die return of a candidate at die election shall be determined as follows: -
+(a) add die value credited to all the candidates under clause (c) of rule 29;
+(b) divide die total by 2; and
+(c) add 1 to the quotient ignoring die remainder, if any, and die resulting number is die quota:
+(2) i£ at die end of first or any subsequent count, die total value of die ballot papers credited to any candidate is equal to, or greater man, die quota or were is only one continuing candidate, mat candidate shall be declared elected.
+(3) If, at die end of any count, no candidate can be declared elected die Director shall-
+(a) exclude from die poll die candidate who upto diat stage has been credited widi die lowest value;
+(b) examine all the papers in his parcel and sub-parcels, arrange die un-exhausted papers in sub-parcels, according to the next available preference recorded thereon for die continuing candidate, count die number of papers in each such-sub-parcel and credit it to die candidate for whom such preference is recorded, transfer die sub-parcel to that candidate and make a separate sub-parcel of all die exhausted papers;and
+(c) see whedier any of die continuing candidates has after such transfer and credit, secured die quota.
+(4) if, when a candidate has to be excluded under clause (a) of sub-rule (3), two or more candidates have been credited witii die same value and stand lowest on die poll, die candidate for whom die lowest number of original votes are recorded shall be excluded, and if this number also is die same in die case of two or more candidates, die Director shall decide by lot which of diem shall be excluded. \ 18 DELHI GAZETTE EXTRAORDINARY | PART IV Counting of votes where two seats are to be filled.
+
+## Provision 31
+
+31. Ascertainment of quota. - Al any election where more than one seat is lo be filled, every valid ballot paper shall be deemed to be of the value of 100. and the quota sufficient to secure the return of a candidate at the election shall be determined as follows: -
+(a) add the values credited to all the candidates under clause (c) of rule 29:
+(b) divide the total by a number which exceeds by 1 the number of vacancies to be filled; and
+(c) add I to the quotient ignoring the remainder, if any, and the resulting number is the quota.
+
+## Provision 32
+
+32. General instructions. - In carrying out the provisions of rule 33 to 37 the Director shall disregard all fractions and ignore all preferences recorded for candidates already elected or excluded from the poll.
+
+## Provision 33
+
+33. Candidates with quota elected. - If at the end of any count or at the end of the transfer of any parcel or sub-parcel of an excluded candidate the value of ballot papers credited to a candidate is equal to, or greater than the quota, that candidate shall be declared elected.
+
+## Provision 34
+
+34. Transfer of surplus. - (1) If at the end of any count the value of ballot paper credited to a candidate is greater than the quota, the surplus shall be transferred, in accordance with the provision of this rule, to the continuing candidates indicated on the ballot papers of that candidate as being next in order of the elector's preference.
+(2) if more than one candidate have a surplus, the largest surplus shall be dealt with first and the others in order of magnitude:-
+Provided that every surplus arising on the first count shall be dealt with before those arising on the second count and so on.
+(3) where there are more surplus, than one to distributed and two or more surpluses are equal, regard shall be had to the original votes of each candidate and the candidate for whom most original votes are recorded shall have his surplus first distributed rand if the values of their original votes are equal, the Director shall declare by lot which candidate shall have surplus first distributed.
+(4) (a) If the surplus of any candidate to be transferred arises from original votes only, the Director shall examine all the papers in the parcel belonging to that candidate, divide the unexhausted paper into sub-parcel according to the next preference recorded thereon and make a separate sub-parcel of the exhausted papers.
+(b) He shall, ascertain the value of the papers in each sub-parcel and of all the unexhausted papers.
+(c) If the value of the unexhausted papers is equal to or less than the surplus, he shall transfer all the unexhausted papers at the value at which they were received by the candidate whose surplus is being transferred.
+PART IV | DELHI GAZETTE EXTRAORDINARY 19
+(d) If the value of the unexhausted papers is greater than the surplus, he shall transfer the sub-parcel of unexhausted papers, and the value at which each paper shall be transferred, shall be ascertained by dividing the surplus by a total number of unexhausted papers.
+(5) If the surplus of any candidate to be transferred arises from transferred as well as original votes, the Director shall re-examine all the papers in the sub-parcel last transferred to the candidate, divide the unexhausted papers into sub-parcels according to the next preference recorded thereon, and then deal with the sub-parcels in the same manner as is provided in the case of sub-parcels referred to in sub-rule (4).
+(6) The papers transferred to each candidate shall be added in the form of a sub-parcel to the papers already belonging to such candidate.
+(7) All papers in the parcel or sub-parcel of a candidate elected not transferred under this rule shall be set apart as finally dealt with.
+
+## Provision 35
+
+35. Exclusion of candidates lowest on the poll. - (1) If after all surpluses have been transferred as herein before provided, the number of candidate elected is less than the required number, the Director shall exclude from the poll the candidate lowest on the poll and shall distribute his unexhausted papers among the continuing candidates according to the next preference recorded thereon: and any exhausted papers shall be set apart as finally dealt with.
+(2) The papers containing original votes of an excluded candidate shall first be transferred, the transfer value of each paper being one hundred.
+(3) The papers containing transferred votes of an excluded candidate shall then be transferred in order of the transfers in which, and at the value at which, he obtained them.
+(4) Each of such transfers shall be deemed to be a separate transfer but not a separate count
+(5) If as a result of transfer of papers, the value of votes obtained by a candidate is equal to or greater than the quota, the count then proceeding shall be completed but no further papers shall be transferred to him.
+(6) The process directed by this rule shall be repeated on the successive exclusions one after another of the candidates lowest on the poll until such vacancy is filled either by the election of a candidate with the quota or as hereinafter provided.
+(7) If at any time it becomes necessary to exclude a candidate and two or more candidates have the same value of votes and are the lowest on the poll, regard shall be had to the original votes of each candidate and the candidate for whom fewest original votes are recorded shall be excluded; and if the values of their original votes are equal, the candidates with the smallest value at the earliest count at which these candidates had —cojinl values shall be excluded. ( t) If two or more candidates are lowest on the poll and each has the same value of votes at all counts the Director shall decide by lot which candidate shall be excluded.
+
+## Provision 36
+
+36. Filling the last vacancies. - (1) when at the end of any count the number of continuing candidates is reduced to the number of vacancies remaining unfilled, the continuing candidates shall be declared elected. 10 DELHI CAZETTE EXTRAORDINARY PART IV
+(2) when at the end of any count only one vacancy remains unfilled and the value of the papers of some one candidates exceeds the total value of the papers of all the other continuing candidates together with any surplus not transferred, that candidate shall be declared elected.
+(3) When at the end of any count only one vacancy remains unfilled and there are only two continuing candidates and each of them has the same value of votes and no surplus remains capable of transfer, the Director shall decide by lot which of them shall be excluded and after excluding him in the manner aforesaid, declare the other candidate to be elected.
+
+## Provision 37
+
+37. Provision for re-count. -(I) Any elected member proposing a candidate may, at any time during the counting of the votes, either before the commencement or after the commencement or after the completion of any transfer of votes (whether surplus or otherwise), request the Director to re-examine and re-count the papers of all or any candidates (not being papers set aside at any previous transfer as finally dealt with) and the Director shall forthwith re-examine and recount the same accordingly.
+(2) The Director may in his discretion re-count the votes either once or more than once in any case in which he is not satisfied as to the accuracy of any previous count;
+Provided that nothing in this sub-rule shall make it obligatory on the Director to re-count the same votes more then once.
+38. Result - Upon completion of the counting, the Director shall, subject to the provisions of sub-rule
+(3) of rule 36, announce the result of election after recording the same in Form C-XX3I.
+
+## Provision 39
+
+39. Publication. - The Director shall as soon as possible after the announcement of co-option of a candidate under rule 15(1) or rule 30(2) or rule 33 or rule 36(1) or rule 36(2) or rule 36(3) cause to be published in the Delhi Gazette, the declaration (s> containing the name(s) of the person(s) co-opted as the members) under sub-clause (iv) of section 4.
+(2) Omitted. PARTV Miscellaneous
+
+## Provision 40
+
+40. Admission to the place of polling. - The Director shall exclude from the place of polling all persons except-
+(a) the polling officer and other public servants on duty authorised in writing by him;
+(b) elected members; and
+(c) such other officers as the Director may from time to time authorise for assisting him in taking the poll.
+
+## Provision 41
+
+41. Counting of votes by or under supervision of the Director. - Notwithstanding the provision of the proceeding rules at every co-option where a poll is taken, (1) votes shall be counted by or under the
+PART IV | DELHI GAZETTE EXTRAORDINARY 21 Supervision of the Director, and (2) each candidate and one representative of each candidate authorised by the candidate in writing shall have a right to be present at the time of counting.
+
+## Provision 42
+
+42. Extension of time for completion of election. - It shall be competent for the Director for reasons which he considers sufficient to extend the time for the completion of any co-option by making necessary amendments in the notification issued under rule I I.
+
+## Provision 43
+
+43. Custody of papers. - The ballot box (es), the ballot papers used, unused or rejected duly sealed in packets, the list C-II-B of the President of the registered Singh Sabhas of Delhi, the slips for the draw of lots duly sealed in packets and all other papers relating to the co-option shall be made over to the Election Officer and shall thereafter be kept for diree months by him unless their retention for a longer period is necessary.
+PART VI Disputes regarding co-options Interpretations
+44. In this part, unless the context otherwise requires-
+(a) Omitted
+(b) 'Costs' means all costs, charges and expenses Qf, or, incidental to, a trial of an election Petition.
+(c) 'Court* means the court of the District Judge of Delhi.
+(d) 'electoral right* means the right of an elected member to vote or refrain from voting at a co-option;.
+(e) Omitted
+(f) "High court" means the High court of Delhi.
+(g) 'Pleader means any person entitled to appear and plead for another in a civil court and includes an advocate, a Vakil and an Attorney of a High court.
+(h) Omitted
+45. Omitted
+46. Additional contents of petition -(1) Where the petitioner alleges any corrupt practice, such petition .also set forth full particulars of that corrupt practice including as full statements as possible of the names of <be parties alleged to have committed such corrupt practice and the date and place of the commission of each corrupt practice and shall also be accompanied by an affidavit in the prescribed form in support of such corrupt practice and the particulars thereof.
+(2) Any schedule or annexure to the petition shall also be signed by the petitioner and verified in the • same manner as the petition. DELHI GAZETTE EXTRAORDINARY | PARI IV
+48. Petition to be dismissed- if the provisions of rule 46 or rule 60 are not complied with, the court shall dismiss the election petition.
+Provided that the petition shall not be dismissed without giving the petitioner an opportunity of being heard.
+49. Procedure before the court- (1) As soon as the court receives the petition, it shall serve on each respondent a notice in such form as it thinks fit directing the respondents) to appear before the court and answer the claim made in the petition on a day to be specified therein.
+(2) Any person entered in list in Form C-1I in case of petition filed against the co-option under rule 10
+(3) and any person nominated for co-option under rule 12 (5) who is not already respondent shall upon an application made by him to the court within fourteen days from the date fixed for the respondents to appear and subject to the provisions of rule 60, be entitled to be joined as a respondent
+
+## Provision 50
+
+50. Appearance before the court. - Any appearance, application or Act before the court may be made or done by the party in person or by a pleader duly appointed to act on diis behalf.
+Provided that it shall be open to the court to direct any party to appear in person whenever the court considers it necessary. °
+51. Power of the court - the Court shall have the powers which are vested in a Civil Court when trying a suit in respect of the following matters: -
+(a) discovery and inspections;
+(b) enforcing the attendance of witnesses and requiring the deposit of their expenses;
+(c) compelling the production of documents;
+(d) examining witnesses on oath;
+(e) granting adjournments; (0 reception of evidence taken on affidavit; and
+(g) issuing commissions for the examination of witnesses.
+52. Omitted
+53. Documentary evidence- notwithstanding anything contained in any other law to the contrary, no document shall be inadmissible in the evidence at the trial of an election petition on the ground that it is not duly stamped or registered.
+PART IV | DELHI GAZETTE EXTRAORDINARY 23
+55. Secrecy of voting not to be infringed- No witness or other person shall be required to state for whom he has voted at such co-option. 56 & 57 Omitted
+
+## Provision 58
+
+58. Order as to costs. - The court may, while making an order under section 19 of the Delhi Municipal Corporation Act, 1957 also fix thereby total amount of costs payable:
+Provided that where a petition is dismissed under clause (a) of sub-section. (1) of section 19 of the Delhi Municipal Corporation Act, 1957, the returned candidate shall be entitled to the costs incurred by him in contesting the petition and accordingly the Court shall make an order for cost in favour of the returned candidate.
+59. Communication of order to Director and Transmission of the record of the case: - The court shall after announcing the order made by it under section 19 of Delhi Municipal Corporation Act, 1957, send a copy of the Order to the Director.
+60. Deposit of security - (1) the petitioner shall enclose with the petition a receipt showing that a deposit of five hundred rupees has been made by hira with the Director or any officer designated by him for the purpose as security for the costs of the petition.
+(2) No person shall be entitled to be joined as a respondent unless he has given such security for costs as the Court may direct.
+
+## Provision 61
+
+61. Costs. - Costs, including pleader's fee, shall be in the discretion of the court and shall be paid out of the security deposit provided for in rule 60.
+
 ## Provision 62
 
 62. Payment of cost— (1) If in any order as to costs under the provision of this part, there is a direction I for the payment of costs by any party to any person, such costs shall, if they have not been already paid, be paid in full, or so far as possible, out of security deposit made by such party under this part on an application made in writing in that behalf within a period of six months from the date of the order of the court to the ' Director by the person in whose favour the costs have been awarded. i (2) If there is any balance left of any of the said security deposit after payment under sub-rule (1) of the costs referred to in that sub-rule, such balance, or where no costs have been awarded or no application as aforesaid has been made within the said period of six months, the whole of the said security deposit may, on an application made in that behalf in writing to the Director by the person by whom the deposit has been made or if such person dies after making such deposit, by the legal representative of such person, be returned | to the said person or to his legal representative, as the case may be.
@@ -195,8 +587,4 @@ Provided that when it is necessary to cause a woman to be searched, the search s
 (4) An offence punishable under clause (b) of sub-section (2) shall be cognizable.
 (5) No court shall take cognizance of any offence under section 24, or under section 28, or under clause
 (a) of sub-section (2) »f this section, unless there is a complaint made by order of, or under authority from, the Director, Gurdwara Elections.
-
-**Citation candidates**
-
-- [[Provisions/central/1971-the-delhi-sikh-gurdwaras-act-282dbd672b-4dd2d53e3e24#Provision 4]]
 

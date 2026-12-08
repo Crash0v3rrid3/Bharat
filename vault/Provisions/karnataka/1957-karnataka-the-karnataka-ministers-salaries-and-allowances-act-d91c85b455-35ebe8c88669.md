@@ -11,6 +11,11 @@ Original: [[Statutes/karnataka/1957-karnataka-the-karnataka-ministers-salaries-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) This Act may be called the Karnataka Ministers Salaries and Allowances Act, 1956.
+(2) It shall be deemed to have come into force on the first day of November, 1956.
+
 ## Provision 2
 
 2. Definitions.- In this Act, unless the context otherwise requires,—
@@ -18,9 +23,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) ‘Minister’, ‘Minister of State’ and ‘Deputy Minister’ mean respectively, ‘Minister’, ‘Minister of State’ and ‘Deputy Minister’; and ‘Minister’ includes the Chief Minister.
 (c) ‘prescribed’ means prescribed by rules made under this Act;
 (d) ‘residence’ includes the staff quarters and other buildings appurtenant thereto and the gardens thereof.
+
+## Provision 3
+
 3. Salaries of Chief Minister and Ministers.- There shall be paid to the Chief Minister a salary of fifty thousand rupees per mensem and to each Minister a salary of forty thousand rupees per mensem. They shall also be paid a sumptuary allowance of three lakhs rupees per annum.
+
+## Provision 4
+
 4. Residences of Ministers.- (1) Each Minister shall be entitled, x x x, to the use of a furnished residence in the City of Bangalore throughout his term of office and for a period of sixty days immediately thereafter, or in lieu of such furnished residence to a house rent allowance at the rate of eighty thousand rupees per mensem. The residence provided under this sub-section shall be furnished on such scales, and the plinth area thereof shall not exceed such limits, as may be prescribed.
 (2) In a residence used by a Minister who is entitled to a house rent allowance in lieu of a furnished residence, three rooms shall be furnished by the State Government on such scales as may be prescribed, to be used for official purposes. He shall be entitled for an allowance of twenty thousand rupees per month for maintenance and upkeep of residence and for layout and maintenance of gardens included in such residence.
+
+## Provision 5
+
 5. Conveyances for Ministers.- (1) The State Government may provide a suitable motor car for the use of each Minister.
 (2) There shall be paid to each Minister a conveyance allowance equal to the cost of One thousand litres of petrol per mensem.
 
@@ -30,27 +44,57 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) cost of petrol required for their respective motor cars in excess of the cost of One thousand litres of petrol paid by the Government.
 (b) he first two hundred rupees of the aggregate monthly charges for the consumption of electricity and water in the residence.
 (2) All other charges for the maintenance and upkeep of the residence provided under sub-section (1) of section 4 and the motor car provided under section 5, including the cost of repairs thereof, the salaries and allowances of the drivers and cleaners of such motor car, rates and taxes, and all expenditure for the layout and the maintenance of the gardens included in such residence, shall be borne by the State Government.
+
+## Provision 6A
+
 6A. Salaries of Ministers of State.- There shall be paid to each Minister of State a salary of thirty five thousand rupees per mensem and a sumptuary allowance of two lakhs rupees per annum.
+
+## Provision 6B
+
 6B. Residences of Ministers of State.- (1) Each Minister of State shall be entitled, x x x, to the use of a furnished residence in the City of Bangalore throughout his term of office and for a period of sixty days immediately thereafter, or in lieu of such furnished residence to a house rent allowance at the rate of eighty thousand rupees per mensem. The residence provided under this sub-section shall be furnished on such scales, and the plinth area thereof shall not exceed such limits, as may be prescribed.
 (2) In a residence used by a Minister of State who is entitled to a house rent allowance in lieu of a furnished residence, three rooms shall be furnished by the State Government on such scales as may be prescribed, to be used for official purposes. He shall be entitled for an allowance of twenty thousand rupees per month for maintenance and up keep of residence and for layout and maintenance of gardens included in such residence.
+
+## Provision 6C
+
 6C. Conveyance for Ministers of State.- (1) The State Government may provide a suitable motor car for the use of each Minister of State.
 (2) There shall be paid to each Minister of State a conveyance allowance equal to the cost of One thousand litres of petrol per mensem.
+
+## Provision 6D
+
 6D. Charges payable by the Minister of State and the Government.-
 (1) Each Minister of State shall in respect of the residence and motor car allotted for his use under sub-section (1) of section 6B and section 6C, be liable to pay the following charges, namely:—
 (a) cost of petrol required for their respective motor cars in excess of the cost of One thousand litres of petrol paid by the Government.
 (b) the first two hundred rupees of the aggregate monthly charges for the consumption of electricity and water in the residence.
 (2) All other charges for the maintenance and upkeep of the residence provided under sub-section (1) of section 6B and the motor car provided under section 6C, including the cost of repairs thereof, the salaries and allowances of the drivers and cleaners of such motor car, rates and taxes, and all expenditure for the layout and the maintenance of the gardens included in such residence, shall be borne by the State Government.
+
+## Provision 7
+
 7. Salaries of Deputy Ministers.- There shall be paid to each Deputy Minister a salary of thirty thousand rupees per mensem and a sumptuary allowance of One lakh fifty thousand rupees per annum.
+
+## Provision 8
+
 8. Residences of Deputy Ministers.- (1) Each Deputy Minister shall be entitled x x x to the use of a furnished residence in the City of Bangalore throughout his term of office and for a period of sixty days immediately thereafter or in lieu of such furnished residence to a house rent allowance at the rate of eighty thousand rupees per mensem. The residence provided under this sub-section shall be furnished on such scales and the plinth area thereof shall not exceed such limits, as may be prescribed.
 (2) In a residence used by a Deputy Minister who is entitled to a house rent allowance in lieu of a furnished residence, three rooms shall be furnished by the State Government on such scales as may be prescribed, to be used for official purposes. He shall be entitled for an allowance of twenty thousand rupees per month for maintenance and up keep of residence and for layout and maintenance of gardens included in such residence.
+
+## Provision 9
+
 9. Conveyance for Deputy Ministers.- (1) The State Government may provide a suitable motor car for the use of each Deputy Minister.
 (2) There shall be paid to each Deputy Minister a conveyance allowance equal to the cost of One thousand litres of petrol per mensem.
+
+## Provision 9A
+
 9A. Use of helicopter and aircraft by Ministers etc.- Every Minister, Minister of State or Deputy Minister shall, subject to availability, be entitled to use the helicopter or aircraft owned by the State Government, for official purposes, free of charge.
+
+## Provision 10
+
 10. Charges payable by the Deputy Minister and the Government.-
 (1) Each Deputy Minister shall in respect of the residence and motor car allotted for his use under sub-section (1) of section 8 and section 9, be liable to pay the following charges, namely:—
 (a) cost of petrol required for their respective motor cars in excess of the cost of One thousand litres of petrol paid by the Government.
 (b) the first two hundred rupees of the aggregate monthly charges for the consumption of electricity and water in the residence.
 (2) All other charges for the maintenance and upkeep of the residence provided under sub-section (1) of section 8 and the motor car provided under section 9, including the cost of repairs thereof, the salaries and allowances of the drivers and cleaners of such motor cars, rate and taxes, and all expenditure for the layout and the maintenance of the gardens included in such residence, shall be borne by the State Government.
+
+## Provision 10A
+
 10A. State Government to bear electricity and water charges in certain other cases.- In respect of the residence of a Minister, a Minister of State and a Deputy Minister, who does not avail the facility of furnished residence, monthly charges in excess of first two hundred rupees per month for consumption of electricity and water together in his residence shall be borne by the State Government.
 
 ## Provision 10B
@@ -67,6 +111,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) the actual charges incurred by the Minister, the Minister of State or the Deputy Minister for himself and the members of his family, whether the journey is made by train or by road or both;
 (ii) the actual charges incurred for the transport of the personal effects whether by road or by rail; provided that if a railway wagon is reserved for such transport, the charges for such wagon.
 Explanation.- For the purpose of this section, member of the family means the husband, wife, son, daughter, father, mother, brother or sister if wholly dependent on and residing with the Minister, the Minister of State or the Deputy Minister, as the case may be.
+
+## Provision 12
+
 12. Travelling and other allowances on tours.- (1) Every Minister, Minister of State and Deputy Minister shall be entitled, while touring on duty connected with his office, to travelling and daily or other allowances at the rates and upon the conditions specified in this section.
 (2) While touring on official business every Minister, Minister of State and Deputy Minister shall be entitled,—
 (a) for journeys by train to two times the single fare of the highest class available in the train:
@@ -85,12 +132,21 @@ Provided that if no such motor car is available for use and if a motor car is hi
 (3) The State Government may maintain suitable motor cars for tours by Ministers, Ministers of State and Deputy Ministers in prescribed places within the State which are not easily accessible, and when such motor cars are used by any Minister, Minister of State or Deputy Minister on tour, then, notwithstanding anything contained in sub-section (2), he shall not be entitled to any allowance other than the daily allowance.
 (4) If a motor car provided to him by the State Government goes out of order while on tour by road and a motor car is hired by him for journeys connected with his official business, the Minister, Minister of State or the Deputy Minister shall be entitled to recover the actual hire charges paid by him.
 12A. x x x
+
+## Provision 13
+
 13. Medical attendance.- Subject to rules made by the State Government, a Minister, a Minister of State and a Deputy Minister and the members of the family of the Minister, the Minister of State or the Deputy Minister who are residing with and are dependent on him shall be entitled free of charge to accommodation in hospitals maintained by the State Government and to medical attendance and treatment. They shall also be entitled, subject to rules made by the State Government, to reimbursement of the expenses incurred by them for medical attendance and treatment obtained at any other place whether within or outside India.
 Explanation.—For the purpose of this section, member of the family means the husband, wife, son, daughter, father, mother, brother or sister.
 14. Ministers, Ministers of State and Deputy Ministers not to practise profession, etc.,- A Minister, a Minister of State or a Deputy Minister shall not, during the tenure of his office, practise any profession or engage in any trade or undertake for remuneration, any employment other than his duties as Minister, Minister of State or Deputy Minister as the case may be.
+
+## Provision 15
+
 15. Power to make rules.- (1) The State Government may, by notification in the Karnataka Gazette, make rules for carrying out the purposes of this Act.
 (1A) Any rule under this Act may be made to have effect retrospectively, and if any such rule is made, a statement specifying the reasons for making such a rule shall be laid before both Houses of the State Legislature along with the rule under sub-section (2).
 (2) All rules made under sub-section (1) shall be laid, as soon as may be, after they are made, before each House of the State Legislature while it is in session for a total period of one month which may be comprised in one session or in two or more sessions and if, before the expiry of the said period, either House of the State Legislature makes any modification in the rules or directs that any rule shall not have effect and, if the modification or direction is agreed to by the other House, the rules shall thereafter have effect only in such modified form or be of no effect, as the case may be.
+
+## Provision 16
+
 16. Repeal of Karnataka Ordinance No.2 of 1956 and savings.-The Karnataka Ministers’ Salaries and Allowances Ordinance, 1956, is hereby repealed; but any rules made, anything done and any action taken under the said Ordinance shall be deemed to have been made, done or taken under this Act as if this Act had come into force on the first day of November, 1956 and all rules made under the said Ordinance shall be laid, as soon as may be, after the passing of this Act, before each House of the State Legislature while it is in session for a total period of one month which may be comprised in one session or in two or more sessions and if, before the expiry of the said period, either House of the State Legislature makes any modification in the rules or directs that any rule shall not have effect and, if the modification or direction is agreed to by the other House, the rules shall thereafter have effect only in such modified form or be of no effect, as the case may be. KARNATAKA ACT NO. OF
 THE KARNATAKA MINISTERS SALARIES AND ALLOWANCES (AMENDMENT) ACT,
 

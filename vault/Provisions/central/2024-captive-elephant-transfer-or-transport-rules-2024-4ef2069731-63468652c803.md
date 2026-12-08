@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. – (1) These rules may be called the Captive Elephant (Transfer or Transport) Rules, 2024.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definition.- (1) In these rules, unless the context otherwise requires,-
 (a) "Act" means the Wild Life (Protection) Act, 1972 (53 of 1972);
 (b) “donor State” means a State from whose jurisdiction the elephant is going to be transferred;
@@ -30,26 +33,41 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 3
 
 3. Application for Transfer of Elephant.– An application for transfer of elephant shall be made in Form I to the officer not below the rank of Deputy Conservator of Forests having jurisdiction over the area where the elephant is registered.
+
+## Provision 4
+
 4. Inquiry by the Deputy Conservator of Forests.-(1) On receipt of the application under rule 3, the Deputy Conservator of Forests shall:-
 (a) obtain a certificate of a veterinary practitioner in Form II;
 (b) conduct a detailed inquiry and physical verification of the facility where the elephant is presently housed and also the facility where the elephant is proposed to be housed in case the facility is located within his jurisdiction; and
 (c) forward the application and report in Form III along with the report of veterinary practitioner within a period of fifteen days to the Chief Wild Life Warden.
+
+## Provision 5
+
 5. Transfer within the State.-(1)The Chief Wild Life Warden after examination of reports may, within a period of seven days by an order in writing reject or permit the transfer of the elephant, if such elephant is proposed to be housed within the jurisdiction of the officer receiving the application under rule 3.
 (2) The Chief Wild Life Warden shall forward the application and the reports received as per sub-rule (1)(c) of rule 4 to the officer not below the rank of Deputy Conservator of Forests having jurisdiction over the area where the elephant is proposed to be housed and is outside the jurisdiction of the officer receiving the application under rule 3, within a period of seven days.
 (3) The concerned Deputy Conservator of Forests shall on receipt of the application and the reports in accordance with sub-rule (2) conduct a detailed inquiry and physical verification of the facility and submit report in Form III within a period of fifteen days to the Chief Wild Life Warden.
 (4) The Chief Wild Life Warden after examination of the application and the reports may, within a period of seven days by an order in writing reject or permit the transfer.
+
+## Provision 6
+
 6. Transfer outside State.- (1) The Chief Wild Life Warden of the donor State shall forward the application along with the reports received as per (c) of sub-rule (1) of rule 4 within a period of fifteen days to the Chief Wild Life Warden of the recipient State.
 (2) The Chief Wild Life Warden of the recipient State shall within a period of seven days forward the application and the reports to the officer not below the rank of Deputy Conservator of Forests having jurisdiction over the area where the elephant is going to be housed.
 (3) The concerned Deputy Conservator of Forests shall on receipt of the application and reports in accordance with sub-rule (2) conduct a detailed inquiry and physical verification of the facility and submit report within a period of fifteen days in Form III to the Chief Wild Life Warden.
 (4) The Chief Wild Life Warden of the recipient State after receipt of the reports as per sub-rule (3) shall forward his recommendations to the Chief Wild Life Warden of the donor State in Form IV within a period of fifteen days.
 (5) The Chief Wild Life Warden of the donor State after examination of the reports shall, within a period of seven days by an order in writing reject or permit the transfer.
 (6) The Chief Wild Life Warden of the donor State shall intimate the order of rejection or permission of transfer to the Chief Wild Life Warden of the recipient State.
+
+## Provision 7
+
 7. Terms and Conditions for transfer.- (1) The Chief Wild Life Warden shall permit the transfer where the ownership certificate in respect of the elephant proposed for transfer existed prior to coming into force of these rules except in case of elephant borne from such elephants.
 (2) The transfer of the elephant may be permitted by the Chief Wild Life Warden, in case:-
 (a) the owner is no longer in a position to maintain the elephant; or
 (b) the elephant will have a better upkeep than in the present circumstances; or
 (c) he deems it fit and proper in the circumstances of the case for better upkeep of the elephant.
 (3) No transfer of an elephant shall be permissible unless genetic profile of the elephant has been entered in the electronic monitoring application of the Ministry of Environment, Forest and Climate Change.
+
+## Provision 8
+
 8. Application for Transport of elephant.- (1) An application for transport of an elephant shall be made in Form V to the officer not below the rank of the Deputy Conservator of Forests having jurisdiction over the area where the elephant is registered.
 (2) The concerned Deputy Conservator of Forests shall, on receipt of the application obtain a report of a veterinary practitioner in Form II and submit his recommendations in Form III along with the report of veterinary practitioner within a period of fifteen days to the Chief Wild Life Warden.
 (3) The Chief Wild Life Warden may, on receipt of the application and reports in accordance with sub-rule
@@ -57,6 +75,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) The Chief Wild Life Warden shall forward a copy of the transport permit to:-
 (a) the concerned Deputy Conservator of Forests within the state through whose jurisdiction the elephant is to be transported; and
 (b) the concerned Chief Wild Life Warden through whose jurisdiction the elephant is to be transported.
+
+## Provision 9
+
 9. Conditions for transport.- (1) The transport of the elephant in respect of which a transport permit has been issued shall be with the following conditions that:-
 (a) the elephant shall be accompanied by a mahout and an elephant assistant;
 (b) a health certificate from a veterinary practitioner to the effect that the elephant is fit for transport and is not showing any sign of musth or infectious or contagious disease, is obtained;
@@ -64,9 +85,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) the elephant shall be properly fed and given water before loading;
 (e) necessary arrangements shall be made for providing food and water to the elephant en route;
 (f) tranquilisers/sedatives shall be used to control nervous or temperamental elephants upon prescription by the veterinary practioner.
+
+## Provision 10
+
 10. Validity.- (1) The transfer of the elephant shall be effected within a period not exceeding three months from the date of grant of permission.
 (2) The validity of the transport permit shall not be more than one month.
 (3) No extension of validity of permission for transfer or transport permit shall be granted.
+
+## Provision 11
+
 11. Appeal.- (1) An applicant aggrieved by the refusal of the Chief Wild Life Warden may prefer an appeal to the administrative Head of the State Forest Department of the concerned State Government within a period of sixty days from the date of receipt of the orders of the Chief Wild Life Warden by a written statement sent through registered post justifying reasons for preferring an appeal.
 (2) The State Government shall pass appropriate orders on the appeal within a period of thirty days of receipt of the appeal. Form I See rule 3 Form I Application for transfer of Elephants
 1. Name of the applicant / owner

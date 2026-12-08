@@ -177,10 +177,6 @@ Provided that, when the period of such vacancy does not exceed one month, the ap
 (9) The Registrar shall have such supervisory powers over the staff as may be prescribed, and may perform such other duties and discharge such other functions as may be specified in this Act, or as may be prescribed.
 (10) The Registrar appointed under this section shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 15
 
 15. Other employees of Council.— (1) The Council may appoint such officers and servants, other than the Registrar, as it may deem necessary for performing it’s duties and discharging it’s function under this Act:
@@ -210,10 +206,6 @@ Provided that, the name so removed may be re-entered in the Register on payment 
 (3) Any person whose name is entered in the Register and who subsequent to his registration desires to record in the Register any change in his name, shall, on an application made in this behalf and on payment of prescribed fee, be entitled to have such change in his name recorded in the Register.
 (4) Subject to the provisions of section 11 of the Indian Nursing Council Act, 1947 (XLVIII of 1947), any person whose name is entered in the Register and who subsequent to his registration obtains any recognized higher qualification, shall, on an application made in this behalf with documentary proof and on payment of the prescribed fee, be entitled to have an entry, stating such qualification, made against his name in the Register.
 (5) Where it is shown to the satisfaction of the Registrar that a certificate of registration has been defaced, lost or destroyed, the Registrar may, on payment of the prescribed fee, issue a duplicate certificate.
-
-**Citation candidates**
-
-- [[Provisions/central/1947-the-indian-nursing-council-act-1e68c8ffa3-14b1432f12e9#Provision 11]]
 
 ## Provision 19
 

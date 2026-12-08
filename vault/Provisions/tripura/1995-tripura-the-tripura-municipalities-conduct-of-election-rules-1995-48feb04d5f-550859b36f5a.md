@@ -11,6 +11,34 @@ Original: [[Statutes/tripura/1995-tripura-the-tripura-municipalities-conduct-of-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 84
+
+84. Production and inspection of L;;:tlc-- 23.7. U)bl 85 Disposal of Election Papers. bJ (3. Requisitioning of premises, \‘Ci‘riiité. ‘v.-.‘~.~:-.-l~.._' anir‘nzils etc. for Election purpose.
+57. Payment of Compensation. 35 Mutant-r of servicing or requisition of yrs-13;. vehicle. vessels and animals. 89, Eviction from rcquisitioned premix-5..
+90. Relay: of premises from requisition. 9i. Pcmlty for contravention ofany order regarding the requisition.
+CHAPTER-V1
+ELECTORAL OFFICERS «\
+92. Promoting enmity between classes in connection with Elcction.
+93. Prohibition for public mccting or. tit: iii; pgucctlmg the election day and on th: Elcczicn.i
+94. Disturbnnxs at election muting“.
+95. Reilt‘iclinn on the printing of pamphlets. {anus etc. Mirntcnincc of siecrecy of voting. Otiicer ctc. at clcction not to act for unison-2;. or to influence Voting. Prohibition of canvassing in or near polling station.
+99. Faulty for dcsorderly conduct in or no.1: poiizttg.
+100. Pcnglty for miscondutt at tho Failing stain-n
+101. Brcnchts of OJicials duty in conncction mtn Elcctions. Paymcntl'or Government Strunti for acting n»: Election Agent, Polling Agent or Counting Agent.
+103. Removal of Ballot Papers from Polling Station to be an Offence.
+101. Other otl’cnccs and penalties thn'eforc.
+105. Removal of difficulties if any by the Government. J~| “J \J( »K II\ 37 ..37 38 38 39 39 39 41 _...__... I V; Page: \"L-31 32 32 '.‘TIK-zi‘fi ISSUE OF TIEIPUH-fi. J,-‘-.7.{3‘='T'£‘-' 1,“ 33 I . ‘ 35
+GOVERNMENT OF TRIPURA (.‘RBAN DEVELOPMENT IDIEP:‘-..I{T.‘-.IE_\’T .'-',' *' "3'9: Dated, Ayn-tuna. tit-r ESth November. I995.
+NOTIFICATION 35 ‘ I":=.:"‘e: of the powers conferred by $u~.~rion 274' of the Tripura ‘ I994. the State Government hcrcH} 211:1'I.:;ti1c following Rulcs‘. 3i CHAPTER—I 37 , 37 Tits: rules may be caIc the Tripuro. Ixfunidpamics (Conduct of 38 ; ‘:'.'.:.'.“ Rules, I995; 38 72:} shall come into force at cure, I 39.,, A -. _.. 2. I: "Act" means the Tripura Municipal Act, 199-1 (Tripura Act No. 8 39 " 3994); ' 39 -:.= "Ballot Box" includes any box bag a: cthcr receptacle used forth: 40;.-.s::L§c: of baIlot paper by voters; 41 -, “CeuaterfoiI” means the countcrfaxi attached:0 a ballot paper Fined under the provision of these Ruin-5; ( ) “E C C .. ‘ ' \ J S L \ (ll ilk-willr;.t;5;~:-775";: '_-_. 5---_; - - «1—53—35. wF151“ pmon {llil {21: mm: of‘thc Munijpxliu:3. a:‘1§;::11: 3:331“ 70;:::2,.:-:<'
+(1) "Form" mcans a form appmjed to {host rulus.:lnj infingsg 3 translation thereof in:cngali (5,3) “IVAN-(ed copy Orthc Cl-"" ‘ 'r-:‘ ' ”2mm tincnp)’ c-l-ihc electoral rollsdapart for the PUFPC'N 3‘-:‘W 1::"n-s nuns; ol‘cletlom to whom
+(h) “Polling Station " 5— r.”:- t':':_"_‘ ‘ - Municipnlhy ”1:.Ijns he plncc fixed (0: taking " I.
+(i) “Presiding Ol‘ccr" l:‘.;.-_".w _-. ' -:.'.: ‘:.-"‘."1 1.-;*._\‘ of the functions ofa prcsidirg c _.'. " rub-rule
+(3). of rule 9. of Rule 5 of these rules in. ' appoinxcd undersubqulcl c:r...~ -.-- -..~ _,,1 i,-nulhorlscdtopcrform:
+(k) "Scction" means a secti;.—V
+(l) “\"oicr on election du:;-'.. v ' -; 4"._. —- ‘ino olfiCcr, or other public SL‘IVJIL _~ _ r,:, ‘:3.374). polling station where he is e a relief Polling Agent;
+(2) The expression used in ma.- -.. _- ' -.:-. -;::'::;:11” have1hcme1ningasslgnad to fi'zC‘T;.' ‘2.- -.- w. 2“.- -.;:
+(3) Th: Tripura Geocafl Clean: 3;: ‘-..—: l; 1-3-53. tion ofthcse'r'ulesés itapplies f-z-r 1:: --:--.-. _. _ 1‘.-;-- 2-211: legislaiurbs'df the“ State of TL; 4.1. ‘ ' ~ 1‘ 7' a: PdnCLli'VLil Act. P93 ;. T ‘ ‘ ": District Magistmtc 0-. tin Distric tint-:ndcncc, direction and Contra? of thc the District Municipal Election 0"?“ sin“ -ion of Electoral rolls and the (203311 lor'z. .- r: jurisdictions under these rules. Municipal Election Ofii'ccr shall pcnorm such 053:1 . : 71.1; be entrusted to him by the Election ComrniiSSlGS. encv, for every election, to fill a so t 01 seats in on Commission shall. in Consultation with {1’11-Returning Olliccr who shall be th: Sub.-:5 saturated or may appoint any other an:: oftl: in these rules shall prevent the Election Ccmmission c same person in be the Returning officer fer men of a Municipality or Municipalities. csn:raiduty ofthc Retu. ning Officcr aotany citation pointmcnt i Ti“: E162::Cosnmission may, appoint one or more persans as “ASigh n“ --s=_.;=_,__=:._ Ka n‘hfclag On..ce: tqassist Returning Qlficerin thepnrfcrn acn. e Returning. OdiCcr shall be to perform all 0: any 05th: {u r:-:tioz1‘5 of the Returning Prmidcd that no Assistant Rot 1: shall perform any of the functions of the Returning Officer wit. ‘t- the scrutiny of nominations unless the Returning Officer is inevitably prev-3:21? from prrt'orsning the said 8. of m:n.bcrs of Municipality manner provided in Rule 7 — onlcctors) Rules 1995.
+
 ## Provision 9
 
 9. Appointment of Frcsiding Offictr.—(l) The Returning Oificer shrill 3:36.: polling Sectionand Such other n:.. thinks necessary to assist the Prfildif‘ 5 Ofiicsr, butshzfl no: appoint anvperson WK 0 ha been emplo;.cd b'.’ or on behal::'.i a: l‘.?.; been othcmise working for a candidate in or about th::l:::i=:. to b::t Presiding Officer or Polling Oficers. Providcdtlutifany Polling Ofiiccris absc:.t trtr. Presiding Officer may appoint in his plaza polling station other than a person who it: " or has been otherwise working for:'candid:.- clutian to bl: tho Polling Officer, and Shall; when such a;y-:.-.2:::r: is:zzlc, inform thc Returning Officer accordingly.
@@ -27,6 +55,9 @@ CHAPTER—45$ Coastal and l. (i) For the First General Election oftht:‘-’2un
 (2) Any puaom 11030 nameiSeniered in thcvotcrlistonh:: m;11¢..::::y tor which 111-c.121Jidd1c nouin11c1_..1w1ni no. 3.:1-4...» w w‘.-. .icd. 1111;.- subscnbu.15 proposer:.1
 Provided that h:.1111 not subscribe;; prams-s 1o::1 =11: ‘ (.... u (3) Evcry nozmnmun p.1perp:e:5:e 15:1: Running C’Ex.‘ —.‘.211
 Provided that a failure to comp!:1: o: d-tects in compming 1'..". '-
+
+## Provision 2
+
 2. 510 the symbolina nomination papcria Form-" shall new a dorm! nfwhrdanlial character within the meaning a. 5ub-ru::4" R.-Z: 23.
 (4) Nothing in this rub: shallpzcvm: any candidato 1‘00.- b: by more than oncuominatioa papcrs for electioninchc 5:.:.-:. ~-..
 Provided that n morc that four nommgtlon plpcr. 5.21%, ‘ ' or on bchalf 01..q cwdiditc o.- acceptei’hyxhw nugnjg r 3;. -.:-".10.~. in fig su‘m'c cunstitucncjy'.
@@ -41,6 +72,17 @@ Provided that when L: csrilditt: has been nominated by more than on: nomination 
 (a) that the oandidatc is disqualified for being chOSen to fill the seat by or undc't the Act -)
 (b) that the proposer is not a. vote: of the constituency concerned;
 (c) that there has been a failure to Comply with any provision of the Rhlw 13 and 14 //" £2 11-1.: ‘-_, 1 "WVl “.. ‘~::t r;:: rt;1- r.cd.n clause (c) or (.d) of Sub-hul”(2) ~111ll 3‘31”“ 1: g‘;. r: {1'.ar;. irreguls.rizics 1'11 resptcl o’ a nc11121111ion:~211{1:.' 11111: {0":-‘1:_‘:.'_1s tzzr duly nominaled bv Edith of ano'hcf nczminstiun "be” '.‘t:' ‘ rat::1..’ 1131.-ch no irrcgularltic: has: bccnc omnziltcd. ‘ ‘7: E.<:»_rr.3:g O121Ccrshnllrozrqccxznv nomznaticn 51; per on I:'. -: ‘-'.' 1jc.-c l which 15 not olxuuslaulizl c 21.1.1141 n:..... I“: -. 1:12.. Ll:1usc(b) ofSub-Rulcfl) of Mm 111 and sllallnot " a ~-::_. -‘ of H1: proCccdings except whensum::ocecdings ‘ 011.1: -. T.‘: FLc1-rr.r.g Ofiiccr shall endors'c on each nomination p.1pcrl1is 9““;:.:.. - —"=?'~‘-‘-E or rejecting 1hc 111m: and fifth: no'ninallnn pllpcr -::;:; "Inc-1711111 “riling hncfofhisrcasonsfor 5111:hrcjc-111111. ,.1.. 1. ".-1.:1:.::.I. alter all nonunahon papcrs have bccn 5131111111s and I '. ' L::1::-::::i:. c.s Leecpling ol njcmingthc samehm: 1 car: rcc<1rdcd :11r1'1' ".. _.-ll ':.‘.:._.’.’Zr.g O:::.‘cr shall prcparc in form 4111 lid 1.11 ~11lidly ”I‘ -:' ' - r.;:-.:;:11~\1l1ulisto 5111' 1l1c candidates who»: nmnlnnllons .1111.... “.1: '.- -:: 1‘; '11'11. 11d 111733111 on h1< Home board. ( -. _. I..
+
+## Provision 31
+
+31. If: candidate whose nomination his been found valid ODSCI’ullny made under Rule 14 and who has no: WithdraWn his candidature under Rule l6dies andareportof his dcathis reCeived before the publlcnion oi tit.- list of contesting candidates under, Rule-l o: if“ contesting ClndlkiJiJ dies and: 'report of his death is neceivei befo‘e the camntnnnmt o" tn: poll. the Returning Officer shall, upon twin; satisnczl oft‘t: {not ol‘dctzh ot‘t‘nc candi-date. countermand the pollund report the facttothe State Governmentand the Election Commission and allprozeei'ngs with -refe'enc:to the election Contesting unziidni; uniexs \llz't C '.3lo."._1;to_i rezogniseé Nlllonfll Political Party or resognised state _Po‘:itical Party.
+Provided further that no f‘l'ther nomination shall be necnslry in the case of person who was 2 conte;ting L»h iiidate at the tint: ol‘the counter-manding of the poll.
+Provided alsothat no person who hti givm a notin oc withduwal of ' his candidature under Rule 16 before the countermtniing of the poll shall be ineligible for being nominated as a caniiitte to: elation after such countermanding.
+32. At eVery election where apollis:1ken,\’otcs shallbe given by ballotin the manner hereinafter provided hni no votes shall be received by proxy. shallbe in Form-13 and shall be ofsuch design, Est: 15,6. paper shallhavea counteripil attached thereto and ;.:::_;::;;.‘.e" b} tie addition oftheir acoupation orinsome other manner. C.:Li: e: polling station there shall be displayed prominently; -:: 375:; static,the parti: ulars ofthe el:ctor: So entitled, and ': t.c;;;.-_ c. the list of contesting candidates. .. ‘.:e Re::rfiinz Officer shallcxuntobe provided at every polling hide-er. c: more compartments (hereinafter referred to in them :4: Lu. “Vein: ‘ Compartments“) in which vo.ers can record their 5:15-55:35: from observation. 1 5.:f “42min; OFfiCer Shallprovide at e:h polling station a i: respect cf the polling area or areas voters of which are .t such polling station, instruments for stamping the ifiQLs-Erg marrkon ballot papers and'értioles necessary for Voters thetal. papers The Returning-"033" shall also provid: gagging; tion such other equipment“! a::e;;o:ies «tinny tern-:25; for.zkiogthe poll at such pollingotetion. I find for taking poll, the Presidiit Ofiicer shall regulate rs to be admitted at any Ono‘iifie inside the polling it, Pet‘s; 025m; _:;t'.i: Semants on duty in connection with the electlcn, ; _:cse:4 “Caused by the Retowi gwin-pifioelg District Municipal re: 1-1;q their election agents;“1,5391”; to the provisions ot P.-.'e 27 oz: a.c ling agentof each;.cs‘nfltdfifi agva time; . (I) The Prefiidicg O".
+(a) t e serial n::2'::.'..'.-..; -: -_—_::f ‘_-.::;:: izucncv
+(b) (lieSerialnuzaier;-;. - -;:-.: _-:_2:'_:; station;
+(c) thcscrialnu" '::::"'.'.::;.::' '-':':':_:rezfi;:-.: eneballotbox isusedicrespectccfaf;-t.--:-_: -: -:: Officer shalldemozstrx: 1:7: --.2; -_;::'_' 12.: steep-ee°sonspre5cnt
+(4) The ballot box 5'221 212- z:::.:;:4:;":::'. tea-ced- and placed in fullview oftbe P:e:'.;'.:; liz.‘ 1:12;: 2:2; L;e:.‘<
 
 ## Provision 38
 
@@ -62,6 +104,9 @@ Provided that when L: csrilditt: has been nominated by more than on: nomination 
 (l) EVery Voter u‘mu: a.;:r or the Polling 3,0513“, as the case may 17:. l: = - ‘:.: fore-ti ngcr to ' bE‘iKsbeeéed by the P.7c<i::.-.: { ' e J..: L.. r and A. n 'ihfiéiible ink mark m b: 7-: -- it
 (2) " "any Voter I'd-(fin:c:.",-.-. 711:5::refitger 7.: 27.- impede-.1 o; nmkcdinaccurdnnec \.i::~. 3.:- Cu -:::=;;~::d_»:uc'7...n1rknnhi-s . lefiforcfingcr ordocs am an:.;1’.-7..L:- 1::e::'v’3:g:h:1nk11117k he ' 5%}! not be sunphed n. 'th aw: ba'ist pipe: veneered:.~ -a.
 (3).Any reference‘in this ru.: to meld avenge; of a vote.- shmil m the case where the Voter his" 31h.’:'a £7:eizzr— in;:3 1': can't: mm} as:1 reference touny other fingcroi'ihs {:4 hui 9.7.5.:15 in. m.- cuc when: allthefingers of hislcfthnnd are i xissir.g'. 5::21’..‘.::‘.:1 an reference to the forefinger or any otherfingezc." hisn'z'u bani andsfxallin the case where 8“ ins fingers ufbcth the hand. are be coniitfiIJE':lzli referencetoSuch extremity of his left or rig‘it’um7a he ponmu. '-.-:2:z: Fran:- ' I
+
+## Provision 112
+
 112. 111 1:11: 1.32q to any I ".: 35732:: or mumb i:11p.c>~.'1.1:1 o‘.‘ thc said voier on the .~.:11: cf the 10:: c 1 3:1,My of the cicczoral ._..:3: 2. 111110113232: 1 1 1.11.... 111111111, withouthow-. -_: ‘:r: z: 11:: 56:13 ‘ 01"111: 2931.3» paper 1551112d 1 ' '.::'.ic: papa- 5..al‘ ‘1c dch’wrci 1.1 L1” elector unless he -- ':r.- ".: ’w 1: im '. press.mn on! 1:.:11..:-.1-'-;r;-.-1-1 1.1!. that. ban. e: '.'..:;:..."£:; anything Containcdi n sub-1’ ulc (4)1". mall not hr; .' -_«r195idicg Ofiicc.‘ or P011.mg 0111.2: or any 6.11:! Office?! .._-..- L...;1:cssica of 1.1: aim..-.17. {.1115 counterfou. ':z:: i: thepnliing station shaii note down. the Scria‘. numbers .'.1 ape: {gm (6: particular Voicrx‘. _ 252:. pun/Exxon of these hilt).:.h:;51n1aintaix:. secrecy - --: pooiLmngsLazb..4:.df-x:11;.1.:.-_,111.«.- obscrveth: mating ._-:: tacit-5&6? laid”.0112. .;; ":CHE’I‘n'g 13:1“w papx».111'1 forthwith.— .;-.3::0: the Venus compartm.1m; . *- 1A.: 2 '72:: on the b.1102;“) 1.1:: 1141111 111»: instrument suppficd :z::: rsea' thesymbol 01th: candidate for whom he :;.:1:33.c sc as to con-cm his Vote: _::._.:c‘. is the Erasing 055:1- rhc distinguishingmk on {a} mar-x i‘nc midi-:3 E2132: 3:292: Ram 33::fi-m'. ':-. ”J
 (f) quit Inc Huhing Statiara. up Every voter shah veac Vr’itfiu. 'uc-iuc fish.-(4} Nu x-otur s‘hJ.” b: afiows-.’~ tc c.1167 ' 3:17.?" i'?‘-.'::‘!"iel::‘.‘-i another Voic.‘ in inSIdc it.
 (5) Ifzavwcrtowhnma.-.-c=1pa-:rl"=: ~.:3. r. Warmi “: Jix'en bvt..e Pr:.:5:; T.. ninsn.‘J-ruic 2} -c b..§ic‘.;:j':.' i:;--_ __' -' ordcd hzg \‘n‘e {ha-rec:- c: 22:. L:;-},-.; '. _-_,

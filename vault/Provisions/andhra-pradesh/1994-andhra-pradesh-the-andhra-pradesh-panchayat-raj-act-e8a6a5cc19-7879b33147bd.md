@@ -516,7 +516,7 @@ Provided that it shall be competent for the Government to make special provision
 
 **Citation candidates**
 
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
+- [[Provisions/additional/legislation-act/state-andhra-pradesh/146927f17cef3a02-f10b09b08385#Provision 389A]]
 
 ## Provision 11
 
@@ -577,6 +577,9 @@ Provided that it shall be competent for the Government to make special provision
 16. Fresh elections in certain cases - (1) If at an ordinary or casual election, no person is elected to fill a vacancy, a fresh election shall be held on such day as the officer or authority authorised by the *Andhra Pradesh Election Commissioner for Local Bodies in this behalf, may fix.
 (2) The term of office of a member of a gram panchayat elected under this section shall expire at the time at which it would have expired if he had been elected at the ordinary or casual election, as the case may be.
 17. Qualification of candidates - No person shall be qualified for election as a member of a gram panchayat unless his name appears on its electoral roll and he is not less than twenty-one years of age.
+
+## Provision 18
+
 18. Disqualification of certain office holders etc. - (1) No village servant and no officer or servant of the Government of India or any State Government or of a local authority or an employee of any institution receiving aid from the funds of the Government and no office bearer of anybody constituted under a law made by the Legislature of the State or of Parliament shall be qualified for being chosen as or for being a member of a gram panchayat.
 Explanation:- For the purpose of this section the expression "village servant" means in relation to,-
 (i) the Andhra Area, any person who holds any of the village offices of neeraganti, neeradi, vetti, kawalkar toti, talayar, tandalagar, sathsindi or any such village office by whatever designation it may be locally known;
@@ -679,10 +682,6 @@ Provided that before notifying a group of gram panchayats under this sub-section
 (2) In the case of every gram panchayat not so notified and also in the case of any gram panchayat so notified if there is no *Executive Authority incharge, the Sarpanch of the gram panchayat shall, subject to such rules as may be prescribed, exercise the powers and perform the functions of the *Executive Authority.
 (3) Save as otherwise prescribed, no *Executive Authority appointed under sub-section (1) shall undertake any work unconnected with his office without the sanction of the Government.
 (4) The *Executive Authority shall be subordinate to the gram panchayat.
-
-**Citation candidates**
-
-- [[Statutes/andhra-pradesh/1993-andhra-pradesh-the-andhra-pradesh-scheduled-castes-scheduled-tribes-an-dca3d39762-7b227113f92b]]
 
 ## Provision 31
 
@@ -805,6 +804,9 @@ Provided that the gram panchayat shall take steps to remove encroachments on, an
 (b) Subject to such restriction and control as may be prescribed, the fishery rights in minor irrigation tanks and the right to auction weeds and reeds in such tanks and the right to plant trees on the bunds of such tanks and enjoy the usufruct thereof shall vest in the gram panchayat.
 (2) The gram panchayat shall have power, subject to such restrictions and control as may be prescribed, to execute kudimaramat in respect of any irrigation source in the village and to levy such fee and on such basis for the purposes thereof as may be prescribed:
 Provided that nothing in this section shall be deemed to relieve the village community or any of its members of its or his liability under the Andhra Pradesh (Andhra Area) Compulsory Labour Act, 1858 (Central Act 1 of 1858) or any other law similar thereto for the time being in force in respect of any irrigation source in the village, in case the gram panchayat makes default in executing the kudimaramat in respect of that irrigation source.
+
+## Provision 57
+
 57. Vesting of the management of ferries in gram panchayats,etc. -Notwithstanding anything in the Andhra Pradesh (Andhra Area) Canals and Public Ferries Act, 1890 (Act 2 of 1890) and the Andhra Pradesh (Telangana Area) Ferries Act, 1314 Fasli (Act 2 of 1314 F), the management of a public ferry in the Andhra Area, and of a Government ferry in the Telangana area other than a ferry mentioned in sub-section (2) shall vest,-
 (a) in the case of a ferry connecting any public road under the management of a gram panchayat and lying wholly within the jurisdiction of that gram panchayat, in such gram panchayat and in the case of a ferry connecting any public road under the management of a gram panchayat and lying within the jurisdiction of more than one gram panchayat, in a joint committee of the gram panchayats concerned;
 (b) in case of a ferry connecting any public road under the management of a *Mandal Praja Parishad and lying wholly within the jurisdiction of that *Mandal Praja Parishad in such *Mandal Praja Parishad and in the case of ferry connecting any public road under the management of a *Mandal Praja Parishad and lying within the jurisdiction of more than one *Mandal Praja Parishad in a joint committee of the *Mandal Praja Parishad concerned;
@@ -996,16 +998,20 @@ Provided that nothing in this sub-section shall apply to any work which is, or i
 88. A book to be kept of places registered, licensed or provided - (1) A book shall be kept at the office of every gram panchayat in which the places registered, licensed or provided under section 85, section 86, section 87 and all such places registered, licensed or provided before the commencement of this Act shall be recorded.
 (2) A notice in English and in the chief language of the village that such place has been registered, licensed or provided as aforesaid, shall be affixed at or near the entrance to such place conspicuously.
 89. Prohibition against burying or burning in unauthorised places - No person shall bury, burn or otherwise dispose of or cause of suffer to be buried, burnt or otherwise disposed of, any corpse in any place within two hundred metres of a dwelling place or any source of drinking water supply other than a place registered, licensed or provided as aforesaid.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-andhra-pradesh/51908da2b2a23458-0e288109f573]]
+- [[Additional Documents/act/state-andhra-pradesh/9e136705f7552346-4a1b267d7e97]]
+
+## Provision 90
+
 90. Notices to be given to gram panchayat of burials etc. - The person having control of a place for disposing of the dead shall give information of every burial, burning or other disposal, of a corpse at such place to any person appointed by the gram panchayat.
 91. Prohibition against use of burial and burning grounds dangerous to health or overcrowded with graves- (1) If a gram panchayat is satisfied,-
 (a) that any registered or licensed place for the disposal of the dead is in such a state or a situation as to be or to be likely to become, dangerous to the health of persons living in the neighbourhood thereof; or
 (b) that any burial ground is overcrowded with graves, and if in the case of a public burial or burning ground or other place as aforesaid, another convenient place duly authorised for the disposal of the dead exists or has been provided for the persons who would ordinarily make use of such place, it may, with the approval of Commissioner, give notice that it shall not be lawful, after a period of not less than two months to be specified in such notice, to bury, burn or otherwise dispose of, any corpse at such place.
 (2) Every notice given under sub-section (1) shall be published by affixture to the notice board in the office of the gram panchayat and in the village by beat of drum.
 (3) No person shall, in contravention of any notice under this section and after the expiration of the period specified in such notice, bury, burn or otherwise dispose of, or cause or permit to be buried, burnt or otherwise disposed of, any corpse at such place.
-
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
 
 ## Provision 92
 
@@ -1573,10 +1579,6 @@ Explanation - (1) In this section the expression agent includes an election agen
 212. Punishment for corrupt practices - If any person is guilty of any such corrupt practices as specified in section 211 or in connection with an election he shall be punishable with imprisonment for a term which may extend to three years (3) and with fine which may extend to Rs. 10,000/-(ten thousand rupees).
 213. Promoting enemity between classes in connection with election -Any person who in connection with an election under this Act promotes or attempts to promote on grounds of religion, race, caste, community or language, feelings of enemity or hatred, between different classes of the citizens of India shall be punishable with imprisonment for a term which may extend to three years and with fine which may extend to three thousand rupees.
 
-**Citation candidates**
-
-- [[Provisions/andhra-pradesh/1974-andhra-pradesh-the-andhra-pradesh-districts-formation-act-cedbb5eb4d-2e17178f0fa6#Provision 3]]
-
 ## Provision 214
 
 214. Prohibition of public meetings before the date of poll– (1) No person shall,-or
@@ -1837,6 +1839,9 @@ Provided that no casual elections to fill the vacancies under this section shall
 (2) The Special Officer or Person-in-charge or the Committee of persons-in-charge, appointed under sub-section (1) shall exercise the powers, discharge the duties and perform the functions of the Mandal Praja Parishad or Zilla Praja Parishad until the members, the President and Vice-President of Mandal Praja Parishad and the members, the *Chairperson and *Vice-Chairperson of Zilla Praja Parishad elected thereof respectively, assume office.
 (3) The term of the Special Officer or Person-in-charge or Committee of persons-in-charge appointed under sub-section (1) shall be for a period of six months from the date of appointment or till the date of assumption of office, of the members and office bearers of Mandal Praja Parishad and Zilla Praja Parishad respectively, whichever is earlier.
 (4) Subject to such rules as may be made in this behalf, the administration of the Mandal Praja Parishad or as the case may be, the Zilla Praja Parishad shall be carried on by the Special Officers or a Person-in-charge or a Committee of persons-in-charge appointed under sub-section (1) in accordance with the provisions of the Act and the rules made thereunder.
+
+## Provision 251
+
 251. Acts of gram panchayats, *Mandal Praja Parishad and *Zilla Praja Parishad not to be invalidated by informality vacancy etc. - (1) No act of a gram panchayat shall be deemed to be invalid by reason only of a defect in the establishment of such gram panchayat or on the ground that the Sarpanch, Upa-Sarpanch or any member of such gram panchayat was not entitled to hold, or continue in such office by reason of any disqualification or by reason of any irregularity or illegality in his election, as the case may be, or by reason of such act having been done during the period of any vacancy in the office of the Sarpanch, Upa-Sarpanch, or member of such gram panchayat.
 (2) The provisions of sub-section (1) shall mutatis-mutandis apply to the acts of a *Mandal Praja Parishad or a *Zilla Praja Parishad or a Standing Committee thereof.
 252. Oath of allegiance - (1) Every person who is elected to be the Sarpanch or member of a Gram Panchayat or the President or member of a *Mandal Praja Parishad or the *Chairperson or member of a *Zilla Praja Parishad shall, before taking his seat make, at a special meeting or any other meeting of the Gram Panchayat, *Mandal Praja Parishad or the *Zilla Praja Parishad as the case may be, an oath or affirmation of his allegiance to the Constitution of India in the form prescribed.
@@ -1942,10 +1947,6 @@ RULES, BYE-LAWS AND PENALTIES
 (b) contravening any rule or order made under any of the provisions so specified; or
 (c) failing to comply with any directions lawfully given to him, or any requisition lawfully made upon him under or in pursuance of any of the said provisions, continues to contravene the said provisions or the said rule or order, or continues to fail to complay with the said direction or requisition shall be punishable for each day after the previous date of conviction during which he continues so to offend, with fine which may extend to the amount mentioned in that behalf in the fourth column of the said Schedule.
 Explanation: The entries in the third column of Schedules III and IV headed 'subject' are not intended as definitions of the offences described in the provisions specified in the first and second columns thereof or even as abstracts of those provisions, but are inserted merely as references to the subject dealt with therein.
-
-**Citation candidates**
-
-- [[Statutes/andhra-pradesh/1989-andhra-pradesh-the-andhra-pradesh-state-audit-act-4131753e38-b9bf9f891941]]
 
 ## Provision 271A
 

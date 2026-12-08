@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) "Scheduled Castes" and "Scheduled Tribes" shall have the meanings, respectively, assigned to clause (25) of article 366 of the Constitution of India; and
 (k) "Scrutiny Committee" means the Committee or Committees constituted under sub-section (1) of section 6 for verification of the Caste- Certificate and to perform other functions as entrusted to the Scrutiny Committee under this Act.
 
-**Citation candidates**
-
-- [[Provisions/odisha/2009-odisha-the-odisha-reservation-of-posts-and-services-for-socially-and-e-43e43698c8-b7208df56b7d#Provision 2]]
-
 ## Provision 3
 
 3. Application for a Caste Certificate,.—Any person belonging to any of the reserved category, required to produce a Caste Certificate in order to claim the benefit of any reservation provided to such reserved category either in arty public employment or for admission into any educational institution or any other benefit under any special provisions made under clause (4) of article 15 of the Constitution of India or for the purpose of contesting for elective post in any Local Authority or in the Co-operative Societies or for purchase or transfer of land from a tribal land-holder or any other purposes specified by the Government, shall apply in such form and in such manner as may be prescribed, to the Competent Authority for the issue of a Caste Certificate.

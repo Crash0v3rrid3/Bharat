@@ -46,36 +46,51 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) the use of word “Proven" as depicted in the example below when more than one human intervention studies or epidemiological evidence on Indian population have been provided with concurrent validity: “Product <Name of the Product> is ‘proven’ <to make you lose weight>:
 (ii) For health claims where scientific support does not exist, or if a novel ingredient is to be introduced, there shall be a prior approval of the Authoity which shall be based on adequate scientific evidence.
 (iii) If the health claims are product led, the food business operator shall notify to the Food Authority before putting the same in the market, by submitting relevant documents along with a copy of the label.
+
+## Provision 5
+
 5. General principles for query or challenge.-The food business operator shall-
 (i) prepare and make available the comprehensive product information, safety and claims support data and shall periodically get it reviewed and scrutinised by a scientist or expert with relevant qualifications and experience;
 (ii) attach the scientific view of the reviewer on claims and its veracity along with the qualification and experience of the reviewer as an essential part of the document;
 (iii) clarify, in case of a technical query from the Food Authority or on a public complaint lodged with the Food Authority, and assist the Food Authority to examine or authorise an appropriate expert group to review the case; and
 (iv) alter or modify or stop claim when directed by the Food Authority which shall be based on the opinion of an expert group.
-6. Health supplements.- (1) (i) Health supplements may be used to supplement the normal diet of a person above the age of five years.
-(ii) the health supplements shall contain concentrated source of one or more nutrients, namely, amino acids, enzymes, minerals, proteins, vitamins, other dietary substances, plants or botanicals, prebiotics, probiotics and substances from animal origin or other similar substances with known and established nutritional or beneficial physiological effect, which are presented as such and are offered alone or in combination, but are not drugs as defined in the clause (b) of section 3 of the Drugs and Cosmetics Act, 1940 (23 of 1940) and the rules made thereunder.
-(iii) the health supplements shall be marketed in single use packaging as appropriate to maintain integrity and quality of the product, or in dosage forms namely, capsules, tablets, pills, sachets; jelly or gel, semi-solids and other similar forms or any other forms of liquids and powders designed to be taken in measured unit quantities.
-(iv) the health supplements shall not include any of the food products or categories of articles of food for which specific standards have been laid down in any other parts of these regulations.
-(2) (i) The health supplements shall contain any of the ingredients specified in Schedule I or Schedule II or Schedule IV or Schedule VII or Schedule VIII or enzymes only of Schedule VI.
-(ii) The ingredients specified in the Schedules referred to in clause (i) of sub-regulation (2) may be used in manufacturing of health supplements without prejudice to modifications for one or more of these nutrients rendered necessary by the intended use of the product.
-(iii) The quantity of nutrients added to the articles of food shall not exceed the recommended daily allowance as specified by the Indian Council of Medical Research and in case such standards are not specified, standards laid down by the international food standards body, namely, Codex Alimentarius Commission shall apply.
-(iv) The food business operator shall apply to the Food Authority for inclusion of any new nutrient or other substance with a nutritional or physiological function, which has no history of use in India or that without evidence, establishing that the nutrient may result in certain nutritional and physiological benefits with justification for approval.
-(v) The Food Authority may, after proper scientific evaluation, specify the nutrients approved by it from time to time.
-(3) (i) The labelling, presentation and advertisement shall not claim that the health supplement has the property of preventing, treating or curing a human disease, or refer to such properties;
-(ii) The statement by the food business operator relating to the structure or function or the general well being of the body may be allowed by the Food Authority if the statement is supported by the generally accepted scientific data;
-(iii) Every package of health supplement shall carry the following information on the label, namely.-
-(a) the words “HEALTH SUPPLEMENT”;
-(b) the common name of the health supplement, or a description sufficient to indicate the true nature of the health supplement including the common names of the categories of nutrients or substances that characterise the product;
-(c) a declaration as to the amount of the nutrients or substances with a nutritional or physiological effect present in the product;
-(d) an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written;
-(e) the quantity of nutrients, where applicable expressed in terms of percentage of the relevant recommended daily allowances as specified by the Indian Council of Medical Research and bear a warning, “Not to exceed the recommended daily usage”;
-(f) a statement that the health supplement is not be used as a substitute for a varied diet;
-(g) a warning or any other precautions to be taken while consuming, known side effects, if any, contraindications, and published product or drug interactions, as applicable; and
-(h) a statement that the product is required to be stored out of reach of children.
-(4) No food business operator shall use additives for health supplement formulation except those specified in Schedule VA or Schedule VE or Schedule VF.
 
-**Citation candidates**
+## Provision 9
 
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 3]]
+9. Food for special medical purpose.- (1) (i) Food for special medical purpose shall include food specially prepared for weight reduction and intended as total replacement of normal diet.
+(ii) A food business operator may formulate food for special medical purpose in format meant for oral feeding througha enteral tubes.
+(iii) The articles of food for special medical purpose shall not be used for parenteral use.
+(iv) The articles of food for special medical purpose, other than those intended for infants, may either be nutritionally complete food which, when used in accordance with the manufacturer's instructions, shall constitute the sole source of nourishment for the persons for whom they are intended or nutritionally incomplete food with formulation specific for a disease, disorder or medical condition, but are not suitable to be used as the sole source of nourishment.
+(v) For the purposes of these regulations, the food for special medical purpose may be classified in to following three categories, namely:-
+(a) ‘nutritionally complete food with a standard nutrient formulation’, which when used in accordance with the manufacturer's instructions, may constitute the sole source of nourishment for the persons for whom they are intended;
+(b) ‘nutritionally complete food with a nutrient-adopted formulation specific for a disease, disorder or medical condition’, which when used in accordance with the manufacturer's instructions, may constitute the sole source of nourishment for the persons for whom they are intended; and
+(c) ‘nutritionally incomplete food with a standard formulation or a nutrient-adopted formulation specific for a disease, disorder or medical condition’, which is not suitable to be used as the sole source of nourishment. Note.- the food specified in sub-clauses (b) and (c) of clause (v) may be used as a partial replacement or as a supplement to the person’s diet.
+(2) (i) Food for special medical purpose shall contain any of the ingredients specified in Schedule I or Schedule II or Schedule III or Schedule IV or Schedule VII or Schedule VIII or enzymes only of Schedule VI.
+(ii) A food business operator shall use only the ingredients specified in the Schedules referred to in clause (i) of sub-regulation (2) in manufacturing food for special medical purpose without prejudice to modifications for one or more of these nutrients rendered necessary by the intended use of the product.
+(iii) A food business operator may apply to the Food Authority for any new nutrient, which has no history of use in India or those without proof establishing that the nutrient may result in certain nutritional and physiological benefits with justification for approval and the Food Authority may from time to time specify the nutrients approved by it after proper scientific evaluation.
+(iv) The articles of food specially prepared for weight reduction and intended as total replacement of complete diet shall, apart from complying with Schedule III, shall also ensure the following, namely:-
+(a) that a formula food for very low energy diet is prepared according to instructions, with a daily energy intake of 450-800 kcal as the only source of energy;
+(b) that not less than 50 g protein with a protein digestibility corrected amino acid score of 1 is present in the recommended daily intake of energy, and essential amino acids may be added to improve protein quality only in amounts necessary for this purpose;
+(c) for the purposes of clause (b) the food business operator shall add only L- forms of essential amino acids except for methionine where DL form is allowed.
+(d) very low energy diet provides not less than-(I) 3 g of linoleic acid; and (II) 0.5 g α-linolenic acid in the recommended daily intake with the α-linoleic acid and linolenic acid ratio between 1:5 and 1:15;
+(e) very low energy diet provides not less than 50 g of available carbohydrates in the recommended daily intake of energy;
+(f) that the formula food for special medical purpose have adequate dietary fiber.
+(v) In food for special medical purpose, nutrients may be added at levels higher than the recommended daily allowance, but not exceeding the limits of vitamins and minerals as specified in Schedule III.
+(3) Every package of food for special medical purpose shall carry the following information on the label, namely:-
+(a) the words ‘FOOD FOR SPECIAL MEDICAL PURPOSE’ printed in the immediate proximity of the name or brand name of the product;
+(b) an advisory warning “RECOMMENDED TO BE USED UNDER MEDICAL ADVICE ONLY” appearing on the label in bold letters in an area separated from other written, printed or graphic information;
+(c) the statement “For the dietary management of ________” (with the blank to be filled in with the specific disease, disorderor medical conditionfor which the product is intended, and for which it has been shown to be effective) supported by appropriate scientific, and clinical or epidemiological data, and subject to its approval by the Food Authority;
+(d) a statement ‘NUTRITIONALLY COMPLETE’ if the food is intended to be used as a nutritionally complete food;
+(e) a statement on the rationale for use of the product by the target consumer group and a description of the properties or characteristics that make it useful;
+(f) a statement if the product has been formulated for a specific age group;
+(g) a statement specifying the nutrient which have been reduced, deleted, increased or otherwise modified, relatiing to normal requirements, and the rationale for the reduction, deletion, increase or other modification;
+(h) the quantity of nutrients expressed in terms of percentages of the recommended daily allowances, where it is appropriate;
+(i) information on osmolality or osmolarity, Renal Solute Load, Potential Renal Solute Load or acid-base balance, wherever applicable;
+(j) instructions for appropriate preparation, feeding, use and storage of the product after the opening of the container;
+(k) a warning that the product is not for parenteral use; and
+(l) a statement that the product required to be stored out of reach of children.
+(4) No food business operator shall use additives for food for special medical purpose except those specified in Schedule VC or Schedule VD or Schedule VE or Schedule VF.
+(5) No food business operator shall advertise the food for special medical purpose for use by general public.
 
 ## Provision 10
 
@@ -94,57 +109,6 @@ Provided that the presence of the commonly used starter cultures of lactic acid 
 (e) an advisory warning ‘NOT FOR MEDICINAL USE’ prominently written; and
 (f) a warning or any other precaution to be taken while consuming, known side effects, if any, contraindications, and product-drug interactions, as applicable.
 (3) No food business operator shall use additives in probiotic preparations except those specified in Schedule VA to Schedule VF.
-
-## Provision 1
-
-1. Vitamin A (i) Retinol – all trans retinol
-(ii) Retinyl acetate
-(iii) Retinyl palmitate
-2. Provitamin A (i) Beta-Carotene
-3. Vitamin B (i) Thiamine chloride hydrochloride
-(ii) Thiamine mononitrate
-4. Vitamin B (i) Riboflavin
-(ii) Riboflavin 5’- phosphate, sodium
-5. Vitamin B (i) Pyridoxine hydrochloride
-(ii) Pyridoxal 5’-phosphate
-6. Vitamin B (i) Cyanocobalamin
-(ii) Hydroxocobalamin
-7. Vitamin C (i) L-ascorbic acid
-(ii) Sodium-L-ascorbate
-(iii) Calcium-L-ascorbate
-(iv) Potassium-L-ascorbate
-(v) 6-palmitoyl-L-ascorbic acid
-(vi) Ascorbyl palmitate
-
-## Provision 12
-
-12. 150d Caramel IV – Sulfite ammonia caramel 20,000 mg/kg
-13. 903 Carnauba wax 5,000 mg/kg
-14. 160a(ii) beta-Carotenes (vegetable) 600 mg/kg
-15. 160a(i), (iii), 160e, 160f Carotenoids 300 mg/kg
-16. 1503 Castor oil 1,000 mg/kg
-17. 141(i),(ii) Chlorophylls and Chlorophyllins, Copper 500 mg/kg Complexes
-18. 472e Diacetyltartaric and fatty acid esters of 5,000 mg/kg glycerol
-19. 385, 386 Ethylene diamine tetra acetates 150 mg/kg
-20. 143 Fast green FCF 600 mg/kg
-21. 163(ii) Grape skin extract 500 mg/kg
-22. 132 Indigotine (Indigo carmine) 300 mg/kg
-23. 961 Neotame 90 mg/kg
-24. 338, 339(i)-(iii), Phosphates 2,200 mg/kg 340(i)-(iii), 341(i)-(iii), 342(i),(ii), 343(i)-(iii), 450(i)-(iii),(v)-(vii), 451(i),(ii), 452(i)-(v), 542
-25. 1203 Polyvinyl alcohol 45,000 mg/kg
-26. 900a Polydimethylsiloxane 50 mg/kg
-27. 1521 Polyethylene Glycol 70,000 mg/kg
-28. 432-436 Polysorbates 25,000 mg/kg
-29. 1201 Polyvinylpyrrolidone GMP
-30. 124 Ponceau 4R (Cochineal red A) 300 mg/kg
-31. 310 Propyl gallate 400 mg/kg
-32. 101(i)-(iii) Riboflavins 300 mg/kg
-33. 954(i)-(iv) Saccharins 1,200 mg/kg
-34. 904 Shellac, Bleached GMP
-35. 200-203 Sorbates 2,000 mg/kg
-36. 960 Steviol Glycosides 2,500 mg/kg
-37. 955 Sucralose (Trichlorogalactosucrose) 2,400 mg/kg
-38. 474 Sucroglycerides 2,500 mg/kg
 
 ## Provision 39
 
@@ -165,29 +129,6 @@ Provided that the presence of the commonly used starter cultures of lactic acid 
 3. 962 Aspartame-acesulfame salt 500 mg/kg
 4. 210 - 213 Benzoates 1,500 mg/kg
 5. 133 Brilliant blue FCF 50 mg/kg
-
-## Provision 6
-
-6. 150c Caramel III – Ammonia caramel 20,000 mg/kg
-7. 150d Caramel IV - Sulfite Ammonia caramel 20,000 mg/kg
-8. 160a(ii) beta-Carotenes (vegetable) 600 mg/kg S. No. INS No. Food Additive or Group Maximum Permitted Level
-9. 160a(i), (iii), 160e, 160f Carotenoids 50 mg/kg
-10. 472e Diacetyltartaric and fatty acid esters of 5,000 mg/kg glycerol
-11. 163(ii) Grape skin extract 250 mg/kg
-12. 132 Indigotine (Indigo carmine) 50 mg/kg
-13. 961 Neotame 33 mg/kg
-14. 338, 339(i)-(iii), 340 (i)-(iii), Phosphates 2,200 mg/kg 341(i)-(iii), 342 (i),(ii), 343(i), (iii), 450
-(i)-(iii), (v)-(vii), 451(i), (ii), 452(i)-(v), 542
-15. 900a Polydimethylsiloxane 50 mg/kg
-16. 432 - 436 Polysorbates 1,000 mg/kg
-17. 124 Ponceau 4R (Cochineal red A) 50 mg/kg
-18. 477 Propylene glycol esters of fatty acids 5,000 mg/kg
-19. 101(i)-iii) Riboflavins 300 mg/kg
-20. 954 (i)-(iv) Saccharins 200 mg/kg
-21. 200-203 Sorbates 1,500 mg/kg
-22. 960 Steviol glycosides 350 mg/kg
-23. 955 Sucralose (Trichlorogalactosucrose) 400 mg/kg
-24. 474 Sucroglycerides 5,000 mg/kg
 
 ## Provision 25
 
@@ -283,18 +224,6 @@ Provided that the presence of the commonly used starter cultures of lactic acid 
 23. Spirulina (algae) from Spirulina (Protein (min.) - 55%, 500 - 3,000 mg / Spirulina platensis carbohydrates (max.)-30%, fats day (Arthrospira platensis) (lipid) – not more than 10%, minerals (ash)-5-10%, moisture- 3-6% (also fatty acid profile to be mentioned on the package)
 24. Vaccinium myrstillus Bilberry Anthocyanin content 50 - 600 mg / day, extract extract Max Part B S.No. Nutraceuticals / Ingredients Common name.
 1. (+) Hydroxycitric acid
-
-## Provision 2
-
-2. Allium sativum – bulbs dried powder / extract powder standardized Garlic
-
-## Provision 3
-
-3. Aloe vera – juice /concentrate /powder of sap /gel Indian aloe, Ghrit kumari
-4. Alpha amylase* -
-5. Alpha mangostin -
-6. Alpha-galactosidase* -
-7. Alpha-lipoic acid -
 
 ## Provision 31
 
@@ -456,6 +385,9 @@ Provided that the presence of the commonly used starter cultures of lactic acid 
 135. Phyllanthus amarus - extract Bhuiamalaki
 136. Phytase* -
 137. Picrorhiza (Picrorhiza kurroa) - extract Kurchi
+
+## Provision 138
+
 138. Pimento officinalis L. - extract/powder Allspice
 139. Pinus gerardiana - bark extract Pine nut
 140. Piper longum - extract Long pepper (pippali)
@@ -563,6 +495,9 @@ Provided that the presence of the commonly used starter cultures of lactic acid 
 25. Saccharomyces boulardii
 26. Saccharomyces cerevisiae
 27. Lactobacillus paracasei
+
+## Provision 28
+
 28. Lactobacillus gasseri Note.- (1) These organisms may be used either singly or in combination but shall be declared on the label with full information and has to be Non-GMO.
 (2) The Food Authority may add any new strain of microorganism, possessing probiotic properties, after proper scientific evaluation, and include in this Schedule. Schedule – VIII See regulations 3.(13), 6.(2)(i), 7.(2)(i), 8.(2)(i), 9.(2)(i) and 11.(1)(i) List of prebiotic compounds S. No. Prebiotic Compounds
 1. Polydextrose
@@ -577,5 +512,4 @@ Provided that the presence of the commonly used starter cultures of lactic acid 
 10. Lactulose
 11. Lactoferrin
 12. Sugar alcohols such as lactitol, sorbitol, maltitol, inositol, isomalt
-13. Galacto-oligosaccharides Note.- The Food Authority may add any new specific prebiotic after proper scientific evaluation and include in this Schedule. PAWAN AGARWAL, Chief Executive Officer ADVT.-III/4/Exty./352/16(187)
 

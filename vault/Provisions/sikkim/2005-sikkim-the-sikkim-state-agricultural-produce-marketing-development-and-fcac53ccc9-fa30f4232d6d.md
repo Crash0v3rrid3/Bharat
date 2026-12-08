@@ -11,6 +11,39 @@ Original: [[Statutes/sikkim/2005-sikkim-the-sikkim-state-agricultural-produce-ma
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 89
+
+89. Cognizance of offences CHAPTFR.- XII
+CONTROL . Inspection of markets and inquiry into the affairs of Market Committee
+91. Powers to remove a member of the Market Committee
+92. Supersession of the Market Committee
+93. Consequence of Supersession of Market Committee
+94. Supersession of Board
+95. Consequences of Supersession of Board
+96. Power of Director or Managing Director to direct Market committee for amending Bye-laws
+97. Power of the Director to prohibit execution or further execution of resolution passed or orders made by the Market Committee
+98. Power to call for proceeding of Market Committee by Managing Director/ Director
+99. Liability of Chairman, Vice-Chairman, members and employees for loss, Waste or misappropriation, etc
+100. Power of State Government to amend schedule
+101. Power of State Government to give dir~ction
+102. Recovery of sums duo to Board or Market Committee
+103. Chairman, Vice-Chairman, memhers, officers and servants etc. of Market Committee and Board to be public servants
+104. Delegation of powers
+105. Bar to Civil suit and protection to person acting in good faith
+106. Bar to suit in absence of notice . Duty of local authorities to give information and assistance
+108. Act not to be invalidated by informality, vacancy etc.
+CHAPTER-XIII
+RULES AND BYE-LAWS 109 Power to make rules
+110. Power to make Bye-laws
+CHAPTER - XIV
+REPEAL AND SAVING
+111. Repeal and Savings
+112. Power to remove difficulty
+113. Addendum on Contract Farming Agreement and its Model Specifications
+CHAPTER I Preliminary ( ) This Act may be ca!led "The Sikkim State Agricultural Produce Marketinq (Development and Regulation) Act, 2005
+(2) It extends to the whole of State of Sikkim.
+(3) It shall come into force on the date of their publication in the official Gazette. appoint.
+
 ## Provision 2
 
 2. Definition.—In this Act, unless the context otherwise requires.-

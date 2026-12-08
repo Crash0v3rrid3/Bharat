@@ -26,7 +26,3 @@ Provided that where, at the time of expiry of the licence, the ship carrying the
 ANNEXURE See rule 3(2)
 FORM OF LICENCE TO BE GRANTED TO MEDICAL OFFICERS The bearer of this ……………………………………………………………………. holding a degree in medicine and surgery from …………………………………………………………………... and enrolled as a medical practitioner on the register of the Medical Council of the ……………………………………………… State, is licensed to be the carried as the Medical Officer of a foreign-going ship under section 173 of the Merchant Shipping Act, 1958 (44 of 1958). This licence shall be in force for two years from this date. Dated ………………………………. (Here enter seal of Officer). Signature of recipient ….…………………………. Health Officer No. 30.ML (30)/60 Sd/-(B. P. SRIVASTAVA) Dy. Secretary to the Govt. of India.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-

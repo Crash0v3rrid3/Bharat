@@ -68,10 +68,6 @@ Explanation II.—A work which benefits several tenancies may be deemed to be. w
 Explanation III.—A work executed by a tenant is not an improvement if it substantially diminishes the value of any other part of his landlord’s property.
 CHAPTER II. RIGHT OF OCCUPANCY.
 
-**Citation candidates**
-
-- [[Provisions/central/1873-the-northern-india-canal-and-drainage-act-89dea259b8-9c0cd48fa27b#Provision 59]]
-
 ## Provision 5
 
 5. Tenants having right of occupancy.—(1) A tenant—
@@ -198,10 +194,6 @@ Provided that, when the land or any part thereof previously not irrigated or flo
 (2) Where an addition referred to in sub-section (1) is a percentage fixed with reference to the land-revenue of the tenancy, or the whole or a share of the rates and cesses chargeable thereon, or both, the Revenue-officer shall in like manner from time to time alter the amount of the addition in proportion to any alteration of such land-revenue or rates and cesses.
 (3) The sum or sums determined under the foregoing sub-sections, together with any addition previously payable other than the additions referred to in sub-section (2), shall be the rent payable in respect of the tenancy until there is again an alterations of the land-revenue thereof or of the rates and cesses chargeable thereon or until the rent is enhanced by a suit under this Act.
 (4) An alteration of rent under this section shall not be deemed an enhancement or reduction of rent within the meaning of this Act. Alteration of Rent on Alteration of Area.
-
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-land-revenue-act-401ad33887-14628fa7c683#Provision 56]]
 
 ## Provision 28
 

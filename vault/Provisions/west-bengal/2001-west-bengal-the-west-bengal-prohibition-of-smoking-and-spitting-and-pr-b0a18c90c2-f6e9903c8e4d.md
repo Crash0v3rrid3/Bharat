@@ -32,7 +32,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
 - [[Provisions/west-bengal/2001-west-bengal-the-west-bengal-prohibition-of-smoking-and-spitting-and-pr-b0a18c90c2-f6e9903c8e4d#Provision 4]]
 
 ## Provision 3

@@ -38,10 +38,6 @@ Explanation: For the purpose of this regulation, “sexual harassment” include
 26. Repeal and Saving: 1) Every Rule, Regulation, Bye-law or every provision in any agreement or resolution corresponding to any of the regulations herein contained and in force immediately before the commencement of these regulations and applicable to the Officer Employees to whom these Regulations are applicable is hereby repealed. 2) Notwithstanding such repeal, any order made or action taken under the provisions so repealed shall be deemed to be made or taken under the corresponding provisions of these Regulations. SYNDICATE BANK OFFICER EMPLOYEES’ (DISCIPLINE & APPEAL) REGULATIONS, 1976 In exercise of the powers conferred by Section 19 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), the Board of Directors of Syndicate Bank in consultation with the Reserve Bank and with the previous sanction of the Central Government, hereby makes the following Regulations, namely –
 1. Short title and commencement: i) These Regulations may be called Syndicate Bank Officer Employees’ (Discipline and Appeal) Regulations, 1976. ii) They shall come into force on 1.1.1977.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 19]]
-
 ## Provision 2
 
 2. Application: These Regulations shall apply to all Officer Employees of the Bank, but shall not apply to – i) The Chairman of the Bank; ii) The Managing Director; iii) Any wholetime Director; if any iv) those who are in casual employment or paid from contingencies; v) the Award Staff; and vi) the officers on contract.
@@ -67,10 +63,6 @@ Provided that the findings on such Article of Charge shall not be recorded unles
 10. Common Proceedings: Where two or more officer employees are concerned in a case, the authority competent to impose a major penalty on all such officer employees may make an order directing that disciplinary proceedings against all of them may be taken in a common proceedings.
 11. Special procedure in certain cases: Notwithstanding anything contained in regulation 6 or regulation 7 or regulation 8 the Disciplinary Authority may impose any of the penalties specified in regulation 4 if the officer employee has been convicted on a criminal charge, or on the strength of facts or conclusions arrived at by a judicial trial.
 Provided that the officer employee may be given an opportunity of making representation on the penalty proposed to be imposed before any order is made.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
 
 ## Provision 12
 

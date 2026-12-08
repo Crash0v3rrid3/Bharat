@@ -24,6 +24,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) “Revenue Deficit” 1`means the difference between revenue expenditure and revenue receipts.
 Explanation: For the purpose, of this clause interest payment by Government towards borrowings by Public Sector Undertakings and Special Purpose Vehicles and other equivalent instruments where liability for repayment is on Government, shall be treated as revenue expenditure.
 (g) “Total Liabilities” means the liabilities under the Consolidated Fund of the State and the public account of the State and shall also include borrowings by the Public Sector Undertakings and the Special Purpose Vehicles and other equivalent instruments where the principal and/ or interest are to be serviced out of the State Budget.
+
+## Provision 3
+
 3. Medium Term Fiscal Plan to be laid before the Legislature.- (1) The State Government shall in each financial year lay before both Houses of the Legislature a Medium Term Fiscal Plan along with the annual budget.
 (2) The Medium Term Fiscal Plan shall set forth a four-year rolling target for the prescribed fiscal indicators with specification of underlying assumptions.
 (3) In particular and without prejudice to the provisions contained in sub-section
@@ -38,6 +41,9 @@ Explanation: For the purpose, of this clause interest payment by Government towa
 (e) the policies of the State Government for the ensuing financial year relating to taxation, expenditure, borrowings (including borrowings by Public Sector Undertakings and Special Purpose Vehicles and other equivalent instruments where liability for repayment is on the State Government, with ceiling fixed for each agency) and other liabilities, lending and investments, pricing of administered goods and services and description of other activities, such as guarantees and activities of Public Sector Undertakings which have potential budgetary implications; and the key fiscal measures and targets pertaining to each of these;
 (f) an evaluation as to how the current policies of the State Government are in conformity with the fiscal management principles set out in Section 4 and the fiscal objectives set out in the Medium Term Fiscal Plan.
 (5) The Medium Term Fiscal Plan shall be in such form as may be prescribed.
+
+## Provision 4
+
 4. Fiscal Management Principles.- (1) The State Government will be guided by the following fiscal management principles:
 (a) maintain Government debt at prudent levels;
 (b) manage guarantees and other contingent liabilities prudently, with particular reference to the quality and level of such liabilities;
@@ -71,11 +77,17 @@ Provided further that the fiscal deficit during the year 2008-09 may exceed the 
 Provided also that the fiscal deficit during the financial year 2009-10 shall not exceed four percent of estimated Gross State Domestic Product.
 Provided also that the fiscal deficit during the year 2010-11 may exceed the limit but not more than 3.44 percent of estimated Gross State Domestic Product as a part of counter recessionary measures. As a measure of compliance a report with details of measures taken and expenditure incurred thereby shall be placed before both Houses of the Legislature.
 Provided further that the ground or grounds specified in the first proviso shall be placed before the House of Legislature, as soon as may be, after it becomes likely that such deficit amount may exceed the aforesaid limits, with an accompanying report stating the likely extent of excess, and reasons therefor.
+
+## Provision 5
+
 5. Measures for Fiscal Transparency.- (1) The State Government shall take suitable measures to ensure greater transparency in its fiscal operations in public interest and minimize as far as practicable, secrecy in the preparation of the annual budget.
 (2) In particular, and without prejudice to the generality of the foregoing provision, the State Government shall, at the time of presentation of the annual budget, disclose in a statement in the form as may be prescribed -
 (a) the significant changes in the accounting standards, policies and practices affecting or likely to affect the computation of prescribed fiscal indicators;
 (b) as far as practicable, and consistent with protection of public interest, the contingent liabilities created by way of guarantees; the actual liabilities arising out of borrowings by Public Sector Undertakings and Special Purpose Vehicles and other equivalent instruments where liability for repayment is on the State Government; all claims and commitments made by the State Government having potential budgetary implications, including revenue demands raised but not realised; tax expenditure; losses incurred in providing public goods and services through public utilities and undertakings; liability in respect of major works and contracts; and subsidy payments and the impact of the same on the fiscal position of the State including in relation to the targets referred to in sub-section (3) of Section 4.
 (c) the tax expenditure and the method thereon explicitly; compliance costs of major tax proposal; Revenue Consequences of Capital Expenditure (RCCE) along with related liabilities; physical and financial assets; vacant public land and buildings; future expenditure commitments of major policy changes; liabilities explicit and implicit in public private partnership; and values of parameters underlying projections for receipts and expenditures and the band within which they can vary while remaining consistent with targets.
+
+## Provision 6
+
 6. Measures to enforce compliance.-(1) The Annual budget, and policies announced at the time of the budget, shall be consistent with objectives and targets specified in the Medium Term Fiscal Plan for the coming and future years.
 (2) The State Government may, by notification, constitute a Fiscal Management Review Committee headed by the Chief Secretary to Government with other Secretaries to Government including the Principal Secretary or Secretary to Government in charge of Finance as members, as may be notified which shall meet at least twice a year to review fiscal and debt position of the State; and States progress on its fiscal correction path and to advice corrective measures as may be required. The procedure and modalities for review shall be such as may be prescribed.
 (2A) The Minister in charge of finance shall review every half year the trends in receipt and expenditure in relation to the Budget, remedial measures to be taken to achieve budget targets as recommended by the Fiscal Management Review Committee and place before both the houses of Legislature the outcome of such reviews. The review report shall be in such form as may be prescribed.
@@ -87,19 +99,32 @@ Provided further that the ground or grounds specified in the first proviso shall
 Provided that nothing in this sub-section shall apply to the expenditure charged on the Consolidated Fund of the State under clause (3) of article 202 of the Constitution.
 Provided further that, while adhering to the fiscal targets, the State Government will give priority to protecting certain expenditure declared in the Medium Term Fiscal Plan as “high priority development expenditure” (including, inter alia, elementary education, basic health and rural water supply) from curtailment or may impose a reduced or partial curtailment.
 (5) Whenever one or more supplementary estimates are presented to the Houses of Legislature, the State Government shall also present an accompanying statement indicating the corresponding curtailment of expenditure and/or augmentation of revenue to fully offset the fiscal impact of the supplementary estimates in relation to the budget targets of the current year and the Medium Term Fiscal Plan objectives and targets for the future year.
+
+## Provision 7
+
 7. Power to make rules.- (1) The State Government may, by notification in the Official Gazette, make rules for carrying out the provisions of this Act,
 (2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:-
 (a) the fiscal indicators to be prescribed for the purpose of sub-section (2) of section 3 and clause (a) of sub-section (2) of section 5;
 (b) the form of the Medium Term Fiscal Plan referred to in sub-section (5) of section 3 and sub-section (2) of section 5;
 (c) any other matter which is required to be, or may be, prescribed.
+
+## Provision 8
+
 8. Rules to be laid before Legislature.- Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of State Legislature, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 9
+
 9. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against the State Government or any officer of the State Government for anything which is in good faith done or intended to be done under this Act or the rules made thereunder.
+
+## Provision 10
+
 10. Application of other laws not barred.- The provisions of this Act shall be in addition to, and not in derogation of, the provisions of any other law for the time being in force.
+
+## Provision 11
+
 11. Power to remove difficulties.- (1) If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to be necessary for removing the difficulty:
 Provided that no order shall be made under this section after the expiry of two years from the date of commencement of the Karnataka Fiscal Responsibility (Amendment) Act, 2011.
 (2) Every order made under this section shall be laid, as soon as may be after it is made, before each House of the State Legislature.
 (3) of Article 348 of the constitution of India. KARNATAKA ACT NO. 17 OF 2014 (First Published in the Karnataka Gazette Extra-ordinary on the twenty eighth day of February, 2014) THE KARNATAKA FISCAL RESPONSIBILITY (AMENDMENT) ACT, 2014 (Received the assent of the Governor on the twenty eighth day of February, 2014)
 An Act further to amend the Karnataka Fiscal responsibility Act, 2002. Whereas it is expedient further to amend the Karnataka Fiscal Responsibility Act, 2002 (Karnataka Act 16 of 2002) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty fifth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Fiscal Responsibility (Amendment) Act, 2014.
-(2) It shall come into force at once.
 

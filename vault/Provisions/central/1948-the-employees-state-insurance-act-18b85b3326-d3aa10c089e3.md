@@ -792,6 +792,10 @@ Provided that before recovering such damages, the employer shall be given a reas
 Provided further that the Corporation may reduce or waive the damages recoverable under this section in relation to an establishment which is a sick industrial company in respect of which a scheme for rehabilitation has been sanctioned by the Board for Industrial and Financial Reconstruction established under section 4 of the Sick Industrial Companies (Special Provisions) Act, 1985 (1 of 1986), subject to such terms and conditions as may be specified in regulations.
 (2) Any damages recoverable under sub-section (1) may be recovered as an arrear of land revenue or under section 45C to section 45-I.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 4]]
+
 ## Provision 85C
 
 85C. Power of Court to make orders.—(1) Where an employer is convicted of an offence for failure to pay any contribution payable under this Act, the Court may, in addition to awarding any punishment, by order, in writing, require him within a period specified in the order (which the Court may if it thinks fit and on application in that behalf, from time to time, extend), to pay the amount of contribution in respect of which the offence was committed, and to furnish the return relating to such contributions.
@@ -872,11 +876,6 @@ Provided that the liability of the transferee shall be limited to the value of t
 ## Provision 94
 
 94. Contributions, etc., due to Corporation to have priority over other debts.—There shall be deemed to be included among the debts which, under section 49 of the Presidency-towns Insolvency Act, 1909 (3 of 1909) or under section 61 of the Provincial Insolvency Act, 1920 (5 of 1920), or under any law relating to insolvency in force in the territories which, immediately before the 1st November, 1956 were comprised in a Part B State, or under section 530 of the Companies Act, 1956 (1 of 1956), are, in the distribution of the property of the insolvent or in the distribution of the assets of a company being wound up, to be paid in priority to all other debts, the amount due in respect of any contribution or any other amount payable under this Act the liability where for accured before the date of the order of adjudication of the insolvent or the date of the winding up, as the case may be.
-
-**Citation candidates**
-
-- [[Provisions/central/1909-the-presidency-towns-insolvency-act-377dcee92d-85508f08fb31#Provision 49]]
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 61]]
 
 ## Provision 94A
 

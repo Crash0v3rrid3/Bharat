@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) "Women" includes adolescent girl or female child. 145 West Ben. Act (Chapter IL—Constitution of Commission.—Sections 3, 4.)
 CHAPTER II Constitution of Commission
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 3]]
-
 ## Provision 3
 
 3. Constitution of Commis- sion.—(1) The State Government shall, within a period of three months from the date of coming into force of this Act, by notification constitute a body to be known as the West Bengal Commission for Women.

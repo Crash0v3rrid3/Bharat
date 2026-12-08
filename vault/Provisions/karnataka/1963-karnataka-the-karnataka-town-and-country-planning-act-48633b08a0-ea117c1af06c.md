@@ -11,12 +11,6 @@ Original: [[Statutes/karnataka/1963-karnataka-the-karnataka-town-and-country-pla
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.—(1) This Act may be called the Karnataka Town and Country Planning Act, 1961.
-(2) It shall extend to the whole of the State of Karnataka.
-(3) It shall come into force on such date as the State Government may, by notification, appoint.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -44,12 +38,6 @@ Explanation.— “altered” includes the alternation of ownership.
 
 3. Appointment of Director of Town Planning.— (1) The State Government shall appoint a person, having the prescribed qualifications as Director of Town-Planning for the State and may assign to him such salary and establishment as it thinks fit.
 (2) The cost of such appointment and his establishment shall be paid out of the revenues of the State.
-
-## Provision 4
-
-4. State Town-Planning Board.—The State Government may, by notification, constitute a State Town-Planning Board for the State with such members and in such manner as may be prescribed for advising the State Government regarding planning and development and for determining principles and policies for achieving the balanced development of the State as a whole.
-CHAPTER IA
-LOCAL PLANNING AREAS AND PLANNING AUTHORITIES
 
 ## Provision 4A
 
@@ -130,19 +118,6 @@ PRESENT LAND USE
 (2) On receipt of such application, the Planning Authority or any officer of such authority appointed by it, shall after such inquiry as may be prescribed make an order if the entry is incorrect and if found incorrect direct it to be corrected.
 (3) From an order under sub-section (2), an appeal shall lie within sixty days from the date of the order, to the prescribed authority, or, if no authority has been prescribed, to the State Government, and the order of the prescribed authority or the State Government in appeal shall be final.
 
-## Provision 8
-
-8. Entries in map conclusive evidence subject to orders under section 7.—Subject to any order that may be made under section 7 all entries regarding present land-use and other prescribed particulars made in the map under section 6 shall be conclusive evidence of the correctness of such entries on the specified date.
-CHAPTER III
-OUTLINE DEVELOPMENT PLAN
-
-## Provision 9
-
-9. Preparation of Master Plan. – (1) Every planning authority shall, as soon as may be, carry out a survey of the area within its jurisdiction and shall, not later than two years from the date of declaration of the local planning area, prepare and publish in the prescribed manner a master plan for such area and submit it to the State Government, through the Director, for provisional approval.
-(2) If the master plan is not prepared, published and submitted to the State Government by the Planning Authority within the period specified in sub-section (1), the State Government may authorise the Director to prepare and publish such plan in the prescribed manner and direct the cost thereof to be recovered from the Planning Authority out of its funds, notwithstanding anything contained in any law relating to the said fund.
-(3) Notwithstanding anything contained in sub-section (2), if any Planning Authority is converted into, or amalgamated with any other Planning Authority or is sub-divided into two or more Planning Authorities, the master plan prepared for the area by the planning authority so converted, amalgamated or sub-divided shall, with such alterations and modifications as the State Government may approve, be deemed to be the master plan for the area of the new Planning Authority or authorities into or with which the former Planning Authority was converted, amalgamated or sub-divided.
-(4) A copy of the master plan with the report sent to State Government under sub-section (1) or sub-section (3) shall be kept open for inspection by the public at the head office of the Planning Authority.
-
 ## Provision 10
 
 10. Declaration of intention of making outline development plan.—
@@ -154,6 +129,9 @@ Provided that no such declaration of intention need be made when the masterplan 
 ## Provision 11
 
 11. Power of entry for carrying out surveys for preparing outline development plan.—For the purpose of carrying out a survey for preparation of an outline development plan and for the purpose of preparing of such plan, any person authorised by the Director or the Planning Authority or any public servant or person duly authorised or appointed under this Act may, after giving such notice as may be prescribed to the owner, occupier or other person interested in the land, enter upon, survey and mark out such land and do all things necessary for such purpose.
+
+## Provision 12
+
 12. Contents of Master Plan.- (1) The Master Plan shall consist of a series of maps and documents indicating the manner in which the development and improvement of the entire planning area within the jurisdiction of the Planning Authority are to be carried out and regulated, such plan shall include proposals for the following, namely:-
 (a) zoning of land use for residential, commercial, industrial, agricultural, recreational, educational and other purposes together with Zoning Regulations;
 (b) a complete street pattern, indicating major and minor roads, national highways, and state highways, and traffic circulation pattern, for meeting immediate and future requirements with proposals for improvements;
@@ -171,6 +149,9 @@ Explanation:
 (iii) regulations in respect of each land use zone to enforce the provisions of such plan and explaining the manner in which necessary permission for developing any land can be obtained from the Planning Authority;
 (iv) a report of the stages by which it is proposed to meet the obligations imposed on the Planning Authority by such plan.
 (3) Master Plan shall indicate “Heritage Buildings” and “Heritage Precincts” and shall include the regulations made therein for conservation of the same.
+
+## Provision 13
+
 13. Approval of the Master Plan.- (1) On receipt of the Master Plan with the reports referred to in section 12 from the Planning Authority under sub-section (1) of section 9, or after such plan and reports are prepared and published under sub-section (2) of section 9, the State Government after making such modifications as it deems fit or as may be advised by the Director, shall return through the Director, the plan and the reports to the Planning Authority, which shall thereupon publish, by notification, the plan and the reports inviting public comments within sixty days of such publication.
 (2) If within sixty days of the publication under sub-section (1), any member of the public communicates in writing to the Planning Authority any comments on the plan and the reports, the Planning authority shall consider such comments and resubmit the plan and the reports to the State Government, through the Director with recommendations for such modifications in the plan and reports as it considers necessary in the light of the public comments made on the plan and reports.
 (3) The State Government, after receiving the plan and the reports and the recommendations for modifications from the Planning Authority, shall, in consultation with the Director, give its final approval to the plan and the reports with such modifications as the Director may advice in the light of the comments and the recommendations of the Planning authority or otherwise.
@@ -204,6 +185,9 @@ Provided that,—
 (b) the changes proposed do not contravene any of the provisions of this Act or any other law governing planning, development or use of land within the local planning area; and
 (c) the proposal for all such changes are published in one or more daily newspapers, having circulation in the area, inviting objections from the public within a period of not less than fifteen days from the date of publication as may be specified by the Planning Authority.
 (2) The provisions of sub-section (2) and (3) of section 14 shall apply mutatis mutandis to the change in land use or development from the outline development plan. ( ) XXX
+
+## Provision 14B
+
 14B. Benefit of development rights.-(1) In a Local Planning Are if any Public Authority requires any 'Area' for the public purpose, it shall notify the same in such manner as may be prescribed and the owner of such 'Area' hands over possession of such 'Area' free from all encumbrances to such Public Authority in lieu of any compensation, under the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 (central Act 30 of 2013) or any other law, he shall, notwithstanding anything contained in this Act or regulations, be entitled to be granted Development Rights (DR) under this section subject to conditions specified below. The Planning Authority shall issue Development Rights to such persons not more than the extent specified in table below, subject to such terms and conditions as may be prescribed.
 (2) The provisions of this section shall be applicable to the Local Planning Areas having City corporation and may be extended to other Local Planning areas as and when required by the State Government by notification from time to time.
 (3) No Development Rights shall be granted under this section unless the Public Authority deposits the amount with Planning Authority equal to the market value of the area required:
@@ -261,24 +245,6 @@ Explanation.- for the purpose of this section,-
 (v) Any other public purpose notified by the Government from time to time."
 (k) "Transferable Development Rights" (TDR) means the Development Right given in the form of 'Notional Land' to an owner, which can be sold or disposed or utilised elsewhere in the Local Planning Area. The DR of the 'Area' surrendered in the form of 'Notional Land', shall be permitted as TDR only after factorising the Market Value of the Originating Plot and the Receiving Plot, as specified in the Terms and Conditions.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1957-karnataka-the-karnataka-stamp-act-9554270b90-166b7f85710e]]
-
-## Provision 15
-
-15. Permission for development of building or land.— (1) On receipt of the application for permission under section 14, the Planning Authority shall furnish to the applicant a written acknowledgment of its receipt and after such inquiry as may be necessary either grant or refuse a commencement certificate:
-Provided that such certificate may be granted subject to such general or special conditions as the State Government may, by order made in this behalf, direct.
-(2) If the Planning Authority does not communicate its decision to the applicant within three months from the date of such acknowledgment, such certificate shall be deemed to have been granted to the applicant.
-Provided that the land use, change in land use or the development for which permission was sought for is in conformity with the outline development plan and the regulation finally approved under sub-section (3) of section 13.
-(3) Subject to the provisions of section 16, no compensation shall be payable for the refusal of or the insertion or imposition of conditions in the commencement certificate.
-(4) If any person does any work on, or makes any use of, any property in contravention of section 14 or of sub-section (1) of this section, the Planning Authority may direct such person by notice in writing, to stop any such work in progress or discontinue any such use; and may, after making an inquiry in the prescribed manner, remove or pull down any such work and restore the land to its original condition or, as the case may be, take any measure to stop such use.
-(5) Any expenses incurred by the Planning Authority under sub-section
-(4) shall be a sum due to such Authority under this Act from the person in default or from the owner of the land.
-Explanation.—The power to grant necessary permission under this section for a change of user of land shall include the power to grant permission for the retention on land of any building or work constructed or carried out thereon before the date of the publication of the declaration of intention to prepare an outline development plan under sub-section (1) of section 10 or for the continuance of any use of land instituted before the said date.
-(6) Any person aggrieved by the decision of the Planning Authority under sub-section (1) or sub-section (4) may, within thirty days from the date of such decision, appeal to such authority as may be prescribed.
-(7) The prescribed authority may, after giving a reasonable opportunity of being heard to the appellant and the Planning Authority, pass such orders as it deems fit, as far as may be, within four months from the date of receipt of the appeal.
-
 ## Provision 16
 
 16. Obligation to purchase land on refusal of permission in certain cases.—(1) Where permission for change of land use of the kind referred to in the explanation to section 15 is refused or is granted subject to conditions, then, if any owner of the land claims,—
@@ -300,6 +266,9 @@ Provided that no Commencement Certificate or licence shall be sanctioned or issu
 (4) shall be a sum due to the Planning Authority under this Act from the person in default.
 (6) Any person aggrieved by the decision of the Planning Authority under sub-section (2) or sub-section (4) may, within thirty days from the date of such decision appeal to such authority as may be prescribed.
 (7) The prescribed authority may after giving a reasonable opportunity of being heard to the appellant and the Planning Authority, pass such order as it deems fit, as far as may be, within four months from the date of receipt of the appeal.
+
+## Provision 18
+
 18. Recovery of a fee in certain cases of permission for change in the use of land or building.- (1) Where permission for change of land use or development of land or building is granted under section 14A or section 14B or section 15 or section 17 and such change of land use or development is capable of yielding a better income to the owner, the Planning Authority may levy a prescribed fee not exceeding one-third of the estimated increase in the value of the land or building in the prescribed manner for permitting such change of land use or development of land or building
 (1A) Where an application for permission for development of building or land or sanction for sub-division of plot or layout of Private Street is submitted under section 15 or 17 to any Planning Authority, such Planning Authority shall levy and collect an additional prescribed fee for rejuvenation of lakes or tanks, if any, in that local planning area.
 (2) Any person aggrieved by the levy of fee under sub-section (1), may within such period as may be prescribed, appeal to the District Court having jurisdiction on the ground that the change or development is not capable of yielding a better income to the owner. The decision of the District Court on such appeal shall be final.
@@ -309,6 +278,9 @@ Explanation:- For the purpose of this section and section 18A “Infrastructure 
 (b) a highway project including housing or other activities being an integral part of that project;
 (c) water supply project, irrigation project, sanitation and sewerage system.”
 (d) a tourism project with an investment of not less than Rupees one hundred crores as may be notified by the State Government from time to time
+
+## Provision 18A
+
 18A. Levy and collection of cess and surcharge.- (1) Notwithstanding anything contained in this Act, the Planning Authority may while granting permission for development of land or building levy and collect from the owner of such land or building:-
 (i) a cess for the purpose of carrying out any water supply scheme;
 (ii) a surcharge for the purpose of formation of ring road;
@@ -326,6 +298,9 @@ ENFORCEMENT OF MASTER PLAN
 21. xxx
 22. xxx
 23. xxx
+
+## Provision 24
+
 24. Enforcement of the Comprehensive Development Plan.- The Provisions of sections 14, 14A, 15, 16, 17, 18 and 18A shall apply mutatis-mutandis to the enforcement of the Comprehensive Development Plan
 25. xxx
 CHAPTER V
@@ -683,10 +658,16 @@ FINANCE, ACCOUNTS AND AUDIT
 (2) The accounts of every Planning Authority shall be subject to audit annually by the Controller of State Accounts.
 (3) The accounts of every Planning Authority as certified by the Controller of State Accounts together with the audit report thereon shall be forwarded annually to the State Government and the Board.
 (4) The audited accounts and the report of every Planning Authority shall be laid before each House of the State Legislature, as soon as may be, after it is received by the Government
+
+## Provision 68D
+
 68D. Annual Reports.- (1) Every Planning Authority shall prepare for every year a report of its activities under this Act during that year and submit the report to the State Government and the Board in such form on or before such date as may be prescribed.
 (2) Every such report of the Planning Authority shall be laid before each House of the State Legislature, as soon as may be, after it is received by the Government".
 CHAPTER IX
 LAND ACQUISITION
+
+## Provision 69
+
 69. Acquisition of land designated for certain purposes in a Master Plan.- (1) The Planning Authority may acquire any land designated in the Master Plan for "public purposes" by agreement or under the Right to Fair Compensation and Transparency in Land Acquisition Rehabilitation and Resettlement Act, 2013 (Central Act 30 of 2013) as in force in the State.
 Explanation.- For the purpose of this section land "designated for public purpose" means designated for the purpose of providing parks, open spaces, public or semi public utilities and infrastructure relating to transport.
 (2) If the land designated for public purpose, as under sub-section
@@ -708,7 +689,6 @@ Explanation.- For the purpose of this section land "designated for public purpos
 **Citation candidates**
 
 - [[Provisions/karnataka/1963-karnataka-the-karnataka-town-and-country-planning-act-48633b08a0-ea117c1af06c#Provision 72]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 72
 
@@ -737,6 +717,9 @@ Explanation. - In computing the period referred to in this sub-section, any peri
 (9) any increase in the value of the land by reason of the use thereof or any premises thereon in a manner which could be restrained by any court, or is contrary to law or is detrimental to the health of the inmates of the premises or to the public health.”
 CHAPTER X
 OFFENCES AND PENALTIES, RULES AND BYE-LAWS
+
+## Provision 73
+
 73. Offences and penalties.- Whoever,-
 (a) does any work in contravention of the provisions of section 14;
 (b) xxx
@@ -745,10 +728,6 @@ OFFENCES AND PENALTIES, RULES AND BYE-LAWS
 (e) does any work in contravention of clause (a) or (b) of sub-section
 (1) of section 35; shall, on conviction, be punished with imprisonment for a term which may extend to three months or with fine which may extend to five thousand rupees or with both and the Court shall, in such order of conviction, direct that if such contravention continues after the date of the order of conviction, a fine not exceeding two hundred and fifty rupees per day for the period from which the contravention continued shall be recovered from the person so convicted:
 Provided that in the absence of special and adequate reasons to the contrary to be mentioned in the judgment of the Court, the fine shall not be less than five hundred rupees and in the case of a continuing contravention of the provisions, the fine shall not be less than twenty five rupees per day.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 74
 
@@ -867,6 +846,9 @@ Provided that where such development resulting in violation is in excess of pres
 (14) No unauthorised construction or development made in agricultural zone of approved Master Plan or green belt area declared under Karnataka Land Revenue Act, 1964 shall be regularized.
 (15) No person shall be liable to pay fine or fee for regularization under any other law if he has paid regularization fee under this Act for the same violations.
 (16) All payments made under sub-section (1) shall be credited to a separate fund kept in the concerned Local/Planning Authority called the urban areas infrastructure Development fund which shall be utilized in such manner, for the development of infrastructure, civic amenities, lighting, parks, drinking water, drainage system and for any other infrastructure, as may be prescribed.
+
+## Provision 76FFF
+
 76FFF. Penalty against jurisdictional officer failing to prevent unauthorised deviations or constructions.- The jurisdictional officer who is proved to have failed to prevent unauthorized deviation or construction that have taken place in his jurisdiction shall be liable for such punishment as may be prescribed.
 
 ## Provision 76G
@@ -951,6 +933,9 @@ Provided that copies of documents, plans and maps relating to the sanctioned sch
 
 80A. Dissolution of Planning Authorities.—(1) Where the State Government is satisfied that the purposes for which any Planning Authority was established under this Act, have been substantially achieved so as to render the continued existence of the Planning Authority in the opinion of the State Government unnecessary, the State Government, may, by notification, declare that the Planning Authority shall be dissolved with effect from such date as may be specified in the notification, and the Planning Authority shall be deemed to be dissolved accordingly.
 (2) With effect from the date of dissolution of a Planning Authority under sub-section (1), except where a direction is issued under section 78, all properties, rights and liabilities of such Planning Authority shall vest in the State Government.
+
+## Provision 81
+
 81. Delegation of powers of Planning Authority.- The State Government may, by notification and subject to such restrictions and conditions as may be specified therein, delegate any of the powers and functions of the Planning Authority under this Act to any local authority or any officer of the local authority. 81-A xxx 81-B. Consequences to ensue upon the constitution of the Bangalore Development Authority.—Notwithstanding anything contained in this Act, with effect from the date on which the Bangalore Development Authority is constituted under the Bangalore Development Authority Act, 1976 the following consequences shall ensue:—
 (i) the Bangalore Development Authority shall be the Local Planning Authority for the local planning area comprising the City of Bangalore with jurisdiction over the area which the City Planning Authority for the City of Bangalore had jurisdiction immediately before the date on which the Bangalore Development Authority is constituted;
 (ii) the Bangalore Development Authority shall exercise the powers, perform the functions and discharge the duties under this Act as if it were a Local Planning Authority constituted for the Bangalore City;
@@ -970,6 +955,9 @@ Provided that copies of documents, plans and maps relating to the sanctioned sch
 (b) all obligations and liabilities incurred, all contracts entered into, all matters and things engaged to be done by, with, or for the Planning Authority shall be deemed to have been incurred, entered into, or engaged to be done by, with, or for the Urban Development Authority;
 (c) all property movable and immovable and all interests of whatsoever nature and kind therein vested in the Planning Authority shall with all rights of whatsoever description used, enjoyed or possessed by the Planning Authority, vest in the Urban Development Authority;
 (d) all suits, prosecutions and other legal proceedings instituted or which might have been instituted by or against the Planning Authority may be continued or be instituted by or against the Urban Development Authority.
+
+## Provision 81E
+
 81E. - Consequences of constitution of Hampi World Heritage Area Management Authority.- Notwithstanding anything contained in this Act with effect from the date Hampi World Heritage Area Management Authority is constituted under Hampi World Heritage Area Management Authority Act, 2002 such authority shall be the local planning authority for the local planning area comprising the heritage area and it shall exercise the powers, discharge the functions and perform the duties under this Act as if it were a local planning authority constituted for the heritage area
 
 ## Provision 82
@@ -1004,49 +992,4 @@ NOTIFICATIONS I Bangalore, dated 31st December 1964 No. PLM 60 MNP 63 S.O. 1860.
 5. Chitradurga 13. Davangere
 6. Hassan 14. Bagalkot
 7. Kodagu 15. K.G.F.
-8. Kolar By Order and in the name of the Governor of Karnataka, (A. R. PATAGAR) Under Secretary to Government, Housing & Urban Development Department. IV Bangalore, dated 19th March, 1991 No RD 43 LGP 91 S.O. 217.- In exercise of the powers conferred under Section 107 of the Karnataka Land Revenue Act, 1964 the Government of Karnataka hereby specify 20th March, 1991 as the date on which the Karnataka Land Revenue (Amendment) Act, 1990 (Karnataka Act 2 of 1991) comes into force as required under sub-section (2) of Section 1 of the Amendment Act. By Order and in the name of the Governor of Karnataka, (B.L. SHANTHA) Under Secretary to Government, Revenue Department. (LandGrant) (Published in the Karnataka Gazette (Extraordinary) dated 20.03.1991.) V
-KANNADA AND CULTURE SECRETARIAT
-NOTIFICATION No. SKD 118 KMU 2004, Bangalore, dated 27th January, 2005 Karnataka Gazette, Extraordinary No. 118, dated 27-1-2005 In exercise of the powers conferred by sub-section (2) of Section 1 of the Hampi World Heritage Area Management Authority Act, 2002 (Karnataka Act No. 18 of 2003), the Government of Karnataka hereby appoints 27.1.2005 to be the day on which all the provisions of the said Act, shall come into force. VI
-NOTIFICATION No. UDD 68 BemRuPra 2007, Bangalore, dated 7th September, 2007 In exercise of powers conferred by Sub Section-2 of Section 1 of the Karnataka Town & Country Planning and Certain Other Laws (Amendment) Act, 2004 (Karnataka Act 1 of 2007), the Government of Karnataka hereby appoints the 15th September 2007 to be the date on which all the provisions of this Act shall come into force. By Order and in the name of the Governor of Karnataka, (C.T.NARAYANASWAMY) Under Secretary to Government, Urban Development Department. MYSORE ACT NO.2 OF 1968 (First published in the Mysore Gazette on the Eleventh day of January 1968)
-THE CITY OF BANGALORE MUNICIPAL CORPORATION (AMENDMENT) ACT, 1967 (Received the assent of the Governor on the Twenty-ninth day of December, 1967) An act further to amend the City of Bangalore Municipal Corporation Act, 1949.
-WHEREAS, it is expedient further to amend the City of Bangalore Municipal Corporation Act, 1949. (Mysore Act 69 of 1949); Be it enacted by the Mysore State Legislature in the Eighteenth Year of the Republic of India as follows:-
-1. Short title and commencement.- This Act may be called the City of Bangalore Municipal Corporation (Amendment) Act, 1967. (Section 14 is incorporated in the principal act)
-15. Validation of things done or action taken by the Administrator.- Notwithstanding any judgement, decree or order of any court, no jurisdiction exercised, no order passed or made and no other act or proceeding done or taken by the Administrator appointed for the City of Bangalore Municipal Corporation in Order No. S.O. 5976, dated 23rd December 1966, shall be deemed to be illegal or invalid or ever to have become illegal or invalid by reason only of the fact that the supersession of the City of Bangalore Municipal Corporation and the appointment of the Administrator where not made in accordance with the provisions of section 47-A of the principal Act. KARNATAKA ACT NO.23 OF 2004 (First published in the Karnataka Gazette Extra-ordinary on the Third day of June, 2004)
-THE KARNATAKA TOWN AND COUNTRY PLANNING (AMENDMENT) ACT, 1998 (Received the assent of the Governor on the Seventeenth day of March, 2004) An act further to amend the Karnataka Town and Country Planning Act, 1961. Whereas, it is expedient further to amend the Karnataka Town and Country Planning Act, 1961 (Karnataka Act 11 of 1963) for the purpose hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Forty-ninth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Town and Country Planning (Amendment) Act, 1998.
-(2) It shall come into force at once. (Section 2 to section 8 is incorporated in the principal act)
-9. Validation of levy and collection of cess and surcharge for certain purpose.- Notwithstanding anything contained in any judgement, decree or order of any Court, tribunal or other authority to the contrary, levy, assessment and collection of any cess and surcharge in respect of any water supply scheme, formation of ring road, slum improvement, establishment of Mass Rapid Transport System made or purporting to have been made and any action or thing taken or done (including any notice or order issued or assessment made and all proceedings held and any levy and collection of cess and surcharge or amount purported to have been collected by way of cess or surcharges) since 19th October 1992 in relation to such levy, assessment and collection before coming into force of this Act shall be deemed to be valid and effective as if such levy assessment and collection or action or thing has been made, taken or done under the principal Act as amended by this Act and accordingly:-
-(a) all acts, proceedings or things done or taken by the Planning Authority or any of its officer in connection with the levy assessment or collection of such cess or surcharge for all purposes be deemed to be and to have always been done or taken in accordance with law.
-(b) no suit or other proceedings shall be maintained or continued in any court or tribunal or before any authority for the refund of any such cess or surcharge;
-(c) no court shall enforce any decree or order to direct the refund of any such cess and surcharge. By Order and in the name of the Governor of Karnataka M.R. HEGDE Secretary to Government, Department of Parliamentary Affairs and Legislation. KARNATAKA ACT NO. 06 OF 2012 (First published in the Karnataka Gazette Extra-ordinary on the third day of January, 2012)
-THE KARNATAKA TOWN AND COUNTRY PLANNING (AMENDMENT) ACT, 2011 (Received the assent of the Governor on the second day of January, 2012)
-An Act further to amend the Karnataka Town and Country Planning Act, 1961. Whereas it is expedient further to amend the Karnataka Town and Country Planning Act, 1961, (Karnataka Act 11 of 1963) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty-Second year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Town and Country Planning (Amendment) Act, 2011.
-(2) It shall come into force at once. (Section 2 and 3 are incorporated in the principal Act)
-4. Validation.- Notwithstanding anything contained in any judgment, decree or order of any Court, Tribunal or other authority to the contrary, anything done or any action taken or purporting to have been done or taken (including any notices or orders issued and all proceedings held for the levy, assessment and collection of any fee, additional fee or amount purported to have been collected by way of any fee, additional fee or cess in relation to such levy, assessment and collection) from any person for the purpose of rejuvenation of any lake or water body in pursuance of any instructions or order issued by the Government to any authority before the commencement of this Act shall be deemed to be valid and effective as if such levy, assessment or collection or action or thing had been made, taken or done under the principal Act, as amended by this Act and accordingly,-
-(a) all acts, proceedings or things taken or done by any authority in connection with levy, assessment or collection of such fee, additional fee or cess shall, for all purposes be deemed to be, and to have always been taken or done in accordance with law;
-(b) no suit or other proceedings shall be maintained or continued in any Court of Tribunal or before any authority for the refund of any such fee, additional fee or cess; and
-(c) no court shall enforce any decree or order directing the refund of any such fee, additional fee or cess. By Order and in the name of the Governor of Karnataka, G.K. BOREGOWDA Secretary to Government, Department of Parliamentary Affairs and Legislation KARNATAKA ACT NO. 57 OF 2013 (First published in the Karnataka Gazette Extra-ordinary on the Twenty seventh day of August, 2013)
-THE KARNATAKA TOWN AND COUNTRY PLANNING AND CERTAIN OTHER LAWS (AMENDMENT) ACT, 2009 (Received the assent of the Governor on the second day of August, 2013)
-An Act further to amend the Karnataka Town and Country Planning Act, 1961, the Karnataka Municipal Corporations Act, 1976 and the Karnataka Municipalities Act, 1964. Whereas it is expedient further to amend the Karnataka Town and Country Planning Act, 1961, (Karnataka Act 11 of 1963), the Karnataka Municipal Corporations Act, 1976 (Karnataka Act 14 of 1977) and the Karnataka Municipalities Act, 1964 (Karnataka Act 22 of 1964) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixtieth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Town and Country Planning and Certain Other Laws (Amendment) Act, 2009.
-(2) It shall come into force at once. KARNATAKA ACT NO.67 OF 2013 (First Published in the Karnataka Gazette Extra-ordinary on the Thirty first day of December, 2013)
-THE KARNATAKA TOWN AND COUNTRY PLANNING AND CERTAIN OTHER LAWS (AMENDMENT) ACT, 2013 (Received the assent of the Governor on the Twenty eighth day of December, 2013)
-An Act further to amend the Karnataka Town and Country Planning Act, 1961, the Karnataka Municipal Corporations Act, 1976 and the Karnataka Municipalities Act, 1964. Whereas it is expedient further to amend the Karnataka Town and Country Planning Act, 1961, (Karnataka Act 11 of 1963) the Karnataka Municipal Corporations Act, 1976(Karnataka Act 14 of 1977) and the Karnataka Municipalities Act, 1964 (Karnataka Act 22 of 1964) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty Fourth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Town and Country Planning and certain other Laws (Amendment) Act, 2013.
-(2) It shall be deemed to have come into force with effect from the 19th day of October, 2013. KARNATAKA ACT NO. 10 OF 2014 (First published in the Karnataka Gazette Extra-ordinary on the Twenty-second day of February, 2014)
-THE KARNATAKA TOWN AND COUNTRY PLANNING (AMENDMENT) ACT, 2014 (Received the assent of the Governor on the Twentieth day of February, 2014)
-An Act further to amend the Karnataka Town and Country Planning Act, 1961. Whereas it is expedient further to amend the Karnataka Town and Country Planning Act, 1961, (Karnataka Act 11 of 1963) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-fifth year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Town and Country Planning (Amendment) Act, 2014.
-(2) It shall come into force at once. KARNATAKA ACT NO. 38 OF 2015 (First Published in the Karnataka Gazette Extra-ordinary on the tenth day of September, 2015)
-THE KARNATAKA TOWN AND COUNTRY PLANNING (AMENDMENT) ACT, 2015 (Received the assent of the Governor on the fifth day of September, 2015)
-An Act further to amend the Karnataka Town and Country Planning Act, 1961. Whereas it is expedient further to amend the Karnataka Town and Country Planning Act, 1961 (Karnataka Act 11 of 1963), for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty-Sixth year of the Republic of India as follows:-
-1. Short title and commencement. - (1) This Act may be called the Karnataka Town and Country Planning (Amendment) Act, 2015.
-(2) It shall come into force at once.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1985-karnataka-the-bangalore-metropolitan-region-development-authority-act-0a83c7641c-c508c090b5e6]]
-- [[Statutes/karnataka/1987-karnataka-the-karnataka-urban-development-authorities-act-e62a4dc3db-1099de74a6a5]]
-- [[Statutes/karnataka/2003-karnataka-the-hampi-world-heritage-area-management-authority-act-541d39affd-2b2dadaaa65f]]
 

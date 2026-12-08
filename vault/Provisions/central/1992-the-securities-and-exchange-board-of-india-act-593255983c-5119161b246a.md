@@ -38,13 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF THE SECURITIES AND EXCHANGE BOARD OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/2013-the-pension-fund-regulatory-and-development-authority-act-73cc167136-66ebb9032df4#Provision 3]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Board.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Board by the name of the Securities and Exchange Board of India.
@@ -173,10 +166,6 @@ Provided further that the Board shall, either before or after passing such order
 (ii) specify the conditions subject to which the prospectus, such offer document or advertisement, if not prohibited, may be issued.
 (2) Without prejudice to the provisions of section 21 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), the Board may specify the requirements for listing and transfer of securities and other matters incidental thereto.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 21]]
-
 ## Provision 11AA
 
 11AA. Collective investment scheme.—(1) Any scheme or arrangement which satisfies the conditions referred to in sub-section (2) or sub-section (2A) shall be a collective investment scheme:
@@ -197,10 +186,6 @@ Provided that any pooling of funds under any scheme or arrangement, which is not
 (vii) falling within the meaning of chit business as defined in clause (e) of section 2 of the Chit Funds Act, 1982 (40 of 1982);
 (viii) under which contributions made are in the nature of subscription to a mutual fund;
 (ix) such other scheme or arrangement which the Central Government may, in consultation with the Board, notify, shall not be a collective investment scheme.
-
-**Citation candidates**
-
-- [[Statutes/central/1982-the-chit-funds-act-84f0d72c3d-cb55ad56c015]]
 
 ## Provision 11B
 
@@ -265,10 +250,6 @@ Provided that no order under this sub-section shall be made unless the person co
 CHAPTER VA
 PROHIBITION OF MANIPULATIVE AND DECEPTIVE DEVICES, INSIDER TRADING AND SUBSTANTIAL
 ACQUISITION OF SECURITIES OR CONTROL
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 12A
 
@@ -381,10 +362,6 @@ Explanation.—For the purposes of this clause, a person shall be deemed to have
 (g) knowingly provides any assistance to or causes any other person to do any of the acts specified in clauses (a) to (f), shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to ten crore rupees or three times the amount of profits made out of such act, whichever is higher.
 Explanation.—In this section, the expressions “computer contaminant”, “computer virus” and “damage” shall have the meanings respectively assigned to them under section 43 of the Information Technology Act, 2000 (21 of 2000).
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 43]]
-
 ## Provision 15HB
 
 15HB. Penalty for contravention where no separate penalty has been provided.—Whoever fails to comply with any provision of this Act, the rules or the regulations made or directions issued by the Board thereunder for which no separate penalty has been provided, shall be liable to a penalty which shall not be less one lakh rupees but which may extend to one crore rupees. 15-I. Power to adjudicate.—(1) For the purpose of adjudging under sections 15A, 15B, 15C, 15D, 15E, 15EA, 15EB, 15F, 15G, 15H, 15HA and 15HB the Board may appoint any officer not below the rank of a Division Chief to be an adjudicating officer for holding an inquiry in the prescribed manner after giving any person concerned a reasonable opportunity of being heard for the purpose of imposing any penalty.
@@ -491,6 +468,10 @@ Provided that he shall not be removed from office under clauses (d) and (e), unl
 15QA. Qualifications, terms and conditions of service of Presiding Officer and Member.— Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the Presiding Officer and other Members of the Appellate Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Presiding Officer and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 15R
 
 15R. Orders constituting Appellate Tribunal to be final and not to invalidate its proceedings.— No order of the Central Government appointing any person as the Presiding Officer or a Member of a Securities Appellate Tribunal shall be called in question in any manner, and no act or proceeding before a Securities Appellate Tribunal shall be called in question in any manner on the ground merely of any defect in the constitution of a Securities Appellate Tribunal.
@@ -538,11 +519,6 @@ Explanation.—For the purposes of this section,—
 (b) ”company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 (56 of 1980) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (c) ”cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) ”legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
 
 ## Provision 15W
 
@@ -696,7 +672,6 @@ Explanation 4. —The interest referred to in section 220 of the Income-tax Act,
 
 **Citation candidates**
 
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 220]]
 - [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15T]]
 
 ## Provision 28B
@@ -715,11 +690,6 @@ Explanation.—For the purposes of this section “legal representative” means
 28C. Powers of Board not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Board under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 29
 

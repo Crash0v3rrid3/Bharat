@@ -115,10 +115,6 @@ CHAPTER- II Entertainment Tax
 (2) If any person prevents or obstructs the entry of any officer so authorized, he shall, in addition to any other punishment to which he is liable under any law for the time being in force, be liable on conviction before a Magistrate to a fine not exceeding two hundred rupees.
 (3) Every officer authorised under this section shall be deemed to be public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 16
 
 16. Power to make rules.—(1) The State Government may make rules for securing the payment of the entertainments tax and the show tax and generally for carry-ing into effect the provisions of this chapter, and in particular----

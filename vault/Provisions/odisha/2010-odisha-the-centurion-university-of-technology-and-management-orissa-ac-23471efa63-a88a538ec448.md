@@ -49,10 +49,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE UNIVERSITY AND ITS OBJECTS
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 3]]
-
 ## Provision 3
 
 3. Right to establish the University. Establishment of University.—The Sponsoring Body shall have the right to establish the University in accordance with the provisions of this Act.

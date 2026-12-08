@@ -11,6 +11,81 @@ Original: [[Statutes/tamil-nadu/1971-tamil-nadu-the-madurai-city-of-municipal-co
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 428
+
+428. Compulsory vaccination 209 429..O..b..l..i.g..a.t.i..o..n...t.o...g..i.v..e...i.n..f.o..r.m...a..t.i.o..n...o..f...s.m...a..l.l.-.p..o..x........... 209
+430. Prohibition of variolation for small-pox 209 431 Power of Government to make rules 209
+432. Rules and notifications to be placed before the Legislature 210
+433. Power of Council to make by-1aws 211 434 Power to give retrospective effect to certain by-1aws 214 435 Penalty for breaches of by-1aws 214
+436. Confirmation of by-laws by Government 215
+SECTION PAGE . Conditions precedent to making of by-laws. 215 . Power of Government to make rules in lieu of by-laws 215 439 Publication of by-laws or rules 216
+440. Publication of Regulations. 216 441 Exhibition of by-laws, Rules and Regulations. 216
+442. General provisions regarding penalties specified in the Schedules. 217 443 Penalty for voting when pecuniarily interested 217 and acting as Councillor when not entitled.
+443A. Omitted
+444. Penalty for acquisition by Municipal officer of interest in contract 218 or work. 445 Penalty for continuing meeting in contravention of rules, etc 218
+446. Penalty for omission to take out license for vehicle or animal. 218
+447. Penalty for willfully preventing distraint 219
+448. Penalty for unlawful building. 219
+449. Notice to sanitary workers before discharge. 220
+450. Wrongful restraint of Commissioner and his delegates. 220
+451. Penalty for not giving information or giving false information. 220
+452. General provisions regarding licenses, 220 registrations and permissions.
+453. Appeals from Commissioner to Standing Committee. 223
+454. Limitation of time for appeal 224
+455. Power of person conducting election and other inquiries. 225
+456. Summons to attend and give evidence or produce documents. 225
+457. Form of notices and permissions. 225
+458. Proof of consent of Municipal Authorities or Municipal officer. 225
+459. Signature on documents. 225
+460. Publication of notifications. 226
+461. Publication of order, notice or other document. 226
+462. Publication in newspapers. 226
+463. Notice of prohibition or setting a part of places. 226
+464. Method of serving documents 226
+465. Recovery by occupier of sum leviable from owner. 227
+466. Obstruction of owner by occupier. 227
+467. Execution of work by occupier in default of owner. 227
+468. Power of entry to inspect, survey or execute the work 228
+469. Power of entry on lands adjacent to works 228
+SECTION PAGE
+470. Inspection and stamping of weights and measures 229 .C..o..n..s..e..q.u..e..n..c..e..s..o..f...f.a..i.l.u..r e to obtain licenses, etc.,
+471. 229 or of breach of the same
+472. Time for complying with order and power to enforce in default 230 473..R..e..c..o..v..e.r..y. of expenses from persons liable and limitation on liability of occupier 230
+474. Power of Commission..e..r..t.o...a..g..r..e.e...t.o...r..e.c..e..i.v..e...p..a..y.m....e.n..t.......................... .o..f..e..x penses in installments 231 475..P..o..w...e.r...t.o...d..e..c.l.a..r..e..e..x..p..e..n..s.e..s...o..n...c..e.r..t.a..i.n...w...o..r.k...t.o..... be improvement expenses 231 476..I.m...p..r.o..v..e..m...e..n..t..e..x..p..e..n..s.e..s..b..y...w...h..o..m....p..a..y..a..b..l.e............ 231 477.R..e..d..e..m...p..t.i.o..n...o..f..c..h..a..r.g..e...f.o..r...i.m...p..r.o..v ement expenses 231 478.R..e..l.i.e..f..t.o...A...g..e..n..t.s...a.n..d...T...r.u. stees 232 479.R..e..c..o..v..e.r..y...o..f..s..u..m........d..u..e..a..s...t.a..x..e.s................... 232 480..D..e..t.e..r.m...i..n..a.t.i..o..n...b..y...D..i..s.t.r..i.c.t...M...u..n..s..i.f..o..f..s..u..m...s...p ayable 232 481..P..r.o..c..e..e.d..i.n..g...b..e..f..o..r.e...D...i.s.t rict Munsif's Court 233 482..R..e..c..o..v..e.r..y...o..f..s..u..m...s..p..a..y..a..b..l.e...b..y.. distress 233 483..L..i.m...i.t.a..t.i.o..n...f..o..r..r.e..c..o..v..e..r.y...o..f..d..u..e..s....... 233 484..P..r.o..c..e..d..u..r.e...i.n...d..e..a.l.i..n..g...w..i..t.h...s.u..r..p..l.u..s..s..a..l.e..p..r..o..c eeds 233 485..P..e.r..i.o..d...o..f..l.i.m....i.t.a..t.i.o..n...f.o..r..m.. aking complaints 234 486..C..o..g..n..i.z..a..n..c..e..o..f...o..f.f.e..n..c..e..s............. 234 487..I.m...p..r.i.s..o..n..m...e..n..t..i.n...d..e..f.a..u..l.t..o..f..p..a..y..m...e..n..t..a..n..d...a..p..p..l.i.c..a..t.i.o. n of cost, 234
+488. ePtacy..m...e..n..t..o f compensation for damage to Municipal property 234 489..R..e..c..o..v..e.r..y...o..f. tax etc., by suit 235 490..I.n..s.t.i..t.u..t.i.o..n...o..f..s..u..i.t.s...a.g..a..i.n..s..t..M...u..n..i..c.i.p..a..l..A...u..t.h..o..r..i ties, Officers and 235 Agents.
+491. Provisions respecting institution, etc., of civil and Acrgimenintsa.l actions and obtaining legal advice 236 492..I.n..d..e..m...n..i.t.y...t.o...t.h..e...G...o..v..e..r.n..m...e..n..t.,. Municipal Authorities, Officers 237 and Agents
+493. Liability of Commissioner and Councillors for loss, 237 waste or misapplication
+494. Sanction for prosecution of Mayor and Deputy Mayor, etc 237 495..A..s..s..e.s..s.m...e..n..t.s.. etc., not to be impeached 237 496..D..u..t..i.e.s...o..f..P..o..l..i.c.e...O...f.f..i.c..e.r..s............... 238 497..P..o..w...e.r...o..f..P..o..l.i.c..e...O...f.f..i.c.e..r..s..t.o...a..r.r..e.s..t..p..e..r.s..o..n..s............. 239 498..E..x..e..r.c..i.s.e...o..f...p..o..w..e..r..s..o..f..P...o..l.i.c..e..O...f.5fi7c1e r by Municipal servants 239 .M...a..i.n..t.e..n..a..n..c.e.. of records and disclosure of information by the 498-A 239 Corporation
+SECTION PAGE
+499. Application of term "public servant" to Municipal Officers, Agents and sub-agents 239
+500. Prohibition against obstruction of Municipal Authorities, Servants and Contractors. 239
+501. Prohibition against removal of mark. 240
+502. Prohibition against removal or obliteration of notice. 240
+503. Prohibition against unauthorised dealings with public place or materials 240
+504. Injunctions not to be granted in election or assessment proceedings. 240
+505. Officers and staff of Madurai Municipality deemed to be Employees of the Corporation. 240
+506. Control over Municipal electrical undertakings. 240
+507. Passing of property and rights to Corporation as constituted 240
+508. Procedure for recovery of arrears of taxes, etc. 241
+509. Adjudication of disputes between local Authorities. 241
+510. Legal proceedings. 242
+510A. Transitory provision. 242
+510B. Powers, authority and responsibilities of the Municipal Corporation, Standing Committees; etc. 242
+510C. Power to remove difficulties 242
+511. Act to be read subject to Schedule VII in regard to the constitution of the Corporation of Madurai 243
+512. Repeal of Tamil Nadu Ordinance V of 1971 243 Part II - Assessment of the Property Tax 248 Part III - Repealed 250 Part IV - Tax on Carriages and Animals 250 Part V - Revision of Assessment 251 Part VI - Collection of Taxes 253
+SCHEDULE III - FINANCIAL RULES Part I - Authorised Expenditure 258 Part II Deposit of moneys received 264 Part III - Audit, Surcharge and Disallowance 265 Part IV - Form of Accounts 268
+SCHEDULE IV - Purposes for which places may not be under 268 Section 360 used without a license
+SCHEDULE V - Ordinary Penalties 275
+SCHEDULE VI- Penalty for continuing Breaches 286
+SCHEDULE VII- Transitional Provisions 291
+SCHEDULE VIII 293
+SCHEDULE IX- 293
+SCHEDULE X- 293 THE MADURAI CITY MUNICIPAL CORPORATION ACT, 1971 (Tamil Nadu Act XV of 1971)
+An Act to provide for the establishment of Municipal Corporation for the City of Madurai in the State of Tamil Nadu. Be it enacted by the Legislature of the State of Tamil Nadu in the Twenty Second Year of the Republic of India as follows
+CHAPTER — 1
+PRELIMINARY
+
 ## Provision 4
 
 4. Bar of application of Tamil Nadu Act V of 1920.— (1) Subject to the provisions of sub-section (2) and (3), the Tamil Nadu District Municipalities Act, 1920 (Tamil Nadu Act V of 1920) shall, with effect from the date of commencement of this Act cease to apply to the City.
@@ -156,9 +231,6 @@ Explanation.- Any supplementary regulation made under this Section shall, if it 
 ## Provision 33
 
 33. Presidency of Council and Committees.— (1) Every meeting of the Council shall be presided over by the Mayor, in his absence by the Deputy Mayor and in the absence of both the Mayor and the Deputy Mayor, the Councillors and the persons referred to in clauses (b) and (c) of sub-section (2) of Section 5 shall elect one from among the Councillors to preside for the occasion. ( ) Every meeting of a Standing Committee or a Wards Committee shall be presided over by its Chairman and in his absence by a Member thereof chosen by the meeting to preside for the occasion. ( ) The Mayor, the Deputy Mayor, the Councillor or the Chairman as the case may be, presiding at a meeting of the Council or Committee shall preserve order and shall decide all points of order and procedure arising at or in connection with meetings. There shall be no discussion on any point of order and the decision of the Mayor, the Deputy Mayor, the Councillor or the Chairman thereon, shall, save as is otherwise expressly provided in this Act, be final. ( ) The Deputy Mayor or Councillor presiding at a meeting of the Council and the member presiding at a meeting of a Standing Committee shall for that meeting and during the period that he presides over it have all the powers and be subject to all the obligations of the Mayor or the Chairman, as the case may be. ( ) The Mayor, the Deputy Mayor or the Councillor presiding at a meeting of the Council may direct any Councillor whose conduct is in his opinion grossly disorderly to withdraw immediately from the meeting and any Councillor so ordered to withdraw shall do so forthwith and absent himself during the remainder of the day's meeting. If such Councillor refuses to withdraw, the Mayor, the Deputy Mayor or the Councillor presiding at the meeting may order his removal by force. The Councillor so directed to be absent shall not be deemed to have failed to attend the meeting of the Council for the purpose of clause (k) of sub-section (I) of Section 57.
-34. Commissioner and the Deputy Commissioner when to Attend meetings, etc.--(1) The Commissioner and the Deputy Commissioner shall have the right to attend meetings of the Council and of any Standing Committee, - Wards Committee or other Committee constituted under this Act and to take part in the discussion but shall not have the right to move any resolution or to vote.
-(2) The Commissioner or the Deputy Commissioner or both of them shall attend any meeting of the Council 'of any Standing Committee, Wards
-1. Substituted by Tamil Nadu Act 26 of 1994. Committee or other Committee constituted under this Act if required to do so by the Mayor or the Chairman of the Committee, as the case may be.
 
 ## Provision 35
 
@@ -433,13 +505,12 @@ Provided that no casual election shall be held to fill a vacancy occurring withi
 (ii) Tamil Nadu Act 8 of 1985 (2.4.1985) . Substituted by Tamil Nadu Act 27 of 1991 . Omitted by Tamil Nadu Act 26 of 1994.
 (2) For the purpose of sub-section (1) of this Section, clause (a) of subsection (1) of Section 62 shall have effect, as if for the words "within three months before the occurrence of the vacancies as he thinks fit", the words "so as to ensure that the newly elected Councillors came into, office, within the period specified in sub-section (1) of Section 62-A" were substituted. MAYOR, DEPUTY MAYOR, ETC. TO VACATE OFFICE 62-B. Mayor, Deputy Mayor, etc. to vacate office.— Notwithstanding anything contained in this Act or in the Madurai City Municipal Corporation (Amendment and Extension of term of Office) Act, 1971 (Tamil Nadu Act I of 1972) all Members of the Corporation as well as the Mayor and the Deputy Mayor (including Councillors who are Members of the Committees established or constituted by or under this Act) holding office on the 18th October, 1974 shall be deemed to have vacated their offices at noon on the first day of November, 1974 and fresh elections shall be held in accordance with the provisions of this Act. 63...... 64......
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 65
 
 65. Notification of elections.—..... All elections of the Mayor and the Deputy Mayor and all elections..... of Councillors and all elections of the Chairman and Members of the Standing Committees shall be notified in the Tamil Nadu Government Gazette. 65-A. Grant of paid holiday to employees on the day of poll. (1) Every person employed in any business, trade, industrial undertaking or any other establishment and entitled to vote at election to the Corporation shall, on the day of poll, be granted a holiday. ( ) No deduction or abatement of the wages of any such person shall be made on account of a holiday having been granted in accordance with subsection (1) and if such person is employed on the basis that he would not ordinarily receive wages for such a day, he shall nonetheless be paid for such day the wages he would have drawn had not a holiday been granted to him on that day. ( ) If an employer contravenes the provisions of sub-section (1) or subsection (2), then such employer shall be punishable with fine which may extend to five hundred rupees. ( ) This section shall not apply to any elector whose absence may cause danger or substantial loss in respect of the employment in which he is engaged.
+
+## Provision 66
+
 66. Power of the Government to make Election I...... Rules.- (1) The Government may, in consultation with the State Election Commission, . Omitted by Tamil Nadu Act 26 of 1994. . Omitted by ibid. . Inserted by Tamil Nadu Act 35 of 2008. . Substituted for the word `election' by Tamil Nadu Act 18 of 1991 (18.7.1991) . Substituted by Tamil Nadu Act 26 of 1994. make rules regulating the procedure with regard to elections.
 (2) Without prejudice to the generality of sub-section (1) such rules may
 (a) provide for the adjudication by the District Judge having jurisdiction of disputes arising out of elections; and
@@ -664,7 +735,13 @@ Provided that this sub-section shall not apply -
 (b) where an Authority empowered to dismiss or remove a person or to reduce him in rank is satisfied that for reasons to be recorded by that Authority in writing it is not reasonably practicable to give to that person an opportunity of showing cause or,
 (c) where an Authority empowered to dismiss or remove a person or to reduce him in rank is satisfied that in the interest of the Security of the State it is not expedient to give to that person such an opportunity. ( ) If any question arises whether it is reasonably practicable to give to any person an opportunity of showing cause under sub-section (4) or whether in the interests of the State, it is not expedient to give to any person such an opportunity under that sub-section, the decision thereon of the authority empowered to dismiss or remove such person or to give to reduce him in rank, as the case may be, shall be final. ( ) Every Officer of the Corporation establishment shall be a whole-time Officer of the Corporation and no such Officer shall undertake any work unconnected with his office without the permission of the Commissioner:
 Provided that the order of the Commissioner granting such permission shall be placed before the next meeting of the Council.
+
+## Provision 107
+
 107. Time within which vacancy in certain posts must be filled up.- (1) If a vacancy occurs in any post included in Class II or any new post in the said Class is created, the Council shall within three months appoint any qualified and suitable person to hold such post. ( ) If the Government refuse to confirm the appointment so made, the Council shall appoint some other qualified and suitable person within forty-five days from the receipt of the order refusing confirmation. ( ) In default of any appointment being made in accordance with subsection (1) or sub-section (2), as the case may be, the Government may appoint a person who in their opinion, is qualified and suitable to hold the post and such person shall be deemed to have been appointed by the Council. ( ) Pending an appointment under sub-section (1) or sub-section (2), the Council may appoint a person to hold the post temporarily and assign to him such salary as it may think fit.
+
+## Provision 108
+
 108. Leave, pensionary and leave contribution of certain Officers.- (1) If any Class I or Class II Officer is a civil or military Officer in the service of the Government, and if any other Officer or servant serving or having served under the Corporation is or has been transferred from or to the service of the Government or is employed partly under the Government and partly under the Corporation, he shall be entitled to leave and other privileges in accordance with the rules and regulations of the branch of Government service to which he belongs and in force for the time being and the Corporation shall make such contribution towards his leave allowances, pensions, and provident funds as may be required to be made by him or on his behalf under the rules and regulation of the branch of the Government service to which he belongs.
 (2) If any such Officer is not a civil or military Officer in the service of the Government, his leave and leave allowances, his superannuation or retirement, his gratuity or pension and the proportions of his pensionary or provident fund contribution payable respectively from his salary and from the Municipal fund shall be governed by rules framed by the Government:
 Provided that —
@@ -711,10 +788,6 @@ Provided also that, where any resolution under this Section has taken effect for
 Provided that no portion of the proceeds of any such tax shall be expended for purposes other than making arrangement for the health and comfort of the pilgrims or the improvement or development of the City. . Notification of new taxes.— When the Council shall have determined subject to the provisions of Sections 115 and 117 to levy any tax for the first time or at a new rate, the Commissioner shall forthwith publish a notification in the District Gazette and by beat of drum, specifying the rate at which, the date from which and the period, if any, for which such tax shall be levied. . Saving for certain provisions of the Constitution.— Nothing in this Chapter shall authorise the Council to levy any tax which the State Legislature has no power to impose in the State under the Constitution:
 Provided that any such tax which, immediately before the commencement of the Constitution, was being lawfully levied by the Council may continue to be levied until provision to the contrary is made by Parliament by law.
 THE PROPERTY TAX
-
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1920-tamil-nadu-the-tamil-nadu-district-municipalities-act-a257a27648-7f1310adfd97#Provision 79]]
 
 ## Provision 120
 
@@ -915,6 +988,10 @@ Provided that the provisions of this Section shall not apply to any advertisemen
 (e) if any addition or alteration be made to, or in the building, wall or structure upon or over which the advertisement is erected, exhibited, fixed, or retained if such addition or alteration involves the disturbance of the advertisement or any part thereof; and
 (f) if the building, wall or structure. upon or over which the advertisement is erected, exhibited, fixed or retained be demolished or destroyed.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-tamil-nadu/ef54adb392898681-d31e2065ccb6]]
+
 ## Provision 160
 
 160. Owner or person in occupation to be deemed responsible.—Where any advertisement shall be erected; exhibited; "fixed or retained upon or over any land, building, wall hoarding or structure in contravention of the provisions of Section 157 or Section 158 or after the written permission for the erection, exhibition, fixation or retention thereof for any period shall have expired or become void, the owner or person in occupation' of such land; building, wall hoarding or structure shall be deemed to be the person who has erected, exhibited, fixed or retained- such advertisement in such contravention unless he proves that such contravention was committed by a person not in his employment or under his control or was committed without his connivance. . Removal of unauthorised advertisements.— If any advertisement be erected, exhibited, fixed or retained contrary to the provisions of Section 157 or after the written permission for the erection,- exhibition, fixation or retention thereof for any period shall have expired or become void, the Commissioner may, by notice in writing, require the owner or occupier of the land, building, wall; hoarding' or structure upon or over which the same is erected, exhibited, fixed or retained to take down or remove such advertisement or may enter any building, land or property and have the advertisement removed. . Collection of tax on advertisements.— The Commissioner may farm out the collection of any tax on advertisements leviable under Section 157 for any period not exceeding one year at a time on such terms and conditions as may be provided for by by-laws made under Section_ 433.
@@ -931,6 +1008,9 @@ Provided that the rates leviable on season tickets, if any, shall be determined 
 Provided that rules relating to the decision of disputes shall not have effect in relation to a dispute to which the cantonment Authority, or the port Authority of a major port, or the administration of any railway as defined in clause (20) of article 366 of the Constitution, is a party, unless the rules are made with the concurrence of the Central Government.
 DUTY ON TRANSFERS OF PROPERTY *** *** *** Sections 164,165 and 166 repealed by(duty on transfer of property in the Municipal areas) Tamil Nadu Act 32 of 2009
 GENERAL PROVISIONS
+
+## Provision 167
+
 167. Power to exempt from taxes. - With the sanction of the Government the Council may exempt any person or class of persons wholly or in part from the payment & any tax: But nothing in this section shall be deemed to authorise the exemption of any person solely on the ground that he is a Councillor. . Power to assess in case of escape from assessment.—Notwithstanding anything to the contrary contained in this Act or the rules made there under, if for any reason any person liable to pay any of the taxes or fees leviable under this Chapter has escaped 'assessment in any half-year or year has been assessed in any half-year or year- at a rate lower than the rate at which he is assessable or in the case of property tax has not been duly assessed in any half-year consequent on the building or land concerned having escaped proper determination of its annual value, the Commissioner may at any time within six years from the date of which such person should have been assessed serve on such person a notice assessing him to the tax or fee due and demanding payment thereof within fifteen days from the date of such service; and the provisions of this Act and the rule made there under shall So far as may be apply as if the assessment was made in the half-year or year to which the tax or fee relates. . Application of Schedule II.- The rules and tables embodied in Schedule II shall be read as part of this Chapter.
 CHAPTER—V-A. TAX ON PROFESSION, TRADE, CALLING AND EMPLOYMENT 169A Definitions.— For the purposes of ' this Chapter,— (a) ―employee" means a person employed on salary and includes,—
 (i) a Government servant receiving pay from the revenue of the Central Government or any State Government;
@@ -1017,11 +1097,10 @@ Provided that-
 (b) no portion of any sum of money borrowed under clause (a) or clause
 (c) of sub-section (1) shall be applied to the payment of salaries or allowances to any Municipal Officers or servants other than those exclusively employed upon the works for the construction of which the money was borrowed. . Time for repayment of money borrowed under Section 174. –The time for the repayment of any money borrowed under Section 174 shall in no case exceed sixty years, and the time for the repayment of any money borrowed for the purpose of discharging any previous loan shall not, except with the express sanction of the Government extend beyond the unexpired portion of the period for which such previous loan was sanctioned. . Limit of borrowing powers.— Notwithstanding anything herein-before contained, the borrowing powers of the Corporation shall be limited so that the sum payable annually for interest and for the maintenance of the sinking funds hereinafter provided and for interest and repayment of any sums borrowed otherwise shall not, except with the express sanction of the Government exceed twelve and a half per cent, of the annual value of buildings and lands as determined under Chapter V. . Form and effect of debentures.— All debentures issued under this Chapter shall be in such form as the Council, with previous sanction of the Government may determine, and shall be transferable in such manner as shall be therein expressed; and the right to sue in respect of the moneys secured by any of such debentures shall vest in the holders thereof for the time being without any preference by reason of some such debentures being prior in date to others. . Payment to survivors of joint payees.— When any debenture or security issued under this Act is payable to two or more persons jointly and either or any of them dies, then Notwithstanding anything in Section 45 of the Indian Contract Act, 1872 (Central Act IX of 1872), the debenture or security shall be payable to the survivor or survivors of such persons;
 Provided that nothing in this Section shall affect any claim by the representative of a deceased person against such survivor or survivors.
+
+## Provision 179
+
 179. Receipt by joint holder for interest or dividend.-- When two or: more persons are joint holders of any debenture or security issued under this Act, any one of such persons may have an effectual receipt for any interest or dividend payable in respect of such debenture or security, unless notice-to the contrary has been given to the Corporation by any other of such persons.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 180
 
@@ -1946,6 +2025,9 @@ Provided that no such license shall be required for the use of any place for a l
 (i) a license granted under clause (a) has been obtained by misrepresentation as to an essential fact, or
 (ii) the holder of a license has, without reasonable cause, failed to comply with conditions subject to which the license has been granted or has contravened any of the provisions of this Act or the rules made there under, then, without prejudice to any other penalty to which the holder of the license may be liable under this Act. The Commissioner may after giving the holder of the license an opportunity of showing cause, revoke or suspend the license;
 (d) Subject to any rules that may be made in this behalf by the Government, the Commissioner may also vary or amend a license granted under clause (a). ( ) Every such license shall expire at the end of the year for which it is granted or at such earlier date as the Commissioner may, for special reasons, specify in the license. ( ) Applications for renewal of such licenses shall be made not less than forty-five and not more than ninety days before the commencement of the year for which the renewal is sought.
+
+## Provision 361
+
 361. Application to be made for construction, establishment or installation of Factory, Work-shop or work-place in which steam or other power is to be employed.-
 (1) Every person intending —
 (a) to construct or establish any factory, workshop or work-place in which it is proposed to employ steam power, water-power, or other mechanical power or electric power, or
@@ -2240,6 +2322,9 @@ Provided that nothing in this Section shall apply to a person who transmits with
 ## Provision 420
 
 420. Prohibition against infected person carrying on occupation.—If any person knows or has been certified by the Health Officer, a Medical Officer in the service of the Government or of the Corporation or a Medical Practitioner registered under the Tamil Nadu Medical Practitioners Registration Act, 1914 (Tamil Nadu Act IV of 1914), that he is suffering from an infectious disease he shall not engage in any occupation or carry on-any trade or business unless he can do so without risk of spreading the disease.
+
+## Provision 421
+
 421. Prohibition against diseased person entering public conveyance.--(1) No person who is suffering from any infectious disease shall enter a public conveyance without previously notifying to the owner or driver or person in charge of such conveyance that he is so suffering. ( ) No owner or driver or person in charge of a public conveyance shall be bound to convey any person suffering as aforesaid, unless and until the said person pays or tenders a sum sufficient to cover any loss and costs that may be incurred in disinfecting such conveyance. ( ) A Court convicting any person of contravening sub-section (1) may levy in addition to the penalty for the offence provided in this Act such amount as the Court deems sufficient to cover the loss and costs which the owner or driver must incur for the purpose of disinfecting the conveyance; the amount so imposed shall be awarded by the Court to the owner or driver of the said conveyance:
 Provided that in a case which is subject to appeal, such amount shall not be paid to the owner or driver before the period allowed for presenting the appeal has elapsed; or if an appeal, is presented, before the decision of the appeal. ( ) At the time of awarding compensation in any subsequent civil suit relating to the same matter, the Court shall take into account any sum which the plaintiff shall have received under this Section.
 
@@ -2256,6 +2341,9 @@ Provided that in a case which is subject to appeal, such amount shall not be pai
 ## Provision 424
 
 424. Power to order closure of places of public entertainment.— In the event of the prevalence of any infectious disease within the City, the Commissioner may, with the sanction of the Standing Committee, by notice require the owner or occupier of any building, booth, or tent used for purposes of public entertainment to close the same for such period as may be fixed by the Standing Committee.
+
+## Provision 425
+
 425. Minor suffering from infectious disease not to attend school.-- No person being a parent or having the care or charge of a minor who is or has been suffering from any infectious disease or has been exposed to infection there from shall, after a notice from the Health Officer that the minor is not to be sent to school or college, permit such minor to attend school or college without having procured from the Health Officer a certificate (which shall be granted free of charge on application) that in his opinion such minor may attend without undue risk of communicating such disease to others.
 
 ## Provision 426
@@ -2694,134 +2782,6 @@ AND COMMITTEES (See Section 32)
 THE COUNCIL . In these Rules, `Member' means a Councillor. . The Council shall meet in the Municipal office for the transaction of business at least once in every month upon such day and at such hour as it may arrange and also at other times as often as a meeting may be convened by the Mayor:
 Provided that no meeting shall be held on a public holiday.
 Explanation.— The expression "public holiday" includes Sundays and any other day declared by the Government, by notification in the Tamil Nadu Government Gazette to be a public-holiday.
-
-## Provision 34
-
-34. (a) Fees shall be levied on distraint under this Act with reference to the amount due for which the distraint is made and according to the rates specified in the following table:— Sums distraint for Fees Rs.p. Under one rupee 0-25 One rupee and over but under five rupees 0-50 Five rupees and over but under ten rupees 1-00 Ten rupees and over but under fifteen rupees 1-50 Fifteen rupees and over but under twenty rupees 2-00 Twenty rupees and over but under twenty-five rupees 2-50 Twenty-five rupees and over but under thirty rupees 3-00 Thirty rupees and over but under thirty-five rupees 3-50 Thirity-five rupees and over but under forty rupees 4-00 Forty rupees and over but under forty-five rupees 4-00 Forty-five rupees and over but under fifty rupees 5-00 Fifty rupees and over but under sixty rupees 6-00 Sixty rupees and over but under eighty rupees 7-50 Eighty rupees and over but under one hundred rupees 9-00 One hundred rupees and over 10-00
-(b) such fees shall include all expenses except -
-(i) the cost of maintaining any livestock or the expenses incidental to the detention of the distraint property; and
-(ii) the charge payable on account of peons kept in charge of the distraint property, namely, nineteen paise daily for each peon.
-35. (a) the movable property of a defaulter may be distrained wherever it may be found within the State of Tamil Nadu.
-(b) If it is necessary to distrain property outside the limits of the City, the Commissioner shall address his warrant to such public servant having local jurisdiction as the Government may by general or special order direct.
-(c) Such public servant shall execute the warrant himself or cause it to be executed by some person subordinate to himself.
-(d) Subject to the modifications set out in the following clauses, the provisions of Rules 32 to 34 (both inclusive) shall apply to the execution of the warrant and the disposal of the sale-proceeds.
-(e) For the purpose of action under Rule 30 no special order in writing of the Commissioner shall be required but if the public servant to whom the warrant is addressed charges any subordinate with the execution thereof, he shall furnish such subordinate with a special order in writing to that effect, and such subordinate shall then have authority to take action under the rule.
-(f) For the purpose of action under Rule 33 the public servant to whom the warrant is addressed may, without further orders from the Commissioner, sell or direct the sale of the property seized, and shall on completion of the sale, transmit the proceeds to the Commissioner, subject to such deduction, if any, as may be necessary to meet expenses incurred locally.
-(g) It shall be unlawful for such public servant himself or for any person subordinate to him to purchase directly or indirectly any property at any such sale. . If the tax due on account of any building or land remains unpaid in whole or in part at the end of the period specified in sub-rule (1) of Rule 29 the Commissioner may if the said tax has not remained unpaid for more than twelve months require the occupier for the time being of such building or land to pay the amount within a specified period not being less than fifteen days and if the occupier fails to comply with such requisition the Commissioner may distrain and sell any movable property found on the building or land and the provisions of the foregoing rule shall mutatis mutandis apply to all distraint and sales effected under this rule:
-Provided that no occupier shall be liable to prosecution or to a civil suit in respect of any sum recoverable from him under this rule unless he has willfully prevented distraint or a sufficient distraint. . If any tax due from any person remains unpaid in whole or in part at the end of the period specified in sub-rule (1) of Rule 29 and if such person has left India or cannot be found, the said tax or such part thereof as remains unpaid together with all sums payable in connection therewith shall be recoverable as if it were an arrear of land revenue. . (1) Every person who is prosecuted under sub-rule (2) of Rule 29 shall be liable and proof to the satisfaction of the Magistrate that he willfully omitted to pay the amount due by him to pay a fine not exceeding twice the amount which may be due by him on account of
-(a) the tax and the warrant fee. if any, and
-(b) if distraint has taken place, the distraint fee and the expenses incidental to the detention and sale, if any, of the property distrained.
-(2) Whenever any person is convicted of an offence under sub-rule (1) the Magistrate shall in addition to any fine which may be imposed recover summarily and pay over to the Corporation, the amounts, if any, due under the heads specified in clauses (1) and (b) of sub-rule (1), and may in his discretion also recover summarily and pay to the Corporation such amount, if any, as he may fix as the costs of the prosecution. . Neither the Commissioner nor any Municipal Officer or servant shall directly or indirectly purchase any property at any sale of distrained property held under the foregoing rules. . In these rules the expression "tax" includes payment due by way of composition for a tax.
-SCHEDULE III
-FINANCIAL RULES (See Section 172)
-PART I
-AUTHORISED EXPENDITURE . The purposes to which the Municipal fund may be applied include all objects expressly declared obligatory or discretionary by laws or rules and in general everything necessary for or conducive to the safety, health, convenience or education of the residents of Madurai or to the amenities of the City and everything incidental to the administration and the fund shall be applicable thereto within the City subject to these rules and such further rules or special orders as the Government may prescribe or issue; and shall be applicable thereto outside the City if the expenditure is authorised by this Act or specially sanctioned by the Government. . The objects of expenditure connected with the public safety include the following:
-(a) Lighting of the public street and the provision, purchase. exploitation and maintenance of gas, electric or other undertakings for lighting public and private streets, places and buildings;
-(b) Extinction of fires;
-(c) Control, supervision or removal of dangerous places, buildings, trades and practices;
-(d) Regulation of Traffic;
-(e) Prevention and removal of obstruction in streets or public places,
-(f) The giving of relief and the establishment and maintenance of relief works in time of famine or scarcity.
-3. The objects of expenditure connected with the public health include the following
-(a) The construction and maintenance of hospitals and dispensaries and temporary places of reception within or.without the City for the treatment of infectious diseases occurring in the City, building hospitals and dispensaries and places of reception for the sick in general; contributing towards hospitals, dispensaries or places of reception provided by the Government; contracting for the use of a hospital, or part of a hospital, dispensary, or place of reception, combining with any other local Authority or with the Government to provide a common hospital, dispensary or place of reception; sending indigent inhabitants of the City to institutions outside the City for treatment; the training of Health Officers, and Medical Practitioners, medical subordinates, Sanitary Inspectors and analysts; the training of midwives and nurses and provision of nurses for attendance on patients suffering from infectious diseases at the houses of such persons; the provisions of health visitors, midwives and dhais for attendance on maternity cases; vaccination and the training and supervision of vaccinators and the provision of lymph; the registration of births, deaths and marriages, the enumeration of the inhabitants of the City and other measures of a like nature;
-(b) The construction, establishment, maintenance, supervision and control of public markets and slaughter-houses; of shops, stalls, and plinths, of latrines; of drains and drainage works; of sewage farms and all works for the removal or disposal of sewage; of water-works, drinking fountains, tanks and wells. of wash-houses or salavaithuraikal of parks, squares and gardens; the reclamation of unhealthy localities and other sanitary measures of a like nature:
-(c) The cleansing and watering of streets and drains: scavenging; the removal of excessive or noxious vegetation; the abatement of all nuisances;
-(d) The regulation and control of offensive or dangerous trades, of unhealthy buildings or localities and of burial and burning grounds and crematoria: improvement of burial and burning grounds and crematoria and provision of sites for and the closing of burial and burning grounds; the provision of new sites for offensive and dangerous trades and of special locations for factories; the acquisition of congested areas and provision of new sites whether within or without the City to relieve congestion or to provide for the growth of population; improvement and reclamation of land, planning, surveying and control of town extensions, whether within or without the City, redistribution of sites in such extensions; and all measures of a like nature;
-(e) The acquisition, construction, maintenance, enlargement, improvement, alteration, repairs, management and letting of dwelling houses for the use of the working classes as well as the middle classes and of any building for the use or convenience of the inmates of such dwelling houses and the doing of any Act or thing necessary or expedient to facilitate any such undertaking and the acquisition of land and building for any such purpose.
-(f) The prevention of adulteration of food or food products, maintenance of laboratories for food and water analysis and maintenance of research laboratories.
-4. The objects of expenditure connected with the public convenience, amenities and education include
-(a) The construction, maintenance, diversion and improvements of streets, bridges, causeways, culverts and the like the regulation of buildings; the construction of model dwellings and the encouragement of co-operative building societies by loans, grants of land or prizes; the removal of projections and encroachments; the naming of streets: the numbering of houses; the planting and preservation of trees in public streets and places; the maintenances of public monuments;
-(b) The construction, maintenance, alteration and adornment of public halls and theaters, the acquisition and maintenance of recreation grounds, playing fields and promenades;
-(c) Subject to all provisions of law the constructions, maintenance, purchase, or exploitation of transport services, railways not included, of telephone systems, grass farms, dairies, public bakeries and other agricultural,-industrial or trading concerns of public utility, either within or without the City and whether or not in combination with other authorities or persons, and subscription to debenture loans of any such concern;
-(d) The employment of veterinary Officers, the prevention of diseases of animals, the provision of places for the treatment of sick animals and the prevention of cruelty to animals;
-(e) The provision and maintenance of zoological and horticultural gardens;
-(f) The provision and maintenance of public libraries and reading rooms, museums, art galleries, gymnasia or any other institutions connected with the diffusion of mental and physical culture.
-(g) The construction of boat-houses and wharves;
-(h) The construction and maintenance of stadia for sports and recreation, club-houses, tourist-homes, model restaurants cold storage rooms and underground safety cellars for film storage;
-(i) The provision and maintenance of public baths, bathing places, and swimming pools;
-(j) The provision of music for the people;
-(k) The provision and maintenance of colonies for Corporation establishment;
-(1) The provision and maintenance of public clocks and clock towers or of a time-gun;
-(m) The construction and maintenance of school houses and mid-day meal centers in the City;
-(n) Primary, secondary and high school education;
-(o) Technical and industrial education;
-(p) The training of teachers;
-(q) The provision of standard weights, scales and measures, and of public weighing places;
-(r) The holding of exhibitions or fairs;
-(s) The provision and maintenance of rest-houses, choultries, alms houses, poor houses, homes or settlements for beggars, workhouses, infirmaries and children's homes, pounds and other works of public utility;
-(t) The organisation and maintenance of health associations and the provisions and organisation of health propaganda work in slums and other areas;
-(u) The organisation and maintenance of maternity and child welfare centers and associations for prevention of juvenile smoking and cruelty to children and training of health visitors;
-(v) The provision and maintenance of rescue homes. 5. The objects of expenditure incidental to the administration include-
-(a) The provision and maintenance of a principal Municipal office and record room and of other offices with the cost of appurtenances and fittings and insurance.
-(b) Salaries, allowances, liveries, pensionary and provident fund contributions, gratuities and pensions, and the cost of hire of vehicles for the Commissioner and the Municipal Officers and servants, study leave allowance of professional Officers and subordinates; sending Municipal servants to any hospital or institute including Pasteur Institute, Coonoor for treatment: the purchase of provisions and other necessaries for sale to Municipal subordinates.
-Explanation.— "Salary" for the purpose of this rule shall include the privilege, if any, granted by the Corporation of receiving payments in kind in lieu of whole or a portion of the salary by purchasing articles from the Corporation at such prices as the Corporation may fix from time to time.
-(c) Stationery, printing and all office and advertising expenses including the cost of reporting the discussions of the Council;
-(d) Legal expenses;
-(e) Election expenses;
-(f) Auditor's Fees;
-(g) The provision and maintenance of Municipal workshops and factories for the manufacturing of electrically driven vehicles, lorry stations and a fleet of motor vehicles for Municipal purposes;
-(h) Municipal surveys, the preparation of maps of the City and of proposed extension;
-(i) The preparation and maintenance of a record of rights in immovable property;
-(j) The acquisition of land for all or any of the purposes of this Act.
-6. Subject to such rule as may be prescribed as regards the detailed specifications of services, works and institutions, it shall be the duty of the Standing Committee to make such provision, as it thinks fit for carrying out the requirements of the City in respect of the following matters, namely:-A. WATER-SUPPLY, DRAINAGE, SANITATION AND LIGHTING
-(i) Water-supply.— All items of work connected with the construction, establishment, maintenance, supervision and control of water works and protected water-supply except items of work relating to routine repairs and routine maintenance.
-Explanation.— In this rule the expressions "routine repairs" and "routine maintenance" means such items of work as may be specified by the Government by order from time to time.
-(ii) Drainage.— Construction of drains (open and underground) including connection of house drains with public drains and the construction of sewage farms and all works for the removal or disposal of sewage.
-(iii) Lighting.— Provision and maintenance of electric lights in all public streets. B. HEALTH PROTECTION
-(iv) Water analysis.
-(v) Prevention of adulteration of food. -
-(vi) Control, supervision or removal of dangerous places, buildings, trades and practices.
-(vii) Preventive and remedial measures connected with any epidemic diseases or with malaria.
-(viii) Opening and maintenance of burial and burning grounds. C. MEDICAL RELIEF
-(ix) Opening and maintenance of infectious diseases hospitals,
-(x) Opening and maintenance of tuberculosis clinics. D. PUBLIC AMENITIES
-(xi). Maintenance of park and zoological gardens.
-(xii) Provision and maintenance of public clocks and clock-towers or of a time-gun.
-(xiii) Construction and maintenance of poor houses, orphanages, industrial houses and special houses for diseased beggars.
-(xiv) Welfare of labour. E. REMUNERATIVE ENTERPRISES
-(xv) Establishment and maintenance of workshops.
-(xvi) Opening and maintenance of public markets and control of private markets.
-(xvii) Control of fairs and festivals. (xviii) Opening and maintenance of public landing places, halting places, bus and taxi stands and opening shelters in bus stops.
-(xix) Opening and maintenance of public slaughter-houses and control of private slaughter-houses.
-(xx) Establishment and maintenance of lorry stations.
-(xxi) Sports Stadia including swimming pools, specified as such by the Standing Committee.
-(xxii) Framing of schemes relating to fisheries. (xxiii) Establishment and maintenance of cold storage.
-COMMUNICATIONS
-(xxiv) Construction, repair and maintenance of roads classified as "main roads", construction and reconstruction and maintenance of bridges on "main roads" and construction and reconstruction of bridges on "sub- roads":
-Provided that only bus routes shall be classified as "main roads", all other roads being classified as "sub-roads".
-(xxv) Purchase and maintenance of steam and motor road rollers and the maintenance of a central Asphalt Plant G. EDUCATION
-(xxvi) Opening and maintenance of secondary schools. (xxvii) Provision of midday meals and clothing to poor children in schools. H. TOWN PLANNING (xxviii) All matters connected with town planning in the City.
-(xxix) Housing, including the clearance and improvement of slums.
-7. The Commissioner may, with the sanction of the Council, contribute towards the expenses of any public exhibition, ceremony or entertainment in the City.
-8. The Commissioner may, with the sanction of the Council, defray the cost of the preparation and presentation of addresses to persons of distinction.
-9. The Commissioner may, with the sanction of the Council and of the Government contribute to any fund of the defence of India, or to any charitable fund, or to the funds of any institution for the relief of the poor or the treatment of disease or infirmity or the reception of the diseased or infirm persons or the investigation of the causes of diseases or incur any other extraordinary charges.
-PART II
-DEPOSIT OF MONEYS RECEIVED
-10. All moneys received by the Corporation shall be lodged in the State Bank of India or with the sanction of the Government in any other bank and shall be credited to an account entitled the "Municipal Fund Account":
-Provided that any such moneys may with the sanction of the Government.
-(i) Be invested in any of the securities specified in Section 20 of the Indian Trusts Act, 1882 (Central Act II of 1882) or in any other security which may be approved by the Government: or
-(ii) Be placed on a fixed deposit in the State Bank of India or in any other bank approved by the Government.
-11. (1) All orders or cheques against the Municipal fund shall be signed by the Commissioner or any Officer or servant of the Corporation specially authorised by the Commissioner in this behalf and the bank in which the fund is lodged shall, so far as the funds to the credit of the Corporation admit, pay all orders or cheques against the fund which are so signed.
-(2) If the Council shall have given previous Authority in writing such bank may at once pay out of the Municipal fund without such order or cheque any expense which the Government have incurred on behalf of the Corporation.
-12. The payment of any sum out of the Municipal fund may be made or authorised by the Commissioner if such sum is covered by a budget-grant and a sufficient balance of such budget grant is available.
-13. The payment of any sum out of the Municipal fund may be made or authorised by the Commissioner in the absence of budget provision in the case of-
-(a) Refunds of taxes and other moneys authorised by law. rule, by law or regulation;
-(b) Repayments of moneys belonging to contractors or other persons and held in deposit and of moneys collected or credited to the Municipal fund by mistake:
-(c) costs incurred by the Commissioner in the exercise of his powers under Section 15;
-(d) Sums payable under Section 45(1) (c) and Section 185 (2);
-(e) Sums payable under a decree or order of a civil Court passed against the Corporation or under a compromise of any suit or legal proceedings or claim;
-(f) any sum which the Commissioner is required by law rule, by-law or regulation to pay by way of compensation or expenses.
-(g) The salary payable to a special health Officer appointed under Section 109; and
-(h) Expenses incurred by the Commissioner under sub-section (3) of Section 416 and expenses lawfully incurred in anticipation of recoupment from a person liable under any provision of law:
-Provided that the Commissioner shall forthwith communicate the circumstances to the Standing Committee which, shall take any action that may in the circumstances be necessary or expedient to cover any expenditure not covered by a budget-grant.
-PART III
-AUDIT, SURCHARGE AND DISALLOWANCE . The Auditors appointed under Section 171 shall maintain and keep a continuous audit of the Municipal accounts.
-15. (1) The Commissioner shall submit all accounts to the Auditors as required by them.
-(2) The Commissioner shall make' ready the annual accounts and -registers and produce them before the Auditors for scrutiny not later than the first day of July in the year succeeding that to which such accounts and registers relate.
-16. The Auditors may-
-(a) By summons in writing require the production of any document; the perusal or examination of which they believe necessary for the elucidation of the accounts:
-(b) by summons in writing require any person having the custody or control of any such document or accountable for it to appear in person before them; and
-(c) require any person so appearing to make and sign a declaration with respect to such document or to answer any question or to prepare and furnish any Statement relating thereto.
 
 ## Provision 17
 

@@ -79,10 +79,6 @@ Explanation.- For the purposes of this section, the total amount of compensation
 (2) If any person to whom any such land is allotted by the State Government fails to pay to the State Government any sum which he is liable to pay under the terms and conditions subjects to which such land is allotted to him or if any person who continues or permitted to continue to remain in occupation or possession of such land fails to pay any amount of compensation which the State Government determines as the amount payable by him for such occupation or possession, such sum or amount due whether before or after the coming into force of the Bombay Land Requisition (Amendment) Act, 1950 shall, without prejudice to any other mode of recovery, be recovered from him or any person for the time being in occupation of the land as an arrear of land revenue.
 (3) The allotment of any land to any person, or the continuance of any person or the permission to any person to continue to remain in occupation of possession of any land, referred to in sub-section (1) shall be deemed to be a license in favour of such person for the use and occupation of the said land.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 9
 
 9. Release from requisition.—(1) the State Government may, at any time release from requisition any land requisitioned or continued to be subject to requisition under this Act.

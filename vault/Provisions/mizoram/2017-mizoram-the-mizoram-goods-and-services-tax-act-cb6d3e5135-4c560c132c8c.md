@@ -211,16 +211,6 @@ Explanation.- For the purposes of this Act, each of the territories specified in
 CHAPTER II
 ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92A]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 3]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 7
 
 7. (1) For the purposes of this Act, the expression Scope of supply. “supply” includes––
@@ -767,10 +757,6 @@ Explanation.—For the purposes of this section,–
 Provided that where any claim of refund arises from an order passed by an adjudicating authority or Appellate Authority or Appellate Tribunal or court which has attained finality and the same is not refunded within sixty days from the date of receipt of application filed consequent to such order, interest at such rate not exceeding nine per cent. as may be notified by the Government on the recommendations of the Council shall be payable in respect of such refund from the date immediately after the expiry of sixty days from the date of receipt of application till the date of refund.
 Explanation.––For the purposes of this section, where any order of refund is made by an Appellate Authority, Appellate Tribunal or any court against an order of the proper officer under sub-section (5) of section 54, the order passed by the Appellate Authority, Appellate Tribunal or by the court shall be deemed to be an order passed under the said sub-section (5).
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 57
 
 57. The Government shall constitute a Fund, to be Consumer Welfare Fund. called the Consumer Welfare Fund and there shall be credited to the Fund,––
@@ -970,11 +956,6 @@ Provided further that if no such intimation is given within one month from the d
 (b) if the business carried on by the person is discontinued, whether before or after his death, his legal representative shall be liable to pay, out of the estate of the deceased, to the extent to which the estate is capable of meeting the charge, the tax, interest or penalty due from such person under this Act, whether such tax, interest or penalty has been determined before his death but has remained unpaid or is determined after his death. 31 of 2016 (2) Save as otherwise provided in the Insolvency and Bankruptcy Code, 2016, where a taxable person, liable to pay tax, interest or penalty under this Act, is a Hindu Undivided Family or an association of persons and the property of the Hindu Undivided Family or the association of persons is partitioned amongst the various members or groups of members, then, each member or group of members shall, jointly and severally, be liable to pay the tax, interest or penalty due from the taxable person under this Act upto the time of the partition whether such tax, penalty or interest has been determined before partition but has remained unpaid or is determined after the partition. 31 of 2016 (3) Save as otherwise provided in the Insolvency and Bankruptcy Code, 2016, where a taxable person, liable to pay tax, interest or penalty under this Act, is a firm, and the firm is dissolved, then, every person who was a partner shall, jointly and severally, be liable to pay the tax, interest or penalty due from the firm under this Act upto the time of dissolution whether such tax, interest or penalty has been determined before the dissolution, but has remained unpaid or is determined after dissolution. 31 of 2016 (4) Save as otherwise provided in the Insolvency and Bankruptcy Code, 2016, where a taxable person liable to pay tax, interest or penalty under this Act,––
 (a) is the guardian of a ward on whose behalf the business is carried on by the guardian; or
 (b) is a trustee who carries on the business under a trust for a beneficiary, then, if the guardianship or trust is terminated, the ward or the beneficiary shall be liable to pay the tax, interest or penalty due from the taxable person upto the time of the termination of the guardianship or trust, whether such tax, interest or penalty has been determined before the termination of guardianship or trust but has remained unpaid or is determined thereafter.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 94
 
@@ -1535,14 +1516,6 @@ WITHOUT CONSIDERATION
 1. Permanent transfer or disposal of business assets where input tax credit has been availed on such assets.
 2. Supply of goods or services or both between related persons or between distinct persons as specified in section 25, when made in the course or furtherance of business:
 Provided that gifts not exceeding fifty thousand rupees in value in a financial year by an employer to an employee shall not be treated as supply of goods or services or both.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 6
 

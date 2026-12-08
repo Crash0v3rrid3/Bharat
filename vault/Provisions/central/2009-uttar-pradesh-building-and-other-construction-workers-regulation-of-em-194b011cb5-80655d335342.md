@@ -51,6 +51,9 @@ Provided that where the appointment of the successor of any such member has not 
 
 12. Resignation.—(1) A member of the State Advisory Committee not being Ex-officio Member, may resign his office by a letter in writing addressedadd to the State Government through its Secretary in the Department of Labour with prior information to the Chairperson of such Committee.
 (2) The seat of such a member shall fall vacant from the date on Which his resignation is accepted by the State Government, or on the expiry of thindays from the date of receipt of the letter of resignation by the State Govern ment whichever is earlier.
+
+## Provision 13
+
 13. Cessation of membership.--If any member of the State Advisory Committee, not being an Ex-officio Member, fails to attend three consecutive meetings of such Committee, without obtaining the leave of the chairperson of such committee for such absence, he shall cease to be a member of such committee:
 Provided that the State Government may, if it is satisfied that such member was prevented by sufficient cause from attending three consecutive meetings, direct that such cessation shall not take place and on such direction being made, such member shall continue to be a member of such committee.
 
@@ -70,6 +73,9 @@ Provided that no such member shall be removed unless a reasonable opportunity is
 ## Provision 16
 
 16. Manner of filling vacancies.—When a vacancy occurs or is likely to occur in the membership of the Committee, the State Government shall take steps to fill up the vacancy by making an appointment from amongst the category of persons to which the person vacating membership belonged and the person so appointed shall hold office for the remainder of the term of office of the member in whose place he is appointed.
+
+## Provision 17
+
 17. Staff of State Advisory Conimittee.--(1)(i) The State Governmcnt may appoint one of its officers not below the rank of Deputy Secretary to the State Government as Secretary to the State Advisory Committee and appoint such other staff, as it may think necessary to enable the committee to carry out its functions.
 (ii) The salaries and allowances payable to these staff and other conditions of service of such staff shall be such as may be determined by the State Government from time to time.
 (2) The Secretary of the State Advisory Committee—
@@ -188,6 +194,9 @@ Provided that no substitution shall be made which results in a building worker w
 (2) Where a building worker employed in building or other construction work has worked on a rest day and has been given a substituted rest day on any one of the five days before or after the rest day, as provided in Rule 38 and sub-rule (i) of this rule, such rest day shall, for the purpose of calculating the weekly hours of work, be included in the week in which such substituted rest day occurs.
 (3) A building worker employed in building or other construction work shall be granted wages for a rest day, calculated at the rate applicable to the day preceding such rest day and in case he has worked on a rest day and has been given a substituted rest day he shall be paid wages for such rest day on which he worked, at the overtime rate and wages for such substituted rest day at the rate applicable to the day preceding such substituted rest day.
 Explanation 1.—For the purpose of this rule "preceding day" means the last day preceding a rest day or a substituted rest day, as the case may be, on which a building worker had worked and where such substituted rest day falls on a day immediately after such a rest day, such “pircedinx day” means the last day preceding such rest day on which such building worker and worked. Expianation 11. --For the purposes of this rule, “week” seall mean a period of seven days beginning at midnight on a Saturday night.
+
+## Provision 41
+
 41. Night shifts.-Where a building worker employed Ln building or other construction work works on a shift which extends beyond midnight--
 (a) a rest day for the purposes of Rule 33 and Rule 35 shall mean a period of twenty-four consecutive hours beginning from the time when such shift ends;
 (b) the hours after midnight during which such building worker has worked shall be counted towards theprevious day; and
@@ -293,6 +302,9 @@ Provided that inside walls of the kitchen of such canteen shall be lime-washed o
 (v) the interest on the amounts spent for providing and maintaining furniture and other equipment for such canteen.
 CHAPTER VII CONSTRUCTION SAFETY AND HEALTH (Section 40)
 SCAFFOLD Sect ion 40(2)(a)
+
+## Provision 60
+
 60. Scaffold construction.---The employer shall ensure at a construction site of a building or other construction work that
 (a) every scaffold and its component shall be of good construction made of sound materials and free from defects and is safe for the purposes for which it is intended for use;
 (b) in case bamboo is used for scaffolding, such bamboo is of suitable quality, good condition, free from protruding knots and stripped off to avoid any injury to building workers during handling such bamboo:
@@ -301,6 +313,9 @@ SCAFFOLD Sect ion 40(2)(a)
 ## Provision 61
 
 61. Supervision by a responsible person.—The employer shall ensure at a construction site of a building or other construction work that no scaffold is erected, added, altered or dismantled except under the supervision of a responsible person for such erection, addition, alteration or dismantling.
+
+## Provision 62
+
 62. Maintenance of scaffolds.-The employer shall ensure at a construction site of a building or other construction work that:
 (1) the scaffold used in building or other construction work is maintained in good repairs and the measures are taken against its accidental displacement or any other hazard;
 (2) no scaffold or part thereof is partly dismantled and allowed to remain in such a condition unless:—
@@ -405,6 +420,9 @@ SCAFFOLD Sect ion 40(2)(a)
 (b) all suspended scaffolds counter balanced by counter weights are of types, approved by the Chief Inspector before being taken into use for building or other construction work;
 (c) the working platform of a suspended scaffold is securely fastened to the building or structure as to be safe and to prevent such platform from swing;
 (d) The safe working load which a suspended scaffold can carry, is displayed where such scaffold is being used.
+
+## Provision 78
+
 78. Safety devices for suspended scaffold.--The employer shall ensure at a construction site of a building or other construction work that every suspended scaffold, raised or lowered by the winches or climbers, is prelsided at each of its suspension point with a safety rope with automatic safety,:vice mounted on each of such rope so that such safety rope with such automatic safety device supports the platform of such scaffold in the event of failure of a primary suspension wire ropes, winches, climbers or any part of the mechanism used for raising or lowering such suspended scaffold:
 Provided that this rule shall not apply:—
 (a) where the platform of such scaffold is supported at two independent suspension wire rope at or near each end of such platform so that in the event of failure of one of such suspension wire rope, the other wire rope is capable of sustaining the weights of such platform and its load and prevent it from tilting; or
@@ -433,10 +451,19 @@ LADDERS Section 40(2)(a)
 (b) have rungs made of straight-grained wood free from defects and mortised or securely notched into the upright; and
 (c) have reinforcing metal ties, if the tenons of such ladders are not secured by wedges.
 CATCH PLATFORM AND HOARDINGS CHUTES
+
+## Provision 82
+
 82. Catch platforms.--The employer shall ensure at a construction site of a building or other construction work that-
 (a) catch platform is not used for storage of material or as a working platform and is at least two metres wide and is inclined so that the position of outer edge of such platform is 1.50 metres higher than the inner edge;
 (b) the open end of catch platform is properly fenced to the height not less than one meter.
+
+## Provision 83
+
 83. Hoardings.-The employer shall ensure at a construction site of a building or other construction work that hoardings are constructed when the Chief Inspector considers it necessary for protection of building workers and directs such employer to construct such hoardings.
+
+## Provision 84
+
 84. Construction and use of chutes.-The employer shall ensure at a construction site of a building or other construction work that- -
 (a) wooden or metal chutes which are at an angle of more than forty-five degrees to the horizontal and used for the removal of materials are closed on all sides except at their openings used for receiving or discharging of materials or articles;
 (b) all openings of chutes except their top openings are closed when not in use;
@@ -451,6 +478,9 @@ DEMOLITION Section 40(2)(b)
 
 85. Preparations before demolition.-The employer shall ensure at a construction site of a building or other construction work that— ( ) all glass or similar material or article in exterior openings arc removed before cornmencing any demolition work; ( ) all demolition operation shall be performed in presence of a responsible supervisor; ( ) all water, steam, electric, gas and other similar supply lines are put-off and suitably capped and the concerned department of-appropriate Government or local authority is informed and wherever permission is required will be obtained from the such authority before commencement of such demolition work; wherever it is necessary to maintain water, gas, electric line or power during such demolition work such line shall be protected with substantial covering to afford safety to the building workers and the general public so as to protect it from damage;
 (4) demolition work shall not be carried outunless remedial measures like sheet piling, shoring, bracing or similar other means so as to ensure safety and stability of unsafe adjacent structure from collapsing are taken.
+
+## Provision 86
+
 86. Protection of adjacent structures.-- The employer responsible for a demolition work at a construction site of a building or other construction work shall, during demolition process of such demolition work, examine the wall structures adjacent to the structure to be demolished to determine the thickness, method or support to such adjacent structures and in case, such employer has reason to believe that any of such adjacent structure is unsafe or may become unsafe during such demolition process, he shall not perform demolition activity affecting such unsafe adjacent structure unless and until remedial measures like sheet piling, shoring, bracing, or similar other means so as to ensure safety and stability to such unsafe adjacent structure from collapsing are taken.
 
 ## Provision 87
@@ -461,6 +491,9 @@ DEMOLITION Section 40(2)(b)
 (c) no wall, chimney or other structure or part of a structure is left unguarded in such a condition that it may fall, collapse or weaken due to wind pressure or vibration;
 (d) in the case of demolition of exterior walls by hand, safe footing isprovided for the building workers employed for such demolition, in the form of sound. flooring or scaffolds;
 (e) walls or partitions which are to be demolished by hand are not left standing more than one storey high above the uppermost floor on which persons are working.
+
+## Provision 88
+
 88. Demolition of structural steel.--The employer shall ensure at a Construction site of a building or other constructiGn work that--
 (a) all steel structure are demolished column by column and tier by tier and every structure member which is being demolished in not under any stress and such structural member is suitably lashed to prevunt it from any uncontrolied swinging or dropping or falling;
 (b) large structural members are not thrown or dropped from the building but are carefully lowered by adopting suitable safe method;
@@ -1019,6 +1052,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 144. Lifting and carrying of excessive weights Section 40.—The employer shall ensure at a construction site of a building or other construction work that—
 (a) No building and other construction worker shall be permitted to lift by hand, carries overhead, over his back of shoulders an material, article, tool or appliances exceeding the maximum limits in weight set out in the following table to these rules: Person Maximum weight of material, article, tool or appliance Adult — man 55 kg. Adult — woman 30 kg. Adolescent -- male 30 kg. Adolescent — female 20 kg. Unless aided by any other building worker or a mechanical device.
 (b) No building worker aided by other building workers, lift by hand or carry overhead or over their back or shoulders, any material, article, tool or appliance exceeding in weight the sum .mum limits set out for each building worker total of maximum limits set out each building worker separately under clause (a), unless aided by a mechanical device Work on Adjacent to Water Section 40-2(m)
+
+## Provision 145
+
 145. Transport by water.-The employer shall ensure at a construction site of a building or other constTuction work that-
 (a) When any building worker has to proceed to or from any working place by water for purposes of carrying on a building or other construction work, proper measures are taken to provied for his safe transportation and vessels used for such purpose are used in charge of responsible person and are properly equipped for safe navigation and maintained in good condition.
 (b) Maximum number of persons which can be safely carried in a vessel as certified tinder the relevant law in force is marked plainly and conspicuously on such vessel and such number is not exceeded during use of such vessel for carrying persons
@@ -1030,6 +1066,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 (iv) that the number of life buoys on deck of such vessel is at least equal to the number of crew members of such vessel and is not less than two;
 (v) that all life buoys on deck of such vessel are kept in good state of maintenance and also sop laced that if vessels sinks then they remain to float and one of such buys (sic buoys) is within the immediate reach of the steersman of such vessel; and
 (vi) that the position of the steersman of the vessel is such that he has a reasonably free view of all sides.
+
+## Provision 146
+
 146. Prevention from drowning Section 40-2(m).--The employer shall ensure at a construction site of building or other construction work that where, on or adjacent to the work place of any construction site to which these rules apply, there is water into which a building worker employed for work on such site is, in the course of his employment, may fall and has the risk of drowning, suitable rescue equipment is provided and kept in an efficient state for ready use and measures are taken to arrange for the prompt rescue of such building worker from the danger of drowning and where there is a special risk of such fall from the edge of adjacent land or from a structure adjacent to or above the water or from floating stage on such water, secure fencing is provided near the edge of such land, structure or floating stage, as the case may be, prevent such fall, and such fencing may be removed or allowed to remain unerected for the time and to the extent necessary for the access of building workers to such work or the movement of material for such work. Electrical Safety Section 40-2(n)
 
 ## Provision 147
@@ -1097,11 +1136,17 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 ## Provision 157
 
 157. Protection of operator.—The employer shall ensure at a construction site of a building or other construction work that an operator of every pile-driving equipment is protected from falling objects, steam, cinders o-r water by substantially covering or otherwise or by other means.
+
+## Provision 158
+
 158. Instruction to and supervision of building workers working on a pile driving equipment.--The employer shall ensure at a construction site of a building or other construction work that every building worker working on a pile-driving equipment is given instructions regarding safe work procedure to be followed in piling operation and is supervised by a responsible person throughout such work.
 
 ## Provision 159
 
 159. Entry of unauthorized person.—The employer shall ensure at a construction site of a building or other construction work that all piling areas where pile-driving equipment is in use are effectively cordoned off to prevent entry of unauthorized persons.
+
+## Provision 160
+
 160. Inspection and maintenance of pile-driving equipment.--The employers ensure at a construction site of a building or other construction work that:
 (a) pile-driving equipment is not taken into use until it has been inspected by a responsible person and found to be safe for such use;
 (b) pile-driving equipment is in use and is inspected by a respon-sible person for such inspection at suitable intervals to ensure safety to the building worker working on such equipment;
@@ -1210,6 +1255,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 (c) a person responsible for a concreting work regularly inspects the formwork, shores, braces, reshores and other supports during the placing of concrete.
 (d) any unsafe condition which is discovered during the inspections mentioned under clause (b) and (c) is remedied immediately;
 (e) a person responsible for a concreting work keeps all records of inspections referred to in clause (a) and clause (b) at the work place relating to such inspection and produces them for inspection upon the demand of an Inspector having jurisdiction.
+
+## Provision 173
+
 173. Beams, floor and roofs.--The employer shall ensure at a construction site of a building or other construction work that horizontal and diagonal bracing are provided in both longitudinal and transverse directions as may be necessary to provide structural stability to formwork used in concreting work and shores used in such concreting work are properly seated top and bottom and are secured in their places
 (a) where shores used in concreting work rest upon the ground,/ base plates are provided for keeping such shores firm and in level;
 (b) where the floor to ceiling height of a concreting work exceeds nine metres or where the formwork deck used in such concreting work is supported by shores constructed in two or more tiers, or where the dead, live and impact loads on the formwork used in such concreting work exceed seven hundred kilogram per square meter, the structure of such formwork is designed by a professional engineer in the relevant field and the specifications and drawings of such formwork are kept at such construction site and produced on demand before the Inspector having jurisdiction;
@@ -1227,8 +1275,14 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 175. Reshoring.-The employer shall ensure at a construction site of a building or other construction work that—
 (a) reshoring used in concreting work is provided to a slab or beam for its safe support after its stripping or where such slab or beam is subjected to superimposed loads due to construction above such slab or beam;
 (b) the provisions applicable to shoring in a concreting work under this chapter shall also be applicable to reshoring in such work; Excavation and Tunneling Works Section 40-2(q)
+
+## Provision 176
+
 176. Notification of excavation and tunneling work.-(a) The employers shall be intimated prior to the thirty days before commencement of excavation or tunneling work in writing the detailed lay-out plans, procedure of cons-truction and schedule of tunneling and excavation work to the Chief Inspector and Inspector of concerned region.
 (b) In case, compressed air is used for excavation or tunneling work the technical details and drawings of all man locks and medical locks with name and address of all medical officers as appointed for such excavation or tunneling work shall be sent to the Chief Inspector and Inspector of concerned region.
+
+## Provision 177
+
 177. Appointment of Project Engineer.-(1) Every employer undertaking any excavation or tunneling work shall appoint a project engineer for safe operation of such projects of such excavation or tunneling work for which such engineer is appointed.
 (2) Such project engineer shall exercise overall control of the operations and the activities at such project and be responsible for carrying out the activities safely.
 
@@ -1289,6 +1343,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 ## Provision 187
 
 187. Machine Position for Tunneling or Excavation Work.—The employer shall ensure at a construction site of a building or other construction work that any machinery used in excavation and tunneling work shall be positioned and operated in such a way that such machinery does not endanger the operator of such machinery or any other persons in the vicinity.
+
+## Provision 188
+
 188. Breathing Apparatus.-The employer shall ensure at a construction site of a building or other construction work that building worker, while working in compressed air environment, a suitable breathing apparatus is provided for his use at excavation or tunneling work and such apparatus is kept maintained in good working order at all times.
 
 ## Provision 189
@@ -1302,6 +1359,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 ## Provision 190
 
 190. Pneumatic tools.—The employer shall ensure at a construction site of a building or other construction work that supply lines to pneumatic tools used within a tunnel are fitted with water trap or safety chain or safety wire, as the case may be.
+
+## Provision 191
+
 191. Safety of shafts in tunnel or excavation.--The employer shall ensure at a construction site of a building or other construction work that:
 (a) surroundings of a shaft used in excavation or tunnel work are protected from being washed away by construction of sufficient height;
 (b) where a building worker is required to enter a shaft at an excavation or tunneling work, safe means of access is provided for such entry;
@@ -1434,8 +1494,17 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 (b) such responsible person keeps the record of each test referred to in clause (a) and such record is produced for inspection to the Inspector having jurisdiction on demand;
 (c) the bulkhead or diaphragm referred to in clause (a) are made of sound material of adequate strength and are able to withstand the maximum pressure on which they are subjected to at any time of their use;
 (d) a bulkhead anchorage and air lock is tested at its workplace at an excavation or tunnelling work immediately after their installation at such place.
+
+## Provision 212
+
 212. Diaphragms.--The employer shall ensure at a construction site of a building or other construction work that all diaphragms which are in the form of horizontal decks across a shaft used at excavation or tunnelling work are securely anchored.
+
+## Provision 213
+
 213. Live wire sets.-- The employer shall ensure at a construction site of a building or other construction work that there is no exposed live wire in working areas at an excavation or tunnelling work which are accessible to building workers other than those authorized to work on such live times.
+
+## Provision 214
+
 214. Welding sets.-The employer shall ensure at a construction site of a building or other construction work that all welding sets used in tunnel are of adequate capacity and of suitable type approved by Chief Inspector.
 
 ## Provision 215
@@ -1443,6 +1512,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 215. Medical lock.-The employer shall ensure at a construction site of a building or other construction work that:—
 (a) A suitably constructed medical lock is maintained at tunnelling work where building workers are employed in a working chamber at a pressure exceeding one bar;
 (b) Where more than one hundred building workers are employed in a compressed air working environment exceeding one bar at tunnelling work, one medical lock is provided for every one hundred building workers or part thereof and such medical lock is situated as near as possible to the main lock used at such tunnelling work.
+
+## Provision 216
+
 216. Health and safety policy Setion 40-2(r).---(1) (a) Every establishment employing fifty or more building workers shall prepare a written statement of policy in respect of safety and health of building workers employed therein and submit such policy in triplicate to the Chief Inspector for his satisfaction.
 (b) The policy referred to in clause (a) shall contain the following, namely-
 (i) the intentions and commitments of the establishment regarding health, safety and environmental protection of building and other construction workers;
@@ -1497,6 +1569,9 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 (d) the record of the medical examination referred to in sub- clause
 (i) or sub-clause (ii) of clause (a) of every building worker employed by him is maintained in a register in Form-22 annexed to these rules and such register shall be made available to the Inspector having jurisdiction, on demand;
 (e) in case a construction medical officer examining a building worker under sub-clause (i) or sub-clause (ii) of clause (a) is of the opinion that such building worker so examined is required to be taken away from the building or other construction work at which he is employed for health protection, such medical officer shall inform the employer of such building worker accordingly and such employer shall inform such opinion to the Board where such worker is registered as a beneficiary.
+
+## Provision 222
+
 222. Duties of construction medical officers.-(1) The medical exami-nation referred to in sub-clause (i) or sub-clause (ii) of clause (a) of Rule 221 shall be carried out by a construction medical officer.
 (2) The duties and responsibilities of such construction medical officer shall be as given below, namely:—
 (a) medial examination of building workers;
@@ -1642,7 +1717,13 @@ Provided that a building worker may be raised, lowered or carried by a power-dri
 ## Provision 241
 
 241. Numbering and marking of floors.—The employer shall ensure that each floor or level of a building or other construction work is appropriately numbered or marked at the landing of such floor or level.
+
+## Provision 242
+
 242. Use of safety helmets and shoes.----The employer shall ensure that all persons who are performing any work or services at a building or other construction work, wear safety shoes and helmets conforming to the national standards.
+
+## Provision 243
+
 243. Dangerous and harmful environment.--An employer shall ensure at a construction site of a building or other construction work that
 (a) When an internal combustion engine exhausts into a confined space or excavation or tunnel or any other workplace where neither natural ventilation nor artificial ventilation system is adequate to keep the carbon monoxide content of atmosphere below fifty parts per million, adequate and suitable measures are taken at such workplace in order to avoid exposure of building workers to health hazards;
 (b) No building worker is allowed to enter any confined space or tank or trench or excavation wherein there is given off any duct, fumes or other impurities of such nature and to such extent as is likely to be injurious or dangerous to the building worker or in which explosives, poisonous, noxious or gaseous material or other harmful articles have been carried or stored or in which dry ice has been used as a refrigerant, or which has been fumigated or in which there is a possibility of oxygen deficiency, unless all practical steps have been taken to remove such dust, fumes, or other impurities and dangers which may be present and to prevent any further ingress thereof, and such workplace or tank or trench or excavation is certified in writing by a competent person to be safe and free from dust, fumes, gas etc. for the entry of such building and other construction workers.
@@ -1794,7 +1875,13 @@ NOTIFICATION English translation of Shram Anubhag-2, Noti. No. 1411 /XXXVI-2-200
 (b) Each of the members of the Board, nominated by the State Govern-ment under clauses (f) and (g) of sub-rule (1) shall hold office as such for a term of three years with effect from the date of appointment as notified in the Official Gazette:
 Provided that where the appointment of the successor of any member has not been notified in the Gazette on or before the expiry of the period of his office, notwithstanding the expiry of the term of his office, such member shall continue to hold such office until the appointment of his successor is notified in the Official Gazette:
 Provided further that in no case the members shall continue in office beyond a period of four years from the date of their appointment.
+
+## Provision 258
+
 258. Resignation.--- A member of the Board, not being an ex-officio member or a member representing the State Government, may resign his office by a letter in writing addressed to the State Government and on such resignation being accepted by the Stare Government, his office shall fall vacant on the date on which such resignation is accepted.
+
+## Provision 259
+
 259. Cessation of membership.--- If any member of the Board, not being an ex-officio member or a member representing the State Government, fails to attend three consecutive meetings of the Board, without obtaining the leave of the Chairperson for such absence, he shall cease to be a member of the Board:
 Provided that the State Government may, if it is satisfied that such member was prevented by sufficient cause from attending three consecutive meetings of the Board, direct that such cessation shall not take place and on such direction being made, such member shall continue to be member of the Board.
 
@@ -1805,12 +1892,27 @@ Provided that the State Government may, if it is satisfied that such member was 
 (ii) if he is an undischarged insolvent; or
 (iii) if he has been or is convicted of an offence, which in the opinion of the State Government, involves moral turpitude.
 (2) Where a question arises as to whether a disqualification has been incurred under sub-rule (1), the State Government shall decide such question, whose decision, thereon, shall be final.
+
+## Provision 261
+
 261. Removal from Membership.--- The State Government may remove from office any member of the Board, if in its opinion such a member has acted contrary to the provisions of these rules or has incurred any of disqualification in Rule 6 ceased to represent the interest, which he purports to represent on the Board:
 Provided that no such member shall be removed unless a reasonable opportunity is given to him of making any representation against the proposed action.
+
+## Provision 262
+
 262. Manner of Filling Vacancy.--- A member nominated to fill a casual vacancy shall hold office for the remaining period of the term of office of the member in whose place he is nominated.
+
+## Provision 263
+
 263. Officers of the Board. ---(1) The Secretary of the Board shall be the Chief Executive Officer of the Board. ( ) The Secretary shall with the approval of the Chairperson issue notice to convene a meeting of the Board and shall keep the records of the minutes of such meetings and shall take necessary steps for carrying out the decisions of the Board. ( ) The Board may with the prior concurrence of the State Government appoint an officer of the Government not below the rank of a Deputy Labour Commissioner as Secretary of the Board. ( ) The Board may with the prior concurrence of the State Government appoint such other officers and employees as its staff to assist the Board in the efficient discharge of the functions of the Board under the Act.
+
+## Provision 264
+
 264. Meetings of the Board.-(1) The Board shall meet at least once in three months at such places and at such times as may be decided by the Chairperson or as and when any matter is referred to it by the State Govern -ment for advice.
 (2) The Chairperson of such Board shall preside over every meeting of the Board in which he is present and in his absence he may nominate a member of the Board to preside over such a meeting in his place and in the absence of such nomination by the Chairperson, the member of such Board present in such meeting may choose from among themselves a member to preside over such a meeting.
+
+## Provision 265
+
 265. Notice of meeting and list of business.-(1) Ordinarily fifteen days' notice shall be given to the members of a proposed meeting.
 Provided that when the Chairperson calls a meeting for considering any matter which in his opinion is urgent, notice of not less than three days shall be deemed sufficient.
 (2) No business, which is not on the list of business for a meeting, shall be considered at that meeting without the permission of the Chairperson.
@@ -2148,8 +2250,4 @@ PAGE III Date of birth: Completed age: Date of retirement: Marital Status: (Marr
 4. Date of payment of first subscription amount and name of Bank
 5. Default if any and reasons thereof:
 6. Date of payment of last subscription amount, date and name of Bank
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-building-and-other-construction-workers-regulation-of-employment-a-2752dd29a9-a9d4dfc05117#Provision 7]]
 

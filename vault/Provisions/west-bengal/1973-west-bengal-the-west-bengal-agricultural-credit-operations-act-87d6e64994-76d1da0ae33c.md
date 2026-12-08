@@ -56,8 +56,3 @@ Explanation.—In this sub-section the word "person" shall not include the State
 (b) the time within which and the manner in which the copy of the declaration referred to in sub-section (2) of section 6 shall be forwarded to the Registering Officer;
 (c) any other matter which may be or is required to be prescribed. 127
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-- [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818]]
-

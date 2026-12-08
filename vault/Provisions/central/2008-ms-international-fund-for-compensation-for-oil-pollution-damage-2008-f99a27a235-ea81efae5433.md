@@ -11,6 +11,32 @@ Original: [[Statutes/central/2008-ms-international-fund-for-compensation-for-oil
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement and application.- (1) These rules may be called the Merchant Shipping (International Fund for Compensation for Oil Pollution Damage) Rules, 2008.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+(3) They shall apply to –
+(a) The pollution damage caused by any Indian ship or a foreign ship within the territorial waters of India or any marine areas adjacent thereto over which India has, or may hereafter have, exclusive jurisdiction in regard to control of marine pollution under the Territorial Waters, Continental Shelf, Exclusive Economic Zone and other Maritime Zones Act, 1976, or any other law for the time being in force; and
+(b) The costs of preventive measures taken to prevent or minimize pollution damage.
+
+## Provision 2
+
+2. Definitions.- (1) In these rules, unless the context otherwise requires;-
+(a) “Act” means the Merchant Shipping Act, 1958 (44 of 1958);
+(b) “Assembly” means the Assembly of all the Contracting States to the Fund Convention;
+(c) “Director” means the Chief Administrative Officer of the Fund;
+(d):Section” means section of the Act;
+(e) “Ship’s tonnage” means the gross tonnage which is calculated in accordance with the Merchant Shipping (tonnage measurement of Ships) Rules, 1987;
+(f) “Unit of Account” means the Special Drawing Right as defined by the International Monetary Fund in respect of India which shall be converted into rupees on the basis of the value in rupees of the Special Drawing Right as determined by the Reserve Bank of India on the date of decision of the Assembly of the Fund as to the first date of payment of compensation.
+(2) The words and expressions used in these rules and not defined but defined in Chapter XB and XC of the Act shall have the meanings respectively assigned to them in the Act.
+
+## Provision 3
+
+3. Administration of Fund.- (1) Any claims against the Fund shall be settled and distributed in accordance with the decision and approval of the Assembly.
+(2) The Director, being the Chief Administrator Officer of the Fund, shall collect the contributions made to the Fund and deal with the settlement of claims in accordance with the internal regulations approved by the Assembly and where any dispute arises, he shall be the legal representative of Fund.
+PART-II
+PAYMENT OF COMPENSATION
+
 ## Provision 4
 
 4. Liability of the Fund.- (1) Subject to the provisions of sub-rules (2) and (3) and rule 5, the Fund is liable to pay compensation to a person suffering pollution damage where –
@@ -26,6 +52,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) Where the Fund proves that the pollution damage has resulted wholly or partially from an act or omission done with the intent to cause damage by the person who suffered the pollution damage or from the negligence of such person, the Fund may be exonerated wholly or partially from its obligation to pay compensation:
 Provided that the Fund shall not be exonerated only to the extent the ship owner may be exonerated under section 352I;
 Provided further that the Fund shall not be exonerated in respect of preventive measures taken to prevent or minimize pollution damage.
+
+## Provision 5
+
 5. Limitation of Liability of Fund.- (1) Subject to the provisions of sub-rules (2) and (3), the aggregate amount of compensation payable by the Fund under rule 4 shall, in respect of any one incident, be so limited that the sum of the amount of compensation paid by the Fund under these rules and the amount of compensation actually paid under section 352I shall not exceed 135 million units of account:
 Provided that in the case of such incident occurring on or after the 1st November, 2003, the total sum of the amount of compensation payable shall not exceed 203 millions units of account.
 (2) Subject to the provisions of sub-rule(3), the aggregate amount of compensation payable by the Fund under these rules for pollution damage resulting from a natural phenomenon of an exceptional, inevitable and irresistible character referred to in clause (e) of sub-rule (1) of rule 4 shall not exceed 135 million units of accounts.
@@ -33,6 +62,9 @@ Provided that in the case of such incident occurring on or after the 1st Novembe
 (3) Where any incident occurring during any period involving three State parties to the Fund Convention in respect of which the combined relevant quantity of contributing oil received by persons in the territories of such State Parties during the preceding calendar year either equaled or exceeded 600 million tons, the maximum amount of compensation referred to in sub-rules (1) and (2) shall be 200 million units of account:
 Provided that in case of such incident occurring on or after the 1st November, 2003, the total sum of the amount of compensation payable shall not exceed 300.74 millions units of account.
 (4) The interest, if any, accrued on the Limitation Fund constituted under section 352K shall not be taken into account for the purpose of computation of the maximum compensation payable by the Fund under this rule.
+
+## Provision 6
+
 6. Manner of payment of compensation.- (1) Where the amount of established claims against the Fund exceeds the aggregate amount of compensation payable under rule 5, the available amount of the Fund shall be distributed in such a manner that the proportion between any established claim and the amount of compensation actually recovered by the claimant under this rule shall be the same for all claimants.
 (2) Where the Assembly of the Fund decides that in exceptional cases the compensation in accordance with this rule can be paid even if the owner of the ship has not constituted a fund under section 352K, then, in such cases, the units of account payable as compensation shall be converted into rupees on the basis of the value in rupees of the Special Drawing Right as determined by the Reserve Bank of India on the date of such decision of the Assembly of the Fund as to the first date of payment of compensation.
 (3) The Fund may, subject to such conditions as may be specified in its internal regulations, provide credit facilities for taking preventive measures against pollution damage arising from incident in respect of which it is required to pay compensation.
@@ -40,12 +72,18 @@ Provided that in such cases, the Fund may, on the requesting of the Contracting 
 (4) Where any action for claim against the Fund for compensation for pollution damage brought before the High Court under sub-section (1) of section 352X has become enforceable against the Fund by virtue of any judgement passed in such proceeding, the Fund in such cases shall be distributed in the manner provided in section 352M.
 PART-III
 CONTRIBUTION TO THE FUND
+
+## Provision 7
+
 7. Contribution to the Fund.- (1) Annual contribution to the Fund shall be made by a person where-
 (a) such person has received, in a calendar year, contributing oil in total quantities exceeding 1,50,000 tons in the territory of India in accordance with the provisions of section 352T.
 (b) the quantity of contributing oil received in the territory of India by such person in a calendar year when aggregated with the quantity of contributing oil received by any associated person or persons in India in that year exceeds 1,50,000 tons.
 Explanation.- For the purposes of this rule, “associated person” shall mean any subsidiary or commonly controlled entity.
 PART-IV
 ACCOUNTS OF THE FUND
+
+## Provision 8
+
 8. Accounts of the Fund.- (1) For the purposes of assessing the amount of annual contributions due, if any, and for maintaining sufficient liquid funds, the Assembly shall for each calendar year make an estimate in the form of a budget of -
 (i) expenditure such as –
 (a) costs and expenses of the administration of the Fund in the relevant year and any deficit from operations in preceding years;
@@ -61,8 +99,17 @@ ACCOUNTS OF THE FUND
 (3) The sums referred to in sub-rule (2) shall be arrived at by dividing the relevant total amount of contributions required by the total amount of contributing oil received in all Contracting States including India in the relevant year.
 (4) The annual contribution shall be made on such date as may be decided by the Fund as per its internal regulations and the Assembly may decide on a different date of payment. PART-V
 OBLIGATIONS TO THE FUND
+
+## Provision 9
+
 9. Obligation of persons receiving contributing oil.- Any person who is liable to contribute to Fund under rule 7 shall give a report of such receipts and such other information as may be required by the Central Government in Form-I and a Summary.
+
+## Provision 10
+
 10. Obligation of Central Government to Report to Fund.- The Central Government shall transmit to the Fund the list of names and addresses of the person receiving oil who is liable to contribute to the Fund and the quantity of contributing oil received by such person during the preceding calendar year in Form-II.
+
+## Provision 11
+
 11. Penalty.- Whoever contravenes any of the provisions of these rules shall be punishable with fine in accordance with the provisions of section 458. 12. FORM-I (See rule 9)
 DECLARATION BY IMPORTER OR PERSONS RECEIVING OIL FOR THE YEAR ------Sl. No. Name of Importer Address of Importer / Quantity of Remarks / person including person including Contributing oil associated person associated person received in tons receiving oil. receiving oil. C.O F.O Signature of the importer / person receiving oil Authorized name Date:
 FORM-II - (A) See rule 10

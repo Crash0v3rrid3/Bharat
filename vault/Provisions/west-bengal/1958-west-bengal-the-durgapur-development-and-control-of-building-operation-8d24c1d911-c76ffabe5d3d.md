@@ -50,7 +50,3 @@ Provided that in determining the amount of compensation payable for any such lan
 (h) the principles in accordance with which permission-referred to in section 5 may be granted;
 (c) the form of application and the particulars referred to in sub-section (1) of section 6. WBGP-59/60-2178A-5M
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

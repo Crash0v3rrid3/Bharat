@@ -44,11 +44,6 @@ Provided further that, where or a continuous period of not less than three month
 (12) "Welfare Commissioner" means the Welfare Commissioner appointed under section 11.
 2A. Construction of certain references in the Act Deleted by Guj. 47 of 1961, s. 5.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Welfare fund.—(1) The State Government shall constitute a fund called the Labour Welfare Fund and notwithstanding anything contained in any other law for the time being in force, the sums specified in sub-section (2) shall, subject to the provisions of sub-section (4) and sections 6A and 6B be paid into the Fund.;
@@ -135,10 +130,6 @@ Provided that the statement in relation to the employee's contribution payable f
 (3) The amount of interest payable to the Board under sub-section (2) shall be collected by the Welfare Commissioner in such manner as may be prescribed:
 Provided that the Welfare Commissioner may, subject to such conditions as may be prescribed, remit the whole or any part of the amount of interest in respect of any period.".
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
-
 ## Provision 7
 
 7. Vesting and application of Fund.—(1) The fund shall vest in and be held and applied by the Board as Trustees subject to the provisions and for the purposes of this Act. The moneys therein shall be utilized by the Board to defray the cost of carrying out measures which may be specified, by the State Government from time to time to promote the welfare of labour and of their dependents.
@@ -165,6 +156,10 @@ Provided further that unpaid accummulations and fines shall be paid to the Board
 ## Provision 9
 
 9. Investment of Fund. II of 1882.—Where the Fund or any portion thereof cannot be applied at any early date for fulfilling the objects of the Act, the Board shall invest the same in any of the securities specified in clauses (a) to (d) and (f) of section 20 of the Indian Trusts Act, 1882.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 10
 
@@ -282,8 +277,4 @@ Provided that before issuing the notification under this sub-section, the State 
 
 23. Amendment of IV of 1936. sections of Act IV of 1936.—In section 8 of the Payment of Wages Act, 1936, to sub-section (8) the following shall be added, before the Explanation, namely: — "but in the case of any factory or establishment to which the Bombay Labour Welfare Fund Act, 1953, applies all such realisations stall be paid into the Fund constituted under the said Act." For Statement of Objects and Reasons. see Bombay Government Gazette. 1953, Part V. pages 327-328.  This Order was published in Government of India. Ministry of Home Affairs. Notification No. 8/2/59-SR(R) 9, dated 4th December 1959. It came into force on 15th December, 1959. This word was substituted for the word "Bombay" by Guj. 47 of 1961 s.2(a). These words were substituted for the words "and for conducting such activities" by Guj. 47 of 1961, s. 2(b). This word was substituted for the word "Bombay" by Guj. 47 of 1961 s.2(a). These words were substituted for the words "and for conducting such activities" by Guj. 47 of 1961, s. 2(b). a This word was substituted for the word "Bombay" by Guj. 15 of 2011, s.3 These words were substituted for the words "the Bombay Labour Welfare Board" by the Bombay Labour Welfare Board (Reconstitution) Order. 1960. These words were substituted for the words "any of the Labour Welfare Boards" by Guj. 47 of 1961. s.4(a). Clause (1a) which was deleted, further inserted, by Guj. 29 of 1973. s.2 (1) These words were substituted for the words "munual or clerical" by Guj. 29 of 1973 s.2 (i). These words were added by Guj. 29 of 1973. s. 2 (2ii). These words were substituted for the word's seven hundred and fifty rupees' by Guj. 5 of 2005, s.
 (1). This portion was substituted for the portion beginning with the brackets, figures and words. "(iii) any establishment and ending with the words." or any State Government." by Guj. 29 of 1973. S.2 (3) These words were substituted for the words "the Bombay Labour Welfare Fund" by the Bombay Labour Welfare Board (Reconstitution) Order. 1959. These words ware substituted for the words "any of the Labour Welfare Fund" by Guj. 47 of 1961, s. 4(d). Clause (8a) and (8b) were deleted, by Guj. 47 of 1961, s.4(e). Clause (8A) was inserted by Guj. 29 of 1973, s. 2 (4). These words were substituted, for the words " three years" by Guj. 5 of 2005, s.2(2). These words and figures were inserted by Guj. 47 of 1961. s. 4(f). Clause (11) was substituted by Guj. 29 of 1973, s.2 (5). Sub-section (1) was substituted, by Guj. 29 of 1973, s. 6 (a). These words, figures and letters were substituted for the word, figure and letter ' sec-tion 6A" by Guj. 29 of 1973, s. 3(1). Item (bb) was Inserted by Guj. 29 of 1973, s. 3(29) Clause (bbb) was inserted by Guj 36 of 1980, s.2. The word "and" was deleted by Guj. 29 of 1973, s.3 (2b). Item (f) and (g) were added, by Guj. 29 of 1973, s. 3 (2c). Sub section (4) was added, by Guj. 47 of 1961. s. 6(b). This portion was substituted for the sentence beginning with The State Government" and ending with "under this Act" by the Bombay Labour Welfare Board (Reconstitution) Order. 1959. This portion was substituted for the portion beginning with the words The State Government of Bombay" and ending with the words "the Karnatak area respectively" by Guj. 47 of 1961. s. 7(a). Sub-section (3) was substituted by Guj. 1 of 1999, s.3, sch sr No. 1. These words were substituted for the portion beginning with the words The Board shall be known" and ending with the words" a body corporate", by Guj. 1 of 1999, s. 7(b) Sub-section (6) was substituted for sub sections (6) and (7). by Guj. 1 of 1999, s. 7(c). Section 4A was inserted by the Bombay Labour Welfare Board (Reconstitution) Order. The words "and a member so nominated shall hold office for the unexpired portion of the term of the office of his predecessor." were deleted by Guj. 1 of 1999, S. 3, Sch, Sr. No. 1(2). Section 6A was inserted by Guj. 47 of 1961, s. 9. These words were substituted for the words „three years‟ by Guj. 5 of 2005, s.3(1) (i). These words “each year” were deleted by Guj. 5 of 2005, s.3(1) (ii). The words were substituted for the words “ four years” by Guj. 5 of 2005, s.3(2). This sub-section was inserted and shall be deemed always to have been inserted by Guj. 8 of 1963 s. 2. Section 6B was inserted by Guj. 29 of 1953 s. 4. Sub-section (2) and proviso thereunder was substituted by Guj. 5 of 2005, s.4. Section 6C was inserted by Guj. 36 of 1980, s. 3. This sub section was inserted and shall be deemed always to have been inserted by Guj. 8 of 1963. s.2. Section 6B was inserted by Guj. 29 of 19 3. s.4. Sub-section (2) was deleted by Guj. 47 of 1961, s. 10. This portion was added by Guj. 29 of 1973, s. 5. This Portion was substituted for the words beginning with the words "The Board shall take over" and ending with the words "the rules made thereunder" by Guj. 29 of 1973, 8, 11 (1). Sub-section (3) was inserted by Guj. 47 of 1961, s. 11(2). These words were inserted by by Guj. 47 of 1961, s 4(2). These words were inserted by Guj. 36 of 1980, s.4(1). Sections 17A. 17B, 17C, 17D and 17E were inserted by Guj. 36 of 1980, s. 5 These words were substituted for the words, " in the prescribed manner * by Guj. 29 of 1973, s. 6. Clause (bb) was inserted by Guj. 36 of 1980. s. 6.(1). This clause was inserted by Bom. 16 of 1956. s.2. Sub section (2A) was inserted by Bom. 16 of 1956, s. 6(2). Sub sections (3) and (4) were added by Guj. 47 of 1961. s. 12.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
 

@@ -11,49 +11,6 @@ Original: [[Statutes/karnataka/1964-karnataka-the-karnataka-police-act-e606071c9
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
-
-2. Definitions.—In this Act, unless the context otherwise requires,—
-(1) “cattle” means cows, bullocks, bulls, calves, buffaloes, elephants, camels, horses, mares, geldings, ponies, colts, fillies, asses, mules, pigs, rams, ewes, sheep, lambs, goats and kids;
-(2) “City of Bangalore” means the area within the limits of the City of Bangalore as defined for the time being in the City of Bangalore Municipal Corporation Act, 1949 (Mysore Act LXIX of 1949) and includes such other areas adjacent to such limits x x x as the Government may from time to time by notification in the Official Gazette specify;
-(3) “common gaming-house” means a building, room, tent, enclosure, vehicle, vessel or place in which any instruments of gaming are kept or used for the profit or gain of the person owning, occupying, or keeping such building, room, tent, enclosure, vehicle, vessel or place, or of the person using such building, room, tent, enclosure, vehicle, vessel or place, whether he has a right to use the same or not, such profit or gain being either by way of a charge for the use of the instruments of gaming or of the building, room, tent, enclosure, vehicle, vessel or place, or otherwise howsoever or as subscription or other payment for the use of facilities along with the use of the instruments of gaming or of the building, room, tent, enclosure, vehicle, vessel or place for purposes of gaming;
-Explanation.—In this clause “person” includes a company, association, club or other body of persons whether incorporated or not.
-(4) the expression “competent authority” when used with reference to the exercise or performance of any power, duty or function under the provisions of this Act, means,—
-(a) in relation to the City of Bangalore and other areas for which a Commissioner of Police is appointed under section 7, the Commissioner;
-(b) in relation to the areas other than those referred to in clause (a), the District Magistrate or the Superintendent or the Additional Superintendent, or, the Assistant or Deputy Superintendent when specially empowered in that behalf by the Government;
-(5) ‘district’ means any area which the Government may by notification specify to be a district for the purpose of this Act and where no such-area has been so specified, a territorial division constituting the district for the purposes of the Code of Criminal Procedure 1973, but does not include the City of Bangalore or any area specified under sub-section (1) of section 7;
-(6) x x x
-(7) “gaming” does not include a lottery but includes all forms of wagering or betting in connection with any game of chance, except wagering or betting on a horse-race run on any race course within or outside the State, when such wagering or betting takes place,—
-(i) on the day on which such race is run; and
-(ii) in an enclosure set apart for the purpose in a race course by the licensee of such race course under the terms of the licence issued under section 4 of the Mysore Race Courses Licensing Act, 1952 (Mysore Act VIII of 1952); and
-(iii) between any person being present in such enclosure, on the one hand and such licensee or other person licensed by such licensee in terms of the aforesaid licence on the other in such manner and by such contrivance as may be permitted by such licence.
-Explanation.—In this clause,—
-(i) ‘wagering or betting,’ includes the collection or soliciting of bets, the receipt or distribution of winnings or prizes, in money or otherwise, in respect of any act which is intended to aid or facilitate wagering or betting or such collection, soliciting, receipt or distribution;
-(ii) ‘game of chance’ includes a game of chance and skill combined and a pretended game of chance or of chance and skill combined, but does not include any athletic game or sport;
-(8) “Government” means the State Government;
-(9) “Head Constable” means an officer of and above the rank of a Constable and a “Constable” means a Police Officer of the lowest grade;
-(10) “Inspector-General”, “Commissioner”, “Deputy Inspector-General”, “Deputy Commissioner”, “Assistant Commissioner”, “Superintendent”, “Additional Superintendent”, “Assistant Superintendent”, and “Deputy Superintendent” mean respectively, the Inspector-General of Police, a Commissioner of Police, a Deputy Inspector-General of Police, a Deputy Commissioner of Police, an Assistant Commissioner of Police, a Superintendent of Police, an Additional Superintendent of Police, an Assistant Superintendent of Police and a Deputy Superintendent of Police appointed or deemed to be appointed under this Act;
-(11) “instruments of gaming” includes any article used or intended to be used as a subject, or means of gaming, any document used or intended to be used as a register or record or evidence of any gaming, the proceeds of any gaming and any winnings or prizes in money or otherwise distributed or intended to be distributed in respect of any gaming; (11-A) ‘local authority’ means a corporation established or continued under the Karnataka Municipal Corporations Act, 1976 (Karnataka Act 14 of 1977), a municipal council, or a notified area committee or a sanitary board established or deemed to have been established or continued under the Karnataka Municipalities Act, 1964 (Karnataka Act 22 of 1964) or under any other law, the Bangalore Development Authority constituted under the Bangalore Development Authority Act, 1976 (Karnataka Act 12 of 1976), the City Improvement Board, Mysore constituted under the City of Mysore Improvement Act, 1903 (Mysore Act 3 of 1903), an Improvement Board constituted under the Karnataka Improvement Boards Act, 1976 (Karnataka Act 11 of 1976), a planning authority constituted under the Karnataka Town and Country Planning Act, 1961 (Karnataka Act 11 of 1963), the Karnataka Slum Clearance Board constituted under the Karnataka Slum Area (Improvement and Clearance) Act, 1973 (Karnataka Act 33 of 1974) and such other authority as the State Government may from time to time by notification declare.
-(12) “municipality” means a municipality constituted or deemed to be constituted under any law relating to municipalities for the time being in force in the State of Karnataka or any part thereof;
-(13) “place” includes a building, a tent, a booth or other erection, whether permanent or temporary, or any area whether enclosed or open;
-(14) “place of public amusement” means any place, where music, singing, dancing, or any diversion, or game, or the means of carrying on the same is provided and to which the public are admitted and includes a race course, circus, theatre, music hall, billiard room, bagatelle room, gymnasium, fencing school, swimming pool or dancing hall;
-(15) “place of public entertainment” means any place to which the public are admitted and where any kind of food or drink is supplied for consumption on the premises by any person owning or having an interest in or managing such place and includes a refreshment room, eating house, coffee house, liquor house, boarding house, lodging house, hotel, tavern, or a shop where wine, beer, spirit, arrack, toddy, ganja, or other kind of liquor or intoxicant or any kind of food or drink is supplied to the public for consumption in or near such shop;
-(16) “police officer” means any member of the police force appointed or deemed to be appointed under this Act and includes a special or an additional police officer appointed under section 19 or 20;
-(17) “prescribed” means prescribed by rules;
-(18) “public place” includes the foreshore, the precincts of every public building or monument, and all places accessible to the public for drawing water, washing or bathing or for the purpose of recreation;
-(19) “rules” means rules made under this Act;
-(20) “street” includes any highway, bridge, way over a causeway, viaduct, arch, quay or wharf or any road, lane, footway, square, court, alley or passage accessible to the public, whether a thoroughfare or not;
-(21) “Subordinate Police” means members of the Police Force of and below the rank of Inspector;
-(22) “Superior Police” means members of the Police Force above the rank of Inspector;
-(23) “vehicle” means any carriage, cart, van, dray, truck, hand-cart or other conveyance of any description and includes a bicycle, tricycle, a rickshaw, an automatic car, a vessel or an aeroplane.
-(24) Words and expressions not defined in this Act and which are defined in the Code of Criminal Procedure, 1898 (Central Act V of 1898), shall have the same meaning as in that Code.
-CHAPTER II
-SUPERINTENDENCE, CONTROL AND ORGANISATION OF THE POLICE FORCE
-
-## Provision 3
-
-3. One Police Force for the whole State.—There shall be one Police Force including the State Reserve Police Force established under section 145 for the whole of the State: State Provided that the members of the Police Forces constituted under any of the Acts mentioned in Schedule I, immediately before coming into force of this Act, shall be deemed to be the members of the said Police Force.
-
 ## Provision 4
 
 4. Superintendence of Police Force to vest in the Government.—The superintendence of the Police Force throughout the State vests in and is exercisable by the Government and any control, direction or supervision exercisable by any officer over any member of the Police Force shall be exercisable subject to such superintendence.
@@ -63,6 +20,9 @@ SUPERINTENDENCE, CONTROL AND ORGANISATION OF THE POLICE FORCE
 5. Constitution of Police Force.—Subject to x x x the provisions of this Act,—
 (a) the Police Force shall consist of such number in the several ranks and have such organisation and such powers, functions and duties as the Government may by general or special order determine;
 (b) and proviso x x x
+
+## Provision 6
+
 6. Director General and Inspector General of Police.- (1) For the direction, control and supervision of the Police service, the Government shall appoint a Director General and Inspector General of Police, who shall subject to the control of the Government, exercise such powers and perform such functions and duties and shall have such responsibilities and such authority as may be provided by or under this Act.
 (2) The Director General and Inspector General of Police shall be selected by the State Government from amongst officers of the Indian Police Service in the rank of Director General of Police who have been empanelled for promotion to that rank on the basis of their length of service, very good history of service, professional knowledge and ability to lead Police Force in the State.
 (3) The Director General and Inspector General of Police so appointed shall have a tenure of not less than two years subject to superannuation:
@@ -159,6 +119,9 @@ CHAPTER IIA
 ESTABLISHMENT OF STATE SECURITY COMMISSION, POLICE ESTABLISHMENT BOARD,
 STATE POLICE COMPLAINT AUTHORITY AND DISTRICT POLICE COMPLAINT
 AUTHORITY
+
+## Provision 20A
+
 20A. The State Security Commission.- (1) The State Government may, by notification in the official Gazette, establish a Commission to be called the State Security Commission for the purpose of exercising such functions and discharging such duties as may be assigned to the Commission, by or under this Act.
 (2) The State Security Commission shall consist of the following members, namely:-
 (a) The Chief Minister - Chairman
@@ -175,6 +138,9 @@ AUTHORITY
 (c) evaluation of the performance of the State Police and submission of report thereon to the Government for placing before the State Legislature; and
 (d) any other functions as may be prescribed.
 (5) The recommendations of the Commission shall be binding on the Government.
+
+## Provision 20B
+
 20B. Police Establishment Board.- (1) The State Government shall, by notification in the official Gazette, establish a Police Establishment Board with the Director General and Inspector General of Police as Chairman and three senior police officers not below the rank of Additional Director General of Police as members to be nominated by the Government. Additional Director General of Police (Administration) shall be the Member Secretary;
 (2) The functions of the Police Establishment Board shall be as follows, namely:-
 (a) Subject to the provisions of section 20F, it shall decide on transfers, postings, promotions and other service related matters of officers of and below the rank of Deputy Superintendent of Police.
@@ -187,6 +153,9 @@ AUTHORITY
 (5) The transfers decided and effected by the Police establishment Board shall be strictly in accordance with section 20F and the general transfer guidelines issued by Government from time to time.
 (6) The cases pertaining to transfer of Police officers or personnel on complaints shall be considered by the Police Establishment Board and action taken in this regard shall be reported to Government.
 (7) Copies of proceedings of the Police Establishment Board and the transfer orders issued thereon shall be sent to Government forthwith.
+
+## Provision 20C
+
 20C. State Police Complaints Authority.- (1) The State Government shall, by notification in the official Gazette, constitute the State Police Complaints Authority consisting of five persons, namely:-
 (i) One shall be the Chairman selected from among the panel of three retired High Court Judges recommended by the Chief Justice of High Court of Karnataka.
 (ii) one member shall be from among the retired Civil Service who shall be an officer not below the rank of Principal Secretary to Government;
@@ -222,6 +191,9 @@ Provided that the State Police Complaints Authority shall not have jurisdiction 
 (b) the number and types of cases of “serious misconduct” referred to it by the complainants upon being dissatisfied by the departmental inquiry into his complaint;
 (c) the number and types of cases referred to above in which advice or direction was issued by it to the police for further action;
 (d) such other related Administrative and financial matters as may be prescribed.
+
+## Provision 20D
+
 20D. District Police Complaints Authority.- (1) The Government shall in consultation with State Police Complaints Authority, by notification in the official Gazette, constitute the District Police Complaints Authority under the chairmanship of the Deputy Commissioner of the concerned District and three other members, namely:-
 (i) one member of retired Civil Service shall be an officer not below the rank of Assistant Commissioner;
 (ii) one member shall be from the Civil Society. The Civil Society member shall be chosen by the State Government from amongst the panel of three names recommended by the Search Committee consisting of three persons one each representing the Human Rights Commission, Karnataka Public Service Commission and the Lokayukta. The State Government shall appoint one of the members as Chairman of the Search Committee and an officer not below the rank of Deputy Secretary to Government, Home Department as convener of the Committee. The persons in the panel shall be a person of repute who has rendered humanitarian service in the field of education, Health, upliftment of the poor etc. and had not aligned himself with any political party or ideological group; and
@@ -250,6 +222,9 @@ Provided that District Police Complaints Authority shall not have jurisdiction o
 (b) the number and types of cases of “misconduct” referred to it by the complainants upon being dissatisfied by the departmental inquiry into his complaint;
 (c) the number and types of cases referred to in clause (b) above in which advice or direction was issued by it to the police for further action;
 (d) such other related administrative and financial matters as may be prescribed.
+
+## Provision 20E
+
 20E. Powers of the State Police Complaints Authority and District Police Complaints Authority.- The State Police Complaints Authority and District Police Complaints Authority shall, while investigating any matter under this Act, have all the powers of a civil court in trying a suit and in particular, in respect of the following matters, namely:-
 (a) summoning and enforcing the attendance of any person from any part of the State and examining him on oath;
 (b) requiring the discovery and production of any document;
@@ -257,10 +232,6 @@ Provided that District Police Complaints Authority shall not have jurisdiction o
 (d) requisitioning any public record or copy there of from any court or office;
 (e) issuing Commissions for the examination of witnesses and documents; and
 (f) any other matter which may be prescribed.”
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 20F
 
@@ -276,6 +247,9 @@ Provided that any such officer may be transferred by the Police Establishment Bo
 Provided further that the Government may, transfer an officer before the expiry of his minimum tenure on account of misconduct or gross negligence or an act of moral turpitude in the opinion of the State Government.
 (2) Subject to superannuation, the Additional Director General of Police, the Inspector General of Police in charge of Range or Superintendent of Police in charge of a District including Additional Superintendent of Police who are on operational duties in the field or such other duties as may be notified by the Government from time to time shall have a minimum tenure of one year:
 Provided that the Government may transfer such officer within a period of one year for reasons of gross misconduct or negligence or an act of moral turpitude in the opinion of the State Government or under circumstances specified in the provisos to sub-section (1).
+
+## Provision 20G
+
 20G. Units in a Police station.- (1) The Police station shall be headed by a Station House officer not below the rank of an Inspector of Police or Sub-inspector of Police as the Government may by order determine.
 (2) In each police station there shall be two units, namely:-
 (a) one exclusively dealing with crime investigation consisting of such number of police officers as Director General of Police and Inspector General of Police may by order determine to deal with detection and investigation of crime; and
@@ -393,10 +367,6 @@ Provided that any action taken under the orders made under this sub-section or t
 Provided that any such orders may be made, altered or rescinded without previous publication if the Commissioner or the District Magistrate, as the case may be, is satisfied that circumstances exist which render it necessary that such orders or alterations therein or rescission thereof should be brought into force at once.
 (7) Notwithstanding anything hereinbefore contained in this section or which may be contained in any order made thereunder, it shall always be lawful for the competent authority to refuse a licence for, or to prohibit, the keeping of any place of public amusement or entertainment by a person of notoriously bad character.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-
 ## Provision 32
 
 32. Authorisation of erection of barriers on streets.—The Commissioner and the Superintendent in areas under their respective charges may, wherever in his opinion such action is necessary, authorise such police officer as he thinks fit, to erect barriers on any street for the purpose of stopping temporarily vehicles driven on such street and satisfy himself that the provisions of any law for the time being in force have not been contravened in respect of any such vehicle or by the driver thereof, or the person in charge of, such vehicle. The said authority may also make such orders as it deems fit for regulating the use of such barriers.
@@ -443,6 +413,9 @@ Provided that no such prohibition shall remain in force for more than fifteen da
 (b) the carrying on, in or upon, any premises of any trade, avocation or operation resulting in or attended with noise.
 (2) The authority empowered under sub-section (1) may, either on its own motion or on the application of any person aggrieved by an order made under sub-section (1), either rescind, modify or alter any such order:
 Provided that before any such application is disposed of, the said authority shall afford the applicant an opportunity of appearing before it either in person or by legal practitioner and showing cause against the order and shall, if it rejects any such application either wholly or in part record its reasons for such rejection.
+
+## Provision 36A
+
 36A. Power to regulate undesirable activities.- The Commissioner, may, in order to prevent or suppress or control undesirable activities of eunuchs, in the area under his charge, by notification in the official Gazette, make orders for,-
 (a) preparation and maintenance of a register of the names and places of residence of all persons residing in the area under his charge and who are reasonably suspected of kidnapping or emasculating boys or of committing unnatural offences or any other offences or abetting the commission of such offences,
 (b) filing objections by aggrieved persons to the inclusion of his name in the register and for removal of his name from the register for reasons to be recorded in writing;
@@ -605,10 +578,6 @@ Explanation.—In this section the expression “inhabitants” when used with r
 Explanation.—For the purpose of this section “an offence similar to that for which a person was convicted” shall mean,—
 (i) in the case of a person convicted of an offence mentioned in clause (a), an offence falling under any of the Chapters of the Indian Penal Code mentioned in that clause; and
 (ii) in the case of person convicted of an offence mentioned in clauses (e) and (f), an offence falling under the provisions of the Acts mentioned respectively in the said clauses.
-
-**Citation candidates**
-
-- [[Provisions/karnataka/1964-karnataka-the-karnataka-forest-act-3e2251dddf-d6856edc56ac#Provision 86]]
 
 ## Provision 57
 
@@ -961,6 +930,9 @@ Provided that the issue of a notification under this clause shall not preclude t
 110. Penalty for contravening direction under section 40 or order under section
 41. —(1) Whoever opposes or fails to conform to any direction given by the Police under section 40, shall on conviction, be punished with fine which may extend to two hundred rupees.
 (2) Whoever fails to comply with an order made under section 41, shall, on conviction, be punished with fine which may extend to twenty-five rupees for every day that order continues to be disobeyed by him.
+
+## Provision 111
+
 111. Penalty for contravention of a regulation made under section 42.- Whoever contravenes or abets the contravention of any regulation made under section 42, shall, on conviction, be punished with imprisonment which may extend to three months or with fine which may extend to two hundred rupees or with both.
 
 ## Provision 112
@@ -1355,10 +1327,6 @@ Explanation.—For the purpose of this section any such infringement or evasion 
 (iii) any provision of sub-section (1) of section 92 is extended to any local area for a limited period, or
 (iv) the extension of any provision of sub-section (1) of section 92 to any local area is rescinded, the provisions of section 6 of the Karnataka General Clauses Act, 1899, shall be applicable as if the rule, order or provision in question were a permanent enactment and had been repealed immediately before its expiry or recession, as the case may be.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-
 ## Provision 176
 
 176. Saving of games of skill.—For the removal of doubts it is hereby declared that the provisions of sections 79 and 80 shall not be applicable to the playing of any pure game of skill and to wagering by persons taking part in such game of skill.
@@ -1373,10 +1341,6 @@ Explanation.—For the purpose of this section any such infringement or evasion 
 178. Repeal and saving.—The enactments mentioned in Schedule IV and any other laws or rules corresponding to any provision of this Act are hereby repealed:
 Provided that the provisions of section 6 of the Karnataka General Clauses Act, 1899, shall be applicable in respect of the repeal of the said enactments and laws and sections 8 and 24 of the said Act shall be applicable as if the said enactments and laws had been repealed and re-enacted by this Act.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-
 ## Provision 179
 
 179. Power to remove difficulties.—If any difficulty arises in giving effect to the provisions of this Act in consequence of the transition to the said provisions from the provisions of the Acts in force immediately before the commencement of this Act, the Government may, by notification in the official Gazette, make such provisions as appear to it to be necessary or expedient for removing the difficulty.
@@ -1389,30 +1353,4 @@ SCHEDULE II (See section 147). Form of Declaration to be Signed Before Joining A
 
 530. ) II Bangalore, dated 16th September, 1965. No. HD 15 POR 65 S.O. 3164.—In exercise of the powers conferred by sub-section (3) of Section 1 of the Code of Criminal Procedure (Mysore Amendment) Act, 1965 (Mysore Act 13 of 1965), the Government of Mysore hereby appoints the First-day of October 1965 as the date on which the said Act shall come into force. By Order and in the name of the Governor of Mysore, (R. SRINIVASAN) Under Secretary. (Published in the Karnataka Gazette (Extraordinary) Part—IV-2C (ii), dated 23rd September, 1965.) III Bangalore, dated 4th March, 1992. No. DPAR 3 SDE 92 S.O. 463.- In exercise of the powers conferred by sub-section (2) of section 1 of the Karnataka State Civil Services Act, 1978 (Karnataka Act No. 14 of 1990) the Government of Karnataka hereby appoints the Second day of April, 1992 as the date on which the provisions of the Karnataka Civil Services Act, 1978 shall come into force. By Order and in the name of the Governor of Karnataka, (MOTIRAM PAWAR) Under Secretary to Government Dept. of personnel and Administrative Reforms 2 (Service Rules). (Published in the Karnataka Gazette (Extraordinary) Part—IV-2C (ii), dated 23rd March, 1992, at page 376.) KARNATAKA ACT NO. 49 OF 2013 (First Published in the Karnataka Gazette Extra-ordinary on the Eighteenth day of June, 2013) THE KARNATAKA POLICE (AMENDMENT) ACT, 2013 (Received the assent of the Governor on the Eighteenth day of June 2013)
 An Act further to amend the Karnataka Police Act, 1963. Whereas it is expedient further to amend the Karnataka Police Act, 1963 (Karnataka Act No. 4 of 1964) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-fourth year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Police (Amendment) Act, 2013.
-(2) It shall come into force at once. (Sections 20B and 20F are incorporated in the Principal Act).
-2. Amendment of section 20 B.- In the Karnataka Police Act, 1963 (Karnataka Act 4 of 1964) (hereinafter referred to as the principal Act), in section 20B,-
-(i) for sub-section (1), the following shall be substituted, namely:-" (1) The State Government shall, by notification in the official Gazette, establish a Police Establishment Board with the Director General and Inspector General of Police as Chairman and three senior police officers not below the rank of Additional Director General of Police as members to be nominated by the Government. Additional Director General of Police (Administration) shall be the Member Secretary";
-(ii) in sub-section (2), clause (c) shall be omitted;
-(iii) for sub-section (4), the following shall be substituted, namely:-"(4) The Government may modify the decision of the Police Establishment Board after recording its reasons for doing so."
-3. Amendment of section 20 F.- In section 20F of the principal Act,-
-(i) for sub-section (1), the following shall be substituted, namely:-"(1) Subject to superannuation, the officers who are in operational duties or such other duties as may be notified by the Government from time to time shall have a minimum tenure of one year:
-Provided that any such officer may be transferred by the Police Establishment Board or by the Government as the case may be from his post before the expiry of the minimum tenure consequent upon,-
-(h) promotion to a higher post; or
-(i) on conviction, or charges having been framed by a court of Law in a criminal offence; or
-(j) imposition of punishment of dismissal, removal, discharge or compulsory retirement from service or of reduction to a lower rank awarded under the relevant discipline and appeal rules; or
-(k) suspension from the service in accordance with the provisions of the said rules; or
-(l) incapacitation by physical or mental illness or otherwise becoming unable to discharge his functions and duties; or
-(m) the need to fill up a vacancy caused by promotion, transfer or retirement; or
-(n) on request of the officer concerned in writing:
-Provided further that the Government may, transfer an officer before the expiry of his minimum tenure on account of misconduct or gross negligence or an act of moral turpitude in the opinion of the State Government".
-(ii) for sub-section (2), the following shall be substituted, namely:-"(2) Subject to superannuation, the Additional Director General of Police, the Inspector General of Police in charge of Range or Superintendent of Police in charge of a District including Additional Superintendent of Police who are on operational duties in the field or such other duties as may be notified by the Government from time to time shall have a minimum tenure of one year:
-Provided that the Government may transfer such officer within a period of one year for reasons of gross misconduct or negligence or an act of moral turpitude in the opinion of the State Government or under circumstances specified in the provisos to sub-section (1)". KARNATAKA ACT NO. 22 OF 2016 (First Published in the Karnataka Gazette Extra-ordinary on the Twenty Seventh day of July, 2016) THE KARNATAKA POLICE (AMENDMENT) ACT, 2016 (Received the assent of the Governor on the Twenty Sixth day of July, 2016)
-An Act further to amend the Karnataka Police Act, 1963. Whereas it is expedient further to amend the Karnataka Police Act, 1963 (Karnataka Act 4 of 1964) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-seventh year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Police (Amendment) Act, 2016.
-(2) It shall come into force at once.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1990-karnataka-the-karnataka-state-civil-services-act-645d114c11-468545fd225d]]
 

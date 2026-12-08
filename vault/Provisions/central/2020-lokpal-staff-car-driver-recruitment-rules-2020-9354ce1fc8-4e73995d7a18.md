@@ -11,13 +11,32 @@ Original: [[Statutes/central/2020-lokpal-staff-car-driver-recruitment-rules-2020
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Lokpal (Staff Car Driver) Recruitment Rules, 2020.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Number of post, classification, level in the Pay Matrix.- The number of post, its classification, and the level in the pay matrix attached thereto shall be as specified in columns (2) to (4) of the Schedule annexed to these rules.
+
+## Provision 3
+
+3. Method of recruitment, age limit, qualifications, etc.- The method of recruitment, age limit, qualifications and other matters relating to the said post shall be as specified in columns (5) to (13) of the aforesaid Schedule.
+
 ## Provision 4
 
 4. Disqualification.- No person, –
 (a) who has entered into or contracted a marriage with a person having a spouse living; or
 (b) who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to the said post:
 Provided that the Central Government may, if satisfied that such marriage is permissible under the personal law applicable to such person and other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule.
+
+## Provision 5
+
 5. Power to relax.- Where the Central Government is of the opinion that it is necessary or expedient so to do, it may, by order, and for reasons to be recorded in writing, relax any of the provisions of these rules with respect to any class or category of persons.
+
+## Provision 6
+
 6. Savings.- Nothing in these rules shall affect reservations, relaxation of age limit and other concessions required to be provided for the Schedule Castes, the Scheduled Tribes, other backward classes, ex-Servicemen and other special categories of persons, in accordance with the orders issued by the Central Government from time to time, in this regard.
 SCHEDULE Name of Post. Number of Posts. Classification. Level in pay Whether Age limit for matrix. selection post or direct recruits. non-selection post.
 (1) (2) (3) (4) (5) (6) Staff Car Driver (2020) General Central Level – 2 Not Applicable. Not Applicable. (ordinary *subject to Service (19900-63200) grade). variation Group`C’ Non- in the Pay dependent on Gazetted, Non- Matrix. workload. Ministerial. Educational and other Whether age and Period of probation, Method of recruitment whether qualifications required for educational qualification if any. by direct recruitment or by direct recruits. prescribed for direct promotion or by recruits will apply in the deputation/absorption and case of promotees. percentage of the vacancies to be filled by various methods.

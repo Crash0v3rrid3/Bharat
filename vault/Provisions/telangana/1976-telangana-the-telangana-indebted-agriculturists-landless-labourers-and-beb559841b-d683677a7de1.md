@@ -29,10 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ix) any liability in respect of any sum due to,-(A) a banking company as defined in the Banking Regulation Act, 1949; (B) the State Bank of India constituted under the State Bank of India Act, 1955; (C) any subsidiary bank as defined in clause (k) of section 2 of State Bank of India (Subsidiary Banks) Act, 1959; (D) any corresponding new bank as defined in clause (d) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970; (E) the Agricultural Refinance Corporation constituted under the Agricultural Refinance Corporation Act, 1963; (F) any other financial institution notified by the State Government in the Telangana Gazette.
 (4) Sections 6 and 8 shall come into force at once and the remaining provisions shall be deemed to have come into force on the 26th August, 1975.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires –
@@ -48,10 +44,6 @@ Explanation.- For the purpose of this clause, „rent‟ in relation to agricult
 (e) „landless labourer‟ means a person who does not hold any agricultural land and whose principal means of livelihood is the income derived from the wages for the manual labour on agricultural land;
 (f) pay with its grammatical variations includes deliver;
 (g) „suit‟ or „application‟ does not include an appeal from a decree or order passed in a suit or application or an application for revision or review.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 3
 
@@ -71,10 +63,6 @@ Provided that, in regard to property under attachment, the court may pass such o
 
 5. Exclusion of time for limitation.—In computing the period of limitation or limit of time prescribed for a suit for the recovery of a debt or an application for the execution of a decree passed in such suit, the time during which the institution of the suit or the making of the application was barred by section 3 or during which the plaintiff or his predecessor-in-title, believing in good faith that section 3 applied to such suit or such application, refrained from instituting the suit or making the application, shall be excluded.
 Explanation.-The expression “good faith” shall have the meaning assigned to it in section 3 (22) of the General Clauses Act, 1897.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
 
 ## Provision 6
 

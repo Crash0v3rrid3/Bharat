@@ -116,11 +116,6 @@ Explanation.—In this clause,— (A) “firearms” shall have the same meaning
 (a) after the words “their person or property, or” the following shall be inserted, namely:— “(bb) that there are reasonable grounds for believing that such person is acting or is about to act (1) in any manner prejudicial to the maintenance of public order as defined in the Maharashtra Prevention of Communal, Anti-social and other Dangerous Activities Act, 1980 (Mah. VII of 1981), or (2) in any manner prejudicial to the maintenance of supplies of commodities essential to the community as defined in the Explanation to sub-section (1) of section 3 of the Prevention of Blackmarketing and Maintenance of Supplies of Essential Commodities Act, 1980 (VII of 1980), or”
 (b) after the words “violence and alarm” the words “or such prejudicial act” shall be inserted.
 
-**Citation candidates**
-
-- [[Provisions/central/1980-the-prevention-of-blackmarketing-and-maintenance-of-supplies-of-essent-cd6ab825f2-26c2ab08fc2e#Provision 3]]
-- [[Statutes/daman-and-diu/1951-daman-and-diu-the-bombay-police-act-d7939e2ec7-eda0ba018edf]]
-
 ## Provision 18
 
 18. Amendment of section 151 of Act II of 1974.— In section 151 of the Code of Criminal Procedure, 1973 (II of 1974), in its application to the State of Maharashtra,—

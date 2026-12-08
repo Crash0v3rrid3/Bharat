@@ -34,10 +34,6 @@ KHADI AND VILLAGE INDUSTRIES BOARD ACT,
 (i) “member” means member of the Board.
 CHAPTER II The Khadi and Village Industries Board
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-khadi-and-village-industries-commission-act-8b7f927285-4b9b10485172#Provision 4]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Board.––With effect from such date as the Government may, by notification, fix in this behalf, there shall be established a Board to be called the Jammu and Kashmir Khadi and Village Industries Board. It shall be a body corporate having perpetual succession and a common seal with power to acquire, hold and dispose of property and to contract and may, by the said name, sue and be sued.

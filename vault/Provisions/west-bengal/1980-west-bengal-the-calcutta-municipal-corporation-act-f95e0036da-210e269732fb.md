@@ -11,6 +11,460 @@ Original: [[Statutes/west-bengal/1980-west-bengal-the-calcutta-municipal-corpora
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 137
+
+137. Manner of repayment of loans. -138, Form and effect of debentures. 139 Payment lo survivors of joint payees, 140, Receipt by joint holder for interest or dvidend. 141, Power or Ihe Corporation to consolidate loans.
+142. Priority of payments for interest and repayment of loans over other payments.
+143. Establishment and maintenance of Sinking Funds for loans.
+144. Power to discontinue payment toward Sinking Fund.
+145. Investment of he amount at the credit of a Sinking Fund, Power of the Corporation lo reserve a portion of debentures, issued for raising loan. Tor investment. 146. Discharge or the Corporation from liability under debentures in certain cases. 147. Application of Sinking Funds. 148. Annual statement by Municipal Commissioner. 149, Annual examination of Sinking Funds.
+150. Power of the Corporation to borrow money from ihe Slate Government and attachment or Municipal Fund for recovery or such money. 151. Attachment or Municipal Fund for securing payment inio Sinking Fund. 152. 153.
+CHAPTER XI Accounts and Audit Accounts lo be kept. 154. Audit of accounts by the ChieF Municipal Auditor. Report by ihe Chief Municipal Auditor. Procedure lo be followed by Ihe Chief Municipal Auditor. Power of ihe Chief Municipal Auditor lo make queries, etc. and call for returns, etc. Appointment and powers of auditors. 155. Report and information lo be furnished by auditors. 156. 157, 158. 159. 160. The Kolkaia Municipal Corporal ion Act, 1980. 551 LIX of 1980. Sec Lion
+162. Mayor-in-Council lo remedy defects and report lo ihe Stale Government.
+163. Reference of reports lo the Municipal Accounts Commilicc.
+164. Powers of the auditors to disallow, surcharge and charge.
+65. Rights of appeal to a Civil Court or to he Stale Government.
+166. Pay men L of certi fied a mount.
+167. Costs payable out of Municipal Fund.
+168. Effect of non-payment of certified amount,
+169. Power of Hie Slate Government lo make rules.
+PART IV TAXATION CHAPTER XII Powers of taxation and properly taxes A. favey of Taxes
+170. Taxes to be levied by the Corporation. B. Property tax on lands and buildings and surcharge
+171. Property tax on lands and buildings.
+172. Exemption of lands and buildings from property lax.
+173. Exemption of diplomatic or consular mission of a foreign slate from payment of any rate, lax or fee.
+173A. Exemption of lands and buildings of ex-servicemen. C. Determination of Annual Valuation
+174. Determination of annual valuation,
+175. Annual valuation of land, hut and building comprised in ihika tenancies.
+176. Annual valuation of lands or buildings belonging lo various statutory bodies.
+177. Determination of annual valualion of building where land is exempted from property tax.
+178. Municipal Assessment Code. D. Assessment
+179. Periodic assessment.
+180. Revision of assessment,
+181. Submission of returns and inspection of lands and buildings for purposes of assessment.
+182. Submission of returns Tor purposes of revision in ihe annual valualion or lands and buildings. The Kolkaia Municipal Corporal ion Act, 1980. 552 West Ben. Acl Seciion I82A. Self-assessment and submission of return.
+183. Notice of transfers.
+184. Public nolice and inspection of assessment list.
+185. Amendment of assessments. E. Objections
+186. Objections against valuation of assessment.
+187. Appointment of an officer lo hear objections.
+188. Hearing of objections,
+189. Appeal before Ihe Municipal Assessment Tribunal.
+190. The final valuation. F. Municipal Assessment Book
+191. The Municipal Assessment Book.
+192. Amendment of Municipal Assessment Book, G. Incidence and payment of property tax on lands and buildings
+193. Incidcnce of property tax on lands and buildings.
+194. Apportionment of liability Tor property (a* on land or building when the premises assessed are lei or sublet,
+195. Recovery of property lax on lands and buildings from occupiers.
+196. Payment of properly tax on lands and buildings.
+197. Payment of properly tax in case of objection or appeal,
+198. {Omitted.)
+CHAPTER XIII Professions, trades and callings
+199. Certificate of enlistment for profession, trade and calling.
+200. 1 and | (Omitted) J 201.
+CHAPTER XTV Tax on advertisements other than advertisements in newspapers
+202. Prohibition of advertisements without written permission of the Municipal Commissioner.
+203. Licence for use of site for pursose of advertisement. The Kolkaia Municipal Corporation Aci, I9S0. 553 LIX of 1980. Section
+204. Tax on advertisements. 205.. Permission of Municipal Commissioner lo become void in certain cases.
+206. Licence Tor use of sile for purpose oFadvertisement to become void in certain cases.
+207. Presumption in case of contravention.
+208. Power of Municipal Commissioner in case oF contravention.
+208A. Removal of poster, hoarding, ctc.
+209. Fine for not paying lax under section 204.
+CHAPTER XIVA Tax on carts and carriages
+209A. Tax on carts.
+209B. Registration and numbering of carts.
+209C. Fresh registration on transfer of ownership.
+209D. Effect of non-registration.
+209E. Issue of puller's ticket.
+209F. Tax an carnages.
+CHAPTER XV Other Taxes
+210. Toll on roads. 21 OA. Levy of surcharge on transfer or lands.
+210B. Levy of spccial conservancy charge,
+211. Collection oFHowrah Bridge Tax,
+212. Realisation of fee under West Ben. Act XVIII of 1950.
+213. Realisation of tax, Fees, cess, etc., under any other law.
+CHAPTER XVI Payment and rccovcry or (axes A. Recovery of taxes by the Corporation
+214. Manner oF recovery of taxes under this Act.
+215. Time and manner of payment of taxes.
+216. Presentation of bill.
+217. Notice of demand, notice fee, interest and penalty.
+218. {Omitted.)
+219. Recovery of lax. The Kolkaia Municipal Corporation Aci, I9S0. 11 West Den. Act Distress. Disposal of distrained properly. Allachment and sale of immovable property. Sale of properly distrained or aliached. Recovery from a person about to leave Kolkata. Recovery under Ben. Acl HI of 1913. Distraint nol unlawful for want of form. Occupicrs may be required to pay rent I D wards satisfaction or property taxes. Recovery of property lax on lands and buildings or any oilier lax or charges when owner of land or premises is unknown or ownership is disputed. Taxes noL invalid for defect of form. Power of ihe Municipal Commissioner lo prosecute or serve notice of demand. Cancellation of irrecoverable dues. B. Recovery of properly lor by person primarily liable to pay to the Corporation. Apportionment of properly lax by the person primarily liable to pay. Mode of recovery. The property tax on lands and buildings lo be first charge on premises.
+PART V CIVIC SKIIVICES
+CHAPTER XVII Water supply A. General Definitions. B. Functions in relation to water supply Corporation's duly to supply waler. Recovery of fee for supply of water by owner from occupier. Occupiers of flats or houses of Stale Government and statutory bodies to pay fee forsupply of water. Power of Corporation to require Lhe owners lo set up pumps etc. Supply of unfiltered water. The Kolkaia Municipal Corporation Aci, I9S0. 555 LIX of 1980. Section
+236. Water-supply lo huts or bustees.
+237. ■- Water-supply through hydrants, standposls or other conveniences.
+238. Supply of water for domestic purposes not to include any supply for certain specified purposes,
+239. Power Lo supply water Tor non-domestic purposes,
+240. Supply of waier to ships.
+241. Supply or water to areas adjacent to Kolkaia. 241 A. Presumption as lo supply of water.
+241B. Presumption as lo washing of vehicles. C. Planning, construction, operation, maintenance and management of water-works
+242. Corporation's proprietary rights over sub-soil water resources.
+243. Corporation's powers concerning water-works.
+244. Municipal Commissioner to manage water-works.
+245. Powerofaccess Lo water-works.
+246. Inspection of water-works by persons appointed by State Government.
+247. Purily of water Tor domestic purposes. D. Ttibewells
+248. Prohibition regarding sinking or Lubewells.
+249. Municipal Commissioner's direction to sink tubewell in some cases. ■
+250. Municipal Commissioner lo maintain a register or lubewells sunk in Kolkata. E, Water supply mains and connections to premises 25, Power to lay mains.
+252. Power lo lay service mains, etc.
+253. Provision of fire hydrants.
+254. Power lo Municipal Commissioner to allow connections or premises lo service mains.
+255. Power lo require separate supply^pipes,
+256. Stopcocks.
+257. Water pipes etc., not lo be placed where water will be polluted.
+258. Supply pipes lo be kept in efficient repair.
+259. Vesting of connections to premises in the Corporation.
+260. Municipal water supply, sewerage and drainage code. West Ben. Acl The Kolkata Municipal Corporation Act, 1980. F. Waicr-Mc! ers ■edit Power of Corporal inn lo establish blockmcters. 261 Power of Municipal Commissioner lo provide meters. 262 Presumption as lo correctness of meiers. 263 Prohibition of fraud in resptci of meters. 264 Payment for supply of waler as recorded by meiers.
+265. Exemption from payment of fee for supply of water. 65 A Determination of size of fenulu. 65B, Fee for supply of water on the basis of previous annual valuation. 65C (t. General powers regarding water supply and its use\ New premises not to be occupied without arrangement for water supply. . Power to require water supply io be taken.
+267. Power lo close or restrict use of water from polluted sources of supply. 268, Power to require filling up or wells.
+269. Power of Corporation lo require owners of premises ta set up pumps, elc.
+270. Water supplied for domcslic purposes nono be used for non-domestic purposes.
+271. Use of unfiltered water.
+272. Prohibition or waste or misuse of waler. 273, Power lo enter premises to detect waste or misuse or waler.
+274. Power to Municipal Commissioner lo cut off or turn off supply of waler to premise*.. Joint and 275, several liability of owners and occupiers for offence in relation to water supply. 276.
+CHAPTER XVIII Drainage and Sewerage A. Functions in relation to Drainage and Sewerage Corporation to provide drainage, sewerage and outfall. Provision of means for disposal of sewage. Appointment of places for the emplying of drains and disposal of sewage. 277. B. Proprietary rights of the Corporation in respect of drains and sewnge disposal works. 278.
+279. Public drains and sewage disposal works to vest in the Corporation. Corporation's power lo make over loor LO lake over from a statutory body Ihe drain age and sewerage scrviccs. Conlrol of riming nnr) "ipivim-282. The Kolkaia Municipal Corporation Aci, I9S0. 557 LEX or 1980. C. Municipal Drains Section
+283. Power for making drains.
+284. Alteration and discontinuance or drains.
+285. Communication of municipal drains with drains, lakes, etc., beyond Kolkata.
+286. Communication of drain under control of local authority beyond Kolkata with municipal drain.
+287. Cleansing drains. D. Drains of private streets and drainage of premises
+288. Power lo conncct drain of private street with municipal drain.
+289. Right oF owner or occupier of premises to drain into municipal drain.
+290. Connections with municipal drains nol to be made except in conformity with scction 289.
+291. Premises deemed to be without effectual drainage.
+292. Power ofMunicipal Commissioner to require sewage and rain water drains lo be distinct.
+293. New premises not to be erected without drains.
+294. Power of Municipal Commissioner to enforce drainage of undrained premises.
+295. Compulsory connections of house-drains with each other.
+296. Power oF Municipal Commissioner to drain premises in combination.
+297. Power oFMuncipal Commissioner to close or limit the use of house-drain in certain cases.
+298. Power or Municipal Commissioner to require owner to carry out certain works for satisfactory drainage.
+299. Power of Municipal Commissioner lo require occupier lo carry oul work,
+300. Drains For huts.
+301. Special provisions relating lo trade effluent. _
+302. Special provisions regarding drainage of trade effluents.
+303. Certain matters not lo be passed into municipal drains.
+304. Power of Municipal Commissioner lo affix shafts, etc., or ventilation of drain or cesspool.
+305. Obligation of owners of drains to allow use or joint ownership to others.
+306. Use of drain by a person other than the owner.
+307. Power of the Municipal Commissioner to levy fees for drainage and sewerage service. E. Position of cesspools and other filth receptacles
+308. Position o f ccsspool.
+309. No filth receptacle to be situated within fifteen meires of tank, well, water-course or reservoir.
+310. Construction of senlic tanks and sitnitarv orivies and urinals in ttnscwered areas. 558 The Kolkata Municipal Corporation Act, 1980. West Ben. Act Section
+CHAPTER XIX ; General powers in relation lo water-supply, drainage and sewerage
+311. Right of owner of premises to place pipes and drains through land belonging to other persons.
+312. Rights of user of properly For aqucducls, lines, elc.
+313. Municipal Commissioner not to sanction building plan unless plan relating to waler-supply etc. is in conformity with rules and regulations.
+314. Power of inspection and examination.
+315. Power of Municipal Commissioner to require repairs, etc., to be made.
+316. Power of Municipal Commissioner lo execute work after giving notice to the person liable.
+317. Prohibition for any construction over the water-mains, municipal drains, elc. 31S. Prohibition of certain acts.
+319. Maps of underground water-mains, supply pipes, drains, elc.
+320. Work lo be done by licensed plumber.
+321. Rules as to drainage, sewerage, cesspools, privies and urinals.
+CHAPTER XX Solid Wastes A. Functions in relation to solid wastes
+322. Collection, removal and disposal of solid wasles.
+323. Provision for receptacles, depots and places for temporary deposit.
+324. Provision of vehicles or other suitable means for removal of solid wastes.
+325. Appointment of places for disposal and final disposal of solid wastes.
+326. Solid wastes to be ihe property of the Corporation.
+327. Provision of means for processing of solid wastes.,
+328. Solid wastes may be used for land filling.
+329. Solid waste management.
+330. Municipal Commissioner lo provide for cleansing of streets and removal or solid wastes.
+331. Special sanitary arrangements at certain places. B. Collection and removal of solid wasles
+332. Duties of owners and occupiers lo collect and deposit rubbish, elc.
+333. Removal of solid wastes accumulated on non-residential premises.
+334. Temporary deposit of rubbish, elc., in btatees and removal thereof,
+335. Collection and removal of filth and polluted mailer. The Kolkaia Municipal Corporation Aci, I9S0. 559 LIX OR. C. General provisions in relation to solid wastes Section
+336. '- Prohibition againsi deposil or solid wasies.
+337. Presumption as Lo offender.
+338. Depositing or throwing any solid waste in contravention of the provisions of this Act.
+339. Municipal Commissioner's power to get placcs scavenged and cleansed.
+340. Municipal Commissioner not to sanction building plan in certain eases cxccpt in conformity with regulations for solid wastes. 34 L. Power lo inspcci premises for sanitary purposes.
+342. Notice to be given by methor, etc., before withdrawing from work.
+CHAPTER XXA Fire prevention and fire safety 342A. Arrangement for fire prevention and Tire safety.
+PART VI TOWN PLANNING, LAND AND LANN USK CONTROLS CHAPTER XXI Streets and public places A. Public streets, etc
+343. Vesting of public streets, squares, parks and gardens in the Corporation.
+344. Functions of the Municipal Commissioner in respeel of public streets, cic.
+345. Municipal Si reels Technical Committee.
+346. Classification of public streets.
+347. Compulsory provision of footpaths.
+348. Rights of way for underground utilities,
+349. Maps of underground utilities.
+350. Power Lo make new public streets.
+351. Minimum width of new public streets,
+352. Power to acquire lands and buildings for public streets and for public parking places.
+353. Permanent closure oF public slreel, park, square or garden and disposal of land.
+354. Temporary closure of public slreet.
+355. Closure of public slreel for parking purposes.
+356. Power lo prohibit use of public streets for certain kind of traffic. The Kolkaia Municipal Corporal ion Act, 1980. 560 West Ben. Act Section B. Regular line of street
+357. Defining regular line of a street,
+358. Selling back building to regular line of sircel,
+359. Compulsory selling back of building lo regular line or sircel,
+360. Selling forward of building lo regular line or sireel.
+361. Acquisition of open land and land occupied by platforms, cic., within ihe regular line or sireel.
+362. Acquisition of remaining part of building and land arterlheirporiions within Ihe regularline of sireel have been acquired.
+363. Compensation to be paid, C. Private streets
+364. Owner's obligation to make a street when dealing wilh land as building site.
+365. Layout plans.
+366. Alteration or demolition of sireel made in breach of section 365.
+367. Levelling and draining of private streets..
+368. Righl or owners to require streets to be declared public. D. Encroachments on streets
+369. Prohibition or projections upon streets, eic.
+370. Ground floor doors, etc., not to open outwards on streets.
+371. Prohibition of structures or fixtures which cause obstruction in streets.
+372. Power to remove anything erected, deposited or hawked in contravention of this Act.
+373. Power to require removal of any structure or fixture crecled or set up before the coming into Torec or section 371.
+374. Prohibition of tethering or animals and milking or cattle.
+375. Temporary erections on slreels during festivals. E. Provisions concerning executing of work in or near streets
+376. Precautions during repair of slrccls.
+377. Streets not lo be opened or broken up and building materials not lo be deposited ihereon without permission.
+378. Precautions Tor public surety to be laken by persons to whom permission is granted under section 377.
+379. Persons to whom permission is gmnled must reinstate sireel, etc.
+380. Municipal Commissioner may close sireel in which work is in progress. The Kolkaia Municipal Corporation Aci, I9S0. 561 LIX of 1980. Section
+381. Municipal Commissioner to provide for traffic, etc., pending execution of work in any street.
+382. Provisions to be made by persons lo whom permission is granted for traffic, etc., when Iheir works interrupt streets.
+383. Disposal of things removed under this Chapter. F. Naming and numbering of streets and numbering of buildings
+384. Advisory Committee for naming of streeLs, etc.
+385. Naming and numbering of streets. G. Repair of enclosure of dangerous places
+386. Municipal Commissioner to lake sieps for repairing or enclosing dangerous places. H. Lighting of streets
+387. Measures for lighting.
+388. Prohibition for removal, etc. of lamps.
+389. Power lo lake measures Tor generation of electricity.
+CHAPTER XXII Buildings A. Procedure
+390. Definitions.
+391. Municipal Building Committee.
+392. Prohibition of building without sanction.
+393. Erection of building.
+394. Applications for addition to or repairs of buildings.
+395. Purpose for which building lo be used and conditions or validity of nolice.
+396. Sanction or provisional sanction or refusal of building or work.
+397. Sanction or provisional sanction accorded under mis-representation.
+398. When building or work may be proceeded with. 398A, Bar lo construction of building in certain cases for a limited period.
+399. Period for completion of building or work.
+400. Order of demolition and stoppage or buildings and works in certain cases and appeal.
+401. Order of stoppage of buildings or works in ccrtain cases. 401 A. Construction of building in contravention of ihe provisions of the Act or the rules made Ihe re under.
+402. Power of Municipal Commissioner to require alteration of work,
+403. Completion certificates. The Kolkaia Municipal Corporation Aci, I9S0. 19 West Ben. Act B. General Powers lecjic Municipal Building Code. 404 Buildiugs at corners of streets. Provisions as lo buildings and works on either side of new streets or near fly-overs or transportation terminals. Provisions against use of inflammable materials for building, etc., without permission. Power lo regulate future construction of buildings in particular streets or localities. 407 Power lo stop excavation. 408. Power to require alteration of existing building. 409 Power to order removal of dangerous buildings. 410 Power lo order building to be vacated in certain circumstances. 411 Inspection or buildings. 412, Regularizalion of buildings in certain cases. 413. 13 A C. Liceiised Bailding A rchilccts Engagement of technical person. 414, D. Municipal Bit tiding Tribnctl Municipal Building Tribunal. 415
+CHAPTER XXHI Regulation of Building Uses Prohibition on change of use of building.
+416. Power lo prevent use of premises in particular areas.
+417. Hospital, nursing home, clinic, etc., not to be established without permission. 4IS, Factory, etc., not to be established without permission. 419, Warehouses, godowns, goods trasportbusiness,ctc„ not lobe established wiihoutpermission. Eating
+420. houses, etc., not to be established without permission. Theatres, circuses, exhibitions, and places of public amusement not to be established without permission. 422, Permission in case of markcls, shops, etc., along certain traffic corridors.
+423. Permission in case of other non-residential uses or premises.
+424. Conditions for grant of permission. 425. The Kolkaia Municipal Corporation Aci, I9S0. 563 LIX of 1980.1
+CHAPTER XXiriA Preservation and Conservation of Heritage Buildings Section,
+425A. Owner to maintain, preserve and conserve heritage building..
+425B. Power of Corporation to declare a building as a heritage building.
+425C. Gradation or heritage building.
+425D. Heritage Conservation Committee.
+425E. Powers and functions of Heritage Conservation Committee. 425F, Power of Corporation to require, purchase or take on lease heritage building. 425G. Transfer of right of development for the purpose of acquisition by agreement. 425H. Right of acccss to heritage building acquired by Corporation. 4251. Sub-lease of heritage building.
+425J. Permission of concerned department of State Government before acquisition of heritage building.
+425K. Power to exempt rales and taxes, ctc. an heritage building.
+425L. Agreement with owner of heritage building pending acquisition. 425M, Voluntary contribution andagreement with any voluntary organisation, person orcompany. 425N. Taking over management and control of heritage building. 4250. When heritage building ceases to be heritage building.
+425P. Penalty.
+CHAPTER XXIV Markets and Slaughter-houses
+426. Provision of municipal markets and slaughter-houses.
+427. Use of municipal markets.
+42S. Private markets und shaughter-houses.
+429. Prohibition of business and trade near a market,
+430. Levy of stallage, rent and fee.
+431. Stallage, rent, etc. io be published.
+432. Power to expel person contravening regulations.
+433. Depot for sale of essential commodities.
+434. Power Lo inspect places where unlawful slaughter of animals, etc, is suspected. The Kolkaia Municipal Corporal ion Act, 1980. 564 West Ben. Acl
+CHAPTER XXV Municipal Licences Section
+435. Premises not to be used for non-residential purpose without municipal licence.
+436. Municipal licence for private markets.
+437. Prohibition of keeping market open without licence, etc,
+438. Prohibition of use of unlicenced markets.
+439. Municipal licence for hawking articles, etc.
+440. Municipal licence for sale or flesh, fish or poultry.
+441. Power lo stop use of premises used in contravention of licences. General Powers
+442. Power to call for returns on lands or buildings.
+443. Power to sei^e food or drug, etc.
+CHAPTER XXVI Bus tees -
+444. Power of Corporation to define and to alter limit of bustee.
+445. Improvement schemes.
+446. Acquisition of the right of user.
+447. Work to be executed in a bustee.
+448. Erred of vesting of right of user.
+449. Compensation for vesting.
+450. Survey of btisices, and preparation of record-or-rights etc., by Corporation. 450A. Standard layout plan Tor development of bustee.
+450B. Demolition and removal or building not inconrormity with standard layout plan in bustee.
+450C. Sanction of plan Tor permanent construction in bus lee.
+PART VII
+COMMUNITY HEALTH
+CHAPTER XXVII Vital Statistics
+451. Officer-in-charge and other officers for registration of births and deaths occuring in Kolkata.
+452. Dulies of Ihe Registrar for registration of births and deaths. The Knikata Municipal Corporal ion Act, 1980. 565 LIX of 1980. Section
+453. Registers lo be maintained.
+454. ' Registration of name of child or of alteration ol~ name.
+455. Correction of errors in registers of births or deaths.
+456. Information of birlhs.
+457. Information respecting finding of new-born child.
+458. Information regarding deaths.
+459. Medical practitioner lo certify cause or death.
+460. Duties of police in regard to unclaimed corpses.
+461. Sextons, etc.. not lo bury, etc., corpse.
+CHAPTER XXVIII Disposal of Ihe Dead
+462. Registration of places for disposal of ihe dead.
+463. Provision for and registration or new ptaccs for disposal of the dead.
+464. Permission for opening new place for disposal or the dead or reopening of place.
+465. Power lo require closing of burning and burial grounds.
+466. Power to direct reopening of any place closed for the disposal of the dead.
+467. Prohibitions regarding burials within places of worship and exhumation.
+468. Acts prohibited in connection with disposal of dead.
+469. Disposal of dead animals.
+CHAPTER XXIX Restraint of Infection
+470. Corporation to lake measures for prevention and checking of dangerous diseases.
+471. Obligation to give information of dangerous disease.
+472. Power of Municipal Commissioner to inspect a placc and take measures lo prevent spread of dangerous disease.
+473. Power or Municipal Commissioner to remove palieul to hospital in certain cases,
+474. Power nf Municipal Commissioner to disinfect building, tank, pool or well.
+475. Power of Municipal Commissioner to destroy infectious huts or sheds,
+476. Power of Municipal Commissioner to close lodging and eating houses,
+477. Power of Municipal Commissioner Lo restrict or prohibit sale or food or drink.
+478. Control over wells and tanks, elc, The Kolkaia Municipal Corporal ion Act, 1980. 566
+479. Special measures in case or ouL-brcak of dangerous or epidemic diseases. 567 The Kolkata Municipal Corporation Act, 1980. West Ben. Act Disposal of infectious corpses. Means for disinfection, Special conveyance for carrying of infected persons. Contamination and disinfection of public conveyance. Driver of conveyance not bound to carry persons suffering from dangerous disease. Infccted building not to be let without being first disinfected. Disposal of infected orticlcs without disinfcciion. Infccted clothes not lo be seni lo washerman or laundry. Prohibition of making or selling of food, etc., or washing of clothes by infected persons. Duly of persons suffering from dangerous disease. . CHAPTER XXX Environmental Sanitation and Public Safety A. Duties and General Powers Duties of Corporation in relation to environmental sanitation. Power lo inspect premises for sanitary purposes. Power lo require cleansing and lime washing of building to be done. Power lo require improvement or insanitary huvs and sheds. Power lo require cleansing of untenanted premises. Power to prohibit use of buildings or rooms in buildings unfit for human habitation. Power Lo direci the filling up, elc., of unwholesome wells, pool, etc. Power lo regulate excavations. Power to require trees, hedges, elc. Lo be trimmed. B. Regulation of Public Bathing, Washing, etc . Regulation of use of places Tor public bathing, elc. Prohibition of bathing, etc., contrary lo order. Prohibition of corruption of wuier by sleeping therein animal or oLher matter, etc. Prohibition of . corruption of water by chemicals, elc. . Prohibition against washing by washermen. C, Public Conveniences and Latrines and Urinals . Public latrines, urinals, elc. Conslruclion of latrines and urinals. LIX of 1980. The Kolkaia Municipal Corporation Aci, I9S0. 568 Scclion 506, Lairilies and urinals, cic., iri new buildings.
+507. Latrines and urinals for labourers, elc,
+508. Provision of latrines and urinals for markets, elc, 509, Other provisions as lo private latrines. D. Ccn era! Provisions
+510. Prevention of adulteration of food, drugs and cosmetics.
+511. Municipal Commissioner to provide for inspection of animals, etc., exposed for sale.
+512. Control of pollution. E. Prevention of Fire
+513. Stacking or collecting inflammable materials.
+514. Care or naked lights,
+515. Discharging fire-works, fire-arms, elc. F. Nuisances 5 J 6. Prohibition of nuisances. 517, Power Lo require removal or abatement of nuisance. " 517A. Power lo remove nuisance.
+518. Power to require buildings, wells, etc., to be rendered safe.
+CHAPTER XXXI Animals and Birds
+519. Premises nut to be used for keeping animals, birds, etc.. without licence.
+520. Seizure of certain animals or birds.
+52. Registration and control of dogs.
+522. Power lo destroy dogs or animals.
+523. Power lo stop nuisanccs front animals.
+CHAPTER XXXII Improvement
+524. Removal or congested buildings.
+525. Power to require improvement of buildings unfit for human habitation.
+526. Enforcement or notice requiring execution or works of improvements.
+527. Power Lo order demolition of buildings unfit Tor human habitation.
+528. Improvement scheme.
+529. Matters Lo be provided in an improvement scheme.
+530. Submission of improvement scheme to (he Corporation Tor approval and to ihe State Government Tor sanction. Section West Ben, Act
+531. Re-housing schcmc. 569 The Kolkaia Municipal Corporation Act, I9S0.
+532. Improvement scheme and re-housing schcme lo comply wicli the master plan and zonal ■u development plan.
+533. Power lo acquire land mid building Tor improvement.
+534. Execution of an improvement scheme,
+PART VIII PltOPEItTIES OK TI1E COKFORATtON
+CHAPTER XXXIII Acquisition and Disposal of Property
+535. Acquisition of property.
+536. Acquisition of immovable property by agreement.
+537. Procedure when immovable properly cannot be acquired by agreement.
+538. Power lo hire or take on lease immovMblc property.
+539. Disposal of property.
+540. Inventory of Ihe properties of the Corporation.
+CHAPTER XXXIV Commercial Projects
+541. Power to undertake commercial projects.
+542. Mailers to be provided for by schemes for commercial projects.
+PART IX written permissions
+543. Signature, conditions, duration, suspension, revocation, etc., of liccnces and written permissions. B. Entry and inspection
+544. Powers of entry and inspection.
+545. Power Lo enter land, adjoining land in relation to any work.
+546. Breaking into building.
+547. Time of making entry.
+548. Consent ordinarily lo be obtained,
+54P. Regard Lo be had to social or religious usages. L5I7X0 o f 1T9h8e.K olkata Municipal Corporation Act, 1980. West Ben. Act C. Public notices and advertisements Seciion
+551. Public nolices how to be made known.
+552. Newspapers in which advertisements or noticcs to be published. I). Evidence
+553. Proof of consent, etc. of Mayor-in-Cotmcil, Municipal Commissioner or any oilier officer of ihe Corporation. I I, Noti ces, et c.
+554. Nolices. cic. to fix reasonable lime.
+555. Signature on notices, etc., may be stamped.
+556. Nolices, clc., by whom to be served or issued,
+557. Service or notices, ctc. F. Enforcement of orders to execute work, etc.
+558. Time for complying with requisition or order, and power of Municipal Commissioner lo enforcc requisition or order in default.
+559. Submission of objections lo comply wiih noticc. G. Recovery of expenses
+560. Power of Corporation lo enter into agreement Tor payment of expenses in instalments.
+561. Power of corporation lo dcelare certain expenses lo be improvement expenses.
+562. Improvement expenses, how recoverable and by whom payable.
+563. Recovery of improvement expenses paid by occupier.
+564. Right of owner or occupier lo redeem charge for improvement expenses.
+565. Execution of work by occupier on Ihe failure of owner.
+566. Relief to receivers, agents and trustees. H. Payment of Compensation
+567. General power of Corporation to pay compensation.
+568. Compensation to be paid for damage to properly of Corporation.
+7. Recovery of expenses or compensation in case of dispute
+569. Reference by Corporation to Couri of Small Causes or lo High Courl in ecrtain cases of recovery of expenses.
+570. Application to Court of Small Causes or lo High Court in certain cases of paymeni of expenses or compensation.
+571. Recovery of expenses or compensation determined under seciion 570.
+572. Recovery of expenses or compensation by suit in Court. /. Recovery of certain dues . Recovery of cerlain dues of Corporal ion. 77if Kolkata Municipal Corporation Act, 19HO. 571 K. Obstruction to owner by occupier Section 574, Application lo Court of Smnll Causes by owner when occupier prcvcnLs from complying with Aci, etc. L. Proceedings before the Court of Small Causes
+515. Procedure in Court of Small Causes.
+576. Fees in proceedings before Small Causes Courts,
+577. Repayment of half or fees on settlement before hearing.
+578. Territorial jurisdiction of Courts of Small Causes. M. Magirtrates and proceeding before Magistrates
+579. Municipal Magistrates.
+580. Cognizance of offences,
+581. Power of Municipal Magistrate Lo hear cases in abscnce of accused summoned Lo appear.
+582. Limitation of time for prosecution,
+583. Complaint regarding nuisances and procedure therefor.
+584. Power of Municipal Magistrate to direct payment of fine and demolition of unlawful work. " <V. Legal proceedings
+585. Power lo institute, etc., legal proceedings and oblain legal ndvice.
+586. Notice, limitation and tender of amends in suits against ihe Corporation, etc.
+587. Indemnity. O. Powers and dutice of Police-Officers
+588. Co-operation of the police. 589- Power of police to arrest offenders. P. General Provisions
+590. Validity of notices nnd other documents.
+591. Admissibilily of document or entry as evidence.
+592. Evidence of officer or employee of the Corporation.
+593. Prohibition against obstruction of Mayor or any municipal authority, etc,
+594. Prohibition against removal of mark.
+595. Prohibition against removal or obliteration ornotice.
+596. Prohibilion against unauihorised dealings with public place or materials.
+597. Liability of Municipal Commissioner, ctc. for loss, waste or misapplication of Municipal Fund or Properly,
+598. Councillors and officers and other employees of Hie Corporation lo be public servants.
+599. Other laws not to be disregarded. LIX of 1980.1 TheC KHoAlkPaTtEa RM XuXniXciVpaI lR Cuolersp aonrda tRioeng uAlcatli. oIn9sS 0. 572 Section
+600. Power lo make rules.
+601. Power to amend Schedule.
+602. Power to make regulations,
+603. Condition precedent to the making of regulations.
+604. Regulations to be subject to approval or Stale Government.
+605. Power oI" State Government io cancel or modify regulations.
+606. Supplemental provisions respecting regulations.
+607. Penalty for breaches of regulation.
+608. Rules and regulations to be available for inspection and purchase.
+609. Doubts as lo powers, duties or functions of municipal authorities.
+CHAPTER XXXVII Offcnccs and penalties
+610. Punishment for ccriain offences.
+611. Punishment Tor acquiring share or interest in contract, clc., wilh the Corporation,
+612. Fine for not paying tax under Chapter XII or Chapter XIV.
+613. Fine Tor pulling buildiug lo any use other than thai for which a licence has been granied.
+614. Penally for obstructing coniraclor.
+615. Penally for causing damage lo property belonging lo Corporation.
+616. Penally on methors, elc. withdrawing from work wilhoul notice.
+617. Punishment of imprisonment in default of payment of fine,
+618. General penally.
+619. Offences by companies.
+619A. Certain offences Lo be cognizable,
+620. Prosecutions.
+621. Compounding of offences.
+CHAPTER XXXVIII Supplemental Provisions A. Extension of Act to other areas and inclusion or exclusion of areas within or from Kolkata.
+622. Power of Stale Government to notify intention to extend Acl to other areas,
+623. Power of Stale Government to extend Act after considering objections.
+624. Effect of extension of Act.
+625. Power of Si ale Government to include or exclude certain areas within Kolkata or from Kolkata,
+626. Effect of inclusion or exclusion. West Ben. Acl LIX of 1980. B. Special provisions as to land and buildings in Hastings Section
+627. Control by General Officer Commanding ilie Presidency District over Government land and buildings.
+628. Sanction of Central Government required for erection of masonry building.
+629. Demolition or alteration of buildings erected without such sanction,
+630. Such sanction not Lo bar other provisions of Acl. C. Savings
+631. Savings as to certain suits and proceedings. 631 A. Saving as to holding of certain office. D. Miscellaneous and transitory provisions
+632. Provisions or this Chapter to override other provisions.
+633. Transitory provisions as lo Howrali Municipality.
+634. Removal uf difficulties.
+635. Repeal and savings.
+635A. Special provision for municipalities included ivrithin Kolkala.
+
 ## Provision 636
 
 636. Transitory provision. - Schedule I.— Kolkata, Boundaries. Schedule II.— Wards of ihe Corporation. Schedule III.— {Omitted). Schedule IV.—■ Profession, irade nnrf calling. Schedule V.— PART). Purposes for which premises may not he used without permission.
@@ -178,6 +632,9 @@ Explanation.—The expression "offence against the Stale" shall mean an of H Q. 
 (b) lhe manner in which lhe Municipal Service Commission shall perform lhe duties imposed upon it by or under this Acl;
 (c) the number of officers and other employees of lhe Municipal Service Commission and their salaries and allowances; and
 (d) lhe terms and conditions of service including discipline, control and conduct of officers and other employees of lhe Municipal Service Commission. '
+
+## Provision 27
+
 27. '(1) The salaries and allowances, if any, of lhe members of the Municipal Service Commission and the officers and other employees thereof shall be paid allowances of from Lhe Municipal Fund. - members of l(2) The Stale Government may, by notification, fix lhe amount of ihe Municipal contribution payable by Lhe Howrah Municipal Corporation -or the Siliguri Commission Municipal Corporation or the Asansol Municipal Corporation or the nnd ils Chandemagore Municipal Corporation •'or the Durgapur Municipal Corporation or any municipality or noLified area authority, as the case may be, employees lo in respect or services rendered by the Municipal Service Commission constituted under sub-section (1) of section 26 for selection oflheir personnel Fund. undersub-section (5 A) or section 26 and such contribution shall be credited to the Municipal Fund or the ""Kolkata Municipal Corporation. iC. Municipal Vigilance Authority S27A. (1) The Stale Government shall, by notification, and on.such terms and conditions as il thinks fit, appoint a person as the Vigilance Authority Municipal rorinquiringinio any complaint ofcorruplion, misconduct, lack or integrity or Authority. any oiher kind of malpractice or misdemeanour on the part of any officer or other employee of the Corporation: The Kolkaia Municipal Corporal ion Act, 1980. 600 VVesl Ben. Act (Pari 11,—Constitution and Government -—Chapter III.— Organization nf the Corporation.—C. Municipal Vigilance Authority.—Section 27A.)
 Provided thataperson appointed as the Vigilance Authority shall hold office Tor a term of two years which may be e I ended Tor a period not exceeding one year and shall, on Lhe expiration of liis term of office, be ineligible for re-appointment to dial office:
 Provided farther (hoi no Councillor or Alderman and no officer or other employee or lhe Corporation shall be eligible lobe appointed as the Vigilance Authority. *(2) The Vigilance Authority shall be a person who is or has been a member of any AH-India Service.
@@ -801,6 +1258,9 @@ Provided lhal the Municipal Commissioner may apportion the amount of 'property l
 (4) Notwithstanding the vesling of any land in the Slate under the 'Kolkaia Thika Tenancy (Acquisition and Regulation) Acl, 1981, in lhe case of any land Wcsl XXXV comprised in a thika lenaney, ihe 'property lax assessed in respeel of such land and m i. any hut or building made thereon shall tie primarily leviable upon lhe thika tenant.
 194. (I) If the annual valuation of any land or building excceds the amounl - calculated on the basis of the rent of such land or building payable to the person upon whom lhe 'property lax on such land or building is leviable Lax under seclion 193, such person shall be cnlilled lo receive from his lenanl lhe difference helwecn lhe umoum of lhe 'properly ui\ on such land or huilding and lhe amounl which would be leviahlc iT the 'Iproperly tax on such land or re Id buildi/ig were calculated on the ba.sis of lhe rent payable to him. lkata Municipal Corporalion Acl. 1980. < 1980. (Port I I'.'—■ Taxation—Chapter XII.—Powers of Taxalion and property taxes,—G. Incidence' ant! payment of property tax on lands and buildings.— Sections 195. 196.)
 (2) If lhc annual valuation of any land or building which is sublet exceeds lhc; amouni calculated on lhe basis of rem of such land or building payable to lhe tenant by his subtenant or to the subtenant by (lie person holding under him, llie tenant or the subtenant shall be entitled to receive from his subtenant or the person holding under him. as ihe case may he, lhc difference between any sum recovered under this Acl frnni such tenant or subtenant and the amount of properly lax on such land or building which would he leviable if ihe annual valuation or such land or buiJding were calculated on the basis of rent payable mihe tenant by his subtenant or ilic subtenant by ihe person holding under him,
+
+## Provision 195
+
 195. (I) On lhe failure to recover any sum due on account of 'properly tax| on any land or building from ihe person primarily liable therefor under scclion. -the Municipal Commissioner shall, notwithstanding anything contained in lhe West Bengal Premises Ten ancy Act, or in any other law for the time hcing in force, recover) front every occupier or such land or building, by attachment of ihe rem payable by such occupier, a portion of lhe total sum due which bears, as nearly as may be. ihe same proportion to lhai sum as lhe lejil annually payable hy such occupier hears to tlieioial amount of rem annually payable in respect oT the whole of such land or building.
 (2) An occupier, from whom any sum is recovered under sub-seclion (1). shall he entitled to be reimbursed hy the person primarily liable Tor the payment of such sum. and may. in addition to having recourse lo olher remedies thai may be open lo him, deduct the amouni so recovered from the amouni oT any rent becoming due from time to lime from him to such person. "'196. (1) Save as otherwise provided in ihis Act. lhe 'property-tax on any land or building under ihis Chapter shall he paid by the person liable for the payment thereof.in quarterly instalments and, for the purposes or ihis section each quarter shall be deemed io commence on the first day or April, lirsi day nf July. first day of Octobcr, and first day of January, of a year.
 (2) The Municipal Commissioner shall cause to be preserved to llic ■person liable lor payment of llie 'properly lax a comprehensive bill in respect ol such rale lobe paid in quarterly instalments, showing separately Bon. Act The Kolkata Municipal Corporaiion Acr, 79(90, (Part IV.—Taxation.—Chapter XII.—Powers of Taxation and property taxes.—G. Incidence and payment of property lax on hinds and fmiUiiitg.v.—Sections 197, I9S.) llic amounl of (lie 'properly taxi due against each quarter and ilie dale ? on which the 'properly tax J for each quarter is due. Such bill shall be sent hy post under certificate of posting orhy couricr agency lo llic person liable for payment ol the 'property lax not later than the 31st day of May.
@@ -1894,10 +2354,6 @@ Provided lhat nothing in lliis stib-seciion shall be deemed—
 (3) The Municipal Commissioner may in accordance with such regulations as may be made by the Corporation in this behalf require lhe owner or the occupier orany licensed private markel lo provide approach roads or passage or pave, drain or light lhe same or provide such conveniences for lhe use of persons resorting Lo such markets as lie may deem fit.
 429. (I) No animal or article shall be sold or exposed for sale by a hawker or Prohibitio squaiier wiihin a distance of forty-five metres from iheouiward confines of any municipal market or licensed private markel without the permission of the near a Municipal Commissioner. market.
 (2) Any person contravening the provisions of sub-section (I) and any animal or article exposed for sale by such person may be summarily removed by or under the orders of the Municipal Commissioner by a Police Officer or any officer or employee of lhe Corporation appointed by him in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/west-bengal/1979-west-bengal-the-west-bengal-town-and-country-planning-and-development-add06d12e8-e3469635f238#Provision 31]]
 
 ## Provision 430
 

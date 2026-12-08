@@ -56,6 +56,11 @@ Provided that the Chief Controller may relax the requirements of qualifications 
 
 3. General exemptions.–Nothing in these rules shall apply to vessel(s) which form part of a processing plant. For the purpose of this rule, vessels forming part of a processing plant shall mean vessel(s) in which a unit process or unit operation is carried out and vessel(s) which contain, as a process requirement, compressed gas received from and consumed in the same processing plant, provided that the water capacity of the vessel(s) shall be such that the gas stored therein at the maximum working pressure shall not exceed the requirement for feeding the consuming point(s) for a period not exceeding sixteen hours at the designed flow rate.
 
+## Provision 7
+
+7. Purging of pressure vessels used for flammable gases.-(1) Before using any new vessel or before the refilling of any existing vessel which has been made gas-free, air contained therein shall be purged by an inert gas or by the gas for which the vessel is to be used.
+(2) If the vessel is purged by means of a flammable gas, the flammable mixture so formed shall be vented from the vessel only after taking adequate precautions to prevent its ignition.
+
 ## Provision 9
 
 9. Supervision and Operation within the licensed premises.—The operation of the licensed premises shall be under the supervision of persons having knowledge of the equipments being used in the premise and who are trained in handling the compressed gas, and other operators shall be conversant with the hazards associated with the compressed gas and fire fighting operation.

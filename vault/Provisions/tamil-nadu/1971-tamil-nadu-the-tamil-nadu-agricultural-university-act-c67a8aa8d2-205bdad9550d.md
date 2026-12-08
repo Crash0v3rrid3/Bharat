@@ -215,6 +215,10 @@ FUNDS AND ACCOUNTS
 (2) The moneys in the General Fund shall be invested in the securities specified in clauses (a) to (d) of section 20 of the Indian Trusts Act, 1882 (Central Act II of 1882).
 (3) The University shall furnish such statements, accounts, reports and other particulars relating to any grant made by the Government and its utilization, as the Government may require.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 29
 
 29. Other funds.—The University may have such other funds as may be prescribed by the statutes.

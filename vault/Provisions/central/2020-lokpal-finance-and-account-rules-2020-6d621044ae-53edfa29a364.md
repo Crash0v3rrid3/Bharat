@@ -22,6 +22,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) ―section‖ means the section of the Act.
 (2) words and expression used herein and not defined but defined in the Act shall have the same meaning as assigned to them in the Act.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/central/8e9096baca8ecb64-d7d9949f070b]]
+
 ## Provision 3
 
 3. Preparation, formulation and submission of the Budget.—The formulation of budget shall be regulated in accordance with the provisions of sub-rule (3) of rule 43 of General Financial Rules, 2017 read with article 112 to 116 of the Constitution;
@@ -33,4 +37,8 @@ Explanation.- For the purpose of these rules,-
 (ii) the Central Government Accounts (Receipts and Payments) Rules 1983;
 (iii) the Civil Account Manual;
 (iv) the General Financial Rules, 2017. F. No. 407/03/2015-AVD-IV(B) RASHMI CHOWDHARY, Addl. Secy.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/central/8e9096baca8ecb64-d7d9949f070b]]
 

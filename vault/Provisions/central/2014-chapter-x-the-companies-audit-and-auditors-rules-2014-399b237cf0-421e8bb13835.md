@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. — (1) These rules may be called as the Companies (Audit and Auditors) Rules, 2014.
 (2) They shall come into force on the 1st day of April, 2014.
+
+## Provision 2
+
 2. Definitions.- (1) In these rules, unless the context otherwise requires,-
 (a) “Act” means the Companies Act, 2013 (18 of 2013);
 (b) “Annexure” means the Annexure enclosed to these rules;
@@ -22,6 +25,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “Form” or “e-Form” means a form set forth under these rules which shall be used for the matter to which it relates;
 (e) “section” means section of the Act.
 (2) The words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act or in the said rules.
+
+## Provision 3
+
 3. Manner and procedure of selection and appointment of auditors.- (1) In case of a company that is required to constitute an Audit Committee under section 177, the committee, and, in cases where such a committee is not required to be constituted, the Board, shall take into consideration the qualifications and experience of the individual or the firm proposed to be considered for appointment as auditor and whether such qualifications and experience are commensurate with the size and requirements of the company:
 Provided that while considering the appointment, the Audit Committee or the Board, as the case may be, shall have regard to any order or pending proceeding relating to professional matters of conduct against the proposed auditor before the Institute of Chartered Accountants of India or any competent authority or any Court.
 (2) The Audit Committee or the Board, as the case may be, may call for such other information from the proposed auditor as it may deem fit.
@@ -41,6 +47,9 @@ Explanation.- For the purposes of this rule, it is hereby clarified that, if the
 (c) the proposed appointment is within the limits laid down by or under the authority of the Act;
 (d) the list of proceedings against the auditor or audit firm or any partner of the audit firm pending with respect to professional matters of conduct, as disclosed in the certificate, is true and correct.
 (2) The notice to Registrar about appointment of auditor under fourth proviso to sub-section (1) of section 139 shall be in Form ADT-1.
+
+## Provision 5
+
 5. Class of Companies.- For the purposes of sub-section (2) of section 139, the class of companies shall mean the following classes of companies excluding one person companies and small companies:-
 (a) all unlisted public companies having paid up share capital of rupees ten crore or more;
 (b) all private limited companies having paid up share capital of rupees twenty crore or more;
@@ -76,6 +85,9 @@ I II III 10 years (or more than 10 years) 3 years 13 years or more 9 years 3 yea
 ## Provision 8
 
 8. Resignation of auditor. —For the purposes of sub-section (2) of section 140, when an auditor has resigned from the company, he shall file a statement in Form ADT-3.
+
+## Provision 9
+
 9. Liability to devolve on concerned partners only.- In case of criminal liability of any audit firm, the liability other than fine, shall devolve only on the concerned partner or partners, who acted in a fraudulent manner or abetted or, as the case may be, colluded in any fraud.
 
 ## Provision 10
@@ -101,6 +113,9 @@ Provided further that in the event of acquiring any security or interest by a re
 12. Duties and powers of the company’s auditor with reference to the audit of the branch and the branch auditor. — (1) For the purposes of sub-section (8) of section 143, the duties and powers of the company’s auditor with reference to the audit of the branch and the branch auditor, if any, shall be as contained in sub-sections (1) to (4) of section 143.
 (2) The branch auditor shall submit his report to the company’s auditor.
 (3) The provisions of sub-section (12) of section 143 read with rule 12 hereunder regarding reporting of fraud by the auditor shall also extend to such branch auditor to the extent it relates to the concerned branch.
+
+## Provision 13
+
 13. Reporting of frauds by auditor.- (1) For the purpose of sub-section (12) of section 143, in case the auditor has sufficient reason to believe that an offence involving fraud, is being or has been committed against the company by officers or employees of the company, he shall report the matter to the Central Government immediately but not later than sixty days of his knowledge and after following the procedure indicated herein below:
 (i) auditor shall forward his report to the Board or the Audit Committee, as the case may be, immediately after he comes to knowledge of the fraud, seeking their reply or observations within forty-five days;
 (ii) on receipt of such reply or observations the auditor shall forward his report and the reply or observations of the Board or the Audit Committee along with his comments (on such reply or observations of the Board or the Audit Committee) to the Central Government within fifteen days of receipt of such reply or observations;
@@ -182,5 +197,8 @@ VERIFICATION I, ………………, Proprietor/Partner of …………………�
 
 **Citation candidates**
 
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 143]]
+- [[Provisions/additional/rules/central/14ccf2a694fe7a5d-640ccad379bd#Provision 13]]
+- [[Provisions/additional/rules/central/14ccf2a694fe7a5d-640ccad379bd#Provision 4]]
+- [[Provisions/additional/rules/central/14ccf2a694fe7a5d-640ccad379bd#Provision 7]]
+- [[Provisions/additional/rules/central/14ccf2a694fe7a5d-640ccad379bd#Provision 8]]
 

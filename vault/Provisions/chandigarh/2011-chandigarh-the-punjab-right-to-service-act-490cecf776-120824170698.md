@@ -101,10 +101,6 @@ Provided that till such time the Commission is not constituted by the State Gove
 (5) The salaries and allowances payable to and other terms and conditions of service of the Chief Commissioner and the Commissioners shall be the same as those of the State Chief Information Commissioner and the State Information Commissioners respectively as laid down in sub-section (5) of section 16 of the Right to Information Act, 2005. All provision of the aforesaid sub-section shall apply mutatis mutandis to the Chief Commissioner and the Commissioners appointed under this Act.
 (6) The State Government shall provide the Commission with such officers and employees as may be necessary for the efficient performance of the Commission under this Act. The salaries, allowances and conditions of service of the officers and other employees so appointed shall be such as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 16]]
-
 ## Provision 16
 
 16. Removal and suspension of the Chief Commissioner or a Commissioner from office in certain circumstances.—(1) The State Government may remove the Chief Commissioner or any Commissioner from office after complying with the provisions of sub-section (2), if he has,-

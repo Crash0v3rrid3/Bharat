@@ -11,6 +11,12 @@ Original: [[Statutes/punjab/1965-punjab-the-punjab-labour-welfare-fund-act-af8c7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extend and commencement. -- (1) This Act may be called the Punjab Labour Welfare Fund Act, 1965.
+(2) It extends to the territories which, immediately before the 1st. day of November 1966, were comprised in the State of Punjab, excluding the territory transferred to the Union Territory of Himachal Pradesh under Section 5 of the Punjab Reorganisation Act 1966 (31 of 1966).
+(3) It shall come into force on the first day of July, 1965.
+
 ## Provision 2
 
 2. Definitions. -- In this Act, unless the context otherwise requires –
@@ -31,11 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (10) “unpaid accumulations” means all payments due to the employees but not made to them within a period of the commencement of this Act, including the wages, bonus and gratuity legally payable, but not including the amount of contribution, if any, paid by an employer to provident fund established under the Employees Provident Fund Act, 1952;
 (11) “wages” means wages as defined in clause (6) of section 2 of the Payment of Wages Act, 1936;
 (12) “Welfare Commissioner” means the Welfare Commissioner appointed under section 14.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 3
 
@@ -77,10 +78,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) of any vacancy or defect in the constitution or the Board; or
 (b) of any defect or irregularity in the nomination of a person acting as a member thereof; or
 (c) of any defect or irregularity in such act or proceeding, not affecting the merits of the case.
+
+## Provision 7
+
 7. Term of office, casual vacancies and resignation. -- The term of office of a member of the Board shall be three years commencing on the date on which his nomination is notified in the official Gazette:
 Provided that a member nominated to fill a casual vacancy shall hold office for the unexpired portion of the term of office of the member in whose place the former is nominated.
 (2) A member of the Board, including the Chairman thereof, may resign his office by notifying in writing his intention to do so to the State Government, and on such resignation being accepted by the State Government, he shall be deemed to have vacated his office.
 (3) If a vacancy arises in the office of the Chairman, or a member of the Board whether by death, resignation, removal or otherwise, the vacancy shall be filled up by the State government in accordance with provisions of section 4.
+
+## Provision 8
+
 8. Procedure at the meeting of the Board. -- (1) The Chairman, and in his absence, a member of the Board nominated by the State Government shall preside at a meeting of the Board.
 (2) All questions at a meeting of the Board shall be decided by a majority of the members of the Board present and voting:
 Provided that in the case of an equality of votes, the Chairman or the person presiding, as the case may be, shall, in addition to his vote as a member have a second or casting vote.
@@ -102,6 +109,9 @@ Provided that the Board shall not be liable to pay any sum in excess of that pai
 (7) If a claim for payment is refused, the employee shall have a right of appeal to the Court of District Judge and Board shall comply with any order made in appeal. An appeal shall lie within sixty days of the decision of the Authority.
 (8) The decision of the Authority, subject to the appeal aforesaid, and the decision in appeal shall be final and conclusive as to the right to receive payment, the liability of the Board to pay and also as to the amount, if any.
 (9) If no claim is made within the time specified in sub-=section (5) or a claim has been duly refused a aforesaid by the Authority or on appeal by the Court, then the unpaid accumulations in respect of such claim shall accrue to, and vest in, the State as boan vacantia, and shall thereafter, without further assurance, be deemed to be transferred to, and form party of, the Fund.
+
+## Provision 10
+
 10. Vesting and application of Fund. -- (1) The Fund shall vest in, and be held and applied by, the Board as trustees subject to the provisions and for the purposes of this act. The moneys therein shall be utilized by the Board to defray the cost of carrying out measures, which may be specified by the State Government from time to time to promote the welfare of the labour and of their dependants.
 (2) Without prejudice to the generality of sub-section (1), the money in the Fund may be utilized by the Board to defray expenditure of the following: -
 (a) community and social education centers including reading rooms and libraries;
@@ -118,36 +128,84 @@ Provided further that unpaid accumulations and fines shall be paid to the Board 
 (3) The Board may, with the approval of the State Government make a grant of the Fund to any local authority or any other body except as employed in aid of any activity for the welfare of labour an of their dependants approved by the State Government
 (4) If any question arises whether any particular expenditure is or is not debitable to the Fund, the matter shall be referred to the State Government and decision of the State Government on such reference shall be final.
 (5) It shall be lawful for the Board to continue any activity financed from the welfare fund of any establishment if the said fund is duly transferred to the Board.
+
+## Provision 11
+
 11. Power of Board to Borrow. -- The Board may, with the pervious sanction of the State Government, and subject to the provisions of this Act and to such conditions as may be specified in this behalf, borrow any sum required for the purposes of this Act.
+
+## Provision 12
+
 12. Investment of Fund. -- Where the Fund of any portion thereof cannot be applied for some time for the p purposes of this Act, the Board shall invest the same in such manner and in such securities as may be prescribed.
+
+## Provision 13
+
 13. Power of State Government to give directions to the Board. -- The State Government may give the Board such directions as in its opinion are necessary or expedient in connection with expenditure from the Fund or for carrying out the other purposes of this Act; and it shall be the duty of the Board to comply with such directions.
+
+## Provision 14
+
 14. Appointment and powers of Welfare Commissioner. -- (1) There shall be a Welfare Commissioner to be appointed by the Board with the previous approval of the State Government who shall be the principal executive officer of the board.
 (2) Notwithstanding anything contained in sub-section (1), the first Welfare Commissioner shall be appointed by the State Government as soon as practicable after the passing of this Act for a period not exceeding five years and on such conditions as the State Government thinks fit.
 (3) It shall be the duty of the Welfare Commissioner to ensure that the provisions of this Act and the rules made thereunder are duly carried out and for this purpose he shall have the power to issue such orders not inconsistent with the provisions of this Act and rules made thereunder as he deems fit, including any order authenticating and implementing the decisions taken by the Board under this Act or rules made thereunder.
+
+## Provision 15
+
 15. Appointment of Inspector. -- The State Government may appoint Inspectors to inspect records in connection with the sums payable into the Fund.
 (2) Any Inspector may –
 (a) with such assistance, if any, as he thinks fit, enter at any reasonable time any premises for carrying out the purposes of this Act; and
 (b) exercise such other powers as may be prescribed.
+
+## Provision 16
+
 16. Absorption of the existing staff under Labour Commissioner. -- The Board shall take over and employ such of the existing staff under the control of Labour Commissioner, Punjab, as the State Government may direct and every person so taken over and employed shall be subject to the provisions of this act and rules made thereunder:
 Provided that—
 (a) during the period of such employment all matters relating to pay, leave, retirement, allowances, pensions, provident fund and other conditions of service of the said staff shall be regulated by the Punjab Civil Service Rules or such other rules as may from time to time be made by the State Government; and
 (b) every such member of the said staff shall have a right of appeal to the State Government against any order of reduction, dismissal or removal from service, fine or any other punishment:
 Provided further that person so taken over may elect within the prescribed period that he desires to be governed by the rules made under this Act in respect of conditions of service of the staff appointed by the Board under this Act, and on his electing to be so governed by the provisions of first proviso shall cease to apply to him.
+
+## Provision 17
+
 17. Appointment of clerical and other staff by Board. -- The Board shall have power to appoint the necessary clerical and executive staff to carry out and supervise the activities financed from the Fund:
 Provided that if any appointment is not agreed to by the majority of the total number of members of Board, the appointment shall be made by the State Government:
 Provided further that the expenses of the staff thus appointed and other administrative expenses shall not exceed a prescribed percentage of the annual income of the Fund.
+
+## Provision 18
+
 18. Power of State Government to remove any person on staff of Board. -- The State Government shall have the power to remove any person whom it may deem unsuitable from the service of the Board.
+
+## Provision 19
+
 19. Power of State Government or Authorized Officer to call for records, etc. -- The State Government or any officer authorized by the State Government in this behalf may call for records of any proceedings which are pending before, or have been disposed of by, the Board for purpose of satisfying itself or himself, as the case may be, as to the legality of such proceedings or of any order made therein and may pass such orders in relation thereto as the State Government or such officer may think fit:
 Provided that no order adversely affecting any person shall be made under this section without giving such person a reasonable opportunity of being heard.
+
+## Provision 20
+
 20. Mode of recovery of sums payable into Fund, etc. -- Any such sums payable into the Fund under this Act, shall, without prejudice to any other mode of recover, be recoverable on behalf of the Board as arrears of land revenue.
 21. Supersession of Board -- (1) If the State Government is satisfied that the Board has made default in performing any duties imposed on it by or under this Act or has abused its power, the State Government may by notification supersede and reconstitute the Board in the prescribed manner:
 Provided that before issuing such notification, the State Government shall give a reasonable opportunity to the Board to show cause why it should not be superseded and shall consider the explanation and objections, if any, of the Board.
 (2) After the Supersession of the Board and until it is reconstituted, the powers, duties and functions of the Board shall be exercised or performed by such officers as the State Government may appoint for this purpose.
+
+## Provision 22
+
 22. Members of the Board, Welfare Commissioner, Inspectors and all officers and servants of Board to be public servants. -- The members of the Board, including the Chairman thereof, the Welfare Commissioner, Inspectors and all officers and servants of Board, shall be deemed to be public servants within the meaning of Section 21 of the Indian Penal Code.
+
+## Provision 23
+
 23. Delegation. -- The Board may, by resolution passed by it at a meeting of the Board, direct that any power or duty which by this Act or by any rule made under this Act is conferred or imposed upon the Board shall, in such circumstances and under such conditions, if any, as may be specified in the direction, be exercised or discharged also by the Welfare Commissioner.
+
+## Provision 24
+
 24. Protecting of persons acting in good faith. -- No suit, prosecution or other legal proceeding shall lie against any person for any thing, which is good faith done or intended to be done under this Act.
+
+## Provision 25
+
 25. Exemptions. -- The State Government may by notification and in pubic interest exempt any class of establishments from al or any or the provisions of this Act subject to such conditions, if any, as may be specified in the notification.
+
+## Provision 26
+
 26. Application of Act to certain establishments of Central and State Government. --This Act shall apply to such establishments belonging to the Central government or any State Government as are referred to in sub-clauses (i) and (ii) of clause (4) of section 2.
+
+## Provision 27
+
 27. Power to make rules. -- (1) The State Government may, by notification and subject to the condition of previous publication, make rules to carry out the purposes of this Act.
 (2) In particular, and without prejudice to the generality of the foregoing power, such rules may be made for all or any of the following matters, namely: --
 (a) the agency for and the manner of collection of sums specified in sub-section (3) of section 3; and the period within which the same shall be paid to the credit of the Fund;
@@ -163,8 +221,4 @@ Provided that before issuing such notification, the State Government shall give 
 (k) the publication of the report of activities financed from the fund together with statement of receipts and expenditures of the Fund and statement of accounts; and
 (l) any other matter which is to be or may be prescribed.
 (3) Every rule made under this section shall be laid as soon ass may be after it is made before the State Legislature while it is in session for a total period of ten days which may be comprised in one session or in two successive sessions, and if before the expiry of the session in which it is so laid or the session immediately following, the Legislature, agree in making any modification in the rule or the Legislature, agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be or no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 

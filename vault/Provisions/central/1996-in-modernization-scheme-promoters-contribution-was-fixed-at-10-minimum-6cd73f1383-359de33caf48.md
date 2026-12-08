@@ -1,0 +1,20 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1996-in-modernization-scheme-promoters-contribution-was-fixed-at-10-minimum:359de33caf48"
+source_text_sha256: "359de33caf488e2c527d446474b859a8dcfa819c99fb6e85954ebb180b6a8dea"
+---
+
+# In modernization scheme promoters contribution was fixed at 10 minimum and quantum of SDF loan should not exceed 60 of eligible project cost dated 12th January, 1996
+
+Original: [[Statutes/central/1996-in-modernization-scheme-promoters-contribution-was-fixed-at-10-minimum-6cd73f1383-359de33caf48]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 3
+
+3. Jn rule J6 of tbc:;;lid rules.- in.·:ti!ulinn and f,w the pr0jccts -~IH il" •'•i hv Ill~ Tcch;~,-~;ocv I n'fnrm:'l ic:;1. Forec:tsl in\!:1n:l.'\-~c..,~­ (I ) in sub-rule ( 1) afler l11c WQrJs "iLs relevant Scheme'', m..:n! coUilcil six per Ct'nl per Olnnltrll": ~lt;dl h\~ the wnrJs "or sponsored' by the Technology Informa inserted. tion r:orcL"ar.ti!lJ! and Assistant Counci, in respect f 1hc scheme 'fvlission t-·fode Project on Sucnr Pro (ii) in cl;m<;e (iv), !he followin.c: proviso sh:tll he in<.cr!cd, nntl Tcchnolo,gy" shall be inserted; "Provid~J llwt or the projects sponS(lit'd bv Tedmo £2) for snb-rulc (6), the following shnli be substituted, log.y 1nftJrmalion, Forec:asling:lflll A..:;<:c.<;sn;cnt namely:- Council, !he repnymen! or lonn tliHln, lhio:; !Ilk. to_!:!elher wilh inleresl thereon, slw!!,.. C111llnl"::-fl~=.' "{6)!<1.) TJ1e Central Governmcut mnv. af!cr considera After the expiry of such period ns may hc dc'citlcd tion of the recOmmcndntion of the Committee ~md by !he C~nlra! Government nftcr due \'erifk:l!it)ll a s n u Y £ ar o th u e n r d e r r e t l a e k v in an !! t d fa f c l s o u r, c h a u n th m o o r u is n e t p o a f y m lo e < n ~n t. to n o a t 5 b }' y e F a i r n s a, n c r i e a c l k o I n n e st d i tu f t r i o o m n S 1 i h lb c i c e c l ( a te IO o a r l d lW ish.' u:i r r - D > \ c li l l l l l e o nl r exceedinJ! the amount required by i.he financial of lhc fund loan amr !he loan frnm t!w -rllnd 18);in.E! ~ s promoter's contribution, as may be d'eter ablc in nnnunl in!>lnlmcnts not cxcccdin;..!- fi-.T in rnirJcJ bv tbe Central Government. number". fb) For the projects sponsored bv Tecl1nology Infor 4. In form-TT, items VJJT. JX, X nncJ Xf:1f!cr thr. wort! nwtion. Forecastim~:mtl Assessment Council. 'lnslil!llion.->', the worcl~ "Teclmolncv lnf-.,nnatil•n. tTJFAC) the Central Go\'ernment may, nfter con Forccnsling:1nd;\~"''""m.:nt (\ t•tlcil·t-TIF-"\(')" ~h:rJ -~idcr:ilion of the recommcmlation of !he Committee be inscr!ecl. <lJ)d other rclev<Jnt factors, authorise payment to s su~ar unUcrl:~kin.c: of such amount of loan not F. No. 1-2/9-l-SDJ.l cxcecdinrt the amount recommended by the Tech nolCI.CY Information. Forccastine and Assessment NAVIN Kq~I.'\R..1 1. Secy. Cound! (TlFAC) m:ly be d~lcrmincd by the Central Government: Foot No(e.-Thc Principal rules were \HliJHs.hccl in liv.:: (Ja1~1t<:: .... of India No.• GSR 752m). dated 27th S!'{Jit•mhrr. 1983 cmd subsequently amenJetl vid'e Ollnlhcr:--
+Provided thnt the nmonnt of loan fl'am lhc f'unct shall not exceed sixty per cent of the cli~iblc project (i) GSR 817(E),,dated 1hc 20th December, 198-1. cost:
+(ii) GSR 838{E), dated the liti November, 19?.5. · (ii GSR 55I(E), dated the 6th May, 1988, Frovidfd furthei that the scliefue Of Joan tO b"B !Frit'!· • !ioncd under clause (b) shall be caterminus with' (iv) GSR 235(E), Jated the 2.fth Anril, 1991. !he duration df 'Mission Mode Project Scheme on
+(v) GSR <<I(E), dated the 28th April, 1992, Su_cor Production Technoloc.ies' of Department of Science and Technology: (vi) GSR 435(E), dalcd lite 6th May, 199-L --·~----~~--~--------------------c Printed by the Manager. Govt. of India Prells-, RiQg Rov.~, Maya Pu:ri. New Delhi·IlOOM and Published by the Coiltro11cr of Publi0411jo-M, Ddhi-110054, 1996 ·i-
+

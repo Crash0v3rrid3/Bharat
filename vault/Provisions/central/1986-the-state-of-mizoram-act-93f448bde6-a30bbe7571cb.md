@@ -181,10 +181,6 @@ Provided that the Governor of Mizoram may, after the appointed day, authorise by
 (a) declare any expenditure incurred out of the Consolidated Fund of the existing Union territory of Mizoram on any service in respect of any period prior to the appointed day during the financial year 1986-87 or in respect of any earlier financial year in excess of the amount granted for that service and for that year as disclosed in the reports referred to in sub-section (1) to have been duly authorised, and
 (b) provide for any action to be taken on any matter arising out of the said reports.
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 29
 
 29. Allowances and privileges of Governor of Mizoram.—The allowances and privileges of the Governor of Mizoram shall, until provision in that behalf is made by Parliament by law under clause (3) of Article 158, be such as the President may, by order, determine.

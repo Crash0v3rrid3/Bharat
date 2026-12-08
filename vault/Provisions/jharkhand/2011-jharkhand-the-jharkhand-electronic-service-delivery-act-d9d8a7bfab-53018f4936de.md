@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ELECTRONIC SERVICE DELIVERY
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 3
 
 3. Duty of the Government to deliver all public services through electronic mode. —
@@ -69,6 +65,9 @@ Provided further that where the State Commissioner is appointed as the State Chi
 (3) The State Chief Commissioner or State Commissioner, may, at any time, by writing under his hand addressed to the Governor, resign from his office;
 Provided that the State Chief Commissioner or a State Commissioner may be removed in the manner specified under section 6.
 (4) Salary, allowances and other terms and conditions of service of the Chief State Commissioner and State Commissioners. — The salary and allowances payable to, and other terms and conditions of service including pension, gratuity and other retirement benefits of, the Chief State Commissioner and . State Commissioners shall be such as may be prescribed by the State Government.
+
+## Provision 6
+
 6. Resignation and removal. -
 (1) The State Chief Commissioner or State Commissioner may, by notice in writing under his hand addressed to the State Government, resign his office:
 Provided that the said State Chief Commissioner or State Commissioner shall, unless he is permitted by the State Government to relinquish his office sooner, continue to hold office until the expiry of three months from the date of receipt of such notice or until a person, duly appointed as his successor enters upon his office or until the expiry of his term of office, whichever is earliest.
@@ -112,6 +111,9 @@ PENALTIES AND APPEAL 11.
 (h) any other matter which may be prescribed.
 CHAPTER V
 MISCELLANEOUS
+
+## Provision 13
+
 13. Act to have overriding effect. -The provisions of this Act shall have overriding effect notwithstanding anything inconsistent therewith contained in any other law for the time being in force. 14. Protection of action taken in good faith. -No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done under this Act or any rule made thereunder. 15. Removal of difficulties.
 (1) If any difficulty arises in giving effect to the provisions of this Act, Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as appear to it to be necessary or expedient for removal of the difficulty:
 (2) Every order made under this section shall, as soon as may be after it is made, be laid before State Legislature. 16. Power of Government to make rules. (1) The Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.

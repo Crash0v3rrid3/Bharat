@@ -103,14 +103,6 @@ CHAPTER II
 REGULATION OF SECURITISATION AND RECONSTRUCTION OF FINANCIAL ASSETS OF BANKS AND
 FINANCIAL INSTITUTIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Registration of asset reconstruction companies.—(1) No asset reconstruction company shall commence or carry on the business of securitisation or asset reconstruction without—
@@ -167,7 +159,7 @@ Provided that the provisions of this sub-section shall not apply where the acqui
 
 **Citation candidates**
 
-- [[Provisions/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641#Provision 8F]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 15]]
 
 ## Provision 5A
 
@@ -196,10 +188,6 @@ Provided that the provisions of this sub-section shall not apply where the acqui
 8. Exemption from registration of security receipt.—Notwithstanding anything contained in sub-section (1) of section 17 of the Registration Act, 1908 (16 of 1908),—
 (a) any security receipt issued by the asset reconstruction company, as the case may be, under sub-section (1) of section 7, and not creating, declaring, assigning, limiting or extinguishing any right, title or interest, to or in immovable property except in so far as it entitles the holder of the security receipt to an undivided interest afforded by a registered instrument; or
 (b) any transfer of security receipts, shall not require compulsory registration.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
 
 ## Provision 9
 
@@ -296,11 +284,6 @@ Explanation.—For the purposes of this sub-section,—
 (13) No borrower shall, after receipt of notice referred to in sub-section (2), transfer by way of sale, lease or otherwise (other than in the ordinary course of his business) any of his secured assets referred to in the notice, without prior written consent of the secured creditor.
 STATE AMENDMENT Jammu and Kashmir and Ladakh (UTs).— Amendment of section 13.—In sub-section (3A), in proviso thereto, omit “or the Court of District Judge under section 17A”. Vide Order No. 3807(E) dated 26th October, 2020, the Union Territory of Jammu and Kashmir Reorganisation (Adaptation of Central Laws) Third Order, 2020 (w.e.f. 26-10-2020) and Vide Union Territory of Ladakh Reorganisation (Adaptation of Central Laws) Order, 2020, notification No. S.O. 3774(E), dated (23-10-2020).
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 69A]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 9]]
-
 ## Provision 14
 
 14. Chief Metropolitan Magistrate or District Magistrate to assist secured creditor in taking possession of secured asset.—(1) Where the possession of any secured assets is required to be taken by the secured creditor or if any of the secured assets is required to be sold or transferred by the secured creditor under the provisions of this Act, the secured creditor may, for the purpose of taking possession or control of any such secured assets, request, in writing, the Chief Metropolitan Magistrate or the District Magistrate within whose jurisdiction any such secured asset or other documents relating thereto may be situated or found, to take possession thereof, and the Chief Metropolitan Magistrate or, as the case may be, the District Magistrate shall, on such request being made to him—
@@ -374,10 +357,6 @@ Provided that the Debts Recovery Tribunal may, from time to time, extend the sai
 (6) If the application is not disposed of by the Debts Recovery Tribunal within the period of four months as specified in sub-section (5), any part to the application may make an application, in such form as may be prescribed, to the Appellate Tribunal for directing the Debts Recovery Tribunal for expeditious disposal of the application pending before the Debts Recovery Tribunal and the Appellate Tribunal may, on such application, make an order for expeditious disposal of the pending application by the Debts Recovery Tribunal.
 (7) Save as otherwise provided in this Act, the Debts Recovery Tribunal shall, as far as may be, dispose of the application in accordance with the provisions of the Recovery of Debts Due to Banks and Financial Institutions Act, 1993 (51 of 1993) and the rules made thereunder.
 17A. Making of application to Court of District Judge in certain cases. Omitted by the Jammu and Kashmir Reorganization (Adaptation of Central Laws) Order, 2020, vide notification No. S.O. 1123(E) dated (18-3-2020) and Vide Union Territory of Ladakh Reorganisation (Adaptation of Central Laws) Order, 2020, notification No. S.O. 3774(E), dated (23-10-2020).
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 65A]]
 
 ## Provision 18
 
@@ -594,9 +573,7 @@ MISCELLANEOUS
 
 **Citation candidates**
 
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 172]]
-- [[Provisions/central/1930-the-sale-of-goods-act-02f1981792-8129ea4ff151#Provision 47]]
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
+- [[Provisions/additional/legislation-act/central/8bcf22e1f3e41493-37a9ba3fcf49#Provision 2]]
 
 ## Provision 31A
 
@@ -658,10 +635,6 @@ Explanation.—For the purposes of this section,—
 (fc) the form and manner of filing particulars of attachment order with the Central Registry and the fee under sub-section (5) of section 26B;
 (g) any other matter which is required to be, or may be, prescribed, in respect of which provision is to be, or may be, made by rules.
 (3) Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 39
 

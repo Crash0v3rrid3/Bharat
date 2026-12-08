@@ -141,10 +141,6 @@ Provided that such repeal shall not affect the previous operation of the said Ac
 18. Amendment of District Boards Acts. Act XIV of 1920.—(1) In section 78 of the Andhra Pradesh (Andhra Area) District Boards Act, 1920, for the words “thirty-one naye paise”, the words “eighteen paise” shall be substituted.
 (2) In sub-section (1) of section 135 of the Telangana District Boards Act, 1955, for the words “thirty-one naye paise” the words “twenty-five paise” shall be substituted.
 
-**Citation candidates**
-
-- [[Statutes/telangana/1956-telangana-the-telangana-district-boards-act-cb88585b8e-e16b51b411c9]]
-
 ## Provision 19
 
 19. Act to override other laws.—The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law for the time being in force, custom or usage having the force of law or contract or judgment, decree or order of a court or other authority.

@@ -77,10 +77,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The State Government may, by notification in the Official Gazette, appoint any person to be a Chief Inspector who shall exercise the powers of an Inspector throughout the State.
 (3) Every Chief Inspector and Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 7
 
 7. Powers of Inspectors.—(1) Subject to any rules made by the State Government in this behalf, an Inspector may, within the local limits for which he is appointed,—
@@ -292,10 +288,6 @@ Provided that the said Act shall, in its application to a home worker, apply sub
 
 38. Certain provisions not to apply to industrial premises.—(1) Chapter IV and section 85 of the Factories Act, 1948 (62 of 1948) shall apply to an industrial premises and the rest of the provisions in that Act shall not apply to any industrial premises.
 (2) Nothing contained in any law relating to the regulation of the conditions of work of workers in shops or commercial establishments shall apply to any establishment to which this Act applies.
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 85]]
 
 ## Provision 39
 

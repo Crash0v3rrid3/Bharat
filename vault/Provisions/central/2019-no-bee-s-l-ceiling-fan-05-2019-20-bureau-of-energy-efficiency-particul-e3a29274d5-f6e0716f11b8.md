@@ -15,43 +15,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.– (1) These regulations may be called the Bureau of Energy Efficiency (Particulars and Manner of their Display on Labels of Electric Ceiling Type Fans) Regulations, 2022.
 (2) They shall come into force on the date of their publication in the Official Gazette.
-2. Definitions.- (1) In these regulations, unless the context otherwise requires,-
-(a) ―Act‖ means the Energy Conservation Act, 2001 (52 of 2001);
-(b) ―Electric Ceiling Type Fan‖ means an appliance notified under Clause (b) of Section 14 of the Act;
-(c) ―Family of models‖ means group of models for which all the performance parameters are same;
-(d) ―Form‖ means a Form appended to these regulations;
-(e) ―label‖ means any written, printed, marked, stamped or graphic matter affixed to, or appearing upon the Electric Ceiling Type Fan;
-(f) ―label period‖ means the validity period of the service value under the energy consumption standard notified by the Central Government under clause (a) of section 14 of the Act and in case the end period of the service value is not specified, it shall be deemed to be valid until a service value is specified by the Central Government;
-(g) ―permittee‖ means a person or agency to whom permission has been granted to affix label under regulation 7;
-(h) ―Schedule‖ means the Schedule annexed to these regulations;
-(i) ―star rating or star level‖ means the grade of energy efficiency displayed on the label of the Electric Ceiling Type Fan based on service value notified by the Central Government under clause (a) of section 14 of the Act;
-(j) ―trader or seller‖ in relation to any Electric Ceiling Type Fan means a person who sells or distributes such fans and includes shopkeeper, trader, manufacturer and permittee who has been given permission to affix label on such Electric Ceiling Type Fans.
-(2) Words and expressions used herein and not defined, but defined in the Act, shall have meanings respectively assigned to them in the Act.
-3. Particulars to be displayed on label.- (1) On every Electric Ceiling Type Fan, the following particulars shall be displayed on its label, namely:-
-(a) the logo of the Bureau of Energy Efficiency;
-(b) name of manufacturer or importer and brand;
-(c) trade name and number;
-(d) model and year of manufacturing or import;
-(e) unique series code;
-(f) power input in watts;
-(g) air delivery in cu m/min;
-(h) service value in cu m/min/Watts;
-(i) star level of Electric Ceiling Type Fan; and
-(j) label period;
-(2) The design, colour, size and content of label shall be as specified in the Schedule annexed to these regulations.
-4. Time limit for display of labels.- (1) A label containing all the particulars specified in regulation 3 shall be displayed on every Electric Ceiling Type fan within a period of six months from the date of coming into force of these regulations.
-(2) On and from commencement of revised energy consumption standards notified by the Central Government under clause (a) of section 14 of the Act, every permittee or trader or seller shall ensure that-
-(a) the electric ceiling type fan put on sale shall display revised star level and revised label period synchronizing with the revised energy consumption standards and the manufacturing year of the Electric Ceiling Type fan shall also be in synchronization with such revised energy consumption standards, and shall not produce the Electric Ceiling Type fan with the previous energy consumption standards;
-(b) all preparatory steps including awareness of the dealers, retailers and consumers, requisite publicity for their education shall be well planned and taken three months in advance of the date of such commencement, under these regulations.
-5. Manner of display of label.- (1) There shall be a label on every electric ceiling type fan which shall be displayed at the point of sale and such label shall be affixed on the electric ceiling type fan in the following manner, namely:-
-(a) Self-adhesive or Printed label affixed on packaging;
-(b) Self-adhesive label affixed on motor.
+
+## Provision 6
+
 6. Permission for display of label.- (1) No star label shall be affixed on a electric ceiling type fan without obtaining the prior permission of the Bureau.
 (2) For the purpose of obtaining permission of the Bureau under sub-regulation (1), an application for registration shall be made for every brand separately as specified in Form I, accompanied by a label security deposit of one lakh rupees, payable online or by any other acceptable electronic mode of payment:
 Provided that in case of small scale industry, label security deposit shall be twenty-five thousand rupees only.
 (3) Every application of the permittee under sub-regulation (2) shall be accompanied by—
 (a) an application fee of two thousand rupees per model, payable online or by any other acceptable electronic mode of payment;
 (b) documents specified in Form II.
+
+## Provision 7
+
 7. Grant of permission. -(1) On receipt of an application under regulation 6 and after being satisfied that all requirements therein are complied with, the Bureau may, within a period as specified in its operation manual on standards and labelling from the date of such receipt, subject to such terms and conditions as are specified in regulation 8, –
 (a) register the brand in Form III or in electronic form; or
 (b) grant permission for affixing label on electric ceiling type fan in Form IV or in electronic form.
@@ -63,6 +38,9 @@ Provided that no application for renewal shall be allowed if it is made one mont
 (6) On receipt of application for renewal under sub-regulation (4) and after being satisfied that all requirements are complied with, the Bureau may, within a period of one month from the date of such receipt, renew permission in Form IV.
 (7) The permittee who seeks permission for continuance to affix label on the existing model of the electric ceiling type fan from the date from which the revised star level comes into force, shall submit only a declaration in Form VI.
 (8) The permittee shall seek permission to affix label afresh, if a new model of the electric ceiling type fan is planned to be launched synchronising with the revised star level, an application for such permission shall be made six months in advance of coming into force of the revised star level.
+
+## Provision 8
+
 8. Terms and conditions for display of particulars on label.- Every permittee, trader and seller shall,-
 (a) comply with the energy consumption standards for electric ceiling type fan notified under clause (a) of section 14 of the Act;
 (b) affix label only on such model of electric ceiling type fan for which permission has been granted;
@@ -72,10 +50,19 @@ Provided that no application for renewal shall be allowed if it is made one mont
 (f) furnish to the Bureau a statement containing details of production of labelled equipment and the accrued labelling fee due for each quarter within the following month of closure of each quarter of the financial year;
 (g) furnish to the Bureau an updated list of authorised distributors, dealers, retailers, sellers appointed to sell its labelled products by 30th day of April of each year;
 (h) comply with such other terms and conditions which the Bureau may specify including those contained in the Bureau’s Operation Manual on Standards and Labelling.
+
+## Provision 9
+
 9. Label fee. - (1) Every permittee shall pay to the Bureau a label fee of one rupee for each label affixed on the electric ceiling type fan;
 (2) The label fee specified under sub-regulation (1) shall be paid annually within one month from the date of closure of each financial year:
 Provided that on failure to pay the label fee within the period so specified, the Bureau shall recover the amount due with interest thereon at ten per cent. per annum from the label security deposit paid under sub-regulation (2) of regulation 6 and if complete labelling fees is not recovered within one year of the last date of submission, the Bureau shall cancel the labels granted to the permittee and publish his name in the national or regional daily newspapers and in electronic means as a defaulter.
+
+## Provision 10
+
 10. Refund of label security deposit. - Subject to the provisions of sub-regulation (2) of regulation 9, the permittee shall be entitled to a refund of the label security deposit, on ceasing to manufacture electric ceiling type fan.
+
+## Provision 11
+
 11. Verification by Bureau.- (1) The Bureau or its designated agency may, either suo motu or on a complaint received by it, carry out verification to ensure that the electric ceiling type fan conforms to the star level and other particulars displayed on its label and that it complies with the other terms and conditions of permission.
 (2) For the purposes of verification, the Bureau or its designated agency may pick up samples at random from the manufacturing facility, warehouse or the retail outlet as it deems fit.
 (3) Where, upon a complaint received under sub-regulation (1), the Bureau is required to carry out verification by challenge testing the electric ceiling type fan in an independent laboratory duly accredited by the National Accreditation Board for testing and calibration laboratories,-
@@ -174,34 +161,4 @@ SEAL OF FIRM Annexure A- II See para 3 of Form II Details of Information
 SEAL OF FIRM
 FORM III See clause (a) of sub-regulation (1) of regulation 7 Permission for registration of brand of Electric Ceiling Type fan under the Bureau of Energy Efficiency (Particulars and Manner of their Display on Label of Electric Ceiling Type fan) Regulations, 2022 New Delhi, dated.................. To
 1. Pursuant to the provisions of Regulation 7 of the Bureau of Energy Efficiency (Particulars and Manner of their Display on Labels of Electric Ceiling Type fan) Regulations, 2022, the Bureau hereby permits you to register your brand as per details of approvals set out in the Annexure A-III to this letter.
-
-## Provision 5
-
-5. Test report. –The results of the sample tested shall be reported on the prescribed format given in Annexure A. Annexure A Form for reporting the results of tests Test Report No. Date of test:
-1. Details of Electric Ceiling Type Fan:
-(i) Manufacturer’s name or Brand name:
-(ii) Serial No. of the fan:
-(iii) Rated voltage or voltage rang:
-(iv) Model name/number: (if applicable)
-(v) Motor Type (Induction /BLDC):
-(vi) Sweep Size (mm):
-(vii) Power Input (watts):
-(viii) Air Delivery (cu m/min):
-(ix) Service Value (cu m/min/watts):
-(x) Power factor:
-(xi) Test summary:
-(i) Complete a separate copy of this page for each test type, as applicable:
-(ii) Manufacturer/ Laboratory Name:
-(iii) Address of the Test Laboratory:
-(iv) Date of receipt of sample:
-(v) Date of test conducted:
-(vi) Name of Testing Personnel:
-(vii) Nature of Test and details of test conducted as per the relevant standards:
-(viii) General conditions of tests as per clause 14.2 of IS 374:2019
-(ix) Observations and Test results: S.No Test parameters and Measured Values Rated/Declared Relevant Test relevant units Values (after Standard applying tolerances, if any as per standards) 1 Power Input (Watts) Indian Standard 374: 2019 with all 2 Air Delivery (cu m/min) amendments 3 Service value (cu m/min/ Watts) Electric Ceiling 4 Power factor Type Fans — Specification Note: Aforementioned test results are to be furnished for 2 samples of the model. F. No. 10/1/2021-EC VIVEK KUMAR DEWANGAN, Addl. Secy.
-NOTIFICATION New Delhi, the 12th May, 2022 S.O. 2211(E).—In exercise of the powers conferred by clauses (b) and (d) of section 14 of the Energy Conservation Act, 2001 (52 of 2001), the Central Government in consultation with the Bureau of Energy Efficiency, hereby specifies the electric ceiling type fans up to and including 250 V, 50 Hz for household similar purposes with only standard sweep sizes of 900 mm, 1050 mm, 1200 mm, 1400 mm and 1500 mm and direct that any such appliances or class of appliances being manufactured or sold or purchased or imported for sale shall display particulars on labels in such manner as specified in the Bureau of Energy Efficiency (Particulars and Manner of their Display on Labels of Electric Ceiling Type Fans) Regulations, 2022. F. No. 10/1/2021-EC VIVEK KUMAR DEWANGAN, Addl. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2001-the-energy-conservation-act-3bba3d9836-3223f127c184#Provision 14]]
 

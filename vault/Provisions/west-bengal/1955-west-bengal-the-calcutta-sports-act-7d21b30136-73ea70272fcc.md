@@ -24,6 +24,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) "sports" mean cricket, football, hockey, tennis, volley-ball, badminton, or any other outdoor game or athletic sport whatsoever notified in this behalf by the State Government.
 3. ( ) The State Government shall, as soon as may be, establish establish by notification in the Official Gazette, two bodies mat to be called respectively the Calcutta Sports Association A.„„0„,iii, and the Calcutta Sports Board.(cid:9) tion and The Calcutta Sports Association and the Calcutta Board, SSppoorrttss Boarci shall, by the said respective names, be bodies corporate with perpetual succession mid tespeetive common The Calcutta Sports Act, 1955. ( Section 4. ) seals and with power to acquire, receive, hold or transfer property, movable or immovable, to contract and to do all things necessary for the purposes of this Act.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-west-bengal/51784a4676891d89-4589c6e3f196]]
+
 ## Provision 4
 
 4. Composi- tion and functions of the Associa- tion.—(1) The Association shall consist of the following members, namely:—

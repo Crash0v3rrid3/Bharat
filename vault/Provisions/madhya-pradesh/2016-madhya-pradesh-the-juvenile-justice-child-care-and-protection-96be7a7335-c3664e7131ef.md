@@ -11,62 +11,536 @@ Original: [[Statutes/madhya-pradesh/2016-madhya-pradesh-the-juvenile-justice-chi
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 13
+## Provision 4
 
-13. Vegetables Leafy 100 gms. Non – leafy 130gms.
-14. Curd or Butter Milk 100 gms/ml.
-15. Chicken once a week or Eggs 4 days 115 gms.
-16. Jaggery& Ground Nut Seeds or 60 gms each (100 gms for paneer) Paneer (vegetarian only) Once in a week.
-17. Sugar 40 gms.
-18. Tea/Coffee 5gm.
-19. Sooji/Poha 150 gms.
-20. Ragi 150 gms. Following items for 50 Children per day
-21. Pepper 25 gms.
-22. Jeera Seeds 25 gms.
-23. Black Gram dal 50 gms.
-24. Mustard Seeds 50 gms.
-25. Ajwain Seeds 50 gms. On Chicken Day for 10 Kg. of Chicken
-26. Garam Masala 10 gms.
-27. Kopra 150 gms.
-28. KhasKhas 150 gms.
-29. Groundnut Oil 500 gms. II (i) 205 For Sick Children
-30. Bread 500 gms.
-31. Milk 500 ml.
-32. Khichadi 300 gms. Other Items
-33. LP Gas for Cooking only
-(2) Children may be provided special meals on holidays, festivals, sports and cultural day and celebration of national festival.
-(3) Infants and sick children shall be provided special diet according to the advice of the doctor on their dietary requirement.
-(4) The requirement of each child shall also be taken into account including need for iron and folic acid supplements.
-(5) The menu for the day shall be prepared in consultation with the Children’s Committee and shall be displayed in the dining hall.
-(6) Variation in diet may be as per seasonal and regional variations, a suggested diet variation is given below:-
-(i) varieties of dal e g., Toor (Arhar), Moong (Green Gram) and Chana (Bengal Gram) may be given alternatively;
-(ii) on non-vegetarian days, vegetarian children shall be issued with either 60 gms of jaggery and 60 gms of groundnut seeds per head in the shape of laddus or any other sweet dish or 100 gms paneer;
-(iii) leafy vegetables such as Fenugreek (Methi), Spinach (Palak), Sarson (Mustard leaves) GonguraThotakura or any other saag etc., may also be issued once in a week. If a kitchen garden is attached to any institution, leafy vegetables, should be grown and issued and the Superintendent should try to issue variety of vegetables and see that the same vegetable is not repeated for at least a period of one week;
-(iv) seasonal fruits shall be provided in a non-repetitive manner in sufficient quantities;
-(v) the Person-in-charge may make temporary alterations in the scale of diet in individual cases when considered necessary by him, or on the advice of the doctor of the institution subject to the condition that the scale laid down is not exceeded.
-(7) Meal Timing and Menu:
-(i) Breakfast – 7.30 a.m. to 8.30 a.m.
-(a) upma or chapattis made of wheat or ragi or any other dish;
-(b) chutneys from Gongura or fresh curry leave or fresh coriander or Coconut and Putnadal etc., dal or vegetable may be issued as a dish;
-(c) milk;
-(d) any seasonal fruit in sufficient quantity.
-(ii) Lunch at 12.30 to 1.30 P.M. and Dinner – 7.00 P.M. – 8.00 P.M
-(a) rice or Chapattis or combination of both;
-(b) vegetable curry;
-(c) sambar or dal;
-(d) butter milk or curd.
-(8) Others:
-(i) depending on the season, the Person-in-charge shall have the discretion to alter the time for distribution of food;
-(ii) on the advice of the institution’s doctor or at the discretion of the Person-in-charge, every sick child who is prevented from taking regular food, on account of his ill-health, may be issued with medical diet as per the scale for sick children;
-(iii) extra diet for nourishment like milk, eggs, sugar and fruits shall be issued to the children on the advice of the institution doctor in addition to the regular diet, to gain weight or for other health reasons and for the purpose of calculation of the daily ration, the sick children shall be excluded from the day’s strength;
-(iv) special lunch or dinner may be provided to the children at the Child Care Institution at the rate fixed by the Person-in-charge of the Child Care Institution, from time to time on national festivals and festival occasions, including:
-(a) Republic Day (26th January);
-(b) Independence Day (15th August);
-(c) Mahatma Gandhi’s Birth day (2nd October);
-(d) Children’s Day (14th November);
-(e) National festivals;
-(f) Local festivals;
-(g) Annual Day of the Child Care Institution.
+4. Composition of the Board.- (1) The Board shall consist of a Metropolitan Magistrate or a Judicial Magistrate of First Class having at least three years experience to be designated as the Principal Magistrate of the Board and two social worker members, of whom one shall be a woman, forming a Bench.
+(2) The social worker members shall be appointed by the State Government on the recommendations of the Selection Committee constituted under these rules.
+(3) The social worker members shall not be less than thirty five years of age and shall have at least seven years of experience of working with children in the field of education, health, or welfare activities, or should be a practicing professional with a degree in child psychology or psychiatry or sociology or in the field of law.
+(4) As far as possible, the two social worker members so selected for a Board shall be from different fields.
+(5) All members of the Board including the Principal Magistrate, shall be given induction training and sensitisation within a period of sixty days from the date of appointment.
+
+## Provision 5
+
+5. Term of Members of the Board.- (1) The term of the social worker member of the Board shall not be more than for a period of three years from the date of appointment.
+(2) A social worker member of the Board shall be eligible for appointment of maximum of two terms, which shall not be continuous.
+(3) The members may resign at any time, by giving one month's notice in writing to the State Government.
+(4) Any vacancy in the Board shall be filled by appointment of another person from the panel of names prepared by the Selection Committee.
+
+## Provision 6
+
+6. Sittings of the Board.- (1) The Board shall hold its sittings in the premises of an observation home or at a place in proximity to the observation home or, at a suitable premise in any Child Care Institution meant for children in conflict with law run under the Act, and in no circumstances shall the Board operate from within any court or jail premises.
+(2) The Board shall ensure that no person(s) un-connected with the case remains present in the room when the case is in progress.
+(3) The Board shall ensure that only those person(s), in the presence of whom the child feels comfortable, are allowed to remain present during the sitting.
+(4) The Board shall hold its sittings in a child-friendly premises which shall not look like a court room in any manner and the sitting arrangement should be such to enable the Board to interact with the child face to face.
+(5) While communicating with the child, the Board shall use child friendly techniques through its conduct and shall adopt a child friendly attitude with regard to body language, facial expression, eye contact, intonation and volume of voice while addressing the child.
+(6) The Board shall not sit on a raised platform and there shall be no barriers, such as witness boxes or bars between the Board and the child.
+(7) The Board shall sit on all working days for a minimum of six hours commensurate with the working hours of a Magistrate Court, unless the case pendency is less in a particular district and the State Government issues an order in this regard, or the State Government may, by notification in the Official Gazette constitute more than one Board in a district after giving due consideration to the pendency of the cases, area or terrain of the district, population density or any other consideration.
+(8) When the Board is not sitting, a child in conflict with law may be produced before an individual member of the Board. For the said purpose, one member of the Board shall always be available or accessible to take cognizance of any matter of emergency and necessary directions required to deal with the emergency situation shall be given by such member to the Special Juvenile Police Unit or the local police of the district. The Principal Magistrate shall draw up a monthly duty roster of the members who shall be so available and accessible every day, including on Sundays and holidays. The roster shall be circulated in advance to all the police stations, the Chief Judicial Magistrate/ Chief Metropolitan Magistrate, the District Judge, the District Magistrate, the Committees, the District Child Protection Unit and the Special Juvenile Police Unit.
+(9) The social worker members of the Board shall be paid not less than Rs. 1500/- per sitting which shall include sitting allowance, travel allowance and any other allowance, as the State Government may prescribe.
+(10) The Board shall be provided infrastructure and staff by the State Government.
+
+## Provision 7
+
+7. Functions of the Board.- (1) The Board shall perform the following additional functions, namely:
+(i) whenever necessary, the Board shall provide a translator or interpreter or special educator who shall be paid not less than Rs.1500 per day and in case of translator, not exceeding Rs.100 per page. For the said purpose, the District Child Protection Unit shall maintain a panel of translators, interpreters and special educators who shall forward the same to the Board, the qualifications of the translator, interpreter and special educator shall be as prescribed under the POCSO Act, 2012 and rules framed thereunder; II (i) 179
+(ii) wherever required issue rehabilitation card in Form 14 to the child in conflict with law to monitor the progress made by the child;
+(iii) wherever required, pass appropriate orders for re-admission or continuation of the child in school where the child has been disallowed from continuing his education in a school on account of the pendency of the inquiry or the child having stayed in a Child Care Institution for any length of time;
+(iv) interact with Boards in other districts to facilitate speedy inquiry and disposal of cases through due process of law, including sending a child for the purpose of an inquiry or rehabilitation to a Board in another district or State;
+(v) inspect Child Care Institutions for children in conflict with law, issue directions in cases of any noticeable lapses, suggest improvements, seek compliance and recommend suitable action, including against any employee found in dereliction of duty to the District Child Protection Unit;
+(vi) maintain a suggestion box or grievance redressal box in the premises of the Board at a prominent place to encourage inputs from children and adults alike which shall be operated by the nominee of the Principal Magistrate;
+(vii) ensure smooth functioning of Children’s Committees in the Child Care Institutions for children in conflict with law, for realising children’s participation in the affairs and management of such Child Care Institutions;
+(viii) review the Children's suggestion book at least once in a month;
+(ix) ensure that the Legal cum Probation Officer in the District Child Protection Unit and the State or District Legal Aid Services Authority extends free legal services to a child; and
+(x) deploy, if necessary, the services of student volunteers or non-governmental organisation volunteers for para-legal and other tasks such as contacting the parents of child in conflict with law and collecting relevant social and rehabilitative information about the child.
+CHAPTER III
+PROCEDURE IN RELATION TO CHILDREN IN CONFLICT WITH LAW
+
+## Provision 9
+
+9. Production of the child alleged to be in conflict with law before the Board.-(1) When the child alleged to be in conflict with law is apprehended, he shall be produced before the Board within twenty-four hours of his being apprehended, along with a report explaining the reasons for the child being apprehended by the police. II (i) 181
+(2) On production of the child before the Board, the Board may pass orders as deemed necessary, including sending the child to an observation home or a place of safety or a fit facility or a fit person.
+(3) Where the child produced before the Board is covered under section 83 of the Act, including a child who has surrendered, the Board may, after due inquiry and being satisfied of the circumstances of the child, transfer the child to the Committee as a child in need of care and protection for necessary action, and or pass appropriate directions for rehabilitation, including orders for safe custody and protection of the child and transfer to a fit facility recognised for the purpose which shall have the capacity to provide appropriate protection, and consider transferring the child out of the district or out of the State to another State for the protection and safety of the child.
+(4) Where the child alleged to be in conflict with law has not been apprehended and the information in this regard is forwarded by the police or Special Juvenile Police Unit or Child Welfare Police Officer to the Board, the Board shall require the child to appear before it at the earliest so that measures for rehabilitation, where necessary, can be initiated, though the final report may be filed subsequently.
+(5) In case the Board is not sitting, the child alleged to be in conflict with law shall be produced before a single member of the Board under sub-section (2) of section 7 of the Act.
+(6) In case the child alleged to be in conflict with law cannot be produced before the Board or even a single member of the Board due to child being apprehended during odd hours or distance, the child shall be kept by the Child Welfare Police Officer in the Observation Home in accordance with rule 69 D of these rules or in a fit facility and the child shall be produced before the Board thereafter, within twenty-four hours of apprehending the child.
+(7) When a child is produced before an individual member of the Board, and an order is obtained, such order shall be ratified by the Board in its next meeting.
+
+## Provision 10
+
+10. Post-production processes by the Board.- (1) On production of the child before the Board, the report containing the social background of the child, circumstances of apprehending the child and offence alleged to have been committed by the child as provided by the officers, individuals, agencies producing the child shall be reviewed by the Board and the Board may pass such orders in relation to the child as it deems fit, including orders under sections 17 and 18 of the Act, namely:
+(i) disposing of the case, if on the consideration of the documents and record submitted at the time of his first appearance, his being in conflict with law appears to be unfounded or where the child is alleged to be involved in petty offences;
+(ii) referring the child to the Committee where it appears to the Board that the child is in need of care and protection;
+(iii) releasing the child in the supervision or custody of fit persons or fit institutions or Probation Officers as the case may be, through an order in Form 3, with a direction to appear or present a child for an inquiry on the next date; and
+(iv) directing the child to be kept in the Child Care Institution, as appropriate, if necessary, pending inquiry as per order in Form 4.
+(2) In all cases of release pending inquiry, the Board shall notify the next date of hearing, not later than fifteen days of the first summary inquiry and also seek social investigation report from the Probation Officer, or in case a Probation Officer is not available the Child Welfare Officer or social worker concerned through an order in Form 5.
+(3) When the child alleged to be in conflict with law, after being admitted to bail, fails to appear before the Board, on the date fixed for hearing, and no application is moved for exemption on his behalf or there is not sufficient reason for granting him exemption, the Board shall, issue to the Child Welfare Police Officer and the Person-in-charge of the Police Station directions for the production of the child.
+(4) If the Child Welfare Police Officer fails to produce the child before the Board even after the issuance of the directions for production of the child, the Board shall instead of issuing process under section 82 of the Code of Criminal Procedure, 1973 pass orders as appropriate under section 26 of the Act.
+(5) In cases of heinous offences alleged to have been committed by a child, who has completed the age of sixteen years, the Child Welfare Police Officer shall produce the statement of witnesses recorded by him and other documents prepared during the course of investigation within a period of one month from the date of first production of the child before the Board, a copy of which shall also be given to the child or parent or guardian of the child.
+(6) In cases of petty or serious offences, the final report shall be filed before the Board at the earliest and in any case not beyond the period of two months from the date of information to the police, except in those cases where it was not reasonably known that the person involved in the offence was a child, in which case extension of time may be granted by the Board for filing the final report.
+(7) When witnesses are produced for examination in an inquiry relating to a child alleged to be in conflict with law, the Board shall ensure that the inquiry is not conducted in the spirit of strict adversarial proceedings and it shall use the powers conferred by section 165 of the Indian Evidence Act, 1872 (1 of 1872) so as to interrogate the child and proceed with the presumptions in favour of the child.
+(8) While examining a child alleged to be in conflict with law and recording his statement during the inquiry under section 14 of the Act, the Board shall address the child in a child-friendly manner in order to put the child at ease and to encourage him to state the facts and circumstances without any fear, not only in respect of the offence which has been alleged against the child, but also in respect of the home and social surroundings, and the influence or the offences to which the child might have been subjected to.
+(9) The Board shall take into account the report containing circumstances of apprehending the child and the offence alleged to have been committed by him and the social investigation report in Form 6 prepared by the Probation Officer or the voluntary or non- governmental organisation, along with the evidence produced by the parties for arriving at a conclusion. 10 A. Preliminary assessment into heinous offences by Board.- (1) The Board shall in the first instance determine whether the child is of sixteen years of age or above; if not, it shall proceed as per provisions of section 14 of the Act.
+(2) For the purpose of conducting a preliminary assessment in case of heinous offences, the Board may take the assistance of psychologists or psycho-social workers or other experts who have experience of working with children in difficult circumstances. A panel of such experts may be made available by the District Child Protection Unit, whose assistance can be taken by the Board or could be accessed independently.
+(3) While making the preliminary assessment, the child shall be presumed to be innocent unless proved otherwise.
+(4) Where the Board, after preliminary assessment under section 15 of the Act, passes an order that there is a need for trial of the said child as an adult, it shall assign reasons for the same and the copy of the order shall be provided to the child forthwith.
+
+## Provision 14
+
+14. Destruction of records.- The records of conviction in respect of a child in conflict with law shall be kept in safe custody till the expiry of the period of appeal or for a period of seven years, and no longer, and thereafter be destroyed by the Person-in-charge or Board or Children’s Court, as the case may be:
+Provided that in case of a heinous offence where the child is found to be in conflict with law under clause (i) of sub-section (1) of section 19 of the Act, the relevant records of conviction of such child shall be retained by the Children’s Court.
+CHAPTER IV
+CHILD WELFARE COMMITTEE
+
+## Provision 16
+
+16. Rules and Procedures of Committee.- (1) The Chairperson and members of the Committee shall be paid such sitting allowance, travel allowance and any other allowance, as the State Government may prescribe but not less than Rs.1500 /- per sitting.
+(2) A visit to an existing Child Care Institution by the Committee shall be considered as a sitting of the Committee.
+(3) The Committee shall hold its sittings in the premises of a children’s home or, at a place in proximity to the children’s home or, at a suitable premises in any institution run under the Act for children in need of care and protection.
+(4) The Committee shall ensure that no person(s) un-connected with the case remains present in the room when the session is in progress.
+(5) The Committee shall ensure that only those person(s), in the presence of whom the child feels comfortable, shall be allowed to remain present during the sitting.
+(6) At least one member of the Committee shall always be available or accessible to take cognizance of any matter of emergency and issue necessary directions to the Special Juvenile Police Unit or local police of the district. For this purpose the Chairperson of the Committee shall draw up a monthly duty roster of the Committee members who shall be available and accessible every day, including on Sundays and holidays. The roster shall be circulated in advance to all the police stations, the Chief Judicial Magistrate/Chief Metropolitan Magistrate, the District Judge, the District Magistrate, the Board, the District Child Protection Unit and the Special Juvenile Police Unit.
+(7) The Committee shall sit on all working days for a minimum of six hours commensurate with the working hours of a magistrate court, unless the case pendency is less in a particular district and the State Government concerned issues an order in this regard:
+Provided that the State Government may, by notification in the Official Gazette constitute more than one Committee in a district after giving due consideration to the pendency of the cases, area or terrain of the district, population density or any other consideration.
+(8) On receiving information about a child or children in need of care and protection, who cannot be produced before the Committee, the Committee shall reach out to the child or children and hold its sitting at a place that is convenient for such child or children.
+(9) While communicating with the child, the Committee members shall use child friendly techniques through their conduct.
+(10) The Committee shall hold its sittings in a child-friendly premises which shall not look like a court room in any manner and the sitting arrangement should be such to enable the Committee to interact with the child face to face.
+(11) The Committee shall not sit on a raised platform and there shall be no barriers, such as witness boxes or bars between the Committee and the children
+(12) The Committee shall be provided infrastructure and staff by the State Government. II (i) 187
+
+## Provision 17
+
+17. Additional Functions and Responsibilities of the Committee.- In addition to the functions and responsibilities of the Committee under section 30 of the Act, the Committee shall perform the following functions to achieve the objectives of the Act, namely:
+(i) document and maintain detailed case record along with a case summary of every case dealt by the Committee in Form 15;
+(ii) maintain a suggestion box or grievance redressal box at a prominent place in the premises of the Committee to encourage inputs from children and adults alike which shall be operated by the District Magistrate or his nominee;
+(iii) ensure smooth functioning of Children’s Committees in the Child Care Institutions for children in need of care and protection within its jurisdiction, for realising children’s participation in the affairs and management of the said Child Care Institutions;
+(iv) review the Children's Suggestion Book at least once a month;
+(v) send quarterly information in Form 16 about children in need of care and protection received by it to the District Magistrate with all relevant details on nature of disposal of cases, pending cases and reasons for such pendency;
+(vi) wherever required, issue rehabilitation card in Form 14 to children in need of care and protection to monitor their progress;
+(vii) maintain the following records in a register:
+(a) entries of the cases listed in a day and next date and the Committee shall prepare a daily cause list of the cases before it;
+(b) entries and particulars of children brought before the Committee and details of the Child Care Institution where the children are placed or the address where the children are sent;
+(c) execution of bonds;
+(d) movement including visits to institutions;
+(e) children declared legally free for adoption;
+(f) children recommended for or placed in sponsorship;
+(g) children placed in individual or group foster care;
+(h) children transferred to or received from another Committee;
+(i) children for whom follow up is to be done;
+(j) children placed in after care;
+(k) inspection record of the Committee;
+(l) record of Minutes of the meetings of the Committee;
+(m) correspondence received and sent;
+(n) any other record or register which the Committee may require.
+(viii) All information listed in clause (vii) of this rule may be digitised and a software may be developed by the State Government.
+CHAPTER V
+PROCEDURE IN RELATION TO CHILDREN IN NEED OF CARE AND PROTECTION
+
+## Provision 19
+
+19. Procedure for inquiry.- (1) The Committee shall inquire into the circumstances under which the child is produced and accordingly declare such child to be a child in need of care and protection.
+(2) The Committee shall, prima facie determine the age of the child in order to ascertain its jurisdiction, pending further inquiry as per section 94 of the Act, if need be.
+(3) When a child is brought before the Committee, the Committee shall assign the case to a social worker or Case Worker or Child Welfare Officer or to any recognised non-governmental organisation for conducting the social investigation under sub-section (2) of section 36 of the Act through an order in Form 21.
+(4) The Committee shall direct the person or organisation concerned to develop an individual care plan in Form 7 including a suitable rehabilitation plan. The individual care plan prepared for every child in the institutional care shall be developed with the ultimate aim of the child being rehabilitated and re-integrated based on the case history, circumstances and individual needs of the child.
+(5) The inquiry shall satisfy the basic principles of natural justice and shall ensure the informed participation of the child and the parent or guardian. The child shall be given an opportunity to be heard and his opinion shall be taken into consideration with due regard to his age and level of maturity. The orders of the Committee shall be in writing and contain reasons.
+(6) The Committee shall interview the child sensitively and in a child friendly manner and will not use adversarial or accusatory words or words that adversely impact the dignity or self-esteem of the child.
+(7) The Committee shall satisfy itself through documents and verification reports, before releasing or restoring the child, as per Form 19, in the best interest of the child.
+(8) The social investigation conducted by a social worker or Case Worker or Child Welfare Officer of the institution or any non-governmental organisation shall be as per Form 22 and must provide an assessment of the family situation of the child in detail, and explain in writing whether it will be in the best interest of the child to restore him to his family. II (i) 189
+(9) Before the Committee releases or restores the child, both the child as well as the parents or guardians may be referred to the Counsellor.
+(10) The Committee shall maintain proper records of the children produced before it including medical reports, social investigation report, any other report(s) and orders passed by the Committee in regard to the child.
+(11) In all cases pending inquiry, the Committee shall notify the next date of appearance of the child not later than fifteen days of the previous date and also seek periodic status report from the social worker or Case Worker or Child Welfare Officer conducting investigation on each such date.
+(12) In all cases pending inquiry, the Committee shall direct the person or institution with whom the child is placed to take steps for rehabilitation of the child including education, vocational training, etc., from the date of first production of the child itself.
+(13) Any decision taken by an individual member, when the Committee is not sitting, shall be ratified by the Committee in its next sitting.
+(14) At the time of final disposal of a case, there shall be at least three members present including the Chairperson, and in the absence of Chairperson, a member so nominated by the Chairperson to act as such.
+(15) The Committee shall function cohesively as a single body and as such shall not form any sub-committees.
+(16) Where a child has to be sent or repatriated to another district or state or country the Committee shall direct the District Child Protection Unit to take necessary permission as may be required, such as approaching the Foreigners Regional Registration Offices and Ministry of External Affairs for a no-objection certificate, contacting the counterpart Committee, or any other voluntary organisation in the other district or state or country where the child is to be sent.
+(17) At the time of final disposal of the case, the Committee shall incorporate in the order of disposal, an individual care plan in Form 7 of such child prepared by the social worker or Case Worker or Child Welfare Officer of the institution or any non-governmental organisation, as the case may be.
+(18) While finally disposing of the case, the Committee shall give a date for follow-up of the child not later than one month from the date of disposal of the case and thereafter once every month for the period of first six months and thereafter every three months for a minimum of one year or till such time as the Committee deems fit.
+(19) Where the child belongs to a different district, the Committee shall forward the age declaration, case file and the individual care plan to the Committee of the district concerned which shall likewise follow-up the individual care plan as if it had passed such disposal order.
+(20) The individual care plan shall be monitored by means of a rehabilitation card in Form 14 issued for the purpose by the Committee passing the disposal order and which shall form part of the record of the Committee which follow up the implementation of the individual care plan. Such rehabilitation card shall be maintained by the Rehabilitation- cum -Placement Officer.
+(21) All orders passed by the Committee in respect of a child in need of care and protection shall also be uploaded on the designated portal with due regard to the confidentiality and privacy of the child.
+(22) When a parent or guardian, wishes to surrender a child under sub-section (1) of section 35 of the Act, such parent or guardian shall make an application to the Committee in Form 23. Where such parent or guardian is unable to make an application due to illiteracy or any other reason, the Committee shall facilitate the same through the Legal Aid Counsel provided by the Legal Services Authority, the deed of surrender shall be executed as per Form 24.
+(23) The inquiry under sub-section 3 of section 35 of the Act shall be concluded by the Committee expeditiously and the Committee shall declare the surrendered child as legally free for adoption after the expiry of sixty days from the date of surrender.
+(24) In case of orphan or abandoned child, the Committee shall make all efforts for tracing the parents or guardians of the child and on completion of such inquiry, if it is established that the child is either an orphan having no one to take care, or abandoned, the Committee shall declare the child legally free for adoption.
+(25) In case an abandoned or orphan child is received by a Child Care Institution including a Specialised Adoption Agency, such a child shall be produced before the Committee within twenty-four hours (excluding the time necessary for the journey) along with a report in Form 17 containing the particulars and photograph of the child as well as the circumstances in which the child was received by it and a copy of such report shall also be submitted by the Child Care Institution or a Specialised Adoption Agency to the local police station within the same period.
+(26) The Committee shall issue an order in Form 18 for short term placement and interim care of the child, pending inquiry under section 36 of the Act.
+(27) The Committee shall use the designated portal to ascertain whether the abandoned child or orphan child is a missing child while causing the details of the orphan or the abandoned child to be uploaded.
+(28) The Committee, after taking into account the risk factors, and in the best interest of the child, may direct the publication of the particulars and photograph of an orphan or abandoned child in national newspapers with wide circulation within seventy two hours from the time of receiving the child for the purposes of tracing out the biological parents or the legal guardian(s).
+(29) The Committee, after making inquiry as per the provisions of the Act, shall issue an order in Form 25 declaring the abandoned or orphan child as legally free for adoption and send the same information to the Authority.
+(30) Where the parents of the child are traced, the procedure for restoration of the child shall be as per rule 82 of these rules.
+
+## Provision 20
+
+20. Pendency of cases.- (1) The Committee shall maintain a 'Case Monitoring Sheet' of every case and in case there is more than one child in one case, a separate sheet shall be used for each child. The case monitoring sheet shall be in Form 26. The said Form shall be kept at the top of each case file and shall be updated from time to time. The following points shall be considered so far as ‘progress of inquiry' mentioned in Form 26 is concerned:
+(i) time schedule for disposal of the case should be fixed on the first date of hearing;
+(ii) scheduled date given in column (2) of ‘progress of inquiry' shall be the outer limit within which the steps indicated in column (1) is to be completed.
+(2) The Committee shall submit a quarterly report to District Magistrate in Form 16 for review of pendency of cases.
+(3) The District Magistrate shall review the functioning of the Committee including by inspection once every quarter and also appraise the performance of the Chairperson and the members of the Committee on the basis of their participation in the proceedings of the Committee and submit a report to the Selection Committee constituted under rule 87 of these rules.
+CHAPTER VI
+REHABILITATION AND SOCIAL RE-INTEGRATION
+
+## Provision 21
+
+21. Manner of Registration of Child Care Institutions.- (1) All institutions running institutional care services for children in need of care and protection or children in conflict with law, whether run by the government or voluntary organisation, shall be registered under sub-section (1) of section 41 of the Act, irrespective of being registered or licensed under any other Act for the time being in force.
+(2) All such institutions shall make an application in Form 27 together with a copy each of rules, bye-laws, memorandum of association, list of governing body, office bearers, list of trustees, balance sheet of preceding three years, statement of past record of social or public service provided by the institution to the State Government and a declaration from the person or the organisation regarding any previous conviction record or involvement in any immoral act or in an act of child abuse or employment of child labour or that it has not been black listed by the Central or State Government; II (i) 191
+(3) The State Government shall after verifying that provisions exist in the institution for the care and protection of children, health, education, boarding and lodging facilities, vocational facilities and rehabilitation as per the Act and the rules, may issue a registration certification to such institution under sub-section (1) of section 41 of the Act in Form 28.
+(4) The State Government, may not grant provisional registration where adequate facilities do not exist in the institution applying for registration and the State Government shall issue an order before the expiry of one month from the date of receipt of the application that the institution is not entitled for even provisional registration.
+(5) The State Government, while taking a decision on the application for registration, may consider the following namely:
+(i) registration of the organisation under any law for the time being in force;
+(ii) details of physical infrastructure, water and electricity facilities, sanitation and hygiene, recreation facilities;
+(iii) financial position of the organization and maintenance of documents along with audited statement of accounts for the previous three years;
+(iv) resolution of the Governing Body to run the institution or an open shelter;
+(v) plan to provide services for children such as medical, vocational, educational, counselling, etc., in case of new applicants and details of such services provided in case of existing institutions;
+(vi) arrangements of safety, security and transportation;
+(vii) details of other support services run by the organisation;
+(viii) details of linkages and networking with other governmental, non-governmental, corporate and other community based agencies on providing need-based services to children;
+(ix) details of existing staff with their qualification and experience;
+(x) details of registration under Foreign Contribution Regulation Act and funds available, if any;
+(xi) a declaration from the person or the organisation regarding any previous conviction record or involvement in any immoral act or in an act of child abuse or employment of child labour;
+(xii) any other criteria as prescribed by the State Government.
+(6) The State Government shall conduct a detailed inspection where provisional registration has been granted or review annually after registration under sub-section (1) of section 41 of the Act, of the facilities, staff, infrastructure and compliance with the standards of care, protection, rehabilitation and reintegration services and management of the institution or the organisation as laid down under the Act and the rules.
+(7) If the inspection or the annual review reveals that there is unsatisfactory compliance with the standards of care, protection, rehabilitation and reintegration services and management of the institution as laid down under the Act and the rules or the facilities are inadequate, the State Government may, at any time, serve notice on the management of the institution and after giving an opportunity of being heard, declare within a period of sixty days from the date of the detailed inspection or annual review as the case may be, that the registration of the institution or organisation, shall stand withdrawn or cancelled from a date specified in the notice and from the said date, the institution shall cease to be an institution registered under sub-section (1) of section 41of the Act.
+(8) When an institution ceases to be an institution registered under the Act or has failed to apply for registration within the time frame laid down in the said provision or has not been granted provisional registration, the said institution shall be managed by the State Government or the children placed therein shall be transferred by the order of the Board or the Committee, to some other institution, registered under sub-section (1) of section 41 of the Act.
+(9) All institutions shall be bound to seek renewal of registration three months prior to the expiry of the period of registration and in case of their failure to seek renewal of registration before the expiry of the period of registration of the institution, the institution shall cease to be an institution registered under sub-section (1) of section 41 of the Act and provisions of sub-rule (8) of this rule shall apply.
+(10) An application for renewal of registration of an institution shall be disposed of within sixty days from the date of receipt of application.
+(11) The decision on renewal of registration shall be based on the annual review done in the year in which the renewal is sought.
+(12) The Central Government shall facilitate developing a model online system for receipt and processing of applications and grant or cancellation of registration and in the interim the systems existing in the States and Union Territories shall continue.
+
+## Provision 22
+
+22. Open Shelter.- (1) The State Government may establish open shelters by itself or through voluntary or non-governmental organisations.
+(2) All organisations and persons who wish to establish open shelters or already running open shelters shall, make an application in Form 27 to the State Government for registration.
+(3) The applicants shall submit a report of the need for opening such open shelters along with a survey on the status of children indicating the number of children where the open shelter is proposed to be established. After proper police verification and other inquiry as deemed necessary, the organisation or person may be selected for running the open shelter.
+(4) The open shelters shall be registered as provided under sub-section (1) of section 41 of the Act in Form 28.
+(5) The services provided in the open shelters may include day care and night residential facilities including food, washing facilities and toilets, and any other facility as the State Government may deem fit.
+(6) The capacity of an open shelter should be such as to accommodate twenty-five to fifty children at one time and should include a kitchen, dining facilities, bathrooms and toilets, lockers and recreational facilities.
+(7) In cases where, the agency in charge of the Open Shelter finds that a child may require more than short term care and protection exceeding twenty- four hours, such child may be produced before the Committee for appropriate further steps.
+(8) The open shelter shall not refuse admission to any child in need of care and protection at any time.
+(9) Each open shelter shall send monthly information in Form 29 to the District Child Protection Unit and the Committee regarding the children availing the services of the open shelter.
+
+## Provision 23
+
+23. Foster Care.- (1) The State Government may place children in need of care and protection in foster care including group foster care through order of the Committee for a short or extended period of time.
+(2) The District Child Protection Unit shall be the nodal authority for implementing the foster care programme in a district.
+(3) All decisions related to placement of a child in foster care shall be taken by the Committee. Children in the age group of six years and above may be considered for placement in foster care in the circumstances mentioned in sub-rule (1) of rule 44 of these rules. Children below six years of age shall be, as far as possible placed in adoption.
+(4) Children in need of care and protection who are living in community may also be considered for placement in foster care based on the child study report in Form 31 prepared by the District Child Protection Unit.
+(5) The Committee shall take into consideration the individual care plan and the opinion of the child before deciding the nature of foster care with due regard to his age and maturity.The child shall be informed and prepared throughout the process.
+(6) Foster care may be for short term or long term depending upon the needs of the child. The duration of short term Foster care shall be for a period of not more than one year. II (i) 193
+(7) Long term foster care, shall be for a period exceeding one year. This can be periodically extended by the Committee till the child attains eighteen years of age on the basis of assessment of the compatibility of the child with the foster care parents or in a group foster care setting.
+(8) Recognising that every child has the right to grow in a family environment, every attempt shall be made to reunite the child with his biological family, if possible.
+(9) The Committee before placing the child in foster care shall obtain a Home Study Report of the foster family through the District Child Protection Unit in Form 30.
+(10) Children with special needs may be considered either for placement in foster family or group foster care, provided the Home Study Report of the foster family supports their fitness or group setting has facilities for care of such children.
+(11) The number of children placed under group foster care shall not exceed eight children in one unit including biological children of the foster caregiver.
+(12) The District Child Protection Unit, while selecting foster family shall consider the following, namely:
+(i) both the spouses must be Indian citizens;
+(ii) both the spouses must be willing to foster the same child;
+(iii) both the spouses must be above the age of thirty-five years and must be in good physical, emotional and mental health;
+(iv) ordinarily the foster family should have an income with which they are able to meet the needs of the child;
+(v) medical reports of all the members of the foster family residing in the premises should be obtained including reports for Human Immuno Deficiency Virus (HIV), Tuberculosis (TB) and Hepatitis B etc. to determine that they are medically fit; and
+(vi) the foster family should have adequate space and basic facilities.
+(13) The District Child Protection Unit, while selecting Group foster care setting shall consider the following illustrative criteria:
+(i) registration of the group setting under the Act;
+(ii) recognition as a fit facility by Committee;
+(iii) existence of child protection policy; and
+(iv) sufficient space and proper amenities for children.
+(14) The process for selection of Foster family or Group foster setting shall be notified by the State Government.
+(15) The Committee shall pass the final order in Form 32 for placing the child in foster care, specifying the period for which the child is placed in foster care.
+(16) The foster family or group foster care giver shall sign an undertaking for foster-care of the child in Form 33.
+(17) The District Child Protection Unit shall maintain a record of each child in foster care in Form 34.
+(18) The Committee shall conduct monthly inspection of the foster families or foster care givers in Form 35 to check the well-being of the child.
+(19) The foster family or group foster care giver shall:
+(i) provide adequate food, clothing and shelter and education;
+(ii) provide care, support and treatment for child’s overall physical, emotional and mental health;
+(iii) ensure protection from exploitation, maltreatment, harm, neglect and abuse;
+(iv) provide age appropriate facilities for recreation, extra-curricular activities such as sports, music, dance, drama, art, etc.;
+(v) provide vocational training according to the interests of the child;
+(vi) respect the privacy of the child and his biological family or guardian, and acknowledge that any information provided about them is confidential and is not to be disclosed to another party without prior consent;
+(vii) provide treatment in emergent situations and inform the Committee and biological family about the same which may pass appropriate orders wherever necessary;
+(viii) support contact between the child and his biological family in consultation with the Committee keeping in view the best interest of the child;
+(ix) share and discuss the information pertaining to the progress of the child periodically with the Committee and biological family of the child and produce the child before the Committee as and when directed by the Committee; and
+(x) ensure that the child’s whereabouts are known at all times, including reporting any changes of address, holiday plans and any episodes of running away of the child to the Committee.
+
+## Provision 24
+
+24. Sponsorship.- (1) The State Government shall prepare sponsorship programmes, which may include:
+(i) individual to individual sponsorship;
+(ii) group sponsorship;
+(iii) community sponsorship;
+(iv) support to families through sponsorship; and
+(v) support to Children Homes and Special Homes
+(2) The sponsorship programme shall be implemented by the District Child Protection Unit which shall provide a panel of persons or families or organisations interested in sponsoring a child.
+(3) The panel will list sponsors according to the area of interest such as education, medical support, nutrition, vocational training etc., and the nature of sponsorship.
+(4) The District Child Protection Unit shall forward the panel to the Board or the Committee or the Children’s Court.
+(5) The Board or the Committee or the Children’s Court may suomotu, or on an application received in that behalf, consider the placement of a child under sponsorship for which purpose it shall verify from the panel whether a sponsor is available to support such child and pass an order for placement of the child under sponsorship in Form 36.
+(6) The District Child Protection Unit, in case of individual sponsorship, shall open an account in the name of the child to be operated preferably by the mother. The money shall be transferred directly from the bank account of the District Child Protection Unit to the bank account of the child.
+(7) The duration of the sponsorship shall not ordinarily exceed three years.
+
+## Provision 25
+
+25. After Care of Children Leaving Institutional Care.- (1) The State Government shall prepare a programme for children who have to leave Child Care Institutions on attaining eighteen years of age by providing for their education, giving them employable skills and placement as well as providing them places for stay to facilitate their re-integration into the mainstream of society.
+(2) Any child who leaves a Child Care Institution may be provided after care till the age of twenty-one years on the order of the Committee or the Board or the Children’s Court, as the case may be, as per Form 37 and in exceptional circumstances,for two more years on completing twenty-one years of age. II (i) 195
+(3) The District Child Protection Unit shall prepare and maintain a list of organisations, institutions and individuals interested in providing after care as per their area of interest such as education, medical support, nutrition, vocational training etc. and the same shall be forwarded to the Board or the Committee and all Child Care Institutions for their record.
+(4) The Probation Officer or the Child Welfare Officer or Case Worker or social worker, shall prepare a post release plan and submit the same to the Board or the Committee, two months before the child is due to leave the Child Care Institution, recommending after care for such child, as per the needs of the child.
+(5) The Board or the Committee or the Children’s Court, while monitoring the post release plan will also examine the effectiveness of the aftercare programme, particularly whether it is being utilized for the purpose for which it has been granted and the progress made by the child as a result of such after-care programme.
+(6) Children who are placed in after care programme, shall be provided funds by the State Government for their essential expenses; such funds shall be transferred directly to their bank accounts.
+(7) The services provided under the after-care programme may include:
+(i) community group housing on a temporary basis for groups of six to eight persons;
+(ii) provision of stipend during the course of vocational training or scholarships for higher education and support till the person gets employment;
+(iii) arrangements for skill training and placement in commercial establishments through coordination with National Skill Development Programme, Indian Institute for Skill Training and other such Central or State Government programmes and corporates, etc.;
+(iv) provision of a counsellor to stay in regular contact with such persons to discuss their rehabilitation plans;
+(v) provision of creative outlets for channelising their energy and to tide over the crisis periods in their lives;
+(vi) arrangement of loans and subsidies for persons in after-care, aspiring to set up entrepreneurial activities; and
+(vii) encouragement to sustain themselves without State or institutional support.
+
+## Provision 26
+
+26. Management and Monitoring of Child Care Institutions.- (1) The personnel strength of a Child Care Institution shall be determined according to the duty, posts, hours of duty and category of children that the staff is meant to cater to.
+(2) The staff of the Child Care Institution shall be subject to control and overall supervision of the Person-in-charge who by order, shall determine their specific duties and responsibilities in keeping with the statutory requirements of the Act and these rules.
+(3) The number of posts in each category of staff shall be fixed on the basis of capacity of the institution and shall proportionately increase with the increase in the capacity of the institution.
+(4) In case of Child Care Institutions housing girls, only female Person-in charge and staff shall be appointed.
+(5) Any person associated with a Child Care Institution should not have been convicted of an offence or have been involved in any immoral act or in act of child abuse or employment of child labour or in an offence involving moral turpitude or hold any office in any political party during his tenure.
+(6) No person shall be appointed to or work in a Child Care Institution without police verification.
+(7) The suggested staffing pattern for an institution with a capacity of 100 children may be as below: S. No Personnel/ Staff Number
+1. Person-in-charge (Superintendent) 1
+2. Probation Officer/Child Welfare Officer/Case Workers (NGOs) 3 A Child Welfare Officer may be designated as Rehabilitation-cum-Placement Officer
+3. Counselor/ Psychologists/mental health expert 2
+4. House Mother/ House Father 4
+5. Educator/ Tutor 2(Part time)
+6. Medical Officer (Physician) 1 (on call)
+7. Para-medical staff/ Staff Nurse/Nursing Orderly 1
+8. Store Keeper cum Accountant 1
+9. Art & Craft & activity teacher 1(Part time)
+10. PT Instructor-cum-Yoga trainer 1(Part time)
+11. Cook 2
+12. Helper 2
+13. House keeping 2
+14. Driver 1
+15. Gardener 1(Part time)
+(8) In case of institutions housing infants, provision for ayahs and paramedical staff shall be made as per need.
+(9) The security personnel shall be deployed as per nature and requirement of the Child Care Institution, taking into consideration strength of the children, age groups, physical and mental status, segregation facility based on the nature of offence and structure of the Institution.
+(10) The security personnel to be engaged or appointed shall be adequately trained and oriented to deal with the children with sensitivity preferably ex-servicemen or retired para-military personnel or through Director General of Resettlement.
+(11) The security personnel shall not be with arms or guns but have training and special skills to handle a crisis situation, control violence and escape of children from the institution, conduct search and frisking and security surveillance.
+
+## Provision 27
+
+27. Fit Facility.- (1) The Board or the Committee shall on an application from any institution or organisation run by Government or non-governmental organisation, recognise the facility as a fit facility provided the manager of that facility is willing temporarily to receive a child for a specific purpose or for group foster care.
+(2) An application in Form 38 for recognition shall be accompanied with a copy each of rules, bye-laws, memorandum of association, list of governing body, office bearers, list of trustees, balance sheet of the preceding three years, statement of past record of social or public service provided by the institution or organisation.
+(3) Any facility for recognition as a fit facility shall:
+(i) meet the basic standards of care and protection to the child;
+(ii) provide basic services to any child placed with it;
+(iii) prevent child placed with it to any form of cruelty or exploitation or neglect or abuse of any kind; and
+(iv) abide by the orders passed by the Board or the Committee. II (i) 197
+(4) The Board or the Committee, after proper inspection and inquiry to ensure that provisions exist in the institution for the care and protection of children with reference to their health, education, boarding and lodging facilities, vocational facilities and rehabilitation as per the rules, and consideration of such other material as may be available, may grant recognition to such institution or organisation as a fit facility in Form 39:
+Provided that any person associated with such institution or organisation should not have been convicted of an offence or have been involved in any immoral act or in act of child abuse or employment of child labour or in an offence involving moral turpitude.
+(5) A decision on the application for recognition of an institution or organisation shall be taken by the Board or the Committee within a period of fifteen days from the date of receipt of the application.
+(6) The recognition to an institution or an organisation as a fit facility shall be initially for a period of three years which may be renewed for a further period of three years in accordance with sub-rule (4) of this rule.
+(7) The Board or the Committee may, if dissatisfied with the standard of care and protection provided, or conditions prevailing in the facility, or the management of the institution or the organisation recognised under the Act or on an adverse report made by an inspection committee appointed under section 54 of the Act, or for any other reason, at any time, by a reasoned order, withdraw the recognition of the institution or the organisation as a fit facility and from the date specified in the order of the Board or the Committee, the institution or the organisation shall cease to be a fit facility recognized under the Act and the rules.
+(8) Where the recognition of a fit facility is withdrawn by the Board or the Committee, intimation of the same shall be sent to the Children’s Court, Special Juvenile Police Unit and District Child Protection Unit and the children placed with such an institution or organisation may be placed by the Board or the Committee or the Children’s Court to another fit facility or any other Child Care Institution.
+(9) A list of fit facilities approved by the Board or the Committee shall be kept in that office and be sent to the Children’s Court, Special Juvenile Police Unit, the District Child Protection Unit and the State Child Protection Society.
+(10) An institution or organisation shall be recognised as a fit facility for purposes which may include:
+(i) short term care;
+(ii) medical care treatment and specialised treatment;
+(iii) psychiatric and mental health care;
+(iv) de-addiction and rehabilitation;
+(v) education;
+(vi) vocational training and skill development;
+(vii) witness protection; and
+(viii) group foster care.
+(11) The services to be provided by the fit facility may include:
+(i) food, clothing, water, sanitation and hygiene;
+(ii) mental health interventions including counselling;
+(iii) medical facilities including first aid and to facilitate specialised treatment;
+(iv) formal age appropriate education including bridge education and continuing education and life skill education; and
+(v) recreation, sports, fine arts and group work activities.
+(12) The placement of a child in a fit facility shall be for a period as deemed fit by the Board or the Committee or the Children’s Court.
+
+## Provision 28
+
+28. Fit Person.- (1) Any individual who is fit to temporarily receive a child for care, protection or treatment, for a period as may be necessary, may be recognised by the Board or the Committee as a fit person.
+(2) The Board or the Committee may identify a panel of persons on the basis of their credentials, respectability, expertise, professional qualifications, experience of dealing with children and their willingness to receive the child and shall recognise them as fit persons for the purposes of the Act:
+Provided that such a person should not have been accused of an offence under the Act or have been involved in any immoral act or in act of child abuse or employment of child labour or in an offence involving moral turpitude.
+(3) The Board or the Committee may also appoint any person as a fit person on need basis for a child or children after verifying the credentials of such person, and wherever possible, after getting police verification done on such a person.
+(4) The Board or the Committee may, if dissatisfied with the standard of care and protection provided or for any other reason, at any time, by a reasoned order withdraw the recognition of the person as a fit person from the date specified in the order of the Board or the Committee.
+(5) Where the recognition of a fit person is withdrawn by the Board or the Committee, intimation of the same shall be sent to the Children’s Court, Special Juvenile Police Unit and District Child Protection Unit and the child placed with such a fit person may be placed by the Board or the Committee or the Children’s Court to another fit person or with a fit facility or any Child Care Institution.
+(6) A list of fit persons recognised by the Board or the Committee shall be kept in the office of the Board and the Committee and the Children’s Court and be sent to the Special Juvenile Police Unit, the District Child Protection Unit and the State Child Protection Society.
+(7) The Board or the Committee or the Children’s Court may place the child with a fit person in cases wherever required, including where the child cannot be sent to a Child Care Institution due to distance and/ or odd time.
+(8) The fit person shall: i) have the capacity and willingness to receive the child; and ii) provide basic services for care and protection of the child.
+(9) The Board or the Committee or the Children’s Court, depending on the need of the child and in consultation with the fit person shall determine the period for which a child shall remain with the fit person.
+(10) The child shall not be placed with a fit person for a period exceeding thirty days and in such cases where the child requires further care, the Committee may consider the placement of the child in foster care or may consider other rehabilitative alternatives for the child. The Board or the Children’s Court in such cases where the period of placement of the child may exceed thirty days, refer the matter to the Committee for further orders in respect of the child.
+
+## Provision 29
+
+29. Physical infrastructure.- (1) The accommodation in each institution shall be as per the following criteria, namely:-
+(i) Observation Home:
+(a) separate observation homes for girls and boys;
+(b) classification and segregation of children according to their age group preferably 7-11 years, 12-16 years and 16-18 years, giving due consideration to physical and mental status and the nature of the offence committed.
+(ii) Special Home:
+(a) separate special homes for girls above the age of 10 years and boys in the age groups of 11 to 15 and 16 to 18 years;
+(b) classification and segregation of children on the basis of age and nature of offences and their mental and physical status. II (i) 199
+(iii) Place of Safety:
+(a) for children in the age group of 16 to years alleged to have committed heinous offence pending inquiry;
+(b) for children in the age group of 16 to 18 years found to be involved in heinous offence upon completion of inquiry;
+(c) for persons above 18 years alleged to have committed offence when they were below the age of 18 years pending inquiry;
+(d) for persons above 18 years found to be involved in offence upon completion of inquiry;
+(e) for children as per the orders of the Board under clause (g) of sub-section (1) of section 18 of the Act.
+(iv) Children’s Home:
+(a) while children of both sex below 10 years may be kept in the same home, separate bathing and sleeping facilities shall be maintained for boys and girls in the age group of 5-10 years;
+(b) separate children’s homes for boys and girls in the age group of 7-11 years and 12- 18 years;
+(c) separate facilities for children upto the age of six years with appropriate facilities for infants.
+(2) The Child Care Institutions shall be child-friendly and in no way shall they look like a jail or lock-up.
+(3) Every Child Care Institution shall keep a copy of the Act and the rules framed by the State Government, for use by both the staff and children residing therein.
+(4) Each Child Care Institution shall have a Management Committee for the management of the institution and monitoring the progress of every child in the home.
+(5) The Child Care Institutions for children in conflict with law and children in need of care and protection shall function from separate premises as per the criteria elaborated.
+(6) The suggested norms for building or accommodation in each institution with 50 children may be as under:
+(i) 2 Dormitories Each 1000 Sq.ft. for 25 children i.e. 2000 Sq. ft.
+(ii) 2 Class rooms 300Sq.ft. for 25 children i.e. 600 Sq. ft.
+(iii) Sickroom/First aid room 75 Sq.ft. per children for 10 i.e. 750 Sq. ft.
+(iv) Kitchen 250 Sq. ft.
+(v) Dining hall 800 Sq. ft.
+(vi) Store 250 Sq.ft.
+(vii) Recreation room 300 Sq.ft.
+(viii) Library 500 Sq.ft.
+(ix) 5 Bathroom 25 Sq.ft. each i.e. 125 Sq. ft.
+(x) 8 Toilets 25 Sq. ft. i.e. 200 Sq.ft.
+(xi) Office rooms (a) 300 Sq.ft. (b) Person-in-charge room 200 Sq.ft.
+(xii) Counselling and Guidance room 120 Sq.ft.
+(xiii) Workshop 1125 Sq. ft. for 15 children @ of 75 Sq.ft. per trainee
+(xiv) Residence for Person-in-charge (a) 2 rooms of 250 Sq.ft. each (b) Kitchen 75 Sq.ft. (b) bathroom cum toilet 50 Sq ft.
+(xv) 2 rooms for Juvenile Justice Board 300 Sq. ft each i.e. 600 Sq.ft. or Child Welfare Committee
+(xvi) Playground Sufficient area according to total number of children Total 8495 Sq.ft.
+(7) The Person-in-charge shall stay within the institution and be provided with quarters and in case he is not able to stay in the Child Care Institution for valid reasons, any other senior staff member of the institution shall stay in the institution and be in a position to supervise the overall care of the children and take decisions in the case of any crisis or emergency.
+(8) There shall be proper and non-slippery flooring for preventing accidents.
+(9) There shall be adequate lighting, heating and cooling arrangements, ventilation, safe drinking water, clean and accessible gender and age appropriate and disabled friendly toilets and high walls with barbed wire fencing.
+(10) All institutions under the Act shall:
+(i) make provision of first-aid kit, fire extinguishers in kitchen, recreation room, vocational training room, dormitories, store rooms and counselling room;
+(ii) conduct periodic inspection of electrical installations;
+(iii) ensure proper storage and inspection of articles of food; and
+(iv) ensure stand-by arrangements for water storage and emergency lighting.
+(11) Special infrastructural facilities and necessary equipment shall be provided to differently-abled children. Such facilities and equipment shall be designed under the guidance of specialists or experts.
+(12) Other logistical and functional requirements which would be provided may include:
+(i) computer sets;
+(ii) photocopiers;
+(iii) printer, scanner cum fax;
+(iv) telephone with internet facility;
+(v) web cam;
+(vi) furniture for officials, record keeping cabinets, work stations, wheel chair and stretchers for medical room;
+(vii) chairs and tables for study and dining hall;
+(viii) projector.
+
+## Provision 30
+
+30. Clothing, Bedding, Toiletries and other Articles.- (1) The clothing and bedding shall be as per the scale and climatic conditions. The requirements of each child and the minimum standards for clothing and bedding shall be as under: A. BEDDING S. No. Article Quantity to be provided per child
+1. Mattress 1 at the time of admission and subsequently 1 after every 1 year.
+2. Cotton Durry 2 at the time of admission and subsequently 2 after every 2 years.
+3. Cotton bed sheets 2 at the time of admission and subsequently 1 after every 6 months.
+4. Pillow (Cotton stuffed) 1 at the time of admission and subsequently 1 after every 1 year.
+5. Pillow covers 1 at the time of admission and subsequently 1 after every 1 year.
+6. Cotton blankets/ Khes 2 at the time of admission and subsequently 1 after every 2 years. II (i) 201
+7. Cotton filled quilt 1 at the time of admission and subsequently 1 after every 2 years (in cold region in addition to the blankets).
+8. Mosquito net 1 at the time of admission and subsequently 1 after every 6 months.
+9. Cotton towels 2 at the time of admission and subsequently 1 after every 3 months. B. Clothing for Girls S. No. Article Quantity per child
+1. Skirts and Blouse or Salwar 5 sets per year for girls depending on age and regional Kameez or Half Sari with Blouse preferences. and Petticoat
+2. Age appropriate undergarments 3 sets every quarter.
+3. Sanitary Towels 12 packs per year for older girls.
+4. Woollen Sweaters (full sleeves) 2 sweaters yearly.
+5. Woollen Sweaters (Half sleeves) 2 sweaters yearly.
+6. Woollen Shawls 1 per year.
+7. Nightwear 2 sets every 6 months. B. Clothing for Boys S. No. Article Quantity per child
+1. Shirts 2 at the time of admission and subsequently 1 after every 6 months.
+2. Shorts 2 at the time of admission and subsequently 1 after every 6 months for younger boys.
+3. Pants 2 at the time of admission and subsequently 1 after every 6 months for older boys.
+4. Age appropriate undergarments 3 sets every quarter.
+5. Woollen jerseys(full sleeves) 2 yearly.
+6. Woollen jerseys 2 yearly. (half sleeves)
+7. Woollen Caps 1 in 1 year.
+8. Kurta Pyjama for night wear 2 sets every 6 months. C. Miscellaneous Articles
+1. Slippers 1 pair at the time of admission and subsequently after every 6 months.
+2. Sports shoes 1 pair at the time of admission and subsequently 1 pair after every 1 year.
+3. School uniform 2 sets every six months for children attending schools.
+4. School bag 1 every year for children attending schools.
+5. School shoes 1 pair at the time of admission in school and subsequently 1 pair after every 6 months.
+6. Handkerchiefs 2 at the time of admission and subsequently 2 after every 2 months.
+7. Socks 3 pairs every six months.
+8. Stationery As per need.
+(2) In addition to the clothing specified above, each child shall be provided, once in three years, with a suit consisting of one white shirt, one pair of shorts or pants, one pair of white canvas shoes and one blazer for use during ceremonial occasions. In the case of girls it shall be one white half sari or one salwar kameez or one white skirt and one white blouse, a pair of white canvas shoes and a blazer.
+(3) In every hospital attached to the institution where there is provision for in-patient cots, the following scale has to be followed: S. No. Night clothing and bedding Scale for supply
+1. Mattress One per bed per 3 years.
+2. Cotton bed sheets Four per bed per year.
+3. Pillows One per bed per two year.
+4. Pillow covers Four per bed per year.
+5. Woollen blankets One per bed per 2 years.
+6. Pyjamas and loose shirts (hospital 3 pairs per child per year. type for boys)
+7. Skirts and blouses or salwar kameez 3 pairs per child per year. for girls
+8. Cotton durry One per bed per three years.
+(4) Toiletry: Every resident of the Child Care Institution shall be issued oil, soap and other material as per the following scale: S. No. Items Quantity to be issued per child
+1. Hair Oil for grooming the hair 100 ml per month.
+2. Toilet soap/handwash 2 bars of 100gm per month.
+3. Tooth brush 1 in every 3 months.
+4. Toothpaste 100gm (a tube) per month.
+5. Comb 1 in every 3 month.
+6. Shampoo sachets 8 in a month (10ml/ per sachet).
+7. Bathing soap 2 bars of 125gm per month.
+8. Hair clip/ band 2 bands in 3 month.
+9. Moisturiser or cold cream (during 250 ml in a month. winters)
+(5) For washing of clothes and towels, bed-sheet, etc., the following scale may be followed:
+(i) washing soap: 3 soaps for one month (125 gms) or equivalent washing powder;
+(ii) whitening or bleaching agent to the extent required only for white clothing. The hospital clothing shall not be mixed with other clothing at the time of washing and if necessary, the Superintendent can issue the above items separately for washing of hospital clothing. The superintendent may get installed washing machines, as required.
+(6) The following items shall be provided for maintaining the Child Care Institutions in a healthy and sanitary condition: II (i) 203 S. No. Items Scale of Supply
+1. Broom stick 25 to 40 per month depending on the area of the institution.
+2. Pesticide spray As per the institution doctor’s advice.
+3. Effective bugs killing agent As required.
+4. Phenyl and cleaning acid Depending on the area of lavatories to be (daily) cleaned as per institution doctor’s advice.
+5. Mosquito repellent machines 2 per room per month with adequate fillets.
+
+## Provision 31
+
+31. Sanitation and Hygiene.- (1) Every Child Care Institution shall have the following facilities, namely:
+(i) sufficient treated drinking water; water filters or RO shall be installed at multiple locations in the premises for easy access such as kitchen, dormitory, recreational rooms etc.;
+(ii) sufficient water including hot water for bathing and washing clothes, maintenance and cleanliness of the premises;
+(iii) proper drainage system with regular maintenance;
+(iv) arrangements for disposal of garbage;
+(v) protection from mosquitoes by providing mosquito nets or repellants;
+(vi) annual pest control;
+(vii) sufficient number of well-lit and airy toilets with proper fittings in the proportion of at least one toilet for seven children;
+(viii) sufficient number of well-lit and airy bathrooms with proper fittings in the proportion of at least one bath room for ten children;
+(ix) sufficient space for washing and drying of clothes;
+(x) washing machine wherever possible;
+(xi) clean and fly-proof kitchen and separate area for washing utensils;
+(xii) sunning of bedding twice every month and clothing on regular basis;
+(xiii) maintenance of cleanliness in the Medical Centre;
+(xiv) daily sweeping and wiping of all floors in the home;
+(xv) cleaning or washing of the toilets and bathrooms twice everyday;
+(xvi) proper washing of vegetables and fruits and hygienic manner of preparing food;
+(xvii) cleaning of the kitchen slabs, floor and gas after every meal; (xviii) clean and pest proof store for maintaining food articles and other supplies;
+(xix) disinfection of the beddings at least once a year;
+(xx) fumigation of a sick room or isolation room after every discharge in case of contagious or infectious disease; and
+(xxi) cleanliness in medical centre.
+
+## Provision 32
+
+32. Daily Routine.- (1) Every Child Care Institution shall have a daily routine for children developed in consultation with the Children’s Committees, which shall be prominently displayed at various places within the Child Care Institution.
+(2) The daily routine may provide, inter alia, for a regulated and disciplined life, personal hygiene and cleanliness, physical exercise, yoga, educational classes, vocational training, organised recreation and games, moral education, group activities, prayer and community singing and special programmes for Sundays and holidays and national holidays, festive days, birthdays.
+
+## Provision 33
+
+33. Nutrition and Diet Scale.-(1) The following nutrition and diet scale shall be followed by the Child Care Institutions, namely:
+(i) the children shall be provided four meals in a day including breakfast;
+(ii) the menu shall be prepared with the help of a nutritional expert or doctor to ensure balanced diet and variety in taste as per the minimum nutritional standard and diet scale;
+(iii) every Child Care Institution shall strictly adhere to the minimum nutritional standard and diet scale suggested as specified below: S.No. Name of the articles of diet Scale per head per day
+1. Rice/Wheat/Ragi/Jowar 600 gms, (700 gms for16-18 yrs age) of which atleast 100 gms to be either Wheat or Ragi or Jowar or Rice.
+2. Dal/ Rajma/ Chana 120 gms.
+3. Edible Oil 25 gms.
+4. Onion 25 gms.
+5. Salt 25 gms.
+6. Turmeric 05 gms.
+7. Coriander Seed Powder 05 gms.
+8. Ginger 05 gms.
+9. Garlic 05 gms.
+10. Tamarind/ Mango powder 05 gms.
+11. Milk (at breakfast) 150 ml.
+12. Dry Chillies 05 gms.
+
+## Provision 34
+
 34. Medical Care.- (1) In all Child Care Institutions, a medical officer shall be made available on call whenever necessary for regular medical check up and treatment of children.
 (2) A nurse or a para medic shall be available round the clock in all Child Care Institutions.
 (3) Every Child Care Institution may:
@@ -87,6 +561,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (6) The State Government through the District Child Protection Unit shall make provisions for those children diagnosed with special problems such as hormonal problems, immuno-compromised diseases, physical and mental disabilities on the recommendation of the medical officer. The children shall be kept in special care homes or hospitals and avail necessary medical/ psychiatric and psychological support or treatment.
 (7) All girls who have attained puberty shall undergo health assessment to detect iron deficiency. Necessary dietary plan and medicines shall be prescribed by the nutritionist and appointed doctor, if need be.
 (8) A psycho- social profile of every child shall be maintained by the Child Care Institution and updated every month. Special observations may be recorded, when required. Person-in-charge of the institution shall ensure that any recommendations made shall be duly complied with.
+
+## Provision 35
+
 35. Mental Health.- (1) The environment in an institution shall be free from abuse, allowing children to cope with their situation and regain confidence.
 (2) All persons involved in taking care of the children in an institution shall participate in facilitating an enabling environment and work in collaboration with the therapists as needed.
 (3) Milieu based interventions and individual therapy are must for every child and shall be provided in all institutions.
@@ -96,16 +573,25 @@ Explanation.― For the purpose of this sub-rule, “milieu based intervention�
 (6) The recommendations of mental health experts shall be maintained in every case file, as required.
 (7) No child shall be administered medication for mental health problems without a psychological evaluation and diagnosis by trained mental health professionals.
 (8) Medicines should be administered to the children only by trained medical staff and not by any other staff of the Home.
+
+## Provision 36
+
 36. Education.-(1) Every institution shall provide education to all children according to the age and ability, both inside the institution or outside, as per requirement.
 (2) There shall be a range of educational opportunities including, mainstream inclusive schools, bridge school, open schooling, non formal education and learning where needed.
 (3) Wherever necessary, extra coaching shall be made available to school going children in the institutions by encouraging volunteer services or tying up with coaching centres or tutors.
 (4) Specialised trainers and experts shall be appointed to cater to the educational needs of children with special needs either physical or mental. Learning disorders shall be identified, assessed and reported in the Individual Care Plan. Further assistance shall be given to the child by trained professionals.
 (5) Regularity of the education programme and attendance of the children shall be ensured.
 (6) Children should be able to avail scholarships, grants and schemes and sponsorships.
+
+## Provision 37
+
 37. Vocational Training.- (1) Every Child Care Institution shall provide gainful vocational training to children according to their age, aptitude, interest and ability, both inside or outside the Child Care Institution.
 (2) Vocational training shall include occupational therapy, skill and interest based training, aimed at suitable placement at the end of the course. The institute, preferably government recognised, providing vocational training shall give a certificate, on the completion of the course.
 (3) Where vocational training is offered outside the premises of the Child Care Institution, children shall be escorted for such programmes with proper security planning and services, particularly for children who are at risk.
 (4) A record shall be maintained for all children attending the programmes and the progress made by each child shall be reviewed. The report in that regard shall be submitted to the Board or the Committee or the Children’s Court, as the case may be, on a quarterly basis.
+
+## Provision 38
+
 38. Recreational Facilities.- (1) Recreational facilities may include indoor and outdoor games, yoga and meditation, music, television, picnic and outings, cultural programmes, gardening and library, etc.
 (2) Sufficient space shall be made available for outdoor sports and games.
 (3) Picnic and outings may include education fair or science fair, museum, planetarium, botanical garden, zoological garden, etc.
@@ -114,6 +600,9 @@ Explanation.― For the purpose of this sub-rule, “milieu based intervention�
 (6) Space in the home shall be made available for gardening with technical input being given by a gardener to the children.
 (7) Music, dance and art therapy may be included in the list of recreational activities to enhance the healing process of each child.
 (8) Regularity of the activities shall be maintained with support of institutions and non-governmental organisation, if needed and a report shall be submitted on quarterly basis to the Board or the Committee or the Children’s Court, as the case may be.
+
+## Provision 39
+
 39. Management Committee.- (1) Every Child Care Institution shall have a Management Committee for the management of the institution and monitoring the progress of every child.
 (2) In order to ensure proper care and treatment as per the individual care plans, children shall be grouped on the basis of age, nature of offence or kind of care required, physical and mental health and length of stay.
 (3) The Management Committee shall comprise of:
@@ -157,6 +646,9 @@ Explanation.― For the purpose of this sub-rule, “milieu based intervention�
 (11) A Children’s Suggestion Book shall be maintained in every institution where the complaints and action taken by the Management Committee are duly recorded and such action and follow up shall be communicated to the Children’s Committees after every monthly meeting of the Management Committee.
 (12) The Board or Committee shall review the Children’s Suggestion Book at least once a month.
 (13) The complaint box shall be accessible by the Chairperson of the Committee or any other person authorised by him.
+
+## Provision 40
+
 40. Children’s Committees.- (1) Person-in-charge of every institution for children shall facilitate the setting up of children’s committees for different age groups of children, that is in the age group of 6 to 10 years, 11 to 15 years and 16 to 18 years and these children’s committees shall be constituted solely by children.
 (2) Such children’s committee shall be encouraged to participate in following activities:
 (i) improvement of the condition of the institution;
@@ -177,6 +669,9 @@ Explanation.― For the purpose of this sub-rule, “milieu based intervention�
 (iv) maintaining records and Children’s Suggestion Book and other relevant documents; and
 (v) any other innovative activity. II (i) 211
 (7) The Management Committee shall seek a report from the Person-in-charge on the setting up and functioning of the children’s committees, review these reports in their monthly meetings and take necessary action or place the same before the Board or the Committee, wherever required.
+
+## Provision 41
+
 41. Inspection.- (1) The State Government shall constitute State and district level inspection committees.
 (2) The State Inspection Committee shall comprise of a maximum of seven members from among the State Government, namely the Board or Committee, the State Commission for the Protection of Child Rights, the State Human Rights Commission, State Adoption Resource Agency, medical and other experts, voluntary organisations and reputed social workers. The Member-Secretary, State Child Protection Society shall be the Chairperson of the State Inspection Committee.
 (3) The State Inspection Committee shall carry out inspections of the Child Care Institutions as defined under sub-section (21) of section (2) of the Act housing children in the State in Form 46.
@@ -195,23 +690,43 @@ Explanation.― For the purpose of this sub-rule, “milieu based intervention�
 (11) The District Inspection Committee shall submit the report of the findings to the District Child Protection Unit or the State Government and shall also make suggestions for improvement and development of the Child Care Institutions in accordance with the provisions of the Act and the rules made thereunder.
 (12) The District Inspection Committee shall interact with the children during the visits to the institution to determine their well-being and to elicit their feedback.
 (13) The District Child Protection Unit shall take necessary follow up action on the report of the District Inspection Committee.
+
+## Provision 42
+
 42. Evaluation.- (1) The evaluation of functioning of the Board, Committee, special juvenile police units, registered institutions, or recognised fit facilities and persons under the Act may be done by the Central Government or the State Government once in three years through institutions and agencies such as reputed academic institutions, schools of social work of Universities, Management Institutions, multi-disciplinary Committee especially constituted for the purpose etc.
 (2) The findings of the evaluation as per sub-rule (1) above shall be shared between the Central and State Governments in order to strengthen and improve the functioning of different structures.
 CHAPTER VII
 ADOPTION
+
+## Provision 43
+
 43. Adoption Related Reporting.- (1) The Child Welfare Committees shall, furnish the data relating to children declared legally free for adoption and cases pending for decision to the Authority online in the formats provided in the Adoption Regulations and also to the respective State Adoption Resource Agencies, with the assistance of the District Child Protection Units.
+
+## Provision 44
+
 44. Children who are not being adopted after being declared legally free for adoption may be eligible for Foster Care.- (1) The following categories of children may be considered for Foster Care in following circumstances:
 (i) Children in the age group of 0 to 6 years who are being considered by the Committee as legally free for adoption and those who have been declared legally free for adoption shall not as far as possible be considered for placement in foster care. Such children shall be provided a permanent family through adoption as per Adoption Regulations.
 (ii) If adoptable children between the age of 6 to 8 years do not get a family either in in-country adoption or in inter-country adoption within a period of two years after they are declared legally free for adoption by Child Welfare Committee, such children to be eligible to be placed in family foster care or group foster care, as the case may be, by the Committee on the recommendation of District Child Protection Unit or Specialised Adoption Agency.
 (iii) Children in the age group of 8 to years, who are legally free for adoption but have not been selected by any Prospective Adoptive Parent (PAP) for one year to be eligible to be placed in family foster care or group foster care, as the case may be, by the Committee on the recommendation of District Child Protection Unit or Specialised Adoption Agency.
 (iv) Children with special needs, irrespective of the age, who do not get a family either in in-country adoption or in inter-country adoption within a period of one year after they are declared legally free for adoption by Child Welfare Committee, such children to be eligible to be placed in family foster care or group foster care, as the case may be, by the Committee on the recommendation of District Child Protection Unit or Specialised Adoption Agency, provided the Home Study Report of the foster family supports their fitness and group setting has facilities for care of such children.
 (v) Where the child has remained with a foster family for a minimum of five years other than in pre-adoption foster care, the foster family may apply for adoption and shall be given preference to adopt the child after the child has been declared legally free for adoption and after registering in Child Adoption Resource Information and Guidance System and according to procedures laid down in Adoption Regulations.
+
+## Provision 45
+
 45. Procedure before the Court.- (1) The procedure for obtaining an Adoption Order from the court concerned would be as provided in Adoption Regulations.
 (2) The Court, for the purpose of an application for adoption order, shall not be bound by the procedure laid down in the Code of Civil Procedure, 1908 (5 of 1908) and Evidence Act, 1872. The procedure, as laid down in the Juvenile Justice (Care and Protection of Children) Act, 2015 and Adoption Regulations shall be followed.
+
+## Provision 46
+
 46. Period for disposal of applications.- (1) The Court shall dispose of an application for making an adoption order within a period of two months from the date of filing of the application, as provided under sub-section (2) of section 61 of the Act and where the judge of the court concerned ordinarily exercising jurisdiction in such matters is not available for a period of more than one month, the applications shall be disposed of within stipulated time by other senior most judge.
 (2) No information or Court order regarding adoption disclosing the identity of the child shall be uploaded on any portal except as may be stipulated in Adoption Regulations.
-47. Special provision for protection of adopted children.-Any case of offence committed against adopted child shall be dealt as per the law applicable to any other child. II (i) 213
+
+## Provision 48
+
 48. Linkage of Child Care Institutions to Specialised Adoption Agencies.-Linkage of Child Care Institutions with Specialized Adoption Agencies for the purpose of adoption shall be governed by the provisions of section 66 of the Act and Adoption Regulations.
+
+## Provision 49
+
 49. Additional Functions of the Authority.-(1) The Authority shall perform the following functions, in addition to the functions specified in sub-section (1) of section 68 of the Act, namely:
 (i) receive applications of a non-resident Indian or overseas citizen of India or a foreigner living abroad through authorised adoption agency or Central Authority or the Government Department concerned or an Indian Diplomatic Mission and process the same in terms of sub-section (5) of section 59 of the Act;
 (ii) receive and process applications received from a foreigner or an overseas citizen of India residing in India for one year or more, and who is interested in adopting a child from India in terms of sub-section (12) of section 59 of the Act;
@@ -233,6 +748,9 @@ ADOPTION
 (xiii) carry out advocacy, awareness and information, education, and communication activities for promoting adoption either by itself or through its associated bodies;
 (xiv) enter into bilateral agreements with foreign Central Authorities, wherever necessary under the Hague Adoption Convention; and
 (xv) authorise foreign adoption agencies to process applications of non-resident Indians or overseas citizen of India or foreign prospective adoptive parents for inter-country adoption of Indian children.
+
+## Provision 50
+
 50. Terms and conditions of appointment of Members of the Steering Committee of the Authority.- (1) A person for being selected or nominated as a member of the Steering Committee of the Authority shall:
 (i) be an Indian national;
 (ii) not be below the age of twenty-five years and above the age of sixty years, and for the member who is an adoptee as per clause (e) of sub-section (1) of section 69 of the Act, the minimum age would be twenty-one years;
@@ -275,6 +793,9 @@ ADOPTION
 (e) is found divulging any transaction of business or deliberations in the meetings of the Steering Committee or any document or information circulated to them for the purpose, to media or any other agency, without the prior approval or authorisation of the Chairperson, or
 (f) is found accepting benefaction from any source that involves conditions or obligations that are contrary to the mandates and objectives of the Authority.
 (15) A non-ex-officio member other than State Adoption Resource Agency shall be entitled to a sitting fee of Rs.1,000/- per sitting, for attending a meeting of the Steering Committee, travelling allowance in economy class air fare, hotel accommodation and food bill as per the Central Government Rules.
+
+## Provision 51
+
 51. Transaction of business of the Steering Committee of the Authority.- (1) The Steering Committee of the Authority shall meet once in a month.
 (2) The transaction of business of the Steering Committee may also be convened by circulation in case of urgency and such transaction of business shall have the same effect as if it had been transacted at a formal meeting.
 (3) A meeting of the Steering Committee shall be convened by the Member- Secretary with the approval of the Chairperson.
@@ -286,8 +807,14 @@ ADOPTION
 (9) In case of tie, the Chairperson shall have the casting vote.
 (10) The minutes of the meeting will be authenticated by the Member-Secretary after obtaining the approval of the same by the Chairperson.
 (11) Any other matter relating to the transaction of business of the Steering Committee shall be governed by the procedure adopted by the Steering Committee, whenever required.
+
+## Provision 52
+
 52. Annual Report of the Authority.- (1) The Chief Executive Officer or any other officer of the Authority duly authorised by the Chief Executive Officer in this behalf shall cause to be prepared the annual report of the Authority under sub-section (1) of section 71 of the Act on or before the 30th day of June following the financial year to which that report relates.
 (2) The annual report prepared under sub-rule (1) shall, after approval by the Steering Committee be signed and authenticated by the Chief Executive Officer.
+
+## Provision 53
+
 53. Accounts and audit of the Authority.- (1) The annual statement of accounts of the Authority for every financial year shall be prepared by the Chief Executive Officer or such officer of the Authority as may be authorised by the Chief Executive Officer in this behalf.
 (2) The Authority shall forward to the Central Government quarterly reviews of expenditure incurred and the expenditure likely to be incurred during the remaining part of the financial year.
 (3) The Chief Executive Officer shall supervise the maintenance of the accounts of the Authority, the compilation of financial statement and returns and shall also ensure that all account books, connected vouchers and other documents and papers of the Authority required by the office of the Comptroller and Auditor General for the purpose of auditing the accounts of the Authority are placed at the disposal of that office.
@@ -297,6 +824,9 @@ ADOPTION
 (7) The Authority shall, within thirty days of the receipt of the audit report, remedy any defect or irregularity pointed out therein, and submit its report to the Central Government and to the office of the Comptroller and Auditor General about the action taken by it.
 CHAPTER VIII
 OFFENCES AGAINST CHILDREN
+
+## Provision 54
+
 54. Procedure in cases of offences against children.- (1) A complaint of an offence against a child may be made by child, family, guardian, friend or teacher of the child, childline services or any other individual or institutions or organisation concerned.
 (2) On receipt of information in respect of a cognizable offence against a child, the police shall register a First Information Report (FIR) forthwith. II (i) 217
 (3) On receipt of information of a non- cognizable offence against a child, the police shall make an entry in the Daily Diary which shall be transmitted to the Magistrate concerned forthwith who shall direct appropriate action under sub-section (2) of section 155 of the Code of Criminal Procedure, 1973.
@@ -339,9 +869,15 @@ OFFENCES AGAINST CHILDREN
 (21) After the process of trial:
 (i) The child or guardian should be informed of the decision of the judicial proceeding and its implication.
 (ii) The child or guardian should be made aware of his legal options.
+
+## Provision 55
+
 55. Procedure in case of offence under section 75 of the Act.- (1) For the purposes of section 75 of the Act and this rule, giving a child in marriage shall be considered as cruelty to the child. On receipt of II (i) 219 information of risk of a child being given in marriage, the police or any officer authorised under the Act or under the Prohibition of Child Marriage Act,2006 (6 of 2007), shall produce the child before the Committee for appropriate directions and rehabilitative measures.
 (2) Where an act of cruelty to a child takes place in a Child Care Institution, or a school, or in any other place of care and protection to the child, considering the best interest of the child, the Board or the Committee or the Children’s Court after consultation with the child and or parents or guardians shall provide alternative rehabilitation for the child.
 (3) A child covered under the Act requiring immediate medical attention shall be provided with required medical care and treatment by a hospital or clinic or facility upon a direction of the Board or the Committee made in this regard, free of cost. A failure to respond immediately resulting in serious injury, irreversible damage or threat to life or death shall be deemed to be wilful neglect of the child and shall tantamount to cruelty under section 75 of the Act on the direction of the Board or the Committee after a detailed inquiry.
+
+## Provision 56
+
 56. Procedure in case of offence under section 77 of the Act.-(1) Whenever a child is found to be under the influence of, or in possession of intoxicating liquor or narcotic drugs or psychotropic substances or tobacco products, including for the purpose of sale, the police shall enquire as to how the child came under the influence of, or possession of such intoxicating liquor or narcotic drugs or psychotropic substances or tobacco products and shall register an FIR forthwith.
 (2) The child who has been administered narcotic drugs or psychotropic substances or is found under the influence of the same may be produced either before the Board or the Committee as the case may be, and the Board or the Committee shall pass appropriate orders regarding rehabilitation and de-addiction of the child.
 (3) In case of a child found to be addicted to intoxicating liquor or tobacco products, the child shall be produced before the Committee which shall pass directions for rehabilitation including de-addiction of the child and transfer the child to a fit facility identified for the purpose.
@@ -352,17 +888,29 @@ OFFENCES AGAINST CHILDREN
 (8) Any shop selling intoxicating liquor, tobacco products, must display a message at a prominent place on their shop that giving or selling intoxicating liquor or tobacco products to a child is a punishable crime with upto seven years of rigorous imprisonment and a fine of upto one lakh rupees.
 (9) All tobacco products and intoxicating liquor must display a message that giving or selling intoxicating liquor or tobacco products to a child is a punishable crime with upto seven years of rigorous imprisonment and a fine of upto one lakh rupees.
 (10) Giving or selling of intoxicating liquor, narcotic drugs or psychotropic substances or tobacco products within 200 meters of a Child Care Institution or any other home registered or recognised under the Act, or the office of a Committee or a Board shall be deemed to be an offence under section 77 of the Act.
+
+## Provision 57
+
 57. Procedure in case of offence under section 78 of the Act.- (1) Whenever a child is found to be vending, carrying, supplying or smuggling an intoxicating liquor, narcotic drug, or psychotropic substance, the police shall enquire how and from whom the child came into possession of the intoxicating liquor, narcotic drug, or psychotropic substance and shall register an FIR forthwith.
 (2) A child who is alleged to have committed an offence under section 78 of the Act shall be produced before the Board, which may transfer the child to the Committee, if the child is also in need of care and protection.
+
+## Provision 58
+
 58. Procedure in case of offence under section 80 of the Act.-(1) Where any orphan, abandoned or surrendered child, is offered or given or received for the purpose of adoption without following the procedures as provided in the Act and the rules, the police shall, suomotu, or on receipt of information in that regard register an FIR forthwith.
 (2) A child who has been so offered, given or received for the purpose of adoption shall be produced before the Committee forthwith which shall pass appropriate directions for rehabilitation of the child, including placing such child in a Specialised Adoption Agency.
 (3) Wherever any offence under section 80 of the Act is committed by a recognised Specialised Adoption Agency or by a person associated with such an agency, the Committee may also pass appropriate orders for placing the other children placed with the Specialised Adoption Agency in any other Child Care Institution or Specialised Adoption Agency.
+
+## Provision 59
+
 59. Procedure in case of offence under section 81 of the Act.- (1) On receipt of information about the selling or buying of a child, the police shall register an FIR forthwith.
 (2) Giving or agreeing to give, receiving or agreeing to receive any payment or reward in consideration of adoption, except as permitted under the adoption regulations framed by the Authority, towards the adoption fees or service charge or child care corpus by any prospective adoptive parent(s) or parent or guardian of the child or the Specialised Adoption Agency shall amount to an offence under section 81 of the Act and this rule.
 (3) A child, who has been subjected to buying or selling, shall be produced before the Committee forthwith which shall pass appropriate orders for the rehabilitation of the child.
 (4) Where any offence under section 81 of the Act is committed by a parent or a guardian of the child or any other person having actual charge or custody of the child, the Committee shall pass appropriate orders for placing the child in a Child Care Institution or fit institution or with a fit person, as the case may be.
 (5) Where any offence under section 81 of the Act is committed by a Child Care Institution including Specialised Adoption Agency or by a hospital or nursing home or maternity home, or a person associated with such an institution or agency, the Committee may also pass appropriate orders for placing the other children placed with such Child Care Institution or Specialised Adoption Agency or hospital or nursing home or maternity home in any other Child Care Institution or Specialised Adoption Agency or hospital or nursing home or maternity home, as the case may be.
 (6) The Committee shall recommend to the State Government that the registration or recognition of such agency or institution or the registration or license of such a hospital or nursing home or maternity home or such associated person under any law for the time being in force shall also be withdrawn.
+
+## Provision 60
+
 60. Procedure in case of offence under section 82 of the Act.- (1) A complaint of subjecting a child to corporal punishment under section 82 of the Act may be made by the child or any one on his behalf.
 (2) Every Child Care Institution shall have a complaint box at a prominent place in the building to receive complaints of corporal punishment.
 (3) The complaint box will be opened in the presence of a representative of the District Child Protection Unit once a month.
@@ -375,6 +923,9 @@ OFFENCES AGAINST CHILDREN
 (10) Where a person has been dismissed from service or debarred from working directly with children or is convicted of an offence of subjecting a child to corporal punishment under sub-section (2) of section 82 of the Act, he shall stand disqualified from any further appointment under the Act and the rules.
 CHAPTER IX
 MISCELLANEOUS
+
+## Provision 61
+
 61. Duties of the Person-in-charge of a Child Care Institution.- (1) The primary responsibility of the Person-in-charge is of maintaining the Child Care Institution and of providing care and protection to the children.
 (2) The Person-in-charge shall stay within the premises to be readily available as and when required by the children or the staff and in case where an accommodation is not available in the premises, he shall stay at a place in close proximity to the Child Care Institution till such time such accommodation is made available within the premises of the Child Care Institution.
 (3) The general duties and functions of the Person-in-charge shall include, to:-
@@ -417,6 +968,9 @@ MISCELLANEOUS
 (5) Anything irregular that comes to the notice of the Person-in-charge shall be enquired into and resolved and the date, time and nature of the action taken shall be noted in the book.
 (6) Where a problem of urgent nature has not been resolved within two working days, the Board or the Committee or the District Child Protection Unit shall be informed.
 (7) In case the Person-in-charge is on leave or otherwise not available, the duties of the Person-in-charge shall be performed by the Child Welfare Officer as designated by the Person-in-charge.
+
+## Provision 62
+
 62. Duties of the Child Welfare Officer or Case Worker.- (1) Every Child Welfare Officer or Case Worker in the Child Care Institution shall carry out all directions given by the Board or the Committee or the Children’s Court. II (i) 223
 (2) The Child Welfare Officer or Case Worker shall establish linkages with voluntary workers and organisations to facilitate rehabilitation and social re-integration of the children and to ensure the necessary follow up.
 (3) The Child Welfare Officer or Case Worker available in the Child Care Institution at the time of receiving a child shall interact with the child received with a view to put the child at ease and befriend him and shall supervise the process of receiving of the child.
@@ -445,6 +999,9 @@ MISCELLANEOUS
 (xxi) Any other duty assigned by the Person-in-charge of the Child Care Institution.
 (7) The Child Welfare Officer or Case Worker who has been assigned the duty of verifying the daily cleaning in the premises of Child Care Institution shall do so twice a day, one after the morning cleaning and the other after the evening cleaning. The Child Welfare Officer or Case Worker shall make a note of the same in the House-keeping register.
 (8) The Child Welfare Officer or Case Worker who has been assigned the duty of verifying the daily cooking shall make a note of the same in the Meals Register, in respect of every meal.
+
+## Provision 63
+
 63. Duties of the House Mother or House Father.- (1) Every house father or house mother shall abide by the directions of the Person-in-charge.
 (2) The general duties, functions and responsibilities of a house father or house mother shall be as follows:
 (i) handle every child in the Child Care Institution with love and affection;
@@ -460,6 +1017,9 @@ MISCELLANEOUS
 (xi) report to the Person-in-charge and to the Child Welfare Officer about the child assigned to the Child Welfare Officer;
 (xii) maintain the registers, relevant to their duties; and
 (xiii) any other duty as may be assigned by the Person-in-charge of the Child Care Institution. II (i) 225
+
+## Provision 64
+
 64. Duties of a Probation Officer.- (1) On receipt of information from the Police or Child Welfare Police Officer under clause (ii) of sub-section (1) of section 13 of the Act, without waiting for any formal order from the Board, the Probation Officer shall inquire into the circumstances of the child as may have bearing on the inquiry by the Board and submit a social investigation report in Form 6 to the Board.
 (2) The social investigation report should provide for risk assessment, including aggravating and mitigating factors highlighting the circumstances which induced vulnerability such as traffickers or abusers being in the neighbourhood, adult gangs, drug users, accessibility to weapons and drugs, exposure to age inappropriate behaviours, information and material.
 (3) The Probation Officer shall carry out the directions given by the Board and shall have the following duties, functions and responsibilities:
@@ -481,6 +1041,9 @@ MISCELLANEOUS
 (xvi) To discharge the functions of a monitoring authority where so appointed by the Children’s Court;
 (xvii) To maintain a diary or register to record his day to day activities such as visits made by him, social investigation reports prepared by him, follow up done by him and supervision reports prepared by him; (xviii) To identify alternatives of community services and to establish linkages with voluntary sector for facilitating rehabilitation and social reintegration of children; and
 (xix) Any other task as may be assigned.
+
+## Provision 65
+
 65. Rehabilitation-cum-Placement Officer.- (1) A Rehabilitation-cum- Placement Officer shall be designated in all Child Care Institutions, including place of safety.
 (2) The Rehabilitation-cum-Placement Officer may have a Masters Degree in Social Work or Human Resource Management and at least three years experience in the field of rehabilitation, employment creation and resource mobilisation.
 (3) The Rehabilitation-cum- Placement Officer to perform the following functions:
@@ -497,12 +1060,18 @@ MISCELLANEOUS
 (xi) Organise workshops on Rehabilitation programmes and services available under Central and State Government Schemes, spread awareness and facilitate access to such schemes and services;
 (xii) Organise workshops on personality development, life skill development, coping skills and stress management and other soft skills to encourage the child to become a productive and responsible citizen; and
 (xiii) Conduct regular visits to the agencies where the children are placed to monitor their progress and provide any other assistance as may be required.
+
+## Provision 66
+
 66. Staff Discipline.- (1) Any dereliction of duty, violation of rules and orders shall be viewed seriously and strict disciplinary action shall be taken or recommended by the Person-in-charge against the erring officials.
 (2) No staff of the Child Care Institution shall be present at an unauthorised location within the Child Care Institution.
 (3) No staff of the Child Care Institution shall bring any prohibited article into the Institution.
 (4) No staff of the Child Care Institution shall consume any addictive substances like liquor, bidi, cigarette, tobacco or any other psychotropic substance within the premises of the Child Care Institution, whether on duty at the relevant time or not or shall report for duty under the influence of any intoxicating substance.
 (5) No staff of the Child Care Institution shall sell or let for gain any article to any child or have any business dealings with such child or his parent or guardian.
 (6) No staff of the Child Care Institution shall use any abusive or vulgar language or discuss age-inappropriate topics or watch pornographic material or read obscene literature in the premises of the Child Care Institution. II (i) 227
+
+## Provision 67
+
 67. Security measures.- (1) Adequate number of security personnel shall be engaged in every Child Care Institution keeping in mind the category of children housed in the Child Care Institution, age group of children and the purpose of the Child Care Institution and the risk factor to and from the child.
 (2) While engaging security personnel, preference shall be given to ex-servicemen recruited through the Directorate General of Resettlement or agencies recommended by them.
 (3) In Child Care Institutions housing girls, female security guards would be provided for the security inside the Child Care Institution and male security guards may be engaged for the security of the Child Care Institution from outside.
@@ -519,6 +1088,9 @@ MISCELLANEOUS
 (11) To prepare the officers, children and guards to follow the above steps, a practice drill shall be held once a month, without previous notice by the Person-in-charge.
 (12) Closed Circuit Television cameras may be installed at all key points such as all entry and exit points to the Child Care Institution, reception, corridors, kitchen, pantry or store room, dormitories, entry and exit points of the washrooms with due regard to the privacy and dignity of the children.
 (13) Adequate number of scanners and metal detectors may be provided in every Child Care Institution.
+
+## Provision 68
+
 68. Searches and Seizures.- (1) The Person-in-charge or other authorised functionary of the Home may conduct searches if required, and seize prohibited articles, if found.
 (2) The procedure in case of seizures shall be as under:
 (i) any prohibited article found during the search, shall be seized by the Person-in-charge and a list of such seizure prepared;
@@ -528,6 +1100,9 @@ MISCELLANEOUS
 (v) the State Government shall take appropriate action against the person responsible, if such person is an officer of the Child Care Institution or against the agency through whom the said person has been engaged or the Child Care Institution;
 (vi) the child responsible shall be dealt with in accordance with the Act and the rules made thereunder.
 (3) All the articles seized shall be destroyed or disposed of having regard to the nature of the articles, on the orders of the competent court, after being satisfied that the seized articles are not required in any inquiry or departmental action against any officer or in any criminal investigation and proceedings.
+
+## Provision 69
+
 69. Institutional Management of Children.-A. (1) Every child shall be received by the Person-in-charge of the Child Care Institution or such other official duly authorised by the Person-in-charge to receive a child, referred to as the Receiving Officer.
 (2) The Receiving Officer shall satisfy himself as regards the identity of the child and in case of any doubt, the Receiving Officer shall promptly inform the Person-in-charge who shall forthwith inform the Board or the Committee and produce the child before the Board or the Committee without any delay. B. Types of Stay at the Child Care Institution.- (1) In case of children in conflict with law, there are three types of stay of children at the Child Care Institution:
 (i) protective custody;
@@ -602,6 +1177,9 @@ MISCELLANEOUS
 (viii) performing exceptionally well in an examination in continuation of his studies, or vocational or rehabilitation courses;
 (ix) positive and adaptive behaviour;
 (x) any other good behaviour as found exceptional by the Person-in-charge. P. Reward or Benefits for maintaining exceptional behaviour.- The rewards to a child, at such rates as may be fixed by the management of the institution from time to time, may be granted by the Person-in-charge as an encouragement for good work and good behaviour and at the time of release, the reward shall be handed over after obtaining a receipt from the parent or the guardian, who comes to take charge of the child or child himself.
+
+## Provision 70
+
 70. Prohibited Articles.- (1) No person shall bring into the Child Care Institution the following prohibited articles, namely:-
 (i) intoxicants of any description, psychotropic substances, liquor, ganja, bhang, opium, smack etc;
 (ii) all explosives, poisonous substances, acid and chemicals, whether fluid or solid of whatever description;
@@ -615,8 +1193,14 @@ MISCELLANEOUS
 (x) any other article specified in this behalf by the State Government by a general or special order. II (i) 233
 (2) All bullion, metal, coin, jewellery, ornaments, currency notes, securities and articles of value of every description including electronic items such as mobile phone, digital camera, i-pad, etc,. shall be deposited in safe custody.
 (3) The disposal of the prohibited articles shall be as per rule 72 of these rules.
+
+## Provision 71
+
 71. Articles found on search and inspection.- (1) The Person-in-charge shall ensure that every child received in the institution is searched, his personal belongings inspected and money or any valuables found with the child is kept in the safe custody of the Person-in-charge. In case of search of a female child, the search shall be carried out by female staff only. In every institution, a record of money, valuables and other articles found with a child shall be maintained in the "Personal Belongings Register” which shall contain a description of the articles.
 (2) The entries made in the Personal Belongings Register, relating to each child, shall be read over to the child in the presence of a witness, whose signature shall be obtained in token of the correctness of such entries and it shall be countersigned by the Person-in-charge.
+
+## Provision 72
+
 72. Disposal of articles.- (1) The money or valuables belonging to a child shall be disposed of in the following manner, namely:
 (i) on receipt of a child in an institution, the Person-in-charge shall deposit the money belonging to the child in the bank account of the child;
 (ii) the valuables, and other articles, if any, shall be kept in safe custody;
@@ -625,6 +1209,9 @@ MISCELLANEOUS
 (v) when a child in an institution dies, the valuables and other articles left by the deceased and the money deposited in the name of the child shall be handed over by the Person-in-charge to the parent or guardian of the child;
 (vi) a receipt shall be obtained from such person for having received such money, valuables and other articles; and
 (vii) if no claimant appears within a period of six months from the date of death or escape of a child, the valuables and other articles and money deposited in the name of the child shall be disposed of as per the decision taken by Management Committee under rule 39 of these rules.
+
+## Provision 73
+
 73. Maintenance of case file.- (1) The case file of each child maintained in the Child Care Institution in safe custody shall be confidential.
 (2) The case file shall be produced before the Board or the Committee or the Children’s Court on every date of production of the child for perusal of the Board or the Committee or the Children’s Court.
 (3) The case file shall contain the following namely:
@@ -661,6 +1248,9 @@ MISCELLANEOUS
 (4) The medical record of a child shall contain all reports and records of the child regarding the status of his physical and mental health, addiction status and treatment, etc.
 (5) It shall be the responsibility of the Child Welfare Officer or Case Worker concerned to maintain the case file.
 (6) All the case files maintained by the institutions may be computerised and the State Government may develop appropriate processes for the same.
+
+## Provision 74
+
 74. Visits to and communication with children.- (1) Every child in the Child Care Institution may be permitted to have one meeting in a week with his relatives:
 Provided that in special cases, where parents or guardians have travelled a long distance from another State or District, the Person-in-charge may allow the parents or guardians entry into the premises and a meeting with their children on other days on confirmation of their identity and they being reported not to have been involved in subjecting the child to abuse and exploitation.
 (2) A newly received child shall be permitted to meet his parent or guardian or family member on their first visit on any day.
@@ -690,6 +1280,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (ii) every such interview shall take place within the sight of a home official, though at a safe distance so as to be out of hearing;
 (iii) the person wishing to have an interview with the child in the capacity of his advocate shall apply in writing, giving his name, address and enrolment number with a copy of a vakalatnama, duly attested by the Board or the Committee or the Children’s Court;
 (iv) any child who claims to have no counsel shall be permitted to meet the legal aid counsels who visit the Child Care Institution in the normal course.
+
+## Provision 75
+
 75. Death of a Child.- (1) On the occurrence of any case of death or suicide of a child in a Child Care Institution, the procedure to be adopted shall be as under:
 (i) The institution must ensure that an inquest and post-mortem examination is held at the earliest.
 (ii) In case of natural death or death due to illness of a child, the Person-in-charge shall obtain a report of the Medical Officer stating the cause of death and a written intimation about the death shall be given immediately to the nearest Police Station, Board or Committee and the parents or guardians or relatives of the child.
@@ -698,6 +1291,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (v) The Person-in-charge and the Medical Officer of the Child Care Institution shall record the circumstances of the death of the child and send a report to the concerned Magistrate, the police, the Board or the Committee or the Children’s Court and the District Medical Officer or the nearest Government hospital where the dead body of the child is sent for examination and determination of the cause of death and the person-in charge and the Medical Officer shall also record in writing II (i) 237 their views on the cause of death, if any, and submit it to the concerned Magistrate and to the police.
 (vi) The Person-in-charge and the Medical Officer at the Child Care Institution shall make themselves available for any inquiry initiated by the police or the Magistrate regarding the cause of death and other details regarding such child.
 (vii) As soon as the inquest is over, the body of the child shall be handed over to the parent or guardian or relatives or, in the absence of any claimant, the last rites shall be performed under the supervision of the Person-in-charge of the Child Care Institution in accordance with the known religion of the child after retaining a photograph of the child for future reference.
+
+## Provision 76
+
 76. Abuse and Exploitation of the Child.- (1) Every institution shall evolve a system of ensuring that there is no abuse, neglect and maltreatment and shall include the staff who is aware of what constitutes abuse, neglect and maltreatment, and their early indication and how to respond to these abuses.
 (2) In the event of any physical, sexual or emotional abuse, including neglect of children in an institution by those responsible for care and protection, the following action shall be taken namely:
 (i) the incidents of abuse and exploitation shall be reported by any staff member of the institution immediately to the Person-in-charge on receiving such information;
@@ -708,6 +1304,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (vi) the Person-in-charge of the institution shall also inform the Chairperson of the Management Committee and place a copy of the report of the incident and subsequent action taken in its next meeting;
 (vii) in the event of any other crime committed in respect of children in institutions, the Board or Committee shall take cognizance and arrange for necessary investigation to be carried out by the local police or Special Juvenile Police Unit;
 (viii) the Board or Committee may consult Children’s Committee setup in each institution to enquire into the fact of abuse and exploitation as well as seek assistance from voluntary organisations, child rights experts, mental health experts or crisis intervention centres in dealing with matters of abuse and exploitation of children in an institution.
+
+## Provision 77
+
 77. Maintenance of Registers.- (1) The persons mentioned in column (3) shall maintain registers and forms under the Act and the rules made thereunder in column (2) whose custodian shall be the persons mentioned in column (4) thereof as under: Table S.No. Register and forms To be maintained by Custodian
 (1) (2) (3) (4)
 1. Admission and Discharge Register Child Welfare Officer/Case Person-in-which will indicate change of nature Worker/Receiving Officer charge of custody.
@@ -735,11 +1334,17 @@ Provided that in special cases, where parents or guardians have travelled a long
 23. Staff Movement Register. Incharge of Security Person-in-charge
 24. Stock Register. Store keeper cum accountant Person-in-charge
 25. Visitor’s Book Security Guards Main Gate's Keeper II (i) 239
+
+## Provision 78
+
 78. Openness and Transparency.- (1) All Child Care Institutions shall be open to visitors with the permission of the Board or the Committee or the Person-in-charge, who may allow voluntary organisations, social workers, researchers, doctors, academicians, and such other persons as the Management Committee may permit or consider appropriate keeping in view the security, welfare and the interest of the children.
 (2) Where permission referred to in sub-rule(1) is given by the Person-in-charge, he shall make a monthly report of such permission including the orders received from the Board or the Committee to the State Child Protection Society and also to the Board or the Committee, as the case may be.
 (3) The Person-in-charge of the Child Care institution shall encourage active involvement of the local community and corporates in improving the condition in the institution or support the child.
 (4) The Person-in-charge shall maintain a visitors’ book to record the remarks of the visitors.
 (5) The Person-in-charge shall take all steps to inform the visitors to maintain the dignity of children.
+
+## Provision 79
+
 79. Release of a child from a Child Care Institution.- (1) The Person-in-charge of the Child Care Institution shall maintain a roster of the cases of children to be released on the expiry of the period of stay as ordered by the Board or the Committee or the Children’s Court.
 (2) The timely information of the release of a child and of the exact date of release shall be given to the parent or guardian and the parent or guardian shall be called to the Child Care Institution to take charge of the child on that date and if necessary, the actual expenses of the parent’s or guardian’s journey both ways and of the child’s journey from the Child Care Institution shall be paid to the parent or guardian by the Person-in-charge at the time of the release of the child.
 (3) If the parent or guardian, as the case may be, fails to come and take charge of the child on the appointed date, the child shall be taken by the escort of the Child Care Institution; and in case of a girl, she shall be escorted by a female escort who shall hand over the custody to her parent/guardian.
@@ -748,9 +1353,15 @@ Provided that in special cases, where parents or guardians have travelled a long
 (6) In case the date of release falls on a Sunday or a public holiday, the child may be discharged on the preceding day with an entry to that effect being made in the register of discharge.
 (7) The Person-in-charge of the Child Care Institution may in appropriate cases, order the payment of subsistence money, at such rates as may be fixed from time to time, by the State Government, and the railway and/or road fares, as the case may be.
 (8) Where a girl child has no place to go after release and requests for stay in the Child Care Institution after the period of stay is over, the Person-in-charge may, subject to the approval of the Board or the Committee or the Children’s Court, allow her stay only for a limited period till the time, some other suitable arrangement is made by her.
+
+## Provision 80
+
 80. Child suffering from disease requiring prolonged medical treatment in an approved place and transfer of a child who is mentally ill or addicted to alcohol or other drugs.- (1) The Board or the Committee or the Children’s Court may send the child to a fit facility for such period as may be certified by a medical officer or mental health expert or on the recommendation of the Person-in-charge or Probation Officer or Child Welfare Officer or Case Worker, as necessary for proper treatment of the child who is mentally ill or addicted to alcohol or drugs or any other substance which lead to behavioural changes in a person for the remainder of the term for which he has to stay.
 (2) When the child is cured of the disease or physical or mental health problems, the Board or the Committee or the Children’s Court may, order the child to be placed back in the care from where the child was removed for treatment and if the child no longer requires to be kept under further care, the Board or the Committee or the Children’s Court may order him to be discharged.
 (3) The State Government may set up separate Integrated Rehabilitation Centres for child addicts on the basis of appropriate age groups.
+
+## Provision 81
+
 81. Transfer of Child.- (1) During the inquiry, if it is found that the child hails from a place outside the jurisdiction of the Board or the Committee, the Board or the Committee shall order the transfer of the child and send a copy of the order stating the reasons for and circumstances of such transfer to the State Government and District Child Protection Unit.
 (2) The District Child Protection Unit shall accordingly:
 (i) send the information of transfer to the appropriate Board or the Committee having jurisdiction over the area where the child is ordered to be transferred by the Board or Committee; and
@@ -760,6 +1371,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (5) Where the child is a national of another country, the Board or the Committee shall inform the State Government immediately on the production of the child before the Board or the Committee which may initiate the process for repatriation of the child immediately in consultation with Ministry of Home Affairs and Ministry of External Affairs, as the case may be.
 (6) During the period pending the finalisation of the repatriation, the child shall be kept in a Child Care Institution.
 (7) The expenses for the repatriation of the child to another country shall be borne by the State Government concerned.
+
+## Provision 82
+
 82. Restoration and Follow-up.- (1) The Board or the Committee or the Children’s Court may make an order in Form 44 for the release of the child placed in a Child Care Institution after hearing the child and his parents or guardian, and after satisfying itself as to the identity of the persons claiming to be the parents or the guardian.
 (2) While passing an order for restoration of the child, the Board or the Committee or the Children’s Court shall take into account the reports of the Probation Officer, social worker or Child Welfare Officer or Case Worker or non-governmental organisation, including report of a home study prepared on the direction of the Board or the Committee or the Children’s Court in appropriate cases, and any other relevant document or report brought before the Board or the Committee or the Children’s Court.
 (3) The order of restoration shall include an individual care plan prepared by the Probation Officer or the social worker or the Child Welfare Officer or Case Worker or non-governmental organisation.
@@ -770,6 +1384,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (8) When a child expresses his unwillingness to be restored back to the family, the Board or the Committee or the Children’s Court shall interact with the child to find out the reasons for the same and record the same and the child shall not be coerced or persuaded to go back to the family. The child may also not be restored back to the family where the social investigation report prepared by the Child Welfare Officer or the social worker or the Case Worker or the non-governmental organisation establishes that restoration to family may not be in the interest of the child. The child would also not be restored back to the family where the parents or guardians refuse to accept the child back. In all such cases, the Board or the Committee or the Children’s Court may provide alternative means for rehabilitation. II (i) 241
 (9) A follow-up plan shall be prepared as part of the individual care plan by the Probation Officer or the Child Welfare Officer or the Case Worker or the social worker or the non-governmental organisation.
 (10) The follow-up report shall state the situation of the child post restoration and the measures necessary in order to reduce further vulnerability of the child.
+
+## Provision 83
+
 83. Juvenile Justice Fund.- (1) The State Government shall create a fund called the Juvenile Justice Fund for the welfare and rehabilitation of the children dealt with under the Act and the rules.
 (2) The State Government shall make adequate budgetary allocations towards the Juvenile Justice Fund.
 (3) The Juvenile Justice Fund may receive donations, voluntary contributions, subscriptions or funds under Corporate Social Responsibility, whether or not for any specific purpose, and shall be directly credited to the Juvenile Justice Fund.
@@ -793,6 +1410,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (xvii) any other programme or activity to support the holistic growth, development and well-being of a child covered under the Act and the rules.
 (5) The Juvenile Justice Fund shall be maintained and administered by Department of the State Government dealing with the implementation of this Act through the State Child Protection Society.
 (6) The State Child Protection Society, with the approval of the State Government shall adopt financial rules to govern the utilisation of the Juvenile Justice Fund.
+
+## Provision 84
+
 84. State Child Protection Society.- (1) The State Child Protection Society shall perform the following functions namely:
 (i) overseeing the implementation of the Act and the rules framed thereunder in the State and supervision and monitoring of agencies and institutions under the Act;
 (ii) addressing road-blocks, issues, complaints received regarding care and protection of children;
@@ -812,6 +1432,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (xvi) commission research programmes on child protection;
 (xvii) co-ordinate with State Legal Services Authority and law schools; and (xviii) any other function for the effective implementation of the Act and the rules made thereunder.
 (3) The Member- Secretary of the State Child Protection Society shall be the Nodal Officer in the State for the implementation of the Act and the rules. II (i) 243
+
+## Provision 85
+
 85. District Child Protection Unit.- (1) The District Child Protection Unit shall perform following functions, namely:
 (i) maintain report of quarterly information sent by the Board about children in conflict with law produced before the Board and the quarterly report sent by the Committee;
 (ii) arrange for individual or group counselling and community service for children;
@@ -838,6 +1461,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (xxv) review reports submitted by Inspection Committees and resolve the issues raised through coordination among the stakeholders;
 (xxvi) provide secretarial staff to the Committees and the Boards; (xxvii) all other functions necessary for effective implementation of the Act including liaising with community and corporates for improving the functioning of Child Care Institutions.
 (2) The District Child Protection Officer shall be the Nodal Officer in the district for the implementation of the Act and the rules.
+
+## Provision 86
+
 86. Special Juvenile Police Unit.- (1) The State Government shall constitute a Special Juvenile Police Unit in each district and city to co-ordinate all functions of police related to children.
 (2) The Central Government shall constitute a Special Juvenile Police Unit for the Railway Protection Force or Government Railway Police at every railway station as per requirement and where a Special Juvenile Police Unit cannot be set up, at least one Railway Protection Force or Government Railway Police Officer shall be designated as the Child Welfare Police Officer.
 (3) The Child Welfare Police Officers and other police officers of the Special Juvenile Police Unit shall be given, appropriate training and orientation to deal with matters concerning children.
@@ -853,6 +1479,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (11) The names and contact details of the Special Juvenile Police Unit or Child Welfare Police Officer shall be placed at a conspicuous part at the police stations, Child Care Institutions, Committees, Boards and the Children’s Courts. II (i) 245
 (12) The Special Juvenile Police Unit shall work in close co-ordination with the District Child Protection Unit, the Board and the Committee in the matters concerning the welfare of children within its jurisdiction.
 (13) The Special Juvenile Police Unit may coordinate with the District Legal Services Authority to provide legal aid to children.
+
+## Provision 87
+
 87. Selection Committee and its composition.- (1) The State Government shall constitute a Selection Committee for a period of three years by notification in the Official Gazette consisting of the following members, namely:
 (i) a retired judge of High Court as the Chairperson to be appointed in consultation with the Chief Justice of the High Court concerned;
 (ii) one representative from the Department implementing the Act not below the rank of Director as the ex-officio Member Secretary;
@@ -867,6 +1496,9 @@ Provided that in special cases, where parents or guardians have travelled a long
 (7) The Chairperson and non-official members of the Selection Committee shall be paid such sitting fees and travel allowances as may be fixed by the State Government from time to time.
 (8) All communications relating to the working and discharge of the functions of the Selection Committee shall be addressed to the Office of the Member Secretary, who shall place the same before the Selection Committee.
 (9) All records relating to selection shall be placed on the website of the State Government Department concerned.
+
+## Provision 88
+
 88. Selection of Chairperson and Members of the Committee or Board.- (1) The Member Secretary of the Selection Committee shall initiate the process of filling up a vacancy six months prior to the incumbent demitting office:
 Provided that if a vacancy arises on account of resignation or death of the Chairperson of the Committee or a Member of the Board or Committee the Member Secretary of the Selection Committee shall immediately initiate the process for filling up such vacancy.
 (2) For selection of members of the Board or Chairperson and members of the Committee, the State Government through the Member Secretary of the Selection Committee shall call for applications through public advertisement in the local and national newspapers and official website of the Department implementing the Act.
@@ -891,6 +1523,9 @@ Provided that if a vacancy arises on account of resignation or death of the Chai
 (14) If any complaint is made against a member of the Board or Committee, the State Government shall hold necessary inquiry except in respect of judicial officers; complaints against judicial officers shall be forwarded to the Registrar of the High Court for action.
 (15) The State Government shall complete the inquiry within a period of one month and take appropriate action within two months.
 (16) If a criminal case is registered against the person concerned, Government may suspend the appointment for such term as appropriate after due inquiry. II (i) 247
+
+## Provision 89
+
 89. Training of Personnel Dealing with Children.- (1) The State Government shall provide for training of personnel appointed under the Act and the rules and each category of staff, keeping in view with their statutory responsibilities and specific jobs requirements.
 (2) The training programme shall include:
 (i) introduction of the Act and the rules made thereunder;
@@ -915,9 +1550,15 @@ Provided that if a vacancy arises on account of resignation or death of the Chai
 (8) The State Legal Services Authority shall organise training programme for legal service lawyers and para legal volunteers.
 (9) The State Child Protection Society in consultation with institutions with requisite expertise shall organise training programme for Probation Officers.
 (10) The Central Adoption Resource Authority, may develop appropriate training modules and manuals for Specialised Adoption Agencies and staff of State Adoption Resource Agency and organise training programmes.
+
+## Provision 90
+
 90. Pending Cases.- (1) No child shall be denied the benefits of the Act and the rules made thereunder.
 (2) The benefits referred to in sub-rule (1) shall be made available to all persons who were children at the time of the commission of the offence, even if they ceased to be children during the pendency of the inquiry or trial.
 (3) While computing the period of detention or stay or sentence of a child in conflict with law, all such period which the child had already spent in custody, detention, stay or sentence of imprisonment shall be counted as a part of the period of stay or detention or sentence of imprisonment contained in the final order of the court or the Board.
+
+## Provision 91
+
 91. Monitoring by National Commission for Protection of Child Rights and State Commissions for Protection of Child Rights.- (1) In addition to the functions specified under the Commissions for Protection of Child Rights Act, 2005 (4 of 2006), the National Commission or the State Commissions may perform following functions in consultation with the Central and State Government, namely:
 (i) review setting up of institutions created under the Act;
 (ii) develop Information, Education and Communication (IEC) material on child rights and gender sensitivity;
@@ -926,6 +1567,9 @@ Provided that if a vacancy arises on account of resignation or death of the Chai
 (v) conduct sensitisation workshops for panchayati raj institutions and municipal corporations on crimes against children including identification and reporting of crimes for enhanced protection;
 (vi) develop information material detailing the rights of the child victims or witnesses and their families, and containing useful information in local languages, which may be provided to the victim and her/his family;
 (vii) develop training module for stake holders along with the State Child Protection Societies and National Institute of Public Cooperation and Child Development etc.
+
+## Provision 92
+
 92. Inquiry in case of a Missing Child.- (1) A missing child is a child, whose whereabouts are not known to the parents, legal guardian or any other person or institution legally entrusted with the custody of the child, whatever may be the circumstances or causes of disappearance, and shall be considered missing and in need of care and protection until located or his safety and well-being established.
 (2) When a complaint is received about a child who is missing, the police shall register a First Information Report forthwith.
 (3) The police shall inform the Child Welfare Police Officer and forward the FIR to the Special Juvenile Police Unit for immediate action for tracing the child.
@@ -949,6 +1593,9 @@ Provided that if a vacancy arises on account of resignation or death of the Chai
 (iii) the police shall conduct an inquiry whether the child has been subjected to any offence under the Act or any other law and if so, proceed accordingly.
 (7) The Central Government or the State Government may develop appropriate Standard Operating Procedures for the manner of inquiry in cases of missing children to give effect to these rules.
 93. Non-Compliance of the Act and the Rules: Any officer/institution, statutory body etc., who fails to comply with the provisions of the Act and the Rules framed thereunder, the State Government may take action against such officer/ institution, statutory body etc. after due inquiry and simultaneously make alternative arrangements for discharge of functions for effective implementation of the Act.
+
+## Provision 94
+
 94. Repeal.- The Juvenile Justice (Care and Protection of Children) Rules, 2007 notified vide G.S.R. 679(E) dated 26th October, 2007 and as amended vide GSR 903(E) dated 26th December 2011,are hereby repealed:
 Provided that any action taken or order issued under the provisions of the Rules of 2007 prior to the notification of these rules shall, in so far it is not inconsistent with the provisions of these rules, be deemed to have been taken or issued under the provisions of these rules. FORM 1 Rules 8 (1), 8 (5)
 SOCIAL BACKGROUND REPORT FIR/DD No ……………………………………… U/Sections ………………………………………. Police Station ………………………………………. Date & Time ……………………………………… Name of I.O. ………………………………………. Name of CWPO ………………………………………..
@@ -1014,551 +1661,4 @@ SOCIAL BACKGROUND REPORT FIR/DD No ………………………………………
 (viii) Addicts
 (ix) With criminal background
 18. Whether the child has been subjected to any form of abuse: Yes/No S.No. Type of Abuse Remarks
-
-## Provision 2
-
-2. Earnings and belongings of the child: handed over to the child or his parents/guardians – Yes/No
-3. First interaction report of the Probation Officer/Child Welfare Officer/Case Worker /social worker/non-governmental organisation identified for follow-up with the child post-release……………………………………………………………………
-4. Progress made with reference to Rehabilitation and Restoration Plan……………..
-5. Family’s behavior/attitude towards the child…………………………………………….
-6. Social milieu of the child, particularly attitude of neighbours/community…………….
-7. How is the child using the skills acquired………………………………………………..
-8. Whether the child has been admitted to a School or vocation? Give date and name of the school/institute/any other agency Yes/No ………………………………………………………………………………………………
-9. Report of second and third follow-up interaction with the child after two months and six months respectively………………………………………………………….. 10 Efforts towards social mainstreaming and child’s opinion/views about it…………
-11. Identity Cards and Compensation Instruction: Please verify with the physical documents IDENTITY CARDS Present status (Please tick whichever is applicable) Yes No Action taken Birth Certificate School certificate Caste certificate BPL Card Disability Certificate Immunization card Ration Card Adhaar Card Received compensation from Government Signature of the Probation Officer/Child Welfare Officer Stamp and Seal where available II (i) 265 FORM 8 Rule 11(6) UNDERTAKING/ BOND TO BE EXECUTED BY A PARENT/ GUARDIAN/ /FIT PERSON IN WHOSE CARE
-A CHILD IN CONFLICT WITH LAW IS PLACED Whereas I, ……………………. being the parent, guardian, relative or fit person under whose care………………………..(name of the child) has been ordered to be placed by the Juvenile Justice Board………………………… having been directed by the said Board to execute an undertaking/ bond with surety in the sum of Rs………../- (Rupees……………………………………) or without surety, I hereby bind myself to be responsible for the good behavior and well-being of the said ………………….and to observe the following conditions for a period of ………………… years with effect from …………………………...
-1. That I shall not change my place of residence without giving previous intimation in writing to the Juvenile Justice Board through the Probation Officer;
-2. That I shall not remove the said child from the limits of the jurisdiction of the Juvenile Justice Board without previously obtaining the written permission of the Board;
-3. That I shall send the said child daily to school/to such vocation as is approved by the Board unless prevented from so doing by circumstances beyond control;
-4. That I shall sincerely give effect to the Individual Care Plan with the help of the Probation Officer;
-5. That I shall report immediately to the Board whenever so required by it and also produce the child before the Board as and when directed to do so;
-6. That I shall produce the said child in my care before the Board, if he/she does not follow the orders of Board or his/her behavior is beyond my control;
-7. That I shall report to the Board if the child goes out of my control or charge;
-8. That I shall render all necessary assistance to the Probation Officer to enable him to carry out the duties of supervision; In the event of my making default herein, I undertake to appear before the Board and bind myself to pay to Government the sum of Rs ……………….. (Rupees…………………………….). Dated this ………………..day of ……………………………..20. Signature of person executing the Undertaking/Bond. (Signed before me) Principal Magistrate/ Member Juvenile Justice Board Additional conditions, if any, by the Juvenile Justice Board may be entered numbering them properly; (Where a bond with sureties is to executed add) I/We …………………………..of ………………………(place of residence with full particulars) hereby declare myself/ourselves as surety/sureties for the aforesaid ……………….. (name of the person executing the undertaking/bond) to adhere to the terms and conditions of this undertaking/bond. In case of ………………….(name of the person executing the bond) making fault therein, I/We hereby bind myself/ourselves jointly or severally to forfeit to government the sum of Rs………………/-(Rupees…………………………….) dated this the……….. day of …………….20…………..in the presence of ………………………… Signature of Surety(ties) (Signed before me) Principal Magistrate/ Member, Juvenile Justice Board FORM 9 Rules 11(7)
-PERSONAL BOND BY CHILD Whereas I, ……………………inhabitant of……………………..(give full particulars such as house number, road, village/town, tehsil, district, state) have been ordered to be sent back/restored by the Juvenile Justice Board …………………..under section ……….. of the Juvenile Justice (Care and Protection of Children) Act, 2015 on my entering into a personal bond to observe the conditions mentioned herein below. Now, therefore, I do solemnly promise to abide by these conditions during the period…………………………... I hereby bind myself as follows:
-1. That during the period………….. I shall not ordinarily leave the village/town/district to which I am sent and shall not ordinarily return to…………………….or go anywhere else beyond the said district without the prior permission of the Board;
-2. That during the said period I shall attend school/ vocational training in the village/town or in the said district to which I am sent;
-3. That in case of my attending school/ vocational training at any other place in the said district I shall keep the Board informed of my ordinary place of residence. I hereby acknowledge that I am aware of the above conditions which have been read over/explained to me and that I accept the same. (Signature or thumb impression of the child) Certified that the conditions specified in the above order have been read over/explained to (Name of child) ……………………..and that he has accepted them as the conditions upon non-compliance of which he/she may be placed in safe custody. Certified accordingly that the said child has been released/ relieved on (date) …………………. Signature Principal Magistrate/Members Juvenile Justice Board II (i) 267 FORM 10 Rules 11(9) and 64 (3) (xiii)
-PERIODIC REPORT BY PROBATION OFFICER WHEN A CHILD IS RELEASED ON PROBATION FIR No……………. Police Station …………..U/Sections…………… In the matter of……………….. vs…………………………………… Whereas (name of the child) ………………….., age…………, has on……. (date) been found to be a child in conflict with law, and has been placed under the care of ……………… (parent/ guardian/ fit person/fit facility) and under the supervision of …………………(name of Probation Officer) Reg. No.:- Age (approximately):- Sex:- Male / Female / Name:- Fathers Name:- Religion:-Vocational Training, if any Education: - Language(s) known:-Next court date:- Date of admission (in case of fit Employment, if any person/fit facility) Case details and summary ………………………………………………………………………………………………… ………………………………………………………………………………………………… ………………………………………………………………………………………………….
-1. Preliminary details:
-(i) Visit Date: ………………./…………………../………………………..
-(ii) Name of Parent / Guardian……………………………………………………….
-(iii) Names of Other Adults Living in the Home and with whom the Probation Officer interacted:
-2. Observations:
-(i) Child’s behaviors……………………………………………………………………..
-(ii) Physical and mental health status/needs of child and family…………………….
-(iii) Inter-personal relationship of the child with the family…………………………….
-(iv) Inter-personal relationship with friends……………………………………………..
-(v) Safety and supervision in the family………………………………………………...
-(vi) Difficulties faced by the child……………………………………………………….
-(vii) Difficulties faced by the family……………………………………………………..
-(viii) Changes in the household…………………………………………………………
-(ix) Vocational training, if any being undertaken by the child……………………….
-(x) Engagement of child in any anti-social activities or harmful activities (Examples could be exhibiting bullying behaviour, violent outbursts, destructions, self-harm, lying, defiance, impulsiveness, lack of empathy, sexually deviant actions etc.)……………………………………………………………………
-(xi) Time elapsed since last engagement in any anti-social behavior or harmful activities………………….
-3. Visit to school/ vocational training centre
-(i) Name of the school/centre……………………………………………………….
-(ii) Name of the Teacher / Principal met…………………………………………….
-(iii) Any unusual behavior observed……………………………………………………
-(iv) Feedback received on the progress of the child………………………………….
-(v) Attitude of the peers towards the child…………………………………………..
-(vi) Attitude of the child towards the peers…………………………………………..
-4. Visit to place of employment:
-(i) Nature of work………………………………………………………………..
-(ii) Working hours……………………………………………………………….
-(iii) Attitude of the child towards work………………………………………..
-(iv) Violation of any labour laws, Low wages or wages being withheld, if observed and action taken against employer……………………………….
-5. Did you spend time speaking privately with the child Yes □ No □ If no, give reasons……………………………………..
-6. Progress made as per Rehabilitation and Restoration Plan under the Individual Care Plan (refer point 14 of form 7)………………………………………………………… ………………………………………………………………………………………………….
-7. Recommendations for modifications in Rehabilitation and Restoration Plan under the Individual Care Plan , if any: Prepared by: ……………………………………..… (Probation Officer …../.…./.… (date) Plan: Date of next visit: …………………… Action point if any: ……………………………… Signature (Probation Officer) II (i) 269 FORM 11 Rule 12(1)
-CASE MONITORING SHEET (Separate Sheet may be used in case there are more than one child) Juvenile Justice Board, District……………… Case No..............................of............................. Case Name: Police Station................................................ Date......................................................... U/S................................................................... FIR/ GD/ DD No........................................ Name of Probation Officer............................... Name of IO.............................................. Name of Lawyer............................................. Name of Child Welfare Police Officer...... (If not represented provide Legal Aid Lawyer)
-NATURE OF OFFENCE PETTY (maximum punishment upto three years)
-SERIOUS (maximum punishment between three to seven years)
-HEINOUS (minimum punishment for seven years or more)
-PARTICULARS OF CHILD Name Parents/ Guardian with Present address Permanent address Contact No. DΑΤΕ ΑΝD ΤΙΜΕ CHILD ΑΡΡRΕΗΕΝDED
-DATE AND TIME OF FIRST PRODUCTION DATE OF MEDICAL EXAMINATION UNDER SECTION 54 Cr.P.C. ΑGΕ DΕΤΕRΜΙΝΑΤΙΟΝ Age on the Date of offence Date of age Determination Time taken for age determination Determination by BOARD COURT Evidence Relied: Documents Medical CUSΤΟDΥ ΟF ΤΗΕ CHILD In Observation Home/ Place of Safety Date of grant of bail Sent under supervision (Name of Institution) From....................То.........................
-PROGRESS OF INQUIRY (Time schedule for disposal of the case to be fixed on the first day of hearing) Steps to be taken Scheduled Date Actual Date Day 1: Social Background Report by Police (in Form No. 1) Dated…….. Day 1: Consideration of Bail Dated…….. Day 2: Age determination Dated……… Day 2: SIR (Form No.6) by Probation Officer Dated………. Day 2: Section 173 CrPC Final Report by Police on completion of Dated………. Investigation Day 3: Submission of Report on Provisions of further investigation, if Dated………… any Day 3: Section 251 CrPC Notice Dated…………. Day 4-6: Prosecution Evidence Dated…….. (From……… to…….) Dated……… Depending on the number of witnesses continuous dates may be fixed) Dated………. Day 7: Statement of child under Section 281 CrPC Dated………… Day 8: Defence Evidence Dated……….. Day 8: Individual Care Plan (In case of child in institutional care Dated…………. Individual Care Plan should be prepared within one month of admittance Day 9: Final Arguments Dated………… Day 10: Dispositional (Final) Order Dated……….. Day 11: Post Dispositional Review Dated………… signed by Juvenile Justice Board II (i) 271 FORM 12 Rule 12(2)
-QUARTERLY REPORT BY JUVENILE JUSTICE BOARD District Quarterly Report for the period: From…………… to………….. Details of JJB S.No. Details Date of Appointment Training attended
-1. Principal Magistrate
-2. Member 1
-3. Member 2
-4. Member 3
-VISIT TO HOMES BY PRINCIPAL MAGISTRATE Date of visit: Name and Address of Home: Remark:
-VISIT TO JAILS BY PRINCIPAL MAGISTRATE Date of Visit: Whether any children found: Action taken: CASES INSTITUTED DURING THE QUARTER: PETTY SERIOUS HEINOUS ΤΟΤΑL Number cases Number of Children Children granted bail Children sent to Observation Home Number of cases where preliminary reports were submitted in stipulated time ΡΕΝDΕΝCΥ ΟF CΑSΕS Nature of Old New Disposal Current pendency case cases cases Less than 4 months to 6 months More than 4 months 6 months to 1 year 1 year Petty Serious Heinous Total
-FINAL ORDER Total number of final orders passed Discharged Transf Abated Repatriate Transferre Declared Terminated Acquitted/ er to on d to d to Compounded under rule Finding of other Death Foreign Children’s & file ……. commission JJB Country Court consigned (post- in offence production process) Nature of Dispositional Orders where child has committed Offence (mention the No. of orders) COMPLAINT/SUGGESTION, IF ANY, RECEIVED AND ACTION TAKEN REMARK/SUGGESTION BY BOARD a. Principal Magistrate ________________________________________________________________ b. Member: 1 ________________________________________________________________ c. Member: 2 ________________________________________________________________ Principal Magistrate Member –1 Member -2 II (i) 273 FORM 13 Rules 13(8)(iv)
-PERIODIC REVIEW OF A CHILD IN PLACE OF SAFETY FIR No……………………………….. PS…………..U/Sections In the matter of ……………………… vs. ………………………….. Whereas (name of the child) …………………..,age……….., has on ………………(date) been found to be a child in conflict with law, and has been placed in.................................................. (Name of place of safety) Date of admission to place of safety – Period of Review: From……………… to…………….. Name of the Child………………………………………………………………… Father’s Name…………………………………………………………………… Date of admission…………………………………………………………… Next date of hearing………………………………………………………..
-1. Case details and summary ……………………………………………………………...…………………………………………………………… ………………………………….…………………………………
-2. Individual Care Plan (Attach a copy) ………………………………………………………………………………………………………………………… ……………………………………………………………………
-3. Fortnightly progress made as per Individual Care Plan ……………………………….………………………………………………………………………………………… …………………………………………………………………….
-4. Development of new interests …………………………………………………………….…………………………………………………………… ………………………………….
-5. Psycho-social progress made by the child: (to be prepared with the help of a psycho-social expert)……………………………………………………………………… I. Mental Status Evaluation a. Appearance (Observed) - Possible descriptors: • posture, clothes, grooming. b. Behavior (Observed) - Possible descriptors: • Mannerisms, gestures, psychomotor activity, expression, eye contact, ability to follow commands/requests, compulsions II. Attitude (Observed) - Possible descriptors: • Cooperative, hostile, open, secretive, evasive, suspicious, apathetic, easily distracted, focused, defensive. III. Level of Consciousness (Observed) - Possible descriptors: • Vigilant, alert, drowsy, lethargic, stuporous, asleep, comatose, confused, fluctuating. IV. Orientation (Inquired) – Possible questions: • “What is your full name?” • “Where are we at (floor, building, city, county, and state)?” • “What is the full date today (date, month, year, day of the week, and season of the year)?” • “How would you describe the situation we are in?” V. Speech and Language (Observed) A. Quantity - Possible descriptors: • Talkative, spontaneous, quiet B. Rate - Possible descriptors: • Fast, slow, normal, pressured. C. Volume (Tone). VI. Mood (Inquired): A sustained state of inner feeling – Possible questions: • “How are you feeling?” • “Have you been discouraged/depressed/low?” • “Have you been energized/elated/high/out of control lately?” • “Have you been angry/irritable?” VII. Affect (Observed): An observed expression of inner feeling. VIII. Thought Processes or Thought Form (Inquired/Observed): logic, relevance, organization, flow and coherence of thought in response to general questioning during the interview. - Possible descriptors: goal-directed, circumstantial, loose associations, incoherent, evasive, perseveration. IX. Thought Content (Inquired/Observed) X. Suicidality and Homicidality – Assessment XI. Insight (Inquired/Observed) – XII. Attention (Inquired/Observed) – XIII. Feelings of guilt/ remorse: present/ absent
-6. Status of Current Educational/ Vocational Rehabilitation Programme • Motivation for the programme……………………………………………………. • Level of cooperativeness………………………………………………………….. • Regularity……………………………………………………………………………. • Quality of work/performance………………………………………………………
-7. Impact of institutionalization on the person……………………………………….
-8. Approach to evaluation/ periodic follow ups……………………………………… Willingness /ability to participate in treatment and rehabilitation in programs/facilities, consistent with public safety. RECOMMENDATIONS (including whether the person may be released or released on conditions or requires further institutionalization with justification) DATE: / / PLACE: NAME: DESIGNATION: SIGNATURE: Recommendations/Findings: ……………… Signature / Seal Prepared by: ……………………………………..… (Probation Officer …../.…./.… (date) II (i) 275 FORM 14 Rules 7 (1) (ii), 13(8)(iv)( C ) (cd), 17(vi), 19(20), 65(3)(viii), 69E(2), 69 I (4), 69J(1), 69J(3)
-REHABILITATION CARD FIR No. /Case No. U/Sections PS Nature of Offence: heinous, serious or petty (in case of child in conflict with law) Name of Probation Officer/Child Welfare Officer/Rehabilitation cum Placement Officer: ……………………………………………….. Name of the child: Age: Sex: Father’s name: Mother’s name: Admission No. Date of Admission: Date of Provisional Release / Release: Services availed under Individual Care Plan – Indicators Child’s expectation from care and protection Plan: First Month Outcome: Plan: Second Outcome: Month Plan: Third Month Outcome: Plan: Fourth Outcome: Month Health and Nutrition Plan: First Month Outcome: Plan: Second Outcome: Month Plan: Third Month Outcome: Plan: Fourth Month Outcome: II (i) 277 Emotional and psychological support needed Plan: First Month Outcome: Plan: Second Outcome: Month Plan: Third Month Outcome: Plan: Fourth Outcome: Month Education and Training Plan: First Month Outcome: Plan: Second Outcome: Month Plan: Third Month Outcome: Plan: Fourth Outcome: Month Leisure, creativity and play First Month Plan Outcome Second Plan Month Outcome Third Month Plan Outcome Fourth Plan Month Outcome Attachments and Inter-personal Relationships First Month Plan Outcome: Second Plan Month Outcome: Third Month Plan Outcome: Fourth Month Plan Outcome: Self Care and Life Skill Training for Protection from all kinds of abuse, neglect and maltreatment First Month Plan Outcome: Second Plan Month Outcome: Third Month Plan Outcome: Fourth Month Plan Outcome: Independent living skills First Month Plan Outcome: Second Plan Month Outcome: Third Month Plan Outcome: Fourth Month Plan Outcome: II (i) 279 Any other such as significant experiences which may have impacted the development of the child like trafficking, domestic violence, parental neglect, bullying in school etc. First Month Plan Outcome: Second Plan Month Outcome: Third Month Plan Outcome: Fourth Month Plan Outcome: Other services provided to the child, including compensation, other benefits etc. Report of the detailed psychiatric assessment done by certified psychiatrist to be attached along with Rehabilitation card Date of report and reason for conducting the said assessment (Provisional Release / Release/ Any other)
-1. Overall progress shown by the child on the above mentioned aspects of the Individual Care Plan
-2. Child’s acceptance and understanding of his actions and its consequences
-3. Child’s willingness to reform
-4. Child’s behavior and conduct
-5. Offence committed by the child, if any reported by family or neighbourhood, in case of a child in conflict with law who is not placed in a Child Care Institution Signed by JJB/ CWC FORM 15 Rule 17 (1)(i)
-CASE SUMMARY MAINTAINED BY THE CHILD WELFARE COMMITTEE Case No…………………………... In Re………………………………….. Case Record……………………..
-1. Name of the child……………………………………………………..
-2. Father’s/Mother’s/Guardian’s name (if available)………………….
-3. Date of production of the child………………………………………
-4. Name of person producing the child………………………………
-5. A list of all follow up dates (of the child, before the Committee)………………...
-6. Orders passed by the CWC (tick as applicable)
-(i) Declaration that child is in need of care and protection.
-(ii) Finding on age of child
-(iii) Medical Examination
-(iv) Interim custody
-(v) Undertaking (by parent, guardian or fit person, if applicable)
-(vi) Order appointing Case Worker & NGO etc.
-(vii) Order for compensation/recovery of wages (if applicable)
-(viii) Transfer order
-(ix) Final Order (concluding inquiry)
-(x) Any other order.
-7. Medical Records including but not limited to age verification………………….
-8. Social Investigation Report under Form 22………………………………………
-9. Individual Care Plan under Form 7……………………………………………..
-10. Rehabilitation Card in Form 14……………………………………………………
-11. Case History Form 43………………………………………………………………
-12. All details, documents and records with regards to Sponsorship/Foster Care/Adoption services (if applicable). Date: Place: (Signatures) Child Welfare Committee II (i) 281 FORM 16 Rules 17(1)(v), 20(2)
-QUARTERLY REPORT BY CHILD WELFARE COMMITTEE District Quarterly Report for the period: From…………… to………….. Details of CWC S.No. Details Date of Appointment Training attended
-1. Chairperson
-2. Member 1
-3. Member 2
-4. Member 3
-5. Member 4 Details of Cases with CWC S.No. Number of Number of Number of Number of Reasons for cases at the cases received cases cases pending pendency beginning of during the disposed of at the end of Quarter quarter during the quarter quarter
-FINAL ORDER Total number of final orders passed during the quarter Released to Transfer Ordered to Repatriated Declare Ordered for Recomme Initiate parent/guardian to other stay in to Foreign d legally foster care / nd to JJB process of /fit person/fit CWC CCI Country free for sponsorship/ for filing compensati institution adoption FIR on to child, Aftercare if eligible VISIT TO HOMES BY CHAIRPERSON/ MEMBERS Date of visit: Name and Address of Home visited: Remarks/Suggestions of the Committee…………….. Signature of Chairperson Seal FORM 17 Rules 18(2), 19(25)
-REPORT TO BE SUBMITTED AT TIME OF PRODUCTION
-OF CHILD BEFORE THE COMMITTEE Case No………………………. Produced before the Child Welfare Committee………………………………………. Date of production……………………… Time of production…………………….. Place of production…………………………………
-1. Details of person who is producing the child:
-(i) Name of the person ………………………….
-(ii) Age………………………..
-(iii) Sex…………………………
-(iv) Address …………………
-(v) Contact number…………………
-(vi) Occupation/ designation………………..
-(vii) Name of the organization/CCI/SAA ………………….
-2. The child who is being produced:
-(i) Name (if any)………………………..
-(ii) Age (stated age/ age based on appearance) ……………
-(iii) Sex …………
-(iv) Identity mark/s………………………………………
-(v) Language used by the child………………………..
-3. Details of parents / guardians (if available):
-(i) Name …………………………………
-(ii) Age…………………………………..
-(iii) Address……………………………….
-(iv) Contact number……………………….
-(v) Occupation…………………………………
-4. Place where the child was found…………………………….
-5. The details of the person (if any) with whom the child was found: i. Name ……………………… ii. Age……………………………. iii. Address………………………………. iv. Contact number………………………… v. Occupation……………………….
-6. Circumstances under which the child was found……………………….
-7. Allegation by the child of any offence/ abuse committed on the child in any manner………………………
-8. Physical condition of the child…………………………………………..
-9. Belongings of the child at the time of production……………………………..
-10. Date and Time at which the child came to the CCI/SAA………………………….
-11. Immediate efforts made to trace family of the child ……………………………..
-12. Medical treatment, if provided to the child ……………………………..
-13. Whether police has been informed ……………………………………………. Signature/ Thumb impression of the child Signature/ Thumb impression of the person who produced the child Police-Local Police/Special Juvenile Police Unit/ designated child welfare police officer / Railway Police/Probation Officers/ any public servant/Social Welfare Organization/Social Worker/ Person in-charge CCI/ SAA/ any citizen/Child himself/herself (fill as applicable) II (i) 283 FORM 18 Rules 18 (5), 18 (9) and 19 (26)
-ORDER OF PLACEMENT OF A CHILD IN AN INSTITUTION (Children’s Home/Fit Facility/SAA) Case No……………………………… To, The Officer-in-Charge, Whereas on the …………………..day of …………….20 …………. (name of the child) ……………………., son/daughter of ………………. aged ………..residing at …………………. being in care and protection under the Juvenile Justice (Care and Protection) Act 2015 is ordered by the Child Welfare Committee …………………, to be kept in the Children’s Home/SAA/Fit Facility……………………..for a period of ………………… This is to authorize and require you to receive the said child in your charge, and to keep him/her in the Children’s Home/ Fit Facility /SAA……………….. for the aforesaid order to be carried into execution according to law. The concerned official shall upload the details in case of an orphan or abandoned child in the TrackChild/ relevant Web Portal. Given under my hand and the seal of Child Welfare Committee. This ……………. day of ……………………….. (Signature) Chairperson/ Member Child Welfare Committee Encl: Copy of the orders, particulars of home and previous record, case history and individual care plan, as applicable: FORM 19 Rule 18(8)
-ORDER FOR PLACEMENT OF CHILD UNDER THE CARE OF A PARENT, GUARDIAN OR FIT
-PERSON PENDING INQUIRY Case No. …….of ……………….20……………………… In Re………………… Whereas (name of the child) …………………… has on …………….(date) been found to be in need of care and protection, and is placed under the care and supervision of (name)…………………….. (address)…………………..on executing a bond by the said ………………….. and the Committee is satisfied that it is expedient to deal with the said child by making an order placing him/her under supervision. Reason for the child being produced before the CWC…………………………………… …………………………………………………………………………………………………. It is hereby ordered that the said child be placed under the supervision of
-(name)……………………….. (address)……………………………… for a period of ……………………………………….. This shall be subject to the following conditions that:
-1. the child along with the copies of the order and the bond, if any, executed by the said…………………………. shall be produced before the Committee as and when required by the person executing the bond
-2. the child shall reside at ……………………….. for a period of ………………….
-3. the child shall not be allowed to quit the district jurisdiction of …………………without the permission of the Committee.
-4. the child shall go to school/ vocational training centre regularly. The child shall attend ……………….(name of) school/ vocational training centre (if already identified) at ………………….(address of school/ vocational training centre).
-5. the person under whose care the child is placed shall arrange for the proper care, education and welfare of the child.
-6. the child shall not be allowed to associate with undesirable characters and shall be prevented from coming in conflict with law.
-7. the child shall be prevented from taking narcotic drugs or psychotropic substances or any other intoxicants.
-8. the directions given by the Committee from time to time, for the due observance of the conditions mentioned above, shall be carried out. Dated this ______________day of _____________20 _____________ (Signature) Chairperson/ Member Child Welfare Committee • Additional conditions, if any may be inserted by the Child Welfare Committee FORM 20 Rule 18(8) and 19 (7) UNDERTAKING BY THE PARENT OR GUARDIAN OR ‘FIT PERSON’ I …………………….resident of House no………………Street …………….. Village/Town ………….District ……………… State ………………..do hereby declare that I am willing to take charge of (name of the child) …………….. Aged……. under the orders of the Child Welfare Committee…………………. subject to the following terms and conditions:
-1. If his conduct is unsatisfactory I shall at once inform the Committee.
-2. I shall do my best for the welfare and education of the said child as long as he remains in my charge and shall make proper provision for his maintenance.
-3. In the event of his/her illness, he shall have proper medical attention in the nearest hospital.
-4. I agree to adhere to the conditions that may be imposed by the Committee from time to time and also to keep the Committee informed about the compliance with the conditions.
-5. I undertake to produce him/her before the Committee as and when required.
-6. I shall inform the Committee immediately if the child goes out of my charge or control. Date this ………………day of ……………….. Signature Signed before Child Welfare Committee II (i) 285 FORM 21 Rule 19(3)
-ORDER FOR SOCIAL INVESTIGATION REPORT OF CHILD IN NEED OF CARE AND PROTECTION To Child Welfare Officer/ Social Worker/Case Worker/ Person in-charge of Home/ representative of Non- Governmental Organization Whereas a report under section 31 (2) of the Juvenile Justice (Care and Protection of Children) Act, 2015 has been received from …………………. in respect of (name of the child)……………, aged (approximate)………, son/daughter of …………………………residing at……………………, who has been produced before the Committee under section 31 of the Juvenile Justice (Care and Protection of Children) Act, 2015. You are hereby directed to conduct Social Investigation as per Form 22 for the above child. You are directed to enquire into socio economic and family background of the said child. You are directed to submit the Social Investigation Report on or before …………….. (date). Dated this ………….day of …………………..20……………………… (Signature) Chairperson/Member Child Welfare Committee FORM 22 Rule 19(8)
-SOCIAL INVSTIGATION REPORT FOR CHILD IN NEED OF CARE AND PROTECTION Sl. No………………………. Produced before the Child Welfare Committee………………….. Case No……………………………………… Social Investigation Report Prepared by: Child Welfare Officer/ Social Worker/Case Worker/ Person in-charge of Home/ representative of Non- Governmental Organization Details of child in need of care and protection:
-1. Name…………………………………………………….
-2. Age/Date/Year of birth………………………………..
-3. Sex…………………………………………………………….
-4. Caste…………………………………………………………
-5. Religion……………………………………………………………
-6. Father’s Name……………………………………………………
-7. Mother’s Name ………………………………………………
-8. Guardian’s Name………………………………………..
-9. Permanent Address………………………………………..
-10. Landmark of the address……………………………….
-11. Address of last residence…………………………………
-12. Contact no. of father/mother/family member………………..
-13. Whether the child is differently abled: Yes/ No
-(i) Hearing Impairment
-(ii) Speech Impairment
-(iii) Physically disabled
-(iv) Mentally disabled
-(v) Others (please specify)
-14. Family Details: S.N. Name and Age Sex Education Occupation Income Health History Addictions Relationship status of
-(1) (5) (6) Mental
-(2) (8)
-(3) (4) (7) Illness (10)
-(9)
-15. Relationship among the family members: i. Father & mother Cordial/ Non cordial/ Not known ii. Father & child Cordial/ Non cordial/ Not known iii. Mother & child Cordial/ Non cordial/ Not known iv. Father & siblings Cordial/ Non cordial/ Not known v. Mother & siblings Cordial/ Non cordial/ Not known vi. Child & siblings Cordial/ Non cordial/ Not known vii. Child & relative Cordial/ Non cordial/ Not known
-16. If child is married, name, age and details of spouse and children………………….. …………………………………………………………………………………………………
-17. History of involvement of family members in offences, if any: II (i) 287 S. Relationship Nature of Legal status Arrest if Period of Punishment No. Crime of the case any Made Confinement awarded
-1. Father
-2. Step father
-3. Mother
-4. Step mother
-5. Brother
-6. Sister Others (uncle/ 7. aunty/ grandparents)
-18. Attitude towards religion…………………………………………………………..
-19. Present living conditions ………………………………………………………
-20. Other factors of importance if any………………………………………..
-21. Habits of the child A B i) Smoking i) Watching TV/movies ii) Alcohol consumption ii) Playing indoor/outdoor games iii) Drug use (specify) iii) Reading books iv) Gambling iv) Religious activities v) Begging v) Drawing/painting/acting/singing vi) Any other vi) Any other
-22. Extra-curricular interests……………………………………………………..
-23. Outstanding characteristics and personality traits…………………………….
-24. The details of education of the child (tick as applicable)
-(i). Illiterate
-(ii). Studied up to V Standard
-(iii). Studied above V Standard but below VIII Standard
-(iv). Studied above VIII Standard but below X Standard
-(v). Studied above X Standard
-25. The details of the school in which studied last(tick as applicable): a. Corporation/Municipal/Panchayat b. Government/SC Welfare School/BC Welfare School c. Private management d. School under NCLP
-26. Attitude of class mates towards the child………………………………………………
-27. Attitude of teachers and classmates towards the child………………………………
-28. The reason for leaving School (tick as applicable) a. Failure in the class last studied b. Lack of interest in the school activities c. Indifferent attitude of the teachers d. Peer group influence e. To earn and support the family f. Sudden demise of parents g. Bullying in school h. Rigid school atmosphere i. Absenteeism followed by running away from school j. There is no appropriate level of school nearby k. Abuse in school l. Humiliation in school m. Corporal punishment n. Medium of instruction o. Others (pl. specify)
-29. Vocational training, if any……………………………………………………
-30. Employment Details, if any……………………………………………………
-31. Details of income utilization……………………………………………………
-32. Work record (reasons for leaving vocational interests, attitude towards job or employers)………………
-33. Majority of the friends are (tick as applicable) a) Educated b) Illiterate c) The same age group d) Older in age e) Younger in age f) Same sex g) Opposite sex h) Addicts i) With criminal background
-34. Attitude of the child towards friends………………………………………..
-35. Attitude of friends towards the child……………………………………………….
-36. observation about neighbourhood (to assess the influence of neighbourhood on the child)………………
-37. Mental condition of the child: (Present and past)………………………………….
-38. Physical condition of the child: (Present and past)…………………………………. II (i) 289
-39. Health status of the child i. Respiratory disorders - present / not known / absent ii. Hearing impairment - present / not known / absent iii. Eye diseases- present / not known / absent iv. Dental disease- present / not known / absent v. Cardiac diseases- present / not known / absent vi. Skin disease-present / not known / absent vii. Sexually transmitted diseases- present / not known / absent viii. Neurological disorders- present / not known / absent ix. Mental handicap- present / not known / absent x. Physical handicap- present / not known / absent xi. Urinary tract infections –present / not known / absent xii. Others (pl. specify) -
-40. Whether the child has any addiction Yes/ No
-41. With whom the child was staying prior to production before the Committee
-(i) Parent(s) – Mother / Father / Both
-(ii) Siblings / Blood relative
-(iii) Guardian(s) – Relationship
-(iv) Friends
-(v) On the street
-(vi) Night shelter
-(vii) Orphanages / Hostels/ Similar Homes
-(viii) Other (pl. specify)
-42. History/ tendency of the child to run away from home, if any……………………..
-43. Parents attitude towards discipline in the home and child’s reaction…………….
-44. Reasons for leaving the family (tick as applicable)
-(i) Abuse by parent(s)/guardian(s)/step parents(s)
-(ii) In search of employment
-(iii) Peer group influence
-(iv) Incapacitation of parents
-(v) Criminal behaviour of parents
-(vi) Separation of Parents
-(vii) Demise of parents
-(viii) Poverty
-(ix) Others (please specify)
-45. Whether the child is a victim of any offence Yes/No
-46. Types of abuse met by the child (tick as applicable)
-(i) Verbal abuse – parents/siblings/ employers/others (pl. specify)
-(ii) Physical abuse
-(iii) Sexual abuse parents/siblings/ Employers/others (Pl. specify)
-(iv) Others – parents/siblings/ employers/others (pl. Specify)
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-juvenile-justice-care-and-protection-of-children-act-e43029838b-0986652aafc0#Provision 31]]
-
-## Provision 47
-
-47. Types of ill-treatment met by the child(tick as applicable). i) Denial of food – parents/siblings employers/other (pl. specify) ii) Beaten mercilessly –parents/ Siblings/employers/other (pl. specify) iii) Causing injury –parents/ siblings/employers/other (pl. specify) iv) Detention -parents/ siblings/employers/other (pl. specify) v) Other(please specify)_____________parents/siblings/employers/others(pl. specify)
-48. Exploitation faced by the child i) Extracted work without payment ii) Little (low) wages with longer duration of work iii) Others (pl. specify)
-49. Whether the child has been bought or sold or procured or trafficked for any purpose Yes/ No
-50. Whether the child has been used for begging Yes/ No
-51. Whether the child is used by any gangs or adults or group of adults or has been used for drug peddling: Yes/ No
-52. Previous institutional/case history and individual care plan, if any:………………..
-53. Details of perpetrator: ( such as Name, Age, Contact number, Address details, Physical Characteristics, Relationship with the family, middle men involved, is there any other child from the same village who is abused / harassed / taken / sent by the perpetrator, how the child came in contact with the perpetrator)……………………….. …………………………………………………………………………………………………
-54. Attitude of the child towards the perpetrator…………………………………………..
-55. Whether the police have been informed……………………………………………….
-56. Action taken, if any against the perpetrator…………………………………………..
-57. Any other remark…………………………………………………………….
-OBSERVATIONS OF INQUIRY
-1. Emotional factors…………………………………
-2. Physical condition……………………………………
-3. Intelligence………………………………………………
-4. Social and economic factors…………………………….
-5. Suggestive causes of the problems………………………
-6. Analysis of the case, including reasons/contributing factors for the offence…
-7. Reasons for child’s need for care and protection………………………..
-8. Opinion of experts consulted………………………………….. II (i) 291
-9. Psycho-social expert’s assessment………………….
-10. Religious factors………………………………………….
-11. Risk analysis for the child to be restored to the family ……………….
-12. Previous institutional/case history and individual care plan, if any:………….
-13. Recommendation of Child Welfare Officer/Case Worker/Social Worker regarding psychological support, rehabilitation and reintegration of the child and suggested plan…………………………….. Signature (Of the Person assigned) FORM 23 Rule 19(22)
-APPLICATION FOR SURRENDER OF CHILD Date ………. To Child Welfare Committee, District………………. I/ We………………(name of the applicant/s) …………….(relation with the child) of……………….(name of the child), aged about……….years, intend to surrender…………………..name of child) before this Child Welfare Committee as……………………………………………………….(reason/s for surrender). I/we am /are fully conscious and making this application before this Child Welfare Committee. I have not been forced or unduly influenced by any one to take this decision of surrendering……………………. (name of child). I shall have no objection if the child is given in adoption. I am fully aware of the consequences of surrendering the child. Full signature of the applicant(s)/ Thumb impression (if the CWC deems appropriate) Name and address. ……………………………. (Signature of the Chairperson/ member Before whom such application is submitted) Committee member/s present:____________________ Date………………….. Time…………………… Place………………….. FORM 24 Rule 19(22)
-DEED OF SURRENDER Declaration by Person surrendering the child or children Case No………….. In Re…………………. I/We, the undersigned………………Family name/First name(s)………residing at, surrender the child (named)……….Aged………having date of birth…………………for the reason:……………………
-(ii) I/we are surrendering my/our child or children on our own and without any coercion, compulsion, threat, payment, consideration, compensation of any kind;
-(iii) I/we have been counselled and informed about the implication that I/we can withdraw our consent until 60th day of this surrender deed after which my/our consent will be irrevocable and I/we shall have no claim over the child or children.
-(iv) I/we have been made aware of the implications of surrender and are conscious of the fact that after the 60th day from date of the surrender deed, the legal parent-child relationship between my/our child or children and me/us will be terminated.
-(v) I/we understand that my/our child may be adopted by person(s) residing in India or abroad and give my/our consent for this purpose.
-(vi) I/we understand that the adoption of my/our child will create a permanent parent-child relationship with the adoptive parent(s) and then cannot claim back the child.
-(vii) I/we wish/ do not wish (please tick whichever is applicable) my/our identity and address to be disclosed to my/our child when he/she returns for root search.
-(viii) I/we declare that I/We have read the above statements carefully and have fully understood the same. Done at................ on.............. Signature or Thumb Impression of surrendering person(s)
-2. Declaration by Witnesses We the undersigned have witnessed the above surrender.
-(a) Signature, Name and Address of the first witness
-(b) Signature, Name and Address of the second witness
-3. Certification of child welfare committee We hereby certify that the person and the witness(es) named or identified above appeared before me this date and signed this document in our presence. Done at................ on.............. Signature & Seal of Members/Chairperson Child Welfare Committee II (i) 293 FORM 25 Rule 19(29)
-CERTIFICATE DECLARING THE CHILD LEGALLY FREE FOR ADOPTION
-1. In exercise of the powers vested in the Child Welfare Committee………………….under section 38 of the Juvenile Justice (Care and Protection of Children) Act, 2015, child…………… date of birth……………placed in the care of the Specialized Adoption Agency/Child Care Institution (name & address) vide order no…………….dated……………………. of this Committee, is hereby declared legally free for adoption on the basis of the following: • Inquiry report of the Probation Officer/ Child Welfare Officer / Social Worker / Case Worker/any other (as the case may be); • Deed of surrender executed by the biological parent(s) or the legal guardian of the child before this Committee on (date); • Declaration submitted by District Child Protection Unit and the Child Care Institution or Specialized Adoption Agency concerned to the effect that they have made restoration efforts as required under Section 40(1) of the Act, the Rules and Adoption Regulations, but, nobody has approached them for claiming the child as biological parents or legal guardian as on date of the said declaration.
-2. This is to certify that: The biological parent(s) / legal guardian, wherever available, has/have been counselled and duly informed of the effects of their consent including the placement of the child or children in adoption which would result in the termination of the legal relationship between the child and his or her family of origin; The biological parents / legal guardian have given their consent freely, in the required legal form, and the consents have not been induced by payment or compensation of any kind and the consent of the mother (where applicable), has been given only after the birth of the child. The Specialized Adoption Agency/ Child Care Institution to which the aforesaid child is entrusted shall post the photograph and other essential details of the child in the CARINGS and shall place such child in adoption as per the procedure laid down in the Act and Adoption Regulations. Signature Chairperson and Members of the Committee (Seal of the Child Welfare Committee) Date: Place: To: Child Care Institution /Specialized Adoption Agency/ District Child Protection Unit Concerned – for information and necessary action. (Signature: & Seal) Date: FORM 26 Rule 20(1)
-CASE MONITORING SHEET FOR COMMITTEE
-CASE MONITORING SHEET (Separate Sheet may be used in case there are more than one child) Child Welfare Committee, District……………… Case No..............................of............................. Case Name: Police Station................................................ Date......................................................... U/S................................................................... FIR/ GD/ DD No........................................ Name of Probation Officer............................... Name of IO............................................
-PARTICULARS OF CHILD Name Parents/ Guardian with Present address Permanent address Contact No. DΑΤΕ ΑΝD ΤΙΜΕ CHILD PRODUCED BEFORE THE COMMITTEE
-DATE AND TIME OF FIRST PRODUCTION DATE OF MEDICAL EXAMINATION UNDER SECTION 54 Cr.P.C. (if any) ΑGΕ DΕΤΕRΜΙΝΑΤΙΟΝ Age on the Date of offence Date of age Determination Time taken for age determination Determination by Committee
-10. Evidence Relied: Documents Medical PLACEMENT ΟF ΤΗΕ CHILD In Children’s Home Sent under supervision (Name of Institution) From....................То......................... II (i) 295
-PROGRESS OF ENQUIRY (Time schedule for disposal of the case to be fixed on the first day of hearing) Steps to be taken Scheduled Date Actual Date Age determination Dated…….. Social Investigation Report (Form No.22) Dated……… Submission of Report on Provisions of further investigation, if any Dated………. Statement of Child Dated………… Individual Care Plan (In case of child in institutional care Individual Dated…………. Care Plan should be prepared within one month of admittance Dispositional (Final) Order Dated……….. Post Dispositional Review Dated………… Signed by Child Welfare Committee FORM 27 Rule 21(2) and 22 (2)
-APPLICATION FOR REGISTRATION OF CHILD CARE INSTITUTION UNDER THE JUVENILE JUSTICE (CARE AND PROTECTION OF CHILDREN) ACT, 2015
-1. Detail of Applicant/ Institution which proposes to run the Child Care Institution:
-(i) Type of Institution ………………………………….
-(ii) Name of the Institution / Organization………………………
-(iii) Registration number and date of Registration of the Institution/ Organization under the relevant Act (Annex- Relevant documents of registration and bye-laws, memorandum of association)…………………………………………
-(iv) Period of validity to run the Institution / Organization……………………….
-(v) Complete address of the Applicant/ Institution/ organization…………………
-(vi) STD code/ Telephone No…………………………………………………………
-(vii) STD code/ Fax No……………………………………………………………………
-(viii) E-mail address……………………………………………………………..
-(ix) Whether the organization is of all India character, if yes, give address of its branches, in other states…………………………………..
-(x) Whether the Institution/ Organization had been denied registration earlier Yes/No
-(xi) Ref. No. of application which resulted in denial of registration as CCI a) Date of denial........................ b) Which department has denied the registration.............
-(xii) Reason for denial of registration as CCI..................................................
-2. Details of the proposed Child Care Institution
-(i) Name of the proposed Child Care Institution……………………….
-(ii) Type/Kind of Child Care Institution………………………..
-(iii) Complete address/ location of proposed child Care Institution or organization
-(iv) STD code/ Telephone No…………………………….
-(v) STD code /Fax No………………………….
-(vi) E-mail address…………………………..
-3. Connectivity (Name and Distance from the proposed Child Care Institution):
-(i) Main Road……………………
-(ii) Bus –stand………………….
-(iii) Railway Station………………..
-(iv) Any landmark…………….
-4. Infrastructure
-(i) No. of Rooms (Mention with measurement)………………
-(ii) No. of toilets (mention with measurement)……………….
-(iii) No. of Kitchen (mention with measurement) …………………..
-(iv) No. of sick room………………………….
-(v) Annex -Copy of blue print of the building (authentic sketch plan of building)…
-(vi) Arrangement to deal with unforeseen disaster also mention the kind of arrangement made:
-(i) Fire
-(ii) Earthquake
-(iii) Any other arrangement
-(iv) Arrangement of Drinking water
-(v) Arrangement to maintain sanitation and hygiene:
-(vi) Pest Control
-(vii) Waste disposal
-(viii) Storage area
-(ix) Any other arrangement
-(x) Rent agreement/ building maintenance estimate (whichever is applicable)(Annex- copy of Rent agreement)
-5. Capacity of the Institution/ Organization i. No. of children (0-6 years) present in the home, (if any) ii. No. of children (6-10 years) present in the home, (if any) iii. No. of children (11-15 years) present in the home, (if any) iv. No. of children (16-18 years) present in the home, (if any) v. No. of persons (18-21 years) present in the home, (if any)
-6. Whether the Child Welfare Committee/Juvenile Justice Board has been informed about the children being housed in the Institution Yes/ No
-7. Facilities Available
-(i) Education facility…………………………
-(ii) Health Checkup arrangement, frequency of checkup, type of checkups proposed to be done……………………
-(iii) Any other facility that shall impact on the overall development of the child
-8. Staffing
-(i) Detailed staff list…………………………………………………
-(ii) Education and Experience of the staff ………………………………
-(iii) Name of partner organizations
-(iv) Name of the chief functionary of the organization
-9. Background of the Applicant (Institution / Organization)
-(i) Major activities of the organization in last two years a. (Annex copy of Annual Report) II (i) 297
-(ii) An updated list of members of the management committee/ governing body in the enclosed format (Annex- resolution of the annual meeting)
-(iii) List of assets/ infrastructure of the organization
-(iv) If the organization registered under the Foreign Contribution (Regulation) Act, 1976 (Annex – certificate of registration)
-(v) Details of foreign contribution received during the last two years (Annex- relevant documents)
-(vi) List of other sources of grant- in – aid funding (if any )with the name of the scheme / project, purpose amount, etc. (separately)
-(vii) Details of existing bank account of the agency indicating branch code account no.
-(viii) Whether the agency agree to open a separate bank account for the grant proposed
-(ix) Annex -Photocopy of Accounts of last three years: i. Auditors report ii. Income and expenditure account iii. Receipt and payment account iv. Balance sheet of the organization. I have read and understood The Juvenile Justice (Care and Protection of Children) Act, 2015 and the Juvenile Justice (Care and Protection of Children) Rules, 2016. I declare that no person associated with the organization has been previously convicted or has been involved in any immoral act or in any act of child abuse or employment of child labour and that the organization has not been blacklisted by the Central or the State Government at any point of time. ………………………….(Name of the Organization / Institution) has complied with all the requirements to be granted registration as a Child Care Institution under the Juvenile Justice (Care and Protection of Children) Act, 2015 and The Juvenile Justice (Care and Protection of Children) Rules, 2016. I undertake to abide by all the conditions laid down by the Central/ State Act, Rules, Guidelines and Notifications in this regard. Signature of the authorized signatory: …………………………….. Name:……………………………………….. Designation:………………………… Address………………………………….. District……………………………………… Date…………………….. Office stamp: Signature of: Witness no.1: ………………………………… Witness no.2: ……………………………………… FORM 28 Rule 21(3) and 22 (4)
-CERTIFICATE OF REGISTRATION (UNDER SECTION 41 THE JJ ACT) After perusal of the documents submitted as per Form 27 is granted registration No………….as a Child Care Institution under Section 41(1) of the Juvenile Justice (Care and Protection of Children) Act, 2015 with effect from….. for a period of ….years. The Institution which has the capacity of…………. Children shall remain bound to follow the Juvenile Justice (Care and Protection of Children) Act, 2015, the Juvenile Justice (Care and Protection of Children) Rules, 2016 and regulations framed by the Central/ State Government from time to time. Dated this …………….. day of …………….. 20 …………………… (Signature) Seal Name and Designation …………………………………… FORM 29 Rule 22(9)
-MONTHLY REPORT SUBMITTED BY OPEN SHELTER TO DCPU
-1. Name of the Open Shelter…………………
-2. Name of the In charge ……………………
-3. Registration No………………………….
-4. Address of the Home……………………..
-5. Period of the Report…………………………..
-6. Details of children available on Sr. Name Father’s Address Date of Reason Duration Facilities Produced Remarks, No of the name of the admission for of stay availed before if any child Child, if admission CWC available (Yes / No)
-7. Total number of children admitted during the month…………………………
-8. Total number of children in the Open Shelter on the last day of the month…….
-9. Total number of children who availed the facilities of the Open Shelter during the month………………………………………………………….
-10. Out of these the number of children who availed the services only during the day in the month: Signature In charge of the Open Shelter Home II (i) 299 FORM 30 Rule 23(9)
-HOME STUDY REPORT FOR PROSPECTIVE FOSTER PARENTS
-DATE OF REGISTRATION -AADHAR CARD NO of PFP: -
-NAME OF THE SOCIAL WORKER -
-DATE OF HOME VISIT -Part-I of the format shall be filled up by the prospective Foster parents and Part-II of the template shall be filled up by the Social Worker to submit an assessment report along with his/her observation about suitability of the prospective adoptive/ foster parents. PART-I: SELF ASSESSMENT A. Information about the prospective foster parents and their family background Particulars of the foster parents Full Name Date of birth & age Place of birth Complete Address with e-mail ID (Present & Permanent Address) Identity Proof Religion Language(s) Date of Marriage Present Educational Qualification Employment/occupation Name & Address of the present Employer/Business concern Annual Income Health Status B. Family background information:
-(1) Give a short description of social status and background of the prospective foster parents along with the following information. Details about Parents of the Applicants Father Mother Name in full Age Nationality/Citizenship Occupation Previous occupation Presently residing with
-(2) Please complete the following table with the names of each of your respective children (adopted and biological), their sex, educational status (kindergarten, elementary, etc.) and dates of birth. Name of the Child Sex Date of Birth Educational Status
-(3) If there are other members residing, please furnish the following information in respect of them. Name Nature of Age Gender Occupation Relationship
-(4) Please describe how you believe the foster care would affect the family members (grand parents, children, relatives and others). II (i) 301 C. Professional/Employment Details (Professional career details for last 5 years): Foster Father Organisation Employer Details Job Title From To (Name & Address) Foster Mother Organisation Employer Details Job Title From To (Name & Address) D Financial Position: (Give a short description of your income from all sources such as savings, investments, expenditures and liabilities and debts along with supporting documents)………………………………………………………………. E Description of Home and Neighbourhood: (Describe the accommodation details and neighbourhood relationship)
-(1) How many rooms do you have in your home and describe the play area available for the child.................................
-(2) Please describe the neighbourhood in which you reside, including any aspect that you believe makes it child-friendly…………………… F. Attitude and Motivation for foster care:
-(1) Please circle the term which best describes the reason why you wish to take a child in foster care, you may circle more than one option, if applicable: a) Provide a companion to your other children; b) Provide a child with a happy home; c) Other, please specify ……………………………….
-(2) Please circle the statement which describes how you think the foster care arrangement will improve the lives of your other children, you may circle more than one, if applicable: a) They will be less lonely; b) They will learn to be more accommodating: c) They will become more empathetic; d) Not applicable as I have no other children; e) Other, please specify ______________________________________ G. Attitude of grandparents/extended family members, other relatives and significant others towards the foster care: (Give a short description about the opinion of other important persons towards foster care who would have impact in the child rearing process)…………………………………………… H. Anticipated Plans of the prospective foster parents for the child and rearing in the Family:
-(1) Please describe how you will manage caring for the child and other life commitments such as work.
-(2) Who will be responsible for caring for the child when you are at work, or absent from the familial home (domestic help, grandparents, spouse).
-(3) Please describe your disciplinary approach to parenting.
-(4) In case the foster child demonstrates adjustment difficulties, please describe the steps that you plan to take to ease his/her transition into the family?
-(5) Would you be prepared to utilize family counselling if the child continues to have difficulties adjusting? a) Yes b) No
-(6) Would you be willing to support financially higher professional studies of the foster child a) Yes b) No I. Preparation and Training: (Give details about the counselling sessions the prospective foster parent(s) have undergone on foster care, child care, handling of needs of children, etc. and their capacity, training and/or experiences in parenting children with their special need, if any) J. Health Status (Emotional and Physical): (Give details of the state of emotional and physical health status of the applicant(s), if any. If a family member suffers from a particular disease, condition or syndrome, describe how the family copes with it and how this might affect any proposed foster care.)
-(1) Do you or your spouse suffer from any medical condition? If so, would you please provide details?
-(2) Are you or your spouse currently being treated by a psychologist or psychiatrist?
-(3) Are you currently taking any prescribed medication?
-(4) Are there currently any child/ren in your house being treated for a medical condition?
-(5) Does your family have health and hospitalization insurance coverage for all family members? Signature of the Prospective Foster Parents Date PART-II: ASSESSMENT REPORT OF THE SOCIAL WORKER (To be used by the Social Worker to prepare the assessment report) (The information/facts filled in the template shall be kept confidential by the agencies /authorities.)
-1. Factual Assessment
-(i) Have you verified the contents of the facts mentioned in Part I of the template? Yes/No
-(ii) Are you satisfied about the facts mentioned in the documents vis-à-vis observation during interviews and visits? Yes/No II (i) 303
-2. Psychosocial Assessment:
-2. 1 Interaction with the prospective foster parents
-(i) Have you interacted with the prospective foster parents individually and jointly?
-(ii) Are the prospective foster parents well prepared for fostering the child?
-2. 2 Home visit findings
-(i) When did you visit the home of the prospective foster parents? Who were the members present during your visit?
-(ii) Whom did you interact during the home visit?
-(iii) Have you met any neighbour/relative? Give a detailed description about the interaction?
-(iv) Whether the home environment is conducive for the child?
-(v) Are the prospective foster parents well prepared for foster care?
-(vi) Did the prospective foster parents have any doubt about parenting issues or any other issues? Have you cleared their doubts?
-2. 3 Interaction with the family members
-(i) Have you interacted with other family members of the prospective foster parents? What is their opinion about the proposed foster care? Are they positive about the foster care arrangement?
-(ii) Are there any other family member(s) whom you could not interact but they might have a larger role in the proposed foster care? If so, how did you interact? Would you plan to take their views?
-(iii) Have you interacted with older child/ren present in the home of the prospective foster parents? If yes, please give details.
-(iv) Have you noticed any adverse remarks from the family members? If so, how far those remarks may have an impact on the foster care process?
-2. 4 Financial capacity
-(i) What is your opinion about the financial status of the prospective foster parents? Are they financially sound to welcome another member into their family?
-(ii) Have you observed any financial situation which is hidden in the template?
-(iii) Would you recommend any financial assistance to them?
-2. 5 Physical and emotional capacity
-(i) Are the prospective foster parents in a good physical and emotional state to take care of a child?
-(ii) Have you observed any physical or psychological issues with the prospective foster parents or any other family members that is going to affect the life of the upcoming child? If so, give details.
-(iii) Are the prospective foster parents emotionally equipped enough to take care of a child?
-3. Recommendation for Foster care
-3. 1 Do you recommend the prospective foster parents for foster care? Put your views and rationale for recommending the prospective foster parents for foster care.
-3. 2 In case, you do not recommend the prospective foster parents for foster care, cite appropriate reasons for taking such decision. Signature, name, designation and official seal FORM 31 Rule 23(4)
-CHILD STUDY REPORT S. No. Item Response Date of Assessment 1 Source of Referral 2 Photograph of the Child to be refreshed periodically 3 Profile of the Child 4 Name of the Child 5 Date of Birth 6 Place of Birth 7 Age 8 Nationality 9 Religion 10 Education 11 Mother Tongue 12 Present Address 13 Aadhaar Card Number Contact Details 14 a) Landline b) Mobile II (i) 305 15 Placement history if the child is from institution The child has not been placed in adoption a) Date of Placement b) Name and Permanent details of the child c) Reason for leaving the family 16 Reason for placement if the child is from community Mother or both parents in prison Parents are suffering from long term illness Dysfunctional family(eg substance abuse, domestic violence etc) Parents in process of separation Parents in process of legal custody dispute Natural disaster Others I ………………… Social Worker hereby certify that the information given in this form about child …………………………is correct. Signature: Place: Name: Date: Designation: FORM 32 Rule 23(15)
-ORDER OF FOSTER CARE PLACEMENT WITH A FAMILY OR
-GROUP FOSTER CARE The child (name and address) …………………approximate age……… d/o or s/o Mr………………… and Mrs…………………….is in need of care and protection of a family. Mr………………… and Mrs……………resident of (complete address and contact numbers) ……………………………………………are declared fit for foster-care placement of the child after considering the Individual Care Plan, Child Study Report and Home Study Report. OR Child Care Institution (Name and address)…………………………is declared fit for foster-care placement of the child after considering the Individual Care Plan and Child Study Report. The child (name) …………………………….. is placed in foster care for a period of ……………………………… under the supervision of the aforesaid Child Welfare Officer/Social Worker (name and contact) ……………………………………………………. Chairperson/ Member Child Welfare Committee FORM 33 Rule 23(16) UNDERTAKING BY THE FOSTER FAMILY/GROUP FOSTER CARE ORGANISATION I/We …………………resident(s) of House no. ………Street ……………….. Village/Town ……………District …………State ………/ care giver associated with foster care home run by ---------------------organization at …………(address), do hereby declare that I/We am/are willing to take charge of (name of the child …………………………… Aged………under the orders of the Child Welfare Committee………………………subject to the following terms and conditions: i. If the conduct of the child is unsatisfactory I/we shall at once inform the Committee ii. I/We shall do my/our best for the welfare and education of the said child as long as he remains in my charge and shall make proper provision for his maintenance. iii. In the event of his illness, he shall have proper medical attention in the nearest hospital and a report of it followed by a fitness certificate shall be submitted before the Committee. iv. I/We shall inform the Committee about any change of address. v. I/We shall do my best to ensure that the child will not be subjected to any form of abuse. vi. I/We agree to adhere to the conditions laid by the Committee. vii. I/We undertake to produce him before the Committee as and when required. viii. I/We undertake to inform the Committee immediately if the child goes out of my charge or control. Date this ………………day of ……………….. Signature and address of 2 witnesses Signature of Applicant(s) (Signed before me) Chairperson/Member, Child Welfare Committee II (i) 307 FORM 34 Rule 23(17)
-RECORD OF A CHILD IN FOSTER CARE a) Case no......... b) Name of the Child………………………. c) Age…………………………………….. d) Gender…………………………………………… e) Name and address of the Child Care Institution, if any from where the child has been given for foster care………………………………………. f) Individual Care Plan g) Any other source of referral……………………….. h) Details of the child placed in foster care including Photograph of the child, foster care giver/parent, biological parents, if available……………………….. i) Details of the placement - individual or group including date and period of placement j) Home Study Report of the biological family, where applicable with photograph k) Home Study report of the foster family- individual or group care, with photograph l) Child Study Report m) Address of the Child Welfare Committee n) Particulars of the order of the Committee placing the child in foster care o) Record (number and significant details) of each visit with the child, foster family, Biological family, if available and child’s school p) Record of all reviews of the placement including observations, extent and quality of compliance with Care Plan, child’s developmental milestones, child’s academic progress, and any changes in family environment q) In the case of extension or termination of the placement, record of date and reason for termination r) Date of the child being handed over to the foster family: s) Financial assistance provided, if any t) Name of the Case Worker appointed FORM 35 Rule 23(18) MONTHLY INSPECTION OF FOSTER FAMILIES/GROUP FOSTER CARE (Fill as applicable) Date of Visit: a) Name: b) Date of Birth & Age: c) Gender (Affix Recent d) Date of Placement Photo)
-1. Details of Foster Parents a) Name of Foster Parents b) Address c) Contact details i) Landline ii) Mobile: d) Aadhaar Card Number: e) Photograph of Parents (Affix recent photo) (Affix recent photo)
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-juvenile-justice-care-and-protection-of-children-act-e43029838b-0986652aafc0#Provision 38]]
-- [[Provisions/central/2016-the-juvenile-justice-care-and-protection-of-children-act-e43029838b-0986652aafc0#Provision 41]]
-
-## Provision 11
-
-11. Types of abuse met by the child i. Verbal abuse – parents/siblings/ employers/others (pl. specify) ii. Physical abuse iii. Sexual abuse parents/siblings/ Employers/others(Pl. specify) iv. Others – parents/siblings/ employers/others (pl. Specify)
-
-## Provision 12
-
-12. Types of ill-treatment met by the child. i) Denial of food –parents/siblings employers/other (pl. specify) ii) Beaten mercilessly-parents/ Siblings/employers/other (pl. specify) iii) Causing injury – parents/ siblings/employers/other (pl. specify) iv) Detention - parents/ siblings/employers/other (pl. specify) v) Other (please Specify)
-13. Exploitation faced by the child i) Extracted work without payment ii) Little (low) wages with longer duration of work iii) Others (pl. specify)
-14. Health status of the child before admission. i) Respiratory disorders - present / not known / absent ii) Hearing impairment - present / not known / absent iii) Eye diseases - present / not known / absent iv) Dental disease - present / not known / absent v) Cardiac diseases - present / not known / absent vi) Skin disease - present / not known / absent vii) Sexually transmitted diseases - present / not known / absent viii) Neurological disorders - present / not known / absent ix) Mental handicap - present / not known / absent x) Physical handicap - present / not known / absent xi) Urinary tract infections - present / not known / absent - present / not known / absent xii) Others (pl. specify)
-
-## Provision 15
-
-15. With whom the child was staying prior to admission i. Parent(s) – Mother / Father / Both ii. Siblings / Blood relative iii. Guardian(s) – Relationship iv. Friends v. On the street vi. Night shelter vii. Orphanages / Hostels/ Similar Homes viii. Other (pl. specify)
-16. Visit of the parents to meet the child Prior to institutionalization- Frequently / Occasionally / Rarely / Never After institutionalization - Frequently / Occasionally / Rarely / Never
-17. Visit of the Child to his parents Prior to institutionalization - Frequently / Occasionally / Rarely / During festival times / During summer holidays / Whenever fallen sick / Never After institutionalization-- Frequently / Occasionally / Rarely / During festival times / During summer holidays / Whenever fallen sick / Never
-
-## Provision 18
-
-18. Correspondence with parents -Prior to institutionalization – Frequently / Occasionally / Rarely / During festival times / During summer holidays / Whenever fallen sick / Never After institutionalization – Frequently / Occasionally / Rarely / During festival times / During summer holidays / Whenever fallen sick / Never
-19. Details of disability 20 Type Family: Family / joint family/ broken family / single parent II (i) 323
-21. Relationship among the family members: i) Father & mother Cordial/ Non-cordial/ Not known ii) Father & child Cordial/ Non-cordial/ Not known iii) Mother & child Cordial/ Non-cordial/ Not known iv) Father & siblings Cordial/ Non-cordial/ Not known v) Mother & siblings Cordial/ Non-cordial/ Not known vi) Child & siblings Cordial/ Non-cordial/ Not known vii) Child & relative Cordial/ Non-cordial/ Not known
-22. History of crime committed by family members, if any: S. Relationship Nature Legal status Arrest if Period of Punishment No. of Crime of the case any confinement Awarded Made
-1. Father
-2. Step father
-3. Mother
-4. Step mother
-5. Brother
-(a)
-(b)
-(c)
-(d)
-6. Sister
-(a)
-(b)
-(c)
-(d)
-7. Child
-8. Others (uncle/ aunty/ grandparents)
-23. Properties owned by the family: i. Landed properties (pl. specify the area) ii. Household articles- Cows/ Cattle/ Bull iii. Vehicles- two wheeler/ three wheeler/ four wheeler (lorry/ bus/ car/ tractor/ jeep) iv. Others (please specify)
-24. Marriage details of family members: i) Parents Arranged/ Special Marriage ii) Brothers Arranged/ Special Marriage iii) Sisters Arranged/ Special Marriage
-25. Social activities of family members: i. Participate in social and religious functions ii. Participate in cultural activities iii. Does not participate in social and religious functions iv. Not known
-26. Parental care towards child before admission: i. Over protection ii. Affectionate iii. Attentive iv. Not affectionate v. Not attentive vi. Rejection ADOLESCENCE HISTORY (Between 12 and 18 years)
-27. At what age did the child attain puberty?
-28. Details of delinquent behaviour if any i. Stealing ii. Pick pocketing iii. Arrack selling iv. Drug pedaling v. Petty offences vi. Violent crime vii. Rape viii. None of the above ix. Others (please specify)
-29. Reason for delinquent behaviour i. Parental neglect ii. Parental overprotection iii. Parents criminal behavior II (i) 325 iv. Parents influence (negative) v. Peer group influence - To buy drugs/alcohol vi. Others (pl. specify)
-30. Habits A B i) Smoking i) Watching TV/movies ii) Alcohol consumption ii) Playing indoor/outdoor games iii) Drug use (specify) iii) Reading books iv) Gambling iv) Religious activities v) Begging v) Drawing/painting/acting/singing vi) Any other vi) Any other
-EMPLOYMENT DETAILS
-31. Employment details of the child prior to entry into the Home: S.No. Details of employment Timing and Duration Wages earned i) Cooly ii) Rag picking iii) Mechanic iv) Hotel work v) Tea shop work vi) Shoe polish vii) Household works viii) Others (pl specify)
-32. Details of income utilization: Sent to family to meet family need i. For dress materials ii. For gambling iii. For prostitution iv. For alcohol v. For drug vi. For smoking vii. Savings
-33. Details of savings i. With employers ii. With friends iii. Bank/Post Office iv. Others (pl. specify)
-34. Duration of working hours i. Less than six hours ii. Between six and eight hours iii. More than eight hours
-EDUCATIONAL DETAILS
-35. The details of education of the child prior to the admission to Children’s Home i. Illiterate ii. Studied up to V Standard iii. Studied above V Std but below VIII Standard iv. Studied above VIII Std but below X Standard v. Studied above X Standard
-36. The reason for leaving the School a. Failure in the class last studied b. Lack of interest in the school activities c. Indifferent attitude of the teachers d. Peer group influence e. To earn and support the family f. Sudden demise of parents g. Rigid school atmosphere h. Absenteeism followed by running away from school i. There is no age appropriate school nearby j. Others (pl. specify)
-37. The details of the school in which studied last: i. Corporation/Municipal/Panchayat ii. Government/SC Welfare School/BC Welfare School iii. Private management/ Convents
-38. Medium instruction: Hindi/English/Urdu/Tamil/Malayalam/Kannada/ Telugu/ Marathi / Gujarati/ Bengali / Other language (please specify)
-39. After admission to Children’s Home, the educational attainment from the date of admission till date; No. of years Class studied Promoted /detained
-40. Vocational training undergone form the date of admission into Children’s Home till date. No. of years Name of Vocational Trade Proficiency Attained Details of certification? II (i) 327
-41. Extra-curricular activities developed form the date of admission into the Children’s Home till date i) Scout ii) Sports (please specify) iii) Athletics (please specify) iv) Drawing v) Painting vi) Others (pl. specify)
-MEDICAL HISTORY
-42. Height and weight at the time of admission:
-43. Physical condition:
-44. Medical history of child (gist):
-45. Medical history of parent/guardian (gist):
-46. Present health status of the child: Sl. Annual Observation 1st Quarter 2nd Quarter 3rd Quarter 4th Quarter No. Date of Review Height Weight Nutritious diet given Stress Dental ENT Eye
-47. Height and Weight Chart Date, Month and Year Height Admissible Weight Actual Weight
-SOCIAL HISTORY
-48. Details of friendship prior to admission into Children’s Home: i. Co-workers ii. School/Classmate iii. Neighbours iv. Others (pl. specify)
-49. Majority of the friends are i. Educated ii. Illiterate iii. The same age group iv. Older in age v. Younger in age vi. Same sex vii. Opposite sex
-50. Details of membership in group (please specify details) i. Associated with cine fans association ii. Association with religious group iii. Associated with arts and sports club iv. Associated with gangs v. Associated with voluntary social service league vi. Others (please specify)
-51. The position of the child in the groups/league i. Leader ii. Second level leader iii. Middle level functionary iv. Ordinary member
-52. Purpose of taking membership in the group: i. For social service activities ii. For leisure time spending iii. For pleasure seeking activities iv. For deviant activities v. Others (please specify)
-53. Attitude of the group / league i. Respect the social norms and follow the rules ii. Interested in violating the norms iii. Impulsive in violating the rules
-54. The location/meeting point of the groups i. Usually at fixed place ii. Places are changed frequently iii. No specific places iv. Meeting point is fixed conveniently
-55. The reaction of the society when the child first came out of the family i. Supportive ii. Rejection II (i) 329 iii. Abuse iv. Ill-treatment v. Exploitation
-56. The reaction of the police towards children i. Compassionate ii. Harsh iii. Aggressive and abusive iv. Exploitative v. Ill-treated
-57. The response of the general public towards the child …………………………. HISTORY OF THE CHILD (Brief)
-(i) Education
-(ii) Health
-(iii) Vocational training
-(iv) Extra curricular activities
-(v) Others Suggestion of Child Welfare Officer/ Probation Officer after orientation to child and the response towards orientation. Follow up by Child Welfare Officer/ Probation Officer/ Case Worker/ Social Worker Quarterly Review of Case History by Management Committee PERSON IN CHARGE/ SUPERINTENDENT/ CHILD WELFARE OFFICER/ PROBATION OFFICER FORM 44 Rule 82 (1)
-RELEASE CUM RESTORATION ORDER (Name of the Child)……………….son/ daughter of……………………… residence………………….. Case No./ Profile Number……………….. who was ordered to be placed in an observation home/place of safety/ special home/Children’s Home/ by the Juvenile Justice Board/ Children’s Court/ Child Welfare Committee ………………….under section…………….. of the Juvenile Justice (Care and Protection of Children) Act 2015, for a term of……………… on the ………………..day of……………..20…………….and who is now in the …………………. Institution, at…………………..is directed to be released from the said………Institution and supervision and the authority of…………….. during the remaining period of stay as…………………………..reason for discharge). This order is granted subject to the conditions hereon, upon the breach of any of which it shall be liable to be revoked. Dated …………. Signature Juvenile Justice Board/ Children’s Court/ Child Welfare Committee Place: Conditions:
-1. The discharged person shall proceed to………………. and live under the supervision and authority of…………………… until the expiry of the period of his stay in Children’s Homes or fit facility/ detention in observation home/ special homes/ place of safety unless the remission is sooner cancelled.
-2. He shall not, without the consent of the………………..remove himself from that place or any other place, which may be named by the said ………………...
-3. He shall obey such instruction as he may receive from the said ………………………………with regard to punctual and regular attendance at school/vocation or otherwise.
-4. He shall not get involved in any offence and shall lead a sober and industrious life to the satisfaction of………………………………..
-6. In the event of his committing a breach of any of the above conditions the remission of the period of stay in the Institution hereby granted shall be liable to be cancelled and on such cancellation he/she shall be dealt with under section 97 of the Juvenile Justice (Care & Protection of Children) Act 2015. I hereby acknowledge that I am aware of the above conditions which have been read over/ explained to me and that I accept the same. (Signature or mark of the released child) Certified that the conditions specified in the above order have been read over/explained to (Name of child)……………………..and that he/she has accepted them as the conditions upon which his/her release may be revoked. Certified accordingly that the said child has been discharged on the…………………. Signature and Designation of the certifying authority i.e. Person-in-charge of the institution FORM 45 Rules 82(4)
-ESCORT ORDER Case No……………. In the matter of Boy/Girl Child ………………………………. Aged about…………year taken The Parents of the boy/girl child are reported to be residing at……………………….. He/She therefore be sent under supervision of a proper police / recognized non governmental organization escort to the……………………………………………… For tracing and for handing over to the parents or close relatives of the said Boy Child/Girl Child residing at the aforesaid address or at other Place which may be shown by the Child, if no such parents or relative are traced or if traced but they are unwilling to take charge of the boy/girl be kept in the custody of the Superintendent……………………………………..Children’s Home/ Place of Safety/ Observation Homes of the said district and the said Boy/Girl child be produced before the concerned Child Welfare Committee/ Juvenile Justice Board for further orders. II (i) 331 Orders Pending Escort, the said Boy/Girl Child shall remain in Children’s Home/ Place of Safety/ Observation Homes, residing at present at----------------------------- The State/District Child Protection Unit, or Police Department and recognized Non-governmental organization/ Childline shall positively make immediate arrangement not less than 15 days from the date of receipt of this order by him and send the said Boy Child/Girl Child at his/her aforesaid place of residence. Dated this…………………..day of……………………..20 Chairperson/Member Child Welfare Committee Juvenile Justice Board CC to:
-1. The Person in charge, Child Care Institution.
-2. The District Child Protection Unit or non-governmental organization or Childline Ref.: 1. Order of admission of minor……………born on………..Profile No…………… FORM 46 Rule 41(3) and 41 (9)
-INSPECTION BY INSPECTION COMMITTEE (Fill as applicable) Date of visit: ………………………. Time of visit: ………………………… Name of the officials inspecting the Home:
-1. ……………………………..
-2. ……………………………
-3. …………………………… A. General Information: i. Name and address of the Organisation: ii. Registration No. (Under JJ Act, 2015): ………………………. Date of issue: ………………………………………………………………….. Date of expiry:................................................................................. iii. Complete address of the CCI: ……………………………………………...................................................................................................... …………………………………………. iv. Name of the Officer/Person-in-Charge: ………………………………………………………………………… v. Contact No: …………………………. Email Id: ……………………………………………….. ………………………………………........... vi. Type of Home (Please tick  one): Observation Home/ Special Home/ Place of Safety/ Children’s Home/ Open Shelter / Any other (please specify): vii If Aided/supported: by State Government, Name of the Department: viii If run by Government: B. Status of Children:
-(i) Sanction capacity of the Home…………………………. (ii ) Are the children of both sexes below 10 years kept in the same home Yes No If yes, number of such children as on today…………………. ( iii) Are the bathing and sleeping facilities maintained separately for boys and girls in the age group of 5-10 years Yes No
-(iv) Are children segregated in the age group given below? Give number of children in the age group of i. 7-11 years: ii. 12- 18 years: iii. Are there children in the age group of 0-5 years staying there? Yes No If yes, Give numbers: iv. Are there children above 18 years staying there? Yes No If yes, Give numbers: v. No. of new admissions in the current month…………………………… vi. No. of children who have moved out/released……………………………. vii. No. of children referred by CWC/JJB during the month…………………. viii. No. of children produced before CWC/JJB during the month…………….. ix. No. of children as on last day of the previous month ……………………. x. No. of children with special needs, if yes, give details…………………….. xi. Interventions made for their rehabilitation: ……………………………….......... xii. Are the Individual care plans prepared for every child? Yes No C. Infrastructure: • Building: • Rented:……………… Owned……………………………. II (i) 333 • Are CCTV cameras installed at the entrance Yes No • Security Adequate Inadequate • Sufficient space to accommodate the children: Yes No Space available: No. of rooms / dormitories Details Provision of sick room / medical unit Counseling room Recreational / activity room for Children • Is there a TV set available with Cable network Yes No • How often are children allowed to view TV in the evenings or any time • Are children playing games indoors Yes No • What games are available to them age appropriate games or not • Are children playing games outdoors Yes No • Do they have equipments/ accessories to play Yes No • Do children go for picnics/excursions Yes No • Do they have interactions with eminent personalities • Is there a recreation room available to children Yes No Kitchen / Dining Room • Is the cooking area and pantry separate Yes No • Do children get individual thalis, mugs glasses Yes No • Are cooking utensils adequate and clean Yes No • Is there a fridge available for children Yes No • Is there a Oven available for children Yes No • Is there a Gas stove available in kitchen Yes No Yes No • Is there a chimney available safe/away from children or not • What is the arrangement to keep the gas cylinders Yes No • Adequate water supply for washing, cooking Yes No • Adequate drinking water available ( RO) • Is cooking done by machines or by cook Number of toilets & bathrooms for Children Yes No • Flush is working Yes No • Taps in the wash basin are functioning Yes No • Is the floor slippery Yes No • Drains clean Yes No • Drains are clogged Yes No • Fittings for hanging clothes/ towels in place once or more in a day • Cob webs are removed Yes No • Door has a latch Yes No • Door has peep holes Yes No • Frequency of bath a child is allowed Yes No • Water is adequately available Yes No • Adequate numbers of buckets and mugs Yes No • Personal toiletries are provided Yes No • Is washing powder or soap given Yes No • Do children wash their own clothes Yes No • Is there a washer man available Yes No • Is the washing machine functional Yes No Open space for outdoor activities Class rooms space for vocational training Premises • Does the home have a child friendly indoors? Yes No • How often is the sweeping, swabbing done? Twice a day or more • Are the children involved in cleaning exercise during class hours? Yes No • Are the facilities of coolers/ heaters available for children? Yes No • Are the doors and windows maintained properly? Yes No • Are the rooms and dormitories well ventilated? Yes No • Is there an alternate provision for lights and fans when there is no electricity available? Yes No • Are the outdoors clean, pleasant and child friendly? Yes No II (i) 335 Clothing / Bedding/Lockers/ Toiletries provided to the children: • Are the clothes provided as per size and season Yes No • Frequency of changing undergarments Yes No • New clothes are stitched or bought stitched or bought • Are the mattresses given individually Yes No • Are pillows given individually Yes No • Are the mattress and pillows clean Yes No • Do children have separate cupboards Yes No • Are bed sheets and Khes available Yes No • Are blankets available in winters Yes No • Number of sets provided on arrival one/two/three/four • Frequency of providing new clothes Monthly/ Quarterly • Are these sets of same color or different colors? Same/different • Are children provided with individual lockers to keep their personal items Yes No Other articles provided to the children: ……………………………………………….. …………………………………………………………………………………………………………… …………………………………………………………………………………………………………… D. Services provided to the children: • Medical facilities/ Maintenance of Health Cards: ……………………………......... ………………………………………………………………………………………………………. ………………………………………………………………………………………………………. ………………………………………………………………………………………………………. ………………………………………………………………………………………………………. • Nutrition / Special Diet: …………………………………………………………………. ……………………………………………………………………………………………………… ……………………………………………………………………………………………………… ………………………………………………………………………………………………………. • Provision of safe drinking water:.................................................................. • Daily Routine of Children: Time Activities / Schedule Morning Day Time Afternoon Evening Late evening/ Night • Education ( Formal Education / NFE & Life Skill Training Programme): ……………………………………………………………………………………………………… ……………………………………………………………………………………………………… ……………………………………………………………………………………………………… • Computer/ Internet/ Phone • Is the facility of Computer with internet available? Yes No • Is the facility functional? Yes No • Are the children allowed to use the facility? Yes No • Is the telephone for official purposes only Yes No • Are the children allowed to use telephone fixed timing/ as and when required • Is the number of Childline (1098) displayed near the phone Yes No • Counseling/ Guidance services/special educator/physiotherapist, etc. provided: …………………………………………………………………………………………………… ……………………………………………………………………………………………………… ……………………………………………………………………………………………………… • Vocational training:.................................................................................... • Recreational facilities:.................................................................................. • Linkages developed with other agencies/ departments:................................ • Implementation of track the missing child programme:................................. - Entries of children in track the missing child website:.................................. II (i) 337 - User Id and password provided:................................................................... • Other programmes and activities initiated:................................................... E. Staff Details: S.N. Name Designation Date of Attendance at Remarks Joining the time of visit 1 2 3 4 5 6 7 8 9 10 11 12 13 14 F. Children’s Committee / Management Committee • Formation of Children’s Committee: YES NO • Age wise formation of Children’s Committee: • Frequency of Children’s Committee Meeting: • Formation of Management Committee: YES NO • Date of constitution of Management Committee and frequency of meetings held: G. Record Maintenance: Staff attendance register Children attendance register Central admission register Individual case file with individual care plan Communication with CWC/JJB Children’s suggestion book Children’s suggestion box Medical file / medical cards Personal belongings register Management Committee – minutes register Children’s Committee - minutes register Nutrition / Diet File Any other record maintained II (i) 339 Observations/ Remarks: Name of inspection Committee member: Signature: Name of inspection Committee member: Signature: Name of inspection Committee member: Signature: Name of inspection Committee member: Signature: F. No.1-2/2016-CW-II RASHMI SAXENA SAHNI, Jt. Secy.
 

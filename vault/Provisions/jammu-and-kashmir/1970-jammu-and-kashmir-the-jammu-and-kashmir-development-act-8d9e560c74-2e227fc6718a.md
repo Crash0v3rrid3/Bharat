@@ -463,10 +463,6 @@ DEVELOPMENT ACT,
 CHAPTER VIII
 SUPPLEMENTAL AND MISCELLANEOUS PROVISIONS
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 23
 
 23. Powers of entry.–– The Authority may authorise any person to enter into or upon any land or building with or without assistants or workmen for the purpose of––

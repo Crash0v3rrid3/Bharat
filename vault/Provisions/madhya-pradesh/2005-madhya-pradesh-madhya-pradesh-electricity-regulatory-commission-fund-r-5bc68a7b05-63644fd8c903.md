@@ -30,16 +30,25 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 6
 
 6. (cid:9) Budget.—The Commission shall prepare and forward to the Government the Budget for the estimated "Secretary" means SecretarPof Madhya Pradesh receipts and.expenses to be incurred by the Commission. Electricity Regulatory Coin mission; in every financial year as per the provisions of the Madhya Pradesh Electricity Regulatory Commission (3)(cid:9) 'The accounts of the Commission as certified by (Form and time of State Commission's Budget) Comptroller and Auditor General of India or any other Rules, 2005. person appointed by him in this behalf together with the audit report thereon shall be forwarded annually to the
+
+## Provision 7
+
 7. (cid:9) Utilisation of the Fund.-(1) The Commission Government by 30th September of each year by the shall be entitled to utilise the Fund for the payment of Commission to enable the Government to place the audit Salaries, allowances and other remunerations of report before the Le. islature as soon as may be. Chairperson, Members, Secretary, Officers and other employees of the Commission, as provided in clause (a) 10. Closure of the Fund.-(1) The Fund shall of sub-section (2) of Section 103 of the Act. remain opertive so long as the relevant provisions of the Act remain in force. The Commission shall be entitled to utilise the
 (2)(cid:9) At the time of closure of the Fund, when the Fund for meeting the expenses required in connection fund is no longer required, all the unspent balance under with discharge of its functions under Section 86 of the the fund shall be remitted into the Government Treasury. Act and also meeting the expenses on objects and for purposes authorised by Act in accordance with the Budget SCHEDULE for the financial year submitted by the Commission under Details of Expenditure Head as per Rule (2):-Rule 6 above. The details of expenditure heads are given in Schedule appended to these rules:
 1. (cid:9) Salary and Allowances Any expenditure in excess of the approved shall
 1. 1. Pay --arid- -Allowances of-Chairperson be met bithe Commission from its own resources. and Members.
 1. 2 Pay & Allowances, of Officers and After the end of financial year, the Commission Establishments shall submit the duly audited accounts to the Government. .1.3 Pay & Allowances of Staff
 1. 4 Honorarium
+
+## Provision 8
+
 8. - Accounts.-The account6f the Fund shall be
 1. 5(cid:9) Overtime Allowances maintained as per the provisions of the Madhya Pradesh
 1. 6(cid:9) Medical and Elead Care facilities Electricity Regulatory Commission (Form and time of
 1. 7 Bonus State,Commission's Annual Accounts) Rules, 2005. Any Other Establishment Charges (to be specified) (.2) The accounts of the Commission shall be authenticated by the Chairperson, one member dealing Payment t-rt Professional & Other Services. with the finance and the Secretary of the Commission. Travel Expenses
+
+## Provision 9
+
 9. (cid:9) Audit.-(1) The accounts of the Commission
 3. 1(cid:9) Domestic Travels-Chairman, Members & shall be sent to Comptroller and Auditor General of India Other Officers Staff. (CAG) or any other person appointed by him within three months of the closMg of the financial year. Any 3.2(cid:9) Foreign Travels -Chairman, Members & expenditure incurred in connection with such audit shall Other Officers Staff. be payable by the Commission to the Comptroller and Auditor General of India and any other person appointed Other Administrative Expenses by him.
 4. 1(cid:9) Telephone and Fax

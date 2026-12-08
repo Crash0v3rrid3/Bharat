@@ -512,10 +512,6 @@ Provided that if the book of Endowments or the aforesaid register does not conta
 CHAPTER - V
 MATHS AND SPECIFIC ENDOWMENTS ATTACHED THERETO.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 47
 
 47. Definition.—In this chapter, unless the context otherwise requires, ―Mathadhipathi‖ means any person whether known as mohant or by any other name, in whom the administration and management of a math or specific endowment attached to a math are vested.
@@ -1155,6 +1151,10 @@ Provided that the conditions to be satisfied for any such adoption or amalgamati
 (c) the Charitable Endowments Act, 1890;
 (d) the Charitable and Religious Trusts Act, 1920; and
 (e) section 92 and 93 of the Code of Civil Procedure, 1908.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 
 ## Provision 157
 

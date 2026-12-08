@@ -222,7 +222,13 @@ TITRRT I . fftftPra fftry anft aift ttotT ftt war - Rftft? rt^Ptr fftfto fta'ft 
 Provided that if any form has not yet been approved by the Council, offer coming into force of these Rules, then the appropriate firm laid down for the same purpose before coming into force of these Rules shall be the approved form;
 (c) ‘"Returning Officer'1 means the Secretary of the Council appointed under section 16 of the Act, or, in case the post of Secretary is ivacant, any officer of the Institute designated by the Council for the purpose of conduct of elections/.. =
 (2) Words and expressions used but not defined in these Rules and defined in the Act shall have the.same meaning as assigned to. them in the Act. ■
+
+## Provision 3
+
 3. Regional Constituencies;.-. For the purpose of constitution of the Council in pursuance of clause (a) of sub-section (2) of section 9, the regional constituencies shall comprise of such States or Union Territories as listed out in Schedule 1 to these Rules. ': I I ". I
+
+## Provision 4
+
 4. Dates of Elections.- (1) The election to the Council shall be held on a date or dates to be determined by the Council, which shall, in any case, not be less than one month before the expiry of the term of the existing Council:
 Provided that if elections cannot be conducted, in. extraordinary circumstances, within the time period permitted under thishsub-ru'le, the Central Government, on a specific request of the Returning Officer or otherwise, may postpone the. date or dates of election, which in any case . shall not be after the expiry of the term of the existing Council.
 (2) Subject.to provision of sub-rule (1), the Returning Officer shall notify in the Gazette of India at least three months before the date or dates of election 11—lsP^3(i) ________ _ ________ W ~^T W3: W-W____________________.________ 93 so determined under sub-rule (1), the dates fixed for the following stages of election of members to the Council, namely:-
@@ -245,6 +251,9 @@ Provided also that, in the case of members having their professional addresses o
 (4) The inclusion of the name of a member in the list of members eligib e to vote shall not confer ah absolute right to vote at the election which sha I be subject to the other provisions of these Rules, Regulations or the Act.
 (5) An announcement about the availability of the list, as per sub-rule (3), shall be put on the web-site of the Institute, Notice Board of the Council, the Notice Board of the Regional Council concerned, as well as the Notice Board(s) of the branches of Regional Council concerned, wherever these exist.
 (6) If a clerical mistake or omission is detected in the list of members eligible to vote, the Returning Officer may rectify the same at any timi by issue of a suitable corrigendum.
+
+## Provision 7
+
 7. Members eligible to stand for election.- Subject to other provisions of these Rules, a member who is; a fellow on the. first day of April of the finan cial. year in which an election is to take place and whose name continues to be borne on the Register on the last date of scrutiny of nominations under sub-rule (2) of rule 4, shall be eligible to stand for election to the Council from the regional constituency in which he is eligible to vote: « - Provided that no person shall be eligible to stand for election to the Council, if - r > ,,(a):,h.e has.been found guilty of any professional or other miscond uct £$! !- - abdVhis.narne.'is*removed from the register or he has been awafrd ed • penalty of fine as provided in proviso to clause (a) of sub-section (2) of section 9 of the Act;,
 (b) he* is holding a post under the Central or State Government as provided in sub-sectiori (3) of section 9 of the Act;
 (d) he has been auditor of the Institute during the last three year as provided in sub-section (4) of section 9 of the Act;
@@ -254,7 +263,13 @@ Provided also that, in the case of members having their professional addresses o
 (ii) a person drawing salary from the Consolidated Fund of India or the Consolidated Fund, of a State, as the case may be, or.from any body corporate or any organization-where the Central government or the state government own individually or jointly a majority stake, shall be deemed to be a person holding a post under the Central Government or the State Government, as the case may be, for the purpose of attracting disqualification under clause (b) of the proviso above;
 (iii) for a person who has been the auditor of the Institute before coming into force of the Chartered Accountants (Amendment) Act, 2006, the three - year period limitation provided under sub-section (4) of section 9 of the Act shall also include the period between his ceasing to be an auditor and the coming into force of the • Chartered Accountants (Amendment) Act, 2006; ~ (iv) _ the number of term(s) of Office held'by a person as a member of the Council either under clause (a) or under clause (b) or partly under clause (a) and partly under clause (b) of sub-section (2) of section 9 of the Act, prior to coming into force of the.Chartered Accountants (Amendment) Act, 2006, shall not be taken into account for reckoning of the three consecutive terms for the purpose of disqualification under clause (d) of the proviso above;
 (v) the holding of the office of the President of the Institute under sub­ section (1) of section 12 of the Act, prior to coming into force of the Chartered Accountants. (Amendment) - Act, 2006, shall also be tal<en into account for the purpose of attracting disqualification under clause (e) of the proviso above.
+
+## Provision 8
+
 8. Number of members to be elected.- The number of members to be elected from each regional constituency shall be calculated as per the procedure described in Schedule 3.
+
+## Provision 9
+
 9. Nominations.- (1) At least 3 months before the date of election, the Council shall publish in the Gazette of India a notice stating the number of members to be elected from each regional constituency and calling for nominations of candidates for election by the date and time notified vide sub-rule (2) of rule 4.
 (2) The maximum" number of nominations that can be submitted by a candidate shall be 10 only:
 Provided that in the event of receipt of more than 10 nominations, the first 10 nominations determined, on the basis of date and time of receipt, shall be taken into consideration.
@@ -282,12 +297,18 @@ Provided that an acknowledgement of delivery shall be. issued by the Returning O
 (c) The rejection of the nomination of a candidate by reason Of any irregularity in respect of that nomination shall not be a bar to the acceptance of another nomination submitted under rule 9 and is also valid in respect of the same candidate.,
 (d) If a proposer or a seconder incurs a disability by reason of the operation of the provisions of the Act, Rules or Regulations made thereunder subsequent to the date of signing the nomination, it shall not invalidate the nomination..
 (11) In a case where the nomination or, if more nominations than one were filed, all the nominations of a candidate has or have been refused or rejected, the Returning Officer shall give notice of the deci$fon of the Panel together with a brief statement of the reason(s) therefor io the candidate concerned by registered/speed post. !. )
+
+## Provision 13
+
 13. Preparation of lists of valid nominations.- (1) On completion of the scrutiny of the nominations, the Returning Officer shall forthwith piepare a list of valid nominations for each constituency and cause a copy of the list to be sent by registered/speed post to each.candidate from that constituency who had filed his nomination:
 Provided that such list should be sent at least ten days before the last date of withdrawal of nominations'fixed under clause (c) of sub-rule 2 of rule 4.
 (2) The list shall contain full names in alphabetical order and the addresses, as published in the list of voters, of the validly nominated candidates for each constituency:
 Provided that if the names of two' or more candidates are sartne, then person with earlier date of enrollment as a member shall be included in the list before other person or persons haying.the same name but hiving subsequent date of enrollment. 14., Withdrawal of candidature.-_(1) A candidate may withdraw his candidature by giving a notice in his own hand and duly signed by him and have it delivered to the Returning Officer anytime before 6.00 P.M. of the last date notified vide sub-rule (2) of rule 4. t ■ ■
 (2) No candidate who has given a notice of withdrawal of his candidature under sub-rule (1) shall be allowed to cancel or withdraw that notice.
 (3). Within five days of the last date notified vide sub-rule (2) of rule 4, the list of such candidates who have withdrawn their candidature from a regional constituency shall be intimated By the Returning Officer to the other candidates standing for election from the same constituency. ■’(4) A candidate who has withdrawn his candidature in accordance with sub-rule (1) shall be entitled to the refund of fifty percent of the fee paid by him under sub-rules (1) and (2) of rule 10 and the full security deposit under rule 11. '•
+
+## Provision 15
+
 15. Intimation of final list of nominations to candidates and voters.- (1) The Returning Officer shall omit from the list of valid nominations the names of candidates who have withdrawn their candidature and send the final list of nominations for each constituency to all the candidates for that constituency by registered or speed post and to the voters of that constituency by ordinary post. \' '
 (2) The list shall be put on the Notice Board of:the.Institute, Website of the Institute,The Notice Board of the Regional Council concerned as well as the Notice Boards of branches of Regional Council concerned, wherever these exist/ ':
 (3) The list shall also be accompanied, by such particulars of all contesting candidates df that constituency as compiled, prepared and presented in ^nn—^^ (i) ■ WT '{K’lMsI: accordance'with Schedule.5 by the Returning Officer from the particulars to the extent supplied, by the candidates under sub-rule (4) of rule 9:
@@ -297,48 +318,84 @@ Provided he may correct any manifest errors in the particulars j furnished that 
 (2) The Election QxJe of Conduct shall contain instructions and norms to; $ be followed by candidates and their authorized representatives appointed j under these Rules during the entire election process including'at the polling < * booth and counting centre.. i
 (3) The Election Code of Conduct shall come into force from the date of • > issue of notification under sub-rule (2) of rule 4. I ■ - i
 (4) The Election Code is deemed to be a guidelineof the Council under i item (1) of Part II of the Second Schedule of the Act and it is obligatory for i each candidate to comply with the Election Code of Conduct. i i ■ - !
+
+## Provision 17
+
 17. Death of a candidate.- (l)If a candidate dies before the date of election ! but after the date fixed for the withdrawal of candidature under rule 14 and i his nomination is or has been accepted as valid, the election in his I constituency shall be conducted among the remaining candidates and no i fresh proceedings with reference to the election of members in the ■ constituency in which such member was a candidate shall be commenced. j
 (2) The votes cast in favour of any such candidate shall be deemed to 1 have been cast in favour of the candidate, if any, next in order of preference. in the ballot paper.., <r '. j
 (3) If a candidate dies after the date of election but before the ’ • * commencement of the counting, the votes cast in'favour of any such I-candidate shall be deemed to have been cast in favour of the candidate, if * any, next in order of preference in the ballot paper. ■ L
 (4) If the candidate dies after commencement of the counting and before { declaration of result, counting of votes would continue as if the person has > ! not died> and, if as a result of such counting he is found.to be in a position to be declared elected, then the entire ballot papers would be recounted afresh, with the votes cast in favour of the candidate deemed to have been cast in favour of the candidate, if any, next in order of preference in the bai ot paper.
 (5) If a candidate dies after declaration of results in which he las been declared elected, then toe resultant vacancy would be deemed to be a casual vacancy under section 13 of the Act.
+
+## Provision 18
+
 18. Candidates deemed to be elected if their number is equal fc> or less than the number of members to be elected.- (1) Where the number of candidates validly nominated from any constituency is equal to or less than the number of members to be elected from that constituency on to e date of issue of the final list of nominations to the candidates, or where the number of candidates from any constituency becomes equal to or less than the / number of members to be elected from that constituency, by reason of the death before the date of election, such candidates shall be deemed to be elected and the Returning Officer shall declare all such candidates duly elected.
 (2) ' Where the numtjer of such candidates from the constituency is less than the number of members to be elected from that constituency, the Returning Officer shall commence fresh proceedings for the election of the remaining member or members to be elected from that constituency.
+
+## Provision 19
+
 19. Mode of election.- (1) The election shall be held in accordance with -t. the system of proportional representation by means of a single transferable vote.
 (2) Except as otherwise provided, at every election where a poII is taRen, vote shall be given by secret ballot and every voter in any election, shall cast his vote personally’in the booth provided for the purpose, unless a voter is allowed in respect of any election to cast his vote by post as hereinafter provided.
 Explanation: Ffor purpose 'of clarity it is reiterated that a voter desiring to record his vote, shall do so in person and not by proxy.
 (3) Notwithstanding an^hing contained in these Rules or the Regulations, the giving or recording of votes through; voting machines or internet in such manner as may be determined by the Council, and with the approval of the Central Government, may be adopted in such constituency or constituencies as the Returning Officer may, having regard to the circumstances of each case, specify. »\ J \. ■ j'
 Explanation: For the purposes of this sub-rule, the approval of the Central Government should be sought and obtained prior to publication of notification in the Gazette of India required under sub-rule (2) of rule 4.
+
+## Provision 20
+
 20. Admissible number of votes to a voter.- (1) A voter shall have one vote only, and'he shall have as many preferences as there are candidates.;
 (2) The voter in order to cast his vote:- i
 (a) shall place on his ballot paper the number 1 (in Arabic or • ■, Roman numerals or in words) in the square opposite the name of the candidate for whom he desires to vote; and
 (b) may, in addition, place on his ballot paper the number 2, or the numbers 2 and 3 or the numbers 2, 3 and 4 (in Arabic or Roman I numerals or in ’ words) and so on in the squares opposite the; names of other candidates in the order of his preference, upto the maximum number of preferences available to him under sub-rule !
 (1).; . (c) may put x' against whom he has not mentioned any J preference ■. ' ":
+
+## Provision 21
+
 21. Polling booths.- (1) The Returning Officer shall set up such number of polling booths at such places as he deems necessary:
 Provided that no polling booth shall be set up in any place haying less '■ i than 25 members eligible to vote in accordance with rule 5 in the said place i or within a distance of 50 kilometers thereof: ' ' ',
 Provided further that if, in the opinion of the Returning Officer for p. compelling reasons, it becomes necessary to change the address of one or more polling booths, he may do so and inform.by post, or e-mail of the change to all voters who are affected by such a change and to all candidates: pf the constituency in which the polling booth is situated, in addition to publishing the same on the web-site of the Institute.
 (2) In a place having less than 2500 voters, there shall be one polling .. booth for every 500 voters or part thereof, though the allocation of voters. among different polling booths in the same place need not necessarily be in • groups of 500 and the "polling shall be held on one day. ■, * ’ 1
 (3) In a place having more than 2500 voters each polling booth shall be ‘ allotted 1000 voters or part thereof and the polling shall be held on two. i consecutive days.,;
+
+## Provision 22
+
 22. J Polling Officer.- (1) The Returning Officer shall appoint a Polling ’ Officer, preferably a officer serving ■ under the Central or any State j. Government, for each polling booth and may also appoint such other persons ' as he may deem necessary to assist the polling officer: ■ J-• - Provided that no member of the Institute shall be appointed as Polling Officer. > ’ i f l ' V
 (2) The Polling Officer shall, in addition to performing the duties imposed upon him by these Rules, be in general, in charge of all arrangements at the polling booth and may issue orders as to the manner in which persons shall be admitted to the polling bodth and generally for the preservation of peace and order at or in the vicinity of.the polling booth. 1
 (3) Where the Polling Officer appointed by the Returning Officer is unable to conduct the polling on one br moreof the day or days fixed for the polling, he may intimate the same to the Returning Officer or any ottaer officer nominated by the.Returning; Officer for the purpose, who shall appoint another person, subject to proviso of sub-rule (1), as polling of^icar in his place.. •
+
+## Provision 23
+
 23. Appointment of Election Observers.- (l) The Returning Officer shall appoint such number of’election observers, who shall not be members of the Institute, for all or any of the polling booths, and for counting venue or venues/ as may be darned appropriate by him and such observers shall perform such duties as may be decided by the Council..
 (2) The duties of the Election observers so‘decided by the Council be given due publicity among candidates and voters. 1
+
+## Provision 24
+
 24. Secret Chamber.- (1) There! shall bea secret chamber or chambers.in each polling booth.; ‘ i I '
 (2) The chamber shall be s’o arranged that no person may be bble to see how a voter has recorded his vote.
+
+## Provision 25
+
 25. Ballot paper.- (1) The ballot pa per'shall contain, in alphabetical order in English, a list of the candidates validly nominated for a constituency and shall be printed on one side only. ‘ (2) '.Each such, ballot paper shall contain the Institute's emblem printed in such manner, as may be decided by the Returning Officer having regard to the security considerations of the ballot paper.
+
+## Provision 26
+
 26. Presence of the candidates and their authorised representatives at the polling booths.- (1) A candidate for election from a cohstituency shall be entitled to be present at the polling booths in that constituency.
 (2) He may appoint nny twp members as his authorised representatives for each polling booth, only onb of whom shall be entitled to be present at a time on his behalf at tha: particular polling booth.
 (3) No appointment of an authorised representative shall be valid unless ■I f the candidate has issued a letter of authority to such a representative. - The letter of authority shall be produced before the polling officer concerned, and shall include the full name, the membership number and the address of the' authorised representative, as well as the number of polling booth at which he i. is authorised to be present.' - i
 (4) The polling officer shall keep a record of attendance of the candidates, and their authorised representatives, which shall be forwarded to the Returning Officer after the polling is over. - *. r.
 27. Appointment of assistants.^ The polling officer may employ at the polling booth such persons not being members of the Institute as he thinks fit to assist him in identifying the voters or for any other purpose. to
 Provided that' a person so appointed wpuld not be entitled . discharge the duties of polling officer laid out in these Rules and would be there.only to assist the Polling Officer.,
+
+## Provision 28
+
 28. Eligibility to vote by post.- (1) A member whose name is included in J * the list of voters and whose name is not shown under any polling booth shall s be permitted to vote by post.
 (2) A member who is entitled to vote at a polling booth may be permitted at the discretion of the Returning Officer, to vote by post, if by reason of his suffering from any permanent infirmity or, in case of a member in service, a permanent change in address, he is unable to exercise his vote at the polling 1 ’ - booth allotted to him:
 Provided that in such a case he shall send an application in the approved Form for permission to vote by post under this sub-rule together with the medical certificate issued by a medical practitioner, not below the rank of a Surgeon in any Government Hospital, confirming such permanent infirmity, or, as the case may be, proof of permanent change in address duly signed by an authorized personnel of the organization where the member is employed, to the Returning Officer so as to reach him at least 60 days before the date of election and an application not received’ within the time specified shall not be considered. - -
 Explanation: "Member in service" for the purpose of this section means members of the Institute who are employed in an organization not being a firm.,. ’. '
 (3)- A member who is, residing outside India shall notwithstanding ^ anything contained in these Rules be eligible to vote by post provided that his ^^^ov'erseas^address is registered with the Institute and has been.published'in the'list of members eligible to vote.. _. 1
 (4) Any misuse of the concession under this rule or any mis-statement or raise verification in this behalf shall be deemed to have brought disrepute to the Council under item (2) of Part IV of the First Schedule of the Act if, in connection with an election to the Council of the Institute. 29 Procedure of voting at the polling booth.- Voting at a polling booth shall take place as per pi-ocedure laid out in Schedule 6 to these Rulds. 30 Procedure of voting by post.- Voting by po.st shall take place as per procedure laid out in Schedule 7 to these Rules.
+
+## Provision 31
+
 31. Grounds for declaring ballot papers invalid.- A ballot paper shall be invalid:-* <
 (a) if a voter signs his hame or writes any word or figure upon it or makes any mark including a.tick )/cross ( x ), not being a ms rk of'X' put under clause (c) of sub-rule (2) of rule 20, upon It by \ vhich the ballot paper becomes recognisable or by which the vote r can be identified; or JT
 (b) if it is not printed by or under the authority of the Counc or it is different in any manner from the ballot papers printed unde ' rule 25; or i. ' ** ’
@@ -347,14 +404,32 @@ Explanation: "Member in service" for the purpose of this section means members o
 (e) if number 1 (in Arabic dr Roman numerals or in words) and some Other numbers are put opposite the name of the Same candidate; or (fb if it is unmarked or the marks made are void or cannot be unambiguously determined; or
 (9) if it is so damaged or mutilated:that its identity as a genuine ballot paper cannot be established.
 32. Appointment of time and date for the counting of votes - The Returning Officer shall, at least fifteen days before date of polling, appoint for each regional constituency, a date or dates, place and time for each such date for the counting of votes at the headquarters of the Institute dnd shall also give notice of such date or dates, place and time in writing to all the candidates..
+
+## Provision 33
+
 33. Appointment of scrutinisers.- The Returning Officer'rriay appbi it two or more persons who are neither members of the Council nor candidates for election to act as scrutinisers of the voting papers and to assist him 'generally in counting the votes. /■.1 ■
+
+## Provision 34
+
 34. Presence of candidates at the time of counting of votes.- A candidate for election shall be entitled to be present in person.or to appoint a -member as a representative to be present on his behalf at the-time of counting of votes. 35 Counting of votes and declaration of results.-. Counting of votes shall take place as per procedure laid down in Schedule 8. >
+
+## Provision 36
+
 36. Notification of the declaration of results.- The names of all the candidates declared elected shall be notified by the Council in th'e Gazette of India.,
+
+## Provision 37
+
 37. Election not to be invalid due to accidental omission, etc.- No election shall be deemed to be invalid merely by reason of any accidental omission Of the name of a member from the list of members eligible ’to vote or any accidental mistake in not allowing him to vote or the accidental inclusion of name of a person not entitled to vqte in the list of members eligible to vote or allowing him to vote, or any accidental irregularity or informality in the conduct of the election, including accidental omission to send or delay in sending the voting paper to a voter or the accidental non-receipt of, or delay r in receipt of a voting paper, by voter.
+
+## Provision 38
+
 38. Duties of the Returning Officer.- (1) The Returning Officer shall conduct the elections in accordance with these Rules.
 (2) The Returning Officer may delegate any of the duties to be performed by him as Returning Officer to any of the other Officer* or Officers of the Institute, as he may deem fit. 39 Decision of the Returning Officer to be final.- Unless otherwise provided in these Rules, the decision of the Returning Officer of of the officer authorised by him under these Rules shall be final in allmatters pertaining to conduct of election, interpretation of these Rules and the procedure adopted for such matters which are not specifically covered by these Rules.
 Explanation: ■ For the purpose of this rule, the conduct of election shall also include toe process of counting of votes and declaration of results. 40 Vacancy in any seat not to hold up constitution of the Council.- If for any reason any seat 6f seats to a regional constituency or constituencies is not filled up after the election, it would not be deemed to hold up the constitution of the Council under section 9 of the Act ' 41 Election Expenses.- (l) No candidate, whose name has been included in toe final list of nominations under rule 15, shall incur an expenditure above an amount to be fixed by the Council for this purpose. - / — A
 (2) Every such candidate shall file an account of expenses incurred for the election in a format approved by the Council, within fifteen days of -ti notification issuedonder.rule 36.. -QtK (3), A member shall be deemed to have.brought, disrepute to the Council under item (2) of Part IV of the First Schedule of the Act if, in connection with an election to the Council of the Institute, he is found to have contravened I ? the provisions of sub-rule (ljrof sub-rule (2).? rJf ■is
+
+## Provision 42
+
 42. Disciplinary action against member in connection with conduct of ejection.- (1)t a mem ter shall be deemed to have brought disrepute to the Council, under, item. (2) of part IV of/the > First Schedule of the Act if, in Y connection with ah election to the Council of the institute, he is fountl to have contravened the provisions of sub-rule (2) or all or any of the clauses of sub­ • < ru - l e (3 -. ) r o - r t* s u - b-rule (4) cfthis rule., .it, (2)^,OnlyroneE.manifestq or circular shall be issued by a can jidate in relation to the election in the period commencing from the date of issue of final list of nominations to the candidates; //./ * / * Vi,-,*i. - ?jjr. ’ **>t«*Y; -s ,.tJ3) ., A manifesto -or-cirpular issued..sh all,conf o rm lo the following T requirements in the interest of maintaining dignity in the election, namely '* 2? '
 (a) A manifesto or circular shall contain informatiorfregarding the j candidate himself and shall, mot,make any reference,.directlyor indirectly, to any. other candidate/ \ (b^^The information, which a candidate may.furnish in a manifesto A? V ^Yrcular; regarding.'himself, shall not differ Jn any material respect ’ from the information furnished by‘the Institute to^the/voters under rule 9. A candidate may, however, include in such'manifesto or jir> wcircular,,any additional information not contained in the information .......,,,: U, fum.shed undermle?;. I t ■* h ■ fpaH’feslp.or.xircularshall.neither contain any appeal to the 1/ Voters on the/basis oh caste.or.,on communal,/religious, regional or sectional lines'nor any fell claim; ' J '' ■ ' // /^ '(d)/"/‘The /distribution "of emanifesto^or circular* shall' be/estricted only to the memtiers of the constituency concerned/' ' # A certified copy of, such manifesto or circular shall be sent to * the/Returning Officer by'speed/registered post within 15 days of its issue; *,:, q u i. t sWhile a, candidate may repeat, in any form, the man festo or -i: ■ -^circular issued,under,'sub-rule (2) of this rule^without changing its V-"- ■?: JF* I ’.^n n—^g3(i) > contents, however, he shall not issue more'than one'“manifesto or circular. ’ \ v ■' ' \,d<, -L ' ^O-JVf<|X 4 *<■ (4)?A member shall not adopt one or more of-the following practices with A 7 regard to the election to the Council, namely •& Z‘Si:/-i:> ■r t > v;. n c • r
 (i) Bribery,/that is to say, any gift, offer Or promise of any gifts or > ‘ gratification to any person by a candidate or any other: person; with his connivance, with the object directly or indirectly ofT \ ‘.yr
@@ -518,8 +593,4 @@ Provided that every surplus arising on the first counting of votes, shall be dea
 (12) Ir, when there is more than one surplus to distribute, two. or more surpluses are equal, or if at any time it becomes necessary to exclude a candidate and two or more candidates have the same values of votes and are lowest on the poll, regard shall be had to the original votes of each candidate, and the candidate for whom fewest original votes are recorded shall have his surplus first distributed, or shall be first excluded as the case may be. If the values of their, original votes are equal, the Returning Officer shall decide by lot which candidate shall have his surolus distributed or be excluded. 3, Procedure in case of a tie
 (1) wnere arcer counting ot votes, a tie is found to exist between any candidates and the addition of one vote shall entitle any of those candidates to bei declared elected, then the person who has received larger number of first preference votes shall be considered to have received an additional vote and shall be declared to be dulv elected. I ) it it is not possioie to aeciare a candidate elected even after operation of suthdause (1) then lots’shall be drawn between the candidates in a tie and the successful candidate shall be considered to have received an additional vote and shall be declared to be duly elected. 4 Provision for re-counts i Any candidate or, in his absence his authorized, representative may, at any lime during the counting of the votes either before the commencement or after the completion of any transfer of votes (whether surplus or otherwise) request the Returning Officer to re-examine and re-count the papers of all or any candidates (not being papers set aside at any previous transfer as finally dealt with) along with reasons for asking sufch a recount,, and the Returning,.U Officer may re-examine and re-count the same if he finds that the reasons given are sufficient for having a recount: r ' Proviaed that such a recount should oe restricted to only the immediately Devious count 1 • ■.,
 Provided further that, recount shall be done only once at end of any round of
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 9]]
 

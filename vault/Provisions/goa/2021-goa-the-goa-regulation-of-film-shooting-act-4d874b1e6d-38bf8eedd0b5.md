@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “State” means the State of Goa;
 (j) “tourist place” means place of interest where tourists visit, typically for its inherent or an exhibited natural or cultural value, historical significance, natural or built beauty, offering leisure and amusement.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 2]]
-
 ## Provision 3
 
 3. Regulation of film shooting.— (1) Notwithstanding anything contained in any other State law for the time being in force, no person shall undertake a film shooting in the State without obtaining a film shooting permission from the Competent Authority as may be designated by the Government by a notification in the Official Gazette.

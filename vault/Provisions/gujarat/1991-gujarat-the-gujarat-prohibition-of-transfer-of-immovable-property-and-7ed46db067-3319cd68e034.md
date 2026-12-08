@@ -41,10 +41,6 @@ Explanation.—In this section the word "riot" shall have the same meaning as in
 (2) in respect of any transfer of immovable property, such transfer of immovable property shall, with effect from the date of such transfer, be deemed to be valid for the purposes of this Act.
 Explanation.-For the purposes of this section and section 5, the word "transfer" in relation to an immovable property means a transfer by way of sale, gift, exchange, lease or otherwise and includes allowing the possession of such property to be taken or retained in part performance of contract of the nature referred to in section 53A of the Transfer of Property Act, 1882.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
-
 ## Provision 5
 
 5. Prohibition of transfer of immo- vable property in disturbed area.—(1) Notwithstanding anything contained in any other law for the time being in force but subject to provisions of sub-section (3), no immovable property situated in a disturbed area shall, during the period of subsistence of the notification issued under sub-section (1) of section 3 declaring such area to be the disturbed area, be transferred except with the previous sanction of the Collector.
@@ -74,10 +70,6 @@ Explanation.-For the purposes of this section and section 5, the word "transfer"
 Explanation.-For the purposes of this section "financial institution" means—
 (a) a Corporation as defined in clause (b) of section 2 of the Gujarat Public Moneys (Recovery of Dues) Act, 1979.
 (b) A Bank as defined in clause (c) of that section.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1979-gujarat-the-gujarat-public-moneys-recovery-of-dues-act-44a3cc9970-c02e9724c9b4#Provision 2]]
 
 ## Provision 10
 

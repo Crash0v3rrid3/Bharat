@@ -74,6 +74,9 @@ CHAPTER III Preliminary Notification for Land Acquisition and Rehabilitation and
 (i) make necessary entries of share-croppers in the land;
 (j) make necessary entries of crops grown or sown and the area of such crops; and
 (k) any other relevant entries.
+
+## Provision 6
+
 6. Hearing of objections.- (1) The Collector shall issue a notice for inviting objections in FORM III and after hearing all objections and making enquiry as provided under sub-section (2) of section 15 shall submit a report along with his recommendations on the objections to the appropriate Government for decision.
 (2) The report of the Collector shall include the following:-
 (a) assessment as to whether the proposed acquisition serves public purpose;
@@ -261,8 +264,4 @@ FORM VII See rule 11 Award for Rehabilitation and Resettlement Land Acquisition 
 14. Total of amounts
 15. Particulars of abatement of Government Revenue, or of the capitalised value paid, the date from which the abatement takes effect. Apportionment of Serial Name of Aadhaar Amount Bank Remarks the amount of No. claimants No. payable to A/c. compensation. each No. * Area (in hectares)
 16. Date on which possession was taken under section 38(1) and 40(1) of Act of 30/2013. If under section 40(1), the number and date of the order of Government giving authority to do so. Date: Signature * Bank account details to be collected in all cases where Aadhaar number is not available or Aadhaar is not seeded in the bank account of the claimant. F.No. 13011/01/2015- LRD HUKUM SINGH MEENA, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 11]]
 

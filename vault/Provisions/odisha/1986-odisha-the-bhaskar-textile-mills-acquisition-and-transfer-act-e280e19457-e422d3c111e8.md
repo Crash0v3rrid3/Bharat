@@ -39,11 +39,6 @@ CHAPTER II
 ACQUISITION OF RIGHTS OF THE OWNER OF THE TEXTILE
 UNDERTAKING
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 3
 
 3. Acquisition of lights of the owner in respect of the Textile Undertaking.—(1) On the appointed day, the textile undertaking and the right, title and interest of the owner in relation to the said textile undertaking shall stand transferred to and shall vest absolutely in the State Government.

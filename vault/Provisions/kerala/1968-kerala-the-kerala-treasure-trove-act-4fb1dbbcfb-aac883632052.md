@@ -117,7 +117,3 @@ Provided that the person entitled to payment undei this section, if he questions
 22. Refital.—-(l) The Travancore-Coehin Treasure Trove Act, 1951 (X of 1951) is hereby repealed.
 (2) The Indian Treasure Trove Act, 1878 (Central Act 6 of 1878), as in force in the Malabar district referred to in sub—section (2) of section 5 of the States Reorganisation Act, 1956 (Central Act 37 of 1956), shall cease to operate in that district.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
-

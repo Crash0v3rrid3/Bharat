@@ -457,10 +457,6 @@ SUPPLEMENTAL
 
 90. Certain provisions to override Transfer of Property Act, 1882.—Nothing in clause (e) of section 6 of the Transfer of Property Act, 1882 (4 of 1882), shall affect the provisions of sections 17, 52, 53 and 79.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 6]]
-
 ## Provision 91
 
 91. Savings.—The rules of law, including the law merchant, which applied to contracts of marine insurance immediately before the commencement of this Act, save in so far as they are inconsistent with the express provisions of this Act, shall continue to apply to contracts of marine insurance.

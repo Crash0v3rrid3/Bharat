@@ -35,10 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) “teachers of the University” means Professors, Readers, Lecturers and such other persons as may be appointed for imparting instruction or conducting research in the University and are designated as teachers by the Ordinances;
 (o) “University” means the educational institution known as “Jamia Millia Islamia” founded in 1920 during the Khilafat and Non-Co-operation Movements in response to Gandhiji’s call for a boyctt of all Government-sponsored educational institutions which was subsequently registered in 1939 as Jamia Millia Islamia Society, and declared in 1962 as an institution deemed to be a University under section 3 of the University Grants Commission Act, 1956 (3 of 1956), and which is incorporated as a University under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 3
 
 3. The University.—(1) There shall be established a University by the name of the Jamia Millia Islamia.

@@ -24,10 +24,6 @@ Provided that in relation to the State of Jammu and Kashmir*, the reference to t
 Provided further that when the provisions of this Act have been made applicable to any establishment or class of establishments by the issue of a notification under the proviso to sub-section (3), the reference to the accounting year commencing on any day in the year 1964 and every subsequent accounting year or, as the case may be, the reference to the accounting year commencing on any day in the year 1968 and every subsequent accounting year, shall, in relation to such establishment or class of establishments, be construed as a reference to the accounting year specified in such notification and every subsequent accounting year.
 (5) An establishment to which this Act applies *** shall continue to be governed by this Act notwithstanding that the number of person employed therein falls below twenty or, as the case may be, the number specified in the notification issued under the proviso to sub-section (3).
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -84,12 +80,6 @@ Provided that an option once exercised by the employer under paragraph (b) of th
 (vii) any commission payable to the employee.
 Explanation.—Where an employee is given in lieu of the whole or part of the salary or wage payable to him, free food allowance or free food by his employer, such food allowance or the value of such food shall, for the purpose of this clause, be deemed to from part of the salary or wage of such employee;
 (22) words and expressions used but not defined in this Act and defined in the Industrial Disputes Act, 1947 (14 of 1947), shall have the meanings respectively assigned to them in that Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 3
 
@@ -151,10 +141,6 @@ Provided that where an employee has not completed fifteen years of age at the be
 
 12. Calculation of bonus with respect to certain employees.—Where the salary or wage of an employee exceeds seven thousand rupees or the minimum wage for the scheduled employment, as fixed by the appropriate Government, whichever is higher per mensem, the bonus payable to such employee under section 10 or, as the case may be, under section 11, shall be calculated as if his salary or wage were seven thousand rupees or the minimum wage for the scheduled employment, as fixed by the appropriate Government, whichever is higher per mensem.
 Explanation.—For the purposes of this section, the expression “scheduled employment” shall have the same meaning as assigned to it in clause (g) of section 2 of the Minimum Wages Act, 1948 (11 of 1948).
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 2]]
 
 ## Provision 13
 
@@ -235,10 +221,6 @@ Provided that where the said authority is satisfied that the statement and parti
 24. Audited accounts of banking companies not to be questioned.—(1) Where any dispute of the nature specified in section 22 between an employer, being a banking company, and its employees has been referred to the said authority under that section and during the course of proceedings the accounts of the banking company duly audited are produced before it, the said authority shall not permit any trade union or employees to question the correctness of such accounts, but the trade union or the employees may be permitted to obtain from the banking company such information as is necessary for verifying the amount of bonus due under this Act.
 (2) Nothing contained in sub-section (1) shall enable the trade union on the employees to obtain any information which the banking company is not compelled to furnish under the provisions of section 34A of the Banking Regulation Act, 1949 (10 of 1949).
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 34A]]
-
 ## Provision 25
 
 25. Audit of accounts of employers, not being corporations or companies.—(1) Where any dispute of the nature specified in section 22 between an employer, not being a corporation or a company, and his employees has been referred to the said authority under that section and the accounts of such employer audited by any auditor duly qualified to act as auditor of companies under sub-section (1) of section 226 of the Companies Act, 1956 (1 of 1956), are produced before the said authority, the provisions of section 23, shall, so far as may be, apply to the accounts so audited.
@@ -263,10 +245,6 @@ Provided that where the said authority is satisfied that the statement and parti
 (3) Every Inspector shall be deemed to be a public servant within the meaning of the Indian penal Code (45 of 1860).
 (4) Any person required to produce any accounts, book, register or other documents or to give information by an Inspector under sub-section (1) shall be legally bound to do so.
 (5) Nothing contained in this section shall enable an Inspector to require a banking company to furnish or disclose any statement or information or to produce, or give inspection of, any of its books of account or other documents, which a banking company cannot be compelled to furnish, disclose, produce or give inspection of, under the provisions of section 34A of the Banking Regulation Act, 1949 (10 of 1949).
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 34A]]
 
 ## Provision 28
 
@@ -328,11 +306,6 @@ Provided further that such employees shall not be entitled to be paid such bonus
 (iv) any other relevant factor;
 (xi) employees employed by inland water transport establishments operating on routes passing through any other country.
 
-**Citation candidates**
-
-- [[Provisions/central/1989-the-small-industries-development-bank-of-india-act-48c5cce734-4722760227e6#Provision 3]]
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 33
 
 33. Act to apply to certain pending disputes regarding payment of bonus.—Rep. by the Payment of Bonus (Amendment) Act, 1976 (23 of 1976), s. 23 (w.e.f. 25-9-1975).
@@ -388,8 +361,4 @@ COMPUTATION OF GROSS PROFITS Accounting Year ending...... Item Particulars Amoun
 (d) Capital expenditure (other See foot-note (1) than capital expenditure on scientific research which is allowed as a deduction under any law for the time being in force relating to direct taxes) and capital losses (other than losses on sale of capital assets on which depreciation has been allowed for income-tax).
 (e) Any amount certified by the Reserve Bank of India in terms of sub-section (2) of section 34A of the Banking Regulation Act, 1949 (10 of 1949).
 (f) Losses of, or expenditure relating to, any business situated outside India. Total of Item No. 3.... Rs.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 34A]]
 

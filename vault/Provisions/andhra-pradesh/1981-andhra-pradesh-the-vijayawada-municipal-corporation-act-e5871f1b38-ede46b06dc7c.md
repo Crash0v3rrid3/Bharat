@@ -35,6 +35,10 @@ Provided further that the term of office of the Special Officer shall expire on 
 (3) The Special Officer shall exercise the powers, perform the duties and discharge the functions of the Corporation until the elected Councillors come into office, of the Standing Committee until a Standing Committee is appointed by the Corporation and of the Commissioner, until a Commissioner is appointed by the State Government as the case may be, and any such officer may, if the Government so direct, receive remuneration for his services from the municipal fund.
 (4) Until a new Special Officer is appointed by the Government under sub-section (1), the Special Officer of the municipality functioning immediately before the commencement of this Act shall be deemed to be the Special Officer of the Corporation and he shall exercise the same powers and perform the same duties and discharge the same functions as those exercised, performed and discharged by the Special Officer appointed under sub-section (1).
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation-act/state-andhra-pradesh/146927f17cef3a02-f10b09b08385#Provision 72]]
+
 ## Provision 10
 
 10. Power to remove difficulties – (1) If any difficulty arises in giving effect to the provisions of this Act, the Government may, by notification in the Andhra Pradesh Gazette, do anything not inconsistent with such provisions, which appears to them to be expedient or necessary the purpose of removing the difficulty.

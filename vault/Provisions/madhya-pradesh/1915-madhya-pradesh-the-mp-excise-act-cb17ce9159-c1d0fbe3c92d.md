@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (19) “transport” means to move from one place to another within the State.
 3. Omitted
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 2]]
-
 ## Provision 4
 
 4. Power to declare what shall be deemed to be “country liquor” and “foreign liquor”, respectively.— The State Government may by notification, declare what, for the purposes of this Act, or any portion thereof, shall be deemed to be “country liquor” and “foreign liquor”, respectively.
@@ -282,6 +278,10 @@ Provided that the State Government may exempt any class of person or any institu
 (b), clause (c) or clause (e) of sub-section (1),—
 (a) the fee payable for the balance of the period for which such licence would have been current but for such cancellation or suspension, may be recovered from the ex-licensee as excise-revenue;
 (b) the Collector may take the grant under management or resell it at the risk and loss of the ex-licensee, but an‟ profit realised by such management or resale which is not is excess of the amount recovered under clause (a) for such period shall be paid to the ex -licensee.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 
 ## Provision 32
 

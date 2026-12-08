@@ -11,6 +11,37 @@ Original: [[Statutes/central/2016-himachal-pradesh-street-vendors-protection-of-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-(1) These rules may be called the Himachal Pradesh Street Vendors (Protection of Livelihood and Regulation of Street Vending) Rules, 2016.
+(2) They shall come into force from the date of their publication in the Official Gazette.
+2. Definitions.(1)- In these rules, unless the context otherwise requires,-
+(a) “Act” means the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Central Act No 7 of 2014);
+(b) “Commissioner” means an Officer-In-charge of the Municipal Corporation;
+(c) “Executive Officer” means an Officer-In-charge of the Municipal Council;
+(d) “form” means the form appended to these rules;
+(e) “public purpose” includes in the context of the Act,-
+(i) widening of roads, street, lanes;
+(ii) shifting the alignment of roads, street, lanes;
+(iii) construction of flyovers with or without clover leaves and slip down roads;
+(iv) construction of underpasses;
+(v) development of land for the purpose for which it has been reserved or acquired for any public projects;
+(vi) implementation of town planning schemes;
+(vii) laying of water, storm water or sewer lines;
+(viii) construction of intermediate pumping stations for the services;
+(ix) public conveniences;
+(x) any project related with public transport like Bus Rapid Transit System (BRTS), Metro, etc;
+(xi) construction of Economically Weaker Section (EWS) Housing;
+(xii) construction of Parks, Gardens and recreational area;
+(xiii) conservation of any eco system resource in that area; and
+(xiv) any other development work taken by the local authority, the beneficiary of which will be the community at large.
+(f) ‘rule’ means rules made under section 36 of the Act.
+(g) ‘SCHEDULE’ means SCHEDULE appended to these rules;
+(h) “Secretary” means an officer-in-charge of a Nagar Panchayat; and
+(i) section means the section of the Act. ( ) All other word and expressions used in these rules but not defined herein shall have the same meanings respectively as assigned to them in the Act.
+CHAPTER-II
+AGE OF STREET VENDOR
+
 ## Provision 3
 
 3. Minimum age of street vendor. – The minimum age of a street vendor for street vending shall be fourteen years.
@@ -65,10 +96,16 @@ Provided that one of the official members as decided by the chairperson shall ac
 (vi) one representative of the Nationalized Lead Bank of the city or town, as the case may be.
 (2) The Non official members shall be elected or selected as per the procedure laid down in the rule 6.
 (3) The percentage of reservation shall be followed as per the prevalent guidelines of the State Government.
+
+## Provision 5
+
 5. Provisional Town Vending Committee.-(1) Notwithstanding anything contained in rule 4, the local authority/ municipality shall constitute the provisional Town Vending Committee, till such time, as the survey of street vendors is completed and election of the representatives of street vendors is held on the basis of such survey. The local authority shall nominate all the members of the provisional Town Vending Committee of various categories as required under the Act for this purpose.
 (2) The nomination of street vendors to the Provisional Town Vending Committee, under sub-rule (1), shall be based on the document which establishes the status of the person as a street vendor in the city or town for the last more than six months, for which the Provisional Town Vending Committee is to be constituted.
 (3) The duration of the Town Vending Committee constituted under sub-rule
 (1) shall not be more than one year or till such time as the election of the street vendors to the Town Vending Committee could be held on the basis of the survey undertaken, whichever is earlier.
+
+## Provision 6
+
 6. Mode of election or selection of Non-Official members.-(1) The General Board of the local authority shall decide one of the members of the local authority, to be nominated for Town Vending Committee.
 (2) The local authority, by resolution, may decide for the mode of nomination of the members from the Street Vendor Associations, Market and Trade Associations, Non-Government Organization, etc. by any one of the following procedures:-
 (a) where it has been decided to go for a ballot based election for the non-official members of the Town Vending Committee, the institution wise election shall be conducted by the Collector or his representative following the procedure usually adopted for the election of the representatives of the local authority; and
@@ -85,11 +122,23 @@ SCHEDULE appended to these rules.
 (4) The National Lead Bank shall nominate one of its officials as a member for the committee.
 (5) The local authority shall put the aforesaid information and the list of nominated members of Town Vending Committee on its website, within thirty days from the last date for submission of application for the membership of the committee.
 (6) The formation of the Town Vending Committee (both official and non-official members) shall be published by the local authority in the Official Gazette.
+
+## Provision 7
+
 7. Duration of Town Vending Committee.-(1) The term of Town Vending Committee shall be five years from the date of its constitution.
 (2) The process of constituting new Town Vending Committee shall be completed before the expiry of the term of the existing committee.
+
+## Provision 8
+
 8. Removal of member of Town Vending Committee.-If in the opinion of the local authority, any member of the Town Vending Committee persistently makes default in the performance of his duties conferred on him under the Act or the rules made thereunder or exceeds or abuse its power, the Chairperson may, by order, remove such member from Town Vending Committee:
 Provided that such member shall be given a reasonable opportunity of being heard before passing an order of removal.
+
+## Provision 9
+
 9. Method of filling of vacant post.- Where any vacancy occurs in the existing Town Vending Committee due to resignation, death, removal of any member or for any other reason, the same procedure as laid down in rule 6 of these rules shall be followed for filling up such vacancy.
+
+## Provision 10
+
 10. Procedure for meeting of Town Vending Committee.-(1) The Town Vending Committee shall decide in its first meeting, the various procedural aspects relating to conduct of its business.
 (2) The time and venue of the meeting shall be decided by the Chairperson.
 (3) The Member-Secretary shall issue a notice before seven days of a scheduled meeting.
@@ -101,7 +150,13 @@ Provided that such member shall be given a reasonable opportunity of being heard
 (9) The minutes of the meeting shall be uploaded on the website of local body.
 (10) The meeting of the Town Vending Committee shall be held at least once in every two months.
 (11) The first meeting of the newly constituted Town Vending Committee shall be fixed within fifteen days from the date of its constitution.
+
+## Provision 11
+
 11. Disqualification of members.- The leave of absence and the disqualification of member of the Town Vending Committee shall be decided in the following manner, namely:-i. a member, in case of urgency, may remain absent in the meeting with the prior approval of the Chairperson of the committee. ii. when a member, in case of urgency remains absent for three consecutive meetings without permission, the Chairperson shall issue a show cause notice to such member asking him to explain within two weeks, the reason for his absence in the meetings. If such member submits satisfactory explanation or reasons for his absence, he may be allowed to continue as a member; iii. where such member fails to give any satisfactory reason for his absence in the meetings or does not reply to the show cause notice within stipulated time, his membership from the Town Vending Committee shall be terminated and such termination order shall be communicated to the member by the Town Vending Committee; iv. any member convicted in any criminal case shall cease to be a member of the Town Vending Committee from the date of conviction; and v. any member who has lost membership of the Town Vending Committee may prefer appeal to the State Government within one month from the date of receipt of termination order. The State Government after giving opportunity of being heard to both the parties shall decide the appeal and the decision of the Government thereon shall be final.
+
+## Provision 12
+
 12. Status paper and street vending scenario shall be put up by the local authority.-After the procedural details are finalized by the Town Vending Committee, and before it takes up the regular business, the local authority shall circulate a status paper of the street vending scenario in the city or town amongst the members of the committee containing the following details, namely:-
 (i) the areas of street vending in the city or town indicated in the maps,
 (ii) the number of street vendors in the city or town where a survey has already been conducted, otherwise indication can be given about the approximate numbers,
@@ -112,6 +167,9 @@ Provided that such member shall be given a reasonable opportunity of being heard
 (vii) enumeration of the relevant provisions of the Food Safety and Standards Act, 2006, and
 (viii) enumeration of health and hygiene aspect needs to be taken care of by the street vendors.
 Explanation. - Caution should be taken to ensure that the data presented are authentic to the extent possible and up-to-date. This will virtually be from the baseline data to facilitate the committee to take decision. These databases can be presented in the digital form if so desired by the committee.
+
+## Provision 13
+
 13. Functions of Town Vending Committee.-Without prejudice to any other provisions of the Act, a town vending committee shall perform following functions and duties, namely:-
 (i) to conduct surveys for street vending and to take final decision about vending zones alongwith their holding capacity as worked out by the local authority under the scheme;
 Explanation.- For deciding the vending zones, the Town Vending Committee shall have the base materials or data from the local authority. The bye-laws and the planning will identify the vending zones,
@@ -124,19 +182,37 @@ Explanation.- For deciding the vending zones, the Town Vending Committee shall h
 (viii) to provide informations to the State Government for undertaking promotional measures of making available credit, insurance and other welfare schemes of social security for the street vendors,
 (ix) to raise awareness among the people, the role of street vendors in the economy, and
 (x) to perform such other functions as assigned by the local authority or the State Government for effective implementation of the provisions of the Act and rules made thereunder.
+
+## Provision 14
+
 14. Sub-Committee for specific issue.-The Town Vending Committee may decide and form a sub-committee consisting of its members, to examine and come up with the suggestions on any specific issue which may crop up from time to time.
+
+## Provision 15
+
 15. Allowances to non-official members.-The non-official members shall be entitled to such seating fee as may be decided by the local authority with the prior approval of the State Government. In case of non-quorum meeting, fifty percent of the seating fee shall be paid to such members who have attended such non-quorum meetings.
+
+## Provision 16
+
 16. Persons to be associated in the meeting.-The Town Vending Committee may associate any professional who is an expert in the field of informal economy including street vending or spatial planning issues, for taking a view on matters relating to street vending. Such an expert shall have the right to take part in the discussion in the meeting but shall have no right to vote in the meeting. Such person shall be paid such honorarium as may be decided by the Chairperson with the prior approval of the State Government.
+
+## Provision 17
+
 17. Employees of Committee.- (1) The Town Vending Committee shall have its permanent office at such place as may be decided by the local authority.
 (2) The local authority shall provide adequate staff at their cost as requested by the Town Vending Committee but no permanent burden shall be created by the Committee on account of the establishment cost.
 CHAPTER-IV
 DISPUTE REDRESSAL SYSTEM
+
+## Provision 18
+
 18. Constitution of Grievance Redressal Committee.-(1) The State Government shall constitute one or more Grievance Redressal Committees for redressal of grievances or resolution of the disputes of the street vendors.
 (2) The State Government shall decide the area of jurisdiction and the headquarters of the Grievance Redressal Committee.
 (3) (a) The State Government shall appoint a Civil Judge or a Judicial Magistrate as a Chairperson and two other persons as members of the Grievance Redressal Committee.
 (b) Out of two other members of the Grievance Redressal Committee, one shall be a retired Municipal Commissioner of a Municipal Corporation or a retired executive officer of a Municipality or a retired Secretary of Nagar Panchayat, as the case may be, in the region and the second member of the committee shall be a prominent social worker, preferably a person having experience in the field of informal economy including street vending.
 (4) The tenure of the Grievance Redressal Committee shall be three years.
 (5) The Chairperson and the members of the Grievance Redressal Committee shall be paid such remuneration as may be decided by the State Government from time to time.
+
+## Provision 19
+
 19. Form and manner of making application to Grievance Redressal Committee.-(1) Any street vendor who has any grievance or dispute in respect of anything done or any action taken under the provisions of the Act (except section 11 ) or the rules made thereunder may make an application in writing in Form-IV, either himself or through his representative, to the Grievance Redressal Committee.
 (2) Such application shall be filed by the street vendor within a period of thirty days from the date of occurrence of any incident causing the grievance or dispute.
 (3) The Grievance Redressal Committee shall not entertain any application where,-
@@ -144,6 +220,9 @@ DISPUTE REDRESSAL SYSTEM
 (b) the matter is sub-judice in any court of law, tribunal or a judicial or a quasi-judicial authority;
 (c) the matter is beyond the purview of the Act; and
 (d) the applicant has no locus standi to file an application.
+
+## Provision 20
+
 20. Manner of hearing by Grievance Redressal Committee.-(1) On receipt of an application under rule 19, the Grievance Redressal Committee shall hold a preliminary hearing with the applicant to determine as to whether there is a prima facie case and whether the balance of convenience is in favour of applicant. The street vendor may also pray for the interim relief during the pendency of such application.
 (2) The result of the preliminary hearing shall be pronounced at the conclusion of the hearing and shall be recorded in writing and communicated to the applicant. The Grievance Redressal Committee may grant or refuse the interim relief, if any, prayed by the street vendor, with the reasons recorded in writing.
 (3) Where it has been held by the Grievance Redressal Committee that there is a prima facie case, a notice shall be issued to the public authority containing the details of the grievance or dispute.
@@ -154,12 +233,18 @@ DISPUTE REDRESSAL SYSTEM
 (8) The decision of the Grievance Redressal Committee shall be binding on the parties unless it is stayed by the Municipal Committee to which the appeal lies.
 CHAPTER - V
 APPEALS
+
+## Provision 21
+
 21. Appeal against decision or order of Town Vending Committee.-(1) Any person, aggrieved by the decision or order of the Town Vending Committee, with respect to issue of certificate of vending or cancellation or suspension of certificate of vending, may prefer an appeal to the local authority within a period of thirty days from the date of decision of the Town Vending Committee, in the Form V, either himself or through his representative.
 (2) Any appeal filed after the expiry of the stipulated period specified in sub-rule
 (1) shall not be entertained by the local authority:
 Provided that the local authority may condone the delay if it is satisfied that the appellant was prevented by sufficient cause from preferring an appeal within the stipulated period.
 (3) The local authority shall dispose of such appeal within a period of thirty days from the date of filing of the appeal.
 (4) The local authority, after hearing both parties shall pass an order in writing, with reasons for taking such decision.
+
+## Provision 22
+
 22. Appeal against decision or order of Grievance Redressal Committee.-(1) Any person, aggrieved by the decision of the Grievance Redressal Committee may prefer an appeal in writing to the local authority within a period of thirty days from the date of order of the Grievance Redressal Committee in Form VI either himself or through his representative.
 (2) Any appeal filed after the expiry of the stipulated period specified in sub-rule
 (1) shall not be entertained by the local authority:
@@ -168,10 +253,19 @@ Provided that the local authority may condone the delay if it is satisfied that 
 (4) The local authority, after hearing both parties, shall pass an order in writing within a period of thirty days from the date on which hearing of both the parties concluded.
 CHAPTER - VI
 MISCELLANEOUS
+
+## Provision 23
+
 23. Manner of maintaining uptodate record of street vendors.-(1) The paper records of the Town Vending Committee shall be maintained by its secretariat in the place allotted by the local authority and the soft copy should also be maintained suitably. All decisions taken by the Town Vending Committee shall be placed on a designated website.
 (2) The records relating to the allotment of the space to the street vendors shall be kept for ten years. Other records may be preserved for a period of five years unless those are needed for any legal proceedings.
 (3) The street or road plan with the existing site of the street vending shall be a permanent record with the town vending committee.
+
+## Provision 24
+
 24. Manner of publishing summary of scheme.-The summary of the scheme notified by the State Government under section 38 of the Act shall be published by the local authority in two local newspapers and shall also be uploaded on the website of Town Vending Committee. Such publication of scheme by the local authority shall be made within seven days from the date of scheme notified by the State Government.
+
+## Provision 25
+
 25. Furnishing of returns to the State Government.-Every Town Vending Committee shall furnish from time to time, return as required under section 30 alongwith details specified in Form VII, to the State Government.
 SCHEDULE (See rule 6(3)) Manner of election of the members of the Town Vending Committee from amongst the street vendors:-
 1. The local authority shall by a notification express its intention to conduct elections for the members of a Town Vending Committee representing the street vendors of the area under the jurisdiction of the local authority.

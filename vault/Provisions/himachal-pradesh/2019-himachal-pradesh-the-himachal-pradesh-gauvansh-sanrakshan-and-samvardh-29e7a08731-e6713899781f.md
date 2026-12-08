@@ -159,10 +159,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 22. Members, officers and employees of the Aayog to be public servant.—All members, officers and employees of the Aayog shall be deemed, while acting or purporting to act in pursuance of any provision of this Act, to be public servant within the meaning of section 21 of the Indian Penal Code, 1860, (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 23
 
 23. Protection of action taken in good faith.—No suit, prosecution or other legal proceedings shall lie against any member or any officer or other employees of the Aayog or any person acting under the direction either of the Government or of the Aayog, in respect of anything, which is done in good faith or intended to be done in pursuance of this Act or any rule or order made thereunder.

@@ -61,6 +61,20 @@ Provided that the total expenditure incurred on the structural alterations and a
 THE TABLE Serial Number and Life time Depreciation in Name of the article percentage per annum
 (1) (2) (3)
 
+## Provision 11
+
+11. Water charges.-The water charges payable to the Municipal Corporation of Chennai and the pumping charges shall be borne by the State Government.
+
+## Provision 12
+
+12. Electricity consumption charges.-The electricity consumption charges shall be borne by the State Government.
+
+## Provision 13
+
+13. Up-keep of house.-The house shall be provided with one sweeper, one mazdoor and one gardener at the cost of the State 8 Government and appointment to these posts shall be made by the Minister or the Speaker as the case may be, at his own accord:
+Provided that in the case of the house provided to the Deputy Speaker, the Parliamentary Secretary, the Leader of Opposition or the Chief Government Whip, one sweeper and one gardener shall be provided at the cost of the State Government and appointment to these posts shall be made by the Deputy Speaker, the Parliamentary Secretary, the Leader of Opposition or the Chief Government Whip, as the case may be, at his own accord.
+14. The total expenditure per annum towards repair charges including white washing shall not exceed a month’s rent fi xed to the house.
+
 ## Provision 15
 
 15. Inventory of furniture, fi ttings and electrical appliances:—An inventory of furniture, fi ttings and electrical appliances provided at the house of the Minister, the Speaker, the Deputy Speaker, the Parliamentary Secretary, the Leader of Opposition or the Chief Government Whip as the case may be, shall be prepared and verifi ed periodically by the Chief Engineer (Buildings), Public Works Department, in accordance with the instructions issued by the State Government.

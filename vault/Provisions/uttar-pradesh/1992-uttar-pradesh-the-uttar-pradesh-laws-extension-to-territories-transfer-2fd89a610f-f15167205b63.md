@@ -54,12 +54,3 @@ THE SHEDULE See Section 3(1) Short title and Serial section of the Uttar Extent 
 (ii) the land revenue cesses and local rates payable therefor in the previous agricultural year, to be ascertained in the prescribed manner, and
 (iii) fifteen percentum of such amount on account of matters refred to in clause (c)” Section 77 In section 77 (including the marginal Reading thereof) for the words and figures the eighth day of August, 1946, wherever they occur, the words and figures the fifteenth day of September, 1983 shall be substituted. Section Section 103 shall be omitted. 103 Section In section 117, sub-section (1), for clause 117 (V), the following clause shall be substituted namely-“(v) hats, ‘bazars and melas except hats, bazars and melas held on land to which the provision of section 18 apply or cites and areas referred to in section 9”. Section In section 117-A, in sub-section (1), in 117-A clauses (a) and (b) for the words and figures the 7th day of July, 1949, wherever they occur, the words the date of commencement of the Uttar Pradesh Laws (Extension to Territories Transferred from Haryana) Act, 1989 shall be substituted. Section In section 130, for clause (a), the following 130 clause shall be substituted namely-“(a) every person who has become bhumidhar under the provisions of section 18”. 2 The Uttar Pradesh Section In section 4-A, for the words and figures “the Imposition of Ceiling 4-A years 1378 Fasli, 1379 Fasli and 1380 Fasli,” on Land Holdings Act, 1960 wherever they occur, the words “such years as the State Government may notify in this behalf” shall be substituted.
 
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-land-revenue-act-401ad33887-14628fa7c683#Provision 3]]
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 3]]
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 4]]
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 41]]
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 58]]
-- [[Statutes/punjab/1961-punjab-the-punjab-village-common-lands-regulation-act-8bef42e9e4-74cd85012f37]]
-

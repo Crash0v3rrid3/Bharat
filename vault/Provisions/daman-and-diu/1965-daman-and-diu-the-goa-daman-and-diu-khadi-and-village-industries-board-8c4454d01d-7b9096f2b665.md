@@ -40,10 +40,6 @@ CHAPTER II Establishment, incorporation and constitution of the Khadi and Villag
 (5) In the event of any vacancy in the office of a member of the Board by reason of death, resignation or removal, such vacancy shall be filled in by appointment by Government and the member appointed in such vacancy shall hold office for the unexpired term of his predecessor.
 (6) The Chairman, Vice-Chairman, Secretary and other members of the Board shall receive such allowances as may be prescribed and all such allowances shall be paid from the fund of the Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-khadi-and-village-industries-commission-act-8b7f927285-4b9b10485172#Provision 4]]
-
 ## Provision 5
 
 5. Financial Adviser of the Board.—(1) Government shall appoint “in consultationwith the Khadi and Village Industries Commission” a person not being a member to be the Financial Adviser to the Board.

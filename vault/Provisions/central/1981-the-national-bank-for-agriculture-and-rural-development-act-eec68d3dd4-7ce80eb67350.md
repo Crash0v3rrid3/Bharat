@@ -57,11 +57,6 @@ CHAPTER II
 ESTABLISHMENT OF THE NATIONAL BANK FOR AGRICULTURE AND RURAL
 DEVELOPMENT AND CAPITAL THEREOF
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and incorporation of National Bank for Agriculture and Rural Development.—(1) With effect from such date as the Central Government may, by notification in the Official Gazette, appoint, there shall be established for the purposes of this Act, a bank to be known as the National Bank for Agriculture and Rural Development.
@@ -205,11 +200,6 @@ Explanation.—For the purposes of this sub-section, “shareholders of the Corp
 (5) If, immediately before the date appointed under sub-section (1) or sub-section (2), as the case may be, any suit, appeal or other legal proceedings of whatever nature relating to any asset or liability referred to in sub-section (1) or any loan or advance referred to in sub-section (2) is pending, by or against the Reserve Bank, the same shall not abate, be discontinued, or be in any way prejudicially affected by reason of the transfer to the National Bank of such asset or liability under sub-section (1), or as the case may be, such loan or advance becoming under sub-section (2) a loan or advance granted by the National Bank, or of anything contained in this Act, but the suit, appeal or other proceedings may be continued, prosecuted and enforced, by or against the National Bank.
 CHAPTER V
 BORROWINGS BY THE NATIONAL BANK
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 46A]]
-- [[Statutes/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a]]
 
 ## Provision 19
 
@@ -358,10 +348,6 @@ Explanation.—For the purposes of this sub-section, “substantial interest”,
 CHAPTER VII
 OTHER FUNCTIONS OF THE NATIONAL BANK
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 38
 
 38. Other functions of National Bank.—The National Bank—
@@ -389,10 +375,6 @@ OTHER FUNCTIONS OF THE NATIONAL BANK
 (a) any instrument in the form of debt obligations or trust certificate of beneficial interest or any other instrument, by whatsoever name called, issued by the National Bank or the trust created by it to securitise the loans granted by it and not creating, declaring, assigning, limiting or extinguishing any right, title or interest to or in immovable property; or
 (b) any transfer of such instruments referred to in clause (a), shall not require compulsory registration.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-
 ## Provision 39
 
 39. Incidental powers.—The National Bank may also do all such things as may be necessary or incidental to or consequential upon the exercise of its powers, discharge of its functions and the performance of its duties, under this Act, or under any other law for the time being in force.
@@ -408,10 +390,6 @@ OTHER FUNCTIONS OF THE NATIONAL BANK
 Explanation.—For the purposes of this section, the expressions “banking company” and “credit information” shall have the same meanings as in section 45A of the Reserve Bank of India Act, 1934 (2 of 1934).
 CHAPTER VIII
 FUNDS, ACCOUNTS AND AUDIT
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
 
 ## Provision 42
 
@@ -463,10 +441,6 @@ Provided that with a view to facilitating the transition from one period of acco
 (4) The auditors shall make a report to the National Bank upon the annual balance-sheet and accounts examined by them and in every such report, they shall state whether in their opinion the balance-sheet is a full and fair balance-sheet containing all necessary particulars and properly drawn up so as to exhibit a true and fair view of the state of affairs of the National Bank and in case they had called for any explanation or information from the Board or any officer or other employee of the National Bank, whether it has been given and whether it is satisfactory.
 (5) The National Bank shall furnish to the Central Government and the Reserve Bank within four months from the date on which the annual accounts of the National Bank are closed and balanced, a copy of its balance-sheet as on the close of that year together with a copy of the profit and loss account for the year and a copy of the auditors’ report and a report of the working of the National Bank during the relevant year, and the Central Government shall, as soon as may be after they are received by it, cause the same to be laid before each House of Parliament and cause the copies of the said balance-sheet, profit and loss account and auditors' report to be published in the Official Gazette.
 (6) Without prejudice to anything contained in the preceding sub-sections, the Central Government may, at any time, appoint the Comptroller and Auditor General of India to examine and report upon the accounts of the National Bank and any expenditure incurred by him in connection with such examination and report shall be payable by the National Bank to the Comptroller and Auditor General of India.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
 
 ## Provision 49
 

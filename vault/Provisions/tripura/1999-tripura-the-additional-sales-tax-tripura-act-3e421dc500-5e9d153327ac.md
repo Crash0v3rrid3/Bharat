@@ -24,10 +24,6 @@ Provided that where in respect of declared good (goods declared by Section 14 of
 (2) Notwithstanding anything contained in the said Act, no dealer referred to in sub-section (1) shall be entitled to collect the additional tax payable under the said sub-section.
 (3) Any dealer who collects the additional tax payable under sub-section (1) in contravention of the provisions-of sub-section (2) shall be punishable with fine which may extend to two thousand rupees and no Court below the rank of a Judicial Magistrate of the first class shall try any such offence.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 3
 
 3. Penalty for collection of additional tax by dealer.—If any dealer collects any. amount by way of additional tax or purporting to be by way of additional tax, in contravention of the provisions of sub-section (2) of Section 2, the assessing authority concerned may, after, giving such dealer a reasonable opportunity of being heard, by order in writing impose upon him by way of penalty, a sum not exceeding one and a half times of such amount:

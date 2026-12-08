@@ -11,6 +11,82 @@ Original: [[Statutes/andhra-pradesh/2002-andhra-pradesh-the-andhra-pradesh-pawn-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 11
+
+11. Pawn Broker to keep books, give receipts etc.- (1) Every Pawn Broker shall, -
+(a) regularly record and maintain or cause to be recorded and maintained, in a pledge book in the prescribed form, an account showing for each debtor separately,-
+(i) the name and address of the pawner;
+(ii) a full and detailed description of the article or each of the articles taken in pawn;
+(iii) the date of the loan, the amount of the principal of the loan and the rate of interest charged on the loan;
+(iv) the time agreed upon for the redemption of the pawn; and
+(v) the amount of every payment received by the Pawn Broker in respect of the loan, and the date of such payment;
+(b) keep and use in his business, the following documents and books as may be prescribed and enter therein from time to time, as occasion requires, in a fair and legible manner such particulars and in accordance with such directions, as may be prescribed,-
+(i) Pawn - ticket;
+(ii) sale book of pledge;
+(iii) declaration of pawn-ticket lost; and
+(iv) receipt on redemption of pledge;
+(c) give to the pawner or his agent a receipt for every sum paid by him, duly signed and, if necessary, stamped at the time of such payment; and
+(d) on a requisition in writing made by the pawner, furnish to him or to any person mentioned by him, a statement of account signed by himself or his agent, showing the particulars referred to in clause (a) and also the amount which-remains outstanding on account of the principal and of interest, and may charge such sum as the State Government may prescribed as fee therefor.
+(2) All records or entries made in the books, accounts and documents referred to in sub-section (1) shall be either in English or in such language of the locality as may be prescribed; and all such books, accounts and documents and all pledges taken by the Pawn Broker shall be open to inspection by the Licensing Authority or an Inspector appointed under section 16 or any Police Officer not below the rank of Sub-Inspector or by any Revenue Officer not below the rank of a Mandal Revenue Officer.
+(3) Notwithstanding anything contained in the Indian Evidence Act, 1872 (Central Act 1 of 1872), a copy of the account referred to in clause (a) of sub-section (1), certified in such manner as “may be prescribed, shall be admissible in evidence in the same manner and to the same extent as the original account.
+(4) A pawner to whom a statement of account has been furnished under clause (d) of sub-section (1) and who fails to object to the correctness of the account shall not, by such failure alone, be deemed to have admitted the correctness of such account.
+(5) In the pawn-ticket furnished to the pawner under section 8, in the receipt given under clause (c) of sub-section (1) and in the statement of account furnished under clause (d) of that sub-section the figures shall be entered only in Arabic numerals.
+(6) If any Pawn Broker fails to give to the pawner or his agent a receipt under clause (c) or a statement under clause (d) of sub-section
+(1) he shall be liable to a fine not exceeding rupees five thousand.
+12. Redemption of pledge- Every pledge shall be redeemable within two years from the day of pawning, exclusive of that day.
+Explanation:- where the contract between the parties provides a longer period for redemption than two years, the provisions of this section shall be read and construed as if the references to such longer period had been substituted for the references to the period of two years therein.
+13. Sale of pledge and inspection of sale books -
+(1) A pledge may be disposed of by the Pawn Broker by public auction and not otherwise, and the sale shall be conducted in such manner as may be prescribed.
+(2) A Pawn Broker shall not bid for and purchase at a sale by public auction conducted under sub-section (1), a pledge pawned with him.
+(3) Where in a public auction, the pledge has been sold for more than the amount of the loan and interest thereon and charges due at the time of sale, the Pawn Broker shall pay to the Pawner or his agent, the surplus amount within one month from the date of sale after deducting there from the necessary costs and charges of the sale and the Pawner or his agent may inspect the entry relating to the sale either in the Pawn Broker’s book or in such catalogue of the auction, as may be prescribed, at any time within one month from such payment.
+(4) where the surplus amount is not paid to the pawner within one month of the sale under sub-section (3), the same shall be deposited with the licensing authority, within seven days thereafter.
+14. Liability of pawn-broker in case of fire- (1) where a pledge is destroyed or damaged by or in consequence of fire, the Pawn Broker shall nevertheless be liable on application made within the period during which the pledge would have been redeemable, to pay the value of the pledge, after deducting the amount of the principal and interest.
+Explanation:- For the purpose of this sub-section, the value of the pledge shall be its estimated value entered in the pledge book at the time of the pawn together with interest on the amount of the principal and shall in no case be less than the aggregate of the amount of the principal and interest and twenty five percent on the amount of principal.
+(2) A Pawn Broker shall be entitled to insure to the extent of valued so estimated.
+15. Compensation for depreciation of pledge - If a person entitled to redeem a pledge shows to the satisfaction of a Civil Court having jurisdiction to entertain a suit for such redemption that the pledge has become or has been rendered of less value than it was at the time of pawning thereof by or through the default, neglect or willful misbehaviour of the Pawn Broker, the Court may if it thinks fit, award reasonable compensation to the owner of the pledge in respect of the damage, and the amount awarded shall be deducted from the amount payable to the Pawn Broker, or shall be paid by the Pawn Broker (as the case requires) in such manner as the Court directs.
+16. Appointment of inspectors and take their powers- (1) The Government or any authority or officer empowered by them in this behalf may, by notification, appoint one more persons possessing such qualifications as may be prescribed to be the Inspector’s for the purpose of this Act and specify in such notification the local limits of their jurisdiction.
+(2) Every Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
+17. Powers to order production of accounts and powers of entry and inspection- (1) Any Licensing Authority or appellate authority, may, for the purposes of this Act, by notice require any Pawn Broker,-
+(a) to produce or cause to be produce before him any accounts, registers, records or other documents; or
+(b) to furnish or cause to be furnished any other information relating to his business within such time as may be specified in such notice and such Pawn Broker shall comply with such requisition.
+(2) Any Inspector or Licensing Authority may, at any reasonable time, with or without the assistance of police officers or other officers enter any place of business or office of the Pawn Broker and inspect any cash, accounts, registers, records, safes, vaults or other documents in such premises.
+(3) If any officer referred to in this section, has reason to believe, that the Pawn Broker has violated any of the provisions of this Act or the rules made there under, he may, for reasons to be recorded in writing, enter and search the place of business of the Pawn Broker or any other place which includes any godown, building, vessels, vehicle, box or receptacle, where the Pawn Broker keeps or is reasonably believed to be keeping any accounts, registers, other records, documents or pledges relating to his business;
+Provided that no residential building or premises shall be entered or searched unless such officer is specifically authorised in writing by an officer not below the rank of Mandal Revenue Officer.
+(4) All searches under this section shall, so far as may be, made in accordance with the provisions of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
+(5) The Officer making the inspection or search may seize such accounts, registers, records or other documents as he considers necessary and on such seizure shall grant the Pawn Broker a receipt of the things so seized.
+(6) The accounts, registers, records or other documents seized under sub-section (5) shall not be retained by the officer seizing them, beyond a period of thirty days from the date of the seizure except with the permission of the next higher authority, unless they are required for any prosecution under this Act.
+(7) The power conferred by sub-sections (3) and (5) shall include,-
+(a) the power to break open any box or receptacle, safe, vault or door of any premises in which any accounts, registers, records or pledges of the Pawn Broker are kept or reasonably suspected to be kept:
+Provided that the power to break open the door shall be exercised only after the owner or any other person in occupation of the premises fails or refuses to open the same on being called upon to do so.
+(b) the power to seal any box, receptacle, room or building where any accounts, registers or other documents are kept or reasonably believed to be kept and if the owner or any other person in occupation leaves the premises or refuses to open the box, receptacle, room or building or is not available, then to break open such box, receptable, room or building on authorisation in writing by the officer referred to in subsection
+(3) of this section:
+(c) the power to search any person who has got out of or is about to get into or is in any place referred to in subsection (2) of this section, if the officer has reason to suspect that such person has secreted about his person, any accounts, registers, records or other documents.
+18. Power to summon witnesses and cause production of documents - (l)The licensing authority or the appellate authority shall for the purposes of this Act, have all the powers conferred on a Civil Court by the Code of Civil procedure, 1908, (Central Act 5 of 1908) in respect of the following matters, namely:-
+(a) summoning and enforcing the attendance of any person and examining him on oath or affirmation;
+(b) compelling the production of any documents;
+(c) impounding of any documents, accounts or other records produced for reasons to be recorded in writing; and
+(d) any other matter as may be prescribed;
+(2) The Officer who impounds the documents, accounts or registers of the Pawn Broker shall grant a receipt of the things so impounded to the person concerned.
+19. Assistance of police officers- Any Officer authorised to inspect or search under section 17 may seek the assistance of the officer incharge of the Police Station having jurisdiction over the area to be inspected or searched and thereupon, such officer of the police station shall render all assistance necessary to the officer for the conduct of such inspection or search.
+
+## Provision 20
+
+20. Power to cancel licence, etc. - (1) The licensing Authority may, at any time, during the term of any licence, cancel it by an order in writing,-
+(a) if the licensee carries on the business in contravention of any of the provisions of this Act or the rules made thereunder or of the conditions of the licence;
+(b) if, it is brought to the notice of the authority after the grant of the licence, that for any reason the licensing authority could have refused to grant the licence to the Pawn Broker under sub-section (3) of section 4; or
+(c) if the licensee is convicted for an offence under section 11 or section 24; or
+(d) if the licensee maintains false accounts.
+(2) Before cancelling a licence under sub-section (1), the Licensing Authority shall give the licensee a notice in writing stating the grounds on which it is proposed to take action and requiring him to show cause against the proposed action within such time as may be specified in the notice.
+(3) Every order of the Licensing Authority under this section shall be communicated to the licensee in such manner as may be prescribed.
+21. Publication of order of cancellation- Every order of cancellation of a licence under this Act, shall be notified in the district gazette and also affixed on the notice board of the office of the licensing authority.
+22. No refund of licence fee- A person whose licence is cancelled under section 20 shall not be entitled to the refund of any fee paid in respect of such licence or for any compensation for such cancellation.
+23. Appeals- (1) Any person, aggrieved by an order of the Licensing Authority under sub-section (3) of section 4 or sub-section (1) of section 20, may within thirty days from the date of communication of such order, appeal in such manner as may be prescribed to the appellate authority having jurisdiction over the area.
+(2) The appellate authority may admit an appeal preferred after the period of thirty days aforesaid, if it is satisfied that the appellant had sufficient cause for not preferring an appeal within the said period.
+(3) The appellate authority may, after giving the appellant an opportunity of being heard, pass such orders on the appeal as it may deem fit.
+(4) Every order passed by the appellate authority shall be communicated to the appellant and to the Licensing Authority in such manner as may be prescribed.
+24. Pawn broker advancing smaller amount or receiving higher interest than that specified in the accounts to be punishable-(1) Any Pawn Broker, who actually advances an amount less than that shown in pawn-ticket or in his accounts or registers or who takes or receives interest or any other charge at a rate higher than that shown in the pawn-ticket or in his accounts or registers or allowed under this Act, shall be punished with imprisonment for a term which shall not be less than one year but which may extend to three years and with fine which may extend to rupees fifty thousand.
+(2) If a Pawn Broker is convicted of offence under subsection (1) after having been previously convicted of such offence, the Court convicting him may order his licence as a Pawn Broker to be cancelled.
+
 ## Provision 25
 
 25. Certain other acts of pawn brokers to be punishable- A Pawn Broker who,—
@@ -29,6 +105,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) A list of properties believed to have been stolen may be delivered by the police to any Pawn Broker licensed under this Act and thereupon it shall be the duty of such Pawn Broker,-
 (a) if any article answering the description of any of the properties set forth in any such list is offered to him in pawn, for sale or otherwise, to proceed in accordance with the provisions of sub-section (1); and
 (b) if any such article is already in his possession, forthwith to communicate to the nearest police station the fact of the case (including full particulars as to the name and address of the person concerned in the delivery of the article to the Pawn Broker) and also, if so required by the police, to deliver the article to them.
+
+## Provision 28
+
 28. General penalty for contravention of Act etc.-(1) whoever contravens any of the provisions of this Act or of any rule made or of any term and conditions of a licence granted thereunder shall, if no other penalty is elsowhere provided in this Act for such contravention, be punished with imprisonment for a term which shall not be less than one year but which max extend to three years and with fine which may extend to rupees fifty thousand.
 (2) Any Court convicting a Pawn Broker of a contravention of the provisions of clause (c) or clause (d) of sub-section (1) of section 11, may direct him to furnish a receipt or statement of account in accordance with the provisions of that clause, and if the Pawn Broker fails to comply with the direction, the Court may order his licence as a Pawn Broker to be cancelled.
 29. Penalty for carrying on business without licence or in violation of the conditions of the licence - Whoever carries on the business of Pawn Broking without a licence or in violation of the conditions of the licence or otherwise than in conformity with the term and conditions of the licence shall be punished With imprisonment for a term which shall not be less than one year but which may extend to three years and with fine which may extend to rupees fifty thousand.

@@ -208,7 +208,3 @@ SCHEDULE
 (3) An offence under section 3 of the Public Gambling Act, 1867 (3 of 1867).
 (4) Any offence under Essential Commodities Act, 1955 (10 of 1955) and orders issued thereunder. )”.
 
-**Citation candidates**
-
-- [[Provisions/central/1867-the-public-gambling-act-7ecd66e5df-91820a0ab1dc#Provision 3]]
-

@@ -41,9 +41,7 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 10]]
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 8]]
-- [[Statutes/dadra-and-nagar-haveli-and-daman-and-diu/1954-dadra-and-nagar-haveli-and-daman-and-diu-the-bombay-animal-preservatio-6207a9d737-168d639ac9ad]]
+- [[Provisions/additional/legislation-act/state-gujarat/c5ceb18ca40e08e5-8e9de54a0602#Provision 4]]
 
 ## Provision 3
 

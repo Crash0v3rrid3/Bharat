@@ -255,10 +255,6 @@ Provided that, no appeal shall lie from such order, except on the ground that th
 
 32. Power of District Judge to refer for disposal certain appeals to Assistant Judge or Civil Judge empowered to hear appeals.— A District Judge may refer for disposal any appeal filed under the last preceding section to an Assistant Judge or a Civil Judge invested with power to hear appeals under section 27 of the Bombay Civil Courts Act, 1869 (XIV of 1869).
 
-**Citation candidates**
-
-- [[Provisions/central/1869-the-bombay-civil-courts-act-4e316890dc-835e1606b275#Provision 27]]
-
 ## Provision 33
 
 33. Court-fees.— (1) Notwithstanding anything contained in the Bombay court-fees Act, 1959 (Bom. XXXVI of 1959), the court-fee payable in respect of proceedings under this Act shall be at the following rates:—
@@ -315,10 +311,6 @@ INSOLVENCY PROCEEDINGS
 
 43. Procedure in insolvency proceedings.— The order of adjudication made under sub-section
 (1) or (2) of section 42 shall have the force of an order made by a competent court in the exercise of its powers under section 27 of the Provincial Insolvency Act, 1920 (V of 1920).
-
-**Citation candidates**
-
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 27]]
 
 ## Provision 44
 

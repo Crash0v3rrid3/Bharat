@@ -144,10 +144,6 @@ Provided further that if the authority concerned is of the opinion that such act
 
 14. Privileges and immunities of President and academic staff.—The University, the President and the members of the academic staff and, where applicable, their dependents or members of the family, shall enjoy such privileges and immunities as the Central Government may notify under section 3 of the United Nations (Privileges and Immunities) Act, 1947 (46 of 1947).
 
-**Citation candidates**
-
-- [[Provisions/central/1947-the-united-nations-privileges-and-immunities-act-57fafb2ea3-9af52c6b53a6#Provision 3]]
-
 ## Provision 15
 
 15. Authorities of University.—The following shall be the authorities of the University—

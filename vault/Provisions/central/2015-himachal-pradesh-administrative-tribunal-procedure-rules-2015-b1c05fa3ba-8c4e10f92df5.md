@@ -11,6 +11,11 @@ Original: [[Statutes/central/2015-himachal-pradesh-administrative-tribunal-proce
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Himachal Pradesh Administrative Tribunal (Procedure) Rules, 2015.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definition.- In these rules, –
@@ -25,6 +30,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “transferred application” means the suit or other proceeding which has been transferred to the Tribunal under sub-section (1) or sub-section (2) of section 29;
 (j) “Tribunal” means the Himachal Pradesh Administrative Tribunal established under sub-section (2) of section 4 of the Act;
 (k) words and expression used and not defined in these rules, but defined in the Act shall have the same meanings respectively assigned to them in the Act.
+
+## Provision 3
+
 3. Language of the Tribunal.- (1) The language of the Tribunal shall be English:
 Provided that the parties to a proceeding before the Tribunal may file documents drawn up in Hindi, if they so desire:
 Provided further that the Bench may -
@@ -32,6 +40,9 @@ Provided further that the Bench may -
 (b) direct English translation of any pleading or document to be filed;
 (c) make final orders either in Hindi or in English.
 (2) Notwithstanding anything contained in sub-rule (1), where a final order is made in Hindi, authenticated English translation thereof shall simultaneously be prepared and kept on record and provided to the parties free of cost.
+
+## Provision 4
+
 4. Procedure of filing applications.- (1) An application to the Tribunal shall be presented in Form I, by the applicant in person or by an agent or by a duly authorised legal practitioner to the Registrar or any other officer authorised by the Registrar to receive the same or be sent by registered post with acknowledgement duly addressed to the Registrar of the Bench concerned.
 (2) The application under sub-rule (1) shall be presented in triplicate in the following two compilations –
 (i) Compilation No. 1. – application along with the impugned order, if any;
@@ -44,6 +55,9 @@ Provided that where the number of respondents is more than five, the Registrar m
 (b) an association representing the persons desirous of joining in a single application:
 Provided, that the application shall disclose the class or grade or categories or persons on whose behalf it has been filed:
 Provided further that at least one affected person joins the application.
+
+## Provision 5
+
 5. Presentation and scrutiny of application.- (1) The Registrar or the officer authorised by him under sub-rule (1) of rule 4 shall endorse on every application the date on which it is presented or deemed to have been presented under that rule and shall sign the endorsement.
 (2) If, on scrutiny, the application is found to be in order, it shall be duly registered and given a serial number.
 (3) If the application, on scrutiny, is found to be defective and the defect noticed is formal in nature, the Registrar may allow the applicant to satisfy the same in his presence, and if the said defect is not formal in nature, the Registrar may allow the applicant a period of the thirty days to rectify the defect.
@@ -57,14 +71,12 @@ Provided further that at least one affected person joins the application.
 (ii) the cause of action, wholly or in part, has arisen:
 Provided that with the leave of the Chairman the application may be filed with the Registrar of the Principal Bench and subject to the orders under section 25, such application shall be heard and disposed of by the bench which has jurisdiction over the matter.
 (2) Notwithstanding anything contained in sub-rule (1) persons who have ceased to be in service by reason of retirement, dismissal or termination of service may at his option file application with the Registrar of the Bench within whose jurisdiction such person is ordinarily residing at the time of filling of the application.
+
+## Provision 7
+
 7. Application fee.- Every application filed with the Registrar shall be accompanied by a fee of fifty rupees to be remitted in the form of crossed demand draft drawn on a nationalised bank in favour of the Registrar of the concerned Bench and payable at the main Branch or the Bank at the station where the seat of the said Bench is situated or remitted through a crossed Indian Postal Order drawn in favour of the Registrar of the concerned Bench and payable at the Post Office of the station where the Tribunal is situated:
 Provided that where the Tribunal permits a single application to be filed, either by more than one person or by an association, the fee payable shall be fifty rupees:
 Provided further that where the Tribunal is satisfied that an applicant is unable to pay the prescribed fee on ground of indigence, it may exempt such an applicant from the payment of fee.
-8. Contents of application.- (1) Every application filed under these rules shall set forth concisely under distinct heads, the grounds for the application and the grounds shall be numbered consecutively.
-(2) Every application including any miscellaneous application shall be typed in double space on one side on thick paper of good quality.
-(3) It shall not be necessary to present a separate application to seek an interim order or direction, if in original application the same is prayed for.
-(4) An applicant may, subsequent to the filing of an application under these rules, apply for an interim order or direction, and the application shall be in Form III.
-(5) Where the applicant seeks condonation of delay, he shall file a separate application supported by an affidavit.
 
 ## Provision 9
 
@@ -101,6 +113,9 @@ Provided that no application shall be heard unless -
 (i) notice of the application has been served on the Central Government or the State Government, if such Government is a respondent;
 (ii) notice of the application has been served on the authority which passed the order against which the application has been filed; and
 (iii) the Tribunal is satisfied that the interests of the respondents on whom notice of the application has not been served are adequately and sufficiently represented by the respondents on whom notice of the application has been served.
+
+## Provision 12
+
 12. Filling of reply and other documents by the respondents. - (1) Each respondents intending to contest the application, shall file in triplicate the reply to the application and the document relied upon, in paper book from with the registry, within one month of the service of notice of the application on him.
 (2) In the reply filed under sub-rule (1), the respondent shall specifically admit, deny or explain the facts stated by the applicant in his application and may also state such additional facts as may be found necessary for the just decision of the case.
 (3) The repy shall be signed and verified as a written statement by the respondent or any other person duly authorised by him in writing in the same manner as provided for in order VI, rule 15 of the code of Civil Procedure, 1908 (5 of 1908).
@@ -117,6 +132,9 @@ Provided that no application shall be heard unless -
 
 14. Sitting of Tribunal. – The Tribunal shall ordinarily hold its sittings at Shimla:
 Provided that, if at any time, the Chairman of the Tribunal is satisfied that circumstances exist which render it necessary to have sittings of the Tribunal at any place other than Shimla, he may direct to hold the sittings at any other appropriate place in Himachal Pradesh.
+
+## Provision 15
+
 15. Calendar of cases. - (1) Each Bench shall draw up a calendar for the hearing of transferred cases and, as far as possible, hear and decide the cases according to the calendar.
 (2) Every application shall be heard and decided as far as possible, within six months from the date of its registration.
 (3) The Tribunal shall have the power to decline an adjournment and also to limit the time for oral arguments.
@@ -243,37 +261,4 @@ IN THE HIMACHAL PRADESH ADMINISTRATIVE TRIBUNAL Title of the Case: -------------
 5. Grounds for relief with legal provisions:
 6. Details of the remedies exhausted: The applicant declares that he has availed of all the remedies available to him under the relevant service rules, etc. (Give here chronologically the details of representations made and the outcome to such representations with reference to the number of Annexure to be given in support thereof).
 7. Matters not previously filed or pending with any other court: The applicant further declares that he had not previously filed any application, writ petition or suit regarding the matter in respect of which this application has been made, before any court or any other authority or any other Bench of the Tribunal nor any such application, writ petition or suit is pending before any of them. In case the applicants had previously filed any such application, writ petition or suit, the stage at which it is pending, and if decided, the list of the decisions should be given with reference to the number of Annexure to be given in support thereof.
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 19]]
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 21]]
-
-## Provision 8
-
-8. Relief(s) sought: In view of the facts mentioned in para 6 above the applicant prays for the following relief(s).— (Specify below the relief(s) sought explaining the grounds for such relief(s) and the legal provisions, if any, relied upon).
-9. Interim order, if any prayed for: Pending final decision on the application, the applicant seeks the following interim relief: (Give here the nature of the interim relief prayed for).
-10. In the event of application being sent registered post, it may be stated whether the applicant desires to have oral hearing at the admission stage and if so, he shall attach a self addressed post card or acknowledgement card, at which intimation regarding the date of hearing could be sent to him.
-11. Particulars of Banks Draft/Postal Order filed in respect of the application fee.
-12. List of enclosures: 1. 2. 3. 4.
-VERIFICATION I ……………………………..(Name of the applicant) S/o, W/o, D/o ………………, age ………… working as …………………..in the office of …………………….., resident of ……………………………, do hereby verify that the contents of paras ………….. to ………….are true to my personal knowledge and paras…………… to …………. believed to be true on legal advice and that I have not suppressed any material fact. Date: …………… Place: ………….. Signature of the applicant
-FORM II RULE 4 (4)
-IN THE HIMACHAL PRADESH ADMINISTRATIVE TRIBUNAL ------------------------------Bench
-RECEIPT SLIP Receipt of the application filed in the Central Administrative Tribunal………… Bench by Shri/Kum/Smt…………………………………… in the Ministry/Department/Office of …………………………………………… residing at …………………………………………….is hereby acknowledged. For Registrar Dated: Himachal Pradesh Administrative Tribunal Seal: ………………Bench
-FORM III RULE 8(3)
-IN THE HIMACHAL PRADESH ADMINISTRATIVE TRIBUNAL ………………………….BENCH Misc. Application No. ……………….. of ……….. In Original/Transferred Application No. ……………. of ………….. XXX …………………………………………….. Applicant/Petitioner Versus YYY………………………………………………. Respondent/Applicant Brief facts leading to the application. Relief or Payer: Verification: I ……………………………..(Name of the applicant) S/o, W/o, D/o ………………, age ………… working as …………………..in the office of …………………….., resident of ……………………………, do hereby verify that the contents of para ………….. to ………….are true on legal advice and that I have not suppressed, any material fact. Date: …………… Signature of the applicant Place: ………….. Signature of the Advocate /Agent
-FORM IV rule 2 (2)
-APPLICATION FOR THE REGISTRATION OF A CLERK
-IN THE HIMACHAL PRADESH ADMINISTRATIVE TRIBUNAL ………………………….BENCH
-1. Name of legal practitioner on whose behalf the clerk is to be registered.
-2. Particulars of the clerk to be registered
-(i) Full name: Passport Size Photograph to be (in capital) pasted here.
-(ii) Father’s name:
-(iii) Age and date of Birth:
-(iv) Place of birth:
-(v) Nationality:
-(vi) Educational qualification:
-(vii) Particulars of previous employment, if any: I,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, (Clerk above-named) do hereby affirm that the particulars relating to me given above are true. Signature of Clerk
-3. Whether the legal practitioner has another clerk already registered under him and whether the clerk sought to be registered is in lieu of or in addition to the clerk already registered.
-4. Whether the clerk sought to be registered is hereby registered as a clerk of any other legal practitioner and if so, the name of such practitioner. I, …………………………….(legal practitioner) certify that the particulars given above are true to the best of my information and belief and that I am not aware of any fact which would render unsuitable the registration of the said ……………. (name) as a clerk. Further, I enclose, Postal Order for Rs.10/- being the costs of Identity Card along with 2 passport size photographs of the applicant duly attested by me. Signature of the Legal Practitioner Dated: ………………… To The Registrar Himachal Pradesh Administrative Tribunal ………………………….Bench
 

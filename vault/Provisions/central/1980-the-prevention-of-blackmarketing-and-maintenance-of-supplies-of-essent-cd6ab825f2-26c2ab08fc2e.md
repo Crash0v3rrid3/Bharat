@@ -102,10 +102,6 @@ Provided that nothing contained in this section shall affect the power of the ap
 (b) notwithstanding that the order has been made by an officer of the Central Government or by a State Government, by the Central Government.
 (2) The revocation or expiry of a detention order shall not bar the making of a fresh detention order under section 3 against the same person in any case where fresh facts have arisen after the date of revocation or expiry on which the Central Government or a State Government or an officer, as the case may be, is satisfied that such an order should be made.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 21]]
-
 ## Provision 15
 
 15. Temporary release of persons detained.—(1) The appropriate Government may, at any time, direct that any person detained in pursuance of a detention order may be released for any specified period either without conditions or upon such conditions specified in the direction as that person accepts, and may, at any time, cancel his release.

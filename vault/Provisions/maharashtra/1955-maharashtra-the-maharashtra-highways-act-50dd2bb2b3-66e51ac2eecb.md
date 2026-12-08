@@ -61,10 +61,6 @@ Provided that the State Government may, by notification issued in like manner ex
 CHAPTER II
 DECLARATION OF HIGHWAYS, HIGHWAY AUTHORITIES AND THEIR POWERS AND FUNCTIONS
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
-
 ## Provision 3
 
 3. Declaration of roads, ways or lands as highways.— The State Government may, by notification in the Official Gazette, declare any road, way or land to be a highway and classify it as—
@@ -203,10 +199,6 @@ Explanation.— For the purposes of this sub-section,—
 (2) Every objection under sub-section (1) shall be made to the Land Acquisition Officer in writing and shall set out the grounds thereof and the Land Acquisition Officer shall give the objector an opportunity of being heard, either in person or, by a legal practitioner, and may, after hearing all such objections and after making such further enquiry, if any, as the Land Acquisition Officer thinks necessary by order, either allow or disallow the objections.
 Explanation.— For the purposes of this sub-section, “legal practitioner” has the same meaning as in clause (i) of sub-section (1) of section 2 of the Advocates Act, 1961(25 of 1961).
 (3) Any order made by the Land Acquisition Officer under sub-section (2) shall be final.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 18
 

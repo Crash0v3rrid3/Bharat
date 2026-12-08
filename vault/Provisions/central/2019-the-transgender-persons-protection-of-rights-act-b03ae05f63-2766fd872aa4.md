@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 PROHIBITION AGAINST DISCRIMINATION
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Prohibition against discrimination.—No person or establishment shall discriminate against a transgender person on any of the following grounds, namely:—

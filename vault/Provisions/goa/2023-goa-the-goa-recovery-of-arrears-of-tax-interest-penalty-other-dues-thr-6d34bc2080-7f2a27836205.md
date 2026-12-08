@@ -59,10 +59,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that, the Commissioner may by an order assign or re-assign any application made under sub-section (1) of section 5 from one Designated Authority to other Designated Authority irrespective of his jurisdiction, for administrative convenience.
 (2) The Commissioner may, by order published in the Official Gazette and subject to such conditions and limitations as may be specified in this behalf by him, delegate his powers to any officer subordinate to him.
 
-**Citation candidates**
-
-- [[Provisions/goa/2005-goa-the-goa-value-added-tax-act-68b1fc47b5-5c422d598a41#Provision 13]]
-
 ## Provision 4
 
 4. Eligibility for settlement. — Subject to the other provisions of this Act, an applicant shall be eligible to make an application under section 5 for settlement of his arrears of assessed tax, penalty and/or interest in respect of the specified period:
@@ -70,10 +66,6 @@ Provided that, no such application for settlement shall be entertained by the De
 Provided further that cases which have been assessed or reassessed under section 31 or section 31A of the Goa Value Added Tax Act, 2005 (Goa Act 9 of 2005) pursuant to action under section 73 of the Goa Value Added Tax Act, 2005 (Goa Act 9 of 2005), shall not be eligible for adjustment of arrears amount as specified in clause (a) of section 8 and settlement rates specified under clause (b) and (c) of section 8:
 Provided further that any case which is disputed and pending in appeal shall be considered to be eligible for settlement under the category of disputed cases only if such appeal is filed within the prescribed limitation period or extended limitation period and is accompanied by the pre-deposit as per the provisions of the relevant Act and rules made thereunder, otherwise such cases shall be considered under undisputed category for the purpose of arriving at settlement benefit under this Act:
 Provided also that the cases which have been settled under the Goa (Recovery of Arrears of Tax through Settlement) Act, 2009 (Goa Act No. 17 of 2009) shall not be re-opened, except the case where the application for settlement which has been rejected on merits or for non-payment of settlement amount in time or for any other reason and in such case the applicant shall be eligible to submit a fresh application under section 5, subject to his satisfying other conditions of this Act.
-
-**Citation candidates**
-
-- [[Statutes/goa/2005-goa-the-goa-value-added-tax-act-68b1fc47b5-5c422d598a41]]
 
 ## Provision 5
 
@@ -129,7 +121,6 @@ Provided also that where no amount is found payable by the applicant, the Design
 **Citation candidates**
 
 - [[Provisions/goa/2023-goa-the-goa-recovery-of-arrears-of-tax-interest-penalty-other-dues-thr-6d34bc2080-7f2a27836205#Provision 9]]
-- [[Statutes/goa/2005-goa-the-goa-value-added-tax-act-68b1fc47b5-5c422d598a41]]
 
 ## Provision 9
 

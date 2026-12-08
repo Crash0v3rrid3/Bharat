@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) It extends to the whole of the State of Andhra Pradesh, other than the territories specified in sub-section (1) of section 3 of the States Reorganisation Act, 1956.
 (3) It shall be deemed to have come into force on the 22nd May, 1969.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 2
 
 2. Repeal of Acts II of 1894 and III of 1895 and Chapter XI of Central Act XVIII of 1881 – (1) The Andhra Pradesh (Andhra Area) Proprietary Estates’ Village Service Act, 1894 and the Andhra Pradesh (Andhra Area) Hereditary Village Offices, Act, 1895 and Chapter XI of Central Provinces Land Revenue Act, 1881, in its application to the area to which this Act extends, are hereby repealed. ( 2) Every holder of a village office appointed under the Acts repealed by sub-section (1), before the commencement of this Act shall, notwithstanding the repeal of the Acts, continue to hold such office subject to such rules as may be made under the proviso to article 309 of the Constitution.

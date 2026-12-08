@@ -26,10 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “permanent residence licence” shall mean a licence granted under this Act to a non-mulki prostitute or a dancing girl;
 (e) “licensee” shall mean a non-mulki prostitute or a non-mulki dancing girl to whom a residence licence has been granted under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/2014-the-andhra-pradesh-reorganisation-act-28bd88bfc5-5d2b42b7919c]]
-
 ## Provision 3
 
 3. Non-mulki prostitute or dancing girl not to reside without obtaining residence licence.—No non-mulki prostitute or dancing girl shall carry on her occupation, within the limits of the City of Hyderabad or of any district in the area to which this Act extends without obtaining a residence licence.
@@ -77,8 +73,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) forms of licences.
 (3) The court shall, in accordance with section 4 of the Indian Evidence Act, 1872 make presumptions as to the accuracy of the entries of the register mentioned in clause
 (a) of sub-section (2).
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 4]]
 

@@ -85,10 +85,6 @@ Provided further that nothing in ciausesaée) and (f) and this ciause shaii appl
 Provided that no aetion under this section shall be taken in case of aperson serving in connection with the affairs of the Union without the consent of the Central 7. Government. (-4) NofiNithst‘anding anything eentained in the Commissions. of lanJiry Act. 1952, _no matter in respect of Which a complaint has been made to the Lokayukta under Commissions of inquiry Act, 1952.
 Explanation.——-For the removal of doubts, it is hereby a period during which the public servant was hoiding or serving in that capacity.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 15
 
 15. Matters pending before any court or committee or authority for inquiry before. Lokayukta not to be affected- Constitution of benches of Lokayukta.—in case any matter or proceeding reiated to aiiegation of corruption under the Prevention of Corruption Act, 1988 has been pending before any court or committee of the State Legislature or before any other authority prior to commencement of this Act or prior to commencement of any inquiry after the commencement of this Act, such matter or proceeding shall be continued before such court, committee or authority.

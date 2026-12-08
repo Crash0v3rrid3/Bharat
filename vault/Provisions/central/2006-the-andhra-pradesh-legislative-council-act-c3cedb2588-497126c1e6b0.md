@@ -48,7 +48,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 5. Amendment of section 15A of Act 43 of 1951.—In section 15A of the Representation of the People Act, 1951, for the words and figures “under the Legislative Councils Act, 1957” (37of 1957), the words and figures “under the Andhra Pradesh Legislative Council Act, 2005” shall be substituted.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 15A]]
-

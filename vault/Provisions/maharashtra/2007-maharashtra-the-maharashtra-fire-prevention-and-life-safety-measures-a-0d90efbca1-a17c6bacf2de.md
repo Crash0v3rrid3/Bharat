@@ -57,11 +57,6 @@ Provided that, for the areas not covered by any Municipal Corporation or Municip
 CHAPTER II
 PROVISIONS RELATING TO FIRE PREVENTION AND LIFE SAFETY MEASURES.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1971-maharashtra-the-maharashtra-slum-areas-improvement-clearance-and-redev-1cb84b627e-e5152e929cb1#Provision 3C]]
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
-
 ## Provision 3
 
 3. Owners or occupiers’ liability to provide for fire prevetion and life safety measures.—(1) Without prejudice to the provisions of any law or the rules, regulations or bye-laws made thereunder or the National Building Code of India, 2005, relating to fire prevention and life safety measures and in operation in the State for the time being in force, the owner or where the owner is not traceable, the occupier, of a building as classified in the Schedule-I or part of any such building shall provide fire prevention and life safety measures in such building or part thereof, minimum fire fighting installations as specified against such building in the said Schedule; and the owner or, as the case may be, the occupier shall maintain the fire prevention and life safety measures in good repair and efficient condition at all times, in accordance with the provisions of this Act or the rules:
@@ -163,10 +158,6 @@ Explanation.—For the removal of doubt, it is clarified that where the area of 
 Provided that, the liability of the occupier to pay the fee shall be only to the extent of the fee payable in respect of the built-up area under his occupation including his share in the area comprising common facilities in such building or part thereof.
 (8) Notwithstanding anything contained in clause (11) of section 2 or sub-section (7) of this section, where a promoter as defined in clause (c) of section 2 of the Maharashtra Ownership Flats (Regulation of the promotion of construction, sale, management and transfer) Act, 1963 (hereinafter, in this sub-section, referred to as “the said Act of 1963’’) has constructed or intends to construct any building consisting of flats or apartments, the liability to pay the fee (including annual fee) in respect of any such building and interest, if any, shall be that of such promoter and any amount of such fee and interest remaining outstanding shall, without prejudice to any other mode of recovery thereof available against such promoter, be the first charge on any other property which he owns or in which he has a right, title or interest (in which case such charge shall be limited to the extent of his such right, title or interest), subject to the prior payment of land revenue, if any, due to Government thereon:
 Provided that, the liability of the Promoter to pay such fee and interest, if any, shall extend to and be limited to the date of execution of the conveyance by the promoter under section 11 of the said Act of 1963.
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1963-maharashtra-the-maharashtra-ownership-flats-regulation-of-the-promotio-2cbc1d8123-2916e9f3895f]]
 
 ## Provision 15
 

@@ -408,7 +408,3 @@ Provided that no order shall be made under this section after the expiry of two 
 (2) Notwithstanding such repeal, anything done or any action taken or purported to have done or taken including any rule, regulation, notification, scheme, specification, Indian Standard, Standard Mark, inspection order or notice made, issued or adopted, or any appointment, or declaration made or any licence, permission, authorisation or exemption granted or any document or instrument executed or direction given or any proceedings taken or any penalty or fine imposed under the Act hereby repealed shall, insofar as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeal.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

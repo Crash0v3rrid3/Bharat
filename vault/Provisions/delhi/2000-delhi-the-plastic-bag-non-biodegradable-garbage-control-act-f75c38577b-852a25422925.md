@@ -138,12 +138,6 @@ VI LEVEL, C-WING, DELHI SECRETARIAT
 12. Lodhi Colony
 13. Jangpura Extension
 
-## Provision 14
-
-14. Pant Nagar . C—1, Lajpat Nagarl
-16. Lajpat Nagar 1
-17. Lajpat Nagar Ward No.
-
 ## Provision 18
 
 18. age.—Sidhartha Extension, Kilokri Vil Ward No. 7

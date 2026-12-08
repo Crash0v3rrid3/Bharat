@@ -236,10 +236,6 @@ Provided that in the case of temporary indisposition, the production of a medica
 (4) of the Unique Identification Authority of India (Appointment of Officers and Employees) Regulations, 2020 or compulsory retirement or removal or dismissal under regulation 60, be treated as period spent on extraordinary leave.
 (3) An employee who is habitually late in attendance shall, in addition to such other penalty as the Competent Authority may deem fit to impose, have half-a-day of casual leave forfeited for every day on which he is late in a month. Where such an employee has no casual leave due to him, the period of leave to be so forfeited may be treated as ordinary or extraordinary leave as the Competent Authority may determine.
 
-**Citation candidates**
-
-- [[Provisions/central/2020-the-unique-identification-authority-of-india-appointment-of-officers-a-b007996313-2d55fe35548d#Provision 12]]
-
 ## Provision 42
 
 42. Acceptance of gifts.—An employee shall not solicit or accept any gift or permit any member of his family or any person acting on his behalf to accept any gift from any person with whom the employee is likely to have official dealings, either directly or indirectly, or from any subordinate employee.
@@ -486,10 +482,6 @@ Provided further that if no penalty under regulation 60 is imposed, the employee
 (c) If after considering the advice of the Central Vigilance Commission or other authority, as the case may be, the Disciplinary Authority is of the opinion that disciplinary proceedings should be instituted against the employee concerned, then notwithstanding the provisions of sub-regulation (2) of regulation 61, the enquiry under this regulation may be entrusted to a Commissioner for Departmental Enquiries or other person who may be nominated by the Central Vigilance Commission for this purpose.
 (d) The Inquiry Officer shall submit his report to the Disciplinary Authority and the report shall be forwarded by the Competent Authority to the Central Vigilance Commission for its advice as to whether the charge or charges as the case may be, can be considered to have been established and the penalty or penalties to be imposed under regulation 60 hereof. The penalty or penalties to be imposed shall be decided by the Disciplinary Authority after considering the advice of the Central Vigilance Commission.
 Explanation.—An employee shall be deemed to be guilty of corrupt practices if he has committed an act of criminal misconduct as defined in Section 13 of the Prevention of Corruption Act, 1988 or he has acted for an improper purpose or in a corrupt manner or had exercised or refrained from exercising his powers with an improper or corrupt motive.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 13]]
 
 ## Provision 69
 

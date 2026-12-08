@@ -69,10 +69,6 @@ Provided that every appointment under clauses (g) and (h) shall be made on there
 (c) any irregularity in the procedure of the Board or such committee not affecting the merits of the case.
 (10) The Board shall meet at such times and places and shall observe such rules of procedure in regard to the transaction of business at its meetings (including the quorum at meetings) as may be provided by regulations made by the Board under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1953-the-coir-industry-act-8827d739e7-6bc3b78fca0c#Provision 4]]
-
 ## Provision 5
 
 5. Allowances payable to Chairman and members.—The Chairman and members of the Board shall receive such allowances as may be fixed by the Central Government.

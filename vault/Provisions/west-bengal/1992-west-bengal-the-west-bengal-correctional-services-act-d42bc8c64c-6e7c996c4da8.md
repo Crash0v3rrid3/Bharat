@@ -503,10 +503,6 @@ CHAPTER XV Letters, interviews and interrogations
 (4) There shall be erected a suitable interview shed inside the correctional home equipped with sitting arrangement for the interviewers and the prisoners.
 (5) Notwithstanding anything contained elsewhere in this section, in the case of a correctional home in any district the Chief Judicial Magistrate of that district and, in the case of a correctional home in Calcutta as West Ben. defined in the Calcutta Municipal Corporation Act, 1980, the Chief Act LIX of Metropolitan Magistrate, may, at his discretion and subject to such conditions as he may deem fit to impose, allow any person to interview any prisoner confined in a correctional home in that district or in Calcutta, as the case may be.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 52
 
 52. Interrogation by Police.—A police-officer may interrogate a prisoner in a room of the officer of the correctional home in the presence of the Chief Controller of Correctional Services who shall, if so desired by the police-officer, keep himself beyond the hearing distance. For the purpose of investigation of a case under the Opium Act, 1878 or the Dangerous Drugs Act, 1930 of. or the Bengal Excise Act, 1909, a police-officer, or Excise officer, not below the rank of Sub-Inspector of Police, may interrogate a prisoner with the written permission of a court having jurisdiction, subject to such condition as the court may impose.

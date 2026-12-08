@@ -11,18 +11,8 @@ Original: [[Statutes/madhya-pradesh/1999-madhya-pradesh-madhya-pradesh-panchayat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
+## Provision 12
 
-1. Short tide, commencement and application. 2., I I i -I.—Definitions..
-3. Protection of rights and privi eges conferred by any law or agree-: ment. i PART-III - SUSPENSION -
-4. Suspension
-PART-III - DISCIPLINE ~--------;- -Pemilties- -------------- --- --- -
-6. Authority to impose penalties.
-7. Procedure for imposing majo:, penalties
-8. Procedure for imposing minor Penalties
-9. -Joint Inquiry
-10. Special procedure in certain cases
-11. Provisions regarding Panchayat Servants lent to Government etc.
 12. Provisions regarding _officersDrservants borrowed from Gov~m-ment etc. __________:::. _13. Subsistence allowance during suspension - -~==--:=---=-:--- 14: Reiristatemerif= -:-:-:_-- -: -=":- =--'. ---=----~
 PART- IV - APPEALS
 15. Appeals against order of suspension or orders imposing penal ties
@@ -32,10 +22,9 @@ PART- IV - APPEALS
 PART-V - MISCELLANEOUS
 19. Repeal and Savings.
 20. Removal of Doubts Appendix MADHYAPRADESHPANCHAYATSER~CE (DISCIJ.>LINE AND APPEAL) RULES, 1999 NO. F-1-35-98-XXlI-P-2, dated 22-6-1999, published inM.P. Rajpatra (Ext. Ordy.) dated 22-6-1999, p. 864 (10):-In exercise of the powers conferred by sub-section (1) of Section 95 read with sub- section ( ) of Section 70 of the Madhya Pradesh Panchayat Raj Adhiniyam, 1993 (Ko. I of 1994). the State Government hereby. makes the following rules, the saIlle h;lving been previously puqlished as required by sub-section (2) of Sect 95 of the said Act, namely:-R.PAN. SERv7CE (DISCIPLINE & APPEAL) RULES, (PR) PART-I -':GENERAL)
-1. Short tide, commencement af:d application.-. ( ) These rules may be called the JY.:adhyaPradesh Panchayat Service. (Discipline and Appeal Rules, 1999. ( ) They shall come into force with effect from the date of their final publication in the M2.dhya Pradesh Gazette.-
-(3) Except as otherwise provided by or under these rules, they apply to all persons employed in connection with the affairs of Zila Panchayats, Janpad Panchayats and the Gram _anchayats and discharging the func-tions of Zila Panchayat, J anpad Panchayat and Gram Panchayat: ~e-
-Provided that nothing in these rules shall apply to officers and ser-vants of the state service who are posted under the Panchayats under Section 69 or are on lone service to the panchayats under section 71 of the Act.
-COMMENTARY These Rules are not applicable for Panchayat Secretary. These rules are framed in regard to the other officers and servant of Panchayat as per = ( ) MPHT. tc.
+
+## Provision 2
+
 2. Definitions.-ln these rules, unless the context otherwise re-. : - quire.- s.-: - - -- ----_._. ---_._. ---..~- _.__ '.'--~--.-:-- _---- -_. - -( - -.-.__ -----.- ----_.•_--_. __.
 (a) "Act" means the Madhya Pradesh Panchayat Raj Adhiniyam,
 (b) "Appointing authOlity" in relation to a person appointed in the Parichayat. service means:-ies ( ) Such officer, who in that service in which he hold the post at that time, empowered to make appointments or such officer to whom the powers of appointment is delegated to the service of that class or grade to which he is a member at that time. .------(2t Such-offlcer;-w~o at that tihie~-hold-the -post -in substantive' or --~---- - ----temporary capacity in that service in which he is appointed.
@@ -44,6 +33,9 @@ COMMENTARY These Rules are not applicable for Panchayat Secretary. These rules a
 (e) "Government" means the Government. of Madhya Pradesh:
 (f) "Member of Panchayat Service or a Pan<;hayat Servant" means any person appointed to the Panchayat"Service ~d includes an officer or tra servant allocated to the panchayat service;, " ers lof (g) "Minor Penalty" means any of the penalties specified in clau~es (i) o. I to (iii) of rule 5;.;\~'... the (h) "Major Penalty" means any of the Penalties specified in clauses (iv) ) of to (vii) of rule5i -- -
 (i) "Panchayat" means a Zila Panchayat or Janpad Panchayat or Gram Panchayat, as the C61semay be; :-.:"..: (PR) PAN. SERVICE (DISCIPLINE & APPEAL) RULES,, R.3 ' OJ "Panchayat Service" means any Panchayat Service.
+
+## Provision 3
+
 3. Protection of rights and privileges conferred by any law or 1 agreement.- Nothing in these rules shall operate to deprive an~member I of the Panchayat Service or any right or privilege to which he is entitled, I
 (a) by or under any law applicable to hi,m, or,
 (b) by the terms of any agreement subsisting between such mem-ber and the relevant Panchayat at the time of the commence-ment of these rules. I
@@ -55,23 +47,9 @@ Explanation.-The period of forty eight hours referred to in clause'(b) of this s
 (3) When a penalty of dismissal, removal or compulsqry retirement from service imposed upon a member of parichayat service under suspen-sion is set aside in appeal or on review under these rules.and the case is remitted for further inquiry of or action or with any other directions, the order of his suspension shall be deemed to have continued in force~With effect on and from the date of the original order of dismissal, removal or compulsory retirement and shall remain in force until further orders. ( ) Whether a penalty of dismissal, removal or compulsory' retirement from service imposed upon a member of ~anchayat serviCeis set aside or declarec;lor rendered void in consequerice'of or, by a decision of a court of law, an the Disciplinary Authority on a consideration of the circumstan-ces of the case, decides to h91d a further inquiry against him on the allegations on. which the penalty of dismissal, removal or compulsory retirement was originally imposed, the member of panchayat service shall be deemed to have been placed.under _suspension by the appointing authority from the date of the ori~irial order of dismissal,,removal, (;om-pulSbry retirement and shall continue toreinclin under. suspension until J. .>':.. further orders." r (5) (a)An order suspension made or deellled,tQ}:J.,ay~e~enmade under r this rule shall continue to remciin in force lintilltis,modified or revoked by the authority competent to do so,...'...'.
 (b) "Vhere a member of Panchayat Service.is sw?p~nded Qris deemed to have been suspended in connec".:ionwith cmydisciplinary proceeding or otherwise and any other disciplinary procee~:lingis cOIIlIl}encedagainst him during the continuance of such suspensi9J1.;the,authority competent . to place him under suspension may, for rea~9ns~o,be.recorded by him. in writing, direct that the member of Panchayat;~~rvi~~',s.hallcontinue to be h under suspension until the termination of all or any.ofsuch proceedings a
 (c) An order of suspension made or deemed to have been made under this rule, may at any time be modified or revpked !bY.Jl1ea~thoritywhich i. made or is deemed to have made it or by.any authority. to which. that authority is subordinate. COM MEN T A'R Y..•. Validity of order.-Suspension order of petitioner by Collector upheld. Since the CEO is lower rank/position and class in comparison to Collector, he must be treated as subordinate to Collector. Dashrath .Singh v. State of M.P., 2014(2) MPLJ 17.....'. Before removal of an employee, enquiry is necessary.-Unless .the admission ofguil.tlcharges.is.specific, unconstitutional, unquaHfied.:-'":-,, '-- -,-and unequivocal, enquiry cannot be dispensed. with. The petitioner has putforth his defence and made an effort to show that he is not resposible a for the charges and the payment cannot 'be. said that petitioner has :d admitted the charges in totality and without any explanation. Annexure :h P-7 will show that petitioner has givenexpla~ation against show cause notice and. there is no unequivocal, unconditional,' unqualified and b) specific admission of guilt by the petitioner. The respondents have erred l- in treati~g.AJ1.ne~ureP-7 a~,~dmission.ofguiit, cQnsequently, therespon-is __, ~ents_~~'Ye_~~_I !I)l,i~~~~~aI!'~~rro~j~:_not~~.Q~~~~~J;l.g~4~.~~q~~ry~J!.~Q!.L,.-.".. "' _" _" _ shyam v. State of M.P., 2013(1) MPLJ 144=2013(2) MPHT 59. Collector not empowered to suspend 'every body.-Collector is .an appointing authority of the post of Secretary and Gram Panchayat is appointing authority of Panchayat Karmi under S.69 of the Act~Since the Collector is an appointing authority of the po.st of Secretary o,Il.ly or therefore he is empowered to suspend a Secretary from the post.o. f' v.. Secretary and not from his post ofPanchayat:Karmi. Kamlesh Dubey nt State of M.P., 2009 (1) MPLJ 545 =2009 ( ) MPHT 372.• '.. or -----'( of n-P,ART,.III.~DISCIPLINE he
-5. Penalties.-The following penalties may. for good and sufficient: all rea~ons. and as herei~~ter""pr~v~ded,by,imposed In a mellll>l'r till'. ( ' ng Panchayat Sen-ice."namely:- ". -, '., TI- (a) Minor Penalties-Ltll (i) Censure (PR) PAN. SERVICE (DISCIPLINE & APPEAL) RULES, R.
-(ii) Withholding of increments, stagnation allowances or promo-tions, with or without cumulative effect
-(iii). Recovery from pay of the whole or part of any pecuniary loss" caused to the panchayat or the State Government by negligence or breach of orders.. .(b) Major Penalties-..
-(tv).Reduction in rank including reduction to a lower post or time-scale or to a lower stage in a time-scale,
-(v) Compulsory retirement,.
-(vi) Removal from service not disqualif)ringfor future employment.
-(vii) Dismissal from service which shall ordinarily be a disqualifica-tion for future employment:
-Provided that in the case of member who have been allocated to the panchayat service and who according to the terms and conditions of their service which were immediately applicable to them before such allocation were not liable to the penalty or fine, no penalty or fine shall be indicated upon them. . Explanation.-The follOwing shall not amount to a penalty Within the meaning of this rule.-
-(t) Withholding of increments of a member of the Panchayat Ser-vice for failure to pass a departmental or language examination in accordance with the rules or orders governing the service to which fie belongs or the post which he for the time being holds oJ;'theterms governing his appointment;., _, _,_ '.,__.,_,,
-(ii) Stoppage at the effiCiency har in the time scale of pay on the ground of his unfitness to cross the bar,-
-(iii) Non-promotion of a member of the panchayat service,. after consideration of his case, to a post or grade to. which he is eligible, on administrative grounds unconnected with his con-
-(tv) Hcversion of a member of the Panchayat Service who is officiat-ing in a higher service, grade or post to a lower service, grade or post on the ground that after trials he is cO~~~~t~(L t p~ oi-post unSUitable.for--sucIChigh-ef'serVfce--grade-- or on ad,.. .ministrative grounds not connected with his conduct;
-(v), Reversion of a member of Panchayat Services, appointed -on probation to another service, grade or post during or at the end of the period of probation to his pen ll;1nentservice grade or post in accordance with the terms of his; qipointment or the rules or orders governing such prob~tion;
-(vi) (a) Termination of the service of a merilber of the panchayat service appointed on probation durihg 'or at the end of the period of probation accordance with me terms of appointmenf:<;,or the rules ord~r governing such probation
-(b) Termination of the service of a member of the Panchayat Service employed under an agreement in accordance with the terms of .such agreement; of
-(vii). Compulsory retirement of a member a Panchayat Service'in accordance with the provisions relating to his superannuating or retirement in the panchayat service and nqt on grounds of R. PAN. SERVICE (DISCIPLINE & APPEAL) RULES, (PR) his misconduct.
-COMMENTARY Validity of order of termination of serviceS.-A show cause notice was issued to the appellant and the appellant refused to take notice. Thereafter, his services were terminated on account of registration of a criminal case and an enquiry was not conducted against the appellant. The appellant has also been acquitted from the criminal offences. Held, that it was obligatory on the part of the Panchayat or the authority to. conduct an enquiry against the appellant. Panchayat Secretary or Panchayat Karmi could not be terminated without due procedure ofrule laid down in Rule 7 of Rules of 1999. Naraya.n Singh v. State of M.P., 2013(1) MPWN 70.
+
+## Provision 6
+
 6. Authority to impose penalties.-Subject to the provisions of these rules. the disciplinary authority or any authority to whom such authority is subordinate. may impose any of the penalties specified in rule 5 on any servant of the panchayat service to the extent shown against in the Appendix appended to these rules. . Procedure for imposing major penalties.-{l) No order, imposing on a member of the Panchayat Service. any of the penalties specified in clause (iv)to (via)-ofrule'5'shall,be_passed except.after.~JQr:m~~t:lgl!iry-is- -. - -held as far as may-be',in the manner hereinafter provided. _..,-- -.---.". ---. -.. ---
 (2) When an order for formal inquiry ha~ been made, the disciplinary authority shall frame Definite charges on the basis of allegations and shall communicate such charges, alongwith the statement of the allegations, to the member of the Panchayat ~ervice and also require him to submit, within such time as may be specified a written statement of defence and also to state whether he desires to be heard in person..
 (3) The person against whom inquiry is to be held shall, for the purpose of preparing toe defence, be permitted to inspect and take extracts from -such records ashe may-specify:.----------..:--------:- -.- ----- --------.:..----------. -
@@ -92,6 +70,9 @@ COMMENTARY Validity of order of termination of services.-A show cause notice { w
 (i) a copy of intimation to the person charged of the proposal to take action against him;
 (ii) a copy of the statemeIlt ofallegations.'ommunicated to him, his representation, and the orders on lhe case together With the rea:;)Qnstherefor.
 (3) A copy of the orders shall be supplied to the member of the. Panchayat Service charged..
+
+## Provision 9
+
 9. Joint Inquiry.-Where two or more members of the Panchayat Service are concerned in any matter relating to disciplinary action, the disciplinary authOrity shall make an order Directing whether the action against all of them should be taken in a common proceedings, or whether separate action should be taken against each of the members. In both cases the procedure laid down in rule 7 or rule 8, as may be applicable, shall be followed. . Special procedure in certain cases.-(I) NotWithstanding any thing contained in rule 7, 8 and,-
 (i) where a penalty is imposed on a Panchayat Servant on the . ground of conduct which has led to his conviction on a criminal charge; or.
 (ii) where the DiSciplinaryAuthority is satisfied, for reasons to be recorded in writing, that it is not reasonably practicable to followthe procedure prescribed in the said rules, the DiSCiplinaryAuthOritymay consider the circumstances of the case of pass such orders thereon as it deems fit... _._. ~":' '__' _ I 'll. Provision's 'regarding PaU:chayat Serv~ts lent to 'Government etc.-(I)Where the services of a Panchayat Servant are lent to any Govern-ment in India or to an authority subordinate thereto or to a local or other authortty (hereinafter in this rule referred to as "the borroWingauthority"), the borrowjng authority shall have the powers of the DiSCiplinary AuthOrity f6r the purpose of plaCing him under suspension and for a initiating diSCiplinaryproceed~ngagainst him: PrOvided that the borroWing authOrity, shall forthWith in form the Chief Executive Officer of the circumstances leading to the order of his. suspension or the commencement of the diSCiplinaryproceeding,-as-the-----' case may be. -. -..
@@ -108,6 +89,9 @@ Provided further that the disciplinary proceeding shall be conducted in accordan
 Provided that in the event of a difference of opinion between the .Panchayat and the lending authority the services of such officer or, servant shall be replaced at the disposal, of: the; lending authority:
 (ii) if the Panchayat is of the opinion that any of the penalties specified in clauses (iv)to (vii)o( rule 5 should be imposed on him. it shall replace his services at the disposal of the lending authority and transmit to it the proceedings of the inquiry for such sanction as it deems fit.
 (3) The pro\isions of clause (i)and (ii)of sub-rule (2) shall be brought to the notice of the lending authority by the Officer at the time of borrowing its officer or servant.
+
+## Provision 13
+
 13. Subsistence allowance during suspension.- A member of the Panchayat Service who is placed under suspension shall during the period of such suspension be paid subsistence allowance according to the relevant mules applicable to him.
 
 ## Provision 14
@@ -116,11 +100,17 @@ Provided that in the event of a difference of opinion between the .Panchayat and
 (a) the pay and allowances which shall be paid to him for the period of his suspension; and
 (b) whether or not the said period shall be treated as a period spent on duly: in accordance with "the relevant rules applicable to him~' "
 PART-IV - APPEALS
+
+## Provision 15
+
 15. Appeals against order of suspension or orders imposing penal-ties.- ( ) A member of the Panchayat Service may appeal against an order of suspension or an order imposing any penalty on him to the authority specified as appellate authority in the Appendix appended to these rilles within a period of 90 (ninety) days from the date on which he receives the order:.
 Provided that the appellate authority may entertain an appeal after -~expiry -of the said period if it is' satisfied -that the appellant "has --had sufficient cause for not submitting the appeal i~ time..
 (2) Every person submitting ail appeal shall do so separately and in his own name. '
 (3) The appeal shall be addressed t the authority competent to hear appeals and shall contain a material statements and argumen.ts on which the appellant relies and shall not contai{l any disrespectful or improper language. A copy of the order appealed agctinst shall invariably be enclosed 'with the Appeal. '.
 (4) A copy of appeal shall also be send\ to the disciplinary authority. against whose order appeal is preferred..
+
+## Provision 16
+
 16. Disposal of appeals.- ( ) In the case of an appeal against an 'Order of suspension the appellate authority shall consider whether. having regard to the circumstances of the case. the order of suspension is justified, or not and confirm or revokeihe orde.r accordingly.
 (2) It the case of an appeal against an order imposing any of the penalties specified in rule 5. the appellate Authority shall consider:-R. PAN. SERVICE (DISCIPLINE & APPEAL) RULES, (PR)
 (a) whether the' procedure,prescribed in these rules has been, complied,.with,and it not, whether such non-:-compliancehas resulted in~,violationof any provisions 'of the Constitution oC Indiaor,in -failure bfjustice. are
@@ -150,14 +140,4 @@ Provided the authority may entertain representation after the expiry of the said
 (3) An appeal pending at the time of or preferred after the commence-ment of these rules, against an order made before such commencement shall be considered an orders thereon shall be passed in accordance with these rules. _...' . Removal of Doubts.-In all cases of doubts as to interpretation of these rules, the decision of the State Government shall be final.. GRAM PAS. (POWERS... OF SECRETARY) RULES, 1.999 (PR)605
 APPENDIX S. Class of Class of Disciplinary Kind of Appellate No. Panchayats Service Authority penalty Authority referred to in rule 5 which may be imposed (I) ( ) ( ) ( ) (5) ( ) l. Zila Class III and Chief Execu- Minor General Ad-Panchayat/ IV' tive Officer Penalty ministration Comrr.ittee. Janpad Panchayat General Ad- Major General body ministration Penalty . Committee. . Zila Class II General Ad- Minor General body Panchayat/ ministration Penally Janpad Committee. Panchayat . Zila Class II General body Major Divis~onal Penalty Commis-Panchayat siOI'lff
 4. Janpad Class II General body Major District Col~ Panchayat Penalty lector
-5. Gram Class IV Secretary Minor Gram Penalty Panchayat Panchayat _. -=--=.=General A.d:'~.=cMa..j or _..:. -::cGenera!bO,gy_-=-...:;c==-., . ministrati~m.. Penalty Committee. Class III General Ad- Minor Gen-::ral body ministration Penalty Committee. General body Major Sub Division-Penalty. al Officer (Reyenue)
-MADHAYA PARDESH
-GRAMPANCHAYAT(POWERSAND FUNCTIONS OF THE SECRETARY) RULES, 1999
-CONTENTS
-1. Short title and commencement.
-2. Definitions.
-3. Powers of the Secrelary.
-4. Official duties of the Secretary.
-5. Financial and taxational duties of Secret.aiy. 6. 7.
-8. Repeal.
 

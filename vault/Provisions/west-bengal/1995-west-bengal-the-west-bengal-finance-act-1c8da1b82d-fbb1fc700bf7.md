@@ -197,10 +197,6 @@ Explanation.—For the purpose of this section, the expression "re-roller" means
 42. Glass chimney, other than chimney for use in gas light and petromax light.
 43. Hurricane lantern and kerosene lamp.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 44
 
 44. Handloom woven—
@@ -364,10 +360,6 @@ Explanation.—Hair oil shall mean any oil which is sold in packed container to 
 64. Shaving set, safety razor, razor blade, razor • cartridge and shaving brush.
 65. Ship liable to be registered under the Merchants Shipping Act, 1958, all.types of tugs, floating docks, floating cranes, dredgers and barges.
 66. Shoe polish including shoe wax, cream and whitener.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 67
 

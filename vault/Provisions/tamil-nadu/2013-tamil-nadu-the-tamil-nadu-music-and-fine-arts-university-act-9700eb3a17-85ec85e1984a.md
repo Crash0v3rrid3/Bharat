@@ -43,10 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (r) “University Library” means a library maintained by the University, whether instituted by it or not.
 CHAPTER – II. THE UNIVERSITY.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 3
 
 3. Establishment of University.—(1) For the development of music and fine arts and for furthering the advancement of learning and prosecution of research in music and fine arts, on and from the appointed date, there shall be established a University by the name, “The Tamil Nadu Music and Fine Arts University”.

@@ -102,10 +102,6 @@ Provided that no such antiquity shall be sold after the expiry of a period of si
 Provided that every licence granted under section 8 and in force on the date aforesaid shall, notwithstanding that the period specified therein has not expired, cease to be in force.
 (3) Every person whose licence has ceased to be in force under the proviso to clause (b) of sub-section (2) shall, within such period, in such form and in such manner as may be prescribed, make a declaration before the licensing officer of all the antiquities in his ownership, control or possession immediately before the date specified in the notification issued under sub-section (1).
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 14
 
 14. Registration of antiquities.—(1) The Central Government may, from time to time, by notification in the Official Gazette, specify those antiquities which shall be registered under this Act.

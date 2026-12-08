@@ -32,6 +32,12 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 LIABILITY TO PAY FEE
 
+## Provision 4A
+
+4A. Levy of fee at the time of institution of suit.-Notwithstanding anything contained in any other provisions of this Act, the amount of fee to be paid on plaint at the time of institution of suit shall be one-tenth of the amount of fee chargeable under this Act and the balance amount shall be paid within such period, not later than fifteen days from the date of framing of issues or where framing of issues is not necessary, within such period not exceeding fifteen days as may be specified by the court:
+Provided that the court may, for sufficient reasons to be recorded in writing, extend the period up to thirty days:
+Provided further that if the parties settle the dispute within the period, specified or extended by the court for the payment of the balance amount, the plaintiff shall not be called upon to pay such balance.
+
 ## Provision 5
 
 5. Fees on documents inadvertently received.—When a document on which the whole or any part of the fee prescribed by this Act has not been paid is produced or has, through mistake or inadvertence, been received in any Court or public office, the Court or the head of the office may, in its or his discretion at any time, allow the person by whom such fee is payable or any interested party to pay the fee or part thereof as the case may be, within such time as may be fixed; and upon such payment, the document shall have the same force and effect as if the full fee had been paid in the first instance.
@@ -264,10 +270,6 @@ Explanation —Rent includes also damages for use and occupation payable by a te
 
 47. Suits relating to public matters.—In a suit for relief under section 14 of the Religious Endowments Act, 1863 (Central Act XX of 1863) or under section 91 or section 92 of the Code of Civil Procedure, 1908 (Central Act V of 1908), the fee payable shall be ten rupees.
 
-**Citation candidates**
-
-- [[Provisions/central/1863-the-religious-endowments-act-b392ffe75c-92bae6f8111c#Provision 14]]
-
 ## Provision 48
 
 48. Interpleader suits.— (1) In an interpleader suit, fee shall be payable on the plaint at the rates specified in section 50. ( ) Where issues are framed as between the claimants, fee shall be payable computed on the amount of the debt or the money or the market value of other property, movable or immovable, which forms the subject-matter of the suit. In levying such fee, credit shall be given for the fee paid on the plaint; and the balance of the fee shall be paid in equal shares by the claimants who claim the debt or the sum of money or the property adversely to each other.
@@ -287,6 +289,9 @@ Explanation (2).—Costs shall not be deemed to form part of the subject-matter 
 Explanation (3).—In claims which include the award of interest subsequent to the institution of the suit; the interest accrued during the pendency of the suit till the date of decree shall be deemed to be part of the subject-matter of the appeal except where such interest is relinquished.
 Explanation (4).—Where the relief prayed for in the appeal is different from the relief prayed for or refused in the Court of first instance, the fee payable in the appeal shall be the fee that would be payable in the Court of first instance on the relief prayed for in the appeal.
 Explanation (5).—Where the market value of the subject- matter of the appeal has to be ascertained for the purpose of computing or determining the fee payable, such market value shall be ascertained as on the date of presentation of the plaint.
+
+## Provision 52A
+
 52A. Fees on Memorandum of Appeal against the order of Income Tax Appellate Tribunal and Wealth Tax Appellate Tribunal.-Notwithstanding anything contained in section 52, the fee payable on a Memorandum of Appeal filed before the High Court against the order of Income Tax Appellate Tribunal under the Income Tax Act, 1961 (Central Act 43 of 1961) and of the Wealth Tax Appellate Tribunal under the Wealth Tax Act, 1957 (Central Act 27 of 1957), shall, respectively, be at the rates specified in sub-items (C) and (D) of item (iii) of article 3 of Schedule II.
 CHAPTER V
 VALUATION OF SUITS . Suits not otherwise provided for.— (1) In a suit as to whose value for the purpose of determining the jurisdiction of courts, specific provision is not otherwise made in this Act or in any other law, value for that purpose and value for the purpose of computing the fee payable under this Act shall be the same.
@@ -324,10 +329,6 @@ Provided that, no refund shall be granted under this section unless the applicat
 CHAPTER VII
 REFUNDS AND REMISSIONS . Refund in cases of delay in presentation of plaint etc.—(1) Where a plaint or memorandum of appeal is rejected on the ground of delay in its representation, or where the fee paid on a plaint or memorandum of appeal is deficient and the deficiency is not made good within the time allowed by law or granted by the Court, or the delay in payment of the deficit fee is not condoned and the plaint or memorandum of appeal is consequently rejected, the Court shall direct the refund to the plaintiff or the appellant, of the fee paid on the plaint or memorandum of appeal which has been rejected.
 (2) Where a memorandum of appeal is rejected on the ground that it was not presented within the time allowed by the law of limitation, one-half of the fee shall be refunded.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 317]]
 
 ## Provision 67
 
@@ -387,13 +388,12 @@ Provided that no refund shall be ordered where only one-tenth of the amount of f
 (xxx) undertaking under section 49 of the Indian Divorce Act, 1869 (Central Act 4 of 1869);
 (xxxi) *****; (xxxii) application for leave to sue as a pauper; (xxxiii) application for leave to appeal as a pauper.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-christian-marriage-act-2f3ce71267-29d5a441ecbc#Provision 48]]
-
 ## Provision 73
 
 73. Special procedure regarding suits by societies registered under the Societies Registration Act.—Notwithstanding anything contained in this Act where a suit is filed by a society registered under the Travancore-Cochin Literary, Scientific and Charitable Societies Act XII of 1955 or the Societies Registration Act, 1860 (Central Act 21 of 1860) and the Collector of the District certifies that the society is not in a position to pay the amount of fee chargeable on the plaint under this Act, regard being had to the financial condition of the society, the plaint shall be chargeable only with one half of the amount of the fee chargeable on it.
+
+## Provision 73A
+
 73A. Special provision regarding suits, appeals, revision, etc. filed by or on behalf of the Government before the Court.- Notwithstanding anything contained in any other provisions of this Act, where a suit, appeal, revision, review or other pleadings or documents are filed or presented by or on behalf of the Government or its officers in their official capacity before any Court, no Court fee shall be chargeable in respect of such suit, appeal, revision, review or other pleadings or documents under the provisions of this Act.
 
 ## Provision 74
@@ -456,13 +456,15 @@ Provided that the amount so set apart shall be transferred to such Funds after r
 (4) The mode and manner in which legal service to the people may be made more efficient and social security measures for legal profession may be provided, shall be as prescribed by rules made by Government.
 CHAPTER IX
 MISCELLANEOUS . Collection of fees by stamps.—All fees chargeable under this Act shall be collected by stamps. . Stamps to be impressed or adhesive.—The stamps used to denote any fee chargeable under this Act shall be impressed or adhesive or partly impressed and partly adhesive, as the Government may, by notification in the Gazette from time to time direct.
-78A. Writing name or initials on or across the stamp.- (1) Whoever affixes any adhesive stamp to any document requiring stamp under this Act shall at the time of affixing such stamp write on or across the stamp his name or initials or the name or initials of his firm with the true date of his so writing so that it cannot be used again.
-(2) Any document bearing an adhesive stamp which does not bear the name or initials of the person who affixes the stamp or of his firm, as required by sub-section (1), so that it cannot be used again, shall, so far as such stamp is concerned, be deemed to be unstamped. . Amended document.—Where any document which ought to bear a stamp under this Act is amended in order merely to correct a mistake and to make it conform to the original intention of the parties, it shall not be necessary to impose a fresh stamp.
 
 **Citation candidates**
 
-- [[Provisions/kerala/1980-kerala-the-kerala-advocates-welfare-fund-act-3240f9fb86-8cc94d9dcb98#Provision 3]]
 - [[Provisions/kerala/2003-kerala-the-kerala-advocates-clerks-welfare-fund-act-4f9a5a94bf-eacb891c861c#Provision 3]]
+
+## Provision 78A
+
+78A. Writing name or initials on or across the stamp.- (1) Whoever affixes any adhesive stamp to any document requiring stamp under this Act shall at the time of affixing such stamp write on or across the stamp his name or initials or the name or initials of his firm with the true date of his so writing so that it cannot be used again.
+(2) Any document bearing an adhesive stamp which does not bear the name or initials of the person who affixes the stamp or of his firm, as required by sub-section (1), so that it cannot be used again, shall, so far as such stamp is concerned, be deemed to be unstamped. . Amended document.—Where any document which ought to bear a stamp under this Act is amended in order merely to correct a mistake and to make it conform to the original intention of the parties, it shall not be necessary to impose a fresh stamp.
 
 ## Provision 80
 
@@ -470,6 +472,9 @@ MISCELLANEOUS . Collection of fees by stamps.—All fees chargeable under this A
 1. Substituted by Act 20 of 2016.
 2. Inserted by Act 39 of 1976.
 Provided that in the case of an adhesive stamp, no such cancellation shall have effect unless it bears the name or initials of the person who affixes the stamp or of his firm, as required by subsection (1) of Section 78A.
+
+## Provision 81
+
 81. Deduction to be made.- (1) Where allowance is made in this Act for damaged or spoiled stamps, the Collector may, on application of the person concerned, after satisfying about the genuineness of the damaged or spoiled stamps produced, arrange to give in lieu thereof, the same amount or value in stamps of the same or any other description, or if the applicant so desires, the same amount or value in money. ( ) Where the Court orders refund of fees to any person, the Court may, on the application of the person concerned, arrange for payment to him of the amount ordered to be refunded. ( ) Notwithstanding anything contained in sub-section (1) or sub-section (2), in all cases where payment thereunder is made in cash, a deduction shall be made of seven paise for each rupee or fraction thereof:
 Provided that no such deduction shall be made where refund is claimed in respect of any fee paid in pursuance of an order of Court which has been varied or reversed in appeal.
 
@@ -571,10 +576,4 @@ SCHEDULE II—(contd.) Article. Particulars. Proper fee.
 (c) Where such net wealth exceeds two lakhs five per cent of the relief rupees sought for
 (d) Where the subject matter of an appeal Ten per cent of the relief relates to any matter, other than those sought for, subject to specified in clauses (a) to (c) above minimum of five hundred rupees.
 (iv) to the Government in pursuance of a statutory Twenty Five rupees. right to appeal for which no court-fee is leviable under any other enactment.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 376]]
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
-- [[Statutes/kerala/1959-kerala-the-kerala-high-court-act-531b8c6ea6-a30726eb75eb]]
 

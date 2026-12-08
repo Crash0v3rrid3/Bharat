@@ -53,11 +53,6 @@ Explanation IL—For the purposes of this Act, debt includes all kinds of mortga
 (1) "prescribed" means prescribed by rules made under this Act;
 (m) "small farmer means a farmer who possesses more than two hectares but less than four hectares if he is a member of any of the Scheduled Tribes, and more than one hectare but less than two hectares in other cases, of land, either as an owner or as a raiyat or as a share-cropper.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 3
 
 3. Appoint- ment of authority.—The State Government may, by notification, appoint one or more persons as authorities, for carrying out the purposes of this Act, in respect of local areas to be specified in such notification.

@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) "tax" means the profession tax;
 (1) "year" means a financial year.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Levy and charge of tax.—(1) Subject to the provisions of article 276 of the Constitution of India, there shall be levied and collected a tax on professions, trades, callings and employments, in accordance with the provisions of this Act. 56 VI of 1979.1 (Sections 4, 5.)

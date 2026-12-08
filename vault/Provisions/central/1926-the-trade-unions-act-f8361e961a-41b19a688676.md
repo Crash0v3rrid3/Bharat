@@ -253,10 +253,6 @@ STATE AMENDMENT Maharashtra Amendment of section 29 of Act XVI of 1926.— In se
 CHAPTER V
 PENALTIES AND PROCEDURE
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-
 ## Provision 31
 
 31. Failure to submit returns.—(1) If default is made on the part of any regiatared Trade Union in giving any notice or sending any statement or other document as required by or under any provision of this Act, every office-bearer or other person bound by the rules of the Trade Union to give or send the same, or, if there is no such office-bearer or person, every member of the executive of the Trade Union, shall be punishable with fine which may extend to five rupees and, in the case of a continuing default, with an additional fi ne which may extend to five rupees for each week after the first during which the default continues:

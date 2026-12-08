@@ -63,6 +63,10 @@ Provided that in the Case of troops and military of the Defence services, the du
 (3) India made foreign liquor on which full duty has been paid under section 27 of the Bihar Excise Act, 1915 may be transported from the premises of the holder of “sale to the trade” licence to the premises of the holders of retail, hotel, Restaurant, Bar and Club licenses situated in other districts only under a pass granted by Collector of the district to which the liquor is intended to be transported:
 Provided that for transport of India made foreign liquor from different licensed Rules under Bihar Excise Act, 1915 (No. 471-F) 143
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-jharkhand/fda9b3e9d6d2f673-797aae5134d9]]
+
 ## Provision 19
 
 19. Rectified spirit on the full amount of under section 27 of the Bihar and Orissa Excise Act, 1915 has not been paid may be issued from a distillery or a bounded warehouse –

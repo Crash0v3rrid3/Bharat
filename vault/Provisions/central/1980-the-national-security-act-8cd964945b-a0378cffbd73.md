@@ -39,6 +39,10 @@ Provided that the period specified in an order made by the State Government unde
 Provided that where under section 8 the grounds of detention are communicated by the officer making the order after five days but not later than fifteen days from the date of detention, this sub-section shall apply subject to the modification that, for the words “twelve days”, the words “ twenty days” shall be substituted.
 (5) When any order is made or approved by the State Government under this section, the State Government shall, within seven days, report the fact to the Central Government together with the grounds on which the order has been made and such other particulars as, in the opinion of the State Government, have a bearing on the necessity for the order.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/9c2673c57f104c75-f6809aaf971f]]
+
 ## Provision 4
 
 4. Execution of detention orders.—A detention order may be executed at any place in India in the manner provided for the execution of warrants of arrest under the Code of Criminal Procedure, 1973 (2 of 1974).
@@ -116,10 +120,6 @@ Provided that nothing contained in this section shall affect the power of the ap
 (2) The expiry or revocation of a detention order (hereafter in this sub-section referred to as the earlier detention order) shall not whether such earlier detention order has been made before or after the commencement of the National Security (Second Amendment) Act, 1984 (60 of 1984) bar the making of another detention order (hereafter in this sub-section referred to as the subsequent detention order) under section 3 against the same person:
 Provided that in a case where no fresh facts have arisen after the expiry or revocation of the earlier detention order made against such person, the maximum period for which such person may be detained in pursuance of the subsequent detention order shall, in no case, extend beyond the expiry of a period of twelve months from the date of detention under the earlier detention order.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 21]]
-
 ## Provision 14A
 
 14A. Circumstances in which persons may be detained for periods longer than three months without obtaining the opinion of Advisory Boards.—(1) Nothwithstanding anything contained in the foregoing provisions of this Act, or in any judgment, decree or order of any court or other authority, any person in respect of whom an order of detention has been made under this Act at any time before the 8th day of June, 1989 may be detained without obtaining the opinion of the Advisory Board for a period longer than three months, but not exceeding six months, from the date of his detention where such person had been detained with a view to preventing him, in any disturbed area—
@@ -145,11 +145,6 @@ Explanation 3.—In this sub-section, “terrorist and disruptive activities” 
 (e) in section 12, for the words “for the detention”, at both the places where they occur, the words “for the continued detention” shall be substituted;
 (f) in section 13, for the words “twelve months”, the words “two years” shall be substituted:
 (g) in section 14, in the proviso to sub-section (2), for the words “twelve months” the words “two years” shall be substituted.
-
-**Citation candidates**
-
-- [[Provisions/central/1983-the-chandigarh-disturbed-areas-act-f243fcb389-2355b2807928#Provision 3]]
-- [[Provisions/central/1983-the-punjab-disturbed-areas-act-4e97d1135c-b2391608043c#Provision 3]]
 
 ## Provision 15
 

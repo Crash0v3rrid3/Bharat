@@ -11,6 +11,241 @@ Original: [[Statutes/tamil-nadu/2006-tamil-nadu-the-tamil-nadu-value-added-tax-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Levy of Taxes on sales of goods.- (1) (a) Every dealer, other than a casual trader or agent of a non-resident dealer, whose total turnover for a year is not less than rupees five lakhs and every casual trader or agent of a non-resident dealer, whatever be his total turnover, for a year shall pay tax under this Act.
+(b) Notwithstanding anything contained in clause (a), every dealer, other than a casual trader or agent of a non-resident dealer, whose total turnover in respect of purchase and sale within the State, for a year, is not less than rupees ten lakhs, shall pay tax under this Act. (1-A) Notwithstanding anything contained in this Act, for the purpose of assessment of tax under this Act, for the period from the 1st day of January 2007 to the 31st day of March 2007 in respect of dealers referred to in clause (a) or (b) of sub-section (1), the total turnover for the period from the 1st day of April 2006 to the 31st day of December 2006 under the repealed Tamil Nadu General Sales Tax Act, 1959 (Tamil Nadu Act 1 of 1959) and the total turnover for the period from the 1st day of January 2007 to the 31st day of March 2007 under this Act, shall be the total turnover for the year 2006-2007. in respect of such dealer whose total turnover for that year exceeds the total turnover referred to in the said clause (a) or (b) of sub-section 1 and if,-
+(a) such dealer has not collected the tax under this Act, he is liable to pay tax under this Act,
+(b) such dealer has collected the tax under this Act, he is liable to pay tax under this Act, and other provisions of this Act, shall apply to such dealer.
+(2) Subject to the provisions of sub-section (1), in the case of goods specified in Part - B or Part - C of the First Schedule, the tax under this Act shall be payable by a dealer on every sale made by him within the State at the rate specified therein.
+1. This sub-section was substituted in its present form, with retrospective effect from 1st January 2007 by the Amendment Act (21 of ) 2007, so as to restrict the benefit to the dealers who purchased and sell goods within the State and whose total turnover for a year is not less than Rs.10 lakshs. . Inserted by Tamil Nadu Amendment Act 26 of 2009 with effect from 7th August 2009. See entry 65 of the Fourth Schedule.
+Provided that all spare parts, components and accessories of such goods shall also be taxed at the same rate as that of the goods if such spare parts, components and accessories are not specifically enumerated in the First Schedule and made liable to tax under that Schedule.
+(3) The tax payable under sub-section (2) by a registered dealer shall be reduced, in the manner prescribed, to the extent of tax paid on his purchase of goods specified in Part - B or Part -C of the First Schedule, inside the State, to the registered dealer, who sold the goods to him.
+(4) (a) Notwithstanding anything contained in sub-section (2), but subject to the provisions of subsection (1), every dealer, who effects second and subsequent sales of goods purchased * from the registered dealers within the State, whose total turnover relating to taxable goods, for a year, is less than rupees fifty lakhs, may, at his option, instead of paying tax under sub-section (2), pay a tax, for each year, on his turnover relating to taxable goods at such rate not exceeding one percent, as may be notified by the Government. Such option shall be exercised by the dealer, -
+(i) Who commences business, within thirty days from the date of commencement of the business;
+(ii) Whose turnover is below rupees fifty lakhs during the previous year, on or before 30th day of April of the year for which he exercises such options;
+(iii) For the year 2008-09, within thirty days from the date of commencement of the Tamil Nadu Value Added Tax (Second Amendment) Ordinance, 2008:
+1. This proviso was added from 1st January 2007 by Section 2 (2) of the Amendment Act (21 of) 2007.
+2. This sub-section is as substituted by Section 2 of the second Amendment Act (49 of) 2008, effective from 18th June 2009, which replaced the Ordinance 1 of 2008. 3.. These words were substituted for the words ‘total turnover’ by Section 2 (3)(a) of the Amendment Act (21 of) 2007, with effect from 1st January 2007.
+4. This Rate has been notified as half a percent by Notification No. II (1)/CTR/(A-1)/2007-G.O.No.2 dated 1st January 2007, effective from that date. * These words were substituted in section 3 Sub section 4 of clause (a) as per Gazette No 217 dated 14.10.2015.
+Provided that such dealer shall not collect any amount by way of tax or purporting to be by way of tax:
+Provided further that such dealer shall not be entitled to input tax credit on the goods purchased by him:
+Provided also that the dealer who purchased goods from such dealer shall not be entitled to input tax credit on the goods purchased by him.
+(b) If the turnover relating to taxable goods, of a dealer paying tax under clause (a) in a year, reaches rupees fifty lakhs at any time during that year, he shall inform the assessing authority in writing within seven days from the date on which such turnover has so reached. such dealer is liable to pay tax under sub-section (2) on all his sales of rupees fifty lakhs and above and he is entitled to the input tax credit on the purchases made from the date, and on the stock available with him, the purchases of which has been made within ninety days before the date, on which such turnover has reached rupees fifty lakhs:.
+Provided that such dealer whose turnover has reached rupees fifty lakshs during the previous year shall not be entitled to exercise such option for subsequent years..
+(5) Subject to the provisions of sub-section (1), every dealer, who deals in the goods specified in the Second Schedule, shall pay a tax, for each year, on the sale or purchase of such goods, at the point and at the rate specified therein:
+Provided that the dealer, who pays tax under this sub-section, shall not be entitled to input tax credit on goods purchased by him. 6) When goods are sold together with containers or packing materials, the rate of tax applicable to such containers or packing materials, as the case may be, shall, whether the price of the containers or packing materials is charged separately or not, be the same as those applicable to the goods contained or packed and the turnover in respect of containers and packing materials shall be included in the turnover of such goods.
+(7) Where the sale of goods, packed in any container or packed in any packing material, in which such goods are packed, is exempt from tax, then the sale of such containers or packing materials shall also be exempt from tax.
+Explanation.- For the purposes of sub-sections (6) and (7), “containers” include gunny bags, tins, bottles and any other containers. *4. Levy of Tax on right to use any goods.. (1) Notwithstanding anything contained in this Act, but subject to the provisions of this Act, every dealer, shall pay, for each year, a tax on his taxable turnover, relating to the business of right to use any goods, for any purpose, which shall be arrived at after deducting the amounts involved in the business of transfer of the right to use any goods for any purpose, in the course of export of the goods out of the territory of India or in the course of import of the goods into the territory of India, at such rates as specified in the First Schedule.
+(2) The dealer, who pays tax under this section, shall be entitled to input tax credit on the goods specified in the First Schedule, purchased by him in this State to the extent of the output tax paid or payable, as may be prescribed.
+1. These words were substituted for the words ‘tax exceeding the rate notified by the Government under this sub-section’, by Section 2 (3)(b) of the Amendment Act (21 of) 2007 with effect from 1st January 2007.
+2. These words have been substituted by Section 2 of the Tamil Nadu Amendment Act 27 of 2011, from a date to be notified, by the words ‘Such dealer may pay a tax for each year on this turnover relating to taxable goods upto rupees fifty lakhs at such rate not exceeding one percent as may be notified by the Government and his liable to pay tax under sub-section (2) on all his sales of taxable goods above rupees fifty lakhs’. This date has been notified as 1st April 2012 by notification no.II
+(2)/CTR/437(c-2)/2011-GO>No.135 dated 31st October 2011. * Notifications issued under this Section or indicated at page 412
+
+## Provision 5
+
+5. Levy of tax on transfer of goods involved in works contract.- (1) Notwithstanding anything contained in this Act, but subject to the provisions of this Act, every dealer, shall pay, for each year, a tax on his taxable turnover, relating to his business of transfer of property in goods involved in the execution of works contract, either in the same form or some other form, which may be arrived at in such manner as may be prescribed, at such rates as specified in the First Schedule.
+Explanation. - Where any works contract involves more than one item of work, the rate of tax should be determined separately for each such item of work.
+(2) The dealer, who pays tax under this section, shall be entitled to input tax credit on goods specified in the First Schedule purchased by him in this State.
+
+## Provision 6
+
+6. Payment of tax at compounded rate by works contractor.-(1) Notwithstanding anything contained in this Act, every dealer, other than the dealer who purchases*or receives goods from outside the State or imports goods from the outside the Country may, at his option, instead of paying tax in accordance with section 5, pay, on the total value of the works contract executed by him in a year, tax calculated at the following rate, namely:-
+(i) Civil works two per cent of the total contract contract: value of the civil works executed;
+(ii) Civil maintenance two per cent of the total contract works contract: value of the maintenance works executed;
+(iii) All other works Five per cent of the total contract contracts: value of the works executed.
+(2) Any dealer, who executes works contract, may apply to the assessing authority along with the first monthly return for the financial year or in the first monthly return after the commencement of the works contract, his option to pay the tax under sub-section (1) and shall pay the tax during the year in the monthly instalments and for this purpose, he shall furnish such return within such period and in such manner as may be prescribed.
+(3) The option exercised under sub-section (1) shall be final for that financial year.
+(4) A dealer, exercising option under sub-section (1) shall, so long as the option remains in force, not be required to maintain accounts of his business under this Act or the rules made there under except the records in original of the works contract, extent of their execution and payments received or receivable in relation to such works contract, executed or under execution.
+1. These words have been added by Section 3 (i) of the Amendment Act (21 of) 2007, with effect from 1st January 2007.
+2. Substituted for the words ‘four’ by Section 2 of the Amendment Act (4 of) 2012, notified in No. II (2)/CTR/145©/2012-GO.No.31 dated 10th March 2012, to come into force from that date. *. These words are inserted in sub-section (1) of Section 6 of the principal Act as per Gazette No 217 dated 14.10.2015.
+(5) The dealer, who pays tax under this section, shall not collect any amount by way of tax or purporting to be by way of tax and shall not be entitled to input tax credit on the goods purchased by him.
+Explanation.- For the purpose of this section "civil works contract" includes civil works of construction of new building, bridge, road, runway, dam or canal including any lining, tiling, painting or decorating which is an inherent part of the new construction and any repair, maintenance, improvement or up gradation of such civil works by means of fixing and laying of all kinds of floor tiles, mosaic tiles, slabs, stones, marbles, glazed tiles, painting, polishing, partition, wall panelling, interior decoration, false ceiling, carpeting and extra fittings, or any manner of improvement on an existing structure 6-A Payment of tax at compounded rate by brick manufacturers.- (1)Notwithstanding anything contained in this Act, every dealer manufacturing bricks may, at his option, instead of paying tax in accordance with the provisions of sub-section (2) of Section 3, pay tax, for each year, by way of composition the lumpsum linked with production capacity of each kiln as specified in the Seventh Schedule.
+(2) Every dealer, who opts for payment of tax under sub-section (1), shall apply to the assessing authority on or before the 30th day of April of the year or within thirty days of commencement of business, as the case may be and shall pay tax in advance during the year in monthly instalments and for this purpose, he shall furnish such returns, within such period and in such manner, as may be prescribed:
+Provided that for the year 2009-2010, every dealer who opts for payment of tax under sub-section (1) shall apply to the assessing authority within two months from the date of commencement of the Tamil Nadu Value Added Tax (Fourth Amendment) Act, 2009:
+Provided further that in respect of dealers referred to in the first proviso, the total turnover for the period prior to the date of opting for payment of tax under sub-section (1), shall be treated as the total turnover for that year and the excess input tax credit, if any, on that date shall lapse to the Government.
+(3) The option so exercised under sub-section (2) shall be final for that year and shall continue for subsequent years until the dealer becomes ineligible or withdraws his option in writing.
+(4) The dealer who pays tax under this section shall not collect any amount by way of tax or purporting to be by way of tax and shall not be entitled to input tax credit on goods purchased by him.
+(5) The dealer who purchases goods from such dealer shall not be entitled to input tax credit on the goods purchased by him.
+(6) Notwithstanding the operation of a brick kiln for a part of the year, the dealer owning the kiln and opted for payment of lumpsum shall be liable to make payment of lumpsum for the whole year, except when the dealer opts for payment of lumpsum for the first time after the commencement of the business, he shall be liable to pay lumpsum from the beginning of the month in which he exercises his option.
+Explanation.- For the purpose of this section, “brick manufacturer” means the manufacturer of brick specified in sub-item (a) or (b) of item (22) in Part-B of the First Schedule.”
+1. These words have been added by Section 3 (i) of the Amendment Act (21 of ) 2007, with effect from 1st January 2007.
+2. Added by Tamil Nadu Amendment Act 25 of 2009, notified to come into force on 1st September 2009.
+7. Levy of taxes on food and drinks - (1) Notwithstanding anything contained in this Act, but subject to the provisions of this Act,-
+(a) every dealer shall pay tax on the sale of ready to eat unbranded foods including sweets, savouries, unbranded non-alcoholic drinks and beverages served in or catered indoors or outdoors by star hotels recognized as such by Tourism Department of the State Government or Government of India and restaurants attached to such hotels at the rate of fourteen and half per cent of the taxable turnover; and
+(b) every dealer other than those mentioned in clause (a) whose total turnover is not less than rupees ten lakhs for a year, shall pay tax on the sale of ready to eat un-branded foods including sweets, savouries, un-branded non-alcoholic drinks and beverages served in or catered indoors or outdoors by hotels, restaurants, sweet-stalls, clubs, caterers and any other eating houses, at the rate of five per cent of the taxable turnover.
+Explanation I.- For the purpose of computing the total turnover under this sub-section, the purchase turnover liable to tax under section 12 of this Act, shall be added to the sales turnover.
+Explanation II.- For the purpose of computing the total turnover under this sub-section, the sales turnover of all business units in a common premises sharing the common kitchen or common employees shall be added to the sales turnover of the business unit having higher turnover.
+(2) The dealer, who pays tax under clause (a) of sub-section (1) shall be entitled to input tax credit on the goods specified in the First Schedule purchased by him in the State. 8 Payment of tax at compounded rate by hotels, restaurants, sweet-stalls and bakeries. - (1)(a) Notwithstanding anything contained in sub-section (1) of section 7, every dealer whose total turnover is not less than rupees ten lakhs but not more than rupees fifty lakhs for the year on the sale of ready to eat unbranded foods including sweets, savouries, unbranded non-alcoholic drinks and beverages served in or catered indoors or outdoors by hotels, restaurants, sweet-stalls, clubs, caterers and any other eating houses, may, at his option, instead of paying tax in accordance with the provisions of clause (b) of sub-section (1) of section 7, pay tax at the rate specified in the Third Schedule.
+Explanation.- For the purpose of computing the total turnover under this sub-section, the purchase turnover liable to tax under section 12 shall be added to the sales turnover.
+(b) Notwithstanding anything contained in clause (a) of subsection (1) of Section 3, every dealer in bakery products whose total turnover is not less than rupees ten lakhs but not more than rupees fifty lakhs for the year on the sale of un-branded bakery products and other ready to eat un-branded foods, may at his option, instead of paying tax in accordance with the provisions of sub-section (2) of Section 3 pay tax at the rate specified in the Third Schedule.
+(2) Every dealer, who opts for payment of tax under sub-section (1), shall apply to the assessing authority on or before the 30th day of April of the year or within thirty days of commencement of business, as the case may be, and shall pay tax in advance during the year in monthly instalments and for this purpose, he shall furnish such returns, within such period and in such manner, as may be prescribed.
+(3) The option so exercised under sub-section (2) shall be final for that year and shall continue for subsequent years until the dealer becomes ineligible or withdraws his option in writing.
+(4) A dealer liable to pay tax under sub-section (1) shall not collect any amount by way of tax or purporting to be by way of tax on the sale of food and drinks.
+(5) The dealer, who pays tax under this section, shall not be entitled to input tax credit on goods purchased by him. 9 Levy of tax on bullion and jewellery.-. (1) Notwithstanding anything contained in this Act, every dealer in bullion, precious stones, gold, platinum and silver jewellery including articles thereof, whatever be his turnover for the year, shall pay tax on every sale made by him within the State, at the rate specified in Part-A of the First Schedule.
+(2) The dealer, who pays tax under this section, shall be entitled to input tax credit on goods specified in the First Schedule purchased by him in the State. 10 Tax on goods purchased by dealers registered under Central Sales Tax Act, 1956 (Central Act 74 of 1956)-. Notwithstanding anything contained in this Act, every dealer registered under sub-section (3) of section 7 of the Central Sales Tax Act, 1956 shall, whatever be the quantum of his turnover, pay tax, for each year, in respect of the sale of goods with reference to the purchase of which he has furnished a declaration under sub-section (4) of section 8 of the said Central Act, in accordance with the provisions of this Act. *Omitted 11. Levy of tax on sugar-cane.--. (1) Notwithstanding anything contained in this Act, every dealer shall pay a tax on the last purchase of sugarcane, excluding sugarcane setts, in the State, at the rate specified in the Second Schedule.
+(2) The manufacturer of sugar shall not be entitled to input tax credit on the last purchase of sugarcane Omitted *
+
+**Citation candidates**
+
+- [[Provisions/tamil-nadu/2006-tamil-nadu-the-tamil-nadu-value-added-tax-act-02190288c2-7558fe02d966#Provision 12]]
+
+## Provision 12
+
+12. Levy of purchase tax.-- (1) Subject to the provisions of sub-section (1) of section 3, every dealer, who in the course of his business purchases from a registered dealer or from any other person, any goods (the sale or purchase of which is liable to tax under this Act), in circumstances in which no tax is payable by that registered dealer on the sale price of such goods under this Act, and either -
+(a) consumes or uses such goods in or for the manufacture of other goods for sale or otherwise; or
+(b) disposes of such goods in any manner other than by way of sale in the State; or
+(c) despatches or carries them to a place outside the State except as a direct result of sale or purchase in the course of inter-State trade or commerce or in the course of export out of the territory of India; or
+(d) installs and uses such goods in the factory for the manufacture of any goods,shall pay tax on the turnover relating to the purchase aforesaid at the rate specified in the Schedules to this Act. *. Section 11 of the Principal Act shall be omitted as per Gazette No 217 dated 14.10.2015. a t e n
+(2) Notwithstanding anything contained in clause (24) of section 2, the dealer who pays tax a under sub-section (1) shall be entitled to input tax credit on the goods specified in the m First Schedule. e
+
+## Provision 13
+
+13. deduction of tax at source in works contract.--. (1) Notwithstanding anything l contained in this Act, every person responsible for paying any sum to any dealer for execution of y works contract shall, at the time of payment of such sum, deduct an amount calculated, at the: following rate, namely:- -
+(i) civil works contract two per cent of the total amount payable to such dealer;
+(ii) civil maintenance two per cent of the total amount payable to works contract such dealer;
+(iii) All other works five per cent of the total amount payable contracts to such dealers:
+Provided that no deduction under sub-section (1) shall be made where --
+(a) no transfer of property in goods (whether as goods or in some other form) is involved in the execution of works contract; or
+(b) transfer of property in goods (whether as goods or in some other form) is involved in the execution of works contract in the course of inter-State trade or commerce or in the course of import; or
+(c) the dealer produces a certificate in such form as may be prescribed from the assessing authority concerned that he has no liability to pay or has paid the tax under section 5:
+Provided further that no such deduction shall be made under this section, where the amount or the aggregate of the amount paid or credited or likely to be paid or credited, during the year, by such person to the dealer for execution of the works contract including civil works contract does not or is not likely to, exceed rupees one lakh.
+Explanation.—For the purpose of this Section -
+(a) the term ‘ person’ shall include -
+(i) the Central or a State Government;
+(ii) a local authority;
+(iii) a corporation or body established by or under a Central or State Act;
+(iv) a company incorporated under the Companies Act, 1956 including a Central or State Government undertaking;
+(v) a society including a co-operative society;
+(vi) an educational institution; or
+(vii) a trust;
+(b) the term “civil works contract” shall have the same meaning as in the Explanation to Section 6
+(2) Any person making such deduction shall deposit the sum so deducted to such authority, in such manner and within such time, as may be prescribed.
+(3) Any person who makes the deduction and deposit, shall within fifteen days of such deposit, issue to the said dealer a certificate in the prescribed form for each deduction separately, and send a copy of the certificate of deduction to the assessing authority, having jurisdiction over the said dealer together with such documents, as may be prescribed.
+(4) On furnishing a certificate of deduction referred to in sub-section (3), the amount deposited under sub-section (2), shall be adjusted by the assessing authority towards tax liability of the dealer under section 5 or section 6 as the case may be, and shall constitute a good and sufficient discharge of the liability of the person making deduction to the extent of the amount deposited:
+Provided that the burden of proving that the tax on such works contract has already been deposited and of establishing the exact quantum of tax so deposited shall be on the dealer claiming the deduction.
+(5) Any person who contravenes the provisions of sub-section (1) or sub-section (2), shall pay, in addition to the amount required to be deducted and deposited, interest at two per cent per month of such amount for the entire period of default.
+(6) Where the dealer proves to the satisfaction of the assessing authority that he is not liable to pay tax under section 5, the assessing authority shall refund the amount deposited under sub-section
+(2), after adjusting the arrears of tax, if any, due from the dealer, in such manner as may be prescribed.
+(7) The tax or interest under this section shall become due without any notice of demand on the date of accrual for the payment by the person as provided under sub-sections (1) and (2).
+(8) If any person contravenes the provisions of sub-section (1) or sub-section (2), the whole amount of tax payable shall be recovered from such person and all provisions of this Act for the recovery of tax including those relating to levy of penalty and interest shall apply, as if the person is an assessee for the purpose of this Act. *13-A. Tax deductor identification number:- Any person liable to make deduction of tax under section 13 shall apply to such authority in such manner as may be prescribed and shall obtain a tax deductor identification number”.
+
+## Provision 14
+
+14. Reversal of tax credit.--. (1). Where a purchasing dealer has returned the goods to the seller for any reason, the input tax credit claimed already on the purchase by the dealer shall be liable to reversal of tax credit on such goods returned, in the manner as may be prescribed.
+(2) Where a selling dealer has received back the goods as a result of sales return or unfructified sale, the output tax paid or payable thereon will be reduced, adjusted or refunded in the manner as may be prescribed.
+
+## Provision 15
+
+15. Exempted sale.-- Sale of goods specified in the Fourth Schedule and the goods exempted by notification by the Government by any dealer shall be exempted from tax.
+16. Stage of levy of taxes in respect of imported and exported goods,--(1) In the case of goods imported into the State either from outside the territory of India or from any other State, the stage of levy of tax shall be deemed to commence at the stage of the sale or purchase effected immediately after the import of such goods;
+(2) In the case of goods exported out of the State to any place outside the territory of India or to any other State, the stage of levy of tax shall be deemed to conclude at the stage of sale or purchase effected immediately before the export of such goods:
+Provided that in the case of goods exported out of the State to any place outside the territory. of India, where the sale or purchase effected immediately before the export of such goods is undersub-section (3) of section 5 of the Central Sales Tax Act, 1956, a sale or purchase in the course of export, the series of sales or purchases of such goods shall be deemed to conclude at the stage of the sale or purchase immediately preceding such sale or purchase in the course of export.
+
+## Provision 17
+
+17. Burden of proof.--(1) For the purpose of assessment of tax under this Act, the burden of proving that any transaction or any turnover of a dealer is not liable to tax, shall lie on such dealer.
+(2) For the purpose of claim of input tax credit, the burden of proving such claim shall lie on such dealer.
+(3) Notwithstanding anything contained in this Act or in any other law for the time being in force, a dealer in any of the goods specified in the Second Schedule liable to pay tax in respect of the first sale in the State shall be the first seller of such goods and shall be liable to pay tax at the rate specified in the Second Schedule on his turnover of sale relating to such goods, unless he proves that the sale or purchase, as the case may be, of such goods had already been subjected to tax under this Act. *. Section -A was inserted as per Gazette No 217 dated 14.10.2015.
+
+## Provision 18
+
+18. Zero-rating.-. (1) The following shall be zero rate sale for the purpose of this Act, and shall be eligible for input tax credit or refund of the amount of the tax paid on the purchase of goods specified in the First Schedule including capital goods, by a registered dealer in the State, subject to such restrictions and conditions as may be prescribed:-
+(i) A sale as specified under sub-section (1) or (3) of section 5 of the Central Sales Tax Act, 1956 (Central Act 74 of 1956);
+(ii) Sale of goods to any registered dealer located in Special Economic Zone in the State,* for the purpose of use in manufacture, trading, production, processing, assembling, packaging or for use as packing material or packing accessories if such registered dealer has been authorised to establish such units by the authority specified by the Central Government in this behalf; and
+(iii) Sale of goods to International Organisations listed out in the Fifth Schedule.
+(2) The dealer, who makes zero rate sale, shall be entitled to refund of input tax paid *Omittedor Payable by him on purchase of those goods, which are exported as such or consumed or used in the manufacture of other goods that are exported as specified in sub-section (1), subject to such restrictions and conditions as may be prescribed.
+(3) Where the dealer has not adjusted the input tax credit or has not made a claim for refund within a period of one hundred and eighty days from the date of making zero rate sales accrual of such input tax credit, such credit shall lapse to Government.
+
+## Provision 19
+
+19. Input tax credit.-- (1) There shall be input tax credit of the amount of tax paid Omittedor Payable under this Act, by the registered dealer to the seller on his purchases of taxable goods specified in the First Schedule: * OmittedProvided that the registered dealer, who claims input tax credit, shall establish that the tax due On such purchases has been paid by him in the manner prescribed. * Omitted * Provided that the registered dealer, who claims input tax credit, shall establish that the tax due On purchase of goods has actually been paid in the manner prescribed by the registered dealer who sold such goods and that the goods have actually been delivered
+Provided further that the tax deferred under section 32 shall be deemed to have been paid under this Act for the purpose of this sub-section.*
+(2) Input tax credit shall be allowed for the purchase of goods made within the State from a registered dealer and which are for the purpose of -
+(i) re-sale by him within the State; or
+(ii) use as input in manufacturing or processing of goods in the State; or
+(iii) use as containers, labels and other materials for packing of goods in the State; or
+(iv) use as capital goods in the manufacture of taxable goods.
+(v) Omitted sale in the course of inter-State trade or commerce falling under sub-section (1) of section 8 of the Central Sales Tax Act, 1956 (Central Act 74 of 1956);
+(v) sale in the course of inter-State trade or commerce falling under sub-section (1) and (2) of section 8 of the Central Sales Tax Act, 1956 (Central Act 74 of 1956)
+(vi) Agency transactions by the principal within the State in the manner as may be prescribed Omitted Provided that Input Tax Credit shall be allowed in excess of three per cent of tax for the purpose specified in clause (v).
+(3) (a) Every registered dealer, in respect of purchases of capital goods, for use in the manufacture of taxable goods, shall be allowed input tax credit in the manner prescribed.
+(b) Deduction of such input tax credit shall be allowed only after the commencement of commercial production and over a period of three years in the manner as may be prescribed. After the expiry of three years, the un availed input tax credit shall lapse to Government.
+(c) Input tax credit shall be allowed for the tax paid under section 12 of the Act, subject to clauses (a) and (b) of this sub-section.
+(4) Input tax credit shall be allowed on tax paid *Omittedor Payable in the State on the purchase of goods, in excess of five percent three of tax relating to such purchases subject to such conditions as may be prescribed,-
+(i) for transfer to a place outside the State otherwise than by way of sale; or
+(ii) for use in manufacture of other goods and transfer to a place outside the State, otherwise than by way of sale:
+Provided that if a dealer has already availed input tax credit there shall be reversal of credit against such transfer.
+(5) (a) No input tax credit shall be allowed in respect of sale of goods exempted under section 15
+(b) No input tax credit shall be allowed on tax paid *Omittedor Payable in other States or Union Territories on goods brought into this State from outside the State. Omitted (c) No input tax credit shall be allowed on the purchase of goods sold as such or used in the manufacture of other goods and sold in the course of inter-State trade or commerce falling under sub-section (2) of section 8 of the Central Sales Tax Act, 1956.(Central Act 74 of 1956).
+(6) No input tax credit shall be allowed on purchase of capital goods, which are used exclusively in the manufacture of goods exempted under section 15.
+Provided that on the purchase of capital goods which are used in the manufacture of exempted goods and taxable goods, in put tax credit shall be allowed to the extent of its usage in the manufacture of taxable goods in the manner prescribed.
+(7) No registered dealer shall be entitled to input tax credit in respect of-
+(a) goods purchased and accounted for in business but utilised for the purpose of providing facility to the proprietor or partner or director including employees and in any residential accommodation; or
+(b) purchase of all automobiles including commercial vehicles, two wheelers and three wheelers and spare parts for repair and maintenance thereof, unless the registered dealer is in the business of dealing in such automobiles or spare parts; or
+(c) purchase of air-conditioning units unless the registered dealer is in the business of dealing in such units.
+(8) No input tax credit shall be allowed to any registered dealer in respect of any goods purchased by him for sale but given away by him by way of free sample or gift or goods consumed for personal use.
+(9) No input tax credit shall be available to a registered dealer for tax paid Omittedor Payable at the time of purchase of goods, if such-. This was omitted by Act No 5 of 2015 Tamil Nadu Value Added Tax (Amendment) Act, 2015 dated 31st March 2015. * These words are omitted as per Gazette No 217 dated 14.10.2015.
+(i) goods are not sold because of any theft, loss or destruction, for any reason, including natural calamity. If a dealer has already availed input tax credit against purchase of such goods, there shall be reversal of tax credit; or
+(ii) inputs destroyed in fire accident or lost while in storage even before use in the manufacture of final products; or
+(iii) inputs damaged in transit or destroyed at some intermediary stage of manufacture.
+(10) (a) The registered dealer shall not claim input tax credit until the dealer receives an original tax invoice duly filled, signed and issued by a registered dealer from whom the goods are purchased, containing such particulars, as may be prescribed, of the sale evidencing the amount of input tax.
+(b) If the original tax invoice is lost, input tax credit shall be allowed only on the basis of duplicate or carbon copy of such tax invoice obtained from the selling dealer subject to such conditions as may be prescribed.
+(11) In case any registered dealer fails to claim input tax credit in respect of any transaction of taxable purchase in any month, he shall make the claim before the end of the financial year or before ninety days from the date of purchase, whichever is later.
+(12) Where a dealer has availed credit on inputs and when the finished goods become exempt, credit availed on inputs used therein, shall be reversed.
+(13) Where a registered dealer without entering into a transaction of sale, issues an invoice, bill or cash memorandum to another registered dealer, with the intention to defraud the Government revenue, the assessing authority shall, after making such enquiry as it thinks fit and giving a reasonable opportunity of being heard, deny the benefit of input tax credit to such registered dealer who has claimed input tax credit based on such invoice, bill or cash memorandum from such date.
+(14) Where the business of a registered dealer is transferred on account of change in ownership or on account of sale, merger, amalgamation, lease or transfer of the business to a joint venture with the specific provision for transfer of liabilities of such business, then, the registered dealer shall be entitled to transfer the input tax credit lying unutilized in his accounts to such sold, merged, amalgamated, leased or transferred concern. The transfer of input tax credit shall be allowed only if the stock of inputs, as such, or in process, or the capital goods is also transferred to the new ownership on which credit has been availed of are duly accounted for, subject to the satisfaction of the assessing authority.
+(15) Where a registered dealer has purchased any taxable goods from another dealer and has availed input tax credit in respect of the said goods and if the registration certificate of the selling dealer is cancelled by the appropriate registering authority, such registered dealer, who has availed by way of input tax credit, shall pay the amount availed on the date from which the order of cancellation of the registration certificate takes effect. Such dealer shall be liable to pay, in addition to the amount due, interest at the rate of two per cent, per month, on the amount of tax so payable, for the period commencing from the date of claim of input tax credit by the dealer to the date of its payment.
+(16) The input tax credit availed by any registered dealer shall be only provisional and the assessing authority is empowered to revoke the same if it appears to the assessing authority to be incorrect, incomplete or otherwise not in order.
+(17) If the input tax credit determined by the assessing authority for a year exceeds tax liability for that year, the excess may be adjusted against any outstanding tax due from the dealer.
+(18) The excess input tax credit, if any, after adjustment under sub-section (17), shall be carried forward to the next year or refunded, in the manner, as may be prescribed.
+1. Substituted for the words “one and a quarter per cent” by Section 3 of the Second Amendment Act No 11 of 2013, effective from 28th May 2013.
+(19) Where any registered dealer has availed input tax credit and has goods remaining unsold at the time of stoppage or closure of business, the amount of tax availed shall be reversed on the date of stoppage or closure of such business and recovered.
+(20) Not withstanding any thing contained in this section, where any registered dealer has sold goods at a price lesser than the price of the goods purchased by him, the amount of the input tax credit over and above the output tax of those goods shall be reversed. *“ (21) Notwithstanding anything contained in sub-section (2), in the case of purchase of goods made within the State from a registered dealer who has availed fiscal incentive in the form of refund of gross or net output tax as Industrial Investment Promotion subsidy or soft loan sanctioned by the Government, input tax credit shall be allowed only to the extent of aggregate of output tax paid on the re-sale of such goods and the sale of goods manufactured out of such goods, within the State or in the course of inter-State trade or commerce”*
+
+## Provision 20
+
+20. Assessment of tax.-- The tax under this Act shall be assessed, levied and collected in such manner as may be prescribed..
+
+## Provision 21
+
+21. Filing of returns.- Every dealer, liable to pay tax under this Act, shall file return, in the prescribed form showing. the total and taxable turnover within the prescribed period in the prescribed manner, along with proof of payment of tax. The tax under this section shall become due without any notice of demand to the dealer on the date of receipt of the return or on the last date of the period for filing return as prescribed,
+
+## Provision 22
+
+22. Deemed Assessment and procedure to be followed by the assessing authority.- (1)The assessment in respect of the dealer shall be on the basis of return relating to his turnover submitted in the prescribed manner within the prescribed period.
+(2) The assessing authority shall accept the returns submitted for the year, by the dealer, if the returns are in the prescribed form and accompanied with the prescribed documents and proof of payment of tax. Every such dealer shall be deemed to have been assessed for the year on the 31st day of October of the succeeding year –
+Provided that in respect of such returns submitted for the years 2006-2007, 2007-2008, 2008-2009, 2009-2010 and 2010-2011, on which assessment order are not passed shall be deemed to have been assessed on the 30th day of June 2012.
+(3) Notwithstanding anything contained in sub-section (2), not exceeding twenty per cent of the total number of such assessments shall be selected by the Commissioner in such manner as may be prescribed for the purpose of detailed scrutiny regarding the correctness of the returns submitted by the dealer and in such cases, revision of assessment shall be made, wherever necessary. * (3-A) Notwithstanding anything contained in sub-section (2), the casual traders and the dealers in respect of whom the relevant assessment year is the first or the last year of business, shall be assessed on the basis of the scrutiny of the returns with reference to the books of accounts, registers, records and any other document and on such enquiry as the assessing authority may consider necessary”.
+(4) If no return is submitted by the dealer for any period of the year or if the return filed is in complete or incorrect, or if not accompanied with any of the documents prescribed or proof of payments of tax, the assessing authority shall, after making such enquiries as it may consider necessary, assess the dealer to the best of its judgment, subject to such conditions as may be prescribed, after the completion of that year:
+Provided that before taking action under this sub-section, the dealer shall be given a reasonable opportunity of being heard.
+(5) In addition to the tax assessed under sub-section (4), the assessing authority shall, in the order of assessment passed under sub-section (4) or by a separate order, direct the dealer to pay by way of penalty, a sum which shall be, one hundred and fifty percent of the difference of the tax assessed and the tax already paid as per the returns:
+Provided that no penalty under this sub-section shall be imposed after the period of six years from the date of assessment order * unless the dealer affected has had a reasonable opportunity of showing cause against such imposition.
+Explanation.—For the purpose of levy of penalty under this sub-section, the tax assessed on the following kinds of turnover shall be deducted from the tax assessed under sub-section (4):--
+(i) Any turnover representing additions to the turnover as per the returns made by the assessing authority without reference to any specific concealment of turnover;
+(ii) Any turnover estimated by the assessing authority with reference to any specific concealment of turnover as per the returns;
+(iii) Any turnover on which tax is paid at the concessional rate subject to the condition of furnishing any declaration but where such declaration could not be furnished at the time of assessment.
+(6) (a) Any dealer assessed under sub-section (4) may, within a period of thirty days from the date of service of the assessment order, apply to the assessing authority for re-assessment, along with the correct and complete return as prescribed. On such application, the assessing authority shall, if it is satisfied that the failure to submit the return in time was due to reasons beyond the control of the applicant, cancel the assessment made and make a fresh assessment on the basis of the return submitted:
+Provided that no application shall be entertained under this sub-section unless it is accompanied by satisfactory proof of the payment of tax admitted by the applicant to be due or any such instalment thereof as might have become payable, as the case may be. 1.. Substituted by Section 4 (3) of the Fifth Amendment Act, 23 of 2012, effective from the date to be notified and notified by the GO.No.82 has 19th June 2012 * The omission of the word “and” here is probably a drafting error. ** The omission of the word “and” here is probably a drafting error
+(b) If the amount of tax on the basis of the cancelled assessment has already been collected and if the amount of tax arrived at as a result of the fresh assessment is different from it, any amount over paid by the dealer shall be refunded to him without interest, or the further amount of tax, if any, due from him shall be collected in accordance with the provisions of this Act, as the case may be.
+(c) Penalty, if any, imposed and collected under sub-section (5), shall be refunded to the dealer without interest on cancellation of the order of original assessment.
+
+## Provision 23
+
+23. Procedure when Assessee claims identical question of law is pending before the High Court or Super Court.--(1) Notwithstanding anything contained in this Act, where an assessee claims that any question of law arising in his case for an assessment year, which is pending before the assessing authority (such case being hereafter in this section referred to as the relevant case) is identical with a question of law arising in his case for another assessment year, which is pending before the High Court or Supreme Court (such case being hereafter in this section referred to as the other case), he may furnish to the assessing authority a declaration in the prescribed form for verification in the prescribed manner and if the assessing authority agrees to apply in the relevant case the final decision on the question of law in the other case, he shall not raise such question of law in the relevant case.
+(2) The assessing authority may, by order, in writing, -
+(i) admit the claim of the assessee if it is satisfied that the question of law arising in the relevant case is identical with the question of law in the other case; or
+(ii) reject the claim if it is not satisfied.
+(3) Where a claim is admitted under sub-section (2), the assessing authority may pass an order disposing of the relevant case without awaiting the final decision on the question of law in the other case.
+(4) When the decision on the question of law in the other case becomes final, it shall be applied to the relevant case and the assessing authority shall, if necessary, amend the order referred to in sub-section (3) in conformity with such decision.
+(5) An order under sub-section (2) shall be final and shall not be called in question in any proceeding by way of appeal, reference or revision under this Act.
+Explanation. - ‘Case’ in relation to an assessee means any proceeding under this Act for the assessment of the turnover of the assessee or for the imposition of any penalty on him.
+
+## Provision 24
+
+24. Assessment of sales shown in accounts at low prices.--(1) If the assessing authority is satisfied that a dealer has, with a view to evade the payment of tax, shown in his accounts, sales or purchases of any goods, at prices which are abnormally low compared to the prevailing market price of such goods, it may, at any time within a period of *five Six years from the expiry of the year to which the tax relates, assess or reassess the dealer to the best of its judgement on the turnover of such sales or purchases after making such enquiry as it may consider necessary and after giving the dealer a reasonable opportunity to show cause against such assessment.
+(2) The provisions of sub-sections (3) to (8) of section 27, shall, as far as may be, apply to assessment or re-assessment under sub-section (1) as they apply to the re-assessment of escaped turnover under sub-section (1) of section 27.
+
 ## Provision 25
 
 25. Procedure to be followed in assessment of certain cases.—(1) If any dealer who is liable to pay tax under this act fails to submit return within the prescribed period, or if the return submitted by him appears to be assessing authority to be incomplete or incorrect, the assessing authority may, after making such enquires as it considers necessary, determined provisionally the tax payable by the dealer to the best of its judgment— *. In Sub-section (1) of Section 24 Six was substituted instead of five s as per Gazette No 217 dated 14.10.2015.
@@ -18,6 +253,9 @@ Provided that, before taking action under this sub-section on the ground that th
 (2) If the assessing authority has reason to believe that the tax determined by it for any period was based on too low a turnover or was made at too low a rate or was based on too high a turnover or was made at too high a rate it may enhance or reduce, as the case may be, such determination of tax:
 Provided that before making an enhancement of the tax payable as aforesaid, the assessing authority shall, give a reasonable opportunity to the dealer to show cause against such enhancement and make such enquiry as it may consider necessary.
 (3) The determination and collection of tax under this section shall be subject to such adjustment as may be prescribed on the completion of assessment in the manner prescribed.
+
+## Provision 26
+
 26. Assessment of legal representatives.-- Where a dealer dies, his executor, administrator, or other legal representative shall be deemed to be the dealer for the purposes of this Act and the provisions of this Act shall apply to him in respect of the business of the said deceased dealer, provided that, in respect of any tax or fee assessed as payable by any such dealer or any tax, or fee which would have been payable by him under this Act as if he had not died, the executor, administrator or other legal representative shall be liable only to the extent of the assets of the deceased in his hands.
 27. Assessment of escaped turnover and wrong availment of input tax credit (1) (a) Where, for any reason, the whole or any part of the turnover of business of a dealer has escaped assessment to tax, the assessing authority may, subject to the provisions of sub-section (3), at any time within a period of six years from the date of assessment, determine to the best of its judgment the turnover which has escaped assessment and assess the tax payable on such turnover after making such enquiry as it may consider necessary.
 (b) Where, for any reason, the whole or any part of the turnover of business of a dealer has been assessed at a rate lower than the rate at which it is assessable, the assessing authority may, at any time within a period of six years from the date of assessesment, reassess the tax due after making such enquiry as it may consider necessary.
@@ -36,11 +274,17 @@ Provided that no penalty shall be levied without giving the dealer a reasonable 
 (6) In computing the period of limitation for assessment or re-assessment under this section, the time during which the proceedings for assessment or re-assessment remained stayed under the orders of a Civil Court or other competent authority shall be excluded.
 (7) In computing the period of limitation for assessment or re-assessment under this section, the time during which any appeal or other proceeding in respect of any other assessment or reassessment is pending before the High Court or the Supreme Court involving a question of law having a direct bearing on the assessment or re-assessment in question, shall be excluded.
 (8) In computing the period of limitation for assessment or re-assessment under this section, the time during which any appeal or proceeding in respect of any assessment or re-assessment of the same or part of the turnover made under any other enactment was pending before any appellate or revisional authority or the High Court or the Supreme Court shall be excluded.
+
+## Provision 28
+
 28. Assessment of turnover not disclosed under compounding provisions.-- (1) Where for any reason, any part of the turnover of business of a dealer who has opted to pay tax under sub-section (4) of section 3 or section 6 or section 8 has escaped assessment from the tax, the assessing authority may, at any time within a period of six years from the date of assessment determine to the best of its judgment the turnover which has escaped assessment and re-assess the tax payable on the total turnover including the turnover already assessed under the said section.
 1. These words were substituted by Section 7 of the Amendment Act 2012, effective from 19th June 2012, as per GO.NO.82 for the words ‘five years from the date of order of assessment by the assessing authority. *. These words were substituted in Sub-section (4) of Section 27 as per Gazette No 217 dated 14.10.2015.
 (2) Before making the re-assessment under sub-section (1), the assessing authority may make such enquiry as it may consider necessary and give the dealer concerned a reasonable opportunity to show cause against such re-assessment.
 (3) The amount of tax already paid by the dealer concerned in pursuance of the option to compound under sub-section (4) of section 3 or section 6 or section 8 shall be adjusted towards the amount of tax due as the result of re-assessment under sub-section (1).
 (4) The provisions of sub-sections (3) to (8) of section 27 shall, as far as may be, apply to reassessment under sub-section (1) as they apply to the reassessment of escaped turnover under sub-section (1) of section 27.
+
+## Provision 29
+
 29. Assessment in cases of price variation.-- Notwithstanding anything contained in sections 27 and 28,-
 (a) if a dealer receives in any year any amount due to price variations, which would have been included in his turnover for any previous year if it had been received by him in that year, he shall, within thirty days from the end of the year in which such amount is received, submit a return in the prescribed form to the assessing authority and thereupon the assessing authority shall proceed to assess the tax payable on such amount.
 (b) if a dealer returns in any year any amount due to price variations, which would have been excluded in his turnover for any previous year if it had been returned by him in that year, he shall, within thirty days from the end of the year in which such amount is returned, submit a return in the prescribed form to the assessing authority and thereupon the assessing authority shall proceed to arrive at the quantum of the tax refundable on the amount returned by the dealer;
@@ -71,17 +315,32 @@ DECLARATION
 2. Tax Payer Identification Number (TIN) of the dealer: Certified that the following raw materials have been purchased by us from the above said dealer for the bonafide use of Tvl. Mukti (M.S. Dadha Foundation), Chennai for the manufacture of artificial limbs and calipers and supplied to the beneficiaries at free of cost. Value of Sl.No Description of goods Bill No. and date *Quantity of goods
 (1) (2) (3) Goods (4)
 (5)
+
+## Provision 31
+
 31. Power of Government to notify remission.-- The Government may, in such circumstances and subject to such conditions as may be prescribed, by notification, remit the whole or any part of the tax or penalty or interest or fee payable in respect of any period by any dealer under this Act. **G.O.(Ms) No 79, Commercial Taxes & Registration (B2) Department, dated 15.10.2014. * The word “below” was inserted in sub-section (3) of Section 30 and the above coloumn was inserted as per G.O Ms. No. 123 CT & R (B2) Dated 17th Dec 2015.
+
+## Provision 32
+
 32. Power of Government to notify deferred payment of tax.--(1) The Government may, in such circumstances and subject to such conditions as may be prescribed, by notification whether prospectively or retrospectively, defer the payment, by any industrial unit in the pipeline, of the whole or any part of the tax payable in respect of any period.
 Explanation.- For the purpose of this sub-section, the term ‘industrial unit in the pipeline’ means an industry which, is registered as an industrial unit with an industrial agency of the State or Central Government or has obtained allotment of land or purchased land for the factory or has applied for finance from a financial institution for its activities, as on the date to be specified by the Government in this behalf.
 (2) The Government may, by general or special order, authorise the Territorial Deputy Commissioner to exercise such of their powers specified in sub-section (1).
 (3) Notwithstanding anything contained in this Act, the deferred payment of tax under sub-section (1), shall not attract interest under sub-section (3) of section 42, provided the conditions laid down for payment of the tax deferred are satisfied.
+
+## Provision 33
+
 33. Remission of tax deemed to be deferred payment of tax.--(1) Notwithstanding anything contained in this Act, all remission of tax made for a specified period or for any specified amount of tax under sub-section (4) of section 17 of the Tamil Nadu General Sales Tax Act, 1959 ( Tamil Nadu Act I of 1959) in so far as the unexpired period of such remission or balance amount of tax remitted, as the case may be, shall be deemed to be deferred payment of tax under section 32. The tax payable in respect of the unexpired period of such remission or balance amount of tax remitted shall be paid in such manner as may be prescribed:
 Provided that the Government may, if it considers necessary, on application from any industrial unit availing such remission, allow such unit to continue such remission for the unexpired period or till the balance of amount of tax remitted, whichever is earlier.
 (2) Notwithstanding any thing contained in this Act, the deferred payment of tax under sub-section (1) shall not attract interest under sub-section (3) of section 42, provided the conditions laid down for payment of the tax deferred are satisfied.
 1. Substituted by Tamil Nadu Amendment Act 18 of 2009, with effect from 30th July 2008.
 (3) Notwithstanding any thing contained in this Act, the Government may, in such circumstances and subject to such conditions as may be prescribed, by notification, exempt the whole or any part of the tax payable for any period and sale of goods made to or purchase of goods made by a new industrial unit, in respect of which the Government have already notified exemption of tax under the Tamil Nadu General Sales Tax Act, 1959 (Tanuk Nadu Act I of 1959) and such exemption on purchases or sales shall be by way of refund of tax paid on purchases made by or sales made to such industrial unit in the manner prescribed.
+
+## Provision 34
+
 34. Liability of tax of persons and observing restrictions and conditions notified under Section 30 or Section 31.- If any restriction or condition notified under section 30 or 31 is contravened or is not observed by a dealer, the sales or purchases of such dealer may, with effect from the commencement of the year in which such contravention or non-observance took place, be assessed to tax or taxes under the appropriate provisions of this Act as if the provisions of the notifications under section 30 or 31 did not apply to such sales or purchases.
+
+## Provision 35
+
 35. Liability of Firms.-- (1) Where any firm is liable to pay any tax or other amount under this Act, the firm and each of the partners of the firm shall be jointly and severally liable for such payment.
 (2) Where a partner of a firm liable to pay any tax or any amount under this Act retires, he shall, notwithstanding any contract to the contrary, be liable to pay the t ax or other amount remaining unpaid at the time of his retirement and any tax or other amount due up to the date of retirement, though un-assessed.
 
@@ -90,7 +349,13 @@ Provided that the Government may, if it considers necessary, on application from
 36. Liability to tax of partitioned Hindu family, dissolved Firm, etc.- Where a dealer is a Hindu undivided family, firm, or other association of persons, and such family, firm or association is partitioned, or dissolved, as the case may be,—
 (a) the tax payable under this Act by such family, firm, or association of persons for the period up to the date of such partition or dissolution shall be assessed as if no such partition or dissolution had taken place and all the provisions of this Act shall apply accordingly; and
 (b) every person who was at the time of such partition, or dissolution a member or partner of the Hindu undivided family, firm, or association of persons and the legal representative of any such person who is deceased shall, notwithstanding such partition or dissolution, be jointly and severally liable for the payment of the tax, penalty or other amount payable under this Act by such family, firm or association of persons, whether assessment is made prior to or after such partition, or dissolution.
+
+## Provision 37
+
 37. Liability to tax private Company on winding up.-- Where a dealer is a private company and such company is wound up, every person who was a director of such company at the time of such winding up shall, notwithstanding such winding up, be jointly and severally liable for the payment of tax, penalty or other amount payable under this Act by such company whether assessment is made prior to or after such winding up unless he proves that the non-payment of tax cannot be attributed to any gross neglect, misfeasance or breach of duty on his part in relation to the affairs of the Company.
+
+## Provision 38
+
 38. Registration of Dealers.-- (1) (a) Every dealer, who purchases goods within the State and effects the sale of those goods within the State and whose total turnover any year is not less than ten lakhs of rupees and every other dealer whose total turnover in a year is not less than five lakhs of rupees shall, and
 1. By Section 7 of the Amendment Act (21 of ) 2007, with effect from 1st January 2007, the words ‘whose total turnover in respect of purchase and sale within the State’ were substituted by these words.
 (b) any other dealer or person intending to commence business may, get himself registered under this Act.
@@ -116,6 +381,9 @@ Provided that the Government may, if it considers necessary, on application from
 (b) may be subject to such restrictions and conditions as may be specified in the notification.
 (7) The Government may, by notification, cancel or vary any notification issued under subsection (5).
 (8) Nothing contained in this section shall apply to any State Government or Central Government.
+
+## Provision 39
+
 39. Procedure for registration.-- (1) An application for registration shall be made to such authority, in such manner and within. such period as may be prescribed and shall be accompanied by a fee of *One Thousand Rupees five hundred rupees for the principal place of business and in addition, a further fee of *One Thousand Rupees fifty rupees in respect of each of the places of business other than the principal place of business.
 (2) If the authority granting certificate of registration is satisfied that the application is in order, it shall register the applicant and grant to him a certificate of registration in the prescribed form specifying all his places of business with copies for each of his place of business other than the principal place of business.
 (3) A certificate issued under sub-section (2) shall take effect from such date as may be specified.
@@ -138,7 +406,13 @@ Explanation.- For the purposes of sub-section (1), any State Government or the C
 (ii) where the excess amount has been collected wilfully and knowing that it was not due to be collected, one hundred and fifty per cent of the amount collected:
 Provided that no proceedings under this sub-section shall be commenced after a period of six years from the date of assessment::
 Provided further that no prosecution for an offence under sub-section (2) of section 71 shall be instituted in respect of the same facts on which a penalty has been imposed under this sub-section.
+
+## Provision 41
+
 41. Forfeiture of tax collected.-=- If any person collects any amount by way of tax and his turnover for the year falls short of the taxable limit specified under this Act, the sum so collected shall be remitted to the Government and forfeited, after deducting the eligible input tax credit claim, if any, on the corresponding purchases. Gazette No 217 dated 14.10.2015.
+
+## Provision 42
+
 42. Payment and recovery of tax, penalty, etc.--(1) Save as otherwise provided for in section 21, the tax assessed or has become payable under this Act from a dealer or person and any other amount due from him under this Act shall be paid in such manner and in such instalments, if any, and within such time as may be specified in the notice of assessment, not being less than thirty days from the date of service of the notice. The tax under section 21 shall be paid without any notice of demand. In default of such payment, the whole of the amount outstanding on the date of the default shall become immediately due and shall be a charge on the properties of the person or persons liable to pay the tax or penalty or interest under this Act.
 (2) Any tax assessed on or has become payable by, or any other amount due under this Act from a dealer or person and any fee due from him under this Act, shall, subject to the claim of the Government in respect of land revenue and the claim of the Agriculture and Rural Development Bank in regard to the property mortgaged to it under sub-section (2) of section 28 of the Tamil Nadu Co-operative Societies Act, 1983 (Tamil Nadu Act 30 of 1983), have priority over all other claims against the property of the said dealer or person and the same may without prejudice to any other mode of collection be recovered, --
 (a) as land revenue, or
@@ -153,11 +427,24 @@ Provided further that where a dealer or person has preferred an appeal or revisi
 2. effective from Act No.11-2013 dated 29.05.2013.
 (5) Where the tax paid under this Act is found to be in excess on assessment or revision of assessment, or as a result of an order passed in appeal, revision or review, the excess amount shall be refunded to the dealer after adjustment of arrears of tax, if any, due from him. Where the excess amount is not refunded to the dealer within a period of ninety days from the date of the order of assessment or revision of assessment and in the case of order passed in appeal, revision or review within a period of ninety days from the date of order giving effect to such order passed in appeal, revision or review, the Government shall pay by way of interest, where the amount refundable is not less than one hundred rupees, a sum equal to a sum calculated at the rate of half per cent or part thereof of such amount for each month or part thereof after the expiry of the said period of ninety days.,
 Explanation.—For the purpose of this section, the expression “order passed in appeal, revision or review” shall not include order passed in such appeal, revision or review with direction to make fresh assessment order.
+
+**Citation candidates**
+
+- [[Statutes/tamil-nadu/1983-tamil-nadu-the-tamil-nadu-co-operative-societies-act-00d2cf2fac-b1b172cdf514]]
+
+## Provision 43
+
 43. Transfers to defraud revenue void.-- Where, during the pendency of any proceedings under this Act or after the completion thereof, any dealer creates, a charge on, or parts with the possession by way of sale, mortgage, gift, exchange or any other mode of transfer whatsoever of any of his assets in favour of any other person, with the intention to defraud the revenue, such charge or transfer shall be void as against any claim in respect of any tax, or any other sum payable by the dealer as a result of the completion of the said proceeding or otherwise:
 Provided that, such charge or transfer shall not be void if it is made -
 (a) for adequate consideration and without notice of the pendency of such proceeding under this Act or, as the case may be, without notice of such tax or other sum payable by the dealer; or
 (b) with the previous permission of the assessing authority.
+
+## Provision 44
+
 44. Recovery of penalty or intrest.-- Any penalty or interest payable under this Act, shall be deemed to be tax under this Act, for the purposes of collection and recovery and shall be without prejudice to the institution of any proceeding for an offence under this Act, or for the recovery of the entire amount remaining unpaid under this Act.
+
+## Provision 45
+
 45. Further mode of recovery.-- (1) The assessing authority may, at any time or from time to time, by notice in writing a copy of which shall be forwarded to the dealer at his last address known to the assessing authority require -( a) any person from whom money is due or may become due to the dealer, or to any person who has become liable to pay any amount due under this Act; or ( b) any person who holds or may subsequently hold money for, or on account of the dealer or other person who has become liable to pay any amount due under this Act, to pay to the assessing authority either forthwith upon the money becoming due or being held at or within the time specified in the notice, (not being before the money becomes due or is held) so much of the money as is sufficient to pay the amount due by the dealer or other person in respect of the arrears that have become payable under this Act or the whole of the money when it is equal to or is less than the arrears aforesaid.
 (2) The assessing authority may, at any time, or from time to time, amend or revoke any such notice or extend the time for making any payment in pursuance of the notice.
 (3) Any person making any payment in compliance with a notice under this section shall be deemed to have made the payment under the authority of the dealer and the receipt of the assessing authority shall constitute a good and sufficient discharge of the liability of such person to the extent of the amount referred to in the receipt.
@@ -165,8 +452,14 @@ Provided that, such charge or transfer shall not be void if it is made -
 (5) Where any person to whom a notice under this section is served, objects to it by a statement in the prescribed form that the sum demanded or any part thereof is not due by him to the dealer or that he does not hold any money for or on account of the dealer, then, nothing contained in this section shall be deemed to require such person to pay the sum demanded or part thereof, as the case may be, to the assessing authority, but if it is discovered that such statement was false in any material particular, such person shall be personally liable to the assessing authority to the extent of his own liability to the dealer on the date of the notice or to the extent of the liability of the dealer for the amount due under this Act, whichever is less.
 (6) Any amount which a person required to pay to the assessing authority or for which he is personally liable to the assessing authority under this section shall, if it remains unpaid, be a charge on the properties of the said person and may be recovered as if it were an arrear of land revenue.
 Explanation. - For the purposes of this section, the amount due to a dealer or money held for or on account of a dealer by any person shall be computed after taking into account such claims, if any, as may have fallen due for payment by such dealer to such person and as may be lawfully subsisting.
+
+## Provision 46
+
 46. Recovery of tax where business of a dealer is transferred.--Where the ownership, of the business of a dealer liable to pay tax or other amount, is transferred, any tax or other amount payable under this Act in respect of such business and remaining unpaid at the time of the transfer and any tax or other amount due up to the date of transfer, though un-assessed, may, without prejudice to any action that may be taken for its recovery from the transferor, be recovered from the transferee as if he were the dealer liable to pay such tax or other amount:
 Provided that the recovery from the transferee of the arrears of taxes due for the period prior to the date of the transfer shall be limited to the value of the assets he obtained by transfer.
+
+## Provision 47
+
 47. Rounding off of turnover, tax, etc.--The amount of turnover, tax, fee, penalty, fine or any other sum payable, and the amount of refund due, under this Act shall be rounded off to the nearest rupee and, for this purpose, where such amount contains a part of a rupee consisting of paise, then, if such part is fifty paise or more, it shall be increased to one rupee and if such part is less than fifty paise, it shall be ignored.
 Explanation.- If the total turnover of a dealer consists of several items of turnover liable to tax at different rates each such item of turnover shall be rounded off as provided in this section.
 48. Appointment of Commissioner of Commercial Taxes, Additional Commissioners of Commercial Taxes, Appellate Joint Commissioners of Commercial Taxes, Joint Commissioners of Commercial Taxes, Appellate Deputy Commissioners of Commercial Taxes, Deputy Commissioners of Commercial Taxes and Assistant Commissioner of Commercial Taxes.-- The Government may appoint a Commissioner of Commercial Taxes and as many Additional Commissioners of Commercial Taxes, Appellate Joint Commissioners of Commercial Taxes, Joint Commissioners of Commercial Taxes, Joint Commissioners of Commercial Taxes (Enforcement), Appellate Deputy Commissioners of Commercial Taxes, Territorial Deputy Commissioners of Commercial Taxes, Administrative Deputy Commissioners of Commercial Taxes, Deputy Commissioners of Commercial Taxes (Assessment), Deputy Commissioners of Commercial Taxes (Enforcement) and Assistant Commissioners Commercial Taxes, as they think fit, for the purpose of performing the functions respectively conferred on them by or under this Act. The Commissioner of Commercial Taxes shall perform the functions conferred on him throughout the State, and the other officers shall perform their functions within such local limits as the Government or any authority or officer empowered in this behalf, may assign to them. 48-A. Clarification and Advance Ruling.—(1) The Government may constitute a State Level Authority for Clarification and Advance Ruling, (hereinafter in this section, referred to as the Authority) comprising of the Commissioner of Commercial Taxes and two Additional Commissioners to clarify, any point concerning the rate of tax, on an application by a registered dealer:
@@ -188,6 +481,9 @@ Provided that no application shall be rejected under this sub-section without gi
 (3) Notwithstanding anything contained in the Tamil Nadu Rent and Revenue Sales Act, 1839,. (Central Act VII 1839), the Territorial Deputy Commissioner and the Deputy Commissioner (Assessment), in the exercise of the powers conferred by sub-section (2), shall be subject to the control and superintendence of the Joint Commissioner having jurisdiction and the Commissioner.
 (4) The Territorial Deputy Commissioner and the Deputy Commissioner (Assessment), may subject to the control and superintendence of the Joint Commissioner and the Commissioner, delegate the powers vested in them under sub-sections (1) and (2), to any officer not below the rank of an Deputy Commercial Tax Officer placed under their authority and the provisions of sub-section (1) and sub-section
 (2) shall apply to such officer as they apply to the Territorial Deputy Commissioner and the Deputy Commissioner (Assessment).
+
+## Provision 50
+
 50. Constitution of Appellate Tribunal.-- (1) The Government shall constitute an Appellate Tribunal consisting of, subject to the provisions of sub-section (2), a Chairman and two other members to exercise the functions conferred on the Appellate Tribunal by or under this Act. The Chairman shall be a Judicial Officer not below the rank of a District Judge and the other two members shall possess such qualifications as may be prescribed.
 (2) Notwithstanding anything contained in sub-section (1), the Government may, from time to time, appoint such number of persons to be additional members of the Appellate Tribunal as the Government may deem necessary and for such period as may be specified in this behalf:
 Provided that as nearly as may be one half of such additional members shall be Judicial Officers not below the rank of a Subordinate Judge and the remaining additional members shall possess such qualifications as may be prescribed.
@@ -234,6 +530,9 @@ Provided that at the hearing of any appeal, the Assistant Commissioner (Assessme
 (4) Notwithstanding that an appeal has been preferred under sub-section (1), the tax shall be paid in accordance with the order of assessment against which the appeal has been preferred:
 Provided that the Appellate Deputy Commissioner may, in his discretion, give such directions as he thinks fit, in regard to the payment of the tax before the disposal of the appeal, if the appellant furnishes sufficient security to his satisfaction, in such manner, as may be prescribed:
 Provided further that the directions given under the first proviso shall stand vacated, if no order is passed under sub-section (3) within a period of one hundred and eighty days of the issue of order under the said proviso.
+
+## Provision 53
+
 53. Special powers of Joint Commissioner.-- (1) The Joint Commissioner may, of his own motion, call for and examine an order passed or proceeding recorded by the appropriate authority under section 22, section 24, section 26, sub-sections (1), (2), (3) and (4) of section 27, section 28 or section 29 and if such order or proceeding recorded is prejudicial to the interests of revenue, may make such inquiry or cause such inquiry to be made and, subject to the provisions of this Act, may initiate proceedings to revise, modify or set aside such order or proceeding and may pass such order thereon as he thinks fit.
 (2) The Joint Commissioner shall not initiate proceedings against any such order or proceeding referred to in sub-section (1), if—
 (a) the time for appeal against the order has not expired;
@@ -244,6 +543,9 @@ Provided that if the order passed or proceeding recorded by the appropriate auth
 2. Substituted for ‘more than five years have expired after the passing of the order’ by Section 9 of the Fifth Amendment Act 23 of 2012, notified by G.O. No. 82 as effective from 19th June 2012.
 (3) No order under this section adversely affecting a person shall be passed unless that person has had a reasonable opportunity of being heard.
 (4) In computing the period referred to in clause (c) of sub-section (2), the time during which the proceedings before the Deputy Commissioner remained stayed under the orders of a Civil Court or other competent authority shall be excluded.
+
+## Provision 54
+
 54. Powers of revision of Joint Commissioner.-- (1) Any person objecting to an order passed Or Proceeding recorded under this Act for which an appeal has not been provided for in section 51 or section 52 may within a period of thirty days from the date on which a copy of the order or proceeding was served on him, in the manner prescribed file an application for revision of such order or proceeding to the Joint Commissioner:
 Provided that the Deputy Commissioner may within a further period of thirty days admit an application for revision presented after the expiration of the first mentioned period of thirty days, if he is satisfied that the applicant had sufficient cause for not presenting the application within the first mentioned period.
 (2) An application for revision shall be in the prescribed form and shall be verified in the prescribed manner.
@@ -251,6 +553,9 @@ Provided that the Deputy Commissioner may within a further period of thirty days
 (4) Notwithstanding that an application has been preferred under sub-section (1), the tax, fee or other amount shall be paid in accordance with the order or proceeding against which the application has been preferred:
 Provided that the Joint Commissioner may in his discretion give such directions as he thinks fit, in regard to the payment of such tax, fee or other amount before the disposal of revision, if the applicant furnishes sufficient security to his satisfaction in such form and in such manner as may be prescribed.
 (5) No order under this section adversely affecting a person shall be passed unless that person has had a reasonable opportunity of being heard.
+
+## Provision 55
+
 55. Special powers of Additional Commissioner.--(1) The Additional Commissioner may, of his own motion, call for and examine an order passed or proceeding recorded by the appropriate authority under section 22, section 24, section 26, sub-sections (1), (2), (3) and (4) of section 27, section 28 or section 29 or an order passed by the Deputy Commissioner under section 53 or sub-section
 (3) of section 54 and if such order or proceeding recorded is prejudicial to the interests of revenue, may make such inquiry or cause such inquiry to be made and, subject to the provisions of this Act, may initiate proceedings to revise, modify or set aside such order or proceeding and may pass such order thereon as he thinks fit.
 1. Substituted by Tamil Nadu Amendment Act 18 of 2009, with effect from 30th July 2008.
@@ -261,6 +566,9 @@ Provided that the Joint Commissioner may in his discretion give such directions 
 Provided that if the order passed or proceeding recorded by the appropriate authority or Joint Commissioner referred to in sub-section (1) involves an issue on which the High Court has given its decision adverse to the revenue in any other proceedings, and an appeal to the Supreme Court against the order of the High Court is pending, the period of time between the date of the above said order of the High Court and the date of the order of the Supreme Court, shall be excluded in computing the period referred to in clause (c).
 (3) No order under this section adversely affecting a person shall be passed unless that person has had a reasonable opportunity of being heard.
 (4) In computing the period referred to in clause (c) of sub-section (2), the time during which the proceedings before the Joint Commissioner remained stayed under the orders of a Civil Court or other competent authority shall be excluded.
+
+## Provision 56
+
 56. Power to transfer appeals.--- (1) The Chairman of the Appellate Tribunal may, either suo motu or on application, for reasons to be recorded in writing, transfer an appeal pending before an Appellate Joint Commissioner to another Appellate Joint Commissioner or an appeal pending before an Appellate Deputy Commissioner to another Appellate Deputy Commissioner.
 (2) The Chairman of the Appellate Tribunal, may, when exercising the powers under sub-section (1) direct the stay of further proceedings before an Appellate Joint Commissioner or an Appellate Deputy Commissioner, as the case may be.
 (3) No order under this section adversely affecting a person shall be passed unless that person has had an opportunity of being heard.
@@ -272,6 +580,9 @@ Provided that the Additional Commissioner may within a further period of thirty 
 (3) On admitting an application for revision, the Additional Commissioner may call for and examine the record of the order against which the application has been preferred and may make such inquiry or cause such inquiry to be made and, subject to the provisions of this Act, pass such order thereon, as he thinks fit. Such an order shall be final and shall not be liable to be questioned in any court of law.
 (4) Notwithstanding that an application has been preferred under sub-section (1), the tax, fee, or other amount shall be paid in accordance with the order against which the application has been preferred.
 (5) No order under this section adversely affecting a person shall be passed unless that person has had reasonable opportunity of being heard.
+
+## Provision 58
+
 58. Appeal to Appellate Tribunal.--(1) Any officer prescribed by the Government or any person objecting to an order passed by the Appellate Deputy Commissioner under sub-section (3) of section 51, or by the Appellate Joint Commissioner under sub-section (3) of section 52, or by the Joint Commissioner under sub-section (1) of section 53, may,--
 (a) within a period of one hundred and twenty days, in the case of an officer so prescribed by Government.
 (b) within a period of sixty days, in the case of any other person, from the date on which the order was served, appeal against such order to the Appellate Tribunal:
@@ -303,6 +614,9 @@ Provided that no such application shall be preferred more than once in respect o
 (8) Except as provided in the rules made under this Act, the Appellate Tribunal shall not have power to award costs to either of the parties to the appeal or review.
 (9) Every order passed by the Appellate Tribunal under sub-section (4) or (7) shall be communicated in the manner prescribed to the appellant, the respondent, the authority from whose order the appeal was preferred, the Deputy Commissioner if he is not such authority, and the Commissioner.
 (10) Every order passed by the Appellate Tribunal under sub-section (4) shall, subject to the provisions of sub-section (7) and section 60, be final.
+
+## Provision 59
+
 59. Appeal to the High Court.-- (1)Any person objecting to an order passed by the {Additional} Commissioner under section 55 may, within a period of ninety days from the date on which the order was served on him, appeal against such order to the High Court.
 (2) The appeal shall be in the prescribed form and shall be verified in the prescribed manner.
 (3) In disposing of an appeal, the High Court may, after giving the appellant a reasonable opportunity of being heard,--
@@ -328,10 +642,19 @@ Provided that no petition shall be dismissed unless the petitioner has had a rea
 (7) (a) The petitioner or the respondent may apply for review of any order passed by the High Court under clause (a) of sub-section (4) on the basis of the discovery of new and important facts which after the exercise of due diligence were not within his knowledge or could not be produced by him when the order was made. 1 Substituted by Tamil Nadu Amendment Act 18 of 2009, with effect from 30th July 2008
 (b) The application for review shall be preferred within such time, and in such manner as may be prescribed, and shall, where it is preferred by any party other than the Deputy Commissioner, be accompanied by such fee as may be prescribed.
 (8) In respect of every petition or application preferred under sub-section (1), or clause (a) of sub-section (7), respectively, the costs shall be in the discretion of the High Court. 64..—(1) Every person registered under this Act, every dealer liable
+
+## Provision 61
+
 61. Petitions and appeals to the High Court to be heard by a Bench of not less than two judges.-- Every appeal preferred to the High Court under section 59 and every petition under section 60 shall be heard by a Bench of not less than two Judges, and in respect of such appeal or petition the provisions of section 98 of the Code of Civil Procedure, 1908 (Central Act V of 1908) shall, so far as may be, apply.
+
+## Provision 62
+
 62. Amendment of order of assessment etc.--(1) Where as a result of any order passed in appeal, revision or review under this Act, any change becomes necessary, in the order of assessment, the appropriate appellate authority, or revising or reviewing authority may authorise the assessing authority to amend the order of assessment accordingly and on such amendment being made, any amount overpaid by the assessee shall be refunded to him without interest, or the further amount of tax, if any, due from him shall be collected in accordance with the provisions of this Act, as the case may be.
 (2) Pending the exercise of the powers of appeal, revision or review, the appropriate appellate authority, or revising or reviewing authority may, on application made by the assessing authority, stay the refund to the assessee of any amount overpaid, in pursuance of the order which is the subject matter of appeal, revision or review.
 (3) Pending the exercise of the powers of review, the reviewing authority may, on application made by the assessee, stay the collection of further amount of tax due from the assessee, in pursuance of the order which is the subject matter of review before the disposal of the review application, if the assessee furnishes sufficient security to its satisfaction, in such form and in such manner as may be prescribed.
+
+## Provision 63
+
 63. Production of accounts.-- (1) Every dealer, liable to pay tax under this Act, shall make available to the assessing authority any account, register, record or other document relating to the day-to-day transaction of his business.
 (2) The Appellate Deputy Commissioner or the Appellate JointCommissioner shall not, for the first time, receive in evidence on behalf of any dealer in any appeal, such account, register, record or document as is mentioned in sub-section (1), unless for reasons to be recorded in writing, he considers that such account, register, record or document is genuine and that the failure to produce the same before the assessing authority was for reasons beyond the control of the dealer.
 (3) Except as provided in sub-section (2), no appellate authority, or revising or reviewing authority shall, for the first time, receive in evidence on behalf of the dealer any such account, register, record or document as is mentioned in sub-section (1).
@@ -339,6 +662,9 @@ Explanation.- Nothing in this section shall apply to accounts which are built up
 Explanation.—For the purpose of this section “Accountant” means, a chartered accountant as defined in the Chartered Accountants Act, 1949 (Central Act 38 of 1949) or a cost accountant as defined in the Cost and Works Accountants Act, 1959 (Central Act 23 of 1959).
 (2) If such registered dealer fails to get his accounts audited and submit a report of such audit within the prescribed period, as required in sub-section (1), the assessing authority may, after giving a reasonable opportunity of being heard, direct such registered dealer to pay by way of penalty of such of rupees ten thousand, in addition to any tax payable, in respect of the said period:
 Provided that, this section shall not apply to the departments of Central and State Governments, local authorities, the railway administration as defined under the Railways Act, 1989 (Central Act 24 of 1989), the Tamil Nadu State Road Transport Corporations and similar such registered dealers, as way be notified by the Government.
+
+## Provision 64
+
 64. Maintenance of upto date, true and correct accounts and record by dealers.-- (1) Every person registered under this Act, every dealer liable to get himself registered under this Act, and every other dealer who is required so to do by the prescribed authority by notice served in the prescribed manner, shall keep and maintain an up-to-date, true and correct account showing full and complete particulars of his business and such other records as may be prescribed in any of the languages specified in the Eighth Schedule to the Constitution or in English, showing such particulars as may be prescribed and different particulars as may be prescribed for different classes of dealers.
 (2) (a) Every registered dealer shall keep at the place of business specified in the certificate of registration, books of account for the current year. If more than one place of business in the State is specified in the certificate of registration, the books of account relating to each place of business for the current year shall be kept in the place of business concerned.
 (b) Every registered dealer shall also ordinarily keep the books of account for the previous *Six five years at such place or places as he may notify to the registering authority. If the registered dealer decides to change the place or places so notified, he shall, before effecting such change, notify the same to the registering authority.
@@ -362,7 +688,13 @@ Provided that no residential accommodation not being a place of business-cum-res
 (3) If any such officer has reason to suspect that any dealer is attempting to evade the payment of any tax, fee or other amount due from him under this Act, he may, for reasons to be recorded in writing, seize such accounts, registers, records or other documents of the dealer as he may consider necessary, and shall give the dealer a receipt for the same. The accounts, registers, records and documents so seized shall be retained by such officer only for so long as may be necessary for their examination and for any inquiry or proceeding under this Act.
 (4) Any such officer shall, for the purposes of sub-section (2) or sub-section (3), also have power to enter and search any office, shop, godown, vessel, vehicle, building or place belonging to any other dealer or any other person, if such officer has reason to believe that a dealer keeps, or is keeping any of his goods, accounts, registers, records or other documents in such office, shop, godown, vessel, vehicle, building or place.
 Explanation.- It shall be open to the Government to prescribe different classes of officers for the purpose of taking action under sub-sections (1), (2) and (3).
+
+## Provision 66
+
 66. Powers to inspect goods delivered to a carrier or bailee.-- Where the goods are delivered to a carrier or a bailee for transmission, the movement of the goods shall be deemed to commence at the time of such delivery and terminate at the time when delivery is taken from such carrier or bailee. Where before delivery is taken from him, a carrier or bailee to whom goods are delivered for transmission, keeps the said goods in any office, shop, godown, vessel, receptacle, vehicle or any other place of business or any building or place, any officer empowered by the Government in this behalf, shall have power to enter into and search such office, shop, godown, vessel, receptacle, vehicle or other place of business or building or place, and to examine the goods and inspect all records relating to such goods. The carrier or bailee or the person in-charge of the goods and records shall give all facilities for such examination or inspection and shall, if so required, produce the bill of sale or delivery note or such other documents as may be prescribed and give a declaration containing such particulars as may be prescribed regarding the goods and give his name and address and the name and address of the carrier or the bailee and the consignee.
+
+## Provision 67
+
 67. Establishment of check post or barrier and inspection of goods while in transit.--(1) If the Government consider that with a view to prevent or check evasion of tax under this Act in any place or places in the State, it is necessary so to do, they may, by notification, direct the setting up of a check-post or the erection of a barrier or both, at such place or places as may be notified.
 (2) At every check post or barrier mentioned in sub-section (1), or at any other place when so required by any officer prescribed by the Government in this behalf, the driver or any other person in charge of any goods vehicle or boat shall stop the goods vehicle or boat, as the case may be, and keep it stationary as long as may reasonably be necessary, and allow the officer in charge of the check-post or barrier or the officer prescribed as aforesaid, to examine the contents in the goods vehicle or boat and inspect all documents relating to the goods carried which are in the possession of such driver or other person in charge, for the purpose of ascertaining whether there has been any sale or purchase of the goods carried and in case there was sale or purchase of the goods carried, whether such sale or purchase is liable to tax under this Act, and if so—
 (a) whether such tax has been paid, or
@@ -389,21 +721,21 @@ Provided that if the said officer is an officer below the rank of a Commercial T
 (11) Any person entitled to such sale proceeds shall, on application to the prescribed authority and upon sufficient proof, be paid the sale proceeds mentioned in sub-section (10) after deducting the expenses of the sale and other incidental charges and the amount of tax due under this Act in respect of the sale or purchase of the goods in question.
 Explanation I.- For the purpose of this section, the expression ‘said officer’ shall mean the officer in-charge of the check-post or barrier or the officer prescribed under sub-section (2).
 Explanation II.- For the purposes of this section and sections 69 and 70, ‘goods vehicle’ includes a motor vehicle, vessel, animal and any other form of conveyance. *67-A. Production of Advance Inward Way Bill.-- The driver or any other person in charge of the goods vehicle entering into the State from a place outside the State to a destination within the State, carrying any of the goods as may be notified by the Government from time to time, shall on demand, produce at the checkpost on its route or before such authority as may be prescribed in this regard, advance inward way bill in such form and in such manner as may be prescribed”.
+
+## Provision 68
+
 68. Possession and submission of certain records by owners, etc., of boats.-- The owner or other person in charge of a boat shall carry with him--
 (a) Bill of sale or delivery note or such other documents as may be prescribed, and
 (b) Log book; relating to the goods under transport and containing such particulars as may be prescribed and shall submit to such officer as may be prescribed the documents aforesaid or copies thereof within such time as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 7]]
-- [[Statutes/tamil-nadu/1983-tamil-nadu-the-tamil-nadu-co-operative-societies-act-00d2cf2fac-b1b172cdf514]]
 
 ## Provision 69
 
 69. Possession and submission of certain records by owners, etc., of goods vehicle.--The owner or other person in charge of a goods vehicle shall carry with him—
 (a) Bill of sale or delivery note or such other documents as may be prescribed, and
 (b) Goods vehicle record or trip sheet, relating to the goods under transport and containing such particulars as may be prescribed and shall submit to such officer as may be prescribed, the documents aforesaid or copies thereof, within such time as may be prescribed.
+
+## Provision 70
+
 70. Issue of transit pass.--(1) (a) When a goods vehicle carrying any goods mentioned in the Sixth Schedule, coming from any place outside the State and bound for any other place outside the State, passes through the State, the owner or other person in-charge of such goods vehicle shall obtain a transit pass in the prescribed form and in the prescribed manner from the officer in-charge of the first check post or barrier, after its entry into the State.
 (b) The owner or other person in-charge of the goods vehicle shall deliver within the prescribed period, the transit pass to the officer in-charge of the last check post or barrier, before the exit of the goods vehicle from the State. 1 Substituted by Tamil Nadu Amendment Act 18 of 2009, with effect from 30th July 2008 *. Section 67-A was inserted as per Gazette No 217 dated 14.10.2015.
 (c) If the owner or other person in-charge of the goods vehicle fails to comply with clause (b), it shall be deemed that the goods carried thereby have been sold within the State by the owner or person in-charge of the goods vehicle, and such owner or person in-charge of the goods vehicle shall, notwithstanding anything contained in section 3, be jointly and severally liable to pay tax in accordance with the provisions of this Act, irrespective of the quantum of turnover and also penalty which shall be one hundred and fifty per cent of such tax:
@@ -413,6 +745,9 @@ Explanation. - In a case where a goods vehicle owned by a person is hired for tr
 (b) The seller or consignor or transferor of the goods shall deliver or cause to be delivered, within the prescribed period, the transit pass to the officer in-charge of the last check post or barrier, before the exit of the goods vehicle from the State.
 (c) If the seller or consignor or transferor of the goods fails to comply with clause (b), it shall be deemed that the goods carried thereby have been sold within the State by the consignor or transferor and such seller or consignor or transferor shall, notwithstanding anything contained in section 3, be liable to pay tax in accordance with the provisions of this Act, irrespective of the quantum of turnover and also penalty which shall be one hundred and fifty per cent of such tax.
 (3) Save as otherwise provided in sub-sections (1) and (2), the provisions of this Act shall apply in relation to the tax payable under sub-sections (1) and (2) as they apply in relation to the tax payable under this Act.
+
+## Provision 71
+
 71. Offences and penalties.-- (1) Any person who-
 (a) being an assessee under this Act, fails to submit a return as required by the provisions of this Act, or Rules made thereunder, or
 (b) being a person obliged to register himself as a dealer under this Act, does not get himself registered, shall on conviction by a Magistrate be liable to fine which may extend to five hundred rupees.
@@ -434,21 +769,39 @@ Explanation. - In a case where a goods vehicle owned by a person is hired for tr
 (7) Any person who makes any statement or declaration in any of the records or documents specified in section 68 or section 69 as the case may be, which statement or declaration he knows or has reason to believe to be false, shall, on conviction, be liable to simple imprisonment which may extend to six months, or a fine which may extend to two thousand rupees or both.
 (8) Any person who is in any way knowingly concerned in any fraudulent evasion or attempt at evasion or abetment of evasion of any tax, payable in respect of the sale or purchase of any goods under this Act, shall, on conviction, be liable to simple imprisonment which may extend to six months or a fine which may extend to two thousand rupees or both.
 (9) Any person who knowingly issues a false bill, voucher, declaration, certificate or other document with a view to support any dealer to claim *input tax credit, exemption or reduction in rate of tax on the sale or purchase of any goods under this Act, shall, on conviction, be liable to simple imprisonment which may extend to three months and in the event of a second or subsequent conviction to rigorous imprisonment for six months.
+
+## Provision 72
+
 72. Composition of offences.-- (1) The prescribed authority may, whether on application made to it in this behalf or otherwise, give any person, who has committed or is reasonably suspected of having committed an offence under this Act, option to pay within a specified period, by way of composition of such offence --
 (a) where the offence consists of failure to pay, or attempt to evade or evasion of, any tax payable under this Act, in addition to the tax so payable, a sum of money not exceeding rupees two thousand or double the amount of the tax payable, whichever is greater, and
 (b) in other cases, a sum of money not exceeding rupees two thousand.
 (2) On payment of such sum of money and the tax, if any, payable under this Act, no prosecution for an offence under this Act shall be instituted in respect of the same facts on which a composition has been allowed under this Section.
 (3) Where the prescribed authority, on application made under sub- section (1), passes an order refusing to allow composition under this section, it shall record in writing the reasons therefore and furnish to the applicant on request a brief statement of the same unless in any case the prescribed authority is of the opinion that it will not be in the public interest to furnish such statement.
+
+## Provision 73
+
 73. Cognizance of offences.--No prosecution for any offence under sub-section (4) of section 71 shall be instituted except with the written consent of the Joint Commissioner.
+
+## Provision 74
+
 74. Assessment, etc. not to be questioned in prosecution.--(1) The order of assessment made under this Act shall be conclusive evidence in any prosecution or other proceedings.
 (2) The validity of the assessment of any tax, or of the levy of any fee or other amount, made under this Act, or the liability of any person to pay any tax, fee or other amount so assessed or levied shall not be questioned in any criminal court in any prosecution or other proceeding, whether under this Act or otherwise.
 75. Bar of certain proceedings.==(1) No suit, prosecution or other proceedings shall lie against any officer or servant of the Government for any act done or purporting to be done under this Act, without the previous sanction of the Government.
 (2) No officer or servant of the Government shall be liable in respect of any such act in any civil or criminal proceeding if the act was done in good faith in the course of the execution of duties or the discharge of functions imposed by or under this Act. 1 Substituted by Tamil Nadu Amendment Act 18 of 2009, with effect from 30th July 2008 *. The words “input tax credit” were substituted in sub-section (9) of Section 71 as per Gazette No 217 dated 14.10.2015.
+
+## Provision 76
+
 76. Limitations for certain suits and prosecutions.--No suit shall be instituted against the Government and no suit, prosecution or other proceeding shall be instituted against any officer or servant of the Government for any act done or purporting to be done under this Act, unless the suit, prosecution or other proceeding is instituted within six months from the date of the act complained of.
+
+## Provision 79
+
 79. Publication of information in respect of the Assessees.-- (1) If the Government is of opinion that it is necessary or expedient in the public interest to publish the names of any assessees and any other particulars relating to any proceedings under this Act in respect of such assessees, they may, subject to such conditions as may be prescribed, cause to be published, such names and particulars in such manner as they think fit.
 (2) No publication under this section shall be made in relation to any penalty imposed, or any conviction for any offence connected with any proceedings under this Act, until the time for presenting an appeal or a revision, as the case may be, has expired without an appeal or revision having been presented or the appeal or revision, if presented, has been disposed of.
 Explanation.— In the case of a firm, company or other association of persons, the names of the partners of the firm, directors, managing agents, secretaries and treasurers, or managers of the company, or the members of the association, as the case may be, may also be published if, in the opinion of the Government, the circumstances of the case justify it. *79-A. Automation.-- (1) The Government may, by notification, provide that the provisions contained in the Information Technology Act, 2000(Central Act of 2000) and the rules made and directions given under the said Act, including the provisions relating to digital signatures, electronic governance, attribution, acknowledgement and dispatch of electronic records, secure electronic records and secure digital signatures and digital signature certificates as are specified in the said notification, shall, insofar as they may, as far as feasible, apply to the procedures under this Act.
 (2) Where any notice or communication is prepared on any automated data processing system and is properly served on any dealer or person, such notice or communication shall not be required to be personally signed by any officer or person and shall not be deemed to be invalid only on the ground that it is not personally signed by any such officer.”
+
+## Provision 80
+
 80. Power to make Rules.-- (1) The Government may make rules to carry out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for –
 (a) all matters expressly required or allowed by this Act to be prescribed;
@@ -472,15 +825,27 @@ Explanation.— In the case of a firm, company or other association of persons, 
 (b) No court inferior to that of a Judicial Magistrate shall inquire into or try any offence consisting of a breach of a rule.
 (4) (a) All rules made under this Act shall be published in the Tamil Nadu Government Gazette and, unless they are expressed to come into force on a particular day, shall come into force on the day on which they are so published. ( b) All notifications issued under this Act, shall, unless they are expressed to come into force on a particular day, come into force on the day on which they are so published.
 (5) Every rule made or notification issued under this Act, shall, as soon as possible, after it is made or issued, be placed on the table of the Legislative Assembly, and if, before the expiry of the session in which it is so placed or the next session, the Legislative Assembly agrees in making any modification in any such rule or notification, or Legislative Assembly agrees that the rule or notification should not be made or issued, the rule or notification shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or notification.
+
+## Provision 81
+
 81. Power to summon witnesses and production of documents.-- (1) An assessing authority, or an appellate or revising authority including the Appellate Tribunal or any officer of the Commercial Taxes Department, not below the rank of an Deputy Commercial Tax Officer shall, for the purposes of this Act, have all the powers conferred on a court by the Code of Civil Procedure, 1908 (Central Act V of 1908), for the purpose of -
 (a) summoning and enforcing the attendance of any person and examining him on oath or affirmation; and
 (b) compelling the production of any document.
 (2) Without prejudice to the provisions of any other law for the time being in force, where a person to whom a summon is issued either to attend to give evidence, or produce accounts, registers, records or other documents at a certain place and time intentionally omits or fails to attend or produce accounts, registers, records or other documents at such place or time, the authority or officer mentioned in sub-section (1) may, after giving the person concerned a reasonable opportunity of being heard, impose upon him by way of penalty a sum not exceeding rupees five hundred.
 (3) Any officer of the Commercial Taxes Department, not below the rank of an Deputy Commercial Tax Officer shall have powers to call for such information, particulars or records as he may require from any person for the purpose of assessment, levy and collection of tax under this Act.
+
+## Provision 82
+
 82. Power to get information.--(1) An assessing authority, or appellate or revising authority under this Act or any officer of the Commercial Taxes Department not below the rank of an Deputy Commercial Tax Officer may by writing, require any person or authority to furnish such information, particulars or records available with that person or authority as will be useful or relevant to any proceeding under this Act.
 (2) The person or authority from whom such information, particulars or records is or are required under sub-section (1) shall furnish, within a reasonable time, the information, particulars or records if available.
+
+## Provision 83
+
 83. Power to remove difficulties.-- If any difficulty arises in giving effect to the provisions of this Act, the Government may, by notification in the Tamil Nadu Government Gazette, make such provisions not inconsistent with the provisions of this Act as appear to them to be necessary or expedient for removing the difficulty:
 Provided that no such notification shall be made after the expiry of a period of two years from the date of commencement of this Act.
+
+## Provision 84
+
 84. Power to rectify any error apparent on the face of the record.-- (1) An assessing authority or an appellate or revising authority (including the Appellate Tribunal) may, at any time within *Six five years from the date of any order passed by it, rectify any error apparent on the face of the record:
 1. The word ‘Assistant’ in these three places was substituted by the word ‘Deputy’ by Section 5 and 6 of the Tamil Nadu Amendment Act 23 of 2011, with effect from 26th August 2010. *. The word Six was substituted instead of five in sub-section (1) of Section 84 as per Gazette No 217 dated 14.10.2015.
 Provided that no such rectification which has the effect of enhancing an assessment or any penalty shall be made unless such authority has given notice to the dealer and has allowed him reasonable opportunity of being heard.
@@ -488,6 +853,9 @@ Provided that no such rectification which has the effect of enhancing an assessm
 (3) Where any such rectification has the effect of enhancing an assessment or penalty, the assessing authority shall give the dealer a revised notice of assessment or penalty and thereupon the provisions of this Act and the Rules made there under shall apply as if such notice had been given in the first instance.
 (4) The powers under sub-section (1) may be exercises by the assessing authorities even though the original order of assessment, if any, passed in the matter has been the subject matter of an appeal or revision.
 (5) The provisions of this Act relating to appeal and revision shall apply to an order or rectification made under this section as they apply to the order in respect of which such order of rectification has been made.
+
+## Provision 85
+
 85. Prohibition of disclosure of particulars produced before tax authorities.--(1) All particulars contained in any statement made, return furnished or accounts, registers, records or documents produced under the provisions of this Act or in any evidence given or affidavit or deposition made, in the course of any proceeding under this Act or in any record of any proceeding relating to the recovery of a demand, prepared for the purposes of this Act shall be treated as confidential and shall not be disclosed.
 (2) Nothing contained in sub-section (1) shall apply to the disclosure of any such particulars
 (a) for the purpose of investigation of, or prosecution for, an offence under this Act, or under the Indian Penal Code, 1860 or under any other law for the time being in force; or
@@ -503,16 +871,21 @@ Provided that no such rectification which has the effect of enhancing an assessm
 (ii) the permission of the Commissioner of Commercial Taxes where such particulars are to be furnished by an Deputy Commissioner or an Appellate Deputy Commissioner or an Appellate Joint Commissioner or a Joint Commissioner or a Additional Commissioner:
 Provided that such particulars shall be furnished under this clause only in exceptional cases and that any officer obtaining such particulars shall keep them as confidential and use them as confidential and use them only in the lawful exercise of the powers conferred by or under any enactment;
 (h) Nothing herein contained shall prevent the publication of the final assessment of any party in the prescribed manner.
+
+## Provision 86
+
 86. Power to amend Schedules.-- (1) The Government may, by notification, alter, add to or cancel any of the Schedules.
 (2) Where a notification has been issued under sub-section (1) there shall, unless the notification is in the meantime rescinded, be introduced in the Legislative Assembly, as soon as may be, but in any case during the next session of the Legislative Assembly following the date of the issue of the notification, a Bill on behalf of the Government, to give effect to the alteration, addition or cancellation, as the case may be, of the Schedules specified in the notification, and the notification shall cease to have effect when such Bill becomes law whether with or without modifications, but without prejudice to the validity of anything previously done there under:
 Provided that if the notification under sub-section (1) is issued when the Legislative Assembly is in session, such a Bill shall be introduced in the Legislative Assembly during that session:
 Provided further that where for any reason a Bill as aforesaid does not become law within six months from the date of its introduction in the Legislative Assembly, the notification shall cease to have effect on the expiration of the said period of six months.
 (3) All references made in this Act to any of the Schedules shall be considered as relating to the Schedules as for the time being amended in exercise of the powers conferred by this Section.
+
+## Provision 87
+
 87. Construction of reference to Tamil Nadu General Sales Tax Act or Tamil Nadu Additional Sales Tax Act.-- Reference to "Tamil Nadu General Sales Tax Act" or “Tamil Nadu Additional Sales Tax Act” or in any Act, or in any rule, notification, proceeding, order, or other instrument made or issued under that Act, shall be construed as reference to "Tamil Nadu Value Added Tax Act".
 
-## Provision 1
+## Provision 88
 
-1. Substituted by Tamil Nadu Amendment Act 18 of 2009, with effect from 30th July 2008. 87-A. Assessment of sales in certain cases.—Not withstanding anything contained in this Act, the assessment of a dealer under the Tamil Nadu General Sales Tax Act, 1959 ( Tamil Nadu Act I of 1959) or under the Tamil Nadu Additional Sales Tax Act, 1970 (Tamil Nadu Act 14 of 1970), in respect of the assessment for the period from the 1st day of April 2006 to the 31st day of December 2006, shall be on the basis of the return filed by him, within such time and in such manner as may be prescribed and such return shall be accepted in accordance with the Rules as may be prescribed.
 88. Repeal and savings.-- (1) The Tamil Nadu General Sales Tax Act, 1959 ( Tamil Nadu Act I of 1959) and the Tamil Nadu Additional Sales Tax Act, 1970 (Tamil Nadu Act 14 of 1970) (hereafter in this section referred to “the said Act or 1970 Act”) are hereby repealed:
 Provided that such repeal shall not affect the previous operation of the said Act or 1970 Act, as the case may be, or any right, privilege, obligation or liability already acquired, accrued or incurred thereunder and subject thereto, anything done or any action taken including any appointment made, any notification, notice or order issued, any rule or regulation framed or forms prescribed and any certificate, licence or permit granted in exercise of any power conferred by or under the said Act or 1970 Act, as the case may be, shall be valid and always as deemed to have been valid, during the period the said Act or 1970 Act, as the case may be was in force notwithstanding the repeal of the said Act or 1970 Act as the case may be.
 (2) A registered dealer, who would have continued to be so under the said Act or 1970 Act, as the case may be, had this Act not come into force, shall be a registered dealer till a fresh certificate of registration is granted to him under this Act.
@@ -535,39 +908,4 @@ Provided that such goods should have been purchased not more than one year prior
 1. The words ‘fifty nine’ were substituted for the word ‘thirty’ by Section 8 of Amendment Act (21 of ) 2007, effective from 1st January 2007.
 APPENDIX
 NOTIFICATION - I In exercise of the powers conferred by sub-section (2) of section 1 of the Tamil Nadu Value Added Tax (Second Amendment) Act, 2015 (Tamil Nadu Act 13 of 2015), the Governor of Tamil Nadu hereby appoints the 29th day of January 2016 as the date on which the said Act shall come into force. NOTIFICATION – II In exercise of the powers conferred by sub-section (1) of section 79-A of the Tamil Nadu Value Added Tax Act, 2006 (Tamil Nadu Act 32 of 2006), the Governor of Tamil Nadu hereby notifies that the provisions contained in the Information Technology Act, 2000 (Central Act 21 of 2000) and the rules made and directions given under the said Act, including the provisions relating to digital signatures, electronic governance, attribution, acknowledgement and dispatch of electronic records, secure electronic records and secure digital signatures and digital signature certificates, shall apply to the procedures relating to application for registration, filing of monthly or annual returns with prescribed enclosures, application for refund of excess tax paid or input tax credit at the excess or related to export of goods outside the country, assessment, reassessment, revision or rectification of assessment, notice of demand or refund due as per such assessment, reassessment or revision or rectification, input tax credit claim, availment or reversal, appeal or revision petitions, payment, forfeiture and recovery of tax and other levies or fees and all other procedures laid down under the said Tamil Nadu Act 32 of 2006 and the rules made thereunder.
-
-## Provision 2
-
-2. The Notification shall come into force on the 29th day of January 2016. NOTIFICATION – III Under section 67-A of the Tamil Nadu Value Added Tax Act, 2006 (Tamil Nadu Act 32 of 2006), the Governor of Tamil Nadu hereby notifies the following goods for the purposes of the said section:-
-(a) Refrigerators, air-conditioners, air-coolers and water – coolers;
-(b) Alcoholic Liquors of all kinds for human consumption falling under the Second Schedule to the Act.
-(c) All kinds of non-ferrous scraps;
-(d) All types of plastic granules, plastic raw materials including master batches, scraps and all kinds of plastic products;
-(e) Tobacco products falling under the Second Schedule to the Act;
-(f) Cement, including white cement and their substitutes and concrete mixture;
-(g) Granite blocks, ceramic tiles, and marbles of all kinds;
-(h) Electrical goods of all kinds;
-(i) Iron and Steel as specified in clause (iv)of section 14 of the Central Sales Tax Act, 1956 (Central Act 74 of 1956), including scrap, stainless steel sheets, iron and steel products;
-(j) Cellular Telephone (Mobile Phone) including smart phones and its accessories;
-(k) Oil seeds as specified in clause (vi) of section 14 of the Central Sales Tax Act, 1956 (Central Act 74 of 1956);
-(l) Raw Rubber of all grades and qualities;
-(m) Sanitary equipments and fittings of every description;
-(n) Timber, plywood and wood based products;
-(o) Vegetables oils including refined vegetable oils; and
-(p) Cotton and Readymade garments.
-2. The Notification shall come into force on the 29th day of January 2016.
-NOTIFICATION - IV In exercise of the powers conferred by sub-sections (1) and (2) of section 30 of the Tamil Nadu Value Added Tax Act, 2006 (Tamil Nadu Act 32 of 2006) and in supersession of the Commercial Taxes and Registration Department Notification No. II(1)/CTR/58(h-14)/2006 published at pages 8 and 9 of Part II Section 1 of the Tamil Nadu Government Gazette, Extraordinary dated the 30th December, 2006, the Governor of Tamil Nadu hereby makes an exemption in respect of the tax payable under the said Act by any dealer on the sale of goods made by such dealer to a registered dealer for the purpose of setting up, operation and maintenance of a unit located in a Special Economic Zone in the State of Tamil Nadu as notified by the Government of India, or for development, operation and maintenance of a Special Economic Zone by the developer of the Special Economic Zone, if such registered dealer is authorized to establish such units or such other establishments within the Special Economic Zone or to develop, operate and maintain such Special Economic Zone by the Authority specified by the Government of India, subject to the following conditions, namely:-
-(a) the dealer obtains and furnishes a Certificate in the format appended below; and
-(b) the goods purchased are used only for the aforesaid purposes.
-APPENDIX
-CERTIFICATE Name and address of the purchasing dealer with Taxpayer Identification Number and Central Sales Tax Number Name and address of the selling dealer with Taxpayer Identification Number and Central Sales Tax Number
-(i) Certified that the goods listed below were purchased by us for the purpose of setting up or development, operation, and maintenance of Special Economic Zone, ……………of our unit located in Special Economic Zone, ……………….
-(ii) Certified that we are authorized to set up or develop, operate, and maintain Special Economic Zone ……………… by the Authority specified by the Government of India.
-(iii) For this purpose, the goods listed below were purchased during the year ……….. from
-01. 04.20……. to 31.03.20……….. Serial Invoice Number Description Quantity of Value of Number and Date of goods goods goods (Rs.)
-(1) (2) (3) (4) (5) Total Signature Name Status Place Date Seal of the firm or Unit
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

@@ -317,10 +317,6 @@ Illustrations
 45A. Opinion of Examiner of Electronic Evidence.—When in a proceeding, the court has to form an opinion on any matter relating to any information transmitted or stored in any computer resource or any other electronic or digital form, the opinion of the Examiner of Electronic Evidence referred to in section 79A of the Information Technology Act, 2000 (21 of 2000), is a relevant fact.
 Explanation.—For the purposes of this section, an Examiner of Electronic Evidence shall be an expert.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 79A]]
-
 ## Provision 46
 
 46. Facts bearing upon opinions of experts.––Facts, not otherwise relevant, are relevant if they support or are inconsistent with the opinions of experts, when such opinions are relevant.
@@ -544,10 +540,6 @@ Provided that it shall not be necessary to call an attesting witness in proof of
 Explanation. –– For the purposes of this section, “Controller” means the Controller appointed under sub-section (1) of section 17 of the Information Technology Act, 2000 (21 of 2000).
 PUBLIC DOCUMENTS
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 17]]
-
 ## Provision 74
 
 74. Public documents.––The following documents are public documents: ––
@@ -642,10 +634,6 @@ Provided that such document is substantially in the form and purports to be exec
 
 88A. Presumption as to electronic messages. –– The Court may presume that an electronic message, forwarded by the originator through an electronic mail server to the addressee to whom the message purports to be addressed corresponds with the message as fed into his computer for transmission; but the Court shall not make any presumption as to the person by whom such message was sent.
 Explanation. –– For the purposes of this section, the expressions “addressee” and “originator” shall have the same meanings respectively assigned to them in clauses (b) and (za) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000).
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 89
 
@@ -833,12 +821,11 @@ Illustrations The Court may presume ––
 Explanation.––In this section, “sexual intercourse” shall mean any of the acts mentioned in clauses
 (a) to (d) of section 375 of the Indian Penal Code (45 of 1860).
 STATE AMENDMENT Chhattisgarh Insertion of new Section 114B.––After section 114A of the Indian Evidence Act, the following shall be inserted, namely:––
+
+## Provision 114B
+
 114B. Presumption as to offences committed under section 354, section 354A, section 354B, section 354C, section 354D, section 509, section 509A or section 509B of the Indian Penal Code, 1860.-When the question is whether a person has committed an offence under Section 354, section 354A, section 354B, section 354C, section 354D, section 509, section 509A, or section 509B of the Indian Penal Code and if the victim deposes before the court that she has been subjected to sexual harassment or her modesty was outraged or she was disrobed or she was stalked or her privacy was intruded or she was sexually harassed by any means, as the case may be, the court may, unless contrary is proved, presume that such offence has been committed by that person. Vide Chhattisgarh Act 25 of 2015, s. 14.
 CHAPTER VIII. –– ESTOPPEL
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 115
 

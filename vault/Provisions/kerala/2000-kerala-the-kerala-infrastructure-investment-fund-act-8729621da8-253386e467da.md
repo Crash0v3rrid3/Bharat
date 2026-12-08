@@ -116,6 +116,9 @@ Explanation: -For the purposes of the provisions of this Act the term ‘Secreta
 (f) Identify bottlenecks in the Projects and recommend policy initiatives to rectify the same;
 (g) Formulate and recommend policies related to eligible projects so as to ensure that project risks are identified and allocated between the stakeholders;
 (h) Perform such other functions as may be entrusted to it by the Government.
+
+## Provision 6A
+
 6A. General powers of the Board. - The Board shall, for the purpose of carrying out its functions under this Act, have the following powers, namely: -
 (a) To call upon any public agency or concessionaire or any person to furnish information in regard to any project;
 (b) To inspect or cause to inspect and monitor any Project and its execution, operation and management;
@@ -150,6 +153,9 @@ Explanation: -For the purposes of the provisions of this Act the term ‘Secreta
 (5) The quorum for a meeting shall be five.
 (6) The members of the Executive Committee may, with the permission of the Chairperson, attend the meeting through video conferencing.
 (7) The Chief Executive Officer shall be the Secretary of the Executive Committee.
+
+## Provision 6C
+
 6C. Fund Trustee and Advisory Commission (FTAC). -(1) The Board shall by general order, constitute with effect from such date as may be specified therein, a Commission to be called the 'Fun d Trustee and Advisory Commission'
 (2) The Commission shall comprise of not less than three and not more than five members including a Chairperson.
 (3) The term of office of the Commission shall be for a period of two years.
@@ -159,8 +165,14 @@ Explanation: -For the purposes of the provisions of this Act the term ‘Secreta
 (7) The members of the Fund Trustee and Advisory Commission may, with the permission of the Chairperson, attend the meeting through video conferencing.
 (8) The Commission shall meet once before September and February of each financial year and as many times, as it deems fit for carrying out its functions.
 (9) The Chief Executive Officer shall be the Secretary to the Commission.
+
+## Provision 6D
+
 6D. Functions of Fund Trustee and Advisory Commission.- (1) The Commission shall act as the trustee of the fund and help to ensure that all investments of the fund serve the purpose and intent of the Act and that there is no diversion of funds of the Board.
 (2) The Commission shall with the approval of the majority of members issue "Fidelity Certificate" every six months certifying that the application of funds and the investment of surplus funds are in conformity with the Act and Scheme.”
+
+## Provision 6E
+
 6E. Powers of Fund Trustee and Advisory Commission. -The Fund Trustee and Advisory Commission shall have the following powers, namely: -
 (a) to call for periodical reports from the Board;
 (b) to call for any documents in possession of Board necessary for the discharge of its functions under this Act;
@@ -171,6 +183,9 @@ Explanation: -For the purposes of the provisions of this Act the term ‘Secreta
 (g) to ascertain that the funds so available with the Board are deployed in prudential investments;
 (h) to direct the Chief Executive Officer to convene meetings of the Fund Trustee and Advisory Commission as many times, as it deems appropriate, in addition to the two meetings specified in sub-section (8) of section 6C:
 Provided that the Chairperson shall issue such directions either on his own or at the request of at least two members.
+
+## Provision 6F
+
 6F. Project identification, prioritization and implementation. -
 (1) On identifying or conceptualizing a project to be developed, managed and operated in the State, the Board, on its own accord or based on a study or survey caused to be conducted or based on inputs received from a third party, may seek the views of the public agency concerned thereon:
 Provided that if the public agency does not furnish its views within thirty days from the date of receipt of the said communication from the Board, it shall be deemed that the public agency has no view to offer.
@@ -205,6 +220,9 @@ Provided that the revenue realised from any project including user levy shall be
 (3) The Board may act as the sponsor for setting up infrastructure investment structures, as are required for facilitating the mobilisation of resources for a project or group of projects.
 Explanation:- For the purpose of this sub-section, the infrastructure investment structures may include, but are not limited to Alternate Investment Fund (AIF), Infrastructure Investment Trust (InvIT), Mutual Funds and Infrastructure Development Fund (IDF).
 (4) The Financial instruments and securities issued by the Board under this section shall be issued, transferred, dealt with or redeemed in such manner as decided by the Board subject to the directions of the Government.
+
+## Provision 8A
+
 8A. Power of the Board to delegate. - The Board may delegate to the Executive Committee or the Chief Executive Officer such powers and functions under this Act or scheme as it may consider necessary for the efficient administration of the fund, subject to such restrictions and conditions if any, as it may specify. *9. Guarantee by Government of loans - (l) **The Government shall guarantee the payment of the principal and interest of any fund proposed to be raised by the Board under section 8:
 Provided that the total guarantee issued by the Government under this Act shall not exceed the limits set by the Kerala Ceiling on Government Guarantees Act, 2003 (30 of 2003) in force.
 (2) The Government shall, so long as any such guarantee is in force lay before the State Legislature in every year during the budget session, a statement of the guarantee, if any, given during the current financial year and up to date accounts of the total sums, if any, which have been paid out of the Consolidated Fund of the State by reason of any such guarantee or paid into the said fund towards repayment of any moneys so paid out. *#10. Appointment of officers and staff. -(1) The Board may with the approval of Government, create such posts and appoint such number of officers and staff as it considers necessary to assist the Board in the discharge of its functions and duties under this Act.

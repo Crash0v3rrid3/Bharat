@@ -11,6 +11,38 @@ Original: [[Statutes/central/2018-government-saving-promotion-general-rules-2018
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Government Savings Promotion General Rules, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Applicability.- These rules shall apply to the schemes listed in the Schedule appended to the Government Savings Promotion Act, 1873 (5 of 1873).
+
+## Provision 4
+
+4. Eligibility to open an account.- (1) An adult who is a resident citizen of India is eligible to open an account under these rules.
+Provided that an account may be opened by a guardian on behalf of a minor or person of unsound mind:
+Provided further that the guardian as well as the minor or a person of unsound mind shall be the resident citizen of India.
+(2) A Minor who has attained the age of ten years may open and operate an account in accordance with the provisions of a Savings Scheme.
+(3) If a depositor in a single account, or any of the depositors in a joint account, or either the guardian of minor or person of unsound mind or minor depositor, as the case may be, subsequently becomes Non-resident Indian during the period the account is in operation, the account may be continued till its maturity and the benefits available to the depositor in the said account shall be available only on non-repatriation basis and the account shall not be allowed to be extended or continued beyond maturity, even if such extension or continuation is and otherwise permissible, and no interest shall be payable after the date of its maturity.
+(4) If a depositor in a single account, or any of the depositors in a joint account, or either the guardian or a minor depositor or a depositor who is a person of unsound mind, as the case may be, ceases to be a citizen of India, the account shall be closed or deemed to be closed from the last day of the month preceding the month in which the depositor ceases to be a citizen of India:
+
+## Provision 5
+
+5. Opening of an account.- (1) An Account may be opened by the depositor either by visiting the Accounts Office in person or through permissible electronic modes including internet or mobile banking application of the respective Government Savings Bank in accordance with the procedure approved by the Reserve Bank of India, from time to time.
+(2) An eligible individual desiring to open an account may do so by making an application in Form 1 to the Accounts Office along with the following documents namely:-
+(a) proof of age of minor in case of account opened by a minor or on behalf of a minor;
+(b) a recent passport size photograph;
+(c) a certificate from Superintendent of mental hospital where a person of unsound mind is confined or treated, as the case may be, in case the account is opened on behalf of the person of unsound mind;
+(d) amount of deposit, accompanied by a Pay-in-Slip; and
+(e) Identity documents specified in rule 6.
+(3) An illiterate or a blind or visually challenged individual desiring to open an account shall personally visit the Accounts Office for authentication of his signature or thumb impression by the Accounts Office provided he shall be accompanied by a person known to the Accounts Office and a literate person may be authorised by the blind or visually challenged depositor to operate an Account on his behalf.
+(4) An illiterate depositor shall be assisted by the Authorised Officer of Accounts office for opening (filling up of forms etc.) and operating the account and thumb impression of the illiterate depositor shall be witnessed by an independent witness acceptable to the Accounts Office on each occasion of withdrawal.
+(5) A blind or visually challenged or illiterate depositor may open joint account with literate depositor.
+(6) The persons with autism, cerebral palsy, mental retardation and multiple disabilities as defined in section 2 of Mental Retardation and multiple disabilities Act, 1999 (44 of 1999) may open and operate an account through guardian and a certificate from the Medical Superintendent or Civil surgeon or Chief Medical officer of the Central or State Government to this effect shall be submitted at the time of opening the account.
+
 ## Provision 6
 
 6. Identification of depositor. – (1) In addition to the documents mentioned in sub-rule (2) of Rule 5, an individual shall also submit to the Accounts Office, the following identity documents containing proof of identity and address for the purpose of opening an account, namely:-
@@ -30,6 +62,9 @@ Provided that if the officially valid document submitted by the depositor does n
 (4) In case of an account opened on behalf of a minor or a person of unsound mind the identity documents of the guardian shall be furnished to the Accounts Office.
 (5) Where an account is opened through an authorised agent, the agent shall also affix his signatures and mention the particulars of his agency on the identity documents, alongside those of the depositor.
 (6) In case of change of address, the depositor shall submit the relevant identity document with updated address within a period of three months.
+
+## Provision 7
+
 7. Mode of deposit.- (1) A deposit in an account may be made;
 (i) in cash in Indian rupees; or
 (ii) by means of a crossed Cheque, a Demand Draft or a Pay Order drawn in favour of the authorised Officer of the accounts office; or
@@ -38,6 +73,9 @@ Provided that if the officially valid document submitted by the depositor does n
 (2) In case of deposit by means of a cheque, the date of realisation of the cheque shall be the date of deposit.
 (3) Each deposit except that made through online shall be accompanied by a duly filled in deposit form as may be prescribed by the Government Savings Bank and the counterfoil of the deposit form shall be returned to the depositor duly receipted by the Accounts office.
 (4) Where the deposit is made by means of an outstation cheque or instrument, collection charges, as applicable, shall be payable by the Depositor on actual basis, either by debit to the Savings account of the depositor or in cash against a proper receipt.
+
+## Provision 8
+
 8. Types of accounts.- (1) An Account may be opened either as a Single Account or as a Joint Account.
 (2) On the basis of mode of operation, Joint Accounts shall be of two types, namely:-
 (i) Joint ‘A’ type, to be operated by all the depositors or the surviving depositors jointly; and
@@ -45,6 +83,9 @@ Provided that if the officially valid document submitted by the depositor does n
 (3) An account opened as a Single Account cannot be subsequently converted into a Joint Account or vice versa.
 (4) A depositor in a single account under a Savings Scheme desirous of opening a joint account under the same Savings Scheme may do so subject to the overall ceiling on the amount of deposit or the number of accounts, applicable to that Savings Scheme.
 (5) A depositor in a Joint Account under a Savings Scheme, desirous of opening a Single Account under the same Savings Scheme, may do so subject to the overall ceiling on the amount of deposit, and the number of accounts, applicable to the Savings Scheme.
+
+## Provision 9
+
 9. Payment of interest.- (1) The deposits made in an account shall earn interest at the rate, as may be notified by the Central Government, from time to time, in respect of the Savings Scheme concerned.
 (2) No interest shall be payable on an account opened or maintained, or on a deposit made, in contravention of these rules.
 (3) Interest shall be calculated in the manner as provided in the Savings Scheme.
@@ -52,6 +93,9 @@ Provided that if the officially valid document submitted by the depositor does n
 (5) If a depositor in a single account, or any of the depositors in a joint account, or either the guardian or minor depositor or depositor who is a person of unsound mind, in an account opened on behalf of a minor or a person of unsound mind, as the case may be, ceases to be a citizen of India, the account shall be closed or deemed to be closed from the last day of the month preceding the month in which the depositor ceases to be a citizen of India and interest at the rate applicable to the Post office Savings Account shall be payable on such accounts till its closure.
 (6) An account which has matured but not closed, the eligible balance in the account shall continue to earn interest at the rate applicable to the Post Office Savings Account, till the closure of the account.
 (7) Any interest credited erroneously to an account shall be reversed immediately on the detection by the Accounts Office under written intimation to the depositor.
+
+## Provision 10
+
 10. Operation of an account opened in the name of a minor.- (1) An Account opened in the name of a minor shall be operated by,-
 (i) the guardian, if opened by the guardian;
 (ii) the minor, if opened by the minor.
@@ -59,12 +103,21 @@ Provided that if the officially valid document submitted by the depositor does n
 (3) In the event of the death of the minor or a person of unsound mind, the eligible balance shall be paid to the nominee:
 Provided that in case of accounts opened before the 1st April, 2018, wherein no nomination was permissible, the eligible balance shall be paid to the guardian.
 (4) In the event of death of the guardian, the succeeding guardian shall be eligible to operate the account of the Minor or the person of unsound mind, as the case may be.
+
+## Provision 11
+
 11. Operation of an account by depositors suffering from physical infirmity or by differently-abled persons (including persons with autism, cerebral palsy and mental retardation).- (1) A depositor who suffers from any physical infirmity or is with differently-abled conditions, making him incapable of operating the account himself, may at the time of opening of account or subsequently, operate, including withdraw, his account through any literate individual whom he authorises for this purpose:
 Provided that such authorisation, along with the extent of authorisation, shall be made in writing by the depositor to the authorised officer of the Accounts Office, together with attested specimen signature and photograph of authorised individual.
 (2) Authorisation given under sub-rule (1) may be withdrawn or varied at any time by the depositor by submitting a fresh authorization.
+
+## Provision 12
+
 12. Withdrawal from an account.- (1) At the time of payment of maturity proceeds or partial withdrawal or interest, the depositor shall affix his signature or thumb impression in the presence of the authorised officer who shall verify the identity of the person.
 (2) In the case of an account opened on behalf of a minor or a person of unsound mind, any withdrawal during the minority or the lunacy of the depositor, as the case may be, shall be permitted to the guardian on furnishing a certificate: “that the amount sought to be withdrawn is required for the use of Mr./ Ms.………………. who is minor or a person of unsound mind and is alive on this day”.
 (3) Payment of partial withdrawal of the eligible amount or payment of interest may be made by any of the means specified in sub-rule (2) of Rule 19.
+
+## Provision 13
+
 13. Transfer of an account.- (1) An account opened under these rules may be transferred from one Accounts Office to another Accounts Office, whether under the same Government Savings Bank or another, anywhere in India by submitting an application in Form-5, along with prescribed fees specified in Schedule II, and passbook or savings certificate in original to the Accounts Office where the account is maintained or to the Accounts Office where the account is intended to be transferred.
 (2) In case the application for transfer is submitted to an Accounts Office where the account is intended to be transferred, the said Accounts Office shall forward the request of the depositor to the Accounts Office where the account is maintained for taking requisite action in this regard.
 (3) In case of transfer of an account from one Government Savings Bank to another, the Accounts Office where the account stands, on receipt of such request shall effect the transfer immediately, and forward the following original documents to the transferee Accounts Office namely:-
@@ -75,6 +128,9 @@ Provided that such authorisation, along with the extent of authorisation, shall 
 (v) Updated Account Statement or Ledger,
 (vi) Certified copy of Savings Certificate, in case of Savings Certificate,
 (vii) Pay Order or Demand Draft in respect of the balance at the credit of the Account.
+
+## Provision 14
+
 14. Nomination.- (1) A Depositor in a Single Account, or the depositors in a joint account, as the case may be, shall nominate one or more individuals as nominee but not exceeding four individuals, who in the event of the death of the depositor in a Single Account or all the depositors in a joint account, shall be entitled to receive the eligible balance. Such nomination shall be made at the time of opening of the account by furnishing the following information in Form 10:
 (a) Name(s) of the nominee(s);
 (b) Percentage share each nominee shall be entitled to;
@@ -89,6 +145,9 @@ Provided that in respect of such accounts opened before the 1st April 2018, no n
 (ii) transfer of the account as security under rule 16;
 (7) A fresh nomination shall be required to be made under the circumstances enumerated in sub-rule (6).
 (8) The thumb impression of an illiterate depositor at the time of making nomination under sub-rules (1) and (7), or altering the nomination in terms of sub-rule (3), shall be attested by two witnesses. No witness shall be required in case of a literate depositor for the purpose.
+
+## Provision 15
+
 15. Payment on the death of depositor.- (1) In the event of death of the depositor of a single account or of all the depositors in a joint account, the eligible balance in the account shall be payable as specified in sub-rules (2) to (6).
 (2) If a nomination made under rule 14 is in force at the time of death of the depositor of a single account or all the depositors of a joint account, the nominee may make an application in Form 11 to the Accounts Office for payment of the eligible balance and the application shall be accompanied by the proof of death of the depositor, and where any other nominee has also died, the proof of death of such nominee.
 (3) If there are two or more surviving nominees, the eligible balance shall be paid in the proportion as specified by the depositor while making the nomination, and if no such proportion or share is specified, then in equal proportion to all the surviving nominees.
@@ -105,6 +164,9 @@ Provided that in respect of such accounts opened before the 1st April 2018, no n
 (a) Claim form,
 (b) Pass Book or deposit receipt or statement of account in original,
 (c) Death certificate of the account holder.
+
+## Provision 16
+
 16. Pledging of an account.- (1) Where the provision of the Savings Scheme so permit, an Account may be pledged or transferred as security, on an application made by the depositor in Form 7 supported with acceptance letter from the pledgee.
 (2) Transfer of an account under this rule may be made to-
 (a) the President of India or the Governor of a State in his official capacity;
@@ -117,9 +179,15 @@ Provided that the transfer of an account opened on behalf of a minor or a person
 (4) Except as otherwise provided in these rules, the transferee of an account under this rule shall, until it is re-transferred back under sub-rule (5), be deemed to be the depositor.
 (5) An account transferred under this rule may, on written authority of the transferee, be re-transferred back with the previous sanction in writing of the authorised officer and when any such retransfer is made, the authorised officer of the accounts office shall make the following endorsement in the record of the account, including Certificate, namely:-“Re-transferred to……”.
 (6) A blind or a person with physical infirmity making him incapable of operating the account may pledge his deposit through any literate individual whom he authorises for this purpose under rule 11.
+
+## Provision 17
+
 17. Payment of the eligible balance in an account held by Army, Air Force and Navy personnel.- (1) Notwithstanding anything contained in rules 14 and 15, where a depositor serving in the Army, Air Force or Navy dies or deserts, the Commanding Officer of the Corps, department, detachment, unit or ship to which the depositor belonged, or the Committee of Adjustment, as the case may be, may send a requisition to the authorised officer of the accounts office where the account stands for payment of the eligible amount to the Commanding Officer or the Committee of adjustment.
 (2) The requisition under sub-rule (1) may be made under section 3 or section 4 as the case may be of the Army and Air Force (Disposal of Private Property) Act, 1950 (40 of 1950) in the case of a depositor belonging respectively to the Army or the Air Force, or under section 171 or section 1972 of the Navy Act, 1957 (62 of 1957) in the case of a depositor belonging to the Navy.
 (3) The authorised officer of the accounts office shall be bound to comply with such requisition even though there is in force at the time of death or desertion of the depositor a nomination made in favour of any person.
+
+## Provision 18
+
 18. Issue of Passbook.- (1) On opening of an account, the depositor shall be issued a passbook or deposit receipt or statement of account as applicable to the Savings Scheme by the accounts office and the pass book or deposit receipt or statement of account shall contain the following information; namely:-
 (a) Customer Identification number,
 (b) Name and address of Accounts Office,
@@ -134,6 +202,9 @@ Provided that the transfer of an account opened on behalf of a minor or a person
 (3) If the passbook or deposit receipt or statement of account is lost or stolen in custody of the depositor, a duplicate passbook or deposit receipt or statement of account may be issued on an application and payment of prescribed fee to the accounts office.
 (4) If a savings certificate issued prior to issue of these rules, is lost or stolen or distorted or mutilated, a duplicate in the form of a passbook shall be issued on surrender of mutilated certificate on application by the depositor on payment of prescribed fee and submission of Indemnity bond.
 (5) The accounts office shall not be liable for consequences of any unauthenticated entries in the passbook or deposit receipt or statement of account, or certificate, as the case may be.
+
+## Provision 19
+
 19. Closure of account.- (1) The closure of an account shall be permitted on its maturity:
 Provided that pre-mature closure of an account may be permitted if provided for in the Savings Scheme and subject to the conditions specified therein.
 (2) Payment of eligible balance under sub-rule (1) shall be made, at the option of depositors or guardian or nominee or legal heir, as the case may be, through any of the following means; namely:-
@@ -141,13 +212,28 @@ Provided that pre-mature closure of an account may be permitted if provided for 
 (b) by a crossed cheque,
 (c) by cash, if the amount is below the limit prescribed in this regard under the Income Tax Act, 1961.
 (3) Pre-mature closure of an account shall be permissible as per the provisions of the Savings Scheme.
+
+## Provision 20
+
 20. Loans and partial withdrawal.- (1) Loans and partial withdrawals from an account shall be allowed where permissible under the provisions of a Savings Schemes, and shall be subject to the conditions specified therein.
 (2) In case of an account opened on behalf of a minor or a person of unsound mind, loan or partial withdrawal shall be permitted to the guardian on furnishing the following certificate; namely:-“Certified that the amount sought to be withdrawn is required for the use and welfare of Shri/Smt./Master/ Kumari……………………………. who is a minor/ a person of unsound mind/ a person incapable of operating his account due to physical infirmity and is alive on this……the day of…………..(month), ……….(year).”
 (3) In case of an account opened by a minor under sub-rule (1) of rule 4, the loan or partial withdrawal shall be permissible to the minor.
 (4) A depositor suffering from physical infirmity, including blindness, that renders him incapable of operating his account, may avail the facility of loan or partial withdrawal through an individual authorised by him under rule 11.
+
+## Provision 21
+
 21. Recovery of excess amount paid.- Any amount not due but erroneously paid to a depositor, guardian, nominee or any other person authorised by the depositor shall be recoverable by the Government in the same manner as the arrears of land revenue from such depositor, guardian, nominee, or any other authorised person, as the case may be.
+
+## Provision 22
+
 22. Forms for operation.- The forms prescribed for opening and operating the accounts are given in Schedule I.
+
+## Provision 23
+
 23. Fee for services.- The fees shall be charged for rendering various services as specified in Schedule II of these rules.
+
+## Provision 24
+
 24. Responsibility of Accounts Office.- (1) The Accounts Office shall be responsible for;
 (a) opening of Accounts, accepting deposits, making payments, closing and transferring accounts under these rules and maintaining records thereof;
 (b) providing services and facilities to the depositor as provided in these rules as well as in the provisions of the Savings Schemes.
@@ -159,10 +245,19 @@ Provided that pre-mature closure of an account may be permitted if provided for 
 (a) for any fraudulent withdrawal by a person by obtaining possession of a passbook or savings certificate or the cheque book while in the custody of the depositor, and where the Accounts Office has applied all due diligence and caution while making such payment.
 (b) for any act, whatsoever, committed by a person or agent duly authorised by the depositor to act on his behalf with respect to the operation of an account.
 (c) for any action taken in good faith by the Authorised Officer of the Accounts Office.
+
+## Provision 25
+
 25. Applicability of old rules.- In respect of a question or a matter relating to any of the Savings Scheme, prior to the date of commencement of these rules, the provisions of the Post Office Savings Bank General Rules, 1981 shall apply.
 26. Repeal and savings:- (1)The Post Office Savings Bank General Rules, 1981; the Post Office Savings Certificates Rules, 1960; and the Public Provident Fund Scheme, 1968 are hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the rules so repealed shall be deemed to have been done or taken under the corresponding provisions of these rules.
+
+## Provision 27
+
 27. Interpretation. - If any question arises relating to the interpretation of these rule or any rule or provision of a Savings Scheme, the Department of Economic Affairs, Ministry of Finance shall be the competent authority to interpret the same and such interpretation shall be final and binding.
+
+## Provision 28
+
 28. Power to relax.- Where the Central Government is satisfied that the operation of any of these rules or of any provision of a savings schemes causes undue hardship to a depositor or depositors of an account, it may, by order, for reasons to be recorded in writing, relax the requirements of that provision in a manner that is not inconsistent with the provisions of the Act. F. No. 2/12/2006-NS ARVIND SHRIVASTAVA, Jt. Secy. Government Savings Promotion General Rules 2018 Schedule-I Forms to be used for operation of an account
 1. GSPR-1 Opening of Account
 2. GSPR-2 Pay in slip
@@ -222,37 +317,4 @@ Provided that pre-mature closure of an account may be permitted if provided for 
 2. I/We agree that the account(s) can be encashed by the pledgee when the security has been forfeited. Nomination vide registration number.............................in the account stands cancelled. Particulars of Account Account number Date Name of Account office Amount The authority mentioned above has agreed to accept the pledge. A pledge acceptance duly signed by the competent authority as pledgee is attached. Dated: …………………………………….. Signature of Depositor Address...........…………………………… For office use only Account number__________________ has been pledged vide registration no....................................dated....................... and necessary entries have been marked in the record. Passbook/deposit receipt/statement of account has also been marked with pledge and returned to the account holder. Signature of Post Master/Manager Seal FORM -8 (See Rule of Government Savings Promotion Rules, 2018) Application for premature closure of account under National Savings Scheme To, The Postmaster/Manager ………………………………………………… ………………………………………………… Sir,
 1. I/we wish to prematurely close my/our Account No.________________________ having balance of ____________________(Rupees______________________ Only) opened under______________________________(Name of Scheme) and request you to pay the amount after deduction of applicable penalty as per details given below:—
 2. Please Credit the amount to my S.B. Account no._____________________________________ standing at___________________________________(Name of Account office). or Please issue a Demand Draft/account payee cheque or Please pay in cash (applicable if the amount is below permissible limit)
-
-**Citation candidates**
-
-- [[Statutes/central/1957-the-navy-act-501434f8aa-81b9078714db]]
-
-## Provision 3
-
-3. I/We hereby declare that the conditions under which the account can be closed before maturity under the_____________________________(Name of scheme) have been complied with. Necessary documents as applicable are attached as under:— 1. 2. Date:-______________ Signature or thumb impression of Depositor/s (Thumb impression of the depositor should be attested by a person known to the accounts office) For office use only Payment detail Eligible balance in Account `._______________________________________ Less Penalty amount `._____________________________________________ Total Amount to be paid `.________________________________(In figures) (In words)________________________________________________________ Date Stamp Signature of Postmaster/Manager Acquittance (to be filled by account holder/ messenger) Received Rs._____________(In figures)______________________ (in words) By cash/cheque/DD bearing No.)__________________dated_____________/by transfer to Account No______________________________________________. Date Signature/thumb impression of Depositor/s FORM -9 (See Rule 19 of Government Savings Promotion Rules, 2018) Application for closure of account under National Savings Scheme Name of Post Office/Bank__________________________ Date___________________ Name of Scheme_______________________________ Account Number___________________________
-1. I/we hereby submit pass book/deposit receipt book and apply for closure of my/our above mentioned account matured on_________________.
-2. Please Credit the amount of eligible balance in my matured account to my SB Account no.________________________ standing at______________________(Name of Account office). or Please issue a Demand Draft/account payee cheque or Please pay in cash (applicable if the amount is below permissible limit). Signature or thumb impression of depositor/s (Thumb impression should be attested by a person known to Accounts office) Payment Order (For office use only) Date................................ Payment detail Principal amount Rs.____________________________________________ (+) Interest due Rs. _____________________________________________ (-) Recovery of overpaid interest Rs._______________________________________________________ Deduction if any Rs_____________________________________________ Total Amount due Rs_____________________________________________ Pay Rs.____________________(in figurers)_____________________________________(in words) Date Signature of Postmaster/Manager Acquittance (to be filled by depositor) Received Rs._____________(In figures)______________________ (in words) By cash/cheque/DD bearing no…………………………………….dated…………………./by transfer to Account No............................... Date Signature/thumb impression of Depositor/s FORM -10 (See Rule of Government Savings Promotion Rules, 2018) Application for cancellation or variation of nomination in an account under National Savings Scheme Name of the Post Office/Bank……………………..... Account No………………………………………….. Name of the scheme____________________ To The Postmaster/Manager ……………………………………………… ………………………………………………
-1. I/We being the depositor(s)/guardian of_______________________(Name of the minor/person of unsound mind) hereby nominate the person(s) named below, to be recipient(s) of the amount standing at the credit of the above mentioned account in the event of death of my/our/minor’s/person of unsound mind, before closure of the said account. S.No. Name(s) of the Full address (s) Aadhar Date of birth of Share of Nature of nominee(s) and Number of nominee in case entitlement entitlement relationship nominee/s of minor Trustee or owner
-2. As the nominee(s) at Serial No.(s)…………………………………….specified above is/are minor(s), I appoint Shri/Smt/Kumari………………………………………………..S/o,D/o,W/o……………………………………………… …………………………..Address………………………………………………………………………………………… …………………………………………………………………….to receive the sum due under the said account in the event of my death during the minority of the nominee(s). The above nomination will have the effect marked below This nomination supersedes the previous nomination made in respect of the said account with registration number_____________________ date____________________. or No nomination has been previously made in respect of the said account. The passbook/deposit receipt/statement of account is enclosed Signature or thumb impression of depositor(s) (Thumb impression should be attested by a person known to the Accounts office) Witnesses
-1. Name Address Signature
-2. Name Address Signature For office use only Nomination registered at Serial Number________________________. Date Signature and Seal of Postmaster/Manager FORM -11 (See Rule 15 of Government Savings Promotion Rules, 2018) Application for settlement of an account of the deceased depositor by nominee or legal heirs under National Savings Scheme To The Postmaster/Manager ……………………………..
-1. I/we________________________the nominee(s)/legal heirs of late___________________________, the depositor to account No._______________________under____________________________(Name of scheme), apply for withdrawal of entire amount standing to the credit of the deceased in the said account. In support of the claim, I hereby submit the following documents:—
-1. Death certificate of depositor/s.
-2. Death certificate of Sh./Smt…………………………,also the nominee(s) appointed by the depositor(s).(***)
-3. Succession certificate//letters of administration with attested copy of probated bill of the deceased depositor issued by_____________________competent court. (**)
-4. Letter of Indemnity(*)
-5. Affidavit(*)
-6. Letter of disclaimer on affidavit(*)
-7. Pass book/deposit receipt/statement of account Signature/thumb impression of Claimant/s Address__________________________ (Thumb impression should be attested by a person known to the Accounts office). Date ………………………….. (*) To be produced by legal heirs, in the absence of nomination for claims upto Rs.5 lakh. (**) Strike off if there is a valid nomination. (***) Strike off if not applicable For office use only Withdrawal of Rs.___________________(Rupees_________________________________only) is sanctioned. Signature of Postmaster/Manager Date Acquittance (to be filled by claimant/s) Received Rs._____________(In figures)______________________ (in words) By cash/cheque/DD bearing no…………………………………….dated…………………./by transfer to Account No............................... in full settlement of my/our claim. Date Signature/thumb impression of claimant/s FORM -12 (See Rule 11 of Government Savings Promotion Rules, 2018) Letter of authority to open or operate an account under National Savings Schemes on behalf of depositor suffering from physical infirmity including blindness To The Postmaster/Manager ……………………………….. Sir I/we_________________________________depositor of account number________________________ under______________________(Name of scheme) hereby authorize Sh./Smt./Ms.________________________ w/o,s/o,d/o___________________in whom I confide and whose photograph and signature are attested below to operate the said account for the following purposes. 1. 2. 3. Paste 4. Photograph o authorised Specimen signature of authorised person person 1. 2. 3. ……………………… ……………. ……………………………. Signature of Witness Signature or thumb impression of Depositors (Thumb impression should be attested by a person known to the Accounts office). Name & Address: Date FORM -13 (See Rule of Government Savings Promotion Rules, 2018) Affidavit To, The Postmaster/Manager ………………………………………………… ………………………………………………… Sir,
-1. I/We…………………………………………………………………………………………………………………… ………………………………..…husband of/wife of/son of/daughter of …………………………………….……… late……………………………………………………………………………….....……(deceaseddepositor) resident of…………………………………………………………… do hereby declare and solemnly affirm as under:—
-(1) That I/we am/are the only heir(s) of late……………………………………. (deceased depositor) who died at…………………..on…………………………………… I/We alone represent the estate of late ………………………………………………….(deceased depositor).
-(2) That late……………………………………………….. (deceased depositor) did not leave any will and therefore I/we am/are the only successor(s) to the estate of the said deceased depositor/s.
-1. …………………………………………(Signature) 2. 3. 4. Deponents Verification: I/we, the above named deponents do hereby verify on solemn affirmation in………….. Name of Place) that the contents of this affidavit are true to my/our knowledge and nothing material has been concealed. Dated:—
-1. ……………………………………….(Signature) 2. 3. 4. Deponents Attested Oath Commissioner/Notary Public FORM -14 (See Rule of Government Savings Promotion Rules, 2018) Letter of disclaimer To, The Postmaster/Manager ………………………………………………… ………………………………………………… Sir,
-1. I/We………………………………………………………………………………………………………………… …………………………………husband of/wife of/son of/daughter of late…………………………………………………………………..(deceased depositor) resident of…………………………………………………………… do hereby declare and solemnly affirm as under:-
-(1) That late …………………..……………………………………………..(deceased depositor) died intestate on………………………………. Leaving behind us as his/her only heirs.
-(2) That I/we…………………………………….heirs of late………………………………………….(deceased depositor) for ourselves and on behalf of our heirs, executors, representatives and assigns do hereby relinquish our claims to the balance of Rs………………………….. payable to the heirs of late……………………………………………(the deceased) which may be credited to the account sought by Mr./Ms.………………………………………….(claimant). our ………………………………(mention relation). We have no objection whatsoever in the balance in the above referred account No………………………………….together with interest, if any, accrued thereon being paid by the Bank to said Mr./Ms…………………………………………(claimant) 1. 2. 3. Deponents Verification: I/we, the above named deponents do hereby verify on solemn affirmation that the contents of this affidavit are true to our knowledge. Dated:— Deponents I identify the deponent(s) who is/are personally known to me and who has/have signed in my presence. Dated:— Attested Oath Commissioner/Notary Public FORM -15 (See Rule of Government Savings Promotion Rules, 2018) Letter of indemnity To, The Postmaster/Manager ………………………………………………… ………………………………………………… Sir,
-1. In consideration of your paying or agreeing to pay me/us…………………………………………………………………………………………………….(Name of legal heirs) the sum of Rs……………………………………..standing in…………………………………..(Name of scheme) account No…………………………….with your…………………………………..(name of Accounts office) in the name of……………………………………………………………….without production of letters of administration or succession certificate to the estate of the deceased………………………………………..(name of the subscriber) or a certificate from the Controller of Estate Duty to the effect that estate duty has been paid or will be paid or none is due,
-2. I/We……………………………………………………………………………………………………..and we……………………………………………………………………………..(sureties) do hereby for ourselves and our heirs, legal representatives, executors and administrators jointly and severally undertake and agree to indemnify you and your successors and assigns against all claims, demand, proceedings, losses damages, charges and expenses which may be raised against or incurred by you by reason or in consequence of having agreed to pay/or paying me/us the sum as aforesaid.
-3. In witness whereof we have hereunto set my/our hand at……………………………on this……………… day of……………………………………in the presence of witnesses. Signed and delivered by the above named heir/heirs of the deceased. Signed and delivered by the above named sureties 1. 2. Signature, names and addresses of witnesses: 1. 2. Attested Notary Public
 

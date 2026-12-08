@@ -44,7 +44,3 @@ SCHEDULE Name of post No. of Scale Whether Age limit Educational Whetberage Peri
 (iii) with eight years’ regular service in posts in the scale of Rs 5000-150-8000/­ or equivalent; and
 (b) Possessing experience in protocol matters, making arrangements for convening IntCTnational Conferences, meetings of very important persons/foreign dignitaries and obtaining passports, health certificates. Visa, foreign exchange and ‘P’ form clearance etc (Paiod of defwtation including pwiod of deputation in ■ncAbo' ex-ca^poahetd -0 immediately preceding this i appointmort in Prasar Bharati shall ordinarily ncA exceed three years.)______ it O ■ o a K.S. SARMA, Executive Mender o II ADVT. m/IV/163/20Q2Exty. 0 S ■0 • 1 5 | i Ig l i 11 I s ro =
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-prasar-bharati-broadcasting-corporation-of-india-act-b0030135fd-2986f7522e26#Provision 9]]
-

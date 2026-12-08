@@ -58,14 +58,6 @@ Explanation.—For the purposes of this clause, the expression “State Governme
 (fc) “temporary occupation” in relation to any public premises, means occupation by any person on the the basis of an order of allotment made under the authority of the Central Government, a State Government, the Government of a Union territory or a statutory authority for a total period (including the extended period, if any) which is less than thirty days;
 (g) “unauthorised occupation”, in relation to any public premises, means the occupation by any person of the public premises without authority for such occupation, and includes the continuance in occupation by any person of the public premises after the authority (whether by way of grant or any other mode of transfer) under which he was allowed to occupy the premises has expired or has been determined for any reason whatsoever.
 
-**Citation candidates**
-
-- [[Provisions/central/1966-the-punjab-reorganisation-act-9f2734d1a5-926d6e3c9fc9#Provision 79]]
-- [[Provisions/central/1968-the-enemy-property-act-17a92561ca-cbdd333db542#Provision 2]]
-- [[Statutes/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e]]
-- [[Statutes/central/1994-the-new-delhi-municipal-council-act-67993415b0-a6dee7fe3aac]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Appointment of estate officers.—The Central Government may, by notification in the Official Gazette,—
@@ -77,7 +69,6 @@ Provided also that the Custodian, Deputy Custodian and Assistant Custodian of th
 
 **Citation candidates**
 
-- [[Provisions/central/1968-the-enemy-property-act-17a92561ca-cbdd333db542#Provision 3]]
 - [[Provisions/central/1971-the-public-premises-eviction-of-unauthorised-occupants-act-2d78f7ce64-ce797eb5792c#Provision 2]]
 
 ## Provision 3A

@@ -11,6 +11,99 @@ Original: [[Statutes/bihar/1998-bihar-the-electricity-regulatory-commissions-act
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. SHORT TITLE, EXTENT AND COMMENCEMENT. -
+(l) The Act may be called the Electricity Regulatory Commissions Act, 1998.
+(2) It extends to the whole of India except the State of Jammu and Kashmir.
+(3) It shall be deemed to have come into force on the 25th day of April, 1998.
+
+## Provision 2
+
+2. DEFINITIONS. -In this Act, unless the context otherwise requires,-
+(a) “Central Commission” means the Central Electricity Regulatory Commission established under sub-section (1) of Sec. 3;
+(b) “Chairperson” means the Chairperson of the Commission;
+(c) “Commission” means the Central Commission or the State Commission as the case may be;
+(d) High Court means, -
+(i) The High Court within the jurisdiction of which the aggrieved party ordinarily resides or carries on business or personally works for gain; and
+(ii) Where the Central Government is the aggrieved party, the High Court within the jurisdiction of which the respondent, or in a case where are more than one respondent, any of the respondents ordinarily resides or carries on business or personally works for gain;
+(e) “Inter-State transmission” includes-
+(i) The conveyance of energy by means of a main transmission line from the territory of one State to the territory of another State;
+(ii) The conveyance of energy across the territory of an intervening State as well as conveyance within the State, which is incidental to such inter-State transmission of energy;
+(iii) The transmission of energy within the territory on a system built, owned, operated, maintained or controlled by a central transmission utility or by any person under the supervision and control of a central transmission utility;
+(f) “Licensee” means a person licensed under Part II of the Indian Electricity Act, 19 10 to supply energy or a person who has obtained sanction under Sec. 28 of that Act to engage in the business of supplying energy (but does not include the Board or a Generating company);
+(g) “Member” means the Member of the Commission and includes the Chairperson but does not include a Member, ex-officio;
+(h) “Prescribed” means prescribed by rules made under this Act;
+(i) “Regulations” means regulations made under this Act;
+(j) “State Commission” means the State Electricity Regulatory Commission established under sub-section (1) of Sec. 17;
+(k) “Transmission utility” means any Generating Company, Board, licensee or other person engaged in the transmission of energy;
+(l) “Utility” means any person or entity engaged in the generation, transmission, sale, distribution or supply, as the case may be, of energy;
+(m) Words and expressions used and not defined in this Act but defined in the Electricity (Supply) Act, 1948 (54 of 1948) or the Indian Electricity Act, 1910 (9 of 1910) shall have the meanings respectively assigned to them in those Acts.
+CHAPTER II
+CENTRAL ELECTRICITY REGULATORY COMMISSION
+3. ESTABLISMMNT AND INCORPORATION OF CENTRAL COMMISSION.
+(l) The Central Government, shall, within three months from the date of the commencement of this Act by notification in the Official Gazette, establish a body to be known as the Central Electricity Regulatory Commission to exercise the powers conferred on, and the functions assigned to, it under this Act.
+(2) The Central Commission shall be a body corporate by the name aforesaid, having perpetual succession and a common seal with power to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.
+(3) The head office of the Central Commission shall be at such place as the Central Government may, by notification in the Official Gazette, specify.
+(4) The Central Commission shall consist of the following Members, namely: -
+(a) A Chairperson and three other Members;
+(b) The Chairman of the Central Electricity Authority appointed under sub-section (3) of Sec. 3 of the Electricity (Supply) Act, 1948 (54 of 1948), who shall be the Member, ex-offtcio.
+(5) The Chairperson and the other Members of the Central Commission shall be appointed by the Central Government on the recommendation of the Selection Committee referred to in Sec. 5:
+Provided that nothing contained in this sub-section shall apply to the appointment of a person as the Chairperson, where such person is or has been a Judge of the, Supreme Court or the Chief Justice of a High Court.
+
+## Provision 4
+
+4. QUALIFICATION FOR APPOINTMENT OF CHAIRPERSON AND OTHER MEMBERS OF THE CENTRAL COMIMSSION. -
+(1) The Chairperson and the Members of the Central Commission shall be persons having adequate knowledge, experience or shown capacity in dealing with problems relating to engineering, law, economics, commerce, finance or management and shall be appointed in the following manner, namely: -
+(a) One person having qualification and experience in the field of engineering with specialisation in generation, transmission or distribution of electricity;
+(b) One person having qualification and experience in the field of finance; and
+(c) Two persons having qualification and experience in the field of economics, commerce, law or management
+Provided that not more than one Member shall be appointed under the same category under Cl. (c).
+(2) Notwithstanding anything contained in sub-section (1), the Central Government may appoint any person as the Chairperson from amongst persons who is or has been a Judge of the Supreme Court or the Chief Justice of a High Court:
+Provided that no appointment under this sub-section shall be made except after consultation with the Chief Justice of India.
+(3) The Chairperson or any other Member of the Central Commission shall not hold any other office.
+(4) The Chairperson shall be the Chief Executive of the Central Commission.
+
+## Provision 5
+
+5. CONSTITUTION OF SELECTION COMMITTEE TO RECOMMEND MEMBERS. -
+(1) The Central Government shall, for the purpose of sub-section (5) of Sec. 3, constitute a Selection Committee consisting of-
+(a) Member of the Planning Commission in charge of the energy section Chairperson;
+(b) Secretary-in-charge of the Ministry of the Central Government dealing with the Department of Le al Affairs --Member;
+(c) Chairman of the Public Enterprises Selection Board -Member;
+(d) A person to be nominated by the Central Government in accordance with sub-section (2) -Member;
+(e) A person to be nominated by the Central Government in accordance with sub-section (3) --Member;
+(f) Secretary-in-charge of the Ministry of the Central Government dealing with Power; -Member.
+(2) For the purposes of Cl. (d) of subsection (1), the Central Government shall nominate from amongst persons holding the post of Chairman or Managing Director, by whatever name called, of any public financial institution specified in Sec. 4-A of the Companies Act, 1956 (I of 1956).
+(3) For the purposes of Cl. (e) of sub-section (1), the Central Government shall nominate from amongst persons holding the post of Director or the head of the institution, by whatever name called, of any research, technical or management institution notified by the Central Government in the Official Gazette for this purpose.
+(4) Secretary-in-charge of the Ministry of the Central Government dealing with Power shall be Conveners of the Selection Committee.
+(5) The Central Government shall within one month from the date of occurrence of any vacancy by reason of death, resignation or removal of the Chairperson or a Member and six months before the superannuation or end of tenure of any Chairperson or Member, make a reference to the Selection Committee for filling up of the vacancy.
+(6) The Selection Committee shall finalise the selection of the Chairperson and Members within one month from the date on which the reference is made to it.
+(7) The Selection Committee shall recommend a panel of two names for every vacancy referred to it.
+(8) Before recommending arty person for appointment as a Chairperson or other Member of the Central Commission, the Selection Committee shall satisfy itself that such person does not have any financial or other interest, which is likely to affect prejudicially his functions as a Member.
+(9) No appointment of the Chairperson or other Member shall be invalid merely by reason of any vacancy in the Selection Committee
+
+## Provision 6
+
+6. TERM OF OFFICE, SALARY AND ALLOWANCES AND OTHER CONDITIONS OF SERVICE OF CHAIRPERSON AND MEMBERS. -
+(l) The Chairperson or other Member shall hold office as such for a term of five years from the date on which he enters upon his office, but shall not be eligible for re-appointment:
+Provided that no Chairperson or other Member shall hold office as such after he has attained, -
+(a) In the case of the Chairperson, the age of sixty-five years, and
+(b) In the case of any other Member, the age of sixty-two years.
+(2) The salary and allowances payable to and the other terms and conditions of service of the Chairperson and other Members shall be such as may be prescribed.
+(3) The salary, allowances and other conditions of service of the Chairperson and the Members shall not be varied to their disadvantage after appointment.
+(4) The Chairperson and every Member shall before entering upon his office, make and subscribe to, an oath of office and of secrecy in such form and in such manner and before such authority as may be prescribed.
+(5) Notwithstanding anything contained in sub-section (1), Chairperson or any Member may-
+(a) Relinquish his office by giving in writing to the President notice of not less than three months; or
+(b) Be removed from his office in accordance with the provisions of Sec. 7.
+(6) The Chairperson or any Member ceasing to hold office as such shall-
+(a) Be ineligible for further employment under the Central Government or any State Government for a period of two years from the date he ceased to hold such office;
+(b) Not accept any commercial employment for a period of two years from the date he ceased to hold such office;
+(c) Not represent any person before the Central Commission or a State Commission in any manner.
+Explanation-For the purposes of this sub-section, -
+(i) “Employment under the Central Government or under the State Government” includes employment under any local or other authority within the territory of India or under the control of the Central Government or State Government or under any corporation or society owned or controlled by the Government;
+(ii) “Commercial employment” means employment in any capacity under, or agency of, a person engaged in trading, commercial, industrial or financial business in the electricity industry and includes also a director of a company or partner of a firm and it also includes setting up practice either independently or as partner of a firm or as an adviser or a consultant.
+
 ## Provision 7
 
 7. REMOVAL OF MEMBERS. –
@@ -23,19 +116,34 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) Has acquired such financial or other interest as is likely to affect prejudicially his functions as a Member; or
 (e) Has so abused his position as to render his continuance in office prejudicial to the public interest.
 (4) Notwithstanding anything contained in sub-section (3), no Member shall be removed from his office on the ground specified in Cl. (d) or Cl. (e) of that sub-section unless the Supreme Court, on a reference being made to it in this behalf by the President, has, on an enquiry, held by it in accordance with such procedure as prescribed in this behalf by the Supreme Court, reported that the Member ought on such ground or grounds to be removed.
+
+## Provision 8
+
 8. OFFICERS OF THE CENTRAL COMMSSION AND OTHER STAFF. -
 (1) The Central Commission may appoint a Secretary to exercise and perform under the control of the Chairperson such duties and powers as may be specified by regulations made by the Central Commission.
 (2) The Central Commission may, with the approval of the Central Government, determine the number, nature and categories of other officers and employees required to assist the Central Commission in the discharge of its functions.
 (3) The salaries and allowances payable to and other conditions of service of the Secretary, officers and other employees shall be such as may be determined with the approval of the Central Government by regulations.
 (4) The Central Commission may appoint consultants required to assist the Central Commission in the discharge of its functions on terms and conditions as may be determined by regulations made by the Central Commission.
+
+## Provision 9
+
 9. PROCEEDINGS OF THE CENTRAL COMMISSION. -
 (1) The Central Commission shall meet at the head office or any of its offices at such times as the Chairperson may direct, and shall observe such rules of procedure in regard to the transaction of business at its meetings (including the quorum at its meetings) as may be determined by regulations.
 (2) The Chairperson or, if he is unable to attend a meeting of the Central Commission, any other Member nominated by the Chairperson in this behalf and, in the absence of such nomination or where there is no Chairperson, any Member chosen by the Members present from among themselves, shall preside at the meeting.
 (3) All questions which come up before any meeting of the Central Commission shall be decided by a majority of votes of the Members (including the Member ex-offtcio) present and voting, and in the event of an equality of votes, the Chairperson or the person presiding shall have the right to exercise a second or casting vote.
 (4) Save as otherwise provided in sub-section (3), every Member of the Board shall have one vote.
 (5) All orders and decisions of the Central Commission shall be authenticated by the Secretary or any other officer of the Central Commission duly authorised by the Chairperson in this behalf.
+
+## Provision 10
+
 10. VACANCIES ETC., NOT TO INAVALIDATE, THE PROCEEDINGS OF CENTRAL COMMISSION.-No act or proceedings of the Central Commission shall be questioned or shall be invalidated merely on the ground of existence of any vacancy or defect in the constitution of the Central Commission.
+
+## Provision 11
+
 11. EXPENSES OF CENTRAL COMMISSION TO BE CHARGED UPON CONSOLIDATED FUND OF INDIA. -The expenses of the Central Commission including all salaries and allowances payable to, or in respect of, the Chairperson and the Members of the Central Commission shall be charged upon the Consolidated Fund of India.
+
+## Provision 12
+
 12. POWERS OF THE CENTRAL COMMISSION. -The Central Commission shall, for the purposes of any inquiry or proceedings under this Act have the powers as are vested in a Civil Court under the Code of Civil Procedure, 1908 (5 of 1908) in respect of the following matters, namely, -
 (a) The summoning and enforcing of attendance of any witness and examining him on oath;
 (b) The discovery and production of any document or other material object producible as evidence;
@@ -46,6 +154,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) Any other matter, which may be prescribed.
 CHAPTER III
 POWERS AND FUNCTIONS OF THE CENTRAL COMMISSION
+
+## Provision 13
+
 13. PUNCTIONS OF THE CENTRAL COMMISSION. -The Central Commission shall discharge all or any of the following functions, namely: -
 (a) To regulate the tariff of Generating Companies owned or controlled by the Central Government;
 (b) To regulate the tariff of Generating Companies, other than those owned or controlled by the Central Government specified in Cl. (a), if such Generating Companies enter into or otherwise have a composite scheme for generation and sale of electricity in more than one State-,
@@ -58,6 +169,9 @@ POWERS AND FUNCTIONS OF THE CENTRAL COMMISSION
 (g) To frame guidelines in matters relating to electricity tariff,
 (h) To arbitrate or adjudicate upon disputes involving Generating Companies or transmission utilities in regard to matters connected with Cls. (a) to (c) above;
 (i) To aid and advise the Central Government on any other matter referred to the Central Commission by that Government.
+
+## Provision 14
+
 14. THE CENTRAL ADVISORY COMMITTEE. -
 (1) The Central Commission may, by notification, establish with effect from such date as it may specify in such notification. a Committee to be known as the Central Advisory Committee,.
 (2) The Central Advisory Committee shall consist of riot more than thirty-one members to represent the interests of commerce, industry, transport, agriculture, labour, consumers, non-governmental organisations arid academic and research bodies in the energy sector.
@@ -68,6 +182,9 @@ POWERS AND FUNCTIONS OF THE CENTRAL COMMISSION
 (iii) Compliance by licensees with the conditions and requirements of their licence:
 (iv) Protection of consumer interest: and
 (v) Energy supply and overall standards of performance by utilities.
+
+## Provision 16
+
 16. APPFAL TO HIGH COURT IN CERTAIN CASES. -
 (1) Any person aggrieved by any decision or order of the Central Commission may file an appeal to the High Court.
 (2) Except as aforesaid, no appeal or revision shall lie to any Court from any decision or order of the Central Commission.
@@ -75,6 +192,9 @@ POWERS AND FUNCTIONS OF THE CENTRAL COMMISSION
 Provided that the High Court may entertain an appeal after the expiry of the said period of sixty days if it is satisfied that the aggrieved person has sufficient cause for not preferring the appeal within the said period of sixty days.
 CHAPTER IV
 STATE ELECTRICITY REGULATORY COMMISSION
+
+## Provision 17
+
 17. ESTABLISHMENT AND INCORPORATION OF STATE COMMISSION. -
 (1) The State Government may, if it deems fit, by notification in the Official Gazette, establish, for the purposes of this Act, a Commission for the State to be known as the (name of the State) Electricity Regulatory Commission.
 (2) The State Commission shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.
@@ -87,6 +207,9 @@ STATE ELECTRICITY REGULATORY COMMISSION
 Provided that no appointment under this sub-section shall be made except after consultation with the Chief Justice of that High Court.
 (8) The Chairperson shall be the chief executive of the State Commission.
 (9) The Chairperson or any other Member of the State Commission shall not hold any other office.
+
+## Provision 18
+
 18. CONSTITUTION OF SELECTION COMMITEE BY THE STATE GOVERNMENT. -
 (1) The State Government shall, for the purposes of selecting the Members of the State Electricity Commission, constitute a Selection Committee consisting of,-
 (a) A person who has been a Judge of the High Court; -Chairperson
@@ -133,6 +256,9 @@ Explanation-For the purposes of this sub-section, -
 (d) Has acquired such financial or other interest as is likely to affect prejudicially his functions as a Member; or
 (e) Has so abused his position as to render his continuance in office prejudicial to the public interest.
 (4) Notwithstanding anything contained in sub-section (3), no Member shall be removed from his office on the ground specified in Cl. (d) or Cl. (e) of that sub-section unless the High Court on a reference being made to it in this behalf by the Governor, has, on an enquiry, held by it in accordance with such procedure as prescribed in this behalf by the High Court, reported that the Member ought on such ground or grounds to be removed.
+
+## Provision 21
+
 21. OFFICERS OF THE STATE COMMISSION AND OTHER STAFF. -
 (1) The State Commission may appoint a Secretary to exercise and perform under the control of the Chairperson such duties and powers as may be specified by regulations made by the State Commission.
 (2) The State Commission may, with the approval of the State Government, determine the number, nature and categories of other officers and employees required to assist the State Commission in the discharge of its functions.
@@ -164,6 +290,9 @@ CHAPTER V POV%TERS AND FUNCTIONS OF THE STATE COMMISSION
 (n) To adjudicate upon the disputes and differences between the licensees and utilities and to refer the matter for arbitration;
 (o) To co-ordinate with environmental regulatory agencies and to evolve policies and procedures for appropriate environmental regulations of the electricity sector and utilities in the State; and
 (p) To aid and advise the State Government on any other matter referred to the State Commission by such Government. ( ) The State Commission shall exercise its functions in conformity with the national power plan.
+
+## Provision 23
+
 23. APPLICATION OF CERTAIN PROVISIONS RELATING TO CENTRAL COMMISION TO STATE COMMISSIONS. -The provisions of Sees. 9, 10 and 12 shall apply to a State Commission and shall have effect, subject to the following modifications, namely: -
 (a) References to “Central Commission” shall be construed as references to “State Commission”;
 (b) In sub-section (3) of Sec. 9, the brackets and words “(including the Member ex-offtcio)” shall be omitted.
@@ -174,12 +303,18 @@ CHAPTER V POV%TERS AND FUNCTIONS OF THE STATE COMMISSION
 (1) The State Commission may, by notification, establish with effect from such date as it may specify in such notification, a Committee to be known as the State Advisory Committee.
 (2) The State Advisory Committee shall consist of not more than twenty-one members to represent the interests of commerce, industry, transport, agriculture, labour, consumers, non-governmental organisations and academic and research bodies in the energy sector.
 (3) The Chairperson and the Members of the State Commission shall be ex-officio Chairperson and ex-officio Members of the State Advisory Committee.
+
+## Provision 25
+
 25. OBJECTS OF THE STATE ADVISORY COMMITEE. -The objects of the State Committee shall be to advise the Commission on-
 (i) Major questions of policy;
 (ii) Matters relating to quality, continuity and extent of service provided by the licensees;
 (iii) Compliance by licensees with the conditions and requirements of their licence;
 (iv) Protection of consumer interest; and
 (v) Energy supply and overall standards of performance by utilities.
+
+## Provision 26
+
 26. REPRESENTATION BEFORE STATE COMMISSION. -The State Commission shall authorise any person as it deems fit to represent the interest of the consumers in all the proceedings before it.
 
 ## Provision 27
@@ -191,11 +326,17 @@ CHAPTER V POV%TERS AND FUNCTIONS OF THE STATE COMMISSION
 Provided that the High Court may entertain an appeal after the expiry of the said period of sixty days if it is satisfied that the aggrieved person had sufficient cause for not preferring the appeal within the said period of sixty days.
 CHAPTER VI
 ENERGY TARIFF
+
+## Provision 28
+
 28. DETERMINATION OF TARIFF BY CENTRAL COMMISSION. -The Central Commission shall determine by regulations the terms and conditions for fixation of tariff under Cls. (a), (b) and (c,) of Sec. 13, and in doing so, shall be guided by the following, namely: -
 (a) The generating companies and transmission entities shall adopt such principles in order that they may earn an adequate return and at the same time that they do not exploit their dominant position in the generation, sale of electricity or in the inter-State transmission of electricity,
 (b) The factors which would encourage efficiency, economical use of-the resources, good performance, optimum investments and other matters which the Central Commission considers appropriate;
 (c) National power plans formulated by the Central Government; and
 (d) Such financial principles and their applications contained in Sch.VI to the Electricity (Supply) Act, 1948 (54 of 1948) as the Commission considers appropriate.
+
+## Provision 29
+
 29. DETERMINATION OF TARRIF BY STATE COMMISSION. -
 (1) Notwithstanding anything contained in any other law, the tariff for intra State transmission of electricity and the tariff for supply of electricity, grid, wholesale, bulk or retail, as the case may be, in a State (hereinafter referred to as the “tariff'), shall be subject to the provisions of this Act and the tariff shall be determined by the State Commission of that State in accordance with the provisions of this Act.
 (2) The State Commission shall determine by regulations the terms and conditions for the fixation of tariff, and in doing so, shall be guided by the following, namely: -
@@ -210,15 +351,27 @@ ENERGY TARIFF
 (4) The holder of each licence and other persons including the Board or its successor body authorised to transmit, sell, distribute or supply electricity wholesale, bulk or retail, in the State shall observe the methodologies and procedures specified by the State Commission from time to time in calculating the expected revenue from charges which he is permitted to recover and in determining tariffs to collect those revenues.
 (5) If the State Government requires the grant of any subsidy to any consumer or class of consumers in the tariff determined by the State Commission under this section, the State Government shall pay the amount to compensate the person affected by the grant of subsidy in the manner the State Commission may direct, as a condition for the licensee or any other person concerned to implement the subsidy provided for by the State Government.
 (6) Notwithstanding anything contained in Sees. 57-A and 57-B of the Electricity (Supply) Act, 1948 (54 of 1948) no rating committee shall be constituted after the date of commencement of this Act and the Commission shall secure that the licensees comply with the provisions of their licence regarding the charges for the sale of electricity both wholesale and retail and for connections and use of their assets or systems in accordance with the provisions of this Act.
+
+## Provision 30
+
 30. REASONS FOR DEVIATION BY THE COMMISSIONS. -Where the Commissions depart from factors specified in Cls. (a) to (d) of Sec. 28 and Cls. (a) to 09 of sub-section (2) of Sec. 29, they shall record the reasons for such departure in writing.
 CHAPTER VII
 ACCOUNTS, AUDIT AND REPORTS
+
+## Provision 31
+
 31. BUDGET OF THE CENTRALCOMMISSION. --The Central Commission shall prepare, in such form and at such time in each financial year as may be prescribed, its budget for the next financial year, showing the estimated receipts and expenditure of the Central Commission and forward the same to the Central Government.
+
+## Provision 32
+
 32. ACCOUNTS AND AUDIT OF CENTRAL COMMISSION. -
 (1) The Central Commission shall maintain proper accounts and other relevant records and prepare an annual statement of accounts in such form as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.
 (2) The accounts of the Central Commission shall be audited by the Comptroller and Auditor-General at such intervals as may be specified by him and any expenditure incurred in connection with such audit shall be payable by the Central Commission to the Comptroller and Auditor-General.
 (3) The Comptroller and Auditor-General and any person appointed by him in connection with the audit of the accounts of the Central Commission under this Act shall have the same rights and privileges and authority in connection with such audit as the Comptroller and Auditor-General generally has in connection with the audit of Government accounts and, in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Central Commission.
 (4) The accounts of the Central Commission, as certified by the Comptroller and Auditor-General or any other person appointed by him in this behalf, together with the audit report thereon shall be forwarded annually to the Central Government by the Central Commission and the Central Government shall cause the audit report to be laid, as soon as may be after it is received, before each House of Parliament.
+
+## Provision 33
+
 33. BUDGET OF THE STATE COMMISSION. -The State Commissions shall prepare, in such form and at such time in each financial year as may be prescribed, its budget for the next financial year, showing the estimated receipts and expenditure of the State Commission and for-ward the same to the State Government.
 
 ## Provision 34
@@ -234,12 +387,21 @@ ACCOUNTS, AUDIT AND REPORTS
 35. ANNUAL REPORT OF CENTRAL COMMISSION. –
 (1) The Central Commission shall prepare once every year, in such form and at such time as may be prescribed, an annual report giving a summary of its activities during the previous year and copies of the report shall be for-warded to the Central Government.
 (2) A copy of the report received under sub-section (1) shall be laid ' as soon as may be after it is received, before each House of Parliament.
+
+## Provision 36
+
 36. ANNUAL REPORT OF STATE COMMISSION. -
 (1) The State Commission shall prepare once every year in such form and at such time as may be prescribed, an annual report giving a summary of its activities during the previous year and copies of the report shall be forwarded to the State Government.
 (2) A copy of the report received under sub-section (1) shall be laid, as soon as may be after it is received, before the State Legislature.
 CHAPTER VIII
 MISCELLANEOUS
+
+## Provision 37
+
 37. TRANSPARENCY IN COMMISSIONS. -The Commissions shall ensure transparency while exercising their powers and discharging their functions.
+
+## Provision 38
+
 38. DIRECTIONS BY CENTRAL GOVERNMENT. -
 (1) In the discharge of its functions, the Central Commission shall be guided by such directions in matters of policy involving public interest as the Central Government may give to it in writing.
 (2) If any question arises as to whether any such direction relates to a matter of policy involving public interest, the decision of the Central Government thereon shall be final.
@@ -249,13 +411,34 @@ MISCELLANEOUS
 39. DIRECTIONS BY STATE GOVERNMENT. –
 (1) In the discharge of its functions, the State Commission shall be guided by such directions in matters of policy involving public interest as the State Government may give to it in writing.
 (2) If any question arises as to whether any such direction relates to a matter of policy involving public interest, the decision of the State Government thereon shall be final.
+
+## Provision 40
+
 40. MEMBERS, OFFICERS AND EMPLOYEES OF CENTRAL COMMISSION TO BE PUBLIC SERVANTS. -The Chairperson, Members, officers and other employees of the Commissions shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of Sec. 21 of the Indian Penal Code (45 of 1860).
+
+## Provision 41
+
 41. SPECIAL PROVISION RELATING OF THE ORISSA STATE ELECTRICITY REFORM ACT, 1995 OR HARYANA STATE ELECTRICITY REFORM ACT, 1997. -The provisions of this Act as far as they relate to the State Commission shall not apply to the Commissions established under the Orissa State Electricity Reform Act, 1995 or the Haryana State Electricity Reform Act, 1997.
+
+## Provision 42
+
 42. PROCEEDINGS BEFORE THE COMMISSION. -All proceedings before the Commission shall be deemed to be judicial proceedings within the meaning of Sees. 193 and 228 of the Indian Penal Code (45 of 1860) and the Commission shall be deemed to be a Civil Court for the purposes of Sees. 345 and 346 of the Code of Criminal Procedure, 1973 (2 of 1974).
+
+## Provision 43
+
 43. PROTECTION OF ACTION TAKEN IN GOOD FAITH. -No suit, prosecution or other legal proceedings shall lie against the Central Government or State Government or the Central or State Commission or any officer of Central or State Government or any Members, officer or other employees of the Central or State Commission for anything which is in good faith done or intended to be done under this Act or the rules or regulations made thereunder.
+
+## Provision 44
+
 44. PUNISHMENT FOR NON-COMPLIANCE OF ORDERS OR DIRECTIONS UNDER THE ACT. -Whoever fails to comply with any order or direction given under this Act, within such time as may be specified in the said order or direction or contravenes, or attempts to contravene or abets the contravention of any of the provisions of this Act or any rules or regulations made thereunder shall be punishable with imprisonment for a term which relay extend to three months or with fine, which may extend to rupee- one lakh or, with both in respect of each offence and in the case of a continuing failure, with an additional fine which may extend to rupees four thousand for every day during which the failure continues after conviction of the first such offence.
+
+## Provision 45
+
 45. PUNISHMENT FOR NON-COMPLIANCE OF DIRECTIONS GIVEN BY A COMMISSION. -
 (1) In case any complaint is filed before the Commission by any person or if the commission is satisfied that any person has contravened any directions issued by the Commission under this Act, rules or regulations made thereunder, the Commission may after giving such person an opportunity of being heard in the matter, by order in writing, direct that, without prejudice to any other penalty to which he may be liable under this Act, such person shall pay, by way of penalty, which shall not exceed rupees one lakh for each contravention and in case of a continuing failure with an additional penalty which may extend to rupees six thousand for every day during which the failure continues after contravention for the first such direction. ( ) Any amount payable under this section, if not paid, may be recovered as if were are arrear of land revenue.
+
+## Provision 46
+
 46. POWER OF SEIZURE. --The Commission or any other officer, not below the rank of a Gazetted Officer, specially authorised in this behalf by the Commission may enter any building or place where the Commission has reason to believe that any document relating to the subject-matter of the inquiry may be found, and may seize any such document or take extracts or copies therefrom subject to the provisions of See. 100 of the Code of Criminal Procedure, 1973 (2 of 1974), in so far as it may be applicable.
 
 ## Provision 47
@@ -267,13 +450,31 @@ Provided that nothing contained in this subsection shall render any such person 
 Explanation-For the purposes of this section,-
 (a) “Company” means any body corporate and includes a firm or other association of individuals; and
 (b) “Director”, in relation to a firm, means a partner in the firm.
+
+## Provision 48
+
 48. COGNIZANCE OF OFFENCES. -No Court shall take cognizance of an offence punishable under this Act except upon a complaint, in writing, made by the Commission or by any other officer duly authorised by the Commission for this purpose.
+
+## Provision 49
+
 49. INCONSISTENCY IN LAWS. -Nothing contained in this Act or any rule or regulations made thereunder or any instrument having effect by virtue of this Act, rule or regulations shall have effect in so far as it is inconsistent with any other provisions of the Consumer Protection Act, 1986 (68 of 1986) or the Atomic Energy Act, 1962 (33 of 1962).
+
+## Provision 50
+
 50. DELEGATION. -The Central or the State Commission may, by general or special order in writing, delegate to any Members, officer of the Central or the State Commission or any other person subject to such conditions, if any, as may be specified in the order, such of its powers and functions under this Act (except the power to settle disputes under Chapters III and V and the power to make regulations under Sec. 55 or 58) as it may deem necessary.
+
+## Provision 51
+
 51. AMENDMENT OF ACT 54 OF 1948. -With effect from such date as the Central Government may, by notification in the Official Gazette appoint, sub-section (2) of Sec. 43-A of the Electricity (Supply) Act, 1948 (54 of 1948) shall be omitted:
 Provided that different dates may be appointed for different States.
+
+## Provision 52
+
 52. OVERRIDING EFFECT. -Save as otherwise provided in Sec. 49, the provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any enactment other than this Act.
 53. POWER TO GIVE DIRECTIONS-The Central Government may give directions to a State Government as to the carrying out into execution of this Act in the State.
+
+## Provision 54
+
 54. POWER OF CENTRAL GOVERNMENT TO RULES. -
 (1) The Central Government may, by notification, make rules for carrying out the purposes of this Act.
 (2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely: -
@@ -283,6 +484,9 @@ Provided that different dates may be appointed for different States.
 (d) The form in which annual statement of accounts to be prepared by the Central Commission under sub-section (1) of Sec. 32;
 (e) The form and time within which annual report should be filed under sub-section (1) of Sec. 35;
 (f) Any other matter which is to be, or may be, prescribed, or in respect of which provision is to be made, by rules.
+
+## Provision 55
+
 55. POWER OF CENTRAL COMMISSION TO REGULATIONS. -
 (1) The Central Commission may, by notification in the Official Gazette, make regulations consistent with this Act and the rules generally to carry out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power such regulations may provide for all or any of the following matters, namely: -
@@ -292,7 +496,13 @@ Provided that different dates may be appointed for different States.
 (c) The terms and conditions of the consultants appointed under sub-section (4) of Sec. 8;
 (d) The rules of procedure to be observed by the Central Commission tinder sub-section (1) of Sec. 9;
 (e) The manner in which charges for energy may be determined
+
+## Provision 56
+
 56. RULES AND REGULATIONS TO BE LAID BEFORE PARLIAMENT. -Every rule made by the Central Government and every regulation made by the Central Commission under this Act shall be laid as soon as may be at let- it, is made, before each House of Parliament while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if before the expiry, of the session immediately following the session or the successive sessions aforesaid, both louses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.
+
+## Provision 57
+
 57. POWER OF STATE GOVERNMENT TO RULES. -
 (1) The State Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely: -
@@ -302,6 +512,9 @@ Provided that different dates may be appointed for different States.
 (d) The form in which annual statement of accounts to be prepared by the State Commission under sub-section (1) of Sec. 34;
 (e) The form and the time within which annual report shall be furnished under sub-section (1) of Sec. 36:
 (f) Any other matter which is to be, or may be, prescribed, or in respect of which provision is to be made by rules.
+
+## Provision 58
+
 58. POWER OF STATE COMMISSION TO REGULATIONS. -
 (1) The State Commission may, by notification in the Official Gazette, make regulations consistent with this Act and the rules made thereunder to carry out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power such regulations may provide for all or any of the following matters, namely: -
@@ -311,11 +524,20 @@ Provided that different dates may be appointed for different States.
 (c) The terms and conditions of consultants appointed under sub-section (4) of Sec. 21;
 (d) The manner in which charges for energy may be determined under sub-section (2) of Sec. 29;
 (e) Any other matter which is to be, or may be, specified.
+
+## Provision 59
+
 59. RULES AND REGULATIONS TO BE LAID BEFORE STATE LEGISLATURE. -Every rule made by State Government and every regulation made by the State Commission under this Act shall be laid, as soon as may be after it is made, before each House of the State Legislature where it consists of two Houses, or where such Legislature consists of one House, before that House.
+
+## Provision 60
+
 60. POWER TO REMOVE DIFFICULTIES.-
 (1) If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to be necessary for removing the difficulty:
 Provided that no order shall be made under this section after the expiry of two years from the date of commencement of this Act.
 (2) Every order made tinder this section shall be laid, as soon as may be after it is made, before each House of Parliament.
+
+## Provision 61
+
 61. REPEAL AND SAVING. -
 (1) The Electricity Regulatory Commissions Ordinance, 1998 (14 of 1998) is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under the corresponding provisions of this Act under Sec. 28.

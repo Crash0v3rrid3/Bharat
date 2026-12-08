@@ -11,6 +11,27 @@ Original: [[Statutes/delhi/1954-delhi-the-delhi-land-revenue-act-65edb0054a-8457
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 26
+
+26. Correction of mistake or error in Annual Register. -290 CHAPTER VI
+27. Settlement of disputes as to en tries in Annual Register. 290 APPEALS, REFERENCE AND REVISION l Register. 291 3i0n. nEn -tr i-es in the Annual Register to be presumed to be true. 65.First appeal. 298 292
+31. Obligation to furnish information necessary for. the preparatic 66.Second appeal. 298 292 67.Limitation for appeal. r| 299 32, I r n e s c p o e rd ct s i. on of records. 292 68.Appeal against order admitting an appeal. 299 ion of
+69. Powers of appellate court 299 293 Power to susppend execution of order of lower court. 300
+CHAPTER IV 293 Power of Deputy Commissioner, etc. to call for records and proceedings REVISION OF MAPS AND RECORDS and reference to the Chief Commissioner.300
+33. Notification of record operations and its effect. 72. Power of Chief Commissioner to call for files of subordinate officers and
+34. Record Officers. to revise orders.300
+35. Powers of Record Officer as to erection of boundary marks. 73. Power Of Chief Commissioner to review and alter his orders and decrees. 301 293
+36. Decision of disputes.
+293. CHAPTER VII
+37. Records to be prepared in re-survey. 293 MISCELLANEOUS
+38. Preparation of new record-of-rights. 293
+39. Attestation of entries and decision of disputes. 74.Conferring powers. 301
+40. Particulars to be stated in the list of tenure and sub-tenure holders. 293 75.Powers of officer promoted to a higher office in the Union territory. 301
+41. Presumption as to entries. 294 76.Investment of Additional Collector with powers of IDeputyr 294 Commissioner. 301 294 77.Conferring of powers on Tehsildars and Naib-Tehsildars. 301
+CHAPTER V 294 78.Deputy Commissioner to have all powers of an Assistant Collector. 301 PROCEDURE OF REVENUE COURTS 79. Powers of a Revenue Assistant. 301
+80. Powers of Assistant Collectors of first class, other than a Revenue
+AND REVENUE OFFICERS
+
 ## Provision 2
 
 2. Repeal and savings—(1) The following Acts, in so far as they app^^ other express^ons, not defined in this Act and used in the Delhi Land to areas to which this Act applies, are hereby repealed:— Reforms Act, '1954, shall have the meaning assigned to them in the Delhi
@@ -76,10 +97,6 @@ COMMENTS any errors proved to have been made in the record-of-rights or in any D
 (i) a family settlement by which'the holding or part of the holding Civil Court to examine the issue with regard to the genuineness of the Will dated recorded in the recbrd-of-rights in the name of one or more
 19. 06-1967 which, upon the grant of probate stands concluded. The execution of members of that family is declared to belong to another or other the Will by Smt. Manbhari in favour of Smt. Kiran Diwania is not open to challenge any further. Section 227 of the Indian Succession Act, 1925 specifically member, or stipulates that the probate of a Will, when granted establishes the Will from the (ii) an exchange of holding under Section 40 of the Delhi Land death of the Testator and renders valid all intermediate acts of the Executor as Reforms Act, 195,4... \,,< such. Smt. Kiran Diwania v. Financial Commissioner, Delhi and others, 2013 (138) DRJ 198 "-'"''. y y; ' "'.', comments
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 227]]
-
 ## Provision 21
 
 21. The Annual Register—(1) The Deputy Commissioner shall Mutation—When.of no consequence—It is settled law that entries in maintain the record-of rights, and for that purpose shall annually, or at revenue records are only for fiscal purposes and they create no title. The such longer intervals as the Chief Commissioner may direct, causes to be mutation of the property neither confers title nor takes it away. Once a Registered Sale Deed has been proved on record by the Appellant, unless there is prepared an amended register mentioned in Section 20; and the register so contra evidence to suggest that the sale document is not a genuine one, the prepared shall be called the Annual Register. Appellant stands vested with the right, title and interest in the property in
@@ -91,12 +108,6 @@ COMMENTS any errors proved to have been made in the record-of-rights or in any D
 COMMENTS affected party. Without going touching upon the merits of this case and , Scheme of provisions—The provisions of Section 23 of the Delhi Land commenting upon the status of the applicant- Kishan Pal, I find that initiation of Revenue Act fall in line with the overall scheme of the two pieces of legislation. It the proceedings by the c^ncerned SDM to correct the revenue record is contrary is clear indication of the legislative intent that whenever a question relating to to Section 26 of The Delhi Land Revenue Act, 1954. On this short ground alone, violation of Section 33 of Delhi Land Reforms Act arises for consideration, the impugned order (Annexure P-8) deserves to be set aside. Mohit Thvari v. Govt. of same must be referred to Revenue Assistant who is the designated authority to NCT of Delhi, (2012) 129 DRJ 317. adjudicate upon the same. It follows as a corolary that revenue officers exercising powers under the Land Revenue Act cannot assume to himself tHe jurisdiction 27.Settlement of disputes as to entries in Annual Register—(1) All which must be referred for determination of the authority competent to do so. disputes regarding entries in the Annual Register based on the question Mayank Vashishth v. Financial Commissioner, 2004 (114) DLT162. whether a particular area of land is held and occupied for a public Mutation Without Notice to Joint Bhumidars—Absence of a notice to the purposes or'a work of public utility'"shall be'referred to the Deputy respondents and the consequent failure of a rival contention before the Naib Commissioner, who shall direct the party concerned to obtain a declaration Tehsildar could not possibly confer jurisdiction upon the Naib Tehsildar for it of the Chief Commissioner under sub-section. (4) of Section 1 of the Delhi goes without saying that if a notice had been issued, the rival claim would have Land Reforms Act, 1954.. •'; % - !; -raised a dispute regarding the proposed mutation which would have in turn
 (2) All other disputes regarding entries in the Annual Register shall be taken the matter out of the jurisdiction of the Naib Tehsildar. On either count, decided by the Tehsildar on the basis of possession. therefore, the order of mutation passed by Naib Tehsildar is unsustainable and
 (3) If in the course of an inquiry into a dispute under sub-section (2), could, justifiably be set aside by the appellate authorities..Mayank Vashishth v. Financial Commission, 2004 (114) DLT 162.'H^-.^ the Tehsildar is unable to satisfy himself as to which party is in possession,. he shall ascertain by summary inquiry who is th^ person best entitled to
-
-## Provision 24
-
-24. Powers to prescribe fees for. mutation—(1) The Chief the land, and shall put such person in possession. Commissioner may prescribe proper fees for mutations in the register:
-(4) No order as to possession passed under this section shall debar :•• Provided that no fee for a single mutation shall exceed rupees five. any person from establishing his right to the land in any civil or revenue
-(2) Such fees shall be levied from the person in whose favour the Court having jurisdiction. mutation is made.•• Explanation—The term ^possession' in this section means possession
 
 ## Provision 25
 
@@ -125,10 +136,6 @@ COMMENTS Section "27(3) provides that in the course of an enquiry into a dispute
 ## Provision 30
 
 30. Entries in the Annual Register to be presumed to be true—All entries in the Annual Register shall, until the contrary is proved, be 1. Subs, by A.O. (No. S) 1957. 294 Vie Delhi Land Revenue Act, 195i S.38 S. 47The Delhi Land Revenue Act, 1954295 . *.CHAPTER V Commissioner as provided by Section 16 instead of the map and field-book previously maintained. PROCEDURE OF REVENUE COURTS 1 38. Preparation of new record-of-rights—Where any area is undq^ AND REVENUE OFFICERS record operations, the Record Officer shall frame for each, village therein
-
-## Provision 42
-
-42. Place of holding Court—(1) The Deputy Commissioner may the record specified in Section 20 and the record so framed shall thereafter hold his Court at any place within the ^Union territory. be maintained by the Deputy Commissioner instead of the record previously maintained under Section 21. (2)An Additional (^ollector, a Revenue Assistant, an Assistant Collector, a Record Officer, an Assistant Record Officer, a Settlement
 
 ## Provision 39
 

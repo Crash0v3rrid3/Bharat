@@ -26,7 +26,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) any proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, confiscation or punishment as aforesaid, and any such proceeding or remedy may be instituted, continued or enforced, and any such penalty, confiscation or punishment may be imposed or made as if that Act had not been repealed.
 (3) The mention of the particular matters referred to in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

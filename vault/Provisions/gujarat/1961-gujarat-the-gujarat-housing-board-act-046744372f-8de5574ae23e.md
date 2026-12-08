@@ -136,17 +136,9 @@ Provided that the appointment of a Housing Commissioner and of any other officer
 (2) The Board shall in respect of each of its employees who is a subscriber to the said fund, pay into the said fund such portion of the contribution in such manner as the State Government may, from time to time, determine.
 (3) It shall be lawful for the Board to utilise the moneys in the said fund to defray the cost of executing any housing scheme, subject to such restriction as to the amount to be so utilised as the State Government may, from time to time, by order, specify, having regard to the probable requirements, within reasonable proximity of time, of the Board for paying the amount from the said fund to the depositors.
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-provident-funds-act-0a783652f3-40918c34c24f#Provision 8]]
-
 ## Provision 16
 
 16. General disqualification of all officers and Guj. 22 of 1972. servants.—No person who has directly or indirectly by himself or his partner or agent any share or interest in any contract, by or on behalf of the Board or the Gujarat Rural Housing Board constituted under section 3 of the Gujarat Rural Housing Board Act, 1972, or in any employment under, by or on behalf of any of the said two Boards, otherwise than as an officer or servant thereof, shall become or remain an officer or servant of the Board.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1972-gujarat-the-gujarat-rural-housing-board-act-78681b8507-c3f77e30dc14#Provision 3]]
 
 ## Provision 17
 

@@ -41,10 +41,6 @@ Explanation.―For the purposes of this clause, the expression “foreign compan
 (eb) establish subsidiary companies; and
 (f) carry out such other functions as may be prescribed.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 12
 
 12. Executive Committee.―(1) There shall be an Executive Committee of the Central Warehousing Corporation which shall consist of—

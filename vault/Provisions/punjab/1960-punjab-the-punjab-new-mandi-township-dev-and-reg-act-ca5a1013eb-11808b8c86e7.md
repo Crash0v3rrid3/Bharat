@@ -16,17 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 23. ithin.—Po\vrr tu include fully or paninlly developed ncw rnandi lown~tiipsw limits of local authorities.
 74. Ccrlain salts bt dcemcd to be salts under his Act.
 23. Power ro make rules. 1960: Pb. Act 21 NEW MANDI TOIVNSHTPS (DEVELOPMENT AND REGULATION) 'THE PUNJAB NEW MANDI TOWNSHIPS (DEVELOPMEhT AND REGULATION) ACT, 1-960. (PUNJAARC TN o. 2 OF 1960) Received ihe nssetlt oJthtl Guvt.rt~oor JP~t~rjaorbz tlw 5th Jntlrrnry, 19660, urrd ~vcrfsi rsf plrblished irr the Prrt Mb Govenmrent Gazeire (Extmnl-dinaq)) oJflre 8d Jnllllaty 19601 1 2 4 Ycar Nn. Short li~le Whclher repcaled or olherwise affected by legislalion 1960 2 The Punjab New Amended by Haryana Adaptn~iono f Mandi Townships Laws (Slale and Concurrcnt Subcjcls ) (Developmcn t and Oder, 1968' 1960. Laws Order, 1968'. Amcndcd by Haryana Act 32 of 197 1' -Amcndcd by Haryana Acl 10 of 1 9735 Amcndcd by Huryaaa ACL4 5 of 1974' Amended by Warynna Act 10 of ' to provide for the development andregulation of new rnandi townships in Haryana. Be it enacted by thc Lcgislaturc of thc-S tatc of Punjab in thc Tcnth Year of the Republic of India as.follows:-
-1. ( 1 ) This Act may be called the Punjab New Mandi Townships Shor~ti tle, (Development and Regulation) Act, 1960.- extent and
 
-## Provision 1
+## Provision 2
 
-1. ent.—For Statement of Objecls.and Reasons, see Purljab Governmr,r{ Gazene (Extraordinary), 1958, page 1472-73.
-2. Sce Haryana Govemmcnt Gazetie (Extraordinary), datcd the 29th Occober, 1968.
-3. Substituted for the word '' Punjab" by the Haryana Adaptalion of Laws Order, 1968.
-4. For Statement of bbjecls and Rcasons, see Haryarra Goverl~n~enGra zerre (Exlraordinary), 197 1, page.
-5. For Statcmcnt of Objccts and Rcasons, see Elatyutza Gover~rrtrG~a'~ze~tr~e (Exlraordinary), dated the 22nd March, 1973, page.
-6. For Statement of Objects and Reasons, see Hayatra Govenrrtrc~irG azerre (Extraordinary), 22nd November, 1974. page 1624.
-7. For Slatemen of Objccls and Reasons, see Hrrryutro Gavel-nt~~etrt Gazerre (Extraordinary), datcd lhc 8th March,, page 286. (DEVELOPMENT AND REGLII- ATION) ( ) It extends lo the whole of the Statc of 'Haryana.
 2. In this Act, unless thc contexl othe~~wirsceq uircs.-
 (u) "Admjnistri~tor"m eans any pcrson designated by tlic State Governmen by notificrrrion in the Official ( b ) "amenity" includcs roads, iv~ter-supplys. treet lighiir~g, drainage, sewerase, catlle-sheds, warehouses. puhlic landscaping and any other- public utility as may be ( c ) "building" means any cunstruclion or part of n residential, commercial, industrial or othcf purpos~s, whether in aclual usc or no and includes any our-house, strucwre, stable, cattle-shcd, garage, hut, platforn~a nd plinth;
 (rl) "Commissjoner" will have the meaning assigned lo him in the Colonizstion of Government Lands (Punj b). c, 1912; (el "creel or re-erect any building" includes-(il any mate~iala lteration or eniargerncnc of any building,

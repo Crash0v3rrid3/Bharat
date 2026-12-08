@@ -57,101 +57,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. f.p:;f m~ cfiamt Trq 11cfil g3TI ~ 450 12
 5. ~"~cf,~ Trq 11cfil g3TI ~ 700 20
 6. 11$@1~~- m B -;;JR cm,;rr mA 600 18-20
-3. ~ ~ ' miR.:rBl ~ ~~ ~ ( cq ~ ~ ~ Cfltl011<R1 ~ ~ cfi %g ~ +lRcfi t 3TT~ ~ lJ<ll ~,~18~2013 ~ 509/m. 18/21-3l/~R<i.m. lJ./13.-'lffio ~ "tjfcrm::f ~ ~ 348 ~ ~ (3) ~~if £h11(4•1~ <~ <5!mW8;1T 3n"'~, 2012 5 "B1._2013) cfiT ~ ~~~w~~~~~~t. 9€ 'ctl(-lll~ ~ ~ ~ 1~Tl ~ c.'!~ -611~~11:i(-IR, ~. ~. ~~-( )
-CHHATTISGARH ACT (No. 5 of 2013) CHHATTISGARH FOOD SECURITY ACT, 2012
-TABLE OF CONTENTS Section Description
-CHAPTER-I Preliminary
-1. Short title, extent and commencement.
-2. Definitions.
-CHAPTER-II Provisions for Food Security
-3. Right to receive food items at subsidized prices by antyodaya households, priority households and general households.
-4. Nutritional support to pregnant women and lactating mothers.
-5. Nutritional support to children.
-6. Nutritional support to students living in hostels and aashrams.
-7. Prevention and management of child malnutrition.
-CHAPTER-III Entitlements of Special Groups
-8. Entitlements for special groups.
-9. Nutritional support to emergency or disaster affected persons.
-CHAPTER-IV Immediate Relief in Case of Hunger
-10. Guidelines for providing relief in case of hunger.
-11. Responsibility of local bodies to provide relief in case of hunger.
-12. Immediate relief from hunger.
-CHAPTER-V Schemes of State Government
-13. Implementation of schemes for realization of entitlements.
-CHAPTER-VI Financial responsibility of the State Government
-14. Financial responsibility of the State Government.
-CHAPTER-VII Identification of Antyodaya Households, Priority Households And Particularly Vulnerable Social Groups
-15. Power of State Government to issue guidelines with respect to identification of households and particularly vulnerable social groups. 36 ( 19) . Display of list of antyodaya, priority and general households in the public domain.
-CHAPTER-VIII Women Empowerment
-17. Women of eighteen years of age or above to be head of the household for the purpose of issuance of ration cards.
-CHAPTER-IX Role of Local Bodies
-18. Role oflocal bodies.
-CHAPTER-X Grievance of Redressal Mechanism
-19. Internal g1ievance redressal mechanism.
-20. Notification of services under the Chhattisgarh Lok Sewa Guarantee Act, 2011.
-CHAPTER-XI Reforms in Targeted Public Distribution System
-21. Power of the State Government to undertake necessary reforms in the Targeted Public Distribution System.
-CHAPTER-XII Transparency And Accountability
-22. Disclosure of records related to Targeted Public Distribution System.
-23. Local bodies to conduct periodical social audit.
-24. Vigilance Committee.
-CHAPTER-XIII Offences and Penalties
-25. Regulation of actions providing entitlement under the Act.
-26. Punishment for contravening provisions of the Chhattisgarh Public Distribution System (Control) Order, 2004.
-CHAPTER-XIV Miscellaneous
-27. Power of the State Government to continue or formulate food based welfare schemes.
-28. Delegation of powers under the Act.
-29. Power to amend Schedules.
-30. Power to make Rules.
-31. Continuation of the existing schemes, guidelines, order and food standards.
-32. Power to remove difficulties.
-33. Liability of State Government in the event of unforeseen acts.
-34. Act not in derogation of any other scheme or law. Schedule-I Schedule-II 36 (20)
-CHHATTISGARH ACT (No. 5 of 2013) CHHATTISGARH FOOD SECURITY ACT, 2012
-An Act to provide for food and nutritional security by ensuring access to adequate quantity of food and other requirements of good nutrition for people of the State, at affordable prices, at all times to live a life with dignity and for matters connected therewith or incidental thereto. Be it enacted by the Chhattisgarh Legislature in the Sixty-third Year of the Republic oflndia, as follows:-
-CHAPTER-I Preliminary Short title, extend and 1. (1) This Act may be called the Chhattisgarh Food Security Act, 2012.
-(2) It extends to the whole of the State of Chhattisgarh.
-(3) It shall come into force from such date as the State Government may, by notification in the Official Gazette appoint, and different dates may be appointed for different provisions of this Act. · Definitions. 2. (1) In this Act, unless the context otherwise requires,-
-(a) "Anganwadi" means a child care and development center setup under the Integrated Child Development Services Scheme of the Central Government to render services covered under Section 4, sub-section ( 1) of Section 5 and Section 7;
-(b) "Antyodaya Households" means the households identified as such under sub-section ( 5) of Section 15 for the purposes of entitlement under Section 3; ( c) "Aashram" means a residential school run by the State Government or any Government aided institution; ( d) "Central Government" means the Government of India; ( e) "Central Pool" means the stock of food items which is-
-(i) procured by the State Government or its agency through minimum support prise operations;
-(ii) maintained for allocation under the Targeted Public Distribution System, other welfare schemes of the Central Government or the State Government, including calamity relief and such other schemes;
-(iii) kept as reserved for schemes refen-ed to in sub-clause (ii).
-(f) "Collector" means a collector as defined in clause (ia) of Section 2 of the Essential Commodities Act, 1955 (10 of 1955);
-(g) "Destitute Person" means men, women or children who have no resources, means and support required for food and nutrition en abling their survival, to the extent that makes then vulnerable to live with or die of hunger;
-(h) "Disaster" shall have the same meaning as assigned to it in clause
-(d) of Section 2 of the Disaster Management Act, 2005 (53 of2005);
-(i) "Eligible Households" means either an Antyodaya household or a priority household or a general household;
-(j) "Excluded Households" means households not eligible for any en titlement under this Act;
-(k) "Fair Price Shop" means a shop which is licensed to distribute es sential commodities by an order issued under Section 3 of the Essential Commodities Act, 1955 (10 of 1955), to the ration card holders under the Targeted Public Distribution System;
-(1) "Foodgrains" means rice wheat or coarse grains or any combina tion thereof including wheat flour;
-(m) "General Households" means such households which are neither Antyodaya households, priority households nor excluded house holds;
-(n) "Homeless Person" means a person who does not have home and lives as such on the roadside, pavements or in such other places or in the open, including a person living in shelters for homeless or beggars or such other homes; ( o) "Hostel" means any residential facility for students run by the State Government or any Government aided institution;
-(p) "Local Body" includes Panchayat, Municipality, District Board, Contonment Board, Town Planning Authority or any other body, by whatever name so called, which is authorized under the Constitu tion or any other law for the time being in force for self governance or any other authority or body vested with the control and manage ment of civic services, within a specified local area; ( q) "Meal" means hot cooked or ready to eat meal or take home ration as prescribed in the other welfare schemes;
-(r) "Minimum Support Price" means the assured price announced by the Central Government at which foodgrains are procured from farmers by the Central Government and the State Government and its agencies, for the central pool or the state pool;
-(s) "Non-Scheduled Areas" means areas which are not scheduled areas;
-(t) "Notification" means a notification issued under this Act and pub lished in the Official Gazette;
-(u) "Other Welfare Schemes" means such Government schemes, in addition to the Targeted Public Distribution System, under which foodgrains or meals are supplied as part of the schemes;
-(v) "Particularly Vulnerable Social Group" means a group of house holds identified as such by the State Government under sub-section
-(2) of Section 15 for the purpose of entitlements under Section 3;
-(w) "Person With Disability" means a person defined as a person with disability under the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 (1 of 1996).
-(x) "Prescribed" means prescribed by rules made under this Act;
-(y) "Priority Households" means the households identified as such under sub-section (3) of Section 15 for the purpose of entitlements under Section 3;
-(z) "Pucca House" means a house with roof made of cement-concrete;
-(aa) "Ration Card" means a document issued under an order or autho rity of the State Government for purchase of essential commodities from the fair price shops under the Targeted Public Distribution System;
-(bb) "Schedule" means a Schedule appended to this Act;
-(cc) "Scheduled Areas" means areas so notified by the Central Govern ment;
-(dd) "Scheme" means any scheme or program formulated by the State Government for the purpose of implementation of the provisions of this Act; (e e) "State Government" means the Government of Chhattisgarh;
-(ff) "State Pool" means stock of food items procured and maintained by the State Government, apart from the central pool, to implement the provisions of this Act;
-(gg) "Targeted Public Distribution System" means the system for distri bution of essential commodities to the ration card holders through fair price shops;
-(hh) "Vigilance Committee" means a committee constituted under Sec tion 24 of this Act to supervise the implementation of all schemes under this Act;
-(2) The words and expressions not defined here but defined in the Essential Com modities Act, 1955 (10 of 1955), or any other relevant Act shall have the same meaning respectively assigned to them in those Acts.
-CHAPTER-II Provisions for Food Security
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-disaster-management-act-07072d654b-6b9f86d556e6#Provision 2]]
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
 
 ## Provision 9
 
@@ -278,10 +183,6 @@ SCHEDULE-II See sections 4 (a), 5 (1) and 7 Nutritional Standards Nutritional st
 2. Meals shall be prepared in accordance with the prevailing Food Laws.
 3. Nutritional standards are notified to provide balance diet and nutritious foods in terms of calories counts, protein value and micronutrients specified. ·~~~~~~~ ~~ ~ W@l•f( Won Gfcfi Wfie) ~ W.fUJ ''ffidl-tM~/5:f/09/2013-2015." ~ ~- ~ iffi.2-22-M-t·M~ ~ I 38 fu. -tt. -fit:;nf, ~ 30-05-2001." (~;all:41(01) Jllftlcfil( ~ !Acfil~ltt ~548 ~. ~. ~ 31 ~ 2019- ~ 9, ffi'i 1941 fcrfu~~ffifcowr ~. ~ mr-t, ifc{l~ ~ ~ \ ~-!TR.~ 31 ~ 2019 ~ 8868/~. 155/2i-:-~/~./u.1J./19. 0dl-tM~ Pcrm.n-rnr~, f.t1-1~~a '3liuf.tmr~tR~ 16-08-2019<.fiT ~<fr~.m1<i'mw£tt, ~~<fr~~~~~~i. 0dl-tM~ ~~~ -m:r-tto~at1~:i111-H1(, wfl1'pR~.~~-1095 odl-t=m~~ (~ l3Wl_20l9) u ~ ~ ~ ~ Wlfll ~ftl~~Ht, 2012 ('ii. s ~2013) 'ifi;m-,c. 4:tt1ftla ffl ~ atft4~4'4. I. (1) <~
 2. mJl~-1'1~ ~~'Q1lil11TW&ll~. 2012 5 Wl_ 2013) (~~~~~ ~~~ii~t>ii. um2cft"JQ-um <Oii,-t "<o1) " ~' Clfuffi" ~ ~ ~tlfurn. ~~~<ft um 15 <ft "3Q-tlm(4)~~~':f!R-RaRT"mfitITT!ffi~ft.rn311IDJ~fet;m ~;
-3. ~~cftum 15cft"JQ-URT (4)ii,-~-ITR. ~ 31 ~ 2019 ~ 8868/m. 155 / 21-at/JfW.../u. Tf./ 19.- mm~~~ ~ 348 ~ ~ (3) ~ ~if~ fcrnm <fl '"'-«'4...,,..,,i:1=,&.1=cfi ~~ 31-08-2019<f;J ~ ~~ ~mfucfiR~~~fet;m~t. ~pR~. ~ ~-
-CHHATTISGARH ACT (No. 13 of 2019)
-THE CHHATIISGARH FOOD AND NUTRITION SECURITY (AMENDMENT) ACT, 2019
-An Act to further amend the Chhattisgarh Food and Nutrition Security Act, 2012 (No. 5 of2013). Be it enacted by the Chhattisgarh Legislature in the Seventieth Year of the Republic oflndia, as follows:-
 
 ## Provision 1
 

@@ -547,7 +547,3 @@ FIFTH SCHEDULE (See section 3A) Sr. Class and age of Rate of No. vehicle Environ
 (d) Tourist buses 2.5 per cent. of annual tax.
 (e) Camper Van (Transport), Stage Carriage 2.5 per cent. Vehicle, Special Purpose Vehicle, Mobile of annual tax. Clinic, Ambulance, X-Ray Van, Library Van, Mobile Workshop, Cash Van, Hearse, Animal Ambulance, Fire Brigade Vehicles and motor vehicles covered under Clause A-VI of the First Schedule.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
-

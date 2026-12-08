@@ -92,7 +92,13 @@ Provided that, subject to sub-rule (3), the following organisations may also be 
 (i) comply with such other conditions as may be specified by authority.
 CHAPTER IV
 CANCELLATION OR SUSPENSION OF CERTIFICATE OF REGISTRATION OR RECOGNITION
+
+## Provision 15
+
 15. Cancellation or suspension of certificate of registration or recognition.- The authority may cancel or suspend the registration of a valuer or recognition of a registered valuers organisation for violation of the provisions of the Act, any other law allowing him to perform valuation, these rules or any condition of registration or recognition, as the case may be in the manner specified in rule 17.
+
+## Provision 16
+
 16. Complaint against a registered valuer or registered valuers organisation.- A complaint may be filed against a registered valuer or registered valuers organisation before the authority in person or by post or courier along with a non-refundable fees of rupees one thousand in favour of the authority and the authority shall examine the complaint and take such necessary action as it deems fit:
 Provided that in case of a complaint against a registered valuer, who is a partner of a partnership entity or director of a company, the authority may refer the complaint to the relevant registered valuers organisation and such organisation shall handle the complaint in accordance with its bye laws.
 17. Procedure to be followed for cancellation or suspension of registration or recognition certificate.─ (1) Based on the findings of an inspection or investigation, or a complaint received or on material otherwise available on record, if the authorised officer is of the prima facie opinion that sufficient cause exists to cancel or suspend the registration of a valuer or cancel or suspend the recognition of a registered valuers organisation, it shall issue a show-cause notice to the valuer or registered valuers organisation,:
@@ -135,11 +141,10 @@ VALUATION STANDARDS
 (3) The Chairperson and Members of the Committee shall have a tenure of three years and they shall not have more than two tenures.
 CHAPTER VI
 MISCELLANEOUS
+
+## Provision 20
+
 20. Punishment for contravention.- Without prejudice to any other liabilities where a person contravenes any of the provision of these rules he shall be punishable in accordance with sub-section (3) of section 469 of the Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 
 ## Provision 21
 
@@ -273,11 +278,6 @@ APPLICATION FOR RECOGNITION To The Authority Insert address From Name and addres
 2. Copies of the articles of association, memorandum of association, trust deed, bye-laws and code of conduct, as applicable, of the applicant are enclosed.
 3. I, on behalf of insert name, affirm that the applicant is eligible to be recognised as a registered valuers organisation for the abovementioned class(es) of assets.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 247]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 4
 
 4. I, on behalf of insert name, hereby affirm that –
@@ -319,10 +319,6 @@ MONITORING AND DISCIPLINE
 3. Conditions as laid down in rule give in detail
 4. This certificate of recognition shall be valid from insert start date. (Name and Designation) For and on behalf of the Authority Date: Place:
 ANNEXURE - III (See sub-rule (3) of rule 12 and clauses (f) and (g) of rule 14) Governance Structure and Model Bye Laws for registered valuers organisation Part I
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 
 ## Provision 1
 
@@ -437,12 +433,6 @@ Provided further that such additional requirements shall not discriminate on the
 (d) the use, analysis and storage of information and records;
 (e) evaluation of performance of members; and
 (f) any other matters that may be specified by the Governing Board.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 149]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 19
 

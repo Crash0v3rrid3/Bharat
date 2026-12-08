@@ -145,10 +145,6 @@ CHAPTER-IV Miscellaneous.
 12. Members, Officers and other employees of the Commissionerate to be public servants. Central Act 45 of 1860. Central Act 2 of 1947.—(1) All members, officers and other employees of the Commissionerate shall be deemed when acting or purporting to act pursuance of the provisions of this Act or any rule or regulation made thereunder, to be public servants within the meaning of section 21 of the Indian Penal Code 1860 and the Prevention of Corruption Act, 1947 for the time being in force.
 (2) The word “State Government” and “Government” in section 161 of the Indian Penal Code shall for the purposes of sub-section (1) be deemed to include the Commissionerate.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 13
 
 13. Protection of action done in good faith.—(1) No suit or prosecution shall be entertained in any court against the Commissionerate or against any officer or servant of the Commissionerate or person acting under the order or direction of Commissionerate or any officers or servants of the Commissionerate for anything which is in good faith done or intended to be done under this Act or any rule or regulation made thereunder.

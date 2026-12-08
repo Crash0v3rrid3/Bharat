@@ -92,10 +92,6 @@ Provided also that a Co-operative Society registered under this Act and migrated
 Provided that the request for conversion shall be submitted to the Registrar within 30 days of passing of the resolution by the General Body.
 (4) The society continues to be functioning under this Act till certificate of registration issued by the Registrar to the society under the Telangana Co-operative Societies Act.
 
-**Citation candidates**
-
-- [[Statutes/telangana/1964-telangana-the-telangana-co-operative-societies-act-666ca09813-fd6ccd8298f2]]
-
 ## Provision 5
 
 5. Registration Certificate.—Where a Co-operative Society registered, the certificate of registration signed and sealed by the Registrar shall be conclusive evidence that the Co-operative Society mentioned therein, is a Mutually Aided Co-operative Society duly registered under this Act:
@@ -466,10 +462,6 @@ Provided that, in case of non compliance, the Registrar may order for seizure of
 32. Constitution of Tribunals.—(1) The Government may for the purposes of this Act by notification, constitute as many tribunals as may be necessary for such area or areas as may be specified in the notification.
 (2) The Provisions of section 75 of the Telangana Co-operative Societies Act, 1964 shall, mutatis mutandis apply for the constitution of co-operative tribunals under this section.
 
-**Citation candidates**
-
-- [[Statutes/telangana/1964-telangana-the-telangana-co-operative-societies-act-666ca09813-fd6ccd8298f2]]
-
 ## Provision 33
 
 33. Power of the Tribunal to order recovery.—A member, Director or Chairperson of the Co-operative Society may and the Registrar shall file a copy of the report of the Auditor or the Special Auditor or the Inquiry Officer, before the Tribunal with an application for necessary action against the person on account of whose conduct the Co-operative Society has, incurred loss. The Tribunal may on the basis of such report disallow every item of expenditure incurred contrary to law and order recovery of the same from the person incurring or authorising the incurring of such expenditure, or held responsible in the said report for any deficiency, loss or unprofitable outlay occasioned by his, negligence or misconduct or of any such amount which ought to have been accounted but is not brought into account by that person and shall, in every such case, specify the amount liable to be paid by such person to the Co-operative Society.
@@ -504,10 +496,6 @@ Explanation:- For the purposes of this section a Co-operative Bank means a socie
 (e) between the promoters of a Co-operative Society and the Registrar, or a Co-operative Society and the Registrar; or
 (f) between a Co-operative Society and liquidator of another Co-operative Society, or between the liquidators of two or more Co-operative Societies: Such disputes may be referred to the Registrar for decision. An appeal on the decision of the Registrar vests with the Co-operative Tribunal:
 Provided that no dispute shall be referred under this section to the Registrar unless the disputing parties exhausted all remedies that may be available in the bye-laws for the settlement of disputes.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 
 ## Provision 38
 

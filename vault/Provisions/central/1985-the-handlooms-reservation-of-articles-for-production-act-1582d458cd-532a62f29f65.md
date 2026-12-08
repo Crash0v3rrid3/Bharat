@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “processor” means a person engaged in any ancillary process subsequent to the production of cloth, such as dyeing, bleaching, mercerising, calendering, embroidering, printing, raising, cloth embossing or any other finishing process, but does not include a producer, and the expression “process” shall be construed accordingly;
 (f) “producer” means a person engaged in the production of cloth on any loom, other than handloom, and shall include a person who owns, works or operates on, a loom for the production of cloth, and the expression “produce” shall be construed accordingly.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Power to specify articles for exclusive production by handlooms.—(1) Notwithstanding anything contained in the Industries (Development and Regulation) Act, 1951 (65 of 1951), the Central Government may, if it is satisfied, after considering the recommendations made to it by the Advisory Committee, that it is necessary so to do for the protection and development of the handloom industry, by order published in the Official Gazette, direct, from time to time, that any article or class of articles shall, on and from such date as may be specified in the order (hereinafter referred to as the date of reservation), be reserved for exclusive production by handlooms.

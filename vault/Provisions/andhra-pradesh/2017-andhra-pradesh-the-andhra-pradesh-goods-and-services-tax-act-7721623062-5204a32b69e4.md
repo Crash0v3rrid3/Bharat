@@ -11,6 +11,505 @@ Original: [[Statutes/andhra-pradesh/2017-andhra-pradesh-the-andhra-pradesh-goods
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Officers under this Act.-The Government shall, by notification, appoint the following classes of officers for the purposes of this Act, namely:-
+(a) Chief Commissioner of State Tax,
+(b) Commissioners of State Tax,
+(c) Additional Commissioners of State Tax,
+(d) Joint Commissioners of State Tax,
+(e) Deputy Commissioners of State Tax,
+(f) Assistant Commissioners of State Tax,
+(g) Deputy Assistant Commissioners of State Tax,
+(h) Goods and Services Tax officers, and
+(i) any other class of officers as it may deem fit:
+Provided that the officers appointed under the Andhra Pradesh Value Added Tax Act, 2005 shall be deemed to be the officers appointed under the provisions of this Act. (Act No.5 of 2005).
+4. Appointment of officers- (1) The Government may, in addition to the officers as may be notified by the Government under section 3, appoint such persons as it may think fit to be the officers under this Act.
+(2) The Chief Commissioner shall have jurisdiction over the whole of the State, the Commissioner and an Additional Commissioner in respect of all or any of the functions assigned to them, shall have jurisdiction over the whole of the State or where the State Government so directs, over any local area thereof, and all other officers shall, subject to such conditions as may be specified, have jurisdiction over the whole of the State or over such local areas as the Chief Commissioner may, by order, specify.
+5. Powers of officers- (1) Subject to such conditions and limitations as the Chief Commissioner may impost, an officer of State Tax may exercise the powers and discharge the duties conferred or imposed on him under this Act.
+(2) An officer of State tax may exercise the powers and discharge the duties conferred or imposed under this Act on any other officer of State tax who is subordinate to him.
+(3) The Chief Commissioner may, subject to such conditions and limitations as may be specified in this behalf by him, delegate his powers to any other officer who is subordinate to him.
+(4) Notwithstanding anything contained in this section, an Appellate Authority shall not exercise the powers and discharge the duties conferred or imposed on any other officer of State tax.
+6. Authorization of officers of central tax as proper officer in certain circumstances- (1) Without prejudice to the provisions of this Act, the officers appointed under the Central Goods and Services Tax Act, 2017 are authorised to be the proper officers for the purposes of this Act, subject to such conditions as the Government shall, on the recommendations of the Council, by notification, specify.
+(2) Subject to the conditions specified in the notification issued under sub-section (1),-
+(a) where any proper officer issues an order under this Act, he shall also issue an order under the Central Goods and Services Tax Act, 2017 as authorised by the said Act under intimation to the jurisdictional officer of central tax; (Act No.12 of 2017).
+(b) where a proper officer under the Central Goods and Services Tax Act, 2017 has initiated any proceedings on a subject matter, no proceedings shall be initiated by the proper officer under this Act on the same subject matter. (Act No.12 of 2017).
+(3) Any proceedings for rectification, appeal and revision, wherever applicable, of any order passed by an officer appointed under this Act, shall not lie before an officer appointed under the Central Goods and Services Tax Act, 2017. (Act No.12 of 2017).
+CHAPTER III
+LEVY AND COLLECTION OF TAX
+7. Scope of supply-
+(1) For the purposes of this Act, the expression “supply” includes,-
+(a) all forms of supply of goods or service or both such as sale, transfer, barter, exchange, license, rental, lease or disposal made or agreed to be made for a consideration by a person in the course or furtherance of business;
+(b) import of services for a consideration whether or not in the course or furtherance of business and;
+(c) the activities specified in Schedule I, made or agreed to be made without a consideration; * * *
+(1A) where certain activities or transactions constitute a supply in accordance with the provisions of sub-section (1), they shall be treated either as supply of goods or supply of services as referred to in Schedule II.
+(2) Notwithstanding anything contained in sub-section (1),-
+(a) activities or transactions specified in Schedule III; or
+(b) such activities or transactions undertaken by the Central Government, a State Government or any local authority in which they are engaged as public authorities, as may be notified by the Government on the recommendations of the Council, shall be treated neither as a supply of goods nor a supply of services.
+(3) Subject to the provisions of sub-sections (1), (1A) and (2), the Government may, on the recommendations of the Council, specify, by notification, the transactions that are to be treated as,-
+(a) a supply of goods and not as a supply of services; or
+(b) a supply of services and not as a supply of goods.
+8. Tax liability on composite and mixed supplies- The tax liability on a composite or a mixed supply shall be determined in the following manner, namely:
+(a) a composite supply comprising two or more supplies, one of which is a principal supply, shall be treated as a supply of such principal supply; and
+(b) a mixed supply comprising two or more supplies shall be treated as a supply of that particular supply which attracts the highest rate of tax.
+9. Levy and collection- (1) Subject to the provisions of sub-section (2), there shall be levied a tax called the Andhra Pradesh goods and services tax on all intra-State supplies of goods or services or both, except on the supply of alcoholic liquor for human consumption, on the value determined under section 15, and at such rates, not exceeding twenty percent, as may be notified by the Government, on the recommendations of the Council and collected in such manner as may be prescribed and shall be paid by the taxable person.
+(2) The State tax on the supply of petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas and aviation turbine fuel, shall be levied with effect from such date as may be notified by the Government on the recommendations of the Council.
+(3) The Government may, on the recommendations of the Council, by notification, specify categories of supply of goods or services or both, the tax on which shall be paid on reverse charge basis by the recipient of such goods or services or both and all the provisions of this Act shall apply to such recipient as if he is the person liable for paying the tax in relation to the supply of such goods or services or both.
+(4) The Government may, on the recommendations of the Council, by notification, specify a class of registered persons who shall, in respect of supply of specified categories of goods or services or both received from an unregistered supplier, pay the tax on reverse charge basis as the recipient of such supply of goods or services or both, and all the provisions of this Act shall apply to such recipient as if he is the person liable for paying the tax in relation to such supply of goods or services or both.
+(5) The Government may, on the recommendations of the Council, by notification, specify categories of services the tax on intra-State supplies of which shall be paid by the electronic commerce operator if such services are supplied through it, and all the provisions of this Act shall apply to such electronic commerce operator as if he is the supplier liable for paying the tax in relation to the supply of such services:
+Provided that where an electronic commerce operator does not have a physical presence in the taxable territory, any person representing such electronic commerce operator for any purpose in the taxable territory shall be liable to pay tax:
+Provided further that where an electronic commerce operator does not have a physical presence in the taxable territory and also he does not have a representative in the said territory, such electronic commerce operator shall appoint a person in the taxable territory for the purpose of paying tax and such person shall liable to pay tax.
+10. Composition levy- (1) Notwithstanding anything to the contrary contained in this Act but subject to the provisions of sub-sections (3) and (4) of section 9, a registered person, whose aggregate turnover in the preceding financial year did not exceed fifty lakh rupees may opt to pay, in lieu of the tax payable by him under sub-section (1) of section 9, an amount of tax calculated at such rate as may be prescribed, but not exceeding,-
+(a) on percent of the turnover in State in case of manufacturer,
+(b) two and a half percent of the turnover in State in case of persons engaged in making supplies referred to in clause (b) of paragraph 6 of Schedule II, and
+(c) half percent of the turnover in State in case of other suppliers, subject to such conditions and restrictions as may be prescribed:
+Provided that the Government may, by notification, increase the said limit of fifty lakh rupees to such higher amount, not exceeding one crore and fifty lakh rupees, as may be recommended by the Council.
+Provided further that a person who opts to pay tax under clause
+(a) or clause (b) or clause (c) may supply services (other than those referred to in clause (b) of paragraph 6 of Schedule II), of value not exceeding ten per cent of turnover in the State in the preceding financial year or five lakh rupees, whichever is higher.
+(2) the registered person shall be eligible to opt under sub-section (1), if-
+(a) save as provided in sub-section (1), he is not engaged in the supply of services;
+(b) he is not engaged in making any supply of goods which are not leviable to tax under this Act;
+(c) he is not engaged in making any inter-State outward supplies of goods;
+(d) he is not engaged in making any supply of goods through an electronic commerce operator who is required to collect tax at source under section 52; and
+(e) he is not a manufacturer of such goods as may be notified by the Government on the recommendations of the Council:
+Provided that where more than one registered person are having the same Permanent Account Number (issued under the Income-Tax Act, 1961), the registered person shall not be eligible to opt for the scheme under sub-section (1) unless all such registered persons opt to pay tax under that sub-section. (Act No.43 of 1961).
+(3) the option availed of by a registered person under sub-section (1) shall lapse with effect from the day on which his aggregate turnover during a financial year exceeds the limit specified under sub-section (1).
+(4) A taxable person to whom the provisions of sub-section (1) apply shall not collect any tax from the recipient on supplies made by him nor shall he be entitled to any credit of input tax.
+(5) If the proper officer has reasons to believe that a taxable person has paid tax under sub-section (1) despite not being eligible, such person shall, in addition to any tax that may be payable by him under any other provisions of this Act, be liable to a penalty and the provisions of section 73 or section 74 shall, mutatis mutandis, apply for determination of tax and penalty.
+11. Power to grant exemption from tax- (1) Where the Government is satisfied that it is necessary in the public interest so to do, it may, on the recommendations of the Council, by notification, exempt generally, either absolutely or subject to such conditions as may be specified therein, goods or services or both of any specified description from the whole or any part of the tax leviable thereon with effect from such date as may be specified in such notification.
+(2) Where the Government is satisfied that it is necessary in the public interest so to do, it may, on the recommendations of the Council, by special order in each case, under circumstances of an exceptional nature to be stated in such order, exempt from payment of tax any goods or services or both on which tax is leviable.
+(3) The Government may, if it considers necessary or expedient so to do for the purpose of clarifying the scope or applicability of any notification issued under sub-section (1) or order issued under sub-section (2), insert an explanation in such notification or order, as the case may be, by notification at any time within one year of issue of the notification under sub-section (1) or order under sub-section (2), and every such explanation shall have effect as if it had always been the part of the first such notification or order, as the case may be.
+(4) Any notification issued by the Central Government under sub-section
+(1) of section 11 or order issued under sub-section (2) of the said section of the Central Goods and Services Tax Act, 2017 shall be deemed to be a notification or, as the case may be, an order issued under this Act. (Act No.12 of 2017).
+Explanation:- For the purposes of this section, where an exemption in respect of any goods or services or both from the whole or part of the tax leviable thereon has been granted absolutely, the registered person supplying such goods or services or both shall not collect the tax, in excess of the effective rate, on such supply of goods or services or both.
+CHAPETER IV
+TIME AND VALUE OF SUPPLY
+12. Time of supply of goods- (1) The liability to pay tax on goods shall arise at the time of supply, as determined in accordance with the provisions of this section.
+(2) The time of supply of goods shall be the earlier of the following dates, namely:-
+(a) the date of issue of invoice by the supplier or the last date on which he is required, under * * * * * section 31, to issue the invoice with respect to the supply; or
+(b) the date on which the supplier receives the payment with respect to the supply:
+Provided that where the supplier of taxable goods receives an amount up to one thousand rupees in excess of the amount indicated in the tax invoice, the time of supply to the extent of such excess amount shall, at the option of the said supplier, be the date of issue of invoice in respect of such excess amount.
+Explanation I:- For the purposes of clauses (a) and (b), “supply” shall be deemed to have been made to the extent it is covered by the invoice or, as the case may be, the payment.
+Explanation II:- For the purposes of clause (b), “the date on which the supplier receives the payment” shall be the date on which the payment is entered in his books of account or the date on which the payment is credited to his bank account, whichever is earlier.
+(3) In case of supplies in respect of which tax is paid or liable to be paid on reverse charge basis, the time of supply shall be the earliest of the following dates, namely:-
+(a) the date of the receipt of goods; or
+(b) the date of payment as entered in the books of account of the recipient or the date on which the payment is debited in his bank account, whichever is earlier; or
+(c) the date immediately following thirty days from the date of issue of invoice or any other document, by whatever name called, in lieu thereof by the supplier:
+Provided that where it is not possible to determine the time of supply under clause (a) or clause (b) or clause (c), the time of supply shall be the date of entry in the books of account of the recipient of supply.
+(4) In case of supply of vouchers by a supplier, the time of supply shall be,-
+(a) the date of issue of voucher, if the supply is identifiable at that point; or
+(b) the date of redemption of voucher, in all other cases.
+(5) Where it is not possible to determine the time of supply under the provisions of sub-section (2) or sub-section (3) or sub-section (4), the time of supply shall,-
+(a) in a case where a periodical return has to be filed, be the date on which such return is to be filed, or
+(b) in any other case, be the date on which the tax is paid.
+(6) The time of supply to the extent it relates to an addition in the value of supply by way of interest, late fee or penalty for delayed payment of any consideration shall be the date on which the supplier receives such addition in value.
+13. Time of supply of services- (1) The liability to pay tax on services shall arise at the time of supply, as determined in accordance with of the provisions of this section.
+(2) The time of supply of services shall be the earliest of the following dates, namely:-
+(a) the date of issue of invoice by the supplier, if the invoice is issued within the period prescribed under * * * * * * section 31 or the date of receipt of payment, whichever is earlier; or
+(b) the date of provision of service, if the invoice is not issued within the period prescribed under * * * * * * section 31 or the date of receipt of payment, whichever is earlier; or
+(c) the date on which the recipient shows the receipt of services in his books of account, in a case where the provisions of clause (a) or clause (b) do not apply:
+Provided that where the supplier of taxable service receives and amount upto one thousand rupees in excess of the amount indicated in the tax invoice, the time of supply to the extent of such excess amount shall, at the option of the said supplier, be the date of issue of invoice relating to such excess amount.
+Explanation:- For the purposes of clauses (a) and (b),-
+(i) the supply shall be deemed to have been made to the extent it is covered by the invoice or, as the case may be, the payment;
+(ii) “the date of receipt of payment” shall be the date on which the payment is entered in the books of account of the supplier or the date on which the payment is credited to his bank account, whichever is earlier.
+(3) In case of supplies in respect of which tax is paid or liable to the paid on reverse charge basis, the time of supply shall be the earlier of the following dates, namely,-
+(a) the date of payment as entered in the books of account of the recipient or the date on which the payment is debited in his bank account, whichever is earlier; or
+(b) the date immediately following sixty days from the date of issue of invoice or any other document, by whatever name called, in lieu thereof by the supplier:
+Provided that where it is not possible to determine the time of supply under clause (a) or clause (b), the time of supply shall be the date of entry in the books of account of the recipient of supply:
+Provided further that in case of supply by associated enterprises, where the supplier of service is located outside India, the time of supply shall be the date of entry in the books of account of the recipient of supply or the date of payment, whichever is earlier.
+(4) In case of supply of vouchers, by a supplier, the time of supply shall be,-
+(a) the date of issue of voucher, if the supply is identifiable at that point; or
+(b) the date of redemption of voucher, in all other cases;
+(5) Where it is not possible to determine the time of supply of services in the manner specified in sub-section (2), sub-section (3) or sub-section (4), the time of supply shall,-
+(a) in a case where a periodical return has to be filed, be the date on which such return is to be filed; or
+(b) in any other case, be the date on which the tax is paid.
+(6) The time of supply to the extent it relates to an addition in the value of supply by way of interest, late fee or penalty for delayed payment of any consideration shall be the date on which the supplier receives such addition in value.
+14. Change in rate of tax in respect of supply of goods or services-Notwithstanding anything contained in section 12 or section 13, the time of supply, where there is a change in the rate of tax in respect of goods or services or both, shall be determined in the following manner, namely:-
+(a) in case the goods or services or both have been supplied before the change in rate of tax,-
+(i) where the invoice for the same has been issued and the payment is also received after the change in rate of tax, the time of supply shall be the date of receipt of payment or the date of issue of invoice, whichever is earlier; or
+(ii) where the invoice has been issued prior to the change in rate of tax but payment is received after the change in rate of tax, the time of supply shall be the date of issue of invoice; or
+(iii) where the payment has been received before the change in rate of tax, but the invoice for the same is issued after the change in rate of tax, the time of supply shall be the date of receipt of payment;
+(b) in case the goods or services or both have been supplied after the change in rate of tax,-
+(i) where the payment is received after the change in rate of tax but the invoice has been issued prior to the change in rate of tax, the time of supply shall be the date of receipt of payment; or
+(ii) where the invoice has been issued and payment is received before the change in rate of tax, the time of supply shall be the date of receipt of payment or date of issue of invoice, whichever is earlier; or
+(i) where the invoice has been issued after the change in rate of tax but the payment is received before the change in rate of tax, the time of supply shall be the date of issue of invoice:
+Provided that the date of receipt of payment shall be the date of credit in the bank account if such credit in the bank account is after four working days from the date of change in the rate of tax.
+Explanation:- For the purposes of this section, “the date of receipt of payment” shall be the date on which the payment is entered in the books of accounts of the supplier or the date on which the payment is credited to his bank account, whichever is earlier.
+15. Value of taxable supply- (1) The value of a supply of goods or services or both shall be the transaction value, which is the price actually paid or payable for the said supply of goods or services or both where the supplier and the recipient of the supply are not related and the price is the sole consideration for the supply.
+(2) The value of supply shall include,-
+(a) any taxes, duties, cesses, fees and charges levied under any law for the time being in force other than this Act, the Central Goods and Services Tax Act, 2017 and the Goods and Services Tax (Compensation to States) Act, 2017 if charged separately by the supplier; (Act No.12 of 2017, Act No.15 of 2017).
+(b) any amount that the supplier is liable to pay in relation to such supply but which has been incurred by the recipient of the supply and not included in the price actually paid or payable for the goods or services or both;
+(c) incidental expenses, including commission and packing, charged by the supplier to the recipient of a supply, and any amount charged for anything done by the supplier in respect of the supply of goods or services or both at the time of, or before delivery of goods or supply of services;
+(d) interest or late fee or penalty for delayed payment of any consideration for any supply; and
+(e) subsidies directly linked to the price excluding subsidies provided by the Central Government and State Government.
+Explanation:- For the purposes of this sub-section, the amount of subsidy shall be included in the value of supply of the supplier who receives the subsidy.
+(3) The value of the supply shall not include any discount which is given,-
+(a) before or at the time of the supply if such discount has been duly recorded in the invoice issued in respect of such supply; and
+(b) after the supply has been effected, if,-
+(i) such discount is established in terms of an agreement entered into at or before the time of such supply and specifically linked to relevant invoices; and
+(ii) input tax credit as is attributable to the discount on the basis of document issued by the supplier has been reversed by the recipient of the supply.
+(4) Where the value of the supply of goods or services or both cannot be determined under sub-section (1), the same shall be determined in such manner as may be prescribed.
+(5) Notwithstanding anything contained in sub-section (1) or sub-section
+(4), the value of such supplies as may be notified by the Government on the recommendations of the Council shall be determined in such manner as may be prescribed.
+Explanation:- For the purposes of this Act,-
+(a) persons shall be deemed to be “related persons” if,-
+(i) such persons are officers or directors of one another’s business;
+(ii) such persons are legally recognized partners in business;
+(iii) such persons are employer and employee;
+(iv) any person directly or indirectly owns, controls or holds twenty five percent or more of the outstanding voting stock or shares of both of them;
+(v) one of them directly or indirectly controls the other;
+(vi) both of them are directly or indirectly controlled by a third person;
+(vii) together they directly or indirectly control a third person; or
+(viii) they are members of the same family;
+(b) the term “person” also includes legal persons.
+(c) persons who are associated in the business of one another in that one is the sole agent or sole distributor or sole concessionaire, howsoever described, of the other, shall be deemed to be related.
+CHAPTER V
+INPUT TAX CREDIT
+16. Eligibility and conditions for taking input tax credit-
+(1) Every registered person shall, subject to such conditions and restrictions as may be prescribed and in the manner specified in section 49, be entitled to take credit of input tax charged on any supply of goods or services or both to him which are used or intended to be used in the course or furtherance of his business and the said amount shall be credited to the electronic credit ledger of such person.
+(2) Notwithstanding anything contained in this section, no registered person shall be entitled to the credit of any input tax in respect of any supply of goods or services of both to him unless,-
+(a) he is in possession of a tax invoice or debit note issued by a supplier registered under this Act, or such other taxpaying documents as may be prescribed;
+(b) he has received the goods or services or both.
+Explanation.—For the purposes of this clause, it shall be deemed that the registered person has received the goods or, as the case may be, services––
+(c) subject to the provisions of section or section A, the tax charged in respect of such supply has been actually paid to the Government, either in cash or through utilization of input tax credit admissible in respect of the said supply; and
+(d) he has furnished the return under section 39:
+Provided that where the goods against an invoice are received in lots or instalments, the registered person shall be entitled to take credit upon receipt of the last lot or instalment:
+Provided further that where a recipient fails to pay to the supplier of goods or services or both, other than the supplies on which tax is payable on reverse charge basis, the amount towards the value of supply along with tax payable thereon within a period of one hundred and eighty days from the date of issue of invoice by the supplier, an amount equal to the input tax credit availed by the recipient shall be added to his output tax liability, along with interest thereon, in such manner as may be prescribed:
+Provided also that the recipient shall be entitled to avail of the credit of input tax on payment made by him of the amount towards the value of supply of goods or services or both along with tax payable thereon.
+(3) Where the registered person has claimed depreciation on the tax component of the cost of capital goods and plant and machinery under the provisions of the Income-Tax Act, 1961, the input tax credit on the said tax component shall not be allowed. (Act No.43 of 1961).
+(4) A registered person shall not be entitled to take input tax credit in respect of any invoice or debit note for supply of goods or services or both after due date of furnishing of the return under section 39 for the month of September following the end of financial year to which such invoice or invoice relating to such debit note pertains or furnishing of the relevant annual return, whichever is earlier.
+17. Apportionment of credit and blocked credits-
+(1) Where the goods or services or both are used by the registered person partly for the purpose of any business and partly for other purposes, the amount of credit shall be restricted to so much of the input tax as is attributable to the purposes of his business.
+(2) Where the goods or services or both are used by the registered person partly for effecting taxable supplies including zero-rated supplies under this Act or under the Integrated Goods and Services Tax Act, 2017 and partly for effecting exempt supplies under the said Acts, the amount of credit shall be restricted to so much of the input tax as is attributable to the said taxable supplies including zero-rated supplies.
+(3) The value of exempt supply under sub-section (2), shall be such as may be prescribed, and shall include supplies on which the recipient is liable to pay tax on reverse charge basis, transactions in securities, sale of land and, subject to clause (b) of paragraph 5 of Schedule II, sale of building;
+Explanation—For the purposes of this sub-section, the expression ‘‘value of exempt supply’’ shall not include the value of activities or transactions specified in Schedule III, except those specified in paragraph 5 of the said Schedule.
+(4) A banking company or a financial institution including a non-banking financial company, engaged in supplying services by way of accepting deposits, extending loans or advances shall have the option to either comply with the provisions of sub-section (2), or avail of, every month, an amount equal to fifty percent of the eligible input tax credit on inputs, capital goods and input services in that month and the rest shall lapse:
+Provided that the option once exercised shall not be withdrawn during the remaining part of the financial year:
+Provided further that the restriction of fifty percent, shall not apply to the tax paid on supplies made by one registered person to another registered person having the same Permanent Account Number.
+(5) Notwithstanding anything contained in sub-section (1) of section 16 and sub-section (1) of section 18, input tax credit shall not be available in respect of the following, namely:-
+(a) motor vehicles for transportation of persons having approved seating capacity of not more than thirteen persons (including the driver), except when they are used for making the following taxable supplies, namely:-(A) further supply of such motor vehicles; or (B) transportation of passengers; or (C) imparting training on driving such motor vehicles;
+(aa) vessels and aircraft except when they are used––
+(i) for making the following taxable supplies, namely:— (A) further supply of such vessels or aircraft; or (B) transportation of passengers; or (C) imparting training on navigating such vessels; or (D) imparting training on flying such aircraft;
+(ii) for transportation of goods;
+(ab) services of general insurance, servicing, repair and maintenance in so far as they relate to motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa):
+Provided that the input tax credit in respect of such services shall be available—
+(i) where the motor vehicles, vessels or aircraft referred to in clause
+(a) or clause (aa) are used for the purposes specified therein;
+(ii) where received by a taxable person engaged— (I ) in the manufacture of such motor vehicles, vessels or aircraft; or (II ) in the supply of general insurance services in respect of such motor vehicles, vessels or aircraft insured by him;
+(b) the following supply of goods or services or both:-
+(i) food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing, renting or hiring of motor vehicles, vessels or aircraft referred to in clause (a) or clause
+(aa) except when used for the purposes specified therein, life insurance and health insurance:
+Provided that the input tax credit in respect of such goods or services or both shall be available where an inward supply of such goods or services or both is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply;
+(ii) membership of a club, health and fitness centre; and
+(iii) travel benefits extended to employees on vacation such as leave or home travel concession:
+Provided that the input tax credit in respect of such goods or services or both shall be available, where it is obligatory for an employer to provide the same to its employees under any law for the time being in force.
+(c) works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service;
+(d) goods or services or both received by a taxable person for construction of an immovable property (other than plant or machinery) on his own account including when such goods or services or both are used in the course or furtherance of business;
+Explanation:- For the purposes of clause (c) and (d), the expression “construction” includes re-construction, renovation, additions or alterations or repairs, to the extent of capitalization, to the said immovable property,-
+(e) goods or services or both on which tax has been paid under section 10;
+(f) goods or services or both received by a non-resident taxable person except on goods imported by him;
+(g) goods or services or both used for personal consumption;
+(h) goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples; and
+(i) any tax paid in accordance of sections 74, 129 and 130.
+(6) The Government may prescribe the manner in which the credit referred to in sub-sections (1) and (2) may be attributed.
+Explanation:- For the purposes of this Chapter and Chapter VI, the expression “plant and machinery” means apparatus, equipment, and machinery fixed to earth by foundation or structural support that are used for making outward supply of goods or services or both and includes such foundation and structural supports but excludes,-
+(i) land, building or any other civil structures;
+(ii) telecommunication towers; and
+(iii) pipelines laid outside the factory premises.
+18. Availability of credit in special circumstances-
+(1) Subject to such conditions and restrictions as may be prescribed,-
+(a) a person who has applied for registration under this Act within thirty days from the date on which he becomes liable to registration and has been granted such registration shall be entitled to take credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock on the day immediately preceding the date from which he becomes liable to pay tax under the provisions of this Act.
+(b) a person who takes registration under sub-section (3) of section 25 shall be entitled to take credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock on the day immediately preceding the date of grant of registration;
+(c) where any registered person ceases to pay tax under section 10, he shall be entitled to take credit of input tax in respect of inputs held in stock, inputs contained in semi-finished or finished goods held in stock and on capital goods on the day immediately preceding the date from which he becomes liable to pay tax under section 9:
+Provided that the credit on capital goods shall be reduced by such percentage points as may be prescribed;
+(d) where an exempt supply of goods or services or both by a registered person becomes a taxable supply, such person shall be entitled to take credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock relatable to such exempt supply and on capital goods exclusively used for such exempt supply on the day immediately preceding the date from which such supply becomes taxable:
+Provided that the credit on capital goods shall be reduced by such percentage points as may be prescribed.
+(2) A registered persons shall not be entitled to take input tax credit under sub-section (1) in respect of any supply of goods or services or both to him after the expiry of one year from the date of issue of tax invoice relating to such supply.
+(3) Where there is a change in the constitution of a registered person on account of sale, merger, demerger, amalgamation, lease or transfer of the business with the specific provisions for transfer of liabilities, the said registered person shall be allowed to transfer the input tax credit which remains unutilised in his electronic credit ledger to such sold, merged, demerged, amalgamated, leased or transferred business in such manner as may be prescribed.
+(4) Where any registered person who has availed of input tax credit opts to pay tax under section 10 or, where the goods or services or both supplied by him become wholly exempt, he shall pay an amount, by way of debit in the electronic credit ledger or electronic cash ledger, equivalent to the credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock and on capital goods, reduced by such percentage points as may be prescribed, on the day immediately preceding the date of exercising of such option or, as the case may be, the date of such exemption.
+Provided that after payment of such amount, the balance of input tax credit, if any, lying in his electronic credit ledger shall lapse.
+(5) The amount of credit under sub-section (1) and the amount payable under sub-section (4) shall be calculated in such manner as may be prescribed.
+(6) In case of supply of capital goods or plant and machinery, on which input tax credit has been taken, the registered person shall pay an amount equal to the input tax credit taken on the said capital goods or plant and machinery reduced by such percentage points as may be prescribed or the tax on the transaction value of such capital goods or plant and machinery determined under section 15, whichever is higher:
+Provided that where refractory bricks, moulds and dies, jigs and fixtures are supplied as scrap, the taxable person may pay tax on the transaction value of such goods determined under section 15.
+19. Taking input tax credit in respect of inputs sent for job work and capital goods- (1) The principal shall, subject to such conditions and restrictions as may be prescribed, be allowed input tax credit on inputs sent to a job-worker for job-work.
+(2) Notwithstanding anything contained in clause (b) of sub-section (2) of section 16, the principal shall be entitled to take credit of input tax on inputs even if the inputs are directly sent to a job worker for job-work without being first brought to his place of business.
+(3) Where the inputs sent for job work are not received back by the principal after completion of job-work or otherwise or are not supplied from the place of business of the job worker in accordance with clause (a) or clause (b) of sub-section (1) of section 143 within one year of being sent out, it shall be deemed that such inputs had been supplied by the principal to the job-worker on the day when the said inputs were sent out:
+Provided that where the inputs are sent directly to a job worker, the period of one year shall be counted from the date of receipt of inputs by the job worker.
+(4) The principal shall, subject to such conditions and restrictions as may be prescribed, be allowed input tax credit on capital goods sent to a job worker for job work.
+(5) Notwithstanding anything contained in clause (b) of sub-section (2) of section 16, the principal shall be entitled to take credit of input tax on capital goods even if the capital goods are directly sent to a job worker for job work without being first brought to his place of business.
+(6) Where the capital goods sent for job work are not received back by the principal within a period of three years of being sent out, it shall be deemed that such capital goods had been supplied by the principal to the job worker on the day when the said capital goods were sent out:
+Provided that where the capital goods are sent directly to a job worker, the period of three years shall be counted from the date of receipt of capital goods by the job worker.
+(6) Nothing contained in sub-section (3) or sub-section (6) shall apply to moulds and dies, jigs and fixtures, or tools sent out to a job worker for job work.
+Explanation:- For the purpose of this section, “principal” means the person referred to in section 143.
+20. Manner of distribution of credit by Input Service Distributor-
+(1) The input Service Distributor shall distribute the credit of State tax as State tax or integrated tax and integrated tax as integrated tax or State tax, by way of issue of document containing the amount of input tax credit being distributed in such manner as may be prescribed.
+(2) The Input Service Distributor may distribute the credit subject to the following conditions, namely:-
+(a) the credit can be distributed to the recipients of credit against a document containing such details as may be prescribed;
+(b) the amount of the credit distributed shall not exceed the amount of credit available for distribution;
+(c) the credit of tax paid on input services attributable to a recipient of credit shall be distributed only to that recipient;
+(d) the credit of tax paid on input services attributable to more th0an one recipient of credit shall be distributed amongst such recipients to whom the input service is attributable and such distribution shall be pro rata on the basis of the turnover in a State or turnover in a Union territory of such recipient, during the relevant period, to the aggregate of the turnover of all such recipients to whom such input service is attributable and which are operational in the current year, during the said relevant period;
+(e) the credit of tax paid on input services attributable to all recipients of credit shall be distributed amongst such recipients and such distribution shall be pro rata on the basis of the turnover in a State or turnover in a Union territory of such recipient, during the relevant period, to the aggregate of the turnover of all recipients and which are operational n the current year, during the said relevant period.
+Explanation:- For the purposes of this section,-
+(a) the “relevant period” shall be,-
+(i) if the recipients of credit have turnover in their States or Union territories in the financial year preceding the year during which credit is to be distributed, the said financial year; or
+(ii) if some or all recipients of the credit do not have any turnover in their States or Union territories in the financial year preceding the year during which the credit is to be distributed, the last quarter for which details of such turnover of all the recipients are available, previous to the month during which credit is to be distributed;
+(b) the expression “recipient of credit” means the supplier of goods or services or both having the same Permanent Account Number as that of the Input Service Distributor;
+(c) the term “turnover” in relation to any registered person engaged in the supply of taxable goods as well as goods not taxable under this Act, means value of turnover, reduced by the amount of any duty or tax levied under entries 84 and 92A of List I of the Seventh Schedule to the Constitution of India and entry 51 and 54 of List II of the said Schedule.
+21. Manner of recovery of credit distributed in excess-Where the Input Service Distributor distributes the credit in contravention of the provisions contained in section 20 resulting in excess distribution of credit to one or more recipients of credit, the excess credit so distributed shall be recovered from such recipients along with interest, and the provisions of section 73 or section 74, as the case may be, shall mutatis mutandis apply for determination of amount to be recovered.
+CHAPTER –VI
+REGISTRATION
+22. Persons liable for registration- (1) Every supplier making a taxable supply of goods or services or both in the State shall be liable to be registered under this Act, if his aggregate turnover in a financial year exceeds twenty lakh rupees:
+Provided that where such person makes taxable supplies of goods or services or both from any of the special category States, he shall be liable to be registered if his aggregate turnover in a financial year exceeds ten lakh rupees;
+Provided further that the Government may, at the request of a special category State and on the recommendations of the Council, enhance the aggregate turnover referred to in the first proviso from ten lakh rupees to such amount, not exceeding twenty lakh rupees and subject to such conditions and limitations, as may be so notified.
+(2) Every person who, on the day immediately preceding the appointed day, is registered or holds a licence under an existing law, shall be liable to be registered under this Act with effect from the appointed day.
+(3) Where a business carried on by a taxable person registered under this Act is transferred, whether on account of succession or otherwise, to another person as a going concern, the transferee or the successor, as the case may be, shall be liable to be registered with effect from the date of such transfer or succession.
+(4) Notwithstanding anything contained in sub-sections (1) and (3), in a case of transfer pursuant to sanction of a scheme or an arrangement for amalgamation or, as the case may be, de-merger of two or more companies pursuant to an order of a High Court, Tribunal or otherwise, the transferee shall be liable to be registered, with effect from the date on which the Registrar of Companies issues a certificate of incorporation giving effect to such order of the High Court or Tribunal.
+Explanation:- For the purposes of this section,-
+(i) the expression aggregate turnover shall include all supplies made by the taxable person, whether on his own account or made on behalf of all his principals;
+(ii) the supply of goods, after completion of job-work, by a registered job worker shall be treated as the supply of goods by the principal referred to in section 143, and the value of such goods shall not be included in the aggregate turnover of the registered job worker;
+(iii) The expression “special category States” shall mean the States as specified in sub-clause (g) of clause (4) of article 279A of the Constitution of India except the State of Jammu and Kashmir and States of Arunachal Pradesh, Assam, Himachal Pradesh, Meghalaya, Sikkim and Uttarakhand.
+23. Persons not liable for registration- (1) The following persons shall not be liable to registration, namely,-
+(a) any person engaged exclusively in the business of supplying goods or services or both that are not liable to tax or wholly exempt from tax under this Act or under the Integrated Goods and Services Tax Act, 2017; (Act No.13 of 2017);
+(b) an agriculturist, to the extent of supply of produce out of cultivation of land.
+(2) The Government may, on the recommendations of the Council, by notification, specify the category of persons who may be exempted from obtaining registration under this Act.
+24. Compulsory registration in certain cases - Notwithstanding anything contained in sub-section (1) of section 22, the following categories of person shall be required to be registered under this Act,-
+(i) persons making any inter-State taxable supply;
+(ii) casual taxable persons making taxable supply;
+(iii) persons who are required to pay tax under reverse charge;
+(iv) person who are required to pay tax under sub-section (5) of section 9;
+(v) non resident taxable persons making taxable supply;
+(vi) persons who are required to deduct tax under section 51, whether or not separately registered under this Act;
+(vii) persons who making taxable supply of goods or services or both on behalf of other taxable persons whether as an agent or otherwise;
+(viii) input service distributor, whether or not separately registered under this Act;
+(ix) persons who supply goods or services or both, other than supplies specified under sub-section (5) of section 9, through such electronic commerce operator who is required to collect tax at source under section 52;
+(x) every electronic commerce operator who is required to collect tax at source under section 52;
+(xi) every person supplying online information and data base access or retrieval services from a place outside India to a person in India, other than a registered person; and
+(xii) such other person or class of persons as may be notified by the Government on the recommendations of the Council.
+25. Procedure for Registration- (1) Every person who is liable to be registered under section 22 or section 24 shall apply for registration within thirty days from the date on which he becomes liable to registration, in such manner and subject to such conditions as may be prescribed:
+Provided that a casual taxable person or a non-resident taxable person shall apply for registration at least five days prior to the commencement of business.
+Provided further that a person having a unit, as defined in the Special Economic Zones Act, 2005 (Central Act No 28 of 2005.), in a Special Economic Zone or being a Special Economic Zone developer shall have to apply for a separate registration, as distinct from his place of business located outside the Special Economic Zone in the same State.
+Explanation: Every person who makes a supply from the territorial waters of India shall obtain registration in the State where the nearest point of the appropriate baseline is located in the State.
+(2) A person seeking registration under this Act shall be granted a single registration:
+Provided that a person having multiple places of business in the State may be granted a separate registration for each such place of business, subject to such conditions as may be prescribed.
+(3) A person, though not liable to be registered under section 22 of section 24 may get himself registered voluntarily, and all provisions of this Act, as are applicable to a registered person, shall apply to such person.
+(4) A person who has obtained or is required to obtain more than one registration, whether in one State or Union Territory or more than one State or Union territory shall, in respect of each such registration, be treated as distinct persons for the purposes of this Act.
+(5) Where a person who has obtained or is required to obtain registration in a State or Union territory in respect of an establishment, has an establishment in another State or Union territory, then such establishment shall be treated as establishments of distinct persons for the purposes of this Act.
+(6) Every person shall have a Permanent Account Number issued under the Income-tax Act, 1961 in order to be eligible for grant of registration: Act No.43 of 1961.
+Provided that a person required to deduct tax under section 51 may have, in lieu of a Permanent Account Number, a Tax Deduction and Collection Account Number issued under the said Act in order to be eligible for grant of registration.
+(7) Notwithstanding anything contained in sub-section (6), a non-resident taxable person may be granted registration under sub-section (1) on the basis of such other documents as may be prescribed.
+(8) Where a person who is liable to be registered under this Act fails to obtain registration, the proper officer may, without prejudice to any action which may be taken under this Act, or under any other law for the time being in force, proceed to register such person in such manner as may be prescribed.
+(9) Notwithstanding anything contained in sub-section (1),-
+(a) Any specialized agency of the United Nations Organization or any Multilateral Financial Institution and Organization notified under the United Nations (Privileges and Immunities) Act, 1947, consulate or Embassy of foreign countries; and
+(b) any other person or class of persons, as may be notified by the Chief Commissioner, shall be granted a Unique Identity Number in such manner and for such purposes, including refund of taxes on the notified supplies of goods or services or both received by them, as may be prescribed.
+(10) The registration or the Unique Identity Number shall be granted or rejected after due verification in such manner and within such period as may be prescribed.
+(11) A certificate of registration shall be issued in such from and with effect from such date, as may be prescribed.
+(12) A registration or an Unique Identity Number shall be deemed to have been granted after the expiry of the period prescribed under sub-section
+(10), if no deficiency has been communicated to the applicant within that period.
+26. Deemed Registration- (1) The grant of registration or the Unique Identity Number under the Central Goods and Services Tax Act, 2017 (Act No.12 of 2017) shall be deemed to be a grant of registration or the Unique Identity Number under this Act subject to the condition that the application for registration or the Unique Identity Number has not been rejected under this Act within the time specified in sub-section (10) of section 25.
+(2) Notwithstanding anything contained in sub-section (10) of section 25, any rejection of application for registration or the Unique Identity Number under the Central Goods and Services Tax Act, 2017 shall be deemed to be a rejection of application for registration under this Act. (Act No.12 of 2017).
+27. Special provisions relating to casual taxable person and non-resident taxable person- (1) The certificate of registration issued to a casual taxable person or a non-resident taxable person shall be valid for the period specified in the application for registration or ninety days from the effective date of registration, whichever is earlier and such person shall make taxable supplies only after the issuance of the certificate of registration:
+Provided that the proper officer may, on sufficient cause being shown by the said taxable person, extend the said period of ninety days by a further period not exceeding ninety days.
+(2) A casual taxable person or a non-resident taxable person shall, at the time of submission of application for registration under sub-section (1) of section 25, make an advance deposit of tax in an amount equivalent to the estimated tax liability of such person for the period for which the registration is sought:
+Provided that where any extension of time is sought under sub-section
+(1), such taxable person shall deposit an additional amount of tax equivalent to the estimated tax liability of such person for the period for which the extension is sought.
+(3) The amount deposited under sub-section (2) shall be credited to the electronic cash ledger of such person and shall be utilised in the manner provided under section 49.
+28. Amendment of registration- (1) Every registered person and a person to whom a Unique Identity Number has been assigned shall inform the proper officer of any changes in the information furnished at the time of registration or subsequent thereto, in such form and manner and within such period as may be prescribed.
+(2) The proper officer may, on the basis of information furnished under sub-section (1) or as ascertained by him, approve or reject amendments in the registration particulars in such manner and within such period as may be prescribed:
+Provided that approval of the proper officer shall not be required in respect of amendment of such particulars as may be prescribed:
+Provided further that the proper officer shall not reject the application for amendment in the registration particulars without giving the person an opportunity of being heard.
+(3) Any rejection or approval of amendments under the Central Goods and Services Tax Act, 2017 shall be deemed to be a rejection or approval under this Act. (Act No.12 of 2017).
+29. Cancellation or suspension of Registration- (1) The proper officer may, either on his own motion or on an application filed by the registered person or by his legal heirs, in case of death of such person, cancel the registration, in such manner and within such period as may be prescribed, having regard to the circumstances where,-
+(a) the business has been discontinued, transferred fully for any reason including death of the proprietor, amalgamated with other legal entity, demerged or otherwise disposed of; or
+(b) there is any change in the constitution of the business; or
+(c) the taxable person, other than the person registered under sub-section (3) of section 25, is no longer liable to be registered under section 22 or section 24.
+Provided that during pendency of the proceedings relating to cancellation of registration filed by the registered person, the registration may be suspended for such period and in such manner as may be prescribed.
+(2) The proper officer may cancel the registration of a person from such date, including any retrospective date, as he may deem fit, where,-
+(a) a registered person has contravened such provisions of the Act or the rules made there under as may be prescribed; or
+(b) a person paying tax under section 10 has not furnished returns for three consecutive tax periods; or
+(c) any registered person, other than a person specified in clause
+(b), has not furnished returns for a continuous period of six months; or
+(d) any person who has taken voluntary registration under sub-section (3) of section 25 has not commenced business within six months from the date of registration; or
+(e) registration has been obtained by means of fraud, wilful misstatement or suppression of facts:
+Provided that the proper officer shall not cancel the registration without giving the person an opportunity of being heard.
+Provided further that during pendency of the proceedings relating to cancellation of registration, the proper officer may suspend the registration for such period and in such manner as may be prescribed.
+(3) The cancellation of registration under this section shall not affect the liability of the person to pay tax and other dues under this Act or to discharge any obligation under this Act or the rules made there under for any period prior to the date of cancellation whether or not such tax and other dues are determined before or after the date of cancellation.
+(4) The cancellation of registration under the Central Goods and Services Tax Act, 2017 shall be deemed to be a cancellation of registration under this Act. (Act No.12 of 2017).
+(5) Every registered person whose registration is cancelled shall pay an amount, by way of debit in the electronic credit ledger or electronic cash ledger, equivalent to the credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock or capital goods or plant and machinery on the day immediately preceding the date of such cancellation or the output tax payable on such goods, whichever is higher, calculated in such manner as may be prescribed:
+Provided that in case of capital goods or plant and machinery, the taxable person shall pay an amount equal to the input tax credit taken on the said capital goods or plant and machinery, reduced by such percentage points as may be prescribed or the tax on the transaction value of such capital goods or plant and machinery under section 15, whichever is higher.
+(6) The amount payable under sub-section (5) shall be calculated in such manner as may be prescribed.
+30. Revocation of cancellation of registration- (1) Subject to such conditions as may be prescribed, any registered person, whose registration is cancelled by the proper officer on his own motion, may apply to such officer for revocation of cancellation of the registration in the prescribed manner within thirty days from the date of service of the cancellation order.
+(2) The proper officer may, in such manner and within such period as may be prescribed, by order, either revoke cancellation of the registration or reject the application:
+Provided that the application for revocation of cancellation of registration shall not be rejected unless the applicant has been given an opportunity of being heard.
+(3) The revocation of cancellation of registration under the Central Goods and Services Tax Act, 2017 shall be deemed to be a revocation of cancellation of registration under this Act. (Act No.12 of 2017). CHAPETR – VII
+TAX INVOICE, CREDIT AND DEBIT NOTES
+31. Tax invoice- (1) A registered person supplying taxable goods shall, before or at the time of,-
+(a) removal of goods for supply to the recipient, where the supply involves movement of goods; or
+(b) delivery of goods or making available thereof to the recipient, in any other case, issue a tax invoice showing the description, quantity and value of goods, the tax charged thereon and such other particulars as may be prescribed:
+Provided that the Government may, on the recommendations of the Council, by notification, specify the categories of goods or supplies in respect of which a tax invoice shall be issued, within such time and in such manner as may be prescribed.
+(2) A registered person supplying taxable services shall, before or after the provision of service but within a period prescribed, issue a tax invoice, showing the description, value, tax charged thereon and such other particulars as may be prescribed.
+Provided that the Government may, on the recommendations of the Council, by notification and subject to such conditions as may be mentioned therein, specify the categories of services in respect of which,-
+(a) any other document issued in relation to the supply shall be deemed to be a tax invoice; or
+(b) tax invoice may not be required to be issued.
+(3) Notwithstanding anything contained in sub-sections (1) and (2),-
+(a) a registered person may, within one month from the date of issuance of certificate of registration and in such manner as may be prescribed, issue a revised invoice against the invoice already issued during the period beginning with the effective date of registration till the date of issuance of certificate of registration to him;
+(b) a registered person may not issue a tax invoice if the value of the goods or services or both supplied is less than two hundred rupees subject to such conditions and in such manner as may be prescribed;
+(c) a registered person supplying exempted goods or services or both paying tax under the provisions of section 10 shall issue, instead of a tax invoice, a bill of supply containing such particulars and in such manner as may be prescribed:
+Provided that the registered person may not issue a bill of supply if the value of the goods or services or both supplied is less than two hundred rupees subject to such conditions and in such manner as may be prescribed:
+(d) a registered person shall, on receipt of advance payment with respect to any supply of goods or services or both, issue a receipt voucher or any other document, containing such particulars as may be prescribed, evidencing receipt of such payment;
+(e) where, on receipt of advance payment with respect to any supply of goods or services or both the registered person issues a receipt voucher, but subsequently no supply is made and no tax invoice is issued in pursuance thereof, the said registered person may issue to the person who had made the payment, a refund voucher against such payment;
+(f) a registered person who is liable to pay tax under sub-section
+(3) or sub-section (4) of section 9 shall issue an invoice in respect of goods or services or both received by him on the date of receipt of goods or services or both;
+(g) a registered person who is liable to pay tax under sub-section
+(3) or sub-section (4) of section 9 shall issue a payment voucher at the time of making payment to the supplier.
+(4) In case of continuous supply of goods, where successive statements of accounts or successive payments are involved, the invoice shall be issued before or at the time each such statement is issued or, as the case may be, each such payment is received.
+(5) Subject to the provisions of clause (d) of sub-section (3), in case of continuous supply of services,-
+(a) where the due date of payment is ascertainable from the contract, the invoice shall be issued on or before the due date of payment;
+(b) where the due date of payment is not ascertainable from the contract, the invoice shall be issued before or at the time when the supplier of service receives the payment;
+(c) where the payment is linked to the completion of an event, the invoice shall be issued on or before the date of completion of that event.
+(6) In a case where the supply of services ceases under a contract before the completion of the supply, the invoice shall be issued at the time when the supply ceases and such invoice shall be issued to the extent of the supply effected before such cessation.
+(7) Notwithstanding anything contained in sub-section (1), where the goods being sent or taken on approval for sale or return are removed before the supply takes place, the invoice shall be issued before or at the time of supply or six months from the date of removal, whichever is earlier.
+Explanation:- For the purposes of this section, the expression “tax invoice” shall include any revised invoice issued by the supplier in respect of a supply made earlier.
+32. Prohibition on unauthorised collection of tax- (1) A person who is not a registered person shall not collect in respect of any supply of goods or services or both any amount by way of tax under this Act.
+(2) No registered person shall collect tax except in accordance with the provisions of this Act or the rules made thereunder.
+33. Amount of tax to be indicated in tax invoice and other documents-Notwithstanding anything contained in this Act or any other law for the time being in force, where any supply is made for a consideration, every person who is liable to pay tax for such supply shall prominently indicate in all documents relating to assessment, tax invoice and other like documents, the amount of tax which shall form part of the price at which such supply is made.
+34. Credit and debit notes- (1) Where one or more tax invoices have been issued for supply of any goods or services or both and the taxable value or tax charged in that tax invoice is found to exceed the taxable value or tax payable in respect of such supply, or where the goods supplied are returned by the recipient, or where goods or services or both supplied are found to be deficient, the registered person, who has supplied such goods or services or both, may issue to the recipient one or more credit notes for supplies made in a financial year containing such particulars as may be prescribed.
+(2) Any registered person who issues a credit note in relation to a supply of goods or services or both shall declare the details of such credit note in the return for the month during which such credit note has been issued but not later than September following the end of the financial year in which such supply was made, or the date of furnishing of the relevant annual return, whichever is earlier, and the tax liability shall be adjusted in such manner as may be prescribed:
+Provided that no reduction in output tax liability of the supplier shall be permitted, if the incidence of tax and interest on such supply has been passed on to any other person.
+(3) Where one or more tax invoices have been issued for supply of any goods or services or both and the taxable value or tax charged in that tax invoice is found to be less than the taxable value or tax payable in respect of such supply, the registered person, who has supplied such goods or services or both, shall issue to the recipient one or more debit notes for supplies made in a financial year containing such particulars as may be prescribed.
+(4) Any registered person who issues a debit note in relation to a supply of goods or services or both shall declare the details of such debit note in the return for the month during which such debit note has been issued and the tax liability shall be adjusted in such manner as may be prescribed.
+Explanation:- For the purposes of this Act, the expression “debit note” shall include a supplementary invoice.
+CHAPTER VIII
+ACCOUNTS AND RECORDS
+35. Accounts and other records- (1) Every registered person shall keep and maintain, at his principal place of business, as mentioned in the certificate of registration, a true and correct account of,-
+(a) production or manufacture of goods;
+(b) inward or outward supply of goods or services or both;
+(c) stock of goods;
+(d) input tax credit availed;
+(e) output tax payable and paid; and
+(f) such other particulars as may be prescribed:
+Provided that where more than one place of business is specified in the certificate of registration, the accounts relating to each place of business shall be kept at such places of business:
+Provided further that the registered person may keep and maintain such accounts and other particulars in electronic form in such manner as may be prescribed.
+(2) Every owner or operator of warehouse or godown or any other place used for storage of goods and every transporter, irrespective of whether he is a registered person or not, shall maintain records of the consigner, consignee and other relevant details of the goods in such manner as may be prescribed.
+(3) The Chief Commissioner may notify a class of taxable persons to maintain additional accounts or documents for such purpose as may be specified therein.
+(4) Where the Chief Commissioner considers that any class of taxable persons is not in a position to keep and maintain accounts in accordance with the provisions of this section, he may, for reasons to be recorded in writing, permit such class of taxable persons to maintain accounts in such manner as may be prescribed.
+(5) Every registered person whose turnover during a financial year exceeds the prescribed limit shall get his accounts audited by a chartered accountant or a cost accountant and shall submit a copy of the audited annual accounts, the reconciliation statement under sub-section (2) of section 44 and such other documents in such form and manner as may be prescribed.
+Provided that nothing contained in this sub-section shall apply to any department of the Central Government or a State Government or a local authority, whose books of account are subject to audit by the Comptroller and Auditor-General of India or an auditor appointed for auditing the accounts of local authorities under any law for the time being in force.
+(6) Subject to the provisions of clause (h) of sub-section (5) of section 17, where the registered person fails to account for the goods or services or both in accordance with the provisions of sub-section (1), the proper officer shall determine the amount of tax payable on the goods or services or both that are not accounted for, as if such goods or services or both had been supplied by such person and the provisions of section 73 or section 74, as the case may be, shall, mutatis mutandis, apply for determination of such tax.
+36. Period of retention of accounts- Every registered person required to keep and maintain books of account or other records in accordance with the provisions of sub-section (1) of section 35 shall retain them until the expiry of seventy two months from the due date of furnishing of annual return for the year pertaining to such accounts and records:
+Provided that a registered person, who is a party to an appeal or revision or any other proceedings before any Appellate Authority or Revisional Authority or Appellate Tribunal or Court, whether filed by him or by the Chief Commissioner, or is under investigation for an offence under Chapter XIX, shall retain the books of account and other records pertaining to the subject matter of such appeal or revision or proceedings or investigation for a period of one year after final disposal of such appeal or revision or proceedings or investigation, or for the period specified above, whichever is later.
+CHAPTER –IX
+RETURNS
+37. Furnishing details of outward supplies - (1) Every registered person, other than an Input Service Distributor, a non-resident taxable persona and a person paying tax under the provisions of section 10 or section 51 or section 52, shall furnish, electronically, in such form and manner as may be prescribed, the details of outward supplies of goods or services or both effected during a tax period on or before the tenth day of the month succeeding the said tax period and such details shall be communicated to the recipient of the said supplies within such time and in such manner as may be prescribed:
+Provided that the registered person shall not be allowed to furnish the details of outward supplies during the period from the eleventh day to the fifteenth day of the month succeeding the tax period:
+Provided further that the Chief Commissioner may, for reasons to be recorded in writing, by notification, extend the time limit for furnishing such details, for such class of taxable persons as may be specified therein:
+Provided also that any extension of time limit notified by the Commissioner of central tax shall be deemed to be notified by the Chief Commissioner.
+(2) Every registered person who has been communicated the details under sub-section (3) of section 38 or the details pertaining to inward supplies of Input Service Distributor under sub-section (4) of section 38, shall either accept or reject the details so communicated, on or before the seventeenth day, but not before the fifteenth day, of the month succeeding the tax period and the details furnished by him under sub-section (1) shall stand amended accordingly.
+(3) Any registered person, who has furnished the details under sub-section (1) for any tax period and which have remained unmatched under section 42 or section 43, shall, upon discovery of any error or omission therein, rectify such error or omission in such manner as may be prescribed, and shall pay the tax and interest, if any, in case there is a short payment of tax on account of such error or omission, in the return to be furnished for such tax period:
+Provided that no rectification of error or omission in respect of the details furnished under sub-section (1) shall be allowed after furnishing of the return under section 39 for the month of September following the end of the financial year to which such details pertain, or furnishing of the relevant annual return, whichever is earlier.
+Explanation:- For the purposes of this Chapter, the expression “details of outward supplies” shall include details of invoices, debit notes, credit notes and revised invoices issued in relation to outward supplies made during any tax period.
+38. Furnishing details of inward supplies- (1) Every registered person, other than an Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52, shall verify, validate, modify or delete, if required, the details relating to outward supplies and credit or debit notes communicated under sub-section (1) of section 37 to prepare the details of his inward supplies and credit or debit notes and may include therein, the details of inward supplies and credit or debit notes received by him in respect of such supplies that have not been declared by the supplier under sub-section (1) of section 37.
+(2) Every registered person, other than Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52, shall furnish, electronically, the details of inward supplies of taxable goods or services or both, including inward supplies of goods or services or both on which the tax is payable on reverse charge basis under this Act and inward suppliers of goods or services or both taxable under the Integrated Goods and Services Tax Act, 2017 (Act No.13 of 2017) or on which integrated goods and services tax is payable under section 3 of the Customs Tariff Act, 1975, (Act No.51 of 1975) and credit or debit notes received in respect of such supplies during a tax period after the tenth day but on or before the fifteenth day of the month succeeding the tax period in such form and manner as may be prescribed:
+Provided that the Chief Commissioner may, for reasons to be recorded in writing, by notification, extend the time limit for furnishing such details for such class of taxable persons as may be specified therein:
+Provided further that any extension of time limit notified by the Commissioner of central tax shall be deemed to be notified by the Chief Commissioner.
+(3) The details of suppliers modified, deleted or included by the recipient and furnished under sub-section (2) shall be communicated to the supplier concerned in such manner and within such time as may be prescribed.
+(4) The details of supplies modified, deleted or included by the recipient in the return furnished under sub-section (2) or sub-section (4) of section 39 shall be communicated to the supplier concerned in such manner and within such time as may be prescribed.
+(5) Any registered person, who has furnished the details under sub-section (2) for any tax period and which have remained unmatched under section 42 or section 43, shall, upon discovery of any error or omission therein, rectify such error or omission in the tax period during which such error or omission is noticed in such manner as may be prescribed, and shall pay the tax and interest, if any, in case there is a short payment of tax on account of such error or omission, in the return to be furnished for such tax period:
+Provided that no rectification of error or omission in respect of the details furnished under sub-section (2) shall be allowed after furnishing of the return under section 39 for the month of September following the end of the financial year to which such details pertain, or furnishing of the relevant annual return, whichever is earlier.
+39. Furnishing of Returns- (1) Every registered person, other than an Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52 shall, for every calendar month or part thereof, furnish, in such form, manner and within such time as may be prescribed, a return, electronically, of inward and outward supplies of goods or services or both, input tax credit availed, tax payable, tax paid and such other particulars as may be prescribed * * * * *
+Provided that the Government may, on the recommendations of the Council, notify certain classes of registered persons who shall furnish return for every quarter or part thereof, subject to such conditions and safeguards as may be specified therein.
+(2) A registered person paying tax under the provisions of section 10 shall, for each quarter or part thereof, furnish, in such from and manner as may be prescribed, a return, electronically, of turnover in the state inward supplies of goods or services or both, tax payable and tax paid within eighteen days after the end of such quarter.
+(3) Every registered person required to deduct tax at source under the provisions of section 51 shall furnish, in such form and manner as may be prescribed, a return, electronically, for the month in which such deductions have been made within ten days after the end of such month.
+(4) Every taxable person registered as an Input Service Distributor shall, for every calendar month or part thereof, furnish, in such form and manner as may be prescribed, a return, electronically, within thirteen days after the end of such month.
+(5) Every registered non-resident taxable person shall, for every calendar month or part thereof, furnish, in such form and manner as may be prescribed, a return electronically, within twenty days after the end of a calendar month or within seven days after the last day of the period of registration specified under sub-section (1) of section 27, whichever is earlier.
+(6) The Chief Commissioner may, for reasons to be recorded in writing by notifications, extend the time limit for furnishing the returns under this section for such class of registered persons as may be specified therein:
+Provided that any extension of time limit notified by the Commissioner of central tax shall be deemed to be notified by the Chief Commissioner.
+(7) Every registered person, who is required to furnish a return under sub-section (1) or sub-section (2) or sub-section (3) or sub-section (5), shall pay to the Government the tax due as per such return not later than the last date on which he is required to furnish such return.
+Provided that the Government may, on the recommendations of the Council, notify certain classes of registered persons who shall pay to the Government the tax due or part thereof as per the return on or before the last date on which he is required to furnish such return, subject to such conditions and safeguards as may be specified therein.
+(8) Every registered person who is required to furnish a return under sub-section (1) or sub-section (2) shall furnish a return for every tax period whether or not any supplies of goods or services or both have been effected during such tax period.
+(9) Subject to the provisions of sections 37 and 38, if any registered person after furnishing a return under sub-section (1) or sub-section (2) or sub-section (3) or sub-section (4) or sub-section (5) discovers any omission or incorrect particulars therein, other than as a result of scrutiny, audit, inspection or enforcement activity by the tax authorities, he shall rectify such omission or incorrect particulars in such form and manner as may be prescribed, subject to payment of interest under this Act:
+Provided that no such rectification of any omission or incorrect particulars shall be allowed after the due date for furnishing of return for the month of September or second quarter following the end of the financial year to which such details pertain, or the actual date of furnishing or relevant annual return, whichever is earlier.
+(10) A registered person shall not be allowed to furnish a return for a tax period if the return for any of the previous tax periods has not been furnished by him.
+40. First Return- Every registered person who has made outward supplies in the period between the date on which he became liable to registration till the date on which registration has been granted shall declare the same in the first return furnished by him after grant of registration.
+41. Claim of input tax credit and provisional acceptance thereof-
+(1) Every registered person shall, subject to such conditions and restrictions as may be prescribed, be entitled to take credit of eligible input tax, as self-assessed, in his return and such amount shall be credited on a provisional basis to his electronic credit ledger.
+(2) The credit referred to in sub-section (1) shall be utilised only for payment of self-assessed output tax as per the return referred to in the said sub-section.
+42. Matching, reversal and reclaim of input tax - (1) The details of every inward supply furnished by a registered person (hereafter in this section referred to as the “recipient”) for a tax period shall, in such manner and within such time as may be prescribed, be matched,-
+(a) with the corresponding details of outward supply furnished by the corresponding registered person (hereafter in this section referred to as the “supplier”) in his valid return for the same tax period or any preceding tax period;
+(b) with the integrated goods and services tax paid under section 3 of the Customs Tariff Act, 1975 (Act No.51 of 1975) in respect of goods imported by him; and
+(c) for duplication of claims of input tax credit.
+(2) The claim of input tax credit in respect of invoices or debit notes relating to inward supply that match with the details of corresponding outward supply or with the integrated goods and services tax paid under section 3 of the Customs Tariff Act, 1975 (Act No. 51 of 1975) in respect of goods imported by him shall be finally accepted and such acceptance shall be communicated, in such manner as may be prescribed, to the recipient.
+(3) Where the input tax credit claimed by a recipient in respect of an inward supply is in excess of the tax declared by the supplier for the same supply or the outward supply is not declared by the supplier in his valid returns, the discrepancy shall be communicated to both such persons in such manner as may be prescribed.
+(4) The duplication of claims of input tax credit shall be communicated to the recipient in such manner as may be prescribed.
+(5) The amount in respect of which any discrepancy is communicated under sub-section (3) and which is not rectified by the supplier in his valid return for the month in which discrepancy is communicated shall be added to the output tax liability of the recipient, in such manner as may be prescribed, in his return for the month succeeding the month in which the discrepancy is communicated.
+(6) The amount claimed as input tax credit that is found to be in excess on account of duplication of claims shall be added to the output tax liability of the recipient in his return for the month in which the duplication is communicated.
+(7) The recipient shall be eligible to reduce, from his output tax liability, the amount added under sub-section (5), if the supplier declares the details of the invoice or debit note in his valid return within the time specified in sub-section (9) of section 39.
+(8) A recipient in whose output tax liability any amount has been added under sub-section (5) or sub-section (6), shall be liable to pay interest at the rate specified under sub-section (1) of section 50 on the amount so added from the date of availing of credit till the corresponding additions are made under the said sub-sections.
+(9) Where any reduction in output tax liability is accepted under sub-section (7), the interest paid under sub-section (8) shall be refunded to the recipient by crediting the amount in the corresponding head of his electronic cash ledger in such manner as may be prescribed.
+Provided that the amount of interest to be credited in any case shall not exceed the amount of interest paid by the supplier.
+(10) The amount reduced from the output tax liability in contravention of the provisions of sub-section (7) shall be added to the output tax liability of the recipient in his return for the month in which such contravention takes place and such recipient shall be liable to pay interest on the amount so added at the rate specified in sub-section (3) of section 50.
+43. Matching, reversal and reclaim of reduction in output tax liability-
+(1) The details of every credit note relating to outward supply furnished by a registered person (hereafter in this section referred to as the “supplier”) for a tax period shall, in such manner and within such time as may be prescribed, be matched,-
+(a) with the corresponding reduction in the claim for input tax credit by the corresponding registered person (hereafter in this section referred to as the “recipient”) in his valid return for the same tax period or any subsequent tax period; and
+(b) for duplication of claims for reduction in output tax liability.
+(2) The claim for reduction in output tax liability by the supplier that matches with the corresponding reduction in the claim for input tax credit by the recipient shall be finally accepted and communicated, in such manner as may be prescribed, to the supplier.
+(3) Where the reduction of output tax liability in respect of outward supplies exceeds the corresponding reduction in the claim for input tax credit or the corresponding credit note is not declared by the recipient in his valid returns, the discrepancy shall be communicated to both such persons in such manner as may be prescribed.
+(4) The duplication of claims for reduction in output tax liability shall be communicated to the supplier in such manner as may be prescribed.
+(5) The amount in respect of which any discrepancy is communicated under sub-section (3) and which is not rectified by the recipient in his valid return for the month in which discrepancy is communicated shall be added to the output tax liability of the supplier, in such manner as may be prescribed, in his return for the month succeeding the month in which the discrepancy is communicated.
+(6) The amount in respect of any reduction in output tax liability that is found to be on account of duplication of claims shall be added to the output tax liability of the supplier in his return for the month in which such duplication is communicated.
+(7) The supplier shall be eligible to reduce, from his output tax liability, the amount added under sub-section (5) if the recipient declares the details of the credit note in his valid return within the time specified in sub-section (9) of section 39.
+(8) A supplier in whose output tax liability any amount has been added under sub-section (5) or sub-section (6), shall be liable to pay interest at the rate specified under sub-section (1) of section 50 in respect of the amount so added from the date of such claim for reduction in the output tax liability till the corresponding additions are made under the said sub-sections.
+(9) Where any reduction in output tax liability is accepted under sub-section (7), the interest paid under sub-section (8) shall refunded to the supplier by crediting the amount in the corresponding head of his electronic cash ledger in such manner as may be prescribed:
+Provided that the amount of interest to be credited in any case shall not exceed the amount of interest paid by the recipient.
+(10) The amount reduced from output tax liability in contravention of the provisions of sub-section (7), shall be added to the output tax liability of the supplier in his return for the month in which such contravention takes place and such supplier shall be liable to pay interest on the amount so added at the rate specified in sub-section (3) of section 50.
+43A. Procedure for furnishing return and availing input tax credit - (1) Notwithstanding anything contained in sub-section (2) of section 16, section 37 or section 38, every registered person shall in the returns furnished under sub-section (1) of section 39 verify, validate, modify or delete the details of supplies furnished by the suppliers.
+(2) Notwithstanding anything contained in section 41, section 42 or section 43, the procedure for availing of input tax credit by the recipient and verification thereof shall be such as may be prescribed.
+(3) The procedure for furnishing the details of outward supplies by the supplier on the common portal, for the purposes of availing input tax credit by the recipient shall be such as may be prescribed.
+(4) The procedure for availing input tax credit in respect of outward supplies not furnished under sub-section (3) shall be such as may be prescribed and such procedure may include the maximum amount of the input tax credit which can be so availed, not exceeding twenty per cent. of the input tax credit available, on the basis of details furnished by the suppliers under the said sub-section.
+(5) The amount of tax specified in the outward supplies for which the details have been furnished by the supplier under sub-section (3) shall be deemed to be the tax payable by him under the provisions of the Act.
+(6) The supplier and the recipient of a supply shall be jointly and severally liable to pay tax or to pay the input tax credit availed, as the case may be, in relation to outward supplies for which the details have been furnished under sub-section (3) or sub-section (4) but return thereof has not been furnished.
+(7) For the purposes of sub-section (6), the recovery shall be made in such manner as may be prescribed and such procedure may provide for non-recovery of an amount of tax or input tax credit wrongly availed not exceeding one thousand rupees.
+(8) The procedure, safeguards and threshold of the tax amount in relation to outward supplies, the details of which can be furnished under sub-section (3) by a registered person,—
+(i) within six months of taking registration;
+(ii) who has defaulted in payment of tax and where such default has continued for more than two months from the due date of payment of such defaulted amount, shall be such as may be prescribed.
+44. Annual return- (1) Every registered person, other than an Input Service Distributor, a person paying tax under section 51 or section 52, a casual taxable person and a non-resident taxable person, shall furnish an annual return for every financial year electronically in such form and manner as may be prescribed on or before the thirty-first day of December following the end of such financial year.
+(2) Every registered person who is required to get his accounts audited under sub-section (5) of section 35 shall furnish, electronically, the annual return under sub-section (1) along with a copy of the audited annual accounts and a reconciliation statement, reconciling the value of supplies declared in the return furnished for the financial year with the audited annual financial statement, and such other particular as may be prescribed.
+45. Final return- Every registered person who is required to furnish a return under sub-section (1) of section 39 and whose registration has been cancelled shall furnish a final return within three months of the date of cancellation or date of order of cancellation, whichever is later, in such form and manner as may be prescribed.
+46. Notice to return defaulters- Where a registered person fails to furnish a return under section 39 or section 44 or section 45, a notice shall be issued requiring him to furnish such return within fifteen days in such form and manner as may be prescribed.
+47. Levy of late fee- (1) Any registered person who fails to furnish the details of outward or inward supplies required under section 37 or section 38 or returns required under section 39 or section 45 by the due date shall pay a late fee of one hundred rupees for every day during which such failure continues subject to a maximum amount of five thousand rupees.
+(2) Any registered person who fails to furnish the return required under section 44 by the due date shall be liable to pay a late fee of one hundred rupees for every day during which such failure continues subject to a maximum of an amount calculated at a quarter percent of his turnover in the State.
+48. Goods and services tax practitioners- (1) The manner of approval of goods and services tax practitioners, their eligibility conditions, duties and obligations, manner of removal and other conditions relevant for their functioning shall be such as may be prescribed.
+(2) A registered person may authorise an approved goods and service tax practitioner to furnish the details of outward suppliers under section 37, the details of inward supplies under section 38 and the return under section 39 or section 44 or section and to perform such other functions in such manner as may be prescribed.
+(3) Notwithstanding anything contained in sub-section (2), the responsibility for correctness of any particulars furnished in the return or other details filed by the goods and services tax practitioners shall continue to rest with the registered person on whose behalf such return and details are furnished.
+CHAPTER –X
+PAYMENT OF TAX
+49. Payment of tax, interest, penalty and other amounts-
+(1) Every deposit made towards tax, interest, penalty, fee or any other amount by a person by internet banking or by using credit or debit cards or National Electronic Fund Transfer or Real Time Gross Settlement or by such other mode and subject to such conditions and restrictions as may be prescribed, shall be credited to the electronic cash ledger of such person to be maintained in such manner as may be prescribed.
+(2) The input tax credit as self-assessed in the return of a registered person shall be credited to his electronic credit ledger, in accordance with section 41 or section 43A, to be maintained in such manner as may be prescribed.
+(3) The amount available in the electronic cash ledger may be used for making any payment towards tax, interest, penalty, fees or any other amount payable under the provisions of this Act or the rules made thereunder in such manner and subject to such conditions and within such time as may be prescribed.
+(4) The amount available in the electronic credit ledger may be used for making any payment towards output tax under this Act or under the Integrated Goods and Services Tax Act, 2017 (Act No.13 of 2017) in such manner and subject to such conditions and within such time as may be prescribed.
+(5) The amount of input tax credit available in the electronic credit ledger of the registered person on account of,-
+(a) integrated tax shall first be utilised towards payment of integrated tax and the amount remaining, if any, may be utilised towards the payment of central tax and State tax, or as the case may be, Union Territory tax, in that order;
+(b) the central tax shall first be utilised towards payment of central tax and the amount remaining, if any, may be utilised towards the payment of integrated tax;
+(c) the State tax shall first be utilised towards payment of State tax and the amount remaining, if any. may be utilised towards the payment of integrated tax;
+Provided that the input tax credit on account of State tax shall be utilised towards payment of integrated tax only where the balance of the input tax credit on account of central tax is not available for payment of integrated tax.
+(d) the Union territory tax shall first be utilised towards payment of Union territory tax and the amount remaining, if any, may be utilised towards the payment of integrated tax;
+Provided that the input tax credit on account of Union territory tax shall be utilised towards payment of integrated tax only where the balance of the input tax credit on account of central tax is not available for payment of integrated tax.
+(e) the central tax shall not be utilised towards payment of State tax or Union territory tax; and
+(f) the State tax or Union territory tax shall not be utilised towards payment of central tax.
+(6) The balance in the electronic cash ledger or electronic credit ledger after payment of tax, interest, penalty, fee or any other amount payable under this Act or the rules made thereunder may be refunded in accordance with the provisions of section 54.
+(7) All liabilities of a taxable person under this Act shall be recorded and maintained in an electronic liability registered in such manner as may be prescribed.
+(8) Every taxable person shall discharge his tax and other dues under this Act or the rules made thereunder in the following order, namely:-
+(a) self-assessed tax, and other dues related to returns of previous tax periods;
+(b) self-assessed tax, and other dues related to the return of the current tax period;
+(c) any other amount payable under this Act or the rules made thereunder including the demand determined under section 73 or section 74.
+(9) Every person who has paid the tax on goods or services or both under this Act shall, unless the contrary is proved by him, be deemed to have passed on the full incidence of such tax to the recipient of such goods or services or both.
+Explanation:- For the purposes of this section,-
+(a) the date of credit to the account of the Government in the authorised bank shall be deemed to be the date of deposit in the electronic cash ledger.
+(b) The expression,-
+(i) “tax dues” means the tax payable under this Act and does not include interest, fee and penalty; and
+(ii) “other dues” means interest, penalty, fee or any other amount payable under this Act or the rules made thereunder.
+49A. Utilisation of input tax credit subject to certain conditions -Notwithstanding anything contained in section 49, the input tax credit on account of State tax shall be utilised towards payment of integrated tax or State tax as the case may be, only after the input tax credit available on account of integrated tax has first been utilized fully towards such payment.
+
 ## Provision 49B
 
 49B. Order of utilization of input tax credit – Notwithstanding anything contained in this Chapter and subject to the provisions of clause (e) and clause (f) of sub-section (5) of section 49, the Government may, on the recommendations of the Council, prescribe the order and manner of utilisation of the input tax credit on account of integrated tax, central tax, State tax as the case may be, towards payment of any such tax.
@@ -320,12 +819,6 @@ Provided further that if no such intimation is given within one month from the d
 (4) Save as otherwise provided in the Insolvency and Bankruptcy Code, 2016, (Act No.31 of 2016) where a taxable person liable to pay tax, interest or penalty under this Act:-
 (a) is the guardian of a ward on whose behalf the business is carried on by the guardian; or
 (b) is a trustee who carries on the business under a trust for a beneficiary, then, if the guardianship or trust is terminated, the ward or the beneficiary shall be liable to pay the tax, interest or penalty due from the taxable person up to the time of the termination of the guardianship or trust, whether such tax, interest or penalty has been determined before the termination of guardianship or trust but has remained unpaid or is determined thereafter.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 94
 
@@ -966,18 +1459,7 @@ Explanation:- For the purposes of this clause––
 
 **Citation candidates**
 
-- [[Provisions/andhra-pradesh/1994-andhra-pradesh-the-andhra-pradesh-municipal-corporations-act-fc2647add1-287615a60ba2#Provision 14]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 109]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 110]]
-- [[Statutes/andhra-pradesh/1994-andhra-pradesh-the-andhra-pradesh-panchayat-raj-act-e8a6a5cc19-7879b33147bd]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
+- [[Provisions/additional/legislation-act/state-andhra-pradesh/146927f17cef3a02-f10b09b08385#Provision 114]]
 
 ## Provision 6
 

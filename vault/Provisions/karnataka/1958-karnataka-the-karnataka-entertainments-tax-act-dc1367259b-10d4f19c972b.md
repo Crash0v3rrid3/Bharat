@@ -47,10 +47,19 @@ Explanation.- “Payment for admission” shall not include any sponsorship fee 
 (j) “prescribed” means prescribed by rules made under the Act;
 (k) ‘proprietor’ in relation to any entertainment other than an entertainment referred to in sub-clause (iii) of clause (e) includes any person responsible for the management thereof and in relation to any entertainment referred to in sub-clause (iii) of clause (e) includes any person conducting, organising, sponsoring or patronising any such entertainment.
 (l) '' Recreation Parlour '' means any place where a game such as bowling, billiards, snooker or the like by whatever name called is provided, for which persons are required to make payment for admission or participation.
+
+## Provision 2A
+
 2A. Instructions to subordinate authorities.- (1) The State Government or the Commissioner, may from time to time issue such orders, instructions and directions to all officers and persons employed in the execution of this Act, as they may deem fit, for the administration of this Act, and all such officers and persons shall observe and follow such orders, instructions and directions of the State Government or the Commissioner:
 (2) All officers and persons employed in implementation of this Act shall observe and follow such administrative instructions as may be issued to them for their guidance by the Joint Commissioner within whose jurisdiction they perform their functions.
 Provided that no such orders, instructions or directions shall be issued so as to interfere with the discretion of any Appellate Authority in the exercise of its appellate functions.
+
+## Provision 2B
+
 2B. Power to issue directions regarding jurisdiction.- The Commissioner may by general or special order in writing direct that the powers conferred on an Entertainments Tax Officer of an area by or under this Act, shall, in respect of any specified place of entertainment in such area be exercised by the Entertainments Tax Officer of any other area whereupon the Entertainments Tax Officer of such other area may exercise and perform the same powers and functions in respect of such place of entertainment as the former officer.
+
+## Provision 3
+
 3. Tax on payment for admission to entertainments.- (1) There shall be levied and paid to the State Government entertainments tax on each payment for admission excluding the amount of tax, to an entertainment,-
 (a) specified in sub-clause (i) of clause (e) of Section 2 at 70 per cent of such payment; and
 (b) specified in sub-clause (ii) of clause (e) of Section 2 at 30 per cent of such payment. Table x x x . Proviso x x x Provisos x x x (1-A) In respect of entertainments referred to in sub-clause (iii) of clause (e) of Section 2, other than an entertainment on which tax is levied under section 4-E or 4-F, there shall be levied and paid to the State Government on each payment for admission excluding the amount of tax, to such entertainment, entertainments tax at the rate of ten per cent, if such payment for admission, excluding the amount of tax, is not less than fifty rupees.
@@ -62,6 +71,9 @@ Provided that where the seat or accommodation which the holder of such a ticket 
 Provided that where the admission made to an entertainment whether or not having different classes of seat or accommodation inside the place of entertainment is wholly on payment as defined in sub-clause (iv-a) of clause
 (i) of Section 2, the payment made to such entertainment shall be deemed to have been made by the person or persons admitted 3-A. Additional tax on admission.- In the case of cinematograph shows, in addition to the tax leviable under section 3, there shall be levied and paid to the State Government a tax on each payment for admission to any class at the following rates namely,-Sl. No. Classification of Theatres Amount
 (1) (2) (3) 1 Air-conditioned and Air- One rupee on each cooled Theatres payment for admission 2 Other Theatres Fifty paise on each payment for admission
+
+## Provision 3B
+
 3B. x x x 3-C. Special provision in respect of certain films.-Notwithstanding anything contained in sections 3 and 3-A, no tax shall be levied under the said sections on a cinematograph show of a Kannada, Kodava, Konkani, Tulu or Banjara film which is not a dubbed version of a film of other language, subject to production of a certificate by the proprietor, as may be prescribed.
 (a) in the case of a cinematograph show of a Kannada film (other than a remake or a dubbed version of a film of other language, which has secured a Censor Certificate from the Central Board of Film Certification on or after First day of September, 1993) or a Kodava, Konkani Tulu or Banjara film produced in the State of Karnataka the rates of entertainments tax payable shall be nil;
 Provided that in case of a Kannada Film which is remake of a film of other language, which has secured a Censor Certificate from the Central Board of Film Certification on or before 31st day of March, 2002, no tax shall be levied under sections 3 and section 3-A xxx
@@ -75,12 +87,18 @@ Provided that where such film has secured, after the first day of April, 1981, a
 (1A) Notwithstanding anything contained in sub-section (1), where a Kannada, Kodava, Konkani Tulu or Banjara film has secured after the first day of April, 1981 a best feature film award granted by the Central or any State Government or an internationally recognised award notified by the State Government, no entertainments tax shall be payable for a period of one year from such date as may be specified by the State Government.
 (2) Notwithstanding anything contained in section x x x, in the case of a cinematograph show of a film other than a Kannada, Kodava, Konkani Tulu or Banjara film which has secured, after the first day of April, 1981, a best feature film award granted by the Central Government or any State Government or an internationally recognised award notified by the State Government, no entertainments tax shall be payable for a period 1958: KAR. ACT 30 Entertainments Tax of six months from such date as may be specified by the Government.
 Explanation.- x x x
+
+## Provision 4
+
 4. Additional Tax on cinematograph shows.- (1) In the c cinematograph shows, in addition to the tax leviable under Sections 3-A or the tax leviable under Section 4-A, there shall be levied and the State Government a tax calculated at the following rates, namely: TABLE Sl. Payment for admission (excluding Rate of tax No. entertainment tax) of a person to the per show highest class of seat or accommodation a. does not exceed five rupees Forty three rupees b. exceeds five rupees but does not Fifty Five exceed fifteen rupees rupees c. exceeds fifteen rupees but does Sixty Eight not exceed twenty rupees rupees d. exceeds twenty rupees One Hundred and Eighteen rupees
 Provided that in the case of a cinematograph show of Kannada, K Konkani or Tulu film, in addition to tax leviable under Sections 3 an the tax payable under this sub-section shall be at the following namely:— Sl. Payment for admission (excluding Rate of tax No. entertainment tax) of a person to the per show highest class of seat or accommodation a. does not exceed five rupees Eighteen rupees b. exceeds five rupees but does not Thirty rupees 6 Entertainments Tax 1958: KAR. ACT 30 exceed fifteen rupees c. exceeds fifteen rupees but does Thirty Eight rupees not exceed twenty rupees d. exceeds twenty rupees Forty Eight rupees
 Provided further that in respect of cinema theatres paying tax in the anner specified in section 4-A, the tax under this section shall be paid at e following rates, namely:— Sl. Total Payment for admission of a person Rate of tax No. to the highest class of seat or per show accommodation a) does not exceed eight rupees Forty rupees b) exceeds eight rupees but does Forty Five rupees not exceed fifteen rupees c) exceeds fifteen rupees Fifty rupees
 Provided also that in respect of cinema theatres paying tax in the manner ecified in section 4-A, the tax payable under this sub-section in respect of ematograph show of a Kannada, Kodava, Konkani or Tulu film shall be at e following rates, namely:— Sl. Total Payment for admission of a person Rate of tax No. to the highest class of seat or per show accommodation a) does not exceed eight rupees Thirteen rupees b) exceeds eight rupees but does Twenty Five rupees not exceed fifteen rupees c) exceeds fifteen rupees Thirty Eight rupees
 (2) No proprietor of a cinema theatre shall collect or cause to be llected the tax payable under sub-section (1) from the persons admitted to e cinema theatre for the entertainment.
 (3) Notwithstanding anything contained in sub-section (1), no show tax shall be payable in respect of a cinematograph show of a Kannada, Kodava, Konkani or Tulu film screened in theatres situated within the limits of any local authority (but excluding a cantonment board) or town or village having a population not exceeding fifteen thousand.
+
+## Provision 4A
+
 4A. Tax on cinematograph shows in certain places.- (1) In lieu of entertainment tax x x x payable under sub-section (1) of Sections 3 and 3-A x x x, in the case of cinematograph shows held in cinema theatres situated within the limits of a local authority (but excluding a cantonment board) whose population does not exceed seventy five thousand specified in column (2) of the table below, the proprietor may, at his option and subject to such conditions, as may be prescribed, pay the amount of tax as specified in column (3) thereof,— TABLE
 Explanation.- For the purpose of this section, gross collection capacity shall mean the notional aggregate of all payments for admission the proprietor would realise per show if all the seats or accommodation as determined by the licensing authority under the Karnataka Cinemas (Regulation) Act, 1964, in respect of the place of entertainment are occupied and collected at the maximum rate of payment for admission for each class as determined in this behalf by the prescribed authority:
 Provided that no tax shall be levied under this sub-section on a cinematograph show of a Kannada, Kodava, Konkani or Tulu film which is not a dubbed version of a film of other language, subject to production of a certificate by the proprietor, as may be prescribed.
@@ -93,17 +111,26 @@ Provided that no tax shall be levied under this sub-section on a cinematograph s
 (a) Air-conditioned and Air- Upto a maximum of three rupees cooled Theatres on each payment for admission.
 (b) Other Theatres but Upto a maximum of two rupees excluding Touring Talkies on each payment for admission.
 Provided that the collection of amount under this section by the proprietor of any theatre existing on the date of coming into force of this Section, shall be in addition to the payment for admission prevalent immediately before such commencement.
+
+## Provision 4B
+
 4B. Special provision in respect of video shows.- (1) In lieu of the tax payable under sections 3 and 3-A, x x x or 4, subject to such rules as may be prescribed, in the case of video shows, there shall be levied and paid entertainments tax at the following rates: 1 2 3
 (i) Within the limits of City Municipal Corporations Rs.15,000/-constituted under the Karnataka Municipal per month Corporations Act, 1976 and Cantonment Boards
 (ii) Within the limits of All Municipal Councils Rs.7,500/- per constituted under the Karnataka Municipalities Act, month 1964
 (iii) Places other than (I) and (ii) above Rs.5,000/- per month
 Provided that if the proprietor conducting the video shows has conducted no show on any day or days during a month, proportionate amount of tax paid in respect of such day or days shall be refunded to him:
 Provided further that it shall be presumed that the proprietor conducting video shows has conducted shows on all the days of a month unless he produces a certificate in the prescribed form, from the prescribed authority that no show was conducted on any day or days, and for this purpose, the prescribed authority shall issue the certificate, after such enquiry as deemed fit within ten days from the date of receipt of the application in this behalf.
+
+## Provision 4C
+
 4C. Special provision in respect of certain entertainments.-Notwithstanding anything contained in sections 3 and 3-A, x x x, 4, xxx 4-B or 4-G and subject to such rules as may be prescribed, there shall be levied and paid entertainments tax at the following rates in the case of entertainment provided with the aid of antennae or cable television to a connection holder on payment of any contribution or subscription or installation and connection charges or any other charges collected in any manner whatsoever namely:—
 Provided further that no tax shall be payable under this section, if the proprietor is providing television signals under the Direct To Home scheme:
 Provided also that subject to such conditions as may be prescribed, no tax shall be payable under this section, if the proprietor is receiving television signals from a Multi System Operator paying tax under section 4-G.”;
 Explanation.- (1)A Multi System Operator providing entertainment through antennae or Cable Television directly to subscribers apart from providing satellite television signals to another proprietor, shall be liable to pay tax under this section in addition to his liability to pay tax under section 4-G.
 Explanation.-(2)A proprietor being a Direct To Home service provider providing entertainment through antennae or Cable Television directly to subscribers apart from providing satellite television signals under the Direct To Home scheme, shall be liable to pay tax under this section in addition to payment of any tax liability under section 4-G.
+
+## Provision 4D
+
 4D. Composition of tax payable under section 4C.- In lieu of the tax payable under section 4C any proprietor other than a Multi System Operator or a Direct To Home service provider, may, at his option and subject to such condition and in such manner as may be prescribed pay a tax with respect to the entertainment provided at the places specified in column (2) of the table below at the rates specified in column (3) thereof. TABLE ( ) ( ) ( )
 4E. Tax on amusement- There shall be levied and collected a tax calculated at the rate of five per cent on each payment for admission to or participation in an amusement. The tax so levied shall be paid by the proprietor.
 Provided that no tax shall be levied where the payment for admission excluding the amount of tax, is less than fifty rupees.
@@ -111,8 +138,14 @@ Provided that no tax shall be levied where the payment for admission excluding t
 Provided that no tax shall be levied where the payment for admission excluding the amount of tax, is less than fifty rupees.
 4G. Tax on Multi System operator and Direct To Home service provider - Notwithstanding anything contained in sections 4C and 4D, there shall be levied and collected a tax at the rate of ten percent on the amounts received or receivable by a Multi System Operator towards distributing satellite television signals, communication network, including production and transmission of programmes and packages and by a Direct To Home service provider towards providing television signals under the Direct To Home scheme
 Provided that no tax shall be levied under this section for the period from the 1st day of April, 2002 to 31st day of March, 2006.
+
+## Provision 5
+
 5. Admission to entertainments.- Save as otherwise provided in this Act, no person other than a person who has to perform any duty in connection with an entertainment or any duty imposed upon him by or under this Act or any other law shall be admitted to an entertainment unless the proprietor has with the previous approval of the State Government, or the Commissioner made arrangements for furnishing returns of the payments for admission to the entertainment, given such security for the payment of the entertainments tax, and in such manner, as may be prescribed or
 Provided that with the previous approval of the State Government, or the Commissioner or any officer authorised by the State Government or the Commissioner persons may be admitted for payment to an entertainment or a series of entertainments through a barrier or by means of a mechanical contrivance which automatically registers the number of persons admitted.
+
+## Provision 6
+
 6. Manner of payment of tax.- (1) Save as otherwise provided in sections x x x 4A or 4B The entertainments tax shall be levied in respect of each payment for admission or each admission on a complimentary ticket or pass or invitation and shall be calculated and paid on the number of admissions.
 Explanation.- At any time during an entertainment any person or persons found inside the auditorium or place of entertainment without a valid ticket or complimentary ticket or pass or invitation shall be deemed to have been admitted by the proprietor for payment.
 (2) The entertainments tax shall be due and be recoverable from the proprietor.
@@ -153,6 +186,9 @@ Provided also that nothing in this sub-section shall apply to a return submitted
 Provided that no penalty under this sub-section shall be imposed unless the proprietor affected has had a reasonable opportunity of showing cause against such imposition.
 (3) The powers under sub-section (1) may be exercised by the authority prescribed under sub-section (1) of section 6-A even though the original order of assessment, if any, passed in the matter has been the subject matter of an appeal or revision.
 (4) In computing the period of limitation for assessment or re-assessment under this section, the time during which the proceedings for assessment or re-assessment remained stayed under the orders of a civil court or other competent authority shall be excluded.
+
+## Provision 6C
+
 6C. Rectification of mistakes.- (1) With a view to rectifying any mistake apparent from the record, the authority prescribed under sub-section (1) of section 6-A, the appellate authority or the revising authority may, at any time within five years from the date of an order passed by it, amend such order:
 Provided that an amendment which has the effect of enhancing an assessment or otherwise increasing the liability of the proprietor shall not be made unless the authority prescribed under sub-section (1) of section 6-A, the appellate authority, or the revising authority as the case may be, has given notice to the proprietor of its intention to do so and has allowed the proprietor an opportunity of being heard.
 (2) An order passed under sub-section (1) shall be deemed to be an order passed under the same provision of law under which the original order, the mistake in which was rectified, had been passed.
@@ -163,6 +199,9 @@ Provided that the Commissioner may notify the website in which an application sh
 (4) Every proprietor who is already paying tax under the Act shall be deemed to have been registered under this Act and he shall be granted a certificate of registration without making any application.
 (5) The prescribed authority may for good and sufficient reasons, cancel any registration granted, on its own motion or on the application of the proprietor.
 Provided that no registration granted shall be cancelled on its own motion without giving a reasonable opportunity to the proprietor
+
+## Provision 7
+
 7. Exemptions.- (1) The State Government may, by order, and subject to such conditions as may be specified therein, grant reduction not exceeding fifty per cent of the rate of entertainment tax payable for admission to any entertainment, if the State Government is satisfied that the entire gross proceeds of entertainment after deducting the actual expenses are devoted to philanthropic, religious, charitable or development of recognised game or sport purposes in the State.
 Provided that for development of any xxx sport the State Government may grant exemption to a specified event of such sport.
 Explanation.- "Charitable Purposes" includes relief to the poor, medical relief, and advancement of education or any other object of public utility not involving the carrying on of any activity for profit so, however, it does not include any purpose the whole or substantially the whole of which is of a religious nature.
@@ -175,13 +214,25 @@ Explanation.- "Charitable Purposes" includes relief to the poor, medical relief,
 (5) If the entertainment is a cinematograph show conducted by a film club or film society satisfying the prescribed conditions and recognised by the Commissioner, exclusively for the benefit of its members and without deriving any profit, such an entertainment shall be exempt from payment of entertainments tax:
 Provided that if the film club or film society is found by the Commissioner to have violated any of the prescribed conditions, such film club or film society shall be liable for the payment of entertainments tax for the show or shows in respect of which such violation takes place.
 Explanation.- x x x
+
+## Provision 7A
+
 7A. Power of State Government to exempt or reduce tax.- (1) The State Government may, by notification, make an exemption of any tax or reduction in the rate of any tax payable under this Act, in respect of entertainments held in newly constructed cinema theatres situate within the limits of any specified local authority or class of local authorities.
 (2) Exemption of any tax or reduction in rate of any tax notified under sub-section (1), may be subject to such conditions and restrictions as may be specified in the notification.
 (3) The State Government may, by notification, cancel or vary any notification issued under sub-section (1).
 (4) If any condition or restriction specified in the notification issued under sub-section (1) is contravened or not observed by a proprietor, the entertainments held in the cinema theatres in respect of which such contravention or non-observance took place, be assessed to tax or taxes, as if the said notification did not apply to such entertainments.
+
+## Provision 8
+
 8. Refunds in certain cases.- (1) Where the State Government is satisfied that the whole of the net proceeds of an entertainment are devoted to philanthropic, religious or charitable purposes, and that in calculating the net proceeds, not more than twenty-five per cent of the gross proceeds have been deducted on account of the expenses of the entertainment, it shall, by order, direct repayment to the proprietor the amount of the entertainments tax paid in respect of the entertainment.
 (2) Subject to such rules as may be made, where the State Government is satisfied that any performance of a cinematograph show could not be completed on account of failure of electric power or mechanical break down and that the proprietor has returned the payments for admission to the persons admitted to such performance, it may, by order, direct repayment to the proprietor the amount of entertainment tax paid by him in respect of such performance.
+
+## Provision 8A
+
 8A. Rounding off of tax etc.- The amount of tax in respect of each payment for admission, x x x x x x fine, penalty, or any other amount payable and the amount of refund due, under the provisions of this Act, shall be rounded off to the next higher multiple of five paise.
+
+## Provision 8B
+
 8B. Appeals.- (1) Any person objecting to an order affecting him passed under the provisions of this Act by the prescribed authority may appeal to the Joint Commissioner of the jurisdiction.
 (2) The appeal shall be preferred within thirty days from the date of communication of such order:
 Provided that the appellate authority may admit an appeal preferred after the period of thirty days aforesaid if it is satisfied that the appellant had sufficient cause for not preferring the appeal within that period.
@@ -198,6 +249,9 @@ Explanation.- Every appeal filed after the commencement of the Karnataka Taxatio
 (ii) set aside the order and direct the prescribed authority to pass a fresh order after such enquiry as may be directed; or
 (iii) pass such orders as it may think fit.
 (6) Appeal petitions pending before the Commercial Tax Officers or the Deputy Commissioner on the date of commencement of the Karnataka Entertainments Tax (Second Amendment) Act, 1983 shall be transferred to the Deputy Commissioner of the jurisdiction concerned who shall dispose of such appeals in the same manner as if they were preferred under the provisions of this section.
+
+## Provision 8C
+
 8C. Revisional Powers of Joint Commisioners.- (1) The Joint Commissioner may of his own motion call for and examine the records of any order passed or proceedings recorded under the provisions of this Act by the prescribed authority and against which no appeal has been preferred under section 8B, for the purpose of satisfying himself as to the legality or propriety of such order or as to the regularity of such proceedings in so far as it is prejudicial to the interests of revenue and pass such order with respect thereto as he thinks fit.
 (2) x x x.
 (3) In relation to an order passed under this Act, the power under sub-section (1) shall be exercisable only within a period of four years from the date on which the order was passed.
@@ -212,9 +266,15 @@ Provided that in the case of an order passed by the Appellate Authority under Se
 (5) If the order passed or proceedings recorded by the Additional Commissioner, involves an issue on which the High Court has given its decision adverse to the revenue in some other proceedings and an appeal to the Supreme Court against such decision of the High Court is pending, the period spent between the date of the decision of the High Court and the date of the decision of the Supreme Court shall be excluded in computing the period referred to in clause (c) of sub-section (2).
 (6) In computing the period of limitation for the purpose of sub-section (2), any period, during which any proceeding under this Section is stayed by an order or injunction of any court, shall be excluded.
 (7) For the purposes of this Section, ‘record’ shall include all records relating to any proceedings under this Act available at the time of examination by the Additional Commissioner.
+
+## Provision 8D
+
 8D. Revision by the Commissioner x x x.- (1) The Commissioner xxx may suo moto call for and examine any record relating to any order passed or proceedings recorded by any officer under this Act for the purpose of satisfying himself as to the legality or propriety of such order or as to the regularity of such proceedings in so far as it is prejudicial to the interest of revenue and may, after giving the affected person an opportunity of being heard and after making or causing to be made such enquiry as he deems necessary, pass such order thereon as the circumstances of the case justify, including an order enhancing or modifying the assessment, or cancelling the assessment and directing a fresh assessment.
 (2) The power under sub-section (1) shall be exercisable only within a period of five years from the date of the orders ought to be revised was passed.
 (3) The revision petitions filed before the Commissioner by the proprietors prior to the commencement of the Karnataka Entertainments Tax (Second Amendment) Act, 1983 shall be decided by him under the provisions which existed prior to the commencement of the said Act.
+
+## Provision 8E
+
 8E. Appeal to the Appellate Tribunal.- (1) Any officer empowered by the State Government or the Commissioner in this behalf or any other person objecting to an order passed by the Joint Commissioner under section 8B or section 8C may appeal to the Appellate Tribunal constituted under the Karnataka Appellate Tribunal Act, 1976 (Karnataka Act 10 of 1976), within a period of sixty days from the date on which the order was communicated to him.
 (2) The Appellate Tribunal may admit an appeal preferred after the period of sixty days referred to in sub-section (1) if it is satisfied that the appellant had sufficient cause for not preferring the appeal within that period.
 (3) The officer authorised under sub-section (1) or the person against whom an appeal has been preferred, on receipt of notice that an appeal against the order of Joint Commissioner has been preferred under sub-section (1) by the other party, may, notwithstanding that he has not appealed against such order or any part thereof file within thirty days of the receipt of the notice, a memorandum of cross objections, verified in the prescribed manner, against any part of the order of the Joint Commissioner, and such memorandum shall be disposed of by the Appellate Tribunal as if it were an appeal presented within the time specified in sub-section (1).
@@ -251,6 +311,9 @@ Provided that no order under this sub-section shall be made without giving both 
 (11) (a) With a view to rectifying any mistake apparent from the record, the High Court may, at any time within five years from the date of the order passed by it under sub-section (6), amend such order.
 (b) The High Court shall not pass an order under this sub-section without giving both parties affected by the order a reasonable opportunity of being heard.
 (12) In respect of every petition preferred under sub-section (1) or (10), the costs shall be in the discretion of the High Court.
+
+## Provision 9
+
 9. Payment and recovery of tax.- (1) The tax x x x x x x payable under this Act shall be paid in such manner and in such instalments, if any, and within such time, as may be prescribed.
 Provided that the specified class of proprietors of entertainments as may be notified by the Commissioner shall pay the tax or any other amount due under this act, by electronic remittance through internet in the manner specified in the said notification.
 (2) If default is made in making payment in accordance with sub-section
@@ -263,8 +326,14 @@ Explanation.- For the purposes of clause (ii), the Interest payable for a part o
 (aa) by attachment and sale or by sale without attachment of any property of such proprietor or any other person by the prescribed authority in accordance with such rules as may be prescribed; or
 (b) notwithstanding anything contained in the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), on application to any Magistrate, by such Magistrate as if it were a fine imposed by him.
 (4) The High Court may, either suo-motu or on any application by the prescribed authority or any person aggrieved by the order, revise any order made by a Magistrate under clause (b) of sub-section (3).
+
+## Provision 9A
+
 9A. Forfeiture of illegal or excess collection of tax.- Where the authority prescribed under sub-section (1) of section 6A is satisfied that any amount by way of, or purporting to be by way of entertainments tax has been collected from the audience by a proprietor in excess of the rates prescribed under this Act, he shall, by order in writing, forfeit by way of penalty such excess amount illegally collected:
 Provided that before taking action, under this section, the proprietor shall be given reasonable opportunity of being heard.
+
+## Provision 9AA
+
 9AA. Recovery of tax or penalty or any other amount from certain other persons.- (1) The prescribed authority may at any time or from time to time, by notice in writing (a copy of which shall be forwarded to the proprietor at his last address known to the prescribed authority), require any person from whom money is due or may become due to the proprietor or any person who holds or may subsequently hold money for or on account of the proprietor to pay to the prescribed authority, either forthwith upon the money becoming due or being held at or within the time specified in the notice (not being before the money becomes due or is held) so much of the money as is sufficient to pay the amount due by the proprietor in respect of arrears of tax or penalty or the whole of the money when it is equal to or less than that amount.
 (2) The prescribed authority may at any time amend or revoke any such notice or extend the time for making any payment in pursuance of the notice.
 (3) Any person making any payment in compliance with a notice under this section shall be deemed to have made the payment under the authority of the proprietor and the receipt of the prescribed authority shall constitute a good and sufficient discharge of the liability of such person to the extent of the amount referred to in the receipt.
@@ -275,16 +344,31 @@ Explanation I.- For the purpose of this section, the amount due to a proprietor 
 Explanation II.- Notwithstanding anything contained in this Act, for the purpose of this section, the expression “Prescribed Authority” shall include any officer empowered to levy tax or penalty under any of the provisions of this Act or any other officer exercising powers under clause (aa) of sub-section (3) of section 9. 9-AAA. Furnishing of return, etc.-
 (1) Every owner or other person in charge of any place of entertainment who is not the proprietor of any entertainment conducted or organized in such place shall submit to the Entertainment Tax Officer having jurisdiction over the area in which the entertainment is conducted a return containing such particulars within such period as may be prescribed.
 (2) If any owner or other person in charge of any place of entertainment fails to submit the return in accordance with sub-section (1), such person and the proprietor of the entertainment shall jointly and severally be liable to pay any tax or penalty or any other amount due by the proprietor of the entertainment.
+
+## Provision 9AB
+
 9AB. Purchase by the State Government in auction of property.- (1) When any immovable property is brought for sale by auction for recovery of any dues under this Act, then notwithstanding anything contained in this Act, the Deputy Commissioner of the Revenue District or any officer authorised by the State Government, shall, subject to any general or special order of the State Government in this behalf, be entitled to bid at such auction and purchase the property on account of the State Government.
 (2) Where any property is purchased by the State Government under sub-section (1), then, notwithstanding anything in the Karnataka Land Revenue Act, 1964 or any other law, it shall be lawful for the State Government to dispose of such property in such manner as it deems fit.
 (3) The purchase and disposal of the property under this section shall not be questioned in any court of law.
+
+## Provision 9B
+
 9B. Liability of firms.- (1) Where any firm is liable to pay entertainments tax under this Act, the firm and each of the partners of the firm shall be jointly and severally liable for such payment.
 (2) When a firm liable to pay the entertainments tax is dissolved, the assessment of the entertainments tax shall be made as if no dissolution of the firm had taken place and every person who was, at the time of the dissolution, a partner of the firm and the legal representative of any such person who is deceased, shall be jointly and severally liable to pay the entertainments tax.
+
+## Provision 9C
+
 9C. Liability on transfer of business.- (1) When the ownership of the cinema theatre or other place of entertainment of a proprietor liable to pay entertainments tax under this Act is transferred, the transferor and the transferee shall jointly and severally be liable to pay entertainments tax, in respect of such cinema theatre or place of entertainment, which remain unpaid at the time of transfer and for the purpose of recovery from the transferee, such transferee shall be deemed to be the proprietor liable to pay the entertainments tax due under this Act.
 (2) When an undivided Hindu family or Aliyasanthana family liable to pay entertainments tax is partitioned, the assessment of the entertainments tax shall be made as if no partition of the family has taken place and every person who was a member of the family before the partition shall be jointly and severally liable to pay the entertainments tax assessed or imposed.
 Explanation.- For the purpose of this section and sections 9A and 9B ‘entertainments tax’ includes x x x tax on cinematograph shows, penalty or other amount due under this Act.
+
+## Provision 9D
+
 9D. Assessment of legal representatives.- Where a proprietor dies, his executor, administrator or other legal representative shall be deemed to be the proprietor for the purposes of this Act and the provisions of the Act shall apply to him in respect of the entertainment conducted by the deceased proprietor:
 Provided that, in respect of any tax, penalty or fee assessed as payable by any such proprietor or any tax, penalty or fee which would be have been payable by him under this Act if he had not died, the executor, administrator or other legal representative shall be liable only to the extent of the assets of the deceased in his hands.
+
+## Provision 10
+
 10. Inspection.- (1) (a) Officer empowered by the State Government or by the Commissioner in this behalf, may for the purpose of this Act, require any proprietor to produce before him the accounts and other documents and also to fumish any information relating to his business.
 (aa) Any officer authorised by the State Government in this behalf may enter and if necessary, search any place of entertainment while the entertainment is proceeding, and any place ordinarily used as a place of entertainment at any reasonable time, for the purpose of satisfying himself whether the provisions of this Act or any rules made thereunder are being complied with.
 (aaa) If any such officer has reason to suspect that the proprietor is evading or is attempting to evade payment of any tax, surcharge x x x payable under this Act, he may, for reasons to be recorded in writing, seize such accounts, registers, ticket books or other documents or articles of the proprietor as he may consider necessary and shall give the proprietor of every entertainment or the owner or person-in-charge of the place of entertainment a receipt for the same. Thereafter he shall within sixty days forward the accounts, registers, ticket books and other documents or articles so seized to the prescribed officer concerned who shall retain the same only for so long as may be necessary for their examination and for any enquiry or proceedings under this Act:
@@ -296,12 +380,21 @@ Provided that such accounts, registers, ticket books or other documents shall no
 (c) All searches and seizures under this section shall be made in accordance with the provisions of Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
 (2) The proprietor of every entertainment or the owner or person in charge of any place ordinarily used as a place of entertainment shall give every reasonable assistance to the inspecting officer in the performance of his duties under sub-section (1).
 (3) If any person prevents or obstructs the entry of the inspecting officer, he shall, in addition to any other punishment to which he is liable under any law for the time being in force, on conviction, be punishable with fine which shall not be less than five hundred rupees but which may extend to two thousand rupees. 10-A. XXX
+
+## Provision 11
+
 11. Admission of certain officers without payment.- The officer referred to in section 10 or any other officer who has to enter any place of entertainment in pursuance of a duty imposed upon him by or under this Act or any other law shall not be required to pay for his admission to the entertainment.
+
+## Provision 12
+
 12. Penalties.- (1) The proprietor of any entertainment or any person employed by him in any place of entertainment who admits any person to any place of entertainment in contravention of the provisions of section 5, shall on conviction be punishable with simple imprisonment for a term which may extend to six months or with fine which shall not be less than rupees ten thousand for the first offence and not less than rupees fifteen thousand for the second or subsequent offence during the financial year or both.
 (1A) Any distributor who contravenes the provisions of section 10-A shall, on conviction be punishable with simple imprisonment for a term which may extend to six months or with fine which shall not be less than rupees ten thousand for the first offence and not less than rupees fifteen thousand for the second or subsequent offence during the financial year or with both.
 (1B) The proprietor of any entertainment who fraudulently evades the payment of any tax due under this Act, shall, on conviction, be punishable with simple imprisonment for a term which may extend to six months or with fine which shall not be less than rupees ten thousand for the first offence and not less than rupees fifteen thousand for the second or subsequent offence during the financial year or both.
 (1C) The proprietor of any entertainment who contravenes any other provision of this Act, shall on conviction be punishable with simple imprisonment for a term which may extend to six months or with fine which shall not be less than rupees ten thousand for the first offence and not less than rupees fifteen thousand for the second or subsequent offence during the financial year or with both.
 (2) It shall be presumed until the contrary is proved that any person who is found without a ticket in any place of entertainment has been admitted by the proprietor of the entertainment or by the person employed by such proprietor in such place in contravention of the provisions of section 5.
+
+## Provision 12A
+
 12A. Summary disposal of certain cases.- (1) A court taking cognizance of an offence under sub-clause (ii) of clause (b) of sub-section
 (1) of section 12 shall state upon the summons to be served on the accused person that he may by a specified date prior to the hearing of the charge, plead guilty to the charge by registered letter and remit to the court such sum not exceeding two hundred rupees as the court may specify.
 (2) Where an accused person pleads guilty and remits the sum specified under sub-section (1), the court may proceed to hear and dispose of the case in the absence of the accused, whether or not the prosecutor is also absent in like manner as if both parties had appeared and the accused had pleaded guilty.
@@ -311,12 +404,24 @@ Provided that such accounts, registers, ticket books or other documents shall no
 13. Composition of offences.- The prescribed authority may accept from any person who has committed or is reasonably suspected of having committed an offence against this Act, by way of composition of such offence,—
 (a) where the offence consists of the failure to pay, or the evasion of, any tax payable under this Act, in addition to the tax so payable, a sum of money not less than ten thousand rupees for the first offence and not less than fifteen thousand rupees for any second or subsequent offence during the financial year but not exceeding the double the amount of tax whichever is greater and
 (b) in other cases, a sum of money not less than two thousand rupees for the first offence and not less than five thousand rupees for any second or subsequent offence during the financial year;.
+
+## Provision 14
+
 14. Bar of certain proceeding.- (1) No suit, prosecution or other proceeding shall lie against any officer or servant of the State Government for any act done or purporting to be done under this Act, without the previous sanction of the State Government.
 (2) No officer or servant of the State Government shall be liable in respect of any such act in any civil or criminal proceeding, if the act was done in good faith in the course of the execution of duties or the discharge of functions imposed by or under this Act.
+
+## Provision 15
+
 15. Limitation for certain suits and prosecutions.- No suit shall be instituted against the State Government and no suit, prosecution or other proceeding shall be instituted against any officer or servant of the State Government in respect of any act done or purporting to be done under this Act, unless the suit, prosecution or other proceeding is instituted within six months from the date of the act complained of.
+
+## Provision 16
+
 16. Delegation of certain powers of the State Government.- (1) The State Government may, by notification delegate all or any of its powers under this Act except those conferred upon it by sub-section (3) of section 1, section 18 and this section, to any person or authority subordinate to the State Government, and may in like manner withdraw any powers so delegated.
 (2) The exercise of any powers delegated under sub-section (1) shall be subject to such restrictions, limitations and conditions, if any, as may be laid down by the State Government and shall also be subject to control and revision by it.
 17. x x x
+
+## Provision 18
+
 18. Power to make rules.- (1) The State Government may, subject to the condition of previous publication, make rules by notification, to carry out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for,—
 (a) x x x
@@ -333,6 +438,9 @@ Provided that such accounts, registers, ticket books or other documents shall no
 (3) In making a rule under sub-section (1) or sub-section (2), the State Government may provide that a breach thereof shall be punishable with fine which may extend to ten thousand rupees.
 (3A) A rule under this Act may be made with retrospective effect and when such rule is made, the reasons for making the rule shall be specified in a statement laid before both Houses of the State Legislature. Subject to any modification made under sub-section (4), every rule made under this Act shall have effect as if enacted in this Act.
 (4) All rules made under this section shall be laid as soon as may be after they are made before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more sessions and if before the expiry of the said period, either House of the State Legislature makes any modification in the rules or directs that any rule shall not have effect and if the modification or direction is agreed to by the other House, the rules shall thereafter have effect only in such modified form or be of no effect, as the case may be.
+
+## Provision 19
+
 19. Repeal and savings.- (1) The Bombay Entertainments Duty Act, 1923 (Bombay Act I of 1923), as in force in the Belgaum Area, the Mysore Amusements Tax Act, 1932 (Mysore Act VIII of 1932), as in force in the Mysore Area except Bellary District, the Madras Entertainments Tax Act, 1939 (Madras Act X of 1939), as in force in the Bellary District, the Madras Entertainments Tax Act, 1939 (Madras Act X of 1939), as in force in the Mangalore and Kollegal Area, the Hyderabad Entertainments Tax Act, 1355 Fasli (Hyderabad Act V of 1355 F), the Hyderabad Cinema Shows Tax Act, 1952 (Hyderabad Act XXVI of 1952) and section 114 of the Hyderabad District Municipalities Act, 1956 (Hyderabad Act XVIII of 1956), as in force in the Gulbarga Area, the Mysore Cinematograph Shows Tax Act, 1951 (Mysore Act XVI of 1951), as in force in the Mysore Area and the Coorg Entertainments Tax Act, 1953 (Coorg Act VII of 1953) as in force in the Coorg District and any other provision of law, rule or bye-law in force in any area of the State of Karnataka imposing a tax on entertainments or amusements whether called a tax on theatres or cinematograph shows or otherwise are hereby repealed:
 Provided that such repeal shall not affect,—
 (a) the previous operation of the said enactments, laws, rules or bye-laws or anything duly done or suffered thereunder; or
@@ -342,6 +450,9 @@ Provided that such repeal shall not affect,—
 (2) Notwithstanding anything contained in sub-section (1), for the purpose of giving effect to the proviso to sub-section (1), the State Government may, by notification make such provision as appears to it to be necessary or expedient,—
 (a) for making omissions from, additions to and adaptations and modifications of the rules, notifications and orders issued under the repealed enactments or laws;
 (b) for specifying the authority officer or person who shall be competent to exercise such functions exercisable under any of the repealed enactments or laws or any rules, notifications, or orders issued thereunder as may be mentioned in the said notification.
+
+## Provision 20
+
 20. Power to remove difficulties.- If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by notification, make such provisions as appear to it to be necessary or expedient for removing the difficulty. 1958: KAR. ACT 30 Entertainments Tax 815
 NOTIFICATIONS I Bangalore, dated 1st January, 1959. No. RD 95 ENX 58–4 In exercise of the powers conferred by sub-section (3) of Section 1 of the Mysore Entertainments Tax Act, 1958 (Mysore Act No. 30 of 1958), the Government of Mysore hereby specifies the all the provisions of the said Act (except Section 19) shall come into force from the First day of January, 1959, in all the area of the State other than the areas in which they have come into force under the said sub-section. By Order and in the name of the Governor of Mysore, (K. BALASUBRAMANYAM) Secretary to Government Revenue Department II Bangalore dated 27th April, 1966 No. FD 17 CEX 66. S.O. 4356.—In exercise of the powers conferred by sub-section (2) of Section 1 of the Mysore Entertainments Tax (Amendment) Act, 1966 (Mysore Act No. 14 of 1966) the Government of Mysore hereby appoints the 16th day of May, 1966, as the date on which the provisions of the said Act shall come into force. By Order and in the name of the Governor of Mysore, (N. J. GOREPEERZADE) Under Secretary to Government Finance Department III Bangalore, dated 30th November 1971 No. FD 72 CEX 71 S.O. 2001.—In exercise of the powers conferred by sub-section (2) of Section 1 of the Mysore Entertainments Tax (Amendment) Act, 1971 (President’s Act No. 14 of 1971), the Government of Mysore hereby appoints the first day of December, 1971, as the date on which the said Act shall come into force. By Order and in the name of the President of India, (N. S. BHARATH) Joint Secretary to Government, Finance Department. 816 Entertainments Tax 1958: KAR. ACT 30 IV Bangalore, dated 26th February, 1979 No. FD 170 CEX 77 In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Entertainments Tax (Amendment) Act 1977 (Karnataka Act No. 16 of 1977) and in super session of the Notification No. FD 170 CEX 77 dated 22nd February 1979, the Government of Karnataka hereby appoints the First day of April 1979 for the purpose of the said sub-section By Order and in the name of the Governor of Karnataka, (L. S. JAGIRDAR) Under Secretary to Government, Finance Department. (C.T.) V Bangalore, dated 1st April, 1985 No. FD 7 CEX 85 In exercise of the powers conferred by sub-section (2) of section 1 of the Karnataka Entertainments Tax (Second Amendment) Act, 1983 (Karnataka Act 3 of 1985), the Government of Karnataka hereby appoints the first day of April, 1985 as the date on which section 4 of the said Act shall come into force. By Order and in the name of the Governor of Karnataka, (M. R. REWANKAR) Under Secretary to Government, Finance Department (CT). (Published in Gazette Extraordinary, PART IV—2-C (ii) dated 1.4.1985, No.
 
@@ -351,6 +462,4 @@ NOTIFICATIONS I Bangalore, dated 1st January, 1959. No. RD 95 ENX 58–4 In exer
 89. ) 1958: KAR. ACT 30 Entertainments Tax 817 VII Bangalore, dated 7th February, 1986 No. FD 146 CEX 85 In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Entertainments Tax (Amendment) Act, 1985 (Karnataka Act 22 of 1985) the Government of Karnataka hereby specifies that the Karnataka Entertainments Tax (Amendment) Act, 1985 (Karnataka Act 22 of 1985) shall come into force on the Fifteen day of February 1986. By Order and in the name of the Governor of Karnataka, (M. R. REWANKAR) Under Secretary to Government, Finance Department (CT) (Published in Gazette Extraordinary, PART IV—2-C (ii), dated 10.2.1986, No. 90.) KARNATAKA ACT NO 53 OF 2013 (First Published in the Karnataka Gazette Extra-ordinary on the Thirty First day of July, 2013)
 THE KARNATAKA TAXATION LAWS (SECOND AMENDMENT) ACT, 2013 (Received the assent of the Governor on the Thirty First day of July, 2013)
 An Act further to amend certain taxation laws in force in the State of Karnataka. Whereas it is expedient further to amend certain taxation laws for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty Fourth year of the Republic of India, as follows.-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Taxation Laws (Second Amendment) Act, 2013.
-(2) It shall come into force with effect from the First day of August, 2013.
 

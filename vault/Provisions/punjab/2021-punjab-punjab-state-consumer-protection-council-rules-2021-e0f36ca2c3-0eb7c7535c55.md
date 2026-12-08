@@ -79,6 +79,9 @@ Provided that a meeting of the District Council may be convened with less than s
 
 9. Vacancy caused by resignation.–– (1) A vacancy caused by the Sections resignation of a member under rule 8 shall be filled from the same category of 6 and 8. members by the State Government.
 (2) The person appointed to fill the vacancy caused by the resignation of a member shall hold office only for the period of time that the original member would have been entitled to hold office, had the vacancy not occurred.
+
+## Provision 10
+
 10. Cessation of notifications etc.- All notifications, instructions etc. regulating the constitution of State Council and District Council and the procedures thereof shall cease to be in effect from the date of coming into force of these rules.
 RAHUL TEWARI, Secretary to Government of Punjab, Department of Food, Civil Supplies and Consumer Affairs.
 

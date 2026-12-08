@@ -16,10 +16,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title and commencement.—(1) This Act may be called the North-Eastern Council Act, 1971.
 (2) It shall come into force on such date, being a date not earlier than the day appointed under clause (b) of section 2 of the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), as the Central Government may, by notification in the Official Gazette, appoint.
 
-**Citation candidates**
-
-- [[Statutes/central/1971-the-north-eastern-areas-reorganisation-act-3212a39872-811124dc8e98]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—

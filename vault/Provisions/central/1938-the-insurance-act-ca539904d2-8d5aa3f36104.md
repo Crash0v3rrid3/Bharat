@@ -70,13 +70,6 @@ Explanation. — For the removal of doubts, it is hereby declared that “life i
 (16B) “re-insurance” means the insurance of part of one insurer’s risk by another insurer who accepts the risk for a mutually acceptable premium;
 (16C) “Securities Appellate Tribunal” means the Securities Appellate Tribunal established under section 15K of the Securities and Exchange Board of India Act, 1992 (15 of 1992);
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-- [[Provisions/central/2006-the-actuaries-act-fe60f9bcfa-919fe4c8ea87#Provision 2]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 2A
 
 2A. Interpretation of certain words and expressions. — Words and expressions used and not defined in this Act but defined in the Life Insurance Corporation Act, 1956 (31 of 1956), the General Insurance Business (Nationalisation) Act, 1972 (57 of 1972) and the Insurance Regulatory and Development Authority Act, 1999 shall have the meanings respectively assigned to them in those Acts.
@@ -87,10 +80,6 @@ Explanation. — For the removal of doubts, it is hereby declared that “life i
 (2) In making any appointment under this section, the Central Government shall have due regard to the following considerations, namely, whether the person to be appointed has had experience in industrial, commercial or insurance matters and whether such person has actuarial qualifications.
 PART II
 PROVISIONS APPLICABLE TO INSURERS
-
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 
 ## Provision 2C
 
@@ -105,19 +94,11 @@ Provided also an insurer, being an Indian Insurance Company, insurance co-operat
 (2) Every notification issued under sub-section (1) shall be laid before Parliament as soon as may be after it is issued.
 (3) Notwithstanding anything contained in sub-section (1), an insurance co-operative society may carry on any class of insurance business in India under this Act on or after the commencement of the Insurance (Amendment) Act, 2002 (42 of 2002).
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 2CA
 
 2CA. Power of Central Government to apply provisions of this Act to Special Economic Zones.—The Central Government may, by notification, direct that any of the provisions of this Act, —
 (a) shall not apply to insurer, being an Indian Insurance Company, insurance co-operative society or a body corporate referred to in clause (c) of sub-section (1) of section 2C, carrying on the business of insurance, in any Special Economic Zone as defined in clause (za) of section 2 of the Special Economic Zones Act, 2005 (28 of 2005); or
 (b) shall apply to any insurer, being an Indian Insurance Company, insurance co-operative society or a body corporate referred to in clause (c) of sub-section (1) of section 2C, carrying on the business of insurance, in any Special Economic Zone as defined in clause (za) of section 2 of the Special Economic Zones Act, 2005 (28 of 2005) only with such exceptions, modifications and adaptations as may be specified in the notification.
-
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
 
 ## Provision 2CB
 
@@ -197,10 +178,6 @@ Provided further that in determining the paid-up equity capital, any preliminary
 (2) No insurer, as defined in sub-clause (d) of clause (9) of section 2, shall be registered unless he has net owned funds of not less than rupees five thousand crore.
 (3) No insurer, being a foreign company engaged in re-insurance business through a branch established in an International Financial Services Centre referred to in sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005), shall be registered unless it has net owned funds of not less than rupees one thousand crore.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-
 ## Provision 6A
 
 6A. Requirements as to capital structure and voting rights and maintenance of registers of beneficial owners of shares. — (1) No public company limited by shares having its registered office in India, shall carry on life insurance business or general insurance business or health insurance business or re-insurance business, unless it satisfies the following conditions, namely: —
@@ -229,10 +206,6 @@ Explanation —For the purpose of this section, the holding of a person in the s
 (c) by a company, of which such person is a managing director, manager, *** or in which he has a controlling interest, or
 (d) by a firm in which such person is a partner, or
 (e) by such person jointly with others, such part of the total paid-up holding of the company or firm or of the total joint holding in those shares, as is proportionate to the contribution made by such person to the paid-up capital of the company, the paid-up capital of the firm or the joint holding, as the case may be.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 56]]
 
 ## Provision 6AA
 
@@ -284,17 +257,9 @@ Provided also that the Authority may call for a statement similarly certified of
 (2) Every insurer shall keep separate accounts relating to funds of shareholders and policyholders.
 (3) Unless the insurer is a company as defined in clause (20) of section 2 of the Companies Act, 2013 (18 of 2013), the accounts and statements referred to in sub-section (1) shall be signed by the insurer, or in the case of a company by the chairman, if any, and two directors and the principal officer of the company, or in case of an insurance cooperative society by the person in charge of the society and shall be accompanied by a statement containing the names, descriptions and occupations of, and the directorships held by, the persons in charge of the management of the business during the period to which such accounts and statements refer and by a report on the affairs of the business during that period.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 12
 
 12. Audit.—The balance sheet, profit and loss account, revenue account and profit and loss appropriation account of every insurer, in respect of all insurance business transacted by him, shall, unless they are subject to audit under the Companies Act, 2013 (18 of 2013), be audited annually by an auditor, and the auditor shall in the audit of all such accounts have the powers of, exercise the functions vested in, and discharge the duties and be subject to the liabilities and penalties imposed on, auditors of companies by section 147 of the Companies Act, 2013 (18 of 2013).
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 147]]
 
 ## Provision 13
 
@@ -461,10 +426,6 @@ Provided further that nothing in this section shall prohibit a company from gran
 (4) Where any event occurs giving rise to circumstances, the existence of which at the time of grant of any subsisting loan or advance would have made such grant a contravention of this section, such loan or advance shall, notwithstanding anything in any contract to the contrary, be repaid within three months from the occurrence of such event.
 (5) In case of default in complying with the provisions of sub-section (4), the director, manager, auditor, actuary, officer or insurance agent concerned shall, without prejudice to any other penalty which he may incur, cease to hold office under, or to act for, the insurer granting the loan on the expiry of three months.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 185]]
-
 ## Provision 30
 
 30. Liability of directors, etc., for loss due to contravention of section 27, 27A, 27B, 27C, 27D or section 29.—If by reason of a contravention of any of the provisions of section 27, 27A, 27B, 27C, 27D or section 29, any loss is sustained by the insurer or by the policyholders, every director, manager or officer who is knowingly a party to such contravention shall, without prejudice to any other penalty to which he may be liable under this Act, be jointly and severally liable to make good the amount of such loss.
@@ -536,10 +497,6 @@ Explanation.— For the purposes of this section, the expression “insurer” s
 (8) Any insurer or intermediary or insurance intermediary aggrieved by any order made under this section may prefer an appeal to the Securities Appellate Tribunal.
 (9) All expenses of, and incidental to, any investigation made under this section shall be defrayed by the insurer or intermediary or insurance intermediary, as the case may be, shall have priority over the debts due from the insurer and shall be recoverable as an arrear of land revenue.
 APPOINTMENT OF STAFF
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 210]]
 
 ## Provision 33A
 
@@ -748,6 +705,10 @@ Provided also that the nomination, which has been automatically cancelled conseq
 (12) The provisions of this section shall not apply to any policy of life insurance to which section 6 of the Married Women’s Property Act, 1874 (3 of 1874), applies or has at any time applied:
 Provided that where a nomination made whether before or after the commencement of the Insurance Laws (Amendment) Act, 2015 (5 of 2015), in favour of the wife of the person who has insured his life or of his wife and children or any of them is expressed, whether or not on the face of the policy, as being made under this section, the said section 6 shall be deemed not to apply or not to have applied to the policy.
 COMMISSION AND REBATES AND LICENSING OF AGENTS
+
+**Citation candidates**
+
+- [[Additional Documents/legislation/central/7e5321676299233d-cbcf716f2beb]]
 
 ## Provision 40
 
@@ -1039,10 +1000,6 @@ Explanation. —For the purpose of sections 53 to 61A, “Tribunal” means the 
 (iii) that it appears from any returns or statements furnished under the provisions of this Act or from the results of any investigation made thereunder that the company is, or is deemed to be insolvent, or
 (iv) that the continuance of the company is prejudicial to the interest of the policy-holders or to the public interest generally.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 408]]
-
 ## Provision 53A
 
 53A. Unpaid-up share capital.—Notwithstanding anything contained in any other law, in ascertaining for any purpose of this Act the solvency or otherwise of an insurer no account shall be taken of any assets of the insurer consisting of unpaid up share capital.
@@ -1056,10 +1013,6 @@ Explanation. —For the purpose of sections 53 to 61A, “Tribunal” means the 
 55. Valuation of liabilities.— (1) In the winding up of an insurance company or in the insolvency of any other insurer the value of the assets and the liabilities of the insurer shall be ascertained in such manner and upon such basis as the liquidator or receiver in insolvency thinks fit, subject, so far as applicable, to the rule contained in the Seventh Schedule and to any directions which may be given by the Tribunal.
 (2) For the purposes of any reduction by the Tribunal of the amount of the contracts of any insurance company the value of the assets and liabilities of the company and all claims in respect of policies issued by it shall be ascertained in such manner and upon such basis as the Tribunal thinks proper having regard to the aforesaid.
 (3) The rule in the Seventh Schedule shall be of the same force and may be repealed, altered or amended as if it were a rule made in pursuance of section 643 of the Companies Act, 2013 (18 of 2013), and rules may be made under that section for the purpose of carrying into effect the provisions of this Act with respect to the winding up of insurance companies.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 56
 
@@ -1084,10 +1037,6 @@ Provided that—
 (2) Any scheme prepared under this section shall provide for the allocation and distribution of the assets and liabilities of the company between any classes of business affected (including the allocation of any surplus assets which may arise on the proposed winding up), for any future rights of every class of policy-holders in respect of their policies and for the manner of winding up any of the affairs of the company which are proposed to be wound up and may contain provisions for altering the memorandum of the company with respect to its objects and such further provisions as may be expedient for giving effect to the scheme.
 (3) The provisions of this Act relating to the valuation of liabilities of insurers in liquidation and insolvency and to the application of surplus assets of the life insurance fund in liquidation or insolvency shall apply to the winding up of any part of the affairs of a company in accordance with the scheme under this section in like manner as they apply in the winding up of an insurance company, and any scheme under this section may apply with the necessary modifications any of the provisions of the Companies Act, 2013 (18 of 2013) relating to the winding up of companies.
 (4) An order of the Tribunal confirming a scheme under this section whereby the memorandum of a company is altered with respect to its objects shall as respects the alteration have effect as if it were an order confirmed under section 4 of the Companies Act, 2013 (18 of 2013), and the provisions of sections 7 and 17 of that Act shall apply accordingly. * * * * *
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 59
 
@@ -1534,10 +1483,6 @@ Explanation. — For the purposes of this section a person shall be deemed to be
 (a) the manner in which enquiries and proceedings may be held under this section;
 (b) any other matter for which provision has to be made for enabling the High Court to effectively exercise its jurisdiction under this section.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 237]]
-
 ## Provision 106A
 
 106A. Notice to and hearing of Authority.—(1) When application is made to the court for the making of any order to which this section applies, the court shall, unless the Authority has himself made the application or has been made a party thereto, send a copy of the application together with intimation of the date fixed for the hearing thereof to the Authority, and shall give him an opportunity of being heard.
@@ -1575,10 +1520,6 @@ Provided that the Securities Appellate Tribunal may entertain an appeal after th
 (6) The procedure for filing and disposing of an appeal shall be such as may be prescribed.
 (7) The provision contained in section 15U, section 15V, section 15W, section 15Y and section 15Z of the Securities and Exchange Board of India Act, 1992 (15 of 1992) shall apply to the appeals arising out of the provisions of this Act, as they apply to the appeals under the Securities and Exchange Board of India Act, 1992 (15 of 1992).
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15Z]]
-
 ## Provision 110A
 
 110A. Delegation of powers and duties of Chairperson of the Authority. — The Chairperson of the Authority may by general or special order delegate any of his powers or duties under this Act to any person subordinate to him. The exercise or discharge of any of the powers or duties so delegated shall be subject to such restrictions, limitations and conditions, if any, as the Chairperson of the Authority may impose, and shall be subject to his control and revision.
@@ -1603,10 +1544,6 @@ Provided that the Securities Appellate Tribunal may entertain an appeal after th
 ## Provision 110F
 
 110F. Provisions applicable to State Governments, etc.—The provisions of sections 3, 3A, 27B, 28B, 33, 34 clause (a) of sections 34E, 34F, 40C, 44A, 64U to 64UM (both inclusive), 64V, 64VA, 64VB, 64VC, and 101A, 101C, 110D, 110G and 110H shall notwithstanding any exemption granted under section 118, also apply, so far as may be, to and in relation to the general insurance business carried on by a State Government or a Government company as defined in section 617 of the Companies Act, 2013 (18 of 2013).
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 110G
 
@@ -1744,20 +1681,11 @@ Provided that nothing in this section shall require the publication of the state
 (iii) any mutual or provident insurance society composed wholly of Government servants or of railway servants which has been exempted from any or all of the provisions of the Provident Insurance Societies Act, 1912 (5 of 1912). or
 (iv) any fund in existence in the Union territory of Goa, Daman and Diu on the 20th December, 1961 and maintained by or on behalf of Government servants or Government pensioners or on behalf of employees of any autonomous body and intended for the mutual benefit of contributors to the fund or for any other purpose.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 118A
 
 118A. Powers of Authority not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Authority under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 119
 

@@ -11,6 +11,11 @@ Original: [[Statutes/central/2016-the-investor-education-and-protection-fund-aut
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) These rules may be called the Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, holding of meetings and provision for offices and officers) Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions.- (1) In these rules, unless the context otherwise requires,—
@@ -23,19 +28,26 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) “Member” means members of the Authority appointed under sub-section (6) of section 125 of the Act; and
 (h) “Section” means the section of the Act.
 (2) Words and expressions used in these rules and not defined herein but defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said rules.
+
+## Provision 3
+
 3. Establishment of the Authority.- The Authority shall be established on such date as may be notified by the Central Government.
+
+## Provision 4
+
 4. Composition of the Authority.- (1) The Authority shall consist of the following, namely:-
 (a) Chairperson
 (b) six members
 (c) Chief Executive Officer
 (2) The Chief Executive Officer shall be the convenor of the Authority.
+
+## Provision 5
+
 5. Chairperson of the Authority.- The Secretary, Ministry of Corporate Affairs shall be the ex-officio Chairperson of the Authority.
+
+## Provision 6
+
 6. Chief Executive Officer of the Authority.- The Central Government shall appoint a person to be the Chief Executive Officer of the Authority.
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 2]]
 
 ## Provision 7
 
@@ -43,6 +55,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) a person not below the rank of Executive Director to be nominated by the Reserve Bank of India as ex-officio member;
 (ii) a person not below the rank of Executive Director to be nominated by the Securities and Exchange Board of India as ex-officio member;
 (iii) four persons having special knowledge and experience of not less than fifteen years, in finance, management, accountancy or law with one person from each discipline and such person shall have special knowledge, or professional experience, which shall in the opinion of the Central Government shall be useful to the Authority.
+
+## Provision 8
+
 8. The term of office of members of the Authority.- (1) The members of the Authority appointed under clause (iii) of rule 7 shall hold office for a period of three years and shall be eligible for reappointment;
 Provided that no member shall hold office for more than three terms.
 Provided further that a member shall be eligible for reappointment after expiration of cooling off period of three years after his term.
@@ -54,7 +69,13 @@ Provided further that a member shall be eligible for reappointment after expirat
 (c) has been convicted of an offence which, in the opinion of the Central Government, involves a moral turpitude;
 (d) has, in the opinion of the Central Government, so abused his position as to render his continuation in office detrimental to the public interest.
 Provided that no member shall be removed under this sub-rule unless he has been given a reasonable opportunity of being heard in the matter.
+
+## Provision 9
+
 9. The number of officers and employees of the Authority.- The Authority shall have such number of officers and other employees for rendering secretarial assistance and for its day to day functions as are set out in Schedule I to these rules.
+
+## Provision 10
+
 10. Functions of the Authority.- (1) Subject to the provision of the Act, the Authority shall have the duty to administer the Fund for Investor Education and Protection.
 (2) The general management of the affairs of the Authority shall vest in the Chief Executive Officer, who may exercise powers, which may be authorised by the Authority.
 (3) The Chief Executive Officer shall function under superintendence and direction of the Chairperson.
@@ -64,6 +85,9 @@ Provided that no member shall be removed under this sub-rule unless he has been 
 (c) The Committee may invite experts with special knowledge and expertise, as and when required to assist it on any specific issue;
 (b) The Authority may outsource, if required, work related to Funds and Shares Management.
 (c) The broad functional divisions of the Authority shall be as per Schedule II to these rules.
+
+## Provision 11
+
 11. Meetings.- (1) The Authority and its Committees shall meet at such times and places as it may consider necessary.
 (2) The Authority and its Committees shall determine its own procedure for holding of meetings.
 (3) If the Authority or its Committees has to hold a meeting elsewhere than in New Delhi, the approval of the Chairperson of the Authority shall be obtained indicating the reasons thereof.
@@ -75,11 +99,20 @@ Provided that not more than one hundred and twenty days shall intervene between 
 (8) More than fifty percent appointed Members of the Authority shall constitute the quorum for the transaction of business at a meeting of the Authority.
 (9) Two members of a Committee shall constitute the quorum for the transaction of business at a meeting of the Committee.
 (10) For journeys performed by a non-official member of the Authority or Committee or a special invitee in connection with the work of the Authority or Committee, the actual expenditure for attending the meeting shall be reimbursed, subject to maximum of such expenditure limit applicable to a Senior Administrative Grade officer of Government of India.
+
+## Provision 12
+
 12. Member not to participate in meetings in certain cases.- A member, who has any pecuniary interest, direct or indirect in any matter that is brought up for consideration at a meeting of the Authority and its Committees, shall, as soon as possible after relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting and such disclosure shall be recorded in the proceedings of the Authority and its Committees, and the member shall not take any part in any deliberation or decision of the Authority and its Committees with respect to that matter.
+
+## Provision 13
+
 13. Vacancies, etc., not to invalidate proceedings of Authority.- No act or proceeding of the Authority and its Committees shall be invalid merely by reason of-
 (a) any vacancy in, or any defect in the constitution of the Authority and its Committees;
 (b) any defect in the appointment of a person acting as a member of the Authority and its Committees;
 (c) any laches in the procedure of the Authority and its Committees not affecting the merits of the case.
+
+## Provision 14
+
 14. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against the Central Government or Authority or any officer of the Central Government or any member, officer or other employee of the Authority for anything, which is in good faith done or intended to be done under these rules. Schedule I S. No. Designation Pay Scale Number of posts
 1. General Manager PB-4 + GP Rs. 8700 01
 2. Assistant General Manager PB-3 + GP Rs. 5400 01

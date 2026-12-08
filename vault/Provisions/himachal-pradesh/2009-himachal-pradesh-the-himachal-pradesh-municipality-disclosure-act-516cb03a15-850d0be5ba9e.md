@@ -11,6 +11,11 @@ Original: [[Statutes/himachal-pradesh/2009-himachal-pradesh-the-himachal-pradesh
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and extent.- (1) This Act may be called the Himachal Pradesh Municipality Disclosure Act, 2009.
+(2) It extends to all the municipalities in the State of Himachal Pradesh.
+
 ## Provision 2
 
 2. Definitions.- In this Act, unless the context otherwise requires,—
@@ -19,13 +24,26 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) “prescribed” means prescribed by rules made under this Act; and
 THE HIMACHAL PRADESH MUNICIPALITY DISCLOSURE ACT,
 (d) “Schedule” means Schedule appended to this Act.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/state-himachal-pradesh/34b257f8be5c6764-332a18395157#Provision 2]]
+
+## Provision 3
+
 3. Obligation of the municipality.- (1) Every municipality shall maintain and publish its records duly catalogued and indexed in such manner and in such form as may be prescribed.
 (2) It shall be the duty of every municipality to disclose the required information as specified in the Schedule after the end of each quarter.
+
+## Provision 4
+
 4. Manner of disclosure of information.- The required information shall be disclosed in such manner as may be prescribed which may include,-
 (i) regional news paper in Hindi and English which has wide circulation in the area;
 (ii) internet;
 (iii) notice boards of the municipality; and
 (iv) any other mode as may be prescribed.
+
+## Provision 5
+
 5. Power to make rules.- (1) The State Government may, by notification, make rules to carry out the purposes of this Act.
 (2) Every rule made under this Act shall be laid, as soon as may be after it is made, before the State Legislative Assembly.
 SCHEDULE See section 3 (2) PART-A

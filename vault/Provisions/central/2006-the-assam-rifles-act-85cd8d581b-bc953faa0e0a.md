@@ -78,10 +78,6 @@ Provided further that, in case of such person, for the purposes of his duties an
 CHAPTER II
 CONSTITUTION OF THE FORCE AND CONDITIONS OF SERVICE OF THE MEMBERS OF THE FORCE
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-army-act-0f928169cf-9e1c72453312#Provision 3]]
-
 ## Provision 4
 
 4. Constitution of Force.—(1) There shall be an armed force of the Union called the Assam Rifles for ensuring the security of the borders of India, to carry out counter insurgency operations in the specified areas and to act in aid of civil authorities for the maintenance of law and order and the matters connected therewith.
@@ -1041,10 +1037,6 @@ MISCELLANEOUS
 (2) In any suit or proceeding against any member of the Force for any act done by him in pursuance of a warrant or order of a competent authority, it shall be lawful for him to plead, that such act was done by him under the authority of such warrant or order.
 (3) Any such plea may be proved by the production of the warrant or order directing the act, and if it is so proved the members of the Force shall thereupon be discharged from liability in respect of the act so done by him, notwithstanding any defect in jurisdiction of the authority which issued such warrant or order.
 (4) Notwithstanding anything contained in any other law for the time being in force, any legal proceeding (whether civil or criminal) which may lawfully be brought against any member of the Force for anything done or intended to be done under the powers conferred by, or in pursuance of, any provision of this Act or the rules, shall be commenced within three months after the act complained of was committed and not otherwise, and notice in writing of such proceedings and of the cause thereof shall be given to the defendant or his superior officer at least one month before the commencement of such proceedings.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 125]]
 
 ## Provision 164
 

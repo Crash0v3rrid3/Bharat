@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “Smoking” means smoking of tobacco in any form, whether in the form of cigarettes, cigars, beedis or otherwise or with the aid of pipe, wrapper or any other instrument. 6 PROHIBITION OF SMOKING AND NON-SMOKERS’ HEALTH
 PROTECTION IN PUBLIC SERVICE VEHICLES ACT,
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-
 ## Provision 3
 
 3. Power of Government to authorise officers to act under this Act. ––

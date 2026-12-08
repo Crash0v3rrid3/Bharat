@@ -76,10 +76,6 @@ PAYMENT OF AMOUNTS
 (3) The amounts determined in accordance with the provisions of sub-sections (1) and (2) shall be given to the Company in addition to the amount specified in section 8.
 CHAPTER IV MANAGEMENT, ETC., OF THE UNDERTAKINGS OF THE COMPANY
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 18AA]]
-
 ## Provision 10
 
 10. Management, etc., of the undertakings of the Company.—(1) The general superintendence, direction, control and management of the affairs and business of the undertakings owned by the Company, the right, title and interest in relation to which have vested in the Central Government under section 3, shall,—

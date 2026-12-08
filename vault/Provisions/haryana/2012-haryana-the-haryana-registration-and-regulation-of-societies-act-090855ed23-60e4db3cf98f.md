@@ -61,10 +61,6 @@ OFFICERS OF THE SOCIETY
 CHAPTER III
 AIMS AND OBJECTS OF SOCIETY
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 6
 
 6. Aims and objects.—Any seven or more persons associated for any of the purposes mentioned hereunder, may, by subscribing their names to a Memorandum and filing the same with the District Registrar, form themselves into a Society. The aims and objects, for which a Society may be formed are,-
@@ -192,10 +188,6 @@ Provided that in case of a Society registered for the purposes pursuant to the H
 Provided that there shall not be any bar for a partner as defined in section 4 of the Indian Partnership Act, 1932 (Central Act 9 of 1932) or a member or share holder of a body corporate to become a member in his individual capacity.
 CHAPTER VI
 MEMORANDUM AND BYE-LAWS OF SOCIETY
-
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 4]]
 
 ## Provision 24
 

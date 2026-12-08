@@ -52,12 +52,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF TRIBUNAL AND BENCHES THEREOF
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-air-force-act-9b80bd314c-a43ae0f3ac28#Provision 18]]
-- [[Provisions/central/1950-the-army-act-0f928169cf-9e1c72453312#Provision 18]]
-- [[Provisions/central/1957-the-navy-act-501434f8aa-81b9078714db#Provision 15]]
-
 ## Provision 4
 
 4. Establishment of Armed Forces Tribunal.—The Central Government shall, by notification, establish a Tribunal to be known as the Armed Forces Tribunal to exercise the jurisdiction, powers and authority conferred on it by or under this Act.
@@ -107,6 +101,10 @@ Provided that the Chairperson or a Member shall, unless he is permitted by the P
 
 9A. Qualifications, terms and conditions of service of Chairperson and Member.— Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and terms and conditions of service of the Chairperson and other Members of the Appellate Tribunal appointed after the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of section 184 of that Act:
 Provided that the Chairperson and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 10
 

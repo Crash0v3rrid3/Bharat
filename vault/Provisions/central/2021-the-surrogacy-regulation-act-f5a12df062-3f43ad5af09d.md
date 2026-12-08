@@ -57,10 +57,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 REGULATION OF SURROGACY CLINICS
 
-**Citation candidates**
-
-- [[Provisions/central/1994-the-pre-conception-and-pre-natal-diagnostic-techniques-prohibition-of-bede58416b-a57b21151ce7#Provision 2]]
-
 ## Provision 3
 
 3. Prohibition and regulation of surrogacy clinics.—On and from the date of commencement of this Act, —

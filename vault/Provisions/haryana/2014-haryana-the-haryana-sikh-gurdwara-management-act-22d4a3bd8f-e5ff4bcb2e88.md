@@ -328,10 +328,6 @@ MISCELLANEOUS
 50. Salary etc. of the Commissioner Gurdwara Elections including Salary. Special Commissioner Gurdwara Elections, Joint Commissioner Gurdwara Elections or Deputy Commissioner Gurdwara Elections including the Chairman and members of the Judicial Commission and the allied staff shall be charged from the Haryana Government Treasury:
 Provided that all expenditure for conducting elections of the Haryana Sikh Gurdwara Management Committee, Executive Board or all incidental charges concerned with the elections by the Commission shall be defrayed out of the Haryana Government Treasury.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 51
 
 51. Protection of action taken.—No suit, prosecution or other legal proceedings shall lie against the members of the Committee or the Executive Board or members of any sub-committee, the Commissioner Gurdwara Elections or any other office bearers or employee of the Commission or any other employee including the employees of the Commission for anything which is done in good faith or intended to be done under this Act or any rules or regulations made thereunder.

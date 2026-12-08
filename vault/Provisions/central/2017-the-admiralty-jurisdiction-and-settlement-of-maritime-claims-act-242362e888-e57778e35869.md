@@ -44,10 +44,6 @@ ADMIRALTY JURISDICTION AND MARITIME CLAIMS
 3. Admiralty jurisdiction.—Subject to the provisions of sections 4 and 5, the jurisdiction in respect of all maritime claims under this Act shall vest in the respective High Courts and be exercisable over the waters up to and including the territorial waters of their respective jurisdictions in accordance with the provisions contained in this Act:
 Provided that the Central Government may, by notification, extend the jurisdiction of the High Court up to the limit as defined in section 2 of the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976).
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 2]]
-
 ## Provision 4
 
 4. Maritime claim.—(1) The High Court may exercise jurisdiction to hear and determine any question on a maritime claim, against any vessel, arising out of any—
@@ -109,10 +105,6 @@ Provided that an action may be entertained in a case, where there are more defen
 (4) A reference to the plaintiff and the defendant for the purpose of sub-section (3) shall be construed as reference to the plaintiff in the counter-claim and the defendant in the counter-claim respectively.
 (5) The provisions of sub-sections (2) and (3) shall not apply to any action or counter-claim if the defendant submits or agrees to submit to the jurisdiction of the High Court.
 (6) Subject to the provisions of sub-section (2), the High Court shall have jurisdiction to entertain an action in personam to enforce a claim to which this section applies whenever any of the conditions specified, in clauses (a) and (b) of sub-section (1) is satisfied and any law for the time being in force relating to the service of process outside the jurisdiction shall apply.
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
 
 ## Provision 8
 

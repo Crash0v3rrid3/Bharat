@@ -11,6 +11,14 @@ Original: [[Statutes/central/2009-cci-meeting-for-transaction-of-business-regula
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 5
+
+5. 3jzn fit 3044ftffl M m. -31TP1 -t(cid:9) - T (cid:9) Th (cid:9) IffT &fkTT *, T PTI (cid:9) Tf (cid:9) * I .(cid:9).(cid:9), (cid:9)
+THE COMPETITION COMMISSION OF INDIA
+NOTIFICATION 1'Tc'w Delhi, the 21st May, 2009 The Competition Commission of India (Meeting for Transaction of Business) Regulations, 2009 (No. 3 of 2009) No. R-40007/6/Reg-Meeting/Noti.104-CCI.— In exercise of the powers conferred by section 64 I(cid:9) read thsubctin ( ) of sf (cid:9) 2of tfIe Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations, namely: -.(cid:9) Short title and commencement. -
+(1) These regulations may be called the Competition Commission of India (Meeting for Transaction of Business) Regulations, 2009.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions. – ( ) In these regulations, unless the context otherwise requires, -
@@ -56,6 +64,12 @@ Provided that an item not included in the agenda of an ordinary meeting may be t
 (e) the Chairperson may, without prior notice, convene a special meeting at any time to consider any item, which in his opinion requires urgent consideration;
 (f)(cid:9) any matter to be considered in a special meeting, other than those requiring statutory approval of the Commission, may, with prior approval of the Chairperson, be decided on file by circulation.
 (7) Without prejudice to sub-regulation (1), the Commission shall have at least one meeting every month for the promotion of competition advocacy, public awareness and imparting training about competition issues in compliance to sub-section (3) of section 49 of the Act.
+
+## Provision 4
+
 4. (cid:9) Power to regulate procedure In certain circumstances. -In a situation not provided for in these regulations, the Commission may, for reasons to be recorded in writing, determine the procedure in a particular case. S.(cid:9) Effect of any irregularity of procedure. -No act or proceedings of the Commission shall be invalid merely by reason of any irregularity in the procedure of the Commission not affecting the merits of the case.
+
+## Provision 6
+
 6. (cid:9) Removal of difficulty. -In the matter of implementation of these regulations, if any doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon shall be final. S. L. BUNKER, Secy. ADVT 111/4/1 g7M/o9-Exty.
 

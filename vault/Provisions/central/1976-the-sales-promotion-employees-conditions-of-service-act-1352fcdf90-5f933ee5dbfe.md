@@ -82,10 +82,6 @@ Explanation.—For the purposes of this clause, the wages per mensem of a person
 (3) Every Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860)
 (4) Any person required to produce any register or other document or to give information by an Inspector under sub-section (2) shall be legally bound to do so.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 9
 
 9. Penalty.—If any employer contravenes the provisions of section 4 or section 5 or section 7 or any rules made under this Act, he shall be punishable with fine which may extend to one thousand rupees.

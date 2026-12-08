@@ -11,6 +11,11 @@ Original: [[Statutes/central/2020-the-aadhaar-authentication-for-good-governance
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) These rules may be called the Aadhaar Authentication for Good Governance (Social Welfare, Innovation, Knowledge) Rules, 2020.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions. - In these rules, unless the context otherwise requires,—

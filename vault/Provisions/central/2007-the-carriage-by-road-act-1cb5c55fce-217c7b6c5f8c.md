@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (j) “registering authority” means a State Transport Authority or a Regional Transport Authority constituted under section 68 of the Motor Vehicles Act, 1988 (59 of 1988);
 (k) “registration” means the registration granted or renewed under sub-section (5) of section 4.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 68]]
-
 ## Provision 3
 
 3. Persons not to engage in business of common carrier without registration.—(1) No person shall engage in the business of a common carrier, after the commencement of this Act, unless he has been granted a certificate of registration.
@@ -82,19 +78,11 @@ Provided further that in case the registering authority has not either granted o
 (7) The holder of a certificate of registration may, at any time, surrender the certificate to the registering authority which granted the registration and on such surrender the registering authority shall, after obtaining declaration from the holder of the certificate of registration that no liability is outstanding against him and that he shall discharge such liability, if held liable, revoke the certificate of registration:
 Provided that if the surrender is in respect of a branch office, the endorsement in respect of the branch office shall be deleted from the certificate of registration and such deletion shall be notified by the registering authority having jurisdiction over the main office to such other authorities as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 194]]
-
 ## Provision 6
 
 6. Appeal.—(1) Any person aggrieved by an order of the registering authority refusing to grant or renew a certificate of registration or suspending or revoking a registration under this Act, may, within sixty days from the date of such order, appeal to the State Transport Appellate Tribunal constituted under sub-section (2) of section 89 of the Motor Vehicles Act, 1988 (59 of 1988).
 (2) An appeal under sub-section (1) shall be preferred in duplicate in the form of a memorandum setting forth the grounds of objection to the order of the registering authority and shall be accompanied by such fee as may be prescribed.
 (3) Without prejudice to the provisions of sub-sections (1) and (2), the provisions of sub-sections (1) and (2) of section 89 of the Motor Vehicles Act, 1988 (59 of 1988), as in force immediately before the commencement of this Act, with regard to appeal, shall, as far as may, apply to every appeal as if the provisions aforesaid were enacted by this Act subject to the modification that any reference therein to the “permit” shall be construed as a reference to the “registration”.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 89]]
 
 ## Provision 7
 
@@ -214,8 +202,4 @@ Provided that no such order shall be made under this section after the expiry of
 22. Repeal and saving.—(1) The Carriers Act, 1865(3 of 1865) is hereby repealed.
 (2) Notwithstanding the repeal of the Carriers Act, 1865 (3 of 1865) anything done or any action taken under the said Act shall, in so far as such thing or action is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the provisions of this Act and shall continue in force accordingly until superseded by anything done or any action taken under this Act.
 (3) The mention of particular matters in this section shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeals.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

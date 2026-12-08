@@ -789,6 +789,10 @@ Provided that before taking action suo motu he shall direct the village panchaya
 (5) The provision as aforesaid made under sub-section (1) or sub-section (2) shall not be deemed to be a permanent structure for the purpose of clause (b) of sub-section (1) of section 13 of the Bombay Rents, Hotel and Lodging House Rates Control Act, 1947.
 Explanation.— For the purposes of this section, “water closet” means a closet used as a privy in which discharge are pushed in or carried off by water and includes an acqua privy, gas plant, latrine attached with gas plant, a closet of type known as P. R. A. I. (Planning Research Action Institute) type, septic tank type, band flush type, bore hole type, clap trap type or any other type which the State Government may, by notification in the Official Gazette, specify. (C) Property and Funds
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/6349030bef4b43f1-47e2bcea25a3]]
+
 ## Provision 108
 
 108. Goverment may vest certain lands in panchayat.—(1) For the purpose of this Act, the State Government may subject to such conditions and restrictions as it may think fit to impose, vest in a panchayat open sites, waste, vacant or grazing lands or public roads, streets, bridges, ditches, dikes and fences, wells, river-beds, tanks, streams, lakes, nallas, canals, water courses, trees or any other property in the village vesting in the Government.
@@ -1283,6 +1287,10 @@ Provided that out of the net proceeds of the cess referred to in clause (g) of s
 (b) Notwithstanding anything contained in sub-section (2), the power to draw and disburse money out of the fund referred to in clause (h) of the said sub-section shall, in so far as such drawing and disbursment of money is in respect of any matter specified in Part II of Schedule III or, dealt with under the Bombay Primary Education Act, 1947, be deemed to be delegated to and be exercised by the Administrative Officer appointed for the District Panchayat under section 21 of the Bombay Primary Education Act, 1947.
 (4) Subject to the other provisions of this Act, the District Development Officer shall be under the general control of the district panchayat. (E) Budget Estimates
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/3522880d9c3c3990-6bf736a141a1]]
+
 ## Provision 163
 
 163. Budget Estimates of District Panchayat and Re-appropriation of fund.—(1) Every district panchayat shall have prepared annually on or before the 15 February of the current year or such date not later than the month of February of the current year as may be approved by the competent authority, in such form and manner as may be prescribed in this behalf, a budget estimate of its income and expenditure for the next year:
@@ -1649,10 +1657,6 @@ Provided further that—
 (ii) Total amount of gross collection of tax levied under section 3 of the Gujarat State Tax on Professions, Trades, Callings and Employments Act, 1976 read with clause (ix-a) of sub-section (1) of section 200, in any financial year in any area within the jurisdiction of a village panchayat shall not form part of the taluka fund, but shall be assigned to the concerned village panchayat.
 (c) If any panchayat makes any default in the payment of any sum due in respect of a tax or fee within the time sepcified under clause (a), the provisions of section 211 shall mutatis mutand is apply to such default and the taluka panchayat shall exercise the same powers as are exercisable by a disrict panchayat under that section.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1976-gujarat-the-gujarat-state-tax-on-professions-trades-callings-and-emplo-add93aaf60-66f087d589d4#Provision 3]]
-
 ## Provision 207
 
 207. Increase of stamp duty for a taluka Bom. LX of panchayat. 1958.—(1) A taluka panchayat may, by resolution passed at its meeting, apply to the State Government for increasing the rate of stamp duty leviable under the Bombay Stamp Act, 1958 on instruments of sale, mortgage, lease or any other kind of transfer of immovable property situated within the limits of the taluka, to such extent as not exceed 15 per cent, of the rate of duty so leviable and specified in the resolution.
@@ -1664,6 +1668,10 @@ Provided further that—
 (5) The State Government shall, every year after due appropriation made by law in this behalf, pay to the taluka panchayat from the Consolidated Fund of the State, a grant-in-aid approximately equal to the extra duty realised under sub-section
 (1) in respect of properties situated within the jurisdiction of the taluka panchayat.
 PART IV Taxation by District Panchayat
+
+**Citation candidates**
+
+- [[Additional Documents/act/maharashtra/dcb25acb0900288e-eff346f765c8]]
 
 ## Provision 208
 
@@ -1683,16 +1691,16 @@ Provided further that—
 (4) The increase in stamp duty in respect of any class of instruments under this section shall be in addition to any increase made therein in respect of the same class of instruments for a taluka panchayat under section 207.
 (5) The State Government shall, every year after the due appropriation made by law in this behalf, pay to the district panchayat from the Consolidated Fund of the State, a grant-in-aid approximately equal to the extra duty realised under sub-section (1) in respect of properties situated within the jurisdiction of the district panchayat.
 
+**Citation candidates**
+
+- [[Additional Documents/act/maharashtra/dcb25acb0900288e-eff346f765c8]]
+
 ## Provision 210
 
 210. Tax on professions, etc. levied by district panchayat to be collected by village panchayat.—Wherein exercise of the powers given by this Act, a district panchayat imposes any tax or fee then notwithstanding anything in this Act or any other law for the time being in force, in any area within the jurisdiction of a village panchayat-
 (a) such tax or fee shall be collected by the village panchayat concerned from those persons who are liable to pay the tax or fee under the rules made by a district panchayat and who reside, or carry on any trade or exercise any profession or follow a calling, within such area, in accordance with the provisions of section 215, as if it were a tax or fee imposed by the village panchayat under the provisions of this Act, and shall be paid to the district panchayat at such time and in such manner as the district panchayat may specify;
 (b) (i) such percentage not exceeding fifty per cent. of the gross collection of such tax or fee (other then tax levied under section 3 of the Gujarat state Tax on professions, Trades, callings and Employements Act, 1976, read with clause (ix-a) of sub-section (1) of section 200) in any financial year, as the State Government may by general or special order determine shall not form part of the district fund, but shall be assigned to the village panchayat, in such manner as the district panchayat may determine.
 (ii) total amount of gross collection of tax levied under section 3 of the Gujarat State Tax on Professions, Trades, Callings and Employments Act, 1976 read with clause (ix-a) of sub-section (1) of section 200, in any financial year in any area within the jurisdiction of a village panchayat shall not form part of the district fund, but shall be assigned to the concerned village panchayat.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1976-gujarat-the-gujarat-state-tax-on-professions-trades-callings-and-emplo-add93aaf60-66f087d589d4#Provision 3]]
 
 ## Provision 211
 
@@ -2090,10 +2098,6 @@ PANCHAYAT INTO A VILLAGE PANCHAYAT AND FOR AMALGA-MATION AND DIVISION OF PANCHAY
 (a) “municipal borough” means a municipal borough within the meaning of the Gujarat Municipalities Act, 1963;
 (b) “nagar panchayat” means a nagar panchayat constituted for a municipal borough and includes a person or persons authorised to exercise the powers and perform the functions of a municipality under section 263 of the Gujarat Municipalities Act, 1963 (hereinafter referred to as “The Municipal Act”);
 (c) “panchayat” includes a person or persons appointed to exercise the powers and to perform the functions of a panchayat under section 253.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1964-gujarat-the-gujarat-municipalities-act-bba3ccf320-4a725f823bf4#Provision 263]]
 
 ## Provision 261
 

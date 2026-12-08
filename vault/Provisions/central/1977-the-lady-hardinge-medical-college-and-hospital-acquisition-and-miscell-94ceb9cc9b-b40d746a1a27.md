@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ACQUISITION OF LADY HARDINGE MEDICAL COLLEGE AND HOSPITAL
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 5]]
-
 ## Provision 3
 
 3. Lady Hardinge Medical College and Hospital to vest in Central Government.—(1) On the appointed day, the Lady Hardinge Medical College and Hospital together with—

@@ -51,12 +51,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) Words and expressions defined in the Punjab Tenancy Act (Punjab Act 16 of 1887) and Punjab Land Revenue Act, 1887 (Punjab Act 17 of 1887) but defined in this Act, shall, wherever used herein, be construed to have not the meaning assigned to them by the said Acts; and
 (n) Words and expressions used to denote the holder of any right, title or interest shall be deemed to include the predecessors and successors of any right, title or interest of such persons.
 
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-land-revenue-act-401ad33887-14628fa7c683#Provision 31]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 3
 
 3. Act to override other laws.—The provisions of this Act or any rule made thereunder shall have effect notwithstanding anything contained in the Registration Act, 1908 (Central Act 16 of 1908), or in any other law for the time being in force.

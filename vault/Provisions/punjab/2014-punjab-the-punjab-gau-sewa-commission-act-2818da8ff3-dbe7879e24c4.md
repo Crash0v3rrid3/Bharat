@@ -67,7 +67,3 @@ THE PUNJAB GAU-SEWA COMMISSION (AMENDMENT) ACT, 2016. (Punjab Act No. 18 of 2016
 (2) Notwithstanding such repeal, anything done or any action taken under the Ordinance referred to in sub-section (I), shall be deemed to have been done or taken under this Act.
 VIVEK PURI, Secretary to Government of Punjab, Department of Legal and Legislative Affairs.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

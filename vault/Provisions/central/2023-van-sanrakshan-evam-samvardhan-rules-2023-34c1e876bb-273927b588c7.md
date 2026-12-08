@@ -44,6 +44,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) “working permission” means permission granted to linear projects before final approval to mobilise the resources to commence the preliminary project work other than black topping, concretisation, laying of railway tracks, charging of transmission lines, etc. or as specified in the in-principle approval;
 (w) “Working Plan” means the document prepared as per the provisions of the National Working Plan Code published by the Central Government from time to time and having prescriptions for scientific management of the forests of a particular Forest Division for a specified period;
 (2) Words and expressions used herein and not defined in these rules but defined in the Adhiniyam shall have the same meaning as respectively assigned to them in the Adhiniyam.
+
+## Provision 3
+
 3. Constitution of Advisory Committee. - (1) The Central Government may, by an order, constitute an Advisory Committee to advise the Central Government with regards to the grant of approval under sub-section (1) of section 2 in respect of proposals referred under sub-rule (2) of rule 10; and any matter connected with the conservation of forests referred to the Advisory Committee by the Central Government.
 (2) The Advisory Committee shall consist of the following persons, namely: -
 (a) Director General of Forests, Ministry of Environment, Forest and Climate Change – Chairperson;
@@ -263,10 +266,6 @@ Provided further that accredited compensatory afforestation over land of any siz
 (g) the accredited compensatory afforestation identified under this rule shall be demarcated with concrete pillars of suitable size and handed over, free from all encumbrances to Forest Department of the State Government or Union territory Administration and the same shall be notified as protected forest under section 29 of Indian Forest Act, 1927 (16 of 1927) or under the provision of any other law for the time being in force before the Final approval is granted under the Adhiniyam;
 (h) The Central Government, from time to time, may issue detailed guidelines on creation of accredited compensatory afforestation, its stock registry and management for the purpose of its swap for compensatory afforestation land and cost of maintenance thereof up to a period specified by the Central Government.
 (i) All entities registered for accredited compensatory afforestation shall register with the Green Credit Registry under the Green Credit Policy Implementation Rules, 2023 and besides their eligibility for compensatory afforestation in lieu of diversion of forest land, the accredited compensatory afforestation will also be eligible for allocation of green credits under the Green Credit Policy Implementation Rules, 2023.
-
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 29]]
 
 ## Provision 15
 

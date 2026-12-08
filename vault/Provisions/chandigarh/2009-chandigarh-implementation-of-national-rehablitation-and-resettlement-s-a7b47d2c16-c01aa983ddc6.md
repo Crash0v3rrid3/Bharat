@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) This Scheme shall take effect from the date of its publication in the Official Gazette and shall be applicable in respect of cases of land acquisition for which notification under section 4 of the Land Acquisition Act, 1894 is/was issued on or after 31 st October, 2007.
 2. All words and expressions used here but not defined in this scheme shall have the same meaning as defined in the Capital of Punjab (Development and Regulation) Act, 1952,. Land Acquisition Act, 1894 and the National Rehabilitation and Resettlement Policy, 2007.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 3
 
 3. Definitions —
@@ -135,6 +131,9 @@ Provided further that no house will be allotted to a family if the affected fami
 (j) Representative of the S.C. of the affected... Member area
 (k) Women representative of the affected area... Member
 (ii) The procedure regulating the business of the Rehabilitation and Resettlement Committee, its meetings and other matters connected therewith shall be as prescribed by the Finance Department, Chandigarh Administration.
+
+## Provision 16
+
 16. Ombudsman.- The Adviser to the Administrator, Union Territory, Chandigarh shall function as Ombudsman for the time-bound disposal of griev­ ances arising out of matters covered by this policy.
 (i) Any affected person, if aggrieved for not being offered the admissible rehabilitation and resettlement benefits under the policy, may move an appropriate petition for redressal of his or her grievances to the Ombudsman.
 (ii) The form and manner in which and the time within which complaints J may be made to the Ombudsman and disposed of shall be such as may be prescribed by the Union Territory Administration.

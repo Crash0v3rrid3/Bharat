@@ -75,10 +75,6 @@ Provided that no additional sales tax shall be payable under this section by any
 14. Telephones, spare parts and accessories thereof.
 15. Lifts, whether operated by electricity or steam, and spare parts, accessories and components thereof.".
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 4
 
 4. Amendment of 13en. Act IV of 1944.—In the Bengal Agricultural Income-tax Act, 1944, in the Schedule, for paragraph B, the following paragraph shall be substituted and shall be deemed to have been substituted with effect from the 1st day of April, 1991:— "B. In the case of every domestic company, firm or other assoiation of persons,— Rate

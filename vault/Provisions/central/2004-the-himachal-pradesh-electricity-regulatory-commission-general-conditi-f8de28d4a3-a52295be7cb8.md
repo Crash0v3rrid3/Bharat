@@ -11,9 +11,35 @@ Original: [[Statutes/central/2004-the-himachal-pradesh-electricity-regulatory-co
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
+## Provision 2
 
-3. Term.– The trading licence shall come into force on the date to be mentioned by the Commission in the order granting the licence and subject to the terms and conditions of the grant of licence, shall remain in force for the period mentioned in the order.
+2. Definitions.- In these regulations, unless the context otherwise requires, -
+(1) “Act” means the Electricity Act, 2003 (Act No. 36 of 2003);
+(2) “accounting statement” means for each financial year, accounting statements for the licensed business comprising a profit and loss account, a balance sheet and a statement of sources and application of funds, together with notes thereto as detailed under the Companies Act, 1956 (1 of 1956) and such other particulars and details in the manner as the Commission may direct from time to time. If the trading licensee engages in any business or activity in addition to the licensed business, the accounting statements shall comply with the regulations of the Commission dealing with the treatment of other business of the trading licensee and show separately the amounts of any revenue, cost, asset, liability, reserve or provision, which has been either, -
+(a) charged from the licensed business to any other business or vice- versa together with a description of the basis of that charge; or
+(b) determined by apportionment or allocation between the licensed business and any other business of the distribution licensee together with a description of the basis of the apportionment or allocation;
+(3) “annual accounts” means the accounts of the trading licensee prepared in accordance with the provisions of the Companies Act, 1956 (1 of 1956) and/or in such other manner as may be directed by the Commission in terms of the provisions of the Act;
+(4) “area of activity” means the area of activity stated in the trading licence within which the trading licensee is authorised to trade;
+(5) “auditors” means the trading licensee’s auditors holding office in accordance with the requirements of sections 224 to 234A or section 619 as appropriate, of the Companies Act 1956 (1 of 1956);
+(6) “authorised”, in relation to any person, business or activity, means authorised by licence granted under section 14 of the Act or deemed to be granted under the first, second, third and fifth provisos to section 14 of the Act or exemption granted under section 13 of the Act and the regulations of the Commission;
+(7) “Commission” means the Himachal Pradesh Electricity Regulatory Commission;
+(8) “deemed licensee” means a person authorised under the first, second, third, and fifth provisos to section 14 of the Act;
+(9) “distribution” means the conveyance or wheeling of electricity by means of a distribution system;
+(10) “distribution code” means the code governing all material technical aspects relating to connections to and the operation and use of the distribution system as specified by the Commission;
+(11) “force majeure” means events beyond the reasonable control of the licensee, including, but not limited to earthquakes, cyclones, floods, storms, adverse weather conditions, war, terrorist attacks, civil commotion or other similar occurrences that leads to any act that would involve a breach of relevant laws or regulations concerned with electrical safety;
+(12) “grid code” means the grid code specified by the Central Commission under clause (h) of sub-section (1) of section 79 of the Act and includes the State grid code specified by the State Commission under clause (h) of sub-section (1) of section 86 of the Act;
+(13) “interim grid code” means the existing practices and procedures implemented by the State Transmission Utility pending the grid code is specified by the Commission.
+(14) “licence” means the licence under section 14 of the Act under which the licensee is authorised to conduct the licensed business;
+(15) “Licensed business” means the business of trading in electricity as authorised under the licence;
+(16) “Other business” means business of the trading licensee other than the licensed business;
+(17) “specific conditions” means the conditions in addition to or in variation of the general conditions which the Commission may lay down specifically for a trading licensee;
+(18) “State” means the State of Himachal Pradesh;
+(19) “State Government” means the Government of the State of Himachal Pradesh;
+(20) “trading business” means the authorised business of a trading licensee to transmit electricity, whether for its own account or for that of any other person, through any system owned and/ or operated by such licensee;
+(21) “trading licence” means the licence under section 14 of the Act for undertaking trading and shall include deemed licence for the purpose;
+(22) “trading licensee” means the entity, which has been granted a trading licence or is a deemed licensee under the first, second, third or fifth provisos to section 14 of the Act authorised to trade in electricity;
+(23) “transfer” shall include the sale, exchange, gift, lease, licence, loan, securitisation, mortgage, charge, pledge or grant of any other encumbrance or otherwise permitting of any encumbrance to subsist or parting with physical possession or other disposition or dealing; and
+(24) the other words, terms and expressions used and not defined in these regulations, but defined in the Act shall have the meanings respectively as are assigned to them in the Act.
 
 ## Provision 4
 
@@ -63,6 +89,9 @@ Provided that in the event of sale or supply of electricity to the consumer besi
 (4) The trading licensee shall also undertake such studies as the Commission may direct it to undertake from time to time in regard to the trading activities and any other matter concerning the trading business that the Commission considers necessary in the public interest. Alternatively, the Commission may, on its own, initiate and undertake such studies through consultants at the cost and expense of the transmission licensee which shall be allowed as pass through in its Aggregate Revenue Requirement (ARR).
 (5) The Commission may at any time require the trading licensee to comply with the provisions of this regulation in a manner the Commission may direct and the trading licensee shall be obliged to comply with the same.
 (6) The trading licensee shall submit a business plan within three months of trading licence coming in force for such period as the Commission may direct and shall update such plan annually. The business plan shall contain year-wise turnover projected profit and loss account, projected balance sheets, projected cash flow statements and projected important financial parameters.
+
+## Provision 8
+
 8. Capital adequacy, credit worthiness norms to be maintained.- (1) The trading licensee shall duly comply with the regulations, guidelines, directions and orders the Commission may issue from time to time in regard to the technical and financial parameters and norms to be maintained at all times by the trading licensee. These shall include the technical requirements, capital adequacy and credit worthiness for being a electricity trader, as may be specified by the Commission under section 52 of the Act.
 (2) The non-maintenance of the technical and financial parameters as per sub-regulation (1) shall amount to a material breach of the obligations of the trading licensee.
 
@@ -105,22 +134,25 @@ Provided that in the event of sale or supply of electricity to the consumer besi
 13. Trading margin and expected revenue calculations. – (1) The trading licensee shall calculate the expected revenue from charges, which, it is permitted to recover as a trading margin, in accordance with the provisions of the Act, the regulations of the Commission, the tariff terms and conditions and other guidelines, orders and directions issued by the Commission from time to time.
 (2) The trading licensee shall file the expected revenue calculation in the manner provided in and consistent with the regulations framed under section 61 of the Act.
 (3) Unless otherwise provided in the specific conditions or in any order or direction made by the Commission the trading licensee shall every year, not later than 30th November, submit to the Commission a statement with full details of its expected aggregate revenues and cost of service for the ensuing financial year for its licensed business, based on the trading margin allowed by the Commission, in accordance with the provisions of the Act and the regulations, guidelines and orders issued by the Commission from time to time.
+
+## Provision 14
+
 14. Miscellaneous. - (1) All issues arising in relation to interpretation of these regulations and as to the terms and conditions thereof shall be a matter for the determination of the Commission and the decision of the Commission on such issues shall be final, subject only to the right of appeal under section 111 of the Act.
 (2) The Commission may, at the time of grant of trading licence, waive or modify the application of any of the provisions of these regulations either in the order granting the licence or by way of specific conditions made applicable to a specific trading licence.
+
+## Provision 15
+
 15. Provisions to apply to deemed licensees. - The general conditions contained herein shall apply to all applicants for grant of trading licence after the coming into force of the Act and also to all deemed trading licensees under section 14 proviso first, second, third and fifth of the Act.
+
+## Provision 16
+
 16. Removal of difficulties.- (1) Subject to the provisions of the Act, the Commission may, from time to time, issue orders and practice directions in regard to the implementation of these regulations and procedures to be followed on various matters, which the Commission has been empowered by these regulations to direct and matters incidental or ancillary thereto.
 (2) If any difficulty arises in giving effect to any of the provisions of these regulations, the Commission may, by general or special order, direct the trading licensee to do or undertake things, which in the opinion of the Commission is necessary or expedient for removing the difficulties.
 (3) No order shall be made under this section after the expiry of the period of one year from the date of the commencement of these regulations and every order made under this regulation shall be subject to the conditions of previous publication and shall be laid, as soon as may, after it is made, before the State Legislative Assembly.
+
+## Provision 17
+
 17. Repeal and savings. - (1) Save as otherwise provided in these regulations, the general or specific conditions for the grant of the trading licence laid down under the Indian Electricity Act, 1910 or the Electricity Regulatory Commissions Act, 1998 or any other law in force immediately before the commencement of these regulations are hereby repealed.
 (2) Notwithstanding such repeal anything done or any action taken or purported to have been done or taken under the repealed general or specific conditions for the grant of a trading licence shall, in so far as it is not inconsistent with the provisions of these regulations, be deemed to have been done or taken under the corresponding provisions of these regulations.
 (3) The specific conditions for the grant of trading licence and directions issued before the commencement of these regulations (including those given both at the public hearings and in the Tariff Order as contained in Chapter 7 of the Tariff Order 2001-02 issued under the Electricity Regulatory Commissions Act, 1998), not inconsistent with the provisions of these regulations, shall continue to apply for the period for which such general or specific conditions and directions were issued. By Order of the Commission -Sd-Secretary Notification and Orders issued Under The Himachal Pradesh Electricity Regulatory Commission (General Condition of Trading Licence) Regulations 2004 The Himachal Pradesh Electricity Regulatory Commission (Fixation of Intra-State Trading Margin) Order, 2008 ORDER Dated 5th Sept., 2008 No. HPERC/382.- In exercise of the power conferred under section 86 (1) (j) of the Electricity Act, 2003, read with sub-regulation (3) of regulation 13 of Himachal Pradesh Electricity Regulatory Commission (General Condition of Trading Licence) Regulations 2004, the Himachal Pradesh Electricity Regulatory Commission makes the following Order for the fixation of Intra-State trading margin as under:-
-1. Short title and commencement.- (1) This Order may be called the Himachal Pradesh Electricity Regulatory Commission (Fixation of Intra-State Trading Margin) Order, 2008
-(2) The Order shall come into force on the date of its publication in the Rajpatra, Himachal Pradesh.
-2. Applicability:-This Order shall be applicable to intra-State trading within the State of Himachal Pradesh.
-3. Trading margin.-The maximum intra-State trading margin shall not exceed 4 paise/kWh including all charges, except the charges for scheduling of energy, open access and losses.
-Explanation.- The charges for the open access include the transmission charges and wheeling charges, surcharge, additional surcharge, operating charges, UI charges, reactive energy charges etc. and the application fee. By Order of the Commission -Sd-Secretary
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 86]]
 

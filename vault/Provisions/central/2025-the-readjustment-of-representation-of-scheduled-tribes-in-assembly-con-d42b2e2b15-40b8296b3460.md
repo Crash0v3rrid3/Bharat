@@ -48,10 +48,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) Subject to any law that may govern readjustment and subject to the provisions of sub-section (5), the readjustment of seats in the Legislative Assembly of the State necessitated by any amendments made by the Commission in the Delimitation Order and provided for in that Order as so amended shall apply in relation to every election to the Assembly, held after the publication of such amendments in the Gazette of India and shall so apply in supersession of the provisions relating to representation as provided in the Representation of the of. People Act, 1950.
 (5) Nothing in the foregoing sub-sections shall affect the representation in the Legislative Assembly of the State until the dissolution of the Assembly, existing on the date of publication in the Gazette of India of the amendments in the Delimitation Order made by the Commission.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-census-act-363f0f1fda-cda56d5b99cb#Provision 4]]
-
 ## Provision 7
 
 7. (1) The Commission may, from time to time, by notification in the Gazette Certain other of India and in the Official Gazette of the State,— powers of

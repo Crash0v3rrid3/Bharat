@@ -11,17 +11,10 @@ Original: [[Statutes/central/1998-debts-recovery-tribunal-procedure-for-the-appo
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
+## Provision 1
 
-2. Definitions.— In these rules, unless the context otherwise requires,—
-(a) "Act" means the Reovery of Debts Due to Banks and Financial Institutions Act, 1993 (51 to 1993);
-(b) "Tribunal" means tin Debts Recovery Tribunal established under sub-section (1) of section 3 of the Act;
-(c) "Presiding Officer" means a person appointed as Presiding Officer ofa Tribunal under sub-section (I) of section 4 of tlie Act;
-(d) "Reserve Bank" means,the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934); ',. ' (e) all other words and expressions used and not defined in these rules but defined in the'Act shall have the meanings respectively assigned Io them in the Act.. •
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
+1. Sliort title and commencement.- - (1) These rules may be called the Debts; Recovery Tribunal (Procedure for ap pointment as Presiding Officer of tlie Tribunal) Rules, 1998.
+(2) They shall come into force on the date of their publication in the Official Gazette.
 
 ## Provision 3
 
@@ -56,11 +49,4 @@ DEBTS RECOVERY TRIBUNAL Printed by |hc Manager.CJcvl. o! India Press, Ring Road.
 NOTIFICATION U.S.lL64fi(K).— '" excicisc of Ihc puvvcis conferred by Section '1 road will clause (e) uf sub-section (2) uf section 30 of the Recovery of Debts Due to Banks and Financial Institutions Act, 1993 (51 of 1993), the Central Government hcicby makes the Following rules to amend the Debts Recovery Tribunal (Procedure for appointment as Presiding Officer of the Tribunal) Rules, 1998 namely: -
 1. (!) These rules may be called lire Debts Recovery Tiibunal (Procedure for appointment as Presiding Officer of the Tribunal) Amendment Rules, 2000.
 (2) They shall come into force on the date of their publication in the oDicia! Gazette.
-2. In the Debts Rccovciy Tribunal (Procedure for appointment as Presiding Officer of llie Tribunal) Rules, 1998, in mlc 3, for sub-rules ('!) and (5), the following sub-rules shall be substituted, namely.-"(4) The Selection Committee may devise its own procedure including ' conducting interview for' selection and appointment of Presiding Officer.
-(5) The Selection -GoinmiUcc shall recommend persons for appointment as Presiding Officer, -.
-(i) noin amongst the persons fioui the list of candidates prepared by the Ministry of finance after inviting necessary . applications, and
-(ii) liom amongst judicial officers nominated by a High Court.".' Tfcrc^T Tfo ^to TT^O- / REGD.NO.D.L.-33004/99 OMz (Baxette of Stxdia 3TW*JTT0T TFT II—T3T3T5 3_-^Tj-TJUT (i) PARTII—Section 3—Sub-section (i) -^ f^ft,sp^nr, ^r=raft 5,2011/tiW is, 1932 No. NEW DELHI, WEDNESDAY, JANUARY 5, 2011/PAUSA 15, 1932 "faff M=ildy MINISTRY OF FINANCE (ftrflti *)*mj f^rrr) (Department of Financial Services) Tftr^ RT 1 NOTIFICATION ^ t W t, 4^1^11,2011 New Delhi, the 4th January, 2011 m^r/ft. 3(3T).—'t^rf sfrc farrfra ^TSTI ^ TTTKI GS.R, 3(E).—In exercise of the powers conferred by KFT "sng^ff srfafw*, 1993 (1993 ^T 51) ^t *rra 36 ^t sub-section (1) of Section 4 read with clause (e) of sub section (2) of Section 36 of the Recover,' of Debts Due to Banks and Financial Institutions Act, 1993 (51 or 1993). the i> Central Government hereby makes the following rules further to amend the Debts Recover)' Tribunal (Procedure 1.(> 1) j*\ twff ^ "St^T cRjeft srf^Trq (^f«^rm ^ 1.(1) These rules may be called the Debts Recovery Tribunal (Procedure for Appointment as Presiding Officer Mid win 3TFWTT ^ ^T •R ftgfecT tg ¥r>r^i) fat>*m, 2010 of the Tribunal) Amendment Rules, 2010.
-(2) They shall come into force on the date of their
-(2) 3 TT3fT5 3 TOWH "5Ff mm ^T ^PfrT fft i publication in the Official Gazette.
-2. In the Debts Recovery Tribunal (Procedure for T£ ^ 3 Pi^Hw fg "5TT%^1) WHW, 1998 ff TSfe (v) ^ Appointment as Presiding Officer of the Tribunal) Rules. ferr'F^rq 3 ^V^-fwi (1) 3 pHHlHRsra im yfawrftci 1998, in rule 3, in sub-rule (1), for clause (v), the following '^Fl J ':Tm?r:.:•—../•• • •, clause shall be substituted, namely:— "(v) ms W^R, fsra faim, ferfrk #ir$ f wr 3 "(v) Secretary or Additional Secretary to the Government of India in the Ministry of •*?. U 5/l/2010-"St3TRST Finance, Department of Financial Services." F. No. 5/1/2010-DRT TTT^ fduiwf).—S*TH fsrfwi ^TTTcT ^ Tl^TST, 3RTraTT<JT, RAVNEETKAURJt.Secy. ^ ^-TR II, TsTS 3, *PT-W5: (i) "# Footnote.—The principal rules were published in the m^T.ff. 32(31), -gKT t^rf^ 19 •3R3RT, Gazette of India, Extraordinary Part II, Section 1998 ^ 'y^TftT?! frx s} 3?R flrt^l^ 3, sub-section (i) vide GS.R. 32(E), dated l i ft 646(31), f^RF 2 3TTCT, 2000 19th January, 1998 and subsequently amended. vide GS.R. 646(E), dated 2nd August, 2000. •gro "^mtfferfT p; ^ 1 GI/ Printed by the Manager, Government of India Press, Ring Road, Mayapiiri, New Delhi-110064 A and Published by the Controller of Publications, Delhi-110054.
 

@@ -36,10 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 INCORPORATION AND CAPITAL OF REGIONAL RURAL BANKS
 
-**Citation candidates**
-
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Regional Rural Banks.—(1) The Central Government may, if requested so to do by a Sponsor Bank, by notification in the Official Gazette, establish in a State or Union territory, one or more Regional Rural Banks with such name as may be specified in the notification and may, by the said or subsequent notification, specify the local limits within which each Regional Rural Bank shall operate.
@@ -74,6 +70,10 @@ Provided that the Central Government shall consult the concerned State Governmen
 7. Shares to be approved securities.—Notwithstanding anything contained in the Acts hereinafter mentioned in this section, the shares of a Regional Rural Bank shall be deemed to be included among the securities enumerated in section 20 of the Indian Trusts Act, 1882 (2 of 1882), and shall also be deemed to be approved securities for the purposes of the Banking Regulation Act, 1949 (10 of 1949).
 CHAPTER III
 MANAGEMENT
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 8
 
@@ -178,10 +178,6 @@ BUSINESS OF A REGIONAL RURAL BANK
 CHAPTER V
 ACCOUNTS AND AUDIT
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 19
 
 19. Closure of accounts.—(1) Every Regional Rural Bank shall cause its books to be closed and balanced as on the 31st day of March or such other date in each year as the Central Government may, by notification in the Official Gazette, specify and shall appoint with the approval of the Central Government auditors for the audit of its accounts:
@@ -252,10 +248,6 @@ MISCELLANEOUS
 ## Provision 24A
 
 24A. Inspection, audit and scrutiny by the Sponsor Bank.—Notwithstanding anything contained in section 19 and without prejudice to the provisions of section 35 of the Banking Regulation Act, 1949 (10 of 1949), the Sponsor Bank shall, from time to time, monitor the progress of the Regional Rural Banks sponsored by it and cause inspection, internal audit and scrutiny to be made by one or more of its officers and suggest corrective measures to be taken by such Regional Rural Bank.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 35]]
 
 ## Provision 25
 

@@ -72,10 +72,6 @@ Provided that the spouse or legitimate or step children residing with and wholly
 
 10A. Exemption from liability to pay income-tax on certain perquisites received by a Minister.—Notwithstanding anything contained in the Income-tax Act, 1961 (43 of 1961), the value of rent free furnished residence (including maintenance thereof) provided to a Minister under sub-section (1) of section 4 shall not be included in the computation of his income chargeable under the head “Salaries” under section 15 of the Income-tax Act, 1961 (43 of 1961).
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 11
 
 11. Power to make rules.—(1) The Central Government may make rules to carry out the purposes of this Act.

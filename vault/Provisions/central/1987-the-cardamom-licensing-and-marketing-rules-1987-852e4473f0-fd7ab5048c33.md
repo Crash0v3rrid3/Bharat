@@ -20,10 +20,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided further that separate licence shall be necessary (CARDAMOM CONTROL) for an auctioneer in respect of each centre if he desires to conduct auctions in more than one centre (The Cardamom (Licensing and Marketing) Rules, 1987 NOTIFICATION (2) Every application shall be accompanied by a fee of Rs. 100 by a crossed demand draft or postal order drawn payable to the Spices Board at Cochin. G.S.R- 116(E).—In exercise of the powers conferred by section 38 of the Spices Board Act, 1986, (10 of 1986) and
 (3) The Board may, if it is satisfied as to the suitability in supeisession of the Cardamom (Licensing and Marketing) of the applicant, issue a licence to him In Form B. Rules, 1977, the Central Government hereby makes the fol lowing rules, namely:—
 
-**Citation candidates**
-
-- [[Provisions/central/1986-the-spices-board-act-745a71bec1-e7f1c75a9aa5#Provision 38]]
-
 ## Provision 5
 
 5. Renewal of licences.—(1) Any person desiring to renew his licence as auctioneer or dealer may submit his applica

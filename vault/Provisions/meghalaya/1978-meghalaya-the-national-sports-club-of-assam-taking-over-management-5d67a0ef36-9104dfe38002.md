@@ -48,7 +48,3 @@ Provided that the State Government may, at any time before the expiration of the
 (2) During the period this Act is in force, no member of the Club shall exercise any right under Section 13 of the Societies Registration Act,1860. Repeal of Ordinance 5 of 12. The National Sports Club of Assam (Taking over of 1973. Management) Ordinance, 1978 is hereby repealed. E UNDERLINED TEXT INDICATES THE INSERTION/SUBSTITUTION OF THE SUBSEQUENT
 ENDMENTS TO THE NATIONAL SPORTS CLUB OF ASSAM (TAKING-OVER OF NAGEMENT) ACT, (ACT OF ).), AMENDED AND UPDATED UPTO THE YEAR -T OF.
 
-**Citation candidates**
-
-- [[Provisions/central/1860-the-societies-registration-act-d861cc6927-fc83e74ad38d#Provision 13]]
-

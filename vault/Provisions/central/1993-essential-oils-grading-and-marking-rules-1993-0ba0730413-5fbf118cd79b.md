@@ -11,9 +11,28 @@ Original: [[Statutes/central/1993-essential-oils-grading-and-marking-rules-1993-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and application.- (1) These rules may be (2)The containers shall be securely closed by tightly screwing called the Essential Oils Grading and Marking Rules, the screw bungs, soldering the flat lids, ramming the cup 1993. shaped lids and suitably sealed in this specified manner;
+(2) They shall apply to essential oils produced in India. (3) Suitable number of consumer packs, bottles may be packed
+(3) They shall come into force from the date of their in master container such as corrugated card board cartons or publication in the Official Gazette. wooden cases;
+(4) Each container shall contain the essential oil of one grade
+2. Definitions:-In these rules- designation only.
+(1) “Agricultural Marketing Adviser” means the Agricultural Marketing Adviser to the Government of (7) Method of Marking.- (1) The grade designation mark India. shall be securely applied or affixed to each container in the
+(2) “Authorised packer” means a person or a body of persons manner approved by the Agricultural Marketing Adviser; who has been granted a Certificate of Authorisation to (2) In addition to the grade designation mark following grade and mark essential oils in accordance with the particulars shall be clearly and indelibly marked on each grade standards and procedure prescribed under these container -rules; (a) Name and address of the packer,
+(3) “Certificate of Authorisation” means a certificate ( b ) L o t n u m b e r, issued under the provisions of the General Grading and (c) Place of packing, Marking Rules, 1988 authorising a person or a body or (d) Date of packing in month and Year, persons to grade and marks essential oils with the grade (e) Net weight. designation marks; (3) The authorised packer may, with the prior approval of the
+(4) “Schedule” means schedule appended to these rules. Agricultural Marketing Adviser or an officer authorised in this regard, mark his private trade mark or affix trade
+
+## Provision 3
+
+3. Grade designations.-The grade designation to indicate brand label on the graded container provided that the the quality of essential oils shall be as set out in column I of same does not represent a quality or grade different from Schedules I to VIII that indicated by the grade designation mark affixed to the container in accordance with these rules.
+
 ## Provision 4
 
 4. Definition of quality. – The quality of essential oils indicated by the grade designations in Schedule I to VIII. 8. Special conditions for grant of Certificate of Authorisation.-
+
+## Provision 5
+
 5. Grade designation marks.- The grade designations mark In addition to the general conditions specified in rule 3, shall consist of:- sub-rule (8) of the General Grading and Marking Rules,
 (i) A label specifying name of the commodity, grade 1988, the following shall be the additional conditions for designation and bearing a design consisting of an outline grant of certificate of authorisation for grading and map of India with the word “AGMARK” and the figure of marking of essential oils under these rules, namely; rising sun with the words “Produce of India” and “Hkkjrh; (1) The authorised packer shall have suitable mRikn” resembling the one as set out in Schedule IX or arrangements for filtration, blending and storage of
 (ii) Agmark replica consisting of a design incorporating essential oils; the number of Certificate of Authorisation, the word (2) If the packer proposes to handle more than one “AGMARK”, name of the commodity, grade essential oil in the same premises, there should be detail designation and resembling the one as set out in oil in the same premises, there should be adequate Schedule X; arrangements to avoid mixing of different oils;

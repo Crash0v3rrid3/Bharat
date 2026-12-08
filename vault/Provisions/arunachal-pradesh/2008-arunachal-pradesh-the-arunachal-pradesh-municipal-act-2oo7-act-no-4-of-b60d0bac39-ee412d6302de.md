@@ -1594,6 +1594,9 @@ PROPOSES FOR WHICH PREMISES MAY NOTBE USED WITHOUT A LICENCE OR WRITTEN PERMISSI
 69. Cinematograph films non-flammable or acetate or safety base -except for domestic purposes.
 70. Cloth - dyeing, bleaching, mercerizing or storing.
 71. Cloth is pressed bales or boras - except for domestic purposes.
+
+## Provision 72
+
 72. Cloth or clothes of cotton, wool, silk, art silk etc. - except for domestic purposes.
 73. Cloth yarn or leather in indigo or in other colours. Dyeing or printing.
 74. Cloth or yarn, bleaching.
@@ -1721,6 +1724,9 @@ PROPOSES FOR WHICH PREMISES MAY NOTBE USED WITHOUT A LICENCE OR WRITTEN PERMISSI
 
 191. Incense – storing.
 192. Incense of esas - except for domestic purposes.
+
+## Provision 193
+
 193. Ink for printing, printing, stamping etc. - manufacturing, parching, packing, pressing, cleaning, cleansing, boiling, melting, grinding or preparing by any process, whatsoever.
 194. Insecticide or disinfectants - manufacturing, parching, packing, pressing, cleaning, cleansing, boiling, melting, grinding or preparing by, any process, whatsoever.
 195. Jaggery - storing, packing, pressing, cleansing, preparing or manufacturing by any process whatsoever.

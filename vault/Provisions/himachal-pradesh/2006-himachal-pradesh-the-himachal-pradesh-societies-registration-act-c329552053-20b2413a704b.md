@@ -11,9 +11,46 @@ Original: [[Statutes/himachal-pradesh/2006-himachal-pradesh-the-himachal-pradesh
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.-In this Act, unless the context otherwise requires,-
+(a) “Collector” shall mean the Chief-Officer-in-Charge of the revenue administration of a district and shall include a Deputy Commissioner;
+(b) “family” means husband, wife and their unmarried sons and daughters;
+(c) “financial year” shall mean year commencing on the first day of April;
+(d) “general body” means all the member of the Society;
+(e) “general meeting” means meeting of the General body of a Society and includes special general meeting;
+(f) “Governing body” means the Governing body elected under section 15 of this Act and entrusted for the time being with the management of a Society under its regulation;
+(g) “Government” or “State Government” means the Government of Himachal Pradesh;
+(h) “member of the Society” means a person who has been admitted in the Society according to the regulations thereof, continues for the time being to be a member of the Society and,
+(i) having paid subscription,
+(ii) having signed the roll or list of members,
+(iii) having not resigned, in accordance with the regulations of the Society;
+(i) “prescribed” means prescribed by rules made under this Act;
+(j) “Registrar” means the Registrar of Co-operative Societies appointed under sub-section (1) of section 3 and includes Additional, Joint, Deputy and Assistant Registrars of Societies, appointed under sub-section(2) of the said section when exercising or performing all or any of the powers or duties of the Registrar;
+(k) “regulations” or “bye-laws” means registered regulations or bye-laws of a Society for the time being in force;
+(l) “Society” means a Society registered under section 6 of this Act; and
+(m) “State Aided Society” means a Society which receives or has received aid, grant or loan or has received land, building or both on concessional rates and other facilities from the Central Government or the State Government or any Statutory body or any other agency located in India or abroad.
+CHAPTER - II
+REGISTRAR AND OTHER OFFICERS OF SOCIETIES
+
+**Citation candidates**
+
+- [[Provisions/himachal-pradesh/2006-himachal-pradesh-the-himachal-pradesh-societies-registration-act-c329552053-20b2413a704b#Provision 15]]
+- [[Provisions/himachal-pradesh/2006-himachal-pradesh-the-himachal-pradesh-societies-registration-act-c329552053-20b2413a704b#Provision 6]]
+
+## Provision 3
+
+3. Registrar and other officers of Societies.-(1) The State Government may, by notification, appoint a person to be called the Registrar of Societies who shall exercise such powers and shall perform such duties and functions as are conferred by or under the provisions of this Act and shall, subject to such general or special orders as the State Government may make, superintend the administration and carry out the provisions of this Act.
+(2) The State Government may, by like notification, appoint persons to be called Additional, Joint, Deputy and Assistant Registrars of Societies for such areas as may be specified in the notification and empower them to exercise powers and to perform duties under all or any of the provisions of this Act as may be specified in the notification.
+CHAPTER - III
+REGISTRATION
+
 ## Provision 4
 
 4. Societies formed by memorandum of association and registration.—Any seven or more persons, being member of different families and competent to contract under section 11 of the Indian Contract Act, 1872 (9 of 1872), associated for any literary, scientific or charitable purpose as described in sub-section (3) of section 1 of this Act, may, by subscribing their names to a memorandum of association, and filing the same with the Registrar, form themselves into a Society under this Act.
+
+## Provision 5
+
 5. Requirements of memorandum of association.-(1) The memorandum of association of every Society shall state-
 (i) the name of the Society;
 (ii) the objects of the Society;
@@ -27,10 +64,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) such words as is, in the opinion of Registrar, likely to mislead the public.
 (3) A copy of the regulations of the Society, certified to be a correct copy by not less than three of the members of the Governing body, shall be filed with the memorandum of association.
 (4) The persons by whom or on whose behalf such memorandum is admitted shall furnish such further information in regard to the Society as the Registrar may require.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 11]]
 
 ## Provision 6
 
@@ -58,11 +91,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (xiii) the determination after dissolution that property be utilized by Government according to section 48;
 (xiv) matters to be provided by bye-laws and the manner in which they shall be made; and
 (xv) such other matters as may be considered expedient having regard to the nature and objects of the Society.
+
+## Provision 9
+
 9. Amendments of memorandum or regulations or bye-laws of registered Society.-(1) No amendment of the memorandum of association or regulations of a registered Society shall be valid until the amendment has been registered under this Act.
 (2) Every proposal for such amendment shall be forwarded to the Registrar in such form together with such fee as may be prescribed and if the Registrar is satisfied that the amendment is not contrary to this Act or the rules made thereunder, he may, if thinks fit, register the amendment.
 (3) No proposal for amendment in the memorandum of association or regulations of a registered Society shall be entertained if such proposal has not been approved by a majority of three-fifth members present in the general meeting called for such purpose.
 (4) Where an amendment is registered under sub-section (2), the Registrar shall issue to the Society, on payment of such fee as may be prescribed, a copy of the amendment certified by him which shall be conclusive evidence that the same is duly registered.
 (5) Every society registered under the Societies Registration Act, 1860 (XXI of 1860) shall bring their bye-laws in conformity with the provisions of this Act and the rules made thereunder xxxxxxxxxxxxxxxx: xxxxxxxxxxxxxxxx:
+
+## Provision 10
+
 10. Change of name of Society.- Subject to the provisions of section 12, any registered Society may, with the consent of not less than two-thirds of the total number of its members, by a resolution at a general meeting convened for the purpose, change its name.
 
 ## Provision 11
@@ -86,6 +125,9 @@ Provided that no such proposition shall be carried into effect unless such repor
 14. Society to be a body corporate. — Every Society shall be a body corporate by the name under which it is registered having perpetual succession and a common seal, and shall have powers to acquire, hold and dispose of property, both movable and immovable, enter into contract, institute and defend suits and other legal proceedings and to do all other things necessary for the purpose for which it is constituted, and shall by the said name, sue or be sued.
 CHAPTER-IV MANAGEMENT OF THE SOCIETY, MEMBER’S RIGHTS
 AND PRIVILEGES
+
+## Provision 15
+
 15. Governing body of the Society.-(1) Every Society shall elect a Governing body, consisting of not less than three members of the Society, by a resolution passed by a majority of the members present and entitled to vote at an annual general body meeting of the Society held under section 19.
 (2) The term of the Governing body or of its members so elected shall be as may be specified in the regulations but not exceeding three years:
 Provided that a member of the Governing body of a Society shall be eligible for re-election as such, if the bye-laws so permit:
@@ -143,6 +185,9 @@ Provided that the Registrar may, for special reasons to be recorded in writing, 
 
 22. Legal proceedings.—(1)The Governing body or any officer of the registered Society authorized in this behalf by its bye-laws, may bring or defend cause to be brought or defended any action or other legal proceeding touching or concerning any property, right or claim of the registered Society and may sue or be sued in respect of any such property, right or claim.
 (2) Any action or legal proceedings shall not abate or be discontinued by the death; resignation or removal from office of any officer or member of the Society.
+
+## Provision 23
+
 23. Register of members.-(1) The subscribers of the memorandum of association shall be the first members of the Society.
 (2) Every Society shall maintain at its head office a register of its members and shall enter therein, the following particulars, namely:—
 (a) Name, address and signature with date of each member;
@@ -317,6 +362,9 @@ Explanation.-For the purpose of this section, an activity shall be deemed to be 
 47. Enforcement of order.—Orders made under section 44 shall, on application, be enforced as follows:—
 (a) when made by a liquidator, by a civil court having local jurisdiction, in the same manner as a decree of such court; and
 (b) when made by the court on appeal, in the same manner as a decree of that court.
+
+## Provision 48
+
 48. Determination after dissolution that property be utilized by Government.-(1) It shall be lawful for the members of any Society dissolved under section 44 to determine by majority of votes of the members present or by proxy at the time of dissolution of such Society that any property whatsoever remaining after satisfaction of all its debts and liabilities shall be given to Government to be utilized for any of the purposes referred to in sub-section (3) of section 1.
 (2) In the event of cancellation of the registration of Society under section 44, all the moveable and immovable assets of the Society or its institutions or centres shall vest in the State Government to the extent of assistance, grant, aid or donation that the Society may have received from Central or State Government or any of the statutory bodies, and it shall be the duty of the Collector of the District where the property is situated to take charge of the same on intimation of cancellation by the Registrar.
 CHAPTER - IX
@@ -352,6 +400,9 @@ MISCELLANEOUS
 ## Provision 53
 
 53. Indemnity.— No suit, prosecution or other legal proceedings shall lie against the Registrar or any person sub-ordinate to him or acting under his authority in respect of anything done by or purporting to have been done by him in good faith under this Act.
+
+## Provision 54
+
 54. No Objection Certificate from the Registrar.-(1) Any Society registered outside the State; but wishes to open its branch(es) in the State, shall obtain No Objection Certificate from the Registrar before opening of such branch and shall pay such fee as may be prescribed:
 Provided that if such Society does not comply with the direction or order of the Registrar or the Government then No Objection Certificate shall be cancelled.
 (2) The branch(es) of such Society shall be governed under the provisions of this Act.
@@ -389,6 +440,9 @@ Provided that if such Society does not comply with the direction or order of the
 57. Power to exempt.—TheState Government may by an order in writing,—
 (a) exempt any Society or class of Societies from the application of any of the provisions of this Act or the rules made thereunder; and
 (b) direct that any such provisions shall apply to such Society or class of Societies to such extent as may be specified in the order.
+
+## Provision 58
+
 58. Repeal and Savings.-(1) The Societies Registration Act, 1860 (XXI of 1860) (hereinafter called the ‘said Act’) as in force by virtue of section 88 of the Punjab Re-Organization Act,1966 (Act No.31 of 1966) in the areas added to Himachal Pradesh under section 5 thereof and as applied to the areas which comprised in Himachal Pradesh immediately before the 1st day of November,1966 by virtue of the Himachal Pradesh (Application of laws) Order,1948 and the Bilaspur (Application of laws) Order, 1949, is hereby repealed in its application to the State of Himachal Pradesh.
 (2) Without prejudice to the provisions contained in the Himachal Pradesh General Clauses Act,1968 with respect to repeals, any notification, rule, order, requirement, registration, certificate, notice, decision, direction, approval, authorization, consent, application, request or thing made, issued, given or done under the said Act, shall, if in force at the commencement of this Act, continue to be in force and have effect as if made, issued, given or done under the corresponding provisions of this Act.
 (3) Every Society, existing immediately before the commencement of this Act which has been registered under the said Act or under any other Act relating to Societies in force, shall be deemed to be registered under the corresponding provisions of this Act, and the bye-laws of such Society shall, in so far as they are not inconsistent with the provisions of this Act, or the rules, continue to be in force until altered or rescinded.

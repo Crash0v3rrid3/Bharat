@@ -39,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that not less than two-thirds of the members of the Committee shall be elected by, and from amongst the elected members of the Municipalities and Chairpersons of the Panchayats in the Metropolitan Area in proportion to the ratio between the population of the Municipalities and of the Panchayats in that area by following the rule of reservation as specified in sub-section (2) of section 5 of the Greater Hyderabad Municipal Corporation Act, 1955.
 (2) The representation in the Committee of the Government of India and the State Government and of such organizations and institutions as may be deemed necessary for carrying out the functions assigned to the Committee shall be such as may be notified by the Government, from time to time.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1956-telangana-the-greater-hyderabad-municipal-corporation-act-7f2c6a57ba-be92f2aa5936#Provision 5]]
-
 ## Provision 5
 
 5. Special invitees.—(1) (a) Members of the House of the People and Members of the State Legislative Assembly representing constituencies which are comprised wholly or partly in the Metropolitan Area shall be permanent special invitees to the meetings of the Committee.

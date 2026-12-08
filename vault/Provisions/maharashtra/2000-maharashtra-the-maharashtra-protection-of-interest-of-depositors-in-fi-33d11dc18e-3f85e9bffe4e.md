@@ -48,11 +48,6 @@ Explanation II.— Any credit given by a seller to a buyer on the sale of any pr
 (d) “Financial Establishment” means any person accepting deposit under any scheme or arrangement or in any other manner but does not include a corporation or a co-operative society owned or controlled by any State Government or the Central Government or a banking company as defined under clause (c) of section 5 of the Banking Regulation Act, 1949; of
 (e) “Government” means the Government of Maharashtra.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Statutes/central/1982-the-chit-funds-act-84f0d72c3d-cb55ad56c015]]
-
 ## Provision 3
 
 3. Fraudulent default by Financial Establishment.—Any Financial Establishment, which fraudulently defaults any repayment of deposit on maturity alongwith any benefit in the form of interest, bonus, profit or in any other form as promised or fraudulently fails to render service as assured against the deposit, every person including the promoter partner, director, manager or any other person or an employee responsible for the management of or conducting of the business or affairs of such Financial Establishment shall, on conviction, be punished with imprisonment for a term which may extend to six years and with fine which may extend to one lac of rupees and such Financial Establishment also shall be liable for a fine which may extend to one lac of rupees.

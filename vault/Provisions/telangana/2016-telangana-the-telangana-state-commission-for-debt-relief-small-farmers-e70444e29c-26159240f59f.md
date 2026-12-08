@@ -168,10 +168,6 @@ Provided that nothing in this section shall be applicable to the execution proce
 
 18. Member of the Commission shall be public servants.—Every member of the Commission nominated under sub-section (1) of section 3 and the Secretary and other staff appointed under sub-section (4) shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 19
 
 19. Protection of action taken in good faith.—No suit or legal proceeding shall lie against any member of the Commission or Secretary or other officers for anything which is done or purported to be done in good faith under this Act.

@@ -26,6 +26,9 @@ CHAPTER IV Inspection and grading of goods
 24. Provisions regarding such licences -- (1) Every licence granted to a weigher, sampler or grader under section 23 shall be valid for the prescribed period and may, on application and payment of the prescribed fee, be renewal from time to time for the prescribed period by the prescribed authority.
 (2) The prescribed authority may cancel or suspend any such licence, after communicating to the licensee the grounds on which it is proposed to take action and giving him a reasonable opportunity of showing cause against it.
 (3) The holder of any such licence shall, on the expiry thereof or the receipt of an order suspending or cancelling it, return the licence to the prescribed authority.
+
+## Provision 25
+
 25. Facilities to be given for weighing goods etc. -- Every warehouseman shall provide reasonable facilities for weighing, sampling and grading any goods deposited in the warehouse.
 CHAPTER V Warehouse Receipts
 26. Receipt to be issued -- For the goods deposited in his warehouse by each depositor, the warehouseman shall issue a receipt which shall contain full particulars of the goods and be in the prescribed form.
@@ -88,6 +91,9 @@ LAW AND JUDICIAL (A) DEPARTMENT
 NOTIFICATION JAIPUR, MAY 10,1960 No. F.4 (9) LJ/A/59— The following Act of the Rajasthan State Legislature received the assent of the President on the 6th day of May, 1960, and is published for genereal information:-
 THE RAJASTHAN WAREHOUSES (AMENDMENT) ACT, 1960. (Act No. 19 of 1960) (Reveived the assent of the President on the 6th day of May, 1960) An Act to amend the Rajasthan Warehouses Act, 1958. Be it enacted by the Rajasthan State Legislature in the Eleventh year of the Republic of India as follows:-
 1. Short title -- This act may be called the Rajasthan Warehouses (Amendment) Act, 1960.
+
+## Provision 2
+
 2. Amendment of section 20, Rajasthan Act 48 of 1958. - In section 20 of the Rajasthan Warehouses Act, 1958 (Rajasthan Act 48 of 1958), herein after referred to as the principal Act, the words, brackets and figures "or the Central Warehousing Corporation or any State Warehousing Corporation established under the Agricultural Produce (Development and Warehousing Corporation Act, 1956) (Central Act 28 of 1956)” shall be omitted.
 
 ## Provision 3

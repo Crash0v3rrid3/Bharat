@@ -173,7 +173,3 @@ SCHEDULE (See section 17) Sl.No. Name and Place Survey No. and Remarks of the Pr
 1. Central Prison S.No.4 Secunderabad (Ward No.148 Block No. A). Jamisthanpur Village, Hyderabad 30 Acres 75 cents
 2. Central Prison S.No. 693-1460A Visakhapatnam 1461A Visakhapatnam (Urban) 26.35 Acres.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

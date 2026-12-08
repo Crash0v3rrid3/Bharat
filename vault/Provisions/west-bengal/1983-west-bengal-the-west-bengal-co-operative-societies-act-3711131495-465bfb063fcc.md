@@ -435,6 +435,10 @@ CHAPTER VI Duties and obligations of co-operative societies
 (2) The State Government shall guarantee the principal and interest on the debentures, subject to such conditions as it may lay down. The State Government shall appoint the Registrar or any other person as Trustee for securing the fulfilment of the obligations of the co-operative society to holders of the debentures. The Trustee so appointed shall exercise the powers and perform the functions of a Trustee laid down in the Indian Trusts Act, 1882.
 (3) The State Government may by order declare that the debentures issued under sub-section (1) shall be deemed to be securities within the meaning of section 20 of the Indian Trusts Act, 1882. The form of the debentures and any subsequent modification therein shall be subject to the previous approval of the State Government. (Chapter VI.—Duties and obligations of co-operative societies.—Sections 45-48.)
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 45
 
 45. Vesting of assets of co- operative society in the Trustees upon issue of debenture.—Upon the issue of debentures under sub-section (1) of section 44, the assets of a co-operative society (including any mortgage which it holds by acceptance, assignment or transfer) shall vest in the Trustee and the holders of debentures shall have a floating charge on all such assets (including the amounts paid under such mortgage and remaining in the custody of the Trustee or the co-operative society) and on other properties of the co-operative society.
@@ -493,10 +497,6 @@ Provided that when a Gehan has been executed in favour of a primary co-operative
 (4) A Gehan shall be deemed to have created an interest in the property to which the declaration relates and shall constitute notice to any one dealing with such property.
 (5) The provisions of clauses (b), (c) and (d) of section 52 shall apply to a Gehan and the provisions of sections 110, 113 and 114 shall apply mutatis mutandis to a Gehan.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-
 ## Provision 54
 
 54. Appoint- ment of sale officer,.—The Registrar shall appoint a sale officer for conducting the sale under section 53. The sale officer shall conduct the sale in the prescribed manner.
@@ -529,11 +529,6 @@ Provided that when a Gehan has been executed in favour of a primary co-operative
 (c) any endorsement upon, or transfer of, any debenture issued by any co-operative society.
 (2) Notwithstanding anything contained in the Registration Act, 1908, it shall not be necessary to register a mortgage deed executed in favour of a co-operative land development bank or a primary co-operative society of which the majority of the members are agriculturists:
 Provided that the manager of, or any officer deputed by the State Government or the Registrar under section 28 to, any co-operative land development bank or the financing bank which advanced loan to the primary co-operative society shall send within such time and in such manner as may be prescribed a copy of the mortgage deed to the registering officer within the local limits of whose jurisdiction the whole or any part of the immovable property is situate and the registering officer shall file such copy in his book No. 1 prescribed under section 51 of the Registration Act, 1908.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 19]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
 
 ## Provision 60
 
@@ -572,6 +567,10 @@ Provided that no such sanction shall be necessary where a primary co-operative s
 65. Reserve Fund.—Every co-operative society shall transfer in every co-operative year not less than ten per cent. of its net profit to a Reserve Fund:
 Provided that the Reserve Fund shall be invested in a Government Saving Bank including Nationalised Banks and Regional Rural Banks or in any security specified in section 20 of the Indian Trusts Act, 1882 of. or in the business of the co-operative society in such manner as may be prescribed.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 66
 
 66. Employees' Provident Fund.—A co-operative society may, notwithstanding anything contained in the Employees' Provident Funds and Miscellaneous Provisions Act, of. 1952, establish a provident fund for the benefit of its whole-time employees with the contributions of such employees and may make contribution to the fund at the prescribed rate and the fund shall be administered in such manner as may be prescribed.
@@ -589,10 +588,6 @@ Provided that the Reserve Fund shall be invested in a Government Saving Bank inc
 (c) contribution of any amount not exceeding ten per cent. of the net profit in a co-operative year for any charitable purpose of.(cid:9) as defined in section 2 of the Charitable Endowments Act, 1890 or for such other purposes as may be prescribed.
 CHAPTER VIII Eligibility for membership and privileges, liabilities and obligations of members
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 69
 
 69. Eligibility for member- ship of co-operative society.—(1) Subject to the rules and the by-laws, the following persons shall be eligible for membership of a co-operative society:—
@@ -603,10 +598,6 @@ CHAPTER VIII Eligibility for membership and privileges, liabilities and obligati
 Provided that a student who has not attained the age of majority according to the law to which he is subject shall be eligible for membership of a co-operative society formed in an educational institution to which he belongs.
 (2) An employee of a co-operative society who is eligible under sub-section (1) to be its member shall, on an application made by him, be admitted as a member of such co-operative society but shall have no right to vote at an election of, or for being elected as, a director of the board:
 Provided that an employee of a co-operative society composed of worker members who is eligible under sub-section (1) to be its member shall, on an application made by him, be admitted as a member of such co-operative society and shall have a right to vote at an election of, or for being elected as, a director of the board. 351 West Ben. Act (Chapter VIIL—Eligibility for membership and privileges, liabilities and obligations of members.—Section 70.)
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 11]]
 
 ## Provision 70
 

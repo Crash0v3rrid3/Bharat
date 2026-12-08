@@ -68,6 +68,9 @@ Provided that in case of persons to be nominated under sub-rule (3) of rule 5, p
 
 9. Term of office and allowances of non-official members of State Authority.— (1) Every non-official member nominated under rule 8 shall hold his office for a term of three years at a time from the date of his nomination.
 (2) Every non-official member attending the meeting of the State Authority shall be entitled to sitting allowance, travelling allowance, daily allowance and such other allowances as are applicable to non-official members of the Commissions and Committees of the State Government attending the meeting of such Commission or Committee.
+
+## Provision 10
+
 10. Furnishing of information.-- The State Government may call for information concerning the activities of the State Authority or the Board periodically or as and when required by it and the State Authority or the Board, as the case may be, shall furnish such information in Form-A.
 CHAPTER III
 PROVISIONAL REGISTRATION OF MENTAL HEALTH ESTABLISHMENTS BY STATE AUTHORITY
@@ -77,11 +80,23 @@ PROVISIONAL REGISTRATION OF MENTAL HEALTH ESTABLISHMENTS BY STATE AUTHORITY
 11. Procedure for provisional registration of mental health establishments by State Authority.––(1) Every mental health establishment in a State, except the mental health establishment under the Control of the Central Government, shall be registered with the State Authority.
 (2) Every mental health establishment referred to in sub-rule (1) shall submit an application for provisional registration to the State Authority in Form-B, containing details as specified therein, along with a fee of rupees twenty thousand by way of a demand draft drawn in favour of the Chairperson, State Mental Health Authority payable at the place where the State Authority is situated.
 (3) The State Authority shall, on being satisfied that the mental health establishment fulfils all the requirements as specified in sections 65 and 66, grant to such mental health establishment, a provisional registration certificate in Form-C.
+
+## Provision 12
+
 12. Validity and renewal of certificate of registration.-- The provisional registration certificate granted under sub-rule (3) of rule 11 shall be valid for a period of twelve months from the date of such grant and an application for renewal of such certificate shall be made in Form-B within thirty days before the date of expiry of the period of validity of such certificate and in case application is not made within the specified period, the mental health establishment concerned shall be liable to pay renewal fee of rupees twenty thousand by way of a demand draft drawn in favour of the Chairperson, State Mental Health Authority payable at the place where the State Authority is situated.
+
+## Provision 13
+
 13. Issue of duplicate certificate.-- Where a certificate of registration granted to a mental health establishment is destroyed or lost or mutilated or damaged, the State Authority may issue a duplicate certificate on an application made by such establishment along with a fee of rupees two thousand by way of a demand draft drawn in favor of the Chairperson, State Mental Health Authority payable at the place where the State Authority is situated.
+
+## Provision 14
+
 14. Maintenance of digital register.-- A category-wise register in Form-D of all registered mental health establishments shall be maintained by the State Authority in digital format in accordance with the provisions of section 71.
 CHAPTER IV
 FINANCE, ACCOUNTS AND AUDIT
+
+## Provision 15
+
 15. Accounts and audit of State Authority.-- (1) The State Authority shall maintain accounts of its income and expenditure relating to each year and prepare an annual statement of accounts consisting of income and expenditure account and the balance sheet.
 (2) Annual statement of accounts shall be submitted for audit not later than 30th June each year in the common accounting format prescribed from time to time by the Ministry of Finance for the central autonomous bodies or as nearer thereto as the circumstances admit.
 (3) The annual statement of accounts prepared under sub-rule (1) shall be signed on behalf of the State Authority by the officer in-charge of accounts and the Chief Executive Officer and shall be approved by the State Authority.
@@ -194,9 +209,4 @@ REGISTRATION OF A MENTAL HEALTH ESTABLISHMENT To The........................... 
 27. Administration and establishment matters
 28. Annual accounts
 29. Any other matter which in the opinion of the Authority needs to be highlighted F. No. V-15011/09/2017-PH-I (iii) LAV AGARWAL, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-sexual-harassment-of-women-at-workplace-prevention-prohibition-and-92c350799b-62820da37f23#Provision 22]]
-- [[Provisions/central/2017-the-mental-healthcare-act-5391a9d579-37dcdc2caaa3#Provision 66]]
 

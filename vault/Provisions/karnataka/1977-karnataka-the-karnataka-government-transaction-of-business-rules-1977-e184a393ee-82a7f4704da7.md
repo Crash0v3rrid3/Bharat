@@ -170,241 +170,145 @@ Explanation.- Scale based items are those being procured by the departments like
 17. Proposals for the making or amending of rules regulating “the recruitment and the conditions of service of persons serving in connection with the affairs of the State, except where the proposals are of minor importance.
 Provided that, in case of framing or amending rules pertaining to method of Recruitment only such proposals which are recommended as proposal of minor importance by the Cadre Review Committee headed by the Additional Chief Secretary to Government, Department of Personnel and Administrative Reforms need not be placed before the Cabinet for approval. They shall be processed as per entry 22A of the second schedule”
 
-## Provision 18
+## Provision 5
 
-18. Proposals for re-employment of a persons who has retired, XXX excluding re-employment of retired Government servants against sanctioned posts in the establishment of Ministers on contract or re –employment of retired Government Servants consequent upon revision of date of birth or re -employment of teachers in the Education Department till end of the academic term.
-19. Proposals for:-
-(a) grant of permission to Gazetted Government Servants who intend to take up re-employment after their retirement in statutory / non-statutory Organizations, Companies, Corporations etc., owned or controlled by Government in which the Government has a major financial interest; or
-(b) re-employement of retired Gazetted Government Servants in these organizations referred to in (a) above.
-20. Proposals inconsistent with the recommendation of the Public Service Commission for appointments or other important actions in cases in which the Public Service Commission has been consulted except proposals for making or amending the rules to regulate the recruitment and conditions of service or persons serving in connection with the affairs of the State.
-21. Proposals inconsistent with the recommendation of the Lokayukta or an Upalokayukta in regard to disciplinary action against a Government Servant.
-21A. Proposal inconsistent with the recommendation of Karnataka Lokayukta or an Upalokayukta made under sub-section (3) of section 12 of the Karnataka Lokayukta Act in regard to a Government Group A Officer.
-21B. Proposal inconsistent with the recommendation of the Karnataka Lokayukta or an Upalokayuktamade under clause (d) of sub-rule (2) of rule 14A of the Karnataka Civil Services (Classification, Control and Appeal) Rules, 1957 in regard to disciplinary action against a Government Servant belonging to Group-A. Annual Report of the Lokayukta or an Upalokayukta Proposals for dismissing, removing or compulsory retiring under article 311 any officers holding posts in Group A xxx “except those for imposing the penalties of dismissal or removal or compulsory retirement in accordance with the Karnataka Civil Services(Classification, Control and Appeal) Rules, 1957 for an established charge of unauthorized absence.” Report of the Public Service Commission on its work, article 323 (2) and any action proposed to be taken with reference thereto. Proposals for the appointment of Chairman or Members of the Public Service Commission. Proposals for the appointment or removal of the Advocate General or for determining or varying the remuneration payable to him. Appointment of the Chief Secretary. Proposals involving any important change of policy or practice. Any departure from these Rules which comes to the notice of the Chief Secretary or the Secretary of any Department. Any proposals for the institution, or withdrawal of a prosecution by Government against the advice tendered by the Department of Law
-31. Cases which effect or are likely to affect the rights and privileges of any former Rulers.
-32. Review of State Administration Reports before they are published.
-33. Cases which require modification, alteration or reversion of decisions already taken by the Cabinet.
-34. Proposals which adversely affect the operation of the policy laid down by the Central Government.
-35. All proposals for grant of exemption under sub-section (1A) of section 109 of the Karnataka Land Reforms Act, 1961 except those in respect of which the Deputy Commissioner may exercise the powers of the State Government under the proviso to the said Sub-section.
-36. All self-financing schemes of local bodies including the Urban Development Authorities, the Karnataka Housing Board and such other statutory bodies.
-37. Every statement of decisions of the empowered committee referred to in rule 21 shall be placed before the Cabinet at least once in six months.
-38. Approval of/addition/deletion of area to Wildlife Sanctuaries, Conservations Reserves and Eco sensitive Zones.
-39. Framing or amending rules under the Central or State Act which attracts sub rule (3) of rule 20 of these rules.
-SECOND SCHEDULE (See rule 36) (CASES WHICH SHALL BE SUBMITTED TO THE CHIEF
-MINISTER) . Petitions for mercy and proposals for the grant of pardons, reprieves, respites or remissions of punishments or for the suspension, remission or commutation of a sentence in pursuance of Article 161. . Cases raising questions of policy and all cases of administrative importance not covered by Rule 21. . Cases which affect or are likely to affect the peace and tranquility of the State and periodical and special reports relating to political conditions and law and order including reports on communal disputes and subversive movements. . Cases which affect or are likely to affect interests of any Minority Community, Scheduled Castes, Scheduled Tribes and Backward Classes. . Cases which affect the relations of Government with the Government of India, any other State Government, the Supreme Court or the High Court. . Constitution of an Advisory Board under article 22 (4) (a) for the detention of persons without trial. . Proposals for disciplinary action against an officer of the All India Services. . Cases relating to disciplinary matters against an officer equivalent in rank to an officer in the Karnataka Administrative Service (Group-A) Senior Scale and above of the State Civil Services. . Proposals to refer any complaint or disciplinary matter against an officer equivalent in rank to an officer in the Karnataka Administrative Service (Group-A) Senior Scale and above to the Lokayukta or an Upalokayukta.
-10. Proposals relating to the action to be taken on the recommendation of the Lokayukta or an Upalokayukta against a Gazetted Government Servant equivalent in rank to an officer in the Karnataka Administrative Service (Group-A) Senior Scale and above.
-11. Proposals for the appointment and posting of the following officers: a) Secretaries, Special Secretaries, Additional Secretaries, Joint Secretaries and Deputy Secretaries to Government; b) Heads of Department; c) Special Officers with status not less than that of Head of Department or Joint Secretary; d) District Judges including Additional District Judges; e Director General and Inspector General of Police, Director General of Police, Additional Director General of Police, Inspector General of Police and Deputy Inspector General of Police f) Deputy Commissioners; g) Superintendents of Police; h) Superintending Engineers and Executive Engineers; i) Conservators and Deputy Conservators of Forests.
-12. Proposals involving any important changes in the strength and distribution of the Police Force.
-12A. The proposals inconsistent with the recommendation of the Karnataka Public Service Commission relating to making or amending the rules to regulate the recruitment and conditions of service of persons serving in connection with the affairs of the State.
-13. Proposals involving important alterations in the recruitment rules or conditions of service of All India Service Officers.
-14. Memorials addressed to the Chief Minister personally unless they are withheld under rules made for the purpose.
-15. Creation of and first appointments to all Gazetted posts where the minimum of the time scale of pay applicable to the post is not less than the minimum of the Karnataka Administrative Service (Group-A) Senior Scale and to the following posts:
-(a) Advocate-General;
-(b) Chairman and Members of Appellate Tribunals; and
-(c) Secretary, Public Service Commission.
-(d) Recommendation for the Office of the Chairman and Members of the Karnataka State Administrative Tribunal to the Central Government; and
-(e) Chairman and Members of any other Commission, Authority, Tribunal or Committees created by Statute.
-16. Creation of and first appointment to any post in a statutory / non-statutory Organization, Company, Corporation, etc., owned or controlled by Government or in which Government has a major financial interest and where such creation or appointment requires the approval of Government.
-17. First appointment to all Gazetted posts which are not under the purview of the Public Service Commission.
-18. All proposals for grant of leave or extension of service to a Gazetted Officer after the date on which he is required to retire under the rules or orders of Government.
-19. All proposals for the appointment of a non-official on any committee or in any other capacity.
-20. All cases where the normal period of probation or officiation is proposed to be waived or reduced.
-20A. Proposals for giving a guarantee by the Government for rupees five crores and above but not exceeding rupees ten crores in any single case.
-21. Civil Aviation including purchase and maintenance of Government Aircraft.
-22. Amendments to these rules and to the Karnataka Government (Allocation of Business) Rules, 1977;
-22A. The proposal for amendment of Cadre and recruitment rules which are of minor importance, to be submitted through Minister concerned excluding the proposals of amendment of rules regulating the recruitment and conditions of service of persons serving in connection with the affairs of the State covered under item number 17 of First Schedule. Note: If the department and the Cadre Review Committee under the Chairmanship of Additional Chief Secretary to Government, Department of Personnel and Administrative Reforms decides that the proposed amendment of Cadre and Recruitment rules is of minor importance the approval of the Chief Minister shall be obtained for such proposal in file through the Minister concerned and the Chief Secretary.
-23. Any case or class of cases not specified herein, which the Chief Minister may direct to be submitted or which the circumstances of the moment may have given special importance, or in which the Chief Minister be may specially interested.
-THIRD SCHEDULE (See rule 37) (CASES WHICH SHALL BE SUBMITTED TO THE GOVERNOR)
-1. Proposals for grant of pardons, reprieves, respites or remissions of punishment or for the suspension, remission or commutation of a sentence in pursuance of article 161.
-2. Cases which affect or are likely to affect the peace and tranquility of the State.
-3. Cases which affect or are likely to affect the interest of the Scheduled Castes, Scheduled Tribes and Backward Classes.
-4. Cases which affect the relations of the State Government with the Government of India, any other State Government, the Supreme Court or the High Court.
-5. Cases pertaining to the Governor's personal establishment and Government House matters.
-6. Proposals for the appointment and acceptance of resignation of Chairman, Members and Secretary of the Public Service Commission;
-7. Proposals for the appointment and removal of the Lokayukta or Upalokayukta.
-8. Proposals for the appointment and acceptance of resignation of the Advocate General and for determining or varying the remuneration payable to him,
-9. Proposals for reduction in rank, compulsory retirement, removal or dismissal from service of the following Officers: a) Secretaries, Additional Secretaries, Special Secretaries, Joint Secretaries and Special Officers of the same status; b) Heads of Departments and Special Officers having the same status; c) District Judges including Additional District Judges; d) Deputy Inspectors General of Police; e) Deputy Commissioners.
-10. All cases relating to summoning and prorogation of the Legislature, dissolution of the Legislature, dissolution of the Legislative Assembly, nomination to the State Legislative Assembly and Council fixing of dates of election to the Legislature and other connected matters.
-11. Cases in which powers are exercisable by the Governor under the Constitution or any provision of Law.
-12. Such other cases of administrative importance as the Chief Minister might consider necessary.
-13. Proposals for appointment and acceptance of resignation of the Chief Minister and other Ministers of the State.
-14. The Governor's address and his message to the House or Houses of the Legislature of the State.
-15. Cases pertaining to disqualification of Members of Houses of State Legislature.
-16. Bills passed by both Houses of the State Legislature.
-17. Cases relating to the recommendations of the Governor for presentation to the House or Houses of Legislature of the State, of Annual Financial Statements relating to supplementary, Additional or Excess Grant and Appropriation Bills.
-18. Proposals for promulgation and repeal of ordinances.
-AMENDMENT SLIPS DCA 7 ARB 2002 Dated: 07th Notification September 2002 DCA 15 ARB 2002 Dated: 03rd April Notification 2002 DCA 7 ARB 2003 Dated: 31ST August Notification 2004 DCA 6 ARB 2006, Dated: 29.08.2006 Notification DCA 4 ARB 2006 Dated: 13th March Circular 2006 DCA 3 ARB 2006 Dated: 05th Notification September 2006 DCA 7 ARB 2007 Dated: 12th October Notification 2007 DCA 12 ARB 2007 Dated: 18th Notification January 2008 DCA 1 ARB 2008 Dated: 29th Circular January 2008 DCA 12 ARB 2007 Dated: 2nd April Notification 2008 DCA 11 ARB 2008 Dated: 16th Circular October 2008 DCA 11 ARB 2010 Dated: 23rd June Notification 2011 DCA 16 ARB 2013 Dated: 27th Notification January 2014 DCA 4 ARB 2011 Dated: 16th Notification September 2014 DPAR 10 ARB 2014 Dated: 07th Notification November 2014 DPAR 10 ARB 2015 Dated: 16th Notification December 2015 DPAR 07 ARB 2017, Dated: 25th Notification September 2018 DPAR 10 ARB 2015 Dated: 03rd April Notification 2019 DPAR 15 ARB 2018 Dated: 21st Notification November 2019 DPAR 1 ARB 2020 Dated: 03rd April Notification 2020 DPAR 8 ARB 2020 Dated: 12th Notification November 2020 DPAR 15 ARB 2020, Dated: 21st Notification December 2020
-GOVERNMENT OF KARNATAKA NO: DCA 7 ARB 2002 Karnataka Government Secretariat Vidhana Soudha, Bangalore, Dated:7.09.2002
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement:- (1) These rules maybe called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2002.
-(2) They shall come into force on the date of their publication in the official Gazette.
-2. Amendment of the First Schedule.- In the “FIRST
-SCHEDULE” to the Karnataka Government (Transaction of Business) Rules, 1977, in item 23, the following shall be inserted at the end, namely;-“except those for imposing the penalties of dismissal or removal or compulsory retirement in accordance with the Karnataka Civil Services (Classification, Control and Appeal) Rules, 1957 for an established charge of unauthorized absence.”
-GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka (K.L. JAYARAM) Under Secretary to Government-II, Department of Personnel and Administrative Reforms (Service Rules).
-GOVERNMENT OF KARNATAKA NO: DCA 15 ARB 2002 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 03.04.2002
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement:- (1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2002.
-(2) They shall be deemed to have come into force with effect from the Fifth day of August 2002.
-2. Amendment of rule 72-B.- In rule 72-B of the Karnataka Government (Transaction of Business) Rules, 1977 for the words “Karnataka State Bureau of Public Enterprises” the words “Department of Disinvestment and State Public Sector Enterprises Reforms” shall be substituted. GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka (K.L. JAYARAM) Under Secretary to Government-II, Department of Personnel and Administrative Reforms (Service Rules).
-GOVERNMENT OF KARNATAKA NO: DCA 7 ARB 2003 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 31.08.2004
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement:- (1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2004. 2) They shall come into force on the date of their publication in the Official Gazette.
-2. Amendment of First Schedule:-In the First Schedule to the Karnataka Government (Transaction of Business) Rules, 1977, for item number 35, the following item shall be substituted, namely:-“35. All proposals for grant of exemption under sub-section
-(1A) of section 109 of the Karnataka Land Reforms Act, 1961 except those in respect of which the Deputy Commissioner may exercise the powers of the state Government under the proviso to the said sub-section.” By Order and in the name of the Governor of Karnataka (K RAGHURAM BHANDARY) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2).
-GOVERNMENT OF KARNATAKA NO: DCA 06 ARB 2006 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 29.08.2006
-NOTIFICATION-II In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement:- (1) These rules maybe called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2006.
-(2) They shall be deemed to have come into force with effect from the 16th day of January, 2004.
-2. Amendment of Rule 72A.- In the Karnataka Government (Transaction of Business) Rules, 1977, in “Part III Departmental Disposal of Business” Under the heading “E. Stores Purchase”. Rule 72A shall be omitted. By Order and in the name of the Governor of Karnataka (K.V.RAMA) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
-GOVERNMENT OF KARNATAKA NO: DCA 03 ARB 2006 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated:05.09.2006
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement:- 1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2006.
-(2) These rules shall come into force from the date of their publication in the Official Gazette.
-2. Amendment of Part III.- In the Karnataka Government (Transaction of Business ) Rules 1977 there matter referred to as the said rules in Part III, under the heading “Departmental disposal of Business”.-
-(a) For the sub-heading “DD Department of Law”, the words, “DD Department of Law, Justice and Human Rights” shall be deemed to have been substituted with effect from 14th October, 2005,
-(b) In rules, 62, 63, 64 and 65 for the words, “Department of Law” Wherever the occur, the words “Department of Law, Justice and Human Rights” shall be deemed to have been substituted with effect from 14th October, 2005;
-(c) For the Sub-heading “Karnataka State Bureau of Public Enterprises” the words “Department of Public Enterprises” Shall be deemed to have been substituted with effect from 28th March 2005,
-(d) In rule 72B, for the words “Karnataka State Bureau of Public Enterprises” the words “Department of Public Enterprises” shall be deemed to have been substituted with effect from 28th March, 2005.
-2. Amendment of first Schedule.- In the first schedule to the said rules, for the words “Department of Law”, the words, “Department of Law, Justice and Human Rights” shall be deemed to have been substituted with effect from 14th October, 2005. By Order and in the name of the Governor of Karnataka (K.V. RAMA) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
-GOVERNMENT OF KARNATAKA NO: DCA 07 ARB 2007 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 12.10.2007
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, read with order of the president GSR 654 (E) dated: 09.10.2007, I, Rameshwar Thakur, the Governor of Karnataka hereby makes the following rules, namely:-
-1. Title, commencement and application:- 1) These rules may be called the Karnataka Government Business Rules, 2007. 2) These rules shall come into force at once. 3) These rules shall remain in force and prevail over the Rules of Business during the period of operation of the Proclamation by the President of India, under Article 356 of the Constitution of India, published in Notification No. DCA 79 GAM 2007 dated: 09.10.2007.
-2. Definitions:- In these rules the context otherwise requires,-a) “Advisor” means the advisor to the Governor appointed as such, by the Governor, by notification; b) “Rules of Business” means the Karnataka Government (Transaction of Business) Rules, 1977, c) “Secretary” means the Principal Secretary or the Secretary to Government as the case may be;
-3. Allocation of Business among Departments.- The Business of the Government shall be classified, distributed and transacted in the Secretariat Departments as specified in the Karnataka Government (Allocation of Business) Rules, 1977.
-4. Transaction of Business,- (1) All matters which are required to be submitted to the Governor as per Schedule III to the Rules of Business shall continue to be submitted to the Governor;
-(2) All matters which are required to be submitted to the Cabinet as per Schedule-I to the Rules of Business shall be submitted to the Executive Committee comprising of,-
-(i) the Governor: Chairman
-(ii) the Advisors: Members
-(iii) the Chief Secretary: Member Secretary
-(4) The Advisors shall dispose of all matters listed in Schedule-II to the Rules of Business pertaining to the Department allocated to them.
-5. Superintendence, direction and control,- Subject to the superintendence, direction and control of the Governor and the provisions of Rules 4, 6 and 7 all business allotted to a Secretariat Department shall be disposed of by the Secretary to the Government of the Department.
-Provided that such cases or class of cases relating to the business allotted to a Secretariat Department may be disposed of by such Secretary of any other Department as the Governor may, by order specify in this behalf.
-Provided further that the Secretary may with the approval of the Governor delegate such powers (other than powers which under the Rules of Business were exercisable by a Minister) to a Special Secretary, an Additional Secretary, a Join Secretary, a Deputy Secretary or an Under Secretary, as he considers necessary, subject to compliance with these rules.
-6. Powers of the Governor,- (1) The Governor may call for papers from any Department and pass orders thereon.
-(2) The Governor may alter or modify any decision of a Secretary.
-7. Powers of the Chief Secretary,- (1) If more than one Department is concerned with a case and there is a difference of opinion between the Departments, the case shall be referred to the Chief Secretary who shall by discussion with the Secretaries concerned may arrive at a consensual decision.
-(2) If no consensual decision is arrived at under sub-rule
-(1) the case with the opinion of the Chief Secretary shall be submitted to the Governor for orders.
-8. Execution of Orders and Instruments,- (1) All orders and instruments made or executed by or on behalf of the Government of the State shall be expressed to be made or executed in the name of the President of India.
-(2) Orders or instruments made and executed in the name of the President of India shall be authenticated by the signature of the Chief Secretary, an Additional Chief Secretary, a Principal Secretary, a Special Secretary, an Additional Secretary, a Joint Secretary, a Deputy Secretary, an Under Secretary, a Desk Officer or by such other officer as may be specially empowered in the behalf by the Governor and such signature shall be deemed to be the proper authentication of such order or instrument. (RAMESHWAR THAKUR) GOVERNOR OF KARNATAKA. By Order and in the name of the President of India, (B.G. KRISHNAMURTHY) Additional Secretary to Government Department of Personnel and Administrative Reforms (Service Rules)
-GOVERNMENT OF KARNATAKA NO: DCA 12 ARB 2007 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 18.01.2008
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, read with order of the president GSR 423 (E) dated 20.11.2007. I, Rameshwar Thakur, the Governor of Karnataka hereby make the following rules further to amend the Karnataka Government Business Rules (II), 2007, namely:-
-1. Title and Commencement:- 1) These rules may be called the Karnataka Government Business Rules (II), (First Amendment) Rules, 2007. 2) They shall come into force from the date of their publication in the Official Gazette.
-2. Amendment of rule 4.- In the Karnataka Government Business Rules (II), 2007, in rule 4, after sub-rule (4), the following proviso shall be inserted, namely:-“provided that the Advisor may delegate, by order, such of his powers to the Secretary as he considers it necessary, subject to the provisions of these rules. A copy of every order delegating power to the Secretary shall be submitted to the Governor.”
-RAMESHWAR THAKUR Governor of Karnataka. By Order and in the name of the president of India, (P. MARKANDEYA) Under Secretary to Government, Department of Personnel and Administrative Reforms (Service Rules-2).
-GOVERNMENT OF KARNATAKA NO: DCA 12 ARB 2007 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 02.04.2008
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, read with order of the president GSR 423 (E) dated 20.11.2007. I, Rameshwar Thakur, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government Business Rules (II), 2007, namely:-
-1. Title and Commencement:- 1) These rules may be called the Karnataka Government Business Rules (II), (Second Amendment) Rules, 2008. 2) They shall be come into force from the date of their publication in the Official Gazette.
-2. Amendment of rule 4.- In the Karnataka Government Business Rules (II), 2007, in rule 4, for the proviso to sub-rule (4), the following shall be substituted, namely:-“provided that, subject to the provisions of these rules, the Government may delegate, by order such of the powers of the Advisor to the secretary to the Government if it considers necessary. A copy of every order delegating power to the secretary shall be submitted to the Governor” By Order and in the name of the president of India, (P. MARKANDEYA) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2).
-GOVERNMENT OF KARNATAKA NO: DCA 11 ARB 2010 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 23.6.2011.
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and commencement.- (1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2011.
-2. Amendment of rule 60:- In rule 60 of the Karnataka Government (Transaction of Business) Rules, 1977, for sub-rule (1), the following shall be substituted, namely:-“(1) When a bill has been passed by both the Houses of Legislature, it shall be examined in the Department of Parliamentary Affairs and Legislation and shall be forwarded to the Governor with a report of the Secretary, Department of Parliamentary Affairs and Legislation as to the reasons, if any, why the Governor may declare his assent to the bill or why the Governor shall reserve the Bill for the consideration of the President of India.”
-GOVERNOR OF KARNATAKA By order and in the name of the Governor of Karnataka (P.MARKANDEYA) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
-GOVERNMENT OF KARNATAKA NO: DCA 16 ARB 2013 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 27.01.2014
-NOTIFICATION In exercise of the powers conferred by clauses (2) and
-(3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and commencement:- (1) These Rules may be called the Karnataka Government (Transaction of Business ) (Amendment) Rules, 2013.
-(2) They shall come into force on the date of their publication in the official Gazette.
-2. Amendment of rule 17:- In the Karnataka Government (Transaction of Business) Rules, 1977, in rule 17, in sub-rule (2), after first proviso the following proviso shall be inserted, namely:-“Provided further that no such decision would be taken if it does not satisfy the requirement of sub-section (4) of section 6 of the Karnataka Fiscal Responsibility Act, 2002”. By Order and in the name of the Governor of Karnataka (Dr. Mangala G.S) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules)
-GOVERNMENT OF KARNATAKA No. DCA 04 ARB 2011 Karnataka Government Secretariat Vidhana Soudha, Bangalore, Dated: 16.09.2014
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of the Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-1.. Title and commencement:- (1) These Rules may be called the Karnataka Government (Transaction of Business ) (Amendment) Rules, 2014.
-(2) They shall come into force on the date of their publication in the official Gazette.
-2. Amendment of Rule 61:- In Rule 61 of the Karnataka Government (Transaction of Business) Rules, 1977,-
-(1) in sub-rule (2), after the words “under sub-rule (1) the Administrative Department” the words “after bringing it to the notice of concerned minister” shall be inserted.
-(2) after sub-rule (2), the following shall be inserted, namely:-“(3) Whenever any Administrative Department issues notification to bring the provisions of any Act into force or any notification containing rules or amendment to any existing rules, ten Gazette copies of the same shall invariably be sent to the Department of Parliamentary Affairs.
-(4) Whenever it is required under any Act that any rule, order, notification issued shall be laid before each House of the Legislature such rule, order, notification issued shall be laid before each House of the State Legislature under intimation to the Department of Parliamentary Affairs.” By Order and in the name of the Governor of Karnataka (Dr. Mangala G.S) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules – 1)
-GOVERNMENT OF KARNATAKA NO: DPAR 10 ARB 2014 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 07.11.2014
-NOTIFICATION In exercise of the powers conferred by clauses (2) and
-(3) of the Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and commencement:- (1) These Rules may be called the Karnataka Government (Transaction of Business ) (Amendment) Rules, 2014.
-(2) They shall come into force on the date of their publication in the official Gazette.
-2. Amendment of First Schedule:- In the Karnataka Government (Transaction of Business) Rules, 1977, in the First Schedule in item 15, after the first proviso, the following proviso shall be inserted, namely,-“Provided further that if the original estimate of work is less than rupees five crores, but later if the revised estimate exceeds rupees five crores, then such case shall be brought before the Cabinet” By Order and in the name of the Governor of Karnataka (Dr. Mangala G.S) Under Secretary to Government Department of Personnel and Administrative Reforms ( Service Rules – 1)
-GOVERNMENT OF KARNATAKA NO: DPAR 10 ARB 2015 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 16.12.2015
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement:- (1) These rules may be called The Karnataka Government (Transaction of Business) (Amendment) Rules, 2015.
-(2) They shall come into force on the date of their publication in the Official Gazette.
-2. Amendment of the First Schedule:- In FIRST
-SCHEDULE to The Karnataka Government (Transaction of Business) Rules, 1977, in item 15, except in the proviso for the words “rupees five crores” the words “rupees ten crores” shall be substituted. Sd/-(VAJUBHAI VALA) GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka, (Dr. Mangala G.S) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-1)
-GOVERNMENT OF KARNATAKA NO: DPAR 07 ARB 2017 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated:25.09.2018
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules,1977, namely:-
-1. Title and Commencement:- 1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2017. 2) They shall come into force from the date of their publication in the Official Gazette.
-2. Substitution of expression:- In Karnataka Government (Transaction of Business) Rules, 1977, for the words “Department of Parliamentary Affairs and Legislation” wherever they occur, the words “Department of Parliamentary Affairs” shall be substituted. Sd/-(VAJUBHAI VALA) GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka (Gayathri M.R) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-1)
-GOVERNMENT OF KARNATAKA No: DPAR 10 ARB 2015 Karnataka Government Secretariat Vidhana Soudha, Bengaluru Dated: 03.04.2019
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely: -
-1. Title and commencement: - (1) These rules may be called The Karnataka Government (Transaction of Business) (Amendment) Rules, 2019.
-(2) They shall come into force from the date of their publication in the Official Gazette.
-2. Amendment of the First Schedule: - In the FIRST
-SCHEDULE to the Karnataka Government (Transaction of Business) Rules, 1977, for item 15 and the entries relating thereto and for the first and second provisos the following shall be substituted, namely, -“15. Administrative approval of work estimates, where, -
-(i) original estimates exceed rupees ten crores; or
-(ii) original estimates does not exceed rupees ten crores; but the revised estimate exceeds rupees ten crores; or
-(iii) original estimate exceeds rupees ten crores and revised estimates exceed the original estimates by twenty five percent or rupees ten crores whichever is less.” Sd/-(VAJUBHAI VALA) GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka (A.V. Shylaja) Under Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
-GOVERNMENT OF KARNATAKA NO: DPAR 15 ARB 2018 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 21.11.2019
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement.- (1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2019.
-(2) They shall come into force from the date of their publication in the Official Gazette.
-2. Amendment of rule 2.- In the Karnataka Government (Transaction of Business) Rules, 1977 (hereinafter referred to as the said rules) in rule 2,-
-(i) in clause (e), after the words “Secretary means”, the words "an Additional Chief Secretary or,” shall be inserted.
-(ii) after clause (e), the following shall be inserted, namely:-“(ea) Secretary of the Legislature means a Secretary, The Karnataka Legislative Assembly or The Karnataka Legislative Council, as the case may be.”
-3. Amendment of rule 8.-In rule 8 of the said rules,-
-(i) for the words “Development Commissioner-cum-Agricultural Production Commissioner”, wherever they occur, the words “Additional Chief Secretary-cum-Development Commissioner”, shall be substituted.
-(ii) in sub-rule (2), after the words “Command Area Development”, the words “Disaster Management, Minority Welfare, Haj and Wakf Department, Backward classes Welfare Department”, shall be inserted.
-4. Amendment of rule 10.- In rule 10 of the said rules,-
-(i) in sub-rule (1), for the words and figures "without prejudice to the provisions of rules 13 and 17" the words and figures "subject to the provisions of this rule and rule 13, 17 and 21" shall be substituted.
-(ii) in sub-rule (2), for the word and figure "rule 17" the word and figures "rule 17 and 21" shall be substituted.
 5. Omission of rule 14.- Rule 14 of the said rules shall be omitted.
+
+## Provision 6
+
 6. Amendment of rule 15.- In rule 15 of the said rules, after sub-rule (3), the following proviso shall be inserted, namely,-“Provided that concerned Administrative Department shall provide the required papers, with the prior approval of the Minister-in-charge.”
+
+## Provision 7
+
 7. Amendment of rule 17.- In rule 17 of the said rules, in sub-rule (4), for the words “in audit” the words “subject to audit” shall be substituted.
+
+## Provision 8
+
 8. Amendment of rule 18.- In rule 18 of the said rules, the words, brackets, letter and figure “or for grant of leave for a part or whole of the period of extended service accruing under the proviso to clause (a) of rule 95 of Karnataka Civil Services Rules which amounts to extension of service.” shall be omitted.
+
+## Provision 9
+
 9. Amendment of rule 19.-In rule 19 of the said rules,-
 (i) sub-rule (1) shall be renumbered as rule 19;
 (ii) in rule 19 as so renumbered, for the words "signature of a Principal Secretary, a secretary, an Additional Secretary, a Special Secretary" the words "signature of an Additional Chief Secretary, a Principal Secretary, a Secretary, a special Secretary, an Additional Secretary" shall be substituted.
 (iii) Sub-rule (2) shall be renumbered as rule 19A.
+
+## Provision 10
+
 10. Amendment of rule 20.- In rule 20 of said rules, after sub-rule(2), the following shall be inserted, namely,-“(3) When the rules are framed by the State Government under the Constitution of India or any Central Act such rules shall be framed with the approval of the Cabinet. When the rules are framed under the State Acts such rules shall be framed with the approval of the minister concerned:
 Provided that, any rules proposed to be framed or amended under a State act, which has greater impact on the public shall be framed after approval of the Cabinet. The Secretary of the concerned department after consulting the Minister in Charge shall decide whether any amendment of rules are framing of rules requires a detailed discussion in the Cabinet. In such cases it shall be submitted to the Chief Minister through the Minister concerned. The decision of the Chief Minister regarding requirement of approval of cabinet shall be final.”
+
+## Provision 11
+
 11. Amendment of rule 24.- In rule 24 of the said rules, in sub-rule (1) for the words “Cabinet Minister”, the words “Cabinet Ministers” shall be substituted.
 12. Amendment of rule 26:- for rule 26 of the said rules the following shall be substituted, namely;-“26. The department concerned shall forward to the Secretary to the Cabinet a copy of the memorandum and the requisite number of copies of other papers relevant thereto atleast three days before the date appointed for the meeting.”
+
+## Provision 13
+
 13. Amendment of rule 27.- In rule 27 of the said rules,-in sub-rule (5) for the words “on tour” the words “not able to be present himself at the meeting of the Cabinet” shall be substituted.
+
+## Provision 14
+
 14. Amendment of rule 28.- In rule 28 of the said rules, in sub-rule (1), for the words “Cabinet Ministers”, the words “Cabinet Minister” shall be substituted.
+
+## Provision 15
+
 15. Amendment of rule 29.- for rule 29 of the said rules the following shall be substituted, namely,-“29. (1) the decision of the cabinet relating to each case shall be separately recorded and shall be placed with the record of the case an extract of the decision shall be sent to the Secretary of the Department concerned for necessary action.
 (2) When a case has been decided by the cabinet the Secretary of the Department shall take action to give effect to the decision.”
+
+## Provision 16
+
 16. Amendment of rule 36.- In rule 36 of the said rules, after the words “the Secretary of the Department” the words “through the Minister” shall be inserted.
+
+## Provision 17
+
 17. Amendment of rule 43.- In rule 43 of the said rules, in sub-rule (2), clause (a) and the entries relating thereto shall be omitted.
-18. Amendment of rule 45A.- In rule 45A of the said rules, in sub-rule (2), for the words “five crores” the words “ten crores” shall be substituted.
+
+## Provision 19
+
 19. Amendment of rule 53.- In rule 53 of the said rules,-
 (i) in sub-rule (2) to (4) shall be omitted.
 (ii) after sub-rule(5) the following proviso shall be inserted, namely;-“Provided that when the need for action is so urgent that prior consultation is not possible, in such cases the Government of India shall be informed of it as soon as possible.”
 (iii) In sub-rule(6), for the words and figures “Sub-rules (2), or addressed under sub-rule (4) or (5) the administrative department principally concerned.” The words “The Department of Parliamentary affairs and Legislation shall after obtaining information from the administrative department concern.” Shall be substituted;-
+
+## Provision 20
+
 20. Insertion of new rules 56A and 56B.- After rule 56 of the said rules, the following shall be inserted, namely:-“56A. Whenever any financial Bill or Money Bill or amendment making provision for any of the matters specified in sub-clauses (a) to (f) of clause (1) of article 199 are to be introduced or moved in the Legislature, the Department of Parliamentary Affairs and Legislation shall obtain the recommendation of the Governor under clause (1) and (3) of Article 207 of the Constitution.
 56B. When a Bill which, if enacted and brought into operation, would involve expenditure from the Consolidated Fund of the State and provided provision is made in the Budget, the Department of Parliamentary Affairs and Legislation shall obtain the recommendation of the Governor under clause (3) of Article 207 of the Constitution.”
+
+## Provision 21
+
 21. Amendment of rule 60.- In rule 60 of the said rules, after sub-rule (4), the following shall be inserted, namely: -“(4A). In case assent of the President is obtained a copy of the same shall be communicated to the Governor and the Legislature after publication in the official Gazette.
 (4B). If assent to the Bill is withheld under Article 201 of the Constitution by the President, the same shall be intimated to the Governor, the Legislature and the concerned Administrative Department.
 (4C) Whenever the cabinet decides to withdraw a Bill pending before the Governor or the President for valid reasons the same shall also be informed to the Governor and the state legislature after it is so withdrawn."
+
+## Provision 22
+
 22. Substitution of expression.- In the said rules, for the words “Department of Parliamentary Affairs” wherever they occur, the words “Department of Parliamentary Affairs and Legislation” shall be substituted.
+
+## Provision 23
+
 23. Amendment of rule 65.- In rule 65 of said rules, for the words “Assistant Advocate General”, the words, “Additional Advocate-General” shall be substituted.
+
+## Provision 24
+
 24. Amendment of rule 66.- In rule 66 of the said rules, for the words “the Land Acquisition Act”, the words and figures “the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013” shall be substituted.
+
+## Provision 25
+
 25. Amendment of rule 67.- In rule 67 of the said rules, for the words and figure “the Notification under section 4 of the said Act will be issued by the Revenue Department without any further consultation with the Administrative Department of the Secretariat”, the following shall be substituted, namely:-“The Revenue Department shall issue notification under section 10A of the said act exempting the project were the social impact assessment is not necessary and in such cases the permission for issue of the notification under section 11 of the said act shall be issued by the Revenue Department without any further consultation with administrative department of the Secretariat.
 Provided that in cases where exemption under section 10A is not issued, the Revenue Department shall ensure that social impact assessment is completed by the Deputy Commissioner within 6 months.”
+
+## Provision 26
+
 26. Insertion of new rule 67A.- After rule 67 of the said rules, the following shall be inserted, namely;-“67A. In cases where social Impact Assessment is necessary and where a preliminary notification under section 11 is not issued within twelve months from the date of appraisal of the Social Impact Assessment report submitted by the Expert Group under section 7, then, such report shall be deemed to have lapsed and a fresh Social Impact Assessment shall be required to be undertaken prior to acquisition proceedings under section 11.
 Provided that the Revenue Department, shall have the power to extend the period of twelve months, if in its opinion circumstances exist justifying the same.
 Provided further that any such decision to extend the period shall be recorded in writing and the same shall be notified and be uploaded on the website of the authority concerned.
+
+## Provision 27
+
 27. Insertion of new rule 68A.- After rule 68 of the said rules, the following shall be inserted, namely:-“68A. (1) Upon the Publication of the preliminary notification under sub-section (1) of section 11 by the Deputy Commissioner, the Administrator for Rehabilitation and Resettlement shall conduct a survey and undertake a census of the affected families, under sub-section (1) of section 16 of the said Act, in such manner and within such time as prescribed. Under sub-section (1) and (2) of section 17 of said Act, the deputy Commissioner shall review the draft scheme submitted under sub-section (6) of section 16 by the Administrator. The “Rehabilitation and Resettlement Committee” shall review the implementation of the schemes at the project level constituted under section 45.
 (2) The deputy Commissioner shall submit the draft Rehabilitation and Resettlement Scheme with his suggestions to the Commissioner, Rehabilitation and Resettlement for approval of the Scheme.
 (3) Under sub-section (1) of section 19 of the said Act, when the revenue Department is satisfied, after considering the report, if any, made under sub-section (2) of section 15, that any Particular land is needed for a public purpose, a declaration shall be made to that effect, along with a declaration of an area identified as the “resettlement area” for the purposes of rehabilitation and resettlement of the affected families, under the hand and seal of the Secretary to Government, Revenue Department or of any other officer duly authorized to certify its orders and different declarations may be made from time to time in respect of different parcels of any land covered by the same preliminary notification irrespective of whether one report or different reports has or have been made (wherever required).”
+
+## Provision 28
+
 28. Amendment of rule 69.- In rule 69 of the said rules,-
 (i) For the words, figure and letter “under section 5-A, the words and figures “under section 15, 16 and 17” shall be substituted;
 (ii) For the word “will” in two places where they occur, the word “shall” be substituted; and
 (iii) For the words and figure “under section 6”, the words and figure “under section 19” shall be substituted.
+
+## Provision 29
+
 29. Amendment of rule 70.- In rule 70 of the said rules,-
 (i) for the word “should” the word “shall” shall be substituted.
 (ii) After the words “the objections raised,” the words “upon such report” shall be inserted.
+
+## Provision 30
+
 30. Amendment of rule 71.- In rule 71 of the said rules,-
 (i) for the words, figure and letter “under section 5-A”, the words, brackets and figures, “under sub-section
 (1) of section 15” shall be substituted; and
 (ii) for the words “will”, the word “shall” shall be substituted.
+
+## Provision 31
+
 31. Substitution of rule 72.- For rule 72 of the said rules, the following shall be substituted, namely:-“72. Where the Revenue Department proposes to effect any modification in the proposals approved by the Department sponsoring acquisition, either at the stage of consideration of the report under sub-section (1) of section 15, sections 16 and 17 of the said Act or in proceedings initiated on an application under section 36 of the said Act, the papers shall be transferred to the Administrative department concerned in the Secretariat for obtaining final orders of the Minister-in-Charge and returning the papers to the Revenue Department for further action in accordance with such decision within the prescribed time.”
+
+## Provision 32
+
 32. Amendment of rule 75.- In rule 75 of the said rules, for the words “Deputy Secretary”, in two places where they occur, the words “an officer not below the rank of Deputy Secretary” shall be substituted.
+
+## Provision 33
+
 33. Amendment of rule 76.- In rule 76 of the said rules, in sub-rule (2) for the words “Additional Secretary” the words “Special Secretary, the Additional Secretary” shall be substituted.
+
+## Provision 34
+
 34. Substitution of rule 79.- For rule 79 of the said rules, the following shall be substituted, namely:-“79. The Government of Karnataka (Consultation with financial Advisors) Rules, 1982 and orders or circulars issued by the Finance Department, regarding duties and responsibilities of Financial Advisors referred to in clause (ii) of para 80 of the Karnataka Government Secretariat Manual of Office Procedure (Revised) 2005, shall continue to remain in force and be deemed to have been made under rules 45 and sub-rule (3) of rule 46 of these rules."
+
+## Provision 35
+
 35. Amendment of First Schedule.- In the First Schedule to the said rules,-
 (1) in item 12,-a) for the words “in accordance with”, the words “covered by” shall be substituted. b) for the words “or the monetary value of which exceeds rupees fifty lakhs”, the words “except cases pertaining to grant of land to other Government Departments, Corporations, Local bodies for public purpose for value of land up to rupees five crores.” shall be substituted.
 (2) item 13 and the entries relating thereto shall be omitted.
@@ -419,43 +323,11 @@ Explanation.- Scale based items are those being procured by the departments like
 (6) in item 23, the words and letter "or Group B" shall be omitted.
 (7) after item 37, the following shall be inserted, namely.-“38. Approval of/addition/deletion of area to Wildlife Sanctuaries, Conservations Reserves and Eco sensitive Zones.
 39. Framing or amending rules under the central or State Act which attracts sub rule (3) of rule 20 of these rules.”
+
+## Provision 36
+
 36. Amendment of Second Schedule.- In the Second Schedule to the said rules, in item 15, after sub-item (c), the following shall be inserted, namely:-“(d) Recommendation for the Office of the Chairman and Members of the Karnataka State Administrative Tribunal to the Central Government; and
 (e) Chairman and Members of any other Commission, Authority, Tribunal or Committees created by Statute.” Sd/-(VAJUBHAI VALA) GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka (CHANDRAHAS G TALUKAR) Deputy Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
 GOVERNMENT OF KARNATAKA NO: DPAR 1 ARB 2020 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 03.04.2020
 NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement. - (1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2020.
-(2) They shall come into force from the date of their publication in the official Gazette.
-2. Amendment of First Schedule.- In the First Schedule to the Karnataka Government (Transaction of Business) Rules, 1977,-
-(i) In item 15A,-
-(a) In clause (2), after the words, “goods and services”, the words “exceeding rupees ten crores,” shall be inserted.
-(ii) In item 18 and entries relating thereto, the following shall be substituted, namely:-
-18. Proposal for re-employment of a persons who has retired, excluding re-employment of retired Government servants against sanctioned posts in the establishment of Ministers on contract or re-employment of retired Government Servants consequent upon revision of date of birth or re-employment of teachers in the Education Department till end of the academic term”. Sd/-(GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka (CHANDRAHAS G TALUKAR) Deputy Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
-GOVERNMENT OF KARNATAKA NO: DPAR 8 ARB 2020 Karnataka Government Secretariat Vidhana Soudha, Bangalore Dated: 12.11.2020
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement.- (1) These rules may be called The Karnataka Government (Transaction of Business) (Amendment) Rules, 2020.
-(2) They shall come into force from the date of their
-2. Amendment of Schedule.- In the Karnataka Government (Transaction of Business) Rules, 1977,-
-(a) In the First schedule, under the heading (CASES
-WHICH SHALL BE BROUGHT BEFORE THE CABINET), after item 17 and the entries relating thereto, the following proviso shall be inserted, namely:-“Provided that, in case of framing or amending rules pertaining to method of Recruitment only such proposals which are recommended as proposal of minor importance by the Cadre Review Committee headed by the Additional Chief Secretary to Government, Department of Personnel and Administrative Reforms need not be placed before the Cabinet for approval. They shall be processed as per entry 22A of the second schedule”; and
-(b) In the Second schedule, under the heading (CASES WHICH SHALL BE SUBMITTED TO THE CHIEF MINISTER), after item 22 and the entries relating thereto, the following item shall be inserted, namely:-"22A. The proposal for amendment of Cadre and recruitment rules which are of minor importance, to be submitted through Minister concerned excluding the proposals of amendment of rules regulating the recruitment and conditions of service of persons serving in connection with the affairs of the State covered under item number 17 of the First Schedule." Note: If the department and the Cadre Review Committee under the Chairmanship of Additional Chief Secretary to Government, Department of Personnel and Administrative Reforms decides that the proposed amendment of Cadre and Recruitment rules is of minor importance the approval of the Chief Minister shall be obtained for such proposal in file through the Minister concerned and the Chief Secretary." Sd/-(VAJUBHAI VALA) GOVERNOR OF KARNATAKA. By Order and in the name of the Governor of Karnataka (CHANDRAHAS G TALUKAR) Deputy Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2) Government of Karnataka No. DPAR 15 ARB 2020 Karnataka Government Secretariat, Vidhana Soudha, Bengaluru, dated: 21.12.2020
-NOTIFICATION In exercise of the powers conferred by clauses (2) and (3) of Article 166 of the Constitution of India, the Governor of Karnataka hereby makes the following rules further to amend the Karnataka Government (Transaction of Business) Rules, 1977, namely:-
-1. Title and Commencement.- (1) These rules may be called the Karnataka Government (Transaction of Business) (Amendment) Rules, 2020.
-(2) They shall come into force from the date of their publication in the Official Gazette.
-2. Amendment of rule 6.- In the Karnataka Government (Transaction of Business) Rules, 1977 (hereinafter referred to as the said rules), in rule 6,-
-(i) in sub-rule (2),-
-(a) for the words "brought to his personal notice", the words "submitted for orders", shall be substituted;
-(b) after the words "such standing orders", the words "orders delegating powers", shall be inserted; and
-(ii) after sub-rule (2), the following shall be inserted, namely:-"(3) A Minister may by order delegate any of his powers to the secretary of the department"
-3. Amendment of rule 17.- In rule 17 of the said rules, in sub-rule (2) the following proviso shall be inserted, namely:-"Provided that, where the Finance Department has not given its concurrence but the administrative department intends to proceed with the case and decides to place it before the cabinet, such proposals shall invariably be sent to Finance Department for perusal before submitting it to the Secretary to Cabinet."
-4. Amendment of rule 27.- In rule 27 of the said rules, in sub-rule (2),-
-(i) for the word "giving", the word "containing", shall be Substituted; and
-(ii) the words and figures "as have not been already circulated under rule 26", shall be omitted.
-(iii) After sub-rule (2) the following proviso shall be inserted. “Provided that once an Agenda paper containing the cases to be discussed at the meeting of the cabinet is issued by the Secretary to Cabinet with the approval of the Chief Minister and sent to the members of Council of Ministers, no subject shall be included in additional Agenda unless the concerned Secretary submits a note explaining the urgency for placing it before the meeting and the Chief Minister approves the same in writing for inclusion in the additional Agenda.” Sd/-(VAJUBHAI VALA)
-GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka (Chandrahas G. Talukar) Deputy Secretary to Government Department of Personnel and Administrative Reforms (Service Rules-2)
-
-**Citation candidates**
-
-- [[Provisions/karnataka/1962-karnataka-the-karnataka-land-reforms-act-7d5b88217f-dce513e27d14#Provision 109]]
-- [[Statutes/karnataka/1957-karnataka-karnataka-civil-services-classification-control-and-appeal-r-5950a0efee-0427269c71d7]]
-- [[Statutes/karnataka/2002-karnataka-the-karnataka-fiscal-responsibility-act-3c80d6f8f2-32f7ad1728f9]]
 

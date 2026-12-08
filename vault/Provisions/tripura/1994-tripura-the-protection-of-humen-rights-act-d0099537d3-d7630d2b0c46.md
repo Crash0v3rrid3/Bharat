@@ -40,11 +40,6 @@ Provided that it shall apply to the State of Jammu and Kashmir only in so far as
 CHAPTER II
 THE NATIONAL HUMAN RIGHTS COMMISSION
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 3]]
-- [[Provisions/central/1992-the-national-commission-for-minorities-act-4c049b4ce4-06e42e55f5ec#Provision 3]]
-
 ## Provision 3
 
 3. Constitution of a National Human Rights Commission.—(1) The Central Government shall constitute a body to be known as the National Human Rights Commission to exercise the powers conferred upon, and to perform the functions assigned to, it under this Act.

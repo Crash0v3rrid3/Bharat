@@ -53,10 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (16) “incumbrance” means a charge upon or claim against land arising out of a private grant or contract: and
 (17) “survey-mark” includes boundary-mark.
 
-**Citation candidates**
-
-- [[Provisions/central/1873-the-northern-india-canal-and-drainage-act-89dea259b8-9c0cd48fa27b#Provision 59]]
-
 ## Provision 4
 
 4. Exclusion of certain land from operation of Act.—(1) Except so far as may be necessary for the record, recovery and administration of viIlage-cesses, nothing in this Act applies to land which is occupied as the site of a town or village and is not assessed to land-revenue.
@@ -514,7 +510,6 @@ Provided that land shall not be sold for the recovery of—
 
 **Citation candidates**
 
-- [[Provisions/central/1872-the-punjab-laws-act-ebb0346080-13f4d4b53c2e#Provision 35]]
 - [[Provisions/central/1887-the-punjab-land-revenue-act-401ad33887-14628fa7c683#Provision 72]]
 
 ## Provision 76

@@ -363,10 +363,6 @@ MISCELLANEOUS
 
 48. Failure to give information.—Any person who without just cause fails to communicate information in his possession regarding an outbreak of fire shall be deemed to have committed an offence punishable under the first part of Section 176 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 49
 
 49. Failure to take precautions.—Whoever fails without reasonable cause to comply with any of the requirements specified in a notification issued under sub-section (1) of Section 25 or a direction issued under sub-section (2) of that section shall be punishable with fine which may extend to ` 1000 (Rs. one thousand) or with imprisonment for a term which may extend to three months, or with both and where the offence is a continuing one, with a further fine which may extend to five hundred rupees for every day after the first during which such offence continues.
@@ -402,6 +398,9 @@ Provided that no offence shall be compoundable which is committed by failure to 
 ## Provision 56
 
 56. Cognizance for prosecution.—No court shall proceed to the trial of an offence under this Act, except on the complaint of, or upon information received from, the Director or the officer authorized by him in this behalf.
+
+## Provision 57
+
 57. Jurisdiction.-No court inferior to that of a Judicial Magistrate first class shall try an offence punishable under this Act.
 
 ## Provision 58
@@ -419,10 +418,6 @@ Provided that no offence shall be compoundable which is committed by failure to 
 ## Provision 61
 
 61. Officers to be public servants.—- Every officer acting under the provisions of this Act shall be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 62
 

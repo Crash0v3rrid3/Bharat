@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 PART III
 REPRESENTATION IN THE LEGISLATURES The Council of States
 
-**Citation candidates**
-
-- [[Statutes/central/1966-the-punjab-reorganisation-act-9f2734d1a5-926d6e3c9fc9]]
-
 ## Provision 5
 
 5. Amendment of Fourth Schedule to the Constitution.—On and from the appointed day, in the Fourth Schedule to the Constitution, in the Table,—
@@ -44,10 +40,6 @@ REPRESENTATION IN THE LEGISLATURES The Council of States
 8. Allocation of seats in the existing House of the People. Omitted by the State of Himachal, Pradesh (Amendment) Act, 1971 (15 of 1971), s. 2 (w.e.f. 5-1-1971).
 9. Provision as to sitting members. Omitted by s.2, ibid. (w.e.f. 5-1-1971). The Legislative Assembly
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 27A]]
-
 ## Provision 10
 
 10. Provision as to Legislative Assembly as constituted on the appointed day.—(1) On and from the appointed day, the total number of seats in the Legislative Assembly of the State of Himachal Pradesh to be filled by persons chosen by direct election from Assembly constituencies shall be sixty and the number of seats to be reserved for the Scheduled Castes and for the Scheduled Tribes of that State shall be fourteen and three respectively; and the Second Schedule to the Representation of the People Act, 1950 (43 of 1950), shall be deemed to be amended accordingly.
@@ -58,10 +50,6 @@ REPRESENTATION IN THE LEGISLATURES The Council of States
 ## Provision 11
 
 11. Duration of Legislative Assembly.—The period of five years referred to in clause (1) of article 172 shall, in the case of the Legislative Assembly of the State of Himachal Pradesh, be deemed to have commenced on the day on which the duration of the existing Legislative Assembly of the Union territory of Himachal Pradesh commenced under section 5 of the Government of Union Territories Act, 1963 (20 of 1963).
-
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
 
 ## Provision 12
 
@@ -220,10 +208,6 @@ Provided that the Governor of Himachal Pradesh may, after the appointed day, aut
 (a) declare any expenditure incurred out of the Consolidated Fund of the existing Union territory of Himachal Pradesh on any service in respect of any period prior to the appointed day during the financial year 1970-71 or in respect of any earlier financial year in excess of the amount granted for that service and for that year as disclosed in the reports referred to in sub-section (1) to have been duly authorised, and
 (b) provide for any action to be taken on any matter arising out of the said reports.
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 35
 
 35. Allowances and privileges of Governor of Himachal Pradesh.—The allowances and privileges of the Governor of Himachal Pradesh shall, until provision in that behalf is made by Parliament by law under clause (3) of article 158, be such as the President may, by order, determine.
@@ -294,10 +278,6 @@ Provided that no directions shall be issued under this section after the expiry 
 Provided further that nothing in this section shall affect the operation of section 82 of the Punjab Reorganisation Act, 1966 (31 of 1966).
 (2) The provisions of this section shall not apply in relation to persons to whom the provisions of sections 39 and 40 apply.
 
-**Citation candidates**
-
-- [[Provisions/central/1966-the-punjab-reorganisation-act-9f2734d1a5-926d6e3c9fc9#Provision 82]]
-
 ## Provision 42
 
 42. Other provisions as to services.—(1) Nothing in this section or sections 40 and 41 shall be deemed to affect on or after the appointed day the operations of the provisions of Chapter I of Part XIV of the Constitution in relation to determination of the conditions of service of persons serving in connection with the affairs of the State of Himachal Pradesh:
@@ -332,10 +312,6 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 47. Amendment of Act 37 of 1956.—On and from the appointed day, in clause (a) of section 15 of the States Reorganisation Act, 1956,—
 (i) for the word “Punjab”, the words “Punjab, Himachal Pradesh” shall be substituted;
 (ii) for the words “Himachal Pradesh and Chandigarh”, the words “and Chandigarh” shall be substituted.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 48
 

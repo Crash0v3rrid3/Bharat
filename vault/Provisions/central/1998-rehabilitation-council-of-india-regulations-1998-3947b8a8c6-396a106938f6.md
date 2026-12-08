@@ -27,7 +27,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 19. Records of service.—The Council shall maintain the service book, confidential reports and other service records of the Member-Secretary, officers and other employees in accordance with the provisions of Supplementary Rules. DR. B. P. YADAV, Chairman New Delhi, the 22nd April, 1998 F. No. 5-62/93-RCI.—In exercise of the powers conferred by sub-section (1) of Section 21 and Section 29 of the Rehabilitation Council of India Act, 1992 (34 of 1992) the Rehabilitation Council of India with the previous sanction of the Central Government hereby makes the following regulations namely:—
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-rehabilitation-council-of-india-act-d26ecdcc0b-47ef26573328#Provision 29]]
-

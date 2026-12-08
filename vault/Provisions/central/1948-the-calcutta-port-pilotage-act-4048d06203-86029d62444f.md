@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) “Commissioners'' means the Commissioners for the Part of Calcutta incorporated under the Calcutta Port Act, 1890 (Ben, Act 3 of 1890);
 (c) “Hooghly area” means the part, of the Hooghly River extending from the Port of Calcutta to the sea to which section 31 of the Indian Ports Act, 1908 ( 15 of 1908), has been extended.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 31]]
-
 ## Provision 3
 
 3. Commissioners’ duty to maintain pilots.—As from the appointed day it shall be the duty of the Commissioners to maintain pilots for the safe navigation of vessels in the Hooghly area and the Commissioners shall be bound to maintain a sufficient number of pilots for the purpose as may be prescribed by the Central Government from time to time.
@@ -51,10 +47,6 @@ Provided that any such order made by the Commissioners shall, as respects any of
 
 7. Pilot age fees and fines and penalties levied under the Act.—All fees for pilotage and all fines and penalties levied under this Act from pilot or other persons employed in the pilot service, except fines and penalties imposed by a Court, shall be accounted for and expended by the Commissioners in accordance with the provisions of section 36 of the Indian Ports Act, 1908 (15 of 1908).
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 36]]
-
 ## Provision 8
 
 8. Expenditure in pilotage account.— Repealed by the Port Trust and Ports (Amendment) Act, 1951 (35 of 1951), s. 194 (w.e.f. 16-7-1951).
@@ -62,10 +54,6 @@ Provided that any such order made by the Commissioners shall, as respects any of
 ## Provision 9
 
 9. Power to transfer moneys from the general account to pilot age account and vice versa.—The Commissioners shall have the power, with the previous sanction of the Central Government, to apply any sum out of the moneys credited to the general account towards meeting deficits, if any, in the pilotage account maintained under section 36 of the Indian Ports Act, 1908 (15 of 1908) and to transfer the whole or part of the surplus funds, if any, in such pilot age account to the general account.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 36]]
 
 ## Provision 10
 

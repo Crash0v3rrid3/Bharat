@@ -53,10 +53,6 @@ Explanation.—For the removal of doubts, it is hereby clarified that the expres
 Explanation.—For the removal of doubts, it is hereby clarified that the expression “tax arrear” shall not include and shall be deemed never to have been included any sum payable either by way of tax, penalty or interest pursuant to an order passed by the Settlement Commission under Chapter XIX-A of the Income-tax Act.
 (2) The words and expressions used herein and not defined but defined in the Income-tax Act shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 144C]]
-
 ## Provision 3
 
 3. Amount payable by declarant.—Subject to the provisions of this Act, where a declarant files under the provisions of this Act on or before the such date as may be notified, a declaration to the designated authority in accordance with the provisions of section 4 in respect of tax arrear, then, notwithstanding anything contained in the Income-tax Act or any other law for the time being in force, the amount payable by the declarant under this Act shall be as under, namely:— SI. NO Nature of tax arrear. Amount payable under Amount payable under this Act on or before the this Act on or after the 31st day of December, 1st day of January, 2020 or such later date 2021 or such later date as may be notified. as may be notified but on or before the last date. the aggregate of the
@@ -117,10 +113,6 @@ Provided that—
 (c) to any person in respect of whom prosecution for any offence punishable under the provisions of the Unlawful Activities (Prevention) Act, 1967 (37 of 1967), the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985), the Prevention of Corruption Act, 1988 (49 of 1988), the Prevention of Money Laundering Act, 2002 (15 of 2003), the Prohibition of Benami Property Transactions Act, 1988 (45 of 1988) has been instituted on or before the filing of the declaration or such person has been convicted of any such offence punishable under any of those Acts;
 (d) to any person in respect of whom prosecution has been initiated by an Income-tax authority for any offence punishable under the provisions of the Indian Penal Code (45 of 1860) or for the purpose of enforcement of any civil liability under any law for the time being in force, on or before the filing of the declaration or such person has been convicted of any such offence consequent to the prosecution initiated by an Income tax authority;
 (e) to any person notified under section 3 of the Special Court (Trial of Offences Relating to Transactions in Securities) Act, 1992 (27 of 1992) on or before the filing of declaration.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-special-court-trial-of-offences-relating-to-transactions-in-securi-64a9dfa1d0-d85cf96b493c#Provision 3]]
 
 ## Provision 10
 

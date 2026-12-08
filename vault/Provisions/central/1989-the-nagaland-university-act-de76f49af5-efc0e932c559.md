@@ -42,10 +42,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (u) “teachers of the University” means Professors, Readers, Lecturers and such other persons as may be appointed for imparting instruction or conducting research in the University or in any College or Institution maintained by the University and are designated as teachers by the Ordinances;
 (v) “University” means the Nagaland University established under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1973-the-north-eastern-hill-university-act-d620a04a4d-c3d5193001fb]]
-
 ## Provision 3
 
 3. The University.—(1) There shall be established a University by the name of “Nagaland University”.

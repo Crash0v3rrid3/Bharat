@@ -230,10 +230,6 @@ MISCELLANEOUS
 
 31. Chairperson, members and staff of the Board to be public servants.—The Chairperson, members and the staff of the Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 32
 
 32. Protection of action taken in good faith.—No suit, or other legal proceedings shall lie against the Government, Board or any member or staff thereof in respect of anything which is done in good faith or purported to be done under this Act, rules or regulations made thereunder.

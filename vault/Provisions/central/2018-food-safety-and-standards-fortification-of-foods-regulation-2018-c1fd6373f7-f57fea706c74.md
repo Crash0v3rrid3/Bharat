@@ -11,6 +11,12 @@ Original: [[Statutes/central/2018-food-safety-and-standards-fortification-of-foo
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) These regulations may be called the Food Safety and Standards (Fortification of Foods) Regulations, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette and Food Business Operator shall comply with all the provisions of these regulations by 1st January, 2019.
+(3) The provisions of these regulations shall supersede standards on fortification of food set out in any regulations, orders, or guidelines issued under the Act thereunder save as regards regulations on nutraceuticals and foods for Special Dietary Uses.
+
 ## Provision 2
 
 2. Definitions. – (1) In these regulations, unless the context otherwise requires: -
@@ -23,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) “quality assurance” means the systematic measures applied and steps taken by manufacturers and packers of fortified food throughout the manufacturing or packing process to ensure that the finished food complies with the provisions of the Act and regulations and standards specified thereunder;
 (h) “staple foods” means articles of food intended for mass consumption on a daily basis and include rice, wheat, wheat flour, atta, maida, oil, salt, milk, and such other articles of food as may be designated staple foods under these regulations;
 (2) All other words and expressions used and, not defined in these regulations shall have the meanings assigned to them in the Act, rules or regulations made thereunder. PART 2: STANDARDS ON FORTIFICATION
+
+## Provision 3
+
 3. General principles.-(1) Micronutrients may be appropriately added to foods for the purpose of contributing to any of the following as mentioned in Schedule-I:
 (a) Preventing or reducing the risk of, or correcting, a demonstrated deficiency of one or more micronutrients in the population or specific population group;
 (b) reducing the risk of, or correcting, inadequate nutritional status of one or more micronutrients in the population or specific population group;
@@ -32,8 +41,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) When fortification of a food is made mandatory, it shall be based on severity and extent of public health need as demonstrated by generally accepted scientific evidence.
 (3) The Food Authority may, specify mandatory fortification of any staple food on direction of the Government of India.
 (4) Wherever “Iron (As Fe)” is used as a source of nutrient, heme iron shall not be used in any form in any article of food.
+
+## Provision 4
+
 4. Compliance with Standards on Micronutrient Content in Fortified Food.-
 (1) Any manufacturer who fortifies any food shall ensure that the level of micronutrient in such fortified food does not fall below the minimum level specified in Schedule- I. PART 3: GENERAL OBLIGATIONS
+
+## Provision 5
+
 5. Quality Assurance.- (1) Every manufacturer and packer of fortified food shall give an undertaking on quality assurance and submit evidence of steps taken in this regard to the Food Authority or such other authority which the Food Authority may designate.
 (2) The undertaking shall be given twice a year and shall include, the following, namely:-
 (a) certification by a food laboratory notified by the Food Authority that the fortified food is in compliance with the provisions of the Act and regulations and standards specified therein;
@@ -43,6 +58,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) regular audit of technical equipment and processes;
 (f) such good manufacturing practices, as may be specified by the Food Authority from time to time.
 (g) provisions for the reference of the purity criteria of micronutrients, generally accepted by pharmacopoeias, namely, Indian Pharmacopoeia, British Pharmacopoeia, Food Chemical Codex, Joint Food and Agriculture Organization or World Health Organisation Expert Committee on Food Additives or CODEX Alimentarius may be adopted by food Business operators.
+
+## Provision 6
+
 6. Compliance with the generally applicable provisions of the Act, Regulations and Standards.- All fortified food, whether voluntarily fortified or required to undergo mandatory fortification shall be manufactured, packed, labeled, handled, distributed and sold, whether for profit or under a Government-funded programme, only in compliance with the standards specified under the provisions of the Act and regulations made thereunder.
 
 ## Provision 7
@@ -52,6 +70,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) provisions of the Food Safety and Standards (Packaging and Labeling) Regulations, 2011, shall also apply to the fortified foods.
 (4) Every package of food, fortified with Iron shall carry a statement “People with Thalassemia may take under medical supervision”.
 (5) All manufacturers and packers of fortified food complying with the provisions of the Act and rules or regulations made thereunder on fortified food shall be permitted to make a nutrition claim in relation to an article of fortified food under the Food Safety and Standards (Packaging and Labeling) Regulations, 2011.
+
+## Provision 8
+
 8. Promotion of Fortified Food. - (1) The Food Authority shall take steps to encourage the production, manufacture, distribution, sale and consumption of fortified food including fortification through conventional breeding or hybridization, in cooperation with concerned departments of the Government of India/Government of States/UTs.
 (2) Without prejudice to the generality of sub-regulation (1), the Food Authority shall endeavor to:
 (a) advise and promote the use of fortified food in Government-funded programmes on distribution of food;

@@ -11,6 +11,12 @@ Original: [[Statutes/karnataka/1960-karnataka-the-karnataka-silkworm-seed-cocoon
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Karnataka Silkworm Seed Cocoon and Silk Yarn (Regulation of Production, Supply, Distribution and Sale ) Act, 1959.
+(2) It extends to the whole of the State of Karnataka.
+(3) Sections 10 and 19 shall come into force at once in the whole of the State of Karnataka and the rest of this Act shall come into force at once in the areas of the State in which the Mysore Silkworm Seed (Control of Distribution) Act, 1952, is in force. All or any of the provisions of this Act (except sections 10 and 19 ) shall come into force in such other area or areas of the State on such date or dates as the Government may by notification specify.
+
 ## Provision 2
 
 2. Definitions.- In this Act, unless the context otherwise requires,—
@@ -41,9 +47,18 @@ Explanation.—For the purpose of this clause, “Noil silk Yarn means silk yarn
 (n) “twisted silk yarn” means two or more silk yarn twisted together and includes warps; and
 (o) “twister” means a person in charge of an establishment where twisted silk yarn is produced.
 (p) “weaver” means a person incharge of weaving establishment where fabrics are manufactured by using silk yarn;
+
+## Provision 3
+
 3. Regultion of production, etc., of silkworm seed.- No person shall produce, prepare, store, transport, sell or otherwise distribute or dispose of silkworm seed, except under and in accordance with the terms and conditions of a licence granted under this Act.
+
+## Provision 4
+
 4. Regulation of rearing.- (1) No person shall engage in the rearing of silkworms for the production of silkworm cocoons except under and in accordance with the terms and conditions of a licence granted under this Act.
 (2) The Government may by notification direct that in any specified area no silkworm other than silkworm of specified race shall be reared and that such silkworm shall be reared from silkworm seed obtained from specified sources. On the issue of such notification, no person shall rear in such specified area any other race of silkworm or obtain silkworm seed from any other source.
+
+## Provision 5
+
 5. Regulation of possession of silkworm seed.- No person shall be in possession of silkworm seed unless,-
 (a) he is a rearer; or
 (b) he holds a licence granted under this Act; or
@@ -59,6 +74,9 @@ Explanation.—For the purpose of this clause, “Noil silk Yarn means silk yarn
 (d) a weaver; or
 (e) person authorised in writing by the prescribed officer. Different quantities may be prescribed in respect of different category of persons
 (2) Every licenced dealer who is in possession of silkyarn in excess of the prescribed quantity shall submit a declaration in such form, to such officer, in such manner and at such intervals, as may be prescribed.
+
+## Provision 6
+
 6. Regulation of disposal of silkworm cocoons.- No rearer shall dispose of or agree to dispose of or in pursuance of an agreement entered into, make delivery of silkworm cocoons x x x except to persons holding a licence under this Act.
 
 ## Provision 7
@@ -67,6 +85,9 @@ Explanation.—For the purpose of this clause, “Noil silk Yarn means silk yarn
 (a) no rearer shall sell or agree to sell; and
 (b) no person shall purchase or agree to purchase, silkworm cocoons except in such cocoon market and except in accordance with such conditions and in such manner as may be prescribed.
 (2) After a cocoon market is established for any area, no person shall except in such cocoon market, use or permit the use or assist in the use of, any building, room, tent, enclosure, vehicle, vessel or place in such area for the sale or purchase of silkworm cocoons or in any manner aid or abet the sale or purchase of silkworm cocoons.
+
+## Provision 8
+
 8. Regulation of reeling.- No person shall carry on the business of reeling silkworm cocoons unless he holds a licence granted under this Act.
 
 ## Provision 8A
@@ -81,7 +102,13 @@ Explanation.—For the purpose of this clause, “Noil silk Yarn means silk yarn
 (ii) a licensed dealer who has hundred percent export oriented unit and imports silkyarn from outside India for the purpose of manufacture of silk fabrics and to export it outside India.
 (4) No person shall carry on the business of buying and selling silkyarn brought from outside the State or purchased in a silk exchange or from a licensed trader or any other licenced dealer unless he holds a licence under this Act;
 Provided that a person carrying on such business immediately before the commencement of this sub-section may continue to do so, for a period of three months from such commencement and, if he has made an application for such licence within the said period of three months, till the disposal of such application.
+
+## Provision 9
+
 9. Application for licence.- Every person who desires to obtain a licence under this Act shall make an application to the Licensing Authority in such form as may be prescribed.
+
+## Provision 10
+
 10. Regulation and distribution of silkworm seed.- (1) The Government may, from time to time, by notification,
 (a) specify the places at which cocoon markets, cocoon market yards and cocoon stores shall be located;
 (b) appoint a Market Officer to levy and collect the market fee payable under this Act in respect of cocoons sold or purchased in the cocoon market, and constitute a committee consisting of two representatives of rearers, and three representatives of reelers, with the Market Officer as Chairman, for regulating generally the procedure for the conduct of business in the cocoon market and for the performance of such functions as may be determined by the Government;
@@ -96,7 +123,13 @@ Provided that a person carrying on such business immediately before the commence
 (b) appoint for each silk exchange, a Silk Market Officer to levy and collect the market fee payable in respect of silk yarn sold or purchased in the silk exchange and constitute a committee consisting of four representatives of reelers, two representatives of twisters and two representatives of traders with the Silk Market Officer as Chairman for regulating generally the procedure for the conduct of business in the silk exchange and for the performance of such functions as may be prescribed.
 (2) All transactions involving sale or purchase of silk yarn in a silk exchange shall be by open auction, the payment of price shall be in cash and the silk yarn shall be sold by metric weight.
 (3) Subject to the pleasure of the Government the members of the committees constituted under clause (b) of sub-section (1), shall hold office for a period of one year.
+
+## Provision 10B
+
 10B. Research and development.- The Director of Sericulture in Karnataka may, subject to such conditions as may be prescribed, authorise any private institutions or organisations to take up research in, and development of silkworm races, production of cocoons and reeling of yarn.
+
+## Provision 11
+
 11. Power to require information and powers of entry, inspection, seizure, etc.-
 (1) The Director of Sericulture in Karnataka or any officer authorised in this behalf by the Government, by notification, may, with a view to securing compliance with this Act,—
 (a) require any person licensed under this Act to furnish such information as may be specified;
@@ -105,6 +138,9 @@ Provided that a person carrying on such business immediately before the commence
 (d) at all reasonable times enter and search any premises, land, vessel, vehicle or place wherein or in any part of which silkworm is reared or silkworm, silkworm seed cocoons or silk yarn is stored or is being transported and seize or authorise any person to seize any silkworm, silkworm seed cocoons or silk yarn, including any vessel, vehicle receptacle, apparatus, package or covering in which such silkworm, silkworm seed cocoons or silk yarn is contained, in respect of which he has reason to believe from personal knowledge or from information given by any person and taken down by him in writing that silkworm disease has occurred or that a contravention of this Act or of any rule or order made thereunder has been or is being committed;
 (e) take or cause to be taken such steps as may be considered by him expedient or necessary to prevent the spread of silkworm disease or to eradicate it, including the disinfection of any place, or disinfection or destruction of any silkworm seed or silkworm, or of any vessel, receptacle or apparatus, used in its production, preparation, storage or transport, and such other action as may be prescribed.
 (2) Every owner, occupier or other person in charge of any premises, land, vessel, vehicle or place referred to in clauses (c) and (d) of sub-section (1) shall give all reasonable facilities to the officer authorised under sub-section (1) in carrying out his functions under the said sub-section.
+
+## Provision 12
+
 12. Penalties.- (1) Any person who contravenes the provisions of section 3 or 4 shall be punishable with fine which may extend to one thousand rupees.
 (2) Any rearer who contravenes the provisions of section 6 or clause (a) of sub-section (1) of section 7, shall be punishable with fine which may extend to one thousand rupees.
 (2A) Any person who contravenes the provisions of clause (b) of sub-section (1) of section 7 or sub-section (2) of that section shall be punishable with imprisonment which may extend to three months or with fine which may extend to five thousand rupees or with both.
@@ -113,7 +149,13 @@ Provided that in the absence of special reasons to the contrary such imprisonmen
 (3) Any person who contravenes the provisions of section 8 shall be punishable with fine which may extend to one thousand and five hundred rupees.
 (4) Save as otherwise provided in sub-sections (1), (2), (2A), (2B) and (3), any person who contravenes any of the provisions of this Act or of any rule, order or notification thereunder, shall be punishable with fine which may extend to five thousand rupees.
 (5) x x x
+
+## Provision 12A
+
 12A. Abetment.- Whoever abets any offence punishable under this Act shall be punished with the punishment provided in this Act for such offence.
+
+## Provision 12B
+
 12B. Certain offences to be cognizable.- The offences under sub-sections (2A) and (2B) of section 12 shall be cognizable.
 
 ## Provision 13
@@ -125,17 +167,38 @@ Provided that in the absence of special reasons to the contrary such imprisonmen
 (ii) such person shall pay a penalty upto fifty thousand rupees but not exceeding the value of the property in relation to which the provisions of this Act or rules have been contravened.
 (2) No person on whom the penalty is imposed under sub-clause (ii) of clause (b) of sub-section (1) shall be liable for prosecution in respect of the same facts for an offence under this Act.
 (3) Any person aggrieved by the order of suspension or cancellation of licence, or forfeiture of property or imposition of penalty under sub-section (1) may appeal to the Sessions Judge of the District within such time, and in such manner as may be prescribed, and the decision of the Sessions Judge on such appeal shall be final.
+
+## Provision 14
+
 14. Composition of offences.- (1) Any offence punishable under this Act may be compounded by the Director of Sericulture in Karnataka or such other officer as may be prescribed on payment of such amount, not exceeding the amount of fine payable for such offence, as may be determined by the Director or such other officer.
 (2) On the composition of an offence under sub-section (1), the person concerned, if in custody, shall be set at liberty, and if proceedings in any criminal court have been instituted against such person in respect of the offence, the composition shall be deemed to amount to an acquittal and no further proceedings shall be taken against such person in respect of such offence.
+
+## Provision 15
+
 15. Court competent to try offences under this Act and cognizance of offences.-
 (1) No court other than the court of Magistrate of the First Class shall take cognizance of any offence under this Act.
 (2) No court shall take cognizance of an offence other than a cognizable offence under this Act except on a complaint in writing of an officer empowered by the Government in this behalf.
+
+## Provision 16
+
 16. Protection of persons acting under the Act.- No suit, prosecution or other legal proceedings shall be instituted against any person for anything which is in good faith done or intended to be done under this Act.
+
+## Provision 16A
+
 16A. Mode of recovery of dues.- Any amount due to the Government under this Act, whether as fees, penalty or otherwise may, without prejudice to any other mode of collection, be recovered as an arrear of land revenue.
+
+## Provision 17
+
 17. Officers to be deemed public servants.- Every officer acting in pursuance of the provisions of this Act or rules or orders made thereunder shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.
+
+## Provision 17A
+
 17A. Establishment of Development and Price Stabilisation Fund.- (1) There shall be constituted in the State of Karnataka a fund called the Karnataka Silk Worm Cocoon and Silk Yarn Development and Price Stabilisation Fund.
 (2) All moneys received by way of market fees, license fees, or other fees or charges and all grants or contributions made by the Government shall form part of the Fund established under sub-section (1).
 (3) The amount at the credit of the said fund shall not be expended except for the purpose of stabilizing the prices of cocoons and silk yarn and for the development of rearing of silkworm seed, reeling and twisting of silk yarn and matters connected therewith and such other matters as may be prescribed.
+
+## Provision 18
+
 18. Power of Government to make rules.- (1) The Government may subject to the condition of previous publication, by notification, make rules to carry out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for,-
 (a) the duties and powers of officers authorised to enforce the provisions of this Act and the manner of constitution of market committees and the powers and duties of such committees;
@@ -155,6 +218,9 @@ Provided that in the absence of special reasons to the contrary such imprisonmen
 (k) any other matter which may be prescribed under this Act.
 (2A) A rule under this Act may be made with retrospective effect and when such a rule is made the reasons for making the rule shall be specified in a statement laid before both the Houses of the State Legislature. Subject to any modification made under sub-section (3) it shall have effect as if enacted in this Act.
 (3) All rules made under this Act shall be laid as soon as may be after they are made before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more sessions and if before the expiry of the said period, either House of the State Legislature makes any modification in any rule or directs that any rule shall not have effect and if the modification or direction is agreed to by the other House, the said rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 19
+
 19. Repeal and Savings.- The Mysore Silkworm Diseases Control Act, 1943 (Mysore Act VIII of 1943) and the Mysore Silkworm Seed (Control of Distribution) Act, 1952 (Mysore Act XXXIII of 1952) as in force in the Mysore Area except Bellary District, the Madras Silkworm Diseases (Prevention and Eradication) Act, 1948 (Madras Act II of 1948) as in force in the Bellary District and the Madras Silkworm Diseases (Prevention and Eradication) Act, 1948 (Madras Act II of 1948) and the Madras Silkworm Seed (Production, Supply and Distribution) Act, 1956 (Madras Act XXIII of 1956) as in force in the Mangalore and Kollegal Area, are hereby repealed:
 Provided that such repeal shall not affect,—
 (a) the previous operation of the said enactments or anything duly done or suffered thereunder; or

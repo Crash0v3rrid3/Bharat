@@ -11,6 +11,11 @@ Original: [[Statutes/himachal-pradesh/2009-himachal-pradesh-the-shoolini-univers
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-(1)This Act may be called the Shoolini University of Biotechnology and Management Sciences (Establishment and Regulation) Act, 2009.
+(2) It shall come in to force on such date as the State Government may, by notification in the Official Gazette, appoint.
+
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -37,10 +42,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (u) “teacher” means a Professor, Reader, Lecturer or any other person required to impart education or to guide research or to render guidance in any form to the students for pursuing a course of study of the University;
 (v) “University” means Shoolini University of Biotechnology and management Sciences, Solan, Himachal Pradesh; and
 (w) “Regulatory Commission” means the Himachal Pradesh Private Educational Institutions Regulatory Commission, established under section 3 of the Himachal Pradesh Private Educational Institutions (Regulatory Commission) Act, 2010 (Act No. 15 of 2011).
-
-**Citation candidates**
-
-- [[Statutes/himachal-pradesh/2011-himachal-pradesh-the-himachal-pradesh-private-educational-institutions-fd6c822d3b-3ca760fab10e]]
 
 ## Provision 3
 
@@ -361,6 +362,9 @@ Provided that if, for any reason whatsoever, the University is unable to finally
 ## Provision 35
 
 35. Convocation.—The convocation of the University shall be held in every academic year in the manner as may be specified by the statutes for conferring degrees, diplomas or for any other purpose.
+
+## Provision 36
+
 36. Accreditation of the University.- The University shall obtain accreditation from the National Council of Assessment and Accreditation (NAAC), Bangalore, as per the guidelines issued by the National Assessment and Accreditation Council from time to time and inform the Government and such other regulating bodies which are connected with the courses taken up by the University about the grade provided by NAAC to the University and the University shall get renewed such accreditation after such period as may be prescribed.
 
 ## Provision 37

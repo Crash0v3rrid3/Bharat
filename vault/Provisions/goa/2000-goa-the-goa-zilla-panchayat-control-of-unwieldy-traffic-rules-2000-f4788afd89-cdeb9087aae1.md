@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) “Vehicle” means a motor vehicle or vehicle as defined in clause (28) of section 2 of the Motor Vehicles Act, 1988 (Central Act No. 59 of 1988);
 (c) Words and expressions used in these Rules and are not defined shall have the same meaning as assigned to them in the Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-
 ## Provision 3
 
 3. Restrictions on use of road vested in the Zilla Panchayats.— (1) Subject to the provisions of the Motor Vehicles Act, 1988 (Central Act No. 59 of 1988), the rules framed thereunder and the regulations framed by the Zilla Panchayats, the Zilla Panchayat, if satisfied that it is necessary in the interest of public safety or convenience, or because of the nature of any road or bridge, may by notification prohibit or restrict the use of the road vested in it subject to such exceptions and conditions as may be specified in such notification, also the driving of any vehicle or the use of trailors, either generally in a specified area or on a specified road.

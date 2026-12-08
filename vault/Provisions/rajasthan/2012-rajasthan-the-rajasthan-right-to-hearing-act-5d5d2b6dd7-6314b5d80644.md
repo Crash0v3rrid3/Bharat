@@ -15,21 +15,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Acknowledgement.– On receipt of the complaint, the Public Hearing Officer or the person or Centre authorised by him shall give acknowledgement of the complaint to the complainant in Form 2.
 
-## Provision 7
-
-7. Hearing of Complaint.– The Public Hearing Officer on receipt of the complaint shall, within the stipulated time limit, provide an opportunity of hearing to the complaint and decide the same. The Public Hearing Officer shall communicate his decision, in Form 3 to the complainant within stipulated time limit.
-
-## Provision 12
-
-12. Contents of memo of first appeal or second appeal and revision application.– Every memo of first appeal or second appeal and revision application shall specify the following information:
-(i) name and address of the appellant or applicant at revision, as the case may be;
-(ii) name and address of the Public Hearing Officer, officer or employee treated as a designated officer under the provision of sub-section (3) of section 4 of the Act, first Appellate Authority or second Appellate Authority, as the case be, against whose order or who delayed or denied, appeal or revision preferred;
-(iii) particulars of the order against which the appeal or revision preferred;
-(iv) if the appeal is against the refusal of acknowledgement of the complaint, the date of complaint and the name and address of the Public Hearing Officer to whom the complaint was presented;
-(v) the grounds for appeal or revision;
-(vi) the relief sought; and
-(vii) any other relevant information which is necessary for the disposal of the appeal or revision.
-
 ## Provision 14
 
 14. Proc edu re for deciding first appeal, second appeal or revision.– While deciding the first appeal, second appeal, or revision,-
@@ -99,6 +84,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) The objects of the Act;
 (b) The manner and the form in which request for the hearing shall be made to the public Hearing Officer or file appeal to the Appellate Authorities;
 (c) Any additional regulations or circulars made or issued in relation to obtain the opportunity of hearing under the Act.
+
+## Provision 23
+
 23. Direction by the State Government.- The State Government may issue any directions, from time to time, for effective implementation of the provisions of the Act, superintendence of cases filed under the Act and for the inspection of the offices of the Public Hearing Officer, first Appellate Authority, second Appellate Authority, Revision Authority and Drawing and Disbursing Officer. Form 1
 FORM OF APPLICATION (See rule 3) To, The Public Hearing Officer, (Name of the Public Hearing Officer & Office Address)
 1. Name of the complainant:.......................................................

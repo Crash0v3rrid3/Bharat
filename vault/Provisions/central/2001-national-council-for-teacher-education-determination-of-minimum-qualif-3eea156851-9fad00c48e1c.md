@@ -31,7 +31,3 @@ MINIMUM ACADEMIC AND PROFESSIONAL LEVEL QUALIFICA nONS
 (i) Senior Secondary School certificate or Intermediate I Elementary or its equivalent;and.
 (ii) Certificate in Physical Education (C.P.Ed.) of a duration of not less than two ears or itse uivalent..'. or Graduate with Bachelor of Physical Education (B.P.Ed.) its II SecondarylHigh School equivalent~.' ill Senior Secondary M.P.E./M.P.Ed. (2 year duration) (physical Education as', an elective sub'ect :Note: .1. Some of the States are 'having. certificate in physical education courses of one year;, duration only, while in some other States students passing secondary' level examination are:/'" admitted to certificate in physical education courses. Such States may; by 2005, condu<;f;",': certificate in p~ysical education programmes of.a duration of not les,s than two years wit~% admission being open to Senior Secondary I Intermediate paSs candidates. In the..meantim~'/:, orr:: candidates who have undergone certificate courses in physical eduCation of one year duration i were admitted to such programme~ after 'paSsing secondary leveJ ~xamlnation only may be givelf:; employment in the concerned States only:"..'.... <:'~.~( i (('FDt" .,~-T': L r ~.m fcrTIlr:: -;:RCPR, ~ ! ~9 mq C ~, ~-s;.~ ~ L
 
-**Citation candidates**
-
-- [[Provisions/central/1993-the-national-council-for-teacher-education-act-f0d043a306-01e63f0f5916#Provision 12]]
-

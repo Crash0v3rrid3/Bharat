@@ -113,7 +113,3 @@ Explanation.—For the purposes of this section, the expression "profiteered" sh
 (c) the provisions of section 6 of the Bengal General Clauses Act, 1899, Ben Act I of. with regard to the effect of repeal shall continue to hold in respect of the repealed Act. By order of the Governor,
 SANDIP KUMAR RAY CHAUDHURI, Secy. to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-

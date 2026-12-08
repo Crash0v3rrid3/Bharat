@@ -41,10 +41,6 @@ Provided that for the purpose of computing electricity duty in the case of consu
 (2) The Inspecting Officer shall perform such duties and exercise such powers, as may be prescribed for the purpose of carrying into effect the provisions of this act and the rules made there under.
 (3) Every Inspecting officer appointed under this section, shall be deemed to be a public servant, within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 8
 
 8. Penal duty to be paid in certain cases.—(1) If in the opinion of the Inspecting officer, the Board or the licensee or the electricity trader or the generating company or the consumer, as the case may be, evades or attempts to evade the payment of duty, whether by maintaining false records or by submitting false returns or by concealing the energy consumed or by any other means, the Board, the licensee, the electricity trader, the generating company or the consumer, shall pay by way of penalty, in addition to the duty payable under this Act, a sum not exceeding four times the amount of the electricity duty as may be determined by the Inspecting officer by passing an order in this regard:

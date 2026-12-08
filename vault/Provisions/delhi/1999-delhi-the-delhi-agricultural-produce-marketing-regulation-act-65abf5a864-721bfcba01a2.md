@@ -798,19 +798,11 @@ Provided that –
 
 110. Chairman, etc. of the Board and the marketing committee to be public servants – The Chairman, the Vice-Chairman, the members, the Secretary and the other officers and servants of the Board and the Chairman, Vice-Chairman, members, Secretary and other officers and servants of a Marketing Committee shall be deemed to be public servants within the meeting of section 321 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 111
 
 111. Bar of suit in the absence of notice – (1) No sit or other legal proceedings shall be instituted against the board or any Marketing Committee or any member, officer or servant thereof or any person acting under the direction of the Board, any Marketing Committee, member, officer or servant for anything done or purported to be done in good faith as such member, officer, or servant under this Act, until the expiration of two months next after notice in writing, stating the cause of action, the name and place of residence of the intending plaintiff and the relief which he claims, has been in the case of the Board or Marketing Committee, delivered or left at its office, and in the case of any such member, officer, servant or person as aforesaid, delivered to him or left at his office or usual place of residence, and the plaint shall contain a statement that such notice has been so delivered or left.
 (2) Every such suit shall be dismissed unless it is instituted within six months form the date of accrual of the alleged cause of action.
 (3) Notwithstanding anything contained in sub-section (1) any suit under section 38 of the Specific Relief Act, 1963 (47 of 1963) may be instituted with the leave of the Court without serving any notice as required by sub-section (1) but the court shall not grant any relief in the suit whether interim or otherwise except after giving the Board or the Marketing Committee or any other person referred to in sub-section (1), as the case may be, a reasonable opportunity of being heard.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
 
 ## Provision 112
 
@@ -922,10 +914,6 @@ Provided that such repeal shall not effect the previous operation of the enactme
 (2) Any area or place declared to be a market area or any place or market declared to be a market under the enactment so repealed shall, on the commencement of this Act, be deemed to be the market area or market declared under this Act, the Marketing Committee constituted for the said market area and functioning immediately prior to such commencement shall be deemed, notwithstanding anything contained in this Act, to be the Marketing Committee constituted under this Act for such market area, and where it is so declared or notified, also for the agricultural produce specified in the declaration or notification; and all the members of such Marketing Committee shall be deemed to be members nominated by the Government under sub-section (2) of section 36.
 (3) Any reference to the enactment repealed as aforesaid or to any provision thereof or to any officer, authority or person entrusted with any functions there-under, in any law for the time being in force or any instrument or document, shall be construed, where necessary, as a reference to the corresponding provision of this Act or to the corresponding officer, authority or person functioning under this Act, and the corresponding officer, authority or person, as the case may be, shall have under such law, instrument or document.
 (4) The mention of particular matters in this section shall not effect the general application to this Act of section 6 of the General Clauses Act, 1897 (10 of 1897) of if the Delhi Agricultural Produce Marketing (Regulation) Act, 1976 (87 of 1976) had been repealed by this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 125
 

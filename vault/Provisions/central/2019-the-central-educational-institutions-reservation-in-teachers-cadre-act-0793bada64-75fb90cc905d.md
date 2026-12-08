@@ -37,10 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “socially and educationally backward classes” means such backward classes as are so deemed under article 342A of the Constitution;
 (l) “teachers’ cadre” means a class of all the teachers of a Central Educational Institution, regardless of the branch of study or faculty, who are remunerated at the same grade of pay, excluding any allowance or bonus.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 3
 
 3. Reservation of posts in recruitments by Central Educational Institutions.—(1) Notwithstanding anything in any other law for the time being in force, there shall be reservation of posts in direct recruitment out of the sanctioned strength in teachers' cadre in a Central Educational Institution to the extent and in the manner as may be specified by the Central Government by notification in the Official Gazette.

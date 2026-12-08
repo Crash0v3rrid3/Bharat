@@ -11,9 +11,23 @@ Original: [[Statutes/central/2002-telecom-regulatory-authority-of-india-salary-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions. --- In these rules, unless the context otherwise requires:-
+(a) “Act” means the Telecom Regulatory Authority of India Act, 1997 (24 of 1997);
+(b) “Authority” means the Telecom Regulatory Authority of India established under sub-section (1) of Section 3 of the Act;
+(c) “officers and employees of the Authority” means the officers and employees of the Authority and includes those taken on deputation by the Authority from the Central Government/State Government/ Public Sector Undertakings;
+(d) “Casual employee” means a person engaged by the Authority on works of intermittent or sporadic nature or which extend over short period;
+(e) “Consultant” means a consultant appointed by the Authority under sub-section (1) of section 10 of the Act for carrying out the purposes of the Act;
+(f) “Schedule” means Schedule annexed to these rules;
+(g) All other words and expression used and not defined in these rules but defined in the Act shall have the meanings respectively assigned to them in the Act;
+
 ## Provision 3
 
 3. Categories of Officers and employees of the Authority and pay scales.-The nature and categories of officers and employees of the Authority and the scales of pay thereof shall be as specified in the Scheduled – I.
+
+## Provision 4
+
 4. Conditions of service.- (1) The conditions of service of the officers and employees of the Authority including casual employees and any other category of employees in the matter of pay, all allowances, leave, joining time, joining time pay, age of superannuation and other conditions of service, shall be regulated in accordance with such rules and regulations as are, from time to time, applicable to officers and employees of the Central Government belonging to Group „A‟, Group „B‟, Group „C‟ and Group „D‟ as the case may be, and drawing the corresponding scales of pay:
 Provided that –
 (a) the officers and employees of the Authority on deputation to the Authority who are Government employees and have been allotted residential accommodation under General Pool shall be eligible to retain the facility of Government residential accommodation in terms of Ministry of Urban Development and Poverty Alleviation, Directorate of Estates, OM No. 11013/D/7/94-Pol. IV/I, dated 26.4.1999, as amended from time to time; and in case Government residential accommodation has not been allotted or availed, they shall be eligible for House Rent Allowance at par with Central Government servants drawing equivalent pay. The officers and employees of the Authority other than those appointed on deputation shall be entitled to House Rent Allowance at par with those applicable to Central Government servants drawing equivalent pay.

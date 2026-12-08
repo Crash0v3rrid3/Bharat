@@ -158,6 +158,9 @@ Provided further that it shall not be necessary for the Executive Council to obt
 (iv) Each member of the Academic Council, including the Chairman of the Academic Council, have one vote and if there be an equality of votes on any question to be determined by the Academic Council, the Chairman of the Academic Council, or as the case may be, the member presiding over the meetings, shall in addition, have a casting vote;
 (v) Every meeting of the Academic Council shall be presided over by the Vice-Chancellor and in his absence by a member chosen in the meeting to preside on the occasion;
 (vi) If urgent action by the Academic Council becomes necessary, the Chairman of the Academic Council may permit the business to be transacted by the circulation of papers to the members of the Academic Council, the decision taken shall not be valid unless agreed to, by a majority of the members of the Academic Council. The decision so taken shall forthwith be intimated to all the members of the Academic Council. In case the Academic Council fails to take decision the matter shall be referred to the Chancellor whose decision shall be final.
+
+## Provision 22
+
 22. Finance Committee. - (1) The Finance Committee shall consist of the following members:-
 (i) Vice-Chancellor;
 (ii) Registrar;
@@ -248,8 +251,4 @@ CHAPTER VII Supplementary Provisions
 48. Power to remove difficulties - If any difficulty arises as to the first constitution or reconstitution of any authority of the University after the commencement of this Act or otherwise in giving effect to the provisions of this Act as the Government, may, by order, make such provisions not inconsistent with the provisions of this Act as may appear to them to be necessary or expedient for removing the difficulty:
 Provided that no such order shall be made after expiry of five years from the date of commencement of this Act.
 49. Repeal of Ordinance 6 of 2008 - The Andhra Pradesh University of Law Ordinance, 2008 is hereby repealed.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

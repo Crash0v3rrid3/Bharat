@@ -11,6 +11,10 @@ Original: [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3A
+
+3A. Members severally liable in certain cases.-If at any time the number of members of a company is reduced, in the case of a public company, below seven, in the case of a private company, below two, and the company carries on business for more than six months while the number of members is so reduced, every person who is a member of the company during the time that it so carries on business after those six months and is cognisant of the fact that it is carrying on business with less than seven members or two members, as the case may be, shall be severally liable for the payment of the whole debts of the company contracted during that time, and may be severally sued therefor.
+
 ## Provision 8
 
 8. Formation of companies with charitable objects, etc.—(1) Where it is proved to the satisfaction of the Central Government that a person or an association of persons proposed to be registered under this Act as a limited company—
@@ -33,10 +37,6 @@ Provided that no such order shall be made unless the company is given a reasonab
 (10) A company registered under this section shall amalgamate only with another company registered under this section and having similar objects.
 (11) If a company makes any default in complying with any of the requirements laid down in this section, the company shall, without prejudice to any other action under the provisions of this section, be punishable with fine which shall not be less than ten lakh rupees but which may extend to one crore rupees and the directors and every officer of the company who is in default shall be punishable *** with fine which shall not be less than twenty-five thousand rupees but which may extend to twenty-five lakh rupees:
 Provided that when it is proved that the affairs of the company were conducted fraudulently, every officer in default shall be liable for action under section 447.
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 224]]
 
 ## Provision 10
 
@@ -510,10 +510,6 @@ Provided that no application for reduction of share capital shall be sanctioned 
 (b) knowingly misrepresents the nature or amount of the debt or claim of any creditor; or
 (c) abets or is privy to any such concealment or misrepresentation as aforesaid, he shall be liable under section 447.
 
-**Citation candidates**
-
-- [[Statutes/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48]]
-
 ## Provision 67
 
 67. Restriction on purchase by company or giving of loans by it for purchase of its shares.—(1) No company limited by shares or by guarantee and having a share capital shall have power to buy its own shares unless the consequent reduction of share capital is effected under the provisions of this Act.
@@ -721,10 +717,6 @@ MANAGEMENT AND ADMINISTRATION
 (3) The register and index of beneficial owners maintained by a depository under section 11 of the Depositories Act, 1996 (22 of 1996), shall be deemed to be the corresponding register and index for the purposes of this Act.
 (4) A company may, if so authorised by its articles, keep in any country outside India, in such manner as may be prescribed, a part of the register referred to in sub-section (1), called “foreign register” containing the names and particulars of the members, debenture-holders, other security holders or beneficial owners residing outside India.
 (5) If a company does not maintain a register of members or debenture-holders or other security holders or fails to maintain them in accordance with the provisions of sub-section (1) or sub-section (2), the company shall be liable to a penalty of three lakh rupees and every officer of the company who is in default shall be liable to a penalty of fifty thousand rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 11]]
 
 ## Provision 89
 
@@ -999,10 +991,6 @@ Provided further that nothing contained in this clause shall apply in respect of
 (c) any class of housing finance company registered under the National Housing Bank Act, 1987 (53 of 1987), as may be prescribed in consultation with the National Housing Bank; and
 (h) any other resolution or agreement as may be prescribed and placed in the public domain.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 59]]
-
 ## Provision 118
 
 118. Minutes of proceedings of general meeting, meeting of Board of Directors and other meeting and resolutions passed by postal ballot.—(1) Every company shall cause minutes of the proceedings of every general meeting of any class of shareholders or creditors, and every resolution passed by postal ballot and every meeting of its Board of Directors or of every committee of the Board, to be prepared and signed in such manner as may be prescribed and kept within thirty days of the conclusion of every such meeting concerned, or passing of resolution by postal ballot in books kept for that purpose with their pages consecutively numbered.
@@ -1022,10 +1010,6 @@ Provided further that nothing contained in this clause shall apply in respect of
 (10) Every company shall observe secretarial standards with respect to general and Board meetings specified by the Institute of Company Secretaries of India constituted under section 3 of the Company Secretaries Act, 1980 (56 of 1980), and approved as such by the Central Government.
 (11) If any default is made in complying with the provisions of this section in respect of any meeting, the company shall be liable to a penalty of twenty-five thousand rupees and every officer of the company who is in default shall be liable to a penalty of five thousand rupees.
 (12) If a person is found guilty of tampering with the minutes of the proceedings of meeting, he shall be punishable with imprisonment for a term which may extend to two years and with fine which shall not be less than twenty-five thousand rupees but which may extend to one lakh rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 3]]
 
 ## Provision 119
 
@@ -1242,18 +1226,10 @@ Explanation.—For the purposes of this sub-section, the expression “professio
 (14) The accounts of the National Financial Reporting Authority shall be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him and such accounts as certified by the Comptroller and Auditor-General of India together with the audit report thereon shall be forwarded annually to the Central Government by the National Financial Reporting Authority.
 (15) The National Financial Reporting Authority shall prepare in such form and at such time for each financial year as may be prescribed its annual report giving a full account of its activities during the financial year and forward a copy thereof to the Central Government and the Central Government shall cause the annual report and the audit report given by the Comptroller and Auditor-General of India to be laid before each House of Parliament.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 22]]
-
 ## Provision 133
 
 133. Central Government to prescribe accounting standards.—The Central Government may prescribe the standards of accounting or any addendum thereto, as recommended by the Institute of Chartered Accountants of India, constituted under section 3 of the Chartered Accountants Act, 1949 (38 of 1949), in consultation with and after examination of the recommendations made by the National Financial Reporting Authority:
 Provided that until the National Financial Reporting Authority is constituted under section 132 of the Companies Act, 2013 (18 of 2013), the Central Government may prescribe the standards of accounting or any addendum thereto, as recommended by the Institute of Chartered Accountants of India, constituted under section 3 of the Chartered Accountants Act, 1949 (38 of 1949), in consultation with and after examination of the recommendations made by National Advisory Committee on Accounting Standards constituted under section 210A of the Companies Act, 1956 (1 of 1956).
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 3]]
 
 ## Provision 134
 
@@ -1488,7 +1464,7 @@ Provided further that the companies, whose auditors have reported frauds under t
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 3]]
+- [[Additional Documents/act/central/d18d1d2b32522d63-e31877eee198]]
 
 ## Provision 144
 
@@ -1944,10 +1920,6 @@ Provided that a company may make contribution through any instrument, issued pur
 (4) If a company makes any contribution in contravention of the provisions of this section, the company shall be punishable with fine which may extend to five times the amount so contributed and every officer of the company who is in default shall be punishable with imprisonment for a term which may extend to six months and with fine which may extend to five times the amount so contributed.
 Explanation.—For the purposes of this section, “political party” means a political party registered under section 29A of the Representation of the People Act, 1951 (43 of 1951).
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
-
 ## Provision 183
 
 183. Power of Board and other persons to make contributions to national defence fund, etc.—(1) The Board of Directors of any company or any person or authority exercising the powers of the Board of Directors of a company, or of the company in general meeting, may, notwithstanding anything contained in sections 180, 181 and section 182 or any other provision of this Act or in the memorandum, articles or any other instrument relating to the company, contribute such amount as it thinks fit to the National Defence Fund or any other Fund approved by the Central Government for the purpose of national defence.
@@ -2027,10 +1999,6 @@ Provided that prior approval of a public financial institution shall not be requ
 Explanation.—For the purposes of this section,—
 (a) the expression “investment company” means a company whose principal business is the acquisition of shares, debentures or other securities and a company will be deemed to be principally engaged in the business of acquisition of shares, debentures or other securities, if its assets in the form of investment in shares, debentures or other securities constitute not less than fifty per cent. of its total assets, or if its income derived from investment business constitutes not less than fifty per cent. as a proportion of its gross income.;
 (b) the expression “infrastructure facilities” means the facilities specified in Schedule VI.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 187
 
@@ -2283,10 +2251,6 @@ Explanation.—For the purpose of this section, the expression “secretarial st
 CHAPTER XIV
 INSPECTION, INQUIRY AND INVESTIGATION
 
-**Citation candidates**
-
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 3]]
-
 ## Provision 206
 
 206. Power to call for information, inspect books and conduct inquiries.—(1) Where on a scrutiny of any document filed by a company or on any information received by him, the Registrar is of the opinion that any further information or explanation or any further documents relating to the company is necessary, he may by a written notice require the company—
@@ -2507,10 +2471,6 @@ Provided that the inspector may, before returning such books and papers as afore
 (b) by a certificate of a public officer having the custody of the report, as provided under section 76 of the Indian Evidence Act, 1872 (1 of 1872), and such report shall be admissible in any legal proceeding as evidence in relation to any matter contained in the report.
 (5) Nothing in this section shall apply to the report referred to in section 212.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 224
 
 224. Actions to be taken in pursuance of inspector’s report.—(1) If, from an inspector’s report, made under section 223, it appears to the Central Government that any person has, in relation to the company or in relation to any other body corporate or other person whose affairs have been investigated under this Chapter been guilty of any offence for which he is criminally liable, the Central Government may prosecute such person for the offence and it shall be the duty of all officers and other employees of the company or body corporate to give the Central Government the necessary assistance in connection with the prosecution.
@@ -2603,7 +2563,7 @@ Explanation.—For the removal of doubts, it is hereby declared that the provisi
 
 **Citation candidates**
 
-- [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 7]]
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 4]]
 
 ## Provision 231
 
@@ -2712,6 +2672,10 @@ Explanation.—For the purposes of this section, the expressions “acquirer” 
 (9) When a shareholder or the majority equity shareholder fails to acquire full purchase of the shares of the minority equity shareholders, then, the provisions of this section shall continue to apply to the residual minority equity shareholders, even though,—
 (a) the shares of the company of the residual minority equity shareholder had been delisted; and
 (b) the period of one year or the period specified in the regulations made by the Securities and Exchange Board under the Securities and Exchange Board of India Act, 1992 (15 of 1992), had elapsed.
+
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/cd3f81bf51d946ac-e998b0a04182#Provision 2]]
 
 ## Provision 237
 
@@ -3298,10 +3262,6 @@ Explanation.—For the purposes of this section, and section 327—
 (iv) all sums due to any workman from the provident fund, the pension fund, the gratuity fund or any other fund for the welfare of the workmen, maintained by the company;
 (c) “workmen's portion”, in relation to the security of any secured creditor of a company, means the amount which bears to the value of the security the same proportion as the amount of the workmen's dues bears to the aggregate of the amount of workmen's dues and the amount of the debts due to the secured creditors.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
-
 ## Provision 327
 
 327. Preferential payments.—(1) In a winding up, subject to the provisions of section 326, there shall be paid in priority to all other debts,—
@@ -3325,10 +3285,6 @@ Explanation.—For the purposes of this section,—
 (a) the expression “accrued holiday remuneration” includes, in relation to any person, all sums which, by virtue either of his contract of employment or of any enactment including any order made or direction given thereunder, are payable on account of the remuneration which would, in the ordinary course, have become payable to him in respect of a period of holiday, had his employment with the company continued until he became entitled to be allowed the holiday;
 (b) the expression “employee” does not include a workman; and
 (c) the expression “relevant date” means in the case of a company being wound up by the Tribunal, the date of appointment or first appointment of a provisional liquidator, or if no such appointment was made, the date of the winding up order, unless, in either case, the company had commenced to be wound up voluntarily before that date under the Insolvency and Bankruptcy Code, 2016 (31 of 2016).
-
-**Citation candidates**
-
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
 
 ## Provision 328
 
@@ -3755,10 +3711,6 @@ PRELIMINARY A. Definitions.— In this Chapter, unless the context otherwise req
 PART II
 INCORPORATION OF PRODUCER COMPANIES AND OTHER MATTERS
 
-**Citation candidates**
-
-- [[Statutes/central/2002-the-multi-state-co-operative-societies-act-87b1eb52f9-53f884f57d90]]
-
 ## Provision 378B
 
 378B. Objects of Producer Company.—(1) The objects of the Producer Company shall relate to all or any of the following matters, namely:—
@@ -4094,10 +4046,6 @@ FINANCE, ACCOUNTS AND AUDIT
 
 378ZF. Internal audit.— Every Producer Company shall have internal audit of its accounts carried out, at such interval and in such manner as may be specified in articles, by a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949).
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-
 ## Provision 378ZG
 
 378ZG. Duties of auditor under this Chapter.—Without prejudice to the provisions contained in section 143, the auditor shall report on the following additional matters relating to the Producer Company, namely:—
@@ -4420,10 +4368,6 @@ REGISTRATION OFFICES AND FEES
 Explanation.— For the removal of doubts, it is hereby clarified that the rules made under this section shall not relate to imposition of fines or other pecuniary penalties or demand or payment of fees or contravention of any of the provisions of this Act or punishment therefor.
 (2) The Central Government may, by notification, frame a scheme to carry out the provisions of sub-section (1) through the electronic form.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 6]]
-
 ## Provision 399
 
 399. Inspection, production and evidence of documents kept by Registrar.—(1) Save as otherwise provided elsewhere in this Act, any person may—
@@ -4517,10 +4461,6 @@ Explanation.—For the purposes of clause (c), in computing the period during wh
 (a) the orders of the Tribunal or of the National Financial Reporting Authority under this Act; and
 (b) any direction, decision or order referred to in section 53A of the Competition Act, 2002 (12 of 2002) in accordance with the provisions of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 53A]]
-
 ## Provision 411
 
 411. Qualifications of chairperson and Members of Appellate Tribunal.—(1) The chairperson shall be a person who is or has been a Judge of the Supreme Court or the Chief Justice of a High Court.
@@ -4584,6 +4524,10 @@ Provided that the President, the Chairperson or the Member shall not be removed 
 (4) The Central Government shall, after consultation with the Supreme Court, make rules to regulate the procedure for the inquiry on the ground of proved misbehaviour or incapacity referred to in sub-section (2). anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and other terms and conditions of service of the Chairperson and other Members of the Appellate Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairperson and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 418
 
 418. Staff of Tribunal and Appellate Tribunal.—(1) The Central Government shall, in consultation with the Tribunal and the Appellate Tribunal, provide the Tribunal and the Appellate Tribunal, as the case may be, with such officers and other employees as may be necessary for the exercise of the powers and discharge of the functions of the Tribunal and the Appellate Tribunal.
@@ -4596,11 +4540,6 @@ Provided that the Chairperson and Member appointed before the commencement of Pa
 Provided that a Bench of the Appellate Tribunal shall have at least one Judicial Member and one Technical Member.
 (2) The Benches of the Appellate Tribunal shall ordinarily sit at New Delhi or such other places as the Central Government may, in consultation with the Chairperson, notify:
 Provided that the Central Government may, by notification, after consultation with the Chairperson, establish such number of Benches of the Appellate Tribunal, as it may consider necessary, to hear appeals against any direction, decision or order referred to in section 53A of the Competition Act, 2002 (12 of 2003) and under section 61 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016).
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 53A]]
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 61]]
 
 ## Provision 419
 
@@ -4974,11 +4913,6 @@ Provided further that provisions of the Companies Act, 1956 (1 of 1956) referred
 (j) any inspection, investigation or inquiry ordered to be done under the Companies Act, 1956 (1 of 1956) shall continue to be proceeded with as if such inspection, investigation or inquiry has been ordered under the corresponding provisions of this Act; and
 (k) any matter filed with the Registrar, Regional Director or the Central Government under the Companies Act, 1956 (1 of 1956) before the commencement of this Act and not fully addressed at that time shall be concluded by the Registrar, Regional Director or the Central Government, as the case may be, in terms of that Act, despite its repeal.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal of the repealed enactments as if the Registration of Companies (Sikkim) Act, 1961 (Sikkim Act 8 of 1961) were also a Central Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-- [[Provisions/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a#Provision 67]]
 
 ## Provision 466
 

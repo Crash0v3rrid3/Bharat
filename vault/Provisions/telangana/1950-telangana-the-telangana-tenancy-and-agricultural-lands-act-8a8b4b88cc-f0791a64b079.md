@@ -190,10 +190,6 @@ Provided that the Tribunal or the Collector, as the case may be, may during the 
 Provided that such set-off shall be allowed in respect only of the sum paid by the tenant to the landholder during a period of three years immediately preceding the date of the application made under sub-section (2) of section 28.
 (5) If any landholder fails to suspend or remit the payment of rent as provided in this section, he shall be liable to refund to the tenant the amount recovered by him in contravention thereof, and on the application of the tenant, the Tahsildar may, after due enquiry, make an order for the refund of such amount.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1317-telangana-the-telangana-land-revenue-act-b837d491da-b100d22ad570#Provision 73]]
-
 ## Provision 19
 
 19. Termination of tenancy.—(1) Notwithstanding any agreement or usage or any decree or order of a Court of law, but subject to the provisions of sub-section (3), no tenancy of land shall be terminated before the expiration of the period for which the land is leased or deemed to be leased otherwise than,-

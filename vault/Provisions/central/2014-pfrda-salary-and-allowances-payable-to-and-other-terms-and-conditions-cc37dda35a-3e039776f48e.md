@@ -16,6 +16,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title and commencement.—(1) These rules may be called the Pension Fund Regulatory and Development Authority (Salary and Allowances Payable to, and Other Terms and Conditions of Service of, Chairperson and Whole-time Members) Rules, 2014.
 2. They shall come into force on the date of their publication in the Official Gazette.
 
+## Provision 5
+
+5. Pay.-(l) The Chairperson shall receive a consolidated salary of four lakh and fifty thousand rupees per month without the facility of house and car.
+(2) A whole-time member shall receive a consolidated salary of three lakh and seventy-five thousand rupees per month without the facility of house and car.
+
 ## Provision 7
 
 7. Official tours outside India.—(1) Tours outside India to be undertaken by the Chairperson and whole-time members shall require prior approval of the Ministeij-in-charge of the Ministry of Finance and of the Screening Committee; of the Secretaries and clearance from the Ministry of Eternal Affairs from political angle and from the Ministry of Home Affairs for acceptance of foreign hospitality, if any, under the provisions of the Foreign Contribution (Regulation) Act, 2010 (42 of 2010) or any other law for the time being in force.
@@ -35,6 +40,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The payment of leave salary during leave shall be governed by rule 40 of the Central Civil Services (Leave) Rules, 1972.
 (3) The Chairperson and the whole-time members shall be entitled to encashment of fifty per cent, of earned leave standing to their credit at any time, subject to the condition that encashment shall be permitted only once during any calendar year for a maximum of twelve days in a calendar year. 1!. Leave sanctioning authority.—(1) The Chairperson shall be the authority competent to grant leave to a whole-time member.
 (2) The President of India shall be the authority competent to sanction leave to the Chairperson.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/central/013db0ec42a08f69-2ac5f8744feb]]
 
 ## Provision 12
 

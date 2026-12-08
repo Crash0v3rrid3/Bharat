@@ -44,10 +44,6 @@ Provided that if any person referred to in sub-clause (v) or sub-clause (vi) is 
 CHAPTER II
 ESTABLISHMENT OF LOKAYUKTA
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 3]]
-
 ## Provision 3
 
 3. Establishm ent of Lokayukta.—(1) for the purpose of this Act, there shall be established, a body to be called the "Lokayukta".
@@ -147,10 +143,6 @@ Provided that any person referred to in this clause shall be deemed to be a publ
 (4) No matter in respect of which a complaint has been made to the Lokayukta under this Act, shall be referred for inquiry under the Commissions of Inquiry Act, 1952.
 Explanation.— For the removal of doubts, it is hereby declared that a complaint under this Act shall only relate to a period during which the public servant was holding or serving in that capacity.
 15. In case any matter or proceeding related to allegation of corruption under the Prevention of Corruption Act, 1988 has been pending before any court or committee of either Legislative Assembly or before any other authority prior to commencement of this Act or prior to commencement of any inquiry after the commencement of this Act, such matter or proceeding shall be continued before such court, committee or authority.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
 
 ## Provision 16
 

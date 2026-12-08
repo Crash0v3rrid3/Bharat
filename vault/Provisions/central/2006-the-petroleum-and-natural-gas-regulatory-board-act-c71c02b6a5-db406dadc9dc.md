@@ -341,10 +341,6 @@ Provided that where the Board considers it necessary that the matter should be i
 (2) No person shall be appointed as an Investigating Officer unless he possesses such qualifications and experience as may be determined by the Board by regulations.
 (3) Where more than one Investigating Officer is appointed, the Board shall specify, by order, the matters and the local limits of jurisdiction with respect to which each such officer shall exercise his jurisdiction.
 
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 2]]
-
 ## Provision 27
 
 27. Factors to be taken into account by the Board.—The Board shall, while deciding a dispute under this Chapter, have due regard to the provisions of this Act and to the following factors, namely:—
@@ -369,10 +365,6 @@ APPEALS TO APPELLATE TRIBUNAL
 30. Appellate Tribunal.—(1) Subject to the provisions of this Act, the Appellate Tribunal established under section 110 of the Electricity Act, 2003 (36 of 2003) shall be the Appellate Tribunal for the purposes of this Act and the said Appellate Tribunal shall exercise the jurisdiction, powers and authority conferred on it by or under this Act:
 Provided that the Technical Member of the Appellate Tribunal for the purposes of this Act shall be called the Technical Member (Petroleum and Natural Gas) and shall have the qualifications specified in sub-section (2) of section 31.
 (2) Notwithstanding anything contained in the Electricity Act, 2003 (36 of 2003), the Central Government may, for the purposes of this Act, appoint one or more Technical Members (Petroleum and Natural Gas) on the Appellate Tribunal for Electricity or designate a Technical Member of the said Tribunal having the qualifications specified in sub-section (2) of section 31 and when a Technical Member (Petroleum and Natural Gas) is appointed, he shall be in addition to the three other members appointed under the said Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 110]]
 
 ## Provision 31
 

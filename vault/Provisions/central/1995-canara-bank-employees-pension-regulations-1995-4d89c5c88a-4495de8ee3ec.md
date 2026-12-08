@@ -358,8 +358,3 @@ COMPETENT AUTHORITY Sl. Regulation/ Purpose Competent Authority No. Clause/ Sub-
 2. It is, therefore, necessary that the amendment may be made effective from 1st September 2000 so that all employees who are members of the Pension Fund and have taken voluntary retirement under the scheme after completion of 15 years of service can draw the benefit of pension.
 3. It is certified that no employee/officer of Canara Bank is likely to be affected adversely by the Notification being given retrospective effect. Disclaimer: Though utmost care has been taken during the preparation of this Document on " Canara Bank (Employees') Pension Regulations, 1995”, the Bank reserves the right to rectify inadvertent errors, if any. NOTES
 
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

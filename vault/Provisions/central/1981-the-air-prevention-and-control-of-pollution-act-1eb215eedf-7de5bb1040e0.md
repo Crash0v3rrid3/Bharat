@@ -43,15 +43,10 @@ CENTRAL AND STATE BOARDS FOR THE PREVENTION AND CONTROL OF AIR POLLUTION
 **Citation candidates**
 
 - [[Provisions/central/1981-the-air-prevention-and-control-of-pollution-act-1eb215eedf-7de5bb1040e0#Provision 5]]
-- [[Statutes/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5]]
 
 ## Provision 3
 
 3. Central Pollution Control Board.—The Central Pollution Control Board constituted under section 3 of the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974), shall, without prejudice to the exercise and performance of its powers and functions under that Act, exercise the powers and perform the functions of the Central Pollution Control Board for the prevention and control of air pollution under this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5]]
 
 ## Provision 4
 
@@ -333,28 +328,16 @@ Explanation.—For the avoidance of doubts, it is hereby declared that the power
 CHAPTER V
 FUND, ACCOUNTS AND AUDIT
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
-
 ## Provision 32
 
 32. Contributions by Central Government.—The Central Government may, after due appropriation made by Parliament by law in this behalf make in each financial year such contributions to the State Boards as it may think necessary to enable the State Boards to perform their functions under this Act:
 Provided that nothing in this section shall apply to any State Pollution Control Board constituted under section 4 of the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974), which is empowered by that Act to expend money from its fund thereunder also for performing its functions, under any law for the time being in force relating to the prevention, control or abatement of air pollution.
-
-**Citation candidates**
-
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 4]]
 
 ## Provision 33
 
 33. Fund of Board.—(1) Every State Board shall have its own fund for the purposes of this Act and all sums which may, from time to time, be paid to it by the Central Government and all other receipts (by way of contributions, if any, from the State Government, fees, gifts, grants, donations benefactions or otherwise) of that Board shall be carried to the fund of the Board and all payments by the Board shall be made therefrom.
 (2) Every State Board may expend such sums as it thinks fit for performing its functions under this Act and such sums shall be treated as expenditure payable out of the fund of that Board.
 (3) Nothing in this section shall apply to any State Pollution Control Board constituted under section 4 of the Water(Prevention and Control of Pollution) Act, 1974 (6 of 1974), which is empowered by that Act to expend money from its fund thereunder also for performing its functions, under any law for the time being in force relating to the prevention, control or abatement of air pollution.
-
-**Citation candidates**
-
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 4]]
 
 ## Provision 33A
 
@@ -417,20 +400,12 @@ Provided that the Central Government may appoint as many adjudicating officers a
 Provided that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.
 (3) The amount of penalty imposed under the provisions of sections 37, 38, 38A and 39, shall be in addition to the liability to pay relief or compensation under section 15 read with section 17 of the National Green Tribunal Act, 2010 (19 of 2010).
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 17]]
-
 ## Provision 39B
 
 39B. Appeal.—(1) Whoever aggrieved by the order passed by the adjudicating officer under sections 37, 38, 38A or 39, may prefer an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010 (19 of 2010).
 (2) Every appeal under sub-section (1) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person.
 (3) The Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such order as it thinks fit, confirming, modifying or setting aside the order appealed against.
 (4) Where an appeal is preferred against any order of the adjudicating officer under sub-section (1), it shall not be entertained by the Tribunal unless the person has deposited with the Tribunal ten per cent. of the amount of the penalty imposed by the adjudicating officer.
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
 
 ## Provision 39C
 

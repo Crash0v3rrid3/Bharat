@@ -37,7 +37,3 @@ Explanation:- The sending of the notice by registered post either in the name of
 7. Power to make rules - (1) The Government may, by notification, make rules for carrying out all or any of the purposes of this Act.
 (2) Every rule made under this Act shall immediately after it is made, be laid before each House of the State Legislature, if it is in session and if it is not in session in the session immediately following, for a total period of fourteen days which may be comprised in one session, or into two successive sessions and if, before the expiration of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule or in the annulment of the rule, the rule shall, from the date on which the modification or annulment is notified, have effect only in such modified form, or shall stand annulled, as the case may be; so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-

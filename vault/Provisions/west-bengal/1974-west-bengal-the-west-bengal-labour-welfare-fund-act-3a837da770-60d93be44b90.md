@@ -55,11 +55,6 @@ Provided further that where for a continuous period of not-less than three month
 (3) The sums specified in sub-section (2) shall be paid or collected by such agencies, at such intervals and in such manner as may be prescribed.
 (4) The accounts of the fund shall be maintained and audited in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 4
 
 4. Board.—(1) The State Government shall, by notification in the Official Gazette, constitute for the State of West Bengal a Board to be called the West Bengal Labour Welfare Board which shall consist of notmore than twenty members appointed by the State Government from amongst employers, employees and independent persons including women.
@@ -141,6 +136,10 @@ Provided that the fund shall not be applied in financing any activity which the 
 ## Provision 13
 
 13. Investment of und.—If the fund or any portion thereof cannot be applied at an early date for carrying out any of the activities referred to in this Act, the Board shall invest the same in any of the securities specified in clauses of.(cid:9) (a) to (d) and (f) of section 20 of the Indian Trusts Act, 1882.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 14
 
@@ -232,8 +231,4 @@ Provided that before issuing the notification under this sub-section, the State 
 ## Provision 28
 
 28. Amendment of section 8 of Act 4 of 1936.—In section 8 of the Payment of Wages Act, 1936, in its application to West Bengal, to sub-section (8), the following proviso shall be added before the Explanation, namely:-.--"Provided that in the case of any establishment to which the West Bengal Labour Welfare Fund Act, 1974, applies, all such realisations shall be paid into the fund constituted under the said Act.".
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
 

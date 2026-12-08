@@ -217,18 +217,6 @@ Explanation.- For the purposes of this Act, each of the territories specified in
 CHAPTER II
 ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92A]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 3]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 4
 
 4. of.—(1) The Government may, in addition to the officers as may be notified under section 3, appoint such persons as it may think fit to be the officers under this Act.
@@ -627,10 +615,6 @@ Provided that no such rectification of any omission or incorrect particulars sha
 41. (1) Every registered person shall, subject to such conditions and restrictions as may be prescribed, be entitled to take the credit of eligible input tax, as self-assessed, in his return and such amount shall be credited on a provisional basis to his electronic credit ledger.
 (2) The credit referred to in sub-section (1) shall be utilised only for payment of self-assessed output tax as per the return referred to in the said sub-section.
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 42
 
 42. (1) The details of every inward supply furnished by a registered person (hereafter in this section referred to as the reversal and “recipient”) for a tax period shall, in such manner and within such time as may be prescribed, be matched––
@@ -661,10 +645,6 @@ Provided that the amount of interest to be credited in any case shall not exceed
 Provided that the amount of interest to be credited in any case shall not exceed the amount of interest paid by the recipient.
 (10) The amount reduced from output tax liability in contravention of the provisions of sub-section (7) shall be added to the output tax liability of the supplier in his return for the month in which such contravention takes place and such supplier shall be liable to pay interest on the amount so added at the rate specified in sub-section
 (3) of section 50.
-
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
 
 ## Provision 44
 
@@ -917,10 +897,6 @@ CHAPTER XV aid or DEMANDS AND RECOVERY input 73. (1) Where it appears to the pro
 (9) The proper officer shall, after considering the representation, if any, made by person chargeable with tax, determine the amount of tax, interest and a penalty equivalent to ten per cent. of tax or ten thousand rupees, whichever is higher, due from such person and issue an order.
 (10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to which the tax not paid or short paid or input tax credit wrongly availed or utilised relates to or within three years from the date of erroneous refund.
 (11) Notwithstanding anything contained in sub-section (6) or sub-section (8), penalty under sub-section (9) shall be payable where any amount of self-assessed tax or any amount collected as tax has not been paid within a period of thirty days from the due date of payment of such tax.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
 
 ## Provision 74
 
@@ -1497,10 +1473,6 @@ Provided further that the said registered person shall furnish a statement, in s
 (v) such invoices or other prescribed documents were issued not earlier than twelve months immediately preceding the appointed day.
 (7) The amount of credit under sub-sections (3), (4) and (6) shall be calculated in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 141
 
 141. ional ns to k.—(1) Where any inputs received at a place of business had Transi been despatched as such or despatched after being partially processed to a job-worker for further processing, testing, repair, job-wo reconditioning or any other purpose in accordance with the provisions of existing law prior to the appointed day and such inputs are returned to the said place on or after the appointed day, no tax shall be payable if such inputs, after completion of the job-work or otherwise, are returned to the said place within six months from the appointed day:
@@ -1618,14 +1590,6 @@ Explanation.- For the purposes of job-work, input includes intermediate goods ar
 (2) Where the Commissioner, or an officer authorised by him in this behalf, considers that the information furnished in the information return is defective, he may intimate the defect to the person who has furnished such information return and give him an opportunity of rectifying the defect within a period of thirty days from the date of such intimation or within such further period which, on an application made in this behalf, the said authority may allow and if the defect is not rectified within the said period of thirty days or, the further period so allowed, then, notwithstanding anything contained in any other provisions of this Act, such information return shall be treated as not furnished and the provisions of this Act shall apply.
 (3) Where a person who is required to furnish information return has not furnished the same within the time specified in sub-section
 (1) or sub-section (2), the said authority may serve upon him a notice requiring furnishing of such information return within a period not exceeding ninety days from the date of service of the notice and such person shall furnish the information return.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 151
 

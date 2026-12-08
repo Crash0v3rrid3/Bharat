@@ -79,6 +79,9 @@ Provided that accounts of such society having annual transaction exceeding one l
 (2) If the Registrar thinks it necessary to undertake a special audit he may audit or cause to be audited by some person authorised by him by general or special order in writing in this behalf the account of any society.
 (3) Any person authorised by general or special order in writing in this behalf by the Registrar shall at ll time have access to all the books of accounts and other papers of a society and every officer of the society shall furnish such information in regard to the account and working of the society as the person making such inspection may require.
 29. Inspection of documents - Any person may inspection all or any of the document filed with the Registrar under this Act or require copy of extract of any such document to be certified by the Registrar by filing an application together with such fee as may as may be prescribed and such certified copy shall be Prima facie evidence of matter therein contained in all legal proceedings whatsoever.
+
+## Provision 30
+
 30. Power to enforce attendance etc. - The registrar shall have power summon and enforce the attendance of witnesses including the parties interested or any of them and to compel them to give evidence, and compel production of documents by the same means and as far as possible in the same manner as is provided in the case of civil court by the code of civil procedure 1908 (No.5 of 1908).
 
 ## Provision 31
@@ -158,10 +161,6 @@ CHAPTER –XI Miscellaneous 41.. Registrar and other officers to be public serva
 44. Repeal - As from the commencement of this Act, the Madhya Pradesh Societies Registration Act, 1959 (No. 1 of 1960) shall stand repealed. AMENDMENT OF M.P. SOCIETY REGISTRIKARAN ADHINIYAM, 1973 In Respect of Ashaskiya Shikshan Sanstha by Act No. 20 of 1978 This Act will apply to Ashaskiya Shikshan Sanstha subject to Modifications specified in the Schedule –
 THE SCHEDULE (See Section – 12)
 MODIFICATIONS IN THE MADHYA PRADESH SOCIETY REGISTRIKARAN ADHINIYAM, 1973
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 1
 

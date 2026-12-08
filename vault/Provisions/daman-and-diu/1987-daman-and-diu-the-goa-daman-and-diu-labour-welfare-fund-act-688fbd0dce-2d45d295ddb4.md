@@ -94,17 +94,9 @@ Provided that before issuing a notification under this sub-section, the Governme
 
 39. Amendment of section 8 of Central Act IV of 1936.— In section 8 of the Payment of Wages Act, 1936 (Central Act 4 of 1936), in sub-section (8), in the last sentence, the following shall be added at the end, namely:— “but in the case of any establishment to which the Goa, Daman and Diu Labour Welfare Fund Act, 1986 applies, all such realisations shall be paid into the Fund constituted under the aforesaid Act.”
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
-
 ## Provision 40
 
 40. Amendment of section 8 of Central Act 8 of 1923.— To sub-section (4) of section 8 of the Workmen’s Compensation Act, 1923 (Central Act 8 of 1923), the following proviso shall be added, namely:— “Provided that in respect of a workman belonging to an establishment to which the Goa, Daman and Diu Labour Welfare Fund Act, 1986 applies, the Commissioner, shall pay the said balance of the money into the fund constituted under that Act in lieu of repaying to the employer.”
-
-**Citation candidates**
-
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
 
 ## Provision 41
 

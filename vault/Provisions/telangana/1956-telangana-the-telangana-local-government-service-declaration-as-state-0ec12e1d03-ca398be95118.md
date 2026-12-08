@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) “Local Government Service” means the service constituted under section 66 of the Andhra Pradesh (Telangana Area) District Municipalities Act 1956, section 166 of the Telangana District Boards Act, 1955, and section 130 of the Hyderabad Municipal Corporations Act, 1955 (Act II of 1956).
 (b) “Local Government Service Fund” means the fund constituted under section 66 of the Andhra Pradesh (Telangana Area) District Municipalities Act, 1956, section 166 of the Telangana District Boards Act, 1955 and section 131 of the Hyderabad Municipal Corporations Act, 1955 (Act II of 1956).
 
-**Citation candidates**
-
-- [[Provisions/telangana/1956-telangana-the-telangana-district-boards-act-cb88585b8e-e16b51b411c9#Provision 166]]
-
 ## Provision 3
 
 3. Declaration of Local Government Service as a State Civil Service, etc.—Notwithstanding anything to the contrary contained in any law for the time being in force-

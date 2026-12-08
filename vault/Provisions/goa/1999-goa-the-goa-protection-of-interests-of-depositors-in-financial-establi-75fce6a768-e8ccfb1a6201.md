@@ -26,10 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) "Government” means the Government of Goa.
 CHAPTER II
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 3
 
 3. Attachment of properties on default of return of deposits.— Notwithstanding anything contained in any other law for the time being in force—
@@ -102,8 +98,4 @@ CHAPTER V
 1. Substituted vide Amendment Act 13 of 2017. Original clause read as follows:"financial establishment" means an individual, an association of individuals or a firm carrying on the business of receiving deposits under any Scheme or arrangement or in any other manner but does not include a company registered under the Companies Act, 1956, or a corporation or a co-operative society owned or controlled by any State Government or the Central Government, or a banking company as defined under section 5(c) of the Banking Regulation Act, 1949 (Central Act X of 1949) or a non- banking financial company as defined in clause (f) of section 45-I of the Reserve Bank of India Act, 1934 (Central Act 2 of 1934);
 2. Sub-section 5 and 6 inserted vide Amendment Act 13 of 2017.
 3. Section 4-A inserted vide Amendment Act 13 of 2017.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 

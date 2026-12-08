@@ -40,10 +40,6 @@ Provided that the Central Government may notify other service to be telecommunic
 CHAPTER II
 TELECOM REGULATORY AUTHORITY OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Authority.—(1) With effect from such date as the Central Government may, by notification appoint, there shall be established, for the purposes of this Act, an Authority to be called the Telecom Regulatory Authority of India.
@@ -185,10 +181,6 @@ Provided that nothing in this clause shall apply in respect of matters relating 
 (i) the Appellate Tribunal under the Information Technology Act, 2000 (21 of 2000); and
 (ii) the Appellate Tribunal under the Airports Economic Regulatory Authority of India Act, 2008 (27 of 2008).
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 7B]]
-
 ## Provision 14A
 
 14A. Application for settlement of disputes and appeals to Appellate Tribunal.—(1) The Central Government or a State Government or a local authority or any person may make an application to the Appellate Tribunal for adjudication of any dispute referred to in clause (a) of section 14.
@@ -251,6 +243,10 @@ Provided that neither the salary and allowances nor the other terms and conditio
 14GA. Qualifications, terms and conditions of service of Chairperson and Member.— Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the Chairperson and other Members of the Appellate Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairperson and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act and the rules made there under as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 14H
 
 14H. Staff of Appellate Tribunal.—(1) The Central Government shall provide the Appellate Tribunal with such officers and employees as it may deem fit.
@@ -310,11 +306,6 @@ Explanation.—for the purposes of this section,—
 (b) “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 (56 of 1980) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
 
 ## Provision 18
 

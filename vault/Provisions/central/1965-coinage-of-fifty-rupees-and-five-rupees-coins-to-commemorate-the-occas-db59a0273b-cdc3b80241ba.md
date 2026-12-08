@@ -1,0 +1,34 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1965-coinage-of-fifty-rupees-and-five-rupees-coins-to-commemorate-the-occas:cdc3b80241ba"
+source_text_sha256: "cdc3b80241bae957be59c087b5fb5ce69086589fc07e0ce0789e231873a6b05c"
+---
+
+# Coinage of Fifty Rupees and Five Rupees Coins to Commemorate the Occasion of “ GOLDEN JUBILEE OF INDO PAK WAR 1965 ” Rules, 2015.
+
+Original: [[Statutes/central/1965-coinage-of-fifty-rupees-and-five-rupees-coins-to-commemorate-the-occas-db59a0273b-cdc3b80241ba]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title and commencement.-(1) These rules may be called the Coinage of Fifty Rupees and Five Rupees Coins to Commemorate the Occasion of “ GOLDEN JUBILEE OF INDO PAK WAR 1965 ” Rules, 2015.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Denomination of coins.- The coins of the following denominations shall be coined at the Mint for issue under the authority of the Central Government to commemorate the occasion of “GOLDEN JUBILEE OF INDO PAK WAR 1965 ”, namely:-
+(i) Fifty Rupees;
+(ii) Five Rupees.
+
+## Provision 3
+
+3. Dimension and composition of coins.- The coins of the denominations mentioned in rule 2 shall conform to the following dimensions and composition, namely:-Denomination Shape and outside Number of Metal composition of coin diameter serrations
+(1) (2) (3) (4) Quaternary Alloy Silver - 50 per cent. Circular Fifty Rupees 200 Copper - 40 per cent. 44 millimeters Nickel - 05 per cent. Zinc - 05 per cent. Nickel Brass Copper - 75 per cent. Circular Five Rupees 100 Zinc - 20 per cent. 23 millimeters Nickel - 05 per cent.
+4. Design: - The design of the coins shall be as under:-
+(i) FIFTY RUPEES OBVERSE: word “INDIA” in English and it shall also bear the Rupee symbol “`” and denominational value “50” in the international numerals below the Lion Capital. REVERSE: The face of the coin shall bear the image of "Amar Jawan" monument along with the design of olive leaves branch on its periphery and "VALOUR & SACRIFICE" in English on the right upper periphery. The year "2015" shall be inscribed upper periphery and “GOLDEN JUBILEE 1965 OPERATIONS” in English on the lower periphery shall be written on this face of coin.
+(ii) FIVE RUPEES OBVERSE: “INDIA” in English and it shall also bear the Rupee symbol “`” and denominational value “5” in the international numerals below the Lion Capital. REVERSE: The face of the coin shall bear the image of "Amar Jawan" monument along with the design of olive leaves branch on its periphery and "VALOUR & SACRIFICE" in English on the right upper periphery. The year "2015" shall be written upper periphery and “GOLDEN JUBILEE 1965 OPERATIONS” in English on the lower periphery shall be written on this face of coin.
+(5) Standard weight and remedy allowed.-The standard weight of the coins of the following denominations, coined to commemorate the occasion of “GOLDEN JUBILEE OF INDO PAK WAR 1965 ” and the remedy allowed in making of such coins shall be as specified in the Table, below:-TABLE Remedy allowed Denomination of coin Standard weight In composition In standard weight
+(1) (2) (3) (4) 1/500th plus or minus for Silver, 1/100th plus or minus, that is that is to say, the Silver content to say, the weight could vary Fifty Rupees 35 Grams may vary from 498 to 502 per 1000. from 34.65 grams to 35.35 grams. 1/100th plus or minus for Copper 1/40th plus or minus, that is and Zinc, that is to say, Copper to say, the weight could be could vary from 74 percent to 76 varying from 5.85 gram to percent and Zinc from 19 per cent. 6.15 gram Five Rupees 6 Grams to 21 per cent. and 1/200th plus or minus for Nickel, that is to say, Nickel could vary from 4.5 per cent. to 5.5 per cent. F. No. 02/16/2015-Coin PANKAJ GUPTA, Under Secy., (SPMC & Coin)
+

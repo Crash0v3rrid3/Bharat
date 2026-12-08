@@ -857,10 +857,6 @@ Provided that, the primary agricultural credit co-operative society shall pay di
 69A. * * * * *
 69B. The State Government shall constitute District Level Committees and the State Level Committee, from time to time, as it shall deem fit, for solving the problems of Group Secretaries in the State.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 70
 
 70. A society shall invest or deposit its funds in one or more of the following:—
@@ -870,6 +866,10 @@ Provided that, the primary agricultural credit co-operative society shall pay di
 (d) in any other mode permitted by the rules, or by general or special order in that behalf by the State Government:
 Provided that, no society shall invest more than such proportion of it’s paid up share capital as may be prescribed:
 Provided further that, the co-operative credit structure entity shall invest its funds subject to guidelines as may be issued, from time to time, by the Reserve Bank of India.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 71
 
@@ -1594,10 +1594,6 @@ Provided that, any such instrument executed in favour of the bank before the dat
 
 126. XXXII of Section 8 of Act 1956. XXXII of 1956 to apply to mortgages and other instruments to Co-operative Agriculture and Rural Multipurpose Development Bank, subject to certain modification.—Section 8 of the Hindu Minority and Guardianship Act, 1956, shall apply to mortgages and other instruments in favour of a Co-operative Agriculture and Rural Multipurpose Development Bank, subject to the modification that reference to the court therein shall be construed as reference to the Collector or his nominee, and the appeal against the order of the Collector or his nominee shall lie to the Commissioner.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-
 ## Provision 127
 
 127. IV of Restrictions 1882. on lease.—(1) Notwithstanding anything contained in the Transfer of Property Act, 1882 or any other law for the time being in force, no mortgagor or property mortgaged to a Co-operative Agriculture and Rural Multipurpose Development Bank, shall except with the prior consent in writing of the bank, and subject to such terms and conditions as the bank may impose, lease or create any tenancy rights on any such property:
@@ -1615,10 +1611,6 @@ Explanation.—Security shall be deemed insufficient within the meaning of this 
 130. Rights of Co-operative Agriculture and Rural Multipurpose Development Bank to buy Bom. mortgaged LXVII of property. 1948.—(1) Property purchased under section 133(3) by, and property transferred under section 100 to the Co-operative Agriculture and Rural Multipurpose Development Bank may be disposed of by such banks by sale within such period as may be fixed by the Trustee, subject to the condition that such sales shall be in favour only of agriculturists eligible to hold land under the Bombay Tenancy and Agricultural Lands Act, 1948* or any corresponding law for the time being in force, or in favour of Tribals, if such property belongs to a Tribal or may be leased out by them on such terms and conditions as may be laid down by the State Government from time to time.
 Explanation.—For the purposes of this sub-section and section 133A, ‘ Tribal ’ means a person belonging to a Scheduled Tribes within the meaning of the Explanation to section 36 of the Maharashtra Land Revenue Code, 1966, and includes his successor in interest.
 (2) Nothing contained in any law for the time being in force fixing the maximum limit of agricultural holdings shall apply to the acquisition or holding of land by the Co-operative Agriculture and Rural Multipurpose Development Bank under this section.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 36]]
 
 ## Provision 131
 

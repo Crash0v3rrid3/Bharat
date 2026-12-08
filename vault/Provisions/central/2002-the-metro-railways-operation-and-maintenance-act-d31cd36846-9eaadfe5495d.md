@@ -48,13 +48,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 GOVERNMENT METRO RAILWAY ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 3]]
-- [[Provisions/central/1985-the-national-capital-region-planning-board-act-e129805224-16879f1cc4ba#Provision 2]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 3
 
 3. Constitution of Government metro railway.—(1) The Central Government may, for the purpose of efficient administration of a Government metro railway, in the National Capital Region, metropolitan city and metropolitan area, by notification, constitute such railways as it may deem fit.
@@ -96,10 +89,6 @@ COMMISSIONER OF METRO RAILWAY SAFETY
 
 7. Appointment of Commissioner of Metro Railway Safety.— (1) The Central Government may appoint one or more Commissioners of Metro Railway Safety.
 (2) The Commissioner shall function under the administrative control of the Chief Commissioner of Railway Safety appointed under section 5 of the Railways Act, 1989 (24 of 1989).
-
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 5]]
 
 ## Provision 8
 
@@ -417,10 +406,6 @@ Provided that where all the dependants of the deceased have not joined in any su
 Explanation.—For the purpose of this section, the word “dependant” shall have the same meaning as given to it in clause (b) of section 123 of the Railways Act, 1989 (24 of 1989).
 CHAPTER XI
 OFFENCES AND PENALTIES
-
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 123]]
 
 ## Provision 59
 

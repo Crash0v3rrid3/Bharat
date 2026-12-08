@@ -30,11 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) "prescribed authority" means an officer of an electrical undertaking appointed by the State Government by notifica-tion for all or any of the purposes of this Act, and different such officers may be appointed for different electrical undertakings and for different areas;
 (h) "works" has the same meaning as in clause (n) of section 2 of the Indian Electricity Act, 1910.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 3
 
 3. Notice of demand for dues not paid.—Where any dues are payable by a consumer to an electrical undertaking, the prescribed authority may, at any time after the expiry of a period of thirty days from the date within which such dues were payable, serve, or cause to be served, on the consumer or his authorised agent a notice of demand stating the name of the consumer, the amount payable by him and the name of the undertaking to whom the amount is due:
@@ -43,10 +38,6 @@ Explanation L—The service of the notice of demand shall be deemed—
 (a) to be effected by properly addressing, prepaying and posting by registered post, a letter containing the notice of demand, and
 (b) unless contrary is proved, to have been effected at the time at which the letter would be delivered in the ordinary course of post.
 Explanation IL—Any dues to an electrical undertaking shall be deemed to be payable within the date specified in the bill in this behalf.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
 
 ## Provision 4
 

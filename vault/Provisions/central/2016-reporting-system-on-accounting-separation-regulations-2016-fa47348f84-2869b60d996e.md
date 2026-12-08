@@ -648,7 +648,3 @@ FORM OF AUDIT REPORT ON THE ACCOUNTING SEPARATION REPORT I/We,..................
 31. The financial disincentive clause was introduced to enhance the compliance level in order to ensure timely submission of complete and correct reports to the Authority. Accounting Separation Reports are required for various regulatory functions and therefore their timely receipt is of paramount importance. Delay in receipt of the information or receipt of incorrect information will have adverse affect on the performance of regulatory functions. Therefore, the Authority is of the view to continue with clause of financial disincentive in ASR 2016.
 32. For the purpose of ASR 2016, ‘service specific licence’ and ‘service specific authorisation’ under Unified license shall be taken same for all practical purposes. 52
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-

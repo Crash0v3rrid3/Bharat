@@ -62,7 +62,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 13. Amendment qf Travancorc-Cochin Act VII of 1956.—Section 40A of the Travancore-Cochin Irrigation Act, 1956 (VII of 1956), shall be omitted.
 
-**Citation candidates**
-
-- [[Statutes/kerala/1956-kerala-the-travancore-cochin-irrigation-act-8582903661-5eaceea7767b]]
-

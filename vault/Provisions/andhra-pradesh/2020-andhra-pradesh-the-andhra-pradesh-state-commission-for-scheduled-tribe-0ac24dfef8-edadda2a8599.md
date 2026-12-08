@@ -128,10 +128,6 @@ MISCELLANEOUS
 16. Constitution of Cells – The Government may on the recommendations of the Commission establish a Library, an Information Cell, Research Cell or such other Cells as may be necessary from time to time.
 17. Chairman and members and other employees to be public servants -The Chairman/Members and employees of the Commission shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 18
 
 18. Power to make rules – (1) The Government may, by notification, make rules for carrying out all or any of the purpose of this Act.

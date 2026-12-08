@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) the transfer of registered ownership of securities from a person to a depository or from a depository to a beneficial owner shall not be liable to duty;
 Explanation.—For the purposes of this section, the expression “beneficial ownership” shall have the same meaning as assigned to it in clause (a) of sub-section (1) of section 2 of the Depositories Act, 1996 (22 of 1996)
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-
 ## Provision 8B
 
 8B. Corporatisation and demutualisation schemes and related instruments not liable to duty.—Notwithstanding anything contained in this Act or any other law for the time being in force,—
@@ -36,12 +32,6 @@ Explanation. —For the purposes of this section,—
 (a) the expressions “corporatisation”, “demutualisation” and “scheme” shall have the meanings respectively assigned to them in clauses (aa), (ab) and (ga) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956);
 (b) “Securities and Exchange Board of India” means the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992(15 of 1992).
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4B]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-
 ## Provision 8C
 
 8C. Negotiable warehouse receipts not liable to stamp-duty.—Notwithstanding anything contained in this Act, negotiable warehouse receipts shall not be liable to stamp duty.
@@ -49,10 +39,6 @@ Explanation. —For the purposes of this section,—
 ## Provision 8D
 
 8D. Agreement or document for assignment of receivables not liable to stamp-duty.— Notwithstanding anything contained in this Act or any other law for the time being in force, any agreement or other document for assignment of “receivables” as defined in clause (p) of section 2 of the Factoring Regulation Act, 2011 in favour of any “factor” as defined in clause (i) of section 2 of the said Act shall not be liable to duty under this Act or any other law for the time being in force.
-
-**Citation candidates**
-
-- [[Provisions/central/2012-the-factoring-regulation-act-6401883575-36ed7022ff0e#Provision 2]]
 
 ## Provision 8E
 
@@ -70,12 +56,6 @@ Explanation.—
 (g) “a multi-State co-operative bank” as defined in clause (cciiia) of section 5 of the Banking Regulation Act, 1949(10 of 1949);
 (ii) For the purposes of this section, the expression the “Reserve Bank of India” means the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-
 ## Provision 8F
 
 8F. Agreement or document for transfer or assignment of rights or interest in financial assets not liable to stamp-duty.—Notwithstanding anything contained in this Act or any other law for the time being in force, any agreement or other document for transfer or assignment of rights or interest in financial assets of banks or financial institutions under section of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002, (54 of 2002) in favour of any asset reconstruction company, as defined in clause (ba) of sub-section (1) of section 2 of that Act, shall not be liable to duty under this Act.
@@ -86,10 +66,6 @@ Explanation.—
 (i) by way of strategic sale or disinvestment or demerger or any other scheme of arrangements or through any law, to another Government company or to the Central Government or any State Government or to the development financial institution established by any law made by Parliament; or
 (ii) which is to be wound up, closed, struck-off, liquidated or otherwise shut down, to another Government company or to the Central Government or any State Government, after approval of the Central Government or the State Government, as the case may be, shall not be liable to duty under this Act.
 Explanation.—For the purposes of this section, “Government company” shall have the same meaning as assigned to it in clause (45) of section 2 of the Companies Act, 2013 (18 of 2013).
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 9B
 
@@ -224,20 +200,11 @@ Explanation—For the purposes of this proviso ‘Bank’ means a banking compan
 (d) the manner of transfer of stamp-duty to the State Government under sub-section (4) of section 9A;
 (e) any other matter which has to be, or may be, provided by rules.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 73B
 
 73B. Power to issue directions and to authorise certain authorities to issue instructions, etc.–– The Central Government may,––
 (a) issue directions relating to such matters and subject to such conditions, as it deems necessary;
 (b) in writing, authorise the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934) to issue instructions, circulars or guidelines, for carrying out the provisions of Part AA of Chapter II and the rules made there under.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
 
 ## Provision 74
 

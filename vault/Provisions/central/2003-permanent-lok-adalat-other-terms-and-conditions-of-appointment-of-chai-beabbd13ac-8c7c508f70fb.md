@@ -86,7 +86,3 @@ NOTIFICATION G.S.R. E In exercise of the powers conferred by section 27 of the L
 (a) for sub-rule (2), the following sub-rule shall be substituted, namely “(2) When a retired Judicial Officer is appointed as Chairman, he shall be entitled to a monthly fee of last drawn salary less the amount of pension received by him:”
 (b) for sub-rule (3), the following sub-rule shall be substituted namely; “(3) Any other person shall be entitled to a sitting fee of Rupees Five Hundred per sitting. F. No. A-60011/60/2006-Admn. III (LAS)NALSA M. A. KHAN YUSUF JOINT SECRETARY & LEGAL ADVISER TO THE GOVT. OF INDIA Note: The Principal rules were published in the Gazette of India vide G.S.R. 3(E) dated the 2nd January, 2003.
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-legal-services-authorities-act-fb1b641c1d-dd8e789e0dd8#Provision 27]]
-

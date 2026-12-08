@@ -119,10 +119,6 @@ Provided that where the officer or the servant is a Government servant, he may b
 
 14. Officers and servants of Board to be public servants.—The members, officers and servants of the Board shall, while acting or purporting to act in pursuance of the provisions of this Act or any rules made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 15
 
 15. Liability of members.—Every member of the Board shall be liable for the loss, waste or mis-application of the Shrine fund if such loss, waste or mis-application is a direct consequence of his willful act or omission while as member and a suit for compensation may be instituted against him by the Board.

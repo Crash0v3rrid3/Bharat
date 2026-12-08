@@ -65,10 +65,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 AUTHORITIES UNDER THE ACT
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 3
 
 3. Designation of National Authority.––The Central Government shall, by notification, designate an officer not below the rank of Joint Secretary to the Government of India as the National Authority, which shall administer, supervise and monitor all activities relating to ship recycling under this Act.

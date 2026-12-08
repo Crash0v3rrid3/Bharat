@@ -57,10 +57,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 APPLICATION OF ACT
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-
 ## Provision 3
 
 3. Applicability of Act.—The provisions of this Act shall apply to a qualified financial contract entered into on a bilateral basis between qualified financial market participants, either under a netting agreement or otherwise, where at least one of such participants shall be an entity regulated by an authority specified in the First Schedule.
@@ -123,10 +119,6 @@ Explanation.—For the purposes of this clause, “suspect period” means the r
 CHAPTER V
 MISCELLANEOUS
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 43]]
-
 ## Provision 9
 
 9. Power to amend Schedules. —(1) If the Central Government is satisfied that it is necessary or expedient so to do, it may, by notification, add to or otherwise amend the First Schedule or the Second Schedule and thereupon, the First Schedule or the Second Schedule, as the case may be, shall be deemed to have been amended accordingly.
@@ -165,11 +157,4 @@ THE SECOND SCHEDULE See sections 6(4) and 9(1) Sl. No Name of the enactment Act 
 13. The Companies Act, 2013. 18 of 2013.
 14. The Pension Fund Regulatory and Development Authority 23 23 of 2013. of 2013 Act, 2013.
 15. The Insolvency and Bankruptcy Code, 2016. 31 of 2016.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-- [[Provisions/central/2013-the-pension-fund-regulatory-and-development-authority-act-73cc167136-66ebb9032df4#Provision 3]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 

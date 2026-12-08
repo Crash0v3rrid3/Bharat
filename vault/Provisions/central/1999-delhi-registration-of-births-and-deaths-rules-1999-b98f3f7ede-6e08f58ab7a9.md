@@ -18,10 +18,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) The information required to be given to the Registrar under section 8 or section 9, as the case may be, shall be in Form Nos. 1, 2 and 3 for the Registration of a birth, death and still birth respectively, hereinafter to be collectively called the reporting forms. Information if given orally, shall be entered by the Registrar in the appropriate reporting forms and the signature/ thumb impression of the informant obtained.
 (2) The part of the reporting forms containing legal information shall be called the “ Legal Part” and the part containing statistical information shall be called the ‘ Statistical Part’.
 (3) The information referred to in sub- rule (1) shall be given within twenty one days from the date of birth, death and still birth.
+
+## Provision 6
+
 6. Birth or death in a vehicle.- (1) in respect of a birth or death in a moving vehicle, the person in charge of the vehicle shall give or cause to be given the information under sub- section (1) of section 8 at the first place of halt.
 Explanation;- For the purpose of this rule the term “ Vehicle” means conveyance of any kind used on land, air or water and includes an aircraft, a boat, a ship, a railway carriage, a motor- car, a motor- cycle, a cart, a tonga and a rickshaw.
 (2) In the case of deaths ( not falling under clauses (a) to (e) of sub section (1) of section 8 in which an inquest is held ), the officer who conducts the inquest shall give or cause to be given the information under sub- section (1) of section 8.
 7. Form of certificate under section 10 (3);- The certificate as to the cause of death required under sub- section (3) of section 10 shall be issued in Form No. 4 or 4A and the Registrar shall, after making necessary entries in the register of deaths, forward all such certificates to the Chief Registrar or the officer specified by him in this behalf by the 10th of the month immediately following the month to which the certificates relate.
+
+## Provision 8
+
 8. Extracts of registration entries to be given under section 12.-
 (1) The extracts of particulars from the register relating to births or deaths to be given to an informant under section 12 shall be in Form No. 5 or Form No. 6 as the case may be.
 (2) In the case of domiciliary events of births and deaths referred to in clause (a) of sub- section (1) of section 8 which are reported direct to the Registrar of Births and Deaths, the head of the house or household as the case may be, or, in his absence, the nearest relative of the head present in the house may collect the extracts of birth or death from the Registrar within thirty days of its reporting.
@@ -31,6 +37,9 @@ Explanation;- For the purpose of this rule the term “ Vehicle” means conveya
 9. Authority for delayed registration and fee payable therefore;- (1) Any birth or death of which information is given to the Registrar after the expiry of the period specified in rule 5, but within thirty days of its occurrence, shall be registered on payment of a late fee of rupee two.
 (2) Any birth or death of which information is given to the Registrar after thirty days but within one year of its occurrence, shall be registered only with the written permission of the officer prescribed in this behalf and on payment of a late fee of rupees five.
 (3) Any birth or death which has not been registered within one year of its occurrence, shall be registered only on an order of a Magistrate of the first class or a Presidency Magistrate and on payment of a late fee of rupees ten.
+
+## Provision 10
+
 10. Period for the purpose of section 14.- ( 1) Where the birth of any child had been registered without a name, the parent or guardian of such child shall, within twelve months from the date of the registration of the birth of the child, give information regarding the name of the child to the Registrar either orally or in writing.
 Provided that if the information is given after the aforesaid period of twelve months but within a period of fifteen years, which shall be reckoned:-
 (i) In the case where the registration had been made prior to the date of the commencement of these Rules, from such date, or
@@ -58,9 +67,15 @@ Provided that if the information is given after the aforesaid period of twelve m
 (2) Any such extract in regard to a birth or death shall be issued by the Registrar or the officer authorized by the State Govt. in this behalf in Form No. 5 or as the case may be, in Form No. 6 and shall be certified in the manner provided for in section 76 of the Indian Evidence Act, 1872 (1 of 1872).
 (3) If any particular event of birth or death is not found registered the Registrar shall issue a non- availability certificate in Form No. 10.
 (4) Any such extract or non- availability certificate may be furnished to the person asking for it or sent to him by post on payment of the postal charges therefor.
+
+## Provision 14
+
 14. Interval and Forms of periodical returns under section 19 (1).-
 (1) Every Registrar of local bodies. Namely, the Municipal Corporation of Delhi, the New Delhi Municipal Council and the Delhi Cantonment Board shall, after completing the process of registration, send all the Statistical Parts of the reporting Forms relating o each month along with a Summary Monthly Report in Form No. 11 for births Form No. 12 for deaths and Form No. 13 for still births to the Chief Registrar or the officer specified by him on or before the 5th of the following month.
 (2) The officer so specified shall forward all such statistical parts of the reporting forms received by him to the Chief Registrar not later than the 10th of the month.
+
+## Provision 15
+
 15. Statistical report under section 19(2).- The statistical report under sub-section (2) of section 19 shall contain the tables in the prescribed formats appended to these rules and shall be compiled for each year before the 31st July of the year immediately following and shall be published as soon as may be thereafter but in any case not later than five months from that date.
 16. Conditions for compounding offences:- (1) Any offence punishable under section 23 may, either before or after the institution of criminal proceedings under this Act, be compounded by an officer authorized by the Chief Registrar by a general or special order in this behalf, if the officer so authorized is satisfied that the offences was committed through inadvertence or oversight or for the first time.
 (2) Any such offence may be compounded on payment of such sum, not exceeding rupees fifty for offences under sub-section
@@ -70,8 +85,4 @@ Provided that if the information is given after the aforesaid period of twelve m
 (2) The court orders and orders of the specified authorities granting permission for delayed registration received under section 13 by the Registrar, shall form an integral part of the birth register, death register and still birth register and shall not be destroyed.
 (3) The certificate as to the cause of death furnished under sub section (3) of the section 10 shall be retained for a period of at least five years by the Chief Registrar or the officer specified by him in this behalf.
 (4) Every birth register, death register and still birth register shall be retained by the Registrar in his office for a period of twelve months after the end of the calendar year to which it relates and such register shall thereafter be transferred for safe custody to such officer as may be specified by the State Government in this behalf. By order and in the name of the Lt. Governor of the National Capital Territory of Delhi. (Vivek Rae) Secretary (Plg).
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
 

@@ -203,7 +203,3 @@ INTIMATION FOR CLOSURE OF OFFICES Intimation of Closure of offices (all cities) 
 (ii) We shall confine our activities outside India to the fields indicated at SI. No. D(4) above;
 (iii) We will abide by the terms and conditions that may be stipulated by Insurance Regulatory and Development Authority oflndia, if approval is given. (Signature of Chief Executive Officer Or Chief Compliance Officer of the Applicant Company) Name: Designation: Plac:: Date: Certification I, the undersigned, solemnly declare that the facts given in this application form on behalf of the Applicant Company are true and that the projections and estimations are based on reasonable assumptions. (Signature of Chief Executive Officer Or Chief Compliance Officer of the Applicant Company) Name: Designation: Place: Date: T.S. VIJAYAN, Chairman ADVT.lll/4/Exty./161/15(141 ) Printed by the Manager, Government of India Press. Ring Road. Mayapuri. New Delhi-110064 and Published by the Controller of Publications. Delhi-I I0 054.
 
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-

@@ -121,10 +121,6 @@ Provided that nothing contained in this sub-section shall apply to any such coll
 (2) On and from the date of transfer of the college or institution under sub-section (1), the staff working in such college or institution shall be given an option either to remain in the service of the University to which the said college or institution belonged prior to the commencement of the Andhra Pradesh Universities (Second Amendment) Act, 1993 or to go into service of the University to which the college or institution is transferred, in such manner and subject to such conditions as may be prescribed by rules made by the Government in this behalf and where the option exercised becomes final, the person concerned shall stand transferred to the service of the University he opted and it shall be competent for the *Executive Council of such University to pass such orders as it deems fit in regard to the seniority, promotions and such other conditions of service of such transferred staff:
 Provided that the service rendered by such staff in the University to which the college or institution belonged prior to such transfer shall be counted for all purposes as service in the University to which they opt.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 7
 
 7. University open to all persons.—No person shall be excluded from holding any office in the University or from membership of any of the authorities of the University or from admission to any degree, diploma or other distinction or course of study, on grounds only of religion, race, caste, sex, place of birth or any of them, and it shall not adopt or impose on any person any test whatsoever of religious belief or profession in order to entitle him to be admitted thereto as a teacher or student or to hold any office therein or to qualify for any degree, diploma or other distinction or to enjoy or exercise any of the privileges of the University:

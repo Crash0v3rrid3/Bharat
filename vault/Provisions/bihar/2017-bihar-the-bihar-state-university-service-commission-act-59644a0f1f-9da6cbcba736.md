@@ -29,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (x) ‘University’ includes university established under Bihar University Act, 1976 or Patna University Act, 1976 or any other university to be established in future under any other legal provision but it does not include law, medical, technical teaching universities;
 (xi) ‘Government’ means State Government of Bihar;
 (xii) ‘Department’ means Education Department;
+
+## Provision 3
+
 3. Constitution of Commission. -
 (1) The State Government shall, by a notification published in the official gazette, set up the Bihar State University Service Commission (hereinafter referred to as Commission),
 (2) The Commission will be a body corporate, having its head office in Patna, which will have perpetual heritance and its common seal and may sue or may be sued in the said name,
@@ -36,9 +39,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The Chairman and the members of the Commission shall be appointed by the State Government as per the prescribed procedure for the period of three years from the date of the notification:
 Provided that the Maximum age (Retirement) for the post of Chairman shall be 72 years and 70 years (Retirement) for the members. The Chairman and the members shall be eligible for reappointment after expiry of tenure of three years, subject to age restriction as provided above.
 (3) The senior most Member of the commission shall be empowered to function as chairman in case of any casual vacancy occur to the post of chairman
+
+## Provision 5
+
 5. The qualification for appointment to the post of Chairman/ Members.-
 (1) A person to be appointed to the post of Chairman shall be a person working or retired from the equivalent post of the Chief Secretary of the State Government or person working or retired from the eqivalent post of Secretary to Government of India or shall be a person having experience of Vice Chancellor of any university or an eminent academician.
 (2) Out of six members, minimum half of the members shall be University Professor having at least five years experience as University Professor and half of the members shall be working or retired officers of State Government not below the rank of Joint Secretary or working or retired officers of equivalent rank of Central Government.
+
+## Provision 6
+
 6. Resignation and Removal of Chairman and members.- (1) The Chairman or member of the Commission may, by request letter in writing under his hand and addressed to State Government, resign his office which shall come in to force on being accepted by the State Government:
 Provided that if the acceptance of resignation is not communicated within fifteen days from the date of its receipt, it shall be deemed to have been accepted.
 (2) The Chairman and members shall be removed from the commission if he/she.
@@ -46,10 +55,22 @@ Provided that if the acceptance of resignation is not communicated within fiftee
 (b) engage herself/himself in any employment during duties of her/his office; or
 (c) she/he is in the opinion of the Government, unfit to continue to the office due to mental and physical incapacity or on indulging in any act of omission or commission detrimental to the interest of the commission.
 Provided, that the Chairman and members of the Commission will not be removed from the office on the ground of proved misconduct or misbehaviour without an enquiry made in the manner prescribed under the rules so that such misconduct or misbehavior may be proved.
+
+## Provision 7
+
 7. Secretary of the Commission. - (1) There shall be a secretary of the Commission, who shall be a full time officer.
 (2) The Secretary of the Commission shall be appointed from amongst the officers of Bihar Administrative Service who is in the pay scale of at least Joint Secretary in the State Government.
+
+## Provision 8
+
 8. Function and power of the Commission. - The Commission will make recommendations for the appointment of teachers in the Universities and Constituent Colleges of Bihar as prescribed under the Patna University Act, 1976 (Bihar act 24, 1976) and the Bihar State University Act, 1976 (Bihar Act 23, 1976) and in respect of appointment of teachers and it shall discharge such functions for the appointment of teacher as prescribed for the Commission, under the said Acts and the Statutes made there under.
+
+## Provision 9
+
 9. power of State Government to make rules.- The state government, by notification in official gazette, may make rules for appointment/ service conditions of the Chairman/ Members/ Secretary/ Officers/ staffs of the Commission and for carrying out objects and purposes of this act, including for any other matter which has to be or may be prescribed.
+
+## Provision 10
+
 10. Power of the Commission to frame Regulation.- (1) The Commission may frame regulation for regulating its work and procedure including for the process of selection of eligible candidate.
 (2) The Regulation made by the Commission shall come in force only after prior approval of the State Government.
 11. Repeal and Savings- After this Act comes in to force, the power of Bihar Public Service Commission for the appointment of teachers of the Universities and constituent colleges under the Bihar State Universities Act, 1976 and the Patna University Act, 1976 shall be deemed to be repealed.

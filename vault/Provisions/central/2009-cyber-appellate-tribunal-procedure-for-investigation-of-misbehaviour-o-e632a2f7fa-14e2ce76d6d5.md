@@ -11,6 +11,18 @@ Original: [[Statutes/central/2009-cyber-appellate-tribunal-procedure-for-investi
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 4
+
+4. ^onmftTT cm aira Rtoi aim.- (1) aft fl^lft aft. Pran 3 * sufia-i (4) A adln atftfu aft mi aft flft^ ^ as ?ra J fa>. vnfiURi. aow m HCW * a^iai? oi Mwrfaai A I4.<ll 3>i (ftrfr ^tfi j wi <mw ^rnntftv m TOT $) ^re sft^ * whira * frflj fagw *Vfl I
+(3) 4nftim (2) * onto ^msTtftw *S Ptglfe ift *£nn, mfjtrfci, TCOT *n *ra*i *1 <it OT^ft 1 (<) ^is^IJr Pwfctfftnr tft tjus jrfcl ^trrerdt^T 3>l ajfftd W1— pis) wnRMft. 3ww m ww * ft^B OT*A aft >r?f at? arwirfWurt w wn.
+(si) snftnji m wrr. sft *il$ *: *h (*i) v*tu $ grim mfSra <WT SI I (jra 1iftR«c (fen OTI. ^W *jft <i&m l firai <*nt Hfawr w fciRfti WH jrapr WT^ ^>T gfetTpw aura? ftzn ^rcrn I 3RW*rai * OTTO ^ardiijj* arc% TO * TOfcol w P i^ *-^ $ arcm*i $ ate 3ri*rai^*i *1 rarf&ifo, arosf *n *rsw *tfl wra A *ft<R ^l ?^ Ptftf ^irantei SKI RPlR^ ftrcn sin*. wd gft (frit ftfaK^fai qitan A ffnf raja aftm 1
+(0) ftftswi ^tj* Wdwlft o?uiw 5T ?RW lift (jtfl ARwfM *rH^' w^n ^ aiiaw* TWTI^IA, WJW m wi *l ^ TR rt fl^ ^ 3rat^n ^flfl g. 4m 1 w# g^i Wi wi^ i Ttnfi&ifii, w as ^n w<rw A s^H PKBT eY i*" ^< 'Wianflw, Q<fl ( arwi«hn * JJW ft ^ OTftzm (4) * as (*) >1 ftfoc STTW aa n<; *1 aiflmRKi ^1 M^ J 1
+(10) ^mmftn. mnfArft mm m TOTI * Rif^if w 3fl^ ftHhwi «li <i>l Wti M< gftirg^! ^^ ftm smpir i
+(11) iflfl 9 7m OT ffWR * ftnft I &K an fitofl 3iRl<J*i! ^1 ^ranltn rf> QIRI Tmrf^ifrt oraw ?n ^a^i * ft^; nrnofl flf*j<f *>& * (^v f^5<fif *>»fl 1
+(12) XJTSI *ihr aw»R ^ %# 3rt^ra!i *1 ^mn^t?r A HI&? ?^TT imai n*gii <t>*l *fi 3lRWRn SRI 3TRT »TPI^T B^?T W^ *1 ^fin S "OlHIift I «WWl <972 (1972 w is) * OTTO s=r Pwfi * wfrr qtl rrj ^ffa irt vjrft II<DH di'; ^ d^l i e. Hnnnftn rft irSfrei- ^ranftvF. RiRrd sfirar tiftRfi, 1906 (idoa *i 5) "* «ft<ffini wfihyr H—qpg3(i)l Mtfrr *T TJWW: VTTPJ^I
+7. mm m wira w PR*rr.~ V^pftL fa^ 4 ft RRR *rrt tf #<t gtj tft art? sw Rim * fiJ^'M *. TOifftift g^T «zw ^T OTTO fl>t ftra* ft^s ftre>ra"d ac^oi za ^iu ^ anita & e. PratF *mr- PRWmffa *rorfitofr. 3TOH *n OT rt Prate *ri» an tfcra unttoi triiraPto ^r * inw WTOR * 7rf*5 aft a?wni w^ Pratf 3i*R OT^I * aqgw ftfrafttr ftrat ^wpn 1 ^ rf*t TPR. *npa *rf«
+NOTIFICATION New Delhi, the October, 2009 G.S.R, 779(E) — In exercise of the powers conferred by clause (s) of sub section (2) of section 87, read with subeecbon (3) of secbon 54 of the Intormabon Technology Act 2000 (21 of 2000). and In supersession of the Cyber Refutations Appellate Tribunal {Procedure for investigation misbehaviour or Incapacity o# Presiding Officer) Rules, 2003. except as rasped* things done or omitted to be done before such supersession. Central Government hereby makes the following ru*es. namely—
+
 ## Provision 1
 
 1. Short title and commencement — (1) These rules may be called the Cyber Appelate Trtxinal, (Procedure for Investigation of Misbehaviour or Incapacity of Chairperson and Members) Rates, 2009.

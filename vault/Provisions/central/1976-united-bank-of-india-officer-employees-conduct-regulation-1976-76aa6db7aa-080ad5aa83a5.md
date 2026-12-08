@@ -89,6 +89,10 @@ A S S E T S Name and Natur/description Present How acquired (by If When Acquired
 L I A B I L I T I E S I. Debts Amount Rate of Interest per annum Indebted to (state name & address) 1. 2. 3. II. 1. 2. 3. II. No of Dependants Name Relationship with the Officer 1. 2. 3. III. Other Liabilities: Purpose of the Nature of Security Terms of Repayment Source of Repayment ____(if any)__ loan / advance given (give details) _________________ __________________ Signature __________________________________ Date ______________________________________ -: 4:-ANNEXURE – II (APPENDIX – ‘B’) UNITED BANK OF INDIA: HEAD OFFICE: KOLKATA Refer to Regulation 20(2) of United Bank of India Officer Employees’ (Conduct) Regulations, 1976 Statement of Immovable, Movable & Valuable Properties as on ____________________________
 1. Name of the Officer in full ___________________________________ 2.(a) Designation____________________________ (b) Scale _________
 
+**Citation candidates**
+
+- [[Additional Documents/rules/unknown/c8756241b30267d3-2b6e0df2f6c8]]
+
 ## Provision 3
 
 3. (a) Branch/Office/Department where posted _____________________ (b) Region _________________________ 4. S.P.F. No.______________ DESCRIPTION OF PROPERTIES: (All the columns should be filled in by detailed information / data – use of words like “AS STATED EARLIER / ALREADY STATED, etc.” will not be accepted) A) Immovable Property B) Movable & Valuable Brand name / description of the movable & valuable property -: 5:-A. IMMOVABLE Present value (if exact value Source of funds Annual income from the R e m a r k s cannot be ascertained appro- for acquiring the property, if any. ximate value in relation to property. present condition be indicated) _____________ ____________________ ___________ ___________(6)___________ _______(7)____ _________(8)_________ _____(9)____ B. MOVABLE &
@@ -103,6 +107,10 @@ D E C L A R A T I O N I hereby declare that the return enclosed viz. Annexure-II
 1. Name of declarant employee __________________________________ 2. Category-Officer/Clerk/Sub-Staff___________________________ (in full)
 3. Designation _______________________________ 4. Department & Office to which attached ______________________________________
 5. Date of appointment __________________ 6. Date of last promotion ______________ 7. Present Pay & Allowance Rs._________________
+
+**Citation candidates**
+
+- [[Additional Documents/rules/unknown/c8756241b30267d3-2b6e0df2f6c8]]
 
 ## Provision 8
 

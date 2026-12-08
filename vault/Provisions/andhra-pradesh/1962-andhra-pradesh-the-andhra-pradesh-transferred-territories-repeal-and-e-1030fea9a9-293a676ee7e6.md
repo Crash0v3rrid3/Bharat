@@ -18,10 +18,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) ‘’Law’’ includes any enactment, ordinance, regulation, order, bye-law; rule, scheme, notification or other instrument having the force of law;
 (c) ‘’transferred territories’’ means the territories specified in the First Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959 (Central Act 56 of 1959).
 
-**Citation candidates**
-
-- [[Statutes/central/1953-the-andhra-state-act-efee9027f0-4505ac95274e]]
-
 ## Provision 3
 
 3. Repeal and extension of laws – All laws of the State of Madras which immediately before the date of commencement of this Act extended to, or were in force in, the transferred territories shall, as from that date, stand repealed and all laws of the State of Andhra Pradesh which extend to, or are in force in, the Andhra area in which those territories are included and which have not already been extended to, or have not come into force in, those territories shall, as from that date, extend to, or as the case may be, come into force in, those territories:

@@ -30,11 +30,6 @@ Provided further that the provisions of clause (a) to the proviso, shall cease t
 (b) shall apply to the Company, only with such exceptions, modifications and the adaptations as may be specified in the notification.
 (5) A copy of every notification proposed to be issued under sub-section (4), shall be laid in draft before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in disapproving the issue of the notification or both Houses agree in making any modification in the notification, the notification shall not be issued or, as the case may be, shall be issued only in such modified form as may be agreed upon by both the Houses.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 4
 
 4. General effect of transfer and vesting of undertaking.—(1) The Central Government, being the shareholder of the Development Bank and every other shareholder of the Development Bank immediately before the appointed day shall be deemed to be registered on and from the appointed day as a shareholder of the Company to the extent of the face value of the shares held by such shareholder.

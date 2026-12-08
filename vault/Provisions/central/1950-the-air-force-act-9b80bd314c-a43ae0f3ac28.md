@@ -24,10 +24,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) persons belonging to the Regular Air Force Reserve or the Air Defence Reserve or the Auxiliary Air Force, in the circumstances specified in section 26 of the Reserve and Auxiliary Air Forces Act, 1952 (62 of 1952);
 (d) persons not otherwise subject to air force law, who, on active service, in camp, on the march, or at any frontier post specified by the Central Government by notification in this behalf, are employed by, or are in the service of, or are followers of, or accompany any portion of the Air Force.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-reserve-and-auxiliary-air-forces-act-2cc128f671-0f9568686311#Provision 26]]
-
 ## Provision 3
 
 3. Termination of application of the Act.—Every person subject to this Act under clauses (a) to (c) of section 2 shall remain so subject until duly retired, discharged, released, removed, dismissed or cashiered from the service.

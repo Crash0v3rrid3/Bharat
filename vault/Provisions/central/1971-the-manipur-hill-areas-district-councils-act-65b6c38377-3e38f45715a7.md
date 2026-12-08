@@ -36,10 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 CONSTITUTION OF DISTRICT COUNCILS
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 3
 
 3. Division of Hill Areas into autonomous districts.—(1) As soon as may be after the commencement of this Act, the Administrator shall cause all the Hill Areas to be divided into not more than six autonomous districts.
@@ -231,10 +227,6 @@ FUNCTIONS OF DISTRICT COUNCILS
 (d) social customs.
 CHAPTER IV
 PROCEDURE AND STAFF OF DISTRICT COUNCILS
-
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
 
 ## Provision 30
 

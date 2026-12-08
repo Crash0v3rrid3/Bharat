@@ -31,6 +31,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “Wind Farm/Wind Power Plant” means a group of wind turbines in the same location used for production of electric power; and
 (l) “Wind Power Producer” means a person that makes an investment for setting up of wind power project and generating grid-grade electricity from Wind Energy.
 (2) Words and expressions used but not defined in times rules shall have the same meanings as assigned to them in the Rajasthan Land Revenue Act, 1956 and Electricity Act, 2003 (Central Act No. 36 of 2003).
+
+## Provision 2A
+
 2A. Maximum area to be allotted.- For setting up of renewable energy power plant, the maximum area to be allotted shall be as under:-. Biomass Power Plant 2.5 Hectare per MW
 4. Wind-solar Hybrid power plants using-
 (i) Solar photo Voltaic (SPV) on 3.0 Hectare/MW Crystalline Technology
@@ -46,6 +49,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) Energy Power Producer shall abide by all the terms and conditions of allotment and directions issued by the State Government and R.R.E.C. from time to time.
 (6) The Lease holder shall have limited rights in the land allotted to him for the purpose of setting up Renewable Energy Power Plant.
 (7) The Lease-holder in the lease period, may assign his interest to any financial institution for the purposes of taking loan for establishing or developing the Renewable Energy Power Plant, such assignment shall be subject to first charge of the Government.
+
+## Provision 4A
+
 4A. Allotment of land for setting up of Solar Monitoring Station.- (1) Notwithstanding anything contained in these rules, the Solar Power Producer may apply for allotment of Government land in Form “AA” to the R.R.E.C. for setting up of solar monitoring station to carry out studies for formulation of the project. After receiving application, the R.R.R.C. may send it to the Collector with its recommendation.
 (2) The Collector may, on recommendation of the R.R.E.C., allot Government land upto 100X100m for setting up of solor monitoring station on temporary basis for a maximum period of three years on payment market value of the land assessed on the basis of rates recommended by the DLC.
 (3) After completion of studies or three years from the date of temporary allotment of land, whichever is earlier, the solor monitoring station shall be dismantled by the Solor Power Produceror on his own cost and land shall be revert back to the State Government free from all encumbrances.
@@ -55,6 +61,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4B. 1.—Allotment of land for setting up of Wind Monitoring Station.- (1) Notwithstanding anything contained in these rules, the Developer may apply for allotment of Government land in Form “AAA” to the R.R E.C. for establishment of wind monitoring station to carry out wind resources assessment studies. After receiving application, the R.R.R.C. may send it to the Collector with its recommendation.
 (2) The Collector may, on recommendation of the R.R.E.C., allot Government land upto 100mx100m for setting up of wind monitoring station on temporary basis to the Developer for maximum period of three years on payment of market value of land assessed on the basis of rates recommended by DLC.
 (3) After completion of wind resources assessment studies or 3 years from the date of temporary allotment of land, whichever is earlier, the wind monitoring station shall be dismantled at the cost of Developer and land shall be revert back to the State Government free from all encumbrances.
+
+## Provision 4C
+
 4C. Allotment of land for setting up of Renewable Energy based EV Charging Stations.- (1) Any person, who desires to establish Renewable Energy based EV Charging Station, may apply for allotment of Government Land electronically through official website of the RREC in the Form and manner as provided therein. The RREC shall, along with its recommendation including area required for establishment of such Charging Station, forward the application to the District Collector. The District Collector may, on recommendation of the RREC, allot Government land for setting up of Renewable Energy based EV Charging Station.
 (2) Land for Renewable Energy based EV Charging Station shall be initially allotted on lease hold basis for a period of thirty years from the date of allotment, which may be renewed for a period of ten years.
 (3) Premium shall be equal to the fifty percent of the market price of the land calculated on the basis of the rates recommended by the DLC for the commercial purpose.
@@ -93,6 +102,9 @@ Provided that the said period of 45 days may further be extended by the State Go
 (4) The amount received from disposal of Articles shall first of all be adjusted towards the dues, if any, standing expenses incurred for removal of structures/ machineries and those incurred on disposal of these articles and any residue sum shall be remitted to the Developer/ Investor.
 12. Power producer to adhere to the Policy of the State Government:- (1) Subject to the provisions of these rules, Power Producer shall adhere to the “Policy for promoting Generation of Electricity from Renewable Energy Sources” as may be declared by the State Government from time to time.
 (2) Without prejudice to the generality of provisions contained in sub-rule (1). i. When the orders of allotment are issued, the lease deed shall be signed by the Collector. Only after Security Money is deposited by the Power Producer with the RREC as per the provisions of said Policy and premium as per these rules. ii. Where lease deed is not executed in prescribed time the allotment shall automatically be cancelled. iii. The Power Producer shall follow the time frame for completion of project and running the same.
+
+## Provision 12A
+
 12A. Allotment of Land to R.R.E.C. or Rajasthan Solar Park Development Company Limited.- Land may be allotted to the R.R.E.C. or Rajasthan Solar Park Development Company Limited for setting up and developing Solar Park, on the following terms and conditions, namely:-
 (i) The land shall be allotted on lease hold basis for a period of 99 years.
 (ii) The premium to be charged for the allotment of government land for setting up and developing Solar Park shall be equivalent to the market value of land assessed on the basis of rates recommended by the DLC of the same class of agricultural land in the vicinity and shall be determined accordingly;
@@ -357,8 +369,4 @@ Provided that in case the lessee has assigned or mortgaged its leasehold right i
 4. The cost and expenses incidental to the preparation and execution and registration of this lease including stamp duty shall be born and paid by the lessee. In witness whereof the parties hereto have set their respective hands on the dates maintained against their signatures. For and on behalf of the signature of lesse Governor of Rajasthan with the name and date ( ) District Collector………
 1. Witness
 2. Witness Schedule Plot of land measuring……… Bounded on the Area Khasra No. Situated in village…….. Tehsil…….. District………
-
-**Citation candidates**
-
-- [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 16]]
 

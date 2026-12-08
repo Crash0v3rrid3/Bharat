@@ -134,7 +134,6 @@ Explanation—A person to whom only the right to cut grass or to graze cattle or
 
 **Citation candidates**
 
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 92]]
 - [[Provisions/gujarat/1958-gujarat-the-gujarat-tenancy-and-agricultural-lands-vidarbha-region-and-eabd38e8c4-f1e2a967b859#Provision 100]]
 
 ## Provision 9
@@ -526,10 +525,6 @@ Explanation.- For the purpose of this sub-section “bank” means-
 Provided that nothing in this section shall apply to the lands purchased by an occupancy tenant.
 CHAPTER IIIA.
 SPECIAL PROVISIONS FOR TERMINATION OF TENANCY BY LANDLORDS WHO ARE OR HAVE BEEN SERVING MEMBERS OF THE ARMED FORCES: AND FOR PURCHASE OF THEIR LANDS BY TENANTS.
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
 
 ## Provision 57A
 
@@ -976,10 +971,6 @@ Provided that such order shall not be executed till the expiry of the period of 
 (3) The State Government may, suo motu or on an application from any person interested in the land call for the record of any such order thereon as it deems fit:
 Provided that no such order shall be modified, annulled or reversed, unless an opportunity has been given to the interested parties to show cause why such order should not be modified, annulled or reversed.
 (4) Every such order of the Collector or of the State Government in revision awarding possession of any land shall be executed in the manner provided for the execution of the Mamlatdar or Tribunal under section 106.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1906-maharashtra-the-mamlatdar-s-courts-act-bed8b9ff10-3ec75bb8f3bb#Provision 21]]
 
 ## Provision 107
 

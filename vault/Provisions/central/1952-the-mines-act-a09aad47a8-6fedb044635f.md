@@ -399,10 +399,6 @@ Explanation.—In this section and in section 43, “apprentice” means an appr
 41. Certificate of fitness. Omitted by the Mines (Amendment) Act 1983(42 of 1983), s. 23 (w.e.f. 31-5-1984).
 42. Effect of certificate of fitness granted to adolescents. Omitted by s. 23, ibid. (w.e.f. 31-5-1984).
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-apprentices-act-06bec18642-c59c8854a6ad#Provision 2]]
-
 ## Provision 43
 
 43. Power to require medical examination.—(1)Where an Inspector is of opinion that any person employed in a mine otherwise than as an apprentice or other trainee is not an adult or that any person employed in a mine as an apprentice or other trainee is either below sixteen years of age or is no longer fit to work, the Inspector may serve on the manager of the mine a notice requiring that such person shall be examined by a certifying surgeon and such person shall not, if the Inspector so directs, be employed or permitted to work in any mine until he has been so examined and has been certified that he is an adult or, if such person is an apprentice or trainee, that he is not below sixteen years of age and is fit to work.
@@ -577,10 +573,6 @@ REGULATIONS, RULES AND BYE-LAWS
 (4) No regulation or rule shall be made unless the draft thereof has been referred to the Committee constituted under sub-section (1) of section 12 and unless that Committee has had a reasonable opportunity of reporting as to the expediency of making the same and as to the suitability of its provisions.
 (5) Regulations and rules shall be published in the Official Gazette and, on such publication, shall have effect as if enacted in this Act.
 (6) The provisions of sub-sections (1), (2) and (4) shall not apply to the first occasion on which rules referred to in clause (d) or clause (e) of section 58 are made.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 
 ## Provision 60
 

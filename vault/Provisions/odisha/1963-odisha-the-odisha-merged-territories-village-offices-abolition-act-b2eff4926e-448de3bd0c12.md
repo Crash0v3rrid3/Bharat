@@ -70,10 +70,6 @@ Provided that in determining the con~pensation the Collm:ctor shall take into ac
 (3) Any amount paid as compensation in respect of any land settled under sections 5,6 and 7 with any person o-ther than the holder of the VilIage Office shaI1 be realised b~ the State Govkrnment from such persan and a such amounts shall be recover-abIe .as arrears of land revenue.
 (4) Any person aggrieved by the decision of the CoIlector under sub-section(2) may within thirty days of such detision prefer an appeal LC the Board of Revenue and the decision of Board on such appeal shall subject.to the provisions of sub-section (3) of section 13 be final. ' .Sctllemcnl 11. In giving effect to the provisions of sec-tporebmicumrr. ceortio5n,6s and 7 no premium shalt-be charged for the settlement of,lands and the lment, if any, assessed and in force imniedir~lely 1)efor.e the appointed date sbaIl in the absence of any procf to the contrary be deemed to be the fair and equitable rent. . The S tate Government may, by rules made in that behalf,' specify either generally ofin relation to any particular area the time withi'a.,which, th.3 authorities by whom and the manner in which pro-ceedings in respect of matters under sections 5,6 and 7 incIuding matters preliminary, incidental or anciJIary thereto shall be commenced, heard and disposed of.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 13
 
 13. ppeal and v i s i O n ~.—(1) Save as otherwise expressly provided in this Act any person aggrieved by any ordcr passed under this Act or the rules made thereunder, may preferanappealwithin thirty d a y s f r o m t h e d a t e o f the order before the Collector; and if the original order is passed by the -Collector be-fbre the Board of Revenue.

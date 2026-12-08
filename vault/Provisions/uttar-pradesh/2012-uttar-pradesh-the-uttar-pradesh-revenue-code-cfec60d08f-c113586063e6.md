@@ -11,33 +11,323 @@ Original: [[Statutes/uttar-pradesh/2012-uttar-pradesh-the-uttar-pradesh-revenue-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Applicability of the Code. - The provisions of this Code, except Chapters VII and IX shall apply to the whole of Uttar Pradesh, and Chapters VIII and IX shall apply to the areas to which any of the enactments specified at serial numbers 19 and 25 of the First Schedule was applicable on the date immediately preceding their repeal by this Code. area is added to the territory of Uttar Pradesh, the State Government may, by notification, extend the whole or any provision of this Code, to such area. regulation in force in the area referred to in the said sub-section, which are inconsistent with the provisions so applied, shall be deemed to have been repealed.
+(3) The State Government may, by a subsequent notification, amend, modify or alter any
+4. Definition- In this Code-
+(1) ‘abadi’ or ‘village abadi’ means such area in a village which, on the date of commencement of this Code, is being used for the purposes of residence of its inhabitants or for purposes ancillary thereto such as sahan and green trees, wells etc. or which may have been or be
+(2) ‘agriculture’ includes horticulture, animal husbandry, pisciculture, flower farming, bee keeping and poultry farming;
+(3) ‘agricultural labourer’ means a person whose main source of livelihood is manual labour on agricultural land;
+(4) ‘bank’ shall have the meaning assigned to it in the Uttar Pradesh Regulation of Money
+(5) ‘Bhumi Prabandhak Samiti’ means a Bhumi Prabandhak Samiti constituted under section 28-A of the U.P. Panchayat Raj Act, 1947;
+(6) ‘Board’ means the Board of Revenue constituted or deemed to be constituted under
+(7) ‘charitable institution’ means any establishment, undertaking, organisation or association formed for a charitable purpose, and includes a specific endowment;
+(8) ‘collector’ means an officer appointed as such by the State Government under sub-section
+(b) an Assistant Collector of the first class empowered by the State Government by notification to discharge all or any of the functions of a Collector under this Code;
+(9) ‘Consolidated Gaon Fund’ means the Consolidated Gaon Fund constituted under section; husband or third gender spouse, as the case may be, (other than a judicially separated wife or husband or third gender spouse), minor sons and minor daughters other than married daughters and third gender minor issue.
+Explanation- Third Gender means such a person who is of a gender different from the male or female gender.
+(11) ‘grove land’ means any specific part of land in a holding having trees (not including papaya or banana plants) planted thereon in such manner that they preclude, or when full grown will preclude, the land or any considerable portion thereof from being used primarily for any other purpose, and the trees on such land shall constitute a grove;
+(12) ‘holding’ means a parcel of lands held under one tenure or one lease, engagement or grant;
+(13) ‘improvement’, in relation to a holding, means any work which adds materially to the value of the holding which is suitable thereto and consistent with the purpose for which it is held and execution, made directly beneficial to it, and, subject to the foregoing provisions, includes-supply or distribution of water for agricultural purposes;
+(ii) the construction of works for the drainage of land or for the protection of land from floods, or from erosion or other damage from water;
+(ili) the planting of trees and the reclaiming, clearing, enclosing, leveling or terracing of land;
+(iv) the erection of buildings on, or in the vicinity of the holding elsewhere than in an abadi or urban area, required for the convenient or profitable use or occupation of the holding; and
+(v) the renewal or reconstruction of any of the foregoing works, or alteration therein or additions held or occupied for purposes connected with agriculture;
+(15) ‘land holder’ means the person to whom rent is or but for a contract, express or implied, would be payable;
+(16) “Revenue Court” means all or any of the following authorities (that is to say) the Board
+(18) ‘Sub-Divisional Officer’ means the Assistant Collector in charge of the Tahsil;
+(19) ‘taungya plantation’ means the system of afforestation in which the plantation of trees is, in the earlier stages, done simultaneously with the cultivation of agricultural crops which ceases, when trees so planted begin to form a canopy, rendering the cultivation of agricultural crops impossible;
+(20) ‘village’ means any local area whether compact or otherwise, recorded as a village in the by general or special notification, declare to be a village;
+(21) ‘village artisan’ means a person whose main source of livelihood is manufacture or repair of traditional tools, implements and other articles or things used for agriculture or purposes barbar, washerman, cobbler or any other person who normally earns his livelihood by practising a craft either by his own labour or by labour of any member of his family in any village;
+(22) words and expressions ‘Gaon Fund’, ‘Gram Sabha’ and ‘Gram Panchayat’ shall have the meanings assigned to them in the U.P. Panchayat Raj Act, 1947;
+(23) ‘agricultural year’ means an year which begins from the first day of July and ends on thirtieth day of June of a calendar year. It is also characterised as ‘fasli year’;
+(24) ‘intermediary’ with reference to any estate means a proprietor, underproprietor,sub-proprietor, thekedar, permanent lessee in Avadh and permanent tenure-holder of such estate or part thereof;
+(25) ‘lease’ in relation to mines and minerals shall include a sub-lease, a prospecting lease and an agreement to lease or sublet, and ‘lessee’ shall be construed accordingly;
+(26) ‘decree’ shall have the meaning assigned to it in the Code of Civil Procedure, 1908 (Act
+(27) ‘State Government’ means the Government of Uttar Pradesh;
+(28) ‘Central Government’ shall have the meaning assigned to it in section 3 of the General
+(29) ‘Minjumla number’ means a shajra number denoting a component part of a field which has theoretically been partitioned but physically has not been partitioned.
+CHAPTER I
+REVENUE DIVISIONS
+
+## Provision 5
+
+5. Division of State into revenue areas.- For the purposes of this Code, the State shall be divided into revenue areas comprising of divisions which may consist of two or more districts, and each district may consist of two or more Tahsils and each Tahsil may consist of one or more parganas, and each pargana may consist of two or more villages.
+
+## Provision 6
+
+6. Constitution of revenue areas.- (1) The State Government may, by notification, specify-
+(2) The State Government may, by notification, alter the limits of any revenue area referred to in sub-section (1) by amalgamation, re-adjustment, division or in any other manner whatsoever, or abolish any such revenue area and may name and alter the name of any such revenue area, and in any case where any area is renamed, then all references in any law or instrument or other document to the area under its original name shall be deemed to be references to the areas as renamed unless expressly provided otherwise:
+Provided that before passing any order under this sub-section on any proposal to alter the limits of any revenue area, the State Government shall publish, in the prescribed manner, such proposals for inviting objections, and shall take into consideration any objection to such proposals.
+(3) The Collector may, by an order, published in the prescribed manner, arrange the villages in a tahsil into Lekhpal circles and the Lekhpal circles into Revenue Inspector circles and specify also the headquarters of each Revenue Inspector within his Circle. villages, as existing at the commencement of this Code shall, until altered under the preceding sub-sections, be deemed to be the revenue areas specified under this section. Chapter II
+BOARD AND THE REVENUE OFFICERS Chairman and such other members as the State Government may,from time to time, appoint:
+Provided that the Board as constituted and functioning immediately before the commencement of this Code shall be deemed to be the Board constituted under this section.
+(3) No person shall be qualified for appointment as: —
+(4) The State Government may, at the time of making the appointment or at any time subsequent thereto, designate any member, as Judicial Member of the Board, and any such member shall be allotted only judicial business.
+
+## Provision 8
+
+8. Jurisdiction of the Board.- (1) The Board shall be the Chief Controlling Authority-
+(a) in all matters relating to disposal of cases, appeals or revisions; and
+(b) subject to the superintendence, direction and control of the State Government, in all other matters provided in this Code. discharge powers, functions and duties conferred upon it by or under this Code or any other law for the time being in force.
+(3) The State Government may authorise any member of the Board to exercise, perform and discharge either generally or in respect of any particular locality or matter, all or any of the powers, functions and duties conferred or imposed on the Board. may make or issue, the Board may distribute its business amongst its members as the Board may deem fit. Chairman may constitute bench or benches consisting of more than one member for disposal of a particular case or class of cases.
+(2) All orders made or decrees passed by a member of the Board in accordance with
+
+## Provision 11
+
+11. Commissioners and Additional Commissioners.- (1) The State Government shall appoint in the duties conferred and imposed on a Commissioner by or under this Code or any other law for the time being in force, and shall exercise authority over all the revenue officers in his division.
+(2) The State Government may appoint one or more Additional Commissioners in one or more Divisions.
+(3) An Additional Commissioner shall exercise such powers and discharge such duties of Commissioner in such cases or classes of cases as the State Government or, in the absence of any direction from the State Government, the Commissioner of the division may direct.
+(4) The provisions of this Code and every other law for the time being applicable to a Commissioner shall apply to the Additional Commissioner when exercising powers or discharging any duties under this section, as if he were the Commissioner of the Division.
+(5) The State Government may, at the time of making the appointment or at any time subsequent thereto, designate any Additional Commissioner, as Additional Commissioner (Judicial), and any such Additional Commissioner (Judicial) shall be allotted only judicial business. Such an Additional Commissioner (Judicial) shall exercise such powers and discharge such duties of Commissioner in such cases or classes of cases as the State Government, or in the absence of any
+
+## Provision 12
+
+12. Collectors and Additional Collectors. - (1) The State Government shall appoint, in each district, a Collector who shall be in-charge of the revenue administration thereof and shall exercise all the powers and discharge all the duties conferred and imposed on a Collector by or under this Code or any other law for the time being in force.
+(2) The State Government may appoint one or more Additional Collectors in a district.
+(3) An Additional Collector shall, subject to the direction “and control of the State Government or of the Collector’, exercise all powers and discharge all duties of Collector.
+(4) The provisions of this Code and every other law for the time being applicable to the Collector shall apply to the Additional Collector when exercising powers or discharging any duties under
+(5) The State Government may, at the time of making the appointment or at any time subsequent thereto, designate any Additional Collector, as Additional Collector (Judicial), and any such Additional Collector (Judicial) shall be allotted only judicial business. Such an Additional Collector (Judicial) shall exercise such powers and discharge such duties of Collector in such cases or classes of cases as the State Government, or in the absence of any direction from the State
+
+## Provision 13
+
+13. Sub-Divisional Officers and Additional Sub-Divisional Officers.-(1) The State Government may appoint in each district as many persons as it thinks fit to be Assistant Collectors of the first or second class.
+(2) The State Government may place an Assistant Collector first class incharge of one or more charge of a sub-division or a Sub-Divisional Officer. discharge all the duties conferred and imposed upon them by or under this Code or any other law for the time being in force, subject to the control of the Collector.
+(4) The State Government may designate an Assistant Collector first class appointed to a district to be an Additional Sub-Divisional Officer for one or more tahsils of the district.
+(5) Subject to the provisions of this Code, the Additional Sub-Divisional Officer shall exercise such powers and discharge such duties of a Sub-Divisional Officer in such cases or classes of Collector may direct.
+(6) The State Government may, at the time of making the appointment or at any time subsequent thereto, designate any Assistant Collector first class, as Sub-Divisional Officer (Judicial) for one or more tahsils, and any such Sub-Divisional Officer (Judicial) shall be allotted only judicial business. Such a Sub-Divisional Officer (Judicial) shall exercise such powers and discharge such the absence of any direction from the State Government, the Collector, may direct.
+
+## Provision 14
+
+14. Tahsildars and Tasildars Judicial. - (1) The State Government may appoint in each district as many persons as it thinks fit to be Tahsildars and Tahsildar Judicial.
+(2) Subject to the provisions of this Code, the Tahsildar and Tahsildar Judicial shall exercise such powers and discharge such duties as the State Government or the Board, and in the absence of any directions from the State Government or the Board, the Collector may direct.
+
+## Provision 15
+
+15. Naib-Tahsildars.- The State Government may appoint in each district as many persons as it thinks fit to be Naib-Tahsildars who shall exercise the power and perform the duties conferred or imposed on them by or under this Code or under any other law for the time being in force.
+
+## Provision 16
+
+16. Revenue Inspectors and Lekhpals.- (1) The Collector may appoint in each tahsil one or more Revenue Inspectors for the proper supervision, maintenance and correction of the village records, and for such other duties as the State Government may, from time to time, by general or special order specify.
+(2) The Collector may appoint in each tahsil, as many Lekhpals for the preparation, maintenance and correction of the village records, and for such other duties as the State Government may from time to time by general or special order, specify.
+
+## Provision 17
+
+17. Combination of Offices. - It shall be lawful for the State Government or the authority competent to appoint, as the case may be, to appoint one and the same person, being otherwise competent according to law for any two or more of the offices provided for in this Chapter or to confer upon an officer of one denomination all or any of the powers or duties of any other officer or officers within certain local limits or otherwise, as it may deem expedient. cases in which there is claim outstanding on any revenue officer or on any person formerly employed as such in his district for public money or papers or other property of the State Government in his charge, by order, for reasons to be recorded, require the money, or the particular papers or property detained to be delivered either immediately to the bearer of the said order or to such person on such date and at such place as the order may specify.
+(2) If the officer or other person aforesaid does not comply as directed, the Collector shall impose a penalty of two hundred and fifty rupees each day till the direction is complied with, so however, total amount of such penalty shall not exceed twenty five thousand rupees:
+Provided that the officer or other person, as the case may be, shall be given a reasonable opportunity of hearing before any penalty is imposed on him.
+(3) Imposition of penalty under sub-section (2) shall not bar the prosecution for any offence or recovery of money, papers and other government property under any law for the time being in force.
+
+## Provision 19
+
+19. Other power of Revenue Officers. - (1) When any power is exercisable or any duty is dischargeable by any officer or authority under this Code, such power or duty may be exercised or discharged by any superior officer or authority as well.
+(2) The revenue officers appointed under this Code shall, subject to the control of the State Government, exercise such other powers and discharge such other duties, as the State Government may, by any general or special order, direct. Chapter IV
+BOUNDARIES AND BOUNDARY MARKS
+
+## Provision 20
+
+20. Fixation and demarcation of boundaries. - (1) Boundaries of all villages in the State and of all survey numbers in a village shall be fixed and demarcated by boundary marks.
+(2) The boundary marks shall, subject to the provisions hereinafter contained in this Chapter, be of such specifications and shall be constructed and maintained in such manner as may be prescribed.
+
+## Provision 21
+
+21. Obligation regarding maintenance and repair of boundary marks.-
+(1) Every tenure-holder shall be responsible to maintain and repair at his cost the boundary marks lawfully erected in his holding or on the boundary thereof.
+(2) The Gram Panchayat shall be responsible to maintain and repair at its cost the boundary marks, other than those mentioned in sub-section (1), lawfully erected in the villages situate within its jurisdiction.
+
+## Provision 22
+
+22. Destruction etc. of boundary marks. - (1) If any boundary mark lawfully erected in a Lekhpal circle is destroyed, removed or damaged, then the concerned Lekhpal shall be bound promptly to report the matter to the Naib Tahsildar.
+(2) The Naib Tahsildar shall make an inquiry in respect of such report and shall submit his recommendation to the Sub-Divisional Officer.
+
+## Provision 23
+
+23. Power to require erection, repair or renewal of boundary marks. -
+(1) The Sub-Divisional Officer may, on receipt of the recommendations of the Naib Tahsildar under section 22, or otherwise, require a Gram Panchayat in relation to a village and a tenure holder in relation to his holding, to erect or restore proper boundary marks or to repair or replace the same in such manner as may be prescribed.
+(2) Where the Gram Panchayat or a tenure holder fails to erect, restore, repair or replace the boundary marks as required under sub-section (1), the Sub-Divisional Officer may cause such boundary marks to be erected, restored, repaired or replaced, as the case may be, and recover the cost thereof from such Gram Panchayat or the tenure holder in the manner prescribed.
+
+## Provision 24
+
+24. Disputes regarding boundaries. - (1) The Sub-Divisional Officer may, on his own motion or on an application made in this behalf by a person interested, decide, by summary inquiry, any dispute regarding boundaries on the basis of existing survey maps or, where they have been revised in accordance with the provisions of the Uttar Pradesh Consolidation of Holdings Act, basis of actual possession. unable to satisfy himself as to which party is in possession or if it is shown that possession has been obtained by wrongful dispossession of the lawful occupant, the Sub-Divisional Officer shall
+(a) in the first case, ascertain by summary inquiry who is the person best entitled to the property, and shall put such person in possession;
+(b) in the second case, put the person so dispossessed in possession, and for that purpose use or cause to be used such force as may be necessary and shall then fix the boundary accordingly.
+(3) Every proceeding under this section shall, as far as possible, be concluded by the Sub-Divisional Officer within three months from the date of the application.
+(4) Any person aggrieved by the order of the Sub-Divisional Officer may prefer an appeal before the Commissioner within thirty days of the date of such order. The oder of the Commissioner
+
+## Provision 25
+
+25. Rights of way and other easements.- In the event of any dispute arising as to the route by which a tenure holder or an agricultural labourer shall have access to his land or to the waste or pasture land of the village (other than by the public roads, paths or common land) or as to the source from or course by which he may avail himself of irrigational facilities, the Tahsildar may, after such local inquiry as may be considered necessary, decide the matter with reference to the prevailing custom and with due regard to the convenience of all the parties concerned. He may direct the removal of such obstacle and may, for that purpose, use or cause to be used such force as may be necessary and may recover the cost of such removal from the person concemed in the manner prescribed.
+
+## Provision 26
+
+26. Removal of obstacle. - If the Tahsildar finds that any obstacle impedes the free use of a public road, path or common land of a village or obstructs the road or water course or source of water, he may direct the removal of such obstacle and may, for that purpose, use or cause to be used such force as may be necessary and may recover the cost of such removal from the person concerned in the manner prescribed.
+
+## Provision 27
+
+27. Revisional powers of Sub-Divisional Officer.- The Sub-Divisional Officer may call for the record of any case decided by the Tahsildar under section 25 or 26,for the purpose of satisfying himself as to the legality or propriety of such decision, and may, after affording opportunity of hearing to the parties concerned, pass such orders as he thinks fit:
+Provided that no application under this section shall be entertained after the expiry of a period of thirty days from the date of the order shought to be revised.
+
+## Provision 28
+
+28. Order not to debar from establishing any right of easement.- No order made under this Chapter shall debar any person from establishing such right of easement or customary right as he may claim by a civil suit.
+CHAPTER V
+MAINTENANCE OF VILLAGE RECORDS
+
+## Provision 29
+
+29. List of villages.- (1) The Collector shall prepare and maintain a register, in the form prescribed, containing list of all villages in his district and shall show therein-
+(c) such other particulars as may be prescribed.
+(2) The register shall be revised every five years or at such longer intervals as may be prescribed. prescribed, a map and a field book (khasra) for each such village and shall cause to be recorded therein, annually, or at such longer intervals as may be prescribed, all changes in the boundaries of the village or survey numbers, and shall also cause to be corrected, any errors or omissions which
+(2) The minjumla number shall be divided physically in the manner prescribed and revenue records including map and khasra shall be corrected accordingly. 31 Record of Rights.-(1) The Collector shall maintain, in the form and manner prescribed, a record of rights (khatauni) for each village, which shall contain the following particulars, namely
+(a) the names of all tenure holders together with survey numbers or plot numbers held by them
+(b) the nature or extent of the respective interests including shares of such persons and the
+(c) the rent or revenue, if any, payable by or to any such person;
+(d) particulars of all land (other than holdings) belonging to or vested in the State Government, Central Government, Gram Panchayat or a local authority;
+(e) such other particulars as may be prescribed. prescribed. the Tahsildar, or the Revenue Inspector shall record, in the manner hereinafter provided in this Chapter, all changes in the record of rights (Khatauni), the field book (Khasra) and the map that may take place, and all transactions that may affect any of the rights or interests recorded, and correct therein any errors proved to have been made in the records previously prepared:
+Provided that order for correction in map shall be passed by the Collector. possession as well as involving intricate question of title shall be maintainable.
+
+## Provision 33
+
+33. Mutation in cases of succession.- (1) Every person obtaining possession of any land by succession shall submit report of such succession to the Revenue Inspector of the circle in which the land is situate in such form as may be prescribed. knowledge, the Revenue Inspector shall-
+(b) in any other case, make such inquiry as may appear to him to be necessary and submit his report to the Tahsildar;
+(3) Any person whose name has not been recorded by Revenue Inspector or who is aggrieved by the order passed by the Revenue Inspector under clause (a) or (b) of sub-section (2) may move an application before Tahsildar.
+(4) The provisions of this section shall mutatis mutandis apply to every person admitted as a Bhumidhar with non-transferable rights or as an asami by the Bhumi Prabandhak Samiti in accordance with the provisions of this Code or any enactment repealed by it.
+
+## Provision 34
+
+34. Duty to report in cases of transfer.-(1) Every person obtaining possession of any land by in the manner prescribed, to the Tahsildar of the Tahsil in which the land is situate.
+Explanation.- For the purposes of this section, the word ‘transfer’ includes a family settlement.
+(2) State Government may fix a scale of fees for getting entry recorded in the record of rights on the basis of transfer. A fee in respect of any such entry shall be payable by the person in whose favour the entry is to be made.
+
+## Provision 35
+
+35. Mutation in cases of succession or transfer.-(1) On the receipt of a report under section 33 or section 34, or upon facts otherwise coming to his knowledge, the Tahsildar shall issue a proclamation and make such inquiry as appears to be necessary and-amended accordingly;
+(c) if the case is disputed, he shall decide the dispute and direct, if necessary, the record of rights (khatauni) to be amended accordingly.
+(2) Any person aggrieved by an order of the Tahsildar under sub-section (1) may prefer an appeal to the Sub-Divisional Officer within a period of thirty days from the date of such order.
+
+## Provision 36
+
+36. Intimation of transfer and deposit of land revenue.-(1) Notwithstanding anything contained in section 34, where any document purporting to create, assign or extinguish any title to or any charge on land or in respect of which a record of rights (Khatauni) is prepared, is registered under the Registration Act, 1908 the registering authority shall send intimation to the Tahsildar within whose jurisdiction such land is situate in such form and within such time, as may be prescribed.
+(2) Notwithstanding anything contained in this Chapter, no order for correction of records under section 32 and no order for recording succession under section 33 and no amendment of record of amount of land revenue due up-todate in respect of the land to which such order relates has been deposited.
+
+## Provision 37
+
+37. Bar against certain suits.-No suit or other proceeding shall lie in any revenue court at the instance of any person obtaining possession of any land by succession or transfer, until he has made a report under section 33 or section 34, as the case may be.
+
+## Provision 38
+
+38. Correction of error and omission.- (1) An application for correction of any error or omission the manner prescribed.
+(2) On receiving an application under sub-section (1) or on any error or omission otherwise coming to his knowledge, the Tahsildar shall make such inquiry as may appear to him to be necessary, and refer the case along with his report to the Collector in the case of map correction and the Sub-Divisional Officer in matter of other correction.
+(3) The case shall be decided by the Collector or the Sub-Divisional Officer, as the case may be, after considering any objection filed and evidence produced before him or before the Tahsildar.
+(4) Any person aggrieved by an order of the Collector or the Sub-Divisional Officer, as the case may be, under sub-section (3), may prefer an appeal to the Commissioner within a period of thirty days from the date of such order, and the decision of the Commissioner shall, ‘subject to the
+(5) Any forged or manipulated entry in the map, the khasra or the record of rights (khatauni) may be expunged under this section.
+(6) Notwithstanding anything contained in other provisions of this Code, the Revenue Inspector may correct any undisputed error or omission in the record of rights (khatauni) or khasra in such manner and after making such inquiry, as may be prescribed.
+Explanation. - The power to correct any error or omission under this section shall not be construed to include the power to decide a dispute involving question of title.
+
+## Provision 39
+
+39. Certain orders of revenue officers not to debar a suit.-No order passed by a Revenue Inspector under section 33, or by a Tahsildar under sub-section (1) of section 35 or by a Sub-of section 38 shall debar any person from establishing his rights to the land by means of a suit
+
+## Provision 40
+
+40. Presumption as to entries.- All entries in the record of rights (Khatauni) prepared in accordance with the provisions of this Code shall be presumed to be true, until the contrary is proved.
+
+## Provision 41
+
+41. Kisan Bahi. - (1) Every time when a record of rights (Khatauni) is prepared under this Chapter, the Collector shall as soon as may be, cause to be supplied to every tenure-holder, a Kisan Bahi containing such particulars as may be prescribed.
+(2) The Kisan Bahi shall be a consolidated pass-book for all the holdings held by a tenure-holder in the district.
+(3) In the case of a joint holding, it shall be sufficient for the purpose of this section if Kisan Bahi is supplied only to such one or more of the recorded co-tenure holders as may apply for it.
+(4) The tenure holder shall be liable to pay such cost for the Kisan Bahi and in such manner as may be prescribed.
+(5) Every person holding Kisan Bahi shall, from time to time, be entitled, without any extra payment, to get the amendments made in the record of rights (Khatauni) incorporated in his Kisan Bahi. basis of a representation of the tenure holder that he is a holder of the holdings recorded in the declaring that he has not taken any other loan (which remains wholly or partly unpaid) on the security of the holdings comprised in the Kisan Bahi nor has he transferred the holding or any share therein to any person in any other manner whatsoever.
+(8) Any tenure holder who in such an affidavit makes any statement which is false and which he either knows or believes to be false or does not believe to be true, shall be punished with imprisonment of either description for a term which may extent to three years and shall also be liable to fine.
+(9) Such bank or other financial institution shall also endorse the final repayment of the loan on the Kisan Bahi.
+
+## Provision 42
+
+42. Duty to produce information or documents.-Every person whose rights, interests or obligations are required to be or have been entered in any record or register maintained under this Chapter shall be bound, on the requisition of any revenue officer engaged in compiling or revising such record or register, to furnish or produce for his inspection, within such time as may be specified, all such information or documents needed for the correct compilation or revision thereof as may be within his knowledge or in his possession or power.
+CHAPTER VI
+REVISION OF VILLAGE RECORDS
+
+## Provision 43
+
+43. Notification of record and survey operations.-(1) Whenever the State Government is of opinion that in any district or other local area, a revision of records or a re-survey, or both is necessary, it shall publish a notification to that effect, and thereupon such district or area shall be deemed to be under record operation or survey operation or both, as the case may be.
+(2) The State Government may, by notification in the gazette, order that a survey operation or a record operation of abadi or village abadi or both shall be made in the manner prescribed.
+(3) The State Government may, by a subsequent notification, amend or cancel the notification
+
+## Provision 44
+
+44. Record Officer and Assistant Record Officer.-(1) The State Government may appoint a Record Officer who shall be in-charge of the record operation or the survey operation or both and may also appoint as many Assistant Record Officers as it may deem fit. and shall discharge such other duties as may be entrusted to him by the Record Officer.
+
+## Provision 45
+
+45. Power of Record Officer during record or survey operation.-Where any district or other local area is under record or survey operation, the powers conferred by sections 23 to 26 shall be exercised by the Record Officer.
+
+## Provision 46
+
+46. Revision of records during record operation. - When any district or other local area is under record operation, the Record Officer shall cause to be revised, for each village comprised therein,
+
+## Provision 47
+
+47. Revision of records during survey operation.- When any district or other local area is under survey operation, the Record Officer shall cause to be prepared for each village comprised therein, a map, and thereafter, proceed to revise the field book (Khasra) and the record of rights (Khatauni) or the record of abadi or village abadi, as the case may be.
+
 ## Provision 48
 
 48. Powers of Record Officer as to erection of boundary marks. — When any local area is under survey operation the Record Officer may issue a proclamation directing all Gram Panchayat and Bhumidhars to erect, within fifteen days such boundary marks, as he may think necessary to define the limits of the villages and fields and in default, he may cause such boundary marks to be erected, and the Collector shall recover the cost of their erection from the Gram Panchayats or Bhumidhars concermed.
+
+## Provision 49
+
 49. Procedure of revision of map and records.- (1) For revising the map and records under cause to be carried out survey, map correction, field to field partal and test and verification of current record of rights (Khatauni) in accordance with the procedure prescribed. tenure holders and other persons interested, notices containing relevant extracts from the current record of rights and such other records as may be prescribed showing their rights and liabilities in relation to land and mistakes and disputes discovered during the operations mentioned in sub-
 (3) Any person to whom notice under sub-section (2) has been issued may within twenty one days of the receipt of notice, file before the Naib-Tahsildar objections in respect thereof disputing the correctness or nature of the entries in such records or extracts.
 (4) Any person interested in the land may also file objection before the Naib-Tahsildar at any time Officer, at any time before the objections are decided in accordance with sub-section (6). the parties concerned; and
 (b) in any other case, after making such inquiry as he may deem necessary; correct the mistake, and settle the dispute, by conciliation between the parties appearing before him, and pass order on the basis of such conciliation.
 (6) The record of all cases which cannot be disposed of by the Naib-Tahsildar by conciliation as required by sub-section (5), shall be forwarded to the Assistant Record Officer who shall dispose of the same, in accordance with the procedure laid down in section 24 and where the dispute involves a question of title, he shall decide the same after a summary inquiry. satisfied that the land in dispute belongs to the State Government or a local authority, he shall cause the person in unauthorized occupation of such land to be evicted and may, for that purpose, use or cause to be used such force as may be necessary.
 (8) Any person aggrieved by an order of the Assistant Record Officer made under sub-section (6) or sub-section (7) may prefer an appeal within thirty days from the date of such order to the Record Officer in the manner prescribed and every order of the Record Officer on such appeal shall subject to the provision of section 210, be final.
+
+## Provision 50
+
 50. Finalisation of record of rights.- After the revision of map or records in accordance with under his dated signature.
+
+## Provision 51
+
 51. Preparation of new record of rights. - The Assistant Record Officer shall thereafter prepare, for each village in the area under the record or survey operation, the records specified in sections so prepared shall be maintained by the Collector in place of the records previously existing.
+
+## Provision 52
+
 52. Procedure for villages where no records are available.- (1) The provisions of this Chapter shall, mutatis mutandis, apply to a record operation or survey operation in respect of every such village or part thereof, where no map or other record referred to in section 46 or section 47 is available, and for this purpose, the Record Officer shall follow such procedure as may be prescribed.
 (2) The provisions of this Chapter shall, mutatis mutandis, apply to record operation and survey operation of abadi or village abadi.
+
+## Provision 53
+
 53. Presumption as to the entries. - All entries in the record of rights (Khatauni) prepared in accordance with the provisions of this Chapter shall be presumed to be true until the contrary is proved.
 CHAPTER VII
 OWNERSHIP OF LAND AND OTHER PROPERTIES
+
+## Provision 54
+
 54. Title of State in all lands etc.- All public roads, lanes and paths, bridges, ditches, dykes and not owned by any person, and except insofar as any rights of any persons may be established in or over the same, and except as may be otherwise provided in any law for the time being in force, are hereby declared, with all rights in or over the same, or appertaining thereto, to be the property of the State Government: Provide that nothing in this section shall be deemed to affect the rights of any person subsisting in any such property immediately before the date of commencement of this Code.
+
+## Provision 55
+
 55. Mines and minerals.- (1) Notwithstanding anything contained in this Code, the right to operate or work in any mine or to extract any mineral there from shall be governed by the Mines and Minerals (Development and Regulations) Act, 1957.
 (2) Every lessee of building or land, leased or deemed to have been leased out by the State Government under any of the enactments repealed by this Code, for the purposes connected with the working or extraction of any mine or mineral, and operating on the date of commencement of possession thereof on payment of such rent as was in force on the date of such commencement.
+
+## Provision 56
+
 56. Rights in trees. - (1) All trees existing on any holding or grove shall, subject to the provisions of this Code or any other law for the time being in force, be deemed to belong to the person who holds such holding or grove.
 (2) All trees existing on the boundary of any holdings shall be deemed to belong jointly to the persons who hold the holdings on either side of such boundary.
 (3) All trees in abadi or in any unoccupied land belonging to or held by any person immediately before the date of commencement of this Code shall continue to belong to such person and be held subject to any other law for the time being in force and to any rules made under this Code.
 (4) Subject to the provisions of section 57, all trees, brushwood, jungle or other natural product, effect from the date of commencement of this Code be deemed to be the property of the State Government.
 Explanation. - For the purposes of this section, and section 59, the expression ‘unoccupied land’ means the land in a village other than the land held by tenureholders.
+
+## Provision 57
+
 57. Fruit bearing trees.- (1) Where before the commencement of this Code, any fruit bearing tree was planted by any person on either side of any public road or path or canal with the permission in writing of any revenue officer or any officer of the Forest or Public Works Department or Irrigation Department of the State Government, not below the rank of a Tahsildar or an Assistant Conservator of Forest or an Assistant Engineer, as the case may be, then, notwithstanding that such land vests in the State Government, such person and his legal representative shall be entitled to the fruits of such trees without payment of any charges whatsoever.
 (2) Any person desiring to plant a fruit bearing tree after the commencement of this Code, on either side of any public road or path or canal may do so with the permission in writing of the Collector or any other officer authorised by the State Government in this behalf, and the provisions of sub-section (1) shall apply to the trees so planted.
 (3) The right conferred under this section shall be heritable but the person planting the fruit bearing tree or his heirs shall have no right on the corpus of such tree or in the land on which it stands.
+
+## Provision 58
+
 58. Disputes to be decided by the Collector. - (1) Where any dispute arises in respect of any property referred to in section 54 or section 56 or section 57 or in respect of any right to such property, such dispute shall be decided by the Collector.
 (2) Any person aggrieved by any order passed under sub-section (1) may file an appeal before the Commissioner within thirty days from the date of order.
 CHAPTER VIII (MANAGEMENT OF LAND AND OTHER PROPERTIES BY
@@ -55,6 +345,9 @@ GRAM PANCHAYAT OR OTHER LOCAL AUTHORITY) Government may, by general or special o
 (ii) convert any land entrusted or deemed to be entrusted or transferred to any Gram Panchayat or local authority, which is not covered under sub-section (1) of section 77 to a land
 (b) transfer to any other Gram Panchayat or other local authority, any land or other thing entrusted preservation, management and control; any Gram Panchayat or local authority on such terms and conditions as prescribed;
 (d) impose conditions and restrictions subject to which the powers of superintendence, preservation, management and control under this section shall be exercised. been entrusted to a Gram Panchayat, and the village or any part thereof in which such things are situated lies outside the circle of the Gram Panchayat, such Gram Panchayat or its Bhumi Prabandhak Samiti shall, subject to any general or special order issued by the State Government in this behalf, perform, discharge and exercise the functions, duties and powers assigned, imposed or conferred by or under this Code or the U.P. Panchayat Raj Act, 1947 on a Gram Panchayat or a Bhumi Prabandhak Samiti as if that village or part also lay within that circle. entrusted to a local authority other than the Gram Panchayat, the provisions of this Chapter shall mutatis mutandis apply to such local authority. CExplanation: For the purpose of this section the word “Local Authority” includes kshettra Palika, Nagar Mahapalika, Nagar Nigam, Noida Vikas Pradhikaran, Greater Noida Vikas Pradhikaran, Yamuna Expressway Vikas Pradhikaran or any Industrial township decleared as an industrial development area under the Uttar Pradesh Industrial Area Development act, 1976 under
+
+## Provision 60
+
 60. Superintendence, management and control by Bhumi Prabandhak Samiti. -(1) Subject to the provisions of this Code, every Bhumi Prabandhak Samiti shall be charged, for and on behalf of the Gram Panchayat, with the superintendence, preservation, management and control of all land and other things entrusted or deemed to be entrusted to that Gram Panchayat under section 59 or over which such Gram Panchayat is entitled to take possession under this Code or any other law for the time being in force.
 (2) Without prejudice to the generality of the foregoing provisions, the functions and duties of the Bhumi Prabandhak Samiti shall include:-
 (c) the maintenance and development of abadi sites and village communications;
@@ -62,15 +355,24 @@ GRAM PANCHAYAT OR OTHER LOCAL AUTHORITY) Government may, by general or special o
 (g) the development and improvement of agriculture;
 (h) the conduct and prosecution of suits and proceedings by or against the Gram Panchayat; and
 (i) such other matters as may be prescribed.
+
+## Provision 61
+
 61. Management of village tanks.- Where a tank in any village is entrusted or deemed to be entrusted to any Gram Panchayat under section 59, then, notwithstanding anything contained in any contract or grant or and law for the time being in force, its management by such Gram Panchayat shall be regulated by the following conditions, namely:-
 (a) where the area of the tank measures 0.5 acre or less, it shall be reserved for public use by the inhabitants of the village; previous approval of the Sub-Divisional Officer, let it out in the manner prescribed.
 Explanation. - For the purpose of this section, the term ‘tank’, includes talab, pond, pokhar and other land covered with water.
+
+## Provision 62
+
 62. Conduct of suits and legal proceedings.- (1) Subject to the provisions of sub-section (2) and such other conditions as may be prescribed, the Chairman or such members of the Bhumi Prabandhak Samiti as may be authorised in this behalf by such Samiti, may sign any document and do all other things for the proper conduct and prosecution of suits and other proceedings for and on behalf of the Gram Panchayat.
 (2) No suit or other proceedings to which any Gram Panchayat is a party shall becompromised or withdrawn on behalf of such Gram Panchayat, unless such compromise or withdrawal is approved by a resolution of the Bhumi Prabandhak Samiti and prior sanction of the Sub-Divisional Officer is obtained. motion or on the resolution of the Bhumi Prabandhak Samiti earmark the following classes of land for the provision of abadi sites for allotment to persons specified in section 64:-
 (b) all lands coming into possession of Gram Panchayat under any other provisions of this Code.
 (2) Notwithstanding anything contained in any other provision of this Code or in the U-P. Panchayat Raj Act, 1947, the Bhumi Prabandhak Samiti may, with the previous approval of the Sub-Divisional Officer, allot the following classes of land for the purposes of building houses:-
 (b) any land earmarked for abadi sites under the Uttar Pradesh Consolidation of Holdings Act, 1953;
 (c) any land acquired under the provisions of Land Acquisition Act, 1894 (Act No.1 of 1894) and The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and
+
+## Provision 64
+
 64. Allotment of abadi sites.-(1) The following order of preference shall be observed in making allotment of land referred to in section 63:-
 (a) an agricultural labourer or a village artisan residing in the Gram Sabha and belonging to a scheduled caste or scheduled tribes or other backward classes or a person of general category living below poverty line as determined by the State Government;
 (b) any other agricultural labourer or a village artisan residing in the Gram Sabha;
@@ -91,6 +393,9 @@ Provided that the Court convicting the accused may, while passing the sentence, 
 (7) For the purpose of speedy trial of offences under this section, the State Government may, in consultation with the High Court, by notification constitute special Courts each consisting of an officer not below the rank of Sub-Divisional Magistrate, who shall, subject to the provisions of the Magistrate of the First Class.
 (8) Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (Act No.2 of 1974), every offence punishable under sub-section (2) shall be cognizable and non-bailable. and shall, on the application of any person aggrieved by an allotment of land made under section 64, inquire in the manner prescribed into such allotment and if he is satisfied that the allotment is irregular, he may cancel the allotment, and thereupon, the right, title and interest of the allottee and of every other person claiming through him in the land allotted shall cease. the period of three years from the date of allotment.
 (3) Every order of the Collector made under this section shall, 'subject to the provisions of
+
+## Provision 67
+
 67. Power to prevent damage, misappropriation and wrongful occupation of Gram Panchayat property.- (1) Where any property entrusted or deemed to be entrusted under the provisions of this Code to a Gram Panchayat or other local authority is damaged or misappropriated, or where any Gram Panchayat or other authority is entitled to take possession of any land under the provisions of this Code and such land is occupied otherwise than in accordance with the said provisions, the Bhumi Prabandhak Samiti or other authority or the Lekhpal prescribed. Collector is satisfied that any property referred to in sub-section (1) has been damaged or misappropriated, or any person is in occupation of any land referred to in that sub-section in contravention of the provisions of this Code, he shall issue notice to the person concerned to show cause why compensation for damage, misappropriation or wrongful occupation not exceeding the amount specified in the notice be not recovered from him and why he should not be evicted from such land. within the time specified in the notice or within such extended time as the Assistant Collector may direct that such person shall be evicted from the land, and may, for that purpose, use or cause to be used such force as may be necessary, and may direct that the amount of compensation for damage or misappropriation of the property or for wrongful occupation, as the case may be, be recovered from such person as arrears of land revenue.
 (4) If the Assistant Collector is of opinion that the person showing cause is not guilty of causing the damage or misappropriation or wrongful occupation referred to in the notice under sub-section
 (5) Any person aggrieved by an order of the Assistant Collector under sub-section (3) or sub-section (4), may within thirty days from the date of such order, prefer an appeal to the Collector.
@@ -98,6 +403,9 @@ Provided that the Court convicting the accused may, while passing the sentence, 
 (7) The procedure to be followed in any action taken under this section shall be such as may be prescribed.
 Explanation. - For the purposes of this section, the word ‘land’ shall include the trees and buildings standing thereon. 67-A Certain house sites to be settled with existing owners thereof.- (1) If any person referred Code, not being land reserved for any public purpose, and such house exits on the November 29, 2012, the site of such house shall be held by the owner of the house on such terms and conditions as may be prescribed. held by a tenure holder (not being a government lessee) and such house exits on November 29, 2000, the site of such house, notwithstanding anything contained in this Code, be deemed to be settled with the owner of such house by the tenure holder on such terms and conditions as may be prescribed.
 Explanation. - For the purpose of sub-section (2), a house existing on November 29, 2000, on any land held by a tenure holder, shall, unless the contrary is proved, be presumed to have been built by the occupant thereof and where the occupants are members of one family by the head of that family.
+
+## Provision 68
+
 68. Gaon Fund.- (1) All sums received under this Code by a Gram Sabha, Gram Panchayat or a Bhumi Prabandhak Samiti shall be credited to the Gaon Fund:
 Provided that the amount of damages or compensation recovered under section 67 shall be credited to the Consolidated Gaon Fund.
 (2) The Gaon Fund constituted under the enactments repealed by this Code and subsisting immediately before the commencement of such Code shall be deemed to have been constituted under this section.
@@ -111,9 +419,15 @@ Provided that the amount of damages or compensation recovered under section 67 s
 (d) the payment of any other sum which the State Government may by general or special order declare to be an appropriate charge on such fund.
 (4) The Consolidated Gaon Funds constituted under any of the enactments repealed by this Code and subsisting immediately before its commencement shall be deemed to have been constituted under this section.
 (5) The State Government may, by notification in the gazette, direct that a Consolidated Gaon Fund shall be established also for each tahsil for the purpose and in the manner prescribed.
+
+## Provision 70
+
 70. Orders and directions of the State Government and the Collector. -
 (1) The State Government and, subject to its control, the Collector may issue such orders or directions to the Bhumi Prabandhak Samiti as may appear to be necessary for purposes of this Code.
 (2) It shall be the duty of the Bhumi Prabandhak Samiti and its office bearers to forthwith carry out the orders and comply with the directions issued under sub section (1).
+
+## Provision 71
+
 71. Alternative arrangement.- If at any time the Collector is satisfied that-duties or to perform the functions imposed or assigned to it by or under this Code; or to discharge the duties or perform the functions imposed or assigned by or under this Code; or
 (c) it is otherwise expedient or necessary to do so; he may, direct that the duties, powers and functions of such Bhumi Prabandhak Samiti under the Code, shall, notwithstanding anything contained in any other law for the time being in force, be discharged, exercised and performed by an officer not below the rank of a Naib-Tahsildar and for such period and subject to such restrictions as may be specified:
 Provided that reasonable opportunity of hearing shall be given to the Bhumi Prabandhak Samiti before issuing any direction under this section.
@@ -126,16 +440,28 @@ Provided that reasonable opportunity of hearing shall be given to the Bhumi Prab
 (4) No Gram Sabha, Gram Panchayat or Bhumi Prabandhak Samiti shall engage any legal practitioner other than one appointed under this section without prior permission of the Collector. fee shall be payable on any vakalatnama or memo of appearance filed by any legal practitioner appointed under this section.
 (6) The legal practitioners appointed under this section shall not be competent to plead or act against any Gram Sabha, Gram Panchayat or Bhumi Prabandhak Samiti before any Court for which he is so appointed.
 (7) The State Government may, by notification in the gazette, issue any direction, for monitoring of cases filed by or against Gram Panchayat, Gram Sabha or Bhumi Prabandhak Samiti and performance based annual appraisal of Panel Advocates appointed under this Code or the enactments repealed by it, and also for appointing any law officer for the aforesaid purpose.
+
+## Provision 73
+
 73. Representation of Gram Panchayat.-(1) In any suit or other proceedings under this Code, the Gram Panchayat shall be represented-
 (a) in proceeding before the Collector or in a Civil Court, by the District Government Counsel
 (c) in proceeding before the Board or the High Court by the separate Standing Counsel (Revenue) of Lucknow or Allahabad, as the case may be.
 (2) Nothing in this chapter shall preclude the State Government or the Collector from appointing special counsel for the conduct of any suit or proceeding to which any Gram Panchayat is party on such terms and conditions as may be prescribed.
 CHAPTER IX
 TENURES
+
+## Provision 74
+
 74. Classes of tenures.- There shall be following classes of tenure holders, namely-
+
+## Provision 75
+
 75. Bhumidhar with transferable rights.- Every person belonging to any of the following classes, shall be called bhumidhar with transferable rights and shall have all the rights and be subject to all the liabilities conferred or imposed upon such bhumidhar by or under this Code namely,
 (a) Every person who was a bhumidhar with transferable rights immediately before the date of
 (b) Every person who in any other manner acquires, on or after the said date, the rights of such a bhumidhar under or in accordance with the provisions of this Code or under any other law for the time being in force.
+
+## Provision 76
+
 76. Bhumidhar with non-transferable rights.- (1) Every person belonging to any of the following classes shall be called a bhumidhar with non-transferable rights and shall have all the rights and be subject to all the liabilities conferred or imposed upon such bhumidhar by or under this Code namely:-
 (a) every person who was a bhumidhar with non-transferable rights immediately before the date of
 (b) every person who is admitted as a bhumidhar with non-transferable rights on or after the said date by the Bhumi Prabandhak Samiti to any land under or in accordance with the provisions of
@@ -147,6 +473,13 @@ Provided that where the land in possession of a person, together with any other 
 (2) Every person who was a bhumidhar with non-transferable rights immediately before the commencement of this Code and had been such bhumidhar for a period of five years or more, shall become bhumidhar with transferable rights on such commencement.
 (3) Every person who was a bhumidhar with non-transferable rights on the commencement such commencement shall become bhumidhar with transferable rights after expiry of five years from his becoming bhumidhar with non-transferable right.
 (4) Notwithstanding anything contained in any other provisions of this Code, if any person transfers land by sale after becoming bhumidhar with transferable rights under sub-section (2) or sub-section (3), he shall not be eligible for lease of any land vested in the Gram Panchayat or the State Government or the surplus land defined in the Uttar Pradesh Imposition of Ceiling on Land
+
+**Citation candidates**
+
+- [[Provisions/uttar-pradesh/2012-uttar-pradesh-the-uttar-pradesh-revenue-code-cfec60d08f-c113586063e6#Provision 77]]
+
+## Provision 77
+
 77. Bhumidhari rights not to accrue in certain lands.- (1) Notwithstanding anything contained in this Code or any other law for the time being in force; no person shall acquire the rights of a bhumidhar in the following land:-
 (a) Khaliyan, manure pits, pasture land or land normally used as burial or cremation ground;
 (b) land covered by water and used for the purpose of growing singhara or other produce;
@@ -163,10 +496,20 @@ Explanation.- The expression ‘public purpose’, in clause (h) shall include: 
 Provided that the class of any public utility land may be changed only in exceptional cases on such terms and conditions, as may be prescribed. The reason for changing the class of public utility land shall be recorded in writing.
 (3) The State Government, while changing the class of the land or permiting the exchange of the same under section 101 of the Code, shall consider the location, public utility and suitability of the land proposed to be reserved or exchanged. record of rights (Khatauni) and the map to be corrected accordingly.
 Explanation:- The expression ‘public purpose’, in sub-section (2) of this section means, mutatis mutandis, ‘the public purpose’ as defined in clause (za) of section 3 of Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013
+
+**Citation candidates**
+
+- [[Provisions/uttar-pradesh/2012-uttar-pradesh-the-uttar-pradesh-revenue-code-cfec60d08f-c113586063e6#Provision 101]]
+
+## Provision 78
+
 78. Asami.- Every person belonging to any of the following classes, shall be called an asami, and shall have all the rights and be subject to all the liabilities conferred or imposed upon such asami by or under this Code, namely:-person who was an asami immediately before the date of commencement of this Code;
 (b) every person who is admitted as an asami on or after the said date by the Bhumi Prabandhak Samiti to any land under or in accordance with the provisions of this Code;
 (c) every person who is admitted as lessee on or after the said date, by a bhumidhar of any land under or in accordance with the provisions of this Code;
 (d) every person who in any other manner acquires the rights of an asami under or in accordance with the provisions of this Code or any other law for the time being in force.
+
+## Provision 79
+
 79. Right of Bhumidhars to exclusive possession.- (1) A bhumidhar with transferable rights shall, subject to the provision of this Code, have the right to exclusive possession of all land of which he is such a bhumidhar and to use it for any purpose whatsoever.
 (2) a bhumidhar with non transferable rights shall, subject to the provisions of this Code, have the right to exclusive possession of all land of which he is such a bhumidhar, and to use such land for any purpose connected with agriculture. '80 Use of holding for Industrial, Commercial or Residential purposes.-
 (1) Where a bhumidhar with transferable rights uses his holding or part thereof, for industrial, commercial or residential purposes, the Sub-Divisional Officer may, suomotu or on an application moved by such bhumidhar, after making such enquiry as may be prescribed, ether make a declaration that the land is being used for the purpose not connected with agriculture or reject the application. The Sub-Divisional Officer shall take a decision on the application within forty five working days from the date of receipt of the application. In case the application is rejected, the Sub-Divisional Officer shall state the reasons in writing for such rejection and inform the applicant of his decision. * Provided that if the application for declaration is accompanied with the prescribed fee and in case of joint holding, no objection of co-tenure holders is attached in case of co-tenure holder and if the declaration is not made by the Sub-Divisional Officer with forty-five days as of it in the revenue records, with the comment "subject to the order of the Sub-Divisional Officer”. If any affected party wants to file an objection in relation to the said declaration, it may file an objection in the competent court.
@@ -178,6 +521,9 @@ Provided that if the applicant uses the holding or part thereof, for his own res
 (a) All restrictions imposed by or under this chapter in respect of transfer of land shall cease to apply to the bhumidhar with transferable rights;
 (b) Notwithstanding anything contained in chapter XI, the land shall, with effect from the commencement of the agricultural year following the date of declaration, be exempted from payment of land revenue;
 (c) The bhumidhar shall, in the matter of devolution be governed by the personal law to which he is subject.
+
+## Provision 82
+
 82. Cancellation of declaration.- (1) Whenever any holding or part thereof in respect of which a declaration has been made under section 80 is used for any purpose connected with agriculture, the Sub-Divisional Officer may, of his own motion or on an application made in that behalf and after making such inquiry as may be prescribed, cancel such declaration. respect of the holding or part to which it relates ensue namely:
 (a) the holding or part shall become subject to all restrictions imposed by or under this chapter in matters of transfer and devolution;
 (b) the holding or part shall become liable to payment of land revenue with effect from the commencement of the agriculture year in which the order for cancellation of the declaration is made:
@@ -185,21 +531,26 @@ Provided that until any land revenue is reassessed on such holding or part in ac
 (c) where the land is in possession of any person other than the bhumidhar thereof on the basis of a contract or lease, and the terms of such contract or lease are inconsistent with the provisions of person in possession shall be liable to ejectment on the suit of the bhumidhar:
 Provided that a mortgage with possession existing on the date of the cancellation of the substituted by a simple mortgage carrying such rates of interest as may be prescribed;
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
-
 ## Provision 83
 
 83. Recording of declaration or cancellation—Every declaration under section 80 or cancellation under section 82 shall be recorded in record of rights in the manner as may be prescribed and even after declaration under section 80, the mutation order on the basis of transfer or succession shall be passed in the manner prescribed.
+
+## Provision 84
+
 84. Right of an asami for exclusive possession of his holding.- An asami shall, subject to the provisions of this Code, have the right to exclusive possession of all land comprised in his holding and to use such land for any purpose connected with agriculture:
 Provided that no asami shall be entitled to use any land declared by the State Government by notification to be intended or set apart for taungya plantation, for any purpose other than cultivation and raising of crops.
 85. Consequences of using the land in contravention of the provisions of this Code- (1) Where a bhumidhar with non-transferable rights uses his holding or part thereof, in contravention of the provisions of section 79, he shall, notwithstanding anything contained in any other provision of this Code, be liable to ejectment from such holding or part on the suit of the Gram Panchayat.
 (2) Where an asami uses his holding or part thereof for any purpose not permitted by section 84, he shall, notwithstanding anything contained in any other provision of this Code, be liable to ejectment from such holding or part, on the suit of the land holder.
 (3) A decree for ejectment under this section may direct payment of damages equivalent to the cost of works which may be required to restore the land to its original condition.
+
+## Provision 86
+
 86. Extinction of interest of bhumidhar with non-transferable rights or asami.-Where a bhumidhar with non-transferable rights or an asami has been ejected from any holding or part thereof in accordance with section 85, all rights and interest of such bhumidhar or asami in such holding or part together with any improvements made therein shall stand extinguished. improvement in the land of which he is bhumidhar for cultivation of such land or for more convenient use thereof.
 (2) where the right, title or interest of any tenure holder in any holding or part is extinguished under or in accordance with the provisions of this Code, he shall not be entitled to remove or appropriate any improvement made by him under subsection(1).
 TRANSFERS
+
+## Provision 88
+
 88. Transferability of a bhumidhar’s interest.- (1) The interest of a bhumidhar with transferable rights shall, subject to the provisions of this Code, be transferable.
 (2) Save as otherwise expressly provided by this Code or any other law for the time being in force, the interest of a bhumidhar with non-transferable rights or an asami in any holding shall not be transferable. any holding or part thereof where such transfer contravenes or is likely to contravene the
 (2) Subject to the provisions of sub-section (3), no person shall have the right to acquire by purchase or gift any holding or part thereof from a bhumidhar with transferable rights, where the if any, held by such transferee and where the transferee is a natural person, also together with land, if any, held by his family shall exceed 5.0586 hectares in Uttar Pradesh. 'Explanation. *Tthe expression ‘person’ in this sub-section means natural or legal person. *(3) The State Government or an officer authorized for this purpose under this Act may approve an acquisition or purchase done or proposed to be done, in excess of the limits specified in sub-section (2), if such acquisition or purchase is in favour of a registered firm, company, partnership firm, limited liability partnership firm, trust, society or any educational or a charitable institution: and if it is of opinion that the acquisition or purchase would be in public interest and likely to generate economic activities (other than agricultural) and provide employment. In such case, the provisions of the Uttar Pradesh Imposition of Ceiling on Land Holding Act, 1960 shall not apply to such acquisition. ' Provided that where the land has been acquired or purchased by a registered firm, company partership firm, limited liability partnership firm, trust, society or any other educational or a charitable institution, without obtaining prior approval under this sub- section or sub- section before the repeal, the state government or an officer authorized for this purpose under this act may give its approval for regularizing such acquistition or purchase after payment of an an amount as fine which shall be ten percent of the cost of the land in excess of the limit prescribed under sub-section (2) calculated as per the circle rate prevailing at the time of making the application.
@@ -211,9 +562,18 @@ Provided further that where the State Government is satisfied that any transfer 
 Provided that if the applicant fails to set up the project within a period of five years from the date of grant of permission under sub-section (3), the same shall lapse and the land acquired or purchased in excess of the limit prescribed under sub-section (2) shall vest in the State and the consequences of section 105 shall become applicable.
 Provided further that the State Government may extend the period of permission granted under sub section (3) for a further period of maximum three years, after recording reasons for the Notwithstanding anything contained in this Code or in any other law for the time being in force, no person, other than an Indian citizen, shall have the right to acquire any land, by sale or gift, or in any other manner involving transfer of possession in his favour, without prior permission in writing from the State Government.
 Explanation. - For the purposes of this section, the expression “an Indian citizen” includes any company or association or body of individuals, whether incorporated or not, which is wholly or substantially owned or controlled by Indian citizens.
+
+## Provision 91
+
 91. Restrictions on transfer by mortgage.- No bhumidhar shall have right to mortgage any holding or its part where possession of the mortgaged property is transferred or agreed to be transferred to the mortgagee as security for the amount of mortgage advanced or to be advanced or for interest thereon.
+
+## Provision 92
+
 92. Mortgage of land by bhumidhar with non-transferable rights. -Subject to the provisions of this Code, the interest of a bhumidhar with non-transferable rights in any holding or its part may be-
 (a) transferred by mortgage without possession as security for a loan taken or to be taken from the State Government or a bank or a cooperative society or the U.P. State Agro Industrial Corporation Ltd., or any other financial institution owned and controlled by such Government; proceedings for collection of land revenue under Chapter XII.
+
+## Provision 93
+
 93. Transfer of possession for securing money shall be deemed to be a sale.- If any bhumidhar transfers possession of any holding or part thereof for the purpose of securing any money advanced by way of loan or in lieu of interest on such loan, then, notwithstanding anything contained in any law or contract or document of transfer, the transaction shall be deemed at all times and for the purposes of this Code, to be a sale to the transferee, and to every such sale, the provisions of section 89 shall apply.
 94. Lease by a Bhumidhar. (1) A Bhumidhar may lease out his holding or any part thereof to Lease by a any person, firm, company, partnership firm, limited lability Bhumidhar partnership firm, trust, society or any other legal entity for agriculture or for setting up a solar energy plant. Such lease shall be known as the private lease by a bhumidhar.
 (2) Private lease by a Bhumidhar means a contract based on an agreement, with mutually agreed undertake agricultural activities or set up a solar energy plant, by which the Lessor grants permission to the Lessee to use the land or holdhig or any part thereof for agricultural purposes or for establishment of solar energy plant, against a consideration in cash or kind or a share of produce, payable to the Lessor as per the lease agreement.
@@ -241,7 +601,13 @@ Provided that the permission by the Collector may be granted only when-
 (b) the bhumidhar belonging to a scheduled caste has settled or is ordinarily residing in the district other than that in which the land proposed to be transferred is situate or in any other State for the purpose of any service or any trade, occupation, profession or business; or
 (c) the Collector is, for the reasons prescribed, satisfied that it is necessary to grant the permission for transfer of land.
 (2) For the purposes of granting permission under this section the Collector may make such inquiry as may be prescribed. 99.Restrictions on transfer by bhumidhars of scheduled tribes. — Without prejudice to the provisions of this Chapter, no bhumidhar belonging to a scheduled tribe shall have the right to transfer, by way of sale, gift, mortgage or lease any land to a person not belonging to a scheduled tribe.
+
+## Provision 100
+
 100. Mortgage by members of scheduled caste and scheduled tribes.- A bhumidhar or an asami belonging to a scheduled caste or a scheduled tribe may, notwithstanding anything contained in any other provision of this Code, transfer his interest in any holding or part, by mortgage without possession as security for a loan taken or to be taken from the State
+
+## Provision 101
+
 101. Exchange.- (1) Notwithstanding anything in section 77 of this Code, any bhumidhar may with prior permission in writing of the Sub-Divisional Officer exchange his land with the land-
 (b) entrusted or deemed to be entrusted to any Gram Panchayat or a local authority under section. cases, namely-
 (a) if the exchange is not necessary for the consolidation of holdings or securing convenience in given and received in exchange exceeds ten per cent of the lower valuation; or ' Provided that permission for exchange may be granted even if the valuation of private land offered for exchange is more than ten percent of the value of the public land.
@@ -250,20 +616,36 @@ Provided that the permission by the Collector may be granted only when-
 Provided that the State Government may permit the exchange with land mentioned in
 (3) Nothing in this section shall be deemed to empower any person to exchange his undivided interest in any holding, except where such exchange is in between two or more co-sharers.
 (4) Nothing in the Registration Act, 1908 (Act No.16 of 1908), shall apply to an exchange in accordance with this section.
+
+**Citation candidates**
+
+- [[Provisions/uttar-pradesh/2012-uttar-pradesh-the-uttar-pradesh-revenue-code-cfec60d08f-c113586063e6#Provision 77]]
+
+## Provision 102
+
 102. Consequences of exchange.- Where an exchange is made in accordance with section 101-
 (a) the parties to the exchange shall have the same rights in the land received in exchange as they had in the land given; accordingly; and
 (c) the amount of land revenue assessed, payable or deemed to be payable for the land so exchanged shall not be affected thereby.
 103. * * * any holding or part thereof made by a bhumidhar or any asami in contravention of the provisions of this Code shall be void.”
+
+## Provision 105
+
 105. Consequences of transfer by bhumidhar in contravention of the Code.- (1) Where transfer of interest in any holding or part made by a bhumidhar is void under section 104, the following consequences shall, with effect from the date of such transfer, ensue, namely:-
 (b) the trees, crops, wells and other improvements, existing on such holding or part shall vest in
 (c) the interests of the transferor and the transferee in the properties specified in interest of any asami holding under him. *(e) the provisions of this section shall not apply to any lease made under section 94.
 (2) Where any land or other property has vested in the State Government under sub section (1) it shall be lawful for the Collector to take over possession of such land and other property, and to direct that any person occupying such land or property be evicted there from, and for that purpose, the Collector may use or cause to be used such force as may be necessary and the provisions of section 59 mutatis mutandisshall apply to such property.
+
+## Provision 106
+
 106. Consequences of transfer made by asami in contravention of this Code.-Where transfer of interest in any holding or part made by an asami is void under section 104, such asami shall be liable to ejectment on the suit of the Gram Panchayat or other land holder, as the case may be, in accordance with the provisions of this Code.
 DEVOLUTION bhumidhar with transferable rights may bequeath his interest in any holding by will.
 (2) In relation to a bhumidhar with transferable rights belonging to a scheduled caste or scheduled tribe, the provisions of sections 98 and 99 shall apply to the making of bequests as they apply to transfer during life time.
 (3) Every will made under this section shall, notwithstanding anything contained in any law, custom or usage, be in writing, attested by two witnesses and registered.
 (4) No bhumidhar with non-transferable rights or asami shall have the right to bequeath his interest in any holding by will.
 (5) A bequest made in contravention of the provisions of this section shall be void.
+
+## Provision 108
+
 108. General order of succession to male bhumidhar, asami or government lessee.- (1) Subject to the provisions of section 107, where a bhumidhar, asami or government lessee, being a male ' third gender dies, his interest in his holding shall devolve upon his heirs being the relatives specified in sub-section (2) in accordance with the following principles, namely:-equal shares;
 (ii) the heirs specified in any preceding clause of sub-section (2) shall take to the exclusion of all heirs specified in succeeding clauses, that is to say, those in clause (a) shall be preferred to those together shall take one share;
 (iv) the widow or widowed mother or the father’s widowed mother or the widow of any predeceased male lineal descendant who would have been an heir, if alive, shall inherit only if she has not remarried. *(2) The following relatives of the male third gender Bhumidhar, asami or government lessee are heirs subject to the provisions of sub section (1), namely:
@@ -279,6 +661,9 @@ Provided that the widow, unmarried daughters, third gender issue and sons howsoe
 (m) Father's father's son, third gender issue and unmarried daughter;
 (n) Father's father's son's son, third gender issue and unmarried daughter;
 (o) Mother's mother's son, third gender issue and unmarried daughter.
+
+## Provision 109
+
 109. Succession to woman inheriting interest as a female heir.-Where before or after the asami or government lessee in any holding, and such woman dies, marries or remarries after such commencement, then, her interest in the holding shall, subject to the provisions of sections 107 and 112 devolve upon the nearest surviving heir of the last male 'third gender bhumidhar, asami or government lessee, as the case may be.
 Explanation. - The expression ‘nearest surviving heir’ in this section means the heir ascertained in accordance with section 108.
 Provided that if any woman inheriting as a daughter, who has surviving heirs specified in clause (a) of section 110 of this Code, dies, her interest in the holding shall devolve upon heirs ? 110. Succession to woman holding otherwise than as a female heir- Where any female interest in any holding or its part shall subject to the provisions of section 107 to 109, devolve, in accordance with the order of succession given below. unmarried daughter, son's son’s son, third gender issue and unmarried daughter, predeceased son's widow, and predeceased son's predeceased son's widow, in equal shares as per stripes:
@@ -288,45 +673,87 @@ Provided secondly that a widow who has remarried, shall be excluded.
 (d) Daughter's son, third gender issue and unmarried daughter;
 (g) Brother being the son of the same father as the deceased, third gender sibling being the issue of the same father as the deceased and brother's son, third gender issue and unmarried daughter as per stirpes;
 (j) Sister's son, third gender issue and unmarried daughter.
+
+## Provision 111
+
 111. Savings as to religious endowments. etc. - Nothing in this Chapter shall be construed to apply to the devolution of management of a Hindu devasthan, math or debutter property or of a Muslim waqf comprising any holding, which shall continue to be governed by such personal or other law as may be applicable to it.
+
+## Provision 112
+
 112. Interest of co-tenure-holders to pass by survivorship.- (1) Where before or after the and any one of them dies or remarries after such commencement without leaving any heir entitled to succeed in accordance with section 108, the interest of such co-widow shall pass by survivorship to the surviving widow, and where there are two or more surviving co-widows, then to the surviving co-widows in equal shares.
 (2) Where any land is held by two or more co-tenure holders, and any one of them dies after the commencement of this Code without leaving any heir entitled to succeed under sections 108 to 110, the interest of such co-tenure holder shall pass to the surviving co-tenure holders in equal shares.
+
+## Provision 113
+
 113. Persons other than Indian citizens and persons of Indian origin not to inherit.-Notwithstanding anything contained in this Code or any other law for the time being in force, no person other than an Indian citizen and person of Indian origin who has acquired citizenship of any other country shall be entitled to acquire any land or any interest therein either by bequest or by inheritance.
+
+## Provision 114
+
 114. Other conditions regarding devolution.- The devolution of interest in any holding under this Chapter shall be subject to the following conditions:-was in the womb who was subsequently born alive, then such child shall have the same right to inherit as if he or she had been born before the death of such bhumidhar, asami or government lessee and the inheritance shall be deemed to vest in such a case with effect from the date of death
 (b) Where two persons have died in circumstances rendering it uncertain whether either of them and if so which survived the other, then for purposes of devolution of interest in any holding, it shall be presumed, until the contrary is proved, that the younger survived the elder;
 (c) A person who commits murder of a bhumidhar, asami or government lessee, or abets the commission of such murder, shall be disqualified from inheriting the interest of the deceased in any holding;
 (d) If any person is disqualified from inheriting the interest in the holding of any bhumidhar, asami or government lessee under clause (c), such interest shall devolve as if the disqualified person had died before the death of such bhumidhar, asami or government lessee.
 Explanation.-In this section, the expression ‘murder’ means any offence punishable under section
+
+## Provision 115
+
 115. Escheat. - (1) Where a bhumidhar or an asami holding land from a Gram Panchayatdies without known heirs, the Sub-Divisional Officer may take possession of the land held by such bhumidhar or asami, and may lease it for a period of one agricultural year at a time, in the manner prescribed. prescribed.
 (3) if within three years of the date on which the Sub-Divisional Officer takes 59 possession of the land any claimant applies for the land being restored to him, the Sub-Divisional Officer may, after such inquiry as he thinks fit, allow or reject his claim.
 (4) Any person aggrieved by an order rejecting his claim under sub-section (3) may, within one year from the date of communication of such order to him, file a suit for declaration of his rights under section 144.
 (6) If no claimant appears within three years from the date of taking possession of the land by the the land shall be deemed to have vested in the Gram Panchayat or the local authority under section 59 with effect from the following date, namely-
 (a) where no claimant appears, from the date of expiry of the three years period referred to in sub-
 (b) where the claimant does not file a suit for declaration, from the date of expiry of the one year such final dismissal. section (4), he shall, notwithstanding anything contained in any law for the time being in force, be entitled to possession of the land and to the rent realised from the lessee after deducting all arrears of land revenue due in respect of such land and the expenses of its management.
+
+## Provision 116
+
 116. DIVISION Suit for division of holding. - (1) A bhumidhar may sue for the division of the holding of which he is a co-sharer.
 (2) In every such suit, the Court may also divide the trees, wells and other improvements existing on such holding but where such division is not possible, the trees, wells and other improvements aforesaid and valuation thereof shall be divided and adjusted in the manner prescribed.
 (3) One suit may be instituted for the division of more holdings than one where all the parties to the suit other than the Gram Panchayat are, jointly interested in each of the holdings.
 (4) to every suit under this section, the Gram Panchayat concerned shall be made a party.
+
+## Provision 117
+
 117. Duty of Court in suits for division of holding.- (1) In every suit for division of holding under section 116 the Court of Assistant Collector shall-
 (a) follow such procedure as may be prescribed;
 (b) apportion the land revenue payable in respect of each such division.
 (2) A division of holding referred to in section 116 shall not affect the joint liability of the tenure-holders thereof in respect of the land revenue payable before the date of the final decree.
 SURRENDER AND ABANDONMENT
+
+## Provision 118
+
 118. Surrender by bhumidhar.- (1) A bhumidhar may surrender his interest in any holding or any part thereof by giving an application in writing to the Tahsildar intimating his intention to do so and by giving up possession thereof to him whether or not such holding is let.
 (2) Where only part of a holding has been surrendered, the Tahsildar shall apportion the land revenue payable by such bhumidhar.
+
+## Provision 119
+
 119. Surrender by asami. - An asami may surrender his interest in any holding (but not any part thereof) by giving notice in writing to the land holder intimating his intention to do so, and by giving up possession thereof to him. land held by him, with effect from the date when possession over such land is given up in accordance with section 118 or section 119.
 (a) by an asami, his right, title or interest in such land shall be deemed to have been extinguished
 (b) by a bhumidhar, the right, title and interest of such bhumidhar and of every other person claiming through him in such holding or its part shall be deemed to have been extinguished from 121 Liability for rent or revenue in case of surrender.-Notwithstanding the provisions of sections 118 to 120, the bhumidhar, or asami shall continue to be liable to pay the land revenue or the rent, as the case may be, for the holding in respect of the agricultural year next following the date of surrender, unless the notice of surrender was given before the first day of April.
+
+## Provision 122
+
 122. Abandonment by bhumidhar. - (1) If a bhumidhar does not pay the land revenue and does not use the land for agriculture for a continuous period of three agricultural years and has left the village in which he usually resides and whose whereabouts are not known, then the Collector may, after such inquiry, as he may deem necessary, take possession of the land held by such bhumidhar. on behalf of the bhumidhar for a period of one agricultural year at a time in the manner prescribed.
 (3) If the bhumidhar or any other person lawfully entitled to the land claims it within a period of three years from the commencement of the agricultural year next following the date on which the Collector took possession thereof, it shall be restored to him on payment of dues, if any, and on such terms and conditions as the Collector may think fit. disallowed, the Collector shall make an order declaring the holding abandoned. and shall, subject to the result of any suit under section 144, be final.
 (6) Nothing in this section shall apply to any holding held by a bhumidhar in whose favour a declaration has been made under section 80 where such declaration continues to be in force.
+
+## Provision 123
+
 123. Consequence of abandonment.- Where any holding has been abandoned under section 122, the following consequences shall ensue, namely-
 (a) the holding shall vest absolutely in the State Government free from all encumbrances;
 (b) the bhumidhar concerned shall cease to have any right, title or interest in such holding; holding for the agricultural year during which the order referred to in sub-section (4) of the said section was made.
+
+## Provision 124
+
 124. Delivery of possession to Gram Panchayat.- (1) When the interest of a bhumidhar in any land is extinguished under the provisions of this Code or any other law for the time being in force, the Sub-Divisional Officer may, on the application of the Gram Panchayat concerned evict any person in unauthorized occupation of such land and deliver possession thereof to the Gram Panchayat in such manner as may be prescribed.
 (2) The provisions of sub-section (1) shall mutatis mutandis apply to the eviction of an asami holding land from a Gram Panchayat, or from a bank under sub-section
 LEASE OF LAND BY GRAM PANCHAYAT
+
+## Provision 125
+
 125. Admission by Bhumi Prabandhak Samiti to land entrusted to Gram Panchayat.- The Bhumi Prabandhak Samiti may, with the previous approval of the Sub-Divisional Officer, admit any person as 63 (a) bhumidhar with non-transferable rights to any land entrusted or deemed to be entrusted to the Gram Panchayat under section 59 other than land specified in section 77; such land is entrusted or deemed to be entrusted to the Gram Panchayat under section 59 other
+
+## Provision 126
+
 126. Order of preference in admission to land by Bhumi Prabandhak Samiti.- (1) In the admission of any person to land as bhumidhar with non-transferable rights or as asami under Samiti shall observe the following order of preference:-
 (a) A landless widow, sons, unmarried daughters or parents residing in the Gram Sabha of a person who has lost his life while in active service in the Armed Forces of the Union;
 (b) A landless person residing in the Gram Sabha who has become wholly disabled while in active
@@ -341,15 +768,27 @@ Explanation.- For the purposes of this sub-section-
 (iii) a person shall be deemed to be ‘landless’ if he or his spouse or their minor children, and where the allottee is himself a minor, then his parents hold no land on the date of allotment or within two years immediately preceding the said date;
 (iv) the expression ‘freedom fighter’ means a person so defined in the Uttar Pradesh Public Services (Reservation for Physically Handicapped, Dependents of Freedom Fighters and Ex-
 (vi) “‘person of general category living below poverty line’’ means such persons as may be determined from time to time by the State Government. together with the land held by him as bhumidhar or asami immediately before the allotment would aggregate to 1.26 hectares.
+
+## Provision 127
+
 127. Consequences of allotment. - (1) Where any land is allotted to a person in accordance with sections 125 and 126 and any tree or other improvement exists on such land, then unless the contrary intention appears, such tree or improvement shall also be deemed to be allotted to the person concerned along with the land.
 (2) The allottee shall hold the land so allotted on such terms and conditions as may be prescribed: of equal share in the land so allotted. the application of any person aggrieved, inquire in the manner prescribed into any allotment and if he is satisfied that the allotment is in contravention of the provisions of this Code or any of the enactments repealed by this Code or the rules made there under, he may cancel the allotment and the lease, if any. (1-A) Under the provisions of sub section (1), an application may be moved in the case of an allotment or lease of land made before or after the commencement of this code, within five years from the date of such allotment of lease. consequences shall ensue, namely-
 (a) the right, title and interest of the allottee or lessee or any other person claiming through him in such land and in every tree or other improvement existing thereon shall cease, and the same shall revert to the Gram Panchayat;
 (b) the Collector may direct delivery of possession over such land, tree or improvement forthwith to the Gram Panchayat after ejectment of every person holding or retaining possession thereof and may for that purpose use or cause to be used such force as may be necessary. he may instead of cancelling the allotment, or lease, direct that the allottee or lessee shall be
 (4) Every order made by the Collector under this section shall, subject to the provisions of section
 (5) The provisions of sections 5 and 49 of the Uttar Pradesh Consolidation of Holdings Act, 1953 shall not apply to the proceedings under this section.
+
+## Provision 129
+
 129. Restoration of possession to allottee or the Government lessee.- (1) Where any person is admitted to any land in accordance with section 125, or where any land is let out to any person by the State Government, and any person, other than the allottee or lessee, is in occupation of such land in contravention of the provisions of this Code, the Assistant Collector may, of his own motion, and shall, on the application of the allottee or the lessee, as the case may be, put him in possession of such land, and may for that purpose use or cause to be used such force as he considers necessary. apply in relation to reoccupation of any land or part thereof after possession has
 EJECTMENT
+
+## Provision 130
+
 130. Bhumidhars not to be ejected. - No bhumidhar shall be liable to ejectment from the land held by him except as provided by or under this Code.
+
+## Provision 131
+
 131. Suit for ejectment etc. against asami.- (1) No asami shall be liable to ejectment from the land held by him, except on the suit of the landholder or Gram Panchayat, which may be filed on one or more of the following grounds, namely-
 (a) that the interest of the asami in the land held by him has extinguished under the provisions of
 (b) that the asami was holding land from year to year or for a period which has already expired or will expire before the end of the current agricultural year;
@@ -359,6 +798,9 @@ EJECTMENT
 (2) No notice to quit to the asami shall be necessary before filing a suit under this section.
 (3) The land holder may in a suit for ejectment also claim arrears of rent.
 (4) A land holder may, without suing for ejectment sue the asami for arrears of rent.
+
+## Provision 132
+
 132. Right to crops and trees.-(1) Where in execution of a decree passed in a suit under section 131, an asami is ejected, and the Court is satisfied that any ungathered crops or trees belonging to the judgment debtor exist on the land, the Court shall, notwithstanding anything contained in the Code of Civil Procedure, 1908, proceed in the following manner:
 (a) if the amount due from the judgment-debtor is equal to or greater than the value of such crops or trees, the Court shall deliver the possession of the land with the crops and trees to the decree holder, and all rights of the judgment-debtor in or upon such crops or trees shall therefore pass to
 (b) if the amount due from the judgment-debtor is less than the value of such crops or trees, and —
@@ -368,6 +810,9 @@ EJECTMENT
 (a) for injunction restraining him from putting the land to any unauthorised use or causing any waste or damage to it;
 (b) for compensation for such use, waste or damage; or
 (c) for repair of the waste or damage caused to the land. possession of any land forming part of the holding of any bhumidhar or asami otherwise than in accordance with the provisions of the law for the time being in force and without the consent of such bhumidhar or asami, such person shall be liable to ejectment on the suit of the bhumidhar or asami concerned, and shall also be liable to pay damages at the rate prescribed. Gram Panchayat shall be impleaded as necessary parties.
+
+## Provision 136
+
 136. Ejectment of trespassers of Gram Panchayat land.- (1) Notwithstanding anything contained in other provisions of this Code, the Sub- Divisional Officer may, of his own motion or on the application of the Gram Panchayat or other local authority, eject any person taking or retaining possession of any land specified in sub-section (2), if such possession is in contravention of the provisions of this Code and is without the consent of such Gram Panchayat or the local authority and shall also be liable to pay damages at the rates prescribed.
 (2) The provisions of sub-section (1) shall apply to the following categories of land, namely-
 (a) any land entrusted or deemed to be entrusted to any Gram Panchayat or localauthority under the provisions of this Code or any other law for the time being in force;
@@ -376,39 +821,87 @@ EJECTMENT
 (3) No person shall be evicted from any land under this section unless adequate opportunity to show cause has been afforded to him.
 (4) In evicting a person under this section, the Sub-Divisional Officer may use or cause to be used such force as may be necessary.
 Explanation. - For the purposes of this section, the word ‘land’ includes trees and other improvements existing on such land.
+
+## Provision 137
+
 137. Remedies for wrongful ejectment.- (1) An asami ejected or apprehending ejectment from or prevented from obtaining possession of any land otherwise than in accordance with the provisions of any law for the time being in force, may sue the person so ejecting him, trying to eject him or keeping him out of possession (i) for possession of the land; or
 (i) for compensation for wrongful dispossession.
 (2) When a decree is passed for compensation for wrongful dispossession but not for possession, the compensation awarded shall be for the whole period during which the asami was entitled to remain in possession. RENT
+
+## Provision 138
+
 138. Rent payable by an Asami. - Subject to such restrictions and conditions as may be prescribed, an asami shall, on being admitted to the occupation of any land, be liable to pay such rent as may be agreed upon between him and his land holder or the Gram Panchayat, as the case may be.
+
+## Provision 139
+
 139. Application for fixation of rent. - (1) Where any person is in occupation of any land as an asami, without the rent being agreed upon, the asami or his land holder may apply to the Tahsildar for fixation of rent.
 (2) On receipt of an application under sub-section (1), the Tahsildar shall make an inquiry in such manner as may be prescribed, and shall fix the rent in accordance with the rules made under this Code. when he occupied the land as such asami.
 (4) any person aggrieved by an order of the Tahsildar under sub-section (2) may file an appeal to the Sub-Divisional Officer, and notwithstanding anything contained in other provisions of this Code, the order of the Sub-Divisional Officer shall be final.
+
+## Provision 140
+
 140. Remission for calamity by Court decreeing claim for arrears.- (1) Where the Court hearing a suit for recovery of arrears of rent is satisfied that the holding was substantially decreased by diluvion or otherwise, or the produce thereof was substantially diminished by drought, hail, deposit of sand or other calamity during the period for which the arrear is claimed, it may allow such remission from the rent, as may appear to it to be just:
 Provided that no such remission shall be deemed to vary the rent payable by the asami otherwise than for the period in respect of which it is made. empowered by it in this behalf, shall order consequential remission in the land revenue in accordance with such principles as may be prescribed.
+
+## Provision 141
+
 141. Commutation of rent.- (1) Where the rent in respect of any holding is payable otherwise than in cash, the Assistant Collector may, of his own motion, or on the application of the Gram Panchayat or the person by or to whom the rent is payable, commute the rent in the manner prescribed.
 (2) The rent commuted under sub-section (1) shall be payable from the first day of July following the date of the order of commutation unless the order provides for some other date.
+
+## Provision 142
+
 142. Recovery of arrears of rent from asami of Gaon Panchayat, etc.- Arrears of rent due from an asami holding land from Gram Panchayat or other local authority either before or after
+
+## Provision 143
+
 143. Power to write off arrears.- The whole or any part of the arrears of rent, in respect of any land or other property entrusted or deemed to be entrusted to a Gram Panchayat or other local authority under the provisions of this Code may, in such circumstances as may be prescribed, be written off as irrecoverable by the Bhumi Prabandhak Samiti or by the local authority, as the case may be, by resolution passed in that behalf:
 Provided that no resolution passed by a Bhumi Prabandhak Samiti shall take effect until it is confirmed by the Sub-Divisional Officer.
 DECLARATORY SUITS
+
+## Provision 144
+
 144. Declaratory suits by tenure holders. - (1) Any person claiming to be a bhumidhar or asami of any holding or part thereof, whether exclusively or jointly with any other person, may sue for a declaration of his rights in such holding or part.
 (a) a bhumidhar, the State and the Gram Panchayat shall be necessary parties;
 (b) an asami, the land-holder shall be a necessary party.
+
+## Provision 145
+
 145. Declaratory suit by Gram Panchayat. - Notwithstanding anything to the contrary contained in section 34 of the Specific Relief Act, 1963, the Gram Panchayat may institute a suit against any person claiming to be entitled to any right in any land for the declaration of the right of such person in such land, and the Court may, in its discretion make a declaration of the right of such person, and the Gram Panchayat need no in such suit ask for any further relief.
+
+## Provision 146
+
 146. Provision for injunction.- If in the course of a suit under section 144 or 145, it is proved by affidavit or otherwise-
 (a) that any property, trees or crops standing on the land in dispute is in danger of being wasted, damaged or alienated by any party to the suit; or (b) that any party to the suit threatens or intends to remove or dispose of the said property, trees or crops in order to defeat the ends of justice, the Court may grant a temporary injunction, and where necessary, also appoint a receiver.
 CHAPTER X
 GOVERNMENT LESSEES
+
+## Provision 147
+
 147. Definition of Government lessee.- Every person who holds any land on lease from the State shall be called a Government lessee in respect of such land.
+
+## Provision 148
+
 148. Government lessee’s right to hold land. - Notwithstanding anything contained in this Code, every Government lessee shall be entitled to hold such land in accordance with the terms and conditions of the lease.
+
+## Provision 149
+
 149. Ejectment of Government lessee.- A Government lessee may be evicted from the land held by him on one or more of the following grounds, namely-
 (a) that he has failed to pay the rent or any other sum due under the lease within six months from
 (b) that he has used such land for any purpose other than that for which it was granted;
+
+## Provision 150
+
 150. Provisions of U.P. Act No.22 of 1972 to apply. - The provisions of the Uttar Pradesh Public Premises (Eviction of Unauthorized Occupants) Act, 1972 shall, mutatis mutandis, apply to the eviction of Government lessee as they apply to the unauthorized occupants within the meaning of that Act, and the Sub- Divisional Officer shall be deemed to be the prescribed authority for the purposes of that Act.
+
+## Provision 151
+
 151. Trespass on land held by a Government lessee. - (1) If a person takes or retains possession conditions of the lease and without the consent of such lessee, such person shall be liable to ejectment on the suit of the Government lessee concerned and shall also be liable to pay damages at the rates prescribed.
 (2) The State Government shall be made a party, but the Gram Panchayat shall not be a necessary party to a suit instituted under sub-section (1). decree for eviction obtained in any such suit is not executed within the period of limitation provided therefor, then the following consequences shall, with effect from the expiry of such period ensue, namely-
 (a) the person taking or retaining possession over the land let out to the Government lessee shall
 (b) the right, title and interest of the Government lessee in such land shall stand extinguished and the term of his lease shall be deemed to have expired.
+
+## Provision 152
+
 152. Dues recoverable as arrear of land revenue. - Arrears of rent or any other sum due from a Government lessee may be recovered as an arrear of land revenue.
 CHAPTER XI
 ASSESSMENT OF LAND REVENUE bhumidhar, wherever situate and to whatever purpose applied, shall be liable to assessment (by such authority and in such manner as may be prescribed) and payment of land revenue to the State Government:
@@ -417,35 +910,67 @@ Provided that the State Government may, by notification exempt any land, whether
 (3) No length of occupation shall release any land from the liability to payment of land revenue. following lands shall be exempted from the payment of land revenue, namely-
 (a) land occupied by buildings other than improvement;
 (b) grave-yards and cremation grounds.
+
+## Provision 154
+
 154. Land revenue payable by bhumidhar. - (1) Every person, who held any land as a bhumidhar from before the date of commencement of this Code, shall pay and continue to pay to the State Government, the same amount of land revenue which he was liable to pay in respect of such land for the agricultural year preceding the year in which this Code comes into force.
 (2) Every person, who after such commencement, acquires bhumidhari rights in any land shall, subject to the provisions of this Code, pay to the State Government the same amount of land revenue which was payable in respect of such land, immediately before the date of such acquisition.
 (3) Every person who after such commencement, acquires bhumidhari rights in any land, where no land revenue was payable in respect of such land immediately before the date of such acquisition, shall be liable to pay land revenue determined by the Sub-Divisional Officer in accordance with such principles as may be prescribed.
+
+## Provision 155
+
 155. Variation of land revenue. - Notwithstanding anything contained in this Chapter, the land revenue payable by a bhumidhar may be varied in the manner prescribed on the ground of an increase or decrease in the area of his holding or in the productivity of the land comprised therein by fluvial action or other natural cause.
+
+## Provision 156
+
 156. Exemption of land revenue in certain cases.- Notwithstanding anything contained in this Code, every member of a family, the total area of land held by whose members as bhumidhar, does not exceed 1.26 hectares (3.125 acres) shall be exempted from the liability to pay land
+
+## Provision 157
+
 157. Remission or suspension of land revenue on the occurrence of agricultural calamity.-
 (1) Notwithstanding anything contained in this Code, the State Government may, on the occurrence of an agricultural calamity affecting the crops of any village or part of a village, remit or suspend, for any period, the whole or any part of the land revenue of any holding affected by such calamity.
 (2) The State Government may likewise remit or suspend, for any period, the rent payable by an asami to the Gram Panchayat, in a village or part where such calamity has occurred.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 34]]
-
 ## Provision 158
 
 158. Power of State Government to remit rent in certain cases. — Whenever the land revenue is increased or decreased under section 155 or is remitted or suspended under section 157, the State Government may increase or decrease or, as the case may be, remit or suspend the whole or part of any rent payable by an asami, other than an asami of a Gram Panchayat.
+
+## Provision 159
+
 159. Consequences of suspension of rent.- Where the payment of any rent has been suspended under section 157-
 (a) the period during which such suspension continues shall be excluded in computing the period of limitation allowed for a suit for recovery of the rent; and
 (b) no suit or application shall lie, for the period of such suspension, for its recovery.
+
+## Provision 160
+
 160. Annual enquiry of revenue free land. - (1) The Collector shall inquire annually into the case of all lands exempted from the payment of land revenue.
 (2) If the exemption has been granted on any condition and the same has been broken, he shall report the matter to the Board for orders, and the orders of the Board thereon shall be final.
+
+## Provision 161
+
 161. Rounding off the amount of land revenue. - Where the amount payable on account of land revenue or any instalment thereof involves a fraction of a rupee, the same shall be rounded off to the nearest rupee, and for this purpose, where such amount contains a part of a rupee, then if such part is fifty paise or more, it shall be increased to one rupee, and if such part is less than fifty paise, it shall be ignored. 162 Finality of orders. - Every order of the State Government under this Chapter shall be final and shall not be called in question in any Court.
 CHAPTER XII
 COLLECTION OF LAND REVENUE
+
+## Provision 163
+
 163. Land revenue to be the first charge. - (1) The land revenue assessed on any holding shall be the first charge on such holding, and also on trees or buildings standing thereon or the rents, profits or produce thereof.
 (2) The claim of the State Government in respect of any other sum recoverable as arrears of land revenue shall have priority over all unsecured claims on any land against the holder thereof.
+
+## Provision 164
+
 164. Bhumidhars to be jointly and severally liable. - All co-bhumidhars of any holding shall be jointly and severally liable to the State Government for the payment of land revenue for the time being assessed thereon and all persons succeeding whether by devolution or otherwise to the interest of such bhumidhars shall be liable for all arrears of land revenue due in respect of such land.
+
+## Provision 165
+
 165. Land Revenue when becomes due and payable.- The land revenue leviable in respect of an agricultural year shall become due on the first day of that year, and shall be payable at such times, in such instalments, to such persons, at such places and in such manner as may be prescribed. 166 Arrangements for collection of land revenue. - The State Government may make such arrangement and employ such agency for the collection of land revenue as it may deem fit.
+
+## Provision 167
+
 167. Defaulters. - Any land revenue due and not paid on or before the date specified in section 165 becomes there from an arrear and the persons liable for its payment shall become defaulters.
+
+## Provision 168
+
 168. Certified account to be evidence of arrears. - A statement of account certified by the Tahsildar shall, for the purposes of this Chapter, be conclusive evidence of the existence of the arrear of land revenue, of its amount and of the person who is the defaulter. may be issued by the Tahsildar against the defaulter calling upon him to appear or to pay the amount within a time to be specified. time specified in the writ of demand, may be recovered by any one or more of the following processes, namely-
 (b) by attachment and sale of his movable property including agricultural produce;
 (c) by attachment of any bank account or locker of the defaulter;
@@ -455,11 +980,17 @@ COLLECTION OF LAND REVENUE
 (g) by appointing a receiver of any property, movable or immovable, of the defaulter.
 Explanation. - For the removal of doubts, it is hereby declared that two or more processes hereinbefore mentioned may be issued and enforced simultaneously or one after the other.
 (2) Sums of money recoverable as arrears of land revenue, but not due in respect of any specific land, may be recovered by processes under this section from any immovable property of the defaulter including any holding of which he is a bhumidhar.
+
+## Provision 171
+
 171. Arrest and detention.- (1) Any person committing default in payment of an arrear of land revenue may be arrested and detained in custody in the Tahsil lock-up and if there is no such lock-up, at such other place as may be prescribed, for a period not exceeding fifteen days, unless the arrears are sooner paid.
 (2) Notwithstanding anything contained in sub-section (1), no person shall be liable to arrest or detention for an arrear of land revenue, where and for so long as such person-
 (a) is a Woman or a minor, or a senior citizen of 65 years or more, or a person as referred to in
 (3) No person shall be detained in custody under this section, unless the officer issuing the arrest warrant has reason to believe that the process of detention will compel the payment of the whole or a substantial portion of the arrears.
 (4) The officer issuing the arrest warrant may withdraw such warrant, if the defaulter pays or undertakes to pay the whole or substantial portion of the arrears and furnishes adequate security therefor. the amount sought to be recovered exceeds fifty thousand rupees.
+
+## Provision 172
+
 172. Attachment and sale of movable property.-(1) The Sub-Divisional Officer may attach and sell movable properties of the defaulter including agricultural produce.
 (2) The following properties shall be exempted from attachment under sub-section
 (a) the necessary wearing apparel, cooking vessels, beds and bedding of the defaulter, his wife and children and such personal ornaments as, in accordance with the religious usage, cannot be parted with by any woman;
@@ -473,15 +1004,30 @@ Explanation -IL- For the purposes of Explanation I, a person shall be deemed to 
 Provided that in the case of live-stock, it may be removed to the nearest pound if neither the defaulter furnishes such security nor any responsible person is willing to undertake its custody.
 (4) The person who undertakes the custody of any movable property under subsection duty) and shall preserve and maintain such property and produce it wherever required. The supurdar shall be liable for all damages or loss caused to the property given in his custody or for failure to produce it when required. Such damages or loss shall be determined by the Sub-Divisional Officer and shall be recoverable from the supurdar as arrears of land revenue.
 (5) If the amount of arrears is not paid within a period of thirty days from the date of attachment of movable properties under this section, the Sub-Divisional Officer may sell the same in the manner prescribed.
+
+## Provision 173
+
 173. Attachment of bank account and locker of the defaulter.-The attachment of any bank account of the defaulter shall, so far as possible, be made by serving a garnishee order on the manager in charge of the branch of the bank concerned in the manner laid down in Rules, 46, 46-and in the case of a locker hired by the defaulter, the same shall be sealed in the presence of such manager who shall, thereafter, await further orders of the Sub-Divisional Officer regarding preparation of inventory of its contents and their ultimate disposal.
+
+## Provision 174
+
 174. Attachment of holding.-(1) The Collector may attach any land in respect of which any arrears of land revenue is due. paid, such attachment shall stand withdrawn.
 (3) If the amount of arrears is not paid within a period of thirty days from the date of such attachment, the Collector may proceed in accordance with the provisions of section 175 or section 176, as the case may be. 175 Lease of holding. - (1) Where any land is attached under section 174 the Collector may, notwithstanding anything contained in this Code, but subject to such conditions as may be prescribed, let out the same for such period not exceeding ten years (commencing from the first day of July next following) as he deems fit, to any person other than the defaulter.
 (2) The person to whom any land is let out under sub-section (1) shall be bound to pay the whole of the arrears due in respect of such land and to pay the land revenue, during the period of lease, at the rate payable by the defaulter in respect of such land immediately preceding its attachment.
 (3) If during the period of lease, the lessee commits default in payment of any amount due under the lease, and no other person is to take the land on lease for the remaining period thereof, then such amount may be recovered from such lessee by any one or more of the processes mentioned in section 170 and the lease shall be liable to be determined.
 (4) Upon the expiry of the period of lease, the land shall be restored to the tenure holder concerned free of any claim on the part of the State Government for any arrear of revenue in respect of such land.
+
+## Provision 176
+
 176. Sale of holding.-(1) Where a suitable person is not forthcoming to take on lease the land Collector may sell the whole or any part of such land in such manner as may be prescribed and appropriate the sale proceeds in accordance with section 200.
+
+## Provision 177
+
 177. Attachment and sale of other immovable property.- Notwithstanding anything contained in any law for the time being in force, the Collector may realize any arrears of land revenue by attachment and sale of the interest of a defaulter in any other immovable property belonging to such defaulter: immediately appurtenant thereto belonging to an agriculturist and occupied by him shall be exempted from attachment under this section.
 Explanation.- For the purposes of this section, the expression ‘agriculturist’ shall have the meaning assigned to it in section 172.
+
+## Provision 178
+
 178. Appointment of receiver.- (1) Where any arrear of land revenue is due from any defaulter, the Collector may by order-
 (a) appoint, for such period as he may deem fit, a receiver of any movable or immovable property
 (b) remove any person from the possession or custody of the property and commit the same to the possession, custody or management of the receiver;
@@ -491,22 +1037,37 @@ Explanation.- For the purposes of this section, the expression ‘agriculturist�
 (7) The Collector may by order passed in writing and without assigning any reason, remove any receiver at any time before the expiry of the term of such receiver and appoint any other person as receiver in his place, if he is satisfied that continuance of that receiver shall not be desirable or expedient on ground of inefficiency, gross negligence, wilful default, disobedience, misconduct, serious omission, or misappropriation of any property. A person removed from the receivership under this section shall not be entitled to claim any damages or compensation on the ground of his removal.
 (8) The Collector shall have power to determine, after giving opportunity to the receiver, what gross negligence of, or on account of any misappropriation by the receiver and to recover the amount of loss from receiver as an arrear of land revenue.
 (9) The rent, profits or any other income from the property shall, after defraying the expenses of management including the remuneration of the receiver, be adjusted towards discharge of the restore the property to the defaulter.
+
+## Provision 179
+
 179. Procedure of recovery. - For the purposes of collection of land revenue or other dues recoverable as arrears of land revenue, in accordance with this Chapter, the recovery officer shall follow such procedure as may be prescribed. 180 Recovery of costs and collection charges. - (1) The costs of any of the processes mentioned in sections 170 to 178 including costs of arrest and detention shall be such as may be prescribed.
 (2) The State Government may impose collection charges at a rate, not exceeding ten percent of the amount due, as may be prescribed;
 Provided that no collection charges shall be payable if the amount due is paid before arrest of the defaulter or before sale of the attached property, as the case may be.
 (3) Such costs and collection charges may be added to and be recoverable in the same manner as an arrear of land revenue.
+
+## Provision 181
+
 181. Recovery proceedings against legal representatives etc.-(1) If at any time before or after the commencement of any proceedings for the recovery of any arrears of land revenue under this Chapter, the defaulter dies, the proceedings(except arrest and detention) may be commenced or continued against the legal representatives of the defaulter as if the legal representatives were themselves be defaulter:
 Provided that such legal representatives shall be liable only to the extent of the property of the deceased which has come to his or her hands.
 (2) Where any person has become surety for the amount due from the defaulter, he may be proceeded against under this Chapter as if he were himself be defaulter.
 ATTACHMENT AND SALE OF IMMOVABLE PROPERTIES
+
+## Provision 182
+
 182. Attachment of immovable property.-(1) Every process of attachment of any immovable property under section 174 or section 177, or for lease of any land under section 175 shall be issued by the Collector.
 (2) Every such attachment shall be effected in the manner prescribed in Order XX, Rule 54 of the
+
+## Provision 183
+
 183. Objection against attachment.- (1) Where any claim is preferred by any person other than the defaulter or any person claiming under him in respect of any property attached under this Chapter, the Collector may, after an inquiry, held after reasonable notice, admit or reject such claim:
 Provided that no such claim shall be entertained:
 (a) where, before the claim is preferred, the property attached has already been sold; or
 (b) where the Collector considers that the claim is designedly or unnecessarily delayed; or
 (c) where the claim is preferred after 30 days from the date of attachment.
 (2) The person against whom an order is made under sub-section (1) may, within sixty days from the date of the order, prefer an appeal before the Commissioner to establish the right which he claims to the property attached but subject to the result of such appeal, if any, the order of the Collector shall be final.
+
+## Provision 184
+
 184. Proclamation of sale.- (1) Where any immovable property is sought to be sold under the provisions of this Chapter, the Collector or an Assistant Collector authorised by him, shall issue a proclamation of the intended sale in the form prescribed, specifying therein-
 (a) the details of the property sought to be sold;
 (b) the estimated value, reserve price and circle rate of such property;
@@ -516,58 +1077,124 @@ Provided that no such claim shall be entertained:
 (2) Where the area of the land sought to be sold exceeds 5.0586 hectares, a single proclamation may be issued under sub-section (1), but the actual sale shall be made in lots of 1.26 hectares or more.
 (3) No sale shall take place until the expiry of twenty-one days from the date on which the proclamation is issued under this section.
 (4) A copy of the proclamation shall be served on the defaulter.
+
+## Provision 185
+
 185. Affixation of proclamation.- A copy of the sale proclamation referred to in section 184 shall be affixed in each of the following places:-
 (b) the office of the Tahsildar of the tahsil in which the property is situate;
 (c) some other public building in the village or the area in which the property is situate; Collector or by the Assistant Collector authorized by him.
 (2) No sale shall take place on a Sunday or other holiday notified for State Government offices.
 (3) The Sale Officer may, from time to time, postpone the sale for any sufficient reason.
 (4) Where a sale is postponed for a period longer than twenty one days, or where the property is resold for default in payment of the purchase money, a fresh proclamation shall be issued in the form prescribed for the original sale.
+
+## Provision 187
+
 187. Stoppage of the sale.-If the defaulter pays the arrears in respect of which the property is to be sold together with the cost of the process at any time before the date fixed for the sale, the officer conducting the sale shall stop such sale.
+
+## Provision 188
+
 188. Prohibition to bid. - (1) No officer having any duty to perform in connection with any such sale and no person employed by or subordinate to such officer shall, directly or indirectly, bid for or acquire or attempt to acquire the property sold or any interest therein. may order for bid up to the amount of such arrears. shall be required to deposit immediately twenty-five per cent of the amount of his bid, and in default of such deposit, the property shall be forthwith re-sold, and such person shall be liable for the expenses incurred on the first sale and any deficiency in price occurring on re-sale, and the same may be recovered from him by the Collector as if the same were an arrear of land revenue. scheduled bank) or partly in cash and partly by such draft.
 Explanation. - For the purposes of this section, the expression “demand draft’ includes a banker’s cheque.
+
+## Provision 190
+
 190. Deposit of purchase money.- The balance amount of the purchase money shall be paid by the purchaser on or before the fifteenth day from the date of the sale in the office of the Collector or at the district treasury or sub-treasury, and in case of default-
 (a) the property shall be re-sold; and
+
+## Provision 191
+
 191. Auction sale of land held by Scheduled Caste or Scheduled Tribe.-Where the right, title or interest of a person belonging to a scheduled caste or scheduled tribe in any land is sold by public auction under or in accordance with the provisions of this Code, and any other person belonging to such caste or tribe pays an amount equal to the amount of the highest bid and a sum equal to one percent amount of the purchase money for payment to the purchaser, within a period of thirty days from the date of such auction, then, notwithstanding anything contained in any other provision of this Code or any other law for the time being in force, the person so offering the amount shall be entitled to preference in the matter of sale over and above any person not belonging to such caste or tribe:
 Provided that if there are more persons than one making such deposit, bids shall be called from them on the spot, and the highest bidder shall be entitled to such preference.
 Provided further that where the auction sale in favour of highest bidder is not confirmed due to the preference under this section, he shall be entitled to receive back the money deposited by him plus an amount equivalent to one percent of such money deposited for that purpose.
+
+## Provision 192
+
 192. Application to set aside the sale on deposit of arrears.- (1) Any person whose holding or other immovable property has been sold under this Chapter may, at any time within thirty days from the date of sale, apply to the Collector for setting aside the sale, on his depositing, in the office of the Collector or at the district treasury or sub-treasury-
 (a) for payment to the purchaser, a sum equal to one percent of the purchase money; and
 (b) for payment on account of the arrear, the amount specified in the sale proclamation, less any amount which may, since the date of such proclamation, have been paid on that account;
 (c) the cost of the processes of sale including the collection charges, if any. aside the sale.
 (3) Where a person has applied for setting aside the sale under this section, he shall not be entitled to make or prosecute an application under section 193.
+
+## Provision 193
+
 193. Application to set aside sale for irregularity.- (1) At any time within thirty days from the date of sale, the defaulter or the auction purchaser or any other person whose interests are affected by such sale, may apply to the Commissioner to set aside the sale on the ground of any material irregularity or mistake in publishing or conducting it. of the Commissioner that he has sustained substantial injury by reason of such irregularity or mistake. shall be final.
+
+## Provision 194
+
 194. Confirmation of sale.- (1) On the expiration of thirty days from the date of sale, if no application is made under section 192 or section 193, or if such application has been made and rejected by the Collector or the Commissioner, as the case may be, the Collector shall, subject to
 (2) Where in a sale of immovable property made under this Chapter, the amount of purchase money-
 (a) exceeds rupees fifty lakh; or
 (b) is less than the reserve price or the amount of arrears specified in the sale proclamation, then the Collector shall report the matter to the Commissioner, who may confirm the sale or may pass such orders as he thinks fit.
+
+## Provision 195
+
 195. Setting aside of sale by Collector or Commissioner.-Notwithstanding anything contained be, has reason to believe that the sale of an immovable property made under this Chapter ought to be set aside he may, after notice to the auction purchaser to show cause, if any, set aside the sale for the reasons to be recorded in writing.
+
+## Provision 196
+
 196. Bar of claims against in certain cases. - If no application under section 193 is made within the time specified therein, all claims regarding irregularity or mistake in publishing or conducting the sale shall be barred.
+
+## Provision 197
+
 197. Refund of purchase money.- Where the sale of any property is set aside under section 192 or section 193, the purchaser shall be entitled to receive back his purchase money, plus, in the case mentioned in section 192, an amount equivalent to one percent of such money deposited for that purpose by the defaulter. Collector shall grant to the purchaser a certificate, in the form prescribed, specifying the property sold and the name of the person who at the time of sale was declared to be its purchaser.
 (2) The certificate, duly signed and sealed by the Collector shall be deemed to be a valid transfer of the property specified therein, and it need not be registered as a conveyance, except as provided in section 89 of the Registration Act, 1908.
 (3) The property specified in the certificate shall be deemed to have vested in the purchaser on
+
+## Provision 199
+
 199. Certified purchaser to be put in possession. - (1) The Collector shall put the person declared to be the purchaser of such property into possession, and for that purpose, he may use or cause to be used such force as may be necessary.
 (2) Nothing in this section shall authorise the Collector to remove from the possession of any property any person whom the defaulter had, before the issue of process, no present right to remove.
+
+## Provision 200
+
 200. Application of sale proceeds.- Where the sale of a property has been confirmed under section 194, the proceeds of the sale shall be utilised in the following order-
 (a) for meeting the cost of the process and the collection charges, if any;
 (b) for payment of the arrears for the recovery whereof the property was sold;
 (c) the balance, if any, shall be paid to the defaulter.
+
+## Provision 201
+
 201. Summary ejectment of unauthorized occupants.- Any person taking or retaining possession of any land or other property attached, leased or sold under this Chapter otherwise than in accordance with the provisions of said Chapter may be summarily ejected by the Collector who may use or cause to be used such force as may be necessary.
+
+## Provision 202
+
 202. Bar of suits. - Subject to the provisions of section 203, no suit or other proceedings shall lie in any Civil Court in respect of any assessment or collection of land revenue or the recovery of any sum recoverable as an arrear of land revenue.
+
+## Provision 203
+
 203. Payment before suit. - Whenever proceedings are taken under this Chapter against any person for the recovery of any arrear of land revenue, he may pay the amount claimed to the recovery officer, and upon such payment the proceedings shall be stayed, and the person against whom such proceedings were taken may, notwithstanding anything contained in any other provisions of this Code, sue the State Government in the Civil Court for the recovery of amount so paid.
+
+## Provision 204
+
 204. Other payments not to be a valid discharge. - No payment on account of rent or other dues in respect of any land attached under this Chapter, made after such attachment, by the asami or any other person in possession thereof to any person other than the revenue officer authorized in this behalf, shall operate as valid discharge.
+
+## Provision 205
+
 205. Applicability of the Chapter.- The provisions of this Chapter shall apply to the recovery of all arrears of land revenue and all other sums recoverable as an arrear of land revenue whether due
 CHAPTER XII
 JURISDICTION AND PROCEDURE OF REVENUE COURTS
+
+## Provision 206
+
 206. Jurisdiction of civil Courts and revenue courts. - (1) Notwithstanding anything contained in any law for the time being in force, but subject to the provisions of this Code, no Civil Court shall entertain any suit, application or proceeding to obtain a decision or order on any matter Code, empowered to determine, decide or dispose of.
 (2) Without prejudice to the generality of the provisions of sub-section (1), and save as otherwise expressly provided by or under this Code-
 (a) no Civil Court shall exercise jurisdiction over any of the matters specified in the Schedule shall entertain any suit, application or proceeding specified in column 2 thereof.
 (3) Notwithstanding anything contained in this Code, an objection that a Court or officer mentioned in sub-section (2)(b) had or had no jurisdiction with respect to any suit, application or proceeding, shall not be entertained by any appellate, revisional or executing Court, unless the objection was taken before the Court or officer of the first instance, at the earliest opportunity, and consequent failure of justice.
+
+## Provision 207
+
 207. First appeal. - (1) Any party aggrieved by a final order or decree passed in any suit, application or proceeding specified in column 2 of the Third Schedule, may prefer a first appeal to the court or officer specified against it in column 4, where such order or decree was passed by a Court or officer specified against it in column 3 thereof.
 (2) A first appeal shall also lie against an order of nature specified-
 (3) The period of limitation for filing a first appeal under this section shall be thirty days from the date of the order or decree appealed against.
+
+## Provision 208
+
 208. Second Appeal.- (1) Where in any suit, application or proceeding specified in column 2 of the Third Schedule, any final order or decree is passed in any first appeal filed under section 207, and any party to such appeal is aggrieved by it, such party may prefer a second appeal to the Court specified against it column 5.
 (2) The Appellate Court shall not entertain a second appeal unless it is satisfied that the case involves a substantial question of law.
 (3) The period of limitation for filing a second appeal under this section shall be ninety days from the date of the order or decree appealed against.
+
+## Provision 209
+
 209. Bar against certain appeals.- Notwithstanding anything contained in sections 207 and 208, no appeal shall lie against any order or decree-
 (b) granting or rejecting an application for condonation of delay under section 5 of Limitation Act, 1963;
 (c) rejecting an application for revision;
@@ -582,30 +1209,69 @@ Provided further that no such order shall be reversed or altered without previou
 (2) If an application under this section has been moved by any person either to the Board or to the Commissioner, no further application by the same person shall be entertained by the other of them.
 Explanation. - For the removal of doubt it is, hereby, declared that when an application under this section has been moved either to the Board or to the Commissioner, the application shall not be permitted to be withdrawn for the purpose of filing the application against the same order to the other of them.
 (3) No application under this section shall be entertained after the expiry of a period of sixty days from the date of the order sought to be revised or from the date of commencement of
+
+## Provision 211
+
 211. Board’s power of review. - (1) The Board may, of its own motion or on the application of any party interested, review any order passed by itself and pass such orders in reference thereto as it thinks fit.
 (a) discovery of any new and important matter or evidence;
 (b) some mistake or error apparent on the face of record;
 (4) An application under sub-section (1), for review of any order, may be moved within sixty days from the date of such order.
 212. Power to transfer cases- (1) Where it appears to the Board that it will be expedient for the ends of justice to do so, it may direct that any case be transferred from one revenue officer to another revenue officer of an equal or superior rank in same district or any other district.
 (2) The Commissioner, the Collector or the Sub-Divisional Officer may make over any case or class of cases arising under the provisions of this Code or any other enactment for the time being in force, for decision from his own file to any revenue officer sub-ordinate to him and competent to decide such case or class of cases, or may withdraw any case or class of cases from any such revenue officer and may deal with such case or class of cases himself or refer the same for disposal to any other revenue officer competent to decide such case or class of cases.
+
+## Provision 213
+
 213. State Government to be necessary party in certain cases.-Subject to the provisions of this Code or the rules made there under, the State Government shall be made a party to any suit instituted by or against the Gram Panchayat or local authority under this Code.
+
+## Provision 214
+
 214. Applicability of Code of Civil Procedure, 1908 and Limitation Act, 1963.- Unless otherwise expressly provided by or under this Code, the provisions of the Code of Civil Procedure, 1908 and the Limitation Act, 1963 shall apply to every suit, application or proceedings under this Code.
+
+## Provision 215
+
 215. Orders not to be invalid on account of irregularity in procedure. -No order passed by a revenue officer shall be reversed or altered in appeal or revision on account merely of any error, omission or irregularity in the summons, notice, proclamation, warrant or order or other proceedings before or during any inquiry or other proceedings under this Code, unless such error, omission or irregularity has in fact occasioned a failure of justice.
+
+## Provision 216
+
 216. Service of notice.- Any notice or other document required or authorized to be served under this Code may be served either:-
 (a) by delivering it to the person on whom it is to be served; or
 (b) by registered post addressed to that person at his usual or last known place of
 (c) in case of an incorporated company or body, by delivering it or sending it by registered post addressed to the secretary or other principal functionary of the company or body at its principal office; or service of summons.
+
+## Provision 217
+
 217. Revenue Courts to have no power to adjudicate upon the validity of enactment. -Notwithstanding anything contained in the provisions of this Code, the Board or any other Revenue Court shall have no jurisdiction in respect of a matter which involves a question as to the validity of the provisions of this Code or any other law for the time being in force or any rule or
 CHAPTER XIV
 MISCELLANEOUS
+
+## Provision 218
+
 218. Power to exempt from the provisions of the Code.-The State Government may, by notification, exempt any land owned by it or by the Central Government or by any local authority from the application of all or any of the provisions of this Code, and may likewise cancel or modify any such notification.
+
+## Provision 219
+
 219. Delegation.- The State Government may, by notification, delegate to the Board or any other officer or authority subordinate to it, any of the powers conferred on it by this Code, other than the power to make rules, to be exercised subject to such restrictions and conditions as may be specified in the notification.
+
+## Provision 220
+
 220. Power to enter upon land.-Subject to such conditions or restrictions that may be prescribed, any officer appointed under this Code may enter at any time upon any land with such public servants as he considers necessary, for carrying out any of his duties under this Code, or any other law for the time being in force.
+
+## Provision 221
+
 221. Right to inspect and obtain copies.-All documents, statements, records and registers prepared or maintained under this Code or the rules framed there under shall be open to inspection during such hours and subject to such conditions and on payment of such fees as may be prescribed, and any person shall on payment of the prescribed fee, be entitled to obtain the certified copy of the such document or any portion of any such document, statement, record or register.
+
+## Provision 222
+
 222. Computation of areas in certain districts.- For the purposes of computing the area fixed under any of the provisions of this Code, one and a half hectares of land shall count as one hectare in the following area:-
 (d) Tappa Upraudh and Tappa Chaurasi (Balai Pahar) of tahsil Sadar in district Mirzapur; and
 (e) Pargana Sakteshgarh and the villages mentioned in the Fourth Schedule in hilly pattis of parganas Ahraura and Bhagwat of tahsil Chunar and pargana Bhagwat of tahsil Madihan of Mirzapur district.
+
+## Provision 223
+
 223. Mode of recovery of fines etc. - Any fee, fine, cost, expense, penalty or compensation payable to or recoverable by the State Government, a Gram Panchayat or other local authority under this Code or any other law for the time being in force may, without prejudice to any other mode of recovery, be realised as if it were an arrear of land revenue.
+
+## Provision 224
+
 224. Power to call for statement.-(1) Where any revenue officer considers it necessary for the enforcement of the provisions of this Code, it may call upon any tenure holder or any person in possession of any land to furnish within such time as may be specified, a statement containing the nature and extent of his interest in the land held or possessed by him as well as by members of his family. disclose the name and address of any other person possessing any interest in such land including the nature and extent of such interest. Government shall be liable in any civil or criminal proceeding in respect of any act done or purporting to be done under this Code or any rules made there under, if the act was done in good faith and in the course of execution of the duties or the discharge of functions imposed by or under this Code.
 (2) No suit or other proceeding shall lie against the State Government for any damage caused or likely to be caused or any injury suffered or likely to be suffered by virtue of any provisions of this Code or by anything done or intended to be done in good faith in pursuance of the provisions of this Code or any rules made there under. 225-A Determination of questions in summary proceeding.-Notwithstanding anything contained in other provisions of this Code, all the questions arising for determination in any summary proceeding under this Code shall be decided upon affidavits, in the manner prescribed:
 Provided that if Revenue Court or Revenue Officer is satisfied that the cross examination of any witness, who has filed affidavit, is necessary, it or he may direct to produce the witness for such cross examination. 225-B Lodging of Caveat.- (1) Where an application is expected to be made in any suit, appeal, revision or other proceeding under this Code, any person claiming the right to oppose the application, may, either personally or through his counsel, after serving a copy of caveat through registered post on the person by whom the application is expected to be made, lodge a caveat in the court in respect thereof.
@@ -619,16 +1285,28 @@ PENALTIES
 (c) fails to comply with any order or direction made by the Tahsildar under section 25 or section
 (d) fails to comply with any order made under section 42 or section 48; shall be liable to a fine ten thousand rupees and in any other case shall not be less than five hundred rupees and not exceed five thousand rupees.
 (2) Every person referred to in sub-section (1) may be required by the Sub-Divisional Officer or the Tahsildar, as the case may be, to execute a personal bond for such sum not exceeding fifteen thousand rupees as the officer concerned may deem fit for abstaining from the repetition of such act or failure.
+
+## Provision 227
+
 227. Damages for destruction etc. of boundary marks.- (1) if any person wilfully destroys or injures or without lawful authority removes any boundary marks lawfully erected under Chapter IV or under any other law for the time being in force, he may be ordered by the Tahsildar to pay such amount not exceeding one thousand rupees for each mark so destroyed, injured or removed, as may in the opinion of the Tahsildar be necessary to defray the expense of restoring the same and of rewarding the informant, if any.
 (2) The recovery of damages under sub-section (1) shall not debar prosecution for any offence under the Indian Penal Code in respect of such destruction, injury or removal.
+
+## Provision 228
+
 228. Penalty for cutting or removing trees illegally.- (1) Every person who cuts, removes or otherwise appropriates any tree or any portion thereof which is the property of the State Government or any local authority or a Gram Panchayat,without any authority therefor shall be liable to pay the value thereof, which shall be recoverable from him in addition to any penalty to which he may be liable under the provisions of this Code for the occupation of the land or otherwise, and notwithstanding any criminal proceedings which may be instituted against him in respect of such cutting, removal or appropriation.
 (2) The Collector may, at any time, direct the confiscation of any tree or portion thereof referred
+
+## Provision 229
+
 229. Penalty for not furnishing required statement or information etc.- Every person who:-
 (a) fails to furnish any statement or information lawfully required under the provisions of this
 (c) obstructs the Collector or any other revenue officer or Gram Panchayat in taking possession of any land in accordance with the provisions of this Code; or
 (d) obstructs any officer or public servant in doing any of the acts specified in section 220; shall, on conviction, be liable to imprisonment which may extent to two years or
 CHAPTER XVI
 REPEAL AND SAVINGS
+
+## Provision 230
+
 230. Repeal. - (1) The enactments specified in the First Schedule are hereby repealed.
 (2) Notwithstanding anything contained in sub-section (1), the repeal of such enactments shall not affect-
 (b) the previous operation of any such enactment or anything duly done or suffered there under; or
@@ -636,438 +1314,9 @@ REPEAL AND SAVINGS
 (d) the validity, invalidity, effect or consequences of anything already done or suffered, or any right, title or obligation or liability already acquired, accrued or incurred (including, in particular, the vesting in the State of all estates and the cessation of all rights, title and interest of all the intermediaries therein), or any remedy or proceeding in respect thereof, or any release or discharge of or from any debt, penalty, obligation, liability, claim or demand, or any indemnity already granted or the proof of any past act or thing; or (e) any principle or rule of law or established jurisdiction, form or course of pleading, practice or procedure or existing usage, custom, privilege, restriction, exemption, office or appointment:
 Provided that anything done or any action taken (including any tules, records of rights and other records prepared or maintained, rights acquired or liabilities incurred) under any such enactment shall, insofar as they are not inconsistent with the provisions of this Code, be deemed to have been done or taken under the corresponding provisions of this Code, and shall continue to be in force accordingly, unless and until they are superseded by anything done or action taken under this Code. 231 Applicability of the Code to pending proceedings. - (1) Save as otherwise expressly provided in this Code, all cases pending before the State Government or any Revenue Court immediately before the commencement of this Code, whether in appeal, revision, review or otherwise, shall be decided in accordance with the provisions of the appropriate law, which would have been applicable to them had this Code not been passed.
 (2) All cases pending in any civil court immediately before the commencement of this Code which would under this Code be exclusively triable by a revenue court,shall be disposed of by such civil court according to the law in force prior to the date of such commencement.
+
+## Provision 232
+
 232. Power to remove difficulties.- (1) The State Government may, for the purposes of removing any difficulty, particularly in relation to the transition from the provisions of the enactments repealed by this Code to the provisions of this Code, by a notified order, direct that the provisions of this Code shall, during such period as may be specified in the order, have effect subject to such adaptations, whether by way of modification, addition or omission as it may deem necessary or expedient;
 Provided that no such order shall be made after two years from the date of commencement of this Code. the State Legislature, as soon as may be after it is made. the ground that no difficulty as is referred to in that sub-section existed or was required to be removed.
-233. Rules. - (1) The State Government may, by notification, make rules for carrying out the purposes of this Code.
-(2) Without prejudice to the generality of the foregoing power, such rules may also provide for-
-(ii) Regulating the distribution of business of the Board and making territorial division of its jurisdiction;
-(iv) The procedure for demarcation of boundaries, the specification, construction and maintenance of boundary marks, levy and recovery of cost thereof; (iv-A) The procedure for survey operation and record operation including demarcation of abadi by the use of available modern technology and digitalization process;
-(v) The procedure of preparation and maintenance of maps, documents, statements, records and registers under this Code, procedure for their inspection and supply of certified copies or extracts
-(vi) The procedure for submission of reports about succession and transfer, by the registering authority to the Tahsildar and for revision of village records, including proceedings for mutation and correction of village records;
-(vii) The procedure for preparation, supply and maintenance of Kisan Bahi and matters connected therewith, including fees to be charged therefor;
-(viii) The procedure regarding plantation of trees on the sides of public roads, paths or canals and determination of disputes regarding trees in abadi and unoccupied land;
-(ix) The protection, preservation and disposal of properties belonging to or vested in the State Government, Gram Panchayat or other local authority, including determination of compensation for damages misappropriation or wrongful occupation thereof;
-(x) The principles for assessment of land revenue, including its variation, remission, suspension and apportionment;
-(xi) The procedure for collection of land revenue and other public moneys, and the matters connected with the execution of various processes therefor, including the fixation of costs and collection charges;
-(xii) The procedure regarding fixation and commutation of rent, including circumstances in which
-(xiii) The procedure for appointment of legal practitioners in litigation relating to a Gram Panchayat or a Bhumi Prabandhak Samiti, and the terms and conditions of such appointment;
-(xiv) The procedure relating to conduct and prosecution of suits, appeals and other proceedings, including the procedure of conducting various inquiries under the provisions of this Code;
-(xv) The procedure for granting lease by the Collector, cancellation of such lease and eviction of unauthorized occupants from the land belonging to the State Government, Gram Panchayat and local authority;
-(xvi) The procedure regarding allotment of land entrusted to the Gram Panchayat, restoration of possession to the allottee and cancellation of such allotment;
-(xvii) The duties of any officer or authority having jurisdiction under this Code and the procedure to be followed by him; (xviii) Imposition of limits of time within which any act specified under this Code has to be performed;
-(xix) The fees to be paid in respect of suits, appeals, applications and other proceedings under this
-(xx) The regulation of fishing in rivers, lakes, ponds and tanks entrusted to a Gram Panchayat or other local authority;
-(xxi) The regulation of pasture lands, cremation or burial grounds, and catching,hunting and shooting of animals and birds in villages;
-(xxii) Any other matter for which rules are required to be or may be made under this Code. this Code, under any of the enactments repealed and in force on the date of such commencement, shall, except to the extent of inconsistency with the provisions thereof, continue to be in force, until they are rescinded, altered or substituted in accordance with the provisions of this Code.
-(4) It shall be lawful for the State Government, in making rules under this section, to prescribe that any person committing a breach of the same shall in addition to any other consequences that would ensue from such breach, be punishable with such fine not exceeding twenty five thousand rupees as the officer or authority specified for the purpose may deem fit to impose. 234 Regulations.- (1) Subject to the provisions of this Code and the rules made there under, the Board may, with the previous approval of the State Government, make regulations-
-(a) governing the procedure of the Revenue Courts and the revenue officers in respect of suits, applications and proceedings under this Code; and (b) containing directions for the preparation, maintenance and supervision of land records and matters connected therewith;
-(c) prescribing the duties of Tahsildars and Naib-Tahsildars, and regulating their postings, transfers and their appointment in temporary vacancies;
-(d) procedure for issuing licences to the petition writers;
-(e) such other matters as may be prescribed by rules. shall continue to remain in force, to the extent they are not inconsistent with the provisions of this Code, until amended, rescinded or repealed by any regulations made under this section.
-FIRST SCHEDULE LIST-A Serial No. Name of enactments repealed
-1. The United Provinces Revenue Officers Regulations, 1803
-2. The Bengal Indigo Contracts Regulation, 1823 (Bengal Regulation No.6 of 1823)
-3. The Bengal Indigo Contracts Regulation Act, 1830 (Bengal Regulation No.5 of 1830)
-4. The Bengal Land Revenue (Settlement and Deputy Collectors) Regulation, 1833 (Bengal Regulation No.9 of 1833)
-5. The Bengal Indigo Contracts Act, 1836 (Act No.10 of 1836)
-9. Dudhi Robertsganj (District Mirzapur) Agriculturist Debts Relief Act, 1951 (U.P. Act No.32 of 1951)
-11. The Pargana of Kaswar Raja Act, 1911
-12. The Pargana of Kaswar Raja Act, 1915
-13. The Gorakhpur Goraits Act, 1919
-16. The U.P. Hindu Women’s Right to Property (Extention to Agricultural Lands) Act, 1947
-17. The U.P. Village Abadi Act, 1947
-18. The U-P. Agricultural Tenants (Acquisition of Privileges) Act, 1949
-20. The Rampur Stay of Ejectment Suits and Proceedings Act, 1951
-21. The U.P. Commutation of Rent (Regulation of Proceedings) Act, 1952
-22. The U.P. Stay of Suits and Proceedings (Mirzapur) Act, 1952
-23. The Uttar Pradesh Land Reforms (Supplementary) Act, 1952
-24. The Rampur Thekedari and Pattedari Abolition Act, 1953
-28. The U.P. Recovery of Government Dues (Acquired Estates and Determined Leases) Act, 1960
-29. The U.P. Malguzari Tatha Lagan Par Apatik Adhibhar Adhiniyam, 1965
-30. The Uttar Pradesh Board of Revenue (Regulation of Procedure) Act, 1966
-31. The Uttar Pradesh Government Estates Thekedari Abolition (Re-enactment and Validation) Act, 970
-32. The Uttar Pradesh Land Tenures (Regulation of Transfer) (Re-enactment and Validation) Act, 1972 LIST-B Enactments having special reference to territories now comprised in the State of Uttarakhand Serial No. Name of enactments repealed
-1. Almora Honorary Assistant Collector’s Decrees and Orders Validating Act, 1938
-2. Jaunsar-Bawar Security of Tenure and Land Records Act, 1952
-3. Kumaun Agricultural Lands (Miscellaneous Provision) Act, 1854
-4. Jaunsar-BawarPargana (District Dehra Dun) Revenue Officials (Special Powers) Act, 1958
-5. Jaunsar-Bawar Zamindari Abolition and Land Reforms Act, 1956
-6. Kumkum and Uttarakhand Zamindari Abolition and Land Reforms Act, 1960
-7. Kumaun and Garhwal Water (Collection, Retention and Distribution) Act, 1975
-SECOND SCHEDULE
-1. Any question regarding the determination of boundaries or fixing of boundary marks.
-2. Any claim to question a decision determining abadi made by the Collector.
-3. Any claim to have any entry made in any revenue records or to have any such entry omitted, amended or substituted.
-4. Any question regarding the assessment, remission or suspension of land revenue or rent.
-5. Any claim connected with or arising out of the collection by the State Government or the enforcement by such Government of any process for the recovery of land revenue or any sum recoverable as an arrear of land revenue under this Code or any other law for the time being in force.
-6. Any claim against the vesting of any property in the State Government, Gram Panchayat or other local authority under this Code.
-7. Any question relating to the levy or imposition of the fine, cost, expense, charge, penalty or compensation under this Code.
-8. Any question regarding reinstatement of a bhumidhar or asami wrongfully ejected or dispossessed from any land.
-9. Any claim to compel the performance of any duty imposed by this Code on any revenue officer appointed under this Code.
-10. Any question, relating to division, creation, amalgamation, abolition or readjustment of revenue areas and Lekhpal’s circles under Chapter II.
-11. Any question relating to the allotment of land referred to in section 64 or section 125 or cancellation of such allotment.
-12. Any claim to question a direction issued by the Collector under section 71.
-13. Any claim to question the delivery of possession over any land and part thereof referred to in section 124, or the eviction of any person under section 134 or section 201.
-14. Any claim to question the validity of any order made by the State Government under Chapter XI.
-15. Any claim regarding possession over any land.
-16. Any claim to establish the rights of a co-tenure holder in respect of any land.
-THIRD SCHEDULE Section Description of suit, Court or Officer First Appeal second Appeal application or proceedings of original jurisdiction 2 3 24 Boundary and boundary Sub-Divisional Commissioner marks Officer 35 Mutation case Tahsildar Sub-Divisional NIL 54, 56 Disputes relating to trees Collector Commissioner 57 67 Eviction of illegal occupier Assistant Collector Collector from Gram Panchayat land 82(2) Suit for ejectment by a Sub-Divisional Commissioner Board (C) bhumidhar against the person Officer in possession of any land on the basis of a contract or 85(1) Suit for ejectment by Gram Do Do Panchayat against a bhumidhar with non-transferable right 85(2) Suit for ejectment by a land Do holder against an asami 96(2) Suit for partition by a Do disabled cosharer 116 Suit for division of a holding Do 131(1) Suit for ejectment of an Do rent against an asami Officer compensation etc. Officer 134 Suit for ejectment against a Sub-Divisional Commissioner Board person occupying land Officer without title or for damages or for both compensation or injunction 139(1) Application for fixation of Tahsildar Sub-Divisional NIL rent Officer 141(1) Application for commutation Sub-Divisional Collector Nil of rent Officer 144 Suit for declaration by Do Commissioner Board 145 Suit for declaration by Do Do Do for ejectment or for damages transferred by general or special order of the Collector.
-FOURTH SCHEDULE (See Section 222 ) LIST “A” (List of villages of Pargana Ahraura)
-1. Amdih 11. Kutlupur
-2. Baghor 12. Lohra
-3. Baghri 13. Maddhupur
-4. Bagtara 14. Majhui
-5. Bat 15. Mubarakpur
-6. Bhawanipur 16. Magnar Haraiya
-7. Dhotwa 17. Pavahi
-8. Ghurahi 18. Sukrut
-9. Khamalhria 19. Takia
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 89]]
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-
-## Provision 10
-
-10. Khan Arzampur LIST “B” (List of villages of Pargana Bhagwat) . Jargal Mahal, 11. Rampur Barho, YN YW HD HD DN O o. Hinauta, 18. Garhwa. TAR WET Weed fs, ( aiff <zitert: 05-03-2 fasa—aeit TARI-V TRAE aera a, fete sik oReT feSr AaPL ST fea ar ay eat 4 fare Uf TETy arearg—at seared Ufteg sik wore siftrart word URI uRate afeeerk ar or or faa ae at aft uR@e faefrz aa SIGRA SIRR y A HelSI gSUe Hyela en oo frente six aoe wo ferentrart ceticear deere afta areas Teeter word Fea sik creraret veol lWyT a a, HATTA A sae Tat wafer HT aeelt word aitaort eRraa efleca t SAAR Urn atk ven fers Grr or Raksike Urrat a Ur fers Gr syRat si ASAT Ge oT acs Sr fares at ave anfe fers srt @a fares or Pa, asa a Adee Ge BY ate Ge at arid ST Ware rare APsTe aaI ET A
-SRHT SGA GT areal ERI Gara ae & fot sila at wita fey om o faafota + eaTI-TT UM @ atrearr astqlRer y oat Ht wei fra SR GER DT SIRETT after afro
-SEMI G AWA F AAT S I H aAal A R oald Ge Hr pets
-SRT H ASH A ATATRTT
-SRT HT UIA SH AWS TAT RAT afara areal ar faactt Toh sik AT ar BER werd sierra & ofa ares qe ee 4 flafeia sal Gea wracat a Gare A START foram get SATA-B: aM sftrearr Gaartter ations ote dere fever at oifeeerat attics aftiarl sik wean aftrorg attra after a edert fra & ahr afters aferant ot ee afti cra fra & ahr sifters or gate wae far & @RM aft ers ar gate Sa fret @ Prater H ara 4 aftcks aflant HY efaa AM six ators & gate Ht wiser after afro pt afta wo Ar Ta sor aicka dare BeAr aa sik sear weufeorr eaafltc r wat HA snfe 4 wes Ht eH gaux iafter FARTS Gard a arg wire weet arr aff she ara watral ar weet UF vara afk ore wre wireot at yf anf ar Stor aTAT a yran aA err sefar, ware sik Praaer Ca a PS araet weit & fer sndied fear ut wat é amare wet & aaa aded a ort UA Gara GY arufer at ate, Gear GHTarT sie vera sVIPT al ead aT aera oreo YS weil a sap flea wahal GS Mey gearaed ma Fe wAfaa ara Faeyr aeara—t Gren afer af oe yey afta wra set ett orarit are Hon p fare whet apt afer se dea G cust G veotes 4 yh ar ouatt aed & ahora s imi aftort det wee pr or sartt & fea ar Bare BT UA SRT aPert & eat Ht Seaeitact ada aaRet & fs afeaat ert yA ar acy 4 fea GAT simi aftert aret afer er yh al sera WaAT fort ya ent Poi Teer Teel fea ver fea RET, Seat WS Te Ta A VSN Ten Hy faare fafa fafa fafa fara a uo farted dea G voces 4 yar srt sia ar UR se dar & vectra 4 sal emer fey TY sea aT UROTA TTT T at TRE & arc faersa 4 fed wea aes afl SA Hr vaio al TRG S PA Ea Hae Hr Varese Vasa ERI Pe—U&d feaa rpr Gtaya aR aR den ada yer S Pret aed faersa wer wet Hey fearsrt waatte eRea r
-PER ERT SAT UM Gara ol Heol SAT UW Tara SRI YA Hr Teer oy vara ot St ag ata 4 aA peer asia gre wader a yarn aA err yA sor A atlaar ma aaquel aPert at dewe a fear art oat & fae saul anfe H fag ae arex, afasnfge &t fety a re fat sp & WF p seat aftcal aH euch fata oy Gara oY yh S aftarl or dawetl THA Sy aa Ht fSHl SA Tet Aa ERI sagan H fay we oF vara snfe @ spar S sara os al aTyeht GI ae GMERT BaIH ae UMA Gast SR BNIa e SeHIa VI A SIRT BRON Teeae PRON TeeaR GI YA INT GA Gl Sh BRON vecHta drawe ht BO FO saa PET 22, 1972 GB SIATNT ett wus h goed Ht aft aye wry ey
-FATA-TIRS WeST P aheT PER ER ga WA We ewe G PAM G1 afacq YP ERT Ca YR yer FH oRada ara ae F y-VoRT Hl we afte footer et oy wero A ATHY OT A afar amet 4 ost AURA Get HT WoT VG HT alsa a waihtra ae & oo Wors Far WA at afte ura BNIOl W HE
-YR WTA WAR EFT ye Wad BIG sie stert—stert wears Bh yweR ot eas Se A Yas far aT HU h US G fay yas afta Warferst OT THA HT MEA SPT sore al age eq where Frosnik tFe waa Grater HT Hat she fas afi & da ure sie cime ot qait Gia HY Gat aa wr fast ary WAR Vue Hl Hat ike fast Retara Freate r aewt wi ssen arta sie Uae WaT at aTyeht wee wafer a e wa Wate Hl Hat Heer wm fee safer faHYm SqaaTso n Ha ERT UR sw aT fat VT six faa yer ar farrart smikiad afar at arert seereht Te & Ys ya ora pram fatoaRenre avet é
-SAHT APL ST
-FATI-RE Word “Was at afrarsitea wriss a fede atte ofara efel & flee a after Ha ot safe greg a yafdetoa at efect Het @t saRa get at elec Te aR Hass Ase A sags vere Sri Rafter vivar efecr, 1908 six ofR sa, 1963 GT APL SAT ert orear—dtes wentut asa GS seat P we ot aH ale af oe weer aes aT elect afar feet A eat at ero wart snfe Ht ageft at Sa fran ATTY al erfaet wera BY TAY Hae) ST PAT era wretaret F yest ar Preteer
-TAT -T S waftcrat afianem & afeyt at a Grr fret & are anfe w fee qarartt afitara wo gal al ares sie sem & fer eRe sated fear a yer snfe 4 wega Get ue aha
-SAR ANTS freika smtrar e ARS 231 faaeeis arate oe alsa ar ary SM 232 ofesge iegA aOT lBle a
-
-## Provision 233
-
-233. a ga OY feet H TT xta orga e aaah ge agg UA Wes Wored ear, 2006 ( SON SHEPTT BRT 8 WI 2012) fede: 12 fearaey 2012 oY Yer wor 7 y eaa @ wearer fake oT TIeT UI AIR Bed AIR SNTTT wIRd wR Bb wads I + Perea sefrsy FIRM GAT &— saNI-Va TRA Pera ar, Rane sik WRA-(1) ge af@fraq wear yea word BP, 2006 HET GTET|
-(3) ae WS ‘ fete af yaar ett Ge woo wor, affeae ext fad a ak fat ast H fay a se tea & fas coral & fey fatter fede frac fea or wad s | en a AY SA sa dea o cose, seas ono oie a at visor, Geel var wee 4 ary et ok sear ae sik aT US Sat 4 any att form we yes age G wa Ge 19 sie 25 uw fafafese alg afefiaa sa dear ert sad Peas & dlp ydadt festa at ory et | fear ar ag eal F fae (4) wet se afar S weet SA S yeaa va ves S wey ag Q) wet soe (1) & seis alg afer oe al ory, get sat soem 4 fafafere ata 4 vad fod afta, Faq a fara @ ous Ul Se yor ory fey Te vost S seta a, Pea Be Vasoret | Wet Te gal, Heit onfe G fey far on ver at a fore vaquzad WS warm & fey afaa
-(2) "QR" @ serta aera, Toe, ACI Tem, tell at adh, Ayal ule sik Hawe Tes
-(3) “ast afte’ or acd ve afta 8 8 formal often or qe ela aft aA we aiRe sa 8 Ta &; Tift feet a weer af Se; 6) "URee” a aed ort 7 & sels aa a afea wast UM aet word URye Ge;
-(7) "OS Sen” or ares fat at water & fee alec fart ofr, cans, Gros a dT ae ak wah seria arg fafafeve farms ats; sien 88 ak cae aerta Aeafetaa A ehh— ROR ERT SRT ERI, Ear WAH soft ar aiecHerlasex;
-(9) “afaa we Fe’ or aed oer 69 & aes aes daa ae Pe Se ‘(0) fet qea rer & wera 4 oor’ of cer wnat wa ger a Eh ak weet vet a sear ut a as ves ust a uf (oie wo 4 yon uct oa ufa a os uvex of a uct fie), frac gat sik os tose sep Ga S fi sass yal ae sae grat Bel wSiaw— os ws a aed we afad Ss Tt Gee sea Sie S fre feiT aw atl
-(11) "aa er creed fat ula 4 af @ ft faifee ar 4 8 Re sea yHR gat at at (SrA ota a Gor G det afar sel 8) fe o fal aA at a seep fadl aghra art at fod aa vam & fea ooart 4 ary GA SG Ved ef a wt ws S fae eh ae Vat siz ws G2:
-(13) fort ole Bearer A ER’ or areas VS feet Gos Ss fore ola & yea A aia ws OU aftafe stil et sik ol cee fag wugad et sik va AIG OG Yea sl fra eg VS wT TH Bt a ot afe ota we Penfed 4 fa oy wa aH G fey a a waa ws S weofed fea ore et a wored @ wed wap fay yaa wt 8 amye saa oral at ak yadt
-(wm) aff yar & fea ca S soso, amaft a faa oS fee mens, wail, weitteset eor Prrater esie o,ra a re; (@) ao ue-Porm eg aa 8 a va Sw GS Gers a ary afa S WA at vat eg ArTare;
-(im) gator ae, WA al aA are gar, deedl Hea, Gade sera Visa TAM; (aR) saat a TR aa Hl Visa seIA Ud H SWS “lt w Beem a Ae SIINT Bl sears H fay stazaeH Haat ar PAT; sik (Gta) dated Wat 4 S fet God a adie or yaar a sad vRada a sear
-(14) "aR or qer, sara ora six one oie ORT so, 81 oie oer 136 Ray, WH a Vs
-(15) “fA aren” or ass, Wa afer Ss HR aM ea Bl a ea elt ae ag we a faded ORV se Gap WH Ga, sy, SW sy, Heer aw Heldey, FI word afar, after, devia, cede (fae) sik sag device Se;
-(17) “word arort’ pr aes sydd, SUL sya, Hergex, se Helgex, FA Word aifela S Weg ace afer, device, cede), as cede sik word Pea S28,
-(is) “oo firenraarr tac’c, cede & want afters Golder GE
-(19) "ara tort’ or areas, RH Sata wore Ss foras vec aT A gant aff wea wr Ula & TR a weer Hr Gc sea Bt aH ze;
-(20) “Tea” or aes, fart Wa wits aa 8 8 TT ae wT a a ae carfeset eS hwon g after Sma GS wo F atfettad a sik was seria Var Sa HS FS I OR STS fasts affqaat ERI Ta H wT A ala KR;
-(21) “tia Rredt or areas, CS afar Ss feral faa ar yw watt aft a saa argefra Wiel @ fas wart A are UA ae Wed siori—suacnt ak area BAM a asi oT va ae ary afet ate at arava: fee ad 4 or ORs Goo oma oRoR @ feet wee @ uRse S Regent gee sot offer or ais ae #:
-(22) eee SR ue "Te PR", "ora war’ sie “OTA daraa” & sel set ett ot var yes Gare wer shar, 1947 F wad fre fee wae
-(23) ‘afs ay ar areas CS aS Vs TT Helrsx aT A Gory GS yor few SG omeH BaN GAG dred fest oe Bare Bla S| SH Heel av at Her ore z;
-(24) “Hea ar ae, wa waar ware fot aR S s, vad sens a wae fea am Ss &
-(25) ‘Ueer & seis, Ta Gea wast wel a afro sare G et, Real veor, sede yeot a veer oh a Real vor G ages is sik vecar’ at A aren dager ef a ore,
-(26) fea! or cal ef erm, ot Seat fafaer vier fear, 1908 Gilets wear 5, G4 1908) HY ant 2 4 gaa fay wrayer z;
-(27) VOT PRG’ HT ATA VAR Wee Hl WS UHR Sz,
-(28) ‘Ga Rar’ wr set ern, ol aera wos afefan, 1897 Gifafass We 10, G4 1397) @ aR 3 4 gam fay wager &;
-(29) ‘Paguer wean a aes Geran wo 4 feria otha difte wr S afer Ga pH ge art of sa |e aeft erort Wea S81 weet arr Wea oT Mord Sal F feo sa aida S watt & fee, wee at wore Sat F frist fear oren ot dset 4 fara et feret at ar atte feet et wart aie uete fern A at a afte dette st wart sit ude devia A we ao ate wert et wet sit wel wea A at a vee afte aia Bt Wet ORI6 VWSal GsT WA- (1) wos ear, after ei freafekad at fataee wasd 8 -
-(th) oF fee a fers freee as FoSet SAaT aT; (Ql) OA Texte ot re freee are fete saa a:
-(fm) BH tial ar fee fretex ats dexter sac BT
-(2) Wet Wor se t ert suet (1) F fase fet werd aa at dene ot warfen, gaaritere, frat aed ur feet sry Va G ge are ot At et, vRattia ae cat & a fee WS Woes aa Gt Wa ae tad s ak fol CS word aa OI AHR ay Tad! s ake vaH aH 4 Rada ae wad! & sik ufe wet fo aa a yt aHHT He fea oy, al det vat aa @ fet far a fered a ara cena 4 wep ater aa SG fey wy Peet a, aa aa fh ated wr S sewer oushad a far ore, ya AHR fey Ty aa Sr Pee SAM GTET: uy fet word aa ot Vrms ar uaa ae & fod werd Ww se uIR & ori saat af word Pea saat 4 waked ae sik veln word Pian o Heres at vt cas Bom & ee fafee ae | ET sad si tig, as dH fe wail sages 4 wad alg Rada a oy fear omy, Se ANT @ ote fatafece word aa Tast FT| seaa—adt Usa site wore array wWered GRag (1) wae ves S Ra ve wore ove ebm fered wH seaat oie CS ora Wes Ug sa dea GR eA G ys fod she ors oe wel uRoe at sa an w seis aa ORY SAS GUT |
-(2) (Peftia)
-(2) atY aée () Rye S wee weer S wy A gta F fea oa at etn we ae fe oA aA S Te S se set or ve aT A fen at; (@) wRve & =e wees & wa A gies & fer ora sel etn We ae fe Ger Heraex @ ve S ae Mh or ua oer a fear at! wees & wT Fy vata we wad é sik fart WS Taw a dace we wef srdfed far TET | (@) arel, aie a gate & Pear O aaad wit ail 4; sik A uRve ol vent a oe we afeeita wet a fet afta a ya, ae ao fides ole oder or Tet ae & fey wat ae wad o| ors or fear @ey at Bifea— (1) to fast o srest S nfm wed ev fore woe HOR
-(2) CS faa & sepa word uRve & fort wees err fed wa wet ares a fewy genera, Uke @ fafierae() cet ota ot oe or gate S die oe uRwe S fares a ah fort areal GY ya at a ved afle weet S sl He arr a orl sl asl AAel aT fara US wees Gwe a WS wee G sgn, ae Hye sl, S fear aT aes fst Sl Tet Seat YAae seset rr asa st UM arefl vw gear tie Ee at arnt sik amet a fafizay Cit We a Ted Get ae Tee al wa a we wee S geAa, ae alg ef, S fear oer |
-(3) Vea wT S ants fort wees err a a wees ae fod wes We amr a yale wT SG aad sik Se siyaT- (1) wes wer ys aS A ww orga BH gta Sh oh a wea m Her, se aear a acess yacd foe are fafa err a seep sefa feel srgat at vent aera ar parr ak site adel a fdet ae sk at asa 4 wit word aftoe awirre Rar aWarTt BM T | 2) WSs War we BW see ate weal Awe MT vee ate ay aga a afar oe aad FI 3) ye sy arged VS AMS at amet OT sral 4 orga al Ut wfacal ar wart sie Gap
-(4) SI We aeeAE ar su ea S weg a ves ory fA sa an @ okie elect a wart a fardt oda & F ides GH WAI SOR SIRT WW SH WHR APL ehh A) as FoSeTyaT eT|
-(6) wea wor fgta oe wa a vee vag feet wa, feet at aoe ange a, ay aga (afi) & wa a vaihta ae wat & afk feet Wa aoe aga (aie) at daa wae art srdfed fea ae) ter ane aga (Rafe) te aA a amet a Afrat F aga a teh afecat ar arr sie Haeat ar det ae ser wor Uae freee, a WT RRO @ fet fea ao apna 4, avsenrgad are, Pera fear a! ORT 12 wager se BX Helge (1) wey wor wae fra A w odes H fgita oe ot CNS WRI VIA ST WAR er sik de ge wea a acwsy yao feet are fat ent a Oat |
-(2) wee Bear feet rer A ve ar see sills sy Holger H Pragfeat ae wart FI
-(3) SUR HelgFeY, WHI UHR FB Helaex G Mex sie Pasa H aes ved Ev Hetgexr HT waht afer ar yart atk att acet ar Prdea eT |
-(4) SER WI APL se Gea S uTE sik veo ore fA sa aI S oki ales a wart a feet ada & fdet GS waa oe aelgex W Se WHR a eft at ce fret a MelgeBXT |
-(6) Use eRe afer aed wa a sen vad feet waa, fol a ce Holger HT saw wore (ari) & wo 4H, vata ae wat Ss six fost Ua aoe aelgex (aH) HI Hai ite pre srdf ea fea ween) tear sox wegee (afte) V e amet ar aaa aT Afra 4 war & fot es GH ema 4 Helgex ere, frefra far ora | ari 13 3a ferential sik sax aq ferenftent- 4) we wor yee f ia ao afta a
-(2) Tier eRaR fart fret GS ve ul wes alle deviet al wera qoisex vers Sef @ wae F
-(3) STINT (1) a Saat (2) F fess s tor Herger H Fras A ved ey ga wea a awa vad fea are fat & Et a sels cael yecd wet afdaat ar yarn sik oa we afeRitwait aia ar det Hey |
-(4) usa wear feet fire o fae Pagzo were weer wer seh ot fie o we oT alte devia & fey sox oy forenrant valiea ae wadl S|
-(6) sa Gea H wuss G oes ved Ey aay Uy ferenont CS aa a aM G VS aT A fet oo fererreart a wit afecat ar yar ak CS ade a oem SET, GT WT Wa, a Use Goer & fed ew Ha eM w, Helgexr Peg 2 Sl WH a WH atte cee H fey vt frente es) GS wi 4 vata oe wed & ant, frefrat far ore| sft was, deticar sik deti cer =a Myr He Gad S| deticar fyat ay waedl 8, ol se dea a aes vad foe sre fat GS err a sei wera frie sik chau (1) odece yo dette A oA afidet J wafta wher, sRat sik alert G fay she US ora ade & fay fers wor wear wars a fae area ERT way—waa wy fafafess ae, va a afta word Plea fryat ae aha S| ws oy adeat & fey cra fe woe ware Bars oa fas sree ert wesw Ww fafa Gal OT Wp wer wor a, werktete, Aged ae S fay een oder & fee feet ve al CS afta at ot fae G age sreen wey sl, ge seara 4 sushera a a aflH vel w Page Ge a Up after H afrarl at fet ora affert a aftarkar at aft a fet wet a adat aafa sys wre Maret & fee a sree ot waka was yee Gear faferyet erm| A, OM—Ga UT Bey Ua Wafer Hl agel— (1) weacx WS ae 4 new fet ot affect fay urht Free ot a fare arri—uaa water Ge Ua ae H Tew ot a tS afta at tS fete ok WS wo ow her fe area 4 faafte fea oy ares ant a a suGXe Gat FI 2) ufe valad aftery a ar afet PeGe orye ure ael Heat & cl HelgWSe yxep fea & fed, wa ae fe free or ea vel ax fear ora & a A care wa a aka akrita pen, dant, wit mRot ae gar vere sore wT | ail set ert: Ud, Grae wr Bfeqyadt sree fear ore | SRAM UT TA, STATA St ra Uont wafer a agell, S faatsia sel PT | as afta a as oder ceria et ot feet acay after a utente at Wi yates Ur sik Uh fers Sr @r Petsike Wariea - (1) ws 4 wee ort a atk ft oH A we WE TET erat a dar MT fret ani frac aie VrafHa a UF
-(2) Vor fre se seara A art fey ve worst G oes ved ay CS fare S aga et sik seer Patt sik oyrert Ut Ve S fear orem, oe fafa Hr ore | Urn fre ao agent sik wa |e a ake (1) wee uder am via Ao weal Sat ue fag Fata Sar fers Gr sqRet sik Seal aA sod Gd wae H fey Bears SPT | fafa fafa vir fret or, oor Ge uy aqrert aie aeara & fore verearet ert Urn fers at ae anfe fear oR) ae cera S cas 4 fade fafa fae der fers al ave far ony, Scrat oy a VS af veaE TTY a Balla Hae saale Ra te az Tesora Hl cepa ot GH fea sey sr ET | Ga fre a Pra, and a aew ee a star oe a wae (1)ow foenkaer 2a r@ stei s aaa detierarHt degha wea axa a seen aA dara 4 fet TH @ ser 4 sik fart ura S saat ola & dase 4 afer Ve feet ar eh Va S ohh faféa ot ony, Frater a Gs: WOT ot a Saal AeA a we Ufoeenftt He wt sen He Waa BI
-(2) Wet WA tare a as der some (1) oY omerpere Yer fers or Par, Gaxeros, Taos, ART aT WRT ae Wad 8 se UA WM Garaa uddSe wraa ws aaa aR Wad& | Grr Gere feare— (1) oo Rrenrart waren S a fat fase afea ae sa Aa andes Wer wld dHaret afta, 1953 H Gost G sae waa r Yate He fear wael dret vA ana F| we fe fs vet at Hon 8 a ule ye fewrar var et fe faferact seat at wale dau arp pet wre fear wars, al oe ferenreart— aie aM 8 ak Ue afta af Han oT; BOT|
-(4) ot forenrart o sree G ara ae aie we area & fesin 4 30 fea G Alay smgad @ waa aia Wed Ge Wha e) srgora sare e ‘fart 210 S sae @ sea afcs eh | AMiRIOR sik sq Yara ws at & dss 4 (aduitw ase, va oT adult WA a fi) SRA ay ude a ah ata aot ah uy a We ot doy a oes YA we ves Ua, ory, faa ver @ Peg 4 ok Ge Use val Ht Olden a way wa wad By Act ST faizaa ax Wao 81 ae WS seh a ser & fed fee ¢ wa 8 sik vat val & few Wi ya H TIT wR A aa wHa & Ve srezaw et sik usa afea S fafea wo a Ww save a ser at APTA Bl Tel HY Goa s| SRE GT SMT GWE ae ceva ot ss oot ae fh fet ode S aia a fox udu Wen, wT a aduhtae yA G sae soar A ware vedi & a Wh use a vel art a wet H Ve al sem a fre ¢ Wa s sik ve valor & fore VS gor HT GIST ae Waa SU OT Wea & Wt srezaH s, dk wag afta 4 va t aate a ecm ao wd feed “fa 4 WeGX tWha FI wy forontrant at gale wei wfda— oo frente a 25 a ae 26 S ania getieer eri fafizaa fog ay fart ae S afters a wa fafeaa aw don a sifra F Wy FTN S seit ay wea sa, GMA Herd wi ae anes & fede SV dre fea a aa Bt wa & Tea Tet Aet fea GET ae ER Yara site @ fat ser or enfta fog ae a faatia + fea WME su seas & aes fear var ag area foe afta at Gara G WS sor a wierd SeaR-Urey UM & aifticHrr SeqaRety Trt at ae (1) weer fafea wos A vw vforex dae |e oie Geer sR |e foe see fret 3 wet ot at et er ik wed Pefeted fear ore —
-(a) CS as fora ofiRac adh ert ef; sik
-(1) 8S sry faa ct fated fry ora | AMfaa SR GRR OT ARAM (1) wetaex vem WH om S fare fafea MS B aA alk weer Gest F ey we wads at aftfeksa wee sik feel weftal sik alg al ut WI Sas OR os oe AY Stee erent | aor afters (1) wdaex fafea wos 4 alk fafea Oa S yee oA S fae ator aftea
-(a) % aotaat S vas feet afea fat ar wer a fee sik Ges use area a ad ale algBt; (Ss) tS org faa at fata fea are
-(2) wsardant & six fafec Aft 8 Peta fad oF | aftcral a dle eee) weeex S Pras S oni ved ee, wo freer, cevieer a ar 4 ae ulad ef ony fh ge vect dae fey my afters 4 ar we efi; aeg ae fe sen 4 Seer or anes Heraer area UR fear GAT |
-(2) Sut (1) & seis vets a dlp ae h fay aly aden, Wel Ga UH AA oa Ww arnRa at ok cad se or ufea we aerka &, Wa oe ara set eh VERIRGR BS AA A AAAI) safer em fat eh we Gon wa we cer wan afwse sram &, free aA Rea & woes Pee af CH valor & ddr 4 zor faed wa 4 Ra te vega Pe | aifaraaea; @) ag afta forear a worse Pee err steed 4 fear var at a a wae (2) o aes SIWIT TGY We a BI S fs sea ere fet aA ww Hat we aA Ton wai afer WY aay al Rid va deta & cevitcrar af fafet Ara @ or foras a Rera S| 2) Woe WOR Se seas |B seria ara steka F sea G ata we fait ae w fee Yon ol HAH frat Ge wal 8) UA foe vlefe GS ares 4 cy yom a yt ve ala amt fear aren fered var 8 ufaft at ari 8 SORT @ AMS FT APRA (1) ae 33 aT amet 34 & aris feet Rod a aes HY oat RT 35 Te SM We dedicae vp UqerIon UY He sie Ut ost HT GA saga welle Bt, sik freer ST;
-(a) ‘fara’
-(1) afe armen feafed 8 cl ae flare or Puen: wen civ alae alter ad) at TeqaR, Be srazah sl, Palla Het or ee S|
-(2) start (1) & seis cedicer G area 4 afia ay afed, CS ree H fesio @ che few @ Hay wa fereaw nsitlet aHY nWeyar 81 SRT GT UT SI AMG WAT HEN (1) a 34 8 fae oa S Se ge Ah, weiA SRT 36 w feet so a ae a dam, wager aed a fata eet & fey a fires wes 4 stare afc (aah) war & fey Toute alg cede vorgiaer stitray, 1908 & selfs eforestagr aI Ta & a wore sor, ca deere at, feraat sfarRa a ae aA Rea & WS wos 4 ae WH aaa VT A, GRA falea a ory, Gea ASAT | GN 33 H seis veritior afer ae H fag vy ares six ar 35 G seis afore afticrs (adh) 4 alg wales sk ant 38 & sels ag BIR ad TH atte set far oer us ce fh oe ah, freVer esre e Sala 8, H Gas A ses ca weg SH aR TAT 7aad w e wag del or faa saute a sare ere fart ah a oon wa om fat GRIT 37 wafad & andes we feet tard =aes 4 ts Te a ory Gael as daw set enti we aH fe Ser saree ant 33 a at 34 H sea Rae a aH Bll ART 38 Ted aie aa aT PaR-(1) Few, GNI a ara ates Cad) 4 feat wert six ate G
-(2) sant (1) @ seis welwet seh oww aa se e seat ue 4 ore fer werd a a wy, device Ut ota ae Gt GA staan ucla Bt sik sae A Gees Gael ae aT aot Rad GS wea weer Hl aeat aa dae wee aae t wt aodt Raid GS wear ws forenatt frareas rate |
-(3) pegex at su forarer, ot A Refa et ere sos wae aac u cedicer @ wa aie fet arafer vd vega fod 7a ees w flare ae G yard AAet ar Frere fear Gre |
-(4) sat (3) & aes Helvex ar oe fereneri, ot at Rerfe a & fat ores arr afd aly ale, aged pt US sree & festa S cre fea H sae act He Goal s sie smygat a frofa art 210 6 waa @ seas sits er seta wrRot fear oT Waa F | wer at fort affates gfe a aio ar tht Sfe S aie We are, of fafec a ore, eA | ae WMV saa & oes fet vet a ay or WIR oe GT wld a ye seh adh wT ure fe saa sm GH yea S wale feet faare & feta a afer abated 3 | Were strana & wags ses ae oe OS faafeia wel |e- sa ss F oxi seis oo firenrert ex, a aR 38 a STMT (4) } s els srygat et ua ale ares fet ated at ot 144 G oefa ae m aeaa 4 WA Ww a o star wenift a ae& faa fsia set ET | wattear & arr F Vo su dear S cos S espter dar fod wa after afters
-(ad) 4 eet cafes ea soa at oer os am fe sad fawe alec a et ora
-(2) fear vet fore 4 fox) Garde amr ga wet ula G Sse A wAfha vase) ehh a afte sfttekad we—arenrt a dl oe ol sah fee sndet we |
-(4) are foam gel @ fore Ver Aes WA Aa S B TA SM oT va rearal erm, Ge fafea ar wre| RU Wat oe 8 fh ge fhe sel 4 aftteaa ule a ae Ss a as se vor fed Ta we
-(7) ater VS dH a sre faaita Gen wr ye afta axed Ey vH we-ua wea ae fh ved four gel 4 warfase ola aot vfayfa we alg area ae (ST Wi: ST sig: aacd 8) Ael wre fea és ak 4 Bl oe Gta a was foe ser at fart cafe at fart sre Ma ae at A a S, aaa fear 8 |
-(3) a wear a fet te serosa 4 a ta oem ort & Wt ae & oe oe wae oman a faGe s e ses FU Va Ga a H fava A waar fazare adi, a ae fol gor & arr 8, wil aa & fey al dis as ae et wad @, cfsa far orem sik gam ar at arf ert
-(9) Ger da a ore fate Gen ao G aa Epa of farm gel we gsc Hetty| RT 42 QE UT aed Wed Se oT Oda wlo afte, fred afer, Ra a se os se sea & ade va we fet afters a vferex A ufos fear ora aera et a cael wife ax ct ue 8, CS afterw a eirex G does a gate ae 4 at ey feet aos silat @ ater uw, se Pear ap fey, wel dao a yar aw fey saga et SAS EET TT ada, GT Seal UT TER, wat a wet A sy Va waa | Mae ol fatifare far ore, eA a weg oe & fed geg erm SEIS: art aftearr aGlely RI 43 aficra sik dey fear at apa (1) et wer eer ot wa el fe feet fire a ay wre aa 4 afteral o gaterr a gt acer a aii snazam & a se area a a ke var pet se agar ver ferent a ata, serena, afters fer ar aderr fer ar ari & sei GAs GIST | Q) wseT wa, THe F ake en, sires ¢ Wad S fe sree a WA saat al weary fear a afters fer ar att faa Sa S at orert
-(3) Woe Gea saga s eer ER GIIRT (1) Bt SII (2) H sata GAY Hr TAY sifergEr al Saar a Yee ae wal 8 a wa fa al ware wiHe lGadi 3s RT 44 afticra ation sik Wer aftcrae aferi—(1) a aor ve afte after Pye ox wadl & of afters far ar adaor fear ar at ar WAR) erm ak wat wersm aftcta arent 4 Fyat ae dad 8, fort ae ofa ast |
-(2) Beran siPteka ator, os th IRI 43, Hl SIIRT (1) UM Bam (2) G sells afer yaa , sa dea en ve yea safest ar yam ae ak WS oe adal a oem oem afters afferer are tar e | afticra a weer frat @ kr sites stent a afed— cei ag fier a oa SIRT 45 wre aa aera a ade fea @ aris el, get at 23 G 26 ERT vet weal a yar afters aftarre ferar o}er | aficra fra & eR aficta or Gta os ad fer a wire aa afta frat} Wart fear & CRA aficra or GRE oa ats fren 7 ore wie aa ade fen qr zerkefe aa det Gren) stk after aftere (ach) a svat aera ora arardl or afters, 6 gta a aria) HoT | rn fret & Patt & war 4 afticte sient a wfdd— os ag wre aa eck fa @ sets et at afters aftert ett ar terre six wei at Mee ed ey ye wqaryn unt wen fe ¢ wat atk ast at hret ar Uefa oe & fag wae fos & ioe OH MT fret or Prat ot sha ae srazae wad ok afar eh ow, ge WS Ue Reet ao ato aa WH & sy Heer Usa WA tarsal a yet S sas Par S ara al age He AMfes sik afters S Ger Sr fsa (1) arr 46 aie a & ois aR ok afters tia b spe weer, aaa F EIR, Gada vem sie ae site afters (adh)S or Weert sie Ga HT | afr at afer okt aereen fered ae sftare oftera sik US ory aftersS G at fated fear ory, Bata sew fey aM, fered A GS wares 4 vag ala sik ase sie GET
-(1) 4 otakaa frat & @km oad ueft veh agit ste faarel er seeta far orerT | fea & Woe as devicer G GH sa wae A srofasi weed ae wna 8, ras wa aig UT Serr Hl vaca Ht year a Gah wer w faa vod far var ar afters afrart & wer arofta Wd GX Waa s | ol GdyS PMA H ard, six Yo o WIR Se ak aot aaa Goer eM aet vaoRt G sta wasitar err faare al FuERt EMT ste VS Bast BG sae we seer ST | ORI 24 4 PeaiRa via G syaR GT, sie Tet flare 4 eH HT ye seated sl del ge Gaar fahizaa GRENt de a Gist GM G UAT PET | wat et ory fe flared HFA wee wor ao ft wre wer a zs cet Wh aA uw Waa & A OT Wea & Gl saa Br |
-(8) StIRT (6) a sat (7) S aefa we r afters afloat arr fed ws fost area S wafers ale Safer Fe aren & fen S dre fer @ shag, fafea Mia S aera arart a anit ax Wea % sie afters slant ar wet ater we yale ares, aetS v-asa G1 sei0s v ed Ba, ofa SPT | ae aficra a shirt wr ea oe 49 3 oer aes oT afte a Gert oS vor dae fear war sftergs war GAT | Ba ont & fey vipa vet ale aftcta waeter 7 Bi (1) se sears S wore veal
-(2) 38 sea & waar srazae uRadat fea araret ar ws arardl @ aftrere fra sie weer fea We areytt | wfa&f ddta eA Saelen sa s era S coset } oper dan foe ae afer aftce
-(adm) 4 wae vfea aa von a arf, os aa fe sah fase faa 4 at ora Sea ay sik seq Wafea rcashic a War Af snfe A Wer aT ea— wow adatte at, vee, vel, age, areawa lw,e a T wet aif ik wad Rew sik vorea et oe weet Hf cet wet Rea st, ot fet aaa & vag 44S a SR uel aH fett aaa H fet alert a wah seria a Uw ertte fea oe a se st, cep Rae sie aera waged fal fate 4 versa cues fod ord afta at ure &: ag se om 4 opafde fot oo OS fart Wh wor w se dea oS ues eA GM 3k aria (1) su dear 4 fart aa } ae ey oh foe we aw dae om oo fafraaa) afer, 1957 err enaer | WOR ER VeCya A vec VAN TA HoT a ys G yea vecar H WS Hal, Taya Vecl gal oe sie (1) fest ata a amt 4 eae a Bi ot gu dea S sade oT der
-(2) fordt aia at ST we Peas wr ait oT te aftcal a tga wa O wa ET ot A Gir S feet ate tet a are wee eT @) fod afer S waya a s ad ert ae oral 4 ao fet quo a at eg fhA fe r VAR FI Se Usa |G UH SM G Tepe ws WS afed S Pee waters wet a Aes Waa ford ore far ak se eta & seis sare wet feet Paaracht @ seats go wey
-(4) ot 67 & worst & seis coe (1) 4 (@) 4 Pfc gal are, we, a arr wets sere, wet wet ot ef a Uta ef a sa wea dS ues eh @ fesin O wy wor FH MSE saa ak a 59 H yator G fe ve caer a HT Ss aA oT TI oral err na yA S fet are A Rea aA S S| aie Frater fart a Rig fart & ofr, ot aenktefe device a Cera ot Geta aT Wen sera a set a Aa or a a, a feted agen S wa aly wera ga foedl afta ert fart adatie art a ver a ex @ feet ate vita fear var a, a ve ss au Hh WH A wey Tar A fea ef sik tar afta sik was faa vio fat wie, at A a, S Ware ® fr Va gat S well GB sHare eh |
-(2) sa dear |G wey eh G wear fot adufta art a ver a aex @ fH ae waa ai Uta oe & fed goo ae wise, weer a se Pfc we wo ext wid fet ae afar ot faked ager 8 Ca ay waa 8 aie Gu (1) SB sory se vor wht foe wy gat & fafianey ethh | QB) swa& nse is yaad afer drg7d eM ford weer ga wht ae aet aft a sad seiaRa Hore tS ws ga # vio ar ta wh oy fore w ae Ret a, He aldo set erm| faara, forten fafreaa weteex ge fora BNETR (1) Get oRT 54 oT ORT se MT oT 57 A ERT 58
-(2) scart (1) & seis uiRe fat ares 4 afia ay afar we ares G festa 4 dre fea @ Hay sry G THat ster aka HY Ga S| SEQTY—AIS UM Gad U sro wr weet srr a sik ara wafer oT Wart SIRT 59 Um vad sie sey wire uit at yf anfe or ator GAT- (1) wea ura fafea Sa S yerRra fea aM aet Gere a farts sea art ga Mea H wre H sgqere ore, Gar, wrest ae aa G yao | fee aA cared a fe ore write wear al out (2) 4 fafifese VAY Sar aT als dhe Go wa& olt w ea wee frfe d at!
-(2) Preafaksa det sort (1) & seis fest aa tara ao ay wrt wie at ay on WeS,l Hleat —
-(tm) fot sia a art 4 aera afae af GS Raa ah, al acl ara ef a ar Br
-(at) ar vara at af ue om am, arms, GSM, FARIA Ue, Veep Td, wie, Tals, WU At, Vex AMT, Tal dot WF, UsH, Wen GI uel, afer Tat a,
-(4) OF Ud ARe aa;
-(ar) fest sit A ar fey cilet ar Sar we a feet art a araral A Rem get S fH qi oT cae 7H es WA w Rea ols we; (Gra) Se, STR, Aen, Tens, UlaX, Vet art, Prof Arare, wre sie sare? vera, (&:) frfaer rsfeafra y, 1878 Veet G seas art ss F fafa sik woe Ue
-(3) Oat yee AA at ore ah, oi (@) GUAR wes Ul THs sfefias, 1953 UT VaR yes affada ola VA stor afaras, 1960 6 Sorat | sete fat oa dared a fed sea vara wierd 4 (@) su <a amr eft fort afiftaa & ale fed or cara a fait ara verte TE SR S sels val we at (Tl) se Wea S UR eh G YW a ves usa fot oa vad a ore were Wer & pat F srger, al st Bs gu Pea GS vase G spear seller, Gat, yas sie aa | wale se Taad TT sre W I WET Hl To ee GAS TNT |
-(4) wey eRe fated Ver S wera fy aM are sgacif seer Ere, — UM EY Tad 8, wRadat ay waecl 8 a we Pre a adi z: @). feet ae dasa a erie wer or ait ag a ditt eg wash wet a saRa a 7g fest Ot af, Gt aRe soe) & aria sreorfea ae &, al IRI-77 HY SIRT (1) & seis sresrfed yA A uRatia we wat 8 |
-(g) oeflerr, eRe, veers ok Pease & fer orem (1) a wrt (3) S sett Tay Tet a ait gg wast Ta feet WA a are chor of feet sea aA caad a *D es) fost or cared a eieta wie at se yer dy we a Sy ee wash Te o sake ot 7g fea aa a ore dro at CS Praert vd zal, oft fe fared a UTy, We ae a Marit 2 (@) ws (eH) S arts ont fos wa fot Gat ares A uRada a wad &, UM GX Cad & wRats ax wad & a we Pee oy wad 2;
-(a) WA ad ak Rees afoefta ay wad 8, fired cea ge ore & sels aefersy, Rant, vrs aly reas at afecal ar wart fra ore | 6) sei soe (2) 4 fee ale aot fot oH casa of dy aE et ar Sitt es wash way eT aR Um a sear tar ag arm fire WH ae Rea a a vad S aa GS Tey Ht aet WH H vad oa See aA yer Ufa se Per we wor eet url fhe wa fod gener wr vad a feat a yeaa af we wagera, sta a weet qeal, adel sik afecat Weoe eAPL SFT | ‘Pastewi—se ow 3 vari wee whe weer A as dares, fre dare, area Ua GS sqede 243-9 H aerta var yer siete aa flare afofray, 1976 GS ws 4 Wa wen aaa grr seer, wears sik Pa (1) su dea S coset S oni wae a perp af at wa cared & Mfc sik seal sie SB aN 59 G oes Ga UA cara at atet wat ar Sith eet sash welt wae aA sie ore clot, fort ue CA aA tara at se dear a aeass yard fet fae GH okie Han aA ag eH al, H she, Geary, waers sie
-(2) Gah soBte rg d ue wrtaget waa ciel fear A warn Ufa @ Heat sie adel 4 Praffaga afrtafesrt asrt — (») WF o sate ok Wee; (@) SAE, gat afte arerret ar Serr, arqeerr sie Parra:
-(1) srarel wereil she UTA Gare AT HT SARE BIN fare;
-(3) Fea aa SR Trova oT stryRarr sie fare, (@) BER veort fae ry,
-(3) aft ar faare sik Sea EMR; UMA ele! ol Wee— wai 1 ae A fee Ges oT 59 @ oka RT OM dee a aor ora 8 At GT Ta VAS Ga & sei feet wider a sya a aersy yar fet fafa 4 safes fret gra @ att gy Hy OA oA Garad err sae ya or fahaaa Preafakye at ert
-(m) Tet Tears b ArH HI AT 5 Ws T GAS HF el set VS aA & Pata ert ud agiies 8 se fafeca Sfe S fea oe of; oaef t e arel sik fate @rfafore daarles (1) soere (2) 3 cose sie Oh ors ad, at fea wae sk arate & fers fort cedot we Seay HY Gad & aI GAT HY a Hd él a aqatert yf warn afta & fart wacd ert set fee ore s sik wo ferenrart a w Vet af fet ararél wre & ford srdfed fear oT Waar B— (1) oo Renkearie Sa yA yrao af G Goer S sree w oni o A fafafese afeaal ot andca w fed sraral wret Ht areren eg Prefered sh ot af fafa we wear & —
-(ga) se tea & fart ora wera & seis WA tare S Har 4 a areft ware APA ae @ etd ey Al aa yarn afafe, oy ferenrart & yd sated G Prefettaa seh at ala ar qaq fra & yarort & fert enafea ae wadt & —
-(m) Boer (4) a Pfsse ag Rae yA; @) af som affay, 13904 Gfefras Yea 1 wa 1894) sie af sols, Yeahs silk qraaenost FH otra vitae ste urefiar ar afar sfefras, 2013 (faa GMT 30, RA 2013) G Suseal SG seis staat G fed afsta aly yA Ol sofrear esea -— () WA wa 4 ved ael sik orqafea ofa a srgefad oaonfa a sry fles att a WTI WHR SR Bat sana wal Var w Ae vet set Mara at H afdaat F ashera
-(1) WA we A wet ae aR aqyfed one a agqefea oaao arny fftes aat a Wey RR ERT yar freaika wre wat G At ved Tet MAY set S aay oly ue ot seh a& areata faga sik alia wy OG free aftcal at afar fea TREAT| CSsu su OS wale & fee
-(vm) “sry float at a Tee var yer ala da Gmetad ofaat, age YY 1994) Hl aE va 4 fatafess amRat H ora es ai Ss, graze at gftera wad Et UT a Hs Fas A BY ST stare sara eT |
-(3) sw ant & oeie srdfea veto aA at onddl err US Pager sik eat oe ae fear ore wt fe fafaet aare: afi 4 are eS HY we-ardedrlt anddl al en Wart fear GA (1) cet sr 4 & oes feet aon S Prior S fae aot 63 4 fafare feet a or srded fear var et sik gu aeat G vusel G vooisa F fel aradh OU fa fart ata & affeirt F Va a st get oo foreman ceo S arddh at Wt aA ar wont feet und 8 ak add) G arded Ged we Ue BA ar Hat anddl at fe ar sik vad was & fed VS Ia H VINT SX GH & A we woo s ven fo ge vlad was | fae yer witer & fra ys srt F ca 8 a get ge Wh s at @ orrae S afsa fom WIT GT at at am at wad 8 fog de ae U mF set ett ak WS GAM O oer A afsc fea sre Gt dy SoIR WIS TH sl Ha zs: ay aes as RG aed was aged at afte aed gy ue free e waa é fo
-(3) Wet Ba(2)e & s eis fat oral 4 ase of dss fee GA G veg wearers ar feril ft Fae We -TS SRI UT Brae ee Wa ay fear oral & fo — (%) sa tea 6 set S veces 4 aged ar wh aA Ww aft 2 fires WH artaret wafer Bt, se (@) sad} TH WA we pat G fea soar as, a were waa wae G afc sary at ord vad ay Ut aA ar aftgad S uel aw Goad s six anddl at wit af oy esr feo Bera s |
-(4) Get Soe (2) & oes fart arteret 4 fot aryer pt eret ceerar ora & det weet (2) @ ees oRa aaa ares at gf wearers err at orety|
-(5) wet Sort (2) S seis fodt greet 4 agar ar aeget fear ora & a yaa fear ora 8 aR URIey GS Ye VAI sl ora S fo sa yHR eg a Yat aha Wi WA ww Han Wat Eee @ fed swar & cei ees WS afta G aidan Ge wae fies om fe wa Gan Wert fear se |
-(6) aos viebar tear, 1973 A srafdss feet art | etd ey ah soem (2) @ ses fet storey uw aera: fra fea oT Wea S|
-(7) Se IRI @ sels sore G Ra feary S yao V WI WR Ve wares H we S aR ert fers warearerat ar wet ae Gad 8, ras yee wares A up Var sree eh GT Ve we fer aire at seh S Ae gra st ot ave yar wiect, 1973 G vad|e ale Ve ag & Vers A yes Soh G =e areee SH afeaal a wa wea
-(8) aos Uiebar dear, 1973 (afafraa Bea 2 Wy 1974) 4 arcfcte feet ara aH etd gy ah soar 2) 6 ate wets yale sore asa sik WR Gard eT saat Veal S sir sidea GB Wa- (1) seer ae oa S ori fod wa WA S ERT 66 fart ares at fafea Aft S uta oe wa é sik CS andes ant gal fo afta S aides 1 We odes at fafea Mfr S ula Gen sik afe Gear se wares Bt one @ fe endes afaita Sl as aides ol wqe GY Tac S ote we Ww onde), cen ondfed WA we wee Area SB rar Om Te waa wy afer ar afore, em ole a ward ef UTE |
-(2) swat (1) & age alg aides ela sel fear urn afe aides sided H feaio V dH as GT safe at warttr @ gear fear ora 8 arta SPT| UA tad at waka aw ate, Saat Gem sik Ted serrT a Ver at Bad Sma ef ae UA aA var wrest G Ras aeaer wa S afsrt F et get worRea yA weer waa a ay weet a ested came feet Va G asfoa use weer at yaa BOT | wsta ata at are gael aes art pen fe gat a cee aft, gevarr a vem afin H yf PU dawa ay fear ora |
-(3) afe var afta, re su (2) S ade Aes uN a wh a, Aiea H fahfee was S Foz a ta ea TA THA SG aie vi fH werew welgex se Pa sys VaR SY RT gan 4 flea wea & ao aia Ta aR suata wat ora & Wl Were Heer ze fies 2 wed € fe wy afta at a a dawa ae fea omg sie vad yao @ fey WS so oT TaN aOXU P a Ghat & c ra fh sazay st aie ve fea ¢ wd s fH senketa water a afe a wap ger ® fea a cea afar | fee vidoe Ht oak at age we atta F YAS H FHA S WT A Sl TT fifese aft a gacart a ved aint aet ar att sels cl as afew at Ro ae S|
-(5) Saat (3) a soar (4) G seis Were Heer a fart sree 4 aloe ay afta Ww area & fea O dra fea & aay oosex a ater Se We BI we | wae saa & yarn wc ay A oe we Re ae ain ao HS fafese fodt afer 4 su fear at art 63 4 fife feet ah ue, of feet adatia yao & faa aniea 4 et, als ye fart far st sie Can Yes 29 saree, 2012 a fasa at a WA WE ol Wea Ts G al arr VS vidal six wet ue, ai fates fs ord, gga fear GAT | a 8) ga fot aft ue ye fate fer st, sik Vel We 29 AaraR, 2000, Hl faery at at US YES @ wea ow, se dea FH srcdse fot ga G att ea al adiaed Ure ent CS yiagel six zat oy, at fafec fd ore, Ca ye GS vars | er far we wast UAT | CMS svar (2) yatornel, fort weer err ga fet aA w 29 qas 2000 a faeam fertt Te ai us dH fe sem vitae ufaa 4 oe fea ore, wad seat ami, sik afe seari va at uRae G wae ef di ve oRaw & yfear are fafa fear war am fear wRET| Tia f- G4) sa dea o oefs feet os wer, wa care oF feet a yee hfe er wey aR 67 sefls wea afeat a yltHe Ht oar at wafoa aa Pf A oar far TTT |
-(2) sa deat ert Prat fet afta } otis aoa sk CA Sa GS UH eh GS dene ud a ver oeft wie Fe sao & ae as a es wash creel ora feo faféct fesar Te | wafer wa P- (1) wae fra S fae we ws aia PA HA wero a ore rea
-(1) Ot ora carr GRA fafea fear Te | TH Sa RI H VS wfegrat A che fe wey Gor eR ww we sferefed far wre fafea wo A ya He Gl cetke vasa S ae a sr saafetare otr wadar &, seitq-
-(m) ot 72 & a da Frye afs aHaY nores siik twa d vel, afe ats ef, or yc; Paes ay aa n, adedt a ora greatest & wees F Goa Bal wr ya, Tan) arare soeifrar ot af BS Geer, overt sik faora we sors Gal ar Ta; IR;
-(a) fort RH ora oe pr yar fos wey UHR Teme ar fay sree ERT wit Pe oe af we BG wo A ais He
-(4) sa efeor ert Pec fart afeitas & sete aiea sik sum weH BM GS cere ws fea fit ft ge vat & fee sik fafea Sa S wera wr aTeRty | wore, WA yaaa SAA al wa ares a fies aN a wo 8 GT ga asa H yao FS feral stavgellea at | on fea wa are al at pratradt ae site Peat Hr stqurer Hy | st adaer lAid ed oe a Het a fared ot G fad glargeat ora a ulteg fart fame et wet 8; a se dea G ate Ce a yeaa af S adel, fect sie aeat or des, yart cx Pores We fox aftert ot arag device a seh S Are ora s, err teh craft & fea an WS Perea @ seas far oer fore feo faaffaerasr eore: uy ve fo se oR G seria feet Mes ot oN ae H vec WA wae ara at Var srrsiak sary asrerrae e— (1) ase wear wh fae sie of ue aie Oh AAS, ott faaet or y, freaaft fer ytfedt aee awad t s—
-(h) Screse Ve Ve sR VaH Tew Getic yen Fup a Sw F alow wre aftragar Tore); ‘T@)) vscha qenes } fey ve oT vee afte aesely eresta afta rors) "GT uRve @ he wera Get wel HoseRa w e fhe =rorera flea ef) W ward ore ar sauA rHeer”r si e,
-(a) fort yerera S fed up ferent meals sila rod) sR VS a YH F slp ome foren sane alae &rora) | Q) wcaex UA Fae sik oa we sik WA Via S GA faea at oy wee dete & fey at U sete tae affrarnst roaat P)yfe t HX Wea s |
-(8) aRT 62 HT wr (2) & vores G seach Gomer (1) a wu (2) & seis frye farey aca fet fara were a feat foorta e e, oF tard a yf yar ate at sik GT fot rare ar wert, rap fee ge sa yor Mya fear va a, 4 aad a arearel aX Wad & | 4) ae U4 SH, OA dared a a pen UA se on @ aie faq fed aled S fet forty fate ara at wetaex a ud as @ fear vet wer
-(5) =ararre esrafaes, 1870 ( sfeFraa Get 7 Ut 1870 ) F safes foet sa H etd ga af alg weawhr Peea rAts Sr 6) se or & seis fryer fal aoe fet oe wa, oA tare a aa peer aie aH fame VS feel =e, forgea frsya t far var el, & aaa afara a ararel ae & fey eer set Sh |
-(7) Usa WER, Tae F aera ex, se Sea a sae ere Pea alsa GS oe oH Cara, TA wT a wa yarn oat ert a wap fae ake yout at fret sik Maga afer starsat & fered srenRa afte yowiot det swayed yatom @ fore feet fare aftent at Pyfed & fey Hf, freer okt ax aadt S| am Gard or vfarea- 4) sa ceo S seis feet oe o sora oa 3 oa tera GRIT 73
-(m) fafda rare A at welder G THe oraafeal 4, fee eH siraaar (erorea),
-(1) were URve a Sed wees S wae areateat 4 aenRefe, aeqae IW selene G ‘sear yee afer sen 7 wl 2019 Ff aT 6 aR werent ser—warse arifeeraaert rtare ) |
-(2) Sa seas FA OOS TT WRIT GOR TI Hex GI VS Te T aa G Waren * fea fees OA dard vera ef, a ae sik wat ue of faea at ona, fess staan fyat oe 8 vavret aeet | Gent of at Arafat of é are eh, seig— IRI 74 (@) srisapftaersc airent aaR,
-(1) svar, site
-(a) GRO Veeale| GRIT 75 Wari sar der ye Aafeatsa mt a a feet ot ao wee ales dais afer arent yer wer urerr sik Saal owe afar et sik ge wa ws ara & aia erm ut sa tea & am a ate WS yest ar vert fed wa et a ua w omifta fod wa et, seq
-(m) Wain ata ol ge asa GH usa ah fesin G dtm ys dyacha afer aren wre ST; (@) vie afer ot sa ea Ge cuset G seis a see a acess yer fet sry fae a ontis fret ore Sie S cat fesin al a sas wear Ve wee or alae wea a a Sari stra ae WER (1) Fafefes ait 4 S xt ot a wae alia seimaha ari 76 afior den Wer per ue sik seal J ees sior wed eft sie ae va us aad G seis erm ol se dea | ent a aes VS ater of yact fy wy af ot oa we amifta fay TY Bi, seta (») wan afet ot ga dea S uy GS fein | dl wd srimacile afer cen Yaa eT; (@) yee aes fore aA yarn Ufa eR vad feat Hl a sap wea se fea H wrrat & seis a oar fer afi we oie afar art wae GS we Fy lor fear wat et;
-(1) wel tea ors var feat Hl A Gap Ward GR wes Wart Gat sieiray, 1952 oH vara H seis ay WF ondfed er, sfarray, 1960 & wat G aes wry ah andfed es, ag ve fe vet fet afta a oat a af Gh wae ant var wea 4A ge as oe af, ol sere weer ated ala Ba ator afafias, 1960 @ sells staemRa sfc aa OS aff s, get WS afea & va 4 yes vitae yA S ua aa F Gs A Bam ERT ga VA aes aff of forex va W ay aod aa 4 aff = BF, sprie arar dent yet stor wera ern se var aa ouygad affftar F Paika Mera & see fated Se S Maifect fear area, (S) vate afolt sea de a GS wu|s ae s a sga a wa yer fel sr fae a ovis fort ore Ste S saa feasl ta asa d ward Va yay or alae wea
-(2) wae ata ul ga dea GS ust } de wi adwia after sen yAay et six the ag a afte sat a fee ver afte vert ef, CS wewR Gtpach ly aftr aren ahSt aoT | ura ay al safer at carta ue pacha afar aren yee Bt TTT | waa (3) S ait daha alla cen wae st os S ara fast art yA or sea HAT & Wt de Mm Ga owe wor 4 Pea feet aA S a var yes afte we UT array affias, 1960 4 zerokeanfta afoRad yA S vee S fed wa sel ve TTTT aa aft ue ate ara wa set eh (4) se wea a acer vac fret ore fafa 4 fod aa G att ay A ag afta freaked qh 4 yee G afta sfsta val oe — a;
-(q) wm oRadl ar sre Ga SB UG seat fers wey ear afer ert fatafere wR; ak var aferafeiara a t; TAY at STG weet wast TAY By; fet sry ware wert at sith we or sity wash wel ei, (@) af ot adore vaal coratroan t are & feed afsatr age t Bl; @) of ara af fore wey wear afer era se fared farifese ae EMaS vs (a4) v e “adult yao” 4 Prefered aad ett
-(vm) af a Sea fax a S fas gers BF; (@) af ot tad at sex ot Sar 4 afte at, (A) ah ot fat wearfa fet err wa so yarormi & fed sifste sik ger Bt;
-(ar) WA ot Seay eer Olt THs sfefras, 1953 HT at 29-7 4 fafese sl, at
-(ofa) af ot fe oe tard ert ada saat & wa&r feor smneetr er | IQ sa dea S ory woes 4 opafte fet aa S vise eid ev vf, vet sw oe a suERT (1) 4 fafafess aly wh sera seat He ArT oly yao & few oy, afoia, Bt yadeta fod Ta ywos a ws! G RN S sera vas gM vas wea 4s, sera far s wd alo yao @ fay sree 8, det Wey Wo, CH ale soar al a at seh ar oRaltaae wert, se are wa ote coat at ah at seh oRafta at ond 3, ct gated ate suaitran al yao Ree a vas afte og ora yA sit yao & fey sereta oe sera fet GRIT 101 } seis, sas fara at orqen, fafea Va 8 ¢ wart -ued us fh fot ote soar at aft at seh aroafea veeot 4 st ve fsa vd wet ue uRatta at or wart, cher fe fata ot ora) ole cualtrar at ah ar seh 4 oRacca fet om & are at fara we 4 afsfesa fara orert | al agent ed way afea fra or & fee a fafraa fa am & fee venfaa yf ar feria, oe Sasire Saagara ywy f ears Heil| soit, Test sie yaaaenod 4 ora vitae sik ueeRicn ar sitar sfefras, 2013 (aera Tact a oa Wanfeai 7at et aseta g— ware & oxi a age foxt aff oe srartt were fear war et;
-(1) yeate ah ot se ua GS cust G seis a sae feet aA G aha eRt vac fede hl a Gas wad vecar GH we A ware fear wa sl,
-(a) wale ata ol se aie GS oa aay vat foe sre fas G coset G seh a ary Han & fy aferl or aiier— (1) devia ater ae ytex ot sa dea S wise & seis ved ey oe wae Ah ow forwear ae Car aay 8 are Hoot aT sik feet ft
-(2) samara aftr are feet yae at se deca GS Gust G seis ved ey va waar yA we fore de var yee S ora jon a sik QA S wahac fet yatom @ fed wh aA ar SIT He HT sfHRSPT | ‘shehfre, aftifsre ar snare wall @ fore wa er sea) sei eave a tiert deat ag y er a nt ola a veb sire art or ovat siete, aftitsaa a rane vats & fey aera é, get vufsrenftent eer S a US yee art aides fod a wun feet GT EA GH waa wa a as ay oe wea es fH var WA a vat aft S frst wah & fer far oT ver & Ul de aided al aedtad we wd 8) vofsentart sda ord fey aM & feate 4 tareite ae fecal a dae orden va we fafizay ae) ale sndaq ardtad ax fear ore s at sufsrenftiart tet srediafa @ feted areot at ofeahtra ae six ‘arg ve fe afe dior aes S arden G er fafeat Yow Gora st cen Wyat sid eh @ Ae A we wyfe aRet Ht smofet we yg og sh ol Rafa 4 das si ak ufe wy fronkrary ert yet yatet tarferes fea @ sae arson set at onl & a leon at wel wash BOT| a ides fed oe uw cu ftrention!, sanrfaea wo 4 ott ae G und a ided wret fea uM @ festa S torete are feces & Hae a cl ye seen ae wn 8 fe vad WA ar yar aft S fret yao & fay fea of wed & BW as sidesq va aad ae wd 8! ule sides s redtad far ora é at wufsrentiant at vet s rediafa & fea areot ar veka aa arm ak arden of ors faeaa at aaa ott eri; ued ue ok fe ufe a fte, se cu & a es ayo & fesio Goa ay at sah GH ued ve sie tt fe se core 2) & a es seen, youaht oRada at aife 4 set arf oie car Wh Pear aft ah GS wo 4 at wash oer) cent, whee Hh ote a wa airs ar, res fey ga soe & aes ayo wrt a wet ef, ue weafad afefare sterar URGMT FAY Fe SL SY s sa AGS, VAIsal e wet HHMr Bh ar SMT; ye, soar (2) & aes ayo wa ay at safe @ vtoe Parr fear—Hony wt ae OM at arofed ae & fey ua firentort & wat adet ay waa 8) ter ale srdes wrt fod fea at safe @ vias a ided ead ee a sediad Hem) sediafa ar Raft A oe RT oredafa & areot a feted wy 4 oftfertaa gear eh; yer ye A soar (2) seis ayo @ fey aod ER vec st yam ST TE aa aT TAA Be GH UN vated whae uaN an ia Ges You Hara sale RI Hr yA ae & fay saraehrm; BEYER ER fea wa aly sideq aa aH sche sel eh ws aH fe wal wae aA G CRT Te ART SRT aides sel far ora S| ule we vH we yer, yaa fea a ys 4 S am sa ot BST ERT Ded Ss a ver orden, WR A we afferl G stay sigh a ferro fae @ corral GH ope fod we & usa et yer fear wevT; wad ordast Cel Va S fear wre Ghar fer fafea fara ary; get ou forenfrart faféct Ya S we sire art or Gio Vl visor G valor G fer ae wares Bt oT fe aA a sap sire art at sary, Va waters @ fey fear on vet & a fear art weafed @, forad oreo ote waa se a ce aan, cm wre, yal a year w 8) afe a a seer sire arr, foram fay ge a GS sels Bye al sven ar oT vet Bh, fot sre a seis fore witerr & oefs aftahid ata G seta sm 8 at ahr fare wireer al od srs sree efi; uy ve fe ae aden ott a vad sire art ar soar od Poof arate valor @ fey orn a suo & aes soon & fee als gow wra sat far orev BT ar UROeTi ar-e s o St Bae (4) S seis steon ay ore wei WS cha a vas
-(a) sera ware 4 fat oe H std ee v ar uteon } fe ria G agar aft af S ues @ fears S et aA yor S ya S Fae |r; TT) ARE, aT @ fsa A ve daftaw fae S fafa erm foras ae ori 8 & sels coor at wah 8, Be S wearer fet water & fea ora fea oa 8 as wy fHenkreart coer S a se fa andes fey GA w WH ols oS @ sea Ut fefea a Ue, UR UIST Sl Vad GX THa F| wet fa&e seirs etf or e; mee & fetia G YW GT ya fear GST: Wy WI dh se wea G vase @ ager WH Wa Tam a we ewes Ware + fee ony as gH ot go S aes ater fer aM S ys Uh ola a vas aT & wees A ey a ea was TE HoT ST UH Te oT aT GS were A ca
-FWERTSING SHS STQTT,
-(1) oet WA feea tft er a veer S ar e wR GE ater G fs fad atta GS pal F al ak Ch afta a vec S Maser ge Bar B wast S sinc st, sei Ve afdar a vec, Wh seaie at War de yz st aT ak want afta a yeG raa wW sefar eot P ea: ued ayo gS veg foe uM G fesie of flea wage of et aA uw ea viseae nt& f ed git gear emi vieenta was ore reat erat al ex CA ehh oe fate at Ty | GOT UT Cqaney wl afaferkaa fea WR aco S oki vel door a ar ar 82 fear GAT | SRA HT SOA Vl WR SARI HON Gr silHrR— fad seat o, se dear S wore J aa ved gy, aot ola 4 warfete cae A oy sre Gar sik UA WA or cua aff S eg ale sertt fat tea ah a, OT wor wor am, affeern en ara aM } fay eric a ger vera uta 8, aff coo a edt sik cared S fi feel yator & fee we ta & wordt & voce 4 aA ar saa ae S GROTAE (1) cel sie & dei ge gu tea S fa aa sues 4 orate fart ga & eld ev ot OM dar & ae we tt ad a sae aT S dew foxy GM a arf ert
-(2) Set Gry srarft aT 84 ERT stgencd fest yatorst & fey sol ota Bl Ge AMT GI STANT axa @, det de Fe User S fet ora sos 4 opcfte feet aa & sa eu ah aes S ae we UF Gs a oa aT S dawe fey aM aw Arh er
-(3) SW an @ sets sauelt S fey oa feat 4 CS ort a area ot aA al aos yew 4 gert aed & fay sted et G seey aft G yam a fez feot aBara FI PT BROT Bet PRI TU sear w fa oT PAT Sf UM wet simi aftrert aet fot after ar feet srartl at at 85 & ager feel ala a va art G sauet ax fear var at det CS afer a sar G WA ala a wee aT A wae alsa sik fea AA fo7ad fos t garth aes waart oereA T | GAR FRA A Sc WT (1) eer & fee ve WA w fiream ae yen 8 HA Kat @ fey a sea ate ETA watt ae & feu wa aA we alg Yee Hea fafeet err) Sa Ol SIR VAT Bl VY, Tel Fe VIINT (1) @ seh Sea ere fa wa fol BIR we wr BEM BW WANT A os Gr SHR A SPT STAT et @ feat at aaiaa— 1) deta affor ae ytex a fea gu far S coat ® ses Ved BY WaaET T |
-(2) sa Gear ar seas Yard feet ore fate Err sraer wee wr S vusila een aH fears fet old 4 oripactea aftare rafater rar eora tor fea ati sel err | PAR ERT SAT Ue wae (1) fat ate a, fot aia a oad aT ar WaT RTT eM OT GeyB T |
-(2) suet (3) & waa & aes ved gy fart afet of far) epachs stor ae yte S moa aa & am fet ala a see art aw afta oe ao affor a ern, Tel WS oo G GRoa aay saat a or sHar sq ure é ut fe Wa ack amr ga Wh, ae ay a, HF Posirk weet we ver s ake wrafte afe r 8 cas oRae err ga afh, ule alg ai, at frorHy Say Weer F 5.0586 Sacay G aif et uret S| ‘Rasta "ea sour 4 ve “feet fea’ ar creed write a fats afer 8 81) al sgaiafe eGdad 8, ale var som sera my, fee worgiad wd, gah, urcaery wy, afe gaat wa at fe ter aust sera my cle Ra 4 err cen vee smite afafatrar (ae a "Cog ve fe vet af, fat tinted oF oar, odar o oF, fafaes agfafedt crear ws, ware, wife sera fed) ome see or at Mer et se VIIRT a ARE GS ar stehrara cay weer ofant fear vd af aoe afias, 1950 HT oR 154 HT START 3) 6 a fte od ages o re fd faa fsa sera wa ot way sl, get WeT ERM sera Sa aia & a te se water eg wkd ole stor, Gare wer Ua) fest ore, ot ade ard way vated Bho a G s pa amor se er (2) & ses faea Gar S afl yA at ued ue ak fe cet Usd ROR ag ye VATA zs! ora fe Hy sen, otafed 4 fats fafa vicsres feat & oe sere weer Eeor err Wenfea wr ur wat cao, Be VIHN s els GAHT Wa rs S Be Ward GX Wat Fi} waar sera fertt sete or ut Sen Err soe (2) & aes fafea Breil S sla aA so ara ma & fay sr (3) & seis orgen frafetec err fafea wet ue vd fafed fa S yar (WH) 20.2344 eacar aH WA afsia sera GI aed 8g Gawd Heide; (@) 20.2344 Sacae B aiff sie 404088 SaCaR TH WA afta aera wa we eg PIA ASAT YTT;
-(im) 404688 sacar S atl WA afsta sera GI Ge Sg WHY UHR; ug ue fe ufe arden, soem (3) & okie aye yer fed om & feaio F aa a al sae @ alee uRatoer enita ae 4 fata vec & a wad sys Sura et creat war 4 ffed et oer cen ae 105 & UROTA aN Bt UAT | ued us ak fe wer UHR, sa (3G )se s Wart Gl TA sagen Hr staf a, aghfad ono afifetad ae S wad afaaa suey de av at safe & fee gar wad 3 ARG AMRet 8 fra afada err aA a sets a fon WA ge dea A a aes vet fet sre far 4 th wet feet sa GS ald gy A ada amRe S Pret foal afer a fia a am ert a fod cra Oe S fires ced va Hat or ora afer 8 wow Roal fa st gata & fear fet aA at afsia jest or sfeare + Sh | Meme sao do wives ve “eda amRe”’ 4 og geet o STA or aftaat or fra, ae frida st a aet oe ot wtaar a aiferes wr S oede amRet @ ear FIG FR SAT WT Wie fort whee of feet via a vad fod amt at dam we SRT ARON set FAR ART AT al dag WEA sa dear S suse } nie, artire fees, a Rh wer & waharis wi Paani fart ora facta wer 3 fea 7a or fea oie art wer @ fere vaya GS wa A feat Han G sap ert sichta fa UT Wha; IRE H SA HUT G GE Hl Hriaet 4 fla fear oT Pac zs! SIR Wa oe & Ie Hor Sr say fama AAT BRT ae oe ater wo S attic 4 fat sa & std ey al ve Wager, weg sie ga dea GS yator G fer, sae at faa AMT URFT sik CS ele fla Ww IN 89 H Vas aL et ongfttedt udarRry we, sare, afafe, a aft ég a ak wol waa erfta oe eg fot ae ya & Fel veer & we A oa oer |
-(2) fast wee err oft veer ar aed vecrpct, at ars yay ef waa 8, g yeeany, a aft fraps a aad vet oe wu dk wol daa eta wet aed B, GS wy TReaRG wo UT Rad Mae ake wet ww oe srnkd dda Ss fas ER vec ARG aR vecaR Gl Gea ape UM TY A vere sy H we 4 foes vlawa HG aa aie yatort eg a SR oot Waa wita ae sg WA a ata a va fet sir ar | waar @ few UeclHal VECaR Hr SYS Walt HLA S| aR Foes ay S site set ert; ug ve ak fe, as Sk ool waa erfta fed aM & yatorne, sfada staf cre ay dh Bt wadB I
-(4) fared after ere Prof gee at a fot cee at frases a ad, uecrmal g vecar G me uReRa aera et) ved Haare wad ger faféa Sf S shy *Treer fet ver fe ween, seer wa cen apd F wor ae we faa}
-(1) fet vo wea By sera wp ay dH at sat sg feet after ent Pol veer HiRaae a fast 4 et woo 8) wp ay 4 a fte sa@ ffer av e er a we Saat vorefract fers ERI fear GAT |
-(2) after affors ot spgrerat ae erat 4 urd aren fat ahae err Mol veer at amtferad far uri— feed a vfireiac oft veer ae at Refet 4 wee a facka at ats wie, ward word Peep pt cree ag ore, of fet yee er oft veel aR oT yore ak afte veer fern sare afters (deh) Ht avgfecal aref eret A aftiferead art eg ares UR GT;
-(3) fart after ere fast veer 8 fat ver or afer ater gfe at err vioecmaka ot fet atett ert arektad a Alen, feet yar err Mot vecl awe &, vecrad Af ue vedere @ va FH aie after a ake stor a se afar a alg after ou fed ofa vet ett) vecar er Mol veer awe wr oar, fet fare -rearea 4 veered yf oe ats wore afar wnrta ae & fore set fear oer;
-(4) af er OA: ured far oar fet afte ere Prof veer safe at warfta ar fro geet S waa @ urd fod yee err Prof veer fersa-epa et orev cen ale feet whee arr gece wae f lea GS Yat HA or wfapt Het vecrpat Hl do St aM as sy yor waar at o H aes fs 7a Pal vee S ues eF oe foe ae @ a pr Mae Hest WaT Set HI eH SMT GAM yecaR wl vecirad WA W Hel JAY WIA HT alg offvret eSP T;
-(5) fet afer arr fast veer ar wara— fot ate err fof vee G wae 4 fort after err fist vee or wea (@) gecar err ud fee de wiawa oer sera afftof eye e, yeer fear ar prams 7 fa ord at Refs F veer sera ule cea err feet yaa err frit faked aifee fea om GH uzad, veer safe at wart aj ae feet after ere Prof TEC GRR HT Uae fear GT Wap B; UM or wed far ora 8, a vecar ol vectad yA uy vecar eri ufo a ert daar, Aefet onfe at scr GI eH erm vecar Ht vecrmpal B fait Tec aR A ae aread sik feika afaat sik vider ae ae ao vf op erm; afer ert Prof vec aa & eh yA srufta ax cars a, oe GAG oa SG ae ot aifee vecrpat al edt ert ae de vecredt af feel aftere err fof Tec GR H Be Head dear Paka s ea vit or G afaRat gy H wy aT H afte ford ar yas eet or at scree erm ar ober feo fated fear cre | Ua Ueda, Ueda ml vecrad aA or wifage Hen aod A fae vec Ss aw vecar suited seat & wo A Gas OTIVT de de vecrad WA S dew wiRae ferro a afaat or yo ae ao A cere ern, shar fe ot deget al ard @ sfaRad fat afte err fot veer wee F vate fear oe ater are Prot ved W werd BY ard Pare aret faare at Rafe 4 vecrpat g vecar was G rey a are Rea pee sl 8 oo feet dda va & wee oT TH Garad a oH word Ufa eR Fear or vant ard gy flare or Gereyt wae ¢ Pere aed G al vars Het, aa 8 a, at 4 S Sle var votsrenart a waa afer ca HX Tae;
-(1) wofsrenftrory, are aRerat fea arm & dre feat a safe @ foe aera wise ar
-(a) fox cufsentieorta rokta fret sraka ores G fat feet area gH fwe alg ate, aya & Vat eee ot orerh| srygaa ar fafazazy at 210 G wus H seats sift er | " % * ¥ aged ont & atert ER sear we wide (1) se cers } cose we ota fom aged ofa & afer S fier feet alec ar fama, am, sep a ued amt aka we a afteet rSFT; ued ue fe aeigex err Ut agen wh At or wath aa
-(a) agafra ofa or yee fore fort 4 aero @ fay yeafea aff Rert 8, cea Pet fal fret sera ora woe A fet stat sera fad are, aaa, ged a ora @ heat se Tat So ware dk w we wer 8 ayyfad otonfa a AER ART SAT WR Wit se cea } coset wy uta wa set fat agefd oon & fodt yee of fae, aa, Tea MW Year ar foe qh ol aged osonfa & Piet fost afer at saree jest opr ofela prBNe | arya oneal sik srpgfad Unita @ Wael ERI say WA sa visa o fi ay cua F dt wa fodt sa @ et ey AH sgqafed ole a srgefad caan aree we e UM ael fat seo aH fee vrea @ wo 4 fea Hato gerH er fot ota a was fot art A Soy fat DT SAT HR Wea S| qargare S aot af or fafraa —
-(m) ora yee grt aka a S,a aS ae Waar S| (@) afe tan fatias lal ot anata aft ae 4 glen EeRad at & fay sagan
-(g) ufe fares 4 a weft sie ore af or fatea Miia G sana yeaa H Hey GT saw Ren youd & ca yfaedt S sia st ora; a ‘geal ue fe fafiae at sgsn vers Bt on wadl & wa A faa og werfea Prot a ar peated Udste qr G ca ylaeSr aafetr st was SB steer et ret 8; aT "ug ue f& fafaa dt ager vem DT on wadl @ ue & fata eg veafaa Pot aff ar aa, ude wa aa 8 veadhe vias S all eT |
-(a) Saat (1) B wes (es) 4 fee wR GS ae 4 ale ge Mais ouart @ fe area 8 a tat aft & fire went offer veya adi ed & oa
-(s) afe a ve & cetie G wp St aig a Sas a gy aia A Rene F at a stgen fafea erat oy sie fafec Sia SS wal B| eg weed ae eet set wash ore Rare get wet ver faaa at a afte us fewer @ art S| aa 4 feet fafaa ue ary vet ert fara @ ORO cei aio } aq 4 ag fees fer oar & (@) at fahaa a varprt at fafraa A ret ah 4 ae otters ett ore fe a wet aa a
-CAS UT,
-(1) se yar fara at mwa aa @ fay Peta ca a dy wast aM areff yor SH °* * * *iea wear @ veces F sine yea SMM sa vita S wosel S weoius A A yee a feet srary err fot ota sera sea one art or wee veo sera fea Ppa BI ert | Wed & sot F Aha ART say GT ARTA (1) wet fet yee ere fat aa a wae art 4 fet HT SAT IT 104 G sells Ba Sl oA get VS say H festa S Preafete ORahhO ster — (@) CS sar ar fass—aegq wit al S yaa sly wey Ror 4A fafate oraerh; (@) Sa via a See art 4 fosras ce, wae, HY sie ops Yee eft at S Fact alae, RET: are feat SAT Bf GET | *T(S) Sa ae S woes, INT 94 SG ores fs wa fat vee we any zeta
-(2) wet ars af a ora waft sure (1) } sey wor war 4 fea et wh 8 Hower S fea Ca a sik ore watt a pent ca sik CS afta of forear Ut aA at au w wed Vet water oe ary Bh | 28 Wem & veces F sarah Ere fey ae ae oT UROTA— cai feet sta at was ant 4 fart srartl err fear war fet or alg sea aT 104 G a BS st WS de WA s aat ste d ea G waSd aege r yerReta, Wa tars a ara yA ag G qe H sae wR dawe ey fea GAT | TAT aren yaar fort silat 4 sod fa Gr seet—ua ERI THI HX Wha BI
-(2) a gar ofa a srpakrat osonf a S wafer dace affert art fart yee ap ware 4 ar 98 six 99 @ wus aac fey aM F Affer eet yor ary eft char fH o ohaqaret 4 SR& fay Tary S td S| a oe at aeat err s rqyarra abi site ef oregterct feoar aTreeT|
-(4) srr siffrare aret foth afer ar sre} ot feet cia A ss a ot gear Ta ERI ated ae or afe+ rsr |
-(6) ST INI H Vise H vooius F aH we wy aaa era apf Foe BAe, Sarit UW Wan wecaR H VaR Hi MAT PA (1) oer 107 F wade & sett ved ey feet ‘es tesy gos whey, sat a cen) veda eayr ete a TR veal ule 4 wad fea a wr soe (2) A afte sas vanierRat at ada eh w re fey 1 REM G sa er— (GH) see (2) & fo ve wes 4 fafafese vera) va er GAM ser WT BRT;
-(im) yee, srartt ar erat vecar a fa yssa ges derg7a variant, at afe chad sta ct Sete ta, G ale vp F slp fava et at Vet aad faery Wh MY SAM sat red Hee, "Q saat (1) S seat S serie you, as Gos afte oral a Geant vecan H Pefekad acer Sarr 8 seit () fara, os esx ofa a ust, afdafed gat, ve vese Gar sik ga-iailea wa A Gore aero, wet Mea H sa ueg ue fer feern, sftarfea ga, as vivsy Gam, sik ya, ae ¢ fora ft fret Og) 4 st, at feeraa A ae sige fet ot yaa ya at ate ae ofifed
-(7) faciegast wa ud Fa as SA Fa flor a GS at (S) ya & ga ok oe oes Ta: Yat Or Ya, 6S oS Ba sie afaarea Yat, (@) Ute? afe a oA Fa foo a A TA Bt;
-(e) det sea a ga, og Sosy Wa oe afaaea GR, wet sea GA Fa foo at él Jat Br,
-(8) Ws G ya oH Ys, aS Bose Wa sie sfaarfed yal, ~= 5) ) Ae SY Aa ST YA, US GoSx Gas sik afeatsa yar ~= ¢“ TA afta @ and fared 4 fea wet ae ae GN a venlerR— sei su ua oS TR a G Ys a wend a SA fart vic 4 gos, 'es sosy ae oar a wont ax a a gatas ae of det ola A seer fea ae 107 sR 112 G vudal @ seats vere atta ate a 3 | ued we fe afe gat S wo 4 fered ore aed ore feet SA foraa ure ga dear at @ wes (H) 4 faffece aRe oe waa ert A aR 2 FH SM ae or uaa wei se dea S wes oh S wea foeaat alha, sraurr eRte veact yaey srl o g, det fort ala a wad aire art 4 Bear a, IR 107 S 109 H STs HG sees, Ae fey aE vaRor HA G sae waa Tem: WI Ja H YS ya ya a fase, wie mea GS sq war siz 4; ue we fh yerac: et aren ar fracay qRaw al ayahsit He S71, uey fadtoc: ae fo ats faear, fires yafdaors oe fern @, oryafeta ef oer
-(7) feared oat,
-(3) Yat Gi US, WS WS War sik sfaareyaal, ) fee
-(a) faerar sand at we ye Pen or ga ey ar orf duge were ete end an ae vt we 36 (@) sf or ya, oS Uoee Wa sik sftarea Gar aitia fear ante & viet angherta— sa sera 4 ft wet fet aa a ool fat faq Ca, AS, UT Galen wafer a fad yRem caw, fires alg ola A mas S wae G PTH OW al aél Was cre sie ot UA dafaae a ara fara era mfta str wa, sit Ta W aT a sf! Vesa FRI Meade & Sa ar WHA (1) wei A a seed side ve fsa fart gay under a fea se dea S oR S US a wea vanidar 4 wet aw sik oT a als we, (UR G WA IT 108 S SER vaenor & fey soar ay aka vis fer a Ue a vidaaxs a, det Cit we-fasora fre a ueaeoifaar ere wereoildl faerar ar six vel @ a afte wa said wefosae ef, get coi we-fleast at wae az 4, Satett oTaerT |
-(2) vet og WA at a alle we-arent ent ga st sik sa ae S IN | yea wat S fod ve a aR i038 B 110 cH & okie voto & fee sHer we aRe wre fea ay at TY, det VA We-ardae rfea, serwoitdl we—ata wari sidt A adera ett oT | ada ariRe cen ada yea 8 fier aafed fara wed sel ee sa cea oT are yard feet sre fare 4 feet aa etd ey A, ada amo cen aNd yet GT Ge ated ot ftt ara ear al arrRadt wet oy cals, & Met og ada + a sewrua ent ak a fared err fort af ar ced fet fect & oot or sma SPT | arr O@ Wea UA w- sa ses & seis feet ola 4 fea or arm Prefered at & seiersm (@) afe fost yee srt a arorl vecota arte d & faa ay at oid S sik wast qo way alg gear TH A on oT wae are fac tear gen al, al wa seat af vanior ar ot vor ster eri aet ye te yee seal a weal vecar a yy GH vEct Var ga UT ge Bt ae WS acl 4 vera WS yaa, sat a eet veda al ay ® fers 4 Ped Gas oeeT; (@) wet a ofc Hh ay UA oRRefa A eg af fies ve Pact 4 a we fe oS fou GI yy gy 8 ae ule ay eg al al OM QR G oe Tifa sas, aa fet ot 4
-(1) ay afot efata y e e spat a uean t vecar a ee ax cas a Wi ean fay ord & fae gua ara 8 ge feet ola A yan & fea wr sear 4 wa oe H al veritier Fwd ae & fey sare st oa, ad we fa o se yor eT al are Art sare afta or yey US y ee, seal a ea vecar GB Ay h ws ee all Carp saa due “sen” or aes eh WS aos S 8 GT ads ws Pa 1860 HY ERT 115 Wore Wafed— (1) wei feet were aos cared S we WA ot ge OS Tet fort set Sr srt veto & frat wey el Ty ser wo f oronrart we y t a srerh ert ga wh or mon oT sie we fated Viet S fot vo waa A vp ais ay a caf H fey ved w ¢ WHat al
-(2) Soa (1) SB sets yes vee at fae sik ad Ut ehh GHA fafea HH ora (@) ufe a uw oo froieart ext gon ot G diy as G fae alg ada yA at wa aoe
-(4) saat (3) 6 aha soa ara odie BM GH ares SV gar ays alsa VS var sree Pafaa WHdX Waa s| SIR Te wed F ae a afe WT ae wed aw sik ae ahaa wT GY Go at at Prefered feats @ ot 59 & okie fart aa tara a write ween A wh aff ffea eet aash () sant (3) 4 fee de af at sal S wares & fests S vel HS asaR voRea 4 éla (@) soot (4) A faffse wwe ae at aafl S war G fest GT vet ay aden wy ar ae asa set mea @; a qe ae GIRG He fear war S| elt 8, det de derra year feoet fare 4 fart ara GH att ay a Wh ah we oman ak Ge woes F Ca YVR Gl VAR IGA GaP WEI HT AI Hed H Ia vecar FY ayer fy Ta SIM UA HT BHaR ST | fearort WHdX WHa l s|
-(2) VS yet ae A oes et ala S ear get, Heit sik ae YIN oT fay He Waa 8 cf wet we ter feo wa vel 8 det we voted gel, doit sik ora yeni wd wae qeiest or faféa Afa 8 fearon sik waiter fear TAT |
-(3) Get oF tarad B fist ae } eh caro wea oid A Mga wo S fea wad sy det we S afte ula @& fram & fee va st are afer far ot Gea 8 |
-(wm) CF via ar west ae ot fafa ar arg; (@) Was VS foro & wars F cy wwe Ht wast PVT |
-(22) ort 116 4 fds ote & fo &, afas feat G fesio GS ys cy yuo G wT A Bah UME & WYyat acs we ply wid Ael TST | waatie GeRI T FAR ERT WA (1) woe fat via a vad fet arr a oe Ra or wate, cetera al Va ae GH sod sree Gl Yaa ed By feta srdaa cHx sie GH W SAV Heol VlSHY aX WH 8, ae wht Ga yee we A wet St oT eT
-(2) wet fat ula a dae feen (Gis) wafta feo wa & cet cevicrear VS afar ent ta YR Hl WASPTT | SRA ERT PAP start fet cic A (forq wed felt sig ara A va) oes a wr water yaa pt Ca aed G sod sree Hl qa dd gy fetya afew cae sie Ge Ue BOAT Heal DIGSX WHha S| af ar cate oe festa S ax fears Ts IT 118 Bl INT 119 S AGN VA WA oT Hat vis fear war Bt |
-(2) Vet ary aA
-(m) fart craft err waft ae dt ory, get Ua af A cao afer, se a Ra we
-(g) fort afer err wafta oe dt oy, ae CS ola 4 oT wae aT 4 US aR aT water at Rex A aI BT Worea aT aed ar sis B 120 S susel S ale ge of, yee a seal wa fede GH srt | ay GH wae 4 ola ao, yorRefa, yworsa a FPR ERT GRIP (1) ae ag yer oman de aft af a oad oH ye oT TIA aa ake ve Wh a aft & fed yar a we aie ge wa TA of ules @ foes as TR: tS yey art ga HA a Han a Ha s| we IR A wH He at at safe H fey fatea Via S ved we se Has
-(3) afe afer a alg ora aft oi faire yf ar ewer at, ve feate at oa aelex 4 wear pen fea se, aque | a G wet eh B 3 ay a salt G Alay saat aa a al ae US cal aw, ale aye a WAM SA w ak UY Mae sik oat Ww fore Holagex Ula Sas, TTT GX aT GTEPT |
-(4) Wet suet (3) & oefe ets cea a fear ora a afe ats aan feet ore, farg sediad ae fea ure det pelaex oa ot uUReaa afta aed ey ares ST | ® oe fodt ae aj uRors & oefs ved ga, sie SPT 6) 38 oe B os ae CS ater err ga fod Ga w ary sel ahi fora vet A art 80 G sei sree al Tg St Tet Vet arse eae aed aT | URearr ar UROT wet ee 122 } ofa ae Gia uRead B, cet Peafifted oom eh, () Gd aT AR S Fad We GOR A wie Mfed et oer, fear wa By, Wat ola GS wee A ey yee GT CHa TT VST | WM Gard al wea Ca (1) wa se sar S o aeare var fox ore fas S sora S sam fart aff 4 yee or fea ward ef ora ca oy forlorn weg oA vad & nde oF we Ua af of sorta seam wear aet fart ofa a dager ae Wea @ sie Gear Hon UA Gaed pl Ua Sfe S, oe fafes at ore, ¢ wa s| ERT 95 HT SIM (2) & sarfa fart de S urea aA a, Seu OA W ary att WA aa ERT AA HT VeCT aM tara ar at ae a Ft ay vera Uae ART Wa aA ware if err yA ar veel wy frontier & ud squad 8 fod afer at Peafahtia & wo A More aye wart 8 a S hs fea wa a fcr spate aftert arom after; oe vara ot vet af Sry ore ar Sry eat wash ora | aft verre ufift aR a sort 4 ahaa wa (1) oer 125 & oni faxt alee a simi afar ael yee GS we A a oral @ ws A aA Gord was, fos amt se sea F af ar ondes Het Tas, aA yar SAS, eafeted ata wa ar ules Get —
-(m) fart tS afte a, frost te S area ga 4 us Va A wed eT ag a faea, ys, afaafea yet a ara—foor, at ora wat 4 rare aed ef sik ae at Ved By whaan facet twar ey;
-(1) oH eT 4 Rae oe gen ae ter yee aft ata at fat aged oft ar agar osonfa a sre esr ot a wey wHR ert zen sanRa wht var | A Ved Te TAS Ah ar afer eT;
-(a) Ura wT A Pare Ged aren aly area afaels als she, RRA sa S Saige st vat st a Sar S fryaa He fea var st a sar S vei He
-(3) ag yee a sath ot oH wt & aioe A frare aear et sie form ore 1.26 eaeU aHAy f A zt; @) smfeat ofa a aged oaorfs ur sre fest af a wey ER ER wT senna mit wat S Ae we ae ware seh ar ae ora whee aff afta ot wae A Pare + axa el, ferg were yes tarad wor afafas, 1947 (@fefraa dear Hsq so MH whom S fae—
-(tm) “sides A ga dor arr fat Peta alia G deer suse G sels fer Ta aHly andes, uftafera &: BUS seeRG sedi, sie et ardfedl waa seep sl, det was aren—flor GS ure sides @ festa al a vad fetta S chm ydadl af av ar staf 4 alg yA 4 wer al, wy 8 fawn, wasn da Sahat G sia sie yaad rai H fee seem) afifra, 1993 4 ger oRaTfsa=F;
-(ara) ora fleet ot or Te Ua yes ate Ya (eefed unfsal, sepafea osonfaat oe 4 fate armRat & tes aif Sz; WIWR ae TsaenRTa aera S S| od afer at ora at wo A Gas ER ya B, Fame A 1.26 aca V afte 7 BI d GT GRMA (1) wei as aA fet alea ot ome i125 a 126 S sER adied HH a UT IRN Ht sa aA oS Ue wae ale ot andied far Ta AM WAT | aeg ue f afe andl faata afta & atk wear vet vifea & dt ae ga ve ended af A aera es at we—srdeertr aides ait deer xe fra OK (1) odaex, fat orden 3 ware 4 fafea Ha S Kaeo U Tit EY Tad 8 ay fot ara att S ades w uta oem, sie afe waar TAM =I wry fe amdeat gu aed a se afer ert feta ferei aferatateal a wae seit sare wy Pat H Gopal G veoaus AS al ge, aides sik vec¢r, ale as a HT Pee HY Goa s1 ‘G-@) Scar (1) 6 sur&a atte ge ea GS weet GH yd oT yeaa fea wa aides at Uecl S AA A US vert aided G feaiH S ula ay & lay sides fat oT WHat F|
-(2) wet fart af or andes a veer suet (1) & orf Peed far ure cet Prefs UOSPT,T sett —
-(pm) Tat a FS otk we wy PM Wel ae a ae YR F ondfedl a veda a wa aaa S aa ae ae fost afer or afta, sp six fet sara st ore, sik 7d oA (@) worger Ut ah, da a BIR OT gd SE A VS W Han oe Tel waa afat ot water @ fay VS Jo Gr WANT GX Gat F BM HT THe F GT saa stl fot cafe apt sripactig aftfar aet yee G we A ardied Ht wel s, det de sndesat OM veer sei spar ar oer | airs SPT | erwae aryt set SFT | aided U Gant Tecan Sl Han e Gl Felel— (1) Gel oe 125 S set 4 oe af ft ata wt eee A ord 8 a cet wos wR ee AR ate a aE aff vod af uw afaa et cal wera aeaer, zerRefe, woo O andfedt a veear at wen fear Wen F sx srafedt a vecar S amdes WS WH AA wR ate |e sik ga ae WS
-(2) stERT (4) SB ae won ¢ fee aM GH vee fost wa a sas am GS ys ater H WIT FI65 HTt SI I (2) S (8) H Vary, yor saga wRada wea ary Shh | aac aftert ot aaa A fear WAL su dea oS ae a okie ar coda S Ra ag WAR Gas eR aka WA SP saue sel far sTTT | sR @ faeg sae anfe & fe qe- 1) we set ves ao oka aff 8 oA Gad a yea & ae & fara, ort A Rerfa at, ol fe Pefeftra 4 ve a afl stent we ahaa har ul Grd 8, dager Ael far orn, sett
-(m) tefe s u dea GH vas| esei s cra or fea was err aRa aA 4 war st
-(ag) ae fe srarit asfgad ar fat ve safe & fere afh are ae Yer on uit fe vect a RATA Bt Bal S U Ae He a aH waa G ys Barat al oe,
-(1) ae fe svat feet CS valor bg WA or WaT ae Yer 8 GT ANT 84 G ST sys el;
-(a) ae fe WA op ort o ST sue (1) 4 face fost Pegaca B aed a sie a at seer Preece wart at teat S ar ge aA at aes Pe as soar 4 aT alec &: (Ss) ve fe sear ve ae OS ote at sala & fee am or fama) on Sik Ge AMT at Ca ot atta & Tage dre fest a aa G oe yaa Ht van yas we 4 (@) ve fo seri a vee em aka wel aA a van fod am of su aea F ert|
-(3) qaare, dawget & feet ae 4 om H sore or A ara He WeHa S|
-(4) ae, seat at deu& efetr a e aye fa fr tt am G sae a ae araa e apa S| Weel sie Yel we sla (1) set oe 131 F seis feet ae 4 oa feat S Peres 8 ad srt sega fea ora 8 ak were ys ae Bae 2 fe ~aciia seo a seayert ay weuw oes WF uy flea 6, at Ride ufhear afer, 1908 4 at wet fat ga G ad eg ft rare Peafeted Sf SF eeael ee —
-(pm) afe =rahita seo ue ca oar UA weet a ost GS ASI GS ae a sil F A wae Wl weet sk tsi S ae yA a pan feat ora aw uReact ae sik Veit
-(tm) font arp Ut ani ak aa G dam ae of ya wath Beohh Hl ae ea 8 a waar WA a pant feHl arp al do or sie WA Hue a tsi Fo ww aria wo S ah sian Rat arg sl del wr;
-(al) Pent oem VS sre GT TA Ael Heal s al =a soy at yA G ora sik SIRT SY PITT ERT Ber Pract wie Hr PTAA Het Ww Ul Huei, tet a ws tel @ el HT Cast He, vod aA a scm a affor en va dH fe wit wea a ts werRefa, yeh fea a ser a are wet ord ao ya set et ord career, aferght anf & fare are aa derae on afters, err is & seis feet cra at aquch ég We aa S gore oo fener S wre 4 Pefettsa S fare ae afr a weal Vest & fey arg;
-(g) CS Sar A aM a dor oS A your vem @ fers afenft eg a7
-(1) af ot SOR GABM El YHHla ATME e g | fan sa & a @ seanh afecat a aaee— (1) wet ag afta, cers var fA S ora Hl sqern S srg a Ve wae a sear HT weafa H faa feet yee a sar G wad (Ia) & stay fot yA ar Hen cal & U waa s a ve afta wate yee a sari ® ae w dauell a ae erm six fafea at wy qaearl or yas aeor Ad a lt Sr Sa WSR B wT A aftratfora fea oer | Barer UM Gara aw aa S alee at aqeqel- (1) sa dear S oe goers 4 feet aa & a dea G sudal @ veces 4 a a wh aH dared a ere wiser wt weaf& faea r et civ wre wifeeexcr pl Sit wat ar vast was Ty ply WA; (Tr) ots af ot oA tae a were wie ot et a @ vaca A et a arr aka ar watBt
-(a) earl apt 77 @ ws (&) a(S) 4 fafa yA-oro og ver on aie Ut aA a Heel HH Tera sea Vt we B; (Ss) craft ot at 125 & wes (@) & sete aA A wea of che UM Gara we alo Wn & fe swat eet aed 81 3) SW on G ae aly afer fel aA S cs cm dager sel foo orem wa ap fH va aR Wha S A HAT Wha s | CVE sa ant & water eg “fa” A OO af we fea os ik ores WR WA Wed aaae @ fae STAR (1) cess vars fet fA S coda S oper S oreen fareth aA G dewe fea var a sewelt S snefea a Han ad S faa fee wa aly sear sa
-(tm) WA GB Hal G fay, a
-(al) Tat we A daw eg afeght & fer, ale Gay GY Gadz |
-(2) wa fest ved freroa & fey a fe wotent & fer afaufd eg alg feat Ra at ond 8 at yar ot wet afeuid ca wget sf & fee eh free dh seri gat wast & fay rT SAA ERI VA SIA- we vidas sie ac S onfa wed Sy Get fea a ony, feet wa S seas bg ayaa UA we aly seat CS oI GS TAM HT ae er ver fH zenRets, sas ore UT UWA tarred six ca dra srqsfera fear war et wm Pra&t feee rae 4) cei og afta ore we wena gy fen fet ah ow oer wy Fy malar a, a sel a sear yee fod & fe eg dedicar at sider ay apa S| WeBt yGTS | Wad 8 ae se Gea H sry oust F ay wet feet ara GH std ey a oy ferent ar sree sifea ert | FH Sg aa at fear SA Get VINTT ERI svar w fay Be— (1) wea i HH TH HT ae H fae ae GH YAaE HM Tel VWIaegs HT Ye VARIA sl oy fH ve sats F TA MT Bl SAH) SIT RB, sion, Tel TAT st a a ary faufea GB HRT Gea wi S Ha et Tay of, det de aM A UA we ¢ waa s el oS we Gra wel By; ag wa few we S ve vet cas orem fe fre sat & fey ae A ma S vUS TRIER Ve erat G agarot faea fay ore, wxwered 4 HRA we aw sree S| WIA Bl WME (1) ae feet aia S wes A ape S fH ws A oom ca a a BEG UM Gara sift & seh S aan oI Ht TEeh— we dared a ora wera WRT S urea WF al ey ae del saGr In a os ae de se Gea GS WA G Ys a vaH Wea Sa Sl ANT HT THAT HT aS TRet far oT WaT | FH HM Hl dee Gd Sem a Med sa dda S cose S ons oA tee 7 fom wart wikrert pt ae ag ar sith wash wet fal ah a sre wate G wera Fo oe a wet gar a cam fed arr ar ta oRRefaat 4 GA fafes a ore, zenRefe, aA Se GT MaaS: Wey Ua GHet gs dH ward + eh ae aH fe oo ferent wast gi a ae c| Berne ae GMa sR Nn ae i) we ala, a fH feet ha a ved aM oF, we ara wT So fot ara afer & wer dyad wT GY wae a sari es a ara wy, CH Ta a vas art A aos afore at arson & fey are or Wea 8 |
-(m) fot aa ert a seat ate SG GRert far war sl, wee sie WA Garda sagan Wate Bh;
-(a) fart seat ert a cael sie G Ret fos war el, wey snazzy TTR ST | ORI 145 UA Ga ART Aen ae fase sais sian, 1963 aH aN a 8 siafde fat aa & via ett ey at oa dared feet afer & foes, ol feel qa 4 feet sftion G sp fod ora Ved GH AMT ERA HY sagan set Ertl GR 146 SST Sr VUE ale set a aT a 3 anhe RI ae HS Shes BoI-Ts aI OI ae UE fig et ure8 ae, afa vga a sree aha fey GM ar was 8, TT at ares sere aren ¢ Wa & sik Tet s aga sl, Relax o ft gad aR Wea B | FAA BRON Tecan arr 147 URON TecSla GRnAS vela cite, reorse w eg woSr w re veWw adE Y F a, ae Va vec su Mea S wR GS ws a weed fea va a, WH a oS were A wont Uecbeal GRAT | ORT 148 UHR TeeaR GT WT MOT He Hi EH su wea 4 feet aa o aa ev hh, vem on vecar al ved pH Prasat se wal G sere Vet AA ae GRA HI SH BNT| aR 149 WON Geear Gl aaa fed cont vweter a vad em ga wf S Pitted AS a, & ara & AR ATM Oe F fama vet aT;
-(1) vad vee HH sat ward et weal s a veer eed oe fear wear &; RT 150 Bo yo sfarrar Wea 22, 1972 G Vey ay e— sax vee adatte yqelle Gurtiad searkrat pt see) afer, 1972 & wuss fodt uront vecar a deuelt a zara uRadT ued oil por ary et fore var d var shar @ sei soitad seal we ary eld & sik uo forenrert at ve alsa GH yao & fey fatea wile RAST CAT | aT 151 WON TecaR ERT Fa AM ae sia (1) afe as afer fost aeant vecar at ved we vos Teh fed wa w vee & Pees oie ool S Ps yor S sie US vecan wT ueAle G fal Hal GX a & UT VA TAN WaT S a Cel Aled Vee Gon vecar G ae w saw fear or wart six fafea at ue afagfet ar ay Saar ert |
-(2) saat (1) & aes Gert fat are 4 wer wR ol water sa ore fod WA Tara ua vet ert |
-(3) ufe fea) wart vecar err wae (1) 4 fife gael H fey ae ar deros a fae we ae A wd dae at fel a Pores, wae fer cused oR ore # ae 4 fear wre at tet safe a wate S cae Reafetea Roa ef, seit— (@) Gary veda ol ved W Voy TA WA W Ha HS WM Hol II WH Tet aafet al eet 150 @ aa sewe far Gt Gar, (@) CA WR Ww uot vecer or alsa, em sie fed Sard Bf UIT se GAH vee al safe waret SAS arerty | BUR HF IH Ht Fifer ayo Ura ea fat wat veer ar ea aa aT feet aIRT 152 TI RI Ht THe al YAR Gl sora Hl avs Tet fa UT Gea B|
-SETI-TIRE
-FW GT PT APA IRI Ya AAT WW F-Word H PTI HT aed (1) fet aes are ga wT yA a, we de et wy Ree st ae Gear suet feet ft vats & fey fear oT ver 8, FRG GRT 153 PeiRa fear aren CS wiser ae sik Wh Afa 4 GHA fafea a ore) sik GET WTA WT GOR wl feat aS: Teg Wes oR afer err fot ah of tS freeat sie oa oe fire ge chad wast VS air S wa a sie we S wadt 3s
-(2) 4A or wwe, SS Te SH std ea ah fH SS vos (1) GS weqa & seis we dl waz, frat fara ot Pact S| @) fod a w sear ot dearciaa 8 ge WF yuo GS yam G ase G Mya 4 art
-(4) saat (1), (2) sk @) A feet aa GH att ee ah, Pefefea qh at wwe G PTI S we ver, seq
-(m) Yor 4 Pt Fat Ere seared ah. APR AR WI FMI (1) wae afta Gt sa ita Ss ey S Rais SA yee GH wT A aly WA IT He VET Sl, WOM WOR Hf ywo rs a ot a s a yas
-(2) wae afer a CS we G yee foe ah 4 aekt s ter afta ar a & sa dea oH sara GH sells Ved Bl USy WOR Hf H og H set sa a yas HET al CA sit & fein & cm ys Ue fA @ fry <a att 3) wae Set aT VS RAT G oe feet aA A atent s itar sfsta ara s for wes F fatea fed ora, s eenRa wR GI PT AA SM ST ares SPT| awed F oRada— su cere 4 feet ae & ale ge fh aes are es eres 4 watt a & sane 4 a cet wares yh al serena 4 wet far a ara waits area S gfe a oat Bt GM & arene ue fated Wha G wRada fa oT Bea s | ofc amet 4 wwe at We- su dea 4 fee cosa & etd ey Af, fart cRak GS ew wees of fran W eel ent wae GS ws A ga yh or ga aaa 1.26 sacs (3.125 Yas) U a ti 7 Sl, Ue BHR Gl YW GS PTAs Ge S Ge at TAA | ofa facia em ae qed FA UT REE (1) sa dia 4 feet go S Se ae wah facet @ warfed fet ala & wept agers a wad fart art aw fet A arate & fare HI OX Gad! & a Se wha HY wad F
-(2) gat ver, wea wer, fart aa a vad arr 4 oet teh fafa ont B, sett are aa Waa Sl 2a OM A GX Gad F a wa feet salt & fag wilt wx aadi FI war ane Fam A URadaT Ge Gl WoT UHR a Mad oe ot yao 4 aR 155 H sels Ge a pat al ae a ar 157 H seis AHy at oa a Ve wife far ag, Ts USI ROR WA Fars & sear S Pet seas are ce wat ams a vam fee ant A qe a at ax wad & a aenRefe am ax wadt 8 a Ge wit ay wad 8 TIM Wit ee & GR cei fet ome a yams one 157 } seis wifta ay fea () se sat at fered Ca er ary we, aM at age G fay fad ae a fay (@) CS err St sal FH saat age G fey ale ae sel GA TT Pa A Hig sides feoTa Wrar | FW Ht oa oT Witga fear WA wel fet eae $ ony ea oe a san foal fread A waa or sign after st cl Ua Pacam ww ap W iaaed fe ar oe sik se yore ufe sak F wry or ter fear vars tar a alle st dl ws ieex WI WH wr ee fear ore sie afe ver fear vars BS S Ha at a we wls fea aT
-QRGT UTE 2) FAR GS gad a ae age a or are fad aa o kt G wars A ay WHR G ard at foal af we veal ae ae aelf a se wae suf a awe late d at oer) Waar dyad we S sik aaa vertanht ehl— feet aio S wre weyfter we w aera Paka YAR GS PTA H fae wey Wor G wid Pyat BIG sik server carat eft sie CS ytert GS Ra H ae VIKAS ERT BM srs yor SF, vara) we ated, Cat a GS wae 4 ey yo G TA soraG flee seaearel ert| Fw a ey eT sk quam fea war fet a aw o fae squetha were oe ay & yes feats ot da st ore sik wear Ce waa wy, Ue feed 4 WS afarel oe we wart oe aie Ue Va SG, cher fated fear ore, ya fear GAA | FU b UIE H fy Wa wy wan ors S ie & fee to wee oN ToT a ar var afta framfe woadrt ts cr a ge ofa BAST| Glam as yoorsg ot cg & oh free yam ar 165 4 fate exw oo vas qd a fhar var al, wet fetta S sara ef orn 8 ak vas yam @ fee vera afta wafesetm oaert | WA Cal THM Bl WRT STH sa sea S yah & few aederer err vata aa Aa, YW H THA Bs, THT TAIT sie VS afd aH al eafaswal si, ar Meas arr eT | W-ua- SS A qs VD ser se oot Oe, WS cetiaer alow S foes awa a TIM Set Hl seen BY ora | aor a age og wis (1) se os 4 Ae we S oree ya a fd TA TERT al var frac fret vp a site utbarst S age Ht or wad 8, setq— (@) aio at PRoat a se Pee ara;
-(a) OH WA rs wars A sora ea Bl, Hat wea, (S) Val ah at fora cara A apr da s, ved W daw a seat fast wea, aw asi & Aaa ob fae wegen ae wen a unt & fe wad Cleciktaa et ot sit areRrpr weet a VE h se UH wy se yale fy oT Wad |
-(2) WR H Jaa & wi A aye ara ole ara fog ot foe fare wa H aay F cg 78 se ar & seis ata a feet eray wafer fora cat alg ale A efter S forte ae yer 8, 8 aera ent seer far oT Baa S| Proant afk FRI 4) os of afta PRA wos BH sor of yas oS 4 afawa aor fife ats afta 2:
-(1) Rafter wiser SST, 1908 Hr ERT 133, 135 Bl 135-H H ses We Wea sr 3) SH oR @ oie ay afea afear a free sel fear urea ws ap fe Pecan ave urNind sient at ye fara eet ar ore a at fh Peoke a via gard at wt a ae a G TAM G fae Tea PAT |
-(4) PRoant ave ont eed arent aor VS ave Hr VATELT HY Whar & (aT ot Med 8) afe afar afet wept ger a Sas Ue se HT ATI GX Sa Ss A PTAA HS OI TAI ca 8 ae wee fae vata vfayfe vega Hear eo
-(5) soar (1) 4 feet aa etd ga a, fe fae ot cel frecae fear ore, wa age B GRIT 172 wT Wafer a Bat ait fal (1) oo fronrart eats at cera wafer Bt fore ats oro ft aftafert 8, aebt six fat ae wea 3 |
-(2) Refers watt soar (1) & aes gat sik orem (6) & seis fast S ya ertr—
-(m) afta, saat uel sik Gas seal H srazasy cRem, WS FH sds, Gert sik faa arm We ahr anor far aie yer & opp fadt afer ert wart sel far or IPA; (@) uric Ret) & sitore sik afe afewal qua et dl sap adit mS vuacn (wife Gea ERT afd Goat pl wleae) sie VS wy ae du, GT gat sort Hwa 4 SH wr A sas wiles a wad H fey arazaH ei (T) aia SURAT GH SEPT | fee sere we S sony welt wet aeqy | PORSIGW 1- Sa SINT S valores, ve “HH” ar Tee Wa va ales 8 8 at wa al Mary 2 wa 1 } where, Axt aa S wer A ge wae orem fH ae we aA Ww Ul Ga s, are aE (mH) waa st3A SG, (@) as aes & fot weer G aH S, a
-(1) Fee a Tee A at St HR S ey aor’ oe Gael a stat ery, aa wy Udit ara S|
-(3) uel oe v wota dete ahtyet ext ap a og sik aia geo sftort a wil vaya ¢ RS Gap VASA Bl UT, Tel Sa WHR HH al wet water afta ar after A as a areaer efatl & |wa y afamdt vues 4 el a ufe suas a fog a afar a vat vieeta 4 fama et est veo wae ef we a ap at wel water fot wa vera afer at stra 4 erst or wad 8 oY Geet afte ar aR oA al BeasH st -aed we of Refa 4 os frecaq ait sow 4 a ore oT una & safe a a caf val vee car sik a alg vara cafes Gaal sheen or ae oF Gr Eww aT |
-(4) ta afer at soe (3) & a es fet oa waft aH aftar eaR rcat 2, fafea wos 4 we Fa-us ( yea) GT tery Yow SG yaa erm) Pred Her sie VA eraatr eURseT aR aR GET si Tet Hel stfeat st GA wed HT) Byear waar steer A ay wa wafer St GT aft a sit UW saya Tet we Sa wed Se A fama & fer ae erm wat afeat a ah a same oo fore niient err fea oer sik d gySd yAa G sore & wr A age fay or wat Stadt @ te are sik cia HD gal- afte S fet dn ad aH gat, wei aw da et, fafac visser afecr, 1908 wt vers opel A fey ay ares 21 GH PIAA 46, 4e-H Te 46-T q atafia ta S waked do GS Mea SG WAN wae al sepa s nes al aA aed a oe 3k aftsrat ert fer wy fay ay ofa st ea 4 os CS yap al waefa 4 det fear ure ot fe aad Sas Weal a E A at dan t sik Gan soe PRI GH Ware F Vit GT HHL (1) wdaex Set VA wh a res wee F qos H ae sora ee et, HaBX lTha s|
-(3) afe sora at rar ar ya ms Ue Gat & fesio GT ve are al say & alae 4 fea wre a aelzex, serena, SRT 175 A ARI 176 H VITA DH AGAR HaHXl Waa s | @ se ey tt forg wh weal & s eis wed ey f ore fafea fear ora, dee art yer S wera feqie G ce ay S ofl ot wit sate G fay fee ge ofea was, Site o Pat foe afta pl yee we ¢ We es W at EM sR veH ds a t H eer yw se aS a VA WA GS was 4 veal gat fay aM & de wi eft ent ea vel &, YIM Ge &@ fae sige Sr ak wae set sate cH vee w aff fart ora afer a a car at at wae UA sae oer 170 4 Sfeahtaa feet ve a afte yimaet S age at or wadt @ sie veer Hh ware fos oT SaT |
-(4) vee HH aafl waa eh ow WA wee GER w Wh a oS aes A wore HF fos gar & fay wey THR HT ate S feet At ard S yaa, aoe ae dt ore a at feat) cet as woged afs ont iva o onie ad Hah wes wave was fay dar a et a cet feet Cet ah or veer at 175 & seh Ware far ola & det Helaew War GX Gaale| ora War Wafer a gel sik fast cara yor feet A A feet aa S ae ge of Hae F-Word Hl fost gH pr VS eater al feet area wrae wafer 4 ata a fea Hl Hat se lat orp Tye ge waar ze: ued ue fe fed quan ar vom a ae saa (Seal wat wd wra ued) ak vee wHed Gers HA, al Gad ER seata sl, St aN H oes Hat SP yaa Sr! MGM su } water “quan” ow ae oef etm, at we are 172 4 fea wa a Reax at Prgfea— 1) oe fot ae S yore aH ay sor e& B, sei Hea Sree ERI () aftart ot fast ara or wrax wafer ar Ue safe & fee fori ge clad wag, iefax fag ey waa 2: Reaax S Hat, afte a usa AS aH 2; UR sie GIR Ga, CHa Ts sk a GT We EM, VS TA SR ATM oT TNT an Pe oes se cendol or fares aed a Ut we aida vam GR Wa s oT US ait m ue ef a sad S Ut fost alecal ar yam oe wad & fe Herer VR WAS | wad G hat a sean S sem H fee Helaex ol wigs wat HTT |
-(3) weer waa-ara we Relax ar Prafadt at preva ser Wea s | ORT Jat or Alea 4 ¢ fear oe sie VS spades W ot VS aes GS wegen F Holger ant use a are F fat A waa fear oT Gea 2 | ued sore ue fe cet Oa get ot fey a S WW ary saa ares far ora & al soa ares & festa G a ure & ae ols Gea uN a fy oA we Ver sree wa at TET | sagan uRada aed se ant & aes frgat Retee | eer A AML ett | ©) Relax, wear S Pasa & oni ved ev oe ae aie Wh aaa, feof aw faae-wa Wed Hem, ret Heiser vert WAS | RAIA BM GH Ys Sel Ua s a Gad Vr wW ale sry Relay frygat ge ual s, ule sear ae Wars ef ora fee steer, UR Stel, oI Gata afar, sae, sae, Tae ato ar feet sam Reftoe G ue S sera Ta ated, sca oA G great foe afaghkt a vfanxe ar ara ae Hl SHIFel NST | OM G aiid oe, are a vant ay oter S a fot gidfrahr GS ae ga sik fort afm, afe arg st, eg 8 ok Refer S om a aa w oe St IH HT We TEI art at afet ert Urata 8 Gad oes H WA IH Hl god mwa A waralfora far ures sik wy aa, ae ale Sl, Sfespeat at ¢ fear ora | aR 179 Adel Sl Wiha sa se > aqER wR ce TT S go Haifa aye are ay cat or WE aM G yahorned age afrart w it vba ar ager jem ot fated at SATS| art 180 AMd se Ute WAR! Gl ayelt— (1) aa 170 S178 aw 4 cfeattea viet or ar fet ore fee fafea fess ore | Prat G ys a HH Ht wa sues ar fast GH od ae fear rat BI oe Vs BS age ara arf rt 191 fafa viata gene @ freq ay a oral (1) aft se cers 3 oi se a apeh 6 fay ag oad wes es 3 i oa wag fet ara afta Hag a ue a a ae, TAY or wa ari fate viata we cafeendt we st: ued Ue fare via ar afaca yan at weaufer at dat oa MM de eh ot va art ott |
-(2) vesu tsea rs & ori ale afer aft ert cy sauhe fey viel gon es, det oe CH WafBi eHatr siks fa ra GT 182 WTA Wed at AHR) are 174 oT ares 177 } ache fot wee water H at 7 at 175 & ois feel ah at cee w SA aT yee aera oosex art oT aT oe
-(2) Veh vate oot, fafa vier dear, 1908 al ye sre | ares 21 & faa 54 4 fafec Vet S araiat Ht orert | R 183 Oot & freq aot (1) wet oe aa, sa eae S onie ga Hw fat ah S aa 4 afm S fs fot afer eer a sab seis ara oy xe feet afta er, far wars a HHrer Va G wad VA aa ol Byford Yast G yard Clg a seedy ge Ua s: aed ve feet era at yer set fear oer
-(m) wet aa fod ae Ge a sf Qa a wa waka ar faa fear oT gar st; a
-(2) ae ofa, frat foes sore (1) # aefe nea fhe var st, area & festa 4 ue feat & Foe WS after, firrar de ge ath wat A aa an @, at wiftt a & fag srgat area. sift SPT | rr 194 fama Gl SqaeN-(1) wei sa sears S wuss S ons feet werax wafer a fama fe fafafese aed ey srefaa fia ot sequen ort aer— (©) fasra fay or 8g shat wafer or fray;
-(wm) Oh eas aw sparta yeu, wera yer sie alsa Ye,
-(7) gece Wea yor, ae ary sy; (=) facets, afe aig st; (S) gorat a caer forrat age @ fey watts ar fase far ora gftac sr,
-(a) areata faa ar fedie, Gay six wa, siz
-(8) VS sre flat fore fe Holger saz TAS |
-(2) wet fasea fey art 8g saa yh a aoa 5.0586 Baeae al get STMT (1) B aul vat Vea GN Hl oT Weadt & fod aecian fas 126 eacae a vee alm H wyet A fa TREAT| STITT UNHtI ur l & VS gaara fea wr Waa ware sat et ure 2
-(4) sqehwor FH vp we cater at ater wes oer | SENT HT ATH GTA em isa 4 fst fame vedio a oft Praia wee WIT SRT 185 wR froart arrh—
-(h) HAGIY Hale y;
-(a) devia, fore wrafts Rera a, @ cevlerae ar arate;
-(1) 7m ao aa fret water Roa a, 4 ots are adatia aaa:
-(a) afeear rfaarels | fama oa ak fad grt fea ore 4) v we fas, waeex eM a ves EI SRT 186 2) ag faa voor a wey GOR G qraieat w fore afergfed ara sane fears A sei frat wRET|
-(8) Horace BI Wee Hoey fot valet aro WY waa—aaa uy faa ot xeftta ae aad S|
-(4) wei fel fla ot saoke fer S afta cat @ fore wfc fear var st a uel wa a G oe 4 afin & geo waar or ya faa fear urn s at yer fama @ fer fafea wos 4 wea sears Peta ar orert | RT 187 fara ar Wear we afe afta oh eutts, firear fama fear ar 8, d wee 4 fama aet oIaT F ree (1) ag aert al tS Art fer} wee 4 ag oder Ponta ao Sst GMA HT WaT Fal PVT |
-(2) set VA oar aH, fora fee faa ar sree fear wens t, alg stefl set ome wet Se at porer CH ERR GH sale tH at satel oa & fey ares S Wea F | a ERT URI or wa fear ort sie caftswa we GA: fama— (1) sor aka fee ay afer W Seer sel Hr oR or vdhe weed Ged wT Het Ht sea nore rf, sik Uh SRR Ga aed 4 aftr ett we weufet dept Yt f ae ax at ore sik war alec ye fama 4 sora eat sik ya fama we ee A eh areft feet oat or at er sie Helder ERI SO WAM G sas S ws 4 aye fea wt wa aH sum d yatort S fare ve “fears Bre’ F dag do ft a PI OT OT TT fea UAE wa os Ht ty oat Hor are fama & faim S wad fea Ra sah Ys oeeer & Gey 4 a fhe oem a wy eer 4 oe at ore aie aiase we aafead onfe a arya wont grr ga aft or ert fawa— sei feet agafea oia fenpaafr a oeronfa & afer or feet af 4 sfter sp a fea se dea S wore w We oe h ea wa st G lH Wawa H wre Hl Ga og yas Hea s a se Beaa aeeas Waed feet sry fares 4 feet ora suse | att ey A, WH oak 4 aren afad fama @ Ae A WS afar S TT UA ofa a oaonfa oT a a, aH Waa UA HT eHar EVM: ag ve fe afe ver or oes & fee ve S afta afer e a as we as oad S sell ued ve oe fe cet w aftieda steft det aft G ua H Se IRI G seta aaa @ OR, yf vel et ul s, ce aos ERT oT a ee aa wd ve valor & fey oa wT ay qe a wa ee we fama SI SORT Ge HT sdea—(i) HE alae, forest aia a A ara fir ot aand oe @ fey aeaex ot Prafeftia srr wear S oraies A a fier STIR a VT STIR A OT oes side SL aa B (@) say S Hee FAM He H fey, faa veutyor 4 fatsfece area FS Vit fl
-(1) faa at iar ot arre fered wae war Ae, afe we at
-(2) afe SIRT (1) H SAS STAT GAT HI TA S A Herder fas ql sured He ST | arrarran & fey fear or sored Ge HT aMdaa—(1) fms feaio B dha fea ace for at waa, aaftedt a ster por a ora arg afet feraar fea Ce fama S warfea et ver a, te fae 4 fat cere ahaha a ve yaa oe a dae oe A fet gfe a TI We ve awa a sont ae & fey ange Hl sdas GX GH BI ware wT A Reg set oe dors fH SS Wh afrahtam a gfe S area aeam af eg FI
-(3) wore oRye 4 Gee | seis ved ev ge oe & sels organ a Peta afars erm fara at ofte—(1) af& fama & fesio B dre fea a sata we art 192 aT ae 193 & aia ale srdedt sel fear ore & a are wan aided far var at sik oe senhtefa, aga a gis pe SAT | al porrer Ae of argata Rtut d Hem ol fas al yf ae wa Ss a Va sree ¢ Bod 6 frae cel w g Heieex UW ayad grr fama ol sod far WA ae 192, or 193 HT ar 194 A fod at & sta gy ah, ufe weer a ages, Ue fh Rafa a, a ver faa ae oT ORT s wads Asal @ feeq aal ar ae—ate sa 193 S oefs ffl ua S aie ae ardet aéel fear ore 8 at fama at yar ad a dated aed 4 ofan a ale a wasted wT are afsta Bt wey | fama Sl WMRKGa-(1) at 194 H ope fat fas at ye S yea weex, fla Hae wafer se Ve afer or as, fore fama G aaa ar uifka fear var en, fatafaaeds eB y faféat woa 4 bat al Ye YAI—Ta Yart GT | Seay & wa 4 verefiad Ge save set SNM urrft ok CS fesie @ sel og fara ay gf at wet er WAMRWa wd al wl Hen fee (1) saaex WI was a sa Aika fu ae afta Bem a ada afar set on, fart wafer & wat S ser @ fore wera sat Heft fama you or fafrarr— wei are 104 & oris fet water & faa at gfe oy at wet Bt,
-(m) vier a ara sk dye WRI, afe alg ef at EWI ae fey:
-(ag) gern, firaat agelt & fore wafer ar faa fear we on, wr ya HA w fey:
-(1) afeety, afe arg 8, or ya aafaawet er far GAT | sitar sitrarht at weet tage ats ofa fat ah a o ge cers & adie feet ap, ved Wat wea oT fae a wel ora wuts a, Ua seas H Gus H AGAR FY see eg VM Ja, GA saga Bl GI STINT GX GeHal S UW HM BH s We OT Ge a 23 S cose } ots ved gy yee S feet Poko o Wet oT YAM h Hea HP wt Fy aye ara fost sas Ht age & wares A fet Rafter =a 4 ole ae a prearel vat ert ae & od Qa os eh ym S corm A ageh & fey fat afta S fawe se TIT H aI HAS Yo GH GI ad as aa Hl TA T ao aT ayeht s oarl yrtas HN wean & ae ta yas fey oA w areal Ve A urerft sik Ger afes, foram fame OA areaet yw ot way fh, ga dea G fost area cual 4 fat ga G sd gy a, se yoOR TAT HT TA S AT HT Tye G H fey Woy VRHR W Ae qaY HL Wha FI ara grat fata uReter ae @- sa seas $ seis gai at eh fat ef S ee A weed were arort o fet feel ora afer a wit oat G wag fea wa ale yaa faftara oRetea + Shr | SAY OT AY SAE su seas } wore yuo & wht sad oie ge dear S oes eh @ Ys AMT Vat Sy Bye AVM GH FHT H ws A aye ary ay gaa ww ay st
-SEIRI-ARS WRG AMAA HT silorkRar sie visa fafeet -ararera sik Word wares Bl strana (1) acasa yaar fet fa a fat aa & elt ev wey se ae G v ase G seis ved ey alg fafder ~rorera fo saci w wear Ta a ordaret ox fear Aah GOTT| & wap as a se esa GS oeis— (») wg rere fede smectt 4 fatatess fat at are 4 afterRar ar wart set (@) ate agSe Sr A 3 4 fof word eae a word alert 6 ht oy Wea st ae S wT 2 4 fafee fart ae wera a arelaet we faa set RT |
-(3) su dear A fest aa G sta ay at fast oety, yatert a frsares eaters ret feet Cel arated, WIA IR S aes oa afant a waa ef sae ue sie CS ett arael 4 fora are fargst ar Rein er far ure et, ae faeget Reva gH wy a vas ys, + Hl 7A é ok wa ce fe ra Renta wo S sper A Bet ETI WA sdle—-(1) ada squel S wre 2 4 faite fat ae wel wa a oa4d oRe fart sits ares a fat S aiid as afte wren 4 4 fae =n a sffort at wr aula aX Ud 8, vet se age G wer 3 } ura fatfds feet <a a oar Err ta ores ar fear Re fear war er
-(2) Pefaksc vata & area A A yer ater ertr— (@) Rafvitsee rfec t, 1908 GY ae 47 FL aT (@) Sar feat BY set 104 A ar
-(1) sat Gear Bt pera apaeht @ seer 43, Pa 1 FI 3) sa arr G o eis ves ate ake fea are H fey uRear aw safe, adtefa ares ar feat @ fear B che fea arf fedr aMitet—(1) wet ade age & wre 2 4 AR feet ge oe oa o ona 4 or apa S|
-(2) act =e fad onfier oe as ae fear adi oem oe op fH Seer wae set ez ora 8 fe araet 4 fare ar Rar Wea ST S| forae free ofiet at wal 2, @ festa S 90 fea rfl) wiry ate @ fawg aol arr 207 sie 208 4 feet ga S ate ge ol Prefered fot arest a fem & fee anita: set ert at () Sa Gea & seare Tae | sels fea war: SOR OA UW seoHA: (T) Geter & fery fot wetar va at sedi Ger:
-(a) Ye @ fae fat wert ca a Ser oe a aedior Hear. (s.) fordt stefeer =ararera mY ATAet aT wfesea Met:
-(a) Get Car eresr or RAT sia vega ar zB:
-(8) veer a weafa BS wararera a afeaery err wR: a (@) vet Ver ares vuelta ar cafes 4 oa fee war & uy ve fe vouefta a cafes A uRe ores S ger veto VS ore & fer S dh eM Ud sam Gaels A or & fay, veel waa fs feat weer at uRafta set fear ore | (@) WH aera ar yar fea s at fal eer ses Pea ael 8, a at aenReta oRve a arya US ares TRA ae Una & re ae dlp Tas |
-(2) afe fart ata ext sean & ae oy wet va a dl uve a orga of fear wean é WMG vat d fray H fare wae ve afta far ura @ fH, wa sa INI | seis HS wea va a at URve a al orga G aaa ¢ fear vas a Va Wei Ua oT, GA GS aR GS wa Git eres G fee wet va aI OM GH Wao, TIT oa Hl agen wet ¢t oer fl wRET| Ree at YAfdctast GH Bad) weve wien S a ase feet wor $ welts wR (@) fost aa sie Fecaye AHAeT A wet HY Vrs, (T) SS AI VAST SRT |
-(3) Jafictes we oRa ares yafdeitfeoa set feoar cert| @ wae ats fear or wea 8 | ame a saRa ae al fed (1) wei ove ot ue veda & fh wa S weedeat BW S ART 212 fer Car Sea SA SP, cet ge fH Act Gl UH Wares alder S GAM a wea MH G ott fea a fart aa fet S GER wor slaan ataR a aear fe de o wa F1
-(2) aged a eter or ou frentiert sa dea G coset a acy vad fot ae sha & ada wer eA ae feet ase a amet @ of a aol cach AS Pola S fee aay S okie ak Ger amar a tS ama @ ot of Pola ae A wer foe wor aie G gael ee waa & a fe sae a sae @ at H VS wore alder G ase a Waa & ae Va Ae TAH G Gf a wa froer wea 8 a ge fart ora wore start al, Ul Ua Ae a ae G GT ar Poa aed A waa et, Pee & few Mite ay wea 81 Wed WON Hag Asal + savy waHR Sse sa een S coset ow caee ae RT 213 Ta frase & sels Ved BY Woe GaN Hl WA Gare a wre wert eer a waa fame se tear & sets were fret are 4 vetpre sara oN TT | fafact uffrar fear, 1908 sik ait afer, 1963 oT a, BATE us om ge do RT 214 EN @ sae seh srg afte wo S vasa 4 a ad aH sa dea & see wee Te, yews a areal oe fatter wihar wfea, 1908 sie UR afSfiss, 1963 G SII APL art| via 4 afrafiacan & preor sneer afar vel Shi fet word aftert err aka MRT 215 VAI, ANS A srey sara sry areal 4 ale, ae a styaftaa aa G are felt srfler a gem 4 ad cm veer a oRafta set fear orem og om fe RA aie, aly a aftafacar OG add F MY GT SAA A BT BT Mea et ara ee su dea S seis aia awd uM & fore sri a wie fet GRIT 216 Afee a sry afters at Peafetra a 4 fest Aft S asia wear ot wear 8
-(m) CS afea at st cay forral ale aera oa 8, a (@) wa afet B Gare ou sifta are rare WIM GH od we WoReS SH se, BW (T) feet Perea oer oa are & ae A, ot wet a ae @ afar a ora yes
-FTP, TT
-(a) Rafaat vimar fect, 1908 4 wars at ater & fey ah wea feet ara As V1 Were “Rea ar fara at farreaar ay =a Prifa ee at afer ae) sri ERT 217 su tem & vast A fart aga H ate ee fh, oRee oT fos ora wor =e OF WS Aa cet sareht wet ar ores a we afergerr ot faearesran ar wet seer a, als afer sei ert seara—aitas wantot Wied & Baa BY we es Ol Mad ws wor om ani o dally wor en a fat wee Weert err rac 4 we ve fad qh at sa aea & eth a fad sures GS ary em @ oe ERT we Wert oe wadt & aie ett wore foe offer af xqe a woreda aR wadt | wed & fier wart wit feet sie aol, oe affaea 4 fae at art & acta fea GFT | ont fafeat at ore, & seis ved ey Ca cla Gaal G wa f ore ga fea mW awa wae fT ah uy Was GR Wea z| Pea oe sik ufofeftar uct oe or afer su dea oo ceia sat mh wi oat S ais a WH ote S Tas GA Paes at ore, w Perr S fey voces wat alk werd @ feet art wt wenfta wafer urea as a sHaRe er | am & yao F Patera sal 4 Se sacue WF at ToT ws Bacay G wy F al oh (®) sit wesc sie Rraage ASAT,
-(7) ferent arg; YAM sift at agent at Woes deo a cess woe fot os fA S ona weg RoR, WA Gare a sy era wert ot ea a wae ERI aye ara few ore, Gam, for Grea AMY Ge YRMSRT HT THA ST | saa Cas det de fort yale sea a fet eA ue arto fet afta o CS waa & aie vet Ta aA FH Sas a al yaa sik flee S Y ao flare HPT GearF | we at, fina omrta fea at wea six foxae wo enfte & a aie oo we oe & fore Hel UT WHatS | rr 225 UqHangda ot TH Gael HT WE (1) a wor a ae sent a tam sa
-(2) Tse TOR & flsg sa Us a H sore H worsey edt a eM ae fod your a Paaaeht & see A weureyda fay wa a fHy ur act fot aa & fay wy ae a @rtasrete slrt | 225—m des oriadl F yet or fair sa eta 3 as worst S ede AR aa SO Ea ga ft sa dea & sete feet afer areal 4 Peake & fee vay wt eat at woe—vat fire wor va ahve far 8, Ht yferaten srazaa 8, det ge et ufooten & fey we weft at Ua ae eg fea ¢ war | 225—w fare afar He) vei sa wea o oma fox ae, ona, gate a ora ora a fort yet va & fea ore a ore 8 Ue Wel Ga We oreo oe G after a aa ae hres ER wer va fea ae at aren 8, woeglad sp ert hae at vfs ade ae H ae
-(2) vet 1 aS dase asa fea was ak cea alee aria a A ws cet w adae, wed fea ort weafed 8, pl faker wd yea Hsex a wap sfeaan at ¢ fea se) Ufa ar Wea- (1) sea FS fet ae vase 4 a ves okie TA wa fae 4 fat wot at m ald ey of, aelgex oH vad eR ww WA aia, oe wou aor ER art & fay, Wet PMT | wey ve fe Wh ade afta 4 os S OF VE ee wee, sqafea orfa esaafte om uifdat er ve Tee six sry fest ot or vw Tee VT | Ue Helraex wT Fo vl Ge SI WAN 4 Bl, Hl Baas werss qeecy we soft at fart fret & Gert a WARY aei 8, TET G WAR erm Helgex yes sel al yet wet a ae aferat ar yar CS ase a ae | TTT 4 GR Ba 8, fers He lge Tay-wA Weim Hear fade so a wafsaai_ werss qacex feta seh WS ari A ais ah wd we Ww sear aa & fore wid & ot feet fel or aelgex a Ue GT WAN wep araRa ve S afte ae fre warereat F ae we ef cet fol vero err Ce wares fea oreht sik ve ef Pcia err Pofta fea oer | wa oe fe =a @ fa 4 wads 8 a ae ores er Vas Wy wert a Pe < WHat B, FTV crit sifamay enfe @ fee wMRA-(1) ag alta vi (») wa at fart adutre use (arts ued), va a wares yA ar afer Hea & a Sa SIT A Te Sera 8, A tert ae 4 fate vec 8 a
-(1) dediear ERI INT 25 BT at 26 G aes fe ay fat ores a es a Wes Wart a aeit erm ut wes (@) 4 fee feet ae 4 we sore way U Ha Hel ErT sie ca gor wa U afte set et sy fot sear arse! 4 ura GW eas S Ha ael et sik tla sore way SY afl Tet BT | ar yarrafed G wiaxa vet @ fed chp wast or serosa refed wy vac fret ore fafer & sete fetrgda uRPMa fod dar fers al oH Grex qe axa Ss aft vgara & ur fafeget wer & feat sera 8 a wa devieer ext sa yor awe foe we, aft wea 7a a ec Ta yew Ga fers @ ford vH sore wu V sal Ht el gar at Teticar at wa 4 se garetts ee GS ay at WW Get sik sce HM Tel Hl YH oa, tse 4 fed 7a fart soe & feos aftators & faafsta wet S| fakery wo 8 gat at ares sik ser @ fort MRA (1) ag afes, ot fet ae a fod fart uta& f lat ared 8, sca Ss MW AVM HA A oe 8 SUH AY Hl PIAA HEA aor fear ett ut cee fort tt Ra & afar forse ge aA a sea GM GB PRI a seen, s Ga S vasa GS seh arfl st aaHar s she fel we ares areal G etd ager faoTr War t | Waa BI srafara frat ar Yaar snfe A WG GM We MRa- velo afar at
-(m) su dea GS sore S seis fasgel wo S sea gre flan wa aay vega oe ¥ fret Yea 8; UT UI HRBTt; AT
-(1) wetrer or feet sre word stert a oa cared ot fart aA ar Het se dea H GIT H AIR Wa He A TEN Sle B, A
-(a) fort sittert a cle dae at at 220 4 fafafes fat WT ae at ae F ge ay fie eh Ww areas SG at as dm a sl Gad 8 WM GAM a sel S qredy srt sea Wiets Pre ait sare araa—(1) vers srgeetl 4 faite afafaas vacerr fefta fee ore €1
-(2) suet (1) 4 feet aa GS att ay wt, WS afer S feOSe frsefo ed we wa sat TST
-(m) TeRraS wey 4 US feel ssa | OT Wed WE, (@) fat afar & wd wads a cep see won wr S at wet a wea a Tet
-(1) os spa afer fered Gear sfefaaa soaifer, afPafert ar fafete fear war
-(a) ve B ge A foe my a wes fey we ae at faarec, afarwa,re a oRoT a vet 4 afta, Wey a urd as ser sp a sea a aha fin aor, ep aie fed ar wart Heat Uae & MW sah Wey A HE VIA BM Haast, a fat seo or ar 4 Pata a ote, Re, geen, acs, aera am, a vecS ‘area alg afeght ar frra 4 fey wy feet are a aeg of a, at
-(s) fat or ats fara, faa a enfta saof ra, afhtcrt a sy a AeA, we aT uy fet we affiftaqa & oris fel qa, are a areal af ford sea Tar ae fas, faq due, feo, Myfedat vd aa oT at Tea afeeprarg, Was, Aes, ave sie sqm, Wacd zifed, fear wer vec, faa Gar fers, Gare fear wen afer aftckae sie ore after afta sitter a sora afte ot aftaferd &: wel ce a sa Gea S suse S send 7 Bl, SS Ged HS teqey wore HG sel Ha He a Heal VAs TT sie Taq yaa oA Ve ws de fe ga wea H sells ae feet are a areal S siflania a el os | arina oriateat ax dfear ot APL SH(1) su wider A Ger aren we S usa & farria VR Ae Gr, we 3 ate, Gen, gafdcitod a ager wr 4 ef, ar fates wafac at & carat S ager fa wer, at oT Ww ary en, afe ae eso ORa a eh ert dea @ seis saa we 8 fod worg =e gu fear fear ore, Va west G fed G we wart fate a onpere VS Rafde ssrares err Preaeer fear oesT | weg Ge ae at Med) wo aor fet wears a gw oS F wae S fay, 4 fares at ure, We oar (are ¢ coral, oRadat ar ao G wa A el) G oes wed Ey fore ge saga Wasi, ward) SF: ast Weal G Get Val GIG | ved ste 4 fee alg ofeag faear sat ef a oa qe oe sie set a fey Fas sa Wal BI
-(2) qdadt afeat at erat ue vider ward sret feat Ve raat 4 Peafekea at vt aan at OT Wat s— (tH) URve & sega sik aa Tae HY Sar at otafe sity ad; (aR) Pras & Prafeer at far, viet feret or fares, Prater ote sre, Saat ATT STRAT Ht ia, sas Fert sie saat warera vistetar ar sexe os ar wfspar, aoe tsat,wise r,
-(ard) fear get ot da ae, seat suf car wad set al ufbar sik vee ward are Sra ceed fey ware at ord are wre aT az, af A gat a afer faarel & sree at yf;
-(i) User Seer, WA waa a sea wire wien ot a wad fea eof F Ram, oR sik foc at via ford saat qeerl, gar a wats cad H fay ysrar satacanr aT 2;
-(ee) Ferd @ Peake & gra ford seat Gear, oRer, Poms sie ware fe,
-(ars) Hered a ora urdu oa GH oe Hl yihar sik weal fas wipers a ( are) IM Pad eet sik was t Geefeect at yf fees ot oRRefeat at ena aS at. AIM GS gH see GMA Se n VT Ha z:
-(axe) fart ua cared a feet ah yar affa S waa qoes 4 fa aoa as Agha vier oie teh gaat a oral ote we
-(ates) oral, set sik ora artareat Serer sik afta tor S wed via rea ga dea & okie fat ola Ge at far a 2: (aa8) Holey ERT Vee! eH, VS tec! a Menor sik Woy GOR, WA Ware six wa WER at af S s ilad seakrat H t dewelt at wfsar, (Siees) WA Gera ot Sy Ta AA ar a ides, anddt ot peor aoe feo sik WS ( ae) sa eat S sete afarRar aret feet a ffarl a weer & ada sie ord ERT SAT HY UT are wheat; ( oR) su dear @ seis ae, adel, welaua sik ora aaa & ware A dt
-(fra) fest am tare a aa eitta wer of ah we afeat sie, crent sik (sa0r8) ARPS, FI ue a Oka six wat A ygsit sik fafser at gegsa, Rraw et BT Went At a AAs aa ae;
-(ase) su Gea H okie a ora flea SRA Poa saa UM at oT es oT Wad aT & Wd dH vat wt wet os ap fe a gu deo GS vasa G ager fawied wRafta a Urerenftc 4 ae fee ord |
-(4) S84 on @ see Raa saAe wo e eo & fey ve fafa wes faferet erm fe alg aed Wt Gea VectssT SY, WH vooies SG EM Tel ora oR | afakad waka wore wa S ala orid Tas | ERT 234 faPrrrach war a wfad—) sa sar S cosa} ik gee Sra 7a Pra S aris vet ey oRye we wer Oo Wo agias U Peed & fe fahaarga aewalt t Be () sa dea & ache wet vem cat ok erdafeat S wae 4 werd sere alk fret;
-(1) device ak ars deticear @ oder fafea ee sik carat card, wraraes six sraret Rieaat 4 waant Prafed faut at aw fery;
-(a) arfrat creat at arqeita ort jet at wiser,
-(3) VS ora ae aT Prearaeft art fafea fed ari
-(2) SIRT (1) B opps sare TE eA fahaat 4 fate ar ser ert
-(8) su dea GS wR eM SG few Hf yaa, woed wees Agee, wales Agee, We Ayal Se YU (GI Ten afieka war) Fraaraeh, 1978, Se VT ae, fora Mt ce 7 ga tier GS vorra S sets el Ss Ts dH yar A we os aa fe se aRT G seis ANY TY faherrr farafttsa, oRafeta ar uferea ane ffetd oare | We STE (aT 2 ce 230 efag ) la ST Sra a aerrars (FIT SYM, TF HT ) (FIT SACRA, TT HT ) GT ) 7 | ARG TRAE ywerar srfeiray, 1904 (at
-8. | Gee weer facia wee feat ar ary, Het or sifeifaa, 1950 (at 1950 oT afeiras RAT )
-9. | gaat vacate Prem Fug) are eT
-10. | PAR WAT cus Yor Uae, 1901
-11. | @ WAT aH Hea won Uae, 1911
-12. | @ WAT aH HMA Wo Cae, 1915
-14. | SOat WT word UR sferya, 1922
-15. | GGad WAT Wetec aH Ye Yeu Uae, 1938
-16. | = %o to feq ara Use © Ul (UaNCEM
-17. | SY WHT HT Wa staal Cae, 1947 fee tee, 1949
-19. | GAR Wee Wasrent foarer sie yy craw
-20. | TAR H daw G Ta aR Aas Wat oT
-22. | SAR Wee Te ae Gar Vira HA oT (Frage) afer, 1952
-23. | Se Wes as aon Gan) sfeiryaH, 1952 1953
-25. | Soe Wes TT aa Usa fare sik
-26. | See Wes ay aon (repre yA)
-28. | SOR VEN GOR of e a Sasa BH TI 1960
-31. | GAR Wee GON s ens SHant fear HF: afta cen detent) afer, 1972 wal-@ we VaRrars Wor F aq Wafae aal A fare wa W waa s ye A fetid a fetrat or a4
-1. Wea! AAS a f= ter gered fSatar wos aed afersfet wae, 1938 2 | GRE gee Fh e afer Yer we fre afters aferras, 1952 3 | er at af Gert cose) afetyay, 1954 4, GME Ta Te fee sega) word verererftat ar (fasroferer) afefray, 1958
-5. | OMe Te wan fare ae as aoe afer, 1956
-6. AY RT URS oer Sfaa S ae af corer afta, 1960
-7. Ray wa Mae wet ye, aa eq famen) aferfray, 1975 acta faire R TA ( eet 206(2)(H) eee ) fafoa =raera @ salar S sex w fava
-1. Ure @ seed aT Met fae a Pad wa S wear ws TS |
-2. aa @ same aw fer wergex ater fer ae fot Pod We aes GS GI GS Wal
-3. feet wore afters 4 ars vfafte for aM aT feat Wi pfafte ot fared, sora ar ufenfte for aA or Ors aa | 4, FUN UT AIM & PART, AH aT ce ST Bea at ws TS |
-5. Wey WOR El VIS Wo GS age & far wi WTI GS IHA G wT F aye ara feet sae a wears wer fot sa far @ waa a oes sos SM OeBle T a! Gea & ats fost aot feet aaa o fafa en @ foHyg a ra | gu Ged @ sei OS VAM, WIM, Gs wR ae UT yaa G save a au S wad Ig WEI TT SSA & TART G Vea DIS WT | Ba Gea @ sei fyad feet wore afsort ww se Gen err aferifta fart acer or aque aA G fa flag oe or ars ara fro, Uo, Wares, watt a yt Pa © IR 64 UW IR 125 FH Vfeaftaar WA G awed a va feu GF A ART 134 A ART 201 & seis fort cated ar Sa WRE & sala weg wor ert feu av fot fort a Wy Han S WI GIS aa | fet aA GS Gey F we Lyf G alert of fig om fava ws ara wie agg (RT 206, 207 ik 208 @fae) cedicrar oy el gal Weel trae UM Varad A 8 ard pest aT feeit aft a Heol wat arel erfet ura @ frag fox yee gr davai & fey are qeu& dferhy a e ari sarc @ fere are 116 fort cic @ fener a fre ae dea dea dea 1314) fox sri & fee sori ar ae TPgufenftremra | Place IT Ol age & fee are 133 area, Uline amt a Pere *reufenttrara eq aed jem & fe HA GT aaT LEA are pated & fg eure a Feat ay ura ar& feire ae 139(1) IM Ol Pad we vg ander device oy I 1410) | aI & aio& ferey an des ay firepit peldet I ae 145 UM Tard ert ayn & fre ae eq eq eq feait— arr s (2) (1) S at 131 (1), ART 134, 137 (1) ste aT 1394) S aT 15 wafer vaeat 4 aia aet al grag wd AGS vay fel Wer welgex yer sri, former? S fs) ert A fort weer G Gra ar feety ares ert ward far oy are | * 50 90 afaftaarsieer 7 wa 2019 A UT 20 ERT apa aeqeRh a, ure 131 HY soem (4) ae em 133 & ater TARE A, greg ‘Teeter’ 2 | var 12. | eT 3, | TERT 13. | ACER
-4. | SRT 14. | FaE
-5. | ae 15. | FaRHyR
-6. | Fag 16. | WAR Bear
-7. | ata 17. | Wael
-9. | Acer 19. | afar
-10. | GM soe “he” RTT Ta UTA aT TA
-1. | 0 sate 10. | ffvar 2 | WET Fete 11. | SAWS det 3, | GARI geet 12. | Haren
-5. | please 14. | weRar
-6. | aa 15. | Wirar
-7. | fad RRR 16. | ephot
-8. | UsxaT 17. | gahaRar
-9. | fester 18. | Tear
 

@@ -257,10 +257,6 @@ CHAPTER VII Miscellaneous
 
 34. Transit of felled material.— The provisions of section 41 of the Indian Forest Act, 1927 and Chapter V of the Goa, Daman and Diu Forest Rules, 1964 shall mutatis mutandis, apply to the transit of the felled trees under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 41]]
-
 ## Provision 35
 
 35. Power of the Government to give direction. — The Government may from time to time give to the Tree Officers, other officers of the Tree Authority and officers subordinate to them general or special directions regarding the discharge of their functions and for carrying out effectively the purposes of this Act, and such Tree Officers and other officers shall comply with the directions issued. 35-A Constitution of tree protection fund.— (1) There shall be constituted a fund to be called the Tree Protection Fund. The following amount shall be paid into and form part of the fund, namely:—

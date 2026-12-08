@@ -34,11 +34,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 12. Finishing die metal frame work 8:; fitting to‘ master cast.. 13.. -.—Fabrication of acrylic dentui( base
 
-## Provision 14
-
-14. ~.—'.—introduction to fixed p1osthodont1cs 15,components of fixed partial denture.
-1. 6.Retainers used in fixed prosthesis. l.pontics used in fixed prosthesis. 1'8.cast & soldered connectors. -19: Impression procedures in briefiar. special tray. ‘.
-20. Die systems used in fixed prosthodontics. 2 1.wax patterns for different types ’of retainers 81 pontics.
-22. 5pru'1ng,investing & casting procedures.
-23. Meta ceramic restoration. B) PRACTICALS LABORATORY EXERCISES: PROSTHODONT. ICS
-

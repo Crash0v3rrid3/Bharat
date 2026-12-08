@@ -11,10 +11,48 @@ Original: [[Statutes/kerala/1967-kerala-the-kerala-stay-of-eviction-proceedings-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.-In this Act, unless the context otherwise requires, the terms '' court " " eviction " " holding " " improvement " , ' ' ' " kudikidappu ", " kudikidappukaran ", " Land Tribunal ", " rent", " resumption" and "tenant" shall have the meanings respectively assigned to them in the Kerala Land Reforms Act, 1963 (I of 1964).
+
+## Provision 3
+
+3. Exemptions.-Nothing in this Act shall apply to-
+(a) lands or buildings or both belonging to or vested in the Government of Kerala or the Government of any other State in India or the Government of India or a local authority or a corporation owned or controlled by the Government of Kerala or the Gcvernment of any other State in India or the Government of Indta;
+(b) any lease of land or building or both granted by the Administrator-General, Official Trustee or Official Receiver.
+Explanation.-For the pUt poses of this clause,-(a ) a lease to a person who was a tenant on the date on which the land or building or both came under the control of the Adminis trator-General or the Official Trustee or the Official Receiver; or
+(b) a lease renewed in favour of any such person, shall not be deemed to be a lea-;e granted by the Administrator-General or the Official Trustee or the Official Receryer. 4 Stay of evtction proceedings.-Notwithstanding anything to the contrary contamed in any other law, or in any contract, custom or usage, or in any judgment, decree or order of any court or Land Tnbunal, with effect on and from the commencement of this Act, no suit or application or other proceedings for-
+(a) eTiction of a tenant from his holding or part thereof or evtctwn or shifting of a kudtkidappukaran from his kudikidappu; or
+(b) resumption of a holding or part thereof from a tenant, shall lie iu any court or Land Tribunal, and all suits, applications, pro ccedmgs in execution of decrees or orders and other proceedings pending in courts or Land Tribunals at such commencement for mch eviction, shifting or resumption shall be stayed:
+Provided that nothing in this section shall be deemed to affect the operation of section 14 of the Kerala Land Reforn.s Act, 1963 ( 1 of 1964).
+
+## Provision 5
+
+5. Arrears of rent payable by tenants.-Notwithstanding anything to th<· contrary contained in any other law, or in any contract, custom or mage, or in any judgment, decree or order of any court or Land Tribunal, with effect on and from the commencement of this Act, no suit or application or other proceedings for the recovery of arrears of rent m respect of, or for for use and occupation of, a holdmg or part of a holding or a kudikidappu, accrued due before the 1st day of April, 1966, shall lie in any court or Land Ttibunal, and all suits, applications, proceedings in execution of decrees or orders rtnd other proceedings pending in courts or Land Tribunals at such commence ment for recovery of such arrears of rent or dama.Q'es shall be stayed.
+
+## Provision 6
+
+6. Restoration of possession.-( I) Notwithstanding anything to the contrary contained in any other law, or in any judgment, decree or order of any court, where any holding has been sold in execution of any decree for arrears ofrent and the tenant drspossessed of the holding after the first day of April, and before the commencement of the Kerala Stay of Eviction Proceedings Ordinance, (4 of ), such tenant shall, subject to the provisions of this section, be entitled to restoration of pessession of the holding.
+(2) Any person entitled to restoration of possession of his holding under sub-section (I) may, within a period of six months from the com mencement of this Act, deposit the purchase money together with interest at the rate of six per cent per annum in the court and apply to the court for setting aside the sale and for restoration of possessiOn of his holding.
+(3) The court shall, if satisfied after such summary enquiry as the court deems fit, set aside the sale and restore the applicant to pos· session of the holding.
+(4) The court may also order the applicant to deposit in court such amount as may be specified by the court towards costs of the decree-holder or the auction-purchaser and the value of improvements, if any, effected on the holding after the sale.
+Explanation.-For the purposes of thlS section and section 7, the term " holding ''includes a part of a holding.
+
+## Provision 7
+
+7. r:ancellat on of certazn sales.-( I) N<:>twithstanding anything to the contrary contained in any other law, or in any judgment, decree or order of any court, where any holding has been sold before the com· mencement of the Kerala Stay of Eviction Proceedings Ordmance, (4 of ), in executwn of an} decree for arrears of rent, but the tenant has not been dispossessed, such tenant may, Within three months from the commencement of this Act, deposit the decree·amounb with interest at the rate of six per cent per annum and apply to the court for setting aside the sale.
+(2) The court shall, if satisfied after such summary the court deems fit, set aside the sale and may also order the apphcant to deposit the costs, if any, payable to the decree-holder.
+
 ## Provision 8
 
 8. t':.—Ltmitation.-In computing the period of limitation for the institution of suits, apphcations or other proceedmgs prohibited or stayed under this Act, the t1me during which such suits, applications or other proceedings were proh1bited or stayed under the Kerala Stay of Eviction Proceedings Ordinance, (4 of ) and under thiS Act shall be excluded.
+
+## Provision 9
+
 9. Saving of other laws.-The provisions of this Act shall be in .addition to, and not in derogation of, any other law for the time being in force regulating any of the matters dealt with m this Act.
+
+## Provision 10
+
 10. Amendment of Kerala Land Reforms Act, 1963.-ln the Kerala Land Reforms Act,1963 (1 of 1964),-( 1) in section 2,-
 (a) for clause ( 17), the following clause shall be substituted, namely:-" ( 1 ) " holdmg " means a parcel or parcels of land held under a single transactiOn by a tenant from a landlord and shall mclude any portwn of a holdmg as above defined which the landlord and tenant have agreed or are bound to treat as a separate holding. Expla11ation.-Where by act of parties or by operation of law, the mterest of the tenant in his holdmg has been severed, splitmg up the holdmg mto tv.o or more parts, or a portion of the holding has l:een sub-leased, before the commencement of this Act, each such part or, as the case may be, the port ton retamed by the tenant or t e portion sub-leased' shall be deemed to be a separate holding; but the rights of the landlord to recover propm tionate rent and to exercise the right of resumptiOn, if any, shall nut be affected thereby; ";
 (b) in clause (25),-~ ( z) in the opemng portion, for the words " nor any land", the wo ds" nor any land exceeding three cents in extent " shall be substituted;
@@ -54,6 +92,9 @@ Explanation.-For the purposes of this clause, a land shal b~ deemed to be waste 
 (12) in section 78, for the words "to a member of his family", the words "as provided m this Act" shall be substituted; ( 13) in section 80, the following sub-sections shall be mserted at the end, namely:-" (6) Notwithstanding anything contained in sub-section (4) or sub•section (5), the Land Board, if t rs:.atrsfied that all the kudrkl dappukars m a vulage have not applied for registration within the lime specified under sub-section (4) or allowed under sub·3ection (5), may at any time direct the prescribed officer to invite applications for registration and thereupon the prescnbed officer shall take action under sub-sections (4) and (5).
 (7) Any officer not below the rank of a Revenue Divisional Officer authorised by the Government in this behali may, either of his own motion or on an application by any person aggrieved by the registration of a kudikidappukaran under sub-section (5) or the rejection of an application under that sub-section, call for the record of any proceeding which has been taken by the prescribed officer under this section and may make such enquiry or cause enquiry to be made and may pass such orders thereon, as he thinks fit:
 Provided that no order prejudicial to any person shall be passed without giving him an opportunity of being heard. ( ) No order shall be passed under sub-section (7) after the ex pity of a period of one year from the date of registratiOn of the kud1kidappukaran under sub-section (5) or the rejection of the appli cation under that sub-section, as the case may be, or after the 19th day of May, 1968, whichever is later."; ( 14) in sub-section ( l) of sectiOn 106, for the figures, let ten and word" 18th December, 1957 ",the figures, letters and word "20th May, 1967", shall be substituted; ( 15) after section 117, the following section shall be inserted, namely:-kidappu.-Any person who in any manner disturbs or interferes with the easements to which a kudikidappukaran is entitled shall be puni11hable with impnsonment for a term which may extend to one year, or with fine which may extend to two thousand rupees, or with both.".
+
+## Provision 11
+
 11. Repeal and saving.- (I ) The Kerala Stay of Eviction Proceed ings Ordinance, 1967 (4 of 1967), is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under this Act as if this Act had commenced on the 20th day of May, 1967.
 

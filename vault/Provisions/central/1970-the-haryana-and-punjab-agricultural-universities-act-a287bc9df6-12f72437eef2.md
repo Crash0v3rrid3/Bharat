@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF CORRESPONDING UNIVERSITIES
 
-**Citation candidates**
-
-- [[Statutes/central/1966-the-punjab-reorganisation-act-9f2734d1a5-926d6e3c9fc9]]
-
 ## Provision 3
 
 3. Dissolution of the existing University and establishment of Haryana and Punjab Agricultural Universities.—As from the commencement of this Act, the existing University shall stand dissolved and there shall be established in its place two independent Agricultural Universities, to be known respectively as the Haryana Agricultural University and the Punjab Agricultural University.

@@ -62,10 +62,6 @@ Explanation:- The word “habitual” or “habituated” wherever used in relat
 (ii) prohibit or restrict possession or use by him of any such article as may be specified in the order;
 (iii) direct him otherwise to conduct himself in such manner as may be specified in the order,-until the expiration of such period, not exceeding six months, as may be specified in the order.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1348-telangana-the-hyderabad-city-police-act-955e32d2f6-8e66b1f91e3d#Provision 5]]
-
 ## Provision 4
 
 4. Permission to return temporarily.—The Commissioner or the District Magistrate may, by an order, permit any person in respect of whom an order has been made under clause (a) of sub-section (3) of section 3, to enter or return, for a temporary period, into or to the area from which he was directed to remove himself, subject to such conditions as the Commissioner or the District Magistrate may specify and may, at any time rescind any such permission.

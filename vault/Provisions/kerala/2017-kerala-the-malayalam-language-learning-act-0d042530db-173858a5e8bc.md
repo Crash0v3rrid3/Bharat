@@ -63,6 +63,9 @@ Provided that in such schools, for the students who are not studying Malayalam a
 7. Removal of diffculties.—(1) If any difficulty arises in giving effect to the provisions of this Act, the Government may by Order published in the Gazette do anything not inconsistent with the provisions of this Act, which appears to them to be necessary or expedient for removing the difficulty:
 Provided that no Order shall be made under this section after the expiration of two years from the date on which this Act comes into force.
 (2) Every Order published under this section shall, as soon as may be after its publication, be laid before the Legislative Assembly.
+
+## Provision 8
+
 8. Repeal and saving.- (1) Malayalam Language (Compulsory Language) Ordinance, 2017 (5 of 2017) is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under this Act.
 

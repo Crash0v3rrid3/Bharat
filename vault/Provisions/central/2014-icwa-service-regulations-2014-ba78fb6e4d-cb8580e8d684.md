@@ -23,13 +23,25 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) in relation to Group ‘B’ posts and other posts, the Director of the Council; e) “employee” means any person serving in the Council in any of posts as specified in the Schedule to these regulations. f) “Government” means the Central Government; g) “ Head of Office” means an officer serving in the Council and nominated by the Director-General; h) “Sanctioning Authority” means the Director-General of the Council;
 (2) All the words and expressions used herein and not defined in these regulations but defined in the Act and the Indian Council of World Affairs Director-General and Other Officers and Employees (Salaries and Allowances) Rules, 2011, shall have the same meanings respectively as assigned to them in the said Act and the rules.
 CHAPTER - II Pay
+
+## Provision 3
+
 3. Pay band and grade pay or pay scale.- Pay band and grade pay or pay scale for the posts under the Council shall be as specified in the Schedule.
 4. Initial pay and increment:- (1) An employee shall on his appointment to a post in the Council draw at the minimum of the pay band as initial pay.
 (2) On completion of each year of service, an employee shall be entitled to an annual increment of three per cent on his pay and grade pay.
 (3) On promotion to the next higher grade, an employee shall be entitled to an increment of three per cent. on his pay and grade pay.
+
+## Provision 5
+
 5. Special pay, personal pay, honorarium and fee.- The Council may grant to an employee under special circumstances, such special pay or personal pay or honorarium or fee.
+
+## Provision 6
+
 6. Pay. - (1) An employee shall be entitled to the pay of the post to which he or she is appointed from the date on which he or she assumes charge of the post.
 (2) The pay in respect of any month, except the month of March, shall become payable on the last working day of the month unless otherwise specifically mentioned and the pay for the month of March shall become payable on the first working day of April.
+
+## Provision 7
+
 7. Leave salary. - An employee of the Council shall be entitled to leave salary on the following rates, namely:-
 (a) equal to pay drawn immediately before proceeding on leave;
 (b) equal to the amount of leave salary on sanctioned leave in terms of leave rules in Chapter V:
@@ -43,36 +55,60 @@ CHAPTER-III Allowances
 ## Provision 10
 
 10. Transport allowance. – The transport allowance shall be admissible to employees of the Council on the same terms and conditions as applicable to the Central Government employees from time to time.
+
+## Provision 11
+
 11. Allowances during suspension. - An employee under suspension shall, during the period of suspension, draw such allowance at such rates and subject to such orders under which the same is allowed to the Central Government employees.
 
 ## Provision 12
 
 12. Allowances during leave. – The house rent allowance, dearness allowance, transport allowance and any other allowances shall be admissible to the employees of the Council during leave of all kinds at the admissible rates and subject to the conditions under which such allowances are admissible to the Central Government employees of corresponding grade during the period of the same kind of leave.
+
+## Provision 13
+
 13. Traveling allowance.- The employees of the Council shall be entitled to traveling allowance on official tour as admissible to the Central Government employees of the corresponding grade.
+
+## Provision 14
+
 14. Children’s education allowance and reimbursement of tuition fees.- The Children education allowance and reimbursement of tuition fees shall be admissible to employees of the Council at the rates at which and subject to the orders under which, the same are allowed to the Central Government employees.
 CHAPTER-IV Conditions of Service
+
+## Provision 15
+
 15. Probation. - (1)Every employee directly recruited to a post under the Council shall be on probation for a period of two years:
 Provided that the appointing authority may, in any individual case for reasons to be recorded in writing, extend the period of probation:
 Provided further that save where it is necessary by reasons of any disciplinary or legal proceedings pending against the employee, the extension of the period of probation, if the appointing authority deems fit, shall not exceed one year at a time and in no case for more than two years.
 (2) An employee during the period of probation may be required to undergo such training and to qualify such test as may be specified for the said post.
 (3) If an employee is found and considered unsuitable for holding that post, or has not completed the period of probation satisfactorily, the appointing authority shall terminate his or her services under the Council.
 (4) Every person appointed to a regular post under the Council by direct recruitment shall, on satisfactory completion of period of probation, be eligible for confirmation.
+
+## Provision 16
+
 16. Financial upgradation for assured career progression.- (1) There shall be three financial upgradations counted from the date of direct entry into regular service, on completion of ten, twenty and thirty years of service respectively, whenever a person has served ten years continuously in the same grade pay without promotion.
 (2) The proposals for upgradation shall be considered by the Council’s Promotion Committee consisting of three officers, superior to the rank of the person being considered nominated by the Director-General for their recommendations on the basis of their assessment of employee’s fitness for the work of the Council as per his or her annual confidential reports for at least last two years prior to the meeting of the Council’s Promotion Committee.
 (3) The proposal for upgradation on the basis of recommendations of the Council’s Promotion Committee shall be approved by the Director-General.
 (4) The upgradation shall only be to the next higher grade pay available, as per Schedule to these regulations.
 (5) The eligibility conditions and bench mark for achieving financial upgradation shall be issued by further instructions based on the orders issued by the Government of India in respect of Modified Assured Career Progression.
 (6) The first financial upgradation shall be considered for eligible employee and shall be processed within six months of these regulations coming into force, provided that ten year period shall exclude the periods of extraordinary leave and unauthorised absence condoned and the second upgradation shall be processed only ten years after the date of regular promotion of the first time upgraded employee, on so on, if he continues in service of the Indian Council of World Affairs.
+
+## Provision 17
+
 17. Termination of service. - (1) The services of an employee may be terminated by the Director-General after following the procedure in accordance with Central Civil Services (Temporary Services) Rules, 1965 and the Government of India’s orders and instructions thereunder.
 (2) Without prejudice to the provisions of sub-regulation (1), the service of an employee shall be terminated, if-
 (i) the appointment is made for a specified period and on the expiry of such period the appointment is not extended for a further period; or
 (ii) the appointment is made against a temporary post and on the abolition of such post or on the expiry of the period for which that post is created; or
 (iii) he or she fails to resume duty on the expiry of the maximum period of extraordinary leave granted to him or her under leave rules and after his or her explanation, in reply to a show cause notice, which shall be given in all such cases, has been taken into account: provided that the services of any person shall not be terminated, unless the person has been given a reasonable opportunity of being heard in the matter.
+
+## Provision 18
+
 18. Retirement. - (1) An employee shall retire from the service of the Council,-
 (i) on completion of sixty years of age; or
 (ii) on being declared medically unfit for service by a Medical Board to be constituted by the Director-General; or
 (iii) on the imposition of the penalty of compulsory retirement; or
 (iv) such other grounds as may be notified by the Council.
+
+## Provision 19
+
 19. Resignation. - (1) An employee may, by notice of one month in writing addressed to the appointing authority, seek permission to resign from the service of the Council.
 (2) The appointing authority may, if deems proper after due scrutiny as to the employee’s liabilities and dues towards the Council, or from vigilance angle, permit an employee to resign from the service of the Council.
 (3) The resignation shall be effective from the date of its acceptance by the appointing authority.
@@ -96,23 +132,50 @@ CHAPTER-VI Leave
 (e) Special Casual Leave and Special Leave;
 (f) Maternity Leave;
 (g) Paternity Leave.
+
+## Provision 22
+
 22. Regulation of leave. - The admissibility and the grant of any kind of leave mentioned above shall be regulated in accordance with the provisions of the Central Civil Services (Leave) Rules,1972.
+
+## Provision 23
+
 23. Leave encashment.- An employee of the Council shall be entitled to encashment of earned leave on retirement as admissible to the Central Government employees under the Central Civil Services (Leave) Rules, 1972.
+
+## Provision 24
+
 24. Leave travel concession.- An employee of the Council shall be entitled to leave travel concession as admissible to the Central Government employees under the Central Civil Services (LTC) Rules, 1988.
 CHAPTER-VII Retirement and Other Benefits
+
+## Provision 25
+
 25. Provident fund and pension. - (1)The employees of the Council shall be governed by the provisions of Employees’ Provident Funds and Miscellaneous Provisions Act, 1952.
 (2) The employees of the Council shall be entitled to pension as per the rules under Employee Pension Scheme, 1995.
+
+## Provision 26
+
 26. Insurance. - The employees shall be covered by the Group Insurance Policy undertaken by the Indian Council of World Affairs with the Life Insurance Corporation of India.
+
+## Provision 27
+
 27. Death-cum-retirement gratuity. - An employee of the Council shall be entitled to gratuity on retirement as admissible under Payment of Gratuity Act, 1972 (39 of 1972).
+
+## Provision 28
+
 28. Service gratuity.- (1) An employee of the Council shall be entitled to receive service gratuity (and not pension) on retirement if total qualifying service is less than ten years as admissible under the Payment of Gratuity Act, 1972 (39 of 1972).
 (2) A former employee of the Council who has retired or resigned prior to the publication of these regulations shall not be entitled to any post retirement benefits under these regulations.
 CHAPTER-VIII General Conditions of Service
+
+## Provision 29
+
 29. Whole time employment. - (1) Every officer or employee shall be a whole time officer or employee and shall be at the disposal of the Council and he or she may be employed for the performance of such duties as may be assigned to him or her by the Council.
 (2) Without prejudice to the generality of sub-regulation (1), an employee may be required,-
 (i) to undergo a course of study;
 (ii) to serve the Council at any place and in any post not lower than the post to which he or she is substantively appointed or to which he or she is reduced as a measure of punishment.
 (3) If an employee is sponsored to attend any conference or training, he shall be deemed to be on duty.
 CHAPTER-IX Conduct
+
+## Provision 30
+
 30. Conduct. - Every employee of the Council shall,-
 (i) at all times maintain absolute integrity and devotion to duty;
 (ii) abide by and comply with the rules and regulations of the Council and all orders and directions of superior authority;
@@ -120,11 +183,17 @@ CHAPTER-IX Conduct
 (iv) endeavor to promote the interest of the Council and shall not act in any manner prejudicial thereto;
 (v) not take part in any unlawful activity of political or communal nature;
 (vi) report to the Council of any transaction involving acquisition of immovable property either in his or her name or in the name of any member of his or her family and likewise any transaction in movable property either in his or her own name or in the name of any member of his or her family as provided in Central Civil Services (Conduct) Rules, 1964 as applicable to an officer of corresponding rank in the Government. Note:- In respect of matters not specifically provided for in these regulations, the relevant provision of Central Civil Services (Conduct) Rules, 1964 shall apply to employees of the Council.
+
+## Provision 31
+
 31. Disqualification.- No officer or employees -
 (a) who has entered into or contracted a marriage with a person having a spouse living, or
 (b) who, having a spouse living, have entered into or contracted a marriage with any person, shall be eligible for appointment to any post in the Council:
 Provided that the Council may if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this regulation.
 CHAPTER-X Disciplinary Matters
+
+## Provision 32
+
 32. Suspension.-
 (1) The appointing authority or any other authority empowered in that behalf by the Director-General may place an employee of the Council under suspension, where.-
 (a) a disciplinary proceeding against an employee of the Council is contemplated or pending; or
@@ -171,28 +240,61 @@ CHAPTER-X Appeals and Review
 (i) by the Head of Office to the Deputy Director-General;
 (ii) by the Deputy Director-General to the Director-General;
 (iii) by the Director General to the President of the Council.
+
+## Provision 38
+
 38. Period of limitation for appeals.- No appeal shall be entertained unless it is submitted within a period of forty-five days from the date on which the order appealed against is communicated to the person concerned:
 Provided that the appellate authority may allow the appeal after the expiry of the said period, if he or she is satisfied that the appellant had sufficient cause for not filing the appeal in time.
+
+## Provision 39
+
 39. Particulars of an appeal.- Every appeal shall comply with the following, namely:-
 (i) it shall be in writing and couched in polite and respectful language and shall be free from un necessary padding or superfluous verbiage;
 (ii) it shall contain all material statements and arguments relied upon and shall be complete in itself;
 (iii) it shall specify the relief desired;
 (iv) it shall be filed before the Deputy Director-General who shall, unless he himself is the appellate authority, transmit it to the appellate authority.
+
+## Provision 40
+
 40. Consideration of appeals. - The appellate authority after giving an opportunity of being heard to the appellant shall, consider every appeal in such manner as it deems fit and pass such orders as it deems proper in the circumstances of the case:
 Provided that no order imposing an enhanced penalty shall be passed unless the appellant is given an opportunity of making representation which he may wish to make against such enhanced penalty.
+
+## Provision 41
+
 41. Review. - The Council may on its own motion or otherwise, review any order made by the appellate authority and pass such orders as it may deem fit in the circumstances of the case.
+
+## Provision 42
+
 42. Orders on reinstatement. -Where an employee who has been dismissed or suspended is reinstated, the authority reinstating shall make an order specifying,-
 (i) the period of his absence from duty and any pay and allowances that he may be entitled to;
 (ii) whether such period may be treated as duty for all or any purpose. Note:- In respect of any matters not specifically provided for in these regulations in Chapter XI, relating to Appeals and Review, the relevant provisions contained in the Central Civil Services(Classification, Control and Appeal) Rules, 1965 shall apply to the employees of the Council.
 CHAPTER-XI Miscellaneous
+
+## Provision 43
+
 43. Special provisions for existing employees. - Every person holding a post under the Council at the commencement of these regulations shall, on such commencement be deemed to have been appointed under the provisions of these regulations to the corresponding post in the Schedule to be specified wherever necessary by the Director-General and shall draw the pay drawn by him immediately before such commencement.
+
+## Provision 44
+
 44. Authentication. - All orders and decisions of the Council shall be authenticated by the signature of the President or the Vice-President of the Council and all other instruments issued by the Council shall be authenticated by the signature of the Director-General or by any other officer of the Council as authorised by the Council in this behalf.
+
+## Provision 45
+
 45. Holidays. - The Council shall observe such holidays as are observed by the Government of India offices located in National Capital Territory of Delhi.
+
+## Provision 46
+
 46. Service books and character rolls. - (1) The Council shall maintain a service book and a character roll of each employee in the form and as per instructions issued with the approval of the Director-General from time to time.
 (2) The entries in the service book of an employee so made, shall be attested by the administrative officer (Administration) except the first page, which shall be attested by the controlling officer.
 (3) The entries in the character roll of an employee shall be made by the authority to whom such employee is immediately subordinate and shall be countersigned by the controlling authority with his remarks.
+
+## Provision 47
+
 47. Residual conditions of service. - Any matter relating to the conditions of service of an employee for which no provision is made in these regulations, shall be determined by the Governing Body in consultation with the Government in the Ministry of External Affairs and the Financial Advisor:
 Provided that any concession which is allowed by the Central Government to its employees may be allowed to the employees of the Council, subject to the terms and conditions governing the grant of such concessions to the Central Government employees.
+
+## Provision 48
+
 48. Removal of doubts. - Where a doubt arises in the interpretation or application of any of the provisions of these regulations, the Director-General shall obtain the views of the Government in the Ministry of External Affairs before seeking a decision from the President.
 SCHEDULE (See regulation 3) Posts in the Indian Council of World Affairs Sl.No Designation Number of Pay band and grade pay or payscale existing posts
 1. Director- General 1 As applicable to Additional Secretary or above to the Government of India.

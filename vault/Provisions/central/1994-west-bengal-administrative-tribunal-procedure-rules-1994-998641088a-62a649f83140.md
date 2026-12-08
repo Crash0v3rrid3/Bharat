@@ -16,14 +16,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 11. Travelling allowance.—The Chairman. a be governed 11 these rules for the remaining Vice-Chairman or a Member, while on tour or period of his to re as Chairman or Vice-Chair-on transfer (including the journey undertaken to man. as the case may be. join the Tribunal or on the expiry of his term with the Tribunal to proceed to his home town)
 17. Notwithstandi g anything contained in shall be entitled to the travelling allowance, daily rules 4 to 16 of thes rules. the conditions of allowance, transportation of personal effects and service and other perq isites available to the other similar matters at the same scales and at Chairman and a Vice- hairman shall be the the same rates as are prescribed in the High Court same as admissible to a rving Judge of a High Judges (Travelling Allowance) Rules, 1956. Court as contained in the High Court Judges
 
-## Provision 1
+## Provision 19
 
-1. Short title and commencement.—(1) These rules may be called the West Bengal Administra- Provided that the parties to a proceeding before tive Tribunal (Procedure) Rules, 1994. the Tribunal may file documents drawn up in Bengali, if they so desire;
-(2) They shall come into force on the day of their publication in the Official Gazette. Provided further that a Bench may, in its discre-tion permit the use of Bengali in the proceedings
+19. Powers to relax ules.-The Central Gov- (or) asT.TzZra,IlztaiT,alnf€uiu 9 -44 t ernment shall have the Qwer to relax the provi- erfTlufs T e al 4117-714777 71 4foriN4 sions of any of these rules respect of any class api aid ar irtafan 4 7,-k or category of persons to whom these rules apply.
+3. 4144,,•1 T71 4147--eiTrn t 018-4 aka kkat: No. A-110147n93-AT 4771 7777.474 gaET 174T 4/47ti 4e1firT, 714 SNIT. SARITA PRASAD, Jt. Secy. 41t 41 TIM 4 471Tir 1144.1144 TIT& T7444: 9;61-tor 44.71 Tf aftt f* •V7rif 144474:1114, Triarfkai, ;tar azika Sara az 3.4014 f*;:q *ITT 6-41ar *kit 4:1471 17.,#( 21 144441, 1994
 
 ## Provision 2
 
 2. Definitions.—In these rules, unless the con- but the final order shall be in English. text otherwise requires;
+
+## Provision 6
+
+6. Place of filing application.--All applications the paper-book form shall ordinarily be served on shall be filed with the Registrar. each of the respondents by the Registrar in one of
 
 ## Provision 14
 
@@ -33,10 +37,6 @@ Provided that iwhece the ex-parte hearing of shall direct the issue of an identi
 Provided further that the Tribunal shall not Deputy Registrar of the Tribunal. set aside ex-parte hearing of an application merely on the around that there has been an irre-
 (6) Whenever a legal practitioner ceases to gularity in the service of notice, if it is satisfied employ a registered clerk, he shall notify the that the respondent had been duly served with fact at once to the Registrar by means of a letter the notice of the dale of hearing and had suffi-enclosing therewith the identity card issued to cient time to appear and answer the applicant's such clerk by the Registry, and on receipt of claim. such letter the name of the said registered clerk Acton:n-item of ap tffication.—The Tribu- shall be struck off from the register. nal may, on such terms as it may deem tit and
 
-## Provision 25
-
-25. Working hours of the Tribunal.—Except at (any stage of a proceeding. adjourn the hear-on Saturday. Sundays and other public holidays, ing of the application. the office of the Tribunal shall, subject to any B. Order to be signed and dated.—Every order made by the Chairman, remain open daily order of the Tribunal shall be in writing. and shall from 10.30 a.m. to 5.30 p.m. but no work, unless be signed turd date' by the Members constituting it is of an urgent nature. shall be admitted after the Bench. 4.00 p.m. on any working day.
-
 ## Provision 20
 
 20. Publication of orders.—Such of the orders 26. Sitting hours of the Tribunal.—The sitting 'he Teibiinal. as are deemed fit for publication hours of the Tribunal (including a vacation in any authoritative report or the press. may be Bench) shall ordinarily be from 11.00 a.m. to ' (cd for such -publication such terms and con- 1.30 p.m. and 2.30 p.m. to 4.30 p.m. subject to s as the Tribunal mar lay down. any general or special order made by the Chair-man in this behalf. 21, Communication of order.; to the Trani Every order.:iia.ssecii on an application shall 27. Powers and functions of the Registrar.— to the applicant and to ths‘ ( 1) The Registrar shall have the custody of the respondent(s). either in person or by registered records of the Tribunal and shall exercise such post, free of cost. other functions as may be assigned to him under these rules or by the Chairman.
@@ -44,14 +44,6 @@ Provided further that the Tribunal shall not Deputy Registrar of the Tribunal. s
 ## Provision 22
 
 22. Pas- for inspection of recrds.—No fee shall he charged for inspecting the records of a pend- (2) The Registrar may, with the approval of ing ann'ieation by a partii. thereto the Chairman delegate to the Deputy Registrar any function or power required by these rules to
-
-## Provision 23
-
-23. Orders and directions in certain cases — be performed or exercised by the Registrar. The Tribunal may intake such orders of give such directions as it may consider necessary or Ja.(pc- (3) In the absence of the Registrar. the ffient tc aive effect to its orders or to prevent Deputy Registrar or any other officer of the Tribu. aba e of its powers or to secure the ends of justice nal authorised in writing by the Chairman in this 24, Registration of legal practitionefs behalf, may exercise and perform all or any of rips —(t A clerk employed by a legal macti- the rowers and functions of the Registrar. loner and permitted as such to have access to the
-(4) The Registrar shall keep in his custody records and to obtain copies of the orders of the the official seal of the Tribunal. i'rffiaina.l. in which the legal practitioner ordinarily ieractises shall be 'crown as a -registered clerk". The Registrar shall, subject to any general
-(5) nr special direction by the Chairman, affix the (21 A legal nractitioner desirous of registering official seal of the Tribunal on every order, his rich shall ana'ca an application tri the Regis-notice or other process. tering in Form IF The Registrar shall have the power to
-(6)
-(3) A legal rractitionar shall ha _ a_ time authorise in writing the affixing of the seal of the not more than tv registered clerks unless the Tribunal on a certified copy of any order of the Registrar by general or special order otherwise Tribunal. permits. WRT TT Z: WITEIRBT
 
 ## Provision 28
 
@@ -95,8 +87,4 @@ PART II—SEC. 3(0 DETAILS OF APPLICATION:
 4. Jurisdiction of the Tribunal: The applicant declares that the subject-matter of the order against which he wants redressal is within the jurisdiction of the Tribunal.
 5. Limitation: The applicant further declares that the application is within the limitation prescribed in section 21 of the Administrative Tribunals Act, 1985.
 6. Facts of the case: The facts of the case are given below: (Give here a concise statement of facts in a chronological order, each paragraph containing as nearly as possible a Separate issue, fact or otherwise).
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 21]]
 

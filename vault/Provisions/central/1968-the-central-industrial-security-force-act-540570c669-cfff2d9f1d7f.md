@@ -37,10 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “supervisory officer” means any of the officers appointed under section 4 and includes any other officer appointed by the Central Government as a supervisory officer of the Force. „(j) “under officer” means a person appointed to the Force as a Head Constable, Naik or Lance Naik.‟
 (2) Any reference in this Act to a law which is not in force in any area shall, in relation to that area, be construed as a reference to the corresponding law, if any, in force in that area.
 
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 59]]
-
 ## Provision 3
 
 3. Constitution of the Force.—(1) There shall be constituted and maintained by the Central Government an armed force of the Union to be called the Central Industrial Security Force for the better protection and security of industrial undertakings owned by that Government,joint venture or private industrial undertaking and to perform such other duties as may be entrusted to it by the Central Government.

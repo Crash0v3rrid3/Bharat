@@ -67,6 +67,10 @@ Explanation.—For the purposes of this sub-section,—
 (i) a close connection shall be deemed to exist between a person carrying on the business of a hotel and another person if, in relation to the person carrying on the business of a hotel, such other person is a person referred to in clause (b) of sub-section (2) of section 40A of the Income-tax Act;
 (ii) any food, drink or other service shall be deemed to have been provided on the premises of a hotel if the same is or are provided in the hotel or any place appurtenant thereto and where the hotel is situate in a part of building, in any other part of the building.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/4ceef22bbd9e4478-e46504920722]]
+
 ## Provision 6
 
 6. Scope of chargeable receipts.—(1) Subject to the provisions of this Act, the chargeable receipts of any previous year of an assessee shall be the total amount of all charges, by whatever name called, received by, or accruing or arising to, the assessee in connection with the provision of residential accommodation, food, drink and other services or any of them (including such charges from persons not provided with such accommodation but excluding such charges from persons within the purview of the Vienna Convention on Diplomatic Relations, 1961 or the Vienna Convention on Consular Relations, 1963) in the course of carrying on the business of a hotel to which this Act applies and shall also include every amount collected by the assessee by way of tax under this Act, sales tax, entertainment tax and tax on luxuries.

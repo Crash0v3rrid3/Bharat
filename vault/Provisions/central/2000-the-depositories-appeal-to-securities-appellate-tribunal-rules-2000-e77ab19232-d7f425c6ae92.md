@@ -116,11 +116,6 @@ Provided that where an appeal has been disposed of as provided above and the app
 (3) Demand draft number Details of Index
 10. An index containing the details of the documents to be relied upon is enclosed.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15L]]
-
 ## Provision 11
 
 11. List of enclosures— (Signature of the appellant/Authorised Representative) Verification I, ........................................................................................................… … … … ….................... ............son/daughter/wife of (Name in block letters) Shri........................................................................being the appellant/Authorised Representative of (Name of the appellant) ............................................................................ do hereby verify that the contents of paras 1 to 11 are true to my personal knowledge and belief and that I have not suppressed any material facts. Signature of the appellant/Authorised Representative Place: Date: To The Registrar

@@ -18,6 +18,10 @@ Provided that in the case of an appointment as . nit IfmT:—usga LT *- ( T AMR 
 15. srvra* ti raw 35Rr artfra be fits, the aio-reraentioned pay shall be reduced * air. * zit ig m ref* by t e gross amount of pension and pension equi-let A W ar elti fir*$ S a T I f T * * P * r - i f* t * b a f n f d ufamtK away *xi it v C a o l n en tr t i b o f t o g r r y a t P ui r t o y v o id r e e n m t p F l u o n y d e r o 's r c a o n n y t r o ib th u e ti r o f n o r to m t h o e f Infer *IT WIT t Fft; ER, TM' - t m * vifkg tumtulrt retiremen benefits, if any, drawn or to be drawn aarg RgRTarii am simfirsz Wit url Oft i 'acid, ars i• Tatra 4. Dearnes allowance and city compensatory fwg a-4 fax* am *ink *tiara 4 ira Cal'ET >F allowance.— •e Chairman and Member shall re-*raw tri Ti ceive dearness•owance and city compensatory al-lowance appropria to their pay at the rates admissi-is. umfabasr rani.—swag frfr irox 47 fria ble to the Officers the Central Government draw-at le face fag xa *a* fiOf srfaurgr atria ing a pay of rupees hree thousand or above. gcrour Ut antx awrafaa *zIT * Qh f fet,Ttgt fsraiir flirt t, z aA trair 9 fffx* sr** 5. Itetirenrent from arent service on appoint-ment as Members:—(1) The Chairman or a Mem-aro axe* t Ait&it I ber who, on the date of h appointment to the Tri-11441 at firfxra fit FCC( bunal, was in service under • e Central Government fa Atzrt get * wrier* * vex or a State Government, sha seek retirement from fRzfsll fist ah'r such service before his appoin ent to the Tribunal. *Far a* * elm trift I In the case of a sitting Judge a High Court who is appointed as Chairman his service in the Tri-at.4.g-11019/42(1)/as-g.*. bunal shall be treated as actual 'ee within the sub-rule (1), the Chairman, or a M 4 THE GAZE! lE OF INDIA: EXTRAORDINARY PART II—Sac. 3(i)
 (ii) shall not be alowed to carry forward his (i) if he has put in less than two years of earned leave but shall be entitled to receive service with the Tribunal or cash equivalent to leave salary, if any, in accrodance h the rules applicable to (ii) if he has been removed from an office in him prior to etirement. the Tribunal under sub-section (2) of Section 9 of the Act.
 
+## Provision 17
+
+17. Powers to relax rules: The Central Gove,. -nt. **TT WWI ** Aran: shall have power to relax the provisions of an of ( ) Vita + TT * Wire' %Mita are mfaaad arr h In these rules in respect of any class or categories fa* alms& ITU. Vf TTfifiTTITIT ETU persons. craw! ai wrar erram as ama ail* a fn:fart NO. A. 11019142 (1)185-AT era sewn fa* era stfipop. %* fatal * arm art tragrt al wwftraa at* *Jar araar ( i) it mica Intim tom * nrart * *. an (a), (x) AtT (a) xru Acs arfm* ar sr*Tr aft qa losTkir ita,r m it er- ri we ii star fair agar 3frt ast umfigal fi Oyu ma it aftra t, r fa«rfnfan ram war* t, waft:— axe trams aro awn * * vivre new if
+
 ## Provision 9
 
 9. Paper book, etc. to accompany the application:— the same interest in the service matter; or
@@ -38,6 +42,9 @@ Provided that, if at any time, the Chairman of the time to appear and answer the
 
 18. Adjournment of application—The Tribunal at any place other than Bhubaneswar, the Chairman may on such terms as it deems fit and at any stage of the proceedings adjourn the hearing of the appli- Tribunal shall, subject to any order made by the Chairman, remain open daily from 10.00 a.m. to cation.
 5. 00 p.m. but no work, unless it is of an urgent
+
+## Provision 19
+
 19. Order to be signed and dated.--Every order of nature, shall be admitted after 3.30 p.m: on any work-the Tribunal shall be in writing and shall be signed ing day. and dated by the Members constituting the Bench
 
 ## Provision 26
@@ -101,10 +108,6 @@ LN THE ORISSA ADMINISTRATIVE TRIBUNAL
 (ii) if a female, in a saree or in any other dress (iii) Address for service of all notices in where or any other light colour.
 3. Particulars of the Order against which appli-No. A-1101942(2)185-AT cation is made • The application is against the following order: FORMR G. LELE, Director. Order No. I Dale Passed by (See rule 4) Subject in brief APPLICATION UNDER SECTION 19 OF THE 4. Jurisdiction of the Tribunal: ADMINISTRATIVE TRIBUNALS ACT,1960 The applicant declares that the subject matter of the order against which he, wants redressal is within the jurisdiction of the Tribunal. For use in Tribunals's Office
 5. Limitation:-The applicant further declares that the applica-DATE OF FILING tion is within the limitation prescribed in section 21 of the Administrative Tribunals Act, 1985. OR
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 21]]
 
 ## Provision 10
 

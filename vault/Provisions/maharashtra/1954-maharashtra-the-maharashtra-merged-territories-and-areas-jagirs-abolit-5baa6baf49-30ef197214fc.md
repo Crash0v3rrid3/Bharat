@@ -130,10 +130,6 @@ Provided that, if the land has not been assessed the amount of compensation shal
 (iii) if there are any trees or structures on the land, the amount of compensation shall be the market value of such trees or structures, as the case may be.
 Explanation.— For the purposes of this section, the “market value” shall mean the value as estimated in accordance with the provisions of sub-section (1) of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894), in so far as the said provisions may be applicable.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 12
 
 12. Compensation to lifetime Jiwai Jagirdars.— In the case of a life-time Jiwai jagir the jagirdar shall, for the abolition of all his rights in such jagir, be entitled to compensation at the rate of ten times the average of the amount of the land revenue received by or due to the jagirdar as an incident of the jagir tenure during the five years immediately before the appointed date and he shall not be entitled to any other compensation payable under this Act.
@@ -148,17 +144,9 @@ Explanation.— For the purposes of this section, the “market value” shall m
 14. Method of awarding compensation for abolition, etc., of rights of other person in property.— (1) If any person other than a jagirdar is aggrieved by the provisions of this Act as abolishing, extinguishing or modifying any of his rights to, or interest in property and if compensation for such abolition, extinguishment or modification has not been provided for in the provisions of this Act, such person may apply to the Collector for compensation.
 (2) The application under sub-section (1) shall be made to the Collector in the prescribed form on or before the 31st day of July 1958. The Collector shall after holding a formal inquiry in the manner provided by the Code, make an award determining the compensation in the manner and according to the method provided for in sub-section (1) of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894).
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 15
 
 15. Provisions of land Acquisition Act, 1894, applicable to award.— Every award made under section 13 or 14 shall be in the form prescribed in section 26 of the Land Acquisition Act, 1894 (I of 1894), and the provisions of the said Act shall, so far as may be, apply to the making of such award.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 16
 

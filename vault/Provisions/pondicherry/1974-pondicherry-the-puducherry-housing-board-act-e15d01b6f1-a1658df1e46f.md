@@ -304,6 +304,9 @@ Provided that any person liable as aforesaid may make payment, if he so chooses,
 67. Levy or payment of betterment fee with respect to a land under the provisions of this Chapter shall not be deemed to prevent the acquisition of the land under the Land Acquisition Act, 1894 (Central Act 1 of 1894). 117
 CHAPTER – VIII
 POWER TO EVICT PERSONS FROM BOARD PREMISES Power to evict certain persons from Board premises
+
+## Provision 68
+
 68. (1) If the competent authority is satisfied. --
 (a) that the person authorised to occupy any Board premises, –
 (i) has not paid rent lawfully due from him in respect of such premises for a period of more than two months; or
@@ -404,11 +407,6 @@ PENALTIES AND PROCEDURE Penalty for removing fence, etc., in street
 96. If any person, without the permission of the Board, erects, re-erects, adds to, or alters, any wall or building so as to make the same project into the street alignment or beyond the building line prescribed by any deferred street scheme, development scheme or town expansion scheme, he shall be punishable –
 (a) with fine which may extend, in the case of a wall or masonry building, to five hundred rupees and in any other case, to fifty rupees; and
 (b) where the offence is continued, with further fine which may extend, in the case of a wall or masonry building, to one hundred rupees and in any other case, to ten rupees for every day after the first during which the projection continues. Penalty for failure to comply with requisition made by auditor
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
 
 ## Provision 97
 
@@ -565,8 +563,4 @@ Provided that no such order shall be made after the expiration of two years from
 (ii) the members of the Housing Board referred to in clauses (b) to (h) (both inclusive), of sub-section (3) of section 3 of the said Act holding offices as such for the time being; and
 (iii) a member to be nominated by the Government from amongst persons elected as members of the local authority or authorities having jurisdiction over the planning area."
 (2) The provisions of sub-section (1) shall take effect from the date on which the Housing Board is established under sub-section (1) of section 3 of this Act. 139 STATEMENT OF OBJECTS AND REASONS FOR ACT NO.7 OF 1974 In the Union territory of Puducherry the construction of houses under the various Housing Schemes is at present being carried out by the Public Works Department, in the absence of a separate agency to carry out these schemes. The Housing problem has assumed such serious dimensions that it is felt, that the problem should be tackled by constituting a Housing Board equipped with the necessary statutory powers of unifying activities relating to Housing, Town Planning and allied matters. This Bill conceived on the lines of the Tamil Nadu Act on the subject, provides for the execution of housing and improvement schemes, for the constitution of a statutory Housing Board with a view to plan and co-ordinate all housing activities in the State, to ensure expeditious and efficient implementation of housing or improvement schemes in the State, to provide technical advice and to scrutinise all projects under housing or improvement schemes in the State to provide technical advice and to scrutinise all projects under housing or improvement schemes sponsored or assisted by the Central or State Government. The Bill seeks to achieve the aforesaid objects. STATEMENT OF OBJECTS AND REASONS FOR ACT NO.12 OF 1980 The Puducherry Housing Board Act enables non-officials to be appointed as Chairman and Members of the Board. It is felt desirable to include suitable provision in the Act to prevent disqualification of such chairman and members for being chosen as the members of the Legislative Assembly by way of abundant caution. According to the proviso to section 14 of the Puducherry Housing Board Act, the Board shall meet at least once in every month. It has been decided that it would suffice if the Board meets at least once in three months. The proviso to section 14 is proposed to be amended accordingly. The present Bill seeks to achieve the above objects. STATEMENT OF OBJECTS AND REASONS FOR ACT NO.11 OF 1987 By virtue of the proviso to section 61 of the Puducherry Housing Board Act, 1973, the Puducherry housing Board is conferred with the power to purchase, lease or exchange without the previous approval of the Government, any land by negotiation and agreement with the owner of that land, if the value of such land does not exceed ten thousand rupees. Since the cost of the land escalated manifold in the part few years, it is not practically possible for the Board to exercise its powers to purchase lands within the above limit by negotiation and agreement. It is therefore proposed to enhance the monetary limit prescribed in the proviso to section 61 of the said Act from ten thousand rupees to five lakh rupees. The Bill seeks to achieve the above object.
-
-**Citation candidates**
-
-- [[Statutes/pondicherry/1970-pondicherry-the-puducherry-town-and-country-planning-act-64bdcc25e0-d7c9afbd238a]]
 

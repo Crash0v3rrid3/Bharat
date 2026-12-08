@@ -11,48 +11,74 @@ Original: [[Statutes/himachal-pradesh/1995-himachal-pradesh-the-himachal-pradesh
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 5
+## Provision 1
 
-5. Public Garbage receptacles dustbins –(1) The local Authority in consultation with the Garbage Management Committee constituted under rule 4, shall for temporary deposit or collection of non-biodegradable garbage/waste generated in the area provide or place, in proper place and convenient situation, separate receptacles/dustbins other than those kept and maintained for deposit of biodegradable garbage.
-(2) In Hospital, dispensaries, private clinics, laboratories and slaughter houses, the person managing such institution shall provide and place at convenient places separate receptacles/dustbins for the collection and deposit garbage and bio-medical/clinical waste generated there from.
-(3) The local authority and Management referred in sub rule (2) while providing/placing the receptacles and dustbins under this rule shall take every possible precaution to ensure that those are kept beyond the approach /reach dogs and stray animals.
-6. Color and inscription on receptacles/dustbins.- the public receptacles and dustbins shall be painted in colour and shall carry inscription as under:-
-1. Biodegradable-in black colour with inscription “for degradable waste only”;
+1. Short title, extent and commencement.-(l) This Act may be Himachal Pradesh Non-Biodegradable Garbage (Control) Act, 1995.
+(2) It extends to the whole of Himachal Pradesh.
+(3) It shall come into force on such date as the State Government may, by notification, appoint and different dates may be appointed for different areas.
 
-## Provision 2
+## Provision 13
 
-2. Non-biodegradable –in green colour with inscription “ For Non – Biodegradable waste only”; or
+13. Power to amend Schedule.-(l) Where it is expedient to do so, the State Government may, in the public interest and in consultation with the Public Analyst, by notification in the Official Gazette, add to, or omit from the Schedule any item of non-biodegradable waste and thereafter the Schedule shall be deemed to be amended accordingly.
+(2) Every notification under sub-section (1) shall be laid, as soon as may be, after it is made, before the State Legislative Assembly.
 
-## Provision 3
+## Provision 14
 
-3. Bio-medical/Clinical Waste –in yellow colour with inscription “For bio-medical clinical waste only”;
-7. Safeguard to be taken by owner and occupants for deposit of garbage/waste generated from their buildings and lands.- The owners and occupants of all lands and building shall collect or cause to be collected the garbage/waste generated from their respective lands /buildings and deposit it or cause to be deposited in public receptacles/dustbins provided under rule 5, for temporary deposit or collection of garbage by the local authority of the area ensuring that:
-(a) the garbage is deposited in a location designated by local authority;.
-(b) the garbage is placed in a garbage receptacles/ dustbins;
-(c) the bio-degradable garbage is deposited in the receptacle/ dustbin /dumper designated for that purpose; and
-(d) the non-biodegradable garbage is not mixed either with biodegradable garbage or bio-medical/clinical waste and is deposited in the receptacles / dustbins designated for that purpose.
+14. Power to delegate.-The State Government may, by order published in the Official Gazette direct that any power exercisable by It under this Act (not including the power to make rules under section 17) may also be exercised, in such cases as may be specified in the order, by such officer or authority, as my be specified therein.
 
-## Provision 8
+## Provision 15
 
-8. Prohibition to through Non-Biodegradable Waste – as person himself, or through another shall knowingly or otherwise,-
-(a) through or cause to be thrown any non-biodegradable garbage in place other than the garbage receptacles dustbins designated for the purpose under rule 5; and
-(b) mix the bio-medical/clinical waste with other non-biodegradable waste/garbage.
-9. Litter Controls.- The local authority or its officer may, order to clean up any non-biodegradable litter which has been disposed of contrary to the provision of the Act and these rules.
-10. Disposal of garbage/waste.- (1) The Garbage/waste generated from various sources and deposited in the receptacles/ dustbins, provide under rule 5, shall be got collected and removed by the local authority, either through its employees or through the private agencies engaged by it for this purpose, to the dumping grounds or suitable disposal site.
-(2) The non-biodegradable garbage/ waste (other than the bio-medical/clinical waste, whether comprised of biodegradable or non-biodegradable matter ) collected from receptacles/dustbins and carried to dumping ground or disposal site under sub-rule (1), shall be further carried to the recycling centers arranged by local authority through its own officers or through private agencies or the rag-pickers/ kabaries;
-(3) Subject to the provision contained in any other law, for time being in force, and the term and conditions which may be imposed by a local authority, and person responsible for the management of a hospital, dispensary, clinic, laboratory and slaughter house, shall dispose of the bio-medical/clinical waste (including other garbage generated there from) by the process of incineration or other non- incineration technology.
-Provided that where incineration facilities are not available or economically viable, the local authority, shall, in the absence of the agreement to the contrary, arrange for the removal and disposal of the bio-medical/clinical waste by the process of incineration or other non-incineration technology.
-(4) Subject to the sub-rule (3), the bio-degradable waste shall be get disposed of by the local authority, as it may deem fit, be the process of bio-conversion, dumping or incineration or an other scientific method.
-(5) Each site for Bio-conversion, dumping and processing of garbage /waste generated from all sources within the territorial limits of the local authority should be located at sufficient distance from the residential habitats.
-11. Inspections.- (1) For the purpose of implementation of the provision of these rules,an officer or employee of the local authority or the members of the Garbage Management Committee constituted under rule 4, may, at any reasonable time do any or all the following:-
-(a) enter and inspect any place to determine:-
-(i) the extents, if any, to which a garbage may cause, is causing or has caused any adverse effect;
-(ii) the cause of any adverse effect that may occur, is occurring or has occurred;
-(iii) now an adverse effect may, be prevented, eliminated reduced or ameliorated and the environment conserved or reclaimed;
-(b) enter and inspect any place in which such officer or employee or member, as the case may be,reasonably believe that the waste can be found;
-(c) when such officer, employee or member, as the case may be, reasonably believes that any garbage /waste may release, is releasing or has released into the environment or a place open to public view, or that garbage/waste may cause, is causing or has caused any adverse effect, require the person having charge management of control of the garbage /waste to remove the garbage /waste or cause it to be removed from where is found and deposited in a place designated for that purpose under rule 5.
-(2) No entry in any private premises under sub-rule (1) shall be made after the sun-set and before the sun-rise.
-12. Assistance of officers.- The owner of and every person found in, any place in respect of which an officer or employee of the local authority or the member of the Garbage Management Committee constituted under rule 4 is exercising powers and carrying out duties under the Act and these rule shall:-
-(a) Give such officer, employee or member all reasonable assistance to enable him to exercise those powers and carry out those duties.
-(b) Furnish all information relative to exercising of those powers and carrying out those duties that such officer, employee or member may reasonably require.
+15. Protection of action taken in good faith.-No suit, prosecution or the legal proceedings shall lie against the State Government or the local authority or the competent authority or any other officer or other employees of the State Government or of the local authority or the competent authority or any other person authorised by the State Government for any thing which is in good faith done or intended to be done under this Act or the rules made thereunder.
+
+## Provision 16
+
+16. Other laws not affected. - The provisions of this Act are in addition to, and not in derogation of the provisions of any other law for the time being in force.
+
+## Provision 17
+
+17. Power to make rules.-(l) The State Government may subject to the condition of previous publication, make rules for the purposes of carrying out of the provisions of this Act.
+(2) Every rule made by the State Government under this Act shall be laid as soon as may be, after it is made, before the State Legislative Assembly while it is in session, for a total period of fourteen days which may comprise in one session or in two or more successive sessions, and if, before the expiry of the session in which it is so laid or the successive sessions aforesaid the Assembly agrees, in making any modification in the rule or decides that the rule should not be made, the rule shall thereafter have the effect only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+SCHEDULE See Section 2(ee)
+NON-BIODEGRADABLE GARBAGE
+1. Polythylene
+2. Nylon
+3. P.V.C.
+4. Poly-propylene
+5. Poly-styrene
+NOTIFICATION AND RULES Under
+THE HIMACHAL PRADESH NON-BIODEGRADABLE GARBAGE (CONTROL) ACT, 1995
+PROHIBITION FOR USING COLOURED POLYTHENE CARRY BAGS (Issued and published in Hindi in R.H.P. dated 26.12.1998, p. 2054)
+SCIENCE AND TECHNOLOGY DEPARTMENT
+NOTIFICATION Shimla-2, the 26th November, 1998. No. EDN(S&T)V(3)5/98.- In exercise of the powers conferred by clause (h) of section 7 of the Himachal Pradesh Non-biodegradable Garbage (Control) Act, 1995 (Act No. 15 of 1995), the Governor, Himachal Pradesh is pleased to impose the prohibition on the traders, retailers and vendors in the state of Himachal Pradesh for using the coloured polythene carry bags manufactured from recycled plastic, for packaging the goods traded/sold by them, with effect from the 1st January, 1999. (R.H.P. dated 26.12.1998, p. 2054) (Issued and published in Hindi in R.H.P., dated 9.1.99, p.31). Shimla-2, the 13th November, 1998 No. STV(Env)A(10)4/92-I.- In exercise of the powers conferred by sub-section (I) of section 11 of the Himachal Pradesh Non-Biodegradable Garbage (Control) Act, 1995 (Act No. 15 of 1995), the Governor of Himachal Pradesh is pleased to authorise the Commissioner, Municipal Corporation, Shimla and all Executive Officers of Municipal Councils within the State of Himachal Pradesh, within their respective jurisdictions and Secretary, Nagar Panchayat Manali, District Kullu to compound any offence punishable under Act ibid before the institution of the prosecution, on payment of such sum as such officer may specify in his order. (R.H.P. dated 9.1.99, p. 31).
+APPOINTMENTS AND DELEGATIONS Shimla-2, the 19th December, 1998 No. STV (Env.) A(10)-2/92-1.- In continuation of earlier notification of even no. dated 13.11.98 and in exercise of the powers conferred by sub-section (1) of section 11 of the Himachal Pradesh, Non-Biodegradable Garbage (Control) Act, 1995 (Act No. 15 of 1995), the Governor, Himachal Pradesh is pleased to authorise the following officers within their jurisdictions, with effect from 01.01.1999, to compound any offences punishable under Act ibid before the institution of the prosecution, on payment of such sum as such officer may specify in his order-
+(i) Assistant Commissioner, Sanitary Inspector, Shimla Municipal Corporation.
+(ii) Secretaries of all Nagar Panchayats in the State.
+(iii) Sanitary Inspectors in Municipal Councils. (R.H.P. dated 16.1.99, p. 84). Shimla-2, the 24th December, 1998 No. STV (Env.) A(10)-4/92-I.- In continuation of earlier notifications of even No. dated 13.11.98 &19.12.98 and in exercise of the powers conferred by sub-section (1) of section 11 of the Himachal Pradesh Non-Biodegradable Garbage (Control) Act, 1995 (Act No. 15 of 1995), the Governor, Himachal Pradesh is further pleased to authorise the following Officers of the Food and Supplies Department with effect from 01-01-1999, to compound any offence punishable under the Act, ibid, within their respective jurisdictions, before the institution of the prosecution, on payment of such sum as such officer may specify in his order:-
+(i) All Districts Food and Supplies Controllers in the State.
+(ii) All Districts Inspectors (F& S) in the State.
+(iii) All Inspectors (F & S) both grade-I and grade-II, in the State.
+(iv) All weights and Measures Inspectors in the State. (R.H.P., dated 16.1.99, p. 84). (Issued and published in R.H.P. dated 16.6.2001, P. 491-492) Shimla-2, the 21st May, 2001. No. EDN (S&T) A (3) 5/98.- In continuation of this Department notification No. STV (Env.) A (10) 4/92-I dated 13-11-98, 19.12.1998, 24-12-98, 9-7-99 and 19-7-2000 and in exercise of the powers conferred by sub-section(1) section 11 of the Himachal Pradesh Non-Biodegradable Garbage (Control) Act, 1995 (Act No.15 of 1995), the Governor, Himachal Pradesh, is pleased to authorise the following Officers to compound any offence punishable under the Act ibid within their respective jurisdictions with immediate effect:-
+1. All District Magistrates in Himachal Pradesh.
+2. All Addl. Deputy Commissioners in Himachal Pradesh.
+3. All Addl. District Magistrates in Himachal Pradesh.
+4. All Superintendents of Police in Himachal Pradesh.
+5. All Addl. Superintendents of Police in Himachal Pradesh.
+6. All Deputy Superintendents of Police in Himachal Pradesh.
+7. All Divisional Forest Officers in Himachal Pradesh.
+8. All Tehsildars in Himachal Pradesh.
+9. All District Tourism Officers in Himachal Pradesh.
+10. All Assistant Conservator of Forests in Himachal Pradesh.
+11. All Naib Tehsildars in Himachal Pradesh.
+12. All Assistant District Tourism Officers in Himachal Pradesh.
+13. All Forest Rangers in Himachal Pradesh.
+14. All Tourism Inspectors in Himachal Pradesh.
+2. All the Officers mentioned at SI. No. 2 to 14 and all the other officers who have been delegated powers of compounding vide this department Notifications mentioned above shall submit a monthly return to the concerned District Magistrate on the proforma enclosed as Annexure-A.
+3. All the District Magistrates will send a consolidated monthly return to this Department on the proforma enclosed as Annexure-B.
+MONTHLY RETURN OF THE OFFENCES COMPOUNDED UNDER
+HIMACHAL PRADESH NON- BIODEGRADABLE GARBAGE CONTROL ACT, 1995 To The District Magistrate, District............................... Return for the Month of.............................................. 01. Name and Designation of.............................................. the Compounding Authority............................................ S I No NChoa. lolaf nceads e st o theN Coo. uorft cwasitehs dfoatrew arded NCoom. opfo ucnasdeesd 1 2 3. 4. Composition Treasury Voucher No.and Remarks fee realised Date, vide which deposited if any 5 6 7 Place: Signature of the Compounding Authority Date: with seal.
+ANNEXURE-B
+MONTHLY RETURN OF THE OFFENCES COMPOUNDED
+UNDER HIMACHAL PRADESH NON-BIODEGRADABLE GARBAGE (CONTROL) ACT, 1995 IN DISTRICT...... HIMACHAL
+PRADESH To The Secretary (S & T) to the Government of Himachal Pradesh, H.P. Secretariat, Shimla-171002. Return for the Month........................................................ SI.No. Name & Designation No. of cases No. of cases forwarded of the Compounding Challaned to the Court with date Authority
+1. 2. 3. 4. No. of cases Composition Treasury Voucher Remarks if any compounded fee realised No. & date
 

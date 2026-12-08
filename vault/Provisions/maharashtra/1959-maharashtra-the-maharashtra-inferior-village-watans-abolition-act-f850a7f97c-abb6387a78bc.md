@@ -104,10 +104,6 @@ Provided that where in the case of any unauthorised holder, the State Government
 (ii) Every award under sub-section (2) shall be in the form prescribed in section 26 of the Land Acquisition Act, 1894.
 (4) Nothing in this section shall entitle a person to compensation on the ground that any watan land which was wholly or partially exempt from the payment of land revenue has been under the provisions of this Act made subject to the payment of full assessment in accordance with the provisions of the Code.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 12
 
 12. Appeal Bom. against XXXI Collector’s award. of 1958. Procedure before Revenue Tribunal.—An appeal shall lie against an award of the Collector to the Bombay Revenue Tribunal constituted under the Bombay Revenue Tribunal Act, 1957*, notwithstanding anything contained in the said Act.

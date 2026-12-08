@@ -153,7 +153,3 @@ MISCELLANEOUS
 18. (1) The Government may, by notification, make rules for carrying out all or any of the purpose of this Act.
 (2) Every rule made under this Act shall immediately after it is made, be laid before the Legislature of the State, if it is in session and if it is not in session, in the session immediately following for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if, before the expiration of the session in which it is so laid or the session immediately following, the Legislature agrees in making any modifications in the rule or in the annulment of the rule, the rule shall from the date on which the modification or annulment is notified have effect only in such modified form or stand annulled as the case may be, so, however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

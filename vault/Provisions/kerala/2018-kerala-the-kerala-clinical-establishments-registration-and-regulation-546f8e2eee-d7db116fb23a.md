@@ -71,10 +71,6 @@ THE STATE COUNCIL FOR CLINICAL ESTABLISHMENTS
 (ix) one representative of the Association of.
 (k) Secretary.of the Council.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e#Provision 21]]
-
 ## Provision 4
 
 4. Functions of the Council{(1) The Council ‘shall carry out the following functions, namely:—
@@ -352,10 +348,6 @@ MISCELLANEOUS
 ## Provision 45
 
 45. Employees of the Authority and Council to be public servants.—Every employee of the Council and the Authority while acting or purporting to act under the provisions of the Act or any rules made thereunder shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 46
 

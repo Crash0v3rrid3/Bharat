@@ -11,12 +11,23 @@ Original: [[Statutes/central/2018-the-insolvency-and-bankruptcy-board-of-india-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Insolvency and Bankruptcy Board of India (Annual Report) Rules, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions: (I) In these rules, unless the context otherwise requires, —
 (a) "Code" means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);
 (b) words and expressions used in these rules but not defined, and defined in the Code shall have the meanings respectively assigned to them in the Code.
+
+## Provision 3
+
 3. Form of Annual Report.- The Board shall prepare its annual report, giving a true and full accounts of its activities, policies and programmes, during the previous financial year in the Form annexed to these rules.
+
+## Provision 4
+
 4. Time of furnishing of the Annual Report.- The Board shall submit a copy of the annual report referred to in rule 3 to the Central Government within ninety days of the end of the financial year. Form of the Annual Report see rule 3 (A) Chairperson's statement: (B) The year in review: (C) A true and full account of policies, programmes and activities of the Board in respect of-
 (i) Service Providers, namely, Insolvency Professionals, Insolvency Professional Agencies, and Information Utilities:
 (ii) Transactions, namely, Corporate Insolvency Resolution, Corporate Liquidation, Individual Insolvency Resolution and Individual Bankruptcy:

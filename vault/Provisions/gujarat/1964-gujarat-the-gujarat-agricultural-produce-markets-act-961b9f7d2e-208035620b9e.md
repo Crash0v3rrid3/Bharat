@@ -252,10 +252,6 @@ CHAPTER V. MARKET COMMITTEE FUND AND STATE AGRICULTURAL PRODUCE MARKET FUND.
 34. State Agricultural Produce Markets Fund. Deleted by Guj. 17 of 1985, s.3.
 CHAPTER V-A V-A THE GUJARAT STATE AGRICULTURAL MARKETING BOARD.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 34
 
 34. Establishment of State Agricultural Marketing Board.—(1) The State Government may, by notification in the Official Gazette, establish, with effect from such date as may be specified in such notification, a Board to be called “the Gujarat State Agricultural Marketing Board”.

@@ -287,12 +287,6 @@ ORDER ISSUED BY HEAD OFFICE An officer on transfer after being relieved from pre
 17. An Officer returning to Indian establishment / repatriated after completion of his overseas posting tenure can be posted anywhere in India as per the requirement of the Bank. Thereafter, he / she will be governed by the Transfer Policy as applicable to other Officers at Indian establishments.
 18. In case Transfer Order has been issued in respect of an Officer(s) by both Head Office and NBG/Zone, the order(s) issued by the Head Office shall have overriding effect over the order(s) issued by NBG/Zone.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-rights-of-persons-with-disabilities-act-54cbc6f40b-a04d69af8a26#Provision 2]]
-- [[Statutes/central/1976-bank-of-india-officer-employees-conduct-regulations-1976-edb21ccfd6-6749f6168abe]]
-- [[Statutes/central/1995-bank-of-india-employees-pension-regulations-1995-5a51fd652c-6cb131f2f39d]]
-
 ## Provision 19
 
 19. Notwithstanding anything mentioned hereinabove, this policy does not restrict the right of the Bank to retain / transfer any Officer at its discretion. Page 133 of 159 Regulation 48 – EVERY OFFICER SHALL BE AVAILABLE FOR BANK’S DUTIES

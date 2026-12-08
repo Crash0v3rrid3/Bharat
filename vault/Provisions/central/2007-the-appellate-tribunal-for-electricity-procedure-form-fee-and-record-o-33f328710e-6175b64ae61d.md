@@ -115,14 +115,26 @@ IIIINISIRY OF FOWER I\iOTITICAIION G.S.R.33(E).-ln exercise of the powers confer
 (e) "lnterlocutory Application" mcans an application in any appeal or original petition on pioceeding already inslituted in the Tribunal, but not being a proceeding for eXecution of the order or direction ofTribunal; (0 "Registrar" means, the Registrar of the Tribunal and includes any other offic€r or stsff member of the Tribunal to whom the Power and l'unctions of the Regisr&r may be 'lelegated or assigned or who is authorized to act as such bv the Chairperson fiom time to time;
 (g) "Registry" means the Registry ofthe Tribunal;
 (h) "Tribunal" means the Appellate Tribunal for Electricity €stablished under section I l of the Act; (D "Section" means a section oflhe Acl; 0) The words and expressions used hercin and not defined, but defined in lhe Act, shall have the meanings respectively assigned to lhem in the Act.
+
+## Provision 3
+
 3. Computation of time period.- Where a period is prescribed by the Act and these rules or under 8ny otller law or is fixed by the Tribunal for doing any act, in computing th€ time, the day from which thc said period is to be reckoned shall be excluded, and if the last day expires on a day when the office offte Tribunal is closed, that day and any succeeding days on which the Tribunal remains closed shall also bc exclud€d.
+
+## Provision 4
+
 4. Forms.- The forms prescribed by these rules with such modifications or variations as the circumstances ofeach ease may require shall be used for the purpose mentioned therein and where no form is prescribed to cover I contlng*ocy. a form as may be approved by the Registrar, shall be used. IIFI II_IIEA !fill
+
+## Provision 5
+
 5. tror rt\of ordtr or dlrtcdor or nlo.- Ertry rulo, drwfioq odr; runinonr, wrrrU a otra mandatory gocess shall be issuod in the nunc ofltc cheirporon ud sh.ll bc aisnod ty thc Rogirtt c my oitcr offrccr specifically authcizd in '.t bchltf UVtc Cbfporfoo, *ith6o,&y, mooti odlaof signing aod shell be ceatcd with 6rc ral oflho Tribund.
 6. Oildrl ral ol ft 'Trlbutr Tho offcial sal of rtc Trihill.ildt b. ulr, r rho Chirprroo mty ton tim to tfunc apcci& sd'strdl bc in dtc co*ody ofthc iR.dtu n. 7. Cstody oi ttc mcorrdrr ThoRcgistu shdl havo 6o srSody of thc rccords of thc Trihnd rod no reod a dmrneut filod in ru_i caura or mdor ffl bc dhryod lo bc i*rn ofi ofd*r uttbdy of fro Trihnrl without lhc loavc of lic Trlhml Providod a manbcr of tto onrblishm,nt'*.fi Fior rurinld eptttnl of thc Rcgistrr nr y rtilrouc l. ray officid pip.. or rocord fo ofhcial purporce tun lbc Trihn \ .,.,4.;.; t. 8itdry houn of thc Tdbro.L- Tho sfting bura of rio Tribunal rhall odlnsrlty bc iom't0jt) AM. to l. t P.It{- snd fiom 2.15 P.M. to 5.00 p,m. subjcct to rry odcr rudc !y orc Chairpctrm rld 'ttl5 will oot disaflc rc Bsrch of thc Tribruul to odlrd ir 3iuing rr il dqfi fit.
 9. Woflry forre of tlo Trlburrt- (l ) Thc officc of drc Tribuul slull. romain open on all wo*ing &yr froni. A.M. !o 5.30 P.M.
 (2) The Filing Countcr of the Rcgistry shdl bc opcn on all wor*.ing $ys tom. AM,to 5.ffi P.M.
 10. Crhndcr,- Thc Cakndar of ilryr of ru*tng of Tn'hmal in a pd glall bc rs dccidod by tri Chairprson and Malbcrs of rhc Triburul. I I Motioo cuc+- All urgont mhrn hlod bofort t noon shall bc listod bcforc the Tribunal on ttc following working day; if it is complctc in all respcst !s pnovidi{ in thtsc nrlcs nnd Ln excrptiqd c$cs,'it may bc reooivcd aftcr 12 noon but boforc 300 P:M. for lisdng on tfic following day, winr 6re spccifis permiseion ofthc Tribund or Chairpcnolr. 12,. PffiGr to cretnpG- Thc Tribunrl mry on suffrcient causc bcing ehown, cxcmpt thc 66ior fitim comptiancc wi$ any rcquirrrncnt of drecc rulca and mry gira such dircotions in huan of Felicc rnd pmccaua, as it mry concidcr just td cxD.dicrlt on lhc aipplication movod in $is. bohalf o rcndct clb$antialjustica. 13. Po cr to crt4Dd drDa- Thc Trihmal m8y cxtcnd thc timc.appointcd' OV trse rulor'or frxcd, by any ordcr, for doing any act.or oking any prooocding; upon such tcrms, if arl, as dle lrytti*xfilcica* uray rcquire, and my cnlargomeht mry be ordort al rough the application thertforc ls tr0t md&'Bdftf6r the cxpiration ofdtc time appoittcd or dlowtd. CEAPTER.tr
 FOWERS OF TIIE NEGISTRAR
+
+## Provision 14
+
 14. Powen rnd funcdorr of the Rcalrtnr.- The Rcgisarar shdl have the following poinlre and functions, namelyi
 (r) rcgistration ofappcals, petitions and applicetioris; '
 (b) to receive applioations for amendment of appoal or.Se P€iition or applitttion or subsoqunt proc.cdings. (c ) to rcccivc applications for frash summons or notices uld t!3rdi1g se*ic€s Uuoo! '6ll. TIIEGAZETTE(XIIDIA: II--$e ,.',r(d) b,Eoiw +diknr for fudr nrmrmm or ndico rnd for shdt drlo armruonc d roliooa; ,"'(c) b rwoirlo 4plicrtioor fa subelitulcd sorxico of srmmoos or notkrs; (0 !o rwaw r3pliciirot for rcdring odcn conccming dte.dniEsioo nd lrcaoctim of doaNmonE; ",c) ttnircitn of e direcfion/ ord b fhc civil court rs diroctsd by Tribunrl witt thc pmuibod oortificao(s) for cxoornion ctc; ard
@@ -132,6 +144,9 @@ FOWERS OF TIIE NEGISTRAR
 (3) Appcal or pctition or +plication or counter or objections shall be dividcd into paragnphs and slull bG, nrmbolld coflsocutively red each Fracrsph shall contain as nearly as may be, a scp rto fac.t or 'dl6 tioo or point. ..(1) Wherc Sake or othcr daEs rrc uscd, conesponding dates of6regorian Calendar slrall elco be given. .,(5) -Full nanre, parcntagcrdcsgritsbn of each party and address and in cass a party sues or boing sued ;-b.lrmrsrBtive chrmct€r, shall alm bc set oot at dte beginning of the appeal o, pdition or rpplioarion *rrdocod eot bc rcpoatcd in the s-ubsegrnt prmoedings in the same appeal or petition or applicstion. .{6) Ttc orrrs of parties shall bcaombered consocutively 8nd a s€parate linc should bc atloncd rc thc '|lac.tnd dcscripnion of cach party. Thcse numbers shall not be changed and in the event of the dcath of a Frq.ering drc pndency of thc appaal or potition or matter, his legal heirs or r€prescntstive, s thc erse .r.y tGi if morc lhen one shall be shown by sub.numbcrs. Where fresh parties are brought in, fiey may bc adcrad conscculively in the porricular category, in which they are brought in.
 (7) Evory proc.ecding shall state immodiately sfter lhe cause tille the provision of law under which it is ;r0rcft.t€d. , tl..^!lt.dcrtx! lo bc rat ort ia thc addrcg 6r rervice.- The address for service of summons shall be ' flcdtlt cvcry appcal or petirim or applicrtion or caveal on behalf of a party and shall as far as Pcsible dlbo bllowing iterns namely:-,w(a) thc name of the rosd, sreeq lane 8rd Municipal Divisior/Ward, Municipal Door snd , olher number ofthe housc; H0(b) ttc namc ofthe town or villagc; ItrqII,!l 6
 (c),rSG po.t gffca., fod.l. dicrir;t rad PIN Codor aad ,(d) d er y o c d. r t c * r i l p & rrt e ior t l l a r nco*ary'to i&oti! the rddrcssee srA an Is nwtber, rubib * 19.. "614aO rfrflilaa.. Evcry iot i{imq(ioo Gr.lor or oocrocrion or dolccioe io roy gnrt c paitior"a,ryfliction or dmrlront.:Cldl b*,irithlod b dro..p.fry or.hie ncffniaA rpc ir iiueeO pttcadr it. '
+
+## Provision 20
+
 20. 'lsrrartr o4frr.-of4porf ( I )Eraory rpport potrion, crycrt, in&do.dy. mhil nd d@mcnts rhlll bc prasqrtod in triy'icetc by tlt rppdhor or CIitboqr or rppl,icq!{Ea}odrn||r thc cr mry t, irpocon:or. by lrisdotsn fro&pd'lgprft or by so.sdvoe.r dut-ry*ilbd h ti hfrf irdr porodbod hrm rxitlr+ipd*od'fto * rhc,filir1g..{nrorrnd ooa corn$liam of gis mry Go0*lt t same. vrlid ' gound to rcftse to ontatain tha (21 Evory rycd c.po*kn rhatl bc roeorryrnied by r.ocnifrod copy of rhe iqprg4pdldc (3 ). Alt aroh doncatl fild blhc Trhuul.Csll bo roooporied by eo indh ln &lptiots cqf&hg ficir:daaaih.rlld dro amounr of fce pid thcreon.
 (4) Sufrciu,urmbor of'copirx of ilr appcd or potitioo or'rpplia*io s&dl rlso,brifilGd fs icviro oo tho o ' p - o cir,pay a FlscdbGd.
 (5) In.th; rrding rmtrcrs, a.applicitiorro drsll be presc.ntod.affer sving oodoe ihooof in r4rrcc
@@ -142,11 +157,20 @@ FOWERS OF TIIE NEGISTRAR
 (2) lf, on scrutiny, the appeal or petition or application or document is found to be defective, such docum€nt shall, after notice to the party, be retumed for compliance and if there is a failure to comply wilhin seven days fron lhe date of return, th€ same shall be placed before the Registrar who may pass appropriate orders.
 (3) The Registrar may for sufficient cause retum the said document for rectification or amendment to the party filin! the same, and for this purpose may allow to the party concerned such reasonable tim€ as he may consider necessary or extend the time for compliance.
 (4) Where lhe party fails to take any step for the removal ofthe defect within the time fixed for the same, thc Registrar may, for reasons to be recorded in writing decline to register the pleading or document.
+
+## Provision 26
+
 26. Registrrtion of proceedings idmitted.- On admission of appeal or petition or caveat or application, the same shall he numbered and registered in the appropriate register maintained in this behalf and its number shall be entered therein. 27, Erprrtr lmcndmerts,- In every appeal or potition or application, arithmetical, grammatical, clerical and such other errors may be rectified on the orders ofthe Registrar without notice to Parties. 2E. Cetling for rccords.- On the admission ofappeal or petition or application the Registrar s-hall, if so directed by tlre Tribunal, call for the records relating.to the proceedings fronl the respective Commission or adjudicating authoriry- and retransmit the same at the conclusion ofthe proceedings or al any time.
+
+## Provision 29
+
 29. Production of euthorization for and on behrlf of rn association.- Where an appeal or Epplication or p€tition or other proceeding purported to be institutcd by or on behalfofan association, the person or persons who sign (s) or verify(ies) the same shall produce along with such applieation, for verifcation by the Registry, a true copy ofthe rcsolution of the association empowering such p€rsoi(s) to do so:
 Provided that the Registrar may at any time call upon the party to produce such further materials as he deems fir lbr satisry'ing himself about due authorization:
 Provided further that it shall set out the list of members for whose benefit the proceedings are hstituted.
 30. Interlocuiory applicetions,- Every Inter-locutory application for stay, direction, condonation of dclay, exempti.on from production of copy of order appealed against or extension of timq prayed for in Fnding mattsrs shall be in prescribed form and the requirements prescribed in that bchalf shall be complicd with by the applicant, besides filing a affidavit supporting the apPlication.
+
+## Provision 31
+
 31. Pr&edure ou production of defaced, torn or damaged documents.- When a documenl produced along with amy pleading appears to be defaced, tom, or in any way damaged or otherwise its condition or appear$ce requires special notice, a mention regarding is condition and appearance shall be made by thc party poduc.ing rhe same in the Index of such a ploading and the same shall be verified and initialed by thc irfficer authorizid ro receiye the same. qFI II_Ul,g qT(l rtrl IFFEI: 3T{lHRq 4t
 CHAPTER IV
 CAUSE LIST
@@ -154,14 +178,23 @@ CAUSE LIST
 (2) Xbc tidc of thc &ily carrc lirr $all ooncist of thc mrmbcr of,ttr rppcrt.or pctitioo, O. dry, ddo aad timc of thc court sitin& court hall number and the caram indicating tte namce of thc Chriqiccoo, Itdicid tanbcr ud Todrnicrl momhcrs cordituting $6 Bcnch.
 (3) *i , A8linst ttc mnbcr ofaoh cirac tistcd h tho daily causc lisr, Orc foll,owing b. shown, orlncly;-..(l) nruc* of tho fuEl prctitioms apporing for bofir sidcs and sting out ia bncklts lto rarl of drc pddGs x,tm thct reprcf.Dq O) armcs of tho pl ties, if uarprcscnr *irh tlrcir raaks. ia hnrolrcts.
 (4) prc oQirrti<ps and Smiat dirccrions, if.my, of tho Roeisry shdl bG briofly indiad in tho daily causc litt in rom.r!s' cohun, rvhcnwer corplianceris.rcquired"
+
+## Provision 33
+
 33. Crrrt torrrrd of c.r.. lira ud rdlornnoit of ecl or uout ofron rltdrg of I Ecrcl.-
 (l) If by rrrron of dcclrstion of holiday or fa rn, othcr unforpsecn rcason, tc Bloph doos not firnrtim fc tto day, thc Drily Causc List for drqt day shall, unless otlrrwisc diccto bc rcacd as thc Diily Canso Lit er 6c n rd wsking&y.aa rdditioo to tlrc cuca ahcady po*od for ttur day. Q) Wh ltc aiting of a particulsr Bcnch is caooollod for thc rcuon of inability of Memb (s) of thc Bctrct, 60 npddrr Sdl. udorc oth€nviso dfu*ed, adjorn ltrc crns'g**od bcforc dld B*h to a omuia rhc. Tb rdlrmmt a poating or dfuetions shall.be notificd on dlc Notioe Bo.rd.
 CHAPTER.Y
 RECORD OF PROCEEDINGS
+
+## Provision 34
+
 34. Dlrrt.- Diarica shall be kop by the clerk-in-chargo in such form as may bc Fpcdribed in each appoal o pcetion a rpplicction aod they shall be writen lcgibry. Ihe di&y in thc main fila shall ontain a concisc hisory of thc apcal o potitirm or applicatiou the subo*rncc of thc ordcr(s) pqssod ttlcredt and in cxrisuti@ poccbdilgs it shall contsin a complcle rccord of all procceding in cxecution of ordr,r or diption q rulc urd slull bo obcokod by the DePuty RGEisrar ad initialsd onoe in a fortdghr
 35. Ordcr rLcct- (l) Odor slrocf strall be mahtained in wery prooeedingq and shall cgntain rll ordcrs passcd by the Tribunal from time to time. (2\ All ordec passcd by the Tribunal shall bc in English and the same shall be signed by the members ofthe Tribunal constituting the Bench:
 Provided thd the routinc ordcrs, such as call for of the records, put up with records, adjourned and any othr ordcr as may bc directod by thc Membcr of the Triburul shall be signed by rhe Court Msster. (3i The ordcr shcet shstl.dso contdn the reference number of the oppeal or petition or application, date of ordcr end all incidental details. including short cause title thcreof. ,t THECAzETTE OF INDI.A: EXTRAORDINARY II-SE. * lrhtrr.rc. of coort dlrry.- (l) The Coun Master of the Bench concem€d shall maintrin lcgibly t Ccrtn Diery, wherein he shall record the proceedings of the court for each sitting with trrpGct to itc egplicaions or petitions or appals listed in the daily cause list.
 (2) Ihc motters to be recorded in the iourt Diary ihall include details as to wh€ther the casc is ldjonilG4 ot,part-h€atd or heard and disposed of or heard and orders reserved, as the case may bc, along x,i$ ddcs of n€fit sitting whercver applicable.
+
+## Provision 37
+
 37. lltelrtcr or cltrllonr for rcfercrce.- The parties or legal practitioners slrall, bcfqc the commonaarnrt of the proceedings for the dar fumish to the Court Master a list of law journals, rcports, drr strhrbi rnd citations, which may be needed for reference or xerox copy of full text thcreof. 3E, Cdll o( crrcr in corrt,- Subject to the orders ofthe Bench, the Court Master shdl call the crroi liod in thc eausc lirt in the serial order.
 39. Rcarbtor ofcourl vork- (l) When the Tribunal is holding a sitting, the Deputy Regishir r shrll dnrort ( a) that no inconvenience or wastage of time is caused to the Bench in mking ryEihbb ttc services of Court Master or St€nographer or peon or attender; O) the C<iurt Master shall ensurc thst perfect silence is maintained in and aromd ltre Coun Hgll md no distu$ance whatsoever is caused to the functioning of the Bench ard that pro?cr crre ' fu lskcn to maintrin dignity and d€corum ofthe court.
 (2) lVhat {r Bench passcs order or issues directioos, the Court Master shall ensure that the rccords of ttc ouc elong with proc€edings or orders of the Bench arc transmitted immediately to the Regisrry and lhc Rcgistry shall vcrifi the case records received from the Coun Master with reference to dlc cause lilt md t l(c immdirE tilcps to communicatc the dirEctions or ordeN of the Bench.
@@ -181,20 +214,35 @@ CHAPTERVI MAINTE}{AN'CE OF REGISTERS
 47. I.sre of rotk:,- ( I ) Whcrc notiri of m appcal or pctition for csvcst or intcr-locutory rrpliBtion is issucd by the Tribunal, copies of the ssn€, thc aflidavit in supPo,rt thctcof End if so odcttd by thc Tribunal the copy of other documcrts fllod lrcrcwith, if any, shall bc servod ahng widt thc'noticc on the side. \ other @ The aforcsaid copies shall show the date of prsscntation of ttle rppe.l or p€iitiafl forcrved or'i cr-locutory application and the name ofthe ad ocatc,lif any, of such party with his full ddocgs brssrvicc ind thereon. the intcrim order, ifany, made
 (3) Thc Tribunal mey order for issuing notica in appcqrirrc cascs rnd aho pcrmit thc pa4l tonoemed 6r service of said noticc on thc othcr sidcby Dasti and in ueL c.ase, dcliwr the notice to such fl{ty and it is for srlch party to file affdavit of sewicc with Proof.
 (4) lcknowlcdguaent beforc thc datc frxcd for rctrm ofnotkn l lr>t -1 -s THECAZL-TTEOF INDIA: EXTRAORDINARY IP,rxr Il--Sr,r:. 3(i)l 48. Suntmoos.- Wheneler sumnlons or noticc is ordered b) prir?,tc service, the appellant or applicanr or petitioner as the case nay be, unless already served on the other side in advance. shill anange io serve the copy of all appeals or petitions or applications by registered post or courier service and file a'{fidayit of' service with its proof of acknowledgement before the datc fixed for hcaring. 49, Steps.for issue of fresh nolice.- lf any notice is retumed urrserved in the circumstances not specified in rule 47, lhat fact and the reason.thereof shall be notified immediarell, on the notice board of the Registry. The applicant or petitioner or his advocate shall within seven days from the date of such nOification take steps to sen€ the nolice afresh. 50. Consequence of failure to take steps for issue of fresh notice.- Where, alier a summon has been issued to the other side, and returned unsen'ed, and the applicant or petitioner or appellant, as the case may be, fails to take necessary steps w.ithin a period as ordered by the 'tribuna! from the date of return of rhe notice on lhe respondent(s). the Registrar shall post the case before the Bcnch lor further directions or lbr dismissal for non prosecrrlior. 51. Entri€s rcgarding service of noaice or process.- I-he Judicial Branch,rf the Registry shall record in the column in the ordcr sheet "Notes of the Registry'". the details regarding completion of service of notice on the 'respondsn ts, such as date of issue of noticc, datc of service, date of return of notice, if unserved, steps takcn for issuing fresh notice and date of completion of scrvices etc.
+
+## Provision 52
+
 52. Default of rppearance of respondent and consequences.- Where the respondent, despite effective service of summons or notice on him does not appear bcfore the date fixed for hearing, the Tribunal may procecd to hear the appeal or application or pclition cxparle and prss final order on merits.
 Provided that it is open to the Tribunal to seek rhc assistancc of anv counsel as it deems fit in case the matter involves iniiicate and substantial questions of law having rvide ramifications.
+
+## Provision 53
+
 53. Filing of objecrions by respondent, form and consequences.- ( l)Thc respondent, if so directed, shall file objections or cuunter within the tinrc allou'ed by thc liihunal. The objections or counter shall be verified as an appeal or pelitioD and u,herever nerv facts arc souglrt to be introduced with the leave ofthe Tribunal for the firsl time. thc saute shall be al'firmed by a supponing ailidavit.
 (2) The respondcnt. il'permitted to file objections or countcr in any' procoeding shall also file three copies thercofattcr sen'irrg copies ofthe sanre on the appcllant or petitioner or their Counsel on record or authorized represellati\e, ar the case may be.
+
+## Provision 54
+
 54. Sitting of vacatio Bench and postirg of cases.- (l) W'hen the Tribunal is closed for vacation, the vacation Bench shall sit dn such days as may bc specified hv Chairperson or in his absence the seniormost memher avai llblc.
 (2) During the vacatirx. only the rnatters rvhich are required to be imrnediately or promptly dealt with, shall be received in thc Registry and the Registrar on being satislrcd about the urgency, shall order registration and posting of such cases.
 (3) Inspection of reccrrds nta) be pcrmined during thc vacatiorr rccording to the rules.
 (4) Certified copies mry also be supplied during the vacation according to lhe rttles ( 5) Nothing in thi; r'ulcs shall disable the vacalion Bench from taking the appeal or petition for final hearing, if so dirccted b',' lhe Bcrch. VIII
 CHAPTER Ff,E ()}- PIITITION / APPE,{I,, PROCESS FEI AND AWARD OI'' COSTS 5 se 5 cti. o n(2 F; e e o i p se n c y t a io b n lt l r l r) t ^p o l r ' ( s ri e c o t r i o p; e l li l a l i, o n in e t t e c' r - l o ( c I u ) t ory a lie p e p. l f i o c r a t. i l o il n in ' p a ' p rp p p lic e a a t l i. o o n r ' p e e r l t i c ti lo o s n u r e e i s th E o r r u a n n d n e e r x u s r u e b s - ' il;i;;;;;;;; procr.ss Lec u}|at r", o, pre scrihcd in ltre Schcdute of fee appended o these rules. t')\ The fcc:rrttl 1,.u...t i".,halt be depot'itctl h separate dcrnand draft tivouring the Pay and X."ounts Om."r. \'lilrrsrt "1 PJ\rcl palahlc at Neu Delhr I qrq u-s!-s 3(i) ql(d iF'l {fjFr,: TgIgRqI 5l (3 ) The Tribunal may, to advance the cause ofjustice and in suitable cases, waive payment ofsuch fee or ponion thereof. taking inlo consid€ralion tho economic gondition or indigent circumstances of the petitioner or appellant or applicaht or such other reason, as the c;ae may be.
 (4) The Central Government shall review the fee prescribed for various purposes after every two years and the Schedule of fee may be amended by a notification.
+
+## Provision 56
+
 56. Award ofcosts in the proceedings.- (l) whenever the Tribunal deems fit,It may award cost foi meeling - ' t h h e c legal expenses of the respondent ofdefaulring party. \2) Tribunal may in suitablc cases diiect apieliant o, respondent to bcar rhe cost of litigdtion of the other side. and in case ofabuse of process ofcourt, impose exemplary costs ori defaulting party.
 CHAPTER IX
 INSPECTION OF RECORD . lnspection of the records,- ( I ) The parties to any case or their counsel may bc allowed to insi€ct the record ofthe case by making an applicatiou in writing to the Registrar and fec prescribe*{rerein. '
 (2) Subject to such terms and conditions as may be prescribed by the Chairperson by a gcneral or special order, a person who is not a party to the proceeding, may also be allowed to inspect the proceedings afler obtaining the permission ofthe Registrar in writing. 58. Grrnt ofitrsp€ction.- Inspection ofreiords ofa pending or decideit case before the Tribunal shall be allowed only on the ordei ofthe Registrar.
+
+## Provision 59
+
 59. (l) Application for grant ofinspection.- Application fof inspection of record uhder s.ub-rule (l) and (2) of rule 57, shall be in the form prescribed and presented at the tiliirg oounqg of the Registry between 10.30 AM and 3.00 PM oi any working day and nvo days bcfrrrc tlre date o;t which inspection is sought, unless otherwise permitted by the Registrar. (:) The Registry shalt submit the application with its remarks before tfre Registrar, who shall on consideration ofthe same, pass appropriate orders.
 (3) lnspection of records of a pending case shall not ordinarily be permined on the date I'xed for bearing ofthc case or on the preceding day. 60, Fee payable for inspection.- Fee as given in the Schedule of the fe€s appgndod to thesc rules shall be payable by way of Demand Draft or lndian Postal Order to-be drawn infavour of the tay End Accounts Oflicer, Ministry of Power, New Delhi on any application for inspection of records ofa pend:ng or decided
 61. Mode of lnspection,- (l) On grant of permission for inspection ofthe records, the Deputy Registrar shall arrange to procure the records of the case and allow inspection of such records on the date and time fixed by the Registrar between 10.30 AM and 12.30 PM and between 2.30 PM and 4,30 PM in the immediate preseice ofan officer authorized in that behalf.
@@ -203,6 +251,9 @@ INSPECTION OF RECORD . lnspection of the records,- ( I ) The parties to any case
 (4) The person supervisiqg'tte inspection, may al 8ny time prohibit {rrther inspection, if in bis opinion, any of the records u." lik"ly to be damaged in the process of inspection or lhe person inspecting th€ records has violated or attempted to violatc thc provisions of thosc nrlca and shall imrnediatoly make a report about the mstter to th€ Registrrr and sock frnther orders fiom tho Rcgistrar aad,such otcs shall he made in column (8) ofthe InsPection Register. 62, Meintensnce of regfuter of inspectioB.- The Deputy RegistrEr shall cause to maintain a Register for the purpose of inspection of documents or records and shall obtain thercin the signature of the person making'su|h inspection on the Register as well as on the application on the conclusion of inspection. g TTIE GAUTTEOF INDIA: EXTRAORDINARY Pexrll--&c. (D
 CIIAPTER X
 APPEAR,ANCE OF I-EGAL PRACTMONER qE-- - Agpanrcc of hSrl pnctldoicE.- Subjcc{ to as hereinafter provided, no leg8l pnctitioder tha bo adlod b lPPcar rnd rc! in any proc.cding bofore dre Tribunal unless he files intoTribunal a v&lmrau in lb prcscribod form duly aocutod S or on t'ohalf of tho pafy for whom he appcars. I I{o.bdor or c4!g.nFt of udlor lcgd pnctidoror,- Whcrc a legal practitiorcr wto hrs flod tto V*rt6arm cogrgot or nomin&s anodtcr lsgal F.titioncr to appcar rnd argrrc his clicc'c cr* d htr oot to for 6G clicr fic Tribrrod may poroit srch drcr legsl pncfitioncr to sppcu ond lrgllo on an ad rlquG( baing msdc bcforc commcnceruent ofttr prcoacilings.
+
+## Provision 65
+
 65. Cor'Glt. lor ongrghg ilothor legd pn ddo!.r.-: A legsl practitioner proposing to filc a Vrlehtnrnr in any pcnding crsc or procecding. bcforc thc Tribunal in which thcre is alrcady a legel pnc&itoq m rcoord, chall do rc only with trc writar conse t of thc legnl practitioner on rccord or whcn erch coocart il ttfitsc widr the pcnnission of tro'Tribunal aftcr rcvocation of Vakalatnema on an pliofin filcd in this bdral(, which shall receivc consi&rarim only afrcr scrvice of such appliation on oud ltc rhody on rccord. iJ. lrrt{rdorr or rpp..r.!G!.- A logal praotitioncr who has tendercd advice in connoction with the hrlihttiln of my cssc or othcr procecding bcforc 0rc Tribunal or has drawn pleadings in conncction with Ey erct mltlor or has during thc pogrcss of any such mattor acted for a party, shall not, sppelr in such Ga! a Prcccodiug or other matlcr arising th€refrom dr in any mattcr connected therewith for any pcrson rtco inbod is opposcd to ttd of his fonn€r clicnq cxc€pt.with the prior pcrmission of the Tribunrl. 6?. Fora rnd crccrdor ofVdoletnrmr.- (l) Every Vakalotnama authorizing a legal practitioncr to plod rnd rct shall be in thc prrscribcd Form and d!€ name of the legal practitioner so appointcd shall be irsbd in drc Vakalatnama bcforc it is executed and it shall be dated at the time of its exccution and Iooptancc and it cxecution shall bc att€sted by sn rdvocate or notary or a gszetted officcr scwing in cmmcrkn with the affairs af the Union or of any Stat in India or a lcgal practitioner othcr than the lcgal pila'tiomr G..pting thc Vskrl.tums.
 (2) Tho authority attcsting thc Vakalatnama under sub rule (l) shall certi! thal it has bccn duly oxcoulod in his prcscnce and,rubscribc his signaturc giving his name and designation. Attcstation sh8ll b€ nrdo oaly aftor the name of the lcgal prectitioner is inserted in the Vakalatnama before its cxeculion. gDon a Vrtrlatrama is executcd by a puty who sppears to be illiterate, blind or not acquaintcd with the logurgo of thc Vakalamama, tllc aftcstor shall certiS that the Vakalatnama was read, tanslafcd.nd --qn!t||itord.a i n his prcsence to thc cxcut nt, in the language known to such executant, that hc scomod to it urd thar he signod or sffxcd his thumb mark in his Presenc€ with full knowlodgc rnd tndatErdinS.
 (3) Evory Vekatatnama shall conbin an endorsemcnt of acceptance by the legal practition€r in wfiose irvour it is oxccutod and shall also bear his address for. service and if the Vakalatnama is in favour of more rhan orc Is8ll prsgtitioner, it shall be signed and accepted by all of them, giving the address for scrvica of ry ono of ftom. O. Rortrictl,oa on prrty's rlght to bo ttard.- The party who has engaged a legal practitioner to gppcr for- him bclbre ihe Tribunal shall not be entitled to be heard in person unless permittcd by thc Trbudl t ttrftslonl dress for the rdvocater While appearing before the Tribunal, the Advocate shall s!6hr nc profcssk.ral dress as prescribed for appearance before lhe Court or wear a colt widl a tic or sh.tr* qFlII_ qR rfl q{FF': q{G!q 3 CII*rfEn rft. AlrtFD^vfts,
@@ -214,29 +265,65 @@ APPEAR,ANCE OF I-EGAL PRACTMONER qE-- - Agpanrcc of hSrl pnctldoicE.- Subjcc{ to
 (2) The Tribunal may, at any time, direct retum of documents produced subject to such conditions as it deems fit.
 CHAPTER XIII
 EXAMINATION OF WNNESSES AAID ISSUE OF COMMISSIONS
+
+## Provision 80
+
 80. Procedure for exrmlngtion of witn6s€s, issue of commissions.- The provisions of the Orders XVI and XXVI of the Code of Civil Procedure, 1908, shall muratis mutandis apply in the matter of summoning and enforcing attendance of any person and examining him on oath and issuing commission for the examination ofwitnesses or for production ofdocumenls El. Ertmiretion in camerg.- The Tribunal may in its discretion examine any witness in camera a Form of oeth or aflirmation to rvitn6s.- Oatl shall be administered to a witness in the following form: ' I do swear in the name of God./solemnly affirm that whst I shall state shall be truth, the whole truth and nothing bur the truth".
+
+## Provision 83
+
 83. Form of oatb or affrmalion to interpr€ter.- Oath or solemn affirmation shall be adninistered ,o tle Inlerpreter in the followingform before his assistance is laken lor etonining a v itness: "I do swear in the name of God/solemnly aflirm that I will faithfully and truly interpr€t and explain all questions put to and evidenie given by witness and lranslate conectly and accurately all documents given to me for translation." 8rl. Ollicer to administer oath.- The oath or affirmation shall be adminislered by the Court Offrcer or the Commissioner of Oaths. dcposition.-t. Form recording of ( I ) Th€ Deposition of a witness shall be recorded in Form x No
 (2) Each page ofthe deposition shall be inilialed by the Members constituting the Bench.
 (3) Corrections, if any, pointed oul by the witness may, if the Bench/Clommissioner is satisfied; be canied out and duly initialled. lf not satisfied, a notc to the effcct be appended at the bottom of the deposition.
+
+## Provision 86
+
 86. Numbering of wianesses.- The witnesses called by the applicant or petitioner shall be numbered consecutivcly as PWs and those by the rcspondents as RWs. 8?. Grant of discharge cerlificate.- Witness disclarged by the Tribunal may be granted a cenificate in Form No. Xl by the Registrar.
+
+## Provision 88
+
 88. Witoess batta pa.r:able.- ( l) Whcre the lribunal issues summons to a GoYemmcnt servant to Sive cvidence or to produce docutllcr)ts. the person so summoned may draw from the Governmcnt traveling and daily allowances adrnissible to hint as pcr rules. Lqnlt-grg 3(i)l qIG T {hirf,: qqlqRql (?) Where there is no provision for payment ofTA and DA by the employer to the person summoned to givC evidence or to produce ddcuments, he shall be entitldd. to be paid as batta, (a sum found by the Registrar sufficient to defray the traveling and other cxpenses), having regard to the status and position of the witness. The party applying for the summons shall deposit with the Registrar the amount of batta as estimated by the n egislrar well before the summons is issued. lf the witness is summoned as a court witness, the amount estimated by the Registrar shall be paid as per the directions ofthe Tribunal.
 (3) The aforesaid provisions would govern the palment of batta to the interpreter as well
+
+## Provision 89
+
 89. Records to bc furnisbed to the conmilslfier.- The Commissioner shall, be fumished by the Tribunal with such of the records of the case as the Tribunal considers nec€sssry for ex€cuting the Commission. Original documtints will be furnished only if a copy does not serve the purpose or cannot be obtained without unreasonable expense or delay. Dclivbry and retum of rccords shall. be made under proper acknowledgement.
+
+## Provision 90
+
 90. Taking of specimel hrndwriting, sigtrrture etc.-The Commissioner may, if necessary, take of specimen the handwriting, signature or fingerprint ofany witness examined before him.
 CHAPTER XtV ORDERS PRONOTNCf,MENT OF, 91, Order.- The finril decision of the Tribunal on an application/petition before the Tribunal shall be described as Judgixnenl.
 92. Operative portion ofthe order,- All orders or directions of the Bench shall. be stated in clear and precise terms in the Iast paragraph ofthe order.
+
+## Provision 93
+
 93. Corrections.- The Melnber of the Bench who has prepared tbe order shall initial all corrections and affix his initials at the bottom ofeach page. 94, Pronduncement of order,. (l) Thc Bench shall as far gs pd,ssible Pronounce the order immedhtely after the hearing is concluded.
 (2) When the onders are reserved, the date for pronouncement of order shall be notified in the caus list *tri"tr rtr"tt be a valid'notice of intimation of pronouncement'
 (3) Reading ofthe operative portion ofthe order in the open court shall be deemed to be pronou4scment of the order. z.,',
 (4) Any order reserved b-v a Circuit Bench ofthe Tribunal may also be pronounced at the'principal placc re4uirefi oisittio!'oft* e"nch in one ofthe aforesaid modes as exigencics ofthc situarion;,,i 4.,
+
+## Provision 95
+
 95. pronounccment of order by eny one membcrofthc berch.- ( I ) nny fU.*U",:, Ci the Bench inay pronouncetheorderforandonbehalfoftheBench.:
 (2) When an order is pronounced under,thisrule; the C,ourt Mastff shall make a note. in lhe o{*ii sheet, that the order of the Bench consisting of Chairperson and Members was prongdnced in op€n Gourt on M1,.1.f;r. behalf of the Bench consistinB of Two/I.hree. I
+
+## Provision 96
+
 96. Authorizing.oy'nie,foitl m prorouDce order.- ( I ) lf the Members of the Bench tzho heard the case are not readily- available or have ceased to be Members of the Tribunal, the Chairperson may authorL any other Mimber to pronounce the order on his behalf after beirJg satisficd that the ordcl has U""o 6ufy pLpared and signed by ell the Members who heard the case.,The order pronornced $t the Member so-auihorized shall be deemed to be duly pronounced l (Z) The Member so authorized for Pronouoc€Inont of tho ordor.s( I affix his signatuf in the order li""t ofth",tuting that he has pronounced the order as provided irythis rule. I "rr" j ,{ {' $
 (l) If the order cannot be signed by reason of death, retircment or resignation or for any othcr reason by- any one of the Members of the Bench who heard the case, it shall be deemed to have been released from part-heard and listed afresh for hearing. 91. Making of entries by Court Marter.- Immediately on pronouncement of an order by the Bench, the Court Msster shall make necessary endorsement on thc case file regarding the date of such pronouncement, the nature ofdisposal and the constitution of the Bench pronouncing the order and he shall also make necessary entries in the court diary maintained by him.
+
+## Provision 98
+
 98. Trapsmission of order by the Court Master.- ( l) The Court Master shall immediately on pronouncement olordcr, transmit the order with the case file to the Deputy Registrar..
 (2) On receipt of the order from the Court Master, the Deputy Registrar shall after due scrutiny, satisfu himself that the provisions of these rules have becn duly compiled with and in token thereof affix his initials with date on the outer cover of the order. The Deputy Registrar shall thereafter cause to transmit the case file and thc order to the Registry for taking steps to prcparc copies and their communication to the parties.
+
+## Provision 99
+
 99. Formet of order.- ( I ) All orders shall be neatly and fairly typewritlen in double spacc on one side only on durable foolscap folio paper of melric A-4 size (30.5 cm long and 21.5 cm wide) with left side margia of 5 cm and right side marginof 2.5cm. Corrections, ifany, in the order shall be c{rrird out neatly. Sufficient space may be leli both at the bottom and at the top of each Page of the ord€r to make its apperrsnce blegant.
 (2) Members_constituting the Bench shall aflix their signatures in the order of their seniority from right to left. l.Indexingofcasefiles,fterdisposrl..Aft€rcommunicstionoftheorder!otheparticsor tg;t pr""tition"r., thle official concerned shail arrange the records^rvith pagination 8nd prepst€ in fte Indcx Sfi",'in nor. no. to be prescribcd by the Tribunai He shall aftix initials and then tnnsmit rhe reoords with the lndex initials to the records room' l0l, Tnnsmission of files or records or'ordert'- Transmission of files or rccords ot;tlre o, o.d"tt shall be nrade only after obtainlng acknowledgem ent in the movemenl registcr maintaincd "*", t."tions or levels as per the directions ofthe Regisrar' "iaiff"r"nt
+
+## Provision 102
+
 102. Copies of orders ln library.- (l) The oflicer in charge of the Regisry shall send coPix of every order (final ) to the library
 (2) Copiesofallordersreceivedineachmonthshaltbekeptatthelibraryinasepsratcfoldcr,urrngcdin stitchcd' \ t ( h 3 e ) o A r t d e th r e o f e n d d a te o f o e fp v r e o r n y o y u e n a c r e, ment, duly inde i x o e d d e x a n s d h all also be prepared and kept in r soPsrate filc in thc " "ontoiii"tta tibrary.
 (4) Thcoderfoldersandtheindicesmaybemadeavailableforreferenceinthelibrarymthelegal practitione$.
@@ -244,10 +331,6 @@ CHAPTERXV SI'PREME COURT ORDERS 1 SL 0 Ps 3 o. r App R e e a g ls i s a te g r a
 (2) The register shall be placed for scrutiny by the Chairperson iD the first w€ek ofevery monlh' qFr Il-tl!'s rlI(I iET {FFEI: ltrgt|Ifll 104, Phcing of Supr:me Coura ordcB before Trlbunel.- Whencver an intcrim or fmal ot 105.
 CHAPTER X}'I
 MISCELLAIYEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 176]]
 
 ## Provision 106
 

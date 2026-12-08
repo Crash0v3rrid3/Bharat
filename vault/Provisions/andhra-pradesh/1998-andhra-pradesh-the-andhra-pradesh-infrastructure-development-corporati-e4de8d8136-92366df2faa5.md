@@ -144,7 +144,3 @@ Explanation:- for the purposes of this section,-
 (b) all liabilities which are enforceable against the Corporation shall be enforceable against the Government.
 70. Repeal of Ordinance 8 of 1998 - The Andhra Pradesh Infrastructure Development Corporation Ordinance, 1998 is hereby repealed. G. BHAVANI PRASAD, Secretary to Government, Legislative Affairs & Justice,
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

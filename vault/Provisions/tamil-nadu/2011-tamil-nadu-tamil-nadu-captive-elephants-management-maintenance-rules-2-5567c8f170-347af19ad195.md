@@ -268,3 +268,7 @@ RAMESHRAM MISHRA, Principal Secretary to Government.
 PRINTED AND PUBLISHED BY THE DIRECTOR OF STATIONERY AND PRINTING, CHENNAI
 ON BEHALF OF THE GOVERNMENT OF TAMIL NADU
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/state-tamil-nadu/25828ecd5ff57622-328f8f1e030d#Provision 9]]
+

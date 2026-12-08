@@ -11,6 +11,106 @@ Original: [[Statutes/kerala/2011-kerala-the-kerala-veterinary-and-animal-science
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.- In this Act, unless the context otherwise requires,
+(a) “Academic Council” means the academic council of the University;
+(b) “Authority” means any authority of the University specified in section 20;
+(c) “Animal or livestock" means all domesticated animals and wild animals, birds, reptiles and all other animal life forms, except the human beings;
+(d) “Animal Sciences” means the study of all aspects of farm animals, companion animals and wild animals, their biology and welfare with a view to augment animal production. Dairy Science and Technology or to help disease diagnosis;
+(e) “Board of Management” means the board of management of the University;
+(f) “Board of Studies” means the board of studies of the University;
+(g) “Chancellor” means the Chancellor of the University;
+(h) “College” means an institution imparting education in Veterinary and Animal Sciences, Dairy Science and Technology, owned and managed by the University or other institutions affiliated to the University situated in the State of Kerala;
+(i) “Constituent College” means a college owned and managed by the University;
+(j) “Dean” means chief academic and administrative head of a college;
+(k) “Government” means the Government of Kerala;
+(l) “Hostel” means a unit of residence for students of the University maintained or recognized hy the University in accordance with the provisions of this Act;
+(m) “Management Council” means the management council of the University;
+(n) “Prescribed” means prescribed by the Statutes, Ordinances or regulations made by or under this Act;
+(o) “Pro-Chancellor” means Pro-Chancellor of the University;
+(p) “Scheduled castes” means such castes, races or tribes or parts of or groups within castes, races or tribes as arc deemed to be scheduled castes in relation to the Slate of Kerala under article 341 of the Constitution of India;
+(q) “Scheduled tribes” means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed to be scheduled tribes in relation to the State of Kerala under article 342 of the Constitution of India;
+(r) “Specified date" means the date specified by notification by Government for the purposes of this Act;
+(s) “State” means State of Kerala;
+(t) “Statutes”, “Ordinances” and “Regulations” mean respectively the Statutes, Ordinances and Regulations of the University;
+(u) “University” means the Kerala Veterinary and Animal Sciences University established under section 3 of this Act;
+(v) “University Grants Commission” means the Commission established under section 4 of the University Grants Commission Act, 1956 (Central Act 3 of 1956).
+(vi) “Vice-Chancellor” means the Vice-Chancellor of the University.
+CHAPTER II
+THE UNIVERSITY The University. (1) With effect on and from the date of commencement of this Act, there shall be established a University by name “the Kerala Veterinary and Animal Sciences University” which shall be a body corporate having perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall by the said name sue and be sued.
+(2) The Chancellor, the Pro-Chancellor, the Vice-Chancellor, and the members of the Management Council, Board of Management, Academic Council, other authorities and officers and staff shall constitute the University.
+(3) Notwithstanding anything contained in any other law for the time being in force, the territorial jurisdiction of the University shall extend to the whole of the State of Kerala:
+Provided that, this shall not prevent the University from operating distance learning courses across the country or abroad and admitting students or recruiting teachers who are not domiciled in the State.
+(4) The headquarters of the University shall be at Pookode in Wayanad district.
+(5) In all suits and other legal proceedings by or against the University, the pleadings shall be signed and verified by the Registrar and all the processes in such suits and proceedings shall be issued to and served on the Registrar.
+4. Establishment of new colleges and recognition of institutions by the University.
+(1) On and from the date of establishment of the University, no new college imparting education in Veterinary and Animal Sciences and Dairy Science shall be established except as a constituent or affiliated college of the University.
+(2) No institution affiliated to or associated with or maintained by any other University whether within or outside the State of Kerala shall be recognized by the University for any purpose except with the prior approval of the University concerned.
+5. Objects of the University. The University shall have the following objectives, namely:
+(i) to advance and disseminate learning and knowledge in Veterinary and Animal Sciences and allied fields by fostering and promoting veterinary research;
+(ii) to decide new courses and curricula based on the advances in the Held of veterinary and animal science such as.
+(a) develop more appropriate livestock production and processing technologies, packages and systems that will be cost effective and profitable for the farmer;
+(b) establish more efficient and cost effective animal disease control prevention and surveillance measures that will maintain a high standard of animal health;
+(c) research on nutritional values of the various pastures and fodders according to establishment, preservation and ecological zones;
+(d) prescribe standard for feeds and fodder and their nutritive values for suitable feeding packages for farmers;
+(e) develop breeds and crosses of milch animals, small ruminants, poultry, pigs that are suited for Kerala's condition in terms of productivity, resistance and tolerance and to advise on suitable gene pools to be protected and preserved;
+(f) conduct necessary tests and trials on the suitability and acceptability of new technologies like biotechnology, embryo transfer technology etc. and advise on its adoption or adaptation to local conditions etc.;
+(iii) to undertake extension activities;
+(iv) to collaborate and co-operate with regional, national and international research institutions and exchange any information that may be advantageous to livestock development in the State: and
+(v) to act as the primary consulting and advisory body of the Government and various other agencies of policy making and implementing in the area of Veterinary and Animal Sciences and Dairy Science and shall be competent to advice other State Government and national bodies in its area of expertise; and
+(vi) such other purposes as the University may. from time to time determine.
+6. Powers and functions of the University. The powers and functions of the University shall be the following, namely:-
+(i) to provide facilities for instruction and training in such branches of learning related to veterinary and animal sciences as the University may, deem fit:
+(ii) to make provisions for study, research and for advancement and dissemination of knowledge in Veterinary Science and Allied Sciences;
+(iii) to institute and award degrees, diplomas, fellowships, certificates and other academic distinctions:
+(iv) to hold examinations and to confer degrees, diplomas, certificates and other academic distinctions for persons who shall have pursued approved courses of study in a University, college or an affiliated or recognised college or institution unless exempted therefrom in the manner prescribed and shall have passed the prescribed examination of the University or shall have carried on research satisfactorily under conditions as may be prescribed and which has been duly evaluated;
+(v) to prescribe conditions under which the award of any degree, title, diploma and other academic distinctions may be withheld;
+(vi) to withdraw or cancel degree, title, diploma, certificates or other distinctions under conditions that may be prescribed by the statutes after giving the persons affected a reasonable opportunity to present their case;
+(vii) to establish, maintain and administer colleges, centres, hospitals, dispensaries, laboratories and libraries or other institutions necessary to carryout the objectives of the University;
+(viii) to prescribe the terms and conditions for recognition of institutions (or conducting research or other programmes of the University and to grant recognition to such institutions satisfying the conditions and to withdraw such recognitions;
+(ix) to establish, maintain and administer hostels and to recognize hostels not managed by the University and to suspend or withdraw such recognition;
+(x) to provide for establishment of campus for serving a group of affiliated colleges and also to provide for and maintain common resource centres in such campuses in the form of farms, libraries, laboratories, computer centres and the like centres of learning;
+(xi) to establish centres for conducting research programme and to create research posts and appoint suitable persons to these posts;
+(xii) to create posts of Directors, Deans of faculties, teachers and other Non-Vocation Academic posts required by the University and to prescribe by the Statutes, the scales of pay for such posts with the prior approval of the Government, and to prescribe their qualifications, methods of appointment and to make appointments thereto;
+(xiii) to appoint or recognise teachers working in any other University or organisation as teachers of the University for specified period;
+(xiv) to create non-teaching, skilled, administrative, ministerial and other posts for a period and prescribe pay scales for such posts, with prior approval of the Government and to fix the method of appointment and to make appointments thereto:
+Provided that, the University shall be competent to create temporary/ contractual posts for a period not exceeding three years for executing projects aided by funding agencies without permanent commitment to the University or Government:
+Provided further that the recruitment to the non-leaching stall other than the officers of the University mentioned in clause 11 shall be through the Kerala Public Service Commission.
+(xv) to facilitate mobility of teachers and students within the University and to other Universities if necessary;
+(xvi) to make provision wherever feasible in the University departments, affiliated colleges, recognised institutions, centres for survey and collection of statistics, data and other particulars relevant to various developmental activities including evaluation of the developmental schemes under the State and Central Plans with participation of the students as a part of their curricular activities;
+(xvii) to control and regulate admission of students for various courses of study in University departments, affiliated colleges, institutions, centres and recognised institutions; (xviii) to designate a department of the University, an affiliated college, institution or centre as an autonomous University department or institution, as the case may be, in accordance with the guidelines, if any, laid down by the University Grants Commission or Government or other Central Council;
+(xix) to monitor and evaluate the academic performance of affiliated colleges and recognised institutions for granting continuation of affiliation and periodical accreditation;
+(xx) to inspect affiliated colleges and recognised institutions through suitable machinery established for the purpose, and take measures to ensure that proper standards of instruction, teaching and training are maintained by them and adequate library, laboratory, hospital, faculty and other academic facilities are provided for;
+(xxi) to institute awards, fellowships, traveling fellowships, scholarships, studentship, medals and prizes for teachers and students of the University and affiliated colleges;
+(xxii) to make arrangements for promoting welfare of the employees of the University; (xxiii) to provide for the training and quality improvement of teachers and non-teaching employees;
+(xxiv) to provide for periodical assessment of the performance of teachers and non-teaching employees of the colleges, institutions, centres and University departments in accordance with the Statutes;
+(xxv) to regulate attendance of the teachers in the premises of the University or college or institutions during teaching hours and beyond leaching hours, as may be prescribed and to prohibit teachers from taking or conducting private tuition or private coaching classes or doing private clinical practice;
+(xxvi) to prescribe by Statutes conduct and discipline rules for teaching and non-teaching staff and to ensure the enforcement thereof; (xxvii) to prescribe a code of conduct for managements of affiliated or recognised colleges or institutions; (xxviii) to establish, maintain and manage, whenever necessary.
+(a) a Printing and Publication Department;
+(b) University Extension Boards;
+(c) Information Bureaus;
+(d) Employment guidance bureaus and such other activities as may be necessary and possible to fulfill the objectives of the University;
+(xxix) to co-operate or collaborate with any other University, institution, authority or organisation for research and advisory services and to enter into appropriate arrangement with other Universities, institutions, authorities or organisations to conduct courses and for such purposes as the situation may demand;
+(xxx) to cancel affiliation granted to the colleges in violation of Statutes of the University;
+(xxxi) to explore the possibilities of augmenting the resources of the University by exploring or innovating activities such as research and development, consultancy, training programmes and providing services to clients from industry, trade or any other non-government organisations in India or abroad; (xxxii) to recommend to the Government to lake over, in the public interest, the management of an affiliated college, institution or autonomous college in case where irregularities or commissions or omissions of criminal nature by the management of such college or institution are prima-facie evident to the committee of enquiry appointed by the University; (xxxiii) to receive funds for collaboration programmes from foreign agencies subject to rules and regulations of the Central Government and State Government in that behalf; (xxxiv) to lay down for teachers of affiliated colleges and University teachers, service conditions including code of conduct, work load, students' feed back, norms of performance appraisal, and such other instructions or directions, as in the opinion of the University, may be necessary in academic matters;
+(xxxv) to exercise control over the students of the University, to secure their health, well being and discipline and to exercise through the affiliated colleges control for similar purposes over the students of affiliated colleges: (xxxvi) to accept, hold and manage any endowments, donations or funds which may become vested in it for the purposes of the University by grant, testamentary disposition or otherwise, and to invest such endowments, donations or funds in any manner that the University may deem fit and to institute scholarships, medals etc., from such funds subject to the condition that any donation from a foreign country, foreign foundation or any person in such country or foundation shall be accepted by the University only in accordance with the rules and guidance of the Central Government and Slate Government; (xxxvii) to borrow money with or without security for such purpose, as may be approved by the Government, from the Central Government, the University Grants Commission or other incorporated bodies subject to the provisions of this Act; (xxxviii) to fix fees and to demand and collect such fees in the manner as may be prescribed; (xxxix) to undertake publication of works of merit and research pertaining to Veterinary and Animal Sciences;
+(xl) to institute and provide funds wherever necessary for the maintenance of.-
+(a) a Students' Advisory Bureau;
+(b) an Employment Bureau;
+(c) a University Students Union;
+(d) University Athletic Clubs;
+(e) the National Cadet Corps;
+(f) the National Service Scheme;
+(g) University Intension Boards;
+(h) Students' Cultural and Debating Societies;
+(i) University Nature Club;
+(j) a Publication Bureau;
+(k) Co-operative societies and other similar institutions for promoting the welfare of students and employees of the University; and
+(l) Extension agencies like Krishi Vijnan Kendras. (xLi) to establish companies under Companies Act-, 1956 (Central Act 1 of 1956) for developing and propagating Veterinary and Animal Sciences related to research products and services beneficial to the development of the sector; and (xLii) to do all such other acts and things or make such other provisions as may be deemed necessary or desirable to further the objects of the University.
+CHAPTER III
+ADMISSIONS AND OTHER MATTERS RELATING TO STUDENTS
+
 ## Provision 7
 
 7. Admission to the University.— (1) The University shall, subject to the provisions of this Act and Statutes, be open to all.
@@ -156,6 +256,9 @@ AUTHORITIES OF THE UNIVERSITY
 (vii) Board of Studies;
 (viii) faculty Research Committee;
 (ix) Project Co-ordination Committee; and such other bodies of the University as may be designated by Statutes to be the authorities of the University.
+
+## Provision 21
+
 21. The Management Council. - The Management Council shall consist of the following members, namely;
 1. Ex officio members
 (i) The Chancellor,
@@ -552,13 +655,25 @@ ENROLMENT, DEGREES AND CONVOCATIONS
 (6) No action under the above sub-section (5) shall be taken unless the person concerned is given an opportunity of being heard.
 CHAPTER XII
 MISCELLANEOUS
+
+## Provision 64
+
 64. Vacating of Office.- Any member other than an ex officio member, of any Authority or body of the University may resign his office, by a letter addressed to the Vice-Chancellor. Such resignation shall take effect immediately on its acceptance and communication to the concerned.
+
+## Provision 65
+
 65. Duties of authorities.- (1) It shall be the duty of every authority or body or officer of the University to ensure that the interests of the University arc duly safeguarded.
 (2) If it is found that a damage or loss has been caused to the University by any action on the part of any authority or body or officer of the University not in conformity with the provisions of this Act. Statutes, Ordinances or Regulations, except when done in good faith, or any failure so as to act in conformity thereof, by wilful neglect or default on its or his part, such damage or loss shall be liable to be recovered from the authority or body or the concerned members thereof jointly or severally, or from the officer concerned, as the ease may be in accordance with the procedure prescribed by the Statutes.
 66. Chancellor to decide disputes. If any question arises regarding the interpretation of any provision of this Act or of any Statutes, Ordinances or Regulations as to whether a person who has been duly elected or appointed or nominated or co-opted is entitled to be a member of any authority or body of the University, the matter may be referred, on petition by any person or body directly affected, or suo motu by the Vice-Chancellor to the Chancellor, who shall after taking such advice as deemed necessary, decide the question in consultation with the Government and such decision shall be final:
 Provided that such reference shall be made by the Vice-Chancellor to the Chancellor upon a requisition signed by not less than twenty-five members of the Board of Management.
+
+## Provision 67
+
 67. Protection of acts done in good faith.- All acts done or orders passed in good faith by the University or any of its officers, authorities or bodies shall, subject to the other provisions of this Act, be final and accordingly no suit or other legal proceedings shall be instituted against or maintained or damages claimed from the University or its officers, authorities or bodies for anything done or orders passed, or purporting to have been done or passed in good faith and in pursuance of the provisions of this Act and the Statutes, Ordinances and Regulations.
 68. Delegation of power. Subject to the provisions of this Act and the Statutes, any officer or authority of the University may. by order, delegate any of its powers. except the power to make Statutes, Ordinances and Regulations to any other officer or authority of the University subject to the condition that the ultimate responsibility for the exercise of the powers so delegated shall continue to vest in the officer or authority delegating them.
+
+## Provision 69
+
 69. Proceedings of the University not to be invalidated.- No act or proceeding of the Management Council or the Board of Management, Academic Council or any other authority or any body or committee of the University including a committee appointed by the Chancellor for the appointment of a Vice-Chancellor, shall be deemed to be invalid at any time merely on the ground that
 (i) any of the members of any such authority, body or committee are not duly elected, appointed, nominated or co-opted or for any other reason are not available to take office at the time of the constitution or to attend any meeting thereof or any person is a member in more than one capacity or there is any other defect in the constitution thereof or there are one or more vacancies in the offices of members thereof; or
 (ii) there is any irregularity in the procedure of any such authority, body or committee not affecting the merits of the matter under consideration.

@@ -657,10 +657,6 @@ Provided that no notification shall be issued by Government under this section w
 
 75. Chairman, Vice-Chairman, members, officers and servants of the Marketing Board to be public servants.— The Chairman, Vice-Chairman, members, Secretary, other officers and servants of the Marketing Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 76
 
 76. Delegation of powers.— (1) The Government may delegate to any of its officer not below the rank of State Marketing Officer any of the powers conferred on it by or under this Act other than the power to make rules under section 81.

@@ -63,14 +63,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF TRIBUNAL AND APPELLATE TRIBUNAL
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 2]]
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 3]]
-
 ## Provision 3
 
 3. Establishment of Tribunal.—(1) The Central Government shall, by notification, establish one or more Tribunals, to be known as the Debts Recovery Tribunal, to exercise the jurisdiction, powers and authority conferred on such Tribunal by or under this Act.
@@ -97,6 +89,10 @@ Provided that no person shall hold office as the Presiding Officer of a Tribunal
 
 6A. Qualifications, terms and conditions of service of Presiding Officer.—Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the Presiding Officer of the Tribunal appointed after the commencement of the Tribunal Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Presiding Officer appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 7
 
@@ -155,6 +151,10 @@ Provided that the Central Government, during the pendency of the inquiry against
 
 15A. Qualifications, terms and conditions of service of Chairperson.—Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the terms and conditions of service of the Chairperson of the Appellate Tribunal appointed after the commencement of the Tribunal Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairperson appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 16
 
@@ -263,12 +263,6 @@ Provided that in a case where the Tribunal to which the certificate of recovery 
 (24) The application made to the Tribunal under sub-section (1) or sub-section (2) shall be dealt with by it as expeditiously as possible and every effort shall be made by it to complete the proceedings in two hearings, and to dispose of the application finally within one hundred and eighty days from the date of receipt of the application.
 (25) The Tribunal may made such orders and give such directions as may be necessary or expedient to give effect to its orders or to prevent abuse of its process or to secure the ends of justice.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 65A]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 326]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 19A
 
 19A. Filing of recovery applications, documents and written statements in electronic form.—(1) Notwithstanding anything to the contrary contained in this Act, and without prejudice to the provisions contained in section 6 of the Information Technology Act, 2000 (21 of 2000), the Central Government may by rules provide that from such date and before such Tribunal and Appellate Tribunal, as may be notified,—
@@ -281,11 +275,6 @@ Explanation.—For the purpose of this section,—
 (a) ‘digital signature’ means the digital signature as defined under clause (p) of section 2 of the Information Technology Act, 2000 (21 of 2000);
 (b) ‘electronic form’ with reference to an information or a document means the electronic form as defined under clause (r) of section 2 of the Information Technology Act, 2000 (21 of 2000). *19A. —The application made to Tribunal for exercising the powers of the Adjudicating Authority under the Insolvency and Bankruptcy Code, 2016 shall be dealt with in the manner as provided under that Code.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 6]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 20
 
 20. Appeal to the Appellate Tribunal.—(1) Save as provided in sub-section (2), any person aggrieved by an order made, or deemed to have been made, by a Tribunal under this Act, may prefer an appeal to an Appellate Tribunal having jurisdiction in the matter.
@@ -295,10 +284,6 @@ Provided that the Appellate Tribunal may entertain an appeal after the expiry of
 (4) On receipt of an appeal under sub-section (1), or under sub-section (1) of section 181 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016) the Appellate Tribunal may, after giving the parties to the appeal, an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or setting aside the order appealed against.
 (5) The Appellate Tribunal shall send a copy of every order made by it to the parties to the appeal and to the concerned Tribunal.
 (6) The appeal filed before the Appellate Tribunal under sub-section (1) shall be dealt with by it as expeditiously as possible and endeavour shall be made by it to dispose of the appeal finally within six months from the date of receipt of the appeal.
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48#Provision 181]]
 
 ## Provision 21
 

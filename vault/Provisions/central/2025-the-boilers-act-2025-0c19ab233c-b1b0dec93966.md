@@ -104,10 +104,6 @@ INSPECTION, CERTIFICATION AND REGISTRATION
 (4) The competent authority may, if satisfied that the person applying for welders certificate under sub-section (2) has complied with the conditions for the grant of the welders certificate, grant such certificate, subject to such other conditions and on payment of such fee, as may be specified by regulations:
 Provided that the competent authority shall not refuse such certificate to any person unless the person is given an opportunity of being heard.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 2]]
-
 ## Provision 7
 
 7. Conditions precedent for manufacture of boiler and boiler components.—No person shall manufacture or cause to be manufactured any boiler or boiler components, or both, unless—
@@ -448,8 +444,4 @@ Provided that no order shall be made under this section after the expiry of thre
 (i) any inspection, investigation or inquiry ordered to be done under the provisions of the Act so repealed shall continue to be proceeded with as if such inspection, investigation or inquiry is ordered to be done under the corresponding provisions of this Act.
 (3) The mention of particular matters in this section shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897, with regard to the effect of repeals.
 (4) Notwithstanding the repeal of the aforesaid Act, the Board constituted under the Act so repealed shall continue to function till a new Board is constituted under this Act. The above Bill has been passed by the Houses of ParliamDeRn.t.RAJIV MANI, Secretary to the Govt. of India. Dated the Chairman. I assent to this Bill. LOADED BY THE MANAGER, GOVERNMENT OF INDIA PRESS, MINTO ROAD, NEW DELHI– AND PUBLISHED BY THE CONTROLLER OF PUBLICATIONS, DELHI–. S )—Da-te-d the. President.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

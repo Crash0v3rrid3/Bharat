@@ -45,7 +45,3 @@ FORM FOR REPORTING ELECTRICAL ACCIDENTS Date and time of accident (cid:9) Place 
 14. Steps taken to preserve the evidence in connection with the accident, to the extent possible. Name and designation(s) of• the person(s) assisting, supervising the person(s) died or injured. What safety equipments were given to or used by the person(s) who met with this accident (e.g. rubber gloves, rubber mats, safety belts and ladders etc.)? Whether isolating switches and other sectionalizing devices were employed to deaden the sections for working on the same ? Whether working section was earthed at the site of work? Whether the work on the live lines was undertaken by authorized person
 (s)? if so, the name and the designation of such person (s) may be given. Whether artificial resuscitation treatment was given to the person (s), who met with the electric accident. If yes, how long was it continued before its abandonment? Names and designation's of persons present at, and witnessed, the accident. Any other:information/remarks. Place (cid:9) Signature (cid:9) Time (cid:9) Name (cid:9) Date (cid:9) Designation (cid:9) Name of the person submitting the report
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 161]]
-

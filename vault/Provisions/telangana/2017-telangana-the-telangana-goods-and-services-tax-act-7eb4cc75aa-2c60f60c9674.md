@@ -214,19 +214,6 @@ Explanation.- For the purposes of this Act, each of the territories specified in
 (120) words and expressions used and not defined in this Act but defined in the Integrated Goods and Services Tax Act, the Central Goods and Services Tax Act, the Union Territory Goods and Services Tax Act and the Goods and Services Tax (Compensation to States) Act shall have the same meanings as assigned to them in those Acts.
 CHAPTER - II. ADMINISTRATION.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92A]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 3]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 9]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Officers under this Act.—The Government shall, by notification, appoint the following classes of officers for the purposes of this Act, namely:-
@@ -337,10 +324,6 @@ Explanation 2.– For the purposes of determining the tax payable by a person un
 (4) Any notification or order issued by the Central Government, on the recommendations of the Council, under sub-section (1) or under sub-section (2) of section 11 of the Central Goods and Services Tax Act, 2017, shall be deemed to be a notification or order issued under this Act.
 Explanation:- For the purposes of this section, where an exemption in respect of any goods or services or both from the whole or part of the tax leviable thereon has been granted absolutely, the registered person supplying such goods or services or both shall not collect the tax, in excess of the effective rate, on such supply of goods or services or both.
 CHAPTER - IV. TIME AND VALUE OF SUPPLY.
-
-**Citation candidates**
-
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 11]]
 
 ## Provision 12
 
@@ -618,10 +601,6 @@ Explanation.— For the purposes of this section, the expression “Aadhaar numb
 (10) The registration or the Unique Identity Number shall be granted or rejected after due verification in such manner and within such period as may be prescribed.
 (11) A certificate of registration shall be issued in such form and with effect from such date, as may be prescribed.
 (12) A registration or a Unique Identity Number shall be deemed to have been granted after the expiry of the period prescribed under sub-section (10), if no deficiency has been communicated to the applicant within that period.
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
 
 ## Provision 26
 
@@ -1112,11 +1091,6 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 (v) the income-tax audit report, if any, under section 44AB of the Income-tax Act, 1961; and
 (vi) any other relevant record, for the scrutiny by the officer or audit party or the chartered accountant or cost accountant within a period not exceeding fifteen working days from the day when such demand is made, or such further period as may be allowed by the said officer or the audit party or the chartered accountant or cost accountant.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
-
 ## Provision 72
 
 72. Officers to assist proper officers.—(1) All officers of Police, Railways, Customs, and those engaged in the collection of land revenue, including village officers, and officers of central tax and officers of the Union territory tax shall assist the proper officers in the implementation of this Act.
@@ -1501,10 +1475,6 @@ Provided that the Revisional Authority may pass an order under sub-section (1) o
 (b) in the case of an order against any other person, the person concerned voluntarily resides or carries on business or personally works for gain.
 (4) All proceedings before the Appellate Tribunal shall be deemed to be judicial proceedings within the meaning of sections 193 and 228, and for the purposes of section 196 of the Indian Penal Code, and the Appellate Tribunal shall be deemed to be civil court for the purposes of section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973.
 
-**Citation candidates**
-
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 110]]
-
 ## Provision 112
 
 112. Appeals to Appellate Tribunal.—(1) Any person aggrieved by an order passed against him under section 107 or section 108 of this Act or the Central Goods and Services Tax Act may appeal to the Appellate Tribunal against such order within three months from the date on which the order sought to be appealed against is communicated to the person preferring the appeal.
@@ -1836,10 +1806,6 @@ Provided further that the said registered person shall furnish a statement, in s
 (7) The amount of credit under sub-sections (3), (4) and
 (6) shall be calculated in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 141
 
 141. Transitional provisions relating to job work.—(1) Where any inputs received at a place of business had been despatched as such or despatched after being partially processed to a job worker for further processing, testing, repair, reconditioning or any other purpose in accordance with the provisions of existing law prior to the appointed day and such inputs are returned to the said place on or after the appointed day, no tax shall be payable if such inputs, after completion of the job work or otherwise, are returned to the said place within six months from the appointed day:
@@ -1977,15 +1943,6 @@ Explanation:- For the purpose of job work, input includes intermediate goods ari
 (2) Where the Commissioner, or an officer authorised by him in this behalf, considers that the information furnished in the information return is defective, he may intimate the defect to the person who has furnished such information return and give him an opportunity of rectifying the defect within a period of thirty days from the date of such intimation or within such further period which, on an application made in this behalf, the said authority may allow and if the defect is not rectified within the said period of thirty days or the further period so allowed, then, notwithstanding anything contained in any other provisions of this Act, such information return shall be treated as not furnished and the provisions of this Act shall apply.
 (3) Where a person who is required to furnish information return has not furnished the same within the time specified in sub-section (1) or sub-section (2), the said authority may serve upon him a notice requiring furnishing of such information return within a period not exceeding ninety days from the date of service of the notice and such person shall furnish the information return.
 151. The Commissioner or an officer authorised by him may, by an order, direct any person to furnish information relating to any matter dealt with in connection with this Act, within such time, in such form, and in such manner, as may be specified therein.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
 
 ## Provision 152
 

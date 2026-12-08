@@ -53,11 +53,6 @@ Provided that a central bank applicant need not be a member of Bank for Internat
 (h) any other criteria specified by the Board from time to time:
 Provided that clause (a), (d) and (e) shall not apply to an applicant incorporated or established in an International Financial Services Centre. Categories of foreign portfolio investor.
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-- [[Statutes/central/2017-the-foreign-exchange-management-transfer-or-issue-of-security-by-a-per-b37583a03f-803a39f776bc]]
-
 ## Provision 5
 
 5. An applicant seeking registration as a foreign portfolio investor may apply in one of the categories mentioned hereunder or any other category as may be specified by the Board from time to time –
@@ -183,10 +178,6 @@ Explanation II – ‘fully diluted basis’ means the total number of shares th
 (9) In cases where the Government of India enters into agreements or treaties with other sovereign Governments and where such agreements or treaties specifically recognize certain entities to be distinct and separate, the Board may, during the validity of such agreements or treaties, recognize them as such, subject to conditions as may be specified by it.
 (10) A foreign portfolio investor may lend or borrow securities in accordance with the framework specified by the Board in this regard.
 (11) The investment by the foreign portfolio investor shall also be subject to such other conditions and restrictions as may be specified by the Government of India from time to time. Conditions for issuance of offshore derivative instruments.
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 21
 
@@ -350,10 +341,6 @@ CODE OF CONDUCT See regulation 23
 1. A foreign portfolio investor and its key personnel shall observe high standards of integrity, fairness and professionalism in all dealings in the Indian securities market with intermediaries, regulatory and other government authorities.
 2. A foreign portfolio investor shall, at all times, render high standards of service, exercise due diligence and independent professional judgment.
 3. A foreign portfolio investor shall ensure and maintain confidentiality in respect of trades done on its own behalf or on behalf of its clients.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 4
 

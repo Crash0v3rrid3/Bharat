@@ -29,10 +29,6 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 
 83. Amendment of Act 37 of 1956.—On and from the appointed day, in section 15 of the States Reorganisation Act, 1956, in clause (c), for the word ―Bihar‖, the words ―Bihar and Jharkhand‖ shall be substituted.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 84
 
 84. Territorial extent of laws.—The provisions of Part II of this Act shall not be deemed to have effected any change in the territories to which any law in force immediately before the appointed day extends or applies, and territorial references in any such law to the State of Bihar shall, until otherwise provided by a competent Legislature or other competent authority be construed as meaning the territories within the existing State of Bihar before the appointed day.

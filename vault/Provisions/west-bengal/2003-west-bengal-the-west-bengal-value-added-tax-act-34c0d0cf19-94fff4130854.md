@@ -11,6 +11,28 @@ Original: [[Statutes/west-bengal/2003-west-bengal-the-west-bengal-value-added-ta
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 30
+
+30. Issue of provisional certificate and imposition of penalty for committimfraud or breach of terms and conditions for issuing such certificate. -• • CHAPTER V Payment of tax, interest, penalty, furnising of returns, and deduction of amount at source towards payment of tax, etc.
+31. Payment of tax.
+32. Furnishing of return.
+33. hilltrest for non-payment or delayed payment of net tax or amount of tax .compounded.
+34. Interest for non-payment Dr delayed payment of assessed tax.
+35. Exemption from payment of interest.
+36. Interest payable by Commissioner. 37.,Rounding off of tax payable for calculation of interest.
+38. Rounding off of amount of tax or penalty.
+39. Collection of tax only by dealers liable to pay tax:
+40. Deduction at source from payment to a dealer agkititt execution of works contrast. THE KOLKATA GAZETTE, EXTRAORDINARY, DECEMBER 27, 2004
+CHAPTER VI Scrutiny and verification of returns furnished by, and audit of accounts and other documents maintained by, the dealer. Section
+41. Scrutiny of returns.
+42. Verification of returns.
+43. Audit of accounts.
+44. Credit and debit notes. .5tHisit CHAPTER VII Provisional asseasment and assessment upon hearing and determination of interest. *Provisional assessment.
+46. 'Assessment, imposition of penalty for concealment of turnover after giving notice to the registered dealer.
+47. Assessment as per return.
+48. Assessment of tax payable by dealers other than registered dealers.
+49. Limitation for assessment. (cid:9)
+
 ## Provision 50
 
 50. i.—Determination of interest.
@@ -289,11 +311,7 @@ Provided further that a dealer who has been registered under sub-section (2) of 
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 3]]
 - [[Provisions/west-bengal/1987-west-bengal-the-west-bengal-taxation-tribunal-act-f0d58cf687-0d87546b6be2#Provision 3]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 13
 
@@ -329,7 +347,6 @@ Provided that such dealer shall not be entitled to issue tax invoice.
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
 - [[Statutes/west-bengal/1994-west-bengal-the-west-bengal-sales-tax-act-f728c00423-6424095df9d0]]
 
 ## Provision 17
@@ -449,10 +466,6 @@ Provided also that if the dealer referred to in the first proviso fails to make 
 (4) Where a deduction of an amount is made under sub-section ( I ) of section 40 from the payment of any sum to a dealer for execution of a works contract, and such amount is deposited under sub-section (2) of that section, the deduction of such amount shall be deemed to be a payment of tax by such dealer made by him on the date of such deduction, and he shall furnish along with his return required under sub-section (1) of this section, in respect of such amount a copy of the certificate of deduction referred to in sub-section (3) of section 40, duly certified by such dealer, as proof of such payment of tax:
 Provided that where a dealer does not receive a certificate of deduction under sub-section (3) of section 40 on or before the prescribed date of furnishing of return for a return period, he shall furnish the return stating the fact in writing, and he shall undertake to furnish the copy of such certificate of deduction within fifteen days from issue of such certificate to him under sub-section (3) of section 40.
 (5) A dealer liable to furnish return under the West Bengal Sales Tax Act, 1994, immediately before the appointed day, shall, notwithstanding that a period, in respect of which he is so liable to furnish return, commences on any day before such appointed day and ends on any day after such appointed day, furnish return in respect of the rest of the return period starting on or immediately after such appointed day and pay tax in accordance with the provisions of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 33
 
@@ -589,10 +602,6 @@ Provided that the provisions of this section shall not apply to a dealer unless�
 58. Validity of certificates for tax recovery.—(1) When the Commissioner forwards a certificate to a Tax Recovery Officer under sub-section (2) of section 55, it shall not be open to the certificate-debtor to dispute before the Tax Recovery Officer the propriety or correctness of the assessment of tax, imposition of penalty or determination of interest, under this Act and no objection to such certificate on any such ground shall be entertained by the Tax Recovery Officer.
 (2) It is hereby declared that where any amount of tax, penalty or interest is recoverable in accordance with the provisions of clause (a) of sub-section (1) of section 55, the provisions of section 9 and section 10 of the Bengal Public Demands Recovery Act, 1913, shall not apply to any proceedings for the recovery of such amount of tax,. penalty or interest.
 
-**Citation candidates**
-
-- [[Statutes/arunachal-pradesh/1913-arunachal-pradesh-the-bengal-public-demands-recovery-act-9e7a4f3e06-9898599c8fff]]
-
 ## Provision 59
 
 59. Transmission of certificates for tax recovery to Collector in certain cases.—Notwithstanding anything contained in section 55, where any amount of tax, penalty or interest due from a certificate-debtor cannot be recovered by the Tax Recovery Officer by any one of the modes referred to in that section and where the Tax Recovery Officer has information that such certificate-debtor owns any property outside West Bengal, the amount of such tax, penalty or interest remaining unpaid shall be deemed to be an arrear of land revenue as if it were payable to the Collector, and the Tax Recovery Officer shall apply to the Collector of the district in West Bengal in which such certificate-debtor carries on his business, has his principal place of business or his goods have been seized, as the case may be, for the recovery of the said amount in accordance with the provisions of the Revenue Recovery Act, 1890. The West Bengal Value Added Tax Act, 2003. (Chapter VIII.—Recovery of tax, penalty and interest and refund.—Section 60.) Special mode of 60. (1) Notwithstanding the forwarding of a certificate under section 55 for penalty and recovery of any amount of tax, penalty or interest, the Commissioner may, at any time interest by or from time to time, by notice in the prescribed form, require any person from whom money is due or may become due to a dealer or any person who holds or may subsequently hold money for, or on account of, such dealer, to deposit into a Government Treasury or the Reserve Bank of India under the appropriate head of account, either forthwith upon the money becoming due or being held or at or within the time specified in the notice (not being before the money becomes due or is held), so much of the money as is sufficient to pay the amount due Hon) such dealer in respect of the arrears of such tax, penalty or interest or the whole of the money when such money is equal to or less than that amount.
@@ -618,10 +627,6 @@ Explanation.—For the purposes of this section, "dealer" shall include a transp
 (iii) of goods, being the containers or other packing material for packing of the goods manufactured in such unit;
 (b) to the Consulates, the amount of tax realised or realisable from them by a registered dealer in respect of taxable goods purchased by them in West Bengal for their personal or official use; or
 (c) to the specialised agencies of the United Nations Organisation, the amount of tax realised or realisable from them by a registered dealer in respect of purchases of taxable goods by them in West Bengal for their official use.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 62
 
@@ -651,10 +656,6 @@ Provided further that any dealer, who is no longer liable to pay tax under the W
 (a) either before, or after, entering any place referred to in clause (a), or clause (b), of sub-section (1), or while searching such place, break open any door of window of a house, room or warehouse where, or
 (b) while searching any place referred to in clause (a), or clause (b), of sub-section (1), break open any almirah, safe, box or receptacle in which, the Commissioner has reason to believe, any dealer or person, or owner or lessee of warehouse, keeps or is, for the time being, keeping any accounts, registers, documents or records of his business or any stock of goods for the purpose of his business. Sealing of any 69. The Commissioner may, subject to such conditions and restrictions as may etc. be prescribed, seal any house, room, warehouse, almirah, safe, box or receptacle in which, he has reason to believe, a dealer, person, transporter or owner or lessee of warehouse, keeps or is, for the time being, keeping any accounts, registers, documents or records of his business or any stock of goods for the purpose of business. THE KOLKATA GAZETTE, EXTRAORDINARY, DECEMBER 27, 2004(cid:9) 41 The West Bengal Value Added Tax Act, 2003. (Chapter XL—Maintenance of accounts by transporter, carrier or transporting agent and inspection, search and seizure of such accounts.—Sections 70-72.)
 CHAPTER XI Maintenance of accounts by transporter, carrier or transporting agent and inspection, search and seizure of such accounts.
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 35]]
 
 ## Provision 70
 
@@ -775,10 +776,6 @@ Provided further that the Appellate and Revisional Board may, upon application f
 (b) any concealment by a dealer of his turnover of sales or purchases or incorrect statement by such dealer of particulars of his sales or purchases or claim for deduction of any part of gross turnover of sales or purchases or claim for lower rate of tax payable under this Act, is of the opinion that the amount of tax assessed is liable to be enhanced from what has been made in the order of assessment or in the final appellate or revisional order in the matter of the amount of tax so assessed, as the case may be, he may, subject to such rules as may be made, file, at any time before the application for revision is finally heard by the Appellate and Revisional Board, a memorandum bringing to its notice the error or omission referred to in clause (a) to the concealment by the dealer of the turnover of sales or purchases or incorrect statement by him of the particulars referred to in clause (b).
 (3) The Appellate and Revisional Board shall, while proceeding to revise under sub-section (1) any final appellate or revisional order from order of assessment, entertain the memorandum filed under sub-section (2) as an application by the Commissioner for revision and pass such revisional order as it deems fit.
 (4) Where the Commissioner, after revision made by the Appellate and Revisional Board under sub-section (1), discover any concealment by a dealer of his turnover of sales or purchases or incorrect statement by a dealer of particulars of sales or purchases or claim for deduction of any part of gross turnover of sales or purchases (cid:9) (cid:9) III THE KOLKATA GAZETTE, EXTRAORDINARY, DECEMBER 27, 2004 51 (Chapter XILL—Appeal, revision, review, power of taking evidence on oath and reference.—Sections 88-92.) or claim for lower rate of tax, he may, subject to such rules as may be made, make, within four years from the date of order of the Appellate and Revisional Board, an application to the Appellate and Revisional Board, and the Appellate and Revisional Board, may thereupon, after giving the Commissioner and the dealer a reasonable opportunity of being heard, review its order passed under sub-section (1) and pass such order as it deems fit.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 88
 

@@ -231,10 +231,6 @@ CONTROL BY CENTRAL GOVERNMENT
 (2) All tobacco and tobacco products to which any order under sub-section (1) applies, shall be deemed to be goods of which the import or export has been prohibited under section 11 of the Customs Act, 1962 (52 of 1962), and all the provisions of that Act shall have effect accordingly.
 (3) If any person contravenes any order made under sub-section (1), he shall, without prejudice to any confiscation or penalty to which he may be liable under the provisions of the Customs Act, 1962 (52 of 1962), as applied by sub-section (2), be punishable with imprisonment for a term which may extend to one year, or with fine, or with both.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
-
 ## Provision 20A
 
 20A. Power of Central Government to authorise purchase of virginia tobacco.—Without prejudice to the provisions of clause (g) of sub-section (2) of section 8 and notwithstanding anything contained in any other provision of this Act, if the Central Government is satisfied that it is necessary or expedient so to do, it may, by order in writing and subject to such conditions and limitations as may be specified in the order, authorise any body or other agency to purchase virginia tobacco from the growers and dispose of the same in India or abroad.

@@ -190,7 +190,3 @@ Provided also that the amount eligible for remission of tax in the case of indus
 (c) in rule 64, for the words "twenty-fourper centum", the words "thirty-six per centum per annum" shall be substituted;
 (d) in rule 69, in sub-rule (3), for the words "twenty-four per centum", the words "thirty-six per centum" shall be substituted.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-

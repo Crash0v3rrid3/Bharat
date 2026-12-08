@@ -69,6 +69,10 @@ Explanation.—For the purposes of this clause,—
 (b) “foreign exchange” and “Indian currency” shall have the meanings respectively assigned to them in clauses (h) and (k) of section 2 of the Foreign Exchange Regulation Act, 1973 (46 of 1973);
 (2) in relation to a restaurant referred to in clause (2) of section 3, means any expenditure incurred in, or payments made to, a restaurant in connection with the provision of food or drink by the restaurant, whether at the restaurant or outside, or by any other person in the restaurant, but does not include any expenditure referred to in sub-clauses (ii) and (iv) of clause (1).
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/4ceef22bbd9e4478-e46504920722]]
+
 ## Provision 6
 
 6. Tax authorities.— (1) Every Director General of Income-tax, Chief Commissioner of Income-tax, Director of Income-tax, Commissioner of Income-tax, Commissioner of Income-tax (Appeals) Additional Director of Income-tax, Joint Director of Income-tax, Joint Commissioner of Income-tax Deputy Director of Income tax, Deputy Commissioner of Income-tax, Assistant Director Income-tax, Assistant Commissioner of Income-tax, Income-tax Officer, Tax Recovery Officer and Inspector of Income-tax shall have the like powers and perform the like functions under this Act as he has and performs under the Income-tax Act, and for the exercise of his powers and the performance of his functions, his jurisdiction under this Act shall be the same as he has under the Income-tax Act.

@@ -30,6 +30,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (vi) "Vice-chancellor" means the Vice-chancellor of the University concerned, and includes any person who for the time being performs the functions of the Vice- chancellor of the University concerned according to the relevant law.
 (2) All other expressions used but not defined in this Act shall have the meaning respectively assigned to them under the relevant law.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-rajasthan/24fe680251cf19ac-53b7a0b5a83e]]
+
 ## Provision 3
 
 3. Substantive appointment of temporary teachers. – All temporary teachers continuing as such at the commencement of this Act shall be considered by the University concerned for their absorption and substantive appointment on the recommendation of the Screening Committee constituted under section 4, subject to their, fulfilling the condition of eligibility, including minimum qualification, prescribed by the University concerned under the relevant law and subject to the availability of substantive vacancies of teachers in the Department concerned.

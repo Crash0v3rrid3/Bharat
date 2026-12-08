@@ -167,6 +167,9 @@ SCHEDULE - II See section 4 (1) (c) Rate of taxes Sl. Class of vehicles For a pe
 (e) for each trailer exceeding 12,000 kgs. but not exceeding 13,000 kgs. in weight laden 250.00 750.00
 (f) for each trailer exceeding 13,000 kgs. but not exceeding 15,000 kgs. in weight laden 300.00 900.00
 (g) for each trailer exceeding 15,000 kgs. in weight laden 300.00 900.00 plus plus Rs.5 Rs.15 for every for every 250 kgs. 250 kgs. in excess in excess or part or part thereof thereof 3 days 7days 30 days ₹. ₹. ₹.
+
+## Provision 5
+
 5. Motor vehicle plying for hire and used for the transport of passengers and in respect of which permits have been issued under the Motor Vehicles Act *(a) to carry not more than three persons other than the Driver. -- 25 75 +(b) to carry more than three persons but not more than five persons for every person (other than the driver) which the vehicle is permitted to carry. ++{-- 50 150}
 (c) vehicles permitted to ply stage carriage and to carry more than six persons (other than the Driver and conductor) for every person (other than the driver and conductor) which the vehicle is permitted to carry -- 40 120 ++{(d) Vehicles permitted to ply solely as contract carriage (not being stage carriage plying as contract carriage) and to carry more than five persons but not more than fifteen persons (other than the Driver) for every person (other than the Driver) which the vehicle is permitted to carry
 (i) Non A/c vehicles 50 75 200
@@ -185,10 +188,4 @@ SCHEDULE - II See section 4 (1) (c) Rate of taxes Sl. Class of vehicles For a pe
 (f) Additional tax payable in respect of vehicles referred to in item 4 and used for drawing trailers –
 (i) for each trailer not exceeding 1 tonne in weight unladen 10.00 30.00
 (ii) for each trailer exceeding 1 tonne in weight unladen provided that two or more vehicles shall not be chargeable under this item in respect of the same trailer 20.00 60.00 7 days 30 days ₹. ₹.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 51]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 66]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
 

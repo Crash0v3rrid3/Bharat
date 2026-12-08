@@ -11,6 +11,66 @@ Original: [[Statutes/bihar/1982-bihar-the-bihar-sugarcane-regulation-of-supply-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Bihar Sugarcane (Regulation of Supply and Purchase) Act. 1981.
+(2) It extends to the whole of the State of Bihar.
+(3) It shall come into force at once.
+
+## Provision 2
+
+2. Definitions.- In this Act. unless the context otherwise requires,-
+(a) "Board" means the Sugarcane Board established under section 3;
+(b) "cane" means sugarcane intended for use in a factory on unit;
+(c) "Cane Commissioner" means the officer appointed to be the Cane Commissioner under section 12;
+(d) "Cane-grower" means a person who grows cane either by himself or by members of his family or by hired labours;
+(e) "Cane Office" means the Cane Officer appointed under section 13 and includes the Additional Cane Officer:
+(f) "Collector" means the Collector of a district and includes any officer not below the rank of a Deputy Collector appointed by the State Government to discharge all or any of the functions of a Collector under this Act;
+(g) Deleted; (g-1) Deleted;
+(h) "Council" means a Zonal Development Council established under section;
+(i) "Crushing year" means the year commencing on the 1st day of July in any year and ending on the 30th June in the year next following;
+(j) "Factory" means any premises, including the precincts thereof in any part of which sugar is manufactured by the means of vacuum-pan process; or any other sugar or sugarcane based products manufactured by any other technique or process based on sugarcane which includes sugarcane based Ethanol plant, Rectified Sprit plant and Co-generation plant;
+(k) "Manager" means the manager appointed under section 25;
+(l) "Occupier of a factory" means a person carrying on business of manufacturing sugar by vacuum-pan process or any other sugar or sugarcane based products manufactured by any other technique or process based on sugarcane which includes sugarcane based Ethanol plant, Rectified Sprit plant and Co-generation plant; in a factory and having the ultimate control over the affairs of the factory;
+(m) "Prescribed" means prescribed by rules;
+(n) "requisition slip" means a slip issued by or on behalf of the occupier of a factory under which a cane-grower is required to bring cane grow in reserved or assigned area on a date and place specified therein for purchase by or on behalf of the person issuing the slip,
+(o) "reserved area" means any area, wherein sugarcane is grown or is likely to be grown and which is reserved for a factory under section 31; (o-1) “Assigned area” means such area, wherein sugarcane is grown or is likely to be grown and which is not reserved for a factory;
+(p) "rules" means rules made under this Act;
+(q) "State Government" means the Government of the State of Bihar;
+(r) "Sugar" means any form of sugar containing more than ninety per centum of sucrose including sugarcandy or khandsari sugar (sugar produced by open pan process) or bura sugar or crushed sugar or any sugar in crystalline or powdered form or sugar in process in a factory or raw sugar produced therein;
+(s) "Unit" means a manufacturing unit engaged or ordinarily engaged in the manufacture or production of Khandsari sugar, gur, shakkar, gul, jagari or rab from cane juice by juice by power crusher;
+(t) "power crusher" means a crusher working with the aid of diesel, electrical or steam power and engaged or ordinarily engaged in crushing sugarcane and extracting juice therefrom for the manufacture of gur, shakkar, gul, jagari, rab or khandsari sugar.
+CHAPTER II
+ADMINISTRATIVE MACHINERY
+
+## Provision 3
+
+3. Establishment of Sugarcane Board.- (1) With effect from such date as the State Government may, by notification in the Official Gazette, specify in this behalf, there shall be established for the purposes of this Ordinance a Board, to be called the Sugarcane Board, for the State of Bihar.
+(2) The Board shall consist of the following members, namely:-
+(a) Minister incharge and State Minister incharge of Sugarcane who shall be the Chairman and Deputy Chairman respectively;
+(b) Five members to represent the Bihar Legislature, of whom four members shall be elected from amongst themselves by the members of the Bihar Legislative Assembly and one member shall be elected from amongst themselves by the members of the Bihar Legislative Council, on the principle of proportional representation by means of a single transferable rate;
+(c) Seventeen members to be appointed by the State Government in the following proportion to represent-
+(i) Factories 4
+(ii) units 1
+(iii) Cane-grower 5
+(iv) persons possessing technical knowledge in 5 sugarcane or otherwise interested in development of sugarcane and its products.
+(v) Labour 2
+(d) The following shall be ex-officio members:-
+(i) Cane Commissioner, Bihar
+(ii) Joint Cane Commissioner/ Assistant Cane Commissioner, Bihar
+(iii) Director, Sugarcane Research Institute, Pusa, Samastipur
+(iv) Engineer-in-Chief, Road Construction Department, Bihar or his representative who shall not be below the rank of a Superintending Engineer,
+(v) Engineer-in-Chief, Water Resources Department, Bihar or his representative who shall not be below the rank of a Superintending Engineer,
+(vi) Engineer-in-Chief Minor Irrigation Department, Bihar or his representative who shall not be below the rank of a Superintending Engineer,
+(vii) Engineer-in-Chief Energy Department, Bihar or his representative who shall not be below the rank of a Superintending Engineer.”
+(viii) Engineer-in-Chief of R.E.O. and
+(e) the Secretary to the State Government of Sugarcane Development Department or such other officer as may be nominated by the State Government, who shall be ex-officio Secretary of the Board;
+Provided the during the period of operation of any proclamation issued under Article 356 of the Constitution, in relation to the State of Bihar, such persons as may be nominated by the State Government in this behalf shall be the Chairman and members respectively in place of the Minister-in charge of sugarcane and members representing under clause (b) of this sub-section the Bihar Legislative Assembly dissolved under the said proclamation:
+(3) During the period of operation of the proclamation referred to in the first proviso to sub-section (2) the Chairman of the Board shall have the power to nominate any member to preside in his absence over the meeting of the Board.
+(4) The Board shall be constituted initially for a period of three years and shall thereafter be reconstituted for periods of like duration within six months of the expiry of duration. Till the new board is reconstituted, the existing Board will continue to function. The term of office of the Chairman, Deputy Chairman, Secretary and of the members of the Board shall be co-terminus with the period of constitution or reconstitution of the Board, as the case may be:
+Provided that the State Government may, if it thinks expedient at any time, accept the resignation of any member of the Board and fill up the vacancy subject to the provisions of sub-section (2).
+(5) The Board, its executive committee or sub-committee shall discharge its functions and conduct its business in such manner, and shall meet at such times and places and shall observe such rules and procedures in regard to the transaction of business at its meetings as may be prescribed.
+
 ## Provision 4
 
 4. Function of the Board. – (1) The Board shall advice the State Government on the following matters, namely:-
@@ -27,8 +87,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) recover, wholly or partly, cost of the concurrent audit, referred to in clause (a) as public demand.
 (3) In the event of any council failing to comply with any direction of the Board under clause
 (b) of sub-section (2), the Board shall send a report to the State Government specifying therein the details of such failure for such action including sub-pension, wholly or partly, of payments specified in section 9, as may be considered necessary by the State Government.
+
+## Provision 5
+
 5. Sub-committee of the Board.- (1) The Board may constitute a sub-committee consisting of not more than five of its members for carrying out any of its functions under sub-section (1) of section 4 and the sub-committee so constituted may appoint one of its members to be the convener.
 (2) A sub-committee shall have power to co-opt any official or non-official expect qualified to advise it on any matter entrusted to it.
+
+## Provision 6
+
 6. Funds of the Board.- (1) The Board shall administer the following funds:-
 (i) the sum received as grant under section 49;
 (ii) the sum transferred under section 9: and
@@ -56,12 +122,18 @@ Provided that any person so-opted shall not be entitled to vote.
 (5) The council shall perform its functions and conduct the business in such manner and shall meet at such times and places and shall observe such rules and procedure in regard to the transaction of business at its meetings as may be prescribed.
 (6) Joint meetings of all councils of the district may be held to consider such matter and in such manner as may be prescribed.
 (7) The Collector of the district shall preside over such meetings and any one from amongst Secretaries of the councils nominated by the Cane Commissioner shall be the convener of the meeting.
+
+## Provision 8
+
 8. Functions of the Council.- The functions of the Council shall be as follows:-
 (a) to consider the prepare the programme for the development of communications, irrigations, soil analysis and other agricultural facilities relating to sugarcane.
 (b) to devise ways and means for executing development plan in all its essential including improvement and development of communications, cane varieties, supply of good quality seeds, fertilizers and manures, plant protection and prevention and control of diseases and pests;
 (c) to render all possible help in agricultural extension work of cane;
 (d) to assist in arrangements for the training of cultivators in improved methods of sugarcane cultivation; and
 (e) to perform such other functions pertaining and conducive to the general development of the reserved area as may be prescribed.
+
+## Provision 9
+
 9. Funds of the council.- (1) The council may administer-
 (i) any sum placed at its disposal by the State Government in form of grant, under section 48 to 49 or otherwise;
 (ii) any sum contributed by the factories, cane-growers and others:
@@ -70,6 +142,9 @@ Provided that any person so-opted shall not be entitled to vote.
 (2) The council shall utilise its funds to meet the charges in connection with the discharge of its duties and performance of its functions under this Act and may pay to its non-official members including persons co-opted under sub-section (4) of section 7, allowances and sitting fees, for attending its meetings or the joint meetings under sub-section (6) of section 7, at such rates as may be approved by the State Government in consultation with the Board and also contribute to the Sugarcane Board at rates advised by the Board with the approval of the State Government.
 (3) The council shall utilise its funds for administrative expenses within the limits prescribed.
 (4) In the event of the failure of the council to commence implementation of any development work relating to a crushing year within two years of its inclusion in the programme of improvement, the amount concerned shall be transferred to the Board and the Board shall have the power to spend it and the council shall comply with the order of the Board in respect of such amount.
+
+## Provision 10
+
 10. Incorporation, saving of acts and proceedings and audit of accounts of the Board and the councils.- (1) The Board and every council shall be bodies corporate by the names under which they are established each having perpetual succession and a common seal, with power to acquire, hold and dispose of property, both movable and immovable and to contact and shall by their names sue and be sued.
 (2) No act or proceeding of the Board of any council shall be invalidated merely by reason of-
 (a) any vacancy of any defect in its constitution; or
@@ -79,11 +154,20 @@ Provided that any person so-opted shall not be entitled to vote.
 Provided that instead of appointing any auditor under section, the State Government may, by notification in the Gazette, direct that the accounts of the Board or a council be subject to audit under the Bihar and Orissa Local Funds Ac, 1925 (B. & O. Act II of 1925) and the Board or the cil shill be deemed to be a local authority and its fund be deemed to be a local fund for the purposes of the said A.
 (4) The auditor shall submit his report to the Board council, as the case may be and forward a copy of it to the Government which may, after giving the Board or the C an opportunity to offer explanation in respect thereof, issued direction thereon as it may deem fit and the Board or the c shall carry them out.
 (5) The auditor, other than an auditor appointed und Bihar and Orissa Local Fund Act, 1925 (B. & O. Act 1925) Shall be paid from the fund of the Board or the Council as the case may be such remunerations as may be prescribed.
+
+## Provision 11
+
 11. Dissolution of the council.- (1) If, in the opinion State Government, any council is persistently negligent in performance of its duties and functions under this Act O rules, or commits any act which is prejudicial to its interred wilfully disobeys any direction of the Board under clause sub-case (2) of section 4 or is otherwise not functioning perly, the State Government may, by notification in the Gazette, direct any time, after giving the council a reas opportunity of being heard, that the council shall be dis on such date and for such period as may be specified in notification.
 (2) When the council is dissolved under sub-section all members of the council, including the Chairman an Secretary shall from the date of dissolution, be deemed to vacated their offices, but without prejudice to their bility for re-appointment or re-nomination and all power duties of the council, shall during the period of dissolution exercised and performed by such person or persons as the Government may appoint in this behalf.
 (3) Within six months of dissolution, the council shall be reconstituted in accordance with the provisions of section 7.
+
+## Provision 12
+
 12. Appointment of Cane Commissioner.- (1) The State Government may, by notification in the official Gazette, appoint any person to be the Cane Commissioner for the State of Bihar and to exercise the powers and perform the duties conferred and imposed on the Cane Commissioner by or under this Act.
 (2) The State Government may, be notification in the official Gazette, appoint such persons as it thinks fit to be the Additional Cane Commissioner, Joint Can Commissioner, Deputy Cane Commissioner and Assistant Cane Commissioner to assist the Cane Commissioner within such local limits as may be assigned to them and confer and impose upon them all or any of the powers and duties of the Cane Commissioner within their respective jurisdiction.
+
+## Provision 13
+
 13. Appointment of Cane Officer.- (1) The State Government may, by notification in the official Gazette, appoint such persons as it thinks fit to be Cane Officers for the purposes of this Act within such local limits as may be assigned to them.
 (2) The Cane Commissioner, every person appointed under sub-section (2) of section 12 to assist the Cane Commissioner, every District Magistrate and every Sub divisional Magistrate shall be an ex-officio Cane Officer within his jurisdiction.
 (3) The State Government may also, by notification in the official Gazette, appoint such officers as it thinks fit to be Additional Cane Officers for all or any of the purposes of this Act within such local limits as it may assign to them respectively.
@@ -114,8 +198,14 @@ Provided that the prescribed authority may, either suo motu or on an application
 (ii) If a requisition slip issued by an occupier/ manager of a factory is found to be in a false name and based on wrong measurement of sugarcane, the cane officer shall impose a fine as per clause (i) of this sub-section.
 (iii) A person aggrieved by the orders passed under clause (i) & (ii) of this sub-section, shall appeal before the Assistant Cane Commissioner within a week and against the order of the Assistant Cane Commissioner he shall appeal before the Cane Commissioner within one month.
 Provided that the aggrieved person shall be able to appeal only after he has deposited the amount of fine so imposed in the district treasury concerned.
+
+## Provision 14
+
 14. Disqualification for appointment as Cane Commissioner, etc.-No person, who is directly or indirectly interested in a factory or unit or in any process or business carried on therein or any patent or machinery connected therewith shall be appointed to assist the Cane Commissioner or to be Cane Commissioner or Cane Officer and no person shall, after such appointment, hold such office, if he becomes so Interested.
 CHAPTER III LICENCES.
+
+## Provision 15
+
 15. Licence for crushing cane in a factory.- (1) No cane shall be crushed in a factory unless the occupier thereof has obtained a licence, from the State Government in the form prescribed, authorizing, crushing of such quantities of cane, in the relevant crushing year, as may be specified in the licence:
 Provided that the quantity specified in the licence may be enhanced with the availability of the cane during the relevant crushing year.
 (2) On an application being made to the State Government in the prescribed form and manner, the licence shall be granted:
@@ -123,11 +213,17 @@ Provided that the State Government may refuse to grant licence in respect of a f
 (a) it has already cancelled or refused to renew a licence previously granted; or
 (b) no application was made to renew, for the preceding crusing year a licence previously granted.
 (3) Except with the previous permission of the State Government, the quantity of cane crushed in the factory in the relevant crushing year shall not exceed the quantity specified in the licence.
+
+## Provision 16
+
 16. Licence for crushing and manufacture in a unit.- (1) No cane shall be crushed or cane juice shall be purchased for manufacture of rab and khandsari sugar or gur, shakkar, gur or jaigari in a unit, in the relevant crushing year except under and in accordance with the terms and conditions of a licence to be obtained by the owner of the unit from the Cane Commissioner by making an application to him and deposition with the prescribed authority, in the prescribed manner such sum of money, if any, as may be prescribed as security for the due performance of the conditions of the licence:
 Provided that where only cane grown by the owner of the units is crushed in the unit and no other cane nor cane juice is purchased for use in the unit, the owner of the unit shall not be required to obtain a licence.
 (2) If, after giving an opportunity of being heard to the owner of the unit and the occupier of the factory concerned, the Cane Commissioner is satisfied that the unit unduly impairs production of sugar by such occupier, he may refuse to grant a licence.
 (3) The licence granted under this section shall be non-transferable.
 (4) The security deposited under sub-section (1) shall be maintained, forefeited and replenished in the prescribed manner and during any period in which the deposit is depleted or extinguished by forfeiture and is not replenished the licence shall be deemed to have been cancelled..
+
+## Provision 17
+
 17. Conditions of licences granted to occupiers of factories or owners of units.-(1) A licence granted under section 15 shall be subject to such conditions as the State Government may impose in respect of the following matters, namely:-
 (a) the quantity of cane to be crushed during the crushing year:
 (b) the dates of starting and closing the factory for the purpose of crushing cane; and
@@ -142,16 +238,30 @@ Provided that where only cane grown by the owner of the units is crushed in the 
 (g) maintenance of the accounts of cane crushed, cane juice used, rab or khandsari sugar or gur, sakkar gur or jagari produced, kept in storage or dispatched and production of the records thereon of demand for inspection and examination.
 (h) Immediate access to the premises of the unit to be allowed to be Cane Officer; and
 (i) Such other matters as may be prescribed including price and payment thereof, packing disposal, delivery or distribution of cane purchased or khandsari sugar or gur, sakkar, gur or jagari rab produced.
-18. Power to cancel or suspend the licence of a factory of unit.- Where the licensee of licence granted under section 15 or 16 commits any breach of the conditions of the licence or contravenes any of the provisions of this Act, or the rules the State Government or the Cane Commissioner, as the case may be, may (without prejudice to any other action that may be taken against the licensee) cancel or suspend the licence by an order in writing after giving the licensee an opportunity of being heard.
+
+## Provision 19
+
 19. Power to shift a unit.- (1) Where the Cane Commissioner is satisfied that unit pandely in paise the production of sugar by the factory concerned he may, by an order in writing issued in this behalf, require the owner of the unit to shift the unit to such a place outside the reserved area as may be specified in the order.
 Provided that no such order of shifting shall be issued unless the occupier of the factory concerned undertakes to pay the cost of shifting determined by the Cane Commissioner on the basis of in agreement between the parties or if there he no such agreement, on a fair and reasonable basis after affording the parties an opportunity to make representation in writing the parties an involved and the basis of calculation thereof:
 Provided further that where only sugarcane grown by the owner of the unit is crushed in the unit and no other cane nor cane juice is purchased for use in the unit the owner of the unit shall not be required to shift it.
 (2) Upon the Cane Commissioner issuing the order under sub-section (1) the owner of the unit shall suspend the operation of the unit forthwith and shall produce the licence before the Cane Commissioner for entry of the changed site.
+
+## Provision 20
+
 20. Appeal against Cane Commissioner’s order.- Any person aggrieved by any order of the Cane Commissioner under section 16, 18 or 19 may appeal to the prescribed authority within fifteen days of the receipt of such order.
+
+## Provision 21
+
 21. Countinuance of the subsisting licences.- (1) Not with-standing anything contained in this Chapter, a licence, held by the occupier of a factory or the owner of a unit under the Bihar Sugarcane (Regulation of Supply and Purchase) Ordinance, 1973 (Bihar Ordinance no. 47 of 1973) at the commencement of this Ordinance shall continue to be valid for the remainder of the crushing year as if it were a licence granted under this Ordinance.
 (2) The subsisting licence, referred to in sub-section (1) Shall be replaced by a fresh licence under this Act on an application being made for it within the period prescribed for grant of licence under section 15 to 16, as the case may be, and on payment of the prescribed fee.
+
+## Provision 22
+
 22. Licence fee.- (1) Such fees shall be paid for licences granted under this Chapter as may be prescribed.
 (2) Different scales of fees may be prescribed for different classes of factories of units.
+
+## Provision 23
+
 23. Exemption from the provision of the chapter.-Where regard being had to the special facts and circumstances of any class of persons, the State Government is satisfied that application of any or all provisions of this Chapter to such class of persons shall be inequitable or involve any hardship, it may be notification in the official Gazette, exempt such class of persons from the operation of such provisions.
 
 ## Provision 24
@@ -161,17 +271,29 @@ Provided further that where only sugarcane grown by the owner of the unit is cru
 (3) Where security is forfeited in whole or in part under sub-section (2) of section 55 and the licensee fails to replenish it within fifteen days of such forfeiture, the licence shall be deemed to have been cancelled.
 CHAPTER IV
 PURCHASE AND SUPPLY OF CANE
+
+## Provision 25
+
 25. Appointment of manager.- (1) Within thirty days of the commencement of this Act and thereafter the same period before the commencement of every crushing year the occupier of a factory shall send to the Collector a notice of appointment of any person as manager for the purposes of this Act or the rules:
 Provided that until the first notice of appointed or deemed to be appointed as manager under the Bihar Sugarcane (Regulation of Supply and Purchase) Ordinance, 1973 (Bihar Ordinance 47 of 1973) shall be deemed to be a manager under this Act..
 (2) No person shall be deemed to have been appointed as manager unit a sum of ten thousand rupees is deposited by him or on his behalf as security, with the Collector concerned in the prescribed manner.
 (3) Whenever a new manager is appointed, the occupier of the factory shall send to the Collector a written notice of the change within fifteen days of the date on which the new manager assumes charge of his work.
 (4) During any period for which provisions of sub-section (1) and (2) are not complied with or the person appointed as manager does not manage the factory, or his security money is not manage the factory, or his security money is not replenished to the extend of its forfeiture under sub-section 92) of section 55, the occupier of the factory himself shall be deemed to be the manager of the factory for the purposes of this Act and the rules.
+
+## Provision 26
+
 26. Prohibition of appointment of purchasing agents.- (1) An occupier of a factory or manager may carry out operations relating to weighment or purchase of cane or payment of price of cane with the aid of paid employees. The paid employee of the factory responsible for the weighment of cane shall posses a valid Identity Card.
 (2) Subject to the provisions of sub-section (1), the occupier of the factory or manager shall not appoint any person as purchasing agent for the purposes specified in that sub-section nor shall he utilize services of any person as purchasing agent directly or indirectly for any such purpose.
 (3) Failing to comply with the provisions of above Sub-Section (1) & (2) the occupier of the factory or Officers and Staffs of the management of a factory may be fined up to rupees twenty five thousand or legal action under Section-52 of this Act and under the provisions of Indian Penal Code shall be constituted.
+
+## Provision 27
+
 27. Estimate of quantity of cane required by factory.- (1) The occupier of every factory shall submit to the Cane Commissioner, on or before the prescribed date, in every crushing year, an estimate, in the prescribed manner, of the quantity of cane which may be required in the factory during such crushing year.
 (2) The Cane Commissioner shall examine every estimate submitted under sub-section (1) and where the occupier of a factory has failed to submit an estimate under sub-section (1), he shall draw up an estimate by himself in the prescribed manner and shall publish the same in such manner as may be prescribed with such modifications, if any, as he may think fit, after consultation with the council concerned.
 (3) The prescribed authority may, either suo motu or on an application made to it by the occupier of the factory, within dirty days of the publication of the estimate under sub-section (2) revise the estimate, published under that sub-section and that authority shall cause the estimate so revised which will be final to be published in the prescribed manner.
+
+## Provision 28
+
 28. Conditions preoedent to commencement of purchase of cane.-(1) The occupier of a factory or any person action or his behalf shall not commence the purchase of cane unless adequate arrangements, as may be prescribed, have been made and a certificate has not been obtain from the Cane Officer in respect of the following matters, namely:-
 (a) weighment of cane to be purchased;
 (b) payment of the price of cane purchased;
@@ -180,6 +302,9 @@ Provided that until the first notice of appointed or deemed to be appointed as m
 (e) distribution of requisition slips.
 (f) before the commencement of purchase of cane at centres the occupier/ manager of the factory shall display on the centres the name and designation of the staff working there the rate at which cane will be purchased, weigh-bridge verification report etc. as asked for from time to time. failing in compliance of the provisions of the above section, the factory may be fined up to rupees twenty five thousand or legal action under Section-52 of this Act and under the provisions of Indian Penal Code shall be constituted.
 (2) Where survey has not been made under section 34, the occupier of the factory shall, before the commencement of purchase of cane, have the survey of the standing cane crop made as the prescribed manner.
+
+## Provision 29
+
 29. Establishment of purchasing centers.- (1) The occupier of a factory shall submit a proposal for establishing sugarcane road/ rail sugarcane purchase centres, at least fortyfive days before the start of the crushing operation in a particular crushing year, before the Cane Commissioner and will give a copy of that proposal to the concerned Cane Officer, Joint/ Assistant Cane Commissioner and the Collector of the District from which the cane is proposed to be purchased.
 (2) The Cane Officer shall examine the proposal and submit his recommendations before the Cane Commissioner within fifteen days of the receipt of the said proposal with a copy to the concerned Joint/ Assistant Cane Commissioner and the Collector of the District.
 (3) The Cane Officer shall take in to consideration the following factors in his recommendations –
@@ -191,13 +316,22 @@ Provided that until the first notice of appointed or deemed to be appointed as m
 (5) The Cane Commissioner shall, after considering the recommendations of the Cane Officers and reports of Assistant/ Joint Cane Commissioner concerned and hearing the parties concerned, pass final orders, for establishment of road/ rail purchase centres of a particular factory.
 (6) Subject to other provisions of this act any order of direction of the Cane Commissioner in respect of purchase of cane or its movement from any area including its dispatch by rail may be revised by the government which shall have the power to initiate proceedings in revision either suo moto or on an application made to it by any aggrieved person within fifteen days of the receipt by him of such order or direction.
 (7) Only after the orders of the Cane Commissioner or revised orders or directions of the government the operation of any purchase centre shall start.”
+
+## Provision 30
+
 30. Prohibition of weighment of cane at night.-The State Government or any officer authorized by it in this behalf may, by general or special order, prohibit in any area weighment of cane by the occupier of a factory or any person acting on his behalf between sunset and sunrise.
+
+## Provision 31
+
 31. Declarations of reserved area.- The Cane Commissioner may, having regard to the crushing capacity of the factory, the availability of sugarcane in such area and the need for production sugar and after consulting the council concerned and the occupier of the factory or the occupiers of other affected factories and after considering any objection that may be raised, issue an order, by notification in the official Gazette, declaring any area to be the reserved area for the purpose of supply of cane to the factory during a particular crushing year or year and may likewise cancel any such order or alter the extent of the area so reserved:
 Provided that, in the case of a factory situated outside the state of Bihar, such declaration may be made only on receipt, by the Cane Commissioner of an application in the prescribed form from the occupier of such factory requesting that an area in Bihar may be reserved for the supply of cane to such factory and on condition that such occupier establishes a branch officer in the state of Bihar and deposits a security of ten thousand rupees with a Collector in the State of Bihar and gives an undertaking in the prescribed form to purchase cane grown in the reserved area solely through a co-operative society of such area.
 (2) Any person aggrieved by an order of the Cane Commissioner under sub-section (1) may, within thirty days of the receipt of such order or within the same period from its publication in the official Gazette, appeal to the prescribed authority.
 (3) But when Cane Commissioner & Secretary is one and the same person, the aggrieved party shall be able to appeal before the Member, Board of Revenue.
 32. Purchase of cane grown in reserved area:- (4)(a) The State Government, in public can frame policies and issue guide lines from time to time on the reservation of areas to sugar factories.
 (b) The State Government may alter the period and reserved area in public interest.
+
+## Provision 32
+
 32. Purchase of cane grown in a reserved area.-(1) The Cane Commissioner may, by order notified in the official Gazette, fix with respect to any specified sugarcane-grower or sugarcane-growers concerned as the case may be which each sugarcane-grower by himself or if he is a member of a co-operative society of the reserved area, through such society, shall supply to the factory concerned.
 (2) Every sugarcane-grower, co-operative society or occupier of the factory concerned shall be bound to supply or purchase, as case may be, the quantity or proportion of sugarcane fixed under sub-section (1) by entering into agreement in the manner specified in sub-section (3) and (4) and any willful failure on the part of any such person to do so shall constitute a breach of the provisions of this Act:
 Provided that where the default committed by any co-operative society is due to any failure on the part of any of its members, such co-operative society shall not be bound to make supplies of cane to the factory to the extent of such default.
@@ -218,13 +352,13 @@ Provided that a cane-grower or a co-operative society may deliver cane through a
 (8) During the crushing year, the State Government may, by order, direct that sugarcane grown outside the reserved area shall not be purchased by the occupier of a factory or any person on his behalf until the occupier of the factory enters into an agreement to purchase all the sugarcane in the reserved area offered to him within the time to be specified in the order:
 Provided that such prohibition shall not apply in respect of cane grown outside the reserved area for the supply of which the Cane Commissioner shall issue orders.
 (9) Subject to the provisions of sub-section (1), the State Government may prohibit or restrict or otherwise regulate the movement of sugarcane from any reserved area except under and in accordance with a permit issued by it in this behalf. 32-A. Payment of compensation:- If cane remains indisposed in reserved area, the order for payment of compensation to the cane growers concerned shall be made after the enquiry by the Cane Commissioner after giving an opportunity of being heard to both the parties concerned.
+
+## Provision 33
+
 33. Purchase of cane grown outside reserved area.- Purchase of cane grown outside reserved area- Cane grown in any area other than reserved area and intended to be supplied to the occupier of a factory shall not be purchased by any person except the occupier of the factory or a person employed by him for the purpose of making such purchase.”
 
-## Provision 18
+## Provision 34
 
-18. Inclusion of a new Section 33 A in the Bihar Act 37 of 1982 – 33- A. Regulation of supply and purchase of cane grown in and outside the reserve area:- The State Government, in order to maintain the supply of sugarcane, regulate the following by order in the official gazette-
-(i) Distribution, sale or purchase of cane grown in the reserved area,
-(ii) Distribution, sale or purchase of cane grown outside the reserved area.
 34. Survey of sugarcane area.- (1) The State Government when it considers it expedient may, by notification in the official Gazette, order a survey to be made of sugarcane grown in any area and of any area fit for cultivation of sugarcane and recover the cost of such survey from the factory or factories to which the cane of such area is supplied.
 (2) Every such survey shall be made by an officer appointed by the State Government in this behalf.
 (3) After issue of the notification under sub-section (1), it shall be lawful for an officer appointed under sub-section (2) and for persons required by him to assist, him in the discharge of him duties.-
@@ -238,6 +372,9 @@ Provided that such prohibition shall not apply in respect of cane grown outside 
 (7) Every person owing or occupying land in any area in respect of which a survey is being made under sub-section (1) shall render to the officer making such survey such assistance; and officer him such facilities as may be prescribed.
 (8) Any amount due from the factory or factories under sub-section (1) shall be recoverable as a public demand as an arrear of land revenue.
 (9) The records of any survey under this section shall not be admissible as evidence in any proceedings in a civil or revenue court.
+
+## Provision 35
+
 35. Maintenance of register.- (1) The occupier of a factory shall maintain in the prescribed form a register of all can-growers and suppliers of cane in each of the following areas, namely:-
 (a) the area reserved for the factory under section 31; and
 (b) any other area from which the factory may purchases cane.
@@ -246,22 +383,37 @@ Provided that such prohibition shall not apply in respect of cane grown outside 
 (a) the correction of entries and the addition of new entries in such registers;
 (b) the payment of costs in connection with such entries or addition and the manner in which such costs shall be realized; and
 (c) the supply, on payment of the prescribed fee, of copies of entries in the registers.
+
+## Provision 36
+
 36. Power to declare varieties of sugarcane to be unsuitable for use in factories.-The State Government may, after consulting the Board by notification in the official Gazette, declare that:-
 (a) sugarcane of any variety grown in any area specified in such notification is unsuitable for use in all or any factory situated in the said area; and
 (b) sugarcane-seed of any variety is unsuitable for distribution to cultivators in any area specified in such notification.
+
+## Provision 37
+
 37. Prohibition of distribution of unsuitable seed.-(1) The occupier of a factory or any other person acting on his behalf shall not distribute sugarcane-seed of any variety to any person to be used by cane-growes in any area if sugarcane-seed of that variety has been declared under section 36, to be unsuitable for distribution of cultivators in that area.
 (2) The occupier of a factory or any other person acting on his behalf shall not grow sugarcane of any variety if such variety of sugarcane has been declared under section 36 to be unsuitable for use in such factory.
 
 ## Provision 38
 
 38. Occupier of factory to maintain seed-nursery. – The occupier of a factory shall maintain a prescribed nursery of sugarcane-seed in the prescribed manner over such area of land as the Cane Commissioner may, after consulting the Board and giving the occupier of the factory a reasonable opportunity of being heard and after taking into account the crushing capacity and requirement of cane of the factory, determine.
+
+## Provision 39
+
 39. Recording of correct weight of cane.- (1) The occupier of every factory, the owner of every unit and every person in charge of weighmen’s shall maintain, subject to such limits of error as is prescribed by the State Government under the law relating to weights and measures, for the time being in force, a record of the correct weight of cane purchased at the place of weighment.
 (2) No cane shall be purchased without being weighed.
+
+## Provision 40
+
 40. Provisions for approach roads, etc., at the purchasing centers.- The occupier of a factory purchasing cane at any purchasing centre shall make such provisions for the following and keep them in such repairs as may be prescribed, namely:-
 (a) approach road and parking space for animal-drive carts;
 (b) sheds for animals and cart-drivers;
 (c) drinking water for persons using the purchasing centre; and
 (d) drinking water and water-trough for animals.
+
+## Provision 41
+
 41. Payment of compensation for the detention of an animal-driven cart.-(1) The occupier of a factory or any other person purchasing cane at any purchasing centre shall not detain an animal driven cart at such centre for a period exceeding six hours.
 (2) Where an animal-driven cart is detained at such purchasing centre for a period exceeding six hours, the occupier of the factory or such other person, as the case may be, shall be liable to pay compensation in the prescribed manner to the supplier of cane for such detention at the rate specified by the State Government time to time.
 (3) The persons referred to in sub-section (1) shall make such arrangements for noting the time of the entry and exit of animals driven carts in the parking ground as may be prescribed and in the event of a strike or break down of machinery or any reason beyond their control such persons shall be exempted from the liability to pay compensation to such extent as may be prescribed.
@@ -272,6 +424,9 @@ Provided that the minimum price so determined shall not exceed the minimum price
 (2) The State Government may before the beginning of the crushing season, taking in to consideration the interest of the cane growers and the likely realisation from the sugarcane products determine by notification in the official gazette, the price of cane payable by the occupiers of the factories to the cane growers for cane supplied to them in the crushing year concerned.
 Provided that this price of cane so determined shall not be less than that of the minimum statutory price determined by the Government of India under the Sugarcane (Control) Order, 1966.
 Provided further that the State Government shall not determine the payable cane price, less than that highest minimum statutory price of any of the factories within the State of Bihar under the Sugarcane (Control) Order 1966.
+
+## Provision 43
+
 43. Payment of price of cane.- (1) The occupier of a factory shall make such agreements for the payment of price of cane as may prescribed.
 (2) (i) As soon as cane is supplied to a factory, the occupier of such factory shall be liable to pay the price of cane as supplied.
 (ii) Where the occupier, liable under clause (i) makes default in payment of the price for a period exceeding fourteen days from the date of supply of cane to the factory, he shall be liable to pay interest thereon at rate specified in section 51 from the date of supply.
@@ -292,9 +447,15 @@ Provided further that, in any case, such deduction shall be deemed to have been 
 (3) Notwithstanding anything contained in sub-section (1) where there is any contributory scheme under any national or State plan, the realization of the contribution of the cane-growers or suppliers of cane may be made, with their previous concurrence, by deduction from price of cane:
 Provided that the amount so deducted by the occupier of a factory shall be deposited in the funds of the council in the prescribed manner and in the event of his failure to do so, interest at the rate specified in section 51 shall be payable by the occupier of the factory and the principle amount together with interest shall be realizable as public demand or as arrears of land revenue.
 (4) The amount of deduction referred to in sub-section (3), made any time before commencement of this Act and remaining on the commencement of this Act with the occupier of a factory or any other person shall be deposited in the funds of the Board or the council concerned in accordance with the order, in this behalf of the State Government. On the failure of such occupier or other person to so deposit such amount, it shall be recoverable as public demand or as an arrest of land revenue and shall bear interest at rate specified in section 51.
+
+## Provision 45
+
 45. Unclaimed amounts to be credited to the fund of the council.- (1) On the expiry of two years from the close of any crushing year the occupier of a factory situated inside or outside the State of Bihar shall deposit that price of cane together with interest there on, if any, which has not been paid to the cane growers or suppliers in the account of the concerned Zonal Development Council.
 (2) The Collector shall pay out of the amount deposited under sub-section (1) all claims considered payable by him and referred before him within three years of the date of the application of the order of the State Government in the official Gazette.
 (3) The amount remaining with the Collector after-paying of the claims under sub-section (2) shall be credited, within six months, to tns fund of the council concerned.
+
+## Provision 46
+
 46. Decision of certain disputes.- (1) If any dispute arises regarding the price of cane supplied to the occupier of a factory the person entitled to the price or the document on the basis of which the price is claimed, payment of the price shall be with held and the occupier of the factory to which the cane was supplied shall enter the dispute in a register in the prescribed form and refer it within the prescribed period to the prescribed authority who shall, after giving the parties a reasonable opportunity of being heard and after such inquiry as he may consider necessary, decide the dispute:
 Provided that whenever the payment of the price is whether held under this sub-section, the occupier of the factory shall deposit with the prescribed authority in the prescribed manner the amount in dispute, within one week of such reference.
 (2) Any other dispute touching an agreement for purchase of cane by the occupier of a factory or its supply to him and any dispute relating to purchase of cane or cane-juice by the owner of a unit and payment of price thereof shall be referred to the authority prescribed under sub-section
@@ -302,8 +463,14 @@ Provided that whenever the payment of the price is whether held under this sub-s
 Explanation.-Where an offer has been made by a cane grower for supply of can to the occupier of a factory under the provisions of this Act and the occupier has failed to execute the agreement in accordance with the provisions of this Act a dispute relating to such unexecuted agreement shall be a dispute within the meaning of this sub-section.
 (3) Any person aggrieved by a decision made under sub-section (1) or sub-section (2) may, within thirty days of the decision, prefer an appeal to the Collector who shall, after giving the parties a reasonable opportunity of being heard and after such inquiry as he may consider necessary, pass such order, as he thinks fit.
 (4) An order of the Collector under sub-section (3) and subject to such order, the decision of the prescribed authority under sub-section (1) or sub-section (2) shall be final.
+
+## Provision 47
+
 47. Enforcement of final orders.-Final decisions of orders made under section 46 shall, on application, be enforced by a civil court of competent jurisdiction in the same manner as a decree of such court;
 Provided that where the final decision or order is in respect of price of cane, such price together with interest, if any, shall be recoverable as a public demand or as arrears of land revenue.
+
+## Provision 48
+
 48. Payment of commission on purchase of cane.- (1) The State Government may, be notification in the official Gazette determine the amount of commission payable by the occupier of the factory on the purchase of sugarcane by such occupier or on his behalf and may, by a like notification exempt the occupier of any new factory to be specified in the notification, from the payment the amount of such commission for prescribed period.
 (2) The commission payable under sub-section (1) shall be collected in the prescribed manner and it shall be the fund of the Council under Section 9 (1) (i).
 (3) The commission payable under sub-section (1) shall be paid in the prescribed manner by the occupier of the factory to the concerned Council. This payment shall be made within the next fortnight of the month of purchase of cane, otherwise an interest shall be payable at the rate prescribed under Section-51 from the first day of that fortnight which shall be recoverable along with principal amount as a public demand or as an arrear of land revenue.
@@ -322,8 +489,14 @@ Provided that the tax under this sub-section shall be payable on the quantity of
 (7) Until the tax imposed under sub-section (1) is paid at the rate per quintal of sugar, notified in the official Gazette, by the State Government and the certificate of payment is obtained from the Cane Officer concerned, the occupier of any factory or any person acting on his behalf or any other person shall not remove sugar from the factory.
 (8) There shall be paid to the Board and the council as grant, in the manner prescribed, such proportions of the amount realized under sub-sections (3) and (5) in respect of every crushing year as the State Government may, from time to time, determine in this behalf to enable the Board and the council to meet the cost of such schemes of development as may be undertaken by them with the approval of the State Government:
 Provided that one-fifth of the amount payable under this sub-section shall be paid to the Board and the rest to the council in proportions to the quantities of the cane crushed by the factories concerned.
+
+## Provision 50
+
 50. Advance of loan by occupier of factory.-(1) The occupier of a factory or any person working on his behalf or any bank may advance loan to a cane-grower for such purposes connected with cultivation or supply of cane to the extent of the amount and in the manner as may be prescribed. 1
 (2) Interest at the rate specified in section 51 shall be payable on the loan advanced under sub-section (1) and the loan and the interest shall be realizable in the prescribed manner.
+
+## Provision 51
+
 51. Rate of interest in respect of certain dues.- (1) The rate of interest realizable from the occupier of a factory under rate of interest realizable from the occupier of a factory under section 43, 44, 48 or 49 or from any other person under section 44 shall be eleven per centum per annum.
 Provided that the rate of interest specified in this sub-section shall be deemed to have been increased or decreased by the margin of increase or decrease in the existing bank rate (standard rate) referred to in section 49 of the Reserve Bank of India Act, 1934 (2 of 1934)
 (2) The rate of interest payable to the occupier of a factory under section 50 shall be the rate of interest paid by such occupier to any bank for advances on the pledge of sugar or otherwise.
@@ -331,28 +504,64 @@ Provided that where the occupier of a factory is paying interest to one or more 
 (3) Where the State Government is satisfied that the occupier of a factory is spending the funds of the factory for a purpose other than the purpose of the factory, it may, by notification in the official Gazette and after giving an opportunity of being heard to such occupier, enhance the rate of interest payable, by the occupier of the factory under sub-section (1)
 CHAPTER VI
 MISCELLANEOUS
+
+## Provision 52
+
 52. Penalty for offences.- If any person contravenes or attempts to contravene or abets the contravention of any of the provisions of this Act or the rules or of any order made or direction given thereunder or the terms and condition of any licence, he shall be punishable with imprisonment which may extend to two years or with fine which may extend to ten thousand rupees or with both and in the case of a continuing contravention, with an additional fine which any extend to five thousand rupees for every day during which such contravention continues after conviction for the first contravention:
 Provided that where the offender has been acting on behalf of the occupier of the factory or the manager such occupier or manager, as the case may be, shall be similarly liable in addition or alternatively to the actual offender unless the proves that he had used all the due diligence to enforce the observance of this Act or the rules or of the order made or direction given thereunder or the terms and conditions of any licence and that the offence was committed without his knowledge or consent.
+
+## Provision 53
+
 53. Institution of proceedings.-No prosecution under this Act shall be instituted except upon a complaint made in writing by an officer authorized in this behalf by the State Government. 53-A. Requisitioning Officer for realisation as public demand of dues:- The Cane Officer/ Special Cane Officer shall be the requisitioning officer for realisation as public demand of dues under Sections- 4, 34, 43, 44, 45, 46, 47, 48 and 49 of this Act.
+
+## Provision 54
+
 54. Power to compound offences.- On the application of a person accused of an offence under this Act, the Cane Commissioner may, at any stage before conviction, compound the offence in lieu of such amount, not exceeding the maximum amount of fine which may be imposed under this Act for the offence as the Cane Commissioner may fix; and such amount shall be recoverable from the said person as if it were a fine imposed by the court:
 Provided that an offence in respect of weighment of can or payment of price of cane shall not be compounded.
+
+## Provision 55
+
 55. Forfeiture of securities.- (1) Where a person has deposited any security under section 16, 24, or 31 the Collector may, in the event of such person contravening the provisions of this Act or the rules or any order made or direction given thereunder or the condition of a licence, call upon him to show cause why such security shall not be forfeited to the State Government, or the whole or any portion of such security shall not be paid to a person or persons who have suffered any loss owing to the misconduct of the person or any person acting on his behalf.
 (2) The Collector may, after consisting the cause shown, if any, under sub-section (1), forfeit the whole amount of the security or any part thereof and may order that the whole or any part of the forfeited amount shall be paid to be person or persons who have suffered any loss referred to in sub-section (1):
 (3) Where any action is taken under sub-section (2) against any person, such person shall not be liable to prcsecution under section 52 for the same contravention.
+
+## Provision 56
+
 56. Indemnity.- (1) No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done under this Act or the rules or any order made thereunder.
 (2) No suit or other legal proceeding shall lie against the State Government for any damage caused or likely to be caused by anything which is in good faith done or intended to be done in pursuance of this Act or the rules or any order made thereunder.
+
+## Provision 57
+
 57. Cane Commissioner and other persons to be public servants.-The Cane Commissioner, every Cane Officer and every person appointed to assist the Cane Commissioner shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1870).
+
+## Provision 58
+
 58. Power to summon and enforce attendance of witnesses and production of documents.- For the purposes of enquiries under this Act the Cane Commissioner or any person exercising the powers of the Cane Commissioner or a Cane Officer or an Officer appointed under section 34 shall have same powers to summon and enforce the attendance of witnesses and parties and to examine them on oath and to compel the production of document as a civil under the Code of Civil Procedure, 1908 (5 of 1908):
 Provided that the purpose of any penalty under the provision of the said Code upon any defaulter a reference shall be made to the civil court of competent jurisdiction for appropriate action.
+
+## Provision 59
+
 59. Determination of occupier of factory.-(1) Where the occupier of a factory is a firm or other association of individuals, any of the individual partners or members thereof may be prosecuted and punished under this Act for any offence for which the occupier of the factory is punishable.
 Provided that the firm or association may give notice to the Cane Commissioner that it has nominated one of its partners or members to be the occupier of the factory for the purposes of this Act and such individual shall be deemed to be occupied for the purposes of this Act until further notice canceling his nomination is received by the Cane Commissioner or until he ceases to be a partner or member of the firm or association.
 (2) Where the occupier of a factory is a company, any of the Directors thereof, or in the case of a private company any one of the shareholders thereof, may be prosecuted and punished under this Act for any offence for which the occupier of the factory is punishable.
 Provided that the company may give notice to the Cane Commissioner that it has nominated a Director, or in the case of a private company, a shareholder, to be the occupier of the factory for the purposes of this Act and such director or shareholder shall be deemed to be the occupier of the factory for the purposes of this Act until further notice cancelling his nomination is received by the Cane Commissioner or until he ceases to be a Director or shareholder.
 60. Power to give orders with retrospective effect- The State Government by notification in the official gazette, give any order with retrospective effect to implement the provisions of this Act..
+
+## Provision 61
+
 61. Delegation of power.- The State Government may be notification in the official Gazette, direct that any power exercisable under this Act by it may be exercised, in such cases and subject to such conditions, if any, such officer or authority as may be specified in the direction.
+
+## Provision 62
+
 62. Power to exempt co-operative factories or units from provisions of the Act.-The State Government may, by an order published in the official Gazette, exempt any factory or unit owned by a co-operative society established under the Bihar and Orissa Co-operative Societies Act, 1935 (B and O Act VI of 1935), from any of the provisions of this Act or direct that the provisions of this Act shall apply in relation to any such factory or unit with such modifications as may be specified in the order.
 Provided that any modification in the provision of this Act affecting interest of any such factory or unit concerned adversely shall not be made without giving a reasonable opportunity of being heard to that factory or unit.
+
+## Provision 63
+
 63. Power of the appellate authority to pass interlocutory orders and condone delays in filing appeal.- Where an appeal is preferred under the provisions of this Act or the rules, to any authority for setting aside any decision or order, such appellate authority may, in order to prevent the ends of justice being defeated, make such interlocutory order pending the decision in appeal, as may appear to it to be just and convenient or such order as may be necessary for the ends of justice or to prevent the abuse of the process for the ends of justice or to prevent the abuse of the process of the appellate authority and may entertain the appeal even after the period laid down for filing it if is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.
+
+## Provision 64
+
 64. Validation of imposition and collection of cess and taxes under certain laws during a certain period.- (1) Notwithstanding any decree or order of any court, toll, cases and taxes imposed, assessed or collected or purporting to have been imposed, assessed or collected under any State law before the commencement of this Act, S\shall be deemed to have been validly imposed, assessed of collected, in accordance with law as if this Act had been in force at all material times when such cess of tax was imposed, assessed or collected and accordingly-
 (a) no suit or other proceeding shall be maintained or continued in any court for the refund of any cess or tax paid under any State law;
 (b) no court shall enforce a decree or order directing the refund of any cess or tax paid under any State law;
@@ -408,6 +617,9 @@ Explanation.-For the purposes of this section, State law means.-
 (ss) the Bihar Sugarcane (Regulation of Supply and Purchase) (Amendment) Ordinance, 1981 (Bihar Ordinance no. 62 of 1981);
 (tt) the Bihar Sugarcane (Regulation of Supply and Purchase) (Second Amendment) ordinance, 1981 (Bihar Ordinance no. 76 of 1981); and
 (uu) the Bihar Sugarcane (Regulation of Supply and Purchase) (Second Amendment) Ordinance, 1981 (Bihar Ordinance no 125 of 1981).
+
+## Provision 65
+
 65. Power to make rules.- (1) The State Government may make rules for arriving into effect the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:-
 (i) the functions of the Board and the Councils and the manner in which the functions shall be performed;
@@ -437,11 +649,9 @@ Explanation.-For the purposes of this section, State law means.-
 (xxix) the fees to be paid in respect of applications and appeals under this Ordinance and the manner of the payment of such fees;
 (xxx) the distribution of requisition slips by occupiers of factories, co-operative societies or other persons;
 (xxxi) the correct weight of cane, the provision of facilities for weighment, checking of weighment timing of weighments, class or type of heavy machines to be kept; (xxxii) the provisions for approach roads, parking space for carts bringing cane to the place of weighment, sheeds for animals and cart drivers, water troughs for animals and other connected matters; and (xxxiii) any other matter which is required by this Ordinance to be prescribed.
+
+## Provision 66
+
 66. Repeal and saving.- (1) The Bihar Sugar Factories Control Act, 1937 (Bihar Act VII of 1937), the Bihar Sugarcane (Regulation of Supply and Purchase) Second Ordinance, 1981 (Bihar Ordinance no 125 of 1981) and the Bihar Sugarcane (Regulation of Supply and Purchase) Second Ordinance, Ordinance, 1981 (Bihar Ordinance no. 76 of 1981) are hereby repealed.
 (2) Anything done or any action taken (including any rule made or notification issued with prospective or retrospective effect, order passed, appointment made, proceeding commenced, dispute decided or referred to arbitration, right accrued or liability incurred) under the Bihar Sugar Factories Control Act, 1937 (Bihar Act VII of 1937) or Bihar Sugarcane (Regulation of Supply and Purchase) Second Ordinance, 1981 (Bihar Ordinance no. 125 of 1981) or the Bihar Sugarcane (Regulation of Supply and Purchase ) (Second Amendment) Ordinance, 1981 (Bihar Ordinance no. 76 of 1981) or under section 64(2) of State Law before the commencement of this Act shall notwithstanding the repeal thereof be deemed to have been done or taken under this Act as if the provisions of this Act were in force at all material times when such thing was done or action taken.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 49]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

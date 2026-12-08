@@ -78,11 +78,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Explanation.—For the purposes of this clause an “artisan” means a person who does not employ more than ten workers in a manufacturing process on any one day of the twelve months immediately preceding.
 (21) ‘Year’ means the year commencing on the first day of April;
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of Registrar General, Registrars and Assistant Registrars.—The State Government may, by notification, appoint a Registrar General, Registrars and Assistant Registrars of Money-lenders for the purposes of this Act and may define the areas within which each such officer shall exercise his powers and perform his duties.
@@ -410,8 +405,4 @@ Explanation.—For the purposes of this section,—
 45. Repeal and savings.—The Bombay Money-lenders Act, 1946 (Bombay Act XXXI of 1947), as in force in the Belgaum Area; the Coorg Money-lenders Act, 1939 (Coorg Act I of 1939), as in force in the Coorg District; the Hyderabad Money-lenders Act, 1349 F (Hyderabad Act V of 1349 Fasli), and the Hyderabad Money-lenders (Validity of Licenses) Act, 1956 (Hyderabad Act XLVIII of 1956), as in force in the Gulbarga Area; the Madras Debtors Protection Act, 1934 (Madras Act VII of 1935) as in force in the Mangalore and Kollegal Area and the Mysore Money-lenders Act, 1939 (Mysore Act XII of 1939) as in force in the Mysore area, are hereby repealed:
 Provided that section 6 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899) shall be applicable in respect of the repeal of the said enactments and sections 8 and 24 of the said Act shall be applicable as if the said enactments had been repealed and re-enacted by this Act.
 NOTIFICATION Bangalore, dated 23rd March, 1965 NO. AF 41 CCS 62 S.O. 2175.- In exercise of the powers conferred by sub-section (3) of Section 1 of the Mysore Money Lenders Act, 1961 (Mysore Act 12 of 1962), the Government of Mysore hereby appoints the first day of April 1965, as the date on which the said Act, shall come into force. By Order and in the name of the Governor of Mysore, (S. RAMANATHAN) Secretary. (Published in the Karnataka Gazette (Extraordinary) Part IV-2C (ii) dated 1st April 1965 at page 517.)
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 

@@ -39,15 +39,24 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) When the Director General or a recognised organisation determines that the ship's anti-fouling system does not confirm either to the particulars of the International Anti-Fouling System Certificate, or the Indian Anti-Fouling System Certificate, or to the provisions of the Act or these rules, the surveyor or the recognised organisation shall immediately ensure that corrective action is taken to bring the ship into compliance, and the surveyor or the recognised organisation shall notify the Director General of any such determination.
 (d) If the corrective action referred to in class(c) is not complied with, the Director General shall be informed in writing by the surveyor or the recognised organisation forthwith and the International Anti-Fouling System Certificate or the Indian Anti-Fouling System Certificate shall not be issued or if already issued, the respective certificate shall, by order, be withdrawn by the Director General.
 (e) In a situation specified in clause(c) of sub rule (3), if the ship is in the port of another Party, the appropriate authorities of the port State and Director General shall be informed forthwith in writing by the surveyor or recognized organisation.
+
+## Provision 5
+
 5. Issue or endorsement of an International Anti-Fouling System Certificate or Indian Anti-Fouling System Certificate.-
 (1) The Director General or a recognised organisation shall require, after the successful completion of a survey in accordance with rule 4, to issue or endorse:
 (i) International Anti-Fouling System Certificate to an Indian ship or other ships entitled to fly Indian flag or operating under its authority, which is of 400 gross tonnage and above and engaged in International voyage; and
 (ii) Indian Anti-Fouling System Certificate to a ship Indian ships entitled to fly Indian flag which are of 400 gross tonnage and above, with appropriate conditions as applicable for each type of ships and not engaged in international voyage and are required to be registered under this Act, as the case may be.
 (2) The Certificate and record shall be drawn up in the form corresponding to the model given in schedule 1 or as the case may be, schedule 2, appended to these rules.
+
+## Provision 6
+
 6. Issue or Endorsement of an International Anti-Fouling System Certificate by Director General or another country which is party to Convention.-
 (1) At the request of the Director General of Shipping, the Government of a country to which the Convention applies or vice versa, may cause a ship to be surveyed and, if satisfied, shall issue or authorise the issue of the International Anti-Fouling System Certificate to the ship and, where appropriate, endorse or authorise the endorsement of the International Anti-Fouling System Certificate for the ship in accordance with the Convention.
 (2) Upon complying with sub-rule (1) of this rule, a copy of the Certificate and a copy of the survey report shall be transmitted as soon as possible to the Director General, or to the Government of another country which is party to the Convention, as the case may be.
 (3) The certificate so issued shall contain a statement that it has been issued at the request, of the Director General, or of the Government of another country which is party to the Convention, as the case may be.
+
+## Provision 7
+
 7. Validity of an International Anti-Fouling System Certificate or Indian Anti-Fouling System Certificate.-
 (1) The International Anti-Fouling System Certificate or the Indian Anti-Fouling System Certificate issued under rule 5, or the International Anti-Fouling System Certificate issued under rule 6, shall cease to be valid in the following cases, namely:-
 (a) if the anti-fouling system is changed or replaced and the certificate is not endorsed in accordance with the provisions of these rules; and
@@ -62,6 +71,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 9
 
 9. Procedure for control of waste anti-fouling materials.—The waste from the application or removal of anti-fouling system are collected,handled, treated and disposed of in a safe and environmentally sound manner in accordance with Hazardous Wastes (Management, Handling and Transboudary Movement) Rules, 2008 as notified by the Central Government in the Ministry of Environment and Forests, vide notification number S.O. 2265 dated the 24th September, 2008.
+
+## Provision 10
+
 10. Fees.-The fees which may be levied for survey, inspection and certification under these rules shall be as specified in the Schedule 4.
 11. Penalty: Whoever contravenes any provisions of these rules shall be punished in accordance with the provisions contained under sub section (2) of section 458 of the Act.
 SCHEDULE 1 See sub-rule (2) of the rule 5
@@ -87,4 +99,8 @@ SCHEDULE 4 (See rule 10) Serial Nos. Description of survey, inspection and certi
 6. Gross Tonnage of Ships 100000 tons and above Initial Survey and any subsequent survey for endorsement 70,000
 7. Issuance of certificate 3,000
 8. Issuance of endorsement 2,000 F. No. SR-12011/1/2015-MG ALOK SRIVASTAVA, Addl. Secy.
+
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/a54d1ee82c3db24d-1e0ead638a6e#Provision 4]]
 

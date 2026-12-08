@@ -565,7 +565,6 @@ Explanation-For the purpose of this sub-section, the amount due to a dealer or m
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 9]]
 - [[Provisions/uttarakhand/2005-uttarakhand-the-uttarakhand-value-added-tax-act-aea70a8ae1-1de0d2d3c30e#Provision 76]]
 
 ## Provision 34A
@@ -883,10 +882,6 @@ Provided that in the exercise of such superintendence and control of the Commiss
 (13) Appeal filed by the dealer and the application filed by the Commissioner arising out of the same cause of action in respect of an assessment year shall be heard and decided together:
 Provided that where anyone of such appeal or application has been heard and decided earlier, and if the Appellate Authority hearing the remaining appeal or application considers that such decision may be legal impediment in giving relief in such remaining appeal and application, he may recall such earlier decision and proceed to decide the appeal and the application together, after giving a fresh hearing.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-
 ## Provision 52
 
 52. Revision by Commissioner.—(1) The Commissioner or such other officer not below the rank of Joint Commissioner as may be authorized in this behalf by the State Government by notification may call for and examine the record relating to any order (other than an order mentioned in section 56 passed by any officer subordinate to him, for the purpose of satisfying himself as to the legality or propriety of such order and may pass such order with respect there to as he thinks fit.
@@ -938,10 +933,6 @@ Provided that where anyone or more of such appeals have been heard and decided e
 (14) Where any case is heard by a Bench consisting of two members and the members are divided in their opinion on any point and the other member or the members of the Tribunal are disqualified under sub-section(l0) to hear the case or there are for the time being only two members including the President, the, Government may appoint a person qualified to be appointed as a member of Tribunal, as an additional member to the Tribunal and the point shall be decided in accordance with the opinion of majority of the members of the Tribunal who have heard the case (including those' who first heard it).
 (15) The Tribunal shall serve the appellant with notice, in writing, of the appeal decision setting forth the reasons for the decision.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-
 ## Provision 54
 
 54. Constitution of Appellate Tribunal.—(1) The Government shall appoint a Tribunal consisting of a President and such members as it think fit to perform the functions assigned to the Tribunal by or under this Act.
@@ -973,10 +964,6 @@ Provided that no order for stay of recovery of such disputed amount shall remain
 Provided that where anyone or more of such applications have been heard and decided earlier, if the High Court while hearing the remaining applications, considers that the earlier decision may be a legal impediment in giving relief in such remaining applications, it may recall such earlier decision and may thereafter proceed to hear and decide all the applications together.
 (8) The provisions of section 5 of the Limitation Act,1963, shall mutatis mutandis apply to every application, for revision under this Section.
 Explanation: For the purpose of this Section, the expression "any person" includes the Commissioner and the State Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
 
 ## Provision 56
 
@@ -1456,5 +1443,4 @@ SCHEDULES Schedule I Goods exempt from Tax Schedule IIA Goods taxable at every p
 **Citation candidates**
 
 - [[Provisions/uttarakhand/2005-uttarakhand-the-uttarakhand-value-added-tax-act-aea70a8ae1-1de0d2d3c30e#Provision 76]]
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

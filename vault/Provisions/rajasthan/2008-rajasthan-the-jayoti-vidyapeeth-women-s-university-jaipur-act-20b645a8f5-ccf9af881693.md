@@ -68,6 +68,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) Income from the Endowment Fund ma be utilized for development of infrastructure of the University but shall not be utilized to meet out the recurring expenditures of the University.
 (4) The amount of the Endowment Fund shall be invested and kept invested until the dissolution of the University in long term securities issued to guaranteed by the State Government or deposited and kept deposited until the dissolution of the University in the interest bearing Personal Deposit Account of the Sponsoring Body in the Government Treasury.
 (5) In case of investment in long term security, the certificates of the securities shall be kept in the safe custody of the State Government and in case of deposit in the interest bearing Personal Deposit Account in Government Treasury, the deposit shall be made with the condition that the amount shall not be withdrawn without the permission of the State
+
+## Provision 9
+
 9. General Fund Government. - The university shall establish a fund, which shall be called the General Fund to which following shall be credited, namely:
 (a) fees and other charges received by the University;
 (b) any contributions made by the Sponsoring Body;

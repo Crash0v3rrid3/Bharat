@@ -147,10 +147,6 @@ Explanation-III:- The Sale price, relating to loose liquor, served to customer i
 CHAPTER - II
 APPELLATE TRIBUNAL AND APPOINTMENT OF OFFICERS
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 6A]]
-
 ## Provision 3
 
 3. Appellate Tribunal.—(1) The Government shall appoint an Appellate Tribunal consisting of a Chairman and two other members to exercise the functions conferred on the Appellate Tribunal by or under the Act. The Chairman shall be a judicial officer not below the rank of a District Judge Super Time Scale/District Judge Selection Grade and of the other two members, one shall be an officer of the State Government not below the rank of a Joint Commissioner of Commercial Taxes and the other shall be an officer of the Indian Revenue Service not below the rank of an Additional Commissioner.
@@ -219,10 +215,6 @@ Provided that the agent selling agricultural produce on behalf of the agricultur
 (b) The principal shall not be liable to tax on his turnover in respect of which the agent is liable to tax under clause (a) and the burden of proving that the turnover has been subjected to tax at the hands of his agent under the said clause shall be on such principal.
 (11) Every dealer, who is engaged in the integrated activity of printing and supplying the printed materials may, in lieu of the amount of tax payable under the Act, opt to pay by way of composition an amount of tax at the rate of five percent (5%) on sixty percent (60%) of the total value of such supplies received or receivable, irrespective of the fact whether such supplies involve sale or works contract or job work subject to such conditions as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-
 ## Provision 5
 
 5. Act not to apply to sales or purchases outside the State, in the course of import or export, etc.,.—Nothing contained in the Act shall be deemed to impose or authorise the imposition of a tax on the sale or purchase of any goods, where such sale or purchase takes place,-
@@ -246,11 +238,6 @@ Explanation:- The provisions of Chapter II of the Central Sales Tax Act, 1956, s
 (b) sale of goods falling within the scope of sub-sections (1) and (3) of section 5 of the Central Sales Tax Act, 1956;
 (c) XXX
 (d) the sale transactions of Soya Bean Deoiled Cake.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 9
 
@@ -1281,12 +1268,6 @@ SCHEDULE - IV (See sub-section (3) of section 4) List of goods taxable @ 5% Sl.N
 97. LPG/CNG conversion kits.
 98. Pre-stressed Railway Concrete Sleepers
 99. All Handicrafts
-
-**Citation candidates**
-
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 100
 

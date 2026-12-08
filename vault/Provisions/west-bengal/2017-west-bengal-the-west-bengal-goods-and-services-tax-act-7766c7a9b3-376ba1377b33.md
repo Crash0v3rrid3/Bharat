@@ -348,17 +348,6 @@ Provided that, the officers appointed under the West Bengal Value Added Tax Act,
 CHAPTER III
 LEVY AND COLLECTION OF TAX
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 3]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 8
 
 8. Tax liability on composite and mixed supplies.—The tax liability on a composite or a mixed supply shall be determined in the following manner, namely: —
@@ -892,10 +881,6 @@ Provided that the Assistant Commissioner may, on an application made to him in t
 CHAPTER XIV
 INSPECTION, SEARCH, SEIZURE AND ARREST
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 67
 
 67. Power inspe and s.—(1) Where the proper officer, not below the rank of Joint Commissioner, has tion, search reasons to believe that—
@@ -1293,10 +1278,6 @@ Provided also that where any such conveyance is used for the carriage of the goo
 (6) A person shall not be prosecuted for any offence under this section except with the previous sanction of the Commissioner.
 Explanation.— For the purposes of this section, the term "tax" shall include the amount of tax evaded or the amount of input tax credit wrongly availed or utilised or refund wrongly taken under the provisions of this Act, the Central Goods and Services Tax Act, the Integrated Goods and Services Tax Act, and cess levied under the Goods and Services Tax (Compensation to States) Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
-
 ## Provision 133
 
 133. Liability of officers and certain other persons.—(1) Where any person engaged in connection with the collection of statistics under section 151 or compilation or computerisation thereof or if any officer of State tax having access to information specified under sub-section (1) of section 150, or if any person engaged in connection with the provision of service on the common portal or the agent of common portal, wilfully discloses any information or the contents of any return furnished under this Act or rules made thereunder otherwise than in execution of his duties under the said sections or for the purposes of prosecution for an offence under this Act or under any other Act for the time being in force, he shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to twenty five thousand rupees, or with both.
@@ -1373,10 +1354,6 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 Provided further that if the said goods are not returned within the period specified in this sub-section, the input tax credit shall be liable to be recovered in accordance with the provisions of clause (a) of sub-section (8) of section 142:
 Provided also that the person despatching the goods may, in accordance with the provisions of the existing law, transfer the said goods from the said other premises on payment of tax in India or without payment of tax for exports within the period specified in this sub-section.
 (4) The tax under sub-sections (1), (2) and (3) shall not be payable, only if the person despatching the goods and the jobworker declare the details of the inputs or goods held in stock by the jobworker on behalf of the said person on the appointed day in such form and manner and within such time as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
 
 ## Provision 142
 
@@ -1510,10 +1487,6 @@ Provided that no such order shall be made after the expiry of a period of three 
 (ii) the West Bengal Entertainments and Luxuries (Hotels and Restaurants) West Ben. Act Tax Act, 1972;
 (iii) the West Bengal Entertainment-Cum-Amusement Tax Act, 1982; West Ben. Act
 (iv) the West Bengal Tax on Entry of Goods into Local Areas Act, 2012, West Ben. Act I are hereby repealed. THE KOLKATA GAZETTE, EXTRAORDINARY, AUGUST 10, 2017(cid:9) 103 (Chapter XXL—Miscellaneous.—Sections 174, 175.)
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
 
 ## Provision 174
 

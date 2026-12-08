@@ -39,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) any sum paid to the employee to defray special expenses entitled on him by the nature of his employment;
 (e) any travelling concession.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Grant of National, Festival and other holidays.—(1) Every employee shall be allowed in each calendar year a holiday of one whole day on the 26th January, the first may, the 15th August and the 2nd October and four other holidays each of one whole day for such festivals as may be notified by the Government or by such other authority as may be prescribed:
@@ -82,10 +78,6 @@ Provided that no one shall be required under this section to answer any question
 
 8. Recovery of wages for holidays.—(1) Where any employer defaults in payment of the wages to the employee for each of the holidays allowed under this Act, the employee himself or any trade union of which he is a member or any Inspector under this Act, or any authorised representative of the employee, may apply to the authority specified in section 15 of the Payment of Wages Act, 1936.
 (2) The provisions of sections 15, 15-A, 16, 17,17-A, and of the Payment of Wages Act, 1936, shall, as far as may be, apply to all claims arising out of default in payment of the wages of employees for the holidays allowed under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 
 ## Provision 9
 

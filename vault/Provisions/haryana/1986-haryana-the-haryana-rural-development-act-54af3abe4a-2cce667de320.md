@@ -66,6 +66,10 @@ Provided further that from the date of notification of the Haryana Rural Develop
 (3) Since the burden of fee imposed by sub-section (1) is not intended to be put on the dealer, the dealer shall be under a statutory obligation to add the amount of fee in the purchase price recoverable by him from the next purchaser of agricultural produce or the goods processed or manufactured out of it.
 (4) The arrears of fee shall be recoverable as arrears of land revenue.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/state-haryana/831edb10b8058b05-8c95edb01ba3]]
+
 ## Provision 6
 
 6. Constitution of fund.—(1) There shall be constituted a fund called the Haryana Rural Development Fund which shall vest in the Board.

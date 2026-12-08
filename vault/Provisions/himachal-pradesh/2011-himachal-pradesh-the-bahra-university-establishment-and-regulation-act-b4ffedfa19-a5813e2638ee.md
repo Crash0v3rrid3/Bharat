@@ -42,6 +42,14 @@ BAHRA UNIVERSITY (ESTABLISHMENT AND REGULATION) ACT,
 (u) “teacher” means a Professor, Reader, Lecturer or any other person required to impart education or to guide research or to render guidance in any form to the students for pursuing a course of study of the University; and
 (v) “University” means Bahra University, Waknaghat(Solan), Himachal Pradesh;
 (w) “Regulatory Commission” means the Himachal Pradesh Private Educational Institutions Regulatory Commission, established under section 3 of the Himachal Pradesh Private Educational Institutions (Regulatory Commission) Act, 2010 (Act No. 15 of 2011.
+
+**Citation candidates**
+
+- [[Provisions/himachal-pradesh/2011-himachal-pradesh-the-bahra-university-establishment-and-regulation-act-b4ffedfa19-a5813e2638ee#Provision 18]]
+- [[Provisions/himachal-pradesh/2011-himachal-pradesh-the-bahra-university-establishment-and-regulation-act-b4ffedfa19-a5813e2638ee#Provision 19]]
+
+## Provision 3
+
 3. The objects of the University.-The objects of the University shall include,-
 (a) to provide instructions, teaching and training in higher education with a view to create higher levels of intellectual abilities;
 (b) to establish facilities for education and training;
@@ -54,12 +62,6 @@ BAHRA UNIVERSITY (ESTABLISHMENT AND REGULATION) ACT,
 (i) to engage in areas of specialization with proven ability to make distinctive contributions to the objectives of the University education system that is academic engagement clearly distinguishable from programmes of an ordinary nature that lead to conventional degrees in arts, science, engineering, medicine, dental, pharmacy, management, etc. routinely offered by conventional institutions; and
 (j) to establish broad-based, and viable under graduate, post graduate and research programmes in several disciplines with firm interdisciplinary orientation and linkages.
 (k) to make the University functional within one year from the date of commencement of this Act.
-
-**Citation candidates**
-
-- [[Provisions/himachal-pradesh/2011-himachal-pradesh-the-bahra-university-establishment-and-regulation-act-b4ffedfa19-a5813e2638ee#Provision 18]]
-- [[Provisions/himachal-pradesh/2011-himachal-pradesh-the-bahra-university-establishment-and-regulation-act-b4ffedfa19-a5813e2638ee#Provision 19]]
-- [[Statutes/himachal-pradesh/2011-himachal-pradesh-the-himachal-pradesh-private-educational-institutions-fd6c822d3b-3ca760fab10e]]
 
 ## Provision 4
 
@@ -365,6 +367,9 @@ Provided that if, for any reason whatsoever, the University is unable to finally
 ## Provision 35
 
 35. Convocation.—The convocation of the University shall be held in every academic year in the manner as may be specified by the statutes for conferring degrees, diplomas or for any other purpose.
+
+## Provision 36
+
 36. Accreditation of the University.- The University shall obtain accreditation from the National Council of Assessment and Accreditation (NAAC), Bangalore, as per the guidelines issued by the National Assessment and Accreditation Council from time to time and inform the Government and such other regulating bodies which are connected with the courses taken up by the University about the grade provided by NAAC to the University and the University shall get renewed such accreditation after such period as may be prescribed.
 
 ## Provision 37

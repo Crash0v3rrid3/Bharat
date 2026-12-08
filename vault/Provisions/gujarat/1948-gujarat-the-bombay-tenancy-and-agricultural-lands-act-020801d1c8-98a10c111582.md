@@ -78,10 +78,6 @@ Provided that if question arises whether any person is a serving member of the a
 (21) words and expressions used in this Act but not defined shall have the meaning assigned to them in the Bombay Land Revenue Code, 1879, and the Transfer of Property Act, 1882, as the case may be.
 CHAPTER II.
 
-**Citation candidates**
-
-- [[Statutes/dadra-and-nagar-haveli-and-daman-and-diu/1947-dadra-and-nagar-haveli-and-daman-and-diu-the-bombay-prevention-of-frag-272d0113b8-bbc4b1ab7d31]]
-
 ## Provision 3
 
 3. IV of Application 1882. of Chapter V of Transfer of Property Act. Persons to be deemed tenants.—The provisions of Chapter V of the Transfer of Property Act, 1882, shall in so far as they are not inconsistent with the provisions of this Act, apply to the tenancies and leases of land to which this Act applies.
@@ -131,6 +127,9 @@ Explanation.–In calculating an economic holding warkas land shall be excluded.
 (c) the fact that the land is located in a backward area, and
 (d) any other factors which may be prescribed:
 Provided that the extent of ceiling area shall not be varied so as to increase if it is already in excess of the ceiling area as determine for the time beining under the Gujarat Agricultural Land Ceiling Act, 1960, or so as to exceed the extent of ceiling area as so determined if it is less than such extent.
+
+## Provision 8
+
 8. (1) Subject to the provision of this Act.-
 (a) but notwithstanding any law, custom, usage, agreement or the decree its or order of a court, the rent payable shall be paid annually, and in cash; maxi
 (b) such rent shall not exceed five times the assessment payable in respect minim of the land or twenty rupees per acre whicher is less, and shall not be less than twice such assessement:
@@ -717,10 +716,6 @@ Provided that in the case of a landlord ceasing to be a serving member of the ar
 (3) The provision of section 32 to 32E (both inclusive) and section 32G to 32N (both inclusive) and sections 32P, 32Q and 32R shall apply to the purchase of the land by a tenant under sub-section (1) as those provisions apply in relation to the purchase of land under section 32. 43-1E. Nothing in this Chapter shall apply in relation to land which before the commencement of the Gujarat Tenancy law (Defence Personnel) (Amendment) Act, 1965, is purchased by any tenant under the provisions of Chapter III.
 CHAPTER III-A.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-
 ## Provision 43A
 
 43A. Some of the provisions not to apply to leases of land obtained by industrial or commercial undertaking, certain co- operative societies or for cultivation of sugarcane or fruits or flower.—(1) The provision of sections 4B, 8, 9, 9A, 9B, 9C, 10, 10A, 14, 16, 17, 17B, 18, 27, 31 to 31D (both inclusive), 32 to 32R (both inclusive), * * * 43, 63, 63A and 64 shall not apply to—
@@ -943,11 +938,6 @@ Explanation:- For the purposes of this section, the expression "bonafide industr
 63AB. (1) Notwithstanding anything contained in section 63, where the Mamalatdar suo moto or on the application of any person interested in the land, has reason to believe that, in the breach of the provisions of clause (a), (b) or (c) of sub-section (1) of section 63, transfer of the land had taken place in favour of a person who was not an agriculturist and that certain transaction or transaction have taken place thereafter and the person in whose favour the last transaction was made on or before the 30th June,2015, is an agriculturist, he shall issue a notice to such person and shall give him an opportunity of being heard and also make an inquiry as he deems fit.
 (2) If the Mamalatdar comes to the conclusion that as a result of the last transaction in respect of such land, the person to whom such land was transferred is indeed an agriculturist, he shall call upon such person to pay to the Sate Government, for the use of such land only for the agriculture purpose, the amount of ten percent of the prevailing jantri and after such payment he shall declare by an order, such last transaction to be valid irrespective of the fact that any one or more of such transaction was or were invalid and upon such order, no proceeding under section 84C shall be initiated and if already initiated shall be discontinued forthwith. 68 The Gujarat Tenancy And Agricultural Lands Act, 1948 1948: Bom. LXVII
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-- [[Statutes/maharashtra/1976-maharashtra-the-urban-land-ceiling-and-regulation-act-dc2eaab763-df8a0edf0ee0]]
-
 ## Provision 63AC
 
 63AC. Conversion of land into Bom. 29 non- of 1950. agricultural purpose if the 8 of 2013. land is purchasd Guj. 28 before the of 2015. commencement of Amending Act, 2015.—(1) Notwithstanding anything contained in section 63 or 63AD but subject to the provisions of any other law for the time being in force, any institution registered as a public trust for charitable purpose under the Gujarat Public Trusts Act, 1950, or any company registered under the Companies Act, 2013 which has in its objects the promotion of charity and to which provisions of section 8 of the said Act are applicable, has purchased the land in contravention of the provision of sub-section (1) of section 63 on or before the 30th June, 2015, such institution shall be entitled to make an application within six months from the commencement of the Gujarat Tenancy and Agricultural Land Laws (Amendment) Act, 2015, to the Collector for conversion of such land into non-agricultural purpose.
@@ -1107,10 +1097,6 @@ Provided that any order to be issued to village officers under sub-section (2) o
 73. Execution for order for payment of money or for restoring possession. Bom. II of 1906.—(1) Any sum the payment of which has been directed by an order of the Mamlatdar or the Tribunal including an order awarding costs shall be recoverable from the person ordered to pay the same as an arrear of land revenue.
 (2) An order of the Mamlatdar or the Tribunal awarding possession or restoring the possession or use of any land shall be executed in the manner provided in section 21 of the Mamlatdars' Courts Act, 1906, as if it was the decision of the Mamlatdar under the said Act:
 Provided that such order shall not be executed till the expiry of the period of appeal or, as the case may be, of application for revision as provided in section 79.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1906-gujarat-the-mamlatdars-courts-act-9e2c4ddcf0-f1d013b9d7ee#Provision 21]]
 
 ## Provision 73A
 

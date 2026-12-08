@@ -31,6 +31,9 @@ CHAPTER-V . Finance, Acco~'~ls,Audit and Reports
 21. Borrowing power of the Board.
 22. Funds of the Board.
 23. Power of the Board to spend.
+
+## Provision 24
+
 24. Applications of funds and properties. . -I:.
 25. Budget.
 26. Supplementary Budget.
@@ -136,8 +139,4 @@ Provided that-16 where the sum writlpn off in favour of any one person exceeds' 
 (g) The custody of moneys required for the current expenditure of the Board and the investment of moneys not so required. and
 (h) The maintenance of accounts.
 (3) The administrator may. by notification in the Or icial Gazette. rescind or modify any regulation made under !his section and thereupon, the regulation shall: cease to have effect or be modified accoroinqly
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-khadi-and-village-industries-commission-act-8b7f927285-4b9b10485172#Provision 4]]
 

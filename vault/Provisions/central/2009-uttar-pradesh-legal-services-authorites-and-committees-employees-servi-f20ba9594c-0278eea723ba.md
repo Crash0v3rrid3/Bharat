@@ -14,6 +14,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 2
 
 2. Status of Service.—The Uttar Pradesh Legal Services Authority and Committees Service is a State Service comprising Group “C” and Group “D” posts.
+
+## Provision 3
+
 3. Definitions.---In these rules, unless there is anything repugnant in the subject or context:
 (a) “Absorption” means where an employee on deputation to a post is permanently absorbed, subject to the rules as applicable to an employee under rules either before or after completion of period of deputation;
 (b) “Act” means the Legal Services Authorities Act, 1987;

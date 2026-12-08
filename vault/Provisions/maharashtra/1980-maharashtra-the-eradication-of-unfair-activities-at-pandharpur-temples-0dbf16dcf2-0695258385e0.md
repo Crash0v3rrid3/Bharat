@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) “ Pandharpur Temples ” means the Temples as defined in clause in clause (zc) of section 2 of the Pandharpur temples Act, 1973 (Mah. IX of 1974), at Pandharpur, in Solapur District, in the State of Maharashtra;
 (b) words and expressions used in this Act, but not defined shall have the meanings, respectively assigned to them in the Pandharpur Temples Act, 1973 (Mah. IX of 1974).
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1974-maharashtra-the-pandharpur-temples-act-c1401383c0-69c3d79c72eb]]
-
 ## Provision 3
 
 3. Punishment for preventing or discouraging persons from entering or worshipping etc., at Pandharpur Temples.— Whoever—

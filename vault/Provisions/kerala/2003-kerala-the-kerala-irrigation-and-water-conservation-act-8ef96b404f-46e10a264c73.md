@@ -11,70 +11,6 @@ Original: [[Statutes/kerala/2003-kerala-the-kerala-irrigation-and-water-conserva
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
-
-2. Definitions—In this Act, unless the context otherwise requires,—
-(a) "area of operation" in relation to farmers organisation means a continuous block of land m the command area of an irrigation system as may be notified;
-(b) “Authority” means the Kerala Dam Safety Authority constituted under section 57;
-(c),“back water” means lagoons receiving water of the streams and rivers;
-(d) "Board” means the Water Management and Utilisation Board constituted under sub-section (1) of section 90;
-(e) “canal” means an artificial open channel carrying water including situations passing through tunnels enroute;
-(f) “Certificate” means a certificate issued under section 21;
-(g) "Collector” means the Collector of a district and includes any officer appointed by the Government by notification to exercise all or any of the powers or to perform all or any of the functions of a Collector under this Act;
-(h) "command area” means the area irrigated or capable of being irrigated either by gravitational flow of water or by lift irrigation or by any other method and includes every such area whether it is called ayacut or any other name,
-(i) "competent authority” means the competent authority appointed under sub-section (1) of section 53;
-(j) “construction” with reference to an irrigation work include improvement, extension, repair and maintenance of that irrigation work;
-(ja) `custodian` means any State Government, or any local authority, body Corporate, associations of persons or an individual, who under any law, contract, treaty, agreement, order, judgment or decree has been granted the right to establish, or has established or is running or otherwise operating any dam within the State of Kerala;
-(jb) 'dam' means any artificial barrier including appurtenant work constructed across a river or tributaries thereof with a view to impound or divert water for irrigation, drinking water supply or for any other purpose and unless repugnant to the context, shall include the water spread area;"
-1. Inserted by Act 4 of 2006.
-(k) "distributory system" means and includes-
-(i) all main canals, branch canals, distributory canals or minor canals constructed, maintained and operated for the supply and distribution of water for irrigation;
-(ii) all works, structures and appliances connected with the distribution of water for irrigation; and
-(iii) (iii) all field channels, farm channels and other related channels and structures under a sluice or pipe outlet;
-(l) “drainage system” means channels either natural or artificial for the discharge of waste or surplus water and all works connected therewith or ancillary thereto and includes,—
-(i) escape channels from an irrigation or distribution system and other works connected therewith but does not include works for removal of sewage;
-(ii) all connecting drains and mam drains to dram off surplus water from field drains; and
-(iii) all field drains and related structures under pipe outlet;
-(m) “Farmers Association” means the water users association formed in accordance with the provisions of section 49 and the Water Management and the Utilisation Board constituted under section 90.
-(n) “field channel” means a channel which runs from an outlet in a channel or canal and which conveys or distributes water to blocks of land exceeding five hectares in extent but not exceeding one hundred hectares in extent;
-(o) “field dram” means a channel excavated and maintained by the land holder or by any other agency to discharge waste or surplus water from the land holding under a pipe outlet including drams, escape channels and other similar works existing or to be constructed and includes a channel either existing or under construction or proposed to be constructed by the Government or water Users Association or any other agency for the purpose of discharging waste or surplus water from the command area or a sluice or pipe outlet or from the total ayacut of more than one outlet, as the case may be, including drains, escape channels and such other similar works;
-(p) “financial year” means a period of one year commencing from the first day of April of the year under concern and ending on the 31 st day of March of the ensuing year;
-(q) “financing agency” means any commercial bank or any co-operative bank or credit society or any other financial institution or other organisation established or incorporated as per any statutory provision which is instrumental for lending or financing necessary resources either by way of cash, goods or other services for the operational development and sustenance of the benefited area;
-(r) “Government” means the Government of Kerala;
-(s) “hydraulic basis” means the basis for identifying a viable irrigated area served by one or more hydraulic structures such as head works, distributories, minors and pipe outlets,
-(t) “irrigation” with its grammatical variations includes “drainage” with its corresponding variations;
-(u) “Irrigation Officer” means an officer appointed by the Government to perform all or any of the functions of an Irrigation Officer under this Act;
-(v) “irrigation system” means a major irrigation scheme or a medium irrigation scheme or a minor irrigation scheme,
-(w) “irrigation work” includes,—
-(i) all canals, field channels, reservoirs and tanks, tube wells and filter point wells which are intended or which may be used for the supply, collection, storage or retention of water for agricultural purposes;
-(ii) all works, embankments, structures, supply and escape channels connected with such canals, channels, reservoirs or tanks and spouts installed to supply water,
-(iii) all water courses, which are supplied with water from such canals, channels, reservoirs, tanks or spouts,
-(iv) all drainage works, that is to say, canals, channels, escape channels from a canal or channel, reservoirs or tanks, dams, weirs, embankments, sluices, groynes, field channels, and other works for the protection or benefit of agricultural lands or for the reclamation or dewatering of kole lands, kayal lands, kari lands or such other lands,
-(v) all works intended for preventing or regulating the entry of salt water into agricultural lands;
-(vi) all lands and works in all lands occupied by the Government or a local authority for the purpose of such canals, channels, reservoirs or tanks and all buildings, machinery, fences, gates and other erections on such lands; and
-(vii) any other work which the Government may, by notification, declare to be an irrigation work
-Explanation —For the purposes of this clause, “irrigation work” does not include embankments other than for irrigation purposes and tanks not constructed by the Government, a local authority or any other authority,
-(x) “land holder” means the owner or any other person in lawful possession of any land m the irrigable command area of any irrigation system and recorded as such in the records of Government; ♦ (y) “lift irrigation work” means an irrigation work by which water is supplied or drained for agricultural purposes with the aid of pump sets or other mechanical devices,
-(z) “local authority” means a Municipality constituted under the Kerala 6 Municipality Act, 1994 (20 of 1994) or a Panchayat constituted under the Kerala Panchayat Raj Act, 1994 (13 of 1994),
-(aa) “maintenance” means execution of such works on the irrigation system as are necessary to ensure that the physical system designed to the standards
-(ab) “major irrigation scheme” means a scheme benefiting an irrigable command area of more than ten thousand hectares,
-(ac) “major irrigation work” includes any irrigation work irrigating or useful for the drainage or protection of a cultivable area of over ten thousand hectares of land and any other irrigation work declared by the Government to be a major irrigation work, but shall not include a lift irrigation work;
-(ad) “medium irrigation scheme” means a scheme benefiting an irrigable command area of more than fifteen hectares but less than ten thousand hectares,
-(af) “minor irrigation scheme” means all small schemes benefiting an irrigable command area of not more than fifteen hectares,
-(ag) “minor irrigation work” includes any irrigation work irrigating or useful for the drainage or protection of a cultivable area of not more than fifteen hectares but shall not include a lift irrigation work,
-(ah) “notification” means a notification published in the Gazette;
-(ai) “notified area” means the area notified by Government for any particular purpose,
-(ak) “Punja Special Officer ’ means an officer appointed by the Government under section 31;
-(al) '‘sea mouth” means that part of the river where the never joins the sea;
-(am) “State” means the State of Kerala;
-(an) “stream” means a stream that flows in a temporary channel but not in a valley;
-(ao) “Tahsildar” in relation to any land means the Tahsildar of the Taluk in which that land is situated and includes a Special Tahsildar,
-(ap) “water allocation” in relation to an irrigation system means distribution of water determined from time to time by a competent authority as notified by the Government,
-(aq) “water course” means a river, stream, springs, channel, lake or any natural collection of water other than in a private land and includes any tributary or branch of any river, stream, springs or channel;
-(ar) “water user” means and includes any individual or body corporate or a society or an institution or an association using water for any purpose from a Government source of irrigation. *
-CHAPTER II
-CONSERVATION OF WATER IN WATER COURSES
-
 ## Provision 4
 
 4. Regulation on abstraction of water from water courses—(1) Save as provided in this Act, no person or agency shall abstract water from a water course by installation of any mechanical or electrical device, the capacity of which, in the aggregate, is more than five horse power, or any hose, pipe or other similar device or by any other means except with the previous permission of the officer authorized by the Government in this behalf within whose jurisdiction such device for abstraction of water is installed and subject to such terms and conditions and on payment of such fees, as may be prescribed*
@@ -399,6 +335,9 @@ CONSTITUTION OF DAM SAFETY AUTHORITY 57 Constitution of Dam Safety Authority—(
 
 65. Annual Report—The authority shall prepare, in such form and at such time in each financial year as may be prescribed, its annual report, giving a full account of its activities during the previous financial year and submit a copy thereof to the Government. 66 Accounts and audit—The accounts of the authority shall be maintained and audited in such manner as may be prescribed and the authority shall furnish, to the Government, before such date as may be prescribed, its audited copy of account together with the auditor’s report thereon. 67 Annual report and auditors report to be laid before the Assembly.— The Government shall cause the annual report and auditor’s report to be laid, as soon as may be after they are received, before the Legislative Assembly. 68 Members of the Authority to be public servants—All members, officers and employees of the Authority shall, when acting or purporting to act in pursuance of the provisions of this Act or of any rule or regulation made & there under, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 1. Inserted by Act 4 of 2006.
+
+## Provision 68A
+
 68A. Protection of action and immunities from challenge etc.- (1) No suit, prosecution or other legal proceedings shall lie against the Authority or against any officer or employee in respect of anything which is done in good faith or intended to be done in the discharge of official duties under this Act.
 (2) No civil court shall have jurisdiction to settle, decide or deal with any question of fact or to determine any matter which is by or under this Act required to be settled, decided or dealt with or to be determined by the Authority under this Act. 69 Power of the Authority to make regulations —The Authority may, by notification, make regulations not inconsistent with this Act and the rules made there under to carry out the provisions of this Act.
 CHAPTER XIII
@@ -417,10 +356,6 @@ PENALTIES 70 Penalties—(1) Whoever contravenes the provisions of sub-section (
 (e) intentionally corrupts or fouls water of any irrigation work so as to render it less fit for the purpose for which it is ordinarily used; or
 (f) destroys, defaces, removes or alters any level marked or water gauge or any other mark or sign fixed in an irrigation work shall, on conviction, be punished with imprisonment for a term which may extend to one year or with fine which may extend to five thousand rupees, or with both.
 70A. Special Jurisdiction of Magistrate:- Not withstanding anything contained in sub- section (2) of section 29 of the Code of Criminal Procedure,1973 (Central Act 2 of 1974), a Judicial Magistrate of the First Class shall be empowered to impose a fine which may extend to two lakh rupees for the offences punishable under this act.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 71
 
@@ -558,8 +493,4 @@ THE SCHEDULE PART A
 1. Inserted by Act 4 of 2006. Sl.No. Name of Dam Year of Full Reservoir Level Fixed. completion
 1. Mullaperiyar 1895 41.45 m (136 ft.) from the deepest point of the level of Periyar river at the site of the main dam. 2 Kundala 1947 1758.70 m MSL 3.. Malampuzha 1955
 115. 06 m MSL 4. Mattupetty 1956 1599.59 m MSL 5. Walayar. 1956 203.00 m MSL 6. Vazhani 1957 62.48 m MSL 7. Semgulam 1957 847.64 m MSL 8. Peringalkutha 1957 423.98 m MSL 9. Peechi 1958 79.25 m MSL 10 Neyyar 1959 84.75 m MSL 11. Meenkara 1960 156.36 m MSL 12. Kallarkutty 1961 456.59 m MSL 13. Ponmudy 1963 707.75 m MSL 14. Sholayar Main 1965 811.69 m MSL 15. Anayirankal 1965 1207.01 m MSL 16. Thunakadavu 1965 539.50 m MSL 17. Chulliyar 1966 154.11 m MSL 18. Parambikulam 1966 556.26 m MSL 19. Kakki 1966 981.46 m MSL 20. Mangulam 1966 77.87 m MSL 21. Aruvikkara 1933 46.63 m MSL 22. eruvarippallam 1963 539.50 m MSL
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
 

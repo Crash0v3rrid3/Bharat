@@ -70,19 +70,6 @@ Provided that the managing director shall exercise his powers subject to the sup
 (ii) in relation to a firm, means the beneficial interest held therein by an individual or his spouse or minor child, whether singly or taken together, which represents more than ten per cent. of the total capital subscribed by all the partners of the said firm;
 (o) all other words and expressions used herein but not defined and defined in the Companies Act, 1956 (1 of 1956), shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Provisions/central/1981-the-export-import-bank-of-india-act-b9f52b3096-c412656eb47c#Provision 3]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 3]]
-- [[Provisions/central/1989-the-small-industries-development-bank-of-india-act-48c5cce734-4722760227e6#Provision 3]]
-- [[Provisions/central/2021-the-national-bank-for-financing-infrastructure-and-development-act-913968f2f1-7ce27d8d8e0c#Provision 29]]
-- [[Statutes/central/2021-the-national-bank-for-financing-infrastructure-and-development-act-913968f2f1-7ce27d8d8e0c]]
-
 ## Provision 5A
 
 5A. Act to override memorandum, articles, etc.—Save as otherwise expressly provided in this Act,—
@@ -467,10 +454,6 @@ Provided that every Regional Rural Bank shall also furnish a copy of the said re
 (8) Notwithstanding anything contained in this section, if the Reserve Bank is satisfied, on an application in writing by the defaulting banking company, that the banking company had sufficient cause for its failure to comply with the provisions of *** sub-section (2A), the Reserve Bank may not demand the payment of the penal interest.
 Explanation.—In this section, the expression “public holiday” means a day which is a public holiday under the Negotiable Instruments Act, 1881 (26 of 1881).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 42]]
-
 ## Provision 25
 
 25. Assets in India.— (1) The assets in India of every banking company at the close of business on the last Friday of every quarter or, if that Friday is a public holiday under the Negotiable Instruments Act, 1881 (26 of 1881), at the close of the business on the preceding working day, shall not be less than seventy-five per cent. of its demand and time liabilities in India.
@@ -609,10 +592,6 @@ Explanation.—For the purposes of this section, the expression “banking compa
 35AA. Power of Central Government to authorise Reserve Bank for issuing directions to banking companies to initiate insolvency resolution process.—The Central Government may, by order, authorise the Reserve Bank to issue directions to any banking company or banking companies to initiate insolvency resolution process in respect of a default, under the provisions of the Insolvency and Bankruptcy Code, 2016 (31 of 2016).
 Explanation.—For the purposes of this section, “default” has the same meaning assigned to it in clause (12) of section 3 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016).
 
-**Citation candidates**
-
-- [[Statutes/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48]]
-
 ## Provision 35AB
 
 35AB. Power of Reserve Bank to issue directions in respect of stressed assets.—(1) Without prejudice to the provisions of section 35A, the Reserve Bank may, from time to time, issue directions to any banking company or banking companies for resolution of stressed assets.
@@ -642,11 +621,6 @@ Explanation.—For the purposes of this sub-section, any provision conferring an
 (v) require the banking company to make, within such time as may be specified in the order, such changes in the management as the Reserve Bank may consider necessary ***.
 (2) The Reserve Bank shall make an annual report to the Central Government on the trend and progress of banking in the country, with particular reference to its activities under clause (2) of section 17 of the Reserve Bank of India Act, 1934 (2 of 1934), including in such report its suggestions, if any, for the strengthening of banking business throughout the country.
 (3) The Reserve Bank may appoint such staff at such places as it considers necessary for the scrutiny of the returns, statements and information furnished by banking companies under this Act, and generally to ensure the efficient performance of its functions under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 17]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 18]]
 
 ## Provision 36A
 
@@ -824,7 +798,6 @@ Provided that the High Court may, for sufficient reasons, grant relief under thi
 
 **Citation candidates**
 
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 42]]
 - [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 37]]
 
 ## Provision 38A
@@ -1263,11 +1236,6 @@ Provided that—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
-
 ## Provision 52
 
 52. Power of Central Government to make rules.—(1) The Central Government may, after consultation with the Reserve Bank, make rules to provide for all matters for which provision is necessary or expedient for the purpose of giving effect to the provisions of this Act and all such rules shall be published in the Official Gazette.
@@ -1385,10 +1353,6 @@ Provided that nothing in clause (b) of sub-section (1) shall be deemed to prohib
 (ii) a co-operative bank which has come into existence as a result of the division of any other co-operative society carrying on business as a co-operative bank, or the amalgamation of two or more co-operative societies carrying on banking business at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965) or at any time thereafter; from carrying on banking business until it is granted a licence in pursuance of this section or is, by a notice in writing, notified by the Reserve Bank that the licence cannot be granted to it.
 (ii) sub-section (3A) shall be omitted;
 (iii) in sub-section (4), in clause (iii), the words, brackets, figure and letter “and sub-section (3A)” shall be omitted; - ).
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-national-co-operative-development-corporation-act-78a4611456-15d3dee9b867#Provision 3]]
 
 ## Provision 22A
 

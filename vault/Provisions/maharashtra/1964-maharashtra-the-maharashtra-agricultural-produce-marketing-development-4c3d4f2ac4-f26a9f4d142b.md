@@ -298,10 +298,6 @@ Provided that this period of six months may be extended, from time to time by th
 (3) If, in the election of a Chairman or Vice-Chairman, there is an equality of votes, the result of the election shall be decided by lots to be drawn in the presence of the officer presiding in such manner as he may determine.
 (4) In the event of a dispute arising as to the validity of the election of a Chairman or Vice-Chairman, the Collector, or as the case may be, the District Deputy Registrar, if he is the presiding officer, shall decide the dispute himself, and in any other case, the officer presiding shall refer the dispute to the Collector or as the case may be, the District Registrar for decision. The decision of the Collector, subject to an appeal to the Commissioner appointed under section 6 of the Maharashtra Land Revenue Code, 1966 and the decision of the District Deputy Registrar, subject to an appeal to the Divisional Joint Registrar of Co-operative Societies shall be final; and no suit or other legal proceedings shall lie in any court in respect of any such decision. Maharashtra Agricultural Produce Marketing: Mah. XX (Development and Regulation) Act, 1963.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 6]]
-
 ## Provision 23
 
 23. Resignation of Chairman and Vice- Chairman.—(1) The Chairman may resign his office by writingu nder his hand addressed to the Director; and the resignation shall take effect from the date it is accepted.

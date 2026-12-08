@@ -42,3 +42,7 @@ Provided further that, subject to the preceding proviso, anything done or any ac
 THE SCHEDULE See section 3 (2A) Part A Acts not extended to Manipur by this Act Year Number Short Title 1 2 3 1866 XXI The Converts’ Marriage Dissolution Act, 1866 1872 XV The Indian Christian Marriage Act, 1872 1879 XVIII The Legal Practitioners Act, 1879 Part B Acts extended to Manipur by this Act as from the commencement of the Union Territories’ (Laws) Amendment Act, 1956. Year Number Short Title Amendment (if any) 1 2 3 4 1873 X The Indian Oaths Act, 1873 In section 1, for the second paragraph, the following paragraph shall be substituted, namely:—“It extends to the whole of India except the State of Jammu and Kashmir*.” 1882 IV The Transfer of Property Act, 1882. 1887 VII The Suits Valuation Act, 1887. 1898 V The Code of Criminal Procedure, (1) In section 1, in sub-section (2), the words “and the Union 1898. territory of Manipur” shall be omitted, and
 (2) in section 93A, in sub-section (1), the words “or in the Union territory of Manipur” shall be omitted. 1908 V The Code of Civil Procedure, In section 1, in sub-section (3) the word “and” at the end of 1908. clauses (c) and clause (d) shall be omitted. 1925 XXXIX The Indian Succession Act, 1925.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/state-delhi/6586845d82c62f79-a889de3bee1b#Provision 7]]
+

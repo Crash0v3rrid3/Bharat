@@ -11,10 +11,125 @@ Original: [[Statutes/bihar/1997-bihar-the-bihar-self-supporting-cooperative-soci
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 9
+
+9. Bye-Laws.- (1) Except on such specific matters which the Act has provided the functioning of every Cooperative Society shall be regulated by its bye-laws subject to the provisions of this Act.
+(2) The bye-laws of the Cooperative Society may provide for the following matters
+(a) the name, address and area of operation of a Cooperative Society,
+(b) the objectives of the Cooperative Society explicitly (Stated as a common central need of the members),
+(c) the Cooperative principles as described in section 3,
+(d) the services to be provided to its members,
+(e) eligibility for obtaining membership,
+(f) procedure for obtaining membership,
+(g) conditions for continuing as member,
+(h) the time limit before which a potential member must seek and obtain membership in order to continue to use the services of the Cooperative Society.
+(i) procedure for withdrawal! transfer of membership, U) procedure for termination and cessation of membership,
+(k) rights of members, (I) fixation of minimum performance required annually of each members vis-à-vis use of services, financial commitments and participation in meetings in order to be eligible to exercise the rights of membership including the right of vote.,
+(m) the consequences of default in payment of any sum due by a member,
+(n) the nature and amount of capital, it any, of the Cooperative Society,
+(o) the maximum capital to which a single member can subscribe,
+(p) the nature and extent of the liability of the members for the debts contracted by the Cooperative Society,
+(q) the sources and types of funds to be raised by the. Cooperative Society,
+(r) the purposes for which the funds may be applied,
+(s) the extent and conditions under which deposits, loans, debentures and other funds may be mobilised,
+(t) the condition and purposes for which state aid and aid form other financial institutions may be sought and obtained,
+(u) the manner of disposal of surplus,
+(v) the constitutions of various funds, reserves and their purpose,
+(w) the manner of convening general and other special meeting and quorum thereof,
+(x) the frequency of general meetings,
+(y) the role of general body and the matters to be placed before the general body,
+(z) the manner of amending bye-laws,
+(aa) the procedure for conducting elections,
+(bb) the procedure for conducting election in case the Cooperative Society fails to do so,
+(cc) the size and constitution of the board,
+(dd) eligibility for becoming director,
+(ee) conditions for retaining directorship,
+(if) the tenure of the directors, chairperson and other office-bearers,
+(gg) the procedure for removal of directors and for filling of vacancies,
+(hh) the manner of convening board meetings and quorum,
+(ii) the frequency of board meetings,
+(jj) powers and functions of the board,
+(kk) powers and functions of office-bearers including chair-person, (II) Powers and functions of the Chief-Executive,
+(mm) Penalties for acting against the interests of members and for non- fulfillment of duties by members, directors and staff,
+(nn) the appointment and role of auditor and procedure for conduct of audit where the Cooperative Society fails to make necessary arrangements and time limit for audit compliance,
+(oo) the authorisation of an officer or officers to sign documents and to institute roceedingsoflbehalfOtheC0oPerati'1e and defend suits and other legal p society,
+(pp) the terms on which a Cooperative Society may deal with non-members,
+(qq) the terms on which a Cooperative Society may associate with other Cooperative Societies,
+(rr) the terms on which a Cooperative Society may deal with organizations other than Cooperative Societies,
+(ss) the rights, if any, which the Cooperative Society may confer on any Cooperative Society or other federations and the circumstances under which these rights may be exercised by the federations,
+(tt) the manner of disposal, of funds if the Cooperative Society is under liquidation,
+(uu) the accounting year for the Cooperative Society,
+(vv) transfer of shares and interest in the name of a nominee in case of death of a member,
+(ww) the manner of dissolution of the Cooperative society,
+(xx) restriction, if any, on service to non-members,
+(yy) organize self-help, groups of people living in its area to conduct education and training programme.
+(zz) Special measures for women, scheduled castes and scheduled tribes and other weaker sections including provision for their representation of the board. Cooperative Society may amend any of the Amendment of bye-laws. —(1) A provisions of its bye-laws by a resolution of its general body, or by the representative of general body, where this exists of a majority of two-third members having voting right:
+Provided that no such resolution shall be passed unless atleast twenty clear days of written notice of the meeting has been given along with a copy of the proposed amendment to each member of the general body or representative general body, as the case may be, and such notice and proposed amendment is also displayed on the notice board of the Cooperative Society for a period of twenty days immediately preceding the date of the meeting:
+Provided further that the representative general body shall not alter any provision in the bye-laws relating to its own constitution and powers. An application for the registration of the amendment shall be submitted to the
+(2) Registrar within a period of thirty days from the date of resolution. Every application submitted to the Registrar shall be signed by the chair-person
+(3) and two members of the board and shall be accompanied by the following particulars:-
+(a) a copy of the resolution adopting the amendment,
+(b) the date of the general meeting at which the amendment was approved,
+(c) the date of the notice issued for the general meeting the total number of members on the rolls of the Cooperative Society having
+(d) the right of vote on the date of such general meeting. the number of members having the right of vote present at such general
+(e) meeting, and
+(f) the number of members who voted for the resolution.
+(4) The Registrar, if the proposed amendment is in consonance with the provisions of the Act, shall register the amendment within a period of ninety days from the date of receipt of the application.
+(5) The Registrar shall forward to the Cooperative Society within a period of fifteen days after registration, a copy of the registered amendment together with a certificate signed and sealed by him, and such certificate shall be conclusive proof that the amendment has been duly registered.
+(6) The Registrar, if the proposed amendment is not in consonance with the provisions of the Act, Shall communicate the order of refusal together with the reasons therefore to the Cooperative Society within a period of ninety days from the date of receipt of the application: Provide that no order refusing to register the amendment shall be passed except after giving the Cooperative Society an opportunity of making its representation.
+(7) Where no order of refusal is communicated sub-section (6) within the period specified in that sub-section, the amendment, shall be deemed to be registered, and in that event the Registrar shall send a certificate of deemed registration and the original copy of deemed registered amendment signed and sealed by him within a period of one month.
+
+## Provision 13
+
+13. Creation of new organization with others.-Cooperative Society and any other organisation or organisation requires the creation of a new organisation, the new organisation may be registered as a company or a public society, a appropriate for the fulfillment of the objective with which it was created.
+CHAPTER—IV A Cooperative Union shall be registered
+
+## Provision 14
+
+14. Cooperative Union/ Federations.- (1) in the State under this Act and it shall be known as the State Cooperative Union of Bihar. The Cooperative/Union shall be constituted consisting of the Cooperative Federations and such Cooperative Societies as are not the members of any Cooperative Federation. Cooperative Federations consisting of Primary and Central Cooperative
+(2) Societies having same nature of objects may be established and shall be eligible for registration under this Act:
+Provided that there shall be only one federation in the State for a class of primary and Central Cooperative Societies having same mature of objects. For servicing their constituents and in accordance with their bye-saws,
+(3) Union/Federations may perform the following functions:-safeguard the observance of the Cooperative principles,
+(a) promote and organize Cooperative Societies and for this purpose frame model
+(b) bye-laws and guide lines for framing various regulations and policies for consideration by Cooperative Societies,
+(c) Provide Cooperative training, education and information and propagate Cooperative principles,
+(d) undertake research and evaluation and assist in preparation of perspective development plans of member Cooperative Societies,
+(e) promote harmonious relations between member Cooperative Societies.
+(f) help member Cooperative Society in the settlement of dispute among themselves and between a Cooperative Society and its members,
+(g) represent the interests of member Cooperative Societies,
+(h) undertake business services on behalf of its members,
+(i) provide Cooperative and management development services to member Cooperative Societies including participation in board meetings where invited,
+(j) to prepare a panel of auditors and ensure timely conduct of annual audit in member Cooperative Societies,
+(k) ensure timely conduct of election in member Cooperative Societies, (I) assist member Cooperative Societies in regular conduct of general meeting,
+(m) evolve code of conduct for observance by member Cooperative Societies,
+(n) evolve viability norms for member Cooperative Societies,
+(o) provide legal aid and advice,
+(p) assist member Cooperative Societies in organising self-help groups of people living in area,
+(q) provide any other services, at the behest of member Cooperative Societies.
+(4) (a) A federation may request the board of a member Cooperative Society to convene a general body meeting of its members and shall request the board to do so where at least ten percent of the members of the member Cooperative Societies have requested the federation to do so.
+(b) The requisition shall contain the items to be included in the agenda and these shall be dealt with at the general body meeting. The board of the member Cooperative Societies shall convene such a meeting
+(c) thirty days of receipt of the requisition.
+(d) Where a member Cooperative Society fails to convene a general meeting within thirty days of receipt of a requisition to do so by a Federation, the board of the Federation may themselves call such meeting for dealing with such items as included in the requisition.
+(5) (a) General body of Federation shall consist of the delegates from the member Cooperative Societies. The chair-person of a Cooperative Society shall ordinarily by the delegate of
+(b) the next tier of Cooperative Society:
+Provided that if the chair-person is unable to represent owing to illness or other unavoidable reasons, he may nominate the Chief Executive or any other member of the board to be the delegate.
+(c) The delegate shall continue to represent his Cooperative Society in the next tier of Cooperative Society, Federation! Union as long as he remains in office in the member Cooperative Society.
+(6) The Cooperative Union may-
+(i) create and maintain the Cooperative education fund,
+(ii) represent the interest and welfare of all types of Cooperative societies at the district and State level.
+(iii) Promote new forms of Cooperative enterprise,
+(iv) undertake experimental projects towards the application of Cooperative ideology.
+(v) Liaison on half of and amongst Cooperative Societies, and
+(vi) serve as a date bank on Cooperation,
+CHAPTER-V
+
 ## Provision 15
 
 15. Mobilisation of funds. — A Cooperative Society may mobilize funds in the shape of share capital, deposits, loans and other contributions from its members to such extent and under such conditions as may be permissible under the bye-laws of the Cooperative Society:
 Provided that at the time of dissolution of a Cooperative Society the amounts due to the members shall be settled only after settlement of due to others.
+
+## Provision 16
+
 16. Restriction on borrowings.- (1) A Cooperative Society may mobilise debentures, deposits, raise loans and receive grants from external sources to such extent and under such conditions as may be specified in the bye-laws. Deposits and loans raised form external sources, however, shall at no time exceed ten times the sum of member funds and organisational reserves less accumulated deficit, if any. Cooperative Society may accept funds/guarantees from the government of
 (2) A other financing institution for the fulfilment of its objectives on such terms and conditions as are mutually contracted, upon and such conditions may include the right of the government or other financier to nominate one expert on the board.
 
@@ -22,6 +137,9 @@ Provided that at the time of dissolution of a Cooperative Society the amounts du
 
 17. Restriction on holding of equity. — (1) No member in a primary Cooperative Society shall, at anytime, hold more than one-tenth of the paid up eqaity capital.
 (2) No Cooperative Society shall accept funds from the government by way of equity.
+
+## Provision 18
+
 18. Disposal of surplus.- (1) In any year, a Cooperative Society shall, out of the surplus arising from transactions with members in that year, make deferred payment to members as patronage rebate, an amount not exceeding twenty-five percent of surplus and make payment of dividend on share capital not exceeding fifteen percent of surplus divided into the members according to their shares.
 (2) The balance surplus accruing from members and the entire surplus accruing from transactions with others, shall be utilized in the following manner:-
 (a) not less than twenty-five percent shall be transferred to a statutory reserve fund,
@@ -30,6 +148,9 @@ Provided that at the time of dissolution of a Cooperative Society the amounts du
 (d) bonus shall be paid to employees in accordance with the decision of the general body,
 (e) not less than five percent may be transferred towards a common good fund whose purpose is approved by the general body,
 (f) not more than five percent may e paid as contribution for any purpose connected with the development of the Cooperative movement.
+
+## Provision 19
+
 19. Management of Deficit.- (1) Where a Cooperative Society is left with a deficit in any given year, the board shall place before the general body in the first following annual gen4era meeting, a detailed report on the causes of deficit and the manner in which the deficit is proposed to be met.
 (2) The general body of the Cooperative Society shall decide to have the deficit covered by setting it off against the amounts available in the deficit cover fund, and/ or by debiting the deficit to the account of the members in proportion to the services they had availed or were expected avail of the Cooperative Society during the year.
 
@@ -37,6 +158,9 @@ Provided that at the time of dissolution of a Cooperative Society the amounts du
 
 20. Resenie and other funds. — (1) A Cooperative Society may create statutory reserves and other funds for the promotion of the objects of the Cooperative Society.
 (2) Reserves and other funds shall be used for the purpose for which they were created when necessary but otherwise may be used in the business of the Cooperative Society.
+
+## Provision 21
+
 21. Investment of fund outside the business.- Such of its funds as are not needed for us by a Cooperative Society may be invested or deposited outside its business-
 (a) in any union! federation of which it is a member,
 (b) in a local Cooperative bank,
@@ -50,6 +174,9 @@ Provided that at the time of dissolution of a Cooperative Society the amounts du
 22. Restriction on contribution. — No Cooperative Society shall make a contribution either in money or in kind, either directly or indirectly to an organisation that has as an object the furtherance of the interests of a political party of any religious faith.
 CHAPTER— VI
 (1) Any person, who needs the services of the Cooperative
+
+## Provision 23
+
 23. Membership.-Society, accept the responsibilities of membership and fulfils such other Conditions as may be specified in the bye-laws of the Cooperative Society. May be admitted as a member: Provide that the Cooperative Society is in position to extend its services to the applicant and that the applicant is not already a member of a Cooperative Society registered under this Act, or the Bihar Cooperative Societies Act, 1935 providing the same or similar services.
 (2) Membership shall be available without any discrimination on grounds of sex. Admission of members and removal from membership shall be made in
 (3) accordance with the procedure specified in the bye-laws only by an elected board or by the general body where such an elected board does not exist for the time being. No Cooperative Society Shall, without Sufficient cause, refuse admission to any
@@ -59,6 +186,9 @@ CHAPTER— VI
 (7) including the right to vote, only on fulfilment of such conditions as may be laid down from time to time in the bye-laws: Provide that a person shall have been a member for at least one year before being eligible to exercise the right of vote:
 Provided further that the above proviso shall not apply to the promoter members in the first year of registration of a Cooperative Society. — A Cooperative Society's services
 24. Restriction on services to non-members. shall ordinarily by available only to members unless otherwise provided in the bye-laws. the provisions of this Act and the bye-laws the
+
+## Provision 25
+
 25. General Body.- (1) Subject to ultimate authority of a Cooperative Society shall vest in its general body.
 (2) Where a Cooperative Society so desires, its bye-laws may provide for a representative general body drawn from the members to be constituted in such a manner and with such functions as specified in the byelaws.
 Provided that the representative general body shall not have the right to amend the bye-law of the Cooperative Society except those in relation to which the bye-laws have delegated the power of amendment to the representative general body.
@@ -87,6 +217,9 @@ Provided that the representative general body shall not have the right to amend 
 (w) note of admission and termination of members,
 (x) dissolution of the Cooperative Society.
 (y) such other functions specified in the bye-saws.
+
+## Provision 26
+
 26. Board.- (1) The general body of a Cooperative Society shall constitute a board in accordance with the bye-laws.
 (2) The size of the board shall be in accordance with the bye-laws. Chief Executive shall be an ex-officio member of the board.
 (3) In addition to such criteria as may be specified in the bye-laws, a person shall be ineligible for being chosen as a director, if he-
@@ -108,6 +241,9 @@ Provided that the representative general body shall not have the right to amend 
 (a) act honestly and in good faith and in the best interests of the Cooperative Society, and
 (b) exercise such due care, diligence and skill as a reasonably person would exercise in similar circumstances.
 (8) A director or employee who is guilty of misappropriation, breach of trust or any other omission or commission resulting in loss to the Cooperative Society, shall be personally liable to make good that loss, without prejudice to such criminal action to which he is liable under the law.
+
+## Provision 27
+
 27. Powers and functions of the board.- (1) The board shall in accordance with the bye-laws, be the authority to-
 (a) admit and terminate membership.
 (b) elect the chair-person and other office-bearers,
@@ -128,9 +264,15 @@ Provided that the representative general body shall not have the right to amend 
 (a) have a second vote in the event of equality of votes on any matter being
 (b) decided upon by the board except in matter of election. exercise such other powers as delegated by the board specified in the policies
 (c) framed or resolutions adopted by the board. The term of office of the director of the board, or where the
+
+## Provision 28
+
 28. Term of office.-bye-laws provide for retirement of directors by rotation, the term of office of the individual five director, shall be for such period as specified in the bye-laws but shall not exceed years form the date of assumption of office:
 Provided that the term of office can be terminated by the general body at is meeting by a majority of members with right of vote;
 Provided further that the first board shall not exceed twelve months from the date of registration of the Cooperative Society. The conduct of elections to the board of a Cooperative Society
+
+## Provision 29
+
 29. Elections.- ( ) shall be responsibility of the incumbent board. Election shall be conducted in the manner specified in the bye-laws before the
 (2) term of office of the outgoing directors comes to an end. The election of the directors shall take place at the general body meeting.
 (3)
@@ -160,6 +302,9 @@ Provided that a Cooperative Society may take personnel on deputation from other 
 (2) An officer of the government shall not either during the course of his service with the government or for a period of three years thereafter, serve in any capacity with any Cooperative Society.
 CHAPTER — VII
 INFORMATION
+
+## Provision 32
+
 32. Accounts and records to be maintained. -
 (1) Every Cooperative Society shall keep at its registered office the following accounts and records
 (a) a copy of this Act with amendments made from time to time,
@@ -371,51 +516,10 @@ MISCELLANEOUS
 (2) Should any doubt arise as to the construction and interpretation of any provision of this Act, the same may be referred to the Registrar of the state Government for decision. _____ TfREr9T s.lI —g/i0fifl (ffT)— 20/97/1891 f1lc1'— 31051997,-1i lc) ct) fttf 1996 (fi 1l 2, 1997) T4 d cl ftIRT R1 I I — 52 bt ll I (i) Tf LT 4cI Tf kT icT Th II { () cl T1 T i JTTT I fR tfT ffT /— ___ dIcI Cl-)I &fT fm
 5. -TRT-30 (3) 3T21cI 'IT cI1 PT c c1NIc1 ClI1) 31TT c ( f r 3Tc T1R fi ni
 
-## Provision 12
-
-12. Repeal and Savings. — (1) The Bihar Cooperative Societies (Amendment) Second Ordinance, 1989 (Bihar Ordinance no. 24 of 1989) is hereby repealed.
-(2) Notwithstanding such repeal anything done or any action taken in exercise of any power conferred by or under the said Ordinance shall be deemed to have been done or taken in exercise of the powers conferred by or under this Act as if this Act were in force on the day which such thing or action was done or taken. f;l +i tOO-4O fT!tcJI,k. 3TQik,uI 3TET IE c1cbId 1 -10 1935 (2To) (Q - 400) Uc-1I, -TEIT, 22 r? 2013 1R-T fPiT1T alf:Jq; 22 2013 o 0ft0-1-9/2O13/f 81—lR fIT9 4.f iiqrftr fHR.r 3rff141 fmiT Tflr t"-r f1i'b 15 rj, 2013 T 391TtT, )(1 T-Rfl1TtUT ff 411 i;4 3rKF. ik cr lr FT, fr I dJ,j (MBTc.lttul), 22 4 2013 2 15i( 31f TtPT, ) *ciicii 'ict,i' i1kf (MMT) 31ffPT I6I' '1Ick't '164'I' I11i 311Tt, ' T iMT cl * fT fi1j I 3TI1Ii f nf ifi, jj cljc, fu *cui c1ii&11g cp Thi 3t) T ifIt * 1cbl -~)f' 1T?I. ld bc jl, ic iIcP 1iu ici, lIPIcp rii 1cN 3—lH 3ft 3* Tt fT 3cc1I 4lTf (fIT9t MIT9) 31Iff. 2011 ? _____ fi <1Iq14-61 '16cbl't 9ThiI &trfPR, 1996 'L1T1 4iUkIs * ___ i fR 'I's IT9_11c II FPcf 9i
-
-## Provision 8
-
-8. fR 3d1fP, E1T1-33 MI19 I - 3ttiR E k -f fb Th—
-(ni) q—tiii (i) fi1i1id ii sjfirfi "(i) icii aTfTEl 1tElT fbi -fl -ElcII 1El fi!T *.iicici' ('rfm * &&'T Eli! !i!T cI'kl E1 ElT 3TfTElP 'IIf I cic f t—i!T fki i—i a-m tuc tw i'r tt—im (i) 11PIF 1?f fkii 3TUT ti ElT ¶F1T9 ifR ii f?r iirn I" ' '(.jcj I" (3fl) 22 2013 5 fi' iffi, 1997 RT-35 5T uq — ' cç r—s ffftg ir rfwrfm irffiift, zirr— "35 c1I1cl) 1 ciI qv<I I i5cpI ififi, 1I5 fti 1I 1)ct. fk1Ti * 9TiT Ii fc1i i1c' ift f1115ic f TFf () CPICL4' 51 rf ftt; () (TI) 'iiii lrzi i'1 I lI 4-iIc 3TtT* lcI-1 iiir (Ti) () f-i. i fkT?rt.I *1t1Icl-T3t TIf1r b-ui uj; (Ti) fkFTi si'i 3r1jrT cf 3F1 i'i ?t 3TfTfTI f rrmiri qr 31I1c1' I"
-
 ## Provision 10
 
 10. fR 3Tftfrzp 2, 1997 TRT-41 * I 9 TRJ-41. j I —. qç TRT-41 K fI'-lR1d 9 TFT-41II5 1:Q.TIf?r IY i1TTf. T:— "41i. 31l'1iI5P'T i &1iuii — (i) ici,il ifrffi * 'ic 1E' T lift 3ff 1T TTi f 'i5ct,i'a ftft r 'i'.ri i'cpI' 15Ilc1l 3T.TII TiJ 17 T c'f'IIc1I 3cI4lfl zcb 1F 3T2TZ11 &fPT, fi i j 311tfI'li fr e1I4c1I 3TT1T jc- l f 3liPT liR, -(cbh'JI frRr 31TkT iI I 3T9f 3TI1 E 11L. 'Ucb1 31ft1I9cf cb4U 3i FT7.SIcp rrf.TT icp jftft rJi I1T qIqp cp IT cpi' Tf1If ffiTT 1949 l 1li1Ti 5': tR 3fr 5T cbIl cp JT c I1ftI l 3fl7jTfUJ l 3r1Tl5T15 3rrfi t 3fr 11 f fir 5T cbiI. 1i CI 'dCbI' TIrRI 1 3Jf)ç (Uf
 (2) lbrZ '1tflc4-f W1TT 3Ti-1T1 * 3T9 fri frftiff &if 'isc.1 fft l fict4-f 31TlWN 41jf T2.1T fciWci b M6M1 ?FiT cbIhIT *ift 'I1 I
 (3) t-wi (2) 3T ftIJi rP &1 1lT 1 JT ftzfff T if&1 iii c j5chI. ftfi * f 3fr?r 1TT cb'IT I IPJcT rrlrfr icil 'i1ift itc'i rk '1'i ri
 (4) 31ftfT, 11CIc' I1I1 l ii—f 3J9 6 l I5 fff 2TT IPictI fr cb (f: qTi 3JfUJ I &fTioT cI-1 iiq li T1 I"
-
-## Provision 7
-
-7. Amendment in Section - 29 oft/me Bihar Act 2 of 1997. — Tn Section - 29 of the said Act shall be amended as follows, namely —
-(a) Sub-section (I) shall he substituted by the following, namely -"(1) The Bihar State Election Authority constituted shall be responsible for the conduct of elections of the board of a Co-operative Society under The Bihar State Election Authority Act, 2008.
-(b) Sub-section (2) shall be substituted by the following, namely -"(2) The election shall he conducted before the expiry of term of the outgoing director by the Bihar State Election Authority in the manner specified under the provisions of the Bihar State Election Authority Act, 2008 and Rules made there under and as per the provisions of the Bihar Self-Supporting Co-operative Societies Act, 1996 and Rules made there under."
-(c) Sub-section (3) shall be deleted. 8. In the said Act Section-33 shall he amended as follows, namely —
-(a) Sub-section (I) shall be substituted by the following, namely -"(1) A Co-operative Society shall get its accounts audited by Auditor from a Panel approved by State Government or the authority authorized by the State Government. at least once in every financial year. Such Auditor shall either be Chartered Accountants within the meaning of Lhc Chartered Accountants Act, 1949 or from the office of the Registrar. The minimum educational qualification of the Auditors from a panel approved by State Goveinment or an authority authorized by the State Government shall he Graduate (with Mathematics) or commerce Graduate from any approved university. Such Auditor or Chartered Accountants firm shall he required to have at least three years of audit experience. Only such Auditor or Chartered Accountants firm shall be eligible for the audit of the accounts of Co-operative Society."
-(b) Sub-section (4) shall be substituted by the following, namely -"(4) The audit of the accounts of every Co-operative Society shall he done by the Auditor or Chartered Accountant firm in the manner specified under sub-section (I). appointed by the General Body of Co-operative Society. The remuneration of the Auditor shall be fixed by the General Body;
-Provided that if the audit is done by the Auditor from the office of the Registrar. Co-operative Societies shall pay the audit fee fixed by the Registrar."
-(c) Alter sub-section (10) the following new sub-section (II) shall be added, namely "(II) Apex Co-operative Society with the approval of General Body shall compulsorily submit the Audit Report, after the audit of the Statement of Accounts, to the Registrar within thirty days so that the report niay he placed in the Legislature through State Government in accordance with the procedure laid down by the State Government for this purpose." 9. shall he substituted by the following, namely -"35. Filing Annual Statements of Accounts. - Every Co-operative Society shall file Annual Statement of Accounts before the Registrar within six months of the end of financial year which shall include following subjecis:
-(a) Annual Report of the activity:
-(b) Audited Statement of the Accounts;
-(c) Plan to deal with the surplus as approved by General Body;
-(d) List of the amendments done, if any. in the Bye-laws of the Co-operative Society;
-(c) Declaration relating to the conduct of election, il due, and date for the arrangement of General Body meeting:
-(1) Any other information notified by Registrar, if required to carry out any nI the provisions of the Act." 10 JIiic (3flTrcRuT), 22 dl$ 2013 said Act after Section -41 the following new Section - 41A shall he inserted, namely -"41A. Supersession of the Board' by the Tribunal. - (I) If in the opinion of the Tribunal, upon the receipt of application from the member of the Co-operative Society, the Board of any Co-operative Society, where loan or financial aid has been provided by the State Government or loan has been provided on Government guarantee. is persistently making defaults or is negligent in the performance of the duties imposed on it by this Act, the ules or the Bye-laws. or conducted against the interest of its members or there is salemate in the formation or functioning of the Board, he may, after giving opportunity to the managing committee to state its objection. if any, by order with reasons in writing supersede the Board of the Co-operative Society for a period nor exceeding six months. The members of the Boards of societies SO superseded shall not be eligible for reelection for live years from the date of supersession. Tribunal shall record every order passed under this section in writing and inform the concerned Co-operative Society through registered post:
-Provided that in case of Co-operative Society carrying on the business of banking. provisions of Banking Regulation Act, 1949 shall also apply:
-Provided further that in case of Co-operative Society carrying the business of banking, the maximum period of superscssion shall be of one year;
-Provided further also that the supersession of the Board of the Co-operative Society having banking operation shall be done in consultation with the Reserve Bank of India. When any Co-operative Society is under superseSsioil under sub-section (I ). the
-(2) Tribunal shall appoint an Administrator to conduct the affairs of the Society. The Administrator appointed under this sub-section. shall take necessary action loi thc election of the Board of Co-operative Society within the specified period and shall hand over the management to elected Board. The Administrator appointed under sub-section (2) shall get remuneration, as may
-(3) he fixed by the Tribunal, as he deems fit to cany on the business of the Co-operative Society. The remuneration so fixed shall be payable from the accounts of Co-operative Society.
-(4) Administrator appointed under sub-section (2) shall work under the service condition laid down by the Tribunal and shall perform all the duties and carry on responsibilities assigned to the Board under this Act, rules and the Bye-laws of Society:
-Provided that the Tribunal shall have the power to change the Administrator during the period of supersession." 1/. Suh.siiiuiion of Section - of the Bihar Ac! of /997. - Sub-section (1) of Section -42 of the said Act shall he substituted by the following, namely:-(I) It shall be an offence under this Act if-
-(a) a Co-operative Society or an officer or member thereof willfully makes a false return or furnishes false information, or any person willfully not furnishes any information required from him by a person authorised in this behalf under the provisions ol' this Act;
-(h) any person willfully or without any reasonable excuse disobeys any summons, requisition or lawful written order issued under the provisions of the this Act:
-(c) any employer who, without sufficient cause, fails to pay to a Co-operative Society amount deducted by him from its employee within a period of fourteen days from the date on which such deduction is made:
-(d) any officer or custodian who willfully fails to handover custody of hooks, accounts, documents, records, cash, security and other property belonging Lu a Co-operative Society of which he is an officer or custodian, to an authorised person; and (3rTc.TTT), 22 o 2013 1.
-(e) any person indulges in the corrupt practices before, during or after the election of the Office-hearer or member of the Board of the Co-operative Society." By order of the Governor of Bihar.
-VINOD KUMAR SINHA, Secretary to the Goiernmen. 3TrTE, 111c.lkH4 ccUIRH4, tlZ1T 'U cIE1l111T tTE1 ddI 'iic. (31lTcTRuT) 400-571 ~4OO-OOt1tO I Website: http://egazette.bih.nic.in The Bihar Self-Supporting Cooperative Societies Tribunal (Constitution & Procedure) Rules, 2002 GSR 3438.! dated 04.12.2002. In exercise of power conferred by section 51 of the Bihar Self- Supporting Cooperative Societies Act, 1996 (Bihar Act-2 of 1997), the Governor of Bihar is pleased to make the following Rules. The Same having been previously published as required by sub-section (2) of the said section.
-CHAPTER - I Preliminary
 

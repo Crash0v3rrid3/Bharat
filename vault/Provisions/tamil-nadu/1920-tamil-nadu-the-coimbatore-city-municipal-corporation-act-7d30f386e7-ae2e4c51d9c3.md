@@ -52,6 +52,9 @@ SUPPLY, LIGHTING AND DRAINAGE Public Water-Supply 194 Vesting of works in corpor
 199. Control over house connections 119
 200. Private water-supply for domestic consumption and use and 119 powers of commissioner to enforce provision of water-supply. Private water-supply for non-domestic purposes
 201. Commissioner's power to supply water for non-domestic 121 purposes at rates fixed by the standing committee Supply in special cases
+
+## Provision 202
+
 202. Supply of water to local authorities 121 Cost of making the connection, etc. -
 203. Cost of making house connection and of meter 121
 204. Power to cut-off water-supply. 122
@@ -400,33 +403,9 @@ An Act to provide for the establishment of Municipal Corporation for the City of
 CHAPTER I
 PRELIMINARY
 
-## Provision 1
-
-1. Short title, extent and commencement. — (1) This Act may be called THE COIMBATORE CITY MUNICIPAL CORPORATION ACT, 1981. ( ) It extends to the City of Coimbatore. ( ) It shall come into force on such date, as the Government may, by notification appoint.
-
 ## Provision 5
 
 5. Constitution of the Council. — (1) The Council shall consist of one hundred Councillors elected in the manner laid down in this Act. ( ) The following persons shall also be represented in the Council, namely: –
-1. Original Sec. 5 Substituted by Tamil Nadu Act 18 of 1991 and new sections 5, 5A and 5B for Sec.-5 Substituted by Tamil Nadu Act 26 of 1994.
-(a) ………….
-(b) the members of the House of the People representing constituencies which comprise wholly or partly the area of the Corporation and the members of the Council of States registered as electors within the area of the Corporation;
-(c) all the members of the Tamil Nadu Legislative Assembly representing constituencies which comprise wholly or partly the area of the Corporation; …………….
-(d)………… 2-A The persons referred to in sub-section (2) shall be entitled to take part in the proceedings but shall not have the right to vote in the meetings of the Council. ( ) Seats shall be reserved for the persons belonging to the Scheduled Castes and Scheduled Tribes in the Council and the number of seats so reserved shall bear, as nearly as may be, the same proportion to the total number of seats to be filled by direct election in the Council as the population of the Scheduled Castes in the city or of the Scheduled Tribes in that City bears to the total population of the City:
-Provided that for the first election to the Council to be held immediately after the commencement of the Tamil Nadu Municipal Corporation Laws (Amendment and Special Provision) Act, 1994, the provisional population figures of the City as published in relation to 1991 census shall be deemed to be the population of the City as ascertained in that census. ( ) Seats shall be reserved for women belonging to the Scheduled Castes and Scheduled Tribes, from among the seats reserved for the persons belonging to the Scheduled Castes and Scheduled Tribes which shall not be less than one-third of the total number of seats reserved for the persons belonging to the Scheduled Castes and Scheduled Tribes. 4-A & 4-B inserted by TN Act 34/95 and omitted by TN Act 17/96 . Clause 2(a) including proviso Omitted by Tamil Nadu Act 22 of 1996 and 3 of 1997. . Substituted by Tamil Nadu Act 22 of 1996. . Proviso omitted by Tamil Nadu Act 22 of 1996. . Clause (d) of section 5 (2) Omitted by Tamil Nadu Act 22 of 1996. . Inserted by Tamil Nadu Act 17 of 1996. . 4A & 4B inserted by Tamil Nadu Act 34 of 95 and omitted by TN Act 17 of 1996. ( ) Seats shall be reserved for women in the Council and the number of seats reserved for women shall not be less than one-third (including the number of seats reserved for women belonging to the Scheduled Castes and the Scheduled Tribes) of the total number of seats in the Council. ( ) The reservation of seats under sub-sections (3) and (4) shall cease to have effect on the expiration of the period specified in Article 334 of the Constitution. 5-A. Constitution of Wards Committee. — (1) There shall be constituted by the Government, by notification, such number of Wards Committees comprising territorial area of such number of wards as may be specified in the notification within the territorial area of the Corporation. ( ) Each Wards Committee shall consist of –
-(a) all the Councillors of the Corporation representing the Wards within the territorial area of the Wards Committee, and
-(b)............. ( ) The Government may, after consultation with the Corporation from time to time, by notification, alter the name, increase or diminish the area of any Wards Committee specified in the notification issued under sub-section (1). 5-B. Duration of Corporation. — (1) The Corporation, unless sooner dissolved under section 50, shall continue for five years from the date appointed for its first meeting after each ordinary election and no longer.
-(2) An election to constitute the Corporation shall be completed -
-(a) before the expiry of its duration specified in sub-section (1); or
-(b) before the expiration of a period of six months from the date of its dissolution:
-Provided that where the remainder of the period for which the dissolved Corporation would have continued is less than six months, it shall not be necessary to hold any election under this sub-section for constituting the Corporation for such period. ―5-C. Constitution of ward committee.- (1) There shall be constituted by the council, a ward committee for each ward within the municipal area.
-(2) Each ward committee shall consist of the councillor of the Corporation representing the ward and as many number of nominated members as may be prescribed, from among the persons registered in the electoral rolls of the ward any nominated by the council.
-(3) The number of, qualification for, the nominated members and the procedure of nomination shall be such as may be prescribed. 5-D. Term of office of chairperson of ward committee.- (1) The councillor representing the ward in the Corporation shall be the chairperson of that committee.
-(2) The chairperson shall vacate the office as soon as he ceases to be a councillor. 5-E. Functions and duties of ward committee.- (1) The functions and duties of the ward committee, and the procedure to be adopted by such committee for transaction of its business shall be such as may be prescribed.
-(2) The duration of the ward committee shall be co-extensive with the duration of the council . Substituted by Tamil Nadu Act 22 of 1996. . Omitted by Tamil Nadu Act 3 of 1997. . Substituted by Tamil Nadu Act 26 of 1994. . Substituted by Tamil Nadu Act 22 of 1996. . Substituted by Tamil Nadu Act 3 of 1997. . Sections 5-C, 5-D, 5-E, 5-F, 5-G and 5-H inserted by Tamil Nadu Act No. 35 of 2010. 5-F Constitution of Area Sabha.- (1) There shall be constituted by the council, an area sabha for each area in a ward in the municipal area.
-(2) Each ward shall consist of such number of area sabha not exceeding ten, as may be prescribed.
-(3) An area sabha shall comprise of the entire geographical territory in which all the persons registered in the electoral rolls pertaining to one or more polling booths in such territory are ordinarily resident.
-(4) Each area sabha shall consist of the elected councillor of the ward and all the persons registered in the electoral rolls of the area. 5-G Term of office of chairperson of Area Sabha.- (1) The councillor of the ward shall be chairperson and convener of the area sabha.
-(2) The duration of the area sabha shall be co-extensive with the duration of the council. 5-H Functions and duties of Area Sabha. – The functions and duties of the area sabha, and procedure to be adopted for transaction of its business shall be such as may be prescribed”.
 
 ## Provision 11
 
@@ -468,6 +447,9 @@ Provided that he shall report forthwith the action taken under this section and 
 ## Provision 20
 
 20. Delegation of Commissioner's extraordinary powers. — The Commissioner may, on his own responsibility and by an order in writing, authorise the holder of any Municipal office or any person in temporary charge of the duties of such Municipal office to exercise the extraordinary powers conferred on him by section 15.
+
+## Provision 21
+
 21. Delegation of powers to Commissioner by a Standing Committee. - (1) In any case in which it is provided by this Act or any other law that the Commissioner may take action subject to the approval, sanction, consent or concurrence of a Standing Committee, the Committee may, by resolution in writing, authorise him to take action in anticipation of its approval, sanction, consent or concurrence subject to such conditions as may be specified in such resolution.
 (2) Whenever the Commissioner, in pursuance of such resolution, takes any action in anticipation of the approval, sanction, consent or concurrence of Standing Committee he shall forthwith inform the Committee of the fact.
 THE COUNCIL
@@ -644,6 +626,37 @@ Provided that if any question arises either before or after an. election …….
 4. Substituted by Tamil Nadu Act 26 of 1994.
 5. Sub-section (3) Inserted by Tamil Nadu Act 26 of 1994.
 
+## Provision 58
+
+58. Disqualification of candidates. -- (1) A person who has been sentenced by a criminal Court to imprisonment for life or to imprisonment for a period of more than two years for any offence other than an offence of a political character or an offence not involving moral delinquency (such sentence not having been reversed or the offence pardoned) shall be disqualified for election ………. as a Councillor while the sentence is in force and for six years from the date of the expiration of the sentence.
+(2) A person convicted of an offence punishable under the Protection of Civil Rights Act, 1955 (Central Act XXII of 1955), shall be disqualified for election ….. as a Councillor for a period of six years from the date of such conviction:
+Provided that the person concerned shall not incur the disqualification under this sub-section if he has been sentenced by a criminal Court for any offence of a political character. (2-A) A person disqualified for being a Councillor under clause (ff) of sub-section (1) of section 59 shall be disqualified for election as a Councillor for a period of six years from the date of such disqualification.
+(3) A person shall be disqualified for election …….. as Councillor if such person is on the date of filing nomination for election ……..
+(a) of unsound mind and is declared so by the competent Court:
+(b) an applicant to be adjudicated as a bankrupt or insolvent or an uncertified bankrupt or undischarged insolvent;
+(c) directly or indirectly, by himself or his partner, interested in a subsisting contract made with or any work being done for the Corporation except as a shareholder (other than a director) in a company:
+Provided that a person shall not be deemed to have any interest in such contract or work by reason only of his having a share or interest in –
+(i) any lease, sale or purchase of immovable property or any agreement for the same;
+1. The words "or co-option" Omitted by Tamil Nadu Act 26 of 1994.
+2. Substituted by Tamil Nadu Act 22 of 2001.
+3. The sub-section 2-A inserted by Tamil Nadu Act No. 57 of 2008
+(ii) any agreement for the loan of money or any security for the payment of money only;
+(iii) any newspaper in which any advertisement relating to the affairs of the Corporation is inserted;
+(iv) any company or association, whether incorporated or not, which contracts with the Corporation for lighting or supplying water to any part of the City or insuring against fire any property of the Corporation;
+(v) any company;
+(vi) the sale to the Corporation of any articles in which he regularly trades, or the purchase from the Corporation of any articles in which he regularly trades:
+Provided further that where any contract has been fully performed by the person by whom it has been entered into with the Corporation, then such contract shall be deemed not to subsist by reason of the fact that the Corporation has not performed its part of the contract either wholly or in part;
+(d) employed as paid legal practitioner on behalf of the Corporation or as legal practitioner against the Corporation;
+(e) a representative or Officer of any association or union representing, or purporting to represent, any section of the Corporation establishment or any class of employees of the Corporation;
+(f) an Officer or servant holding office under this Act, or a Public Prosecutor or a Government Pleader,
+(g) already a Councillor whose term of office as such will not expire before his fresh election …….. can take effect or has already been elected a Councillor whose term of office has not yet commenced;
+(h) in arrears of any kind due by him (otherwise than in a fiduciary capacity) to the Corporation upto and inclusive of the previous year, in respect of which a bill, notice or direction has been duly served upon him and the time, if any, specified therein for payment has expired:
+Provided that the persons concerned shall not incur the disqualification under this sub-section unless he has been given a reasonable opportunity by the Commissioner for making his representation, if any; or
+(i) debarred from practicing as a legal practitioner. ( ) Notwithstanding anything contained in sub-section (1), or sub-section (2), the State Election Commission may direct that such conviction or, sentence shall not operate as a disqualification. ( ) No person who is disqualified under section 84 shall be qualified for . Omitted by Tamil Nadu Act 26 of 1994. . Substituted by Tamil Nadu Act 26 of 1994. election ………. as a Councillor so long as the disqualification subsists.
+(6) If the Tamil Nadu State Election Commission is satisfied that a person
+(a) has failed to lodge an account of election expenses within the time and in the manner required by or under this Act, and
+(b) has no good reason or justification for the failure, the Tamil Nadu State Election Commission shall, by order published in the Tamil Nadu Government Gazette, declare him to be disqualified for being elected as, and for being, a Councillor and any such person shall be disqualified for a period of three years from the date of the order. 58-A. Disqualification for Mayor, Deputy Mayor and Councillor. — Notwithstanding anything contained in this Act, no person shall be qualified for being elected as, and for being, a Mayor, Deputy Mayor or Councillor if he is a member of the Legislative Assembly of the State or a member of either House of Parliament.
+
 ## Provision 59
 
 59. Disqualification of Councillors. — (1) Subject to the provisions of section 62, a Councillor or a person referred to in clause (b) or (c) of subsection (2) of section 5 shall cease to hold office as such if he -
@@ -705,10 +718,6 @@ Provided that the hiring of a vehicle or vessel by an elector or by several elec
 Provided further that the use of any public transport vehicle or vessel or railway carriage by an elector at his own cost for the purpose of going to or coming from any such polling station shall not deemed to be a corrupt practice under this clause.
 Explanation. — In this clause, the expression "vehicle" means any vehicle used or capable of being used. for the purpose of road transport whether propelled by mechanical power or otherwise and whether used for drawing other vehicles or otherwise. ( ) The holding of any meeting in which intoxicating liquors are served. ( ) The issuing of any circular, placard or poster having a reference to election which does not bear the name and address of the printer and publisher thereof. ( ) Any other practice which the Government may by rules specify to be a corrupt practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 63
 
 63. Term of Office of Councillors. — The term of office of Councillors shall, save as otherwise expressly provided in this Act, be Five years beginning and expiring at noon on such date as the State Election Commission in consultation with the Government by notification, appoint in that behalf. Proviso omitted
@@ -733,6 +742,9 @@ Explanation.— For the purpose of this section, "voting machine" means any mach
 ## Provision 71
 
 71. Promoting enmity between classes in connection with election.—Any person who in connection with an election under this Act promotes or attempts to promote on grounds of religion, race, caste, community or language, feelings of enmity or hatred between different classes of the citizens of India shall be punishable with imprisonment for a term which may extend to three years, or with fine, or with both.
+
+## Provision 72
+
 72. Prohibition of public meetings on the day preceding the election day and on the election day.- (1) No person shall convene, hold or attend any public meeting in any Division within forty-eight hours before the date of
 1. Substituted by Tamil Nadu Act 22 of 1996.
 2. Inserted by Tamil Nadu Act 10 of 2001.
@@ -872,6 +884,9 @@ CONTRACTS . Power of Council to determine whether works shall be executed by con
 (e) when the amount of estimate exceeds thirty lakhs of rupees but does not exceed fifty lakhs of rupees the sanction of the standing committee on taxation and finance shall be required;
 (f) when the amount of estimate exceeds fifty lakhs of rupees but does not exceed one crore of rupees the sanction of the council shall be required;
 (g) when the amount of estimate exceeds one crore of rupees the sanction of the Government shall be required.
+
+## Provision 100
+
 100. Works costing more than twenty lakhs of rupees.- (1) Where a project is framed for the execution of any work or series of works the entire estimate cost of which exceeds twenty lakhs of rupees-
 (a) the commissioner shall cause a details report to be prepared including such estimates and drawings as may be requisite and shall lay the same-
 (i) before the concerned standing committee (other than the standing committee on taxation and finance) If the entire estimated cost exceeds twenty lakhs of rupees but does not exceed thirty lakhs of rupees.
@@ -1064,6 +1079,9 @@ Provided that
 (2) (a) If any building in the City is demolished or destroyed, the owner shall, until notice thereof is given to the commissioner, be liable for the payment of the property tax for which he would have been liable had the building not been demolished or destroyed.
 (b) If such notice is given within the first two months of a half-year the owner shall be entitled to a remission of the whole of the tax payable in respect of the building only, for the half-year;
 (c) If such notice is given within the last four months of a half-year, the owner shall be entitled to a remission of so much, not exceeding a half, of the tax payable in respect of the building only for that half-year as is proportionate to the number of days in that half-year succeeding the demolition or destruction, as the case may be.
+
+## Provision 130
+
 130. Remission of tax in areas included or excluded in the middle of a half-year.-- (1) If any area is included in the City, the owner of every building or land in such area shall
 (a) if the date of such inclusion falls within the last two months of a half-year, not be liable to pay any property tax in respect thereof for that half-year and
 (b) if such date falls within the first four months of a half-year, be entitled to a remission of so much, not exceeding a half, of the property tax payable in respect thereof for that half-year, as is proportionate to the number of days in that half-year proceeding such date.
@@ -1318,10 +1336,6 @@ Provided that nothing in this section shall affect any claim by the representati
 (4) When any part of a sinking fund is invested in Tamil Nadu Municipal debentures, or is applied in paying off any part of a loan before the period fixed for repayment, the interest which would otherwise have been payable on such debentures or on such part of the loan shall be paid into the sinking fund and invested in the manner laid down in sub-section (2).
 (5) Any investment made under this section may, subject to the provisions of sub-section (2), be varied or transposed.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 181
 
 181. Application of sinking fund. — The aforesaid Trustees may, apply a sinking fund or any part thereof in or towards the discharge of the loan or part of a loan for which such fund was created, and until such loan or part is wholly discharged shall not apply the same for any other purpose:
@@ -1483,6 +1497,9 @@ SANITATION
 228. Removal of rubbish and filth accumulating in large quantities on premises. — When any premises are used for carrying on any manufacture, trade or business or in any way so that rubbish or filth is accumulated in quantities which are, in the opinion of the commissioner, too considerable to be deposited in any of the methods prescribed by a notice issued under section 227 the Commissioner may –
 (a) by notice require the owner or occupier of such premises to collect all rubbish and filth accumulating thereon and to remove the same at such times, in such carts or receptacles, and by such routes as may be specified in the notice, to a depot or place provided or appointed under section 226; or
 (b) after giving such owner or occupier notice of his intention, cause all rubbish and filth accumulating in such premises to be removed, and charge the said owner or occupier for such removal such periodical fee as may, with the sanction of the Standing Committee, be specified in the notice issued under clause (a).
+
+## Provision 229
+
 229. Contract with owner or occupier for removal of rubbish and filth. - The Commissioner may contract with the owner or occupier of any premises to remove rubbish or filth from such premises on such terms as to time and period of removal and other matters as may seem suitable to the Commissioner, and on payment of fees at such rate as the Council may determine.
 
 ## Provision 230
@@ -1492,6 +1509,9 @@ SANITATION
 (b) for the removal of -
 (i) the contents of all receptacles and depots and the accumulations of all places provided or appointed by him under section 226 for the temporary deposit of any of the things specified therein; and
 (ii) all things deposited by owners or occupiers of premises in pursuance of any notice issued under section 227.
+
+## Provision 231
+
 231. Right of property of Corporation in things deposited in receptacles. -- All things deposited in, depots or places provided or appointed under section 226 shall be the property of the Corporation.
 
 ## Provision 232
@@ -1500,6 +1520,9 @@ SANITATION
 (a) the hours within which rubbish and filth may be removed,
 (b) the kind of cart or other receptacle in which rubbish and filth may be removed, and,
 (c) the route by which such carts or other receptacles shall be taken.
+
+## Provision 233
+
 233. Maintenance of establishment for removal of rubbish and filth. -- The Corporation shall maintain an establishment under the control of the Commissioner for the removal of rubbish and filth from latrines which are not connected with a public drain.
 
 ## Provision 234
@@ -1718,6 +1741,9 @@ BUILDINGS OTHER THAN HUTS
 ## Provision 273
 
 273. Necessity for prior approval of the site. —The Commissioner shall not grant permission to construct or reconstruct a building unless and until he has approved of the site on an application made under section 272.
+
+## Provision 274
+
 274. Prohibition against commencement of work without permission. - (1) The construction or reconstruction of a building shall not be begun unless and until the Commissioner has granted permission for the execution of the work.
 (2) While granting permission under sub-section (1), the Commissioner may specify in writing, the precautions to be observed with reference to the constructions or reconstruction by the person making the application under subsection (1) of section 272 and such person shall be responsible for the due observance of the precautions,
 
@@ -2431,6 +2457,9 @@ RULES AND SCHEDULES . Power of Government to make rules. — (1) The Government 
 (2) Every rule made under section 430 and every notification issued under sub-section(2) of section-5A, sub-section (2) of section 10-C or under any other provisions of this Act shall as soon as possible after it is made or issued, be placed on the table of both Houses of the State Legislature, and if, before the expiry of the session in which it is so placed or the next session, both Houses agree in making any modification in any such rule or notification or both houses agree that the rule or notification should not be made or issued, the rule or notification shall thereafter have effect only in such modified form or be of no effect, as the case may be so however that any such modification
 1. Substituted by Tamil Nadu Act 26 of 1994. or annulment shall be without prejudice to the validity of anything previously done under that rule or notification.
 BY-LAWS
+
+## Provision 432
+
 432. Power of Council to make by-laws. --- The Council may make bylaws, not inconsistent with this Act or with any other law to provide
 (1) for all matters expressly required or allowed by this Act to be provided for by by-law;
 (2) for the due performance by all Municipal Officers and servants of the duties assigned to them;

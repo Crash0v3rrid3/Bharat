@@ -11,22 +11,6 @@ Original: [[Statutes/gujarat/1961-gujarat-the-ahmedabad-city-courts-act-0e5e175d
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
-
-2. Definitions,.—In this Act, unless the context otherwise requires—
-(1A) "Amending Act" means the Ahmedabad City Courts (Amendment) Act, 1980;
-(1) " appointed day" means the day on which the remaining provisions of this Act come into force under sub- section (2) of section 1;
-(2) "City of Ahmedabad" means the areas within the limits of the City of Ahmedabad as constituted under the Corporations Act, immediately before the specified date:
-Provided that as and when the limits of the City of Ahmedabad as constituted under the Corporations Act, are altered under sub-section (2) of section 3 of that Act, by the inclusion therein, or exclusion therefrom, of any area, the State Government may, by a notification in the Official Gazette, alter the limits of the City of Ahmedabad as defined in this clause by including therein, or excluding therefrom, with effect on and from such date as may be specified in such notification, any such area as is so included in, or excluded from, the limits of the City of Ahmedabad as constituted under the Corporations Act;
-(3) "City Court" means the Court established under section 3;
-(4) "Corporations Act" means the Bombay Provincial Municipal Corporations Act, 1949;
-(5) “High Court" means the High Court of Gujarat;
-(6) "Small Cause Court" means the Court of Small Causes of Ahmedabad;
-(7) "Specified date" means the date of the coming into force of the Amending Act.
-CHAPTER II.
-CONSTITUTION OF CITY CIVIL COURT FOR THE CITY OF
-AHMEDABAD
-
 ## Provision 3
 
 3. Constitution of City Court.—The State Government may, by notification in the Official Gazette, establish for the City of Ahmedabad a Court, to be called the Ahmedabad City Civil Court. Not-withstanding anything contained in any law, such Court shall have jurisdiction to receive, try and dispose of all suits and other proceedings of a civil nature and arising within the City of Ahmedabad, except suits or proceedings which are cognizable by the High Court and Small Cause Court.

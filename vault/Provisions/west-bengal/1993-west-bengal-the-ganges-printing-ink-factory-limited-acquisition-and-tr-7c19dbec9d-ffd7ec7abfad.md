@@ -26,10 +26,6 @@ Explanations.—For the purposes of this sub-section,—
 (a) "owner", when used in relation to the Company, and "agent" shall have the meanings respectively assigned to them in section 2 of the Mines Act, 1952, the provisions of which 35 of 1952. shall apply mutatis mutandis;
 (b) "meaning contractor" shall have the meaning assigned to it in section 2 of the Coal Mines (Nationalisation) Act, 1973, 26 of 1973. the provisions of which shall apply mutatis mutandis. 180 XVIII of 1993. (Sections 5, 6.)
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-
 ## Provision 5
 
 5. Power of State Government to direct vesting of the assets of the Company in an existing Government Company.—(1) Notwithstanding anything contained in section 3, the State Government may, if it is satisfied that an existing Government Company is willing to comply, or has complied, with such terms and conditions as that Government may think fit to impose, direct, by notification, that the assets of the Company, and the right, title and interest of the Company in relation to its assets which have vested in the State Government under section 3, shall, instead of continuing to vest in the State Government, vest in that existing Government Company either on the date of publication of the notification or on such earlier or later date (not being a date earlier than the appointed day) as may be specified in the notification.

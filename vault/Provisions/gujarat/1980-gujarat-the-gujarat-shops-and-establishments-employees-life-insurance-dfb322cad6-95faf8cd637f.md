@@ -190,10 +190,6 @@ Explanation.-For the purposes of this section "Scheduled bank" means a bank incl
 (iii) an establishment exempted under section 4 of the Bombay Shops and Establishments Act, 1948 from all the provisions of that Act.
 (2) The State Government may, by notification in the Official Gazette, exempt any class of establishments from all or any of the provisions of this Act, subject to such conditions and for such period as may be specified in the notification.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1948-gujarat-the-bombay-shops-and-establishments-act-4a168ade6b-8edd9aaa59e8#Provision 4]]
-
 ## Provision 24
 
 24. Power to make rules.—(1) The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.

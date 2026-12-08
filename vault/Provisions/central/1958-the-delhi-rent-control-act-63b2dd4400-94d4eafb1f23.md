@@ -54,10 +54,6 @@ Explanation III.—For the removal of doubts, it is hereby declared that,—
 (b) the right of every successor, referred to in Explanation I, to continue in possession after the termination of the tenancy, shall be personal to him and shall not, on the death of such successor, devolve on any of his heirs;
 (m) “urban area” has the same meaning as in the Delhi Municipal Corporation Act, 1957 (66 of 1957).
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-indian-easements-act-797aed076f-e305ff99a3e3#Provision 52]]
-
 ## Provision 3
 
 3. Act not to apply to certain premises.—Nothing in this Act shall apply—
@@ -125,10 +121,6 @@ Provided that nothing in this sub-section shall affect the liability of any tena
 
 8. Notice of increase of rent.—(1) Where a landlord wishes to increase the rent of any premises, he shall give the tenant notice of his intention to make the increase and in so far as such increase is lawful under this Act, it shall be due and recoverable only in respect of the period of the tenancy after the expiry of thirty days from the date on which the notice is given.
 (2) Every notice under sub-section (1) shall be in writing signed by or on behalf of the landlord and given in the manner provided in section 106 of the Transfer of Property Act, 1882 (4 of 1882).
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 106]]
 
 ## Provision 9
 
@@ -202,10 +194,6 @@ Provided that no tenant shall be entitled to the benefit under this sub-section,
 (10) No order for the recovery of possession of any premises shall be made on the ground specified in clause (j) of the proviso to sub-section (1), if the tenant, within such time as may be specified in this behalf by the Controller, carries out repairs to the damage caused to the satisfaction of the Controller or pays to the landlord such amount by way of compensation as the Controller may direct.
 (11) No order for the recovery of possession of any premises shall be made on the ground specified in clause (k) of the proviso to sub-section (1), if the tenant, within such time as may be specified in this behalf by the Controller, complies with the condition imposed on the landlord by any of the authorities referred to in that clause or pays to that authority such amount by way of compensation as the Controller may direct.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 106]]
-
 ## Provision 14A
 
 14A. Right to recover immediate possession of premises to accrue to certain persons.— (1) Where a landlord who, being a person in occupation of any residential premises allotted to him by the Central Government or any local authority is required, by, or in pursuance of, any general or special order made by that Government or authority, to vacate such residential accommodation, or in default, to incur certain obligations, on the ground that he owns, in the Union territory of Delhi, a residential accommodation either in his own name or in the name of his wife or dependent child, there shall accrue, on and from the date of such order, to such landlord, notwithstanding anything contained elsewhere in this Act or in any other law for the time being in force or in any contract (whether express or implied), custom or usage to the contrary, a right to recover immediately possession of any premises let out by him:
@@ -224,10 +212,6 @@ Provided further that, if any default is made in making any refund as aforesaid,
 (2) Where the landlord is a member of any of the armed forces and has a period of less than one year preceding the date of his retirement and the premises let out by him are required for his own residence after his retirement, he may, at any time, within a period of one year before the date of his retirement, apply to the Controller for recovering the immediate possession of such premises.
 (3) Where the landlord referred to in sub-section (1) or sub-section (2) has let out more than one premises, it shall be open to him to make an application under that sub-section in respect of only one of the premises chosen by him.
 Explanation.—For the purposes of this section, “armed forces” means an armed force of the Union constituted under an Act of Parliament and includes a member of the police force constituted under Section 3 of the Delhi Police Act, 1978 (34 of 1978).
-
-**Citation candidates**
-
-- [[Provisions/central/1978-the-delhi-police-act-71ffeee557-2d316e4dec76#Provision 3]]
 
 ## Provision 14C
 

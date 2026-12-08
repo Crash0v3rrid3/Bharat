@@ -111,10 +111,6 @@ Provided that the reference in this Explanation to the last preceding census of 
 (3) of section 14, the Lieutenant Governor of the Union territory of Jammu and Kashmir may nominate not more than two members, one of whom shall be a woman, from the community of Kashmiri Migrants, to the Jammu and Kashmir Legislative Assembly.
 Explanation.—For the purposes of this section, the term “Migrant” shall have the same meaning as assigned to it in clause (e) of section 2 of the Jammu and Kashmir Migrant Immovable Property (Preservation, Protection and Restraint on Distress Sales) Act, 1997 (Jammu and Kashmir Act XVI of 1997).
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1997-jammu-and-kashmir-the-jammu-and-kashmir-migrant-immovable-property-pre-a73fe0e45b-f31f17c4e3de#Provision 2]]
-
 ## Provision 15B
 
 15B. Nomination of displaced persons.— Notwithstanding anything contained in sub-section (3) of section 14, the Lieutenant Governor of the Union territory of Jammu and Kashmir may nominate one member from displaced persons from Pakistan occupied Jammu and Kashmir to the Jammu and Kashmir Legislative Assembly.
@@ -391,10 +387,6 @@ Provided that if any question arises whether any matter is or is not a matter as
 (e) “Parliamentary Constituency” means a constituency provided by law for the purpose of elections to the House of the People from Union territory of Jammu and Kashmir and Union territory of Ladakh.
 (f) “Assembly Constituency” means a constituency provided by law for the purpose of elections to the Legislative Assembly.
 
-**Citation candidates**
-
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 3]]
-
 ## Provision 60
 
 60. Delimitation of constituencies.—(1) Without prejudice to sub-sections (3) of section 14 of this Act, the number of seats in the Legislative Assembly of Union territory of Jammu and Kashmir shall be increased from 107 to 114, and delimitation of the constituencies may be determined by the Election Commission in the manner hereinafter provided—
@@ -432,10 +424,6 @@ Provided that none of the associate members shall have a right to vote or to sig
 (b) for the purpose of delimitation of Assembly and Parliamentary Constituencies, the words and figures “census held in the year 2001”, wherever occurring, shall be construed as words and figures “census held in the year 2011”.
 (2) Readjustment of the constituencies as provided under section 60 in the successor Union territory of Jammu and Kashmir into Assembly Constituencies, shall be carried by the Delimitation Commission, to be constituted under the Delimitation Act, 2002 (33 of 2002) as amended by this Act, and shall take effect from such date as the Central Government may, by order, publish in the Official Gazette, specify.
 (3) Readjustment of the constituencies as provided under section 11 in the successor Union territory of Jammu and Kashmir into Parliamentary Constituencies, shall be carried by the Delimitation Commission, to be constituted under the Delimitation Act, 2002 (33 of 2002) as amended by this Act, and shall take effect from such date as the Central Government may, by order, publish in the Official Gazette, specify.
-
-**Citation candidates**
-
-- [[Provisions/central/2002-the-delimitation-act-36a440e984-2d64dc571a5d#Provision 10]]
 
 ## Provision 63
 
@@ -560,10 +548,6 @@ Provided that the Lieutenant Governor may add to amend or vary the conditions at
 Provided that the Central Government may, after consultation with the Government of Union territory of Jammu and Kashmir or the administration of Union territory of Ladakh, as the case may be, authorise the levy of any such toll, entrance fees or other charges, as the case may be:
 Provided further that the provisions of this sub-section shall not be applicable where any such tolls, entrance fees or other charges of a like nature are leviable for the use of any road or bridge which is constructed or developed for commercial purpose by the State Government, an undertaking of the State Government, a joint undertaking in which the State Government is a shareholder or the private sector.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
-
 ## Provision 87
 
 87. Special provision as to income-tax.—Where the assets, rights and liabilities of any body corporate carrying on business are, under the provisions of this Part, transferred to any other bodies corporate which after the transfer carry on the same business, the losses or profits or gains sustained by the body corporate first-mentioned which, but for such transfer, would have been allowed to be carried forward and set off in accordance with the provisions of Chapter VI of the Income-tax Act, 1961 (43 of 1961), shall be apportioned amongst the transferee bodies corporate in accordance with the rules to be made by the Central Government in this behalf and, upon such apportionment, the share of loss allotted to each transferee body corporate shall be dealt with in accordance with the provisions of Chapter VI of the said Act, as if the transferee body corporate had itself sustained such loss in a business carried on by it in the years in which those losses were sustained.
@@ -620,10 +604,6 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 
 94. Amendment of section 15 of Act 37 of 1956.—On and from the appointed day, in section 15 of the States Reorganisation Act, 1956, in clause (a), for the words “Jammu and Kashmir” the words “Union territory of Jammu and Kashmir and Union territory of Ladakh” shall be substituted.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 95
 
 95. Territorial extent of laws.— (1) All Central laws in Table-1 of the Fifth Schedule to this Act, on and from the appointed day, shall apply in the manner as provided therein, to the Union territory of Jammu and Kashmir and Union territory of Ladakh.
@@ -677,4 +657,19 @@ Provided that no such order shall be made after the expiry of a period of five y
 3. Anantnag Anantnag District
 4. Udhampur Udhampur, Doda and Kathua Districts
 5. Jammu Jammu, Rajouri and Poonch Districts Union territory of Ladakh Parliamentary Constituency S.No. Name of the Constituency Extent of Constituency
+
+## Provision 155
+
+155. The Jammu and Kashmir Treasure Trove Act, Svt. 1954. ---
+156. The Jammu and Kashmir Underground Public Utilities (Acquisition of Rights of IV of 2014 User in Land) Act, 2014.
+157. Urban Immovable Property Tax (Repeal and Saving) Act, 2002. XXVIII of 2002
+158. The University of Ladakh Act, 2018. Governor's Act No. LVI of 2018
+159. The Jammu and Kashmir Urban Property (Ceiling) Act, 1971. XII of 1971
+160. Usurious Loans Act, Svt. 1977. XLVII of Svt. 1977
+161. The Jammu and Kashmir Utilization of Lands Act, Svt. 2010. IX of Svt. 2010
+162. The Jammu and Kashmir Vaccination Act, 1967. XXI of 1967
+163. The Jammu and Kashmir Vegetable Seeds Act, Svt. 2009. XII of Svt. 2009
+164. The Jammu and Kashmir State Vigilance Commission Act, 2011. I of 2011
+165. The Jammu and Kashmir Water Resources (Regulation and Management) Act, 2010. XXI of 2010
+166. The Jammu and Kashmir Willow (Prohibition on Export and Movement) Act, 2000. XVI of 2000
 

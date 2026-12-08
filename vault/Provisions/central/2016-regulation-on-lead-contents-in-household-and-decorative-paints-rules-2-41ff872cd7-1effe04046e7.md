@@ -11,6 +11,11 @@ Original: [[Statutes/central/2016-regulation-on-lead-contents-in-household-and-d
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) These rules may be called the Regulation on Lead contents in Household and Decorative Paints Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Prohibition of use of metallic lead in certain cases. – Any manufacture, trade, import and export of household and decorative paints hereinafter referred to as product containing metallic lead exceeding 90 parts per million is hereby prohibited.
@@ -27,5 +32,8 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) every manufacturer or importer shall submit a schedule for drawing samples by the nodal agency by 31st March every year for subjecting its products for verification for conformity with the provisions of rule 2;
 (iv) the manufacturer or importer of the product shall label its product stating that the lead contents does not exceed 90 ppm and such labeling shall be durable and legible;
 (v) the label shall contain the name and address of the manufacturer or importer.
+
+## Provision 5
+
 5. Compliance and testing procedure.- The nodal agency shall specify the procedure to be followed under these rules for its compliance and for testing of products. F. No. 7-21/2010 -HSMD BISHWANATH SINHA, Jt. Secy.
 

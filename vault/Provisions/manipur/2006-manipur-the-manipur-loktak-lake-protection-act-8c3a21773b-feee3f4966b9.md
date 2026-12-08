@@ -34,6 +34,9 @@ Provided that the Act shall not apply to the Keibul Lamjao National Park coverin
 3. Division of Loktak Lake— For the purpose of this Act, the Lake shall be divided into two zones, namely:-
 (i) ”Core Zone" which will be the No-Development Zone or Totally Protected Zone consisting 70.30 Sq. Km. surrounded by the following Sheet Nos:-Direction Sheet No. No. & Name of Village District North 01 76/Mayang Imphal Imphal West Northeast 03 72/Hangul Imphal West East 02 70/Phubakchao Imphal West Southeast 02 70/Phubakchao Imphal West South Keibul Lamjao National Park & Takmu Bishnupur Southwest 02 47/Sunusiphai Bishnupur West 03 44/Ningthoukhong Bishnupur Northwest 04 40/Khoijuman Khunou Bishnupur
 (ii) “Buffer Zone” means the remaining area of the lake excluding Core Zone area.
+
+## Provision 4
+
 4. Prohibition of alienation of Loktak Lake.- No part of Loktak Lake whatsoever standing within the Loktak Lake together with all additions thereto or alterations thereof which may be made after the commencement of this Act, shall be sold out or leased out or let out on hire or exchanged or mortgaged or otherwise transferred or conveyed or allotted or converted in any form whatsoever to any person or organization or society or agency or trust.
 CHAPTER — ||
 REGULATIONS OF ACCESS TO LAKE RESOURCES

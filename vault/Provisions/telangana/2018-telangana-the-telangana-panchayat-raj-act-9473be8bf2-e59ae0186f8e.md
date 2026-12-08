@@ -269,10 +269,6 @@ Explanation:- For the purpose of this clause,-
 (i) ―Ordinary Meeting‖ shall mean a meeting held after giving a notice of at least three days before the day of the meeting;
 (ii) Where a meeting other than an ordinary meeting intervenes between ordinary meeting and another ordinary meeting, those two ordinary meetings shall be regarded as being consecutive to each other.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1993-telangana-the-telangana-scheduled-castes-scheduled-tribes-and-backward-43c53d7f0d-aa77f88748c5#Provision 5]]
-
 ## Provision 26
 
 26. Restoration of members to office.—Where a person ceased to be a member under section 20 or clause (a) of section 25 read with section 21, he shall be restored to office for such portion of the period for which he was elected as may remain unexpired at the date of such restoration, if and when the conviction or the sentence is annulled on appeal or revision or the disqualification caused by the sentence is removed by an order of the Government; and any person elected to fill the vacancy in the interim shall, on such restoration, vacate office.
@@ -645,11 +641,6 @@ Provided that no such notification shall be issued and no such rule shall be mad
 (3) Every Gram Panchayat may, with the previous approval of the prescribed authority also levy, in respect of lands lying within its jurisdiction, a duty in the form of a surcharge at such rate, not exceeding twenty-five naya paise in the rupee, as may be fixed by the Gram Panchayat on the local cess leviable under section 135 of the Telangana District Boards Act, 1955 and on the education tax leviable under section 37 of the Telangana Education Act, 1982.
 (4) Any resolution of a Gram Panchayat abolishing an existing tax or reducing the rate at which a tax is levied shall not be carried into effect without the previous approval of the Commissioner.
 (5) The manner of collection of the above taxes and devolution thereof shall be as may be prescribed by the Government.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1982-telangana-the-telangana-education-act-5475486930-2ee86f5a02c6#Provision 37]]
-- [[Statutes/telangana/1956-telangana-the-telangana-district-boards-act-cb88585b8e-e16b51b411c9]]
 
 ## Provision 65
 
@@ -1098,10 +1089,6 @@ Provided that every application for a license or permission under this Act shall
 
 122. Limitation of time for appeal.—In any case in which no time is fixed by the foregoing provisions of this Act for the presentation of an appeal allowed thereunder, such appeal shall, subject to the provisions of section 6 of the Limitation Act, 1963 be presented within thirty days after the date of receipt of the orders from which the appeal is preferred.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 6]]
-
 ## Provision 123
 
 123. Government and Market Committees not to obtain licenses and permissions.—Nothing in this Act or in any rule, bye-law or regulation made thereunder shall be construed as requiring the taking out of any license or the obtaining of any permission under this Act or any such rule, bye-law or regulation in respect of any place in the occupation or under the control of the State or Central Government or of a Mandal Praja Parishad or a Zilla Praja Parishad or of a Market Committee constituted under the Telangana (Agricultural Produce and Livestock) Markets Act, 1966 or in respect of any property of the State or Central Government or of any property belonging to such Mandal Praja Parishad or Zilla Praja Parishad or Market Committee.
@@ -1225,10 +1212,6 @@ Explanation:- For the removal of doubts it is hereby declared, that,-
 Provided further that where a Mandal Praja Parishad is abolished under clause (a), the President, Vice-President or an elected member holding office immediately before such abolition shall unless he is continued under the foregoing proviso cease to hold their respective offices.
 (4) Every Mandal Praja Parishad shall, by the name of the Mandal for which it is constituted or reconstituted, be a body corporate having perpetual succession and a common seal with power to acquire, hold and dispose of property and to enter into contracts and may by its corporate name sue and be sued.
 (5) The notification under sub-section (2) may contain such supplemental, incidental and consequential provisions as the Government may deem necessary and the Government may, from time to time, amend any such notification.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1974-telangana-the-telangana-districts-formation-act-2be8163a3e-fb3f433b2a01#Provision 3]]
 
 ## Provision 143
 
@@ -2377,6 +2360,10 @@ Provided that the Government shall not pass any order prejudicial to any party u
 (3) Notwithstanding anything contained in sub-section
 (1), every local body shall engage Chartered Accountants from out of the panels of Chartered Accountants made by the Commissioner or by the State Audit Department to get audited of the accounts maintained under sub-section (1) and for speedy finalization of their accounts:
 Provided that a Sarpanch or as the case may be Panchayat Secretary of a Gram Panchayat shall have to close the accounts of the Gram Panchayat and get them audited before the end of third quarter of the succeeding financial year.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/e9e6bf5c7da24a51-3df84b04fdf3]]
 
 ## Provision 285
 

@@ -989,9 +989,3 @@ SCHEDULE S.No. Name/Category Disciplinary Appellate Reviewing Of post Authority 
 5. Scale VI Executive Director Chairman & Board or in his absence Managing Chairman & Director or in Managing Director his absence/in case he has acted as Disciplinary Authority the Committee of the Board.
 6. Scale VII Chairman & Committee of Board Managing Director the Board or in his absence Executive Director.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 12]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 19]]
-

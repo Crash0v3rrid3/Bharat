@@ -50,7 +50,6 @@ CHAPTER II. REGISTRAR AND REGISTRATION.
 
 **Citation candidates**
 
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
 - [[Provisions/gujarat/1962-gujarat-the-gujarat-cooperative-societies-act-f7d6593311-7e98a701b227#Provision 156]]
 
 ## Provision 3
@@ -501,10 +500,6 @@ Explanation:- In this section the expression “Gujarat State Co-operative Union
 (a) of the Gujarat State Co-operative Union, if the society operates in more than one district, and
 (b) of the District Co-operative Board, in any other case, the whole or part of such sum in contributing to any prescribed co-operative purpose, or to any charitable purpose within the meaning of section 2 of the Charitable Endowments Act, 1890, or to any other public purpose. bProvided that the provisions of this section shall not apply to the societies in the co-operative credit structure.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 71
 
 71. Investment of funds.—(1) A society may invest, or deposits its fund,—
@@ -527,7 +522,7 @@ CHAPTER VII. MANAGEMENT OF SOCIETIES.
 
 **Citation candidates**
 
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 73
 
@@ -956,10 +951,6 @@ Provided that, where no such society exists or is registered within three years 
 (c) any charitable purpose as defined in section 2 of the Charitable Endowments Act, 1890.
 CHAPTER XA INSURED CO-OPERATIVE BANKS.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 115A
 
 115A. Order for winding up, reconstruction, supersession of committee, etc. of insured co- operative bank not to be made without sanction or requisition of Reserve Bank of India.—Notwithstanding anything contained in this Act, in the case of an insured co-operative bank,—
@@ -987,10 +978,6 @@ CO-OPERATIVE BANKS
 (d) “company” means any body corporate and includes a firm and other association of individuals;
 (e) “member of a family” in relation to a committee member means a wife or, as the case may be, a husband, father, mother, son who is dependent for his maintenance and unmarried daughter;
 (f) “Urban Co-operative Bank” means a society registered under this Act and doing the business of banking, as defined in clause (b) of section 5 of the Banking Regulation Act, 1949.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 
 ## Provision 115C
 
@@ -1059,10 +1046,6 @@ Provided that nothing contained in this sub-section shall render any such person
 Explanation.–for the purpose of this section, the expression, “specified bank” means,–
 (i) a bank having deposits of not less than fifty crores rupees;
 (iii) a bank which is Scheduled Bank within the meaning of clause (e) of section 2 of the Reserve Bank of India Act, 1934.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
 
 ## Provision 115J
 
@@ -1180,10 +1163,6 @@ Provided that, the rights of the bank shall be enforceable against the lessee or
 ## Provision 130
 
 130. Section 8 of Act XXXII of 1956 to apply to mortgages to Land Development Banks, subject to certain modifications.—Section 8 of the Hindu Minority and Guardianship Act, 1956, shall apply to mortgages in favour of a Land Development Bank,, subject to the modification that any reference to the Court therein shall be constructed as reference to the Collector or his nominee, and the appeal against the order of the Collector or his nominee shall be lie to the Commissioner.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
 
 ## Provision 131
 

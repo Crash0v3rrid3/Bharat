@@ -27,9 +27,7 @@ Explanation.–For the purposes of this sub-section, "Government company" shall 
 
 **Citation candidates**
 
-- [[Provisions/central/1962-the-atomic-energy-act-18cb51f0cc-ee2e7dfb5860#Provision 2]]
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 7]]
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
+- [[Provisions/additional/legislation-act/central/8bcf22e1f3e41493-37a9ba3fcf49#Provision 5]]
 
 ## Provision 2
 

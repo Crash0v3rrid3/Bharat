@@ -26,10 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) A child with disability referred to in sub-clause (A) of clause (ee) of section 2 shall, without prejudice to the provisions of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 (1 of 1996), and a child referred to in sub-clauses (B) and (C) of clause (ee) of section 2, have the same rights to pursue free and compulsory elementary education which children with disabilities have under the provisions of Chapter V of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995:
 Provided that a child with “multiple disabilities” referred to in clause (h) and a child with “severe disability” referred to in clause (o) of section 2 of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999 (44 of 1999) may also have the right to opt for home-based education.
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-national-trust-for-welfare-of-persons-with-autism-cerebral-palsy-m-22f744c7a9-d526a0c084fc#Provision 2]]
-
 ## Provision 4
 
 4. Special provisions for children not admitted to, or who have not completed, elementary education.—Where a child above six years of age has not been admitted in any school or though admitted, could not complete his or her elementary education, then, he or she shall be admitted in a class appropriate to his or her age:

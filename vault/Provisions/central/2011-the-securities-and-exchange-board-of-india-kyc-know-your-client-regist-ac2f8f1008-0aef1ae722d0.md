@@ -132,10 +132,6 @@ CODE OF CONDUCT SECURITIES AND EXCHANGE BOARD OF INDIA {KYC (KNOW YOUR CLIENT) R
 21. A KRA should have adequately trained staff and arrangements to render fair, prompt andcompetence services to its clients.
 22. A KRA shall develop its own internal code of conduct for governing its internal operationsand laying down its standards of appropriate conduct for its employees and officers in thecarrying out of their duties. Such a code may extend to the maintenance of professionalexcellence and standards, integrity, confidentiality, objectivity, avoidance of conflict ofinterests, disclosure of shareholdings and interests, etc.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-
 ## Provision 23
 
 23. A KRA shall not be party to—

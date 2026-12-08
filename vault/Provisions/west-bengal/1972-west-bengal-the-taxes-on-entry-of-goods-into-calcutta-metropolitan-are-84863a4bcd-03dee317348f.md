@@ -297,6 +297,9 @@ Provided that nothing hereinbefore contained shall include kerosene and crude oi
 20. Chandeliers, chimneys, electric 2 per cent. ad valorem. bulbs, globes.
 21. Crackers, fireworks, raw materials 5 per cent. ad valorem. and components thereof, safety fuses.
 22. Oilseeds of vegetable oils, other than 50 paise per 50 kilograms. mustard, rape, gound nut, cocoanut and til.
+
+## Provision 23
+
 23. Sulphur, potash chlonate, nitrate. 5 per cent. ad valorem. -
 24. Vegetable oils, other than mustard Rs. 2 per 50 kilograms oil, rape oil, gound nut oil, til oil (Rs. 1.50 per 50 kilo-and cocoanut oil. grams for castor oil) C
 25. Alum, caustic soda, phenyl, potash, 25 paise per 50 kilograms. refined saltpetre, ritha, saline substances, shikekai, soda, washing soda, other substances, not being soaps, used for washing clothes, floors, utensils.

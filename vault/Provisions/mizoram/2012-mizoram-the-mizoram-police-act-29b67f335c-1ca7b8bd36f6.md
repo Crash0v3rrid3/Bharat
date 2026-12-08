@@ -11,6 +11,187 @@ Original: [[Statutes/mizoram/2012-mizoram-the-mizoram-police-act-29b67f335c-1ca7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 6
+
+6. Selection and term of office of the Director General of Police.-
+(1) The State Government shall appoint the Director General of Police from amongst three senior-most police officers of the State, empanelled for the rank.
+(2) The empanelment for the rank of Director General of Police shall be done by the State Security Commission created under section 30 of Chapter IV of this Act, considering, inter alia, the following criteria:
+(a) Length of service and fitness of health, standards as prescribed by the State Government;
+(b) assessment of the performance appraisal reports of the previous 15 years of service by assigning weightage to different grading, namely, ‘Outstanding’, ‘Very Good’, ‘Good’, & ‘Satisfactory’;
+(c) range of relevant experience, including experience of work in central police organizations, and training courses undergone;
+(d) indictment in any criminal or disciplinary proceedings or on the counts of corruption or moral turpitude; or charges having been framed by a court of law in such cases.
+(e) due weightage to award of medals for gallantry, distinguished and meritorious service:
+(3) The Director General of Police so appointed, unless superannuating earlier, shall have a minimum tenure of two years:
+Providedthat the Director General of Police may be removed from the post before the expiry of his tenure by the State Government through a written order specifying reasons, consequent upon:
+(a) conviction by a court of law in a criminal offence or where charges have been framed by a court in a case involving corruption or moral turpitude; or
+(b) punishment of dismissal, removal, or compulsory retirement from service or of reduction to a lower post, awarded under the provisions of the All India Services (Discipline and Appeal) Rules, 1969 or any other relevant rule; or
+(c) suspension from service in accordance with the provisions of the said rules; or
+(d) incapacitation by physical or mental illness or otherwise becoming unable to discharge his functions as the Director General of Police; or
+(e) promotion to a higher post under either the State or the Central Government, subject to the officer’s consent to such a posting.
+
+## Provision 7
+
+7. Appointment of Legal Advisor.-
+(1) The State Government may appoint a Legal Advisor to assist and aid the Director General of Police on legal matters in the discharge of his duties and functions.
+(2) The State Government shall also ensure that every District Police Unit and every City Police Commissionerate is provided with one or more Legal Advisors to advise the police on legal issues and matters on the adequacy or otherwise of available evidence in various cases investigated by them. The police shall take necessary action on such advice before submitting the charge sheets in the cases. - 5 - Ex-20/2012
+8. Creation of Police Zones and Ranges
+(1) The State Government, in consultation with the Director General of Police, may, by notification, divide the entire geographical area of the state into one or more Police Zones. Each Zone, comprising two or more Police Ranges, shall be headed by an officer of the rank of Inspector General who shall supervise the police administration of the Zone and report directly to the Director General of Police.
+(2) The State Government, in consultation with the Director General of Police, may, by notification, create as many Police Ranges as deemed necessary. Each Range, consisting of two or more Police Districts, shall be headed by an officer of the rank of Deputy Inspector General who shall supervise the police administration of the Range and report directly to the Inspector General in charge of the Zone in the jurisdiction of which the Range falls.
+9. Police Districts The State Government, in consultation with the Director General, may, by notification, declare any area within the state to be a Police District. The administration of the police throughout such district shall vest in the Superintendent of Police who may be assisted by as many Additional, Assistant or Deputy Superintendents, as deemed necessary and are notified.
+10. District-level Special Cells, Sub-Divisions and Circles
+(1) For the purpose of dealing with a particular category of crime or providing better service to the community at large including victims of crime, the State Government may, in consultation with the Director General and by notification, create one or more Special Cells in each Police District, to be headed by an officer of the rank of Assistant/Deputy Superintendent of Police.
+(2) The State Government may, by notification, divide each Police District into as many Sub-Divisions as deemed necessary, to be headed by an officer of the rank of Assistant/Deputy Superintendent of Police.
+(3) The State Government may, by notification, divide each Police Sub-Division into two or more Circles, each headed by an officer of the rank of Inspector or Deputy Superintendent of Police:
+Provided that in the event of a Circle being put under the charge of a Deputy Superintendent, such officer shall report directly to the District Superintendent of Police.
+11. Police Stations
+(1) The State Government may, in consultation with the Director General of Police and by notification, create as many Police Stations with as many outposts as necessary, in a Police District as deemed necessary, duly keeping in view the population, the area, the crime situation, the workload in terms of law and order and the distances to be traversed by the inhabitants to reach the Police Station.
+(2) A Police Station shall be headed by a Station House Officer/Officer-in- Charge not below the rank of Sub-Inspector of Police:
+Providedthat larger Police Stations may be placed under the supervision of officers of the rank of Inspector of Police.
+(3) The State Government shall ensure availability of adequate strength of staff at each police station, duly based on the population, incidence of crime, law and order-related workload, and the geographical area.
+(4) The State Governments shall provide, as early as possible, each Police Station with all essential amenities including a reception-cum-visitors’ room, separate toilets for men and women and separate lock-ups for men and women.
+(5) Each Police Station shall have a Women and Child Protection Desk, staffed, as far as possible, by women police personnel, to record complaints of crimes against women and children and to deal with the tasks relating to administration of special legislations relating to women and children. Ex-20/2012 - 6 -
+(6) Each Police Station shall prominently display all the relevant information required to be made public, including the Supreme Court guidelines and directions, as also departmental orders on arrests, and the details regarding the persons arrested and held in lock-ups.
+
+## Provision 12
+
+12. Term of office of key police functionaries.-
+(1) An officer posted as a Station House Officer/Officer-in-Charge in a Police Station, as a Sub-Divisional Police Officer, as a Superintendent of Police of a District and as a Deputy Inspector General of Police in-charge of a Range shall have a term of a minimum of two years and a maximum of three years:
+Provided thatany such officer may be made to leave his post before the expiry of the minimum tenure of two years consequent upon:
+(a) promotion to a higher post; or
+(b) conviction, or charges having been framed, by a court of law in a criminal offence; or
+(c) punishment of dismissal, removal, discharge or compulsory retirement from service or of reduction to a lower rank awarded under the relevant Discipline & Appeal Rules; or
+(d) suspension from service in accordance with the provisions of the said Rules; or
+(e) incapacitation by physical or mental illness or otherwise becoming unable to discharge his functions and duties; or
+(f) the need to fill up a vacancy caused by promotion, transfer, or retirement; or
+(g) on deputation with the consent of the officer concerned.
+(2) In exceptional cases, an officer may be removed from his post by the competent authority before the expiry of his tenure for gross inefficiency and negligence or where a prima facie case of a serious nature is established after a preliminary enquiry:
+Providedthat in all such cases, the competent authority shall report in writing the matter with all details to the next higher authority as well as to the Director General of Police. It shall be open to the aggrieved officer, after complying with the order, to submit a representation against his premature removal to the Police Establishment Board, which shall consider the same on merit and recommend due course of action to the competent authority.
+Explanation: Competent authority means an officer authorized to order transfers and postings for the rank concerned.
+
+## Provision 13
+
+13. Coordination within the District Administration.-For the purpose of efficiency in the general administration of the district, it shall be lawful for the District Magistrate, in addition to the provisions of the Code of Criminal Procedure, 1973 and other relevant Acts, to coordinate the functioning of the police with other agencies of district administration in respect of matters relating to the following:
+(a) the promotion of land reforms and the settlement of land disputes;
+(b) extensive disturbance of the public peace and tranquility in the district;
+(c) the conduct of elections to any public body;
+(d) the handling of natural calamities and rehabilitation of the persons affected thereby;
+(e) situations arising out of any external aggression or internal disturbances;
+(f) any similar matter, not within the purview of any one department and affecting the general welfare of the public of the district; and
+(g) removal of any persistent public grievance.
+14. Railway Police
+(1) The State Government may, by notification in the Official Gazette, create one or more special police districts embracing such railway areas in the State as it may specify, and appoint a Superintendent of Police, one or more Assistant and Deputy Superintendent and such other police officers for each such special district as it may deem fit. - 7 - Ex-20/2012
+(2) Subject to the control of the Director General of Police, such police officers shall discharge police functions connected with the administration of railways situated within their respective charges, and such other functions as State Government may from time to time assign them.
+(3) Any police officer whom the State Government may by general or special order empower to act under this sub-section, may, subject to any orders which the government may make in this behalf, exercise within the special district or any part thereof any of the powers of an officer-in-charge of a Police Station in that district. While exercising such power he shall, subject to any such order as aforesaid, be deemed to be an officer-in-charge of the Police Station discharging the functions of such officer within the limits of his Station.
+(4) Subject to any general or special orders which the State Government may make in this behalf, such police officers shall, in the discharge of their function, be vested within every part of the state, with the powers and privileges and be subject to liabilities of police officers under this Act or any other law for the time being in force.
+(5) The Superintendent of Police may, with the previous permission of the State Government, delegate any of the powers and functions conferred on him by or under this Act, to an Assistant or Deputy Superintendent.
+15. State Intelligence and Criminal Investigation Departments
+(1) The state police organization shall have a State Intelligence Department for collection, collation, analysis and dissemination of intelligence, and a Criminal Investigation Department for investigating inter-state, inter-district crimes and other specified offences, in accordance with the provisions of Chapter IX of this Act.
+(2) The State Government shall appoint a police officer of or above the rank of Deputy Inspector General of Police to head each of the aforesaid departments.
+(3) The Criminal Investigation Department shall have specialized wings to deal with different types of crime requiring focused attention or special expertise for investigation. Each of these wings shall be headed by an officer not below the rank of a Superintendent of Police.
+(4) The State Intelligence Department shall have specialized wings, to deal with and coordinate specialized tasks such as measures for counter terrorism, counter militancy and VIP Security.
+(5) The State Government shall appoint by rules prescribed under this Act, an appropriate number of officers from different ranks to serve in the Criminal Investigation Department, and the State Intelligence Department, as deemed appropriate with due regard to the volume and variety of tasks to be handled.
+
+## Provision 16
+
+16. Technical and Support Services.-
+(1) The State Government shall create and maintain such ancillary technical agencies and services, under the overall control of the Director General of Police, as considered necessary or expedient for promoting efficiency of the Police Service.
+(2) (a) The services so created shall include a full fledged Forensic Science Laboratory at the State-level, and if possible, at a Police Range and a Mobile Forensic Science Unit for every district, with appropriate equipment and scientific manpower, in keeping with the guidelines laid down by the Directorate of Forensic Science or the Bureau of Police Research and Development of the Government of India.
+(b) The State Government shall take all measures to encourage and promote the use of science and technology in all aspects of policing.
+(3) The State Government, shall appoint for the whole state one or more Directors of Police Telecommunications, preferably not below the rank of Deputy Inspector General of Police and as many Superintendents of Police and Deputy Superintendents of Police as deemed necessary to assist him. Ex-20/2012 - 8 -
+
+## Provision 17
+
+17. Appointment of Directors of State Police Academies and Principals of Police Training Schools.-
+(1) The State Government shall establish a full-fledged Police Training Academy at the state level and as many fully-equipped Police Training Schools as deemed necessary for ensuring efficient post induction training of all directly-recruited police personnel in various ranks, pre-promotion training for all those promoted to higher levels and such thematic and specialized in-service training courses for police personnel of different ranks and categories as deemed necessary from time to time.
+(2) The State Government shall also ensure by rules prescribed, for appointment of senior and competent officers to head such Police training institutions, and appropriate number of officers from the Police Service, after careful selection having due regard to aptitude, academic qualifications, professional competence, experience and integrity. The State Government shall evolve a scheme of monetary and other incentives to attract and retain the best of the available talent in the Police Service to the faculties of such training institutions.
+(3) The State shall also ensure appointment of persons with academic accomplishments in the fields of law, sociology, psychology, criminology, forensic science and other academic subjects relevant to police profession to the permanent faculty positions in these training institutions.
+
+## Provision 18
+
+18. Organization of research.-The State Government may set up such bodies and take up such other steps as considered necessary or expedient for the purpose of undertaking research into matters relating to the efficiency of the Police Service.
+
+## Provision 19
+
+19. Oath or affirmation by police personnel.-Every member of the Police Service enrolled under this Act shall, on appointment and completion of training, make and subscribe before the Superintendent of Police or Commissioner of Police, as the case may be, or another officer appointed in that behalf by him as the case may be, an oath or affirmation, as prescribed.
+
+## Provision 20
+
+20. Certificate of appointment.-
+(1) Every police officer of or below the rank of Inspector shall on appointment receive a certificate in the form as prescribed. The certificate shall be issued under the hand and seal of such officer as the State Government may by general or special order direct.
+(2) The certificate of appointment shall become null and void, whenever the person named therein ceases to belong to the Police Service or shall remain inoperative during the period such person is suspended from the service.
+
+## Provision 21
+
+21. Special Police Officers.-
+(1) The Superintendent of Police or any officer, specially empowered in this behalf by the State Government, may, at any time by a written order issued under the hand and seal of such officer, appoint, for a period as specified in the appointment order, any able-bodied and willing person between the age of 18 and 50 years, whom he considers fit to be a Special Police Officer to assist the Police Service.
+(2) Every Special Police Officer so appointed shall:
+(a) on appointment, undergo prescribed training and thereafter receive a certificate in a form approved by the State Government in this behalf; and
+(b) shall have the same powers, privileges and immunities and be liable to the same duties and responsibilities and be subject to the same authorities as an ordinary police officer.
+(3) Every Special Police Officer so appointed shall be honorary in nature. However, the state government may by special order prescribe the honorarium to be paid to such Special Police Officers. - 9 - Ex-20/2012
+
+## Provision 22
+
+22. Appointment of Additional Police.-
+(1) Additional police comprising officers of such ranks or grades may be appointed or deputed for the purpose prescribed by the State Government for such time and on such pay as the authority prescribed in that behalf may determine.
+(2) Every Additional Police Officer upon such appointment, shall-
+(a) receive a certificate in a form approved by the State Government in this behalf;
+(b) be vested with all or such of the powers, privileges, duties and immunities of a police officer as are specially mentioned in the certificate; and
+(c) be subject to the orders of the Superintendent of Police.
+(3) The deployment or deputation of such Additional Police Officer may be made at the request of any person requiring such police, and the cost of such deployment shall be recovered in such manner as is prescribed under this Act or any other law for the time being in force. Chapter - III Armed Police Units
+
+## Provision 23
+
+23. District Armed Reserves and State Armed Police Battalions.-To assist the civil police promptly and efficiently in dealing with group protests and violent disturbances involving breaches of peace or law and order, and in disaster management functions, as well as to discharge such duties as require the presence of armed police, the State Government may create Armed Police units with appropriate manpower strengths in the form of an Armed Police Reserve for each Police District, (if and when considered necessary) and appropriate number of Armed Police Battalions for the state, including provision of women units
+
+## Provision 24
+
+24. Role and functions.-The Armed Police Battalions will be a state-level reserve, to be deployed under specific orders of the Director General of Police, to aid and assist the civil police in dealing with virulent and widespread problems of public disorder or other forms of violence, needing deployment of armed police beyond the resources of the district police.
+
+## Provision 25
+
+25. The District Armed Reserve.-The District Armed Reserve, if created, will function under the control, direction and supervision of the District Superintendent of Police and shall be the armed wing of the District Police to deal with an emergent law and order problem or any violent situation in the District, and for providing security guards or escort of violent prisoners, or such other duties as may be prescribed.
+
+## Provision 26
+
+26. Organizational structure of District Armed Reserves.-
+(1) The District Armed Police Reserve shall be headed by an officer of the rank of either a Deputy Superintendent of Police (Armed Reserve) or an Additional Superintendent of Police (Armed Reserve), depending on the manpower strength of the Armed Reserve set-up of the District.
+(2) The District Armed Reserve will be sub-divided into appropriate numbers of Platoons, each headed by a Reserve Sub-Inspector. The Platoons will be further subdivided into Sections, each of which will be headed by a senior Havilder or senior Head Constable. Each Section shall have two Havilders or Head Constables who could lead the half-Sections when so deployed.
+(3) The deployment of the District Armed Reserve for performing law and order duty with arms shall ordinarily not be in less than Section strength. Only when large-scale deployments have to be made, covering a wide area, and when firearms are not needed, the Armed Reserve set-up could be utilized in the strength of half-Sections. Ex-20/2012 - 10 -
+(4) Each Armed Reserve set-up shall have an appropriate number of Reserve Inspectors to deal with general administration of the Reserve, maintenance of equipment and stores, and training.
+(5) It shall be the duty of the District Superintendent of Police to ensure that the personnel of the Reserve are deployed in a manner that ensures their regular training and constant preparedness for their tasks, as also a fair rotation between duty and rest for them.
+
+## Provision 27
+
+27. Organizational structure of the Armed Police Battalions.-A Commandant, equivalent in rank to Superintendent of Police, shall head each Armed Police Battalion. The Commandant shall be assisted by a Deputy Commandant, equivalent in rank to Additional Superintendent of Police, who will also be the Second-in-Command of the Battalion. Each Battalion shall be divided into appropriate number of Service Companies and a Headquarters Company, each of which will be headed by an Assistant Commandant, equivalent in rank to Deputy Superintendent of Police.
+
+## Provision 28
+
+28. Administration, Training, etc of Armed Police Battalions set up.-The Armed Police Battalions set-up of the state shall be headed by an officer of or above the rank of Deputy Inspector General, depending on the number of Battalions in the state, who shall be responsible for the administration, training, operational preparedness and welfare of personnel of all the armed police units in the state, under the overall guidance and supervision of the Director General. Chapter - IV Superintendence and Administration of Police
+
+## Provision 29
+
+29. Superintendence of state police to vest in the State Government.-
+(1) It shall be the responsibility of the State Government to ensure an efficient, effective, responsive and accountable Police Service for the entire state. For this purpose, the power of superintendence of the Police Service shall vest in and be exercised by the State Government in accordance with the provisions of this Act.
+(2) The State Government shall exercise its superintendence over the police in such manner and to such an extent as to promote the professional efficiency of the police and ensure that its performance is at all times in accordance with the law. This shall be achieved through laying down policies and guidelines, setting standards for quality policing, facilitating their implementation and ensuring that the police performs its task in a professional manner with functional autonomy.
+
+## Provision 30
+
+30. State Security Commission.-The State Government shall, within six months of the coming into force of this Act, establish a State Security Commission to exercise the functions assigned to it under the provisions of this Chapter.
+
+## Provision 31
+
+31. Composition of the Commission.-
+(1) The State Security Commission shall have as its members:
+(a) the Home Minister as its Chairperson;
+(b) the Leader of the Opposition in the State Assembly;
+(c) a retired District Judge, nominated by the Chief Justice of the High Court;
+(d) the Chief Secretary;
+(e) the Secretary in charge of the Home Department;
+(f) the Director General of Police as its Member-Secretary; and
+(g) two non-political persons (hereinafter referred to as “Independent Members”) of proven reputation for integrity and competence in administration, law enforcement and security related matters to be appointed by the State Government. - 11 - Ex-20/2012
+(2) No serving Government employee shall be appointed as an Independent Member.
+(3) Any vacancy in the State Security Commission shall be filled up as soon as practicable, but not later than three months after the seat has fallen vacant.
+
 ## Provision 32
 
 32. Grounds of ineligibility for Independent Members.-No person shall be appointed as an Independent Member of the State Security Commission if he –
@@ -19,7 +200,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) has been dismissed or removed from service or compulsorily retired on the grounds of corruption or misconduct; or
 (d) holds an elected office, including that of Member of Parliament or State Legislature or a local body, or is an office-bearer of any political party or any organization connected with a political party; or
 (e) is of unsound mind.
+
+## Provision 33
+
 33. Term of office of Independent Members.-A person shall be appointed as an Independent Member for a period of three years. The same person shall not be appointed for more than two consecutive terms.
+
+## Provision 34
+
 34. Removal of Independent Members.-
 (1) An Independent Member may be removed from the State Security Commission by a two-thirds majority of members of the Commission on any of the following grounds:-
 (a) proven incompetence; or
@@ -28,20 +215,35 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) incapacitation by reasons of physical or mental infirmity or otherwise becoming unable to discharge his functions as a member.
 (2) In addition, an Independent Member shall be removed from the State Security Commission if he incurs any of the grounds of ineligibility specified under Section 32.
 (3) The State Security Commission shall explicitly state in writing the grounds for such removal.
+
+## Provision 35
+
 35. Functions of the State Security Commission.-The State Security Commission shall perform the following functions -
 (a) frame broad policy guidelines for promoting efficient, effective, responsive and accountable policing, in accordance with the law;
 (b) prepare panels of police officers for the rank of Director General of Police against prescribed criteria with the provisions of Section 6 of Chapter II;
 (c) identify performance indicators to evaluate the functioning of the Police Service. These indicators shall, inter alia, include: operational efficiency, public satisfaction, victim satisfaction vis-à-vis police investigation and response, accountability, optimum utilization of resources, and observance of human rights standards; and
 (e) review and evaluate organizational performance of the Police Service in the state as a whole as well as district-wise against (i) the Annual Plan, (ii) performance indicators as identified and laid down, and (iii) resources available with and constraints of the police.
+
+## Provision 36
+
 36. Expenses of the State Security Commission.-The expenses on account of remuneration, allowances and travel in connection with official business of the State Security Commission, in respect of the Independent Members shall be borne by the State Government. Ex-20/2012 - 12 -
+
+## Provision 37
+
 37. Administration of Police.-
 (1) The administration of Police throughout the state shall be vested in the Director General of Police and in such Additional Directors General, Inspectors General, Deputy Inspectors General and other officers as appointed under this Act.
 (2) The administration of police in a district shall vest in the District Superintendent of Police.
 (3) Administration will mean the management of the Police Force of the State, subject to law, rules and regulations; and will include framing of regulations; supervising the functioning of the police at all levels; appointment to subordinate ranks of the Service, deployment of the police personnel, posting, transfers, and maintenance of discipline and high morale in the entire State police force.
 Provided that the State Government may intervene in the exercise of the powers of administration by the Director General of Police or any other authorized officer only in accordance with the prescribed rules, regulations or in exceptional circumstances involving urgent public interest, reasons for which shall be recorded in writing.
+
+## Provision 38
+
 38. Powers and responsibilities of the Director General of Police.-As head of the state Police Force, it shall be the responsibility of the Director General of Police to;
 (a) operationalise the policies, the Strategic Plan and the Annual Plan prepared by the State Government.
 (b) administer, control and supervise the Police Service to ensure its efficiency, effectiveness, responsiveness and accountability.
+
+## Provision 39
+
 39. Police Establishment Board and its functions.-
 (1) The State Government shall constitute a Police Establishment Board (hereinafter referred to as the ‘Establishment Board) with the Director General of Police as its Chairperson and four other senior-most officers within the police organization of the State as members.
 (2) The Police Establishment Board shall accept and examine complaints from police officers about being subjected to illegal orders and shall make appropriate recommendation to the Director General of Police for necessary action:
@@ -90,16 +292,31 @@ Providedthat if the matter under report involves any authority of or above the r
 53. Complaint against Village Defense Party In the event of any complaint against the Village Defense Party or its members, the Superintendent of Police will take appropriate action, including, if necessary, removal of the concerned members.
 54. Day-to-day needs of Village Defense Party. Membership of the Village Defense Party shall be voluntary and honorary. However, to facilitate the proper functioning of the Village Defense Party, the Officer-in-Charge/Station House Officer shall provide its members with the required equipment of day-to-day needs as well as reasonable out-of-pocket expenses, as prescribed from time to time. The District Superintendent of Police will make arrangements for necessary training of the members of each Village Defense Party.
 55. Identification Badge. The members of the Village Defense Party shall wear such an Identification Badge as issued by the District Superintendent of Police. Ex-20/2012 - 16 -
+
+## Provision 56
+
 56. Return of Badge.-Any person who for any reason ceases to be a member of a Village Defense Party shall forthwith deliver, to the Superintendent of Police or to an officer authorized by him, his Identification Badge and all records and documents maintained by him as a member of the Village Defense Party.
+
+## Provision 57
+
 57. Community Liaison Group.-The District Superintendent of Police shall constitute a Community Liaison Group for each Police Station, comprising respectable local residents of the area with unimpeachable character and antecedents, including retired public servants and heads of teaching institutions, if any, as representatives of the community, to generally advise the police in their functioning. The Community Liaison Group shall have a fair representation of gender, and all other segments and professions, of the society in villages falling in the Police Station area. The Community Liaison Group shall have two representatives nominated by each Village Council / Panchayat Samiti in the jurisdiction of the concerned Police Station from amongst its members:
 Providedthat no person convicted by a court of law or against whom charges have been framed by a court of law in a criminal case, or dismissed, removed, discharged or compulsorily retired from any employment on grounds of corruption, moral turpitude or misconduct shall be eligible to be inducted into the Community Liaison Group.
 Provided furtherthat no person who is connected with any political party or an organization allied to a political party, other than the nominated representatives of the Village Council/Panchayat Samiti, shall be eligible to be inducted into the Community Liaison Group.
+
+## Provision 58
+
 58. Identifying Policing need and meeting of Community Liaison Group.-The Community Liaison Group will identify the existing and emerging policing needs of the area, which will be taken into consideration by the Station House Officer/Officer-in-Charge while preparing the annual policing strategy and action plan for his jurisdiction, for submission to the District superintendent of Police. The Community Liaison Group shall perform such other functions as prescribed. It will meet as frequently as necessary, and at least once in each quarter of a year. The meetings of the Community Liaison Group may be attended by the Sub-Divisional Police Officer as well as the officer in charge of the Police Station and the Circle Inspector. The meetings shall be open to public. Chapter - VII Policing in Metropolitan Areas, Major Urban and Other Notified Areas
+
+## Provision 59
+
 59. Establishment of Metropolitan Police.-The State Government may, if and when considered expedient, establish for each of the metropolitan areas, other major urban areas with a sizable population (as determined by the State Government), and such other areas as notified for the purpose from time to time, a police system which is capable of handling the typically complex problems of crime, public order and internal security in urban areas, which call for quick and comprehensive response springing from purposeful direction, unitary chain of command, professional competence, functional specialization, and legal authority coupled with accountability, in accordance with the provisions of this Chapter.
 60. (1) Commissioner of Police: The Commissioner of Police in whom the administration of police is vested in such area may be an officer of the rank of Deputy Inspector General of Police or above, depending on the population, and the magnitude and complexity of policing tasks in such area. - 17 - Ex-20/2012
 (2) Additional, Joint, Deputy and Assistant Commissioners of Police: The Government may divide the area specified in Section 59 into convenient territorial units and appropriate special units, and appoint one or more Additional, Joint, Deputy and Assistant Commissioners to assist the Commissioner of Police in the discharge of his duties.
 (3) Powers, functions and duties: The Commissioner of Police and other officers under him shall exercise such powers, perform such functions and duties and shall have such responsibilities and authority, as prescribed:
 Providedthat any of these powers, functions, or duties, exercised or performed by the Commissioner of Police, shall be subject to the overall control and direction of the Director General of Police.
+
+## Provision 61
+
 61. Magisterial powers of Commissioner of Police.-Subject to such conditions and limitations as may be specified by the State Government:
 (a) the Commissioner of Police shall exercise the powers and duties of an Executive Magistrate under such provisions of the Code of Criminal Procedure 1973 (Act No 2 of 1974), and such other Acts, as may be specified in addition to the normal police powers and duties exercised by the District Superintendent of Police.
 (b) any officer subordinate to the Commissioner of Police (not being an officer below the rank of Assistant Commissioner of Police) shall exercise the powers and duties of an Executive Magistrate, under the provisions of the Code of Criminal Procedure, 1973 (Act No 2 of 1974), as may be specified, under the overall control and supervision of the Commissioner of Police.
@@ -129,36 +346,102 @@ Providedthat any of these powers, functions, or duties, exercised or performed b
 (10) The Child marriage Restraint Act, 1929(Act No. 19 of 1929).
 66. Police to be associated in urban planning While planning for any major developmental activity including development of new colonies, the concerned agency shall consult the Commissioner of Police to assess the likely impact of the proposed developmental activity on the safety and security needs of the citizens or any other policing requirements, and the suggestions based on such assessment shall be given due consideration in finalizing the plan.
 67. Liaison and coordination with other government agencies In order to ensure proper liaison, consultation and coordination between the police, the municipal authorities, the district administration and such other departments of the government, whose functioning impacts the working of the police, the State Government, by notification, will constitute appropriate coordination machinery and lay down procedures. Chapter – VIII Policing in the Context of Public Order and Internal Security Challenges
+
+## Provision 68
+
 68. Internal Security Schemes.-The Director General of Police shall, with the approval of the State Government, draw up an Internal Security Scheme for the entire state as well as for each of the districts and urban areas notified under Section 59, to deal with problems of Public Order and Security of State, as specific to the area.
+
+## Provision 69
+
 69. Review and revision of the Internal Security Schemes.-The Internal Security Schemes so formulated shall be reviewed, and revised as necessary, at least once annually and more frequently if required.
+
+## Provision 70
+
 70. Matters to be covered under Internal Security Schemes.-
 (1) The Internal Security Schemes will, as far as possible, cover all major problems the area is prone to or which can otherwise be anticipated in the whole or any part thereof. In preparing the Schemes, the Director General of Police shall give special attention to likely disturbance of public order arising out of non-implementation of developmental programmes in the backward and not so easily accessible areas. - 19 - Ex-20/2012
 (2) The schemes will provide that officers deploying the police to deal with situations of conflict between communities, classes, castes, and political groups shall ensure that its composition, as far as possible, reflects social diversity of the area including adequate representation of weaker sections and minorities.
+
+## Provision 71
+
 71. Coverage of vital installations under Internal Security Schemes.-The Internal Security Scheme shall, inter alia, cover the role of the police with regard to the security of any establishment or installation relating to critical infrastructure, if any located in the area.
+
+## Provision 72
+
 72. Matters to be taken under certain situations.-
 (1) Any organization, while taking up any activity or programme which is otherwise unobjectionable but may have the potential for disturbing law and order may inform the police, and thereupon, the police shall take such measures as may be deemed necessary to deal with the situation.
 (2) While preparing the Internal Security Scheme under Section 68, the police shall take into consideration the contingencies of specific law and order problems, and security requirements that may arise in such situations.
 73. Regular updating of Internal Security Schemes The Internal Security Schemes will incorporate regularly updated and comprehensive Standard Operating Procedures for the action to be taken by the police, independently or in coordination with other concerned agencies in the period preceding, during, and in the aftermath of problems of each kind. Chapter - IX Effective Crime Investigation, Including Use of Science and Technology in Investigation
+
+## Provision 74
+
 74. Investigations by Special Crime Investigation Unit.-The State Government shall ensure that in all urban Police Stations and those in the crime-prone rural areas, a Special Crime Investigation Unit, headed by an officer not below the rank of Sub-Inspector of Police, is created with an appropriate strength of officers and staff, for investigating organized, economic and heinous crimes. The personnel posted to this unit shall not be diverted to any other duty, except under very special circumstances with the written permission of the Director General of Police.
+
+## Provision 75
+
 75. Selection of officers for Special Crime Investigation Unit.-The officers posted in Special Crime Investigation Units will be selected on the basis of their aptitude, professional competence and integrity. Their professional skills will be upgraded, from time to time, through specialized training in investigative techniques, particularly in the application of scientific aids to investigation and forensic science techniques.
+
+## Provision 76
+
 76. Tenure of officers posted in the Special Crime Investigation Unit.-Officers posted to Special Crime Investigation Units will normally have a minimum tenure of three years and a maximum of five years, after which they will be rotated to law and order and other assignments.
+
+## Provision 77
+
 77. Cases to be investigated by the Special Crime Investigation Unit.-
 (1) The officers posted to the Special Crime Investigating Units will investigate organized crimes, serious economic offences and such heinous crimes as notified by the Director General of Police, besides any other cases specially entrusted to the unit by the District Superintendent of Police. Ex-20/2012 - 20 -
 (2) All other crimes will be investigated by other staff posted in such Police Stations. Necessary legal and forensic advice will be made available to investigating officers of Special Crime Investigating Units during investigations.
+
+## Provision 78
+
 78. Supervision of investigation taken up by the Special Crime Investigation Unit.-The investigations of cases taken up by the Special Crime Investigation Unit, over and above the supervision by the Station House Officer/Officer-in-Charge concerned, will be supervised at the district level by an officer not below the rank of Deputy Superintendent of Police, assisted by an appropriate number of officers to ensure quality investigation on professional lines.
+
+## Provision 79
+
 79. Criminal Investigation Department.-The Criminal Investigation Department shall take up investigation of inter-state, inter-district and other crimes of serious nature as notified by the government and will have specialized units for investigation of cyber crime, organized crime, homicide cases, economic offences, and any other category of offences, as notified by the State Government and which require specialized investigative skills.
+
+## Provision 80
+
 80. Selection of officers.-The officers posted to the Criminal Investigation Department will be selected on the basis of their aptitude, professional competence, experience and integrity. They will undergo appropriate training upon induction, and their knowledge and skills will be upgraded from time to time through appropriate refresher and specialized courses.
+
+## Provision 81
+
 81. Scientific aids to investigation.-The Criminal Investigation Department shall be equipped with adequate facilities of scientific aids to investigation and forensic science including qualified and trained manpower. Chapter X Training, Research and Development
+
+## Provision 82
+
 82. Training Policy.-The State Government shall evolve a Training-cum-Education Policy for the police, keeping in view the current and anticipated requirements of policing. The Policy will, as far as possible, take into account any guidelines in respect of police training as may be issued by the Union Government from time to time. The training policy shall aim at achieving the objectives of imparting knowledge in police subjects, developing of professional skills, inculcating the right attitudes, and promoting constitutional and ethical values among police personnel.
+
+## Provision 83
+
 83. Linking of training and promotion.-The Training Policy shall ensure that police personnel are adequately trained to efficiently perform their job. Successful participation in appropriate training programmes shall be linked, as far as possible, to the promotion of police personnel of different ranks, and to their postings to different assignments, in a structured manner, as notified by the State Government from time to time.
+
+## Provision 84
+
 84. Regular up-gradation of Training Institutions.-The State Government shall create and upgrade, from time to time, the infrastructure and capabilities of their training institutions in consonance with the holistic training needs of police personnel of different ranks, which shall include, besides all types of specialized training, a compulsory refresher training course of appropriate duration, for all ranks at regular intervals. For this purpose, the State Government shall also create a suitable training centre with the requisite infrastructure in each Police District or Armed Police Battalion, as the case may be. - 21 - Ex-20/2012
+
+## Provision 85
+
 85. Availing training facilities of the Central and Regional Police Training Institutions.-The State Government shall ensure that full advantage is taken of the training facilities available in central and regional police training institutions, to adequately train police personnel of the state in specialized professional subjects, and to train the trainers of the state police training institutions.
+
+## Provision 86
+
 86. To follow standards and guidelines issued by Government of India and National Police Academy in training.-In upgrading their training infrastructure as well as the content and methodologies of their training courses, the training institutions shall take maximum advantage of the standards and practices evolved or guidelines issued by organizations such as the Bureau of Police Research and, Development of Government of India, and the National Police Academy.
+
+## Provision 87
+
 87. Research and Development.-The State Government may establish a State Bureau of Police Research and Development with provision for appropriate staff, funds and other resources regularly to undertake research and analysis on all such subjects and issues which may lead to improvement in the standards of police functioning and performance. The State Government may also sponsor, in other reputed organizations and institutions, special studies and research in subjects having relevance to policing.
+
+## Provision 88
+
 88. Harnessing of developing technology and scientific aids in investigation.-The State Government may also take appropriate measures to harness developing technology for scientific and technical assistance in the investigation and detection of crime, and other policing tasks.
+
+## Provision 89
+
 89. Career planning - Procedure for promotion of police officers.-
 (1) The State Government shall formulate a policy for career progression of police personnel in a manner that will ensure avenues for at least three promotions to meritorious officers in their career, through a transparent process in accordance with the provisions laid down in Mizoram Police manual.
 (2) Promotion to each rank in the Police Service shall be based on merit, which would include seniority, to be evaluated through the result of a qualifying examination or performance evaluation in respect of each officer. The Director General of Police shall, with the approval of the State Government, frame the evaluation criteria for each rank and category of police personnel. Chapter - XI Regulation, Control and Discipline
+
+## Provision 90
+
 90. Framing of rules for administration of police.-Subject to the approval of the State Government, the Director General of Police shall make rules, regulations or issue orders, not inconsistent with this Act or with any other enactment for the time being in force for:
 (a) prevention and investigation of crime;
 (b) maintenance of law and order;
@@ -171,6 +454,9 @@ Providedthat any of these powers, functions, or duties, exercised or performed b
 (i) regulating the collection and communication of intelligence and information by the police;
 (j) prescribing the records registers and forms to be maintained and the returns to be submitted by different police units and officers; and
 (k) the purpose, generally, of rendering the police more efficient, and preventing abuse of power and neglect of duties by them.
+
+## Provision 91
+
 91. Disciplinary Penalties.-
 (1) Subject to the provisions of Article 311 of the Constitution and the Rules and Regulations made under this Act, an officer of the rank of Superintendent of Police or above may award any of the following punishment to a police officer of a rank for which he is the appointing authority:
 (a) reduction in rank;
@@ -186,6 +472,9 @@ Providedthat any of these powers, functions, or duties, exercised or performed b
 (3) An Assistant Superintendent of Police or any officer of equivalent rank may award the punishment of reprimand or censure to an officer of or below the rank of Sub Inspector of Police.
 (4) Any officer of and above the rank of Inspector may award punishments to Constables and Head Constables, as prescribed.
 (5) Any punishment mentioned in sub-Sections (1), (2), (3) or (4), awarded to an officer, will not absolve him or her from any liability for prosecution for any criminal offence committed by him or her in the same transaction for which departmental action has led to award of punishment to him or her for any transgression of departmental rules.
+
+## Provision 92
+
 92. Suspension.-
 (1) A police officer of or above the rank of Superintendent of Police may place a police officer of the rank of Sub-Inspector or below subordinate to him, under suspension:
 (a) where a disciplinary proceeding for award of punishment against him is contemplated or is pending;
@@ -194,7 +483,13 @@ Providedthat any of these powers, functions, or duties, exercised or performed b
 (2) Every order of suspension passed under this section shall be in writing, giving briefly the reasons.
 (3) Where an officer is placed under suspension, whether in connection with a disciplinary proceeding or otherwise, and another disciplinary proceeding is ordered against him during the currency of that suspension, the authority competent to place him under suspension may, - 23 - Ex-20/2012 for reasons to be recorded in writing, direct that the officer shall continue to be under suspension until the completion of all or any of such proceedings.
 (4) An order of suspension so made shall be reviewed every 90(ninety) days by a Review Committee to be constituted by the Director General of Police and may at any time be revoked or modified, suo motoor on a representation made by the officer under suspension, by the authority which made the order or by any authority to which such authority is subordinate, on the basis of recommendation of the suspension Review Committee.
+
+## Provision 93
+
 93. Authority to suspend officers of subordinate ranks.-Suspension orders of officers of subordinate rank shall be made only by police officers above or of the equivalent rank of Superintendent of Police.
+
+## Provision 94
+
 94. Misconduct.-A police officer shall, in addition to any other delinquent act or behaviour, as specified in the relevant rules, be liable for disciplinary action for any of the following misconduct:
 (a) disobedience of lawful orders;
 (b) neglect of duty;
@@ -203,17 +498,38 @@ Providedthat any of these powers, functions, or duties, exercised or performed b
 (e) act of cowardice;
 (f) misuse of authority; or
 (g) any act unbecoming of an officer.
+
+## Provision 95
+
 95. Appeals against orders of punishment.-An appeal against any order of punishment passed against an officer under Section 91 or any rules made there under, shall lie;-
 (a) where the order is passed by the Director General of Police, to the State Government; and
 (b) where the order is passed by an officer subordinate to the Director General of Police, to the officer next higher in rank in the police hierarchy who passed such order.
+
+## Provision 96
+
 96. Separate set of rules for police personnel.-The State Government shall frame the Classification, Control and Appeals Rules for police personnel, which will, among other things, ensure timely disposal of disciplinary proceedings.
+
+## Provision 97
+
 97. Police officers always on duty.-
 (1) Every officer not on leave or under suspension shall, for all purposes of this Act, be considered to be always on duty and may at any time be deployed in any part of the state.
 (2) The State Government shall, however, ensure the grant of at least one day off in a week to all police personnel or make provision of appropriate compensatory benefits in lieu of such weekly off, if under extraordinary situations the same cannot be granted to any of them.
+
+## Provision 98
+
 98. No abdication or withdrawal without authority.-No police officer shall abdicate his duties or withdraw himself from his place of posting or deployment, without proper authorization.
 Explanation: An officer who, being absent on authorized leave, fails without reasonable cause to report for duty at the expiration of such leave, shall be deemed within the meaning of this Section to withdraw himself from the duties of his office.
+
+## Provision 99
+
 99. Police officer barred from other employment.-No police officer shall engage in any other employment or office of profit whatsoever, other than his duties under this Act. Ex-20/2012 - 24 -Chapter - XII Police Accountability
+
+## Provision 100
+
 100. Accountability of Police.-In addition to the already existing mechanisms, and functions, duties and responsibilities of the departmental authorities, accountability of the police shall be further ensured through the additional mechanisms detailed in this chapter. Accountability for conduct
+
+## Provision 101
+
 101. Police Accountability Commission.-The State Government shall, within three months of the coming into effect of this Act, establish a State-level Police Complaints Authority to be named as the State -Level Police Accountability Commission (“the Commission”), consisting of a Chairperson, Members and such other staff as may be necessary, to inquire into public complaints supported by sworn statement against the police personnel for serious misconduct and perform such other functions as stipulated in this Chapter.
 102. Composition of the Commission The Commission shall have five members with a credible record of integrity and commitment to human rights and shall consist of;-
 (a) a retired High Court Judge or a retired IPS officer of the level of DGP from another state cadre, who shall be the Chairperson of the Commission;
@@ -222,6 +538,9 @@ Explanation: An officer who, being absent on authorized leave, fails without rea
 (d) a person of repute and standing from the civil society; and
 (e) a retired officer with experience in public administration from another state:
 Provided thatat least one member of the Commission shall be a woman and not more than one member shall be a retired police officer.
+
+## Provision 103
+
 103. Ineligibility for membership.-A person shall be ineligible to be a member of the Commission, if he
 (a) is not a citizen of India;
 (b) is above 70 years of age;
@@ -233,23 +552,38 @@ Provided thatat least one member of the Commission shall be a woman and not more
 (h) has been convicted for any criminal offence involving moral turpitude or for an offence punishable with imprisonment of one year or more;
 (i) is facing prosecution for any offence mentioned in Sub-section (h) above and against whom charges have been framed by a court of law; or
 (j) is of unsound mind and has been so declared by a competent court - 25 - Ex-20/2012
+
+## Provision 104
+
 104. Term of office and conditions of service of members and Chairperson.-
 (1) The term of office of a member, and the Chairperson, shall be three years unless;-
 (a) he resigns at any time before the expiry of his term; or
 (b) he is removed from the office on any of the grounds mentioned in Section 103.
 (2) Members shall be eligible for reappointment on the expiry of term, provided that no member shall be eligible to hold office for more than two terms.
 (3) The remuneration, allowances and other terms and conditions of service of the members shall be as notified by the State Government from time to time and shall not be varied to their disadvantage after appointment.
+
+## Provision 105
+
 105. Removal of members.-Any member of the Commission may be removed from office, on the recommendation of the Commission, by an order of the State Government on the grounds of;-
 (a) proven misconduct or misbehavior;
 (b) persistent neglect to perform duties of the Commission;
 (c) occurrence of any situation that would make a member ineligible for appointment to the Commission under Section 103; or
 (d) any member engaging himself during his term of office in any paid employment outside the duties of his office.
+
+## Provision 106
+
 106. The staff of the Commission.-
 (1) Members of the Commission shall be assisted by adequate staff with requisite skills, for efficient discharge of their functions of the Commission.
 (2) The strength of the staff may be prescribed by the State Government, keeping in view the size of the state, its population, and the average number of complaints against the police, and shall be periodically reviewed and revised.
 (3) The staff shall be selected by the Commission, inter alia, on a contractual basis, through a transparent process.
 (4) The remuneration and other terms and conditions of service of the staff shall be as prescribed from time to time.
+
+## Provision 107
+
 107. Conduct of business.-The Commission shall devise its own rules for the conduct of its business.
+
+## Provision 108
+
 108. Functions of the Commission.-
 (1) The Commission shall inquire into allegations of “serious misconduct” against police personnel, as detailed below, either suo motoor on a complaint received from any of the following;-
 (a) a victim or any person on his behalf;
@@ -267,6 +601,9 @@ Provided thatthe Commission shall inquire into a complaint of such arrest or det
 Explanation: “Misconduct” in this context shall mean any willful breach or neglect by a police officer of any law, rule, regulation applicable to the police that adversely affects the rights of any member of the public, excluding “serious misconduct” as defined in sub-Section (1)
 (4) The Commission may also call for a report from, and issue appropriate advice for further action or, if necessary, a direction for a fresh inquiry by another officer, to the Director General of Police when a complainant, being dissatisfied by the outcome of, or inordinate delay in the process of departmental inquiry into his complaint of “misconduct” as defined above, by any police officer, brings such matter to the notice of the Commission; and
 (5) The Commission may lay down general guidelines for the state police to prevent misconduct on the part of police personnel.
+
+## Provision 109
+
 109. Powers of the Commission.-
 (1) In the cases directly enquired by it, the Commission shall have all the powers of a civil court trying a suit under the Code of Civil Procedure, 1908, and in particular in respect of the following matters;-
 (a) summoning and enforcing the attendance of witnesses and examining them on oath;
@@ -280,13 +617,22 @@ Explanation: “Misconduct” in this context shall mean any willful breach or n
 (4) Every proceeding before the Commission shall be deemed to be a judicial proceeding within the meanings of Sections 193 and 228, and for the purposes of Section 196 of the Indian Penal Code, 1860 (Act No 45 of 1860), the Commission shall be deemed to be a civil court for all the purposes of Section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973 (Act No 2 of 1974).
 (5) The Commission shall have the power to advise the State Government on measures to ensure protection of witnesses, victims, and their families who might face any threat or harassment for making the complaint or for furnishing evidence. - 27 - Ex-20/2012
 (6) The Commission may visit any police station, lock-up, or any other place of detention used by the police and, if it thinks fit, it may be accompanied by a police officer.
+
+## Provision 110
+
 110. Statements made to the Commission.-No statement made by a person in the course of giving evidence before the Commission shall subject that person to a civil or criminal proceeding or be used against him in such proceeding, except in a prosecution for giving false evidence:
 Provided thatthe statement
 (a) is made in reply to the question which he is required by the Commission to answer; or
 (b) is relevant to the subject matter of the inquiry.
 Provided further thaton conclusion of the inquiry into a complaint of ‘serious misconduct’ against the police personnel, if the Commission is satisfied that the complaint was vexatious, frivolous or malafide, the Commission may impose such fine as considered appropriate on the complainant.
+
+## Provision 111
+
 111. Persons likely to be prejudicially affected to be heard.-If, at any stage of the inquiry, the Commission considers it necessary to inquire into the conduct of any person, or is of the opinion that the reputation of any person is likely to be prejudicially affected by the inquiry, it shall give that person a reasonable opportunity of being heard in the inquiry and to produce evidence in his support:
 Provided that nothing in this section shall apply where the credibility of a witness is being impeached.
+
+## Provision 112
+
 112. Decisions and Directions of the Commission.-
 (1) In the cases directly inquired by the Commission, it may, upon completion of the inquiry, communicate its findings to the Director General of Police and the State Government with a direction to:-
 (a) register a First Information Report; and/or
@@ -322,16 +668,25 @@ Provided thatif the complaint contains allegations against any police officer of
 (d) issue appropriate advice to the District Superintendent of Police for expeditious completion of inquiry, if, in the Authority’s opinion, the inquiry is getting unduly delayed in any such case;
 (e) report cases to the Commission where departmental enquiry into ‘misconduct’ is not concluded in time by the police department in spite of the Authority’s advice(s) to the District Superintendent of Police issued under sub-section (d) above. - 29 - Ex-20/2012
 (2) The Authority may also, in respect of a complaint of ‘misconduct’ against an officer below the rank of Assistant/Deputy Superintendent of Police, call for a report from, and issue appropriate advice for further action or, if necessary, a direction for fresh inquiry by another officer, to the District Superintendent of Police when a complainant, being dissatisfied by an inordinate delay in the process of departmental inquiry into his complaint of ‘misconduct’ or outcome of the inquiry, if the principles of natural justice have been violated in the conduct of the disciplinary inquiry, brings such matter to its notice;
+
+## Provision 116
+
 116. Report of the District Accountability Authority.-Each District Accountability Authority shall prepare and submit to the Commission an annual report before the end of each calendar year, inter alia, containing:
 (a) the numbers and types of cases of ‘serious misconduct’ and ‘misconduct’ forwarded by it to the Commission and the District Superintendents of Police respectively, during the year;
 (b) the number and types of cases monitored by it during the year;
 (c) the number and types of cases of ‘misconduct’ referred to it by the complainants upon being dissatisfied by the departmental inquiry into his complaint;
 (d) the number and types of cases referred to in © above in which advice or direction was issued by it to the police for further action; and
 (e) recommendation on measures to enhance police accountability.
+
+## Provision 117
+
 117. Relationship between the Commission and District Authority.-
 (1) The Commission shall control and supervise, and issue suitable directions to the District Authorities for their proper functioning.
 (2) The District Authorities will assist the Commission in everyway for the proper discharge of the Commission’s functions.
 (3) Where the Commission considers that any of the conditions laid down in Section 105 read with Section 114(6) of this Chapter for the removal of a member has been fulfilled, it shall be competent to request the State Government to initiate appropriate proceedings against that member of the District Authority.
+
+## Provision 118
+
 118. Rights of the complainant.-
 (1) The complainant may lodge his complaint relating to any “misconduct” or “serious misconduct” on the part of police personnel with either the departmental police authorities or with the Commission or the District Accountability Authority:
 Provided that no complaint shall be entertained by the Commission or the District Authority if the subject matter of the complaint is being examined by any other commission, or any court.
@@ -340,17 +695,35 @@ Provided that no complaint shall be entertained by the Commission or the Distric
 (4) The complainant may attend all hearings in an inquiry concerning his case. The complainant shall be informed of the date and place of each hearing.
 (5) All hearings shall be conducted in a language intelligible to the complainant. In a case where hearings cannot be conducted in such a language, the services of an interpreter shall be requisitioned if the complainant so desires. Ex-20/2012 - 30 -
 (6) Where upon the completion of the departmental inquiry, the complainant is dissatisfied with the outcome of the inquiry on the grounds that the said inquiry violated the principles of natural justice, he may approach the Commission or the Authority for appropriate directions.
+
+## Provision 119
+
 119. Duty of the police and other state agencies.-
 (1) All police officers and authorities shall refer all allegations of “serious misconduct” against police personnel, coming to their notice, to the Commission.
 (2) It shall be the duty of the heads of the district police and of the state police as well as of any other concerned state agency to provide to the Commission and to the District Accountability Authority all information they may reasonably require to perform their duties provided for in this Chapter.
+
+## Provision 120
+
 120. Interference with the functioning of the Commission or the Authority.-Whoever influences or interferes with the functioning of the Commission or the District Accountability Authority, except in the course of lawful duty, shall, on conviction by a court of law, be liable to a fine or to an imprisonment for a term not exceeding one year, or both.
 Explanation: Any threat, coercion or inducement offered to any witness or victim of police misconduct or serious misconduct, shall be deemed to be interference with the functioning of the Commission for the purposes of this Section.
+
+## Provision 121
+
 121. Training.-It shall be the duty of the Commission to ensure that all its Members, and other staff as well as Members of the District Accountability Authorities and their staffs are regularly trained, inter alia, about:
 (a) technical and legal issues related to departmental inquiries;
 (b) specific forms of human rights violation; and
 (c) appropriate handling of victims of police abuse
+
+## Provision 122
+
 122. Protection of action in good faith.-No suit or other legal proceeding shall lie against the State Government, the State Security Commission, its members and staff, the Police Accountability Commission, its members, staff or any person acting under the direction of the Commissions, or members or staff of the District Accountability Authorities, in respect of anything which is in good faith done or intended to be done in pursuance of the provisions of this Chapter.
+
+## Provision 123
+
 123. Funding.-The State Government shall ensure that adequate funds are provided to the Commission and the District Accountability Authorities for the effective performance of their functions and that the police shall not be required to provide any material or human resources to the Commission or the District Accountability Authorities for their smooth functioning. Chapter - XIII Welfare and Grievance Redressal Mechanisms for Police Personnel
+
+## Provision 124
+
 124. Welfare Board.-
 (1) There shall be a Police Welfare Board, (hereinafter referred to as ‘Welfare Board’) headed by an officer not below the rank of Deputy Inspector General of Police, in the office of the Director General of Police to advise and assist him in the implementation of welfare measures for police personnel. - 31 - Ex-20/2012
 (2) The functions and duties of the Welfare Board shall, inter alia, include administration and monitoring of welfare measures for police personnel, such as:
@@ -367,38 +740,80 @@ Explanation: Any threat, coercion or inducement offered to any witness or victim
 (6) A Police Welfare Fund, under the administration and control of the Welfare Board, shall be created for the welfare activities and programmes for police personnel, which will have two components:
 (a) outright financial grant by the state; and
 (b) matching grant by the state to the contributions made by the police personnel, towards the welfare fund.
+
+## Provision 125
+
 125. Insurance cover, allowances and medical facilities.-
 (1) The State Government shall provide adequate insurance coverage for all police personnel against any injury, disability, or death caused in the course of performance of their duty.
 (2) Police officers posted in special wings, such as Counter-Terrorism Operations Units, Bomb Disposal Squads, Commando Groups etc. shall be paid risk allowance, commensurate with the risks involved in those duties.
 (3) In addition to facilities as may be made available in police hospitals for general treatment and specialized services, police personnel shall also be provided with a medical insurance cover that would enable them to keep up the required standards of health and physical fitness.
 (4) Facilities for stress management, including psychological counseling, to cope with professional stress, shall be given due attention in all police units and establishments.
+
+## Provision 126
+
 126. Grievance Redressal.-
 (1) The Director General of Police, with the approval of the State Government shall put in place, a fair, transparent, and participatory grievance redressal mechanism for looking into individual as well as collective grievances of police personnel, which shall be freely received and channeled upwards from all levels of the organization.
 (2) The grievances that cannot be redressed by the said mechanism shall be forwarded to the State Security Commission, which in turn, shall make appropriate recommendations to the State Government for remedial measures. Ex-20/2012 - 32 -
 (3) An analysis of the grievances, their causes and their impact on the morale and efficiency of the Police Service shall be carried out annually. This analysis shall be included in the annual report of the State Security Commission.
+
+## Provision 127
+
 127. Working hours.-The State Government shall take effective steps to ensure that the average hours of duty of a police officer do not normally exceed eight hours a day:
 Provided thatin exceptional situations, the duty hours of a police officer may extend up to 12 hours or beyond. In such cases, adequate compensation and facilities shall be provided to the police personnel. Chapter - XIV General Offences, Penalties, and Responsibilities Order in streets and public places
+
+## Provision 128
+
 128. Regulation of public assemblies and processions.-
 (1) The District Superintendent of Police or an officer not below the rank of Assistant/Deputy Superintendent of Police may, where necessary, direct the conduct of all assemblies and processions on any public road, street or thoroughfare, and prescribe the routes by which and the time at which such a procession may pass.
 (2) It shall be duty of any person intending to organize a procession on any road, street or thoroughfare, or to convene an assembly at any public place, to give intimation in writing to the officer in charge of the concerned Police Station.
 (3) The District Superintendent or any officer not below the rank of Assistant/Deputy Superintendent of Police, on receipt of such intimation or otherwise, and upon being satisfied that such an assembly or procession, if allowed without due control and regulation, is likely to cause a breach of peace, may prescribe necessary conditions including making provisions for satisfactory regulatory arrangements, on which alone such assembly or procession may take place. Under special circumstances to be recorded in writing, the concerned officer may also prohibit the assembly or procession in public interest. All orders and directions should be given within 48 hours of receipt of intimation, as far as possible.
+
+## Provision 129
+
 129. Assemblies and processions violating prescribed conditions.-
 (1) The District Superintendent of Police or any Police Officer not below the rank of Sub-Inspector, authorized in this behalf by the District Superintendent of Police, may stop any assembly or procession which violates the conditions set under sub-sections (1) and (3) of Section 128, and order such assembly or procession to disperse.
 (2) Any assembly or procession which neglects or refuses to obey any order given under sub-section (1) above shall be deemed to be an “unlawful assembly” under Chapter VIII of the Indian Penal Code 1860 (Act No 45 of 1860).
+
+## Provision 130
+
 130. Regulation of the use of mike and other sound systems in public places.-The District Superintendent of Police or any officer not below the rank of Assistant/ Deputy Superintendent of Police may regulate the time and the volume at which mike and other sound systems are used in connection with any performances and other activities in or near streets or any public place that cause annoyance to the residents of the neighborhood. - 33 - Ex-20/2012
+
+## Provision 131
+
 131. Directions to keep order on public roads.-
 (1) The District Superintendent of Police or any other Police Officer authorized by him in this behalf, through a general or special order, may give reasonable directions to the public to keep order on public roads and streets, thoroughfares, or any public place, in order to prevent obstruction, injury, or annoyance to passers by or pollution.
 (2) The District Superintendent of Police may issue general directions under sub-Section (1), in respect of the whole district or any part thereof, as per procedure laid down in Section 141.
+
+## Provision 132
+
 132. Penalty for disobeying orders or directions.-Any person not obeying the lawful orders issued under Sections 128, 129 and 131 may be arrested and, on conviction by a court of law, shall be liable to a fine.
+
+## Provision 133
+
 133. Power to reserve public places and erect barriers.-
 (1) The District Superintendent of Police may, by public notice, temporarily reserve for any public purpose any street or other public place, and prohibit the public from entering the area so reserved, except on such conditions as may be specified.
 (2) (a) The District Superintendent of Police may authorize any police officer to erect barriers and other necessary structures on public roads and streets, to check vehicles or occupants there of for violation of any legal provisions by them.
 (b) In making such order, the District Superintendent of Police shall prescribe the necessary steps for ensuring the safety of passers-by.
 (c) These temporary structures shall be removed once the purpose for which they were installed is over. Offences against the police.
+
+## Provision 134
+
 134. Obstruction in police work.-Any person, who obstructs the discharge of duties and functions of a police officer, shall, on conviction, be liable to simple imprisonment not exceeding three months or fine or both.
+
+## Provision 135
+
 135. Unauthorized use of police uniform.-Whoever, not being a member of the Police Service wears, without obtaining permission from an officer authorized in this behalf by the State Government by a general or special order, a police uniform or any dress having the appearance or bearing any of the distinctive marks of that uniform, shall, on conviction, be punished with imprisonment not exceeding six months or fine or both.
+
+## Provision 136
+
 136. Refusal to deliver up certificate etc. on ceasing to be police officers.-Whoever, having ceased to be a police officer, does not forthwith deliver up his/her certificate of appointment, clothing, accoutrements and other wherewithal supplied to him for the execution of his duty, shall on conviction by a court of law, be liable to a fine.
+
+## Provision 137
+
 137. False or misleading statement made to the police.-Whoever makes a false statement or a statement which is misleading in material particulars to a police officer for the purpose of obtaining any benefit shall, on conviction, be punished with imprisonment for a term which may extend to three months or a fine or both. Offences by the police.
+
+## Provision 138
+
 138. Dereliction of duty by a police officer.-
 (1) Whoever, being a police officer; Ex-20/2012 - 34 -
 (a) willfully breaches or neglects to follow any legal provision, procedure, rules, regulations applicable to members of the Police Service; or
@@ -419,6 +834,9 @@ Provided thatin exceptional situations, the duty hours of a police officer may e
 (4) unlawfully and without reasonable cause delays the forwarding of any person arrested to a Magistrate or to any other authority to whom he is legally bound to forward such person; or
 (5) subjects any person in her/his custody or with whom he may come into contact in the course of duty, to torture or to any kind of inhuman or unlawful personal violence or gross misbehavior; or
 (6) holds out any threat or promise not warranted by law; shall, on conviction, be punished with imprisonment for a term which may extend to one year and shall be liable to fine.
+
+## Provision 140
+
 140. Offences by the public.-
 (1) Any person who commits any of the following offences on any road, or street or thoroughfare, or any open place, within the limits of any area specially notified by the State Government or a Local Government for the purpose of this Section, to the inconvenience, annoyance or danger of the residents or passers-by shall, on conviction by a court, be liable to a fine:
 (a) allowing any cattle to stray, or keeping any cattle or conveyance of any kind standing longer than is required for loading or unloading or for taking up or setting down passengers, or leaving any conveyance in such a manner as to cause inconvenience or danger to the public;
@@ -436,40 +854,87 @@ Providedthat the police shall take cognizance of this offence only upon a compla
 (k) driving rashly and noisingly any two wheeler during late evening and night on the public road/street.
 (2) It shall be lawful for any police officer to take into custody, without a warrant, whoever commits any of the offences mentioned in sub-section (1).
 (3) Whoever commits any offence under sub-Section (1), on subsequent conviction shall be liable to enhanced punishment. Procedural matters,
+
+## Provision 141
+
 141. Procedure for posting directions and public notices.-
 (1) All general directions, regulations, and public notices issued under this Chapter shall be published by posting notices in the office of the District/Sub-Divisional Magistrate, at the local area as well as in the locality affected, by affixing copies in conspicuous places near the building or place to which the notice specially relates, or by announcing it by public announcement system available or by advertising in local newspapers and other media, or by any other means as the Superintendent of Police may deem fit:
 Providedthat the Superintendent of Police may, on being satisfied that it is in public interest to bring any regulation into force with immediate effect, make such direction or regulation without previous publication.
 (2) If any direction or regulation made under this section relates to any matter with respect to which there is a provision in any law, rule or bylaw of the Corporation or of any other Municipal or Local Authority in relation to public health, convenience or safety of the locality, such regulation shall be subject to such law, rule or bylaw.
+
+## Provision 142
+
 142. Prosecution of police officers.-Subject to Section 197 of the Code of Criminal Procedure,1973(Act no.2 of 1974), no court shall take cognizance of any offence under this Act when the accused person is a police officer except on a report in writing of the facts constituting such offence by, or with the previous sanction of an officer authorized by the State Government in this behalf.
+
+## Provision 143
+
 143. Prosecution for offences under other laws.-Subject to the provisions contained in Section 300 of the Code of Criminal Procedure, 1973 (Act No 2 of 1974), nothing in this Act shall be construed as preventing any person from being prosecuted and punished under any other law for anything made punishable by this Act. Ex-20/2012 - 36 -
+
+## Provision 144
+
 144. Summary disposal of certain cases.-
 (1) A court taking cognizance of an offence punishable under Sections 132 and 140 may state, upon the summons to be served to the accused person, that he may, by a specified date prior to the hearing of the charge, plead guilty to the charge by registered letter, and remit to the court such sum as the court may specify.
 (2) Where an accused person pleads guilty and remits the sum specified in the summons under sub-Section (1), no further proceedings in respect of the offence shall be taken against that person.
+
+## Provision 145
+
 145. Recovery of penalties and fines imposed by Magistrates.-Provisions of Sections 64 to 70 of the Indian Penal Code, 1860 (Act No 45 of 1860) and Sections 386 to 389 of the Code of Criminal Procedure, 1973 (Act No 2 of 1974) shall apply to penalties and fines imposed under this Act on conviction before a Magistrate:
 Provided that notwithstanding contained in Section 65 of the Indian Penal Code,1860, any person sentenced to fine under section 132 and 140 of this Chapter may be imprisoned in default of payment of such fine,for any period not exceeding eight days.
+
+## Provision 146
+
 146. Limitation of actions.-No court shall take cognizance of any offence under this Chapter after the expiry of the period of limitation as provided for in Section 468 of the Code of Criminal Procedure, 1973 (Act No 2 of 1974). For computing the limitation period, provisions of Chapter XXXVI of the Code of Criminal Procedure, 1973 (Act No 2 of 1974) shall apply. Chapter - XV Miscellaneous
+
+## Provision 147
+
 147. Powers of District Superintendent of Police to be exercised by Commissioner of Police.-All powers, functions and duties of the District Superintendent of Police described in this Act shall be exercised, in respect of areas notified under Section 59 of Chapter VII, by the Commissioner of Police or any other officer authorized in this behalf.
+
+## Provision 148
+
 148. Disposal of fees and rewards.-All fees paid for licenses or written permission issued under this Act, and all sums paid for the service of processes by police officers and all rewards, forfeitures and penalties or shares thereof which are by law payable to police officers as informers shall, save in so far as any such fees or sums belong under the provisions of any enactment in force to any local authority, be credited to the State Government:
 Provided thatwith the sanction of the State Government, or under any rule made by the State Government in that behalf, the whole or any portion of any such reward, forfeiture or penalty may for special services, be paid to a police officer, or be divided amongst two or more Police officers.
+
+## Provision 149
+
 149. Method of proving orders and notifications.-Any order or notification published or issued by the State Government or by a Magistrate or officer under any provision of this Act, and the due publication or issue thereof may be proved by the production of a copy thereof in the Official Gazette, or of a copy thereof signed by such Magistrate, or officer, and by him certified to be a true copy of an original published or issued according to the provisions of the section of the Act applicable thereto. - 37 - Ex-20/2012
+
+## Provision 150
+
 150. Validity of rules and orders.-No rule, regulation, order, direction, or notification made or published and no adjudication, inquiry or act done under any provision of this Act, or under any rules made there under, which is in substantial conformity with the same, shall be deemed illegal, void or invalid by reason of any defect of form.
+
+## Provision 151
+
 151. Officers holding charge of or succeeding to vacancies competent to exercise powers.-Whenever in consequence of the office of a police officer becoming vacant, any officer holds charge of the post of such police officer or succeeds, either temporarily or permanently, to his office, such officer shall be competent to exercise all the powers and perform all the duties respectively conferred and imposed by this Act on such police officer, as the case may be.
+
+## Provision 152
+
 152. Public notices how to be given.-Any public notice required to be given under any of the provisions of this Act shall be in writing under the signature of a competent authority and shall be published in the locality to be affected thereby, by affixing copies thereof in conspicuous public places, or by proclaiming the same through public announcement, or by advertising in local newspapers as the said authority may deem fit.
 Provided thatthe competent authority may, on being satisfied that it is in public interest to bring any regulation into force with immediate effect, make such direction or regulation without previous publication.
+
+## Provision 153
+
 153. Consent of a competent authority may be proved by writing under his signature.-Whenever under this Act, the doing or the omitting to do anything or the validity of anything depends upon the consent, approval, declaration, opinion or satisfaction of a competent authority, a written document signed by a competent authority purporting to convey or set forth such consent, approval, declaration, opinion or satisfaction shall be sufficient evidence thereof.
+
+## Provision 154
+
 154. Power to make rules.-
 (1) The Government may make rules for carrying out the purposes of this Act.
 (2) All rules made by the State Government under this Act shall, as soon as may be after they are made, be laid before the Mizoram Legislative Assembly and shall, unless some later date is appointed, take effect from the date of their publication in the official Gazette.
+
+## Provision 155
+
 155. Power to remove difficulties.-
 (1) If any difficulty arises in giving effect to the provisions of this Act the State Government may, by notification in the Official Gazette, make such provisions as it deems necessary or expedient for removing the difficulty.
 (2) Every notification issued under this section shall, as soon as may be after it is issued, be laid before the appropriate legislature.
+
+## Provision 156
+
 156. Persons aggrieved may apply to State Government to annul, reverse or alter any rule or order.-In the case of any rule or order made by the State Government under an authority conferred by this Act and requiring the public or a particular class of persons to perform some duty or act, or to conduct or order themselves or those under their control in a manner therein described, it shall be competent to any aggrieved person to make a representation to the State Government to annul, reverse, or alter the aforesaid rule or order. Ex-20/2012 - 38 -
+
+## Provision 157
+
 157. Repeal and saving.-
 (1) The Police Act, 1861 in its application to the State of Mizoram is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken or any proceeding instituted under the Act so repealed shall be deemed to have been done or taken or instituted under the corresponding provisions of this Act.
 (3) All references in any enactment to any of the provisions of the Act so repealed shall be construed as references to the corresponding provisions of this Act. Sd/-Secretary Law & Judicial Deptt., PAD Govt. of Mizoram.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

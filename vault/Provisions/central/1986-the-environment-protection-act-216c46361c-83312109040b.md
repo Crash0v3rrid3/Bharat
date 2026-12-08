@@ -70,10 +70,6 @@ Explanation.—For the avoidance of doubts, it is hereby declared that the power
 
 5A. Appeal to National Green Tribunal.—Any person aggrieved by any directions issues under section 5, on or after the commencement of the National Green Tribunal Act, 2010, may file an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010, in accordance with the provisions of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
-
 ## Provision 6
 
 6. Rules to regulate environmental pollution.—(1) The Central Government may, by notification in the Official Gazette, make rules in respect of all or any of the matters referred to in section 3.
@@ -189,20 +185,12 @@ Provided that the Central Government may appoint as many adjudicating officers a
 (f) such other factor, as may be prescribed.
 (5) The amount of penalty imposed under the provisions of sections 14A, 14B, 15, 15A or 15B, as the case may be, shall be in addition to the liability to pay relief or compensation under section 15 read with section 17 of the National Green Tribunal Act, 2010 (19 of 2010).
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 17]]
-
 ## Provision 15D
 
 15D. Appeal.—(1) Whoever aggrieved by the order, passed by the adjudicating officer under this Act may prefer an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010 (19 of 2010).
 (2) Every appeal under sub-section (1) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person.
 (3) The Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such order as it thinks fit, confirming, modifying or setting aside the order appealed against.
 (4) Where an appeal is preferred against any order of the adjudicating officer under sub-section (1), such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal ten per cent. of the amount of the penalty imposed by the adjudicating officer.
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
 
 ## Provision 15E
 

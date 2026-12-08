@@ -322,10 +322,6 @@ Illustrations
 45A. Opinion of Examiner of Electronic Evidence.— When in a proceeding, the court has to form an opinion on any matter relating to any information transmitted or stored in any computer resource or any other electronic or digital form, the opinion of the Examiner of Electronic Evidence referred to in section 79A of the Information Technology Act, 2000 (21 of 2000), is a relevant fact.
 Explanation.—For the purposes of this section, an Examiner of Electronic Evidence shall be an expert.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 79A]]
-
 ## Provision 46
 
 46. Facts bearing upon opinions of experts. –– Facts, not otherwise relevant, are relevant if they support or are inconsistent with the opinions of experts, when such opinions are relevant.
@@ -549,10 +545,6 @@ Provided that it shall not be necessary to call an attesting witness in proof of
 Explanation. –– For the purposes of this section, “Controller” means the Controller appointed under sub-section (1) of section 17 of the Information Technology Act, 2000 (21 of 2000).
 PUBLIC DOCUMENTS
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 17]]
-
 ## Provision 74
 
 74. Public documents. –– The following documents are public documents: ––
@@ -647,10 +639,6 @@ Provided that such document is substantially in the form and purports to be exec
 
 88A. Presumption as to electronic messages. –– The Court may presume that an electronic message, forwarded by the originator through an electronic mail server to the addressee to whom the message purports to be addressed corresponds with the message as fed into his computer for transmission; but the Court shall not make any presumption as to the person by whom such message was sent.
 Explanation. –– For the purposes of this section, the expressions “addressee” and “originator” shall have the same meanings respectively assigned to them in clauses (b) and (za) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000).
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 89
 

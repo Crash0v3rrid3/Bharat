@@ -771,10 +771,6 @@ Provided that, prosecution shall be initiated when the person repeats the same o
 
 74. Public Health Officers and other officers and employees to be Public Servants.—The members of the Public Health Committee, the Public Health Officers and any officer or employee acting as authorised by them, shall, whenever they are working or deemed to have been working in accordance with the provisions of this Act or the rules and regulations made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 75
 
 75. Delegation of powers by Government.—The Government may, by notification, and subject to any restrictions and limitations that may be specified therein authorize any person to exercise one or more of the powers conferred by this Act and may in like manner withdraw such power:

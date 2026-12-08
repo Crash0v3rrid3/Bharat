@@ -237,10 +237,6 @@ Explanation.- In this sub-section the expression "vehicle" means any vehicle use
 (7) The issuing of any circular, playcard or poster having a reference to the election which does not bear the name and address of the printer and publisher thereof.
 (8) Any other practice which the Government may by rules specify to be corrupt practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 23
 
 23. Maintenance of secrecy of voting.—(1) Every Officer or Clerk, agent or other person who performs any duty in connection with the recording or counting of votes at an election, shall maintain and aid in maintaining the secrecy of the voting and shall not (except for some purpose authorised by or under any law) communicate to any person any information calculated to violate such secrecy.
@@ -1186,10 +1182,6 @@ Provided that-
 153. Payment to survivors of joint payees.—When any debenture or security issued under this Act is payable to two or more persons jointly and either or any of them dies, then notwithstanding anything contained in section 45 of the Indian Contract Act, 1872, the debenture or security shall be payable to the survivors of such person:
 Provided that nothing in this section shall effect any claim by the legal representative of a deceased person against such survivor or survivors.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 154
 
 154. Receipt by joint holders for the interest or dividend.—When two or more persons are joint holders of any debenture or security issued under this Act, anyone of such persons may give an effectual receipt for any interest or dividend payable in respect of such debenture or security, unless notice to the contrary has been given to the Corporation by the other persons.
@@ -1242,10 +1234,6 @@ Provided that no such attachment shall defeat or prejudice any debt for which th
 Provided that the extent of the independent authority of the Corporation in respect of any such institution may be prescribed by the Government.
 CHAPTER X
 PROPERTIES AND CONTRACTS
-
-**Citation candidates**
-
-- [[Provisions/haryana/2008-haryana-the-haryana-town-improvement-act-0ed1f93993-3caa53b0a726#Provision 105]]
 
 ## Provision 162
 
@@ -2221,10 +2209,6 @@ Provided that where in the opinion of the Commissioner the owner or occupier is 
 Provided that where in the opinion of the Commissioner immediate measures are necessary, he may take action without such sanction as aforesaid and ifhe does so, shall forthwith report such action to the Corporation.
 (2) No person shall commit a breach of any direction given under sub-section (1) and ifhe does so he shall be deemed to have committed an offence under section 188 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 293
 
 293. Infected clothes not to be sent to washerman or to laundry.—(1) A person shall not send or take to any washerman or to any laundry or place set apart for the exercise by washerman or their calling, for the purpose of being washed or to any place for the purpose of being cleansed, any cloth or other article which he knows to have been exposed to infection from a dangerous disease unless that cloth or article has been disinfected by or to the satisfaction of the Corporation Health Officer.
@@ -2855,10 +2839,6 @@ Explanation.- For the purposes of this section-
 Provided that the Corporation may requisition extra police force from the Director General of Police whenever deemed necessary.
 (2) The establishment maintained under sub-section (1) shall consist of persons on deputation from the general police force under the Government within the meaning of section 2 of the Police Act, 1861, and shall consist of such number of officers and men who shall respectively receive such pay, leave, allowances, gratuities and pensions as the Corporation may from time to time after consultation with the Director General of Police, and subject to the final decision of the Government, direct.
 
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 2]]
-
 ## Provision 384
 
 384. Arrest of offenders.—(1) Any Police officer of the Corporation may arrest any person who commits in his view any offence against this Act or against any rule, regulation or bye-law made thereunder if-
@@ -3154,10 +3134,6 @@ Provided that no person shall under this section be called upon to show cause af
 411. (1) As soon as may be after the 1st day of April, in every year and not later than the 1st day of April, in every year and not later than such date as may be fixed by the Government in this behalf, the Corporation shall submit to the Government a detailed report of its activities during the preceding year in such form as the Government may direct.
 (2) The Commissioner shall prepare report and the Corporation shall consider it and forward the same to the Government with its resolution thereon, if any.
 (3) Copies of the report shall be kept for sale at the Corporation Office.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 412
 

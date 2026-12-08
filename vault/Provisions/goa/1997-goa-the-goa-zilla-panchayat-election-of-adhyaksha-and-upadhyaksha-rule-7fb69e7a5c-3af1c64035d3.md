@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) ‘Section’ means a section of the Act;
 (g) ‘Zilla Panchayat’ means a Zilla Panchayat constituted under section 116 of the Act.
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1965-daman-and-diu-the-goa-administrative-tribunal-act-8674a27cdb-db4431e2fe47]]
-
 ## Provision 3
 
 3. Filing of nominations at election of Adhyaksha and/or Upadhyaksha.— (1) When the Director convenes a special meeting of the elected members of the Zilla Panchayat referred to in clause (i) of section 117 of the Act for election of the Adhyaksha, and/or Upadhyaksha, the Director shall cause a notice of the date, time and place fixed at least four days before the date of such meeting to be sent to every elected member. Such notice may be issued by the Presiding Authority or by the Executive Officer if so authorised by the Presiding Authority in this behalf. In such notice, the Officer to whom nomination papers may be delivered shall also be specified. At any time before noon on the day preceding the date so fixed, a member may nominate another member for election by delivering to the said officer a nomination paper completed in Form I appended hereto signed by himself as proposer.

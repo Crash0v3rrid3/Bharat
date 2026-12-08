@@ -11,6 +11,38 @@ Original: [[Statutes/andhra-pradesh/1958-andhra-pradesh-the-andhra-pradesh-khadi
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 9
+
+9. Terms and conditions of service of Chairman and the Vice-Chairman Chairman etc. - The conditions of service of the Chairman and the Vice-Chairman and the terms and conditions of service of other members of the Board, including the salaries or honoraria and the allowances to be paid to them, shall be such as may be prescribed.
+10. Officers and servants of the Board - (1) The Government shall appoint the Chief Executive Officer, the Financial Adviser and Chief Accounts Officer and the Deputy Chief Executive Officer, and other persons to fill the posts carrying equivalent scales of pay to those aforesaid, either on deputation or otherwise.
+(2) The Chief Executive Officer shall be the principal Administrative Officer of the Board and shall exercise such powers and discharge such duties as may be prescribed or as may, from time to time, be delegated to him by the Board or by the Chairman; and shall be directly responsible for the due fulfilment of the purposes of this Act.
+(3) Subject to such rules as may be made by the Government in this behalf, the Board may, with the prior sanction of the Government, appoint such other officers and servants as it may consider necessary for the efficient performance of its functions. All the officers and servants of the Board shall be subordinate to the Chief Executive Officer.
+CHAPTER III
+FUNCTIONS OF THE BOARD
+11. Functions of the Board - (1) Subject to the provisions of this Act, the functions of the Board shall generally be to plan, organize and implement programmes of works for the development of khadi village industries.
+(2) In particular and without prejudice to the generality of foregoing power, the Board may take such steps as it may think fit-
+(a) to plan and organise the training of persons engaged in the production of khadi or in village industries;
+(b) to build up a reserve of raw materials and implements and to supply them to persons engaged in the production of khadi, or in village industries at such economical rates as may be suitable in the opinion of the Board;
+(c) to provide for the sale and marketing of khadi or of products of village industries;
+(d) to encourage and promote research in the technique of production of khadi or in the development of village industries, or to provide facilities for a study of the problems relating to khadi or village industries;
+(e) to maintain or assist in the maintenance of institutions for the development of khadi or village industries;
+(f) to undertake, assist or encourage the production of khadi or the development of village industries;
+(g) to promote and encourage co-operative efforts among manufacturers of khadi and persons engaged in village industries and organize co-operative societies for khadi and village industries;
+(h) to help the people by providing them with work in their homes and to give them monetary help;
+(i) to grant loans and other assistance to institutions carrying on the khadi or other village industry from bulk allotment which may be made to it by the Government in this behalf subject to such conditions as may be laid down by the Government for this purpose;
+(j) to conduct training centres and to train people thereat with a view to equipping them with the necessary knowledge for starting or carrying on khadi and village industries;
+(k) to conduct survey or assess potentialities of cottage and village industries and the scope for their development with a view a to promote such industries for the purpose of eliminating unemployment;
+(l) to arrange for publicity and popularisation of finished products manufactured in the khadi and village industries by opening stores, shops, emporiums or exhibitions and by taking other similar measures for the purpose;
+(m) to incur expenditure and undertake works in any area of the State in which this Act is for the time being in force for framing and executing such schemes as it may consider necessary for the purposes of this Act or as may be entrusted to it from time to time, by the Government, subject to the provisions of this Act and the rules made thereunder;
+(n) for ensuring the genuineness of, and for granting certificates to producers of, or dealers in khadi or the products of any village industry on payment of fees according to such scale as may be provided in the regulations;
+(o) to carry out any other matter which may be prescribed.
+11A. General powers of the Board - The Board shall, for the purpose of carrying out its functions under this Act, have the following powers, namely:-
+(i) to acquire and hold such movable and immovable properties as it deems necessary and to lease, sell or otherwise transfer any such property:
+Provided that any lease, sale or other transfer to any person or authority, other than the Commission, of any immovable property belonging to the Board shall be null and void unless it is sanctioned by the Government;
+(ii) to appoint a committee or committees for securing the efficient performance of its functions and in particular, for ensuring that such functions are performed with due regard to the requirements of the local area concerned;
+(iii) to incur expenditure and undertake any work in any area in the State for the framing and execution of such schemes as it may consider necessary for the purpose of carrying out the provisions of this Act or as may be entrusted to it by the Government; and
+(iv) to enter into any contract and to do all things necessary for the purposes of this Act.
+
 ## Provision 12
 
 12. Standing Committee of the Board – The Board may constitute a standing finance committee consisting of such members as may be prescribed. The standing finance committee shall exercise such powers and perform such functions relating to the finances of the Board, as may be delegated to it by regulations made by the Board.

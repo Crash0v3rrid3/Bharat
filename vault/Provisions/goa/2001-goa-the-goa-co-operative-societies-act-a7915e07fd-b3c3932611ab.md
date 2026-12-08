@@ -74,7 +74,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 - [[Provisions/goa/2001-goa-the-goa-co-operative-societies-act-a7915e07fd-b3c3932611ab#Provision 102]]
 - [[Provisions/goa/2001-goa-the-goa-co-operative-societies-act-a7915e07fd-b3c3932611ab#Provision 114]]
 - [[Provisions/goa/2001-goa-the-goa-co-operative-societies-act-a7915e07fd-b3c3932611ab#Provision 4]]
@@ -280,10 +279,6 @@ Explanation:— For the purpose of this sub-section, “Surplus Fund Account” 
 
 20A. Liability of a co-operative bank to the Deposit Insurance and Credit Guarantee Corporation.— Notwithstanding anything contained in section 15 or any other provision of this Act, where a co-operative bank, being an insured bank within the meaning of the Deposit Insurance and Credit Guarantee Corporation Act, 1961 (47 of 1961), is amalgamated or re-organised and the Deposit Insurance and Credit Guarantee Corporation has become liable to pay to the depositors of the insured bank under sub-section (2) of section 16 of that Act, the bank with which such insured bank is amalgamated or the new co-operative bank formed after such amalgamation, or as the case may be, the insured bank or the transferee bank, shall be under an obligation to repay to the Deposit Insurance and Credit Guarantee Corporation in the circumstances, to the extent and in the manner referred to in section 21 of the Deposit Insurance and Credit Guarantee Corporation Act, 1961 (47 of 1961).
 CHAPTER –III Members and their Right and Liabilities
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 21]]
 
 ## Provision 21
 
@@ -544,6 +539,10 @@ Provided further that if any society has not made patronage refund as specified 
 (e) in any federal society of which it is a member;
 (f) in deposits with Government companies.
 (g) in any other mode permitted by the rules or by general or special order of the Government.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 56
 
@@ -913,6 +912,9 @@ Provided that, for special reasons to be recorded in writing, he may give a shor
 ## Provision 80
 
 80. Audit rectification report.— If the auditor of a society has pointed out any defects in the working of the society, the society shall, within three months from the date of audit report, explain to the Registrar, the defects or the irregularities pointed out by the auditor and steps taken to rectify the defects and remedy the irregularities. The Registrar may make an order directing the society, to take such action as may be specified in the order to remedy the defects within the time specified therein.
+
+## Provision 81
+
 81. Filing of returns.- Every co-operative society shall file returns, within six months of the close of every co-operative year, to the Registrar, along with the filing fees as prescribed, including the following matters, namely:-
 (a) annual report of it’s activities;
 (b) it’s audited statement of accounts;
@@ -1052,10 +1054,6 @@ CHAPTER - X Liquidation
 ## Provision 92A
 
 92A. Winding up of co-operative bank at the direction of the Reserve Bank:— Notwithstanding anything to the contrary contained elsewhere in this Act, the Registrar shall make an order for the winding up of a co-operative bank, if so required by the Reserve Bank in the circumstances mentioned in section 13D of the Deposit Insurance and Credit Guarantee Corporation Act, 1961 (47 of 1961).
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 13D]]
 
 ## Provision 92B
 
@@ -1363,10 +1361,6 @@ CHAPTER-XIV Miscellaneous
 ## Provision 124
 
 124. Registrar and other officers to be public servants.— The Registrar, a person exercising the powers of the Registrar, a person appointed to audit the accounts of a society or to hold an inquiry or to make an inspection, or a person appointed as the Co-operative Tribunal or a Liquidator shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 125
 

@@ -27,10 +27,6 @@ Explanation (2)- A sum due to a Government Electrical Undertaking shall be deeme
 5. Recovery of dues Application of other laws and agreement.—If the dues for which notice of demand has been served are not deposited with the prescribed authority within thirty days from the date of service, or such extended period as the prescribed authority may allow, the same together with such costs of recovery as may be prescribed shall be recoverable as arrears of land revenue, anything contained in any other law or instrument or agreement to the contrary notwithstanding. 5-A Notwithstanding anything in the Indian Limitation Act, 1908, or any other law for the time being in force, the period of limitation in respect of any suit by or on behalf of the Board, for the recovery of any dues under this Act shall be six years from the date from which the period of limitation would begin to run under the Indian Limitation Act, 1908, against a like suit by a private person:
 Provided that the period of limitation for any suit filed by the Board by virtue of sub-section (1) of section 60 of the Electricity (Supply) Act, 1948, for the recovery of any dues accruing before the date of the first constitution of the Board, shall be the same as provided in Article 149 of the First Schedule to the Indian Limitation Act, 1908, but not, exceeding six years from the first constitution of the Board.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d]]
-
 ## Provision 6
 
 6. Power to make rules.—(1) The State Government may, by notification in the official Gazette, make rules for carrying out the purposes of this Act.

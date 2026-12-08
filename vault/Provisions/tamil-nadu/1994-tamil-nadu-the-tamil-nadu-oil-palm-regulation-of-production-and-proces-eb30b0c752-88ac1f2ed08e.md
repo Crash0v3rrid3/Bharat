@@ -145,10 +145,6 @@ Provided further that the Oilpalm Commissioner shall be the authority to decide 
 (5) Without prejudice to the provisions of the foregoing sub-sections, where the owner or occupier of a factory or any other person competent in that behalf, enters into an agreement with a bank under which the bank agrees to give advance to him on the security of palm oil produced or to be produced in the factory, the said occupier, owner or other person, as the case may be, shall provide in such agreement that such percentage which shall not be less than fifty per cent of the total amount of advance, as may be prescribed, shall be set apart and be available only for payment to oilpalm growers or other co-operative societies on account of the quantity of oilpalm FFB purchased or to be purchased for the factory from those oilpalm growers or from or through those societies and interest thereon and such societies commission in respect thereof.
 (6) Every such occupier, owner or other person as aforesaid shall send a copy of every such agreement to the Oilpalm Commissioner within a week from the date on which it is entered into.
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 15
 
 15. Levy of tax on purchase of oilpalm FFBs.—(1) The Government may, by notification, levy a tax at a rate not exceeding rupees one hundred per MT on the purchase of FFBs required for use. Consumption or sale in a factory.

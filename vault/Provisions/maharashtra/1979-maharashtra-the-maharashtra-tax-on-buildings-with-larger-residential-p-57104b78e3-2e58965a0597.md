@@ -76,6 +76,10 @@ Provided that, where the property tax, on the basis of the capital value has bee
 5. Person liable to pay tax under the Act entitled to recover amount of tax from occupier of premises.—(1) If any person, from whom under the provisions of section 4 the tax is leviable, pays the tax in respect of any residential premises in a building, he shall, if he is not himself in occupation thereof during the period for which he has paid the tax, be entitiled to receive the amount of the tax from the person in actual occupation of such premises for the period aforesaid.
 (2) The recovery of any amount of the tax from an accupier under this section shall not be deemed to be an increase for the purpose of section 7 of the *Bombay Rents, Hotel and Lodging House Rates Control Act, 1947, or any law corresponding Bom. thereto in force in any part of the State. LVII
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/6349030bef4b43f1-47e2bcea25a3]]
+
 ## Provision 6
 
 6. Rights and remedies for recovery of amount under section 5. Appointment of assessing authorities. Preparation and maintenance of list of taxable premises in buildings.—Any person entitled to receive any amount under section 5 shall have for the recovery thereof the same rights and remedies, as if such amount were rent payable to him by the person from whom he is entitled to receive the same.

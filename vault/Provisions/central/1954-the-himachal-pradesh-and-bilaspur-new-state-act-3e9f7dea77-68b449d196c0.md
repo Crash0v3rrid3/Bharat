@@ -43,10 +43,6 @@ REPRESENTATION IN THE LEGISLATURES
 (i) in sub-section (5), for the word “Delhi” the words “Delhi, Himachal Pradesh” shall be substituted; and
 (ii) sub-section (6) shall be omitted. House of the people
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 27A]]
-
 ## Provision 8
 
 8. Representation in the House of the People.—Until other provision is made by law, there shall be allotted 4 seats to the new State in the House of the People.
@@ -79,10 +75,6 @@ REPRESENTATION IN THE LEGISLATURES
 
 17. Amendment of section 13, Act 43 of 1950.—In section 13 of the Representation of the People Act, 1950 (43 of 1950), in clause (b) of sub-section (1), the word “Bilaspur” shall be omitted.
 18. Amendment of section 2, Act 49 of 1951. Rep. by the Adaptation of Laws (No. 3) Order, 1956.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 13]]
 
 ## Provision 19
 

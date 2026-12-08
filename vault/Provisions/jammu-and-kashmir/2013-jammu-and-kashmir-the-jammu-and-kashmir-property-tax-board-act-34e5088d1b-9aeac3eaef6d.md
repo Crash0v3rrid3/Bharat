@@ -56,10 +56,6 @@ PROPERTY TAX BOARD ACT,
 (2) The Committee referred to in sub-section (1) shall recommend a panel of two persons for each post to the Cabinet for approval:
 Provided that during the continuation of Proclamation issued under section 73 of the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), the Chairperson and members of the Board shall be appointed by the Lieutenant Governor.
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-jammu-and-kashmir-reorganisation-act-066cecda7a-776bc2ddb287#Provision 73]]
-
 ## Provision 6
 
 6. Term of office and conditions of service. ––(1) The Chairperson and members shall hold office for a term of three years from the date they enter upon their office:

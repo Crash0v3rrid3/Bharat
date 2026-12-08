@@ -33,12 +33,6 @@ Provided that nothing contained in this Act, in relation to the Plantations Labo
 (e) “small establishment” means an establishment in which not less than ten and not more than forty persons are employed or were employed on any day of the preceding twelve months;
 (f) “very small establishment” means an establishment in which not more than nine persons are employed or were employed on any day of the preceding twelve months.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Amendment of certain labour laws.—On and from the commencement of this Act, the Scheduled Acts shall have effect subject to the provisions of this Act.

@@ -11,6 +11,24 @@ Original: [[Statutes/central/2012-appellate-tribunal-for-energy-conservation-pro
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 12
+
+12. tgt -k 4 Vr=i 1 - 3Tc ali4-t7u IRTNT ct)IV I(cid:9) WI(cid:9) fTIT4 4 Wt 31-441-r (cid:9) 3T-Trra-9. (cid:9) ITFcra i Ite(cid:9) affiR- tr- i 3Iti vit--zrr(cid:9) Trm-A- 4 fkr(cid:9) iT Q- 06 tiR01.-1(cid:9) f"(cid:9) -ktu(cid:9) 3Tikqff 'CR -f:bti fl(cid:9)I N1 fTilit I
+13. TrTrzr(cid:9) mrl(cid:9) - 31-cfrF 34-RwR-crr del f4-4Q-9 TR zrft(cid:9) 14 =TITO 4 31-04-ff(cid:9) 4-1, 4 m-r4(cid:9) 3T2T-4T cb chlzkig) q, (cid:9) fm. *-1 f4TrIt aT24--a- r f (cid:9) 34-1kZI 5(cid:9)N I fiTlt <14-I 0.))(cid:9) r (cid:9) Tr 3> ittz(cid:9) 3Tryr ftzrr(cid:9) -4--1-rr, .1s41•4(cid:9) f -zru zrr 3T(cid:9) r c61(cid:9) grq do, -Tef f4zrr vtior 3Turrzr-2 ifR&rN (cid:9)
+14. 7f -i-=r(R. 4 71(cid:9)% i 341(cid:9) -(cid:9) 14-iff-Z5ct 7rfzrzrf zisYR- (cid:9) r 611, 3r41-u 3TW3T 3rft91(cid:9) *azhVI; (R3) tir 3741 Tif aTT-4-4 3T27-41 47-0100cn 4)140IW(cid:9) Ti71)-ET9(cid:9) f (cid:9) 3114qff ART ctr0-11; (TI) -87 *14-4-1.4 3T2I-41(cid:9) 3t1R- u-4-4 ur41-F(cid:9),46N. (cid:9) zrr-d--- (cid:9) m.•-if; (IT).97 \P-9'i Tff(cid:9) r3T)- zti`R. 33--rr-qf \94-9,-f(cid:9) TF-q1-31t(cid:9) f(cid:9) 3Trk- -<9 cr, T; `f-1 “-h-r zrr31-4ffr31)- cf)(cid:9) ci cf, 4(cid:9) f(cid:9) 3T-r-4qff Rrtr vt• (cid:9) l1-T- -ft 3tY-(cid:9) f4toir(cid:9) arrkvr -4, 164(cid:9) ftq• 341-d-qa• miLcr ct-,<-11; (cid:9) zuft(cid:9) Rf*te 3iffrurcr(cid:9) 0I,-11.1,4-11)(cid:9) Trr2T(cid:9) 3T-14- u-r cr-1, f4k- -q-r/3Ttzr cbr trrtlErr c T1;
+(7)(cid:9) 31-- r 3T-f- r1fim#-FiA n 11117:1-ter (cid:9) 3T a.(cid:9) ct>1 3TVEM fir
+15. TQ-41-19.(cid:9) 7r:&ZT -(cid:9) T2144,<-1191-4cmr -q1eIldelT4-4- f4u tira-347(Trumri -crftWa- th- (cid:9) J.4R(cid:9) 3"11F 3(cid:9) r&ART(cid:9) f4krz f IT.41c1t t f=-Rft (cid:9) W17 W4t ITFOail(cid:9) <1-,Ir 30 \A tTzR 4 3Pt1-F 344-w- ur 5R7 cf),111
+16. 31111-F 3T -7ur c 3TUR-T Thct I(cid:9) '41 - 3441-F 3Tit IM771 4) 3TETRT, 5R1 vth-Tr f \Ai.) citc)(cid:9) f4-zpt 5kr 31-kruu Tlf TIT T-13(cid:9) cb) ftt 31:T-TR. TIT ft-AlX3 4 crc r 3Trq-wrt 4 4.4 3T2T-0-r (cid:9) Tr---rrr I 31E4T4-3 col aigl, aTfW, 3T c 3flt(cid:9) *ii.m111-14 17(cid:9) ct)14c10zI)(cid:9) - (i) 31-cifF 3rf4w-vi(cid:9) R-&- 31111-F, 341, c)fzit 3FA- 3TrErf -ar of r(cid:9) 31-#1t(cid:9) 61,1r 30 -aft ci f (cid:9) 3T-q- 7 zTT c 1zr 11-rtiT Trf2T 3th-t 4 31-1-0-r-q. c ii (cid:9) ch pfd- (cid:9) trIft u2Tr 06 Tret 30 trdt-If •.c) 4 t(cid:9) tRITT T4(cid:9) u211 ai(cid:9) zo 2.5 \aa,-1.-)t, 3 ofi ao 5 (cid:9) (5 tf.t.) (cid:9) 71-r2/ f4-14-4-a- Ipotft-u trI414)cl APT(cid:9) \c.t) iTr f (cid:9) §4 411-1c qIR4 (1)141n 4 cb 3117 ‹)(cid:9).T17 f2twriT 3TeT-4-r
+(2) alq(cid:9) 4 ow-if Ti7aTur 3P:11--F 34f4T713T 4 WM. (cid:9) If 30 \3•ti zr 2003 Thct ITT T 121(cid:9) TrT2T(cid:9) T 3Tf4f4ZFE 4 ZTRT 31 4 3LIVRT
+(1) 30 WTI 31(cid:9) 3T2T4T itt (cid:9) 31-f4TTftd-T &Tit,(cid:9) -War (cid:9) t 30 3ZT4.3\9. 14ifc,o-rr cm Ulf qi zrT 3tTkV1 f FT f (cid:9) *\)(cid:9) t,(cid:9).340R0 61n1l
+(3) 31-#F, 3111, 3ITkqff,Tft4T1 '41 30 34-114(cid:9):1:tiLt). 4 -141Tif T ft\r •i)L1(cid:9) •1y.4i,c-r ft \itiq 0pA--RF fl \461 (cid:9) Frpp-r
+12. T U2ZI -41 34-Pc2T 3r2TM(cid:9) 3t-of473
+(4) vf6i(cid:9) 342T-41(cid:9) Mt-Eft cN 7z11--4 (61 wIT-q-F:r urtd 1ft t 7T1/111
+(5) 31- C Zr 3• (cid:9) TIT 3IT4-(cid:9) Tflt 4 IkfT ITUTTR- m--r tr -114-1, 4-1R11-ftrUI ff-d-RITT 30 1TM(cid:9) qRail(cid:9) twwR(cid:9) t 3T2r4r f i 111(cid:9) 1)10-, v-T-t(cid:9) -c1c1H-11(cid:9) 61(cid:9) c5i 1.4-07 1:71-1 v ty ii (cid:9).3,t) 311fra" ZTr 3TTg 31-2FIT 3114 4 <16,fl.) c t 3110v-10-K11 :17T 11--Igu 3(i)
+(6)(cid:9) DierTh-Tt Th-TWf \' ( (cid:9) Truzuft-d-(cid:9) w7)-4(cid:9) 11-c-4--. izr4Tm-n-(cid:9) 91# qui-(cid:9) 3rr-dtd m wrt 'Tfi --I \Li CY-11A 7))v trfteA-u ftzfr \IN4r 30 31-1fia "Trr 3T-4f apTa-r 1,70- IT (cid:9) Tq&-TwF cQ TIN 61.)(cid:9). 7rr(cid:9) zr2rftft(cid:9) f= -R4 wRR. T zrr (cid:9) ziR -> 3ff 5 \N -Truzir 5N1 T4-ri-zrrtFLiT 30(cid:9) truwr7 \3\L1 f4tiz- mcpik fi-4(cid:9) 41'1Hir 4Iqr t m-Tr-4-4f \LIR_D)c ftzrr T err
+(7)(cid:9) ci,i4cit61(cid:9) A(cid:9) -qçjffl4(cid:9) \3q4E11- c(cid:9) bi fU 3TEft. qg" #f-.1-U met 41(cid:9) t I
+18. (cid:9) urt-a(cid:9) 1:r- 4 t (cid:9) qr- t(cid:9) 1- tf&TWR c6-)(cid:9) 3r41-F zrr 3Ra-qt.(cid:9) zrr m'f=4zrz-(cid:9) TTrzr(cid:9) c61- (cid:9) 1"'c tr-dr 1:b747 ft-zrr \AN,ir cub #11-q ff dR 3tufltz- -0711,.3.4-2fra \Lwb,(cid:9) 3ft -NNLIAebl 7qm/eik&(cid:9) ktrAebi(cid:9) 3N. 4-f 4, 1 -1(cid:9) 3FT; 9-RF; ( 1)(cid:9) -14N zrr 41 I cl chi -11i; (Tr)(cid:9) 51c1/ (cid:9) 1c.> f -FT 3N. 1i c(cid:9)b; (Er)(cid:9) it-43T #uar,(cid:9) -4)c,f 4c, Tit cl")(cid:9) \31,4 4Rff cl)(cid:9) 4 3r- 1 arr-q
+
 ## Provision 19
 
 19. Rci(cid:9) 3TTTR97 (cid:9) - f+-Rft 3T4t TIT r"— T Zjir. T —<ff 3T2T-q--r atd-7r-\eaff,(cid:9) zr-r (cid:9) zrr 6ti4I v11-11 tT-T?Th(cid:9) 1 flc ) - frel( t-ci(cid:9) - -q- r ‘ '()M T i (cid:9) ic) 3114-q-4-- a-r gwr 3rr-arwthzT uj(cid:9) 4111
@@ -39,29 +57,8 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) e-f -T. crN 30 4 31.A-- to(cid:9) cliq 4 in(cid:9) {T1-4(cid:9) qt T: v,, Er m't 343- 3) trf:- 3(cid:9) f4-f 4- Tcjf e-J'(cid:9) -tp-r 341- 4>rtz.m-). 4.3-r traTm-M,(cid:9) cf),(cid:9) cr) chi -ticr-ff;
 (u)(cid:9) traim-M(cid:9) 71=6-fk14- -0 W?Tr nqr t -)tbr--(cid:9).3-1(cid:9) 31-ftu (cid:9) ffo)-iar f4kzr, zrft c.IN(cid:9) 4,1 (u qur-ff \34alc-1 tT '4' III
 
-## Provision 33
+## Provision 49
 
-33. (cid:9).ffet td4(cid:9) cbkul cli<(cid:9) ch(cid:9) 3,41-3 1F--(cid:9) —
-(i)(cid:9) zTft(cid:9) 3r-q--wrvr(cid:9) fr)-Erurr (cid:9) cbior 3r2r7r f+-3.fr&(cid:9) cl-)Hur "LIM 6 \1 Rff(cid:9).WR-41(cid:9) f•-f z fT(cid:9) - (IN VI (cid:9) clCb c(cid:9) ar-q)(cid:9) 3r1d-f,(cid:9) Pict, c l1c(cid:9) IIIfi(cid:9) -r7Tft
-(2)(cid:9) viq(cid:9) f4f.tiz(cid:9) 41d(cid:9) (31-<--3z1).) (cid:9) FrOUT ci->kur(cid:9) cr-)(cid:9) q-rth t(cid:9) u1€1 64) ,64-ru(cid:9) c,1 ff(cid:9) f9THb 11T%(cid:9) t.3QTftru cb(cid:9) HI(cid:9) TfT cb-lf TIT f--'47r (cid:9) z.fl t (cid:9) TR TPQ f' 'd WTI ullY ziurrzr-5 31-1 - RffZn.gr3r 73:41 7rOft 3 (cid:9) Fraw (cid:9) y(cid:9) fri (cid:9) Tgsr tb-r4--F c1 rzr-ti (cid:9) 3ritrF zrr 3r-f zrr 3T hr fT did, - ITFRU 3Trkvr (3Trkvil-)(cid:9) i,6k 3tilt 0411 3NRJ4(cid:9) cl-) clliN 4 3rrh ?Tr fk4vr zrr fir(cid:9) f4tcr-q-4(cid:9) 3:rlft vfiti 4 llvift u2rr(cid:9) 14-33TT-frr&-T3(cid:9) uity,ii (cid:9)(cid:9)
-35. (cid:9) 311tT(cid:9) (1)(cid:9) chi(cid:9) <1114.(cid:9) 3111kT (cid:9) wcuft 3117374-44 3f (cid:9) J w7r 4471-44-a tr trr1"3 7-Pft 3-Trkvr 3t-d-f - &I
-(2)(cid:9) ar c 3Tf (cid:9) rw7-r uTf7414't 3.1-r kw 3f (cid:9) 1 4 & 3ft cl6(cid:9) tfro- Trft-u cN4 4nUM7c4T TiqT4- gR-r (cid:9) -c-ir& 34f (cid:9) Tri-Tr (cid:9) 7-fr2r 1-7sd cl-,4 7w/1-9. 3T17 3T- 1 c(cid:9) 31-rkvr, (cid:9)u4I r URT ftkvr f TT vi1L, 3(cid:9) 34-1-kzil- (cid:9) cb) (cid:9)
-(3) 3.1e.1 "tZ(cid:9) 310-6", 31-A, 3T1t<- 9' chrl T-R4 (cid:9) 311 TT cbri UTE 3r(cid:9) rc~(cid:9) 31-ditZ 04(cid:9) 3i-d71-U(cid:9) c11(cid:9) lft t .(cid:9) ^e4MIcIZI 37I t (cid:9) - (1),6:=if c. TTTI(cid:9) cbr cf-)1(cid:9) tr-dt-a ) 74 ch (cid:9)-Lim I ei zl 3171-qt (cid:9) 1 -f (16tf4- cliq 70 4 70-4-4- 3tr--q*- r zrr 3r(cid:9) 3r21-q-r 31-cfra'r (cid:9) 4(cid:9) c) c1)14411 N) cb). c(cid:9) cr,41r1
-(2)(cid:9) ^LIMIOLI 3171j41(cid:9) -€1 -4-4. f (cid:9) viii (.10 MITA =l -42TTWO-, 371-4t(cid:9) cbrl a-tu(cid:9) 4r2r (cid:9) and r w7r (cid:9) cr-qt ijm--q4r (cid:9) 41q1(cid:9) 3421-a- r Thct(cid:9) t 414 t- 3tY7 RLitki fzrr 41-41 t 3T21-qT(cid:9) dTTh.c 41“- 3N" 31TkVI.RFnU 04111
-37. (cid:9).ffkr4T cif'67 0,11-1 TfT It1-4-Ruf - ITUTTR. ZIT f: f.. czicN- (cid:9) cbrl c1)1znqr TETIT cb•t) c,1 crl ftf 114)t.1, (cid:9) 31t 3TR:f Al(cid:9) c; 11f~f~(cid:9) 71 (cid:9) 3ff-avawdr(cid:9) 7Twtr 70(cid:9) 416 (cid:9) 1 -47`r-o:74 uRr m't ,d44
-38. (cid:9) --1M1QM 4 Ural cbrl p-ry(cid:9) -(cid:9) 4-rzr 1rd(cid:9) 34-r-W(cid:9) 31.017(cid:9) 411't< (II< 70 4 70-4 - ulal 1 sO,<-15,qr (cid:9) 1-wr7- ct,,,N411
-39. (cid:9) W74. 4) fRq4-1-f - (1) via 3Ttir& 344WR1I1(cid:9) U-4 31T-TP-fit-d (7 411(cid:9):-M(cid:9) W:114 41-6" ct))(cid:9) zrr 31-rc(cid:9) TIT -01-NN 31-2-F4T 4Rt I(cid:9) c 4-0 .34(-14k cr,t-) 4 cr-) 31304T 3T2TIT fl4-Iz (cid:9) (I)(cid:9) ci->)(cid:9) -Q.111104 &--T(cid:9) 3117- (cid:9) 3 i i ta(cid:9) TA vitt at t 3317 1-1-4 1110(cid:9) c1).11V1(cid:9) f --7ft lfr si(bk c war -161 ‘3t-4--1 er 4 t 3ftv.-qiz1104 ci.<-144-11-1 3117 94r (cid:9) 773-4 q-rtt ciccbld(cid:9) 3117(cid:9) #-<1 4 (cid:9) urn(cid:9) s - --d-'-ur cf (cid:9) I flolql Th*Tft 3t1R- - rrzr (cid:9) •ft-'l- -at 311-W cb) r4-d (cid:9) ft cicr-b1Q1 M44 -d-rTft aTE74-6 .(cid:9) 31714ff (cid:9) cile)(cid:9) - T c 3Trf477t (cid:9) 3ifuwit ZIT re ta- lf4wR-ur (cid:9) 3rzzr&T i f (cid:9) zir-krz(cid:9) 3Tth- - (cid:9) §e f4kzr A R- -rdlt-(cid:9) 3TTZTR (cid:9) f 3-,IWZ k-t 347 WDR-., 3TfzI). cbr (cid:9) •<-tt 3TIZI'f chi lei WA(cid:9) cbr 3r-frRwrff+--a -rfW ?Tr rd cbr .qi-ftrF c.Rqa (cid:9)cbi (cid:9) 3117 31#- -41 Trkq 1-.(cid:9) •`-tt
-41. fa-ff ITPTa):(cid:9) 3rf ---1(cid:9) w7R2Tr - 3rtfrF zrr 3rd cbr 3rf-4---Ps(cid:9) tik T-rri): f' --zrr (cid:9) iffiaPjfT U Ti 3T1--R-ruu ftzrr. r th-TO.; (3141-F ZIT 31-41(cid:9) tr 7dt wcaft) qm`l-of 31T-4 3TTtT TT-4-F; 47 t41<-1 3Taff -11St (cid:9) cbi 3iTkZift u.) dcb 7QTTzff &f (cid:9) -9LI (cid:9) 7TfIT vily4 3T-IwiTftwr; 3rrkw (cid:9) 3i-faTr 3rrkzr T rr f fir; 34141-6 zrr 3r-t (cid:9) gruff, ∎ ‘t-N) flc14-I f #i &TO(cid:9) Ti-r2T wtrt Tri 31-rd(cid:9) zff 31Tarf zfr 3Ti4ft, Zjif -!(cid:9) ')) er;
-(i) (cid:9) I42M. t 3r-TUTP 17111tPi.RTWT ZIT YI42T(cid:9) chi Rlyd;
-(ii) 3TRFYIT (cid:9).1 -zir 41z Tff;
-(iii).t-k--11 n ITT -7 (k;)
-43. 31-1-4T-cF1 r-bTO chrl. 3Te4ftW TT-46- (cid:9) q,--1115ct(cid:9) 31- 4erz tqft;
-31. 2fra, 3T-IWITffW; Ta-IN-INI 7T cichleic1-114-ii; '-14-1-1-1 31h 3T- I 311ttwrq21-r (cid:9) T4-4. TffrU7):(cid:9) FM. 3TI9 TiTrr clic) r; sto, t rrqth (cid:9) 31- T Tit g-- 1-0 cm N, 1 1-1-;41
-44. f4111F-49- (cid:9) - f4E1Tr ci(cid:9) 3T2Ti-u -31---4TRtW; 311t7T 4(cid:9); f411Fr 3-74-49.; cnr4qQqIT-4- 4d.(cid:9) 3frktmrq 3Th 31- r cbin,itd; fTrq-F- (cid:9) cr)) 3ITk7T c1-) 1:1;(cid:9) 3-1114V1 ftzIT n, 3ftT qm41-1 col LIRu114-I;
-45. w-ctuT 3Tik-49):(cid:9) - Tflt 3r-f2rT4 31T4 q9(cid:9) f'67 cciM tJ ch(cid:9) MTO -f -R9.(cid:9) -) Tgl zrz cini 0411 34tT ygEr (cid:9) 3Tr01 1,42..icr, War 71- 3tYT 3 1 7Tgt(cid:9) th-1-0
-46. 3&-d-\-R3fChl 9 (cid:9) -(cid:9) 3Tf c(cid:9) f#-4-rzr 31-111 34-ruwTTr CPI 3fttU cr (cid:9) I 41(cid:9) 3(cid:9) I F415m--4(cid:9) V6 E11(cid:9) 611(cid:9) 3T2T71 (cid:9) <I 1 (cid:9) TT 9 1 -7 chi 311-k W ft7T \3-1N4 I I 311-R- 7ft 3Tf (cid:9) i QTRT 45 Z 3Tiltff ct.))(cid:9) M14-6. 3TbTl1i c111(cid:9) 3lT TFTtTC(cid:9) oiq 9Tz f7-TT 46(cid:9) 5R11-A-9. c i ff.P_Trzft 3fttqf (cid:9) 3T1t, 3T1t-F (cid:9) 3T4 A (cid:9) 31-1 31- 3(cid:9) 0-4) f (cid:9) 3(cid:9) 3Ifr(cid:9) 34t7aT TT,4iPfci (cid:9) 411 3TI4qT.k 3Turrzr-7 3Trkftrwr(cid:9) urlftw/uceiriferi(cid:9) (cid:9) 30 au& .(cid:9) 77--r wqt cl"PM - ( ) (cid:9) 344TVI5 gREmT4-zr-e- zrr 3r-4- --Jfi 30Ti(cid:9) 31-OF TIT 3FA Tht 7- - -r 3r14T-7ur TT.q-rqt (cid:9) -q-rt t cr6t.u-4-ct gffi-qi, -u-4. c •-i412_h 4 f -tr-r i(cid:9) Jrzil it-i2ril 30. zrft 31t(cid:9) 71Tr T7r u-qfr 3irktz ftzrr utk -R,ir-- 7912r tb--r-4-a. ft-c Ti7 1-- f(cid:9) cliI, zift ct)) •A cbl R1 34--1 TR9- 4 TI-11.- 7{- r2r t wwill
-(2)(cid:9).31-k chi Wt-z1- 4 Th\fq-ZIZ TIT 34-#4-4-1 3T-1-4qff(cid:9) l''.c arcifF, 31-41(cid:9) 0)ctrui ,•, 4 -ri4u 30 -r41-&- cr-p<4(cid:9) f'7 (cid:9) trarwr7(cid:9) 3114-q-4--ffr cbt ti, 1:T (cid:9) 7-Tr2T 41,1, Trft ct) e-, -R-. \i-I f,(cid:9) Nr r 3i-dftff 3Tft, ?Tit cN A-, f'4ru ft-zrr ‘YINll I 34-1M6 3TrQM7DT ifti ITTA'(cid:9) Tcfrir 5iTt cb(cid:9) chi 3fTtZT(cid:9) dcflI 3t7 #4f4U 1ETT " ct)) -q3-41 T7r&T re,rwr tr 4 uptr- cr-) 30 0 4r4---(cid:9) qTTC (cid:9) cb(cid:9) 4 At 3T1- W t (cid:9) c) If 3.41- TT-fa mr- 9Tft4(cid:9) iLr2rtr7(cid:9) cN4r(cid:9) truwr. (cid:9) ti
-48. 1-9-f- •)16f AlTZ (cid:9) cl I gwr -d.-14 zu, \r -i1(cid:9) cilf 31TkVf fir uf Ici t cl6t, vici c <I') TO.R4 3iftli t),-r 74 3.1-- tr&T tr.9--e- f(cid:9) r-Jt t, zi2frikf., 3.ftr-6-0 zrr 3Tr-4-4 tir 31-t (cid:9) 'Zit 347i. - )- zrr 3TFL-TA ZIT 3T- (cid:9) 4 4- N- cpc-f(cid:9) icr-, 7- cr-)11(cid:9),4cli T7r rerl-(cid:9) cr-,4 4 w-q-7-1-1 c 3N- Tic114(cid:9) f'(cid:9) 1'4-zra -tu. 74Tff-c't trra-al• 7i-fta di441A chi 11-r2T t4-3 t5T0- c-t) 411 1
 49. 9q-c-1-1131T Cb(cid:9) - 3T7R f - (cid:9) 47 4 11414 - urfW-fd--44(cid:9) cI-)(cid:9) •q-cfrir f4-4-r urA't-F r (r,4,6 wth(cid:9) "97 ER cfcchici n3flc(cid:9) cbkul 34-f7ftd. - - W - I &r(cid:9) f TfT.3flcA 3#4q--4- Trr3ifmrt 74 flk-i(cid:9) At-d-7(cid:9) TfriT ciur41F cr-ro4(cid:9) n31-1 .(cid:9) -Q1 t(cid:9) cr-,4 A(cid:9) 6•)(cid:9) -(cid:9) r, 71-44-1-9- wqr cr->4.(cid:9) 3-- r M4ta (cid:9) f4-T oilt4(cid:9) trz-r-ffs,(cid:9) 2.rrfWk 311(cid:9)(.)‹cle) Ti 31-44tT.- 3RIT 3t -r15rc--z(cid:9) r (9--Trfft) (cid:9) 4 wcrRft(cid:9) -ffrqi73 3rLir 3rf4---7ur (cid:9) 3rrkt-d(cid:9) 711TR 3TraTTM. i n t-110 ct)') 4 3r7Tm-a. '<601 u6t(cid:9) TI-F0 (b)- (cid:9) fkke(cid:9) Trr 34-1-cr (cid:9) cr-) Tgritq. (cid:9) 7-4Trr q.zr4r(cid:9) 3rrkftrwr m't ffr4Tha(cid:9) •-i<u 4 5rfaftt -(cid:9) 41-6- (cid:9) '7ft 1- u-Orzri 3rrkvi(cid:9) 7#14(cid:9) crc-Trift trz q-cr4r(cid:9) att tet 6(cid:9) 44 -i0_11 cr), m`i(cid:9) c) qrtr7fi TI(cid:9)- w-qt (cid:9) ff \iLikr(cid:9) cbrl(cid:9) T-Fft ftf'AtM" Th--TrfT . H cud c >(cid:9) 4 Tr, (cid:9) gRutp-r - \ q- 12.ft (cid:9) • - ZIT TI- Amt urTfra. 514(cid:9) Ti(cid:9) c11(cid:9) fp f4zru -aria(cid:9) 9-et 61d t 31-11-rc 3T1- -4f0- -R4 -R-RT— ft-7 ‘41.)- 61(cid:9) 3ft-ft fIT uru(cid:9) 71-vzsit I
 (2)(cid:9) wzi-2g, zit \A f #fi cr,14cal 4 TT (cid:9) ZIT S RNlc arc cM Ti 3T (cid:9) 1 t(cid:9) (45 zr2rrt fi zrr (cid:9) zrr (cid:9) 3rfr-&€r TR41 -A--- q cr,I\Aef vrf4-Eu 5rf'dfit, 4)1(cid:9) i srfd-zrt (cid:9) ed-Tir 3r-I- crf:0- crd—-e-cr (cid:9) chrf \3•K 311'derg z0-q-4r cr) 3Tikrua er,,r=,rrgra-Trp:r-d (cid:9),4cmut(cid:9) 'II 31-Tit Rzn - -F zrr 31--114 31-Pd 7J-9--qr-4 chi-) 74 171 ii I (cid:9)(cid:9) {%11T I1----7gtr 3(1))(cid:9) ITR-d(cid:9): 3R4TzTTPTT zmzirzr-8 3T-ti3ititF i i,4-1, zrr-kftwr mrti:r aN 0140 WE 3Titifkalz
 55. 3111F TIT 3.1-A, 311f. rf Titzi thti - (1) MT 31(cid:9) LI-ffTRT (2)(cid:9) 3T01-9. 3.71t6' ziT 31-A(cid:9) zrr zrcro.r (cid:9) 3T 3irkftIh (au icy (cid:9) tft *-1 f7119'1(cid:9) ThrtU cbc 31-170 TI2TiftfkfftZ
@@ -77,24 +74,8 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) 31-Elt(cid:9) TiT24(cid:9) \364N ft-7Cl,(cid:9) 1-1Mci(cid:9) cl3It4kVi uTf cT ci->tr
 (3) fliuFur-drzir f(cid:9) f'4u(cid:9) c zi 3rfu- (cid:9) f -qt&-fu-r c 347ft TrrTO cbr (cid:9) fikzru(cid:9) 1-u(cid:9) TrT11-4-q- t f
 
-## Provision 60
+## Provision 82
 
-60. (cid:9) f(cid:9) r (cid:9) f 4-kzT thti. —(cid:9) TI2Trit:4-ffiZ(cid:9) ffil-a.Tur(cid:9) f i -0-fka TrFO- 711 RIY-oa r(cid:9) 3rf#-4-o(cid:9) f4-q1&,-TuT (cid:9) f(cid:9) f i31-r4q -cR tb`I-RT 3TTIR (cid:9) -k §-r 3Tf4--rqt, fa-7 4-i-A1c,14, -14 f c(cid:9) traT 4 3rrgRu TTi-Trkzr -TEE-T~
-61. (cid:9) ftlaTcri c(cid:9) - (1) 3rf -Po. (cid:9) fqtaTur(cid:9) 31T OT 4-7 f (cid:9) •311(cid:9) \1:1-7I: ITFO(cid:9) 3T-10-RN 4)1(cid:9) {-q-R-wr cr),11(cid:9) *•t-f f#1'M A114-TU 3-1-ft c l 31:ftt 4 10.30 1 \3)(cid:9) 'O. 12.30(cid:9) 37171 3117 2.30 0. 3T1TRT-0(cid:9) 4.30 34-Grue9(cid:9) f4zm- el-u 30 64-14.EF(cid:9) fitafur # 3T H~~iiI
-(2) 3Tf#-d\-a.(cid:9) fteiuT c (cid:9) clle11•Wf:f.rta-TTIT(cid:9) 4-f 4f(cid:9) 111-)k f4tapir(cid:9) 311Th-li(cid:9) 3ritei cb) T419 "0 -161 5tN4II, fp -9-61 4-)J11; 3R1* tRth 31211T &it Te 46-41L4111 (3 ) 3ift- 4,r f -qtal-17 c(cid:9) citdr(cid:9) ft-Rft 34f#'6-o- Trr 1-)141v 17 0,14(cid:9) Tel (141N,Ii 3417 fit-ruu (cid:9) TIT 3ft-6-"4 PT fturuT, ccleT 41:ka(cid:9) (cid:9) 411 I
-(4) f4taiirT 4h 1 1:1-thiur cM 11(11(cid:9) i, f(cid:9) RI 3114 3117 (cid:9) ITT, Trft3(cid:9),IzT (cid:9) f -tutrr mci q —tr 4 f (cid:9) 31f -€f (cid:9) arfd' m-(cid:9) 4 Tflwr Trr 31164(cid:9) f4t4-fUT 4),4 4I c4 .3cTit.1 f i TT(cid:9) ZIT \3cd (cid:9) cm.)- 4) 1.H4N-1 itzu er 3317 16 dc-chIcf 11 'Wit 4-) 111 311-R. 'RfrT7(cid:9) 31767 3TTk7T ctciif 4)+11 311 Ru-IPH-1(cid:9) fita-TuT(cid:9) 7- 4,41- (8) 4 4 7T\-,7111 (cid:9)(cid:9) Sr:c. 3(01 II—(gu. 3(i)(cid:9) 1-1R7 WF (1\444: 311:P-71:1 62(cid:9) fltffurr (cid:9) T arl-Ruur - \311-7f'qR7R- <-c-11\31) Zrr 3ftr- h(cid:9) f4qtuur 31-1-R-ruu (1,41r 3ftuRT4 f4tgiur 4 TFrifif(cid:9) t-4 f4tuur (cid:9) rr D:ffr (cid:9) 4 3117(cid:9) r (cid:9) ct)N4II fet czicitinz Thct trft
-63. ff czichLti z41(cid:9) - Tff.1 (cid:9) v411 -o--cr4f-t- ru t(cid:9) 3TZi (cid:9) cb f4f4cjfl &It &fuT(cid:9) fT c ctbk f (cid:9) 011441 4 trf (cid:9)614 ZliT Th-T-4 cbrcii cict) c )N Te(cid:9) vicf Oct) ci fttd Uttf 4.3-1(cid:9) z1T 37{-45cT R)- t fttclIfta. cichleic1-11411;MIT 6, vi)(cid:9) \'-fe-1"1(cid:9) 3T1M-
-64. f -7fr&(cid:9) n,4 Tfult&9- ZTT WNac-I fo-f u4cmp4l 5T il1IcIt1T(cid:9) 91TT -(cid:9) 51 Ttftr-- 3T-1- rtT ft,11-) t (cid:9) 6).).(cid:9) Tei ct.)•)z fc(cid:9) -R ft- alcNii ,6c411 ITP:0 ?Tr cb14(1161(cid:9) f -f-f - 31f4k 1:R" ITO trq1(cid:9) fo-f- c-11 (cid:9) t cicbleld- -czicm cbrl ft-tru wt-4t(cid:9) TIT(cid:9) i-R-fr(cid:9) -9-PDLIR- (cid:9) 7T-Jf t 4 f (cid:9) f --#t zukqa. (cid:9) cIcblric-1-114(cid:9) 111461(cid:9),otlicrs ri WRITT
-66. rfr(cid:9) ).) Tff -4.U9.--(cid:9) -11 fff alcmi,f RT -fur(cid:9) cb (cid:9) I eIE Z11 TIT cbt4c1161 Tifkff 6) Tgr-q- ftzrr t Trr (cid:9) ltRft 11-1-4A- (cid:9) -i4u(cid:9) 31r+ia-cm PT, 4r4A- tie4(cid:9) tr&t1m-7 4 30 t ), 4(cid:9) TrFf 3T2Tai (1)14O161 TIT (cid:9) 3-T 04 (403FT IP0- 4 7Tr (cid:9) #414d- 1 -Rft 3r-- 9-F cLiatil (cid:9) 3T-ft-q---ff cb4(cid:9) 31-frr(cid:9) 10-1-9-f 4,1.134--z- rfrTef 04111
-67. qc-bicici-114) cb1(cid:9) 3117 1411:11qff - (1) ft- t -: ur RTrt q>r(cid:9) Th7-4 vrfq--ff(cid:9) cIchicic1-11411 *-r ftzr-4t -R).(cid:9) vTg (cid:9), (cid:9) uct,k (cid:9) it TR ft, - alc1'd14-1 4) -114-1(cid:9) fi-t(cid:9) 1-4 rrf 2335 GI/2012-3 f Tr vIN411 3iTR. 3(cid:9) f4T111<-1 311- 96ur m0(cid:9) Twzr urqt-o ZT-j1(cid:9) 3tY-(cid:9) m'r (cid:9) 3#44our 31. -M tZqt zIf mid #E1 3TP-Tqf ITHU -A Wt (cid:9) u-ou *, \ itiDcf 3TftWqt 31.2T4T c1cOleid41411 7gulf ct (cid:9) clic4 iai alqiii41(cid:9) I(cid:9) i f,41(cid:9) apital (cid:9) 3TR5Flifftruf%- rr (cid:9) 3T-54-iTtfta. (cid:9) wrqmrqt i 9-mitu ft--zu (cid:9) t 3tfiR. 3Tcrffr mArrr f= (cid:9) uTr- i zzif-Tft A tik.ict,(cid:9) 97T W4T tr4TA(cid:9).g 3T'A Tiff 34711731-ff Th-4--a" c1cO1eic1-1141I 4 fdfil apiN41(cid:9) 9T9. zt-d:-Trf4u(cid:9) a1qtt 3-izt*(cid:9) (cid:9) 33 q-4 f4A1(cid:9) ti&IM-F (cid:9) q)' f4Rw, ift-61- " T T- T ITITTT(cid:9) t1Fe4u.9-tf t acoreict-ipit (cid:9) ft-tri \Aid' t(cid:9) 31-T--AR-rurt 1 31:rf-Ift A RELii<cp 41, 30- 11cf VIZ. A 5141111d Tkrff 14 cIchIcid-11411 3 (cid:9) ft=IT(cid:9) \3tict7f 317T4(cid:9) 1L11 41L11 t, 3t '3(cid:9) 311f 30 TzliZ ti cFi cIchle10- A ffitT (cid:9) g. 1,16uI f+-q.(cid:9) Z 6l'11,
-(3) trai 4.,e fgaii- 4d(cid:9) 3tY R (cid:9):R(cid:9) eo7 traT lid' lit 3i-f -d 6)411. -TT LIR act)leici-114-if (cid:9) urt-F ft-t (cid:9) c Tdra,r111 rraf'4u 31sY -6-ETT 3Ti4WR(cid:9) Nq.-- fi 1 TRTWF, f -4 31-11-F 31f4M7TE 68. ffRr arq-urt f4-zs-dr f+-zrr t, wq Oct) 3111I-F 311:14t 30 tra(cid:9) 61(cid:9) 3T-VT(cid:9) cLIR-14Icf 11T t V41-4 ct).4(cid:9) 64>ql -0 614111 — 3TF 3truwRtrr (cid:9) Trxre trft 6l(cid:9) c).(cid:9) 3TWOUT, 69.;.—3114-4-OUT (cid:9) "LIILI1e1L1(cid:9) •( -fai cffTU 614(cid:9) fr zIP-irf4ftu (cid:9) Tr2T 3T21-4- 1 q TrA(cid:9) <4,1t trtkrrrl (cid:9)(cid:9)(cid:9) i) alwrzr-11 4,7117-141-
-70. -(cid:9) TMIT 7 611 3417 3 7 &Eft& 3Tftrwpr(cid:9) -Rpm' i 75,zr 4 6),(cid:9)I I(cid:9) trvqr-ff, 3Trk2-ff 3i2r-a 31-4:1 zIT‹- Vftri 6)41i ft 77121ti(cid:9) AST(cid:9) *
-71. ATEr -T T - 771271- iti -F AftZIT:ift-dT, ( Thl ) TT T XIX, f -ZF 3 ca 3T UT3ti(cid:9) 3FTfirf 04 i 7Z,(cid:9),3T-T;Frifku (cid:9) grft-Tu.mr%- - vrt -cr1- 4 vrizr2T zrrTrftra- (cid:9) -Q41 q) zrr (cid:9) -e4NrEft7r zrr (cid:9) &f (cid:9) OT i RifirF 341- 31: ZIT ttt zrr (cid:9) 3T21-4 T(cid:9) 3T1Tt I i \Li (414 11-67M qN,Ir 3T2T1-1(cid:9) 4 ar24-q--r 5 -q./H4lefer (cid:9) ar-I-Rnt-zr arftwrt 3r2r-lT n-TIN4111
-73. f4R4LF.qf6t-e- r-ff(cid:9) 7Pc12- - vi f- 714211:M Thf(cid:9) ZIT.3\Licni 14%11 gRr f -731-r \Aro t, w f(cid:9) zrr iftem zfr (cid:9) 41-rtrr ter, f w-124-4m(cid:9) 33-4ft(cid:9) 0-t1(cid:9) t(cid:9) 3-;FillTr(cid:9) ct) f4) Y142fc(cid:9) cl")).(cid:9) 5k 3T2T4T (cid:9) 31:&-Tfi 4 3TftRiTalt c (cid:9) ftZIT (cid:9) pri t 341-v(cid:9) 8 -4 ft:11=II(cid:9) 3f0q. aiv,fruicbvii 4 3(cid:9) 4 zrErm 6cr1&-TR- f(cid:9) T 3r2rc -r forr (cid:9) ti
-74. 3rf(cid:9) 1(cid:9) c 46-qh-r - zrft 3F-.54Trru-rm-ffi- 3rf---ffret c (cid:9) u - cli(cid:9) 3RiThct 1-16- -rfzr 17rcb iIwclift (cid:9) 1-16zi1-101(cid:9) 146-civi cr).)•(cid:9) Ti*u \h) 3T1791- 6,t-cifW ct>ali I fkf4zz-.1%-zrr (cid:9) 3T1- 1;11Trul(cid:9) 1:11ZW9. ct),11 1c4).3i-wiEr ti liq '1 -Z11 4H-11 q <*c-11v 7142T t-i=f(cid:9) 3TTAffrur- I.3fl TrT83 ct) 41i 3113. 3T(cid:9) T U2T1 14491Fr ci)I 3--AU 3rarrzr-1 2 ‹tclidutI -c-bst(cid:9) t4r crrmi 3(cid:9) c114 <*til d n ) ") VI.(cid:9) ft 3Tr4q.,(cid:9) cbr 5mq - (1) TI-61 3T (cid:9) f fti-q-rzr, (cid:9) c R31--q- T -T(cid:9) tw cm-if 30(cid:9) -q-rErt ftft qi --zrt (1908 cpi 5)(cid:9) wzrz.A (cid:9) RRLAd ill (cid:9) Ti(cid:9) EsYt <41 (cid:9) Thrt T-141c1c, 3117 Zff - M411Pld of 4-zir 34T-d-q9- (cid:9) 3rf(cid:9) r(cid:9) r ftar (cid:9) 2/1 3ft.R. ( ) A 341€4,5 614ir 3t(cid:9) c T.r- f4rd fol-Frrtzr -T 3T21m 34- 1 31-rPqm--Tt, 4,1 Tr-4'rru-d 6111(cid:9) 3TtF 31-f4w- tir URI fs-f.t= fir \-T I ‹tc-. ctr(cid:9) cfrmi - (cid:9) fili* A 3faitz ft--di old(cid:9) 6) (cid:9) lft ZTRFuT, Z/-- ?. ri T (cid:9) f (cid:9) M)( ) 3if4Wrqt Ti 3iftiR4T A dlcb (cid:9) ?Tr 3t(cid:9) <•(-c Iuf T R 71qt cm '- (
-(u) (cid:9) i srm tr&-T RI(cid:9) T-aFf (cid:9) t, cifi (cid:9) 1T4 lam , r A '4-iii4K1itzrr • N (cid:9) (TO ra # -: (cid:9) - V. 'Tr ' qua-r (cid:9),<.),4 A *kszlif,d f%-zur wft c-1,-r 3t(cid:9) r (cid:9) faTd. c qrtr-er 30 trtzur - (1) dYr f(cid:9) Tr (cid:9) mIrfl(cid:9) fr 3tT(cid:9) cr)) ywit I 34#0-o -et.-IT=c f T u1I4(cid:9) try (cid:9) fWi 3Tr4q-ff tR f (cid:9) c (cid:9) 1 i f(cid:9) t tTrm'Trr (cid:9)(cid:9)(cid:9) PTM II--1§117 3(i)(cid:9) 3TTT7(cid:9): 37(ItITToT 311574-1 3 Mft (cid:9) kfl 34R- cP41YI•1 (cid:9) c (cid:9) After
-80. TiT-W 41 Y(cid:9) rr cb 4-4-1(cid:9) ct-).) cfi 31-f --zrr - ftfo-6- (cid:9) 3-fftar, 1908 3-Effkf. 3PiTt TiTA uur wEr ER. 3(cid:9) Lhaur ci,),4 30 34TW c i 4e-TE i f(cid:9) tir "C-11‘51). cb 7rt (cid:9) 14r,0 14 -mil 3(cid:9) tiRckl-t) 31-ftu (cid:9)
-81. — 31-Eta. 3TfUT 3174 r4k- (cid:9) TiTet (cid:9) ITtur
 82. TiTW c f(cid:9) zl42T err Aft1-9. 4 3119-(cid:9) A. -(cid:9) Trret (cid:9) TERT f(cid:9) -ItY ta7(cid:9) t WERT c)c-11 Oce.1(cid:9) I t Aft0Tff 4-)c-11 ci6(cid:9) 714 (cid:9) 417cicar T-F§
 83. (cid:9) 141TR17c (cid:9) i f (cid:9) 7142T (cid:9) qftrff T wTIT - f i Trrer c Ertaii (cid:9) 541rf47 ,661qcit(cid:9) 11-4 (cid:9) qTET(cid:9).1421. Trr 3-folf4tur(cid:9) cc11 nTIN+11: 119 k vriT2T (4cit -q1/3(cid:9) 54%1-1 cbAil(cid:9) f4)(cid:9) 3Traft 34 1'+--7 3-41;FA- ci-)1(cid:9) n3*Ic 6ki(cid:9) 31-1.4,7 ml -ilditicich(cid:9) 3T-et 311-R- 041&11 c1-)\'‘:) 3417 3T(cid:9) i 17(cid:9) ft Tic 3-flit q•wt\st) 4 3iet 30 TR-TM \h74(cid:9) 31-1-47 4,';),1111
 84. Y142T f r -41-67 3TfrTTt -(cid:9) EfT 41-0V-1 (cid:9) 3Tf4TTt TIT WERT 31-17ST 5N1 ft-e-zu
@@ -112,93 +93,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) RO (cid:9) 4 311-4T(cid:9) 511-11-41 7-TFT cb(cid:9) v-11) 0-)) 3T1t 41 chf 3S9TZ1T vil-f1 fl41$11 viN4111
 (4)(cid:9) 3T (cid:9) c TiftZ -010416 UTRT 3TR-Wff ftt 31-ft ct)).(cid:9) f=441-f 3114V-Ich (cid:9)c 1 Aur-TTR-.34klcrcr f i m -qtt(cid:9). frzr trz(cid:9) t-64 w_rm 4 TTrar (cid:9).1c 411
 
-## Provision 95
+## Provision 7
 
-95. (cid:9) f+741. i(cid:9) ch '01-T(cid:9) 3TT-'4"11.(cid:9) 3—q-Elh- ruTT - (1) -010 titd chi (cid:9) fa-c 3117 (cid:9) 3TT1 T-11 ii 41 (cid:9) I
-(2)(cid:9) \if cl *'“ f'qZ1T{ < i 3Ta ch)(cid:9) 3rItT chrl ff9TUT \-71 Id I c161 ch 3T1tT 41 4 (cid:9) tuTur fti-Trr f4)(cid:9) 3TRWRTri T).(cid:9) ') 34- -T (cid:9) Thei0-) ur.1-11(cid:9) iftu cbi 34kzr (cid:9) -zfr (cid:9) Tf---41- (cid:9) P Mci)f (cid:9) 34R- -4 O- -qizireizr (cid:9) T Am!
-96. (cid:9) 3Trw(cid:9) vrrup- (cid:9) - (1) Tile- (cid:9) Err 4r-4,0 c.61(cid:9) c t, dc,bio -urra-e-a.9-et g SIT(cid:9) 341:fr 31fri •6c).(cid:9) 3rEft-rr 3rfO-TV:1T chl 3TZINT, ft7ft (cid:9) cM(cid:9),Z-14-iium 14) 37-rkvi-.31 4141 mteft, (cid:9),04(cid:9) N-R. ki(cid:9) f+--zrr (cid:9) t,(cid:9) 30 4 3.1-171(cid:9) cr), -1c If I “1 7- 17 Vrrftp(cid:9) -rt (cid:9) TR-r (cid:9) 41zi1(cid:9) <1.'1(cid:9) 1-91-ai 110i fl41$41 (cid:9)
-(2) 3TikT ch) 1-1N vl I(cid:9) f -q• *fl A-45F ATrUT-d(cid:9).21.9 cMc 3Tr-krz EF-(cid:9) 34-4 TT (cid:9) err f4).3,64 (cid:9) fir(cid:9) 34-1- 0R(cid:9) T-Rif g I
-(3) 3177 - 1171111-6- (cid:9) f (cid:9) L(cid:9) fl f1(cid:9) fz gRT,(cid:9),q-1014(cid:9) t (cid:9) ?TT c014141 211(cid:9) ftt (Wu' 0 311-‹'W(cid:9) 6,1r&R -Tel f —zrr fiche(cid:9).34 3f1"t -,q-141(cid:9).<11-1$11 ANJI1 31 Ticq \siir1 (PAR --SEC. ( ) 5f4k=r-zri(cid:9) -(cid:9) w:trzT(cid:9) 3Trkrz
-97. T-rq (cid:9) met utu, f4tr-dr met 3T-T-f 30 31TkZI Tr4(cid:9) 41-3
-16. 1 T,i.ET A(cid:9) c tb-ro A 31-rat (cid:9) 761-m-ff ct, iit 30(cid:9) 310(cid:9) TdI (cid:9) Zrzt A It 3fr-ac \r 31-It VT TT *VT - (1) 0-)).(cid:9) 31-1<`4T (cid:9) 7T4 vrq ITTITA 98. met (cid:9) TrPT 3trkz1
-(2) ct)) 1TRZR (cid:9) 341-1 T (cid:9) Alfit (cid:9) 31:1-R ,(14-q(cid:9) aiT m74(cid:9) trzwu 3-TEFT t 3cr-4£T1 TET .441RIN cry'(cid:9) 3T-rkvr (cid:9) f'o-c-bT1(cid:9) utt€r vro 31 -991 3TralaT7 ct) 4111 (cid:9) IT13 met tb-ro 30 3TT4T, A c T c(cid:9) cr) 3 tEal-m-rt cb)(cid:9) #T1491 suttrzr m-7-4(cid:9) mt 1:rftra ctrwiri - (1) Tilft 31-tZ(cid:9) 3T cFi 5 'M4It'(cid:9) 1-f`41-q "c 2.
-99. 3 2 1. -r 5 kz r • (cid:9) )a,(cid:9) -gTit,fftd. 7-4 3TT---R(cid:9) (30.5 t(cid:9) T 311-- 21.5 titr: 1Z-(cid:9) fem-rT(cid:9) Ofd-th• copm(cid:9) uRIT(cid:9) A - 117F 3TTit 041 3Trk-zr A T0, ri=,14 1,(cid:9) f -zrt -q-R-Trrti fJ. 7. trzi-NT px-a. -:F 30 30 w-g-TiT I ,(-0 3174 \At6-dT 5/)(cid:9) "T4(cid:9) T1 31-R 3174
-(2)(cid:9) - 1TTI 11Z TlitU TRA TA.1‹ - traTTh (cid:9) waufftiet cry 31-rkvt
-100. f m (cid:9) et(cid:9) 9- I r (cid:9) tz-- Ta g: 1 m 17 cf 0 (cid:9) m (cid:9) trqrf4wrt trzt-(cid:9) TftP_T(cid:9) araf-M(cid:9) 31YR" SIT A Vt 3Ttira" &f (cid:9) uT T i ffulftu (cid:9) VI ff2T 3TrT T) 3Tig TaT(cid:9) Item (cid:9) I 31TETT&'.7(cid:9) 3ITEllaR TVIT 30 3Tfk-d-di TIT 3TrkT
-101. tn-T---6'f "Zit if-#A 3T2T4- r 3TTke m-r qt40T -(cid:9) Ti-q-rF9 fe<VITITCR f41(cid:9) 3171111 3T21-4-1(cid:9) mit litEfuT(cid:9) RI`RZ7 trr-4th 51iLd T74 T -q-rq(cid:9) f --4T 71crrfl I 31-1 11 c grd-at - ( )(cid:9) cbr 0ffr(cid:9) 34f4m-t (cid:9) 3-ItZE 102. Ti AP Tvwr-a-zr cb 1)4rrri 71-4Mt-UI ( )(cid:9) chi k-r A T.q.T (cid:9) 31-ftczt met Ard araWd met 3T---Thtft-u(cid:9) soii A(cid:9) -cn-)--- 7 A(cid:9) q-Rhift (cid:9)(cid:9) 30 : 311:1111 WIT (cid:9) 25
-(3) 7c(cid:9) -414(cid:9) 3t-d(cid:9) \cr, \LP)(cid:9) A-zrR ‹bl -q-Rnft , ‘-c,Te.-H4 4<.r) -724--- Ebro 4 (cid:9)
-(4) 31T-<71(cid:9) c(cid:9) 3T VtZIT f4f czt 4N-11(cid:9) ct) V-4"4(cid:9).12'67(cid:9) c14 3'-k cl) 1T.RT-"t 34Ezrrzr-1 5 Zirkqr
-103. thtlf (cid:9) v11\31c 31-1 Tri - (1) 3itF(cid:9) arrkzi'f \314c14-f -4141c cb). Thct A(cid:9) I f4t14Q(cid:9) ‘311n31d 31-4t TIT 311 c i *i6iU 4 7--ut 4N411 3N- 37,11-# -4I1-447(cid:9).P7 T cicth1M 104ffe4(cid:9) t 4q TATQlft I
-(2)(cid:9) R-1 (cid:9) 31Ifra 3-Tf4T7TIT 4)1(cid:9) TRT #i-taTT c i(cid:9) "cf-C?. * 4-I(cid:9) 3I2-T# 'W- (cid:9) ir-ZIT viN4111 5 104(cid:9) 31(cid:9) 3Tf4- 7131(cid:9) Tx' c14-I -4141(14(cid:9) 34-1kZh 4-)) ART cb(cid:9) - (1) vi(cid:9) 4III 14-1Ta 3-ce4c11-f "4141(14 17T 310(cid:9) 3-1f4W7Erf i fkorrzr (cid:9) &LfrF Tri chi Gil > 4 TTfi 3IUR# 3T2T4T 3trali 311kVi ATE Odi(cid:9).34 dc,hm k 31'11 R-i-q- T4 TITIU f'+-zrr vIN+11 3117 \3.()(cid:9) ITFIA c) --) *d(cid:9) T viN4111 31776-9- (cid:9) 3T TT 41(4 ffike..ct(cid:9) 4) cl c4-)1c b711-9. 3ITTIZ ft-TIT vIN4111 Yi 105.(cid:9) n3-rAcI4-1 -4141c i 3ITkVh(cid:9) 3FIITEd-ff (b)(cid:9) -46(cid:9) #-04 6)4Ir f4)(cid:9) \ii=4K-14-1 -4141014(cid:9) "ft`A 4/1 41M-f(cid:9) -etP 3414 cl> 31urrzr-1 6 74-uf
-106. (cid:9) ct, -41-ft7r (cid:9) 7Trapi(cid:9) m-To ct? (cid:9) 310F 3Tf 111, 34-11-6, 3T-41-3T2T4r 311-49 )) 3-fk M I(cid:9) -I WIT& 4,.-11 \,1) c)criP(cid:9) 47 41-itzr(cid:9) Trrcbc-d- (cid:9) 31-1-w-d +If(cid:9) Tfr (cid:9) gM rahc(cid:9) TT-13 f (cid:9) f (cid:9) 3cr-01(cid:9) ici I -4 fi 41-f, ZT2IT n tc11-1(cid:9) 34471Itd UTf1U 'R4 3#1)s i.(i4u 4 tvr 3T2r&-T 3T i s 3117 1WRITI 7T9-7-71:Pjf 'CR" 31 2T I
-107. 4->f•-q41(cid:9) 4-)-1f 3117 F4k- `4 Wt (M-11 - f4ZTIlh(cid:9) f (cid:9) Icl(cid:9) 6 vi(cid:9) I (cid:9) fir fkfth-11 (cid:9) c4N -utr4u(cid:9),t 3T2Tqr 317-4tT4 f4(cid:9) mcm mi`i R-P-If (cid:9) 3TUIaT, ctas-114(cid:9) cr).)- (cid:9) f (cid:9) l f=e4vt (cid:9) ct), ii i; ir 30 rRft A if Zr 741ifff3h(cid:9) &Ira. 31f4W- trf(cid:9) 4) ctrui 4 •TT- o t, vrrftm cb(cid:9) fa-q- (cid:9) 31-rkT -TTT TrRizr - (cid:9) ch,-Ic411 10 ff4rf 2 (f), fk?Tzi 20 (6), ffZili 22 (1), f4441 55 (1) tZ) () -c 7fir(cid:9) Enti 4 th-14 (I)(cid:9) URI 31 Thct ∎ 3(-itTRT (2)(cid:9) 31t11-9. 311:f1 \316I (cid:9) Tfr licz LizAk-{ t',\AN t; 3t17 Zret(cid:9) Rm211 t, wz). cr(-- (cid:9): 6,3fR.1 -1 34-104 Th4i wTT -1f 117 #'7:r Tau tRi (cid:9)
-(iii)
-(iv) fkmrrq. 3151(cid:9) yI(cid:9) 6.)-1H -L17
-(v) f l y(cid:9) fa ftifaa-(cid:9) 3TrVi TIT fr-CkVI cl")f(cid:9) r(cid:9) tr. (cid:9) 6v-IN
-(vi) 31-14q.
-(viii) 4k?-1(cid:9) rb171(cid:9) ErFAFi TrliR:(cid:9) Litz
-(ix)
-(x) 50- r•- • 34-1/31-A- /3i-A-aJ1 3T1k- /34- 4 ci q-,1 (cid:9) r (cid:9) Tfr2T #kzr(cid:9) tbet-T
-(xi) lc\e-Tur
-(xii) -i4)/\3t.siu(cid:9) tbcre isirn(cid:9) wfig--1 S!. ((cid:9) (f4-44 20 (cid:9).C4) th(cid:9) TiRTur Ziftf.7-1:1, 20014 ETTRT 31 4 314-ETRE (1) 31TR' (cid:9)n31-1Elk I (2)(cid:9) 3TVfi(cid:9) r:.f,:f 3Ttfra5T 111-1-1(cid:9) "Rf9-UT 3114tF311UT ft---f 4 zrkftA 3Tftwrftdr 2000 m 3Te '1&4i (cid:9) qrq ttrfw R31 31TitaT4 311R. (cid:9) Rmeff frq 1ic 4--ditu(cid:9) 31-f4wfft qft t (frucuq it-a)
-1. (cid:9) 31-11- (cid:9) WIT (thn-11(cid:9) 31-ne4ZP:1, 2001 c tiRT (cid:9) 31 (cid:9) 3T1r9-fftu (cid:9) 3TOfta 31-1-4vr(cid:9) 3TRIYT1)(cid:9) f'47=ig .9.<&-Tur 344ffTili, 2001 4 MT (cid:9) 3Tai 31-tit I
-2. (cid:9) MtU,(cid:9) &1T, fNic f 31ta. 4 (cid:9) I1Rici f(cid:9) I ZTE 3N (cid:9) Trt-d, 21R Cb
-3. (cid:9) UlTitF ciP0)f 1 areitai m-r (cid:9) ciI tt qRti-ff t (0 (cid:9) iI m ticir
-(ii) -14-GN
-(iii)
-(iv) zfr4-Tr T
-(v) 14-0-T0' rEf.(cid:9) =NT-4-F(cid:9) Trfeu (01 \ (cid:9) Th-T
-4. (cid:9) 3Tlita. 4 Tr TO-9-131)- chrl(cid:9) R-rf4-zft Th Lid en(cid:9) ftti-ff t
-(i)(cid:9) I-4-i 4s wit-a sicb CM 1T
-(ii).zl 3(i) t-Aa Th-OTO S-RWIT4(cid:9) •Cti '71-RRE, t- A(cid:9) eI 31i TNTO 447 1-1'6dh 1 3 el(cid:9) Li dr
-5. 3Ttfra 3TrUL(cid:9) I1 (cid:9) 3Ti4Mrdi 3111-a-i211(cid:9) 1:Itturr (cid:9) # 14, 3016 Th°t ffEra-aTI(cid:9) 3Tf4wRcrT (cid:9) 3T4wrftdr 6.,-0414-ii 3rtitJr211/3T(cid:9) c T 2.11 1:11.4(91 cMcl(cid:9) c-r) cl t (cid:9) 31W4ZPi (cid:9) UPZT 31 Thct 1-1-URT (2) A faNtIZ 3T-Q t (cid:9) 3i a.(cid:9) (q TicitZ ct) (cid:9) arcir far6d3T(cid:9) i 'mca Ibi 3016.3,(-r 311-- T/f/RPT44 f (cid:9) fpsT:1# 3p:1 1-F(cid:9) (cid:9) c urt-o- t 45 wjjt t) 72fi 3111tF 4A1),(1 grzr (cid:9) -o ffoq.(cid:9) f9)-f4-6-RVt---1,mt (cid:9) 3tea. 31-1k‹"T (cid:9) Trz.T(cid:9) -af671 7(cid:9) 41‹ (cid:9) mzr (cid:9) iN• t 41‹ N-uitc A(cid:9) WZ9. 3-T O (T ct>1(11.104-1 A M24(cid:9) T#1. ftV131 I itilt1-4 4 cLiKg.11 f (cid:9) 3(cid:9) f (cid:9) cor (cid:9) qft# -51T-41 4711XCH(cid:9) c1ch #41-& ft (cid:9) cr>i(cid:9) 61-1I(cid:9) I th-
-8. (cid:9)
-(1)(cid:9) ed-MITT M-.71 artra-T--M(cid:9) AuT fT r4ftzcb 3t)7 3Tta A f4-4- -r7r zwd (cid:9) 6)• t col (cid:9) -Paf (cid:9)
-(u) iaf (cid:9) 4->r q.-1 31-1M-
-9. f4f4T(cid:9) Tr (cid:9) -9-ef t .Qm.41wr A(cid:9) rb-ro(cid:9) 10. altrurr c17c t i4) n31(cid:9) lel TiT4RA -0 #4fu tri urn fkt VileiZ4 31.21-M 1= -41 31- 1 wf4--R-cfr (cid:9),(14-1&--T (cid:9) tb-ro 4-61 f -ur 2.1-1(cid:9) (I") W4d- (cid:9) 3I-CfrF *I .•••(cid:9) Jkli(cid:9) <a col torii: d-RittiRuT(cid:9) 29 Trf - 30170(cid:9) ch(cid:9) I Zr 010 TO. TT-4-a. ft-Tfi P-TT c 06 5404-1 L 05 -N-U t- 3117 Tif (cid:9) ch I(cid:9) 7T-M(cid:9) 4101 t(cid:9) 3(cid:9) 1FT ftzrr \AN! -r1t 3T 3TT T (cid:9) L Arc 1. ft ‘1014U(cid:9) 7rt -qrPRI
-11. y 34714 (31-1-dTht) c i 31-rw 3(cid:9) c(cid:9) i.T, Tif t ON A-,(cid:9) fzrr 4Rit t T,crt(cid:9) ct>1
-12. 3.11frF(cid:9) Tfr2T f 4 T(cid:9) 3.t-d-N 3T1(cid:9) cb. 1, wr 417ri
-13. c-t)(cid:9) 3TT (cid:9) 34-r-<vriftkrz(cid:9) f(cid:9) 5r-- rrut TR-r (cid:9) 31-14wm- fi Trffu vR1-u c6f,14 3Ttfrw3TI(cid:9) •t (cid:9) uricu 31-df#T, (cid:9) 3Tft, cb)4 (317R (cid:9) c1(cid:9);(cid:9) it21
-14. 3F1-.wITRi-wr 4 w1k: (cid:9) ftm (cid:9) t,(cid:9) cbtoiTst),i(cid:9) 3t-d-We (cid:9) (cid:9) ti
-15. (cid:9) 341if7(cid:9) ft mte(cid:9) qNc-I T4- 71 tbeNT c faftritzri 3117 (cid:9) A-ur 3Truwrt, facu (cid:9) u&-T (cid:9) cbi Sri cbr (cid:9) ft- t cTi-kzT (cid:9) TEFe (cid:9) I
-16. (cid:9) (cid:9)fl eV -1 ch (cid:9) VI -I. 2. 3. 4.
-
-## Provision 17
-
-17. (cid:9) cm! Tf2T1 th—f-0f(cid:9) 41q1(cid:9) ?(cid:9) uF1-0- 9 0-) 0)kul Trite ct) I
-18. IT 3TtF14/zr-01.(cid:9) 5-1(.0114 (cid:9) cb1 -TrN */*I 19..RIT2T 3ItF(cid:9) c41(cid:9) rczTW3i f(cid:9) tr&-i-wrt 31-4ftru c (cid:9) trft(cid:9) 'r ftftd 311(cid:9) 7(cid:9) sic(cid:9) I Tarrd-Rwr slch Tdtq/cb)Rzi. c 17-Afq (cid:9) 4c,1 4-1 (.0I (cid:9)(cid:9)
-20. (cid:9) 31--- 1 ct)) TAtIrd Zrr st-11'01-1 fi)1(cid:9) Llfraft, f (cid:9) 3Ital WrU c(cid:9) j 3W4 T41 •041$1c1ft I
-21. (cid:9) 9i+11 412-If 317Th21 31- I ft 7 4 dc,K,i(cid:9) 2,71) 4 ift A (cid:9) (11q.1\"d f4-13If 3T 4r 8 4 qfifru fdf" c1-) arr- (cid:9) TO.(cid:9) 3Tlitm.11 f,-.-tRAci 31-Tem (34.7YETf)(cid:9) f vr.1-ffr cfrwr t: (VT) cad(cid:9) cl 2012 :a I 3ititaxii Oiltmeli-Trur)(cid:9) aTtll-FTOI (zAtaiiiml)(cid:9) crthii)c,f (cid:9) 3TItarilt gm lAti.ii(cid:9) (IN lft urro--(cid:9) .TTR ftr-d. 31-0-614 'T{MT tr th-trurr PTsluilQ cmcii tim-- t (cid:9) Tff1). u24- kr mr 3T24-4T ‹lizif -Igi 11zII t 3N- &ft q 3T1-. ittrurr (Ettrurrq) ci->or tycmc)- * &-4- -d- f (cid:9) -1.17 30 TF6T(cid:9) "TiT2.1 1:5TO it-q Trq. tie14-10) 31'17 '(-II_11-1 cI,I+IvI azl'.--T tit-d V q.(-k-t,)•4 (\`-c-11\51)).3.t-Ic VI/ Iel 3114Fq '1 3I (cid:9) 54c-c-111q-1 ti ----4(cid:9) f+7,1T 4ILII 3Ttitr2tI(3TIWOTrat) 31-416T2N3T1:(cid:9) 4)1\3 ci(cid:9) -TA/Tr4V lit (TIP_Tftf, (cid:9) (34-0211 (4->r -114-r) ,W (1, 4 (cid:9).34(cid:9) ‹ Id cil) 3TTI (cid:9) cr,1 u1do(cid:9) F4-art (cid:9).z,6c-zIINc1(cid:9) 1-41(cid:9) (cid:9) c1c1-) c4)(cid:9) (cid:9) cLIPtc1+1c 34# E(cid:9) 317-R *Ice.1(cid:9) 3tY (cid:9) dct) c t 144-,-1(116(cid:9) 31-KR izR \-icel 614 (1, 4 urf -a,(cid:9) igTrr7 Uft 3TIThalt TEE AfitITU 3TftW (cid:9) >.4.c1141•< ‘. -
-(f) gii 20 ) f4-7 3iftf449, 2003 1 ETTRT 121 ledff ktuir (cid:9) 3TftftZfli, 2001(cid:9) ETRE 31 (6)/31M 31EIM ZrA 1-N 4.1u 3T (cid:9) 1W 3Tfittrf, zitrwrftd-r) 4 2012(cid:9) 41 -,0/ 1c f4tti- 3r4-1 (cid:9) (cid:9) ar-At ET AR14 4tq -43T(cid:9) RT4PJ 31Ter7iM.11qRulq-i 31-f4Wit tr4(cid:9) 1-r2T) "ftEp 3TrUffizIli 2003 4 wm 121 TfT2T(cid:9) aTfl-ftZT9. (cid:9) MU
-(6)(cid:9) / M(cid:9) t- Tk 3f6? kill \1 &L (cid:9) 341-jrzi 31-fuT 3701-1 371'(cid:9) T 3T2MT 3T-Ikt4T 3T2MT f (cid:9) T- rqt fc (cid:9) 3.11i (cid:9) t/ c1
-
-## Provision 1
-
-1. ti f tR UFfr'(cid:9) '1"c(cid:9) —(cid:9) — 17-2.ft/54-mW,(cid:9) Trep-r/- 414ulq-r 34-f4wit 147(cid:9) 401/0-
-3. I (cid:9) 1:TT-7rr (cid:9) 4 izir f'-<-`w/3Trkvr/ftztli/3.*v 1'4-7 Tf -zFr 2003(cid:9) c (cid:9) ITT(cid:9) 121(cid:9) ch(cid:9) \912-1-3 "c rf if 4 t m ff -- T 3 z 1 r -1 r 4 4 1 3 4 T 1 f w c r ft (cid:9) ur qrvi 1 41-m ( g 6 l ) /31M c i 3T 3T-A 3TtAtzT 31147171
-4. vt4(cid:9) 3N \I-I trft cf,1(cid:9) \-zt(cid:9) f(cid:9) f Tq-4-=TF 4-0 3r-4-f (cid:9) -rzR 4 q-r Tg't
-5. c-4(cid:9) 3trerrr cb) 'f=7 Trc an-Trr-4-4ff/Tft-Ift (cid:9) wtfi--(cid:9) \tiv3uktz, 317F ct.))(cid:9) RTRT prr (cid:9) 4) qur-6. ff T i -4 k r ` A/31-1kV c 1 0 1/3 (cid:9) 1-1 P t l A cb i ( L 4 ic - r ) (cid:9) 1 W Trr f (cid:9) t T " et (cid:9) (cid:9) q t ftirPT I f-r U2Tr (cid:9) 7149-r (cid:9) Tr THE GAZETTE. OF INDIA: EXTRAORDINARY
 7. 1q (cid:9) 31-R1T7 f414M.--J/31-ftTF, fR=f 3TrUf TR 317) TO Trq t m-r Tim Mkl 8. ,zrr zrft 1:---4t 3T- rTM(cid:9) Fa.T 4=.21- m7-4-4Tit, zrft m-1- “, m't Trt t wrzt-aftzh cm(cid:9) nTi- i
+
+## Provision 9
+
 9. '711 --A.- TRaftrT 31-ff, 2001 TII(cid:9) 1-• ' W 3T t - q 3 1 z 1 i) M TV (cid:9) 1 3 I m 14 r . 1 z r z r f T i f -zfli
-3. 11i"UtiffF-Utrjecit,ut.--T-T (a0-417 qui--.
-10. w lq-11-ftzlI/TfT •Wr 31 (cid:9) -- T 3 d 0 t 1 q -6 u u r m f' F(cid:9) ur A -R -f IJ ' r 4 r IR t l W (cid:9) t m-Tzi-m-61 fJ7 Rf4M it7 Trq 3T-1-----01 A 3,1 I (cid:9) Iii A(cid:9) t dff 3ft 'FI 3Tfrt, 1'47 liTFzr, 4 it-- t A--•• "111Z col altRT I I 31-t-F(cid:9) f tt179. * 7i-4U A (cid:9) 7TTUIT (cid:9) -k--T •i-IT ult-c
-1. Titrrkzr v:ff #cri (cid:9) 2. 3. 3TY7 th-TO
-12. (cid:9) 1. 2. 3. 4. 7112T 3T-4 -0-1cM (cid:9) Trf (cid:9) TM- WI 3117 Tilt
-13. (cid:9) 341(cid:9) fkz TRT Faf'4ffE 3Tr4ftw. 7:11(cid:9) ct)) 3Ttfka(cid:9) azr 31-faft4U, ZIT 74M/Mr447 7trq t ) i1
-14. (cid:9) 01 31--1(cid:9) qui-9 far wq I
-15. (cid:9) TitTrr Trza N-7)14 (T) (TO utu -------- - -4 -4---v44) wiera zrAfil OT Eitaurr 9t, ticTi -. ft (cid:9) crwm(cid:9) cbi(cid:9) \ TIT \ -(3T- 3.4) cor(-4(cid:9) (zrrfW) zrfr-4-4Trr t10114-1 ti (cid:9) (34lim--ffT cbr -1141) (cid:9) pit-4- 1-/ lit (zrurf cb(cid:9) ) 3-1filc-i c,i)") 39 (cid:9) $ a)ia(cid:9) do 4(cid:9) •ti)t-f 4 m-rziTa f -4- 17ft q ' c-Z. aci a-)c-ii/th t 14) t,a (cid:9) 4 -ttR-r (cid:9) -4 (cid:9) ac cb 1=4-f -- flcii -- 3.TruF tT, 6c-1 ) MI fktrOM * U ar4- 1--(cid:9) IT Rai-T-4 3TRIWTft(cid:9) *( X mtAr-3 P44-I 20 (cid:9) t4-) 3r-4-4-4T (cid:9) 3Ttita' 3TRIM-RuT (cid:9) * -442012 t31*W 10 3,15 *itq.41 (cid:9) ITT 4 201... WI 31-44jjf 3049. tg-ctiq tt14-# cbr) 3Tifr6(cid:9) ci-)l \340gcr ct-> 31-frFpf4I (cid:9)... al< W6--3T GI/ -THE GAZETIE OF INDIA: EXTRAORDINARY(cid:9) PART II—SEc. 3011 mct 41-cbctp1fi (cid:9) $ t: &F.(cid:9)
-1. 3T*).Ef (3TT- d).t) et)).314e1141c c 2.
-3. 3TTZIR (cid:9) tR. 31-URTf 3TIT(cid:9).51T21-91 cl
 
-## Provision 4
+## Provision 5
 
-4. t.ET 71-1tETT, Trft ei')) ((cid:9) &(cid:9) T2T 31--rkqc1-) TRI/37-iTh`l 30(cid:9) U2I-1 -4-dttffWuRr 31-rRtru v-12TtF=1 Tri) -thtturr (cid:9) l (cid:9) iIccb 717-4— fktur•(cid:9) 'ertrurr et)•Ml. t 4>(cid:9) It U s,5k- RI I 3T2im cI1I T(cid:9) p41 3IT4 e,16(cid:9) f4) fo (cid:9) 311, 71ti(cid:9) 7T1-21- tb-T-4-F T -7. (cid:9) (cid:9) e) • tf+-d ilc ‹kcii,,t) cm -um-ff1i 31-24-4T 16-\-11(cid:9) CIA.31-4-d 14e-V11q T1 3'1et)I Tt 3T1--4.17 ti urqt-u (cid:9) z-r# 200 er) 4 (cid:9) 1c-ad frr (cid:9) IzIf I cP1\3•()(1. '(1c.1191 4 (cid:9) (31-r-4-<--- (cid:9) c (cid:9) -1141) p/trt/ (cid:9) (zrwri(cid:9) -41 id ci-)) 39 ------------ ebIzIlegr 4 (cid:9) t)i-r 4 m-r-Zr-Td • ff'i-Fi) -I6.6etlIncf el-. WI/M7th t -----dC cf 3i-d-471 4) e2-1Rc141c VI-fict-)1zIld R). 51wi- 31f -0-a- - (cid:9) 3T1I-F TfM * 30 11 --7). (cid:9) clef) el.) fff 1ciI6(cid:9) 3TrurR- tF RiM 6)-) OA 1. 741•(-1 t 21-T 4') et) eilef) Mil -e- f ystri * I 3Tc11-6-reffi zrr wf?1-Tu zifr-t-rqt $ 6\Lc-114N 9 II— (cid:9) 3(i) ATTa(cid:9): 3TNI41Rui(cid:9) 35 3(i) w --Er -4 (f4z4-49- 22 ter) (cid:9) 31- 1 I4=1 thnYi •ti‘&119. 31-41c 31truT(cid:9) TEi ( (cid:9) cMrt 3T- t \tk9-11 ) or (cid:9) 71174-
-1. (cid:9) 3fikZT cbI:rtvr (cid:9) c.r> 1- 70 fo--(cid:9) 'ZCi 3ft Tr Ef (cid:9) 4'M(cid:9) lirm( 3pfray30-<-- -ff/314 (cid:9)
-2. (cid:9) trR- (cid:9) Lica (TI)(cid:9) c?aqectrc-I)(cid:9) 47i\3&,1 TR.ffFiro- (cid:9) ff LIcIf
-3. (cid:9) 71124 \3-1 7TftWiqi '4.5)(cid:9) cr-> (cid:9) 3T-T4T IrrRa Dim t (\3,6 3114T, 1114\ f 3Pita(cid:9) 3Tf (cid:9) chi')
-4. (cid:9) 31.1Thar (3111orf4z1).)(cid:9) 1 c (cid:9) (31-41- 434) -ciif(cid:9) \i 4 c(cid:9) 1lIl c cl-) I tciWit7(cid:9) (i)
-(ii)
-(iii)
 5. (cid:9) \AI.)(cid:9) 5R--zr-rftru 34-,41-. ?Tr (cid:9) 3t-J- -Q (cid:9) 41 3Tr4-<- 9 11, \--ir'r ft-d. arcita-r4/3T-41ri gR-r 71-ftm qft(cid:9) fr-r (cid:9) tcbTil 4 to(cid:9) -1r (cid:9) 3I71 tr-rftd f ft-zrr \AN I 301- (cid:9) 3.T1 30<.-r c (cid:9) o.), 4 30,3,6 ur41-zfr 3T,d f 4, \31-Ic#-) 311tra.1-41/3III 5-Ic44/W-Vit-d 34-1)- 61/711Fticb1cb-ci TAT(cid:9) IT (cid:9) t, 3a-w 17r (cid:9) -Qtr-t(cid:9) t I UtTg (cid:9) 4-1H-1 (cid:9) 2012..~ (cid:9) fr ci- Lidct)111(cid:9) cl7kAd ticti14-1 . TcR-.9-ftm 7-1-6 -.15.`219 (cid:9) q •-1 ch•W If(cid:9) <(cid:9) 4t1(cid:9) m -z.r-d(cid:9) 3M-(- RT T6- 1 ti fft-{g(cid:9) 2012 (cid:9) cb'T (cid:9) f4cc A citi*(cid:9) +RII teicryci 36(cid:9) i.1•60-5 P4411 59 44) fk-d/Rt-IdNI 'TT
 4. 1u art-dt 3Tft5T -1ILI MIc qT 2012 (cid:9) 3174-4Vt3=1 5T/ Uø/3 5rm2ff z44-I 57(cid:9) 31E1'M(cid:9) vl./31#1Wg(cid:9) q•NTuT \t-Nc.F-0 Trr9-(cid:9) -1./3fti-Jz34(cid:9) ct>i f't&-far 3rIvi -rkqff cfrWi t I -&;0-1 F4taTur c4-,-) cite) arit(cid:9) T -114-f3ftStrdT 2 cw..4 6RT91(cid:9) cb(cid:9) 74.Twr7(cid:9) ci -11 (cid:9) 30 qR <r-ffr \3.(-14) c1-)
 3. fkta-Tur (cid:9),ti.) (11(4 copm(cid:9) /q,wi\sil
@@ -206,28 +110,113 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 5. f( - 6u1r mtu
 6. ?TT Tht{- i(cid:9) -1q-c c1+I(cid:9) t(cid:9) 30 zrft tI10 Thct qlt (cid:9)
 7. 3P1 (cid:9) th-Tfil LlaiTh tI(cid:9) I (cid:9) I el 1 44-1 thcrii(cid:9) TiT2-T cicble1c1-114-11(cid:9) T- 5TO *1014-1 (cid:9) 1t ?2.N cfr<cil(cid:9) q-) \I-N)ctcri (cid:9) IT (cid:9) *1 T4M: UrqrU corgleig 51-417 X1 (cid:9) 1(cid:9) -1`4qt&-fur 1T vl I (cid:9) 3Tiftt 3TftIWRITT f4te:Tr (cid:9) -t=R 9-rfr-d(cid:9) 5A't 3ufTf 71 -rqr-ci. (cid:9) (1,) (cid:9) (41 q*(ii,-4/34-1(cid:9) l (41 f4qt&9-0-r (cid:9) -rqqtuurr zurR-Hfild(cid:9) JNI *1 (cid:9) 2012 31T4-4P/ct)i ‘3i)(cid:9) ef Nta titq41(cid:9)- 6 (PRFF 67 4t4) cic171(1c11191 5T MTN 3TOF 3T7trf •'11l(cid:9) ci c 2012 (cid:9) c 3frirF/31-A/ -<z1 3T1t.6121/341-a-if4-ei (sh-w-r
-3. 1(-q2_11/ (cid:9) \34Hictd 311traj31-41(cid:9) 301-614(cid:9) 0 (cid:9) -/ TRZ- T2 3Ttft/31-41 4,A1(cid:9) 34-ruq-wrr/N-14-4- 134 (4`r 71 //91 3r.-- (cid:9) -o-crfu 514, (4, 4(cid:9) wr-4 3141 (cid:9)owl (112 (cid:9) (I(cid:9) itR..11 3,4i(4 •-iEitT -4 (41 (cid:9) <41 7741 t (cid:9) V1(cid:9) dr (.)-(cid:9).u-qa (414,4(cid:9) 16) 4 1p4/64 fir t (cid:9) 61(cid:9) 1= 7 (cid:9) Ni cf c) 71-41t (cid:9) 31-r4(cid:9) 4 (cid:9) f ffP?r crfurftd (mcir (cid:9) P-11Th trut--R- (cid:9) -(-tfffl7 -IrfTf:71 ftErrrita f (cid:9) i,14r 7-fro -k-1 ruR (cid:9) *cam 0' - (cid:9) -(-trai-7. (-114-1 3rr tr10 (-11,4 34R. (cid:9) IPARr II -S-c. 3(i)j HIE GAZETTE OF INDIA: EXTRAORDINARY ;8 (34-(froTT4 cza cb r=f1-01(cid:9) f'jq) gTla 7 i-mt - (cid:9) 71414 itar(cid:9) I-1(cid:9) zfe-TR(cid:9) Met Ifrta(cid:9) 3T-crftf(cid:9) 3.12 1-q1 "1-terri(cid:9) fk- R -er cict)Idd-111-11(cid:9) cb(cid:9).114 3117 (cid:9) 4-rziii 211/cicbleld-II4-11 f elairita (cid:9) loTaTWR cT(cid:9) 1Id (cid:9) 'MITI A 3I-f- ofR 1I1 -fl(cid:9) \ (cid:9) \•e -14-1$41 l4IA0M 6)dI 144 *itgo11-7 Oktizi 70 t-a) 3)n311 Tiwur zTtft 3TRTwRiir T* 201.. -- (cid:9) Tht &T/&I -11 3111-a.11/30 Mc-q4 7174-1:1 ip/Vt/71-41-clii,
 
 ## Provision 31
 
 31. 9 (cid:9) A (cid:9) Rft (7 Erm) ----------------(3-f - t 1 u 1 ra 4 i - r 0 c -{ t) - i t z T i -1 r (cid:9) 4 311 7 7 11 - a 1 l 2 (N.1 il z ( r ) ) d — r t (cid:9) rnt t 3117 gr d f --- ' -r - a 0- - - cr>cii 'tj --ed't t 30 f4=,rfftra m-21-9 c:cir ti -R-th t: t)--tRT 2 0r r Fc 3(i) PlITT 11—firZ (i)(cid:9) ITT (cid:9) 9: 3-R1111TUT v-r (cid:9) t tI-1)-qt clz,-1o, 30 Ri (cid:9) gTT MTT.j\-c1-11 tJ(cid:9) -r1rRa t, f:=-4(cid:9) 7TT 61(cid:9) cbt ft7-1-171. cbc1ItiTh7-41 (v16t Ift #11-4(cid:9) -R5i)-(1 3tfiR-.3m TR- ftz,Tm. cm,)(cid:9) 311ZITR", Tit (cid:9),(cid:9) -,71-A cbti 3&R:1141- 1 Th-T dl Th TrfiZ 3TUt 4 (cid:9) Tz \‘-ky;413-1-'E trR- gt-zr (cid:9) -i,&.41 ,46-,41-1 1(cid:9) * (cid:9) A 1-1j 4 41 (cid:9) -a-ri-P3 (cid:9) v 2012 (cid:9) cb\I 4.).-14-1-T 71(42T I/c2-POT R4
-4. 611.-i fart I tcl 141 (16,‹ wftu 3T-gi1rfirrff c(cid:9) circ W14I1 5T 9TIT 31tR. 4q111-1) *(cid:9) 31-14Vz;(cid:9) R-7T\Litc zil(cid:9) ilOicb nJ1) \)IN kiwi *Noir aTtft 3Tfizwwr
-1. 1•tW ti(941-8 P-44 73 •C4-) 4t I L12-1-77 M°T (cid:9) 7Tet,)11(cid:9) ZfT1-4(cid:9) 14 ft/ -PRI-Taft cb) (cid:9) d .4-rtrr (cid:9) 3r-p- -d mcr (cid:9) ft 3r.A(cid:9) gRT TrITT 'ram,tzir.cr-jltu (cid:9) cilt zr.3-14 31-74 .ftqrr-ff/5-cilw/f -zrm ei411zii tl (T) ultu wftu w -R-PART 11--SI:c. 3(1)1 w- tt i-9 (f (cid:9) 76 (3) Tkaiur 3Tlita 31-f uT Flzr IftU 201...(cid:9) c''f 3141/314(cid:9) ........................ 3114tal4/31-(311 -09-1 551t....................... W-1) 3tfi 5iw 4....................................... -gar) 01 551t............. (31-f -a-(cid:9) W21 tift-d itqa 3TRftzPi, 2003 MI q1T 120 W21 Iftd fZiffa•(cid:9) Z 3i 2001 ) URI 31 att-(cid:9) F3TRwRiir(cid:9) T4-47u-rT(cid:9) -zrr (cid:9) zrE.ffITKra.(cid:9) Traf (cid:9) Zcitat .................... ).1 F-7(cid:9) 3TTRT(cid:9) 1% -zi r f-zOirI/3TfkR4/TI(cid:9) 31dt-(cid:9) 3-0 ft(cid:9) zE(cid:9) (cid:9) za(cid:9) -cK-4 (cid:9) 3Tf4-7Erl(cid:9) 3ITTZzi(cid:9) t, 3Trizr urto............ 3TPurITT-41 sTrdat 3Wtr -d. m-74 mi f44vi (cid:9) m'r 3R7 -RA/uut rrr4-q1/3Ti(cid:9) itm 7r-di ti f4-4Rur) (cid:9) (3 3Trktz WI II— Us (i) (cid:9) (iAtof: WITVRvi(cid:9) 41 wiEr #6Eii--10 pq.{ 85 td) (cid:9) attfta aTftwiur (cid:9) 11 '44 2012 Thct 31-0F/31-4 tiCq-41 (cid:9) (cid:9) c t 1114/51V-14 *114 "WI 3TRRTIF1 1.
-2. 1c11/91c11/14(cid:9) 3T T-41
-3. 39
-4. ac'-14
-5. f4-41-Ri M9 30 WI
-6. 711:12T/3Tftift Th7T4 c(cid:9) 3TilTh-Tqt Th-T TIT 7FR-Tfoc-,01 -Lor (cid:9) Rfftrff 71-7 Trq T•Trftg, 0R 0,14 ei vrtm(cid:9),t4R- INRtot MITh i==-zrt 179jT (cid:9) 5N1 tntu: ed-ciltur gTT q (5T-(cid:9) Ira TR.ffmit TrTer(cid:9) al-N-raftru m--217 uret (cid:9) -R1- 9-Rrr if qr, f -ff4(cid:9) Trgt -11-111 UTIIR4 VftU Vita. 31itTh-iuT(cid:9) ti4Vi 6tt1i411 2335 GI/2012- -6 3R5q TWEr- 11 (i zFr 87 tei) -A11- TffrraTti al 200 A -4ii Ara - WRI T .#o (cid:9) Ri ff --tri Tci T t R> (cid:9) 2012 (cid:9) (cid:9) Ult7j (cid:9) - W (cid:9) --q A TIR. 7 3t -ut uItu (cid:9) 3TtfrFV4/3/ATz-j 4 Thci 31) R)-ffrrzTrazr Trier 0........3 1-411-4q f%-zil,Iz I (cid:9) 4 (cid:9) ITT Tcl --e f --zri (cid:9) /01 MT TYR• tf4- IMI/ (cid:9) -:R Th-T W-dsZT Tt4U TIM 2-11 I i' aritrwiur.4 7i) stRig iRgrr-12 (MIR 103 td) iIIT 3gra 3TftWVT —_----tea 3TAPT4fial ofdttf(cid:9) .irtird-Z1(cid:9) 3tf'd-R VI. 14. 10/2/11-1'4 'TITT II-Wn 3(i)(cid:9) IITTU T (tA41: aTTITtlFuT(cid:9) 43(cid:9) 1
-MINISTRY OF POWER
-NOTIFICATION New Delhi, the 28th June, 2012 GS.R. 510(E).— In exercise of the powers conferred by sub-section (1) of section 56 and clauses (r) and (v) of sub-section (2) of section 56, sub-section (2) of section 31 and section 31 A of the Energy Conservation Act, 2001 ( 52 of 2001), read with clause (i) of sub-section (2) of section 120 of the Electricity Act,2003 (36 of 2003), the Central Government hereby makes the following rules, namely:-
-CHAPTER 1
-PRELIMINARY
-1. Short title and commencement.- (1)These rules may be called the Appellate Tribunal for Energy Conservation (Procedure, Form, Fee and Record of Proceedings) Rules, 2012. 1.
-(2) They shall come into force on the date of their publication in the Official Gazette.
 
-**Citation candidates**
+## Provision 15
 
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 120]]
+15. Power of adjournment.- All adjournments shall normally be sought before the concerned Bench in le court and in extraordinary circumstances, the Registrar may, if so directed by the Appellate Tribunal it in chambers, shall at any time adjourn any matter and lay the same before the Appellate Tribunal in chambers.
+
+## Provision 16
+
+16. Delegation of powers by Chairperson of the Appellate Tribunal.- The Chairperson of Appellate Tribunal may assign or delegate to a Deputy Registrar or to any other officer all or some of the functions required by these rules to be exercised by the Registrar.
+CHAPTER III as(cid:9) PROCEDURE FOR INSTITUTION OF PROCEEDINGS, PETITIONS, APPEALS, ETC.
+
+## Provision 18
+
+18. Particulars to be set out in address for service.- The address for service of summons shall be filed with every appeal, petition, application or caveat on behalf of a party and shall, as far as possible, contain the following particulars, namely:-name of the road, street, lane and Municipal Division or Ward, Municipal Door and other
+(a) number of the house;
+(b) name of the town or village; post office, postal district and PIN Code; and
+(c) any other particular necessary to identify the addressee such as fax number, mobile
+(d) number and e-mail address, if any. Initialing alteration.- Every interlineation, eraser, correction or deletion in any appeal, petition, 19. application or document shall be initialed by the party or his recognised agent or advocate presenting it. Presentation of appeal or petition.- (1) Every appeal, petition, caveat, interlocutory application and 20. documents shall be presented in triplicate by the appellant, petitioner, applicant, or respondent, as the case may be, in person or by his duly authorised agent or by an advocate duly appointed in this behalf in the Form 1, Form II, or Form III, as the case may be, with stipulated fee at the filing counter and non compliance of this may constitute a valid ground to refuse to entertain the same.
+(2) Every appeal or petition shall be accompanied by a certified copy of the impugned order. All such documents filed in the Appellate Tribunal shall be accompanied by an index in triplicate
+(3) containing their details and the amount of fee paid thereon. Sufficient number of copies of the appeal, petition or application shall be filed for service on the
+(4) opposite party. 77(cid:9) (1,441: 3MitT111(cid:9) 47
+(5) In the pending matters, all applications shall be presented after serving copies thereof in advance on the opposite side or his or her advocate on record.
+(6) The processing fee as specified in the Schedule, with required number of envelopes of sufficient size and notice forms as prescribed shall be filed along with memorandum of appeal.
+
+## Provision 22
+
+22. Lodging of caveat.- (1) The respondent may lodge a caveat in triplicate in any appeal, petition or application that may be instituted before the Appellate Tribunal by paying the fee specified in the Schedule after forwarding a copy by registered post or serving the same on the expected petitioner or appellant and the caveat shall be in Form IV and contain details and particulars of orders or directions, details of authority against whose orders or directions the appeal or petition is being instituted by the expected appellant or petitioner with full address for service on other side, so that the appeal or petition could be served before the appeal, petition or interim application is taken up:
+Provided that this shall not affect the jurisdiction of the Appellate Tribunal to pass interim orders in case of urgency.
+(2) The caveat shall remain valid for a period of ninety days front the date of its filing.
+
+## Provision 23
+
+23. Endorsement and verification.- At the foot of every petition, appeal or pleading there shall appear the name and signature of the advocate on record, if any, who has drawn the same and also the name of the senior advocate, who may have settled it and every appeal or. petition shall be signed and verified by the party concerned in the manner provided by these rules.
+
+## Provision 24
+
+24. Translation of document.- (1) A document other than in English language intended to be used in any proceeding before the Appellate Tribunal shall be received by the Registry accompanied by a copy in English, which is agreed to by both the parties or certified to be a true translated copy by an advocate engaged on behalf of parties in the case or by any other advocate whether engaged in the case or not or if the advocate engaged in the case authenticates such certificate prepared by a translator approved for the purpose by the Registrar on payment of such charges as he may order.
+(2) Appeal, petition or other proceeding shall not be set down for hearing until and unless all parties confirm that all the documents filed on which they intend to rely are in English or have been translated into English and required number of copies are filed into the Appellate Tribunal.
+
+## Provision 25
+
+25. Endorsement and scrutiny of petition or appeal or document.-(1) The person in charge of the filing counter shall immediately on receipt of petition, appeal, application or document affix the date stamp of Appellate Tribunal thereon and also on the additional copies of the index and return the acknowledgement to the party and he shall also affix his initials on tile stamp affixed on the first page of the copies and enter the particulars of all such documents in the register after daily filing and assign a diary number which shall be entered below the date stamp and thereafter cause it to be sent for scrutiny.
+(2) If, on scrutiny, the appeal, petition, application or document is found to be defective, such document shall, after notice to the party, be returned for compliance and if there is a failure to comply within seven days from the date of return, the same shall be placed before the Registrar who may pass appropriate orders.
+(3) The Registrar may for sufficient cause return the said document for rectification or amendment to the party filing the same, and for this purpose may allow to the party concerned such reasonable time as he may consider necessary or extend the time for compliance. 48(cid:9)
+(4) Where the party fails to take any step for the removal of the defect within the time fixed for the same, the Registrar may, for reasons to be recorded in writing, decline to register the pleading or document. Registration of proceedings admitted.- On admission of appeal, petition, caveat or application, the 26. same shall be numbered and registered in the register maintained in this behalf and its number shall be entered therein. Ex-parte amendments.- In every appeal, petition or application, the arithmetical, grammatical, 27. clerical and such other errors may be rectified on the orders of the Registrar without notice to parties. Calling for records.- On the admission of appeal, petition or application, the Registrar shall, if so 28. directed by the Appellate Tribunal, call for the records from the respective adjudicating officer, the Central Government, the State Government or any other authority under the Act, as the case may be, in relation to any proceedings and retransmit the same at the conclusion of the proceedings before the Appellate Tribunal or at any time. Production of authorisation for and on behalf of association.- Where an appeal, application,
+29. or • petition or other proceeding purported to be instituted by or on behalf of an association, the person s) or verify(ies) the same shall produce along with such application, for verification persons who sign, by the Registry, a true copy of the resolution of the association empowering such person(s) to do so:
+Provided that the Registrar may at any time call upon the party to produce such further materials as he deems fit for satisfying himself about due authorisation:
+Provided further that it shall set out the list of members for whose benefit the proceedings are instituted. Interlocutory applications.- Every interlocutory application for stay, direction, condonation of 30. delay, exemption from production of copy of order appealed against or extension of time prayed for in pending matters shall be in specified form and the requirements specified in that behalf shall be complied with by the applicant, besides filing an affidavit supporting the application. Procedure on production of defaced, torn or damaged documents.- When a document produced 31. along with any pleading appears to be defaced, torn, or in any way damaged or otherwise its condition or appearance requires special notice, a mention regarding its condition and appearance shall be made by the party producing the same in the index of such pleading and the same shall be verified and initialed by the officer authorised to receive the same
+CHAPTER IV
+CAUSE LIST Preparation and publication of daily cause list.- (1) The Registry shall prepare and publish on the 32. Notice Board of the Registry before the closing of working hours on each working day the cause list for the next working day and subject to the directions of the Chairperson of the Appellate Tribunal listing of cases in the daily cause list shall be in the following order of priority, unless otherwise ordered by the concerned Bench, namely;-
+(a) cases for "pronouncement of orders";
+(b) cases for "clarification";
+(c) cases for "admission";
+(d) cases for "orders or directions";
+(e) part-heard cases, latest part-heard having precedence; and
+(f) cases posted as per numerical order or as directed by the Bench.
+(2) The title of the daily cause iist shall consist of the number of the appeal or petition, the day, date and time of the court sitting, court hall number and the quorum indicating the names of the Chairperson, Judicial Member and Technical Members constituting the Bench.
+(3) Against the number of each case listed in the daily cause list, the following shall be shown, namely;-
+(a) names of the legal practitioners appearing for both sides and setting out in brackets the rank of the parties whom they represent;
+(b) names of the parties, if unrepresented, with their ranks in brackets.
+(4) The objections and special directions, if any, of the Registry shall be briefly indicated in the daily cause list in remarks' column, whenever compliance is required.
+
+## Provision 34
+
+34. Diaries.- Diaries shall be kept by the clerk-in-charge in such form as may be specified in each appeal or petition or application, which shall be written legibly and the said diary in the main file shall contain a concise history of the appeal or petition or application, the substance of the order(s) passed thereon and in execution proceedings it shall contain a complete record of all proceedings in execution of order, direction or rule and shall be checked by the Deputy Registrar and initialed once in a fortnight.
+
+## Provision 35
+
+35. Order sheet.- (1) Order sheets shall be maintained in every proceedings and shall contain all orders passed by the Appellate Tribunal from time to time.
+(2) All orders passed by the Appellate Tribunal shall be in English and the same shall be signed by the Members of the Appellate Tribunal constituting the Bench:
+Provided that the routine orders, such as call for the records, put up with records, adjourned and any other order as may be directed by the Member of the Appellate Tribunal shall be signed by the Court Master.
+(3) The order sheet shall also contain the reference number of the appeal, petition, application, date of order and all incidental details including short cause title thereof. GI/ -
+
+## Provision 36
+
+36. Maintenance of court diary.- (1) The Court Master of the Bench concerned shall maintain legibly a court diary, wherein he shall record the proceedings of the court for each sitting with respect to the applications or petitions or appeals listed in the daily cause list.
+(2) The matters to be recorded in the court diary shall include details as to whether the case is adjourned, or part-heard or heard and disposed of or heard and orders reserved, as the case may be, along with dates of next sitting, wherever applicable.
+
+## Provision 37
+
+37. Statutes or citations for reference.- The parties or legal practitioners shall, before the commencement of the proceedings for the day, furnish to the Court Master a list of law journals, reports, statutes and other citations, which may be needed for reference or xerox copy of full text thereof.
+
+## Provision 38
+
+38. Calling of cases in court.- Subject to the orders of the Bench, the Court Master shall call the cases listed in the cause list in the serial order.
+
+## Provision 39
+
+39. Regulation of court work.- (1) When the Appellate Tribunal is holding a sitting, the Deputy Registrar shall ensure that -( a) no inconvenience or wastage of time is caused to the Bench in making available the(cid:9) I services of Court Master or Stenographer or peon or attendant;
+(b) the Court Master ensures that perfect silence is maintained in and around the court hall and no disturbance whatsoever is caused to the functioning of the Bench and that proper care is taken to maintain dignity and decorum of the court.(cid:9) I i
+(2) When the Bench passes order or issues directions, the Court Master shall ensure that the records of (cid:9) 1 the case along with proceedings or orders of the Bench are transmitted.immediately to the Registry and the Registry shall verify the case records received from the Court Master with reference to the i cause list and take immediate steps to communicate the directions or orders of the Bench to all(cid:9) i I concerned.
+CHAPTER V i
+MAINTENANCE OF REGISTERS
+
+## Provision 40
+
+40. Registers to be maintained.- The following Registers shall be maintained and posted on a day to day basis by the Registry of the Appellate Tribunal by such officer or officers as the Registrar may, subject to any order of the Chairperson of the Appellate Tribunal, direct:-
+(a) Register of appeals;
+(b) Register of petitions;
+(c) Register of original petitions;
+(d) Register of original special petitions;
+(e) Register of unnumbered petitions or appeals;
+(f) Register of caveats lodged; and
+(g) Register of interlocutory applications;
 
 ## Provision 41
 
@@ -236,6 +225,9 @@ PRELIMINARY
 (b) miscellaneous application file;
 (c) process file; and
 (d) execution file. PVT I1—(..q,s 3(i) 1-1R-diii tiv144: art-iKRut (cid:9)
+
+## Provision 42
+
 42. Contents of main file.- The main file shall be kept in fir following order and it shall be maintained as permanent record till ordered to be destroyed under these rules:-
 (a) index;
 (b) order sheet;
@@ -246,6 +238,9 @@ PRELIMINARY
 (ii) evidence taken on commission; and
 (iii) documentary evidence;
 (g) Written arguments.
+
+## Provision 43
+
 43. Contents of process file.- The process file shall contain the following items, namely:-
 (a) index;
 (b) powers of attorney or vakalatnama;
@@ -253,6 +248,9 @@ PRELIMINARY
 (d). applications for summoning witness;
 (e) letters calling records; and
 (f) all other miscellaneous papers such as postal acknowledgements.
+
+## Provision 44
+
 44. Execution file.- The execution file shall contain the following items, namely,-
 (a) index;
 (b) the order sheet;
@@ -260,123 +258,255 @@ PRELIMINARY
 (d). all processes and other papers connected with such execution proceedings;
 (e) transmission of order to civil court, if ordered; and
 (f). result of execution.
+
+## Provision 45
+
 45. File for miscellaneous applications.- For all miscellaneous applications there may be only one file with a title page prefixed to it and immediately after the title page, the diary, the miscellaneous applications, supporting affidavit, the order sheet and all other documents shall be filed.
+
+## Provision 46
+
 46. Destruction of record.- Record of the Appellate Tribunal, except permanent record, shall be ordered to be destroyed by the Registrar or Deputy Registrar after six years from the final conclusion of the proceedings and if any appeal is filed under section 45, the same shall be destroyed after obtaining prior order of the Chairperson of the Appellate Tribunal.
 Explanation.-For purpose of Rule 46 permanent record shall include order, appeal register. petition register and such other record as may he ordered to he included by the chairperson of the Appellate Tribunal.
 CHAPTER VII
 SERVICE OF PROCESS, APPEARANCE OF RESPONDENTS AND OBJECTIONS
+
+## Provision 47
+
 47. Issue of notice.- (1) Where notice of an appeal or petition for caveat or interlocutory application is issued by the Appellate Tribunal, copies of the same, the affidavit in support thereof and if so ordered by the Appellate Tribunal the copy of other documents filed therewith, if any, shall be served along with the notice on the other side.
 (2) The aforesaid copies shall show the date of presentation of the appeal or petition for caveat or interlocutory application and the name of the advocate. if any, of such party with his full address for service and the interim order, if any. made thereon. 52(cid:9) The Appellate 'Tribunal may order for issuing notice in appropriate cases and also permit the party
 (3) concerned for service of said notice on the other side by dasti and in such case, deliver the notice to such party and it is for such party to file affidavit of service with proof. Acknowledgement before the date fixed for return of notice
 (4)
-48. Summons.- Whenever summons or notice is ordered by private service, the appellant or applicant or petitioner, as the case may be, unless already served on the other side in advance, shall arrange to serve the copy of all appeals or petitions or applications by registered post or courier service and file affidavit of service with its proof of acknowledgement before the date fixed for hearing. 0 Steps for issue of fresh notice.- If any notice is returned un-served in the circumstances not specified in rule 47, that fact and the reason thereof shall be notified immediately on the notice board of the Registry and the applicant or petitioner or his advocate shall within seven days from the date of such notification take steps to serve the notice afresh. Consequence of failure to take steps for issue of fresh notice.- Where, after a summon has been 50. issued to the other side and returned un- served and the applicant or petitioner or appellant, as the case may be, fails to take necessary steps within a period as ordered by the Appellate Tribunal from the date of return of the notice on the respondent(s), the Registrar shall post the case before the Bench for further directions or for dismissal for non prosecution. Entries regarding service of notice or process.- The judicial branch of the Registry shall record in 51. the column in the order sheet "Notes of the Registry-, the details regarding completion of service of notice on the respondents, such as date of issue of notice, date of service, date of return of notice, if un served, steps taken for issuing fresh notice and date of completion of services. Default of appearance of respondent and consequences.- Where the respondent, despite effective 52. service of summons or notice on him does not appear before the Appellate Tribunal on the date fixed for hearing, the Appellate Tribunal may proceed to hear the appeal or application or petition ex parte and pass final order on merits:
-Provided that the Appellate Tribunal may seek the assistance of any counsel as it deems fit in case the matter involves intricate and substantial question of law having wide ramifications. Filing of objections by respondent, form and consequences.- (l)The respondent, if so directed, 53. shall file objections or counter within the time allowed by the Appellate Tribunal and the objections or counter shall be verified as an appeal or petition and wherever new facts are sought to be introduced with the leave of the Appellate Tribunal for the first time, the same shall be affirmed by a supporting affidavit.
-(2) The respondent. if permitted to file objections or counter in any proceeding shall also file three copies thereof after serving copies of the same on the appellant or petitioner or their advocate on record or authorised representative, as the case may be. Sitting of vacation Bench and posting of cases.- (I) When the Appellate Tribunal is closed for 54. vacation, the vacation Bench shall sit on such days as may he specified by Chairperson of the Appellate Tribunal or in his absence, the senior most Member available. During the vacation, only the matters which are required to be immediately or promptly dealt with,
-(2) shall he received in the Registry and the Registrar on being satisfied about the urgency, shall order registration and posting of such cases. Inspection of records may be permitted during the vacation according to rules 57 to 62
-(3)
-(4) Certified copies may also be supplied during the vacation, under these rules. ( 5) Nothing in this rule shall disable the vacation Bench from taking the appeal or petition for final hearing, if so directed by the Bench.
-CHAPTER VIII
-FEE ON PETITION, APPEAL, PROCESS FEE AND AWARD OF COSTS
+
+## Provision 55
+
 55. Fee payable on appeal or petition, etc.- (1) Fee for filing appeal or petition under sub-section(2) of section 31 or interlocutory application, application, enclosures or annexures, lodging caveat and process fee shall be. as specified in the Schedule of fee annexed to these rules.
 (2) The fee and process fee shall be deposited by way of demand draft to be drawn in favour of the Pay and Accounts Officer, Ministry of Power, payable at New Delhi. (3 ) The Appellate Tribunal may, to advance the cause of justice and in suitable cases, waive payment of such fee or portion thereof, taking into consideration the economic condition or indigent circumstances of the appellant or petitioner or applicant or such other reason, as the case may be.
 (4) The Central Government shall review the fee specified for various purposes after every two years and the Schedule of fee may be amended by a notification.
+
+## Provision 56
+
 56. Award of costs in proceedings.- (1) Whenever the Appellate Tribunal deems fit, it may award costs for meeting the legal expenses of the respondent on defaulting party.
 (2) The Appellate Tribunal may in suitable cases direct appellant or respondent to hear the cost of litigation of the other side, and in case of abuse of process of court, impose exemplary costs on defaulting party.
 CHAPTER IX
 INSPECTION OF RECORDS
+
+## Provision 57
+
 57. Inspection of the records.- (I) The parties to any case or their counsel may be allowed to inspect the record of the case by making an application in writing to the Registrar accompanied by inspection fee specified in the schedule.
 (2) Subject to such terms and conditions as may be specified by the Chairperson by a general or special order, a person who is not a party to the proceeding, may also be allowed to inspect the proceedings after obtaining the permission of the Registrar in writing.
+
+## Provision 58
+
 58. Grant of inspection.- Inspection of records of a pending or decided case before the Appellate Tribunal shall be allowed only on the order of the Registrar.
+
+## Provision 59
+
 59. Application for grant of inspection.- (I) Application for inspection of record under sub- rule (I) and sub-rule (2) of rule 57, shall he in the Form V annexed to these rules and presented at the filing counter of the Registry between 10.30 AM and 3.00 PM on any working day and two days before the date on which inspection is sought, unless otherwise permitted by the Registrar.
 (2) The Registry shall submit the application with its remarks before the Registrar, who shall on consideration of the same, pass appropriate orders.
 (3) Inspection of records of a pending case shall not ordinarily be permitted on the date fixed for hearing of the case or on the preceding day.
-60. Fee payable for inspection.- Fee for inspection of records as specified in the Schedule shall be payable by way of demand draft to be drawn in favour of the Pay and Accounts Officer, Ministry of Power, New Delhi on any application for inspection of records of a pending or decided case.
+
+## Provision 61
+
 61. Mode of inspection.- (1) On grant of permission for inspection of the records, the Deputy Registrar shall arrange to procure the records of the case and allow inspection of such records on the date and time fixed by the Registrar between 10.30 AM and 12.30 PM and between 2.30 PM and 4.30 PM in the immediate presence of an officer authorized in that behalf. The person inspecting the records shall not in any manner cause dislocation, mutilation,
 (2) tampering or damage to the records in the course of inspection. The person inspecting the records shall not make any marking on any record or paper so inspected
 (3) and taking notes, if any, of the documents or records inspected may be done only in pencil. The person supervising the inspection, may at any time prohibit further inspection, if in his
 (4) opinion, any of the records are likely to be damaged in the process of inspection or the person inspecting the records has violated or attempted to violate the provisions of these rules and shall immediately make a report about the matter to the Registrar and seek further orders from the Registrar and such notes shall be made in column (8) of the Inspection Register.
+
+## Provision 62
+
 62. Maintenance of register of inspection.- The Deputy Registrar shall cause to maintain a Register for the purpose of inspection of documents or records and shall obtain therein the signature of the person making such inspection on the Register as well as on the application on the conclusion of inspection.
 CHAPTER X
 APPEARANCE OF LEGAL PRACTITIONERS
+
+## Provision 63
+
 63. Appearance of legal practitioners.- Subject to as hereinafter provided, no legal practitioner shall be entitled to appear and act, in any proceeding before the Appellate Tribunal unless he files into Appellate Tribunal a vakalatnama in Form VI annexed to these rules, duly executed by or on behalf of the party for whom he appears.
+
+## Provision 64
+
 64. Nomination or engagement of another legal practitioner or accredited energy auditor.- Where a legal practitioner who has filed the Vakalatnama engages or nominates accredited energy auditor or another legal practitioner to appear and argue his client's case but not to act for the client, the Appellate Tribunal may permit such other legal practitioner or accredited energy auditor to appear and argue on an oral request being made before commencement of the proceedings.
+
+## Provision 65
+
 65. Consent for engaging another legal practitioner.-: A legal practitioner proposing to file a Vakalatnama in any pending case or proceeding before the Appellate Tribunal in which there is already a legal practitioner on record, shall do so only with the written consent of the legal practitioner on record or when such consent is refused, with the permission of the Appellate Tribunal after revocation of Vakalatnama on an application filed in this behalf, which shall receive consideration only after service of such application on the advocate already on record. legal practitioner who has tendered advice in connection with the
-66. Restrictions on appearance.- A' institution of any case or other proceeding before the Appellate Tribunal or has drawn pleadings in connection with any such matter or has during the progress of any such matter acted for a party, shall not, appear in such case or proceeding or other matter arising there from or in any matter connected therewith for any person whose interest is opposed to that of his former client, except with the prior permission of the Appellate Tribunal.
+
+## Provision 67
+
 67. Form and execution of Vakalatnama.- (1) Every Vakalatnama authorising a legal practitioner to plead and act shall be as in Form VI annexed to these rules and the name of the legal practitioner so appointed shall be inserted in the Vakalatnama before it is executed and it shall be dated at the time of its execution and acceptance and its execution shall be attested by an advocate or notary or a gazetted officer serving in connection with the affairs of the Union or of any State in India or a legal practitioner other than the legal practitioner accepting the Vakalatnama.
 (2) The authority attesting the Vakalatnama under sub rule (1) shall certify that it has been duly executed in his presence and subscribe his signature giving his name and designation and attestation shall be made only after the name of the legal practitioner is inserted in the Vakalatnama before its execution and when a Vakalatnama is executed by a party who appears to be illiterate, blind or not acquainted with the language of the Vakalatnama, the attester shall certify that the Vakalatnama was read, translated and explained in his presence to the executant, in the language known to such executant, that he seemed to understand it and that he signed or affixed his thumb mark in his presence with full knowledge and understanding.
 (3) Every Vakalatnama shall contain an endorsement of acceptance by the legal practitioner in whose favour it is executed and shall also bear his address for service and if the Vakalatnama is in favour of more than one legal practitioner, it shall be signed and accepted by all of them, giving the address for service of any one of them.
+
+## Provision 68
+
 68. Restriction on party's right to be heard.- The party who has engaged a lep; practitioner to appear for him before the Appellate Tribunal shall not be entitled to be heard in person unless permitted by the Appellate Tribunal.
+
+## Provision 69
+
 69. Professional dress for the advocate.- While appearing before the Appellate Tribunal, the advocate shall wear the same professional dress as prescribed for appearance before the court 3r wear a coat with a tie or a close coat.
 CHAPTER XI
 AFFIDAVITS
+
+## Provision 70
+
 70. Title of affidavits.- Every affidavit shall be in Form VII and shall be titled as "In the Appellate Tribunal for Energy Conservation" followed by the cause title of the application or other proceeding in which the affidavit is sought to be used.
+
+## Provision 71
+
 71. Form and contents of affidavit.- The affidavit shall conform to the requirements of order XIX, rule 3 of Civil Procedure Code, 1908 (5 of 1908).
+
+## Provision 72
+
 72. Persons authorised to attest.- Affidavits shall be sworn or affirmed before any Judicial Magistrate or Civil Judge or Registrar and Deputy Registrar of the Appellate Tribunal or Notary or District Registrar or Sub-Registrar, who shall affix his official seal or the Chief Ministerial Officer of any civil or criminal court in the State or any advocate.
+
+## Provision 73
+
 73. Affidavits of illiterate, blind persons.- Where an affidavit is sworn or affirmed by any person who appears to be illiterate, blind or unacquainted with the language in which the affidavit is written, the attestor shall certify that the affidavit was read, explained or translated by him or in his presence to the deponent and that he seemed to understand it, and made his signature or mark in the presence of the attester in Form No. VIII annexed to these rules
+
+## Provision 74
+
 74. Identification of deponent.- If the deponent is not known to the attester, his identity shall be testified by a person known to him and the person identifying shall affix hjs signature in token thereof'.
+
+## Provision 75
+
 75. Annexure to the affidavit.- Document accompanying an affidavit shall be referred to therein as Annexure number and the attester shall make the endorsement thereon that this is the document marked putting the Annexure number in the affidavit and the attester shall sign therein and shall mention his name and designation.
 CHAPTER XII
 DISCOVERY, PRODUCTION AND RETURN OF DOCUMENTS
+
+## Provision 76
+
 76. Application for production of documents, form of summons.-(l) Except otherwise provided hereunder, the discovery or production and return of documents shall be regulated by the provisions of the Code of Civil Procedure, 1908 (5 of 1908). An application for summons to produce documents shall be on plain paper setting out the
 (2) document(s) the production of which is sought, the relevancy of the document(s) and in case where the production of a certified copy would serve the purpose, whether application was made to the proper officer and the result thereof. A summons for production of documents in the custody of a public officer other than a court shall
 (3) be in Form IX annexed to these rules and shall be addressed to the concerned. Head of the Department or such other authority as may be specified by the Appellate Tribunal. summoning of documents.- Notwithstanding anything contained in these rules, the issue summons for production of public documents or other Appellate Tribunal may, suo motu, documents in the custody of a public officer.
+
+## Provision 78
+
 78. Marking of documents.- (l )The documents when produced shall be marked as follows:-
 (a) if relied upon by the appellant's or petitioner's side, they shall be numbered as 'A' series;
 (b) if relied upon by the respondent's side, they shall be marked as 'B' series;
 (c) the Appellate Tribunal exhibits shall be marked as 'C' series;
 (2) The Appellate Tribunal may direct the applicant to deposit in Appellate Tribunal by way of demand draft or Indian Postal Order drawn in favour of the Pay and Accounts Officer, Ministry of Power, New Delhi, a sum sufficient to defray the expenses for transmission of the records before the summons is issued.
+
+## Provision 79
+
 79. Return and transmission of documents.- (1) An application for return of the documents produced shall be numbered and such application shall not be entertained after the destruction of the records.
 (2) The Appellate Tribunal may, at any time, direct the return of documents produced subject to such conditions as it deems fit.
 CHAPTER XIII
 EXAMINATION OF WITNESSES AND ISSUE OF COMMISSIONS
+
+## Provision 80
+
 80. Procedure for examination of witnesses, issue of Commissions.- The provisions of the Orders XVI and XXVI of the Code of Civil Procedure, 1908 (5 of 1908). shall mutatis mutandis apply in the (cid:9) ( (cid:9) 3(i)(cid:9) 3- (cid:9) t, -14: 3. 1ItTgur (cid:9) matter of summoning and enforcing the attendance of any person and examining him on oath and issuing commission for the examination of witnesses or for production of documents.
+
+## Provision 81
+
 81. Examination in camera.- The Appellate Tribunal may in its discretion examine any witness in camera. 82 Form of oath or affirmation to witness.- Oath shall be administered to a witness in the following form: "I do swear in the name of God/solemnly affirm that what I shall state shall be truth, the whole truth and nothing but the truth".
+
+## Provision 83
+
 83. Form of oath or affirmation to interpreter.- Oath or solemn affirmation shall be administered to the Interpreter in the following form before his assistance is taken for examining a witness: "I do swear in the name of God/ solemnly affirm that i will faithfully and truly interpret and explain all questions put to and evidence given by witness and translate correctly and accurately all documents given to me for translation."
+
+## Provision 84
+
 84. Officer to administer oath.- The oath or affirmation shall be administered by the Court Officer or the Commissioner of Oaths.
+
+## Provision 85
+
 85. Form for recording of deposition.- (I) The Deposition of a witness shall be recorded as in Form X annexed to these rules.
 (2) Each page of the deposition shall be initialed by the Members constituting the Bench.
 (3) Corrections, if any. pointed out by the witness may, if the Bench or Commissioner is satisfied, he carried out and duly initialed and if not satisfied, a note to that effect be appended at the bottom of the deposition.
+
+## Provision 86
+
 86. Numbering of witnesses.- The witnesses called by the applicant or petitioner shall be numbered consecutively as PWs and those by the respondents as RWs.
+
+## Provision 87
+
 87. Grant of discharge certificate.- Witness discharged by the Appellate Tribunal may be granted a certificate in Form XI annexed to these rules, by the Registrar.
+
+## Provision 88
+
 88. Witness batta payable.- (1) Where the Appellate Tribunal issues summons to a Government servant to give evidence or to produce documents, the person so Summoned may draw from the Government, traveling and daily allowances admissible to him as per rules.
 (2) Where there is no provision for payment of traveling Allowances and daily Allowance by thn-• employer to the person summoned to give evidence or to produce documents, he shall be entitled to be paid as batta. (a sum found by the Registrar sufficient to defray the traveling and other expenses) having regard to the status and position of the witness and the party applying for the summons shall deposit with the Registrar the amount of batta as estimated by the Registrar well before the summons is issued and if the witness is summoned as a court witness, the amount estimated by the Registrar shall be paid as per the directions of the Appellate Tribunal.
 (3) The aforesaid provisions would govern the payment of batta to the interpreter as well.
+
+## Provision 89
+
 89. Records to be furnished to commissioner.- The Commissioner shall be furnished by the Appellate Tribunal with such of the records of the case as the Appellate Tribunal considers necessary for executing the Commission and original documents shall be furnished only if a copy does not serve the purpose or cannot be obtained without unreasonable expense or delay and delivery and return of records shall be made under proper acknowledgement. GI/
+
+## Provision 90
+
 90. Taking of specimen handwriting, signature, etc.-The Commissioner may, if necessary, take specimen of the handwriting, signature or fingerprint of any witness examined before him.
 CHAPTER XIV
 PRONOUNCEMENT OF ORDERS
+
+## Provision 91
+
 91. Order.- The final decision of the Appellate Tribunal on an application or petition before it shall be described as Judgement.
+
+## Provision 92
+
 92. Operative portion of order.- All orders or directions of the Bench shall be stated in clear and precise terms in the last paragraph of the order.
+
+## Provision 93
+
 93. Corrections.- The Member of the Bench who has prepared the order shall initial all corrections and affix his initials at the bottom of each page.
+
+## Provision 94
+
 94. Pronouncement of order.- (1) The Bench shall, as far as possible, pronounce the order immediately after the hearing is concluded. When the orders are reserved, the date for pronouncement of order shall be notified in the cause
 (2) list, which shall he a valid notice of intimation of pronouncement. Reading of the operative portion of the order in the open court shall be deemed to be
 (3) pronouncement of the order. Any order reserved by a Circuit Bench of the Appellate Tribunal may also be pronounced at the
 (4) principal place of sitting of the Bench in one of the aforesaid modes as exigencies of the situation require
-95. Pronouncement of order by any one Member of the Bench.- (1) Any Member of the Bench may pronounce the order for and on behalf of the Bench.
-(2) When an order is pronounced under this rule, the Court Master shall make a note in the order sheet, that the order of the Bench consisting of Chairperson and Members of the Appellate Tribunal was pronounced in open court on behalf of the Bench consisting of two or three Members.
+
+## Provision 96
+
 96. Authorising any member to pronounce order.- (1) If the Members of the Bench who heard the case are not readily available or have ceased to be Members of the Appellate Tribunal, the Chairperson of the Appellate Tribunal may authorise any other Member to pronounce the order on his behalf after being satisfied that the order has been duly prepared and. signed by all the Members who heard the case and the order pronounced by the Member so authorised shall be deemed to be duly pronounced. The Member so authorised for pronouncement of the order shall affix his signature in the order
 (2) sheet of the case stating that he has pronounced the order as provided in this rule. If the order cannot be signed by reason of death, retirement or resignation or for any other reason
 (3) by any one of the Members of the Bench who heard the case, it shall be deemed to have been released from part-heard and listed afresh for hearing.
+
+## Provision 97
+
 97. Making of entries by Court Master.- Immediately on pronouncement of an order by the Bench, the Court Master shall make necessary endorsement on the case file regarding the date of such pronouncement, the nature of disposal and the constitution of the Bench pronouncing the order and he shall also make necessary entries in the court diary maintained by him.
+
+## Provision 98
+
 98. Transmission of order by Court Master.- (1) The Court Master shall immediately on pronouncement of order, transmit the order with the case file to the Deputy Registrar.
 (2) On receipt of the order from the Court Master, the Deputy Registrar shall after due scrutiny, satisfy himself that the provisions of these rules have been duly compiled with and in token thereof affix his initials with date on the outer cover of the order and the Deputy Registrar shall thereafter cause to transmit the case file and the order to the Registry for taking steps to prepare copies and their communication to the parties.
-99. Format of order.- (I) All orders shall be neatly and fairly typewritten in double space on one side only on durable foolscap folio paper of metric A-4 size (30.5. cm long and 21.5 cm wide) with left side margin of five centimetres (5 cm) and right side margin of two and a half centimetres (2.5cm) and corrections, if any, in the order shall he carried out neatly and sufficient space may be left both at the bottom and at the top of each page of the order to make its appearance elegant.
-(2) Members constituting the Bench shall affix their signatures in the order of their seniority from right to left.
+
+## Provision 100
+
 100. Indexing of case files after disposal.- After communication of the order to the parties or legal practitioners, the official concerned shall arrange the records with pagination and prepare in the index sheet in the form which shall be specified by the Appellate Tribunal and he shall affix initials and then transmit the records with the index initials to the records room.
+
+## Provision 101
+
 101. Transmission of files or records or orders.- Transmission of files of records of the cases or orders shall be made only after obtaining acknowledgement in the movement register maintained at different sections or levels as per the directions of the Registrar
+
+## Provision 102
+
 102. Copies of orders in library.- (1) The officer in charge of the Registry shall send copies of every final order to the library.
 (2) Copies of all orders received in each month shall be kept at the library in a separate folder, arranged in the order of date of pronouncement, duly indexed and stitched.
 (3) At the end of every year, a consolidated index shall also be prepared and kept in a separate file in the library.
 (4) The order folders and the indices may be made available for reference in the library to the legal practitioners.
 CHAPTER XV
 SUPREME COURT ORDERS
+
+## Provision 103
+
 103. Register of Special Leave Petitions or Appeal.- (1) A register in Form XII shall be maintained in regard to Special Leave Petitions or appeals against the orders of the Appellate Tribunal to the Supreme Court and necessary entries therein he promptly made by the judicial branch.
 (2) The register shall be placed for scrutiny by the Chairperson of the Appellate Tribunal in the first week of every month.
+
+## Provision 104
+
 104. Placing of Supreme Court orders before Appellate Tribunal.- Whenever an interim or final order passed by the Supreme Court of India in an appeal or other proceeding preferred against a decision of the Appellate Tribunal is received, the same shall forthwith be placed before the Chairperson and Members for information and kept in the relevant case file and immediate attention of the Registrar shall be drawn to the directions requiring compliance. 60(cid:9)
+
+## Provision 105
+
 105. Registrar to ensure compliance of Supreme Court orders.- It shall be the duty of the Registrar to take expeditious steps to comply with the directions of the Supreme Court.
 CHAPTER XVI
 MISCELLANEOUS
-106. Filing through electronic media.- The Appellate Tribunal may allow filing of appeal, petition or application through electronic media such as online filing and provide for rectification of defects by e-mail or net and in such filing, these rules shall be adopted as nearly as possible on and from a date to be notified separately and the Chairperson of the Appellate Tribunal may issue instructions in this behalf from time to time.
+
+## Provision 107
+
 107. Removal of difficulties and issue of directions.- Notwithstanding anything contained in the rules, wherever the rules are silent or no provision is made, or in case of any consistency in the provision, the Chairperson may issue appropriate directions to remove difficulties and issue such orders or circulars to govern the situation or contingency that may arise in the working of the Appellate Tribunal.
 SCHEDULE , fee Amount of fee
 (i)(cid:9) in respect of appeal under sub-section (2) of Rupees fifty thousand; section 31 where the respondents are four or less; and where respondents exceed four. an(cid:9) additional -fee(cid:9) of (cid:9) rupees(cid:9) five thousand(cid:9) shall(cid:9) be(cid:9) paid(cid:9) for (cid:9) each respondent,
@@ -440,11 +570,6 @@ AT NEW DELHI (Original Jurisdiction ) Original/Original Special Petition No (cid
 7. Set out the basis of claims, legal contentions/grounds based on which reliefs are sought for.
 8. Whether proceedings, if any already instituted before other forums and the result of the proceedings. 9 Whether any other remedy is available under the Energy Conservation Act, 2001 or any other statutory provision of law or rule, if so, why not invoked. (set out in detail )
 
-**Citation candidates**
-
-- [[Provisions/central/2001-the-energy-conservation-act-3bba3d9836-3223f127c184#Provision 31]]
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 121]]
-
 ## Provision 10
 
 10. Whether petition in respect of reliefs prayed for any proceeding is pending before the II—taus 3(i) Appellate Tribunal at the instance of respondents / or any other third party.
@@ -507,8 +632,4 @@ APPELLATE TRIBUNAL FOR ENERGY CONSERVATION (cid:9) BENCH Appeal/Petition No (cid
 6. Name of the officer administering the Oath / affirmation:
 7. Name of the interpreter if any, duly sworn/ solemnly affirmed: Duly swom/ solemnly/ affirmed Examination-in-chief: By Date: Cross examination: By Re-examination, if any: (Signature of the witness on each page) Statement of witness as recorded was read over/translated to the witness, who admitted it to be correct. Signature of the Member of the Appellate Tribunal with date FORM NO. XI See Rule 87
 CERTIFICATE OF DISCHARGE Certified that (cid:9) appeared before this Appellate Tribunal as a witness/in/ No. (cid:9) of 20......, on behalf of the appellant/petitioner/respondent/as court witness on this (cid:9) day of....200...... and that he was relieved at (cid:9) on (cid:9) He was paid/not paid any travelling allowance. and daily allowance/Batta of Rs (cid:9) Date: Signature of the Registrar (Seal of the Appellate Tribunal) FORM NO.XII ISee rule 1031 Appellate Tribunal for Energy Conservation Register of Special Leave Petition(SLPs)/Appeals to Supreme Court (SC) e Tribuna I
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 120]]
 

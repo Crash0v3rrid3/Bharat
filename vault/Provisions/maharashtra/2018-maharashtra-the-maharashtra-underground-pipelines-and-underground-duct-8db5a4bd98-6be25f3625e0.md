@@ -29,11 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) “underground pipeline” means an underground pipeline laid for carrying utilities and services from one place to another at a depth of not less than one and a half meter of the land surface;
 (h) “underground duct” means a duct created not less than one and a half meter below the surrounding ground level for carrying utilities and services from one place to another.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 51]]
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d#Provision 2]]
-
 ## Provision 3
 
 3. Publication of notification regarding intention to acquire right of user in land.— (1) Whenever it appears to the State Government that it is necessary in the public interest for carrying utilities and services from one locality to another locality, an underground pipeline may be laid or underground duct may be created by the Government, Corporation or Urban Local Body and that for the purpose of laying such underground pipeline or creating such underground duct, it is necessary to acquire the right of user in any land under which underground pipelines may be laid or underground ducts may be created, it may, by notification in the Official Gazette, declare its intention to acquire the right of user in such land.

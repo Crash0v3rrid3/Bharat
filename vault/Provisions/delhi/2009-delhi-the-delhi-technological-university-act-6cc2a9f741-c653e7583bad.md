@@ -11,10 +11,6 @@ Original: [[Statutes/delhi/2009-delhi-the-delhi-technological-university-act-6cc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
-
-3. Incorporation of the University.—(1) With effect and award degrees to them upon successful from such date as the Government may, by notification in completion of the courses and programmes of the official Gazette, appoint, there shall be established a • study they are pursuing thereat presently. University by the name of "Delhi Technological University",
-
 ## Provision 5
 
 5. Jurisdiction.— Save as otherwise provided by or comprising the Chancellor, the Vice-Chancellor, the first under this Act, the limits of the area within which the members of the Court, the Board of Management, the University shall exercise Its powers, shalt be those of the Academic Council and Finance Committee o f the University National Capital Territory of Delhi. and all such persons as may hereafter be appointed to such office or as members so long as they continue to hold such 6, Objects of the University.—The objects of the office or membership. University shall be,
@@ -38,10 +34,6 @@ PART IV ELM GAZETTE: EXTRAORDINARY 17
 (m) to hold examinations and confits degrees and other (12) to build up a body of academia to perform academic academic distinctions; functions, and to pay them remuneration in the manner prescribed; '
 (n) to undertake, study and training projects relating to science, engineering, technology and (13) to establish, maintain colleges, campuses-and such management; other centers of education, research, training and extension as deemed appropriate by the University;
 (o) to do all such things as are incidental, necessary of conducive to the attainment of all or any of the (14) to set up central facilities like computer centre, objectives of the University. instrumentation centre, central workshop, central library, auditorium etc.;
-
-**Citation candidates**
-
-- [[Provisions/delhi/2009-delhi-the-delhi-technological-university-act-6cc2a9f741-c653e7583bad#Provision 3]]
 
 ## Provision 7
 
@@ -212,6 +204,9 @@ PART IV(cid:9) DELHI GAZETTE: TRAORDINARY(cid:9) 23
 (e) the manner of appointment of the teachers of the, change and any opinion so expressed within the time speci-University, ol(cid:9) emic staff and other fied by the Board of Management has been considered by einp oyees an air emolument; the Board of Management.
 (t) the manner of appointment of teachers and other (3) Every new Statute or addition to the Statutes or academic staff working in any other University any amendment or repeal thereof shall require the approval for a specified period for undertaking a joint of the Chancellor, who may assent thereto or withhold his project, their terms and conditions of service and assent or remit it to the Board of Management for reconsid-emoluments; eration in the light of the observations, if any, made by him. (cid:9) Peter IY(cid:9) DELHI GAZETTE: EXTRAORDINARY 25
 (4) A new Statute or a Statute amending or repealing by the Statutes far the conduct of their own business and an existing Statute shall not be valid unless it has received that of the committees, if any, appointed by them and not the assent of the Chancellor, who will take into consideration provided for by this Act, the Statutes or the the views of the concerned department while deciding the Ordinances. matter
+
+## Provision 34
+
 34. Annual Report.-- (1) The annual rettort of the
 Provided that if the Chancellor does not convey his University shall be prepared under the directions of the decision within ninety days of the reference received by Board of Management which shall include, among other him, it shall be deemed that the Chancellor has given his matters, the steps taken by the University towards the ful-assent to the prOposal. fillment of its objects. 32, Ordinances.—.(1) Subject to the provisions of (2) The annual report so prepared Ain be submit-this Act and the Statutes, the Ordinances may provide for ted to the Chancellor within six months from the date of all or any of the following matters, namely:— completion of the academic year.
 (a) the admission of students, the courses of study (3) A copy of the annual report, as prepared under and the fees therefor, the qualifications sub-section (I), shall also be submitted to the Government' pertaining to the award of degrees, diplomas, which shall, as soon as may be, cause the same to be laid certificates arid other academic distinctions, the before the Legislative Assembly of Delhi. conditions for the grantof fellowships and awards 35, Annual Accounts.—(l) The annual accounts and the like; and the balance sheet of the University shall be prepared
@@ -243,6 +238,9 @@ Provided that if the Chancellor does not convey his University shall be prepared
 
 40. Filling of casual vacancies,—All the casual shall hold office for a term of three years. vacancies among the members (other than ex-officio 46, Statutes and Ordinances to be published in the members) of any authority or other body of the University Official Gazette and to be laid before the shall be filled, as soon as maybe convenient, by the person Legislature.—( I) Every Statute and Ordinance made under or body who appoints, elects or ca-opts the members whose this Act shall be published in the Official Gazette. place has become vacant and any person appointed, elected
 (2) Every Statute and Ordinance made under this. or co-opted to a casual vacancy shall be a member of such Act shall be laid, as soon as may be after it is made, before authority.or body borate residue of the term for which the the House of the Legislative Assembly of Delhi while it is in person whose place he fills, would have been a member. session for a total period of thirty, days which may be
+
+## Provision 41
+
 41. Proceedings of the University authorities or comprised in one session or two or more successive bodies not invalidated by vacancies.--No act or proceed- sessions, and if, before the expiry of the session immedi-ings of any authority or other body shall be invalidated ately following the session or the successive sessions afore-merely by reason of the existence of any vacancy or vacan- said, the House agrees in making any modification in the cies among its members. Statute or the Ordinance or the House agrees that the Statute or the Ordinance, as the case may be, should not be
 
 ## Provision 42
@@ -260,9 +258,15 @@ Provided that if the Chancellor does not convey his University shall be prepared
 (3) A copy of the resolution passed by the Board of at m'. raurAtdat.ftrAivravitgar ditkilo *Inn Management shall be immediately *sent to the person nr41-401 concerned. tfivii, 10 lett 2009
 (d) Any person aggrieved by the decision taken by RTF, 37( 1 )/v,/itmutitizitelyttre Imre/ the Board of Management may appeal to the Chancellor within thirty days from the date of receipt of 2009/3120- 39.-44tfronet,(cid:9) Trit‘ht 01, fktvil such resolution, 01 wit *PPM A it'. 37( I )/95-9611.1m.0.70./4300 30-7-2007.11141q isettwonet *go Niffraf Air)tri
 (5) The decision of the Chanc fibt in such appeal shall be final. /Fri)(cid:9) a44ti *WIT 7 "t t; 3110411 Vrtret (OW ig" • t-firciti (f l)(cid:9) TrAtIft eh, fkR41 +WM( **ft
+
+## Provision 49
+
 49. Disetpline.--( I) The final authority responsible for maintenance of discipline amongi students of the f*-111 amt. University shall be the Vice-Chancellor. The directions of trim VW VA 01, foci the Vice-Chancellor in that behalf shall be carried out by the aKir (cid:9) t /Fit Veit *V A Heads of Departments. hostels and institutions, far arm, 77-1-40w
 (2) Notwithstanding anything contained in sub- DEPARTMENT FOR THE WELFARE OF SC/S'T/ section (I), the punishment of debarring a student from an oBaivalloRmis examination or rustication from the University or an
 CORRIGENDUM institution shall, on the report of the Vice-Chancellor, be considered and imposed by the Board of Management: Delhi, the 10th July, 2009 No, F. 37(tyAdntn/DSCST/Pt. F./2009/3120-39.---'(cid:9) Provided that no such punishment shall be imposed In partial modification of the Notification Na. F. 37(1)/95-without giving the student concerned a reasonable oppor-96/DSCST/4300, dated 30-7-2007, the Lt. Governor of tunity to show cause against the action proposed to be National Capital Territory of Delhi is hereby pleased to taken against him.
+
+## Provision 50
+
 50. Deemed validity of appointments.-- National Capital Territory of Delhi as a Director of the Delhi Notwithstanding anything contained in any other law or Schedule Castes/Tribes/DSC/Minorities and Physical instrument having the force of law for the time being in Handicapped Finance & Development Corporation force, the appointments made to any post ifi the University Limited, Instead of Additional Secretary (Finance) in accordance with the Statutes and regulations shall be appearing at Sr. No. 7. deemed to be valid and in accordance wM taw, By Order and in the Name of the Lt. Governor of National Capital Territory of Deihl,
 
 ## Provision 31
@@ -275,5 +279,4 @@ An Act to.further amend the Delhi Technological University Act, 2009 f the Natio
 (e) Two Deans of ttie University nominated by the Government
 (f) A representwfve of ri Industry Association, nominated by the government 9) Principal Sectvtary or Secrete (Finance) to the Government ex-officio;
 (h)' Principal 'Secretary or Secretary (Higher Education) to the Government OP ex-officio; (I) Principal,Betretary or Secretary (Technical Education) to the Government pp ex-officio; (9 Such other mitmbift or members as may be prescribed by the Statutes."
-3. (cid:9) insertion of nevi section 53- In the principal Act, after the section 52, the following section shall be added, namely:-"53. Power to Issue directions.-- The Chancellor may either suo moto or on the recommendation of the Board of Management may issue such directions kt)as may be necistary or expedient in the interest of administration, financial or academic funOioning of the University and in particular to ensure peace and tranquility in the Utiversity and to protect the property of the University? 3
 

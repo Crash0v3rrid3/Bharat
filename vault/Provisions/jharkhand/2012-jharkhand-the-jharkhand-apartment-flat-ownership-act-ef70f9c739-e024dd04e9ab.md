@@ -93,9 +93,15 @@ APARTMENT(FLAT)
 (iii) the nature, extent and description of the Common areas and facilities;
 (iv) the nature, extent and description of limited Common areas and facilities, and;
 (v) the Fire Safety & Earthquake resistant, water harvesting and preservation and lighting conductor provisions as per the norms laid down in law;
+
+## Provision 8
+
 8. General liabilities of Allottee.-
 (1) The Promoter would execute an agreement with an Allottee setting out the terms and conditions of construction, payment schedules and other requirements under Section 7 of the Act and every Allottee who has executed an agreement to take an Apartment(Flat) shall pay at the proper time and place the price, his proportionate share as amended time to time of the Municipal taxes, water and electricity charges, ground rent (if any) and other public charges in accordance with his agreement with the promoter; and where a co-operative society or a company of persons taking the Apartment(Flat) is to be constituted, co-operate in the formation of such society or company, as the case may be.
 (2) Any person who has executed an agreement to take an Apartment(Flat) and who, without reasonable excuse, fails to comply with or contravenes sub-section 8.1 shall, on conviction, be punished with fine which may extend to two thousand rupees.
+
+## Provision 9
+
 9. Common profit and expenses.-
 (1) The Common profits of the property shall be distributed among, and the Common expenses shall be charged to, the Apartment(Flat) owners according to the percentage of the undivided interest of the Apartment(Flat) owners in the Common areas and facilities.
 (2) Where the Apartment(Flat) owner is not in the occupation of the Apartment(Flat) owned by him, the Common expenses payable by such Apartment(Flat) owner may be recovered from the person in the occupation of the Apartment(Flat).
@@ -110,12 +116,21 @@ APARTMENT(FLAT)
 (6) Each Apartment(Flat) owner may use the Common areas and facilities in accordance with the purposes for which they are intended without hindering or encroaching upon the lawful rights of the other Apartment(Flat) owners.
 (7) The necessary work relating to maintenance repair and replacement of the Common areas and facilities and the making of any additions or improvements thereto shall be carried out only in accordance with the provisions of this Act and the byelaws.
 (8) The Association of Apartment(Flat) Owners shall have the irrevocable right, to be exercised by the Board of Manager, to have access to each Apartment(Flat) from time to time during reasonable hours for the maintenance, repairs or replacement of any of the Common areas or facilities therein, or accessible there from, or for making emergency repairs therein necessary to prevent damage to the Common areas and facilities or to any other Apartment(Flat) or Apartment(Flat).
+
+## Provision 11
+
 11. Ownership of Apartment(Flat) subject to conditions.- Where any allotment, sale or other transfer of any Apartment(Flat) has been made, whether before or after the commencement of this Act, in pursuance of any promise of payment, or part payment, of the consideration thereof, the allottee or transferee, as the case may be, shall not become entitled to the ownership and possession of that Apartment(Flat) or to a percentage of undivided interests in the Common areas and facilities appurtenant to such Apartment(Flat), until full payment has been made of the consideration thereof together with interest, if any due thereon, and where any such allottee or transferee has been inducted into the possession of such Apartment(Flat) or any part thereof in pursuance of such allotment or transfer, he shall, until the full payment of the consideration has been made, continue to remain in possession thereof on the same terms and conditions on which he was so inducted into possession of such Apartment(Flat) or part thereof.
+
+## Provision 12
+
 12. Apartment(Flat) to be heritable and transferable.- Subject to the provisions of Section 11, each Apartment(Flat), together with the undivided interest in the Common areas and facilities appurtenant to such Apartment(Flat), shall, for all purposes constitute as a heritable and transferable immovable property within the meaning of any law for the time being in force, and accordingly, an Apartment(Flat) owner may transfer his Apartment(Flat) and percentage of undivided interest in the Common areas and facilities appurtenant to such Apartment(Flat) by way of sale, mortgage, lease, gift, exchange or in any other manner whatsoever in the same manner, to the same extent and subject to the same rights, privileges obligations, liabilities, investigations, legal proceeding, remedy and to penalty forfeiture or punishment as any other immovable property or make a bequest of the same under the law applicable to the transfer and succession of immovable property;
 Provided that where the allotment, sale, or other transfer of any Apartment(Flat) has been made by any group housing co-operative society in favour of any member thereof, the transferability of such Apartment(Flat) and all other matters shall be regulated by the law applicable to such group housing co-operative society.
 13. Purchasers or persons taking lease of Apartment(Flat) from Apartment(Flat) owners to execute an undertaking- Notwithstanding anything contained in the Transfer of Property Act, 1982 (4 of 1882), or in any other law of the time being in force, any person acquiring any Apartment(Flat) from any Apartment(Flat) owner by gift, exchange, purchase or otherwise, or taking lease of an Apartment(Flat) from an Apartment(Flat) owner for a period of thirty years or more, shall -
 (a) in respect of the said Apartment(Flat), be subject to the provisions of this Act; and
 (b) execute and register an instrument in such form, in such manner and within such period, as may be prescribed, giving an undertaking to comply with the covenants, conditions and restrictions, subject to which such Apartment(Flat) is owned by the Apartment(Flat) owner aforesaid.
+
+## Provision 14
+
 14. Certain works prohibited. - No Apartment(Flat) owner shall do any work which would be prejudicial to the soundness or safety of the property or reduce the value thereof or impair any easement or hereditament or shall add any material structure or excavate any addition basement or cellar without first obtaining the consent of all the other Apartment(Flat) owners.
 Explanation – In this section, reference to Apartment(Flat) owners shall be construed, in relation to a multi-storied building in any block, pocket or other designated area, the Apartment(Flat) owners of the concerned multi-storied building in such block, pocket or other designated area.
 15. Encumbrance against Apartment(Flat) -
@@ -126,11 +141,17 @@ Provided that where any such encumbrance is created, the Apartment(Flat) in rela
 (4) In the event of a charge or any encumbrance against two or more Apartment(Flats) becoming effective, the Apartment(Flat) owners of the separate Apartment(Flats) may remove their Apartment(Flats) and the percentage of undivided interest in the Common areas and facilities appurtenant to such Apartment(Flats) from the charge or encumbrance on payment of the fractional or proportional amount attributable to each of the Apartment(Flats) affected and on such payment, the Apartment(Flat) and the percentage of undivided interest in the Common areas and facilities appurtenant thereto shall be free of the charge or encumbrance so removed.
 Provided that such partial payment shall not prevent the person having a charge or any of the encumbrances from proceeding to enforce the rights in relation to the amount not so paid, against any other Apartment(Flat) and the percentage or undivided interest in the Common areas and facilities appurtenant to such Apartment(Flat).
 (5) On any such payment, discharge or other satisfaction, referred to in sub-section the Apartment(Flat) and the percentage of undivided interest in the Common areas and facilities appurtenant thereto shall be free and clear of the charge or encumbrance, so paid, satisfied or discharged.
+
+## Provision 16
+
 16. Promoter to take steps for formation of Co-operative Society or Company.- As soon as a minimum number of persons required to form a Co-operative Society or a company have taken Apartment(Flat), the promoter shall within the prescribed period submit an application to the Registrar for registration of the organization of persons who take the Apartment(Flats) as a Co-operative Society, or as the case may be, as a company; and the promoter shall join, in respect of the Apartment(Flats) which have not been taken, in such application for membership of a Co-operative Society or as the case may be, of a company.
 17. Offences by Promoter-
 (1) Any promoter who knowingly makes a false disclosure in respect of any of the matters referred to in clauses (a), (b), (c), (g), (i) or (j) of Section (2) or contravenes the provisions of this Act shall, on conviction, be punished with imprisonment for a term which may extend to one year or with fine which may extend to two thousand rupees, or with both.
 (2) a promoter who commits criminal breach of trust of any amount advanced or deposited with him for the purposes mentioned in Section 10 shall, on conviction be punished with imprisonment for a term which may extend to four years, or with fine, or with both;
 (3) A Promoter who constructs a building in violation of plans and specifications, approved by the Local Authority or RRDA Act notified by the Local Authority shall on conviction be punished with imprisonment for a term which may extend to ten years or with fine, or with both;
+
+## Provision 18
+
 18. Act not to apply to the State Government, Housing Board, etc.- Nothing contained in this Act shall apply to the State Government or to The Jharkhand State Housing Board constituted under The Bihar State Housing Board Act, 1982(Adopted by Jharkhand Govt.).
 CHAPTER – III DEED OF APARTMENT(FLAT) & ITS REGISTRATION
 19. Contents of Deed of Apartment(Flat)-
@@ -161,6 +182,9 @@ Provided that the competent authority may, if it is satisfied that the promoter 
 (2) In all registration offices, a book called Register of Deeds of Apartment(Flat) under the “Jharkhand Apartment(Flat) Ownership Act, 2011” and an index relating thereto shall be kept in such form and shall contain such particulars as may be prescribed.
 (3) Whenever any endorsement on a Deed of Apartment(Flat) is registered, the concerned Registrar shall forward a certified copy thereof to the competent authority to enable that authority to make necessary entries in the certified copy of the concerned Deed of Apartment(Flat) filed with it under sub-section (2).
 (4) Any person acquiring any Apartment(Flat) shall be deemed to have notice of the contents of the Deed of Apartment(Flat) and the endorsement, if any, thereon as from the date of its registration under this section.
+
+## Provision 21
+
 21. Enforcement of Transfer.-
 (1) If the Promoter of the Apartment(Flat) as the case may be, fails to execute a deed of Apartment(Flat) or an endorsement thereon, within six months of the date on which possession of the Apartment(Flat) is given or where the competent authority or the State Government has granted extension of period(not more than 06 months), on expiry of such extended period, the competent authority may either on a complaint or suo moto impose a penalty up-to maximum of Fifty thousand per Apartment(Flat) and also may impose minimum penalty for each Apartment(Flat) of thousand rupees for every day and the penalty may be recovered as arrears of land revenue. This penalty shall be in addition to any action under the Stamp Act or Registration Act 1908.
 (2) On the failure of the Promoter to execute the Deed of Apartment(Flat) within the time stated above in sub-section (1) the allottee may make an application to the competent Authority.
@@ -201,6 +225,9 @@ Provided that where any area has been demarcated for the construction of multist
 (c) specifying the times at which and the manner in which annual general meetings and special general meetings of the Association of Apartment (Flat) Owners shall be held and conducted;
 (d) to specify the time at which and the manner in which, the annual report relating to the activities of the Association of Apartment(Flat) Owners shall be submitted;
 (e) to specify the manner in which the income derived and expenditure incurred by the Association of Apartment(Flat) Owners shall be dealt with, or as the case may be, accounted for.
+
+## Provision 24
+
 24. Insurance.-
 (1) The Board or Manager -
 (a) shall have, if requested so to do by a mortgages having a first mortgage covering an Apartment(Flat), the authority to, and
@@ -216,15 +243,27 @@ Provided that where any area has been demarcated for the construction of multist
 26. Action -
 (1) Without prejudice to the rights of any Apartment(Flat) owner, action may be brought by the Board or Manager, in either case in the discretion of the Board on behalf of two or more of the Apartment(Flat) owners as their respective interest may appear, with respect to any cause of action relating to the Common areas and facilities or more than one Apartment(Flat).
 (2) The service of process on two or more Apartment(Flat) owners in any action relating to the Common areas and facilities or more than one Apartment(Flat) may be made on the person, designated in the bye-laws to receive service of process.
+
+## Provision 27
+
 27. Separate Assessments.-
 (1) Notwithstanding anything to the contrary contained in any law relating to local authorities, each Apartment(Flat) and its percentage of undivided interest in the common areas and facilities appurtenant to such Apartment(Flat) (including an Apartment(Flat) in respect of which the provisions of this Act were applied under the proviso to Section-2) shall be deemed to be separate property for the purpose of assessment of tax on lands and building livable under such law and shall be assessed and taxed accordingly, and for this purpose a Local Authority shall make suitable regulations to carry out the provisions of this section.
 (2) Neither the multi-storey building nor the property nor the common areas and facilities referred to in sub-section 27.1, shall be deemed to be separate properties for the purpose of the levy of such taxes.
+
+## Provision 28
+
 28. Charges on property for Common expenses. - All sums assessed by the Association of Apartment(Flat) Owners for the share of the Common expenses chargeable on any Apartment(Flat) shall be first charge on such Apartment(Flat) for the payment of Municipal rates and taxes prior to all other charges, except other statutory charges.
+
+## Provision 29
+
 29. Liability for unpaid Common expenses on the sale of an Apartment(Flat). - The purchaser of the Apartment(Flat) shall be jointly and severely liable with the vendor for all unpaid assessment against the latter for his share of the Common expenses up to the time of sale.
 30. If the Association of Apartment(Flat) Owners, having right to be exercised by the Manager or the Board of Managers fails to perform its functions under this Act or the Rules made there under, the Competent Authority may give such direction as he may consider proper.
 31. Power to make Rules- The State Government by notification in Official Gazette may make rules for carrying out the provisions of this Act.
 CHAPTER - V
 AUTHORITIES UNDER THE ACT
+
+## Provision 32
+
 32. Powers and duties of the Competent Authority.-
 (1) The competent authority shall have the following powers and duties:
 (a) to permit further time to the promoter to execute Deed of Apartment(Flat);
@@ -236,19 +275,27 @@ AUTHORITIES UNDER THE ACT
 (g) any other function which the government may by notification entrust to the competent authority; and
 (h) Three percent in registration charge would be payable to concerned authority.
 (2) In discharging his function under the Act, the competent Authority with have the powers of a Civil Court under the Code of Civil procedure 1908 while trying a suit.
+
+## Provision 33
+
 33. Appellate Authority and Appeals.- (1) The Commissioner of the Division will be the Appellate Authority who will hear appeals against the orders of the Competent Authority.
 (a) Any person aggrieved by any order of the Competent Authority under this Act, may, within a period of thirty days of the Communication of the order to him, prefer an appeal to the Appellate Authority in such form and manner as may be prescribed.
 (b) The Appellate Authority, after giving opportunity to be heard to the parties, may pass such order, as Appellate Authority shall deem fit, either confirming, modifying or setting aside the order of the Competent Authority, and shall record its reasons in writing. The order of the Appellate Authority shall be final and conclusive.
 (c) In discharging its functions, the Appellate Authority shall have all the powers under the Code of Civil Procedure 1908 while deciding an appeal.
+
+## Provision 34
+
 34. Control. - If an association of Apartment(Flat) owners, Manager or Board of Managers is not performing its function, the Competent Authority may give suitable directions.
+
+## Provision 35
+
 35. No Waiver of Liability. - No Apartment(Flat) owner may exempt himself/ herself from liability for his/ her contribution towards the Common expenses, by waiver of use or enjoyment of any of the Common areas and facilities or by the abandonment of his/ her Apartment(Flat).
+
+## Provision 36
+
 36. Act to be binding on Apartment(Flat) owners.- All Apartment(Flat) owners, tenants of such owners, employees of owners and tenants or any other person who may in any manner use property or any part thereof submitted under the provisions of this Act, shall be subject to this Act and to the Deed of Apartment(Flat) and the bye-laws of the Association of Apartment(Flat) owners adapted pursuant to the provisions of this Act. All agreements decision and determination law-fully made by the Association of Apartment(Flat) owners in accordance with the Deed of Apartment(Flat) or bye-laws shall be deemed to be binding on all Apartment(Flat) owners.
 37. Removal of Doubts- For the removable of doubts it is hereby declared that the provisions of the Transfer of property Act, 1882, shall, in so far as they are not inconsistent with the provisions of this Act, apply to every Apartment(Flat) and its undivided interest in the Common areas and facilities appurtenant to such Apartment(Flat) as those provisions apply in relation to any immovable property, and not withstanding anything contrary to any contract the provisions of this Act shall take effect.
 38. Repeal and Savings-
 (1) The Jharkhand Apartment(Property Regulation and Ownership) Act, 2005 is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken in exercise of any power conferred by or under the said “The Jharkhand Apartment(Property Regulation and Ownership) Act, 2005” shall be deemed to have been done or taken in exercise of powers conferred by or under this Act as if this Act was in force on the day on which such things was done or action taken. >kjk.M jkT;iky ds vkns”k ls iadt JhokLro ljdkj ds lfpo&lg&fof/k ijke”khZ v/kh{kd >kjk.M jktdh; eqnz.kky; jk¡ph }kjk izdkf'kr,oa efq nrz
-
-**Citation candidates**
-
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
 

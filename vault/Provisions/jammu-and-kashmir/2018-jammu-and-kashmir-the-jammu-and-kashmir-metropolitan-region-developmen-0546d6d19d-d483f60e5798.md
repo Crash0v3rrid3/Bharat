@@ -295,10 +295,6 @@ METROPOLITAN REGION DEVELOPMENT AUTHORITIES ACT, rolling stock, vehicles, vessel
 
 18. City Bus service within Metropolitan Region.—The Government shall, in public interest and pursuant to a proposal regarding a scheme published in accordance with the provisions of sub-section (1) of section 99 of the Motor Vehicles Act, 1988 (59 of 1988) and published under sub-section (3) of section 100 of the said Act for the purpose of providing an efficient, adequate, economical and properly coordinated road transport service, permit the Authority to operate a city bus service within the Metropolitan Region.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 99]]
-
 ## Provision 19
 
 19. Plan for sustainable management of urban environment.— (1) The Chief Executive Officer shall, in consultation with the Chief Conservator of Forests, the Deputy Commissioners of the districts falling in the Metropolitan Region, the Commissioner of the Municipal Corporation, Chief Engineer Urban Environmental Engineering Department concerned and such other persons as the Chief Executive Officer deems fit, prepare, from time to time, a plan for sustainable management of the urban environment of the Metropolitan Region.

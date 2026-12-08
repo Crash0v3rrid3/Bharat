@@ -1037,10 +1037,6 @@ Explanation 2.—In this section, the word “proceeding” means any proceeding
 38. Information, returns and statements.— Where, for the purposes of this Act, it appears necessary for any wealth-tax authority to obtain any statement or information from any individual, company (including a banking company), firm, Hindu undivided family or other person, such wealth-tax authority may serve a notice requiring such individual, company, firm, Hindu undivided family or other person, on or before a date to be therein specified, to furnish such statement or information on the points specified in the notice, and the individual or the principal officer concerned or the manager of the Hindu undivided family, as the case may be, shall, notwithstanding anything in any law to the contrary, be bound to furnish such statement or information to such wealth-tax authority:
 Provided that no legal practitioner shall be bound to furnish any statement or information under this section based on any professional communications made to him otherwise than as permitted by section 126 of the Indian Evidence Act, 1872 (1 of 1872).
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 126]]
-
 ## Provision 38A
 
 38A. Powers of Valuation Officer, etc.—(1) For the purposes of this Act, a Valuation Officer or any overseer, surveyor or assessor authorised by him in this behalf may, subject to any rules made in this behalf and at such reasonable times as may be prescribed,—

@@ -35,10 +35,6 @@ Explanation.— For the purposes of this Act, societies and authorities controll
 CHAPTER II
 CONSTITUTION OF THE TRIBUNAL
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Constitution of Tribunal.—The State Government shall by notification constitute an Arbitration Tribunal for resolving all such disputes or differences pertaining to works contract or arising out of or connected with execution, discharge or satisfaction of any such works contract.
@@ -192,10 +188,6 @@ Provided that appointment to posts other than ministerial posts of Class III and
 ## Provision 22
 
 22. Chairman, members etc. to the public servants.— The Chairman, every member, officer and servant appointed under this Act or by virtue to powers conferred by or under this Act shall be deemed to be public servant within the meaning of Section 21 of the Indian Penal Code, 1860 (No. 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 23
 

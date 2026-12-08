@@ -122,7 +122,3 @@ Provided that such Judge may, if he thinks fit, instead of disposing of any case
 14. Repeal.—Sections 11, 12, 13, 14, 15, 16, 16-A, 16-B, 20 and 22 of the Mysore High Court Act, 1884 (Mysore Act I of 1884) are hereby repealed. 9
 NOTIFICATIONS I Bangalore, dated 10th July, 1973 No. GAD 60 SHC 73 S.O. 1116.- In exercise of the powers conferred by sub-section (2) of Section 1 of the Mysore High Court (Amendment) Act, 1973 (Mysore Act No. 12 of 1973), the Government of Mysore hereby appoints the 16th day of July 1973 as the date on which the said Act shall come into force. By Order and in the name of the Governor of Mysore, ( R.J. REBELLO) Chief Secretary to Government. (Published in the Karnataka Gazette (Extraordinary) Part IV-2C(ii), dated 11th July 1973 as No. 582). II Bangalore, dated 10th November, 1980 No. LAW 247 LCE 80 In exercise of the powers conferred by sub-section (2) of Section 1 of the Bangalore City Civil Court Act, 1979 (Karnataka Act 13 of 1980), the government of Karnataka hereby appoints the seventeenth day of November, 1980 for the purpose of the said sub-section. By Order and in the name of the Governor of Karnataka, (B. NAGESHA RAO) Deputy Secretary to Government, Department of Law and Parliamentary Affairs, (Administration) (Published in the Karnataka Gazette (Extraordinary) Part IV-2C (ii), dated 10th November, 1980 as No. 819.)
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1980-karnataka-the-bangalore-city-civil-court-act-5d3191418c-53a739009d49]]
-

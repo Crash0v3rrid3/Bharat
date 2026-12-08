@@ -143,6 +143,9 @@ CATEGORY HEIGHT WEIGHT UNEXPANDED EXPANDED General & SEBC (Men) 168 Cm. 55 Kg 79
 (i) Special I.-G. of Police/I.-G. of Police—Chairman (to be nominated by D.G. & I.-G. of Police).
 (ii) D.I.-G. of Police—Member (to be nominated by the D.G. & I.-G. of Police)
 (iii) Superintendent of Plice—Member-Convenor (to be nominated by the D.G. & I.-G. of Police).
+
+## Provision 25
+
 25. The merit list prepared by the Departmental Promotion Committee shall after his scrutiny and satisfaction be approved by the D.G. & I.-G. of Police as the “Select List”. PART-D
 26. Probation: All the persons appointed as Sub-Inspectors of Police, directly or by promotion, shall be on probation for a period of two years from the dates of their joining.
 27. Inter se seniority:
@@ -153,6 +156,9 @@ CATEGORY HEIGHT WEIGHT UNEXPANDED EXPANDED General & SEBC (Men) 168 Cm. 55 Kg 79
 (2) At the end of the training course, there will be an examination. Those declared to have passed shall be posted to different districts. Those who fail in the examination, shall be given another chance in the next examination to clear it without having to undergo the training again. If they fail again, they shall be discharged from the service or reverted to the rank of A.S.I. as the case may be. The annual increments will not be allowed unless and until the aforesaid examination is passed by the appointed candidates.
 29. Other conditions of Service: The conditions of service of the members of the service with regard to matters not covered by these Orders shall be the same as applicable from time to time to their senior colleagues.
 30. Repeal and savings: The provisions of this Order shall supersede anything to the contrary contained either in the PMR or other relevant instructions for the time being in force.
+
+## Provision 31
+
 31. Relaxation: Where the Government, on a reference made by the D.G.& I.-G. of Police or otherwise, are satisfied that it is necessary or expedient to do so, it may by order, for reasons to be recorded in writing, relax any of the provisions of this Order with respect to any class or category of persons. ORDER—Ordered that this be published in the exatraordinary Gazette of Orissa By order of the Governor
 SANTOSH KUMAR Principal Secretary to Government
 

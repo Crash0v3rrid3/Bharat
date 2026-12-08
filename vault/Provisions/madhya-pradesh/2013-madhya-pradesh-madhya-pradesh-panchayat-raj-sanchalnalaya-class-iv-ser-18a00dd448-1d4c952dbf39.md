@@ -11,12 +11,27 @@ Original: [[Statutes/madhya-pradesh/2013-madhya-pradesh-madhya-pradesh-panchayat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-(l) These rules may be called the Madhya Pradesh Panchayat ~aj Sanchalnalaya Class-IV Service and General Conditions of Service Recruitment Rules, 2013.
+(2) They shall come into force with effect from the date of their publication in the Madhya Pradesh Gazette.
+
+## Provision 3
+
+3. Scope and application.-Without prejudice to the generality of the provisions contained in the Madhya Pradesh CivilService (General Condi-tions of Service) Rules,, these rules shall apply to every member of.-the service.. •
+
 ## Provision 4
 
 4. I I.—Constitution of Service.-The Service shall consist of the following persons, namely:-( ) Persons who at the time of commencement of these rules are holding any post substantively or- officiating capacity specified in Schedule-I;
 (2) Persons recruited to the service before the commencement of these rules; and '.
 (3) Persons recruited to the service in accordance with the provisions of these rules.
+
+## Provision 5
+
 5. Classification, Scale of Pay etc.-The clas'sification of the service, the number of posts included in the service and the scale of pay attached thereto shall be in accordance with the provisions contained in Schedule-I: . Provided that the. Government may, from time to time, add or reduce service," either' on" a "of"~-.. the rnimber of po"sts'tndtidedin the perIrianerif temporary basis..'.
+
+## Provision 6
+
 6. Method of Recruitment.-(l) Recruitment to service after commen-cement of these rules, shall be made by the followingmethods, namely:-
 (a) By direct recruitment by competitive examination, and inter-view; or by selection;
 (b) By promotion of the member of Service. as specified in column
@@ -45,9 +60,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) Departmental candidates must obtain' previous permission of their Appointing Authority to appear for the.selection. R.II PAN. SANCHALNALAYA CL.-N SERVICE... RULES, 2013 (PR)127
 (2) Educational qualifications.-The Candidate must passess the educatianal qualificatians prescribed far the service as shawn in Schedule-UI"pravided that in excep-:.ianal cases the Appainting Authority may, an the recammendatian -.ofth e Gavernment treat as qualified any candidate wha thaugh nat passessing any.ofthe qualificatians prescribed in this clause but has passed examinatian canducted by ather institutians by such a standard which in the apinian.ofthe Gavernment Justifies the cansideratian.ofthe candidate far s~lectian.
 (3) Fees.-The candidate must pay the fees prescribed by the Appaint-ing Autharity.
+
+## Provision 9
+
 9. Disqualification.-(I) Any c..ttempt an the part.of candidate ta .obtain suppart far his candidatu~ by any means may be held by the Appointing Autharity. ta disqualif:r him far appearing in the examina-tian/ selectian.
 (2) Na candidate shall be eligibl~ far appaintment ta a service.or past, wha has married befare the minimum age fixed for marriage.
 (3) A candidate shall nat be eligible far any service.or past if he has mare than twa living children.one.ofwham is bam an.orafter 26th January 2001: Pravided that na candidate shall be disqualified far appaintment ta a service.or past wha has already.ore: living child and next delivery takes, place an.orafter 26th January 2001 in which twa.ormare than twa living children are barn. . "(4 - ) Na candidatesfiallb.. e. eligibl~'. -.. f - o - r -. t - h. e -- 'a--pp-.of -- ii - f-ri-i-"-e _ r. i - f - to....'a- n.y-- _. s - e - r - - n -- ce - - - - c - - i - - - r- -. - _ -. - _ -.- - -- - -- - - - -., _..- -past wha has been canvicte_dfar an.offence';lgai~s~the _waI1!~!l-=--Pravided, that where such caEe is pending in a caurt against the candidate, his case.of appaintment shall be kept pending till the final decisian.ofthe criminal case.
+
+## Provision 10
+
 10. Apppinting Authority's Decision About the Eligibility of the Candidates shall be Final.-The decisian.ofthe Appainting Autharity as ta the eligibility.ofa candidate far examinatian shall be final and candidate ta wham a certifica te.ofadmissian has nat been issued by the Appainting Authority shallnaLbe_alta_wed_ta_appear in_the examinatian.. _ . Direct Recruitment by written test or by interview or by both.-(1) Direct recruitment shall be made by halding written test.or by interview.or by bath at such interlals, as the Appainting Autharity may determine fram time ta time in cansultatian with General Admirustratian Department.
 (2) After scrutiny.of the applicatians received, a list.of eligible candidates far each categary shaJ be prepared in descending.order.of the marks.obtained in the quali:"ying examinatian prescribed far the -past.,;
 (3) The number.ofcandidates allawed ta appear in written test.orcalled nor far interV"few:shall exceed ten times.ofthe vacanCies in each categary. -The candidates shall-be cansidered far written test.orinterview in.order in which their names appear in the list prepared in accardance with_ the pravisians.ofabave sub-rule (1).
@@ -55,24 +76,43 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) When direct recruitment is to be made, by holding written test alongwith interview, the marks allotted for-interview shall not exceed ten percent of the maximum marks. <
 (6) In interview, the suitability of the candidate shall be assessed by oral test having regard to their personality, general proficiency, profes-sional knowledge, communication skills in local c:lialect,kriowledge oflocal environment, general knowledge, general aptitude etc.
 (7) The written test shall be held by the Commissioner jDirector < Panchayat Raj from time to time on fixed date under the direction and supervision of the Selection Committee.
+
+## Provision 12
+
 12. Select List.-(l) The Appointing Authority shall consider list prepared by the Committee alongwith other documents received from the committee and unless it consider any change necessary, approved the llst.
 (2) If the Appointing Authority considers it necessary to make any change in the list received from the Committee, he shall inform the committee of the changes proposed and after taking into account the comments, if any, of the committee and approve the list finally with such modification if any; as may in the opinion be just and proper. be - -(3)The list a~ finally-approved by the Appointing-Ai.ithodty Will -the' List for promotion of the members for service from the posts mentioned in Column (2) of Schedule IVto the posts mentioned in Column (3) of the said Schedule.
 (4) The select list shall ordinarily be inforce for one year or until it is reviewed Dut its validity shall not be extended beyond a total period of 18 months from the date of its preparation:
 Provided that in the event of a grave lapse in the conduct or performance of duties on the part of any person included in the select list, a special review of the select list may be made at the instance of the Appointing Authority and the Departmental Promotion Commit-tee may, if it thinks fit, remove the name of such person from the select list.
+
+## Provision 13
+
 13. Waiting List.-There shall be a waiting list, in addition to a selection list of persons prepared by the committee for fulfilling the vacancy containing the names of 25% of the selected persons of the vacancy. This waiting list shall be valid\for one year.
+
+## Provision 14
+
 14. Appointment to the service from the select list.-(l) Appoint-- ment to the service from the select list to,!posts borne on the cadre of the . service shall be made in accordance with the roster prescribed by the State Government Aarakshan) Adhiniyam, 1994 (No. 21 of 1994) and -main-tained by th~ panchayat Raj Sanchalnalaya irrespective of their relative 'rank as corripai-e~ with other employee in the select list.
 (2) Appointment of the Class-IV employees included in the select list to posts borne on the cadre of the service shall follow the order in which the names of such employees appear in the select list. I I ,r _ - (3) It shall not ordinarily be necessary to consult the said committee -:before appointment of a person whose name is included in the select list to the service unless during the period i.ntervening between the inclusion of his name in the select list and, the:late of his proposed appolntment, there occurs any deterioration in his work, which in the opinion of the Appointing Authority is such as to render him unsuitable for appointment to the Panchayat Raj Sartchalnalaya S~rvice.
+
+## Provision 15
+
 15. Probation and Regularization.-(l) Every person directly recruited to the service shall be appcinted on probation for a period of two years. '
 (2) The person appointed on any.post of the' Panchayat Raj Sanchal-nalaya Service shall not be regularised until the probation period is not completed satisfactory by him or he has not. passed the Departmental 'or Examination, 'if any, he has not undergone training for the post, if any. as laid down by th'eGovernment or Panchayat Raj Sanchalnalaya for holding such post..
+
+## Provision 16
+
 16. Interpretation.-.If any question arises relating to the interpreta-:-tion of these rules, it shall be referred to the Government whose decision thereon shall be final.
+
+## Provision 17
+
 17. Relaxation. -Nothing in these rules shall be construed to limit or abridge the powers of the Governor to deal with the case of any person to whom, these rules apply in such manner as may appear to him to be just and equitable:.
 Provided that the case shall not be dealt with in any manner less favourable to him than that provided in these rules.
 18. 'Savings..:.Noth,inign these niles shall affect reservation and other conditions r.equited to be provided far the Scheduled Castes, Scheduled Tribes and Other Backward Classes in the orders issued by the State Government from time to time in th:s regard.
+
+## Provision 19
+
 19. Repeal.-All rules corresponding to these rules and inforce imme-diately before the commencement of these rules are hereby repealed in respect of matters covered by these rules:
 Provided that any order made cr action taken under the rules so repealed shall be deemed to have been made or taken under the cor-responding pr0\1~ions of these
 SCHEDULE - I (See Rule-5) Classification of Service, Scale of Pay and posts • included in the Service ~ -- - ~:. -:=- -"...,;. -.-.-,:.',,,!,,.•.~... (PR)130 PAN. SANCHALNALAYA CL.-N SERVICE... RULES, 2013 ; SCHEDULE - II (See Rule-6) Method of Recruitment ',',.~~ ~~.. '..~._•.-.=.--. S. Name of the Total Percentage of the Number of Po$.!9to be .~.. ~.~- No. Post in- num-, filled in ', Re-"••...!L cluded in ber of ----------------_ marks 'the Service By direct By promo- By temporary posts recruit- tion of the transfer of per-ment members sons of other See rule of service.senrices See 6(l)(b) See rule.rule 6(l)(c)) 6(I)(b) ( ) (2) ( ) ( ) ( ) ( ) ( ), . Peon 12 %
 2. Choukidar 02 %
 SCHEDULE - III (See Rule-B) Age and Qualifications of Persons Recruited Directly s. '::', Name of.:' 'Mini:':Maxi':--'-'-:Pr'escribed ' Remarks ~'" No. post,: mum mum educational age age qualificafions limit limit ( ) ( ) (3) (4) ( ) ( ) . Peon 18 40 Passed VIIIth 1. Additional Director-Chair-Class Com- man pulsory.
-2. Joint Director (Administra-..;.. tion)-Member Secretary. -.:.-:.-=-.. "'"---- -- 3~ One _Class-I Officer -from---- _,_ Scheduled Castes/ Scheduled Tribes category to be nominated.-by-the Commis-~:~ sioner-Member:,_,', • f.,'.-:. J ":: ' -. Choukidar 18 40 Passed VIIIth 1. Additio. n " a -~ l ':-' Director-Chair-Class Com- man pulsory.
-2. Joint Director (Administra-tion)-Member Secretary. 3.,One Class-I Officer from Scheduled Castes/ Scheduled . l'iIb,es category to - be nominated by the Com mis-sioner-Membe~, ' =. -.-_... ." ~-{.....~ ~"~
 

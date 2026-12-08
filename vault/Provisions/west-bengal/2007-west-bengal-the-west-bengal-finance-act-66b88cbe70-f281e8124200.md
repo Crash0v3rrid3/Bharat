@@ -200,6 +200,5 @@ DECLARATION This is to declare under clause (ab) of section 61 that the undermen
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 - [[Statutes/west-bengal/2003-west-bengal-the-west-bengal-value-added-tax-act-34c0d0cf19-94fff4130854]]
 

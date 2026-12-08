@@ -11,6 +11,11 @@ Original: [[Statutes/central/2018-advisory-committee-regulations-2018-1a5f492450
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These regulations may be called the Bureau of Indian Standards (Advisory Committees) Regulations, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions. - In these regulations, unless the context otherwise requires, –
@@ -138,6 +143,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) participation of consumer organisations in standards formulation work;
 (vi) liaison with Central Consumer Protection Council; and
 (vii) any other matter related to consumer interest or grievances.
+
+## Provision 9
+
 9. Terms and Conditions of office of Chairman and Members. - (1) The term of office of the Chairman and other members of an Advisory Committee shall be two years and they shall be eligible for re-appointment.
 (2) The Chairman or any other member of an Advisory Committee may resign his office by forwarding his letter of resignation under his own hand to the President of the Governing Council, and such resignation shall take effect from the date of its acceptance by the President or on the expiry of a period of one month from the date of its receipt by the President, whichever is earlier.
 (3) When a vacancy occurs by resignation of a Chairman or any other member under sub-regulation (2) or otherwise, the Governing Council shall take steps to fill that vacancy by appointing suitable person and the Chairman or the other member, as the case may be, so appointed shall hold office for the remainder of the term of office of the Chairman or the other member in whose place he is appointed.
@@ -150,6 +158,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) The Chairman of an Advisory Committee shall cause to be prepared and circulated to the members an agenda for the meeting, which shall include such matter as may be referred to the Advisory Committee by the Governing Council or Executive Committee or Director General or Central Government, at least three days before such meeting.
 (5) The quorum for a meeting of an Advisory Committee shall be three.
 (6) The minutes of proceedings of each meeting shall be circulated to each member of an Advisory Committee and shall be confirmed at the next meeting with or without modifications, as the case may require.
+
+## Provision 11
+
 11. Travelling and Daily Allowances to the Members of the Advisory Committees. - (1) The members of an Advisory Committees including the Chairman of each such Committee, representing the Central Government, State Governments, Union territories, Statutory and autonomous bodies (other than those specially approved by the Executive Committee), public sector undertakings, trade, industry and their associations, and the Members of Parliament, shall not be eligible to draw any travelling or daily allowance from the funds of the Bureau.
 (2) Travelling and daily allowances to the members of the Advisory Committees, including Chairman other than those specified in sub-regulation (1), while travelling within the country with prior concurrence of the Director General, may be admissible from the Bureau for attending meetings and discharging any duty assigned by the Governing Council or the Committee concerned.
 (3) The rates of travelling and daily allowances admissible to the Chairman and members under sub-regulation (2) shall be the same as applicable to a non-official member attending the meetings of Committees set up by the Central Government. H.L. UPENDAR, Scientist G & DDG (CA & PP&C) ADVT.-III/4/Exty./93/18-19

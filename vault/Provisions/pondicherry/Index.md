@@ -30,6 +30,7 @@
 - [[Provisions/pondicherry/1972-pondicherry-the-puducherry-hindu-religious-institutions-act-6013062fa4-686846939af7|The PUDUCHERRY HINDU RELIGIOUS INSTITUTIONS ACT, 1972 (Pondicherry)]]
 - [[Provisions/pondicherry/1973-pondicherry-the-puducherry-co-operative-societies-act-0f9c5d9067-6db7294f0eb8|The PUDUCHERRY CO-OPERATIVE SOCIETIES ACT, 1972 (Pondicherry)]]
 - [[Provisions/pondicherry/1973-pondicherry-the-puducherry-court-fees-and-suits-valuation-act-b7fa8b5076-16c5aff06242|The PUDUCHERRY COURT FEES AND SUITS VALUATION ACT, 1972 (Pondicherry)]]
+- [[Provisions/pondicherry/1973-pondicherry-the-puducherry-municipal-decree-levy-and-validation-of-tax-8466e3866c-1dbf966174eb|The PUDUCHERRY MUNICIPAL DECREE (LEVY AND VALIDATION OF TAXES, DUTIES, CESSES AND FEES) ACT, 1973 (Pondicherry)]]
 - [[Provisions/pondicherry/1973-pondicherry-the-puducherry-municipalities-act-eab024c371-4afaf8186337|The PUDUCHERRY MUNICIPALITIES ACT, 1973 (Pondicherry)]]
 - [[Provisions/pondicherry/1973-pondicherry-the-puducherry-village-and-commune-panchayats-act-7994922362-a95ead88d046|The PUDUCHERRY VILLAGE AND COMMUNE PANCHAYATS ACT, 1973 (Pondicherry)]]
 - [[Provisions/pondicherry/1974-pondicherry-the-puducherry-agricultural-produce-markets-act-d296655437-30b84c9d64e6|The PUDUCHERRY AGRICULTURAL PRODUCE MARKETS ACT, 1973 (Pondicherry)]]

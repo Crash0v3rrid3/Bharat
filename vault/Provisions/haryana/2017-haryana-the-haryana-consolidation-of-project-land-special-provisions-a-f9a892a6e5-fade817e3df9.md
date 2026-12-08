@@ -73,10 +73,6 @@ Provided that no order or scheme shall be varied or reversed without giving the 
 13. Persons acting under the Act to be public servants. Protection of action taken in good faith.—Every officer and official acting under this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 14. No suit, prosecution or other legal proceedings shall lie against any public servant or the State Government in respect of any damage caused or likely to be caused by anything which is in good faith done or intended to be done in pursuance of this Act or the rules made thereunder.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 15
 
 15. Bar of jurisdiction of civil courts.—No civil court shall have any jurisdiction to entertain or decide any question relating to matters falling under this Act.

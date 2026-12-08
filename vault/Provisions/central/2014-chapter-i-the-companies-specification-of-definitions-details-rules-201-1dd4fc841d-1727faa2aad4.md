@@ -49,7 +49,13 @@ Provided further that "Director Identification Number" (DIN) includes the Design
 (b) convertible preference share capital;
 (s) For the purposes of clause (d) of sub-section (1) of Section 164 and clause (f) of sub-section (1) of section 167 of the Act, “or otherwise” means any offence in respect of which he has been convicted by a Court under this Act or the Companies Act, 1956;
 (2) The words and expressions used in these rules but not defined and defined in the Act or in (i) the Securities Contracts (Regulation) Act, 1956 (42 of 1956) or (ii) the Securities and Exchange Board of India Act, 1992 (15 of 1992) or (iii) the Depositories Act, 1996 (22 of 1996) or (iv) the Information Technology Act, 2000 (21 of 2000) or rules and regulations made thereunder shall have the meanings respectively assigned to them under the Act or those Acts.
+
+## Provision 3
+
 3. Related party.- For the purposes of sub-clause (ix) of clause (76) of section 2 of the Act, a director or key managerial personnel of the holding company or his relative with reference to a company, shall be deemed to be a related party.
+
+## Provision 4
+
 4. List of relatives in terms of clause (77) of section 2.- A person shall be deemed to be the relative of another, if he or she is related to another in the following manner, namely:-
 (1) Father:
 Provided that the term “Father” includes step-father.
@@ -64,10 +70,4 @@ Provided that the term “Son” includes the step-son.
 Provided that the term “Brother” includes the step-brother;
 (8) Sister:
 Provided that the term “Sister” includes the step-sister. F. No. 01/13/2013 (Part-I) CL-V RENUKA KUMAR, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 24]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
 

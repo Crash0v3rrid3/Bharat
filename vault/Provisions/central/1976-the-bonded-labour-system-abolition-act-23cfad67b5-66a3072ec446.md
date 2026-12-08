@@ -43,11 +43,6 @@ Explanation.—For the removal of doubts, it is hereby declared that any system 
 (a) the minimum wages fixed by the Government, in relation to the same or similar labour, under any law for the time being in force, and
 (b) where no such minimum wage has been fixed in relation to any form of labour, the wages that are normally paid, for the same or similar labour, to the labourers working in the same locality;
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-contract-labour-regulation-and-abolition-act-d286955f85-c761e97236f5#Provision 2]]
-- [[Provisions/central/1979-the-inter-state-migrant-workmen-regulation-of-employment-and-condition-45639b1fee-b6fc3cd1c3b1#Provision 2]]
-
 ## Provision 3
 
 3. Act to have overriding effect.—The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any enactment other than this Act, or in any instrument having effect by virtue of any enactment other than this Act.

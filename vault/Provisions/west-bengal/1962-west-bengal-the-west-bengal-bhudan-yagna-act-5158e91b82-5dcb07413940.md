@@ -31,12 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) A. majority of the members of the Board shall be nominated by Acharya Vinoba Bhave.
 (3) The Board shall be a. body corporate having perpetual succession and a common seal, with power to acquire, hold and dispose of property, both movable and immovable, and to enter into contracts and to do all acts necessary and consistent with the purposes of this Act and shall sue and be sued by the name referred to in sub-section (1).
 
-## Provision 4
-
-4. Staff and fund of the Board.—(1) The Board shall appoint a Secretary and such other staff as it may consider necessary for carrying out the purposes of this Act on such remuneration and on such terms and conditions as may be prescribed.
-(2) The Board shall have a fund to be called the "West Bengal Bhudan Yagna Fund" and all monies received by the Board on any account whatsoever shall be credited to, and all expenditure incurred by the Board shall be paid out of, such fund.
-(3) The accounts of the West Bengal Bhudan Yagna Fund shall be kept and audited in such manner as may be prescribed.
-
 ## Provision 5
 
 5. Particular (cid:9) of donated land to be to Board.—Any person who donated any land before the coming into operation of the West Bengal Bhudan Yagna Ordinance, 1962, or desires to donate any land in pursuance Bhudan Yagna shall furnish to the Board all particulars Ord. VU in respect of such land specifically mentioning,— (cid:9) of.
@@ -64,5 +58,4 @@ Provided that no such order in appeal shall be passed without giving the party o
 
 12. Repeal and(cid:9) en. savings.(cid:9) II.—(1) The West Bengal Bhudan Yagna Ordinance, West 1962 is hereby repealed:(cid:9) Ord.
 (2) Anything done or any action taken under the West Bengal Bhudan Yagna Ordinance, 1962, shall be deemed to have been validly done or taken under this Act as if this Act had commenced on the 18th day of September, 1962.
-4. 1111001440001W . - N
 

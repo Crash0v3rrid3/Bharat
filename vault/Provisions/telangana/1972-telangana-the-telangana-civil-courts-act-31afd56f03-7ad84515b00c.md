@@ -118,10 +118,6 @@ Provided that the District Judge may, from time to time, transfer to his own Cou
 (3) The place or places appointed, or deemed to have been appointed, for the sitting of any court under this section shall be within the local limits of the jurisdiction of that Court, unless the Government otherwise direct. 21-A. (1) Notwithstanding anything in this Act, whenever a new district is formed under the provisions of section 3 of the Telangana Districts (Formation) Act, 1974, on or after formation of the State of Telangana, until a separate District Court is established for such district, the District Court, *the Court of Senior Civil Judge or *the Court of Junior Civil Judge exercising jurisdiction over the respective area immediately prior to the formation of such new district, shall continue to exercise the jurisdiction over the area included in such district as if the new district has not been formed.
 (2) Any jurisdiction exercised, any judgment, decree or order passed or made, and any other act or proceeding done or taken, until the establishment of a new District Court for the new district on or after the formation of a new district shall be deemed always to have been validly exercised or passed or made and done or taken in accordance with law.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1974-telangana-the-telangana-districts-formation-act-2be8163a3e-fb3f433b2a01#Provision 3]]
-
 ## Provision 22
 
 22. Sittings of Courts.—The courts under the control of the High Court shall sit from day to day, except on Sundays and on such other days as may be declared as holidays by the High Court for all or any of the districts.
@@ -180,10 +176,6 @@ Provided that where an Additional District Judge or a District Judge of a neighb
 (4) Notwithstanding the appointment of the Vacation Civil Judge, every court in the district shall, during the period it is adjourned for summer vacation, be deemed to be closed for the purposes of section 4 of the Limitation Act, 1963.
 (5) On the reopening of the District Court, a *Court of Senior Civil Judge or a *Court of Junior Civil Judge after the summer vacation, all suits, appeals, and other proceedings pending in the Court of the Vacation Civil Judge, which, but for this section would have been instituted or pending in such District Court, *Court of Senior Civil Judge or *Court of Junior Civil Judge as the case may be, shall stand transferred to the Court concerned and any judgment, decree, order or proceeding passed by the Vacation Civil Judge shall, after such transfer, be deemed to be a judgment, decree, order or proceeding passed by the Court concerned.
 (6) Notwithstanding the provisions of sub-section (5), any appeal from the judgment, decree or order of the Court of the Vacation Civil Judge, shall, when such appeal is allowed by law, lie to the High Court.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 4]]
 
 ## Provision 33
 

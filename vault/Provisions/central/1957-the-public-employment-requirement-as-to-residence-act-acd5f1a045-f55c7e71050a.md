@@ -31,11 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (aa)”subordinate service or post” means any service or post appointments to which are not notified in the Official Gazette but includes any service of tehsildars;
 (b) “Telangana area” comprises all the territories specified in sub-section (1) of section 3 of the States Reorganisation Act, 1956 (37 of 1956).
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-- [[Statutes/central/1966-the-punjab-reorganisation-act-9f2734d1a5-926d6e3c9fc9]]
-
 ## Provision 4
 
 4. Parliamentary scrutiny of rules.—Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two successive sessions, and if before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.

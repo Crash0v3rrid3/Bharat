@@ -166,7 +166,3 @@ Provided that no order shall be made under this Section after the expiry of two 
 (2) Notwithstanding the repeal of the Act under sub-section ( ), anything done or any action taken under the Act so repealed shall, in so far as sue h thing or action is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the provisions of this Act.
 (3) The mention of particular matters in this section shall not be held to prejudice or affect the general application of Section 6 of the General Clauses Act, 1897 (No. IO of 1897) wich regard to the effect of repeals.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

@@ -52,10 +52,6 @@ Provided that after the commencement of the Bombay Rents, Hotel and Lodging Hous
 (2) If a local authority fails to comply with, or contravenes, any of the conditions or terms specified under sub-section (1) in respect of any premises belonging to that authority, the State Government may, by order, direct that the exemption of the premises of the local authority under sub-section (1) of section 4 shall cease to have effect from such date as may be specified in the order, and thereupon, the relevant provisions of this Act shall apply thereto as they apply to other premises:
 Provided that, no such order shall be made, until the local authority has been given a reasonable opportunity of showing cause against the order to be made against it.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1950-gujarat-the-bombay-public-trusts-act-d5c3457ca8-db24ca80ce25#Provision 57]]
-
 ## Provision 5
 
 5. Definitions.—In this Act unless there is anything repugnant to the subject or context—
@@ -202,10 +198,6 @@ Provided that the State Government may for sufficient reasons extend the said pe
 (4) Pending the disposal of any such suit, the Court may out of any amount paid or tendered by the tenant pay to the landlord such amount towards payment of rent or permitted increases due to him as the court thinks fit.
 Explanation.- In any case where there is a dispute as to the amount of standard rent or permitted increases recoverable under this Act the tenant shall be deemed to be ready and willing to pay such amount if, before the expiry of the period of one month after notice-referred to in sub-section (2), he makes an application to the Court under sub-section (3) of section 11 and thereafter pays or tenders the amount of rent or permitted increases specified in the order made by the Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 106]]
-
 ## Provision 13
 
 13. When landlord may recover possession.—(1) Notwithstanding anything contained in this Act but subject to the provisions of section 15, a landlord shall be entitled to recover possession of any premises if the Court is satisfied-
@@ -266,10 +258,6 @@ Explanation.—For the purpose of this section,—
 (i) if the deceased member has a spouse living at the time of his death, such spouse, and
 (ii) in any other case, any other member of his family.
 13A. Where the landlord proposes to make any improvement in, or construct any additional structure on, any building which (or part of which) has been let to a tenant, and the tenant refuses to allow the landlord to make the improvement or construct such additional structure, if the Court, on an application made to it in this behalf by the landlord, is satisfied that such work will not cause undue hardship to the tenant, the Court may permit the landlord to do such work, and may make such other order as it thinks fit in the circumstances of the case.
-
-**Citation candidates**
-
-- [[Statutes/central/1882-the-transfer-of-property-act-724150ffa8-183423182876]]
 
 ## Provision 14
 
@@ -358,10 +346,6 @@ Provided further that the amount so deducted or recoverable in any year shall no
 23A. (1) When a tenant desires to get supply of elecricity at his own cost from a licensee within the meaning of the Indian Electricity Act, 1910 and the owner of the premises does not give his consent therefor, the tenant may apply to the Collector setting out the scheme for such supply.
 (2) On receipt of such application the Collector may, after giving the landlord and the owner of the premises if he be not the landlord, opportunity of being heard, permit the tenant to get the supply in accordance with the scheme set out in the tenant's application or in accordance with any modified scheme.
 (3) On such premission being given, notwithstanding anything contained in any contract or in any other law for the time being in force, the owner shall be deemed to have given the requisite consent under sub-section (2) of section 12 of the Indian Electricity Act, 1910 and the licensee shall not be a liable to the owner for trespass for steps taken for supply of electricity according to the said permission.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
 
 ## Provision 24
 

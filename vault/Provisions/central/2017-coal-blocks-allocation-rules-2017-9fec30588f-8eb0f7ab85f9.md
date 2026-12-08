@@ -62,11 +62,6 @@ Explanation.—for the purpose of this clause, "associate company" shall have th
 (2) Words and expressions used herein but not defined and defined in the Act shall have the meaning respectively assigned to them in the Act.
 CHAPTER II: AUCTION AND ALLOTMENT PROCESS
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 63]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Allocation process.— (1) In connection with the allocation of coal blocks the Central Government shall –

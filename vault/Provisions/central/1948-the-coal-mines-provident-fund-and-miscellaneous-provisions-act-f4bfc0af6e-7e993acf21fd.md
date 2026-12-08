@@ -183,10 +183,6 @@ Explanation.—For the purposes of this sub-section,—
 (2B) The provisions of the Code of Criminal Procedure, 1973, (2 of 1974) shall, so far as may be, apply to any search or seizure under sub-section (2) as they apply to any search or seizure made under the authority of a warrant issued under section 94 of the said Code.
 (3) Every Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860). 10A, Mode of recovery of money due from an employer.—Any amount due from an employer in in respect of any contribution or bonus under any scheme framed under this Act or any accumulations required to be transferred under sub-section (1) or sub-section (3) of section 3D or any damages recoverable under section 10F or any charges payable by the employer under this Act in respect of the administration of any such scheme may be recovered by the Central Government in the same manner as an arrear of land revenue.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 10B
 
 10B. Determination of employer in certain cases.—(1) Where the employer is a firm or other association of individuals, all, or any of the partners or members thereof, or where the employer is a company, all or any of the directors thereof, may be prosecuted and punished under this Act for any offence for which the employer is punishable:
@@ -221,11 +217,6 @@ Provided that where a firm, association or company has given notice in writing t
 ## Provision 11
 
 11. Priority of payment of contributions and bonus over other debts.—The amount due in respect of any contribution or bonus under a scheme framed under this Act or any charges incurred in respect of the administration of any such scheme, shall, where the liability therefore has accrued before the persons liable has been adjudicated insolvent or, in the case of a company ordered to be wound up, before the date of such order, be deemed to be included among the debts which, under section 49 of the Presidency-towns Insolvency Act, 1909 (3 of 1909), or under section 61 of the Provincial Insolvency Act, 1920 (5 of 1920), or under section 230 of the Companies Act, 1956 (1 of 1956), are to be paid in priority to all other debts in the distribution of the property of the insolvent or the assets of a company being wound up, as the case may be.
-
-**Citation candidates**
-
-- [[Provisions/central/1909-the-presidency-towns-insolvency-act-377dcee92d-85508f08fb31#Provision 49]]
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 61]]
 
 ## Provision 11A
 

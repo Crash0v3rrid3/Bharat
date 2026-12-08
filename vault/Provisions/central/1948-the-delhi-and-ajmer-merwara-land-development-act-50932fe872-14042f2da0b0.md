@@ -231,10 +231,6 @@ CHAPTER IV Control over Forests and Lands not being the Property of Government
 31. Application of Chapter V, Act XVI of 1927 to Ajmer.—Without prejudice to the provisions of sub-section (3) of section 1 of the Indian Forest Act, 1927, the provisions of Chapter V of that Act shall apply to the State of Ajmer as they apply to the State of Delhi.
 CHAPTER V Supplementary
 
-**Citation candidates**
-
-- [[Statutes/central/1927-the-indian-forest-act-89876072ac-462a2140c652]]
-
 ## Provision 32
 
 32. Power to make rules.—(1) The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.

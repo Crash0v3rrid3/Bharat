@@ -47,6 +47,9 @@ Provided that there shall be seven or more members for the purposes of registrat
 (viii) Written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part.
 (3) An affidavit, duly notarised, from all the members or partners providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as Limited Liability Partnership.
 (4) The list of members and directors and any other particulars relating to the company which are required to be delivered to the Registrar shall be duly verified by the declaration of any two or more proposed directors, or two or more designated partners of the Limited Liability Partnership
+
+## Provision 4
+
 4. Obligation of companies seeking registration to make publication.- (1) For the purpose of clause (b) of section 374 of the Act, every ‘company’ seeking registration under the provision of Part I of Chapter XXI shall publish an advertisement about registration under the said Part, seeking objections, if any within twenty one clear days from the date of publication of notice and the said advertisement shall be in Form No.URC. 2, which shall be published in a newspaper and in English and in the principal vernacular language of the district in which Limited Liability Partnership is in existence and circulated in that district.
 (2) A copy of the notice, as published and the copy of the notice served on Registrar (LLP) along with proof of service, shall be attached with Form No.URC. 1.
 (3) The Registrar shall, after considering the application and the objections, if any, received by him within thirty days from the date of publication of advertisement, and after ensuring that the company has addressed the objections, suitably decide whether the registration should or should not be granted.
@@ -103,9 +106,4 @@ Provided that if the assets of the existing company during the immediately prece
 1. ___________
 2. ___________
 RENUKA KUMA
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 366]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 374]]
 

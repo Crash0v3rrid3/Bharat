@@ -29,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. Subs. by the A.0. 1950, for the words “the Central”.
 STATE AMENDMENT HIMACHAL PRADESH. -In sub-section 6 of Sec. 5 for the words “if he is a member of Parliament”, the words “if he has attained the age of 65 years or is a member of Parliament” shall be substituted.
 1. Vide H.P. Act No. 10 of 1990, Sec. 2 (w.e.f. 13th July, 1990).
+
+## Provision 6
+
 6. INTER-STATE AGREEMENT TO EXTEND BOARD'S JURISDICTION TO ANOTHER STATE. -
 (1) Subject to the provisions of this section, the Government of any State may, after it has issued a notification under sub-section (4) of Sec. 1, in lieu of constituting a Board under Sec. 5 enter into an agreement with the Government of a contiguous State to provide that the Board constituted for the latter State shall exercise the functions of a Board under this Act in the former State
 (2) Subject to such modifications (being of a character not affecting the general operation of the agreement) of the terms of the agreement as may from time to time be agreed upon by the State Governments concerned, an agreement entered into under this section shall be for a period of not less than twenty-five years but may be determined earlier by mutual consent.
@@ -38,6 +41,9 @@ STATE AMENDMENT HIMACHAL PRADESH. -In sub-section 6 of Sec. 5 for the words “i
 (c) Generally make such incidental, supplementary or ancillary provisions, not inconsistent with this Act, as may be deemed necessary or expedient for giving effect to the agreement.
 STATE AMENDMENT PONDICHERRY.-In Sec, q (2) and (3)for the words “State Governments” substitute the word “Governments”.
 1. Vide French Establishment A.L.O. 1954 as amended by S.R.O. 2168-A. dated 29th June, 1957.
+
+## Provision 7
+
 7. EFFECT OF INTER-STATE AGREEMENT.-Where an agreement is entered into under Sec. 6, the participating State Governments shall, by notification in the Official Gazettes, declare a date on which the agreement shall come into force, and on and after that date-
 (a) The Board constituted for the one State shall have all the powers and duties of a Board under this Act in respect of both States as if they constituted a single State;
 (b) References in this Act to-
@@ -48,17 +54,26 @@ STATE AMENDMENT PONDICHERRY.-In Sec, q (2) and (3)for the words “State Governm
 1. Subs. by Act 30 of 1966, Sec. 3. For Cl. (b) (w.e.f. 16th September, 1966).
 STATE AMENDMENT PONDICHERRY.-In Sec. 7 (I)for the words “State Governments” substitute the word “Government”.
 1. Vide French Establishment A.L.O. 1954 as amended by S.R.O. 2168-A, dated 29th June, 1957.
+
+## Provision 8
+
 8. TERM OF OFFICE AND CONDITIONS FOR RE-APPOINTMENT OF MEMBERS OF THE BOARD.-The Chairman and other members of the Board shall hold office for such period, and shall be eligible for re-appointment under such conditions, as may be prescribed-
 1. Subs. by Act 57 of 1949, Sec. 5, for Sec. 8 (w.e.f. 21st December, 1949).
 STATE AMENDMENT KARNATAKA. -In Sec. 8 of the principal Act, -
 (1) After the words “the Chairman and other members of the Board shall”, a comma and the words “subject to the pleasure of the State Government” shall be deemed always to have been inserted:
 (2) At the end, the following shall be inserted, namely, -“They shall exercise such powers and perform such functions and be paid such remuneration and allowances and be governed by such conditions for service as the State Government may, from time to time, by general or special order, determine”
 1. Vide Knt. Act No. 46 of 1986, Sec. 2.
+
+## Provision 9
+
 9. MEMBERS NOT TO HOLD INTEREST IN CERTAIN CONCERNS. --.
 (l) A member of the Board shall, prior to his appointment, give to the State Government intimation of, and shall, before taking charge of his office, sell or divest himself of, any interest which he may have for his own benefit whether in his own name or otherwise in any firm or company carrying on the business of supplying electricity or any fuel for the generation of electricity, or of the manufacture, sale or hire of machinery, plant, equipment, apparatus or fitting for the generation, transmission, distribution or use of electricity, or any interest in the managing agency or shares or securities of any such company; and it shall not be lawful for a member of the Board, so long as he holds office, to acquire or purchase any such interest in any such firm or company and it' he, under any will or by succession or gift becomes entitled for his own benefit to any such interest, he shall sell the same within three months after becoming so entitled thereto; and he shall also, within three months, sever any connection he may have and cease to have any interest, direct or indirect, in any such concern.
 (2) Nothing contained in-sub-section (1) shall prevent a member from acquiring or holding any share or interest in any firm or company other than a firm or company mentioned in sub-section (1):
 Provided that if the Board has entered into, or is about to enter into any contract or agreement with any such firm or company in which a member holds any share or interest, he shall disclose the fact and nature of such interest and he shall not be entitled to vote on any decision of the Board relating to such contract or agreement.
 (3) A disclosure referred to in the proviso to sub-section (2) shall forthwith be recorded in the minutes of the Board and communicated to the State Government and the State Government may thereupon give such directions as it may deem proper.
+
+## Provision 10
+
 10. REMOVAL OR SUSPENSION OF MEMBERS. -
 (1) The State Government may suspend from office for such period as it thinks fit or remove from office any member of the Board who, -
 (a) Is found to be a lunatic or becomes of unsound mind; or
@@ -77,27 +92,59 @@ Provided that if the Board has entered into, or is about to enter into any contr
 1. Section 10 renumbered as subsection (1) thereof by act 101 of 1956, Sec. 5 (w.e.f. 30th December 1956).
 2. Subs. by the A.0. 1950, for “the Central”.
 3. Subs. by Act 101 of- 1956. Sec. 5, for Cl. (e) (w.e.f. 30th December 1956).
-4. Ins. by ibid. Sec. 5, for sub-sections (2) to (5). 10-A. POWER OF STATE, GOVERNMENT TO DECLARE CERTAIN TRANSACTIONS VOID. -
-(1) The State Government may declare void any transaction in connection with which a member has been removed under sub-clause (iii) of- Cl. (e) of sub-section (1) of Sec. 10 after considering the report on the facts of the case made to it by a District Judge nominated by it in this behalf.
-(2) A District Judge nominated under sub-section (1) shall, before making his report under that sub-section, to the State Government in relation to any transaction, give all parties interested in the transaction a reasonable opportunity of being heard.
-(3) Where a transaction is declared void under this section, it shall not be enforceable by any party to the transaction but the provisions of Sec. 65 of The Indian Contract Act, 1872 (9 of 1872), shall, so far as may be, apply to such transaction as they apply to an agreement which is discovered to be void or a contract which becomes void.
-(4) The decision of the State Government declaring any transaction void under this section shall be final and shall not be called in question in any Court.
-1. Ins. by ibid. Sec. 6 (w.e.f. 30th December 1956).
+
+## Provision 11
+
 11. TEMPORARY ABSENCE OF MEMBERS. -If the Chairman or any other member of the Board is by infirmity or otherwise rendered temporarily incapable of carrying out his duties or is absent on leave or otherwise in circumstances not involving the vacation of his appointment, the State Government may appoint another person to officiate for him and carry out his functions under this Act or any rule or regulation made there under.
+
+## Provision 12
+
 12. INCORPORATION OF BOARD. -The Board shall be a body corporate by the name notified under sub-section (1) of Sec. 5, having perpetual succession and a common seal, with power to acquire and hold property both moveable and immovable, and shall by the said name sue and be sued. 12-A. BOARD MAY HAVE CAPITAL STRUCTURE. –
 (1) The State Government may, if it considers expedient so to do, by notification in the Official Gazette, direct that the Board shall, with effect from such date as may be specified in the notification, be a body corporate with such capital, not exceeding ten crores of’ rupees, as the State Government may specify from time to time.
 (2) The State Government may, from time to time, with the approval of the State Legislature, increase the maximum limit of the capital referred to in sub-section (1) to such extent as that Government may deem fit, so, however, that the increased maximum limit of capital aforesaid shall not exceed the amount representing the aggregate of the outstanding loans of the Board.
 (3) Such capital may be provided by the State Government, from time to time, after due appropriation made by the State Legislature by law for the purpose and subject to such terms and conditions as may be determined by the Government.
 1. Ins by Act 23 of 1978, Sec. 4 (w.e.f. 3rd June, 1978).
+
+## Provision 13
+
 13. AUTHENTICATION OF ORDERS AND OTHER INSTRUMENTS OF THE BOARD. - All orders and decisions of the Board shall be authenticated by the signature of the Chairman or any other member authorized by the Board in this behalf, and all other instruments issued by the Board shall be authenticated by the signature of such member or officer of the Board as may in like manner be authorized in this behalf.
+
+## Provision 14
+
 14. MEETINGS OF THE BOARD. -
 (1) The Board shall hold ordinary meetings at such intervals as may be provided in the regulations; and a meeting may be convened by the Chairman at any other time for the transaction of urgent business.
 (2) The number of members necessary to constitute a quorum at a meeting shall be such as may be provided in the regulations.
+
+## Provision 15
+
 15. APPOINTMENT OF STAFF. -The Board may appoint a Secretary and such other officers and employees as may be required to enable the Board to carry out its functions under this Act:
 Provided that the appointment of the Secretary shall be subject to the approval of the State Government.
 1. Subs. by Act 23 of 1978, Sec. 5, for the word “servants” (w.e.f. 3rd June, 1978).
 2. Ins. by Act 101 of 1956, Sec. 7 (w.e.f. 30th December, 1956).
 STATE AMENDMENT UTTAR PRADESH. -In Sec. 15 of the Electricity (Supply), Act, 1948, as amended in its application to Uttar Pradesh, hereinafter in this Chapter referred to as the principal Act, after the existing proviso, the following proviso shall be inserted and be deemed always to have been inserted, namely:-“Provided further that the Board may, by regulations, delegate its power of appointment under this section to the Chairman or, any member of the Board or to any other officer or authority subordinate to it”
+
+## Provision 16
+
+16. STATE ELECTRICITY CONSULTATIVE COUNCIL. -
+(l) The State Government shall constitute a State Electricity Consultative Council for the State, and in cases to which Sees. 6 and 7 apply, the State Governments concerned shall constitute such one or more State Electricity Consultative Council or Councils and for such areas as they may by agreement determine.
+(2) The State Electricity Consultative Council shall consist of the members of the Board and, if there are any Generating Company or Generating Companies operating in the State, one representative of the Generating Company or each of the Generating Companies, to be nominated by the Generating Company concerned, and such other persons being not less then eight and not more than fifteen as the State Government or the State Governments concerned may appoint after consultation with such representative or bodies representative of the following interests as the State Government or the State Governments concerned thinks or think fit, that is to say, local self-government, electricity supply industry, commerce, industry, transport, agriculture, labour employed in the electricity supply industry and consumers of electricity, but so that there shall be at least one member representing each such interest in the Council.
+(3) The Chairman of the Board shall be ex-officio Chairman of the State Electricity Consultative Council.
+(4) The State Electricity Consultative Council shall meet at least once in every three months.
+(5) The functions of the State, Electricity Consultative Council shall be as follows:
+(i) To advise the Board and the Generating Company or Generating Companies, if any, operating in the State on major questions of policy and major schemes:
+(ii) To review the progress and the work of the Board and the Generating Company or Generating Companies, if any, operating in the State from time to time;
+(iii) To consider such other matters as the Board and the Generating Company or Generating Companies, if any, operating in the State may place before it; and
+(iv) To consider such matters as the State Government may by rules prescribe.
+(6) The Board shall place before the State Electricity Consultative Council the annual financial statement and supplementary statement, if any, and shall take into (Consideration any comments made on such statement in the said Council before submitting the same to the State Government under Sec. 6 1.
+1. Subs. by Act 101 of 1956, Sec. 8, for the words “State Electricity Council” (w.e.f. 30th December, 1956).
+2. Omitted by Sec. 4, ibid., (w.e.f. 15th October, 1991).
+3. 3. Subs. by Act 115 of 1976, Sec. 9, for the words “the members of the Board” (w.e.f. 8th October, 1976).
+4. Subs. by Act 30 of 1966, Sec. 4, for the word “seven” (w.e.f 16th September, 1966).
+5. Subs. by Act 101 of 1956, Sec. 8, for the word “and labour employed in the electricity supply industry” (w.e.f. 30th December. 1956).
+6. Subs by Act 101 of 1956, Sec. 8., for the words “State Electricity Council” (w.e.f. 30th December, 1956),
+7. Subs. by Act 115 of 1976, Sec. 9 for the words “the Board” (w.e.f. 8tb October, 1976).
+8. Subs. by Act 101 of 1956, Sec. 8 for the word and labour employee in the Electricity Supply industry” (w.e.f. 30th December, 1956.
+9. Subs. by Act 30 of 1966, Sec. 4, for sub-section (6) (w.e.f. 16th September 1966).
 
 ## Provision 17
 
@@ -136,6 +183,9 @@ Provided that the Board shall not, -
 (3) For the purposes of sub-section (1) “absolute right of veto” means an unqualified right vested in a licensee by virtue of any law, licence or other instrument whereby a bulk-licensee is prevented from supplying electricity in any specified area without the consent of the licensee in whom the right of veto vests.
 (4) If any question arises under sub-section (1) as to the reasonableness of the terms or conditions or time therein mentioned, it shall be determined by arbitration as provided in Sec. 76.
 1. Ins. by Act 30 of 1966. Sec. 5 (w.e.f. 16th September, 1966).
+
+## Provision 20
+
 20. POWERS TO THE BOARD TO ENGAGE IN CERTAIN UNDERTAKINGS.-The Board may, in accordance with any “regulations made in this behalf, manufacture, purchase. Sell or let on hire on the execution of a hire-purchase agreement or otherwise, any electric machinery, control-gear, fittings, wires or apparatus for lighting, heating, cooling, or motive power or for any other purpose for which electricity can or may be used', or any industrial or agricultural machinery operated by electricity, and may install, connect, repair, maintain or remove such fittings, wires, apparatus, machinery or control-gear and in respect thereof demand and take such remuneration or rents and charges and make such terms and conditions as it deems fit.
 (2) The Board may maintain shops and show-rooms for the display, sale or hire of fittings, wires, apparatus and machinery as aforesaid, conduct displays, exhibitions and demonstrations thereof, and generally do all things, including advertising, incidental to the sale and hire of such fittings, wires, apparatus and machinery and to the promotion and encouragement of the use of electricity.
 (3) The Board shall show separately in its accounts moneys received and expended by it in connection with any undertakings in which it engages under this section. 20-A. LEASING OUT, ETC. OF GENERATING STATIONS. --The State Government may, in respect of any generating station owned by it (including transmission lines and other works connected therewith) make arrangements with the Board or a Generating Company for its operation and maintenance on such terms and conditions as may be agreed upon between the State Government and the Board or the Generating Company, as the case may be.
@@ -144,15 +194,30 @@ Provided that where any such measures relate to source of water- power already o
 1. Subs. by Sec. 13, ibid. For the words “The Board may” (w.e.f'. 8th October. 1976).
 2. Subs. by ibid. Sec. 13. For the words “in the opinion of the Board” (w.e.f. 8th October. 1976).
 3. Ins. by ibid, Sec. 13 (w.e.f. 8th October, 1976).
+
+## Provision 22
+
 22. POWER TO BOARD TO CONDUCT INVESTIGATIONS. -Subject so far as the Provisions of this section relate to water power to the previous approval of the State Government, the Board may at its own expense conduct such investigations, experiments and trials as it thinks fit for the improvement of the methods of transmission, distribution and supply of electricity or of the utilisation of fuel, water-power or other means of generating electricity, and may establish and maintain laboratories for the testing and standardisation of electrical instruments and equipment.
+
+## Provision 23
+
 23. 23. LOANS BY BOARD TO LICENSEES. -
 (l) Subject to any regulation made in this behalf, the Board may grant loans or advances to any licensee for the purposes of his undertaking on such terms as the Board thinks proper.
 (2) The Board in the discharge of its functions may call upon a licensee to expand his undertaking and offer to advance to him a loan on such terms and conditions as it may deem proper for such expansion, and if the licensee refuses, fails or neglects to accept the loan from the Board on the terms and conditions offered or to raise a loan from other sources or to employ his own funds * * * for purposes of such expansion and to carry out such expansion, the Board may, after having the licensee six months' notice in writing, purchase his undertaking.
 1. The words “on terms similar to terms offered by the Board” omitted by Act 101 of 1956, Sec. 9 (w.e.f. 30th December 1956).
+
+## Provision 24
+
 24. POWER TO BOARD TO CONTRIBUTE TO CERTAIN ASSOCIATIONS. -The Board may, subject to any regulations made in this behalf,-
 (1) Pay such subscriptions as it thinks fit to any association for the promotion of the common interest of persons engaged in the generation, distribution and supply of electricity and the members of which consist mainly of such persons;
 (2) Contribute such sums as it thinks fit to the funds of any recognised society the object of which is to foster the development and use of electricity or promotion of knowledge and research in respect of electricity or electrical appliances.
+
+## Provision 25
+
 25. CONSULTING ENGINEERS. -The Board may, subject to such conditions as may be prescribed, from time to time appoint qualified persons to be consulting engineers to the Board and pay them such remuneration as it thinks proper.
+
+## Provision 26
+
 26. BOARD TO HAVE POWERS AND OBLIGATIONS OF LICENSEE UNDER ACT 9 OF 1910. -Subject to the provisions of this Act, the Board shall, in respect of the whole State, have all the powers and obligations of a licensee under The Indian Electricity Act, 19 10 (9 of 19 1 0), and this Act shall be deemed to be the licensee of the Board for the purposes of that Act:
 Provided that nothing in Sees. 3 to I 1, subsections (2) and (3) of Sec. 21 and Sec. 22, sub-section (2) of Sec. 22-A and Secs. 23 and 271 of that Act or in CIS. I to V, Cl. VII and Cls. IX to XII of the Schedule to that Act relating to the duties and obligations of a licensee shall apply to the Board:
 Provided further that the provisions of Cl. VI of the Schedule to that Act shall apply to the Board in respect of that area only where the Board has laid distribution mains and the supply of energy through any of them has commenced.
@@ -166,21 +231,8 @@ STATE AMENDMENT UTTAR PRADESH. -In Sec. 26 of The Electricity (Supply) Act, 1948
 (b) That, in case of a larger amount of current being transmitted by it, the loss of pressure will seriously affect the efficiency of the supply to other consumers in the vicinity. The licensee may refuse to accede to the requisition for such reasonable period, not exceeding three years, as such Inspector may think sufficient for the purpose of amending the distributing main or laying down or placing a further distributing main,”
 (c) After the fourth proviso thereto, the following proviso shall be inserted namely: “Provided, fifthly, that the Board may with the approval of the State Government prepare a scheme for an area providing for the supply of electricity for the Purposes of agricultural operations on priority basis subject to the conditions of payment of priority charges either in a lump sum or in such installments as may be specified in the scheme, and where such scheme is prepared, the person making the requisition for the supply of energy in accordance with the terms of the scheme shall be entitled to supply of energy on priority basis within three months from the making of the requisition and to continuance of such supply save in so far as the Board is prevented, from doing so by cyclones, floods, storms or other occurrences beyond its control, and subject further to any Fostering in accordance with the terms of the scheme.”
 
-## Provision 4
+## Provision 27
 
-4. Vide the Electricity Laws (Uttar Pradesh Amendment). Act. 1974 (36 of 1974), Sec. 6. 26-A. APPLICABILITY OF THE PROVISIONS OF ACT 9 OF 1910 TO GENERATING COMPANY. –
-(1) Notwithstanding anything contained in sub-section (2), nothing in The Indian Electricity Act, 1910 (9 of 1910)”, shall be deemed to require a Generating Company to take out a licence under that Act, or to obtain sanction of the State Government for the purpose of carrying on any of its activities.
-(2) Subject to the provisions of this Act, Sees. 12 to 19 (both inclusive) of The Indian Electricity Act, 1910 (9 of 19 1 0), and Cls. XIV to XVII (both inclusive) of the Schedule thereto, shall, as far as may be, apply in relation, to a Generating Company as they apply in relation to a licensee under that Act (hereafter in this section referred to as the licensee) and in particular a Generating Company may, in connection with the performance of its duties, exercise-
-(a) All or any of the powers conferred on a licensee by subsection (1) of Sec. 12 of The Indian Electricity Act, 1910 (9 of 19 10), as if, -
-(i) The reference therein to licensee were a reference to t e Generating Company;
-(ii) The reference to the terms and conditions of licence were a reference to the provisions of this Act to the articles of association of the Generating Company; and
-(iii) The reference to the area of supply was a reference to the area specified under sub-section (3) of Sec. 15-A in relation to the Generating Company;
-(b) All or any of the powers conferred on a licensee by sub-section (1) of Sec. 14 of the Indian Electricity Act, 19 10 (9 of 19 1 0), as if-
-(i) The references therein to licensee were references to the Generating Company; and
-(ii) The Generating Company had the powers of a licensee under the said Act.
-(3) The provisions of Sec. 30 of the Indian Electricity Act, 1910 (9 of 19 1 0) shall not apply to the transmission or use of energy by a Generating Company.
-(4) For the removal of doubts, it is hereby declared that Sees. 31 to 34 (both inclusive) of The Indian Electricity Act, 1910 (9 of 19 1 0), shall apply to a Generating Company.
-1. Ins, by Act I 1 5 of 1976, Sec. 14 (w.e.f. 8th October, 1976).
 27. OTHER FUNCTIONS. OF 'THE BE BOARD OR A GENERATING COMPANY. - The Board or a Generating Company shall have such further powers and duties as are provided in this Act.
 1. Subs. by Act 115 of 1976, Sec. 15, for the words’ The Board” (w.e.f. 8th October, 1976).
 STATE AMENDMENT PUNJAB, HARYANA AND CHANDIGARH. -After Sec. 27, the following section shall be inserted, name L-41-“27-A. Transfer of electrical work of Bhakra-Nangal Project to Board. -Notwithstanding anything contained in this Act, the State Government of Punjab (hereinafter referred to as the State Government), may transfer to the Board, for the purposes of this Act, its rights and interests relating to the management and control of the electrical portion of the Bhakra-Nangal Project and all work connected therewith, including common pool works and works, if any, undertaken by the State Government on behave of the Government of Rajasthan, and on such transfer the Board shall assume the control and management of such rights and interests subject to the terms of any agreement relating to common pool works as may have been or may be executed in that behalf by the State Government with the Government of Rajasthan.
@@ -197,6 +249,9 @@ CHAPTER V
 THE WORKS AND TRADING PROCEDURE OF THE BOARD AND
 THE GENERATING COMPANY
 1. Subs. by Act 115 of 1976, Sec. 16, for the former heading (w.e.f 8th October, 1976).
+
+## Provision 28
+
 28. PREPARATION AND SANCTIONING OF SCHEMES. -
 (1) For the efficient performance of its duties under this Act, the Board or a Generating Company, as the case may be, may prepare one or more schemes, relating to the establishment or acquisition of generating stations, tie-lines, substations or transmission lines as are referred to in Cl. (e) of Sec. 18 or Cl. (c) of sub-section (1) of Sec. 18-A as the case may be.
 (2) The Board or, as the case may be, the Generating Company which has prepared a scheme may, sanction such scheme either generally or in respect of any part of the area specified in the scheme and where a scheme has been sanctioned in respect of any part of the area such scheme subsequently be sanctioned in respect of any other part of that area:
@@ -204,17 +259,9 @@ Provided that where the scheme is of the nature referred to in sub-section (1) o
 (3) Every scheme sanctioned under this section shall be published in the Official Gazette and in such local newspapers as the Board or, as the case may be, the Generating Company may consider necessary.
 1. Subs by Sec. 17, ibid, for Secs. 28 and 29 (w.e.f. 8th October, 1976).
 2. Ins by Act 48 of 1984, Sec. 2 (w.e.f. 1st October, 1984).
-29. SUBMISSION OF SCHEMES FOR CONCURRENCE OF AUTHORITY ETC.-
-(1) Every scheme estimated to involve a capital expenditure exceeding such sum, as may be fixed by the Central Government, from time to time, by notification in the Official Gazette, shall, as soon as may be after it is prepared, be submitted to the Authority for its concurrence.
-(2) Before finalisation of any scheme of the nature referred to in sub-section (1) and the submission thereof to the Authority for concurrence, the Board, or as the case may be, the Generating Company shall cause such scheme, which among other things shall contain the estimates of the capital expenditure involved, salient features thereof and the benefits that may accrue there from, to be published in the Official Gazette of the State concerned and in such local newspapers as the Board or the Generating Company may consider necessary along with a notice of the date, not being less than two months after the date of such publication, before which licensees and other persons interested may make representations on such scheme.
-(3) The Board or, as the case may be, the Generating Company may, after considering the representations, if any, that may have been received by it and after making such inquiries as it thinks fit, modify the scheme and the scheme so finally prepared (with or without modifications) shall be submitted by it to the Authority along with the representations.
-(4) A copy of the scheme finally prepared by the, Board or, as the case may be, the Generating Company under sub-section (3) shall be forwarded to the State Government or State Governments concerned:
-Provided that where the scheme has been prepared by a Generating Company in relation to which the Central Government is the competent Government or one of the competent Governments, a copy of the scheme finally prepared shall be forwarded also to the Central Government.
-(5) The Authority may give such directions as to the form and contents of a scheme and the procedure to be followed in, and any other matter relating to, the preparation, submission and approval of such scheme, as it may think fit.
-(6) In respect of any scheme submitted to the Authority for its concurrence under sub-section (1), the Board or, as the case may be, the Generating Company shall, if required by the Authority so to do, supply any information incidental or supplementary to the scheme within such period being not less than one month, as may be specified by the Authority.
-1. Subs. by Act 115 of 1976, Sec. 17.
-2. Subs. by Act 50 of 199 1, Sec, 6 (w.e.f. 15th October 1991).
-3. Subs. by Act 50 of 199 1, Sec. 6 (w.e.f. 15th October, 1991).
+
+## Provision 30
+
 30. MATTERS TO BE CONSIDERED BY THE AUTHORITY. - The Authority shall, before concurring in any scheme submitted to it under sub-section
 (1) of Sec. 29 have particular regard to, whether or not in its opinion. -
 (a) Any river-works proposed * * * will prejudice the prospects for the best ultimate development of the river or its tributaries for power-generation, consistent with the requirements of irrigation, navigation and flood-control, and for this purpose the Authority shall satisfy itself, after consultation with the State Government, the Central Government, or such other agencies as it may deem appropriate, that an adequate study has been made of the optimum location of dams and other river works;
@@ -229,23 +276,44 @@ Provided that where the scheme has been prepared by a Generating Company in rela
 3. Subs. by ibid. for the words “shall satisfy itself' (w.e.f. 8th October 1976).
 4. Ins. by Act 115 of 1976, Sec. 18 (w.e.f. 8th October, 1976).
 5. Added by Act 50 of 1991, Sec. 7 (w.e.f. 15th October, 1991).
+
+## Provision 31
+
 31. CONCURRENCE OF AUTHORITY TO SCHEME SUBMITTED TO IT BY BOARD OR GENERATING COMPANY.-
 (l) Where a scheme is submitted to the Authority under sub-section (1) of Sec. 29, the Authority may, having regard to the matters referred to in Sec. 30, either concur in the scheme without modification or require the Board or, as the case may be, the Generating Company to modify the scheme in such manner as the Authority specifies in the requisition so as to ensure that the scheme conforms to the national power policy evolved by the Authority in pursuance of the provisions contained in Cl. (i) of sub-section (1) of Sec. 3 and in either case the Authority shall also communicate its decision to the State Government or State Governments concerned:
 Provided that where the scheme was submitted for concurrence by a Generating Company in relation to which the Central Government is competent Government or one of the competent Governments the decision shall be communicated also to that Government.
 (2) Where under sub-section (1) the Authority requires that a scheme may be modified, the Board or, as the case may be, the Generating Company may prepare a revised scheme in accordance with such requisition and submit it to the Authority for concurrence, and thereupon the Authority shall, if satisfied that the revised scheme complies with the requisition, concur in the same.
 1. Subs. by Act 115 of 1976. Sec. 19, for Secs. 31. 32 and 33 (w.e.f. 8th October, 1976).
 2. Subs. by Act 50 of 1991, Sec. 8 (w.e.f. 15th October, 1991).
+
+## Provision 32
+
 32. POWER TO ALTER OR EXTEND SCHEMES.-The Board or, as the case may be, the Generating Company may, from time to time, alter or extend a scheme by a supplementary scheme prepared in the manner specified in Sec. 3 1:
 Provided that any alterations or extensions of a scheme which are, in the opinion of the Board or, as the case may be, the Generating Company, minor in character may be made without preparing a supplementary scheme:
 Provided further that where any alteration or extension of the nature referred to in the first proviso is made in respect of a scheme concurred in by the Authority, details of such alteration or extension shall be intimated to, the Authority as soon as may be after such alteration or extension is Trade.
+
+## Provision 33
+
 33. PROVISIONS APPLICABLE TO SCHEME PREPARED BY STATE GOVERNMENTS. -The provisions of Sees. 28 to 32 (both inclusive) shall, so far as may be, apply also in relation to a scheme prepared by a State Government for the generation, transmission or distribution of electricity.
+
+## Provision 34
+
 34. CONTROLLED STATIONS. -
 (1) Where a generating station situate within an area for which a scheme is in force has been designated in the scheme as a controlled station, the relations between the Board and the licensee owning the station shall, subject to any arrangements agreed under Sec. 47, be regulated by the provisions of the First Schedule.
 (2) Notwithstanding anything contained in this Act or any scheme made there under, no generating station owned by a Generating Company shall be designated as a controlled station.
 1. Section 34 re-numbered as sub-section (1) thereof by Act 115 of 1976, Sec. 20 (w.e.f. 8th October, 1976).
 2. Ins. by Sec. 20, bid. (w.e.f. 8th October 1976).
+
+## Provision 35
+
 35. SUPPLY BY THE BOARD TO LICENSEES OWNING GENERATING STATIONS. -The Board may at any time declare to a licensee owning a generating station, other than a controlled station, situate within an area for which a scheme is in force that it is ready to make a supply of electricity available to the licensee for the purposes of his undertaking, and thereupon, but without prejudice to the provisions of Sec. 47, the provisions of the Second Schedule shall apply in respect of the relations between the Board and the said licensee.
+
+## Provision 36
+
 36. POWER TO BOARD TO CLOSE DOWN GENERATING STATIONS. -The Board may at any time declare to a licensee owning a generating station situate within an area for which a scheme is in force that the station shall be permanently closed down, and thereupon but without prejudice to the provisions of Sec. 47, where the station is a controlled station the provisions of Part III of the First Schedule, or in other cases the provisions of the Third Schedule, shall apply in respect of the relations between the Board and the said licensee with reference to the station to be closed down.
+
+## Provision 37
+
 37. PURCHASE OF GENERATING STATIONS OR UNDERTAKING OR MAIN TRANSMISSION LINES BY THE BOARD. -
 (l) Where under the First or Third Schedule any generating station or undertaking is to be purchased by the Board, or where a sanctioned scheme provides for the purchase by the Board of a main transmission line belonging to any licensee, -
 (a) The generating station or undertaking from such date of purchase as may be fixed under the appropriate Schedule, or the main transmission line from such date of purchase as the Board shall, by notice in writing given not less than one month before the said date, intimate to the licensee, shall vest in the Board free, save as provided in sub-section (2), from any debt, mortgage, lien or other similar obligation of the licensee or attaching to the station or undertaking or line, as the case may be, and any such debt, mortgage, lien or obligation shall, save as aforesaid, attach to the purchase-money in substitution of the station or undertaking or line:
@@ -256,7 +324,13 @@ Provided that notwithstanding any agreement to the contrary the licensee shall p
 (3) Notwithstanding anything contained elsewhere in this Act, -
 (i) Where any generating station purchased by the Board under this Act contains any plant or apparatus which, while the station was in operation, were used jointly for the purposes of generation and transmission or distribution or wholly for the purposes of transmission or distribution, then unless otherwise agreed between the Board and the licensee, such plant or apparatus shall not be purchased by the Board but shall remain the property of the licensee,
 (ii) Where under the provisions of Sec. 28 a scheme provides for the purchase of any main transmission line belonging to any licensee the Board shall not exercise the powers of acquisition thereby afforded without the prior consent of the licensee, which consent shall not be unreasonably withheld.
+
+## Provision 38
+
 38. PROVISION OF NEW GENERATING STATIONS. -Rep. by the Electricity (Supply) Amendment Act, 1976 (115 of 1976), Sec. 21 (w.e.f. 8th October, 1976).
+
+## Provision 39
+
 39. OPERATION OF BOARD’S GENERATING STATIONS. -
 (1) Where the Board itself establishes a new generating station or acquire a generating station otherwise than for the purpose of closing it down, it shall operate the station itself, but the Board may with the sanction of the State Government, make arrangements with any licensee or other person for its operation, if in the opinion of the Board it is desirable so to do.
 (2) Where a Generating Company has been established having its activities wholly or partly in a State, the State Government may direct the Board to make over any generating station established or acquired by the Board to the Generating Company subject to such terms and conditions as may be specified in the direction and the Board shall comply with such direction:
@@ -266,6 +340,9 @@ Provided that where the Central Government is the competent Government or one of
 2. Ins. by Act I 1 5 of 1976, Sec. 22, (w.e.f. 8th October, 1976).
 3. Subs. by Act 50 of 199 1, Sec. 9 (w.e.f. 15th October, 199 1).
 4. Ins. by ibid.
+
+## Provision 40
+
 40. PROVISION REGARDING CONNECTIONS WITH MAIN TRANSMISSION LINES PURCHASED BY THE BOARD. -Where the Board has purchased a main transmission line and by reason of the user thereof by the Board any alteration or replacement of switch-gear or other apparatus of any licensee connected with the line becomes necessary the Board may in its discretion itself carry out such alteration or replacement at its own cost or defray the reasonable expenses incurred by the licensee in effecting such alteration or replacement and any question whether such alteration or replacement is necessary or whether the expenses incurred in connection therewith are reasonable shall, in default of agreement, be determined by arbitration as provided under Sec. 76.
 1. Ins by Act 30 of 1966, Sec. 10 (w.e.f. 16th September 1966).
 
@@ -276,6 +353,9 @@ Provided that where the Central Government is the competent Government or one of
 (2) The Central Transmission Utility or State Transmission Utility, as the case may be, may enter into an agreement with any transmission licensee for the exclusive use of the transmission system constructed, maintained and operated by the transmission licensee.
 (3) Where the Central Transmission Utility or the State Transmission Utility, as the case may be, considers it necessary to use for any purpose any transmission system or transmission line or main transmission line of a generating company or a licensee, it shall have power to use such lines to the extent to which the capacity thereof is surplus to the requirements of the generating company or the licensee on payment of charges calculated in accordance with the provisions of the Fifth Schedule.
 1. Subs. by the Act no. 22 of 1998, Sec. 10, dated 10th August 1998.
+
+## Provision 42
+
 42. POWERS TO BOARD FOR PLACING WIRES, POLES, ETC.-
 (1) Notwithstanding anything contained in Sees. 12 to 16, 18 and 19 of the Indian Electricity Act, 1910 (9 of 19 10), but without prejudice to the requirements of Sec. 17 of that Act where provision in such behalf is made in a sanctioned scheme, the Board shall have, for the placing of any wires, poles, wall-brackets, stays apparatus and appliances for the transmission and distribution of electricity, or for the transmission of telegraphic or telephonic communications necessary for the proper co-ordination of the works of the Board, all the powers which the telegraph authority possesses under Part III of the Indian Telegraph Act, 1885 (13 of 1885) with regard to a telegraph established or maintained by the Government or to be so established or maintained:
 Provided that where a sanctioned scheme does not make such provision as aforesaid, all the provisions of Sees. 12 to 19 of the first mentioned Act shall apply to the works of the Board.
@@ -287,6 +367,81 @@ PERCHASE OR SALE OF ELECTRICITY UNDER CERTAIN CONDITIONS. -
 (1) The Board may enter into arrangements with any person producing electricity within the State for the purchase by the Board on such terms as may be agreed, of any surplus electricity which that person may be able to dispose of.
 (2) Where a sanctioned scheme so provides, the Board may, on such terms as may be agreed upon, enter into arrangements with any Government or person for the purchase or sale of electricity to be generated or used outside the State:
 Provided that the Board may not enter into such arrangements with any such Government or person without the consent of the State Government, or into arrangements with any such person without the consent of the Government of the State within which the electricity is to be generated or used. * * * * *
+
+## Provision 45
+
+45. POWER TO BOARD TO ENTER UPON AND SHUT DOWN GENERATING STATIONS IN CERTAIN CIRCUMSTANCES. -
+(l) If any licensee fails to close down his generating stations pursuant to a declaration of the Board under Sec. 36, or if any person establishes or acquires a new generating station or extends or replaces any plant or works in any generating station in contravention of Sec. 44, the Board may authorise any of its officers to enter upon the premises of such station and shut down the station or the plant or works, as the case may be, in respect of which the failure or contravention has occurred.
+(2) Any expenses incurred by the Board under this section shall be recoverable by it from the licensee or person concerned as an arrear of land revenue, and for such purpose the Board shall be deemed to be a public officer within the meaning of Sec. 5 of the Revenue Recovery Act, 1890 (I of 1890).
+(3) Any difference or dispute arising out of the provisions of this section shall be referred to the arbitration of the Authority.
+
+## Provision 46
+
+46. THE GRID TARIFF. -
+(1) A tariff to be known as the “Grid Tariff' shall, in accordance with any regulations made in this behalf, be fixed from time to time by the Board in respect of each area for which a scheme is in force, and tariffs fixed under this section may, if the Board thinks fit, differ for different areas.
+(2) Without prejudice to the provisions of Sec.47, the Grid Tariff shall apply to sales of electricity by the Board to licensees where so required under any of the First, Second and Third Schedules, and shall, subject as hereinafter provided, also be applicable to sales of electricity by the Board to licensees in other cases:
+Provided that if in any such other case it appears to the Board that, having regard to the extent of the supply required, the transmission expenses involved in affording the supply are higher than those allowed in fixing the Grid Tariff, the Board may make such additional charges as it considers appropriate.
+(3) The Grid Tariff shall be so framed as to include as part of the charge, and show separately a fixed kilowatt charges component and a running charges component:
+Provided that if in respect of any area the electricity to be sold by the Board is wholly or substantially derived from hydroelectric sources, the running charges component may be omitted.
+(4) The fixed kilowatt charges component in the Grid Tariff may be framed so as to vary with the magnitude of maximum demand.
+(5) Where only a portion of a licensee's maximum demand for the purposes of his undertaking is chargeable at the Grid Tariff, the price payable for that portion shall not be greater than the average price which would have been payable had the whole of the said maximum demand of the licensee been chargeable at the Grid Tariff.
+(6) The Grid Tariff may contain provisions for-
+(a) Adjustment of price having regard to the power factor of supply taken or the cost of, fuel or both;
+(b) A minimum charge related to a past or prospective demand of a licensee on the Board.
+(7) The Grid Tariff may contain such other terms and conditions, not inconsistent with this Act and the regulations, as the Board thinks fit.
+
+## Provision 47
+
+47. POWER TO BOARD TO MAKE ALTERNATIVE ARRANGEMENTS WITH LICENSEES. -Notwithstanding anything contained in Sees. 34 to 37 and sub-section (2) of Sec. 46 but subject to any regulations made in this behalf, the Board may make such arrangements as may be mutually agreed with any licensee whose area of supply is situated within an area for which a scheme is in force, in regard to the purchase or sale of electricity and the price thereof” or the purchase, operation or control of any generation station or main transmission line:
+Provided that in making any such arrangement the Board shall not show undue preference to any licensee.
+STATE AMENDMENT UTTAR PRADESH. -Substitution of Sec. 47-A by a new section. – For Sec. 47-A of the Principal Act, the following section shall be substituted and be deemed always to have been substituted, namely: “37-A. Security. -Notwithstanding anything in this act, and notwithstanding that no arrangements have been mutually agreed under Sec. 47 or that no regulations have been made in that behalf:
+(a) The Board shall not be bound to comply with any requisition to supply electricity to a licensee unless the licensee within fourteen days after the service on him by the Board of a notice in writing in that behalf, tenders to the Board security in such amount as is equivalent to the average charges for two months supply of electricity during the preceding financial year to the licensee (hereinafter referred to as the average charges), and where an amount in excess of the average charges is demanded by the Board as security, the Board shall determine the same after giving an opportunity of hearing to the licensee;
+(b) The Board shall be entitled to discontinue such supply if the licensee has not already given security, or if any security given by him has become invalid or insufficient, and such licensee fails to furnish security or to make up the security to a sufficient amount, as the case may be, within seven days after the service upon him of notice from the Board requiring him so to do.”
+1. Vide The Electricity Laws (Uttar Pradesh Amendment) Act, 1974 (36 of 1974), Sec. 7; published in the U.P. Gazette, Extraordinary dated 19th December 1974.
+
+## Provision 48
+
+48. POWER TO LICENSEE TO CARRY OUT ARRANGEMENTS UNDER THIS ACTS. - Where under any provision of this Act the Board is authorised or required to enter into arrangements with any licensee for any purpose, then notwithstanding anything contained in any law or in any licence, memorandum of association or other instrument regulating the constitution or powers of the licensee, it shall be lawful for the licensee to enter into and carry out any such arrangements.
+
+## Provision 49
+
+49. PROVISION FOR THE OF ELECTRICITY BY THE BOARD TO PERSONS OTHER THAN LICENSEES. -
+(1) Subject to the provisions of this Act and of regulations, if any made in this behalf, the Board may supply electricity to any person not being a licensee upon such terms and conditions as the Board thinks fit and may for the purposes of such supply frame uniform tariffs.
+(2) In fixing the uniform tariffs, the Board shall have regard to all or any of the following factors, namely:
+(a) The nature of the supply and the purposes for which it is required;
+(b) The coordinated development of the supply and distribution of electricity within the State in the most efficient and economical manner, with particular reference to such development in areas of not for the time being served or adequately served by the licensee;
+(c) The simplification and standardisation of methods and rates of charges for such supplies;
+(d) The extension and cheapening supplies of electricity to sparsely developed areas.
+(3) Nothing in the foregoing provisions of this section shall derogate from the power of the Board, if it considers it necessary or expedient to fix different tariffs for the supply of electricity to any person not being a licensee, having regard to the geographical position of any area, the nature of the supply and purpose for which supply is required and any other relevant factors.
+(4) In fixing the tariffs and terms and conditions for the supply of electricity, the Board shall not show undue preference to any person.
+1. Subs. by Act 30 of 1966, Sec. 11, for Sec. 49 (retrospectively) (w.e.f. 16th September, 1966).
+STATE AMENDMENTS KARNATAKA. -In Sec. 49 of the Electricity (Supply) Act, 1948 (Central Act 54 of 1948) (hereinafter referred to as Principal Act after sub-section
+(4) the following sub-sections shall be inserted, namely: “(5) The party to an agreement or any other arrangement entered into prior to the commencement of the Electricity (Supply) (Karnataka Amendment) Act, 1981, and providing for supply of electricity by the Board shall notwithstanding anything contained in the instrument of agreement or other arrangement or in any law including this Act, in force at such commencement, pay, in respect of electricity so supplied after such commencement, price (by whatever name called) calculated in accordance with the uniform tariff framed or modified from time to time, under sub-section (1) and applicable to the category to which such party belongs.
+(6) The party to any such agreement or arrangement entered into after the commencement of the Electricity (Supply) (Karnataka Amendment) Act, 1981, shall, notwithstanding anything contained in this Act, or in such agreement or other arrangement, pay, in respect of electricity supplied by the Board, price (by whatever name called) calculated in accordance with the uniform tariff framed or modified from time to time under sub-section (1) and applicable to the category to which such party belongs.
+(7) The uniform tariff framed under sub-section (1) I may, subject to sub-section (2), be modified from time to time by the Board.”
+
+## Provision 50
+
+50. BOARD NOT TO SUPPLY ELECTRICITY CERTAIN CIRCUMSTANCES. -Nothing contained in Sees. 34, 35 and 36 shall apply in any case where under Sec. 19; it is not permissible for the Board to supply electricity directly to a licensee owning a generating station; and nothing in Sees. 46, 47 and 49 shall empower the Board to supply electricity directly to any licensee or person to whom it is not otherwise entitled so to supply electricity.
+
+## Provision 51
+
+51. PROVISIONAL PAYMENTS. -Where the price to be paid for electricity by or to the Board under this Act cannot be finally ascertained until after the end of a year of account, the amount to be paid shall be ascertained as soon as practicable thereafter, but the party from whom the payment is due shall make to the other monthly payments on account of the net amounts due in accordance with estimates made for the purpose, subject to adjustment as soon after the end of the year of account as the actual liability can be ascertained.
+
+## Provision 52
+
+52. LOWER LIMIT OF POWER FACTOR IN SUPPLY BY BOARD. -Unless otherwise agreed between the Board and the licensee, no supply of electricity taken by a licensee from the Board under this Act shall be taken at an average power factor below 0.85 during the period of maximum demand of the licensee in any month, and in the event of the average power factor as aforesaid being lower than 0.85, the licensee shall within a reasonable time take such measures the cost of which shall not be borne by the Board, as may be necessary to raise it to a value not lower than
+0. 85.
+
+## Provision 53
+
+53. PROVISION OF ACCOMMODATION AND RIGHT OF WAY.-
+(1) Where the Board for the purposes of any arrangements which it has made with any licensee under this Act requires accommodation on, in, under or over the premises of the licensee for any works or apparatus to be provided by the Board, the licensee shall, if suitable and sufficient accommodation exists, grant such accommodation free of cost to the Board, or if such accommodation does not exist, it shall be provided upon such terms and conditions as may be agreed between the Board and the licensee.
+(2) The Board and any licensee shall each have a right of access at all times to his own property on, in, over and under the property of the other.
+
+## Provision 54
+
+54. POWER TO BOARD TO CONNECT METERS, ETC. TO APPARATUS OF LICENSEES. -The Board shall have power to connect with the apparatus of any licensee any such correct meters, switch-gear and other equipment as may be necessary to enable it to carry out the provisions of this Act, and such meters, switch-gear and other equipment shall, unless otherwise agreed, be provided and maintained by the Board at its own cost.
 
 ## Provision 55
 
@@ -304,12 +459,25 @@ Provided that pending the decision of the Authority, the directions of the Regio
 (10) Until the Central Commission is established, the Central Government and thereafter the Central Commission in the case of Regional Load Despatch Centre and until the State Commission is established, the State Government and thereafter the State Commission in the case of the State Load Despatch Centre of that State, may, by notification, specify the fees and charges to be paid to the Regional Load Despatch Centres and the State Load Despatch Centres, as the case may be, for undertaking the load despatch functions entrusted by the Central Government or by the State Government, as the case may be.
 (11) The provisions of sub-section (3) of Sec. 4-B shall apply in relation to any notification issued by the Central Government or the Central Commission as the case may be under sub-section (10), as they apply in relation to the rules made by that Government under Chapter 11.
 1. 1. Subs. by Act No. 22 of 1998, Sec.11, dated 10th August 1998.
+
+## Provision 56
+
 56. LEASES OF GENERATING STATIONS. -No licensee shall except with the previous approval in writing of the Board subject to any conditions which the Board may think fit to impose, enter into any arrangement whereby any generating station is to be let or held on lease by him, and any such arrangement entered into in contravention of this sub-section shall be void and of no effect.
+
+## Provision 57
+
 57. LICENSEE’S CHARGES TO CONSUMERS. -The provisions of the Sixth Schedule * * * shall be deemed to be incorporated in the licence of every licensee, not being a local authority-
 (a) In the case of a licence granted before the commencement of this Act, from the date of the commencement of the licensee's next succeeding year of account; and
 (b) In the case of a licence granted after the commencement of this Act, from the date of the commencement of supply, and as from the said date, the licensee shall comply with the provisions of 31th said Schedule) accordingly, and any provisions of The Indian Electricity Act, 1910 (9 of 1910), and the licence granted to him there under and of any other law, agreement or instrument applicable to the licensee shall, in relation to the licensee be void and of no effect in so far as they are inconsistent with the provisions of Sec. 57-A and the said Schedule.
 1. Subs. by Act 10I of 1956, Sec. 14, for Sec. 57 (w.e.f. 30th December, 1956).
 2. The words “and the Seventh Schedule” omitted by the Act 23 of 1978, Sec. 6 (w.e.f. 3rd June, 1978).
+
+## Provision 58
+
+58. POWER TO DIRECT AMORTISATION AND TARIFFS POLICIES OF LICENSEES BEING LOCAL AUTHORITIES. -The Board or where no Board is constituted under this Act, the State Government shall have power to direct the amortization and tariffs policies of any licensee, being a local authority, with respect to his licensed undertaking in such manner as the Board or the State Government, as the case may be, after giving the local authority a reasonable opportunity of being heard, considers expedient for the purposes of the Act; and the licensee, being a local authority, the provisions of any other law or of any rules made or directions given there under notwithstanding, shall give effect to any such directions of the Board or the State Government, as the case may be:
+Provided that the Board shall not issue any directions under this section except after obtaining prior approval of the State Government.
+1. Ins. by Art 101 of 1956, Sec. 15 (w.e.f. 30th December, 1956).
+CHAPTER VI THE BOARD'S FINANCE, ACCOUNTS AND AUDIT
 
 ## Provision 59
 
@@ -321,6 +489,9 @@ Provided that pending the decision of the Authority, the directions of the Regio
 1. Subs. by Act, 23 of 19'78, Sec. 8, for Sec. 59 (w.e.f. 3rd June, 1978).
 2. Subs. by Act 16 a!' 1983, for the words “leave such surplus, as the State Government may, from time to time, specify” (w.e.f. 1st April, 1985).
 3. Subs. by ibid., for the words “the surplus”.
+
+## Provision 60
+
 60. BOARD TO ASSUME OBLIGATIONS OF STATE GOVERNMENT IN RESPECT OP MATTERS TO WHICH THIS ACT APPLIES. -
 (1) All debts and obligations incurred, all contracts entered into and all matters and things engaged to be done by, with or for the State Government for any of the purposes of this Act before the first constitution of the Board shall be deemed to have been incurred, entered into or engaged to be done by, With or for the Board; and all suits or other legal proceedings instituted or which might but for the issue of the notification under sub-section (4) of Sec. I have been instituted by or against the State Government may be continued or instituted by or against the Board. (1-A) All schemes sanctioned by the State Government and transferred to the Board shall, for the purposes of this Act, be deemed to have been sanctioned by the Board.
 (2) (2) All expenditure which the State Government may, not later than one year after the first constitution of the Board, declare to have been incurred * * * on capital account in connection with the purposes of this Act shall be deemed to be a loan advanced to the Board under Sec. 64 on the date of the said declaration, and all the assets acquired by such expenditure shall thereupon vest in the Board.
@@ -328,17 +499,9 @@ Provided that pending the decision of the Authority, the directions of the Regio
 2. Subs. by Act 23 of 1978, Sec. 9 for the words “two months” (w.e.f. 3rd June, 1978).
 3. Certain words omitted by Act 23 of 1978, Sec. 9.
 STATE AMENDMENTS PUNJAB, HARYANA: CHANDIGARH. -After sub-section (2) of Sec. 60, add the Following: “ (2-A) Notwithstanding anything contained in this Act, the State Government may, in declaring expenditure on capital account under sub-section (2), include therein all expenditure incurred by it on capital account in connection with the purposes of this Act on the electrical portion, of the Bhakra-Nangal Project, and on such inclusion, such expenditure shall be deemed to be a loan advanced to the Board under Sec. 64 on the date of the said declaration, and all the assets acquired by such expenditure shall thereupon vest in the Board subject to the provisions of any agreement as may have been or may be executed in that behalf by the State Government with the Government of rajasthan”.
-1. Punjab Act 9 of 1959 (16th April, 1959), vide Central Act 31 of 1966, Sec. 88 (1st November, 1966). UTTAR PRADESH.- In Sec. 60 of the Principal Act, after sub-section (2), the following sub-sections shall be inserted, and be deemed to have been inserted on I st April 1965, namely: -“(3) All expenditure, which the State Government may, not later than two months from the commencement of the Electricity Laws (Uttar Pradesh Amendment) Act, 1983, declare to have been incurred by it on capital account in connection with the purposes of this Act in respect of the Rihand Hydro Power System shall also be deemed to be a loan advanced to the Board under Sec. 64 on the date of commencement of this sub-section and all the assets acquired by such expenditure shall vest in the Board with effect from such commencement.
-(4) The provisions of sub-sections (1) and (I-A) shall, subject to the provisions of sub-section (5) apply in relation to the debts and obligations incurred, contracts entered into and matters and things engaged to be done by, with or for the State Government in respect of the Rihand Hydro Power System after the first constitution of the Board and before the commencement of this sub-section as they apply in relation to debts and obligations incurred, contracts entered into, matters and things engaged to be done by, with or for the State Government for any of the purposes of this Act before the first constitution of the Board.
-(5) All such contracts entered into by the State Government for supply of electrical energy based on or connected with the generation of electricity from the Rihand Hydro Electric Generating Station to any consumer and any contract entered into by the Board on or after 1st April, 1965 for the supply of electrical energy to such consumer shall operate subject to the modifications specified in the following clauses, which shall take effect from the date of the commencement of The Electricity Laws (Uttar Pradesh Amendment) Act, 1983 (hereinafter referred to as the said date): -
-(a) The rates to be charged by the Board for the energy supplied by it to any consumer under any contract for which the payment will be due for the first time on or after the said date shall be such as may with the previous approval of state Government be fixed by the Board, having due regard to the geographical position of the area of supply, the nature of the supply and purpose for which supply is required and any other relevant factor;
-(b) If the State Government directs the Board under Sec. 22-B of The Indian Electricity Act, 1910 or under any other law for the time being in force to reduce the supply of energy to a consumer and thereupon the Board reduces the supply of energy to a consumer accordingly, the consumer concerned shall not be entitled to any compensation for such reduction, and if the consumer consumes energy in excess of the reduced limit fixed under the said Sec. 22-B or any other law for the time being in force, as the case may be, then the Board shall have the right to discontinue the supply to the consumer without notice, and without prejudice to the said right of the Board, the consumer shall be liable to pay such excess consumption at double the normal rate fixed under Cl. (a):
-(c) Any arbitration agreement contained in such contract shall be subject to the provisions of this sub-section.”
-1. Vide U.P. Act No 12 of 1983, Sec. 7. 60-A. PERIOD OF LIMITATION EXTENDED IN CERTAIN CASES. -Where the right to recover any amount due to the State Government for or in connection with the consumption of electricity is vested in the Board and the period of limitation to enforce such right has expired before the constitution of the Board, or within three years of its constitution, then, notwithstanding anything contained in The Indian Limitation Act, 1908 (9 of 1908) or any other law for the time being in force relating to limitation of action, the Board may institute a suit for the recovery of such amount,-
-(i) Where it has been constituted before the commencement of The Electricity (Supply) Amendment Act, 1966 (30 of 1966), within three years of such commencement; and
-(ii) Where it has been constituted after such commencement, within three years of its constitution.
-1. Ins. by Act 30 of 1966, Sec. 12 (w.e.f. 16th September, 1966).
-2. See now the Limitation Act, 1963 (36 of 1963).
+
+## Provision 61
+
 61. 61. ANNUAL FINANCIAL STATEMENT. -
 (1) In February of each year the Board shall submit to the State Government a statement in the prescribed form of the estimated capital and revenue receipts and expenditure for the ensuing year.
 (2) The said statement shall include a statement of the salaries of, members and officers and other employees of the Board and of such other particulars as may be prescribed.
@@ -348,14 +511,26 @@ STATE AMENDMENTS PUNJAB, HARYANA: CHANDIGARH. -After sub-section (2) of Sec. 60,
 1. Subs. by Act 23 of 1978, Sec. 10, for the words “members, officers and servants” (w.e.f 3rd June, 1978).
 2. Subs. by the A.0. 1950 for the word “Chamber”.
 3. Subs. by ibid, for the words “Chambers”.
+
+## Provision 62
+
 62. RESTRICTION ON UNBUDGETED EXPENDITURE. -
 (l) Save where in the opinion of the Board circumstances of extreme urgency have arisen, no sum exceeding seventy-five thousand rupees on account of recurring expenditure or exceeding three lakhs of rupees on account of non-recurring expenditure shall be expended by the Board in any year of account unless such sum has been included in a statement submitted under sub-section (1) or sub-section (5) of Sec. 61.
 (2) Where any such sum is expended under circumstances of extreme urgency, it shall be expended in accordance with the regulations made by the Board with the previous approval of the State Government and a report thereon indicating the source from which it is proposed to meet the expenditure shall be made as soon as practicable to the State Government.
 1. Subs. by act 30 of 1966. Sec. 13, for “twenty-five thousand” (w.e.f. 16th September, 1966).
 2. Subs. by Sec. 13, ibid, for the words “one lakh”.
 3. Ins. by Act 23 of 1978, Sec. 11 (w.e.f. 3rd June, 1978).
+
+## Provision 63
+
 63. SUBVENTIONS TO THE BOARD. -The State Government may, with the approval of the State Legislature from time to time make subventions to the Board for the purposes of this Act on such terms and conditions as the State Government may determine.
+
+## Provision 64
+
 64. LOANS TO THE BOARD. -The State Government may, from time to time, advance loans to the Board on such terms and conditions, not, inconsistent with the provisions of this Act, as the State Government may determine.
+
+## Provision 65
+
 65. POWER OF BOARD TO BORROW. -
 (1) The Board may, from time to time, with the previous sanction of the State Government and subject to the provisions of this Act and to such conditions as may be prescribed in this behalf, borrow any sum required for the purposes of this Act.
 (2) Rules made by the State Government for the purposes of the section may empower the Board to borrow by the issue of debentures or bonds or otherwise and to make arrangements with bankers, and may apply to the Board with such modifications as may be necessary to be consistent with this Act the provisions of The Local Authorities Loans Act, 1914 (9 of 1914) and the rules made there under as if the Board were a local authority.
@@ -363,24 +538,19 @@ STATE AMENDMENTS PUNJAB, HARYANA: CHANDIGARH. -After sub-section (2) of Sec. 60,
 (3) (3) Debentures or bonds issued by the Board under this section shall be issued, transferred, dealt with and redeemed in such manner as may be prescribed.
 1. Subs. by Act 23 of 1978, Sec. 12, for the words “issue of bonds or stock” (w.e.f. 3rd June, 1978).
 2. Subs. by Act 23 of 1978, Sec. 13, for the words “stock issued” (w.e.f. 3rd June, 1978).
+
+## Provision 66
+
 66. GUARANTEE OF LOANS. -The State Government may guarantee in such manner as it thinks fit the payment of the principal and interest of any loan proposed to be raised by the Board or of either the principal or the interest:
 Provided that the State Government shall, so long as any such guarantees are in force lay before the House or, as the case may be, Houses of the State Legislature in every year during the budget session a statement of the guarantees, if any, given during the current financial year of the State and an up-to-date account of the total sums, if any, which have been paid out of State revenue by reason of any such guarantees or paid into State revenues towards repayment of any money so paid out.
 1. Subs. by the A.0. 1950, for the word “Chamber”.
 
-## Provision 2
+## Provision 67
 
-2. Subs. by ibid, for “Chambers”. 66-A. CONVERSION OF AMOUNT OF LOANS INTO CAPITAL. –
-(1) Notwithstanding anything contained in Sec. 12-A, where any loan has been obtained from the State Government by a Board, in respect of which Board a notification has been made under sub-section (1) of that section, or any loan is deemed to be advanced to such Board by the State Government under sub-section (2) of Sec. 60, the State Government may, if in its opinion it is necessary in the public interest so to do, by order, direct that the amount of such loan or any part thereof shall be converted into capital provided to the Board on such terms and conditions as appear to that Government to be reasonable in the circumstances of the case, even if the terms of such loan do not include a term providing for an option for such conversion.
-(2) In determining the terms and conditions, of such conversion, the State Government shall have due regard to the following circumstances, that is to say, the financial position of the Board, the terms of the loan, the rate of interest payable on the loan, the capital of the Board, its loan liabilities and its reserves.
-(3) Notwithstanding anything contained in this Act, where the State Government has, by an order made under sub-section (1), directed that any loan or any part thereof shall be converted into capital, and such order has the effect of increasing the capital of the Board, the capital of the Board shall stand increased by the amount by which the conversion increases the capital of the Board in excess of the capital specified under sub-section (1) of Sec. 12-A:
-Provided that the amount of the loan so converted together with the capital provided under sub-section (3) of Sec. 12-A shall, not exceed the amount represent if the aggregate of the outstanding loans of the Board after such conversion.
-1. Ins. by Act 23 of 1978, Sec. 13 (w.e.f. 3rd June, 1978).
 67. PRIORITY OF LIABILITY OF THE BOARD. -The Board shall distribute the surplus referred to in sub-section (1) of Sec. 59 to the extent available in a particular year in the following order, namely:
 (i) Repayment of principal of any loan raised, including redemption of debentures or bonds issued under Sec. 65 which becomes due for payment in the year or which became due for payment in any previous year and has remained unpaid;
 (ii) Repayment of principal of any loan advanced to the Board by the State Government under Sec. 64 which becomes due for payment in the year or which became due for payment in any previous year and has remained unpaid;
 (iii) (iii) Payment for purposes specified in sub-section (2) of Sec. 69 in such manner as the Board may decide.
-1. Subs. by Act 16 of 1983, Sec. 3 (w.e.f. 1st April, 1985). 67-A. INTEREST ON LOANS ADVANCED BY STATE GOVERNMENT TO BE PAID ONLY AFTER OTHER EXPENSES. -Any interest which is payable on loans advanced under Sec. 64 or deemed to have been advanced under Sec. 60 to the Board by the State Government and which is charged to revenues in any year may be paid only out of the balance of the revenues, if any, of that year which is left after meeting all the other expenses referred to in sub-section (1) of Sec. 59 and so much of interest as is not paid in any year by reason of the provisions of this section shall be deemed to be deferred liability and shall be discharged in accordance with the provisions of this section in the subsequent year or years, as the case may be.
-1. 1. Ins. by Act 16 of 1983, Sec. 4.
 
 ## Provision 68
 
@@ -416,10 +586,19 @@ MISCELLANEOUS
 (l) No provision of The Indian Electricity Act, 1910 (9 of 19 1 0), or of any rules made there under or of any instrument having effect by virtue of such law or rule Shall, so far as it is inconsistent with any of the provisions of this Act, have any effect:
 Provided that nothing in this Act shall be deemed to prevent the State Government from granting, after consultation with the Board, a licence not inconsistent with the provisions of The Indian Electricity Act, 1910 (9 of 1910) to any person in respect of such area and on such terms and conditions as the State Government may think fit.
 (2) Save as otherwise provided in this Act, the provisions of this Act shall be in addition to, and not in derogation of, The Indian Electricity Act, 1910 (9 of 1910),
+
+## Provision 71
+
 71. RIGHTS AND OPTIONS TO PURCHASE UNDER ACT 9 OF 1910 TO VEST IN BOARD. -Rep. by The Indian Electricity (Amendment) Act, 1959 (32 of 1959), Sec. 41 (w.e.f. 5th September, 1959).
+
+## Provision 72
+
 72. WATER-POWER CONCESSIONS TO BE GRANTED ONLY TO THE BOARD OR A GENERATING COMPANY. -The State Government shall not grant any concession for the, development or use of water-power for any electrical purpose to any person other than the Board or a Generating Company, unless the State Government is of opinion that it is riot expedient for the Board for the Generating Company so to develop or use the water-power concerned.
 1. Subs by Act 115 of 1976, Sec. 27, for the words “the board” (w.e.f. 8th October 1976).
 2. Subs by sec. 27, ibid, for the words “or that the Board is unable so to develop” (w.e.f. 8th October 1976).
+
+## Provision 73
+
 73. CO-ORDINATION BETWEEN THE BOARD'S SCHEMES AND MULTI PURPOSE SCHEMES. -Where a multipurpose scheme for the development of any river in any region is in operation, the Board and the Generating Company shall co-ordinate their activities with the activities of the persons responsible for such scheme in so far as they are inter-related.
 1. Subs. by ibid, Sec. 28, for the words “the Board shall co-ordinate its activities” (w.e.f. 8th October, 1976)
 
@@ -468,6 +647,9 @@ Provided that nothing in this sub-section shall be deemed to empower the Board t
 1. Sub-section (1) omitted by Act 30 of 1966, Sec. 17 (w.e.f. 16th September, 1966).
 2. Subs by The Act no. 22 of 1998, Sec. 12, dated 10th August, 1998, For the words and figures “ARBITRATION ACT, 1940 (10 of 1940)”.
 3. Subs. by Sec. 12, IBID., dated 10th August, 1998, for Sub-Section (3-A).
+
+## Provision 77
+
 77. PENALTIES.-If any licensee or other person, not being the Board, fails without reasonable excuse to comply with, or give effect to, any direction, order or requirement made under any of the following provisions, namely:
 (a) Sec. 4; or
 (b) Sec. 55; or
@@ -475,16 +657,9 @@ Provided that nothing in this sub-section shall be deemed to empower the Board t
 (d) Sec. 57-B; or
 (e) Sec. 58; or
 (f) Sub-section (3) of Sec. 75; He shall be punishable with fine, which may extend to five hundred rupees, and in the case of a continuing offence with a further fine which may extend to fifty rupees for each day after the first during which the offence continues.
-1. Subs. by Act IO 1 of 1956, Sec. 2 1, for Sec. 77 (w.e.f. 30th December, 1956). 77-A. SOURCE FROM WHICH FINES MAY BE PAID. -All fines payable by a licensee under this Act or under any other law for the time being in force in respect of any offence committed by the licensee, shall be payable by him from that part of the clear profit to which he is entitled under the Sixth Schedule. 77-B. OFFENCES BY COMPANIES. -
-(1) If the person committing an offence under this Act is a company, every person who at the time the offence was committed was in charge of and was responsible to, the company for the conduct of the business of the company as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
-Provided that nothing contained in the sub-section shall render any such person liable to any punishment, if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.
-(2) Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director or manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly. EXPLANATION. -For the purpose of this section,-
-(a) “Company” means any body corporate and includes a firm or other association of individuals; or
-(b) “Director” in relation to a firm means a partner in the firm. 77-C. COGNIZANCE OF OFFENCES. -No Court shall take cognizance of an offence under Sec. 77, except on the complaint of,--
-(a) In the case of an offence relating to Sec. 4, by an officer of the Authority authorised in that behalf by the Authority;
-(b) In the case of any other offence,-
-(i) Where a Board is constituted by an officer of the Board authorized by the Board in that behalf-,
-(ii) Where no Board is constituted by an officer of the State Government authorized by the State Government in that behalf.
+
+## Provision 78
+
 78. POWER TO MAKE RULES. -
 (1) The State Government may, after previous publication, by notification in the Official Gazette, make rules to give effect to the provisions of this Act.
 (2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for,-
@@ -500,10 +675,9 @@ Provided that nothing contained in the sub-section shall render any such person 
 2. Subs. by Act 101 of 1956, Sec. 22, for the words “the term of office” (w.e.f. 30th December, 1956).
 3. Subs. by ibid., for “State Electricity Councils”.
 STATE AMENDMENT KARNATAKA.-In Sec. 78 of the principal Act, in sub-section (2), for Cl. (a) the following clause shall be substituted, namely, --“(a) The term of Office of Chairman and other members of the Board and the conditions under which they shall be eligible for reappointments.”
-1. Vide Knt. Act No. 46 of 1986, Sec. 3. 78-A. DIRECTIONS BY THE STATE GOVERNMENT. -
-(1) In the discharge of its functions, the Board shall be guided by such directions on questions of policy as may be given to it by the State Government.
-(2) If any dispute arises between the Board and the State Government as to whether a question is or is not a question of policy, it shall be referred to the Authority whose decision thereon shall be final.
-1. Ins by Act 101 of' 1 956, Sec. 23.
+
+## Provision 79
+
 79. POWER TO MAKE REGULATIONS.- The Board may, by notification in the Official Gazette, make regulations not inconsistent with this Act and the rules made there under to provide for all or any of the following matters, namely:
 (a) The administration of the funds and other property of the Board and the maintenance of its accounts;
 (b) Summoning and holding of meetings of the Board, the times and places at which such meetings shall be held, the conduct of business there at and the number of members necessary to constitute a quorum;
@@ -526,19 +700,29 @@ STATE AMENDMENT UTTAR PRADESH.- In Sec. 79 of the Principal Act, after the exist
 (i) May be made with retrospective effect;
 (ii) May in relation to officers and servants who were originally employed under the State Government, and after their resignation were absorbed in the service of the Board in pursuance of State Government Order No. 3670-E 71- XXIII-PB, dated 1st July, 1 971, provide that the Board may initiate or recommence any disciplinary proceedings in respect of their acts and omissions during the period when they were employed under the State Government except in cases where disciplinary proceedings were finally concluded on merits while they were so employed under the Government;
 (iii) Shall, in relation to such servants of the Board as are workmen employed in any industrial establishment under the control of the Board, have effect notwithstanding anything contained in any other law for the time being in force”.
-1. Vide U.P Act No. 12 1983, Sec.8. 79-A. LAYING OF NOTIFICATION BEFORE THE STATE LEGISLATURE. -Every notification issued under Sec. 55 by the State Government, or the State Commission, as the case may be, every rule made by that Government under Sec. 78 and every regulation made by the Board under Sec. 79 shall be laid, as soon as may be, before the State Legislature.
-1. Subs. by Act 22 of 1998, Sec. 13, dated 10th August, 1998.
+
+## Provision 80
+
 80. PROVISION RELATING TO INCOME TAX AND SUPER-TAX. -
 (l) For the purposes of the Indian Income-tax Act, 1922 (XI of 1922),4 the Board shall be deemed to be a company within the meaning of that Act and shall be liable to income-tax and super-tax accordingly on its income, profits and gains.
 (2) The State Government shall not be entitled to any refund of any such taxes paid by the Board.
+
+## Provision 81
+
 81. MEMBERS, OFFICERS AND OTHER EMPLOYEES OF THE BOARD TO BE PUBLIC SERVANTS. -All members, officers and other employees of the Board shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act to be public servants within the meaning of Sec. 21 of the Indian Penal Code (XLV of 1860).
 1. Subs. Act 23 of 1978, Sec. 20, for the words “members, officers and servants” (w.e.f. 3rd June, 1978.
+
+## Provision 82
+
 82. PROTECTION TO PERSONS ACTING UNDER THIS ACT. -No suit, prosecution or other legal proceeding shall lie against and member or officer other employee of Board for anything which is in good faith done or intended to be done under this Act.
 1. Subs. by Act 30 of 1966, for “any person” (w.e.f. 30th December, 1956).
 2. Subs. Act 23 of 1978, Sec. 20, for the words “members, officers and servants” (w.e.f. 3rd June, 1978.
 STATE AMENDMENT UTTAR PRADESH: INSERTION OF NEW SEC. 82-A. -After Sec. 82 of the principal Act, the following section shall be inserted, namely: “82-A. Mode of proof of documents of the Board.-(I) A copy of an entry in any register, or of any receipt, application, plan, notice, order or other document in the possession of the Board, shall, if duly certified by an officer authorised in this behalf, be received as prima facie evidence of entry or document and be admitted as evidence of the matter or transaction therein recorded in every case where, and to the same extent as, the original entry or document would, if produced, have been admissible to prove such matters.
 (2) No member, officer or servant of the Board shall, in any legal proceeding to which the Board is not a party, be required to produce any register or document, the contents of which can be proved under sub-section (1) by a certified copy or to appear as a witness to prove the matter or transaction recorded therein unless the Court, for reasons to be recorded, considers it necessary to make such an order.”
 1. Vide Electricity Laws (Utter Pradesh Amendment) Act, 1974 (36 of 1974), Sec. 8, published in the U.P. Gazette, Extraordinary, dated 19th December, 1974.
+
+## Provision 83
+
 83. SAVING OF APPLICATION OF ACT.-Nothing in this Act shall be deemed to apply to a licensee on whom a notice under Sec. 5 or Sec. 7 of The Indian Electricity Act, 191 0 (IX of 19 1 0), has been served prior to the coming into force of the sections, schedule and table mentioned in sub-section (3) of Sec. 1.
 THE FIRST SCHEDULE (See Secs. 34 and 36)
 RANGEMENTS IN RESPECT OF CONTROLLED STATIONS
@@ -840,50 +1024,4 @@ Provided that the Central Government may, by notification in the Official Gazett
 26. Ins. by Act 101 of 1956, Sec. 27 (w.e.f. 1st April. 1957).
 27. Ins. by Act 30 of 1966, Sec. 21 (w.e.f. I st April, 1966).
 28. Subs. by Act 30 of 1966, Sec. 2 1, for sub-paragraph (10) (w.e.f. 1st April, 1966).
-29. Subs. by Act 50 of 1991, See. 14 (w.e.f. 15th October, 1991). PAYMENTS OUT OF THE CONTINGENCIES RESERVE. -Payments out of the Contingencies Reserve can be made only with the State Government's approval. It is particularly noteworthy that the electricity company can make good from out of the contingencies Reserve even a loss of profit arising out of strikes, accidents and other circumstances over which it has no control. There can be no doubt, in the circumstances, that the movies in the contingencies Reserve belong to the electricity company
-1. Associated Power Co. Ltd. v. Commissioner of Income-tax, A.I.R.) 1996 S.C. 894 at p. 900.
-THE SEVENTH SCHEDULE
-TTED BY THE ELECTRICITY SUPPLY (AMENDMENT) ACT, 1978 (23 OF 1978), SEC. 24.
-THE EIGHTH SCHEDULE (SEE THE FIRST AND THIRD SCHEDULES)
-ERMINATION OF COST OF PRODUCTION OF ELECTRICITY AT
-GENERATING STATIONS
-1. For the purposes of the First and Third Schedules, the cost of production of electricity at a generating station shall be ascertained by calculating and taking into account the following costs, charges and allowances in respect of the year of account, namely:
-(a) Sums expended for fuel, oil, water and stores consumed, for salaries and wages, and any contribution by the licensee for pensions provident fund, superannuation and insurance of officers and other employees, for repairs and maintenance and for renewals not chargeable to capital account;
-(b) Sums paid in respect of the station for insurance and as rents, rates and taxes (including all taxes payable on income and profits);
-(c) The proportion of management and general establishment charges properly attributable to the station;
-(d) Any other expenses on revenue account properly attributable to the station;
-(e) Interest on the depreciated cost of the station shown in the books of the undertaking and properly attributable to the station (whether defrayed out of capital or revenue) and interest on working capital properly attributable to the station and the production of electricity therein:
-Provided that for the purpose of ascertaining the principal on which interest is payable within the meaning of this clause, there shall be left out of account any part of principal on which interest is payable out of capital;
-(f) An allowance for depreciation of an amount determined in respect of the station in accordance with the provisions of para. VI of the Sixth Schedule. II. For the purposes of Cl. (e) of para. I-
-(i) “Depreciated cost of the station” means original cost thereof as determined in accordance with the provisions of sub-paragraph (6) of para. XVII of the Sixth Schedule less the amount written off or set aside on account of depreciation on fixed assets and the amount written off in respect of intangible assets thereof in the books of the undertaking before or after the commencement of this Act;
-(ii) The rate of interest shall be,-
-(a) On such part of the principal on which interest is payable within the meaning of the said clause as has been advanced on loan by the Board under para. I of the First Schedule, the actual rate charged by the Board plus one-half of one per centum per annum on the loan in the year of account;
-(b) On the balance of the said principal-
-(i) Where the licensee owning the station is a local authority, the average rate payable in the year of account on the money raised by that authority for the purpose of the station;
-(ii) In any other case, the Reserve Bank rate ruling at the beginning of that year plus two per centum.
-1. Subs. by Act 23 of 1978, Sec. 25, for the words “officer and servants” (w.e.f. 3rd June, 1978).
-2. Subs. by Act 101 of 1956, Sec. 29, for the words and brackets “(including super-tax payable by the licensee as company but excluding other taxes on profits)” (w.e.f. 1st April, 1957).
-3. Subs. ibid. for certain words.
-4. Subs. by Act 30 of 1966, Sec. 22, for certain words (w.e.f. 1st April, 1966).
-5. Subs. by Act 101 of 1956, Sec. 29, for the figures and words “5 per centum per annum (w.e.f. 1st April. 1957).
-THE NINTH SCHEDULE (SEE THE FIRST SCHEDULE)
-ALLOCATION OF COSTS OF PRODUCTION AT
-GENERATING STATIONS
-1. For the purposes of this Schedule, -
-(a) The average load factor of a station shall be expressed as a percentage, and shall be ascertained by multiplying the number of kilowatt-hours supplied from the station during the year of account by 100, and dividing the product so obtained by the product of the average monthly maximum demand multiplied by the number of hours during which the station was in commission in the year of account;
-(b) The average of monthly maximum demand shall be the arithmetical average of the monthly maximum demands on the station in those calendar months during which the station was in commission in the year of account;
-(c) A station shall be deemed to be in commission when the whole or any portion of the plant in the station is generating electricity or is in readiness to generate electricity upon demand;
-(d) “Cost of fuel” means the sums expended for fuel consumed plus the cost of any transport, handling, preparation or treatment incurred in connection with the delivery of fuel to the boiler hoppers, furnaces or engines and in connection with the disposal of the products or residues of combustions, plus the proportion of salaries and wages and any contributions made by the owner of the station for pensions, provident fund, superannuation and insurance of officers and servants properly attributable to such delivery or disposal, less any sums received from the sale of any products or residues of combustion;
-(e) “Cost of oil, water and stores” means the sums expended for oil, water and stores consumed;
-(f) “Cost of repairs, maintenance and renewals” means the sums expended for repairs and maintenance and for renewals not chargeable to capital account, together with the proportion of salaries and wages and any contributions made by the owner of the station for pensions, provident fund, superannuation and insurance of officers and other employees properly attributable to repairs, maintenance and renewals;
-(g) “Salaries and wages” means the sums expended for salaries and wages and any contributions made by the owner of the station for pension, provident fund, superannuation and insurance of officers and servants, less the proportion of such sums properly attributable to the cost of fuel under Cl.
-(d) and to the cost of repairs, maintenance and under Cl. (f). II. Of the cost of production of electricity at a generating station ascertained in accordance with the Eighth Schedule, the following costs, charges and allowances in respect of the year of account shall be allocated as “fixed costs”, namely:
-(a) Of the costs, charges and allowances set out in Cl. (a) of para. I of the said Schedule, portions calculated from the appropriate formula set out In para. III;
-(b) The whole of the costs, charges and allowances set out in the remaining clauses of para. I of the said Schedule. III. The portion of the following costs, charges and allowances to be allocated, as fixed costs shall be ascertained from the formula hereinafter set out against each, namely:-
-(a) Cost of fuel 100 100 + 12.8 L
-(b) Cost of oil, Water and stores 100 100 + 9.66 L
-(c) Salaries and wages 100 100+0.38L
-(d) Cost of repairs, maintenance and renewals 100 100+0.0001 NL Where-L = the percentage average load factor of the station; N = the number of hours during which the station was in commission in the year of account. IV. The amount of the difference between the costs of production at a generating station ascertained in accordance With the Eighth Schedule and the fixed costs in respect of the year of account determined in accordance With this Schedule shall be allocated as “running costs”. V. V. The foregoing provisions of this Schedule shall not apply in any case where it is agreed between the Board and the owner of the station that the circumstances or conditions of operation in the station, whether temporary or continuing, are such that the said provisions ought not reasonably to be applied; and in such case the' allocation between fixed costs and running costs shall be made in such manner as the Board and the said owner may agree.
-1. Subs. by Act 23 of 1978, Sec. 25, for the words “officers and servants” (w.e.f. 3rd June, 1978).
-2. Subs. by Act 30 of 1966, Sec. 23, for the words, “L = the average load factor of the station” (w.e.f. 1st April. 1966).
 

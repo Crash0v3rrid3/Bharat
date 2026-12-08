@@ -11,78 +11,6 @@ Original: [[Statutes/karnataka/1964-karnataka-the-bangalore-water-supply-and-sew
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title and commencement.—(1) This Act may be called the Bangalore Water Supply and Sewerage Act, 1964.
-(2) Chapters I, II, III and VI of this Act shall come into force at once, and Chapter IV and Chapter V of this Act shall respectively come into force on such dates as the State Government may by notification in the official Gazette, appoint.
-
-## Provision 2
-
-2. Definitions.—In this Act, unless the context otherwise requires,—
-(1) ‘Apartment’ means a part of the property intended for any type of independent use including one or more room or enclosed spaces located on one or more floors (or part or parts thereof) in a building, intended to be used for residential purposes and with a direct exit to public street, road or highway or a common area leading to such street, road or highway; (1a) ‘Bangalore Metropolitan Area’ means the area falling within the jurisdiction of the Bruhat Bangalore Mahanagara Palike and includes such other areas adjacent thereto as the State Government may, by notification, from time to time specify;
-(2) ‘Board’ means the Bangalore Water Supply and Sewerage Board constituted under this Act;
-(3) ‘Bruhat Bangalore Mahanagara’ means the areas falling within the jurisdiction of the Bruhat Bangalore Mahanagara Palike constituted under the Karnataka Municipal Corporations Act, 1976;
-(3A) “bye-laws” means bye-laws made by the Board under this Act;
-(4) ‘Chief Engineer’ means the officer appointed or authorised by the Board to perform the functions of the Chief Engineer under this Act and includes an officer placed in additional charge of the duties of the Chief Engineer;
-(5) ‘Building’ includes a residential building, house, out house, apartment, high rise building, commercial building, temporary structure, industrial building, stable, latrine, urinal, shed, hut or any other structure whether of masonry bricks, wood, mud, metal or other materials but does not include any portable shelter;
-(6) ‘communication pipe’ means,—
-(a) where the premises supplied with water abut on the part of the street in which the main is laid, and the service pipe enters those premises otherwise than through the outer wall of a building on the street and has a stopcock placed in those premises and as near to the boundary of that street as is reasonably practicable, so much of the service pipe as lies between the main and that stopcock;
-(b) in any other case, so much of the service pipe as lies between the main and the boundary of the street in which the main is laid, and includes the ferrule at the junction of the service pipe with the main, and also,—
-(i) where the communication pipe ends at a stopcock, that stopcock; and
-(ii) any stopcock fitted on the communication pipe between the end thereof and the main;
-(7)‘high rise building’ means buildings having more than four floors i.e., ground floor + 3 floors and above;
-Explanation.- Multistoried building is also known in common parlance as high rise building.
-(8) ‘drain’ includes sewer, tunnel, a culvert, a ditch, a channel and any other device for carrying off sewage, offensive matter, polluted water, waste water, rain water or sub-soil water; (8a)‘Mahanagara Palike’ means the Bruhat Bangalore Mahanagara Palike;
-(9) ‘land’ includes benefits to arise out of land, things attached to the earth or permanently fastened to anything attached to the earth and rights created by law over any street;
-(10) ‘licensed plumber’ means a person licensed under the provisions of this Act as a plumber;
-(11) ‘main’ means a pipe laid x x x for the purpose of giving a general supply of water as distinct from a supply to individual consumers and includes any apparatus used in connection with such a pipe;
-(12) ‘notification’ means a notification published in the official Gazette;
-(13) ‘occupier’ includes,—
-(a) any person who for the time being is paying or is liable to pay to the owner the rent or any portion of the rent of the land or building in respect of which such rent is paid or is payable;
-(b) an owner in occupation of, or otherwise using his land or building;
-(c) a rent-free tenant of any land or building;
-(d) a licensee in occupation of any land or building; and
-(e) any person who is liable to pay to the owner damages for the use and occupation of any land or building;
-(14) ‘owner’ includes a person who for the time being is receiving or is entitled to receive, the rent of any land or building whether on his own account or on account of himself and others or as an agent, trustee, guardian or receiver for any other person or who should so receive the rent or be entitled to receive it if the land or building or part thereof were let to a tenant;
-(15) ‘premises’ means any land or building or part of a building and includes,—
-(a) the garden, ground and out-houses, if any, appertaining to a building or part of a building; and
-(b) any fittings affixed to a building or part of a building for the more beneficial enjoyment thereof;
-(16) ‘prescribed’ means prescribed by rules or regulations as the case may be made under this Act;
-(17) ‘prescribed officer’ means the officer prescribed by regulations made under this Act; (17a)‘Pro-rata charges’ means proportionate charges towards cost of improvement of water supply and sewerage systems levied by the Board from time to time payable by owner or occupier or developer of any building;
-(18) ‘regulations’ means regulations made by the Board under this Act;
-(19) ‘rules’ means rules made by the State Government under this Act;
-(20) ‘Sanitary Engineer’ means the officer appointed by the Board to be the Sanitary Engineer and includes any officer placed in additional charge of the duties of the Sanitary Engineer;
-(21) ‘service pipe’ means so much of any pipe for supplying water from a main to any premises as is subject to water pressure from that main, or would be so subject but for the closing of some tap;
-(22) ‘sewage’ means night soil and other contents of latrines, urinals, cesspools or drains, and polluted water from sinks, bathrooms, stables, cattle sheds and other like places, and includes trade effluents and discharges from manufactories of all kinds;
-(23) ‘sewer’ means a closed conduit for carrying off sewage, offensive matter, polluted water, waste water or sub-soil water;
-(24) ‘shed’ means a slight or temporary structure for shade or shelter;
-(25) ‘street’ includes any way, road, lane, square, court, alley, gully, passage, whether a throughfare or not and whether built upon or not, over which the public have a right of way and also the roadway or footway over any bridge or causeway;
-(26) ‘supply pipe’ means so much of any service pipe as is not a communication pipe;
-(27) ‘trade effluent’ means any liquid either with or without particles of matter in suspension therein, which is wholly or in part produced in the course of any trade or industry carried on at trade premises, and in relation to any trade premises means any such liquid as aforesaid which is so produced in the course of any trade industry carried on at those premises, but does not include domestic sewage;
-(28) ‘trade premises’ means any premises used or intended to be used for carrying on any trade or industry;
-(29) ‘trade refuse’ means the refuse of any trade or industry;
-(30) ‘trunk main’ means a main constructed for the purpose of conveying water from a source of supply to a filter or reservoir or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of those limits, or for the purpose of giving or taking a supply of water in bulk;
-(31) ‘vehicle’ includes a carriage, cart, van, dray, truck, hand-cart, bicycle, cycle-rikshaw, auto-rikshaw, motor vehicle and every wheeled conveyance which is used or is capable of being used on a street;
-(32) ‘water course’ includes any river, stream or channel whether natural or artificial;
-(33) ‘water fittings’ includes pipes (other than mains), taps, cocks, valves, ferrules, meters, cisterns, baths and other similar apparatus used in connection with the supply and use of water;
-(34) ‘Water-Supply Engineer’ means the officer appointed by the Board to be the Water-Supply Engineer, and includes any officer placed in additional charge of the duties of the Water Supply Engineer;
-(35) ‘water works’ includes all lakes, tanks, streams, cisterns, springs, pumps, wells, reservoirs, aqueducts, water trucks, sluices, mains, pipes, culverts, hydrants, stand pipes and conduits and all lands, buildings, machinery, bridges and things used for, or intended for the purpose of, supplying water.
-CHAPTER II
-ESTABLISHMENT OF THE BOARD
-
-## Provision 3
-
-3. Constitution and composition of the Bangalore Water Supply and Sewerage Board.—(1) The State Government shall as soon as may be after the commencement of this Chapter, constitute by notification in the official Gazette a Board by the name of “The Bangalore Water Supply and Sewerage Board”.
-(2) The Board shall consist of not less than three and not more than nine members appointed by the State Government.
-(3) Of the members,—
-(a) one shall be a person who has experience of, and has shown capacity in commercial matters and administration;
-(b) two shall be a person with wide experience of civil engineering works preferably in the field of public health engineering with reference to water supply, sewerage and sewage disposal and industrial wastes; and
-(c) one shall be a person who has experience of accounting and financial matters in a public utility undertaking, preferably a water supply or sewage disposal undertaking.
-(4) One of the members possessing any of the qualifications specified in sub-section
-(3) shall be appointed by the State Government to be the Chairman of the Board.
-(5) A person shall be disqualified for being appointed or being a member of the Board if he is a member of the Parliament or of any State Legislature or any local authority.
-(6) No act done by the Board shall be called in question on the ground only of the existence of any vacancy in, or defect in the constitution of, the Board.
-
 ## Provision 4
 
 4. Term of office and conditions for re-appointment of members of Board.—The Chairman and other members of the Board shall hold office for such period, and shall be eligible for re-appointment under such conditions, as may be prescribed by the rules.
@@ -119,10 +47,6 @@ Provided that if the Board has entered into, or is about to enter into any contr
 (3) Where a transaction is declared void under this section it shall not be enforceable by any party to the transaction but the provisions of section 65 of the Indian Contract Act, 1872, shall, so far as may be, apply to such transaction as they apply to an agreement which is discovered to be void or a contract which becomes void.
 (4) The decision of the State Government declaring any transaction void under this section shall be final and shall not be called in question in any Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 65]]
-
 ## Provision 8
 
 8. Temporary absence of members.—If the Chairman or any other member of the Board is by infirmity or otherwise rendered temporarily incapable of carrying out his duties or is absent on leave or otherwise in circumstances not involving the vacation of his appointment, the State Government may appoint another person to officiate for him and carry out his functions under this Act or any rule or regulation made thereunder.
@@ -140,6 +64,9 @@ Provided that if the Board has entered into, or is about to enter into any contr
 
 11. Meetings of the Board.—(1) The Board shall hold ordinary meetings at such intervals as may be provided in the regulations; and a meeting may be convened by the Chairman at any other time for the transaction of urgent business.
 (2) The number of members necessary to constitute a quorum at a meeting shall be such as may be provided in the regulations.
+
+## Provision 12
+
 12. Appointment of staff.- The Board may appoint a Chief Administrative Officer cum Secretary, Engineer in Chief, Chief Engineers, Sanitary Engineers, Water Supply Engineers and such other Engineers, Officers and servants as may be required to enable the Board to carry out its functions under this Act:
 Provided that the appointment of the Chief Administrative Officer-cum-Secretary, Engineer in Chief, Chief Engineers, Additional Chief Engineers, Executive Engineers shall be made with the prior approval of the State Government.
 
@@ -236,6 +163,9 @@ Provided that the contribution in respect of any asset to the depreciation reser
 ## Provision 24B
 
 24B. Payment of interest to Government.—In respect of assets of the Government which vest in the Board by virtue of the provisions of this Act, the Board shall pay interest on the cost of such assets at such rate as may, from time to time, be fixed by the Government in consultation with the Board and such interest shall be deemed to be a part of the expenditure of the Board.
+
+## Provision 24C
+
 24C. Power to write off irrecoverable amounts.- The Board shall have power to write off any amount or sum due to it, if, in its opinion, such amount or sum is irrecoverable:
 Provided that the Board shall, before writing off such an amount exceeding twenty-five thousand rupees, obtain the sanction of the State Government.
 
@@ -600,7 +530,13 @@ Provided that,—
 (b) the construction of a drain for the premises for the purpose of connecting it with the aforesaid drain;
 (c) the entry upon the land in which the aforesaid drain is situate with assistants and workmen at all reasonable hours;
 (d) the respective responsibilities of the parties for maintaining, repairing, flushing, cleaning and emptying the aforesaid drain.
+
+## Provision 72
+
 72. Sewage and rain water drains to be distinct.- Wherever it is provided in this Chapter that steps shall or may be taken for the effectual drainage of any premises, it shall be competent to the Board to require that there shall be one drain for filth and polluted water and connecting to Board sewer and an entirely distinct drain for rain water and unpolluted sub-soil water or both rain water and unpolluted sub-soil water, emptying into rain water harvesting system, Bruhat Bangalore Mahanagara Palike drain or other suitable places.
+
+## Provision 72A
+
 72A. Obligation to provide for rain water harvesting structure.- Every owner or occupier of a building having sital area of not less than square meters or every owner who propose to construct a building on a sital area of not less than square meters shall provide rain water harvesting structure for storage for use or for ground water recharge within such date as may be notified by the State Government in such manner and subject to such conditions as may be provided in the regulations and guidelines issued by the Board.
 Explanation.- For the purpose of this section,-
 (a) “rain water harvesting” means collection and storage of rain water from roof top of a building or from a vacant land for use or for ground water recharge; and
@@ -621,6 +557,9 @@ Provided further that on and after such date as may be appointed by the Board in
 ## Provision 75
 
 75. Connection with sewers not to be made without permission.—Without the written permission of the Board, no person shall, for any purpose whatsoever, at any time make or cause to be made any connection or communication with any sewer referred to in section 63 constructed or maintained by, or vested in, the Board.
+
+## Provision 75A
+
 75A. Board to cut off sewerage connection.- The Board may cut off sewerage connection to any premises,-
 (a) if the premises are unoccupied;
 (b) if the owner or occupier contravenes the provision of this Act or neglects to comply with any lawful order or requisites regarding water supply or sewerage connection issued by the Board within the period specified therein;
@@ -743,7 +682,13 @@ MISCELLANEOUS
 (e) the procedure to be followed by the Board in inviting, considering and accepting tenders;
 (f) any other matter arising out of the Board’s functions under this Act in which it is necessary or expedient to make regulations.
 (2) The power to make regulations under this Act is subject to the condition of previous publication.
+
+## Provision 89
+
 89. Directions by the State Government.- The State Government may, issue to the Board such directions as it may think necessary for the purpose of carrying out the functions under this Act and the Board shall comply with such directions.
+
+## Provision 89A
+
 89A. Collection of capital contribution from the beneficiary or borrowing loan etc., in respect of any project.- In furtherance of implementation of any water supply and sanitation projects, the State Government may issue directions to the Board for making funding arrangements, to collect capital contribution from the beneficiaries of the project or through any Local Authority or to borrow loans from funding agencies or to borrow from the market as per requirements of the projects.
 
 ## Provision 90
@@ -867,6 +812,9 @@ Provided that if the occupier refuses to disclose the correct amount of the rent
 
 107. Compensation to be paid by offenders for damage caused by them.—(1) Any person who has been convicted of an offence against this Act or any rule or regulation made thereunder shall, notwithstanding any punishment to which he may have been sentenced for the said offence, be liable to pay such compensation for any damage to the property of the Board resulting from the said offence as the Board may consider reasonable.
 (2) In the event of a dispute regarding the amount of compensation payable under sub-section (1) such amount shall, on application made to him, be determined by the magistrate before whom the said person was convicted of the said offence; and on non-payment of the amount of compensation so determined the same shall be recovered under a warrant from the said magistrate as if it were a fine imposed by him on the person liable therefor.
+
+## Provision 107A
+
 107A. Interest on delayed payments.- Any sum due to the Board on account of any charge, costs, expense, fees, rates or rent, prorata charges or any other account under this Act or any rule, regulation or order made there under shall carry interest at the rate fixed by the Board from time to time from the respective due dates till the date of payment or recovery.
 
 ## Provision 108
@@ -874,10 +822,22 @@ Provided that if the occupier refuses to disclose the correct amount of the rent
 108. Mode of recovery of dues.—Any sum due to the Board on account of any charge, costs, expenses, fees, rates or rent or on any other account under this Act or any rule, regulation or order made thereunder may, without prejudice to any other mode of recovery, be recovered from any person from whom such sum is due,—
 (a) as if it were an arrear of land revenue; or
 (b) on application to any judicial magistrate, by such magistrate as if it were a fine imposed by him.
+
+## Provision 108A
+
 108A. Theft of water.- (1) Whoever dishonestly obtains water supply through illegal connection or tampers meter or uses tampered meter in any manner resulting in non-recording or wrong recording of consumption of water or damages or destroys water meter/apparatus so as to prevent accurate metering of water consumed, shall be punishable with imprisonment for a term which may extend up to three years or with fine; or with both.
 (2) If it is proved that any artificial means or means not authorized by the Board exist for consumption or use of water by the consumer without being recorded by the meter, it shall be presumed that the consumption or use of water has been dishonestly made by such consumer until contrary is proved.
+
+## Provision 108B
+
 108B. Abetment.- Without prejudice to any penalty or fine which may be imposed or prosecution proceeding which may be initiated under this Act or any other law for the time being in force, whoever including any officer or the employee of the Board or the licensed plumber abets an offence punishable under this Act or enters into or acquiesces in any agreement to do, abstains from doing, permit’s, conceals or connives at any act or tiling whereby any theft of water is committed, he shall be punishable with the same punishment provided for the offence in this Act.
+
+## Provision 109
+
 109. General penalty.- Whoever, in any case in which a penalty is not expressly provided by this Act, fails to comply with any notice, order or requisition issued under any provision of this Act or any rule or regulation or bye-law or otherwise contravenes any of the provisions of this Act or any rule or regulation or bye-law, shall be punishable with imprisonment which may extend to six months or with fine which may extend to five thousand rupees or with both. In the case of a continuing failure or contravention, with an additional fine which may extend to five hundred rupees for every day during which such failure or contravention continues after conviction for the first such failure or contravention.
+
+## Provision 109A
+
 109A. Penalty of pro-rata charges for unauthorized connections.-Whoever un-authorisedly obtains water supply or sanitary connections or both by any means from the water supply pipelines of the Board or sanitary connections to the sewerage system of the Board in contravention of the provisions of this Act and regulations made thereunder shall, in addition to any other penalty and pro-rata charges payable, be liable to pay upto 50% of the pro-rata charges payable, as determined by the Board, subject to such conditions as may be specified in the regulations for such connection
 
 ## Provision 110
@@ -979,15 +939,14 @@ Provided that any service rendered by such officer or employee under the Bruhat 
 (c) all property, movable and immovable, and all interests of whatsoever nature and kind therein vested in the Bruhat Bangalore Mahanagara Palike in so far as they relate to the sewerage undertaking shall, with all rights of whatsoever description used, enjoyed or possessed by the Bruhat Bangalore Mahanagara Palike in respect of the sewerage undertaking, vest in the Board;
 (d) all rates, fees, rents and other sums of money due to the Bruhat Bangalore Mahanagara Palike in connection with the sewerage undertaking shall be deemed to be due to the Board;
 (e) all suits, prosecutions and other legal proceedings instituted or which might have been instituted by or against the Bruhat Bangalore Mahanagara Palike, so far as it relates to the sewerage undertaking may be continued or be instituted by or against the Board.
+
+## Provision 127A
+
 127A. Acquisition of land.- (1) Subject to the provisions of this Act and with the previous approval of the State Government, the Board may enter into an agreement with the owner of any land or any interest therein situated within or outside the Bangalore Metropolitan area on such terms and at such price as may be approved to purchase and hold such immovable property or any interest therein for the purpose of this Act.
 (2) The State Government having powers of acquisition under Land Acquisition Act, 1894 or any other Act for the time being in force may, at the request of the Board procure the acquisition of any immovable property and such acquisition shall be deemed to be for public purpose.
 (3) For the purpose of sub-section (2) of section 50 of the Land Acquisition Act, 1894, the Authority shall be deemed to be the Local Authority concerned.
 (4) After the land vests with the State Government under section 16 of the Land Acquisition Act, 1894, the Deputy Commissioner shall upon payment of the cost of acquisition and upon the Board agreeing to pay any further costs which may be incurred on account of acquisition transfer the land to the Board and the land shall there upon vest with the Board.
 128. XXX
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 129
 
@@ -1017,17 +976,4 @@ Preamble, Title KAL Order 1973 w.e.f. 1.11.1973 2 6 of 1966 w.e.f. 17.3.1966 3 6
 An Act further to amend the Bangalore Water Supply and Sewerage Act, 1964. Whereas, it is expedient further to amend the Bangalore Water Supply and Sewerage Act, 1964 (Karnataka Act 36 of 1964), for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty First year of the Republic of India as follows:-
 1. Short title and commencement: (1) This Act may be called the Bangalore Water Supply and Sewerage (Amendment) Act, 2010.
 (2) It shall come into force at once. (Section 2 is incorporated in the principal Act)
-3. Validation of assessment and collection of capital contribution.- Notwithstanding anything contained in any judgment, decree or order of any Court, Tribunal or other authority to the contrary any direction through an order issued by the State Government to the Board for making funding arrangements, to collect capital contribution from the beneficiaries of any project (hereinafter referred to as capital contribution) or through a Local Authority as per requirements of the project and assessment or collection of any capital contribution from the beneficiaries of the project in accordance with such direction or order of the State Government made or purporting to have been made and any action or thing taken or done ( including any notices or orders issued) or assessment made and all proceedings held and any collection of capital contribution or amount purported to have been collected by way of capital contribution in relation to such assessment or collection in respect of such project with effect from 1st January 2003 shall be and shall be deemed to be valid and effective, as if such assessment or collection or action or thing, had been made, taken or done under the principal Act, as amended by this Act and accordingly,-
-(a) all acts, proceedings or things done or any action taken by any Local Authority or as the case may be, the Board or any of its officer in connection with the assessment or collection of such capital contribution in respect of such project for all purposes be deemed to be, and to have always been done or taken in accordance with law;
-(b) no suit or other proceedings shall be maintained or continued in any Court or Tribunal or before any authority for the refund of any such capital contribution; and
-(c) no court shall enforce any decree or order directing the refund of any such capital contribution. KARNATAKA ACT NO. 28 OF 2013 (First published in the Karnataka Gazette Extra-ordinary on the eleventh day of March, 2013) THE BANGALORE WATER SUPPLY AND SEWERAGE (AMENDMENT) ACT, 2013 (Received the assent of the Governor on the fifth day of March, 2013)
-An Act further to amend the Bangalore Water Supply and Sewerage Act, 1964. Whereas, it is expedient further to amend the Bangalore Water Supply and Sewerage Act, 1964 (Karnataka Act 36 of 1964), for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-fourth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Bangalore Water Supply and Sewerage (Amendment) Act, 2013.
-(2) It shall come into force at once.
-2. Substitution of section 109A.- In the Bangalore Water Supply and Sewerage Act, 1964 (Karnataka Act 36 of 1964), for section 109A, the following shall be substituted, namely:-“109A. Penalty of pro-rata charges for unauthorized connections.- Whoever un-authorisedly obtains water supply or sanitary connections or both by any means from the water supply pipelines of the Board or sanitary connections to the sewerage system of the Board in contravention of the provisions of this Act and regulations made thereunder shall, in addition to any other penalty and pro-rata charges payable, be liable to pay upto 50% of the pro-rata charges payable, as determined by the Board, subject to such conditions as may be specified in the regulations for such connection." KARNATAKA ACT NO 25 OF 2016 (First Published in the Karnataka Gazette Extra-ordinary on the First day of August, 2016)
-THE BANGALORE WATER SUPPLY AND SEWERAGE (AMENDMENT) ACT, KARNATAKA ACT NO. 02 OF 2017 (First Published in the Karnataka Gazette Extra-ordinary on the 04th day of January, 2017)
-THE BANGALORE WATER SUPPLY AND SEWERAGE (SECOND AMENDMENT) ACT, 2016 (Received the assent of the Governor on the 31st day of December, 2016)
-An Act further to amend the Bangalore Water Supply and Sewerage Act, 1964. Whereas, it is expedient further to amend the Bangalore Water Supply and Sewerage Act, 1964 (Karnataka Act 36 of 1964) for the purposes hereinafter appearing: Be it enacted by the Karnataka State Legislature in the sixty-seventh year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Bangalore Water Supply and Sewerage (second Amendment) Act, 2016.
-(2) It shall come into force at once.
 

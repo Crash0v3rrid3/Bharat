@@ -171,10 +171,6 @@ Provided that such foreign portfolio investors shall engage only in proprietary 
 (j) securities brought on or removed from the forward list.
 (2) Every recognised stock exchange shall within one month of the date of the holding of its annual general meeting, furnish the Securities and Exchange Board of India with a copy of its audited balance-sheet and profit and loss account for its preceding financial year. Submission of periodical returns.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-
 ## Provision 17A
 
 17A. Every recognised stock exchange shall furnish the Securities and Exchange Board of India periodical returns relating to—
@@ -434,10 +430,7 @@ Provided that the condition at (c) may be dispensed with by Securities and Excha
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 3]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
+- [[Additional Documents/rules/central/fd0353f5c7592914-0a85df0b162b]]
 
 ## Provision 40
 
@@ -456,9 +449,4 @@ Provided that the condition at (c) may be dispensed with by Securities and Excha
 52. Do you have the right to prohibit, withdraw or suspend dealings in a listed security ? If so, under what circumstances is this right exercised ?
 53. What provisions have you made for the levy and recovery of fees, fines and penalties ? FORM B (See rules 6 and 7) The Securities and Exchange Board of India New Delhi, the 20............. No.....................................The Securities and Exchange Board of India, having considered the application for recognition/renewal of recognition made under section 3 of the Securities Contracts (Regulation) Act, 1956 by.............................. (name and address of exchange) and being satisfied that it would be in the interest of the trade and also in the public interest so to do, hereby grants, in exercise of the powers conferred by section 4 of the Securities Contracts (Regulation) Act, 1956 recognition to the said exchange under section 4 of the said Act for................... year/years ending......................20.......on a permanent basis in respect of contracts in securities subject to the conditions stated herein below or as may be prescribed or imposed hereafter. Seal of the Board Signature of Officer Note:—Application for renewal of recognition shall be made so as to reach the Central Government not less than three months before the expiry of the period. (This certificate, will also have to be published as a Notification in the Gazette of India and also in the Official Gazette of the State in which principal office of the recognised stock exchange is situate). FORM C (See rule 13) Notice to show cause against the withdrawal of recognition
 THE SECURITIES AND EXCHANGE BOARD OF INDIA Mumbai, the........... To (name and address of the exchange) You are hereby called upon to show cause on or before..................................... at the office of.................................................... ( designation of the officer) why the recognition granted to you under the Ministry of Finance/the Securities and Exchange Board of India, Notification No............................. dated....................................... and Certificate No.............................. dated.............................. should not be withdrawn for the reasons given in the annexure to this notice. By order and in the name of the Securities and Exchange Board of India. Seal of the Securities and Exchange Board of India. Notification: No. 576, dated 21-2-1957.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 3]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
 

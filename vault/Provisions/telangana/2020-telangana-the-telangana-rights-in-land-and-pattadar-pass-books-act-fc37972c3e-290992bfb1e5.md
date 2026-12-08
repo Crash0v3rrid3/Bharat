@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (16) “State” means the State of Telangana.
 (17) Words and expressions used in this Act but not defined therein shall have the meaning assigned to them in the Telangana Land Revenue Act, 1317 Fasli and the rules made there under.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 3
 
 3. Preparation, maintenance and updating of record of rights.—(1) The Record of Rights in all lands in every village of the State shall be prepared and maintained digitally in a centralized storage in such form and in such manner as may be prescribed.

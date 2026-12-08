@@ -53,6 +53,10 @@ REGISTRATION OF UNDERWRITERS Registration as underwriter.
 Provided that before rejecting any such application, the applicant shall be given an opportunity to remove within one month such objections as may be indicated by the Board:
 Provided further that the Board may, on sufficient reasons being shown, extend the time by another one month in order to enable the applicant to comply with the requirements of the Board. Consideration of application.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/central/cd3f81bf51d946ac-e998b0a04182]]
+
 ## Provision 9A
 
 9A. (1) Registration granted under regulation 8 shall be subject to the following conditions, namely:—
@@ -216,10 +220,6 @@ CODE OF CONDUCT FOR UNDERWRITERS
 3. An underwriter shall ensure that it and its personnel will act in an ethical manner in all its dealings with a body corporate making an issue of securities (hereinafter referred to in the Schedule as “the issuer”).
 4. An underwriter shall endeavour to ensure all professional dealings are effected in a prompt, efficient and effective manner.
 5. An underwriter shall, at all times, render high standards of service, exercise due diligence, ensure proper care and exercise independent professional judgment.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 27
 

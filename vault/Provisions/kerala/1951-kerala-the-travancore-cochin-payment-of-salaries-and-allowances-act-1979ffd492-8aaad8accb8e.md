@@ -11,6 +11,47 @@ Original: [[Statutes/kerala/1951-kerala-the-travancore-cochin-payment-of-salarie
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and Commencement.-(1) This Act may be called the Travancore-Cochin Payment of Salaries and Allowances Act, 1951.
+(2) Sections 2, 3, 4, 5 and 6 of this Act shall be deemed to have come into force on the 26th day of January 1950 and the rest of this Act shall come into force at once.
+
+## Provision 2
+
+2. Definitions.-In this Act,-
+(a) “residence” includes the staff-quarters and other buildings appurtenant thereto, and the gardens thereof, and;
+(b) “maintenance” in relation to a residence includes the payment of local rates and taxes and the provision of electricity and water;
+(c) first grade officer” means an officer classified as a first grade officer under rule 1 of Part II of the Kerala Service Rules, 1959;
+(d) “Deputy Speaker” means the member of the Legislative Assembly chosen to be Deputy Speaker thereof under Article 178 of the Constitution;
+(e) “Leader of the Opposition” means the leader of the largest party in Opposition in the Legislative Assembly and recognised as such by the Speaker;
+(f) “Speaker” means the member of the Legislative Assembly chosen to be Speaker thereof under Article 178 of the Constitution.
+(g) “Chief Whip” means the Government Chief Whip in the Legislative Assembly.
+
+## Provision 3
+
+3. Salaries, and allowances of Ministers;Leader of the Opposition and Chief Whip.-There shall be paid to each Minister, the Leader of the Opposition and the Chief Whip a salary of two thousand rupees per mensem and dearness allowances at such rates as officers of Government drawing a salary of one thousand rupees per mensem shall be entitled to from time to time and a constituency allowance of forty thousand rupees per mensem. *Published in Gazette Extraordinary dated 11th October 1951. Omitted by The Kerala Adaptation of Laws Order, 1956. Substituted by Act 22 of 1977. Substituted by Act 2 of 1982. Substituted by Act 22 of 1977. Substituted by Act 2 of 1982. Omitted by The Kerala Adaptation of Laws Order, 1956. Inserted by Act 13 of 1974. Inserted by Act 22 of 1977. Inserted by Act 2 of 1982. Substituted by Act 2 of 1982. Substituted by Act 2 of 1982. Substituted by Act 8 of 2018. Substituted by Act 13 of 1974. Added by Act 13 of 2003.
+
+## Provision 4
+
+4. Salaries and allowances of the Speaker and Deputy Speaker of the Legislative Assembly.-(1) There shall be paid to the Speaker and the Deputy Speaker of the Legislative Assembly a salary of two thousand rupees per mensem and dearness allowance at such rates as officers of Government drawing a salary of one thousand rupees per mensem shall be entitled to from time to time and a constituency allowance of forty thousand rupees per mensem.
+(2) xxxx.
+
+## Provision 5
+
+5. Residence of Ministers Speaker, Deputy Speaker, Leader of the Opposition and Chief Whip.-Each Minister the Speaker, the Deputy Speaker, the Leader of the Opposition and the Chief Whip shall be entitled, without payment of rent, to the use of a fully furnished residence in the City of Trivandrum throughout their terms of office and for a period of fifteen days immediately thereafter and no charge shall fall upon the Minister or the Speaker or the Deputy Speaker or the Leader of the Opposition or the Chief Whip personally in respect of the maintenance of the residence, or, in lieu of the use of such furnished residence and its maintenance, to a house-rent allowance of one hundred and fifty rupees per mensem.
+
+## Provision 5A
+
+5A. Medical facilities to Ministers, Speaker, Deputy Speaker, Leader of the Opposition and the Chief Whip.- (1) Subject to any rules made in this behalf, every person who holds the office of a Minister or the Speaker or the Deputy Speaker or the Leader of the Opposition or the Chief Whip, and the members of his family shall be entitled to free medical treatment in any Government institution and to free medical attendance by any medical practitioner or other person in the service of the Government.
+(2) Subject to any rules made in this behalf, every person who holds the Office of a Minister or the Speaker or the Deputy Speaker or the Leader of the Opposition or the Chief Whip and the members of his family shall, after the commencement of the Payment of Salaries and Allowances (Amendment) Act, 1977, be entitled at the expense of the Government,-
+(a) to medical treatment in any institution other than a Government institution;
+(b) to medical attendance by any medical practitioner other than a medical practitioner in the service of the Government or by any other person not in the service of the Government, and accordingly, every Minister, the Speaker, the Deputy Speaker the Leader of the Opposition and the Chief Whip shall be entitled to all charges incurred by them in connection with such medical treatment and medical attendance.
+Explanation.- For the purposes of this section, “Members of family” means the wife or husband, children including adopted children and step children, and parents wholly dependant upon the Minister or the Speaker or the Deputy Speaker or the Leader of the Opposition or the Chief Whip, as the case may be. Substituted by Act 8 of 2018. Substituted by Act 13 of 1974. Added by Act 13 of 2003. Substituted by Act 8 of 2018. Omitted by Act 9 of 1992. Substituted by Act 22 of 1977. Substituted by Act 2 of 1982. Substituted by Act 22 of 1977. Substituted by Act 2 of 1982. Substituted by Act 22 of 1977. Substituted by Act 2 of 1982. Substituted by Act 22 of 1977. Substituted by Act 9 of 1992 Inserted by Act 9 of 1992. Inserted by Act 9 of 1992. Substituted by Act 9 of 1992. Inserted by Act 9 of 1992.
+
+## Provision 5B
+
+5B. Accident insurance to Ministers, Speaker, Deputy Speaker, Leader of the Opposition and Chief Whip.- Subject to any rules made in this behalf under section 10, the Ministers, the Speaker, the Deputy Speaker, the Leader of the Opposition and the Chief Whip shall be entitled to be insured at the expense of the Government against accidents during journey by air performed on public business.
+
 ## Provision 5C
 
 5C. Accident Insurance to Members of Legislative Assembly.—(1) Subject to such rules as may be made by the Government in this behalf, every member of the Legislative Assembly including the Ministers, the Speaker, the Deputy Speaker, Leader of the Opposition and the Chief Whip shall be entitled to be insured for an amount not exceeding twenty lakh rupees at the expense of the Government against accidents or other infirmities as may be specified in this behalf caused to him during his tenure as member of the Legislative Assembly, the Ministers, the Speaker, the Deputy Speaker, the Leader of the Opposition and the Chief Whip, as the case may be.
@@ -19,9 +60,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 5D
 
 5D. Air Journey for Members of Legislative Assembly.—Every member of the Legislative Assembly shall be entitled to be reimbursed with the charges incurred towards air journey inside and outside the State, for attending the meetings of the Legislative Assembly or of any Committee thereof subject to a maximum of rupees fifty thousand per annum.
+
+## Provision 6
+
 6. Conveyance for the Ministers, Speaker, Deputy Speaker, Leader of the Opposition and Chief Whip.-(1) The Government shall from to time provide suitable conveyances for the use of the Ministers, the Speaker, the Deputy Speaker, the Leader of the Opposition and the Chief Whip throughout their term of office and for a period of fifteen days immediately thereafter subject to such rules as regards their maintenance and repair as may be made by the Government.
 (2) The Ministers, the Speaker, the Deputy Speaker, the Leader of the Opposition and the Chief Whip shall be paid a sum of seventeen thousand rupees per mensem in lieu of the cost of petrol and oil for the conveyances for journeys performed within the City of Trivandrum and a radius of eight kilometers thereof.
 (3) Every Minister, the Speaker, the Deputy Speaker, the Leader of the Opposition and Chief Whip shall be entitled, for journeys on public business in places beyond a radius of eight kilometers of the city of Trivandrum, to use a Government conveyance in addition to the conveyance provided under sub-section (1).
+
+## Provision 6A
+
 6A. Free use of boats belonging to Government by Ministers, Speaker, Deputy Speaker , Leader of the Opposition and Chief Whip.-The Ministers, the Speaker, the Deputy Speaker , the Leader of the Opposition and the Chief Whip shall, while touring on public business, be entitled, without payment of charges, to the exclusive use of boats belonging to the Government. Substituted by Act 2 of 1982. Substituted by Act 2 of 1982. Inserted by Act 26 of 1991. Substituted by Act 8 of 2018. Inserted by Act 8 of 2018. Substituted by Act 22 of 1977. Substituted by Act 2 of 1982. Substituted by Act 2 of 1982. Substituted by Act 2 of 1982. Substituted by Act 25 of 1999. Substituted by Act 8 of 2018. Inserted by Act 9 of 1992. Substituted by Act 2 of 1982. Substituted by Act 2 of 1982. Substituted by Act 2 of 1982.
 
 ## Provision 7
@@ -37,8 +84,14 @@ Provided further that the Speaker or the Deputy Speaker shall not be entitled to
 Provided that the Leader of the Opposition or the Chief Whip shall not be entitled to any travelling allowance for journeys performed in any Government conveyance other than that provided under sub-section (1) of section 6.
 (4) The Ministers, the Speaker, the Deputy Speaker, the Leader of the Opposition and the Chief Whip shall not be entitled to any travelling allowances, incidental expenses and daily allowances for journeys performed within the City of Trivandrum and a radius of eight kilometers thereof.
 7A. xxxx. Substituted by Act 2 of 1968. Substituted by Act 25 of 2008. Added by Act V of 1956. Substituted by Act 22 of 1977. Substituted by Act 25 of 2008. Added by Act V of 1956. Inserted by Act 9 of 1992. Added by Act 22 of 1977. Inserted by Act 9 of 1992. Inserted by Act 22 of 1977. Inserted by Act 2 of 2008. Substituted by Act 2 of 2008. Substituted by Act 25 of 2008. Inserted by Act 2 of 2008. Substituted by Act 2 of 2008. Substituted by Act 25 of 2008. Omitted by Act 9 of 1992.
+
+## Provision 7B
+
 7B. Medical facilities to members of the Legislative Assembly.- Subject to such rules as may be made in this behalf, every member of the Legislative Assembly who does not hold any of the offices referred to in section 5A and the members of his family shall be entitled to medical treatment and medical attendance and to all other benefits in connection therewith to the same extent as a person holding any of the offices referred to in the said section and the members of his family are respectively entitled to under that section.
 Explanation.- For the purposes of this section, ‘member of family' means the wife or husband, children including adopted children and step children, and parents wholly dependent upon the member of the Legislative Assembly.
+
+## Provision 8
+
 8. Allowances of the members of the Legislative Assembly.-(1) Every member of the Legislative Assembly who does not hold any of the offices referred to in Sections 3 and 4 shall, subject to the other provisions of this Act, be entitled to receive:-
 (a) a fixed allowance of two thousand rupees per mensem; xxxx
 (aa) a constituency allowance of rupees twenty five thousand per mensem for meeting his expenditure for the performance of his duties as such member in his Assembly constituency; xxxx
@@ -87,6 +140,9 @@ Provided that such an officer may be allowed to continue in the service of the m
 Provided that it shall be lawful for the Government to enhance, by order, from time to time, the aforesaid amount of free transit coupons considering the periodical increase in rail charges or hike in the price of petrol/diesel.
 (2) Subject to such rules as may be made in this behalf, every member shall be entitled to utilise such rail travel coupons for the travel by such member and his or her spouse and one companion by any class by any railway in India.
 (3) xxxx
+
+## Provision 9B
+
 9B. Deduction of Government dues from allowances payable to members of Legislative Assembly.- Any amount payable to the Government by any member of the Legislative Assembly who does not hold any of the offices referred to in sections 3 and 4, in his capacity as such member, may, if such amount is not paid within the time or on or before the date fixed for its payment, be deducted from the fixed allowance or the travelling and daily allowance which he is entitled to receive under section 8, in accordance with such rules as may be made by the Government in this behalf.
 
 ## Provision 9C
@@ -96,6 +152,9 @@ Provided that it shall be lawful for the Government to enhance, by order, from t
 ## Provision 9D
 
 9D. Additional amenities to the Leader of Opposition and the Chief Whip who opt for the allowances etc., of Members of Legislative Assembly.—Where the Leader of the Opposition or the Chief Whip who opts under section 9C, to receive the allowances, amenities and other benefits to which a Member of the Legislative Assembly is entitled under this Act, desires any additional amenities by letter addressed to the Speaker, he shall be entitled to such additional amenities as may be specified in his letter, not exceeding the amenities which he would have been entitled as the Leader of Opposition or the Chief Whip, as the case may be.
+
+## Provision 10
+
 10. Power of Government to make rules.-(1) The Government may, by notification in the Gazette, make rules, either prospectively or retrospectively for carrying out the purposes of this Act.
 (2) Every rule made under this Act shall be laid as soon as may be after it is made before the Legislative Assembly while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if before the expiry of the session in which it is so laid or the session immediately following, the Legislative Assembly agrees that the rule should be either modified or annulled, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule. Substituted by Act 25 of 2008. Substituted by Act 16 of 1981. Substituted by Act 33 of 1989 Omitted by Act 13 of 2003. Inserted by Act 22 of 1977. Substituted by Act 33 of 1987. Substituted by Act 2 of 1968. Inserted by Act 24 of 1985.
 SCHEDULE I. Ministers, the Speaker, the Deputy Speaker, the Leader of Opposition and the Chief Whip.-The Ministers, the Speaker, the Deputy Speaker, the Leader of Opposition and the Chief Whip shall be given travelling allowances, incidental expenses and daily allowances at the following rates for journeys performed by them:-

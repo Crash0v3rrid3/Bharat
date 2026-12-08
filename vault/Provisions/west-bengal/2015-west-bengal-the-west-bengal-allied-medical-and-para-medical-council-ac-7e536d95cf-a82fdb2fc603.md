@@ -202,10 +202,6 @@ Provided that no such order shall be passed by the State Government unless the I
 (4) Any qualification granted to any student of such Institution on the basis of any examination or other test held after the date of communication of the order to the University or Institution under sub-section (2) shall cease to be a recognized qualification in relation to such students for the purposes of this Act. THE KOLKATA GAZETTE, EXTRAORDINARY, DECEMBER 18, 2015(cid:9) 21 (Chapter IV.—Allied-Medical and Para-Medical Education.—Sections 42-44.)
 (5) Where an order has been passed under sub-section (1) in relation to any Institution, the State Government may, on its own motion or on any representation received by it, if it is of the opinion that it is necessary or expedient so to do in the interest of the students of such Institution, take such steps considered to be necessary to safeguard the interest of students studying in such Institutions.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 42
 
 42. Recognition of qualification.—(1) The degree or diploma granted by State Medical Faculty of West Bengal or any recognised University or recognised Board in Schedule III shall be recognised qualification for the purposes of this Act.

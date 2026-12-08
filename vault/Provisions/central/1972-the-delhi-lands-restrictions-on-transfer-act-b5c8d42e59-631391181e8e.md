@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Regulation on transfer of lands in relation to which acquisition proceedings have been initiated.—No person shall, except with the previous permission in writing of the competent authority, transfer or purport to transfer by sale, mortgage, gift, lease or otherwise any land or part thereof situated in the Union territory of Delhi, which is proposed to be acquired in connection with the Scheme and in relation to which a declaration to the effect that such land or part thereof is needed for a public purpose having been made by the Central Government under section 6 of the Land Acquisition Act, 1894 (1 of 1894), the Central Government has not withdrawn from the acquisition under section 48 of that Act.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 5
 
 5. Application for grant of permission for transfer under section 4.—(1) Any person desiring to transfer any land referred to in section 4 by sale, mortgage, gift, lease or otherwise may make an application in writing to the competent authority containing such particulars as may be prescribed.
@@ -63,10 +59,6 @@ Explanation.—In computing the period of three years, under this section, in re
 ## Provision 8
 
 8. Restrictions on registration of transfers of land.—Notwithstanding anything contained in any other law for the time being in force, where any document required to be registered under the provisions of clause (a) to clause (e) of sub-section (1) of section 17 of the Registration Act, 1908 (16 of 1908), purports to transfer by sale, mortgage, gift, lease or otherwise any land or part thereof referred to in section 4, no registering officer appointed under that Act shall register any such document unless the transferor produces before such registering officer a permission in writing of the competent authority for such transfer.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
 
 ## Provision 9
 

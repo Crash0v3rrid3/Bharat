@@ -92,6 +92,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) All other sums received by the University.
 10. Application of General Fund: - The General Fund shall be utilized for meeting all expenses, recurring or non-recurring in connection with the affairs of the University; provided that no expenditure shall be incurred by the university in excess of the limits for total recurring expenditure and total non-recurring expenditure for the year, as may be fixed by the Board of Management, without the prior approval of the Board of Management.
 11. Officers of the University: - The following shall be the officers of the University, namely:-a) The Chancellor; b) The Vice-chancellor; c) The pro-Vice-chancellor; d) The Provost; e) The Proctor; f) The Deans of Faculties; g) The Registrar; h) The Chief Finance and Accounts Officer; and i) Such other officers as may be declared by the Statutes to be the officers of the University.
+
+## Provision 12
+
 12. The Chancellor.- (1) The Chancellor shall be appointed by the Sponsoring Body with the consent of the State Government for a period of five years from the date on which he enters Upon his office and shall not be eligible for re-appointment;
 Provided that a Chancellor shall notwithstanding the expiration of his term continue to hold office until his successor enters upon the office.
 (2) Any vacancy in the office of Chancellor shall be filled within six months from the date of such vacancy.
@@ -103,6 +106,9 @@ Provided that a Chancellor shall notwithstanding the expiration of his term cont
 (c) To remove the Vice-chancellor in accordance with the provisions of sub-section
 (8) of section 13; and
 (d) Such other powers as may be prescribed by the Statutes.
+
+## Provision 13
+
 13. The Vice-chancellor. - (1) The Vice-chancellor shall be appointed by the Chancellor from a panel of three persons recommended by the Board of Management and shall, subject to the provisions contained in sub-section (8), hold office for a term of three years:
 Provided that, after expiry of the term of three years, a person shall be eligible for rest-appointment for another term of three years;
 Provided further that a Vice-chancellor shall notwithstanding the expiration of his term continue to hold office until his successor enters upon the office.
@@ -381,10 +387,4 @@ SCHEDULE-II Disciplines in which University shall undertake study and research I
 5. Post Graduate Diploma in Patent Law Pharmacy Programmers:
 1. Bachelor and Master Degree Programmers in Pharmacy
 2. Diploma coerce in Pharmacy Research and Development Programmers in the above disciplines.
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 3]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-- [[Provisions/central/1985-the-indira-gandhi-national-open-university-act-3dac3b2122-8984c5d6df0f#Provision 28]]
 

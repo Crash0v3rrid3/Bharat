@@ -17,6 +17,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) It shall extend to the whole of the State of Bihar.
 (3) It shall come into force from such date which the Government may appoint by notification in the official gazette.
 CHAPTER-I Definitions
+
+## Provision 2
+
 2. Definitions.- (1) In this Act, unless otherwise requires in the context, definitions provided in the Bihar Tenancy Act, 1885, the Bihar Survey and Settlement Manual, 1959 and the Bihar Tenants' Holdings (Maintenance of Records) Act, 1973 shall remain prevailing.
 (2) Special definitions.-In the Act, unless otherwise required in the context -
 (i) "Act" means The Bihar Special Survey & Settlement Act, 2011;

@@ -111,6 +111,9 @@ Provided that where the estate officer is unable to decide as to the person or p
 (a) the determination of arrears of rent; or
 (b) the assessment of damages, is to be, or has been taken under this Act, dies before the proceeding is taken or during the pendency thereof, the proceeding may be taken or, as the case may be, continued against the heirs or legal repre-sentatives of that person.
 (2) Any amount due to the Government or to a local authority, as the case may be, from any person whether by way of arrears of rent, damages or costs shall, after the death of that person, be payable by his heirs or legal representatives, but their liability shall be limited to the extent of the assets ofthe deceased in their hands.
+
+## Provision 13
+
 13. Recovery ofmit, ela, as arreais ofpublzc ewnue due on land.--If any person refuses i fails to pay the arrears of rent payable undCi sub-section (1) of section 8 or the damages payable under sub-section (2) of that section or costs awarded to the Government or to local autho-rity, as the case may be, under sub-section (5) of section 10, or any portion of such rent, damages or costs, Within the time, if any, specified therefor in the order relating thereto, the estate officer may issue a certificate for the amount due to the Collector of the District in which the public building is Situate, who shall theieupon proceed to
 
 ## Provision 14

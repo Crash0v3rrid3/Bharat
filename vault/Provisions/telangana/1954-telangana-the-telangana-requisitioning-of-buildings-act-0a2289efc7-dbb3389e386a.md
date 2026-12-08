@@ -94,10 +94,6 @@ Explanation.- A Munsif appointed under the Telangana Civil Courts Act, 1972 (Act
 (3) Against an order passed by the District Munsif’s Court fixing the fair rent, the landlord or the competent authority or the licensee may, within fifteen days from the date of such order, prefer an appeal to the Subordinate Judge’s Court having jurisdiction over the area in which the building is situated or if there is no such Court, to the District Court; and the decision of the Subordinate Judge’s Court or the District Court, as the case may be, on such appeal shall be final and shall not be liable to review or revision.
 (4) When this Act comes into force in any area in the cities of Hyderabad and Secunderabad, applications for fixation of fair rent under sub-section (1) in respect of requisitioned buildings situated in such area shall lie to the Additional Judge of the City Civil Court, Hyderabad and appeals under sub-section (3) from any order passed by such Additional Judge shall lie to the Chief Judge of that Court.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 10
 
 10. Improvements.—The competent authority shall have power to make or authorize the making of additions or alterations to the requisitioned building without the consent of the landlord and without any liability to enhancement of rent by reason of such additions or alterations:
@@ -136,10 +132,6 @@ Provided that, on the expiry of the period of requisition or at the time of the 
 
 17. Act to override contracts and other laws.—(1) The provisions of this Act shall have effect notwithstanding anything to the contrary in any other law or in any contract.
 (2) When this Act comes into force in any area in the territories which immediately before the 1st November, 1956, were comprised in the State of Andhra, or in the territories specified in sub-section (1) of section 3 of the States Reorganisation Act, 1956 (Central Act 37 of 1956), the provisions of the Madras Buildings (Lease and Rent Control) Act, 1949 (Madras Act XXV of 1949) in the former case and the Hyderabad Houses (Rent, Eviction and Lease) Control Act, 1954 (Hyderabad Act XX of 1954) in the latter case, shall have effect subject to the provisions of this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 18
 

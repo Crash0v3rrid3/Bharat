@@ -96,8 +96,7 @@ OFFICERS OF CUSTOMS
 
 **Citation candidates**
 
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 7]]
-- [[Statutes/central/2005-the-national-tax-tribunal-act-d5f73086f0-1cf9b18820e8]]
+- [[Additional Documents/act/central/8fec8261d7930007-51161e4e3a54]]
 
 ## Provision 3
 
@@ -301,10 +300,6 @@ Explanation.—For the purposes of this section—
 (i) determined by the Board, or
 (ii) ascertained in such manner as the Board may direct, for the conversion of Indian currency into foreign currency or foreign currency into Indian currency;
 (b) ―foreign currency‖ and ―Indian currency‖ have the meanings respectively assigned to them in clause (m) and clause (q) of section 2 of the Foreign Exchange Management Act, 1999 (42 of 1999).
-
-**Citation candidates**
-
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
 
 ## Provision 15
 
@@ -602,11 +597,6 @@ Explanation.—For the purposes of this clause, ―joint venture in India‖ mea
 (g) ―Member‖ means a Member of the Appellate Authority and includes the Chairperson; and
 (h) non-resident‖, ―Indian company‖ and ―foreign company‖ have the meanings respectively assigned to them in clauses (30), (26) and (23A) of section 2 of the Income-tax Act, 1961 (43 of 1961).
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-foreign-trade-development-and-regulation-act-a4cf2e0a96-3c72551bec5b#Provision 7]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 28EA
 
 28EA. Customs Authority for Advance Rulings.—(1) The Board may, for the purposes of giving advance rulings under this Act, by notification, appoint an officer of the rank of Principal Commissioner of Customs or Commissioner of Customs to function as a Customs Authority for Advance Rulings:
@@ -649,10 +639,6 @@ Provided also that where the application is rejected, reasons for such rejection
 Explanation.—For the purposes of this sub-section, ―authorised representative‖ shall have the meaning assigned to it in sub-section (2) of section 146A.
 (6) The Authority shall pronounce its advance ruling in writing within three months of the receipt of application.
 (7) A copy of the advance ruling pronounced by the Authority, duly signed by the Members and certified in the prescribed manner shall be sent to the applicant and to the Principal Commissioner of Customs or Commissioner of Customs, as soon as may be, after such pronouncement.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 28J
 
@@ -972,10 +958,6 @@ Explanation 2 to sub-section (1) of section 3 of the Central Excise Act, 1944 (1
 (iii) ―software technology park unit‖ means a unit established under the Software Technology Park Scheme notified by the Government of India.
 62. Control over warehoused goods. Omitted by The Finance Act, 2016 (28 of 2016), s. 129 (w.e.f. 14-5-2016).
 63. Payment of rent and warehouse charges. Omitted by s. 129, ibid. (w.e.f. 14-5-2016).
-
-**Citation candidates**
-
-- [[Statutes/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74]]
 
 ## Provision 64
 
@@ -1340,10 +1322,6 @@ Explanation.—For the purposes of this section, the expression ―registered me
 Provided that the exemption under section 132 of the Code of Civil Procedure, 1908 (5 of 1908), shall be applicable to any requisition for attendance under this section.
 (4) Every such inquiry as aforesaid shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 108A
 
 108A. Obligation to furnish information.—(1) Any person, being—
@@ -1369,15 +1347,7 @@ Provided that the exemption under section 132 of the Code of Civil Procedure, 19
 
 **Citation candidates**
 
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 2]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Provisions/central/1992-the-foreign-trade-development-and-regulation-act-a4cf2e0a96-3c72551bec5b#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
+- [[Provisions/additional/act/central/68b80da2d8f66d17-7c6f9d97076a#Provision 2]]
 
 ## Provision 108B
 
@@ -1594,10 +1564,6 @@ Provided that when any proceeding is referred back *** by any court, Appellate T
 (f) ―Settlement Commission‖ means the Customs, Central Excise and Service Tax Settlement Commission constituted under section 32 of the Central Excise Act, 1944 (1 of 1944); and
 (g) ―Vice-Chairman‖ means a Vice-Chairman of the Settlement Commission.
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74#Provision 32]]
-
 ## Provision 127B
 
 127B. Application for settlement of cases.— (1) Any importer, exporter or any other person (hereinafter referred to as the applicant in this Chapter) may, in respect of a case, relating to him make an application, before adjudication to the Settlement Commission to have the case settled, in such form and in such manner as may be specified by rules, and containing a full and true disclosure of his duty liability which has not been disclosed before the proper officer, the manner in which such liability has been incurred, the additional amount of customs duty accepted to be payable by him and such other particulars as may be specified by rules including the particulars of such dutiable goods in respect of which he admits short levy on account of misclassification, under-valuation or inapplicability of exemption notification or otherwise and such application shall be disposed of in the manner hereinafter provided:
@@ -1629,11 +1595,6 @@ Provided that no amendment which has the effect of enhancing the liability of th
 Provided that the amount of settlement ordered by the Settlement Commission, shall not be less than the duty liability admitted by the applicant under section 127B.
 (9) Where any duty, interest, fine and penalty payable in pursuance of an order under sub-section (5) is not paid by the applicant within thirty days of receipt of a copy of the order by him, the amount which remains unpaid, shall be recovered along with interest due thereon, as the sums due to the Central Government by the proper officer having jurisdiction over the applicant in accordance with the provisions of section 142.
 (10) Where a settlement becomes void as provided under sub-section (8), the proceedings with respect to the matters covered by the settlement shall be deemed to have been revived from the stage at which the application was allowed to be proceeded with by the Settlement Commission and the proper officer having jurisdiction may, notwithstanding anything contained in any other provision of this Act, complete such proceedings at any time before the expiry of two years from the date of the receipt of communication that the settlement became void.
-
-**Citation candidates**
-
-- [[Provisions/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74#Provision 32A]]
-- [[Provisions/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74#Provision 32D]]
 
 ## Provision 127D
 
@@ -1725,6 +1686,10 @@ Explanation.—For the purposes of this sub-section,—
 (6) On ceasing to hold office, the President, Vice-President or other Member shall not be entitled to appear, act or plead before the Appellate Tribunal.
 (7) Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the President, Vice-President or other Members of the Appellate Tribunal appointed after the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall be governed by the provisions of section 184 of that Act:
 Provided that the President. Vice-President and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 129A
 
@@ -2016,10 +1981,6 @@ Provided that nothing contained in this sub-section shall apply to—
 (iii) any other goods or documents, which are likely to affect friendly relations with a foreign State or are derogatory to national honour;
 (d) a person who has been allowed to compound once in respect of any offence under this Chapter for goods of value exceeding rupees one crore;
 (e) a person who has been convicted under this Act on or after the 30th day of December, 2005.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-foreign-trade-development-and-regulation-act-a4cf2e0a96-3c72551bec5b#Provision 5]]
 
 ## Provision 138
 
@@ -2336,10 +2297,6 @@ Explanation.—In the case of a firm, company or other association of persons, t
 (7) Any duty or penalty payable under any repealed enactment may be recovered in a manner provided under this Act but without prejudice to any action already taken for the recovery of such duty or penalty under the repealed enactment.
 (8) The mention of particular matters in sub-sections (4), (5), (6) and (7) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeals.
 (9) Nothing in this Act shall affect any law for the time being in force relating to the constitution and powers of any Port authority in a major port as defined in the Indian Ports Act, 1908 (15 of 1908).
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 161
 

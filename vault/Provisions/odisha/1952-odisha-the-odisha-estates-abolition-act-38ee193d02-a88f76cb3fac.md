@@ -212,6 +212,9 @@ Explanation II – Tenures and under-tenures under an intermediary shall be trea
 Explanation III - Minor Darmilla Inams referred to in section 8-C shall, for the purpose of assessment and payment of compensation, be treated as separate estates.
 25. Powers of Compensation Officer to disregard certain trusts - Notwithstanding anything contained in clause (2) of section 28, the Compensation Officer in preparing the Compensation Assessment roll shall, where a trust has been created on or after the 1st day of January, 1946 in respect of an estate and where compensation shall be assessed as perpetual annuity, obtain the previous sanction of the State Government:
 Provided that it shall be competent for the State Government to refuse such sanction.
+
+## Provision 26
+
 26. “Previous Agricultural year” and “gross asset” defined.- For the purpose of this Chapter - “previous agricultural year” means the agricultural year immediately preceding that in which the date of vesting falls;
 (1) “gross asset” when used with reference to an estate means the aggregate of the rents, including all cesses, which were payable in respect of the estate for the previous agricultural year-
 (a) by the immediately subordinate intermediary in case such immediately subordinate intermediary is an intermediary of a permanent or resumable tenure;
@@ -285,6 +288,9 @@ Provided that any sum shown in either of the said annual returns as having been 
 (d) (i) as the commencement of the proceedings before the Tribunal the Intermediary shall state what in his opinion is the fair amount of compensation;
 (ii) the Tribunal in giving its award shall have regard to the provisions of sub-sections (2) and (3) and to the opinion of the mining expert, with regard to the extent of the mining operations carried on and of the minerals obtained and determine the amount of compensation to be payable to the Intermediary in accordance with the principle laid down in clause (a);
 (iii) every award made by the Tribunal under this sub-section shall be communicated to the Compensation Officer who made the reference and thereupon he shall proceed to complete the Compensation Assessment-roll accordingly.
+
+## Provision 31
+
 31. Preliminary publication of Compensation Assessment-roll.- (1) After the amount of compensations to be paid in respect of an estate which has vested in the State under the provisions of this Act, has been determined in accordance with the provisions of sections 28 and 30 the Compensation Officer shall ascertain by such enquiry as he deems fit the shares possessed by each share holder in the estate and apportion the compensation among the co-sharers in proportion to their shares. He shall then cause a draft of the Assessment-roll to be published in the prescribed manner and for the prescribed period which shall not be less than thirty days and shall send by registered post, with acknowledgement due lor otherwise to his satisfaction a Copy of such draft to the intermediary whose name appears in such draft Compensation Assessment- roll or in case of his death, to his legal representative. The Compensation Officer shall receive and consider any objection which may be made to any entry in such draft Compensation Assessment- roll or to any omission therefrom during the period of publication and shall dispose of such objections according to such rules as the State Government may make in this behalf.
 (a) Nothing in sub-section (1) shall be deemed to require the Compensation Officer to make the apportionment where it is not reasonably practicable for him to do so due to the default on the part of all or any of the share-holders to appear before him.
 (2) Separate draft Compensation Assessment-roll shall be prepared and published under sub-section (1) for different estates.
@@ -332,12 +338,25 @@ MISCELLANEOUS 38-A. Review - Any decision made or order passed under this Act, w
 (2) The Board of Revenue shall not, -
 (i) * * * *
 (ii) revise any decision or order under this section without giving the parties concerned an opportunity of being heard in the matter.
+
+**Citation candidates**
+
+- [[Provisions/odisha/1952-odisha-the-odisha-estates-abolition-act-38ee193d02-a88f76cb3fac#Provision 7]]
+
+## Provision 39
+
 39. Bar to jurisdiction of Civil Courts in certain matters. - No suit shall be brought in any Civil Court in respect of any order passed under Chapters II to VI or concerning any matter which is or has already been the subject of any application made or proceedings taken under the said Chapters.
 40. Delegation - The State Government may, by notification, direct that any power which is conferred on them by this Act shall, in such circumstances and under such conditions, if any, as may be specified in that direction, be exercised or discharged by any officer not below the rank of a member of the Board of Revenue subordinate to the State Government.
+
+## Provision 41
+
 41. Protection of action taken under this Act. - (1) No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done in pursuance of this Act or any rules made thereunder.
 (2) No suit or other legal proceeding shall lie against the State for any damage caused or likely to be caused or any injury suffered or likely to be suffered by virtue of any provisions of this act or by anything in good faith done or intended to be done in pursuance of this Act or any rules made thereunder.
 42. Collector, Claims Officer and Compensation Officer to have powers of Civil Court and inquiry conducted by them to be deemed to be judicial proceeding - (1) The Collector for the purposes of inquiries under sections 5,6,7, 7-A and 8-A a Claims Officer for the purpose of inquiries under section 20, a Compensation Officer for the purpose of inquiries under Chapters V and VI and Tribunal for the purpose of sections 8-E, 13, 30 and 36 shall have power to summon and enforce the attendance of witnesses or of any person having an interest in the subject matter of such inquiry and to compel the production of documents by the same means and so far as may be, in the same manner as is provided in the case of a Civil Court under the Code of Civil Procedure, 1908.
 (2) Every such inquiry conducted by the Collector or a Claims Officer or a Compensation Officer or a Tribunal shall be deemed to be a “judicial Proceeding” within the meanings of sections 193 and 228, and for the purpose of section 196 of the Indian Penal Code and every statement made by any person examined by or before him with reference to such inquiry, whether upon oath or otherwise, shall be taken to be evidence within the meaning of the same Code.
+
+## Provision 43
+
 43. Power of Collector, Claims Officer and Compensation Officer to require production of documents, etc. - The Collector, the Claims Officer or the Compensation Officer may, by written order, require any person to produce such documents, papers and registers or to furnish such information as the Collector, Cla ims Officer or the Compensation Officer may deem necessary for the proper discharge of his powers and duties under the different provisions of this Act.
 44. Penalties - If any person willfully fails or neglects to comply with any lawful order passed under this Act or contravenes any such order or offers resistance or obstruction to the taking by the Collector of charge or possession of any property which has vested in the State under this Act or furnishes information which he knows or has reason to believe to be false or does not believe to be true, he shall, on conviction by a Magistrate, be punishable with imprisonment which may extend to two years or with fine or with both:
 Provided that no prosecution under this section shall be undertaken except with the previous sanction of the State Government.
@@ -383,10 +402,6 @@ Provided that no prosecution under this section shall be undertaken except with 
 Provided that no decree for arrears of rent or order for ejectment in default of arrears of rent shall be executed by ejectment of the judgment –debtor from his holding.
 (2) Where an Intermediary assigns his arrears of rent, cesses, royalties and other dues, which accrued due to him before the date of vesting, to the State Government on such terms and conditions as may be agreed upon between them the State Government shall have the power to collect such arrears and dues as arrears of land revenue.
 50. Power remove to difficulties - If any difficulty arises in giving effect to the provisions of this Act, the State Government may as occasion may, require to do anything which appears to them necessary for purpose of removing the difficulty. ORISSA ACT 22 OF 1979 *THE ORISSA ESTATES ABOLITION (AMENDMENT) ACT, 1979 Received the assent of the Governor on the 2nd October 1979, first published in an extraordinary issue of the Orissa Gazette, dated the 15th October 1979 AN ACT TO AMEND THE ORISSA ESTATES ABOLITION ACT, 1951 B E it enacted by the Legislature of the State of Orissa in the Thirtieth Year of the Republic of India, a follows:-
-
-**Citation candidates**
-
-- [[Provisions/odisha/1952-odisha-the-odisha-estates-abolition-act-38ee193d02-a88f76cb3fac#Provision 7]]
 
 ## Provision 1
 

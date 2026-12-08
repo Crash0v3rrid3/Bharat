@@ -40,8 +40,3 @@ NOTIFICATION New Delhi, the 9th April, 2018 G.S.R. 350(E).—In exercise of the 
 SARVESH KUMAR
 KUMAR SRIVASTAVA ♦O ' O'
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 21B]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 21B]]
-

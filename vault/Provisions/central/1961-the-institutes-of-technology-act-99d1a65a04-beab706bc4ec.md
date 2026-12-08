@@ -98,10 +98,6 @@ Provided that in the case of the Indian Institute of Technology (Banaras Hindu U
 (a) the Board of such Institute shall consist of Vice-Chairman to be nominated, after a period of three years from the commencement of the Institutes of Technology (Amendment) Act, 2012 (34 of 2012), by the Executive Council referred to in clause (d) of section 2 of the Banaras Hindu University Act, 1915 (16 of 1915), from amongst its members including its Vice-Chancellor;”
 (b) four persons to be nominated under clause (d), out of which two persons to be nominated by the Executive Council referred to in clause (d) of section 2 of the Banaras Hindu University Act, 1915 (16 of 1915), from amongst its members including its Vice-Chancellor.
 
-**Citation candidates**
-
-- [[Provisions/central/1915-the-banaras-hindu-university-act-5351ef1160-081335361591#Provision 2]]
-
 ## Provision 12
 
 12. Term of office of, vacancies among, and allowances payable to, members of Board.—(1) Save as otherwise provided in this section, the term of office of the Chairman or any other member of the Board shall be three years from the date of his nomination.
@@ -133,10 +129,6 @@ Provided that in the case of the Indian Institute of Technology (Banaras Hindu U
 (d) three persons, not being employees of the Institute, to be nominated by the Chairman in consultation with the Director, from among educationists of repute, one each from the fields of science, engineering and humanities; and
 (e) such other members of the staff as may be laid down in the Statutes.
 Provided that in case of the Indian Institute of Technology (Banaras Hindu University), Varanasi, three members shall be nominated by the Executive Council referred to in clause (d) of section 2 of the Banaras Hindu University Act, 1915 (16 of 1915).
-
-**Citation candidates**
-
-- [[Provisions/central/1915-the-banaras-hindu-university-act-5351ef1160-081335361591#Provision 2]]
 
 ## Provision 15
 
@@ -360,10 +352,6 @@ Explanation. 1—The reference in clause (a) of this section to the commencement
 Explanation 2.—The reference in clauses (e) and (f) of this section to the commencement of this Act shall be construed in relation to the Indian Institute of Technology, Roorkee as the reference to the date on which the provisions of the Institutes of Technology (Amendment) Act, 2002 come into force.
 Explanation 3.—The reference in clauses (k), (l) and (m) of this section to the commencement of this Act shall be construed in relation to the Indian Institute of Technology (Banaras Hindu University), Varanasi, as the reference to the date on which the provisions of the Institutes of Technology (Amendment) Act, 2012 (34 of 2012) come into force.
 Explanation 4.—The reference in clauses (q), (r) and (s) of this section to the commencement of this Act shall be construed in relation to the Indian Institute of Technology (Indian School of Mines), Dhanbad, as the reference to the date on which the provisions of the Institutes of Technology (Amendment) Act, 2016 come into force.
-
-**Citation candidates**
-
-- [[Provisions/central/1915-the-banaras-hindu-university-act-5351ef1160-081335361591#Provision 2]]
 
 ## Provision 39
 

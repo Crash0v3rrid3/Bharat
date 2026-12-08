@@ -11,50 +11,34 @@ Original: [[Statutes/madhya-pradesh/1999-madhya-pradesh-madhya-pradesh-panchayat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 28
+## Provision 16
 
-28. I \ I I i I I I.—Compassionale Appointment.
-29. Departmental examination and training.
-30. Gradation list.
-31. Seniority.
-32. Increments.
-33. Age of superannuation.
-34. Control and Discipline.
-35. Relaxation.
-36. Saving.
-37. - Repeal and Savings. Schedules. R. PAN. SERVICE (KALA I<ARMI) RECRUIT. RULES, (PR)
-MADHYA PRADESH P ANCHAYAT SERVICE (KALA KARMI) RECRUITl\iENT RULES,.1999 conferred by sub-section (1) of Section 95 read With sub-section (2) of Section 70 of the Madhya Pradesh Panchayat Raj Adhiniyam, 1993 (No. of 1994), the State Government hereby makes following rules, the same having been previously published as required by sub-section (3) of the Section 95 of the said Act, namely:_ . Short title and commencement.-(1) Tbese rules may be called the Madhya Pradesh Panchayat Service (Kala Karmi) Recruitment Rules, 1999.
-(2) These rules shall come into force from the date of their final publication in the Madhya Pradesh Gazette.
+16. Disqualification for appointment. -
+17. Appointment to Service.
 
-## Provision 2
+## Provision 4
 
-2. a.—Application.-Unless otherwise provided in Madhya Pradesh Panchayat Raj Adhiniyam, 1993 (No.1 of 1994) or any other rules made thereunder, these rules shall apply to the all posts in Zila Panchayat Kala Karmi, Pramukh Kala Karmi but shall not apply to the following categories, namely:-
-(a) Posts on a contingency paid establishment, or work-charged estab-lishment or daily wage establishment:
-(b) Posts to which appointments are made on part time basis: and ' -:':'{c}-Poststo-Whkh:apP-ointm:enatrse make-on contract.basis;:-:._,~o-=._:~-:o~_~~-.;-_:: "~.- - ---:.
-3. Definitions~-In these rules. unless the context otherwise requires,-
-(a) "Act"means the Madhya Pradesh r:1J1(.hayatRaj Adhiniyam, 1993 (No.1 of 1994):
-(b) "Appointing AuthOrity" in respect of service, means the authority shown as appointing authority for the post concerned in the Schedule-V:
-(c) "Other Backward t~sses" means the Other Backward Classes of citizens specified by the General Administration Department of Govern-ment of Madhya Pradesh vide notification No. F-1-8-5-XXV-4- 84, dt. .- - ---26-12-1984 as amended-fr-om-time-totime:-_.. __~. _..__. _'_'. _ :(d)"Panchayat' means Zila Panchayat:
-(e) "Panchayat Service" means the service ofZila Pancbay'tt or Janpad Panchayat, as the case may be, under sub-section (1)of Section 70 of the Act:
-(f) "Prescribed Authority" means the authority officer notified by the State Government in accordance with the provisions of sub- section (I) of Section 70 read with clause (XXI)of Section 2:
-(g) "Schedule" means the schedule appendt:fdto lpesp. Rules: (id "Scheduled Castes" means any caste or the tribe 'Orpart of or group within a caste, race or tribe specified as Scheduled Castes..w. ith respect to the State of Madhya Pradesh under Article341 of the Consti~tion ofIndia:
-(i) "Scheduled Tribes" means any tribe, or tribal community_or part of or group Within a tribe or tribe community specified as Schedu~n Tribes with respect to the State of Madhya Pradesh -under Article 342-'-ofthe Constitution of India: -
-(j) "Section" means sections of the Act: (PR) PAN. SERVICE (KALA KARM!) RECRUIT. RULES, R.
-(k) "Selection Committee" means a selection committee constituted for selection of persons for employment in jhe Panchayat Service;
-(1) "Stan,ding Committee" means the Committee constituted by the Panc~ayat under the provisions of Section 47 of the Act;
-(m) The words and expressions used if! these rules but not defined tlj,erein shall have the meaning respectively as assigned to them the Madhya Pradesh Panchayat Raj Adhiniyam, 1993 (No.,l.of 1994).
 4. Constitution of the service.-The service shall consist of the ldlowing persons, namely:--.
 (1) Persons, who, at the commencement of these rules, are holding substantively the posts specified in Schedule-I.
 (2) Persons, recruited to the service before the commencement of these rules, and '
 (3) Persons recruited to the service in accordance with the provisions of these rules. '
+
+## Provision 5
+
 5. Staffing Pattern in the Panchayat Seruice.-(1) The Staffing of Panchayat Service shall be such as may be determined by the State Government by general or special order, from time to time:
 Provided that prescribed in the service either on a permanent or temporary basis for the concerned Panchayat..
 (2) The prescribed authority may convert any temporary post which is cQntinued for five years continued by into a permanent post. - --6. 'Classification "and scale 'of pay' -etc;-The -classification of- the,---, service, the rule of any attached thereto and the number of posts included in the service shall be in accordance wi~h the provision contained in Schedule- I.
+
+## Provision 7
+
 7. Methods ofrecruitment.-(1) Recruitment to the Panchayat Service to a post or class of posts shall be made by th~ following methods:-
 (a) By direct recruitment by'written examination or interview or by both;,
 (b) By promotion of a person employed. in the Panchayat service; .(c) By. transfer.ondeputation of a person serving in connection, with the affairs of any local authority of the State Government;' --and '
 (d) By transfer of persons who hold in a substantive capacity such , posts in such services'as may be specified in this behalf.
 (2) The number of persons recruited under clause (b) of such rule (1) shall not at any time exceed'the percentage shown into Schedule-II of the number of duty posts as specified in Schequle-I. " , (3) Subject to the provisions of these rhles the method or melhods of recruitmeAt to be adopted for the purpose offilling any particular v~cancy or vacancies in the service as may be reql\iired to be' filled during any, " particular period of recruitn'lent, and' the',number of persons, to be', on recruited by each, method, shall" be dete'rmined each occasi,on by the, Appointing Authority in' consultation with General Administration Com-mittee of the Panchayat., ' . (4),NotwithstandIng anylhirig 'co~tai~ediri sub-section (1), ifill' th~ , opinion of the app~)illtin~authority, the exigencies of service 'so require, the appointing authority may with the prior permission of the prescribed . authority may adopt such other methods of recruitment other than those .... '..... R.8.PAN. SERVICE (KALA KARMl) RECRUIT. RULES, (PR) specified in the said sub-rule ( ).
+
+## Provision 8
+
 8. Reservation o~posts in rec:ruitment.-(l) A Prescribed percentage .e of posts in Panchayat Service shall be reserved for Scheduled Castes, Scheduled Tribes and Other Backward Classes for appointment having. d regard to their population in a particular District.. le. --.....Explanation.-In calcul.ating the number of vacancies to be reserved for members of each category of the Scheduled Castes, Scheduled Tribes Le and Other Backward Classe!?, all vacancies existing on the dc~.teof com-mencement of these rules of arising subsequent to that date should be taken into account in accordance with the provisions of the Madhya Pradesh Lok Sewa Anusuchit Jatiyon, Anusuchit Jan Jatiyon Aur Anya Pichhada "argon Ke Liye Arakshan Adhiniyam, 1994 (No. 21. of 1994).
 (2) There shall be reserved thirty percent of posts in the Panchayat Service in favour of women and the said reservation shall be horizontal S and compartment wise.
 Explanation.-For the purpose of sub-rule (2) and (3) "horizontal and of compartment-wise reservation" means reservation in each category name-ly Scheduled Castes, Scheduled Tribes, Other Backward Classes and unreserved. or
@@ -82,16 +66,13 @@ Explanation.-For the purpose of sub-rule (2) and (3) "horizontal and of compartm
 (3) Desirable qualification and other conditions.-:On recommenda-tion of Appointing AuthoIity,.General Apministration Committee may prescIibed such. desirable qualifications arid other' conditions as it may be necessary to maintenance the high quality and efficiency in the cadre. r
 (4),Fees.-Panchayat may iillpose such application fees as may be necessary to meet out expenses in this regard. Concessional rate of fee shall be applicable to candidates belonging to Scheduled Castes, Scheduled TIibesand Other Backward Classes:
 Provided that candidates belong to below poverty line family shall be exempted from paying such application fee.. -..
-10. Disqualifications for appointment to Panchayat Service Kala Karmi.-No person shall be appointed by direct recruitment to any post:_ R.II (PR) PAN. SERVICE (KALA KARM!) RECRUIT. RULES, 1999 ( ) Unless he is a citizen of India or a subject ofNepa or Bhutan and permanent o;iginalresident of Madhya Pradesh;;-
-(2) If he has been dismissed for misconduct from service of Central Government, State Government, Zila or Janpad Panchayat or Gram Panchayat or any other local authority of a Co-operative Society or any Public Sector Undertaking under the control of Central Governrnent or State Government;,
-(3) If he has been convicted of an offence which involves moral turpitude;
-(4) If he has been convicted of an offence.against women torture:
-Provided that where such case is in pending, in a court against candidate, his case of appointment shall be kept pending till the final decision of the Criminal Case;
-(5) If he has more than one wife living, and in case of a female candidate, if she has married to a person having a wife living already;
-(6) If he has convicted of criminal offence punishable with simple or rigorous imprisonment exceeding six months shall be presumed to be unsuitable for employment:
-Provided that if a person has been so convicted but has been let off only with a warning and has not been sentenced to undergo any punish-ment, such conviction shall not be taken into ac.count;
-(7) If he does not possess minimum prescribed qualification for the ~i - -.-Po.s\;8~rIfhe is: ~~ -~~ploy~e of the Central Govern~~n:t -or the -state---- --. Government or of any local authority or of/Central Government or State Government undertaking or of any government aided body, unless he obtains no objection certificate of his employer and submits it alongwith his application..
+
+## Provision 11
+
 11. Relaxation in qualification, experience etc.-When the prescribed authority, on the report of appointing authority is or opinion, that the sufficient members of candidates having requisite qualification, experience etc., are likely to be not available, he may allow the appointing authority to relax. such qualification,. experience etc..With-such conditions - -as may be necessary to maintain the quality and efficiency of the cadre.
+
+## Provision 12
+
 12. Selection Comm.ittee.-Fordirect recruitment to the Panchayat Service Kala Karmi there shall be constituted a Selection Committee consisting of the following:-
 (1) President of the concerned Panchayat Chairman
 (2) Two of the Chairperson of Standing Committees .nominated by General Administration Committee. Member.
@@ -100,6 +81,9 @@ Provided that if a person has been so convicted but has been let off only with a
 (5) Any officer not below the raDk of Deputy Collector, nominated by Collector. -.. - - - Member
 (6) One member nominated by the General Administration Committee.: Member
 (7) Chairperson. of.the Educational Committee' Member R.14 PAN. SERVICE (KALA KARMl) RECRUIT. RULES, (PR) ( ) Chief Executive Officer of the Zila Panchayat. Member/ Secretary
+
+## Provision 13
+
 13. Direct recruitment by written test or by interview or by both.-(l) Direct recruitment shall be made in holding written test or by interview or by both at such intervals, as the appointing authority may from time to time determine in consultation with GeIl~ral Administration Committee.
 (2) Mter scrutiny of the applications received, a list of eligible can-didates for each category shall be prepared in order of the marks obtained in the qualifying examination prescribed for the post.
 (3) The member of candidates allowed to appear in written test or called for interview, shall not exceed ten times of the vacancies in each category. The candidates shall be considered for written test or interview in the order in which their names appear in the list prepared in accordance with the provisions of above sub- rule (1).
@@ -108,29 +92,48 @@ Provided that if a person has been so convicted but has been let off only with a
 (6) When direct recruitment is made by holding interview only, the ~ marks allotted for oral test shall not exceed fifteen percent of the minimum marks. The remaining marks shall be awarded on the basis of academic qualificatiQn,.~xperience, participation in activ~ties of NCC/NSS. Scouts ~ Guides, participation in the games and extra curricular activities of not below the level of State, etc. The distribution of marks for such various activities and other norms shall be decided by Selection Committee. g
 (7) In interview, the suitability of the candidates shall be accessed by s --- orarfesrliaViiig-regardt6-tIieirp-ersoiiauty~- gerieni.r proficiency, profes--- - -------. sional knowledge, communication skills in local dialect, knowledge oflocal environment, general knowledge, general aptitude etc. e
 (8) The written test shall be held' by the Chief Executive Officer or any other Officer nominated by the Chief Executive Officer under the direction and supervision of the Selection Committee..'
+
+## Provision 14
+
 14. Inviting Application for Direct Recruitment.-(l) Appointment by direct recruitment shall be made by lnviting applications. through advertisement in a daily news-paper widely.<;irculated in that area. The' advertisement shall also specifyillg the narrt1e.of the post, qualification required to be possessed by the candidate, nutnber of vacancies to be filled in, number of vacancies reserved for Scheduled Castes, Scheduled Tribes and Other Backward Classes and other categories and particulars includ-ing pay scales, criteria fixed for recruitment, etc.
 (2) A copy of such adve'rtisemenf shall be affixed on the notice board of the Panchayat. Office and District Col1ectorate.
 (3) Such vacancies shall also be. intimated to be local Employment Exchange. (PR) PAN. SERVICE (KALA KARMI) RECRUIT. RULES, R.15 . Selection Committee Decision About the Eligibility of Can-didate shall be final. -The decision of the Selection Committee as to the eligibility or otherwise of a candidate for admission to examination sha~l be final. . Disqualification for appointment.-Any attempt on the part of a candidate or his reLtlllHl::u:>r friends to enlist support by directly or indirectly for his appointment to any post in Panchayat Service-KalaKarmi or for promotion to any higher post in such service, shall disqualify him for appointment or promotion for such a period as may be decided by Selection Committee or Departmental Promotion Committee.
+
+## Provision 17
+
 17. Appointment to Service. -Allappointments to the service after the commencement of these rules, shall be made by the appointing authority as shown in.Schedule-V and no such appointment shall be made except after selection by one of the methods of recruitment specified in rule-.
-18. Physical fitness certificate and production of evidence as to I good character.-(1) The character of a candidate for recruitment to the .! Panchayat Service shall be such as to render him 8suitable in all respects I " for employment in Panchayat Service. The character verification of the I. candidates shall be made through District Police.The candidate shall have II to suggest the names of two persons (not in relation to him) who may have I; been known to him during the three years immediately preceding the date of application for such recruitment to act as reference. If it is brought to I '~JI..' the notice of appointing authority about the character of the candidate is such as to render him unsuitable for appointment to Panchayat Service, "r'I'=--"-'-.-the -appoifitin-gauthoiity shall becorripetent -tbO remove the "name -of such --." t.-: candidate from the select list. /
-(2) Appointment to any post by direct recruitment shall be subject to the production ofa medical certificate physical fitness in the form annexed issued by CivilSurgeon or District MedicalBOardduly constituted by the State Government, for this purpose.
+
+## Provision 19
+
 19. Appointment by promotion.-(l) There shall be constituted a committee consisting of the Members mentioned in Schedule-IV for , i making a preliminary selection for promotion of eligible candidates: ijI t '"i Provided that for the constitution of Committee under this sub- rule, II, I the provisions of Section 8 of the Madhya Pradesh Lok Sewa Anusuchit Jatiyon, Anusuchit Jan Jatiyon Aur Anya Pichhada Vargon Ke LiyeArak-I I I: shan Adhiniyarn, 1994 (No.21 of 1994)shall also be applicable. I
 (2) The Committee shall meet at all intervals ordinarily hot exceeding' 'i one year. I, ! 20. Eligibility for promotion.-Subjec~ to provisions of sub-rule 21, the Committee referred to in sub-rule (l)"of rule 19, Committee shall consider the cases of all persons who on the 1st Day of January of that year had completed such number ofyears of ~ervice(whether officiatinger substantive) in the post from which promotion is to be made or on any other post or post declared equivalent thereto by the Government as specified in column (3) of the Schedule IV and are within the zone of consideration in accordance with the provisions of rule 21:
 Provided that' the service of the released officers of the emergency. commission and short services commission after their appointment in"the service shall be counted from the date from which they have been deemed to have been appointed in the service in accordance with. General Ad-ministration Department:s No. 2266/1967/1/3/67, dt. 21-10-1967:
 Providedfurther that no junior person shall be con,sideredfor selection grade/promotion in preference to the persons senior to him. only on the basis of completing the prescribed period of service. . Reservation in promotion (limits on extent of zone of con-sideration).-(I) There shall be reservation and limits on the extent of zone of consideration. for the employees of Scheduled Castes and Scheduled Tribes in accordance with the provisions of the Madhya Pradesh Civil Service (Reservation in promotion and limits on the extent of zone of consideration) Rules, 1997 mutc..tis-mutandis apply to the promotion in Panchayat'Service. and as per order issued by the General Administration Department of Government of Madhya Pradesh from time to time.
 (2) If the number of eligible candidates of reserved categories found fit for promotion falls short of the number ofvacancies reserved for them, the remaining such vacancies shall not be filled and be carry forward upto coming three years. Mter that the vacancies can be deserved with the permission of the Prescribed Authority.
+
+## Provision 22
+
 22. Preparation of the list of suitable persons.-(I) The Committee referred to in sub-rule (1) of Rule 19 shall prepare a list of such persons as satisfy the condition prescribed in Rule 14 and are held by the said Committee to be suitable for promotion to the Panchayat Service. The list shall be sufficient to cover the retirement and promotion .during the course of one year from the date of preparation ofthe select list. --:"A'resehi'e -lisCcoflsistihg- percent-ofllie-number of persons included---,----: - " _-' in the said list shall also be prepared to meet the unforeseen vacancies viewing during the course of the aforesaid period.
 (2) For preparing the select list of persons for promotion from the post of Class IV to Class III and from Class III to Class II the criteria shall be seniority subject to fitness.
 (3) The names of the employees included in the list shall be arranged in order to seniority in their service or post as specified in column (2) of '.' Schedule-IV at the time of preparation of such select list: ~:',- ---- ---Provided -that--any -junior-employee-who-in- the opinion--oLthe said - ---------, Committee, if of exceptional merit 8:lldsuitability may be assigned in the', t list higher place than that of an officialsenior to him.
 Explanation.-A person whose name is included in a select list but who is not promoted during the validity of the list. shall have no claim to seniority over those considered in a s}lbsequent selection merely by the fact of his earlier selection.
 (4) The list so prepared shall be reviewed and revised at such intervals as may be necessary.
 (5) If in the process of selection, review'l!orevision. it is proposed to supersede any member of the service. thesciid Committee shall record its y reason for the proposed supersession. s
+
+## Provision 23
+
 23. Select List.-(l) The appointment authority shall consider the list )f prepared by the said Committee. and unless it considers any change necessary. approved the list. y
 (2) If the appointing authority considers if necessary to make any change in the list, shall approve the Jist finally with such modifications. if any, narrating, reasons thereof in writing. (PR) PA- \!. SERVICE (KALA KARMI) RECRUIT. RULES, 1999 R.24
 (3) The list as finally approved by the appointing authortty shall from the select list for promotion of the members of. service from the post mentioned in column (4) of the said Schedule. . (4) The select list shall ordinarily be inforce until it is reviewed 'or. revised in accordance with sub-rule (4) of rule, but its validity shall not' be extended beyond a total period of 18 months' from the date of its preparation:
 Provided that in the event of a grave lapse in the conduct or perfor-mance of duty on the party 'of any person included in the select list a special review of the select list may be made at the instance of appointing authority and the said committee may if it thinks fit, remove the names of such persons from the select list.
+
+## Provision 24
+
 24. Appointment to the service from from the select list.-(I) Appointment to the service from the select list to post born on the cadre of the service shall be made in accordance with the roaster prescribed by the State Government under the Madhya Pradesh Lok Sewa Anusuchit Jatiyon, Anusuchit Jan Jatiyon Aur Anya Pichhada Vargon Ke Liye Arak-shan Adhiniyam, 1994 (No. 21 of 1994) and maintained by the Panchayat irrespective of their relative rank as compared with other employee in the select list:
 Provided that where administrative exigencies so require, a person whose name is not included in the select list may be appointed to the service if the appointing authority is satisfied that the vacancy is not likely to lost more than three months. It to - (2) shall ribt ordinarily benecess-ary' con'sult the' satdcoriiIriittee -,... before appointment of a person whose,name is included in the select list to the service unless during the period intervening between the inclusion of his name in the select list and the date of his proposed appointment, there occur any detoriation in his work, which in the opinion of the appointing authority is such as to render him unsuitable for appointment to the Panchayat Service.
+
+## Provision 25
+
 25. Probation and Confirmation.-(a) All appointments to the Panchayat Service or post whether by direct recruitment or by promotion .shall be made on probatio~. )11e peri()g of pro1?at~<2ns.!l.C!1n?~_o_~~~..y~~s: __
 Provided that the appointing authority may for sufficient reason to be recorded extend the period of probation for a period not exceeding one year.
 (b) During the period of probation of employees, a six monthly con-fidential report shall be written and it 'shall include comments on.his work, efficiency and devotion to duty.
@@ -138,35 +141,63 @@ Provided that the appointing authority may for sufficient reason to be recorded 
 (d) No person shall be confirmed inVa post in the Panchayat Service unless he has completed the period of his probation satisfactorily and has passed the departmental examination if any, and has successfully under-gone training, 'if any laid down by the State Government or by the Panchayat for the holder of such post.
 Explanation.-Confirmation under this sub:-rule~may,be made with effect from the date of continuous officiation of the person after completion of the period of probation if any in that post of the date from which the permanent post is substantively vacant, which ever is later. R.31
 (e) If the probationer does not complete his probation satisfactorily, the direct recruitment candidate shall be discharged frOln the Panchayat service without paying any compensation and the candidate'appointed by promotion shall be reverted to the post substantive held by him before the promotion.
+
+## Provision 26
+
 26. Absorption of,surplus employees.-Notwithstanding anything contained in these rules, the State Government may direct that the members of the staff in any Governlnent institution or local body or r-Government undertaking, Corporation, Board or any agency controlled by a the State Government shall be absorbed in suitable posts under the Zila Ig Panchayat, subject to such te-ms and conditions as may be specified by of the State Government in that behalf: 1'rovided that such members shall possess the minimum eduoat.ional ,I) qualifications prescribed for the post in which they are absorbed. re
+
+## Provision 27
+
 27. Appointment of Panchayat Employee to other Panchayat.-by Notwithstanding anything contained in these rules, the appointing lit authority on application made by any employee of Panchayat service of .k-other Panchayat, may appoint such employee to a some or equivalent post in the P~nchayat service on such terms and conditions as may be mutually he agreed' upon between the tw.) Panchayats, and subject to the following conditions, namely:-,on
 (i) Such appointment shall not be made to post to be filled by :he promotion; ~ly
 (ii)--''fheperson-such-appointed-shall received the j.uniorW.Q.sJ.rMl<'-L.----:-- C.- -. '_' _. fOf-the purpose of seniority, in the cadre of the post to which he tee is appointed. as it stands on, the date of such appointment. list
-28. Compassionate Appointment.-Notwithstanding anything con-ion tained in these rules the appointing authority may make appointment of persons eligible for employment on compassionate grounds as per the provisions contained in special or general orders issued by the State .ent Government from time to time.
+
+## Provision 29
+
 29. Departmental ex.aminationand training. -Candidates appointed the or selected for appointment to post inPanchayat Service in accordance tion wIth- 'the' 'provTsioiis'-6f.these---rules -'shalI-'be--required--to-':'pass...:such. ----ars: departmental examination and/or tests as may be prescribed by State ) be .Government' in that behalf. They. ~h!lU also be required to undergo such' one pre-recrl,litrnent a,nd/or post recruitment trainings as ay be laid c~()wn by State Government or Panchayat from time to time.., ~on-
+
+## Provision 30
+
 30. Gradation list.-A gradation list shall be maintained for every 'ork, category of Panchayat employees in which the names of employees shall be arranged in order 9f seniority in tha,t' category of service.
+
+## Provision 31
+
 31. ' Seniority.-(l), Seniority of a>directly recruited or promoted er:nployee,apPointed' on prohation shall\count during his probation from rvice the date of his appointrrient to the post:\ lhas . Provided that if more thart one person has been selected for appoint-Ider:" ment on probation at the same time, the seniority of the persons so . the selected shall be according to the order of merit in which their names are recommended for appointment or promotion by-the selection committee or with \ promotion committee, as the case,may be. -etion
 (2) The same order of inter,..se-seniority shall be maintained on the h the corifirmation after the nOrmal period of probation. (PR) PAN. SERVICE (KALA KARMl) RECRUIT. RULES, 1999 R.32
 (3) The seniority of persons appointed by promotion shall be according to the order of merit in which their names are recommended by the.' promotion committee..
+
+## Provision 32
+
 32. Increments.-An increment shall ordinarily be sanctioned by the Chief Executive Officer or any other officer authorised by him unless it is withhold..
+
+## Provision 33
+
 33. Age of superannuation.-(l) The age of superannuation for Panchayat Kala Karmis ot;ler than Class IV employees, shall be 58 years and for Class N employees age of superannuation will be 60 years.
 (2) In exceptional cases with the prior permission of prescribed authority Panchayat can extend the age of superannuation of any of its employee for maximum period of two years:
 Provided that extension of more than one year will not be sanctioned at a time.
 (3) Notwithstanding anything contained in these rules, a Panchayat employee, after completion of 20 years of service, with due permission of Panchayat, may seek voluntary retirement.
 (4) On attaining 55 years of age or after rendering 25 years of service of a Panchayat Kala Karmis the Panchayat in: public interest, scrutiny of the service record of the employee, retire any Panchayat employee, at any time without assigning any reason of doing so. However in all such cases the Panchayat shap have to issue a prior notice of three months before retiring him has' to' pay hirrYart amount equal to three'mofith~rsalary at ' " an earliest after his retirement. /..
+
+## Provision 34
+
 34. Control and Discipline.-All the Panchayat Kala Karmis shall be under the administrative control of the Panchayat thro\J.gh its Chief Executive Officer..
+
+## Provision 35
+
 35. Relaxation.-Nothing in these rules shall be construed to limit or abridge the power of Panchayat to deal with the case of any person to whom these rules apply in such manner as may appear to it, to be just and:r~~:~e ~t the case shall bedeaii. wifu-;U;y-"illannei-l-ess not favourable to him than that provided in these rules.
+
+## Provision 36
+
 36. Saving.-Nothing in these rules shall affect reservation and other conditions required to be provided for the Scheduled Castes, Scheduled Tribes and Other Backward Classes in the orders issued by !he State Government from time to tiIhe in this regard. '.
+
+## Provision 37
+
 37. Repeal and Savings.-All rules c6rr~sponding to these rules and inforce immediately before the commencement of these rules ar.e hereby repealed in respect of the matters covered tiy these rules:
 Provided that any order made or any action taken under the rules so repealed shall be deemed to have been made or taken under the cor-responding provisions of these rules. PAN. SERVICE (KAL.\ {ARM!) RECRUIT. RULES, 1999 (PR)735
 SCHEDULE-I (See rule 6) S.No. Name of the post inc1I1<!I,d No. of Clas- Scale of pay in the service Posts'!' sifica-tion ( ) (2) (3)* (4) (S) . Pacchayat Mukhya Kala KanJli 45 Class II 910-25-1410
-2. Panchayat Kala Karmi 315 Class III 800-20-1200 *Note.-Number of post are shown for entire State. District-wise sanctioned posts and vacancies shall be informed by District Head of Panchayat and Social Welfare Department..
-SCHEDULE-II See Rule 7(2) S. Name of Post Percentage of number 'By Re-No. of trans- mark posts to be filled fer of per-By By promo-sons direct tion of the from recruit- member of other ment the service services {I} --. -.-.. ",-.--.-( )....
-1. Pa::1chayat Mukhya Kala 100% Karmi /
-2. Panchayat Kala Karmi 100%
-SCHEDULE-III See rule 9(1) and 9 (2) S.' Name of the Mini- Maxi- Educational Other No....r.Q~t m.urn._._... mum.... __.... qualificatlons.._.._.. qualifica:-... age limit age limit tions if any (years) (years) -- ~ ( ) ( ) ( ) ( ) ( ) ( )
-1. Panchayat 18 33 1. Passed Higher Desirable Kala Karmi Secondary Certifica- (1) Ability tion Examination to write (10+2) songs \ Drama and Dialogues.
-2. 2. Profipierit in ( ) Ex-Acting and Music perience to riocalorinstrurnen- working tals) with Dram<llic 3.. '
+
+## Provision 3
+
 3. Knowledge of local groups. ......_._._..... _.dialect. -,-------.--- -"-(FR)736 PAN. SERVICE (KALA KARMI) RECRUIT. RULES, 1999
 SCHEDULE-IV (See Rule 19) S.No. Name of Period Name of the Merit- Member of the Post of ser- service or Cum- Departmental Promo-vice and post on Seniority/ tion Committee other which promo- Seniority-condi- tion is to be Cum-tion re- made Merit quired for promo-tion ( ) ( ) ( ) ( ) ( ) ( )
 1. Panchayat 5 Years Mukhya Seniority- 1. President. Zila Kala Panchayat cum- Panchayat -Chairman. Karmi Kala Karmi merit.

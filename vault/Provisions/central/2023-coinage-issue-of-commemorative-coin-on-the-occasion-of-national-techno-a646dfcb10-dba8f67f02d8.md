@@ -19,8 +19,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 2
 
 2. Denomination of coin.- The coin of One Hundred Rupees denomination shall only be coined at the Mint for issue under the authority of the Central Government on the occasion of “NATIONAL TECHNOLOGY DAY – 25TH ANNIVERSARY OF OPERATION SHAKTI”.
+
+## Provision 3
+
 3. Dimension and composition of coin.- The coin of the above denomination mentioned in rule 2 shall conform to the following dimensions and composition, namely:-Denomination Shape and outside diameter Number of serrations Metal composition of the coin
 (1) (2) (3) (4) Quaternary Alloy Silver - 50 per cent. Circular One Hundred Rupees 200 Copper -40 per cent. 44 millimeter Nickel - 05 per cent. Zinc - 05 per cent.
+
+## Provision 4
+
 4. Design.- The design of the coin shall be as specified in the First Schedule to these rules.
 
 ## Provision 5

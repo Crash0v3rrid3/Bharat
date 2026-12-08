@@ -140,10 +140,6 @@ Illustrations A writing expressing the terms of a contract, which may be used as
 Explanation 2.—Whatever is expressed by means of letters, figures or marks as explained by mercantile or other usage, shall be deemed to be expressed by such letters, figures or marks within the meaning of this section, although the same may not be actually expressed.
 Illustration A writes his name on the back of a bill of exchange payable to his order. The meaning of the endorsement, as explained by mercantile usage, is that the bill is to be paid to the holder. The endorsement is a document, and must be construed in the same manner as if the words "pay to the holder" or words to that effect had been written over the signature. 29-A. Electronic record. — The words “electronic record” shall have the meaning assigned to them in clause (t) of sub-section (l) of section 2 of the Information Technology Act, 2000, and “computer resource” shall have the meaning assigned to them in clause (k) of sub-section (1) of section 2 of Information Technology Act, 2000.
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 30
 
 30. Valuable security. — The words “valuable security” denote a document which is, or purports to be, a document whereby any legal right is created, extended, transferred, restricted, extinguished or released, or whereby any person acknowledges that he lies under legal liability, or has not a certain legal right.
@@ -1605,6 +1601,9 @@ Illustration A, intending or knowing himself to be likely permanently to disfigu
 
 326A. Voluntarily causing grievous hurt by use of acid, etc. – Whoever causes permanent or partial damage or deformity to, or burns or maims or disfigures or disables, any part or parts of the body of a person or causes grievous hurt by throwing acid on or by administering acid to that person, or by using any other means with the intention of causing or with the knowledge that he is likely to cause such injury or hurt, shall be punished with imprisonment of either description for a term which shall not be less than ten years but which may extend to imprisonment for life and with fine which may extend to ten lakh rupee:
 Provided that any fine imposed under this section shall be given to the person on whom acid was thrown or to whom acid was administered.
+
+## Provision 326B
+
 326B. Voluntarily throwing or attempting to throw acid, etc. - Whoever throws or attempts to throw acid on any person or attempts to administer acid to any person, or attempts to use any other means, with the intention of causing permanent or partial damage or deformity or burns or maiming or disfigurement or disability or grievous hurt to that person, shall be punished with imprisonment of either description for a Sections 326A and 326B inserted by Act XI of 2014, s. 8. term which shall not be less than five years but which may extend to seven years, and shall also be liable to fine.
 Explanation 1: - For the purposes of section 326A and this section, “acid” includes any substance which has acidic or corrosive character or burning nature, that is capable of causing bodily injury leading to scars or disfigurement or temporary or permanent disability.
 Explanation 2: - For the purposes of section 326A and this section, permanent or partial damage or deformity shall not be required to be irreversible.
@@ -2454,10 +2453,6 @@ Explanation 2.—The making of a false document in the name of a fictitious pers
 Illustration A draws a bill of exchange upon a fictitious person, and fraudulently accepts the bill in the name of such fictitious person with intent to negotiate it. A commits forgery.
 Explanation 3. —For the purposes of the section, the expression “affixing digital signature” shall have the meaning assigned to it in clause(d) of sub-section (1) of section 2 of the Information Technology Act, 2000.
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 465
 
 465. Punishment for forgery. — Whoever commits forgery shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.
@@ -2467,10 +2462,6 @@ Explanation 3. —For the purposes of the section, the expression “affixing di
 466. Forgery of record of court or of public register, etc. — Whoever forges a document, or an electronic record purporting to be a record or proceeding of or in a Court of Justice, or a register of birth, baptism, marriage or burial, or a register kept by a public servant as such, or a certificate or document purporting to be made by a public servant in his official capacity, or an authority to institute or defend a suit, or to take any proceedings therein, or to confess judgment, or a power of attorney, shall be punished with imprisonment of
 Explanation 3 inserted by Act V of 2001, s. 10. Substituted by Act III of 1967 for “one year”. Substituted by Act V of 2001, s. 11. either description for a term which may extend to seven years, and shall also be liable to fine.
 Explanation: — For the purposes of this section “register” includes any list, data or record of any entries maintained in the electronic form as defined in clause (r) of sub-section (l) of section 2 of the Information Technology Act 2000.
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 467
 

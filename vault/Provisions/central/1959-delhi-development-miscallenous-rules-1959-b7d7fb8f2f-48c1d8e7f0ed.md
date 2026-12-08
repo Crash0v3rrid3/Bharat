@@ -57,10 +57,6 @@ CHAPTER IV Zonal Development Plans
 (b) a copy thereof will be available for inspection at the office of the Delhi Development Authority, Regal Buildings, New Delhi, between the hours of 11 A.M. and 3 P.M. on all working days except Saturdays, till the date mentioned in para 3 hereinafter.
 2. Objections and suggestions are hereby invited with respect to this draft plan.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-development-act-7c63b40c6e-2b3b3280766d#Provision 10]]
-
 ## Provision 4
 
 4. Any person making the objection or suggestion should also give his name and address. Regal Buildings, New Delhi. Secretary, Dated ——day of ___ig—__. Deilhi Development Authority. No. F. 12-197/57-LSG(A). G.S.R. 1349.—In exercise of the powers conferred by sub-section (1) of section 56 of (he Delhi Development Act, 1957 (61 of 1957) read with clauses (d),.(h), (p) and (r) of sub-section (2) of that section, the Central Government hereby makes the following rules, namely:—

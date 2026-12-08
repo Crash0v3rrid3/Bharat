@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) thirty per cent. of the net estimated value of the trees to be sold shall be paid within thirty days from the date of transportation of the felled trees to the sales depot;
 (c) the proceeds of the sale, after deducting the amount paid under clauses (a) and (b), the expenses of the sale and other expenses as have been incurred, shall be paid within one hundred and twenty days from the date of transportation of the felled trees to the sales depot.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1964-maharashtra-the-maharashtra-felling-of-trees-regulation-act-d8845b64db-03f70f846889#Provision 3]]
-
 ## Provision 7
 
 7. Appeal.—Every person aggrieved by an order or decision of the Collector under this Act may, within thirty days of the receipt of such order, appeal to such authority as may be prescribed in this behalf. Subject to such rules of procedure as may be prescribed, the appellate authority may, after giving such person a reasonable opportunity of being heard, pass such order on the appeal as it thinks just and proper.

@@ -436,10 +436,6 @@ APPELLATE TRIBUNAL
 48. Establishment of Appellate Tribunal.– (1) The Telecom Disputes Settlement and Appellate Tribunal established under section 14 of the Telecom Regulatory Authority of India Act, 1997 shall, on and from the commencement of Part XIV of Chapter VI of the Finance Act, 2017, be the Appellate Tribunal for the purposes of this Act and the said Appellate Tribunal shall exercise the jurisdiction, powers and authority conferred on it by or under this Act.
 (2) The Central Government shall specify, by notification the matters and places in relation to which the Appellate Tribunal may exercise jurisdiction.
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14]]
-
 ## Provision 49
 
 49. Composition of Cyber Appellate Tribunal.—Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017).
@@ -775,10 +771,6 @@ Provided that nothing contained in this Act shall restrict any person from exerc
 (2) Every notification made by the Central Government under sub-section (1) shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or both Houses agree that the notification should not be made, the notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification.
 Explanation.–For the purposes of this Act, the expressions “electronic cheque” and “truncated cheque” shall have the same meaning as assigned to them in section 6 of the Negotiable Instruments Act, 1881 (26 of 1881).
 
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 6]]
-
 ## Provision 82
 
 82. Controller, Deputy Controller and Assistant Controller to be public servants.–The Controller, the Deputy Controller and the Assistant Controllers shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code (45 of 1860).
@@ -924,6 +916,4 @@ ELECTRONIC SIGNATURE OR ELECTRONIC AUTHENTICATION TECHNIQUE AND PROCEDURE Sl. No
 **Citation candidates**
 
 - [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 3]]
-- [[Provisions/central/1882-the-powers-of-attorney-act-254861a127-d54acb8571cb#Provision 1A]]
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 2]]
 

@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 STATE AMENDMENT Karnataka Amendment of section of Central Act V of 1917.—In section 1 of the principal Act, after the expression “except the territories Which immediately before the 1st November 1956 were comprised in Part ‘B’ States”, the expression “other than the territories specified in clause (a) and clause (c) of sub-section (1) of section 7 of the States Reorganisation Act, 1956 (Central Act 37 of 1956)” shall be added. Vide Karnataka Act 3 of 1963, s. 3.
 2. Definitions. Rep. by the A.O. 1937.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 3
 
 3. Power to certain authorities to make rules for disposal of documents.—(1) The authorities hereinafter specified may, from time to time, make rules for the disposal, by destruction or otherwise, of such documents as are, in the opinion of the authority making the rules, not of sufficient public value to justify their preservation.

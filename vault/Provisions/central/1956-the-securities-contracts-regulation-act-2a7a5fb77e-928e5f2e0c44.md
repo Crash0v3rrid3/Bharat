@@ -65,14 +65,6 @@ Explanation.—For the removal of doubts, it is hereby declared that "securities
 (b) a body corporate incorporated under the Companies Act, 1956 whether under a scheme of corporatisation and demutualisation or otherwise, for the purpose of assisting, regulating or controlling the business of buying, selling or dealing in securities;
 (k) “transferable specific delivery contract” means a specific delivery contract which is not a non-transferable specific delivery contract and which is subject to such conditions relating to its transferability as the Central Government may by notification in the Official Gazette, specify in this behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 2]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 2A
 
 2A. Interpretation of certain words and expressions.—Words and expressions used herein and not defined in this Act but defined in the Companies Act, 1956 (1 of 1956) or the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the Depositories Act, 1996 (22 of 1996) shall have the same meanings respectively assigned to them in those Acts.
@@ -370,11 +362,6 @@ Explanation.—For the purposes of this section,—
 (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-
 ## Provision 22D
 
 22D. Limitation.—The provisions of the Limitation Act, 1963 (36 of 1963) shall, as far as may be, apply to an appeal made to a Securities Appellate Tribunal.
@@ -420,10 +407,6 @@ PENALTIES AND PROCEDURE
 ## Provision 23D
 
 23D. Penalty for failure to segregate securities or moneys of client or clients.—If any person, who is registered under section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) as a stock broker or sub-broker, fails to segregate securities or moneys of the client or clients or uses the securities or moneys of a client or clients for self or for any other client, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one crore rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 23E
 
@@ -612,19 +595,11 @@ Explanation.—The period specified in this section shall be extended—
 
 29A. power to delegate.—The Central Government may, by order published in the Official Gazette, direct that the powers (except the power under section 30) exercisable by it under any provision of this Act shall, in relation to such matters andsubjectto such conditions, if any, as may be specified in the order, be exercisable also by the Securities and Exchange Board of India or the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1034).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 29B
 
 29B. Powers of the Securities and Exchange Board of India not to apply to International Financial Services Centre.—Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Securities and Exchange Board of India under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 30
 
@@ -670,10 +645,6 @@ Provided that on initiation of the proceedings against the trust assets, the tru
 (c) the terms determined by the Board for settlement of proceedings under sub-section (2) of section 23JA;
 (d) any other matter which is required to be, or may be, specified by regulations or in respect of which provision is to be made by regulations.
 (3) Every regulation made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the regulation or both Houses agree that the regulation should not be made, the regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that regulation.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 30]]
 
 ## Provision 32
 

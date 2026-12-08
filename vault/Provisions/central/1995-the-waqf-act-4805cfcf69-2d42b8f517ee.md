@@ -320,10 +320,6 @@ Provided that before taking any course of action as mentioned in sub-sections (2
 (2) All copies issued under this section shall be certified by the Chief Executive Officer of the Board in the manner provided in section 76 of the Indian Evidence Act, 1872 (1 of 1872).
 (3) The powers conferred on the Chief Executive Officer by sub-section (2) may be exercised by such other officer or officers of the Board as may either generally or specially be authorised in this behalf by the Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 31
 
 31. Prevention of disqualification for membership of Parliament.—It is hereby declared that the offices of the Chairperson or member of a Board shall not be disqualified and shall be deemed never to have been disqualified for being chosen as, or for being, a Member of Parliament or a Member of Union territory Legislature or a Member of a State Legislature if so declared under a law made by the appropriate State Legislature.
@@ -905,10 +901,6 @@ Explanation.—The reference to the Collector in the foregoing provisions of thi
 (2) Where the Board has reason to believe that any property under acquisition is waqf property, it may at any time before the award is made appear and plead as a party to the proceeding.
 (3) When the Board has appeared under the provisions of sub-section (1) or sub-section (2), no order shall be passed under section 31 or section 32 of the Land Acquisition Act, 1894 or under the corresponding provisions of the other law referred to in sub-section (1) without giving an opportunity to the Board to be heard.
 (4) Any order passed under section 31 or section 32 of the Land Acquisition Act, 1894 or under the corresponding provisions of the other law referred to in sub-section (1) without giving an opportunity to the Board to be heard, shall be declared void if the Board, within one month of its coming to know of the order, applies in this behalf to the authority which made the order.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 92
 

@@ -29,10 +29,6 @@ Explanation - For the purposes of this rule—
 5. In the case of a Mutual Fund, the person responsible for collection and payment of securities transaction tax in accordance with sub-sections (2), (3) and (4) of section 100 of the Act, shall be the trustee of the Fund, or such other person managing the affairs of the Mutual Fund as may be duly authorised by the trustee in this behalf. Payment of Securities Transaction Tax.
 6. Every recognised stock exchange, or, as the case may be, the trustee of every Mutual Fund or such other person managing the affairs of the mutual fund as may be duly authorised by the trustee in this behalf, who is required to collect and pay securities transaction tax under section 100, shall pay the amount of such tax to the credit of the Central Government by remitting it into any branch of the Reserve Bank of India or of the State Bank of India or of any authorised bank accompanied by a securities transaction tax challan. Return of taxable securities transactions.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45]]
-
 ## Provision 7
 
 7. (1) The return of taxable securities transactions required to be furnished under sub-section (1) of section 101 of the Act shall,— (a ) in the case of a recognised stock exchange, be in Form No. 1 and be verified in the manner indicated therein; (b ) in the case of a Mutual Fund, be in Form No. 2 and be verified in the manner indicated therein.

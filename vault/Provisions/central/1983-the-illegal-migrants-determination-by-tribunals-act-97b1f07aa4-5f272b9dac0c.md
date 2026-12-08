@@ -45,10 +45,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF TRIBUNALS
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-immigrants-expulsion-from-assam-act-e038e54a68-6db4208eac5d#Provision 2]]
-
 ## Provision 5
 
 5. Establishment of Illegal Migrants (Determination) Tribunals.—(1) The Central Government may, by notification, establish, for the purposes of this Act, as many Illegal Migrants (Determination) Tribunals as it may deem necessary and specify the principal place of sitting of, and the territorial limits within which, each such Tribunal shall exercise its jurisdiction.

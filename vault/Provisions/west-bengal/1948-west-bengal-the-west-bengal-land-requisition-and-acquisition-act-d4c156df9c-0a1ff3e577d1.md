@@ -25,14 +25,13 @@ Provided further that if such market value exceeds by any amount the market valu
 (c) require a.y person to furnish to such. authority.as may be specified in the order.such information in his possession relating to the property as may· be specified; () direct that the owner or occupier of the land shall not dispose of it or alter it till the expiry of such period. as may be specified_in the order;
 (c) authorise any person to perform in respect of any land all or any of the funetions referred to in sub section (2) of ·section 4 of the Land Acquisition Act, 1894.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 10
 
 10. Penalty. l i Saving.—I any person contravenes any order made under this Act he shall be punishable with imprisonment for a term which may extend to one year or with fine which may extend to two thousand rupees or with both.
 11. Save as otherwise expressly provided in this Act, no decision or order made in exercise· of any power conferred by or under this Act shall be called in questiou in any Court. The West Bengal Lanii (Requ'isition and Acquisition) Act,
+
+## Provision 1
+
 1. 948.-(Secflions 12, 13.)
 12. (1) No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done in pursuance of this.A.ct or any order made thereunder.
 (2) Save as otherwise expressly provided in, this Act, no suit or other legal· proceeding shall lie against the Provincial Government for any damage caused or likely to be caused by anything in good faith done or intended to be done in pursuance of this Act or any order made thereunder.

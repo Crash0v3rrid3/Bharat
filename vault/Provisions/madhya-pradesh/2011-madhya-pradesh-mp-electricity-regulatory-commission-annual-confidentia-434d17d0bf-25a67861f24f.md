@@ -11,6 +11,49 @@ Original: [[Statutes/madhya-pradesh/2011-madhya-pradesh-mp-electricity-regulator
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 13
+
+13. ~ - ~ f~j<:p:n' cB ~.-tIT em CllILc<:J1 ~ -B \YI1rt cT5tf ~ \ ~"i bT, ~Cb\!0l ~ ~lIfFl em- ~'<ICb,<OI tg ~ ~ \Ji1~JIII XI\Y\Q qIC1 cB- 1J1"f "fr ~m ~ ~ \311 II jxi I'< ~~'9I'i) (fili5RiG ~, ~ ~IIXi'i, ~ ~ ( ) 3W:lCf>IR£j'j ct ~ ~114-i1~ l'lfd~~., -g l'lfd~~.,Cf>dl /wfr~ / x:<J"ICflfdCf ~ mc;r ~ >lffl~G'iendf/ti~lfllendf ~ '{"q14iffl endf ~ ~
+1. fiil I(Yj ¢ /"tJftrq 31Rfal 31Rfal
+2. ~ fiill(YjCf) (\Ol~llti'i) "tJftrq 31Rfal 31Rfal . ~ fiilI(Yj Cb ~ >l~llfJP1Cf) P1;q "?l I ~ 31Rfal 31Rfal ~2CBT$CR" ~ CJl(YlT fJ'il I(Yj Cf)
+4. \3Lf 'tj-q IC' cj? (WRY "tJftrq 31Rfal ' 31Rfal ~ 'fT ") illlCIJI \OJ
+5. \3Lf fJil I(Yj Cf) ~ ~ \Ol ~ " fJ f.i Cf) P1;q"?l ~ 31Rfal 31Rfal 4 em- $ Cl'5X ~ CJl(YlT fiilI(Yj Cf) . fJ $I;q ¢ fJil I(Yj Cf) (WRY \3Lf 'tj-q IC' cj? (WRY "tJftrq 31Rfal !>~I ill'flTCIJ'"I') ~ !> ~ I il ' l fT IClJ '" I ')
+7. ~ "tJftrq 31Rfal
+8. ~~ "tJftrq 31Rfal Cf)Sf~l~ ct cH~Cf> ~11441~ l'lfd~~., ~ l'lfd~~'1Cf)dr/wfr~/'t4lCQfdCf)d ~ mc;r ~. >I,11/tl4'llfilendf '{"q'"'1 CftR1 end f ~ * ~ >l1~Cf)lofI
+1. 31Rfal f.:1IJT ~ 31Rfal 31Rfal
+2. ~ * f.W:r ~/f.:1IJT ~ 31Rfal "(i $I;q Cf) 3 A\.Tf fJ $1;qCf) ~~ ~/ fiill(YjCf)
+4. ~a=fCl? (~ teM-) 'tj' ~cf\ fiilI(Yj ¢ (\Ol~llfJ'i) ~
+5. ~ cl~fC1fC /~~ ~ ~ fiill(YjCb ~ fiill(Yj¢ -w -cn~c,< 311q~c,,< 6, 'fiWlif " i w ~~ fiilI(Yj Cf) (31j$1IQ'i ~ ~ fcl f.i WI 'i) m
+7. (~~il,,<) ~ ~
+8. ~~ ~~ ~
+9. ~ ~~ ~ wan
+10. ~ ~ ~ ' ~ ~, fu:;:ricl:; ~ >rfd~ ~'i ~ ~ 'mI-1 ~fcltPrtl ~ ('{"q'i~i"1cptlf (Appraisee)
+1. ~~
+2. fi«:rr/ lffil em "1f+f
+3. ~~
+4. Pl~fck ~
+5. Cfj4ill{l ~/ til JOtI""iI ~~~~ (<ifG ~ m)
+6. ~a1ruICfj 1l~~4t11
+7. 4G"1IJi
+8. qcfJOtI "1 "4Cf ~ PI ~fcltJ qft- ~"1iCfj
+9. ~ Rl ~ G"1 Cflf et GRR ~ mfur"4Cf
+10. crt et ctRR 3TRJfG ~~ 4l Jlltll, ~ ~m Cflf ~ ctRR ~1tI
+11. >l Cfj I m "W1!lt, <ifG ~
+(1).
+(2)........................................................................................................................................................................... "
+(3)
+(4)
+(5) am m
+2. ~ 8RT -m ~ fQlir A~ qRl=JlullfliCb (Quantitative)/ ~ (Physical)/ fckcill (Financial) c;ra:x:r CT2TI \j(i.~~11 ( 8 ~ 10 ~, m~PiCbC1I61lx, ~ cB-:4Jl=JljXiI'( Cb4'tjIR<01'i/~ cB- tiGi'Cf if Xid¢C11 cpr<::f cpT XiMfBi,j ~ ~ ~ ~) CT2TI ~ cB- ~ ~ '3qC'1~/~ fu~JlSC: <011<1i:{ITi cpr \3 (Y&J \! ~ ~ I
+3. ~ ~ 2 cB- ~ 1fCIT/c;ra-x:rr / '32\~~<O11' cB- ~ if CbRi£li (Shortfall) (~ (constraints) ~ ~ N dt \YfCP1 \3(Y&J\! ~ CT2TI '3 qill ~ ~ (remedies) cB- ~ ~ ~)
+4. '3 qC'1 f&:rm -crct ~ >r1R cB- ~tT if PiC1 dj f£l C11 cpT w:neTt ~ CTm 9"i1lC11 if m ~ tcI~6'ilTiCfjC1t ~ ~ i$'tt1Ia:R - - -~'1iCfj ~ - - - - - - - - - - - - - -q ~' I+j - - - - - - - - - - - - - - -( ) ~ ~, ~ l=fri:f 'mlT-dA" ~ ~ (Output), 11lJl:ldl (Ability) d~ ~~ltldl~ (Traits) :run
+(31) fcDm ~ cf ~~ Cldfil'l f.'1tqlC'\'l cf ~ICB(Yj'l ~ I e~) ~ c#r ~ c#r >rTfd ~ T:i'+t ICl 'll ~ ~ 'i5iFchi fcp<) \J'fA. ~ I (Xl) {Pi lj iSl ~ C'\ qPI Cll xCB BLlTlJT cf lTfRl xf &:1 fmp Ict PI tq 1c; 'l ~~ ~ CfJI4CfJ~I(>ictl cpT ~ >rc;R ~ I .:;> • Fcl~ tj ct 13IT cf ~ ~ c#r "<TOAT "CR \XfA'., ~ ~ I • ~ «lJf<ilJiCb'lCBctl ~ cf fcpffi Fcl~lte: ~ cf "fi6ftr "# \J1I'lCfJI~ 01qljll(1 51 cIT Jf<ilJiCB'lcbctr ~ fcl~qctl /1JUT cpr Jf<ilJiCB'l., ~ ~ ~ ~ I • ~ 011 CfJ cYF, cf f1t1'RuT B~ &:1 fmp Ict 11TCA13IT cpT 01 Cl ~ I fU Ict ~ ~ I • ~-11Tfc'r ~-~ fcp<) ~ Jt<ilJ iCB'l., ~ I • ~ 8m 'FcP4 \J1T W 311 CB C'I 'l B Fcl CBIfj IC'l CfJ ~. ~ I • ~ J:cY£! iCfH <t>ctT ~ JTqC.j?f mT-"fi6ftfr ~ cIT 011 CfI C'I 'l., ~ TIm Wf; cpT ~ ~ cpT 5'!fil'liRct 'CfIX ~ I (>4Rl~G'lCfjctf 3l~CfjI;ft aRT 1=RT ~) (31") "CP'Rf cpr Wf)R ~ \'HictfJ ~olqct (Nature and Quality of work) en
+1. ~ ~- 1R 3JLAT R: Qj u~ ~ 'dh1r fcp ~ Jtc;<q i CfI'l CfIdl ~ &'NT ~ 11m ~ ~m ~ ~ if \3 (Yc>1 '@ ~ fcp 3JTCf ~ crr~, c>fa-xTI, \3 qC'I ~ ~~ ~ if ~ ~ Tfit ~ xf ~ %I \3q~~<:j'j c#r mfCcf tg ~,.~ m ~ cIT ~ \3(Yc>1'@ ~ I
+2. f.i tq 1R d Cf5T4 c#r '1° 1ClIi"1I: ~ ~ cf f.i tq IR ct Cf5T4 c#r '1 IClIi"1I cf "fi6ftr B Cf5T4 "$ 'JlACP ~~ CBI4ffifi \3q~~<:j'i ~~ ~, ~ Cf5W -sT, "CR 3JLAT R:cqu~ ~I
+3. 3llciR:ct Cf5T4 cf ~tr B !>l,fif1lCfl \J1I'lCfJI~: (i) \J1I'lCbI~ ~~ PltqlRd ~ cpr x:m ~ (ii) ~ mn-~ TIm ~ q<:jvljdl "$ qR B fclirsT R:cqo~ ( ") fclilt:ldlq (Attributes) . cm<f c '>rft ~: (Attitude towards work) fJflelUI cB1 ~ cfi -qR -if . f.1uf<i ~ etT ~)J~dl ~ ';!\f'Qictp'l aFmT c csrR if (Decision making ability and judgment) m . ~ ~ etT lffJ CIT ( Initiative): ~ cB1 ~ c ~ \'l,'!OJlfflld ffim . ~ ~ ~ Idolxull ~ ~ qft ~)J~dl: (Ability to Inspire and motivate)
+5. fiQt:lol Cf)~~lcl (~R5ld ~ 4H~Cfj) {Communucation skil / (written and oral)} m ~w Cl?T CiIf¢Cb cPr ~ \'lfdql~Ci Cf~ ~ ~ Cf~ WiICl~IIJ) cPr ~ m m ~ cBT £1I J'!OjCiI I fi'(il'll (composition), ~ (style), ~ (consciousness), jfJx ul (persuativeness) et cnt -if 372 (10) 11~~, ~ 31 l1J'i'f 2011
+6. Qlxfl1RCJ) ~ ~ ~ f);:f)Ciffu (I~ter-Personal relation and team work) (Cf» ~ 31ftCf) R<:Jl W ~ TI~ 31~~ ~ cFi ffi~ &1 Fcltp I ~'Cf, ~-~ (sense of humour) TI~ ~-\ilT(Yf c#I <:Jln1C11 I ~ crc cFi cFi WT B cpp::f ~ c#I a:JllC1T TI~ crc fj11~RC1 (Team Spirit) cpT ~ll:iilrgC1 ~ ~B
+
 ## Provision 8
 
 8. cpr RlcT.—!>l R1 ~ ~ C1 3lCffSr ~ ~ fcR:fr -rMR 31~ 0f'ij ~, <::IT fcpm Tf<::rr f m, !>1~i'li1"'1<q ~ ~ 8 ~-GT ~~l~dl~ ~ lll~<ldl (flJiffi ~ J>Tufr cB- i$4ill Rlll cpT c;r
@@ -24,14 +67,23 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. fif%tuJdl,
 2. ~f<8li mI, 1ffiC1-~ Cl~ Cf)d&:l etr 'BlCf1T f.i
 4. fi,£1 t'd I
+
+## Provision 5
+
 5. fi ~Cf) ~ cB- "fiT21 ~sr ,. \'lFcl~~d ~ cB- ~ ~ ~ ~ "CfJT .-rfR ~~ ~ ~ fclxrr ~ <:TT Tf<:TT m, m !;p~ifi1"'I£1 ~ ~ '«ll ~cf Cf)dT ~ em ~ 4G'1lli etT ~ ~ - - -L,.--1..-_
 3. ~uftcp'{OI (~) (~ iN-1) " " f qG'1If qft ~ ¥T - - - - - -cp+ ~ 31T-m cp ~ XSf am
 (2) ~ '("qlCfldlCf)(jf ~ ~Rl4G'1Cf)dr ~ fctR) ~ 3lIcp&!'1 ~ ~ -.=rft ~ m ~ ~ aft Rl~ ct ~ +t Cf>RUT ~ \!Sli4ca ~ ~ I ~ Rl cpo-&! / q,{lfI~ff ~ "(j?f ~ ~'1 jcp - - - -am ~ etT ~ ~ 3TffI~CJtRl Jllq'i"lli >lRl~G'1 rrW if $ ~ I i)'R'tIa,{ ~, 1=Ur. ~ Pi 1I1fI Cf) 3lTlITrr ~ ~ ~, ~ l1J"'Cf ~mr~~3WWT ~ "$ ~~ ~ Cf)4=qIR~1 "$ fu"q =qR"54IClc1'" ~ (~~met~~"#~\JfRT~)
 8. ~~ m . ~ TJ<T "CfIT(:f em- ¢T !'l)f(f( lifil 10f . ~ fVqufr (<Tf<t ~ 'i "d\(UI 3iR ~ 311ft INC'1I fckl ~ t ill % 1fT ~) . fVqufr ~ ~ ~ et ~ ~~ ~:-~ ~/ "1cffiR<:l I 31fucplfr ~ ( ) i~ ~, ~ "11fi:f Bhopal, the 31st March 2011
 NOTIFICATION NoFl083/2011l1-9: In exercise of the powers confened by Sub-section (2) (0) of Section 180 of the Electricity Act, 2003 (36 of2003), the State Government hereby makes the following Rules, namely:-Madhya Pradesh Electricity Regulatory Commission (Annual Confidential Report) Rules, 2011
+
+## Provision 1
+
 1. Short title, commencement and application. - (1) These Rules may be called the Madhya Pradesh Electricity Regulatory Commission (Annual Confidential Report) Rules, 201l.
 (2) They shall be applicable for the Annual Confidential Reports written for, the Financial Year (FY) 2010-11 onwards.
 (3) They shall apply to the writing and the maintenance of the Annual Confidential Reports of the Officers and employees of Madhya Pradesh Electricity Regulatory Commission (MPERC) including Officers and employees working on deputation.
+
+## Provision 2
+
 2. Definitions.- In these Rules, unless the context otherwise requires:-
 (a) 'Accepting Authority' means such authority competent to accept the Annual Confidential Report as prescribed in Annexure-I of these Rules;
 (b) 'Annual Confidential Report' means the Confidential Report written for each Financial Year (FY) to assess the performance of an Officer/ Employee;
@@ -57,11 +109,17 @@ NOTIFICATION NoFl083/2011l1-9: In exercise of the powers confened by Sub-section
 Provided that where the Accepting Authority has not seen the performance of any member of the Service for at least three months during the period for which the Confidential Report has been written, it shall not be necessary for the Accepting Authority to accept any such Report. NOTE. - An entry to this effect shall be made in the Confidential Report.
 (2) Notwithstanding anything contained in sub-rule (1), it shall not be competent for the Accepting Authority to accept and countersign any such Confidential Report after one month of his retirement from Service.
 8. Cases in which the Accepting Authority writes or reviews the Confidential Report. Notwithstanding anything contained in these Rules, where the Accepting Authority writes or reviews the Confidential Report of any member of the Service, it shall not be further necessary to review or accept any such report.
+
+## Provision 9
+
 9. Communication of the Confidential Report to the Parent Organization of Deputationist. - A certified true copy of the Confidential Report shall be sent to the parent organization in respect of an officer or employee, who is working on deputation to Madhya Pradesh Electricity Regulatory Commission.
 10. Communication of Adverse Remarks- (1) Where the Annual Confidential RepOli of an OffIcer or Employee contains an Adverse Remark, it shall be communicated to him in writing ordinarily within three months of the receipt of the Confidential Report by the Secretary and a certificate to this effect shall be recorded in the Annual Confidential Report and acknowledgement of such officer or employee of having received such communication shall be placed in the personal records.
 (2) Where the Reporting Authority or the Reviewing Authority or the Accepting Authority records an Adverse Remark, he shalJ also record a note to the effect that the remark is an Adverse Remark:
 Provided that the question whether a particular remark recorded in the Annual Confidential Report of an Officer or employee is an Adverse Remark or not, shall be decided by the Chairperson:
 Provided further that in the event of any difference of opinion between the Accepting Officer and the Chairperson whether a patiicular remark is to be deemed an Adverse Remark or not, the opinion of the Chairperson shall prevail.
+
+## Provision 11
+
 11. Representation against Adverse Remarks. - An Officer or an employee, as the case may be, may represent to the Chairperson against the remark communicated to him under Rule 10 within 45 days of the date of its receipt by him:
 Provided that the Chairperson may entertain a Representation within three months of the expiry of the said period in consultation with the Secretary, if it is satisfied that the Officer or employee of the Commission had sufficient cause for not submitting the Representation in time.
 12. Consideration of Representation against Adverse Remarks--(I) The Chairperson shall, and ifhe or she considers necessary, in consultation with the Reporting Authority, the Reviewing Authority or the Accepting Authority, consider the Representation made under Rule 11 by an Officer or employee of the Commission and pass Orders as far as possible within three months of the date of submission of the Representation-
@@ -182,6 +240,9 @@ MADHYA PRADESH ELECTRICITY REGULATOR BHOPAL (CONFIDENTIAL REPORT OF DRIVERS) . N
 5. Relations with
 (ii) fellow staff
 6. Any punishment, major or minor, or special commendations during the period under report, if any. ( ) 11~f ~, fu:;:ricn l=JTi'f PART - II REMARKS OF REPORTING / ACCEIYJ'ING AUTHORITY 1.. 2. I
+
+## Provision 3
+
 3. Grading (Refer Note -1) L. -''--__
 4. Date:. Signature Name of Accepting Officer'" Rubber seal of Designation. NOTES (1) While indicating grading,. please write one of the following I I Outstanding A+ Average C I Very Good A Below Average I I D Good B
 (2) If the Accepting authority does not agree to the assessment made by the Reporting Officer, he should record reason for the same in justification thereof. Adverse/advisory remarks conveyed vide Letter No.. Dated and acknowledgement kept in CR folder. Signature ~~) ~ ~ ( ) Form-4
@@ -197,8 +258,4 @@ MADHYA PRADESH ELECTRICITY REGULATORY COMMISSION BHOPAL Character Roll for Class
 10. Wisdom and ability to perform assigned task
 11. General Remarks (Please mention transfer or punishment, if proposed)
 12. Dated signature of Reporting Officer Name Reporting Officer / Accepting Officer Seal
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 180]]
 

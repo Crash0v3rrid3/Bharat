@@ -146,10 +146,6 @@ CHAPTER V. MISCELLANEOUS.
 15. Any amount or instalment thereof payable under sections 11, or 14 which is not paid on the date when it becomes due under this Act shall be deemed to be an arrear of land revenue due on account of the land for the benefit of which the Scheme has been sanctioned under this Act or the work is or repairs are carried out and shall be recoverable as such arrear by any of the methods provided in the Code.
 15A. The amount or instalment thereof due from any owner in respect of land payable under section 11, 12 or 14 to the Company shall, subject to the prior payment of land revenue (if any) due to the State Government thereon, and subject to the provisions of section 7 of the Gujarat Agricultural Credit, (Provision of Facilities) Act, 1979 be a first charge upon that land to which every other charge created in respect of that land shall be postponed, and such amount or instalment may be recovered according to the provisions of section 15B.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1979-gujarat-the-gujarat-agricultural-credit-provision-of-facilities-act-c699199334-1e0ed3cfc4e5#Provision 7]]
-
 ## Provision 15B
 
 15B. Recovery of money due to Company as arrears of land revenue.—Where any amount or any instalment thereof payable to the Company by or under this Act is not paid on the date when it becomes due,
@@ -228,6 +224,10 @@ Provided that documents, plans and maps relating to the sanctioned scheme shall 
 27. All Boards constituted for a division under section 3 shall be dissolved on the day on which the new Boards shall be constituted under section 3 as amended by the Bombay Land Improvement Schemes (Amendment) Act, 1948:
 Provided that any direction issued, appointments made, scheme sanctioned, regulation made and all things done by the first mentioned Board shall be deemed to have been lawfully issued, made, sanctioned or done and any scheme so sanctioned shall be executed by the new Board constituted as aforesaid in the district in which the land in respect of which such scheme is made is situate:
 Provided further that if such land is situate within the limits of more than one district the State Government shall decide which of the Boards shall execute the scheme in respect thereof.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/38ae7297eda46499-d4d4c77fa96a]]
 
 ## Provision 28
 

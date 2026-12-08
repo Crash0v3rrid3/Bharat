@@ -11,11 +11,163 @@ Original: [[Statutes/daman-and-diu/1982-daman-and-diu-the-goa-daman-and-diu-regi
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
+## Provision 1
 
-2. Amendment of section 2.— In section 2 By order and in the name of the Governor of the Goa, Daman and Diu Registration of of Goa. Tourist Trade Act, 1982 (Act 10 of 1982) Surendra F. Naik, Under Secretary, Finance (hereinafter referred to as the “principal (R&C). Act”),— Porvorim, 15th June, 2011. (i) the existing clauses (a) and (aa) shall be re-numbered as clauses (aa) and (aaa) respectively and before clause (aa) as so Department of Law & Judiciary re-numbered, the following clause shall be inserted, namely:– ___ “(a) ‘adventure sports operator’ means a person operating adventure sports, Notification such as, aero sports, go-carting, bungy jumping, wind surfing, paragliding, hot 7/7/2011-LA air balloon etc.;”; The Goa Registration of Tourist Trade
-(ii) in clause (aa), so re-numbered for the (Amendment) Act, 2011 (Goa Act 7 of 2011), words “and canoe”, the figure and words which has been passed by Legislative “parasailing and canoe” shall be Assembly of Goa on 30-3-2011 and assented substituted; to by the Governor of Goa on 10-6-2011, is hereby published for general information of (iii) in clause (g), after the words “label the public. on the articles” and before the words “failure to give cash memos” the expression Sharad G. Marathe, Joint Secretary (Law). “operation of water sports by a water sports operator without Certificate of Porvorim, 15th June, 2011. Registration or without safety equipment on the vessel, charging of more fees by The Goa Registration of Tourist Trade the tourist taxi operator than the one specified for the purpose” shall be (Amendment) Act, 2011 inserted; (Goa Act 7 of 2011) 10-6-2011
-(iv) after clause (j), the following clauses AN shall be inserted, namely:– ACT “(jj) ‘spice plantation’ means a place where tourists visit and can get first hand further to amend the Goa, Daman and Diu information and view of spice plants/ Registration of Tourist Trade Act, 1982 /trees on payment of monetary (Act 10 of 1982). consideration”. “(jjj) ‘tourist taxi operator’ means a “(e) if the travel agent has failed to person or firm operating motor vehicles renew the certificate issued under section for tourists on rental basis and for which 15 of this Act, within a period of one month permission has been granted by the from the date of its expiry”. Transport Department”.
+1. Short title, extent and commencement.-
+(1) This Act may be called the Goa, Daman and Diu Registration of Tourist Trade Act, 1982.
+(2) It shall extend to the whole of the Union territory of Goa, Daman and Diu.
+(3) It shall come into force *on such date as the Government may, by notification in the Official Gazette appoint.
+
+## Provision 13
+
+13. Hotel-keeper to present detailed bill.- Every hotel-keeper shall render detailed bills to the persons residing in the hotel and other customers and shall give receipts in acknowledgment of all payments.
+CHAPTER IV Travel Agents
+
+## Provision 14
+
+14. Registration.- (1) No person shall carry on the business of a travel agent unless he is registered in accordance with the provisions of this Act.
+(2) Every person intending to act as a travel agent shall, before he commences to act as such, apply for registration to the prescribed authority in the prescribed manner.
+(3) Notwithstanding anything contained in sub section (2), any person already engaged in the business as a travel agent, shall apply for registration within three months from the date of commencement of this Act.
+(4) Every application made under sub-section (2) shall be disposed off within a period of three months from the date of receipt of the application failing which the application shall be deemed to have been accepted for registration.
+
+## Provision 15
+
+15. Certificate.- The prescribed authority shall, unless registration is refused under section 16, direct that the name and particulars of the travel agent be entered in the register maintained for the purpose and issue a certificate to the travel agent in the prescribed form.
+
+## Provision 16
+
+16. Refusal to register.- (1) The prescribed authority may refuse to register a travel agent under this Act on any of the following grounds, namely:
+(a) if he does not possess any of the prescribed qualifications;
+(b) if he has been convicted of any offence under Central Act Chapters XIV and XVI of the Indian Penal Code, 45 of 1860. 1860 or under any of the provisions of this Act or of any offence punishable under any law providing for the prevention of hoarding, smuggling or profiteering or adulteration of food or drugs or corruption and two years have not elapsed since the termination of the sentence imposed upon him;
+(c) if he has been declared an insolvent by a Court of competent jurisdiction and has not been discharged;
+(d) if his name has been removed from the register under clause (c) or clause (d) of section 17 and three months have not elapsed from the date of removal;
+(e) if in the opinion of the prescribed authority there is sufficient ground, to be recorded in writing, for refusing registration.
+(2) No application for registration shall be refused unless the person applying for registration has been afforded a reasonable opportunity of being heard.
+
+## Provision 17
+
+17. Removal of the name from the register.- ( ) The prescribed authority may, after giving an opportunity of being heard, by an order in writing, remove the name of a travel agent, from the register and cancel his certificate on any of the following grounds namely:
+(a) if he ceases to act as a travel agent; Central Act
+(b) if he is convicted of any offence under Chapters 45 of 1860. XIV and XVI of the Indian Penal Code, 1860 or Under any of the provisions of this Act or of any offence punishable under any law providing for the prevention of hoarding, smuggling or profiteering or adulteration of food or drugs or corruption;
+(c) if he is declared an insolvent by a Court of competent jurisdiction and has not been discharged;
+(d) if any complaint of malpractice is received and proved against him.
+(2) Any travel agent whose name is removed from the register under sub-section (1) shall forthwith cease to be a travel agent.
+
+## Provision 18
+
+18. Fixation of rates.- The prescribed authority may, by a notification in the Official Gazette, fix the reasonable maximum rates which may be charged by a travel agent for the service rendered by him to a person engaging him as such.
+
+## Provision 19
+
+19. Travel agent not to demand tip, etc.- No travel agent shall demand any tip, gratuity, presents or commission other than that permissible under this Act from any persons engaging him or from any dealer selling notified article to any person or from any hotel-keeper in whose hotel such person resides or intends to reside.
+CHAPTER V Appeal and Revision *20. Appeal.- (1) Subject to the provisions of sub-section (2), an appeal shall lie from every order of the prescribed authority under this Act to the appellate authority to be appointed by the Government.
+(2) Every such appeal shall be preferred within ninety days from the date of communication of the order:
+Provided that the appellate authority may entertain the appeal after the expiry of the said period of ninety days if it is satisfied that the appellant was prevented by sufficient cause from preferring the appeal in time.
+(3) The appellant shall have a right to be represented by a counsel or by a duly authorised agent and the prescribed authority may be represented by such officer or person as the prescribed authority may appoint.
+(4) On receipt of any such appeal, the appellate authority shall, after giving the appellant a reasonable opportunity of being heard and after making such enquiry as it deems proper, pass such order as it may deem fit, after recording the reasons therefore.
+
+## Provision 21
+
+21. Revision.- The Revisional Authority* to be appointed by the Government may, either on his own motion or on an application made by an aggrieved party, call for the record of any case disposed off by the appellate authority, for the purpose of satisfying itself as to the correctness, legality or propriety of any order passed by the appellate authority and pass such order thereon as it may deem fit and such order shall be final:
+Provided that no such record shall be called for after the expiry of three months from the date of communication of the order:
+Provided further that no order under this section shall be made to the prejudice of a person unless he has had a reasonable opportunity of being heard either personally or through a counsel or by a duly authorised agent.
+CHAPTER VI Offences and Penalties
+
+## Provision 22
+
+22. Penalty for default in registration.- (1) Any person carrying on the business of a dealer, hotel-keeper or travel agent without proper registration under this Act or in violation of any of the provisions of this Act or the Rules made thereunder shall be punishable by the prescribed authority with fine which may extend to Rs. 2,000/-.
+Explanation.- A person who has made an application within the prescribed period and which is pending disposal shall not be a defaulter for the purposes of this section.
+
+## Provision 23
+
+23. Penalty for false statement.- If any person required to make a statement under this Act or the rules made thereunder wilfully makes a false statement or suppresses a material fact with an intention to mislead the prescribed authority, he shall be punishable by the prescribed authority with fine which may extend to Rs. 2,000/-.
+
+## Provision 24
+
+24. Certificate not to be assigned.- Any person who lends, transfers or assigns the certificate issued under this Act, shall be punishable by the prescribed authority with fine which may extend to Rs. 2,000/-.
+
+## Provision 25
+
+25. Certificate and documents to be shown to persons on demand.- ( ) Any person registered under this Act, shall, at all times on demand, produce and show his certificate or any other document required under this Act or the Rules made thereunder to the prescribed authority or any officer authorised by him in this behalf.
+(2) Any person who refuses on demand to show his certificate or document, or allow it to be read by any of the persons authorised to demand it, shall be punishable by the prescribed authority with fine not exceeding Rs. 500/-.
+
+## Provision 26
+
+26. Penalty for malpractice.- If any dealer, hotelkeeper, travel agent or any other person to whom this Act may be made applicable, commits a malpractice or contravenes any other provisions of this Act or the Rules made thereunder in a tourist area for which no specific penalty has been provided, he shall be punishable by the prescribed authority with fine which may extend to Rs. 1,000/-. . Obstructing lawful authorities.- If any person wilfully obstructs or offers any resistance to, or otherwise interferes in the discharge of the functions of the prescribed authority or any officer authorised by him exercising any power, or performing any duties conferred or imposed upon it or him by or in pursuance of this Act or the Rules made thereunder, he shall be liable to punishment with imprisonment which may extend to three months or with fine not exceeding Rs. 100/- or with both.
+
+## Provision 28
+
+28. Penalty for subsequent breaches.- (1) Any person committing a breach of any of the provisions of the Act or the Rules made thereunder for which he has been once punished with fine by the prescribed authority under any of the provisions of this Chapter, shall be punishable with imprisonment which may extend to six months or with fine which may extend to Rs. 5000/- or with both.
+(2) No prosecution shall be instituted against any person for any offence under this Act except on a complaint made by the prescribed authority.
+(3) Any fine imposed under this Chapter shall be recovered as if it were a fine recoverable Centarl Act under the provisions of the Code of Criminal Procedure, 45 of 1860. 1973.
+29. Power of the prescribed authority to summon and enforce attendance of witnesses and other persons - The prescribed authority shall have all the powers of a Civil Court, under Centarl Act the Civil Procedure Code, 1908 while hearing any 45 of 1860. application under this Act in respect of the following matters, namely:-
+(a) summoning and enforcing attendance of the complainant or the person against whom complaint is made under this Act and witnesses required in connection therewith;
+(b) compelling the production of any document, and
+(c) examining witnesses on oath - and may summon and examine suo moto any person whose evidence appears to be material.
+
+## Provision 30
+
+30. Composition of offences.- ( 1 ) Subject to such conditions as may be prescribed, the prescribed authority may accept from any person accused of an offence under this Act or the Rules made thereunder, other than an offence under section 27 of the Act, such sum of money, as may be prescribed, by way of composition for such offence and may, out of the money so received, compensate the person against whom the offence has been committed to the extent the prescribed authority deems reasonable.
+(2) On the composition of the offence, no further proceeding in respect thereof shall lie.
+CHAPTER VII
+
+## Provision 31
+
+31. Notification of changes.- (1) Whenever a business, for which a certificate is held by a person, devolves, by inheritance or otherwise, upon any other person or undergoes a change in respect of any particulars entered in the register under this Act, such person shall, within sixty days of the date of such devolution or change, notify in writing, the fact to the prescribed authority.
+(2) The prescribed authority shall make necessary changes in the register maintained for the purpose and in the certificate.
+(3) Notwithstanding anything contained in sub-section (2), the prescribed authority may, after giving an opportunity of being heard, remove from the register, the name of the person in whose favour the certificate was issued and cancel the certificate if the successor is not qualified to be registered under this Act.
+
+## Provision 32
+
+32. Return of certificate.- When a certificate is cancelled under this Act, the person holding such certificate shall within seven days from the date of communication of the order of cancellation return it to the prescribed authority.
+
+## Provision 33
+
+33. Duplicate certificate.- If a certificate issued under this Act is lost, damaged or destroyed, the prescribed authority shall, on an application made in that behalf by the person holding such certificate and on payment of the prescribed fee, issue a duplicate certificate.
+
+## Provision 34
+
+34. Certificate to be kept exhibited.- The Certificate shall be exhibited by the person holding it in a conspicuous place at the principal place of his business and if he has no place of business, he shall keep it on his person.
+
+## Provision 35
+
+35. Publication of name of person removed from the register.- The prescribed authority shall publish in the Official Gazette and in such other manner it deems fit, the names and addresses of the persons and of the hotels whose names have been removed from the register or whose certificates have been cancelled or who have been refused registration under this Act.
+
+## Provision 36
+
+36. Power to inspect.- The prescribed authority or any person authorised by him in this behalf may, within the tourist area, inspect at all reasonable times, the premises in which a dealer or a travel agent carries on his business or any premises where a hotel is operated and require such dealer, travel agent or a hotel-keeper to produce any document kept in pursuance of this Act or the rules made thereunder for inspection.
+
+## Provision 37
+
+37. Fixation of rates for other services.--- The prescribed authority may, by a notification in the Official Gazette, fix the reasonable maximum rates which may be charged in a tourist area, for such other tourist service, as may be prescribed.
+
+## Provision 38
+
+38. Powers of Government to apply Act t o o t h e r persons.- The Government may, by notification in the Official Gazette, direct that all or any of the provisions of this Act or the rules made thereunder shall, with such exceptions, adoptions or modifications as may be considered necessary, apply to persons doing the business of providing such tourist service in a tourist area as may be prescribed.
+39. Powers and duties of Police in respect of offences and assistance to prescribed authority. Every Police Officer shall give immediate information to the prescribed authority of an offence coming to his knowledge which has been committed against this Act or any rule made thereunder and shall assist the prescribed authority in the exercise of his lawful authority.
+
+## Provision 40
+
+40. Indemnity.- No suit, prosecution or other legal proceedings whatsoever shall lie against the Government or any officer or employee of the Government in respect of anything which is in good faith done or intended to be under this Act.
+
+## Provision 41
+
+41. Reservation of powers of local authority. - Nothing in this Act shall take away or diminish any of the powers vested in any local authority by or under any law for the time being in force.
+
+## Provision 42
+
+42. Power to make rules.- (1) Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.
+(2) In particular and without prejudice to the generality of the foregoing powers, such rules may provide for -
+(a) the maintenance of registers, books and forms by a hotel-keeper, dealer or travel agent for conduct of business;
+(b) the form of application for registration and for certificate;
+(c) the fee for registration;
+(d) the manner for giving notices under this Act;
+(e) classification of hotels and travel agents;
+(f) qualification for registration as travel agents;
+(g) manner of publication of the names and address of the persons and of the hotels removed from the register or to whom registration has been refused;
+(h) the place where the prescribed authority shall hold enquiry under this Act; and
+(i) any other matter which is to be or may be prescribed.
+(3) Every rule made under this Act shall be subject to the conditions of previous publication. Secretariat, U. D. Sharma Panaji-Goa, Secretary to the Dated: 23rd November, 1982. Government of Goa, Daman and Diu, Law Department (Legal Advice)
 
 ## Provision 6
 
@@ -27,26 +179,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 19A. Registration.— (1) No person shall, month from the date of its expiry”. in the tourist area, carry on the business of a tour operator, water sports operator,
 
-## Provision 4
-
-4. Insertion of new section 10A.— After adventure sports operator, spice plantation section 10 of the principal Act, the following or of providing temporary huts for the section shall be inserted, namely:– purpose of accommodation, unless he is registered in accordance with the “10A. Closure of hotel.— If the holder of provisions of this Act. a certificate issued under section 8 of this Act intends to close down his business in (2) Every person intending to start the premises during the period of validity business under sub-section (1) shall apply of the certificate, he shall inform the same for registration to the prescribed authority to the prescribed authority in writing at in the prescribed manner, alongwith least fifteen days prior to the date on which prescribed fee. he actually intends to close down the business alongwith original certificate”. (3) Notwithstanding anything contained in sub-section (2), any person already
-
-**Citation candidates**
-
-- [[Provisions/daman-and-diu/1982-daman-and-diu-the-goa-daman-and-diu-registration-of-tourist-trade-act-d77dac9543-3b898f551d6f#Provision 8]]
-
-## Provision 5
-
-5. Amendment of section 17.— In section engaged in any of the business as specified 17 of the principal Act, in sub-section (i) after under sub-section (1) shall apply for clause (d), the following clause shall be registration within three months from the inserted, namely:– date of commencement of the Goa Registration of Tourist Trade (Amendment) (d) if registration is refused to him and Act, 2011. a period of three months have not been elapsed from the date of refusal;
-(4) Every application made under sub-sections (2) or (3) as the case may be, (e) if in the opinion of the prescribed disposed off within a period of one month authority there is sufficient ground to be from the date of receipt of the application. recorded in writing, for refusing registration.
-
 ## Provision 19B
 
 19B. Certificate.— The prescribed authority shall, unless registration is (2) No application for registration shall be refused under section 19D, direct that the refused unless the person applying for name and particulars of the person starting registration has been afforded a reasonable business as specified in sub-section (1) of opportunity of being heard”. section 19A, be entered in the register
-
-## Provision 8
-
-8. Amendment of section 22.— In section maintained for the purpose and issue a 22 of the principal Act,— certificate to the person in the prescribed form subject to such terms and conditions (i)for the words “travel agent”, the and on payment of such fees as prescribed. expression “travel agent or as mentioned in sub-section (i) of section 19A” shall be
 
 ## Provision 19C
 
@@ -57,46 +192,7 @@ Explanation.— A person who has made an
 
 19D. Refusal to register.— (1) The application for renewal of certificate before prescribed authority may refuse to register the date of its expiry and if the same is the business as specified in sub-section (1) pending disposal then he shall not be a of section 19A on any of the following defaulter for the purposes of this section”. grounds, namely:–
 
-## Provision 9
-
-9. Insertion of new section 25A.— After
-(a) if the applicant does not possess section 25 of the principal Act, the following essential requirements or qualifications section shall be inserted, namely:– as prescribed; “25A. Penalty for unauthorized sale,
-(b) if he has been convicted of any etc.— Any person who indulges in selling offence under Chapters XIV and XVI of any articles, materials, etc., in any tourist the Indian Penal Code, 1860 (45 of 1860) area, without any licence or permission or under any of the provisions of this under any law for the time being in force, Act or of any offence punishable under then such articles, materials, goods, etc., any law providing for the prevention of shall be confiscated by the officials hoarding, smuggling, profiteering, authorized by the Government and the adulteration of food or drugs, or same shall be returned only on payment of corruption and a period of two years minimum fine of Rs.10,000/- which may have not elapsed since the termination extend to Rs. 25,000/-. In the event of of the sentence imposed upon him; non-payment of fine, such confiscated
-(c) if he has been declared as an articles, materials, goods etc., shall be insolvent by a Court of competent disposed of by a public auction and the jurisdiction and has not been proceeds thereof shall be deposited in the discharged; Government Treasury. An inventory of all the confiscated items shall be maintained Technology and Environment (DSTE), by the official confiscating the same”. Government of Goa entrusted this task of identifying and delineating the open vacant
-
 ## Provision 10
 
 10. Amendment of section 27.— In section plots above an area of 4000 sq. mts., in 27 of the principal Act, for the letters and CRZ-III zone along the coastline of the State figures “Rs. 2,000/-”, the letters and figures of Goa to M/s. Remote Sensing Instruments “Rs. 10,000/-” shall be substituted. (RSI), Hyderabad. This Agency had carried out the task of identification of structures
-
-## Provision 11
-
-11. Amendment of section 28.— In section existing as in 1991 when the CRZ Notification, 28 of the principal Act, in sub-section (1), for 1991 came into force and the structures that the letters and figures “Rs.10,000/-”, the came up subsequently by temporal study of letters and figures “Rs. 20,000/-” shall be satellite imagery between 1991 and 2006 substituted. followed by field checks as per directions of the Hon’ble High Court in the same Writ Secretariat, PRAMOD V. KAMAT Porvorim-Goa. Secretary to the Govt. of Goa, Petitions detailed above. These reports were Dated:15-6-2011. Law Department (Legal Affairs). periodically submitted before the Hon’ble High Court and the data products/mapping of structures in form of survey plans were Department of Science, Technology & submitted to the Coastal Village Panchayats/ /Municipality in terms of the directions of the Environment Hon’ble High Court in M.C.A. No. 427 of 2007 in W. P. No. 422 of 1998 dated 18th March, Policy 2008. GCZMA/H. COURT MATTER/07/656/
-3. M/s. RSI, Hyderabad has interpreted /Part IV/311 rectified satellite data, on line to identify and delineate contiguous open plots measuring Policy for utilization of available open plots in 4000 sq. mts. and above in the CRZ-III areas CRZ-III Zone for the purpose of establishing of Goa. By overlaying the geo-referenced Hotels/Beach Resorts revenue maps, the locations of each of these open plots in terms of survey numbers and Background sub-division number have been tabulated and
-1. As per paragraph 32(D) of the directions broad landuse patterns in these plots have contained in the Judgement and Order of the also been tabulated. Hon’ble High Court of Bombay at Goa, Panaji, in Writ Petition No. 422 of 1998 (Goa An atlas of the open plots in CRZ-III of all Foundation v/s Village Panchayat of Candolim the villages has been made on 1:5000 scale & ors.) with Writ Petition No. 99 of 1999 (Goa and a table in MS Excel format showing the Foundation v/s Village Panchayat of identification number (ID No.) of each plot, Calangute & ors.), the State Government has its locations in terms of survey of sub-division been directed- number and broad landuse/landcover pattern in these open plots has also been prepared. “to identify the open plots in CRZ-III zone which are available for construction of M/s. RSI, Hyderabad has submitted a soft hotels and to frame appropriate policy/ copy in portable document format. /regulation for utilization thereof before
-4. In its report M/s. RSI, Hyderabad has they are being allowed to be utilized for indicated certain minor limitations to this such construction activities.” study, as interpretation of the satellite data is
-2. The Goa Coastal Zone Management with reference to the year 2005 and the Authority (GCZMA)/Department of Science, landuse/landcover would need to be ascertained by interpreting latest satellite (Release One) dated 23rd November, 2010; imagery and/or field checks. Some of the open has specified guidelines and has indicated plots appear to fall in forest, which can be that beach resorts/hotels/motels would be separated by overlaying the reserved forest permitted on special conditions in Settlement map of the Forest Department, as and when Zone as mapped and defined in the land use required. Similarly some open plots fall in sand maps approved by the Government dune areas, which can be identified and Reference: Appendix XI of the Final Report, separated. Many open plots fall in cultivated RPG-21 (Release One). areas which need to be identified to ascertain The Final Report, RPG-21 (Release One) the present status of cultivation/landuse. also indicates a policy for Coastal and These features can be identified during site Hinterland Eco-Tourism for development in inspection separately. backward talukas for specific areas earmarked as a marker for development in Provisions of New CRZ Notification, 2011 the plans approved by the Government.
-5. The Ministry of Environment and Forests Reference: Chapter 4.2.2 (a) of the Final (MoEF), Government of India has notified the Report, RPG-21 (Release One). new Coastal Regulation Zone (CRZ) Guidelines for considering project proposals Notification, 2011 (S.O. No. 19(E) dated 6th for Hotels/Beach Resorts in CRZ-III areas January, 2011). Annexure-III to the CRZ Notification, 2011 defines the requirements
-7. Every proposal received by the GCZMA, and guidelines for development of beach will be forwarded for examination and resorts or hotels in the designated areas of assessment by the Goa State Expert Appraisal CRZ-III and CRZ-II for occupation of tourist Committee (Goa-SEAC), in the first instance. or visitors with prior approval of the Ministry While examining the proposal of any new of Environment and Forests. The same is Hotel related project in the open plots/spaces enclosed as APPENDIX-I. available, the Goa-SEAC, shall follow the guidelines as given below and incorporate For any new development of a Hotel/Beach the same in the Terms of Reference for the Resort/Motels or any structure with rooms project proponents case: for the purpose of temporary accommodation of visiting tourists, to be undertaken within
-(i) The land use/land cover as on site 200 m. to 500 m. shall require to follow the will be verified on ground by inspection. guidelines as detailed above, subject to the The surrounding land use pattern will be State Government Development and Planning considered to determine the suitability of Regulations and Policy. the land to be utilised for the purpose concerned. Provisions contained in Regional Plan for Goa, 2021 (ii) The recommendations or findings of the Environmental Impact Assessment
-6. The Town and Country Planning (EIA) report, will not be the sole criteria Department, Government of Goa, has for determining the land use/suitability of prepared the draft Regional Plan for Goa-2021 the plot, for the purpose concerned. (RPG-21). As per draft RPG-21, all CRZ areas Additional reports on environmental are classified as Other Eco-Sensitive zones standards/parameters pertaining to the site (ECO-2), except CRZ-I areas, which are concerned, shall be identified and project classified as Eco-Sensitive zones (ECO-1). Any proponents would be required to comply development in ECO-2 areas will be as per with the same. CRZ guidelines.
-(iii) Only those land areas, which are The Town and Country Planning classified as “Settlement” in terms of Department has vide Final Report, RPG-21 RPG- 21, will be considered for the purpose 10. This policy issues with the approval of concerned. the Government of Goa vide U. O. No. 96 dated 27th May, 2011.
-(iv) The proposed project should essentially meet the requirements of Michael M. D’Souza, Director & ex officio recycling of effluents/sewage, efficient solid Joint Secretary (STE). waste management practices and such Saligao, 10th June, 2011. other measures as directed by the Goa State Pollution Control Board.
-(v) The proposed project’s endeavour
-ANNEXURE-III should be to meet ‘Green’ initiatives such
-(vi) The proposed project should be Environment and Forests compliant to the standards prescribed under Environment (Protection) Rules, 1986 (as amended) and should also provide for compliance to the standards and conditions under Water (Prevention and Control of Pollution) Act, 1974 and Air (Prevention and Control of Pollution) Act, 1981.
-8. On receipt of the proposal duly assessed (b) the proposed constructions shall be will be taken up for consideration by the Tide Line whichever is more; GCZMA. Thereafter, the recommendations of the GCZMA and the appraisal of the Goa-SEAC, in respect of the project proposal shall be submitted to the Goa State Environmental Impact Assessment Authority (Goa-SEIAA) for its recommendations. Only and with approval of the State Government, out; shall the project proposal be submitted to the MoEF for its consideration, in term of the CRZ Notification, 2011. shall not apply to the hotel projects approved subject to the condition that no objection Government/GCZMA approvals. of groundwater in that area; SERIES I No. 11 16TH JUNE, 2011
-(g) the State Ground Water Authority shall no case shall gaps be less than 500 metres apart; take into consideration the guidelines issued by and Central Government before granting such no
-(q) if the project involves diversion of forestland objection certificate; for non-forest purposes, clearance as required
-(h) though no construction is allowed in the under the Forest (Conservation) Act, 1980 shall no development zone for the purposes of be obtained and the requirements of other calculation of Floor Space Index, the area of entire Central and State laws as applicable to the plot including the portion which falls within the project shall be met with; and no development zone shall be taken into account;
-(r) approval of the State or Union territory Tourism Department shall be obtained.
-(i) the total plot size shall not be less than 0.4 hectares and the total covered area on all floors II. In ecologically sensitive areas (such as marine shall not exceed 33 percent of the plot size i.e., parks, mangroves, coral reefs, breeding and the Floor Space Index shall not exceed 0.33 and spawning grounds of fish, wildlife habitats and the open area shall be suitably landscaped with such other area as may be notified by the Central appropriate vegetal cover; or State Government Union territories) construction of beach resorts or hotels shall not be permitted.
-(j) the construction shall be consistent with ****
-(k) the overall height of construction upto the highest ridge of the roof, shall not exceed 9 ———ttt——— metres and the construction shall not be more Department of Tribal Welfare than two floors (ground floor plus one upper floor); Directorate of Tribal Welfare
-(l) groundwater shall not be tapped within 200 metre of the High Tide Line; within the 200 Order metre 500 metre zone it can be tapped only with 1/21/2011-12/ADMN/TWD/903 the concurrence of the Central or State Ground Water Board; Sanction of the Government is hereby
-(m) extraction of sand, levelling or digging of accorded for creation of following posts in the sandy stretches except for structural foundation Goa State Commission for Scheduled Castes of building, swimming pool shall not be and Scheduled Tribes under the establishment permitted within 500 metres of the High Tide of Directorate of Tribal Welfare with immediate Line; effect.
-(n) the quality of treated effluents, solid wastes, emissions and noise levels and the like, Sr. No. Designation Pay scale No. of posts from the project area must conform to the
-1. Sweeper To be out sourced 1 standards laid down by the competent authorities including the Central or State Pollution Control Board and under the This issues with the recommendation of Environment (Protection) Act, 1986; Administrative Reforms Department vide their U. O. No. 567/F dated 30-5-2011,
-(o) necessary arrangements for the treatment concurrence of Finance (Rev. & Cont.) of the effluents and solid wastes must be made Department vide their U. O. No. 1438949 and it must be ensured that the untreated dated 30-5-2011. effluents and solid wastes are not discharged into the water or on the beach; and no effluent By order and in the name of the Governor or solid waste shall be discharged on the of Goa. beach; Dipak S. Desai, Director & ex officio Joint
-(p) to allow public access to the beach, atleast Secretary (Tribal Welfare). a gap of 20 metres width shall be provided between any two hotels or beach resorts and in Panaji, 2nd June, 2011. 112 Department of Printing & Stationery (b) The commercial establishments like Government Printing Press hotels/restaurants etc., @ Rs. 10/- per Braille embossing page. Order 5/15/2010-DPS/502 By order and in the name of the Governor Government is pleased to announce Braille of Goa. Embossing facility for the citizens on the following charges by providing the soft copy N. D. Agrawal, Director & ex officio Addl. of the material: Secretary (Printing & Stationery).
-(a) Embossing of educational material provided by the Educational Institutions in soft copy @ Rs. 5/- per Braille page. Panaji, 14th June, 2011.
 

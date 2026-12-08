@@ -37,6 +37,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) any money received as donations for the purposes of this Act;
 (d) any income from investment of the amounts in the Fund.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/090d4f764ce90af2-746e79029df7]]
+
 ## Provision 4
 
 4. Application of Fund.—(1) The Fund shall be applied by the Central Government to meet the expenditure incurred in connection with measures and facilities which, in the opinion of that Government, are necessary or expedient to promote the welfare of cine-workers; and, in particular,—

@@ -19,6 +19,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, direct in this behalf.
 1. Subs. by Act No. 3 of 1951, Sec.3 and Sch., for “except Part B States”.
 2. 1st January. 1911.
+
+## Provision 2
+
 2. Definitions. -In this Act, expressions defined in the Indian Telegraph Act, 1885 (13 of 1885) of in the Electricity (Supply) Act, 1948 (54 of 1948), have the meanings assigned to them in either of those Acts, and unless there is anything repugnant in the subject or context, -
 (a) “Appropriate Government” means in relation to any works or electric installations belonging to, or under the control of, the Central Government or in relation to any mines, oilfields, railways, aerodromes, telegraphs, broadcasting stations and any works of defence, the Central Government, and in any other case, the State Government;
 (b) “Area of supply” means the area within which alone a licensee is for the time being authorised by his license to supply energy;
@@ -43,10 +46,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 PART II
 SUPPLY OF ENERGY Licenses
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Grant of licenses. –
@@ -66,6 +65,9 @@ Provided that no objection shall be so considered unless it is received before t
 (e) The grant of a license under this Part for any purpose shall not in any way hinder or restrict the grant of license to another person within the same area of supply for a like purpose;
 (f) The provisions contained in the Schedule shall be deemed to be incorporated with and to form part of, every license granted under this Part, save in so far as they are expressly added to, varied or excepted by the license, and shall, subject to any such additions, variations or exceptions which the State Government is hereby empowered to make, apply to die undertaking authorised by the license:
 Provided that where a license is granted in accordance with the provisions of clause IX of the Schedule for the supply of energy to other licensees for distribution by them, then, in so far as such license relates to such supply, the provisions of clauses IV, V, VI,’ VII, VIII and XII of the Schedule shall not be deemed to be incorporated with the license.
+
+## Provision 4
+
 4. Revocation or amendment of licenses.-
 (1) The State Government may, if ill its opinion the public interest so require and after consulting the State Electricity Board, revoke a licence in any of the following cases, namely: -
 (a) Where the licensee, in the opinion of the State Government, makes willful and unreasonably prolonged default in doing anything required of him by or under this Act;
@@ -89,6 +91,9 @@ Provided that no such alterations or amendments shall be made except with the co
 (b) The State Government shall not make any alterations or amendments until all objections received by it with reference to the application within three months from the date of the first publication of the notice hive been considered;
 (c) In the case of an application proposing alterations or amendments in the area of supply comprising the whole or any part of any cantonment,, aerodrome, fortress, arsenal, dockyard or camp or of any building or place in the occupation of the Government for defence purposes, the State Government shall not make any alterations or amendments except with the consent of the Central Government.
 (3) Before making any alterations or amendments in a license otherwise than on the application of the licensee, the State Government shall publish the proposed alterations or amendments in the prescribed manner and with the prescribed particulars and consider all objections received by it with reference to the proposed alterations or amendments within three months from the date of the first publication of the notice; and where alterations or amendments have been proposed in an area of supply such as is referred to in clause (c) of sub-section (2), the State Government shall not make any alterations or amendments except with the consent of the Central the Government.
+
+## Provision 5
+
 5. Provisions where license of a licensee, is revoked.-
 (1) Where the St Kate Government revokes, Linder Section 4, sub-section (1), the license of a licensee, the following provisions shall have effect, namely: -
 (a) The State Government shall serve a notice of’ revocation upon the licensee and shall fix a date on which the revocation shall take effect; and on and with effect from that date, or on and with effect from the date, if earlier, on which the undertaking of the licensee is sold to a purchaser in pursuance of any of the succeeding clauses or is delivered to a designated purchaser in pursuance of sub-section (3) all the powers and liabilities of die licensee under this Act shall absolutely cease and determine;
@@ -119,6 +124,9 @@ Provided that if the licensee does not exercise such option within a period of s
 (7) Where an undertaking is purchased under this section, the purchaser shall pay to the licensee the purchase price determined in accordance with the provisions of sub-section (4) of Section 7A.
 1. Subs. by Act No. 50 of 1991) for ‘twenty.
 2. Subs. by Act No. 50 of 1991 for ‘ten’.
+
+## Provision 7
+
 7. Vesting of the undertaking in the purchaser. -Where an undertaking is sold under section 5 or Section 6, then upon the completion of the sale or on the date on which the undertaking is delivered to the intending purchaser under subsection (3) of section 5 or under sub-section (6) of Section 6, as the case may be, whichever is earlier—
 (i) The undertaking shall vest in the purchaser on the intending purchaser, as die case may be, free from any debt, mortgage or similar obligation of the licensees or attaching to the undertaking:
 Provided that any such debt, mortgage or similar obligation shall attach to the purchase money in substitution for the undertaking;
@@ -131,6 +139,9 @@ Provided that where the undertaking is sold or delivered to a State Electricity 
 (3) Where an undertaking of a licensee, being a local authority, is sold under sub-section (1) of Section 5, the purchase price of the undertaking shall be such as the State Government, having regard to the market value of the undertaking shall be Such as the State Government, having regard to the market value of the undertaking at the date of delivery of the undertaking, may determine.
 (4) Where an undertaking of a licensee is purchased under Section 6, the purchase price shall be the value thereof as determined in accordance with the provisions of sub-sections (1) and (2):
 Provided that there shall be added to such value such percentage, if any, not exceeding twenty per centum of that value as may be specified in the license on account of compulsory purchase.
+
+## Provision 8
+
 8. Provisions where -no purchase and license revoked with consent of licensee. -Where, on the expiration of any of the periods referred to Section 6, subsection (1) the undertaking is not purchased by the State Electricity Board, the State Government or the local authority, and the license is, on the application or with the consent of the licensee, revoked, the licensee shall have the option of disposing of all lands, buildings, works, materials and plant belonging to the undertaking in such manner as he may think fit:
 Provided that, if the licensee does not exercise such option within a period of six months, the State Government may proceed to take action as provided in Section 5, sub-section (4), proviso.
 
@@ -155,6 +166,9 @@ Provided that nothing in this sub-section shall be construed to require the cons
 11. Annual accounts of licensee. –
 (1) Every licensee shall, unless expressly exempted from the liability by his license, or by order in writing of the State Government, prepare and render to the State Government or to such authority as the State Government appoint in this behalf, on or before the prescribed date in each year, an annual statement of accounts of his undertaking made up to such date, in such form, and containing such particulars, as may be prescribed in this behalf.
 (2) The licensee shall keep copies of such annual statement at his office and sell the same to any applicant at a price not exceeding five rupees per copy. Works
+
+## Provision 12
+
 12. Provision as to the opening and breaking up of streets, railways and tramways. -
 (1) Any licensee may, from time to time but subject always to the terms and conditions of his license, within the area of supply, or, when permitted by the terms of his license to lay down or place electric supply-lines without the area of supply, without that area-
 (a) Open and break up the soil and payment of any street, railway or tramway;
@@ -215,6 +229,9 @@ Provided that such overhead line shall be used only until the defect in the unde
 (4) Where the operator makes default in complying with any of the provisions of this section, he shall make full compensation for any loss or damage incurred by reason thereof.
 (5) Where any difference or dispute arises under this section, the matter shall be determined by arbitration.
 (6) Where the licensee is a local authority, the references in this section to the local authority and to sewers, drains, water-courses or works under its control shall not apply.
+
+## Provision 16
+
 16. Streets, railways, tramways, sewers, drains or tunnels broken up to be reinstated without realy.-
 (1) Where any person, in exercise of any of the powers conferred by or under this Act, opens or breaks up the soil or pavement of any street, railway or tramway or any sewer, drain or tunnel, he shall-
 (a) Immediately cause the part opened or broken up to be fenced and guarded;
@@ -244,6 +261,9 @@ Explanation. -For the purposes of this section, the expression “tree” shall 
 19. Compensation for damage.
 (1) A licensee shall, in exercise of any of the powers conferred by or under this Act, cause as little damage, detriment and inconvenience as may be, and shall make full compensation for any damage, detriment or inconvenience caused by him or by any one employed by him.
 (2) Save in the case provided for in Section 12, subsection (3), where any difference or dispute arises as to the amount or the application of such compensation the matter shall be determined by arbitration. Supply
+
+## Provision 19A
+
 19A. Point where supply is delivered. -For the purposes of this Act, the point at which the supply of energy by a licensee to a consumer shall be deemed to commence shall be determined in such manner as may be prescribed.
 
 ## Provision 20
@@ -285,6 +305,9 @@ Provided that no person shall be entitled to demand, or to continue to receive, 
 (i) The provisions of any contract, agreement or requisition whether made before or after the commencement of the Indian Electricity (Amendment) Act, 1959, for the supply (other than the resumption of a supply) or an increase in die supply of energy to any person, or
 (ii) Any requisition for the resumption of supply of energy to a consumer after a period of six months, from the date of its discontinuance, or
 (iii) Any requisition for the resumption of supply of energy to a consumer after a period of six months, from the date of its discontinuance, where the requisitioning consumer was not himself the consumer of the supply at the time of its discontinuance.
+
+## Provision 23
+
 23. Charges for energy to be made without undue preference. -
 (1) A licensee shall not, in making any agreement for the supply of energy, show under preference to any person
 (2) No consumer shall, except with the consent in writing of the licensee, use energy supplied to him under one method of charging in a manner for which a higher method of charging is in force.
@@ -301,6 +324,9 @@ Provided that no person shall be entitled to demand, or to continue to receive, 
 (1) Where any person neglects to pay any charge for energy or any sum, other than a charge for energy, due from him to a licensee in respect of the supply of energy to him, the licensee may, after giving not le s than seven clear days’ notice in writing to such person and without prejudice to his right to recover such charge or other sum by suit, cut off the supply and for that purpose cut or disconnect any electric supply-line or other works being the property of the licensee, through which energy may be supplied, and may discontinue the supply until such charger or other sum, together with ally expenses incurred by him in cutting off and reconnecting the supply, are )aid, but no longer.
 (2) Where any difference or dispute which by or under this Act is required to he determined by an Electrical Inspector, has been referred to the Inspector before notice as aforesaid has been given by the licensee, the licensee shall not exercise the powers conferred by this section until the Inspector has given his decision:
 Provided that the prohibition contained in this subsection shall not apply in any case in which the licensee has made a request in writing to the consumer for a deposit with the Electrical Inspector of the amount of the licensee’s charges or other sums in dispute or for the deposit of the licensee’s further charges for energy as they accrue, and the consumer has failed to comply with such request.
+
+## Provision 25
+
 25. Exemption of electric supply-lines or other apparatus from attachment in certain cases. - Where any electric supply-lines meters, fittings, works or apparatus belonging to a licensee are placed in or upon any premises or land, not being in the possession of the licensee, such electric supply-lines, meters, fittings, works and apparatus shall not be liable to be taken in execution under any process of any Civil Court or in any proceedings in insolvency against the person in whose possession the same may be.
 
 ## Provision 26
@@ -340,6 +366,9 @@ SUPPLY, TRANSMISSION AND USE OF ENERGY BY NON-LICENSEES
 (iii) In any area falling within the area of supply of a licensee, of that licensee:
 Provided that except in a case falling under sub-clause (ii), no such consent shall be necessary if the State Government is satisfied that such consent has been unreasonably withheld.
 (2) Where any difference or dispute arises as to whether any person is or is not engaging, or about to engage, in the business of supplying energy to the public within the meaning of subsection (I ), the matter shall be referred to the State Government, and the decision of the State Government thereon shall be final.
+
+## Provision 29
+
 29. Power for non-licensees to break up streets. -
 (1) The local authority may, by order in writing, confer and impose upon any person, who has obtained the sanction of the State Government under Section 28 to engage in the business of supplying energy, to the public, all or any of the powers and liabilities of a licensee under Sections 12 to 19, both inclusive, and the provisions of the said sections shall thereupon apply as if such person were a licensee under Part II.
 (2) A local authority, not being a licensee, shall, for the purpose of lighting any street, have the powers and be subject to the liabilities respectively conferred and imposed by Sections 12 to 19 (both inclusive), so far as applicable, as if it were a licensee under Part II.
@@ -365,19 +394,31 @@ Provided, also, that the State Government may; by general or special order and s
 (3) The provisions of this section shall be binding on the Government.
 PART IV
 GENERAI, Protective Clauses
+
+## Provision 31
+
 31. Protection of railways, aerodromes, and canals, docks, wharfs and piers. -No person shall, in the generation, transmission, supply or use of energy, in any way injure any railway, aerodrome, tramway, canal or water-way or any dock, wharf or pier vested in or controlled by a local authority, or obstruct or interfere with the traffic on any railway, airway, tramway, canal or water-way.
+
+## Provision 32
+
 32. Protection of telegraphic, telephonic and electric signaling lines. -
 (1) Every person generating, transmitting, supplying or using energy (hereinafter in this section referred to as the “operator”) shall take all reasonable precautions in constructing, laying down and placing his electric supply-lines and other works and in working his system. so as not injuriously to affect, whether by induction or otherwise, the working of any wire or line used for the purpose of telegraphic, telephone or electric-signalling communication, or the currents in such wire or line.
 (2) Where any difference or dispute arises between the operator and the telegraph authority as to whether the operator has constructed, laid down or placed his electric supply-lines or other works, or worked his system, in contravention of subsection (.1), or as to whether the working of any wire, line or current is or is not injuriously affected thereby, the matter shall be referred to the Central Government; and the Central Government, unless it is of opinion that the wire or line has been placed in unreasonable proximity to the electric supply-lines or works of the operator after the construction of such lines or works, may direct the operator to make such alterations in, or additions to, his system as may be necessary in order to comply with the provisions of this section, and the operator shall make such alterations or additions accordingly:
 Provided that nothing in this subsection shall apply to the repair, renewal or amendment of any electric supply-line so long as the courses of the electric supply-Iine and the amount and nature of the energy transmitted thereby are not altered.
 (3) Where the operator makes default in complying with the requirements of this section, he shall make full compensation for any loss or damage incurred by reason thereof, and, where any difference or dispute arises as to the amount of such compensation the matter shall be determined by arbitration.
 Explanation, -For the purposes of this section, a telegraph-line shall he deemed to be injuriously affected if telegraphic, telephonic or electric-signalling Communication by means of such line is, whether through induction) or otherwise, prejudicially interfered with by all electric supply-line or work or by any use made thereof.
+
+## Provision 33
+
 33. Notice of accidents and inquiries.-
 (1) It any accident occurs ill connection with the generation, transmission, supply or use of energy in or in connection with, any part of the electric supply-lines or other works of any person and the accident results or is likely to have resulted in loss of human or life or in any injury to a human being or an animal, such person shall give notice of the occurrence and of any such loss or injury actually caused by the accident, in such form and within such time as may be prescribed to the Electrical Inspector and to such other authorities as the appropriate Government may by general or special order, direct.
 (2) The appropriate Government may, if it thinks fit, require any Electrical Inspector, or any other competent person appointed by it in this behalf, to inquire and report-
 (a) As to the cause of any accident affecting the safety of the public, which may have been occasioned by or ill connection with, the generation, transmission. supply or use of energy, or
 (b) As to the manner in, and extent to, which the provisions of this Act or of’ any person, have been compiled with.
 (3) Every Electrical Inspector or other person holding an inquiry under sub-section (2) shall have all the powers of a Civil Court under the Code of Civil Procedure, 1908 (5 of 1908), for the purpose of enforcing the attendance of witnesses and compelling the production of documents and material objects, and every person required by the Electrical Inspector or such other person as aforesaid to furnish any information shall be deemed to be legally bound to do so within the meaning of Section 176 of’ the Indian Penal Code (45 of 1860).
+
+## Provision 34
+
 34. Prohibition of connection with earth and power for Government to interfere in certain cases of default. -
 (1) No person shall, in the generation, transmission, supply or use of energy, permit any put of his electric supply- lines to he connected with earth except so far as may be prescribed in this behalf or may be specially sanctioned by the appropriate Government.
 (2) If at any time it is established to the satisfaction of the appropriate Government--
@@ -385,6 +426,9 @@ Explanation, -For the purposes of this section, a telegraph-line shall he deemed
 (b) That any electric supply-lines or other works for die generation, transmission, supply or use of energy are attended with danger to the public safety or to human life or injuriously affect any telegraph-line, or
 (c) That any electric supply-lines or other works are detective so as not to he in accordance with the provisions of this Act or of any rule thereunder the appropriate Government may, by order in writing, specify the matter complains of and require the owner or user of such electric supply-Lines or other works to remedy it ill Such manner as shall be specified in the order, and may also in like manner forbid the use of, and the supply of energy to, any electric supply-Iine or works until the order is compiled with or for such time as is specified in the order.
 ADMINISTRATION AND RULES
+
+## Provision 35
+
 35. Advisory Board.-
 (1) The Central Government may, for the whole or any part of the territories to which this Act extends, and each State Government may, for the whole or any part of the State, by notification in the Official Gazette, constitute an Advisory Board.
 (2) Every such Board shall consist of a chairman and not less than two other members.
@@ -397,6 +441,9 @@ ADMINISTRATION AND RULES
 1. Subs. by Act No. 20 of 1983, for certain words.
 2. Clause (a) ins. and the original clauses (a), (b) and (c) renumbered a, (b), (c) and (d) by Act No. 20 of 11) 83.
 3. Ins. by Act No. 20 of 1983.
+
+## Provision 36
+
 36. Appointment of Electrical Inspector. --
 (1) The appropriate Government may, by notification in the Official Gazette, appoint duly qualified persons to be Electrical Inspectors and every Electrical Inspector so appointed shall exercise the powers and perform the functions of an Electrical Inspector under this Act within such areas of- in respect of such class of works and electric installations and subject to such restrictions as the appropriate Government may direct.
 (2) In the absence of express provision to the contrary in this Act, or any rule made thereunder, an appeal shall lie from the decision of an Electrical Inspector to the appropriate Government or if the appropriate Government, by general or special order so directs, to an Advisory Board.
@@ -419,10 +466,6 @@ ADMINISTRATION AND RULES
 (4) The Board shall have full power to regulate by bye-laws or otherwise it’s own procedure and the conduct of all business to be transacted by it.
 (5) The powers of the Central Electricity Board may be exercised notwithstanding any vacancy in the Board.
 36B. Certain members affected by States’ re-organisation to vacate offices-Rep). by the Indian Electricity (Amendment) Act, 1959 (32 of 1959),
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 5]]
 
 ## Provision 37
 
@@ -452,18 +495,36 @@ ADMINISTRATION AND RULES
 (3) Every rule made under Section 37 shall be published in the Gazette of India and shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in section, for a total period of thirty days which may be comprised in one session or in two or more Successive sessions, and it before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
 1. Subs. by Act No. 20 of l983, for the former sub-section.
 CRIMINAL OFFENCES AND PROCEDURE
+
+## Provision 39
+
 39. Theft of energy. - Whoever dishonestly abstracts, consumes or uses any energy shall be punishable with imprisonment for a term, which may extend to three years, or with fine, which shall not be less than one thousand rupees. or with both: and if it is proved that any artificial means not authorised by the licensee exist for the abstraction, consumption or use of energy by the consumer, it shall be presumed, until the contrary is proved, that any abstraction, consumption or use of energy has been dishonestly caused by such consumer.
 1. Subs. by Act No. 31 of 1986.
 39A. Abetment. Whoever abets an offence punishable under Section 39 or section 44 shall, notwithstanding anything contained in Section 116 of the Indian Penal Code (45 of 1860), be punished with punishment provided for the offences.
+
+## Provision 40
+
 40. Penalty for maliciously wasting energy or injuring works. -Whoever maliciously causes energy to be wasted or diverted, or, with intent to cut off the supply of energy, cuts or injures, or attempts to cut or injure, any electric supply-line or works, shall be punishable with imprisonment for a term which may extend to two years, with fine which may extend to one thousand rupees, or with both.
+
+## Provision 41
+
 41. Penalty for unauthorised supply of energy by non-licensees. -Whoever, in contravention of the provisions of Section 28 engages in the business of supplying energy shall be punishable with fine which may extend to three thousand rupees, and in the case of a continuing contravention, with a daily fine which may extend to three hundred rupees.
+
+## Provision 42
+
 42. Penalty for illegal or defective supply or for non-compliance with order. --Whoever-
 (a) Being a licensee or a person who has obtained the sanction ol’ the State Government under Section 28 to engage in the business of supplying energy to the public, save as permitted under Section 27 or Section 51 or by his license or as the case may be, by the conditions of sanction, supplies energy or lays down or places any electric supply-line or works outside the area of supply; or
 (b) Being a licensee or a person who has obtained the sanction of the State Government as aforesaid, in contravention of the provisions of this Act or of the rules thereunder, or in breach of the conditions of license or of the sanction, as the case may be, and without reasonable excuse, the burden of proving which shall lie on him discontinues the supply of energy or fails to supply energy, or
 (c) Makes default in complying with any of’ the provisions of an order or of any notice or requisition issued under Section 5 or Section 6; or
 (d) Makes default in complying with any directions issued to him under Section 22A; or
 (e) Makes default in complying with any order issued to him under Section 22B or sub-section (2) of Section 34, shall be punishable with fine which may extend to one thousand rupees, and, in the case of a continuing offence or default, with a daily fine which may extend to one hundred rupees.
+
+## Provision 43
+
 43. Penalty or illegal transmission or use of energy. -Whoever, in contravention of the provisions of Section 30, transmits or uses energy without giving the notice required thereby, shall be punishable with fine which may extend to five hundred rupees, and, in the case of a continuing offence, with a daily fine which may extend to fifty rupees.
+
+## Provision 44
+
 44. Penalty for interference with meters or licensee’s works and for improper use of energy. -Whoever-
 (a) Connects any meter referred to in Section 26, sub-section
 (1), or any meter, indicator or apparatus referred to in Section 26, subsection (7), with any electric supply-line through which energy is supplied by a licensee, or disconnects the same from any such electric supply-line; or
@@ -474,15 +535,33 @@ CRIMINAL OFFENCES AND PROCEDURE
 1. Subs. by Act No. 31 of 1986 sec. 3, for certain words.
 2. Ins. by Act No. 31 of 1986, sec. 3.
 3. Ins. by Act No. 31 of 1986, sec. 3.
+
+## Provision 45
+
 45. Penalty for extinguishing public lamps. -Whoever maliciously extinguishes any public lamp shall be punishable with imprisonment for a term, which may extend to six months, or with fine, which may extend to three hundred rupees, or with both.
+
+## Provision 46
+
 46. Penalty for neglecting wasting energy or injuring works. -Whoever negligently causes energy to be wasted or diverted, or negligently breaks, throws down or damages any electric supply-line, post, pole or lamp or other apparatus connected with the supply of energy, shall be punishable with fine, which may extend to two hundred rupees.
+
+## Provision 47
+
 47. Penalty for offences not otherwise provided for. -Whoever, in any case not already provided for by Section 39, Section 39A or Section 40 to 46 (both inclusive), makes default in complying with any of the provisions of this Act, or with any order issued under it, or, in the case of a licensee, with any of the conditions of his license, or in the case of a person who has obtained the sanction of the State Government under Section 28, with any of the conditions of the sanction, shall be punishable with title which may extend to one hundred rupees, and, in the case of a continuing default, with a daily fine which may extend to twenty rupees:
 Provided that, where a person has made default complying with any of the provisions of Section 13, 14, 15, 17 and 32, as the case may be, he shall not be so punishable if the court is of opinion that the case was one of emergency and that the offender complied with the said provisions as far as was reasonable in the circumstances.
 1. Subs. by Act No. 31 of 1986, Section 4, for “Section 39”.
+
+## Provision 48
+
 48. Penalties not to affect others liabilities. -The penalties imposed by Section 39, Section 39A or Sections 401 to 47 (both inclusive) shall be in addition to, and not in derogation of, any liability in respect of the payment of compensation or, in the case of a licensee the revocation of his license, which the offender may have incurred.
 1. Subs. by Act No. 31 of 1986, Section 4, for “Section 39”.
+
+## Provision 49
+
 49. Penalties where works belong to Government. -The provisions of Sections 39, 39A, 40 44, 45 and 46 shall, so far as they are applicable, be deemed to apply also when the acts made punishable thereunder are committed in the case of energy supplied by or of works belonging to the Central Government or any State Government.
 1. Subs. by Act No. 31 of 1986, Section 5, for “Sections 39, 40”.
+
+## Provision 49A
+
 49A. Offences by companies. -
 (1) If the person committing an offence under this Act is a company, every person who at the time the offence was committed was in charge of, and was responsible to the company for the conduct of the business of the company as well as the company, shall be deemed to he guilty of the offence and shall be liable to be proceeded against and punished accordingly:
 Provided that nothing contained in this sub-section shall render any such person liable to any punishment, if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the Commission of such offence.
@@ -490,18 +569,20 @@ Provided that nothing contained in this sub-section shall render any such person
 Explanation. -For the purposes of this section, -
 (a) “Company” means any body corporate and includes firm or other association of individuals; and
 (b) “Director”, in relation to a firm, means a partner in the firm.
+
+## Provision 50
+
 50. Institution of prosecutions. -No prosecution shall be instituted against any person for any offence against this Act or any rule, license or order thereunder, except at the instance of the Government or a State Electricity Board or an Electrical Inspector or of a person aggrieved by the same.
 SUPPLEMENTARY
+
+## Provision 51
+
 51. Exercise in certain cases of powers of telegraph authority. -Notwithstanding anything in Sections 12 to 16 (both inclusive) and Sections 18 and 19, the State Government may, by order in writing, for the placing of electric supply-lines, appliances and apparatus for the transmission of energy or for the purpose of telephonic or telegraphic communications necessary for the proper co-ordination of works, confer upon any public officer, licensee or any other person engaged in the business of supplying energy to the public under this Act, subject to such conditions and restrictions (if any) as the State Government may think fit to impose, and to the provisions of the Indian Telegraph Act, 1885 (13 of 1885), any of the powers which the telegraph-authority possesses under that Act, with respect to the placing of telegraph lines and posts for the purposes of a telegraph established or maintained by the Government or to be so established or maintained.
 51A. State Government to have powers and obligations of a licensee under this Act-Where the State Government engages in the business of supplying energy to the public, it shall have all the powers and obligations of a licensee under this Act:
 Provided that nothing in Sections 3 to 11 (both inclusive), Section 21, subsections (2) and (3), sections 22 and 27 or in clauses I to V (both inclusive), clause VII and clauses IX to XH (both inclusive) of the Schedule relating to the duties and obligations of a licensee shall apply to the State Government:
 Provided further that the provisions of clause VI of the Schedule shall apply to the State Government in respect of that area only where distribution mains have been laid by the State Government and the supply of energy through any of them has commenced.
 52. Arbitration-Where any matter is, by or under this Act, directed to be determined by arbitration, the matter shall, unless it is otherwise expressly provided in the license of a licensee, be determined by such person or persons as the State Government may nominate in that behalf on the application of either party; but in all other respects the arbitration shall be subject to the provisions of the Arbitration Act, 1940 (10 of 1940).
 Provided that where the Government or a State Electricity Board is a party to a dispute, the dispute shall be referred to two arbitrators, one to be appointed by each party to the dispute.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 
 ## Provision 53
 
@@ -512,8 +593,14 @@ Provided that where the Government or a State Electricity Board is a party to a 
 (c) Where a company is the addressee, at the registered office of the company or, in the event of the registered office of the company not being in India, at the head office of the company in India;
 (d) Where any other person is the addressee, at the usual or last known place of abode or business of the person.
 (2) Every notice, order or document by or under this Act required or authorised to be addressed to the owner or occupier of any premises shall be deemed to be properly addressed if addressed by the description of the “owner” or “occupier” of the premises (naming the premises) and may be served by delivering it or a true copy thereof, to some person on the premises, or, if there is no person on the premises to whom the same can with reasonable diligency be delivered, by affixing it on some conspicuous part of the premises.
+
+## Provision 54
+
 54. Recovery of sums recoverable under certain provisions of Act. -Every sum declared to be recoverable by Section 5, sub-section (4) Section 14, sub-section (12), clause (b), Section 16, sub-section (2), Section 18, sub-section (2) or subsection (4), or Section 26, sub-section
 (4) and every fee liable under this Act, may be recovered, on application to a Magistrate having jurisdiction where the person liable to pay the same is for the time being resident, by the distress and sale of any movable property belonging to such person.
+
+## Provision 55
+
 55. Delegation of certain functions of State Government to Electrical Inspectors. -The State Government may, by general or special order, authorise the discharge of any of its functions under section 13 or section 18, or section 34, sub-section (2) or clause V, sub-clause (2), or clause XIII of the Schedule by an Electrical inspector.
 
 ## Provision 56
@@ -529,6 +616,9 @@ Provided that where the Government or a State Electricity Board is a party to a 
 57. Amendments of the Land Acquisition Act, 1894. –
 (1) In Section 40, sub-section (1), clause (b), and Section 41, sub-section. (5), of the Land Acquisition Act, l894 (1 of 1894), the term “work” shall be deemed to include, electrical energy supplied, or to be supplied, by means of the work to be constructed.
 (2) The State Government may, if it thinks fit, on the application of any person, not being a company, desirous of obtaining any land for the purposes of his undertaking, direct that he may acquire such land under the provisions of the Land Acquisition Act, 1894 (1 of 1894), in the same manner and on the same conditions as it might be acquired if the person were a company.
+
+## Provision 58
+
 58. Repeals and savings. -
 (1) The Indian Electricity Act, 1903 (3 of 1903), is hereby repealed:
 Provided that every application for a license made and every license granted under the said Act shall be deemed to have been made and granted under this Act.

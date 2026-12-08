@@ -49,12 +49,6 @@ AICTE, NCTE, MCI, PCI, NAAC, ICAR, DEC, CSIR etc. and includes the State Governm
 (z) "UGC" means the University Grants Commission, established under section 4 of the University Grants Commission Act, 1956 (Central Act No. 3 of 1956); and
 (za) "University" means the Homoeopathy University, Jaipur. 38
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 3]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-- [[Provisions/central/1985-the-indira-gandhi-national-open-university-act-3dac3b2122-8984c5d6df0f#Provision 28]]
-
 ## Provision 3
 
 3. Incorporation.–(1) The first Chairperson and the first President of the University and the first members of the Board of Management and the Academic Council and all persons who may hereafter become such officers or members, so long as they continue to hold such office or membership, are hereby constituted a body corporate by the name of the Homoeopathy University, Jaipur.
@@ -411,6 +405,9 @@ Provided that dissolution of the University shall have effect only after the app
 (7) The administrator appointed under sub-section (6) shall have all the powers and be subject to all the duties of the Board of Management under this Act and shall administer the affairs of the University until the last batch of the students of the regular courses have completed their courses and they have been awarded degrees, diplomas or awards as the case may be.
 (8) After having been awarded the degrees, diplomas or awards, as the case may be, to the last batches of the students of the regular courses, the administrator shall make a report to the effect to the State Government.
 (9) On receipt of the report under sub-section (8), the State Government shall, by a notification in the Official Gazette, issue an order dissolving the University and from the date of publication of such notification the University shall stand dissolved and all the assets and liabilities of the University shall vest in the Sponsoring Body from such date.
+
+## Provision 45
+
 45. Power to make rules.-(1) The State Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.
 (2) All rules made under this Act shall be laid, as soon as may be, after they are so made, before the House of the State Legislature, while it is in session, for a period of not less than fourteen days which may be comprised in one session or in two successive sessions and if before the expiry of the session in which they are so laid or of the session immediately following, the House of the State Legislature makes any modification in any such rules or resolves that any such rules should not be made, such rules shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done thereunder. 61
 

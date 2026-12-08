@@ -39,10 +39,6 @@ Provided that if such a person is a minor, the application shall be made by his 
 (4) In case no objections are received, or if the order under sub-section (3) is for granting the request of the applicant, the Registrar shall call for the extract under section 17 of the Registration of Births and Deaths Act, 1969 (Central Act 18 of 1969) regarding the applicant’s birth registration, enter the relevant particulars in his register and also the changed name and surname and thereafter issue the certificate in the prescribed form.
 (5) Any person aggrieved by the order of the Registrar under sub-section (3), may, within thirty days from the date of communication of the order, prefer an appeal to the Chief Registrar and the order in appeal passed by the Chief Registrar shall be final.
 
-**Citation candidates**
-
-- [[Provisions/central/1969-the-registration-of-births-and-deaths-act-ccd88b4dae-052e28dde46b#Provision 17]]
-
 ## Provision 4
 
 4. Power to make rules.— The Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.

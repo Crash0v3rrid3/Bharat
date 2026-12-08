@@ -11,6 +11,24 @@ Original: [[Statutes/nagaland/1967-nagaland-the-nagaland-finance-sales-tax-act-7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Nagaland Finance (Sales Tax) Act, 1967.
+(2) It extends to the whole of Nagaland.
+(3) It shall come into force on such date as the State Government my, by notification in the Official Gazette, appoint. Definition.- 2. In this Act, unless there is anything repugnant in the subject or context-
+(1) “Commissioner” means the Commissioner appointed under Section 3;
+(2) “Dealer” means any person who sells taxable goods manufactured, made or processed by him in Nagaland or brought by him into Nagaland from any place outside Nagaland for purpose of sale in Nagaland;
+(3) “Person” means any individual or association or body of individuals, and includes a Department of any Government, a Hindu undivided or joint family, a firm and a company whether incorporated or not;
+(4) “Prescribed” means prescribed by rules made under this Act;
+(5) “Registered dealer” means a dealer registered registered under the provisions of this Act;
+(6) “Sale price” used in relation to a dealer means the amount of the money consideration for the sale of taxable goods manufactured, made or processed by him in Nagaland, or brought by him into Nagaland from any place outside Nagaland for the purpose of sale in Nagaland, less any sum allowed as cash discount, according to trade practice but includes any sum charged for containers or other materials for the packing of such taxable goods;
+(7) “State” means the State of Nagaland;
+(8) “Taxable goods” means such goods as are specified in the Schedule attached to this Act;
+(9) “Turnover” used in relation to any period means the aggregate of the sale-prices or parts of sale-prices receivable by a dealer during such period after deducting-
+(i) the amount, if any, refunded by him in respect of any taxable goods and their containers returned by purchases within such period; and
+(ii) 9.09 per certum – in case of goods taxed a the rate of 10 paise in the rupee;
+6. 54 per centum - in case of goods taxed at the rate of paise in the rupee;
+
 ## Provision 4
 
 4. 76 per centum – in case of goods taxed at the rate of 5 paise in the rupee;
@@ -180,10 +198,6 @@ SCHEDULE ( See Section 4 ) A- AT GOODS TAXABLE AT 10 PAISE PER RUPEE Sl. No. Nam
 22. Upholstered furniture, sofa sets, dressing tables and furniture of all types made of timber, iron and steel.
 23. Vacuum flasks of all kinds.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 24
 
 24. Wireless reception instruments and apparatus, radios and radio gramophones, electrical valves, accumulators, amplifiers and loud speakers and spare parts and accessories thereof. B – GOODS TAXABLE AT 7 PAISE PER RUPEE
@@ -217,6 +231,9 @@ SCHEDULE ( See Section 4 ) A- AT GOODS TAXABLE AT 10 PAISE PER RUPEE Sl. No. Nam
 11. Tinned, canned, bottled or packed foods or provisions including confectionery, biscuits and cakes.
 12. Tinned, bottled or packed milk foods.
 13. Vegetable oils, both edible and non-edible including vanaspati or vegetable ghee but excluding mustard oil, rape oil and mixtures of mustard and rape oil.
+
+## Provision 14
+
 14. Water supply and sanitary fittings. D.- GOODS TAXABLE AT 3 PAISE PER RUPEE
 1. Coal, coke and Coal-gas.
 2. Iron and steel, that is to say:-Sl. No. Name of taxable goods

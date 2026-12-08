@@ -39,10 +39,6 @@ CHAPTER – II
 ESTABLISHMENT, CONDUCT OF BUSINESS AND
 EMPLOYEES OF THE CORPORATION
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-national-highways-act-ffa8572f82-97ecba4dbfb1#Provision 2]]
-
 ## Provision 3
 
 3. Establishment of 6Telangana Road Development Corporation.—(1) The State Government shall, by notification, establish for the purposes of this Act, a Corporation to be called Telangana Road Development Corporation,
@@ -408,10 +404,6 @@ Explanation: For the purpose of this section,-
 ## Provision 56
 
 56. Chairman, Vice- Chairman, Managing Director, Members and officers etc. to be public servants. Central Act 45 of 1860.—The Chairman, Vice-Chairman, Managing Director, Members, officers, employees and servants on deputation to or of the Corporation as the case may be, shall while acting or purporting to act in pursuance of any of the provisions of this Act or rules or regulations made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 57
 

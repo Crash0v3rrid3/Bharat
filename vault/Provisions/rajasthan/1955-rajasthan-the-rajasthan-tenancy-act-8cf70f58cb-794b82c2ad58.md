@@ -114,8 +114,6 @@ Provided that in the case of a person who is a widow or a minor or is subject to
 **Citation candidates**
 
 - [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 33]]
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-- [[Statutes/rajasthan/1956-rajasthan-the-rajasthan-land-revenue-act-2a032db59d-e0f7976c5222]]
 
 ## Provision 6
 
@@ -181,10 +179,6 @@ Provided that no Khatedari rights shall accrue under this section to any tenant,
 (d) that he had, before such commencement made no default or breach of the nature specified in sub-section (2).
 (5) The Assistant Collector shall, upon the presentation of an application under sub-section (3), make inquiry in the prescribed manner and afford reasonable opportunity to the applicant of being heard and shall, if he does not reject the application, declare the applicant to have become Khatedar tenant of his holding in accordance with and subject to the provisions of the subsection (I).
 
-**Citation candidates**
-
-- [[Provisions/rajasthan/1956-rajasthan-the-rajasthan-land-revenue-act-2a032db59d-e0f7976c5222#Provision 101]]
-
 ## Provision 15A
 
 15A. Khatedari rights not to accrue in Indira Gandhi Canal Area— (1) Notwithstanding anything contained in section 13 or in sub-section (1) of section 15 of this Act to in any other law for the time being in force, or in any lease, Patta or other document, land in the Indira Gandhi Canal area leased out on any terms what ever shall be deemed to have been let out temporarily with in the meaning of the proviso to the said sub-section of the said section 15 of this Act and no Khatedari rights shall accrue or shall be deemed ever to have accrued in any such land leased out as aforesaid.
@@ -194,7 +188,6 @@ Provided that nothing in sub-section (1) shall affect or apply to any person to 
 **Citation candidates**
 
 - [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 15]]
-- [[Statutes/rajasthan/1954-rajasthan-the-rajasthan-colonisation-act-6f7c7ad8ef-f72bd4c51e45]]
 
 ## Provision 15AA
 
@@ -224,10 +217,6 @@ Provided further that nothing in this sub-section shall preclude the tenant from
 (6) tenant who fails to pay the reserve price in accordance with sub-section (4) or sub-section (5) shall not be entitled to the grant of Khatedari right under sub-section (3);
 (7) All applications made by persons, other than those referred to in sub-section (2) but falling within the preview of sub-section (3), before the date of commencement of the Rajasthan Tenancy (Amendment) Act, 1983 for declaration of accrual of or for grant of Khatedari rights in the land held by them at the commencement of this Act and pending before the Assistant Collector or before any other authority prescribed by the State Government under sub-section (2) on such date, shall be treated as applications for the grant of Khatedari rights and be deemed to have been made under sub-section (3) and shall be decided by the officer or authority mentioned in that sub-section in accordance with the provisions contained in sub-section (3) and sub-section (8).
 (8) Where a person claims himself to be a tenant of land as is referred to in sub-section (3) but was not so recorded in the annual registers current at the commencement of this Act, the question whether he was such a tenant or not shall be decided on the basis of available evidence including the consensus opinion of the Gram Sabha, comprising of all adult persons residing in the village where the land is situated, reduced into writing by the Assistant Collector or any other officer or authority competent under the said subsection to grant Khatedari rights.
-
-**Citation candidates**
-
-- [[Statutes/rajasthan/1954-rajasthan-the-rajasthan-colonisation-act-6f7c7ad8ef-f72bd4c51e45]]
 
 ## Provision 15B
 
@@ -294,10 +283,6 @@ Provided also that acquisition of Khatedari rights under this sub-section shall 
 (ii) the estate-holder, if such tenant-in-chief held such land from an estate-holder, shall, as from date of accrual of Khatedari Rights be entitled to all rights conferred and be subject to all liabilities imposed, on a Khatedar tenant by this Act.
 (4) Every tenant of Khudkasht or subtenant to whom rights accrue under sub section (1) or sub-section (1-A) or subsection (1-AA) shall be bound to pay to his land holder compensation determined in accordance with the provisions of this Chapter:
 Provided that such tenant or sub-tenant may, three years of the appointed date intimate in writing to the Assistant Collector having jurisdiction that he does not wish to acquire Khatedari rights on payments of such compensation, in which case he shall not acquire Khatedari rights or be liable to pay compensation and he shall continue as tenant of Khudkasht or sub-tenant as heretofore.
-
-**Citation candidates**
-
-- [[Statutes/rajasthan/1973-rajasthan-the-rajasthan-imposition-of-ceiling-on-agricultural-holding-cf428e70ea-6af6b9b88fc3]]
 
 ## Provision 20
 
@@ -395,10 +380,6 @@ Provided further that nothing contain in this sub-section shall apply in respect
 
 34. Prohibition of premium or Forced Labour— Subject to any other provisions of this Act, no land holder shall accept a premium for the grant or a lease or make a tenant liable to render any service of the land-holder whether for wages or otherwise and such condition shall be void, notwithstanding any law or custom to the contrary:
 Provided that nothing in this section shall bar the recovery of the price of land allotted to any person in accordance with rules made under section 100 or section 101 of the Rajasthan Land Revenue Act, 1956 (Rajasthan Act 15 of 1956) or the recovery of any payment required to be made under rules made under section 30F of this Act,
-
-**Citation candidates**
-
-- [[Provisions/rajasthan/1956-rajasthan-the-rajasthan-land-revenue-act-2a032db59d-e0f7976c5222#Provision 101]]
 
 ## Provision 35
 
@@ -1357,10 +1338,6 @@ Provided that where land is held by Gair-Khatedar tenant or a tenant of Khudkash
 183. Ejectment of certain trespasser— (1) Not withstanding anything to the contrary in any provision of this Act, a trespasser who has taken or retained possession of any land without lawful authority shall be liable to ejectment, subject to the provision contained in sub-section (2), on the suit of the person or persons entitled to eject him and shall be further liable to pay as penalty for each agricultural year during the whole or any part whereof he has been in such possession, a sum which may extend to fifteen times the annual rent.
 (2) In case of land which is held directly from the State Government or to which the State Government, acting through the Tehsildar, is entitled to admit the trespasser as tenant, the Tehsildar shall proceed in accordance with the provisions of section 91 of the Rajasthan Land Revenue Act, 1956 (Rajasthan Act 15 of 1956).
 
-**Citation candidates**
-
-- [[Statutes/rajasthan/1956-rajasthan-the-rajasthan-land-revenue-act-2a032db59d-e0f7976c5222]]
-
 ## Provision 183A
 
 183A. Summary eviction of mortgagee on non-delivery of possession of land after the expiry of the period of mortgage— (1) If the mortgagee does not deliver possession of the land as provide in sub-sections (3), (4) or (4-A) of section 43, the mortgagor may make an application within twelve years from the' date of the expiry of the period of mortgage, and where such period is deemed to have expired under sub-section (4-A), of section 43 before the commencement of the Rajasthan Tenancy (Amendment) Ordinance, 1978 within twelve years of such commencement, to the Assistant Collector within whose jurisdiction the land or major portion thereof is situate, and the Assistant Collector shall, after giving a reasonable opportunity to the parties of being heard, conclude the inquiry in a summary manner as far as may be practicable within a period of three months from the date of the appearance of the parties before it and after pass an order of delivery of possession of the land to the mortgagor.
@@ -1814,6 +1791,9 @@ CHAPTER XVI
 
 251. Rights of way and other private easement— (1) In the event of any holder of land, in actual enjoyment of a right of way or other easement or right, having, without his consent, been disturbed in such enjoyment otherwise than in due course of law, the Tehsildar may, on the application of the holder of land so disturbed and after making a summary inquiry into the fact of such enjoyment and disturbance, order the disturbance to be removed or stopped and the applicant-holder to be restored to such enjoyment, notwithstanding any other title that may be set up before the Tehsildar against such restoration.
 (2) No order passed under this section shall debar any person from establishing such right or easement as he may claim by a regular suit in a competent civil court.
+
+## Provision 251A
+
 251A. Laying of underground pipeline or opening a new way through another khatedar's holding or enlarging the existing way. - (1) Where -
 (a) a tenant intends to lay an underground pipeline through the holding of another khatedar for the purpose of irrigation of his holding; or
 (b) a tenant or a group of tenants intend to have a new way, or enlargement or widening of an existing way, through the holding of another khatedar to have access to his holding or, as the case may be, their holdings of and the matter is not settled by mutual agreement, the tenant or the tenants, as the case may be, may apply for such facility to the Sub-Divisional Officer concerned, and the Sub-Divisional Officer, if he is satisfied after a summary inquiry, that

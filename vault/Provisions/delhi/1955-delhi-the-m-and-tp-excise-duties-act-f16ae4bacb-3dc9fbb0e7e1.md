@@ -108,7 +108,3 @@ Explanation III shall apply to the dutiable goods of the description specified i
 (1) (2) (3) (4)
 1. 4. Toilet preparations containing alcohol or narcotic 40% drug or narcotic F.No.334/1/2003-TRU (Alok Shukla) Deputy Secretary to the Government of India
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74#Provision 4]]
-

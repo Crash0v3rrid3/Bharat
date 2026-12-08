@@ -33,10 +33,6 @@ Provided that the competent authority shall not refuse to grant the permission a
 (4) Where within a period of sixty days of the date of receipt of an application under this section the competent authority does not refuse to application under this section the competent authority does not refuse to grant the permission applied for or does not communicate the refusal to grant the permission applied for or does not communicate the refusal to the applicant, the competent authority shall be deemed to have granted the applicant, the competent authority shall be deemed to have granted the permission applied for. the permission applied for. (â) (d) Where thepermission applied for is for the transfer of the
 (5) (a) Where the permission applied for is for the transfer of the land with the building or, as the case may be.a portion only of such land with the building or, as the case may be, a portion only of such 2a Urbatrncen LL0andd ((CCeeiilinngg eanndd AReeggvuTleattioonn)) ACT 33 ttiionono nolnyly ooffs usucchh bbuiulidlidnign,g,t htehee xeexceuctuitoinono 1oft htehes aslaeled edeededs hsahlallbl h ccoomm--eexxeerrcciisseedd.. lleevavnatntp rporvoivsiisoinono foafn yanyo tohtehrerc ocrorersrpeosnpdoinndginlga dlyawf orfotrh ethtei nt:ieme oebie.riingg iinn asast htehec acsaesem amyay bbee,,a ap oprotritoinono nolnylyo fofs uscuhchb ubiulidlidnigngo nont htehed adtaeteo nonw hwhiicchh
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 25
 
 25. N. oNtowitwthitshtsatnadnidnignga nayntyhtihnigngc ocnotnatianiendedin ina naynyo tohtehrerl alawwf foorrt thhee ttiimmee registra-thtehreeroef)o,f—),-trtarnasnfsefrerto ttoh ethce ocmopmepteetnetnta uatuhtohroirtiyty‹ muetnedrert htahtats escetciotniona nadn,d,w hweherree inins usbu-bs-escetcitoinon( 2())o foft htahtats escetcitoinonh ahsase lealpaspesde;d; (b()b)i nint hethec acsaeseo fofa nyanyt rtarnasnfserferr efreerfreerdretdo tion isne csteicotnion 7,,n ono rergeigsitsetreinrgingof foifcfeircaerp paopipnotiendteudn duendrert htahtatA cAtcts nsahialllr ergeigsi*setrera nyanys uscuchh ofofifcfeircetrhe thpee rpmeirsmsiisosnioinn iwnr iwtriintginogf otfh ethceo cmopmepteetnetnta uatuhtohroirti5t•yf ofrors usucchh trtarnasnfsefrero rors astaitsifisefsietsh ether ergeigstiesrtienrgingof foifcfeircetrh atthatth ethep epreiroidodo fof ssiixxttyy OF 1976 Urben Lend (Ceittrtg and Regulation) OF 1976 Urban Land (Ceiling and Regulation) 23
@@ -140,11 +136,14 @@ SCHEDULEI (See sections z(ii), 4, i i And 29 See sections 2(n), 4, it and 29 NOT
 (iii) Railway Colony (O.G.) tic) Port Area (O.G.
 (iv) Port Area (O.G.) ( ( j b b ) B Be e d d i i NN..PP..
 
-## Provision 7
+## Provision 15
 
-7. Allahabad U. A. — Kms C
-7. Allahabad U. A.-
-(a) Allahabad (M. C.) and Subeda 6••j™ 5 Kans. C
-(a) AllahJaiabialdway(M C. o C l. o ) n a y n — d Subedarganj' Rail(wi)aAyl Claohlaotnayd-(' )A (ii ), Sulaedarganj ltailway Col any
-(b) Allahabad Cantonment Cantt.
+15. West Bengal-Calcutta Df2/@. k. \fU2) Jhotl.atA.-CoN. rHi. ed. 4 Coml. S. (62(6) J)hoMrahdurtail Fingapara.. N.M. ( (65) )Ma siCla hakd..a. ha MN..*fi. ( (66) P)u rbMa Putaiarsi ja...N. MN..M. ( (67)) BPisaurprarba a.Pu.ti.ari. N N.M. ( )( 69P)anpDuarndia.... N.M. ( (70) )K erBuliaa ndra N...MN..M. ( (71))D uKni DeunrnuAelriodaro mNe Ar.c aMN..M. ( (72)) PDodaurant. D.un.' N.. MN..M. ( ) (P73o)daArnadul.... N.M. ( (74)) NaAraynanpdurul....N. MN.. M, M' U. A.'-
+(a) A(sba)nsOoulter Burnpur N. M. I Kin. ) M.
+(c) Burnpur N.M. (c3). BDuurrgnappuurr,. N.A. 1 Km. UNION TERRITORIES: ION TERRITORIES: Chandiga(rnh) UC.h eAn‹.-l-igar1i E,U. M. M. C.
+SCHEDULE 2 SCHEDUSLeErS ection 11(2) PR INCIPLFS FORSeDeESTeEctRioMnI N(AT)ION OF THE NET AVI'RAGE .ANNUAL INCOME
+PRINCIPLES FOR DETERMINATION OF THE, NET AVERAGE
+1. '} ¿ coplpctAeNntNaUutAhoLr iItNyCsbOatMl Efirst determine the gross iilcon4e actually d•-rivcd by llr holder of the vacant land acquired dUritt* ti.•. actually dpeerriivodedo fafuitvheocrointsye csuhtailvle fyiresatr sderctfe*rrmt•.idnteo thine cglraousses (inn)coofmseub-section (/rban Land (Ceiling and Regui(it ion) Act, 1976 Schedl ule 11
+2. Eor such determination the competent authority nut)--
+(rr) hold any local inquiry and obtain, if necessary. certified copies of extracts from the property tax assessment books of the iii iinici| at or ct her I ocal authority coiiccrned shows in tiwI ental municipal or other local authority concerned showing the rental i,aiuc tI› siteh J.1nd; value of such land; (I') estimate the income from any produce from such and, after holding such local inquiry and tatting such evidence as it thinks fit and after giving an opportunity to the person concerned of being heard in the matter. I. d he net:i›'ci ‹iuc n n ii u.i incoincr efcrred to in clause {ri) of sub-sea.› r ( ') of,c ciion 1 i shall be sixty;›er ceni. of the in eraycan ii ual ii oss i ncoinc ›vhich shall be one-fifth of the gross incoiiie duriny the mtroyess cionncsoemcuet iwvehiyceha rsshaalsl dbcel eotnmei-nfeifdthb oyft thheec goironpsse tiennctomauel ldiuorriitnygu tnhreler five consecutive years as determined by the competent authority under paragraph 1. in,I4. Iboe rlyt apkcer ncenint.t oof cloien sgirdoesrsa tainonnuianl indccotmcreni rienfiengrre1dl iteo iabieotve:sihvcarl.ligc not be taken into consideration in determining the uct average ini n ii:ilin come buts hall be deductcd inlicu of the cxpcnditure ii hicli the anlnioula‹lle irnc‹›oflmfei ebuvat csahnatll Ibaeud de»du‹sctitdled inoni liieiiu.i lolfy thinec ieirxpfeonrdiptuitryen nwchnlich‹› fthierny holder of the vacant land would normally incur for payment of any ii;s to I lci iu ini i‹i JurIi oi ot hei 1‹›c•i itiit li‹›i ily:ni il l ir› co 11ccl ion:i ii‹l lax to the municipal ur other local authority and for collection and other charges including cultivation charges.
 

@@ -65,10 +65,6 @@ Explanation-For the purposes of this sub-section,-
 (iii) if he ceases to be such member due to any other cause not covered by sub-section (1) or sub-section (2), an amount equal to the aggregate of his subscription paid by him and simple interest thereon at such rate as the Trustees Committee may, from time to time.
 (3) For a calculating the completed years of membership for the purposes of this section, every five years of practice at bar, if any, before admission of a member to the scheme shall be completed as one year of membership of the Scheme. desh Advocates Welfare Fund Act, 1974 Section 14A-17 -A Where an Advocate who is a member of the Scheme under this Act as it stood immediately before the commencement of the Uttar Pradesh Advocates Welfare Fund (Amendment) Act, 1998, within two months of such commencement, opts not to continue as a member of the Scheme he shall be paid an amount to which he is entitled under section 13 as it stood before such commencement and such Advocate shall not be admitted again to the membership of the Scheme. If no such option is given such Advocate shall continue as a member of the Scheme.
 
-**Citation candidates**
-
-- [[Provisions/central/1870-the-court-fees-act-0178ceb8ee-8462d1cdf2a2#Provision 30]]
-
 ## Provision 15
 
 15. Protection of action taken in good faith.—No suit, prosecution or other legal proceeding shall lie against the Trustees Committee, or any member or officer thereof in respect of anything which is in good faith done or intended to be done in pursuance of this Act or the rules made 1 hereunder.

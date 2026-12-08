@@ -11,47 +11,6 @@ Original: [[Statutes/chhattisgarh/1934-chhattisgarh-the-chhattisgarh-money-lende
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
-
-2. s.—In this Act, unless there is anything repugnant in the Definitio subject or context-.
-(i) "bank" means company carrying on the business of ban king and, registered under any of the enactments relating to compa nies for the time being in force in the United Kingdom or in any of the Colonies or Dependencies thereof, or in a part A State or a Part C State 5 or incorporated by an Act of Parliament of the United Kingdom or by Royal Ch,rter or Letters Patent or by any Central Act;
-(ii) "company" means a company registered under any of ~he enactments relating to companies for the time being in force in the United Kingdom or any of the Colonies or Dependencies thereof, or in a Part A State or a Part C StateJ S, or incorporated by an act or Parliament of the United Kingdom or by Royal Charter or Letters Patent and includes Life Assurance Companies to which the Indian Life Assurance Companies Act, 1912 VI of 19128, applies;
-(iii) "co-operative society" means a society registerred under the Co-oprative Societies Act, 1912, II of 1912
-THE MADHYA PRADESH MONEY-LENDERS ACT,
-(iv) "court" includes a court acting in the exercise of insol vency jurisdiction;
-(v) ''many-lender" means a person who, in the regular course of business, advances a loan as defined in this Act and shall in clude, subject to the provisions of section 3, the legal representa tives; and the successors in interest whether by inheritance, assignment or otherwise of the person who advanced the loan and, money-lending shall be construed accordingly 1;
-(vi) "interest" includes the return to be made over and above what was actully lent whether the same is charged or sought to be recovered specifically by way of interest or otherwise, whe ther or not such interest is capitalized within twelve years from the date of the last transactionJ;
-(vii) "loan" means an actual advance made within twelve years from the date of the last transaction whether of money or in kind at interest and shall include any transaction, which the court finds to be in substance a loan, but it shall not include-
-(a) a deposit of money or other property in a Government post office, bank or any other bank or in a company or with a co-operative society,
-(b) a loan to or by or a deposit with any society, or associa tion registered under the Societies Registration Act, 1860, (XXI of 1860) or under any other enactment,
-(c) a loan advanced by any Government4or by any local authority authorized by any Government,
-(d) a loan advanced by a bank, a co-operative society or a company whose accounts are subject to audit by a certificated auditor under the Companies Act, 1913 (VII of 1913),
-(e) an advance made on the basis of a negotiable instru ment, as defined in the Negotiable Instruments Act, 1881 (:X!.XVI of 18~1 ), other than a promissory note,
-(f) a transaction which is a charge created by operation of law on, or is in substance a sale of, immovable J, property.
-(g) a loan advanced to an agricultural labourer by his employer;
-(viii) "prescribed" means prescribed by rules made under this Act; (viii-a) "Sub-Divisional Officer" means the Sub-Divisional officer within the meaning of section 22 of the Madhya Pradesh Land Revenue Code, 1959 (No. 20 of 1959); • ! Tim MADHYA PRADESH MONEY-LENDERS A
-(ix) ''Tahsildar" means a Tahsildar appointed under sub section (1) of section 19 of the Madhya Pradesh Land Revenue Code, 1959 (No. 20 of 19591 2-A. (1) Every money-lender shall, on advancing a loan to a debtor forthwith deliver to the debtor a voucher under his signa ture evidencing the transaction of loan.
-(2) Such voucher shall contain,-( a) amount or, as the case may be, the quantity of loan advanced;
-(b) sufficient description of movable or immovable pro perty pledged or mortgaged, as the case may be, so as to enable identification of property;
-(c) the rate of interest chargeable on the loan advanced; (d ) where movable property is being pledged, acknow• ledgement of the delivery of such movable property by the debtor and receipt thereof by the moeny lender; and
-(e) such other particulars as may be prescribed.
-(3) The money-lender shall also forward a copy of the voucher delivered to the debtor under-section (1) to the Sub Divisional Officerp concerned within such time as may be pres cribed.
-3. (1) Every money-lender shall-
-(a) regularly maintain an account for each debtor separa tely of all transactions in respect of any loan advanced to that debtor;
-(b) furnish such debtor every year with a legible state ment of accounts signed by the money-lender or his agent or any balance of amount that may be outstan ding against such debtor on such date and in such areas as may be prescribed. Such statement of accounts shall include all transactions in respect of the loan entered into during the year to which the statement relates and shall be furnished, in the court language of the district in which the debtor resides, and in such manner, in such form, containing such details and on such date as may be prescribed.
-(c) furnish to the Sub-Divisional Officerl concerned a copy of every statement of account furnished to a debtor under clause (b). 118 THE MADHYA PRADESH MONEY-LENDERS ACT,
-(2) The account requited under clause (a) of sub-section
-(1) shall be so maintained that items due by way of interest shall be shown as separate and distinct from the principal sum and separate totals of principal and interest shall be shown. The money-lender shall not, in the absence of agreement, include the interest or any portion of it in the principal sum, and the principal and interest shall be seperately shown in the opening balance of each new annual account:
-Provided that -
-(i) if the loan has, since it was originally advance, passed by inheritance or assignment to a widow or a minor, such widow or minor shall not be bound to maintain and furnish the account under sub-section (1) for a period of two years from the date of such passing;
-(ii) nothing in this section shall be deemed to lay upon any person the duty of maintaining and furnishing the account under sub-section (1) in the case of a loan wherein the title to recover is sub-judice bet ween two or more persons claiming as money-len ders adversely to each other unless and until the title has been finally decided by a court of competent jurisdiction. Evidential value of copies 4. Copies of entries in the account required to be maintained under clause ( a) of sub-section ( 1) of section 3, when certified in such m'.annet as may be prescribed, shall be admissible in evidence for any purpose in the same manner and to the same extent as the original entries.
-5. A debtor to whom a statement of accounts has been furnished under clause (b) of sub-section ( 1) of section 3 shall not be bound to acknowledge or deny its correctness and his failure to protest shall not by itself be deemed to be an admission of the correctness of the account. eceipt for repayment of 6. Every money-lender, who receives repayment from his Joan. debtor on account of any loan advanced to him, shall forthwith give a receipt therefor. Procedure of court 7. Notwithstanding anything contained in any other enact in suits regarding loans. ment for the time being in force, in any suit or proceeding relating to a loan-
-(a) the court shall, before deciding the claim on the merits, frame and decide the issue whether the money lender has complied with the provisions of clauses
-(a) and (b) of sub-section (1) ofsection;
-(b) if the court finds that the provisions of clause (a) of sub-section ( 1) of section 3 or of section 6 have not been complied with by the money-lender, it shall, if the plaintiff,s claim is established in whole or in part, disallow the whole or anv portion of the interest found due, as may seem re~sonable to it in the cir cumst.:mces of the case, and may disallow costs;· and
-THE MADHYA PRADESH MONEY-LENDERS AEI (c ) if the court finds that the provisions of clause (b) of sub-section (1) of section 3 have not been complied with by the money-lender, it shall, in computing the amount of interest due upon the loan, exclude every period for which the moneylender omitted duly to furni~h the account as requied by that clause;
-Provided that if the money-lender has, after the time pres cribed in that clause, furnished the account and the plaintiff satisfies the court that he had sufficient cause for not furnishing it earlier, the court may, notwithstanding such omission, include any such period or periods for the purpose of computing the interest. Explanat1on.-A money-lender who has maintained his account and furnished his annual statement of accounts in the prescribed form and manner shall be held to have complied with the provisions of clauses (a) and (b) of sub-section ( ) of section 3 inspite of any errors and omissions, if the court finds that such errors and omissions arc accidental and not material and that the accounts have been kept in good-faith with the inten tion of complying with the provisions of those clauses.
-
 ## Provision 8
 
 8. Savings.—The provisions of sections 3, 4, 5, 6 and 7 shall not apply to any loan made before this Act comes into force:
@@ -88,11 +47,4 @@ An Act to amend the Chhattisgarh Money Lenders Act, 1934 (No. 13 of 1934). Be it
 (2) It shall come into force from the date of its publication in the· Official Gazette.
 2. () In sub-section (I) of Section 11-C of the Principal Act,-. For the figure and word "50 Rupees" the figure and word" lOOO Rupees" shall be
 (2) In sub-section (2) of Section 11-C of the Principal Act,-For the words "one year or two" the word."five" shall be substituted. ~ ~ 1'R 'TIBR (~ -gfcfi" --~,1h-1 1~ts;f10912010-:2012." Rcfic) ~ ffl tTI 3TTIB. ~ ~- 2-22-~scih-ii1~ •r-;R:/38 fu. it f~, ~ 30-5-2001." ( 3-iftl~l-l0I ) vrftrcFi"rr*gcfi1~1a ~4 ~/ ~ / f0T<fi 7 ~ 2011_'.'1.f("q 17, ~ 1932 ~/ f0T<fi 6 ~ 2011 ~ 12914121--3l,11m. TT.111.-~·cih-1,1~ fcf'tlR "B~ cnT f.:i'-1fcifuh 3lf'ef.p:rq ~ "{ f0T<fi 31-12-2010 cfi1 m ~ cfft ~ ma ~ %, ~ ·W TTTT'tffiU! cfft ~ ~ ~ ~ ~ ~ %. ~.§'ctl{-1'1~ "&i {1"'1..1%:1 ~,m it (f'2.ff dll<:?llj'81{, -tt. m. trrnm, "3""9"-Bfuq_ ,.htlfPlit m, k-,icn 7 ~ 2011 h€ fl w let 3TI~ ( ~ 2 'WI_ 2011) . 0-Jlflll~ tlil£cfil{1.alf~, 1934 ( ~ 1.3 tf-'_ 1934) c.fiT 3ffi ~Un~~ ~. m=-( 1)
-2. 9€ '\17./:l•I~ ~ 3TI~, 1934 ( ~ 1·3 ~~ '1934) <iiT mu l<iiT-a-r:Jmu (2) ~~ tR f1J.-.jfcif@1 -a-r:rmu ~<Ft~ ~~:~, ~' k-,icn 6 ~ 2011 ~ 129/4/21-alfIDJg_ 7J./11.-'lfffil ~ zjfum;, ~ ~ 348 ~ ~ (3) ~ ~ 'Jl {§ffifllj~ ~ (zjm!:.R) 3ll~. 2010 < ~ 02 'W l 20J 1) cfiT ~ ~ ~ ~ w~ it~. ~~~ l 9€ '111./:l•i~ -~~~-~if a~ ll~~lljflH, · -m. 1ft. imwR, -a-r:r-"Bf'qq_ . CHHAT TISGARH ACT (No. 2 of 2011) THE CH!IATTISGARH MONEY LENDERS (AMENDMENT) ACT, 2010 '. ur
-An Act further to amend the Chhattisgarh Money Lenders Act, 1934 (No. 13 · 1934). Be it enacted by the Chhattisgarh Legislature in the Sixty Iii-st year of the Republic of . Short title. alfd I. (I) This Act m;y be called the Chhattisgarh Money Lenders (Amend_ment) Act, 2010.. · I •
-(2).. It shall come 'in.to force from ·the dat~ of its publ.ication in the Official Gazette. Amendment of 2. ' For sub-sc~tion (2) of Section I of the Chhattisgarh Money Lenders Act, ·I 934 (No.. 13 of 1934); thcfollowing sub-section shall be substituted, namely:-H "(2) extends to the.whole of Chhattisgarh except referred Scheduled Areas."
-
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 59]]
 

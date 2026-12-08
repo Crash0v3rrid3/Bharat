@@ -65,10 +65,6 @@ Provided further that where such land has been held by the owner thereof under a
 (3) Where any person aggrieved by an award made under sub-section (2) makes an application within the period prescribed requiring the matter to be referred to the court, the Compensation Officer, shall refer it to the decision of the District Court having jurisdiction.
 (4) The provisions of the Land Acquisition Act, 1894, shall in so far as they are not inconsistent with the provisions of this Act, apply in respect of any reference made to the District Court under sub-section (3).
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 12
 
 12. Release from requisition.—(1) Where any and land requisitioned under section 3 is not acquired and is to be released from requisitioning, the State Government or the appointed authority, as the case may be, may, after making such inquiry, if any, as it considers necessary, specify by order in writing the person who appears to it to be entitled to the possession of such land.

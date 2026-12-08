@@ -64,7 +64,3 @@ Provided that where the amount of the debt or damages has been repaid before the
 (2) The provisions of this Act shall not apply to any suit or other legal proceeding pending at the commencement of this Act and the provisions of the corresponding law applicable immediately before such commencement shall, notwithstanding the repeal of such law by sub-section (1), continue to apply to such suit or other legal proceeding.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeal.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

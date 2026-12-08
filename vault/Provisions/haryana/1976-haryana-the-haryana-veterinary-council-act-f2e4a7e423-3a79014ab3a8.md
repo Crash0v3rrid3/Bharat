@@ -11,6 +11,28 @@ Original: [[Statutes/haryana/1976-haryana-the-haryana-veterinary-council-act-f2e
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. in this Act, unless the context otherwise requires. - Definitions,.
+(a) "tikkuncil" means the Haryana Veterinary Council established under section 3;
+(b) "Director" means the Director of Animal Husbandry, Haryana.;
+(c) "Government" means the Government of the State of Haryana;
+(d) "hospital" means an institution where animals are treated b methods approved by the Council;
+(e) "member" means a member of the Council; ( 0 "prescribed" means prescribed by rules made under this Act;
+(g) "President" means the President of the Council:
+(h) "recognised veterinary qualifications" mean any of the veteri-nary degrees or diplomas specified in the Schedule;
+(i) "register" means a register of veterinary practitioners maintained under section 16;
+(i) "registered veterinary practitioner" means a veterinary practi-tioner registered under this Act;
+(k) "Registrar" means the Registrar appointed under section 1 4:
+(1) "Schedule" means the Schedule appended to this Act. 152 HARYANA GOVT GAZ. (EXTRA AUG. 4, 11976 Est abiishment 3. (1) With effect from such date as the Government may, by not; of Council, fication, appoint in this behalf, there shall be estabIkb,ed for carrying out the purposes of this Act a Council to be known as the thlryana Veteri-nary Council.
+(2) The Council shall be a body corporate with the name afore-said, having perpetual succession and a common seal, with power to ac-quire, hold and dispose of property, both movable and immovable, and to contract, and may by that name sue and be sued. Constitution of 4. (1) The Council shall consist of the following members, n mtly
+(a) the Director,.................. ex -officio member;
+(b) the Principal of each veterinary college,,ex -officio member;
+(c) one member to be elected by each faculty of veterinary science or faculty, by whatever name called, which deals with veterinary education in the university or universities in the State of Har-yarta
+(d) four members to bt elected by veterinary practitioners resid-ing in the State of Haryana and registered under this Act, or, in the case of the first election, qualified to be so registered;
+(e) two members to be nominated by the Government from amongst the registered veterinary practitioners under this Act, or in the case of the first nomination, qualified to be so registered.
+(2) The Director shall be the President of the Council. Nomination of ' 5. In the event of the requisite number of members not being elect-members in de- ed under clauses (e) and (d) of sub -section (1) of section 4, the Govern-fault of ejection. ment may fill up the vacancy or vacancies by nominating *the required number of registered veterinary practitioners and a person Sc nominated shall be deemed to be a member duly elected. Publics t ion of 6. The name of every person elected or nominated under section 4 names of mem- or section 5 shall be published by the Government in the Official Gazette Leave of absence '1. The Council may permit a member to absent himself from the to members, meetings of the Council for a period not exceeding six months.
+
 ## Provision 8
 
 8. (1) A member shall be deemed to have vacated his scat who—
@@ -50,10 +72,6 @@ Provided that
 (h) a person appointed under sub -section (2) of section 14 shall have a right of appeal to the Government against an order under this section within a period of thirty days from the date of the cotn-munication of the order to him.
 (2) The power to punish conferred by sub -section t /i shall be deemed to include the power to suspend an employee.
 (3) The power to dismiss conferred by sub -section (1), shall be deemed to include the power to suspend any employee against whom the power of dismissal might be exercised, pending inquiry into his conduct.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 16
 
@@ -136,8 +154,4 @@ Provided that it shall take steps as soon as may be convenient to cons ti-tute a
 SCHEDULE (See sections 2, 18 and 19) Recognised Veterinary Qualifications Part 1.—Recognised Veterinary degrees and diplomas granted by Insti-tutions in India: — Serial Institution Qualifications Abbreviations for No. registration I Agra University.. Bachelor of Veterinary B.V.Sc. & A.H. Science and Animal Hus-bandry 2 Andhra University Bachelor of Veterinary B.V.Sc. & A.H. Sciegce and Animal Hus-bandry 3 Bihar University.. Bachelor of Veterinary B.V.Sc. & A.H. Science and Animal Hus-bandry 4 Bombay University Bachelor of Science B.Sc. (Vet) (Veterinary) 5 Calcutta University Bachelor of Veterinary B.V.Sc. Science • 6 Gauhati University Bachelor of Veterinary B.V.Sc. & A.H. Science and Animal Husbandry 7 Kerala University Bachelor of Veterinary B.V.Sc. Science 8 Madras University Bachelor of Veterinary B.V.Sc. Science 9 Osmania University Bachelor of Veterinary B.V.Sc. Science 10 Partjab University Bachelor of Veterinary B.V.Sc. & A. H. Science and Animal Hus-bandry 11 Rajasthan University Bachelor of Veterinary B.V.Sc. & A.H. Science and Animal Husbandry 12 Sagar University Bachelor of Veterinary B.V.Se. Science 160 HARYANA GOVT (EXTRA.), AUG. 4, 1976 •.4on (SRVN. 13, 1898 SAKA) • Serial Institution Qualifications Abbreviations for No. registration 13 Utkal University Bachelor of Veterinary B.V.Sc. & A. H. Science and Animal Husbandry 14 Vikram University Bachelor of Veterinary B.V.Sc. & A.H. Science and Animal Husbandry 15 Assam Veterinary Graduate in Veterinary G.V.Sc. College Science 16 Bengal Veterinary (i) Graduate of Bengal G.B.V.C. College Veterinary College
 (ii) Graduate in Veterinary Science 17 Bihar Veterinary Graduate sof Bihar Vetcri- G.B.V.C. College nary College 18 Bombay Veterinary Graduate of Bombay G.M.V.C. College Veterinary College 19 Madras Veterinary Graduate of Madras Veteri- G.M.V.C. College nary College 20 Punjab Veterinary (i) Licensed Veterinary College (Lahore) Practitioner
 (ii) Graduate of Punjab G.P.V.C. • Veterinary College 21 Haryana Agricultur- Bachelor of Veterinary B.V.Sc. & A.H. al University Science and Animal Hus-bandry Bachelor of Veterinary & A.Sc. Science and Animal Science Part II. --Recognised Veterinary Qualifications granted by institutions out side India:— Serial Country Qualifications Abbreviations for No. registration I United Kingdom.. Members of the Royal Col- M.R.C.V.S. Iege of Veterinary Surgeons ••••.I J. M. TANDON, Secretary to Government, Haryana, Legi&ative Depar tment.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 

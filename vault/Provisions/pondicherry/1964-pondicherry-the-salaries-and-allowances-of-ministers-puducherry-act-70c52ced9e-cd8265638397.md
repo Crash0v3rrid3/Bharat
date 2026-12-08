@@ -57,11 +57,6 @@ Explanation. – For the purposes of clause (a) “maintenance” shall include 
 (2) Every rule made under this Act shall be laid as soon as may be after it is made, before the Assembly while it is in session for a total period of not less than fourteen days which may be comprised in one session or in two or more successive sessions and if before the expiry of the session in which it is so laid or the sessions aforesaid, the Assembly makes any modifications in the rule, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
 SCHEDULE (See section 7)
 
-## Provision 1
-
-1. Travelling on duty. – When travelling on duty by railway or by road or by steamer, a Minister shall be entitled to draw travelling allowance and daily allowance at the maximum rates applicable to *a Group ‘A’ Officer of the highest grade serving in connection with the administration of the Union territory.
-Provided that a Minister shall be entitled to draw only half of such travelling allowance if he travels on duty by road in a motor-car provided to him under clause (a) of section 5.
-
 ## Provision 2A
 
 2A. Travel by railway. – A Minister when travelling by railway on duty shall have the right to travel by first class compartment or by an air-conditioned coupe.

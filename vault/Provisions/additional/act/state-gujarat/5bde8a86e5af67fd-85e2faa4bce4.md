@@ -1,0 +1,758 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:kanoon:0e7e8bda5bd45d7c15434c830032b949a50f41e51f465ce1902bd8bee0da877b"
+source_text_sha256: "85e2faa4bce403ee04f235cf78cb634299be4b442875aec42eaf52f773eaffac"
+---
+
+# The Gujarat State Disaster Management Act, 2003
+
+Original: [[Additional Documents/act/state-gujarat/5bde8a86e5af67fd-85e2faa4bce4]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 5
+
+5. (1) The Government departments of the State shall—
+-
+(a) provide assistance to the Authority, Commissioner, the Collector and the local authority in setting up communication centers, drawing up contingency plans, capacity-building, data collection and identifying and training personnel;
+-
+(b) carry out relief operations under the supervision of the Commissioner and the Collector;
+-
+(c) assess the damage and carry out reconstruction and rehabilitation activities in accordance with the guidelines framed by the Authority; and
+-
+(d) take such steps and provide such assistance to the Authority, Commissioner and the Collector as may be necessary for disaster management.
+ix
+-
+(2) Every department of the Government under the supervision of the Authority shall--
+- (a) prepare a disaster management plan setting out -
+- (i) the manner in which the concept and principles of disaster management shall be applied;
+- (ii) role and responsibilities of the department in respect of the State disaster management;
+- (iii) role and responsibilities of the department in respect of emergency relief and post disaster recovery and rehabilitation;
+- (iv) capacity to fulfill roles and responsibilities of the department;
+- (v) particulars of strategies pertaining to disaster management; and
+- (vi) strategies and procedures in the event of a disaster, including measures to finance the strategies;
+-
+(b) co-ordinate preparation and the implementation of plan with other departments, local authorities, communities and stakeholders;
+-
+(c) regularly review and update the plan; and
+-
+(d) submit to the Authority disaster management plan and any amendments thereto.
+CHAPTER V
+ESTABLISHMENT AND CONSTITUTION OF AUTHORITY
+Establishment and incorporation of Authority.
+6. (1) The State Government shall, by notification in the Official Gazette, establish an Authority by the name of the Gujarat State Disaster Management Authority with effect from such date as may be specified in the notification.
+-
+(2) The Authority shall be a body corporate, with perpetual succession and common seal and may sue or be sued in its corporate name and shall, subject to the provisions of this Act, be competent to acquire, hold and dispose of
+x
+property, both movable and immovable, and to contract and do all things necessary for the purposes of this Act.
+-
+(3) The headquarters of the Authority shall be at such place as the State Government may, by notification in the Official Gazette, specify.
+-
+(4) The Authority may, with the approval of the State Government, establish offices at such other places within or outside the State as the Authority thinks fit.
+Constitution
+of Authority
+-
+7. (1) The Authority shall consist of Chairperson and not more than fourteen other members as follows, namely:--
+-
+(a) the Chief Minister of the State, ex-officio, who shall be the Chairperson;
+-
+(b) two Ministers nominated by the Chief Minister by virtue of their office from amongst the Council of Ministers of the State;
+-
+(c) the Chief Secretary of the State, ex-officio;
+-
+(d) the Secretary to Government of Gujarat, Revenue Department, ex-officio;
+-
+(e) the Chief Executive Officer of the Authority, ex-officio;
+-
+(f) the State Relief Commissioner, ex-officio;
+-
+(g) the Director General of Police of the State, ex-officio;
+-
+(h) such other officers of the State Government as may be appointed by the State Government by virtue of their office:
+xi
+Provided that when a proclamation made under article 356 of the Constitution is in force in the State, the Central Government may appoint three persons, in place of the Chief Minister and other two Ministers, to be the Chairperson and members of the Authority and the persons so appointed shall vacate their office upon the revocation or cesser of operation of such proclamation.
+- (2) The members of the Authority shall hold office during the pleasure of the State Government and shall receive such remuneration as may be prescribed.
+-
+Meetings of 8. (1) The Authority shall meet at such times and places and Authority. shall, subject to the provisions of sub-section (2), observe such rules of procedure in regard to the transaction of its business at its meetings (including quorum at such meetings) as may be provided by the regulations.
+-
+(2) Every meeting shall be presided over by the Chairperson, if he is present at the time appointed for holding the same and, if the Chairperson is absent, by the senior Minister or in his absence, by the other Minister and, in absence of both the Ministers, by such one of the members present as may be chosen by the meeting to be the Chairperson for the occasion.
+-
+(3) All the questions at a meeting of the Authority shall be decided by a majority of votes of the members present and voting and, in the event of an equality of votes, the Chairperson shall have and exercise a second or casting vote.
+-
+(4) (a) Every member, who is, in any way whether directly or indirectly, concerned or interested in a contract or arrangement or proposed contract or arrangement, entered into or proposed to be entered into, by or on behalf of the Authority, shall disclose the nature of his concern or interest before or at a meeting of the Authority.
+xii
+-
+(b) No member shall take any part in discussion, or vote on, any contract or arrangement entered into or to be entered into by or on behalf of the Authority if he is in any way, whether directly or indirectly, concerned or interested in the contract or arrangement:
+Provided that a member shall not be deemed to be concerned or interested as aforesaid by reason of his being a shareholder holding directly and indirectly in the aggregate less than two per cent. of the paid-up equity share capital of a company concerned or interested in any such contract or arrangement.
+Proceedings 9. No act or proceeding of the Authority shall be invalid merely by presumed to reason of— be good and valid.
+- (a) any vacancy therein or any defect in the constitution thereof, or
+- (b) any irregularity in its procedure not affecting the merit of the case.
+-
+Officers and 10. (1) The State Government shall appoint an officer not below the rank of employees of Secretary to Government to be the Chief Executive Officer of the Authority. Authority who shall perform such functions as are prescribed by regulations.
+-
+(2) The Authority may appoint such other officers and employees subordinate to the Chief Executive Officer as it considers necessary for the efficient performance of its functions.
+-
+(3) The Chief Executive Officer appointed under sub-sections (1) shall be entitled to receive such salary and allowances and shall be governed by such conditions of service as may be prescribed.
+xiii
+-
+(4) The officers and employees appointed under sub-section (2) shall be entitled to receive such salaries and allowances and shall be governed by such terms and conditions of service as determined by the regulations.
+-
+(5) The officers and employees of the Authority shall perform such functions as may be imposed upon them by a general or special order in writing issued by the Chief Executive Officer.
+State Relief Commissioner.
+11. (1) The State Government may appoint for the whole State an officer not below the rank of Secretary to Government, to be the State Relief Commissioner.
+(2) The Commissioner shall perform such functions related to disaster management as are imposed on him by or under this Act.
+-
+(2) The Commissioner shall be entitled to receive such salary and allowances and shall be governed by such conditions of service as may be prescribed.
+CHAPTER VI
+FUNCTIONS OF AUTHORITY
+Certain functions 12. (1) Subject to the provisions of this Act, the Authority shall be primarily of Authority. responsible for promoting an integrated and coordinated system of disaster management including prevention or mitigation of disaster by the State, local authorities, stake holders and communities.
+-
+(2) The Authority shall-
+-
+(a) act as the central planning, coordinating and monitoring body for disaster management and post-disaster reconstruction, rehabilitation, evaluation, and assessment;
+xiv
+-
+(b) assist the State Government in formulation of policy relating to emergency relief notwithstanding that the implementation of emergency relief shall be the responsibility of the Revenue Department and other departments of the Government;
+-
+(c) inform the State Government and departments of Government on progress and problems in disaster management;
+-
+(d) promote general education and awareness on disaster management, emergency planning and response;
+-
+(e) and matters incidental thereto.
+(3) The State Government, the Collector, concerned officers of the State Government and the local authorities in the State shall give such assistance and support to the Authority in performing its functions as may be required by the Authority.
+Data 13. (1) The Authority shall take reasonable steps to collect or cause to be Collection. collected data on all aspects of disasters and disaster management and analyze such data; and cause and conduct research and study relating to the potential effects of events that may result in disasters.
+(2) The Authority may, by notice in writing, require any person to provide such information as may be useful for the purpose of sub-section (1) to the Authority within such period as may be specified in the notice.
+(3) The Authority shall ensure that any information furnished by a person under sub-section (2) shall not be divulged except for the purpose of performing its functions under this Act.
+-
+Repository of 14. The Authority shall act as a repository of information concerning disasters information. and disaster management, and shall—
+(a) establish an institute;
+-
+(b) ensure the establishment of communication links and setting up of emergency communication and early warning systems in the State;
+xv
+- (c) maintain databases of information required for the disaster management operations;
+- (d) ensure establishment of communication links with disaster management agencies in India and other countries, including institutions performing functions similar to those of the Authority;
+- **(e)** to exchange information, and to have access to international expertise on disaster management.
+-
+Disaster 15. (1) The Authority shall develop or cause to be developed guidelines for management plans. the preparation of disaster management plans and strategies and keep them up-date and shall assist such departments of Government, local authorities and person, as may be specified by the Authority in preparation of plans and strategies and coordinate them.
+-
+(2) The plan preparing authority while preparing the plan under subsection (1) shall make suitable provisions in the plan after considering the following, namely:--
+-
+(a) the types of disaster that may occur and their possible effects;
+-
+(b) the communities and property at risk;
+-
+(c) provision for appropriate prevention and mitigation strategies;
+-
+(d) inability to deal with disasters and promote capacity-building;
+-
+(e) the integration of strategies for prevention of disaster and mitigation of its effects with development plans, programmes and such other activities in the State;
+-
+(f) provision for assessment of the nature and magnitude of the effects of a disaster;
+-
+(g) contingency plans including plans for relief, rehabilitation and reconstruction in the event of a disaster, providing for,-
+-
+(i) allocation of responsibilities to the various stakeholders and co- ordination in carrying out their responsibilities;
+-
+(ii) procurement of essential goods and providing essential services;
+xvi
+- (iii) establishment of strategic communication links;
+- (iv) dissemination of information; and
+- (v) other matters as may be provided for in the regulations;
+-
+(h) any other matter required by the Authority.
+-
+(3) The Authority shall prepare, or cause to be prepared, and maintain a master plan for the State.
+Awareness 16. (1) The Authority shall promote or cause to be promoted awareness and preparedness and preparedness and advise and train the community, and stakeholders with a view to increasing capacity of the community and stakeholders to deal with potential disasters by -
+-
+(a) publishing guidelines and recommendations in this behalf;
+-
+(b) facilitating access to its electronic database;
+-
+(c) promoting disaster management capacity building and training programs amongst communities and other stakeholders;
+-
+(d) assisting in the development of methodologies for reduction of vulnerability of disasters;
+-
+(e) coordinating the integration of methodologies for awareness and preparedness with development plans, programmes and such other activities; and
+-
+(f) acting in any other manner as it deems fit in this behalf.
+-
+(2) The Authority shall formulate such policy relating to mechanisms for risk transfer including insurance for disaster preparedness as it deems necessary and implement the same or cause to be implemented.
+Recommendations to be made to appropriate authority.
+17. (1) The Authority may recommend the appropriate authority to take into consideration the matters to be specified by the authority for mitigation of a disaster while preparing new plans.
+xvii
+-
+(2) The Authority may inspect existing development plans made by the appropriate authority and may recommend the appropriate authority to vary the plan after considering matters for mitigation of disaster specified by the authority.
+-
+(3) The Authority may inspect the quality of construction of any building or structure in any local area in the State and where the Authority is of the opinion that the quality of construction of such building or structure is such that it may result in loss of life or damage to any property if a disaster occurs, it may recommend the local authority to take such action as may be necessary under the relevant local authority law to avoid such a consequence.
+Relief.
+18. (1) The Authority shall assist the State Government in formulating policies relating to relief activities.
+(2) Where the Authority is of the opinion that the relief provided by the Commissioner or the Collector is not adequate, the Authority shall recommend the Government to modify the norms followed by the Commissioner or the Collector and, where necessary, recommend other relief measures.
+Rehabilitation 19. On the expiry of a disaster declaration, the Authority shall, where and
+reconstruction necessary, act as an agency for facilitating and coordinating rehabilitation and reconstruction activities by departments of the Government.
+CHAPTER VII
+POWERS AND FUNCTIONS OF CHIEF EXECUTIVE OFFICER
+Powers 20. (1) The Chief Executive Officer shall exercise and perform the following and
+functions powers and functions, namely:-- of the Chief Executive Officer (a) co-ordinate and monitor activities relating to prevention and
+-
+(a) co-ordinate and monitor activities relating to prevention and mitigation of disasters, including capacity building;
+xviii
+-
+(b) co-ordinate and monitor rehabilitation and reconstruction activities;
+-
+(c) monitor the progress of the preparation and updating of disaster management plans and co-ordinate the implementation of such plans;
+-
+(d) prepare and submit periodically a report to the Authority on the activities undertaken by the Authority;
+-
+(e) delegate his powers and functions to officers and employees of the Authority;
+-
+(f) to exercise such powers and perform such functions as may be delegated by the Authority;
+-
+(g) to exercise such other powers and perform such other functions as may be specified by the regulations.
+CHAPTER VIII
+POWERS AND FUNCTIONS OF STATE RELIEF COMMISSIONER
+Emergency Relief. 21. (1 ) During the period an area is an affected area, the Commissioner may issue directions to the Collector and the local authority having jurisdiction over the affected area to provide emergency relief in accordance with disaster management plans.
+-
+(2) For the purpose of –
+-
+(a) assisting and protecting the community;
+-
+(b) providing relief to the community;
+-
+(c) preventing or combating disruption; or
+-
+(d) dealing with the destructive and other effects of the disaster,
+-
+the Commissioner may-
+-
+(i) make arrangements for release and use of available resources;
+xix
+-
+(ii) control and restrict vehicular traffic to, and from and within the affected area;
+-
+(iii) control and restrict the entry of any person into, movement within and departure from an affected area;
+-
+(iv) remove debris;
+-
+(v) conduct search and rescue operations;
+-
+(vi) make arrangements for the disposal of the unclaimed dead body;
+-
+(vii) provide alternative shelter;
+-
+(viii) provide food, medicines and other essentials;
+-
+(ix) require experts and consultants in the fields relevant to the disaster to provide relief under his direction and supervision;
+-
+(x) procure exclusive or preferential use of amenities as and when required;
+-
+(xi) to take possession and make use of any property, vehicles, equipment, buildings and means of communication on such terms and conditions as may be prescribed;
+-
+(xii) construct temporary bridges or other necessary structures;
+-
+(xiii) demolish unsafe structures which may endanger the public;
+-
+(xiv)) ensure that non-governmental organisations carry out their activities in an equitable manner;
+-
+(xv) disseminate information to the public to deal with the disaster;
+xx
+-
+(xvi) evacuate any population from any affected area for the purpose of preservation of life and for such evacuation use such force as may be necessary; and
+-
+(xvii) authorise any person, to make any entry into any place, to open or cause to be opened, any door, gate or other barrier, if he considers such an action is necessary for preservation of life and property, if the owner or occupier is absent, or being present, refuses to open such door, gate or barrier.
+-
+(3) The Commissioner may issue such directions to any person or Government agency and take such other steps as may be necessary to curtail the escalation of the disaster or to alleviate, contain or minimise the effects of disaster.
+-
+(4) The Commissioner shall keep the Authority informed of the actions taken by him generally for providing relief and particularly under sub-sections (1) to (3).
+Other 22. (1) The Commissioner shall- functions of Commissioner.
+-
+(a) provide inputs to the Authority relating to various aspects of disaster management, such as early warnings and status of preparedness;
+-
+(b) develop an appropriate relief implementation strategy for the State in consultation with the Authority, taking into account the unique circumstances of each district and deficiency in institutional capacity and resources of the State;
+-
+(c) prepare, review and update a State level emergency plans and guidelines and ensure that the district level plans are prepared, revised and updated;
+-
+(d) reassess from time to time contingency plans related to disaster management;
+-
+(e) ensure that disaster management drills are carried out periodically; and
+xxi
+(f) ensure that communications systems are in order, and contingency plans provide for maximum involvement of local agencies;
+(g) exercise such powers and perform such functions as may be delegated by the Authority;
+(h) exercise such other powers and perform such other functions as may be specified by the regulations.
+CHAPTER IX POWERS AND FUNCTIONS OF COLLECTOR
+Powers and functions of Collector.
+23. (1) During the period an area is an affected area the Collector may issue directions to the officers of the departments of the Government and the local authority in the affected area, to provide emergency relief in accordance with the disaster management plans.
+-
+(2) The Collector may-
+(i) make arrangements for release and use of available resources;
+(ii) control and restrict traffic to, from and within the area affected by a disaster;
+(iii) control and restrict the entry into, movement within and departure from any disaster area or part of it;
+(iv) remove debris;
+-
+(v) conduct search and rescue operations;
+(vi) make arrangements for the disposal of the unclaimed dead, by appropriate means;
+(vii) provide alternative shelter;
+xxii
+(viii) provide food, medicines and other essentials;
+-
+(ix) require experts and consultants in the matters relevant to the disaster to provide relief under his direction and supervision;
+-
+(x) to take possession and make use of any property, vehicles, equipment, buildings and means of communication on such terms and conditions as may be prescribed.
+(xi) procure exclusive or preferential use of amenities as and when required;
+(xii) construct temporary bridges or other structures;
+(xiii) demolish unsafe structures which may endanger the public;
+(xiv) co-ordinate with non-governmental organizations and ensure that such entities carry out their activities in an equitable manner;
+(xv) disseminate information to the public to deal with the disaster;
+(xvi) direct and compel evacuation, of all or part of the population from any affected area for the purpose of preservation of life and for such evacuation, and for such evacuation use such force as may be necessary;
+(xvii) authorise any person, to make any entry into any place, to open or cause to be opened, any door, gate or other barrier, if he considers such an action is necessary for preservation of life and property, if the owner or occupier is absent, or being present, refuses to open such door, gate or barrier.
+(3) The Collector may exercise the powers contained in sub-section (2) to the extent only that it is necessary for the purpose of-
+xxiii
+-
+(a) assisting and protecting the community;
+-
+(b) providing relief to the community;
+-
+(c) preventing or combating disruption; or
+-
+(d) dealing with the destructive and other effects of the disaster.
+(4) The Collector may issue such directions to any person or Government agency and take such other steps, as may be necessary to curtail the escalation of the disaster or to alleviate, contain or minimise the effects of disaster.
+Other powers and functions.
+24. (1) Collector shall,-
+-
+(a) ensure that actions for prevention of a disaster or mitigation of its effects or preparedness to cope up with such effects are carried out in accordance with guidelines as may be prescribed;
+-
+(b) provide inputs to Authority relating to various aspects of disaster management, such as early warnings and status of preparedness;
+-
+(c) ensure that officials in the district acquire the knowledge to deal with disaster management;
+-
+(d) ensure that district disaster management plans are prepared, revised and updated;
+-
+(e) facilitate and, co-ordinate with, local Government bodies to ensure that pre-disaster and disaster management activities in the district are carried out;
+-
+(f) facilitate community training, awareness programmes and the installation of emergency facilities with the support of local administration, non-Government organisations, and the private sector;
+-
+(g) establish inter-department co-ordination on matters related to disaster management;
+-
+(h) review emergency plans, contingency plans and guidelines;
+xxiv
+-
+(i) ensure that local authorities in the district are involved in developing their own mitigation strategies;
+-
+(j) ensure linkage between disaster management activities and planning;
+-
+(k) ensure that communications systems are in order;
+-
+(l) ensure that fire fighting equipment and other equipments related to disaster management are so maintained as to be ready for use;
+-
+(m) co-ordinate the activities of reconstruction and rehabilitation in the district;
+-
+(n) ensure that disaster management drills are carried out periodically;
+-
+(o) assist the Authority in monitoring the progress and outcome of efforts for reconstruction and rehabilitation;
+-
+(p) exercise such powers and perform such functions as may be delegated by the State Government, the Authority and the Commissioner;
+-
+(q) exercise such other powers and perform such other functions as may be prescribed.
+CHAPTER X
+FUNCTIONS OF LOCAL AUTHORITIES
+Functions of local authority.
+25. (1) For the purpose of disaster management, local authority shall, subject to such directions as the Authority may give and under the supervision of the Collector-
+-
+(a) assist the Authority, the Commissioner and the Collector;
+-
+(b) ensure that the staff of the local authority is trained;
+-
+(c) ensure that all resources related to disaster management are so maintained as to be ready for use;
+-
+(d) ensure that all buildings and other structures in the local area comply with the specifications laid down in this behalf by the. departments of Government and the Authority;
+-
+(e) carry out relief operations in the affected area subject to directions of the Commissioner;
+xxv
+-
+(f) carry out reconstruction and rehabilitation activities in accordance with the guidelines framed by the Authority;
+-
+(g) prepare a disaster management plan setting out the following, namely:-
+-
+(i) the manner in which, the concept and principles of disaster management are to be applied in local area;
+-
+(ii) role and responsibilities of the local authority in the terms of the disaster management plan of the State;
+-
+(iii) capacity of the local authority to fulfill its role and responsibilities;
+-
+(iv) particulars of disaster management strategies; and
+-
+(v) contingency strategies and emergency procedures in the event of a disaster, including measures to finance the strategies;
+-
+(h) co-ordinate the preparation and the implementation of plan with those of the organisations of the State and stakeholders;
+-
+(i) regularly review and update the plan;
+-
+(j) conduct disaster management drills periodically; and
+-
+(k) provide such assistance to the Authority, the Commissioner and the Collector and take such other steps as may be necessary for disaster management.
+(2) Each local authority shall submit to the Authority and the Commissioner a copy of its disaster management plan proposed under sub-section (1) and any amendment thereto.
+Disaster management plans for districts.
+26. (1) Each department of the Government in a district shall prepare a disaster management plan for the district and the Collector shall ensure that such plans are integrated into the disaster management plan for the whole of the district.
+xxvi
+-
+(2) The department of Government while preparing a plan under sub-section (1)-
+-
+-
+(a) anticipate the types of disaster that may occur in the district and their possible effects;
+-
+(b) identify the communities and property at risk;
+-
+(c) provide for appropriate prevention and mitigation strategies;
+-
+(d) identify the inability to deal with possible disasters and promote capacity building;
+-
+(e) facilitate maximum emergency preparedness; and
+-
+(f) keep contingency plans and prescribed emergency procedures in the event of a disaster, providing for,-
+-
+(i) allocation of responsibilities to the various stakeholders and co-ordination in the carrying out of their responsibilities;
+-
+(ii) prompt disaster response and relief;
+-
+(iii) procurement of essential goods and the providing of essential services;
+-
+(iv) establishment of strategic communication links;
+-
+(v) the dissemination of information; and
+-
+(vi) such other matters as may be provided for in the regulations and any other matters required by the Collector.
+-
+(3) A department of the Government shall subject to the supervision of the Collector--
+-
+(a) prepare a disaster management plan setting out the following, namely:--
+-
+(i) the manner in which, the concept and principles of disaster management are to be applied in the district;
+-
+(ii) role and responsibilities of the department of Government in terms of the disaster management plan of the State;
+(iii) role and responsibilities of the department of Government regarding emergency relief and post disaster recovery and rehabilitation;
+xxvii
+- (iv) capacity of the department of Government to fulfill its roles and responsibilities;
+- (v) particulars of disaster management strategies; and
+- (vi) contingency strategies and emergency procedures in the event of a disaster, including measures to finance the strategies;
+-
+(b) co-ordinate the preparation the implementation of its plan with those of other organisations of the State, communities and other stakeholders;
+-
+(c) regularly review and update the plan; and
+-
+(d) submit a copy of its disaster management plan, and of any amendment thereto to the Collector.
+-
+(4) The Collector shall submit a copy of the district disaster management plan, and of any amendment thereto to the Authority and the Commissioner.
+-
+(5) Each department of the Government shall be responsible for effective implementation of the plans drawn up in this behalf.
+CHAPTER XI
+DUTIES OF POLICE FORCE, GRAM RAKSHAK DAL, HOME GUARDS, CIVIL DEFENCE AND FIRE SERVICES
+Duties of Police Force, Gram Rakshak dal, Home Guards, etc.
+
+## Provision 27
+
+27. (1) Where an area is declared under clause (a) of sub-section (2) of section 32 as an affected area, the members of—
+-
+(a) police force,
+-
+(b) gram rakshak dal,
+-
+(c) home guards,
+-
+(d) civil defence, and
+-
+(e) fire services
+xxviii
+shall perform the following functions under the supervision of the Commissioner and the Collector, namely:--
+-
+(i) giving of warning;
+-
+(ii) carrying out search and rescue operations; and (iii) carrying relief and rehabilitation operations.
+(2) If a disaster occurs in any area, the senior most officer from amongst the members of organisations specified in clauses (a) to (e) and of a local authority and department of the Government in such area shall report to the Collector and carry out any instructions which the Collector may issue for providing emergency relief.
+(3) The department of the Government in the State shall generally carry out the functions specified in its disaster management plan as directed by the Collector and in particular--
+-
+(a) ensure that the communication system is in order, which shall be made available, free of charge, for being used for transmission and receipt of messages in connection with a disaster;
+-
+(b) identify the personnel and provide adequate training for the purposes of disaster management so that the services of such personnel are readily available;
+-
+(c) conduct disaster management drills periodically and;
+-
+(d) provide such assistance to the Authority, the Commissioner and the Collector and take such other steps as may be necessary for disaster management.
+CHAPTER XII
+xxix
+DUTIES OF COMMUNITIES, PRIVATE SECTOR ENTERPRISES AND OTHER AGENCIES OR PERSONS
+Duties of community groups and youth organizations.
+28. Each community group and each youth organization such as the National Cadet Corps, National Service Scheme, Nehru Youth Kendra may--
+-
+(a) assist the State Government, the Authority, the Commissioner and the Collector in all disaster management activities;
+-
+(b) participate in capacity building, vulnerability reduction programmes and training activities;
+-
+(c) assist in relief operations under the supervision of the Commissioner and the Collector;
+-
+(d) assist in conducting detailed damage assessment and in carrying out reconstruction and rehabilitation activities in accordance with the guidelines framed by the Authority;
+-
+(e) provide such assistance to the Authority, the Commissioner and the Collector and take such other steps as may be necessary for disaster management.
+Duties of factories, private and public sector entities.
+29. (1) Each factory as defined under the Factories Act 1948, shall--
+-
+(a) assist the State Government, the Commissioner and the Collector in all disaster management activities;
+63 of 1948.
+-
+(b) ensure that their staff are adequately trained;
+-
+(c) ensure that all necessary resources are in a ready-to-use state;
+-
+(d) ensure that its buildings and other structures are in compliance with
+-
+all specifications stipulated by the departments of the Government and the Authority;
+-
+(e) carry out relief operations under the supervision of the Commissioner and the Collector;
+xxx
+- (f) assist in conducting damage assessment and in carrying out reconstruction and rehabilitation activities in accordance with the guidelines framed by the Authority;
+- (g) prepare a disaster management plan in conformity with the other disaster management plans of local authorities, departments of Government having regard to the guidelines laid down in this behalf by the Authority;
+- (h) take all other steps and provide such assistance to the Authority, the Commissioner and the Collector and take such other steps as may be necessary for disaster management.
+-
+(2) Each factory shall be responsible for effective implementation of the plan drawn up by it in this behalf.
+-
+(3) Each private and public sector entity shall provide assistance to the Authority, the Commissioner, the Collector and take such other steps as may be necessary for disaster management.
+Duties of voluntary
+agencies.
+30. All voluntary agencies, including non-Governmental organisations, which desire to participate in disaster management activities may,--
+-
+(a) participate in capacity building, vulnerability reduction programmes and training activities;
+-
+(b) assist in relief operations under the supervision of the Government, the Commissioner and the Collector;
+-
+(c) assist in assessing damage and in carrying out reconstruction and rehabilitation activities in accordance with the guidelines framed by the Authority;
+-
+(d) provide such assistance to the Authority, the Commissioner and the Collector as may be necessary for effective disaster management.
+Duties of citizens.
+31. It shall be the duty of every citizen to assist the Commissioner, the Collector or such other person entrusted with or engaged in disaster management
+xxxi
+whenever his aid is demanded generally for the purpose of disaster management and particularly for the following purposes, namely:-
+(a) prevention,
+-
+(b) response,
+-
+(c) warning,
+-
+(d) emergency operation,
+-
+(e) evacuation, and
+-
+(f) recovery.
+CHAPTER XIII
+DECLARATION OF AREA AS DISASTER PRONE AREA OR DISASTER AFFECTED AREA
+Declaration of an area as disaster prone area or disaster affected area.
+
+## Provision 32
+
+32. (1) Where there is threat of an impending disaster or where a disaster has occurred—
+-
+(a) in an area spread over more than one district, the Commissioner, and
+-
+(b) in an area restricted to a district, the Collector
+may immediately make a report to that effect to the State Government.
+(2) (a) If the State Government, on the report of the Commissioner or of the Collector under sub-section (1) or otherwise, is of the opinion that there is a threat of an impending disaster or that a disaster has occurred in an area of the State and that it is expedient, for the purposes of preventing such disaster or of coping with its effects, it may, by notification published in the Official Gazette, and in any one or more newspapers having widest circulation in the area, declare such area to be disaster prone area or disaster affected area (hereinafter in this section referred to as “the affected area”).
+xxxii
+-
+(b) Where the State Government decides not to make declaration under clause (a), it shall send a communication accordingly to the Commissioner or, as the case may be, the Collector.
+(3) A notification issued under section (2) in respect of an area shall specify the period not exceeding fifteen days during which the area shall, for the purposes of this Act, be the affected area:
+Provided that the State Government may extend such period from time to time by any period not exceeding fifteen days at any one time, if the State Government, having regard to a report made in that behalf by the Commissioner or, as the case may be, the Collector or otherwise, is of the opinion that it is expedient to do so.
+-
+(4) During the period an area is an affected area,--
+-
+(a) the Authority shall perform or cause to be performed in such area functions related to—
+-
+(i) prevention of disaster, or
+-
+(ii) (a) mitigation of effects of disaster,
+-
+(b) facilitating, co-ordinating and monitoring emergency relief, and
+-
+(c) monitoring and co-ordinating reconstruction and rehabilitation and,
+such other functions as are prescribed by or under this Act or as are supplemental, incidental or consequential to the aforesaid functions,
+-
+(b) where the affected area is spread over more than one district, the Commissioner and where the affected area is restricted to a district, the Collector shall perform such of the functions related to disaster management as are imposed on him by or under this Act.
+xxxiii
+(5)(a) Where the Commissioner or the Collector makes a report under sub-section (1), he shall commence performing the necessary functions imposed on him by or under this Act from the time he makes a report, and
+(b) he shall cease to perform the functions—
+-
+(i) where an area is declared under clause (a) of sub-section (2) as the affected area for the period specified under sub-section (3) on the expiry of such period, or
+(ii) Where such period is extended from time to time under the proviso in the said sub-section (3) on the expiry of the period last extended, or
+(iii) where an area is not so declared, on the receipt of a communication to that effect from the State Government under clause (b) of sub-section (2).
+-
+(6) The Authority, the Commissioner, the Collector and all other agencies, shall cease to perform their functions in the affected area, on the expiry of the period referred to in sub-clause (i) or (ii) of clause (b) of sub-section (5).
+CHAPTER XIV
+FINANCE, ACCOUNTS, AUDIT AND REPORTS
+Fund of Authority.
+33. (1) The Authority shall have its own fund called the Disaster Management Fund and all receipts of the Authority shall be carried thereto and all payments by the Authority shall be made therefrom.
+xxxiv
+-
+(2) The Authority may accept grants, subventions, donations and gifts from the Central or State Government or a local authority or any individual or body, whether incorporated or not, for the purposes of this Act.
+-
+(3) The moneys from the fund may be applied in payment of—
+-
+(i) expenses incurred by the Authority in performing its functions under this Act,
+-
+(ii) remuneration to members,
+-
+(iii) salaries and allowances to officers and employees of the Authority,
+-
+(iv) expenses for such other purposes of the Act as may be prescribed.
+-
+(4) (a) All moneys belonging to the fund of the Authority shall be deposited in such bank as the State Government may, by general or special order direct.
+2 of 1882.
+-
+(b) Where the amount in the fund is not required to be applied immediately or at an early date for the purposes of this Act, it may be invested in any of the securities specified in clause (a), (b), (bb), (c) or (d) of section 20 of the Indian Trusts Act, 1882,
+-
+(c) any interest earned on such deposits and investments shall be credited to the fund.
+Borrowing of money.
+Budget.
+34. The Authority may, with the previous approval of the State Government, borrow money in the open market or otherwise for the purpose of carrying out its functions under this Act.
+35. (1) (a) The Authority shall, by such date in each year as may be prescribed, submit to the State Government for approval a
+xxxv
+budget in the prescribed form for the next financial year, showing the estimated receipts and expenditure, and the sums which would be required from the State Government during that financial year.
+-
+(b) If any sum granted by the State Government remains wholly or partly unspent in any financial year, the unspent sum may be carried forward to the next financial year and taken into account in determining the sum to be provided by the State Government for that year.
+-
+(2) No sum shall be expended by or on behalf of the Authority unless the expenditure is covered by provision in the budget approved by the State Government.
+Accounts and audit.
+36. (1) The accounts of the Authority shall be prepared and maintained in such form and manner as may be prescribed.
+-
+(2) The Authority shall cause to be prepared for each financial year an annual statement of accounts in such form as may be prescribed.
+1 of 1956.
+-
+(3) The accounts of the Authority shall be audited by an auditor duly qualified to act as an auditor of companies under section 226 of the Companies Act, 1956.
+-
+(4) The said auditor shall be appointed by the Authority.
+-
+(5) Every auditor appointed to audit the accounts of the Authority under this Act shall have a right to demand the production of books of accounts, connected vouchers and other documents and papers, to inspect the offices of the Authority and to require such
+xxxvi
+information from the Authority as he may think necessary for performance of his duty as an auditor.
+-
+(6) The auditor shall send a copy of his report together with an audited copy of accounts to the Authority which shall, as soon as may be after the receipt of the audit report, forward the same to the State Government.
+-
+(7) The State Government shall, as soon as may be after the receipt of the audit report under sub-section (6), cause the same to be laid before the State Legislature.
+Annual
+Report
+-
+37. (1) The Authority shall, once in every year, prepare in such form and at such time of the year as may be prescribed,-
+-
+(a) an annual report giving a full, true and fair account of its activities during the previous year, and
+-
+(b) programme of work likely to be undertaken by the authority in the next year,
+and a copy of such report shall be forwarded to the State Government.
+-
+(2) The State Government shall, as soon as may be after the receipt of the annual report under sub-section (1), cause the same to be laid before the State Legislature.
+CHAPTER XV
+OFFENCES AND PENALTIES
+Offences and 38. (1) Whoever – penalties.
+-
+(a) without reasonable cause prevents or obstructs any officer of the State Government or of the local authority or of the Authority or
+xxxvii
+the Commissioner or the Collector from carrying out functions under this Act; or
+(b) without reasonable cause refuses to comply with the direction given by an officer of the State Government or the Authority or the Commissioner or the Collector while carrying out his functions under this Act; or
+(c) falsely predicts the occurrence of a disaster without any scientific basis and thereby creates panic in the community; or (d) makes a false claim for assistance for reconstruction or repair from any officer of the State Government or Authority or the Commissioner or the Collector,
+shall on conviction be punishable with imprisonment for a term which may extend to six months or with fine which may extend to ten thousand rupees or both.
+Cognizance of offences.
+39. (1) No Magistrate shall take cognizance of an offence under section 38 except on a complaint in writing made by an officer of the Authority generally or specially authorised in this behalf or the Commissioner or the Collector.
+2 of 1974.
+(2) Notwithstanding anything contained in section 200 of the Code of Criminal Procedure, 1973 it shall not be necessary in respect of the offence referred to in sub-section (1) to examine the authorised officer of the Authority the Commissioner or the Collector when the complaint is presented in writing.
+Offences by companies.
+40. (1) Where an offence under this Act has been committed by a company, every person who, at the time the offence is committed was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
+Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in this Act, if he proves
+xxxviii
+that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.
+(2) Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer of the company shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
+Explanation. – For the purpose of this section –
+-
+(a) “company” means a body corporate and includes a company as defined under the Companies Act, 1956, a firm or other
+-
+1 of association of individuals; and
+1956.
+-
+(b) “director” in relation to a firm means a partner in the firm.
+CHAPTER XVI
+MISCELLANEOUS
+-
+Power of entry. 41. (1) The Chief Executive Officer, the Commissioner or the Collector, generally or specially authorised by the State Government in this behalf, may, at all reasonable times, enter upon any land and there do such things as may be reasonably necessary for the purpose of lawfully performing functions imposed upon them by or under this Act.
+xxxix
+(2) Any officer or employee of the Authority, generally or specially authorised by it in this behalf, may, at all reasonable times, enter upon any land and there do such things as may be reasonably necessary for the purpose of lawfully carrying out any of the functions imposed upon him under this Act.
+-
+Delegation of 42. (1) The Authority may, by a general or special order in writing, functions. delegate to the Chief Executive Officer, the Commissioner, the Collector or any other officer such of its functions under this Act as may be specified in the order.
+-
+(2) The Authority may, by a general or special order in writing, form one or more committees consisting of its members and delegate to such committee such of the functions of the Authority as may be specified in the order.
+-
+(3) The Commissioner may, by an order in writing, delegate to any person such of the functions imposed on him by or under this Act as may be specified in the order.
+-
+(4) The Collector may, by an order in writing, delegate to the District Development Officer or any other person such of the functions imposed on him by or under this Act as may be specified in the order.
+-
+(5) An order under sub-section (1), (3) or (4) may specify the conditions subject to which the functions specified therein may be performed.
+Powers of State Government to issue directions to Authority
+43. (1) In the performance of its functions under this Act, the Authority shall be bound by such directions on questions of policy as the State Government may give in writing to it from time to time:
+Provided that the Authority shall be given an opportunity to express its views before any direction is given under this sub-section.
+xl
+-
+(2) The decision of the State Government, whether a question is one of policy or not, shall be final.
+-
+Powers to 44. (1) The Authority, The Commissioner or the Collector for the
+-
+issue direction. purpose of performing functions under this Act and for reasons to be recorded in writing issue an order directing a person to do or abstain from doing a specified thing within the affected areas in which the emergency relief measures are being undertaken.
+-
+(1) Any person on receipt of such order shall comply with the same.
+-
+Members and 45. Every member, the Chief Executive Officer, the Commissioner and employees to be public every officer and employee of the Authority shall, when acting or servants. purporting to act in pursuance of the provisions of this Act, or of any
+-
+45 of rule or regulation made thereunder, be deemed to be a public servant 1860. within the meaning of section 21 of the Indian Penal Code.
+-
+Protection of 46. No suit, prosecution or other legal proceeding shall lie against the action taken Authority or any member or officer or employee of the Authority or
+-
+under the Act. the Chief Executive Officer, the Commissioner or the Collector for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act, or of any rule or regulation or order made there-under.
+Power of State Government to make rules.
+47. (1) The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.
+-
+(2) In particular and without prejudice to the generality of the foregoing power, such rules may be made to provide for all or any of the following matters expressly required or allowed by this Act to be prescribed by rules.
+xli
+(3)
+All rules made under this section shall be laid for not less than thirty days before the State Legislature as soon as possible after they are made and shall be subject to the rescission by the State Legislature or to such modification as the State Legislature may make during the session in which they are so laid or the session immediately following.
+-
+(4) Any rescission or modification so made by the State Legislature shall be published in the Official Gazette, and shall thereupon take effect.
+-
+Power of Authority 48. (1) The Authority may, with the previous approval of the State
+-
+to make regulations. Government, by notification in the Official Gazette, make regulations not inconsistent with the Act and the rules made there-under, for enabling it to perform its functions under this Act.
+- (2) In particular and without prejudice to the generality of the foregoing power, such regulations may be made to provide for all or any of the matters expressly required or allowed by this Act to be specified by regulations.
+-
+Dissolution of 49. With effect on and from the date on which the Authority is society. established under sub-section (1) of section 6, the Gujarat State Disaster Management Authority, registered as a society under the
+-
+21 of 1860. Societies Registration Act, 1860 and functioning immediately before such date, shall, notwithstanding anything contained in that Act, stand dissolved (hereinafter in this section referred to as “the dissolved Authority”) and upon such dissolution, the following consequences shall ensue, namely:--
+xlii
+-
+(i) all properties, movable and immovable, and assets vesting in the dissolved Authority shall stand transferred to and vest in the Authority so established (hereinafter in this section referred to as the “successor Authority”),
+-
+(ii) all rights, liabilities and obligations of the dissolved Authority (including those arising under any agreement or contract) shall be deemed to be the rights, liabilities and obligations of the successor Authority,
+-
+(iii) all sums due to the dissolved Authority shall be recoverable by the successor Authority, and for the purpose of such recovery, the successor Authority shall be competent to take such measures which were competent for the dissolved Authority to take subject to all limitations, conditions, rights or interests of any person subsisting immediately before the said date,
+-
+(iv) all contracts made with and all instruments executed on behalf of the dissolved Authority shall be deemed to have been made with or by or on behalf of the successor Authority and shall have effect accordingly,
+-
+(v) all proceedings and matters pending before the dissolved Authority or any officer of the dissolved Authority immediately before the said date shall be deemed to be transferred to the successor Authority or to such officer as the successor Authority may direct,
+-
+(vi) in all suits and legal proceedings pending on the said date in or to which the dissolved Authority was a party, the
+xliii
+successor Authority shall be deemed to be substituted therefor,
+- (vii) all officers and employees of the dissolved Authority shall be the officers and employees of the successor Authority,
+- (viii) any reference to the dissolved Authority in any instrument shall, unless a different intention appears, be construed as a reference to the successor Authority.
+-
+Power to 50. (1) If any difficulty arises in giving effect to the provisions of this remove difficulties. Act, the State Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act, as may appear to be necessary for removing the difficulty:
+- Provided that no such order shall be made after the expiry of three years from the commencement of this Act.
+-
+(2) Every order made under sub- section (1) shall be laid, as soon as may be, after it is made, before the State Legislature.
+-
+Saving. 51. The Authority, its officers and employees, the Chief Executive Officer, the Commissioner and the Collector shall perform functions imposed by or under this Act in addition to and not in derogation of functions performed by the State Government or any of its officers in pursuance of the provisions of any law for the time being in force or in exercise of the executive powers of the State for the prevention of occurrence of disasters, mitigation of effects of disasters, facilitating, co-ordinating and monitoring emergency relief and monitoring and co-ordinating measures for reconstruction and rehabilitation in the aftermath of the disasters in the State or in relation thereto.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+

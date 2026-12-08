@@ -40,6 +40,19 @@ AMENDMENTS In the said rules, I. After rule 9, the following rule shall be inser
 Provided that no candidate shall be disqualified for appointment to a service or post, who has already one living child and next delivery takes place on or after 26th day of January, 2001. in which two or more than two children are born. No candidate shall be eligible for appointment to service or post who has been convicted of an offence against women:
 Provided that where such cases are pending in a court against a candidate, his case of appointment shall be kept in pending till the final decision of the criminal case".
 
+## Provision 03
+
+03. (cid:9) tiuresch, famoo titliefirlic (cid:9) If. -ST3TRIff 1:43Tha(cid:9) iaci. 311"470r miV3l1bt. 37 iaa/31-41"(cid:9) itarrit(cid:9) ti. a 371- tar 3traThit itarzt ?aftA-.(cid:9) ii4+44 (3rr-ira wiair(cid:9) 3r1trwrtr (cid:9) raa *IcIII WT (1Jm-Ar oliJiIIZ,ci 3fIttwt) 3W6(cid:9), t - a SWIM' RI' ltlR ch tT WIN +IRO, -it3TPTt 311T* 311*-(cid:9) 3rora cfrovd *wt*, it la(cid:9) 311-3iTIT.31717 Ht.4.0-,Q tA"(cid:9) 3tiW1 laul4X Mtl" F-1-10/2001/XLV, In exercise of the powers conferred by the Proviso to article 309 of the Constitution of India, the Governor of Madhya Pradesh, hereby, makes the following further amendments in the Madhya Pradesh Aviation Department (Gazetted-Technical) Service Recruitment and Service Condition Rules, 2003, namely:-
+AMENDMENT In the said rules, in rule 14,:-In sub-rule (2) for the word 'Director', the word 'Commissioner' shall be substituted,\; For sub-rule (3), the following sub-rule shall be substituted namely:-(cid:9) • ), "(3) On the recommendation of the Commissioner under sub-rule (2), the Government shall constitute a following promotion committee:-
+01. Principal Secretary, Aviation Department Chairman
+02. Commissioner, Directorate of Aviation Member
+03. Director, Directorate of Aviation Mcmher
+04. An officer not below the rank of Deputy Secretary of General Administration Department Member
+05. Deputy Secretary/Under Secretary, Member Aviation Department Secretary
+06. An invitee subject expert of the service Member (In the absence of a reserve category, the nominated officer equivalent to that cadre) The Promotion Committee shall consider the promotion proposal and shall apprise the Principal Secretary, Aviation Department with its recommendations. The Government shall take a final decision for giving promotion in accordance with the recommendation of Committee." t4-5,chl-cr Wf, k wik t4-frffe www.govtpress.nic.in sie-r RITZ f4)4If iu iict) t(cid:9) • $0.04/ 4(cid:9) 91717, 73M-4R, R Kb 27 uP1441 2023-11Ta 7, V'M 1944
+(w)(cid:9) (1) (cid:9) man ?atm. (2), PT s 'S:11 aL4,. (3) tioc 7:Telifito. (=Sm. No(cid:9) (i) aiurrkw
+(2).
+
 ## Provision 7
 
 7. 7.al*F1.• (3) 141-'4 Arnim. (Tr)(cid:9) (1) crrwtt(cid:9) 44, (2) ria iTriT(cid:9) 9-Fr (R30—Tas Tgi TrrTE ) (TO 3ifialT (cid:9) 1-44-1114 fd+wi(cid:9) (cid:9) cievy IT-49, 15PLITR, Thrli(0 13 79-01 204 vs-1-10-2001-fn.- ITIO* tink.114* 39V6-4. 309 * 14C- p URI;KM(cid:9) 4-1( II010 Era 7. Titz0It4T(cid:9) liuttglef, WS01,(1, rlufTMVI(cid:9) (-4.04 (Thsr4nci-04,41c61) *IT •Trdf MIT t4T Y1-4 (;041, 2003 71 and t aTeTfq (cid:9) ti 3117 tiat1-1 43 (cid:9)(cid:9) itci ia-it k 31-w.. a-er k- •

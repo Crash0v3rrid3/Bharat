@@ -109,10 +109,6 @@ Provided that none of the said associate members shall have a right to vote or t
 24. Special provision as to biennial elections.—(1) Notwithstanding anything contained in section 16 of the Representation of the People Act, 1951 (43 of 1951), no notification under that section shall be published before the appointed day for holding biennial elections to fill the seats of members of the Legislative Council of Bombay, retiring on the expiration of their term of office on the 24th day of April, 1960.
 (2) The term of office of the members of the said Council elected to fill the vacancies at the said biennial elections shall expire on the 24th day of April, 1966.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 16]]
-
 ## Provision 25
 
 25. Chairman and Deputy Chairman.—(1) The person who immediately before the appointed day is the Deputy Chairman of the Legislative Council of Bombay shall be the Deputy Chairman of the Legislative Council of Maharashtra.
@@ -198,10 +194,6 @@ Provided that if after any such proceedings have been entertained by the High Co
 Provided that the Chief Justice may, in his discretion, order that any case arising in any such district shall be heard at Bombay.
 PART V
 AUTHORISATION OF EXPENDITURE
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 42
 
@@ -292,10 +284,6 @@ Explanation.—Where any expenditure on capital works or other capital outlays c
 Explanation.—For the purposes of this sub-section, the fund in the public account of the State of Bombay known as the Debt Redemption and Avoidance Fund shall be deemed to be a sinking fund.
 (5) The share of the State of Gujarat in the liability on account of public debt apportioned under sub-section (3) shall be reduced by 1,419 lakhs of rupees and the share of the State of Maharashtra in such liability shall be correspondingly increased.
 (6) In this section, the expression “Government security” means a security created and issued by a State Government for the purpose of raising a public loan and having any of the forms specified in, or prescribed under clause (2) of section 2 of the Public Debt Act, 1944 (18 of 1944).
-
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
 
 ## Provision 55
 
@@ -498,10 +486,6 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 86. Amendment of Act 37 of 1956.—In section 15 of the States Reorganisation Act, 1956—
 (i) in clause (d), for the words “Bombay and Mysore”, the words “Gujarat and Maharashtra” shall be substituted; and
 (ii) in clause (e), for the words “Madras and Kerala”, the words “Madras, Mysore and Kerala” shall be substituted.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 87
 

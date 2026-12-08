@@ -54,10 +54,6 @@ Provided that, the Government may, by previous notification in the Official Gaze
 (23) “date of a Regular Settlement” means, as regards any estate, the date on which the record-of-rights of that estate, prepared at such Settlement, was finally attested;
 (24) “Water channel”, “Water Course” and “Water Source” referred to in this Act shall have the same meaning as defined in the Jammu and Kashmir Water Resources (Regulation and Management) Act, 2010.
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/2010-jammu-and-kashmir-the-jammu-and-kashmir-water-resources-regulation-and-24da595bf9-268fdd66a4ae#Provision 56]]
-
 ## Provision 4
 
 4. Exclusion of certain land from operation of the Act.––(1) Except so far as may be necessary for the record, recovery and administration of village cesses, nothing in this Act applies to land which is occupied as the site of a town or village and is not assessed to land revenue.

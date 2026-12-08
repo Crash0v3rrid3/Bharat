@@ -41,11 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) A Deputy Administrator shall exercise such powers and discharge such duties as may be assigned to him by the Administrator.
 6. All properties which remain under the management of the Use of State Government under this Act shall be used for the purposes for properties which they were being used immediately before the appointed day and upon the expiry of the period of two years the management of such properties shall revert to the institution. Governmen
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 7
 
 7. (1) Any person who— (cid:9)

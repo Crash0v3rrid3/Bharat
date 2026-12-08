@@ -148,10 +148,7 @@ Provided that before notifying the super session of the Board, the State Governm
 
 **Citation candidates**
 
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 26
 

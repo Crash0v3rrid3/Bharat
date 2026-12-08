@@ -70,7 +70,3 @@ GROUNDS Mention here the grounds on which the appeal is made. PRAYER In the ligh
 RELIEF SOUGHT (specify the relief sought) The amount of Rs. five hundred as fees for this appeal has been deposited in............vide receipt No.........dated............... Place:................................................................. List of documents attached: *Indicate the relevant rule. **Indicate the relevant regulation. Notification: No. GSR 362(E), dated 2-4-1993.
 3. Inserted by the SEBI (Appeal to the Central Government) Amendment Rules, 1998, w.e.f. 4-9-1998.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 20]]
-

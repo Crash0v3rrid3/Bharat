@@ -11,53 +11,8 @@ Original: [[Statutes/central/2009-the-prohibition-of-smoking-in-public-places-ru
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
+## Provision 8
 
-3. No Smoking Area - Smoking Here is an Offence.—The width of the red band across the cigarette shall equal the width of the red perimeter.
-
-## Provision 1
-
-1. Short title and commencement.—(1) These rules may be called the Cigarettes and other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution) Rules, 2004.
-(2) They shall come into force on the 1st day of May, 2004.
-
-## Provision 2
-
-2. Definitions.—In these rules, unless the context otherwise requires,—
-(a) “Act” means the Cigarettes and other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution Act, 2003;
-(b) “section” means a section of the Act;
-(c) open space, and
-(d) words and expression used herein and not defined in these rules but defined in the Act, shall have the meanings, respectively, assigned to them in the Act.
-(e) ‘Indirect advertisement’ mentioned in section 5 (1) of the Act means
-(ii) the use of a name or brand of tobacco products for marketing, promoting or advertising other goods, services and events;
-(iii) the marketing of tobacco products with the aid of a brand name or trademark which is known as, or in use as, a name or brand for other goods and service;
-(iv) the use of particular colours and layout and/or presentation those are associated with particular tobacco products; and
-(v) the use of tobacco products and smoking situations when advertising other goods and services.”
-3. Prohibition of Smoking in Public Places
-4. Prohibition of advertisement of cigarette and other tobacco products.___
-(1) The size of the board used for the advertisement of cigarettes and any other tobacco products displayed at the entrance of a warehouse or a shop where cigarette or any other tobacco product is offered for sale shall not exceed sixty centimeters by forty-five centimeters.
-(2) Each such board shall contain in an Indian language as applicable, one of the following warnings occupying the top edge of the board in a prominent manner measuring twenty centimeters by fifteen centimeters, namely:-
-(i) Tobacco causes cancer, or
-(ii) Tobacco kills
-(3) The health warning referred to in sub-rule 2 must be prominent, legible and in black colour with a white background.
-(4) The display board shall only list the type of tobacco products available and no brand pack shot, brand name of the tobacco product or other promotional message and picture shall be displayed on the board. The display board shall not be backlit or illuminated in any manner. 5&6. Prohibition on sale of tobacco products to and by person below the age of 18 years refer to Rules 6(a) at page 21-22. . Health Spot and Message in Old Films and Television Programmes, displaying Tobacco Products or their use.-
-(1) The owner or manager of a cinema hall or theatre screening old films(Indian and foreign) which display tobacco products or their use, shall ensure that anti-tobacco health spots of minimum thirty seconds duration each are screened at the beginning and middle of the film:
-Provided that such health spots shall be made available to the Central Board of Film Certification by the Ministry of Health and Family Welfare, Government of India.
-(2) If the owner or manager of cinema hall or theatre fails to comply with the provisions of sub-rule (1) the license of such cinema hall or theatre may be cancelled or suspended by the competent authority, after giving a reasonable opportunity to explain such failure.;
-(3) The broadcaster of old television programme (including old Indian and foreign films) displaying tobacco products or its use, shall ensure that,-
-(a) anti-tobacco health spots, of minimum thirty seconds duration each are screened at the beginning and middle of the television programme;
-Provided that such health spots shall be made available to the Central Board of Film Certification by the Ministry of Health and Family Welfare, Government of India.
-(b) anti-tobacco health warning as a prominent static message is displayed at the bottom of the television screen during the period of display of tobacco products or their use in the television programmes:
-Provided that, the anti-tobacco health warning message shall be legible and readable, with font in black colour on white background, and;
-(i) with the warnings "Smoking causes cancer" or "Smoking kills" for smoking forms of tobacco use;
-(ii) with the warnings "Tobacco causes cancer" or "Tobacco kills" for chewing and other smokeless forms of tobacco;
-(iii) or with such other warnings as may be specified by the Central Government from time to time:
-Provided that the anti-tobacco health warning message or health spots shall be in the same language as used in the film or television programme and in case of dubbed or sub-titled films or television programmes, the message or spots shall be carried in the language of dubbing or sub-title.
-(4) If the broadcaster of old television programmes fails to comply with the provisions of sub-rule (3), the competent authority in the Ministry of Information and Broadcasting, Government of India shall take appropriate punitive action including cancellation or suspension of the license issued to such broadcaster, after giving a reasonable opportunity to explain such failure.
-Explanation.- For the purpose of this rule,-
-(i) all films that receive Central Board of Film Certification prior to the effective date of this notification shall be categorized as "old films";
-(ii) all television programmes produced prior to coming into effect of this notification shall be categorized as “Old Television Programme”;
-(iii) the expression "foreign film" implies "Imported" as defined in the Cinematograph (Certification) Rules, 1983.
-(iv) the expression "television programmes " implies "programme" as defined in the Cable Television Networks (Regulation)Act, 1995”.
 8. Health Spots, Message and Disclaimer in New Films and Television Programmes.- (1) All new Indian or foreign films and television programmes displaying tobacco products or their use shall have,-
 (a) a strong editorial justification explaining the necessity of display of the tobacco products or their use in the film, to the Central Board of Film Certification;
 (b) anti-tobacco health spots, of minimum thirty seconds duration each at the beginning and middle of the films and television programmes;
@@ -75,53 +30,22 @@ Provided further that no film displaying tobacco products or their use shall be 
 Explanation.- For the purpose of this rule,-
 (i) all films that receive Central Board of Film certification after the effective date of this notification shall be categorized as “New Films”.
 (ii) all television programmes produced after the effective date of this notification shall be categorized as “New Television Programme”;”
+
+## Provision 9
+
 9. Product Placement, Promotional materials and Posters.- ( 1) The display of tobacco products or their use in films and television programmes shall not extend to the following, namely:-
 (a) display of the brands of cigarettes or other tobacco products or any form of tobacco product placement;
 (b) close ups of tobacco products and tobacco products packages:
 Provided that in a new film or television programme such scenes shall be edited by the producer or distributor or broadcaster prior to screening in cinema or theatre or airing on television, and in an old film or television programme such scenes shall be masked or blurred by the producer or distributor or broadcaster while screening
 (2) Promotional materials and posters of film and television programmes shall not depict any tobacco products or their usage in any form.
+
+## Provision 10
+
 10. Cropping or Masking of Brand names and Logos of Tobacco Products.- Wherever brand names or logos of tobacco products form a part of the pictures to be printed in any form of print or outdoor media or footage to be aired through any form of electronic media, it shall be mandatory for the media to crop or mask the same to ensure that the brand names and logos of the tobacco products are not visible, except in case of live or deferred live telecast of sports, cultural and other events or activities held in other countries being aired on television in India”. Rules relating to depiction of specified health warnings on tobacco product packages (Section 7)
 MINISTRY OF HEALTH AND FAMILY WELFARE G.S.R.182(E) Dated 15th March, 2008.-In exercise of the powers conferred by sub-section (1) of Section 7, sub-section (2) of Section 8, Section 10 and Section 31 of the Cigarettes and Other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution) Act, 2003 (34 of 2003), and in supersession of the Cigarettes and other Tobacco Products (Packaging and Labeling) Rules, 2006, except as respects things done or omitted to be done before such supersession the Central Government hereby makes the following rules, namely:-
-1. Short title and Commencement. - These Rules may be called the Cigarettes and other Tobacco Products (Packaging and Labelling) Rules, 2008 and they shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.
-2. Definitions. - In these rules, unless the context otherwise requires:-
-(a) “Act” means the Cigarettes and other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution) Act, 2003;
-(b) “package” means any type of pack in which cigarette and other tobacco product is packaged for consumer sale but shall not include wholesale, semi wholesale or poora packages if such packages are not intended for consumer use
-(c) “principal display area” means:-
-(i) for box type packages, two equal sized largest surface area of the box that may be displayed or visible under normal or customary conditions of sale or use;
-(ii) for pouch type packages, the entire surface area of the pack that may be displayed or visible under normal conditions of sale or use;
-(iii) for conical or cylindrical type of packages, the entire curving area of the pack that ay be displayed or visible under normal or customary conditions of sale or use;
-(iv) for any other form or type of package, the entire surface area of the pack that may be displayed or visible under normal or customary conditions of sale or use;
-(d) “specified health warning” means, such health warnings as specified by the Central Government from time to time, in the Schedule to these rules.
-3. Manner of packing and labeling.- (1) Every person engaged directly or indirectly in the production, supply, import or distribution of cigarette or any other tobacco product shall ensure that:-
-(a) every package of cigarette or any other tobacco product shall have the specified health warning exactly as specified in the Schedule to these rules;
-(b) the specified health warnings shall occupy at least forty percent (40%) of the principal display area of the front panel of the pack and shall be positioned parallel to the top edge of the package and in the same direction as the information on the principal display area:
-Provided that for conical packs, the widest end of the pack shall be considered as the top edge of the pack:
-Provided further that for box and pouch type of packs, the specified health warning shall appear on both sides of the pack, on the largest panels;
-(c) none of the elements of the specified warning are severed, covered or hidden in any manner when the package is sealed or opened;
-(d) no messages that directly or indirectly promote a specific tobacco brand or tobacco usage in general are inscribed on the tobacco product package;
-(e) no product shall be sold unless the package contains the specified health warning:
-Provided that the specified health warning shall be printed pasted or affixed on every retail pack in which the tobacco product is normally intended for consumer use or retail sale, as well as any other external packaging, such as cartons or boxes;
-(f) the specified warnings shall be inscribed in the language used on the pack;
-Provided that where more than one language/s is used on the pack the specified warning shall appear in two languages, one in which the brand name appears and the other in any other language used on the pack
-(g) no tobacco product package or label shall contain any information that is false, misleading, or deceptive, or that is likely or intended to create an erroneous impression about the characteristics, health effects, or health or other hazards of the tobacco product or its emissions. This prohibition includes, but is not limited to, the use of words or descriptors, whether or not part of the brand name, such as “light”, “ultra light”, “mild”, “ultra mild”, “low tar”, “slim”, “safer”, or similar words or descriptors; any graphics associated with, or likely or intended to be associated with, such works or descriptors; and any product package design characteristics, associated with, or likely or intended to be associated with, such words or descriptors; and any product package design characteristics, associated with, likely or intended to be associated with, such descriptors.
-4. Prohibition on obscuring, masking, altering or detracting from the Specified Health Warnings. - No person shall sell or supply any product, device, or other thing that is intended to be used, or that can be used, to cover, obscure, mask, alter, or otherwise detract from the display of specified health warning on the tobacco product package. This includes prohibition to design the product package or parts of the package, or accessories thereto, with any cover that may obscure the prescribed messages.
-5. Rotation of specified health warnings - The specified health warning on tobacco packs shall be rotated every two years from the date of notification of the rules or earlier, as the case may be, as specified by the Central Government.
-SCHEDULE (See rule 3)
-1. Components of specified health warning.- The components for the specified health warning shall include:-
-(1) Health Warning: - The warning “Smoking Kills” in white font colour (on smoking forms of tobacco products) AND the warning “Tobacco Kills” in white font colour (on smokeless or chewing and other forms of tobacco products) and the words “warning “in red font colour shall appear on a black background, exactly as in the soft copy provided in the Compact Disk (CD) accompanying these rules.
-(2) Pictorial representation of ill effects of tobacco use. - Pictorial depiction of the ill effects of tobacco use on health, shall be placed above the health warning and should appear in the same colour exactly as in the soft copy provided in the CD accompanying these rules.”.
-2. The specified health warnings are -
-(1) For smoking forms of tobacco packs:-
-(a) (b)
-(c)
-(2) For chewing or smokeless forms of tobacco packages:-
-TOBACCO KILLS
-(a) (b)
-TOBACCO KILLS Note:- These rules are accompanied by a CD that contains a soft copy of these health warnings, for inclusion in printing of tobacco product packages.
-3. Size of the specified health warning. - (1) The size of the specified health warning on each panel of the tobacco pack shall ensure that the warning is legible and prominent.
-(2) (a) The size of all components of the specified health warning shall be so kept as to maintain a ratio of 75:1 between the vertical length and horizontal length of the specified health warning.
-(b) The specified health warning shall occupy at least forty percent of the principal display area of the front panel of the pack.
-4. Language - Each health warning has been specified in English and regional languages. Appropriate language combination should be selected from the combination provided in the CD to ensure that the language selected for health warning is in conformity with the language used on the pack by the manufacturer. Where more than one language is used on the pack, the health warning shall be given separately in each of the language. Provided that not more than two languages shall be used on the pack.”
+
+## Provision 5
+
 5. Printing. - Subject to sub-paragraph (2) of paragraph 3 of this Schedule, while printing, it must be ensured that the colour, intensity and clarity of all the components of the specified health warning are not tampered with. AUTHORISED OFFICERS TO ENFORCE SECTION 5 & 7 The following officers have been notified under Section 25(1) of COTPA, vide Notification S.O. (E) dated 30th July 2009, to act under sections 12 and 13 of the COTPA and are conferred with the power of Entry, Search and Seizure under the said provisions of COTPA. Table 1: Authorized officers Designation Department All officer of the level of Superintendent & All premises registered under above of the Customs & Central Excise Department of Revenue All officer of the rank of Inspectors & above of Department of Revenue / Health / Sales Tax / Health / Transport Departments Transport of State Junior Labour Commissioner Labour Department Joint Director O/o Commissioner of Industries / Small Scale Industries Sub – Inspector and above of Police / State Department of Food & Drugs & Food & Drug Administration or any other Department of Home Affairs. officer holding the equivalent rank of the Sub – Inspector of Police ENFORCEMENT PROCEDURE FOR SECTION 5 & 7 a) The authorized officer suo-motu or on a complaint received of violation of section 5 or 7, shall proceed after forming a raiding team, for carrying out the search and seizure(Refer to Section 12&13). b) The raiding team shall include the Officer himself along with two independent witnesses and one police officer not below the rank of Sub – Inspector (optional). c) On the reason of suspect of contravention, the officer along with the raiding team or party shall enter and search the premises. d) Where the officer has reason to believe that the offence appears to have been committed, the officer shall seize the contravening products, (such as advertisement materials, tobacco products packages etc.,) e) The officer shall be required to give seizure memo / receipt to the owner / occupant / in-charge of the premises. f) A Panchanama shall be drawn in the presence of the two witnesses who shall narrate the place and the goods seized in their statements. (Appendix 1) g) The advertisement materials/package/goods seized shall be kept in sealed condition where the seal shall be affixed in the presence of the two witnesses and the owner / occupant/ in-charge of the premises. h) The advertisement materials/package/goods seized shall not be retained by the officer who seizes the package for a period exceeding ninety days from the date of the seizure, unless the approval of the District Judge or such other designated judge, within the local limits of whose jurisdiction such seizure was made, has been obtained for such retention (Refer to Section 14). i) The officer shall then proceed for confiscation of the seized material before the District Judge, of principal civil court of original jurisdiction within the local limits of whose jurisdiction the material was seized. j) In case of confiscation of packages for violation of Section 7 of COTPA, 2003, the Court adjudging the confiscation may, subject to such conditions as may be specified in the order give the owner thereof an option to pay, in lieu of confiscation, costs which shall be equal to the value of the goods confiscated. On payment of the costs ordered by the court, the seized packages shall be returned to the person from whom they were seized on condition that such person shall, before making any distribution, sale or supply of such packages of cigarettes or other tobacco products, or get the specified warning incorporated on each such package (Refer to Section 15). k) No order adjudging confiscation or direct payment of costs shall be made unless the owner or person in possession of the package of cigarettes or any other tobacco products has been given a notice in writing within a period of ninety days from the date of the seizure of the package of cigarettes or any other tobacco products, informing him of the grounds on which it is proposed to confiscate such package, and giving him a reasonable opportunity of making a representation in writing, within such reasonable time as may be specified in the notice, against the confiscation mentioned therein, and, if he so desires, of being heard personally or through a representative in the manner(Refer to Section 18). Note: Paragraphs - j) and k) are with reference to Section 7 of COTPA only l) Since the order of confiscation or payment of cost by the court of civil jurisdiction does not prevent the infliction of any punishment to which the person affected thereby is liable under the provisions of COTPA or under any other law. The officer conducting the search and seizure will register a criminal complaint with the Police Station in whose jurisdiction the place / premises is situated. The officer shall be the complainant in the said complaint. Upon the criminal complaint being registered with the Police Station, the police officer shall then take appropriate action as per the provisions of the Criminal Procedure Code, 1973. m) The officer shall then file a complaint before the Metropolitan Magistrate, under Section 20 or 22 of COTPA. n) The officer shall bear in mind that the offence committed under Section 5 and 7 of COTPA read with the Cigarettes and other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution) Rules, 2004 and the Packaging and Labeling Rules, 2008 IS NOT COMPOUNDABLE. o) Authorized officers need to record and proceed against every instance of violations as second or subsequent offence has enhanced punishments under COTPA. A complaint can be reported on the toll-free help line / online reporting system on the National Toll Free Helpline number 1800 110 456 or the concerned authorized officer as mentioned in the rules. Appendix 1: Prototype of Panchnama Panchnama dated __________ Whereas: We _____________________ Sr. Name and parentage of Address Age Occupation No Panch witnesses 1 2 The above-mentioned Panchs on being called by Shri________________ __________________ ____________, the authorized officer of_____________________, under the Cigarettes and Other Tobacco Products (Prohibition of Advertisement and Regulation of Trade and Commerce, Production, Supply and Distribution) Act, 2003 and the _____________________Rules, 20_ _, in exercise of the powers under Section ______of the said Act, today came to the premises of Mr. ____________________________, Address _____________________________ to search the said place, where there is a reason to suspect that the provisions of Section __ of the said Act read with the ________________________________Rules, 20_ _ has been or is being contravened. We declare that the facts of the Panchnama mentioned herein are true and correct to the best of our observations and knowledge.
 1. Signature of Accused Date Time Name Address
 1. Signature of Witness Date Time Name Address

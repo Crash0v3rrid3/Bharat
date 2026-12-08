@@ -61,7 +61,6 @@ Provided further that if the Government considers it necessary or expedient to d
 
 **Citation candidates**
 
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 2]]
 - [[Provisions/goa/2001-goa-the-goa-employment-conditions-of-service-and-retirement-benefit-ac-818d5e67ed-fba608163317#Provision 3]]
 - [[Provisions/goa/2001-goa-the-goa-employment-conditions-of-service-and-retirement-benefit-ac-818d5e67ed-fba608163317#Provision 4]]
 

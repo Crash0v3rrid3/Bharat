@@ -43,10 +43,6 @@ Explanation: Every branch of a firm, company, corporation or other corporate bod
 (n) “Schedule” means a Schedule appended to this Act;
 (o) “Year” means the twelve months ending on the 31st day of March.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Appointment of a Commissioner and other officers.—(1) The Government may, by notification, appoint a Commissioner of Profession Tax to exercise the powers and perform the functions conferred on or entrusted to him by or under this Act.
@@ -245,10 +241,6 @@ Provided the applicant does not file an appeal before the Telangana Value Added 
 (5) (i) The authority for clarifications shall have power to review, amend or revoke its rulings at any time for good and sufficient cause by giving an opportunity to the affected parties.
 (ii) An order giving effect to such review or amendment or revocation shall not be subject to the period of limitation.
 (6) The Commissioner may also prefer any matter for opinion of the Authority for clarification without prejudice to his authority.
-
-**Citation candidates**
-
-- [[Provisions/telangana/2005-telangana-the-telangana-value-added-tax-act-394cf2eb98-5caf2d9c947f#Provision 67]]
 
 ## Provision 31
 

@@ -52,10 +52,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 STATE GROUNDWATER AUTHORITY, ITS POWERS, FUNCTIONS AND DUTIES
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/2005-maharashtra-the-maharashtra-water-resources-regulatory-authority-act-6e99a6bcd0-b736cac136b9#Provision 16]]
-
 ## Provision 3
 
 3. State Groundwater Authority.— (1) The Maharashtra Water Resources Regulatory Authority established under section 3 of the Water Resources Act, shall be the State Groundwater Authority for the purposes of this Act, who shall exercise the powers conferred on and discharge such functions and duties as assigned to it, under this Act, in the manner as may be prescribed.

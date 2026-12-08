@@ -187,11 +187,6 @@ Explanation II.—For the purposes of this section, “financial entity” shall
 (e) an Alternate Investment Fund registered with the Securities and Exchange Board of India;
 (f) such categories of persons as may be notified by the Central Government..
 
-**Citation candidates**
-
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 3]]
-- [[Statutes/central/2017-the-foreign-exchange-management-transfer-or-issue-of-security-by-a-per-b37583a03f-803a39f776bc]]
-
 ## Provision 30
 
 30. Submission of resolution plan.—(1) A resolution applicant may submit a resolution plan along with an affidavit stating that he is eligible under section 29A to the resolution professional prepared on the basis of the information memorandum.
@@ -231,10 +226,6 @@ Provided that the Adjudicating Authority shall, before passing an order for appr
 (4) The resolution applicant shall, pursuant to the resolution plan approved under sub-section (1), obtain the necessary approval required under any law for the time being in force within a period of one year from the date of approval of the resolution plan by the Adjudicating Authority under sub-section (1) or within such period as provided for in such law, whichever is later:
 Provided that where the resolution plan contains a provision for combination, as referred to in section 5 of the Competition Act, 2002 (12 of 2003), the resolution applicant shall obtain the approval of the Competition Commission of India under that Act prior to the approval of such resolution plan by the committee of creditors.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 5]]
-
 ## Provision 32A
 
 32A. Liability for prior offences, etc.—(1) Notwithstanding anything to the contrary contained in this Code or any other law for the time being in force, the liability of a corporate debtor for an offence committed prior to the commencement of the corporate insolvency resolution process shall cease, and the corporate debtor shall not be prosecuted for such an offence from the date the resolution plan has been approved by the Adjudicating Authority under section 31, if the resolution plan results in the change in the management or control of the corporate debtor to a person who was not—
@@ -251,11 +242,6 @@ Explanation.—For the purposes of this sub-section, it is hereby clarified that
 (3) Subject to the provisions contained in sub-sections (1) and (2), and notwithstanding the immunity given in this section, the corporate debtor and any person who may be required to provide assistance under such law as may be applicable to such corporate debtor or person, shall extend all assistance and co-operation to any authority investigating an offence committed prior to the commencement of the corporate insolvency resolution process.
 CHAPTER III
 LIQUIDATION PROCESS
-
-**Citation candidates**
-
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 38
 
@@ -416,10 +402,6 @@ Explanation.—For the purpose of this section—
 (i) it is hereby clarified that at each stage of the distribution of proceeds in respect of a class of recipients that rank equally, each of the debts will either be paid in full, or will be paid in equal proportion within the same class of recipients, if the proceeds are insufficient to meet the debts in full; and
 (ii) the term “workmen’s dues” shall have the same meaning as assigned to it in section 326 of the Companies Act, 2013 (18 of 2013).
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 326]]
-
 ## Provision 54
 
 54. Dissolution of corporate debtor.—(1) Where the assets of the corporate debtor have been completely liquidated, the liquidator shall make an application to the Adjudicating Authority for the dissolution of such corporate debtor.
@@ -450,10 +432,6 @@ Provided that where a corporate debtor does not have any financial creditors, no
 (b) the special resolution or resolution referred to in clause (g) of sub-section (2);
 (c) a base resolution plan which conforms to the requirements referred to in section 54K, and such other conditions as may be specified; and
 (d) such other information and documents as may be specified.
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 7]]
 
 ## Provision 54B
 
@@ -918,10 +896,6 @@ Explanation.—For the purposes of this clause, “relative”, with reference t
 (22) “undischarged bankrupt” means a bankrupt who has not received a discharge order under section 138.
 CHAPTER II
 FRESH START PROCESS
-
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 59]]
 
 ## Provision 80
 
@@ -1991,10 +1965,6 @@ THE INSOLVENCY AND BANKRUPTCY BOARD OF INDIA
 Explanation.—For the purposes of this section, the expression “National Capital Region” shall have the same meaning as assigned to it in clause (f) of section 2 of the National Capital Region Planning Board Act, 1985 (2 of 1985).
 (4) The Board may establish offices at other places in India.
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-national-capital-region-planning-board-act-e129805224-16879f1cc4ba#Provision 2]]
-
 ## Provision 189
 
 189. Constitution of Board.—(1) The Board shall consist of the following members who shall be appointed by the Central Government, namely:—
@@ -2587,10 +2557,6 @@ Explanation.—For the removal of doubts, it is hereby clarified that the insolv
 (6) Every notification issued under this section shall be laid, as soon as may be after it is issued, before each House of Parliament.
 Explanation.—For the purposes of this section, the expression “micro, small and medium enterprises” means any class or classes of enterprises classified as such under sub-section (1) of section 7 of the Micro, Small and Medium Enterprises Development Act, 2006.
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 7]]
-
 ## Provision 241
 
 241. Rules and regulations to be laid before Parliament.—Every rule and every regulation made under this Code shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.
@@ -2613,10 +2579,6 @@ Provided that no order shall be made under this section after the expiry of five
 (vi) any person appointed to any office under or by virtue of any repealed enactment shall continue to hold such office until such time as may be prescribed; and
 (vii) any jurisdiction, custom, liability, right, title, privilege, restriction, exemption, usage, practice, procedure or other matter or thing not in existence or in force shall not be revised or restored.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal of the repealed enactments or provisions of the enactments mentioned in the Schedule.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 244
 

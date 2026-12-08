@@ -80,10 +80,6 @@ Provided further that a copy of the reasons recorded by the Government or the Di
 (2) Where the-holder of a licence bas been convicted of an offence mentioned in sub-section (1) and the licence has not been revok-ed by the licensing authority, the District Collector may call for and examine the record of any - proceeding takeA under that sub-saction, call for any report in connection therewith and may pass such Se ih reference thereto as he thinks fit:
 Provided that no order shall be passed under this sub-section with-out giving an opportunity toD eh cause to the party who may. be affected by the order,
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 7]]
-
 ## Provision 12
 
 12. Power to revise Proeeinas under the Act.—The Government may call for and examine the record of any proceeding taken under this Act, call for any report in connection therewith, make or cause to be made any farther enquiry and may pass such order in reference thereto as they think fits

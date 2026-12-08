@@ -11,6 +11,10 @@ Original: [[Statutes/chhattisgarh/1997-chhattisgarh-chhattisgarh-krishi-upaj-man
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- These rules may be called the Chhattisgarh Krishi Upaj Mandi (Mandi Samiti Ka Nirvachan) Rules, 1997.
+
 ## Provision 2
 
 2. Definitions.—In these rules unless the context otherwise requires—
@@ -139,6 +143,9 @@ Provided also that in the case of person holding licence under the Act as trader
 CHAPTER FIVE.
 ADMINISTRATIVE MACHINERY FOR
 CONDUCT OF ELECTION
+
+## Provision 15
+
 15. Officers and staff for conducting election.- (1) The Collector shall make available such officers and staff as may be necessary for the discharge of successful conduct of election.
 (2) All the officers and members of the staff appointed or deployed for preparation of R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES, voter’s list and conduct of polls under the Act or rules shall function under the superinten-dence, direction and control of the District Election Officer.
 
@@ -163,16 +170,34 @@ Provided that nothing in this rule shall prevent the District Election Officer f
 19. Appointment of Assistant Returning Officer.— (1) The State Government or the District Election Officer, when so authorised by the State Government may appoint one or more persons as Assistant Returning Officer to assist the Returning Officer in the perfor-mance of his functions.
 (2) Every Assistant Returning Officer shall, subject to the control of the Returning Officer, be competent to perform all or any of the functions of the Returning Officer.
 (3) Any reference in these rules to the Returning Officer shall, unless the context otherwise requires, be deemed to include an Assistant Returning Officer. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES,
+
+## Provision 20
+
 20. General duty of Returning Officer.- It shall be the general duty of the Returning Officer in any election to perform all such acts and things as may be necessary for effectively conducting the election in the manner provided by these rules.
+
+## Provision 21
+
 21. Polling Stations.- The District Election Officer shall provide sufficient number of polling stations for every election under these rules and shall, not later than 15 days before the date of poll, publish a list showing the polling stations, the areas for which they will be set up and description of the office/offices for which votes shall be cast in the polling station.
+
+## Provision 22
+
 22. Appointment of Presiding and Polling Officers.- (1) The Returning Officer shall with the prior approval of the District Election Officer, appoint a Presiding Officer for each polling station and such Polling Officer or Officers to assist the Presiding Officer, as he deems necessary:
 Provided that no person who is not a Government servant or a servant of any author-ity under the Municipal Law or any public undertaking under the State Government shall be appointed a Presiding Officer:
 Provided further that if a Polling Officer is absent from the polling station, the Presid-ing Officer may appoint any person who is present at the Polling station other than a person who has been employed by or on behalf of, or has been otherwise working for, a candidate in or about the election, to be the Polling Officer during the absence of the former officer and inform the Returning Officer accordingly.
 (2) A Polling Officer shall subject to the direction of the Returning Officer if so authorised by the Presiding Officer, perform all or any of the functions of the Presiding Officer under these rules.
 (3) If the Presiding Officer, owing to Illness or any other unavoidable grounds, is obliged to absent himself from the polling station, his functions shall be performed by such Polling Officer as has been previously authorised by the Returning Officer and inform the Returning Officer to perform such functions during any such absence.
 (4) Reference in these rules to the Presiding Officer shall, unless the context otherwise requires, be deemed to include any person performing any function which he is authorised to perform under sub-rule (2) or as the case may be under sub-rule (3).
+
+## Provision 23
+
 23. General duty of Presiding Officer.- It shall be the general duty of the Presiding Off cer at a polling station to maintain peace and order thereat and to see that the poll is fairly taken.
+
+## Provision 24
+
 24. General duty of the Polling Officer.- It shall be the general duty of every Polling Officer at Polling station to assist the Presiding Officer.
+
+## Provision 25
+
 25. Control of District Election Officer.- The Returning Officer, Assistant Returning Officer, Presiding Officer, Polling Officers and all other persons appointed in accordance with these rules shall work within the overall direction and control of the State Government and work under the control of District Election Officer. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES,
 CHAPTER SIX.
 CONDUCT OF ELECTION
@@ -238,6 +263,9 @@ Provided that the Returning Officer shall permit any misnomer or inaccurate desc
 (7) For the purposes of this rule the production of a certified copy of an entry made in the voter’s list of the relevant Mandi Committee shall be conclusive evidence of the right of any voter named and as entry to stand for election, unless it is proved that the candidate is disqualified.
 (8) Immediately after all the nomination papers have been scrutinised and decisions accepting or rejecting the same have been recorded, the Returning Officer shall prepare constituency wise lists of candidates whose nominations have been accepted in Form-8 and shall affix the list on the notice board of concerned Mandi Committee and Zanpad Panchayat office duly recording the date and time of affixture below his signature.
 (9) If nomination of a candidate has been accepted by the Returning Officer for more than one constituency or constituencies through oversight or for want of objection or for any other reason whatsoever the Returning Officer shall after providing an opportunity of bearing to such candidates or his election agent, after taking decision may cancel the nomi-nation paper and shall record this fact on the face of nomination paper and delete his name from the list of validly nominated candidates in Form-8. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES, The Returning Officer shall also affix a copy of the revised list of validly nominated candidates in Form 8 on the notice board of Mandi Committee and Zanpad Pancnayat duly recording the date and time of such affixture below his signature.
+
+## Provision 34
+
 34. Withdrawal of candidature.- (1) Any candidate may withdraw his candidature by delivering notice in Form NO. 9 to the Returning Officer, on the date and by the hour ap-pointed under clause (c) of rule 26.
 (2) The notice may be given either by the candidate in person or his proposer or election agent who has been authorised in this behalf in writing by the candidate:
 Provided that where the application is delivered to the Returning Officer by the proposer or election agent of a candidate, it shall be accepted only if it is presented along with the acknowledgment of the nomination paper given to the candidate or his proposer at the time of presentation of the Nomination paper under rule 30.
@@ -313,6 +341,9 @@ Provided that—
 
 44. Uncontested Elections.— (1) lf for any seat, after the date and time fixed for with-drawal of nomination paper there remains only one candidate whose nomination paper is found to be valid the Returning Officer shall forthwith declare in Form 27 the candidate duly elected to fill such seat and inform the District Election Officer of the same.
 (2) If no nomination paper has been filed for any seat or if no candidate has been duly nominated for any seat, the Returning Officer shall send a report this fact to the District Election Officer who shall take further action to fill such seat in accordance with the provi-sions of the Act and these rules.
+
+## Provision 45
+
 45. Contested Elections.- In cases other than those covered by rule 44 a poll shall take place.
 CHAPTER EIGHT.
 POLL AND VOTING FOR ELECTION
@@ -511,7 +542,13 @@ Explanation.— Separate packet shall be prepared for Election to the office of 
 (3) In every case covered by clause(a) of sub-rule(2), the Returning Officer shall proceed to conduct the fresh poll, in accordance with the directions of the District Election Officer and the provisions of this chapter shall apply to such fresh poll.
 CHAPTER NINE.
 COUNTING OF VOTES
+
+## Provision 70
+
 70. Supervision of Counting of votes.- At every election where poll is taken, votes shall be counted under the supervision and direction of either the Returning Officer or such other officer as may be authorized by him in this behalf and each contesting candidate, or his Election Agent and his counting agents shall have a right to be present at the time of counting.
+
+## Provision 71
+
 71. Admission to the place fixed for counting.- (1) The Returning Officer or such other officers authorized by him in this behalf, shall exclude from the place fixed for counting of votes all persons except,-
 (a) Such persons, to be known as counting supervisors and counting assistants, as he may appoint to assist him in the counting.
 (b) Person authorised by the Government or the District Election Officer.
@@ -520,10 +557,16 @@ COUNTING OF VOTES
 (2) No person who has been employed by or on behalf of, has been otherwise working for a candidate in or about the Election shall be appointed under clause (a) of sub-rule (1).
 (3) The Returning Officer or such other officer authorised by him in this behalf, shall decide which counting agent or agents shall watch the counting at any particular counting table or tables. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES,
 (4) Any person who during the counting of votes misconducts himself of fails to obey the lawful directions of the Returning Officer or such other officer authorised by him in this behalf may be removed from the place where the votes are being counted, by the Returning Officer or such other officer authorised by him or by any Police Officer on duty.
+
+## Provision 72
+
 72. Scrutiny and opening of ballot boxes.- The Returning Officer or such officers authorised by him, may have the ballot boxes used at a Polling Station, opened and their contents counted simultaneously.
 (2) Before any ballot box is opened at a counting table, a candidate or his election or counting agent present at the table shall be allowed to inspect the paper seal or such other seal as might have been affixed thereon and to satisfy himself that it is intact.
 (3) The Returning Officer or such other officer authorised by him, shall satisfy himself that none of the ballot boxes has in fact tampered with.
 (4) If the Returning Officer or such other officer authorised by him, is satisfied that any ballot box has in fact tampered with, he shall not count the ballet papers contained in that box and shall follow the procedure laid down in rule 76 in respect of the polling station.
+
+## Provision 73
+
 73. Scrutiny and rejection of ballot papers.- (1) A ballot paper contained in a ballot box shall be rejected if,-
 (a) it bears any mark or writing by which the voter can be identified; or
 (b) it is a spurious ballot paper; or
@@ -537,6 +580,9 @@ Provided that where Returning Officer or such other officer authorised by him, o
 (2) Before rejecting any ballot paper under sub-rule (1) the Returning Officer or such other officer authorised by him, shall allow each counting agent present a reason-able opportunity to inspect the ballot paper but shall not allow him to handle it or any other ballot paper. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES,
 (3) The Returning Officer or such other officer authorised by him, shall record on every ballot paper which he rejects the letter “R” and the grounds of rejection in abbrevi-ated form whether in his own hand or by means of a rubber stamp.
 (4) All ballot papers rejected under this rule shall be bundles together.
+
+## Provision 74
+
 74. Counting of votes.- (1) Every ballot paper which is not rejected under rule-73 shall be counted.
 Provided that no cover containing tendered ballot papers shall be opend and no such ballot paper shall be counted
 (2) After the counting of votes in respect of a polling station has been completed, the Returning Officer or such other officer authorised by him, shall make the entries in result sheet in Form-22 for members and result sheet in Form-23 for Chairman and announce the total number of votes polled by each candidate.
@@ -544,9 +590,18 @@ Provided that no cover containing tendered ballot papers shall be opend and no s
 (a) the serial number of constituency and name of Mandi Committee in case of election of member and the name of Mandi Committee in case of election of Chairman:
 (b) the number and name of the polling station where the ballot papers have been used; and
 (c) the date of counting.
+
+## Provision 75
+
 75. Counting to be continuous.- The Returning Officer or such other officer authorised by him, shall as far as practicable, proceed continuously with the counting of votes and shall, during any intervals when the counting has to be suspended, keep the ballot papers, packets and other papers relating to the election sealed with his own seal and the seals of such candidates or their, election or counting agents as may be desirous of affixing their seals and shall cause adequate precautions to be taken for their safe custody during such intervals.
+
+## Provision 76
+
 76. Recommencement of counting after fresh poll.- (1) If a fresh poll is held under rule 69, the Returning Officer or such other officer authorised by him, shall after completion of that poll recommence the counting of votes on the date and at the time and place which have been fixed in that behalf and of which notice has been previously given to the candidates or their Election Agents.
 (2) The provisions of rule 73 and 74 shall apply so far as may be practicable to such further counting.
+
+## Provision 77
+
 77. Recount of votes.- (1) After completion of the counting, the Returning Office or such other officers authorised by him shall record in form mentioned in sub-rule (2) of rule 76, the total number of votes polled by each candidate and announce the same. After such announcement has been made a candidate or in his absence, his Election Agent my apply in writing to the Returning Officer or such other officers authorised by him, for a recount of all or any of the ballot paper already counted, stating the grounds on which he demands such recount.
 (2) On such an application being made the Returning Office or such other officer authorised by him shall decide the matter and may allow the application in whole or in part or may reject it in to if it appears to him to be frivolous or unreasonable. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES,
 (3) Every decision of the Returning officer or such other officer authorised by him, under sub-rule (2) shall be writing and contain the reasons therefor.
@@ -559,12 +614,24 @@ Provided that no step under sub-rule shall be taken on the completion of the cou
 (6) The counted ballot papers shall be bundled and kept in the manner mentioned in sub-rule (3) of rule 74.
 (7) Result sheets in form 22 and 23 for Member and Chairman respectively prepared by such officers as are authorised by the Returning Officer shall be submitted by them, in separate envelops to the Returning Officer for compilation and tabulation of voted polled by each candidate.
 (8) The Returning Officer on receipt of result sheets under sub rule(7) shall enter or caused to be entered the total number of votes polled by each candidate for a seat of chairman Mandi Committee at each polling station of the concerned constituency of subse-quent part or parts in Form-24 respectively and complete and sign the result sheet.
+
+## Provision 78
+
 78. Preparation of return of election and declaration of result.- (1) The Returning Officer shall prepare a return of election to the office of-
 (a) Member in Form 25 on the basis of result sheet compiled in Form 22:
 (b) Chairman in Form-26 on the basis of the result sheet compiled in Form 23 and 24.
 (2) After preparing the return the Returning Officer shall declare the candidate elected who has received the largest number of valid votes.
+
+## Provision 79
+
 79. Equality of votes.- If after the counting of votes is completed, equality of votes is found to exist between any candidate and an addition of one vote will entitle any of those candidates to be declared elected, the Returning Officer shall forthwith decide between those candidates by lot and proceed as if the candidate on whom the lot falls has received on additional vote, he shall be declared elected by the Returning Officer and in such a case the Returning Officer shall add the following words at the end of return in Form 25 or 26 as the case may be, namely, “by draw of lot”.
+
+## Provision 80
+
 80. Grant of certificate of election to the elected candidate.- As soon as may be after a candidate has been declared elected under rule 78 and 79 the Returning Officer shall grant to such candidate a certificate of election in Form 28 and obtain from the candidate an acknowledgment of its receipt duly signed by him. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES,
+
+## Provision 81
+
 81. Powers of District Election Officer to correct clerical or arithmetical mistake or errors.- (1) The District Election Officer may at any time but not later than 15 days from the day of declaration of result under rule 78 on a report by the Returning Officer, correct, by an order any clerical or arithmetical mistake or error in the result sheet in Form 22, 23 or in the return of election in Form 25 or 26 as the case may be:
 Provided that no correction or amendment shall be made except after giving a notice to all contesting candidates from the consistuency in question, about the date, time and place for taking up the matter for such correction.
 (2) An order passed by the District Election Officer under sub-rule (1) shall be in writing and contain reasons therefor and a corrected copy of the return of election in form 25 or 26 as the case may be, duly signed and certified by the District Election Officer shall be sent to the Returning Officer for grant of certificate of election to the candidate declared elected as a result of such correction.
@@ -577,8 +644,14 @@ Provided that no correction or amendment shall be made except after giving a not
 (d) he has completed the age of 21 years.
 (2) No person shall be eligible for election of the representative of the traders from more than one Mandi Committee.
 (3) The Provisions of rule 43 to 82 of these rules shall apply for the election of the representative of traders of the Mandi Committee.
+
+## Provision 83
+
 83. Election of the Chairman.- Notwithstanding anything contained in these rules, the provisions of rule 43 to 83 shall apply for the election of the Chairman of Mandi Commit-tee. Chapter Ten.
 ELECTION OF VICE- CHAIRMAN
+
+## Provision 84
+
 84. Election of Vice-Chairman of the Mandi Committee.-(1) After publication of re-sults of election of the Members and Chairman of the Mandi Committee in the Chhattisgarh Gazette, the Collector, Within a period of one month, shall convene the first meeting of Market Committee under sub-section (1) of section 13 and shall publish it by affixing on the notice board of the Market Committee and the concerned Janpad Panchayat, a notice of the date, hour and place of such meeting C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN) RULES, at least ten clear days before the date of the meeting. The District Election Officer shall authorise an office not below the rank of Naib-Tehsildar to preside over such a meeting.
 (2) a copy of the notice published under sub-rule (1) shall also be sent by the District Election Officer or by the officer authorised by the Collector to preside over the meeting, by registered post to every member of Mandi Committee, at least seven clear days before the date of meeting.
 (3) At such meeting, candidate for the office of Vice- Chairman shall be proposed and seconded in writing by the elected members. The proposer and seconder shall not be the same person. The names of the candidates so proposed and seconded shall be read out by the President of the meeting.
@@ -600,13 +673,25 @@ Provided that where an equality of votes is found to exist between contesting me
 (15) The name of the Vice-Chairman elected under section 12 shall be published in the Official Gazette by the Collector immediately after his election.
 CHAPTER ELEVEN
 MISCELLANEOUS
+
+## Provision 85
+
 85. Expenditure in connection with or incidental to such Election.- All ex-penditure incurred by the election authority in connection with or incidental to the Election of the Market Committee shall be met from the Market Committee Fund. If the Fund in the Market Committee is not available, then from the fund of the State Agriculture Mandi Board.
 86. Public Building for Election purposes - Any Government building within the limits of the Market area selected by the Election authority for the location of the Polling Station for the conduct of the Election shall be placed at the disposal of the Presiding Officer with effect from such date as the Election authority may direct.
+
+## Provision 87
+
 87. Return or forfeiture of Security Deposit. - (1) The security deposit under rule 31 shall either by returned to the person making it or his legal representative or be forfeited to the concerned Mandi Committee in accordance with the provisions of this rule.
 (2) Except in cases hereinafter mentioned in this rule deposit, shall be returned as soon as practicable after the result of the Election is declared.
 (3) If the candidate is not shown in the list of contesting candidates or if he dies before the commencement of the poll, the deposit shall be returned as soon as practi-cable after the publication of the list or after his death, as the case may be.
 (4) Subject to the provisions of sub-rule (3), the deposit shall be forfeited if, at an Election where a poll have been taken, the candidate is not elected and the Number of valid votes polled in favour of him does not exceed one sixth of the total Number of valid votes polled for all the candidates. R. - C.G. KRISHI UPAJ MANDI (MANDI SAMITI KA NIRVACHAN), RULES,
+
+## Provision 88
+
 88. Custody of papers relating to Election.-The District Election Officer shall keep in custoey the packets referred to in rules 64 and 65 and all other papers relating to the Election.
+
+## Provision 89
+
 89. Production and Inspection of Election Papers. - (1) while in the custody of the District Election Officer -
 (a) the packets of unused ballot papers;
 (b) the pakets of used ballot papers whether valid, tendered of rejected;

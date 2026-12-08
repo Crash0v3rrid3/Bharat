@@ -17,6 +17,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) The graded article shall be packed in clean, and Marking Rules, 1997. sound and dry containers using lining of
 (2) They shall apply to Poppy Seeds (Papaver polypropylene, in jute bags, cloth bags, Somniferum) polywoven bags, paper bags only.
 (3) They shall come into force from the date of their (2) In the case of consumer packs polyethylene of Publication in the Official Gazette polypropylene of minimum 100 microns and metallised polyester voucher or any other
+
+## Provision 2
+
 2. Definition.-ln these rules, unless the context otherwise packing materials as may be required by the requires,-buyer and approved by the Agricultural
 (a) ‘Agricultural Marketing Adviser” means the Marketing Adviser or an Officer authorised by Agricultural Marketing Adviser to the him in this regard shall be used, provided that Government of India; the packing material is manufactured out of food grade materials as permitted under Prevention of
 (b) “Authorised packer” means a person or a body Food Adulteration Rules, 1955. of persons who his been granted certificate of authorisation to grade and mark Poppy Seeds in (3) The containers shall be free from insect accordance with the provision of these rules infestation, fungus contamination, deleterious substances and any undesirable or obnoxious (C) “Certificate of authorisation” means certificate smell; issued under the General Grading and Marking Rules 1988. (4) Suitable number of consumer packets containing graded material of the same grade designation
@@ -35,8 +38,4 @@ PRODUCE OFINDIA
 SCHEDULE-II See rule 5 (ii) Design of Agmark Replica CA NAME OF COMMODITY................................................. GRADE................................................................................
 SCHEULE III (See Rule 3 and 4) Grade designation and definition of quality of Poppy Seeds Definition of quality Special Characteristics Grade Organic Inorganic Damaged and Moisture Non volatile Designations extraneous extraneous discoloured percent by Ether Extract matter percent matter percent seeds percent mass percent by by mass by mass by mass mass on dry (maximum) (maximum) (maximum) (maximum) weight basis (minimum) 1 2 3 4 5 6 Grade-I 0.50 0.50 0.5 11.0 50.0 Grade-II 1.00 0.75 1.0 11.0 45.0 Grade-III 2.00 1.00 1.0 11.0 40.0 General Characteristics 7 Poppy seeds shall:-a) be the dried mature seeds of Papaver somniferum; b) have uniform size, shape and colour; c) be hard, clean, wholesome and free from moulds, weevils, obnoxious smell, discolorations, admixture of deleterious substances and other impurities except to the extent indicated in the schedule; d) be in sound merchantable condition; e) be free from rancidity, rodant contaminations, insect infestation, added colouring matter; f) comply with the restrictions in regard to aflatoxin content, metallic contaminants and insecticide/ pesticide residues, poisonous metals, crop contaminants, naturally occurring toxic substances as prescribed under the Prevention of Food Adulteration Rules, 1955.
 Explanation: -1 Organic extraneous matter-means vegetative matter of plants other than poppy seeds. 2 Inorganic extraneous matter-means sand, stones, earth, dirt, dust or any other inorganic matter; 3 Damaged and discoloured-means seeds that are damaged or discoloured materially affecting the quaked. Note: 1) Principal rules were published in the Gazette of India, Part-II. Section 3, Sub-section (i) dated 10-01-98 vide GSR 13 dated 16-12-97.
-
-**Citation candidates**
-
-- [[Statutes/central/1988-general-grading-and-marking-rules-1988-d9441a84b0-0e8cebe792a0]]
 

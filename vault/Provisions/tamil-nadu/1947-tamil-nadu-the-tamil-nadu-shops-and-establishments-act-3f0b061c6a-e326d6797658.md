@@ -65,6 +65,9 @@ Provided that nothing in this sub-section shall apply to any person whose total 
 CHAPTER IV
 EMPLOYMENT OF CHILDREN AND YOUNG PERSONS
 17. Children not to work in establishments-- No child shall be required or allowed to work in any establishment.
+
+## Provision 18
+
 18. Young persons to work only between 6 a.m. and 7 p.m.-- No young person shall be required to work in any establishment before 6a.m. and after 7 p.m.
 19. Daily and weekly hours of work for young persons-- Notwithstanding anything contained in this Act, no young person shall be required or allowed to work in any establishment for more than seven hours in any day and forty- two hours in any week nor shall such person be allowed to work overtime.
 CHAPTER V
@@ -164,6 +167,9 @@ PENALTIES FOR OFFENCES
 
 45. Penalties – Whoever contravenes any of the provisions of Section 7 to 11, 13 to, 25, 26, 29 to 41 and 47 shall be punishable for a first offence, with fine which may extend to five thousand rupees and for a second or subsequent offence, with fine which may extend to ten thousand rupees.
 45A. Penalty for failure to comply with the provisions of section 41-A--Any employer who fails to comply with the provisions of Section 41-A shall be punishable with imprisonment for a term which may extend to six months, or with fine, or with both and where such failure is a continuing one, with a further fine which may extend to two hundred rupees for every day during which such failure continues after the conviction for the first and the court trying the offence, if it fines the offender, may direct that the whole or any part of the fine realised from him shall be paid, by way of compensation, to any person who, in its opinion has been injured by such failure.
+
+## Provision 46
+
 46. Penalty for obstructing Inspector, etc.-- Any person who wilfully obstructs an Inspector in the exercise of any power conferred on him under this Act or any person lawfully assisting an Inspector in the exercise of such power, or who fails to comply with any lawful direction made by an Inspector, shall be punishable with fine which may extend to two hundred and fifty rupees. 46-A. Compounding of Offences – (1) Any offence punishable under section 45 or any rule made under section may, either before or after the institution of the prosecution, be compounded by the Commissioner of Labour or such other officer as may be authorised in this behalf by the Commissioner of Labour, on payment, for credit to the State Government, of such sum as the Commissioner of Labour or such other officer may specify:
 Provided that such sum shall not, in any case, exceed the maximum amount of the fine which may be imposed under this Act for the offence so compounded.
 (2) Nothing contained in sub-section (1) shall apply to a person who commits the same or similar offence within a period of three years from the date on which the first offence, committed by him, was compounded.

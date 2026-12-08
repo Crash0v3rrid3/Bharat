@@ -11,93 +11,6 @@ Original: [[Statutes/karnataka/1961-karnataka-the-karnataka-medical-registration
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.—(1) This Act may be called the Karnataka Medical Registration Act, 1961.
-(2) It extends to the whole of the State of Karnataka.
-(3) It shall come into force on such date as the State Government may, by notification, appoint.
-
-## Provision 2
-
-2. Definitions.—In this Act, unless the context otherwise requires,—
-(a) “Council” or “Medical Council” means the Karnataka Medical Council established under this Act;
-(b) “notification” means a notification published in the official Gazette;
-(c) “registered practitioner” means any person registered under the provisions of this Act;
-(d) “regulations” means regulations made under section 32;
-(e) “rules” means rules made under section 31.
-
-## Provision 3
-
-3. Establishment, incorporation and constitution of Council.—(1) The State Government shall by notification establish a Council to be called “the Karnataka Medical Council for the purposes of carrying out the provisions of this Act. Such Council shall be a body corporate having perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property and to contract and may by the same name sue and be sued.
-(2) The Council shall consist of the following seventeen members, namely:— (a) two members from each of the four Revenue Divisions of the State to be elected from amongst themselves by the Medical Practitioners who are registered under this Act;
-(b) four members one from each of the Revenue Division to be elected from amongst themselves by the “teachers” and “teachers of the University” as defined in clauses (m) and (n) respectively of section 2 of the Rajiv Gandhi University of Health Sciences Act, 1994 (Karnataka Act 44 of 1994) and who are registered under this Act.
-(c) four members one from each of the Revenue Division to be nominated by the State Government from among registered practitioners.
-(d) one member to be nominated by the State Government from amongst the members of the Karnataka State Dental Council, the Karnataka Pharmacy Council, the Karnataka Nursing Council, the Karnataka Ayurvedic and Homoeopathy Council, by rotation for a period of one year.
-(3) In making nomination under clause (c) of sub-section (2), the State Government shall have due regard to the claims of women and of other groups of practitioners, representatives of whom have not been elected under clauses (a) and (b)
-(4) The President and Vice-President of the Medical Council shall be elected by the by the members other than a member referred to in clause
-(d), from amongst themselves.
-(5) The election of the President and Vice-President and other members shall, subject to the provisions of this Act, be held at such time and place and in such manner as may be prescribed by rules.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1994-karnataka-the-rajiv-gandhi-university-of-health-sciences-act-d7b865352b-b64d61048e5e]]
-
-## Provision 4
-
-4. Nomination of members in default of election.—If any of the electorates referred to in section 3 does not, by such date as may be prescribed by rules, elect a person to be a member of the Council, the State Government shall, by notification, nominate to the vacancy a person qualified for election thereto; and the person so nominated shall be deemed to be a member of the Council as if he had been duly elected by the said electorate.
-
-## Provision 5
-
-5. Term of Office.—The President, Vice-President and other members of the Medical Council other than a member referred to in clause (d) of sub-section (2) of section 3 shall, subject to the provisions of this Act, hold office for a term of five years from the date of their nomination or election or until their successors have been duly nominated, or elected, whichever is longer, and shall be eligible for re-nomination, or re-election, as the case may be.
-
-## Provision 6
-
-6. Vacancies.—Upon the death, resignation or vacation of office of any member of the Medical Council, another person shall be appointed a member of the Medical Council in his place by nomination or election, as the case may be, in accordance with the provisions of sub-section (2) of section 3, and such person shall hold office for the remainder of the period for which the member in whose place he is appointed was nominated or elected.
-Provided that where a vacancy has arisen in the office of the elected member of the Council and the remainder period of the term of office is less than six months no election shall be held to fill up such vacancy.
-
-## Provision 7
-
-7. Disqualifications.—A person shall be disqualified for being chosen as and for being a member of the Medical Council,—
-(a) if he has been sentenced by a criminal court for an offence involving moral turpitude and punishable with imprisonment for a term exceeding three months, such sentence not having been subsequently reversed, quashed or remitted, unless he has, by order, which the State Government is hereby empowered to make in this behalf, been relieved from the disqualification arising on account of such sentence;
-(b) if he is an undischarged insolvent;
-(c) if he is of unsound mind and stands so declared by a competent court;
-(d) if he is a whole time officer or servant of the Council.
-
-## Provision 8
-
-8. Disabilities for continuing as member.—If any member, during the period for which he has been nominated or elected,—
-(a) absents himself, without excuse, sufficient in the opinion of the Medical Council, from three consecutive ordinary meetings of the Council; or
-(b) in the case of a member elected under clause (b) of sub-section
-(2) of section 3, ceases to be a teacher or as the case may be, teacher of the University or ceases to be a registered practitioner; or
-(c) in the case of a member elected under clause (a) of sub-section (2) of section 3, ceases to be a registered practitioner; or
-(d) becomes subject to any of the disqualifications mentioned in section 7, -the State Government shall declare his office to be vacant.
-
-## Provision 9
-
-9. Time and place of meeting and procedure at meetings of Council.—The Medical Council shall make such regulations as may be necessary with respect to the time and place of the meeting of the Medical Council and the mode of summoning the same. In the absence of any regulation as to the summoning of a meeting of the Medical Council, it shall be lawful for the President to summon a meeting at such time and place as to him shall seem expedient by letter addressed to each member; and at every meeting, in the absence of the President, the Vice-President and in the absence of both, some other member to be chosen from the members present, shall act as President; and all acts of the Medical Council shall be decided by the votes of the majority of the members present at any meeting the total number present being not less than eight, and at all such meetings the President for the time being shall, in addition to his vote as a member of the Medical Council, have a casting vote in case of any equality of votes.
-Provided that the member nominated under clause (d) of sub-section
-(2) of section 3 shall participate in meeting of the Medical Council but shall not have a right to vote in such meeting.
-
-## Provision 10
-
-10. Validity of proceedings.—(1) No disqualification, or defect in the election or nomination of any person acting as a member of the Medical Council or as the President or Vice-President or presiding authority of a meeting shall be deemed to vitiate any act or proceeding of the Medical Council in which such person has taken part.
-(2) No act done by the Council shall be questioned on the ground merely of the existence of any vacancy in, or any defect in the constitution of the Council.
-
-## Provision 11
-
-11. Registrar and officers.—(1) The Medical Council shall appoint a Registrar, and may from time to time grant leave to the Registrar and appoint a person to act in his place. Any order of the Medical Council appointing or dismissing a Registrar or appointing to act as Registrar for a period which exceeds or is likely to exceed the period which the State Government may, from time to time direct, shall be subject to the previous approval of the State Government. The Registrar and any person appointed to act as Registrar shall be paid by the Medical Council such salary and allowances as it may from time to time determine. Any person duly appointed to act as Registrar shall be deemed to be Registrar for all the purposes of this Act. The Medical Council may also appoint such other officers and servants as may be necessary for the purposes of this Act.
-(2) The Registrar or any other officer or servant appointed under this section shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.
-
-## Provision 12
-
-12. Register.—The Registrar shall keep a register of medical practitioners in such form as may be prescribed by rules, in accordance with the provisions of this Act. It shall be the duty of the Registrar under the orders of the Medical Council to keep the register correct and from time to time to enter any necessary alterations in the addresses of persons registered and to enter any additional qualifications which any registered person may have obtained subsequent to his registration, and to strike off the names of all registered persons who have died.
-
-## Provision 13
-
-13. Registration of Medical Practitioners.—(1) Every person who holds any of the medical qualifications included in the Schedules to the Indian Medical Council Act, 1956 (Central Act 102 of 1956), may apply to the Registrar giving a correct description of his qualifications, with the dates on which they were granted, and present his degree, diploma or licence along with a prescribed fee for being registered under this Act. The Registrar shall if satisfied that the applicant is entitled to be registered, enter his name in the register:
-Provided that the Registrar shall on application and on payment of a prescribed fee enter the names of medical practitioners registered under any of the enactments repealed by section 34 and included in the registers maintained in accordance with the provisions of the said repealed enactments as adapted by the Mysore Adaptation of Laws Order, 1956.
-(2) The Medical Council may refuse to permit the registration of any person who has been convicted of a cognizable offence as defined in the the Code of Criminal Procedure, 1973 (Central Act 2 of 1974) or any other law for the time being in force, or who after due inquiry has been held guilty by the Karnataka Medical Council or by the Medical Council of any other State in India of infamous conduct in any professional respect.
-
 ## Provision 14
 
 14. Appeals against decision of Registrar.—(1) An appeal against the decision of the Registrar respecting a first registration or any subsequent alteration shall be heard and determined by the Medical Council in accordance with rules made by the State Government.
@@ -133,6 +46,9 @@ Provided that no such inspection of a private or Government hospital or a teachi
 18. Assessor to Medical Council.—(1) For the purpose of advising the Medical Council on questions of law arising in inquiries before it, the Medical Council may in such inquiries take the assistance of an assessor who has been for not less than ten years an advocate of a High Court.
 (2) Where an assessor advises the Medical Council on any question of law, he shall do so in the presence of every party, or person representing a party to the inquiry who appears thereat, or if the advice is tendered after the Medical Council has begun to deliberate as to their findings, every such party or person as aforesaid shall be informed what advice the assessor has tendered. Such party or person shall also be informed, if in any case the Medical Council does not accept the advice of the assessor on any such question as aforesaid.
 (3) Any assessor under this section may be appointed either generally or for any particular inquiry or class of inquiries and shall be paid such remuneration as the Medical Council with the approval of the State Government may determine.
+
+## Provision 19
+
 19. Renewal of Registration.- (1) Every Medical practitioner shall once in five years renew his registration by paying prescribed fees to the medical Council. For renewal of registration such applicant shall submit his application in such manner along with the evidence to the effect that he has participated or attended to a minimum of thirty credit hours of continued Medical Education Programme (one credit hour = four hours of continued Medical Education Programme) not less than six credit hours per year over a period preceding five years in any recognized Medical Conference or Seminar or Workshop or Continued Medical Education approved in this behalf by the Karnataka Medical Council.
 (2) The Medical Practitioner who fails to renew his registration under sub-section (1) shall cease to be a registered practitioner under sub-section (1) of section 13, the Registrar shall remove the name of such practitioner from the Register maintained under section 12:
 Provided that participation in such continued Medical Educational Programme shall not be necessary in respect of such class of Medical Practitioners as may be prescribed.
@@ -212,10 +128,6 @@ Provided further that no voting paper shall be deemed to be valid unless the vot
 Provided that until the constitution of the Medical Council in accordance with the provisions of this Act, the body functioning as the Karnataka Medical Council immediately before the commencement of this Act shall exercise the powers and perform the duties conferred by the provisions of this Act on the Medical Council and casual vacancies in the seats of the members of the Medical Council so functioning shall be filled and all matters in connection with the filling up of such vacancies shall be regulated in accordance with the provisions governing the filling of such vacancies and regulating such matters in force immediately before the commencement of this Act subject to such modifications of the said provisions as the State Government may by notification make in the said provisions:
 Provided that section 6 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899), shall be applicable in respect of such repeal and sections 8 and 24 of the said Act shall be applicable as if the said enactments had been repealed and re-enacted by this Act.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-
 ## Provision 35
 
 35. Power to remove difficulties.—(1) If any difficulty arises in giving effect to the provisions of this Act in consequence of the transition to the said provisions from the provisions of the Acts in force immediately before the commencement of this Act, the State Government, may by notification make such provisions as appear to it to be necessary or expedient for removing the difficulty.
@@ -224,45 +136,8 @@ NOTIFICATION Bangalore, dated 19th August, 1963 No. PLM 251 MDA 61 In exercise o
 NOTIFICATION (Published in the Karnataka Gazette, Part IV-A (Extra Ordinary) No. 110, dated: 14.02.2012) Bangalore, Dated: 13th February, 2012 (No. HFW 416 MPS 2011) In exercise of the powers conferred by sub-section (2) of Section 1 of the Karnataka Medical Registration (Amendment) Act, 2003 (Karnataka Act 43 of 2003), the Government of Karnataka, hereby appoints the 1st day of March 2012 as the date on which all the provisions of the said Act, shall come into force. By Order and in the name of the Governor of Karnataka, V. SAIBABA Under Secretary to Government, Health and Family Welfare Department (Medical Education) KARNATAKA ACT NO. 43 OF 2003 (First Published in the Karnataka Gazette Extra-ordinary on the 16th day of September, 2003)
 THE KARNATAKA MEDICAL REGISTRATION (AMENDMENT) ACT, 2003 (Received the assent of the Governor on the 12th day of September, 2003)
 An Act to amend the Karnataka Medical Registration Act, 1961. Whereas, it is expedient further to amend the Karnataka Medical Registration Act, 1961 (Karnataka Act 34 of 1961) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the fifty-fourth year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Medical Registration (Amendment) Act, 2003.
-(2) It shall come into force on such date as the State Government may by notification, appoint and different dates may be appointed for different provisions of the Act.
-2. Amendment of section 3.- In section 3 of the Karnataka Medical Registration Act, 1961 (Karnataka Act 34 of 1961) (hereinafter referred to as the principal Act),-
-(1) in sub-section (2), for clauses (b), (c) and (d) the following shall be substituted, namely:-“(b) four members to be elected from amongst themselves by the “teachers” and “teachers of the University” as defined in clauses (m) and (n) respectively of section 2 of the Rajiv Gandhi University of Health Sciences Act, 1994 (Karnataka Act 44 of 1994) and who are registered under this Act.
-(c) four members to be nominated by the State Government from among registered practitioners.
-(d) one member to be nominated by the State Government from amongst the members of the Karnataka State Dental Council, the Karnataka Pharmacy Council, the Karnataka Nursing Council, the Karnataka Ayurvedic and Homoeopathy Council, by rotation for a period of one year.
-(2) in sub-section (3),
-(i) for the word, brackets and letter “clause (d)” the word, brackets and letter “clause (c)” shall be substituted;
-(ii) for the words, brackets and letters “clauses (a), (b) and (c)” the words, brackets and letters “clauses (a) and (b)” shall be substituted;
-(3) in sub-section (4), for the words “by the members from amongst themselves” the words, brackets and letter “by the members other than a member referred to in clause (d), from amongst themselves” shall be substituted.
-3. Amendment of section 5.- In section 5 of the principal Act, after the words, “members of the Medical Council” the words, brackets, letter and figures “other than a member referred to in clause (d) of sub-section (2) of section 3” shall be inserted.
-4. Amendment of section 6.- In section 6 of the principal Act, the following proviso shall be inserted at the end, namely:-“Provided that where a vacancy has arisen in the office of the elected member of the Council and the remainder period of the term of office is less than six months no election shall be held to fill up such vacancy.”
-5. Amendment of section 8.- In section 8 of the principal Act,-
-(i) in clause (b), for the words “ceases to be a member of the faculty of medicine of the University concerned” the words “ceases to be a teacher or as the case may be, teacher of the University or ceases to be a registered practitioner” shall be substituted;
-(ii) in clause (c), for the words, brackets and letter “clause (a) or (c)” the word, bracket and letter “clause (a)” shall be substituted.
-6. Amendment of section 9.- In section 9 of the principal Act, the following proviso shall be inserted at the end, namely:-“Provided that the member nominated under clause (d) of sub-section (2) of section 3 shall participate in meeting of the Medical Council but shall not have a right to vote in such meeting.”
-7. Amendment of section 13.- In section 13 of the principal Act,-
-(a) in sub-section (1),
-(i) for the words “a fee of fifteen rupees” the words “prescribed fee” shall be substituted;
-(ii) in the proviso, for the words “a fee of two rupees” the words “a prescribed fee” shall be substituted.
-(b) in sub-section (2), for the words, figures and bracket the Code of Criminal Procedure 1898 (Central Act V of 1898)” the words, figures and brackets “the Code of Criminal Procedure, 1973 (Central Act 2 of 1974)” shall be substituted.
-8. Amendment of section 15.- In section 15 of the principal Act,-
-(1) in the heading for the words “for misconduct” the words “for misconduct etc.,” shall be substituted.
-(2) in sub-section (1),
-(i) for the words, “guilty of any misconduct” the words “guilty of any misconduct, negligence, incompetence or violation of code of Medical ethics” shall be substituted;
-(ii) in the explanation, for the words, figures and brackets “the Code of Criminal Procedure 1898 (Central Act V of 1898,)” the words, figures and brackets “the Code of Criminal Procedure, 1973 (Central Act 2 of 1974)” shall be substituted.
-9. Amendment of section 16.- In section 16 of the principal Act, after clause (c), the following clause shall be inserted, namely,-“(d) inspection of Medical Institutions such as Hospital, Nursing Homes, consultation rooms, Diagnostic Centres, Polyclinics, Clinics, Health and Care Institutions by whatever name called including Government Hospitals, carrying Medical Practice:
-Provided that no such inspection of a private or Government hospital or a teaching hospital of a medical college shall be made without a written compliant".
-10. Amendment of section 18.- In section 18 of the principal Act, in sub-section (1), for the words, “there shall, in all such inquiries, be an assessor to the Medical Council” the words “the Medical Council may in such inquiries take the assistance of an assessor” shall be substituted.
-11. Amendment of section 19.- In section 19 of the principal Act,-
-(1) in sub-section (1), for the words “on or before the thirty first day of December of every year a renewal fee of two rupees” the words”a prescribed fee on or before such date as may be prescribed” shall be substituted.
-(2) after sub-section (1), the following proviso shall be inserted, namely:-“Provided that the renewal of registration shall not be done unless the registered Medical Practitioner produces a certificate for having attended a Continuing Medical Education programme for not less than one hundred hours conducted by an organization or institution recognized by the Medical Council.
-12. Amendment of section 23.- In section 23 of the principal Act, for the words, figures and brackets” the Code of Criminal Procedure 1898 (Central Act V of 1898).” the words, figures and bracket “the Code of Criminal Procedure, 1973 (Central Act 2 of 1974) shall be substituted.
-13. Amendment of section 26.- In section 26 of the principal Act, in sub-section (1), for the words “in the official Gazette” the words “on the notice board in the office of the Medical Council” shall be substituted. T.N. Chaturvedi Governor of Karnataka By Order and in the name of the Governor of Karnataka M.R. Hegde Secretary to Government, Department of Parliamentary Affairs and Legislation. KARNATAKA ACT NO. 19 OF 2017 THE KARNATAKA MEDICAL REGISTRATION (AMENDMENT) ACT, 2017
-An Act further to amend the Karnataka Medical Registration Act, 1961. Whereas, it is expedient further to amend the Karnataka Medical Registration Act, 1961 (Karnataka Act 34 of 1961) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-eighth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Medical Registration (Amendment) Act, 2017.
-(2) It shall come into force at once.
 
 **Citation candidates**
 
-- [[Statutes/karnataka/1994-karnataka-the-rajiv-gandhi-university-of-health-sciences-act-d7b865352b-b64d61048e5e]]
+- [[Additional Documents/notification/state-karnataka/0b1508821235542f-93a734fb52ca]]
 

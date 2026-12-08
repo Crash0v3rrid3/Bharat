@@ -66,6 +66,9 @@ Provided that in the event of the cfficc o! any aforesaid member becoming vacant
 
 6. Cessation of membership.— (1) A member of the Authority, who has or acquires, directly or indirectly any share or pecuniary or other interest in any contract, of the Authority shall cease to be a member of the Authority: by reason only of his being a share holder of a public limited company/concerned in any such contract, loan, arrangement or proposal or that he himself or any relation of his, Is employed by or on behalf of the Authority or he has such share or interest in his capacity as a member of the Authority, or his property, or any property in which he has a share or interest, is or is being acquired or taken on lease by or on behalf of the Authority by agreement or according to any law for the time being in force.
 (2) If any question arises whether a member of the Authority has become subject to the dis-qualifications mentioned in sub-section (1), the question shall be referred for the decision of the State Government and its decision shall be final.
+
+## Provision 7
+
 7. Constitution and powers of Executive Committee.- (1) There shall be an Executive Committee of the Authority consisting of the following members, namely:-
 (i) a Chairman, who shall be Jaiour Development Commissioner;
 (i) Secretary, Urban Development and Housing or his representative not below the rank of Deputy Secretary;
@@ -205,6 +208,9 @@ CHAPTER - V Master Development Plan and Zonal Development Plans
 (xiii) development of satellite towns in Jaipur Region and their appropriate integration with the City of Jaipur including development of new (XIV) allocation of land foi different uses, general distribution and general location of iand and the exient to which the land may be used cs residential, commercial, industrial, agricultural, or as forests, or for mineral exploitation or for other purposes;
 (xv) reservation of areas for open spaces, gardens, recreation centres, zoological gardens, nature-reserves, animal sanctuaries, dairies and health resorts and other purposes; industrially congested areas, and indicating the density of populaiion or levelling up of lands; (Xx) planning standards and zoning regulations for different zones including
 (xxi) planning for Jaipur Region for management of urban growth and all objective of this Act. manner in which the development is to be carried out and the land in each zone is proposed to be used (whether by the carrying out therein development or otherwise) basic pattern of frame-work within which the Zonal Development plans of the various zones may be prepared:
+
+## Provision 22
+
 22. Zonal Development Plan.- (1) Simultaneously with the preparation of the Master Development Plan or as soon as may be thereafter, the Authority shall proceed with the preparation of a Zonal Development Plan for each of the zone into which the Jaipur Region may be divided.
 (2) A Zonal Development Pian may —
 (a) contain the provision for the developmental activities to be carried out as mentioned in sub-section (2) of section 21:
@@ -218,9 +224,15 @@ CHAPTER - V Master Development Plan and Zonal Development Plans
 23. Procedure to be followed in the preparation and sanction of Plans.—
 (1) Before preparing any Plan finally the Authority shall prepare a Plan in draft and publish it by making a copy thereof available for inspection and publishing a notice in suggestions from any person with respect to the draft Plan before such date as may be have been received by the Authority, the Authority shall finally sanction the Plan. of a Plan and with respect to the procedure to be followed and any other matter, in
 (5) Notwithstanding anything contained in sub-sections (1) to (4), the procedure development of any project or scheme or any improvement thereof, in any zone is to be carried out on any land vested in the Authority. Plan may be inspected at all reasonable hours and upon the date of the first publication of the aforesaid notice, the Plan shall come into operation.
+
+## Provision 25
+
 25. Subsequent modification of Plans.- (1) At any time after a Plan has come modification to the Plan as it thinks fit, the modifications, which, in its opinion, do not affect materia! alterations in the charecter of the Plan and which do not relate to the extent of land uses or the standards of population density.
 (2) The Authority with the approval of the State Government may make any other modifications into the Plan in order to promote planned development of any part of the Jaipur Region in more efficient manner. ‘1(2-a) The Authority or the Nagar Nigam, Jaipur, or any other body or Committee, as may be authorized by the State Government in this behalf, may, in order to promote planned development of any part of the Jaipur Region in more esficient manner, make such modifications in land use of the Plan for such area, as may be specified by the State Government by notification in the Official Gazette
 (3) Before making any modification to the Plan, the *Authority, Nagar Nigam, Jaipur or any other body or Committee shall publish a notice, in such form and manner received by the ' Authority, Nagar Nigam. Jaipur or any other body or Committee. Committee may fix by notice published in the Official Gazette whereupon the modified section except in the foregoing sections of this Chapter, to the Master Development Development Plan or as the case may be to a Zonal Development Plan as modified under the provisions of this section.
+
+## Provision 26
+
 26. Implementation of Plan.- As soon as may be, on the coming into operation of any plan, the Authority shall take such action for implementation of tne Plan as may
 27. Plans prepared prior to this Act deemed to have been prepared under this in force prior to the commencement of this Act, shall be deemed to have been prepared to the sanction, modification and operation of a Master Plan/Master Development Plan Jaipur under any other provisions of law shall cease to operate as soon as a Plan is
 28. Review of Plan Notwithstanding anything contained in this Act, if the State Government or the Authority at any time within ten years from the date on which a Plan comes into operation under this Act is of the Opinion that the revision of such Plan is necessary, the State Government may direct the Authority to revise or the Authority, fresh civic survey and preparing an existing land use map of the Jaipur Region and thereupc™ ‘he foregoing provisions of this Chapter shall, so far as they can be made applicable, apply to the revision of such Plan as those provisions apply in reiation to the preparation, publication and sanction of a Plan.
@@ -256,6 +268,9 @@ Provided that, no such permission shall be necessary— alteration of any buildi
 (c) the discontinuance of any use of land. w b a “ n u i n o i t s t y l e h i d c d c u i t r e s n i a o g e ( w n s a 3 a ) n o l o 1 f d r 7 A t o n w h f i y o f e n o r t r p k l h t a e s e r h n r e e d o t s a, r e o p n m p n t t t l a o h i i n a e o c w g n n a h c g t e i o r o i r c n o i n h n t e, i t v d t h n e e h e u t d t e h a e l e n b r a n c y m o n e m i t d s e i n o u c e r o f e c f d e s h a r u e n n b c n l o y y h o a t t t i b i e u c r u s c s e e i, e e g l. u d a i M l i t n a a s n d e t y g l i, f o p o n r e w S s h i n, w a t d o l h i l i r a n n k p g n s p t o l t h t o y h e r e a p f f f f e o o f i r r r e n i c a t t l o p h d e e d t r e s h c m t p e i o e e s n r c r s t m i e i f i i t i o n n e e a n u n d t a t i i n u i o o c n n n n e d t e o o h o r f r e f (4 ) Th e f o r e g o in g p r ov i si o n s o f t h is C h ap ( te ). r shall, so far as may be applicable, O w o g t t f o h r h e a r o e n k n r p t s l e e y p r d a O ( m a F r 5 i f t ) o s p S s r a s I u f r i o c t t t f o h h h n e o t e f h p a r e a p t e p r e h t p l t r e e l a m n n i o l i t d e f a i s, d n o s t d n a i h f. o s e o o r n t n t l h i l h a a s e y n e p d n p n o, c o o l f t a t i b s s i e g u c e d o r t e a m f m n s o s e t a h r h a e a y l b i l a s l u i, b i g e s l s t r; d t t h a i a a e n a n n n t g n d d n e s d o d, w t a, i i t s o c h t t r e e h h r w r e d e s o e r s h r n u a p a o k p l w e t s l o c n i, n t c s, s e a t o s r a t s o n h h t f r d a e o h e: l r e s l o r p o t w s e r h n b t c e u i e a t f i n c s r s l d o u d s s n i c w h u t n a h i c i g l t h s n l p h u e d o b b a r r r u e n m a i c i w w l r e s n d o e i s: r q o n i k u f g b o i s s u n u r t e s o o d i e f r i s f
 (6) If within the period specified in the notice or within the same period after the not complied with, the Authority may—
 (a) prosecute the owner for not complying with the notice and where the notice requires the discontinuance of any use of land, any other person also who uses the land or causes or permits the land to be used in restoration of the land to its coindition before the development took place consider necessary including demolition or alteration of any building or arrears of land revenue. days but which may extend to forty five days or with fine which shall not be less than twenty five thousand rupees: and in the case of a continuing offence, with a further fine which may extend to *° twenty five thousand rupees for every day during which such offence continues after conviction for the first commission of the offence “: “Provided that the court may for any adequate and special reasons to be mentioned in the judgment impose a sentence of imprisonment for a term of less than fifteen days.
+
+## Provision 33
+
 33. Power to stop un-authorized ‘development.- (1) Where any development of land as indicated in sub-section (1) of section 31 is being carried out put has not been completed, the Authority may serve on the owner and the person carrying out the development, a notice requiring the development of land to be discontinued from the time of the service of the noice, and tnereupon, the provisions of sub-section (3), (4),
 (5) and (6) of section 32 shall, so far as may be applicable, apply in relation to such notice, as they apply in relation to notice under section 32. NBK W nimself or on behalf of the owner cr any other person, after such notice has been served shall, on conviction, be punished ‘with simple imprisonment which shall not be with a further fine which may extend to “five hundred rupees for every day after the date of the service of the notice during which the non-compliance has continued or continues ':
 Provided that the court may for any adequate and special reasons to be mentioned in the judgment impose a sentence of imprisonment for a term of less than fifteen days.| (f5ey) Notwithstanding anything contained in this Chapter, where any person continues to carry out unauthorized development after receiving a notice under sub-the power to require any Police Officer to remove the person by whom the erection of the building has been continued and all his assistants and workmen from the place of the unauthorized development within such time as may be specified in the requisition etc. which such person was using for unauthorized development.
@@ -294,6 +309,9 @@ Provided that the State Government may, having regard to the area of land and Si
 (6) No permanent water connection from any public water supply system shall be permitted in a building, for which provision of parking space is compulsory under the provisions of this section, unless the owner or occupier thereof produces a completion
 (7) Any person who coniravenes any provision of this section shall, on conviction and without prejudice to any other action that may be taken against him under any other Provision of this Act or any other law for the time being in force, be punishable with imprisonment which may extend to seven days or with fine which shall not be less than rupees twenty five thousand but which may extend to rupees one lakh or with both.
 CHAPTER- VII Projects and Schemes
+
+## Provision 38
+
 38. Making and Contents of Projects and Schemes.- (1) Subject to the provisions of this Act or any otier law for the time being in force, the Authority for the Purpose of implementing the Proposais in any plan, may make such projects and schemes for the integrated development of Jaipur Regio. or any part thereof, as may be considered necessary.
 (2) A project or scheme may make provisions for all or any of the following matters, namely: —
 (i) any of the matters specified in sections 21 and 22: educational institutions. green-belts, dairies, housing development, cultural centres, administrative centres, transport facilities and public
@@ -314,9 +332,15 @@ CHAPTER- VII Projects and Schemes
 (4) The Authority shall consider all the objections and suggestions as may be giving a reasonable opportunity to such persons affected thereby as are desirous of being heard, approve the draft project or scheme as published or make such modifications, as it may deem fit.
 (5S) Immediately after a project or scheme is approved under sub-section (4) with other manner as may be determined by regulations a final project or scheme and
 (6) Notwithstanding anything contained in the foregoing sub-sections, the or scheme is to be carried out on any land vested in the Authority and no demolition of any building or removal of persons living thereat is involved in its execution.
+
+## Provision 40
+
 40. Restrictions on use and development of land after declaration of a Scheme.-person shall, within the area included in the project or scheme, institute or change the use of any land or building or carry out any development, unless such person has accordance with the regulations made in this behalf:
 Provided that it shall be lawful for any person to under take such development within the village abadi limits in accordance with the permission granted by the local panchayat so far as such permission is consistent with such draft scheme or schemes.
 (2) The provisions of Chapter —V! shall be applicable mutatis mutandis for the project or scheme approved under sub-section (4) of section 39.
+
+## Provision 41
+
 41. Lapse of Scheme.- If the Authority fails to implement the project or scheme approved under sub-section (4) of section 39 with in a period of five years from the date of publication thereof under sub-section (5) of section 39, it shall, on the expiration of the said period of five years, lapse.
 
 ## Provision 42
@@ -328,7 +352,13 @@ CHAPTER -VIII Acquisition and Disposal of Land agreement with any person for the
 ## Provision 45
 
 45. Power of State Government to acquire land.— (1) Where, on any representation from the Authority, it appears to the. State Government that in order to exercise any of its powers, or to carry out any of its projects or schemes or development programmes, it is necessary that any land in any part of the Jaipur Region should be acquired, the State Government may acquire the land 'under and in accordance with the provisions of the Land Acquisition Act, 1894 (Central Act 1 of 1894) *(2),(3), (4), (5) and (6) xxx
+
+## Provision 46
+
 46. * Possession to be made available to the Authority.- Where any land is taken possession of, the State Government shall make that land available to the Authority for the purpose of performing its functions, discharging its duties and exercising its powers. ‘147, 48, 49, 50, 51, 52 and 53 XXX
+
+## Provision 54
+
 54. Land to vest in the Authority and its disposal.- (1) Notwithstanding anything contained in the Rajasthan Land Revenue Act, 1956 (Rajasthan Act No. 15 of 1956), the land as defined in section 103 of that Act, excluding land referred to in sub-clause
 (ii) of clause (a) of the said section and nazul land placed at the disposal of a local authority under section 102 A of that Act in Jaipur Region shall, immediately after establishment of the Authority under section 2 of this Act, be deemed to have been ( S w e f. 1 .8 S 1 9 87) * Subs. by Sec. 3 of Raj. No. 30 of 1987 (w.e.f.01.08.1987). and on benaif of the State Government and nay use the same for the purposes of this Act and may dispose of the same by way of allotment, regularization or auction
 Provided that the Authority may dispose of any such land—
@@ -348,6 +378,18 @@ FINANCE, BUDGET AND ACCOUNTS
 **Citation candidates**
 
 - [[Provisions/rajasthan/1982-rajasthan-the-jaipur-development-authority-act-b3ae000eaf-7d47f94067f4#Provision 2]]
+
+## Provision 64
+
+64. Annual report.- The Authority shall prepare after the end of each year (ending on the 31° day of March), a report of its activities during the previous year and submit it to the State Government before the 30" day of September. The State Government shall cause to be laid on the table of the House of the State Legislature such annual
+CHAPTER —X
+POWERS TO LEVY CERTAIN CHARGES
+
+## Provision 65
+
+65. Power to levy certain charges.-The Authority shall levy at such rate and from Such date as the State Government may direct by notification in the Official Gazette, and in such manner as may be prescribed by the State Government in this behalf, the following charges, namely —
+(c) conversion charges for conversion of the use of land from residential purpose to commercial or any other purpose.
+Explanation —The expression "vacant land" used in this Chapter shall mean all land allotted or sold by the State Government, the Authority, or any local authority on lease hold basis or land owned or held otherwise and on which no building has been constructed or if any building has been constructed, the covered area is less than 1/5" of the total area of the land.
 
 ## Provision 66
 
@@ -407,6 +449,9 @@ Provided further that the Authority shall also be given due notice of such proce
 (c) admit, compromise or withdraw any claim made in any legal proceeding
 Provided that no withdraw from prosecution for an offence under this Act
 78. Immunity to Authority No suit, prosecution or other legal proceeding shall be maintainable against the Authority or any person acting under the direction of the Authority or the Chairmen, member or any officer or servant of the Authority, Executive Committee, other committees, any Functional Board or any body thereof in respect of anything lawfully and in good faith and with due care and attention done under this Act.
+
+## Provision 79
+
 79. Notice of suit against Authority.- (1) No suit shall be instituted against the Authority or any member thereof or any of its officers or other employees or any person acting under the directions of the Authority or any member or any officer or other employee of the Executive Committee, any Functional Board, Tribunal, any Committee or any bedy thereof, in respect of any act done or purporting to have been done in pursuance of this Act or any order, rule or regulation made thereunder till the expiration of two months from the date on which notice in writing has been left at the office or place of abode of the persons to be sued and unless such notice states explicitly the cause of action, the nature of relief sought, the amount of compensation claimed and the name and place of residence of the intending plaintiff and unless the plaint contains a statement that such notice has been left or delivered.
 (2) No suit such as is described in sub-section (1) shall, unless it is a suit for recovery of immovable property or for a declaration of title thereto, be instituted after the expiry of one year from the date on which the cause of action arises.
 (3) Nothing contained in sub-section (1) shall be deemed to apply to a suit in wich ine only relief claimed is an injunction of which the object would be defeated by giving of the notice or the postponement of the institution of the suit.
@@ -437,6 +482,9 @@ CHAPTER —xIl
 ## Provision 84
 
 84. Recovery of moneys due to the Authurity as arrears of land revenue.— Where any sum (noi being rent payable in respect of any premises of the Authority) payable to the Authority, whether under any agreement, express or implied or otherwise, howsoever, is not paid on or before the due date — DL and the claim is disputed, it shall be referred to the Tribunal which shall, after making such inquiry as it thinks fit and after giving to the person by whom the sum is alleged to be payable a reasonable opportunity of being heard, decide the question; and communicate forthwith its decision to the Authority. Any person aggrieved by the decision of the Tribunal may, within thirty days from the date of such decision, appeal to the Board of Revenue. The decision of the Board of Revenue shall be final and shall not be called determined to be due as arrears of land revenue.
+
+## Provision 85
+
 85. Power of entry.- (1) The Chairman and members of Authority, the Executive Committee, any other Committee, any Functional Board or any body thereof, the Jaipur Development Commissioner and officers and servants of the Authority authorized by him in this behalf with or without assistants or workmen, enter into or upon any land or building for the purposes of,—
 (a) making any enquiry, inspection, measurement or survey or taking levels of such land or building;
 (b) examination work under construction and ascertaining the course of sewers and drains;
@@ -468,10 +516,6 @@ CHAPTER —xIl
 ## Provision 87
 
 87. Officers and other erployees of the Authority to be public servants.— Every Officer and other employees of the Authority and every member of the Authority, Executive Committee, other committees, Functional Board and other bodies constituted under this Act, shall be deemed to be a public servant within the meaning of section 21 Of the Indian Penal Code, 1860 (Central Act No.XLV of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 88
 
@@ -510,10 +554,16 @@ Provided that no record relating to an order or a resolution shall be called for
 (b) all land vesting in, belonging to or placed at the disposal of the Authority
 (c) all liabilities which are enforceable against the Authority shall be enforceable against the State Government: and
 (d) for the purpose of carrying out any development which has not been fully carried out by the Authority and for the purpose of realising assets, properties, funds and dues referred to in clause (a), the functions of the Authority shall be discharged by the State Government.
+
+## Provision 99
+
 99. Barof jurisdiction of civil court.- (1) Save as otherwise provided in this Acct, decided by the Authority, Executive Committee, Jaipur Development Commissioner,
 (2) Save as otherwise expressly provided in this Act, an order passed or a direction given by the State Government to the Authority or an order passed or notice issued by the Authority under this Act shall be final and shall not be questioned in any suit or other legal proceeding.
 100. Application of Rajasthan Public Premises (Eviction of Un-authorized Occupants) Act, 1964 to the Authority with certain modifications.~ The Rajasthan Public Premises (Eviction of Unauthorized Occupants) Act, 1964 (Rajasthan Act No. 2 of 1965) shall apply, to premises vesting in, belonging to, or taken on lease by tine Authority as that Act applies in relation to public premises, subject to the following modification in the said Act, namely:—
 (a) in section 2 for clause (b), there shall be substituted the following clauses:— "(b) ‘authority’ means the Jaipur Development Authority established under the Jaipur Development Authority Act, 1982 and ‘Authority premises’ means anv premises; vesting in, belonging to or taken on lease by that "(a) appoint such officers, being Gazetted Officers of Government, or officers of equivalent rank of the Authority as it thinks fit to be estate officers of the purpose of this Act; and".
+
+## Provision 101
+
 101. Dissolution of the Urban Improve Trust, Jaipur and savings.-regulations and bye-laws made thereunder, as from the date of the constitution of the Authority for the Jaipur Region under this Act, hereinafter referred to as such Jaipur (hereinafter referred to as the Trust), and the Trust shall cease to
 (b) the Trust functioning in the area covered by the urban area of Jaipur, immediately before such constitution, shall stand diss Jlved; all land, buildings and other immovable properties (together with all interest of whatever nature and kind therein) situated in urban area of Jaipur and vested in the Trust for the purpose of carrying out or undertaking develcpment or improvement in such area, immediately before such constitution, shall pass on to and vest in the Authority so constituted; all stores, articles or other movable properties belonging to the Trust held by it for the purpose of carrying out or undertaking development or improvement in such area, immediately before such constitution, shall pass on to and vest in the Authority so established; all assessments, valuations, measurements or divisions made by the Trust in so far as they are not inconsistent with the provisions of this Act, continue and be deemed to have been made under the provisions of this Act, unless and until they are superseded by the any assessment, valuation, measurement or division made by the Authority; all plans, schemes for the development or improvement of any area declared as the urban area of Jaipur and prepared under the said Act, shall in so far as they are not inconsistent with the provisions of this Act, be deemed tc nave all records and papers belonging to the Trust and relating io the development relating thereto, as are referred to in clause(f) shall vest in and stand every officer or servant serving under the Trust immediately before such transferred temporarily for a period of six months to the Authority within which period until otherwise extended by it, the Authority shall, after their screening in such manner as may be determined by regulations, absorb them in the service of the Authority on such posts and with such designations, as the Authority may determine. The Officers and servants so absorbed in the service of the Authority may hold office by the same tenure, at the same hold unless and until such tenure, remuneration and terms and conditions are duly altered by the Authority. Such of the officers and servants who are not absorbed by the Authority under its service shall be deemed to be surplus officers and servants of the Trust and shall be absorbed by the State Government in the service of any local authority or other authority as the State Government may deem fit, on such posts, with such designations on such salary and allowances and on such terms and conditions of service, as may be prescribed but they shall not be absorbed on posts on terms, which are less advantageous to them in the matter of salary and allowances:
 (i) any service rendered by any officers or servant so absorbed before such constitution shall be deemed to be service rendered under the Authority; and

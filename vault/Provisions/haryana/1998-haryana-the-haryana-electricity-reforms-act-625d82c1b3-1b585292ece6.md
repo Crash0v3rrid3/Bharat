@@ -181,11 +181,6 @@ PROCEEDINGS, POWERS AND FUNCTIONS OF THE COMMISSION
 PART IV
 POWERS OF THE STATE GOVERNMENT
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 76]]
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 12
 
 12. General powers of the State Government.—(1) The State Government shall have the power to issue policy directions on matters concerning electricity in the State including the overall planning and coordination. All policy directions shall be issued by the State Government consistent with the objects sought to be achieved by this Act and accordingly shall not adversely affect or interfere with the functions and powers of the Commission including but not limited to determination of the structure of tariffs for supply of electricity to various classes of consumers.
@@ -334,10 +329,6 @@ Provided that, before applying for such consent, the licensee shall give not les
 (a) the holder of a supply licence which permits the holder of such licence to supply energy to other licensees for distribution by them; and
 (b) any person or Generating Company with the consent of the Commission.
 (5) Any agreement relating to any transaction of the nature described in sub-sections (1), (2) (3) or (4) unless made with, or subject to such consent as aforesaid, shall be void.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d]]
 
 ## Provision 22
 

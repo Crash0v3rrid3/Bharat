@@ -56,10 +56,6 @@ Explanation.—The term “eating house” shall have the same meaning as assign
 Explanation.–The term “eating house” shall have the same meaning as assigned to it in clause (5A) of section 2 of the Maharashtra Police Act (XXII of 1951).”. Vide Maharashtra Act 60 of 2018, s. 3. Rajasthan Insertion of new section 4A, Central Act No. 34 of 2003.-after the existing section 4 and before the existing section 5 of the principal Act, the following shall be inserted, namely:— “4A. Prohibition of hookah bar.—Notwithstanding anything contained in this Act, no person shall, either on his own or on behalf of any other person, open or run any hookah bar in any place including the eating house.
 Explanation.—The term ‘eating house’ means any place where food or refreshment of any kind is provided for visitors or sold for consumption therein.”. Vide Rajasthan Act 1 of 2020, s. 3.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1951-gujarat-the-gujarat-police-act-9f2690723c-69ba03e16802#Provision 2]]
-
 ## Provision 5
 
 5. Prohibition of advertisement of cigarettes and other tobacco products.—(1) No person engaged in, or purported to be engaged in the production, supply or distribution of cigarettes or any other tobacco products shall advertise and no person having control over a medium shall cause to be advertised cigarettes or any other tobacco products through that medium and no person shall take part in any advertisement which directly or indirectly suggests or promotes the use or consumption of cigarettes or any other tobacco products.

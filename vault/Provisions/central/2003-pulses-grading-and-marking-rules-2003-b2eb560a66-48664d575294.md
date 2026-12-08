@@ -11,6 +11,19 @@ Original: [[Statutes/central/2003-pulses-grading-and-marking-rules-2003-b2eb560a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, animation ud ccnneneeme-t.- (1) These rules may be called the Pulses Gmding and Marking Rules, 2003. M m o lin o a n ( n 2 g ' ) a s ’h in T a e h s d e e o i y k lu s s o h r a a E l u l r r a v u p u e p m s ly c l h e to n b s w. L h i o n l o e n r, ), h P A u h s rh a h s a e e r d / o T h a u r n s r d (C ra I a m d ja i ‘ z n n t u u u s s s ke c d K aj f e a o n i r t ) m h, ) K, o a f b M u p a li u s l c o s h e o a s ra n U e u n C rd s i ( c P e m h r a n s a le e ri o n e l t t n i a n s rn M n m oe L u n n in c g n h o ), o L r C in h L a e n n n ) a s, R - a B jm e a n f g l’ a h l as g e r o a lu n s i{C vu ic lg e a r ri a s) r, ie L ti o n b u i m aW L ig in n n a ) s, incn M si a s t ) k. i/ MothiPhaseolus wonitifolins), Peas(?isum nrvense), (3} They shall come into force from the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.- In these rules, unless the context otherwise requires,-
+(3) "Agricultural Marketing Adviser" means the Agricralnzrnl Marketing Adviser to the Government of India»
+(b) "Authorised packer" means a person or a body or“ persons who has been granted a certificate of authorisation to grsde and mark the pulses in swordance with the grade standards and procedure prescribed under these rules;
+(c) "Certificate of Authorisation" means a certificate issued under the provisions of the General Grading and Marking Rules, i988 authorising a person or a body of persons to grade and mark pulses with the grade designation mark;
+(6) “General Grading and Marking Rules" means the General (lra'a'ing and Marking Rules, I made under seen‘rm 3 cfthe Agricultural Produce {Grading and Marking) Act, l937 (l of 1937);
+(e) "Grade designation mark“ means tile Agmarlr firsignia referred to in rule 5. {0 "Schedule” means a Schedule appended to these rules.
+
 ## Provision 3
 
 3. Grade deslytafions:- The Grade dnignations: indicate the quality of pulses shall he as serum in column I ofSchedule I! to XIXI gi. ve Q n u a a g li x ty iu:— st e F a o ch r t g h r e ad p e ur d p e o s s i e gn o a f ti t o h n ese fr r o u m les c, ol t u h m e n qua t l o ity a o n f d S g c m he c d r u a l l es re - qu II ir, e V m, en V ts III o, f X pu,X ls l e I s,X s l h e a, ll X be V, as X s V u I c I h, XVIII, XIX and from column 2 to 9 of Schedules HI, EV, VI, VII, 1X. XI, XIV and XVI respectively,

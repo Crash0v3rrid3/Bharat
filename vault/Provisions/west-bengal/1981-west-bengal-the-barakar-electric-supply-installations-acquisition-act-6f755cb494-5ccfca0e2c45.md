@@ -27,10 +27,6 @@ Explanation.—"Generating station" shall have the same meaning as in the Electr
 (j) "property" means the Barakar Electric Supply Installations and the right, title and interest of the owner in relation to such installations;
 (k) words and expressions used but not defined in this Act and defined in the Indian Electricity Act, 1910 or the Electricity(cid:9) 9 of. (Supply) Act, 1948 shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Barakar Electric Supply Installations to vest in the State Government.—(1) On and from the appointed day, the Barakar Electric Supply Installations and the right, title and interest of the owner in relation to such installations shall, by virtue of this Act, stand transferred to, and vest absolutely in, the State Government.

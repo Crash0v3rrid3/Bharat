@@ -85,13 +85,7 @@ ESTABLISHMENT AND MANGEMENT OF THE DEPOSIT INSURANCE CORPORATION
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 36A]]
 - [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 15]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Statutes/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a]]
 
 ## Provision 3
 
@@ -161,10 +155,6 @@ CORPORATION TO DEPOSITORS
 
 11. Registration of new banking companies.—The Corporation shall register every new banking company as an insured bank as soon as may be after it is granted a licence under section 22 of the Banking Regulation Act, 1949 (10 of 1949), ***
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 11A
 
 11A. Registration of Regional Rural Banks.—The Corporation shall register every Regional Rural Bank, before the expiry of thirty days from the date of its establishment.
@@ -187,11 +177,6 @@ CORPORATION TO DEPOSITORS
 (2) The provisions of clauses (a), *** (c), (d) and (h) of sub-section (1) shall apply to a corresponding new bank as they apply to a banking company.
 (3) The provisions of clauses (a), *** (c), (d) and (h) of sub-section (1) shall apply to a Regional Rural Bank as they apply to a banking company.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 36A]]
-
 ## Provision 13A
 
 13A. Registration of co-operative banks.—(1) No co-operative bank shall be registered under this section unless it is an eligible co-operative bank.
@@ -203,17 +188,9 @@ CORPORATION TO DEPOSITORS
 Provided that a bank referred to in clause (b) shall not be so registered if it has been informed by notice in writing by the Reserve Bank that such a licence cannot be granted to it.
 (iii) every co-operative bank which has come into existence after the commencement of the Deposit Insurance Corporation (Amendment) Act, 1968 (56 of 1968), as a result of the division of any other co-operative society carrying on business as a co-operative bank, or the amalgamation of two or more co-operative societies carrying on banking business, at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965), or at any time thereafter, within three months of its having made an application for a licence under the said section;
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 13B
 
 13B. Registration of defunct co-operative banks.—Every co-operative bank being a defunct co-operative bank at the commencement of the Deposit Insurance Corporation (Amendment) Act, 1968 (56 of 1968), by reason of sub-clause (vii) or Sub-clause (viii) of clause (ff) of section 2 shall, unless it becomes a defunct co-operative bank under any other sub-clause of that clause, be registered by the Corporation as an insured bank as soon as may be after the termination of the order of moratorium, or as the case may be, the rejection or dismissal of the application for its winding up provided it is an eligible co-operative bank and it either holds a licence granted under section 22 of the Banking Regulation Act, 1949 (10 of 1949), or having applied for such licence in accordance with that section, has not been informed by notice in writing by the Reserve Bank that a licence cannot be granted to it.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
 
 ## Provision 13C
 
@@ -227,11 +204,6 @@ Provided that a bank referred to in clause (b) shall not be so registered if it 
 (g) if in respect of it any scheme of compromise or arrangement or of reconstruction has been sanctioned by a competent authority and the said scheme does not permit the acceptance by it of fresh deposits; or
 (h) if it has been amalgamated with any other co-operative society; or
 (i) if it ceases to be an eligible co-operative bank, that is, if the law for the time being governing such co-operative bank does not provide for all or any of the matters referred to in clause (gg) of section 2.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 36A]]
 
 ## Provision 13D
 
@@ -247,10 +219,6 @@ Provided that a bank referred to in clause (b) shall not be so registered if it 
 (2) Without prejudice to the provisions of any other law for the time being in force, a co-operative bank shall, for the purpose of clause (e) of sub-section (1), be deemed to be unable to pay its debts:—
 (i) if, on the basis of the returns, statements or information furnished to the Reserve Bank under or in pursuance of the provisions of the Banking Regulation Act, 1949 (10 of 1949), the Reserve Bank is of opinion that the co-operative bank is unable to pay its debts; or
 (ii) if the co-operative bank has refused to meet any lawful demand made at any of its offices or branches within two working days, if such demand is made at a place where there is an office, branch or agency of the Reserve Bank, or within five working days if such demand is made elsewhere and, in either case, the Reserve Bank Certifies in writing that the co-operative bank is unable to pay its debts.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 11]]
 
 ## Provision 14
 
@@ -460,10 +428,6 @@ MISCELLANEOUS
 (3) When an inspection or investigation has been made under this section, the Reserve Bank shall furnish a copy of its report to the Corporation and neither the bank nor the credit institution, as the case may be, inspected or investigated, nor any other bank or credit institution shall be entitled to be furnished with a copy of such report.
 (4) Notwithstanding anything contained in any law for the time being in force, no court, Tribunal or other authority shall compel the production or disclosure of a report under this section or of information or material gathered during the course of an inspection or investigation under this section.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 35]]
-
 ## Provision 37
 
 37. Corporation to furnish information to Reserve Bank.—The Corporation shall, one a request in writing from the Reserve Bank, furnish to it within such time as may be specified by the Reserve Bank, such statement and information relating to the business or affairs of the Corporation or of an insured bank as the Reserve Bank may consider necessary or expedient.
@@ -501,10 +465,6 @@ MISCELLANEOUS
 43A. Powers of Reserve Bank not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Reserve Bank under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 44
 

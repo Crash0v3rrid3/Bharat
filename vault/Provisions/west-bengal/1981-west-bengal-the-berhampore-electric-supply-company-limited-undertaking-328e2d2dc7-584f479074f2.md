@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) "undertaking" means the electric supply undertaking of the Berhampore Electric Supply Company Limited held under the Berhampore Electric Licence, 1928 granted under the Indian Electricity Act, 1910; of.
 (h) words and expressions used but not defined in this Act, and defined in the Indian Electricity Act, 1910 or the Electricity of. (Supply) Act, 1948 shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Undertaking to vest in the State Government.—(1) Notwithstanding anything in any other law for the time being in force or in any contract, on and from the appointed day the undertaking shall, by virtue of this Act, stand transferred to, and vest in, the State Government.

@@ -11,6 +11,11 @@ Original: [[Statutes/central/2014-the-coinage-of-one-hundred-twenty-five-rupees-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Coinage of One Hundred Twenty Five Rupees and Five Rupees Coins to mark the Occasion of 125TH BIRTH ANNIVERSARY OF JAWAHARLAL NEHRU Rules, 2014.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Denomination of coins.- The coins of the following denominations shall also be coined at the Mint for issue under the authority of the Central Government to commemorate the occasion of “125TH BIRTH ANNIVERSARY OF JAWAHARLAL NEHRU”, namely:—

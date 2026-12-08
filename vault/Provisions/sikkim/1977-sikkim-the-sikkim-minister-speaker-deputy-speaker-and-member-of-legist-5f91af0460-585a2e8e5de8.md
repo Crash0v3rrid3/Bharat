@@ -42,6 +42,9 @@ MEMBERS OF THE LEGSLATIVE ASSEMBLY (SALARIES AND ALLOWANCES) AMENDMENT ACT, 1986
 2. Speaker Rs,3,500/- Rs. 500/-
 3. Minister Rs. 3,000/- Rs. 500/-4..Deputy Speaker Rs. 3,000/- Rs. 500/-
 5. Minister of State: Rs. 2,500/- Rs.300/-
+
+## Provision 6
+
 6. Deputy Minister Rs. 2,200/~ Rs. 250/-" B. R. PRADHAN, Secretary to the Govt. of Sikkim, Law Department. (F. No. 16 (l1)/LD/f917j: ) . " ) •.. ~~.•.,"!~': " SIKKIM PUBLISHED BY AlITHORffY ------ --_._-,---- -------_._--- ---- -~~~-. ---....~'"'.. Ganatok Thursday, March 15, 1990 N SIKKIM LlGISLATIVI:: ASSEMBLY SECRETARIAT GANGTOl(
 NOTIFICATION Dated Gangtok, the 5th March, 990. T T or In pursuance of Rule 75 of the Rules Procedure and Conduct of Business in the Sikkirn Legisl.•-:~vc Assembly, the Speaker has been pleased to order the pre-publication of the following Bill:-THE SIKKIM MINISTERS, SPEAKER, DEPUTY SPEAKER" AND MEMBERS Of THE LEGISLA ASSEMBLY (SALARIES AND ALLOWANCES) AMENDMENT BILL, 199 (131LL NO. I OF ) A BILL further to.1111l:ndthe Sikkim Ministers, Speaker, Deputy Speaker and Members of the Legislative Acceillbly (Salarics and Allowances) Act,. Be it enacted hy the Legisktive As~;cl11bl)'of Sikkim in the Forty-First YeM of the Repuhlic of India as lo llo ws:-Short title and I, (1) This Act Imy be caller t:he Sikkim Ministers, Speaker, Deputy comlJJencement Speaker and Members of' the Legislative Assembly (Salaries and Allowallces) Amendment Bill, J.
 (2) lt shall he: dCCI1led to have corne into force with eflect from the St (. )' of" December. 1989. c:I A~JelJdment. In thc S'il<kil11Ministcrs, Speakel, Deputy Speaker and Members section. of the Legislative Assembly (Salaries anc Allowances) Act,, in sub-section (2) of section 4, "r the wends "four hundred rupees" the words '<three thousand nl)ccs" shal be substituted. 2

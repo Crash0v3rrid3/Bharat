@@ -49,14 +49,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 INCORPORATION, CAPITAL, MANAGEMENT AND BUSINESS
 
-**Citation candidates**
-
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 3]]
-- [[Provisions/central/1989-the-small-industries-development-bank-of-india-act-48c5cce734-4722760227e6#Provision 3]]
-- [[Provisions/central/2021-the-national-bank-for-financing-infrastructure-and-development-act-913968f2f1-7ce27d8d8e0c#Provision 29]]
-- [[Statutes/central/2021-the-national-bank-for-financing-infrastructure-and-development-act-913968f2f1-7ce27d8d8e0c]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Reserve Bank.—(1) A bank to be called the Reserve Bank of India shall be constituted for the purposes of taking over the management of the currency from the Central Government and of carrying on the business of banking in accordance with the provisions of this Act.
@@ -80,23 +72,6 @@ INCORPORATION, CAPITAL, MANAGEMENT AND BUSINESS
 (2) Subject to any such directions, the general superintendence and direction of the affairs and business of the Bank shall be entrusted to a Central Board of Directors which may exercise all powers and do all acts and things which may be exercised or done by the Bank.
 (3) Save as otherwise provided in regulations made by the Central Board, the Governor and in his absence the Deputy Governor nominated by him in his behalf, shall also have powers of general superintendence and direction of the affairs and the business of the Bank, and may exercise all powers and do all acts and things which may be exercised or done by the Bank.
 
-## Provision 8
-
-8. Composition of the Central Board, and term of office of Directors.— (1) The Central Board shall consist of the following Directors, namely:—
-(a) a Governor and not more than four Deputy Governors to be appointed by the Central Government;
-(b) four Directors to be nominated by the Central Government, one from each of the four Local Boards as constituted by section 9;
-(c) ten Directors to be nominated by the Central Government; and
-(d) one Government official to be nominated by the Central Government.
-(2) The Governor and Deputy Governors shall devote their whole time to the affairs of the Bank, and shall receive such salaries and allowances as may be determined by the Central Board, with the approval of the Central Government:
-Provided that the Central Board may, if in its opinion it is necessary in the public interest so to do, permit the Governor or a Deputy Governor to undertake, at the request of the Central Government or any State Government, such part-time honorary work, whether related to the purposes of this Act or not, as is not likely to interfere with his duties as Governor or Deputy Governor, as the case may be:
-Provided further that the Central Government may, in consultation with the Bank, appoint a Deputy Governor as the Chairman of the National Bank, on such terms and conditions as that Government may specify.
-(3) A Deputy Governor and the Director nominated under clause (d) of subsection (1) may attend any meeting of the Central Board and take part in its deliberations but shall not be entitled to vote:
-Provided that when the Governor is, for any reason, unable to attend any such meeting, a Deputy Governor authorised by him in this behalf in writing may vote for him at that meeting.
-(4) The Governor and a Deputy Governor shall hold office for such term not exceeding five years as the Central Government may fix when appointing them, and shall be eligible for re-appointment. A Director nominated under clause (c) of sub-section (1) shall *** hold office for a period of four years and shall be eligible for reappointment:
-Provided that any such Director shall not be appointed for more than two terms, that is, for a maximum period of eight years either continuously or intermittently. A Director nominated under clause (d) of sub-section (1) shall hold office during the pleasure of the Central Government.
-(5) No act or proceeding of the Board shall be questioned on the ground merely of the existence of any vacancy in, or any defect in the constitution of, the Board. * * * * *
-(7) A retiring Director shall be eligible for re-nomination.
-
 ## Provision 9
 
 9. Local Boards, their constitution and functions.—(1) A Local Board shall be constituted for each of the four areas specified in the First Schedule and shall consist of five members to be appointed by the Central Government to represent, as far as possible, territorial and economic interests and the interests of co-operative and indigenous banks.
@@ -115,10 +90,6 @@ Provided that any such member shall not be appointed for more than two terms, th
 (e) is a Director of banking company within the meaning of clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949), or of a co-operative bank.
 (2) No two persons who are partners of the same mercantile firm, or are Directors of the same private company, or one of whom is the general agent of or holds a power of procuration from the other, or from a mercantile firm of which the other is a partner, may be Directors or members of the same Local Board at the same time.
 (3) Nothing in clause (a), clause (d) or clause (e) of sub-section (1) shall apply to the Governor, or to a Deputy Governor or to the Director nominated under clause (d) of sub-section (1) of section 8.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 
 ## Provision 11
 
@@ -519,13 +490,6 @@ Explanation.—In this sub-section the expression “value” means the real or 
 (6A) In considering whether a State co-operative bank or a regional rural bank should be included in or excluded from the Second Schedule, it shall be competent for the Bank to act on a certificate from the National Bank on the question whether or not a State co-operative bank or a regional rural bank, as the case may be, satisfies the requirements as to paid-up capital and reserves or whether its affairs are not being conducted in a manner detrimental to the interests of its depositors.
 (7) The Bank may, for such period and subject to such conditions as may be specified, grant to any scheduled bank such exemptions from the provisions of this section as it thinks fit with reference to all or any of its offices or with reference to the whole or any part of its assets and liabilities.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 35]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 43
 
 43. Publication of consolidated statement by the Bank.—The Bank shall cause to be published each fortnight a consolidated statement showing the aggregate liabilities and assets of all the scheduled banks together, based on the returns and information received under this Act or any other law for the time being in force.
@@ -546,11 +510,6 @@ Explanation.—In this sub-section the expression “value” means the real or 
 CHAPTER IIIA
 COLLECTION AND FURNISHING OF CREDIT INFORMATION
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 45A
 
 45A. Definitions.—In this Chapter, unless the context otherwise requires,—
@@ -566,11 +525,6 @@ COLLECTION AND FURNISHING OF CREDIT INFORMATION
 (iii) the guarantee furnished by a banking company for any of its customers or any class of its customers; - - ).
 (iv) the means, antecedents, history of financial transactions and the creditworthiness of any borrower or class of borrowers;
 (v) any other information which the Bank may consider to be relevant for the more orderly regulation of credit or credit policy.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
 
 ## Provision 45B
 
@@ -736,11 +690,6 @@ Provided that if, in the opinion of the Bank, any delay will be detrimental to t
 (8) Notwithstanding anything contained in any other law for the time being in force or in any contract, no person shall be entitled to claim any compensation for the loss or termination of his office.
 (9) The Administrator referred to in sub-section (2) shall vacate office immediately after the Board of Directors of the non-banking financial company has been reconstituted.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Statutes/central/1982-the-chit-funds-act-84f0d72c3d-cb55ad56c015]]
-
 ## Provision 45J
 
 45J. Bank to regulate or prohibit issue of prospectus or advertisement soliciting deposits of money.—The Bank may, if it consider necessary in the public interest so to do, by general or special order,—
@@ -845,10 +794,6 @@ Explanation. — For the purposes of this section, —
 (vii) investment in equity shares of twenty per cent. and above in the entity;
 (b) “Accounting Standards” means the Accounting Standards notified by the Central Government under section 133, read with section 469 of the Companies Act, 2013 (18 of 2013) and sub-section (1) of section 210A of the Companies Act, 1956 (1 of 1956).
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 469]]
-
 ## Provision 45NB
 
 45NB. Disclosure of information.—(1) Any information relating to a non-banking financial company,—
@@ -891,10 +836,6 @@ Provided that nothing contained in this sub-section shall effect the right or cl
 Provided that where any decree order, certificate or other authority from a court of competent jurisdiction relating to such deposit is produced before a non-banking institution, the non-banking institution shall take due note of such decree, order, certificate or other authority.
 CHAPTER IIIC
 PROHINITION OF ACCEPTANCE OF DEPOSITS BY UNINCORPORATED BODIES
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 45ZA]]
 
 ## Provision 45R
 
@@ -944,10 +885,6 @@ CHAPTER IIID REGULATION OF TRANSACTIONS IN DERIVATIVES, MONEY MARKET INSTRUMENTS
 Provided that the directions issued under this sub-section shall not relate to the procedure for execution or settlement of the trades in respect of the transactions mentioned therein, on the Stock Exchanges recognised under section 4 of the Securities Contracts (Regulation) Act, 1956(42 of 1956).
 (2) The Bank may, for the purpose of enabling it to regulate agencies referred to in sub-section (1), call for any information, statement or other particulars from them, or cause an inspection of such agencies to be made.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-
 ## Provision 45X
 
 45X. Duty to comply with directions and furnish information.—It shall be the duty of every director or member or other body for the time being vested with the management of the affairs of the agencies referred to in section 45W to comply with the directions given by the Bank and to submit the information or statement or particulars called for under that section.
@@ -977,9 +914,6 @@ MONETARY POLICY
 **Citation candidates**
 
 - [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45U]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 
 ## Provision 45Z
 
@@ -1212,11 +1146,6 @@ Explanation.—The word “capital” means, in relation to the Unit Trust, the 
 (a) shall not extend to an International Financial Services Centre set up under sub-Section (1) of Section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-Section (1) of Section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
-
 ## Provision 58
 
 58. Power of the Central Board to make regulations.—(1) The Central Board may, with the previous sanction of the Central Government, by notification in the Official Gazette, make regulations consistent with this Act to provide for all matters for which provision is necessary or convenient for the purpose of giving effect to the provisions of this Act.
@@ -1395,270 +1324,6 @@ SCHEDULED BANKS AbhyudayaCo-operativeBankLtd.,Bombay. AhmednagarSahakari Bank Lt
 5. “Cauvery Grameena Bank, Mysore (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
 6. “Cauvery KalpatharuGrameena Bank, Mysore, Karnataka” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
 7. Included by RBI Notification No. RPCD.CO. RRB. No. 55/03.05.100/2013-14, dated 14th November, 2013.
-8. Subs. by Notification No. DBOD. No. PSBD. 390/16-01/130/2005-06, dated 21st October, 2005, for “Centurion Bank Limited”. * Ed.-"Centurion Bank of Punjab" has been merged with HDFC Bank with effect from 23rd May, 2008.
-9. “ChaitanyaGrameena Bank, Tenali, Guntur (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-10. “Chambal KshetriyaGramin Bank, Morena (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-11. “ChamparanKshetriyaGramin Bank, Motihari (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-12. “ChandrapurGadchiroliGramin Bank, Chandrapur (Maharastra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-13. “Charminar Co-operative Urban Bank Ltd., Hyderabad (Andhra Pradesh)” omitted by Notification No. F. No. UBD/CO/BSD III/12.24.013/2011-12, dated 24th November, 2011.
-14. “CharotarNagrikSahakari Bank Ltd., Anand (Gujarat)” excluded by Notification No. UBD. CO. BSD (SCB) 12.03.208/2003-04, dated 11th August, 2003. ChattisgarhRajyaSahakari Bank Maryadit, Raipur. Chhattisgarh RajyaGramin Bank, Raipur, Chhattisgarh. Chinatrust Commercial Bank (22-6-1996). Citi Bank N.A. City Union Bank Ltd. Commerce Bank AG (1996). Commercial Bank of Korea Ltd. (10-5-1997). Commonwealth Bank of Australia. Comptoir National D’ Escompte de Paris. Corporation Bank. Credit Agricale Corporate Investment Bank. Credit Suisee A.G. DBS Bank Limited.
-1. “ChattrasalGramin Bank, Orai (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-2. “Chhattisgarh Gramin Bank, Raipur, Chhattisgarh” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th Mav, 2014. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7430/03.05.100/2008-09, dated 27th January, 2009.
-3. Included by RBI Notification No. RPCD.RCB. BC No. 34/07.04.007/2013-14, dated 16th September, 2013.
-4. Included by RBI Notification No. RPCD.CO. RRB. BC No. 98/03.05.100/2013-14, dated 8th May, 2014.
-5. “Chhindawara - SeoniKshetriyaGramin Bank, Chhindawara (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-6. “Chikmagalur-KodaguGrameena Bank, Chikmagalur, Karnataka” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013.
-7. “ChitradurgaGramin Bank, Chitradurga (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-8. Included by RBI Notification No. DBOD.IBD. No. 16082/23.13.127/2009-10, dated 19th March, 2010.
-9. “The Co-operative Bank of Ahmedabad Ltd., Ahmedabad”, excluded by Notification No. UBD/CO/BCD/01/12.22.040 /2005-2006, dated 20th June, 2006.
-10. Subs. by RBI Notification No. 16813/23.13.025/2009-10, dated 31st March, 2010, for “Calyon Bank”. Earlier the words “Calyon Bank” were substituted by Notification No. Ret. BC. No. 2/ 12.06.063/2004-05, dated 6th July, 2004, for the words “Credit Agricale Indosuez”.
-11. “Credit Lyonnais Bank” excluded by Notification No. Ret. BC. No. 1/12.06.115/2004-05, dated 6th July, 2004.
-12. Included by Notification No. DBOD.IBD. No. 13983/23.03.025/2010-11, dated 8th March, 2011.
-13. “Cuttack Gramya Bank, Cuttack (Orissa)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 95/03.05.100/2013-14, dated 9th April, 2014.
-14. Subs. by Notification No. BC. 29/12.06.096/2003-04, dated 6th October, 2003, for “Development Bank of Singapore Limited 1995”.
-15. “Damoh-Panna-SagarKshetriyaGramin Bank, Damoh (Madhya Pradesh)” excluded by RIM Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. Deccan Grameena Bank, Rangareddy (Andhra Pradesh). Dena Bank, Bombay. Dena Gujarat Gramin Bank, Gandhi Nagar (Gujarat). Deutsche Bank A.G. (1988). Development Co-operative Bank Ltd., Bombay (1995). Development Credit Bank Limited (1995). Dhanalakshmi Bank Ltd.; Trichur. Eastern Bank. EllaquaiDehati Bank, Srinagar (Jammu & Kashmir). Emirates Commercial Bank Ltd. European Asian Bank. FaridkotBhatindaKshetriyaGramin Bank, Bhatinda (Punjab).
-1. Included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-2. “Devi PatanKshetriyaGramin Bank, Gonda, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-3. “DewasShajapurKshetriyaGramin Bank, Dewas (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-4. Subs. by Notification No. DBOD.PSBD. 7516/16.01.061/2010-11, dated 3rd November, 2010, for “The Dhanalakshmi Bank Limited”.
-5. “DhenkanalGramya Bank, Dhenkanal (Orissa)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-6. “Dresdner Bank AG” excluded by Notification No. IBS 61 / 3-13-063/2002-2003, dated 21st September, 2002.
-7. “Dungarpur-BanswaraKshetriyaGramin Bank Dungarpur (Rajasthan)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-8. “Durg-RajanandgaonGramin Bank, Rajanandgaon, Chhattisgarh” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th May, 2014.
-9. “EtahGramin Bank, Etah (Uttar Pradesh)" excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-10. “EtawahKshetriyaGramin Bank, Etawah (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011.
-11. “FaizabadKshetriyaGramin Bank, Faizabad, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-12. “Farook College Employees' Co-operative Society Ltd.,” ceased to be a Co-operative Bank, vide Notification No. 4BD. BR. 128/16.43.300/95-96, dated 1st September, 1995.
-13. “FarrukhabadGramin Bank, Farrukhabad (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. Federal Bank Ltd.,Alwaye. Fuji Bank Limited (20-7-1996). Gadodia Bank, Bombay. General Bank of Netherlands. Goa State Co-operative Bank Ltd. (1994). Gramin Bank of Aryavart, Lucknow, Uttar Pradesh. Grindlays Bank P.L.C. Gujarat State Co-operative Bank Ltd., Ahmedabad. Gurgaon Gramin Bank, Gurgaon (Haryana).
-1. “FatehpurKshetriyaGramin Bank, Fatehpur, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-2. “The Ganesh Bank of Kurundwad Ltd.” excluded by Notification DBOD. No. PSBD.2915/ 16.01.103/2006-07, dated 26th September, 2006 (w.e.f. 21-10-2006).
-3. “Ganga Yamuna Gramin Bank, Dehradun (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-4. “Gaur Gramin Bank, Malda (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-5. “GiridihKshetriyaGramin Bank, Giridih (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-6. “The Global Trust Bank Ltd.” excluded by Notification DBOD. No. PSBS.BC.42116. 01.129/ 2004-05, dated 15th September, 2004 (w.e.f. 20-11-2004).
-7. “Godavari Grameena Bank, Rajahmundry (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-8. “Golconda Gramin Bank, Hyderabad (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. “Gomati Gramin Bank, Jaunpur (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-10. “GopalganjKshetriyaGramin Bank, Gopalganj (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-11. “Gorakhpur KshetriyaGramin Bank, Gorakhpur, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-12. Included by RBI Notification No. RPCD.CO. RRB. No. 55/03.05.100/2013-14, dated 14th November, 2013.
-13. “Gurdaspur Amritsar KshetriyaGraminVikas Bank, Gurdaspur (Punjab)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-14. “Gwalior DatiaKshetriyaGramin Bank, Datia (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010. HDFC Bank Ltd. (1995). Habib Bank Ltd. Hardoi-UnnaoGramin Bank, Hardoi (Uttar Pradesh). Haryana Gramin Bank, Rohtak (Haryana). Haryana State Co-operative Bank Ltd., Ambala City, with Headquarters at Chandigarh. Himachal Pradesh Gramin Bank Mandi, Himachal Pradesh. Hindustan Commercial Bank Ltd., Cawnpore. Hongkong and Shanghai Banking Corporation. HSBC Bank Oman S.A.O.G. ICICI Bank Ltd. IDBI Bank Limited. Indian Bank, Madras. Indian Mercantile Co-operative Bank Ltd., 26-A, Cantonment Road, Lucknow-226001 (Uttar Pradesh) (w.e.f. 3-11-2001). Indian Overseas Bank, Madras.
-1. “HadotiKshetriyaGramin Bank, Kota, Rajasthan” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-2. “Hamil Bank” excluded by Notification IBS. 571/23.13.086/99-2000, dated 28th August, 1999. Earlier Hamil Bank was inserted by Notification No. DBOD. No. 2090/23.13.086/96-97, dated 12th June, 1997.
-3. Included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-4. “Haryana KshetriyaGramin Bank, Bhiwani (Haryana)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-5. “HazaribaghKshetriyaGramin Bank, Hazaribagh (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-6. Included by RBI Notification No. RPCD.CO. RRB. No. 55/03.05.100/2013-14, dated 14th November, 2013.
-7. “Himachal Gramin Bank, Mandi, Himachal Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-8. “HindonGramin Bank, Ghaziabad (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 95/03.05.100/2013-14, dated 9th April, 2014.
-9. “Hissar-SirsaKshetriyaGramin Bank, Hissar (Haryana)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-10. “Howrah Gramin Bank, Howrah (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 95/03.05.100/2013-14, dated 9th April, 2014.
-11. Subs. by RBI Notification No. DBOD.IBD. No. 4591/23.13.030/2012-13, dated 26th September, 2012, for “Oman International Bank S.A.O.G.”.
-12. Subs. by Notification DBOD.BP.BC.No. 21.01.002/2007-08, dated 16th May, 2008, for "Industrial Development Bank of India Limited" (w.r.e.f. 7-5-2008).
-13. Included by Notification No. UBD.10.BR./16-05.00/2001-2003, dated 26th September, 2001.
-14. “Indore-Ujjain KshitriyaGramin Bank, Ujjain (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. ING Vyasa Bank Ltd., Bangalore City. IndusInd Bank Limited (1994). International Nederlanden Bank N.V. (1994). JalgaonJantaSahakari Bank Ltd., Jalgaon (Maharashtra) (w.e.f. 29-1-2000). Jammu and Kashmir Bank Ltd., Srinagar. J & K Grameen Bank, Jammu & Kashmir. JanakalvanSahakari Bank Ltd., Chembur, Mumbai (1998). Janalaxmi Co-operative Bank Ltd., Nashik (Maharashtra) (w.e.f. 29-1-2000) JanataSahakari Bank Ltd., Pune. Jharkhand Gramin Bank, Ranchi (Jharkhand). JP Morgan Chase Bank National Association. JSC VTB Bank. Ka Bank NongkyndongRiKhasiJaintia (Meghalaya) (1981).
-1. “ING Bank NV” excluded by Notification No. IBD.616/23.13.017/2005-06, dated 28th October, 2005.
-2. Subs. by Notification No. PSBS.596/16.01.077/2002-03, 21st November, 2002, for "ING Vyasa Bank"
-3. “Jaipur NagaurAnchalikGramin Bank, Jaipur (Rajasthan)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-4. “Jaipur TharGramin Bank, Jaipur (Rajasthan)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 77/03.05.100/2013-14, dated 27th January, 2014. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd 'SCeDpte. mber, 2008.
-5. “Jammu Rural Bank, Jammu (Jammu & Kashmir)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011.
-6. Included by RBI Notification No. RPCD.CO. RRB. No. 11377/3.5.100/2010-11, dated 31st March, 2011.
-7. “Jamnagar Gramin Bank, Jamnagar (Gujarat) (1978)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-8. “JamunaGramin Bank, Agra (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. “Jhabua-DharKshetriyaGramin Bank, Jhabua, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-10. Included by RBI Notification No. RPCD.CO. RRB. No. 7812-A/03-05.100/2009-10, dated 21st January, 2010.
-11. Subs. by Notification No. Ret. BC. 70/12.06.090/2004-05, dated 4th February, 2005, for “JP Morgan Chase Bank”.
-12. Included by RBI Notification No. DBOD.IBD. No. 2091/23.13.126/2008-09, dated 30th July, 2008.
-13. “Junagadh-AmreliGramin Bank, Junagadh (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-14. “KakathiyaGrameena Bank, Warangal (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-15. “KalahandiAnchalikaGramya Bank, Bhawanipatna (Orissa)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011. KallappannaAwadeIchalkaranjiJanataSahakari Bank Ltd., Ichalkaranji. Kalupur Commercial Co-operative Bank Ltd., Ahmedabad. KalyanJantaSahakari Bank Ltd., Kalyan (Maharashtra) (w.e.f. 29-1-2000). Kamani Industrial Bank. Kapol Co-operative Bank Ltd., Mumbai (1998). Karad Urban Co-operative Bank Ltd., Karad (Maharashtra) (w.e.f. 29-1-2000). Karbi N.C. Rural Bank, Diphu (Assam) (1982). Karnataka Bank Ltd., Mangalore. Karnataka State Co-operative Bank Ltd., Bangalore. Karnataka VikasGrameena Bank, Dharwad (Karnataka). KarurVysya Bank Ltd. KashiGomtiSamyutGramin Bank, Varanasi (Uttar Pradesh). KaveriGrameen Bank, Mysore, Karnataka. Kerala Gramin Bank, Malappuram, Kerala. Kerala State Co-operative Bank Ltd., Trivandrum. Khamgaon Urban Co-operative Bank Ltd., Khamgaon (Maharashtra) (w.e.f.22-5-1999). KhasiJaintia Rural Bank, Shillong (Meghalaya).
-1. Subs. by Notification No. UBD.CO.BPD.8/16.05.000/2006-07, datd 21st May, 2007, for “IchalkaranjiJanataSahakari Bank Ltd., Ichalkaranji”.
-2. “KalpatharuGrameena Bank, Tumkur (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-3. “Kamraz Rural Bank, Sopore (Jammu & Kashmir)” excluded by RBI Notification No. RPCD.CO. RRB. No. 1137 /.5.100/2010-11, dated 31st March, 2011.
-4. “KanakadurgaGramin Bank, Gudivada (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-5. “KanakadurgaGramin Bank, Gudivada (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-6. “KapurthalaFirozpurKshetriyaGramin Bank, Kapurthala (Punjab)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-7. Included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-8. “KashiGramin Bank, Varanasi (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. Included by RBI Notification No. RPCD.CO. RRB. No. 46/03.05.100/2013-14, dated 22nd October 2013.
-10. Included by RBI Notification No. RPCD.CO. RRB. BC No. 98/03.05.100/2013-14, dated 8th May, 2014.
-11. “KissanGramin Bank, Budaun, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-12. “KolarGramin Bank, Kolar (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. KrishnaramBaldeo Bank (Private) Ltd., Gwalior. Krung Thai Bank Public Company Limited (25-1-1997). Kumbakonam City Union Bank Ltd. Lakshmi Commercial Bank Ltd. Lakshmi Vilas Bank Ltd., Karur. LangpiDehangi Rural Bank, Diphu (Assam). Madhya Bihar Gramin Bank, Patna (Bihar). Madhya Pradesh RajyaSahakari Bank Maryadit, Jabalpur. MadhyanchalGramin Bank, Sagar, Madhya Pradesh.
-1. “KoraputPanchabatiGramya Bank, Jeypore (Orissa)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011.
-2. “KosiKshetriyaGramin Bank, Purnea (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-3. “Krishna Grameena Bank, Gulbarga (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th May, 2014.
-4. “KshetriyaGramin Bank, Hoshangabad (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-5. “KshetriyaKisanGramin Bank, Mainpuri, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-6. “Kutch Gramin Bank, Bhuj (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-7. “LakhimiGaonlia Bank, Golaghat, Assam” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-8. “Lord Krishna Bank” excluded by Notification DBOD. No. PSBD.2536/16.01.130/2007-08, dated 6th September, 2007.
-9. “LucknowKshetriyaGramin Bank, Sitapur (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September; 2008.
-10. “MadhubaniKshetriyaGramin Bank, Madhubani (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-11. “Madhya Bharat Gramin Bank, Sagar, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-12. Included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-13. Included by RBI Notification No. RPCD.CO. RRB. No. 55/03.05.100/2013-14, dated 14th November, 2013.
-14. “MagadhGramin Bank, Gaya (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. Maharashtra Gramin Bank, Maharashtra. Maharashtra State Co-operative Bank Ltd., Bombay. MalwaGramin Bank, Sangrur (Punjab). Manipur Rural Bank, Imphal (Manipur). Mapusa Urban Co-operative Bank of Goa Ltd., Mapusa (Goa). MarudharaGramin Bank, Jodhpur, Rajasthan. Mehasana Urban Co-operative Bank Ltd., Mahsana (Gujarat) (w.e.f. 29-1-2000). MellabhumGramin Bank, Bankura (1976). MewarAnchalikGramin Bank, Udaipur (Rajasthan).
-1. “MahakaushalKshetriyaGramin Bank, Narsinghpur, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-2. “Maharashtra Godavari Gramin Bank, Aurangabad, Maharashtra” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7430/03.05.100/2008-09, dated 27th January, 2009.
-3. Included by RBI Notification No. RPCD.CO. RRB. No. 11377/3.5.100/2010-11, dated 31st March, 2011.
-4. “MalaprabhaGrameena Bank, Dharwar (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-5. “MallabhumGramin Bank, Bankura (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-6. “MandlaBalaghatKshetriyaGramin Bank, Mandla (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-7. “Mandvi Co-operative Bank Ltd., Mumbai” excluded by Notification No. UBD/CO/BSD(SCB) No. 01/12.22.136/2007-08, dated 1st November, 2007.
-8. “ManjiraGrameena Bank, Sangareddy, Medak (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. “MarathwadaGramin Bank, Nanded (Maharashtra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011.
-10. “MarudharKshetriyaGramin Bank, Churu (Rajasthan)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-11. Included by RBI Notification No. RPCD.CO. RRB. BC. No. 76/03.05.100/2013-14, dated 27th January, 2014.
-12. “MarwarGanganagar Bikaner Gramin Bank, Pali, Rajasthan” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 77/03.05.100/2013-14, dated 27th January, 2014. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7430/03.05.100/2008-09, dated 27th January, 2009.
-13. “MarwarGramin Bank, Pali, Rajasthan” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-14. “MayurakshiGramin Bank, Suri (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 95/03.05.100/2013-14, dated 9th April, 2014. Miraj State Bank Ltd. Mitsui Bank Ltd. Mizoram Rural Bank (Mizoram). Nadar Bank, Tuticorin. Nagaland Rural Bank, Kohima (Nagaland). Nagar Urban Co-operative Bank Ltd., Ahmednagar (Maharashtra) (w.e.f. 29-1-2000). Nagpur NagrikSahakari Bank Ltd., Nagpur (Maharashtra) (w.e.f. 22-5-1999). Nainital Bank Ltd. Narmada JhabuaGramin Bank, Indore, Madhya Pradesh. National Bank of Abu Dhabi PJSC National Bank of Pakistan.
-1. “MithilaKshetriyaGramin Bank, Darbhanga (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-2. “MonghyrKshetriyaGramin Bank, Monghyr (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-3. “MurshidabadGramin Bank, Berhampore (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05100/2009-10, dated 21st January, 2010.
-4. “MuzaffarnagarKshetriyaGramin Bank, Muzaffarnagar (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 95/03.05.100/2013-14, dated 9th April, 2014.
-5. “Nadia Gramin Bank, Krishnagar (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-6. “NagarjunaGrameena Bank, Khammam (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-7. “NainitalAlmoraKshetriyaGramin Bank, Nainital, Uttarakhand” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-8. “NalandaGramin Bank, Biharshariff (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. Included by RBI Notification No. RPCD.CO. RRB. No. 55/03.05.100/2013-14, dated 14th November, 2013.
-10. “Narmada MalwaGramin Bank, Indore, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-11. Included by RBI Notification No. DBR.IDB. No. 5196/23.03.030/2015-16, dated 26th October, 2015.
-12. “Nedungadi Bank Ltd.” excluded by Notification No. DBOD. No. PSB. 1326/16.01.070/200320004, dated 1st July, 2003.
-13. “NetravatiGrameena Bank, Mangalore (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-14. “New Bank of India, New Delhi”, omitted by Notification No. DBOD. No. 344/Escl/ 16:19:001/93, dated 8th October, 1993. NKGSB Co-operative Bank Ltd., Mumbai. NutanNagarikShakari Bank Ltd., Ahmedabad (Gujrat) (w.e.f. 29-1-2000). OdishaGramya Bank, Bhubaneswar, Odisha. Oriental Bank of Commerce. Orissa State Co-operative Bank Ltd., Cuttack. PalamauKshetriyaGramin Bank, Daltonganj (Bihar). PallavanGrama Bank, Salem (Tamil Nadu). Pandyan Bank PandyanGrama Bank, Sattur (Tamil Nadu). ParsikJanataSahakari Bank Ltd., Thane (1998). Parur Central Bank Ltd. PaschimBangaGramin Bank, Howrah, West Bengal. Pondicherry State Cooperative Bank Ltd. (w.e.f. 20-7-1995).
-1. “NeelachalGramya Bank, Bhubneshwar, Orissa” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7812-A/03-05.100/2009-10, dated 21st January, 2010.
-2. “NimarKshetriyaGramin Bank, Khargone (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-3. Subs. by Notification No. UBD. CO.1/16.05.000/2005-2006, dated 24th January, 2006, for "North Kanara GSB Co-operative Bank Ltd., Mumbai, Maharashtra".
-4. “North Malabar Gramin Bank, Kanpur, Kerala” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th May, 2014.
-5. Included by RBI Notification No. RPCD.CO. RRB. No. 46/03.05.100/2013-14, dated 22nd October 2013.
-6. “The Overseas-Chinese Banking Corporation Limited” excluded by Notification No. Ret. BC. No. 65/12.06.110/2003-04, dated 5th February, 2004.
-7. “PalamauKshetriyaGramin Bank, Daltonganj (Jharkhand)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-8. “PanchamahalGramin Bank, Godhra (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. “ParvatiyaGramin Bank, Chamba, Himachal Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-10. Ins. by RBI Notification No. RPCD.CO. RRB. BC. No. 94/03.05.100/2013-14, dated 9th April, 2014.
-11. “PatliputraGramin Bank, Patna (Bihar)" excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-12. “PinakiniGrameena Bank, Nellore (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-13. “PithoragarhKshetriyaGramin Bank, Pithoragrah (Uttaranchal)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. Pragthi Krishna Gramin Bank, Bellary, Karnataka. PraharaSahakari Bank Ltd., Loni Dist., Ahmednagar (Maharashtra). Prathama Bank, Moradabad (Uttar Pradesh). Punjab and Maharashtra Co-operative Bank Ltd., Mumbai (Maharashtra) (w.e.f.29-1-2000). Punjab and Sind Bank, Amritsar. Punjab Co-operative Bank Ltd., Amritsar. Punjab Gramin Bank, Kapurthala (Punjab). Punjab National Bank. Punjab State Co-operative Bank Ltd., Chandigarh. Purbanchal Bank Ltd., Gauhati. Purvanchal Bank, Gorakhpur, Uttar Pradesh. Rajasthan State Co-operative Bank Ltd., Jaipur. Rajkot NagrikSahakari Bank Ltd., Bombay.
-1. “PragathiGramin Bank, Belary (Karnatak)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th May, 2014. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-2. “Prag'yotishGaonlia Bank, Nalbari, Assam” excluded by RBI Notification No. RPCD.CO. RRB. \To. 7431/03.05.100/2008-09, dated 27th January, 2009.
-3. Included by RBI Notification No. RPCD.CO. RRB. BC No. 98/03.05.100/2013-14, dated 8th May, 2014.
-4. Included by Notification No. UBD.CO/BP/22 /16.05.00/2002-2003, dated 3rd March, 2003.
-5. “PratapgarhKshetriyaGramin Bank, Pratapgarh, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 200g.
-6. Included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-7. “PuriGramya Bank, Pipli (Orissa)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-8. Included by RBI Notification No. RPCD.CO. RRB. No. 46/03.05.100/2013-14, dated 22nd October 2013.
-9. “PurvanchalGramin Bank, Gorakhpur, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7430/03.05.100/2008-09, dated 27th January, 2009.
-10. “RaebareliKshetriyaGramin Bank, Raebareli, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-11. “RaigarhKshetriyaGramin Bank, Raigarh, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-12. “Rajasthan Gramin Bank, Alwar, Rajasthan” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-13. “RajgarhSehoreKshetriyaGramin Bank, Rajgarh (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. Ratnakar Bank Ltd., Kolhapur. Royal Bank of Scotland N.V. Rupee Co-operative Bank Ltd., Pune. Sakma Bank Limited (1992). Sangli Urban Co-operative Bank Ltd., Sangli.
-1. “Ranchi KshetriyaGramin Bank, Ranchi (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-2. “Rani LaxmiBaiKshetriyaGramin Bank, Jhansi, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-3. “RatlamMandsaurKshetriyaGramin Bank, Mandsaur (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-4. “RatnagiriSindhudurgGramin Bank, Ratnagiri (Maharashtra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-5. “RayalaseemaGrameena Bank, Cuddapah (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-6. “RewaSidhiGramin Bank, Rewa Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-7. Subs. by Notification No. DBOD.IBD. No. 16083/23.13.020/2009-10, dated 19th March, 2010, for the words "ABN Amro Bank N.V.".
-8. “RushikulyaGramya Bank, Berhampur, Orissa” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013.
-9. “Sabarkantha-GandhinagarGramin Bank, Himatnagar (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-10. “SagarGramin Bank, Amtala (West Bengal)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-11. “SahyadriGramin Bank, Shimoga (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-12. “SamastipurKshetriyaGramin Bank, Samastipur, Bihar” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-13. “SamyutKshetriyaGramin Bank, BelisaAzamgarh (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-14. “SangameswaranGrameena Bank, Mehboob Nagar (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-15. “The Sangli Bank Ltd” excluded by Notification DBOD. No. PSBD.11188/16.01.073/2006-07, dated 14th May, 2007. SaptagiriGrameena Bank, Chitoor (Andhra Pradesh). Saraswat Co-operative Bank Ltd., Bombay. SardarBhiladwallaPardi People’s Co-operative Bank Ltd., KillaPardi, District Valsad (Gujarat) (w.e.f.29-1-2000). Sarva Uttar Pradesh Gramin Bank, Meerut, Uttar Pradesh. SaurashtraGramin Bank, Rajkot (Gujarat). Sber Bank ShamraoVithal Co-operative Bank Ltd., Bombay. ShikshakSahakari Bank Ltd., Nagpur (Maharashtra) (w.e.f. 22-5-1999). Shinhan Bank
-1. “SanthalParganasGramin Bank, Dumka (Jharkhand)” excluded by RBI Notification No. RPCD. CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-2. Included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-3. “Saran KshetriyaGramin Bank, Chapra (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-4. “SarayuGramin Bank, (Lakhimpur) (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-5. Included by RBI Notification No. RPCD.CO. RRB. No. 7430/03.05.100/2008-09, dated 27th January, 2009.
-6. “Satpura Narmada KeshtriyaGramin Bank, Chhindwara, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7812-A/03-05.100/ 2009-10, dated 21st January, 2010.
-7. Included by RBI Notification No. DBOD.IBD. No. 13982/23.03.022/2010-11, dated 8th March, 2011.
-8. “ShahadolKshetriyaGramin Bank, Shahadol (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.
-9. “ShahjahanpurKshetriyaGramin Bank, Shahjahanpur, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-10. “ShardaGramin Bank, Satna, Madhya Pradesh" excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-11. “ShekhawatiGramin Bank, Sikar (Rajasthan)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-12. Name of “Chohung Bank” changed to "Shinhan Bank" by Notification DBOD. No. IBD.114/ 23.13.072/2006-07, dated 25th July, 2006 (w.e.f. 12-8-2006).
-13. “ShivalikKshetriyaGramin Bank, Hoshiarpur (Punjab)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-14. “ShivpuriGunaKshetriyaGramin Bank, Shivpuri (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-15. “ShreyasGramin Bank, Aligarh, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008. Siam Commercial Bank Public Company Limited (1996). SolapurJantaSahakari Bank Ltd., Solapur- 413007 (Maharashtra) (w.e.f. 1-6-2002). Sonali Bank Limited. South Indian Bank Ltd. South Malabar Gramin Bank, Cannonore (1976). Standard Chartered Bank. State Bank of Bikaner & Jaipur. State Bank of Hyderabad. State Bank of India.
-1. “ShriSathavahanaGrameena Bank, Karimnagar (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-2. “ShriVenkateswaraGrameena Bank, Chittoor (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-3. “SinghbumKshetriyaGramin Bank, Chaibasa (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-4. “SiwanKshetriyaGramin Bank, Siwan (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-5. “SolapurGramin Bank, Solapur (Maharashtra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-6. Subs. by Notification DBOD/BD No. 10730/23/23.13.032/2007-08, dated 7th February, 2008, for "Sonali Bank".
-7. “South Malabar Gramin Bank, Malappuram (Kerala)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th May, 2014.
-8. “SravasthiGramin Bank, Bahraich (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-9. “SreeAnanthaGrameena Bank, Anantpur (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-10. “Sri SaraswatiGrameena Bank, Adilabad (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-11. “Sri VisakhaGrameena Bank, Srikakulam (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-12. “SriganganagarKshetriyaGramin Bank, Sriganganagar, Rajasthan” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2008
-13. “SriramaGramin Bank, Nizamabad (Andhra Pradesh)” excluded by RBI Notifi No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-14. “State Bank of Indore” excluded by RBI Notification No. DBOD No. Ret. BC. 37/12.06.004/ 2010-11, dated 27th August, 2010 (w.e.f. 26-8-2010). State Bank of Jaipur State Bank of Mysore. State Bank of Patiala. State Bank of Travancore. Sumitomo Mitsui Banking Corporation. Surat Peoples Co-operative Bank Ltd., Surat. Syndicate Bank. Sberbank. Tamil Nadu State Co-operative Bank Ltd., Madras. Tamilnad Mercantile Bank Ltd. Tanjore Permanent Bank Ltd., Tanjore. Thane Bharat Sahakari Bank Ltd. Thane Maharashtra. Times Bank Limited (1995). TJSB Sahakari Bank Ltd. Traders’ Bank Ltd. Travancore Bank Ltd., Trivandrum Taluk. Tripura Gramin Bank, Agartala (Tripura).
-1. “State Bank of Saurashtra” excluded by RBI Notification No. DBDD. No. Ref. BC 49/ 12.06.00 / 008-09, dated 16th October, 2008 (w.e.f. 13-8-2008).
-2. “SubansiriGaonlia Bank, North Lakhimpur, Assam” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-3. “SultanpurKshetriyaGramin Bank, Sultanpur, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-4. Included by RBI Notification No. DBOD.IBD. No. 49808/23.13.155/2012-13, dated 9th January, 2013. Earlier it was excluded by Notification DBOD. No. IBS.1186/23.13.018/2004-05, dated 1st March, 2005 (w.e.f. 19-3-2005).
-5. “Surat-Bharuch Gramin Bank, Baruch (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-6. “Surendranagar Bhavnagar Gramin Bank, Surendranagar (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-7. “SurgujaKshetriyaGramin Bank, Ambikapur, Chhattishgarh” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 99/03.05.100/2013-14, dated 8th May, 2014.
-8. Included by Notification No. DBOD.IBD. No. 13982/23.03.022/2010-11, dated 8th March, 2011.
-9. Included by Notification No. UBD.CO/BP/20/16.05.00/2002-2003, dated 23rd January, 2003.
-10. “Thane Gramin Bank, Thane, Maharashtra” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-11. “Thar-AnchalikGramin Bank, Jodhpur (Rajasthan)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-12. Subs. by RBI Notification No. UBD.CO. BPD. 2/16.05.000/2011-12, dated 3rd November, 2011, for “Thane JanataSahakari Bank Ltd., Thane”. Union Bank of India. United Bank of India. United Commercial Bank. United Industrial Bank Ltd., Calcutta. United Overseas Bank Ltd. UtkalGrameen Bank, Bolangir. Uttar BangaKshetriyaGramin Bank, Cooch Behar (West Bengal). Uttar Pradesh Gramin Bank, Muzaffarpur (Bihar). Uttar Pradesh State Co-operative Bank Ltd., Lucknow. UttarakhandGramin Bank, Dehradun, Uttarakhand. VananchalGramin Bank, Dumka (Jharkhand).
-1. “TriveniKshetriyaGramin Bank, Orai (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 11379/3.5.100/2010-11, dated 31st March, 2011. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-2. “TuisiGramin Bank, Banda (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-3. “The Toronto Dominion Bank” excluded by Notification No. IBS. BC. 32/23.13.004/2003-4, dated 10th October, 2003.
-4. “Tungabhadra Gramin Bank, Bellary (Karnataka)" excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-5. “UFJ Bank Ltd.” excluded by Notification No. DBOD. No. IBD 947/23.03.007/2005-2006, dated 26th December, 2005.
-6. Included by RBI Notification No. DBOD.IBD. No. 16919/23.03.020/2009-10, dated 26th March, 2010.
-7. “United Western Bank Ltd.” excluded by Notification No. DBOD. No. PSBD.4146/16.01.076/ 2006-2007, dated 3rd November, 2006 (w.e.f. 25-11-2006).
-8. Included by RBI Notification No. RPCD.CO. RRB. No. 46/03.05.100/2013-14, dated 22nd October 2013.
-9. “UtkalGramya Bank, Odisha” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/ 03.05.100/2013-14, dated 22nd October 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 11377/3.5.100/2010-11, dated 31st March, 2011.
-10. Included by RBI Notification No. RPCD.CO. RRB. No. 7812-A/03-05.100/2009-10, dated 21st January, 2010.
-11. Included by RBI Notification No. RPCD.CO. RRB. No. 55/03.05.100/2013-14, dated 14th November, 2013.
-12. “Uttaranchal Gramin Bank, Dehradun, Uttaranchal” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 3231/03.05.100/2008-09, dated 22nd September, 2008.
-13. “VaishaliKshetriyaGramin Bank, Muzaffarpur (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-
-05. 100/2009-10, dated 21st January, 2010.
-14. “VallalorGramin Bank, Cuddalore (Tamil Nadu)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-15. “Valsad-DangsGramin Bank, Bulsar (Gujarat)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008. Vasavi Co-operative Urban Bank Ltd., Hyderabad (Andhra Pradesh) (w.e.f. 22-5-1999). Vasai VikasSahakari Bank Ltd., Vasai, Thane VidharbhaKonkanGramin Bank, Nagpur, Maharashtra. Vijaya Bank, Mangalore. VisakhaGrameena Bank, Srikakulam (1976). Visa Nagar NagrikSahakari Bank Ltd., Visanagar, District Mehsana (Guajarat) (w.e.f. 29-1-2000). Vysya Bank Ltd., Bangalore City. West Bengal State Co-operative Bank Ltd., Calcutta. Westpac Banking Corporation. Yes Bank Limited. Zoroastrain Co-operative Bank Ltd. Mumbai-400023, Maharashtra.
-1. “VaradaGrameena Bank, Kumta (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-2. Included by RBI Notification No. DCBR.CO. BPD. No. 02/16.05.000/2015-16, dated 17th December, 2015.
-3. Included by RBI Notification No. RPCD.CO. RRB. No. 46/03.05.100/2013-14, dated 22nd October 2013.
-4. “VidharbhaKshetriyaGramin Bank, Akola, Maharashtra” excluded by RIM Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7430/03.05.100/2008-09, dated 27th January, 2009.
-5. “Vidisha Bhopal KshetriyaGramin Bank, Vidisha, Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013.
-6. “VidurGramin Bank, Bijnor (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. BC. No. 95/03.05.100/2013-14, dated 9th April, 2014.
-7. “Vindhyavasini Gramin Bank, Mirzapur (Uttar Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.
-8. “VishveshwarayaGrameena Bank, Mandya (Karnataka)” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013.
-9. Subs. by Notification No. PSBS.59 / 6.01.67 / 002-2003, dated 21st November, 2002.
-10. “Wainganga Krishna Gramin Bank, Solapur (Maharashtra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 47/03.05.100/2013-14, dated 22nd October 2013. Earlier it was included by RBI Notification No. RPCD.CO. RRB. No. 7812-A/03-05.100/2009-10, dated 21st January, 2010.
-11. Included by RBI Notification No. DBOD.IBD. No. 8297/23.13.138/2012-13, dated 10th December, 2012.
-12. “Yavatmal Gramin Bank, Yavatmal, Maharashtra” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.
-13. Included by Notification No. Ref. UBD No. BP/20/16.05.00/2002-2003, dated 23rd January, 2003.
-14. Included by Notification No. PSBS.BC. 30/16.01.13/2004-05, dated 16th August, 2004.
-THE THIRD SCHEDULE.—Omitted by the State Bank of India Act, 1955 (23 of 1955), s. 52 and the Third Schedule (w.e.f. 1-7-1955).
-THE FOURTH SCHEDULE.—Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of 1948), s. 7 and the Schedule (w.e.f 1-1-1949).
-THE FIFTH SCHEDULE.—Rep. by the India and Burma (Burma Monetary Arrangements) Order, 1937.
 
 **Citation candidates**
 

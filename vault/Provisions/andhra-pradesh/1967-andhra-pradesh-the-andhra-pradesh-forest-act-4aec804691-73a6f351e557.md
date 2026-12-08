@@ -103,6 +103,9 @@ Provided that nothing shall prohibit the doing of any act specified in this clau
 (ii) the Forest Settlement Officer shall be deemed to be a Collector under the said Act, and the claimant shall be deemed to be a person interested and appearing before him in pursuance of a notice given under section 9 of the said Act;
 (iii) the provisions of sections 5-A, 6,7 and 8 of the said Act shall not be applicable; and
 (iv) the Forest Settlement Officer with the consent of the claimant, or the Court as defined in the said Act with the consent of the claimant and of the Government may, instead of money compensation, award compensation by the grant of any other land in exchange, by the grant of any right in or over land or partly by the grant of any land of any right therein and partly by the payment of money.
+
+## Provision 11
+
 11. Claims to rights of way, etc. - (1) Where the claim relates to any of the rights specified in clauses (a) to (d) of sub-section (1) of section 10, the Forest Settlement Officer shall, after considering the particulars of such claim so far as may be necessary to define the nature, incidents and extent of the right claimed, and the objections of the forest officer, if any, pass an order, admitting or rejecting such claim wholly or in part, after recording the reasons therefor.
 (2) Where the claim admitted relates to a right for the beneficial enjoyment of any land or building, the Forest Settlement Officer shall record the designation, position and area of such land and the designation and position of such building. ( 3) Where the claim admitted relates to a right of way or to a water course or to the use of water, the Forest Settlement Officer shall, either accept the voluntary surrender of the right by the claimant, with or without conditions, or pass an order for the continuance of the exercise of such right, subject to such conditions as may be agreed upon between the Forest Department and the claimant or in default of such agreement, as the Forest Settlement Officer, may impose.
 (4) Where the claim admitted relates to a right of pasture or to forest produce, the Forest Settlement Officer shall either accept the voluntary surrender of such right or pass an order, providing for the exercise of such right, if any, subject to such conditions or restrictions as he may impose, or directing the exclusion of the land of sufficient extent, of a suitable kind, and in a locality reasonably convenient to the claimant, by altering the limits of the proposed reserved forest.
@@ -176,6 +179,9 @@ PROTECTED FORESTS
 (2) No such notification shall be made in respect of any land unless the nature and extent of the rights of the Government and of private persons in or over such land have been inquired into and recorded at a survey of settlement, or in such other manner as may be prescribed and every such record shall be presumed to be correct until the contrary is proved:
 Provided that, where in the case of any land, the Government consider that such inquiry and record are necessary, but that the completion thereof will occupy such length of time, as in the meantime, to endanger the rights of the Government, the Government may, pending such inquiry and record, declare such land to be protected forest but such declaration shall not affect or abridge any existing rights of individuals or communities.
 25. Power to close forest against pasture- (1) Where fire is caused wilfully or negligently by any person in any protected forest or a portion thereof, the Government may direct that such forest or portion thereof be closed against pasture for such period as they think fit. ( 2) Whoever pastures cattle or allows cattle to trespass in protected forest closed against pasture under this section shall be punishable with imprisonment for a term which may extend to three months, or with fine which may extend to five hundred rupees or with both.
+
+## Provision 26
+
 26. Power to issue notification reserving trees, etc.- (1) The Government may, by notification,-
 (a) declare any trees or class of trees in a protected forest to be reserved from a date fixed by the notification;
 (b) prohibit, from a date fixed as aforesaid the quarrying of stone, or the burring of lime or charcoal or the collection or subjection to any manufacturing process or removal of, any forest-produce in any such forest and the breaking up or clearing for cultivation, for building, for herding cattle or for any other purpose, of any such forest. ( 2 ) A translation into the main language of the locality of every notification issued under this section shall be caused to be affixed in a conspicuous place in every town and village in the neighbourhood of the protected forest comprised in the notification.
@@ -404,10 +410,6 @@ Provided that no such demarcation shall take away or a bridge the right of any p
 (ii) to search or to issue a search warrant which may be executed in the manner provided in the Code of Criminal Procedure, 1898.
 (2) The Government may, in like manner, withdraw any powers invested under sub-section (1).
 (3) Any evidence recorded under item (ii) of clause (a) of sub-section (1) shall be admissible, in any subsequent trial of the alleged offender before a magistrate, if it has been taken in the presence of the accused person and recorded in the manner provided by section 355, section 356 or section 357 of the Code of Criminal Procedure, 1898.
-
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 11]]
 
 ## Provision 62A
 

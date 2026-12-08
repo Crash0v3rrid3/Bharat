@@ -101,7 +101,3 @@ SCHEDULE-III Grade designations and definitions of quality of Vegetable Fat Spre
 SCHEDULE –IV (See Rule 5) Design of the Agmark Label
 SCHEDULE -V (See rule 5) Design of Agmark Replica A C Name of Commodity: Fat Spread Grade: NOTE: Principal rules were published in the Gazette of India, Part II Section,sub-section (I) dated 15-4-1995 vide G.S.R 186, Dated. 20-3-1995
 
-**Citation candidates**
-
-- [[Statutes/central/1988-general-grading-and-marking-rules-1988-d9441a84b0-0e8cebe792a0]]
-

@@ -41,7 +41,6 @@ Explanation IV.—Where the term of office of any member of the Bombay Legislati
 
 **Citation candidates**
 
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 156]]
 - [[Provisions/maharashtra/1977-maharashtra-the-maharashtra-legislature-members-pension-act-74ec41c39f-55eb612558fe#Provision 3]]
 
 ## Provision 3

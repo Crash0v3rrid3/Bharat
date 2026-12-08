@@ -66,6 +66,10 @@ Explanation.— For the purposes of this clause, an apartment shall be deemed to
 CHAPTER II.
 OWNERSHIP,HERITABILITY AND TRANSFERABILITY OF APARTMENTS
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-tamil-nadu/c5a6e8453b4939eb-1b8c69466275]]
+
 ## Provision 4
 
 4. Apartment to be heritable and transferable.— Each apartment together with the percentage of undivided interest in the common areas and facilities and the limited common areas and facilities of such apartment shall, for all purposes, constitute heritable and transferable immovable property within t he meaning of any law for the time being in force, and accordingly, an apartment owner may transfer his apartment and the percentage of undivided interest in the common areas and facilities and the limited common areas and facilities of such apartment by way of sale, mortgage, lease, gift, exchange or in any other manner whatsoever in the same manner, to the same extent and subject to the same rights, privileges, obligations, liabilities, legal proceedings, remedies and to penalty, forfeiture and punishment as any other immovable property or make a bequeath of the same under the laws applicable to the transfer and succession of immovable property.
@@ -130,10 +134,6 @@ Explanation II – An Engineer shall mean any person holding a Diploma or a Degr
 CHAPTER IV SOCIETY OR ASSOCIATION OF APARTMENT OWNERS. ITS BY-LAWS AND
 FUNCTIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-
 ## Provision 12
 
 12. Society or Association of Apartment Owners.— As soon as the Deeds of Apartments are executed and registered under Sections 5 and 11 but not later than three months from the date of such registration, the apartment owners shall form a society either registered under the Tamil Nadu Co-operative Societies Act, 1983 or under the Tamil Nadu Societies Registration Act,1975 or an Association of Apartment owners, with the object to maintain all common areas and facilities and the limited common areas and facilities, to provide such amenities as may be necessary in the common interest of all the apartment owners and to do such other things as may be considered incidental or conducive to the attainment of the objects specified in the bye- laws.
@@ -174,6 +174,9 @@ FUNCTIONS
 ## Provision 17
 
 17. Action by Society or Association of Apartment owners on behalf of apartment owners.— Without limiting the rights of any apartment owner, action may be brought by the society or the Association of Apartment owners on behalf of any apartment owner as his respective interest may appear, with respect to any cause of action relating to the common areas and facilities and the limited common areas and facilities of more than one apartment.
+
+## Provision 18
+
 18. Right of society of Association of Apartment owners to maintain, repair and replace any of the common areas and facilities, etc.- The society or the Association of Apartment owners shall have the irrevocable right to be exercised by its Secretary or by any other person authorized in this behalf by the committee to have access to every apartment from time to time, during reasonable hours as may be necessary for the maintenance, repairs and replacement of any of the common areas and facilities and the limited common areas and facilities therein or accessible from such apartment, or for making emergency repairs therein necessary to prevent damage to the common areas and facilities and the limited common areas and facilities or to another apartment or apartments.
 CHAPTER V. COMMON PROFITS,COMMON EXPENSES AND OTHER MATTER.
 

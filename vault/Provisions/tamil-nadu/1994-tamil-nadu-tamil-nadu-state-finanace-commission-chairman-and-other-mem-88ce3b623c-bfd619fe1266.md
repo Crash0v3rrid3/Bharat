@@ -11,6 +11,10 @@ Original: [[Statutes/tamil-nadu/1994-tamil-nadu-tamil-nadu-state-finanace-commis
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definition - In these Rules, unless the context otherwise requires.-a) “Act” means the Tamil Nadu Panchayats Act, 1994 (Tamil Nadu Act 21 of 1994); b) “Commission” means the Finance Commission constituted under Section 198 of the Act.
+
 ## Provision 3
 
 3. Composition of the Commission – The Commission shall consist of,-1) Chairman; 2) Member – Secretary; 3) Director of Rural Development – ex officio member; 4) Director of Municipal Administration – ex officio member; and 5) One Non-official Member.

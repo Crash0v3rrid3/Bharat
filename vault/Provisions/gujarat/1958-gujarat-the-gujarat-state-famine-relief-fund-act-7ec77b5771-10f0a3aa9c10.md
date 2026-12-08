@@ -33,11 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. Transfer of securities held under Bom. XIX of Bom. XIX of 1936. 1936, C. P. & Berar C. P. & Berar III of III of 1937 and Sau. 1937. XXX. VII of XIV of 1951. 1956. Sau. XIV of 1951.—With effect from the commencement of this Act, such of the securities (including cash balances, if any) in the Famine Relief Funds established under the Bombay Famine Relief Fund Act, 1936 and the Central Provinces and Berar Famine Relief Fund Act, 1937 as shall pass on to the State of Bombay under section 80 of the States Reorganisation Act, 1956 and all the securities (including cash balance, if any) in the Famine Relief Fund established under the Saurashtra Famine Relief Fund Act, 1951 shall be deemed to be transferred to, and to form part of, the Famine Relief Fund established under this Act and shall be held in or transferred to the name of the Secretary to the Government of Bombay, Finance Department, or such other Officer as the State Government may specify.
 4A. Such of the securities (including cash balances, if any) mentioned in section 4 as may be determined under sub-section (2) of section 51 of the Bombay Reorganisation Act, 1960, shall be held in, or transferred to, the name of such officer as the State Government may specify.
 
-**Citation candidates**
-
-- [[Provisions/central/1960-the-bombay-reorganisation-act-1f07f6d229-6a721b3872c5#Provision 51]]
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 5
 
 5. Purposes for which the Fund may be utilised.—The Fund shall not be expended except upon-
@@ -52,7 +47,7 @@ Provided that the sums which stand invested in securities mentioned in section 4
 
 **Citation candidates**
 
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 7
 
@@ -61,13 +56,4 @@ Provided that the sums which stand invested in securities mentioned in section 4
 Provided that if the deficiency exceeds such sum as the State Government may by order determine in this behalf, it may be made up in annual instalments, the amount of each instalment except the last being not less than such sum.
 (3) Any expenditure incurred by the State Government under sub-section
 (2) shall be charged on the Consolidated Fund of the State.
-
-## Provision 8
-
-8. Repeal and savings. Bom. XIX of 1936. C. P. & Berar III of 1937. Sau. XIV of 1951.—The Bombay Famine Relief Fund Act, 1936 and the Central Provinces and Berar Famine Relief Fund Act, 1937, in their application to the State of Bombay and the Saurashtra Famine Relief Fund Act, 1951 are hereby repealed:
-Provided that such repeal shall not affect-
-(a) the previous operation of any Act so repealed; or
-(b) any right, privilege, obligation or liability acquired, accrued or incurred under any of the Acts so repealed; or
-(c) any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation or liability as aforesaid; and any such investigation, legal proceeding or remedy may be instituted, continued or enforced as if this Act had not been passed.
-Provided further that anything done or any action taken under any of the Acts so repealed shall, so far as it is not inconsistent with this Act, be deemed to have been done or taken under the corresponding provision of this Act, as if the said provision was in force in the relevant part of the State when such thing was done or such action was taken, and shall continue in force accordingly, un- less and until superseded by anything done or any action taken under this Act.
 

@@ -82,6 +82,9 @@ THESIKKIM LEGISLATIVE ASSEMBLY MEMBEBS (PAYMENT OF PENSION) ' aMENDMENT ACT,2012
 (2) ll shall come inio force on the daie o, iis publicalion ln ihe Of'icial Gazeti€'
 2. ln the Sikkim Legislaliva Assembly Members (Payrn€nl ol Pension) Act' 1984' in sedion 3 sr.rb-ssction (1) ol section,_ r*a' t r-o'r;;lh;e wl:o"r,o;s; 's i; " o " L s a n i d u o L " " " " s ' ir ' e w w o o r r d d s s ' ' ' r le rl n e e lh n o u r s h a o n u s d a n u d p e r e J s o e e s " lh e resPeciivelY bs substituled;
 (o)'1I'lesecondp'oviso.lo'lh€woros six housand rLrpees'' lhewords'ien thousard rupees", shall be subslituted." R.K. Purkayastha (SSJS) L.Fl-cum-Secr€larY, Law Department.
+
+## Provision 9
+
 9. G.P.G. - / Cezelte /3ONosJDli.. SIKKIM
 GAZETTE
 GOVERNMENT

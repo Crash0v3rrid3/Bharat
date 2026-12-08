@@ -77,8 +77,14 @@ CHAPTER - IV
 (2) The Controlling Authority may empanel private Aquaculture Seed Laboratories in different areas as per the requirement by issuance of executive orders.
 (3) The Controlling Authority may authorize laboratories run by third party agencies to carryout seed analysis by means of executive orders under this Act.
 CHAPTER - V
+
+## Provision 10
+
 10. Power to regulate wild seed and Ornamental seed.- (1) The Controlling Authority shall have the powers to regulate and control the collection and sale of wild seed as prescribed.
 (2) The Controlling Authority shall have the powers to regulate the quality of ornamental seed as prescribed.
+
+## Provision 11
+
 11. Standards of Aquaculture Seed.- (1) Standards for Aquaculture Seed/ brooders to be maintained by Aquaculture Seed Hatcheries, Larval Rearing Centers, Brooder Multiplications Centers, Fish Seed Farm or any other unit connected with aquaculture seed production for any aquaculture seed/ brooder to be sold in the State shall be prescribed by rules.
 (2) The standards prescribed under this section shall be applicable to:-
 (i) the Aquaculture seed produced in the State and sold within the State;
@@ -118,6 +124,10 @@ Provided that, the power to collect the Aquaculture Seed from Hatchery, Larval R
 (v) Offence committed under clauses (ii) and (iv) shall be punishable under the Code of Criminal Procedure, 1973 and/or any other appropriate law.
 (4) Whenever any Sample Collector authorized by APSADA enters into the premises of the licensee for sample collection, the licensee shall provide the sample after verifying the identity of such sample collector. In case if any doubt arises about the authenticity of such sample collector, the licensee shall cross check with the concerned Aquaculture Inspector or any other officer of APSADA.
 
+**Citation candidates**
+
+- [[Provisions/andhra-pradesh/2006-andhra-pradesh-the-andhra-pradesh-aqua-culture-seed-quality-control-ac-832d0b1ad3-382321134741#Provision 11]]
+
 ## Provision 14
 
 14. Accreditation and Certification –
@@ -150,6 +160,9 @@ Provided that, the power to collect the Aquaculture Seed from Hatchery, Larval R
 (iv) the Aquaculture Seed Inspector shall retain one portion of the sample (4th representative sample) with him/her to use it as and when required.
 (v) If the licensee from whom the sample/s taken refuses to accept one of the samples, the Aquaculture Seed Inspector shall send such refused portion also to the Regional Laboratory with an intimation of such refusal and thereupon the Analyst at Regional Laboratory shall preserve the refused sample and shall deliver it to the Aquaculture Seed Inspector in case of legal proceedings.
 (vi) The Aquaculture Inspector / Sample Collector shall obtain signatures of the licensee and one witness on a tag and attach the same to the sample and sealed in the manner as may be prescribed.
+
+## Provision 17
+
 17. Sample analysis and reporting of results.- (1) The Aquaculture Seed Analyst at Aquaculture Seed Laboratory, after the receipt of the sample, analyse it and deliver the report of analysis, in duplicate, to the Aquaculture Seed Inspector within seven (7) days from the date of receipt of sample.
 (2) Aquaculture Seed Inspector shall serve a copy of the report to the person from whom the sample has been taken under proper acknowledgement.
 (3) In case if it is established that the seed /brooder does not comply with the quality standards which can be analyzed only in live condition, the results of the Regional Aquaculture Seed Laboratory shall be final and hence the prescribed penal action shall be initiated against the defaulted licensee.

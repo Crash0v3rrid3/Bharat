@@ -71,10 +71,6 @@ Provided that no apartment and the percentage of undivided interest in the commo
 (e) manner of collecting share of the common expenses from the apartment owners;
 (f) any other matter considered to be necessary for the administration of the property.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-
 ## Provision 14
 
 14. Separate assessment.—Notwithstanding anything to the contrary contained in any law for the time being in force, each apartment and its percentage of undivided interest in the common areas and facilities shall be deemed to be a separate property for the purpose of assessment of municipal rates and taxes.

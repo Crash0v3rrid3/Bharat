@@ -86,7 +86,3 @@ THE EXAMINING AUTHORITY
 4. It shall, if so required by a candidate, furnish the statement of marks secured by a candidate in the examinations after payment of prescribed fee, if any, to the Examining Authority.
 5. It shall appoint examiners whose qualifications should be similar to those of the teachers in the respective subjects as prescribed in the Minimum Qualification for Teachers in Pharmacy Institutions Regulations, 2014.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 12]]
-

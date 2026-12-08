@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE LAND PORTS AUTHORITY OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 7]]
-
 ## Provision 3
 
 3. Constitution of Authority.—(1) With effect from such date as the Central Government may, by notification in the Official Gazette, appoint, there shall be constituted an Authority to be known as the Land Ports Authority of India.
@@ -190,10 +186,6 @@ FINANCE, ACCOUNTS AND AUDIT
 (a) deposited in the State Bank of India or any such scheduled bank or banks or other public financial institutions subject to such conditions as may, from time to time, be specified by the Central Government;
 (b) invested in the securities of the Central Government or in such manner as may be prescribed.
 Explanation.— In this sub-section, “scheduled bank” has the same meaning as in clause (e) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934).
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
 
 ## Provision 22
 

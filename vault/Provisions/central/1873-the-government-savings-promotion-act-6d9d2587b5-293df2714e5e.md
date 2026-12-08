@@ -39,11 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “Savings Schemes” means the Government Savings Schemes, including Savings Certificates and Public Provident Fund Scheme, listed in the Schedule;
 (l) “Schedule” means the Schedule annexed to this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 3A
 
 3A. Framing of Savings Schemes.—(1) The Central Government may, by notification in the Official Gazette, frame new Savings Schemes or amend or discontinue existing Savings Schemes to promote household savings in the country.

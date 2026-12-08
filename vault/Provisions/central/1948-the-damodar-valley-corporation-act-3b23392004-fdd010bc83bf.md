@@ -337,10 +337,6 @@ MISCELLANEOUS
 
 52. Application of certain provisions of the Indian Forest Act, 1927, to the forests of the Corporation.—All acts prohibited in respect of a reserved forest under section 26 of the Indian Forest Act, 1927 (16 of 1927) shall be deemed to be prohibited in respect of any forest owned by or under the supervision or control of the Corporation and all offences in respect of such forest shall be punishable under the said Act as if they were committed in respect of a reserved forest.
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 26]]
-
 ## Provision 53
 
 53. Penalty.—Whoever contravenes the provisions of sections 17 and 18 of this Act or any rule made thereunder shall be punished with imprisonment for a term which may extend to six months or with fine or with both.

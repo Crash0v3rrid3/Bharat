@@ -78,20 +78,12 @@ Provided that if the goods are of perishable nature it shall be lawful for the o
 8. Port Fees Fund Account.—(1) For every port there shall be a separate account called the Port Fees Fund Account with which shall be merged the Port Fund Account and the General Account of the Port specified in section 36 of the Indian Ports Act, 1908 (Central Act XV of 1908). Such account shall be kept and maintained by such authority and in such manner as may be prescribed. 8
 (2) All moneys received under this Act, all moneys received under the Indian Ports Act, 1908, to be credited in the Port Fund Account and all other moneys received on account of any port under any other law or otherwise, shall be credited in the Port Fees Fund Account of that port.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 36]]
-
 ## Provision 9
 
 9. Grouping of ports.—(1) The State Government may by notification direct that for the purposes of section 8, any number of ports in the State shall be regarded as constituting a single port, and thereupon all moneys to be credited to the Port Fees Fund Account under section 8 shall form a common Port Fund Account called the Karnataka Ports Funds Account which shall be available for the payment of all expenses incurred for the sake of any of the ports.
 (2) Where ports are grouped under sub-section (1), the following consequences shall ensue, namely:—
 (a) the State Government may make rules with respect to the expenditure of the fund for the sake of the several ports of the group on the objects authorised by this Act and the Indian Ports Act, 1908; and
 (b) the State Government may exercise the authority under this Act and under section 34 of the Indian Ports Act, 1908, as regards all the ports in the group collectively or as regards any of them separately.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 34]]
 
 ## Provision 10
 
@@ -136,5 +128,5 @@ NOTIFICATION Bangalore, dated 6th July, 1964 No.PWD 75 CSP 61 S.O.936.- In exerc
 
 **Citation candidates**
 
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
+- [[Additional Documents/act/state-karnataka/40e17408ef18a3ab-d1211bbeda1d]]
 

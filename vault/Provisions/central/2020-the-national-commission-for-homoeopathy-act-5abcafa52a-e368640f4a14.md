@@ -43,10 +43,6 @@ Provided that different dates may be appointed for different provisions of this 
 CHAPTER II
 NATIONAL COMMISSION FOR HOMOEOPATHY
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of National Commission for Homoeopathy.—(1) The Central Government shall, by notification, constitute a Commission, to be known as the National Commission for Homoeopathy, to exercise the powers conferred upon, and to perform the functions assigned to it, under this Act.
@@ -355,10 +351,6 @@ Provided further that a foreign citizen who is enrolled in his country as a prac
 CHAPTER VI
 RECOGNITION OF QUALIFICATIONS OF HOMOEOPATHY
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 35
 
 35. Recognition of qualifications granted by Universities or medical institutions in India.—(1) The medical qualifications in Homoeopathy at undergraduate or postgraduate or super-speciality level granted by any University or medical institution in India shall be listed and maintained by the Homoeopathy Education Board, in such manner as may be specified by regulations and such medical qualification shall be a recognised qualification for the purposes of this Act.
@@ -578,10 +570,6 @@ Provided that any officer or other employee who has been, immediately before the
 Provided further that any officer, expert, professional or other employee who has been, immediately before the dissolution of the Central Council of Homoeopathy employed on regular basis or on contractual basis by the Council, shall cease to be such officer, expert, professional or other employees of the Central Council and shall be entitled to such compensation for the premature termination of his employment, which shall not be less than three months’ pay and allowances, as may be prescribed.
 (4) Notwithstanding the repeal of the aforesaid enactment, any order made, any licence to practice issued, any registration made, any permission to start new medical institution or to start higher course of studies or to increase in the admission capacity granted, any recognition of medical qualifications granted, under the Homoeopathy Central Council Act, 1973 (59 of 1973) which are in force as on the date of commencement of this Act shall continue to be in force till the date of their expiry for all purposes, as if they had been issued or granted under the provisions of this Act or the rules or regulations made thereunder.
 (5) Notwithstanding the expiration of the period for reconstitution of the Central Council under section 3A of the Homoeopathy Central Council Act, 1973 (59 of 1973), as inserted by the Homoeopathy Central Council (Amendment) Act, 2018 (23 of 2018), all acts done by the Board of Governors constituted under sub-section (4) of that section and all the powers and functions of the Central Council exercised and performed by it under the repealed Act, as amended by the Homoeopathy Central Council (Amendment) Ordinance, 2021 (Ord. 6 of 2021), immediately before the commencement of this Act, shall be deemed to have been done or taken under the provisions of this Act and shall continue in force accordingly unless and until superseded by anything done or by any action taken under this Act.
-
-**Citation candidates**
-
-- [[Provisions/chandigarh/1973-chandigarh-the-homoeopathy-central-council-act-9b71726343-71c0ae9cb5a7#Provision 3A]]
 
 ## Provision 59
 

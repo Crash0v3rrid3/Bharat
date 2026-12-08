@@ -484,10 +484,6 @@ FUND, FINANCE, ACCOUNT AND AUDIT
 (10) The Board may keep in current or deposit account with the State Bank of India or with any Schedule Bank as defined in the Reserve Bank of India Act, 1934 (2 of 1934), which holds a license issued by the Reserve Bank of India under section 22 of the Banking Regulation Act, 1949 (10 of 1949), or with any bank approved by the Government, in this behalf, such sum of money out of its fund as may be prescribed and any money in excess of the said sum shall be invested in such manner as may be approved by the Government.
 (11) Such accounts shall be operated upon by such officers of the Board as may be authorized by the Board or regulation made in this behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 42
 
 42. General application of fund.— Subject to the provisions of this Act, the fund of the Board shall be applied only to the payment of charges and expenses incidental to the matters specified in this Act; and for any other purpose for which by or under this Act powers are conferred or duties are imposed upon the Board.

@@ -165,6 +165,9 @@ THE SCHEDULE {See section 2(d).
 3. Cottage pottery industry.
 4. Cottage soap industry using non-edible oils.
 5. Flaying, curing and tanning of hides and skins and ancillary industries connected with the same and cottage leather industry. Ghani oil industry. Z. Hand-made paper.
+
+## Provision 8
+
 8. Manufacture of cane-gur and khandsari. -9. Palm-gur making and other palm-products industry,
 10. Processing of cereals and pulses.
 11. Blacksmithy.

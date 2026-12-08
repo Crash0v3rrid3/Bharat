@@ -156,7 +156,3 @@ CHAPTER VIII of his department and may by like notification withdraw such powers
 
 33. Repeal and Savings.—The Travancore-Cochin Uattle Trespass Act, 1125 (Act XII of 1125) and the Cattle Trespass Act, 1871 (Central Act 1 of 1871) in its application to the Malabar district referred to in sub-section (2) of section 5 of the States Reorganisation Act, 1956, are hereby repealed; but notwithstanding such repeal all pounds established under the afore said Acts shall be deemed to be pounds established under this Act
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
-

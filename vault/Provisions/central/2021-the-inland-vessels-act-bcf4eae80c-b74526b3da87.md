@@ -132,10 +132,6 @@ ADMINISTRATIVE PROVISIONS
 CHAPTER IV
 SURVEY OF INLAND VESSELS
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-inland-waterways-authority-of-india-act-32387a2a9c-f2e6c881881f#Provision 3]]
-
 ## Provision 7
 
 7. Power to classify and categorise for purpose of survey.—(1) For the purposes of this Chapter, —
@@ -473,10 +469,6 @@ WRECK AND SALVAGE
 (3) The owner of the wreck, whose property or cargo, is wrecked or stranded or is in distress in the inland waters shall inform the receiver of wreck in writing of the finding thereof and of the marks by which such wreck can be distinguished, and in cases, where the wreck is in possession of any person other than the owner, operator, master or person in-charge of vessel, property or cargo, such person shall deliver such wreck to the receiver of wreck.
 Explanation.—For the purposes of this Chapter, the word “person” shall have the meaning assigned to it in clause (42) of section 3 of the General Clauses Act, 1897 (10 of 1897).
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 59
 
 59. Powers of Central Government to make rules for Chapter X.—For the purposes of this Chapter, the—
@@ -579,10 +571,6 @@ Provided that any policy of insurance issued with a value not less than the limi
 
 70. Effect of death on certain causes of action.—Notwithstanding anything contained in section 306 of the Indian Succession Act, 1925 (39 of 1925), the death of a person in whose favour a certificate of insurance had been issued, if it occurs after the happening of an event which has given rise to a claim under the provisions of this Chapter, shall not be a bar to the survival of any cause of action arising out of the said event against his estate or against the insurer.
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 306]]
-
 ## Provision 71
 
 71. Effect of certificate of insurance.—When an insurer has issued a certificate of insurance in respect of a contract of insurance between the insurer and the insured person, then,—
@@ -683,10 +671,6 @@ PILOTAGE, VESSEL DETENTION AND DEVELOPMENT FUND
 ## Provision 84
 
 84. Certified master to be deemed pilot under Act 15 of 1908.— Subject to the provisions of section 83, every master of any mechanically propelled inland vessel, who possesses a master's certificate granted under this Act and in force, shall, in ports to which section 31 of the Indian Ports Act, 1908 has been extended, be deemed, for the purposes of that section, to be the pilot of the mechanically propelled inland vessel of which he is in-charge.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 31]]
 
 ## Provision 85
 
@@ -1034,8 +1018,4 @@ Provided that no such order shall be made under this section after the expiry of
 (g) mortgages of any mechanically propelled inland vessels recorded in any register book maintained at any port in India under the enactment hereby repealed shall be deemed to have been recorded in the register book under the corresponding provision of this Act;
 (h) any licence, certificate of competency or service, certificate of survey, licenses or any other certificate or document issued, made or granted under the enactment hereby repealed and in force at the commencement of this Act shall be deemed to have been issued, made or granted under this Act and shall, unless cancelled under this Act, continue in force until the date shown in the certificate or document, as the case may be.
 (3) The matters specifically provided in this section, shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (X of 1897).
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

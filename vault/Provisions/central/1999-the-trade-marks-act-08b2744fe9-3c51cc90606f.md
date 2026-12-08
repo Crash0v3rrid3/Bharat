@@ -960,10 +960,6 @@ Provided that the police officer, before making any search and seizure, shall ob
 
 116. Evidence of origin of goods imported by sea.—In the case of goods brought into India by sea, evidence of the port of shipment shall, in a prosecution for an offence under this Act or under clause (b) of section 112 of the Customs Act, 1962 (52 of 1962) relating to confiscation of goods under clause (d) of section 111 and notified by the Central Government under clause (n) of sub-section (2) of section 11 of the said Act for the protection of trade marks relating to import of goods, be prima facie evidence of the place or country in which the goods were made or produced.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 112]]
-
 ## Provision 117
 
 117. Costs of defence or prosecution.—In any prosecution under this Act, the court may order such costs to be paid by the accused to the complainant, or by the complainant to the accused, as the court deems reasonable having regard to all the circumstances of the case and the conduct of the parties and the costs so awarded shall be recoverable as if they were a fine.
@@ -971,10 +967,6 @@ Provided that the police officer, before making any search and seizure, shall ob
 ## Provision 118
 
 118. Limitation of prosecution.—No prosecution for an offence under this Act or under clause (b) of section 112 of the Customs Act,1962 (52 of 1962), relating to confiscation of goods under clause (d) of section 111 and notified by the Central Government under clause (n) of sub-section (2) of section 11 of the said Act for the protection of trade marks, relating to import of goods shall be commenced after expiration of three years next after the commission of the offence charged, or two years after the discovery thereof by the prosecutor, whichever expiration first-happens.
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 112]]
 
 ## Provision 119
 
@@ -1101,20 +1093,12 @@ Explanation.—For the purposes of sub-section (2), “person” includes the re
 (4) The provisions of section 23 of the General Clauses Act, 1897 (10 of 1897) shall apply to the issue of a notification under this section as they apply to the making of a rule or bye-law the making of which is subject to the condition of previous publication.
 (5) A notification under this section shall not apply to goods made or produced beyond the limits of India and imported into India, if in respect of those goods, the Commissioner of Customs is satisfied at the time of importation that they are intended for exportation whether after transshipment in or transit through India or otherwise.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-
 ## Provision 140
 
 140. Power to require information of imported goods bearing false trade marks.—(1) The proprietor or a licensee of a registered trade mark may give notice in writing to the Collector of Customs to prohibit the importation of any goods if the import of the said goods constitute infringement under clause (c) of sub-section (6) of section 29.
 (2) Where goods, which are prohibited to be imported into India by notification of the Central Government under clause (n) of sub-section (2) of section 11 of the Customs Act, 1962 (52 of 1962), for the protection of trade marks, and are liable to confiscation on importation under that Act, are imported into India, the Commissioner of Customs if, upon representation made to him, he has reason to believe that the trade mark complained of is used as a false trade mark, may require the importer of the goods, or his agent, to produce any documents in his possession relating to the goods and to furnish information as to the name and address of the person by whom the goods were consigned to India and the name and address of the person to whom the goods were sent in India.
 (3) The importer or his agent shall, within fourteen days, comply with the requirement as aforesaid, and if he fails to do so, he shall be punishable with fine which may extend to five hundred rupees.
 (4) Any information obtained from the importer of the goods or his agent under this section may be communicated by the Commissioner of Customs to the registered proprietor or registered user of the trade mark which is alleged to have been used as a false trade mark.
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
 
 ## Provision 141
 
@@ -1182,10 +1166,6 @@ Provided that when such register is maintained wholly or partly on computer, the
 (a) exempt any person from any suit or other proceeding which might, but for anything in that Chapter, be brought against him; or
 (b) entitle any person to refuse to make a complete discovery, or to answer any question or interrogatory in any suit or other proceeding, but such discovery or answer shall not be admissible in evidence against such person in any such prosecution for an offence under that Chapter or against clause (h) of section 112 of the Customs Act, 1962 (52 of 1962) relating to confiscation of goods under clause (d) of section 111 of that Act and notified by the Central Government under clause (n) of sub-section (2) of section 11 thereof for the protection of trade marks relating to import of goods; or
 (c) be construed so as to render liable to any prosecution or punishment any servant of a master resident in India who in good faith acts in obedience to the instructions of such master, and, on demand made by or on behalf of the prosecutor, has given full information as to his master and as to the instructions which he has received from his master.
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 112]]
 
 ## Provision 152
 

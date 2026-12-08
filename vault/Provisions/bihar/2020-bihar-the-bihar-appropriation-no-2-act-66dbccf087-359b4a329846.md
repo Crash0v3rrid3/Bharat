@@ -11,6 +11,13 @@ Original: [[Statutes/bihar/2020-bihar-the-bihar-appropriation-no-2-act-66dbccf08
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.-
+(1) This Act may be called the Bihar Appropriation (No.-2) Act, 2020.
+(2) It shall extend to the whole of the state of Bihar.
+(3) It shall come into force with effect from 1st April 2020.
+
 ## Provision 2
 
 2. Withdrawal of Rs. 216020,35,45,000 (Two Lakh sixteen Thousand twenty Crore thirty five Lakh forty five Thousand) out of the Consolidated Fund of the State of Bihar for the year ending on the 31st March 2021.—From and out of the Consolidated Fund of the Bihar, there may be paid and applied amount not exceeding those mentioned in column-6 of the Schedule amounting in the aggregate to the sum of Rs. 216020,35,45,000 (Two Lakh sixteen Thousand twenty Crore thirty five Lakh forty five Thousand), only towards defraying the several charges which will come in course of payment during the year ending on the thirty first day of March 2021, in respect of the services specified in column-2 of the Schedule.

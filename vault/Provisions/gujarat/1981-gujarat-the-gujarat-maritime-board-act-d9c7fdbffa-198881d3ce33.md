@@ -135,10 +135,6 @@ Provided that.
 (a) no fees shall be payable to the Chairman or any other member who is a member of Parliament or State Legislature or a servant of the State Government or the Board;
 (b) any allowances payable to a member who is a Member of Parliament or Suite Legislature shall not exceed the compensatory allowance as defined in clause (a) of section 2 of the Parliament (Prevention of Disqualification) Act, 1959. or as the case may be, in the explanation in entry 11 in the Schedule to the Gujarat Legislative Assembly Members (Removal of Disqualifications) Act, 1960.
 
-**Citation candidates**
-
-- [[Statutes/central/1959-the-parliament-prevention-of-disqualification-act-6e26bb376d-91a3a22c6fe7]]
-
 ## Provision 13
 
 13. Members of Board of Committee not to vote in certain cases.—A member of the Board or of a Committee thereof, who—
@@ -458,10 +454,6 @@ CHAPTER VII. BORROWING POWERS OF BOARD.
 (3) Nothing herein contained shall after any claim which any representative of a deceased person may have against the survivor or survivors under or in respect of any security to which sub-section (1) applies.
 (4) For the purposes of this section, a body incorporated or deemed to be incorporated under the Companies Act, 1956, or the Co-operative Societies Act, 1912, or any other enactment for the time being in force, whether within or without India shall be deemed to die when it is dissolved.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 57
 
 57. Power of one or two or more joint holders to grant receipts.—Where two or more persons are joint holders of any Board security, any one of those persons may give an effetual receipt for any interest payable in respect of such security unless notice to the contrary has been given to the Board by any other of the holders.
@@ -469,10 +461,6 @@ CHAPTER VII. BORROWING POWERS OF BOARD.
 ## Provision 58
 
 58. Endorsements to be made on a security XXVI of 1881. itself.—Notwithstanding anything in section 15 of the Negotiable Instruments Act, 1881, no endorsement of a Board security which is transferable by endorsement shall be valid unless made by signature of the holder inscribed on the back of the security itself.
-
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 15]]
 
 ## Provision 59
 
@@ -569,10 +557,6 @@ CHAPTER VIII. REVENUE AND EXPENDITURE.
 
 73. General account of port. 15 of 1908.—All moneys received by or on behalf of a Board under the provisions of this Act and all moneys received by it as the Conservators of the Ports and of their approaches or as the body appointed under section 36 of the Indian Ports Act, 1908 shall be credited to a fund called the General Account of the Minor Ports.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 36]]
-
 ## Provision 74
 
 74. Application of moneys in general accounts.—(1) The moneys credited to the general account under section 73 shall be applied by the Board in payment of the following charges, namely:—
@@ -639,10 +623,6 @@ Provided that no such approval of the State Government shall be necessary where 
 ## Provision 83
 
 83. Power etc, of Board as conservator.—All the powers, authorities and restrictions contained in this Act in respect of the work by this Act authorised, shall apply to the works which may be executed by the Board as the Conservator of the port or as the body appointed under sub-section (1) of section 36 of the Indian Ports Act, 1908 and also to the sanction of such works, the estimate therefor and the expenditure therunder.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 36]]
 
 ## Provision 84
 

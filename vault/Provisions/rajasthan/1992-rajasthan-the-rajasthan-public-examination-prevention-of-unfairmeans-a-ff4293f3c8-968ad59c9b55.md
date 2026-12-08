@@ -28,6 +28,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 3
 
 3. Prohibition of use of unfairmeans.—No person shall use unfairmeans at any public examination.
+
+## Provision 4
+
 4. Unauthorised possession or disclosure of question paper.-No person who is not lawfully authorised or permitted by virtue of his duties so to do shall, before the time fixed for distribution of question papers to examinees at a public examination—
 (a) procure or attempt to procure or possess, such question paper or any portion or copy thereof; or
 (b) impart or offer to impart, information which he knows or has reason to believe to be related to, or derived from or to have a bearing upon such question paper.
@@ -43,6 +46,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 7
 
 7. Penalty for offence with preparation to cause hurt.— Whoever commits an offence punishable under section 6 having made preparation for, causing death of any person or causing hurt to any person or assaulting any person or for wrongfully restraining any person or for wrongful restraint shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine which may extend to five thousand rupees.
+
+## Provision 8
+
 8. Power to amend Schedule.-The State Government may, by notification in the Official Gazette include in the Schedule any other public examination in respect of which it considers necessary to apply the provisions of this Act and upon the publication in the Official Gazette the Schedule shall be deemed to have been amended accordingly.
 THE SCHEDULE (Section 2)
 1. Any examination conducted by the Board of Secondary Education for Rajasthan under the Rajasthan Secondary Examination Act, 1957 (Act No: 42 of 1957).

@@ -157,10 +157,6 @@ CHAPTER V Miscellaneous
 
 33. Officers to be public servants – Every Veterinary Officers, every officer and person authorized by the Veterinary Officer and all persons entrusted with the performance of any duty under the provisions of this Act or the rules made there under shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 34
 
 34. Delegation of functions – The State Government may, by notification, delegate to any officer of the State Government all or any of its powers or function under sections 5, 7, and 9.

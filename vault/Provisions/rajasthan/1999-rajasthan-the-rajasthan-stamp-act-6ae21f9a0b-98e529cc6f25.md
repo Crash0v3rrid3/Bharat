@@ -11,41 +11,240 @@ Original: [[Statutes/rajasthan/1999-rajasthan-the-rajasthan-stamp-act-6ae21f9a0b
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 5
+## Provision 4
 
-5. Agreement or memorandum of an agreement—
-(a) if relating to the sale of a bill of exchange; Ten rupees.
-(b) if relating to the sale of a Government security or Subject to a maximum of two hundred share in an incorporated company or other body rupees., ten rupees for every Rs. 10,000/-corporate; or part thereof, of the value of the security or share.
-(c) if relating to purchase or sale of an immovable Three percent of the total consideration property, when possession is neither given nor of the property as set forth in the agreed to be given; agreement or memorandum of an agreement:-
-Provided that the stamp duty paid on such agreement shall at the time of execution of a conveyance in pursuance of such agreement subsequently be adjusted towards the total amount of duty chargeable on the conveyance if such conveyance deed is executed within three years from the date of agreement.
-(d) if relating to secure the repayment of a loan 0.25% of the amount of loan or debt. or debt made by a bank or Finance Company;
-(e) if relating to giving authority or power to a The same duty as on conveyance (No promoter or a developer, by whatever name 21.)on the market value of the property. called, for construction on, or development of, or Provided that the provisions of section sale or transfer (in any manner whatsoever) of, 51 shall, mutatis mutandis, apply to such any immovable property; agreement or memorandum of an agreement as they apply to an instrument under that section:
-Provided further that if the proper stamp duty is paid under clause (eee) of Article 44 on a power of attorney executed between the same parties in respect of the same property then, the stamp duty under this Article shall be one hundred rupees.
-(f) if relating to any advertisement made for 0.25% of the amount agreed in the promotion of any product or program or event contract, subject to a minimum of rupees with an intention to make profits or business five hundred and maximum of rupees out of it,- twenty five thousand.
-(ff) If relating to conferring exclusive rights of telecasting, broadcasting or exhibition of an event or film,-
-(i) if the amount agreed does not exceed rupees Two rupees and fifty paise for every ten lacs; rupees 1,000 or part thereof on the amount agreed in the contract subject to minimum of rupees 100.
-(ii) in any other case Five rupees for every rupees 1,000 or part thereof on the amount agreed in the contract.
-(g) if not otherwise provided for; Five hundred rupees Exemption: Agreement or memorandum of agreement-
-(a) for or relating to the sale of goods or merchandise exclusively, not being a Note or Memorandum chargeable under No. 40;
-(b) made in the form of tenders to the Government for or relating to any loan. 5-A. Record of Transaction (Electronic or Otherwise) effected by a trading member through the association or stock exchange referred to in section 2, clause (ia) and (xxxvii),
-(a) if relating to sale and purchase of Government Fifty rupees for every rupees one crore securities. or part thereof of the value of security.
-(b) if relating to purchase or sale of securities, other than those falling under item (a) above—
-(i) in case of delivery 0.01 percent of the value of security.
-(ii) in case of non delivery 0.01 percent of the value of security.
-(c) if relating to futures and options trading. 0.01 percent of the value of futures and options trading.
-(d) if relating to forward contracts of commodities 0.01 percent of the value of the forward traded through an association or otherwise. contract.
-Explanation.- For the purpose of clause (b), securities shall have the same meaning as defined by the Securities Contract (Regulation) Act, 1956.
-6. Agreement or any other document (memorandum etc.) relating to the deposit of title deeds, pawn or pledge i.e. any documentary proof relating to,-
-(1) the deposit of title-deeds or instruments constituting or being evidence of the title to any property whatever, other than a marketable security, or
-(2) the pawn or pledge of movable property, where such deposit, pawn or pledge has been made by way of security for the repayment of money advanced or to be advanced by way of loan or an existing or future debt,-
-(a) if such loan or debt is repayable on demand or 0.25 percent of the amount of loan of more than three months from the date of the debt instrument evidencing the agreement or proof of deposit of title deeds.
-(b) if such loan or debt is repayable not more than Half the duty payable under clause three months from the date of such instrument: (a) for the amount secured. Exemptions: Instruments of pawn or pledge of agricultural produce, if unattested.
-7. Appointment in execution of a power whether of Two hundred rupees. trustees or of property movable or immovable where made by any writing not being a Will.
-8. Appraisement or valuation made otherwise than under an order of the court in the course of a suit,-
-(a) Where the amount does not exceed The same duty as on a bond (No. 14) for Rs. 1,000/- such amount.
-(b) in any other case One hundred rupees. Exemptions:
-(a) Appraisement or valuation made for the information of one party only and not being in any manner obligatory between parties either by an agreement or operation of law; or
-9. Apprenticeship-deed: including every writing Forty rupees. relating to the service or tuition of any apprentice, clerk or servant, placed with any master to learn any profession, trade or employment.
+4. Payment of stamp duty in cash.- (1) Notwithstanding anything contained in section 10,-
+(i) any instrument chargeable with the stamp duty may be executed on an unstamped paper; and
+(ii) The stamp duty chargeable on such instrument may be paid or collected in such manner as the State Government may prescribe by rules.
+(2) The registering officer or any other officer authorized by the State Government shall, on production of such proof of payment of stamp duty under clause (ii) of sub-section (1) as the State Government may prescribe by rules, endorse on the instrument the amount of stamp duty so paid in such manner as the State Government may prescribe by rules.
+(3) An instrument endorsed under sub-section (2) shall be deemed to be duly stamped under this Act and may be used or acted upon as such to all intents and for all purposes. 4-A. Rounding off of fractions in duty, fee or surcharge payable or allowances to be made.- In determining the amount of duty, surcharge or fee payable, or of the allowances to be made, under this Act, any fraction of one rupee, equal to or exceeding fifty paise shall be rounded off to the next one rupee, and any fraction of less than fifty paise shall be disregarded.
+
+## Provision 9
+
+9. Power to reduce, remit or compound duties. -
+(1) The Government, if satisfied that it is necessary to do so in the public interest, may by rule or order published in Official Gazette, reduce or remit, whether prospectively or retrospectively, in the whole or any part of the territories under its administration, the duties with which any instruments or any particular class of instruments, or any of the instruments belonging to such class, or any instruments when executed by or in favour of any particular class of persons, or by or in favour of any member of such class are chargeable.
+(2) The Inspector General of Stamps may by order provide for the composition or consolidation of duties in the case of receipt, policy of Insurance and issues by any incorporated company or other body corporate or of transfers where there is a single transferee, whether incorporate or not, of debentures, bonds or other marketable securities.
+Explanation- In sub-section (1) of section 9, the expression "the Government means,-"
+(a) in relation to stamp duty in respect of bills of exchange, cheques, promissory notes, bills of lading, letters of credit, policies of insurance, transfer of shares, debentures, proxies and receipts chargeable to stamp duty under the Indian Stamp Act, 1899 (Act No. 2 of 1899) the Central Government,
+(b) save as aforesaid, the State Government.
+9. A. Power to reduce or remit penalty or interest- The State Government, if satisfied that it is necessary to do so in the public interest, may by notification published in the official Gazette, reduce or remit, the penalty or interest or both imposed or chargeable under this Act." B. Of Stamps, and the mode of using them.
+10. Duties how to be paid-
+(1) Except as otherwise expressly provided in this Act, all duties with which any instrument are chargeable shall be paid, and such payment shall be indicated on such instruments by means of stamps,-
+(a) according to the provisions herein contained, or
+(b) When no such provision is applicable thereto, as the State Government may, by rule, direct.
+(2) the rules made under sub-section (1) may, among other matters, regulate,-
+(a) in the case of each kind of instrument the description of stamps which may be used;
+(b) in the case of instruments stamped with impressed stamps, the number of stamps which may be used; and
+(c) in the case of bills of exchange or promissory notes, the size of the paper on which they are written.
+(3) The Inspector General of Stamps may, subject to such conditions as he may deem fit to impose, authorize use of franking machine or any other machine specified by the State Government, for making impressions on instruments chargeable with duties to indicate payment of duties payable on such instruments,
+(4) (i) Where the Inspector General of Stamps or the Superintendent of Stamps when authorized by the Inspector General of Stamps in this behalf, is satisfied that having regard to the extent of instruments executed and the duty chargeable thereon, it is necessary in public interest to authorize any person, body or organization to such use of franking machine or any other machine, he may, by order in writing authorize such person, body or organization; and
+(ii) Every such authorization shall be subject to such conditions, if any, as the Inspector General of Stamps may, by any general or special order, specify in this behalf.
+(5) The procedure to regulate the use of franking machine or any other machine as so authorized shall be such as the Inspector General of Stamps may, by order determine.
+(6) An impression made under sub-sections (3) (4) and (5), on any instrument, shall have the same effect as if duty of an amount equal to the amount indicated in the impression has been paid, in respect of such instrument by means of stamps, under sub-section (1). 10-A. Certain departments, organisations, institutions etc., to ensure payment of stamp duty.- (1) Notwithstanding anything contained in this Act, the State Government may, by notification in the Official Gazette, direct that any department of the State Government, institution of Local Self-Government, Semi-Government organization, banking or nonbanking financial institution or the body owned, controlled or substantially financed by the State Government or any class of them, shall ensure that the proper stamp duty is paid to the State Government through electronic Government Receipt Accounting System (e-GRAS) in respect of such instruments, as may be specified in the notification, passing through their system or related to their functioning of which registration is not compulsory.
+(2) The Inspector General of Stamps shall authorise a person nominated by such department or body, etc. as mentioned in sub-section (1) as a proper officer for defacing the challan and making the endorsement on such instruments.
+(3) It shall be the duty of the proper officer so authorised under subsection (2) to make an endorsement on the instruments after defacing the challan, as follows:- Stamp duty of Rs._________ paid in *cash/by demand draft/by pay order/ e-Challan vide Receipt/Challan No._________/GRN No._______ CIN____ dated the___________. Seal of the Office. Signature of the Officer. *Strike out whatever is not applicable.
+
+## Provision 11
+
+11. Use of adhesive stamps. - The following instruments may be stamped with adhesive stamps, namely,-
+(a) Instruments chargeable with a duty not exceeding twenty paise except parts of bills of exchange payable otherwise than on demand and drawn in sets;
+(b) bills of exchange drawn or made out of India and promissory notes so drawn or made;
+(c) entry as an advocate on the roll of a High Court;
+(d) notarial acts; and
+(e) transfers by endorsement of shares in any incorporated company or other body corporate.
+
+## Provision 28
+
+28. Valuation in case of annuity, etc.- Where an instrument is executed to secure the payment of an annuity or other sum payable periodically, or where the consideration for a conveyance is an annuity or other sum payable periodically, the amount secured by such instrument or the consideration for such conveyance, as the case may be, shall, for the purposes of this Act, be deemed to be,-
+(a) Where the sum is payable for the definite period so that the total amount to be paid can be previously ascertained such total amount;
+(b) Where the sum is payable in perpetuity or for an indefinite time not terminable with any life in being at the date of such instrument or conveyance, the total amount which, according to the terms of such instrument or conveyance, will or may be payable during the period of twenty years calculated from the date on which the first payment becomes due; and
+(c) Where the sum is payable for an indefinite time terminable with any life in being at the date of such instrument or conveyance the maximum amount which will or may be payable as aforesaid during the period of twelve years calculated from the date on which the first payment becomes due.
+29. Stamps duty where value of subject matter is indeterminate-Where the amount or value of the subject matter of any instrument chargeable with ad valorem duty, cannot be, or, in the case of an instrument executed before the commencement of this Act, could not have been, ascertained at the date of its execution or first execution, nothing shall be claimable under such instrument more than the highest amount or value for which, if stated in an instrument of the same description, the stamp actually used would, at the date of such execution, have been sufficient:
+Provided that, in the case of the lease of a mine in which royalty or a share of the produce is received as the rent or part of the rent, it shall be sufficient to have estimated such royalty or the value of such share, for the purpose of stamp duty,-
+(a) when the lease has been granted by or on behalf of the Government, at such amount or value as the Collector may, having regard to all the circumstances of the case, have estimated as likely to be payable by way of royalty or share to the Government under the lease, or
+(b) when the lease has been granted by any other person, at twenty thousand rupees a year; and the whole amount of such royalty or share, whatever it may be, shall be claimable under such lease:
+Provided further that, where proceedings have been taken in respect of an instrument under section 35 or 45, the amount certified by the Collector shall be deemed to be the stamp actually used at the date of execution.
+30. Facts affecting duty to be set forth in instruments- (1) The consideration, if any, and all other facts and circumstances affecting the chargeability of any instrument with duty, or the amount of the duty with which it is chargeable, shall be fully and truly set forth therein.
+(2) In the case of instruments relating to immovable property chargeable with an ad valorem duty on the market value of the property, the instrument shall fully and truly set forth the land revenue in the case of revenue paying land, the annual rental or gross assets, if any, in the case of other immovable property, the local rates, municipal or other taxes, if any, to which such property may be subject, and any other particulars which may be prescribed by rules made under this Act.
+31. Direction as to duty in case of certain conveyances-
+(1) Where any property has been contracted to be sold for one consideration for the whole, and is conveyed to the purchaser in separate parts by different instruments, the consideration shall be apportioned in such manner as the parties think fit, provided that a distinct consideration for each separate part is set forth in the conveyance relating thereto and such conveyance shall be chargeable with ad valorem duty in respect of such distinct consideration.
+(2) Where property contracted to be purchased for one consideration for the whole, by two or more persons jointly, or by any person for himself and others, or wholly for others, is conveyed in parts by separate instruments to the persons by or for whom the same was purchased, for distinct parts of the consideration, the conveyance of each separate part shall be chargeable with ad valorem duty in respect of the distinct part of the consideration therein specified.
+(3) Where a person, having contracted for the purchase of any property but not having obtained a conveyance thereof, contract to sell the same to any other person and the property is in consequence conveyed immediately to the sub-purchaser, the conveyance shall be chargeable with ad valorem duty in respect of the consideration for the sale by the original purchaser to the sub-purchaser.
+(4) Where a person, having contracted for the purchase of any property but not having obtained a conveyance thereof, contracts to sell the whole, or any part thereof, to any other person or persons and the property is in consequence conveyed by the original seller to different person in parts, the conveyance of each part sold to a sub-purchaser shall be chargeable with ad valorem duty in respect only of the consideration paid by such sub-purchaser, without, regard to the amount or value of the original consideration; and the conveyance of the residue, if any, of such property to the original purchaser shall be chargeable with ad valorem duty in respect only of the excess of the original consideration over the aggregate of the consideration paid by the sub-purchasers:
+Provided that the duty on such last-mentioned conveyance shall in no case be less than ten rupees.
+(5) Where a sub-purchaser takes an actual conveyance of the interest of the person immediately selling to him, which is chargeable with ad valorem duty in respect of the consideration paid by him and is duly stamped accordingly, any conveyance to be after-wards made to him of the same property by the original seller shall be chargeable with a duty equal to that which would be chargeable on a conveyance for the consideration obtained by such original seller, or where such duty would exceed fifty rupees, with a duty of fifty rupees.
+Explanation- For the purpose of this section, the consideration with respect to an instrument shall, where it relates to chargeability of ad valorem duty, be deemed to be the market value of the property. E. Duty by whom payable.
+
+## Provision 32
+
+32. Duties by whom payable.- In the absence of an agreement to the contrary the expense of providing the proper stamp shall be borne,-
+(a) in the case of any instrument described in any of the following Articles of the Schedule, namely:-No. 2 (Administration bond) No. 6 (Agreement relating to deposit of title-deeds, pawn or pledge) No. 14 (Bond), No. 15 (Bottomry Bond), No. 25 (Customs Bond), No. 30 (Further charge-instrument of) No. 32 (Indemnity Bond), No. 37 (Mortgage deed), No. 48 (Release), No. 49 (Respondentia Bond), No. 50 (Security bond or Mortgage-deed), No. 51 (Settlement), -by the person drawing, making or executing such instrument;
+(b) in the case of a conveyance (including a re-conveyance of mortgaged Property) - by the grantee; in the case of a lease or agreement to lease by the lessee or intended lessee;
+(bb) in the case of a leave and licence agreement-by licence.
+(c) in the case of a counterpart of a lease-by the lessor;
+(cc) in the case of Bank Guarantee, Licence relating to arms and amunitions, Limited Liability Partnership (LLP)- by the person in favour of whom instrument is executed.
+(d) in the case of an instrument of exchange--by the parties in equal shares;
+(e) in the case of certificate of sale--by the purchaser of the property to which such certificate relates;
+(f) in the case of an instrument of partition-- by the parties thereto in proportion to their respective shares in the whole property partitioned, or when the partition is made in execution of an order passed by a revenue authority or Civil Court or arbitrator, in such proportion as such authority, Court or arbitrator directs;
+(ff) in the case of a works contract or a sub-contract--by the Contractor or sub-contractor, as the case may be;
+(g) in the case of any other instrument chargeable with stamp duty under this Act--by the person executing the instrument.
+33. Obligation to give receipt in certain cases-- Any person receiving any money exceeding five thousand rupees in amount, or any bill of exchange, cheque or promissory note for an amount exceeding five thousand rupees, or receiving in satisfaction or part satisfaction of a debt, any movable property exceeding five thousand rupees in value, shall, on demand by the person paying or delivering such money, bill, cheque, note or property, give a duly stamped receipt for the same and any person receiving or taking credit for any premium or consideration for any renewal of any contract of fire-insurance, shall within one month after receiving or taking credit for such premium or consideration, give duly stamped receipt for the same.
+34. Person from whom duty on an instrument is due - For the purposes of this Act, the person from whom duty on an instrument is due, is,-
+(a) the person liable under an agreement or under sections 19, 32 and 33, or
+(b) where clause (a) does not apply, the executant of the instrument.
+CHAPTER - III Adjudication as to Stamps
+35. Adjudication as to proper stamp - (1) When any instrument, whether executed or not and whether previously stamped or not, is brought to the Collector, and the person bringing it applies to have the opinion of that officer as to the duty, if any, with which it is chargeable, and pays a fee of five hundred rupees, the Collector shall determine the duty, if any, with which in his judgment, the instrument is chargeable.
+(2) For this purpose the Collector may require to be furnished with a true copy or an abstract of the instrument, and also with such affidavit or other evidence as he may deem necessary to prove that all the facts and circumstances affecting the chargeability of the instrument with duty, or the amount of the duty with which it is chargeable, are fully and truly set forth therein, and may refuse to proceed upon any such application until such true copy or abstract and evidence have been furnished accordingly:
+Provided that,-
+(a) no evidence furnished in pursuance of this section shall be used against any person in any civil proceeding, except in an inquiry as to the duty with which the instrument to which it relates is chargeable; and
+(b) every person by whom any such evidence is furnished shall, on payment of the full duty with which the instrument to which it relates, is chargeable, be relieved from any penalty which he may have incurred under this Act by reason of the omission to state truly in such instrument any of the facts or circumstances aforesaid.
+(3) Where the Collector has reason to believe that the market value of the property has not been truly set forth in the instrument brought to him for determining the duty under sub-section(1) he may, after such inquiry as he may deem proper and after giving a reasonable opportunity of being heard to the person bringing the instrument, determine the market value of such property for the purpose of duty. Determination of duty and Procedure thereon
+36. Certificate by Collector--
+(1) When an instrument brought to the Collector under section 35 is, in his opinion, one of a description chargeable with duty, and
+(a) The Collector determines that it is already fully stamped, or
+(b) the duty determined by the Collector under section 35, or such a sum as, with the duty already paid in respect of the instrument, is equal to the duty so determined, has been paid, the Collector shall certify by endorsement on such instrument that the full duty (stating the amount) with which it is chargeable, has been paid.
+(2) When such instrument is, in his opinion, not chargeable with duty, the Collector shall certify in the manner aforesaid that such instrument is not so chargeable.
+(2A) When an executed instrument brought to the Collector under section 35 is, in his opinion, one of the descriptions chargeable with duty and the duty determined by him exceeds the duty already paid in respect of the instrument, he shall require the payment of the balance amount within reasonable time as may be allowed by him and on payment of such amount the Collector shall certify by endorsement that the full duty (stating the amount), with which it is chargeable, has been paid.
+(3) Any instrument upon which an endorsement has been made under this section, shall be deemed to be duly stamped or not chargeable with duty, as the case may be; and, if chargeable with duty, shall be receivable in evidence or otherwise, and may be acted upon and registered as if it had been originally duly stamped:
+Provided that nothing in this section shall authorize the Collector to endorse any instrument chargeable with a duty not exceeding ten paise or any bill of exchange or promissory note, when brought to him, after the drawing or execution thereof, on paper not duly stamped.
+Provided further that:
+(a) any instrument executed or first executed in the State and brought to the Collector within one month of its execution or first execution, as the case may be; or
+(b) any instrument executed or first executed out of State and brought to the Collector within three months after it has been first received in the State; shall be chargeable with duty as applicable at the time of its execution and where any instrument is presented to the Collector after the period specified above, such instrument shall be chargeable with duty as applicable at the time of its presentation and calculated on the basis of market value, wherever applicable, prevalent on the date of its presentation before the Collector and he may certify accordingly.
+CHAPTER--IV Instrument not duly stamped
+
+## Provision 37
+
+37. Examination and impounding of instruments.- (1) Every person having by law or consent of parties authority to receive evidence, and every person incharge of a public office, except an officer of a police, before whom any instrument, chargeable, in his opinion, with duty, is produced or comes in the performance of his functions, shall, if it appears to him that such instrument is not duly stamped, impound the same.
+(2) For that purpose every such person shall examine every instrument so chargeable and so produced or coming before him, in order to ascertain whether it is stamped with a stamp of the value and description required by the law in force in the State when such instrument was executed or first executed:
+Provided that,-
+(a) nothing herein contained shall be deemed to require any Magistrate or Judge of a Criminal Court to examine or impound, if he does not think fit so to do, any instrument coming before him in the course of any proceeding other than a proceeding under Chapter IX or Part D of Chapter X of the Code of Criminal Procedure, 1973 (Act No. 2 of 1974);
+(b) In the case of a Judge of a High Court, the duty of examining and impounding any instrument under this section may be delegated to such officer as the Court appoints in this behalf.
+(3) For the purposes of this section in cases of doubt,--
+(a) The State Government may determine what offices shall be deemed to be public offices; and
+(b) The State Government may determine who shall be deemed to be persons incharge of public offices.
+(4) When a person incharge of a public office, during the course of inspection or otherwise, detects from an instrument or copy thereof or when it appears therefrom to the person referred to in sub-section (1) that the instrument is not duly stamped, such person shall forthwith make a reference to the Collector in that matter.
+(5) The Collector may, suo-moto or on such reference, call for the original instrument for ascertaining whether it is duly stamped and the instrument so produced shall be deemed to have been produced or come before him in the performance of his functions and in case the original instrument is not produced within the period specified by the Collector, he may require the payment of the proper duty or the amount required to make up the same together with the penalty under section 44.
+38. Special provisions as to unstamped receipts -- Where any receipt chargeable with a duty not exceeding one rupee is tendered to or produced before any officer unstamped in the course of audit of any public account, such officer may in his discretion, instead of impounding the instrument, require a duly stamped receipt to be substituted therefore.
+
+## Provision 39
+
+39. Instruments not duly stamped inadmissible in evidence, etc. --No instrument chargeable with duty under this Act shall be admitted in evidence for any purpose by any person having by law or consent of parties authority to receive evidence, or shall be acted upon, registered or authenticated by any such person or by any public officer, unless such instrument is duly stamped:
+Provided that,-
+(a) any such instrument shall, subject to all just exceptions, be admitted in evidence on payment of, -
+(i) the duty with which the same is chargeable, or in the case of an instrument insufficiently stamped, of the amount required to make up such duty, and
+(ii) a penalty at the rate of two percent of the amount of the deficient duty per month or part thereof for the period during which the instrument remained insufficiently stamped or twenty five percent of the deficient stamp duty, whichever is higher, but such penalty shall not exceed to two times of the deficient stamp duty.
+(b) where a contract or agreement of any kind is effected by correspondence consisting of two or more letters and any one of the letters bears the proper stamp; the contract of agreement shall be deemed to be duly stamped.
+(c) nothing herein contained shall prevent the admission of any instrument as evidence in any proceeding in a criminal court, other than a proceedings under chapter IX or Part D of Chapter X of the Code of Criminal Procedure, 1973 (Act No. 2 of 1974).
+(d) nothing herein contained shall prevent the admission of any instrument in any court when such instrument has been executed by or on behalf of the Government or where it bears the certificate of the Collector as provided by section 36 or any other provision of this Act.
+(e) nothing herein contained shall prevent the admission of a copy of any instrument or of an oral account of the contents of any instrument, if the stamp duty or a deficient portion of the stamp duty and penalty as specified in clause (a) is paid.
+(f) nothing herein contained shall prevent the admission of any instrument in evidence in any court when stamp duty on such instrument has already been paid in advance in the form of a consolidated lump sum.
+(g) nothing herein contained shall prevent the admission of any instrument in any court when such document has been executed by or on behalf of the Government or where it bears the Certificate of the Collector as provided by section 36 or any other provision of this Act.
+40. Admission of instrument, where not to be questioned - Where an instrument has been admitted in evidence, such admission shall not, except as provided in section 71, be called in question at any stage of the same suit or proceeding on the ground that the instrument has not been duly stamped.
+41. Admission of improperly stamped instruments - The State Government may make rules providing that, where an instrument bears a stamp of sufficient amount but or improper description, it may on payment of the duty with which the same is chargeable, be certified to be duly stamped, and any instrument so certified shall then be deemed to have been duly stamped as from the date of its execution.
+42. Instruments impounded how dealt with - (1) When the person impounding an instrument under section 37 has by law or consent of parties authority to receive evidence and admits such instrument in evidence upon payment of a penalty as provided by section 39 or of duty as provided by section 41, he shall sent to the Collector an authenticated copy of such instrument, together with a certificate in writing, stating the amount of duty and penalty levied in respect thereof, and shall sent such amount to the Collector, or to such person as he may appoint in this behalf.
+(2) In every other case, the person so impounding an instrument shall send it in original to the Collector:
+Provided that where the person who produced the instrument, or any party interested, is prepared to pay the cost of preparing a copy of the instrument, then:-
+(a) an authenticated copy of the instrument shall be got prepared by the person impounding the instrument;
+(b) only the authenticated copy shall be sent to the Collector;
+(c) the Collector shall take action on the authenticated copy as if it were the instrument in original; and
+(d) any certificate to be endorsed with reference to the instrument by the Collector under clause (a) of sub-section (1) of section 44 or under sub-section (1) of section 46 shall be endorsed on the authenticated copy, ordinarily within 30 days of receipt of the instrument by the Collector and when that copy is received back by the person impounding the instrument that person shall copy the certificate on the original instrument and also authenticate such copy of the certificate.
+
+## Provision 69
+
+69. Procedure in disposing of case stated.- (1) The High Court upon the hearing of any such case shall decide the questions raised thereby, and shall deliver its judgement thereon containing the grounds on which such decision is founded.
+(2) The High Court shall send to the Chief Controlling Revenue Authority by which the case was stated, a copy of such judgement under the seal of the High Court and signature of the Registrar; and the Chief Controlling Revenue Authority shall, on receiving such copy, shall pass such orders as are necessary for disposal of the case conformably to such judgement.
+70. Statement of case by other Court to High Court - (1) If any Court, feels doubt as to the amount of duty to be paid in respect of any instrument under proviso (a) to section 39, the judge may draw up a statement of the case and refer it, with his own opinion thereon, for the decision of the High Court to which, if he were the Chief Controlling Revenue Authority, he would, under section 67, refer the same.
+(2) Such High Court shall deal with the case as if it had been referred under section 67, and send a copy of its judgement under the seal of the High Court and the signature of the Registrar to the Chief Controlling Revenue Authority and another like copy to the judge making the reference, who shall, on receiving such copy, dispose of the case conformably to such judgement.
+(3) Reference made under sub-section (1) when made by a Court subordinate to a District Court shall be made through the District Court and when made by any subordinate Revenue Court, shall be made through the Court immediately superior.
+71. Revision of certain decision of Court regarding the sufficiency of stamps - (1) When any Court in the exercise of its civil or revenue jurisdiction or any Criminal Court in any proceeding, under the Code of Criminal Procedure, 1973 (Act No. 2 of 1974), makes any order admitting any instrument in evidence as duly stamped or as not requiring a stamp, or upon payment of duty and a penalty under section 39, the court to which appeals lie from, or references are made by, such first mentioned Court may, of its own motion, or on the application of the Collector, take such order into consideration.
+(2) If such Court, after such consideration is of opinion that such instrument should not have been admitted in evidence without the payment of duty and penalty under section 39 or without the payment of a higher duty and penalty than those paid, it may record a declaration to that effect, and determine the amount of duty with which such instrument is chargeable, and may require any person in whose possession or power such instrument then is, to produce the same, and may impound the same when produced.
+(3) When any declaration has been recorded under sub-section
+(2), the Court recording the same shall send a copy thereof to the Collector, and, where the instrument to which it relates has been impounded or is otherwise in the possession of such court, shall also send him such instrument.
+(4) The Collector may thereupon, notwithstanding anything contained in the order admitting such instrument in evidence, or in any certificate granted under section 46, or in section 47, prosecute any person for any offence against the Stamp Law which the Collector considers him to have committed in respect of such instrument:
+Provided that,--
+(a) no such prosecution shall be instituted where the amount which, according to the determination of such Court, was payable in respect of the instrument under section 39, is paid to the Collector, unless he thinks that the offence was committed with an intention of evading payment of the proper duty;
+(b) Except for the purposes of such prosecution, no declaration made under this section shall affect the validity of any order admitting any instrument in evidence, or of any certificate granted under section 46.
+72. Interest on duty, surcharge or penalty--
+(1) Where any amount of duty or surcharge is recoverable from a person as a result of any, order passed in any proceeding under this Act (including determination, appeal, revision, rectification or otherwise), he shall be liable to pay interest at the rate of twelve percent compounded per annum on the amount of duty or surcharge from the date of execution of such instrument until the date of payment of such amount.
+(2) Where any amount of penalty is recoverable from a person as a result of any order passed under this Act, he shall be liable to pay interest at the rate of twelve percent compounded per annum on the amount of such penalty from the date of such order until the date of payment of such amount.
+CHAPTER--VII Criminal Offences and Procedure
+
+## Provision 73
+
+73. Penalty for executing, etc., instrument not duly stamped.-
+(1) Any person,-
+(a) drawing, making, issuing, endorsing or transferring, or signing otherwise than as a witness, or presenting for acceptance or payment, or accepting, paying or receiving payment of, or in any manner negotiating, any bill of exchange payable otherwise than on demand or promissory note without the same being duly stamped; or
+(b) executing or signing otherwise than as a witness any other instrument chargeable with duty without the same being duly stamped; or
+(c) voting or attempting to vote under any proxy not duly stamped; shall for every such offence be punishable with fine which may extend to five thousand rupees;
+Provided that, when any penalty has been paid in respect of any instrument under section 39, section 44 or section 71, the amount of such penalty shall be allowed in reduction of the fine, if any, subsequently imposed under this section in respect of the same instrument upon the person who paid such penalty.
+(2) If a share-warrant is issued without being duly stamped, the company issuing the same, and also every person who, at the time when it is issued, is the managing director or secretary or other principal officer of the company shall be punishable with fine which may extend to five thousand rupees.
+74. Penalty for failure to cancel adhesive stamp - Any person required by section 12 to cancel an adhesive stamp and failing to cancel such stamp in the manner prescribed by that section, shall be punished with fine which may extend to one thousand rupees.
+
+## Provision 75
+
+75. Penalty for omission to comply with provision of section 30.-Any person who, with intent to defraud the Government,--
+(a) executes any instrument in which all the facts and circumstances required by section 30 to be set forth in such instrument are not fully and truly set forth; or
+(b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all such facts and circumstances; or
+(c) does any other act calculated to deprive the Government of any duty or penalty under this Act; shall be punishable with imprisonment for a term which may extend to three years, or with fine which may extend to twenty thousand rupees.
+76. Recovery of amount of deficit stamp duty - (1) Where any person liable to pay duty under this Act is convicted of an offence under section 75, in respect of any instrument (not being an instrument relatable to entry 91 of list I- Union List of the Seventh Schedule of the Constitution), the magistrate shall in addition to the punishment which may be imposed for such offence, recover summarily and pay to the Collector, the amount of duty, if any, due under this Act from such person in respect of that instrument and the Collector shall thereupon certify by endorsement on instrument that proper duty has been levied in respect thereof:
+Provided that if the person referred to in this sub-section has already paid any amount towards the duty payable under this Act in respect of the instrument in relation to which person was convicted, the magistrate shall recover only the difference in the amount of duty.
+(2) The amount recoverable under sub-section (1) shall be recovered by the Magistrate, as if it were a fine imposed under the Code of Criminal Procedure, 1973 (Act No. 2 of 1974).
+
+## Provision 77
+
+77. Penalty for refusal to give receipt and for devices to evade duty on receipts.-- Any person who,-
+(a) being required under section 33 to give a receipt, refuses or neglects to give the same; or
+(b) with intent to defraud the government to any duty upon a payment of money or delivery of property exceeding five hundred rupees in amount or value, gives a receipt for an amount or value not exceeding five hundred rupees or separates or divides the money or property paid or delivered; shall be punishable with fine which may extend to one thousand rupees.
+
+## Provision 78
+
+78. Penalty for not making out policy or making one not duly stamped. -- Any person who,-
+(a) receives or takes credit for, any premium or consideration for any contract of insurance and does not, within one month after receiving, or taking credit for, such premium or consideration, make out and execute a duly stamped policy or such insurance; or
+(b) makes, executes or delivers out any policy which is not duly stamped or pays or allows in account, or agrees to pays or allows in account, any money upon or in respect of, any such policy. shall be punishable with fine which may extend to two thousand rupees.
+79. Penalty for not drawing full number of bills or marine policies purporting to be in sets - Any person drawing or executing a bill of exchange payable otherwise than on demand or a policy of marine insurance purporting to be drawn or executed in a set of two or more, and not at the same time drawing or executing on paper duly stamped the whole number of bills or policies of which such bill or policy purports the set to consist, shall be punishable with fine which may extend to one thousand rupees.
+80. Penalty for post-dating bills and for other devices to defraud the revenue-- Any person who,-
+(a) with intent to defraud the Government of duty, draws, makes or issues any bill of exchange or promissory note bearing a date subsequent to that on which such bill or note is actually drawn or made; or
+(b) knowing that such bill or note has been so post-dated, endorses, transfers, presents for acceptance or payment, or accepts, pays or receives payment, of such bill or note, or in any manner negotiates the same; or
+(c) with the like intent, practices or is concerned in any act, contrivance or device not specially provided for by this Act or any other law for the time being in force; shall be punishable with fine which may extend to five thousand rupees.
+81. Penalty for breach of provisions of section 85-- Any person who commits a breach of the provisions of section 85 shall on conviction be punished,--
+(i) for a first offence with fine which may extend to five hundred rupees;
+(ii) for a second offence with fine which may extend to one thousand rupees, but which shall not be less than two hundred and
+(iii) for a third and subsequent offence with imprisonment for a term which may extend to two years and with fine which may extend to two thousand rupees.
+
+## Provision 82
+
+82. Penalty for breach of rule relating to sale of stamps and for unauthorized sale.-
+(a) Any person appointed to sell stamps who disobeys any rule made under section 86, and
+(b) any person not so appointed who sells or offers for sale any stamp (other than a ten paise or five paise adhesive stamp); shall be punishable with imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.
+83. Institution and conduct of prosecutions - (1) No prosecution in respect of any offence punishable under this Act or any Act hereby repealed shall be instituted without the sanction of the Collector or such other officer as the State Government generally, or the Collector specially authorises in that behalf.
+(2) The State Government or any officer generally or specially authorised by it in this behalf, may stay any such prosecution or compound any such offence.
+(3) The amount of any such composition shall be recoverable in the manner provided by section 56.
+84. Place of trial - Every such offence committed in respect of any instrument may be tried in any district in which such instrument is found as well as in any district in which such offence might be tried under the Code of Criminal Procedure for the time being in force.
+CHAPTER VII Supplemental Provisions
+85. Books, etc., to be open to inspection - (1) Every public officer or the association or Stock Exchange referred to in section 2, clause (ia) and (xxxvii), having in his custody any registers. books, records including electronic records, papers, documents or proceedings, the inspection whereof may tend to secure any duty, or to prove or lead to the discovery of any fraud or omission in relation to any duty, shall at all reasonable times. permit any officer whose duty it is to see that proper duty has been paid or any other officer not below the rank of Tehsildar authorised in writing by the Collector to inspect for such purpose the registers, books, records including electronic records, papers, documents and proceedings and to take such notes and extracts as he may deem necessary, without fee or charge.
+(2) Every such public officer shall also provide such registers books, records including electronic records, papers, documents and proceedings in original or authenticated copy to the Collector or any person authorised by the Collector on demand.
+86. Powers to make rules relating to sale of stamps - The State Government, may make rules for regulating -
+(a) The supply and sale of stamps and stamped papers,
+(b) The persons by whom alone such sale is to be conducted, and
+(c) The duties and remuneration of such persons:
+Provided that such rules shall not restrict the sale of ten paise or five paise adhesive stamps.
+87. Power to make rules generally to carry out the purposes under the Act - (1) The State Government may make rules by a notification in the official Gazette, to carry out generally the purposes of this Act, and may by such rules prescribe the fines, which shall in no case exceed five thousand rupees, to be incurred on breach thereof.
+(2) All rules made under this Act shall, be laid, as soon as may be after they are so made, before the State Legislature, while it is in session, for a period of not less than fourteen days which may be comprised in one session or in two successive sessions and if, before the expiry of the session in which they are so laid or of the session immediately following the State Legislature makes any modification in any of such rules, or resolves that any such rule should not be made, such rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done thereunder.
+88. Saving as to court fees - Except for the provisions as to copies contained in section 8, nothing contained in this Act shall be deemed to affect the duties chargeable under any enactment for the time being in force relating to court fees.
+89. Saving as to certain Stamps-- All stamps in denominations of annas four or multiples thereof shall be deemed to be stamps of the value of twenty-five paise, or, as the case may be, multiples thereof and shall, accordingly be valid for all the purposes of this Act.
+90. Application of the Indian Stamp Act, 1899 -- The Indian Stamp Act, 1899 (Act No. 2 of 1899), in so far as it relates to the subject matter relatable to entry 44 of List III of the Seventh Schedule to the Constitution in respect of document specified in entry 91 of List I of the said Schedule, shall notwithstanding anything contained in this Act or any law for the time being in force extend, to the whole of the State of Rajasthan.
+91. Repeal and Savings - (1) The Indian Stamp Act, 1899, as adapted in Rajasthan under the Rajasthan Stamp Law (Adaptation) Act, 1952 (No. VII of 1952), except in so far as it relates to documents specified in entry 91 of List I in the Seventh Schedule to the Constitution of India, is hereby repealed and the provisions of the Rajasthan General Clauses Act, 1955 (Rajasthan Act 8 of 1955), shall apply to such repeal:
+Provided that the repeal hereby shall not affect,--
+(i) any right, title, obligation or liability already acquired, accrued or incurred or anything done or suffered;
+(ii) any legal proceeding or remedy in respect of any such right, title, obligation or liability; under the provisions of the enactment hereby repealed and any such proceeding may be instituted, continued and disposed of and any such remedy may be enforced as if this Act had not been passed.
+(2) Any appointment, notification, notice, order, rule or form made or issued under the enactment hereby repealed shall be deemed to have been made or issued under the provisions of this Act, in so far as such appointment, notification, notice, order, rule or form is not inconsistent with the provisions of this Act and shall continue in force, unless and until it is superseded by an appointment, notification, notice, order, rule or form made or issued under this Act.
+THE SCHEDULE (See Section 3) 1 Acknowledgement of a debt exceeding twenty rupees Ten rupees. in amount or value, written or signed by or on behalf of a debtor in order to supply evidence of such debt in any book (other than a banker's pass-book) or on a separated piece of paper when such book or paper is left in the creditors possession:
+Provided that such acknowledgment does not contain any promise to pay the debt or any stipulation to pay interest or to deliver any goods or other property.
+2. Administration bond including a bond given under Two percent of the value of the sections 291, 375 and 376 of the Indian Succession bond Act, 1925 (Act No. 39 of 1925), or under section 6 of the Government Savings Bank Act, 1873 (Act No. 5 of 1873). 3- Adoption Deed, that is to say, any instrument (other One Thousand rupees. than a will) recording an adoption or conferring or purporting to confer any authority to adopt.
+4. Affidavit including an affirmation or declaration in Fifty rupees the case of persons by law allowed to affirm or declare instead of swearing. Exemptions: Affidavit or declaration in writing when made,-
+(a) as a condition of enrolment in the Indian Army or the Indian Air Force;
+(b) for the immediate purpose of being filled or used in any court or before the officer or any court; or
+(c) for the sole purpose of enabling any person to receive any pension or charitable allowance.
 
 ## Provision 10
 
@@ -53,22 +252,6 @@ Explanation.- For the purpose of clause (b), securities shall have the same mean
 11. Amendment in Articles of Association of a Company,-
 (i) if relating to increase in authorized share Half (0.5) percent of the increase in capital; authorized share capital.
 (ii) in any other case. Five hundred rupees. Exemption: Articles of any association not formed for profit and registered under section 25 of the Companies Act, 1956. (Act No. 1 of 1956).
-
-## Provision 12
-
-12. Articles of clerkship or contract whereby any person Five hundred rupees. first becomes bound to serve as a clerk in order to his admission as an attorney in any High Court. Assignment—See Conveyance (No. 21) and transfer of lease (No. 55), as the case may be. Attorney—See entry as an Attorney (No. 28) and Power of Attorney (No. 44) Authority to adopt—See Adoption deed (No. 3).
-13. Award, that is to say, any decision in writing by an arbitrator or umpire not being an award directing a partition, on a reference made otherwise than by an order of the court in the course of a suit:
-(a) Where the amount or value of the property to The same duty as on a bond (No. 14) for which the award relates as set forth in such same amount. award does not exceed Rs. 1,000/-.
-(b) In any other case One hundred rupees. 13-A. Bank Guarantee, that is to say, guarantee deed 0.25 percent of the amount secured executed by a bank as a surety to secure the due subject to maximum of rupees 25000/-performance of a contract or the due discharge of a liability.
-14. Bond as defined in clause (vi) of section 2 not being a Five percent of the amount or value debenture and not otherwise provided for by this Act secured. or by the Rajasthan Court Fees and Suits Valuation Act, 1961 (Act 23 of 1961) or by any other law for the time being inforce relating to court fee.
-15. Bottomry Bond, that is to say, any instrument The same duty as on a bond (No. 14) whereby the master of a seagoing ship borrows for same amount. money, on the security of the ship to enable him to preserve the ship or prosecute her voyage.
-16. Cancellation- Instrument (including any instrument by One hundred rupees which any instrument, previously executed is cancelled), if attested and not otherwise provided for.
-17. Certificate of sale (in respect of each property put The same duty as on a conveyance (No. up as a separate lot and sold) granted to the purchaser 21) for consideration equal to the of any property sold by public auction by a Civil or amount of the purchase-money or Revenue Court, or Collector or other Revenue Officer market value of the property, whichever or any other officer empowered by law to sale is higher."; property by public auction.
-18. Certificate or other document, evidencing the right One rupee for every one thousand rupees or title of the holder thereof or any other person, either or a part thereof, of the Market value, to any shares, scrip or stock in or of any incorporated of the Shares, Scrip or Stock. company or other body corporate or to become proprietor of shares, scrip or stock in or of any such company or body.
-19. Charter party, that is to say any instrument (except Fifty rupees. an agreement for the hire of a tug steamer) whereby a vessel or some specified principal part thereof is let for the specified purposes of the charterer, whether it includes a penalty clause or not.
-20. Composition-deed, that is to say, any instrument executed by a debtor,-
-(i) Whereby he conveys his property for the benefit The same duty as on a conveyance (No of his creditors. 21) on the market value of the property.
-(ii) in any other case. One hundred rupees. 20-A. Concession agreement as defined by section 2(x- 0.2 percent of the total project cost. a).
 
 ## Provision 21
 
@@ -177,52 +360,6 @@ Provided always that—
 (a) When an instrument of partition containing an agreement to divide property in severally is executed and partition is effected in pursuance of such agreement, the duty chargeable upon the instrument effecting such partition shall be reduced by the amount of duty paid in respect of the first instrument, but shall not be less than ten rupees;
 (b) Where land is held on revenue settlement for a period not exceeding thirty years and paying the full assessment, the value for the purpose of duty shall be calculated at not more than seven times the annual revenue.
 (c) Where a final order for effecting a partition passed by any Revenue Authority or any Civil Court, or an award by an arbitrator directing a partition, is stamped with the stamp required for an instrument of partition, and an instrument of partition in-pursuance of such order is executed, the duty on such instrument shall not exceed ten rupees.
-
-## Provision 43
-
-43. Partnership—
-(1) Instrument of partnership,—
-(a) where there is no share contribution in Two thousand rupees. partnership or where such share contribution brought in by way of cash does not exceed Rs. 50,000/-;
-(b) where such share contribution brought in by Two thousand rupees, subject to way of cash is in excess of Rs. 50,000/-, for maximum duty of rupees ten thousand. every Rs. 50,000/- or part thereof;
-(c) where such share contribution is brought in The same duty as on Conveyance (No. by way of only immovable property 21) on the market value of such property excluding the part of the property equal to the share of the partner in partnership who brought that property..
-(d) where such share contribution is brought in As per sub-clauses (a) and (b) on the part by way of both immovable property and of share contribution in the form of cash cash. and as per sub-clause (c) on the part of share contribution in the form of immovable property.
-(2) Dissolution of partnership,- The same duty as on Conveyance (No.
-(a) where the immovable property is brought in by 21) on the market value of such property any partner as his share contribution at the time of constitution of the partnership and such property is taken by any other partner as his share on dissolution;
-(b) where immovable property is acquired by the The same duty as on Conveyance (No. partnership after its constitution and such property 21) on the market value of such property is distributed among the partners on dissolution. excluding the part of the property equal to the share of the partner in partnership who takes that property on dissolution
-(3) Retirement of partner,- (a) where the The same duty as on Conveyance (No. partnership owns immovable property and the 21) on the market value of the part of the retiring partner takes no immovable property at the immovable property of the partnership time of his retirement; equal to the share of the retiring partner or partners in the partnership.
-(b) where the partnership owns immovable The same duty as on Conveyance (No. property and the retiring partner takes the 21) on the market value of such property. immovable property at the time of his retirement which was not brought in by him as his share of contribution at the time of constitution of the partnership;
-(c) where the partnership owns immovable The same duty as on Conveyance (No. property and the retiring partner takes the 21) on the market value of such property immovable property at the time of his retirement excluding the part of the property equal which was acquired by partnership after its to the share of the retiring partner in constitution; partnership.
-(d) where the partnership owns immovable Five hundred rupees. property and the retiring partner takes the immovable property at the time of his retirement which was brought in by him as his share of contribution at the time of constitution of the partnership;
-(e) where the partnership does not own any Five hundred rupees. immovable property at the time of retirement of such partner
-(4) in any other case. Five hundred rupees.
-44. Power of Attorney:- (as defined by section 2 (xxx), not being a proxy:
-(a) When executed for the sole purpose of procuring One hundred rupees. the registration of one or more documents in relation to a single transaction or for admitting execution of one or more such documents;
-(b) when authorising one person or more to act One hundred rupees. in single transaction other than the case mentioned in clause (a);
-(c) when authorising not more than five persons Two hundred rupees to act jointly and severally in more than one transaction or generally;
-(cc) xxx
-(d) when authorising more than five persons but Two hundred rupees not more than ten persons to act jointly and severally in more than one transaction or generally;
-(e) when given for consideration and The same duty as on conveyance (No authorising the attorney to sell any 21) for the amount of the consideration. immovable property;
-(ee) When power of attorney is given without consideration to sell immovable property to—
-(i) the father, mother, brother, sister, wife, Two thousand rupees. husband, son, daughter, grandson or grand-daughter of the executant.
-(ii) Any other person. Two percent of the market value of the property, which is the subject matter of power of attorney.
-Provided that the stamp duty paid on such power of attorney shall at the time of execution of a conveyance in pursuance of such power of attorney subsequently be adjusted toward the total amount of duty chargeable on the conveyance if such conveyance deed is executed within three years from the date of power of attorney.
-(eee) when given to promoter or developer by The same duty as on conveyance (No whatever name called, for construction 21) on the market value of the property: on, or development of, or sale or transfer Provided that the provisions of section (in any manner whatsoever) of, any 51 shall, mutatis mutandis, apply to such immovable property. an instrument of power of attorney as they apply to a conveyance under that section:
-Provided further that when proper stamp duty is paid under clause (e) of Article 5 on an agreement or memorandum of an agreement executed between the same parties and in respect of the same property, the duty chargeable under this clause shall be rupees one hundred.
-(f) in any other case. Fifty rupees for each person authorised. N.B.—The term 'Registration' includes every operation incidental to registration under the Indian Registration Act, 1908 (Act No. 16 of 1908).
-Explanation: For the purpose of this Article more persons than one when belonging to the same firm shall be deemed to be one person.
-45. Protest of Bill or Note, that is to say, any declaration Ten rupees. in writing made by a Notary Public or other person lawfully acting as such, attesting the dishonor of a Bill of Exchange or Promissory Note.
-46. Protest by the master of a ship, that is to say, any Ten rupees. declaration of the particulars of her voyage drawn up by him with a view to the adjustment of losses or the calculation of averages, and every declaration in writing made by him against the characters or the consignees for not loading or unloading the ship, when such declaration is attested or certified by the Notary Public or other person lawfully acting as such. See also Note of Protest by the master of a ship. (No. 41)
-47. Re-conveyance of mortgaged Property: The same duty as on conveyance (No
-(a) if the consideration for which the property was 21) for the amount of such consideration mortgaged does not exceed Rs. 1,000/-. as set forth in the reconveyance.
-(b) in any other case. One hundred rupees.
-48. Release, that is to say any instrument, (not being such a release as is provided for by section 26(2) whereby a co-owner, co-sharer or coparcener renounces his interest, share, part or claim in favour of another co-owner, co-sharer or co-parcener.
-(a) If the release deed of an ancestral property or 1.5 percent of the amount equal to the part thereof is executed by or in favour of market value of the share, interest, part brother or sister (children of renouncer's or claim renounced. parents) or son or daughter or son of predeceased son or daughter of a predeceased son or father's sister or son of predeceased brother or mother's brother or sister's son or sister's daughter or father or mother or spouse of the renouncer.
-(b) in any other case. The same duty as on conveyance (No 21) for the amount equal to the market value of the share, interest, part or claim renounced.
-49. Respondentia Bond, that is to say, any instrument The same duty as on a bond (No 14) for securing a loan on the cargo laden or to be laden on the amount of the loan secured. board a ship and making repayment contingent on the arrival of the cargo at the port of destination. Revocation of any Trust or settlement. See Settlement (No. 51); Trust (No. 56).
-50. Security Bond or Mortgage-deed, executed by way Subject to a minimum of rupees two of security for the due execution of an office, or to hundred, half (0.5) percent of the amount account for money or other property, received by secured. virtue thereof, or executed by a surety to secure the due performance of a contract or the due discharge of a liability. Exemption: Bond or other instrument when executed,—
-(a) by any person for the purpose of guaranteeing that the local income derived from private subscriptions to a charitable dispensary or hospital or any other object of public utility shall not be less than a specified sum per mensem:
-(b) by agriculturists taking advances from the Government or by their sureties as security for the re-payment of such advances;
-(c) by officers of Government or their sureties to secure the due execution of an office or the due accounting for money or other property received by virtue thereof.
 
 ## Provision 51
 

@@ -40,6 +40,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 42. Duties and responsibility of officers ’ while preposing the record of rights. Memo dt. 30-4-84
 43. Corrigendum on TLR & LR Act. 1960 by the Law Deptt. as modified up to July, 1979. ERRATA dt. 6-2-85 3 Memo dt. 19-38-85
 44. Recording of wakf Land.
+
+## Provision 45
+
 45. Assessment of holding due to change of classification or area. Memo dt. - -
 
 ## Provision 46
@@ -143,10 +146,6 @@ MEMORANDUM With reference to the Revenue Department Memorandum No. F. 417) -RCC/
 1. Whether the entries ‘>%(2) eta) AICI 241 Ca#14 ©... a “as prescribed under G. O. No. 15 for Col. No. 12 of khatian is necessary. 22.. Whether in the case of allotment of land the revenue assessed are to be entereet) in ‘Col. ‘No. he including the prescribed entries in Col. No. 12 of khatian;
 3. Lands declared as settled land u/s 11(3) of the T~L. R. & L, R. Act, 1960. are liable to pay.; land revenue from the date of enforcement of revenue in the area. In that case: whether revenue. to: be entered’in col, 9 including entries in col. 12. belos J a
 4. The records which have been. attested but not yet finally published will require correction inrespect of col No. 9 and 12 before final publication. In such case the pa-vha with the land holders Clarification in respect of the above noted point: ave as under:
-
-**Citation candidates**
-
-- [[Provisions/central/1960-the-tripura-land-revenue-and-land-reforms-act-7e6b75a030-8a57db48731a#Provision 8]]
 
 ## Provision 1
 

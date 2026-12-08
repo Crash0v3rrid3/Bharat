@@ -122,21 +122,30 @@ Provided that no such leave shall be granted in case of absence from the meeting
 Provided further that when an application is made by a councillor to the municipal council for leave to absent himself and the municipal council fails to inform the applicant of its decision on the application within a period of one month from the date of the application, the leave applied for shall be deemed to have been granted by the municipal council, the Deputy Commissioner either suo motu or on a report made to him and after such inquiry as he deems fit, shall declare the seat of the person concerned to have become vacant.
 (3) Any person aggrieved by the decision of the Deputy Commissioner under sub-section (2) may, within a period of thirty days from the date of such decision, appeal to the Government if the person affected by the order was a councillor of a city municipal council and to the Director of Municipal Administration if such person was a councillor of a town municipal council and the orders passed by the Government or the Director of Municipal Administration on such appeal shall be final:
 Provided that no order shall be passed under sub-sections (2) and (3) against any councillor without giving him a reasonable opportunity of being heard.
+
+**Citation candidates**
+
+- [[Provisions/karnataka/1964-karnataka-the-karnataka-municipalities-act-66d3224553-5cfe6642638f#Provision 37]]
+- [[Provisions/karnataka/1964-karnataka-the-karnataka-municipalities-act-66d3224553-5cfe6642638f#Provision 41]]
+
+## Provision 16A
+
 16A. Account of election expenses and maximum thereof.- (1) Every candidate at an election under this Act shall either by himself or by his election agent, keep a separate and correct account of all expenditure in connection with the election incurred or authorised by him or by his election agent between the date on which he has been nominated and the date of declaration of the result thereof, both dates inclusive.
 (2) Any expenditure incurred or authorised in connection with the election of the candidate under this Act by a political party or by any other association or body or persons or by any individual (other than the candidate or his election agent) shall not be deemed to be the expenditure in connection with the election incurred or authorised by the candidate or by his election agent for the purpose of sub-section (1).
 Explanation 1: For the purpose of this sub-section “political party” shall have the same meaning as in the Election Symbols (Reservation and Allotment) Order, 1968 for the time being in force.
 Explanation 2: For the removal of doubts, it is hereby declared that any expenditure incurred in respect of any arrangement made, facilities provided or any other act or thing done by any person in the service of the Government or the service of the Municipal Council in the discharge or purported discharge of his official duty for, or to, or in relation to, any candidate or his election agent or any other person acting with the consent of the candidate or his election agent (whether by reason of the office held by the candidate or for any other reason) shall not be deemed to be expenditure in connection with the election incurred or authorised by a candidate or by his election agent for the purpose of this section.
 (3) The account shall contain such particulars as may be prescribed.
 (4) The total of the said expenditure shall not exceed such amount as may be prescribed.
+
+## Provision 16B
+
 16B. Lodging of account with the returning officer.- Every contesting candidate at the election under this Act shall, within thirty days from the date of election of the returned candidate or, if there are more than one returned candidate at the election and the dates of the election are different, the later of those two dates lodge with the Returning Officer appointed at an election under this Act an account of his election expenses which shall be a true copy of the account kept by him or by his election agent under section 16A.
+
+## Provision 16C
+
 16C. Failure to lodge an account of election expenses.- If the State Election Commission is satisfied that any person,-
 (a) has failed to lodge an account of election expenses within the time and in the manner required by or under this Act; and
 (b) has no good reason or justification for the failure; The State Election Commission shall by order published in the official Gazette declare him to be disqualified and any such person shall be disqualified for a period of three years from the date of the order.
-
-**Citation candidates**
-
-- [[Provisions/karnataka/1964-karnataka-the-karnataka-municipalities-act-66d3224553-5cfe6642638f#Provision 37]]
-- [[Provisions/karnataka/1964-karnataka-the-karnataka-municipalities-act-66d3224553-5cfe6642638f#Provision 41]]
 
 ## Provision 18
 
@@ -229,10 +238,6 @@ Explanation.—In this clause the expression “vehicle” means any vehicle use
 (6) the holding of any meeting in which intoxicating liquors are served;
 (7) the issuing of any circular, placard or poster having a reference to the election which does not bear the name and address of the printer and publisher thereof;
 (8) any other practice which the Government may by rules specify to be a corrupt practice.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
 
 ## Provision 30
 
@@ -340,6 +345,9 @@ Provided that when it is necessary to cause a woman to be searched, the search s
 ## Provision 38A
 
 38A. Returning Officer, Presiding Officer etc. deemed to be on deputation to State Election Commission.—Notwithstanding anything contained in this Act or any other law for the time being in force, the returning officer, assistant returning officer, presiding officer, polling officer and any other officer appointed by or under this Act and any police officer designated for the time being by the Government, for the conduct of any election of councillors under this Act shall be deemed to be on deputation to the State Election Commission for a period commencing on and from the date of notification calling for such election and ending with the date of declaration of the result of such election and accordingly, such officer shall during that period, be subject to the control of superintendence and discipline of the State Election Commission.
+
+## Provision 38B
+
 38B. Voting machine at elections.- Notwithstanding anything contained in this Act or the rules made thereunder, the giving or recording of votes by voting machines may be adopted in such constituency or constituencies as the State Election Commission may having regard to the circumstances of each case specify.
 Explanation.- For the purpose of this section ‘voting machine’ means any machine or apparatus whether operated electronically or otherwise used for giving or recording of votes and any reference to a ballot box or ballot paper in this Act or the rules made thereunder shall, save as otherwise provided, be construed as including a reference to such voting machine wherever such voting machine is used in any election.
 
@@ -419,6 +427,9 @@ Provided that,—
 (a) in the absence of the president and unless prevented by reasonable cause, to preside at the meetings of the municipal council, and he shall, when so presiding, exercise the same authority as is vested in the president under clause (a) of sub-section (1) of section 43, and
 (b) pending the succession, appointment or election of a president, or during the absence of a president for any period exceeding seven days x x x, to exercise the powers and perform the duties of the president.
 (3) The Vice-President shall ex-officio be a member of all the Standing Committees but shall not be entitled to vote on any question.
+
+## Provision 45
+
 45. Rights and privileges of individual councillors and president.-
 (1) Any councillor may call the attention of the proper authority to any neglect in the execution of municipal work, to any waste of municipal property or the wants of any locality, and may suggest any improvements which he considers desirable.
 (2) Every councillor shall have the right to interpellate and to move resolutions on matters connected with the municipal administration, subject to such rules as may be prescribed.
@@ -872,6 +883,9 @@ Provided further that for the purposes of clause (j), a certificate issued by th
 (f) relates to any public meeting.
 (2) Notwithstanding the exemptions granted under sub-section (1A) it shall be open to the Municipal Council to collect service charges for providing civic amenities and for general or special services rendered at such rates as may be prescribed.
 (3) The taxes specified in sub-section (1) shall be assessed, levied and collected in accordance with the provisions of this Act and the rules made by the Government under section 323.
+
+## Provision 94A
+
 94A. Exemption of property tax on building and land of ex-servicemen.- (1) Notwithstanding anything contained in the foregoing provisions of this Chapter, the Municipal Council may exempt fifty percent of the property tax on any one of the land or building belonging to an ex-serviceman or family of a deceased ex-serviceman, in the manner as may be prescribed.
 Explanation.- For the purpose of this section,-
 (a) “ex-serviceman” means a person who has served in any rank in the regular Army, Navy and Air Force of the Union and includesa person who has served in Defence Security Corps, the General Reserve Engineering Force, the Lok Sahayak Sena and Para Military Forces;
@@ -882,16 +896,22 @@ Provided further that the ex-serviceman or his family as the case may be shall s
 (ii) is a permanent resident of Karnataka; and
 (iii) is residing in such building.
 (2) It shall be open to the Municipal Council to collect service charges for providing civic amenities and for general or special services rendered at such rates as may be prescribed.
+
+## Provision 94AA
+
 94AA. Levy of Urban Transport Cess.- (1) There shall be levied and collected an Urban Transport Cess at such rates not more than two percent on the property tax collected under section 94 of this Act and which shall be rounded of to the nearest rupee.
 (2) Nothing in this section shall affect the operation of the provisions of any other Act and the levy of Urban Transport Cess under this Act is in addition to, and not in lieu of, any other duty or cess that may be levied under any other law for the time being in force.
 (3) All money collected in the form of Urban Transport Cess shall be credited to the Urban Transport Fund created under section 149A of the Karnataka Municipal Corporations Act, 1976 (Karnataka Act 14 of 1977).
 (4) The State Government may by notification, make rules to prescribe the manner of collection of cess, maintenance and application of the Urban Transport Fund. 95 and 96. xxx
-97. Publication of resolution with notice.- (1) A municipal council shall by a resolution passed at a general meeting levy any tax specified in section 94 and in such resolution specify the classes of persons or properties which shall be made liable and the amount or rate at which the tax shall be levied. When such a resolution has been passed the municipal council shall publish a notice of such resolution in the notice board of its office and by advertisement in local newspapers.
-(2) The publication of such notice shall be conclusive evidence that the tax has been imposed in accordance with the provisions of this Act and the rules made thereunder.
 
 **Citation candidates**
 
-- [[Statutes/karnataka/1977-karnataka-the-karnataka-municipal-corporations-act-2f8f025c8f-af000a1e328c]]
+- [[Provisions/karnataka/1964-karnataka-the-karnataka-municipalities-act-66d3224553-5cfe6642638f#Provision 94]]
+
+## Provision 97
+
+97. Publication of resolution with notice.- (1) A municipal council shall by a resolution passed at a general meeting levy any tax specified in section 94 and in such resolution specify the classes of persons or properties which shall be made liable and the amount or rate at which the tax shall be levied. When such a resolution has been passed the municipal council shall publish a notice of such resolution in the notice board of its office and by advertisement in local newspapers.
+(2) The publication of such notice shall be conclusive evidence that the tax has been imposed in accordance with the provisions of this Act and the rules made thereunder.
 
 ## Provision 98
 
@@ -911,6 +931,9 @@ Provided that no such duty is leviable in respect of a mortgage where the amount
 (i) in respect of any instrument executed by or on behalf of or in favour of the Government in cases where but for this exemption the Government would be liable to pay the transfer duty under this section in respect of such instrument, or
 (ii) in respect of any instrument exempt from stamp duty under the Karnataka Stamp Act, 1957. Tax on vehicles, boats, animals and dogs.
 100. xxx Assessment of and liability to tax on buildings and lands.
+
+## Provision 101
+
 101. Description and class of property tax.- (1) Unless exempted under this Act or any other law, property tax shall be levied every year on all buildings or vacant land or both situated within the municipal area.
 (2) The property tax shall be levied in case of,-
 (a) commercial building at such percentage not being less than 0.5 percent (rupees five per thousand) not more than three percent of taxable capital value of the building. xxx
@@ -923,16 +946,31 @@ Provided that no such duty is leviable in respect of a mortgage where the amount
 Provided that the percentage so fixed may be different in different areas and for different classes of buildings and lands.
 Provided further that the land appurtenant to a building shall be exempted from levy of Property Tax.
 Explanation.- xxx
+
+## Provision 101A
+
 101A. Application of provisions.- (1) The provisions of Chapter IX-A of the Karnataka Municipal Corporations Act, 1976 shall mutatis mutandis apply to the municipalities established under this Act and the Karnataka Property Tax Board established under section 102D of the said Act shall be deemed to be the Property Tax Board for the purpose of this Act and the said Board shall have jurisdiction over the municipalities established under this Act.
 (2) No municipality or any officer of the municipality shall determine the valuation of any zone, area or any nature or class of building without consulting the Karnataka Property Tax Board. 1
+
+## Provision 102
+
 102. Method of Assessment of property tax.- (1) The taxable capital value of the building shall be assessed together with the land occupied by it. The taxable capital value of such land shall be assessed having regard to the market value guidelines of properties published of the land notified by the Government under section 45B of the Karnataka Stamp Act, 1957 subject to such rules as may be prescribed, the taxable capital value of the building shall be equivalent of fifty percent of the market value guidelines of properties published under section 45B of the Karnataka Stamp Act, 1957 minus depreciation at the time of assessment as may be notified by the Government from time to time
 (2) The taxable capital value of the vacant land shall be equivalent of fifty persent of the market value guidlenes of properties published of the land notified by the Government under section 45B of the Karnataka Stamp Act, 1957.
+
+## Provision 102A
+
 102A. Enhancement of property tax.- Notwithstanding anything contained in section 101 and 102 the property tax assessed and levied under either provision shall not be assessed each year thereafter but shall stand enhanced by 15 percent once in every three years commencing from the financial year 2005-2006:
 Provided that the Municipal Council may enhance such property tax xxx once in three years and different rates of enhancement may be made to different areas and different classes of buildings and lands:
 Provided further that the non assessment of property tax under this section during the block period of three years shall not be applicable to a building in respect of which there is any addition, alteration or variation to it.
 Provided also that nothing contained in this section shall be deemed to affect the power of State Government to direct an earlier revision of property tax.
+
+## Provision 103
+
 103. Rebate for self-occupied building.- A rebate at the rate of fifty percent of the property tax shall be allowed in respect of any residential building or part of a residential building which is occupied by the owner of such building.
 104. - xxx
+
+## Provision 105
+
 105. Assessment of property tax.- (1) Every owner or occupier who is liable to pay property tax under this Act shall submit every year to the Municipal Commissioner or the Chief Officer, as the case may be or the officer authorised by the Municipal Commissioner or the Chief Officer in this behalf (hereinafter referred to as authorised officer), a return in such form, within such period and in such manner as may be prescribed:
 Provided that, if the owner or occupier who is liable to pay tax files his returns and also pays the property tax which is due within one month from the date of commencement of the financial year he shall be allowed a rebate of five percent on the tax payable by him.
 (2) Before any owner or occupier submits any return under sub-section
@@ -947,9 +985,15 @@ Provided that, if the owner or occupier who is liable to pay tax files his retur
 (7) The Municipal Commissioner or the Chief Officer, as the case may be, or the authorised officer shall consider the objections and pass such order either confirming or revising the assessment of such tax and penalty if any, within a period of sixty days from the date of filling objections and a copy of the order shall be sent to the owner or occupier concerned.
 (8) The property tax shall be paid by the person primarily liable within ninety days after the commencement of every year, If default is made in making payment the person liable to pay shall pay a penalty at the rate of two percent per month of the amount of tax remaining unpaid after the expiry of the period
 (9) In order to facilitate filing of return by an owner or occupier of any building or vacant land and assessment of property tax the Municipal Council shall from time to time issue guidelines for determining the taxable capital value and property tax payable thereon.”
+
+## Provision 106
+
 106. Preparation and publication of property tax register.- (1) A Property tax register in respect of buildings or vacant lands or both in the municipal area containing such particulars shall be prepared and revised in such manner as may be prescribed.
 (2) xxx
 (3) The authorised officer may on an application made by any person and subject to payment of such fees as may be specified by the Municipal Council from time to time, permit such person to inspect the Property tax register at reasonable hours or grant certified extract of the entries in the register or certified copies thereof.
+
+## Provision 107
+
 107. Levy of penalty on unlawful building.- (1) Whoever unlawfully constructs or reconstructs any building or part of a building,-
 (i) on his land without obtaining permission under this Act or in contravention of any condition attached to such permission; or
 (ii) on a site belonging to him which is formed without approval under the relevant law relating town and country planning; or
@@ -958,13 +1002,12 @@ Provided that such levy and collection of penalty shall not be construed as regu
 (2) Penalty payable under sub-section (1) shall be determined and collected by such authority and in such manner as may be prescribed. The penalty so payable shall be deemed to be the tax due for the purpose of chapter VII.
 (3) Any person aggrieved by the determination and collection of penalty under sub-section (2) may within thirty days from the date of receipt of the order appeal to the prescribed authority whose decision thereon shall be final.
 (4) The prescribed authority may after giving a reasonable opportunity of being heard to the Appellant and Municipal Council pass such order as it deems fit.
+
+## Provision 107A
+
 107A. Survey of lands and buildings and preparation of property register.- (1) The Municipal Commissioner or the Chief Officer as the case may be, shall, subject to the general or special orders of the Government, direct a survey of buildings or vacant land or both within the Municipal area with a view to the assessment of property tax and may obtain the services of any qualified person or agency for conducting such survey and preparation of property register.
 (2) A property register shall be maintained in such manner and containing such particulars in respect of buildings or vacant land or both as may be prescribed.
 (3) For the purpose of preparation of property register or assessment of property tax the Municipal Commissioner or the Chief Officer as the case may be or any person authorised by him in this behalf may enter, inspect, survey or measure any vacant land or building after giving notice to the owner or occupier before such inspection and the owner or occupier shall be bound to furnish necessary information required for the purpose.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1957-karnataka-the-karnataka-stamp-act-9554270b90-166b7f85710e]]
 
 ## Provision 108
 
@@ -990,12 +1033,18 @@ Provided that such levy and collection of penalty shall not be construed as regu
 
 112. Form of notice.—(1) The notice to be given under section 111 shall be in the form either of Schedule VIII or Schedule IX, as the case may be, and shall state clearly and correctly all the particulars required by the said form.
 (2) xxx
+
+## Provision 113
+
 113. Name of transferee to be entered in property tax register.-Whenever such transfer comes to the knowledge of the Municipal Commissioner or Chief Officer through such notice the name of the transferee shall be entered in the property tax register.
 
 ## Provision 114
 
 114. Liability for payment of property tax continue in the absence of notice of transfer.—(1) Every person primarily liable for the payment of a tax imposed on any premises in the form of property tax who transfers his title to or over such premises without giving notice of such transfer to the municipal council as aforesaid, shall, in addition to any other liability which he incurs through such neglect, continue to be liable for the payment of all taxes from time to time payable in respect of the said premises, until he gives such notice, or until the transfer shall have been recorded in the registers of the municipal council.
 (2) Nothing in this section shall be deemed to affect the liability of the transferee for the said taxes or to affect the prior claim of the municipal council on the premises conferred by section 151 for the recovery of the taxes due thereon.
+
+## Provision 115
+
 115. Power to assess in case of escaped from assessment.-Notwithstanding anything contrary contained in this Act or the rules made thereunder if for any reason, any person liable to pay any of the taxes, cess, rates, fees or charges leviable under this chapter has escaped assessment in any year, the Municipal Commissioner or the Chief Officer as the case may be, or the authorised officer may at any time within six years from the date on which such person should have been assessed, serve on such person a notice assessing him to the tax, rate, cess, charges or fees due and demanding payment thereof within fifteen days from the date of such service; and the provisions of this Act and rules made thereunder shall so far as may be, apply as if the assessment was made in the year to which tax, rate, cess, charges or fee relates. 116 to 122 x x x x x x Toll. 123 to 127 x x x 128 and 129 xxx 130 and 131 x x x
 132. xxx Advertisements and Advertisements Tax.
 
@@ -1065,6 +1114,9 @@ Provided that nothing in this section shall affect the right or power of a munic
 
 140. Power of Government to suspend or prohibit levy of objectionable taxes.— (1) If it shall at any time appear to the Government on complaint made or otherwise, that any tax or fee leviable by a municipal council, is unfair in its incidence, or that the levy thereof, or of any part thereof, is obnoxious to the interests of the general public, the Government may require the said municipal council, within such period as it shall fix in this behalf, to take measures for removing any objection which appears to it to exist to the said tax or fee, and if within the period so fixed, such requirements shall not be carried into effect to the satisfaction of the Government, it may, by notification suspend the levy of such tax or fee, or of such part thereof, until such time as the objection thereto shall be removed.
 (2) The Government may at any time, by a notification, rescind any such suspension.
+
+## Provision 141
+
 141. Power of the Government to require municipal council to impose taxes.- The Government may by notification require the municipal council or Town Panchayat to impose any tax specified in the notification as may be imposed under section 94 in such manner and to such extent as the Government considers fit and the municipal council or the Town Panchayat, as the case may be, shall forthwith proceed to impose the tax in accordance with the requisition.
 CHAPTER VII
 RECOVERY OF MUNICIPAL CLAIMS
@@ -1209,10 +1261,6 @@ IMPROVEMENT SCHEMES AND IMPROVEMENT BOARDS
 (3) Notwithstanding anything to the contrary contained in this Act, or in any other law for the time being in force, the Government may, whenever it deems it necessary, require the municipal council to take up any improvement scheme or work and execute it subject to such terms and conditions as may be specified by the Government.
 (4) Upon the passing of a resolution by the municipal council that an improvement scheme under this section is necessary in respect of any locality, it shall be lawful for any person either generally or specially authorised by the municipal council in this behalf and for the municipal servants assisting him, to do all such acts on or in respect of land in that locality as it would be lawful for an officer duly authorised by the Government to act under sub-section (2) of section 4 of the Land Acquisition Act, 1894, and for his servants and workmen to do thereunder; and the provisions contained in section 5 of the said Act shall likewise be applicable in respect of damage caused by any of the acts first mentioned.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 156
 
 156. Particulars to be provided for in an improvement scheme.— Every improvement scheme under section 155,—
@@ -1251,10 +1299,6 @@ IMPROVEMENT SCHEMES AND IMPROVEMENT BOARDS
 (2) The declaration shall be published in the official Gazette and shall state the limits within which the land proposed to be acquired is situate, the purpose for which it is needed, its approximate area, and the place where a plan of the land may be inspected. The publication of such declaration shall be deemed to be the publication of a declaration under section 6 of the Land Acquisition Act, 1894.
 (3) The said declaration shall be conclusive evidence that the land is needed for a public purpose, and the municipal council shall, upon the publication of the said declaration, proceed to execute the scheme.
 (4) Subject to the provisions of sub-section (4) of section 155 and sub-sections (2) and (3) of this section, the provisions of the Land Acquisition Act, 1894, shall be applicable for purposes of acquisition of land in respect of an improvement scheme under this Chapter; and after the land vests in the Government under section 16 of the Land Acquisition Act, 1894, the Deputy Commissioner shall, upon payment of the cost of the acquisition and upon the municipal council agreeing to pay any further costs which may be incurred on account of the acquisition, transfer the land to the municipal council, and the land shall thereupon vest in the said municipal council.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 160
 
@@ -1308,10 +1352,6 @@ Provided that every party to such proceedings shall be entitled to appear before
 ## Provision 169
 
 169. Agreement of payment not to bar acquisition under a fresh declaration.—If any land, in respect of which the payment of a betterment fee has been accepted in pursuance of sub-section (3) of section 161 or has been made after its determination under section 162 or in respect of which an agreement in regard to the betterment fee has been executed under section 166, be subsequently required for any of the purposes of this Chapter the payment or agreement shall not be deemed to prevent the acquisition of the land in pursuance of a fresh declaration published under section 6 of Land Acquisition Act, 1894.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 170
 
@@ -1554,6 +1594,9 @@ Provided further that where the portion of the building is built in violation of
 (b) thirty five percent of the market value, determined in accordance with the Karnataka Stamp Act, 1957 and the rules made thereunder, of the portion of the building built in violation of the provisions referred to above, if such violation of set back norms and permissible floor area ratio exceeds twelve and a half percent but does not exceed twenty five percent.
 (3) No person shall be liable to pay fine or fee for regularization under any other law if he has paid regularization fee under this Act for the same violations.
 (4) All payments made under sub-section (1) shall be credited to a separate fund kept in the concerned Local/Planning Authority called the urban areas infrastructure Development fund which shall be utilized in such manner, for the development of infrastructure, civic amenities, lighting, parks, drinking water drainage system and for any other infrastructure, as may be prescribed.
+
+## Provision 187B
+
 187B. Penalty against jurisdictional officer failing to prevent unauthorised deviations or constructions.- The jurisdictional officer who is proved to have failed to prevent unauthorized deviation or construction that have taken place in his jurisdiction shall be liable for such punishment as may be prescribed
 
 ## Provision 188
@@ -2167,10 +2210,6 @@ Provided that nothing in this section shall be deemed to prohibit the use of lig
 (2) Any person who having unauthorisedly occupied, whether before or after the commencement of the Karnataka Municipal Corporations and certain other Laws (Amendment) Act, 1984, any land belonging to a Municipal Council to the use or occupation of which he is not entitled or has ceased to be entitled, fails to vacate such land in pursuance of an order under sub-section (1) of section 5 of the Karnataka Public Premises Eviction of Unauthorised Occupants) Act, 1974 (Karnataka Act 32 of 1974), shall, on conviction, be punished with imprisonment for a term which may extend to three years and with fine which may extend to five thousand rupees and with a further fine which may extend to fifty rupees per acre of land or part thereof for every day on which the occupation continues after the date of the first conviction for such offence.
 (3) Whoever intentionally aids or abets the commission by any other person of an offence punishable under sub-section (1) or sub-section (2) shall, on conviction, be punishable with the same punishment provided for such offence under the said sub-sections.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1974-karnataka-the-karnataka-public-premises-eviction-of-unauthorised-occup-a416438180-247ca807522e]]
-
 ## Provision 263
 
 263. General penalty.—Whoever, in any case in which a penalty is not expressly provided by this Act or any rule or bye-law thereunder, fails to comply with any notice, order or requisition issued under any provision thereof or of any rule or bye-law thereunder or otherwise contravenes any of the provisions of this Act, or rule or bye-law thereunder shall be punished with fine which may extend to one hundred rupees, and in the case of a continuing failure or contravention with an additional fine which may extend to ten rupees for every day after the first during which he has persisted in the failure or contravention.
@@ -2440,7 +2479,7 @@ Provided further that before giving such sanction the Director of Municipal Admi
 
 **Citation candidates**
 
-- [[Statutes/karnataka/1977-karnataka-the-karnataka-municipal-corporations-act-2f8f025c8f-af000a1e328c]]
+- [[Additional Documents/notification/state-karnataka/4139b9a99623aa69-5874810e39d9]]
 
 ## Provision 302B
 
@@ -2454,6 +2493,10 @@ Provided further that before giving such sanction the Director of Municipal Admi
 (2) The Governor shall cause every recommendation made by the Commission under this section together with an explanatory memorandum as to the action taken thereon to be laid before both the Houses of the State Legislature.
 CHAPTER XII
 CONTROL
+
+**Citation candidates**
+
+- [[Additional Documents/notification/state-karnataka/4139b9a99623aa69-5874810e39d9]]
 
 ## Provision 303
 
@@ -2951,6 +2994,7 @@ Provided that it shall be competent to the Town Panchayat subject to the previou
 
 **Citation candidates**
 
+- [[Additional Documents/notification/state-karnataka/4139b9a99623aa69-5874810e39d9]]
 - [[Provisions/karnataka/1964-karnataka-the-karnataka-municipalities-act-66d3224553-5cfe6642638f#Provision 349]]
 
 ## Provision 355C
@@ -3023,6 +3067,10 @@ Provided that it shall be competent to the municipal council, subject to the pre
 (i) all appeals pending before any authority shall, so far as may be practicable, be disposed of as if such local area had been included in the smaller urban area when they were filed;
 (j) all prosecutions instituted by or on behalf of the panchayat and all suits or other legal proceedings instituted by or against the panchayat or any officer of the panchayat pending at the said date shall be continued by or against the municipal council as if such local area had been included in the smaller urban area when such prosecutions, suits or proceedings were instituted.
 
+**Citation candidates**
+
+- [[Additional Documents/notification/state-karnataka/4139b9a99623aa69-5874810e39d9]]
+
 ## Provision 358
 
 358. Term of office of members of interim municipal council and their powers.—(1) The Government shall, within a period not exceeding six months from the date on which the interim municipal council has been constituted, take steps in accordance with section 11 for the purpose of determining the number of councillors of, and for holding elections for, a new municipal council.
@@ -3045,6 +3093,10 @@ Provided that it shall be competent to the municipal council, subject to the pre
 (h) all prosecutions instituted by or on behalf of the panchayat and all suits or other legal proceedings instituted by or against the panchayat or any officer of the panchayat pending at the said date shall be continued by or against the municipal council as if the said local area had been included in the smaller urban area when such prosecutions, suits or proceedings were instituted;
 (i) all arrears of rates, taxes and fees, vesting in the municipal council shall, notwithstanding that such rates, taxes, and fees cannot be levied under this Act, be recoverable in the same manner as a tax recoverable under Chapter VII;
 (j) until the reconstitution of the municipal council in accordance with the provisions of this Act, notwithstanding anything to the contrary contained in this Act, one person ordinarily resident in the local area absorbed in the smaller urban area who is nominated by the Government shall be an additional councillor of the municipal council.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/state-karnataka/4139b9a99623aa69-5874810e39d9]]
 
 ## Provision 360
 
@@ -3331,6 +3383,9 @@ Provided also that any reference in any enactment or in any instrument to any pr
 (3) The Government may, by notification, delegate to the Director all or any of the powers exercisable under this Act by xxx the Deputy Commissioner. On the issue of such notification, xxx the Deputy Commissioner shall cease to exercise the powers delegated to the Director.
 (3A) The Government may, by notification, delegate to the Deputy Commissioner any of the powers exercisable by the Director.
 (4) There shall also be a legal cell in the Directorate consisting of such number of officers and possessing such qualifications as may be prescribed.
+
+## Provision 388A
+
 388A. Direction and control.- (1) without prejudice to any of the provisions of this Act and notwithstanding anything contained in any other law for the time being in force, the State Government or as the case may be the Director of Municipal Administration shall require,-
 (a) all City Municipal Councils, Town Municipal Councils and Town Panchayats and all its officers;
 (b) all Municipal Corporations other than Bruhat Bangalore Mahanagara Palike established under the Karnataka Municipal Corporations Act, 1976 and all its officers,-
@@ -3338,6 +3393,9 @@ Provided also that any reference in any enactment or in any instrument to any pr
 (ii) to furnish any return, plan, estimate, accounts or statistics; and
 (iii) to furnish or obtain any report; and thereupon such City Municipal Council, town Municipal Council, town Panchayat or as the case may be Municipal Corporation shall comply with such requirement.
 (2) The Director of Municipal Administration or as the case may be the State Government may depute any of its officers to inspect or examine any department, office, service, work or property of the City Municipal Council, Town Municipal Council, Town Panchayat or as the case may be the Municipal Corporation and to report thereon and such officer may, for the purpose of such inspection or examination, exercise all the powers of the State Government or the Director of Municipal Administration.
+
+## Provision 389
+
 389. - Removal of difficulties.- If any difficulty arises in giving effect to the provisions of this Act, the Government may, by order published in the Official Gazette as the occasion may require do anything which appears to it to be necessary to remove the difficulty. 1964: KAR. ACT 22 Municipalities 901
 SCHEDULE IV. x x x
 SCHEDULE V. x x x

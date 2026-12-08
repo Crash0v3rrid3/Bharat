@@ -11,10 +11,49 @@ Original: [[Statutes/central/2012-spices-grading-and-marking-rules-2012-e9a415c6
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, application and commencement. - (1)These rules may be called Spices Grading and Marking Rules, 2012.
+(2) They shall apply to the following spices (whole and powder) namely:-
+(a) Turmeric
+(b) Chillies
+(c) Black Pepper
+(d) Cardamom
+(e) Large Cardamom
+(f) Coriander
+(g) Ginger
+(h) Cumin
+(i) Cumin Black (Kalonji)
+(j) Fennel
+(k) Fenugreek
+(l) Celery seed
+(3) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. (1) Definitions. - In these rules, unless the context otherwise requires,-
+(a) “Agricultural Marketing Adviser” means the Agricultural Marketing Adviser to the Government of India;
+(b) “authorised packer” means a person or a body of persons who has or have been granted a certificate of authorisation to grade and mark spices in accordance with the grade standards and procedure prescribed under these rules;
+(c) “Certificate of Authorisation” means a certificate issued under the provisions of the General Grading and Marking Rules, 1988, authorising a person or a body of persons to grade and mark spices (whole and powder) with the grade designation mark;
+(d) “General Grading and Marking Rules” means the General Grading and Marking Rules, 1988 made under section 3 of the Agricultural Produce (Grading and Marking) Act, 1937 (1 of 1937);
+(e) “grade designation mark” means the “Agmark Insignia” referred to in rule 3.
+(f) “Schedule” means a Schedule appended to these rules.
+(2) Words and expressions used in these rules and not defined but defined in the Agricultural Produce (Grading and Marking) Act, 1937 (1of 1937) and the General Grading and Marking Rules, 1988 shall have the same meanings as are assigned to them under the said Act and the said rules.
+
+## Provision 3
+
+3. Grade designation mark.- The grade designation mark shall consist of “AGMARK Insignia” consisting of a design incorporating the certificate of authorisation number, the word “AGMARK”, name of commodity and grade designation resembling the design as set out in Schedule I.
+
 ## Provision 4
 
 4. Grade designations. – The grade designations to indicate the quality of spices shall be as set out in column I of Criteria for Grade designation of Schedule II to XXXII.
+
+## Provision 5
+
 5. Quality. - For the purpose of these rules, the quality of spices shall be as given in Schedule- II to XXXII.
+
+## Provision 6
+
 6. Method of packing.- (1)Spices (whole and powder) shall be packed in new clean and dried jute bags, paper bags, cloth bags, poly woven bags with inner lining of food grade material or poly pouches, High Density Poly Ethylene (HDPE) bags of food grade material or any other packing material as approved by the Agricultural Marketing Adviser.
 (2) The packing material shall be free from insect or fungal infestation and shall not impart any toxic substance or undesirable odour or flavour to the product.
 (3) Spices (whole and powder) shall be packed in pack sizes as per provisions in the Legal Metrology (Packaged Commodities) Rules, 2011 or as per the instructions issued by Agricultural Marketing Adviser from time to time.
@@ -23,6 +62,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (6) Each package shall be securely closed and sealed so as to disallow spilling.
 (7) The material used inside the package shall be new, clean and of such a quality as to avoid causing any external or internal damage to the produce.
 (8) The use of material paper or stamps bearing trade specifications may be permitted provided that printing or labeling is done with non- toxic ink or glue.
+
+## Provision 7
+
 7. Method of Marking and Labeling.- (1) The grade designation mark shall be securely affixed to or printed on each package in a manner approved by the Agricultural Marketing Adviser or an officer authorised by him in this behalf in accordance with rule 11 of the General Grading and Marking Rules.
 (2) In addition to the grade designation mark, the following particulars shall be clearly and indelibly marked on each package, namely:-
 (a) Name and address of the authorised packer;
@@ -39,6 +81,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (l) Country of origin (wherever applicable);
 (3) The ink used for marking on packages shall not contaminate the product;
 (4) The authorised packer may, after obtaining prior approval of the Agricultural Marketing Adviser or an officer authorised by him in this behalf, mark his private trade mark or trade brand on the graded packages provided that the same do not indicate quality other than that indicated by the grade designation mark affixed to the graded packages in accordance with these rules.
+
+## Provision 8
+
 8. Special conditions of certificate of authorisation.- In addition to the conditions specified under the sub-rule(8) of rule 3 of the General Grading and Marking Rules, the following shall be the special conditions of every certificate of authorisation issued for the purpose of these rules,namely:-
 (1) The authorised packer shall either set up his own laboratory as per the specified norms or have access to an approved State Grading Laboratory or cooperative or association laboratory or a private commercial laboratory manned by a qualified chemist approved by the Agricultural Marketing Adviser or an officer authorised by him in this regard in accordance with rule 9 of the General Grading and Marking Rules, for testing the quality of spices (whole and powder);
 (2) The premises shall be maintained in hygienic and sanitary conditions with proper ventilations and well lighted arrangement. The personnel engaged in these operations shall be in good health and free from any infectious, contagious or communicable diseases;

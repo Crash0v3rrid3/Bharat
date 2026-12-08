@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 REGULATION OF WAREHOUSING BUSINESS
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-
 ## Provision 3
 
 3. Requirement of registration for warehouses issuing negotiable warehouse receipts.—(1) No person shall commence or carry on the warehousing business unless he has obtained a registration certificate in respect of the concerned warehouse or warehouses granted by the Authority under this Act:

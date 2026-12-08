@@ -71,10 +71,6 @@ Explanation.- For the purpose of this clause,-
 (b) On receipt of the report from the Competent Authority under clause (a), the Government shall give such direction as they may deem fit and such direction shall be final and binding.
 (2) The Government may give such directions to such authority as may appear to them to be necessary for carrying out any of the provisions of this Act or of any rule, notification or order made thereunder and such authority shall comply with every such direction.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 10
 
 10. Bar of Jurisdiction.—No order passed or proceedings taken under the provisions of this Act shall be called in question in any Court, in any suit, or application and no injunction shall be granted by any Court in respect of any action taken or about to be taken in pursuance of any power conferred by or under this Act.

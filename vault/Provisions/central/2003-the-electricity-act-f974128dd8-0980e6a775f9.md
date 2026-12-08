@@ -132,10 +132,6 @@ Provided that different dates may be appointed for different provisions of this 
 PART II
 NATIONAL ELECTRICITY POLICY AND PLAN
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. National Electricity Policy and Plan.—(1) The Central Government shall, from time to time, prepare the National Electricity Policy and tariff policy, in consultation with the State Governments and the Authority for development of the power system based on optimal utilisation of resources such as coal, natural gas, nuclear substances or materials, hydro and renewable sources of energy.
@@ -228,7 +224,6 @@ Provided also that a distribution licensee shall not require a licence to undert
 
 **Citation candidates**
 
-- [[Provisions/central/1948-the-damodar-valley-corporation-act-3b23392004-fdd010bc83bf#Provision 3]]
 - [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 131]]
 
 ## Provision 15
@@ -781,10 +776,6 @@ CENTRAL ELECTRICITY AUTHORITY Constitution and functions of Authority
 (14) The Chairperson of the Authority and other full-time Members shall receive such salary and allowances as may be determined by the Central Government and other Members shall receive such allowances and fees for attending the meetings of the Authority, as the Central Government may prescribe.
 (15) The other terms and conditions of service of the Chairperson and Members of the Authority including, subject to the provisions of sub-section (6), their terms of office shall be such as the Central Government may prescribe.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d]]
-
 ## Provision 71
 
 71. Members not to have certain interest.—No Member of the Authority shall have any share or interest, whether in his own name or otherwise, in any company or other body corporate or an association of persons (whether incorporated or not) or a firm engaged in the business of generation, transmission, distribution and trading of electricity or fuel for the generation thereof or in the manufacture of electrical equipment.
@@ -835,10 +826,6 @@ Provided that the Chairperson and other Members of the Central Commission appoin
 (a) a Chairperson and three other Members;
 (b) the Chairperson of the Authority who shall be the Member, ex officio.
 (6) The Chairperson and Members of the Central Commission shall be appointed by the Central Government on the recommendation of the Selection Committee referred to in section 78.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1998-bihar-the-electricity-regulatory-commissions-act-9317953034-be97b321e723]]
 
 ## Provision 77
 
@@ -918,10 +905,6 @@ Provided further that the Chairperson and other Members of the State Commission 
 (4) The State Commission shall consist of not more than three Members, including the Chairperson.
 (5) The Chairperson and Members of the State Commission shall be appointed by the State Government on the recommendation of a Selection Committee referred to in section 85.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1998-bihar-the-electricity-regulatory-commissions-act-9317953034-be97b321e723]]
-
 ## Provision 83
 
 83. Joint Commission.—(1) Notwithstanding anything to the contrary contained in section 82, a Joint Commission may be constituted by an agreement to be entered into—
@@ -932,10 +915,6 @@ Provided that the Joint Commission, constituted under section 21A of Electricity
 (3) An agreement under sub-section (1) shall contain provisions as to the name of the Joint Commission, the manner in which the participating States may be associated in the selection of the Chairperson and Members of the Joint Commission, manner of appointment of Members and appointment of Chairperson by rotation or consensus, places at which the Commission shall sit, apportionment among the participating States of the expenditure in connection with the Joint Commission, manner in which the differences of opinion between the Joint Commission and the State Government concerned would be resolved and may also contain such other supplemental, incidental and consequential provisions not inconsistent with this Act as may be deemed necessary or expedient for giving effect to the agreement.
 (4) The Joint Commission shall determine tariff in respect of the participating States or Union territories separately and independently.
 (5) Notwithstanding anything contained in this section, the Central Government may, if so authorised by all the participating States, constitute a Joint Commission and may exercise the powers in respect of all or any of the matters specified under sub-section (3) and when so specifically authorised by the participating States.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1998-bihar-the-electricity-regulatory-commissions-act-9317953034-be97b321e723]]
 
 ## Provision 84
 
@@ -1220,6 +1199,10 @@ Provided that the Chairperson of the Appellate Tribunal or a Member of the Appel
 
 117A. Qualifications, terms and conditions of service of Chairperson and Member.— Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other term and conditions of service of the Chairperson and other Members of the Appellate Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairperson and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 118
 
@@ -1660,10 +1643,6 @@ Provided that the State Government may, by notification, authorise the State Ele
 (c) the undertaking of the State Electricity Boards established under section 5 of the Electricity (Supply) Act, 1948 (54 of 1948) may after the expiry of the period specified in clause (a) be transferred in accordance with the provisions of Part XIII of this Act;
 (d) the State Government may, by notification, declare that any or all the provisions contained in this Act, shall not apply in that State for such period, not exceeding six months from the appointed date, as may be stipulated in the notification.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 173
 
 173. Inconsistency in laws.—Nothing contained in this Act or any rule or regulation made thereunder or any instrument having effect by virtue of this Act, rule or regulation shall have effect in so far as it is inconsistent with any other provisions of the Consumer Protection Act, 1986 (68 of 1986) or the Atomic Energy Act, 1962 (33 of 1962) or the Railways Act, 1989 (24 of 1989).
@@ -1877,8 +1856,5 @@ ENACTMENTS See sub-section (3) of section 185
 
 **Citation candidates**
 
-- [[Provisions/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b#Provision 37]]
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 69]]
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 - [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 53]]
 

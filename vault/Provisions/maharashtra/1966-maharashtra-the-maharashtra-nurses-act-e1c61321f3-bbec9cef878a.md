@@ -213,10 +213,6 @@ Provided that, if an application for continuance of the name so removed is made 
 (2) Every person whose name is entered in the Register under sub-section (1) shall be given a certificate of temporary registration in the prescribed form. Such certificate shall remain in force for such period as may be specified therein.
 (3) Any person who possesses temporary registration under sub-section (1) shall not be eligible to stand as a candidate or to vote at any election held under this Act. 1966: Mah. XL Maharashtra Nurses Act,1966 11
 
-**Citation candidates**
-
-- [[Provisions/central/1947-the-indian-nursing-council-act-1e68c8ffa3-14b1432f12e9#Provision 11]]
-
 ## Provision 19
 
 19. Prepartation of list.—(1) As soon as may be, after the appointed day, the Registrar shall, in accordance with the provisions of this Act, prepare and maintain thereafter a List of persons not entitled to registration under section 17, but who have been practising as nurses.

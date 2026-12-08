@@ -11,6 +11,16 @@ Original: [[Statutes/central/2016-solid-waste-management-rules-2016-3f66c6149c-c
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-
+(1) These rules may be called the Solid Waste Management Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Application.- These rules shall apply to every urban local body, outgrowths in urban agglomerations, census towns as declared by the Registrar General and Census Commissioner of India, notified areas, notified industrial townships, areas under the control of Indian Railways, airports, airbases, Ports and harbours, defence establishments, special economic zones, State and Central government organisations, places of pilgrims, religious and historical importance as may be notified by respective State government from time to time and to every domestic, institutional, commercial and any other non residential solid waste generator situated in the areas except industrial waste, hazardous waste, hazardous chemicals, bio medical wastes, e-waste, lead acid batteries and radio-active waste, that are covered under separate rules framed under the Environment (Protection) Act, 1986.
+
 ## Provision 3
 
 3. Definitions –(1) In these rules, unless the context otherwise requires,- (1) “aerobic composting” means a controlled process involving microbial decomposition of organic matter in the presence of oxygen;
@@ -83,8 +93,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (6) All resident welfare and market associations shall, within one year from the date of notification of these rules and in partnership with the local body ensure segregation of waste at source by the generators as prescribed in these rules, facilitate collection of segregated waste in separate streams, handover recyclable material to either the authorised waste pickers or the authorised recyclers. The bio-degradable waste shall be processed, treated and disposed off through composting or bio-methanation within the premises as far as possible. The residual waste shall be given to the waste collectors or agency as directed by the local body.
 (7) All gated communities and institutions with more than 5,000 sqm area shall, within one year from the date of notification of these rules and in partnership with the local body, ensure segregation of waste at source by the generators as prescribed in these rules, facilitate collection of segregated waste in separate streams, handover recyclable material to either the authorised waste pickers or the authorizsd recyclers. The bio-degradable waste shall be processed, treated and disposed off through composting or bio-methanation within the premises as far as possible. The residual waste shall be given to the waste collectors or agency as directed by the local body.
 (8) All hotels and restaurants shall, within one year from the date of notification of these rules and in partnership with the local body ensure segregation of waste at source as prescribed in these rules, facilitate collection of segregated waste in separate streams, handover recyclable material to either the authorised waste pickers or the authorised recyclers. The bio-degradable waste shall be processed, treated and disposed off through composting or bio-methanation within the premises as far as possible. The residual waste shall be given to the waste collectors or agency as directed by the local body.
+
+## Provision 5
+
 5. Duties of Ministry of Environment, Forest and Climate Change.- (1) The Ministry of Environment, Forest and Climate Change shall be responsible for over all monitoring the implementation of these rules in the country. It shall constitute a Central Monitoring Committee under the Chairmanship of Secretary, Ministry of Environment, Forest and Climate Change comprising officer not below the rank of Joint Secretary or Advisor from the following namely,-1) Ministry of Urban Development 2) Ministry of Rural Development 3) Ministry of Chemicals and Fertilizers 4) Ministry of Agriculture 5) Central Pollution Control Board 6) Three State Pollution Control Boards or Pollution Control Committees by rotation 7) Urban Development Departments of three State Governments by rotation 8) Rural Development Departments from two State Governments by rotation 9) Three Urban Local bodies by rotation 10) Two census towns by rotation 11) FICCI, CII 12) Two subject experts
 2. This Central Monitoring Committee shall meet at least once in a year to monitor and review the implementation of these rules. The Ministry of Environment, Forest and Climate Change may co-opt other experts, if needed. The Committee shall be renewed every three years.
+
+## Provision 6
+
 6. Duties of Ministry of Urban Development.- (1) The Ministry of Urban Development shall coordinate with State Governments and Union territory Administrations to,-
 (a) take periodic review of the measures taken by the states and local bodies for improving solid waste management practices and execution of solid waste management projects funded by the Ministry and external agencies at least once in a year and give advice on taking corrective measures;
 (b) formulate national policy and strategy on solid waste management including policy on waste to energy in consultation with stakeholders within six months from the date of notification of these rules;
@@ -92,14 +108,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) promote research and development in solid waste management sector and disseminate information to States and local bodies;
 (e) undertake training and capacity building of local bodies and other stakeholders;and
 (f) provide technical guidelines and project finance to states, Union territories and local bodies on solid waste management to facilitate meeting timelines and standards.
-7. Duties of Department of Fertilisers, Ministry of Chemicals and Fertilisers.- (1) The Department of Fertilisers through appropriate mechanisms shall,-
-(a) provide market development assistance on city compost; and
-(b) ensure promotion of co-marketing of compost with chemical fertilisers in the ratio of 3 to 4 bags: 6 to 7 bags by the fertiliser companies to the extent compost is made availablefor marketing to the companies.
+
+## Provision 8
+
 8. Duties of Ministry of Agriculture, Government of India.- The Ministry of Agriculture through appropriate mechanisms shall,-
 (a) provide flexibility in Fertiliser Control Order for manufacturing and sale of compost;
 (b) propagate utlisation of compost on farm land;
 (c) set up laboratories to test quality of compost produced by local authorities or their authorised agencies; and
 (d) issue suitable guidelines for maintaining the quality of compost and ratio of use of compost visa-a-vis chemical fertilizers while applying compost to farmland.
+
+## Provision 9
+
 9. Duties of the Ministry of Power.-The Ministry of Power through appropriate mechanisms shall,-
 (a) decide tariff or charges for the power generated from the waste to energy plants based on solid waste.
 (b) compulsory purchase power generated from such waste to energy plants by distribution company.
@@ -122,6 +141,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) arrange for capacity building of local bodies in managing solid waste, segregation and transportation or processing of such waste at source;
 (l) notify buffer zone for the solid waste processing and disposal facilities of more than five tons per day in consultation with the State Pollution Control Board; and
 (m) start a scheme on registration of waste pickers and waste dealers.
+
+## Provision 12
+
 12. Duties of District Magistrate or District Collector or Deputy Commissioner.- The District Magistrate or District Collector or as the case may be, the Deputy Commissioner shall, -
 (a) facilitate identification and allocation of suitable land as per clause (f) of rules 11 for setting up solid waste processing and disposal facilities to local authorities in his district in close coordination with the Secretary-in-charge of State Urban Development Department within one year from the date of notification of these rules;
 (b) review the performance of local bodies, at least once in a quarter on waste segregation, processing, treatment and disposal and take corrective measures in consultation with the Commissioner or Director of Municipal Administration or Director of local bodies and secretary-in-charge of the State Urban Development.
@@ -129,6 +151,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 13
 
 13. Duties of the Secretary–in-charge of Village Panchayats or Rural Development Department in the State and Union territory.- (1) The Secretary–in-charge of Village Panchayats or Rural Development Department in the State and Union territory shall have the same duties as the Secretary–in-charge, Urban Development in the States and Union territories, for the areas which are covered under these rules and are under their jurisdictions.
+
+## Provision 14
+
 14. Duties of Central Pollution Control Board.-The Central Pollution Control Board shall, -
 (a) co-ordinate with the State Pollution Control Boards and the Pollution Control Committees for implementation of these rules and adherence to the prescribed standards by local authorities;
 (b) formulate the standards for ground water, ambient air, noise pollution, leachate in respect of all solid waste processing and disposal facilities;
@@ -140,6 +165,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) publish guidelines for maintaining buffer zone restricting any residential, commercial or any other construction activity from the outer boundary of the waste processing and disposal facilities for different sizes of facilities handling more than five tons per day of solid waste;
 (i) publish guidelines, from time to time, on environmental aspects of processing and disposal of solid waste to enable local bodies to comply with the provisions of these rules; and
 (j) provide guidance to States or Union territories on inter-state movement of waste.
+
+## Provision 15
+
 15. Duties and responsibilities of local authorities and village Panchayats of census towns and urban agglomerations.- The local authorities and Panchayats shall,-
 (a) prepare a solid waste management plan as per state policy and strategy on solid waste management within six months from the date of notification of state policy and strategy and submit a copy to respective departments of State Government or Union territory Administration or agency authorised by the State Government or Union territory Administration;
 (b) arrange for door to door collection of segregated solid waste from all households including slums and informal settlements, commercial, institutional and other non residential premises. From multi-storage buildings, large commercial complexes, malls, housing complexes, etc., this may be collected from the entry gate or any other designated location;
@@ -187,6 +215,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (zi) allow only the non-usable, non-recyclable, non-biodegradable, non-combustible and non-reactive inert waste and pre-processing rejects and residues from waste processing facilities to go to sanitary landfill and the sanitary landfill sites shall meet the specifications as given in Schedule–I, however, every effort shall be made to recycle or reuse the rejects to achieve the desired objective of zero waste going to landfill;
 (zj) investigate and analyse all old open dumpsites and existing operational dumpsites for their potential of bio-mining and bio-remediation and wheresoever feasible, take necessary actions to bio-mine or bio-remediate the sites;
 (zk) in absence of the potential of bio-mining and bio-remediation of dumpsite, it shall be scientifically capped as per landfill capping norms to prevent further damage to the environment.
+
+## Provision 16
+
 16. Duties of State Pollution Control Board or Pollution Control Committee.- (1) The State Pollution Control Board or Pollution Control Committee shall,-
 (a) enforce these rules in their State through local bodies in their respective jurisdiction and review implementation of these rules at least twice a year in close coordination with concerned Directorate of Municipal Administration or Secretary-in-charge of State Urban Development Department;
 (b) monitor environmental standards and adherence to conditions as specified under the Schedule I and Schedule II for waste processing and disposal sites;
@@ -201,17 +232,26 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) The State Pollution Control Board or the Pollution Control Committee, as the case may be, shall monitor the compliance of the standards as prescribed or laid down and treatment technology as approved and the conditions stipulated in the authorisation and the standards specified in Schedules I and II under these rules as and when deemed appropriate but not less than once in a year.
 (5) The State Pollution Control Board or the Pollution Control Committee may give directions to local bodies for safe handling and disposal of domestic hazardous waste deposited by the waste generators at hazardous waste deposition facilities.
 (6) The State Pollution Control Board or the Pollution Control Committee shall regulate Inter-State movement of waste.
+
+## Provision 17
+
 17. Duty of manufacturers or brand owners of disposable products and sanitary napkins and diapers.- (1) All manufacturers of disposable products such as tin, glass, plastics packaging, etc., or brand owners who introduce such products in the market shall provide necessary financial assistance to local authorities for establishment of waste management system.
 (2) All such brand owners who sell or market their products in such packaging material which are non-biodegradable shall put in place a system to collect back the packaging waste generated due to their production.
 (3) Manufacturers or brand owners or marketing companies of sanitary napkins and diapers shall explore the possibility of using all recyclable materials in their products or they shall provide a pouch or wrapper for disposal of each napkin or diapers along with the packet of their sanitary products.
 (4) All such manufacturers, brand owners or marketing companies shall educate the masses for wrapping and disposal of their products.
 18. Duties of the industrial units located within one hundred km from the refused derived fuel and waste to energy plants based on solid waste- All industrial units using fuel and located within one hundred km from a solid waste based refused derived fuel plant shall make arrangements within six months from the date of notification of these rules to replace at least five percent of their fuel requirement by refused derived fuel so produced.
+
+## Provision 19
+
 19. Criteria for Duties regarding setting-up solid waste processing and treatment facility.- (1) The department in- charge of the allocation of land assignment shall be responsible for providing suitable land for setting up of the solid waste processing and treatment facilities and notify such sites by the State Government or Union territory Administration.
 (2) The operator of the facility shall design and set up the facility as per the technical guidelines issued by the Central Pollution Control Board in this regard from time to time and the manual on solid waste management prepared by the Ministry of Urban Development.
 (3) The operator of the facility shall obtain necessary approvals from the State Pollution Control Board or Pollution Control Committee.
 (4) The State Pollution Control Board or Pollution Control Committee shall monitor the environment standards of the operation of the solid waste processing and treatment facilities.
 (5) The operator of the facility shall be responsible for the safe and environmentally sound operations of the solid waste processing and or treatment facilities as per the guidelines issued by the Central Pollution Control Board from time to time and the Manual on Municipal Solid Waste Management published by the Ministry of Urban Development and updated from time to time.
 (6) The operator of the solid waste processing and treatment facility shall submit annual report in Form III each year by 30th April to the State Pollution Control Board or Pollution Committee and concerned local body.
+
+## Provision 20
+
 20. Criteria and actions to be taken for solid waste management in hilly areas.- In the hilly areas, the duties and responsibilities of the local authorities shall be the same as mentioned in rule 15 with additional clauses as under:
 (a) Construction of landfill on the hill shall be avoided. A transfer station at a suitable enclosed location shall be setup to collect residual waste from the processing facility and inert waste. A suitable land shall be identified in the plain areas down the hill within 25 kilometers for setting up sanitary landfill. The residual waste from the transfer station shall be disposed of at this sanitary landfill.
 (b) In case of non-availability of such land, efforts shall be made to set up regional sanitary landfill for the inert and residual waste.
@@ -219,10 +259,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) Local body shall arrange to convey the provisions of solid waste management under the bye-laws to all tourists visiting the hilly areas at the entry point in the town as well as through the hotels, guest houses or like where they stay and by putting suitable hoardings at tourist destinations.
 (e) Local body may levy solid waste management charge from the tourist at the entry point to make the solid waste management services sustainable.
 (f) The department in- charge of the allocation of land assignment shall identify and allot suitable space on the hills for setting up decentralised waste processing facilities. Local body shall set up such facilities. Step garden system may be adopted for optimum utilisation of hill space.
+
+## Provision 21
+
 21. Criteria for waste to energy process.- (1) Non recyclable waste having calorific value of 1500 K/cal/kg or more shall not be disposed of on landfills and shall only be utilised for generating energy either or through refuse derived fuel or by giving away as feed stock for preparing refuse derived fuel.
 (2) High calorific wastes shall be used for co-processing in cement or thermal power plants.
 (3) The local body or an operator of facility or an agency designated by them proposing to set up waste to energy plant of more than five tones per day processing capacity shall submit an application in Form-I to the State Pollution Control Board or Pollution Control Committee, as the case may be, for authorisation.
 (4) The State Pollution Control Board or Pollution Control Committee, on receiving such application for setting up waste to energy facility, shall examine the same and grant permission within sixty days.
+
+## Provision 22
+
 22. Time frame for implementation.- Necessary infrastructure for implementation of these rules shall be created by the local bodies and other concerned authorities, as the case may be, on their own, by directly or engaging agencies within the time frame specified below: Sl. No. Activity Time limit from the date of notification of rules
 (1) (2) (3)
 1. identification of suitable sites for setting up solid waste processing facilities 1 year
@@ -259,6 +305,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 17. Co-opt one representative each from agriculture department, and Member labour department of State Government.
 (2) The State Level Advisory Body shall meet at least one in every six months to review the matters related to implementation of these rules, state policy and strategy on solid waste management and give advice to state government for taking measures that are necessary for expeditious and appropriate implementation of these rules.
 (3) The copies of the review report shall be forwarded to the State Pollution Control Board or Pollution Control Committee for necessary action.
+
+## Provision 24
+
 24. Annual report.- (1) The operator of facility shall submit the annual report to the local body in Form-III on or before the 30th day of April every year.
 (2) The local body shall submit its annual report in Form-IV to State P Control Board or P Committee and the Secretary-in-Charge of the Department of Urban Development of the concerned State or Union Territory in case of metropolitan city and to the Director of Municipal Administration or Commissioner of Municipal Administration or Officer in -Charge of Urban local bodies in the state in case of all other local bodies of state on or before the 30th day of June every year
 (3) Each State Pollution Control Board or Pollution Control Committee as the case may be, shall prepare and submit the consolidated annual report to the Central Pollution Control Board and Ministry of Urban Development on the implementation of these rules and action taken against non complying local body by the 31stday of July of each year in Form-V.
@@ -364,13 +413,4 @@ SCHEDULE II see rule 16 (1), (b), (e), 16 (4) ) Standards of processing and trea
 4. Assessment of the effects of the accidents on human health: and the environment
 5. Emergency measures taken:
 6. Steps taken to alleviate the effects of accidents:
-
-## Provision 7
-
-7. Steps taken to prevent the recurrence of such an accident: Date: …………… Signature:…….………………… Place: …………… Designation: …………………… F. No. 18-3/2004-HSMD BISHWANATH SINHA, Jt. Secy. vlk/kj.k Hkkx II—k.M 3—mi&k.M (ii) izkf/dkj ls izdkf'kr GI/ ( )
-(1) (2) (3)
-(1) (2) (3) (4) (5)
-(1) (2) (3) 3(ii)º Hkkjr dk jkti=k % vlk/kj.k I II k.M 3(ii)º Hkkjr dk jkti=k % vlk/kj.k % % % % k.M 3(ii)º Hkkjr dk jkti=k % vlk/kj.k 37 % % % % M 3(ii)º Hkkjr dk jkti=k % vlk/kj.k % M 3(ii)º Hkkjr dk jkti=k % vlk/kj.k I 1. 2. 3.
-MINISTRY OF ENVIRONMENT, FOREST AND CLIMATE CHANGE
-NOTIFICATION New Delhi, the 8th April, 2016 S.O. 1357(E).—Whereas the draft of the Solid Waste Management Rules, 2015 were published under the notification of the Government of India in the Ministry of Environment, Forest and Climate Change number G.S.R. 451 (E), dated the 3rd June, 2015 in the Gazette of India, part II, Section, sub- section (i) of the same date inviting objections or suggestions from the persons likely to be affected thereby, before the expiry of the period of sixty days from the publication of the said notification on the Solid Waste Management Rules, 2015 in supersession of the Municipal Solid Waste (Management and Handling) Rules, 2000; And whereas, copies of the said Gazette were made available to the public on the 3rd June, 2015; And whereas, the objections or comments received within the stipulated period were duly considered by the Central Government; Now, therefore, in exercise of the powers conferred by sections 3, 6 and 25 of the Environment (Protection) Act, 1986 (29 of 1986) and in supersession of the Municipal Solid Waste (Management and Handling) Rules, 2000, except as respect things done or omitted to be done before such supersession, the Central Government hereby makes the following rules for management of Solid Waste, namely:-
 

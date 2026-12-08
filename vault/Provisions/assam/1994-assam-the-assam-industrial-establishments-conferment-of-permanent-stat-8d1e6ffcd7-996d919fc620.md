@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) who is employed mainly in a manageria l or ad­ ministrative capacity; or
 (c) who, being employed in a supervisory capacity, draw s wages exceeding one thousand rupees per mensum or exercises, either by the nature of the duties attached to the office or by reason of the powers vested is him functions mainly of a man agerial nature.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Con ferm ent of per ma nen t status to workme n.—( lj otwithstanding any thing conta ined in any law for the ime being in force eve ry work man who is in continuous ervic e for a period of 180 davs in a period of 12 (twelve) ale nde r mon ths in an ind ust rial esta blis hment shall be ade perm anent.

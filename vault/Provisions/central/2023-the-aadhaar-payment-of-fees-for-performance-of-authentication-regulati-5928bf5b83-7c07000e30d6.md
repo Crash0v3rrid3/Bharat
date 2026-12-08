@@ -42,10 +42,6 @@ Provided that the Authority may, where such update is in the interests of perfor
 (b) shall, upon completion of every period of twenty-four calendar months from the end of the calendar month in which the Aadhaar (Payment of Fees for Performance of Authentication) Amendment Regulations, 2024 came into force, stand revised in proportion to the ratio of the Consumer Price Index for the calendar month at the end of such period to that for the calendar month in which the said regulations came into force, rounded off to the nearest ten paise:
 Provided that the Authority may, by notification, defer such revision by such period as it may specify.
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-
 ## Provision 4
 
 4. Time for payment of fee.—(1) The fee chargeable under regulation 3 shall be payable within a period of thirty days from the date of issuance of an invoice by the Authority in this behalf.

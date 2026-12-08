@@ -33,10 +33,6 @@ Explanation 1.— For the removal of doubts, it is hereby clarified that for the
 Explanation 2.— For the purposes of this section, the expression “hundred per cent export-oriented undertaking” shall have the meaning assigned to it in Section 3.
 Explanation 3.— For the purposes of sub-sections (2) and (3), the word “factor” includes “factors”.
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 3B
 
 3B. Emergency power of Central Government to increase duty of excise.— (1) Where, in respect of any goods, the Central Government is satisfied that the duty leviable thereon under Section 3 should be increased and that circumstances exist which render it necessary to take immediate action, the Central Government may, by notification in the Official Gazette, amend the Fourth Schedule to substitute the rate of duty specified therein in respect of such goods in the following manner, namely—
@@ -234,10 +230,6 @@ Explanation.— In this section, “culpable mental state” includes intention,
 (iii) in a case where the person to whom a notice under this sub-section has been issued, fails to make the payment in pursuance thereof to the Central Government, he shall be deemed to be a person from whom duty and any other sums of any kind payable to the Central Government under any of the provisions of this Act or the rules made thereunder have become due, in respect of the amount specified in the notice and all the consequences under this Act shall follow.
 Provided that where the person (hereinafter referred to as predecessor) from whom the duty or any other sums of any kind, as specified in this section, is recoverable or due, transfers or otherwise disposes of his business or trade in whole or in part, or effects any change in the ownership thereof, in consequence of which he is succeeded in such business or trade by any other person, all excisable goods, materials, preparations, plants, machineries, vessels, utensils, implements and articles in the custody or possession of the person so succeeding may also be attached and sold by such officer empowered by the Central Board of Excise and Customs, after obtaining written approval from the Principal Commissioner of Central Excise or Commissioner of Central Excise, for the purposes of recovering such duty or other sums recoverable or due from such predecessor at the time of such transfer or otherwise disposal or change.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 142]]
-
 ## Provision 11A
 
 11A. Recovery of duties not levied or not paid or short-levied or short-paid or erroneously refunded.— (1) Where any duty of excise has not been levied or paid or has been short-levied or short-paid or erroneously refunded, for any reason, other than the reason of fraud or collusion or any wilful misstatement or suppression of facts or contravention of any of the provisions of this Act or of the rules made thereunder with intent to evade payment of duty,—
@@ -375,10 +367,6 @@ Explanation 2.—Where the amount determined under sub-section (3) of Section 11
 Provided that the Principal Chief Commissioner of Central Excise or Chief Commissioner of Central Excise may, for reasons to be recorded in writing, extend the aforesaid period by such further period or periods as he thinks fit, so, however, that the total period of extension shall not in any case exceed two years:
 Provided further that where an application for settlement of case under Section 32-E is made to the Settlement Commission, the period commencing from the date on which such application is made and ending with the date on which an order under sub-section (1) of Section 32-F is made shall be excluded from the period specified in the preceding proviso.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 142]]
-
 ## Provision 11E
 
 11E. Liability under Act to be first charge.— Notwithstanding anything to the contrary contained in any Central Act or State Act, any amount of duty, penalty, interest, or any other sum payable by an assessee or any other person under this Act or the rules made thereunder shall, save as otherwise provided in Section 529A of the Companies Act, 1956 (1 of 1956), the Recovery of Debts Due to Banks and the Financial Institutions Act, 1993 (51 of 1993) the Securitisation and Reconstruction of Financial Assets and the Enforcement of Security Interest Act, 2002 (54 of 2002) and the Insolvency and Bankruptcy Code, 2016, be the first charge on the property of the assessee or the person, as the case may be.
@@ -406,10 +394,6 @@ AND CREDITING CERTAIN AMOUNTS TO THE FUND
 (b) the amount of duty of customs referred to in sub-section (2) of Section 27 or sub-section (2) of Section 28A, or sub-section (2) of Section 28B of the Customs Act, 1962 (52 of 1962);
 (c) any income from investment of the amount credited to the Fund and any other monies received by the Central Government for the purposes of this Fund;
 (d) the surplus amount referred to in sub-section (6) of Section 73A of the Finance Act, 1994 (32 of 1994).
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 28B]]
 
 ## Provision 12D
 
@@ -440,10 +424,6 @@ POWERS AND DUTIES OF OFFICERS AND LANDHOLDERS
 Provided that the exemptions under Sections 132 and 133 of the Code of Civil Procedure, 1908 (5 of 1908) shall be applicable to requisitions of attendance under this section.
 (3) Every such inquiry as aforesaid shall be deemed to be a “judicial proceeding” within the meaning of Section 193 and Section 228 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 14A
 
 14A. Special audit in certain cases.— (1) If at any stage of enquiry, investigation or any other proceedings before him, any Central Excise Officer not below the rank of an Assistant Principal Commissioner of Central Excise or Commissioner of Central Excise, having regard to the nature and complexity of the case and the interest of revenue, is of the opinion that the value has not been correctly declared or determined by a manufacturer or any person, he may, with the previous approval of the Principal Chief Commissioner of Central Excise or Chief Commissioner of Central Excise, direct such manufacturer or such person to get the accounts of his factory, office, depots, distributors or any other place, as may be specified by the said Central Excise Officer, audited by a cost accountant or chartered accountant, nominated by the Principal Chief Commissioner of Central Excise or Chief Commissioner of Central Excise in this behalf.
@@ -454,10 +434,6 @@ Provided that the Central Excise Officer may, on an application made to him in t
 (5) The manufacturer or the person shall be given an opportunity of being heard in respect of any material gathered on the basis of audit under sub-section (1) and proposed to be utilised in any proceedings under this Act or rules made thereunder.
 Explanation 1.— For the purpose of this section, “cost accountant” shall have the meaning assigned to it in clause (b) of sub-section (1) of Section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959).
 Explanation 2.— For the purposes of this section, “chartered accountant” shall have the meaning assigned to it in clause (b) of sub-section (1) of Section 2 of the Chartered Accountants Act, 1949 (38 of 1949).
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
 
 ## Provision 14AA
 
@@ -470,10 +446,6 @@ Explanation 2.— For the purposes of this section, “chartered accountant” s
 (5) The manufacturer shall be given an opportunity of being heard in respect of any material gathered on the basis of the audit under sub-section (1) and proposed to be utilised in any proceeding under this Act or rules made thereunder.
 Explanation 1.— For the purpose of this section, “cost accountant” shall have the meaning assigned to it in clause (b) of sub-section (1) of Section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959).
 Explanation 2.— For the purposes of this section, “chartered accountant” shall have the meaning assigned to it in clause (b) of sub-section (1) of Section 2 of the Chartered Accountants Act, 1949 (38 of 1949).
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
 
 ## Provision 15
 
@@ -497,14 +469,6 @@ Explanation 2.— For the purposes of this section, “chartered accountant” s
 (m) an officer of the Reserve Bank of India, constituted under Section 3 of the Reserve Bank of India Act, 1934 (2 of 1934), who is responsible for maintaining record of registration or statement of accounts or any periodic return or document containing details of payment of tax and other details or transaction of goods or services or transactions related to a bank account or consumption of electricity or transaction of purchase, sale or exchange of goods or property or right or interest in a property, under any law for the time being in force, shall furnish an information return of the same in respect of such periods, within such time, form (including electronic form) and manner, to such authority or agency as may be prescribed.
 (2) Where the prescribed authority considers that the information submitted in the information return is defective, he may intimate the defect to the person who has furnished such information return and give him an opportunity of rectifying the defect within a period of thirty days from the date of such intimation or within such further period which, on an application made in this behalf, the prescribed authority may allow and if the defect is not rectified within the said period of thirty days or, as the case may be, the further period so allowed, then, notwithstanding anything contained in any other provision of this Act, such information return shall be treated as not submitted and the provisions of this Act shall apply.
 (3) Where a person who is required to furnish information return has not furnished the same within the time specified in sub-section (1) or sub-section (2), the prescribed authority may serve upon him a notice requiring furnishing of such information return within a period not exceeding ninety days from the date of service of the notice and such person shall furnish the information return.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
 
 ## Provision 15B
 
@@ -567,10 +531,6 @@ Explanation.—For the purposes of this clause, “joint venture in India” mea
 (d) “application” means an application made to the Authority under sub-section (1) of Section 23-C;
 (e) “Authority” means the Authority for Advance Rulings as defined in clause (e) of Section 28-E of the Customs Act, 1962 (52 of 1962);
 (f) “non-resident”, “Indian company” and “foreign company” shall have the meaning assigned to them in clauses (30), (26) and (23-A) of Section 2 of the Income Tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 23B
 
@@ -960,6 +920,10 @@ Explanation.—For the purposes of this section “duty demanded” shall includ
 (ii) amount of erroneous CENVAT credit taken;
 (iii) amount payable under Rule 6 of the CENVAT Credit Rules, 2001 or the CENVAT Credit Rules, 2002 or the CENVAT Credit Rules, 2004.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/328cb1038499629d-2a70e9147d35#Provision 6]]
+
 ## Provision 35FF
 
 35FF. Interest on delayed refund of amount deposited under Section 35F.—Where an amount deposited by the appellant under Section 35F is required to be refunded consequent upon the order of the appellate authority, there shall be paid to the appellant interest at such rate, not below five per cent and not exceeding thirty-six per cent per annum as is for the time being fixed by the Central Government, by notification in the Official Gazette, on such amount from the date of payment of the amount till, the date of refund of such amount:
@@ -1196,10 +1160,6 @@ Explanation.—In the case of a firm, company or other association of persons, t
 ## Provision 38B
 
 38B. Savings of references to Chapter, Heading, Sub-heading and tariff item in Central Excise Tariff Act, 1985.—Notwithstanding the repeal of the Central Excise Tariff Act, 1985 (5 of 1986) by sub-section (1) of Section 174 of the Central Goods and Services Tax Act, 2017, any reference to the Chapter, heading, sub-heading or tariff item, as the case may be, in the First Schedule to the said Act or in any rules or regulations made thereunder, or in any notification, circular, order or instruction issued thereunder, shall mean a reference to the Chapter, heading, sub-heading or tariff item, as the case may be, in the Fourth Schedule.
-
-**Citation candidates**
-
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 174]]
 
 ## Provision 39
 

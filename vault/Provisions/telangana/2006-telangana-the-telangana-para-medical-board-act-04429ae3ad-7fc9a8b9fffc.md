@@ -132,10 +132,6 @@ Provided that Government may appoint an Officer/ Retired Officer not below the r
 (3) The Secretary shall keep the registers in accordance with the provisions of this Act and the rules and regulations framed thereunder.
 (4) The registers shall be deemed to be public document within the meaning of section 74 of the Indian Evidence Act, 1872.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 74]]
-
 ## Provision 16
 
 16. Dissolution of the Board.—(1) If at any time it appears to the Government that the Board has failed to exercise or has exceeded or abused any of the powers conferred on it by or under this Act or has failed to perform any of the duties imposed on it by or under this Act, the Government may, if they consider that such failure, excessive exercise or abuse of power is of a serious character, notify, the particulars thereof to the Board and if the Board fails to remedy such defects, excessive exercise or abuse of powers within such time limit as the Government may fix in this behalf, the Government may dissolve the Board and cause all or any of the powers and duties of the Board to be exercised and performed by such persons and for such period as they may think fit and thereupon the funds and property of the Board shall vest in the Government for the purposes of this Act, until a new Board is constituted as provided under section 3.
@@ -304,10 +300,6 @@ GENERAL PROVISIONS
 ## Provision 35
 
 35. Members of Board, Officers etc., to be public servants. Central Act 45 of 1860.—Every member of the Board, the Secretary, all officers and servants appointed under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 36
 

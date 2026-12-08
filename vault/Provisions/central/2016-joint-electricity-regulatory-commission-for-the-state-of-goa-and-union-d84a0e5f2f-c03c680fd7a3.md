@@ -28,6 +28,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (l) “Participating Union Territory” means any Union territory, except Delhi; and
 (m) “Secretary” means Secretary of Joint Commission.
 (2) Words and expressions used herein and not defined but defined in the Act, shall have the meanings respectively assigned to them in that Act.
+
+## Provision 3
+
 3. Constitution of Fund.- (1) The Central Government hereby constitutes a Fund to be called the Joint Electricity Regulatory Commission for the State of Goa and Union territories Fund.
 (2) The Fund shall be opened under the Public Account of India and this shall be a non-lapsable and non-interest bearing account.
 (3) The Fund shall comprise of –
@@ -41,12 +44,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) salary, allowances and other remuneration of the Chairperson, Members, Secretary, officers and other employees of the Joint Commission;
 (b) expenses of the Joint Commission in discharge of its functions under section 86 of the Act;
 (c) expenses on objects and for purposes authorised by the Act.
+
+## Provision 5
+
 5. Release of amount from Fund.- (1) The Joint Commission shall seek release of amount from the Fund against its annual budget twice, in the month of April and September, in a financial year, and upon receiving such a requisition from the Joint Commission, -
 (a) the Central Government shall transfer the appropriate part of the sums of grants and loans for the Joint Commission approved by the Parliament in the annual budget of the Ministry of Power to the Fund;
 (b) the participating State Government shall transfer the sums of grants and loans for the Joint Commission approved by the participating State Legislature to the Fund;
 (c) the Central Government shall, simultaneously, release the amount as requisitioned from the Fund to the Joint Commission by account payee cheque through its pay and accounts office.
 (2) The Joint Commission shall maintain proper accounts and other records of the grants and loans in accordance with the provisions of the Joint Electricity Regulatory Commission for the State of Goa and Union territories (Form of Annual Statement of Accounts and Records) Rules, 2015.
 (3) At the close of financial year, the Joint Commission shall furnish a utilisation certificate stating therein the opening balance, amount (including of grants and loans) received from the Fund and utilised and the balance remaining unutilised.
+
+## Provision 6
+
 6. Manner of applying funds, opening of bank account and drawing of funds from banks.- (1) The Joint Commission shall meet expenses required in connection with the discharge of its functions under section 86 of the Act and also for meeting objects and purposes authorised by the Act.
 (2) The Joint Commission shall, after taking a decision of the full Commission to open the main account of the Fund to be maintained in a nationalised commercial bank, and subsidiary accounts to be maintained at such other branches of such banks as the said Commission considers appropriate, make available the specimen signatures of two of its officers to the authorised signatory to the nominated bank or banks for their information and record.
 (3) The nominated bank(s) shall furnish daily payments and receipts scrolls to the Joint Commission which will ensure that the cheques appearing in the payment scrolls are those issued by the Joint Commission and reconcile each transaction with the banks.
@@ -55,14 +64,26 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) Withdrawal from the bank account shall be made only on presentation of cheque signed by the Drawing and Disbursing Officer and one other officer designated by the Commission.
 (c) The Drawing and Disbursing Officer shall be responsible for monitoring the proper transactions of receipts and payments on behalf of the Joint Commission.
 (d) The Drawing and Disbursing Officer shall be responsible to ensure that the amount specified in cheques or demand drafts deposited in the accredited banks have been timely credited in the accounts of the Joint Commission and shall also reconcile the receipts and payments accounts with them.
+
+## Provision 7
+
 7. Budget.- (1) The Joint Commission shall prepare its budget which shall be the annual financial statement of the estimated receipts and expenditure of the Commission for the ensuing financial year.
 (2) The budget for the ensuing financial year shall be prepared by the Joint Commission by the end of September every year and forwarded to the Central Government, after taking into account its estimated receipts, in accordance with section 106 of the Act.
 (3) The Central Government may, after due appropriation made by the Parliament, make to the Joint Commission grants and loans of such sums of money as considers necessary, after having due regard to the requirement as communicated by the Joint Commission.
 (4) The budget of the Joint Commission shall include the revised estimates of the current year and the budget estimates for the next year, giving details of estimated receipts and expenditure in Form-I and final grant in Form-II and submit them to the Central Government by the 30th day of September and the 15th day of January of each financial year, respectively.
+
+## Provision 8
+
 8. Accounts.- (1) The accounts of the Fund shall be maintained in accordance with the provisions of the Joint Electricity Regulatory Commission for the State of Goa and Union Territories (Form of Annual Statement of Accounts and Records) Rules 2015.
 (2) The accounts of the Joint Commission shall be authenticated by the Chairperson, one Member dealing with the finance and the Secretary of the Commission.
+
+## Provision 9
+
 9. Audit of accounts.- (1) The accounts of the Joint Commission shall be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him.
 (2) The Joint Commission shall forward its accounts annually as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf, together with the report of the audit thereon, to the Central Government and the participating State Government to enable the Central Government and the participating State Government to lay the accounts and the report of the audit before each House of Parliament and the participating State Legislature, as the case may be.
+
+## Provision 10
+
 10. Delegation of powers.- (1) The Chairperson of the Joint Commission shall have the same powers as are conferred on a Department of the Central Government relating to the matters specified in Schedules V and VI read with rule 13 of the Delegation of Financial Powers Rules, 1978, the General Financial Rules, 2005 and the General Provident Fund (Central Services) Rules, 1960, except in respect of the following, namely:—
 (i) creation of posts;
 (ii) re-appropriation of funds from one head to another;

@@ -241,10 +241,6 @@ Provided that no part of the profits shall be appropriated except With the appro
 
 69. Contribution to public purposes.—After providing for the reserve fund as provided in Section 66, utilise, with the approval 'of the State» Cesoperative Union as may be notified by the State Government in this behalf from time to time, the ‘whole or part of such sum in contributing to any Co-operative purpose, or any charitable purpose within the meaning of section 2 of the Charitable Endowments Act, 1890 or to any other public purpose.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 70
 
 70. Investment of funds.—A Society shall invest or deposit its funds in one or more of
@@ -403,10 +399,6 @@ Provided that, Where no such society exists or is registered Within three years 
 CHAPTER XI
 LAND DEVELOPMENT BANKS
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 111
 
 111. This Chapter shall apply to— (a.) Co-operative Banks advancing loans, other than short term loans for purposes herein enumerated (hereinafter referred to as Land Development Banks) that is to say:—
@@ -479,10 +471,6 @@ Provided that Where there is a dispute as regards the amount of any such debt, t
 126. Section 8 of the Hindu Minority and Guardianship Act, 1956, f to shall apply to mortgages in favour of a Land Development Bank, pply to subject to the modification that reference to the Revenue Officer or his ortgages to nominee and the appeal against the order of the Revenue Officer or his opment nominee shall lie to the Deputy Commissioner.
 127. (1) Notwithstanding anything contained in the Transfer of lestriction Property Act, 1882 or any other law for the time being in force, 110 n lease mortgager of property mortgaged to a Land Development Bank, shall eXcept With the prior consent in writing of the bank, and subject to such terms and conditions as the bank may impose lease or create any tenancy rights on any such property:
 Provided that, the rights of the Land Development Bank shall be enforceable against the tenant purchaser, the leasee or the tenant, the Land Development Bank during the currency of the lease and
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
 
 ## Provision 128
 

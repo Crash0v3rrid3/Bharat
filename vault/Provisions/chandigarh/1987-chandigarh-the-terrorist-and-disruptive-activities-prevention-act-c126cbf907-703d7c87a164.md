@@ -11,6 +11,14 @@ Original: [[Statutes/chandigarh/1987-chandigarh-the-terrorist-and-disruptive-act
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent, application, commencement, duration and savings. -
+(1) This Act may be called the Terrorist and Disruptive Activities (Prevention) Act, 1987.
+(2) It extends to the whole of India, and it applies also, -a. to citizens of India outside India; b. to persons in the service of the Government, wherever they may be; and c. to persons on ships and aircraft registered in India, wherever they may be.
+(3) Sections 5, 15, 21 and 22 shall come into force at once and the remaining provisions of this Act shall be deemed to have come into force on the 24 th day of May, 1987.
+(4) It shall remain in force for a period of eight years from the 24 th day of May, 1987, but its expiry under the operation of this sub-section shall not affect, -and any such investigation, legal proceeding or remedy may be instituted, continued or enforced and any such penalty, forfeiture or punishment may be imposed as if this Act had not expired.
+
 ## Provision 3
 
 3. Punishment for terrorist acts. – (1) Whoever with intent to overawe the Government as by law established or to strike terror in the people or any section of the people or to alienate any section of the people or to adversely affect the harmony amongst different sections of the people does any act or thing by using bombs, dynamite or other explosive substances or inflammable substances or lethal weapons or poisons or noxious gases or other chemicals or by any other substances (whether biological or otherwise) of a hazardous nature in such a manner as to cause, or as is likely to cause, death of, or injuries to, any person or persons or loss of, or damage to, or destruction of, property or disruption of any supplies or services essential to the life of the community, or detains any person and threatens to kill or injure such person in order to compel the Government or any other person to do or abstain from doing any act, commits a terrorist act.
@@ -21,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) Whoever harbours or conceals, or attempts to harbour or conceal, any terrorist shall be punishable with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life and shall also be liable to fine.
 (5) Any person who is a member of a terrorists gang or a terrorist organisation, which is involved in terrorist acts, shall be punishable with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life and shall also be liable to fine.
 (6) Whoever holds any property derived or obtained from commission of any terrorist act or has been acquired through the terrorist funds shall be punishable with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life and shall also be liable to fine.
+
+## Provision 4
+
 4. Punishment for disruptive activities. - (1) Whoever commits or conspires or attempts to commit or abets, advocates, advises, or knowingly facilitates the commission of, any disruptive activity or any act preparatory to a disruptive activity shall be punishable with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life and shall also be liable to fine.
 (2) For the purposes of sub-section (1), "disruptive activity" means any action taken, whether by act or by speech or through any other media or in any other manner whatsoever, -
 (i) which questions, disrupts or is intended to disrupt, whether directly or indirectly, the sovereignty and territorial integrity of India; or
@@ -85,11 +96,17 @@ Provided that nothing in this section shall be construed to change the place of 
 (3) Where the whole or any part of the area within the local limits of the jurisdiction of a Designated Court has been declared to be, or forms part of, any area which has been declared to be a disturbed area under any enactment for the time being in force making provision for the suppression of disorder and restoration and maintenance of public order, and the Central Government is of opinion that the situation prevailing in the State is not conducive to fair, impartial or speedy trial within the State, of offences under this Act or the rules made thereunder which such Designated Court is competent to try, the Central Government may, with the concurrence of the Chief Justice of India, specify, by notification in the official Gazette, in relation to such Court (hereafter in this sub-section referred to as the local Court) a Designated Court outside the State (hereinafter in this section referred to as the specified court), and thereupon, -
 Explanation 1.- A notification under this sub-section in relation to any local court shall cease to operate on the date on which the whole or, as the case may be, the aforementioned part of the area within the local limits of its jurisdiction, ceases to be a disturbed area.
 Explanation 2. - For the purposes of this section, "Attorney-General" means the Attorney-General of India or, in his absence, the Solicitor-General of India or, in the absence of both, one of the Additional Solicitors-General of India.
+
+## Provision 12
+
 12. Power of Designated Courts with respect to other offences.- (1) When trying any offence, a Designated Court may also try any other offence with which the accused may, under the Code, be charged at the same trial if the offence is connected with such other offence.
 (2) If, in the course of any trial under this Act of any offence, it is found that the accused person has committed any other offence under this Act or any rule made thereunder or under any other law, a the Designated Court may convict such person of such other offence and pass any sentence authorised by this Act or such rule or, as the case may be, such other law, for the punishment thereof.
 13. Public Prosecutors - (1) For every Designated Court, the Central Government or, as the case may be, the State Government, shall appoint a person to be the Public Prosecutor and may appoint one or more persons to be the Additional Public Prosecutor or Additional Public Prosecutors; provided that the Central Government or, as the case may be, the State Government, may also appoint for any case or class or group of cases a Special Public Prosecutor.
 (2) A person shall not be qualified to be appointed as a Public Prosecutor or an Additional Public Prosecutor or a Special Public Prosecutor under this section unless he has been in practice as an Advocate for not less than seven years or has held any post, for a period of not less than seven years, under the Union or a State, requiring special knowledge of law.
 (3) Every person appointed as a Public Prosecutor or an Additional Public Prosecutor or a Special Public Prosecutor under this section shall be deemed to be a Public Prosecutor within the meaning of clause (u) of Section 2 of the Code and the provisions of the Code shall have effect accordingly.
+
+## Provision 14
+
 14. Procedure and powers of Designated Courts.- A Designated Court may take cognizance of any offence, without the accused being committed to it for trial, upon receiving a complaint of facts which constitute such offence or upon a police report of such facts.
 (2) Where an offence triable by a Designated Court is punishable with imprisonment for a term not exceeding three years or with fine or with both, the Designated Court may, notwithstanding anything contained in sub-section (1) of Section 260 or Section 262 of the Code, try the offence in a summary way in accordance with the procedure prescribed in the Code and the provisions of Section 263 to 265 of the Code, shall, so far as may be, apply to such trial:
 Provided that when, in the course of a summary trial under this sub-section, it appears to the Designated Court that the nature of the case is such that it is undesirable to try it in a summary way, the Designated Court shall recall any witnesses who may have been examined and proceed to re-hear the case in the manner provided by the provisions of the Code for the trial of such offence and the said provisions shall apply to and in relation to a Designated Court as they apply to and in relation to a Magistrate:
@@ -97,9 +114,15 @@ Provided further that in the case of any conviction in a summary trial under thi
 (3) Subject to the other provisions of this Act, a Designated Court shall, for the purpose of trial of any offence, have all the powers of a Court of Session and shall try such offence as if it were a Court of Session so far as may be in accordance with the procedure prescribed in the Code for the trial before a Court of Session.
 (4) Subject to the other provisions of this Act, every case transferred to a Designated Court under sub-section (2) of Section 11 shall be dealt with as if such case had been transferred under Section 406 of the Code to such Designated Court.
 (5) Nothwithstanding anything contained in the Code, a Designated Court may, if it thinks fit and for reasons to be recorded by it, proceed with the trial in the absence of the accused or his pleader and record the evidence of any witness, subject to the right of the accused to recall the witness for cross-examination.
+
+## Provision 15
+
 15. Certain confessions made to police officers to be taken into consideration.- (1) Nothwithstanding anything in the Code or in the Indian Evidence Act, 1872, but subject to the provisions of this section, a confession made by a person before a police officer not lower in rank than a Superintendent of Police and recorded by such police officer either in writing or on any mechanical device like cassettes, tapes or sound tracks from out of which sounds or images can be reproduced, shall be admissible in the trial of such person or co-accused, abettor or conspirator for an offence under this Act or rules made thereunder:
 Provided that co-accused, abettor or conspirator is charged and tried in the same case together with the accused.
 (2) The police officer shall, before recording any confession under sub-section (1), explain to the person making it that he is not bound to make a confession and that, if he does so, it may be used as evidence against him and such police officer shall not record any such confession unless upon questioning the person making it, he has reason to believe that it is being made voluntarily.
+
+## Provision 16
+
 16. Protection of witnesses.-(1) Nothwithstanding anything contained in the Code, the proceedings under this Act may be held in camera if the Designated Court so desires.
 (2) A Designated Court may, on an application made by a witness in any proceedings before it or by the Public Prosecutor in relation to such witness or on its own motion, take such measures as it deems fit for keeping the identity and address of any witness secret.
 (3) In particular, and without prejudice to the generality of the provisions of sub-section (2), the measures which a Designated Court may take under that sub-section may include,-
@@ -112,6 +135,9 @@ Provided that co-accused, abettor or conspirator is charged and tried in the sam
 Provided that the Supreme Court may entertain an appeal after the expiry of the said period of thirty days if it is satisfied that the appellant had sufficient cause for not preferring the appeal within the period of thirty days.
 PART IV
 MISCELLANEOUS
+
+## Provision 20
+
 20. Modified application of certain provisions of the Code.- (1) Nothwithstanding anything contained in the Code or any other law, every offence punishable under this Act or any rule made thereunder shall be deemed to be a cognizable offence within the meaning of clause (c) of Section 2 of the Code, and "cognizable case" as defined in that clause shall be construed accordingly.
 (2) Section 21 of the Code shall apply in relation to a case involving an offence punishable under this Act or any rule made thereunder subject to the modification that the reference to "the State Government" therein shall be construed as a reference to "the Central Government or the State Government".
 (3) Section 164 of the Code shall apply in relation to a case involving an offence punishable under this Act or any rule made thereunder, subject to the modification that the reference in subsection (1) thereof to "Metropolitan Magistrate or Judicial Magistrate" shall be construed as a reference to "Metropolitan Magistrate, Judicial Magistrate, Executive Magistrate or Special Executive Magistrate.

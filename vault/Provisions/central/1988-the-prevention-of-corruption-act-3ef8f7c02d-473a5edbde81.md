@@ -82,7 +82,6 @@ OFFENCES AND PENALTIES
 **Citation candidates**
 
 - [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 5]]
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
 
 ## Provision 7
 
@@ -350,10 +349,6 @@ Provided that the time included between the first and last of such dates shall n
 
 30. Repeal and saving.—(1) The Prevention of Corruption Act, 1947 (2 of 1947) and the Criminal Law Amendment Act, 1952 (46 of 1952) are hereby repealed.
 (2) Notwithstanding such repeal, but without prejudice to the application of section 6 of the General Clauses Act, 1897 (10 of 1897), anything done or any action taken or purported to have been done or taken under or in pursuance of the Acts so repealed shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under or in pursuance of the corresponding provision of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 31
 

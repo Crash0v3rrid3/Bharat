@@ -27,17 +27,9 @@ Provided that the State Government may specify different amounts in respect of d
 (b) not be entitled to issue any tax invoice in respect of any sale made by him.” PART-2
 AMENDMENT IN THE BIHAR TAX ON PROFESSIONS, TRADES, CALLINGS AND EMPLOYMENTS ACT,
 
-**Citation candidates**
-
-- [[Statutes/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac]]
-
 ## Provision 3
 
 3. Amendment of Section 7 of the Bihar Tax on Professions, Trades, Callings and Employments Act, 2011 (Bihar Act 10 of 2011).—The proviso to sub-Section (1) of Section 7 of the Bihar Tax on Professions, Trades, Callings and Employments Act, 2011 (Bihar Act 10 of 2011), shall be substituted by the following, namely— “Provided that every person, other than an employer, liable to tax under this Act, who has remitted the tax from him due under the Act, along with the interest, if any, payable under sub-Section (3) of Section 8 of the Act shall not be required to furnish the return specified in this Section.” PART-3 AMENDMENT IN BIHAR MOTOR VEHICLES TAXATION ACT, 1994
-
-**Citation candidates**
-
-- [[Provisions/bihar/2011-bihar-the-bihar-tax-on-professions-trades-callings-and-employments-act-e1054d8f45-a33bcd50c3d6#Provision 7]]
 
 ## Provision 4
 
@@ -51,6 +43,10 @@ AMENDMENT IN THE BIHAR TAX ON PROFESSIONS, TRADES, CALLINGS AND EMPLOYMENTS ACT,
 
 6. Amendment of section 7 of Bihar Motor Vehicle Taxation Act, 1994 (Bihar Act 8 of 1994) –sub section (8) of section 7 of the Bihar Motor Vehicle Taxation Act 1994 shall be substituted by the following, namely— “(8) (a) One time tax for the life time of the vehicle shall be levied on tractor used or kept for use for other than agricultural purpose at the rate of two percent of the cost of the vehicle excluding Value Added Tax.
 (b) One time tax for the life time at the rate of Rs. 10,000 shall be levied on the registration of trailers of all laden capacity.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/state-bihar/a55d8f8dc0b9bfdf-f0ea628e12cb]]
 
 ## Provision 7
 

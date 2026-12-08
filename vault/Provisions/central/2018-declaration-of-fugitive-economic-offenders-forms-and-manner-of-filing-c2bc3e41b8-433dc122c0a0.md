@@ -18,10 +18,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) If the service cannot be effected under sub-rule (1), then the attachment order shall be published in a leading newspaper (both in vernacular and in English) having wide circulation in the area or jurisdiction where the corporate body, society and trust etc., carries on business or has last carried on business. F. No. 6/3/2017-FSLRC Dr. SHASHANK SAKSENA, Adviser (FSRL)
 NOTIFICATION New Delhi, the 24th August, 2018. G.S.R. 805(E).—In exercise of the powers conferred by clause (a) of sub-section (2) of section 23 of the Fugitive Economic Offenders Act, 2018 (17 of 2018) and in supersession of the Fugitive Economic Offenders (Application for Declaration of Fugitive Economic Offender) Rules, 2018, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:—
 
-**Citation candidates**
-
-- [[Provisions/central/2018-the-fugitive-economic-offenders-act-caa8676713-60c6468854b4#Provision 23]]
-
 ## Provision 1
 
 1. Short title and commencement.—(1) These Rules may be called the Declaration of Fugitive Economic Offenders (Forms and Manner of Filing Application) Rules, 2018.

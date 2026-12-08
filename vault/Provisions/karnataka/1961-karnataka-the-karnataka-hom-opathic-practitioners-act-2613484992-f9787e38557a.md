@@ -11,29 +11,6 @@ Original: [[Statutes/karnataka/1961-karnataka-the-karnataka-hom-opathic-practiti
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
-
-3. Establishment, constitution and incorporation of Board.—(1) The State Government may, as soon as may be, by notification in the official Gazette, constitute a Board, to be called the Karnataka Board of Homœopathic System of Medicine. The Board shall be a body corporate having perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property and to contract, and may by the said name sue and be sued.
-(2) The Board shall consist of eleven members including the President and shall be constituted in the following manner, namely:—
-(i) A President who shall be a registered practitioner;
-(ii) Five members nominated by the State Government out of whom two at least shall be registered practitioners; and
-(iii) six members elected by the registered practitioners from among themselves, whose names are entered in Part A and B of the register:
-Provided that,-
-(a) for a period of five years after the coming into force of this Chapter, the President shall be appointed by the State Government;
-(b) at the first and subsequent constitution of the Board after the expiry of the said period of five years, the President shall be elected by the members from among themselves x x x.
-
-## Provision 4
-
-4. Appointment of members in default of election.—If at any election, the electors fail to elect the requisite number of members, the State Government shall nominate such registered practitioners as it deems fit, to fill the vacancies and the practitioners so nominated shall for the purpose of section 3 be deemed to have been duly elected under the said section.
-
-## Provision 5
-
-5. Election of members.—(1) The election of members under section 3 shall be held x x x in such manner as may be prescribed.
-(2) All elections under this Act shall be held according to the distributive system of voting.
-Explanation.—Distributive system of voting means a system of voting in which every voter shall be entitled to give as many votes as there are seats to be filled:
-Provided that no voter shall give more than one vote to any one candidate:
-Provided further that no voting paper shall be deemed to be valid unless the voter has recorded all the votes which he is entitled to give.
-
 ## Provision 6
 
 6. Term of office.—(1) Save as otherwise provided by this Act, the term of office of the members whether elected or nominated, shall be for a period of five years commencing from the date on which the first meeting of the Board is held after the election of the members under section 3.
@@ -178,12 +155,6 @@ Provided that the name so removed may be re-entered in the register on payment o
 (ii) a certificate required by any Act from any medical practitioner or medical officer shall be valid, if such certificate has been signed by a practitioner whose name is entered in Part A or Part B of the register;
 (iii) a practitioner whose name is entered in Part A or Part B of the register shall be eligible to treat patients according to the Homœopathic system of medicine or to hold any appointment as a physician or other medical officer in any homœopathic dispensary, hospital or infirmary supported by or receiving a grant from the State Government and treating patients according to the homœopathic system of medicine or in any public establishment, body or institution dealing with such system of medicine;
 (iv) a practitioner whose name is entered in Part A of the register may possess and prescribe the drugs relating to the homœopathic system of medicine only.
-
-## Provision 26
-
-26. Notice of death.—Every Registrar of Deaths on receiving notice of the death of a registered practitioner shall forthwith transmit by post to the Registrar a certificate under his own hand of such death with the particulars of time and place of death and may charge the cost of such certificate and transmission as an expenditure of his office.
-CHAPTER V
-COURSE OF STUDIES, QUALIFYING EXAMINATIONS AND RECOGNITION OF INSTITUTIONS
 
 ## Provision 27
 

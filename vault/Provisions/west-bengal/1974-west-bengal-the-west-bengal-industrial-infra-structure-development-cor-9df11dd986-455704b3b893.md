@@ -37,7 +37,6 @@ CHAPTER II Establishment and Constitution of the Corporation
 **Citation candidates**
 
 - [[Provisions/west-bengal/1974-west-bengal-the-west-bengal-industrial-infra-structure-development-cor-9df11dd986-455704b3b893#Provision 3]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 3
 

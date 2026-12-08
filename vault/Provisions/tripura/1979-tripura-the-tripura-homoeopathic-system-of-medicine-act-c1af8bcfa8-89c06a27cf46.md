@@ -236,10 +236,6 @@ Provided that, in the case of any person whose name does not appear in the lates
 36. Except with the special sanction of the State Government, no Homoeopathic practitioner other than a registered Homoeopathic practitioner whose name is entered in Part A of the register shall be comptent to hold any appointment as a Physician, medical Officer or teacher, in any Homoeopathic Hospital, asylum infirmary, dispensary, or lying-in-hospital, which is supported wholly or partially by grants made by the State Government, the council, or a local authority, or in any Homoeopathic educational institutions which is so supported or which is affiliated under clause (a) of section 17:
 Provided that a registered Homoeopathic practitioner whose name is entered in Part B of the Register shall be competent to hold any such appointment if he has held any such appointment from a date prior to the publication of this Act in the official Gazette.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 37
 
 37. Bar of suit or other legal pro- ceedings.—No suit, prosecution or other legal proceedings shall lie in respect of any act or thing done or omitted to be done in the exercise or purported exercise of any power conferred by or under this Act on the State Government or the Council or the Executive Committee or any Committee appointed by the Council or the Registrar.

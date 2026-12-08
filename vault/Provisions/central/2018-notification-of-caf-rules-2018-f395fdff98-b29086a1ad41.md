@@ -132,6 +132,9 @@ Explanation.—Under no circumstances mixing of the interest accrued on the moni
 ## Provision 13
 
 13. Pay and Allowances of Officials appointed on Contract Basis.—The officials referred to in sub section (5) of section 9 and sub-section (5) of section 11 and appointed on contract basis shall be entitled to such pay and allowances as are specified in their contract.
+
+## Provision 14
+
 14. Sitting Fees and Allowances of non-official Members.- (1) The non-official members of the National Authority and State Authority shall be paid such sitting fees and allowances, for attending the meetings and for any other work assigned to them, as may be specified in the order of their appointment.
 (2) The sitting fee and allowances to be paid to the non-officials member of the National Authority referred to in the sub-rule (1) shall be paid from the National Fund as provided in sub-clause (i) of clause (b) of section 5.
 (3) The sitting fee and allowances to be paid to the non-officials member of the State Authority referred in the sub rule (1) shall be paid from the interest referred to in clause (a) of rule 6.
@@ -199,6 +202,9 @@ Provided that in case of urgency, the Member-Secretary of the governing body, ex
 ## Provision 22
 
 22. Adjournment of Meeting.—Where a quorum is not present within thirty minutes of the time notified for the commencement of the meeting, the same shall stand adjourned to the same day, time and place the following week, and the members present at the adjourned meeting shall form the quorum.
+
+## Provision 23
+
 23. Decision in Meeting.-The decisions in the meeting shall be by a simple majority of the members present and voting.
 
 ## Provision 24

@@ -181,13 +181,6 @@ Provided that, if the aircraft, its contents, or any parts thereof lie in an are
 (d) the format of report for investigation conducted under these rules;
 (e) any other matter subsidiary or incidental to aircraft accident and incident investigation.
 
-## Provision 9
-
-9. Preliminary investigation.—(1) The DG, AAIB may authorise any person including an officer of the Aircraft Accident Investigation Bureau to conduct a preliminary investigation into an accident or incident and to submit a preliminary report to the Aircraft Accident Investigation Bureau in a specified format to assess the classification of the occurrence and the expertise needed for detailed investigation under rule 11, if considered expedient by the Aircraft Accident Investigation Bureau.
-(2) The person authorized to conduct the preliminary investigation shall —
-(a) have the powers and duties specified under rule 10; an
-(b) have the access to examine or otherwise deal with the aircraft as provided under sub-rule (3) of rule 7.
-
 ## Provision 10
 
 10. Powers and duties of Investigator.— (1) For the purposes of investigation of accidents and incidents an Investigator shall have power—
@@ -196,6 +189,9 @@ Provided that, if the aircraft, its contents, or any parts thereof lie in an are
 (c) to require and enforce the production of all books, paper, documents and any articles including but not limited to Flight Data Recorder, Cockpit Voice Recorder and Air Traffic Services Records which he may consider necessary for the investigation, and to retain any such books, papers, documents and any articles including but not limited to Flight Data Recorder, Cockpit Voice Recorder and Air Traffic Services Records for examination until completion of the investigation;
 (d) to have access to and examine any aircraft and its components involved in the accident or incident, the place where the accident or incident occurred or any other place, the entry upon and examination of which appears to the Investigator necessary for the purpose of the investigation.
 (2) The Investigator shall be responsible for fair, impartial and judicious conduct of investigation based on relevant standard of Annex 13.
+
+## Provision 11
+
 11. Investigation by Aircraft Accident Investigation Bureau.-- (1) The DG,AAIB may appoint an Investigator-in-Charge and one or more Investigators to assist him, to hold an investigation into an aircraft accident or a serious incident and such Investigator-in-Charge and Investigators shall have the same powers and duties as an Investigator has under rule 10.
 (2) The investigation shall be held in private.
 (3) When a person other than an officer of the Government is appointed as Investigator by the DG, AAIB, he may be granted such fee and expenses as may be determined by the Aircraft Accident Investigation Bureau.
@@ -220,6 +216,9 @@ Provided that where the Court is of opinion that holding the investigation is li
 Provided that, in the case of the owner or hirer of any aircraft concerned in the accident and of any person in his employment or of any other person concerned in the accident, any such expenses may be disallowed if the Court, in its discretion, so directs for reasons to be recorded in writing;
 (h) the Court after holding consultation on Draft Final Report with the States as required in Annex 13, shall submit the Final Report to the Central Government in the format specified by Aircraft Accident Investigation Bureau and such report shall be forwarded to the said Bureau by the Central Government for processing as per sub-rule (3) of rule 8 and rule 14;
 (i) the assessors shall either sign the said report, with or without reservations, or state in writing their dissent there from and their reasons for such dissent, and such reservations or dissent and reasons, if any, shall be forwarded to the Central Government with the report.
+
+## Provision 13
+
 13. Investigation of incident.- (1) The DG, CA may order an investigation of any incident or a serious incident involving an aircraft covered under clause (c) sub-rule (1) of rule 5, and may appoint a competent and qualified person as Investigator-in-Charge for the purpose of carrying out the investigation.
 (2) In case the Aircraft Accident Investigation Bureau decides to investigate the incident or serious incident under sub-rule (2) of rule 5, the investigation ordered by DG, CA under sub-rule (1) shall be closed and all relevant material shall be transferred to the Aircraft Accident Investigation Bureau for its investigation.
 (3) The investigation referred to in sub-rule (1) shall be held in private.
@@ -315,5 +314,4 @@ GUIDANCE FOR DETERMINATION OF AIRCRAFT DAMAGE
 6. Retraction of a landing gear leg, or wheels-up landing, resulting in skin abrasion only, and if the aircraft can be safely dispatched after minor repairs, or patching, and subsequently undergoes more extensive work to effect a permanent repair, then the occurrence would not be classified as an accident.
 7. If the structural damage is such that the aircraft depressurises, cannot be pressurised, the occurrence is categorised as an accident.
 8. The removal of components for inspection following an occurrence, such as the precautionary removal of an undercarriage leg following a low-speed runway excursion, while involving considerable work, is not considered an accident unless significant damage is found.
-9. Occurrences that involve an emergency evacuation are not counted as an accident unless someone receives serious injuries or the aircraft as otherwise sustained significant damage. Note 1.- Regarding aircraft damage which adversely affects the structural strength, performance or flight characteristics, the aircraft may have landed safely, but cannot be safely dispatched on a further sector without repair. Note 2.- If the aircraft can be safely dispatched after minor repairs and subsequently undergoes more extensive work to effect a permanent repair, then the occurrence would not be classified as an accident; likewise, if the aircraft can be dispatched under the CDL with the affected component removed, missing or inoperative, the repair would not be considered as a major repair and consequently the occurrence would not be considered an accident. Note 3.- The cost of repairs, or estimated loss, such as provided by insurance companies may provide an indication of the damage sustained but should not be used as the sole guide as to whether the damage is sufficient to count the occurrence as an accident; likewise, an aircraft may be considered a “hull loss” because it is uneconomic to repair, without it having incurred sufficient damage to be classified as an accident.
 

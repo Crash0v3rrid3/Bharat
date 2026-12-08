@@ -11,6 +11,15 @@ Original: [[Statutes/rajasthan/2016-rajasthan-construction-and-demolition-waste-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-(1) These rules shall be called the Construction and Demolition Waste Management Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Application.-The rules shall apply to every waste resulting from construction, re-modeling, repair and demolition of any civil structure of individual or organisation or authority who generates construction and demolition waste such as building materials, debris, rubble.
+
 ## Provision 3
 
 3. Definitions –(1) In these rules, unless the context otherwise requires,-

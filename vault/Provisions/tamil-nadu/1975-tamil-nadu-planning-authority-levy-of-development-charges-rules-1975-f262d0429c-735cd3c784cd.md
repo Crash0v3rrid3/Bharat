@@ -63,5 +63,8 @@ Provided that the authority shall take into account the land value generally obt
 ## Provision 9
 
 9. Payment of development charges.– Such person on receipt of the final assessment order under rule 9 shall be liable to pay to the Authority, the development charges assessed within thirty days from the date of communication of the assessment order.
+
+## Provision 10
+
 10. Exemptions.- Notwithstanding anything contained in these rules, the Government may, for sufficient reasons, exempt any class of land or building, from the operation of these rules.
 

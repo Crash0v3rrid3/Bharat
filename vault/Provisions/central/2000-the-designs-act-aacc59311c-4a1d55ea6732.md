@@ -36,11 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 REGISTRATION OF DESIGNS
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-patents-act-2a1b42cc21-bf0d218f54be#Provision 74]]
-- [[Statutes/central/1970-the-patents-act-2a1b42cc21-bf0d218f54be]]
-
 ## Provision 3
 
 3. Controller and other officers.—(1) The Controller-General of Patents, Designs and Trade Marks appointed under sub-section (1) of section 4 of the Trade and Merchandise Marks Act, 1958 (43 of 1958) shall be the Controller of Designs for the purposes of this Act.
@@ -313,10 +308,6 @@ CHAPTER IX AGENCY
 (b) any person not residing in India to employ an agent residing in India;
 (c) the personal signature or presence of any applicant or other person.
 CHAPTER X POWERS, ETC., OF CENTRAL GOVERNMENT
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-patents-act-2a1b42cc21-bf0d218f54be#Provision 125]]
 
 ## Provision 44
 

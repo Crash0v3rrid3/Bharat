@@ -160,10 +160,6 @@ Explanation.—For the purposes of this section,—
 
 21. Competent authority and certain other persons to be public servants.—The competent authority and every person duly authorised to discharge any duty imposed on him by or under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 22
 
 22. Protection of action taken in good faith.—No suit, prosecution or other legal proceeding shall lie against the State Government or any officer of that Government or any person authorised by that Government for anything which is in good faith done or intended to be done in pursuance of any provision of this Act or the rules, or the orders, made thereunder.

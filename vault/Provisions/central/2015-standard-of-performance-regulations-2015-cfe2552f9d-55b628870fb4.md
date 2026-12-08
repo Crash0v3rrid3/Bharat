@@ -39,6 +39,9 @@ QUARIBR(B) I. Normal fuse off Cables . Overhead Linc including underground Cable
 8. ITransformer of Consumers Connection/Services
 9. Consumers Bills Complaints
 10. Disconnection Reconnection. of Supply
+
+## Provision 2
+
 2. The quarterly information regarding faulty meters shall be submitted by Licensee m the followingformat.-REFERENCE NO. OF FAULTY NO.OF TOTAL NO NO OF METERS NO. OF FAULTY OVERALL METERS AT FAULTY OF FAULTY RECTIFIED/REPLACED METERS
 STANDARDS THE START OF METERS METERS PENDING AT
 THE QUARTER ADDED THE END OF

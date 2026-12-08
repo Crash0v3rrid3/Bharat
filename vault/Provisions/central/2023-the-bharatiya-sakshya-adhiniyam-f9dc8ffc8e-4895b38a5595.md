@@ -242,10 +242,6 @@ Illustrations.
 (a) A and B are jointly tried for the murder of C. It is proved that A said—“B and I murdered C”. The Court may consider the effect of this confession as against B.
 (b) A is on his trial for the murder of C. There is evidence to show that C was murdered by A and B, and that B said— “A and I murdered C”. This statement may not be taken into consideration by the Court against A, as B is not being jointly tried.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 84]]
-
 ## Provision 25
 
 25. Admissions not conclusive proof, but may estop.—Admissions are not conclusive proof of the matters admitted but they may operate as estoppels under the provisions hereinafter contained. Statements by persons who cannot be called as witnesses
@@ -350,10 +346,6 @@ Illustrations.
 (2) When in a proceeding, the court has to form an opinion on any matter relating to any information transmitted or stored in any computer resource or any other electronic or digital form, the opinion of the Examiner of Electronic Evidence referred to in section 79A of the Information Technology Act, 2000 (21 of 2000), is a relevant fact.
 Explanation.—For the purposes of this sub-section, an Examiner of Electronic Evidence shall be an expert.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 79A]]
-
 ## Provision 40
 
 40. Facts bearing upon opinions of experts.—Facts, not otherwise relevant, are relevant if they support or are inconsistent with the opinions of experts, when such opinions are relevant.
@@ -405,10 +397,6 @@ Illustration. An expert may give an account of experiments performed by him for 
 ## Provision 48
 
 48. Evidence of character or previous sexual experience not relevant in certain cases.—In a prosecution for an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77 or section 78 of the Bharatiya Nyaya Sanhita, 2023 or for attempt to commit any such offence, where the question of consent is in issue, evidence of the character of the victim or of such person’s previous sexual experience with any person shall not be relevant on the issue of such consent or the quality of consent.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 78]]
 
 ## Provision 49
 
@@ -693,10 +681,6 @@ Explanation.—For the purposes of this section and section 93 electronic record
 88. Presumption as to certified copies of foreign judicial records.—(1) The Court may presume that any document purporting to be a certified copy of any judicial record of any country beyond India is genuine and accurate, if the document purports to be certified in any manner which is certified by any representative of the Central Government in or for such country to be the manner commonly in use in that country for the certification of copies of judicial records.
 (2) An officer who, with respect to any territory or place outside India is a Political Agent therefor, as defined in clause (43) of section 3 of the General Clauses Act, 1897 (10 of 1897), shall, for the purposes of this section, be deemed to be a representative of the Central Government in and for the country comprising that territory or place.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 89
 
 89. Presumption as to books, maps and charts.—The Court may presume that any book to which it may refer for information on matters of public or general interest, and that any published map or chart, the statements of which are relevant facts, and which is produced for its inspection, was written and published by the person, and at the time and place, by whom or at which it purports to have been written or published.
@@ -841,10 +825,6 @@ Illustrations.
 (b) A, accused of murder, alleges that, by grave and sudden provocation, he was deprived of the power of self-control. The burden of proof is on A.
 (c) Section 117 of the Bharatiya Nyaya Sanhita, 2023 provides that whoever, except in the case provided for by sub-section (2) of section 122, voluntarily causes grievous hurt, shall be subject to certain punishments. A is charged with voluntarily causing grievous hurt under section 117. The burden of proving the circumstances bringing the case under sub-section (2) of section 122 lies on A.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 117]]
-
 ## Provision 109
 
 109. Burden of proving fact especially within knowledge.—When any fact is especially within the knowledge of any person, the burden of proving that fact is upon him.
@@ -884,10 +864,6 @@ Illustrations.
 (a) an offence under section 147, section 148, section 149 or section 150 of the Bharatiya Nyaya Sanhita, 2023;
 (b) criminal conspiracy or attempt to commit, or abetment of, an offence under section 149 or section 150 of the Bharatiya Nyaya Sanhita, 2023.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 150]]
-
 ## Provision 116
 
 116. Birth during marriage, conclusive proof of legitimacy.—The fact that any person was born during the continuance of a valid marriage between his mother and any man, or within two hundred and eighty days after its dissolution, the mother remaining unmarried, shall be conclusive proof that he is the legitimate child of that man, unless it can be shown that the parties to the marriage had no access to each other at any time when he could have been begotten.
@@ -897,18 +873,10 @@ Illustrations.
 117. Presumption as to abetment of suicide by a married woman.—When the question is whether the commission of suicide by a woman had been abetted by her husband or any relative of her husband and it is shown that she had committed suicide within a period of seven years from the date of her marriage and that her husband or such relative of her husband had subjected her to cruelty, the Court may presume, having regard to all the other circumstances of the case, that such suicide had been abetted by her husband or by such relative of her husband.
 Explanation.—For the purposes of this section, “cruelty” shall have the same meaning as in section 86 of the Bharatiya Nyaya Sanhita, 2023.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 86]]
-
 ## Provision 118
 
 118. Presumption as to dowry death.—When the question is whether a person has committed the dowry death of a woman and it is shown that soon before her death, such woman had been subjected by such person to cruelty or harassment for, or in connection with, any demand for dowry, the Court shall presume that such person had caused the dowry death.
 Explanation.—For the purposes of this section, “dowry death” shall have the same meaning as in section 80 of the Bharatiya Nyaya Sanhita, 2023.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 80]]
 
 ## Provision 119
 
@@ -941,11 +909,6 @@ Illustrations. The Court may presume that—
 Explanation.—In this section, “sexual intercourse” shall mean any of the acts mentioned in section 63 of the Bharatiya Nyaya Sanhita, 2023.
 CHAPTER VIII
 ESTOPPEL
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 63]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 64]]
 
 ## Provision 121
 
@@ -1109,10 +1072,6 @@ Illustration. The question is, whether A assaulted B. C deposes that he heard A 
 (c) to shake his credit, by injuring his character, although the answer to such questions might tend directly or indirectly to criminate him, or might expose or tend directly or indirectly to expose him to a penalty or forfeiture:
 Provided that in a prosecution for an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023 or for attempt to commit any such offence, where the question of consent is an issue, it shall not be permissible to adduce evidence or to put questions in the cross-examination of the victim as to the general immoral character, or previous sexual experience, of such victim with any person for proving such consent or the quality of consent.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
-
 ## Provision 150
 
 150. When witness to be compelled to answer.—If any such question relates to a matter relevant to the suit or proceeding, the provisions of section 137 shall apply thereto.
@@ -1209,10 +1168,6 @@ Provided that the validity of any such objection shall be decided on by the Cour
 (2) The Court, if it sees fit, may inspect the document, unless it refers to matters of State, or take other evidence to enable it to determine on its admissibility.
 (3) If for such a purpose it is necessary to cause any document to be translated, the Court may, if it thinks fit, direct the translator to keep the contents secret, unless the document is to be given in evidence and, if the interpreter disobeys such direction, he shall be held to have committed an offence under section 198 of the Bharatiya Nyaya Sanhita, 2023:
 Provided that no Court shall require any communication between the Ministers and the President of India to be produced before it.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 198]]
 
 ## Provision 166
 

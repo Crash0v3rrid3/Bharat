@@ -11,6 +11,13 @@ Original: [[Statutes/goa/2017-goa-the-goa-goods-and-services-tax-act-9bcc848674-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Goa Goods and Services Tax Act, 2017.
+(2) It extends to the whole of the State of Goa.
+(3) It shall come into force on such date as the Government may, by notification in the Official Gazette, appoint:
+Provided that different dates may be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be construed as a reference to the coming into force of that provision.
+
 ## Provision 2
 
 2. Definitions.-In this Act, unless the context otherwise requires,–– (1) “actionable claim” shall have the same meaning as assigned to it in section 3 of the Transfer of Property Act, 1882 (Central Act 4 of 1882);
@@ -208,18 +215,17 @@ Explanation.- For the purposes of this Act, each of the territories specified in
 CHAPTER II
 ADMINISTRATION
 
-**Citation candidates**
+## Provision 4
 
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92A]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 3]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 9]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+4. Appointment of officers.-(1) The Government may, in addition to the officers as may be notified under section 3, appoint such persons as it may think fit to be the officers under this Act.
+(2) The Commissioner shall have jurisdiction over the whole of the State, the Special Commissioner and an Additional Commissioner in respect of all or any of the functions assigned to them, shall have jurisdiction over the whole of the State or where the State Government so directs, over any local area thereof, and all other officers shall, subject to such conditions as may be specified, have jurisdiction over the whole of the State or over such local areas as the Commissioner may, by order, specify.
+
+## Provision 5
+
+5. Powers of officers.-(1) Subject to such conditions and limitations as the Commissioner may impose, an officer of State tax may exercise the powers and discharge the duties conferred or imposed on him under this Act.
+(2) An officer of State tax may exercise the powers and discharge the duties conferred or imposed under this Act on any other officer of State tax who is subordinate to him.
+(3) The Commissioner may, subject to such conditions and limitations as may be specified in this behalf by him, delegate his powers to any other officer who is subordinate to him.
+(4) Notwithstanding anything contained in this section, an Appellate Authority shall not exercise the powers and discharge the duties conferred or imposed on any other officer of State tax.
 
 ## Provision 7
 
@@ -235,9 +241,15 @@ ADMINISTRATION
 (3) Subject to the provisions of sub-sections (1), (1A) and (2), the Government may, on the recommendations of the Council, specify, by notification, the transactions that are to be treated as—
 (a) a supply of goods and not as a supply of services; or
 (b) a supply of services and not as a supply of goods.
+
+## Provision 8
+
 8. Tax liability on composite and mixed supplies.-The tax liability on a composite or a mixed supply shall be determined in the following manner, namely:-
 (a) a composite supply comprising two or more supplies, one of which is a principal supply, shall be treated as a supply of such principal supply; and
 (b) a mixed supply comprising two or more supplies shall be treated as a supply of that particular supply which attracts the highest rate of tax.
+
+## Provision 9
+
 9. Levy and collection.- (1) Subject to the provisions of sub-section (2), there shall be levied a tax called the Goa goods and services tax on all intra-State supplies of goods or services or both, except on the supply of alcoholic liquor for human consumption, on the value determined under section 15 and at such rates, not exceeding twenty per cent., as may be notified by the Government on the recommendations of the Council and collected in such manner as may be prescribed and shall be paid by the taxable person.
 (2) The State tax on the supply of petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas and aviation turbine fuel, shall be levied with effect from such date as may be notified by the Government on the recommendations of the Council.
 (3) The Government may, on the recommendations of the Council, by notification, specify categories of supply of goods or services or both, the tax on which shall be paid on reverse charge basis by the recipient of such goods or services or both and all the provisions of this Act shall apply to such recipient as if he is the person liable for paying the tax in relation to the supply of such goods or services or both.
@@ -245,6 +257,9 @@ ADMINISTRATION
 (5) The Government may, on the recommendations of the Council, by notification, specify categories of services the tax on intra-State supplies of which shall be paid by the electronic commerce operator if such services are supplied through it, and all the provisions of this Act shall apply to such electronic commerce operator as if he is the supplier liable for paying the tax in relation to the supply of such services:
 Provided that where an electronic commerce operator does not have a physical presence in the taxable territory, any person representing such electronic commerce operator for any purpose in the taxable territory shall be liable to pay tax:
 Provided further that where an electronic commerce operator does not have a physical presence in the taxable territory and also he does not have a representative in the said territory, such electronic commerce operator shall appoint a person in the taxable territory for the purpose of paying tax and such person shall be liable to pay tax.
+
+## Provision 10
+
 10. Composition levy.-(1) Notwithstanding anything to the contrary contained in this Act but subject to the provisions of sub-sections (3) and (4) of section 9, a registered person, whose aggregate turnover in the preceding financial year did not exceed fifty lakh rupees may opt to pay, in lieu of the tax payable by him under sub-section (1) of section 9, an amount of tax calculated at such rate as may be prescribed, but not exceeding,-
 (a) one per cent. of the turnover in State in case of a manufacturer,
 (b) two and a half per cent. of the turnover in State in case of persons engaged in making supplies referred to in clause (b) of paragraph 6 of Schedule II, and
@@ -262,6 +277,9 @@ Provided that where more than one registered persons are having the same Permane
 (3) The option availed of by a registered person under sub-section (1) shall lapse with effect from the day on which his aggregate turnover during a financial year exceeds the limit specified under sub-section (1).
 (4) A taxable person to whom the provisions of sub-section (1) apply shall not collect any tax from the recipient on supplies made by him nor shall he be entitled to any credit of input tax.
 (5) If the proper officer has reasons to believe that a taxable person has paid tax under sub-section (1) despite not being eligible, such person shall, in addition to any tax that may be payable by him under any other provisions of this Act, be liable to a penalty and the provisions of section 73 or section 74 shall, mutatis mutandis, apply for determination of tax and penalty.
+
+## Provision 11
+
 11. Power to grant exemption from tax.- (1) Where the Government is satisfied that it is necessary in the public interest so to do, it may, on the recommendations of the Council, by notification, exempt generally, either absolutely or subject to such conditions as may be specified therein, goods or services or both of any specified description from the whole or any part of the tax leviable thereon with effect from such date as may be specified in such notification.
 (2) Where the Government is satisfied that it is necessary in the public interest so to do, it may, on the recommendations of the Council, by special order in each case, under circumstances of an exceptional nature to be stated in such order, exempt from payment of tax any goods or services or both on which tax is leviable.
 (3) The Government may, if it considers necessary or expedient so to do for the purpose of clarifying the scope or applicability of any notification issued under sub-section (1) or order issued under sub-section (2), insert an explanation in such notification or order, as the case may be, by notification at any time within one year of issue of the notification under sub-section (1) or order under sub-section (2), and every such explanation shall have effect as if it had always been the part of the first such notification or order, as the case may be.
@@ -269,6 +287,9 @@ Provided that where more than one registered persons are having the same Permane
 Explanation.––For the purposes of this section, where an exemption in respect of any goods or services or both from the whole or part of the tax leviable thereon has been granted absolutely, the registered person supplying such goods or services or both shall not collect the tax, in excess of the effective rate, on such supply of goods or services or both.
 CHAPTER IV
 TIME AND VALUE OF SUPPLY
+
+## Provision 12
+
 12. Time of supply of goods.-(1) The liability to pay tax on goods shall arise at the time of supply, as determined in accordance with the provisions of this section.
 (2) The time of supply of goods shall be the earlier of the following dates, namely:-
 (a) the date of issue of invoice by the supplier or the last date on which he is required, under *** Omitted *** section 31, to issue the invoice with respect to the supply; or
@@ -288,6 +309,9 @@ Provided that where it is not possible to determine the time of supply under cla
 (a) in a case where a periodical return has to be filed, be the date on which such return is to be filed; or
 (b) in any other case, be the date on which the tax is paid.
 (6) The time of supply to the extent it relates to an addition in the value of supply by way of interest, late fee or penalty for delayed payment of any consideration shall be the date on which the supplier receives such addition in value.
+
+## Provision 13
+
 13. Time of supply of services.-(1) The liability to pay tax on services shall arise at the time of supply, as determined in accordance with the provisions of this section.
 (2) The time of supply of services shall be the earliest of the following dates, namely:–
 (a) the date of issue of invoice by the supplier, if the invoice is issued within the period prescribed under *** Omitted ***section 31 or the date of receipt of payment, whichever is earlier; or
@@ -309,6 +333,9 @@ Provided further that in case of supply by associated enterprises, where the sup
 (a) in a case where a periodical return has to be filed, be the date on which such return is to be filed; or
 (b) in any other case, be the date on which the tax is paid.
 (6) The time of supply to the extent it relates to an addition in the value of supply by way of interest, late fee or penalty for delayed payment of any consideration shall be the date on which the supplier receives such addition in value.
+
+## Provision 14
+
 14. Change in rate of tax in respect of supply of goods or services.-Notwithstanding anything contained in section 12 or section 13, the time of supply, where there is a change in the rate of tax in respect of goods or services or both, shall be determined in the following manner, namely:––
 (a) in case the goods or services or both have been supplied before the change in rate of tax,––
 (i) where the invoice for the same has been issued and the payment is also received after the change in rate of tax, the time of supply shall be the date of receipt of payment or the date of issue of invoice, whichever is earlier; or
@@ -320,6 +347,9 @@ Provided further that in case of supply by associated enterprises, where the sup
 (iii) where the invoice has been issued after the change in rate of tax but the payment is received before the change in rate of tax, the time of supply shall be the date of issue of invoice:
 Provided that the date of receipt of payment shall be the date of credit in the bank account if such credit in the bank account is after four working days from the date of change in the rate of tax.
 Explanation.––For the purposes of this section, “the date of receipt of payment” shall be the date on which the payment is entered in the books of account of the supplier or the date on which the payment is credited to his bank account, whichever is earlier.
+
+## Provision 15
+
 15. Value of taxable supply.-(1) The value of a supply of goods or services or both shall be the transaction value, which is the price actually paid or payable for the said supply of goods or services or both where the supplier and the recipient of the supply are not related and the price is the sole consideration for the supply.
 (2) The value of supply shall include—
 (a) any taxes, duties, cesses, fees and charges levied under any law for the time being in force other than this Act, the Central Goods and Services Tax Act and the Goods and Services Tax (Compensation to States) Act, if charged separately by the supplier;
@@ -349,6 +379,9 @@ Explanation.- For the purposes of this Act,-
 (c) persons who are associated in the business of one another in that one is the sole agent or sole distributor or sole concessionaire, howsoever described, of the other, shall be deemed to be related.
 CHAPTER V
 INPUT TAX CREDIT
+
+## Provision 16
+
 16. Eligibility and conditions for taking input tax credit.-(1) Every registered person shall, subject to such conditions and restrictions as may be prescribed and in the manner specified in section 49, be entitled to take credit of input tax charged on any supply of goods or services or both to him which are used or intended to be used in the course or furtherance of his business and the said amount shall be credited to the electronic credit ledger of such person.
 (2) Notwithstanding anything contained in this section, no registered person shall be entitled to the credit of any input tax in respect of any supply of goods or services or both to him unless,––
 (a) he is in possession of a tax invoice or debit note issued by a supplier registered under this Act, or such other tax paying documents as may be prescribed;
@@ -363,6 +396,9 @@ Provided further that where a recipient fails to pay to the supplier of goods or
 Provided also that the recipient shall be entitled to avail of the credit of input tax on payment made by him of the amount towards the value of supply of goods or services or both along with tax payable thereon.
 (3) Where the registered person has claimed depreciation on the tax component of the cost of capital goods and plant and machinery under the provisions of the Income-tax Act, 1961 (Central Act 43 of 1961), the input tax credit on the said tax component shall not be allowed.
 (4) A registered person shall not be entitled to take input tax credit in respect of any invoice or debit note for supply of goods or services or both after the due date of furnishing of the return under section 39 for the month of September following the end of financial year to which such invoice or invoice relating to such debit note pertains or furnishing of the relevant annual return, whichever is earlier.
+
+## Provision 17
+
 17. Apportionment of credit and blocked credits.- (1) Where the goods or services or both are used by the registered person partly for the purpose of any business and partly for other purposes, the amount of credit shall be restricted to so much of the input tax as is attributable to the purposes of his business.
 (2) Where the goods or services or both are used by the registered person partly for effecting taxable supplies including zero-rated supplies under this Act or under the Integrated Goods and Services Tax Act and partly for effecting exempt supplies under the said Acts, the amount of credit shall be restricted to so much of the input tax as is attributable to the said taxable supplies including zero-rated supplies.
 (3) The value of exempt supply under sub-section (2) shall be such as may be prescribed, and shall include supplies on which the recipient is liable to pay tax on reverse charge basis, transactions in securities, sale of land and, subject to clause
@@ -416,6 +452,9 @@ Provided that after payment of such amount, the balance of input tax credit, if 
 (5) The amount of credit under sub-section (1) and the amount payable under sub-section (4) shall be calculated in such manner as may be prescribed.
 (6) In case of supply of capital goods or plant and machinery, on which input tax credit has been taken, the registered person shall pay an amount equal to the input tax credit taken on the said capital goods or plant and machinery reduced by such percentage points as may be prescribed or the tax on the transaction value of such capital goods or plant and machinery determined under section 15, whichever is higher:
 Provided that where refractory bricks, moulds and dies, jigs and fixtures are supplied as scrap, the taxable person may pay tax on the transaction value of such goods determined under section 15.
+
+## Provision 19
+
 19. Taking input tax credit in respect of inputs and capital goods sent for job work.- (1) The principal shall, subject to such conditions and restrictions as may be prescribed, be allowed input tax credit on inputs sent to a job worker for job work.
 (2) Notwithstanding anything contained in clause (b) of sub-section (2) of section 16, the principal shall be entitled to take credit of input tax on inputs even if the inputs are directly sent to a job worker for job work without being first brought to his place of business.
 (3) Where the inputs sent for job work are not received back by the principal after completion of job work or otherwise or are not supplied from the place of business of the job worker in accordance with clause (a) or clause (b) of sub-section
@@ -427,6 +466,9 @@ Provided that where the inputs are sent directly to a job worker, the period of 
 Provided that where the capital goods are sent directly to a job worker, the period of three years shall be counted from the date of receipt of capital goods by the job worker.
 (7) Nothing contained in sub-section (3) or sub-section (6) shall apply to moulds and dies, jigs and fixtures, or tools sent out to a job worker for job work.
 Explanation.- For the purpose of this section, “principal” means the person referred to in section 143.
+
+## Provision 20
+
 20. Manner of distribution of credit by Input Service Distributor.- (1) The Input Service Distributor shall distribute the credit of State tax as State tax or integrated tax and integrated tax as integrated tax or State tax, by way of issue of document containing the amount of input tax credit being distributed in such manner as may be prescribed.
 (2) The Input Service Distributor may distribute the credit subject to the following conditions, namely:––
 (a) the credit can be distributed to the recipients of credit against a document containing such details as may be prescribed;
@@ -440,9 +482,15 @@ Explanation.––For the purposes of this section,––
 (ii) if some or all recipients of the credit do not have any turnover in their States or Union territories in the financial year preceding the year during which the credit is to be distributed, the last quarter for which details of such turnover of all the recipients are available, previous to the month during which credit is to be distributed;
 (b) the expression “recipient of credit” means the supplier of goods or services or both having the same Permanent Account Number as that of the Input Service Distributor;
 (c) the term “turnover”, in relation to any registered person engaged in the supply of taxable goods as well as goods not taxable under this Act, means the value of turnover, reduced by the amount of any duty or tax levied under entries 84 and 92A of List I of the Seventh Schedule to the Constitution and entry 51 and 54 of List II of the said Schedule.
+
+## Provision 21
+
 21. Manner of recovery of credit distributed in excess.- Where the Input Service Distributor distributes the credit in contravention of the provisions contained in section 20 resulting in excess distribution of credit to one or more recipients of credit, the excess credit so distributed shall be recovered from such recipients along with interest, and the provisions of section 73 or section 74, as the case may be, shall, mutatis mutandis, apply for determination of amount to be recovered.
 CHAPTER - VI
 REGISTRATION
+
+## Provision 22
+
 22. Persons liable for registration.-(1) Every supplier making a taxable supply of goods or services or both in the State shall be liable to be registered under this Act if his aggregate turnover in a financial year exceeds twenty lakh rupees:
 Provided that where such person makes taxable supplies of goods or services or both from any of the special category States, he shall be liable to be registered if his aggregate turnover in a financial year exceeds ten lakh rupees.
 Provided further that where such person makes taxable supplies of goods or services or both from a special category State in respect of which the Central Government has enhanced the aggregate turnover referred to in the first proviso, he shall be liable to be registered if his aggregate turnover in a financial year exceeds the amount equivalent to such enhanced turnover.
@@ -460,6 +508,9 @@ Explanation.––For the purposes of this section,––
 (a) any person engaged exclusively in the business of supplying goods or services or both that are not liable to tax or wholly exempt from tax under this Act or under the Integrated Goods and Services Tax Act;
 (b) an agriculturist, to the extent of supply of produce out of cultivation of land.
 (2) The Government may, on the recommendations of the Council, by notification, specify the category of persons who may be exempted from obtaining registration under this Act.
+
+## Provision 24
+
 24. Compulsory registration in certain cases.-Notwithstanding anything contained in sub-section (1) of section 22, the following categories of persons shall be required to be registered under this Act,-
 (i) persons making any inter-State taxable supply;
 (ii) casual taxable persons making taxable supply;
@@ -473,6 +524,9 @@ Explanation.––For the purposes of this section,––
 (x) every electronic commerce operator who is required to collect tax at source under section 52;
 (xi) every person supplying online information and data base access or retrieval services from a place outside India to a person in India, other than a registered person; and
 (xii) such other person or class of persons as may be notified by the Government on the recommendations of the Council.
+
+## Provision 25
+
 25. Procedure for registration.-(1) Every person who is liable to be registered under section 22 or section 24 shall apply for registration within thirty days from the date on which he becomes liable to registration, in such manner and subject to such conditions as may be prescribed:
 Provided that a casual taxable person or a non-resident taxable person shall apply for registration at least five days prior to the commencement of business.
 Provided further that a person having a unit, as defined in the Special Economic Zones Act, 2005 (Central Act 28 of 2005), in a Special Economic Zone or being a Special Economic Zone developer shall have to apply for a separate registration, as distinct from his place of business located outside the Special Economic Zone in the State.
@@ -492,18 +546,30 @@ Provided that a person required to deduct tax under section 51 may have, in lieu
 (10) The registration or the Unique Identity Number shall be granted or rejected after due verification in such manner and within such period as may be prescribed.
 (11) A certificate of registration shall be issued in such form and with effect from such date as may be prescribed.
 (12) A registration or a Unique Identity Number shall be deemed to have been granted after the expiry of the period prescribed under sub-section (10), if no deficiency has been communicated to the applicant within that period.
+
+## Provision 26
+
 26. Deemed registration.-(1) The grant of registration or the Unique Identity Number under the Central Goods and Services Tax Act shall be deemed to be a grant of registration or the Unique Identity Number under this Act subject to the condition that the application for registration or the Unique Identity Number has not been rejected under this Act within the time specified in sub-section (10) of section 25.
 (2) Notwithstanding anything contained in sub-section (10) of section 25, any rejection of application for registration or the Unique Identity Number under the Central Goods and Services Tax Act shall be deemed to be a rejection of application for registration under this Act.
+
+## Provision 27
+
 27. Special provisions relating to casual taxable person and non-resident taxable person.-(1) The certificate of registration issued to a casual taxable person or a non-resident taxable person shall be valid for the period specified in the application for registration or ninety days from the effective date of registration, whichever is earlier and such person shall make taxable supplies only after the issuance of the certificate of registration:
 Provided that the proper officer may, on sufficient cause being shown by the said taxable person, extend the said period of ninety days by a further period not exceeding ninety days.
 (2) A casual taxable person or a non-resident taxable person shall, at the time of submission of application for registration under sub-section (1) of section 25, make an advance deposit of tax in an amount equivalent to the estimated tax liability of such person for the period for which the registration is sought:
 Provided that where any extension of time is sought under sub-section (1), such taxable person shall deposit an additional amount of tax equivalent to the estimated tax liability of such person for the period for which the extension is sought.
 (3) The amount deposited under sub-section (2) shall be credited to the electronic cash ledger of such person and shall be utilised in the manner provided under section 49.
+
+## Provision 28
+
 28. Amendment of registration.-(1) Every registered person and a person to whom a Unique Identity Number has been assigned shall inform the proper officer ofany changes in the information furnished at the time of registration or subsequent thereto, in such form and manner and within such period as may be prescribed.
 (2) The proper officer may, on the basis of information furnished under sub-section (1) or as ascertained by him, approve or reject amendments in the registration particulars in such manner and within such period as may be prescribed:
 Provided that approval of the proper officer shall not be required in respect of amendment of such particulars as may be prescribed:
 Provided further that the proper officer shall not reject the application for amendment in the registration particulars without giving the person an opportunity of being heard.
 (3) Any rejection or approval of amendments under the Central Goods and Services Tax Act shall be deemed to be a rejection or approval under this Act.
+
+## Provision 29
+
 29. Cancellation or suspension of registration.- (1) The proper officer may, either on his own motion or on an application filed by the registered person or by his legal heirs, in case of death of such person, cancel the registration, in such manner and within such period as may be prescribed, having regard to the circumstances where,––
 (a) the business has been discontinued, transferred fully for any reason including death of the proprietor, amalgamated with other legal entity, demerged or otherwise disposed of; or
 (b) there is any change in the constitution of the business; or
@@ -522,6 +588,9 @@ Provided further that during pendency of the proceedings relating to cancellatio
 (5) Every registered person whose registration is cancelled shall pay an amount, by way of debit in the electronic credit ledger or electronic cash ledger, equivalent to the credit of input tax in respect of inputs held in stock and inputs contained in semi-finished or finished goods held in stock or capital goods or plant and machinery on the day immediately preceding the date of such cancellation or the output tax payable on such goods, whichever is higher, calculated in such manner as may be prescribed:
 Provided that in case of capital goods or plant and machinery, the taxable person shall pay an amount equal to the input tax credit taken on the said capital goods or plant and machinery, reduced by such percentage points as may be prescribed or the tax on the transaction value of such capital goods or plant and machinery under section 15, whichever is higher.
 (6) The amount payable under sub-section (5) shall be calculated in such manner as may be prescribed.
+
+## Provision 30
+
 30. Revocation of cancellation of registration.-(1) Subject to such conditions as may be prescribed, any registered person, whose registration is cancelled by the proper officer on his own motion, may apply to such officer for revocation of cancellation of the registration in the prescribed manner within thirty days from the date of service of the cancellation order.
 (2) The proper officer may, in such manner and within such period as may be prescribed, by order, either revoke cancellation of the registration or reject the application:
 Provided that the application for revocation of cancellation of registration shall not be rejected unless the applicant has been given an opportunity of being heard.
@@ -556,9 +625,18 @@ Provided that the registered person may not issue a bill of supply if the value 
 (6) In a case where the supply of services ceases under a contract before the completion of the supply, the invoice shall be issued at the time when the supply ceases and such invoice shall be issued to the extent of the supply made before such cessation.
 (7) Notwithstanding anything contained in sub-section (1), where the goods being sent or taken on approval for sale or return are removed before the supply takes place, the invoice shall be issued before or at the time of supply or six months from the date of removal, whichever is earlier.
 Explanation.––For the purposes of this section, the expression “tax invoice” shall include any revised invoice issued by the supplier in respect of a supply made earlier.
+
+## Provision 32
+
 32. Prohibition of unauthorised collection of tax.-(1) A person who is not a registered person shall not collect in respect of any supply of goods or services or both any amount by way of tax under this Act.
 (2) No registered person shall collect tax except in accordance with the provisions of this Act or the rules made thereunder.
+
+## Provision 33
+
 33. Amount of tax to be indicated in tax invoice and other documents.-Notwithstanding anything contained in this Act or any other law for the time being in force, where any supply is made for a consideration, every person who is liable to pay tax for such supply shall prominently indicate in all documents relating to assessment, tax invoice and other like documents, the amount of tax which shall form part of the price at which such supply is made.
+
+## Provision 34
+
 34. Credit and debit notes.-(1) Where one or more tax invoices have been issued for supply of any goods or services or both and the taxable value or tax charged in that tax invoice is found to exceed the taxable value or tax payable in respect of such supply, or where the goods supplied are returned by the recipient, or where goods or services or both supplied are found to be deficient, the registered person, who has supplied such goods or services or both, may issue to the recipient one or more credit notes for supplies made in a financial year containing such particulars as may be prescribed.
 (2) Any registered person who issues a credit note in relation to a supply of goods or services or both shall declare the details of such credit note in the return for the month during which such credit note has been issued but not later than September following the end of the financial year in which such supply was made, or the date of furnishing of the relevant annual return, whichever is earlier, and the tax liability shall be adjusted in such manner as may be prescribed:
 Provided that no reduction in output tax liability of the supplier shall be permitted, if the incidence of tax and interest on such supply has been passed on to any other person.
@@ -567,6 +645,9 @@ Provided that no reduction in output tax liability of the supplier shall be perm
 Explanation.––For the purposes of this Act, the expression “debit note” shall include a supplementary invoice.
 CHAPTER VIII
 ACCOUNTS AND RECORDS
+
+## Provision 35
+
 35. Accounts and other records.-(1) Every registered person shall keep and maintain, at his principal place of business, as mentioned in the certificate of registration, a true and correct account of-
 (a) production or manufacture of goods;
 (b) inward and outward supply of goods or services or both;
@@ -582,10 +663,16 @@ Provided further that the registered person may keep and maintain such accounts 
 (5) Every registered person whose turnover during a financial year exceeds the prescribed limit shall get his accounts audited by a chartered accountant or a cost accountant and shall submit a copy of the audited annual accounts, the reconciliation statement under sub-section (2) of section 44 and such other documents in such form and manner as may be prescribed.
 Provided that nothing contained in this sub-section shall apply to any department of the Central Government or a State Government or a local authority, whose books of account are subject to audit by the Comptroller and Auditor-General of India or an auditor appointed for auditing the accounts of local authorities under any law for the time being in force.
 (6) Subject to the provisions of clause (h) of sub-section (5) of section 17, where the registered person fails to account for the goods or services or both in accordance with the provisions of sub-section (1), the proper officer shall determine the amount of tax payable on the goods or services or both that are not accounted for, as if such goods or services or both had been supplied by such person and the provisions of section 73 or section 74, as the case may be, shall, mutatis mutandis, apply for determination of such tax.
+
+## Provision 36
+
 36. Period of retention of accounts.- Every registered person required to keep and maintain books of account or other records in accordance with the provisions of sub-section (1) of section 35 shall retain them until the expiry of seventy two months from the due date of furnishing of annual return for the year pertaining to such accounts and records:
 Provided that a registered person, who is a party to an appeal or revision or any other proceedings before any Appellate Authority or Revisional Authority or Appellate Tribunal or court, whether filed by him or by the Commissioner, or is under investigation for an offence under Chapter XIX, shall retain the books of account and other records pertaining to the subject matter of such appeal or revision or proceedings or investigation for a period of one year after final disposal of such appeal or revision or proceedings or investigation, or for the period specified above, whichever is later.
 CHAPTER- IX
 RETURNS
+
+## Provision 37
+
 37. Furnishing details of outward supplies.-(1) Every registered person, other than an Input Service Distributor, a non-resident taxable person and a person paying tax under the provisions of section 10 or section 51 or section 52, shall furnish, electronically, in such form and manner as may be prescribed, the details of outward supplies of goods or services or both effected during a tax period on or before the tenth day of the month succeeding the said tax period and such details shall be communicated to the recipient of the said supplies within such time and in such manner as may be prescribed:
 Provided that the registered person shall not be allowed to furnish the details of outward supplies during the period from the eleventh day to the fifteenth day of the month succeeding the tax period:
 Provided further that the Commissioner may, for reasons to be recorded in writing, by notification, extend the time limit for furnishing such details for such class of taxable persons as may be specified therein:
@@ -594,6 +681,9 @@ Provided also that any extension of time limit notified by the Commissioner of c
 (3) Any registered person, who has furnished the details under sub-section (1) for any tax period and which have remained unmatched under section 42 or section 43, shall, upon discovery of any error or omission therein, rectify such error or omission in such manner as may be prescribed, and shall pay the tax and interest, if any, in case there is a short payment of tax on account of such error or omission, in the return to be furnished for such tax period:
 Provided that no rectification of error or omission in respect of the details furnished under sub-section (1) shall be allowed after furnishing of the return under section 39 for the month of September following the end of the financial year to which such details pertain, or furnishing of the relevant annual return, whichever is earlier.
 Explanation.––For the purposes of this Chapter, the expression “details of outward supplies” shall include details of invoices, debit notes, credit notes and revised invoices issued in relation to outward supplies made during any tax period.
+
+## Provision 38
+
 38. Furnishing details of inward supplies.- (1) Every registered person, other than an Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52, shall verify, validate, modify or delete, if required, the details relating to outward supplies and credit or debit notes communicated under sub-section (1) of section 37 to prepare the details of his inward supplies and credit or debit notes and may include therein, the details of inward supplies and credit or debit notes received by him in respect of such supplies that have not been declared by the supplier under sub-section (1) of section 37.
 (2) Every registered person, other than an Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52, shall furnish, electronically, the details of inward supplies of taxable goods or services or both, including inward supplies of goods or services or both on which the tax is payable on reverse charge basis under this Act and inward supplies of goods or services or both taxable under the Integrated Goods and Services Tax Act or on which integrated goods and services tax is payable under section 3 of the Customs Tariff Act, 1975 (Central Act 51 of 1975), and credit or debit notes received in respect of such supplies during a tax period after the tenth day but on or before the fifteenth day of the month succeeding the tax period in such form and manner as may be prescribed:
 Provided that the Commissioner may, for reasons to be recorded in writing, bynotification, extend the time limit for furnishing such details for such class of taxable persons as may be specified therein:
@@ -602,6 +692,9 @@ Provided further that any extension of time limit notified by the Commissioner o
 (4) The details of supplies modified, deleted or included by the recipient in the return furnished under sub-section (2) or sub-section (4) of section 39 shall be communicated to the supplier concerned in such manner and within such time as may be prescribed.
 (5) Any registered person, who has furnished the details under sub-section (2) for any tax period and which have remained unmatched under section 42 or section 43, shall, upon discovery of any error or omission therein, rectify such error or omission in the tax period during which such error or omission is noticed in such manner as may be prescribed, and shall pay the tax and interest, if any, in case there is a short payment of tax on account of such error or omission, in the return to be furnished for such tax period:
 Provided that no rectification of error or omission in respect of the details furnished under sub-section (2) shall be allowed after furnishing of the return under section 39 for the month of September following the end of the financial year to which such details pertain, or furnishing of the relevant annual return, whichever is earlier.
+
+## Provision 39
+
 39. Furnishing of returns.-(1) Every registered person, other than an Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52 shall, for every calendar month or part thereof, furnish, in such form and manner as may be prescribed, a return, electronically, of inward and outward supplies of goods or services or both, input tax credit availed, tax payable, tax paid and such other particulars as may be prescribed on or before the twentieth day of the month succeeding such calendar month or part thereof.
 (2) A registered person paying tax under the provisions of section 10 shall, for each quarter or part thereof, furnish, in such form and manner as may be prescribed, a return, electronically, of turnover in the State, inward supplies of goods or services or both, tax payable and tax paid within eighteen days after the end of such quarter.
 (3) Every registered person required to deduct tax at source under the provisions of section 51 shall furnish, in such form and manner as may be prescribed, a return, electronically, for the month in which such deductions have been made within ten days after the end of such month.
@@ -614,9 +707,18 @@ Provided that any extension of time limit notified by the Commissioner of centra
 (9) Subject to the provisions of sections 37 and 38, if any registered person after furnishing a return under sub-section (1) or sub-section (2) sub-section (3) or sub-section (4) or sub-section (5) discovers any omission or incorrect particulars therein, other than as a result of scrutiny, audit, inspection or enforcement activity by the tax authorities, he shall rectify such omission or incorrect particulars in the return to be furnished for the month or quarter during which such omission or incorrect particulars are noticed, subject to payment of interest under this Act:
 Provided that no such rectification of any omission or incorrect particulars shall be allowed after the due date for furnishing of return for the month of September or second quarter following the end of the financial year, or the actual date of furnishing of relevant annual return, whichever is earlier.
 (10) A registered person shall not be allowed to furnish a return for a tax period if the return for any of the previous tax periods has not been furnished by him.
+
+## Provision 40
+
 40. First Return.-Every registered person who has made outward supplies in the period between the date on which he became liable to registration till the date on which registration has been granted shall declare the same in the first return furnished by him after grant of registration.
+
+## Provision 41
+
 41. Claim of input tax credit and provisional acceptance thereof.-(1) Every registered person shall, subject to such conditions and restrictions as may be prescribed, be entitled to take the credit of eligible input tax, as self-assessed, in his return and such amount shall be credited on a provisional basis to his electronic credit ledger.
 (2) The credit referred to in sub-section (1) shall be utilised only for payment of self-assessed output tax as per the return referred to in the said sub-section.
+
+## Provision 42
+
 42. Matching, reversal and reclaim of input tax credit.-(1) The details of every inward supply furnished by a registered person (hereafter in this section referred to as the “recipient”) for a tax period shall, in such manner and within such time as may be prescribed, be matched––
 (a) with the corresponding details of outward supply furnished by the corresponding registered person (hereafter in this section referred to as the “supplier”) in his valid return for the same tax period or any preceding tax period;
 (b) with the integrated goods and services taxpaid under section 3 of the Customs Tariff Act, 1975 (Central Act 51 of 1975) in respect of goods imported by him; and
@@ -632,6 +734,9 @@ Provided that no such rectification of any omission or incorrect particulars sha
 (7), the interest paid under sub-section (8) shall be refunded to the recipient by crediting the amount in the corresponding head of his electronic cash ledger in such manner as may be prescribed:
 Provided that the amount of interest to be credited in any case shall not exceed the amount of interest paid by the supplier.
 (10) The amount reduced from the output tax liability in contravention of the provisions of sub-section (7) shall be added to the output tax liability of the recipient in his return for the month in which such contravention takes place and such recipient shall be liable to pay interest on the amount so added at the rate specified in sub-section (3) of section 50.
+
+## Provision 43
+
 43. Matching, reversal and reclaim of reduction in output tax liability.-(1) The details of every credit note relating to outward supply furnished by a registered person (hereafter in this section referred to as the “supplier”) for a tax period shall, in such manner and within such time as may be prescribed, be matched––
 (a) with the corresponding reduction in the claim for input tax credit by the corresponding registered person (hereafter in this section referred to as the “recipient”) in his valid return for the same tax period or any subsequent tax period; and
 (b) for duplication of claims for reduction in output tax liability.
@@ -646,17 +751,35 @@ Provided that the amount of interest to be credited in any case shall not exceed
 (7), the interest paid under sub-section (8) shall be refunded to the supplier by crediting the amount in the corresponding head of his electronic cash ledger in such manner as may be prescribed:
 Provided that the amount of interest to be credited in any case shall not exceed the amount of interest paid by the recipient.
 (10) The amount reduced from output tax liability in contravention of the provisions of sub-section (7) shall be added to the output tax liability of the supplier in his return for the month in which such contravention takes place and such supplier shall be liable to pay interest on the amount so added at the rate specified in sub-section (3) of section 50.
+
+## Provision 44
+
 44. Annual return.-(1) Every registered person, other than an Input Service Distributor, a person paying tax under section 51 or section 52, a casual taxable person and a non-resident taxable person, shall furnish an annual return for every financial year electronically in such form and manner as may be prescribed on or before the thirty-first day of December following the end of such financial year.
 (2) Every registered person who is required to get his accounts audited in accordance with the provisions of sub-section (5) of section 35 shall furnish, electronically, the annual return under sub-section (1) along with a copy of the audited annual accounts and a reconciliation statement, reconciling the value of supplies declared in the return furnished for the financial year with the audited annual financial statement, and such other particulars as may be prescribed.
+
+## Provision 45
+
 45. Final return.-Every registered person who is required to furnish a return under sub-section (1) of section 39 and whose registration has been cancelled shall furnish a final return within three months of the date of cancellation or date of order of cancellation, whichever is later, in such form and manner as may be prescribed.
+
+## Provision 46
+
 46. Notice to return defaulters.- Where a registered person fails to furnish a return under section 39 or section 44 or section 45, a notice shall be issued requiring him to furnish such return within fifteen days in such form and manner as may be prescribed.
+
+## Provision 47
+
 47. Levy of late fee.-(1) Any registered person who fails to furnish the details of outward or inward supplies required under section 37 or section 38 or returns required under section 39 or section 45 by the due date shall pay a late fee of one hundred rupees for every day during which such failure continues subject to amaximum amount of five thousand rupees.
 (2) Any registered person who fails to furnish the return required under section 44 by the due date shall be liable to pay a late fee of one hundred rupees for every day during which such failure continues subject to a maximum of an amount calculated at a quarter per cent of his turnover in the State.
+
+## Provision 48
+
 48. Goods and services tax practitioners.-(1) The manner of approval of goods and services tax practitioners, their eligibility conditions, duties and obligations, manner of removal and other conditions relevant for their functioning shall be such as may be prescribed.
 (2) A registered person may authorise an approved goods and services tax practitioner to furnish the details of outward supplies under section 37, the details of inward supplies under section 38 and the return under section 39 or section 44 or section and to perform such other functions in such manner as may be prescribed.
 (3) Notwithstanding anything contained in sub-section (2), the responsibility for correctness of any particulars furnished in the return or other details filed by the goods and services tax practitioners shall continue to rest with the registered person on whose behalf such return and details are furnished.
 CHAPTER-X
 PAYMENT OF TAX
+
+## Provision 49
+
 49. Payment of tax, interest, penalty and other amounts.-(1) Every deposit made towards tax, interest, penalty, fee or any other amount by a person by internet banking or by using credit or debit cards or National Electronic Fund Transfer or Real Time Gross Settlement or by such other mode and subject to such conditions and restrictions as may be prescribed, shall be credited to the electronic cash ledger of such person to be maintained in such manner as may be prescribed.
 (2) The input tax credit as self-assessed in the return of a registered person shall be credited to his electronic credit ledger, in accordance with section 41, to be maintained in such manner as may be prescribed.
 (3) The amount available in the electronic cash ledger may be used for making any payment towards tax, interest, penalty, fees or any other amount payable under the provisions of this Act or the rules made thereunder in such manner and subject to such conditions and within such time as may be prescribed.
@@ -682,18 +805,23 @@ Explanation.––For the purposes of this section,
 (b) the expression,-
 (i) “tax dues” means the tax payable under this Act and does not include interest, fee and penalty; and
 (ii) “other dues” means interest, penalty, fee or any other amount payable under this Act or the rules made thereunder.
+
+## Provision 49A
+
 49A. Utilisation of input tax credit subject to certain conditions.-Notwithstanding anything contained in section 49, the input tax credit on account of State tax shall be utilized towards payment of integrated tax or State tax, as the case may be, only after the input tax credit available on account of integrated tax has first been utilised fully towards such payment.
-
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
 
 ## Provision 49B
 
 49B. Order of utilization of the input tax credit.— Notwithstanding anything contained in this Chapter and subject to the provisions of clause (e) and clause (f) of sub-section (5) of section 49, the Government may, on the recommendations of the Council, prescribe the order and manner of utilization of the input tax credit on account of integrated tax, central tax, State tax or Union territory tax, as the case may be, towards payment of any such tax.
+
+## Provision 50
+
 50. Interest on delayed payment of tax.-(1) Every person who is liable to pay tax in accordance with the provisions of this Act or the rules made thereunder, but fails to pay the tax or any part thereof to the Government within the period prescribed, shall for the period for which the tax or any part thereof remains unpaid, pay, on his own, interest at such rate, not exceeding eighteen per cent., as may be notified by the Government on the recommendations of the Council.
 (2) The interest under sub-section (1) shall be calculated, in such manner as may be prescribed, from the day succeeding the day on which such tax was due to be paid.
 (3) A taxable person who makes an undue or excess claim of input tax credit under sub-section (10) of section 42 or undue or excess reduction in output tax liability under sub-section (10) of section 43, shall pay interest on such undue or excess claim or on such undue or excess reduction, as the case may be, at such rate not exceeding twenty-four per cent., as may be notified by the Government on the recommendations of the Council.
+
+## Provision 51
+
 51. Tax deduction at source.-(1) Notwithstanding anything to the contrary contained in this Act, the Government may mandate,-
 (a) a department or establishment of the Central Government or State Government; or
 (b) local authority; or
@@ -709,6 +837,9 @@ Explanation.––For the purpose of deduction of tax specified above, the value
 (7) The determination of the amount in default under this section shall be made in the manner specified in section 73 or section 74.
 (8) The refund to the deductor or the deductee arising on account of excess or erroneous deduction shall be dealt with in accordance with the provisions of section 54:
 Provided that no refund to the deductor shall be granted, if the amount deducted has been credited to the electronic cash ledger of the deductee.
+
+## Provision 52
+
 52. Collection of tax at source.-(1) Notwithstanding anything to the contrary contained in this Act, every electronic commerce operator (hereafter in this section referred to as the “operator”), not being an agent, shall collect an amount calculated at such rate not exceeding one per cent., as may be notified by the Government on the recommendations of the Council, of the net value of taxable supplies made through it by other suppliers where the consideration with respect to such supplies is to be collected by the operator.
 Explanation.––For the purposes of this sub-section, the expression "net value of taxable supplies" shall mean the aggregate value of taxable supplies of goods or services or both, other than services notified under sub-section (5) of section 9, made during any month by all registered persons through the operator reduced by the aggregate value of taxable supplies returned to the suppliers during the said month.
 (2) The power to collect the amount specified in sub-section (1) shall be without prejudice to any other mode of recovery from the operator.
@@ -728,9 +859,15 @@ Provided that no such rectification of any omission or incorrect particulars sha
 (13) Every operator on whom a notice has been served under sub-section (12) shall furnish the required information within fifteen working days of the date of service of such notice.
 (14) Any person who fails to furnish the information required by the notice served under sub-section (12) shall, without prejudice to any action that may be taken under section 122, be liable to a penalty which may extend to twenty-five thousand rupees.
 Explanation.—For the purposes of this section, the expression “concerned supplier” shall mean the supplier of goods or services or both making supplies through the operator.
+
+## Provision 53
+
 53. Transfer of input tax credit.- On utilisation of input tax credit availed under this Act for payment of tax dues under the Integrated Goods and Services Tax Act in accordance with the provisions of sub-section (5) of section 49, as reflected in the valid return furnished under sub-section (1) of section 39, the amount collected as State tax shall stand reduced by an amount equal to such credit so utilised and the State Government shall transfer an amount equal to the amount so reduced from the State tax account to the integrated tax account in such manner and within such time as may be prescribed.
 CHAPTER XI
 REFUNDS
+
+## Provision 54
+
 54. Refund of tax.-(1) Any person claiming refund of any tax and interest, if any, paid on such tax or any other amount paid by him, may make an application before the expiry of two years from the relevant date in such form and manner as may be prescribed:
 Provided that a registered person, claiming refund of any balance in the electronic cash ledger in accordance with the provisions of sub-section (6) of section 49, may claim such refund in the return furnished under section 39 in such manner as may be prescribed.
 (2) A specialized agency of the United Nations Organization or any Multilateral Financial Institution and Organization notified under the United Nations (Privileges and Immunities) Act, 1947 (Central Act 46 of 1947), Consulate or Embassy of foreign countries or any other person or class of persons, as notified under section 55, entitled to a refund of tax paid by it on inward supplies of goods or services or both, may make an application for such refund, in such form and manner as may be prescribed, before the expiry of six months from the last day of the quarter in which such supply was received.
@@ -779,7 +916,13 @@ Explanation.—For the purposes of this section,––
 (f) in the case where tax is paid provisionally under this Act or the rules made thereunder, the date of adjustment of tax after the final assessment thereof;
 (g) in the case of a person, other than the supplier, the date of receipt of goods or services or both by such person; and
 (h) in any other case, the date of payment of tax.
+
+## Provision 55
+
 55. Refund in certain cases.-The Government may, on the recommendations of the Council, by notification, specify any specialized agency of the United Nations Organization or any Multilateral Financial Institution and Organization notified under the United Nations (Privileges and Immunities) Act, 1947 (Central Act 46 of 1947), Consulate or Embassy of foreign countries and any other person or class of persons as may be specified in this behalf, who shall, subject to such conditions and restrictions as may be prescribed, be entitled to claim a refund of taxes paid on the notified supplies of goods or services or both received by them.
+
+## Provision 56
+
 56. Interest on delayed refunds.-If any tax ordered to be refunded under sub-section (5) of section 54 to any applicant is not refunded within sixty days from the date of receipt of application under sub-section (1) of that section, interest at such rate not exceeding sixper cent. as may be specified in the notification issued by the Government on the recommendations of the Council shall be payable in respect of such refund from the date immediately after the expiry of sixty days from the date of receipt of application under the said sub-section till the date of refund of such tax:
 Provided that where any claim of refund arises from an order passed by an adjudicating authority or Appellate Authority or Appellate Tribunal or court which has attained finality and the same is not refunded within sixty days from the date of receipt of application filed consequent to such order, interest at such rate not exceeding nine per cent. as may be notified by the Government on the recommendations of the Council shall be payable in respect of such refund from the date immediately after the expiry of sixty days from the date of receipt of application till the date of refund.
 Explanation.––For the purposes of this section, where any order of refund is made by an Appellate Authority, Appellate Tribunal or any court against an order of the proper officer under sub-section (5) of section 54, the order passed by the Appellate Authority, Appellate Tribunal or by the court shall be deemed to be an order passed under the said sub-section (5).
@@ -790,11 +933,20 @@ Explanation.––For the purposes of this section, where any order of refund is
 (a) the amount referred to in sub-section (5) of section 54;
 (b) any income from investment of the amount credited to the Fund; and
 (c) such other monies received by it, in such manner as may be prescribed.
+
+## Provision 58
+
 58. Utilisation of Fund.-(1) All sums credited to the Fund shall be utilised by the Government for the welfare of the consumers in such manner as may be prescribed.
 (2) The Government or the authority specified by it shall maintain proper and separate account and other relevant records in relation to the Fund and prepare an annual statement of accounts in such form as may be prescribed in consultation with the Comptroller and Auditor General of India.
 CHAPTER– XII
 ASSESSMENT
+
+## Provision 59
+
 59. Self-assessment.-Every registered person shall self-assess the taxes payable under this Act and furnish a return for each tax period as specified under section 39.
+
+## Provision 60
+
 60. Provisional assessment.-(1) Subject to the provisions of sub-section (2), where the taxable person is unable to determine the value of goods or services or both or determine the rate of tax applicable thereto, he may request the proper officer in writing giving reasons for payment of tax on a provisional basis and the proper officer shall pass an order, within a period not later than ninety days from the date of receipt of such request, allowing payment of tax on provisional basis at such rate or on such value as may be specified by him.
 (2) The payment of tax on provisional basis may be allowed, if the taxable person executes a bond in such form as may be prescribed, and with such surety or security as the proper officer may deem fit, binding the taxable person for payment of the difference between the amount of tax as may be finally assessed and the amount of tax provisionally assessed.
 (3) The proper officer shall, within a period not exceeding six months from the date of the communication of the order issued under sub-section (1), pass the final assessment order after taking into account such information as may be required for finalizing the assessment:
@@ -802,17 +954,32 @@ Provided that the period specified in this sub-section may, on sufficient cause 
 (4) The registered person shall be liable to pay interest on any tax payable on the supply of goods or services or both under provisional assessment but not paid on the due date specified under sub-section (7) of section 39 or the rules made thereunder, at the rate specified under sub-section (1) of section 50, from the first day after the due date of payment of tax in respect of the said supply of goods or services or both till the date of actual payment, whether such amount is paid before or after the issuance of order for final assessment.
 (5) Where the registered person is entitled to a refund consequent to the order of final assessment under sub-section (3), subject to the provisions of sub-section
 (8) of section 54, interest shall be paid on such refund as provided in section 56.
+
+## Provision 61
+
 61. Scrutiny of returns.-(1) The proper officer may scrutinize the return and related particulars furnished by the registered person to verify the correctness of the return and inform him of the discrepancies noticed, if any, in such manner as may be prescribed and seek his explanation thereto.
 (2) In case the explanation is found acceptable, the registered person shall be informed accordingly and no further action shall be taken in this regard.
 (3) In case no satisfactory explanation is furnished within a period of thirty days of being informed by the proper officer or such further period as may be permitted by him or where the registered person, after accepting the discrepancies, fails to take the corrective measurein his return for the month in which the discrepancy is accepted, the proper officer may initiate appropriate action including those under section 65 or section 66 or section 67, or proceed to determine the tax and other dues under section 73 or section 74.
+
+## Provision 62
+
 62. Assessment of non-filers of returns.-(1) Notwithstanding anything to the contrary contained in section 73 or section 74, where a registered person fails to furnish the return under section 39 or section 45, even after the service of a notice under section 46, the proper officer may proceed to assess the tax liability of the said person to the best of his judgement taking into account all the relevant material which is available or which he has gathered and issue an assessment order within a period of five years from the date specified under section 44 for furnishing of the annual return for the financial year to which the tax not paid relates.
 (2) Where the registered person furnishes a valid return within thirty days of the service of the assessment order under sub-section (1), the said assessment order shall be deemed to have been withdrawn but the liability for payment of interest under sub-section (1) of section 50 or for payment of late fee under section 47 shall continue.
+
+## Provision 63
+
 63. Assessment of unregistered persons.-Notwithstanding anything to the contrary contained in section 73 or section 74, where a taxable person fails to obtain registration even though liable to do so or whose registration has been cancelled under sub-section (2) of section 29 but who was liable to pay tax, the proper officer may proceed to assess the tax liability of such taxable person to the best of his judgement for the relevant tax periods and issue an assessment order within a period of five years from the date specified under section 44 for furnishing of the annual return for the financial year to which the tax not paid relates:
 Provided that no such assessment order shall be passed without giving the person an opportunity of being heard.
+
+## Provision 64
+
 64. Summary assessment in certain special cases.-(1) The proper officer may, on any evidence showing a tax liability of a person coming to his notice, with the previous permission of Additional Commissioner, proceed to assess the tax liability of such person to protect the interest of revenue and issue an assessment order, if he has sufficient grounds to believe that any delay in doing so may adversely affect the interest of revenue:
 Provided that where the taxable person to whom the liability pertains is not ascertainable and such liability pertains to supply of goods, the person in charge of such goods shall be deemed to be the taxable person liable to be assessed and liable to pay tax and any other amount due under this section.
 (2) On an application made by the taxable person within thirty days from the date of receipt of order passed under sub-section (1) or on his own motion, if the AdditionalCommissioner considers that such order is erroneous, he may withdraw such order and follow the procedure laid down in section 73 or section 74.
 CHAPTER XIII AUDIT
+
+## Provision 65
+
 65. Audit by tax authorities.-(1) The Commissioner or any officer authorised by him, by way of a general or a specific order, may undertake audit of any registered person for such period, at such frequency and in such manner as may be prescribed.
 (2) The officers referred to in sub-section (1) may conduct audit at the place of business of the registered person or in their office.
 (3) The registered person shall be informed by way of a notice not less than fifteen working days prior to the conduct of audit in such manner as may be prescribed.
@@ -824,6 +991,9 @@ Explanation.––For the purposes of this sub-section, the expression “commen
 (ii) to furnish such information as he may require and render assistance for timely completion of the audit.
 (6) On conclusion of audit, the proper officer shall, within thirty days, inform the registered person, whose records are audited, about the findings, his rights and obligations and the reasons for such findings.
 (7) Where the audit conducted under sub-section (1) results in detection of tax not paid or short paid or erroneously refunded, or input tax credit wrongly availed or utilised, the proper officer may initiate action under section 73 or section 74.
+
+## Provision 66
+
 66. Special audit.-(1) If at any stage of scrutiny, inquiry, investigation or any other proceedings before him, any officer not below the rank of Deputy Commissioner, having regard to the nature and complexity of the case and the interest of revenue, is of the opinion that the value has not been correctly declared or the credit availed is not within the normal limits, he may, with the prior approval of the Commissioner, direct such registered person by a communication in writing to get his records including books of account examined and audited by a chartered accountant or a cost accountant as may be nominated by the Commissioner.
 (2) The chartered accountant or cost accountant so nominated shall, within the period of ninety days, submit a report of such audit duly signed and certified by him to the said Deputy Commissioner mentioning therein such other particulars as may be specified:
 Provided that the Deputy Commissioner may, on an application made to him in this behalf by the registered person or the chartered accountant or cost accountant or for any material and sufficient reason, extend the said period by a further period of ninety days.
@@ -853,16 +1023,28 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 (10) The provisions of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), relating to search and seizure, shall, so far as may be, apply to search and seizure under this section subject to the modification that sub-section (5) of section 165 of the said Code shall have effect as if for the word “Magistrate”, wherever it occurs, the word “Commissioner” were substituted.
 (11) Where the proper officer has reasons to believe that any person has evaded or is attempting to evade the payment of any tax, he may, for reasons to be recorded in writing, seize the accounts, registers or documents of such person produced before him and shall grant a receipt for the same, and shall retain the same for so long as may be necessary in connection with any proceedings under this Act or the rules made thereunder for prosecution.
 (12) The Commissioner or an officer authorised by him may cause purchase of any goods or services or both by any person authorised by him from the business premises of any taxable person, to check the issue of tax invoices or bills of supply by such taxable person, and on return of goods so purchased by such officer, such taxable person or any person in charge of the business premises shall refund the amount so paid towards the goods after cancelling any tax invoice or bill of supply issued earlier.
+
+## Provision 68
+
 68. Inspection of goods in movement.-(1) The Government may require the person in charge of a conveyance carrying any consignment of goods of value exceeding such amount as may be specified to carry with him such documents and such devices as may be prescribed.
 (2) The details of documents required to be carried under sub-section (1) shall be validated in such manner as may be prescribed.
 (3) Where any conveyance referred to in sub-section (1) is intercepted by the proper officer at any place, he may require the person in charge of the said conveyance to produce the documents prescribed under the said sub-section and devices for verification, and the said person shall be liable to produce the documents and devices and also allow the inspection of goods.
+
+## Provision 69
+
 69. Power to arrest.-(1) Where the Commissioner has reasons to believe that a person has committed any offence specified in clause (a) or clause (b) or clause (c) or clause (d) of sub-section (1) of section 132 which is punishable under clause (i) or (ii) of sub-section (1), or sub-section (2) of the said section, he may, by order, authorise any officer of State tax to arrest such person.
 (2) Where a person is arrested under sub-section (1) for an offence specified under sub-section (5) of section 132, the officer authorised to arrest the person shall inform such person of the grounds of arrest and produce him before a Magistrate within twenty four hours.
 (3) Subject to the provisions of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974),-
 (a) where a person is arrested under sub-section (1) for any offence specified under sub-section (4) of section 132, he shall be admitted to bail or in default of bail, forwarded to the custody of the Magistrate;
 (b) in the case of a non-cognizable and bailable offence, the Deputy Commissioner shall, for the purpose of releasing an arrested person on bail or otherwise, have the same powers and be subject to the same provisions as an officer-in-charge of a police station.
+
+## Provision 70
+
 70. Power to summon persons to give evidence and produce documents.-(1) The proper officer under this Act shall have power to summon any person whose attendance he considers necessary either to give evidence or to produce a document or any other thing in any inquiry in the same manner, as provided in the case of a civil court under the provisions of the Code of Civil Procedure, 1908 (Central Act 5 of 1908).
 (2) Every such inquiry referred to in sub-section (1) shall be deemed to be a “judicial proceedings” within the meaning of section 193 and section 228 of the Indian Penal Code (Central Act 45 of 1860).
+
+## Provision 71
+
 71. Access to business premises.-(1) Any officer under this Act, authorised by the proper officer not below the rank of Deputy Commissioner, shall have access to any place of business of a registered person to inspect books of account, documents, computers, computer programs, computer software whether installed in a computer or otherwise and such other things as he may require and which may be available at such place, for the purposes of carrying out any audit, scrutiny, verification and checks as may be necessary to safeguard the interest of revenue.
 (2) Every person in charge of place referred to in sub-section (1) shall, on demand, make available to the officer authorised under sub-section (1) or the audit party deputed by the proper officer or a cost accountant or chartered accountant nominated under section 66––
 (i) such records as prepared or maintained by the registered person and declared to the proper officer in such manner as may be prescribed;
@@ -871,10 +1053,16 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 (iv) cost audit report, if any, under section 148 of the Companies Act, 2013 (Central Act 18 of 2013);
 (v) the income-tax audit report, if any, under section 44AB of the Income-tax Act, 1961 (Central Act 43 of 1961); and
 (vi) any other relevant record, for the scrutiny by the officer or audit party or the chartered accountant or cost accountant within a period not exceeding fifteen working days from the day when such demand is made, or such further period as may be allowed by the said officer or the audit party or the chartered accountant or cost accountant.
+
+## Provision 72
+
 72. Officers to assist proper officers.-(1) All officers of Police, Railways,Customs, and those officers engaged in the collection of land revenue, including village officers, officers of central tax and officers of the Union territory tax shall assist the proper officers in the implementation of this Act.
 (2) The Government may, by notification, empower and require any other class of officers to assist the proper officers in the implementation of this Act when called upon to do so by the Commissioner.
 CHAPTER XV
 DEMANDS AND RECOVERY
+
+## Provision 73
+
 73. Determination of tax not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised for any reason other than fraud or any wilful misstatement or suppression of facts.-(1) Where it appears to the proper officer that any tax has not been paid or short paid or erroneously refunded, or where input tax credit has been wrongly availed or utilised for any reason, other than the reason of fraud or any wilful misstatement or suppression of facts to evade tax, he shall serve notice on the person chargeable with tax which has not been so paid or which has been so short paid or to whom the refund has erroneously been made, or who has wrongly availed or utilised input tax credit, requiring him to show cause as to why he should not pay the amount specified in the notice along with interest payable thereon under section 50 and a penalty leviable under the provisions of this Act or the rules made thereunder.
 (2) The proper officer shall issue the notice under sub-section (1) at least three months prior to the time limit specified in sub-section (10) for issuance of order.
 (3) Where a notice has been issued for any period under sub-section (1), the proper officer may serve a statement, containing the details of tax not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised for such periods other than those covered under sub-section (1), on the person chargeable with tax.
@@ -887,6 +1075,9 @@ DEMANDS AND RECOVERY
 (9) The proper officer shall, after considering the representation, if any, made by person chargeable with tax, determine the amount of tax, interest and a penalty equivalent to ten per cent of tax or ten thousand rupees, whichever is higher, due from such person and issue an order.
 (10) The proper officer shall issue the order under sub-section (9) within three years from the due date for furnishing of annual return for the financial year to which the tax not paid or short paid or input tax credit wrongly availed or utilised relates to or within three years from the date of erroneous refund.
 (11) Notwithstanding anything contained in sub-section (6) or sub-section (8), penalty under sub-section (9) shall be payable where any amount of self-assessed tax or any amount collected as tax has not been paid within a period of thirty days from the due date of payment of such tax.
+
+## Provision 74
+
 74. Determination of tax not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised by reason of fraud or any wilful misstatement or suppression of facts.-(1) Where it appears to the proper officer that any tax has not been paid or short paid or erroneously refunded or where input tax credit has been wrongly availed or utilised by reason of fraud, or any wilful misstatement or suppression of facts to evade tax, he shall serve notice on the person chargeable with tax which has not been so paid or which has been so short paid or to whom the refund has erroneously been made, or who has wrongly availed or utilised input tax credit, requiring him to show cause as to why he should not pay the amount specified in the notice along with interest payable thereon under section 50 and a penalty equivalent to the tax specified in the notice.
 (2) The proper officer shall issue the notice under sub-section (1) at least six months prior to the time limit specified in sub-section (10) for issuance of order.
 (3) Where a notice has been issued for any period under sub-section (1), the proper officer may serve a statement, containing the details of tax not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised for such periods other than those covered under sub-section (1), on the person chargeable with tax.
@@ -902,6 +1093,9 @@ Explanation 1.– For the purposes of section 73 and this section, —
 (i) the expression “all proceedings in respect of the said notice” shall not include proceedings under section 132;
 (ii) where the notice under the same proceedings is issued to the main person liable to pay tax and some other persons, and such proceedings against the main person have been concluded under section 73 or section 74, the proceedings against all the persons liable to pay penalty under sections 122, 125, 129 and 130 are deemed to be concluded.
 Explanation 2.––For the purposes of this Act, the expression “suppression” shall mean non-declaration of facts or information which a taxable person is required to declare in the return, statement, report or any other document furnished under this Act or the rules made thereunder, or failure to furnish any information on being asked for, in writing, by the proper officer.
+
+## Provision 75
+
 75. General provisions relating to determination of tax.-(1) Where the service of notice or issuance of order is stayed by an order of a court or Appellate Tribunal, the period of such stay shall be excluded in computing the period specified in sub-sections (2) and (10) of section 73 or sub-sections (2) and (10) of section 74, as the case may be.
 (2) Where any Appellate Authority or Appellate Tribunal or court concludes that the notice issued under sub-section (1) of section 74 is not sustainable for the reason that the charges of fraud or any wilful misstatement or suppression of facts to evade tax has not been established against the person to whom the notice was issued, the proper officer shall determine the tax payable by such person, deeming as if the notice were issued under sub-section (1) of section 73.
 (3) Where any order is required to be issued in pursuance of the direction of the Appellate Authority or Appellate Tribunal or a court, such order shall be issued within two years from the date of communication of the said direction.
@@ -917,6 +1111,9 @@ Provided that no such adjournment shall be granted for more than three times to 
 (10) of section 74 where proceedings are initiated by way of issue of a show cause notice under the said sections.
 (12) Notwithstanding anything contained in section 73 or section 74, where any amount of self-assessed tax in accordance with a return furnished under section 39 remains unpaid, either wholly or partly, or any amount of interest payable on such tax remains unpaid, the same shall be recovered under the provisions of section 79.
 (13) Where any penalty is imposed under section 73 or section 74, no penalty for the same act or omission shall be imposed on the same person under any other provision of this Act.
+
+## Provision 76
+
 76. Tax collected but not paid to Government.-(1) Notwithstanding anything to the contrary contained in any order or direction of any Appellate Authority or Appellate Tribunal or court or in any other provisions of this Act or the rules made thereunder or any other law for the time being in force, every person who has collected from any other person any amount as representing the tax under this Act, and has not paid the said amount to the Government, shall forthwith pay the said amount to the Government, irrespective of whether the supplies in respect of which such amount was collected are taxable or not.
 (2) Where any amount is required to be paid to the Government under sub-section (1), and which has not been so paid, the proper officer may serve on the person liable to pay such amount a notice requiring him to show cause as to why the said amount as specified in the notice, should not be paid by him to the Government and why a penalty equivalent to the amount specified in the notice should not be imposed on him under the provisions of this Act.
 (3) The proper officer shall, after considering the representation, if any, made by the person on whom the notice is served under sub-section (2), determine the amount due from such person and thereupon such person shall pay the amount so determined.
@@ -929,10 +1126,19 @@ Provided that no such adjournment shall be granted for more than three times to 
 (3) shall be adjusted against the tax payable, if any, by the person in relation to the supplies referred to in sub-section (1).
 (10) Where any surplus is left after the adjustment under sub-section (9), the amount of such surplus shall either be credited to the Fund or refunded to the person who has borne the incidence of such amount.
 (11) The person who has borne the incidence of the amount, may apply for the refund of the same in accordance with the provisions of section 54.
+
+## Provision 77
+
 77. Tax wrongfully collected and paid to Central Government or State Government.-(1) A registered person who has paid the central tax and State tax on a transaction considered by him to be an intra-State supply, but which is subsequently held to be an inter-State supply, shall be refunded the amount of taxes so paid in such manner and subject to such conditions as may be prescribed.
 (2) A registered person who has paid integrated tax on a transaction considered by him to be an inter-State supply, but which is subsequently held to be an intra-State supply, shall not be required to pay any interest on the amount of State tax payable.
+
+## Provision 78
+
 78. Initiation of recovery proceedings.-Any amount payable by a taxable person in pursuance of an order passed under this Act shall be paid by such person within a period of three months from the date of service of such order failing which recovery proceedings shall be initiated:
 Provided that where the proper officer considers it expedient in the interest of revenue, he may, for reasons to be recorded in writing, require the said taxable person to make such payment within such period less than a period of three months as may be specified by him.
+
+## Provision 79
+
 79. Recovery of tax.-(1) Where any amount payable by a person to the Government under any of the provisions of this Act or the rules made thereunder is not paid, the proper officer shall proceed to recover the amount by one or more of the following modes, namely:––
 (a) the proper officer may deduct or may require any other specified officer to deduct the amount so payable from any money owing to such person which may be under the control of the proper officer or such other specified officer;
 (b) the proper officer may recover or may require any other specified officer to recover the amount so payable by detaining and selling any goods belonging to such person which are under the control of the proper officer or such other specified officer;
@@ -950,13 +1156,28 @@ Provided that where the proper officer considers it expedient in the interest of
 (3) Where any amount of tax, interest or penalty is payable by a person to the Government under any of the provisions of this Act or the rules made thereunder and which remains unpaid, the proper officer of central tax, during the course of recovery of said tax arrears, may recover the amount from the said person as if it were an arrear of central tax and credit the amount so recovered to the account of the Government.
 (4) Where the amount recovered under sub-section (3) is less than the amount due to the Central Government and State Government, the amount to be credited to the account of the respective Governments shall be in proportion to the amount due to each such Government.
 Explanation.— For the purposes of this section, the word person shall include “distinct persons” as referred to in sub-section (4) or, as the case may be, sub-section (5) of section 25.
+
+## Provision 80
+
 80. Payment of tax and other amount in instalments.-On an application filed by a taxable person, the Commissioner may, for reasons to be recorded in writing, extend the time for payment or allow payment of any amount due under this Act, other than the amount due as per the liability self-assessed in any return, by such person in monthly instalments not exceeding twenty four, subject to payment of interest under section 50 and subject to such conditions and limitations as may be prescribed:
 Provided that where there is default in payment of any one instalment on its due date, the whole outstanding balance payable on such date shall become due and payable forthwith and shall, without any further notice being served on the person, be liable for recovery.
+
+## Provision 81
+
 81. Transfer of property to be void in certain cases.-Where a person, after any amount has become due from him, creates a charge on or parts with the property belonging to him or in his possession by way of sale, mortgage, exchange, or any other mode of transfer whatsoever of any of his properties in favour of any other person with the intention of defrauding the Government revenue, such charge or transfer shall be void as against any claim in respect of any tax or any other sum payable by the said person:
 Provided that, such charge or transfer shall not be void if it is made for adequate consideration, in good faith and without notice of the pendency of such proceedings under this Act or without notice of such tax or other sum payable by the said person, or with the previous permission of the proper officer.
+
+## Provision 82
+
 82. Tax to be first charge on property.-Notwithstanding anything to the contrary contained in any law for the time being in force, save as otherwise provided in the Insolvency and Bankruptcy Code, 2016 (Central Act 31 of 2016), any amount payable by a taxable person or any other person on account of tax, interest or penalty which he is liable to pay to the Government shall be a first charge on the property of such taxable person or such person.
+
+## Provision 83
+
 83. Provisional attachment to protect revenue in certain cases.- (1) Where during the pendency of any proceedings under section 62 or section 63 or section 64 or section 67 or section 73 or section 74, the Commissioner is of the opinion that for the purpose of protecting the interest of the Government revenue, it is necessary so to do, he may, by order in writing attach provisionally any property, including bank account, belonging to the taxable person in such manner as may be prescribed.
 (2) Every such provisional attachment shall cease to have effect after the expiry of a period of one year from the date of the order made under sub-section (1).
+
+## Provision 84
+
 84. Continuation and validation of certain recovery proceedings.-Where any notice of demand in respect of any tax, penalty, interest or any other amount payable under this Act, (hereafter in this section referred to as “Government dues”), is served upon any taxable person or any other person and any appeal or revision application is filed or any other proceedings is initiated in respect of such Government dues, then––
 (a) where such Government dues are enhanced in such appeal, revision or other proceedings, the Commissioner shall serve upon the taxable person or any other person another notice of demand in respect of the amount by which such Government dues are enhanced and any recovery proceedings in relation to such Government dues as are covered by the notice of demand served upon him before the disposal of such appeal, revision or other proceedings may, without the service of any fresh notice of demand, be continued from the stage at which such proceedings stood immediately before such disposal;
 (b) where such Government dues are reduced in such appeal, revision or in other proceedings––
@@ -965,22 +1186,49 @@ Provided that, such charge or transfer shall not be void if it is made for adequ
 (iii) any recovery proceedings initiated on the basis of the demand served upon him prior to the disposal of such appeal, revision or other proceedings may be continued in relation to the amount so reduced from the stage at which such proceedings stood immediately before such disposal.
 CHAPTER XVI
 LIABILITY TO PAY IN CERTAIN CASES
+
+## Provision 85
+
 85. Liability in case of transfer of business.-(1) Where a taxable person, liable to pay tax under this Act, transfers his business in whole or in part, by sale, gift, lease, leave and license, hire or in any other manner whatsoever, the taxable person and the person to whom the business is so transferred shall, jointly and severally, be liable wholly or to the extent of such transfer, to pay the tax, interest or any penalty due from the taxable person upto the time of such transfer, whether such tax, interest or penalty has been determined before such transfer, but has remained unpaid or is determined thereafter.
 (2) Where the transferee of a business referred to in sub-section (1) carries on such business either in his own name or in some other name, he shall be liable to pay tax on the supply of goods or services or both effected by him with effect from the date of such transfer and shall, if he is a registered person under this Act, apply within the prescribed time for amendment of his certificate of registration.
+
+## Provision 86
+
 86. Liability of agent and principal.-Where an agent supplies or receives any taxable goods on behalf of his principal, such agent and his principal shall, jointly and severally, be liable to pay the tax payable on such goods under this Act.
+
+## Provision 87
+
 87. Liability in case of amalgamation or merger of companies.-(1) When two or more companies are amalgamated or merged in pursuance of an order of court or of Tribunal or otherwise and the order is to take effect from a date earlier to the date of the order and any two or more of such companies have supplied or received any goods or services or both to or from each other during the period commencing on the date from which the order takes effect till the date of the order, then such transactions of supply and receipt shall be included in the turnover of supply or receipt of the respective companies and they shall be liable to pay tax accordingly.
 (2) Notwithstanding anything contained in the said order, for the purposes of this Act, the said two or more companies shall be treated as distinct companies for the period up to the date of the said order and the registration certificates of the said companies shall be cancelled with effect from the date of the said order.
+
+## Provision 88
+
 88. Liability in case of company in liquidation.-(1) When any company is being wound up whether under the orders of a court or Tribunal or otherwise, every person appointed as receiver of any assets of a company (hereafter in this section referred to as the “liquidator”), shall, within thirty days after his appointment, give intimation of his appointment to the Commissioner.
 (2) The Commissioner shall, after making such inquiry or calling for such information as he may deem fit, notify the liquidator within three months from the date on which he receives intimation of the appointment of the liquidator, the amount which in the opinion of the Commissioner would be sufficient to provide for any tax, interest or penalty which is then, or is likely thereafter to become, payable by the company.
 (3) When any private company is wound up and any tax, interest or penalty determined under this Act on the company for any period, whether before or in the course of or after its liquidation, cannot be recovered, then every person who was a director of such company at any time during the period for which the tax was due shall, jointly and severally, be liable for the payment of such tax, interest or penalty, unless he proves to the satisfaction of the Commissioner that such non-recovery cannot be attributed to any gross neglect, misfeasance or breach of duty on his part in relation to the affairs of the company.
+
+## Provision 89
+
 89. Liability of directors of private company.-(1) Notwithstanding anything contained in the Companies Act, 2013 (Central Act 18 of 2013), where any tax, interest or penalty due from a private company in respect of any supply of goods or services or both for any period cannot be recovered, then, every person who was a director of the private company during such period shall, jointly and severally, be liable for the payment of such tax, interest or penalty unless he proves that the non-recovery cannot be attributed to any gross neglect, misfeasance or breach of duty on his part in relation to the affairs of the company.
 (2) Where a private company is converted into a public company and the tax, interest or penalty in respect of any supply of goods or services or both for any period during which such company was a private company cannot be recovered before such conversion, then, nothing contained in sub-section (1) shall apply to any person who was a director of such private company in relation to any tax, interest or penalty in respect of such supply of goods or services or both of such private company:
 Provided that nothing contained in this sub-section shall apply to any personal penalty imposed on such director.
+
+## Provision 90
+
 90. Liability of partners of firm to pay tax.-Notwithstanding any contract to the contrary and any other law for the time being in force, where any firm is liable to pay any tax, interest or penalty under this Act, the firm and each of the partners of the firm shall, jointly and severally, be liable for such payment:
 Provided that where any partner retires from the firm, he or the firm, shall intimate the date of retirement of the said partner to the Commissioner by a notice in that behalf in writing and such partner shall be liable to pay tax, interest or penalty due upto the date of his retirement whether determined or not, on that date:
 Provided further that if no such intimation is given within one month from the date of retirement, the liability of such partner under the first proviso shall continue until the date on which such intimation is received by the Commissioner.
+
+## Provision 91
+
 91. Liability of guardians, trustees etc.-Where the business in respect of which any tax, interest or penalty is payable under this Act is carried on by any guardian, trustee or agent of a minor or other incapacitated person on behalf of and for the benefit of such minor or other incapacitated person, the tax, interest or penalty shall be levied upon and recoverable from such guardian, trustee or agent in like manner and to the same extent as it would be determined and recoverable from any such minor or other incapacitated person, as if he were a major or capacitated person and as if he were conducting the business himself, and all the provisions of this Act or the rules made thereunder shall apply accordingly.
+
+## Provision 92
+
 92. Liability of Court of Wards, etc.-Where the estate or any portion of the estate of a taxable person owning a business in respect of which any tax, interest or penalty is payable under this Act is under the control of the Court of Wards, the Administrator General, the Official Trustee or any receiver or manager (including any person, whatever be his designation, who in fact manages the business) appointed by or under any order of a court, the tax, interest or penalty shall be levied upon and be recoverable from such Court of Wards, Administrator General, Official Trustee, receiver or manager in like manner and to the same extent as it would be determined and be recoverable from the taxable person as if he were conducting the business himself, and all the provisions of this Act or the rules made thereunder shall apply accordingly.
+
+## Provision 93
+
 93. Special provisions regarding liability to pay tax, interest or penalty in certain cases.-(1) Save as otherwise provided in the Insolvency and Bankruptcy Code, 2016 (Central Act 31 of 2016), where a person, liable to pay tax, interest or penalty under this Act, dies, then––
 (a) if a business carried on by the person is continued after his death by his legal representative or any other person, such legal representative or other person, shall be liable to pay tax, interest or penalty due from such person under this Act; and
 (b) if the business carried on by the person is discontinued, whether before or after his death, his legal representative shall be liable to pay, out of the estate of the deceased, to the extent to which the estate is capable of meeting the charge, the tax, interest or penalty due from such person under this Act, whether such tax, interest or penalty has been determined before his death but has remained unpaid or is determined after his death.
@@ -989,11 +1237,6 @@ Provided further that if no such intimation is given within one month from the d
 (4) Save as otherwise provided in the Insolvency and Bankruptcy Code, 2016 (Central Act 31 of 2016), where a taxable person liable to pay tax, interest or penalty under this Act,––
 (a) is the guardian of a ward on whose behalf the business is carried on by the guardian; or
 (b) is a trustee who carries on the business under a trust for a beneficiary, then, if the guardianship or trust is terminated, the ward or the beneficiary shall be liable to pay the tax, interest or penalty due from the taxable person upto the time of the termination of the guardianship or trust, whether such tax, interest or penalty has been determined before the termination of guardianship or trust but has remained unpaid or is determined thereafter.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 94
 
@@ -1017,12 +1260,18 @@ ADVANCE RULING
 (d) “application” means an application made to the Authority under sub-section
 (1) of section 97;
 (e) “Authority” means the Authority for Advance Ruling, constituted under section 96.
+
+## Provision 96
+
 96. Constitution of Authority for Advance Ruling.-(1) The Government shall, by notification, constitute an Authority to be known as the Goa Authority for Advance Ruling:
 Provided that the Government may, on the recommendation of the Council, notify any Authority located in another State to act as the Authority for the State.
 (2) The Authority shall consist of-
 (i) one member from amongst the officers of central tax; and
 (ii) one member from amongst the officers of State tax, to be appointed by the Central Government and the State Government respectively.
 (3) The qualifications, the method of appointment of the members and the terms and conditions of their services shall be such as may be prescribed.
+
+## Provision 97
+
 97. Application for advance ruling.-(1) An applicant desirous of obtaining an advance ruling under this Chapter may make an application in such form and manner and accompanied by such fee as may be prescribed, stating the question on which the advance ruling is sought.
 (2) The question on which the advance ruling is sought under this Act, shall be in respect of, -
 (a) classification of any goods or services or both;
@@ -1032,6 +1281,9 @@ Provided that the Government may, on the recommendation of the Council, notify a
 (e) determination of the liability to pay tax on any goods or services or both;
 (f) whether applicant is required to be registered;
 (g) whether any particular thing done by the applicant with respect to any goods or services or both amounts to or results in a supply of goods or services or both, within the meaning of that term.
+
+## Provision 98
+
 98. Procedure on receipt of application.-(1) On receipt of an application, the Authority shall cause a copy thereof to be forwarded to the concerned officer and, if necessary, call upon him to furnish the relevant records:
 Provided that where any records have been called for by the Authority in any case, such records shall, as soon as possible, be returned to the said concerned officer.
 (2) The Authority may, after examining the application and the records called for and after hearing the applicant or his authorised representative and the concerned officer or his authorised representative, by order, either admit or reject the application:
@@ -1043,24 +1295,42 @@ Provided also that where the application is rejected, the reasons for such rejec
 (5) Where the members of the Authority differ on any question on which the advance ruling is sought, they shall state the point or points on which they differ and make a reference to the Appellate Authority for hearing and decision on such question.
 (6) The Authority shall pronounce its advance ruling in writing within ninety days from the date of receipt of application.
 (7) A copy of the advance ruling pronounced by the Authority duly signed by the members and certified in such manner as may be prescribed shall be sent to the applicant, the concerned officer and the jurisdictional officer after such pronouncement.
+
+## Provision 99
+
 99. Constitution of Appellate Authority for Advance Ruling.-The Government shall, by notification, constitute an Authority to be known as Goa Appellate Authority for Advance Ruling for Goods and Services Tax for hearing appeals against the advance ruling pronounced by the Advance Ruling Authority consisting of-
 (i) the Chief Commissioner of central tax as designated by the Board; and
 (ii) the Commissioner of State tax:
 Provided that the Government may, on the recommendation of the Council, notify any Appellate Authority located in another State or Union territory to act as the Appellate Authority for the State.
+
+## Provision 100
+
 100. Appeal to the Appellate Authority.-(1) The concerned officer, the jurisdictional officer or an applicant aggrieved by any advance ruling pronounced under sub-section (4) of section 98, may appeal to the Appellate Authority.
 (2) Every appeal under this section shall be filed within a period of thirty days from the date on which the ruling sought to be appealed against is communicated to the concerned officer, the jurisdictional officer and the applicant:
 Provided that the Appellate Authority may, if it is satisfied that the appellant was prevented by a sufficient cause from presenting the appeal within the said period of thirty days, allow it to be presented within a further period not exceeding thirty days.
 (3) Every appeal under this section shall be in such form, accompanied by such fee and verified in such manner as may be prescribed.
+
+## Provision 101
+
 101. Orders of Appellate Authority.-(1) The Appellate Authority may, after giving the parties to the appeal or reference an opportunity of being heard, pass such order as it thinks fit, confirming or modifying the ruling appealed against or referred to.
 (2) The order referred to in sub-section (1) shall be passed within a period of ninety days from the date of filing of the appeal under section 100 or a reference under sub-section (5) of section 98.
 (3) Where the members of the Appellate Authority differ on any point or points referred to in appeal or reference, it shall be deemed that no advance ruling can be issued in respect of the question under the appeal or reference.
 (4) A copy of the advance ruling pronounced by the Appellate Authority duly signed by the Members and certified in such manner as may be prescribed shall be sent to the applicant, the concerned officer, the jurisdictional officer and to the Authority after such pronouncement.
+
+## Provision 102
+
 102. Rectification of advance ruling.-The Authority or the Appellate Authority may amend any order passed by it under section 98 or section 101, so as to rectify any error apparent on the face of the record, if such error is noticed by the Authority or the Appellate Authority on its own accord, or is brought to its notice by the concerned officer, the jurisdictional officer, or the applicant or the appellant within a period of six months from the date of the order:
 Provided that no rectification which has the effect of enhancing the tax liability or reducing the amount of admissible input tax credit shall be made unless the applicant or the appellant has been given an opportunity of being heard.
+
+## Provision 103
+
 103. Applicability of advance ruling.-(1) The advance ruling pronounced by the Authority or the Appellate Authority under this Chapter shall be binding only-
 (a) on the applicant who had sought it in respect of any matter referred to in sub-section (2) of section 97 for advance ruling;
 (b) on the concerned officer or the jurisdictional officer in respect of the applicant.
 (2) The advance ruling referred to in sub-section (1) shall be binding unless the law, facts or circumstances supporting the original advance ruling have changed.
+
+## Provision 104
+
 104. Advance ruling to be void in certain circumstances.-(1) Where the Authority or the Appellate Authority finds that advance ruling pronounced by it under sub-section (4) of section 98or under sub-section (1) of section 101has been obtained by the applicant or the appellant by fraud or suppression of material facts or misrepresentation of facts, it may, by order, declare such ruling to be void ab-initio and thereupon all the provisions of this Act or the rules made thereunder shall apply to the applicant or the appellant as if such advance ruling had never been made:
 Provided that no order shall be passed under this sub-section unless an opportunity of being heard has been given to the applicant or the appellant.
 Explanation.––The period beginning with the date of such advance ruling and ending with the date of order under this sub-section shall be excluded while computing the period specified in sub-sections (2) and (10) of section 73 or sub-sections (2) and (10) of section 74.
@@ -1073,9 +1343,15 @@ Explanation.––The period beginning with the date of such advance ruling and 
 (b) enforcing the attendance of any person and examining him on oath;
 (c) issuing commissions and compelling production of books of account and other records, have all the powers of a civil court under the Code of Civil Procedure, 1908 (Central Act 5 of 1908).
 (2) The Authority or the Appellate Authority shall be deemed to be a civil court for the purposes of section 195, but not for the purposes of Chapter XXVI of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), and every proceeding before the Authority or the Appellate Authority shall be deemed to be a judicial proceedings within the meaning of sections 193 and 228, and for the purpose of section 196 of the Indian Penal Code (Central Act 45 of 1860).
+
+## Provision 106
+
 106. Procedure of Authority and Appellate Authority.-The Authority or the Appellate Authority shall, subject to the provisions of this Chapter, have power to regulate its own procedure.
 CHAPTER–XVIII
 APPEALS AND REVISION
+
+## Provision 107
+
 107. Appeals to Appellate Authority.-(1) Any person aggrieved by any decision or order passed under this Act or the Central Goods and Services Tax Act by an adjudicating authority may appeal to such Appellate Authority as may be prescribed within three months from the date on which the said decision or order is communicated to such person.
 (2) The Commissioner may, on his own motion, or upon request from the Commissioner of central tax, call for and examine the record of any proceeding in which an adjudicating authority has passed any decision or order under this Act or the Central Goods and Services Tax Act, for the purpose of satisfying himself as to the legality or propriety of the said decision or order and may, by order, direct any officer subordinate to him to apply to the Appellate Authority within six months from the date of communication of the said decision or order for the determination of such points arising out of the said decision or order as may be specified by the Commissioner in his order.
 (3) Where, in pursuance of an order under sub-section (2), the authorised officer makes an application to the Appellate Authority, such application shall be dealt with by the Appellate Authority as if it were an appeal made against the decision or order of the adjudicating authority and such authorised officer were an appellant and the provisions of this Act relating to appeals shall apply to such application.
@@ -1098,6 +1374,9 @@ Provided that where the issuance of order is stayed by an order of a court or Tr
 (14) On disposal of the appeal, the Appellate Authority shall communicate the order passed by it to the appellant, respondent and to the adjudicating authority.
 (15) A copy of the order passed by the Appellate Authority shall also be sent to the Commissioner or the authority designated by him in this behalf and the jurisdictional Commissioner of central tax or an authority designated by him in this behalf.
 (16) Every order passed under this section shall, subject to the provisions of section 108 or section 113 or section 117 or section 118 be final and binding on the parties.
+
+## Provision 108
+
 108. Powers of Revisional Authority.-(1) Subject to the provisions of section 121 and any rules made thereunder, the Revisional Authority may, on his own motion, or upon information received by him or on request from the Commissioner of central tax, call for and examine the record of any proceedings, and if he considers that any decision or order passed under this Act or under the Central Goods and Services Tax Act by any officer subordinate to him is erroneous in so far as it is prejudicial to the interest of revenue and is illegal or improper or has not taken into account certain material facts, whether available at the time of issuance of the said order or not or in consequence of an observation by the Comptroller and Auditor General of India, he may, if necessary, stay the operation of such decision or order for such period as he deems fit and after giving the person concerned an opportunity of being heard and after making such further inquiry as may be necessary, pass such order, as he thinks just and proper, including enhancing or modifying or annulling the said decision or order.
 (2) The Revisional Authority shall not exercise any power under sub-section
 (1), if––
@@ -1113,9 +1392,18 @@ Provided that the Revisional Authority may pass an order under sub-section (1) o
 (6) For the purposes of this section, the term,––
 (i) “record” shall include all records relating to any proceedings under this Act available at the time of examination by the Revisional Authority;
 (ii) “decision” shall include intimation given by any officer lower in rank than the Revisional Authority.
+
+## Provision 109
+
 109. Appellate Tribunal and Benches thereof.-(1) Subject to the provisions of this Chapter, the Goods and Services Tax Appellate Tribunal constituted under the Central Goods and Services Tax Act shall be the Appellate Tribunal for hearing appeals against the orders passed by the Appellate Authority or the Revisional Authority under this Act.
 (2) The constitution and jurisdiction of the State Bench and the Area Benches located in the State shall be in accordance with the provisions of section 109 of the Central Goods and Services Tax Act or the rules made thereunder.
+
+## Provision 110
+
 110. President and Members of Appellate Tribunal, their qualification, appointment, conditions of service, etc.-The qualifications, appointment, salary and allowances, terms of office, resignation and removal of the President and Members of the State Bench and Area Benches shall be in accordance with the provisions of section 110 of the Central Goods and Services Tax Act.
+
+## Provision 111
+
 111. Procedure before Appellate Tribunal.-(1) The Appellate Tribunal shall not, while disposing of any proceedings before it or an appeal before it, be bound by the procedure laid down in the Code of Civil Procedure, 1908 (Central Act 5 of 1908), but shall be guided by the principles of natural justice and subject to the other provisions of this Act and the rules made thereunder, the Appellate Tribunal shall have power to regulate its own procedure.
 (2) The Appellate Tribunal shall, for the purposes of discharging its functions under this Act, have the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (Central Act 5 of 1908), while trying a suit in respect of the following matters, namely:—
 (a) summoning and enforcing the attendance of any person and examining him on oath;
@@ -1130,6 +1418,9 @@ Provided that the Revisional Authority may pass an order under sub-section (1) o
 (a) in the case of an order against a company, the registered office of the company is situated; or
 (b) in the case of an order against any other person, the person concerned voluntarily resides or carries on business or personally works for gain.
 (4) All proceedings before the Appellate Tribunal shall be deemed to be judicial proceedings within the meaning of sections 193 and 228, and for the purposes of section 196 of the Indian Penal Code (Central Act 45 of 1860), and the Appellate Tribunal shall be deemed to be civil court for the purposes of section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
+
+## Provision 112
+
 112. Appeals to Appellate Tribunal.-(1) Any person aggrieved by an order passed against him under section 107 or section 108 of this Act or the Central Goods and Services Tax Act may appeal to the Appellate Tribunal against such order within three months from the date on which the order sought to be appealed against is communicated to the person preferring the appeal.
 (2) The Appellate Tribunal may, in its discretion, refuse to admit any such appeal where the tax or input tax credit involved or the difference in tax or input tax credit involved or the amount of fine, fee or penalty determined by such order, does not exceed fifty thousand rupees.
 (3) The Commissioner may, on his own motion, or upon request from the Commissioner of central tax, call for and examine the record of any order passed by the Appellate Authority or the Revisional Authority under this Act or under the Central Goods and Services Tax Act for the purpose of satisfying himself as to the legality or propriety of the said order and may, by order, direct any officer subordinate to him to apply to the Appellate Tribunal within six months from the date on which the said order has been passed for determination of such points arising out of the said order as may be specified by the Commissioner in his order.
@@ -1144,6 +1435,13 @@ Provided that the Revisional Authority may pass an order under sub-section (1) o
 (10) Every application made before the Appellate Tribunal, —
 (a) in an appeal for rectification of error or for any other purpose; or
 (b) for restoration of an appeal or an application, shall be accompanied by such fees as may be prescribed.
+
+**Citation candidates**
+
+- [[Provisions/goa/2017-goa-the-goa-goods-and-services-tax-act-9bcc848674-d96476570e20#Provision 108]]
+
+## Provision 113
+
 113. Orders of Appellate Tribunal.- (1) The Appellate Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or annulling the decision or order appealed against or may refer the case back to the Appellate Authority, or the Revisional Authority or to the original adjudicating authority, with such directions as it may think fit, for a fresh adjudication or decision after taking additional evidence, if necessary.
 (2) The Appellate Tribunal may, if sufficient cause is shown, at any stage of hearing of an appeal, grant time to the parties or any of them and adjourn the hearing of the appeal for reasons to be recorded in writing:
 Provided that no such adjournment shall be granted more than three times to a party during hearing of the appeal.
@@ -1152,9 +1450,18 @@ Provided that no amendment which has the effect of enhancing an assessment or re
 (4) The Appellate Tribunal shall, as far as possible, hear and decide every appeal within a period of one year from the date on which it is filed.
 (5) The Appellate Tribunal shall send a copy of every order passed under this section to the Appellate Authority or the Revisional Authority, or the original adjudicating authority, as the case may be, the appellant and the Commissioner or the jurisdictional Commissioner of central tax.
 (6) Save as provided in section 117 or section 118, orders passed by the Appellate Tribunal on an appeal shall be final and binding on the parties.
+
+## Provision 114
+
 114. Financial and administrative powers of State President.- The State President shall exercise such financial and administrative powers over the State Bench and Area Benches of the Appellate Tribunal in a State, as may be prescribed:
 Provided that the State President shall have the authority to delegate such of his financial and administrative powers as he may think fit to any other Member or any officer of the State Bench or Area Benches, subject to the condition that such Member or officer shall, while exercising such delegated powers, continue to act under the direction, control and supervision of the State President.
+
+## Provision 115
+
 115. Interest on refund of amount paid for admission of appeal.-Where an amount paid by the appellant under sub-section (6) of section 107 or sub-section (8) of section 112 is required to be refunded consequent to any order of the Appellate Authority or of the Appellate Tribunal, interest at the rate specified under section 56 shall be payable in respect of such refund from the date of payment of the amount till the date of refund of such amount.
+
+## Provision 116
+
 116. Appearance by authorised representative.-(1) Any person who is entitled or required to appear before an officer appointed under this Act, or the Appellate Authority or the Appellate Tribunal in connection with any proceedings under this Act, may, otherwise than when required under this Act to appear personally for examination on oath or affirmation, subject to the other provisions of this section, appear by an authorised representative.
 (2) For the purposes of this Act, the expression “authorised representative” shall mean a person authorised by the person referred to in sub-section (1) to appear on his behalf, being —
 (a) his relative or regular employee; or
@@ -1171,6 +1478,9 @@ Provided that such officer shall not be entitled to appear before any proceeding
 (i) for all times in case of persons referred to in clauses (a), (b) and (c); and
 (ii) for the period during which the insolvency continues in the case of a person referred to in clause (d).
 (4) Any person who has been disqualified under the provisions of the Central Goods and Services Tax Act or the Goods and Services Tax Act of any other State or the Union Territory Goods and Services Tax Act shall be deemed to be disqualified under this Act.
+
+## Provision 117
+
 117. Appeal to High Court.-(1) Any person aggrieved by any order passed by the State Bench or Area Benches of the Appellate Tribunal may file an appeal to the High Court and the High Court may admit such appeal, if it is satisfied that the case involves a substantial question of law.
 (2) An appeal under sub-section (1) shall be filed within a period of one hundred and eighty days from the date on which the order appealed against is received by the aggrieved person and it shall be in such form, verified in such manner as may be prescribed:
 Provided that the High Court may entertain an appeal after the expiry of the said period if it is satisfied that there was sufficient cause for not filing it within such period.
@@ -1184,16 +1494,28 @@ Provided that nothing in this sub-section shall be deemed to take away or abridg
 (7) Where there is no such majority, the Judges shall state the point of law upon which they differ and the case shall, then, be heard upon that point only, by one or more of the other Judges of the High Court and such point shall be decided according to the opinion of the majority of the Judges who have heard the case including those who first heard it.
 (8) Where the High Court delivers a judgment in an appeal filed before it under this section, effect shall be given to such judgment by either side on the basis of a certified copy of the judgment.
 (9) Save as otherwise provided in this Act, the provisions of the Code of Civil Procedure, 1908 (Central Act 5 of 1908), relating to appeals to the High Court shall, as far as may be, apply in the case of appeals under this section.
+
+## Provision 118
+
 118. Appeal to Supreme Court.-(1) An appeal shall lie to the Supreme Court-
 (a) from any order passed by the National Bench or Regional Benches of the Appellate Tribunal; or
 (b) from any judgment or order passed by the High Court in an appeal made under section 117 in any case which, on its own motion or on an application made by or on behalf of the party aggrieved, immediately after passing of the judgment or order, the High Court certifies to be a fit one for appeal to the Supreme Court.
 (2) The provisions of the Code of Civil Procedure, 1908 (Central Act 5 of 1908), relating to appeals to the Supreme Court shall, so far as may be, apply in the case of appeals under this section as they apply in the case of appeals from decrees of a High Court.
 (3) Where the judgment of the High Court is varied or reversed in the appeal, effect shall be given to the order of the Supreme Court in the manner provided in section 117 in the case of a judgment of the High Court.
+
+## Provision 119
+
 119. Sums due to be paid notwithstanding appeal etc.-Notwithstanding that an appeal has been preferred to the High Court or the Supreme Court, sums due to the Government as a result of an order passed by the National or Regional Benches of the Appellate Tribunal under sub-section (1) of section 113 or an order passed by the State Bench or Area Benches of the Appellate Tribunal under sub-section (1) of section 113 or an order passed by the High Court under section 117, as the case may be, shall be payable in accordance with the order so passed.
+
+## Provision 120
+
 120. Appeal not to be filed in certain cases.-(1) The Commissioner may, on the recommendations of the Council, from time to time, issue orders or instructions or directions fixing such monetary limits, as he may deem fit, for the purposes of regulating the filing of appeal or application by the officer of the State tax under the provisions of this Chapter.
 (2) Where, in pursuance of the orders or instructions or directions issued under sub-section (1), the officer of the State tax has not filed an appeal or application against any decision or order passed under the provisions of this Act, it shall not preclude such officer of the State tax from filing appeal or application in any other case involving the same or similar issues or questions of law.
 (3) Notwithstanding the fact that no appeal or application has been filed by the officer of the State tax pursuant to the orders or instructions or directions issued under sub-section (1), no person, being a party in appeal or application shall contend that the officer of the State tax has acquiesced in the decision on the disputed issue by not filing an appeal or application.
 (4) The Appellate Tribunal or court hearing such appeal or application shall have regard to the circumstances under which appeal or application was not filed by the officer of the State tax in pursuance of the orders or instructions or directions issued under sub-section (1).
+
+## Provision 121
+
 121. Non appealable decisions and orders.-Notwithstanding anything to the contrary in any provisions of this Act, no appeal shall lie against any decision taken or order passed by an officer of State tax if such decision taken or order passed relates to any one or more of the following matters, namely:–
 (a) an order of the Commissioner or other authority empowered to direct transfer of proceedings from one officer to another officer; or
 (b) an order pertaining to the seizure or retention of books of account, register and other documents; or
@@ -1234,6 +1556,9 @@ OFFENCES AND PENALTIES
 (c) receives or is in any way concerned with the supply of, or in any other manner deals with any supply of services which he knows or has reasons to believe are in contravention of any provisions of this Act or the rules made thereunder;
 (d) fails to appear before the officer of State tax, when issued with a summon for appearance to give evidence or produce a document in an inquiry;
 (e) fails to issue invoice in accordance with the provisions of this Act or the rules made thereunder or fails to account for an invoice in his books of account, shall be liable to a penalty which may extend to twenty five thousand rupees.
+
+## Provision 123
+
 123. Penalty for failure to furnish information return.-If a person who is required to furnish an information return under section 150 fails to do so within the period specified in the notice issued under sub-section (3) thereof, the proper officer may direct, that such person shall be liable to pay a penalty of one hundred rupees for each day of the period during which the failure to furnish such return continues:
 Provided that the penalty imposed under this section shall not exceed five thousand rupees.
 
@@ -1242,7 +1567,13 @@ Provided that the penalty imposed under this section shall not exceed five thous
 124. Fine for failure to furnish statistics.-If any person required to furnish any information or return under section 151,—
 (a) without reasonable cause fails to furnish such information or return as may be required under that section, or
 (b) wilfully furnishes or causes to furnish any information or return which he knows to be false, he shall be punishable with a fine which may extend to ten thousand rupees and in case of a continuing offence to a further fine which may extend to one hundred rupees for each day after the first day during which the offence continues subject to a maximum limit of twenty five thousand rupees.
+
+## Provision 125
+
 125. General penalty.-Any person, who contravenes any of the provisions of this Act or any rules made thereunder for which no penalty is separately provided for in this Act, shall be liable to a penalty which may extend to twenty five thousand rupees.
+
+## Provision 126
+
 126. General disciplines related to penalty.-(1) No officer under this Act shall impose any penalty for minor breaches of tax regulations or procedural requirements and in particular, any omission or mistake in documentation which is easily rectifiable and made without fraudulent intent or gross negligence.
 Explanation.––For the purpose of this sub-section,––
 (a) a breach shall be considered a ‘minor breach’ if the amount of tax involved is less than five thousand rupees;
@@ -1252,8 +1583,17 @@ Explanation.––For the purpose of this sub-section,––
 (4) The officer under this Act shall while imposing penalty in an order for a breach of any law, regulation or procedural requirement, specify the nature of the breach and the applicable law, regulation or procedure under which the amount of penalty for the breach has been specified.
 (5) When a person voluntarily discloses to an officer under this Act the circumstances of a breach of the tax law, regulation or procedural requirement prior to the discovery of the breach by the officer under this Act, the proper officer may consider this fact as a mitigating factor when quantifying a penalty for that person.
 (6) The provisions of this section shall not apply in such cases where the penalty specified under this Act is either a fixed sum or expressed as a fixed percentage.
+
+## Provision 127
+
 127. Power to impose penalty in certain cases.- Where the proper officer is of the view that a person is liable to a penalty and the same is not covered under any proceedings under section 62 or section 63 or section 64 or section 73 or section 74 or section 129 or section 130, he may issue an order levying such penalty after giving a reasonable opportunity of being heard to such person.
+
+## Provision 128
+
 128. Power to waive penalty or fee or both.-The Government may, by notification, waive in part or full, any penalty referred to in section 122 or section 123 or section 125 or any late fee referred to in section 47 for such class of taxpayers and under such mitigating circumstances as may be specified therein on the recommendations of the Council.
+
+## Provision 129
+
 129. Detention, seizure and release of goods and conveyances in transit.-(1) Notwithstanding anything contained in this Act, where any person transports any goods or stores any goods while they are in transit in contravention of the provisions of this Act or the rules made thereunder, all such goods and conveyance used as a means of transport for carrying the said goods and documents relating to such goods and conveyance shall be liable to detention or seizure and after detention or seizure, shall be released,––
 (a) on payment of the applicable tax and penalty equal to one hundred per cent. of the tax payable on such goods and, in case of exempted goods, on payment of an amount equal to two per cent of the value of goods or twenty five thousand rupees, whichever is less, where the owner of the goods comes forward for payment of such tax and penalty;
 (b) on payment of the applicable tax and penalty equal to the fifty per cent. of the value of the goods reduced by the tax amount paid thereon and, in case of exempted goods, on payment of an amount equal to five per cent of the value of goods or twenty five thousand rupees, whichever is less, where the owner of the goods does not come forward for payment of such tax and penalty;
@@ -1283,6 +1623,9 @@ Provided also that where any such conveyance is used for the carriage of the goo
 (5) Where any goods or conveyance are confiscated under this Act, the title of such goods or conveyance shall thereupon vest in the Government.
 (6) The proper officer adjudging confiscation shall take and hold possession of the things confiscated and every officer of Police, on the requisition of such proper officer, shall assist him in taking and holding such possession.
 (7) The proper officer may, after satisfying himself that the confiscated goods or conveyance are not required in any other proceedings under this Act and after giving reasonable time not exceeding three months to pay fine in lieu of confiscation, dispose of such goods or conveyance and deposit the sale proceeds thereof with the Government.
+
+## Provision 131
+
 131. Confiscation or penalty not to interfere with other punishments.-Without prejudice to the provisions contained in the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), no confiscation made or penalty imposed under the provisions of this Act or the rules made thereunder shall prevent the infliction of any other punishment to which the person affected thereby is liable under the provisions of this Act or under any other law for the time being in force.
 
 ## Provision 132
@@ -1310,18 +1653,33 @@ Provided also that where any such conveyance is used for the carriage of the goo
 (5) The offences specified in clause (a) or clause (b) or clause (c) or clause (d) of sub-section (1) and punishable under clause (i) of that sub-section shall be cognizable and non-bailable.
 (6) A person shall not be prosecuted for any offence under this section except with the previous sanction of the Commissioner.
 Explanation.- For the purposes of this section, the term “tax” shall include the amount of tax evaded or the amount of input tax credit wrongly availed or utilised or refund wrongly taken under the provisions of this Act, the Central Goods and Services Tax Act, the Integrated Goods and Services Tax Act, and cess levied under the Goods and Services Tax (Compensation to States) Act.
+
+## Provision 133
+
 133. Liability of officers and certain other persons.-(1) Where any person engaged in connection with the collection of statistics under section 151 or compilation or computerisation thereof or if any officer of State tax having access to information specified under sub-section (1) of section 150, or if any person engaged in connection with the provision of service on the common portal or the agent of common portal, wilfully discloses any information or the contents of any return furnished under this Act or rules made thereunder otherwise than in execution of his duties under the said sections or for the purposes of prosecution for an offence under this Act or under any other Act for the time being in force, he shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to twenty five thousand rupees, or with both.
 (2) Any person –
 (a) who is a Government servant shall not be prosecuted for any offence under this section except with the previous sanction of the Government;
 (b) who is not a Government servant shall not be prosecuted for any offence under this section except with the previous sanction of the Commissioner.
+
+## Provision 134
+
 134. Cognizance of offences.-No court shall take cognizance of any offence punishable under this Act or the rules made thereunder except with the previous sanction of the Commissioner, and no court inferior to that of a Magistrate of the First Class, shall try any such offence.
+
+## Provision 135
+
 135. Presumption of culpable mental state.-In any prosecution for an offence under this Act which requires a culpable mental state on the part of the accused, the court shall presume the existence of such mental state but it shall be a defence for the accused to prove the fact that he had no such mental state with respect to the act charged as an offence in that prosecution.
 Explanation.—For the purposes of this section,–
 (i) the expression “culpable mental state” includes intention, motive, knowledge of a fact, and belief in, or reason to believe, a fact;
 (ii) a fact is said to be proved only when the court believes it to exist beyond reasonable doubt and not merely when its existence is established by a preponderance of probability.
+
+## Provision 136
+
 136. Relevancy of statements under certain circumstances.- A statement made and signed by a person on appearance in response to any summons issued under section 70 during the course of any inquiry or proceedings under this Act shall be relevant, for the purpose of proving, in any prosecution for an offence under this Act, the truth of the facts which it contains,––
 (a) when the person who made the statement is dead or cannot be found, or is incapable of giving evidence, or is kept out of the way by the adverse party, or whose presence cannot be obtained without an amount of delay or expense which, under the circumstances of the case, the court considers unreasonable; or
 (b) when the person who made the statement is examined as a witness in the case before the court and the court is of the opinion that, having regard to the circumstances of the case, the statement should be admitted in evidence in the interest of justice.
+
+## Provision 137
+
 137. Offences by Companies.-(1) Where an offence committed by a person under this Act is a company, every person who, at the time the offence was committed was in charge of, and was responsible to, the company for the conduct of business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly.
 (2) Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any negligence on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 (3) Where an offence under this Act has been committed by a taxable person being a partnership firm or a Limited Liability Partnership or a Hindu Undivided Family or a trust, the partner or karta or managing trustee shall be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly and the provisions of sub-section (2) shall mutatis mutandis apply to such persons.
@@ -1329,6 +1687,9 @@ Explanation.—For the purposes of this section,–
 Explanation.––For the purposes of this section,–
 (i) “company” means a body corporate and includes a firm or other association of individuals; and
 (ii) “director”, in relation to a firm, means a partner in the firm.
+
+## Provision 138
+
 138. Compounding of offences.-(1) Any offence under this Act may, either before or after the institution of prosecution, be compounded by the Commissioner on payment, by the person accused of the offence, to the Central Government or the State Government, as the case may be, of such compounding amount in such manner as may be prescribed:
 Provided that nothing contained in this section shall apply to –
 (a) a person who has been allowed to compound once in respect of any of the offences specified in clauses (a) to (f) of sub-section (1) of section 132 and the offences specified in clause (l) which are relatable to offences specified in clauses (a) to (f) of the said sub-section;
@@ -1343,9 +1704,15 @@ Provided also that compounding shall be allowed only after making payment of tax
 (3) On payment of such compounding amount as may be determined by the Commissioner, no further proceedings shall be initiated under this Act against the accused person in respect of the same offence and any criminal proceedings, if already initiated in respect of the said offence, shall stand abated.
 CHAPTER XX
 TRANSITIONAL PROVISIONS
+
+## Provision 139
+
 139. Migration of existing taxpayers.-(1) On and from the appointed day, every person registered under any of the existing laws and having a valid Permanent Account Number shall be issued a certificate of registration on provisional basis, subject to such conditions and in such form and manner as may be prescribed, which unless replaced by a final certificate of registration under sub-section (2), shall be liable to be cancelled if the conditions so prescribed are not complied with.
 (2) The final certificate of registration shall be granted in such form and manner and subject to such conditions as may be prescribed.
 (3) The certificate of registration issued to a person under sub-section (1) shall be deemed to have not been issued if the said registration is cancelled in pursuance of an application filed by such person that he was not liable to registration under section 22 or section 24.
+
+## Provision 140
+
 140. Transitional arrangements for input tax credit.-(1) A registered person, other than a person opting to pay tax under section 10, shall be entitled to take, in his electronic credit ledger, credit of the amount of Value Added Tax, and Entry Tax, if any, carried forward in the return relating to the period ending with the day immediately preceding the appointed day, furnished by him under the existing law in such manner as may be prescribed:
 Provided that the registered person shall not be allowed to take credit in the following circumstances, namely: –
 (i) where the said amount of credit is not admissible as input tax credit under this Act; or
@@ -1375,6 +1742,9 @@ Provided further that the said registered person shall furnish a statement, in s
 (iv) the said registered person is in possession of invoice or other prescribed documents evidencing payment of tax under the existing law in respect of inputs; and
 (v) such invoices or other prescribed documents were issued not earlier than twelve months immediately preceding the appointed day.
 (7) The amount of credit under sub-sections (3), (4) and (6) shall be calculated in such manner as may be prescribed.
+
+## Provision 141
+
 141. Transitional provisions relating to job work.-(1) Where any inputs received at a place of business had been despatched as such or despatched after being partially processed to a job worker for further processing, testing, repair, reconditioning or any other purpose in accordance with the provisions of existing law prior to the appointed day and such inputs are returned to the said place on or after the appointed day, no tax shall be payable if such inputs, after completion of the job work or otherwise, are returned to the said place within six months from the appointed day:
 Provided that the period of six months may, on sufficient cause being shown, be extended by the Commissioner for a further period not exceeding two months:
 Provided further that if such inputs are not returned within the period specified in this sub-section, the input tax credit shall be liable to be recovered in accordance with the provisions of clause (a) of sub-section (8) of section 142.
@@ -1387,6 +1757,9 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 Provided further that if the said goods are not returned within the period specified in this sub-section, the input tax credit shall be liable to be recovered in accordance with the provisions of clause (a) of sub-section (8) of section 142:
 Provided also that the person despatching the goods may, in accordance with the provisions of the existing law, transfer the said goods from the said other premises on payment of tax in India or without payment of tax for exports within the period specified in this sub-section.
 (4) The tax under sub-sections (1), (2) and (3) shall not be payable, only if the person despatching the goods and the job worker declare the details of the inputs or goods held in stock by the job worker on behalf of the said person on the appointed day in such form and manner and within such time as may be prescribed.
+
+## Provision 142
+
 142. Miscellaneous transitional provisions.-(1) Where any goods on which tax, if any, had been paid under the existing law at the time of sale thereof, not being earlier than six months prior to the appointed day, are returned to any place of business on or after the appointed day, the registered person shall be eligible for refund of the tax paid under the existing law where such goods are returned by a person, other than a registered person, to the said place of business within a period of six months from the appointed day and such goods are identifiable to the satisfaction of the proper officer:
 Provided that if the said goods are returned by a registered person, the return of such goods shall be deemed to be a supply.
 (2) (a) where, in pursuance of a contract entered into prior to the appointed day, the price of any goods is revised upwards on or after the appointed day, the registered person who had sold such goods shall issue to the recipient a supplementary invoice or debit note, containing such particulars as may be prescribed, within thirty days of such price revision and for the purposes of this Act, such supplementary invoice or debit note shall be deemed to have been issued in respect of an outward supply made under this Act;
@@ -1427,6 +1800,9 @@ Provided also that tax shall be payable by the person who has sent the goods on 
 Explanation.- For the purposes of this Chapter, the expression “capital goods” shall have the same meaning as assigned to it in the Goa Value Added Tax Act, 2005 (Goa Act 9 of 2005).
 CHAPTER XXI
 MISCELLANEOUS
+
+## Provision 143
+
 143. Job work procedure.-(1) A registered person (hereafter in this section referred to as the “principal”) may, under intimation and subject to such conditions as may be prescribed, send any inputs or capital goods, without payment of tax, to a job worker for job work and from there subsequently send to another job worker and likewise, and shall,––
 (a) bring back inputs, after completion of job work or otherwise, or capital goods, other than moulds and dies, jigs and fixtures, or tools, within one year and three years, respectively, of their being sent out, to any of his place of business, without payment of tax;
 (b) supply such inputs, after completion of job work or otherwise, or capital goods, other than moulds and dies, jigs and fixtures, or tools, within one year and three years, respectively, of their being sent out from the place of business of a job worker on payment of tax within India, or with or without payment of tax for export, as the case may be:
@@ -1439,6 +1815,9 @@ Provided further that the period of one year and three years may, on sufficient 
 (4) Where the capital goods, other than moulds and dies, jigs and fixtures, or tools, sent for job work are not received back by the principal in accordance with the provisions of clause (a) of sub-section (1) or are not supplied from the place of business of the job worker in accordance with the provisions of clause (b) of sub-section (1) within a period of three years of their being sent out, it shall be deemed that such capital goods had been supplied by the principal to the job worker on the day when the said capital goods were sent out.
 (5) Notwithstanding anything contained in sub-sections (1) and (2), any waste and scrap generated during the job work may be supplied by the job worker directly from his place of business on payment of tax, if such job worker is registered, or by the principal, if the job worker is not registered.
 Explanation. - For the purposes of job work, input includes intermediate goods arising from any treatment or process carried out on the inputs by the principal or the job worker.
+
+## Provision 144
+
 144. Presumption as to documents in certain cases.-Where any document-
 (i) is produced by any person under this Act or any other law for the time being in force; or
 (ii) has been seized from the custody or control of any person under this Act or any other law for the time being in force; or
@@ -1447,10 +1826,6 @@ Explanation. - For the purposes of job work, input includes intermediate goods a
 (i) the truth of the contents of such document;
 (ii) that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;
 (b) admit the document in evidence notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
 
 ## Provision 145
 
@@ -1462,9 +1837,21 @@ Explanation. - For the purposes of job work, input includes intermediate goods a
 (2) In any proceedings under this Act and/or the rules made thereunder, where it is desired to give a statement in evidence by virtue of this section, a certificate, —
 (a) identifying the document containing the statement and describing the manner in which it was produced;
 (b) giving such particulars of any device involved in the production of that document as may be appropriate for the purpose of showing that the document was produced by a computer, shall be evidence of any matter stated in the certificate and for the purposes of this sub-section it shall be sufficient for a matter to be stated to the best of the knowledge and belief of the person stating it.
+
+## Provision 146
+
 146. Common Portal.-The Government may, on the recommendations of the Council, notify the Common Goods and Services Tax Electronic Portal for facilitating registration, payment of tax, furnishing of returns, computation and settlement of integrated tax, electronic way bill and for carrying out such other functions and for such purposes as may be prescribed.
+
+## Provision 147
+
 147. Deemed Exports.- The Government may, on the recommendations of the Council, notify certain supplies of goods as “deemed exports”, where goods supplied do not leave India, and payment for such supplies is received either in Indian rupees or in convertible foreign exchange, if such goods are manufactured in India.
+
+## Provision 148
+
 148. Special procedure for certain processes.-The Government may, on the recommendations of the Council, and subject to such conditions and safeguards as may be prescribed, notify certain classes of registered persons, and the special procedures to be followed by such persons including those with regard to registration, furnishing of return, payment of tax and administration of such persons.
+
+## Provision 149
+
 149. Goods and services tax compliance rating.-(1) Every registered person may be assigned a goods and services tax compliance rating score by the Government based on his record of compliance with the provisions of this Act.
 (2) The goods and services tax compliance rating score may be determined on the basis of such parameters as may be prescribed.
 (3) The goods and services tax compliance rating score may be updated at periodic intervals and intimated to the registered person and also placed in the public domain in such manner as may be prescribed.
@@ -1490,17 +1877,41 @@ Explanation. - For the purposes of job work, input includes intermediate goods a
 (p) any other person as may be specified, on the recommendations of the Council, by the Government, who is responsible for maintaining record of registration or statement of accounts or any periodic return or document containing details of payment of tax and other details of transaction of goods or services or both or transactions related to a bank account or consumption of electricity or transaction of purchase, sale or exchange of goods or property or right or interest in a property under any law for the time being in force, shall furnish an information return of the same in respect of such periods, within such time, in such form and manner and to such authority or agency as may be prescribed.
 (2) Where the Commissioner, or an officer authorised by him in this behalf, considers that the information furnished in the information return is defective, he may intimate the defect to the person who has furnished such information return and give him an opportunity of rectifying the defect within a period of thirty days from the date of such intimation or within such further period which, on an application made in this behalf, the said authority may allow and if the defect is not rectified within the said period of thirty days or, the further period so allowed, then, notwithstanding anything contained in any other provisions of this Act, such information return shall be treated as not furnished and the provisions of this Act shall apply.
 (3) Where a person who is required to furnish information return has not furnished the same within the time specified in sub-section (1) or sub-section (2), the said authority may serve upon him a notice requiring furnishing of such information return within a period not exceeding ninety days from the date of service of the notice and such person shall furnish the information return.
+
+## Provision 151
+
 151. Power to collect statistics.-(1) The Commissioner may, if he considers that it is necessary so to do, by notification, direct that statistics may be collected relating to any matter dealt with by or in connection with this Act.
 (2) Upon such notification being issued, the Commissioner, or any person authorised by him in this behalf, may call upon the concerned persons to furnish such information or returns, in such form and manner as may be prescribed, relating to any matter in respect of which statistics is to be collected.
+
+## Provision 152
+
 152. Bar on disclosure of information.-(1) No information of any individual return or part thereof with respect to any matter given for the purposes of section 150 or section 151 shall, without the previous consent in writing of the concerned person or his authorised representative, be published in such manner so as to enable such particulars to be identified as referring to a particular person and no such information shall be used for the purpose of any proceedings under this Act.
 (2) Except for the purposes of prosecution under this Act or any other Act for the time being in force, no person who is not engaged in the collection of statistics under this Act or compilation or computerisation thereof for the purposes of this Act, shall be permitted to see or have access to any information or any individual return referred to in section 151.
 (3) Nothing in this section shall apply to the publication of any information relating to a class of taxable persons or class of transactions, if in the opinion of the Commissioner, it is desirable in the public interest to publish such information.
+
+## Provision 153
+
 153. Taking assistance from an expert.-Any officer not below the rank of DeputyCommissioner may, having regard to the nature and complexity of the case and the interest of revenue, take assistance of any expert at any stage of scrutiny, inquiry, investigation or any other proceedings before him.
+
+## Provision 154
+
 154. Power to take samples.-The Commissioner or an officer authorised by him may take samples of goods from the possession of any taxable person, where he considers it necessary, and provide a receipt for any samples so taken.
+
+## Provision 155
+
 155. Burden of Proof.-Where any person claims that he is eligible for input tax credit under this Act, the burden of proving such claim shall lie on such person.
+
+## Provision 156
+
 156. Persons deemed to be public servants.-All persons discharging functions under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code (Central Act 45 of 1860).
+
+## Provision 157
+
 157. Protection of action taken under this Act.-(1) No suit, prosecution or other legal proceedings shall lie against the President, State President, Members, officers or other employees of the Appellate Tribunal or any other person authorised by the said Appellate Tribunal for anything which is in good faith done or intended to be done under this Act or the rules made thereunder.
 (2) No suit, prosecution or other legal proceedings shall lie against any officer appointed or authorised under this Act for anything which is done or intended to be done in good faith under this Act or the rules made thereunder.
+
+## Provision 158
+
 158. Disclosure of information by a public servant.- (1) All particulars contained in any statement made, return furnished or accounts or documents produced in accordance with this Act, or in any record of evidence given in the course of any proceedings under this Act (other than proceedings before a criminal court), or in any record of any proceedings under this Act shall, save as provided in sub-section (3), not be disclosed.
 (2) Notwithstanding anything contained in the Indian Evidence Act, 1872 (Central Act 1 of 1872), no court shall, save as otherwise provided in sub-section
 (3), require any officer appointed or authorised under this Act to produce before it or to give evidence before it in respect of particulars referred to in sub-section (1).
@@ -1517,25 +1928,58 @@ Explanation. - For the purposes of job work, input includes intermediate goods a
 (j) any particulars to any agency appointed for the purposes of data entry on any automated system or for the purpose of operating, upgrading or maintaining any automated system where such agency is contractually bound not to use or disclose such particulars except for the aforesaid purposes; or
 (k) any such particulars to an officer of the Government as may be necessary for the purposes of any other law for the time being in force; and
 (l) any information relating to any class of taxable persons or class of transactions for publication, if, in the opinion of the Commissioner, it is desirable in the public interest, to publish such information.
+
+## Provision 159
+
 159. Publication of information in respect of persons in certain cases.-(1) If the Commissioner, or any other officer authorised by him in this behalf, is of the opinion that it is necessary or expedient in the public interest to publish the name of any person and any other particulars relating to any proceedings or prosecution under this Act in respect of such person, it may cause to be published such name and particulars in such manner as it thinks fit.
 (2) No publication under this section shall be made in relation to any penalty imposed under this Act until the time for presenting an appeal to the Appellate Authority under section 107 has expired without an appeal having been presented or the appeal, if presented, has been disposed of.
 Explanation.––In the case of firm, company or other association of persons, the names of the partners of the firm, directors, managing agents, secretaries and treasurers or managers of the company, or the members of the association, as the case may be, may also be published if, in the opinion of the Commissioner, or any other officer authorised by him in this behalf, circumstances of the case justify it.
+
+## Provision 160
+
 160. Assessment proceedings, etc. not to be invalid on certain grounds.-(1) No assessment, re-assessment, adjudication, review, revision, appeal, rectification, notice, summons or other proceedings done, accepted, made, issued, initiated, or purported to have been done, accepted, made, issued, initiated in pursuance of any of the provisions of this Act shall be invalid or deemed to be invalid merely by reason of any mistake, defect or omission therein, if such assessment, re-assessment, adjudication, review, revision, appeal, rectification, notice, summons or other proceedings are in substance and effect in conformity with or according to the intents, purposes and requirements of this Act or any existing law.
 (2) The service of any notice, order or communication shall not be called in question, if the notice, order or communication, as the case may be, has already been acted upon by the person to whom it is issued or where such service has not been called in question at or in the earlier proceedings commenced, continued or finalised pursuant to such notice, order or communication.
+
+## Provision 161
+
 161. Rectification of errors apparent on the face of record.-Without prejudice to the provisions of section 160, and notwithstanding anything contained in any other provisions of this Act, any authority, who has passed or issued any decision or order or notice or certificate or any other document, may rectify any error which is apparent on the face of record in such decision or order or notice or certificate or any other document, either on its own motion or where such error is brought to its notice by any officer appointed under this Act or an officer appointed under the Central Goods and Services Tax Act or by the affected person within a period of three months from the date of issue of such decision or order or notice or certificate or any other document, as the case may be:
 Provided that no such rectification shall be done after a period of six months from the date of issue of such decision or order or notice or certificate or any other document:
 Provided further that the said period of six months shall not apply in such cases where the rectification is purely in the nature of correction of a clerical or arithmetical error, arising from any accidental slip or omission:
 Provided also that where such rectification adversely affects any person, the principles of natural justice shall be followed by the authority carrying out such rectification.
+
+## Provision 162
+
 162. Bar on jurisdiction of civil courts.-Save as provided in sections 117 and 118, no civil court shall have jurisdiction to deal with or decide any question arising from or relating to anything done or purported to be done under this Act.
+
+## Provision 163
+
 163. Levy of fee.-Wherever a copy of any order or document is to be provided to any person on an application made by him for that purpose, there shall be paid such fee as may be prescribed.
+
+## Provision 164
+
 164. Power of Government to make rules.-(1) The Government may, on the recommendations of the Council, by notification, make rules for carrying out the provisions of this Act.
 (2) Without prejudice to the generality of the provisions of sub-section (1), the Government may make rules for all or any of the matters which by this Act are required to be, or may be, prescribed or in respect of which provisions are to be or may be made by rules.
 (3) The power to make rules conferred by this section shall include the power to give retrospective effect to the rules or any of them from a date not earlier than the date on which the provisions of this Act come into force.
 (4) Any rules made under sub-section (1) or sub-section (2) may provide that a contravention thereof shall be liable to a penalty not exceeding ten thousand rupees.
+
+## Provision 165
+
 165. Power to make regulations.-The Government may, by notification, make regulations consistent with this Act and the rules made thereunder to carry out the provisions of this Act.
+
+## Provision 166
+
 166. Laying of rules, regulations and notifications.-Every rule made by the Government, every regulation made by the Government and every notification issued by the Government under this Act, shall be laid, as soon as may be after it is made or issued, before the State Legislature, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, the State Legislature agrees in making any modification in the rule or regulation or in the notification, as the case may be, or the State Legislature agrees that the rule or regulation or the notification should not be made, the rule or regulation or notification, as the case may be, shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation or notification, as the case may be.
+
+## Provision 167
+
 167. Delegation of powers.-The Commissioner may, by notification, direct that subject to such conditions, if any, as may be specified in the notification, any power exercisable by any authority or officer under this Act may be exercisable also by another authority or officer as may be specified in such notification.
+
+## Provision 168
+
 168. Power to issue instructions or directions.-The Commissioner may, if he considers it necessary or expedient so to do for the purpose of uniformity in the implementation of this Act, issue such orders, instructions or directions to the State tax officers as it may deem fit, and thereupon all such officers and all other persons employed in the implementation of this Act shall observe and follow such orders, instructions or directions.
+
+## Provision 169
+
 169. Service of notice in certain circumstances.-(1) Any decision, order, summons, notice or other communication under this Act or the rules made thereunder shall be served by any one of the following methods, namely:--
 (a) by giving or tendering it directly or by a messenger including a courier to the addressee or the taxable person or to his manager or authorised representative or an advocate or a tax practitioner holding authority to appear in the proceedings on behalf of the taxable person or to a person regularly employed by him in connection with the business, or to any adult member of family residing with the taxable person; or
 (b) by registered post or speed post or courier with acknowledgement due, to the person for whom it is intended or his authorised representative, if any, at his last known place of business or residence; or
@@ -1545,18 +1989,33 @@ Provided also that where such rectification adversely affects any person, the pr
 (f) if none of the modes aforesaid is practicable, by affixing it in some conspicuous place at his last known place of business or residence and if such mode is not practicable for any reason, then by affixing a copy thereof on the notice board of the office of the concerned officer or authority who or which passed such decision or order or issued such summons or notice.
 (2) Every decision, order, summons, notice or any communication shall be deemed to have been served on the date on which it is tendered or published or a copy thereof is affixed in the manner provided in sub-section (1).
 (3) When such decision, order, summons, notice or any communication is sent by registered post or speed post, it shall be deemed to have been received by the addressee at the expiry of the period normally taken by such post in transit unless the contrary is proved.
+
+## Provision 170
+
 170. Rounding off of tax etc.-The amount of tax, interest, penalty, fine or any other sum payable, and the amount of refund or any other sum due, under the provisions of this Act shall be rounded off to the nearest rupee and, for this purpose, where such amount contains a part of a rupee consisting of paise, then, if such part is fifty paise or more, it shall be increased to one rupee and if such part is less than fifty paise it shall be ignored.
+
+## Provision 171
+
 171. Anti-profiteering Measure.-(1) Any reduction in rate of tax on any supply of goods or services or the benefit of input tax credit shall be passed on to the recipient by way of commensurate reduction in prices.
 (2) The Central Government may, on recommendations of the Council, by notification, constitute an Authority, or empower an existing Authority constituted under any law for the time being in force, to examine whether input tax credits availed by any registered person or the reduction in the tax rate have actually resulted in a commensurate reduction in the price of the goods or services or both supplied by him.
 (3) The Authority referred to in sub-section (2) shall exercise such powers and discharge such functions as may be prescribed.
+
+## Provision 172
+
 172. Removal of difficulties.-(1) If any difficulty arises in giving effect to any provisions of this Act, the Government may, on the recommendations of the Council, by a general or a special order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act or the rules or regulations made thereunder, as may be necessary or expedient for the purpose of removing the said difficulty:
 Provided that no such order shall be made after the expiry of a period of three years from the date of commencement of this Act.
 (2) Every order made under this section shall be laid, as soon as may be, after it is made, before the State Legislature.
+
+## Provision 173
+
 173. Amendment of certain Acts.-Save as otherwise provided in this Act, on and from the date of commencement of this Act,-
 (i) in the Goa Panchayat Raj Act, 1994 (Goa Act 14 of 1994) in section 153, in sub-section (3), clauses (c) and (n) shall be omitted;
 (ii) in the Goa Municipalities Act, 1968 ( Act 7 of 1969),-
 (a) in section 101, in sub-section (1), clause (d) shall be omitted; and
 (b) in section 104, clause (i) shall be omitted.
+
+## Provision 174
+
 174. Repeal and saving.- (1) Save as otherwise provided in this Act, on and from the date of commencement of this Act,
 (i) the Goa Value Added Tax Act, 2005 (Goa Act 9 of 2005) except in respect of goods included in the Entry 54 of the State List of the Seventh Schedule to the Constitution;
 (ii) the Goa Entertainment Tax Act, 1964 (Act 2 of 1964);
@@ -1577,45 +2036,4 @@ CONSIDERATION
 1. Permanent transfer or disposal of business assets where input tax credit has been availed on such assets.
 2. Supply of goods or services or both between related persons or between distinct persons as specified in section 25, when made in the course or furtherance of business:
 Provided that gifts not exceeding fifty thousand rupees in value in a financial year by an employer to an employee shall not be treated as supply of goods or services or both.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
-
-## Provision 6
-
-6. Composite supply The following composite supplies shall be treated as a supply of services, namely:—
-(a) works contract as defined in clause (119) of section 2; and
-(b) supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (other than alcoholic liquor for human consumption), where such supply or service is for cash, deferred payment or other valuable consideration.
-7. Supply of Goods The following shall be treated as supply of goods, namely:--Supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration
-SCHEDULE III See section 7
-ACTIVITIES OR TRANSACTIONS WHICH SHALL BE TREATED
-NEITHER AS A SUPPLY OF GOODS NOR A SUPPLY OF SERVICES
-1. Services by an employee to the employer in the course of or in relation to his employment.
-2. Services by any court or Tribunal established under any law for the time being in force.
-3. (a) the functions performed by the Members of Parliament, Members of State Legislature, Members of Panchayats, Members of Municipalities and Members of other local authorities;
-(b) the duties performed by any person who holds any post in pursuance of the provisions of the Constitution in that capacity; or
-(c) the duties performed by any person as a Chairperson or a Member or a Director in a body established by the Central Government or a State Government or local authority and who is not deemed as an employee before the commencement of this clause.
-4. Services of funeral, burial, crematorium or mortuary including transportation of the deceased.
-5. Sale of land and, subject to clause (b) of paragraph 5 of Schedule II, sale of building.
-6. Actionable claims, other than lottery, betting and gambling.
-7. Supply of goods from a place outside India to another place outside India without such goods entering into India.
-8. (a) Supply of warehoused goods to any person before clearance for home consumption;
-(b) Supply of goods by the consignee to any other person, by endorsement of documents of title to the goods, after the goods have been dispatched from the port of origin located outside India but before clearance for home consumption.
-Explanation 1.––For the purposes of paragraph 2, the term “court” includes District Court, High Court and Supreme Court.
-Explanation 2.— For the purposes of paragraph 8, the expression “warehoused goods” shall have the same meaning as assigned to it in the Customs Act, 1962 (Central Act 52 of 1962). ======================================= Notified vide Notifiicatioo Noo -6-201f /LAf dated 26/0/2/201f o 5EOG,5 SI Noo dated 26/0/2/201f Substituted for “the Appellate Authority and the Appellate Tribunal” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, Series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “Central Board of Excise and Customs” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, Series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “services provided by a race club by way of totalisator or a licence to book maker in such club; and” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Omitted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “clause (c)” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.07.2017 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Omitted w.e.f. 01.07.2017 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Omitted w.e.f. 01.07.2017 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). 12 Inserted w.e.f. 01.07.2017 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). 13 Substituted for “sub-sections (1) and (2)” w.e.f. 01.07.2017 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Substituted for “The central tax in respect of the supply of taxable goods or services or both by a supplier, who is not registered, to a registered person shall be paid by such person on reverse charge basis as the recipient and all the provisions of this Act shall apply to such recipient as if he is the person liable for paying the tax in relation to the supply of such goods or services or both.” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Substituted for “in lieu of the tax payable by him, an amount calculated at such rate” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated
-26. 02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Substituted for “one crore rupees, as may be recommended by the council” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “he is not engaged in the supply of services other than supplies referred to in clause (b) of paragraph 6 of Schedule II” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Omitted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Omitted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Omitted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Substituted for “Explanation.—For the purposes of this clause, it shall be deemed that the registered person has received the goods where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “(a) motor vehicles and other conveyances except when they are used–– (i) for making the following taxable supplies, namely:— (A) further supply of such vehicles or conveyances; or (B) transportation of passengers; or (C) imparting training on driving, flying, navigating such vehicles or conveyances; (ii) for transportation of goods; (b) the following supply of goods or services or both— (i) food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery except where an inward supply of goods or services or both of a particular category is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply; (ii) membership of a club, health and fitness centre; (iii) rent-a-cab, life insurance and health insurance except where–– (A) the Government notifies the services which are obligatory for an employer to provide to its employees under any law for the time being in force; or (B) such inward supply of goods or services or both of a particular category is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as part of a taxable composite or mixed supply; and (iv) travel benefits extended to employees on vacation such as leave or home travel concession;” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “under entry 84” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “Provided that a person having multiple business verticals in a State or Union territory may be granted a separate registration for each business vertical, subject to such conditions as may be prescribed” w.e.f.
-01. 02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “Where a tax invoice has” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Substituted for “a credit note” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019). Substituted for “where a tax invoice has” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Substituted for “ a debit note” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “section 37” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019). Substituted for “ (a) refund of tax paid on zero-rated supplies of goods or services or both or on inputs or input services used in making such zero-rated supplies;” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “(e) in the case of refund of unutilised input tax credit under sub-section (3), the end of the financial year in which such claim for refund arises;” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “seven days” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019). Substituted for “seven days” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019). Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Substituted for “Act 16 of 1969” w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated
-25. 02.2019). Omitted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019). Inserted w.e.f. 01.07.2017 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Numbered w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019) Inserted w.e.f. 01.02.2019 vide The Goa Goods and Services Tax (Amendment) Act, 2019, published in EOG No. 3, series I No. 47 dated 26.02.2019 (Notification no. 7/5/2019-LA dated 25.02.2019)
 

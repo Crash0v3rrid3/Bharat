@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “ prescribed” means prescribed by rules made under this Act.
 (2) Words and expressions used but not defined herein, shall have their respective meanings as assigned to them in the Maharashtra Regional and Town Planning Act, 1966.
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
-
 ## Provision 3
 
 3. Regularisation of Gunthewari developments.—(1) All Gunthewari developments existing as on the 1st January 2001, shall, on an application being made in this behalf by the plot-holder, to the Planning Authority, as provided in section 4, be eligible for being considered by the Planning Authority for regularisation:
@@ -59,10 +55,6 @@ Provided that, such plots are unsold and unbuilt;
 (3) The regularisation of Gunthewari development shall also be subject to the prior payment of compounding fee and development charge, as may be determined by the State Government, from time to time:
 Provided that, the State Government may, authorise the Planning Authority to determine the compounding fee or development charge or both, in the area of its jurisdiction.
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
-
 ## Provision 4
 
 4. Procedure for regularisa- tion.—(1) The concerned plot-holder shall apply for regularisation of Gunthewari development within a period of six months from the date of the coming into force of this Act or such extended time as the Planning Authority may permit.
@@ -79,10 +71,6 @@ Provided that, the State Government may, authorise the Planning Authority to det
 
 5. Consequences of regularisation.—(1) Notwithstanding anything contained in any other law for the time being in force, on being regularised, the Gunthewari development shall be deemed to have been exempted under section 20 of the Urban Land (Ceiling and Regulation) Act, 1976 from the provisions of Chapter III of the said Act and converted to non-agricultural use for all purposes of the Maharashtra Land Revenue Code, 1966, subject to the payment of non-agricultural assessment and the other terms and conditions of such conversion and the provisions of the Development Plan or the Regional Plan, as the case may be, shall, so far as such development is concerned, stand modified or relaxed, as may be required.
 (2) On such regularisation of Gunthewari development under section 3, by the concerned Planning Authority, all court cases or other proceedings, filed by such Planning Authority, and pending in any court in so far as they relate to such unauthorised development, shall abate.
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1976-maharashtra-the-urban-land-ceiling-and-regulation-act-dc2eaab763-df8a0edf0ee0]]
 
 ## Provision 6
 

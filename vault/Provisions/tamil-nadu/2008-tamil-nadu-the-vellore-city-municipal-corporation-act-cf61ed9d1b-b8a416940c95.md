@@ -27,6 +27,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) "municipality" means the Vellore Municipality;
 (h) "Scheduled Castes" and "Scheduled Tribes" shall have the meanings respectively assigned to them in clauses (24) and (25) of Article 366 of the Constitution,
 (2) All words and expressions used in this Act and not defined but defined in the Coimbatore City Municipal Corporation Act, 1981 (hereinafter referred to as the 1981 Act), shall have the meanings, respectively, assigned to them in the 1981 Act.
+
+## Provision 3
+
 3. Establishment of Municipal Corporation for the city of Vellore. - (1) With effect on and from the date of the commencement of this Act, the local area included in the Vellore municipality shall constitute the city of Vellore for the purposes of this Act and from such date of the commencement of this Act, a municipal corporation shall be deemed to have been established for the said city by the name of Vellore City Municipal Corporation:
 Provided that the Government may, from time to time, after consultation with the corporation, by notification, alter the limits of the city constituted under this sub-section so as to include therein or to exclude therefrom the areas specified in the notification:
 Provided further that the power to issue a notification under this sub-section shall be subject to previous publication. ( ) The corporation shall, by the said name, be a body corporate, having perpetual succession and a common seal with power to acquire, hold and dispose of property and to enter into contracts and may by its corporate name, sue and be sued. ( ) The Vellore municipality, functioning immediately before the date of the commencement of this Act, shall be deemed to have been abolished from such date of the commencement of this Act.

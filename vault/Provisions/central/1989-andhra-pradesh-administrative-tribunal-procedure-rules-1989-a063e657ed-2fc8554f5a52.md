@@ -11,6 +11,33 @@ Original: [[Statutes/central/1989-andhra-pradesh-administrative-tribunal-procedu
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 5
+
+5. 9-7 r+71. 6 it 'Irft 9 1, CT (9. T3/4117 firtif-iifin:i/itizirrryffi c flu Trkr:--fri Trmr9-1prc 1:r(;Fit' tin Tnr -.111- ftsr NfeirT nrr eife: tT;tn. 5,3 fir-4wr 1741. TIT In Tir7f,- r11-17. --irk TIT% 147 7T-17r ITT rrj. 1r. Intt-9- rr • tifi-tAi 6. 'TT '7%;: 122•9 IT419-14P-;6 A -kir:4 ur FT iik rjw T-ca-r gt Tio:421 g rmf.94-fk.DT #r TT k- r"..7.7. ** %.7" 1Trik *TTIT r.,57 nt -4.1 ift liRir;I-.49 97-r P ' i a j. IZt 'Ti kflrik fk-F Tr. crIkirt -.4fr 111.1-7 *14 *ti:-IT 4;1'
+12. 37T=Irtrif k--54 % 4 7IT. 7:r a: ' "i';%. t-. " Riciffhf;# '
+2. IT411"411111 'Tr?. 9T 1 -.41-•ku411Z,17-17.7 ( '1C1 6' i; 9 ---2 10 THE GrCETTE OF INDIA: ITXTRAORDINARY PART II-SEC. 1(ii)1
+2. 3jIT:7; T.T'T. T. MT:-a %TT rft mfr ltir T•7 -1-71; -
+4. 71777 fr-C Tr, tT7
+1. 3-2 4. rt? ' it7Tk,T TT -7TE,1 7; 74i- 4741
+7. rt TTlizil" ikTPEFT 19-Trffr i 717 =7m-fin TT71 71-1-nti'1".i: 17, 7;ffi-1 ifiik9-79. 717 5T-ti.r afr 97 7Fr 3r7":1-1 tr: Tr;Ffr ;7177 711-717, 7 r 77197 "::t 77 FT "LT:TT f-T44"""ifT Tflit Fnm ,414-4T T 7-7-TrCIUT. 17f Tri ;-7177 T;1-' 7FTT;1., 7 FRIT t 1 If "tft' 1,741.;, 17(71 r. TV.;x- 7:Tt: 71, t I 74471 T;- 7-2,7;. Tr7 '71-;1:7 7771.77;7 7tT77717 7; 'TT 7 -:7.4- 7-17:77 7: Cif:;-77-. 7: 7 Tr "TIT r777.17
+
+## Provision 77
+
+77. 7 7:7 77;PTh'!',' Tr °31 7'77 ' 7 5 •7 7.;4'‘-e77T:7: rt T. 7. • • -777-7,7 71:trt: t=tt f•: tl•-•:: • F.7f-:17 f.; tile-19114-:teritfsififi-ifi=t n fqin, - riZf. Ti: f F ' 4-;it. c C r ii if.;.: sf); 42.tiff! tifitfir zi tC.72.-T;.177 ' r.k rJl tt iTri -F fqi4friscqt fistitTiT4. r.:.tr KI; -: ( ) -;::. frft51-.-.Efft ‘..F. et cf-477T9 fkF 1 ctir fit-iftr I -77 ittft E(4 frit.icit '51 -477-ititte tttil( it-ttr 1,1144 ir -. (,u f: fT/. t ' ' - -: sistpelfitt.: Ti gi411itif TT; TI T 7rftfr f -fr; EN't tr-it mit -N:". 929(1:.).—In exercise of the powers court-- tbi "agent- means a person duly authorised by red by sub-section (1) read with clauses 41d1), (C) and part to psos;nt art application or a writ-
+(f) of sub-section (2) of section 35 of tile Administ- ten epic on in behalr before the Tribunal rative Tribunals Act, 1985 (13 of 1983); the Central tet "applicant: meims. a petsun making an ap-Gosernment hereby maker the following ruiec plication to the Tribunal under reeden 19;
+(d) Form' means a form specified in Appendix
+(1) Short title and commencement. 'A';
+(e) "Lcual vac:Mon-sr' shall have the tarns (11 There rules may be called the Andhra Pra-meaninc as is. asshmed to it in tle Adticea-desh Administrative: Tribunal (Procedure) ter Act, 1961 (25 of 1961); Rules, 1989. Leeal representative" to a person elm
+(2) They thrill come into;force or the date of -in law represents; the Estate of the deotea•ed; their publication in the clfiCial Gazette.
+(g) "Registrar" means in relation to the Tribu-
+(2) Definitions.—In these rules, unless the context nal the Registrar appointed to the Principal Bench and in relation to each of the other otherwise requires;— Benche ci the Tribunal shall mean the Re-
+(a) "Act" means the Administrative t Tribunals gistrar appoirred in the • particular Bench Act, 1985 (13 Of 1985); and include any.ofticer to whom the powers ly'vnt II- SEc.3i4P1 and functions ol the Registrar nary be dele-ttst sat Not sl:salrihg anything coatsinrd in gated under clauses (2) and (3)of fo ie 2 8; sub-ruhs CO to (3), the Tribeital may p er.
+(h) "Registry" means the Registry of the Tri- mit.-. than one person to jea n together bunal or at the Bench of the Tribunal as and file 3 single app leation if it is satis-the case may he; fied, having regard to the cause of action
+(i) "Section" means a see on of the Act; and the nature if odic(' phi:ed for, that the have a common interest in the tit "Transferred applicalion" means the suit at matter. other proceeding which has been transfer-
+(h) Such permission may also he granted red to the Tribunal under suh-section to an association represematintt the persons or sub-section (2) of Section; desirous of ictininn In a single application
+(k) "Tribunal" means the Andhra Pradesh Ad- provided, however, that the application ministra th, e Tribunal established under sub- shall tat;lust: this chi siorade i caitgories ot section (2) of section 4 of the Act; persons cat whose behalf it has bc..tts hird.
+(1) thenords and expression used not defin- 5. PlicSniliiiiii end scrutiny of applications:--ed in these rules but defined in the Act shall have the same meanings respectively (I) -the Registrar oi the officer authorised by assigned to them in the Act. him under rule 4, shall endorse on every application the date on which it is present-
+
 ## Provision 3
 
 3. Language of the eibum,f—The language of the ed or deemed to have been presented under Tribunal shall be English: dial role and shall sisin the enifchsement.
@@ -30,15 +57,6 @@ Provided further that (a) a Bench may in its db-be defective and the defect noti
 Provided that where the number of ret pondents is more than five, the Registrar tit the applicant is posted fur the time belt a, or may p COhI the applicant to file the extra (ii) the cause of action has arisen, or copies of the application at the time of issue of LUiiCti to the respondents. the respondent or any of the respondents against;vtioni rclier is souitht, C: nil nurily resides:
 (4) The applicant. may attach to and present with his tip-pi:cat:Pa a receipt slip in Form
 Provided that the application may be filed with the II which than be signed by the Registrar Registrar of the Principal Bench and, subject to sec-or the Officer receiving, the application tii tion 25 of the Act, such application ma- be trano-behalf of the P.eginrar in of the ceetiltt or the mintles a t c i h g c.a W. led2ernt nt mitted to be heard and disocsed of by Lb Berch :;z the fte. VQll- --rt 3 <trr TTe,': 13
-
-## Provision 7
-
-7. Application fen—leteby application fled whit li. Service of notices and processes issued by the the Registrar shall be accompanied by a to of rupees lribunal fifty to be remitted either in the iwin of crnssed demand draft on a nationalised bank in favour of the ( 10 Any notice or excess to he issued by the Registrar of the concerned Bench and payable- at the I ribunai may be served by any of the id-main Branch of that book at the station wince the lowing mode e directed by the Tribunal:— seat of the aaid Bench is situate, or semi ted through Cif service by the panty himseli: a crossed Indian Postal Order dra'vn in fai,ou r Or the Regi:rar of the concerned Bench and pat able at the (ii) by hand delivery tDasti) through a process post otliee of the chnien where the said Bench situate: server registe:ett pest with acknowledgement
-Provided that when:. the Tribunal permits. a single due; or application to be flied, either by More than Olk per-son or by an Ass, elation, its fee rinabis he the; through the head of the ckpaitment con-rupees lifty ceined no, any one of the above modes.
-(2) Whelk notice issued by the fribunai is
-Provided further that x here the Ilribisual is satis-served by the party inniself by 'hand fied that an applicant is unable to pay the prescribed delivery' (Dasti), he shall file with the fee on ground of inciineactsi, it may exempt shun an Registry of tile Tribunal, the acknowledge-applicant from the payment of fee. ment, together with an affidavit of service. S. Contents of applieetheth•—(1; annhea ion (3) Notwithstanding anything contained in filed under rule 4 shall:et forth concisely under dis- sub-rule (I) the Tribunal may. taking into tinct heads the grounds for such application. Such account the number of respondents and grounds shall be numbered consecatheely. Every ap- their places of residence or work and other ptication. including any miscellaneous aoplicatien shall circmustances, direct that notice or time be typed in double space on one sick on thick paper application shall be served upon the res-of food quality. pondents in any other scanner, including any manner of substituted Service, as it
-(2) It shall not he neck sary ty present a separate appears to the Tribunal just and convenient. application to seek an interim. order ot direction it in original application the same is prayed for. is;) Nktsvithstanding anything done under sub-rule (1), the Tribunal ma s in its discretion.
-(3) An applicant may, subsequent to the filing of having regard to the nature and Ufl..“Cy OC an application under sec ion 15 of the Act, apply for the case, direct the service ed. the aotite an interim order or direction. Such an at:pi:cation on the Standing CetlilSCi n appointed as such shall, us far as possible, be in Form Ill. by the State Gooernment or any Depart-ment of the State Government,
 
 ## Provision 9
 
@@ -149,8 +167,4 @@ APPLICATION FOR THE REGISTRATION OF A CLERK cle 1 rk N is a m to e b o e f r e l
 (ii) Father's Name: (‘ ) "T.ww" 4 trrriz sraTr 4-7+-7 ufwita.
 (iii) Age and Date of Birth: (Tr) "grfErt-rrr" Mf!Avg srktr r Fit vr14-t-Kur
 (iv) Place of birth: Berff t
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 21]]
 

@@ -327,10 +327,6 @@ Explanation.—For the purpose of clause (a), “costs” means reasonable costs
 (iii) any administration fees of the institution supervising the arbitration, and
 (iv) any other expenses incurred in connection with the arbitral proceedings and the arbitral award.
 
-**Citation candidates**
-
-- [[Provisions/central/1978-the-interest-act-9261ab5e40-a48bf6f90d60#Provision 2]]
-
 ## Provision 31A
 
 31A. Regime for costs.—(1) In relation to any arbitration proceeding or a proceeding under any of the provisions of this Act pertaining to the arbitration, the Court or arbitral tribunal, notwithstanding anything contained in the Code of Civil Procedure,1908 (5 of 1908), shall have the discretion to determine—

@@ -11,12 +11,6 @@ Original: [[Statutes/maharashtra/1961-maharashtra-the-maharashtra-fisheries-act-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.— (1) This Act may be called the Maharashtra Fisheries Act, 1960.
-(2) It extends to the whole of the State of Maharashtra.
-(3) It shall come into force on such date as the State Government may, by notification in the Official Gazette, appoint.
-
 ## Provision 2
 
 2. Definitions.— In this Act, unless the context otherwise requires,—

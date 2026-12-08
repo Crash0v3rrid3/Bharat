@@ -39,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (o) “Unaided Private Professional Educational Institution” means a Private Professional Educational Institution, not being an Aided Private Professional Educational Institution;
 (p) “University” means the Maharashtra University of Health Sciences constituted under the Maharashtra University of Health Sciences Act, 1998 (Mah. X of 1999), or any other University constituted or deemed to have been constituted under the Maharashtra Universities Act, 1994 (Mah. XXXV of 1994), but does not include any institution declared to be Deemed University under section 3 of the University Grants Commission Act, 1956 (3 of 1956).
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 3
 
 3. Applicability.— This Act shall apply to all private Professional Educational Institutions in the State, excluding the Minority Educational Institutions. Nomadic Tribes and Other Backward Classes) Act, 2006

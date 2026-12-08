@@ -24,10 +24,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) "Financial establishment" means an individual, an association of individuals, firm or company incorporated under the Companies Act, 1956 ( I of 1956) receiving deposits under any scheme or arrangement or in any other manner but does not include, Corporation or Co-operative Society owned or controlled by the State Government or the Central Government, or Banking Company as defined under Section 5 of the Banking Regulation Act, 1949 (No. IO of 1949).
 (i) "Fraudulent default" means any financial establishment, which fraudulently defaults any repayment of deposits on maturity and/or any benefit in the form of interest, bonus, profit or dues in any other form as promised or on maturity or fraudulently fails to render services as assured against the deposit. 0) "Special Court" means the special court constituted under Section 4 of the Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 3
 
 3. Act not in derogation of any law.—The provisions of the Act shall be in addition to and not in derogation of any other law for the time being in force.

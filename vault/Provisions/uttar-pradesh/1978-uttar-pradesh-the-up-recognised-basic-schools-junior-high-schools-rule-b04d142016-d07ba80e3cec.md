@@ -11,6 +11,30 @@ Original: [[Statutes/uttar-pradesh/1978-uttar-pradesh-the-up-recognised-basic-sc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 5
+
+5. Eligibility for appointment. - No person shall be appointed as Headmaster or Assistant Teacher in substantive capacity in any recognised school, unless -
+(a) he possesses the minimum qualifications prescribed for such post;
+(b) he is recommended for such appointment by the Selection Committee.
+
+## Provision 6
+
+6. Disqualification. - (1) No person who is related to any member of the Management shall be appointed as Headmaster or Assistant Teacher of a recognised school.
+(2) For the purposes of this rule, a person shall be deemed to be related if he is related to such member in any one of the following ways, namely -
+(i) Father or mother;
+(ii) Grandfather, grandmother;
+(iii) Father-in-law, mother-in-law;
+(iv) Uncle, aunt, maternal uncle, maternal aunt;
+(v) Son, daughter, son-in-law, daughter-in-law;
+(vi) Brother, sister;
+(vii) Grandson, grand-daughter;
+(viii) Husband, wife;
+(ix) Nephew, niece;
+(x) Cousin;
+(xi) Wife's brother, or wife's sister, wife's brother's wife, sister's husband;
+(xii) Husband's brother, husband's brother's wife;
+(xiii) Brother's or cousin's wife.
+
 ## Provision 7
 
 7. Advertisement of vacancy. –
@@ -79,8 +103,14 @@ Provided that if two or maore candidates having the same date of birth then the 
 (a) On receipt of communication of approval from the District Basic Education Officer the appointment letter shall be sent under the signature of the manager by registered post to the selected candidate.
 (b) The appointment letter shall clearly specify the name of post, the pay scale and the nature of appointment, whether permanent or temporary, and shall also specify that if the candidate does not join within 15 days rrom the date of receipt of the appointment letter his appointment shall be cancelled.
 (c) A copy of the appointment letter shall also be sent to the District Basic Education Officer.
+
+## Provision 12
+
 12. Confirmation. - (1) The appointment of every Headmaster or Assistant Teacher, as the case may be, of a recognised school, not being an appointment under Rule 20 shall, in the first instance, be on probation of one year, which may be extended for further period not exceeding one year.
 (2) If the service of Headmaster or teacher of a recognised school are not terminated before the expiry of the period or the extended period of probation, as the case may be, he shall be deemed to have been automatically confirmed on the expiry of such period.
+
+## Provision 13
+
 13. Increments. - No annual increment in salary shall be admissible during the period of probation to a Headmaster or Assistant Teacher of a recognised school:
 Provided that if he is confirmed or is deemed to have been confirmed at the expiry of the period of probation, he shall be paid arrears of such increments as might have been payable to him during such period.
 
@@ -92,8 +122,17 @@ Provided that if he is confirmed or is deemed to have been confirmed at the expi
 1. Except with the written approval of District Basic Education Officer, suspension of Headmaster or Assistant teacher of a recognized school may not be effective after 60 days.
 2. No Headmaster or Assistant Teacher of a recognised school may be removed or dismissed from service or subjected to any deduction in emoluments except with the prior approval in writing of the District Basic Education Officer:
 Provided that in the case of the Headmaster or an Assistant Teacher of a minority institution the approval of the District Basic Education Officer shall not be necessary.
+
+## Provision 16
+
 16. Applicability of Rule in Relation to Disciplinary proceeding. - In respect of disciplinary proceedings and the punishment to be inflicted in such proceedings a Headmaster or Assistant Teacher, as the case may be, of a recognised school shall be governed by the rules applicable to Headmaster and Assistant Teacher of a Basic School established or maintained by the Board.
+
+## Provision 17
+
 17. Leave. - Leave to a Headmaster or Assistant Teacher of a recognised school will be admissible at the same rate as is admissible to such employees of Private Higher Secondary Schools of the State.
+
+## Provision 18
+
 18. Transfer. - (1) A Permanent Headmaster or Assistant Teacher of a Aided Junior High School may, on an application in this behalf, be transferred to another Aided Junior High School in which he may be lawfully employed under these rules or A Permanent Headmaster or Assistant Teacher of a Non Aided Junior High School may, on application in this behalf, be transferred to another Non Aided Junior High School in which he may be lawfully employed under these rules.
 (2) Such application shall be given by the Headmaster or Assistant Teacher, as the case may be, to the District Basic Education Officer through the Manager of the school from which the transfer is sought.
 (3) The Manager shall along with the application for transfer, forward copies of service book and character roll of such Headmaster or Assistant Teacher, as the case may be, to the District Basic Education Officer.
@@ -102,6 +141,9 @@ Provided that in the case of the Headmaster or an Assistant Teacher of a minorit
 (i) The District Basic Education Officer in case of transfer from one Aided Junior High School to another Aided Junior High School and Non Aided Junior High School to another Non Aided Junior High School within the District;
 (ii) The Regional Assitant Director (Basic) of Education in case of transfer from one Aided Junior High School to another Aided Junior High School and Non Aided Junior High School to another Non Aided Junior High School situated in different Districts but within the same division;
 (iii) Additional Director (Basic), U.P., Prayagraj, in case of transfer from one Aided Junior High School to another Aided Junior High School and Non Aided Junior High School to another Non Aided Junior High School situated in different divisions.
+
+## Provision 19
+
 19. Provident Fund. - Provident Fund shall be payable by the Management of a recognised school to every Headmaster or teacher employed in such school in accordance with the scheme applicable to aided institutions as laid down in Appendix 8 of the Education Code (1958 Edition).
 20. Omitted.
 21. Reservations-Reservation for the candidates belonging to the Scheduled Castes, Scheduled Tribes, Backward Classes, dependants of freedom-fighters, ex-servicemen and other categories shall be in accordance with the Uttar Pradesh Act and the orders of the State Government in force at the time of recruitment.

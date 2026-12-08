@@ -31,11 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF THE COUNCIL
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 3
 
 3. Establishment of the Council.—(1) With effect from such date as the Central Government may, by notification in the Official Gazette, appoint, there shall be established a Council by the name of the All India Council for Technical Education.

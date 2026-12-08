@@ -60,17 +60,9 @@ Provided that there shall be a preliminary publication of such electoral roll af
 Explanation L—The expression "qualifying date" shall mean such date as the State Government may by notification specify for the purposes of this Act.
 Explanation IL—The expression "ordinarily resident" shall have the same meaning as assigned to it in section 20 of the Representation of the People Act, 1950.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
-
 ## Provision 31
 
 31. Disqualifica- tion for registration in an electoral roll.—The disqualifications for registration in an electoral roll for a municipal area shall be the same as provided in section 16 of the Representation of the People Act, 1950. 225 West Ben. Act (Part IL—The Municipal Areas.—Chapter IV.—Election of Councillors—Sections 32-34.)
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
 
 ## Provision 32
 
@@ -2137,10 +2129,6 @@ Provided that no proceedings for the recovery of any such sum under this section
 (2) Every such suit shall be commenced within four months next after tt e accrual of the cause of action, and the plaint therein shall contain a statement that a notice has been delivered or left as required by sub-section (1).
 (3) If the municipal authority at the office of which, or the officer or the other employee of the Municipality or the person acting under the direction of any municipal authority or any officer or other employee of the Municipality at the office or the residence of whom, a notice has been delivered or left under sub-section (1), satisfies the court having jurisdiction that the relief claimed was tendered to the plaintiff before the institution of the suit, the suit shall be dismissed. 377 West Ben. Act (Part X.—Powers, Procedures, Penalties and Savings.—Chapter XXVL— Procedure.—L Legal proceedings.—Section 408.— J. Power and duties of Police-officers.—Section 409.)
 (4) Nothing in the foregoing provisions of this section shall apply to any suit instituted under section 38 of the Specific Relief Act, 1963.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
 
 ## Provision 408
 

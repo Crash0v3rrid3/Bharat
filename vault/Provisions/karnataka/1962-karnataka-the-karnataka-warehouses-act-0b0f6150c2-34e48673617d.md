@@ -252,7 +252,3 @@ SCHEDULE See section 2(c) (GOODS TO WHICH THIS ACT APPLIES) I. Fibres,-
 (1) Coriander, (2) Chillies, (3) Turmeric, (4) Garlic, (5) Ginger, (6) Cummin, (7) Tamarind, (8) Cardamom, (9) Pepper, (10) Soapnut, (11) Areca, (12) Coffee. XII. Cattle fodder. XIII. Tobacco. XIV. Fertilisers.
 NOTIFICATION Bangalore, dated 6th August, 1969 No. DPC 49 CWH 69. S.O. 1683.—In exercise of the powers conferred by sub-section (3) of Section 1 of the Mysore Warehouses Act, 1961 (Mysore Act No. 11 of 1962), the Government of Mysore hereby appoints the 1st day of September, 1969, as the date on which the said Act shall come into force. By Order and in the name of the Governor of Mysore, (N. J. GOREPEERZADE) Deputy Secretary to Government. (Published in the Karnataka Gazette, dated 14th August 1969, PART IV—2C (ii) at page. 4048.)
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-

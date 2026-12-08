@@ -199,6 +199,9 @@ Provided that the post of officers of the Board, may be filled up by deputation 
 (e) Conduct of examination, Publication of Press Communiques, Preparation and publication of result.
 (f) Matters related to scrutiny and correction/publication of pending result.
 (g) Such other functions as decided by the Board from time to time.
+
+## Provision 18
+
 18. Functions of other officers of the Board. -
 (1) The functions of Director (Academics), Chief Vigilance Officer and Director (Information Technology) shall be as follows: -
 (i) Director (Academics) - Director (Academics) shall be the head of the Academic wing and he would be responsible for ensuring that affiliation of institutions for Secondary, Senior Secondary and other training courses are granted in accordance with the provisions of the Act. He would recommend and review the curriculum and syllabus. He shall discharge such other duties and functions as decided by the Board from time to time.
@@ -298,6 +301,9 @@ Provided that the courses of studies shall be in such groups and in accordance w
 28. The aims and objects of Secondary/Senior Secondary School/Other Miscellaneous Examinations.–The Secondary/Senior Secondary School/Miscellaneous other Examinations to be conducted by the Board shall aim at testing the competence and accomplishment of such candidates and preparedness for absorption in different vocations or services and/or their suitability for receiving higher education.
 CHAPTER-V
 REGIONAL OFFICES
+
+## Provision 29
+
 29. Regional Offices of the Board.-
 (1) In addition to the headquarter of Board at Patna, there shall be regional offices of the Board at different places as per decision of the Board.
 (2) The regional offices of the Board shall also accept the applications regarding students/candidate’s grievances and shall take steps for their redressal.

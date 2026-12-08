@@ -242,10 +242,6 @@ Provided that no such prosecution, civil or criminal, shall be instituted except
 
 39. Public Servants.—All members of the Meghalaya Fire and Emergency Service under this Act shall be deemed to be public servant s as defined under Section 21 of the Indian Penal Code (Act No.45 of I860) and clause (c) of section 2 of the Prevention of Corruption Act, 1988.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 40
 
 40. Fire and Emergency Service personnel always on duty.—(1) The personnel of the service who are not on leave or under suspension shall, for all purposes of this Act, be considered to be always on duty and may at any time be deployed in any part of the State.

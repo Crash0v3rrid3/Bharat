@@ -170,10 +170,6 @@ Provided that the provisions of this section shall not apply to a dealer unless�
 Provided that any dues exempt from attachment in execution of a decree of a civil court under section 60 of the Code of Civil Procedure, of. 1908, shall be exempt from any payment required to be made under this section.
 Explanation.—For the purposes of this section, "dealer" shall include a casual trader, transporter, owner or lessee of warehouse, person or owner of goods for whom or on whose account money is demanded for payment of tax, penalty or interest under this section.
 
-**Citation candidates**
-
-- [[Statutes/arunachal-pradesh/1913-arunachal-pradesh-the-bengal-public-demands-recovery-act-9e7a4f3e06-9898599c8fff]]
-
 ## Provision 62
 
 62. Maintenance of accounts, records. etc.—(1) Every registered dealer or a dealer on whom a notice has been served to furnish return under sub-section (3) of section 30 shall maintain and keep a true and up to date account of the value of goods purchased or manufactured or sold by him or goods held by him in stock, and, in addition to the books of accounts that a dealer maintains or keeps for the purposes referred to in this sub-section, he shall maintain and keep such registers or accounts in such form as may be prescribed.
@@ -275,10 +271,6 @@ Provided that the provisions of this sub-section shall not apply where the trans
 (1) or sub-section (2), it shall be presumed that the movement of the goods as aforesaid has been caused otherwise than by a sale in the course of inter-State trade and commerce within the meaning of section 3, or in the course of import or export within the meaning of section 5, of the Central Sales Tax Act, 1956, or otherwise than by way of transfer of goods to agent, principal or branch of the owner or consignor of such goods within the meaning of section 6A of that Act and that the sale of such goods has been made in West Bengal and there has been an attempt to evade the tax payable theron under this Act.
 (4) Upon such presumption as aforesaid, the movement of the goods as aforesid from West Bengal shall remain suspended till the requirement of the provisions of sub-section (2) are complied with.
 (5) If the State Government is, at any time, of the opinion that it would be in the public interest so to do, it may, by notification, exempt from such date, for such period, and subject to such conditions, as may be specified therein, any class or classes of transporter carrying any class or classes of goods referred to in sub-section (I) from carrying the declaration referred to in that sub-section.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 83
 
@@ -492,10 +484,6 @@ SCHEDULE I (See section 24.) Goods on sale of which no tax is payable Serial Des
 43. Glass chimney, other than chimney for use in gas light and petromax light.
 44. Hurricane lantern and kerosene lamp.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 45
 
 45. Handloom woven—
@@ -534,12 +522,11 @@ SCHEDULE I (See section 24.) Goods on sale of which no tax is payable Serial Des
 (b) Dictaphone, electro-magnetic recording tape (excluding cassette tape, whether recorded or not). 560 XLIX of 1994. (Schedule IV) Serial(cid:9) Description of No.(cid:9) goods
 (1)(cid:9) (2)
 71. Refrigerator.
+
+## Provision 72
+
 72. Shaving set, safety razor, razor blade, razor cartridge and shaving brush. - of.(cid:9) 73. Ship liable to be registered under the Merchant Shipping Act, 1958, all types of tugs, floating docks, floating cranes, dredgers and barges.
 74. Shoe-polish including shoe-wax, cream and whitener.
-
-**Citation candidates**
-
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 3]]
 
 ## Provision 1
 

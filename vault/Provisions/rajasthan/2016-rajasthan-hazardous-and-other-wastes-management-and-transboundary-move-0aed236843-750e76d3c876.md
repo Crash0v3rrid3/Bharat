@@ -11,6 +11,22 @@ Original: [[Statutes/rajasthan/2016-rajasthan-hazardous-and-other-wastes-managem
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) These rules may be called the Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Application. - These rules shall apply to the management of hazardous and other wastes as specified in the Schedules to these rules but shall not apply to -
+(a) waste-water and exhaust gases as covered under the provisions of the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974) and the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981) and the rules made thereunder and as amended from time to time;
+(b) wastes arising out of the operation from ships beyond five kilometres of the relevant baseline as covered under the provisions of the Merchant Shipping Act, 1958 (44 of 1958) and the rules made thereunder and as amended from time to time; 1
+(c) radio-active wastes as covered under the provisions of the Atomic Energy Act, 1962 (33 of 1962) and the rules made thereunder and as amended from time to time;
+(d) bio-medical wastes covered under the Bio-Medical Wastes (Management and Handling) Rules, 1998 made under the Act and as amended from time to time; and
+(e) wastes covered under the Municipal Solid Wastes (Management and Handling) Rules, 2000 made under the Act and as amended from time to time. Definitions. - (1) In these rules, unless the context otherwise requires,-
+1. “Act” means the Environment (Protection) Act, 1986 (29 of 1986);
+2. “actual user” means an occupier who procures and processes hazardous and other waste for reuse, recycling, recovery, pre-processing, utilisation including co-processing;
+
 ## Provision 3
 
 3. “authorisation” means permission for generation, handling, collection, reception, treatment, transport, storage, reuse, recycling, recovery, pre—processing, utilisation including co—processing and disposal of hazardous wastes granted under sub-rule (2) of rule 6;
@@ -19,26 +35,8 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 6. “Central Pollution Control Board” means the Central Pollution Control Board constituted under sub-section (1) of section 3 of the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974);
 7. “common treatment, storage and disposal facility” means a common facility identified and established individually orjointly or severally by the State Government, occupier, operator of a facility or any association of occupiers that shall be used as common facility by multiple occupiers or actual users for treatment, storage and disposal of the hazardous and other wastes;
 
-**Citation candidates**
+## Provision 4
 
-- [[Statutes/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5]]
-
-## Provision 10
-
-10. “disposal” means any operation which does not lead to reuse, recycling, recovery, utilisation including co—processing and includes physico-chemical treatment, biological treatment, incineration and disposal in secured landfill; “export”, with its grammatical variations and cognate expressions, means taking out of India to a place outside India; “exporter” means any person or occupier under the jurisdiction of the exporting country who exports hazardous or other wastes, including the country which exports hazardous or other waste; “environmentally sound management of hazardous and other wastes” means taking all steps required to ensure that the hazardous and other wastes are managed in a manner which shall protect health and the environment against the adverse effects which may result from such waste; “environmentally sound technologies” means any technology approved by the Central Government from time to time; “facility” means any establishment wherein the processes incidental to the generation, handling, collection, reception, treatment, storage, reuse, recycling, recovery, pre-processing, co-processing, utilisation and disposal of hazardous and, or, other wastes are carried out; “Form” means a form appended to these rules; “hazardous waste” means any waste which by reason of characteristics such as physical, chemical, biological, reactive, toxic, flammable, explosive or corrosive, causes danger or is likely to cause danger to health or environment, whether alone or in contact with other wastes or substances, and shall include -
-(i) waste specified under column (3) of Schedule I;
-(ii) waste having equal to or more than the concentration limits specified for the constituents in class A and class B of Schedule II or any of the characteristics as specified in class C of Schedule II; and
-(iii) wastes specified in Part A of Schedule III in respect of import or export of such wastes or the wastes not specified in Part A but exhibit hazardous characteristics specified in Part C of Schedule III; “import”, with its grammatical variations and cognate expressions, means bringing into India from a place outside India; “importer” mean any person or occupier who imports hazardous or other waste; “manifest” means transporting document prepared and signed by the sender authorised in accordance with the provisions of these rules; “occupier” in relation to any factory or premises, means a person who has, control over the affairs of the factory or the premises and includes in relation to any hazardous and other wastes, the person in possession of the hazardous or other “operator of disposal facility” means a person who owns or operates a facility for collection, reception, treatment, storage and disposal of hazardous and other wastes; “other wastes” means wastes specified in Part B and Part D of Schedule III for import or export and includes all such waste generated indigenously within the country; “pre—processing” means the treatment of waste to make it suitable for co-processing or recycling or for any further processing; “recycling” means reclamation and processing of hazardous or other wastes in an environmentally sound manner for the originally intended purpose or for other purposes; “reuse” means use of hazardous or other waste for the purpose of its original use or other use; “recovery” means any operation or activity wherein specific materials are recovered; “Schedule” means a Schedule appended to these rules; “State Government” in relation to a Union territory means, the Administrator thereof appointed under article 239 of the Constitution; “State Pollution Control Board” means the State Pollution Control Board constituted under section 4 of the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974) and includes, in relation to a Union territory, the Pollution Control Committee; “storage” mean storing any hazardous or other waste for a temporary period, at the end of which such waste is processed or disposed of; “transboundary movement” means any movement of hazardous or other wastes from an area under the jurisdiction of one country to or through an area under the jurisdiction of another country or to or through an area not under the jurisdiction of any country, provided that at least two countries are involved in the movement; “transport” means off-site movement of hazardous or other wastes by air, rail, road or “transporter” means a person engaged in the off-site transportation of hazardous or other waste by air, rail, road or water; “treatment” means a method, technique or process, designed to modify the physical, chemical or biological characteristics or composition of any hazardous or other waste so as to reduce its potential to cause harm; “used oil” means any oil-
-(i) derived from crude oil or mixtures containing synthetic 0“ including spent 0“, used engine 0“, gear 0“, hydraulic oil, turbine oi|, compressor 0“, industrial gear oi|, heat transfer 0“, transformer oil and their tank bottom sludges; and
-(ii) suitable for reprocessing, if it meets the specification laid down in Part A of Schedule V but does not include waste oil; “utilisation” means use of hazardous or other waste as a resource;
-38. “waste” means materials that are not products or by-products, for which the generator has no further use for the purposes of production, transformation or consumption.
-Explanation.- for the purposes of this clause,
-(i) waste includes the materials that may be generated during, the extraction of raw materials, the processing of raw materials into intermediates and final products, the consumption of final products, and through other human activities and excludes residuals recycled or reused at the place of generation; and
-(ii) by-product means a material that is not intended to be produced but gets produced in the production process of intended product and is used as such;
-39. “waste oil” means any oil which includes spills of crude oil, emulsions, tank bottom sludge and slop 0“ generated from petroleum refineries, installations or ships and can be used as fuel in furnaces for energy recovery, if it meets the specifications laid down in Part-B of Schedule V either as such or after reprocessing.
-(2) Words and expressions used in these rules and not defined but defined in the Act shall have the meanings respectively assigned to them in the Act.
-CHAPTER II
-PROCEDURE FOR MANAGEMENT OF HAZARDOUS AND OTHER WASTES
 4. Responsibilities of the occupier for management of hazardous and other wastes.-
 (1) For the management of hazardous and other wastes, an occupier shall follow the following steps, namely:-
 (a) prevention;
@@ -55,10 +53,6 @@ PROCEDURE FOR MANAGEMENT OF HAZARDOUS AND OTHER WASTES
 (a) contain contaminants and prevent accidents and limit their consequences on human beings and the environment; and
 (b) provide persons working in the site with appropriate training, equipment and the information necessary to ensure their safety.
 
-**Citation candidates**
-
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 4]]
-
 ## Provision 5
 
 5. Responsibilities of State Government for environmentally sound management of hazardous and other wastes. — (1) Department of Industry in the State or any other government agency authorised in this regard by the State Government, to ensure earmarking or allocation of industrial space or shed for recycling, pre-processing and other utilisation of hazardous or other waste in the existing and upcoming industrial park, estate and industrial clusters;
@@ -68,6 +62,9 @@ PROCEDURE FOR MANAGEMENT OF HAZARDOUS AND OTHER WASTES
 (c) undertake industrial skill development activities for the workers involved in recycling, pre-processing and other utilisation;
 (d) undertake annua| monitoring and to ensure safety and health of workers involved in recycling, pre-processing and other utilisation.
 (3) Every State Government may prepare integrated plan for effective implementation of these provisions and to submit annual report to the Ministry of Environment, Forest and Climate Change, in the Central Government.
+
+## Provision 6
+
 6. Grant of authorisation for managing hazardous and other wastes.- (1) Every occupier of the facility who is engaged in handling, generation, collection, storage, packaging, transportation, use, treatment, processing, recycling, recovery, pre-processing, co-processing, utilisation, offering for sale, transfer or disposal of the hazardous and other wastes shall be required to make an application in Form 1 to the State Pollution Control Board and obtain an authorisation from the State Pollution Control Board within a period of sixty days from the date of publication of these rules. Such application for authorisation shall be accompanied with a copy each of the following documents, namely:-
 (a) consent to establish granted by the State Pollution Control Board under the Water (Prevention and Control of Pollution) Act, 1974 (25 of 1974) and the Air (Prevention and Control of Pollution) Act, 1981 (21 of 1981);
 (b) Consent to operate granted by the State Pollution Control Board under the Water (Prevention and Control of Pollution) Act, 1974 (25 of 1974) and/or Air (Prevention and Control of Pollution) Act, 1981, (21 of 1981);
@@ -84,6 +81,9 @@ Provided that in the case of an application for renewal of authorisation, the St
 (6) The State Pollution Control Board shall maintain a register containing particulars of the conditions imposed under these rules for management of hazardous and other wastes and it shall be open for inspection during office hours to any interested or affected person.
 (7) The authorised actual user of hazardous and other wastes shall maintain records of hazardous and other wastes purchased in a passbook issued by the State Pollution Control Board along with the authorisation.
 (8) Handing over of the hazardous and other wastes to the authorised actual user shall be only after making the entry into the passbook of the actual user.
+
+## Provision 7
+
 7. Power to suspend or cancel an authorisation.- (1) The State Pollution Control Board, may, if in its opinion the holder of the authorisation has failed to comply with any of the conditions of the authorisation or with any provisions of the Act or these rules and after giving him a reasonable opportunity of being heard and after recording reasons thereof in writing cancel or suspend the authorisation issued under rule 6 for such period as it considers necessary in the public interest.
 (2) Upon suspension or cancellation of the authorisation, the State Pollution Control Board may give directions to the person whose authorisation has been suspended or cancelled for the safe storage and management of the hazardous and other wastes, and such occupier shall comply with such directions.
 
@@ -94,10 +94,13 @@ Provided that in the case of an application for renewal of authorisation, the St
 Provided, if trial run has been conducted for particular waste with respect to particular utilisation and compliance to the environmental standards has been demonstrated, authorisation may be granted by the State Pollution Control Board with respect to the same waste and utilisation, without need of separate trial run by Central Pollution Control Board and such cases of successful trial run, Central Pollution Control Board shall intimate all the State Pollution Control Board regarding the same.
 (3) No tria| runs shall be required for co-processing of waste in cement plants for which guidelines by the Central Pollution Control Board are already available; however, the actual users sha|| ensure compliance to the standards notified under the Environment (Protection) Act,1986 (29 of 1986), for cement plant with respect to co-processing of waste:
 Provided that till the time the standards are notified, the procedure as applicable to other kind of utilisation of hazardous and other waste, as enumerated above shall be followed.
-10. Standard Operating Procedure or guidelines for actual users.- The Ministry of Environment, Forest and Climate Change or the Central Pollution Control Board may issue guidelines or standard operating procedures for environmentally sound management of hazardous and other wastes from time to time.
-CHAPTER III
-IMPORT AND EXPORT OF HAZARDOUS AND OTHER WASTES
+
+## Provision 11
+
 11. Import and export (transboundary movement) of hazardous and other wastes.- The Ministry of Environment, Forest and Climate Change shall be the nodal Ministry to deal with the transboundary movement of the hazardous and other wastes in accordance with the provisions of these rules.
+
+## Provision 12
+
 12. Strategy for Import and export of hazardous and other wastes.- (1) No import of the hazardous and other wastes from any country to India for disposal shall be permitted.
 (2) The import of hazardous and other wastes from any country shall be permitted only for recycling, recovery, reuse and utilisation including co-processing.
 (3) The import of hazardous waste in Part A of Schedule ”I may be allowed to actual users with the prior informed consent of the exporting country and shall require the permission of the Ministry of Environment, Forest and Climate Change.
@@ -106,6 +109,9 @@ IMPORT AND EXPORT OF HAZARDOUS AND OTHER WASTES
 (6) No import of the hazardous and other wastes specified in Schedule VI shall be permitted.
 (7) The export of hazardous and other wastes from India listed in Part A and Part B of Schedule III and Schedule VI shall be with the permission of Ministry of Environment, Forest and Climate Change. In case of applications for export of hazardous and other waste listed in Part A of Schedule III and Schedule VI, they shall be considered on the basis of prior informed consent of the importing country.
 (8) The import and export of hazardous and other wastes not specified in Schedule III, but exhibiting the hazardous characteristics outlined in Part C of Schedule I” shall require prior written permission of the Ministry of Environment, Forest and Climate Change before it is imported to or exported from India, as the case may be.
+
+## Provision 13
+
 13. Procedure for import of hazardous and other wastes.- (1) Actual users intending to import or transit for transboundary movement of hazardous and other wastes specified in Part A and Part B of Schedule ”I shall apply in Form 5 along with the documents listed therein, to the Ministry of Environment, Forest and Climate Change for the proposed import together with the prior informed consent of the exporting country in respect of Part A of Schedule III waste, and shall send a copy of the application, simultaneously, to the concerned State Pollution Control Board for information and the acknowledgement in this respect from the concerned State Pollution Control Board shall be submitted to the Ministry of Environment, Forest and Climate Change along with the application.
 (2) For the import of other wastes listed in Part D of Schedule III, the importer shall not require the permission of the Ministry of Environment, Forest and Climate Change. However, the importer shall furnish the required information as per Form 6 to the Customs authorities, accompanied with the following documents in addition to those listed in Schedule VIII, wherever applicable. For used electrical and electronic assemblies listed at serial numbers 4 (e) to 4(i) of Schedule V||| (Basel No. B1110), there is no specific requirement of documentation under these rules:
 (a) the import license from Directorate General of Foreign Trade, if applicable;
@@ -123,12 +129,18 @@ IMPORT AND EXPORT OF HAZARDOUS AND OTHER WASTES
 (8) The importer of the hazardous and other wastes shall file an annual return in Form 4 to the State Pollution Control Board on or before the 30th day of June following the financial year to which that return relates.
 (9) Samples of hazardous and other wastes being imported for testing or research and development purposes up to 1000 gm or 1000 ml shall be exempted from need of taking permission for import under these rules.
 (10) The Port and Customs authorities shall ensure that shipment is accompanied with the movement document as given in Form 6 and the test report of analysis of the waste, consignment, wherever applicable, from a laboratory accredited or recognised by the exporting country. In case of any doubt, the customs may verify the analysis.
+
+## Provision 14
+
 14. Procedure for Export of hazardous and other wastes from India.- (1) Any occupier intending to export waste specified in Part A of Schedule III, Part B of Schedule III and Schedule VI, shall make an application in Form 5 along with insurance cover to the Ministry of Environment, Forest and Climate Change for the proposed transboundary movement of the hazardous and other wastes together with the prior informed consent in writing from the importing country in respect of wastes specified in Part A of Schedule III and Schedule VI.
 (2) On receipt of an application under sub-rule (1), the Ministry of Environment, Forest and Climate Change may give permission for the proposed export within a period of sixty days from the date of submission of complete application and may impose such conditions as it may consider necessary.
 (3) The Ministry of Environment, Forest and Climate Change sha|| fonNard a copy of the permission granted under sub-rule (2) to the State Pollution Control Board of the State where the waste is generated and the Pollution Control Board of the State where the port of export is located and the concerned Port and Customs authorities for ensuring compliance of the conditions of the export permission.
 (4) The exporter shall ensure that no consignment is shipped before the prior informed consent is received from the importing country, wherever applicable.
 (5) The exporter shall also ensure that the shipment is accompanied with movement document in Form 6.
 (6) The exporter of the hazardous and other wastes shall maintain the records of the hazardous or other waste exported by him in Form 3 and the record so maintained shall be available for inspection.
+
+## Provision 15
+
 15. Illegal traffic.- (1) The export and import of hazardous or other wastes from and into India, respectively shall be deemed illegal, if,-
 (i) it is without permission of the Central Government in accordance with these rules; or
 (ii) the permission has been obtained through falsification, mis-representation or fraud; or
@@ -138,6 +150,9 @@ IMPORT AND EXPORT OF HAZARDOUS AND OTHER WASTES
 (3) In case of illegal import of hazardous or other waste, where the importer is not traceable then the waste either can be sold by the Customs authority to any user having authorisation under these rules from the concerned State Pollution Control Board or can be sent to authorised treatment, storage and disposal facility.
 CHAPTER - IV
 TREATMENT, STORAGE AND DISPOSAL FACILITY FOR HAZARDOUS AND OTHER WASTES
+
+## Provision 16
+
 16. Treatment, storage and disposal facility for hazardous and other wastes.- (1) The State Government, occupier, operator of a facility or any association of occupiers sha|| individually or jointly or severally be responsible for identification of sites for establishing the facility for treatment, storage and disposal of the hazardous and other waste in the State.
 (2) The operator of common facility or occupier of a captive facility, shall design and set up the treatment, storage and disposal facility as per technical guidelines issued by the Central Pollution Control Board in this regard from time to time and shall obtain approval from the State Pollution Control Board for design and layout in this regard.
 (3) The State Pollution Control Board shall monitor the setting up and operation of the common or captive treatment, storage and disposal facility, regularly.
@@ -145,8 +160,14 @@ TREATMENT, STORAGE AND DISPOSAL FACILITY FOR HAZARDOUS AND OTHER WASTES
 (5) The operator of common facility or occupier of a captive facility shall maintain records of hazardous and other wastes handled by him in Form 3.
 (6) The operator of common facility or occupier of a captive facility shall file an annual return in Form 4 to the State Pollution Control Board on or before the 30th day of June following the financial year to which that return relates. 12
 CHAPTER - V PACKAGING, LABELLING, AND TRANSPORT OF HAZARDOUS AND OTHER WASTES.
+
+## Provision 17
+
 17. Packaging and Labelling.- (1) Any occupier handling hazardous or other wastes and operator of the treatment, storage and disposal facility shall ensure that the hazardous and other wastes are packaged in a manner suitable for safe handling, storage and transport as per the guidelines issued by the Central Pollution Control Board from time to time. The labelling shall be done as per Form 8.
 (2) The label shall be of non-washable material, weather proof and easily visible.
+
+## Provision 18
+
 18. Transportation of hazardous and other wastes.- (1) The transport of the hazardous and other waste shall be in accordance with the provisions of these rules and the rules made by the Central Government under the Motor Vehicles Act, 1988 and the guidelines issued by the Central Pollution Control Board from time to time in this regard.
 (2) The occupier shall provide the transporter with the relevant information in Form 9, regarding the hazardous nature of the wastes and measures to be taken in case of an emergency and shall label the hazardous and other wastes containers as per Form 8.
 (3) In case of transportation of hazardous and other waste for final disposal to a facility existing in a State other than the State where the waste is generated, the sender shall obtain ‘No Objection Certificate’ from the State Pollution Control Board of both the States.
@@ -154,6 +175,9 @@ CHAPTER - V PACKAGING, LABELLING, AND TRANSPORT OF HAZARDOUS AND OTHER WASTES.
 (5) In case of transit of hazardous and other waste for recycling, utilisation including co-processing or disposal through a State other than the States of origin and destination, the sender shall give prior intimation to the concerned State Pollution Control Board of the States of transit before handing over the wastes to the transporter.
 (6) In case of transportation of hazardous and other waste, the responsibility of safe transport shall be either of the sender or the receiver whosoever arranges the transport and has the necessary authorisation for transport from the concerned State Pollution Control Board. This responsibility should be clearly indicated in the manifest.
 (7) The authorisation for transport shall be obtained either by the sender or the receiver on whose behalf the transport is being arranged.
+
+## Provision 19
+
 19. Manifest system (Movement Document) for hazardous and other waste to be used within the country only.- (1) The sender of the waste shall prepare seven copies of the manifest in Form 10 comprising of colour code indicated below and all seven copies shall be signed by the sender: 13 Copy number with Purpose colour code
 (1) (2) Copy (White) To be forwarded by the sender to the State Pollution Control Board after signing all the seven copies. Copy 2 (Yellow) To be retained by the sender after taking signature on it from the transporter and the rest of the five signed copies to be carried by the transporter. Copy 3 (Pink) To be retained by the receiver (actual user or treatment storage and disposal facility operator) after receiving the waste and the remaining four copies are to be duly signed by the receiver. Copy 4 (Orange) To be handed over to the transporter by the receiver after accepting waste. Copy 5 (Green) To be sent by the receiver to the State Pollution Control Board. Copy 6 (Blue) To be sent by the receiver to the sender. Copy 7 (Grey) To be sent by the receiver to the State Pollution Control Board of the sender in case the sender is in another State.
 (2) The sender sha|| fonNard copy 1 (white) to the State Pollution Control Board, and in case the hazardous or other wastes is likely to be transported through any transit State, the sender sha|| intimate State Pollution Control Boards of transit States about the movement of the waste.
@@ -163,15 +187,30 @@ CHAPTER - V PACKAGING, LABELLING, AND TRANSPORT OF HAZARDOUS AND OTHER WASTES.
 (6) The copy 7 (grey) shall only be sent to the State Pollution Control Board of the sender, if the sender is in another State.
 CHAPTER VI
 MISCELLANIOUS
+
+## Provision 20
+
 20. Records and returns.- (1) The occupier handling hazardous or other wastes and operator of disposal facility shall maintain records of such operations in Form 3.
 (2) The occupier handling hazardous and other wastes and operator of disposal facility shall send annual returns to the State Pollution Control Board in Form 4.
 (3) The State Pollution Control Board based on the annual returns received from the occupiers and the operators of the facilities for disposal of hazardous and other wastes shall prepare an annual inventory of the waste generated; waste recycled, recovered, utilised including co-processed; waste re-exported and waste disposed and submit to the Central Pollution Control Board by the 30th day of September every year. The State Pollution Control Board shall also prepare the inventory of hazardous waste generators, actual users, and common and captive 14 disposal facilities and shall submit the information to Central Pollution Control Board every two years.
 (4) The Central Pollution Control Board shall prepare the consolidated review report on management of hazardous and other wastes and fonNard it to the Ministry of Environment, Forest and Climate Change, along with its recommendations before the 30th day of December once in every year.
+
+## Provision 21
+
 21. Responsibility of authorities. - The authority specified in column (2) of Schedule VII shall perform the duties as specified in column (3) of the said Schedule subject to the provisions of these rules.
+
+## Provision 22
+
 22. Accident reporting. - Where an accident occurs at the facility of the occupier handling hazardous or other wastes and operator of the disposal facility or during transportation, the occupier or the operator or the transporter shall immediately intimate the State Pollution Control Board through telephone, e-mail about the accident and subsequently send a report in Form 11.
+
+## Provision 23
+
 23. Liability of occupier, importer or exporter and operator of a disposal facility.-
 (1) The occupier, importer or exporter and operator of the disposal facility shall be liable for all damages caused to the environment or third party due to improper handling and management of the hazardous and other waste.
 (2) The occupier and the operator of the disposal facility shall be liable to pay financial penalties as levied for any violation of the provisions under these rules by the State Pollution Control Board with the prior approval of the Central Pollution Control Board.
+
+## Provision 24
+
 24. Appeal.- (1) Any person aggrieved by an order of suspension or cancellation or refusal of authorisation or its renewal passed by the State Pollution Control Board may, within a period of thirty days from the date on which the order is communicated to him, prefer an appeal in Form 12 to the Appellate Authority, namely, the Environment Secretary of the State.
 (2) The Appellate Authority may entertain the appeal after expiry of the said period of thirty days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.
 (3) Every appeal filed under this rule shall be disposed of within a period of sixty days from the date of its filing.

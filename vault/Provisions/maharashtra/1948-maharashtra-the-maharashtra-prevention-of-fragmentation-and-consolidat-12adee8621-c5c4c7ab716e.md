@@ -88,10 +88,6 @@ Provided that, save as otherwise provided in section 31, the Collector may, upon
 Provided further that, save as otherwise provided in section 31, if a transaction of transfer or partition of land contrary to the provisions of this Act is regularised on the ground that the land would be used for any bona fide non-agricultural use, then failure to start such bona fide non-agricultural use within 5 years from the date of regularisation 1947: Bom. LXII Maharashtra Prevention of Fragmentation and 7 Consolidation of Holdings Act shall result in forfeiture of such land by the Collector. Such land thereafter shall be first offered to the holder or occupant of a neighbouring contiguous survey number or recognised sub-division of a survey number on payment of 50 per cent. of the market value of such land as per the prevailing Annual Statement of Rates and three-fourth of the amount so collected shall be paid to the defaulting person from whom such land was forfeited to the Government and the remaining one-fourth of the amount so collected shall be credited into the Government account. Where occupant of such neighbouring contiguous survey number or recognised sub-division refuses to purchase the fragment, the fragment shall be auctioned by the State Government and the proceeds thereof shall be divided between the defaulting person and the Government in the ratio of 3:1.
 Explanation.— For the purpose of this sub-section, the term “Annual Statement of Rates” shall mean the Annual Statement of Rates published under the provisions of the Bombay Stamp (Determination of True Market Value of Property) Rules, 1995 or any other Rules for the time being in force in this regard, prevalent in respect of the year in which the order of regularisation is issued by the Collector or the year in which such premium is paid, whichever is later..
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 10
 
 10. Transfer of fragment to Government.—(1) Any owner of a fragment may transfer it to the State Government on payment by the State Government of such compensation to persons possessing interest therein as the Collector may determine and thereupon the fragment shall vest absolutely in the State Government free from all encumbrances but no such fragment shall be transferred to the State Government unless it is first offered to the owner of a contiguous survey number or recognised sub-division of a survey number on payment of the compensation determined by the Collector as aforesaid and such owner has refused to purchase the fragment on payment of such compensation.
@@ -101,10 +97,6 @@ Explanation.— For the purpose of this sub-section, the term “Annual Statemen
 ## Provision 12
 
 12. Determination I of of compen- 1894. sation for purposes of section 10.—In determining the compensation for the purposes of section 10 the Collector shall have regard to the provisions of sub-section (1) of section 23 of the Land Acquisition Act, 1894. * * * * * H -8 Maharashtra Prevention of Fragmentation and 1947: Bom. LXII Consolidation of Holdings Act
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 13
 
@@ -124,10 +116,6 @@ CHAPTER III. Procedure for Consolidation.
 
 16. Scheme to provide for compensation.—(1) The scheme prepared by the Consolidation Officer shall provide for the payment of compensation to any owner who is allotted a holding of less market value than that of his original holding and for the recovery of compensation from any owner who is allotted a holding of greater market value than that of his original holding.
 (2) The amount of compensation shall be determined so far as practicable, in accordance with the provisions of sub-section (1) of section 23 of the Land Acquisition Act, 1894. * * * * * *
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 17
 
@@ -149,10 +137,6 @@ Provided that no claim for compensation on account of the extinction or diminuti
 (3) (a) Where no objections are received to the draft scheme published under sub-section (1) or to the amended draft scheme published under sub-section (2), such draft scheme or amended draft scheme. 1947: Bom. LXII Maharashtra Prevention of Fragmentation and 11 Consolidation of Holdings Act
 (b) Where objections are received to the said draft scheme or amended draft scheme but the Consolidation Officer does not consider it necessary to amend the said draft scheme or amended draft scheme, such draft scheme or amended draft scheme, together with objections and his remarks thereon.
 (c) Where objections are received to the said amended draft scheme and after considering the objections, the Consolidation Officer considers it necessary to amend further the amended draft scheme, such amended draft scheme as further amended together with the objections and his remarks thereon, shall be forwarded by the Consolidation Officer to the Settlement Commissioner for confirmation.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 20
 
@@ -252,10 +236,6 @@ Provided that, if such transfer is made in favour of a tenant in actual possessi
 31AB. (1) No transfer or sub-division of any land in contravention of section 31 as it stood immediately before the date of commencement of the Bombay Prevention of Fragmentation and Consolidation of Holdings (Amendment) Act, 1977, made on or after the 15th day of November 1965 and before the date of such commencement shall be deemed to be void or ever to have become void merely on the ground that such transfer or sub-division is effected in contravention of the provisions of that section as it stood before such commencement and shall be deemed to be valid if such transfer or sub-division is in accordance with the provisions of section 31 as substituted by the said Act.
 (2) For the purpose of this section, a certificate granted by the Collector, after holding such inquiry as he deems fit, that any transfer or sub-division of any land is valid under this section shall be final and conclusive evidence in that behalf. Any holder may apply to the Collector for such certificate.
 31A. If, after a scheme has come into force, it appears to the Settlement Commissioner that the scheme is defective on account of any clerical or arithmetical mistake or error arising therein from any accidental slip or omission, and he is satisfied that the correction of such mistake or error would not vary the scheme in any material particular, he may by order in writing correct such mistake or error and publish his order in the prescribed manner.
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
 
 ## Provision 32
 

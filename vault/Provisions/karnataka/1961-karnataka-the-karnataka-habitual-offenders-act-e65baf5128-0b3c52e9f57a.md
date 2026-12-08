@@ -120,6 +120,9 @@ CORRECTIVE TRAINING OF HABITUAL OFFENDERS
 15. Power to transfer from corrective settlement.—The State Government or any other officer authorised by it in this behalf, may, at any time, by order in writing direct any habitual offender, who may be in a corrective settlement, to be transferred to another corrective settlement.
 CHAPTER IV
 PENALTIES AND PROCEDURE
+
+## Provision 16
+
 16. Penalty for failure to comply with certain provisions of the Act.- A habitual offender, who, without lawful excuse, the burden of proving which shall lie upon him,-
 (a) fails to appear in compliance with a notice issued under section 4; or
 (b) intentionally omits to furnish any information required under that section, or furnishes as truth any information which he knows or has reason to believe to be false, or does not believe to be true; or
@@ -191,5 +194,4 @@ NOTIFICATION Bangalore, dated 30th June, 1969 No. HD 5 PRH 62 S.O. 1404.- In exe
 
 - [[Provisions/karnataka/1961-karnataka-the-karnataka-habitual-offenders-act-e65baf5128-0b3c52e9f57a#Provision 2]]
 - [[Provisions/karnataka/1961-karnataka-the-karnataka-habitual-offenders-act-e65baf5128-0b3c52e9f57a#Provision 3]]
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 

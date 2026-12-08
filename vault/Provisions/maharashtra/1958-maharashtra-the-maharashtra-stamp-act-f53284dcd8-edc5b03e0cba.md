@@ -59,10 +59,6 @@ Provided also that, where proceedings have been taken in respect of an instrumen
 Provided that notwithstanding anything contained in article 25 of Schedule I the duty on such last mentioned conveyance shall in no case be less than ten rupees.
 (5) Where a sub-purchaser takes an actual conveyance of the interest of the person immediately selling to him, which is chargeable with ad-valorem duty in respect of the market value of the property which is the subject matter of the conveyance and is duly stamped accordingly, any conveyance to be made afterwards to him in respect of the same property by the original seller shall be chargeable with a duty equal to that which would be chargeable on a conveyance for the market value of the property which is the subject matter of the conveyance or where such duty exceeds fifty rupees with a duty of fifty rupees. (E)—Duty by whom payable.
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-
 ## Provision 52B
 
 52B. Notwithstanding anything contained in sections 47, 50, 51 and Invalidation 52,—
@@ -142,10 +138,6 @@ Provided that, if State Government is satisfied that circumstances exists which 
 (4) Every rule made under this section shall be laid, as soon as may be, after it is made, before each House of the State Legislature while it is in session for a total period of thirty days, which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule, or both Houses agree that the rule should not be made, and notify such decision in the Official Gazette, the rule shall, from the date of publication of such notification, have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done or omitted to be done under that rule.
 70. (1) In determining the amount of duty payable, or of the allowance Rounding off to be made, under this Act, any fraction of ten paise equal to or exceeding five paise shall be rounded off to the next ten paise and fractions of less than or allowances five paise shall be disregarded.
 71. Publication of rules. (Deleted by Mah. 27 of 1985, s. 48.)
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 72
 

@@ -66,12 +66,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 MENTAL ILLNESS AND CAPACITY TO MAKE MENTAL HEALTHCARE AND TREATMENT DECISIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-rehabilitation-council-of-india-act-d26ecdcc0b-47ef26573328#Provision 3]]
-- [[Provisions/chandigarh/1973-chandigarh-the-homoeopathy-central-council-act-9b71726343-71c0ae9cb5a7#Provision 2]]
-- [[Provisions/maharashtra/1970-maharashtra-the-indian-medicine-central-council-act-c42642b438-9ac53e4193c1#Provision 2]]
-
 ## Provision 3
 
 3. Determination of mental illness.—(1) Mental illness shall be determined in accordance with such nationally or internationally accepted medical standards (including the latest edition of the International Classification of Disease of the World Health Organisation) as may be notified by the Central Government.
@@ -1031,13 +1025,6 @@ Provided further that where there is no provision for a psychiatric ward in the 
 (6) The appropriate Government shall setup mental health establishment in the medical wing of at least one prison in each State and Union territory and prisoners with mental illness may ordinarily be referred to and cared for in the said mental health establishment. 43
 (7) The mental health establishment setup under sub-section (5) shall be registered under this Act with the Central or State Mental Health Authority, as the case may be, and shall conform to such standards and procedures as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1900-the-prisoners-act-726284621c-23c0ac5ba126#Provision 30]]
-- [[Provisions/central/1950-the-air-force-act-9b80bd314c-a43ae0f3ac28#Provision 144]]
-- [[Provisions/central/1950-the-army-act-0f928169cf-9e1c72453312#Provision 145]]
-- [[Provisions/central/1957-the-navy-act-501434f8aa-81b9078714db#Provision 144]]
-
 ## Provision 104
 
 104. Persons in custodial institutions.—(1) If it appears to the person in-charge of a State run custodial institution (including beggars homes, orphanages, women's protection homes and children homes) that any resident of the institution has, or is likely to have, a mental illness, then, he shall take such resident of the institution to the nearest mental health establishment run or funded by the appropriate Government for assessment and treatment, as necessary.
@@ -1129,10 +1116,6 @@ Provided that before issuing any such notification, the State Government shall g
 (g) in sub-section (4) of section 94, reference to the period of “seventy-two hours” shall be construed as “one hundred twenty hours”.
 (2) The provisions of clauses (b) to (g) of sub-section (1) shall also apply to the States of Uttarakhand, Himachal Pradesh and Jammu and Kashmir* and the Union territories of Lakshadweep and Andaman and Nicobar Islands.
 (3) The provisions of this section shall cease to have effect on the expiry of a period of ten years from the commencement of this Act, except as respects things done or omitted to be done before such cesser, and upon such cesser section 6 of the General Clauses Act, 1897 (10 of 1897), shall apply as if this Act had then been repealed by a Central Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 115
 
@@ -1258,8 +1241,4 @@ Provided that no order shall be made under this section after the expiry of two 
 (f) any proceeding pending in any court under the repealed Act on the commencement of this Act may be continued in that court as if this Act had not been enacted;
 (g) any appeal preferred from the order of a Magistrate under the repealed Act but not disposed of before the commencement of this Act may be disposed of by the court as if this Act had not been enacted.
 (3) The mention of the particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal. 52
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

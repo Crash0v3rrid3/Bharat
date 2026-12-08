@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and application.– (1) These rules may be called the Tamil Nadu Hindu Religious Institutions Employees (Conditions of Service) Rules, 2020. These rules shall apply to all Hindu Public Religious Institutions and Endowments including the incorporated Devaswoms and unincorporated Devaswoms:
 Provided that these rules shall not apply to maths and specifi c endowments attached to maths.
+
+## Provision 2
+
 2. Defi nitions.- (1) In these rules, unless the context otherwise requires,-
 (a) “Act” means the Tamil Nadu Hindu Religious and Charitable Endowments Act, 1959 (Tamil Nadu Act 22 of 1959);
 (b) “Annexure” means an Annexure appended to these rules;
@@ -458,26 +461,33 @@ TAMIL NADU GOVERNMENT GAZETTE EXTR Category-X
 (1) Cook Category-II
 (1) Assistant Cook Category-III
 (1) Cleaner
+
+## Provision 4
+
 4. Schedule of Establishment.- (1) Every religious institution shall have a Schedule of Establishment duly prepared by the Executive Authority of such institution and sanctioned by the Commissioner. The Schedule of Establishment shall contain the details of sanctioned posts, both Ulthurai and Velithurai, in all categories, with details of sanction order issued by the Commissioner, pay and other allowances admissible to such posts. The Executive Authority shall not alter the Schedule without the prior approval of the Commissioner.
 (2) Every religious institution shall limit the expenditure on salaries of establishment within the percentage and norms as may be fi xed by the Government from time to time.
 (3) No new posts shall be created in any religious institution without the prior sanction of the Commissioner.
 (4) Every post in a religious institution shall be sanctioned taking into account the income of the religious institution. The expenditure on salaries and establishment shall be met from the income of the concerned religious institution.
+
+## Provision 5
+
 5. Employees to profess Hindu religion.- Every employee of a religious institution shall profess Hindu religion and shall cease to hold offi ce as such employee when he ceases to profess that religion.
+
+## Provision 6
+
 6. Physical fi tness.- (1) Every person appointed to a post in a religious institution shall before entering service, produce a certifi cate of fi tness as prescribed in Annexure - XIII from a Assistant Civil Surgeon.
 (2) No person, who is suff ering from any contagious or infectious disease, either congenital or supervening, and no person, who is suff ering from any mental or physical infi rmity which renders him unfi t for service, shall be appointed to, or succeed to or hold any offi ce in a religious institution. Any doubt or dispute as to whether a person is qualifi ed under this rule shall be decided by the appointing authority on production of a certifi cate of physical fi tness obtained from a Assistant Civil Surgeon. Any person aggrieved by an order of the appointing authority may prefer an appeal to the Joint/Deputy Commissioner of Religious Institution concerned within one month from the date of receipt of such order.
-7. Qualifi cation.-(a) Age.- No person shall be eligible for appointment by direct recruitment to the posts for which there is a provision for direct recruitment unless he has completed eighteen years of age but has not completed thirty-fi ve years of age on the fi rst day of July of the year in which the vacancy is notifi ed.
-Provided that no person shall be eligible for appointment by promotion from non-senior grade temple to the Senior Grade Temple if he has completed forty-fi ve years of age on the fi rst day of July of the year in which the vacancy is notifi ed.
-(b) Other qualifi cations.- No person shall be eligible for appointment to the category of posts specifi ed in column
-(1) of the tabular column in the Annexures I to XI by the methods specifi ed in column (2) thereof unless he possesses the qualifi cations specifi ed in the corresponding entry in column (3) thereof:
-Provided that in cases where this rule prescribes a diploma or a degree or a post-graduate degree as qualifi cation for appointment, then,--
-(a) a diploma obtained, after completion of S.S.L.C or Higher Secondary course 10+3 (3 years Diploma) or 10+2+2 (Lateral Entry); or
-(b) a degree obtained, after completion of S.S.L.C and Higher Secondary Course (10+2+3 or more); or
-(c) a post-graduate degree obtained, after completion of S.S.L.C, Higher Secondary course and a degree (10+2+3+2 or 3) from any University or Institution, recognized by the University Grants Commission shall be recognized as the qualifi cation.
+
+## Provision 8
+
 8. Disqualifi cations.- (1) No person convicted and sentenced to imprisonment by a Criminal Court for an off ence involving moral turpitude or bound over for keeping the peace or for good behavior shall be appointed to any post.
 (2) No person, who has been declared or adjudicated as an insolvent, or who has applied to be adjudicated or declared to be as such shall be appointed to any post.
 (3) No person, who has been removed or dismissed from service in any religious institution, local authority, statutory body or Government, shall be employed to any post in a religious institution.
 (4) No person, who is in arrears of any kind due by him to any religious institution or endowment, shall be employed to any post in a religious institution.
 (5) No person, who has acted adversely to the interest of any religious institution, shall be employed to any post in a religious institution.
+
+## Provision 9
+
 9. Filling up of vacancies by direct recruitment.- (1) Whenever a vacancy arises in an entry level post included in the Schedule of Establishment of a religious institution, the said post shall be fi lled by direct recruitment in accordance with the proportion specifi ed in that Establishment.
 Provided that while fi lling the vacancies by direct recruitment, every third vacancy arising in the entry level posts in the Schedule of Establishment of Senior Grade Temples shall be fi lled from the qualifi ed employees of non-senior grade temples and the cycle for such appointment shall be as follows:-from open market ----------------1 from open market ----------------1 from non-senior grade temples ----------------1
 Provided further that if no suffi cient number of qualifi ed and suitable employees of non-senior grade temples are available for entry level posts of Senior Grade Temples then those vacancies shall be fi lled up by the other method prescribed (i.e) from the open market.
@@ -491,14 +501,29 @@ Provided further that if no suffi cient number of qualifi ed and suitable employ
 (b) The selection shall be made with reference to the rank obtained in the list of approved candidates drawn by the appointing authority.
 (c) The Appointing Authority shall pass resolution for the appointment of eligible candidates and issue appointment orders.
 (d) Once the appointment order is issued the Executive Authority shall submit report with all details along with the resolution and appointment orders to the Commissioner through the concerned Assistant Commissioner or the Joint Commissioner, as the case may be.
+
+## Provision 10
+
 10. Pay and Allowances of employees.- (1) The pay and allowances of employees of religious institution shall be in accordance with the schedule of establishment sanctioned by the Commissioner from time to time.
 (2) Travelling allowance and daily allowance payable for the journeys performed by the employees shall be in accordance with the Tamil Nadu Travelling Allowance Rules for the time being in force. The Executive Offi cer and in the absence of any such offi cer, the trustee or the Chairman of Board of Trustees, as the case may be, shall be the controlling, countersigning and disbursing authority in respect of their travelling allowance bills.
+
+## Provision 11
+
 11. Seniority.- The seniority of a person shall, unless he has been reduced to a lower rank as a punishment, be determined by the date on which he is appointed to the category. Whenever more than one vacancy is fi lled up, the appointing authority shall fi x the order of placement based on the rank obtained by them in the list of approved candidates drawn up by the appointing authority. If other things being equal their seniority shall be decided with reference to their age, the elder shall be placed at the top.
+
+## Provision 12
+
 12. Counting of service in a diff erent institution.- (1) Each religious institution shall be a separate unit for the purpose of recruitment, seniority and promotion.
 (2) Services rendered in one institution shall count for another institution for the purpose of pension.
+
+## Provision 13
+
 13. Promotion.- (i) Number of posts which have to be fi lled up by promotion from the feeder categories within the religious institution shall be worked out by the religious institution and a panel of qualifi ed persons for each post shall be prepared every year as per the seniority in the feeder category.
 (ii) No person shall be eligible for promotion unless he has satisfactorily completed his probation.
 (iii) If the feeder category for a post is not available in the institution or the person in the feeder category is not suitable for the promotional post, then that vacancy shall be fi lled up by the employees of other religious institutions by notifying those vacancies and calling for applications from other religious institutions.
+
+## Provision 14
+
 14. Preparation of Panel.- (1) No employee is eligible for drawal / inclusion in the panel for promotion and appointment by promotion if,-
 (a) disciplinary action is pending or contemplated against him; or
 (b) criminal case is pending or contemplated against him; or
@@ -506,6 +531,9 @@ Provided further that if no suffi cient number of qualifi ed and suitable employ
 (d) he is convicted in a Criminal case; or
 (e) he is undergoing any punishment.
 (2) The crucial date for preparation of such panel shall be the 1st July of every year. The appointing authority shall take action for preparation of the panel three months prior to the crucial date taking into account the number of vacancies due to arise in the particular year and get such estimate of vacancies approved by the Assistant Commissioner in respect of religious institutions not included in the list published under section 46 of the Act; and by the Regional Joint Commissioner concerned in respect of religious institutions included in the list published under section 46(i) and 46(ii); by the Commissioner or the offi cer nominated by the Commissioner in respect of religious institutions included in the list published under section 46(iii) of the Act. On approval by the authorities, it shall be published on the Notice Board of the religious institution concerned and thereafter promotions shall be made based on such panel.
+
+## Provision 15
+
 15. Probation.- (1) Every person appointed to a post by direct recruitment shall, from the date on which he joins duty, be on probation for a total period of two years on duty within a continuous period of three years.
 Explanation.— For the purpose of calculating the period of probation of a probationer, complete calendar months, irrespective of the number of days in each month, shall fi rst be calculated and then the odd number of days calculated subsequently. Period of leave, other than casual leave, if any, taken during the period of probation shall be excluded while calculating the period of probation.
 (2) The appointing authority may extend the period of probation of any probationer, up to fi ve years, to enable him to pass the prescribed tests as per Annexure - XII.
@@ -513,9 +541,15 @@ Explanation.— For the purpose of calculating the period of probation of a prob
 (4) Probation cannot be declared if charges are pending and probation shall be declared by the appointing authority within one month after fi nal orders are passed on the charges.
 (5) If the appointing authority decides that a probationer is not suitable for such post or if a probationer has not passed the test as prescribed within the period of probation, it shall, unless the period of probation is extended, by an order, discharge him from the service after giving him a reasonable opportunity for showing cause against the action to be taken against him.
 (6) The decision of the appointing authority that the probationer is not suitable for service may also be based on his work and conduct till the date of decision inclusive of the period subsequent to the prescribed or extended period of probation.
+
+## Provision 16
+
 16. Drawal of Increment.- (1) A probationer shall be allowed to draw his fi rst increment in the time scale of pay, in the normal course, and his second increment shall be drawn only from the date on which he is declared to have completed his probation.
 (2) In cases where probation is extended, a condition shall, unless there are special reason to the contrary, be attached to the order of extension of probation that the probationer’s increment shall be stopped until he is declared to have satisfactorily completed his probation. Such stoppage of increment shall not be treated as a penalty, but only as a condition of extension of probation and shall not have the eff ect of postponing future increments after he has passed the prescribed tests or examinations or after he is declared to have satisfactorily completed his probation.
 (3) The date of increment shall be advanced to the fi rst day of each quarter such as 1st January, 1st April, 1st July and 1st October in each year, irrespective of the dates of accrual in the course of a year.
+
+## Provision 17
+
 17. Transfers and postings.- (1) The employees of religious institutions may be transferred to the entry level post, from one religious institution to another religious institution having Executive Offi cer of the same grade based on the mutual consent of the Executive Authorities of the religious institutions, by considering the objections of employees of the said religious institutions and subject to approval by the Commissioner:
 Provided that the scale of pay and designation of the post are the same in both the religious institutions.
 (2) An employee transferred from one religious institution to another religious institution is entitled for joining time as admissible to Government Servants.
@@ -524,6 +558,9 @@ Provided that the scale of pay and designation of the post are the same in both 
 (ii) criminal case is pending or contemplated against him.
 (iii) vigilance case is pending or contemplated against him.
 (iv) he is undergoing any punishment.
+
+## Provision 18
+
 18. Appointment on Compassionate grounds.- The dependant of the deceased employee who dies in harness leaving his family in indigent circumstances is eligible for appointment on compassionate grounds in the entry level post like Junior Assistant, Clerk and other lower post alone subject to the following conditions:
 (i) No person shall be eligible for appointment on compassionate grounds unless he has completed 18 years of age on the date of submission of application to the appointing authority within the period of 3 years from the date of death of the employee. The upper age limit for appointment shall be thirty fi ve years in respect of sons/daughters and fi fty years in the case of widower/widow;
 Explanation.— The expression ‘sons and daughters’ in this section shall includes a widowed daughter, divorced daughter, or a married daughter deserted by her husband and living with the family of the deceased Government employee, a legally adopted son or a legally adopted daughter, whose adoption was made during the life time of the deceased employee.
@@ -532,6 +569,9 @@ Explanation.— The expression ‘sons and daughters’ in this section shall in
 (iv) The dependants of the employees appointed on regular scales of pay alone are eligible for appointment on compassionate grounds;
 (v) A certifi cate from the Tahsildar regarding the indigency of the family shall be produced along with the application;
 (vi) The appointment on compassionate grounds shall be made only against the actual vacancies.
+
+## Provision 19
+
 19. Leave.- (1) Casual Leave.- (a) An employee of a religious institution shall be eligible for casual leave of twelve days in a calendar year. Casual leave may be combined with Sundays, or other Government holidays.
 Provided that the resulting period of absence from duty does not exceed ten days. If the eleventh and subsequent days are incidentally declared as holidays on account of natural calamities, leave declared by the Government etc., the employee who is on casual leave may avail himself of those days also even though the period of absence exceeds ten days.
 (b) Casual leave may be granted for half-a-day at a time on application. In such cases, the half-a-day period should be either three hours from the commencement or before the closure of offi ce hours.
@@ -561,6 +601,9 @@ Explanation.- In the case of married woman employees who are confi ned during th
 Provided that leave of any kind due and admissible under the rules may be granted upto a maximum period of one year in continuation of maternity leave, if leave applied is supported by a medical certifi cate.
 Explanation.- Leave of any other kind in continuation of maternity leave may also be granted in case of illness of a newly born baby, subject to production of a medical certifi cate from the authorized medical attendant to the eff ect that the condition of the ailing baby warrants mother’s personal attention and her presence by the baby’s side is absolutely necessary.
 (5) Leave on loss of pay.- When an employee has neither earned leave nor leave on medical certifi cate to his credit, leave without pay and allowances may be granted to him. Loss of pay leave may however, be granted to a person who, being ineligible for any other kind of leave, specifi cally applies for it. The appointing authority shall satisfy himself that the employee will return to duty on the expiry of such leave. Such absence from duty shall not exceed one year or otherwise the employee is liable for disciplinary action.
+
+## Provision 20
+
 20. Conduct Rules.- (1) Save as otherwise provided in these rules, no employee of a religious institution shall, except with the previous sanction of the Executive Authority, accept or permit their spouse, or any other member of their family, to accept from any person any gift of value exceeding Rs.25,000/- (Rupees twenty fi ve thousand only).
 Provided that the employee of a religious institution may accept any gift of a value exceeding Rs.25,000/- from a personal friend or close relation, on special occasions such as weddings, anniversaries, funerals and religious functions, when the making or receiving of such gifts is in conformity with the prevailing religious or social customs and shall make a report to the Executive Authority within one month of the acceptance of the gift. ( 2) The employee of any religious institution shall avoid accepting lavish hospitality or frequent hospitality from any individual, having offi cial dealings with him or from industrial or commercial fi rms, organizations, etc.
 (3) T he employee of any religious institution shall not -
@@ -587,16 +630,40 @@ Provided that every employee shall, within three months of his fi rst appointmen
 (16) The employee of a religious institution shall not engage himself in strike or in incitements thereto or in similar activities.
 Explanation.- For the purposes of this rule the expression ‘similar activities’ shall be deemed to include the absence from work or neglect of duties without permission and with the object of compelling something to be done by his superior offi cers or the Government or any demonstrative fast usually called “hunger strike” for similar purposes.
 (17) The employee of a religious institution shall not undertake trip to foreign country without prior permission of the executive authority. The employee of religious institution who violates the above conduct rules will be subjected to disciplinary action following the procedures prescribed under “Punishment of Offi cer-holders and Servants of religious Institutions (Other than Maths and Specifi c Endowments attached thereto) Rules”, framed under section 56 of the Act.
+
+## Provision 21
+
 21. Maintenance of Service Register.- (1) Service Register shall be maintained for all employees. All service matters like appointment, details of pay, probation, increment, tests passed, promotion, leave sanctioned and availed, punishment etc., shall be recorded therein and a certifi cate that “service verifi ed” shall be recorded in the register every year in January and be attested by the Executive Authority.
 (2) Every employee shall verify the entries made in his service register once in three years and put his signature in token of such verifi cation. If any discrepancies are noticed, such fact shall be reported to the Executive Authority for rectifi cation.
+
+## Provision 22
+
 22. Maintenance of Record Sheet.- Record Sheet in respect of all employees shall be written every year and maintained by the Executive Authority.
+
+## Provision 23
+
 23. Cashier, etc., to execute security bond.- Every cashier, shroff, store-keeper and every other employee of a religious institution, who is entrusted, whether permanently or temporarily, with the custody of cash or stores or valuables belonging to the institution shall furnish security in the form of cash and shall execute a security bond in the name of the institution setting forth the conditions under which the institution holds the security and may ultimately refund or appropriate it. The security bond shall be retained permanently or until necessity ceases.
+
+## Provision 24
+
 24. Fixing the amount of security.-The amount of security to be furnished by any employee shall be fi xed by the appointing authority.
+
+## Provision 25
+
 25. Conditions as to the furnishing of security.- (1) No person shall be allowed to assume any post for which security has to be furnished unless he furnishes the security fi xed for the post within fi fteen days of the receipt of the order of appointment or within such period as may be specifi ed in such order.
 (2) When a person holding a post for which he has furnished security is appointed to another post, for which the security fi xed is higher than the amount of security already furnished by him or is appointed to an additional post for which security has to be furnished, he shall not continue in the new post, if he does not, within three months from the date of assumption thereof, furnish the required additional security.
+
+## Provision 26
+
 26. Investment of security furnished.- (1) The cash security furnished by an employee shall be invested as early as possible in any one of the approved forms of securities and the interest earned by such security shall be paid to the employee.
 (2) No interest shall be payable on the security amount till it is invested in the manner indicated in sub-rule (1).
+
+## Provision 27
+
 27. Refund of security.- The security furnished shall not be refunded before six months after the employee vacates offi ce, provided that before refunding the security, the executive authority shall satisfy himself that no amount is due by the employee to the institution.
+
+## Provision 28
+
 28. Resignation.- (1) An employee may resign his post by giving notice of not less than three months in writing directly to the appointing authority. The period of three months notice shall be reckoned from the date of receipt of such notice by the appointing authority.
 (2) On receipt of such notice, the appointing authority shall verify whether the resignation has been given by the employee concerned and after satisfying himself, may accept the resignation subject to the following conditions:-
 (a) no disciplinary action is pending or contemplated against him.
@@ -607,8 +674,14 @@ Explanation.- For the purposes of this rule the expression ‘similar activities
 (3) The appointing authority shall issue orders either accepting the resignation from a date not later than the date of expiry of the notice or rejecting the same, giving the reasons there for. If no such order is passed, the resignation shall be deemed to have been accepted on the expiry of the period of notice.
 (4) The employee, on acceptance of such resignation shall cease to be in the service of the temple from the date from which such resignation has been accepted.
 (5) While accepting the resignation, the appointing authority shall obtain consent from the employee that he is aware of the consequences of the resignation.
+
+## Provision 29
+
 29. Consequences of Resignation.- (1) The employee of religious institution on his resignation shall forfeit not only the service rendered by him in the particular post held by him at the time of resignation but all his previous service in the religious institution.
 (2) The reappointment of such person to any post shall be treated in the same way as a fi rst appointment to such a post by direct recruitment and rules governing such appointments shall apply and on such reappointment he shall not be entitled to count any portion of his previous service for any benefi t or concession admissible under any rule.
+
+## Provision 30
+
 30. Voluntary Retirement.- (1) The employee of religious institution who has attained the age of fi fty or completed twenty years of service may retire from service voluntarily by giving notice of not less than three months in writing direct to the appointing authority.
 (2) Notice of Voluntary Retirement given by an employee of a religious institution shall be accepted by the appointing authority subject to the following conditions being satisfi ed namely:-
 (a) no disciplinary action is pending or contemplated against him.
@@ -618,19 +691,40 @@ Explanation.- For the purposes of this rule the expression ‘similar activities
 (e) that no dues which cannot be recovered are pending from the employee concerned.
 (3) The appointing authority shall issue orders either accepting the notice of voluntary retirement from a date not later than the date of expiry of the notice or rejecting the same, giving the reasons therefor. If no such order is passed, the notice of voluntary retirement shall be deemed to have been accepted on the expiry of the period of notice.
 (4) The employee of the religious institution may withdraw the notice of voluntary retirement or withdraw the voluntary retirement after acceptance, as the case may be, subsequently with the approval of the appointing authority, before the expiry of the period of notice.
+
+## Provision 31
+
 31. Retirement.- Every person appointed to such post shall retire from such post on the afternoon of the last day of the month in which he attains the age of sixty years.
+
+## Provision 32
+
 32. Gratuity.- Every employee who retires or dies after completing ten years of service in a religious institution included in the list published under Section 46 of the Act shall become eligible for a gratuity at the rate of half a month’s salary for every completed year of service to a maximum of 15 month’s salary;
 Provided that this provision shall not apply to any such institution where the Contributory /Employees Provident Fund Scheme is in force.
 Explanation.- (1) Fraction of a year equal to six months and above shall be treated as a completed year.
 (2) “Retirement” for this purpose shall mean retirement on superannuation of after completing twenty fi ve full years of service and shall not include cessation of service on resignation or as a result of disciplinary action.
 (3) “Salary” for the purpose of this rule shall mean the average monthly salary excluding the dearness and other allowances drawn during the last twelve months of service.
+
+## Provision 33
+
 33. Reduction of gratuity.- If the service of a employee has not been thoroughly satisfactory, the authority sanctioning the gratuity may make such reduction in the amount as it thinks proper, but the unfavourable circumstances appearing against such employee for reducing the gratuity shall be recorded and communicated to him.
+
+## Provision 34
+
 34. Recovery from gratuity and payment of gratuity to the family of employee.- Any sum of money payable by an employee to the religious institution at the time of retirement shall be deducted from the amount of gratuity payable to him. If an employee who has become eligible for gratuity dies while in service or after retirement, the amount of gratuity shall be paid to his family.
 Explanation.- (1) For the purpose of this rule “family” in relation to an employee means members of family specifi ed in rule 45(5) of the Tamil Nadu Pension Rules, 1978.
 (2) When the amount of gratuity is claimed by more than one person, payment shall be made to anyone person who is authorised by all the claimants to receive payment.
+
+## Provision 35
+
 35. Appointing authority to sanction gratuity.- The appointing authority in respect of every employee shall, with the prior sanction of the Assistant Commissioner or the Joint or Deputy Commissioner, as the case may be, sanction the gratuity amount.
+
+## Provision 36
+
 36. Commissioner may sanction gratuity to employee of any institution.- Notwithstanding anything contained in rules 32 to 35, the Commissioner may, with the previous approval of the Government, sanction compassionate gratuity to an employee in respect of any institution, for special reasons, to be recorded in writing.
 Provided that the Commissioner shall, before passing an order under this rule, take into account the service, character and conduct of the employee and also the fi nancial position of the institution and its capacity to pay the amount.
+
+## Provision 37
+
 37. Departmental Pension Scheme.-(1) An employee of a religious institution which is not covered under the Employees Provident Fund Scheme (EPF) and in the case of an employee of religious institution covered under EPF Scheme but not entitled to get pension under EPF scheme, is entitled to receive pension under Departmental Pension Scheme subject to fulfi llment of the following conditions:-
 (i) He should be a fulltime/permanent employee of the religious institution.
 (ii) He should have served minimum of 10 years as a fulltime/permanent employee.
@@ -638,8 +732,14 @@ Provided that the Commissioner shall, before passing an order under this rule, t
 (2) The spouse of a deceased employee of a religious institution, who was receiving pension under Departmental Pension Scheme, is entitled to receive family pension under Departmental Pension Scheme subject to fulfi llment of the following conditions:
 (i) The deceased employee should have been drawing departmental pension.
 (ii) The amount of family pension sanctioned shall be 50% of the prevailing departmental pension amount.
+
+## Provision 38
+
 38. Employees Provident Fund Scheme.- (1) Every religious institution, the annual income of which, as calculated under section 92 of the Act, is rupees ten thousand or more shall, introduce Employees Provident Fund Scheme for the benefi t of its employees.
 (2) The rules governing the administration of the Employees Provident Fund shall be as per the rules in force.
+
+## Provision 39
+
 39. Family Benefi t Fund Scheme.- (1) This scheme is applicable to regular employees of religious institutions. The scheme is not applicable to the part-time employees of religious institutions or specifi c endowments attached thereto. However, if any part-time employee is in regular service in any religious institutions or specifi c endowments attached thereto, then, the scheme will be applicable to him.
 (2) The Commissioner shall sanction the lump-sum amount to the nominee, legal heirs of the employees who die in harness. The amount shall be sanctioned even in the case of suicide, murder and unnatural death like accident, poisoning, drowning and burning.
 (3) An amount of subscription fi xed by the Government from time to time shall be collected from the salaries of the employees of the religious institution.
@@ -655,6 +755,9 @@ Provided that the Commissioner shall, before passing an order under this rule, t
 (f) Particulars regarding the remittance of subscription.
 (g) Legal heirship certifi cate in original in the absence of nomination.
 (8) The Commissioner may, at his discretion, relax any of the rules relating to the Family Benefi t Fund Scheme in favour of the family of the deceased employee.
+
+## Provision 40
+
 40. Re-employment.- A retired employee may be employed on contract basis with the prior permission of the Commissioner for one year at a time. The emoluments on employment on contract shall be on consolidated basis as fi xed by the Commissioner.
 
 ## Provision 41
@@ -1216,11 +1319,4 @@ CERTIFICATE OF PHYSICAL FITNESS (This form is to be used by every candidate who 
 4. When were you last vaccinated?..
 5. Have you or any of your near relations been.. affl icted with consumption, scrofula, gout, asthma, fi ts, epilepsy or insanity?
 6. Have you suff ered from any form of nervousness.. due to over work or any other cause?
-
-## Provision 7
-
-7. Furnish the following particulars concerning your.. family:— Father’s age( if living) and Father’s age at the time of Number of brothers living, their Number of brothers dead, state of health death and cause of death ages and state of health. their ages at the time of death and cause of death Mother’s age( if living) and Mother’s age at the time of Number of sisters living, their Number of sisters dead, their state of health death and cause of death ages and state of health. ages at the time of death and cause of death I declare all the above answers to be, to the best of my belief, true and correct. Candidate’s signature. Note.— The Candidate will be held responsible for the accuracy of the above statement. By wilfully suppressing any information he will incur the risk of losing the appointment and, if appointed of forfeiting all claims to superannuation allowance or gratuity
-VIKRAM KAPUR, Additional Chief Secretary to Government.
-PRINTED AND PUBLISHED BY THE COMMISSIONER OF STATIONERY AND PRINTING, CHENNAI
-ON BEHALF OF THE GOVERNMENT OF TAMIL NADU
 

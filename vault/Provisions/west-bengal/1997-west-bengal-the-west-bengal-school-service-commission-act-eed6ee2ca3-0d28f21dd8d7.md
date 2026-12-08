@@ -53,9 +53,7 @@ Explanation VI.—"Sponsored school" shall mean a school declared as a sponsored
 
 **Citation candidates**
 
-- [[Provisions/west-bengal/1975-west-bengal-the-west-bengal-council-of-higher-secondary-education-act-be323123ad-a81b85c098dd#Provision 3]]
 - [[Provisions/west-bengal/1994-west-bengal-the-west-bengal-board-of-madrasah-education-act-2b861f2d25-65773175c31e#Provision 2]]
-- [[Statutes/west-bengal/1963-west-bengal-the-west-bengal-board-of-secondary-education-act-43014fa044-01701516b18d]]
 
 ## Provision 3
 

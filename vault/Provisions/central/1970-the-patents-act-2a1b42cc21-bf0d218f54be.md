@@ -447,10 +447,6 @@ SURRENDER AND REVOCATION OF PATENTS
 65. Revocation of patent or amendment of complete specification on directions from Government in cases relating to atomic energy.—(1) Where at any time after grant of a patent, the Central Government is satisfied that a patent is for an invention relating to atomic energy for which no patent can be granted under sub-section (1) of section 20 of the Atomic Energy Act, 1962 (33 of 1962), it may direct the Controller to revoke the patent, and thereupon the Controller, after giving notice, to the patentee and every other person whose name has been entered in the register as having an interest in the patent, and after giving them an opportunity of being heard, may revoke the patent.
 (2) In any proceedings under sub-section (1), the Controller may allow the patentee to amend the complete specification in such manner as he considers necessary instead of revoking the patent.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-atomic-energy-act-18cb51f0cc-ee2e7dfb5860#Provision 20]]
-
 ## Provision 66
 
 66. Revocation of patent in public interest.—Where the Central Government is of opinion that a patent or the mode in which it is exercised is mischievous to the State or generally prejudicial to the public, it may, after giving the patentee an opportunity to be heard, make a declaration to that effect in the Official Gazette and thereupon the patent shall be deemed to be revoked.
@@ -518,10 +514,6 @@ PATENT OFFICE AND ITS ESTABLISHMENT
 (2) For the purposes of this Act, the Central Government may appoint as many examiners and other officers and with such designations as it thinks fit.
 (3) Subject to the provisions of this Act, the officers appointed under sub-section (2) shall discharge under the superintendence and directions of the Controller such functions of the Controller under this Act as he may, from time to time by general or special order in writing, authorise them to discharge.
 (4) Without prejudice to the generality of the provisions of sub-section (3), the Controller may, by order in writing and for reasons to be recorded therein withdraw any matter pending before an officer appointed under sub-section (2) and deal with such matter himself either de novo or from the stage it was so withdrawn or transfer the same to another officer appointed under sub-section (2) who may, subject to special directions in the order of transfer, proceed with the matter either de novo or from the stage it was so transferred.
-
-**Citation candidates**
-
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 3]]
 
 ## Provision 74
 
@@ -786,10 +778,6 @@ Provided that the patentee or a person deriving title or interest in the patent 
 (2) The costs of all parties in a suit for a declaration brought by virtue of this section shall, unless for special reasons the court thinks fit to order otherwise, be paid by the plaintiff.
 (3) The validity of a claim of the specification of a patent shall not be called in question in a suit for a declaration brought by virtue of this section, and accordingly the making or refusal of such a declaration in the case of a patent shall not be deemed to imply that the patent is valid or invalid.
 (4) A suit for a declaration may be brought by virtue of this section at any time after the publication of grant of a patent, and references in this section to the patentee shall be construed accordingly.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 34]]
 
 ## Provision 106
 

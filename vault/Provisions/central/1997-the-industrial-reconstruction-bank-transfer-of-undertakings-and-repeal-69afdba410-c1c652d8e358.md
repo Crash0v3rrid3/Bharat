@@ -81,6 +81,9 @@ MISCELLANEOUS
 12. Substitution in Act, rules or regulations of company in place of the Reconstruction Bank.-—In every Act, rule or regulation in force on the appointed day,—
 (a) for the words “Industrial Reconstruction Bank of India”, wherever they occur, the words “Industrial Investment Bank of India Limited” shall be substituted;
 (b) for the words “Reconstruction Bank”, wherever they occur, the words “Industrial Investment Bank” shall be substituted.
+
+## Provision 13
+
 13. Repeal and saving of Act 62 of 1984.---(1) On the appointed day, the Industrial Reconstruction Bank of India Act, 1984 shall stand repealed.
 (2) Notwithstanding the repeal of the Industrial Reconstruction Bank of India Act, 1984,--
 (a) the Company shall, so far as may be, comply with the provisions of Chapter VII of the Act so repealed for any of the purposes related to the annual accounts and audit of the Reconstruction Bank;

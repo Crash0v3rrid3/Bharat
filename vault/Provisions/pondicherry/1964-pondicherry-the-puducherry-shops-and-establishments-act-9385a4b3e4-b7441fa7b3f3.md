@@ -86,6 +86,9 @@ Provided that in the case of a person employed whose hours of work extend beyond
 (2) On receipt of the statement and the fees, the Inspector shall, on being satisfied about the correctness of the statement, register such establishment in such manner as may be prescribed in the register of shops and establishments maintained for the purpose and shall issue, in the prescribed form, a registration certificate to the employer. A registration certificate shall be prominently displayed at such establishment.
 (3) The statement under sub-section (1) shall be sent within thirty days from the date on which this Act comes into force in the case of shops and establishments existing on such date, and within thirty days from the date of commencement of work in the case of new shops and establishments.
 (4) A registration certificate shall be valid for a financial year and shall be renewed from financial year to financial year on payment of such fees as may be prescribed. *Provided that the employer of every shop and establishment may opt to remit the registration fee for obtaining initial registration or renewal of registration for a period of not more than three consecutive financial years instead of getting it renewed for every financial year. The employer shall make a specific request in the prescribed form indicating the number of years for which the registration certificate or its renewal is sought for. In such cases the fees payable for the grant of or renewal of licence to an establishment shall be proportionate to the annual fees prescribed multiplied by the number of years for which the registration certificate is sought for.
+
+## Provision 8
+
 8. Change to be communicated to Inspectors. -- It shall be the duty of an employer to notify the Inspector, in the prescribed form, any change in respect of any information contained in his statement under section 7 within seven days after the change has taken place. The Inspector shall, on receiving such notice and on being satisfied about its correctness, make the change in the register of shops and establishments in accordance with such notice and shall amend the registration certificate or issue a fresh registration certificate, if necessary.
 
 ## Provision 9
@@ -170,6 +173,9 @@ EMPLOYMENT OF CHILDREN AND YOUNG PERSONS
 
 22. Daily and weekly hours of work for young persons. – Notwithstanding anything contained in this Act, no young person shall be required or allowed to work in any establishment for more than seven hours in any day and forty-two hours in any week nor shall such person be allowed to work overtime.
 CHAPTER - V Health and safety
+
+## Provision 23
+
 23. Cleanliness. -- The premises of very establishment shall be kept clean and free from effluvia arising from any drain or privy or other nuisance and shall be cleansed at such times and by such methods as may be prescribed and these methods may include lime washing, colour washing, painting, varnishing disinfecting and deodorising.
 
 ## Provision 24
@@ -202,6 +208,9 @@ Explanation. – For the purposes of this sub-section any continuous period of s
 ## Provision 29
 
 29. Pay during annual holidays. – Every person employed shall, for the holidays or the period of the leave allowed under sub-section (1) or (2) of section 28, be paid at a rate equivalent to the daily average of his wages for the days on which he actually worked during the preceding three months exclusive of any earnings in respect of overtime.
+
+## Provision 30
+
 30. Power to increase the number of holidays. - Notwithstanding anything contained in section 28, the Government may, by notification, increase the total number of annual holidays and the maximum number of days upto which such holidays may be accumulated in respect of any establishment or class of establishments.
 
 ## Provision 31
@@ -262,6 +271,9 @@ Explanation. – Every payment made by a person employed to the employer shall, 
 (7) Every fine shall be deemed to have been imposed on the day of the act or omission in respect of which it was imposed.
 (8) All fines and all realisations thereof shall be recorded in a register to be kept by the employer in such form as may be prescribed; and all such realisations shall be applied only to such purposes beneficial to the person employed in the establishment as are approved by the prescribed authority.
 Explanation. – When the persons employed are part only of a staff employed under the same management, all such realisations may be credited to a common fund maintained for the staff as a whole, provided that the fund shall be applied only to such purposes as are approved by the prescribed authority.
+
+## Provision 39
+
 39. Deductions for absence from duty. --- (1) Deductions may be made under clause (b) of sub-section (2) of section 37 only on account of the absence of an employed person from the place or places where, by the terms of his employment, he is required to work such absence being for the whole or any part of the period during which he is so required to work.
 (2) The amount of such deduction shall, in no case, bear to the wages payable to the employed person in respect of the wage period for which the deduction is made, a larger proportion than the period for which he was absent bears to the total period, within such wage period during which by the terms of his employment, he was required to work:
 Provided that, subject to any rules made in this behalf by the Government if ten or more employed persons acting in concert absent themselves without due notice (that is to say without giving the notice which is required under the terms of their contract of employment) and without reasonable cause, such deduction from any such person may include such amount not exceeding his wages for eight days as may by such terms be due to the employer in lieu of due notice.
@@ -357,6 +369,9 @@ CHAPTER - XI Miscellaneous
 53. Power to make rules. – (1) The Government may make rules to carry out the purposes of this Act.
 (2) In making a rule under sub-section (1), the Government may provide that a contravention thereof shall be punishable with fine which may extend to *five hundred rupees.
 (3) All rules made under this Act shall, as soon as may be after it is made, be laid before the Legislative Assembly of Puducherry while it is in session for a total period of fourteen days, which may be comprised in one session or in two successive sessions, and, if before the expiry of the session in which it is so laid or the session immediately following, the Legislative Assembly makes any modification in the rule or decide that the rule should not be made, that rule shall thereafter have effect, only in such modified form or be of no effect as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 54
+
 54. Right and privileges under other law, etc., not affected. -- Nothing contained in this Act shall affect any right or privileges which any person employed in any establishment is entitled to on the date on which this Act comes into operation in respect of such establishment, under any other law, contract, custom or usage applicable to such establishment, if such rights or privileges are more favourable to him than those to which he would be entitled under this Act.
 
 ## Provision 55

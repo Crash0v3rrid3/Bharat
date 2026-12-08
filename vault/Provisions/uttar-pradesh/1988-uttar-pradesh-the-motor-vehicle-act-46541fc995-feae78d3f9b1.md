@@ -83,10 +83,6 @@ Explanation.—For the purposes of this clause, “road transport service” mea
 (48) “unladen weight” means the weight of a vehicle or trailer including all equipment ordinarily used with the vehicle or trailer when working, but excluding the weight of a driver or attendant; and where alternative parts or bodies are used the unladen weight of the vehicle means the weight of the vehicle with the heaviest such alternative part or body;
 (49) “weight” means the total weight transmitted for the time being by the wheels of a vehicle to the surface on which the vehicle rests or moves.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 3]]
-
 ## Provision 2A
 
 2A. e-cart and e-rickshaw.—(1) Save as otherwise provided in the proviso to sub-section (1) of section 7 and sub-section (10) of section 9, the provisions of this Act shall apply to e-cart and e-rickshaw.
@@ -903,10 +899,6 @@ STATE AMENDMENT Kerala Amendment of section 71.—In section 71 of the Motor Veh
 (i) for the words “five” and “ten”, the words “ten” and “fifty” shall, respectively, be substituted;
 (ii) for the words “any company”, the words “any co-operative society or to any company” shall be substituted. Vide Kerala Act 12 of 1993, sec. 2.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 71]]
-
 ## Provision 72
 
 72. Grant of stage carriage permits.—(1) Subject to the provisions of section 71, a Regional Transport Authority may, on an application made to it under section 70, grant a stage carriage permit in accordance with the application or with such modifications as it deems fit or refuse to grant such a permit:
@@ -1342,10 +1334,6 @@ Provided that the State transport undertaking shall inform about the operation o
 (3) For the removal of doubts, it is hereby declared that no appeal shall lie against any action taken, or order passed, by the State Transport Authority or any Regional Transport Authority under sub-section (1) or sub-section (2).
 STATE AMENDMENTS Amendment of section 103.—In section 103 of the Motor Vehicles Act, 1988 (Central Act 59 of 1988), after sub-section (1), the following shall be inserted, namely:— “(1A) It shall be lawful for the State Transport undertaking to operate on any route as stage carriage under any permit issued therefor to such undertaking under sub-section (1), any vehicle placed at the disposal and under the control of such undertaking by the owner of such vehicle under any arrangement entered into between such owner and the undertaking for the use of the said vehicle by the undertaking. Vide Karnataka Act 11 of 1996, sec. 2.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 103]]
-
 ## Provision 104
 
 104. Restriction on grant of permits in respect of a notified area or notified route.—Where a scheme has been published under sub-section (3) of section 100 in respect of any notified area or notified route, the State Transport Authority or the Regional Transport Authority, as the case may be, shall not grant any permit except in accordance with the provisions of the scheme:
@@ -1442,10 +1430,6 @@ Provided that such maximum speed shall in no case exceed the maximum fixed for a
 (2) The State Government or any authority authorised in this behalf by the State Government may, if satisfied that it is necessary to restrict the speed of motor vehicles in the interest of public safety or convenience or because of the nature of any road or bridge, by notification in the Official Gazette, and by causing appropriate traffic signs to be placed or erected under section 116 at suitable places, fix such maximum speed limits or minimum speed limits as it thinks fit for motor vehicles or any specified class or description of motor vehicles or for motor vehicles to which a trailer is attached, either generally or in a particular area or on a particular road or roads:
 Provided that no such notification is necessary if any restriction under this section is to remain in force for not more than one month.
 (3) Nothing in this section shall apply to any vehicle registered under section 60 while it is being used in the execution of military manoeuvres within the area and during the period specified in the notification under sub-section (1) of section 2 of the Manoeuvres, Field Firing and Artillery Practice Act, 1938 (5 of 1938).
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-manoeuvres-field-firing-and-artillery-practice-act-3141976803-c27454a1ef25#Provision 2]]
 
 ## Provision 113
 
@@ -1813,10 +1797,6 @@ Explanation.—For the purpose of this section, “Claims Tribunal” means a Cl
 ## Provision 155
 
 155. Effect of death on certain causes of action.—Notwithstanding anything contained in section 306 of the Indian Succession Act, 1925 (39 of 1925), the death of a person in whose favour a certificate of insurance had been issued, if it occurs after the happening of an event which has given rise to a claim under the provisions of this Chapter, shall not be a bar to the survival of any cause of action arising out of the said event against his estate or against the insurer.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 306]]
 
 ## Provision 156
 
@@ -2438,7 +2418,6 @@ Provided that no such order shall be made after the expiry of a period of three 
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 - [[Provisions/uttar-pradesh/1988-uttar-pradesh-the-motor-vehicle-act-46541fc995-feae78d3f9b1#Provision 100]]
 - [[Provisions/uttar-pradesh/1988-uttar-pradesh-the-motor-vehicle-act-46541fc995-feae78d3f9b1#Provision 41]]
 

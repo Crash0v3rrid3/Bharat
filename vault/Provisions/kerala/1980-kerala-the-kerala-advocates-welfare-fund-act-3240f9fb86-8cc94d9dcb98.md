@@ -48,11 +48,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) “Trustee Committee” means the committee established under section 4;
 (n) “vakalath” means vakalathnama and includes memorandum of appearance or any other document by which an advocate is empowered to appear or plead before any court, tribunal or other authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 17]]
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 3]]
-
 ## Provision 3
 
 3. Advocates' Welfare Fund.—(1) The Government shall constitute a fund called the Advocates’ Welfare Fund.
@@ -72,10 +67,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 2. Inserted by Act 2 of 2011.
 (l) the sum repaid under item (a ) of rule 4 in Chapter 5 of the Bar Council of Kerala Rules issued under the Advocates Act, 1961 ( Central Act 25 of 1961).
 (3) The sums specified in sub-section (2) shall be paid to, or collected by, such agencies at such intervals and in such manner, and the accounts of the Fund shall be maintained in such manner, as may be prescribed.
-
-**Citation candidates**
-
-- [[Statutes/kerala/1960-kerala-the-kerala-court-fees-and-suits-valuation-act-221f464f8c-2a68779b6cc3]]
 
 ## Provision 4
 
@@ -124,6 +115,9 @@ Provided that the Bar Council shall consult the Government before accepting the 
 ## Provision 8
 
 8. Vesting and application of Fund.—The Fund shall vest in, and be held and applied by, the Trustee Committee subject to the provisions, and for the purposes of this Act.
+
+## Provision 9
+
 9. Function of Trustee Committee. -(1) The Trustee Committee shall administer the Fund.
 (2) In the administration of the fund, the Trustee Committee shall, subject to the provisions of this Act and the rules made thereunder,—
 (a) hold the amounts and assets belonging to the Fund in trust;
@@ -139,6 +133,9 @@ Provided that the Bar Council shall consult the Government before accepting the 
 (gh) provide assistance to the Advocates Academy;
 (gi) to provide stipend to advocates who have less than three years standing at the Bar, who have not attained the age of thirty years and who have an annual income of less than rupees 1,00,000 (rupees one lakh), at the rate determined by the Trustee Committee from time to time, and approved by the Government;
 (h) do such other acts as are, or may be, required to be done under this Act and the rules made thereunder.
+
+## Provision 10
+
 10. Funds borrowing and investment.- (1) The Trustee Committee may, with the prior approval of the Government and the Bar Council, borrow, from time to time, any sum required for carrying out the purposes of this Act.
 (2) The Trustee Committee shall deposit all moneys and receipts forming part of the Fund in any scheduled bank or invest the same in loans to any corporation owned or controlled by the Central Government or the State Government or in loans floated by the Central Government or the State Government or in any other manner as the Bar Council may, from time to time, direct with the prior approval of the Government.
 (3) All amounts due and payable under this Act and all expenditure relating to the management and administration of the Fund shall be paid out of the Fund.
@@ -175,6 +172,9 @@ Provided that the Bar Council shall consult the Government before accepting the 
 (3) The Bar Council may, after such enquiry as it deems necessary, recognise the association and issue a certificate of registration in such form as may be prescribed:
 Provided that where there are more than one association in a court centre, the Bar Council shall, for reasons to be recorded in writing, register and recognise only one association for that Centre.
 (4) The decision of the Bar Council regarding the recognition and registration of a Bar Association shall be final.
+
+## Provision 13A
+
 13A. Cancellation of recognition and registration of Bar Association.- The Bar Council may, for reasons to be recorded in writing, cancel the recognition and registration granted to a Bar Association, if it fails to carry out any of the duties specified in section 14:
 Provided that no order cancelling the recognition and registration shall be passed without giving the Bar Association an opportunity of being heard.
 
@@ -282,6 +282,9 @@ Explanation. —For the purposes of this section, “creditor” includes the St
 (a) obtain from the Life Insurance Corporation of India policies of Group Insurance for the members of the Fund,
 (b) provide for medical and educational facilities for the members of the Fund and their dependents a maximum amount of five thousand rupees and in the case of members of the Fund rupees one lakh during a period of three years in case of hospitalized treatment involving major surgical operation or for cancer treatment and other critical illness; and
 (c) provide for such other benefits as may be prescribed.
+
+## Provision 19
+
 19. Meetings of Trustee Committee.-(1) The Trustee Committee shall meet at least once in three calender months or more often found necessary to transact business under this Act or the rules made thereunder.
 (2) Five members of the Trustee Committee shall form the quorum for a meeting of the Committee.
 (3) The Chairman or in his absence, a member elected shall preside over a meeting of the Trustee Committee.

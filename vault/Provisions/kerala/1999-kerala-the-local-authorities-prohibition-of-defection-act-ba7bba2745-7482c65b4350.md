@@ -38,10 +38,6 @@ Explanation.—For the purpose of the scction an elected member of a loc 1. unor
 (e) issuing commission for taking from witness or document; 131
 (3) The State Election Commission shall be deemed to be a Civil Court and every proceeding before the Commission shall be deemed to be judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code, 1860 (Central Act 45 of 1860)
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 6
 
 6. Bar of jurisdiction of the Crwil Courts.—No Civil Court shall have jurisdiction in respect of a matter in so far as it relates to disqualification ofa member of a local authority under this Act.

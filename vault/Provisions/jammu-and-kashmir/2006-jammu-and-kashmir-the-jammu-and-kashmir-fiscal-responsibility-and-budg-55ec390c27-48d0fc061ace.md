@@ -37,10 +37,6 @@ Explanation: –– ‘Total revenue Receipts’ (TRR) includes State’s own re
 (n) ‘revenue surplus’ is the excess of the total revenue receipts over revenue expenditure;
 (o) ‘total liabilities’ means the liabilities under the Consolidated Fund of the State and the Public Account of the State and includes borrowings by the public sector undertakings an the special purpose vehicles and other equivalent instruments including guarantees where the principal and/or interest are to be serviced out of the budget.
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-jammu-and-kashmir-reorganisation-act-066cecda7a-776bc2ddb287#Provision 41]]
-
 ## Provision 3
 
 3. Fiscal Management Objectives.–– The Government shall––
@@ -132,10 +128,6 @@ FISCAL RESPONSIBILITY AND BUDGER MANAGEMENT ACT
 (iii) the remedial measures the Government proposes to take.
 (4) Any measures proposed in the course of the financial year, which may lead to an increase in revenue deficit, either through increased expenditure or loss of revenue, shall be accompanied by a statement of remedial measures, proposed to neutralize such increase or loss and such statement shall be placed before each House of the State Legislature.
 (5) The Government may set up an agency independent of the Government to review periodically the compliance of the provisions of the Act and table such reviews before the Legislative Assembly of the Union territory of Jammu and Kashmir.
-
-**Citation candidates**
-
-- [[Provisions/central/2019-the-jammu-and-kashmir-reorganisation-act-066cecda7a-776bc2ddb287#Provision 41]]
 
 ## Provision 12
 

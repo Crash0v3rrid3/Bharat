@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ESTABLISHMENT OF THE NATIONAL HOUSING BANK AND CAPITAL THEREOF
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and incorporation of National Housing Bank.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established for the purposes of this Act, a bank to be known as the National Housing Bank.
@@ -172,10 +168,6 @@ Provided that nothing contained in this clause shall apply to deposits accepted 
 (f) receive gifts, grants, donations or benefactions from Government or any other source.
 (2) The Central Government may, on a request being made to it by the National Housing Bank, guarantee the bonds and debentures issued by the National Housing Bank as to the repayment of principal and the payment of interest at such rate as may be fixed by that Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 46D]]
-
 ## Provision 16
 
 16. Loans in foreign currency.—(1) Notwithstanding anything contained in the Foreign Exchange Management Act, 1999 (42 of 1999) or in any other law for the time being in force relating to foreign exchange, the National Housing Bank may, for the purpose of making loans and advances under this Act, borrow in such manner and on such conditions as may be prescribed in consultation with the Reserve Bank and with the previous approval of the Central Government, foreign currency from any bank or financial institution in India or elsewhere.
@@ -197,6 +189,10 @@ Provided that nothing contained in this clause shall apply to deposits accepted 
 
 17. Power to transfer rights.—The rights and interests of the National Housing Bank (including any other rights incidental thereto) in relation to any loan or advance made, or any amount recoverable, by it, may be transferred by the National Housing Bank, either in whole or in part, by the execution or issue of any instrument or by the transfer of any instrument by endorsement, or in any other manner in which the rights and interests in relation to such loan or advance may be lawfully transferred, and the National Housing Bank may, notwithstanding such transfer, act as the trustee within the meaning of section 3 of the Indian Trusts Act, 1882 (2 of 1882), for the transferee.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation-act/central/1680fc9521470689-0b8f7c063d89#Provision 3]]
+
 ## Provision 18
 
 18. Power to acquire rights.—The National Housing Bank shall have the right to acquire, by transfer or assignment, the rights and interests of any institution (including any other rights incidental thereto) in relation to any loan or advance made, or any amount recoverable by such institution, either in whole or in part, by the execution or issue of any instrument or by the transfer of any instrument or in any other manner in which the rights and interests in relation to such loan or advance may be lawfully transferred.
@@ -206,10 +202,6 @@ Provided that nothing contained in this clause shall apply to deposits accepted 
 18A. Exemption from registration.—Notwithstanding anything contained in sub-section (1) of section 17 of the Registration Act, 1908 (16 of 1908),—
 (a) any instrument in the form of debt obligations or trust certificate of beneficial interest or other instruments, by whatever name called, issued by the National Housing Bank to securities the loans granted by the housing finance institutions and scheduled banks, and not creating, declaring, assigning, limiting or extinguishing any right, title or interest, to or in immovable property except in so far as it entitles the holder to an undivided interest afforded by a registered instrument, whereby the National Housing Bank has acquired the rights and interests in relation to such loans and in securities therefor; or
 (b) any transfer of such instruments referred to in clause (a), shall not require compulsory registration.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
 
 ## Provision 18B
 
@@ -272,10 +264,6 @@ PROVISIONS RELATING TO HOUSING FINANCE INSTITUTIONS
 ## Provision 28
 
 28. Definition of deposit.—In this Chapter the term ‘deposit’ shall have the meaning assigned to it in section 451 of the Reserve Bank of India Act, 1934 (2 of 1934).
-
-**Citation candidates**
-
-- [[Statutes/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a]]
 
 ## Provision 29
 
@@ -351,10 +339,6 @@ Provided that the National Housing Bank or the Reserve Bank may, in any particul
 (3) Notwithstanding anything contained in sub-section (1), the Central Government may, on the recommendation of the Reserve Bank and having regard to the adequacy of the paid-up capital and reserves of a housing finance institution which is a company in relation to its deposit liabilities, declare by order in writing that the provisions of sub-section (1) shall not be applicable to such housing finance institution for such period as may be specified in the order:
 Provided that no such order shall be made unless the amount in the reserve fund under sub-section (1), together with the amount in the share premium account, is not less than the paid-up capital of the housing finance institution.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 30
 
 30. Reserve Bank to regulate or prohibit issue of prospectus or advertisement soliciting deposits of money—The Reserve Bank may, if it considers necessary in the public interest so to do, by general or special order,—
@@ -387,10 +371,6 @@ Provided that no such order shall be made unless the amount in the reserve fund 
 (2) Where, in the case of a housing finance institution, being a company, the auditor has made, or intends to make a report to the National Housing Bank and the Reserve Bank under sub-section (1), he shall include in his report under sub-section (2) of section 143 of the Companies Act, 2013 (18 of 2013), the contents of the report which he has made, or intends to make, to the National Housing Bank and the Reserve Bank.
 (3) Where the National Housing Bank is of the opinion that it is necessary so to do in the public interest or in the interest of the housing finance institution or in the interest of the depositors of such institution, it may at any time and shall, on being directed to do so by the Reserve Bank, by order, direct that a special audit of the accounts of the housing finance institution in relation to any such transaction or class of transactions or for such period or periods, as may be specified in the order, shall be conducted and the National Housing Bank may appoint an auditor or auditors to conduct such special audit and direct the auditor or the auditors to submit the report to it.
 (4) The remuneration of the auditors as may be fixed by the National Housing Bank, having regard to the nature and volume of work involved in the audit and the expenses of or incidental to the audit, shall be borne by the housing finance institution so audited.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 143]]
 
 ## Provision 33A
 
@@ -465,10 +445,6 @@ Provided that where any decree, order, certificate or other authority from a cou
 CHAPTER VA
 OTHER PROVISIONS RELATING TO HOUSING FINANCE INSTITUTIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 45ZA]]
-
 ## Provision 36C
 
 36C. Definitions.—In this Chapter, unless the context otherwise requires,—
@@ -493,10 +469,6 @@ OTHER PROVISIONS RELATING TO HOUSING FINANCE INSTITUTIONS
 36E. Application to the recovery officer.—(1) Where any borrower, who is under a liability to an approved institution under an agreement, makes any default in repayment of any assistance or any instalment thereof or otherwise fails to comply with the terms of said agreement, then, without prejudice to the provisions of section 69 of the Transfer of Property Act, 1882 (4 of 1882), the approved institution may apply, to the recovery officer within the limits of whose jurisdiction the borrower actually and voluntarily resides, or carries on business, or personally works for gain, or the cause of action wholly or in part arises, for the sale of the property pledged, mortgaged, hypothecated or assigned to the approved institution as security for the dues.
 (2) Where an approved institution, which has to recover its dues from any borrower, has filed an application to the recovery officer under sub-section (1) and the same property is also pledged, mortgaged, hypothecated or assigned to another approved institution or person, the other approved institution or person may join the approved institution at any stage of the proceedings, before the final order is passed, by making an application to that recovery officer.
 (3) In the application under sub-section (1) or sub-section (2), the nature and extent of the liability of the borrower to the approved institution or person, the grounds on which it is made shall be stated and it be in such form and be accompanied by such documents or other evidence as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 69]]
 
 ## Provision 36F
 
@@ -639,10 +611,6 @@ FUNDS, ACCOUNTS AND AUDIT
 (4) The auditors shall make a report to the National Housing Bank upon the annual balance sheet and accounts examined by them and in every such report, they shall state whether in their opinion the balance sheet is a full and fair balance sheet containing all necessary particulars and properly drawn up so as to exhibit a true and fair view of the state of affairs of the National Housing Bank and in case they had called for any explanation or information from the Board or any officer or other employee of the National Housing Bank, whether it was given and whether it was satisfactory.
 (5) The National Housing Bank shall furnish to the Central Government and the Reserve Bank within four months from the date on which the annual accounts of the National Housing Bank are closed and balanced, a copy of its balance sheet as on the close of the relevant year together with a copy of the profit and loss account for the year and a copy of the auditors’ report and a report of the working of the National Housing Bank during that year, and the Central Government shall, as soon as may be after they are received by it, cause the same to be laid before each House of Parliament.
 (6) Without prejudice to anything contained in the preceding sub-sections, the Central Government may, at any time, appoint the Comptroller and Auditor-General of India to examine and report upon the accounts of the National Housing Bank and any expenditure incurred by him in connection with such examination and report shall be payable by the National Housing Bank to the Comptroller and Auditor-General of India.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
 
 ## Provision 41
 

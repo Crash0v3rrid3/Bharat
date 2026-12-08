@@ -166,10 +166,6 @@ CHAPTER-6
 11. 3 Physician/Nurses: Registered pharmacists shall seek cooperation from physicians, dentists and nurses wherever required.
 CHAPTER-7
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 26A]]
-
 ## Provision 12
 
 12. UNETHICAL ACTS: A registered pharmacist shall not aid or abet or commit any of the following acts which shall be construed as unethical –

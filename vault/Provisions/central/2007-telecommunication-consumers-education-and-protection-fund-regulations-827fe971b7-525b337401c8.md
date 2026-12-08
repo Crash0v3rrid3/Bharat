@@ -11,6 +11,158 @@ Original: [[Statutes/central/2007-telecommunication-consumers-education-and-prot
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-- (1) These regulations may be called the Telecommunication Consumers Education and Protection Fund Regulations, 2007.
+(2) They shall come into force on their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.--- In these regulations, unless the context otherwise requires,---
+(a) “Act” means the Telecom Regulatory Authority of India Act, 1997 (24 of 1997);
+(b)”Authority” means the Telecom Regulatory Authority of India established under sub-section (1) of section 3 of the Act;
+(c) “committee” means the committee constituted under regulation 7;
+(d) “consumer” means a consumer of a service provider under the Act and includes a customer and subscriber thereof;
+(e) “Corporation Bank” means the Corporation Bank specified under column 2 of the First Schedule to the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980);
+(f) “subscriber” means any person or legal entity, who or which subscribes to a service from the licensee;
+(g) " Telecommunication Consumers Education and Protection Fund” means the fund established by the Authority under regulation 5;
+(h) all other words and expressions used in these regulations but not defined, and defined in the Act and the rules and other regulations made thereunder, shall have the meanings respectively assigned to them in the Act or the rules or other regulations, as the case may be.
+CHAPTER II
+TELECOMMUNICATION CONSUMERS
+EDUCATION AND PROTECTION FUND
+
+## Provision 3
+
+3. Excess Amount collected by service providers from the subscribers to be transferred to the Telecommunication Consumers Education and Protection Fund in certain cases.---- (1) Without prejudice to any order or direction of the Appellate Tribunal or any court or other tribunal or any other provision of the Act or any other law for the time being in force, every service provider, who has collected from its subscribers any amount in excess of, ----
+(i) the rates of telecommunication service determined under any regulation or order or direction made under the Act, in a case where the rates have been determined and notified under sub-section (2) of section 11 of the Act; or
+(ii) the rates announced by the service providers, in a case where the rates have been notified as rates under market forbearance under sub-section (2) of section 11 of the Act, which has not been refunded to the concerned subscribers and lying as unclaimed with the service providers, shall,---
+(a) in a case where a direction has been made by the Authority under section 13 or any other provisions of the Act, within a period of thirty days, after being so directed, transfer the excess amount so collected to the credit of the Telecommunication Consumers Education and Protection Fund; or
+(b) in case where no direction has been made by the Authority under section 13 or any other provisions of the Act, within a period of thirty days, after expiry of twelve months from the date on which such amount became due for refund (including interest thereon, if any,) or after the expiry of the period of limitation specified under any law for the time being in force for refund of such amount, whichever is later, transfer the excess amount so collected to the credit of the Telecommunication Consumers Education and Protection Fund.
+(2) Any amount referred to in sub-clauses (i) and (ii) of sub-regulation (1) (including interest thereon, if any,) which had not been refunded to the concerned subscribers and lying as unclaimed, before the commencement of these regulations, with the service provider, for a period of twelve months, or more, from the date on which such amount became due for refund to the subscribers, or, after expiry of period of limitation specified under any law for the time being in force, whichever is later, shall, within thirty days after such commencement, be transferred to the credit of the Telecommunication Consumers Education and Protection Fund:
+Provided that such service provider shall not transfer such amount to the credit of the Telecommunication Consumers Education and Protection Fund collected, whether before or after the commencement of these regulations, in excess of the rates referred to in sub-clause (i) or sub-clause (ii) of sub-regulation (1), in respect of which,-----
+(i) a claim has been filed, under the Consumer Protection Act,1986 (68 of 1986) or before any court or tribunal, by a subscriber; or
+(ii) an order has been made under the Consumer Protection Act,1986 or an order has been made by any court or tribunal, and such amount shall be refunded to the subscribers in accordance with the order, made under that Act, or, of the court or tribunal, as the case may be.
+(3) The service provider shall, while making any transfer of the amount under sub-regulation (1) or sub-regulation (2),----
+(a) keep records of all such particulars relevant and as may be considered necessary by it for transfer of such money in respect of all sums included in such transfer;
+(b) furnish to the Authority, within fifteen days of transfer of such amount, a statement indicating therein the nature of all sums included in such transfer and such other details as may be relevant for transfer of such amount.
+
+## Provision 4
+
+4. Procedure for depositing the excess amount collected by service providers from the subscribers in the Consumers Education and Protection Fund.----(1) Any amount required to be transferred, under these regulations, by the service providers to the credit of the Telecommunication Consumers Education and Protection Fund shall be remitted into the branches of the Corporation Bank designated for the purpose by the said bank, within a period of thirty days of such amount becoming due to be credited to the Fund.
+(2) The amount, referred to in sub--regulation (1), shall be tendered by the service providers in the designated branches of the Corporation Bank along with challan in triplicate mentioning therein the head as “Telecommunication Consumer Education and Protection Fund”, and the Corporation Bank shall return two copies duly stamped to the service providers as token of having received the amount referred to in sub- regulation (1).
+(3) The service provider shall,---
+(a) fill in the full description and the nature of the amount tendered and its Head of Account in the challan referred to in sub-regulation (2);
+(b) file with the Authority one copy of the challan referred to in sub-regulation (2) evidencing deposit of the amount to the Telecommunication Consumers Education and Protection Fund.
+
+## Provision 5
+
+5. Telecommunication Consumers Education and Protection Fund.--- (1) There shall be established by the Authority a fund, to be called the “Telecommunication Consumers Education and Protection Fund".
+(2) There shall be credited to the corpus of the Telecommunication Consumers Education and Protection Fund,-- ---
+(a) the amount referred to in sub-regulations (1) and (2) of regulation 3;
+(b) any income, by way of interest, on the amount referred to in clause (a), or, from investment of such amount.
+(3) The custody, control and management of the Telecommunication Consumers Education and Protection Fund shall be vested in the Authority.
+(4) All the amounts referred to in clauses (a) and (b) of sub-regulation (2) credited to the Telecommunication Consumers Education and Protection Fund shall be kept in separate accounts in the Corporation Bank.
+
+## Provision 6
+
+6. Utilisation of the Telecommunication Consumers Education and Protection Fund.------(1) All expenditure of the Telecommunication Consumers Education and Protection Fund shall be met out of the incomes referred to in clause (b) of sub-regulation (2) of regulation 5.
+(2) The amount available by way of income referred to in clause (b) of sub-regulation (2) of regulation 5, shall be utilised on the recommendation of the committee after obtaining the approval of the Authority, on the expenditure for the following purposes only, namely:-
+(a) to undertake programmes to educate the consumers of the Telecommunication services about various measures taken by the Central Government or the Authority for protecting the interests of consumers of telecommunication services;
+(b) to conduct studies and market research projects, either directly or through specialized agencies or institutions on matters relating to protection of the interests of consumers of telecommunication services;
+(c) to organize seminars, symposia and workshops on the subject of consumer welfare and consumer education in the field of telecommunication:
+Provided that the expenditure during the initial eighteen months beginning from the date of commencement of these regulations may be incurred out of the amount referred to in clause (a) of sub-regulation
+(2) of regulation 5 for the purposes specified in this sub-regulation and in accordance with the provisions of these regulations:
+Provided further that the expenditure referred to in the first proviso shall in no case exceed five per cent. of the amount referred to in clause (a) of sub-regulation (2) of regulation 5 or rupees fifty lakh, whichever is less.
+Provided also that no such expenditure shall be incurred out of the amount referred to in clause (a) of sub-regulation (2) of regulation 5 after the expiry of the period of eighteen months referred to in the first proviso.
+(3) The accounts referred to in sub-regulation (4) of regulation 5 shall be operated, jointly by the presiding member and the member referred to in clause (e) of regulation 8.
+CHAPTER III
+COMMITTEE FOR UTILISATION OF TELECOMMUNICATION
+CONSUMERS EDUCATION AND PROTECTION FUND
+
+## Provision 7
+
+7. Constitution of Committee.----There shall be constituted a committee for,--
+(a) making recommendations to the Authority for utilisation of the amount for purposes referred to in clauses (a) to (c) of sub-regulation (2) of regulation 6;
+(b) the utilisation of the amount referred to in sub-regulation (2) of regulation 6 with the approval of Authority;
+(c) other purposes specified under these regulations.
+
+## Provision 8
+
+8. Composition of Committee.---- The committee shall consist of the following, namely:-
+(a) the Secretary in the Authority --- ex-officio presiding member;
+(b) two representatives to be nominated by Chairperson of the Authority from amongst such voluntary consumer organizations registered with the Authority ------------------------------- members;
+(c) two representatives of the service providers to be nominated by the Cellular Operators Association of India being a society registered under the Societies Registration Act,1860 (21 of 1860) or two representatives to be nominated by such other association of the service providers providing cellular mobile telephone service, as may be approved for the purposes of these regulations by the Authority ----------------------------------------------------- members;
+(d) two representatives of the service providers to be nominated by the Association of Unified Telecom Service Providers of India, being a society registered under the Societies Registration Act,1860 ( 21 of 1860) or two representatives to be nominated by such other association of the service providers providing unified access services, as may be approved for the purposes of these regulations by the Authority ---------------------------------------------- members;
+(e) Principal Advisor or the Advisor, being in charge of the Finance and Accounts Division, in the Authority, --------ex officio member;
+(f) Principal Advisor or the Advisor, being in charge of the Economic Division, in the Authority, -------------ex officio member;
+(g) Principal Advisor or the Advisor, being in-charge of the Regulatory Enforcement Division, in the Authority --------------------------------------------------------------------------- ex officio member;
+(h) Principal Advisor or the Advisor, being in-charge of the Quality of Service Division, in the Authority------------------------------------------------------------------------------------ ex officio convener member;
+
+## Provision 9
+
+9. Term of Office of the Committee.----(1) The term of office of every member in the committee, other than those referred to in clauses (a),
+(e), (f), (g) and (h) of regulation 8, shall be one year but such member shall be eligible for re-nomination by the Chairperson of the Authority, the Cellular Operators Association of India, the Association of the Unified Access Service Provider and other associations, as the case may be.
+(2) Any vacancy arising on account of resignation, retirement, death of a member or for any other reason, shall be filled by the Authority or the respective association, as the case may be, for the remaining period of the term of such member.
+
+## Provision 10
+
+10. Functions of the Committee. ------ (1) The committee shall prepare annual budget estimates of the income referred to in clause
+(b) of sub-regulation (2) of regulation 5 and the budget estimates of expenditure for utilisation of the amount referred to in regulation 6 along with the details of the programme, studies and market research projects, seminars, symposia and workshops and submit the same two months before beginning of each financial year for approval of the Authority:
+(2) The committee shall incur such expenditure on any of the purposes mentioned in clauses (a) to (c) of sub-regulation (2) of regulation 6 which has been included in the budget estimates referred to in sub-regulation (1) and sanctioned under sub-regulation (4) by the Authority.
+(3) Every expenditure referred to in sub-regulation (2) shall be incurred after having passed a resolution for incurring such expenditure in the meeting of the committee.
+(4) Every resolution referred to in sub-regulation (3) shall, mention the maximum amount of expenditure to be incurred and the purpose for such expenditure, and, such resolutions shall be submitted before the Authority for sanctioning of such expenditure.
+(5) A copy of the summary of the programmes referred to in clause (a), studies and market research projects referred to in clause (b) and seminars, symposia and workshops referred to in clause (c), of sub-regulation (2) of regulation 6, shall be provided to the Authority within thirty days of the conclusion of the programmes, market research projects and seminars, symposia and workshops, as the case may be.
+
+## Provision 11
+
+11. Meetings and Quorum.----- (1) The meetings of the Committee shall be held at Delhi.
+(2) Notice of not less than fifteen days in respect of a meeting of the committee shall be given to every member of the committee:
+Provided that when the presiding member of the committee calls for a meeting for consideration of any matter which in his opinion is urgent, a notice shorter than fifteen days but not less than three days shall be deemed to be sufficient notice for purpose of this regulation.
+(3) The presiding member of the committee shall preside over the meeting of the committee and in his absence, the convener of the committee shall preside over the said meeting and shall have all the powers of the presiding member of the committee at such meeting.
+(4) No business shall be transacted at a meeting unless majority of the members are present of which at least one member shall be a representative of a consumer organization referred to in clause (b) of regulation 8.
+(5) Every issue considered at a meeting of the committee shall be decided by a majority of votes of members present and voting and in the event of equality of votes on any issue or resolution, the presiding member of the committee shall, in addition, have a casting vote.
+(6) No act or proceeding of the committee shall be invalid merely by reason of-----
+(a) any vacancy in, or any defect in the constitution of, the committee; or
+(b) any defect in the appointment of a person acting as member or convener of the committee; or
+(c) any irregularity in the procedure of the committee not affecting the merits of the case.
+
+## Provision 12
+
+12. Minutes of the meeting.------(1) The minutes of every meeting of the committee shall be kept by the convener member of the committee.
+(2) The minutes of all proceedings of every meeting of the committee shall be kept by making at the conclusion of every such meeting, the entries thereof in books kept for that purpose with their pages consecutively numbered and each page of every such book shall be initialled or signed and the last page of the record of proceedings of each meeting in such books shall be dated and signed.
+(3) The minutes of each meeting of the committee shall contain a fair and correct summary of the proceedings thereof.
+(4) All the decisions of the committee shall be authenticated by the signature of the convener of the committee.
+(5) The minutes of each meeting of the committee constituted under regulation 7 shall be placed before the Authority within a period of fifteen days from the date of such meeting.
+
+## Provision 13
+
+13. Expenses of the Committee.----- The expenses (including traveling allowance and all other allowances) of the members of the committee for attending the meetings of the committee shall be borne by-----
+(a) the Authority, in respect of the two representatives nominated by the chairperson of the Authority under clause (b) of regulation 8 from amongst such voluntary consumer organizations registered with the Authority;
+(b) the Cellular Operators Association of India, the Association of Unified Telecom Service Providers of India and such other association of the service providers in respect of members nominated by them under clauses (c) and (d) of regulation 8.
+CHAPTER IV
+ACCOUNTS AND AUDIT OF TELECOMMUNICATION
+CONSUMERS EDUCATION AND PROTECTION FUND
+
+## Provision 14
+
+14. Maintenance of accounts.---- (1)The committee shall maintain proper and separate accounts and other relevant records in relation to the Telecommunication Consumers Education and Protection Fund giving therein the details of all receipts in, and, expenditure from, such Fund and other relevant particulars.
+(2) The accounts referred to in sub-regulation(1) shall be prepared and got audited before the expiry of six months from the end of each financial year.
+(3) The committee shall submit to the Authority the accounts referred to in sub-regulation (1) duly audited under regulation 15 and signed by all the members of the committee.
+
+## Provision 15
+
+15. Audit of Accounts and their publication.------ (1)The accounts of the Telecommunication Consumers Education and Protection Fund shall be audited by auditors who may be appointed by the Authority for the term of one year and such auditors shall be eligible for re-appointment.
+(2) No person shall be eligible to be appointed as an auditor under sub-regulation (1) unless he is a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act.
+(3) The accounts of the Telecommunication Consumers Education and Protection Fund shall, after the completion of the audit under sub-regulation (1) and submission thereof to the Authority under sub-regulation (3) of regulation 14, be published on the website of the Authority for information of the general public.
+CHAPTER V
+MISCELLANEOUS
+
+## Provision 16
+
+16. Payment of money for making refund to subscribers.----------
+(1) Any person, becoming entitled to refund of any amount as referred to in regulation 3 in pursuance of an order made by a Consumer Forum under the Consumer Protection Act,1986(68 of 1986) or by any court or tribunal, subsequent to the transfer of such amount to the Telecommunication Consumers Education and Protection Fund shall be paid such amount by the concerned service provider in accordance with the order made by the Consumer Forum or the court or tribunal, as the case may be, and such service provider may apply to the Authority for reimbursement of such amount.
+(2) The reimbursement of the amount referred to in sub-regulation (1) shall, on the recommendation of the committee, be made to the service provider after the approval of the Authority.
+
 ## Provision 17
 
 17. Power of Authority to issue directions for utilisation of the Telecommunication Consumers Education and Protection Fund.—
@@ -102,8 +254,4 @@ EXPLANATORY MEMORANDUM The Telecom Regulatory Authority of India had notified th
 2. The current CUTCEF composition includes five members from service providers’ associations viz. two each from Cellular Operators Associations of India (COAI) and Association of Unified Telecom Service Providers of India (AUSPI) and one from Internet & Broadband Service Providers of India (ISPAI). However, the AUSPI has now ceased to exist. The name of AUSPI is, therefore, required to be deleted from the CUTCEF composition. The constitution of CUTCEF is accordingly being amended through this amendment.
 3. The Committee reviews income & expenditure alongwith various activities carried out of TCEP Fund in a financial year (FY) while finalizing the budget estimates for the next FY in its annual meeting. However, the details of income accrued and expenditure incurred in the last quarter of the FY are not available for consideration by the committee as the meeting of committee is required to be organised well before the beginning of the last quarter of FY in pursuance of timelines prescribed in regulation 10 of the principal regulation, which envisages submission of budget estimates by the Committee for approval of the Authority two months before the beginning of next FY. This has necessitated making suitable changes in the provision regarding timelines for submission of annual budget estimates for approval of the Authority and amendment to that effect has been carried through these regulations.
 4. There has been reorganisation of Divisions in TRAI with Consumer Affairs (CA) and Quality of Service (QoS) now being two separate Divisions. Consequential changes in the related provisions have accordingly been made in the Regulation.
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 36]]
 

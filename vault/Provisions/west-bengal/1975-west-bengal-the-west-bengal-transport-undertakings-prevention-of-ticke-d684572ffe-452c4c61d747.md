@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) "transport vehicle" means a public service vehicle as defined in clause (25) of section 2 of the Motor of. Vehicles Act, 1939, belonging to a State Transport Undertaking or a passenger vehicle belonging to the Undertaking of the Calcutta Tramways Company Limited;
 (e) words and expressions used in this Act but not defined shall have the meanings assigned to them in the Motor Vehicles Act, 1939.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 3]]
-
 ## Provision 3
 
 3. Prohibition(cid:9) against(cid:9) travelling without ticket. Supply of (cid:9) ticket on(cid:9) payment of fare.(cid:9).—No person shall travel in any transport vehicle without a proper ticket issued for the journey.

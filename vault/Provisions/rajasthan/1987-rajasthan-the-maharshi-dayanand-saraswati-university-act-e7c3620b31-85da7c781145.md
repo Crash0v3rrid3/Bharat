@@ -155,6 +155,9 @@ Provided that the Board shall not amend, add or delete any Statute affecting the
 34. Provident Fund and Pension Fund:– (1) The University shall, for the benefit of its officers, teachers and employees, create provident 24 fund or pension fund or formulate an insurance scheme in such manner and subject to such conditions as may be prescribed.
 (2) The provisions of the Provident Funds Act, 1925 (Central Act 19 of 1925) shall apply to a fund or an insurance scheme as if it were a government fund or scheme and the University shall contribute to or invest in such fund or scheme.
 (3) Where a person in government employment is transferred on deputation or otherwise to the University, the terms and conditions relating to the fund and the scheme referred to in sub-section (1) shall be such as may be agreed to between the Government and the University.
+
+## Provision 35
+
 35. University Funds.-(1) There shall be a General Fund of the University to which all such incomes, fees and other receipts shall be credited under appropriate heads as may be prescribed.
 (2) The money received as contribution, aid or grant from the Central Government or the State Government or any other money received from any one else; as may be directed by the Board shall be credited to the Foundation Fund of the University.
 (3) The whole or part of the money deposited in the Foundation Fund of the University may be spent in such manner and for such purposes as may be prescribed or invested in such securities as are specified in section 20 of the Indian Trust Act, 1882 (Central Act 2 of 1882).

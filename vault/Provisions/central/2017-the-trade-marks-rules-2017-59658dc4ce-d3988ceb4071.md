@@ -56,10 +56,6 @@ Explanation: In calculating the turnover, reference rates of foreign currency of
 (y) All other words and expressions used but not defined in these rules but defined in the Act or in the Geographical Indications of Goods (Registration and Protection) Act, 1999 (48 of 1999), the Copyright Act, 1957 (14 of 1957) shall have the meanings assigned to them in those Acts.
 (2) In these rules, except as otherwise indicated, a reference to a section is a reference to that section in the Act, a reference to a rule is a reference to that rule in these rules, a reference to a Schedule is a reference to that Schedule to these rules and a reference to a Form is a reference to that Form contained in the Second Schedule or the Third Schedule, as the case may be, to these rules.
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 7]]
-
 ## Provision 3
 
 3. Principal place of business in India.— “Principal place of business in India” means—
@@ -195,10 +191,6 @@ Provided, the Registrar may call for a statement of requirements from the applic
 (4) Before abandoning the request in Form TM-C, as the case may be, for non-compliance of the statement of requirements when called for, the Registrar shall provide an opportunity of being heard in the matter.
 CHAPTER II
 PROCEDURE FOR REGISTRATION OF TRADEMARKS APPLICATION
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 45]]
 
 ## Provision 23
 
@@ -464,10 +456,6 @@ INTERNATIONAL REGISTRATION UNDER MADRID PROTOCOL
 (b) "electronic form" shall have the meaning as is assigned to it in clause (r) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000);
 (2) Words and expressions used in these rules, in the context of international application or international registration under Chapter IVA of the Act, but not defined shall have the same meaning and respectively assigned to them in the Madrid Protocol or the Common Regulations.
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 63
 
 63. Language.— An International Application or any communication relating thereto for transmission to International Bureau or any advice by way of notification of extension of protection to India resulting from the international registration shall be in English.
@@ -699,10 +687,6 @@ MISCELLANEOUS
 (a) contains or consists of a geographical indication with respect to goods or class or classes of goods not originating in the territory of a country, or a region or locality in that territory which such geographical indication indicates, if the use of such geographical indication in the trademark for such goods, is of such nature as to confuse or mislead the persons as to the true place of origin of such goods or class or classes of goods;
 (b) contains or consists of geographical indication identifying goods or class or classes of goods notified under sub-section (2) of section 22 of the Geographical Indications of Goods (Registration and Protection) Act, 1999 (48 of 1999).
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-geographical-indications-of-goods-registration-and-protection-act-00d8b470b5-e24a1707cb78#Provision 22]]
-
 ## Provision 107
 
 107. Single application under sub-section (2) of section 18.— (1) Where an application for the registration of a trademark for different classes of goods or services is made under sub-section (2) of section 18, the specification of goods or services contained in it shall set out the classes in consecutive numerical order beginning with the lowest number and indicate in each class the goods or services appropriate to that class.
@@ -749,10 +733,6 @@ MISCELLANEOUS
 115. Hearings.— (1) the hearing if any, in relation to any proceeding under the Act and rules may be held at the notified date and time and at such place within the territorial jurisdiction of the appropriate office as the Registrar may think fit: Provide that the hearing may also be held through video- conferencing or through any other audio-visual communication devices and in such cases the hearing shall be deemed to have taken place at the appropriate office.
 Explanation - For the purposes of this rule, the expression "communication device" has the same meaning as assigned to it in clause (ha) of sub section (ii) of section 2 of the Information Technology Act,2000 (21 of 2000).
 (2) Where an officer exercising the powers of the Registrar who has heard any matter under the Act or the rules, has reserved orders therein, is transferred from one office of the Registry to another or reverts to another appointment before passing an order or rendering decision therein, he may, if the Registrar so directs, pass the order or render the decision as if he had continued to be the officer in the office of the Trade Marks Registry where the matter was heard. Awards of Costs by Registrar
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 116
 
@@ -1100,10 +1080,4 @@ TRADE MARKS REGISTRY, Trade Marks Act, 1999 Notice of expiration of registration
 GOVERNMENT OF INDIA,
 TRADE MARKS REGISTRY, Trade Marks Act, 1999 Certificate of registration as Trade Marks Agent (rule 149) No........................... This is to certify that............................................................................................................................. ........................................................................ of...................................................................................... was registered on this...................................day of................................... 20.................. in the Register of Trade Marks Agents maintained under rule 149 of the Trade Marks Rules, 2017. Registrar of Trade Marks
 THE FORTH SCHEDULE Entry Matter in respect of which costs to be awarded Amount (In Rupees) No. 1 For one day's hearing involving examination of witnesses 1,000 2 For one day's hearing when there is no examination of witnesses 500 3 For adjournment of hearing granted on the petition of any party Rs. 1000 plus cost for re- summoning were due to be examined on the day 4 For striking out scandalous matter from an affidavit. 5,000 5 For not contesting the Opposition proceeding by the applicant if 10,000 opposition filed after reasonable notice 6 For not contesting the Opposition proceeding by the opponent 10,000 after filing of the Counter statement in the opposition proceedings 7 For attendance of witnesses 1000 (see note below) Subsistence allowance The fare by rail or steamer for the first Travelling allowance class or the second class each way and if there is no rail or steamer communication Rs. 50 or Rs. 20 per km. depending upon the rank and status of the witness. Note: the rates of subsistence allowance and travelling allowance for witness shall vary according to the status of the witness subject to the maximum prescribed above Scale costs allowable of in rule 118 proceedings before the Registrar F. No. 8/16/2015-IPR-IV-Pt. I RAJIV AGGARWAL, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 45]]
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 23]]
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 25]]
 

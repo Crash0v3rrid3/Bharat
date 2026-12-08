@@ -38,6 +38,9 @@ NOTTFICATION G.s.R 481(E).-In exercise of the powers confened by sub-section (l)
 (iv) any works or electric installation belonging to the Central Government or under its control. 4. Qualification for Chief Electrical Inspector.- No person shall be appointed to be a Chi ef Electrical Inspector unless-
 (a) he possesses a degree in electical engineering or its equivalent from a recognized University or Institution; and
 (b) he ha-s been regularly engaged for a period ofat least twenty years in the practice of electrical engineering of which not less than two years horrc haen cncnl in an elent#^al n' c-^ine-*i-^ 'no^ha-i^rl w,r Liler ' or in qeneration or transmission or distrihrrtion of elecfricitv, or i!! the administration of the Act and rules thereunder, in a position of responsibility.
+
+## Provision 5
+
 5. (l) Qualifibations for Electrical Inspectors.- No person shall be appciinted'to be an Electrical Ingpector unless -
 (a) he possesses a degree in Electrical Engineering or its equivalent from a recognized University or Institution; and
 (b) he has been regularly engaged for a period ofat least Gn years in the practice of elec,trical engineerihg, of ivhich not less than one year has been spent in an elechical or rdechanical engineering workshop or in generation or transmission or dishibution of electricity, or in the administration of the Act and rules thereunder, in a position of responsibility.
@@ -49,6 +52,9 @@ NOTTFICATION G.s.R 481(E).-In exercise of the powers confened by sub-section (l)
 (4) Every licensee and every owner of a generating station shall, if required so to do by an Inspector, provide reasonable means fo carrying out all tests, specified under the Act or regulations thereunder, of the applianccs or appaxafi$ used for the supply or use of ene.rry by him, as the case may be.
 (5) Upon such inspection, an Inspector may serve an order, within days fiom the date of such inspection, in the Form A, to any licensee, consum€r, owner or occupier, calling upon him to comply with any specified regulation and the person so served shall thereupon comply with the order within the period specified therein, ard shall repoft in writing to the Insp€ctor serving the order mentioning therein as to when the order has beslt complied with:
 Provided that, if within the period specified in the aforesaid order an appeal is tiled against the order by the person on whom such order has been sen'ed, the appellate authority may suspend its operation pending the decision of the appeal.
+
+## Provision 8
+
 8. Appeals. - (1) An appeal against an order served under these rules shall lie -
 (a) if the order is served by an Electrical Inspector, to the Chief Electrical Inspector;
 (b) if the order is served by a Chief Etectrical Inspector, to the Central Govemment.

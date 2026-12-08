@@ -169,10 +169,6 @@ Provided that the court may, for any adequate and special reasons to be mentione
 (c) a representative of such voluntary organisation engaged in the field of child welfare and development and child nutrition as the Government may, by notification in the Official Gazette, authorise in this behalf.
 (2) Where a complaint has been made by a representative of the voluntary organisation authorised under clause (c) of sub-section (1) and the court has issued a summons or, as the case may be, a warrant under sub-section (1) of section 204 of the Code of Criminal Procedure, 1973 (2 of 1974), the Assistant Public Prosecutor for that court shall take charge of the case and conduct the prosecution.
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-food-safety-and-standards-act-1115f520d2-91596090e242#Provision 42]]
-
 ## Provision 22
 
 22. Offences by companies.—(1) Where an offence under this Act has been committed by a company, every person who, at the time the offence was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:

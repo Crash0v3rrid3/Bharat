@@ -11,6 +11,17 @@ Original: [[Statutes/tamil-nadu/2010-tamil-nadu-the-tamil-nadu-laws-special-prov
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Tamil Nadu Laws (Special Provisions) No. 2 Act, 2010.
+(2) It extends to the Chennai Metropolitan Planning Area.
+(3) It shall be deemed to have come into force on the 27th day of July 2010.
+(4) It shall cease to have effect on the expiry of one year from the date of its commencement, except as respects things done or omitted to be done before such cesser, and upon such cesser section 8 of the Tamil Nadu General Clauses Act, 1891,(Tamil Nadu Act I of 1891) shall apply as if this Act had then been repealed by a Tamil Nadu Act.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-tamil-nadu/4b153ab04f9499bd-663090c71c40]]
+
 ## Provision 2
 
 2. Definitions.- (1) In this Act, unless the context otherwise requires,—
@@ -54,8 +65,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) commencement of any activity anywhere in the Chennai Metropolitan Planning Area in violation of the provisions of the Master Plan or any detailed development plan on or after the 27th day of July 2007;
 (c) unauthorized occupation on public street except in those cases which are covered under clause (d) of sub-section (1) of section 3; and
 (d) removal of people in slum area, hawkers and street vendors in accordance with policies of the Government, for clearance of land required for any public project.
+
+## Provision 5
+
 5. Act to override other laws.- The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law made by the legislature of the State for the time being in force.
+
+## Provision 6
+
 6. Power to give directions.- The Government may, from time to time issue such directions to any local authority or any authority under any relevant law as it may deem fit, for giving effect to the provisions of this Act and it shall be the duty of such local authority or authority to comply with such directions.
+
+## Provision 7
+
 7. Repeal and saving.-
 (1) The Tamil Nadu Laws (Special Provisions) Ordinance, 2010 is hereby repealed.
 (2) Notwithstanding such repeal anything done, any action taken or any direction given under the said Ordinance shall be deemed to have been done, taken or given under this Act.

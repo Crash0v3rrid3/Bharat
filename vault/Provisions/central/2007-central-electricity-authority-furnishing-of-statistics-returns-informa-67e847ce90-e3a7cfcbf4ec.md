@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 11. Restriction on publication of information and returns - (1) No information, no individual return and no part thereof with respect to any particular industrial or commercial concern, given for the purposes of these regulations shall, without the previous consent in writing of the owner for the time being of the industrial or commercial concern in relation to which the information revealing the commercial and technical confidentiality, be published in such manner as would enable any particulars to be identified as referring to a particular concern.
 (2) Except for the purposes of these regulations, no person who is not engaged in the collection of statistics under these regulations shall be permitted to see any information or individual return referred to in sub-section (1).
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 73]]
-
 ## Provision 2
 
 2. Steam Turbine Coal -Lignite – Gas/ Multifuel

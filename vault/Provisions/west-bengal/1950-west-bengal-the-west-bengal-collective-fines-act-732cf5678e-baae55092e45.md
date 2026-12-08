@@ -25,6 +25,10 @@ Provided that the State Government may, in lieu of the rules referred to in sub-
 (a) the expression "Calcutta" means the town of Calcutta as defined in section 3 of the Calcutta Police Act, 1866, together with the suburbs of Calcutta as defined by not ification under sec-tion 1 of the Calcutta Suburban Police Act, 1866;
 (b) the expression "inhabitants of an area" includes persons who themselves or by their agents or servants occupy or hold land or other immovable property within such area, and landlords who themselves or by their agents or servants collect rents from holders or occupiers of land in such area, notwithstanding that they do not actually reside therein.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
+
 ## Provision 3
 
 3. Bar to legal pro- ceedings.—No suit, prosecution or other legal proceedings whatsoever shall lie against any person for or in respect of anything which is in good faith done or intended to be done under this Act.

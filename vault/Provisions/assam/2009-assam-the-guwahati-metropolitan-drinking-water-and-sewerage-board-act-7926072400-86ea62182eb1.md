@@ -397,10 +397,6 @@ Provided that Railway Administration may take up the works mentioned herein abov
 (2) The Board may remove or otherwise deal with any construction or development made in contravention of the provisions of sub-section (1) in such manner as it thinks fit having regard to the maintenance of its services and any cost including departmental charges incurred by the Board in this regard shall be recovered from the person who made the development or construction:
 Provided that in case of construction or development made by the Telegraph Authority, the Board may remove or otherwise deal with it in such manner as it thinks fit and recover the cost including departmental charges incurred by the Board in this regard after giving the Telegraph Authority an opportunity of executing it within such reasonable period as the Board may fix for the purpose.
 
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 12]]
-
 ## Provision 77
 
 77. Penalty in case of default of payment of charges.—(1) If a person liable for payment of any charges, does not, within thirty days of the service of the notice of demand on him under this Act pay the sum due, he shall be deemed to be in default.

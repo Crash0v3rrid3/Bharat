@@ -376,10 +376,6 @@ Provided that nothing contained in this clause shall apply to any employment und
 (d) enter into a contract of service with, or accept an appointment to a boardof directors of, or accept an offer of employment with, an entity with which he had direct and significant official dealings during his term of office as such.
 (2) The Chairperson and Members shall not communicate or reveal to any person any matter which has been brought under his consideration or known to him while acting as such.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 28
 
 28. Officers and other employees of Authority.—(1) The appropriate Government may, in consultation with the Authority appoint such officers and employees as it considers necessary for the efficient discharge of their functions under this Act who would discharge their functions under the general superintendence of the Chairperson.
@@ -571,10 +567,6 @@ Provided that nothing contained in this clause shall apply to any employment und
 (d) enter into a contract of service with, or accept an appointment to a board of directors of, or accept an offer of employment with, an entity with which he had direct and significant official dealings during his term of office as such.
 (2) The Chairperson or Judicial Member or Technical or Administrative Member shall not communicate or reveal to any person any matter which has been brought under his consideration or known to him while acting as such.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 51
 
 51. Officers and other employees of Appellate Tribunal.—(1) The appropriate Government shall provide the Appellate Tribunal with such officers and employees as it may deem fit.
@@ -620,11 +612,6 @@ Explanation.—For the purposes of this section,—
 (b) “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 (56 of 1980) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
 
 ## Provision 57
 

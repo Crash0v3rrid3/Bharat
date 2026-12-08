@@ -286,6 +286,10 @@ CHAPTER XII Miscellaneous
 120. A register of telephone calls shall be maintained in U.I.T. Form No. 40.
 121. For maintaining a record of assessment and objections relating to betterment charges the assessment list and the Register of objections shall be maintained in U.I.T. Form No. 41 and 42 respectively when assessment is completed, each item will be attested by the Assessing Officer and the list shall be totalled and checked. Subsequent changes in the list if any, will also similarly be attested. Demand and collection register for betterment charges shall be maintained in U.I.T. Form No. 2.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/state-rajasthan/bbcb3382a84b48dc-2218370e3cb2#Provision 28]]
+
 ## Provision 122
 
 122. (i) Register for these taxes, fee etc., which are collected by means of licence shall be kept in U.I.T. Form No. 43. Note—^The principle underlying the license system of collection is that the dues are paid strictly in advance and there should be no question of arrears consequently no Demand and collection register need be kept for them.

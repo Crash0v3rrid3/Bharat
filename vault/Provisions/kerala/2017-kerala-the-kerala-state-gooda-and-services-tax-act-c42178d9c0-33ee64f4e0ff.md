@@ -447,10 +447,6 @@ Provided further that any extension of time limit notified by the Commissioner o
 (5) Any registered person, who has furnished the details under sub-section (2) for any tax period and which have remained unmatched under section 42 or section 43, shall, upon discovery of any error or omission therein, rectify such error or omission in the tax period during which such error or omission is noticed in such manner as may be prescribed, and shall pay the tax and interest, if any, in case there is a short payment of tax on account of such error or omission, in the return to be furnished for such tax period:
 Provided that no rectification of error or omission in respect of the details furnished under sub-section (2) shall be allowed after furnishing of the return under section 39 for the month of September following the end of the financial year to which such details pertain, or furnishing of the relevant annual return, whichever is earlier.
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 39
 
 39. Furnishing of returns.—(1) Every registered person, other than an Input Service Distributor or a non-resident taxable person or a person paying tax under the provisions of section 10 or section 51 or section 52 shall, for every calendar month or part thereof, furnish, in such form and manner as may be prescribed, a return, electronically, of inward and outward supplies of goods or services or both, input tax credit availed, tax payable, tax paid and such other particulars as may be prescribed on or before the twentieth day of the month succeeding such calendar month or part thereof.
@@ -491,10 +487,6 @@ Provided that no such rectification of any omission or incorrect particulars sha
 (9) Where any reduction in output tax liability is accepted under sub-section (7), the interest paid under sub-section (8) shall be refunded to the recipient by crediting the amount in the corresponding head of his electronic cash ledger in such manner as may be prescribed:
 Provided that the amount of interest to be credited in any case shall not exceed the amount of interest paid by the supplier.
 (10) The amount reduced from the output tax liability in contravention of the provisions of sub-section (7) shall be added to the output tax liability of the recipient in his return for the month in which such contravention takes place and such recipient shall be liable to pay interest on the amount so added at the rate specified in sub-section (3) of section 50.
-
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
 
 ## Provision 43
 
@@ -793,10 +785,6 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 70. Power to summon persons to give evidence and produce documents.—(1) The proper officer under this Act shall have power to summon any person whose attendance he considers necessary either to give evidence or to produce a document or any other thing in any inquiry in the same manner, as provided in the case of a Civil Court under the provisions of the Code of Civil Procedure, 1908 (Central Act 5 of 1908).
 (2) Every such inquiry referred to in sub-section (1) shall be deemed to be a “judicial proceedings” within the meaning of section 193 and section 228 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 71
 
 71. Access to business premises.—(1) Any officer under this Act, authorised by the proper officer not below the rank of Joint Commissioner, shall have access to any place of business of a registered person to inspect books of account, documents, computers, computer programs, computer software whether installed in a computer or otherwise and such other things as he may require and which may be available at such place, for the purposes of carrying out any audit, scrutiny, verification and checks as may be necessary to safeguard the interest of revenue.
@@ -807,11 +795,6 @@ Provided that the period of six months may, on sufficient cause being shown, be 
 (iv) cost audit report, if any, under section 148 of the Companies Act, 2013 (Central Act 18 of 2013);
 (v) the income-tax audit report, if any, under section 44AB of the Income Tax Act, 1961 (Central Act 43 of 1961); and
 (vi) any other relevant record, for the scrutiny by the officer or audit party or the chartered accountant or cost accountant within a period not exceeding fifteen working days from the day when such demand is made, or such further period as may be allowed by the said officer or the audit party or the chartered accountant or cost accountant.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 72
 
@@ -1101,10 +1084,6 @@ Explanation:––The period beginning with the date of such advance ruling and 
 (c) issuing commissions and compelling production of books of account and other records, have all the powers of a civil court under the Code of Civil Procedure, 1908 (Central Act 5 of 1908).
 (2) The Authority or the Appellate Authority shall be deemed to be a civil court for the purposes of section 195, but not for the purposes of Chapter XXVI of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), and every proceeding before the Authority or the Appellate Authority shall be deemed to be a judicial proceedings within the meaning of sections 193 and 228, and for the purpose of section 196 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 106
 
 106. Procedure of Authority and Appellate Authority.—The Authority or the Appellate Authority shall, subject to the provisions of this Chapter, have power to regulate its own procedure.
@@ -1157,17 +1136,9 @@ Provided that the Revisional Authority may pass an order under sub-section (1) o
 109. Appellate Tribunal and Benches thereof.—(1) Subject to the provisions of this Chapter, the Goods and Services Tax Tribunal constituted under the Central Goods and Services Tax Act, 2017 (Central Act 12 of 2017) shall be the Appellate Tribunal for hearing appeals against the orders passed by the Appellate Authority or the Revisional Authority under this Act.
 (2) The constitution and jurisdiction of the State Bench and the Area Benches located in the State shall be in accordance with the provisions of section 109 of the Central Goods and Services Tax Act, 2017 (Central Act 12 of 2017) or the rules made thereunder.
 
-**Citation candidates**
-
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 109]]
-
 ## Provision 110
 
 110. President and Members of Appellate Tribunal, their qualification, appointment, conditions of service, etc.—The qualifications, appointment, salary and allowances, terms of office, resignation and removal of the President and Members of the State Bench and Area Benches shall be in accordance with the provisions of section 110 of the Central Goods and Services Tax Act, 2017 (Central Act 12 of 2017).
-
-**Citation candidates**
-
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 110]]
 
 ## Provision 111
 
@@ -1185,10 +1156,6 @@ Provided that the Revisional Authority may pass an order under sub-section (1) o
 (a) in the case of an order against a company, the registered office of the company is situated; or
 (b) in the case of an order against any other person, the person concerned voluntarily resides or carries on business or personally works for gain.
 (4) All proceedings before the Appellate Tribunal shall be deemed to be judicial proceedings within the meaning of sections 193 and 228, and for the purposes of section 196 of the Indian Penal Code, 1860 (Central Act 45 of 1860) and the Appellate Tribunal shall be deemed to be civil court for the purposes of section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974). 120
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 112
 
@@ -1516,10 +1483,6 @@ Provided further that the said registered person shall furnish a statement, in s
 (v) such invoices or other prescribed documents were issued not earlier than twelve months immediately preceding the appointed day.
 (7) The amount of credit under sub-sections (3), (4) and (6) shall be calculated in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 141
 
 141. Transitional provisions relating to jobwork.—(1) Where any inputs received at a place of business had been despatched as such or despatched after being partially processed to a jobworker for further processing, testing, repair, reconditioning or any other purpose in accordance with the provisions of existing law prior to the appointed day and such inputs are returned to the said place on or after the appointed day, no tax shall be payable if such inputs, after completion of the jobwork or otherwise, are returned to the said place within six months from the appointed day:
@@ -1651,15 +1614,6 @@ Explanation:—For the purposes of jobwork, input includes intermediate goods ar
 (2) Where the Commissioner, or an officer authorised by him in this behalf, considers that the information furnished in the information return is defective, he may intimate the defect to the person who has furnished such information return and give him an opportunity of rectifying the defect within a period of thirty days from the date of such intimation or within such further period which, on an application made in this behalf, the said authority may allow and if the defect is not rectified within the said period of thirty days or, the further period so allowed, then, notwithstanding anything contained in any other provisions of this Act, such information return shall be treated as not furnished and the provisions of this Act shall apply.
 (3) Where a person who is required to furnish information return has not furnished the same within the time specified in sub-section (1) or sub-section (2), the said authority may serve upon him a notice requiring furnishing of such information return within a period not exceeding ninety days from the date of service of the notice and such person shall furnish the information return.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
-
 ## Provision 151
 
 151. Power to collect statistics.—(1) The Commissioner may, if he considers that it is necessary so to do, by notification, direct that statistics may be collected relating to any matter dealt with by or in connection with this Act.
@@ -1686,10 +1640,6 @@ Explanation:—For the purposes of jobwork, input includes intermediate goods ar
 ## Provision 156
 
 156. Persons deemed to be public servants.—All persons discharging functions under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 157
 

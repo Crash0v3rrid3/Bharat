@@ -140,12 +140,7 @@ Explanation.—In this section and in section 43, "apprentice" means an apprenti
 
 **Citation candidates**
 
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 67]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 40]]
-- [[Provisions/central/1961-the-apprentices-act-06bec18642-c59c8854a6ad#Provision 2]]
-- [[Provisions/central/1961-the-motor-transport-workers-act-2ad6c167e6-9ee80dcc345b#Provision 21]]
 - [[Provisions/chandigarh/1986-chandigarh-the-child-labour-prohibition-and-regulation-act-e844836c8d-7e54042cf5cf#Provision 14]]
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
 
 ## Provision 16
 
@@ -273,10 +268,4 @@ PROCESSES
 (63) Mechanical Lumbering;
 (64) Warehousing;
 (65) Processes involving exposure to free silica such as slate, pencil industry, stone grinding, slate stone mining, stone quarries, agate industry.
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 87]]
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 

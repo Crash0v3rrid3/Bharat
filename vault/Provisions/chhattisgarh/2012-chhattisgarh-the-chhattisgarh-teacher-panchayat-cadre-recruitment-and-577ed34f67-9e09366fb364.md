@@ -18,24 +18,20 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 NOTIFICATION No./P./PGVV/ 22/2012/ 1162. - In exercise of.the powers conferred by clause (b) of sub-section (1) of Section 53 and sub-section (1) of Secti_pn 70 read with sub-section (1) of Section 95 of the Chhattisgarh Panchayat Raj Adhiniyam, 1993 (No. 1 of 1994), the State_ Government hereby.makes the Chhattisgarh Te~'cher Panchayat Cadre {Recruitment anq Conditions of Service Rules, 2012, the same having been previously published as required by the sub-section (3) of Section 95 of the said act namely:-RULES
 1. Short title and commencement. "'.' (1) These rules may be called the Chhattisgarh Teacher PanchayatJ Cadre Recruitment and Conditions of Service J Rules, 2012.
 (2) These rules shall come into force with effect from the date of its publication in the Official Gazette.
-2. Definitions.- (1) In these rules, unless the context otherwise requires, (a ) "Act" means the Chhattisgarh Panchayat Raj Adhiniyam, 1993 • (No.1 of 1994);
-(b) Appointing Authority" in respect of teacher Panchayat Cadre me.ans such authority as specified in column (4) of Schedule -I; -"
-(c) "Examination" means competitive examination held for recruitment to. the service;
-(d) "Government" m.eans the Gov~rnment of Chhattisgarh;
-(e) "Panchayat" means Zila Panchayat, Janpad Pa:nchayat or Gram · Panchayat, as the case may be, consti~ted under the Act;
-(f) "Te<:1-cher Panchayat Cadre" means person appointed for t~_achir,g in schools under control of Zila Panchayat or Janpad Panchayat·:
-(g) Other Backward Classeslf means the Other Backward Classes of citiiens' as specified by the State Government vide Notification No. F.8-5..:XXV:4- · 84, dated 26th December, 1984 as amended from time to til,lle; -==========~=~~~~,~~~=~==== =. ======== (
-(h) "Schedule" means a Schedule appended to these rules;
-(i) "Scheduled Castes" means the Scheduled Castes as specified in relation to I this State under Article 341 of the Constifotion of India; . G) "Scheduled Tribes" mear.. s the Scheduled Tribes as specified in relation to this $tate under Article 342 of the Constitution of India;
-(k) "Screening Committee" means a Committee constituted. k-;: screening (scrutiny) of application of the candidate~;
-(1) /{Standing Committee" means an education committee of Zila Panchayat, Janpad Panchayat or Gram Panchayat as the case may be, constituted under the Act;
-(2) The words and expressions used but not defined in these rules shall carry the same meaning as have been assigned to them in the Chhattisgarh Panchayat Raj Adhiniyam,1993 (No.1 of 1994).
-3. Scope and application. - Without prejudice to the generality of the provisions contained in the Chhattisgarh Civil Service (General Conditions of Service) Rules, 1961, these rules shall apply to every member of the Service.
+
+## Provision 4
+
 4. Constitution of the Service.- The service shall consist of the following persons, namely:-. (1) Persons, who at the commetj.cement of these rules are holding in officiating capacity. or substantively the posts specified in Schedule-I;
 (2) Persons, recruited tQ the service before the commencement of these rules; and :the-
 (3) Persons, recruited to service in accordance with the provisions_ of these rules.
+
+## Provision 5
+
 5. Classification and scale of pay.- The classification of the service, the number of posts included in the service and the scale of pay attached thereto shall be in accordance with the provisions contained in the Schedule•!:
 Provided that the Government may, from time to time, add to or reduce the number of posts included in the service either on a permanent or temporary basis. ( )
+
+## Provision 6
+
 6. Method of Recruitment.- (1) Recruitment to the service, after commencement of these rules, shall be made by the following methods, namely: -
 (a) Direct recruitment through selection by merit or by competitive examination or as per order/instructi')n issued by the Government from time to time.
 (b) By promotion of the members of the service as shown in column (2) of Schedule - IV.
@@ -65,18 +61,35 @@ Provided that the Government may, from time to time, add to or reduce the number
 (xi) The merit list of grade wise candidates shall be displayed on the notice board of Zila Panchayat or Janpad Panchayat by the Appointing Authority.
 (xii) The merit list shall be published seperately' grade wise, subject wise and subject group wise of the qualified candidates and other (exempted/ relaxed) candidates. · (xiii) The appointment shall be made from the select list on the basis of roster prescribed by the State Government under the Chhattisgarh Lok Seva (Aunsuchit Jatiyon, Anusuchit Jan Jatiyon Aur Anya of Pichhade Vargon Ke Liye Arakshan) Adhiniyam, ·1 994 (No. 21 1994) and the roster maintained by Zila Panchayat and Janpad Panchayat, as the case may be. <9-a'h ):-P1~ m., ~ m (
 (8) In general the work of selection and appointment shall be completed by Zila Panchayat or.Janpa6l_ Panchayat, during the summer vacation before beginning of academic session.
-7. Compassionate Appointment.- Notwithstanding anything contained in rule 5, the State Government may sanction additional posts of Teacher (Panchayat) cadre as it deem fit. Eligible candidates may be given appointment on compassionate ground after the recommendation of the Collector.
+
+## Provision 8
+
 8. Probation.- Every candidate selected to the post of Teacher (Panchayat) cadre by direct recruitment shall be appointed in a particular school for a period of two years ·on probation which may be extended up to 5 years. At the end of every year Appointing Authority shall assess the work of Teacher (Panchayat) cadre. After the probation period of two years, on the basis of conduct and work of Teacher (Panchayat) cadre, the Panchayat may terminate the probation period. In case the work of Teacher (Panchayat) cadre is not found satisfactory then the probation period may be extended from one to three years. Thereafter their work shall be assessed after the end of the extended period. If there services are not found satisfactory their services shall be terminated:
 Provided that the appointed Teacher. (Panchayat) cadre shall be entitled for increments only after the completion of probation period.
-9. Promotion.- (1) Promotion shall be made by the Departmental Promotion Committee as specified in Schedule-IV.
-(2) The provisions of the Chhattisgarh Lok Seva (Padonnati) Niyam, 2003 with necessary changes shall be applicable for the promotion of the Teacher (Panchayat) cadre.
-10. Discipline and Control.- The Teacher (Panchayat) cadre. shall be under the administrative control of Zila Panchat or Janpad Panchayat, as the case may be. The general administrative standing committee of Zila panchayat or Janpad · Panchayat, as the case may be, shall be the disciplinary authority for major punishment and for minor punishment the Chief Executive Officer of conce;ned Panchayat shall be the-disciplinary authority.
+
+## Provision 11
+
 11. Termination Of Service.- Se_,vices vf the Teacher (Panchayat) cadre may be terminated at any time either y iving one month notice in writing by the employee to the appointing at:thority or by appointing authority to Teacher (Panchayat) cadre or by depositing one month salary by the employee.
+
+## Provision 12
+
 12. General Conditions of Service.- Conditions of service other than mentioned above shaff be the same as applicable to other employees of Zila Panchayat or Janpad Panchayat, as the case may be.
+
+## Provision 13
+
 13. Appeal.- Any order passed under these rules shall be appealed in accordance with the provisions of the Act.
+
+## Provision 14
+
 14. Interpretation. - If any question arises relating to the interpretation ·J these be rules, the same shall referred to the Government, whose decision ~hereon shall be- final.
+
+## Provision 15
+
 15. Relaxation.- Nothing in these rules shall be construed to limit or abr::ige the powers of the Governor to deal with the case of any person to whom tht..,-,c rules apply in such manner as may appear to him to be just and proper:
 Provided that any case shall not be dealt in within any manner less favourable to him than that provided in these rules.
+
+## Provision 16
+
 16. Repeal and Saving. - All rules corresponding to these rules and m force immediately before the commencement of these rules are hereby repealed in respect of matters covered by these rules:
 Provided t~at any order made or any action taken under the rules so repealed shall be deemed to have been made or taken under the corresponding provisions of these rules. By order and in the name of the Governor of Chhattisgarh, D. D. SINGH, Joint Secretary. · SCHEDULE-I See rule '.l (b} S.No. Teacl.er (Panchayat) Scale I I Cadre -------------------- ----------- __ j
 (1) (2) (3). ! -· ! \,.JL .~-.. r:nn-d.ttee of;z:t_a F\:1r1c1~,avat '-..,_
@@ -98,23 +111,4 @@ SCHEDULE- I See rule 6 (3) J IC.,.,_ No. rft~C cl1er Mini- lViaxi-:3duca.tio."1a
 5. Econornics Economics/ Applied Econornics/Business Economics
 6. Commerce One main subject Commerce/ Cost Accounting/ Financial Accountancy with Accountancy . Mathematics Mathematics/ Applied Mathematics Biology/ Genetic/ Micro Biology/ Biotechnology/ Molecular Biology/ Plant Physiology and zoology and Botany subject in graduation level.
 9. Geography Geography
-10. Sociology Sociology . Psychology Psychology I I H "'.,. - --r·
-12. orne.::,c1eno. l H )ffie Science
-13. Agricu ture Agriculture
-14. Professional Professional Mathematics Mathematics 15, Computer Science Passed with minimum of 50% marks in'the ! · subject of B.E./B.Tech. (Computer Science/ Informatio Technology) or B.E./ B.Tech. ·.(From any Branch) from any Deploma in Computer or M.sc. (Computer Science/ Computer Appli- catior,.), from recognized University
-16. History History /kd.ian Andent Hi.story
-17. Politicz..1 Science Political Science/Public Administration
-18. Sanskrit M.A. (Sanskri.t)/IvLA. (Classic::.)/Post ' _., Graduate De:ree (Acharya) in Sans\rit (B) Ivfinimum qualification for teacher (Panchayat):-Educational a.i d professional qualification -\following qualification from any recognized university/ institution: -
-(a) Graduation and two years diploma m elementary education· (by •w hatever known) OR Graduation with minimum 50% marks and one year bachelor in education science (B.Ed.) OR I Graduation with ~1unimum % marks and year }?9-chelor in education (B.Ed.), which should be in accordance with the NCTE (Recognition, norms and procedure) Regulation issued in this regard, from time to time. · OR ( / Higher secondary (or its equivalent),with minimum 50% marks and 4 years, bachelor in ele}Jlentary education science (B.EL,Ed.) OR Higher Secondary (or its equivalent) with minimum 50% marks and 4 years B.A..E d./ B.Sc.Ed. or B.A.Ed./B.. Sc. Ed. OR Graduation with miniinum 50% marks and 1 year B.Ed. (special education). And
-(b)- Pass in teacher eligibility test (TET) to be conducted by the appropriate Government_ in accordance with the guidelines issued by the NCTE for this purpose.
-(c) Graduation subjects in above graduation degree shall be as follows:-S.No. Subject Subject Group ( ) (2) (3) . English English literature will be a subject on graduation level \
-2. - Hindi Hindi literature will be a subject on graduation level
-3. Social Any two subject - History, Geography, Economic~ and Science ·political Science, any one of\them, subject geography or history will be compulsory
-4. Science Chemistry, Botany, Zoology, Military Science and Geology, Graduation in Engineering Subject as B.E./B. Tech.
-5. Chemistry Chemistry/ Biochemistry / Graduation in Engineering · Subject as B.E./B. Tech.
-6. Sanskrit Sanskrit literature will be a subject on graduation level or BA (Classics) and Shastri graduation degree in Sanskrit .. Mathematics. Any two subject from follo"\'ing with mathematics -Physics/ Chemistry/ Electroni~s / Computer Science/ Statistics, Military Science and Geology ', Or -( ) Graduation in Engineering Subject as B.E./B-. Tech. . 8. Librarian Degree in library science or graduate and one year diploma in.library science from any recognized institute. (C) Minimum qualification for Assistant TeachH F.:mchayat:-
-(i) Higher Secondary (Or its equivalent) with ri1inimum 50% marks and two-years diploma in elementary education (by whatever name known) OR Higher Secondary (or its equivalent) with minimum 45% marks and 2 years diploma in elementary education (by whatever name known) which shall be in accordance with NCTE (Recognition, norms and procedure) Regulation, 2002. OR Higher secondary (or its equivalent) with minimum 50% marks. OR Higher Secondary (or its equivalent) with minimum 50% marks and 2 years diploma in education (special education) OR Two years diploma in elementary education (by whatever name known) AND
-(ii) Passed in the teachers eligibility test (TET) to be conducted by the appropriate Government in accordance with the Guidelines issued by the NCTE for the purpose. Note -1. Reservation Policy: -Relaxation up to 5% in the qualification marks shall be given to the candidates belonging to reserved categories such as SC/ST/OBC/PH.
-2. Relaxation in minimum Educations Qualification:- If in the appointment of Assistant teacher (Panchayat) and teacher (Panchayat) D.Ed. and B.Ed. holder candidates are not available then the following relaxation will be given:-(A) For appo1ntrµent to teach in Class I to VIII, two year diploma in Elementary Education Science (by whatever name known). ( -================================== (B) F a ointment to teach in class VI to VIIt one year degree in education • bm~e relaxat1on will be effectiv,e up to 31st March 2014. Due to such n appointed teachers (Panchayat) Cadre employees has to gain mm qualification within two years of their appointment..
-3. Minimum marks obtained in TET:-(A) Higher Secondary or equivalent the applicants should get minimum 60% marks to teach classes I to class VI. ' (B) Graduate applicants should get minimum 60% marks to teach class VI to class VIII. (C) For SC/ST/ OBC/PH applicants of Higher Secondary (o r equivalent) and graduate candidate should get minimum 50% marks.
 

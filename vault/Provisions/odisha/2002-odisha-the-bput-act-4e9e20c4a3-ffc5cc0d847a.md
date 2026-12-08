@@ -443,10 +443,6 @@ Provided that nothing in this section shall, save as otherwise provided in this 
 (i) any constituent College, Institution or Department of any other University or of a deemed University within the meaning of section 3 of the University Grants Commission Act, 1956 which is directly managed, controlled and financed by such University or deemed University; and
 (ii) general Colleges or Institutions affiliated to other Universities which are mainly offering courses in subjects other than engineering and technology including information technology and its application, architecture, pharmacy, applied arts and crafts, management and applied sciences.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 41
 
 41. Special provisions for students.—Notwithstanding anything contained in this Act, the Statutes or the Regulations, every student of the Colleges, institutions or Departments which have been disaffiliated from other Universities in accordance with provisions of section 37 or 39, who was studying in any such College or Institution of Department and was eligible to be admitted to any examination held or conducted by any such other University shall be permitted to complete his courses of studies and be admitted to the examination of the University and the University shall make arrangement-

@@ -258,6 +258,9 @@ Provided further that if any Judicial Magistrate of the first class had, prior t
 
 61. In section 437,— tft (1) for the words "District Magistrate" wherever they occur, the words "Sub-divisional Judicial Magis-trate" shall be substituted; and
 (2) for the word "Magistrate", wherever it occurs, the words "Judicial Magistrate" shall be substitu-ted.
+
+## Provision 62
+
 62. In sub-section (1) of section 438, for the words "or District Magistrate", the words ", District Magistrate or Sub-divisional Judicial Magistrate" shall be substituted. ---nr."--,77-7-7.111111.111MOMW The West Bengal Separation of Judicial and 22(cid:9)
 
 ## Provision 63
@@ -492,5 +495,8 @@ PART I1A. I.—Powers with which an Executive Magistrate of the First Class may 
 (v) The post of Additional-Distriet Magistrate (Judicial) has seer, eliminated and while some powers exercisable by him have been assigned to' the Seshions Judge, some of -(cid:9) minor powers have been allotted to the 8 ubdivisional J aliciai • Magistrate.
 (vs) Suitable provision has been made for proper control • and supervision by the Sessions Judge or the Additional Sessions Judgek, over the Judicial ' Magistrates in the district or sessions division,
 (vii) Though the Ordinancee- primarily seeks to amend the • Code of Criminal Procedure, 1898, yet, section 29 -- of that Code has been so amended that Judicial Magistrates alone can try a case of any offence whether under the Indian Penal Code or under any other special or • local laW where the term "Magistrate" has been used without amending those laws passed or administered by the Union or the State Government.
+
+## Provision 2
+
 2. The proposed - measure seeks to replace the West Bengal Separation of Judicial and Executive Fumtions. Ordinance, 1968 (West Bengal Ordinance VII of 1968). - 3. As it is not practicable to refer the present legislation io the- Consultative Committee of Parliament on West Bengal legislation, -it has been decided, in view of the urgency of the matter, to enact the present legislation without such reference. • 0 WEGP- / - A-
 

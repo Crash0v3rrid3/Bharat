@@ -257,13 +257,6 @@ Provided further that in case of PPP projects where the InvIT is investing in in
 (iv) in case such holding of sponsor in the SPV results in the InvIT not having controlling interest and not having more than fifty one per cent. shareholding or interest in the SPV, the sponsor shall enter into a binding agreement with the InvIT to ensure that decisions taken by the sponsor including voting with respect to the SPV are in compliance with these regulations and not against the interest of the InvITs or the unit holders and shall be subject to further guidelines as may be specified by the Board.
 (4) Any holding by sponsor in InvIT, exceeding fifteen per cent. on a post issue basis, shall be held for a period of not less than one year from the date of listing of such units. Rights and responsibilities of the valuer and auditor
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 247]]
-- [[Statutes/central/2008-the-securities-and-exchange-board-of-india-issue-and-listing-of-debt-s-37d07b55c3-da55038b71d0]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 13
 
 13. (1) The valuers shall comply with the following conditions at all times,–
@@ -845,8 +838,4 @@ SCHEDULE VI See regulation 7(d) CODE OF CONDUCT FOR InvIT AND PARTIES TO THE Inv
 UK SINHA
 CHAIRMAN
 SECURITIES AND EXCHANGE BOARD OF INDIA
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 

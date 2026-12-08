@@ -87,10 +87,6 @@ Provided that the holder of such fragment may mortgage or transfer it to the Sta
 CHAPTER III
 PROCEDURE FOR CONSOLIDATION 1947: Bom.LXII
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 15
 
 15. Government may of its own accord or on application declare its intention to make scheme for consolidation of holdings.—With the object of consolidating holdings in any village, mahal, taluka or tahsil or any part thereof for the purpose of better cultivation of lands therein, the State Government may of its own motion or on an application made in that behalf declare by a notification in the Official Gazette and by publication in the prescribed manner in the village or villages concerned its intention to make a scheme for the consolidation of holdings in such village or villages or part thereof as may be specified. On such publication in the village concerned the State Government may appoint a Consolidation Officer who shall proceed to prepare * * * a scheme for the consolidation of holdings in such village or villages or part thereof, as the case may be in the manner hereinafter provided.
@@ -111,10 +107,6 @@ Provided that no claim for compensation on account of the extinction or diminuti
 (b) if in any area under consolidation no land is reserved for any public purpose including extension of the village sites, or if the land so reserved in inadequate, to assign other land for such requirements and for that purpose to effect a proportionate cut in all the holdings of the village.
 (2) Where a proportionate cut in all the holdings of a village has been effected under sub-section (1), the State Government shall pay to every person affected thereby compensation in respect of the land recovered by such cut at the market value of the land at the date of the publication of the notification under section 15.
 (3) Save as provided in sub-section (2), the amount of such compensation shall be determined by the Consolidation Officer, so far as practicable in accordance with the provisions of sub-section (1) of section 23 of the Land Acquisition Act, 1894.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 19
 

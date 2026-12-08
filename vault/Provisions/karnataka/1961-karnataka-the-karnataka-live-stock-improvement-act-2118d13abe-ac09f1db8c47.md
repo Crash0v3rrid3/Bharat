@@ -126,10 +126,6 @@ Provided that no fee shall be charged for the grant of the licence.
 
 17. Officers to be public servants.—The Director, every Licensing Officer, all officers and persons authorised by the Director or the Licensing Officer under this Act, and all village officers and servants shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 18
 
 18. Bar of certain proceedings.—(1) No prosecution or other proceeding shall lie against any officer or servant of the State Government for any act done or purporting to be done under this Act, without the previous sanction of the State Government.
@@ -160,8 +156,4 @@ Provided that no fee shall be charged for the grant of the licence.
 22. Repeal and Savings.—The Mysore Live-Stock Improvement Act, 1951 (Mysore Act XIX of 1951) as in force in Mysore Area, the Bombay Live-Stock Improvement Act, 1933 (Bombay Act XXII of 1933) as in force in Belgaum Area, the Madras Live-Stock Improvement Act, 1940 (Madras Act XV of 1940) as in force in Mangalore and Kollegal Area and Bellary District, the Coorg Live-Stock Improvement Act, 1950 (Coorg Act III of 1950) as in force in Coorg District, are hereby repealed:
 Provided that the provisions of section 6 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899), and sections 8 and 24 of the said Act shall apply as if the said enactments had been repealed and re-enacted by this Act.
 NOTIFICATION (K.C. JAYALAKSHMI)
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 

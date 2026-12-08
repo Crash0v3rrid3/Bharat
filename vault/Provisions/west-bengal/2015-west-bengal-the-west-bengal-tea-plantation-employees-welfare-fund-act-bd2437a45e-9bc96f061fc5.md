@@ -82,6 +82,10 @@ Provided that the Board shall take its decision preferably within three months o
 (a) prosecute, conduct or defend before a Court any complaint or other proceeding arising under this Act; and
 (b) require any employer to supply or send any true copy of any document or information relating to the provisions of this Act and the rules made thereunder. te 15. or The State Government or any officer authorized by the State Government in this behalf may call for the records of the Board, inspect the same and supervise the working of the Board. repay It shall be the responsibility and duty of the employer to repay the loan amount along with the interest accrued thereon within the stipulated time.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 17
 
 17. Interest on u loans after stipulated ti.—If the employer fails to repay the loan amount togetherwith interest within the stipulated time, he shall be liable to pay the penal 'interest at such rate as may be prescribed. (cid:9) PART III THE KOLKATA GAZETTE, EXTRAORDINARY, AUGUST 11, 2015 6(cid:9) (Sections 18-22.) Where any money is due to the Board from an employer under this Act, the of sums or loans Board or any person authorized by the Board may, without prejudice to any other Board. mode of recovery make an application to the State Government for the recovery of the money due to the Board, and if the State Government is satisfied that any money is so due, it shall issue a certificate for that amount to the collector who shall proceed to recover the same in the same manner as an arrcar of land revenue and the provision of Bengal Public Demands Recovery Act, 1913 will apply mutatis mutandis. B II e I n o. f A ct. ( I ) Any person who wilfully obstructs an Inspector in the exercise of his powers or discharge of his duties under this Act or fails to produce for inspection on demand by an Inspector any registers, records, returns or other documents maintained in pursuance of the provisions of this Act or the rules made thereunder or to supply to him on demand true copies of any such documents, shall, on conviction, be punished with imprisonment for a term which may extend to one year or with fine which may extend to one thousand rupees; or with both.
@@ -100,8 +104,4 @@ PART III(cid:9) THE KOLKATA GAZE (cid:9)I I L, EXTRAORDINARY, AUGUST 11, 2015(ci
 (i) any other matter which under this Act is required to he or may be prescribed.
 (3) The rules, as soon as they are made, be laid before the State Legislature. The members of the Board, the Inspectors and all other officers and other fficers and employees of the Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860. of. rotection to 24. No suit, prosecution or other legal proceeding shall lie against any person or ood faith. anything which is in good faith done or intended to be done under this Act. i o f w fic e u r l t t o ie r s e. move 25. If any difficulty arises in giving effects to the provisions of this Act, the State Government may, by order, make such other provisions or give such direction, not inconsistent with the provision of this Act, as appear to it to be necessary or expedient for the removal of difficulty. By order of the Governor,
 MADHUMATI MITRA, Secy. to the Govt. of West Bengal, Law Department.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

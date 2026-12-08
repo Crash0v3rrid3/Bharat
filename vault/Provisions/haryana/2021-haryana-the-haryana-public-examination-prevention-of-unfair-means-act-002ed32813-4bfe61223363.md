@@ -43,7 +43,3 @@ Explanation.— For the purposes of this sub-section, “organized crime” mean
 BIMLESH TANWAR,
 ADMINISTRATIVE SECRETARY TO GOVERNMENT, HARYANA, LAW AND LEGISLATIVE DEPARTMENT.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

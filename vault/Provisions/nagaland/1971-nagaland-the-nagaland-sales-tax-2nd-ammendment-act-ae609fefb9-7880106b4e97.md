@@ -104,6 +104,9 @@ SCHEDULE-I I See Section (8) SI. Description of exempted Conditions and exceptio
 (d) Sales by Unit Canteens run by Offiàrs of the Armed Forces of India of goods obtained by such unit canteens from the Canteen Stores Department (India), to members of the Armed Forces of India at prices fixed by the Government of India.
 (e) Sales by the Canteen Stores Department (India) to members of the Armed Forces of India, at prices fixed by the Government of India 23.. Slate and Slate pencils.
 24. Pencils, paper, blotting paper, ink, inkpot, penholder, nib and eraser purchased for use by students.
+
+## Provision 25
+
 25. Scale, colour box, painting box, School map, exercise book and drawing book. -
 26. Glass used as Cattle fodder only.
 27. Handspun cotton yarn.

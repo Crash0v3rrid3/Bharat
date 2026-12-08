@@ -41,6 +41,10 @@ STATE AMENDMENT Uttar Pradesh Amendment of section 4 of Act No. XVII of 1878.—
 PART II
 OF THE APPLICATION OF WATER FOR PUBLIC PURPOSES
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/a54c734d007bbe14-c52925468d18]]
+
 ## Provision 5
 
 5. Notification to issue when water-supply is to be applied for public purposes.—Whenever it appears expedient to the State Government that the water of any river or stream flowing in a natural channel, or of any lake or other natural collection of still water, should be applied or used by the State Government for the purpose of any existing or projected canal or drainage-work, the State Government may, by notification in the Official Gazette, declare that the said water will be so applied or used after a day to be named in the said notification, not being earlier than three months from the date thereof.
@@ -80,6 +84,10 @@ Provided that, instead of the last clause of the said section 26, the following 
 
 11. Abatement of rent on interruption of water-supply.—Every tenant holding under an unexpired lease, or having a right of occupancy, who is in occupation of any land at the time when any stoppage or diminution of water-supply, in respect of which compensation is allowed under section 8, takes place, may claim an abatement of the rent prev iously payable by him for the said land, on the ground that the interruption reduces the value of the holding.
 STATE AMENDMENT Uttar Pradesh Amendment of section 11 of Act XVII of 1878.— In section 11 of the Northern India Ferries Act, 1878, for the words “one month’s thin” the word “three months” shall be substituted. Vide Uttar Pradesh Act XXIX of 1948, s. 2
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/a54c734d007bbe14-c52925468d18#Provision 11]]
 
 ## Provision 12
 

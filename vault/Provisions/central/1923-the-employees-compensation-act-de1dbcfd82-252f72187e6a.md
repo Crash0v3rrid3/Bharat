@@ -57,10 +57,6 @@ Provided that permanent total disablement shall be deemed to result from every i
 Provided that in making addition, the Central Government or the State Government, as the case may be, may direct that the provisions of this Act shall apply to such classes of persons in respect of specified injuries only.
 CHAPTER II WORKMEN’SCOMPENSATION
 
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-
 ## Provision 3
 
 3. Employer’s liability for compensation.—(1) If personal injury is caused to a employee by accident arising out of and in the course of his employment, his employer shall be liable to pay compensation in accordance with the provisions of this Chapter:
@@ -215,11 +211,6 @@ Provided that the provisions of this sub-section shall not apply in any case in 
 (6) The provisions of sub-section (4) shall apply in the ease of any amount for which an insurer is entitled to prove under sub-section (3), but otherwise those provisions shall not apply where the insolvent or the company being wound up has entered into such a contract with insurers as is referred to in sub-section (1).
 (7) This section shall not apply where a company is wound up voluntarily merely for the purposes of reconstruction or of amalgamation with another company.
 
-**Citation candidates**
-
-- [[Provisions/central/1909-the-presidency-towns-insolvency-act-377dcee92d-85508f08fb31#Provision 49]]
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 61]]
-
 ## Provision 14A
 
 14A. Compensation to be first charge on assets transferred by employer.—Where an employer transfers his assets before any amount due in respect of any compensation, the liability where for accrued before the date of the transfer, has been paid, such amount shall, notwithstanding anything contained in any other law for the time being in force, be a first charge on that part of the assets so transferred as consists of immovable property.
@@ -344,11 +335,6 @@ Provided further that where it comes to the notice of the Commissioner that appl
 24. Appearance of parties.—Any appearance, application or act required to be made or done by any person before or to a Commissioner (other than an appearance of a party which is required for the purpose of his examination as a witness) may be made or done on behalf of such person by a legal practitioner or by an official of an Insurance Company or a registered Trade Union or by an Inspector appointed under sub-section (1) of section 8 of the Factories Act, 1948 (63 of 1948), or under sub-section
 (1) of section 5 of the Mines Act, 1952 (35 of 1952), or by any other officer specified by the State Government in this behalf, authorised in writing by such person, or, with the permission of the Commissioner, by any other person so authorised.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 5]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 25
 
 25. Method of recording evidence.—The Commissioner shall make a brief memorandum of the substance of the evidence of every witness as the examination of the witness proceeds, and such memorandum shall be written and signed by the Commissioner with his own hand and shall form part of the record:
@@ -404,10 +390,6 @@ Provided further that no appeal by an employer under clause (a) shall lie unless
 31. Recovery.—The Commissioner may recover is an arrear of land-revenue any amount payable by any person under this Act, whether under an agreement for the payment of compensation or otherwise, and the Commissioner shall be deemed to be a public officer within the meaning of section 5 of the Revenue Recovery Act, 1890 (1 of 1890).
 CHAPTER IV RULES
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-revenue-recovery-act-d1cdb51544-4ade1cfd1d69#Provision 5]]
-
 ## Provision 32
 
 32. Power of the State Government to make rules.—(/) The State Government may make rules to carry out the purposes of this Act.
@@ -438,10 +420,6 @@ CHAPTER IV RULES
 34. Publication of rules.—(1) The power to make rules conferred by section 32 shall be subject to the condition of the rules being made after previous publication.
 (2) The date to be specified in accordance with clause (3) of section 23 of the General Clauses Act, 1897 GO of 1897); as that after which a draft of rules proposed to be made under section 32 *** will be taken into consideration, shall not be less than three months from the date on which the draft of the proposed rules was published for general information.
 (3) Rules so made shall be published in *** the Official Gazette *** and, on such publication, shall have effect as if enacted in this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 
 ## Provision 35
 
@@ -564,9 +542,4 @@ LIST OF OCCUPATIONAL DISEASES Serial Occupational disease Employment No
 5. Bronchopulmonary diseases caused by All work involving exposure to the risk concerned. hard metals.
 SCHEDULE IV (See section 4)
 FACTORS FOR WORKING OUT LUMP SUM EQUIVALENT OF COMPENSATION AMO PERMANENT DISABLEMENT AND DEATH. Completed years of age on the last birthday of the Factors employee immediately preceding the date on which the compensation fell due 1 2 Not more than 16…. 228.54 17…. 227.49 18…. 226.38 19…. 225.22 20…. 224.00 21…. 222.71 22…. 221.37 23…. 219.95 24…. 218.47 25…. 216.91 26…. 215.28 27…. 213.57 not more than 28…. 211.79 29…. 209.92 30…. 207.98 31…. 205.95 32…. 203.85 33…. 201.66 34…. 199.40 35…. 197.06 36…. 194.64 37…. 192.14 38…. 189.56 39…. 186.90 40…. 184.17 Completed years of age on the last birthday of the Factors employee immediately preceding the date on which the compensation fell due 1 2 41…. 181.37 42…. 178.49 43…. 175.54 44…. 172.52 45…. 169.44 46…. 166.29 47…. 163.07 48…. 159.80 49… 156.47 50… 153.09 51… 149.67 52… 146.20 53… 142.68 54… 139.13 55… 135.56 56… 131.95 57… 128.33 58… 124.70 59… 121.05 60….. 117.41 61….. 113.77 62….. 110.14 63….. 106.52 64….. 102.93 65 or more…. 99.37.
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 

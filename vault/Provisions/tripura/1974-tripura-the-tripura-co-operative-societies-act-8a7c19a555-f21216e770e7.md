@@ -75,10 +75,6 @@ REGISTRATION
 
 **Citation candidates**
 
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 2]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
 - [[Provisions/tripura/1974-tripura-the-tripura-co-operative-societies-act-8a7c19a555-f21216e770e7#Provision 3]]
 
 ## Provision 3
@@ -342,11 +338,6 @@ Provided that no part of the reserve fund shall be invested in the business of t
 (4) Any officer willfully failing to comply with the requirements of this section shall be personally liable for making good the amount to the society.
 (5) The reserve fund or bad debt reserve fund of a society invested by such society in accordance with the provisions of section 62 shall not be liable to attachment under any decree or order of a court in respect of any debt or liability incurred by the society.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 11]]
-
 ## Provision 59
 
 59. 2 of 1882.—(1) No society shall pay a dividend to its members at a rate exceeding nine per cent per annum. “(2) Notwithstanding anything contained in sub-section (1), a primary agricultural credit society shall pay a dividend to its members in accordance with the guidelines laid down by the Registrar in consultation with the National Bank”.1*
@@ -510,7 +501,6 @@ Explanation,_ For the purpose of this section, the expression “inspection” i
 **Citation candidates**
 
 - [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 20]]
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
 
 ## Provision 88
 
@@ -690,10 +680,6 @@ Explanation:—3. In this section, the expression “basic holding” has the sa
 119. The principal of and interest on the debentures issued under section 118, or any specified portion thereof, may carry, the guarantee of the government, subject to such maximum amount as may be fixed by the Government, and to such conditions as the government may think fit to impose.
 120. Upon the issue of the debentures under the provisions of section 118, the mortgaged properties and other assets referred to in sub-section (3) of section 118 held by the co-operative land development bank, shall vest in the Trustee, and the holders of debentures shall have a floating charge on all such mortgages and assets, and on the amount paid under such mortgages, and remaining in the hands of the co-operative land development bank or of the Trustee.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 121
 
 121. Mood of dealing with applications for loans.—Subject to the provisions of this Act and the rules made hereunder it shall be competent for the co-operative land development bank to advance loans fot the purposes referred to in section 115 and to hold lands the possession of which is transferred to them under the provisions of this Chapter. d 122 (1) The Cooperative Land Development Bank shall, with the approval of the Registrar, lay down procedure governing the loan policies and procedures for receipt and disposal of applications for loans.
@@ -711,11 +697,6 @@ Provided that where there is a dispute as regards the amount of any such debt, t
 128. (1) Notwithstanding anything contained in the Transfer of Property Act, 1882, or any other law for the time being in force, no mortgagor of property mortgaged to a co-operative land development bank, shall except with the prior consent in writing of the bank, and subject to such terms and conditions as the bank may impose, lease or create any tenancy rights on any such property;
 Provided that the rights of a co-operative land development bank shall be enforceable against the tenant purchaser, the lease or the tenant, as the case may be, as if he himself
 (2) Where land, mortgaged with possession to a co-operative land development bank, is in actual possession of a tenant, the mortgagor or the co-operative land development bank shall give notice to the tenant to pay rent to the co-operative land development bank during the currency of the lease and the mortgage, and on such notice being given, the tenant shall be deemed to have attorned to the co-operative land development bank.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
 
 ## Provision 129
 
@@ -754,10 +735,6 @@ Provided that any person who suffers damage on account of unauthorised improper 
 (2) A certificate by the Registrar under sub-section (1) shall be final and conclusive as to arrears due. The arrears stated to be due therein shall be recoverable according to the law for the time being in force for the recovery of arrears of land revenue.
 (3) If shall be lawful to the Collector to take necessary measures authorised by rule 111 of the Tripura Land Revenue and Land Reforms Rules, 1961 or any law or provision corresponding thereto for the time being in force until the arrears due to the co-operative land development bank together with interest and any incidental charges incurred in the recovery of such arrears are paid or security of such arrears is furnished to the satisfaction of the Registrar.
 (4) It shall be competent for the Registrar or a person authorised by him to direct conditional attachment of the property of the mortgagor unit the arrears due to the co-operative land development bank together with interest and any incidental charges incurred in recovery of such arrears, are paid or security for payment of such arrears is furnished to the satisfaction of the Registrar and the provisions of section 97 shall apply mutatis mutandis to conditional attachment or any property made or to be made under this section.
-
-**Citation candidates**
-
-- [[Statutes/tripura/1961-tripura-the-tripura-land-revenue-and-land-reforms-rules-4fbdfb145c-be7c2d963863]]
 
 ## Provision 138
 
@@ -917,20 +894,12 @@ Provided that no order to the prejudice of any society shall be passed without a
 (3) In making any rule under this Act the Government may direct that any person committing a breach thereof shall, on conviction by a court, be punishable with fine which may extend to fifty rupees and where the breach is a continuing one, with further fine which may extend to ten rupees for every day after the first breach during which the breach continues subsequent to such conviction.
 (4) Every rule made under this section shall be laid as soon as may be after it is made before the Legislative Assembly of Tripura while it is session for a total period of fourteen days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, the House agrees in making any modification in the rule or the House agrees that the rule should not be made, the rule shall thereafter have effect only in such modified form or be or no effect, as the case may be; so however, that any modification or annulment shall be without prejudice to the validity of anything done under that rule.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 166
 
 166. Repeal, saving and construction Bombay Act 4 of 1925 30 of 1950.—(1) The Bombay Co-operative Societies Act, 1925 (hereinafter referred to as the said Act), as extended to the Union territory of Tripura under section 2 of the Union Territories (Laws) Act, 1950, is hereby repealed;
 Provided that the repeal shall not affect the previous operation of the Act so repealed and anything done or any action taken or deemed to have been done or taken (including any appointment or delegation made, application or other document filed, certificate of registration granted, agreement executed, notification, order, direction or notice issued, regulation, form or bye-law framed, rule made or deemed to be made or proceeding instituted before any Registrar, Liquidator ot Tribunal or other officer, authority or person) by or under the provisions of the said Act, shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act, and shall continue in force unless and until superseded by anything done or any action taken under this Act.
 (2) Accordingly, all societies registered or deemed to be registered under the Act repealed the registration of which is in force at the commencement of this Act, shall on such commencement be deemed to be registered under this Act; and all proceedings pending immediately before such commencement before any Registrar, Liquidator or Tribunal or other officer, authority or person under the provision of the repealed Act shall stand transferred, where necessary to the Registrar, Liquidator or Tribunal or other corresponding officer, authority or person under this Act, and if no such office, authority or person exists or if there be a doubt as to the corresponding office, authority or person to such officer, authority or person as the Government may designate and shall be continued and disposed of before such officer, authority or person in accordance with the provisions of this Act.
 (3) Any reference to the Act repealed or to any provisions thereof or to any officer, authority or person entrusted with any functions there under, in any law for the time being in force or in any instrument or document, shall be construed, where necessary, as a reference to this Act or its relevant provisions or the corresponding officer, authority or person functioning under this Act, and the corresponding officer, authority or person, as the case may be shall have and exercise the functions under the repealed Act or under the instrument or document.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-union-territories-laws-act-38127a64bd-0f047e4497ee#Provision 2]]
 
 ## Provision 167
 

@@ -88,10 +88,6 @@ FUNCTIONS OF STATE GOVERNMENT ctions of 4. (1) The State Government shall ensure
 CHAPTER IV
 FUNCTIONS OF DEPARTMENTS OF STATE GOVERNMENT
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1976-gujarat-the-gujarat-town-planning-and-urban-development-act-32d90d7be1-5bdeafd63e73#Provision 2]]
-
 ## Provision 5
 
 5. Functions of Departments of Government.—(1) The Government departments of the State shall—
@@ -491,6 +487,10 @@ FINANCE, ACCOUNTS, AUDIT AND REPORTS
 (4) (a) All moneys belonging to the fund of the Authority shall be deposited in such bank as the State Government may, by general or special order direct.
 (b) Where the amount in the fund is not required to be applied immediately or at an early date for the purposes of this Act, it may be invested in any of the securities specified in clause (a), (b), (bb), (c) or (d) of section 20 of the Indian Trusts Act, 1882,
 (c) any interest earned on such deposits and investments shall be credited to the fund.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 34
 

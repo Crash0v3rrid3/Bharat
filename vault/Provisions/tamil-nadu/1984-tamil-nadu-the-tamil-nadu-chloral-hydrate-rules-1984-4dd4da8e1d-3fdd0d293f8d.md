@@ -38,21 +38,14 @@ Explanation. – The expression “for use in the course of his practice” mean
 Provided further that an approved practitioner in charge of a hospital, dispensary, maternity home or veterinary hospital other than a Central or state Government, local board or municipal hospital, dispensary, maternity home may possess five hundred grams of chloral hydrate and in such manner as may be specifically authorized by the Collector in each use.
 (3) A licensed dealer may possess mixtures or patent or proprietary medicines containing chloral hydrate in such quantity and in such manner its may be specified in his licence and may posses chloral hydrate in such quantity and in such manner as may be specified in his licence for use in the manufacture of drugs containing chloral hydrate.
 (4) The Director, Chemical Examiner‟s Laboratory. Madras may posses for use not exceeding three kilograms of chloral hydrate at any one time, without a licence.
+
+## Provision 4
+
 4. Import, export and transport.- (1) Any person may import, export or transport under permit upto one hundred gram of chloral hydrate as an ingredient of mixture or patent or proprietory medicines containing chloral hydrate not exceeding the limit prescribed in sub-rule (1) of Rule 3.
 (2) An approved practitioner may import, export or transport under permit such quantity of the drug as he may lawfully posses under sub-rule (2) of Rule 3.
 (3) A licensed dealer may subject to the conditions prescribed in the licence import mixtures or patent or proprietory medicines containing chloral hydrate and chloral hydrate in such quantities as may be fixed from time to time by the Collector under an Import permit issued by him. The licensed dealer may export mixtures or patent or proprietory medicines containing chloral hydrate to places outside the State of Tamil Nadu under an export permit granted by the collector, subject in such conditions as he may impose.
 (4) A licensed dealer may transport mixtures or patent in proprietory medicines containing chloral hydrate obtained from another licensed dealer, to his licensed premises nor exceeding the quantity permitted under his licence, under a transport permit issued by the supplying licensee.
 (5) The export, import and transport permits shall respectively, he is Forms C.X., C.I.P. and C.T.P.
-5. Sale.- (1) A licensed dealer may sell mixtures or patent or proprietory medicines containing chloral hydrate.,
-(i) as an ingredient of a mixture, on the authority of a prescription issued by an approved practitioner, subject ot the conditions laid down in sub-rule (1) of rule 3:
-(i) Substituted for the word “Madras” by the City of Madras (Alteration of Name Act, 1996 (Tamil Nadu Act, 28 of 1996).
-(ii) to an approved practitioner other than an approved veterinary practitioner in quantities not exceeding fifteen grams per month;
-(iii) To an approved practitioner in charge of a hospital, dispensary, maternity home, veterinary hospital or touring billet, or the head of a teaching institution where higher chemistry is taught, subject in the conditions laid down in the proviso to sub-rule (2) or rule 3;
-(iv) to a licensed dealer in quantities not exceeding the limit permitted under his licence.
-(v) to a veterinary practitioner subject to the conditions laid down in the proviso to sub-rule (2) of rule 3
-(2) No sale of the nature specified in column (1) of the Table below shall be made under clause (i) of sub-rule (1) unless the licensed dealer is also in possession of the appropriate licence under the Drugs and Cosmetics Rules, 1945, specified in column (2) thereof;
-THE TABLE Name of sale Nature of licence required under the Drugs and Cosmetics Rules, 1945
-(1) (2) Sale as an ingredient of a mixture or patent or Form 20 to operate a proprietor medicine containing chloral hydrate on pharmacy. the prescription of an approved practitioner. Sale to as approved practitioner for use in his Form 20 or 20-B practice. Sale to an approved practitioner in charge of a Form 20 – B hospital, dispensary, maternity home, veterinary hospital or touring billet or the head of a teaching institution where higher chemistry is taught. Sale to another licensed dealer Form 20 - B NOTES Madhu Kashyam whether prohibited liquor: A case was filed against the petitioner for offence under Section 4(1-A) of the Prohibition Act and Rule 5 of Tamil Nadu Chloral Hydrate Rules 1984. The petitioner was selling “Madhu Kashyam” under a valid licence granted under Drugs and Cosmetics Act, 1940 and medicinal Toilet Preparation Control Rules 1954. It was held that offence charged under Prohibition Act is not sustainable. Somasundarum vs Inspector of Police, Prohibition Wing, Tenkasi and another 1987 L.W. (Cr) 59
 
 ## Provision 6
 
@@ -67,6 +60,9 @@ THE TABLE Name of sale Nature of licence required under the Drugs and Cosmetics 
 (8) The licensee shall maintain correct accounts in Form C.Ac. and an inspection book in Form C.I.B. which shall be open for insptection at all times by any officer authorized by the Collector in this behalf.,
 (9) the licensee shall be bound by the Act and these rules and by any additional general rules or conditions that may be prescribed and shall, if so required by the Collector or any officer authorized by him, deliver the licence for amendment or issue of a fresh licence.,
 (10) Officers of the Police Department not below the rank of a Sub-Inspector, officers of the Revenue Administration Department not below the rank of a Revenue Inspector and Officers of the Drugs Control Administrations not below the rank of a Drugs Inspector are authorized to inspect the licences and licences premises, check the stock accounts and other records maintained under the licence, and carry out the duties and perform the functions appertaining to them under the Act and these rules. The licensee is prohibited from having any pecuniary dealings with such officers. Any shortage or excess of stock not accounted for to the satisfaction of the Collector shall render the licence liable as cancellation under these rules and the licensee liable to prosecution under the Act.
+
+## Provision 7
+
 7. Report and Saving.- (1) The Tamil Nadu Chloral Hydrate Rules, 1959 are hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action or proceedings taken under the 1959 rules, in so far as they are not inconsistent with the provisions of these rules, shall be deemed to have been done or taken under these rules. FORM C.L. See rules 2 (e) and 6 (1) of the Tamil Nadu Chloral Hydrate Rules, 1984 No. District Licence for the possession and sale of chloral hydrate or patent / proprietory medicine containing chloral hydrate by a dealer or for the manufacture of drugs containing chloral hydrate Sections 18 and 21 of the Tamil Nadu Prohibition Act, 1997 (Tamil Nadu Act X of 1937) I ---------------------------------------the Collector of ----------------------- district, hereby licence you -------------------------(name and address of licence) under the Tamil Nadu Chloral Hydrate Rules, 1984 to possess chloral hydrate or patent/proprietory medicines containing chloral hydrate at --------------------------------------address of the premises), subjects to the following conditions and stipulations to be observed by you (hereinafter called “the licensee”):-
 CONDITIONS
@@ -108,20 +104,4 @@ Explanation.- the terms “licence” and “licensee” include “authority”
 2. Currency of the licence
 3. Address of licensed premises with boundaries.
 4. Name and address of the licence
-5. Name of authority granting the licence and number and date of order Maximum limits.-Possession at a time Sale / Use in a month Sale / Use in a quarter. Sale / Use in year Note - Score out words not applicable
-SECTION II Statistics Year (Name of (Name of (Name of (Name of Initial Commodity Commodity Commodity Commodity of month Inspec -ting Officer
-(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) April. 2019 May. 2019 June. 2019 July. 2019 Aug. 2019 Sept. 2019 Oct. 2019 Nov. 2019 Dec. 2019 Jam. 2019 Feb. 2019 March 2019 Review 19 – 19 (Item of revenue) (Item of revenue) (Item of revenue) Period Period Period g Quan- e Quan- e Quan- e e tity tity tity s A D A D A D I
-(1) (2) (3) (4) (5) (6) (7) (8) (9) (10)
-SECTION III Details of punishment, if any inflicted on the license including warnings and admonitions issued
-(a) Date of offence
-(b) Nature of offence
-(c) Date of judgment or order
-(d) By whom inflicted
-(e) Number of case or order
-(f) Punishment
-SECTION IV Remarks by inspection officers Date: Remarks
-
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1937-tamil-nadu-the-tamil-nadu-prohibition-act-88414d7b5b-30c33ff9d196]]
 

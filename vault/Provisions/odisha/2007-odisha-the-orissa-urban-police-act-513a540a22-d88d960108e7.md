@@ -42,17 +42,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ORGANISATION, SUPERINTENDENCE AND CONTROL OF POLICE
 
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 4]]
-
 ## Provision 4
 
 4. Creation of " Commi- ssionerate.—The Government may,b y notification, create a Police Commissionerate for any area comprising the territorial area of any one or more ~orpor.ations. FT constituted under the Orissa Municipal Corporation Ordinance, 2003 and may include any other contiguous area as may be specified in the notification. n 5. A Commissionerate created under Section 4 shall consist of such number of police personnel of the Orissa Police Force constituted under Section 2 of the Police Act, 1861 in the several ranks and have such organisation and of funelions and duties as the Government may, by general or special order published in the Gazette, determine.
-
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 2]]
 
 ## Provision 6
 
@@ -71,15 +63,6 @@ Provided that no person shall be appointed as a Special Police Officer against h
 (4) Every Special Police Officer so appointed shall, on appointment-
 (a) receive a certificate of apppintrnent, in a form approved by the Government in this behalf, the acceptance of which shall be the conclusive evidence of his conken t to the appointment;
 (b) have the same powers, privileges and immunities and be liable to the same duties and responsibilities and subject to the same authorities as an ordinary police officer.
-
-## Provision 14
-
-14. Addilional Police OWcers.—(1) Additional police ORicers of such rank or grade for.such time and on such pay, as the Government may determine, may be employed or deputed by the commissioner for the purposes of this Act.
-(2) Every Additional Police Officer so appointed shall, on appointment,-
-(a) receive a certificate of appointment in a form approved by the Government in this behalf;
-(b) be vested with all or such of the powers, privileges and immunities and perform such of the duties of a police officer as are specially mentioned in thexertificate; and
-(c) be subject to the orders of the Commissioner as an ordinary police officer of the same or similar rank or grade.
-(3) The employment or deputation of such Additional Police Officer may be made at the request of any person requiring such police and the cost of such employment shall, as far as feasible, be realised in advance, and the dues, not paid shall be recovered in such manner as is provided by or under this Act or the rules.
 
 ## Provision 15
 
@@ -308,10 +291,6 @@ Explanation.-A person, who during a period within one year immediately preceding
 (ii) the Drugs and Cosmetics Act, 1940; or
 (h) on three or more occasions of an offence under Section 92 or 94 of this Act, the Commissioner may if he has regson to believe-that such person is likely again to engage himself in the commission of any of the offences referredt o in this Section, by order in writing, direct such person to remove himself beyond the limits of the area of the Commissionerate or any part thereof, by such route and within such time as the commissioner may specify and not to enter or return to the said area of Commissionerate or any part thereof, as the case may be, from which he was directed to remove himself.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 135]]
-
 ## Provision 48
 
 48. Period d operalion orders under,S, ecluns 4 q.—Any direclion made under Section 45, Section 46 or Section 47 not to enter the area of the Commissionerate or any part thereof, shall be for such period as mav be specified therein,.,and shall in no case exceed a period of two years from the date on'which it was made.
@@ -351,10 +330,6 @@ Provided that the order appealed against shall remain in force pending the dispo
 (2) Resistance to or refusal to allow the taking of measurements or photographs under this Act shall be deemed to be an offence under Section 186 of the Indian Penal Code, 1860.
 (3) Where an order under Section 45, Section 46 or Section 47 is set aside in appeal, all measurements and photographs (including negatives) taken under this Section shall be destroyed or made over to the person against whom such order is made.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 56
 
 56. Banning of use of dress, etc. resemblin unirarm of armed forces,.—(1) If the Government is satisfied that the wearing in public, by any member of anybody, association or organisation, of any dress or article of apparel resembling any uniform required to be worn by a member of the Armed Forces of the Union or by a member of any police iorce or of any force constituted by or under any law for the time being in force, is likely to prejudice the security of State OFt he maintenance of public order, it may, by a general or special order, prohibit or restrict wearing, or display, in public of any such dress or article of apparel by any member of such body or association or organisation.
@@ -384,13 +359,6 @@ POWERS OF COMMISSIONER UNDER , OTHER ACTS
 (a) the Commissioner to exercise and pertorm in the area under his charge the powers and duties of a District Magistrate under such of the provisions of the Acts specified in the schedule includiug rules made thereunder as may be specified in the notification, and
 (b) any officer subordinate to the Commissioner, not below the rank of an Assistant Commissioner, to exercise and perform in relation to such' areas of the Commissionerate as may be specified in the notification, the powers and duties of a ~istrict Magistrate or of an Executive Magistrate under such of the provisions of the Acts including rules made thereunder, referred to in clause (a), as may be specified in the notification.
 (2) Every officer subordinate to the Commissionkr shall, in the exercise and performance of any powers and duties which he is empowered to exercise or perform under clause (b) of sub-section (1 }, be subject to the general control of the Commissioner.
-
-## Provision 60
-
-60. Laying of nolificalio under,S,ec,t i,o,ns 5.—Every notification made by the Government under Section 58 or 59 shall be laid, as soon as it is made, before lhe State Legislature while it is in session for a total period of fourteen days which may be comprised in one session or two or more successive sessions and if, during the said period the State Legislature makes any modificationt herein or does not agree to the making of such notification, the notification shall, thereafter, have effect only in such modified form or be of no effect, as the case may be, so however, that any such modilication or annulment shall be without prejudice to the validity of anything previously done under that notification.
-CHAPTER Vlll
-POWERS IN RELATION TO UNCLAIMED
-PROPERTY
 
 ## Provision 61
 
@@ -523,10 +491,6 @@ Explanation.-For the purposes of this section any such infringement or evasion b
 Provided that any such regulation arid amendments therein may be made without publication in the Gazette, if the Government is satisfied that circumstances exist which render it necessary that such.regulation or amendment, as the case may be, should be brought into force at once.
 (4) If any regulation made under this Act relates to any matter with respect to which there is a provision in any law, rule or bye-law of a Municipal Corporation or of any other municipal or local authority in relation to public health, convenience or safety of the locality, such regulation shall be subject to such law, rule or byedaw.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 130
 
 130. Power LO make.—The Government may, by notification, make rules for carrying out the purposes of this Act.
@@ -554,18 +518,4 @@ PART I Central Acts I. The Stage'Carriages Act, 1861 (1 6 of1861)
 9. The Prevention of Seditious Meetings Act, 1911 (1 0 of 1 911 )
 10. The Poisons Act, 1919 (12 of 191 9)
 11. The Identification of Prisoners Act, 19 20 (33o f 1 920) . The Official Secrets Act, 1 923 (1 9 of 19 23) ' 3. The Petroleum Act, 1 934 (30'of 1 934)
-14. The Foreigners Act, 1946 (31 of 1 946) 1 5. The Cinematograph Act, 19 52 (37 of 19 52).-
-16. The Immoral Traffic (Prevention) Act, 1956 (1 04 of 1956)
-17. The Probation of OffendersA ct, 1958 (20o f 1958) \
-18. The Arms Act, 1959 (54 of 1 959) ' -..
-19. The Unlawful Activities (Prevention) Act, 19 67 (37o f 1 967)
-20. The prevention of Black Marketing & Maintenance of Supplies of Essential Commodities Act, 1 980 (7 of 19 80)
-21. The National Security Act, 1980 (65 of 1980) PART ll State Acts
-1. The Bihar and Orissa Excise Act, 191 5 (Bihar and Orissa Act 2 of 191 5)
-2. The Orissa Special Armed Police,Act, 1946 {Orissa Act 7 of 1946)
-3. The Orissa Restriction of Habitual Offenders Act, 1952 (Orissa Act 24 of 1 952).
-4. The Orissa Prevention of Gambling Act, 1954 ( ~ r i s s aA ct 17 of 1955)
-5. The Orissa Fireworks and Loudspeakers (Regulatidn) Act, 1958 (Orissa Act 30 of 19 58).
-6. The Orissa reed om of Religion Act, 1967 (Orissa Act 2 of 1968). By order of the' Governor
-8. K. PATEL Principal Secretary to.G overnment
 

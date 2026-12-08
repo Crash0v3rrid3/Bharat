@@ -138,6 +138,10 @@ Provided that, however, such Chairman and the Members appointed before the comin
 10B. Qualifications, terms and conditions of service of Chairman and Member.—Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and the other terms and conditions of service of the Chairman and other Members of the Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairman and Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 11
 
 11. Provision as to the holding of offices by Chairman, etc., on ceasing to be such Chairman, etc.— On ceasing to hold office,—

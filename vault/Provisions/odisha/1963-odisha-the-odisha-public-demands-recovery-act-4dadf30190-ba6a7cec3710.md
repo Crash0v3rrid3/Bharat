@@ -176,9 +176,15 @@ Provided that no appeal shall lie fiorn order setting:aside a sale on an applica
 69. The enacti~le~~stpse cified in the second Rt column of the tabli: appended hereto are hereby repealed to the extent mentioned in the third column' thereof. 600 THEO RISSAP U'BLICD EMANDRSE COVERY ACT, 1962. Or. Act I No. and year Enactment repeated Extent' of repeal ' I. Madras Act of 1864 Madras Rcvenue Rccovcry Act, The whole 1864.
 2. Bihar and Orissa Act Bihar and Orissa Public Demands The whole of 19L4. Rccovery Act,.
 3. Regulation 4 of 1936 Khondmals Laws Regulation, Chapter VI 1936. . Rcgulalion 5 of 1936 Angul.LawsR egulation, 1936 Chapter VI and cntr! in Part V of the ~chedule-191 4-IV-Bihar and Orissa Public Demands Reco-very Act, 1914--Thc whoIe..
+
+## Provision 5
+
 5. Act of 1881 Central Provinces Land Revenue Sections 93 to, 119 Act,. and- 157-A. -
 6. Central Provinces Act Central Provinces Land Revenue Sections I27 to and 2 of 1917 Act, 1917. 225 and sub~lauses( I) .and (ii) of section 227.
 (2) (K).
+
+## Provision 7
+
 7. OrCssa Adt 4 of 1950 Oiissa Merged Slates (Laws) Act, Thc entry in thc Schcdule 1950. -1914- 1V -T h e Bihar and Orissa h b -lic Demands Recavery Act, 1914 undcr the beading "Bihar arrd Orissa". Savings. 70. All proceedings under any o r the enactments repealed under' section 69 and pending on-t he date of commencement of this Act shall be continued a d disposed of as if this Act had not been passed. 011963 T m ORESAP ~ L IDCE MANDRESC OVERY A CT, I962
 SCHEDUT,E I Public Demarids See section 2 (g)
 (i) Any arrear of land reve'nue,, cess or,any dues payable to the Government.on account of water-supply for irrigation.

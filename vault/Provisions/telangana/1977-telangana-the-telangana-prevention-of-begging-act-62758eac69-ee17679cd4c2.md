@@ -56,7 +56,6 @@ Provided that if the Court is satisfied from the circumstances of the case that 
 **Citation candidates**
 
 - [[Provisions/telangana/1977-telangana-the-telangana-prevention-of-begging-act-62758eac69-ee17679cd4c2#Provision 11]]
-- [[Statutes/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48]]
 
 ## Provision 7
 

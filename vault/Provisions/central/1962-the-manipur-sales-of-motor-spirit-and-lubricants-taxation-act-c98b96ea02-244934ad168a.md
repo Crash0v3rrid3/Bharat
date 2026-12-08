@@ -48,10 +48,6 @@ Explanation.—The manager or agent of a dealer who resides outside the Union te
 (iii) in the course of the inter-State trade or commerce as laid down in section 3 of the Central Sales Tax Act, 1956 (74 of 1956).
 (4) For the purpose of sub-section (1), any shortage in excess of one per cent. of the quantities of each consignment of motor spirit received into stock by a dealer for sale shall, unless the contrary is proved, be presumed to be due to sale, and the tax shall be levied and collected from the dealer accordingly.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-
 ## Provision 4
 
 4. Taxing authorities.—(1) The Chief Commissioner may, for carrying out the purposes of this Act, appoint a Commissioner of Taxes, and such other persons to assist him as he thinks fit.

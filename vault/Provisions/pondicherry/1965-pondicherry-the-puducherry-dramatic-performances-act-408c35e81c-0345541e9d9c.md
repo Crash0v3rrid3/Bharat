@@ -33,6 +33,9 @@ Explanation I. --- A performance shall not be deemed to be objectionable merely 
 Explanation II. --- In judging whether any performance is an objectionable performance, the play, pantomime or other drama shall be considered as a whole.
 (3) “public place” means any building or enclosure, or any place in the open air and any pandal where the sides are not enclosed to which the public are admitted to witness a performance;
 (4) “State Government” means the Administrator appointed under Article 239 of the Constitution.
+
+## Provision 3
+
 3. Power to prohibit objectionable performances. --- (1) Whenever the State Government are satisfied that any play, pantomime or other drama performed or about to be performed in a public place is an objectionable performance, they may, by order stating the grounds on which they consider the performance objectionable, prohibit the performance.
 (2) No order under sub-section (1) shall be passed without giving a reasonable opportunity to the organizer or other principal persons responsible for the conduct of the performance or to the owner or occupier of the public place in which such performance is intended to take place to show cause why the performance should not be prohibited.
 (3) Every order made under sub-section (1) shall be published in the State Gazette.
@@ -52,6 +55,9 @@ Provided that the competent authority may, if he is of opinion that the order sh
 ## Provision 6
 
 6. Penalty for disobeying order. – Any person on whom a copy of the order referred to in section 3 or section 4 is served and who does, or willingly permits, any act in disobedience of such order, shall, on conviction, be punished with imprisonment for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both.
+
+## Provision 7
+
 7. Penalty for disobeying prohibition. -- (1) Any person who, after the publication of an order under sub-section (3) of section 3, or during the period when an order made under sub-section (1) or (2) of section 4, is in force organises or is responsible for the conduct of or who with the knowledge that such an order under section 3 or section 4 is in force takes part in, the performance prohibited thereby or any performance substantially the same as the performance so prohibited, shall, on conviction, be punished with imprisonment for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both.
 (2) Any person who being the owner or occupier, or having the use of any public place, opens, keeps or uses the same for any performance prohibited under section 3 or section 4, or permits the same to be opened, kept or used for any such performance, shall, on conviction, be punished with imprisonment for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both.
 
@@ -84,8 +90,4 @@ Provided that the competent authority may, if he is of opinion that the order sh
 13. Power to make rules. – (1) The State Government may, by notification in the Gazette, make rules for the purpose of carrying into effect the provisions of this Act.
 (2) All rules made under this section shall be subject to the condition of previous publication, and the date to be specified under clause (3) of section 23 of the General Clauses Act, 1897 (10 of 1897), shall not be less than one month from the date on which the draft of the proposed rules was published.
 (3) All rules made under this Act shall, as soon as may be after it is made, be laid before the Legislative Assembly of Puducherry while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions and if before the expiry of the sessions in which it is so laid or the session immediately following the Legislative Assembly makes any modification in the rule or decides that the rule should not be made, that rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 

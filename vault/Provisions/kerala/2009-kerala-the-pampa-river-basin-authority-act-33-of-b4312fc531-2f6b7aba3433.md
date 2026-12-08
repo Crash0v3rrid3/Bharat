@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title and commencement. –
 (1) This Act may be called the Pampa River Basin Authority Act, 2009.
 (2) It shall be deemed to have come into force on the 2nd day of August 2008.
+
+## Provision 2
+
 2. Definitions.- In this Act, unless the context otherwise requires,-
 (a) "Authority" means the Pampa River Basin Authority constituted under section 3;
 (b) "Chairperson" means the Chairperson of the Authority;
@@ -33,9 +36,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) "State" means the State of Kerala.
 CHAPTER II
 CONSTITUTION, FUNCTIONS AND POWERS OF THE AUTHORITY
+
+## Provision 3
+
 3. Constitution of the Authority.-
 (1) The Government may, by notification in the Gazette, constitute with effect from such date as may be specified therein, an Authority to be called the Pampa River Basin Authority.
 (2) The Authority shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property both movable and immovable and to contract and shall by the said name sue and be sued.
+
+## Provision 4
+
 4. Composition of the Authority.-
 (1) The Authority shall consist of the following members, namely:-
 (a) Chief Minister, who shall be the Chairman of the Authority;
@@ -81,6 +90,9 @@ CONSTITUTION, FUNCTIONS AND POWERS OF THE AUTHORITY
 (c) without obtaining leave of absence from the Authority, absents from three consecutive meetings of the Authority; or
 (d) in the opinion of the Government, has so abused his position as to render his continuance as member detrimental to the interest of the Authority.
 (2) No order of removal of a nominated member under sub-section (1) shall be made unless such member has been given an opportunity of making representation against his removal.
+
+## Provision 8
+
 8. Powers and Functions of the Authority.- The Authority shall have the following powers and functions, namely:-
 (i) to formulate policies and projects for enabling the sustainable development of water sources, reservoirs and water resources of the Pampa River and the scientific management for protecting the ecosystem containing various species and the environment with its genetic diversity;
 (ii) to co-ordinate the activities of different departments and agencies of the projects under the plan for implementation
@@ -94,17 +106,26 @@ CONSTITUTION, FUNCTIONS AND POWERS OF THE AUTHORITY
 (x) to control and take steps including the prohibition in accordance with the existing laws on any activity which may cause pollution to the Pampa River and the river basins; and
 (xi) to do such other things which may be directly or indirectly connected with or incidental or conducive to the efficient administration for the protection of water sources and river Basins of the Pampa River; and
 (xii) to implement appropriate campaigns and awareness programmes for conserving and making the Holy River Pampa pollution free.
+
+## Provision 9
+
 9. Office, Officers and Employees of the Authority.-
 (1) The Government shall appoint a Project Director who shall exercise such powers and discharge such duties under the Authority, as may be prescribed.
 (2) The Authority may, with the prior approval of the Government and subject to such rules as may be prescribed, appoint such number of officers and employees as it deems necessary for the efficient discharge of its duties under this Act.
 (3) The administrative expenses of the Authority, including the salaries, allowances etc. payable to the officers and employees of the Authority shall be met as provided under sub -section (1) of section 12.
 (4) The Office of the Authority shall be established at such place on the Pampa River Basin where most of the project works are centered.
+
+## Provision 10
+
 10. Meetings.-
 (1) The Authority shall meet at such times and at such places and observe such procedure in regard to the transaction of business at its meeting, as may be provided by Regulations.
 (2) The Member Secretary shall convene the meetings of the Authority on the advice of the Vice Chairman.
 (3) The Chairperson of the Authority shall preside over the meetings of the Authority and in the absence of the Chairman, the Vice-Chairman shall preside over the meetings.
 (4) The quorum for the meeting of the Authority shall be one-third of the existing members and the decisions may be taken by simple majority of those present and vote in the meeting.
 (5) The Authority shall meet at least once in three months.
+
+## Provision 11
+
 11. Constitution of the Executive Committee and its functions.-
 (1) The Authority may constitute a Committee called the Executive Committee consisting of the following members, namely:-
 (i) Secretary, Water Resources Department, who shall be the Chairman of the Committee;
@@ -123,6 +144,9 @@ CONSTITUTION, FUNCTIONS AND POWERS OF THE AUTHORITY
 (4) The Executive Committee shall co-ordinate the working of the implementing agencies such as Water Resources Department, Kerala Water Authority, Travancore Devaswom Board, Local-self Government and other Local Institutions and other Agencies and initiate the construction works to be undertaken and facilitate timely release of fund.
 CHAPTER III
 FINANCE, ACCOUNTS AND AUDIT OF THE AUTHORITY
+
+## Provision 12
+
 12. Fund of the Authority.-
 (1) The Authority shall have its own Fund and all receipts of the Authority shall be credited thereto and all payments by the Authority shall be made therefrom. The administrative expenses of the Authority including the salaries, allowances etc. of the officers and employees of the Authority shall be met from this Fund.
 (2) The fund of the Authority shall consist of,-
@@ -134,10 +158,19 @@ FINANCE, ACCOUNTS AND AUDIT OF THE AUTHORITY
 ## Provision 13
 
 13. Application of Fund. —The Fund of the Authority and all property held or vested in the Authority shall be applied for the administration of the Act.
+
+## Provision 14
+
 14. Budget. - The Authority shall prepare in such form and at such time every year, as may be prescribed, its Budget for the next financial year showing the estimated receipt and expenditure.
+
+## Provision 15
+
 15. Annual Report.-
 (1) The Authority shall prepare its annual report giving full details of its activities during the previous financial year and submit a copy to the Government, in such form as may be prescribed.
 (2) The Government shall, as soon as may be, after the receipt of a report under sub-section (1) shall lay the same before the Legislative Assembly.
+
+## Provision 16
+
 16. Accounts and Audit.-
 (1) The Accounts of the Authority shall be maintained and audited in such manner as may be prescribed.
 (2) The Authority shall furnish to the Government before such date as may be prescribed, the audited copy of accounts together with the auditor's report thereon.
@@ -147,6 +180,9 @@ MISCELLANEOUS
 ## Provision 17
 
 17. Protection of action taken in good faith.—No suit, prosecution or other legal proceedings shall lie against the Authority or any member of the Authority for any thing which is done or intended to be done in good faith in pursuance of the provisions of this Act or any rule made thereunder.
+
+## Provision 18
+
 18. Bar of Jurisdiction of civil court. -No civil court shall have jurisdiction to settle, decide or deal with any question or to determine any matter which is by or under this Act required to be settled, decided or dealt with or to be determined by the Government or Authority or any officer authorised by the Government or Authority.
 
 ## Provision 19
@@ -159,7 +195,13 @@ Provided that no order shall be made under this section after two years from the
 ## Provision 20
 
 20. Members and employees of the Authority to be public servants.—All members and employees of the Authority shall, while acting or purporting to act in pursuance of any of the provisions of this Act or the rules or regulations made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
+
+## Provision 21
+
 21. Power to make regulations.- The Authority may, with the previous approval of the Government, make regulations in respect of the matters provided in sub-section (1) of section 10, and particularly of the procedure to be followed by the Authority and the Executive Committee, as the case may be, for the meetings and disposal of the matters coming up before the Authority or the Executive Committee.
+
+## Provision 22
+
 22. Power to make Rules.-
 (1) The Government may, by notification in the Gazette, make rules to carry out all or any of the purposes of this Act. In particular and without prejudice to the generality of the foregoing power such rules may provide for all or any of the following matters, namely:-
 (i) the powers and functions of the Member Secretary;
@@ -170,12 +212,14 @@ Provided that no order shall be made under this section after two years from the
 (vi) the manner in which accounts of the Authority is to be audited; and
 (vii) any other matter which is required to be or may be prescribed.
 (2) Every rule made under this Act shall be laid, as soon as may be, after it is made, before the Legislative Assembly while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions and if before the expiry of the session in which it is so laid or the session immediately following, the Legislative Assembly makes any modification, in the rule or decides that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 23
+
 23. Application of other laws not barred. -- The provisions of this Act shall be in addition to and not in derogation of the provisions of any other laws for the time being in force.
+
+## Provision 24
+
 24. Repeal and Saving.-
 (1) The Pampa River Basin Authority Ordinance 2009 (19 of 2009) is hereby repealed.
 (2) Notwithstanding such repeal, anything done or deemed to have been done or any action taken or deemed to have been taken under the said Ordinance shall be deemed to have been done or taken under this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

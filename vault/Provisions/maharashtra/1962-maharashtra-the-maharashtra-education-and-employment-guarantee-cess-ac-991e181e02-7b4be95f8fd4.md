@@ -138,6 +138,10 @@ Provided that, if—
 (3) The recovery of any amount of tax from an occupier under this section shall not be deemed to be an increase for the purposes of section 7 of the Bombay Rents, Hotel and Lodging House Rates Control Act, 1947 (Bom. LVII of 1947), or any law corresponding thereto - in force in any part of the State.
 Explanation.— In this section “tenement” means a room or group of rooms rented or offered for rent as a unit.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/6349030bef4b43f1-47e2bcea25a3]]
+
 ## Provision 14
 
 14. Apportionment of liability for tax when lands or buildings are let and rateable value exceeds amount of rent.— (1) If any land or building assessed to tax is lot, and the rateable value thereof exceeds the amount of rent payable in respect thereof to the person from whom, under the provisions of section 8, the tax is leviable, that person shall be entitled to receive from his tenant the difference between the amount of the tax levied upon him and the amount which would be leviable upon him if the tax were calculated on the amount of rent payable to him.

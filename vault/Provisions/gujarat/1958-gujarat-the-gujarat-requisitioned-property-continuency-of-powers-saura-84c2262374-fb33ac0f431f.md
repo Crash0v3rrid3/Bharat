@@ -55,10 +55,6 @@ Provided that where any property requisitioned in subsequently acquired, the arb
 (f) an appeal shall lie to the High Court against the award of the arbitrator;
 (g) save as provided in this Act and in any rules made thereunder, nothing in any law for the time being in force shall apply to arbitrations under this section.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 7
 
 7. Power to information.—(1) The State Government may, with a view to carrying out the purposes of section 3 to 6, by order require any person to furnish to such authority as may be specified in the order, such information in his possession relating to any requisitioned property as may be so specified.

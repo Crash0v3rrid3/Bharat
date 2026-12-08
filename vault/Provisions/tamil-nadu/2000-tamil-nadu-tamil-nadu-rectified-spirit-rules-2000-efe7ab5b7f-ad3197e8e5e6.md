@@ -231,10 +231,6 @@ PARTICULARS OF RECEPTACLES Sl. Kind of Spirit Kind (with Description Quantity in
 3. The permit shall be used only once during its currency.
 4. The consignment shall be exported in one lot and shall not be broken in transit. Nor shall it be diverted or brought back into the State of Tamil Nadu after export.
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1937-tamil-nadu-the-tamil-nadu-prohibition-act-88414d7b5b-30c33ff9d196]]
-
 ## Provision 5
 
 5. The permit holder shall as soon as possible (in any case within two months from the date of expiry of this permit produce proof of the consignment having reached the destination ……………in State. Seal: Officer –in-charge of the Medical Store Depot, Chennai. FORM R.AC.1 See Rule 21(5) FORM UNDER SECTION 21 OF THE TAMIL NADU PROHIBITION ACT, 1937 (TAMIL NADU ACT X OF 1937) TO BE MAINTAINED BY THE HOLDERS OF A LICENCE IN FORM RL.1 FOR POSSESSION AND SALE OF RECTIFIED SPIRIT AND ABSOLUTE ALCOHOL. Receipts ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( FORM R.AC.2 See Rule 21 (5) FORM UNDER SECTION 21 OF THE TAMIL NADU PROHIBITION ACT, 1937 (TAMIL NADU ACT X OF 1937) TO BE MAINTAINED BY THE HOLDER OF A LICENCE IN FORM RL.2 FOR POSSESSION AND USE OF RECTIFIED SPIRIT
@@ -275,9 +271,4 @@ EXCISE VERIFICATION CERTIFICATE See Rule 16 (5) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) 
 (6) Punishment Section-3. Remarks by Inspecting Officer.
 (1) Date
 (2) Remarks.
-
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1937-tamil-nadu-the-tamil-nadu-prohibition-act-88414d7b5b-30c33ff9d196#Provision 54]]
-- [[Statutes/tamil-nadu/1937-tamil-nadu-the-tamil-nadu-prohibition-act-88414d7b5b-30c33ff9d196]]
 

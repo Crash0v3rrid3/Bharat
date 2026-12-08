@@ -135,10 +135,6 @@ Provided that no compensation shall be awarded in respect of any damage arising 
 27. visions of Land uisition Act, 4 to apply in uiry and rd.—(I) The Collector shall inquire into every such claim and detennine the amount of compensation, if any, which may, in his opinion be given to t h e c l a i m a n t, a nd shall make an award.
 (2) Eveiy award made under sub-section (1) shall be in the form of award declared under section 26 of the Land Acquisition Act, 1894, and the provisions of the said Act shall so far as may be, apply to the inquiry and the making of an award under sub-section (1).
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 28
 
 28. inution in rket value to be sidered in fiXing Pensat'on.—In detennining the amount of compensation under section 27, regard shall be had to the diminution in the market-value, at the time of awarding compensation, of the property in respect of which compensation is claimed. Where such market-value is not ascertainable, the amount shall be reckoned at twelve times the amount` of the diminution of the annual net profits of such propeity.
@@ -168,6 +164,10 @@ Explanation.- For the purposes of this Act, land charged ullder this section sha
 (b) aly rent or installment thereof payable to the owner of a field-cllannel, w`iliclli s not paid when it becomes due may, on behalf of the owncr, be recoverable as an arrear of land revenue in accordance with the of the Gujarat Land Revenue Code, 1879.
 CHAPTER VII
 OFENCES AND PENALTIES
+
+**Citation candidates**
+
+- [[Provisions/additional/act/state-gujarat/b9cf63af809c84fe-299d7f16a84c#Provision 150]]
 
 ## Provision 37
 

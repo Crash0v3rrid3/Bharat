@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) "State" means the State of Rajasthan as formed by section 10 of the State Re-organisation Act, 1956 (Central Act 37 of 1956);
 (g) "Village Panchayat" means a Nyaya panchayat established or deemed to be established under the Rajasthan Panchayat Act, 1953 (Rajasthan Act XXI of 1953).
 
-**Citation candidates**
-
-- [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 46]]
-
 ## Provision 2A
 
 2A. Application of Act to Scheduled Caste or Scheduled Tribes.— From such date as may be appointed in this behalf by the State Government by notification in the Official Gazette, the provisions of this Act shall also apply to all the members of the Scheduled Castes or Scheduled Tribes or both, wherever residing in the state in the same manner as they apply to agriculturists and the word 'agriculturist', wherever occurring in this Act, shall, unless the subject or context otherwise requires, be deemed to include a member of a Scheduled Caste or a Scheduled Tribe irrespective of whether or not he is an agriculturist within the meaning of clause (b) of section 2.
@@ -64,10 +60,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) any liability arising between mortgagor and mortgagee in respect of land revenue of the mortgaged property which has been paid by the mortgage on behalf of the mortgagor;
 (j) any revenue or tax payable to Government or any other sum of money due to Government by way of or towards repayment of loan or otherwise;
 (k) any tax payable to a local authority and any other sum of money due to it by way of or towards repayment of a loan or otherwise.
-
-**Citation candidates**
-
-- [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 5]]
 
 ## Provision 5
 
@@ -225,6 +217,9 @@ Provided that no court fees shall be payable if court fees have already been pai
 
 24. Repeal.— (1) The enactments specified in the schedule to this Act and all laws amending the same shall stand repealed on the date this Act comes into force.
 (2) Such repeal shall not effect any proceedings pending on the date of the commencement of this Act under any law so repealed before any court, board, tribunal or authority and all such proceedings shall continue and be heard and determined by the Debt Relief Court in accordance with such law as if this Act had not been passed.
+
+## Provision 25
+
 25. General clauses Act to apply.- The Rajasthan General Clause Act, 1955, (Rajasthan Act 8 of 1955) in force in the pre-reorganisation State of Rajasthan shall, as far as may be, apply mutatis mutandis to this Act. The Schedule (See section 24)
 1. The Marwar Relief of Indebtedness Act, 1941.
 2. The Marwar Agriculturists Relief Act, 1942.

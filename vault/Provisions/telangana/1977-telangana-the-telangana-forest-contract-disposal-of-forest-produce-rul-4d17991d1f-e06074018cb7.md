@@ -132,6 +132,10 @@ FORM-II See rule 7 (ii) of Telangana Forest contract (Disposal of Forest Produce
 3. On completion of the above formalities possession orders will be issued.
 4. The forest contractor is informed that failure to pay the above amounts including the security deposit, within the time specified above may result in action being taken according to conditions of sale including forfeiture of all amounts paid and resale of the contract at his risk and loss and the loss, if any, being recoverable, from him as arrears of land revenue Name: Divisional Forest Officer, ............................ Division. Regd. Post with Ack. Due To Acting for and on behalf Sri of the Government of Forest Contractor Telangana. Resident of Copy to the Range Officer for necessary action N.B.: 1. Entries not applicable may be deleted.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/state-telangana/9e5ba0186efb2691-a9fe0582e9c7]]
+
 ## Provision 2
 
 2. Fresh entries if necessary may be added. FORM-V See Rule 19 of the Telangana Forest Contract (Disposal of Forest Produce) Rules, 1977 Ref.No. Office of the Divisional Forest Officer, ....................... Division. Sub:- Forests contracts –Sale of.................... possession orders –Reg. Ref:- Confirmation orders issued in this office Ref.No....... dated:
@@ -161,8 +165,16 @@ FORM-II See rule 7 (ii) of Telangana Forest contract (Disposal of Forest Produce
 9. The following pass hammer is allotted to remove the timber etc, in terms of Telangana Forest Produce Transit Rules, 1970.
 10. Further points, if any, in terms of sale. Name of the contractor Period of contract Amount of contract Description of produce sold Description of contract Area. Return for the month of....................19.................................. Sl.No. Quantity Quantity Total Quantity Balance at extracted added Quantity removed the end of during the during the during the the month previous month month month 1 2 3 4 5 6 Regd. Post with Ack. Due Divisional Forest Officer Division. To Sri. Forest Contractor, R/o.................................. Copy to the Range Officer .................with the following instructions. 1. 2. Note:- 1. Matter not needed may be deleted.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/state-telangana/9e5ba0186efb2691-a9fe0582e9c7]]
+
 ## Provision 3
 
 3. Extra matter to be inserted may be added. FORM –VI See rule 19 of Telangana Forest Contract (Disposal of Forest Produce) rules, 1977 Possession Certificate I,......................... S/o.................. R/o...........village in............. taluk forest contract of coupe............... for the year..........hereby affirm that i have this day............of...............taken charge of coupe No. ( ) area...........of ................Range which I have purchased. The Range Officer/ Forest Section Officer concerned has today explained to me in the field the boundaries of the area which I have purchased with reference to the surveyed sketch and the conditions of the sale notice and I am satisfied that the area and the forest produce therein taken charge by me today is in accordance with the sketch and the conditions of the sale notice. I also certify that the reserves mentioned in the list supplied are intact and that there are no illicit feelings either in the coupe or within a radius of half a kilometre around it on this date and I have no complaint about the shortage of the forest produce or about the area of the coupe. If it is a coppice with reserve coupe: I certify that I have verified the reserves with reference to the marking book and find that they are all existing intact in the coupe on this day............... In case of improvement coupe:-I certify that all the trees marked for felling in coupe No. ( ) which I have purchased are existing in the coupe on this day............. If it is a felled material or confiscated produce:-I certify that material mentioned in the sale notice and which I have purchased have and the taken possession by me this day the....................... Signature of the Forest Contractor/Authorised Agent. Certified that the above coupe has been handed over to the contractor in good condition. Range officer/Deputy Ranger.
 FORM-VII See Rule 19 of Telangana Forest Contract (Disposal of Forest Produce) Rules, 1977 Certificate of Return charge of Coupe Taken charge of the coupe this day..............of................ 19....... from Sri .................. Forest Contractor in the presence of the following witnesses since the Forest Contractor did not deliver the coupe and found the following irregularities in terms of sale notice and contract. Inventory of Irregularities Name and address of the Signature of the Signature of the witnesses witnesses Ranger/his deputy taking delivery of the coupe 1 2 3 I agree with the irregularities enumerated / I have the following objections. Signature of the Forest Contractor/Agent N.B: -- Items not applicable may be deleted.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-telangana/9e5ba0186efb2691-a9fe0582e9c7]]
 

@@ -317,10 +317,6 @@ Provided further that only the Authority shall be authorised to compound an offe
 
 30. Members, officers and other staff of Authority to be public servants.—The Members, officers and other employees of the Authority shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act or rules or regulations made thereunder, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 31
 
 31. Protection of action taken in good faith.—No suit, prosecution or other legal proceedings shall lie against the Government or the Authority or any officer of the Government or any Member, officer or other employee of the Authority for anything done or purported to have been done in good faith in pursuance of the provisions of this Act or rules or regulations made thereunder.

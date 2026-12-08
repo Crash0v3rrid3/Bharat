@@ -1998,10 +1998,6 @@ CERTIFICATE OF MEDICAL EXAMINATION
 6. Date of birth, if available……………… and / or certificate age…………………
 7. Physical Fitness I hereby certify that I have personally examined (name) …………….. son/daughter/wife of………………..residing at……………..who is desirous of being employed in building and construction work and that his/her age as nearly as can be ascertained from my examination is…………….year and that he/she is fit for employment in ……………as an adult/adolescent.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-building-and-other-construction-workers-regulation-of-employment-a-2752dd29a9-a9d4dfc05117#Provision 7]]
-
 ## Provision 8
 
 8. Reason for—

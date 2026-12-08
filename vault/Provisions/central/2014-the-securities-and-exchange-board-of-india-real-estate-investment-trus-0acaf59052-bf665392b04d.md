@@ -722,13 +722,6 @@ FEES TO BE PAID WITH RESPECT TO REGISTRATION AS A REIT
 (a) 0.1% in case of initial and follow-on offer; and
 (b) 0.05% in case of rights issue, of the total issue size including intended retention of oversubscription at the time of filing of draft Offer document with the Board
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 247]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 4
 
 4. If the issue size estimated by the REIT differs from eventual issue size and thereby:–

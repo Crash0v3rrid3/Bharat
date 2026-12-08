@@ -11,6 +11,11 @@ Original: [[Statutes/tripura/2005-tripura-the-tripura-value-added-tax-act-a51d01
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 6
+
+6. Levy of tax on containers and packing material. -Where any goods packed in any container or packing material are sold or purchased in which such goods containers and packing materials are packed shall be deemed to have been sold or purchased along with the goods and the Tax under Section 5 or 5A shall be levied on the sale or purchase of such container or packing material at the rate of tax, if any, applicable to the sale, of the goods itself;
+Provided that no tax under section 5 shall be levied where the container or packing material is sold along with the goods declared as exempted from tax under this Act.
+
 ## Provision 7
 
 7. Rate of tax – The value added tax payable by a dealer under this Act shall be levied on his taxable turnover at such rate as specified in the Schedule II(a), II(b), II(c), VI, VII & VIII.
@@ -96,7 +101,6 @@ REGISTRATION
 **Citation candidates**
 
 - [[Provisions/tripura/2005-tripura-the-tripura-value-added-tax-act-a51d01b335-d6a8e85b2a7c#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 19
 
@@ -135,6 +139,9 @@ Provided that the Commissioner may, for reason to be recorded in writing, extend
 (3) After receipt of an application under sub-section (2), the Commissioner of Taxes shall, if he is satisfied after such enquiry as may be deemed necessary that the application is in order, register the applicant.
 (4) The Commissioner may for good or sufficient reason, demand from a registered transporter or a transporter who has applied for registration, reasonable security for protection of tax.
 (5) The Commissioner may suspend or cancel the certificate of 26 registration of a transporter if the transporter, carrier or transporting agent carries on transport business in contravention of the Act and Rules.
+
+## Provision 23
+
 23. Quoting of Registration Certificate Number etc. - Any person registered under this Act, shall quote the Registration Certificate number or Tax Payers‟ Identification number issued by the Commissioner of Taxes in any of his returns, challans, notices or other documents used for the purposes of this Act. 27
 CHAPTER-V
 RETURNS AND ASSESSMENT
@@ -625,13 +632,6 @@ SCHEDULE -II (a) List of goods taxable at the rate of 5% SI No. Description 1 Ag
 (iv) Basic Dyes (v) Direct Dyes (vi) Naphthols (vii) Nylon Dyes
 (viii) Optical whitening agents (ix) Plastic Dyes (x) Reactive Dyes
 (xi) Vat Dyes (xii) Sulphur Dyes (xiii) All other Dyes not specified elsewhere in the Schedule 37 Edible oils and oil cake.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 38
 
@@ -1284,10 +1284,6 @@ FORM IX TRIPURA VALUE ADDED TAX ACT, 2004 Statement of Stock of undelivered cons
 18. Excess tax credit availed, if any:-Relevant period Amount Reason
 19. Net tax credit (17-18):-
 20. Tax payable to Government (13-19):-
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 
 ## Provision 21
 

@@ -11,6 +11,11 @@ Original: [[Statutes/central/2017-the-coinage-of-one-hundred-rupees-and-five-rup
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Coinage of One Hundred Rupees and Five Rupees coins to commemorate the occasion of Dr. M. G. Ramachandran Birth Centenary Rules, 2017.
+(2) They shall come into force on the date of their publication in the official Gazette.
+
 ## Provision 2
 
 2. Denomination of Coins.- The coins of the following denominations shall also be coined at the Mint for issue under the authority of the Central Government to commemorate the occasion of DR. M. G. RAMACHANDRAN BIRTH CENTENARY, namely:—
@@ -21,6 +26,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Dimension and composition of coins.- The coins of the above denominations mentioned in rule 2 shall conform to the following dimensions and composition, namely:— Denomination Shape and outside Number of Metal Composition of the coin diameter Serrations
 (1) (2) (3) (4) Quaternary Alloy Silver - 50 Per cent One Hundred Circular 200 Copper - 40 Per cent Rupees 44 millimeter Nickel - 05 Per cent Zinc - 05 Per cent Nickel Brass Circular Copper - 75 Per cent Five Rupees 23 millimeter 100 Zinc - 20 Per cent Nickel - 05 Per cent
+
+## Provision 4
+
 4. Design.- The design of the coins shall be as specified in the First Schedule to these rules.
 
 ## Provision 5

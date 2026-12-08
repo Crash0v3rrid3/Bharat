@@ -226,10 +226,6 @@ Provided that the tax or taxes as aforesaid shall be collected by the Gorkhaland
 (4) The scales of tolls, fees or rates and the terms and conditions for the imposition thereof shall be such as may be provided by regulations. Such regulations may provide for exemption from all or any of the tolls, fees or rates in any class of cases. Power of 34. (1) Notwithstanding the provisions of West Bengal Panchayat Act, 1973 or West Ben. Act supervision over the West Bengal Municipal Act, 1993, the Gorkhaland Territorial Administration XLI of. shall exercise general powers of supervision over Zilla Parishad, Panchayat Samities, XXII of. Sams' tis, Gram Gram Panchayats and municipalities in the region constituted in accordance with Panchayats and the provisions of the Constitution of India, and it shall be the duty of every such Zilla Parishad, Panchayat Samiti, Gram Panchayat or municipality to give effect to any direction of the Gorkhaland Territorial Administration on matters of policy or planning for development. III(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, MARCH 12, 2012(cid:9) (Chapter IL—Powers and Functions of the Gorkhaland Territorial Administration.—Sections 35, 36.—Chapter HI—Gorkhaland Territorial Administration Sabha and Committees thereof—Section 37.)
 (2) The Gorkhaland Territorial Administration shall, until the Zilla Parishad is constituted under sub-section (1), exercise all the powers of the Zilla Parishad under section 153, 154, 155, 156, 157, 158, 159, 160, 161 and 162 of the West Bengal Panchayat Act, 1973.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 35
 
 35. Inspec work o Panch.—The Gorkhaland Territorial Administration may— yats. (a) inspect, or cause to be inspected, any immovable property used or occupies by a Zilla Parishad, Panchayat Samiti or Gram Panchayat under it or any work in progress under the direction of the Panchayat Samiti,
@@ -364,10 +360,6 @@ CHAPTER VI Miscellaneous Inspection of 59. Notwithstanding anything contained el
 (a) all the Members shall vacate their office, and
 (b) all the powers, duties and functions of the Gorkhaland Territorial Administration Sabha and the Executive Sabha shall be exercised, discharged and performed by such Sabha or authorities or such person or persons as may be appointed by the Government in this behalf. Power to make 66. Notwithstanding anything contained in any State Act, the Gorkhaland rules under Territorial Administration shall, with the approval of the Governor, make rules not inconsistent with those Act, or adopt the rules made under those Acts, which may Territorial be applicable to the region. Power to make 67. (1) The Government may make rules providing for any matter which under rules. any provision of this Act is required to be prescribed or to be provided for by rules.
 (2) Every rule made under this section or under section 20 shall be laid as soon as may be after it is made, before the State Legislature, while it is in session, for a total period of fourteen days which may be comprised in one session or in two or more successive sessions and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, the State Legislature agrees in making any modification in the rule or the State Legislature agrees that the rules should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule. Members, 68. The Chief Executive, the Duputy Chief Executive, Chairman, Deputy Chairman, officers and the Members, the officers and other employees of the Gorkhaland Territorial Administration shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860. of. THE KOLKATA GAZETTE, EXTRAORDINARY, MARCH 12, 2012(cid:9) The Gorkhaland Territorial Administraton Act, 2011. (Chapter V1.—Miscellaneous.—Sections 69-74.)
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 69
 

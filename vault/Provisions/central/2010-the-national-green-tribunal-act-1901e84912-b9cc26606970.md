@@ -83,6 +83,10 @@ Provided that the Expert Member shall not be removed unless he has been given an
 10A. Qualifications, terms and conditions of service of Chairperson, Judicial Member and Expert Member.— Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and other terms and conditions of service of the Chairperson, Judicial Member and Expert Member of the Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairperson, Judicial Member and Expert Member appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 11
 
 11. To act as Chairperson of Tribunal or to discharge his functions in certain circumstances.— In the event of the occurrence of any vacancy in the office of the Chairperson of the Tribunal, by reason of his death, resignation or otherwise, such Judicial Member of the Tribunal as the Central Government may, by notification, authorise in this behalf, shall act as the Chairperson until the date on which a new Chairperson is appointed in accordance with the provisions of this Act.
@@ -138,10 +142,7 @@ Provided that the Tribunal may, if it is satisfied that the appellant was preven
 
 **Citation candidates**
 
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 28]]
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 29]]
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 33A]]
-- [[Provisions/central/1981-the-air-prevention-and-control-of-pollution-act-1eb215eedf-7de5bb1040e0#Provision 31]]
+- [[Provisions/additional/act/central/6942928b7587cdea-b2d0612e1b03#Provision 13]]
 
 ## Provision 17
 
@@ -206,10 +207,6 @@ Provided that the Supreme Court may entertain any appeal after the expiry of nin
 
 24. Deposit of amount payable for damage to environment.—-(1) Where any amount by way of compensation or relief is ordered to be paid under any award or order made by the Tribunal on the ground of any damage to environment, that amount shall be remitted to the authority specified under sub-section (3) of section 7A of the Public Liability Insurance Act, 1991 (6 of 1991) for being credited to the Environmental Relief Fund established under that section.
 (2) The amount of compensation or relief credited to the Environmental Relief Fund under sub-section (1), may, notwithstanding anything contained in the Public Liability Insurance Act, 1991 (6 of 1991) be utilised by such persons or authority, in such manner and for such purposes relating to environment, as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1991-the-public-liability-insurance-act-2e4a7bfbd0-378a0a64b477#Provision 7A]]
 
 ## Provision 25
 
@@ -348,5 +345,5 @@ AMENDMENTS TO THE WATER (PREVENTION AND CONTROL OF POLLUTION) CESS ACT, (36 OF 1
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
+- [[Provisions/additional/act/central/2ef130e5887cab23-510cae3a1490#Provision 3]]
 

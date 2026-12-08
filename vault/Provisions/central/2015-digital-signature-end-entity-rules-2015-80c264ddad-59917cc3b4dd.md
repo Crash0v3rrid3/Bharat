@@ -61,10 +61,6 @@ NOTIFICATION New Delhi, the 25th August, 2015 G.S.R. 660(E).—In exercise of th
 (zh) "xml namespace" means a uniform resource Identifier (uri) reference where the mechanisms described in the specification are used in xml documents as element types and attribute names and also to use various xml vocabularies without having name collision.
 (2) Words and expressions used herein and not defined but defined in the Act shall have the meanings respectively assigned to them in the said Act,
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 87]]
-
 ## Provision 4
 
 4. Creation of digital signature—(1) The signatory shall, while signing an electronic record or any other item of
@@ -180,10 +176,6 @@ NOTIFICATION New Delhi, the 25th August, 2015 G.S.R. 660(E).—In exercise of th
 NOTIFICATION New Delhi, the 25th August, 2015 G.S.R. 661(E).—In exercise of the powers conferred by clause (e) of sub-section (2) of Section 87 read with Section 16 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules to amend me Information Technology (Security Procedure) Rules, 2004.
 1. (1) These rules may be called the Information Technology (Security Procedure) Amendment Rules, 2015.
 (2) They shall come into force on the date of their publication in the Official Gazette.
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 16]]
 
 ## Provision 2
 

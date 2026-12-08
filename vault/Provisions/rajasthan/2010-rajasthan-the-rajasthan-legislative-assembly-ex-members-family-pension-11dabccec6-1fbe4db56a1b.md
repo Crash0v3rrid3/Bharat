@@ -11,6 +11,11 @@ Original: [[Statutes/rajasthan/2010-rajasthan-the-rajasthan-legislative-assembly
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Rajasthan Legislative Assembly (Ex-Members (Family Pension) Rules, 2010.
+(2) They shall be deemed to have come into force on the 1st August, 2009.
+
 ## Provision 2
 
 2. Definitions.– In these rules, unless the subject or context otherwise requires,-
@@ -18,6 +23,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) “Assembly” means the Rajasthan Legislative Assembly;
 (c) “Ex-Member” means a persons who is a recipient of or is entitled to pension under section 4-A of the Act; and
 (d) “Principal Secretary” means the Secretary, Rajasthan Legis-lative Assembly and includes any officer of the said Assem-bly, specially empowered by the Speaker to perform the functions of the Secretary under these rules.
+
+## Provision 3
+
 3. Application for family pension.- An application for the grant of family pension, under these rules shall be made by the person entitled to such pension under section 4-C of the Act, to the Secretary in Form I. ( )
 
 ## Provision 4

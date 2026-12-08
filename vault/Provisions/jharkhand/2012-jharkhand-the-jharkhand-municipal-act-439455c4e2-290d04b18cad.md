@@ -254,6 +254,9 @@ Provided that the Mayor and Chairperson shall not exercise any power which is di
 (b) the Mayor / Chairperson is, by reason of leave, illness or other cause, temporarily unable to exercise the powers, perform the functions, or discharge the duties of his office.
 (2). The Deputy Mayor / Vice-Chairperson shall, at any time, exercise such other powers, perform such other functions, and discharge such other duties, as may be delegated to him under the provisions of this Act:
 Provided that nothing done by the Deputy Mayor and Vice-Chairman under the authority of delegation shall be invalid for want of or defect in such delegation if it is done with the express or implied consent of the Mayor or Chairperson.
+
+## Provision 33
+
 33. Delegation of Powers and Functions.-
 (1) The council may, by resolution, delegate, subject to such conditions as may be specified in the resolution, any of its powers or functions to the Standing Committee.
 (2) The Standing Committee may, by order in writing, delegate, subject to such conditions as may be specified in the order, any of its powers or functions to the Municipal Commissioner and Executive Officer, as the case may be.
@@ -321,7 +324,13 @@ Provided that the chairperson of the Ward Committee may invite any representativ
 (a) the Areas into which each ward shall be divided; and
 (b) As far as possible, the territories representing two or more but not exceeding five contiguous polling stations may be determined as an Area.
 41. Area Sabha Representative- There shall be an Area Sabha Representative for each Area and shall be nominated by the Council.
+
+## Provision 42
+
 42. Qualifications for being an Area Sabha Representative.-Any registered voter in an Area may file his application for being considered as Area Sabha Representative to the Council, unless he is disqualified under any law for the time being in force for the purposes of elections to the Legislature of the State, or as councillor under this Act:
+
+## Provision 43
+
 43. Nomination of Area Sabha Representative.- The Council shall nominate one among the applicants as Area Sabha Representative and the manner of nomination shall be, as prescribed by the State Government.
 44. Term of office of Area Sabha Representative - An Area Sabha Representative shall hold office for a period, coterminous with the term of the Council.
 
@@ -426,6 +435,9 @@ CHAPTER - 6 Disclosure of Information to the General Public
 (c) Notice Boards of the Municipality, Zonal and Ward Offices;
 (d) Broadcasting in the local All India Radio, local cable and other TV channels or any other method, as may be prescribed by the State Government.
 (2) The information shall be disclosed in the language in which it is available with the municipality. Chapter -7 Organizational Structure of Municipality Statutory Officers of Municipality
+
+## Provision 55
+
 55. Officers of Municipality.-
 (1) Subject to the provisions of section 60, and as prescribed by the Government, the municipality shall have the following posts of officers, namely –
 (a) in the case of Municipal Corporation, -
@@ -467,6 +479,9 @@ Provided that this provision shall not be applicable to appointments on contract
 Provided that if, in the case of any such officer, the Board so decides, the ULB shall recommend to State Government to terminate the appointment of such officer.
 (9) The Municipal Commissioner or Executive Officer shall be responsible to implement the resolutions of the council and the committees, and exercise such powers and perform such functions as provided in the Act or the rules made thereunder.
 (10) Notwithstanding anything contained in sub-section (2) or sub-section (3), prior approval of the State Government shall be necessary in the case of appointment of a person not recommended by the State Public Service Commission or Staff Selection Committee as the case may be Municipal Establishment and Schedule of Posts
+
+## Provision 56
+
 56. Municipal establishment and schedule of posts.-
 (1) The posts of officers and other employees of the municipality, other than those referred to in sub-section (1) of section 55 shall constitute the municipal establishment.
 (2) The posts of officers and other employees referred under sub-section(1) shall be classified into various categories by the State Government as prescribed.
@@ -480,10 +495,19 @@ Provided that if, in the case of any such officer, the Board so decides, the ULB
 (11). Notwithstanding anything contained in the Act, the Standing Committee may decide to engage on contract basis, officers and other employees of the municipality against such posts of officers and other employees referred to in sub-section (1).
 (12). Notwithstanding anything contained in the Act and subject to such rules prescribed therefor, the State Government shall have power to transfer an officer or employee of a municipality to any other municipality.
 57. Appointing Authorities - Subject to the other provisions of this Act, the appointing authority in respect of the posts of officers and other employees constituting the establishment of the municipality shall be such as may be prescribed by the State Government.
+
+## Provision 58
+
 58. Salaries and allowances of officers and other employees. -
 (1) All officers and other employees of a municipality including the officers referred to in section 55 shall receive salaries and allowances out of the Municipal Fund.
 (2) The municipality may also provide for pension, gratuity, provident fund, incentive, bonus, reward or penalty for its officers and other employees in accordance with such rules, norms, scales and conditions as may be prescribed by the State Government,
+
+## Provision 59
+
 59. Leave and other conditions of service. - All officers and other employees of the municipality shall be subject to such conditions of service including leave and other benefits or obligations, not specifically provided for in this Act, as may be prescribed by the Government
+
+## Provision 60
+
 60. Appointment of officers of the state government for Municipalities. -Notwithstanding anything contained in this Act, the State Government may appoint an officer possessing such qualifications as may be determined by it for a Municipal Council or Nagar Panchayat as Executive Officer, Municipal Finance Officer, Municipal Engineer or Municipal Health Officer referred to in sub-section
 (1) of section 55 or with such designation as the State Government may consider necessary, and in such manner, and on such terms and conditions of service, as may be determined by the State Government in this behalf. The expenditure on account of salaries and allowances of any such officer shall be borne from the Municipal Fund:
 Provided that the officer so appointed may be withdrawn by the State Government suo motto or if a resolution to that effect is passed by the council at a meeting called for this purpose by a two third majority of the councillors holding office for the time being. Municipal Establishment Audit Commission
@@ -500,6 +524,9 @@ Provided that the officer so appointed may be withdrawn by the State Government 
 (e) one other person having not less than fifteen years of experience in public administration.
 (3) The Commission may carry out necessary studies for fixing norms and standards of manpower for different tasks performed at various levels of the municipalities.
 (4) The State Government may, by rules, provide for the salaries, allowances and conditions of service of the Chairperson and other members of the Municipal Establishment Audit Commission. Municipal Services Cadres
+
+## Provision 62
+
 62. Cadres of common municipal services, appointments etc.-
 (1) The State Government shall constitute cadres of common municipal services of such officers of municipality referred to in sub-section (1) of section 56 and other employees as may be determined by the State Government, from time to time.
 (2) The Director of Municipal Administration shall be the appointing authority of all officers borne in common municipal services and shall have authority to transfer such officers and other employees from one municipality to another. Municipal Ombudsman
@@ -643,14 +670,23 @@ CONDUCT OF BUSINESS Transaction of Business by Municipality
 (2) Seven days’ notice shall be given for the meeting.
 (3) In the case of a Municipal Corporation, the meeting shall be convened by the Divisional Commissioner or any officer authorized in this behalf by the State Government.
 (4) In the case a Municipal Council or a Nagar Panchayat, the meeting shall be convened by the Deputy Commissioner or any officer authorized in this behalf by the State Government.
+
+## Provision 74
+
 74. Ordinary Meetings.-
 (1) The municipality shall meet at least once in every month for the transaction of its business.
 (2) The Mayor or Chairperson, as the case may be, may whenever he thinks fit, and shall, upon a requisition in writing by not less than one-fifth of the Councillors, convene a meeting of the municipality.
+
+## Provision 75
+
 75. Notice of meeting and list of business.- A list of business to be transacted at every meeting of the municipality, except at an adjourned meeting, shall be sent to the registered address of each councillor at least seventy-two hours before the time fixed for such meeting, and no business shall be brought before, or transacted at, any meeting other than the business of which notice has been so given.
 Explanation. - For the purposes of this section, "registered address" shall be the address for the time being entered in the register of addresses of councillors to be maintained by the Municipal Secretary.
 76. Emergent business - Any emergent business may be brought before, and transacted in the meeting with the permission of the Mayor or Chairperson:
 Provided that any councillor may send or deliver to the Municipal Secretary notice of any resolution so as to reach him at least forty-eight hours before the time fixed for the meeting, and the Municipal Secretary shall, with all possible means, take steps to circulate such resolution to every councillor in such manner as he may think fit:
 Provided further that no business, which has no relevance to the municipality, shall be brought before the municipality.
+
+## Provision 77
+
 77. Quorum for transaction of business at a meeting of municipality and method of deciding questions.- (1) The quorum necessary for the transaction of business at a meeting of the municipality shall be one-fifth of the total number of elected councillors.
 (2) If at any time during a meeting of the municipality there is no quorum, it shall be the duty of the person presiding over such meeting either to adjourn the meeting or to suspend the meeting until there is a quorum.
 (3) Where a meeting has been adjourned under sub-section (2), the business which would have been brought before such meeting and brought before, it may be transacted at the adjourned meeting, and no quorum shall be necessary for such adjourned meeting.
@@ -658,6 +694,9 @@ Provided further that no business, which has no relevance to the municipality, s
 (5) The voting shall be by show of hands, provided that the municipality may, subject to such regulations as may be made by it, resolve that any question, or class of questions, shall be decided by secret ballot.
 (6) At any meeting of the municipality, where a poll is taken on a resolution before it, the votes of all the councillors present, and desire to vote shall be taken under the direction of the presiding officer of such meeting, who shall declare such resolution to have been carried or lost, as the case may be, in accordance with the result of such poll.
 (7) At any meeting of the municipality, unless a poll is demanded by at least one-tenth of the councillors present, a declaration by the presiding officer of such meeting to the effect that a resolution has been carried or lost in such meeting, and an entry to that effect in the minutes of the proceedings of such meeting shall, for the purposes of this Act, be conclusive evidence of the fact that such resolution has been carried or lost, as the case may be.
+
+## Provision 78
+
 78. Presiding officer of a meeting of Municipality.-
 (1) The Mayor or Chairperson shall preside at every meeting of the municipality, and in his absence, the Deputy Mayor or Vice-Chairperson shall preside the meeting.
 (2) If both Mayor or Chairperson and Deputy Mayor or Vice-Chairperson are absent; and if there is quorum one of the councilors present may be chosen to preside over the meeting.
@@ -669,6 +708,9 @@ Provided further that no business, which has no relevance to the municipality, s
 Provided that the Mayor or Chairperson may at any time decide that such suspension be terminated:
 Provided further that a councillor shall not, so long as he is debarred from attending any meeting of the municipality, attend any meeting of any committee of the municipality,
 (4) In the case of grave disorder arising in a meeting and disobedience of orders of presiding officer, by the councillors, the presiding officer may, if he thinks necessary so to do, adjourn the meeting to a date specified by him.
+
+## Provision 80
+
 80. Councillor having pecuniary interest in any contract etc. with municipality.-
 (1) If a councillor has any pecuniary interest, direct or indirect, in any contract or proposed contract with or without employment, or other matter con-cerning the municipality, and is present at any meeting of the municipality or of a committee thereof at which such contract or employ-ment or other matter is subject of consideration, he shall, as soon as practicable after the commencement of such meeting, disclose the fact regarding such contract or employment or other matter, and shall not take part in the consideration or discussion of, or vote on, any question with respect to such contract or employment or other matter:
 Provided that the provisions of this section shall not apply to a councillor for having interest as a tax-payer or inhabitant of the municipal area or consumer of water or having an interest in any matter relating to any civic service to the public.
@@ -678,10 +720,19 @@ Provided that: -
 (b) a councillor shall not, by reason of his membership of a company or other body, be treated as having any pecuniary interest in such company or other body if he has no beneficial interest in any share or stock of such company or other body.
 (3) In the case of a councillor who is married and lives with his spouse, the interest of one shall be deemed, for the purposes of this section, to be the interest of the other.
 Explanation -For the purposes of this section and section 81, "company" shall mean any body corporate, and shall include a firm or other association of individuals.
+
+## Provision 81
+
 81. Disclosure of pecuniary interest. -
 (1) A councillor may give to the Municipal Secretary a notice to the effect that he or his spouse is a member of a company or is a partner in a firm or is in the employment under a person, and if any contract is made or is proposed to be made with such company or firm or person, such notice shall, unless and until it is withdrawn, be deemed to be a sufficient disclosure of his interest in such contract or proposed contract which may be the subject of consideration at a meeting of the municipality after the date of the notice.
 (2) The Municipal Secretary shall record in a book, to be kept for the purpose, particulars of any disclosure made under sub-section (1) of section 80 and of any notice given under sub-section (1) of this section, and the book shall be open during office hours for the inspection of any councillor.
+
+## Provision 82
+
 82. Right of Municipal Commissioner or Executive Officer and other officers to attend meeting of Municipality and Committees etc.- The Municipal Commissioner or the Executive Officer, or any other officer of the municipality authorized by him in writing in this behalf, may attend any meeting of the municipality or of any committees.
+
+## Provision 83
+
 83. Right of Councillors to ask questions.-
 (1) A councillor may, subject to the provisions of sub-section (2), ask the Council or/and Standing Committee questions on any matter relating to the administration of the municipality or municipal governance, and all such questions shall be addressed to the Standing Committee and shall be answered either by the Mayor or Chairperson or by any other member of the Standing Committee.
 (2) The right to ask a question shall be governed by the following conditions, namely:-
@@ -704,22 +755,40 @@ Explanation -For the purposes of this section and section 81, "company" shall me
 (4) If any doubt arises whether any question is or is not in contravention of the provisions of sub-section (2), the matter shall be decided by the presiding officer, whose decision shall be final.
 (5) The Mayor or Chairperson or any member of the Standing Committee shall not be bound to answer a question seeking information which has been communicated to him or to the Standing Committee in confidence or if, in his opinion, it cannot be answered in public interest.
 (6) Unless otherwise directed by the presiding officer of the meeting, every question shall be answered at a meeting of the municipality.
+
+## Provision 84
+
 84. Discussion on urgent public matters. -
 (1) Any councillor may give notice of raising discussion on a matter of urgent public importance to the Municipal Secretary, stating clearly the matter to be raised.
 (2) Such notice, supported by the signatures of at least two other councillors, shall reach the Municipal Secretary at least twenty four hours before the date on which such discussion is sought, and the Municipal Secretary shall immediately place it before the Mayor or Chairperson, as the case may be, and circulate the notice among the councillors in such manner as he may think fit.
 (3) The Mayor or Chairperson may admit for discussion such notice as may appear to him to be of sufficient public importance and allow such time for discussion as he may consider appropriate.
 (4) There shall be no formal resolution or voting on such discussion.
+
+## Provision 85
+
 85. Asking for statement from Standing Committee.-
 (1) Any councillor may ask for a statement from the Standing Committee on an urgent matter relating to the administration of the municipality by giving notice to the Municipal Secretary at least one hour before the commencement of the meeting of the municipality on any day.
 (2) The Mayor or Chairperson or a member of the Standing Committee may either make a brief statement on the same day or fix a date for making such statement.
 (3) Not more than two such matters shall be raised at a meeting and, in the event of more than two matters being raised priority shall be given to the matters which are, in the opinion of the Mayor or Chairperson, more urgent and important.
 (4) There shall be no debate on such statement at the time it is made. Minutes and Proceedings
+
+## Provision 86
+
 86. Keeping of minutes and proceedings.- Minutes of each meeting of the municipality and of the committees of the municipality recording therein the names of the councillors present at such meeting and the proceedings of each such meeting shall be drawn up and entered in a book to be kept for that purpose by the Municipal Secretary and they shall be laid before the next meeting of the municipality or of the committees, as the case may be, and they shall be signed at such meeting by the presiding officer thereof.
+
+## Provision 87
+
 87. Circulation and inspection of minutes.- Minutes of the proceedings of each meeting of the municipality and of the committees after they are signed by the presiding officer shall be circulated to all the councillors within seven days and shall, at all reasonable times, be available at the office of the municipality for inspection by any councillor, free of cost, and by any other person on payment of such fee as the municipality may determine.
 88. Forwarding of minutes to the State Government
 (1) The Municipal Secretary shall forward to the State Government a copy of the minutes of the proceedings of each meeting of the municipality or of the committees within seven days after they are signed..
 (2) The State Government may, in any case, call for a copy or copies of all or any of the papers laid before the municipality or any committee of the municipality and, thereupon, the Municipal Secretary shall forward to the State Government a copy or copies of such paper or papers.
+
+## Provision 89
+
 89. Rules relating to conduct of business of the municipality.- The State Government may, by rules, provide for such matters, not provided in this Act, relating to the conduct of business of the municipality or of its committees, as it may deem necessary. Validation
+
+## Provision 90
+
 90. Validation of act and proceedings.-
 (1) No act or proceeding of the municipality or of any committee of the municipality shall be called in question merely on the ground of –
 (a) the existence of any vacancy in, or any defect, initial or subsequent, in the constitution of, the municipality or any committee of the municipality, or
@@ -728,6 +797,9 @@ Explanation -For the purposes of this section and section 81, "company" shall me
 (2) Every meeting of the municipality or any committee of the municipality, the minutes of the proceedings of which have been duly signed under section 86, shall be deemed to have been duly convened and to be free from any defect or irregularity.
 CHAPTER 10
 CONTROLLING AUTHORITIES AND THEIR POWER Direction and Control
+
+## Provision 91
+
 91. Power of Government to call for records etc. - The State Government may, at any time, require any municipal authority:
 (1) to produce any record, correspondence, plan or other document;
 (2) to furnish any return, plan, estimate, statement of account or statistics; and
@@ -747,6 +819,9 @@ Provided that the government shall before taking action under this sub-section g
 95. Power of State Government to remove Mayor, Deputy Mayor, Chairperson and Vice-chairperson:
 (1) If in the opinion of the State Government, the Mayor and Chairperson absents himself without sufficient cause for more than three consecutive meetings of the Council or willfully omits or refuses to perform their functions and duties under this Act, or is found to be guilty of misconduct in the discharge of their duties or becomes physically or mentally incapacitated for performing his duties or is absconder, being an accused in a criminal case for more than six months, the State Government may, after giving the Mayor and Chairperson a reasonable opportunity for explanation, by order, remove him from office.
 (2) The Mayor and Chairperson so removed shall not be eligible for re-election as Mayor and Chairperson during the remaining term of office.
+
+## Provision 96
+
 96. Power of State Government to dissolve the Council.-
 (1) If, in the opinion of the State Government, the Council has shown its incompetence, or has persistently made default, in the performance of the functions, or in the discharge of the duties, imposed on it by or under this Act or any other law for the time being in force, or has exceeded or abused its powers, or is unable to function under the provisions of this Act, the State Government may, subject to the provisions of sub-section (2), by an order published in the Official Gazette, and stating the reasons therefor, declare the Council to be incompetent or in default or to have exceeded or abused its powers, as the case may be, and dissolve it for such period, not exceeding six months, and with effect from such date, as may be specified in the order.
 (2) Before making any order under sub-section (1) a notice shall be given by the State Government to the Council calling upon it to submit representation, if any, against the proposed order within such period as may be specified in the notice.
@@ -778,6 +853,9 @@ FINANCIAL MANAGEMENT OF MUNICIPALITIES Chapter – 11 Finance Commission and Fin
 Explanation.- For the purposes of this section, "commercial projects" shall include municipal markets, market development projects, property development projects, and such other projects of a commercial nature as may be specified by the municipality, from time to time.
 (3) Every head of account specified under sub-section (1) shall be split up into a revenue account and a capital account and all items of income and expenditure shall be kept appropriately under such revenue account or capital account, as the case may be.
 100. Application of Municipal Fund-The money credited to the Municipal Fund, from time to time, shall be applied for payment of all sums, charges and costs necessary for carrying out the purposes of this Act and the rules and the regulations made thereunder and for payment of all sums payable out of the Municipal Fund under any other law for the time being in force.
+
+## Provision 101
+
 101. Payments not to be made out of Municipal Fund unless covered by budget grant.- The Municipal Commissioner or the Executive Officer shall have powers to make payment of any sum out of the Municipal Fund or enter into any contract involving any expenditure, provided such payment or expenditure is covered by a current budget grant and sufficient balance of such budget grant is available, notwithstanding any reduction or transfer thereof under the provisions of this Act:
 Provided that this section shall not apply to any payment in the following cases:-
 (a) refund of taxes and other money which are authorized by this Act,
@@ -803,6 +881,9 @@ Provided further that the ceiling of the expenditure mentioned above may be revi
 (1) On a requisition, in writing, by the State Government, the Standing Committee, at any time, may require the Municipal Commissioner or the Executive Officer to undertake the execution of any work certified by the State Government to be urgently required in the public interest and, for this purpose, to make payment for such work from the Municipal Fund in so far as such payment may be made without unduly interfering with the regular work of the municipality.
 (2) The cost of all works so executed, and the proportionate establishment charges for executing such work, shall be paid by the State Government and credited to the Municipal Fund.
 (3) On receipt of a requisition under sub-section (1), the Standing Committee shall forthwith forward a copy thereof to the Council together with a report of the steps taken in pursuance of the said requisition.
+
+## Provision 104
+
 104. Power to incur expenditure beyond the limits of the municipality.-Notwithstanding anything contained elsewhere in this chapter, the municipality may, with the approval of the State Government, authorize expenditure to be incurred beyond the limits of the municipal area for creation of physical assets relating to the core functions of the municipality outside the limits of such municipal area and for maintenance thereof for carrying out the purposes of this Act.
 105. Exclusive use of fund for particular purpose -
 (1) Notwithstanding anything contained elsewhere in this chapter, the State Government may, by order, require the municipality to establish a Revolving Fund by earmarking a portion of the Municipal Fund or a particular grant or a part thereof, or any item of receipt under any head of account, or any percentage thereof, or any share of tax receivable by the municipality other than taxes, duties and fines assigned to the municipality under this Act or any part thereof, to be utilized exclusively for such purpose related to municipal functions as may be specified by the State Government, and it shall be the duty of the municipality to act accordingly.
@@ -836,6 +917,9 @@ Provided further that such surplus money standing at the credit of the Commercia
 (5) The Mayor and the Chairperson shall present the budget estimate to the Standing Committee before the fifteenth day of February in each year.
 (6) The budget estimate shall be prepared, presented and adopted in such form and in such manner, and shall provide for such matters, as may be prescribed.
 (7) The annual statements prepared under sub-section (1) of section 117 and sub-section (2) of section 131 together with the reports prepared under sub-section (1) of section 107 and under sub-section (2) of section 329 shall be enclosed with the budget estimate.
+
+## Provision 109
+
 109. Report on services provided at subsidised rate.-
 (1) The Municipal Commissioner or the Executive Officer shall, while preparing the budget estimate, append thereto a report indicating whether the following services are being provided at a subsidized rate and, if so, the extent of the subsidy, the reasons therefor, the source from which the subsidy is being met, and the sections or categories of the local population who are the beneficiaries of such subsidy, namely:
 (a) water-supply and disposal of sewage,
@@ -845,6 +929,9 @@ Provided further that such surplus money standing at the credit of the Commercia
 Explanation - A service shall be construed as being provided at a subsidized rate if its total cost, comprising the expenditure on operation and maintenance and adequate provision for depreciation of assets and for debt servicing, exceeds the income relatable to the rendering of that service.
 (2) The Standing Committee shall examine the report referred to in sub-section
 (1) and place the same before the Council with its recommendations, if any, by 1st March of the financial year.
+
+## Provision 110
+
 110. Sanction of budget estimate of municipality.-
 (1) The Council shall consider the budget estimate and the recommendations, if any, of the Standing Committee thereon, and shall, by the fifteenth day of March in each year, sanction the budget estimate for the ensuing year with such changes as it may consider necessary, and forward the budget estimate so sanctioned to –
 (a) the State Government, in the case of a Municipal Corporation,
@@ -858,15 +945,27 @@ Explanation - A service shall be construed as being provided at a subsidized rat
 (b) make an additional budget grant for the purpose of meeting any special or unforeseen requirement arising during the year,
 (c) transfer the amount of any budget grant or portion thereof under one head to the amount of budget grant under any other head, or
 (d) reduce the amount of the budget grant under any head. Chapter - 14 Accounts and Audit
+
+## Provision 112
+
 112. Maintenance of accounts.- The Municipal Commissioner or the Executive Officer shall prepare and maintain accounts of income and expenditure of the municipality by way of Accrual Based Double Entry Accounting System and in such form, and in such manner, as may be prescribed,
 113. Preparation of Municipal Accounting Manual - The State Government shall prepare and maintain a Manual to be called the Municipal Accounting Manual containing details of all financial matters and procedures relating thereto in respect of the municipality.
+
+## Provision 114
+
 114. Financial Statement.-
 (1) The Municipal Commissioner or the Executive Officer shall, within four months of the close of a year, cause to prepare a financial statement containing an Income and Expenditure Account and a Receipts and Payments Account for the preceding year in respect of the accounts of the municipality,
 (2) The form of the financial statement, and the manner in which the financial statement shall be prepared, shall be such as may be prescribed.
+
+## Provision 115
+
 115. Balance Sheet.-
 (1) The Municipal Commissioner or the Executive Officer shall, within four months of the close of a year, cause to be prepared a Balance Sheet of the assets and the liabilities of the municipality for the preceding year.
 (2) The form of the Balance Sheet, and the manner in which the Balance Sheet shall be prepared, shall be such as may be prescribed.
 116. Submission of financial statement and balance sheet to auditor - The financial statement prepared under section 114 and the balance sheet of the assets and the liabilities prepared under section 115 shall be placed by the Municipal Commissioner or the Executive Officer before the Standing Committee which, after examination of the same, shall adopt and remit them to the auditor as may be appointed in this behalf by the State Government.
+
+## Provision 117
+
 117. Power of Auditor. -
 (1) The municipal accounts as contained in the financial statement, including the accounts of special funds, if any, and the balance sheet shall be examined and audited by Director Local Fund Audit or his equivalent authority or an auditor appointed by the State Government from a panel of professional Chartered Accountants prepared in that behalf by the State Government.
 (2) The Comptroller and Auditor General of India shall provide Technical Guidance and Supervision (TGS) over proper maintenance of accounts and audit thereof of municipalities.
@@ -896,6 +995,9 @@ Provided that any person aggrieved by an order of payment of certified sums may 
 120. Submission of audited accounts -
 (1) The Municipal Commissioner or the Executive Officer shall, after adoption of the financial statement and the balance sheet and the report of the auditor along with Test Audit Report of the Comptroller and Auditor General of India by the Council, forward the same to the State Government together with a report of the action taken thereon by the municipality and shall also send copies thereof to the Auditor and the Comptroller and Auditor General of India.
 (2) If there is any difference of opinion between the auditor and the municipality or if the municipality does not remedy the defects or the irregularities mentioned in the report of the auditor within a reasonable time, the auditor shall refer the matter to the State Government whose decision thereon shall be final and binding.
+
+## Provision 121
+
 121. Power of State Government to enforce order upon audit report.-If any order made by the State Government under this chapter is not complied with, it shall be lawful for the State Government to take such steps as it thinks fit to secure the compliance of the order and to direct that all expenses therefore shall be defrayed from the Municipal Fund.
 122. Special audit - In addition to the audit of annual accounts, the State Government or the municipality may, if it thinks fit, appoint an auditor to conduct special audit pertaining to a specified item or series of items requiring thorough examination, and the procedure relating to audit shall apply mutatis mutandis to such special audit.
 123. Internal and social audit - The State Government or the municipality may provide for internal audit of the day-to-day accounts of the municipality in the manner prescribed.
@@ -944,6 +1046,9 @@ Explanation- "valuable consideration" shall, in relation to any immovable proper
 (1) The Municipal Commissioner or the Executive Officer shall maintain a register and a map of all the immovable properties of which the municipality is the owner or which is vested in it, or which the municipality holds in trust for the Government, and a register of all movable properties belonging to the municipality.
 (2) The Municipal Commissioner or the Executive Officer shall, in the case of the an inventory of the immovable property, prepare an annual statement indicating the changes, if any, in the said inventory and shall place the same before the Standing Committee and after its approval before the Council. Chapter - 16 Borrowings
 132. Comprehensive debt limitation policy - The State Government shall frame a comprehensive debt limitation policy applicable in the case of loans, including short-term loans, to be raised by the municipalities, laying down, inter alia, the general principles governing the raising of loans by the municipalities, the limit of the loans which any municipality may raise having regard to its financial capacity, the rate of interest to be paid for such loans, and the terms and conditions, including the period of repayment thereof.
+
+## Provision 133
+
 133. Power of municipality to raise loan.-
 (1) The municipality may, from time to time, raise, by a resolution in this behalf passed at a meeting of the municipality, a loan within the limits set by the comprehensive debt limitation policy framed under section 132, by the issue of debentures or otherwise, on the security of the property tax or of all or any of the other taxes, surcharges, cesses and fees and dues under this Act or of both the property tax and all or any of the other taxes, surcharges, cesses and fees and dues under this Act, or on the guarantee by the State Government, of any sum of money which may be required for the purpose of –
 (a) execution of works under this Act, or
@@ -960,10 +1065,25 @@ Provided further that in addition to the loans as aforesaid, the municipality ma
 (b) no portion of any loan raised for any of the purposes shall be applied to the payment of salaries or allowances to any officer or other employee of the municipality, other than those who are exclusively employed for the purpose for which the loan has been raised.
 Explanation- The expression "dues under this Act" in sub-section (1) shall, for the purposes of clause (e) of that sub-section, be deemed to include the income derivable from the public utility concern referred to in that clause.
 134. Power of municipality to open credit account with bank-Notwithstanding anything contained in section 133, the municipality may, where the raising of a loan is sanctioned by the State Government under that section, instead of raising such loan or any part thereof, take credit, on such terms as may be approved by the State Government, from any scheduled bank, to be kept in a cash account bearing the name of the municipality to the extent of such loan or any part thereof and, with the sanction of the State Government, may grant mortgage of all or any of the properties vested in the municipality by way of securing the repayment of the amount of such credit or of the sums advanced, from time to time, on such cash account with interest.
+
+## Provision 135
+
 135. Power of municipality to raise short term loan.- Notwithstanding anything contained in this chapter, the municipality may, within the limits set by the comprehensive debt limitation policy framed under section 132, from time to time, take a short-term loan repayable within such period, not exceeding twelve months, from any scheduled bank, for such purpose, not being a purpose referred to in sub-section (1) of section 133, on such terms, and on furnishing such security for the repayment of such loan, as may be approved by the State Government.
+
+## Provision 136
+
 136. Establishment of Sinking Fund.- The municipality shall establish a Sinking Fund in respect of each loan raised under section 133 for the repayment of money borrowed, or debentures issued, and shall, every year, pay into such Sinking Fund such sum as shall be sufficient for the repayment, within the period fixed for the loan, of the money borrowed or the debentures issued.
+
+## Provision 137
+
 137. Application of Sinking Fund.- A Sinking Fund or any part thereof shall be applied to the discharge of the loan or a part of the loan for which such Fund was created and, until such loan or part thereof is wholly discharged, such Fund shall not be applied to any other purpose.
+
+## Provision 138
+
 138. Power to discontinue payment towards Sinking Fund.- If, at any time, the sum standing at the credit of a Sinking Fund established under section 136 for the repayment of any loan is of such amount that if allowed to accumulate at the rate of interest sanctioned under the first proviso to sub-section (1) of section 133, it will be sufficient to pay off the loan within the period approved by the State Government under the said proviso, further payments towards such fund may be discontinued.
+
+## Provision 139
+
 139. Investment of amount at the credit of Sinking Fund.-
 (1) All moneys paid into a Sinking Fund shall, as soon as possible, be invested by the Standing Committee in –
 (a) Government securities, or
@@ -977,7 +1097,13 @@ Explanation- The expression "dues under this Act" in sub-section (1) shall, for 
 (1) For the purpose of investment of any portion of the Municipal Fund, including Sinking Fund in the debentures issued by the municipality for raising a loan, the municipality may, within the limits set by the comprehensive debt limitation policy framed under section 132, reserve and set apart any portion of such debentures for issue at par thereto in the name of the municipality, provided that the intention so to reserve and set apart such debentures shall have been notified as a condition of raising the loan.
 (2) The issue of any debentures by the municipality under sub-section (1) shall not operate to extinguish or cancel such debentures, but every such debenture shall be valid in all respects as if it were issued to, and in the name of, any other person.
 (3) The purchase by, or the transfer, assignment or endorsement to, the municipality of any debenture issued by it shall not operate to extinguish or cancel such debenture and every such debenture shall be valid and negotiable in the same manner and to the same extent as if it were held by, or transferred, assigned or endorsed to, any other person.
+
+## Provision 141
+
 141. Manner of repayment of loans.- Every loan raised by the municipality under section 133 shall be repaid within the time approved under that section and such repayment shall be made either from a Sinking Fund established under section 136 in respect of such loan or partly from such Sinking Fund and, to the extent to which such Sinking Fund falls short of the sum required for the repayment of such loan, partly from the loan raised for the purpose under section 133, as may be approved by the State Government.
+
+## Provision 142
+
 142. Form and effect of debenture.- All debentures issued by the municipality shall be in such form, and shall be transferable in such manner, as the municipality may, by regulations, determine, and the right to sue in respect of the money secured by any of such debentures shall vest in the holders thereof for the time being without any preference by reason of some such debentures being prior in date to others.
 143. Annual statement.
 (1) The Municipal Commissioner or the Executive Officer shall, at the end of every year, prepare and submit to the municipality, an annual statement showing –
@@ -986,6 +1112,9 @@ Explanation- The expression "dues under this Act" in sub-section (1) shall, for 
 (c) the aggregate amount of the securities in the hands of the municipality at the end of the year, and
 (d) the aggregate amount which has been applied for the purpose of repayment of the loan under section 139.
 (2) A copy of every such annual statement shall be submitted to the State Government by the Municipal Commissioner or the Executive Officer.
+
+## Provision 144
+
 144. Annual examination of Sinking Funds.-
 (1) All Sinking Funds established under this Act shall be subject to annual examination by the auditor appointed under section 117, who shall ascertain whether the cash and the value of securities belonging to such Sinking Funds are equal to the amount which should be at the credit of such Sinking Funds, had the investment under section 139 been regularly made and had the interest accruing from such investments been regularly obtained.
 (2) The amount which should be at the credit of a Sinking Fund shall be calculated on the basis of the sums paid into such Sinking Fund under section 133.
@@ -999,17 +1128,29 @@ Provided the municipality shall make good immediately any loss owing to the sale
 (2) If any money borrowed by the municipality from the State Government before the commencement of this Act or under sub section (1) is not repaid, or any interest due in respect thereof is not paid according to the terms and conditions of such borrowing, the State Government may attach the Municipal Fund or any portion thereof.
 (3) After such attachment, an officer as may be appointed in this behalf by the State Government shall deal with the Municipal Fund, or any portion thereof, so attached, in such manner as he thinks fit and may do all acts in respect thereof which any municipal authority or an officer or other employee of the municipality might have done under this Act, if such attachment had not taken place, and may apply such Municipal Fund or a portion thereof, as the case may be, for payment of the arrear of the principal amount and the interest due in respect of such borrowing and of all expenses incurred on account of the attachment and subsequent proceedings:
 Provided that no such attachment shall defeat or prejudice any debt for the recovery of which the Municipal Fund was previously charged under any law for the time being in force, and all such prior debt shall be paid out of the Municipal Fund before any part thereof is applied for repayment of the money borrowed from the State Government.
+
+## Provision 146
+
 146. Issue of Municipal Bonds for development of urban infrastructure and Pledging of Municipal Assets as security.-
 (1). Subject to such guidelines and procedure as the Central Government may lay down, from time to time, and with the previous approval of the State Government, the municipality may issue tax-free Municipal Bonds for financing of projects for development of urban infrastructure.
 (2). The municipality may pledge its movable and immovable assets, lands, buildings and revenues from tax in special escrow accounts as security for the Municipal Bonds issued for development of urban infrastructure.
+
+## Provision 147
+
 147. Credit rating of Municipal Bonds. -
 (1) A municipality shall, if and when required for the purpose of raising funds through a Municipal Bond, arrange to have a credit rating of the Municipality by a Credit Rating Agency, duly approved by the Central Government, in this regard.
 (2) The municipality shall provide to the Credit Rating Agency such information as it may require.
 148. Debt Service Reserve Fund - The municipality may set up a Debt Service Reserve Fund by providing special grants from its surplus revenue or through capitalization proceeds from Municipal Bonds to service bondholders in case of default in payment of principal and interest for a period not exceeding two years.
+
+## Provision 149
+
 149. Limit to encumbrances through future debt.- If and when required, the municipality may, for the purpose of issuing Municipal Bonds, limit its future debt encumbrances by adoption of suitable debt service coverage ratio as a minimum ratio in relation to its future cash flow projections.
 150. Use of proceeds from Municipal Bonds - The fund to be raised from the Municipal Bonds shall be used for capital investment for development of urban infrastructure in the spheres of water-supply, sewerage, drainage, solid waste management, markets, roads, bridges, urban transport, and for reforming and improving the efficiency of existing systems of municipal administration and for repayment of loans for the aforesaid purposes raised through earlier issues of municipal bonds or otherwise.
 PART IV
 MUNICIPAL REVENUE Chapter - 17 Sources of Internal Revenues
+
+## Provision 151
+
 151. Internal revenues of municipality.- The internal revenues of the municipality shall consist of its receipts from the following sources:-
 (a) taxes levied by the municipality,
 (b) user charges levied for provision of civic services, and
@@ -1103,8 +1244,17 @@ Provided that before making such additions, alterations or modifications the Sta
 (vi) such other activities which require a license or permission under the provisions of this Act, and
 (d) issue of birth and death certificates.
 (2) The municipality shall have power to levy fine for committing nuisance or for violating any provisions of the Act.
+
+## Provision 156
+
 156. Levy of surcharge on tax or fee.- The municipality may levy a surcharge at such rate on a tax, or user charge, or fee towards electricity consumption within the municipal area.
+
+## Provision 157
+
 157. Power to levy development charge.- The municipality may levy such development charge as may be determined by regulation, from time to time, on any residential building with a height of more than fourteen meters, or any non-residential building, having regard to its location along a particular category of street, its use characteristics, and sanctioned built up area.
+
+## Provision 158
+
 158. Realisation of tax, fees, cess, etc under any other law.- The municipality may, if so authorized by any other law for the time being in force, realise any tax, development charge, cess, or fee, imposed under that law, or any dues payable under that law, in accordance with the provisions thereof.
 159. Power to impose consolidated tax -
 (1) Notwithstanding anything contained in the foregoing sections, the Municipal Commissioner or the Executive Officer, in lieu of imposing separately any two or more of the taxes described in sub- section (1) of section 153 or subject to anyone or more of the said taxes and a drainage tax, or surcharge, may, with the previous approval of the Standing Committee, impose a consolidated tax, at such rate as it deems fit, assessed on the annual value of holdings situated within the municipality.
@@ -1123,18 +1273,30 @@ Provided that before making such additions, alterations or modifications the Sta
 (i) section 27 of the said Indian Stamp Act, 1899 (II of 1899) as, from time to time, so modified, shall be read as if it specifically required the particulars referred to therein to be set forth separately in respect of property situated within the limits of municipality and outside such limits respectively; and
 (ii) section 64 of that Act, as, from time to time, so modified, shall be read as if it referred to the municipality as well as the Government.
 (4) All collections resulting from the said increase shall, after the deduction of incidental expenses if any, be credited to the municipal fund at such time as may be prescribed. Chapter - 18 Assessment
+
+## Provision 163
+
 163. Assessment in case of holdings sub- divided into separate shares.-
 (1) If the ownership of any holding or any part thereof is sub-divided into separate shares, the Municipal Commissioner or the Executive Officer may, on the application of any of the co-owners divide the assessment of such holding or portion thereof in the following manner namely:-
 (i) if the ownership is subdivided into two or more shares without separate allotment, or if as a result of such subdivision there is a separate allotment, of such holding or portion, which are not entirely independent and capable of separate enjoyment, the Municipal Commissioner or the Executive Officer may, if he thinks fit, apportion the assessment among the share-holders according to the value of their respective shares without assigning any separate number;
 (ii) if, as the result of such subdivision, there are separate allotments of such holding or portion and if such allotments are made entirely independent and capable of separate enjoyment, the Municipal Commissioner or the Executive Officer may, if he thinks fit, assess such portions separately after assigning to them separate number; and
 (iii) if, such separated portions of such holding or portion, are made, entirely independent and capable of separate enjoyment in conformity with the provisions of this Act or of any rules or regulations made thereunder, relating to buildings, the Municipal Commissioner or the Executive Officer shall assess such portion separately by assigning separate numbers thereto.
 (2) Every alteration made under sub-section (1) shall be signed by the Municipal Commissioner or the Executive Officer and, subject to the result of an application under section 167, shall take effect from the quarter in which the order has been passed, but the Municipal Commissioner or the Executive Officer, by such alteration shall not be deemed to have made a new or revised assessment list.
+
+## Provision 164
+
 164. Assessment in case of holdings having been amalgamated.-
 (1) If any holding bearing two or more holding numbers or portions thereof, are amalgamated into one or more new premises, the Municipal Commissioner or the Executive Officer shall assess them on amalgamation, after assigning to them one or more numbers, as the case may be, for the purposes of this Chapter:
 Provided that no assessment on amalgamation of premises shall be made by the Municipal Commissioner or the Executive Officer except on application being made by the owner or owners thereof.
 (2) Every alteration shall be signed by the Municipal Commissioner or the Executive Officer and, subject to the result of an application, shall take effect from the quarter in which the order has been passed, but the Municipal Commissioner or the Executive Officer, by such alteration, shall not be deemed to have made a new or revised assessment list.
+
+## Provision 165
+
 165. Power of Standing Committee in case of excessive hardship.- Whenever, from the circumstances of the case, the levy of a tax on any holding leads to excessive hardship to the person liable to pay the same, the Standing Committee, on the recommendation of the Municipal Commissioner or the Executive Officer, may reduce the amount payable on account of such holding, or may remit the same:
 Provided that such reduction or remission shall not, unless renewed by Standing Committee on similar recommendation of the Municipal Commissioner or the Executive Officer, have effect for more than one year.
+
+## Provision 166
+
 166. Remission or adjustment on account of vacant holdings.-
 (1) When any holding has been unoccupied and unproductive of rent for ninety or more consecutive days during any year and written notice of the fact has been given to the Municipal Commissioner or the Executive Officer, he shall remit and, if the tax has been paid, shall adjust against future demands. The amount of remission should be one-half of tax proportionate to the number of days the said holding has remained so unoccupied from the date of delivery of such notice.
 (2) The burden of proving the facts entitling any person to claim relief under this section shall be upon him.
@@ -1144,16 +1306,25 @@ Provided that such reduction or remission shall not, unless renewed by Standing 
 (1) Any person who is dissatisfied with the amount assessed upon him or the valuation or assessment of any holding, or who disputes his occupation of any holding, or his liability to be assessed, may apply to the Municipal Commissioner or the Executive Officer or an officer empowered in this behalf by the State Government to review the amount of assessment or valuation or to exempt him from the assessment or tax.
 (2) All such applications containing objections shall be made in writing within thirty days after the receipt of the notice served upon him regarding the assessment or valuation for assessment of any holding:
 Provided that the Municipal Commissioner or the Executive Officer may if he thinks fit extend the said period of thirty days to a period not exceeding sixty days.
+
+## Provision 168
+
 168. Investigation of objections by Municipal Commissioner or Executive Officer.-
 (1) All such objections shall be entered in a register to be maintained for the purpose and, on receipt of any objection, the Municipal Commissioner or the Executive Officer or any officer empowered in this behalf by the State Government shall give a notice in witting to the objector of a time and place at which his objection will be investigated.
 (2) At the time and place so fixed, the Municipal Commissioner or the Executive Officer or any officer empowered in this behalf by the State Government shall hear the objection, in the presence of the objector or his authorised agent. If the objector makes a request for adjournment with a reasonable cause, the investigation may be adjourned.
 (3) When the objection has been determined, the order passed on such objection shall be recorded in the said register and, if necessary an amendment made in the assessment list in accordance with the result of the objection.
+
+## Provision 169
+
 169. Appeal to the Competent Court / District Judge.-
 (1) Any person dissatisfied with the order passed on his objection may appeal to the Jharkhand Property Tax Council, whose decision shall be final.
 (2) Such appeal shall be presented to the Jharkhand Property Tax Council within thirty days from the date of the order passed and shall be accompanied by an extract from the register of objection containing the order objected to, and shall be disposed of according to such procedure as may be prescribed by the State Government.
 (3) The provisions of the Indian Limitation Act 1908 relating to appeals shall apply to every appeal preferred under this section.
 (4) No appeal shall be admitted under this section unless an objection has first been determined under section 168.
 (5) The Municipal Commissioner or the Executive Officer shall give effect to the decision of the said court but in the case of pendency of an appeal under this section shall not operate to delay or prevent the levy and realisation of any tax or installment thereof payable in respect of any holding according to the order of assessment under appeal but if by the final decision in the appeal it is determined that such tax or installment ought not to have been levied or realised in whole or in part, the Municipal Commissioner or the Executive Officer shall refund to the person from whom the same has been levied or realised, the amount of such tax or installment, or the excess thereof over the amount properly leviable in accordance with such final decision, as the case may be, or adjust such excess amount against any future demand.
+
+## Provision 170
+
 170. Valuations when to final.- Every valuation made by the Municipal Commissioner or the Executive Officer under this Act shall, subject to the provision of sections 168 and 169, be final. Chapter - 19 ax on Advertisements other than Advertisements in Newspapers and License Fees for Advertisement Spaces
 171. Prohibition of advertisements without written permission of the Municipal Commissioner or the Executive Officer -
 (1) No person shall erect, exhibit, fix or retain upon or over any land, building, wall, hoarding, frame post, kiosk, structure, vehicle, neon-sign or sky-sign, any advertisement or display any advertisement to public view in any manner whatsoever (including any advertisement exhibited by means of cinematograph), visible from a public street or public place, in any place within the municipal area without permission, in writing, of the Municipal Commissioner or the Executive Officer.
@@ -1162,6 +1333,9 @@ Provided that the Municipal Commissioner or the Executive Officer may if he thin
 (b) the advertisement contravenes any provisions of this Act or the rules or the regulations made thereunder, or
 (c) the tax, if any, due in respect of the advertisement has not been paid.
 (3) No person shall broadcast any advertisement, except on radio or television, without the permission, in writing, of the Municipal Commissioner or the Executive Officer,
+
+## Provision 172
+
 172. License for use of site for purpose of advertisement.-
 (1) Except under, and in conformity with, such terms and conditions of a license as the municipality may, by the regulations, provide, no person being the owner, lessee, sub-lessee, occupier or advertising agent shall use, or allow to be used, any site in any land, building or wall, or erect, or allow to be erected, on any site any hoarding, frame, post, kiosk, structure, vehicle, neon-sign or sky-sign for the purpose of display of any advertisement.
 (2) For the purpose of advertisement, every person –
@@ -1172,6 +1346,9 @@ Provided that the Municipal Commissioner or the Executive Officer may if he thin
 (4) The Municipal Commissioner or the Executive Officer may, if, in his opinion, the proposed site for any advertisement is unsuitable from the considerations of public safety, traffic hazards or aesthetic design, refuse to grant a license, or to renew any existing license, within thirty days of the receipt of the application.
 (5) Every license shall be for a period of one year except in the case of sites used for any temporary congregation of whatever nature including fairs, festivals, circus, yatra, exhibitions, sports events, or cultural or social programmes,
 (6) The Municipal Commissioner or the Executive Officer shall cause to be maintained a register wherein the licenses issued under this section shall be separately recorded in respect of advertisement sites – a. on telephone, telegraph, tram, electric or other posts or poles erected on or along public or private streets or public places, b. in lands or buildings, and c. in cinema-halls, theatres or other places of public resort.
+
+## Provision 173
+
 173. Tax on advertisement. -
 (1) Every person, who erects, exhibits, fixes or retains upon or over any land, building, wall, hoarding, frame, post, kiosk, structure, vehicle, neon-sign or sky-sign any advertisement, or displays any advertisement to public view in any manner whatsoever (including any advertisement exhibited by means of cinematograph), visible from a public street or public place in any location in a municipal area including an airport or a port or a railway station, shall pay for every advertisement, which is so erected, exhibited, fixed or retained or so displayed to public view, a tax calculated at such rate as may be determined by regulations:
 (2) Notwithstanding anything contained in sub-section (1), no tax shall be levied under this section on any advertisement which –
@@ -1182,16 +1359,28 @@ Provided that the Municipal Commissioner or the Executive Officer may if he thin
 (e) relates to the business of any airport or port or railway administration, and is exhibited within such airport or port or railway station or upon any wall or other property of airport, port or railway station, or
 (f) relates to any activity of the Central Government or the State Government or any local authority.
 (3) The tax on any advertisement leviable under this section shall be payable in advance in such installments, and in such manner, as may be determined by regulations.
+
+## Provision 174
+
 174. Permission of the Municipal Commissioner or the Executive Officer to be void in certain cases.- Any permission under section 171 shall be void,-
 (a) if the advertisement contravenes the provisions of any regulations made under this Act, or
 (b) if any material change is made in the advertisement or any part thereof without the previous permission of the Municipal Commissioner or the Executive Officer, or
 (c) if the advertisement or any part thereof falls otherwise than by accident, or
 (d) if, due to any work by the Central Government, the State Government, or the municipality, or by any statutory authority, the advertisement is required to be displaced.
+
+## Provision 175
+
 175. License for use of site for purpose of advertisement to be void in certain cases. - Any license granted under section 172 shall be void, -
 (a) if the licensee contravenes any of the terms and conditions of license or,
 (b) if any addition or alteration is made to, or in the land, building, wall, hoarding, frame, post, kiosk, structure, vehicle, neon- sign or sky-sign, upon or over which the advertisement is erected, exhibited, fixed or retained, or
 (c) if the land, building, wall, hoarding, frame, post, kiosk, structure, vehicle, neon-sign or sky-sign over which the advertisement is erected, exhibited, fixed or retained is demolished or destroyed.
+
+## Provision 176
+
 176. Presumption in case of contravention.- Where any advertisement has been erected, exhibited, fixed or retained upon or over any building, wall, hoarding, frame, post, kiosk, structure, vehicle, neon-sign or sky-sign or displayed to public view from a public street or public place in contravention of the provisions of this Act or the regulations made thereunder, it shall be presumed, unless the contrary is proved, that the contravention has been made by the person or persons on whose behalf the advertisement purports to be or the agents of such person or persons.
+
+## Provision 177
+
 177. Power of Municipal Commissioner or the Executive Officer in case of contravention.- If any advertisement is erected, exhibited, fixed or retained in contravention of the provisions of this Act or the regulations made thereunder, the Municipal Commissioner or the Executive Officer may require the owner or the occupier of the land, building, wall, hoarding, frame, post, kiosk, structure, vehicle, neon-sign or sky-sign, upon or over which such advertisement is erected, exhibited, fixed or retained to take down or remove such advertisement or may enter any land, building or other property and cause the advertisement to be dismantled, taken down, removed, spoiled, defaced or screened.
 Explanation I - The word "structure" in this chapter shall include any movable board on wheels used as an advertisement or advertisement medium.
 Explanation II - The word "advertisement", in relation to a tax on advertisement under this Act, shall mean any word, letter, model, sign, neon-sign, sky-sign, placard, notice, device or representation, whether illuminated or not, in the nature of, and employed wholly or in part for the purposes of, advertisement, announcement or direction.
@@ -1239,6 +1428,9 @@ Explanation III -"electronic mail" shall include e-mail or facsimile transmissio
 (e) issue of warrant for attachment and realisation from the bank accounts and other financial instruments held, individually or jointly, in the name of the defaulter, and
 (f) issue of body warrant for recovery of tax dues.
 (2) The Municipality may by regulation provide for collection of taxes and other dues through scheduled banks, electronic collection centers and other modes.
+
+## Provision 185
+
 185. Requirement of payment of rent by occupier towards tax due on land or building.-
 (1) For the purpose of recovery of property tax on any land or building from any occupier, the Municipal Commissioner or the Executive Officer shall, notwithstanding anything contained in any State law relating to premises tenancy or any other law for the time being in force, cause to be served on such occupier a notice requiring him to pay to the municipality any rent due, or falling due, from him in respect of the land or the building to the extent necessary to satisfy the portion of the sum due for which he is liable under the said section.
 (2) Such notice shall operate as an attachment of such rent unless the portion of the sum due shall have been paid and satisfied, and the occupier shall be entitled to credit in account with the person to whom such rent is due, any sum paid by him to the municipality in pursuance of such notice:
@@ -1251,12 +1443,21 @@ Provided that if the person to whom such rent is due is not the person primarily
 (1) If any money is due under this Act from the owner of any land or building on account of tax on such land or building or any other tax, expense or charge recoverable under this Act, and if the owner of such land or building is unknown or the ownership thereof is disputed, the Municipal Commissioner or the Executive Officer may publish twice, on such land or building at an interval of not less than two months, a notification of such dues and of sale of such land or building for realization thereof, and may, after the expiry of not less than one month from the date of last publication of such notification, unless the amount recoverable is paid, sell such land or building by public auction to the highest bidder, who shall deposit, at the time of sale, twenty-five per cent of the purchase money, and the balance thereof within thirty days of the date of sale. Such notification shall be published in the Official Gazette and in local newspapers and by displaying on the land or the building concerned,
 (2) After deducting the amount due to the municipality as aforesaid, the surplus sale proceeds, if any, shall be credited to the Municipal Fund and may be paid, on demand, to any person who establishes his right thereto to the satisfaction of the Municipal Commissioner or the Executive Officer or a court of competent jurisdiction.
 (3) Any person may pay the amount due at any time before the completion of the sale, whereupon the sale shall be abandoned, such person may recover such amount by a suit in a court of competent jurisdiction from any person beneficially interested in such land or building.
+
+## Provision 187
+
 187. Power of the Municipal Commissioner or the Executive Officer to prosecute or serve notice of demand.-
 (1) When any sum is due from any person on account of –
 (a) tax on advertisements other than the advertisements published in newspapers, or
 (b) any other tax, fee or charge leviable under this Act, the Municipal Commissioner or the Executive Officer may either prosecute such person, if prosecution lies under the provisions of this Act, or cause to be served on such person a notice of demand in such form as may be specified by regulations or in such other form as the Municipal Commissioner or the Executive Officer may deem fit.
 (2) The provisions of section 184 shall apply mutatis mutandis, to every such recovery of sum due.
+
+## Provision 188
+
 188. Cancellation of irrecoverable dues.- The municipality may, by order, strike off the books of the municipality any sum due on account of property tax or any other tax or on any other account, which may appear to it to be irrecoverable. Recovery of Tax on lands or buildings by person primarily liable to pay to the municipality
+
+## Provision 189
+
 189. Apportionment of property tax on lands and buildings by person primarily liable to pay.-
 (1) Save as otherwise provided in this Act, the person primarily liable to pay the property tax in respect of any land or buildings, may recover,-
 (a) If there be but one occupier of the land or the building, from such occupier half of the tax so paid, and, if there be more than one occupier, from each occupier half of such sum as bears to the entire amount of tax so paid by the owner the same proportion as the value of the portion of the land or the building in the occupation of such occupier bears to the entire value of such land or building:
@@ -1264,14 +1465,26 @@ Provided that if there be more than one occupier, such half of the amount may be
 (b) the entire amount of the surcharge on the property tax on any land or building from the occupier of such land or building who uses it for commercial or non-residential purposes:
 Provided that if there is more than one occupier, the amount of surcharge on the property tax may be apportioned and recovered from each such occupier in such proportion as the annual value of the portion occupied by him bears to the total annual value of such land or building.
 (2) Notwithstanding anything contained in sub-section (1), if, as a result of the determination of the annual value of any land or building and the imposition of the property tax thereon under this Act for the first time, there is an increase in the amount of tax payable in respect of such land or building from the amount of tax previously payable under this chapter, the person primarily liable to pay the property tax may recover the difference in the amount due to such increase from the occupier or occupiers.
+
+## Provision 190
+
 190. Mode of recovery.- If any person primarily liable to pay any property tax on any land or building or surcharge thereon is entitled to recover part of such property tax or surcharge thereon from an occupier of such land or building, he shall have for recovery thereof the same rights and remedies as if such part of the property tax or the surcharge thereon were rent payable to him by such occupier. Chapter – 22 Commercial Projects
+
+## Provision 191
+
 191. Commercial Projects and receipts therefrom.- The municipality may, either on its own or through public or private sector agencies, or under Public Private Partnership, undertake the planning, construction, operation, maintenance or management of commercial infrastructure projects, including district centres, community and neighbourhood shopping centres, industrial estates, bus or truck terminals and tourist lodges with commercial complexes and any other type of commercial projects including the development of social or economic infrastructures on commercial basis and may enter into different concession agreement for furtherance of the aims and objectives of this Act.
 PART V Chapter - 23
 URBAN ENVIRONMENTAL INFRASTRUCTURE AND SERVICES Private Sector Participation Agreement and Assignment to Other Agencies
+
+## Provision 192
+
 192. Undertaking of project by municipality or by other agency.-Notwithstanding anything contained elsewhere in this Act, but subject to the provisions of any State law relating to planning, development, operation, maintenance and management of municipal infrastructure and services, a municipality may, in the discharge of its functions specified in section 70, section 71, and section 72, -
 (a) promote the undertaking of any project for supply of urban environmental infrastructure and services through public-private participation in financing, construction, operation and maintenance of such project of a municipality irrespective of its cost,
 (b) consider and approve the undertaking of any project relating to urban environmental infrastructure or services through public-private participation agreement, and
 (c) consider and approve the undertaking of any project relating to urban environmental infrastructure or services by any institution, or government agency or any agency established under any other law for the time being in force, or jointly with any agency.
+
+## Provision 193
+
 193. Types of Private Sector Participation Agreements.-
 (1) Private sector participation agreements shall be such as may be prescribed.
 (2) Without prejudice to the generality of the foregoing provisions of this section, such agreements may include the following:
@@ -1281,6 +1494,9 @@ URBAN ENVIRONMENTAL INFRASTRUCTURE AND SERVICES Private Sector Participation Agr
 (d) Service Contract,
 (e) Concession contract, and
 (f) Any other variants of the above contracts.
+
+## Provision 194
+
 194. Functions assigned to municipality or other agencies.- In the discharge of its obligations for providing urban environmental infrastructure and services in relation to water supply, drainage and sewerage, solid waste management, communication systems and agencies, commercial infrastructure, the municipality may, wherever considered appropriate in the public interest, -
 (a) discharge any of its obligations on its own, or
 (b) enter into any private sector participation agreement. Chapter - 24 Water - Supply General
@@ -1295,12 +1511,18 @@ URBAN ENVIRONMENTAL INFRASTRUCTURE AND SERVICES Private Sector Participation Agr
 (4) "supply-pipe" means any service pipe other than communication pipe;
 (5) "trunk-main" means a main constructed for the purpose of conveying water from a source of supply to a filter or reservoir or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of such limits, or for the purpose of giving, or taking, a supply of water in bulk;
 (6) "water-fittings" includes pipes (other than mains), taps, cocks, valves, ferrules, meters, cisterns, baths and other similar apparatus used in connection with the supply and use of water. Functions in Relation to Water-Supply
+
+## Provision 196
+
 196. Duty of municipality to supply water.-
 (1) It shall be the duty of the municipality to take steps, from time to time, either on its own or through any other agency, -
 (a) to ascertain the sufficiency and wholesomeness of water supplied within the municipal area,
 (b) to provide, or to arrange to provide, a supply of wholesome water in pipes to every part of the municipal area in which there are houses, for domestic purposes of the occupants thereof, and for taking the pipes affording that supply to such point or points as will enable the houses to be connected thereto at a reasonable cost, so, however that the municipality shall not be required to do anything which is not practicable at a reasonable cost or to provide such supply to any part of the municipal area where such supply is already available at such point or points, and
 (c) to provide, as far as possible, a supply of wholesome water otherwise than in pipes to every part of the municipal area in which there are houses, for domestic purposes of the occupants thereof, and to which it is not practicable to provide supply in pipes at a reasonable cost, and in which danger to health may arise from the insufficiency or unwholesomeness of the existing supply and a public supply is required and may be provided at a reasonable cost, and to secure that such supply is available within a reasonable distance of every house in that part.
 (2) If any question arises under clause (b) of sub-section (1) as to whether anything is or is not practicable at a reasonable cost or as to the point or points to which pipes must be taken in order to enable houses to be connected to such point or points at a reasonable cost, or, if any question arises under clause (c) of that sub-section as to whether a public supply may be provided at a reasonable cost, such question shall be decided by the municipality.
+
+## Provision 197
+
 197. Supply of water to connected premises.-
 (1) The Municipal Commissioner or the Executive Officer may, on an application by the owner, lessee or occupier of any building, either on his own or through any other agency, arrange for supply of water from the nearest main to such building for domestic purposes in such quantity as may be deemed to be reasonable and may, at any time, limit the quantity of water to be supplied whenever considered necessary:
 Provided that the Municipal Commissioner or the Executive Officer may, by order in writing, delegate the responsibility of receiving the application to any other agency.
@@ -1313,46 +1535,82 @@ Provided that such rate shall, as far as practicable, cover the costs on account
 (d) purposes of irrigation, or
 (e) gardens, fountains, swimming pools, or for any ornamental or mechanical purpose, or
 (f) for animals or for washing vehicles where such animals or vehicles are kept for sale or hire.
+
+## Provision 198
+
 198. Supply of water for non-domestic purposes.-
 (1) The Municipal Commissioner or the Executive Officer or the other agency as the case may be, may, on receiving an application, in writing, specifying the purpose for which the supply of water is required and the quantity which is likely to be consumed, arrange for supply of water for any purpose other than domestic purpose, on such terms and conditions, including the condition of withdrawal of water, as may be determined by regulations.
 (2) For the water supplied under sub-section (1), payment shall be made at such rate as may be fixed by the municipality, from time to time:
 Provided that such rate shall, as far as practicable, cover the costs on account of management, operation, maintenance, depreciation, debt servicing, and other charges related to water works and distribution costs, including distribution losses, if any.
 (3) The Municipal Commissioner or the Executive Officer may withdraw such supply at any time, if he thinks it necessary to do so, in order to maintain sufficient supply of water for domestic purpose.
+
+## Provision 199
+
 199. Provision of communication pipes and fittings.-
 (1) When an application under section 197 or section 198 has been received, all necessary communication pipes and fittings shall be supplied by the municipality or other agency, and the work of laying and connecting such communication pipes and fittings shall be executed under the orders of the Municipal Commissioner or the Executive Officer or the other agency, as the case may be.
 (2) The cost of making such connections and of such communication pipes and fittings and of the work of laying and connecting such communication pipes and fittings shall be paid by the owner or the person making such application.
 (3) Notwithstanding anything contained in sub-section (1), the Municipal Commissioner or the Executive Officer may require any owner, or the person applying for supply of water, to provide, to his satisfaction, all communication pipes and fittings, and to carry out at the owner's or the applicant's cost and under his supervision and inspection, the work of laying and connecting such communication pipes and fittings.
 (4) Where it is practicable to supply water at a reasonable cost within the meaning of sub-section (2) of section 197, the work relating to making of connection and fixing of communication pipes and fittings shall be executed within a period of one month from the date of receipt of the application referred to in sub-section (1).
 (5) The cost recovered under this section for making connection and supplying communication pipes and fittings shall be spent only on works relating to water-supply.
+
+## Provision 200
+
 200. Water-supply through hydrants, stand-posts and other conveniences.-
 (1) The municipality may, in exceptional circumstances, either on its own or through other agency, provide, an nominal, as fixed by the Government from time to time cost, supply of wholesome water to the public within the municipal area and may for the said purpose, erect public hydrants or stand-posts or other conveniences.
 (2) The municipality may order the closure of a public hydrant, stand- post or other conveniences for reasons to be recorded in writing.
 (3) The municipality may either on its own or through other agency provide for safety, maintenance and use of such public hydrants, stand-posts or other conveniences, subject to such conditions as may be specified by regulations.
+
+## Provision 201
+
 201. Provision for fire hydrants.-
 (1) The Municipal Commissioner or the Executive Officer shall, either on his own or through other agency, fix hydrants on water-mains, other than trunk mains, at such places as may be most convenient for affording supply of water for extinguishing any fire, and shall keep in good order such hydrants, and may, from time to time, renew every such hydrant.
 (2) Letters, marks or figures shall be displayed prominently on a wall, building or other structure near every such hydrant to identify the location of such hydrant.
 (3) As soon as the work relating to any such hydrant is completed, the Municipal Commissioner or the Executive Officer or the other agency, as the case may be, shall deposit a key thereof at the nearest place where a public fire engine is kept and in such other places as he may deem necessary.
 (4) The Municipal Commissioner or the Executive Officer may, at the request and expense of the owner or the occupier of any building referred to in clause (a) of sub-section (3) of section 197, which is situated in or near a street in which a pipe, not being a trunk main, is laid, and being of sufficient dimensions to carry a hydrant, fix on the pipe, and keep in good order, and, from time to time, renew, one or more fire hydrants as near to such building as may be convenient, to be used only for extinguishing fire.
 (5) The Municipal Commissioner or the Executive Officer shall allow any person to take water for extinguishing fire from any pipe on which a hydrant is fixed without any payment.
+
+## Provision 202
+
 202. Supply of water to areas outside municipal area.-
 (1) The municipality may, subject to the satisfaction of the reasonable requirements of water within the municipal area, supply water to a local authority or any person outside the municipal area, either by itself of through any other agency.
 (2) The supply of water under sub-section (1) shall be at such rate, not being less than the cost of production and delivery, including the costs of management, operation, maintenance, debt servicing, depreciation of plant and machinery, distribution-loss, and other charges, if any, as the municipality may, from time to time, determine. Planning, Construction, Operation, Maintenance and Management of Waterworks
+
+## Provision 203
+
 203. Public tanks, sub-soil water, etc. to vest in municipality.- All public tanks, reservoirs, cisterns, wells, tube-wells, aqueducts, conduits, tunnels, pipes, taps and other water works, whether made, laid or erected at the cost met from the Municipal Fund or otherwise, and all bridges, buildings, engines, works, materials and things connected therewith, or appertaining thereto, and any adjacent land, not being private property, appertaining to any such water source, which are situated within the municipal area, shall vest in the municipality.
+
+## Provision 204
+
 204. Vesting of sub-soil rights.- All rights over the sub-soil water resources within the municipal area shall vest in the municipality.
+
+## Provision 205
+
 205. Works to be undertaken for supply of water.- For the purpose of providing the municipal area with proper and sufficient supply of water for public and private uses, the municipality, either on its own or through any other agency, -
 (a) shall cause to be constructed or maintained such tanks, reservoirs, engines, pipes, taps, and other water works as may be necessary, within or outside the municipal area,
 (b) may purchase, or take on lease, any water works, or right to store or to take and convey water, within or outside the municipal area, and
 (c) may enter into any agreement with any person or authority for the supply of water:
 Provided that the municipality may, with the approval of the State Government, make over to, or take over from, a statutory body any water works so as to do anything which may be necessary or expedient for the purpose of carrying out its functions under this Act or under any other law for the time being in force.
+
+## Provision 206
+
 206. Management of waterworks.- Subject to the provisions of chapter XXIII, the Municipal Commissioner or the Executive Officer shall, either on his own or through any other agency, or through any parastatal agency working independently within municipal area before the commencement of the Act shall ensure immediately after the commencement of this Act that the water works start working under direct control and superintendence of the municipality, notwithstanding any provision or Government order contrary to this, manage waterworks and allied facilities belonging to the municipality and shall maintain the same in good repair and efficient condition and shall cause to be done, from time to time, all such things as shall be necessary or expedient for improving such waterworks and facilities.
+
+## Provision 207
+
 207. Purity of water for domestic purpose.-
 (1) The Municipal Commissioner or the Executive Officer shall, either on his own or through any other agency, at all times, ensure that the water in any waterworks belonging to the municipality, from which water is supplied for domestic purposes, is wholesome.
 (2) The municipality or the other agency, as the case may be, shall, when so required by any competent authority under any law for the time being in force, arrange for the examination of water supplied for human consumption for the purpose of determining whether the water is wholesome,
+
+## Provision 208
+
 208. Water not to be wasted.-
 (1) No person, being the occupier of any premises to which water is supplied by the municipality or the other agency, shall, on account of negligence or other circumstances under the control of such occupier, allow the water to be wasted, or allow the pipes, works or fittings for the supply of water in his premises to be out of repair causing thereby waste of water.
 (2) No person shall unlawfully flood, or draw off, divert, or take water from, any waterworks belonging to, or under the control of, the municipality, or from any watercourse or stream by which such water is supplied.
 (3) No person shall unlawfully draw, divert or take water from any water works belonging to or under the control of the municipality by fixing motor or such other device to the trunk mains or mains or service pipes or supply pipes.
 (4) Any person who contravenes the provisions of this section shall be liable to such fine, not exceeding ten thousand rupees, as may be determined by regulations. Tube-wells and Wells
+
+## Provision 209
+
 209. Prohibition regarding sinking of tube-wells, digging of wells, etc.-
 (1) Notwithstanding any law for the time being in force with regard to this provision, no person shall, except with the prior permission, in writing, of the Municipal Commissioner or the Executive Officer, sink any tube-well or dig or construct any new well, tank, pond, deep boring, cistern or fountain in any municipal area.
 (2) The Municipal Commissioner or the Executive Officer may grant such permission, and may issue a license for the purposes of sub-section (1), on such conditions, and on payment of such annual fee, as the municipality may, from time to time, specify.
@@ -1360,6 +1618,9 @@ Provided that the municipality may, with the approval of the State Government, m
 (a) by notice, in writing, require the owner or the other person, who has done such work, to fill up or demolish such work, within such time as may be specified in the notice, and if the work of filling up or demolition is not done within the time so specified, cause the work to be done and realize the expenses therefor from the owner or the person to whom such notice was given, or
 (b) grant permission to retain such work on such terms and conditions as the Standing Committee may consider fit to impose.
 210. Power to require filling up of wells- Whenever a supply of water has been provided in any municipal area, the municipality may, by notice, in writing, require the owner, lessee, or occupier, as the case may be, of a well, tube-well, tank or other water area, forming part of any premises in such area, to fill up such well, tank or other water area.
+
+## Provision 211
+
 211. Power to set apart wells, tanks, etc. for drinking, culinary, bathing and washing purposes.- The Standing Committee may, by order published at such places as it may think fit, set apart any tank, well, spring or watercourse, or any part thereof, vested in the municipality; or by an agreement with the owner thereof, set apart any private tank, well, spring or water course or part thereof, subject to any right which such owner may retain with the consent of the Standing Committee, for any of the following purposes, namely:-
 (a) supply of water exclusively for drinking or for culinary purposes or for both, or
 (b) bathing, or
@@ -1374,6 +1635,9 @@ Provided that the municipality may, with the approval of the State Government, m
 (b) with the consent of every owner or occupier of any land, not forming part of a street, in, over or on that land, and may, either on his own or through any other agency, from time to time, inspect, repair, alter, or renew or may, at any time, remove any such main, or service pipes, so laid, whether under this section or under any other provision of this Act:
 Provided that where a consent required for the purposes of this sub-section is withheld, the Municipal Commissioner or the Executive Officer may, after giving the owner or the occupier of the land a notice, in writing, of his intention so to do, either on his own or through any other agency, lay the main or the service pipes, as the case may be, in, over or on that land without such consent.
 (2) Where a main or a service pipe has been lawfully laid in, over or on the land not forming part of a street, the Municipal Commissioner or the Executive Officer or any other agency authorised by him may, from time to time, enter upon that land and inspect, repair, alter, renew or remove the pipe or lay a new pipe in substitution thereof, but shall pay compensation for any damage done in the course of such action.
+
+## Provision 213
+
 213. Prohibition for laying water pipes and construction of latrines and cesspools.- Subject to such terms and conditions as may be provided by regulations for from time to time, the Municipal Commissioner or the Executive Officer shall have the power to prohibit –
 (a) laying of water-pipes in any place where water is likely to be polluted, or
 (b) construction of latrine or cesspool within six meters of any well, tank, water-pipe, or cistern, or
@@ -1385,6 +1649,9 @@ Provided that where a consent required for the purposes of this sub-section is w
 (a) the provision of separate supply-pipes for each land or building or each storey of a building,
 (b) the owner of a land or building, or the person primarily liable for payment of tax in respect of a land or building, having no supply, or inadequate supply, of wholesome water for domestic purposes, to take supply of water from the mains of the municipality, and
 (c) the occupier of any land or building to which water is supplied by the municipality, to keep the supply-pipes in efficient repair.
+
+## Provision 215
+
 215. Power to turn off supply of water to premises.-
 (1) Notwithstanding anything contained in this Act, the Municipal Commissioner or the Executive Officer may cut off the connection between any waterworks of the municipality and any premises to which water is supplied from such water-works, or may turn off such supply, in any of the following cases, namely:-
 (d) if the person, whose premises are supplied with water, fails to pay any sum payable under sub-section (2) of section 197 or sub-section
@@ -1401,18 +1668,33 @@ Provided that -
 (i) water-supply shall not be cut off or turned off in any case referred to in clause (g) or clause (i), unless a notice, in writing, of not less than seventy-two hours has been given to the occupier of the premises, and
 (ii) in the case referred to in clause (f) or clause (i), the Municipal Commissioner or the Executive Officer may carry out necessary repair to pipes, taps, works, or fittings and recover the expenses thereof from the owner or the occupier of the premises.
 (2) The expenses of cutting-off water-supply shall be paid by the owner or the occupier of the premises, as the case may be, and shall be recoverable from such owner or occupier as an arrear of tax under this Act. Water Meters and Recovery of Charges
+
+## Provision 216
+
 216. Power to provide water meters and recover charges.- The municipality may, -
 (a) by regulations, specify the terms and conditions for –
 (i) provision of water meters, either by itself or through an agent or by the owner or the occupier of any land or building, and
 (ii) recovery of charges for supply of water as recorded by water meters, and
 (b) take necessary steps for detection and elimination of any fraud in respect of such water meters.
+
+## Provision 217
+
 217. Entrustment of operation and maintenance of waterworks and billing and collection of charges.- The Municipal Commissioner or the Executive Officer may, with the prior approval of the Standing Committee, entrust the work of operation and maintenance of waterworks in the municipal area and the work of billing and collection of water charges to any agency governed under any law for the time being in force, or any private agency. Offence in Relation to Water-supply
+
+## Provision 218
+
 218. Liability for offence in relation to water-supply.- If any offence relating to water-supply is committed under this Act in any premises connected with the municipal waterworks, the owner and the occupier of the said premises shall be jointly and severally liable for such offence. Chapter - 25 Drainage and Sewerage Functions in Relation to Drainage and Sewerage
+
+## Provision 219
+
 219. Municipality to provide drainage, sewerage and outfall.- The municipality shall, either on its own or through any other agency, construct and maintain drains and sewers, and provide a safe and efficient outfall, in or outside the municipal area for effectual drainage and proper discharge of storm-water and sewage of the municipal area in such manner as may not cause any nuisance, whether by flooding any part of the municipal area, or of the areas surrounding the outfall, or in any other way:
 Provided that no place, which has not been used before the commencement of this Act for any of the purposes specified in this section, shall be so used except -
 (a) in conformity with the provisions of any State law relating to land use planning or any other law relating thereto for the time being in force, or
 (b) with the approval of the State Government, in the absence of any such law:
 Provided further that with effect from such date as may be appointed by the State Government in this behalf, no sewage shall be discharged into any watercourse until it has been so treated as not to affect prejudicially the purity and the quality of the water of such water course.
+
+## Provision 220
+
 220. Provision of means for disposal of sewage.- For the purposes of receiving, treating, storing, disinfecting, distributing, or otherwise disposing of sewage, the municipality may, either on its own or through any other agency, construct, operate, maintain, develop and manage any works within or outside the municipal area. Proprietary Rights of Municipality in respect of drains and sewage disposal works
 221. Vesting of public drains and sewage disposal works-Subject to the provisions of chapter 23, -
 (1) all public drains, all drains alongside or under any public street, and all sewage disposal works, constructed or acquired out of the Municipal Fund or otherwise, and all works, materials and things appertaining thereto, which are situated within or outside the municipal area, shall be vested in the municipality,
@@ -1421,10 +1703,19 @@ Provided further that with effect from such date as may be appointed by the Stat
 (a) before or after the commencement of this Act, and
 (b) for the use of the owner or the occupier of such premises or not, shall, unless the municipality has otherwise determined, or does at any time otherwise determine, vest, and shall be deemed always to have been vested, in the municipality.
 Explanation - All public and other drains, which are vested in the municipality, are hereinafter referred to in this Act as municipal drains.
+
+## Provision 222
+
 222. Power to make over to, or to take over from, statutory authority drainage and sewerage works.- The municipality may, with the prior approval of the State Government and subject to such conditions as the municipality may determine, make over to, or take over from, an authority under any law for the time being in force any drain or sewer or sewage disposal works for administration and management thereof. Municipal Drains
+
+## Provision 223
+
 223. Power of making drains.-
 (1) The Municipal Commissioner or the Executive Officer, or any other agency authorized by him in this behalf, may carry any municipal drain through, across, or under, any street, or any place laid out as, or intended for, a street or under any cellar or vault, which may be under any street, and, after giving a reasonable notice in writing to the owner or the occupier thereof, into, through or under any land whatsoever within the municipal area, or, for the purpose of out-fall or distribution of sewage, outside the municipal area.
 (2) The Municipal Commissioner or the Executive Officer, or any other agency authorized by him in this behalf, may construct any new drain in place of an existing drain or repair or alter any municipal drain so constructed.
+
+## Provision 224
+
 224. Sewage and rain water to be separate.- For the purpose of effectual drainage of any premises in accordance with the provisions of this chapter, it shall be competent for the Municipal Commissioner or the Executive Officer, or any other agency authorized by him in this behalf, to require that there shall be one drain for sewage, offensive matter and polluted water and an entirely separate drain for rain water or unpolluted sub-soil water or both rain water and unpolluted sub-soil water, each emptying into separate municipal drains or other suitable places.
 225. Alteration, discontinuance, cleansing, etc, of drains- Subject to such terms and conditions as may be specified by regulations from time to time, the Municipal Commissioner or the Executive Officer, or any other agency authorised by him in this behalf, may –
 (a) enlarge, alter the course of, lessen, or arch over, or otherwise improve, any municipal drain within the municipal area,
@@ -1442,6 +1733,9 @@ Explanation - For the purposes of this section, the expression "petroleum produc
 (d) require the group of owners of a block of premises, which may be drained more economically or advantageously in combination than separately, to undertake at their own expense any work necessary for drainage of such block of premises to be drained by a combined operation, or
 (e) require the owner of any land or building to carry out such construction, repair or other work as may be necessary for effectual drainage of such land or building, or
 (f) authorize any person, who desires to drain his land or building into a municipal drain through a drain of which he is not an owner, to use the drain or declare such person to be the joint owner thereof.
+
+## Provision 227
+
 227. Premises not to be erected without drains.-
 (1) It shall not be lawful to erect or re-erect any premises in the municipal area or to occupy any such premises unless –
 (a) a drain is constructed of such size, materials and description, at such level, and with such fall, as may appear to the Municipal Commissioner or the Executive Officer to be necessary for the effectual drainage of such premises,
@@ -1475,23 +1769,47 @@ Explanation - For the purposes of this section, the expression "petroleum produc
 (b) what shall be the site or position of each water-closet, privy, urinal or bathing or washing place and their number.
 (3) In determining the accommodation to be required under sub-section (2) the Municipal Commissioner or the Executive Officer, shall have regard to the necessity of providing adequate and suitable water-closet or privies and bathing places for the domestic servants employed by the occupants of the building.
 231. Public necessities - The municipality shall provide and maintain in proper and convenient situations water-closet, latrines, privies and urinals and other similar conveniences for public necessities. Trade Effluent
+
+## Provision 232
+
 232. Special provisions relating to trade effluent.- Subject to the provisions of this Act and the regulations made thereunder and of any other law for the time being in force, the occupier of any trade premises may, with the approval of the municipality or, so far as may be permitted by this Act or the regulations made thereunder or any other law for the time being in force, without such approval, discharge into the municipal drain any trade effluent proceeding from such premises.
+
+## Provision 233
+
 233. Special provisions regarding drainage of trade effluent.-Notwithstanding anything contained in this Act or the regulations made thereunder or any usage, custom or agreement, where, in the opinion of the Municipal Commissioner or the Executive Officer, any trade premises are without sufficient means of effectual drainage and treatment of trade effluent or the drains thereof, though otherwise not objectionable, are not adapted to the general drainage system of the municipal area, or the effluent is not of specified purity, the Municipal Commissioner or the Executive Officer may, by notice, in writing, require the owner or the occupier of such premises –
 (a) to discharge the trade effluent in such manner, at such times, through such drains, and subject to such conditions, as may be specified in the notice, and to cease to discharge the trade effluent otherwise than in accordance with the notice, b) to purify the trade effluent before its discharge into a municipal drain and to set up for purifying the trade effluent such appliances, apparatus, fittings and plants, as may be specified in the notice, c) to construct a drain of such material, size and description, and laid at such level, and according to such alignment, and with such fall and outlet, as may be specified in the notice, or d) to alter, amend, repair or renovate any purification plant, existing drain, apparatus, plant-fitting or article used in connection with any municipal or house-drain. Chapter - 26 Other Provisions Relating to Water-Supply, Drainage and Sewerage
+
+## Provision 234
+
 234. Connection with water works, mains and drains not to be made without permission.- Without the permission in writing, of the Municipal Commissioner or the Executive Officer, no person shall, for any purpose whatsoever, at any time, make, or cause to be made, any connection or communication with any waterworks or mains or drains constructed or maintained by, or vested in, the municipality.
 235. Buildings, railways and private streets not to be erected or constructed over water mains or on municipal drains without permission-
 (1) Without the permission of the Municipal Commissioner or the Executive Officer, no building, wall, fence or other structure shall be erected, and no railway or private street shall be constructed, on any municipal drain or erected on any water mains constructed or maintained by, or vested in the municipality.
 (2) If any building, wall, fence or other structure is erected, or any railway or private street is constructed, on any drain, or water works without the permission as aforesaid, the Municipal Commissioner or the Executive Officer may remove, or otherwise deal with, such erection or construction in such manner as he may think fit.
 (3) The expenses incurred by the Municipal Commissioner or the Executive Officer for carrying out the purposes of sub-section (2), shall be paid by the owner of the private street or of the building, fence, wall or other structure or, as the case may be, by the railway administration or the person responsible and shall be recoverable as an arrear of tax under this Act.
+
+## Provision 236
+
 236. Railway administration to be informed in certain cases.- If the Municipal Commissioner or the Executive Officer desires to place or carry any pipe or drain or to do any other work connected with water-supply or drainage across any railway line, he shall inform the railway administration, who may execute the same at the cost of the municipality.
+
+## Provision 237
+
 237. The Municipal Commissioner or the Executive Officer not to sanction building plan unless plan relating to water supply etc. is in conformity with rules and regulations.- Any building plan submitted to the Municipal Commissioner or the Executive Officer for sanction shall conform to such rules or regulations relating to water-supply, drainage, privy, urinal accommodation within the premises, and sewerage as may be made in this behalf, and no building plan shall be sanctioned by the Municipal Commissioner or the Executive Officer unless it so conforms.
+
+## Provision 238
+
 238. Maps of underground water mains, supply pipes, drains, etc.- Subject to the provisions of section 411, the Municipal Commissioner or the Executive Officer shall cause to be maintained complete survey maps, drawings and descriptions of water-supply mains, supply-pipes, drains, etc. municipal drains, sewers, and connections thereto from all premises in the municipal area.
+
+## Provision 239
+
 239. Rights of user of property for aqueducts, conduits etc.-
 (1) The Municipal Commissioner or the Executive Officer may, either on his own or through any other agency authorized by him in this behalf, place and maintain aqueducts, conduits and lines of mains or pipes or drains over, under, along, or across any immovable property, whether within or outside the limits of the municipal area, without acquiring such immovable property, and may, at any time, for the purpose of examining, repairing, altering or removing such aqueducts, conduits or lines of mains or pipes or drains, after giving a reasonable notice of his intention so to do, enter on any such immovable property over, under, along or across which the aqueducts, conduits, or lines of mains or pipes or drains have been placed:
 Provided that the municipality or the other agency, as the case may be, shall not acquire any right, other than a right of a user, in such property over, under, along or across which any aqueduct, conduit or line of mains or pipe or drain is placed.
 (2) The powers conferred under sub-section (1) shall not be exercised in respect of any property which is vested in the State Government or any local authority, or is under the control or management of the Central Government or the railway administration, save with the permission of the State Government or the local authority or the Central Government or the railway administration, as the case may be, and in accordance with such regulations as may be made in this behalf:
 Provided that the Municipal Commissioner or the Executive Officer may, without such permission, repair, renew or amend any existing works, the character or position of which is not to be altered, if such repair, renewal or amendment is urgently necessary in order to maintain, without interruption, the supply of water, drainage, or disposal of sewage, or is such that any delay would be dangerous to health, human life or property.
 (3) In the exercise of the powers conferred on the Municipal Commissioner or the Executive Officer by this section, he, or any other agency authorized by him in this behalf, shall cause as little damage and inconvenience as may be possible, and shall make full compensation for any damage or inconvenience caused by him.
+
+## Provision 240
+
 240. Power of owner of premises to place pipes and drains through land belonging to other persons.-
 (1) If it appears to the Municipal Commissioner or the Executive Officer that the only or the most convenient means of water-supply to, and drainage of, any premises is by placing or carrying any pipe or drain over, under, along or across the immovable property of another person, the Municipal Commissioner or the Executive Officer may, by order, in writing, authorize the owner of such premises to place or carry such pipe or drain over, under, along or across such immovable property:
 Provided that before making any such order, the Municipal Commissioner or the Executive Officer shall give to the owner of the immovable property a reasonable opportunity of showing cause, within such time as may be specified by him by order, in writing, as to why the order should not be made:
@@ -1503,13 +1821,22 @@ Provided further that the owner of the premises shall not acquire any right, oth
 (c) pay compensation to the owner of such immovable property and to any other person, who sustains damage by reason of the placing or carrying of such pipe or drain.
 (4) If the owner of such immovable property over, under, along or across which a pipe or drain has been placed or carried under this section, while such immovable property was not built upon, desires to erect any building on such immovable property, the Municipal Commissioner or the Executive Officer shall, by notice, in writing, require the owner of the premises to close, remove or divert the pipe or drain in such manner as shall be approved by him and to fill in, reinstate and make good such immovable property as if the pipe or drain had not been placed or carried over, under, along or across such immovable property:
 Provided that no action under this sub-section shall be taken unless, in the opinion of the Municipal Commissioner or the Executive Officer, it is necessary or expedient for the construction of the proposed building or the safe enjoyment thereof, that the pipe or drain should be closed, removed or diverted.
+
+## Provision 241
+
 241. Power of Municipal Commissioner or the Executive Officer to affix shafts etc. for ventilation of drain or cesspool and testing of drain.- Subject to such terms and conditions as may be specified by regulations from time to time, the Municipal Commissioner or the Executive Officer may, either on his own or through any other agency, authorized by him in this behalf, -
 (a) erect upon any land or building or affix to the outside of any building, or to any tree, any shaft or pipe as may appear to him to be necessary for the purpose of ventilating any drain or cesspool, whether vested in the municipality or not, and
 (b) examine the condition of a private drain or cesspool within the municipal area in respect of which there is reasonable ground for believing that such private drain or cesspool is in such condition as is prejudicial to health, or is a nuisance, by applying any test other than a test by water under pressure, and if he deems it necessary, by opening the ground.
+
+## Provision 242
+
 242. Power of the Municipal Commissioner or the Executive Officer to execute work after giving notice to person liable.-
 (1) When, under the provisions of this Act, any person is required, or is liable, to execute any work in relation to water supply, drainage and sewerage within the municipal area, the Municipal Commissioner or the Executive Officer may, in accordance with the provisions of this Act and the regulations made thereunder, cause such work to be executed after giving such person an opportunity of executing such work within such time as may be specified by him for this purpose.
 (2) The expenses incurred or likely to be incurred by the Municipal Commissioner or the Executive Officer in the execution of any such work shall be payable by such person, and the expenses incurred by the Municipal Commissioner or the Executive Officer in connection with the maintenance of such work or enjoyment of amenities and conveniences rendered possible by such work shall be payable by the person or persons enjoying such amenities and conveniences.
 (3) The expenses referred to in sub-section (2) shall be recoverable from the person or persons liable therefor as an arrear of tax under this Act.
+
+## Provision 243
+
 243. Work to be done by licensed plumber.-
 (1) The Standing Committee may grant license to any person possessing such technical qualification as may be determined by regulations to act as a licensed plumber.
 (2) No person, other than a licensed plumber, shall execute any work described in chapter 24, chapter 25, and in this chapter, and no person shall permit any such work to be executed except by a licensed plumber:
@@ -1520,11 +1847,17 @@ Provided that if, in the opinion of the Municipal Commissioner or the Executive 
 (c) the charges to be paid to them for different types of works,
 (d) the hearing and disposal of complaints made by the owners or occupiers of any premises with regard to their work, and
 (e) in case of contravention of any such regulations by any such plumber, the suspension or cancellation of such license, including prosecution under this Act.
+
+## Provision 244
+
 244. Power of access to waterworks, drainage or sewerage installation.-
 (1) The Municipal Commissioner or the Executive Officer, or any other agency authorized by him in this behalf, or any person appointed by the State Government in this behalf, may, for the purpose of inspecting or repairing or executing any work in, upon, or in connection with, any waterworks, drainage or sewerage at all reasonable times, -
 (a) enter upon, and pass through, any land within or outside the municipal area, adjacent to, or in the vicinity of, such waterworks, in whomsoever such land may vest, and
 (b) convey into and through any such land all necessary materials, tools and implements.
 (2) In the exercise of any power conferred by this section, as little damage as possible may be done, and compensation for any damage which may be done in the exercise of any such power shall be paid by the Municipal Commissioner or the Executive Officer, or any other agency authorized by him in this behalf, or, by the State Government, if the damage has been caused by a person appointed by the State Government.
+
+## Provision 245
+
 245. Prohibition of certain acts and penalty therefor.-
 (1) No person shall –
 (a) willfully obstruct any person acting under the authority of the Municipal Commissioner or the Executive Officer in setting out the lines of any works or pull up or remove any pillar, post or shaft fixed in the ground for the purpose of setting out lines of such works, or deface or destroy any works made for such purpose, or
@@ -1541,18 +1874,30 @@ Provided that if, in the opinion of the Municipal Commissioner or the Executive 
 ## Provision 246
 
 246. Penalty for damaging meter – Any person who willfully or negligently damages any meter or any of the fittings of the meter shall be liable to a fine not exceeding ten thousand rupees.
+
+## Provision 247
+
 247. Sewerage charge and sewerage cess.-
 (1) The municipality shall levy sewerage charge on the owners of premises for connection of such premises to sewerage mains, such amount being not less than one-half of the amount chargeable for water-supply under sub-section (2) of section 197 or sub-section (2) of section 198, as the case may be, as may be determined by regulations, from time to time.
 (2) Where the owner of any premises in a locality where sewer is laid by the municipality has not taken connection from the sewerage mains, he shall be liable to pay a sewerage cess of such amount, not being more than one-half of the amount chargeable as sewerage charge under sub-section (1), as may be determined by regulations, from time to time.
 (3) Where the owner fails to pay the sewerage charge or sewerage cess, such sewerage charge or sewerage cess, as the case may be, shall be realized from the occupier, and the occupier shall be entitled to recover the amount from the owner.
 (4) The connection of premises to sewerage mains shall be provided within a period of thirty days from the date of receipt of an application in this behalf from the owner of the premises.
 (5) The charges received by the municipality from the owner or the occupier for connecting the premises to sewerage mains shall be spent only for the works relating to the sewerage system.
+
+## Provision 248
+
 248. Entrustment of operation and maintenance of sewerage works and billing and collection of sewerage charges.- The Municipal Commissioner or the Executive Officer may, with the prior approval of the Standing Committee, entrust the work of operation and maintenance of sewerage works in the municipal area and the work of billing and collection of sewerage charge or sewerage cess to any agency governed under any law for the time being in force or any private agency.
+
+## Provision 249
+
 249. Power of State Government to exercise control over imperfect, inefficient or unsuitable waterworks, drainage works or sewerage works.-
 (1) If, at any time, it appears to the State Government that any waterworks, or drainage works, or sewerage works executed by, or vested in, the municipality, are maintained, or worked, or run in an imperfect, inefficient or unsuitable manner, the State Government may, by an order, in writing, direct the municipality to show cause within the period specified in the order why the waterworks, the drainage works or the sewerage works, as the case may be, with all plants, fittings and appurtenances thereof should not be handed over to the control and management of any person or any agency belonging to the State Government or any authority governed under any law for the time being in force, as may be specified in the order.
 (2) If no cause is shown to the satisfaction of the State Government, within the period specified in the order referred to in sub-section (1), or the cause shown appears to be untenable, the State Government may, by order, in writing, direct that the waterworks, the drainage works or the sewerage works, as the case may be, with all plants, fittings and appurtenances thereof shall be handed over, for such period as it may fix, to the control and management of such persons, or agency, or authority, and on such terms and conditions, as the State Government may determine.
 (3) During the period referred under sub-section (2), the complete control and management of such waterworks, drainage works or sewerage works, as the case may be, shall be vested in the person, or the agency, or the authority so appointed who shall engage such establishment for the purpose of maintaining and working of such waterworks, drainage works or sewerage works, as the case may be, as the State Government may from time to time determine; and such establishment may include the employees of the municipality who were employed, or have been employed, in the maintenance or working of such waterworks, drainage works or sewerage works.
 (4) The cost of such establishment, including costs of all materials, implements and stores, shall be paid from the Municipal Fund within such period as may be fixed by the State Government.
+
+## Provision 250
+
 250. Municipal Water Supply, Drainage and Sewerage Code.-
 (1) The municipality shall prepare and maintain a Code to be called the Municipal Water-Supply, Drainage and Sewerage Code which shall include such regulations as may be made from time to time relating to the construction, maintenance, repair and alteration of waterworks, water-supply mains, supply-pipes, drains, sewers, privies and urinals, cesspools, and appurtenances thereof and other matters under chapter 24 or chapter 25 or this chapter.
 (2) Such regulations shall provide for inspection of premises by the Municipal Commissioner or the Executive Officer, or any other officer, or any other agency, authorized by him in this behalf, as the case may be, to ascertain compliance with the provisions of this Act and the rules and the regulations made thereunder. Chapter - 27 Solid Wastes and Conservancy Functions in Relation to Solid Wastes Management
@@ -1560,12 +1905,18 @@ Provided that if, in the opinion of the Municipal Commissioner or the Executive 
 252. Entrustment of management and handling of solid wastes and billing and collection of charges- Notwithstanding anything contained elsewhere in this Act, for the purposes of management and handling of municipal solid wastes and for development of infrastructure, if any, for collection, storage, transportation, processing and disposal of such solid wastes, a charge shall be levied, and payment thereof shall be made, at such rate as the municipality may fix, from time to time:
 Provided that the charge as aforesaid shall, as far as practicable, be such as shall cover the costs on account of management and handling of municipal solid wastes and development of infrastructure, if any, for collection, storage, transportation, processing and disposal thereof and also the costs of debt-servicing, depreciation of plant and machinery, and other charges:
 Provided further that the Municipal Commissioner or the Executive Officer may, with the prior approval of the Standing Committee, entrust development of infrastructure for collection, storage, transportation, processing and disposal of solid wastes and the work of management and handling of municipal solid wastes and of billing and collection of the charges as aforesaid to any agency governed under any law for the time being in force or to any private agency.
+
+## Provision 253
+
 253. Functions of municipality. - The municipality shall either on its own or through any other agency authorized by it in this behalf, -
 (a) organize collection of municipal solid wastes through any of the methods, like community bin collection, house-to-house collection, and collection on regular pre-informed times and schedules,
 (b) devise collection of wastes from slums and squatter areas or other localities including hotels, restaurants, office complexes and commercial areas,
 (c) remove at regular intervals all solid wastes so collected under clause (a) and clause (b) for disposal on daily basis, and
 (d) arrange for making use of biodegradable wastes from slaughterhouses, meat and fish markets, and fruits and vegetable markets in an environmentally acceptable manner.
 254. Solid wastes to be property of municipality. All solid wastes deposited in public receptacles, depots and places provided or identified under section 255 and all solid wastes collected by the municipal employees or contractors or any other agency authorized in this behalf shall be the property of the municipality.
+
+## Provision 255
+
 255. Identification of places for disposal and final disposal of solid waste. -The municipality may, either on its own or through any other agency, cause the solid wastes to be disposed of at such place or places within or outside the municipal area, and in such manner, as it considers suitable:
 Provided that no place which has not been used before the commencement of this Act for the purpose specified in this section, shall be so used, except -
 (a) in conformity with the provisions of any State law relating to development planning and land use control or any other law relating thereto for the time being in force, or
@@ -1582,6 +1933,9 @@ Provided further that the solid wastes shall not be finally disposed of in any m
 (iii) domestic hazardous wastes. so as to ensure that these different types of wastes do not get mixed;
 (c) to keep such receptacles in good condition and order; and
 (d) to cause all such wastes, including rubbish, any noxious or offensive matter, night soil, filth, trade refuse, dung, bones, ashes, carcasses of dead animals, excrementitious matters, bio-medical wastes and other polluted and obnoxious matters to be collected from their respective premises and to be deposited in community bins or receptacles at such times and in such places as the Municipal Commissioner or the Executive Officer may, by notice, specify.
+
+## Provision 257
+
 257. Duty of Cooperative Housing Society, Apartment Owners Association, etc.- It shall be the duty of the managements of co-operative housing societies, apartment owners associations, residential and non-residential building complexes, educational buildings, institutional buildings, assembly buildings, business buildings, mercantile buildings, industrial buildings, storage buildings, and hazardous buildings to provide at their premises community bins or disposal bags of appropriate size as may be specified by the municipality for temporary storage of wastes (other than recyclable wastes), hazardous wastes, and bio-medical wastes for their subsequent collection and removal by the municipality:
 Provided that a separate community bin shall be provided for the storage of recyclable wastes where door-to-door collection is not made.
 
@@ -1741,6 +2095,9 @@ Provided that the High Court, may entertain an appeal after the expiry of the sa
 290. Surface transport system and accessories- For the purposes of this Act, -
 (a) the surface transport system shall include streets, roads, footpaths, pedestrian pathways, parking areas, transportation terminals, both for passengers and goods, bridges, sub-ways, over-bridges, ferries and inland water transport systems, and
 (b) the transport system accessories shall include traffic engineering schemes, street furniture, street lighting, parking lots and bus stops,
+
+## Provision 291
+
 291. Vesting of public streets in municipality. -
 (1) All public streets and parking areas within the municipal area including the soil, sub-soil, stones, other materials, side-drains, footpaths, pavements, sub-ways and over-bridges and all erections, implements and trees and other things provided therein, shall vest in the municipality:
 Provided that no public street in the municipal area, which immediately before the commencement of this Act vested in the State Government or in any authority under any law for the time being in force, shall, unless so directed by the authority competent to take a decision in this behalf, shall vest in the municipality.
@@ -1785,10 +2142,6 @@ Provided that the traffic engineering schemes shall also be disabled-friendly.
 301. Street furniture and bus stops - The municipality shall, either on its own or through any other agency authorized by it in this behalf, from time to time, cause various items of street furniture including fences, guard-rails, traffic lights, traffic signs, street markings, median strips, bus stops and any other item to be installed or done, and shall cause them to be maintained so as to ensure public safety and convenience and expeditious movement of traffic including pedestrian traffic.
 302. Prohibition against obstruction in or over streets: No one shall build any wall or erect any fence or other obstruction or projection or make any encroachment in or over any street.
 303. Streets open to all: All streets vested in, or to be vested in, or maintained by municipality shall be open to all. Street Lighting
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 304
 
@@ -2017,6 +2370,9 @@ Provided that the requisition under clause (a) shall not be enforced by the Muni
 (1) Whoever, without the permission of Municipal Commissioner or the Executive Officer lops or cuts the branches or twigs of any tree or plant standing on a public place, or plucks the fruits, flowers or leaves of such tree or plant, or causes any damages thereto, shall be punishable with fine which may extend to five thousand rupees, and in the case of a second or subsequent breach, to two thousand rupees.
 (2) The Municipal Commissioner or the Executive Officer may, if he thinks fit, by notice, in writing, require the owner or the occupier any land in the municipal area on which trees, shrubs or hedges are growing to keep such trees, shrubs or hedges in a trim condition, and remove any such tree, shrub or hedge, if it obstructs traffic on any street or poses a danger to public safety or overhangs any street causing inconvenience or danger to the passers-by.
 (3) If it appears to the Municipal Commissioner or the Executive Officer that immediate action is necessary for public safety, he may, without notice, cause such tree, shrub or hedge to be removed from the land as aforesaid and the expenses thereof shall be paid by the owner or the occupier of such land.
+
+## Provision 337
+
 337. Power to require protection of streets during cutting down of trees etc. -
 (1) No person shall, without the previous permission in writing of the Municipal Commissioner or the Executive Officer, cut down any tree or cut off a branch of any tree, or erect or demolish any building or part of a building or alter or repair the outer portion of any building, where such action is of a nature to cause obstruction, danger or annoyance or risk of obstruction, danger or annoyance to any person using a street.
 (2) The Municipal Commissioner or the Executive Officer may at any time by a notice require that any person doing or proposing to do any of the acts referred to in sub-section (1) shall refrain from commencing or continuing the act unless he puts up, maintains, and provides from sunset to sunrise with sufficient lighting such hoardings or screens as are specified or described in the notice and may also at any time, by notice require the removal, within a time to be specified in the notice, of any hoarding or screen erected in anticipation or in pursuance of any of the said acts.
@@ -2041,6 +2397,9 @@ Provided that the requisition under clause (a) shall not be enforced by the Muni
 (a) steep in any tank, reservoir, wells,trough or ditch any animal, vegetable or mineral matter likely to render the water thereof offensive or dangerous to health;
 (b) whilst suffering from any contagious, infectious or loathsome disease, bathe in or near any lake, tank reservoir, fountain, cistern, duct, stand-pipe, stream, well or trough, or any part of river within the limits of the municipality or within five kilo meters upstream from the municipal boundary.
 (2) Any person who contravenes any order of the Municipal Commissioner or the Executive Officer under sub-section (1) shall be liable to a fine not exceeding one thousand rupees.
+
+## Provision 340
+
 340. Pollution of watercourse prohibited. -
 (1) Save to such extent, in such manner and subject to such conditions as may be prescribed, no person shall –
 (a) put, or cause to be put, or cause to fall or flow or be carried, or knowingly permit to be put or to fall or flow or be carried, into any watercourse –
@@ -2181,10 +2540,6 @@ Provided that where, in the opinion of the Municipal Commissioner or the Executi
 (1) Subject to such regulations as may be made in this behalf, the Municipal Commissioner or the Executive Officer may, either on his own or through any other agency, provide and maintain suitable conveyances for the free carriage of persons suffering from any dangerous disease or dead bodies of persons who died of any such disease.
 (2) The Municipal Commissioner or the Executive Officer may, either on his own or through any other agency, provide for disinfection of any public conveyance, which has carried any person suffering from a dangerous disease, or the corpse of a person who died of any such disease.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 367
 
 367. Prohibitions- Subject to such regulations as may be made in this behalf, the Municipal Commissioner or the Executive Officer may prohibit –
@@ -2192,6 +2547,9 @@ Provided that where, in the opinion of the Municipal Commissioner or the Executi
 (b) the disposal of infected articles without disinfection,
 (c) the washing of any infected clothes by any washerman or laundry, and
 (d) the making and selling of food, or washing of clothes, by infected persons.
+
+## Provision 368
+
 368. Regulations for control, etc., of infectious diseases.- The municipality may make regulations for the control, restraint and prevention of any dangerous disease and in particular, and without prejudice to the generality of the foregoing power, may, and when required by the State Government shall make regulations regarding the following matters:-
 (a) the restraint, segregation and isolation of persons suffering from any dangerous disease or likely to suffer from any such disease owing to exposure to infection or contagion;
 (b) the removal, disinfection and destruction of personal effects, goods, houses and other property exposed to infection or contagion;
@@ -2244,6 +2602,9 @@ Provided that where, in the opinion of the Municipal Commissioner or the Executi
 374. Power to license fuel shops at burning grounds -
 (1) The Municipal Commissioner or the Executive Officer may from time to time grant license to persons applying for the sale at the burning grounds of fuel and other articles used for the cremation of dead bodies, and in case any such license is granted shall, prescribe a scale of rates for the sale of such articles; and any person not so licensed, who, within three hundred yards of any such burning ground, sells or offers for sale any such fuel or other articles shall be liable to fine not exceeding five thousand rupees.
 (2) The Municipal Commissioner or the Executive Officer may, on good and sufficient cause revoke or withdraw any such license as he may think fit, and any person to whom any such license is granted, who charges for the sale of any such article at higher rate than the rate fixed for such article in such scale, shall, at the discretion of the Municipal Commissioner or the Executive Officer be liable to have his license cancelled and shall also be liable to fine not exceeding two thousand rupees.
+
+## Provision 375
+
 375. Power to require closing of burning and burial grounds, etc.- Where the Municipal Commissioner or the Executive Officer is of the opinion that any burning place or burial ground or place for the disposal of the dead has become offensive or dangerous to the health of persons residing in the neighbourhood, or for any other reasons may, with the previous approval of the Standing Committee, and by notice, in writing, require the owner or the person in charge of such burning place or burial ground or place for the disposal of the dead, to close such burning place or burial ground or place for the disposal of the dead, from such date as may be specified in the notice.
 376. Disposal of dead animals-
 (1) Whenever any animal, which is under the charge of any person, dies, such person shall, within twenty-four hours of such death, either, -
@@ -2486,6 +2847,9 @@ Explanation– “Structure Plan” shall mean a plan which provides a broad str
 (c) where by virtue of the forgoing provisions of this Act, a Master Plan is to be prepared.
 (5) After preparation of the draft Master Plan, the Chief Town Planner shall submit the same to the State Government.
 (6) All expenses incurred under this section in connection with the preparation of Master Plan for the municipality shall be met by the municipality. Chapter 38 Public Streets General Powers
+
+## Provision 405
+
 405. Municipal Streets Technical Committee. -
 (1) The municipality shall constitute a Municipal Streets Technical Committee with the following elected members, namely:-
 (a) in the case of a Municipal Corporation, seven councillors chosen by the Council,
@@ -2519,6 +2883,9 @@ Explanation. – “Structure Plan” shall have the same meaning as in the expl
 (7) The Municipal Streets Technical Committee may call for any record, document, map or data from the municipality or any planning or development authority or any Department of the State Government or any other authority under any State law for the time being in force, and, thereupon, it shall be the duty of such Department or authority to comply with such requisition.
 (8) The municipality shall consider the recommendations of the Municipal Streets Technical Committee and take such decision thereon as it thinks fit after taking into account plans, proposals, surveys, studies, and supporting technical data, if any, referred to in sub-section (6).
 (9) If any doubt arises as to whether the decision under sub-section (8) is in conflict with any plan, scheme or programme of any competent authority under any law for the time being in force, the matter shall be referred to the State Government whose decision thereon shall be final.
+
+## Provision 406
+
 406. Classification of public streets. -
 (1) The Standing Committee shall classify all public streets in the municipal area into the following categories:-
 (a) category I – arterial roads,
@@ -2559,6 +2926,9 @@ Explanation. – In this section, the expression “unique premises number” sh
 (f) the last one digit indicating the code of type of construction.
 (2) When the unique premises numbers in respect of premises in any ward of the municipality have been determined, the Municipal Commissioner or the Executive Officer shall notify such unique premises numbers in such manner as may be prescribed.
 (3) When, after the unique premises numbers in respect of premises in any ward have been notified under sub-section (2), any person is required under this Act or any other state law for the time being in force to make any application to the municipality for any permission or license or for payment of any tax, or for payment of any dues for any service, or for such other purposes as may be prescribed, the person making the application shall mention in the application the unique premises number assigned under sub-section (1).
+
+## Provision 410
+
 410. Rights of way for underground utilities. -Subject to the provisions of the Indian Telegraph Act, 1885, the Indian Electricity Act, 1910, and such other laws as may be notified by the State Government for the purposes of this section, the State Government may, by rules, provide for the following, namely: -
 (a) the sanction by the municipality of specific rights of way in the sub-soil of public and private streets in any municipal area for different public utilities including electric supply, telephone or other telecommunication facilities, gas pipes, water-supply, drainage and sewerage, and underground rail system, pedestrian sub-ways, shopping plazas, warehousing facilities and apparatus and appurtenances related thereto
 (b) the levy of any fee or charges under any of the Acts or other laws as aforesaid,
@@ -2585,6 +2955,9 @@ Provided further that the street alignment of any public street operative under 
 (3) No person shall construct or reconstruct any building or a portion thereof or any boundary wall or other structure whatsoever within the regular line of a street.
 (4) The Municipal Commissioner or the Executive Officer shall maintain a register containing such particulars as may be specified by the municipality in this behalf, with plans attached thereto, showing all public streets in respect of which the regular line of the street has been defined or redefined and containing any other particulars which he may deem necessary.
 (5) All such registers shall be open to inspection by any person on payment of such fee, and any extract therefrom may be supplied on payment of such charge, as may be determined by the municipality by regulations.
+
+## Provision 414
+
 414. Setting back buildings to regular line of street. -
 (1) If any part of a building abutting a public street is within the regular line of that street, the municipality may, whenever it is proposed –
 (a) repair, rebuild or construct such building or pull down such building to an extent, measured in cubic meters, exceeding one-half thereof above the ground level, or
@@ -2615,6 +2988,9 @@ Provided that where the land or the building is vested in the State Government o
 (a) the municipality shall not, in respect of such national highway, state highway, or street, grant permission to do any act, the doing of which without its permission, in writing, would contravene the provisions of this Act, except with the sanction of the Central Government or the State Government, as the case may be, and
 (b) if so required by the Central Government or the State Government, the municipality shall exercise the powers conferred upon it by this Act or any regulations relating to such street.
 (2) In the case of roads vested in the State Government, and passing through the municipal area, the municipality shall have control over such roads in so far as permission for temporary occupation thereof and removal of encroachments therefrom are concerned, but the maintenance of such roads shall remain with the State Government.
+
+## Provision 421
+
 421. Temporary erection on streets during festivals. -
 (1) The Municipal Commissioner or the Executive Officer may grant permission, in writing, for temporary erection of a booth, pandal, or any other structure on any public place on occasions of ceremonies and festivals, on payment of such fee, and on such conditions, as may be determined by the municipality by regulations, and for such period as may be mentioned in the letter of permission:
 Provided that no permission shall be given under this section without consulting the Superintendent of Police of the district or any police officer of equivalent rank having jurisdiction over the municipal area.
@@ -2976,6 +3352,9 @@ Provided further that no license shall be required for any place used for sale, 
 466. Power to stop use of premises used in contravention of licenses.
 (1) If the Municipal Commissioner or the Executive Officer is of the opinion that any premises is being used for a non-residential purpose without a license under this Act or otherwise than in conformity with the terms of a license granted in respect thereof, he may stop the use of any such premises for any such purpose for a specified period by such means as he may consider necessary.
 (2) If a person continues to use a premises in contravention of the provisions of sub-section (1), the Municipal Commissioner or the Executive Officer may, notwithstanding any other action that may be taken against such person under this Act, levy on such person a continuing fine in accordance with the provisions of sub-section (3) of section 465.
+
+## Provision 467
+
 467. Power to seize food or drug etc.-
 (1) The Municipal Commissioner or the Executive Officer, or any officer or other employee of the municipality authorized by him in this behalf, may, at any time by day or night, without notice, inspect and examine any food or drug or any utensil or vessel used for preparing, manufacturing or storing such food or drug.
 (2) If, upon such inspection or examination, any such food or drug is, in the opinion of the Municipal Commissioner or the Executive Officer or the officer or other employee authorized by him in this behalf, unwholesome or unfit for human consumption, or is not what it is represented to be, or if any such utensil or vessel is of such kind, or in such state, as to render any food or drug prepared, manufactured, or stored therein, unwholesome or unfit for human consumption, he may seize, seal or carry away such food or drug or utensil or vessel.
@@ -2986,6 +3365,9 @@ Provided further that no license shall be required for any place used for sale, 
 468. Appointment of Chief Registrar and Registrars. –
 (1) The Chief Municipal Health Officer shall be the Chief Registrar of Births and Deaths occurring in the municipal area.
 (2) The Municipal Commissioner or the Executive Officer shall, for the purposes of this chapter, appoint such number of persons to be Registrars of Births and Deaths as he deems necessary and shall define the respective areas which shall be under the charge of such Registrars.
+
+## Provision 469
+
 469. Duties of Registrars. - Each Registrar shall keep himself informed of every birth or death occurring within the area of his jurisdiction and shall ascertain such particulars in respect of every birth or death as may be prescribed in this behalf.
 470. Registers to be maintained.
 (1) Such particulars regarding births and deaths as the Municipal Commissioner or the Executive Officer may, from time to time, specify, shall be entered in separate registers of births and of deaths, and such registers shall be maintained by each Registrar.
@@ -3065,6 +3447,9 @@ Provided further that no such notice shall be necessary, if the land or the buil
 489. Prohibition of obstruction or molestation in execution of work. No person shall obstruct or molest any person authorized or empowered by or under this Act, or with whom the municipality or any of the municipal authorities referred to in section 23 has lawfully contracted, in the execution of his duty or anything which he is authorized or empowered or required to do by virtue, or in consequence, of any of the provisions of this Act or the rules or the regulations made thereunder, or in fulfillment of his contract, as the case may be. Public Notices and Advertisements
 490. Public notices how to be made known. Every public notice given under this Act or the rules or the regulations made thereunder shall be in writing under the signature of the Municipal Commissioner or the Executive Officer or any other officer of the municipality authorized by him in this behalf, and shall be widely made known in the locality to be affected thereby by affixing copies thereof in conspicuous public places within such locality or by publishing the same by advertisement in local newspapers or by such other means as the Municipal Commissioner or the Executive Officer may think fit.
 491. Newspapers in which advertisements or notices to be published-Whenever it is provided by or under this Act or the rules or the regulations made thereunder that notice shall be given by advertisement in local newspapers or a notification or information shall be published in local newspapers, such notice, notification or information shall be inserted in at least two newspapers of which at least one shall be in the regional language. Evidence
+
+## Provision 492
+
 492. Proof of consent etc. of Municipality, Standing Committee, Mayor or the Chairperson, Municipal Commissioner or the Executive Officer, etc.-Whenever under this Act or the rules or the regulations made thereunder the doing of, or the omission to do, anything or the validity of anything done depends upon the approval, sanction, consent, concurrence, declaration, opinion or satisfaction of -
 (a) the Council, or
 (b) the Standing Committee, or
@@ -3209,6 +3594,9 @@ Provided that where, in the opinion of the Municipal Magistrate, immediate actio
 (g) withdraw from, or compromise, any claim against any person in respect of a penalty payable under any contract entered into with such person by the Municipal Commissioner or the Executive Officer on behalf of the municipality, or
 (h) institute or prosecute any suit or other legal proceeding or, with the approval of the Standing Committee, or where there is no Standing Committee, with the approval of the Council, withdraw from, or compromise, any suit or claim, other than a claim referred to in clause (d), instituted or made, as the case may be, in the name of the municipality or the Municipal Commissioner or the Executive Officer, or
 (i) obtain, for any of the purposes mentioned in the foregoing provisions of this section or for securing lawful exercise or discharge of any power or duty vested in, or imposed upon, any municipal authority or any officer or other employee of the municipality, such legal advice and assistance as he may, from time to time, consider necessary or expedient, or as he may be required by the Council or the Standing Committee, to obtain.
+
+## Provision 524
+
 524. Notice, limitation, and tender of amends in suits against municipality etc.-
 (1) No suit shall be instituted in any court having jurisdiction against any municipal authority or any officer or other employee of the municipality or any person acting under the direction of any municipal authority or any officer or other employee of the municipality in respect of anything done, or purported to be done, under this Act or the rules or the regulations made thereunder, until the expiration of one month next after a notice, in writing, has been delivered or left at the office of such authority or at the office or the residence of such officer or other employee or person, stating –
 (a) the cause of action,
@@ -3228,10 +3616,6 @@ Provided that where, in the opinion of the Municipal Magistrate, immediate actio
 (3) Any officer or other employee of the municipality may, when empowered by a general or special order of the Inspector-General of Police, or the Municipal Commissioner of Police, if any, on the recommendation of the municipality in that behalf, exercise the powers of a police officer for such of the purposes of this Act as may be specified in such general or special order.
 (4) The District Magistrate, the Sub-Divisional Magistrate, and the officers under them and the other employees subordinate to them shall cooperate with the municipal authorities in the performance of their duties under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
-
 ## Provision 527
 
 527. Power of police to arrest offenders –
@@ -3243,6 +3627,9 @@ Provided that where, in the opinion of the Municipal Magistrate, immediate actio
 528. Validity of notice and other document. No notice, order, requisition, license or permission, in writing, or any other document, issued under this Act, shall be invalid merely by reason of defect of form.
 529. Admissibility of document or entry as evidence. A copy of any receipt, application, plan, notice, order, or other document or any entry in a register in the possession of any municipal authority shall, if duly certified by the legal keeper thereof or other person authorized by the Municipal Commissioner or the Executive Officer in this behalf, be admissible in evidence of the existence of the document or entry, and shall be admitted as evidence of the matters and transactions therein recorded, in every case where, and to the same extent to which, the original document or entry would, if produced, have been admissible to prove such matters and transactions.
 530. Evidence of officer or employee of the Municipality. No officer or other employee of the municipality shall, in any legal proceeding to which the municipality is not a party, be required to produce any register or document, the contents of which can be proved under section 514 by a certified copy, or to appear as a witness to prove any matter or transaction recorded therein, save by an order made by a court having jurisdiction.
+
+## Provision 531
+
 531. Prohibition against obstruction of Mayor or the Chairperson or any municipal authority etc. - No person shall obstruct or molest -
 (a) any municipal authority, or the Mayor or the Chairperson, or the Deputy Mayor, the Vice-Chairperson, or a Councillor, or the Municipal Commissioner or the Executive Officer, or any officer or employee of the municipality or any person employed by the municipality, or
 (b) any person, authorized or empowered by or under this Act or with whom the municipality or any of the municipal authorities has lawfully entered into a contract, in the performance of his or its duty, or in the execution of his or its work, or anything which he or it is empowered or required to do by virtue, or in consequence, of any provision of this Act or the rules or the regulations made thereunder, or in the fulfillment of the contract, as the case may be.
@@ -3253,15 +3640,17 @@ Provided that where, in the opinion of the Municipal Magistrate, immediate actio
 (1) Every person shall be liable for the loss, waste, or misapplication of any money or other property, owned by, or vested in, the municipality, if such loss, waste or misapplication is a direct consequence of his neglect or misconduct in the performance of his duty, and he may, after being given an opportunity by a notice served in the manner provided for the service of summons in the Code of Civil Procedure, 1908, to show cause by a representation, in writing or oral, why he should not be required to make good the loss, by order, be surcharged with the value of such property or the amount of such money by the Director of Municipal Administration, and if the amount is not paid within one month of the expiry of the period of appeal specified in sub-section (2), it shall be recoverable as an arrear of tax leviable under this Act.
 (2) The person, against whom an order under sub-section (1) is made, may, within thirty days of the date of communication of the order, appeal to the State Government, and the State Government may confirm, modify or disallow the surcharge:
 Provided that no person shall, under this section, be called upon to show cause after the expiry of a period of four years, or, in the case of a councillor, after a period of one year, from the occurrence of such loss or waste or misapplication.
+
+## Provision 536
+
 536. Councillors and officers and other employees of the municipality to be public servants.- Every Councillor, the Municipal Commissioner or the Executive Officer, and every other officer or other employee of the municipality shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
+
+## Provision 537
+
 537. Other laws not to be disregarded.- Save as otherwise expressly provided in this Act, nothing contained in this Act shall be construed to authorize the municipality or any municipal authority or any officer or other employee of the municipality to disregard any law for the time being in force. Chapter 45 Election
 538. The State Election Commission -The preparation of electoral rolls for and the conduct of elections to, all municipalities shall be under the superintendence, direction and control of the State Election Commission.
 539. Notification of Municipal Elections- The State Government on recommendations of the State Election Commission, for constituting the municipalities fix date or dates through notification published in the official Gazette and that the electors have a right to elect the councillors of the municipality in accordance with the provisions of this Act.
 540. Extension of time for completion of election - It shall be competent for the State Election Commission for reasons which it considers sufficient, to extend the time for the completion of any election by making necessary amendments in the notification issued under section 539.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 541
 
@@ -3402,6 +3791,9 @@ ELECTORAL OFFENCES
 (1) Any person who at a public meeting to which this section applies acts, or incites others to act, in a disorderly manner for the purpose of preventing the transaction of the business for which the meeting was called together, shall be punishable with imprisonment for a term which may extend to six months or with fine which may extend to two thousand rupees or with both. An offence punishable under this sub-section shall be cognizable.
 Explanation: ‘Public meeting’ means meeting of a political character held in any ward between the date of the issue of a notification under this Act calling upon the ward to elect a councillor or councillors and the date on which such election is held.
 (2) If any police officer reasonably suspects that any person is committing an offence under subsection (1) he may, if requested so to do by the chairman of the meeting require that person to declare him immediately his name and address and, if that person refuses or fails so to declare his name and address, or if the police officer reasonably suspects him of giving a false name or address, the police officer may arrest him without warrant.
+
+## Provision 561
+
 561. Restrictions on the printing of pamphlets, posters, etc.-
 (1) No person shall print or publish, or cause to be printed or published, any election pamphlet or poster which does not bear on its face, the name and address of the printer and the publisher thereof.
 (2) No person shall print or cause to be printed any election pamphlet or poster-
@@ -3602,20 +3994,28 @@ Explanation- In this clause, the word “vehicle” means any vehicle used or ca
 587. Order as to corrupt practices - The corrupt practices referred to under this Act shall entail disqualification for membership of any local authority for a period of five years counting from the date on which the finding of the prescribed authority as to such practices takes effect under this Act.
 588. Communication of orders - The prescribed authority under section 581 of this Act shall after announcing the orders made under this Act send a copy thereof to the State Election Commission and the District Magistrate.
 589. Fresh election, if a seat becomes vacant - If the seat of any member has become vacant or is deemed to have become vacant under this Act, a fresh election for the vacancy so caused shall be held in accordance with the provisions of this Act. Chapter 46 Rules and Regulations
+
+## Provision 590
+
 590. Power to make rules.-
 (1) The State Government may, by notification, and subject to the condition of previous publication, make rules for carrying out the purposes of this Act.
 (2) Any rule made under this Act may provide that any contravention thereof shall be punishable with fine which may extend to five thousand rupees.
 (3) Every rule made under this Act shall, as soon as may be after it is made, be laid before the State Legislature while it is in session for a total period of ten days which may be comprised in one session or in two or more successive sessions, and if before the expiry of the session in which it is so laid or the successive sessions aforesaid, the State Legislature agrees in making any modification in the rules or the State Legislature agrees that the rules should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however that such modification or annulment shall be without prejudice to the validity of anything previously done or omitted to be done under that rule.
+
+## Provision 591
+
 591. Power to amend Schedule.- The State Government may, by notification, add to, amend or alter the Schedule to this Act.
+
+## Provision 592
+
 592. Power to make regulations.- The municipality may, from time to time, make regulations, not inconsistent with the provisions of this Act or the rules made thereunder for the purpose of giving effect to the provisions of this Act.
+
+## Provision 593
+
 593. Conditions precedent to making of regulations.- The power to make regulations under this Act is subject to the condition of the regulations being made after previous publication and to the following further conditions, namely-
 (a) such draft of regulations shall not be further proceeded with until a period of one month has expired from the date of such publication,
 (b) for not less than one month during such period, a printed copy of such draft shall be kept in the office of the municipality for public inspection, and any person shall be permitted at any reasonable time to peruse such draft, free of charge, and
 (c) printed copies of such draft shall be obtainable by any person requiring such draft on payment of such fee as may be fixed by the Standing Committee.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
 
 ## Provision 594
 
@@ -3631,6 +4031,9 @@ Explanation- In this clause, the word “vehicle” means any vehicle used or ca
 (3) The cancellation or modification of any regulation under sub-section (2) shall take effect from such date as the State Government may specify in the notification under that sub-section or, if no such date is specified, from the date of publication of such notification:
 Provided that such cancellation or modification shall not affect anything done or suffered or omitted to be done under such regulation before such date.
 (4) Any notification under sub-section (2) shall also be published in the Official Gazette..
+
+## Provision 596
+
 596. Supplemental provisions respecting regulations.- Any regulation, which may be made by the municipality under this Act within one year from the date of commencement of this Act may be altered or rescinded by the municipality with the approval of the State Government.
 
 ## Provision 597
@@ -3650,16 +4053,43 @@ Provided that such cancellation or modification shall not affect anything done o
 (b) fails to comply with any order lawfully given to him or any requisition lawfully made upon him under any of the said sections, sub-sections, clauses, provisos or other provisions, shall be punishable -
 (i) with fine which may extend to twenty five thousand rupees, or with imprisonment which may extend to six months, or both;
 (ii) with an additional fine in the case of a continuing contravention or failure, which may extend to one hundred rupees for every day during which such contravention or failure continues after conviction for the first such contravention or failure subject to a maximum of five thousand rupees.
+
+## Provision 601
+
 601. Punishment for acquiring share or interest etc. with municipality.- Any councillor who knowingly acquires, directly or indirectly, any share or interest in any contract made with, or any work done for, the municipality,except as a shareholder (other than a Director) in an incorporated company or as a member of a co-operative society, shall be deemed to have committed the offence punishable under section 168 of the Indian Penal Code.
+
+## Provision 602
+
 602. Fine for not paying tax under chapter 19.- If any person erects, exhibits, fixes or retains any advertisement referred to in chapter 19, without paying any tax under that chapter, he shall be punished with fine which shall not be less than an amount equal to two times of such tax; and further, depending upon the gravity of the breach, the fine may extend upto an amount equal to five times the amount payable as such tax.
+
+## Provision 603
+
 603. Fine for putting building to any use other than that for which a license has been granted. - When any premises is used or is permitted to be used by any person for any purpose other than that for which a license has been granted under sub-section (1) of section 455 or as a stable or cattle-shed or cow-house, then such person shall, without prejudice to any other penalty to which he may be subject, be liable to a fine which may extend, in the case of a masonry building to five thousand rupees and, in the case of a hut to five hundred rupees, and, in the case of continuance of such use, to a further fine which may extend, in the case of a masonry building, to five hundred rupees and, in the case of a hut, to one hundred rupees for each day during which such use continues after the first day.
+
+## Provision 604
+
 604. Penalty for obstructing contractor.- Whoever obstructs or molests any person with whom the municipality has entered into a contract for execution of any work under this Act shall, on conviction, be punished with imprisonment for a term which may extend to two months or with a fine which may extend to ten thousand rupees or both.
+
+## Provision 605
+
 605. Penalty for causing damage to property belonging to municipality. - No person shall cause any damage to any property belonging to the municipality. Any person causing any damage to any property belonging to the municipality shall, on conviction, be punished with fine which may extend to five thousand rupees or imprisonment for a term of one month or both.
+
+## Provision 606
+
 606. Encroachment on streets.-
 (1) No person shall cause any encroachment or obstruction on any municipal property such as a street or footpath or park without specific permission of an officer of the municipality duly authorized to grant such permission. Any person causing such encroachment or obstruction on any municipal property as aforesaid shall, on conviction, be punishable with fine which may extend to five thousand rupees.
 (2) The Municipal Commissioner or the Executive Officer shall have power to remove any encroachment and obstruction on the municipal property if it is not authorized, or if it objectionable or obstructs traffic.
+
+## Provision 607
+
 607. Punishment of imprisonment in default of payment of fine.- In every case where, under this Act, an offence is punishable with fine, or with imprisonment, or with both, and a person is sentenced by a Court having jurisdiction to pay a fine, it shall be competent for such Court to direct that in default of payment of fine, he shall suffer imprisonment for such term or, as the case may be, such further term, not exceeding six months, as the Court may fix.
+
+## Provision 608
+
 608. General penalty. - Whoever, in any case in which a penalty is not expressly provided by this Act, fails to comply with any notice or order or requisition issued under any provisions thereof, or otherwise contravenes any of the provisions of this Act, shall be punishable with fine which may extend to one thousand rupees, and, in the case of a continuing failure or contravention, with an additional fine which may extend to one hundred rupees for every day after the first during which he has persisted in such failure or contravention.
+
+## Provision 609
+
 609. Offences by companies.-
 (1) Where an offence under this Act has been committed by a company, every person who, at the time the offence was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
 Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in this Act if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.
@@ -3667,13 +4097,25 @@ Provided that nothing contained in this sub-section shall render any such person
 Explanation. – For the purposes of this section, -
 (a) “company” means a body corporate, and includes a firm or other association of individuals, and
 (b) “director”, in relation to a firm, means a partner in the firm.
+
+## Provision 610
+
 610. Prosecution.- Save as otherwise provided in this Act, no Court shall proceed to the trial of any offence punishable by or under this Act except on the complaint of, or upon information received from, the Municipal Commissioner or the Executive Officer or any person authorized by him by general or special order in this behalf.
+
+## Provision 611
+
 611. Compounding of offences.-
 (1) The Municipal Commissioner or the Executive Officer or, if so authorized by the municipality in this behalf by a general or special order, the Municipal Health Officer, the Municipal Engineer or any other officer of the municipality may, either before or after the institution of the proceeding and on payment of such fee as may be specified by regulations, compound any offence as may be classified as compoundable by the State Government, by rules.
 (2) Notwithstanding anything contained in sub-section (1), no offence punishable by or under this Act or by any rule or regulation made thereunder shall be compoundable if such offence is committed due to the failure to comply with any notice, order or requisition, as the case may be, issued by or on behalf of any of the municipal authorities referred to in section 23, unless and until such notice, order or requisition, as the case may be, has been complied with in so far as such compliance is possible.
 (3) Where an offence has been compounded, the offender, if in custody, shall be discharged and no further proceeding shall be taken against him in respect of the offence so compounded. Chapter 48 Extension of the Act to Other Areas and Inclusion or Exclusion of Areas within or from the Municipal Area
 612. Power of State Government to notify intention to extend the Act to other areas- Notwithstanding anything contained in any other law for the time being in force, the State Government may, by notification and in such other manner as it may determine, declare its intention to extend, subject to such modifications and restrictions, if any, as may be specified in the notification, all or any of the provisions of this Act to any other area. Miscellaneous and Transitory Provisions
+
+## Provision 613
+
 613. Provisions of the chapter to override other provisions.- The provisions of this chapter shall have effect notwithstanding anything to the contrary contained elsewhere in this Act.
+
+## Provision 614
+
 614. Removal of difficulties.- If any difficulty arises in giving effect to the provisions of this Act, the State Government may, as occasion may require, by order do or cause to be done anything which may be necessary for removing the difficulty.
 
 ## Provision 615

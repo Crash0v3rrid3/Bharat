@@ -61,10 +61,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) considered as a unit with regard to its suitability for being propagated, which remains unchanged after such propagation, and includes propagating material of such variety, extant variety, transgenic variety, farmers’ variety and essentially derived variety.
 CHAPTER II PROTECTION OF PLANT VARIETIES AND FARMERS’ RIGHTS AUTHORITY AND REGISTRY Protection of Plant Varieties and Farmers’ Rights Authority
 
-**Citation candidates**
-
-- [[Provisions/central/1966-the-seeds-act-acb0ebf5c6-3bf12874bc24#Provision 5]]
-
 ## Provision 3
 
 3. Establishment of Authority.—(1) The Central Government shall, by notification in the Official Gazette, establish an authority to be known as the Protection of Plant Varieties and Farmers’ Rights Authority for the purposes of this Act.
@@ -195,10 +191,6 @@ Explanation.—For the removal of doubts, it is hereby declared that the filing 
 (viii) is comprised of solely or partly of geographical name:
 Provided that the registrar may register a variety, the denomination of which comprises solely or partly of a geographical name, if he considers that the use of such denomination in respect of such variety is an honest use under the circumstances of the case.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-emblems-and-names-prevention-of-improper-use-act-dadf01d2c0-ba0221a13ea8#Provision 3]]
-
 ## Provision 16
 
 16. Persons who may make application.—(1) An application for registration under section 14 shall be made by—
@@ -296,10 +288,6 @@ DURATION AND EFFECT OF REGISTRATION AND BENEFIT SHARING
 (ii) in the case of extant variety, fifteen years from the date of the notification of that variety by the Central Government under section 5 of the Seeds Act, 1966 (54 of 1966); and
 (iii) in other cases, fifteen years from the date of registration of the variety.
 
-**Citation candidates**
-
-- [[Provisions/central/1966-the-seeds-act-acb0ebf5c6-3bf12874bc24#Provision 5]]
-
 ## Provision 25
 
 25. Publication of list of varieties.—The Authority shall, within such intervals as it thinks appropriate, publish the list of varieties which have been registered during that interval.
@@ -346,10 +334,6 @@ Provided that when the validity of such entitlement is in dispute between the pa
 (e) may be cancelled by the registrar on the application of any person in the prescribed manner on the ground that the variety relating to the registration is no longer existing.
 (10) The registrar shall issue notice in the prescribed manner of' every application under this section to the registered breeder of a variety or his successor and to each registered agent or registered licensee (not being the applicant) of such variety.
 (11) The Registrar shall, before making any order under sub-section (9), forward the application made in that behalf along with any objection received by any party after notice under sub-section (10) for the consideration of the Authority, and the Authority may, after making such inquiry as it thinks fit, issue such directions to the Registrar as it thinks fit and the Registrar shall dispose of the application in accordance with such directions.
-
-**Citation candidates**
-
-- [[Provisions/central/1966-the-seeds-act-acb0ebf5c6-3bf12874bc24#Provision 5]]
 
 ## Provision 29
 

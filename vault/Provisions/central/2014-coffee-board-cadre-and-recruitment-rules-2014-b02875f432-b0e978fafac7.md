@@ -123,7 +123,3 @@ STATEMENT SHOWING THE DETAILS OF SANCTIONED POSTS OF THE COFFEE BOARD AS ON 01-0
 (ii) “Scientific” Posts. Sl. Revised pay structure N o. o f s anctioned Designation. Cadre. No. as per 6th CPC. posts. PB—4 ` 37400—67000 1 Director of Research A 1 Plus Grade Pay ` 8700. PB—3 ` 15600—39100 2 Joint Director Research A 1 Plus Grade Pay ` 7600. PB—3 ` 15600—39100 3 Divisional Head A 9 Plus Grade Pay ` 6600. PB—3 ` 15600—39100 4 Deputy Director Research A 5 Plus Grade Pay ` 6600. PB—3 ` 15600—39100 5 Subject Matter Specialist A 39 Plus Grade Pay ` 5400. PB—2 ` 9300—34800 6 Assistant Specialist B 25 Plus Grade Pay ` 4600. PB—2 ` 9300—34800 7 Research Assistant Grade – I B 32 Plus Grade Pay ` 4200.
 (iii) “Technical” Posts. Revised pay structure N o. o f s anctioned Sl. No. Designation. Cadre. as per 6th CPC. posts. PB—3 ` 15600—39100 1 Joint Director Extension A 4 Plus Grade Pay ` 7600. PB—3 ` 15600—39100 2 Deputy Director Extension A 10 Plus Grade Pay ` 6600. PB—1 ` 5200—20200 3 Extension Inspector C 130 Plus Grade Pay ` 2800. F. No. 9/3/2007-Plant-B J.S. DEEPAK, Addl. Secy.
 
-**Citation candidates**
-
-- [[Provisions/central/1942-the-coffee-act-ccbc4549e8-5eca2c1cd459#Provision 48]]
-

@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) where he is so chosen in a by-election, on the date on which he is so chosen, and
 (b) where he is so chosen in a general election, on the day next preceding the date the new Assembly is constituted under section 73 of the Representation of the People Act, 1951 (XLIII of 1951).
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 73]]
-
 ## Provision 4
 
 4. Meaning of date on which a person is chosen for purposes of sections 2 and 3.— For the purposes of sections 2 and 3, the date on which a person is chosen to be a member of either House of the Legislature of the State shall be, in the case of an elected member, the date of publication in the Official Gazette of the declaration that he has been so chosen under the Representation of the People Act, 1951 (XLIII of 1951), and in the case of a nominated member, the date of publication in the Official Gazette of his nomination.

@@ -64,14 +64,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) Every process issued by an authorised inquiring authority for the attendance of any witness or for the production of any document shall be served and executed through the District Judge within the local limits of whose jurisdiction the witness or other person, on whom the process is to be served or executed, voluntarily resides or carries on business or personally works for gain and for the purpose of taking any action for the disobedience of any such process, every such process shall be deemed to be a process issued by the District Judge.
 (4) Every authorised inquiring authority making any departmental inquiry under this Act shall be deemed to be a Civil Court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 3]]
-
 ## Provision 6
 
 6. Territorial limits in which powers specified in Section 5 may be exercised—For the purpose of exercising the powers specified in section 5, the territorial jurisdiction of every authorised inquiring authority shall extend to the Whole of the State of Andhra Pradesh.

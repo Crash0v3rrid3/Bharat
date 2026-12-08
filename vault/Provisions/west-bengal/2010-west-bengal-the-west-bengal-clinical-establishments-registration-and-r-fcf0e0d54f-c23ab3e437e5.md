@@ -328,10 +328,6 @@ CHAPTER VI Miscellaneous
 
 55. Employees of the authority, etc., to be public servants.—Every employee of the adjudicating authority, licensing authority and appellate authority including Tribunal shall be deemed to, when acting or purporting to act in pursuance of any of the provisions of this Act, be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 56
 
 56. Power to remove difficulties.—(1) If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for removal of the difficulty:

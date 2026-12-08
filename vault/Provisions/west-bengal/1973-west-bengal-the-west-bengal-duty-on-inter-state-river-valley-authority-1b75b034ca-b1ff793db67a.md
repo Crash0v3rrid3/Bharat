@@ -69,10 +69,6 @@ Provided that nothing shall be recoverable under this sub-section from an employ
 6. Power of licensee to recover electricity duty from consumers.—(1) Where any consumer fails or neglects to pay at the prescribed time and in the prescribed manner the amount of electricity duty due from him, the licensee may, without prejudice to the rights of the State Government to receive the amount under section 9, and after giving not less than seven clear days' notice in writing to such person, cut off the supply of energy to such person, and he may, for that purpose, exercise the power conferred on a licensee by sub-section (1) of section 24 of the Indian Electricity Act, 1910, for recovery of any charge or sum due of la in respect of energy supplied by him.
 (2) The licensee shall be entitled, for his cost of collection of the duty, to a rebate of such percentage as may be determined by the State Government on the amount of the duty collected and paid by him under section 4.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 7
 
 7. Obligation of licensees to keep books of account and submit returns.—A licensee, who is liable to pay electricity duty under section 4, shall, unless he is exempt from payment of such duty under the proviso to section 3, keep books of account in the prescribed form and submit to the State Government or to the prescribed offcer returns in the prescribed form at the prescribed time, showing the units of energy supplied, received or consumed by him, as the case may be, and the amount of the duty payable thereon and recovered or paid by him under section 4.

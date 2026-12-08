@@ -291,11 +291,6 @@ PART - I Land other than the land specified in Part – II
 3. The net annual income from the land shall be the amount of fair rent less the land revenue.
 Explanation.- In this paragraph, 'land revenue' shall in respect of any land mean land tax levied in accordance with the Deliberation dated the 24th December, 1933 and includes 50% surcharge levied pursuant to the Deliberation dated the 20th September, 1950 and centimes additional, and charge for water, if any.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 12]]
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 4
 
 4. The fair rent shall be the aggregate of –

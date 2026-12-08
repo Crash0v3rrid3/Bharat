@@ -99,7 +99,3 @@ PART III – GENERAL
 RAMESH CHANDRA PANDA
 SECRETA RY TO GOVERNMENT 575
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 214]]
-

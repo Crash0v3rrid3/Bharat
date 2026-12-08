@@ -47,14 +47,6 @@ Explanation.- For the purposes of this clause a “dispute” includes:
 (p) words or expressions not defined herein shall have the meanings respectively assigned to them under the law or under the rules framed thereunder.
 CHAPTER II Settlement of Disputes
 
-**Citation candidates**
-
-- [[Provisions/bihar/2017-bihar-the-bihar-goods-and-services-tax-act-ea041d364a-a8c214b0dbc5#Provision 173]]
-- [[Provisions/bihar/2018-bihar-the-bihar-electricity-duty-act-4a10e8c3dc-a7518314eceb#Provision 23]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 10]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 9]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 94]]
-
 ## Provision 3
 
 3. Settlement amount.—

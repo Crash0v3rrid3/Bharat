@@ -72,11 +72,6 @@ Explanation.- For the purposes of computing the extent of land under this clause
 (x) „wet land‟ means land registered as wet, single crop wet, double crop wet, compounded double crop wet or special rate wet land, in the land revenue accounts of the Government or assessed as such.
 CHAPTER II-RELIEF FROM INDEBTEDNESS.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 4
 
 4. Discharge of debts and relief to debtors. Act 4 of 1938.—(1) Notwithstanding anything in *the Andhra Pradesh (Andhra Area) Agriculturists Relief Act 1938, Telangana Money lenders Act, 1349F., *the Andhra Pradesh (Andhra Area) Pawn-Brokers Act, 1943 The Andhra Pradesh (Telangana Area) Agricultural Debtor‟s Relief Act, 1956, the Telangana (Scheduled Areas) Money Lenders Regulation, 1960, the Telangana Indebted Agriculturists, Landless Labourers and Artisans (Temporary Relief) Act, 1976 or any other law for the time being in force or any contract or other instrument having the force of law and save as otherwise provided in this Act with effect on and from the commencement of this Act, every debt, including interest, if any, owing to any creditor by an agricultural labourer, a rural artisan or a small farmer shall be deemed to be wholly discharged.
@@ -140,10 +135,6 @@ CHAPTER III- MISCELLANEOUS
 9. Powers of Tribunal and Appellate Tribunals. Central Act 5 of 1908.—(1) The Tribunal and the Appellate Tribunal shall have the same powers as are vested in a Civil Court under the Code of Civil Procedure, 1908 for summoning and enforcing the attendance of any person and examining him on oath and for requiring production of any document.
 (2) In any proceedings under this Act any party may be represented by an agent authorised in writing, except by a legal practitioner as defined in section 2 of the Advocates Act, 1961.
 (3) The procedure to be followed by the Tribunal or the Appellate Tribunal in any proceedings before it, shall, subject to the provisions of this Act, be in accordance with such rules as may be prescribed.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 10
 

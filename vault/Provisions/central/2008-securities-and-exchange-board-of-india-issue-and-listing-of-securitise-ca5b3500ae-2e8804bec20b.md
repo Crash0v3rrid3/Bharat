@@ -338,10 +338,7 @@ CODE OF CONDUCT
 
 **Citation candidates**
 
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15T]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 19]]
-- [[Statutes/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+- [[Additional Documents/rules/central/fd0353f5c7592914-0a85df0b162b]]
 
 ## Provision 17
 

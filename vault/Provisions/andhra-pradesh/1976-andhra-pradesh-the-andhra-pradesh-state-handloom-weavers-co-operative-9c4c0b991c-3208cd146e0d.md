@@ -11,6 +11,22 @@ Original: [[Statutes/andhra-pradesh/1976-andhra-pradesh-the-andhra-pradesh-state
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Formation of the Andhra Pradesh State Handloom Weavers' Cooperative Society, Ltd. - (1) Notwithstanding anything in the Co-operative Societies Act, or the rules made thereunder or the bye-laws for the time being in force, with effect on and from such date as the Government may, by notification, appoint in this behalf, the Andhra Handloom Weavers' Co-operative Society, the Hyderabad Handloom Weavers' Central Co-operative Association and the Rayalaseema Apex Weavers' Co-operative Society, shall stand /amalgamated and shall be formed into a single new Society, called the Andhra Pradesh State Handloom Weavers' Co-operative Society Limited having as the area of its operation, the entire territory comprised in the State.
+(2) On and from the appointed day-
+(a) the registration of each of the amalgamated societies shall stand cancelled and the said amalgamated societies shall be deemed to have been dissolved and shall cease to exist as corporate bodies;
+(b) the new Society and the bye-laws as framed by the Government or any officer authorised by them in this behalf shall be deemed to have been registered under the provisions of the Co-operative Societies Act and the Registrar shall issue the necessary Certificate of registration to the said new society.
+4. General effect of amalgamation - (1) On the amalgamation with effect on and from the appointed day,-
+(i) save as otherwise expressly provided in this Act, the provisions of the Co-operative Societies Act shall apply to the new society;
+(ii) the assets and liabilities of every description of the amalgamated societies shall stand transferred to the new society:
+Provided that no such transfer shall prejudicially affect or render ineffective any suit, appeal or legal proceedings of whatever nature pending by or against the amalgamated societies, but such suit, appeal or legal proceedings may be continued, prosecuted and enforced by or against the new society:
+Provided further that the liabilities of the amalgamated societies shall continue to be governed by such guarantee of the Government as subsisted with regard to them on the appointed day, as if such guarantee were given in respect of the liabilities so transferred, immediately after the appointed day;
+(iii) the Government and the primary and other Co-operative Societies which are members of, or affiliated to the amalgamated societies shall be deemed to be the member of, and affiliated to, the new society;
+(iv) all contracts, deeds, bonds, agreements and other instruments of whatever nature subsisting and relating to the assets and liabilities transferred to the new society, from the amalgamated societies which have been parties thereto shall have full force in favour of or against the new society, and may be enforced as if the said new society has been a party thereto.
+(2) The Government may, by notification, make such supplemental, incidental and consequential provisions (including the provision as to committees, authorities, properties, rights and interests, liabilities, duties and obligations of the amalgamated societies or new society) as they may deem necessary to give effect to the provisions of this Act.
+5. Ultimate authority of the new society to vest in its general body -Subject to the provisions of this Act, the Co-operative Societies Act, the rules and the bye-laws, the ultimate authority of the new society shall vest in the general body consisting of such members of the general bodies of the amalgamated societies as may be specified by the Government by notification.
+
 ## Provision 6
 
 6. Management of the affairs of the new society – (1) Notwithstanding anything in this Act, the Co-operative Societies Act, or the rules made thereunder or the bye-laws for the time being in force, the management of the affairs of the new society shall vest in the Committee consisting of the following members, namely:-

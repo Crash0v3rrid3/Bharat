@@ -11,34 +11,6 @@ Original: [[Statutes/daman-and-diu/1974-daman-and-diu-the-goa-daman-and-diu-irri
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 25
-
-25. Power to prescribe the kind of crop to be grown under the irrigation area and the period of sowing such crop.— (1) Whenever the Government is satisfied that for the better cultivation of the lands and the due preservation of the water-resources of a canal, it is expedient and desirable in the public interest to regulate the kind of crop that should be grown on lands irrigated by such canal and the period of sowing such kind of crop, it may, by notification, make a declaration to that effect.
-(2) On making of a declaration under sub-section (1), the Canal-Officer, with the approval of the Collector, may specify by notification in such manner as may be prescribed the kinds of crop that shall be grown on any land under such canal and the period of sowing and planting such crops.
-(3) On the publication of a notification under sub-section (2) no person shall grow or allow any crop other than the crops specified in such notification to be grown on any land under such canal and no person shall sow or plant or allow the sowing or planting of crop at any time other than during the period specified in such notification.
-(4) In all cases in which the person who has sown or grown any unauthorised crop or allowed any land to be grown or sown with such unauthorised crop cannot be found, the holder of the land in addition to such other person concerned, shall—
-(a) be liable for contravening the provisions of this section; and
-(b) also be liable to pay such water rate as may be determined by the Canal-Officer not being less than five times and not exceeding ten times the water rate which he would otherwise have been required to pay:
-Provided that if no water is utilised either directly or indirectly from the canal for growing any crop, the provisions of sub-sections (3) and (4) shall not be applicable.
-PART V Award of Compensation
-
-## Provision 41
-
-41. Inquiry and award.— On the date fixed under section 40 or on such other date to which inquiry may be adjourned, the officer concerned shall, after holding a formal inquiry in the manner provided by the Goa, Daman and Diu Land Revenue Code, 1968 (9 of 1969) and after hearing the objections, if any, stated by the persons as required by the notice under section 40 make an award, which shall specify,—
-(a) the lands under irrigable command of the canal,
-(b) the increase in value of such lands by the completion of the construction of a new canal or the improvement or extension of an existing canal,
-(c) the amount of betterment charges leviable on each of the land,
-(d) the date from which the betterment charges shall be leviable:
-Provided that no betterment charges shall be leviable in respect of any land which is unarable (kharaba).
-
-## Provision 42
-
-42. Increase in value and betterment charges. — (1) The increase in value on account of the completion of a new canal or the improvement or extension of an existing canal shall be the amount by which the value of the land on the completion date is likely to exceed the value of the land on the construction date and the betterment charges shall be one-half of such increase in value.
-(2) For calculating the value of the land on the construction date and the increase in value on completion date it shall be lawful for the Government to prescribe by Rules the method and the particulars to be taken into account.
-Explanation.— For the purposes of this section, the Government shall, by notifi-cation specify—
-(a) the date of the commencement of construction of any work in connection with the construction or improvement or extension of canal, as the construction date;
-(b) the date of completion of the construction, improvement or extension of a canal as the completion date.
-
 ## Provision 47
 
 47. Payment of betterment charges.— The betterment charges shall be payable on the date fixed under the rules made under this Act:
@@ -52,6 +24,9 @@ Provided that no such relinquishment or exchange shall be permitted unless the l
 ## Provision 49
 
 49. Levy of irrigation cess.— In addition to the water-rates or other charges leviable under the provisions of this Act, there shall be levied in respect of land under irrigable command of a canal a cess called “the irrigation cess.”
+
+## Provision 50
+
 50. Liability for irrigation cess.- (1) In the case of unalienated land, the occupant, and in the case of alienated land, the superior holder, shall be primarily liable to the Government for the payment of the irrigation cess, inclusive of all arrears of such cess:
 Provided that in the case of any land in the possession of a tenant, if such tenant is liable to pay the irrigation cess in respect of such land under the provisions of the Goa, Daman and Diu Agricultural Tenancy Act, 1964 (7 of 1964) such tenant shall be primarily liable to pay the irrigation cess, in respect of such land.
 (2) In the case of default by any person who is primarily liable under this section, the irrigation cess including all arrears as aforesaid, shall be recoverable—

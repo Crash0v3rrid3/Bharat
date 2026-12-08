@@ -137,7 +137,3 @@ EXPLANATORY MEMORANDUM
 2. The Authority is in receipt of various representations from various service providers expressing their inability to file the revenue sharing agreements by the above-stipulated date and sought an extension of the same.
 3. The Authority considered the representations of the service providers and decided that all revenue sharing agreements which have to conform to the IUC Regulation will now need to be filed with the Authority latest by 30th June, 2003 without any delay.
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 11]]
-

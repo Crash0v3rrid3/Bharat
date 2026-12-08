@@ -48,10 +48,6 @@ Explanation.—Interest may of itself be sufficient evidence that the transactio
 (4) Nothing in this section shall affect the rights of any transferee for value who satisfies the Court that the transfer to him was bona fide, and that he had at the time of such transfer no notice of any fact which would have entitled the debtor as against the lender to relief under this section. For the purposes of this sub-section, the word “notice” shall have the same meaning as is ascribed to it in section 4 of the Transfer of Property Act, 1882 (4 of 1882).
 (5) Nothing in this section shall be construed as derogating from the existing powers or jurisdiction of any Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 4]]
-
 ## Provision 4
 
 4. Insolvency proceedings.—On any application relating to the admission or amount of a proof of a loan in any insolvency proceedings, the Court may exercise the like powers as may be exercised under section 3 by a Court in a suit to which this Act applies.

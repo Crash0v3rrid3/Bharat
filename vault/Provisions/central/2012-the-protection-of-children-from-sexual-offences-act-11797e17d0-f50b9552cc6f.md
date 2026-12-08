@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 SEXUAL OFFENCES AGAINST CHILDREN A.—PENETRATIVE SEXUAL ASSAULT AND PUNISHMENT THEREFOR
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-protection-of-women-from-domestic-violence-act-0c8c8283b8-021a1dc19039#Provision 2]]
-
 ## Provision 3
 
 3. Penetrative sexual assault.—A person is said to commit “penetrative sexual assault” if—
@@ -384,10 +380,6 @@ STATE AMENDMENT Arunachal Pradesh Amendment of section 42.—In section 42 of th
 (3) The National Commission or, as the case may be, the State Commission, referred to in sub-section
 (1), shall, also include, its activities under this section, in the annual report referred to in section 16 of the Commissions for Protection of Child Rights Act, 2005 (4 of 2006).
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-commissions-for-protection-of-child-rights-act-f05126f052-f86f86ae11ae#Provision 16]]
-
 ## Provision 45
 
 45. Power to make rules.—(1) The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.
@@ -425,8 +417,4 @@ ARMED FORCES AND SECURITY FORCES CONSTITUTED UNDER
 (p) The Special Protection Group Act, 1988 (34 of 1988);
 (q) The Territorial Army Act, 1948 (56 of 1948);
 (r) The State police forces (including armed constabulary) constituted under the State laws to aid the civil powers of the State and empowered to employ force during internal disturbances or otherwise including armed forces as defined in clause (a) of section 2 of the Armed Forces (Special Powers) Act, 1958 (28 of 1958).
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-armed-forces-special-powers-act-82c6c75d65-a2c6b3761edb]]
 

@@ -33,6 +33,387 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 5. In another decision, it has been held by the High Court that where a dealer who is not himself liable to pay tax collects any amount from the purchaser as tax, such amount cannot be considered to be amount collected 'by way of the tax' as contemplated by sub-section (3) of section 18 as the dealer himself is not liable to tax. Consequently in such cases, the amount will neither be refunded to the purchaser nor paid to the State. It is therefore, necessary to provide that the amount will be payable to the State whether it is collected by way of tax or purporting to be by way of tax. Sub-section (3) of section 18 is accordingly proposed to be amended.
 6. The other amendments proposed to be made intended to remove certain difficulties experienced in the working of the Act.
 
+## Provision 3A
+
+3A. Instructions to subordinate authorities.- (1) The State Government and the Commissioner may from time to time, issue such orders, instructions and directions to all officers and persons employed in the execution of this Act as they may deem fit for the administration of this Act, and all such officers and persons shall observe and follow such orders, instructions and directions of the State Government and the Commissioner:
+Provided that no such orders, instructions, or directions shall be issued so as to interfere with the discretion of any Appellate Authority in the exercise of its appellate functions.
+(2) Without prejudice to the generality of the foregoing power, the Commissioner may, on his own motion or on an application by a registered dealer liable to pay tax under the Act, or a recognized association or a body representing a class of dealers if he considers it necessary or expedient so to do, for the purpose of maintaining uniformity in the work of assessments and collection of revenue, clarify the rate of tax payable under this Act in respect of goods liable to tax under the Act, and all officers and persons employed in the execution of this Act shall observe and follow such clarification.
+Provided that no such application shall be entertained unless it is accompanied by proof of payment of such fee, paid in such manner, as may be prescribed.
+(3) All officers and persons employed in the execution of this Act, shall observe and follow such administrative instructions as may be issued to him for his guidance by the Additional Commissioner Joint Commissioner within whose jurisdiction he performs his functions.
+
+## Provision 3B
+
+3B. Jurisdiction of officers.- (1) (a) The Additional Commissioners shall perform their functions in respect of such areas or of such dealers or classes of dealers or of such cases or classes of cases as the Commissioner may direct.
+(b) x x x
+(c) The Joint Commissioners shall perform their functions in respect of such areas or of such dealers or classes of dealers or of such cases or classes of cases as the Commissioner may direct.
+(d) Where any directions issued under clause (c) have assigned to two or more Joint Commissioners, the same area or the same dealers or classes of dealers, or the same cases or classes of cases, they shall perform their functions in accordance with any orders which the Commissioner may make for the distribution and allocation of the work to be performed.
+(2) (a) The Deputy Commissioners shall perform their functions in respect of such areas or of such dealers or classes of dealers or of such cases or classes of cases as the Commissioner may direct.
+(b) Where any directions issued under clause (a) have assigned to two or more Deputy Commissioners, the same area or the same dealers or classes of dealers or the same cases or classes of cases, they shall perform their functions in accordance with any orders the Commissioner may make for the distribution and allocation of the work to be performed.
+(3) (a) The Commercial Tax Officers and the Assistant Commissioner of Commercial Taxes shall perform their functions in respect of such areas or of such dealers or classes of dealers or such cases or classes of cases as the Commissioner may direct.
+(b) Where any directions issued under clause (a) have assigned to two or more Commercial Tax Officers or Assistant Commissioner of Commercial Taxes, as the case may be, the same area or the same dealers or classes of dealers or the same cases or classes of cases, they shall perform their functions in accordance with any orders which the Commissioner may make for the distribution and allocation of the work to be performed.
+(4) (a) The Commissioner may, by general or special order in writing, direct that the powers conferred on the Assistant Commissioner of Commercial Taxes by or under this Act, shall, in respect of any specified case or classes of cases or any specified dealers or classes of dealers be exercised by the Deputy Commissioner.
+(b) Where an order under clause (a) is issued, then for the purposes of any case or dealer in respect of which any such order applies, reference in this Act or in any rule made thereunder to the Assistant Commissioner of Commercial Taxes or assessing authority shall be deemed to be references to the Deputy Commissioner.
+Explanation.—In this section, the word "case" in relation to any dealer specified in any order or direction issued thereunder means all proceedings under this Act in respect of any year which may be pending on the date of such order or direction or which may have been completed on or before such date, and includes also all proceedings under this Act which may be commenced after the date of such order or direction in respect of any year.
+
+## Provision 3C
+
+3C. Change of incumbent of an office.- Whenever in respect of any proceeding under this Act, an assessing authority or any officer ceases to exercise jurisdiction and is succeeded by another who has and exercises jurisdiction, the authority or officer so succeeding may continue the proceeding from the stage at which the proceeding was left by his predecessor:
+Provided that the assessee concerned may demand that before the proceeding is so continued the previous proceeding or any part thereof be re-opened or that before any order of assessment is passed against him, he be re-heard.
+
+## Provision 4A
+
+4A. Definitions.- In this chapter, unless the context otherwise requires,-
+(a) “case” means any proceeding under this Act by way of appeal or revision in connection with such assessment, reassessment, levy of penalty or interest payable which may be pending before a Sales Tax authority or Appellate Tribunal on the date on which an application is made under sub-section (1) of section 4E;
+Provided that where an appeal has been preferred after the expiry of the period specified for the filing of such appeal under this Act and which has not been admitted, such appeal shall not be deemed to be a proceeding pending within the meaning of this clause;
+Provided further that any ex-parte proceeding under this Act for assessment or re-assessment of tax, levy of penalty or interest on any person for any year, where no appeal has been preferred or where an appeal filed has been rejected, shall be deemed to be pending before the Sales Tax Authority for a limited purpose of this chapter.
+(b) “Chairman” means the Chairman of the Settlement Commission;
+(c) “Member” means a Member of the Settlement Commission and includes the Chairman;
+(d) “Settlement Commission” means the Sales Tax Settlement Commission constituted under section 4B;
+(e) “Sales Tax Authority” means a Sales Tax authority specified in sub-section (1) of section 3.
+
+## Provision 4B
+
+4B. Constitution of Sales Tax Settlement Commission.- (1) The State Government may by notification constitute a “ Sales tax Settlement Commission” for settlement of cases under this Act;
+(2) The Settlement Commission shall consist of a Chairman and two other Members.
+(3) The Chairman of the Settlement Commission shall be appointed by the State Government from amongst the retired Judges of the High Court of Karnataka;
+(4) The State Government shall appoint officers not below the rank of Additional Commissioners to be the members of the Settlement Commission.
+(5) Terms and conditions of service of, and salary and allowances payable to the chairman and other members shall be as may be prescribed.
+
+## Provision 4C
+
+4C. Place of sitting of Settlement Commission.- The Settlement Commission shall ordinarily sit at Bangalore and at such other places as it deems fit.
+
+## Provision 4D
+
+4D. Decision to be by majority.- The decision of the Settlement Commission shall be according to the opinion of the majority.
+
+## Provision 4E
+
+4E. Application for settlement of cases.- (1) An assessee or an aggrieved person may at any stage of a case relating to him, make an application to the Settlement Commission in such form and in such manner as may be prescribed in respect of each assessment year, to have the case settled and any such application shall be disposed of in the manner hereinafter provided;
+Provided that no such application shall be made unless, the tax payable on the turnover or the penalty or interest sought to be settled in the application exceeds twenty five thousand rupees.
+(2) Every application made under sub-section (1) shall be accompanied by such fees as may be prescribed.
+(3) An application made under sub-section (1) shall not be withdrawn by the applicant, except with the permission of the Settlement Commission and the Settlement Commission shall make an order thereof.
+(4) A copy of the application made under sub-section (1) shall be sent by the Settlement Commission to the Sales Tax Authority or the Appellate Tribunal, as the case may be. The Sales Tax Authority or the Appellate Tribunal shall keep the case pending up to the date of order under sub-section (3), if the application is permitted to be withdrawn or up to the date of order under sub-section (1) of section 4F, if the application is rejected, or up to ninety days from the date of order of the Settlement Commission, if the application is disposed of under sub-section (4) of section 4F.
+
+## Provision 4F
+
+4F. Procedure on receipt of an application.- (1) On receipt of an application under sub-section (1) of section 4E, the Settlement Commission shall call for a factual report from the Sales Tax Authority in respect of matters pending before such Authority and from the Commissioner in respect of matters pending before the Appellate Tribunal and on the basis of the materials contained in such report and having regard to the nature and circumstances of the case or the complexity of the investigation involved therein, the Settlement Commission shall, by an order within thirty days of the application, admit the application to be proceeded with or reject the application:
+Provided that an application shall not be rejected under this sub-section unless an opportunity of being heard has been given to the applicant:
+Provided further that the Sales Tax Authority or the Commissioner shall furnish the report within a period of fifteen days of the receipt of communication from the Settlement Commission and if the report is not furnished within the said period, the Settlement Commission may make an order of admission or rejection of application without such report.
+(2) A copy of every order under sub-section (1) shall be sent to the applicant and to the Sales Tax Authority or the Tribunal, as the case may be.
+(3) Where an application is allowed to be proceeded with under sub-section (1), the Settlement Commission may call for the relevant records from the Sales Tax Authority or the records of the Sales Tax Authority available with the Appellate Tribunal and after examination of such records, if the Settlement Commission is of the opinion that any further enquiry or investigation in the matter is necessary, it may direct the Sales Tax Authority to make or cause to be made such further enquiry or investigation and furnish a report on the matters covered by the application and any other matters relating to the case.
+(4) After examination of the report and the records of the Sales Tax Authority received under sub-section (1) and sub-section (3) and after giving an opportunity to the applicant and to the Sales Tax Authority or the State Representative authorised under section 3, to be heard, either in person or through a representative duly authorised in this behalf, and after examining such further evidence as may be placed before it or obtained by it, the Settlement Commission may settle and pass such order as it thinks fit by re-determining the turnovers, taxes payable, penalties and interest on the matters covered by the application and any other matter relating to the case not covered by the application, but referred to in the report of the Sales Tax Authority under sub-section (1) or sub-section (3). The order shall be pronounced in the open court on the date posted for orders and such pronouncement shall be deemed to be a communication. A copy of the order shall also be sent to the applicant and the Sales Tax Authority or the Appellate Tribunal.
+(5) The Sales Tax Authority or the Appellate Tribunal shall dispose of the case before them after the expiry of ninety days from the date of order under sub-section (4). The quantum of turnover taxes, penalties or interest, etc. settled under this section shall be adopted as such by the Sales Tax Authorities or the Appellate Tribunal while disposing of the case before them, if the settlement does not get annulled as provided under sub-section
+(8) and the matters not covered in order of settlement under sub-section (1) shall be disposed of by the Sales Tax Authority or the Appellate Tribunal in accordance with law. The matters referred to in the application under sub-section (1) of section 4E shall be disposed, along with other matters by the Sales Tax Authority or the Appellate Tribunal, in accordance with law, in the event if the settlement gets annulled under sub-section (8).
+(6) Every order passed under sub-section (4) shall provide for the terms of settlement including any demand by way of tax, penalty or interest, the manner in which any sum due under the settlement shall be paid and all other matters to make the settlement effective and shall also provide that the settlement shall be void if it is subsequently found by the Settlement Commission that it has been obtained by fraud or misrepresentation of facts.
+(7) The settlement commission shall annul the settlement order passed under sub-section (4), after hearing the parties if the settlement has been obtained by fraud or misrepresentation of facts.
+(8) Where any tax, penalty or interest etc payable in pursuance of an order under sub-section (4) is not paid by the applicant within ninety days of the pronouncement of order, the settlement stands annulled and the case shall be deemed to be restored to the stage as it stood immediately prior to the date on which an application under sub-section (1) of section 4E was made.
+(9) Where a settlement has been annulled as provided under sub-section (7), the proceedings with respect to the matters covered by the settlement shall be deemed to have been revived from the stage at which the application was allowed to be proceeded with by the Settlement Commission and the Sales Tax Authority or Appellate Tribunal concerned, may, notwithstanding anything contained in any other provision of this Act, proceed and complete such proceedings at any time before the expiry of two years from the end of the financial year in which the settlement has been annulled.
+(10) Where an application under sub-section (1) of section 4E is rejected under sub-section (1) of section 4F or allowed to be withdrawn under sub-section (3) of section 4E by the Settlement Commission, the period of time elapsed between the date of filing the application under sub-section (1) of section 4E and the date of communication of the order of rejection or withdrawal, to the Sales Tax Authority or the Appellate Tribunal shall be excluded for the purpose of computing the period of time prescribed for completing any proceedings under the Act in relation to the case.
+(11) Where a settlement gets annulled as provided under sub-section
+(8), the period of time elapsed between the date of filing the application under sub-section (1) of section 4E and up to ninety days from the date of order under sub-section (4) shall be excluded for the purpose of computing the limitation of time prescribed for initiating or completing any proceedings under the Act in relation to the case.
+(12) An application for settlement of a case shall be disposed of by the Settlement Commission, within ninety days from the date of order of admission under sub-section (1).
+
+## Provision 4J
+
+4J. Powers and procedure of Settlement Commission.- (1) In the absence of any express direction to the contrary issued by the Settlement Commission, nothing contained in this Chapter shall affect the operation of any provision of this Act requiring the applicant to pay taxes or any amount due in relation to the matters before the Settlement Commission.
+(2) For the removal of doubt, it is hereby declared that, in the absence of any express direction by the Settlement Commission to the contrary, nothing in this chapter shall affect the operation of the provisions of this Act in so far as they relate to any matters other than those before the Settlement Commission.
+(3) The Settlement Commission shall, subject to the provisions of this chapter, have power to regulate its own procedure in all matters arising out of the exercise of its powers or of the discharge of its functions.
+
+## Provision 4K
+
+4K. Inspection, etc., of reports.- No person shall be entitled to inspect or obtain copies of any reports made by any Sales Tax Authority or the Commissioner, to the Settlement Commission; but the Settlement Commission may, in its discretion, furnish copies thereof to any such person on an application made to it in this behalf and on payment of the prescribed fee;
+
+## Provision 4L
+
+4L. Power of Settlement Commission to grant immunity from prosecution and penalty.- (1) If the Settlement Commission, is satisfied that any person who made the application for settlement under this section has co-operated with the Settlement Commission in the proceedings before it, the Settlement Commission may grant to such person, subject to such conditions as it may think fit to impose, immunity from prosecution for any offence under this Act, and also (either wholly or in part) from the imposition of any penalty under this Act, with respect to the matters in the case covered by the settlement:
+Provided that no such immunity shall be granted in cases where the proceedings for the prosecution for any such offence has been instituted before the date of receipt of the application under sub-section (1) of section 4E.
+(2) An immunity granted to a person under sub-section (1) shall stand withdrawn if such person fails to pay any sum specified in the order of settlement passed under sub-section (5) of section 4F, within the time specified or fails to comply with any other condition subject to which the immunity was granted and thereupon the provisions of this Act shall apply as if such immunity had not been granted.
+(3) An immunity granted to a person under sub-section (1), may, at any time, be withdrawn by the Settlement Commission, if it is satisfied that such person had, in the course of the settlement proceedings, concealed any particulars or material from the Settlement Commission or had given false evidence, and thereupon such person may be tried for any other offence of which he appears to have been guilty in connection with the settlement and shall also become liable to imposition of any penalty under this Act to which such person would have been liable, had not such immunity been granted.
+
+## Provision 4M
+
+4M. Power of Settlement Commission to send a case back if the applicant does not co-operate.- (1) If the Settlement Commission is of opinion that any person who made an application for settlement under sub-section (1) of section 4E has not co-operated with it in the proceedings before it, the Settlement Commission may by an order send the case, back to the Sales Tax Authority or the Appellate Tribunal which shall thereupon dispose of the case in accordance with provisions of this Act as if no application under sub-section (1) of section 4E had been made.
+(2) For the purposes of sub-section (1), the Sales Tax Authority or the Appellate Tribunal shall be entitled to use all the materials and other information produced by the assessee before the Settlement Commission or the results of the inquiry held or evidence recorded by the Settlement Commission in the course of the proceedings before it as if such materials, information, inquiry and evidence had been produced before the Sales Tax Authority or the Appellate Tribunal or held or recorded by it in the course of the proceedings before it.
+(3) Where a case is sent back to the Sales Tax Authority or the Appellate Tribunal under sub-section (1), the period of time elapsed between the date of filing the application under sub-section (1) of section 4E and the date of communication of the order under sub-section (1) to the Sales Tax Authority or the Appellate Tribunal, as the case may be, shall be excluded for the purpose of computing the period prescribed for initiating or completing any proceeding under the Act in relation to the case.
+
+## Provision 4N
+
+4N. Order of settlement to be conclusive.- Every order of settlement passed under sub-section (4) of section 4F shall be conclusive as to the matters stated therein and no matter covered by such order shall, save as otherwise provided in this Chapter, be reopened in any proceeding under this Act or under any other law for the time being in force.
+
+## Provision 4O
+
+4O. Proceedings before Settlement Commission to be judicial proceedings.- (1) Any proceeding under this chapter before the Settlement Commission shall be deemed to be a judicial proceeding within the meaning of sections 193 and 228, and for the purposes of section 196 of the Penal Code (Central Act 45 of 1860).
+CHAPTER III incidence and levy of tax
+
+## Provision 6BB
+
+6BB. x x x 6-C. Levy of additional tax.- Every registered dealer and every dealer who is liable to get himself registered under sub-sections (1) and (2) of section 10 whose total turnover in a year is not less than the turnovers specified in the said sub-sections, shall be liable to pay tax at the rate of one per cent of such portion of the total turnover which is liable to tax under section 5, 5-B, 5-C or 6.
+Provided that no tax under this section shall be payable on that part of such turnover which relates to,-
+(i) sale or purchase of goods specified in the Fifth Schedule;
+(ii) sale or purchase of goods in the course of interstate trade or commerce;
+(iii) sale or purchase of goods in the course of export out of the territory of India or sale or purchase in the course of import into the territory of India;
+(iv) all amounts collected by way of tax under the provisions of this Act or the Central Sales Tax Act, 1956 (Central Act 74 of 1956);
+(v) all amounts falling under the head ‘Freight‘, when specified and charged for by the dealer separately without including such amounts in the price of the goods sold;
+(vi) all amounts allowed as discount, provided that such discount is allowed in accordance with the regular practice of the dealer or is in accordance with the terms of a contract or agreement entered into a particular case and provided also that the accounts show that the purchaser has paid only the sum originally charged less discount;
+(vii) (a) all amounts allowed to purchaser in respect of goods returned by them to the dealer when the goods are taxable on sales provided that the goods were returned within a period of six months from the date of delivery of the goods and the accounts show the date on which the goods were returned and the date on which and the amount for which refund was made;
+(b) all amounts received from the sellers in respect of goods returned to them by the dealer, when the goods are taxable on the purchase value provided that the goods were returned within a period of six months from the date of delivery of the goods and the accounts show the date on which the goods were returned and the date on which and the amount for which refund was received;
+(viii) such amounts towards labour charges and other like charges not involving any transfer of property in goods, actually incurred in connection with the execution of works contract, or calculated at the rates prescribed;
+(ix) all amounts realized by a dealer by the sale of his business as a whole;
+(x) the total amount paid or payable by the dealer as a consideration for the purchase of any of the goods in respect of which tax is leviable at the point of sale;
+(xi) the total amount paid or payable to the dealer as a consideration for the sale of any of the goods in respect of which tax is leviable at the point of purchase;
+Provided further that, save as otherwise provided in this section, no other deduction shall be made from the total turnover of a dealer for the purposes of this Section.
+(2) The provisions of this Act and the rules made thereunder shall, so far as may be, apply in relation to the assessment, collection or refund of the additional tax, as they apply in relation to the assessment, collection or refund of tax under the other provisions of this Act. 6-D. Levy of road cess.- (1) In addition to the tax payable under section 5 or 5-A or 5-B or 5-C or 6, there shall be levied and collected by way of cess for the purpose of establishing a Road Maintenance Fund, a tax on sale or purchase effected by any dealer, at the rate of ten per cent of tax payable under the said sections:
+Provided that no tax shall be payable under this section on sale or purchase in respect of which no tax is payable under section 5 or 5-A or 5-B or 5-C or 6.
+(2) Nothing contained in this section shall apply to the goods specified in the Fourth Schedule.
+(3) The provision of this Act and the rules made thereunder, shall so far as may be apply in relation to the levy, assessment, collection or refund of the cess, as they apply in relation to the levy, assessment, collection or refund of tax under the other provisions of this Act. 6-E. Levy of infrastructure cess.- (1) In addition to the tax payable under section 5 or 5-A or 5-B or 5-C or 6, there shall be levied and collected by way of cess for the purpose of various infrastructure projects across the State, equity investment in Bangalore Mass Rapid Transit Limited and establishing a Mukhya Manthri Grameena Rasthe Abhivruddhi Nidhi in the proportion of 57:28:15 respectively, a tax, on sale or purchase effected by any dealer, at the rate of five per cent of tax payable under the said sections:
+Provided that no tax shall be payable under this section on sale or purchase in respect of which no tax is payable under section 5 or 5-A or 5-B or 5-C or 6.
+(2) Nothing contained in this section shall apply to the goods specified in the Fourth Schedule.
+(3) The provision of this Act and the rules made thereunder, shall so far as may be apply in relation to the levy, assessment, collection or refund of the cess, as they apply in relation to the levy, assessment, collection or refund of tax under other provisions of this Act.
+
+## Provision 11
+
+11. Agents liable to pay tax.- (1) Notwithstanding anything contained in any law for the time being in force including this Act, every person who for an agreed commission or brokerage buys or sells on behalf of any principal who is a resident of the State of Karnataka shall, subject to the provisions of sub-section (5) of section 5 or section 6B be assessed to tax or taxes under this Act at the rate or rates leviable thereunder in respect of such purchase or sale notwithstanding that such principal is not a dealer or that the turnover of sale or purchase relating to such principal is less than the minimum specified in sub-section (5) of section 5 or section 6B:
+Provided that the principal, shall not be assessed to tax on his turnover in respect of which, the agent is liable to tax or taxes under sub-section (1) and the burden of proving that the turnover has been effected through an agent liable to tax under the said sub-section, shall be on such principal.
+(2) Notwithstanding anything contained in sub-section (1), in respect of goods taxable at the point of purchase by the last dealer in the State liable to tax under this Act, the agent (other than the agent of a non-resident principal) purchasing such goods shall not be assessed to tax but the principal who has effected such purchases through the agent shall be assessed to tax as if he is the last dealer in the State.
+(3) Without prejudice to his other rights, the agent who is assessed under sub-section (1), may retain out of the moneys payable to his principal other than a principal who is an agriculturist a sum equal to the amount of tax assessed on or paid by the agent.
+(4) x x x
+CHAPTER V Returns, assessment, payment, recovery, composition and collection of tax
+
+## Provision 16
+
+16. Assessment of legal representatives.- Where a dealer dies, his executor, administrator or other legal representative shall be deemed to be the dealer for the purposes of this Act and the provisions of this Act shall apply to him in respect of the business of the said deceased dealer, provided that, in respect of any tax, penalty or fee assessed as payable by any such dealer or any tax, penalty or fee which would have been payable by him under this Act if he had not died, the executor, administrator or other legal representative shall be liable only to the extent of the assets of the deceased in his hands.
+
+## Provision 19
+
+19. Certain dealers to collect and pay tax.- Notwithstanding anything contained in this Act, the Central Government, a State Government, a statutory body or a local authority shall in respect of any sale of goods effected by them be entitled to collect by way of tax any amount which a registered dealer effecting such sale would have been entitled to collect by way of tax under this Act and shall pay the tax so collected into the Government Treasury. 19-A. Deduction of tax at source (in case of works contract).-(1) Notwithstanding anything contained in this Act, the Central Government, or any State Government, or an industrial, commercial or trading undertaking of the Central Government or of any State, or any such undertaking in joint sector or any other industrial, commercial or trading undertaking or any other person or body as may be notified by the Commissioner from time to time or a local authority or a statutory body, shall deduct out of the amounts payable by them to a dealer in respect of works contracts of the nature specified in the Sixth Schedule executed for them in the State, an amount equivalent to the tax payable by such dealer under the Act.
+Provided that no such deduction shall be made if the amounts payable by them are in respect of sales of any goods, in the course of inter-State trade or commerce or, in the course of export out of the territory of India or, import into the territory of India or, outside the State.
+(2) The deduction under sub-section (1) shall be made by an authority on the basis of tax payable as calculated by the dealer.
+Provided that where it is found that the tax payable as calculated by any dealer was less than the tax payable for the works contract executed by more than fifteen per cent and being so informed, the authority shall make deduction out of any amounts payable subsequently based on the certificate issued by the assessing authority of the area or the assessing authority of the dealer on an application to be made by the authority or dealer which shall be disposed of by the assessing authority within ten days from the date of its receipt, failing which deduction shall be made as calculated by the dealer till issue of a certificate.
+(3) The authority making deduction under sub-section (1), shall send every month to the prescribed authority a statement in the prescribed form containing particulars of tax deducted during the preceding month and pay full amount of the tax so deducted by it within twenty days after the close of the preceding month in which such deductions were made and the amount so payable shall for the purposes of Section 13 be deemed to be an amount due under this Act:
+Provided that where default is made in complying with the provisions of this sub-section, the prescribed authority may, after such enquiry as it deems fit and after giving opportunity to the concerned authority of being heard, determine to the best of its judgment, the amount payable under this sub-section by such authority and the amount so determined shall be deemed to be an amount due under the Act for the purposes of Section 13.
+(4) If default is committed in the payment of tax deducted beyond ten days after the expiry of the period specified under sub-section (3), the authority making deductions under sub-section (1) shall pay, by way of penalty, a sum equal to the penalty specified under clause (ii) of sub-section (2) of Section 13 during the period in which such default is continued.
+(5) The authority making deduction under sub-section (1) shall furnish to the dealer from whom such deduction is made, a certificate obtained from the prescribed authority containing such particulars as may be prescribed.
+(6) Payment by way of deduction in accordance with sub-section (3), shall be without prejudice to any other mode of recovery of tax due under this Act from the dealer executing the works contract.
+(7) Where tax in respect of the works contract is remitted under sub-section
+(3), the tax payable by the dealer for any month, quarter or for the whole year, as the case may be in respect of such works contract shall be reduced by the amount of tax already remitted under the said sub-section:
+Provided that the burden of proving that the tax on such works contract has already been remitted and of establishing the exact quantum of tax so remitted shall be on the dealer claiming the reduction. 19-AA. Deduction of tax at source in other cases.- (1) Notwithstanding anything contained in this Act, the Government of Karnataka, and Zilla Panchayats shall deduct out of the amounts payable by them to a dealer in respect of the purchase of goods, other than Petrol and High Speed Diesel, made by them for their bona fide use, an amount at the rate of four per cent or at the rate applicable for the goods so purchased whichever is lower:
+Provided that,—
+(a) no such deductions shall be made if the amount payable to the dealer by the authorities mentioned in this sub-section is less than one thousand rupees; or
+(aa) x x x
+(aaa) no such deduction shall be made in respect of dealers as may be notified by the Commissioner from time to time. b) no amount shall be deducted under this sub-section, if any of the goods purchased by the authorities mentioned in this sub-section is not liable to tax either on account of said goods being exempt from tax or not liable to tax at the hands of the selling dealer on the ground that the said goods have been subjected to tax at the hands of the earlier seller, or if the tax payable by the selling dealer on any goods is deferred or exempted by the State Government in pursuance of its Industrial Policy and upon being so certified by the Assessing Authority of the area on an application made by the dealer, which shall be disposed of by the Assessing Authority within one month from the date of receipt, either by issue of certificate as aforesaid or by intimating to the dealer his in-eligibility to such a certificate, as the case may be;
+(2) The authority making deduction under sub-section (1), shall send every month to the prescribed authority a statement in the prescribed form containing particulars of tax deducted during the preceding month and pay full amount of the tax so deducted by it or a receipt from a Government Treasury for having remitted the tax so deducted by it within twenty days after the close of the preceding month in which such deductions were made and the amount so payable shall for the purposes of section 13 be deemed to be an amount due under this Act:
+Provided that where default is made in complying with the provisions of this sub-section, the prescribed authority may, after such enquiry as it deems fit and after giving an opportunity to the concerned authority of being heard, determine to the best of its judgment, the amount payable under this sub-section by such authority and the amount so determined shall be deemed to be an amount due under the Act for the purposes of section 13.
+(2A) If default is committed in the payment of tax deducted beyond ten days after the expiry of the period specified in sub-section (2), the authority making deductions under sub-section (1) shall pay by way of penalty a sum equal to the penalty specified under clause (ii) of sub-section (2) of section 13 during the period in which such default is continued.
+(3) The authority making deduction under sub-section (1) shall furnish to the dealer from whom such deduction is made, a certificate obtained from the prescribed authority containing such particulars as may be prescribed.
+(4) Payment by way of deduction in accordance with sub-section (1) shall be without prejudice to any other mode of recovery of tax due under this Act from the dealer effecting the sales to the authorities mentioned in sub-section (1).
+(5) Where tax in respect of the purchases is remitted under sub-section (2), the tax payable by the dealer for any month, quarter or for the whole year, as the case may be, in respect of such sales shall be reduced by the amount of tax already remitted under the said sub-section:
+Provided that the burden of proving that the tax on such sales has already been remitted and of establishing the exact quantum of tax so remitted shall be on the dealer claiming the reduction. 19-B. Power of Government to notify deferred payment of tax, etc., for sick industries and riot affected industries.- Notwithstanding anything contained in this Act or in the rules made thereunder, but subject to such conditions as may be specified, the State Government may, by notification issued prospectively or retrospectively, in respect of any industry which is declared by the State Government as riot affected industrial unit or any industry considered as a sick unit under the Sick Industrial Companies (Special Provision) Act, 1985, grant permission to pay in instalments the whole or any part of the tax payable by such unit for any period or defer payment of such tax. 19-C. Power of Government to notify exemption of tax or deferred payment of tax for new industries.- (1) The Government may, in such circumstances and subject to such conditions as may be prescribed, by notification defer payment by any new industrial unit of the whole or any part of the tax payable in respect of any period or exempt the whole or any part of the tax payable by a new industrial unit in respect of any period.
+Provided that notwithstanding anything contained in this Act or in the rules made thereunder but subject to such conditions as the State Government may, by general or special order specify, where a dealer to whom incentives by way of deferment offered by the State Government in its orders issued from time to time has been granted by virtue of eligibility certificate and where liability equal to the amount of any such tax payable by such dealer has been created as loan by the Department of Industries and Commerce. Government of Karnataka, then such tax shall be deemed, in public interest, to have been paid.
+(2) Notwithstanding anything contained in this Act, the deferred payment of tax under sub-section (1) shall not attract penalty under clause
+(ii) of sub-section (2) of section 13, provided the conditions laid down for payment of the tax deferred are satisfied.
+Explanation.— For the purpose of this section, `New Industrial unit' shall not include a new industrial unit which uses trade mark or the brand name of any product of an existing industrial unit, but includes,—
+(i) an industrial unit undertaking investment in expansion, diversification or modernisation;
+(ii) an Oil Company marketing products manufactured in the State by another Oil Company, the latter being a new industrial unit.
+CHAPTER VI appeal and revision
+
+## Provision 20
+
+20. Appeals.- (1) Any person objecting to an order affecting him passed under the provisions of this Act by,-
+(i) a Commercial Tax Officer, may appeal to the Deputy Commissioner; and
+(ii) an Assistant Commissioner of Commercial Taxes or a Deputy Commissioner, may appeal to the Joint Commissioner.”
+Provided that any appeal preferred against the orders of the Commercial Tax Officer and pending before the date of commencement of this Act shall stand transferred to the Deputy Commissioner.
+(2) The appeal shall be preferred within thirty days,—
+(i) in respect of an order of assessment, from the date on which the notice of assessment was served on the appellant, and
+(ii) in respect of any other order, from the date on which the order was communicated to the appellant:
+Provided that the appellate authority may admit an appeal preferred after the period of thirty days aforesaid, but within a further period of one hundred and eighty days if it is satisfied that the appellant had sufficient cause for not preferring the appeal within that period.
+(3) (a) No appeal against an order of assessment shall be entertained by the appellate authority unless it is accompanied by satisfactory proof of the payment of the tax and penalty not disputed in the appeal.
+(b) Notwithstanding that an appeal has been preferred under sub-section
+(1), the tax or other amount shall be paid in accordance with the order against which the appeal has been preferred:
+Provided that the appellate authority may, in its discretion, stay payment of one half of tax, if the appellant makes payment of the other half of the tax along with the prescribed form of appeal.
+Provided further that where any application made by an applicant for staying proceedings of recovery of any tax or other amount has not been disposed of by the Appellate Authority within a period of thirty days from the date of such application, it shall be deemed that the Appellate Authority has made an order staying proceedings of recovery of such tax or other amount subject to payment of one half of the tax disputed and furnishing of sufficient security to the satisfaction of the assessing authority in regard to the other half of such tax or amount within a further period of fifteen days.
+Provided also that where an order staying proceedings of recovery of any tax or other amount is made in any proceedings relating to an appeal under sub-section (1), the Appellate Authority shall dispose of the appeal within a period of one hundred twenty days from the date of such order.
+Provided also that if such appeal is not so disposed of within the period specified in the third proviso, the order of stay shall stand vacated after the expiry of the said period and the Appellate Authority shall not make any further order staying proceedings of recovery of the said tax or other amount.
+(4) The appeal shall be in the prescribed form and shall be verified in the prescribed manner.
+(5) In disposing of an appeal, the appellate authority may, after giving the appellant a reasonable opportunity of being heard,—
+(a) in the case of an order of assessment or penalty,—
+(i) confirm, reduce, x x x or annul the assessment or penalty or both;
+(ia) enhance the assessment including any part thereof whether or not such part is objected to in the appeal;
+(ii) xxx
+Provided that the appellate authority shall not set aside any order of assessment or any other order and direct the assessing authority or other authority to make a fresh assessment or to make a fresh order.
+Provided further that the appellate authority shall pass an order disposing of an appeal, within a period of thirty days from the date on which the hearing of the case was concluded and where it is not practicable so to do on the ground of the exceptional and extraordinary circumstances of the case, the appellate authority shall fix a future date for passing the order, and such day shall not be a day beyond sixty days from the date on which the hearing of the case was concluded, and due notice of the day so fixed shall be given to the appellant.
+(iii) pass such other orders as it may think fit; and
+(b) in the case of any other order, confirm, cancel or vary such order.
+(6) Every order passed on appeal under this section shall subject to the provisions of sections 22 to 24 and section 25-A, be final.
+
+## Provision 21
+
+21. Revisional powers of x x x Joint Commissioners.- (1) x x x
+(2) The Joint Commissioner may of his own motion call for and examine the record of any order passed or proceeding recorded under the provisions of this Act by a any officer not above the rank of Deputy Commissioner x x x, for the purpose of satisfying himself as to the legality or propriety of such order or as to the regularity of such proceeding in so far as it is prejudicial to the interests of the revenue and pass such order with respect thereto as he thinks fit. Proviso xxx
+(3) In relation to an order of assessment passed under this Act, the power under sub-sections (1) and (2) shall be exercisable only within a period of four years from the date on which the order was passed.
+(4) No order shall be passed under sub-section (1) or sub-section (2) enhancing any assessment, unless an opportunity has been given to the assessee to show cause against the proposed enhancement.
+(5) The power under this section shall not be exercisable in respect of matters subjected to appeal under section 20.
+(6) Every order passed in revision under this section shall subject to the provisions of sections 22 to 24 and 25-A, be final.
+Explanation.—For the purposes of this section, `record' shall include all records relating to any proceedings under this Act available at the time of examination by x x x the Joint Commissioner. 21-A. Deferment of refund in certain cases.- Where any amount is refundable to any person by an order passed under sections 20, 21 or 22-A, such refund shall not be made within the period stipulated for filing of an appeal against such order under section 22 or section 24 has expired.
+
+## Provision 24
+
+24. Appeal to High Court.- (1) Any assessee objecting to an order passed by the Commissioner or the Additional Commissioner x x x under section 22A or a dealer aggrieved by the order of the Authority under section 4 may appeal to the High Court within sixty days from the date on which the order was communicated to him:
+Provided that the High Court may admit an appeal preferred after the period of sixty days aforesaid, if it is satisfied that the assessee had sufficient cause for not preferring the appeal within that period.
+(2) The appeal shall be in the prescribed form, shall be verified in the prescribed manner, and shall be accompanied by a fee of five hundred rupees.
+(3) The High Court shall, after giving both parties to the appeal a reasonable opportunity of being heard, pass such order thereon as it thinks fit.
+(4) The provisions of sub-sections (6) to (8) of section 23, shall apply in relation to appeals preferred under sub-section (1) as they apply in relation to petitions preferred under sub-section (1) of section 23. 24-A. Objections to Jurisdiction.- No objection as to the territorial or pecuniary jurisdiction of any assessing authority shall be entertained or allowed by any Court, Tribunal or Authority in an appeal or revision, unless such objection was taken before the assessing authority at the earliest possible opportunity.
+
+## Provision 25
+
+25. Petitions, applications and appeals to High Court to be heard by a Bench of not less than two Judges.- Every Petition, application or appeal preferred to the High Court under section 23 or 24 shall be heard by a bench of not less than two Judges, and in respect of such petition, application or appeal, the provisions of section 98 of the Code of Civil Procedure, 1908 (Central Act V of 1908), shall, so far as may be, apply.
+CHAPTER VII Miscellaneous
+
+## Provision 25A
+
+25A. Rectification of mistakes.- (1) With a view to rectifying any mistake apparent from the record, the assessing authority, appellate authority or revising authority, may, at any time, within five years from the date of an order passed by it, amend such order:
+Provided that an amendment which has the effect of enhancing an assessment or otherwise increasing the liability of the assessee shall not be made unless the assessing authority, appellate authority or revising authority, as the case may be, has given notice to the assessee of its intention to do so and has allowed the assessee a reasonable opportunity of being heard.
+Provided further that where an application is made by an assessee for rectification of any mistake in an order, as being apparent from the record and, such application has not been rejected by the assessing authority within sixty days from the date of receipt of the application, the order shall be deemed to have been amended rectifying such mistake.
+(2) Where an order has been considered and decided in any proceedings by way of appeal or revision relating to an order referred to in sub-section (1), the authority passing such order may, notwithstanding anything contained in any law for the time being in force, amend the order under that sub-section in relation to any matter other than the matter which has been so considered and decided.
+(3) An order passed under sub-section (1), shall be deemed to be an order passed under the same provision of law under which the original order, the mistake in which was rectified, has been passed. 25-B. Levy of tax on Sugarcane.- (1) Notwithstanding anything contained in section 5 there shall be levied and collected a tax on the last purchase of sugarcane in the State at the rate of,—
+(i) rupees sixty five per tonne, when purchased by a manufacturer of sugar (including khandasari sugar) whose rate of recovery of sugar exceeds
+10. 5 percent;
+(ii) rupees fifty per tonne, when purchased by a manufacturer of sugar (including khandasari sugar) whose rate of recovery of sugar does not exceed 10.5 percent.
+(2) In addition to the tax payable under sub-section (1) there shall be levied and collected each year by way of cess for the purpose of improvement of roads in sugarcane growing areas reserved for any factory, a tax at the rate of rupees ten per tonne on the purchase of sugarcane by manufacturers of sugar (including khandasari sugar).
+(3) Every person liable to pay tax under sub-section (1) and cess under sub-section (2) shall furnish such return or returns in such manner and within such period as may be prescribed.
+Provided that the specified class of dealers as may be notified by the Commissioner shall submit the return in the prescribed form, electronically through internet in the manner specified in the said notification.
+(4) Every purchaser shall pay in advance every month the tax payable under sub-section (1) and cess payable under sub-section (2) on the quantity of sugarcane purchased by him during the preceding month.
+Provided that the specified class of dealers as may be notified by the Commissioner shall pay the tax payable under sub-section (1) and cess payable under sub-section(2), by electronic remittance through internet in the manner specified in the said notification.
+(5) The provisions of this Act relating to assessment, payment, recovery, appeal and revision, and refund and exemption shall mutatis mutandis apply in respect of tax and cess payable under this section.
+
+## Provision 26
+
+26. Accounts to be maintained by dealers.- (1) Every person registered or licensed under this Act and every dealer or other person liable to get himself registered under this Act shall keep and maintain true and correct accounts and such other records as may be prescribed in Kannada or English or Hindi or Marathi or in such other language as the State Government may by notification specify, relating to his business, showing such particulars as may be prescribed, and such particulars may be different for different classes of persons or dealers; and in case the accounts maintained in the ordinary course, do not show the same in an intelligible form, he shall maintain a true and correct account in such form as may be prescribed in this behalf: Proviso x x x
+(2) The Commissioner may, subject to such conditions or restrictions as may be prescribed in this behalf, by notice in writing direct any dealer or by notifications direct any class of dealers to maintain accounts and records showing the details regarding their purchases, sales or deliveries of goods in such form and in such manner as may be specified by him. 26-A. Audit of account.- Every dealer whose total turnover in a year exceeds fifty lakh rupees shall get his accounts audited by a Chartered Accountant or a Sales Tax Practitioner subject to the prescribed limits and shall submit to the assessing authority a copy of the audited statement of accounts and certificates in the prescribed manner.
+
+## Provision 27
+
+27. Certain dealers to issue and obtain Bill or Cash Memorandum.-
+(1) Every dealer whose turnover exceeds fifty thousand rupees in any year shall, in respect of all goods sold by him, issue a bill or a cash memorandum to the purchaser, signed and dated by him or his servant, manager, or agent showing such particulars as may be prescribed and shall keep the counterfoil or duplicate of such bill or cash memorandum duly signed and dated and preserve it for a period of not less than five years from such date.
+Provided that, unless the purchaser so requires, it shall not be necessary for a dealer to issue a bill or cash memorandum in respect of a transaction whose total value does not exceed one hundred rupees in each case but the dealer shall, in respect of all such transactions, prepare at the close of each day, a consolidated bill or cash memorandum and include them in his books of accounts and statements or returns in accordance with the provisions of this Act.
+(1A) Every dealer who purchases goods from another dealer shall obtain a bill or cash memorandum in respect of a transaction whose total value exceeds one hundred rupees in each case.
+(2) Any person who contravenes the provisions of sub-section (1) or sub-section (1A) shall, on conviction, be punishable with a fine equal to double the amount of the bill or the cash memorandum in respect of which such contravention has occurred or one thousand rupees whichever is more.
+
+## Provision 28
+
+28. Powers to order production of accounts and powers of entry, inspection and seizure.- (1) Any officer empowered by the State Government or the Commissioner in this behalf, may for the purpose of this Act, require any dealer carrying on business in any kind of goods or a miller, whether he is a dealer or not to produce before him the accounts and other documents, and to furnish any information relating to the stocks of goods of, or purchases, sales and deliveries of goods by, the dealer and also any other information relating to his business.
+(2) (i) All accounts and registers maintained by dealers in the ordinary course of their business and documents relating to the stock of goods of, or purchases, sales and deliveries of goods by any dealer, computer hardware and software used for data inputting, processing and storage, of all such information the goods in their possession and their offices, shops, godowns, vessels, receptacles or vehicles, shall be open to inspection at all reasonable times by the officer empowered under sub-section (1).
+(ii) For the purpose of inspection referred to in clause (i), any such officer shall have power to enter and search any office, shop, godown, vessel, receptacle, vehicle or any other place of business or any building or place where such officer has reason to believe that the dealer keeps, or is for the time being keeping, any accounts, registers or documents of his business:
+Provided that no residential accommodation (not being a place of business-cum-residence) shall be entered into and searched by such officer except on the authority of a search warrant issued by a Magistrate having jurisdiction over the area, and all searches under this sub-section shall, so far as may be, be made in accordance with the provisions of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
+(iii) The power conferred by sub-clause (ii) shall also include,—
+(a) the power to seal any box or receptacle, godown or building or any part of the godown or building in which accounts or taxable goods are suspected to be kept or stored, where the owner or the person incharge of the business or any other person in occupation either leaves the premises or is not available or fails or refuses to open any box or receptacle, godown or building or any part of the godown or building when called upon to do so.
+(b) the power to break open the receptacle, godown or building or part of the godown or building where the owner or the person in-charge of the business or the person in occupation leaves the premises or, after an opportunity having been given to him to do so, fails to open the receptacle, godown or building or part of the godown or building. The officer acting under this sub-clause shall prepare a list of the goods and documents found therein.
+(2A) No person shall tamper with any seal put under clause (iii) of sub-section (2).
+(3) If any such officer has reason to suspect that any dealer is attempting to evade the payment of any tax, fee or other amount due from him under this Act, he may, for reasons to be recorded in writing, seize such accounts, registers, records computer hardware and software or other documents of the dealer as he may consider necessary, and shall give the dealer a receipt for the same. The accounts, registers, records computer hardware and software and documents, so seized shall be retained by such officer only for so long as may be necessary for their examination and for any inquiry or proceeding under this Act:
+Provided that accounts, registers, records computer hardware and software and other documents so seized shall not be retained by such officer for a period exceeding one hundred eighty days from the date of seizure, unless the reasons for retaining the same beyond the said period are recorded by him, in writing and the approval of the next higher authority is obtained and such approval in any case shall not be for more than sixty days at a time. (3-A). (i) If any such officer empowered to enter into such office, shop, godown or any other place of business or any building or place where the dealer or miller keeps his stocks, has reason to believe that such dealer or miller is attempting to evade payment of any tax either on his own or in collusion with owner of the goods, he may direct the dealer or miller or the person-in-charge of such office, shop, godown or any other place of business or any building or place where the dealer or miller keeps his stocks, to produce the details regarding the ownership of the goods so stocked and that after verification of the said information if he is of the opinion that further verification is necessary with respect to the accuracy of the particulars furnished in the documents produced, he may verify the particulars himself or, if it is necessary, cause it to be verified by referring the matter to any other officer and if such verification is not likely to be completed within a reasonable time, he may direct in writing the dealer or miller or the person-in-charge of the office, shop, godown or any other place of business or any building or place where the dealer or miller keeps his stocks, not to deliver such goods until permitted to do so by him or such other officer to whom the matter is referred for verification.
+Provided that the officer shall order for detention of such quantity of goods as in his opinion would be equivalent to three times the amount of tax leviable on such goods.
+(ii) The verification under clause (i) shall be completed within a period of one month from the date of direction issued under clause (i). Where such verification is not completed within the aforesaid period, the officer who has issued such direction, or the officer to whom the matter is referred for verification, as the case may be, shall obtain the permission in writing of the next higher authority to extend such period for completion of the verification, however such extension shall not be permitted for a period exceeding fifteen days at a time.
+(iii) Where such officer or other officer to whom the matter is referred under clause (i), upon such verification is of the opinion that the particulars furnished are incorrect, he may proceed against such goods in the custody of the dealer or miller in accordance with clause (iv).
+(iv) If the empowered officer or the officer to whom the matter is referred under clause (i), upon such verification is of the opinion that the particulars furnished at the time of verification are incorrect and incomplete for which sufficient cause is not furnished, he may levy a penalty which shall not be less than double the amount of tax leviable in respect of the goods stocked,
+(a) xxx
+(b) xxx
+Provided that before levying penalty under this clause, the officer shall give the dealer or miller or person-in-charge of the office, shop, godown or any other place of business or any building or place where the dealer or miller keeps his stocks, a reasonable opportunity of being heard.
+(v) Where the penalty levied under clause (iv) is not paid, the dealer or miller or person-in-charge of the office, shop, godown or any other place of business or any building or place where the dealer or miller keeps his stocks, shall jointly and severally be liable to pay such penalty and such amount of penalty shall for the purposes of section 13 be deemed to be an amount due under the Act.
+(vi) Any person aggrieved by the levy of penalty under clause (iv) may, appeal within thirty days from the date on which the notice of penalty was served on the person to the appellate Joint Commissioner:
+(a), (b) x x x
+Provided that where the person aggrieved is a dealer registered under the Act, such person may appeal to the appropriate appellate authority of the area in which he is registered.
+(vii) Such appeal shall be dealt with as if it were an appeal filed under section 20 and all the provisions of the said section shall mutatis mutandis apply to such appeal;
+(4) x x x
+(5) It shall be open to the State Government to authorise different classes of officers for the purpose of taking action under sub-section (1) or sub-section (2).
+(6) Where such officer, upon examining the accounts registers, records, or other documents seized under sub-section (3), has reason to believe that in respect of any year, the dealer has,-
+(i) either failed to declare the whole or part of the turnovers recorded in such accounts, registers, records or other documents in the return or the statements submitted in Form-3; or
+(ii) failed to account for any turnover in the accounts, registers, records or other documents maintained in the regular course of his business, where the return or the statement in Form-3 is not submitted; or
+(iii) claimed exemption on the turnovers liable to tax in the return or the statements submitted in Form-3; or
+(iv) admitted to pay a lower rate of tax than that applicable under this Act on the turnovers declared in the return or the statements submitted in Form-3, he may, notwithstanding anything contained in section 12, 12-A or 12-B or that the year to which such turnover relates to has come to an end and without prejudice to the imposition of such tax or penalty or both in the assessment or re-assessment, as the case may be, that may be completed by the assessing authority for that year under the said sections, provisionally assess such turnovers to tax recording reasons for such assessment:
+Provided that before taking action under this sub-section, the officer shall obtain permission in writing of the Joint Commissioner or the Commissioner:
+Provided further that before taking action under this sub-section, the dealer shall be given a reasonable opportunity of showing cause against such assessment:
+Provided also that no provisional assessment under this section for any year shall be made if assessment or re-assessment for that year cannot be made under any of the provisions of this Act.
+Provided also that no provisional assessment under this Section shall be made in the case of any dealer after one hundred and eighty days from the date of seizure of accounts, registers, records and documents under sub-section (3).
+Provided also that the officer taking action under this sub-section shall not be below the rank of the assessing authority of the dealer
+(7) Such officer shall proceed to recover the tax assessed and send a copy of the provisional assessment order to the assessing authority concerned along with such documents as may be necessary, whereupon the assessing authority shall complete the assessment or re-assessment, as the case may be, and impose tax or penalty or both for the year to which such provisional assessment relates on the basis of such materials as are before him.
+(8) The tax payable under sub-section (6) for any year shall be subject to such adjustments as may be necessary on the completion of final assessment by the assessing authority under section 12 or re-assessment under section 12-A for that year.
+(9) The provisions of this Act and the rules made thereunder relating to assessment, payment and recovery of tax and appeal, shall mutatis mutandis apply in respect of the tax assessed provisionally under this section. 28-A. Establishment of checkpost or barrier and inspection of goods while in transit.- (1) If the State Government or the Commissioner consider it necessary that with a view to prevent or check evasion of tax under this Act in any place or places in the State, it is necessary so to do, they may, by notification, direct the establishment of a check post or the erection of a barrier, or both, at such place or places as may be notified.
+(2) The owner or person in charge of a goods vehicle or boat shall,-
+(a) carry with him a goods vehicle record, a trip sheet or a log book, as the case may be; and
+(b) carry with him a bill of sale or a delivery note obtained from the prescribed authority or such other documents containing such particulars as may be prescribed, in respect of the goods other than those mentioned in sub-clause (c) carried in the goods vehicle or boat; and
+(c) carry with him in addition to a bill of sale, a delivery note obtained from such authority containing such particulars as may be prescribed, if the goods carried in the goods vehicle or boat are arecanut, cardamom, cashew, coconut, coffee, copra, cotton, edible oil including vanaspathi, iron and steel, liquor, oil seeds, pepper, rectified spirit, rubber, timber or or such other goods as may be notified by the Commissioner; and
+(d) report at the first check-post or barrier situated on the route ordinarily taken from the place in the State, from which the movement of the goods commences, to its destination and produce the documents referred to in clauses (b) and (c) before any officer-in-charge of check post or barrier or any other officer as may be empowered by the State Government in this behalf and obtain seal of such officer affixed thereon, and in respect of a bill of sale, shall give one copy there of and in respect of a delivery note, shall give a copy marked as original, to such officer and carry and retain with him the other copy until termination of movement of the goods; and
+(e) on entering the State limits, report at the first situate check post or barrier and on leaving the State limits report at the last situate check post or barrier and shall give a declaration containing such particulars as may be prescribed in respect of the goods carried in the goods vehicle or boat, before any officer incharge of the check-post or barrier or any other officer as may be empowered by the State Government in this behalf.
+Provided that where the total turnover of the owner or consignor of the goods excluding such goods as may be notified by the Commissioner, for any year as declared in the return for such period is not less than fifty lakh rupees, or where the goods are carried within the limits of a revenue district not as a result of sale, the delivery note shall be the one in the prescribed form permitted to be so issued by him.
+(3) At every checkpost or barrier, or at any other place when so required by any officer empowered by the State Government in this behalf, the driver or any other person-in-charge of a goods vehicle or boat shall stop the vehicle or boat, as the case may be, and keep it stationary as long as may be required by the officer-in-charge of the check post or barrier or the officer empowered as aforesaid, to examine the contents in the vehicle or boat and inspect all records relating to the goods carried, which are in the possession of such driver or other person-in-charge, who shall, if so required, give his name and address and the name and address of the owner of the vehicle or boat.
+Provided that where any goods vehicle is intercepted by the officer empowered at any place other than a checkpost or barrier, such officer may, if he deems it necessary, direct the owner or person incharge of the goods vehicle to take it to the nearest checkpost or police station and such owner or person-in-charge of goods vehicle shall comply with such direction.
+Explanation.— For purposes of sub-sections (2) and (3), the officer-in-charge of checkpost or barrier shall be an officer not below the rank of an Commercial Tax Officer and not higher in rank than an Joint Commissioner of Commercial Taxes, and any other officer not below the rank of a Commercial Tax Inspector as may be empowered by the Commissioner.
+(3A) (i) Where goods are delivered to a carrier or other bailee for transmission, the movement of the goods shall be deemed to commence at the time of such delivery and terminate at the time when delivery is taken from such carrier or bailee. Where before delivery is taken from him a carrier or bailee to whom goods are delivered for transmission, keeps the said goods in any office, shop, godown, vessel, receptacle, vehicle or any other place of business or any building or place, any officer empowered to exercise the powers under sub-section (3) shall have power to enter into and search such office, shop, godown, vessel, receptacle, vehicle or other place of business or building or place, and to examine the goods and inspect all records relating to such goods. The carrier or bailee or the person-in-charge of the goods and records shall give all facilities for such examination or inspection and shall, if so required, produce the bill of sale or delivery note or other documents referred to in sub-section (2) and give a declaration containing such particulars as may be prescribed regarding the goods and give his name and address and the name and address of the carrier or the bailee and the consignee.
+(ii) The power conferred by clause (i) shall also include,-a) the power to seal any box or receptacle, godown or building or any part of the godown or building in which accounts or taxable goods are suspected to be kept or stored, where the carrier or bailee or person-in-charge of the place of business either leaves the premises or is not available or fails or refuses to open any box or receptacle, godown or building or any part of the godown or building when called upon to do so. b) the power to break open the receptacle, godown or building or part of the godown or building where the carrier or bailee or the person-in-charge of the place of business leaves the premises or, after an opportunity having been given to him to do so, fails to open the receptacle, godown or building or part of the godown or building and the officer acting under this sub-clause shall prepare a list of the goods and documents found therein. (3AA) (i) If any officer empowered to enter into and search any office, shop, godown, vessel, receptacle, vehicle or any other place of business or any building or place where a carrier or bailee keeps the goods delivered to him for transmission, has reason to suspect that such carrier or bailee has colluded with the owner of the goods in evading payment of any tax, he may for reasons to be recorded in writing, seize accounts, registers, records or other documents of the bailee or carrier as he may consider necessary and shall give a receipt for the same. The accounts, registers, records and other documents so seized shall be retained by such officer only for so long as may be necessary for their examination and for any inquiry or proceeding under this Act:
+Provided that all searches and seizures under sub-section (3-A) or (3-AA) shall, so far as may be, made in accordance with the provisions of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974):
+Provided further that accounts, registers, records and other documents so seized shall not be retained by such officer for a period exceeding one hundred eighty days from the date of seizure, unless the reasons for retaining the same beyond the said period are recorded by him in writing and the approval of the next higher authority is obtained and such approval in any case shall not be for more than sixty days at a time.
+(ii) Where such officer, upon examining the accounts registers, records or other documents seized under clause (i) has reason to believe that any dealer has attempted to evade payment of any tax, he may assess such dealer to tax provisionally in accordance with sub-sections (6), (7), (8) and
+(9) of section 28 wherever they apply. (3-AB) No person shall tamper with any seal put under clause (ii) of sub-section (3-A).
+(3B) Where the officer-in-charge of the checkpost, or barrier, or the officer empowered as aforesaid on interception of the goods vehicle or inspection of any godown, is of the opinion that further verification is necessary with respect to either accuracy of the particulars furnished in the documents accompanying the goods under transport or in transit, or as to the sufficiency and the cause adduced in respect of any contravention of sub-section (2), he may verify the particulars himself or if it is necessary cause it to be verified by referring the matter to any other officer and if such verification is not likely to be completed within a reasonable time, he may direct in writing the carrier or the person-in-charge of the goods vehicle or the godown not to deliver the goods until permitted to do so by him or such other officer to whom the matter is referred for verification and allow the intercepted vehicle, if any, to pass through.
+(3C) The verification under sub-section (3B) shall be completed within a period of fifteen days from the date of the direction issued under that sub-section and where such verification cannot be completed within the aforesaid period the officer who has issued such direction, or, as the case may be, the officer to whom the matter is referred for verification shall obtain the permission in writing of the next higher authority to extend such period for completion of the verification, so however such extension shall not be permitted for a period exceeding fifteen days at a time.
+(3D) Where such officer or other officer to whom the matter is referred, upon such verification is of the opinion that there is a noncompliance with sub-section (2), punishable under sub-section (4), he may, proceed against such goods in the custody of the carrier, or the person-in-charge of vehicle or the godown in accordance with subsections (4), x x x and (6) of this section.
+(3E) Where the officer-in-charge of the checkpost or any empowered officer has issued a notice for contravention of any of the provisions of this section, further proceedings in pursuance to such notice may, subject to such conditions and in such manner as may be prescribed, be continued by any other officer empowered by the Commissioner in this behalf, from the stage at which it is pending.
+(4) The officer-in-charge of a checkpost or a barrier or any other officer not below the rank of a Commercial Tax Inspector and not higher in rank than a Deputy Commissioner of Commercial Taxes in respect of any contravention of, or non-compliance with the provisions of sub-section (2) or (3) or (3A) or
+(3B), for which sufficient cause is not furnished, levy a penalty, which,-
+(a) shall not be less than the amount of tax leviable but shall not exceed one and half of the amount of tax leviable in respect of the goods under transport in contravention of clause (d) or (e) of sub-section (2), if a dealer registered under the Act accepts that he is the consignor or consignee of the goods,
+(b) in cases other than those falling under clause (a), shall not be less than double the amount of tax leviable but shall not exceed three times the amount of tax leviable in respect of the goods under transport.
+Provided that,—
+(i) Where the amount of penalty leviable is more than the value of the goods, the amount of penalty leviable shall be restricted to such value;
+(ii) xxx
+(iii) in respect of contravention of sub-section (3-B), where the penalty levied is not paid, the carrier or bailee or person-in-charge of the goods vehicle shall jointly and severally be liable to pay such penalty and such amount of penalty shall for the purpose of section 13 be deemed to be an amount due under the Act;
+(iv) before levying any penalty under this sub-section, the officer shall give the person-in-charge of the goods vehicle or boat or carrier, or bailee, or a dealer registered under the Act, as the case may be, a reasonable opportunity of being heard.
+Explanation.—Where the destination of the goods to be delivered in the State is not less than one hundred kilometers, from the checkpost or barrier or any other place at which the goods vehicle or boat is intercepted, reasonable opportunity of being heard shall be a period of not less than ten days.
+(5) x x x
+(6) (a) Where the penalty levied is not paid, the officer levying the penalty shall have power to take possession of so much of the goods as in his opinion would be sufficient to meet the amount of penalty levied and retain the same with him until the penalty levied is paid or for ten days, whichever is earlier:
+Provided that where it is not practicable to take possession of only so much of the goods as would be sufficient to meet the amount of penalty levied for the reason that the goods vehicle is a tanker carrying goods in liquid or gaseous form or that the goods is a single unit not separable into any part or parts thereof, the officer levying the penalty shall have power to take possession of the goods vehicle or the entire goods, as the case may be, and retain the same with him until the penalty levied is paid or for ten days, whichever is earlier.
+(b) After the expiry of the period of ten days, if the penalty is not paid the officer shall dispose of the goods in public auction and adjust the sale proceeds towards penalty. If the sale proceeds are more than the penalty, the excess amount shall, after deducting the charges incurred by the State, be refunded in the manner prescribed:
+Provided that before taking possession or within ten days after taking possession of the goods or the goods vehicle, if the owner or person in-charge of the goods vehicle or the dealer registered under the Act, makes payment of penalty levied, the officer taking such possession shall forthwith return the goods or the goods vehicle to the person making such payment.:
+Provided further that in the case of perishable goods, the officer may dispose of the same before the expiry of the period of ten days, if in his opinion such disposal is necessary.
+(6A) x x x
+(7) (a) The person aggrieved by the levy of penalty under this section may, appeal within thirty days from the date on which the notice of penalty was served on the person,-
+(i) to the Appellate Joint Commissioner of Commercial Taxes of the area, if the levy made is by a Deputy Commissioner of Commercial Taxes or by an Assistant Commissioner of Commercial Taxes; and
+(ii) in other cases to the Appellate Deputy Commissioner of the area concerned.
+Provided that where the person aggrieved is a dealer registered under the Act, such person may appeal to the appropriate appellate authority of the area in which he is registered.
+Provided further that where an order staying proceedings of recovery of any penalty levied is made in any order relating to an appeal, the Appellate Authority shall dispose of such appeal within a period of ninety days from the date of such order and, if such appeal is not so disposed of within the said specified period, the order of stay hall stand vacated after the expiry of the said period.
+Provided also that where an appeal made to the Appellate Joint Commissioner under this clause prior to the date of the Karnataka Taxation Laws (Amendment) Act, 2002 in respect of any matter for which an appeal lies to the Deputy Commissioner after such date is pending on such date it shall stand transferred to the concerned Appellate Deputy Commissioner who shall dispose of the same as if such appeal was made to him.
+(b) Such appeal shall be dealt with as if it were an appeal filed under section 20 and all the provisions of the said section shall mutatis mutandis apply to such appeal. 28-AA. Transit of goods by road through the State and issue of transit pass.- (1) Where a vehicle is carrying goods taxable under this Act,-
+(a) from any place outside the State and bound for any place outside the State and passes through this State; or
+(b) and which goods are imported into the State from any place outside the country and such goods are being carried to any place outside the State, the driver or any other person-in-charge of such vehicle shall furnish the necessary information and obtain a transit pass in duplicate containing such particulars as may be prescribed from the officer-in-charge of the first checkpost or barrier after his entry into the State or after movement has commenced from the State as the case may be, or from the officer empowered for the purposes of sub-section (3) or section 28-A, upon interception of the goods vehicle after its entry into the State ot after movement has commenced as the case may be.
+(2) The driver or the person-in-charge of the vehicle shall deliver within the stipulated time a copy of the transit pass obtained under sub-section (1) to the officer-in-charge at the last checkpost or barrier before his exit from the State.
+(3) If for any reason, the goods carried in a goods vehicle are, after entry into the State or after commencement of movement, as the case may be, not moved out of the State within the time stipulated in the transit pass, the owner of the goods vehicle shall furnish to the officer empowered in this behalf the reasons for such delay and other particulars, if any, thereof and such officer shall after due enquiry extend the time of exist by suitably amending the transit pass:
+Provided that where the goods carried by a vehicle are, after their entry into the State or after commencement of movement, as the case may be, transported outside the State by any other vehicle or conveyance, the onus of proving that the goods have actually moved out of the State shall be on the owner of the vehicle who originally brought the goods into the State.
+(4) If the driver or any other person-in-charge of the vehicle does not comply with sub-section (2), it shall be presumed that the goods carried thereby have been sold within the State by the owner of the vehicle and shall, notwithstanding anything contained in sub-section (5) of section 5, be assessed to tax by the officer empowered in this behalf in the prescribed manner.
+(5) If the owner of the vehicle having obtained the transit pass as provided under sub-section (1) fails to deliver the same as provided under sub-section (2), he shall be liable to pay by way of penalty a sum not exceeding double the amount of tax leviable on the goods transported.
+(6) The amount of tax and the penalty levied under this section shall be recovered in the prescribed manner.
+(7) Where the owner of the vehicle who is assessed to tax under sub-section (4), is carrying after such assessment, any goods taxable under this Act in a goods vehicle from any place outside the State or movement from within the State, as the case may be and bound for any other place outside the State and is passing through the State, the prescribed authority may demand from such owner an amount equivalent to two times the tax leviable on such goods under this Act as security.
+(8) The prescribed authority after being satisfied that the goods carried in the goods vehicle in respect of which the security amount under sub-section
+(7) was collected, has passed through the State, shall refund such security amount to the owner.
+(9) The prescribed authority may by an order adjust the whole or any part of security amount towards any amount of tax or penalty payable under this section by such owner.
+Explanation.— In case where a vehicle owned by a person is hired for transportation of goods by some other person including a transporting or any other similar agency, both the persons shall for the purposes of this Section, be deemed to be the owner of the vehicle, and shall be jointly and severally liable to pay any amount of tax or penalty payable.
+
+## Provision 28AAA
+
+28AAA. Power to purchase in case of undervaluation of goods to evade tax.- (1) Where in respect of goods liable to tax under this Act, carried in a goods vehicle or boat or held in stock by any dealer or on his behalf by any other person, or held in custody of any transporter, the assessing authority or any officer empowered under sections 28 or 28-A, has reason to believe that the value shown in the document accompanying the goods in transit or the purchase invoice, is lower than the prevailing market price or fair market value or MRP by a difference of thirty percent or more, such authority or officers, for reasons to be recorded in writing, may purchase such goods.
+(2) The power under sub-section (1) shall not be exercisable unless the person or dealer being dispossessed of such goods, is afforded reasonable opportunity of being heard.
+(3) The price payable for purchase of such goods shall be the total price as mentioned in the Invoice, Challan, Delivery Note, Stock Transfer Memo, or any other related document plus the cost of transportation of the goods incurred upto the time of purchase, if any.
+(4) In determining whether or not the price shown in the Invoice, Challan, Delivery Note, Stock Transfers Memo, or any other related document involves undervaluation, in the case of owner of the goods other than an owner carrying on business in packaged goods, the authority exercising the power under sub-section (1) shall apply the prevailing market price or fair market value and in the case of an owner carrying on business in packaged goods, shall apply the Maximum Retail Price.
+(5) Any person objecting to an order affecting him under this section by,-
+(i) any officer below the rank of Joint Commissioner may appeal to the Joint Commissioner;
+(ii) a Joint Commissioner of Commercial Taxes, may appeal to the Appellate Tribunal.
+(6) Such appeal shall be dealt with as if it were an appeal filed under section 20 or section 22, as the case may be, and all the provisions of that section shall mutatis mutandis apply to such appeal.
+(7) The authority or officer purchasing goods in exercise of the powers of sub-section (1) subject to provisions of sub-section (6), shall dispose of the goods in public auction within thirty days from the date of such purchase and for value not less than the price paid to the owner of the goods. The sale proceeds so realised should forthwith be paid into the Government Treasury.
+Explanation.—For the purpose of this section,—
+(i) `Prevailing market price' shall mean the published wholesale price in force in the market at about the time proceedings are taken to purchase such goods.
+(ii) `Fair market value' shall mean the price at which the goods are generally bought or sold in the market by dealers in such goods at about the time proceedings are taken to purchase such goods.
+(iii) `MRP' or `Maximum Retail Price' shall mean the price marked on the package in which the goods are contained.
+(iv) `Published' shall mean published in any newspaper, journal or periodical or notified by a market committee or any such authority. 28-B. Transporter, etc., to furnish information.- (1) Every person or a clearing or forwarding house or agency, transporting agency, shipping agency, shipping out agency or steamer agency or air-cargo agency or courier agency engaged in the business of transporting taxable goods in the State shall furnish to any officer empowered under sub- section (3) of Section 28-A, the particulars of all taxable goods, cleared, forwarded, transported or shipped by it or him for any period, in the area of jurisdiction of such officer.
+(2) The empowered officer shall have the power to call for and examine the books of accounts or other documents in the possession of such person or agency with a view to verify the correctness of any information furnished. 28-C. xxxx
+
 ## Provision 29
 
 29. Offences and penalties.- (1) Any person who,—
@@ -60,11 +441,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) tampers with any seal put under clause (iii) of sub-section (2) of section 28, clause (ii) of sub-section (3-A) of section 28-A; or
 (l) prevents or obstructs inspection of any vehicle or boat or goods transported otherwise or seizure of goods by an officer-in-charge of a checkpost or barrier or any officer empowered under this Act; or
 (m) wilfully acts in contravention of any of the provisions of this Act or the rules made thereunder shall, on conviction, in addition to the recovery of any tax or other amount that may be due from him, be punishable with simple imprisonment which may extend to twelve months or with a fine which shall not be less than five thousand rupees but which may extend to twenty-five thousand rupees or with both and when the offence is a continuing one, with a daily fine not exceeding two hundred rupees during the period of continuance of the offence.
+
+## Provision 30
+
 30. Cognizance of offences.- (1) No Court shall take cognizance of any offence punishable under clause (i) of sub-section (1) or sub-section
 (2) of section 29 except with the previous sanction of the Joint Commissioner and no Court inferior to that of a Magistrate of the First Class shall try any such offence.
 (2) Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), all offences punishable under sub-section
 (2) of section 29 shall be cognizable and bailable.
 (3) No Court shall permit withdrawal of any prosecution proceeding initiated under Section 29 except with the previous sanction of the Commissioner.
+
+## Provision 30A
+
 30A. Summary disposal of certain cases.- (1) A Court taking cognizance of an offence under sub-section (1) of section 29 shall state upon the summons to be served on the accused person that he may, by a specified date prior to the hearing of the charge plead guilty to the charge by registered letter and remit to the Court such sum which shall not be less than five hundred rupees but which may extend to five thousand rupees as the Court may specify.
 (2) Where an accused person pleads guilty and remits the sum specified under sub-section (1), the Court may proceed to hear and dispose of the case in the absence of the accused, whether or not the prosecutor is also absent in like manner as if both parties had appeared and the accused had pleaded guilty.
 
@@ -74,16 +461,31 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) where the offence committed is under clause (c) of sub-section (1) of section 29 or clause (e) of sub-section (2) of section 29, in addition to the tax or amount not paid or evaded to be paid, a sum of money not exceeding two thousand rupees or double the amount of the tax or amount so remaining unpaid or evaded to be paid whichever is greater, for the first offence and if it is not the first offence during the financial year, a sum of money not exceeding five thousand rupees or double the amount of the tax or amount so remaining unpaid or evaded to be paid whichever is greater, and
 (aa) where the offence committed is under sub-section (2) of section 27, in addition to the tax payable on the transaction in respect of which a bill or cash memorandum is not issued or obtained, a sum of money not exceeding five thousand rupees and where the offence committed under the said sub-section is not the first offence, a sum of money not exceeding ten thousand rupees; and
 (b) in other cases, a sum of money not exceeding five thousand rupees for the first offence and if it is not the first offence during the financial year, a sum of money not exceeding ten thousand rupees.
+
+## Provision 31A
+
 31A. Offences by Companies.- (1) If the person committing an offence under this Act is a company, the company as well as every person-in-charge of, and responsible to, the company for the conduct of its business at the time of the commission of the offence shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
 Provided that nothing contained in this sub-section shall render any such person liable to any punishment if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.
 (2) Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or that the commission of the offence is attributable to any neglect on the part of any director, manager, managing agent or any other officer of the company, such director, manager, managing agent or such other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 Explanation.—For the purposes of this section,—
 (a) "company" means any body corporate and includes a firm or other association of individuals; and
 (b) "director" in relation to a firm means a partner in the firm.
+
+## Provision 32
+
 32. Assessment, etc., not to be questioned in prosecution.- The validity of the assessment of any tax or of the levy of any fee or other amount, made under this Act, or the liability of any person to pay any tax, fee or other amount so assessed or levied shall not be questioned in any Criminal Court in any prosecution or other proceeding whether under this Act or otherwise.
+
+## Provision 33
+
 33. Bar of certain proceedings.- (1) No suit, prosecution or other proceeding shall lie against any officer or servant of the State Government, for any act done or purporting to be done under this Act without the previous sanction of the State Government.
 (2) No officer or servant of the State Government shall be liable in respect of any such act in any civil or criminal proceeding if the act was done in good faith in the course of the execution of duties or the discharge of the functions imposed by or under the Act.
+
+## Provision 34
+
 34. Limitation for certain suits and prosecutions.- No suit shall be instituted against the State Government and no suit, prosecution or other proceeding shall be instituted against any officer or servant of the State Government in respect of any act done or purporting to be done under this Act, unless the suit, prosecution or other proceeding is instituted within six months from the date of the act complained of.
+
+## Provision 35
+
 35. Courts not to set aside or modify assessments except as provided in this Act.- No suit or other proceeding shall except as expressly provided in this Act, be instituted in any Court to set aside or modify any assessment made under this Act.
 
 ## Provision 36
@@ -102,6 +504,9 @@ Explanation.—For the purposes of this section,—
 (2) Notwithstanding anything contained in sub-section (1) or, any other law for the time being in force, the State Government may, having regard to the practices and usages customary or any other relevant factors, by order notified in the Official Gazette, direct that no information or document shall be furnished or produced by a public servant in respect of such matters relating to such classes of assessees or except to such authorities as may be specified in the order.
 (3) If the State Government is of the opinion that it is necessary or expedient in the public interest to publish names of any assessees along with his photograph or any other particulars relating to any proceeding under this Act in respect of such assessees, it may cause to be published such names along with their photograph and particulars in such manner as it thinks fit.
 (4) No publication under this section shall be made relating to any penalty imposed or any conviction for any offence connected with any proceedings under this Act, until the time for presenting an appeal to the Appellate Authority has expired without any appeal having been presented or the appeal, if presented, has been disposed of.
+
+## Provision 38
+
 38. Power to make Rules.- (1) The State Government may, subject to the condition of previous publication, make rules, by notification, to carry out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such rules may provide for.—
 (a) all matters expressly required or allowed by this Act to be prescribed; (a-1) estimation of turnovers for purposes of registration on the basis of inventory of goods found at the time of inspection or during survey;
@@ -118,7 +523,13 @@ Explanation.—For the purposes of this section,—
 (l) any other matter for which there is no provision or no sufficient provision in this Act and for which provision is, in the opinion of the State Government, necessary for giving effect to the purposes of this Act.
 (3) In making a rule under sub-section (1) or sub-section (2), the Government may provide that a person guilty of a breach thereof shall, on conviction by a Magistrate of the first class, be punishable with fine which may extend to five thousand rupees and where the breach is a continuing one, with further fine which may extend to one hundred rupees for every day after the first during which the breach continues.
 (4) Any rule under this Act may be made to have effect retrospectively and when any such rule is made, a statement specifying the reasons for making such a rule shall be laid before both Houses of the State Legislature along with the rule under section 39. All rules made under this Act, shall, subject to any modification made under section 39, have effect as if enacted in this Act.
+
+## Provision 39
+
 39. Laying of rules and notifications before the State Legislature.- Every rule made under this Act and every notification issued under section 8A shall be laid as soon as may be after it is published before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions and if, before the expiry of the session in which it is so laid or the sessions immediately following, both Houses agree in making any modification in the rule or notification or both Houses agree that the rule or notification should not be made, the rule or notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or notification.
+
+## Provision 40
+
 40. Repeal and savings.- (1) The Madras General Sales Tax Act, 1939 (Madras Act IX of 1939), the Madras Tobacco (Taxation on Sales and Registration) Act, 1953 (Madras Act IV of 1953), the Madras Medium Cotton Mill Cloth (Sales-tax) Act, 1954 (Madras Act XLI of 1954) and section 21-A of the Madras Prohibition Act, 1937 (Madras Act X of 1937), as in force in the Mangalore and Kollegal area, the Mysore Sales Tax Act, 1948 (Mysore Act XLVI of 1948), as in force in the Mysore Area, the Hyderabad General Sales Tax Act, 1950 (Hyderabad Act XIV of 1950), as in force in the Gulbarga Area, the Bombay Sales Tax Act, 1953 (Bombay Act III of 1953) and the Bombay Sales of Intoxicants Taxation Act, 1953 (Bombay Act No. XLVII of 1953) as in force in the Belgaum area, the Coorg Sales of Tyres Taxation Act, 1953 (Coorg Act VIII of 1953) and the Coorg Tobacco (Taxation of Sales and Registration) Act, 1953 (Coorg Act IX of 1953), are hereby repealed:—
 Provided that such repeal shall not effect—
 (a) the previous operation of the said enactments or anything duly done or suffered thereunder; or
@@ -133,11 +544,20 @@ Provided that such repeal shall not effect—
 (i) a single point sale or purchase tax was leviable under more than one of the repealed enactments; or
 (ii) a single point sale or purchase tax was leviable under any repealed enactment and also a multi-point sale or purchase tax was leviable under any other repealed enactment, and the State Government is of opinion that in order to avoid hardship it is necessary so to do, it may, by notification, and subject to such restrictions and conditions as may be specified in such notification, make an exemption or reduction in rate, of any tax payable under any of the repealed enactments on the sale or purchase at specified point or points in the series of sales by successive dealers of any specified class of goods:
 Provided that any amount collected by way of tax at one or more points in the series of sales shall be payable to the State Government by the dealer making the collection as if it were a tax payable by such dealer under the relevant repealed enactment.
+
+## Provision 41
+
 41. Power to remove difficulties.- (1) If any difficulty arises in giving effect to the provisions of this Act in consequence of the transition to the said provisions from the provisions of the Acts in force immediately before the commencement of this Act, the State Government may, by notification in the Official Gazette, make such provisions as appear to it to be necessary or expedient for removing the difficulty.
 (2) If any difficulty arises in giving effect to the provisions of this Act (otherwise than in relation to the transition from the provisions of the Acts in force before the commencement of this Act), the State Government may, by notification, make such provisions, not inconsistent with the purposes of this Act, as appear to it to be necessary or expedient for removing the difficulty.
+
+## Provision 42
+
 42. Provisions relating to Appellate Tribunal.- (1) All appeals and proceedings transferred to, or instituted before the Mysore Board of Revenue, consequent on that specification of that authority by notification in the Official Gazette under section 122 of the States Reorganization Act, 1956, as the authority competent to exercise the functions of the Appellate Tribunal and Tribunal, respectively, under the Madras General Sales Tax Act, 1939 (Madras Act IX of 1939), the Mysore Sales Tax Act, 1948 (Mysore Act XLVI of 1948), the Hyderabad General Sales Tax Act, 1950 (Hyderabad Act XIV of 1950), and the Bombay Sales Tax Act, 1953 (Bombay Act III of 1953), and pending before the said Board of Revenue shall stand transferred to the Appellate Tribunal constituted under this Act and the aforesaid notification in so far as it relates to such specifications of the Mysore Board of Revenue shall stand repealed.
 (2) Notwithstanding anything contained in any law, any appeal or other proceeding to be preferred to any Appellate Tribunal or Tribunal under any enactment referred to in sub-section (1) shall be preferred to the Appellate Tribunal constituted under this Act.
 (3) Notwithstanding anything contained in the enactments referred to in sub-section (1), the provisions of sections 22, 23 and 25 of this Act shall be applicable to all appeals and other proceedings transferred to or preferred to the Appellate Tribunal.
+
+## Provision 43
+
 43. Assessments to tax or taxes in certain cases.- (1) Notwithstanding anything contained in section 40 or in any enactment repealed by that section, any person assessed or assessable to tax or taxes under any of the said enactments during the assessment year prior to the commencement of this Act, shall be liable to tax or taxes on his total turnover or turnovers during the period of the assessment year ending on the date of commencement of this Act, at the rate or rates specified in the said enactments whatever his total turnover or turnovers for the whole of the assessment year may be.
 (2) Notwithstanding anything contained in this Act any person assessable to tax or taxes under this Act during the period commencing on the date of the commencement of this Act and ending on the date of commencement of the next assessment year in respect of such person, shall be liable to tax or taxes on his total turnover or turnovers during the said period at the rate or rates specified in this Act, whatever the total turnover or turnovers of such person for the whole of the assessment year may be.
 (3) Notwithstanding anything contained in this Act, where in respect of the sale or purchase of any goods, the rate of tax (hereinafter referred to as the original rate) is revised, or no tax is payable, from any date during any year, the turnover of a dealer or other person during the period upto that date in that year shall be liable to tax at the original rate, and his turnover during the period from that date till the end of that year shall be liable to tax at the revised rate, or shall not be liable to tax, as the case may be.
@@ -174,92 +594,6 @@ SCHEDULES First Schedule x x x
 SECOND SCHEDULE Goods on the sale of which a single point tax is leviable on the first or earliest of successive dealers in the State under section 5(3)(a) Sl.No. Description of goods Rate of Tax 1 2 3 PART A 1 Adhesives of all kinds including gum, glue Sixteen adhesive solution, gum paste lapping compound, percent liquid M-seal, epoxy, shellac, vulcanising solution and adhesive tapes, self adhesive tapes, gum tapes, gummed tapes and resin. 2 Aeroplanes, helicopters, jet planes, gliders and all Sixteen other types of flying machines (other than balloons) percent and parts and accessories thereof.
 3. Agarbathi Four percent 3-A. Agricultural implements (other than those specified Four percent in Fifth Schedule), that is to say,- Cultivators, disc-ploughs and mould board ploughs, land-levellers, cage wheels, disc harrows, sub-soilers, ridgers, shovels Seed Sowing equip- ments, Blade Harrow, Rotavator, combined Harvestor, Post-hole Digger, Rotary Ditcher,Threshers, Chaff cutters and parts thereof
 4. Air coolers, air conditioners, air conditioning plants, cold storage plants and equipments and parts and accessories thereof. Twenty percent
-
-**Citation candidates**
-
-- [[Provisions/karnataka/1957-karnataka-the-karnataka-sales-tax-act-45bd5c1558-15a216421ad9#Provision 17]]
-
-## Provision 18
-
-18. Coffee, that is to say,—
-(i) Coffee including coffee beans and coffee seeds (whether raw or roasted) excluding those covered by serial Number 3 of Third Schedule and in items (ii), (iii) and (iv) below. Eight percent
-1. Substituted by Act 16 of 1989 w.e.f. 1.4.1989.
-2. Substituted by Act 6 of 1995 w.e.f. 1.4.1995.
-3. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-(ii) Coffee powder excluding french coffee, instant coffee and coffee drink. Eight percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and again substituted by Act 5 of 2002 w.e.f. 1.4.2002.
-(iii) Instant Coffee. Sixteen percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 30 of 2003 w.e.f. 1.6.2003.
-(iv) French Coffee Four percent
-1. Substituted by Act 7 of 1997 w.e.f. 1.4.1997.
-2. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and again substituted by Act 5 of 2002 w.e.f. 1.4.2002.
-19. (i) Coir products (other than coir rope, coir fibre and coir yarn) not falling under item (ii) below. Four percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and substituted by Act 30 of 2003 w.e.f. 1.6.2003 and substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-(ii) Rubberised coir products Twelve percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-20. (i) Computers, of all kinds namely, main frame, mini, personal, micro computers and the like xxx and their parts. Twelve percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998.
-2. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-3. Omitted by Act 5 of 2001 w.e.f. 1.4.2001.
-(ii) Peripherals, that is to say,—
-(a) All kinds of printers and their parts, namely:— Twelve percent Dot matrix, ink jet, laser, line, line matrix and the like.
-(b) Terminals, scanners, multimedia kits, plotters, modem and their parts. Twelve percent
-(iii) Computer consumable namely:_ stationery, floppy disks, CD ROMs, DAT tapes, printer ribbons, printer cartridges and cartridge tapes. Eight percent
-(iv) Computer Cleaning kit Twelve percent
-(v) Computer Software Twelve percent
-21. (i) Confectionery Twelve percent
-(ii) Cakes and Biscuits Sixteen percent
-
-## Provision 23
-
-23. Copper that is to say,—
-(i) Copper, circles, sheets and strips. Twelve percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-(ii) Copper utensils (Kitchen-ware). Eight percent
-1. Substituted by Act 5 of 2000 w.e.f. 1.4.2000 and Substituted by Act 5 of 2002 w.e.f. 1.4.2002.
-(iii) Copper ingots and copper wire other than insulated wire. Four percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 5 of 2002 w.e.f. 1.4.2002.
-(iv) Articles made of copper including copper rods, rounds, squares and flats excluding those specified in items (i) to (iii) above and those specified elsewhere. Twelve percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-24. x x x
-1. Omitted by Act 5 of 1996 w.e.f. 1.4.1996.
-25. Cotton waste Four percent
-1. Substituted by Act 18 of 1994 w.e.f. 1.4.1994.
-2. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004
-25A. Cotton yarn waste Four percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004
-25B. Cotton beds, Cotton pillows, Cotton quilts and their covers made of cotton Four percent
-1. Inserted by Act 4 of 1999 w.e.f. 1.4.1999.
-2. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004
-26. (i) Crockery Sixteen percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-2. Substituted by Act 5 of 2000 w.e.f. 1.4.2000 and Substituted by Act 30 of 2003 w.e.f. 1.6.2003.
-(ii) Cutlery and Table and Household Glassware Sixteen percent
-1. Substituted by Act 30 of 2003 w.e.f. 1.6.2003. PART D
-1. Deodorants, disinfectants, germicides not falling under any other entry. Sixteen percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004
-2. Dictaphones and other similar apparatus for recording sound and parts thereof. Sixteen percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004 1957: KAR. ACT 25 Sales Tax 38
-3. Diesel engines and parts and accessories thereof. Twelve percent
-1. Substituted by Act 4 of 1992 w.e.f. 1.4.1992.
-2. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004
-4. Dry-cells and dry-cell batteries. Sixteen percent
-1. Substituted by Act 5 of 2000 w.e.f. 1.4.2000 and Substituted by Act 30 of 2003 w.e.f. 1.6.2003.
-5. x x x
-3. Omitted by Act 5 of 1996 w.e.f. 1.4.1996.
-6. Druggets and durries. Twelve percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004
-7. x x x
-1. Omitted by Act 5 of 1996 w.e.f. 1.4.1996. PART E
-1. Edible oils other than coconut oil specified in Serial Number 17-A of Part ‘C the edible oils falling under Serial Number 42-A of the Fifth Schedule:
-1. Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-2. Substituted by Act 4 of 1999 w.e.f. 1.4.1999.
-(i) Non-refined. Four percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substittued by Act 26 of 2004 w.e.f. 1.8.2004
-(ii) Refined. Four percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substittued by Act 26 of 2004 w.e.f. 1.8.2004
-(iii) Hydrogenated oils and cooking medium. Eight percent
-1. Substituted by Act 6 of 1995 w.e.f. 1.4.1995 and Substittued by Act 26 of 2004 w.e.f. 1.8.2004
 
 ## Provision 10A
 
@@ -309,114 +643,4 @@ PART L
 3. Leather goods other than the goods falling under serial number 16 of Fifth Schedule and those specified elsewhere. Sixteen percent
 4. Lifts whether operated by electricity or hydraulic power. Sixteen percent
 5. Lime including lime stone. Four percent
-
-## Provision 13
-
-13. Motor vehicles, that is to say,—
-(i) Motor cars including motor taxi cabs. Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-(ii) Motor cycles including scooters, motorettes, mopeds and cycle combinations. Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-(iii) Jeeps, trekkers and vans (all petrol driven). Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-(iv) Light diesel vehicles. Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-(v) Motor lorries including motor omni buses. Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-(vi) Three Wheeler Motor Vehicles (Autorickshaws). Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-2. Substituted by Act 7 of 1997 w.e.f. 1.4.1997.
-(vii) Any other motor vehicle not covered by items above. Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-
-## Provision 14
-
-14. Motor vehicles parts and acce-ssories, that is to say,—
-(i) Articles used generally as parts and accessories of motor vehicles but excluding rubber and other tyres, tubes and flaps, batteries and diesel engine and its parts. Twelve percent
-(ii) Chassis of motor vehicles. Twelve percent
-(iii) Bodies built on motor vehicle chassis. Twelve percent
-(iv) Spark plugs Twelve percent
-15. (i) Indian Musical Instruments namely ‘Veena, Violin, Tambura, Mridanga, Ghatam, Khanjira, Flute, Sitar, Sarod, Santoor, Dilruba, Nadaswara, Dolu, Tabla, Shehnai, Pakwaz, Vichitra Veena, Gotu Vadyam, Morsing, Chande, Triangle, Rudraveena and Sarangi, and parts and accessories thereof Four percent
-(ii) Musical Instruments and parts and accessories thereof not covered by item (i) above. Twelve per cent PART N
-1. Newsprint. Four percent
-2. Non-ferrous Castings and alloys thereof. Eight percent
-3. x x x PART O
-1. (i) Oil cake Four percent
-(ii) De-oiled cake Four percent
-1A. Oils that is to say Agarbathi oil, Citrodara Oil, Citronella oil, Clove oil, Davana oil, Lemon grass oil, natural essential oil, x x x rubber seed oil, nilgiri oil other than those specified elswhere in the Schedule Four percent
-2. Opium, Ganja,Bhang and other Narcotics. Twenty Five percent
-
-## Provision 9
-
-9. Soaps, that is to say,—
-(i) Toilet soaps (intended for bathing purposes) Sixteen percent
-(ii) Shampoo both in liquid and gel form including herbal and medicinal preparations Sixteen percent
-(iii) Washing soaps including soap flakes, soap powders Twelve percent
-(iv) Detergent cakes, detergent powders, detergent liquids and laundry brighteners stain busters, stain removers. Twelve percent
-10. Sound transmitting equipments including loud speakers and parts thereof but excluding telephones and its parts. Twelve percent
-11. x x x
-
-## Provision 15
-
-15. Stationery articles, namely,—
-(i) Account books, paper envelopes, diaries, calendars, race cards, catalogues, greeting cards, invita-tion cards, humour post cards, picture post cards, cards for special occasions, photo and stamp albums. Twelve percent
-(ia) clip boards, clutch pencil, black lead, date stamps, dusters, index file clips, pokers, office files of all kinds paper cutter, black board, all kinds of display boards including wipeoff board, chalk board, clip board, felt board, plastic and acrylic board other than electrical and electronic operated, dusters, plastic letters and figures, and marker pen Twelve percent
-(ii) Office desk materials including punching machines and stapler machines. Twelve percent
-(iia) paper pins, pen stands, pencil, lead, pencil sharpners, permanent markers, refill leads, stamp racks, stapler pins, rulers of all kinds, gulli pins and pin studs Twelve percent
-15A. Steel door frames, steel doors, steel window frames and steel shutters Twelve percent
-16. x x x
-
-## Provision 17
-
-17. Stones, that is to say,—
-(i) Granite stone,—
-(a) Polished Twenty percent
-(b) Un-polished Twenty percent
-(c) Chips Twenty percent
-(ii) Cuddapah stones, slabs and tiles—
-(a) Polished Eight percent
-(b) Un-polished Eight percent
-(iii) Shahabad stones, slabs and tiles Eight percent
-18. Stoves, that is, gas stoves and kerosene stoves, Barbecues, charcoal oven, tondoor stoves and parts and accessories thereof Twelve percent 18-A. Sugar and Sugar preparations excluding such sugar and sugar preparations as are covered, described or specified elsewhere in any of the schedules Four percent 18-B. Sugar imported from outside the country Sixteen percent
-19. Suit cases, brief cases, attache cases and despatch cases including those made of leather but excluding steel trunks Sixteen percent
-20. x x x
-21. Surgical and dental instruments, tools and aids including electrical and electronic equipments and appliances; syringes and needles; operation theatre equip-ments, shadow bulbs and tubes, specially made operation and examination tables and cots and suction apparatus; stands, stretchers, trolleys, dental chairs; laboratory equipments and glassware; stetho-scopes, thermometers, lactometres, B.P. instruments, surgical cotton wool; enema cans, bed pans, kidney trays and such other hospitalware; surgical gloves, aprons, operation suits, rubber sheets, catheters; I.V. sets and the like; cervical collars, abdominal belts telonet paraffin guaze dressing, ultrasound jelly, pinchers (steel), medicinal oxygen, medical kits, medical disposable intravenous administration set, thermometer, mechanical nasal filters, instrument sterliser, injecction needles, hospitalwares, gypsona plaster of paris bandage, fixed partial 1957: KAR. ACT 25 Sales Tax 409 dentures, enamelled iron trays, and basins (used in the hospitals), ECG recording chart, ECG jelly, drip set, disposable hypodermic nedles, cotton buds, bed elevators, absorbent cotton rolls and the like. Twelve percent
-1. Substituted by Act 11 of 1993 w.e.f. 1.4.1993
-2. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-3. Inserted by Act 11 of 1993 w.e.f. 1.4.1993 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-22. Raw silk and silk yarn imported from outside the country. Eight percent
-1. Inserted by Act 8 of 1990 w.e.f. 1.4.1990 & substituted by Act 18 of 1994 w.e.f. 1.4.1994.
-2. Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-22A. Silk yarn twisted or thrown silk yarn, spun silk yarn and noil silk yarn Four percent
-1. Inserted by Act 25 of 2000 w.e.f......... by notification. Text of the notification is at p.....
-23. Stainless-steel articles other than those specified elsewhere in this schedule. Sixteen percent
-1. Inserted by Act 5 of 1996 w.e.f. 1.4.1996.
-2. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-24. Synthetic gems Sixteen percent
-1. Inserted by act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 30 of 2003 w.e.f. 1.6.2003. Part T
-1. Tabulating machines, calculating machines (including all types of mechanical or electronic calculators), duplicating machines, roneo machines, parts and accessories thereof Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004. 1-A. Tailoring materials namely, needles, scissors, hooks, buttons, zips, buckles, measuring tape and stick, collars and collar bones horn buttons, indent hooks/eyes, jean button, knitting pins, longstich kits, M S coated buttons/stars, zip fasteners, zippers, cuff links, crochet hooks. Twelve percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000.
-2. Inserted by Act 11 of 1993 w.e.f. 1.4.1993 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-2. Tamarind seeds Four percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000, by Act 30 of 2003 w.e.f. 1.6.2003 and by Act 26 of 2004 w.e.f. 1.8.2004.
-3. Tanning barks Twelve percent
-1. Substituted by Act 3 of 1998 w.e.f. 1.4.1998 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-4. x x x
-1. Omitted by Act 15 of 1991 w.e.f. 1.4.1991. 5 (i). Tea sold under brand name. Twelve percent
-1. Substituted by Act 4 of 1999 w.e.f. 1.4.1999.
-2. Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-(ii) Tea other than above Twelve percent 410 Sales Tax 1957: KAR. A
-1. Substituted by Act 26 of 2004 w.e.f. 1.8.2004.
-6. Telephones of every description including cellular phones and their parts Four percent
-1. Substituted by Act 5 of 2001 w.e.f. 1.4.2001.
-6A. Teleprinters and their parts Sixteen percent
-1. Inserted by Act 25 of 2000 w.e.f. 4.12.2000.
-2. Substituted by Act 30 of 2003 w.e.f. 1.6.2003.
-7. Television sets and component parts and accessories thereof Sixteen percent
-1. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 30 of 2003 w.e.f. 1.6.2003. 7-A. Textiles and fabrics but excluding such textiles and fabrics as are covered, described or specified elsewhere in any of the schedules. Eight percent
-1. Inserted by Act 4 of 1992 w.e.f. 1.4.1992.
-2. Substituted by Act 9 of 2000 w.e.f. 1.1.2000 and Substituted by Act 26 of 2004 w.e.f. 1.8.2004. 7-B. Textiles and Fabric imported from outside the country Sixteen percent
-1. Inserted by Act 5 of 2001 w.e.f. 1.4.2001.
-2. Substituted by Act 30 of 2003 w.e.f. 1.6.2003.
 

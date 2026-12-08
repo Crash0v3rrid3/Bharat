@@ -94,10 +94,6 @@ Explanation:- The fact that notice under section 9 or 10 was not served personal
 13. Completion of demarcation to be notified.—When the survey of any land or boundary which has been notified under section 5 has been completed in accordance with the orders passed under section 9, 10 or 11, the survey officer shall notify the fact in the district gazette and a copy of such notification shall be posted in the village chavadi, if any, of the village to which the survey relates; unless the survey so notified is modified by a decree of a civil court under the provisions of section 14, the record of the survey shall be conclusive proof that the boundaries determined and recorded therein have been correctly determined and recorded:
 Provided that in the case of land or boundary situated in the territories specified in sub-section (1) of section 3 of the States Reorganisation Act, 1956 until a District Gazette is published for the districts in the said territories, a notification as required by this section shall be published in the Telangana Gazette in lieu of publication in the District Gazette.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 14
 
 14. Institution of a suit in civil court within three years to establish rights claimed in respect of the boundary of the property surveyed.—Any person deeming himself aggrieved by the determination of any boundary under section 9, 10 or 11 may, subject to the provisions of Parts II and III of the Indian Limitation Act, 1908, institute a suit within three years from the date of the notification under section 13 to set aside or modify the said determination and the survey shaII, if necessary, be altered in accordance with the final decree in the suit and the alteration, if any, shall be noted in the record. The plaintiff in such suit shall join as parties to it all persons whom he has reason to believe to be interested in the boundary which is the subject of the suit.

@@ -81,10 +81,6 @@ Provided that all or a majority of the members of eachcommittee shall be Members
 (3) The Chairman and the Part-time Members shall be persons of eminence in public life; the Executive Member shall be a person having special knowledge or practical experience in respect of such matters as administration, management, broadcasting, education, literature, culture, arts, music, dramatics or journalism; the Member (Finance) shall be a person having special knowledge or practical experience in respect of financial matters and the Member (Personnel) shall be a person having special knowledge or practical experience in respect of personnel management and administration.
 (4) The recommendations made by the committee constituted under sub-section (1) shall be binding for the purposes of appointment under this section.
 
-**Citation candidates**
-
-- [[Provisions/central/1978-the-press-council-act-cab45df72d-be688d7bf27d#Provision 4]]
-
 ## Provision 5
 
 5. Powers and functions of Executive Member.—TheExecutive Member shall be the Chief Executive of the Corporation and shall,subject to the control and supervision of the Board, exercise such powers anddischarge such functions of the Board as it may delegate to him.

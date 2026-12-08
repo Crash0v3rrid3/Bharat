@@ -62,10 +62,6 @@ OF TRANSFERS OF PROPERTY BY ACT OF PARTIES (A) Transfer of Property, whether mov
 (h) No transfer can be made (1) in so far as it is opposed to the nature of the interest affected thereby, or (2) for an unlawful object or consideration within the meaning of section 23 of the Indian Contract Act, 1872 (9 of 1872), or (3) to a person legally disqualified to be transferee.
 (i) Nothing in this section shall be deemed to authorise a tenant having an untransferable right of occupancy, the farmer of an estate in respect of which default has been made in paying revenue, or the lessee of an estate under the management of a Court of Wards, to assign his interest as such tenant, farmer or lessee.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 23]]
-
 ## Provision 7
 
 7. Persons competent to transfer.—Every person competent to contract and entitled to transferable property, or authorised to dispose of transferable property not his own, is competent to transfer such property either wholly or in part and either absolutely or conditionally, in the circumstances, to the extent and in the manner, allowed and prescribed by any law for the time being in force.
@@ -713,10 +709,6 @@ OF TRANSFERS OF ACTIONABLE CLAIMS
 Provided that every dealing with the debt or other actionable claim by the debtor or other person from or against whom the transferor would, but for such instrument of transfer as aforesaid, have been entitled to recover or enforce such debt or other actionable claim, shall (save where the debtor or other person is a party to the transfer or has received express notice thereof as hereinafter provided) be valid as against such transfer.
 (2) The transferee of an actionable claim may, upon the execution of such instrument of transfer as aforesaid, sue or institute proceedings for the same in his own name without obtaining the transferor's consent to such suit or proceedings and without making him a party thereto. Exception.—Nothing in this section applies to the transfer of a marine or fire policy of insurance or affects the provisions of section 38 of the Insurance Act, 1938 (4 of 1938).
 130A. Transfer of policy of marine insurance. Rep. by the Marine Insurance Act, 1963 (11 of 1963), s. 92 (w.e.f. 1-8-1963).
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 38]]
 
 ## Provision 131
 

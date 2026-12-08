@@ -223,8 +223,7 @@ SETTLEMENT OF DISPUTES Disputes which may be referred for arbitration.
 
 **Citation candidates**
 
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 71
 
@@ -744,10 +743,4 @@ Provided also thot the committee ofco-operative housing societyshall issue 'no o
 PRIOR TO AMENDMENTS BEFORE -C!~-:LO12
 9. Under Sec-35( I0) -Icc) where the total amount af issued equity share capital held by the Government is sixty per cent or more of the total issued share capital or the Government has given loan or made advances to the co-operative society or guaranteed the repayment ofprincipal and payment ofinterest on debentures or bonds issued by the co-operative society or guaranteed the payment ofprincipa{ and payment of interest on loan and advances to the co-operative society in amaunt not less than sixty percent in the aggregate of the total amount so borrowed by the co-operative society. three-fourth ofmembers ofthe committee including the Chairman;
 Provided that the right once accrued under this clause shall continue until the percentage o( the amount in respect o( share contribution or guaranteed loan goes down to less than fifty per cent;'
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 21]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

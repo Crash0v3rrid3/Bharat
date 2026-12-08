@@ -325,13 +325,6 @@ Explanation.—For the purposes of these rules, it is hereby clarified that, til
 (g) the percentage of such voting power to the total voting power on each resolution;
 (h) whether the votes were cast in favour of or against the resolution. Buy-back of shares or other securities.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 30]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 25]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 6]]
-- [[Statutes/central/2014-companies-prospectus-and-allotment-of-securities-rules-2014-1fc9b23b84-a4613bdcfe63]]
-
 ## Provision 17
 
 17. Unless stated otherwise, the following norms shall be complied with by the private companies and unlisted public companies for buy-back of their securities—
@@ -488,5 +481,5 @@ Provided that the Board may, at any time, give notice requiring any such person 
 
 **Citation candidates**
 
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 

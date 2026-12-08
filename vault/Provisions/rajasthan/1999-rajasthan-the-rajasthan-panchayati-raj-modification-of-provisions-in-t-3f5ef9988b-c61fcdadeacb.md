@@ -49,6 +49,9 @@ Provided that such nomination shall not exceed one-tenth of the total members to
 (v) the power to exercise control over money lending to the members of Scheduled Tribes;
 (vi) the power to exercise control over institutions and functionaries in all social sectors to the extent and in the manner to be specified by the State Government from time to time;
 (vii) the power to control over local plan and resources or such plans including tribal sub plan to the extent and in the manner to be specified by the State Government from time to time.
+
+## Provision 4
+
 4. Power to make rules. - (1) The State Government may make rules, by notification in the Official Gazette, to carry out generally the purposes of this Act.
 (2) All rules made under this Act shall be laid, as soon as may be, after they are so made, before the State Legislature, while it is in session, for a period of not less than fourteen days which may be comprised in one session or into successive sessions, and if, before the expiry of the session in which they are so laid or of the session immediately following, the State Legislature makes any modifications in any of such rules, or resolves that any such rules should not be made, such rules shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done thereunder.
 

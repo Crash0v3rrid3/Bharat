@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 POWER OF CENTRAL GOVERNMENT TO MAKE RULES FOR CIVIL DEFENCE
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-disaster-management-act-07072d654b-6b9f86d556e6#Provision 2]]
-
 ## Provision 3
 
 3. Power to make rules for civil defence.—(1) The Central Government may, for securing civil defence, by notification, make rules providing for all or any of the following matters, namely:—

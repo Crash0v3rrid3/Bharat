@@ -43,6 +43,9 @@ Explanation- For the purpose of clause. (a),person shall not merely by reason of
 (3) The Collector shall cause the notice to be sent through a registered post and also affixed on the outer door or some other' conspicuous part of the religious premises, or of the estate in which the religious premises are situated whereupon the notice shall be deemed to have been duly given. to all person concerned.
 5. EVICTION OF UNAUTHORISED PERSONS:- (1) If, after considering the cause, if any, shown any person in pursuance of a notice under Section 4 and any evidence he may produce in support of the same and after giving him a reasonable opportunity of being heared, the Collector is satisfied that the religious premises are in unauthorized occupation the Collector make an order of eviction for reasons to be recorded therein, directing that religious premises shall be vacated, on such date not being the date beyond the period of forty five days from the date of receipt of The Punjab Religious premises and Land 31 (Eviction And Rent Recovery) Act, 1997 application by him under Section 4 and as may be specified in the order by all persons who may be in occupation thereof any part thereof, and cause a copy of the order to be affixed on the outerdoor or some other conspicuous part of the religious premises or of the estate in which the religious premises are situated.
 (2) If any persons refuses or fails to comply with the order of eviction within thirty days of the date of order made under sub-section (1 ),the Collector or any other officer duly authorised by him in this behalf may evict that person from, and deliver the possession of the religious premises to the concerned Religious Institution and, may for that purpose use such force as may be necessary.
+
+## Provision 6
+
 6. POWER TO RECOVER DAMAGES IN RESPECT OF RELIGIOUS PREMISES AS ARREARS OF LAND REVENUE.-(1) Where any person is in arrears of rent payable in respect of any religious premises the Collector may, by order, require that person to pay the same within such time and in such installments as may be specified in the order.
 (2) Where any person is, or has at any time been in unauthorised occupation of any religious premises the Collector may, having regard to reasonable principles of assessment of damages, assess the damages on account of the use and occupation of such premises and may by order, require that person to pay the damage within such time and in installments as may be specified in the order.
 (3) No order under sub-section (1) or sub-section (2) shall be made against any person until after the issue of a notice, in writing, to the person calling upon him to show cause within such time as may be specified in the notice, why such order should not be made, and until his objections, if any, and any evidence he may produce in support of the same have been considered by the Collector.
@@ -58,10 +61,22 @@ Provided that the Commissioner may entertain the appeal after the expiry of the 
 (3) Where an appeal is preferred from an order of the Collector, the Commissioner may stay the enforcement of that order for such period and on such conditions as the deems fit.
 (4) Every appeal under this section shall be disposed of by the Commissioner as expeditiously as possible. The Punjab Religious premises and Land 32 (Eviction And Rent Recovery) Act, 1997
 (5) The costs of any appeal under this section shall be in the discretion of the Commissioner.
+
+## Provision 9
+
 9. FINALITY OF ORDERS.- Every order made by the Commissioner and subject to the orders of the Commissioner the order made by the Collector under this Act shall be final and shall not be called in question in any original suit; application or execution proceeding. and no injunction shall be granted by any Court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.
+
+## Provision 10
+
 10. LIABILITY OF HEIRS AND LEGAL REPRESENTATIVES.- (1) Where any person against whom any proceeding for the determination of arrears of rent or for the assessment of damages is to be or has been taken under Section 6 dies before the proceeding is taken or during the pendency thereof, legal proceeding may be taken or; as the case may be, continued against the heirs or legal representative of that person.
 (2) Any amount due to the Religious Institution from any person whether by way of arrears of rent or damages or costs shall after the death of the person, be payable by his heirs or legal representatives but their liability shall be limited to the extent of the assets of the deceased in their hands.
+
+## Provision 11
+
 11. RECOVERY OF RENT AS ARREARS OF LAND REVENUE.-If any person refuses or fails to pay the arrears of rent payable under sub-section (1 )of Section 6 or the damages payable under sub-section (2) of that section or the costs awarded to the Religious Institution under sub-section (5) of Section 8 or any portion of such rent, damages or.costs, within the time,if any, specified thereof in the order relating thereto, the Collector shall proceed to recover the amount due as arrears of land revenue.
 12. BAR OFJURISDICTION- No Court shall have jurisdiction to entertain any suit or proceeding in respect of the eviction of any person who is in unauthorised occupation of any religious premises or the, recovery of the arrears of rent payable under sub-section (1) of Section 6 or the damages payable under sub-section (2) of that section or the costs awarded to the Religious Institution under sub-section (5) of Section 8 or any portion of such rent, damages or costs.
+
+## Provision 13
+
 13. PROTECTION OF ACTION TAKEN IN GOOD FAITH.- No suit, prosecution or other legal proceeding shall be against the Commissioner, the Collector or any other person authorised by him in respect of anything which is in good faith done or intended to be done in pursuance of this Act or orders made thereunder.
 

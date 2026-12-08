@@ -131,7 +131,3 @@ THE SCHEDULE See Section 2 (o)
 33. Andhra Pradesh State Council of Higher Education.
 34. Andhra Pradesh Dental Council.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

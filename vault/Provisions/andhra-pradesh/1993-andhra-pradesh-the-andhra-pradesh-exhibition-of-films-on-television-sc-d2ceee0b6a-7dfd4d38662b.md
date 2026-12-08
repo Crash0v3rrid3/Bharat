@@ -86,10 +86,6 @@ Provided that no direction issued under this section shall require any licensee 
 (2) Every person keeping a Video library licensed under this Act shall, in respect of each film in the possession, produce when demanded by any officer of and above the rank of Sub-Inspector of Police in this behalf a letter of copyright of the cinematograph film under Section 17 of the Copyright Act, 1957 (Central Act XIV of 1957) and in case such copyright has been assigned under Section 18 of the said Act, from the assignee of such copyright.
 (3) Every person licensed under the Act, either to sell or to record recorded video cassettes or V.C.Ds or D.V.Ds shall in respect of each recorded video cassette or V.C.Ds or D.V.Ds in his possession, produce when demanded by any Officer of and above the rank of Sub-Inspector of Police authorized by the Government in this behalf a letter of consent from the person who is the first owner of the copyright of the recorded video cassette under section 17 of the Copyright Act, 1957 and in case such copyright has been assigned under section 18 of the said Act, from the assignee of such copyright.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 17]]
-
 ## Provision 9
 
 9. Licensee to exhibit only certified films – (1) No person licensed under the Act to exhibit films on television screen through video cassette recorders or V.C.Ds or D.V.Ds shall exhibit or permit to be exhibited, any film other than a film which has been certified as suitable for public exhibition by the authority constituted under section 3 of the Cinematograph Act, 1952 (Central Act XXXVII of 1952) and which, when exhibited displays the prescribed mark of that authority and has not been altered or tampered with in any way since such mark was affixed thereto.
@@ -143,5 +139,5 @@ Provided that every application to the Government for the exercise of the powers
 
 **Citation candidates**
 
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 3]]
+- [[Additional Documents/act/state-andhra-pradesh/9e136705f7552346-4a1b267d7e97]]
 

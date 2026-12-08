@@ -11,6 +11,16 @@ Original: [[Statutes/central/1942-canned-and-bottled-fruits-and-fruit-products-g
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and application. ---
+(c) Fruit juices, squashes and cordials.-- Fruit juices,
+(1) These Rules may be called the Canned and Bottled squashes and cordials shall be packed in clean Fruits and Fruit Products Grading and Marking sterilised bottles. Rules, 1942. These products when frozen and sold in the form of
+(2) They shall apply to canned and bottled fruits and ices shall be packed in suitable cartons. fruit products prepared in India.
+(d) Fruit juice barley.-- Shall be packed in clean,
+2. Grade designation--The grade designations to indicate sterilised bottles. the quality of canned and bottled fruits and fruit products
+(e) Jellies, marmalades and jams,-- New cans or clean, are shown in column 1 of the relevant Schedules annexed sterilised glass or Chinaware jars shall be used for to these rules. They shall be applicable only to finished packing these products. products made from such fruits as are shown in column 2 of the Schedules. (f) Sauces and chutnies,-- These shall be packed in clean, sterilised bottles.
+
 ## Provision 3
 
 3. Definition of quality-- The special and general characteristics of quality indicated by the respective (g) Crystallized and candied fruits,.—Cardboard- boxes grade designations are set out against such designations, clean new tins or suitable glass containers shall be in columns 3 and 4 of the relevant Schedules. used for packing these products.

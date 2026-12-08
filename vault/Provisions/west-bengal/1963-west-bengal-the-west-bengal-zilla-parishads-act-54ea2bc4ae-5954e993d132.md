@@ -190,10 +190,6 @@ Provided further that the State Government shall have disciplinary control over 
 33. ) and such Committee shall forward the case to the '/.idle Punished with its own recommendation, The Zilla Perished may, if it is satisfied with such recommendation of the Finance and Establishment Committee, dismiss, remove or reduce in rank any such officer or employee.
 (4) No officer or other employee holding a post carrying a monthly salary df rupees three hundred or more shall be punished by the Zilla Parishad except by a resolution of the Zilla Perished passed at a meeting.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 31]]
-
 ## Provision 31
 
 31. Appeal.—(1) An appeal shall lie to the Zilla Perished against an order of punishment awarded by the Executive Officer under sub-section (2) of section 30 within one month from the date of that order.

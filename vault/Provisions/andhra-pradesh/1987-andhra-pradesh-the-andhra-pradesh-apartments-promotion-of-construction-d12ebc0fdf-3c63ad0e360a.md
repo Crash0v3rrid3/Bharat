@@ -93,7 +93,3 @@ Explanation - For the purposes of this Section,-
 Provided that no such order shall be made after the expiration of two years from the commencement of this Act.
 35. Act not to apply to Housing Board - Nothing in this Act shall apply to the Andhra Pradesh Housing Board constituted under the Andhra Pradesh Housing Board Act, 1956 (Act 46 of 1956).
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-

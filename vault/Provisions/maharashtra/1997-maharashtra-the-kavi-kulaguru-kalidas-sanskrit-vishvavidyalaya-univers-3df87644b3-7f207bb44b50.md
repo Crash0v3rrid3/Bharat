@@ -1102,11 +1102,6 @@ Explanation.—For the purposes of this sub-section, the expression “bank “ 
 (iii) a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 or under section 3 of the Banking Companies (Acquisition and Transfer of Undertaking) Act, 1980.
 (iv) any other bank, being a Scheduled Bank as defined in clause (e) of section 2 of the Reserve Bank of India Act, 1934, or being such a bank as may be approved by the State Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 82
 
 82. Annual accounts and audit.—(1) The accounts of the university shall be audited at least once every year and in any case within six months of the close of the financial year by the auditors appointed by the Vyavasthapana Parishad from amongst the firms of Chartered Accounts whose partners have no interest in any of the authorities or affairs of the university.

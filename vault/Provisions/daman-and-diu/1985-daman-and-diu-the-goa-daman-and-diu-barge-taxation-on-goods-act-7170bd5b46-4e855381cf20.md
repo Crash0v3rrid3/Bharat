@@ -124,10 +124,6 @@ Explanation.— For the purposes of this section,—
 
 19. Officers to be public servants.— All officers acting under this Act shall be deemed to be public servants, within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860) and the Prevention of Corruption Act, 1947 (Central Act 2 of 1947).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 20
 
 20. Bar of certain proceedings.— (1) No prosecution or other proceedings shall be instituted in a criminal Court without the previous sanction of the Government against any officer or servant of the Government, for any act done or purported to be done under this Act or the rules made thereunder.

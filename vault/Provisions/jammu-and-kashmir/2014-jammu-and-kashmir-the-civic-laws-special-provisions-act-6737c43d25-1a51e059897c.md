@@ -30,10 +30,6 @@ CIVIL LAWS (SPECIAL PROVISIONS) ACT,
 (g) “unauthorized construction” means construction of building carried out in contravention to the sanctioned plan or without obtaining the sanction from the competent authority;
 (h) words and expressions used but not defined shall have the same meaning as assigned to them under the Jammu and Kashmir Development Act, 1970, the Jammu and Kashmir Municipal Act, 2000, the Jammu and Kashmir Municipal Corporation Act, 2000 and the Jammu and Kashmir Control of Building Operations Act, 1988.
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1970-jammu-and-kashmir-the-jammu-and-kashmir-development-act-8d9e560c74-2e227fc6718a#Provision 3]]
-
 ## Provision 4
 
 4. No action to be taken pending formulation of Policy.––(1) Notwithstanding anything contained to the contrary in any law, rule, regulation, bye-law or order for the time being in force or any judgment, decree or order of any court or tribunal, no building or structure shall be demolished or sealed, and no penalty shall be imposed in respect of such building or structure, on the ground of such building or structure having been constructed or erected in violation of master plan pending finalization of the policy under section 3:

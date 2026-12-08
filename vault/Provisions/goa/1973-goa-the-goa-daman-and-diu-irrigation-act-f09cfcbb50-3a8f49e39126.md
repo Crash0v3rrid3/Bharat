@@ -66,10 +66,6 @@ PART II Construction, Control and Maintenance of Canals
 (b) exercise all powers and do all things in respect of such land as he might exercise and do, if the Government had issued a notification under the provisions of section 4 of the Land Acquisition Act, 1894 (Central Act I of 1894), to the effect that the land in that locality is likely to be needed for a public purpose; and
 (c) set up and maintain water-gauges and do all other things necessary for the prosecution of such inquiry and examination.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 7
 
 7. Power to inspect and regulate water supply.— The Canal-Officer and any person acting under the general or special order of any such Canal-Officer may enter upon any land, building or water-course with respect to which any water rate is chargeable under this Act, for the purpose of inspecting or regulating the use of water supplied or for measuring the land irrigated thereby chargeable with a water rate and for doing all things necessary for the proper regulation and management of the canal from which such water is supplied.
@@ -285,6 +281,9 @@ Explanation.— For the purposes of this section, the Government shall, by notif
 ## Provision 45
 
 45. Finality of orders of Government, Collector’s decision and award.— Any order passed by the Government in revision under section 44 and subject to such order, the decision of the Collector on an appeal under section 43 and subject to the order of the Government in revision and the decision of the Collector on appeal, as the case may be, the award made under section 41, shall be final.
+
+## Provision 46
+
 46. Betterment charges to be first charge on land next to land revenue.- From the date specified in the award as the date from which the betterment charges shall be leviable, or from such date as may be otherwise specified by the Collector in appeal under section 43 or by the Government in revision under section 44 as the date from which such charges shall be leviable, the betterment charges recoverable in respect of any land shall, subject to the prior payment of the land revenue, if any, due to the Government thereon, be a first charge on the land in respect of which such betterment charges are leviable.
 
 ## Provision 47
@@ -300,6 +299,9 @@ Provided that no such relinquishment or exchange shall be permitted unless the l
 ## Provision 49
 
 49. Levy of irrigation cess.— In addition to the water-rates or other charges leviable under the provisions of this Act, there shall be levied in respect of land under irrigable command of a canal a cess called “the irrigation cess.”
+
+## Provision 50
+
 50. Liability for irrigation cess.- (1) In the case of unalienated land, the occupant, and in the case of alienated land, the superior holder, shall be primarily liable to the Government for the payment of the irrigation cess, inclusive of all arrears of such cess:
 Provided that in the case of any land in the possession of a tenant, if such tenant is liable to pay the irrigation cess in respect of such land under the provisions of the Goa, Daman and Diu Agricultural Tenancy Act, 1964 (7 of 1964) such tenant shall be primarily liable to pay the irrigation cess, in respect of such land.
 (2) In the case of default by any person who is primarily liable under this section, the irrigation cess including all arrears as aforesaid, shall be recoverable—

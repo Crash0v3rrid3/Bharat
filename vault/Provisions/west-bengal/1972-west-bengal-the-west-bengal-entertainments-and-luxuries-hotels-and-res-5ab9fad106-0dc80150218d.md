@@ -31,6 +31,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that where payment is charged for admission to the place of entertainment, the entertainment tax under this section shall in no case be less than 25 per centum of such payment for admission to the place of entertainment. liability for 4. There shall be charged, levied and paid to the State Government luxury tax. a luxury tax by the proprietor of every hotel and restaurant in which there is provision for luxury and such tax shall be calculated at the rate of an annual sum of rupees one hundred for every ten square metres or part thereof in respect of so much of the floor area of the hotel which is provided with luxury. Manner of 5. The entertainment tax and the luxury tax shall be recoverable in payment. such manner and by such authority as may be prescribed. Penalty. 6. (1) If any person fails to pay the entertainment tax or the luxury tax within the prescribed period he shall, on conviction before a Magistrate, be liable to a fine not exceeding five hundred rupees and where the offence is a continuing one, with a further fine not exceeding five rupees for every day during which the offence continues.
 (2) A person who is convicted for an offence under sub-section (1) shall, in addition to the fine, be liable to pay the tax which was payable by him under section 3 or section 4 of this Act, as the case may be. Recovery as 7. Any sum due on account of entertainment tax or luxury tax shall an arrear of be recoverable by the State Government as an arrear of land revenue under the Bengal Public Demands Recovery Act, 1913.(cid:9) The West Bengal Entertainments and Luxuries (Hotels and Restaurants) Tax Act, 1972. XXI of 1972. (Sections 8-10.)
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-west-bengal/51784a4676891d89-4589c6e3f196]]
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
+
 ## Provision 8
 
 8. Inspection.—(1) Any officer not below the rank of Amusement Tax Inspector in Calcutta and Sub-Deputy Collector in a district, authorised by the State Government for the purpose, may enter any hotel or restaurant at any reasonable time with a view to seeing whether the provisions of this Act or the rules made thereunder are being complied with.

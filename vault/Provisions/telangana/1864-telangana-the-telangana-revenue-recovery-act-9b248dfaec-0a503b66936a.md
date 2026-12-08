@@ -24,10 +24,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Landholder when and to whom to pay kist.—Every landholder shall pay to the Collector, or other officer empowered by him to receive it, the revenue due upon his land on or before the day on which it falls due, according to the kistbandi or other engagement, and where no particular day is fixed, then within the time when the payment falls due according to local usage: Provided that, except where property is held under a Sanad-i-Milkiyat-i-istimrar or other similar instrument, it shall be lawful for the Board of Revenue, by notification published in the District Gazette, to alter and fix, from time to time, the amount of the several kists or instalments, and the dates at which they shall respectively become payable.
 Explanation.-The reference to the District Gazette in this Act, shall in its application to the territories specified in sub-section (1) of section 3 of the States Reorganisation Act, 1956 (Central Act 37 of 1956), be construed as a reference to the Telangana Gazette, until a District Gazette is published for the district in the said territories.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 4
 
 4. Arrear of revenue.—When the whole or portion of a kist shall not be so paid, the amount of the kist or of its unpaid portion shall be deemed to be an arrear of revenue.
@@ -245,11 +241,6 @@ Explanation.- In this sub-section, “bank” means any banking company as defin
 (5) Any person discharging any liability to the defaulter after receipt of the notice referred to in this section, shall be personally liable to the Collector or other officer to the extent of the liability discharged or to the extent of the liability of the defaulter for the amount due under this Act, whichever is less.
 (6) Where any person to whom a notice under this sub-section is sent objects to it by a statement on oath that the sum demanded or any part thereof is not due by him to the defaulter, or that he does not hold any money for or on account of the defaulter, then nothing contained in this section shall be deemed to require such person to pay the sum demanded or any part thereof to the Collector or other officer, but if it is discovered that such statement was false in any material particular, such person shall be personally liable to the Collector or other officer to the extent of his own liability to the defaulter on the date of the notice or to the extent of the defaulter’s liability for any sum due under this Act, whichever is less.
 (7) Where any person to whom a notice under sub-section (1) is sent, fails to pay to the Collector or other officer the sum demanded or any part thereof as required in the said notice, such sum shall be recoverable from such person as if it were an arrear of land revenue due from him.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
 
 ## Provision 53
 

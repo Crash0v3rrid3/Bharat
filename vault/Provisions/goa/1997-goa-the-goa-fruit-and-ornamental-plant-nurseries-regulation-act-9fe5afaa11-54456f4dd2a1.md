@@ -166,10 +166,6 @@ Explanation.— For the purpose of this section,—
 19. Officers and persons exercising powers under this Act to be public servants.— (1) All Officers appointed under this Act and every person authorised to exercise any powers conferred or to perform any duties imposed on him by or under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act XLV of 1860).
 (2) No suit, prosecution or other legal proceedings shall lie against the Government or any officer thereof for anything which is in good faith done or intended to be done in pursuance of any powers conferred under this Act or any rules made thereunder.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 20
 
 20. Powers to delegate.— the Government may, by notification in the Official Gazette and subject to such restriction and conditions as may be specified therein, authorise any officer subordinate to it, to exercise any power under this Act except the power to make rules under section 21.

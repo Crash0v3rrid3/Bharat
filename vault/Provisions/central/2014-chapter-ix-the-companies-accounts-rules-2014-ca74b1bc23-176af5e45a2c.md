@@ -11,194 +11,14 @@ Original: [[Statutes/central/2014-chapter-ix-the-companies-accounts-rules-2014-c
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 12
+## Provision 1
 
-12. RTTN R«Kufl 4 i l^ ^JT^TT afr?:^3^%f%T^^i%2r^h?T — RHIFS-H WWT (TT^r#3TpTT?r) *f w pr ^ ft afR %#PT * R +K ^ fr srfsi^Hi % srsfpf >HR T % ^t ^f % Rnr ^fr RTPT ^t ft ftft RRRa ^r *iMh *IH + lfl ^TxF, R ^ ^ ^ T ^ ^ % R T T T ^ + d I R + f n R t ^ - < = HI ^ R p ^ M ^d 'RTO"3TRpprfl
-13. d<idR+^yiHOiSR>i^gTP^^'%i%^ wtffa +HR- J-( ) 4>HR-4l%RyRiRid ^p?%Rp;3iidR+ ^NIH-OSPF^P 3 U d R + ^ I H { l ^f ^R^ftR^Rb3p}Rprfpfr, S T ^:-
-(w) ^r?^ srg^R^ qR?r^ w fr Rra^t-
-(i) ^dTRTTN^nf %3kH*^KTi ^tsfrT^m^^Fd^wr^^^arRpFft; TT
-(ii) ^ ^ d T R T f l ^ ^ % ^ T R ^ I H K N d " ^ ^ ^ ^ ^ T T T ^ T ^ r ^ 3 T f s r ^ f t; TT
-(iii) ^J^pff RxfR" ^Pf % ^Rpf f%€r sft 7PPT, #ff, HR<-I + RrfpT ^TFTT ^T ^ ?ft ^ftF ^TTT ^ srfspF ^TPTT sfR ^SPT %TT ft; sfR
-(iv) ^^dTRTil^^^^TRfMt^fr^rfPT^+NI R"^ ^T^fT ^%" W3; ?P ^Rt 3rfspFft; sfR
-(r) ^F ^T^%3 w ft Rprft-
-(i) ^ ^ d T R T f l ^ ^ % ^ T R ^ I H K N d " ^ ^ ^ ^ ^ T T T ^ T ^ r ^ 3 T f s r ^ f t; TT
-(ii) ^J^pff RxfR" ^ % ^TR f Mt ^fT 7PPT #ff ^T HR«l<=b Rp#PT 7TW *T ^FFTT ^W ^T ^SPRTTt Tpp ^ft W^TW WT^P^tsrfspFft: TCJ -iH<lxt) HWiii TT %• f%€r Tpp % ¥p/ srsfR" 3TR ^Fft f tf RtSTRPT w ft STTTT 138 sfR W R^TR" ft 3ptSP3?f ^T 3^HMH
-(i) 3)idR<*> ^NIHOSPF W ft ^T +4^l(1 ^fTft ^ TT sfR ^fT «ft;
-(ii) ^rH ST^Rfe ^K ^T, ^Ti ^TM 3H=h^l4dLd- 3Tf^?T f, ^Tf ^f <*H*iM<d ft TT ^TfTl
-(2) mf\#• #RIFrft5TT TfRrft TT ^tt, ^ d R* %7fFRt5T^%'TTR^ 7t, ^dR-=h ^RIFRtSTT ^-IMH ^ R% f%TT^f^t ^T irRfsr, f?r, s^flr ?r«n,^ R' t^TR ^ fh R ^r 5 % ^rrar,rft?r STTTT 129 ^t ^T-STTTT (3) % TCpF % 3^Rnr t (^r?^ srjttjfr % TRsr t ^M+I( WT t TTf?t % m»i w^ ^t ^TTTT) . FTWTT
-3. sT^frwft^tRHlR^i sprf^r, ^ ^ ) R ^ JI wfr^tRHlR^i 3Rfsr^3^Frft?ft
-4. R^?ft Sf^tift ^pft % TTFT% Tf #W Rxf ^ ^t TRTT RR" ^t RHIR^I ^5T 3fR RR^^J ^T
-5. ^FTT^fT
-6. R?5R sfpC 3TfsT?FT
-8. fW^dlij
-9. m?r
-10. ^IHKN<J
-11. ^TTSTPT ft ^TPT
-12. ^^T^TR |f ¥T^m^
-13. ^TTSTPT-iHiid WTW
-14. y^dlRd ^TPTRT
-15. 3M<|)R^i ^T^rRlw Rci<u| %3f?rTf RyRRid «m*iRiji"fr^rnt:
-2. ^3Tf^4>HR^l%^TR"RF|^f % ^ T R H R ^ I ^ IH ^T RRT W TT %^ f^TT ^TTI •H^Ml +Hdi/^Tt> ^m*H <=H HI* ^TFT 1 ^TFT2 ^TFT 3
-1. <H^ldH ^fcMH-ORld d/dd-H^I fl dldy
-2. d <^ ^d if 4>Hdl slKI ^iRd ^4WJ7*i^Tt> ^IHsM 4>H<fl >> Vl-M< ^ Ml • H ^ fl +HR^1/'Hyxt» vJHsb*!) *f RdVI <fl <lRl
-3. ^ d ^I SWM +1 =I«TH
-4. •H^HIi +HHl/^^Tb ^HsM + ^ | Rd d£l ^ld +1 <*>K"I
-5. <H^dd •d^N-GRld d/dd-H?l ^ <H^K $l-M<SllRdl <=bl <HI<H H=M
-6. d^H Rm^m/^lR i. •HilRd ^H il R^KRMl g<HI i i. •niiRd ^H ii R-IK H^I Ri-m g^i
-1. ^#7tf^^r^R"4>HR^%^FTRl^d 3T^t«jc|^H^Tt^7T|tf%^T||
-2. i ^ f N ^n afR t^^wm 4>HR^i%^TR"Rnf ^ % ^ T R H R ' H ^ IH ^TRRT w*TT%^RRT^FTTI iffe: W W T ^ T ^ f T ^ FR y-HIRld f^TT ^ f ^ R T ^ F R ^ R - ^ "^t tWlRld f%^TT ^RT 11 WT WTT TT3Mt-2 (f^TR" 8(2) % 3)^<«l TT) ^Ffr 3Tfsrf^TR", 2013 # STRT 188 ^t ^T-STTTT (1) *f t^T^ #tfsT?T Wf % *TT«T w ft 3RT ^t *Tf ^ f ^ T # / ^ o f f, ^^^^mrr%^R,R^%3T#Tfi5^^TT^TwtfTTf%TTTTTTo h RL|4j ^t^%r%^ftff%y+fl'=h'i|Ji ^FTWT «TRT 134 # ^T-STTTT (3) % W^ (^) % 3T^RT *f (^) TRfsRr W ^T ^TFT 3TR WT $t ^Tfft (W ) ^tf^TM^TT/Sfter #• ^Tfft (n") *tf^TM^FTT/*fteT #• 3Rl% ( a) ^ tf 3RT SFJRt^T #• (TRW ( e) 3Tf^R- % ^q- if 3RT ^t Tjf TTl%, ^ ^ tf ft ( a) m T T 1 8 8 % ^ « T ^ T t ^ % 3 T # T ^ ^ 3 T ^ f ^ 3 T R % ^ ^ ' T T R ^ f % ^ r y WN # ? n f tw
-2. f ^ ^ ^ T T ^ T ^ f T T ^ i T t 7 t f % ^ # ^ ^ R R f ^ T ^ t % ^ f ft ( a) TRfsRr T5T ^r ^TFT aftr WT $t ^Tfft (a ) ^tf^TM^TT/Sfter #• ^Tfft
-(a) ^tf^TM^TT/Sfter #• 3Rl%
-(a) ?tf^T TT s*rew TT ^T #• ^rya" ?Tf, TJ^T ?f%r, ^ ^tf fr ( a) 3Tf^R- % ^q- if 3RT #• Tjf TTl%, ^ # t ft W^^T^R^r^TRfsTRr^rTSRf^TT^I^II f ^ Ft ^ tt # RTR- *R fWTSR f^TT |l (f^TT 10 % 3T*j*TC<T if) ^fr^T^TFT ^r f&m ^R--q^r ( WT *r) I SIM aftr^-Mdll*.
-(1) ? > K ^ r a r f * fm (^) ^RxT ?^TT jsft
-(i) ^m
-(ii) 3TfsTfTPT
-(i) ^ft ft^rf CiH^i+H
-(ii) TRT^T fer#
-(iii) 3rfsr?K
-(2) STR^T |^ <?rf^r $FK 3TT%^T TTl%
-(3) ^fT-=I^M ^dlU, ( f) 3TTFTpt?T ^T ^TTTT ( f ^ T)
-(4) c|^-HM ^dlU, (n") 3pq-=l4dM ^ d l U,
-(a) ^3r=rf£r%^TWR
-(i)^r(4)^r%r II. anf^nrt
-(iii) ^Ff?TT# jsft
-(iv) R +H % srsFr^T 3T^ srff^nrr On") 3TTTsrPt?r ^ srff^nrr ( f ^ r) pq) ?hfr sRfsr % ^TT sfrr 3rf^R-f?) 3F3TftT-=I^M 3HRd<4i (n") «j|HK^TF5T
-(a) ^T^? sfR ^^ HH^A
-(5) sfR (6) ^T %T ^ffe: 3Tfsrf^TR" # 3T^fr-III # 3Ffa|r^|< t^TR ^R- ^", ^T^-frf^ Wm, 3F? R=K"I affc ^ 1% ^ w ft ^t 3«wi^d -qT^F^srli 3TR^ (f^RTf/^nf) I 3TR y-IMHl 3 ( MM (*+ <H^K N=K«I K-41 Jl ^TTTT) II ST^TSTR III f^T3lPT(I+II ) IV ^FT (*) vJH-MHI ^y •HHill 4i| ^1 Mid {W) o^lHK W.I++I <sKK CO a-MK ^ M, <*>M*IM ^M <HK ^IHKISrR ^M +1 ^M ^-Hl £| HKddH CO +J-HKI 1^1 °HM (*0 Hxi <HHM CO <H=I^H <HK'li«l HlWlfcH Cs) ST^T^FT f^T ^R (^ ^ 3i) V <HIH=IIK+ <HR <*I^I6IK«I *KI <HK =K + H^H 3TR(III-IV ) VI <HIH=IIK+ Hi VII III <H*ll£ll<u| Hi IX WT, ^ rnm$\R (VII-VIII ) X
-1. ^T^TT
-2. ^ i ^ R id <*>< XI (IX-X) XII «K ^NMHI 3 <-II^/(^IH) III «K tHMHl + dR^-4 IV 'M tHMHl 3 <-ll^/(^IH) (=h<iH<ld) ( XII-XIII ) XV ^ ^ ^mr/(fTf^) (XI+XIV ) VI yid i)£i\ VM<<HM (^)ftf§Rr ^) f % ^ f ^f 3FTT1Tff€rf^f W T^ y^MHl^<MH Rtf^Sn^f^THIlNII: w.t. I II III IV 7tt%TT ^FT-'FT afk ^tf^FT <TRT-fTf?t WFF its
-1. 1ft ^ i ff if TTl% 3T^fT- III % 3FFTR Rifl-4 R^KuH *f i ll ^R>d ^M *T ^ f tf if 3FFTR IT ^ rf W WT FT^ft'TTI
-2. 3 j | c b f ^ + ^ n # ^ f ^ T T f % # ^ 3 T ^ c H H 4 4 d l # ^ f^ fT ^TFFT fflT ^1
-4. if^ f^FT srrfentt ^r ^r: y^i+n ffiT w | it, 31: ^ i +n ft irttw f i%4M=idT in i ti i if f f%i, 31: ^ i =M ft TTt% 3FT1-3TH ISlff IFFftl
-5. fW 3TRTIT^FTf 20 %1T^^3Tt^^ftt:^(^nim^?rtt?r)3FFr^^TtlT^FT|
-6. t Mt HR=I^H H WTW fFF |, T <?Ni=M ^fttt *f f f# H R ^H f 1TF1 ^FT-flFT WFT t 1?Tti. H. tWt H ft UTRII^FTIFF,TTRT, if^ =nwR+ f, SFFT*r n^:ft^TCJI
-7. iR:irti^rf%f%if ^sr t ^ I^Ffti f%ir^ t ^ i f^ ite, if^ f tf ft, ffiT I F FF ( I) i r if 3fk ^ FT ft IFT: T^FFTT *r ^FT-TFT ft irftw ft ^ ft 3nfsr sfR TTRTI
-(w) R H I RI 3nfsT*r^|iHH STTSFTfT, y.H-'TiH sfkRMdHI ( l) I F j i F T T m M dl f t l ' I T ^ ^ I F t l ^ ^ 'i fejddlijl ( l) f<FtT 3Ttsrt^FT, 2013 f ^ l i s f ff STSTTlffl W IT 3n^?Tf^T W3|^b|U| sftriFTI ( F) ffFF^FT;
-(w) FFFFTFFF, frr^; (TT) F F F F T F F F F; (F) F^TFfFFfFRrSFT
-12. <?Nl4>H FTFF (TTTT?T) % FJFK, FFJFT^FFTf R=K"I afk FfS^Rld, FftFFFR^RlRld FT%FFT^FFTf R ^i 3TTfFFf%F^TFF: =I^M RHIRF FFfF^FtFt I F ^ R ^ R^ FFTSTF^FFF ^
-1. y-iMH +I +<HIH F FT^? FFTf
-2. f^%?rFFFFFFTTF FT^?w^
-3. IFFTF +I4+<HIH! F FT^F FFTf
-4. FT^F afk FT^F *H^<~4 FRTFF FJ%/(FFT)
-5. FFflr % m F ^^ sftr F T ^ F ^^
-6. FFfit % FF F FT^? FK FT^F FFFFF
-13. ^=HM ^T^T^1JDRI+ STF, FT FT F^TF FF STF RHIRJI FF FTFTFF FTFK ft, %T%F^T <MH, STF R-MlPid ^FT ^RT FFT F^R: f%FT *Hl"ll FF ^ $\<4W^ FTFFF % FgFK ff I
-14. F^f FTF FF TFT F^sF cJFF-FF FTT WTF-FrRf ^FTF % FFTF ffFT ^ if^l
-15. FFT FF^Ff FT FFT WT"X#FTFF FTFFF FffF FTFTFFF FF 3TF^# % ST^FTW^ |^ ^TFfR FT F^F^TF F FRFFF FFT%F f, FFT/FF-FFT F FFTFF, FFTSTF, FTFT-FTFF FT fFFFTF FT TFFTF fFFTFT FT FF% f%FT FTF FTF fMt fFFTF F fMt FTF F Ftf FfTFFF FFf%F ffFT, FT Ff t%FT FTFFTI F^TF-FF FTT FTF-flRf WTF % OTT FfafF FJW TF^FFTF FTff WT F FTFFFTRrF f%FT FTF t^TF FFTT F^F TFFTF fFFTF FF f%FT FTFT |l F*FTFTTSTF FF RFY£ PR^i* ^t R HU ^i|R>d R^TM R=K"i
-1. ^ ft fWr w ft % f%^ ?f^f^r f^^fN- RCKUI TSTRI; ^R>d C^R-T^T sfrr ?rrrf%?r WT?r-fTR R=K"i, ?pR-T5r Mk ^TTW-frR" R=K"i t^TK ^?rTT w f r ^ ^ S T T ^ s r f s r f ^ R " #• ^i^\- III #• 3rrsTT3?f ^T ^ftf%?r HR=I<JH *rf|, w ft STTTT WR f%^TT *Hl"lll W% ^RRxt), ^ f td R~#T R=l<«l ^f%?T STJ^t *f 3TFTf% ^Pbd RTTI- R=K"I ^t t^TK ^ rf t ^ mM 3TT^?T ?M^%3Tsfk^R"wn"(1) 3ftr(2)T?:RRRfe!TT^f ?f%rwr"x^yi'=hH ^n+f *f RRRa s^narf ^\Z: ^T ^fT Wm y^lRld f%^TT ^TTTTf^RT^FTT^R-T^T^t y-HiRld f%^TT ^TRT|l <Ri^di< ^t R^-q R<=KU| sfrr ^ fr srfsrf^m", 2013 ^t srnr 137 sfrr w ft (*rw) RTR", 2014%R^12(1) ^ ^f -*T»ft * f%^T WRf it ?TTT ^fRT 3{R?^ || -f- W T T T ^R # # % ^ r ^ W J; Jf ^f%^f%^^TR ^iR_u,i srN^^ttft, f^nr, wm, RIRHH TT^di"^ft^fr3T^^f^: ^R ^ #• ?rrttw ^t f^R % T^TK w ft ^t ^nfspfR fsft ^R ^R # ?nffe #• f^TR % 3R^TK w ft % ^RPTt ^ WTT I. W f t #• OWN ^RT
-1. (¥) W ft ^T <*>KH~VU H^ M WTT (^-#0 (n") w ft % R^?FF (^f), wsr FR^FF, WFF, # ^R % ^fft f^RfR ?FR TT^T ^TT fWTsrr f%^ |i *TR?FRTr^r^t?nftw 1 *pnf, 2007 ^t*TT^TO%«rrc|^t RnRif^d # # #• ^f%f%ft^TFR"fRft|i FR?FF, WT FR?FF ft ^TT t, R^FF H ^M WTT (f^T) ?T«TT WPF, *rf^R ft ^?TT Tf 3TR-^ ^T FTFJt %WT WTT (3{R-^ ( R) ^ R R ft #T 3TTf TFT ^TT 3TR5R ^ (xjf-ijf^) ^ HH TR ^R ^W T?: fWTSTT f%TT ^" # ^TftW (cTTftw/TffRT/^)
-5. (^) * F R ? F F -^ ft t ^F ft ?TTfFJ* f^FR STTTT 134 f 3T?fR ftftf^J sfrf ^FT ^TR^PR SRjTTtF^T ff^T ^RT «TT (?rrftw/^£MiAR) RnRiRid %^r?nft wt^mt^FfeFF-^tfftt^F 1 ^ n f, 2007 ft^TT3*rcr^TCftfr fTSTTfTR (T^-Tjf^r) H<tf\H TR ^tf f yRl^n ^ ^TTSTTf%TT^FTft ?rrttw (?rrttwATfFrTAR) ^F ^RfrF % f%TT ^RT <ft ^
-6. * %wrftsrft ^RT ^R T? ?R?fr yR^knf m; fWTsrr ffq; ^pr ft ?rrfFJ (^rrttW^rfFTTAR) (W) ^TR ft, ^TTf^F TTTSTTT^" 3rf?R?R ft ?rrfFJ (?nfP¥MfpTT/R) (IT) *c| |R+ TrTSTRW 3TfgR?R ft RSTTFR ?nfFJ (^nftwATfFTT/^R) (W) ^TTf^F ^TTSTPOT 3rf?R?R ft ?nfFJ f^FR ^p gfTTft sTRT %WT 3FRf?T ffrT TTTT f
-9. (^) * W Wlft ft STTTT 2(87) f 3T?FRr ^TT ^Tft^Tf^T ftf Wj^ft f<T^t f ___ft__ ^TfT (W) ^ ft, W j ^ i ft W ft ft WTT ^T ^ # 3" ft W j ^ ft W ft ^T tft 3Tft TT^-Wj^ft Wft ^T ^TFT STTTT, f^re% 3fcFRr W ft W j ^ ft ft ^ f
-10. *%W T^rff ft 7TW (I) (^) ^IFrftST^ ft %Tift ^RVld %WFrftST^ ft ^ (O * % w r f tw *TT %wrftST^ ft ^ ^T 3TR-^T ^T (O* ^fcnHOw *TT %wrftST^ ft ^ ^ ^TFT (O * ^^FPrftST^ft TRFTcTT WTT ^TT ^KsllHOsr^ft ^ ft H41+<|J| WTT (¥.) ^ N O ^ ^ ^ N l H - O S T ^ f t ^ ^ W' ^fxF I IfrP II ___________________________ * ?Tf?: * TT^T ^T *f^T ffc TRT ^KFTWTT (O * ^NIHOST^ftf^frP%• #tfsr?rw ?w\TJTTSTTTTT^-
-11. (O -H<=hlCl f r fT ft ^?TT *t, W WTT?T f f d WF TT^ TTfFnrprftST^ ^ f T ^t srf&f^m", 2 0 1 3f 3t?Fra"%WyR^H TR tMf^nrt ft f TT i?r srn^Rd ff^T f ft ^TfT
-(r) WK?T % R-*i'i=ti xrt ^I^KSUHOST^ %• ^rFd" fMf^rcf ^ f^?FF ^T ^R
-(r) w ?TK?r% R ^+ TT^TTfFniFrttsT^^r STTTT 143 % 3f?nk ST^JT^ TTWN" ^rnrttsn"#• | _^t _ ^f
-12. (^) *^TT ^pfr srfsrf^m", 2013 ^3^5^111 ^r^f ^t ^f
-(r)*^fcr ^T ^FTT ft^PT: ^JtT ^T ^FK, ^ 3'+<=bl(l *TT f ^T (TRT) *TT #fTT TT TR-^'+^ld RTTI-M <*>KH7^R *T f^RT | <ft =llRlR4<=b 3ftr WT-^ I. ?pn"-T5T (1.4.2011 ^t TT OT^ «JTC W ft T^ Rxfl-4 ^f % RTTT ^ w ft 3rfsrf^TR", 2013 ^t ST^fT III % 3FpTK) RfMM (dl-O^/^M) (Rni=b/^i^/dt?) I.
-(3) Jk-»ll<l<*lP)<rt (+) • S W + I R R ^K
-(y) -sjl^Rd <=K «lRk=l (R=M) ()^T^T^H+I^H vifclK
-(4) •NI<l<*lP)rt (KM^+IH+^fclK ( y ) ^ H K^ ()-^-4 ^ I ^ I WM O)H^MM+^sHslfcl
-(1) JK-'H^^llfd-m W^N<^llfd-m
-(iii) ^ ^M +14
-(2) ^T^anl^Rt (^)^;f^%?T OOdiRni (t|)d=K 4KH+< ^d,<"4 (>. ) ^+lRl+'k|J| 4<<HRN (^)<H-M -H<H^IIHHI $*T T I. spRT^ (01.04.20111 %^ m^Tft^T ^T ftftrf&Tt f^fsnft^T^r •H^Kxi ^l H\Mi <HM=M fcH (<HNdH + MU, <-lHd) 3TRl%€r sfR 3Tfsr^^T ^ft^T'fiW •^yfd^d ?feu| •sil^Rld =K«lPk=l <*M (^H-MI I^IHK^d +<) ^r RBI-M) +I -ciHNl^n *H<H |^<<HIIW-MI (<Hl^d <HIIW-m •Hljjd) +41: oH$H"l <HK * m+ •^HI + <|J| H=W l^<<HIIW-m ^ H ld + M--11^ m*j <HI^Hld +<<HIRd-m (H=M) ^i^<Hilw-m, -=k"\ <w<*\\vm (+) dlM<=bl
-(tel) aMM H|U|| (TT) T^? aftr IN? srft^m' (^)oM - l l ^ l l ' k HI O.)^i 4<<HRN (+) <lPk=l (W)^WT H=W ^l^<HIIW-m R.-m ^IH =IMI RRsr^pr HCH 4 K ^ IH H<sll <*M (^H-MI I^IHK^d +<) $*T II. <pR T^ ^TfN" (01.04.2011 W\ m OTfT ^TC m^T ft T| R"#T ^ % TTFT% *f WT"J) ^ f Mt % 3^fK RrgjT ?pR T^T ^ (SFTTT1% W J; if) ^. 4N<=biRi+ ^snr(srsrft^r) w\ R=RUI H=K«I ^ l ^ ^ r s T R a r e ra ^ di Tf^frrsrFT arefsr ^\4/\i^M< STRf^^fFT -|R?f ^T -<*M qy + Kl ^ <HI^Hld ^HldM <\\Art f ^T *H|iyd' H^ + KI fl ^1 <HR oUiN RxlM Hgl sllfe-Mdl +1 <iM + IM<=b HKH=Mdl <*M 'fe'JI 4< ^RM $<*l iN + IM<=b viSIK (^yld^d) ^. <H^<*>IRI<*>^TTT(sNft^r) ^TR=I<«I ftftrf&Tt ^ l ^ ^ r s T R a r e ra ^Rdl Tf^frrsrFT aRft H\*\ H< yid-H4-4 ?feu| -<*M qy+Kl 3 •tHmd H^+KI 3 ^i 4k «HT^U-H m? <*M 'fe'JI 4k ^ R^ $<*l <*iy+IM + viSIK (^yR^d) •i^+d 4R 3 ^ R^l<=bl £KI *T. <JN+lRR ^W 4tT 3Tf^fT (STSrft^r, t S T T F t^ RfirfM ^i^^^'wrN'SRra ^Rdi ^^^mrn'SRTsr ^ Rd <H\i\H ^f^f^^nTT <H-4 *HI9d H^ + KI *l ^1 4k <H-4 ?feu| 4<<HRM $<H i M ^ I M* ?feU| 4)'< <MliN <=MI: |dd 4l'< ^l + lfH^ -Ai.^ 4k -•Hd'Bld Hy + I<l^ -3F5T*r H=M iN<*>IM<*> 'ti'JI 4)'< <HliN (•^yR^d, ^ ^R M({) =hHH 1 + H^I+I/3M <Hm+IK-MI sTTTT ^T ^W 3TR" 3(RH {tz$ t\HlJ\ III +1 f^H"! 6. A(iv) } *T. <JN+|RH ^TT 3TR" STRFT (?i=H-H<) ^T R=K"I ^i^^^'wr N'SRra ^dddl -H <?mrR 3MST ^ R ld <H\i\H ^TR^RRSR $<H i M ^ I M* ?feu| 4K <*lliN W. ^d <HR VI + IW ^te«J| 4K 3(RW %f%TT^T^STPT/*r% -•Hd'Rld Hy + I<l *) -3F?Tt H=M iN<*>IM<*> 'ti'JI 4K <HliN (M+1-^=0 =hHH 1 + H^I=H/3M <Hm+IK-MI sTRT ^T ^W 3TR" 3(RH {tz$ ^Hi^i III fl ^ ^ "0 6. 6 (iv) } ^^IHKMMo-M ^TR=K«I M MM -H^-H^^rsFTamy" ^dddl -H^mld ^f TTf %• srfsr^ 3if TTf % sffar ?5f TTf %• srfsr^ ^f ¥Tf %sft?R" srf^r, tsr *TFT ^ ^yRl^d, dSI ^ld ITT VI + IW $<H ^IHKyiLd°-4 W. f <HK*l'=hl*-lK 'ITT % f%^ ^TFTSTR/Wr H=M =^IHK yiLd°-M 4>H<fl ~k> ^ly + lR-MI £KI <M # fM^t 6s(iii) } III. Rxfl-4 ^M4^- ^ R,^ r #• ?rrttw f q f c 3 ^^ RIMR ^ ^ ft) #f^rw% 3R^TK^RT^T(SRTT1%^. *r)
-1. ^ ^ ^ S T ^ i p ^ f K R ^ T ^ t ^ ^ ^ T T ^ f ^ f^
-2. *^xT ?RT 3TT%^T
-4. *wrfsfR sRfsr % ^TTR W ?RT STR^R SR
-5. * R ^# WR sTRT STTRR *H Kxl t^ ^ft?R
-6. *R^ft f^rfr sfrr/^T 3R^r -H -H I^M Rl 4T % *nwr *r STTRR *WKTI t^ ^ f tR
-7. *wrf?fR sRfsr % ^TTR ^vm wffk ^ ^rff ^t WTT
-8. *wrf?fR3Rfsrib-f4i^ T T H 4 1^ ^ " ^T
-11. *R^THRHf W^ ^?RT ^fT RRT W
-12. *TR-^RTf?T R^Tf? fttRT
-13. *<MI<f>d RSl'-Kf^^RRTff f^fRTW
-14. *RSR TK ^fk?R ^RRT 3TR ^T f^R, ^RR T^T f^RT W
-16. *^TR^fT ^TRTf Tf R%?T
-17. **K<*>lfl +HMA|)tR%^
-18. *t*rR3TRfMt
-19. *R§RFF 1%STT T!$ *R4TT RfsT TT 3RTOT % f%TT ^q- ?RTTl%
-20. *3RT+KHRdRSR
-21. *TTT^-18 (^^R fr)%3R^nT'H^=I^K^T5R^R %
-22. **K+I(1 R I ^ R R ^ ( W T ^ ^ R R ^M *^M<fl ^TTSR^R
-23. *R^?R7f ^RT 3RRR ^T ^t *Tf ^F?
-24. *3RT gTRT ^ K TR ^T ^t Tjf ^TRf
-25. *^TfRp" ^R (^T ?RRR ?RTTf?T)
-26. *^T: ^nft 'H-HH^d ^RT
-27. *R^ft ^R«TFR 3rf$R^R *T ^STTT
-28. *f^fUHH^T»^rTC
-29. *3RT =hKM)<d ^OT^-R^R
-30. * 3RT <=bKHkd ^STK-3RR^R
-31. *=iiRiR^+^RR-,^r
-32. *wrfsfR sRfsr % ^ RR ^R ?RR t srf&wf ^T TRRR^R
-33. * ^^#T3Rf|"%^TR3TflmT^?tR^t3TfsR3it^^HRc|^H
-34. * Wrf?fR 3RfsT % ^TR RifRTf ?RTf *f srfsRR ^ ^RRR#T
-35. *^^#T3Rf|-%^TR^Tft3Tl?R^(f^#^frt)
-36. *wrf?fR sRfsr % ^ RR ^nft srfsm (^. t)
-37. *^y+iRi+^snT%^RRTrftR^3ftT^rT?:^TRr
-38. *^^+lRl+^?TK%^RRtftR^3ftT^rT?:^TRr ^ W T ^ H R ^ H I ^ T R S K UI ^
-40. w ft ^T R^FT i£R
-41. ^TNfR 3prfsT % ^RR ^T ^TTSTK^f # 7TW f^Rf R^fT FTFR % 31?!% ?RT STRfer f%TT
-42. *^TR^R^FJT
-43. *fR f^srr sTTf^nrt (^ sTTft^nrt ?ff|?r)
-44. *3PTSRW3fR 3^1 + ^1
-45. ^ ^ I R T N ^ M I RM ^ f%^TT W RRST ^R IV. WTTSTR SRfsr % ^TR TT^t *Tf $RT ^ (SRTTf?T ^. *T) ^fibAl vH< <Hl£HHl VM< f*r
-(a) HIH* ^ 00 <M1H-H ^ ( i ) < i^ ^ 0) l^-Kl/^|£mMI H\M<\ 4> 'HHRsIdH 3 -cKHH R41 ^JMH ^.) <H-4 ^(|y-HM1 -siMdH (-1) l^-Kl/^l&HMI H\M<\ 4> •HHRSMH 3 ) ^ ^ i ^ Hl -3j|s|dH O) =M-IKi W.I + R<=b<*H -Ml^iHI {i U.'H 41 41) (?T)3RT
-(or) TRWTRaRtsT + < KM 41 *\{H\M< ^I +1 f*T«RTTf?T i H f l ^ f t ^ Tf ^ i H f l s T ^ ^ ^ tR (^rt), 3TFrf%"(^t) ^TyRl$«i sff^rgf^ (f^rt) ^fli % ST^TR ^TfPrftST^ #• f41fR) (*ff), 3TFrf% (*ff) *TT yfd$<-l 3TT^frP ( f M) ^ f^?FF ^t ft^rf^Rt (^mvrfrm;#• ftrtt) an^r, 2003%Tftsr *r RCKUI ft (^niFrttST^^tftq^) 3TT^?T, 2003^mxf ft TfT 7fFrtt5T^ #• ft^) STI^T, 2003 % 3TcFRT RRf^d f^t Tt %WTftST^ ^t fMf^RT MMM RHld H,<HyiH<ly+ +1 ldLLlWNI l^<<Hiiw-m dIM + l =hHH 1 £RI y<M ^1 M-MI 'Ml ^ul *Hl3d 'Hy + R ^ ^ K / f c l RI 188 •HN^IM+ HyH +1 •Nl'fld Hfcll <Hr*H<sll +1 <H^<y«l • H I N m ^ ^ dl vifelK+l *\{ HISRT^TH£IIRd -iH-MHl wm •HiHm-Nd'w +HH-m HlfclMR*-HR<*><HI'H Hly-N^N H^ STRfsT^^fiW ^Hly-HMI <a\4i<i THTsRT^'HfcllRd -cSH^Hl +1 M =hi|<=b<u| 3FT RT srf^FRit aftr ^rrw %wrfter^ *r ^Rfsra" R=R"i T mf\ sTRT WT?T srf^T^t ^T 3FjTSP*r, ^TFT?T %WT 3Tf^%W f^TR" % 3f?FRr 3Tfs|%1%?r f __ft__^fT ^ ^ q ^ % # ^ 3 T f ^ % ^ # ^ y i H ( l ^ ^=^ ^ < + R s r R T 3 T l ^^ __ft__^TfT
-3. ^ f t, ?rTW<^IH{lOT%3^pkRMl<=MIH ^Jgt^^cHKl^T^rT I. ^mr aftrfrf^r^T R=K«I (1.4.2011 ^t TT^I%^TTC OTft^t^T% RTTI-M ^f % f % ^ ^ w ft 3rfsrf^TR", 2013 # 3^-41 % ST^TR) 3dRl *l 'H^fSld <Hi<=b^ (^d"ddT Wrf?frT SRfsT) %• (dldy/^lrf/d^)^" ?T<=b (dldfel/^lrfM) d'<=b (dl(l<s|/^lrfM) (I) y^lMH *l ( HW
-(i) NHmd -ckHKl +1 H+l
-(ii) MIHK^d dl?l vicHK") fl fMt
-(iii)*HMI '+1 H*l 41 < 31 ^RT f Md + I<HK
-(i) HHd =1^1 +1 H*l
-(ii) ^IHKR>l^l^=Rd <Hl'<f)
-(iii)*HMI '+1 H*l -Ml ^ Id (II) ST^TSTFT (III) 0.00 0.00 $<H <NH (I+II) (IV) ^FT <HHM HHd d^<H), + k d li + 3T#T ?T«TT ^ 1H K % 3T?fM-Wl<*> <£) dlRl + l<H) if HKdd^H =M-lkl <Hm <^-4 y<Mfein H I I M JH Hymly+i +1 ^ WH «lmi ^-M R^d -SJUISH ST^T^FT (V) TR WK (III-IV) % ^ ^TPT (VI) <HIH=IIK+ *K (VII) <H^ISIK«I *KI <HK =K (V-VI) (IX) ^%^WJ^ (VII-VIII) (X) ^T^FT (XI) (XIV) (XVI) ( 1 ) ^r
-(2) dH^d W T^ I. ^TT^r aftr fTf^" ^T f^T^T (01.04.2011 *T 3TR*T f fr ^T% RTTIM =l tf % f%^ WT^) M MM %_ (dldfel/^lrfM)^ ?T<=b (dldfel/^lrfM) 'd+ (dlOfel/^lrfM) 'ET^STR^
-(i) HH|t)d dfd^l +! H*l
-(ii) ^IHK +l *\i <=lfd/Hl +l HsW
-(iii) ^ N l = fl RsPl 4I -SH^RT f Md <=bl<Hl<
-(i) HH|t)d dfd^l +! H*|
-(ii) ^IHK l+U, -"IM, =I^<HI +l HsH
-(iii) ^ N l = fl RsPl 4I -SH^RT RT TR ^TSTPT 'JH: Hshl 4> dK +l *\i <sKK (^ <H>^KI 4R <HldR<td ^1 (^ ftLH«l-3) tR&H HlR^RH HyiHd^NI +1 *KM <*MM R^d ajk|yd ^IHfcH^'JI <Hl'<<HHI+<«l SRT^FT J^T^RT RH-4MH 3 ^) <Hl^jRd =h< 'Hf^d <H\M*< f^T - 2: ^T: f%# % f%TT ^t M ~®fft W\ R=K"I RnRlRld TTTFTT % aT^TR f^TT ^TRTT |-^IHKf%TTTTTT^i;3Tf#wfte-ft^PTT 3: ^u^Kl afk ^R)R+d ^ ff % 3T*ftT ^T R=K«I RnRlRld TTTTTTT % sr^TR f^TT ^TRT |-^u^|<f sfR 3rRrRw ^ ff ^ 3TRf^7 ^F + <H"^I<I afk ajRR<*d pff ^t w f k– *feR ark ajRR+d ^ ff ^T aff?RT ^RF II. R^dJT WRT afk frf^ TR (?RRTl% *f) (01.04.2011 # ^TT ^ 1% ^K STTTW ft^" ^T% RTTI-4 ^Pf %f%TTWT"J) ^. R^fr ^pr 13TR- ^T Rc|<u| RfirfM ^ l ^ ^ r s l R T s r e ra ^d=idl H <m?m amy-<*MM djUnmNi •wim^i <=^K-:>1H <JN<*I ^ H<m*i *J,H>
-R T TRT R=R«I ^l^^^rslRTaRra ^d=idl H <m?m amy-
-(i) +^HI •Hmill
-(ii) ^d=ti<Hl'<<HMR<+d ^
-(iii) ^ Id ^i^\ %TT^TT^FT <=^K-:> H ^N R%3ft gsr if f^r ^PT 0.00 0.00 III. f^?ft ^ M ^- ^srWfa" sRfsr % ^ TR ^mr aftr frf?r %w ^ (SFTTT % *r)
-1. *ywiRd ^mrf?r ^rf^r
-2. *srft ^>TT ST^T (^. if) ^ ?rjf?r
-3. *f^fr wt$\ *r 3TR
-4. * f^ft ^fr t *rc
-5. **K+IO ^rrfS)<=b<|jrT ^r^rp^r < NH ^ I R = F) ^TTST^R
-6. *#f^ P+<MI
-7. *?r^K sfR ^fdR^d ^ ff ^T ^T#q-
-9. *TTT^-i (^^r^ft)%3T^rK?Rl^^5T^T^%|5?rfTT3pjr IV. w ft % g ^T -cKHK~T TT ^TT3?f %• ^RfsR" R=K"I ^TT? ft f^T WTTA^TT pMt ^TT? TT *faT %4t ^ (3TTf #T T€ A^T 'ft tft TT^- 4 sfff ^T #§")) _____________ 3?<TTC ^T R=RU| ^TT %^T %4t 3?<TTC TT *faT %4t ^T 3TT# (^. *T) 3TfsRKTR" 3{Rf ^ rT ^FTT 3?<TTC ^TT %^T pMt (3TTf it tft/t^T it €T T^T 8 sfarf ^T ife) 3?<TTC TT *faT ^T R=R"I ^TFTK ^ft>^T%if I V. #PFFrftSR?f ft FftfR" (Tf), STFTfrT (Tf)^TT ^ f ^T 3T^jfrF (TT) ^T R=RU|
-1. *W^IH(lSTfTftft'tt£f41'i>d ^ " ^ I ^ T ^ f t ^ S T F r f ^ T T y f d ^^ P i ^ Mi f t^ f ft ^ (?T) iftf ^t ftTt^ % 3T^fK %7fFTftST^ ft f41<t>R (^f), STFrfrT (TT) TT yR$«l sn^jfrF (TT) VK R%3FF ft R ^ Mi %n*i ?r-<t>KH"Rd •Hi-HiPi'ti > r&g33l
-1. *3T^fsrf^ra%^tsr#+KHl>d ^imiRi+ -CSXR^IR^I f t ^ F TT ft~*nTfrf (^nfhi'/TTT^M) %• (?nfN"ATTfM)
-2. (^) *W ^RT 3f TTfTTg^fr +HR-4T ft ^FTT sft ?TTfrm" TfT (W) ^ ft, <ft W ^FK % STf^R^ (ff) ft WTT
-3. (^) *W ^RT 3f f f# ST^q- 3|Rd<:=| Off) (^KI3<u|H^H STTjf^, *j^T 5FT 3TTf^) ft ^FTT Zttfitrt f W ^t (W) ^ ft ?f> W ^FTT % 3Tf^R5T Off) ft WTT ^ ft, •?ft W Tt
-(b)<=bKHRd^HlRl<=b-4xK<lR^I ft ^fRFd" R f ^ -^ ^TTTRWft ^^ f ty w i Rd HR^HniarfTT +^1 wt RJ^N^D+H _ Mft ft 2nRi<=b ^Tft + KH7U WTTRpF + MlR=ld fR"^TFft HR^Hdlstf ^TT^FfsFff ft ^MRR T^T
-5. +KH)\d ^imiPl+ -CSTR^IR^I *|RR ^ WR
-6. R^^R^^tf^^aft^R^^TPT
-7. RtsrfRrr # TT^T TR ^FT ( ^ r fw TR *f -iR<-iRid SFTTTRT ^T ^t ^rRw)
-(a) RxTl^ ^f f ^ ^ f t ^ ^ n ^ f w s R T T Rr
-(w) sr^rf^r sFTTTf^r, ^ f rt ft;
-(1) (2) (3) (4) (5) (6) (7) (8) HR^TMHI (1)FTFfrT
-(2)^ H M ( ) T^Rfff TT^rsfR HR-MHHI NH +1 ^1 <b\A*H HHRw ^R"(2) H R ^ H I IJ <HK<*>MsM 1 2 3 $5T *f>HKH T^f# ^T R=RU| ^: ^Xi ftq^ TT SFRTRT T# ^f ^?r % ^TTTI 3TR ^T^ff ark ^ftft % 3T5FTT # ^T TfT |l wrft srfsrf^TR", 2013 ^t mrr 188 #• ^T-STTTT (1) *r ^f^?r ^jfsnr Tr^r^rrf % *TFT, w ft ITTTT ^t *Tf ^ f c n t M ^ rw %
-1. ^^R<i<tf ^<^*qi<iiT ^^04=1^1 <T^>TR=KUI ^tap^^fsq-diisiKTTT^f f % ^ i^ (¥) ^Rfsra" 'TST^R ^T ^TFT ark 7RST # STfft ( ) ^, ^ ^ tf ft, '?T%r Ttf^T *TT ^ RW TT ^ R fR #• g^T 3Tf (¥. ) ^T ^FTT ?T #• *Tf 7tf%?T# ^TT ^TPTT3?f *TT TT^TfK WJ sfrf%W () «fr# % ^"kn ^t m^m (#) (??) srf^T, ^ #t ft", % ^T *T ^f SRTTl%
-(h) STTTT 188 % WR" H <«&<*> % at?pk ^TT s^rf^ mrnvn 3Tflr%?R *f TTTf^r f t ^r t^^i # wrttw (¥) ^Rfsra" 'TST^R ^T ^TFT aftr ^RST ^t ^ f ft ( ?) ^f%?T/^RFTT/^RfR #• ^Tfft () *if^TM^FIT/*i ^ =1 £ I < #• 3T^flT () ^, ^ ^ tf ft, *T%T ^tf^T *TT ^ RW TT ^ R fR #• ^5^1" ?Tt *tFT II-TsT ^ 3(i) «TKcT ^TT UW^: smmw 29 (??) Sff^T, R^ #t ft", % ^R *T #fd" SRTTl%
-1. *SfTTT 134 % 3R^TK *m-M<*> ^R *T srfgRRRR ?pR T^T ^ R% (R^ ^ ftR*, ^ N l H Ow # ftR* affc SRT < ^ l^ R|d") ^TeTR
-2. snrr129%3T^rK'H^i^fciRi4)^TR=i<|J| ^er^r
-4. RR^F WTTTW srfsr^R 3)i-M!Pid R|T ^ R T R R ? FR sfrr^TT^"^T PM<UI 5 ^3 5 Rifl^ ^^TT<=llR'=h3T^TSrTT iT3Tfsr%?R%RwK^T^^^<H T^T WR
-6. mrr143%3f?r%3R^^^^rN"#^Rft5n"ftTtt WR
-7. **mR34%3RRTCRfi^^^3Tf^lPld WTR sffc RR %W ^t ?R WR
-8. WR 1 TTg-3TR ^ ft ^feTR
-9. WR # TTg- 3TR ftq^ ^feTR
-10. ¥ R R 4 RR ^T PM<U| W
-11. 3F3T^Pd^1^TRd<|J| ^feTR 1 2. t # T O W R^ WR t; ^ Tjf% ^ RT ^f% 3RT -iR^lPjd *HR Pi=l<u|, W RF ^R ^ dRT WTR affc fTR ^RIT Mk 3fR ^ffsR WTRRR % 3 F R Kf pRTT ?nfr ^ R> srfsTRTR", 2013 % 3FR^RRf^R ^PRF^R%• fRTSTftd" sfR 3rf?)tWlPld |l t ^f sftgf%wmrf f%^ft^M+id a f t r R ? R R % 3 R ^ T R W T M kw^ w # 3 f R T f t ^ R R * r f r ^ ^ |i ^ f ^ R T R # % R R 5F (RR¥ /RfAR) % TR^R *TW * ^TR RfsPfR f%R ^RT |l W WT TK fRTSR W WR ^R % 7RST R ftpRR ^R *f ffRSTkd" ^R> % ^RST f?R3FF R WPF R R^R *KHH *R^?FF R WT R^PF ^T #T 3TTf TR; R 5RSR? ^ 3TRR^ ^ -; R ^RFRT WTT, R^ R^ ft, R ^R ^T 3TRR^ ^Rf ( * R f I # W, ^"STTt^rTT^STTt^^R^R^f, 3^R 3TR-^T ^T ^T ^#R3" ^) W.tf. 1/19/201 3R>TT?T-V
-MINISTRY OF CORPORATE AFFAIRS
-NOTIFICATION New Delhi,the 31st March, 2014 G.S.R.239 (E).- In exercise of the powers conferred under sub-sections (1) and (3) of section 128, sub-section (3) of section 129, section 133, section 134, sub-section (4) of section 135, sub-section (1) of section 136, section 137 and section 138 read with section 469 of the Companies Act, 2013, and in supersession of the Companies (Central Government’s) General Rules and Forms, 1956 or any other rules prescribed under the Companies Act, 1956 (1 of 1956) on matters covered under these rules, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:-
 1. Short title and commencement. -
 (1) These rules may be called the Companies (Accounts) Rules, 2014.
 (2) They shall come into force on the 1st day of April, 2014.
+
+## Provision 2
+
 2. Definitions.- (1) In these rules, unless the context otherwise requires,-
 (a) “Act” means the Companies Act, 2013 (18 of 2013);
 (b) “Annexure” means the Annexure to these rules;
@@ -207,6 +27,9 @@ NOTIFICATION New Delhi,the 31st March, 2014 G.S.R.239 (E).- In exercise of the p
 (e) “Schedule” means the Schedule to the Act;
 (f) “section” means the section of the Act;
 (2) The words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014, shall have the meanings respectively assigned to them in the Act or in the said Rules.
+
+## Provision 3
+
 3. Manner of books of account to be kept in electronic mode.- (1) The books of account and other relevant books and papers maintained in electronic mode shall remain accessible in India so as to be usable for subsequent reference.
 (2) The books of account and other relevant books and papers referred to in sub-rule (1) shall be retained completely in the format in which they were originally generated, sent or received, or in a format which shall present accurately the information generated, sent or received and the information contained in the electronic records shall remain complete and unaltered.
 (3) The information received from branch offices shall not be altered and shall be kept in a manner where it shall depict what was originally received from the branches.
@@ -219,15 +42,25 @@ Provided that the back-up of the books of account and other books and papers of 
 (c) the location of the service provider (wherever applicable);
 (d) where the books of account and other books and papers are maintained on cloud, such address as provided by the service provider.
 Explanation.- For the purposes of this rule, the expression "electronic mode" includes “electronic form” as defined in clause (r) of sub-section (1) of section 2 of Information Technology Act, 2000 (21 of 2000) and also includes an electronic record as defined in clause (t) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000) and “books of account ” shall have the meaning assigned to it under the Act.
+
+## Provision 4
+
 4. Conditions regarding maintenance and inspection of certain financial information by directors.- (1) The summarised returns of the books of account of the company kept and maintained outside India shall be sent to the registered office at quarterly intervals, which shall be kept and maintained at the registered office of the company and kept open to directors for inspection.
 (2) Where any other financial information maintained outside the country is required by a director, the director shall furnish a request to the company setting out the full details of the financial information sought, the period for which such information is sought.
 (3) The company shall produce such financial information to the director within fifteen days of the date of receipt of the written request.
 (4) The financial information required under sub-rules (2) and (3) shall be sought for by the director himself and not by or through his power of attorney holder or agent or representative.
+
+## Provision 5
+
 5. Form of Statement containing salient features of financial statements of subsidiaries.- The statement containing the salient feature of the financial statement of a company’s subsidiary or subsidiaries, associate company or companies and joint venture or ventures under the first proviso to sub-section (3) of section 129 shall be in Form AOC-1.
-6. Manner of consolidation of accounts.- The consolidation of financial statements of the company shall be made in accordance with the provisions of Schedule III of the Act and the applicable accounting standards:
-Provided that in case of a company covered under sub-section (3) of section 129 which is not required to prepare consolidated financial statements under the Accounting Standards, it shall be sufficient if the company complies with provisions on consolidated financial statements provided in Schedule III of the Act.
+
+## Provision 7
+
 7. Transitional provisions with respect to Accounting Standards.- (1) The standards of accounting as specified under the Companies Act, 1956 (1 of 1956) shall be deemed to be the accounting standards until accounting standards are specified by the Central Government under section 133.
 (2) Till the National Financial Reporting Authority is constituted under section 132 of the Act, the Central Government may prescribe the standards of accounting or any addendum thereto, as recommended by the Institute of Chartered Accountants of India in consultation with and after examination of the recommendations made by the National Advisory Committee on Accounting Standards constituted under section 210A of the Companies Act, 1956 (1 of 1956).
+
+## Provision 8
+
 8. Matters to be included in Board’s report.- (1) The Board’s Report shall be prepared based on the stand alone financial statements of the company and the report shall contain a separate section wherein a report on the performance and financial position of each of the subsidiaries, associates and joint venture companies included in the consolidated financial statement is presented.
 (2) The Report of the Board shall contain the particulars of contracts or arrangements with related parties referred to in sub-section (1) of section 188 in the Form AOC-2.
 (3) The report of the Board shall contain the following information and details, namely:-(A) Conservation of energy-
@@ -258,17 +91,24 @@ Provided that in case of a company covered under sub-section (3) of section 129 
 (vi) the details of deposits which are not in compliance with the requirements of Chapter V of the Act;
 (vii) the details of significant and material orders passed by the regulators or courts or tribunals impacting the going concern status and company’s operations in future;
 (viii) the details in respect of adequacy of internal financial controls with reference to the Financial Statements.
+
+## Provision 9
+
 9. Disclosures about CSR Policy.- The disclosure of contents of Corporate Social Responsibility Policy in the Board’s report and on the company’s website, if any, shall be as per annexure attached to the Companies (Corporate Social Responsibility Policy) Rules, 2014.
+
+## Provision 10
+
 10. Statement containing salient features of financial statements.- The statement containing features of documents referred to in first proviso to sub-section (1) of section 136 shall be in Form AOC-3.
+
+## Provision 11
+
 11. Manner of circulation of financial statements in certain cases.- In case of all listed companies and such public companies which have a net worth of more than one crore rupees and turnover of more than ten crore rupees, the financial statements may be sent-
 (a) by electronic mode to such members whose shareholding is in dematerialised format and whose email Ids are registered with Depository for communication purposes;
 (b) where Shareholding is held otherwise than by dematerialised format, to such members who have positively consented in writing for receiving by electronic mode; and
 (c) by despatch of physical copies through any recognised mode of delivery as specified under section 20 of the Act, in all other cases.
-12. Filing of financial statements and fees to be paid thereon.-
-(1) Every company shall file the financial statements with Registrar together with Form AOC-4.
-(2) The class of companies as may be notified by the Central Government from time to time, shall mandatorily file their financial statement in Extensible Business Reporting Language (XBRL) format and the Central Government may specify the manner of such filing under such notification for such class of companies.
-Explanation.- For the purposes of this sub-rule, the term “Extensible Business Reporting Language” means a standardised language for communication in electronic form to express, report or file financial information by companies under this rule.
-(3) The fees or additional fees referred to in sub-section (1) of section 137 and in the second proviso to the said sub section and in sub-section (2) of the said section shall be as specified in the Companies (Registration Offices and Fees) Rules, 2014.
+
+## Provision 13
+
 13. Companies required to appoint internal auditor.- (1) The following class of companies shall be required to appoint an internal auditor or a firm of internal auditors, namely:-
 (a) every listed company;
 (b) every unlisted public company having-
@@ -474,48 +314,6 @@ CONSOLIDATED FINANCIAL STATEMENTS
 (a) Liabilities
 (b) Provisions Net current assets Miscellaneous expenditure to the extent not written off or adjusted Profit and loss account Other (Please specify) TOTAL 0.00 0.00 II. Detailed Balance sheet items (Amount in Rs. ) as on balance sheet date (Applicable in case of financial year commencing on or after 01.04.2011) A. Details of long term borrowings (unsecured) Particulars Current reporting period Previous reporting period Bonds/ debentures Term Loans -From banks -From other parties Deferred payment liabilities Deposits Loans and advances from related parties Long term maturities of financial lease obligations Other loans & advances Total long term borrowings (unsecured) Out of above total, aggregate amount guaranteed by directors B. Details of short term borrowings (unsecured) Particulars Currents reporting period Previous reporting period Loans repayable on demand -From banks -From other parties Loans and advances from related parties Deposits Other loans and advances Total short term borrowings (unsecured) Out of above total, aggregate amount guaranteed by directors C. Details of long term loans and advances (unsecured, considered good) Particulars Current reporting period Previous reporting period Capital advances Security deposits Loans and advances to other related parties Other loans and advances Total long term loan and advances Less: Provision/ allowance for bad and doubtful loans and advances -From related parties -From others Net long term loan and advances (unsecured, considered good) Loans and advances due by directors/ other officers of the company (refer note 6.L.(iv) of Schedule III) D. Details of long term loans and advances (doubtful) Current reporting period Previous reporting period Capital advances Security deposits Loans and advances to related parties Other loans and advances Total long term loan and advances Less: Provision/ allowance for bad and doubtful loans and advances -From related parties -From others Net long term loan and advances (doubtful) Loans and advances due by directors/ other officers of the company (refer note 6. L(iv) of Schedule III) E. Details of trade receivables Particulars Current reporting Previous reporting period period Exceeding six Within six months Exceeding six Within six months months months Secured, considered good Unsecured, considered good Doubtful Total trade receivables Less: provision/ allowance for bad and doubtful debts Net trade receivables Debt due by (directors/others officers of the company (refer note
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 129]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 137]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 143]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 188]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 469]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
-## Provision 6
-
-6. M(iii) of Schedule III) III. Financial parameters – Balance sheet items (Amount in Rs. ) as on balance sheet date (unless specified otherwise)
-1. *Amount of issue for contracts without payment received in cash during reporting period T HE GAZETTE OF INDIA: EXTRAORDINARY PART II
-2. *Share application money given
-3. *Share application money given during the reporting period
-4. *Share application money received during the reporting period
-5. *Paid-up capital held by foreign company per cent
-6. *Paid-up capital held by foreign holding and/ or through its subsidiaries per cent
-7. *Number of shares bought back during the reporting period
-8. *Deposits accepted or renewed during the reporting period
-9. *Deposits matured and claimed but not paid during reporting period
-10. *Deposits matured and claimed but not paid
-11. *Deposits matured, but not claimed
-12. *Unclaimed matured debentures
-13. *Debentures claimed but not paid
-14. *Interest on deposits accrued and due but not paid
-15. *Unpaid dividend
-16. *Investment in subsidiary companies
-17. *Investment in government companies
-18. *Capital reserve
-19. *Amount due for transfer to Investor Education and Protection Fund (IEPF)
-20. *Inter-corporate deposits
-21. *Gross value of transaction as per AS- 18 (if applicable)
-22. *Capital subsidies or grants received from government authority(s)
-23. *Calls unpaid by directors
-24. *Calls unpaid by others
-25. *Forfeited shares (amount originally paid-up)
-26. *Forfeited shares reissued
-27. *Borrowing from foreign institutional agencies
-28. *Borrowing from foreign companies
-29. *Inter-corporate borrowings -secured
-
 ## Provision 30
 
 30. *Inter-corporate borrowings –unsecured
@@ -627,8 +425,4 @@ CONSOLIDATED FINANCIAL STATEMENTS
 10. Details of subsidiary(s) Attach
 11. Details of other entity(s) Attach
 12. Optional attachment(s) Attach Verification I confirm that all the particulars mentioned above are as per the attached balance sheet and profit and loss account and other related documents, all of which are duly signed and authenticated as required under the Companies Act, 2013. I also confirm that to the best of my knowledge and belief, the information given in the form and its attachments is correct and complete. I have been authorised by the Board of directors’ resolution number * dated___ (DD/MM/YYYY) To sign and submit this form. To be digitally signed by Managing Director or manager or secretary of the company *Designation *DIN of the director or Managing Director; or Income- tax PAN of the manager; or Membership number, if applicable or income-tax PAN of the secretary (Secretary of a company who is not a member of ICSI, may quote his/her income-tax PAN) F. No. 1/19/2013-CL-V RENUKA KUMAR, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 188]]
 

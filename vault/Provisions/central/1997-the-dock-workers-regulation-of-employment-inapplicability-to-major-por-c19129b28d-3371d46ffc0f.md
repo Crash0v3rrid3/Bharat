@@ -24,6 +24,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) “Dock Labour Board” means a Dock Labour Board established under section 5A of the Dock Workers (Regulation of Employment) Act, 1948 (9 of 1948);
 (d) “major port” has the same meaning as in the Indian Ports Act, 1908 (15 of 1908).
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/41ba8c8d8e5d66cd-ed794e817ced]]
+
 ## Provision 3
 
 3. Inapplicability of the provisions of the Dock Workers (Regulation of Employment) Act, 1948 to major ports.—The Central Government may, after settlement is arrived at between the Dock Labour Board of any major port, its workmen and the management of that major port in accordance with the provisions of the Industrial Disputes Act, 1947 (14 of 1947), direct, by notification in the Official Gazette that the provisions of the Dock Workers (Regulation of Employment) Act, 1948 (9 of 1948), shall cease to have effect in relation to that major port with effect from the date specified in that notification.

@@ -113,10 +113,6 @@ Explanation.—A work which benefits several holdings may be deemed to be an imp
 (43) “ village ” includes a town or city and all the land belonging to a village, town or city;
 (44) “ wada land ” means an open land in village site used for tethering cattle or storing crops or fodder, manure or other similar things. Revenue Areas
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 3
 
 3. Division of State into revenue areas.—For the purpose of this Code, the State shall be divided into divisions which shall consist of one or more districts (including the City of Bombay), and each district may consist of one or more sub-divisions, and each sub-division may consist of one or more talukas, and each taluka may consist of certain villages.
@@ -366,10 +362,6 @@ Provided that, nothing in this sub-section shall affect the right of holder of a
 (4) Notwithstanding anything contained in sub-section (1) or in any other provisions of this Code, or in any law for the time being in force it shall be lawful for an Occupant—Class II—to mortgage his property in favour of the State Government in consideration of a loan advanced to him by the State Government under the Land Improvement Loan Act, 1883 (XIX of 1883), the Agriculturists Loans Act, 1884 (XII of 1984), or the Bombay Non-Agriculturists Loans Act, 1928 (Bom. III of 1928), or in favour of a co-operative society or the State Bank of India constituted under section 3 of the State Bank of India Act, 1955 (23 of 1955), or a corresponding new bank within the meaning of clause (d) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), or the Maharashtra State Financial Corporation established under the relevant law in consideration of a loan advanced to him by such co-operative society, State Bank of India, corresponding new bank, or as the case be, Maharashtra State Financial Corporation, and without prejudice to any other remedy open to the State Government, The co-operative society, the State Bank of India, the corresponding new bank, or as the case may be, the Maharashtra State Financial Corporation in the event of such occupant making default in payment of such loan in accordance with terms on which such loan is granted, it shall be lawful for the State Government, the co-operative society, the State Bank of India, the corresponding new bank, or as the case may be, the Maharashtra State Financial Corporation to cause the occupancy to be attached and sold and the proceeds to be applied towards the payment of such loan. The Collector may, on the application of the co-operative society, the State Bank of India, the corresponding new Bank or the Maharashtra State Financial Corporation, and payment of the premium prescribed by the State Government in this behalf, by order in writing re-classify the occupant as Occupant—Class I; and on such re-classification, the occupant shall hold the occupancy of the land without any restriction on transfer under this Code.
 Explanation.—For the purposes of this section, “Scheduled Tribes” means such tribes or tribal communities or parts of, or groups within, such tribes or tribal communities as are deemed to be Scheduled Tribes in relation to the State of Maharashtra under Article 342 of the Constitution of India and persons, who belong to the tribes or Tribal communities, or parts of, or groups within tribes or tribal communities, specified in part VIIA of the Schedule to the Order made under the said article 342, but who are not resident in the localities specified in that Order who never the less need the protection of this section and section 36A (and it is hereby declared that they do need such protection) shall, for the purposes of those sections be treated in the same manner as members of the Scheduled Tribes.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-
 ## Provision 36A
 
 36A. Restrictions on transfers of occupancies by Tribals.––((1) Notwithstanding anything contained in sub-section (1) of section 36, no occupancy of a Tribal shall, after the commencement of the Maharashtra Land Revenue Code and Tenancy Laws (Amendment) Act, 1974 (Mah. XXXV of 1974), be transferred in favour of any non-Tribal by way of sale (including sales in execution of a decree of a Civil Court or an award or order of any Tribunal or authority), gift, exchange, mortgage, lease or otherwise, except on the application of such non-Tribal and except with the previous sanction—
@@ -466,10 +458,6 @@ Explanation.––For the purposes of sub-sections (3) and (4), if only one farm
 Provided that, the person who uses such premises for the micro enterprise and such small commercial purpose, and occupying the area not exceeding forty square meters for such purpose or for any micro, small and medium food processing industrial units, shall give intimation of the date on which such change of use of land has commenced and furnish other information in such form as may be prescribed, within thirty days from such date, to the Tahsildar through the village office and shall also endorse a copy thereof to the Collector.
 Provided further that, the use of land for any micro, small and medium food processing industrial units shall be deemed to be the use of land for agricultural purpose.
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 2]]
-
 ## Provision 42A
 
 42A. No permission required for change of use of land situate in area covered by Development plan.—(1) Notwithstanding anything contained in section 42,—
@@ -502,10 +490,6 @@ Provided also that, the challan or receipt of payment of conversion tax, non-agr
 42C. Provision for coversion of land use for lands included in the draft Regional plan.—
 (1) Where a land is situated in an area, for which draft Regional plan has been prepared and necessary notice regarding such draft Regional plan has been duly published in the Official Gazette or such Regional plan has been approved and published in the Official Gazette, the use of such land for the purposes of section 42 or section 44, shall be deemed to have been converted to corresponding non-agricultural use, once development permission on such land under section 18 of the Maharashtra Regional and Town Planning Act, 1966 (Mah. XXXVII of 1966) is granted, if the conversion tax and non-agricultural assessment, as per the provisions of this Act, and, in respect of a land held as Occupant Class-II, nazarana or premium and other Government dues levied for such conversion, as per the prevailing orders of the Government and the relevant provisions of the law, are paid.
 (2) Where a land is situated in an area for which draft Regional plan or draft Development plan has been prepared and necessary notice regarding such draft Regional plan or draft Development plan has been duly published in the Official Gazette or such Regional plan or, as the case may be, the Development Plan has been approved and published in the Official Gazette, the permission to build a farm building, given by the Collector under section 18 of the Maharashtra Regional and Town Planning Act, 1966 (Mah. XXXVII of 1966) or by the Planning Authority under the provisions of the aforesaid Act, shall be deemed to be the permission envisaged under section 41 for such farm building.
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
 
 ## Provision 42D
 
@@ -1158,10 +1142,6 @@ Provided that, no arrears of land revenue shall become payable by reason of such
 (b) The decision of the village committee or the committee nominated by the Survey Officer of the rank of District Inspector of Land Records, as the case may be, shall be final and binding on all the parties concerned. The amount of compensation payable by the applicant thereunder shall be recoverable from him as an arrear of land revenue. When such decision is given, the plan prepared by the Survey Officer, so far as it relates to revision of boundaries, shall also become final and the boundaries shall be deemed to be fixed accordingly.
 (5) When the boundary is so fixed under this section, it shall be deemed to be a settlement of boundary for the purposes of section 138.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 138
 
 138. Effect of settlement of boundary.—(1) The settlement of a boundary under any of the foregoing provisions of this Chapter shall be determinative––
@@ -1248,10 +1228,6 @@ Provided also that, where a person claims to have acquired a right with the perm
 Explanation I.—The rights mentioned above include a mortgage without possession, but do not include an easement or a charge not amounting to a mortgage of the kind specified in section 100 of the Transfer of Property Act, 1882 (IV of 1882).
 Explanation II.—A person in whose favour a mortgage is discharged or extinguished or lease determined, acquires a right within the meaning of this section.
 Explanation III.—For the purpose of this Chapter, the term “Talathi” includes any person appointed by the Collector to perform the duties of a Talathi under this Chapter.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 100]]
 
 ## Provision 150
 
@@ -1937,10 +1913,6 @@ Explanation.—“Rent” in this clause does not include, money paid for land t
 ## Provision 262A
 
 262A. Rate of assessment not to exceed percentage of market value.—Except as provided in the City Tenures Abolition Act for the initial assessment of land held on inami or special tenure, the rate of assessment of such lands in each revenue division shall not exceed such percentage of the average of the market value thereof, when used as unbuilt plots, as the State Government may, from time to time, fix in this behalf on the basis of the bank rate of interest published by the Reserve Bank of India under section 49 of the Reserve Bank of India Act, 1934 (II of 1934).
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 49]]
 
 ## Provision 262B
 

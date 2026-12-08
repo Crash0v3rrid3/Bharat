@@ -63,7 +63,3 @@ SECRETA RY TO GOVERNMENT 445 NOTIFICATION – II In exercise of the powers confe
 (ii) For any tender excess in case of individual works costing more than rupees twenty five lakhs or package of works costing more than rupees two crores. 1 2 3 Project Officer, District District Collector Director of Rural Development Rural Developme nt and Panchayat Raj. Agency. (This Notification issues with the concurrence of Finance Department vide its U.O. No.3888/ FS/P/2007, dated 1.12.2007). K.ASHOK VARDHAN SHETTY
 SECRETA RY TO GOVERNMENT 447
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1998-tamil-nadu-the-tamil-nadu-transparency-in-tenders-act-cebf94b1ad-c14b1329ebea]]
-

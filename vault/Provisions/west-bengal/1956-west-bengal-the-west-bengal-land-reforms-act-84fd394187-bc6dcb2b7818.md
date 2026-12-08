@@ -231,6 +231,14 @@ Provided tliat no ordcr lor he ~crminationo f cultivation, madc on lhc ground sp
 (2) Nolwithstanding any decision of any court to the conlrary, any proceedings continued by or before any such officer or authority and any order made by any such officer or authority, ailer his or its successor is appointed bul bcrorc such successor cornrncnccs ro iunclion, shall be deemed lo bc and to have always been validly continued or made.
 (3) Any appcal agains~an y ordcr rcfcrrcd to in sub-secuon (2) filed \vc lBen. before the commcncement of the Wcst Bengal Land Reforms . (Amendment) Act, 1960 or any order rnadc in any such appcal shall have no erfecl. The Wesr Betlgal hrrd Refortrrs Acr, 1955. ! West Ben. Act
 
+## Provision 30
+
+30. Drfr y~tdfi rral prrbticaiiorl o j re\~eritre-roll.-Ot1rit1ed by s. 13 of West Ben., XVIII of 1965.1
+
+## Provision 31
+
+31. Daref ront lvlrich seftlenren~ra kes eHect.-Omitted by s. 14 of Wesr Bell. Act XVllI of 1965.1 Owitfed by s. 14 of Wesr Ben. Act XVIII of 1965.1
+
 ## Provision 33
 
 33. Grounds for d,,te,n,,ti,o,n or.—The revenuc payable by a raiyar may bc ahered, in h em anner prescribed, by he Revcnue Oflicer if rhc holding of the r-aiyat has increased or decreased in area due lo amalgamation, purchnsc, parlition, sub-division, acquisilion or any other cause wliauoever subsequenr lo the delerrnina~iono f the rcvcnue. The Wesr Bengal Lard Refortr~sA ct,. West Ben. Act '. No suit or othcr legal proceedings shall bc insdlured in any Civil Coun in rcspect of thc dcternlinauon of any revenuc or hc omission to delemine any revenuc under this Chaptcr. . ( 1 ) A roiyat shall pay rcvenue in such instalmenls, in such manncr and at such times as may be prescribcd.
@@ -303,6 +311,9 @@ Provided that every appeal pending before a Special Judge appointed undcr scclio
 (7) The State Government may, by nolif cation in the Oficial Guzene. declare with rcgard to any arca specilicd in Ihe noliiication ha lhc record-of-righls lor cvcry villagc includcd in such arca has becn finally published and such notification shall be conclusive proof of such publication.
 (8) In any s u i ~or other proceeding in which a record-of-rights revised or prepared and finally published under this Chapter, or a duly certified copy OF the record or an extract hererrom, is produced, such rccord-ol-righ~ss hall be presumed lo have been final ly published unless such publica~ioni s expressly denied;
 (9) Every entry in he record-of-rights finally published under sub-section (2) inchding nn entry revised under sub-scclion (4) or ~wrrcctcd under secrion 5 1B ?or section 5 BB shall. subject to any modification by an order on appeal under sub-section (5). be presumed to be correcL ? * * * * * *. 'SIB. ( ) Any Rcvcnuc Offrccr specially empowered by the Statc Governmenr in this bchdf may, on an application or an his own molion. a any stage of revision or preparation of the rccord-of-rights undcr h i s Chaprer but before final publicarion of any such rccord-of-rights, rcvise or correcr any entry in such record+€-righrs aflcr giving the pcrsons inierested m oppor~unityo f bcing hcard and afrcr rrc0rding.h~rc asons herefor: of 1936). The Wesr Bellgal h n d Refonrrs Act, 1955, West Ben. Act (Clropter V1IA.-Preporalion or revisioli of record-of-rig11ts.-Sectiorls 5iBB, 51 C. 5JD.J Prividcd hat any order made under this sub-scction shall be appealable in accordmcc with the provisions of sub-sccuon (5) OF section 51A. '51BD. An officer specially crnpowered in h i s bchalf by the Stale Govemmcnt may revise or correcl my entry in any record-~Erightsi n respec of a rnauza a any stage b e h e or after final publication OF such rcc~id-OF-rightus ndcr this Chapter if it is necessary, in his opinion, to do so in pursuance of an ordcr under Chapter IIB or on accounl of any Providcd that no such revision or correction shall be made, excepl when it is necessasy to do so in order lo prepare a scparnle Iclrarian as required under subsccdon (5) of secuon S I by amalgamating the M~arians in rcspccl OF a raiyat alrcady prepared or finally publjshcd under his Chapter or to correct a bottajde mistake, unhl o notice has bccn given to the persons intcrcsted to nppcar and be heard in the mauer. ?51C. '(I) When an ordcr has been made under sub-secdon ( I ) of seciion 5 direcling revision or prcpararion ofarccord.of-rights, no Civil Coun shall entertain any suit or application for h e dctcrrninalion of revenue or he incidents or any lenancy which Ihc rccord-of-righk relaces; and if any suil or applicalion in which any of h e aforesaid order, it shall bc stayed and it shall, on h ec xpiry OF h e p eriod prescribed for an appeal undcr sub-secuon (5) of secrion IA or when such an disposal of such appeal, abatc so far as it relates to any of the aforesaid '(2) No Civil Court shall entertain any suit or application concerning any land if it relales to atleralian OF any entry in the record-of-rights finally published, revised, corrected or modified undcr any of ~ h c provisions of h i s Chapter. &plur/ation.-In his seclion "sui~"i ncludes an appeal.
+
+## Provision 31D
+
 31D. (Appoit~ltetrn t 01 Special Jrrdge.tOtjritted by s. 24 of t c of 1972)l. Tire West Bengal hrld Rcfort~~Allsc t, 1955. West Ben. Act (Cllnpler IX.- Miscellatteour.-Sectio~~5~3, 53A, 54. ) CHAFER IX. Miscdlaneous.
 
 ## Provision 53
@@ -387,15 +398,11 @@ THE WEST BENGAL LAND REFORMS (AMENDMENT) ACT, 2000. Passed by 111eW est Bengal L
 (b) for h e w ords "share or the holding", he words "share of he plot of land" shall be substituted;
 (4) in sub-seclion ( ), for the word "holding" in h e ~ w opl aces where it wcurs, the words "ploto f land" shall be subslituted. . In clause (a) of section 10 of the principal Acl, for Ihe word "holding", the words "plot of land" shall be substituted.
 
-## Provision 13
+## Provision 12
 
-13. Amcndrncnr or section 14.—Inseclion 14 0f the principal Act,-( ) for h e marginal note, h e f ollowing margind note shall be "Partilion of plot of land among co-sharers of a raiyar in ( ) in sub-section (I),-
-(a) for the word "holding", the words "plot of land" shall be substi~uted; 'to-sharers of a raiyar owning it" shall be substituted;
-(3) in sub-seclion (2). For Ihe word "holding", the words "plot of land" shall be substituted;
-(4) in sub-section ( ), far the word"holding", whereverit occurs. the words "pot of land" shall be substituted;'
-(5) in sub-section (, for h e w ord "holding" in the Lwo places where it occurs, the words "plo~of land" shall be substitured; ( ) in sub-section (S), ior the word "holdings", h ew ords "plots
-(7) in sub-section (6), for the words "co-sharer roiyats", the w~rds" co-sharers of a raljlat in a plot of land" shall be substituted. . In seclion 14B of h e p rincipal Act, for Lhe word "holding", ihe
-15. In section C of h e principal Act, for the word "holding", wherever it occurs, rhe words "plot of land" shal I be subslituted.
+12. In seclion 12 of h ep rincipal Act.--
+(1) for the words "a holding,", h e w ords "a plot of land," shall be substiluted. and XXXI of 2000.J
+(2) for h ew ords "he holding", the words "the plot of land" shall be substituted.
 
 ## Provision 20
 
@@ -445,18 +452,6 @@ Provided further that no exemplion shall be made in. respect of any land which l
 (2) infiplonotion 111osub-sec~on(5)f, or the words"ortownship approved under", the words "or lownship in an area declared to be a Planning Area,un'clerl's hall be subslimled. . Secuon 50 of he principal Act shall. be renumbered as sub-section (I) OF tha~se ction and-( ) in sub;'section (1) as so renumbered,f or h ew ord "holdings" in the two places where it occurs, the words "plots of Iand" shall be substituted, and
 (2) afrer sub-section ( I ) as so renumbered, h e following sub-seclion shall be insefled:-"( ) For every mouza in any district for which computerisation of land-record hai been completed. the original ser of FinalIy published record-of-rights prepared under section 51A for such mouza of such district shall be preserved, and a set of computerised print-out of the finaliy published record of such mourn, duly authenticated by the prescribed authority, shall be taken up For updating and for jssueofcert~fiedcopiesthroughcompteur. Suchcornputerised record-of-rights, duly aulhenticated by the prescribed authority, shall be presumed to be correct, and on a par wirh the original copy of, record-of-righu.",
 
-## Provision 26
-
-26. Arncndmcnr $ r l i o n.—In Ihe proviso lo section A of the principd Act, for the words "Revenue Oficers speciaIly empowered", the words "prescribed aulhority appointed shall be substituted.
-
-## Provision 27
-
-27. Insertion of new seclion SOB.—After section A of h ep rincipal Acl, h e f ollowing section shall "Mdifica- 50s. (1)TheSlaleGovernmentmay,inanycasewhere righ&. Oficial Gazerre, directing that the record-of-rights in respect of a district or part of a disrrict, as maintained up-to-date under section, be modified by eliminating fmrnsuch record theenbies.if any, which have The Wesr Betrgal Lond Reforms (Amendment) Act, 2000. West Ben. Act
-(2) When an order is made under sub-secuon (I), the prescrikd authority appointed under section 50 (hcrcinafierrefemd lo in this section as Ihe prescribed aulhoilty) shall modiry in he prescribed manner the record-of-righls in accordance wilh the provisions of sub-section ( ). ( ) Whenarecord-of-rightsi s modified, lheprescri bed auLhority shall publish a draft of Lherccord modified in the prescribed manner and for the prescribed period and shall receivc and consider any objection LO any enlry t l ~ e r eoir~ l~o any omission Iherefiom. ( ) When all such objections under sub-section (3) have been modified record to be finally published in Ihe prescribed manner and shall cenify the fact of final publicaiion and the date hereof and shall dale and superscribe thc same under his name and official designation.
-(5) Any officer specially empowered by the Stale Government in this behalf may. wilhin such period as may be prescribed. revise in the section ( ) alter giving the pets011 or persons interested an opportuniry of being head and after recording reasons herefor: ( ) Every entry in a modified ~eco~d-of-righfwin ally published under sub-section (4), including any entry revised undersubsecdon (51, shall k presumed to be correct.
-(7) The pr~visionos r~hisse ction shall not apply lo arecord-of-rights in respect of a village, the revision or prepmation of which has after its final publication under sub-secrion (2) 01s ection 51 A.
-(8) When an order has been made undei sub-secuon (I), no Civil Coun shall enletlain any suil or-application which invoIves correction, revision, madifation or cancellation of my enby in he record-of-rights of a village in accordance wih such order, ull herec cord-of-rights relating to such village is finally published under sub-seclion(, and if any suit or applicalion relating b any entry in such record-of-rights is pending before a Civil Caurt on h ed ate of issue ofsuch order, such suil or application, as
-
 ## Provision 28
 
 28. Amendmenr olselion ~ I A.—Ins ection 51A of he principal Act,-(I) In sub-section (, for h e w ords "within lhree ym,". the words "wihin twenty-five years," shalI be substituied; XXXI or 2000.J
@@ -477,12 +472,6 @@ An Act to amend the West Bengal Land Reforms Act, 1955. Whereas it is expedient 
 (2) in sub-section (2 A), for the word "holding", in two places where it occurs, the words "plot of land" shall be substituted;
 (3) in sub-section(4) for the word "holding', wherever it occurs, the words plot of land" shall be substituted,
 (4) in sub- section (5), for the word "holding", the words "plot of land" shall be substituted
-
-## Provision 4
-
-4. Amendment of section 14Q Amendment of section 19.—Sub- section (1) of section 14Q of the principal Act shall be omitted.
-5. For sub-section (2B) of section 19 of the principal Act, (he following sub-section shall be substituted:-"(2B) The Collector may transfer any appeal, whether transferred to, or filed before, him, for disposal to any officer subordinate to him as may be prescribed:
-Provided that the officer to whom the appeal is transferred is superior in rank or position to the officer or authority making the order appealed against and every such appeal shall be dealt with from the stage at which it was so transferred and shall be disposed of in accordance with the provisions of this Act.".
 
 ## Provision 85
 

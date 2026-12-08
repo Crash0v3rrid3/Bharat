@@ -26,11 +26,6 @@ AND PENDING APPLICATIONS),
 (c) “Tribunal” means the erstwhile Himachal Pradesh Administrative Tribunal established under sub-section
 (2) of section 4 of the Administrative Tribunals Act, 1985.
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 19]]
-- [[Provisions/central/1985-the-administrative-tribunals-act-87e13f4dc7-d1d7cd5bf44d#Provision 4]]
-
 ## Provision 3
 
 3. Transfer of decided cases and pending applications.— (1) Any suit or case or other proceeding which was transferred by any Civil Court and decided by the Tribunal or pending on the date of commencement of this Act before the Tribunal shall stand transferred back to the same Civil Court from which it was transferred and in case such court is not in existence then to the court of competent jurisdiction in its place and such court shall proceed to dispose of the same as it was a plaint under the Code of Civil Procedure, 1908 (5 of 1908).

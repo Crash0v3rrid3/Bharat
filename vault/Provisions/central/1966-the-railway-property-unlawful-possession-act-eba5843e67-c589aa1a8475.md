@@ -27,11 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “superior officer” means any of the officers appointed under section 4 of the Railway Protection Force Act, 1957 (23 of 1957), and includes any other officer appointed by the Central Government as a superior officer of the force;
 (f) words and expressions used but not defined in this Act and defined in the Indian Railways Act, 1890 (9 of 1890), shall have the meanings respectively assigned to them under that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-railway-protection-force-act-4af9ef0838-0f60423947a4#Provision 3]]
-- [[Provisions/central/1957-the-railway-protection-force-act-4af9ef0838-0f60423947a4#Provision 4]]
-
 ## Provision 3
 
 3. Penalty for theft, dishonest misappropriation or unlawful possession of railway property.— Whoever commits theft, or dishonestly misappropriates or is found, or is proved to have been, in possession of any railway property reasonably suspected of having been stolen or unlawfully obtained shall, unless he proves that the railway property came into his possession lawfully, be punishable—
@@ -106,8 +101,4 @@ Provided that the exemptions under sections 132 and 133 of the Code of Civil Pro
 16. Repeal and savings.—(1) The Railway Stores (Unlawful Possession) Act, 1955 (51 of 1955), is hereby repealed.
 (2) Nothing contained in this Act shall apply to offences punishable under the Act hereby repealed and such offences may be investigated and tried as if this Act had not been passed.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeals.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

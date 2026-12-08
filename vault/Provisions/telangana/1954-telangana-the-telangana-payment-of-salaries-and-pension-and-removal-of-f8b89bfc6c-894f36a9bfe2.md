@@ -290,7 +290,3 @@ Explanation:- In this Schedule,-
 120. The office of the Vice-Chairman, Telangana Drinking Water Supply Corporation limited.
 121. The office of the Chairman, Telangana State Waqf Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 10]]
-

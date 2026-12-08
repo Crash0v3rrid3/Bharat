@@ -62,10 +62,6 @@ Provided that, the areas in respect of which the notification under section 5 ha
 CHAPTER II WATER USERS‟ ASSOCIATION AND DELINEATION OF
 COMMAND AREA THEREOF
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1976-maharashtra-the-maharashtra-irrigation-act-0739b039e2-bbcc175c56a8#Provision 2]]
-
 ## Provision 3
 
 3. Water Users’ Association to be body corporate.— Every Water Users‟ Association (WUA) constituted under this Act shall be a body corporate with a distinct name having perpetual succession and a common seal and shall have the power to acquire, hold and dispose of property and to enter into contracts and of doing all things necessary, proper or expedient for the purposes for which it is constituted and may sue or be sued in its corporate name:
@@ -423,10 +419,6 @@ Provided that, for every water lifting device, there shall be a separate water m
 
 48. Regulation of supply of electricity to Lift Irrigation Water Users’ Associations.— The Appropriate Authority may make separate arrangements for the control and regulation of supply of electricity to the Lift Irrigation Water Users‟ Associations and individual lifts as prescribed. The provisions of section 97 of the Maharashtra Irrigation Act, 1976 (Mah. XXXVIII of 1976) shall, mutatis mutandis, apply to Lift Irrigation Water Users‟ Associations under this Act. The Canal Officer shall assist in obtaining the connection of electric power supply to the Lift Irrigation Schemes.
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1976-maharashtra-the-maharashtra-irrigation-act-0739b039e2-bbcc175c56a8]]
-
 ## Provision 49
 
 49. Determining water rates for Lift Irrigation Water Users’ Associations.— The Appropriate Authority shall, in accordance with the rules made in this behalf, determine the separate water rates on volumetric basis for Lift Irrigation Water Users‟ Associations, considering the fact that all the expenditure for installation and organisation and maintenance of the Lift Irrigation Scheme is borne by Lift Irrigation Water Users‟ Associations.
@@ -580,11 +572,6 @@ Provided that, in case of dispute or difference arising between a member and the
 Explanation.— In cases where the Managing Committee of the Upper Level Association at any level does not exist, then the dispute shall be resolved by the Managing Committee of next Upper Level Association or the concerned Canal Officer, as the case may be.
 (4) Every dispute or difference under this section shall be disposed of within forty-five days from the date of reference of the dispute or difference. For resolving the dispute as regards water use entitlement and water distribution, the provisions of section 21 of the Maharashtra Water Resources Regulatory Authority Act, 2005 (Mah. XVIII of 2005) shall apply and the decisions regarding compensation shall be taken in accordance with the provisions of section 75 of the Maharashtra Irrigation Act, 1976 (Mah. XXXVIII of 1976).
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/2005-maharashtra-the-maharashtra-water-resources-regulatory-authority-act-6e99a6bcd0-b736cac136b9#Provision 21]]
-- [[Statutes/maharashtra/1976-maharashtra-the-maharashtra-irrigation-act-0739b039e2-bbcc175c56a8]]
-
 ## Provision 64
 
 64. Appeals.— (1) Any person aggrieved by any decision made or order passed by any Managing Committee of a Water Users‟ Association at any level may appeal to the Managing Committee of the immediate Upper Level Association.
@@ -600,10 +587,6 @@ GENERAL PROVISIONS
 ## Provision 65
 
 65. Application of the provisions of the Maharashtra Water Resources Regulatory Authority Act, 2005.— The provisions of the sections 11 to 14 and section 22 of the Maharashtra Water Resources Regulatory Authority Act, 2005 (Mah. XVIII of 2005) shall apply in implementing this Act and the rules made thereunder.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/2005-maharashtra-the-maharashtra-water-resources-regulatory-authority-act-6e99a6bcd0-b736cac136b9#Provision 22]]
 
 ## Provision 66
 

@@ -159,10 +159,6 @@ Provided that the Government may allow further time not exceeding three months f
 CHAPTER V
 PENALTIES
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 26
 
 26. (1) Notwithstanding anything contained in any law for the time being in Prohibition of practice force – in Siddha Medicine by person not registered.
@@ -175,10 +171,6 @@ Explanation— For the purpose of this clause—
 (ii) give evidence at any inquest or in any court of law as an expert under section 45 of the Indian Evidence Act, 1872 on any matter relating to medicine surgery or midwifery;
 (c) except with the special sanction of the Government, no person other than a registered practitioner shall hold any appointment as physician, surgeon or any other office (by whatever designation called) in any hospital, asylum, infirmary, dispensary, lying-in-hospital, sanatorium or other similar institution dealing with Siddha medicine or with Siddha and modern medicines.
 (2) Whoever contravenes the provisions of sub-section (1) shall be punishable with imprisonment for a term which may extend to one year jail with fine which wav extend to one thousand rupees or with both.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 27
 

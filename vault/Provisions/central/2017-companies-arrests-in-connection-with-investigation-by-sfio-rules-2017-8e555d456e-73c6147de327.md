@@ -34,7 +34,3 @@ PERSONAL SEARCH MEMO 1 SFIO Office at 2 RoC Office at 3 Ministry of Corporate Af
 1. Seized by
 2. (-----------) (Signature of arresting Officer with name, designation and date) F. No. 1/12/2013 CL-V AMARDEEP SINGH BHATIA, Jt. Secy.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 212]]
-

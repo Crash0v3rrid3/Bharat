@@ -61,13 +61,6 @@ STATE AMENDMENT Maharashtra Amendment of section 2 of Act IV of 1936.—In secti
 (a) any estate which is maintained for the purpose of growing cinchona rubber, coffee or tea, or
 (b) any farm which is maintained for the purpose of growing sugarcane and attached to a factory established or maintained for the manufacture of sugar: Provide that on such, estate or farm twenty-five or more persons are engaged for the purpose;” Vide Bombay Act XLVIII of 1955, s. 2
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Responsibility for payment of wages.—(1) Every employer shall be responsible for the payment of all wages required to be paid under this Act to persons employed by him and in case of persons employed,—
@@ -81,10 +74,6 @@ STATE AMENDMENT Maharashtra Amendment of section 3 of Act IV of 1936.—In secti
 (a) in factories, if a person has been named as the manager of the factory under clause (f) of sub-section (1) of section 7 of the Factories Act, 1948 (LXIII of 1948), then the person so named and the employed jointly and severally;
 (b) in industrial establishment, if there is a person responsibility to the employer for the supervision and control of the industrial establishment, then the person so responsible and the employer jointly and severally;
 (c) upon railways (otherwise than in factories), if the employer is the railway administration and the railway administration has nominated a person in this behalf for the local area concerned, then the person so nominated; Shall be responsible for such payment.” Vide Bombay Act LXII of 1953, s. 2
-
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 4
 
@@ -163,10 +152,6 @@ Provided that such recovery shall not exceed 20 per cent of total earnings. Re-e
 (a) in clause (j), the word “and” at the end shall be deleted;
 (b) after clause (k), the following new clause shall be added, namely: — “(l) deduction made, with the consent of the person employed, for contribution towards any public charitable purpose which the State Government may by notification in the Official Gazette specify in that behalf.” Vide Maharashtra Act XLII of 1961, s. 2
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 8
 
 8. Fines.—(1) No fine shall be imposed on any employed person save in respect of such acts and omissions on his part as the employer, with the previous approval of appropriate Government or of the prescribed authority, may have specified by notice under sub-section (2).
@@ -236,10 +221,6 @@ Provided that no person shall be compelled under this sub-section to answer any 
 (4A) The provisions of the Code of Criminal Procedure, 1973 (2 of 1974) shall, so far as may be, apply to any search or seizure under this sub-section as they apply to any search or seizure made under the authority of a warrant issued under section 94 of the said Code.
 (5) Every Inspector shall be deemed to be a public servant within the meaning of the Indian Penal Code (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 14A
 
 14A. Facilities to be afforded to Inspectors.—Every employer shall afford an Inspector all reasonable facilities for making any entry, inspection, supervision, examination or inquiry under this Act.
@@ -303,10 +284,6 @@ Provided that when the application is presented by an Inspector he shall not be 
 (2) Where the applicant succeeds in such proceedings, the authority hearing the application shall calculate the amount of court-fees which would have been payable by the applicant, but for sub-section
 (1), and direct the employer or other person responsible for the payment of wages under section 3, to pay such amount to the State Government. Such amount shall, without prejudice to any other mode of recovery, be recoverable as an arrear of land revenue." Vide Rajasthan Act 13 of 1970, s. 2 Amendment of section 15, Central Act 4 of 1936.--In the Payment of Wages Act, 1936 (Central Act 4 of 1936), in its application to the State of Rajasthan, in section 15, in sub-section (1), after the expression "stipendiary Magistrate", the expression "or a Vikas Adhikari appointed under the Rajasthan Panchayat Samiti And Zila Parishads Act, 1959 (Rajasthan Act 37 of 1959)" shall be inserted. Vide Rajasthan Act 11 of 1976, s. 2 Haryana After the proviso to sub-section (1) of section 15 of the Payment of Wages Act, 1936, the following further proviso shall be added, namely:--“Provided further that the State Government may transfer any matter from one authority to the other authority.”. Vide Haryana Act 5 of 1985, s. 2
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-revenue-recovery-act-d1cdb51544-4ade1cfd1d69#Provision 5]]
-
 ## Provision 16
 
 16. Single application in respect of claims from unpaid group.—(1) Employed persons are said to belong to the same unpaid group if they are borne on the same establishment and if deductions have been made from their wages in contravention of this Act for the same cause and during the same wage period or periods or if their wages for the same wage-period or periods have remained unpaid after the day fixed by section 5.
@@ -334,10 +311,6 @@ STATE AMENDMENT Karnataka Amendment of section 17.—In section 17 of the princi
 (1) to sub-section (1), the following shall be added, namely:--“Provided that no appeal by an employer or other person responsible for the payment of wages under section 3, under clause (a) shall lie unless the memorandum of appeal is accompanied by a certificate by the authority, to the effect that the appellant has deposited with it the amount payable under the order appealed against.”
 (2) sub-section (2), after the brackets and figure “(4)” the words, brackets figure and letter”, or any order made under sub-section (3A)” shall be inserted;
 (3) after sub-section (2), the following sub-section shall be added, namely:--“(3) The provisions of section 5 of the Indian Limitation Act, 1908 (IX of 1908), shall be applicable to appeals under this section.” Vide Bombay Act LXII of 1953, s. 6
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
 
 ## Provision 17A
 
@@ -461,8 +434,4 @@ STATE AMENDMENTS Karnataka Amendment of section 26.—In section 26 of the princ
 (2) in clause (k),—
 (a) for the word “court-fees” the words “ad valorem or fixed court-fees” shall be substituted;
 (b) the word “and” shall be deleted. Vide Bombay Act LXII of 1953, s. 9
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 

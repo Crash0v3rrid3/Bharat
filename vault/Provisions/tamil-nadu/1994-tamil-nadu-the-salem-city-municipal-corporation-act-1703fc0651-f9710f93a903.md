@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title, extent and commencement. — (1) This Act may be called the Salem City Municipal Corporation Act, 1994.
 (2) It extends to the City of Salem. *(3)It shall come into force on such date, as the Government may, by notification, appoint.
+
+## Provision 2
+
 2. Definitions. -
 (a) Omitted
 (aa) "City of Salem" or `City' means the local area comprised in the Salem Municipality and includes any local areas which after the date of the commencement of this Act is included in the City but does not include any local area which after such date of the commencement is excluded from the City".

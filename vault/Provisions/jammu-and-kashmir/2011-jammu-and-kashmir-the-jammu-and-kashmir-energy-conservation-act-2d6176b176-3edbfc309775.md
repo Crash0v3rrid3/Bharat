@@ -146,10 +146,6 @@ CHAPTER I V
 POWER OF GOVERNMENT TO FACILITATE AND ENFORCE
 EFFICIENT USE OF ENERGY AND ITS CONSERVATION
 
-**Citation candidates**
-
-- [[Provisions/central/2001-the-energy-conservation-act-3bba3d9836-3223f127c184#Provision 14]]
-
 ## Provision 12
 
 12. Power of Government to enforce efficient use of energy and its conservation. –The Government may, by notification, in consultation with the Bureau–
@@ -180,9 +176,18 @@ Provided that the Government may prescribe different norms and standards for dif
 (t) take all measures necessary to create awareness and disseminate information for efficient use of energy and its conservation;
 (u) arrange and organize training of personnel and specialists in the techniques for efficient use of energy and its conservation; and
 (v) take steps to encourage preferential treatment for use of energy efficient equipment or appliance.
+
+## Provision 13
+
 13. Energy savings certificates.- (1) The Government may, on the recommendation of Bureau, issue the energy savings certificates to the designated consumers whose energy consumption is less than the prescribed norms and standards in accordance with the procedure as may be prescribed.
 (2) The designated consumer whose energy consumption is more than the prescribed norms and standards shall be entitled to purchase the energy savings certificate to comply with the prescribed norms and standards.
+
+## Provision 14
+
 14. Prescription of value of energy consumed.-The Government may, in consultation with the Bureau, prescribe the value of per metric ton of oil equivalent of energy consumed for the purposes of the Act.
+
+## Provision 15
+
 15. Power of inspection.- (1) The Bureau may appoint, after the expiry of five years from the date of commencement of the Act, as many inspecting officers as may be necessary for the purpose of ensuring compliance with energy consumption standard specified under clause (a) of section 12 or ensure display of particulars on label on equipment or appliances specified under clause (d) of section 12 or for the purpose of performing such other functions as may be assigned to them:
 Provided that pending such appointments, the Bureau may designate any officer of the Power Development Department as inspecting officer for purposes of the Act.
 (2) Subject to any rules made under the Act, an inspecting officer shall have power to:-
@@ -195,37 +200,76 @@ Provided that pending such appointments, the Bureau may designate any officer of
 (a) where any activity with the help of energy is carried on; and
 (b) where any equipment or appliance notified under clause (d) of section 12 has been kept, during the hours at which such places is open for production or conduct of business connected therewith.
 (4) An inspecting officer acting under this section shall, on no account, remove or cause to be removed from the place wherein he has entered, any equipment or appliance or books of accounts or other documents.
+
+## Provision 16
+
 16. Power of Government to issue directions.- The Government may, in the exercise of its powers and performance of its functions under the Act and for efficient use of energy and its conservation, issue such directions in writing as it deems fit for the purposes of the Act to any person, officer, authority or any designated consumer and such person, officer or authority or any designated consumer shall be bound to comply with such directions.
 CHAPTER- V
 FINANCE, ACCOUNT S AND AUDIT OF BUREAU
+
+## Provision 17
+
 17. Grants and loans by Government.-The Government may, after due appropriation made by State Legislature by law in this behalf, make to the Bureau grants and loans of such sums or money as the Government may consider necessary.
+
+## Provision 18
+
 18. Establishment of Fund by the Government.- (1)The Government shall constitute a Fund to be called the State Energy Conservation Fund for the purposes of promotion of efficient use of energy and its conservation within the State.
 (2) To the Fund shall be credited all grants and loans that may be made by the Government or the Central Government or any other organization or individual for the purposes of the Act.
 (3) The Fund shall be applied for meeting the expenses incurred for implementing the provisions of the Act.
 (4) The Fund created under sub-section (l) shall be administered by such persons or any authority and in such manner as may be specified in the rules made by the Government.
+
+## Provision 19
+
 19. Borrowing powers of Bureau.- (1) The Bureau may, with the consent of the Government or in accordance with the terms of any general or special authority given to it by the Government, borrow money from any source as it may deem fit for discharging all or any of its functions under the Act.
 (2) The Government may guarantee, in such manner as it thinks fit, the repayment of the principal and the payment of interest thereon with respect to the loans borrowed by the Bureau under sub-section (1).
+
+## Provision 20
+
 20. Budget.-The Bureau shall prepare, in such form and at such time in each financial year as may be prescribed, its budget for the next financial year, showing the estimated receipts and expenditure of the Bureau and forward the same to the Government.
+
+## Provision 21
+
 21. Annual Report.-The Bureau shall prepare, in such form and at such time in each financial year as may be prescribed, its annual report, giving full account of its activities during the previous financial year, and submit a copy thereof to the Government.
+
+## Provision 22
+
 22. Annual report to be laid before State Legislature.- The Government shall cause the annual report referred to in section 21 to be laid, as soon as may be after it is received, before each House of the State Legislature.
+
+## Provision 23
+
 23. Accounts and audit.- (1) The Bureau shall maintain proper accounts and other relevant records and prepare an annual statement of accounts in such form as may be prescribed by the Government in consultation with the Accountant General.
 (2) The accounts of the Bureau shall be audited by the Accountant General at such intervals as may be specified by him and any expenditure incurred in connection with such audit shall be payable by the Bureau to the Accountant General.
 (3) The Accountant General and any other person appointed by him in connection with the audit of the accounts of the Bureau shall have the same rights and privileges and authority in connection with such audit as the Accountant General generally has in connection with the audit of the Government accounts and in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Bureau.
 (4) The accounts of the Bureau as certified by the Accountant General or any other person appointed by him in this behalf together with the audit report thereon shall be forwarded annually to the Government and the Government shall cause the same to be laid before each House of the State Legislature.
 CHAPTER – VI
 PENALTIES AND ADJUDICATION
+
+## Provision 24
+
 24. Penalty.- (1) If any person fails to comply with the provisions of clause (e) or clause(f) or clause (j) or clause (k) or clause(m) or clause
 (n) or clause (p) or clause (r) or clause (s) of section 12, he shall be liable to penalty which shall not exceed ten thousand rupees for each such failure and, in the case of continuing failure, with an additional penalty, which may extend to one thousand rupees for every day during which such failure continues:
 Provided that no person shall be liable to pay penalty within five years from the date of the commencement of the Act
 (2) Any amount payable under this section, if not paid, may be recovered as if it were an arrear of land revenue.
+
+## Provision 25
+
 25. Power to adjudication.- (1) For the purpose of adjudging under section 24, the State Commission shall appoint any of its members to be an adjudicating officer for holding an inquiry in such manner as may be prescribed by the Government, after giving the person concerned a reasonable opportunity of being heard for the purpose of imposing any penalty.
 (2) While holding an inquiry, the adjudicating officer shall have power to summon and enforce the attendance of any person acquainted with the facts and circumstances of the case to give evidence or produce any document which, in the opinion of the adjudicating officer, may be useful for, or relevant to, the subject-matter of the inquiry, and if, on such inquiry, he is satisfied that the person has failed to comply with the provisions of any of the clauses of section 12, he may impose such penalty as he thinks fit in accordance with the provisions of section 24.
+
+## Provision 26
+
 26. Factors to be taken into account by adjudicating officer.-While adjudicating the quantum of penalty under section 25, the adjudicating officer shall have due regard to the following factors, namely:-
 (a) the amount of disproportionate gain or unfair advantage, wherever quantifiable, made as a result of the default; and
 (b) the repetitive nature of the default.
+
+## Provision 27
+
 27. Civil Court not to have jurisdiction.- No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which an adjudicating officer appointed under the Act is empowered by, or under, the Act to determine and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under the Act.
 CHAPTER VII
 APPELLATE COURT FOR ENERGY CONSERVATION
+
+## Provision 28
+
 28. Appeal.- Any person aggrieved, by an order made by an adjudicating officer or the Government or other authority under the Act, may prefer an appeal to the appellate court for energy conservation:
 Provided that any person appealing against the order of the adjudicating officer levying any penalty, shall, while filing the appeal, deposit the amount of such penalty:
 Provided further that where in any particular case, the appellate court is of the opinion that the deposit of such penalty would cause undue hardship to such person, the appellate court may dispense with such deposit subject to such conditions as it may deem fit to impose so as to safeguard the realization of penalty.
@@ -237,13 +281,12 @@ Provided that the appellate court may entertain an appeal after the expiry of th
 (6) The appellate court may, for the purpose of examining the legality, propriety or correctness of any order made by the adjudicating officer or the Government or other authority under the Act, as the case may be, in relation to any proceedings, on its own motion or otherwise, call for the records of such proceedings and make such order in the case as it thinks fit.
 CHAPTER VIII
 MISCELLANEOUS
+
+## Provision 29
+
 29. Power of Government to issue directions to Bureau.- (1) Without prejudice to the foregoing provisions of the Act, the Bureau shall, in exercise of its powers or the performance of its functions under the Act, be bound by such directions on questions of policy as the Government may give in writing to it from time to time:
 Provided that the Bureau shall, as far as practicable, be given an opportunity to express its views before any direction is given under this sub-section.
 (2) The decision of the Government, whether a question is one of policy or not, shall be final.
-
-**Citation candidates**
-
-- [[Provisions/central/2001-the-energy-conservation-act-3bba3d9836-3223f127c184#Provision 14]]
 
 ## Provision 30
 
@@ -257,19 +300,40 @@ Provided that the Bureau shall, as far as practicable, be given an opportunity t
 (3) On the expiration of the period of supersession specified in the notification issued under sub-section (1), the Government may reconstitute the Bureau by a fresh appointment:
 Provided that the Government may, at any time, before the expiration of the period of supersession, take action under this sub-section.
 (4) The Government shall cause a notification issued under sub-section (1) and full report of any action taken under this section and the circumstances leading to such action to be laid before the State Legislature at the earliest.
+
+## Provision 31
+
 31. Default of companies.- Where a company makes a default in complying with the provisions of clause (e) or clause (f) or clause (j) or clause (k) or clause (m) or clause (n) or clause (p) or clause (r) or clause
 (s) of section 12, every person who at the time of such contravention was in charge of, and was responsible to the company for the conduct of the business of the company, as well as the company, shall be deemed to have acted in contravention of the said provisions and shall be liable to be proceeded against and imposed penalty under section 24 or section 25 accordingly:
 Provided that nothing contained in this sub-section shall render any such person liable for penalty provided in the Act if he proves that the contravention of the aforesaid provisions was committed without his knowledge or that he exercised all due diligence to prevent the contravention of the aforesaid provision.
 (2) Notwithstanding anything contained in sub-section (l), where any contravention of the provisions of clause (e) or clause (f) or clause (j) or clause (k) or clause (m) or clause (n) or clause (p) or clause (r) or clause
 (s) of section 12, has been committed with the consent or connivance of, or in attributable to, any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to have contravened the said provisions and shall be liable to be proceeded for imposition of penalty accordingly.
 Explanation – For the purposes of this section, “company” means a body corporate and includes a firm or other association of individuals.
+
+## Provision 32
+
 32. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against the Government or Director-General or Secretary or any officer of the Government or State Commission or its members or any member or officer or other employee of the Bureau for anything which is in good faith done or intended to be done under the Act or the rules or regulations made thereunder.
+
+## Provision 33
+
 33. Delegation.- The Bureau may, by general or special order in writing, delegate to any member, member of the committee, officer of the Bureau or any other person subject to such conditions, if any, as may be specified in the order, such of its powers and functions under the Act (except the powers under section 41) as it may deem necessary.
+
+## Provision 34
+
 34. Power to obtain information.- Every designated consumer or manufacturer of equipment or appliances specified under clause (b) of section 12 shall supply the Bureau with such information, and with such samples of any material or substance used in relation to any equipment or appliance, as the Bureau may require.
+
+## Provision 35
+
 35. Power to exempt.- If the Government is of the opinion that it is necessary or expedient so to do in the public interest, it may, by notification and subject to such conditions as may be specified in the notification, exempt any designated consumer or class of designated consumers from application of all or any of the provisions of the Act:
 Provided that the Government shall not grant exemption to any designated consumer or class of designated consumers for the period exceeding five years:
 Provided further that the Government shall consult the Bureau before granting such exemption.
+
+## Provision 37
+
 37. The members, Director General, Secretary, officers and other employees of the Bureau to be public servants.- The members, Director General, Secretary, officers and other employees of the Bureau shall be deemed, when acting or purporting to act in pursuance of any provisions of the Act, to be public servants within the meaning of section 21 of State Ranbir Penal Code.
+
+## Provision 38
+
 38. Power of Government to make rules.- The Government may, by notification, make rules for carrying out the provisions of the Act.
 (2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:-
 (a) the salary and allowances payable to the Director-General and other terms and conditions of his service and the terms and conditions of service of the Secretary of the Bureau under sub-section (4) of section 8;
@@ -292,6 +356,9 @@ Provided further that the Government shall consult the Bureau before granting su
 (r) the manner of holding inquiry under sub-section (l) of section 25;
 (s) the form of and fee for filing such appeal under sub-section (2) of section 28;and
 (t) any other matters which is to be, or may be, prescribed, or in respect of which provision is to be made, or may be made by rules.
+
+## Provision 39
+
 39. Power of Bureau to make regulations.- (1) The Bureau may, with the previous approval of the Government and subject to the condition of previous publication, make regulations not inconsistent with the provisions of the Act and the rules made thereunder to carry out the purposes of the Act.
 (2) In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:-
 (a) the time and place of the meetings of the Governing Council and the procedure to be followed at such meetings under sub-section (1) of section 5;
@@ -307,8 +374,17 @@ Provided further that the Government shall consult the Bureau before granting su
 (i) particulars required to be displayed on label and the manner of their display under clause (f) of section 12;
 (j) the manner and the intervals of time for conduct of energy audit under clause (j) or clause (s) of section 12; and
 (k) any other matter which is required to be, or may be, specified.
+
+## Provision 40
+
 40. Rules and regulations to be laid before State Legislature.-Every rule made by the Government and every regulation made under the Act shall be laid, as soon as may be after it is made, before each House of State Legislature.
+
+## Provision 41
+
 41. Application of other laws not barred.- The provisions of the Act shall be in addition to, and not in derogation of, the provisions of any other law for the time being in force.
+
+## Provision 42
+
 42. Power to remove difficulty.- If any difficulty arises in giving effect to the provisions of this Act, the Government may, by order, published in the Government Gazette, make such provisions not inconsistent with the provisions of the Act as may appear to be necessary for removing the difficult:
 Provided that no such order shall be made after the expiry of two years from the commencement of the Act.
 THE SCHEDULE See section 2(s) List of Energy Intensive Industries and other establishments

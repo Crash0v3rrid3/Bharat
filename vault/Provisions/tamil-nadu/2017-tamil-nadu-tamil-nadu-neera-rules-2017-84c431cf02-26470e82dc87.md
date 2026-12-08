@@ -11,9 +11,95 @@ Original: [[Statutes/tamil-nadu/2017-tamil-nadu-tamil-nadu-neera-rules-2017-84c4
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title.- These rules may be called the Tamil Nadu Neera Rules, 2017.
+
+## Provision 2
+
+2. Definitions.- In these rules, unless the context otherwise requires,-
+(a) “Act” means the Tamil Nadu Prohibition Act, 1937 (Tamil Nadu Act X of 1937);
+(b) “Anti-Fermentation Technology” means any technology which would arrest the fermentation of Neera and preserve its flavour, as developed or patented by the Coconut Development Board or any other such technology developed by an Institution of the Indian Council of Agricultural Research;
+(c) “Bottling” means transfer of tapped and processed Neera from pots or other receptacles into bottles or casks or cans or tetra packs;
+(d) “Coconut” means coconut belonging to genus Cocus;
+(e) “Coconut Development Board” (CDB) means the Board established under the Coconut Development Board Act, 1979 (Central Act 5 of 1979);
+(f) “Coconut Producers Company” means a body corporate registered under sub-section (1) of section 465 of the Companies Act, 2013 (Central Act 18 of 2013) and registered with the Coconut Development Board;
+(g) “Co-operative Society” means a co-operative society registered under the Tamil Nadu Co-operative Societies Act, 1983 (Tamil Nadu Act 30 of 1983) and registered with the Coconut Development Board;
+(h) “Deputy Commissioner / Assistant Commissioner” means the Deputy Commissioner (Excise) / Assistant Commissioner (Excise) in-charge of a Revenue district;
+(i) “Financial Year” means the year commencing from 1st day of April to 31st day of March of the succeeding year;
+(j) “Form” means a Form appended to these rules;
+(k) “Government” means the State Government;
+(l) “Inspecting Officer” means the Licensing Authority / Deputy Commissioner / Assistant Commissioner, any Prohibition Officer or any Police officer not below the rank of Inspector or any other officer of the Revenue Department not below the rank of Tahsildar;
+(m) “Laboratory” means the Tamil Nadu Forensic Science Laboratory including its regional laboratories;
+(n) “Licence” means the licence granted for tapping Neera or for manufacture of any product from Neera;
+(o) “Licensing Authority” means the District Collector;
+(p) “Manufactory” means the place or building specified in the licence for storing and processing of Neera and for manufacture of products from Neera;
+(q) “Neera” means juice drawn from unopened inflorescence of a coconut tree by using Anti-fermentation Technology.
+
+## Provision 3
+
+3. Application for grant of licence.- (1) A coconut producers company or a co-operative society having a valid licence under the Food Safety and Standards Authority Act, 2006 (Central Act 34 of 2006) may apply for grant of licence under these rules. Every application for grant of licence for tapping and sale of Neera shall be in Form I and every application for possession, transport, sale and distribution of Neera or for manufacture of products from Neera, shall be in Form II.
+(2) Every such application shall be affixed with a Court-fee stamp of Rs.2/-(Rupees two only) along with a treasury receipt in proof of having remitted Rs.500/-(Rupees five hundred only) as licence fee under the Head of Account specified by the Licensing Authority.
+
+## Provision 4
+
+4. Grant of licence.- The Licensing Authority, on receipt of the application in Form I or Form II, may make such enquiries as he deems fit, verify the particulars furnished therein, and if satisfied that all the requirements for the grant of licence have been complied with, may grant licence in Form III for tapping and sale of Neera and in Form IV for possession, transport, sale and distribution of Neera or for manufacture of any products from Neera in a Manufactory:
+Provided that no licence shall be granted to a coconut producers company or a co-operative society, if it has been punished for any offence under the Act or the rules made thereunder:
+Provided further that licence may be granted for a maximum of five per cent of the total coconut trees belonging to the members of the Coconut Producers Company or the Co-operative Society or 40,000 (Forty thousand) trees, whichever is less.
+
+## Provision 5
+
+5. Refusal of licence.- If the Licensing Authority is satisfied that the applicant is not eligible for the grant of licence, he shall, by an order in writing, refuse to grant licence for the reasons to be specified in that order. In that case, the licence fee paid shall be refunded.
+
+## Provision 6
+
+6. Duration of licence.- The licence granted under these rules is valid till the end of financial year in which it is granted.
+
+## Provision 7
+
+7. Renewal of licence.- (1) A licensee desiring to renew the licence granted under rule 4 shall make an application in the same Form as in the case of original application for licence, affixed with a Court-fee stamp of Rs.2/- (Rupees two only) along with a treasury receipt in proof of having remitted Rs.500/- (Rupees five hundred only) towards renewal fee under the Head of Account specified by the Licensing Authority, on or before 31st March of the financial year in which the licence would expire.
+(2) The Licensing Authority may refuse to renew the licence, if the licensee had violated or failed to comply with the provisions of the Act or the rules made thereunder or the terms and conditions of the licence.
+
+## Provision 8
+
+8. Other conditions for grant of licence.- (1) The licence shall be kept in the safe custody by the Coconut Producers Company or the Co-operative Society, as the case may be, and shall be produced for inspection on demand by the Licensing Authority / Inspecting Officer.
+(2) The licensee shall, on receipt of the licence, mark the trees under the supervision of the Deputy Commissioner / Assistant Commissioner or any other officer not below the rank of Tahsildar authorized in this behalf.
+(3) The licensee shall be bound by all the directions issued by the Government or the Commissioner of Prohibition and Excise or the Licensing Authority, relating to the tapping and sale of Neera, its possession, transport, storage, distribution and sale, from time to time, under the Act or the rules made thereunder.
+
+## Provision 9
+
+9. Suspension of licence.- The Licensing Authority or the Commissioner of Prohibition and Excise, may suspend the licence for such period as he deems fit, by an order in writing specifying the reasons therefor, if he is satisfied that the licensee has failed to comply with any of the conditions of the licence or any of the provisions of the Act or the rules made thereunder.
+
+## Provision 10
+
+10. Cancellation of licence.- The Licensing Authority or the Commissioner of Prohibition and Excise, if he is satisfied that the licensee has failed to comply with any of the conditions of the licence or any of the provisions of the Act or the rules made thereunder, after giving the licensee an opportunity to show cause within a period of not less than fourteen days, cancel the licence stating the reasons therefor, by an order in writing.
+
+## Provision 11
+
+11. Effect of cancellation or suspension of licence.- When a licence is cancelled or suspended, the licensee shall not sell, use or otherwise dispose of any of the stock held by it under the licence at the time of such cancellation or suspension and shall abide by the orders of the Licensing Authority or the Commissioner of Prohibition and Excise, regarding the disposal of such stock. The licensee shall not also be entitled to claim any compensation on account of cancellation or suspension of licence.
+
+## Provision 12
+
+12. Number of licences in a district.- The Government reserves the right to declare the number of licences that can be granted under these rules in each district during a financial year.
+
+## Provision 13
+
+13. Inspection.- The Inspecting Officer may inspect a co-operative society or a coconut producers company, where Neera is drawn and kept in store or any manufactory. Irregularities, if any, noticed including illegal diversion of Neera for illicit purposes shall be reported by the Inspecting Officer to the Licensing Authority for appropriate action.
+
+## Provision 14
+
+14. Procedure for taking samples of Neera.- The Inspecting Officer may, at any time, take samples of the unprocessed Neera as well as processed Neera kept ready for sale either in the coconut garden or in the manufactory and subject it to chemical analysis in the laboratory so as to ensure that it is fit for human consumption and does not contain any alcohol. The samples shall be taken in two bottles labelled as “A” and “B” and in each bottle 300 ml of Neera shall be collected. The bottle marked as “A” shall be handed over to the laboratory for chemical analysis and the bottle marked as “B” shall be kept in the safe custody of the Inspecting Officer. While taking the samples, in addition to the seal of the Inspecting Officer, the seal of the licensee or his representative may also be affixed, if the licensee so desires.
+
+## Provision 15
+
+15. Manufacture of products from Neera.- The Coconut Producers Company or the Co-operative Society which proposes to manufacture any product from Neera shall procure Neera only from a Coconut Producers Company or a Co-operative Society, which has a valid licence in Form-III.
+
 ## Provision 16
 
 16. Application, grant of, and duration of, permit.- Every application for grant of permit to transport Neera shall be made in Form –V and the Deputy Commissioner / Assistant Commissioner shall issue the permit in Form –VI. The validity of the permit shall be for a maximum period of ninety days.
+
+## Provision 17
+
 17. Appeal.- An appeal against an order of the Licensing Authority under these rules shall lie to the Commissioner of Prohibition and Excise within one month from the date of receipt of the order.
 
 ## Provision 18

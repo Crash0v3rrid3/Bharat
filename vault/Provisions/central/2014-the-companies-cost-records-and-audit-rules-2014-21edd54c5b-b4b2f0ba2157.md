@@ -11,59 +11,19 @@ Original: [[Statutes/central/2014-the-companies-cost-records-and-audit-rules-201
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 7
+## Provision 5
 
-7. Total Available Quantity/Service rendered 2(d)+5(c) – 6(d)
-8. Actual Sales
-(a) Domestic Sales (Goods/Services)
-(b) Domestic Sales (Trading)
-(c) Export Sale (Goods/Services)
-(d) Export Sale (Trading)
-(e) Total Quantity Sold/Services rendered Notes:
-1. It should be mentioned whether the installed capacity is on single shift or multiple shift basis.
-2. In order to have a meaningful comparison of production and installed capacity, wherever necessary these details should be expressed in appropriate units.
-6. Details of the major input materials/service used for good(s) manufactured/service(s) rendered under reference. Particulars Unit Current Year Previous Year Quantity Rate Amount Quantity Rate Amount
-1. Indigenous: (specify)
-(a)
-(b)
-(c) etc.
-2. Self-manufactured: (specify)
-(a)
-(b)
-(c) etc.
-3. Imported: (specify)
-(a)
-(b)
-(c) etc.
-4. Total Note: Details should be furnished in respect of major input material(s)/service(s) each constituting at least 5% of the total raw material cost. 6(A) STANDARD/ ACTUAL CONSUMPTION OF INPUT MATERIAL(S)/SERVICE(S) PER UNIT Particulars (Specify) Unit Standard Actuals Current Year Previous Year Current Year Previous Year 1. 2.
-3. etc. Note: Details should be furnished in respect of major input material(s)/service(s) each constituting at least 5% of the total raw material/input service cost. 6(B) BREAK-UP OF COST OF INPUT MATERIAL(S)/SERVICE(S) IMPORTED DURING THE YEAR: Particulars Current Year Previous Year (A) Goods
-1. F.O.B. Price (in foreign currency/INR)
-2. Insurance & freight/Travelling expenses, if any
-3. Customs duty, if any
-4. Clearing charges, if any
-5. Inland freight, if any
-6. Other expenses
-7. Total (B) Service(s)
-1. --- (please specify)
-2. ---
-3. ---etc.
-4. Total
-7. UTILITIES: For Company as a whole Particulars For the Company as a Share of good(s) produced/ Basis of whole service(s) rendered apportionment (in case of more than one good(s)/service(s) additional of the good(s)/ columns may be added. service(s) under reference Current Year Previous Year Quantity Rate Amount Quantity Rate Amount Quantity Rate Amount
-1. Indigenous: (specify)
-(a)
-(b)
-(c) etc.
-2. Self-Generated: (specify)
-(a)
-(b)
-(c) etc.
-3. Imported: (specify)
-(a)
-(b)
-(c) etc. Total
+5. Maintenance of records.- (1) Every company under these rules including all units and branches thereof, shall, in respect of each of its financial year commencing on or after the 1st day of April, 2014, maintain cost records in form CRA-1.
+(2) The cost records referred to in sub-rule (1) shall be maintained on regular basis in such manner as to facilitate calculation of per unit cost of production or cost of operations, cost of sales and margin for each of its products and activities for every financial year on monthly or quarterly or half-yearly or annual basis.
+(3) The cost records shall be maintained in such manner so as to enable the company to exercise, as far as possible, control over the various operations and costs to achieve optimum economies in utilisation of resources and these records shall also provide necessary data which is required to be furnished under these rules.
 
-## Provision 1
+## Provision 6
 
-1. nce. in the all be.—Separate proforma shall be prepared for each type/variety/ description of good(s)/service(s) under refer
-2. Separate proforma shall be prepared for the quantity used for captive consumption, quantity sold wit country and the quantity exported. Expenses incurred on export and the incentive earned thereon s indicated in the proforma applicable for the quantity produced and exported.
+6. Cost audit.- (1) The category of companies specified in rule 3 and the thresholds limits laid down in rule 4, shall within one hundred and eighty days of the commencement of every financial year, appoint a cost auditor.
+(2) Every company referred to in sub-rule (1) shall inform the cost auditor concerned of his or its appointment as such and file a notice of such appointment with the Central Government within a period of thirty days of the Board meeting in which such appointment is made or within a period of one hundred and eighty days of the commencement of the financial year, whichever is earlier, through electronic mode, in form CRA-2, along with the fee as specified in Companies (Registration Offices and Fees) Rules, 2014.
+(3) Every cost auditor appointed as such shall continue in such capacity till the expiry of one hundred and eighty days from the closure of the financial year or till he submits the cost audit report, for the financial year for which he has been appointed.
+(4) Every cost auditor, who conducts an audit of the cost records of a company, shall submit the cost audit report along with his or its reservations or qualifications or observations or suggestions, if any, in form CRA-3.
+(5) Every cost auditor shall forward his report to the Board of Directors of the company within a period of one hundred and eighty days from the closure of the financial year to which the report relates and the Board of Directors shall consider and examine such report particularly any reservation or qualification contained therein.
+(6) Every company covered under these rules shall, within a period of thirty days from the date of receipt of a copy of the cost audit report, furnish the Central Government with such report along with full information and explanation on every reservation or qualification contained therein, in form CRA-4 along with fees specified in the Companies (Registration Offices and Fees) Rules, 2014.
+(7) The provisions of sub-section (12) of section 143 of the Act and the relevant rules made thereunder shall apply mutatis mutandis to a cost auditor during performance of his functions under section 148 of the Act and these rules.
 

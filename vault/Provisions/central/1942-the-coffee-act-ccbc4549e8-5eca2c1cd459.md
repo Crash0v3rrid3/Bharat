@@ -43,10 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) “surplus pool” means the stock of coffee accumulated by the Board out of the amounts delivered to the Board under section 25;
 (n) “year” means the period of twelve months beginning with the first day of July and ending with the thirtieth day of June next following.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 3]]
-
 ## Provision 4
 
 4. Constitution of the Board.—(1) The Board constituted by the name of the Indian Coffee Market Expansion Board under section 4 of the Indian Coffee Market Expansion Ordinance, 1940 (13 of 1940), shall be the Coffee Board for the purposes of this Act.

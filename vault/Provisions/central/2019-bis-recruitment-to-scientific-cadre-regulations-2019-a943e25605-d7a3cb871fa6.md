@@ -11,31 +11,13 @@ Original: [[Statutes/central/2019-bis-recruitment-to-scientific-cadre-regulation
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 4
+## Provision 1
 
-4. Members of Scientific Cadre. – The following persons shall be the members of the Scientific Cadre, namely:-
-(a) persons from the erstwhile Indian Standards Institution Service Cadre who have become members of the Scientific Cadre under the Bureau of Indian Standards Act, 1986 (63 of 1986);
-(b) persons appointed to the Scientific Cadre of Bureau of Indian Standards prior to the commencement of these regulations; and
-(c) persons appointed under these regulations.
+1. Short title and commencement. - (1) These regulations may be called the Bureau of Indian Standards (Recruitment to Scientific Cadre) Regulations, 2019.
+(2) They shall come into force on the date of their publication in the Official Gazette.
 
-## Provision 5
+## Provision 7
 
-5. Method of recruitment, scale of pay, age-limit, qualifications, etc. – The method of recruitment to the posts of Scientific Cadre, scale of pay, age-limit, qualifications and other matters relating thereto shall be as specified in the First Schedule.
-
-## Provision 6
-
-6. Direct Recruitment of Scientist-B. – (1) Direct recruitment to the post of Scientist-B shall be made in accordance with sub-regulation (3) on the basis of valid GATE score, in respect of those disciplines in the Second Schedule for which GATE is conducted, and by competitive online examination, in respect of those disciplines for which GATE is not conducted.
-(2) The discipline wise requirement of scientists shall be determined with the approval of the Executive Committee on the basis of the existing strength of scientists and the discipline-wise vacancies.
-(3) The manner of filling up vacancies shall be as under:
-(a) vacancies as determined shall be advertised on All-India basis in the leading newspapers giving, among others, full information regarding discipline wise number of posts, reservation for Scheduled Castes, Scheduled Tribes, Other Backward Classes and Persons with Disability, the qualifications and age requirement;
-(b) candidates possessing Bachelor’s Degree in Engineering or Technology or Medicine or equivalent or Master’s Degree in Natural Sciences or equivalent with not less than sixty per cent marks fifty per cent for Scheduled Castes and Scheduled Tribes with maximum age of thirty years shall be eligible to apply for the post of Scientist-B:
-Provided that the upper age limit may be relaxed in case of officers and employees of the Bureau and in respect of such categories of persons as may, from time to time, be notified by the Central Government to the extent and subject to the conditions notified in respect of each category;
-(c) the candidates having valid GATE score shall be shortlisted for interview and the number of candidates to be called for interview or group discussion and interview shall be not more than four times the number of vacancies advertised in the respective disciplines in order of merit of valid GATE score;
-(d) for appointment through competitive online examination, a competitive online examination shall be conducted by the Bureau through a professional institution or agency as decided by the Director General and the number of candidates to be called for interview or group discussion and interview shall not be more than four times the number of vacancies advertised in the respective disciplines, in order of merit from among those who have secured at least fifty percent marks in the competitive online examination;
-(e) candidates shall be selected discipline wise by one or more Selection Committees on the basis of merit as determined by the aggregate marks obtained by giving eighty five percent weightage to GATE score prescribed in clause (c) or examination process prescribed in clause (d) and by giving fifteen percent weightage to interview or group discussion and interview under clause (c) and clause
-(d);
-(f) candidates belonging to any of the Scheduled Castes or the Scheduled Tribes or Other Backward Classes may, to the extent the number of vacancies reserved for the Scheduled Castes, the Scheduled Tribes, Other Backward Classes and Persons with Disability cannot be filled on the basis of the criteria laid down in clauses (c), (d) and (e), be selected by giving relaxation to make up the deficiency in the reserved quota, subject to suitability of these candidates for selection.
-(g) a reserved list as per merit of successful candidates for filling the vacancies may be drawn which shall remain valid for a period of one year from the date such list is drawn.
 7. Probation and Surety Bond for Scientist-B. - (1) The candidates appointed as Scientist-B on direct recruitment or on promotion shall be on probation for a period of two years during which the Director General shall arrange to give them such training and responsibilities as deemed necessary and prescribe departmental examination or examinations to be passed for successful completion of probation.
 (2) On expiry of the period of probation, steps shall be taken to obtain the assessment reports of the probationer and to –
 (a) confirm the probationer or to issue orders regarding satisfactory termination of probation, as the case may be, if the employee has completed his period of probation to the satisfaction of the appointing authority; or
@@ -152,8 +134,17 @@ Provided that there shall be interchangeability between the posts of Scientist-B
 (2) In-situ promotion under the Modified Flexible Complementing Scheme shall be personal to the officer concerned and shall not result in specific vacancy in lower grade on that account.
 (3) The post currently held by concerned officer shall be upgraded and shall be personal to him for duration of his holding the in-situ promotion post.
 (4) The vacancy that may be created owing to superannuation, resignation, removal or death of the officer shall result in the post reverting to the original position of Scientist-B.
+
+## Provision 18
+
 18. Power to relax. - Where the Executive Committee is of the opinion that it is necessary or expedient so to do, it may, with the approval of the Central Government, for reasons to be recorded in writing, relax any of the provisions of these regulations in respect of any class or category of persons.
+
+## Provision 19
+
 19. Saving. - Nothing in these regulations shall affect reservation, relaxation of age limit and other concessions provided for the Scheduled Castes, the Scheduled Tribes, Other Backward Classes, Person with Disability, ex-Servicemen and other special categories of persons in accordance with the orders issued by the Central Government from time to time in this regard.
+
+## Provision 20
+
 20. Interpretation. - If any question relating to the interpretation of these regulations arises, it shall be decided by the Executive Committee with the approval of the Central Government.
 FIRST SCHEDULE (See regulations 3, 5, 8 and 15) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ). those Degree in Natural disciplines Sciences or equivalent given in the with 60% marks (50% Second marks in case of Schedule for Scheduled Castes and which GATE Scheduled Tribes) in is not the aggregate in any conducted; discipline specified in the Second Schedule.
 (b) by GATE thirty years. Essential – NIL Not applicable score, in (a) Bachelor’s Degree respect of in Engineering or those Technology or disciplines Medicine or given in the equivalent or Master’s second Degree in Natural schedule for Sciences or equivalent which GATE with 60% marks (50% is conducted. marks in case of Scheduled Castes and Scheduled Tribes) in the aggregate in any discipline specified in the Second Schedule.

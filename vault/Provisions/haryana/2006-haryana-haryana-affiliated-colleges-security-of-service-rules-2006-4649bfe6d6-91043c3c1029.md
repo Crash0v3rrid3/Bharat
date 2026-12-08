@@ -33,6 +33,9 @@ Explanation.'- For thepurpose of this rule, "sexual harassment" includes such un
 (d) showing any pornographic rnatefal; and
 (e) any other unwelconie physical. verbal or non-verbal conduct of a sexual nature. -!+f l,o-/ " 324 HARYANA GOVT GAZ. (EXTRA.). JUNE 13, 2006 0YST_ 23, t928 SAKA) P.{RT,_:V Contri butory Provideiit Fuiid provident fund Pension Scheme regu c la h tio h n n ge ime. However, ,as iririfi& ui; rhe any rhe approval of Sta te the Government .qi3!1i )t::iri:a:: i;'ii: j.:t),:, ',:.i,;.r.; f i;.;,, ..i,..r._rl,;.,..i., r:.'r,:..,i t, ::,,irr.,jrrli",;::i.:t;r;;.+r{i4tu*.-:,:'-i.i;;1;;{1 i.;irtLr,i,rr.rt:j.biilr;{*-,-.frttil;x:*.i,*1-;:i ;,-.;14'r.i"-;:il:.r,j..,\'.ii.':-';hr-"ri;""1.r \rt,i,Jli,'i..iirr-.;q.".-'.'i.jiri)i)i-:r.i!i;r,ri,:i..,j:j--..,.. '--..-l{t; HARYANA GOVT. GAZ- (EXTRA-), )uI{E l3' 2CO6 (JYST. 23,1928 SAKA)
 APPENDIX-A (Sec rule I ' PrinciPal ?' Lccturer
+
+## Provision 3
+
 3. Lecrurer PhYsicai Etlucati<rn 4. Librarian i. Hcad Clerk,.'. ,r$:.: r t"'i i i,l r;.. 6.. clgrk:. ri.,.., t " i,'. '. Steno Typisl:,' r.,,.:: . 8. Junior Librarian;,.,:,.:.1.l.,, i e rii -,:"'l$Jf i:<.-,. Llbol4tory {ssistant - i \, ';9...: itt...,t r,'; I ' 'l' '"' ' i. Type'writing lnstructor: I ' j ':. '.t !.t:, j':-'l:i, ':i,;:.,:' ":.,..*i-.,;i;ir.,:.:, r,... l:it:.t.j,.t:)::it... I-I Tabla PlaYer .'r j.' i:_ri,,,i:i:i.liii.!i;:,.:.i:. l/.. Restorgl r,t,,.,.,i
 13. LaboratcrYAttendant l 4::,', LibraryiA.ttdndant,:,.....,:r..,. 17.:-. trrectufc Assislllt!...,,.,:.,:, j.,, : '-' i;:r;!;;,':L!d iirtr:,-,i:it,,,.::: l;:,,:.11;..r.ir:,liti tiili:l:-;.::.,,11 .:,.id rfi:'iri.:A,rtli.s;iri.;,,r_: t-'eS a }tQf _ l/v Jlo HARYANA C'O\ft: GNZ. IEXTNA.), JUNE I3, 2006 (IYST.23,1928 SAKA)
 APPENDIX-B tulc 7(4) ISee rr.- Dated tbc I L'. -....,..,, '.. ' :' follorving terms and conditions, namelS';':*1r-T'crms antl Conditions: I:'::':' r' ':r j'i ' " the rules may deteruine' ": ri: r"';lr '1 ": i' r:;;i ''j; i

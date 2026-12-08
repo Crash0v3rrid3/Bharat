@@ -426,10 +426,6 @@ Provided that this section shall not apply in the case of any suit, appeal or ap
 187. Seamen’s property not to be detained.―(1) Any person who receives or takes into his possession or under his control any money or other property of a seaman or apprentice shall return the same or pay the value thereof when required by the seaman or apprentice subject to deduction of such amounts as may be justly due to him from the seaman or apprentice in respect of board or lodging or otherwise.
 (2) Where a Judicial Magistrate of the first class or a Metropolitan Magistrate as the case may be, imposes a fine for a contravention of this section, he may direct the amount of such money or the value of the property subject to such deduction as aforesaid, if any, or the property itself to be forthwith paid or delivered to the seaman or apprentice.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-administrators-general-act-5c1afe09c6-3abf804866a5#Provision 29]]
-
 ## Provision 188
 
 188. Prohibition against solicitation by lodging house keepers.―No person shall, while a ship is at any port or place in India—
@@ -1816,10 +1812,6 @@ Provided that the receiver shall not interfere between the master and the crew o
 (g) such other matters or circumstances relating to the vessel, the cargo or the equipment, as the receiver thinks necessary.
 397. Notice to be given by receiver.―The receiver of wreck shall as soon as may be after taking possession of any wreck, publish a notification in such manner and at such place as the Central Government may, by general or special order, direct, containing a description of the wreck and the time at which and the place where it was found.
 
-**Citation candidates**
-
-- [[Statutes/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93]]
-
 ## Provision 398
 
 398. Immediate sale of wreck by receiver in certain cases.―A receiver of wreck may at any time sell any wreck in his custody if, in his opinion,—
@@ -1850,10 +1842,6 @@ Explanation.―“Coast Guard” means the Coast Guard constituted under section
 (b) to the High Court, where the amount claimed exceeds ten thousand rupees.
 (5) Where there is any dispute as to the persons who are entitled to the salvage amount under this section, the the Judicial Magistrate of the first class or the Metropolitan Magistrate or the High Court as the case may be, shall decide the dispute and if the are more persons than one entitled to such amount, such magistrate or the High Court shall apportion the amount thereof among such persons.
 (6) The costs of and incidental to all proceedings before a Judicial Magistrate of the first class or Metropolitan Magistrate or the High Court under this section shall be in the discretion of such magistrate or the High Court, and such magistrate or the High Court shall have full power to determine by whom or out of what property and to what extent such costs are to be paid and to give all necessary directions for the purpose aforesaid.
-
-**Citation candidates**
-
-- [[Provisions/central/1978-the-coast-guard-act-ef2493e7d4-ff1a255a8b93#Provision 3]]
 
 ## Provision 403
 
@@ -1886,10 +1874,6 @@ Provided that the Central Government, if it is of opinion that it is necessary o
 (2) No licence shall be revoked or modified under this section unless the person concerned has been given a reasonable opportunity of making a representation against such revocation or modification, as the case may be.
 409. Licences to be surrendered when they cease to be valid.―When a licence under section 406 or section 407 ceases to be valid, the person to whom it was granted shall, without unreasonable delay, return it or cause it to be returned to the Director-General.
 410. No port clearance until licence is produced.―No customs collector shall grant a port clearance to a ship in respect of which a licence is required under this Part until after production by the owner, master or agent of such a licence.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 29]]
 
 ## Provision 411
 
@@ -2451,8 +2435,4 @@ THE SCHEDULE
 ENACTMENTS REPEALED
 PART I See section 461 (1) Year No. Short title Extent of repeal 1838 19 The Coasting Vessels Act, 1838. In so far as it applies to sea-going ships fitted with mechanical means of propulsion and to sailing vessels. 1841 10 The Indian Registration of Ships Act, The whole. 1841 1850 11 The Indian Registration of Ships Act The whole. (1841) Amendment Act, 1850. 1923 21 The Indian Merchant Shipping Act, The whole. 1923. 1946 21 The Merchant Seamen (Litigation) The whole. Act, 1946. 1947 26 The Control of Shipping Act, 1947. The whole. 1949 18 The Merchant Shipping Laws The whole. (Extension to Acceding States and Amendment) Act, 1949.
 PART II See section 461 (2) Year Short title 1823 Lascars Act (4 Geo. 4 c. 80). 1894 Merchant Shipping Act (57 and 58 Vict., c. 60). 1897 Merchant Shipping Act (60 and 61 Vict., c. 59). 1898 Merchant Shipping (Liability of Ship-owners) Act (61 and 62 Vict., c. 14). 1898 Merchant Shipping (Mercantile Marine Fund) Act (61 and 62 Vict., c. 44). 1900 Merchant Shipping (Liability of Ship-owners and others) Act (63 and 64 Vict., c. 32). 1906 Merchant Shipping Act (6 Edw. 7, c. 48). 1907 Merchant Shipping Act (7 Edw. 7, c. 52). 1911 Merchant Shipping (Seamen‟s Allotment) Act (1 and 2 Geo. 5, c. 8). 1911 Merchant Shipping Act (1 and 2 Geo. 5, c. 42). 1911 Maritime Conventions Act (1 and 2 Geo. 5, c. 57). 1914 Merchant Shipping (Certificate) Act (4 and 5 Geo. 5, c. 42). 1916 Merchant Shipping (Salvage) Act (6 and 7 Geo. 5, c. 41). Year Short title 1919 Merchant Shipping (Wireless Telegraphy) Act (9 and 10 Geo. 5, c. 38). 1921 Merchant Shipping Act (11 and 12 Geo. 5, c. 28). 1923 Merchant Shipping Act (Amdt.) Act (13 and 14 Geo. 5, c. 40). 1925 Merchant Shipping (Equivalent Provisions) Act (15 and 16 Geo. 5, c. 37). 1932 Merchant Shipping (Safely and Load Line Conventions) Act (22 and 23 Geo. 5, c. 9). 1936 Merchant Shipping (Carriage of Munitions to Spain) Act (1 Edw. 8 and 1 Geo. 6, c. 1), 1937 Merchant Shipping (Spanish Frontiers Observation) Act (1 Edw. 8 and 1 Geo. 6, c. 19). 1937 Merchant Shipping Act (1 Edw. 8 and 1 Geo. 6, c. 23). 1937 Merchant Shipping (Superannuation Contributions) Act (1 Geo. 6, c. 4). 1940 Merchant Shipping (Salvage) Act (3 and 4 Geo. 6, c. 43).
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

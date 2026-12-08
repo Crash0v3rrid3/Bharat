@@ -152,6 +152,9 @@ Provided that, the State Government shall not place at the disposal of the Corpo
 29. Power of Corporation to dispose of land etc., - Subject to any rules made by the State Government under this Act, the Corporation may retain, lease, sell, exchange or otherwise dispose of any land, any building, or other property vested in it, in such manner as it thinks fit for carrying out, the purposes of this Act.
 CHAPTER - VI
 FINANCE, ACCOUNTS AND AUDIT
+
+## Provision 30
+
 30. Application of Corporation Assets etc. - All property, fund and other assets vesting in the Corporation shall be held and applied by it, for the purpose of this Act.
 31. Fund of Corporation - (1) The Corporation shall have and maintain its own fund, to which it shall be credited,-
 (a) all moneys received by the Corporation from the State Government by way of grants, subventions, loans, advances and the loans raised under this Act;
@@ -196,6 +199,9 @@ FINANCE, ACCOUNTS AND AUDIT
 (2) When an order is made under sub-section (1), the Corporation shall present or cause to be presented for audit all such accounts and shall furnish to the person appointed under sub-section (1) such information as the said person may require for the purpose of audit.
 CHAPTER - VII
 MISCELLANEOUS AND SUPPLEMENTARY PROVISIONS
+
+## Provision 49
+
 49. Furnishing of annual reports and returns etc. - (1) The Corporation shall prepare and submit to the State Government, in such form as may be prescribed, an annual report within six months after the end of every financial year of its activities during the previous financial year, with particular reference to,-
 (a) irrigation, command area development and flood control;
 (b) industrial water supply;
@@ -207,6 +213,9 @@ MISCELLANEOUS AND SUPPLEMENTARY PROVISIONS
 (2) The corporation shall also furnish to the State Government such returns, statistics, reports, accounts and other information with respect to its conduct of affairs, properties or activities or in regard to any proposed work or scheme as the State Government may, from time to time, require.
 50. Rehabilitation of the affected persons - The rehabilitation and resettlement of the persons affected due to the irrigation projects shall be carried out by the State Government in accordance with the provisions of this Act:
 Provided that all the expenditure required to be incurred by the State Government for the rehabilitation and the resettlement of persons affected by the irrigation projects shall be borne by the Corporation.
+
+## Provision 51
+
 51. Execution of Contracts etc. - Every contract or assurance of property on behalf of the Corporation shall be in writing and executed by such authority or officer in such manner as may be provided by regulations.
 52. General Penalty - Whoever contravenes the provisions of this Act or any rule or regulations made thereunder or fails to comply with any notice, order or requisition issued under this Act shall, on conviction, be punished with imprisonment which may extend to six months or with fine which may extend to one thousand rupees or with both.
 53. Power of entry - Any Officer or servant of the Corporation generally or specially authorised by the Corporation may at all reasonable times enter upon any land or premises and do such things as may be necessary for the purpose of lawfully carrying out any of its work or of making any survey, examination or investigation preliminary or incidental to the exercise of powers or the performance of functions by the Corporation under this Act.
@@ -257,8 +266,4 @@ Explanation:- For the purposes of this section,-
 (a) all properties, funds and dues which are vested in, or realisable by, the Corporation shall vest in, or be realisable by, the State Government;
 (b) all liabilities which are enforceable against the Corporation shall be enforceable against the State Government.
 71. Repeal of Ordinance 6 of 1997 - The Andhra Pradesh Water Resources Development Corporation Ordinance, 1997 is hereby repealed.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

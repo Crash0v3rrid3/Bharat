@@ -18,10 +18,6 @@ Provided that different wage rates may be notified by the Central Government for
 Provided further that the wage rate so notified shall not be less than the prevailing wage rate as notified under section 6 of the Mahatma Gandhi National Rural Employment Guarantee Act, 2005:
 Provided also that until a wage rate is notified by the Central Government under this section, the wage rates notified under section 6 of the Mahatma Gandhi National Rural Employment Guarantee Act, 2005, shall continue to apply in the areas covered by this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-mahatma-gandhi-national-rural-employment-guarantee-act-5881e994c5-060d8b464494#Provision 6]]
-
 ## Provision 11
 
 11. Payment of unemployment allowance.—(1) If an applicant for employment under the Scheme is not provided such employment within fifteen days of receipt of his application seeking employment or from the date on which the employment has been sought in the case of an advance application, whichever is later, he shall be entitled to a daily unemployment allowance in accordance with the provision of this section.
@@ -90,10 +86,6 @@ TRANSPARENCY AND ACCOUNTABILITY
 ## Provision 32
 
 32. Protection of action taken in good faith. 45 of 2023.—No suit, prosecution or other legal proceedings shall lie against the District Programme Coordinator, Programme Officer or any other person who is, or who is deemed to be, a public servant within the meaning of clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023 in respect of anything which is in good faith done or intended to be done under this Act or the rules or Schemes made thereunder.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 2]]
 
 ## Provision 34
 

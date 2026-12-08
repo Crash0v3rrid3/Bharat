@@ -58,6 +58,10 @@ PART-VI- APPOINTMENT, TRAINING, PROBATION, CONFIRMATION AND SENIORITY Appoint 19
 (3) A probationer who is reverted or whose services are dispensed with under sub-rule (2) shall not be entitled to any compensation.
 (4) The appointing authority may allow continuous service, rendered in an officiating or temporary capacity in a post included in the cadre or any other equivalent or higher post, to be taken into account for the purpose of computing the period of probation
 
+**Citation candidates**
+
+- [[Additional Documents/act/uttar-pradesh/f2f71e0be1ec5cf1-b66ffcb9839d]]
+
 ## Provision 22
 
 22. ( l ) Subject to the provisions of the sub-rule (2), a probationer shall be Confirmation confirmed in his appointment at the end of the period of probation or the extended period of probation if—

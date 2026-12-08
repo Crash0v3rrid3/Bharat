@@ -52,7 +52,3 @@ MISCELLANEOUS
 17. Repeal and saving - (1) The provisions of the Andhra Pradesh (Andhra Area) Endowments and Escheat Regulation, 1817 (Regulation 7 of 1817), in so far as they relate to escheats and the Andhra Pradesh (Telangana Area) Unclaimed Property Act, 1333 F. (Act 1 of 1333 F.) are hereby repealed.
 (2) Upon such repeal, the provisions of sections 8 and 18 of the Andhra Pradesh General Clauses Act, 1891 (Act 1 of 1891) shall apply.
 
-**Citation candidates**
-
-- [[Provisions/central/1878-the-indian-treasure-trove-act-45dcb1308c-b565cc8b2518#Provision 3]]
-

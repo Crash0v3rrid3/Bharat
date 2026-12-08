@@ -20,10 +20,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) Resident individuals are permitted to include resident relative(s) as a joint holder(s) in their EEFC account on ‘former or survivor’ basis. However, such resident Indian relative(s) shall not be eligible to operate the account during the life time of the resident account holder.
 Explanation – For the purpose of this sub-regulation, ‘relative’ means relative as defined in section 2(77) of the Companies Act, 2013. Schedule II (See Sub – regulation (E) of Regulation 4) Diamond Dollar Account (DDA) Scheme
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 1
 
 1. Firms and companies may open and maintain DDA with AD Category–I banks, subject to the following terms and conditions:-a) The exporter should comply with the eligibility criteria stipulated in the Foreign Trade Policy of the Government of India, issued from time to time. b) The DDA shall be opened in the name of the exporter and maintained in US Dollars only. c) The account shall only be in the form of current account and no interest should be paid on the balance held in the account. d) No intra-account transfer should be allowed between the DDAs maintained by the account holder. e) An exporter firm/ company shall be permitted to open and maintain not more than 5 DDAs. f) The balances held in the accounts shall be subject to Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR) requirements. g) Exporter firms and companies maintaining foreign currency accounts, excluding EEFC accounts, with banks in India or abroad, are not eligible to open Diamond Dollar Accounts.

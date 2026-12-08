@@ -11,6 +11,35 @@ Original: [[Statutes/central/1955-the-uttar-pradesh-factories-welfare-officers-r
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title.-These rules may be called the Uttar Pradesh Factories Welfare Officers' Rules, 1955.
+
+## Provision 2
+
+2. Commencement.-These Rules shall come into force from the date of publication in the Official Gazette. 2-A. Definitions.-In these Rules unless there is anything repugnant in the subject or context-
+(a) "Citizen of India" means a person who is or is deemed to be a citizen of India under Part II of the Constitution;
+(b) "State Government" means the Government of Uttar Pradesh;
+(c) "Labour Commissioner" means the Labour Commissioner of Uttar Pradesh; and
+(d) "Welfare Officer" means a Factory Welfare Officer appointed under these Rules.
+5. When in any factory any post of Welfare Officer falls vacant, the vacancy shall be intimated to the Chief Inspector of Factories and the Inspector of Factories of the areas within 7 days from the date the vacancy occurs. In order to get a suitable candidate for appointment, the occupier shall advertise the vacancy at least in two leading daily newspapers. he appointment, when made, shall be intimagEWThe occupier to the Lab-our Commissioner, the Chief Inspector of Factories and Inspector of Factories of the Area, giving full particulars about the officer appointed including his ualifications and grade.•
+6. Notwithstanding anything contained in Rule 3, the grade of a Welfare Officer may be revised and his pay re-fixed in the appropriate grade by the State Government wherever there is such increase or decrease in the number of workers of the factory as to justify a revision of the grade. . Status.—The Welfare Officers shall have the status of the senior executive of the factory and shall be governed by the same rules in regard to dearness allowance, bonus, provident fund, leave, housing, medical and other facilities as are applicable to the senior executive in the factory.
+Explanation.—In this rule the expression "senior executive" shall mean the other departmental heads serving under the Chief Executive Head of the Factory, other than the officers of the Government serving on deputation. 8-A. Gratuity.—(1) Gratuity shall be payable to a Welfare Officer on the termination of his employment after he has rendered continuous service for not less than five years,—
+(a) on his superannuation, or
+(b) on his retirement or resignation, or
+(c) on his death or disablement due to accident or disease:
+Provided.that the completion of continuous service of five years shall not be necessary where the termination of the employment of any Welfare Officer is due to death or disablement:
+Provided further that in the case of death of the Welfare Officer gratuity payable to him shall be paid to his nominee or, if no nomination has been made, to his heirs.
+Explanation.—For the purposes of this rule, disablement means such disablement as incapacitates a Welfare Officer for the work which he was capable of performing before the accident or disease resulting in such disablement.
+(2) For every completed year of service or part thereof in excess of six months the employer shall pay gratuity to a Welfare Officer at the rate of fifteen days' pay based on the rate of pay last drawn by concerned officer.
+(3) The amount or gratuity payable to Welfare Officer shall not exceed twenty months' pay.
+(4) Nothing in this rule shall affect the right of a Welfare Officer to receive better terms of gratuity under any award or agreement or contract with the employer.
+(5) Notwithstanding anything contained in sub -rule (1)-
+(a) the gratuity of a Welfare Officer, whose services have been terminated for any act, wilful omission or negligence causing any damage or loss to, or destruction of, property belonging to employer, shall be forfeited to the extent of the damage or loss so caused;
+(b) the gratuity payable to a Welfare Officer shall be wholly forfeited—
+(ii) a diploma in Social Sciences or Labour Welfare or Industrial Relations and Personnel Management from any University or Institutions specified in the Schedule or Two years experience of working in Labour Welfare of any factory: if the services of such Welfare Officer have been terminated for his riotous or disorderly conduct or any other act of violence on his part, or
+(ii) if the services of such Welfare Officer have been terminated for any act which constitutes an offence involving moral turpitude, provided that such offence is committed by him in the course of his employment.
+
 ## Provision 9
 
 9. Age and qualifications.—No person may be appointed as a Welfare Officer, unless—
@@ -78,10 +107,6 @@ Provided further that the management shall not impose any punishment other than 
 19. If a Welfare Officer proceeds on leave for period exceeding one month, the occupier shall appoint another Welfare Officer for the period of the leave:
 Provided that if the vacancy is for less than three months, the occupier may with the previous approval in writing of the Labour Commissioner, appoint a person not qualified under Rule 9, to work as Welfare Officer for that period.
 20. The factories under the control of the Central Government, situated in the State of Uttar Pradesh, which are governed by the Labour Officers Central (Pool), Recruitment and Conditions of Service Rules, 1951 are exempted under Section 50(a) of the Factories Act, 1948, from compliance with the provisions of Section 49 of the Act and these Rules.
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 50]]
 
 ## Provision 21
 

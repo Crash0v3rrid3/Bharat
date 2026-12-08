@@ -157,6 +157,9 @@ SUPPLEMENTAL PROVISIONS TO SECURE SAFETY OF TRAFFIC ANO PREVENTION OF DAMAGE TO 
 CHAPTER-IX
 PENALTIES
 54. Wlioc"cr "o!lfully disobeys any dtrecuon lawfully given by any person or authority Oisobt'dicnct- of empowered u.idc;,., Ac 10 ~ive such direction or obstructs any person or authority in the ordc-n, instruc d 1 s c b h e a m rf g c r eq u a ir n e ) d C ~ ' o r u nd 1 e h r a 1 t h is A c 1 t o s u p p l a y u th an o y ri ty in f i o s r m em at p io o n w er w ed i h h o ld s r t s h u i c s h A m ct f o 1, r 1 m a ti o n £""-~ inform~tio, • hrch he knows 10 be fo::.c: or which he does not believe 10 be lrue shall, on
+
+## Provision 55
+
 55. Who<l'•.-: erects. ahcr, or extends ~ny uui!dong or makes any excavation. or consuucts Coo•ra•<:nlloo or provisions or Sc•ti• ·' 14 •hall on cwivicilcn be pu~i>h:ible- trf'C'tlu.~ an'
 (b) wi•h f111ther line which may extend 10 one tl1ousand rupees for each day after demolished or cleared and the site not restored to irs original cond111on.
 56. Whoever - Unauthorhrd

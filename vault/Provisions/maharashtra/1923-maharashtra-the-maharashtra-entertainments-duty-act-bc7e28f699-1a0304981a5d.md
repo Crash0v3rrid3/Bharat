@@ -140,10 +140,7 @@ Explanation.–For the purpose of this clause and clause (g-1A) “Ku Band” or
 
 **Citation candidates**
 
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
 - [[Provisions/maharashtra/1923-maharashtra-the-maharashtra-entertainments-duty-act-bc7e28f699-1a0304981a5d#Provision 3]]
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 6]]
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 7]]
 
 ## Provision 3
 

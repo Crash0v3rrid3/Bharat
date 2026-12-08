@@ -38,15 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (l) “regulations” means the regulations framed under this Act;
 (m) “State” means the State of Goa.
 
-**Citation candidates**
-
-- [[Provisions/daman-and-diu/1968-daman-and-diu-the-goa-municipalities-act-39542f3237-31a87f054032#Provision 184]]
-- [[Provisions/daman-and-diu/1968-daman-and-diu-the-goa-municipalities-act-39542f3237-31a87f054032#Provision 8]]
-- [[Provisions/goa/1994-goa-the-goa-panchayat-raj-act-20082841f6-df3060c67707#Provision 2]]
-- [[Provisions/goa/1994-goa-the-goa-panchayat-raj-act-20082841f6-df3060c67707#Provision 3]]
-- [[Provisions/goa/2003-goa-the-city-of-panaji-corporation-act-18d5d76265-28fe5635780d#Provision 5]]
-- [[Provisions/goa/2003-goa-the-city-of-panaji-corporation-act-18d5d76265-28fe5635780d#Provision 7]]
-
 ## Provision 3
 
 3. Land development and building construction.— (1) All land development and building construction in the State shall, subject to the provisions of section 9, be in accordance with the provisions of this Act and the rules and regulations made under the provisions of this Act.

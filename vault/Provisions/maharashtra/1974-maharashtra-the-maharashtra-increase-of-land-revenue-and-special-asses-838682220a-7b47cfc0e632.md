@@ -30,7 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/maharashtra/1962-maharashtra-the-maharashtra-education-and-employment-guarantee-cess-ac-991e181e02-7b4be95f8fd4#Provision 4]]
 - [[Provisions/maharashtra/1974-maharashtra-the-maharashtra-increase-of-land-revenue-and-special-asses-838682220a-7b47cfc0e632#Provision 3]]
 - [[Provisions/maharashtra/1974-maharashtra-the-maharashtra-increase-of-land-revenue-and-special-asses-838682220a-7b47cfc0e632#Provision 4]]
 

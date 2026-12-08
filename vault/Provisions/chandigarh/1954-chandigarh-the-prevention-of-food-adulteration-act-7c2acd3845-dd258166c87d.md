@@ -129,6 +129,7 @@ GENERAL PROVISIONS AS TO FOOD
 
 **Citation candidates**
 
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 - [[Provisions/chandigarh/1954-chandigarh-the-prevention-of-food-adulteration-act-7c2acd3845-dd258166c87d#Provision 16]]
 - [[Provisions/chandigarh/1954-chandigarh-the-prevention-of-food-adulteration-act-7c2acd3845-dd258166c87d#Provision 5]]
 
@@ -386,8 +387,4 @@ Provided that consultation with the Committee may be dispensed with if the Centr
 (2) Notwithstanding the repeal by this Act of any corresponding law, all rules, regulations and bye-laws relating to the prevention of adulteration of food made under such corresponding law and in force immediately before the commencement of this Act shall, except where and so far as they are inconsistent with or repugnant to the provisions of this Act, continue in force until altered, amended or repealed by rules made under this Act.
 (3) (a) References to the commencement of this Act in this section shall be construed as references to the commencement of the Prevention of Food Adulteration (Amendment) Act, 1971 (41 of 1971).
 (b) For the avoidance of doubt, it is hereby declared that the provisions of sub-section (2) shall be without prejudice to the provisions contained in section 6 of the General Clauses Act, 1897 (10 of 1897) which shall also apply to the repeal of the corresponding law in force in the State of Jammu and Kashmir as if such corresponding law had been an enactment.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

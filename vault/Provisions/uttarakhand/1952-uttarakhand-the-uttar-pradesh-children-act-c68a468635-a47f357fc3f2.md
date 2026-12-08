@@ -165,10 +165,6 @@ APPROVED SCHOOLS AND OTHER INSTITUTIONS nt 48. (1) The State Government may esta
 (2) Every school certified under sub-section (2) of section 48 shall be under the management of Such persons as may be approved by the State Government and the persons so approved shall be deemed to be the manager of the school for the purposes of this Act. f 50. (1) The State Government may appoint a Chief Inspector of approved schools and such number of inspectors and assistant inspectors as it may consider necessary to assist the Chief Inspector; and every person so appointed to assist the Chief Inspector shall have such of the powers and duties of the Chief Inspector as the State Government may direct but shall act under the direction of the Chief Inspector. The Uttar Pradesh Children Act, 1951 Section 51-55
 (2) Every approved school shall, at least once in six months, be inspected by the Chief Inspector of approved schools or by an inspector or assistant inspector provided that where any such school is for the reception of girls only and such inspection is not made by the Chief Inspector, the inspection shall, where practicable, be conducted by a woman.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 31]]
-
 ## Provision 51
 
 51. Power of inspector.—An approved school shall be liable to inspection at all times and in all its departments by the Chief Inspector and by the inspector and assistant inspector appointed for the purpose and by such persons as may be empowered by the State Government in that behalf.
@@ -270,17 +266,9 @@ Provided that the State Government may, in any case, if satisfied that it is in 
 
 83. Removal of disqualificatio n pertaining to convictions.—Where a child is found to have infringed the law, the fact that he has been so found shall not have any effect under section 75 of the Indian Penal Code, 1860, or section 565 of the Code of Criminal Procedure, 1898, or operate as a disqualification for office or any employment or election under any law.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 84
 
 84. Control over custodian of child.—Any person in whose earl' a, child is placed under the provisions of this Act, shall, while the order is in force, have the like control over the child as if he were his parent, and shall be responsible for his maintenance, and the child shall continue in his care for the period stated by the court notwithstanding that he is claimed by his parent or any other person. The Uttar Pradesh Children Act, 1951 Section 85-88 on 85. The Reformation Officers and all other persons authorized or entitled to act under d any of the provisions of this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860. of 86. No suit, prosecution or other legal proceeding shall be instituted against any person aken for anything which is in good faith done or intended to be done under this Act, save Act with the permission of the State Government. of 87. All or any of the powers conferred by this Act on the State Government may be exercised or performed by such other officer and subject to such conditions as the State Government may, by notification specify in that behalf.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 88
 

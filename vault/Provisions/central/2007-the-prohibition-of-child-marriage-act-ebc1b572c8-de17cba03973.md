@@ -28,10 +28,6 @@ Provided that nothing contained in this Act shall apply to the Renoncants of the
 (e) “district court” means, in any area for which a Family Court established under section 3 of the Family Courts Act, 1984 (66 of 1984) exists, such Family Court, and in any area for which there is no Family Court but a city civil court exists, that court and in any other area, the principal civil court of original jurisdiction and includes any other civil court which may be specified by the State Government, by notification in the Official Gazette, as having jurisdiction in respect of the matters dealt with in this Act;
 (f) “minor” means a person who, under the provisions of the Majority Act, 1875 (9 of 1875), is to be deemed not to have attained his majority.
 
-**Citation candidates**
-
-- [[Provisions/central/1984-the-family-courts-act-c437ce87ce-7b0081bbd1f5#Provision 3]]
-
 ## Provision 3
 
 3. Child marriages to be voidable at the option of contracting party being a child.—(1) Every child marriage, whether solemnised before or after the commencement of this Act, shall be voidable at the option of the contracting party who was a child at the time of the marriage:

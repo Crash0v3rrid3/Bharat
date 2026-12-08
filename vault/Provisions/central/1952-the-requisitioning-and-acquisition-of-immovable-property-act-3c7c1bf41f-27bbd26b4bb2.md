@@ -222,10 +222,6 @@ Provided that—
 (b) anything done or any action taken (including any orders, notifications or rules made or issued) by the Central Government or by any officer or authority to whom powers in this behalf have been delegated by that Government, in exercise of the powers conferred by or under Chapter VI of the Defence of India Act, 1962 (51 of 1962), shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken in the exercise of the powers conferred by or under this Act as if this section was in force on the date on which such thing was done or action was taken.
 (2) Save as otherwise provided in sub-section (1), the provisions of the Defence of India Act, 1962 (51 of 1962), and the rules made thereunder, in so far as those provisions relate to the requisitioning of any such immovable property as is referred to in sub-section (1), shall, as from the 10th January, 1968, cease to operate except as respects things done or omitted to be done before such cesser and section 6 of the General Clauses Act, 1897 (10 of 1897), shall apply upon such cesser of operation as if such cesser were a repeal of an enactment by a Central Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 26
 
 26. Special provision as to certain requisitions under Act 42 of 1971.—(1) Notwithstanding anything contained in this Act, any immovable property requisitioned or purported to have been requisitioned by the Central Government or by any officer or authority to whom powers in this behalf have been delegated by that Government, under the Defence of India Act, 1971 (42 of 1971), and the rules made thereunder (including any immovable property deemed to have been requisitioned under the said Act), which has not been released from such requisition before the appointed day, shall,—
@@ -234,8 +230,4 @@ Provided that—
 Provided that in determining the compensation payable under this Act in respect of any property so deemed to have been requisitioned under this Act, the sum or sums, if any, as may be found necessary to compensate the person interested for all or any of the matters specified in clause (b) of sub-section (2) of section 8 shall be reduced by the sum or sums, if any, paid or payable in respect of such matter or matters as compensation in respect of such property under the Defence of India Act, 1971 (42 of 1971), and the rules made thereunder.
 (2) Save as otherwise provided in sub-section (1), the provisions of the Defence of India Act, 1971 (42 of 1971), and the rules made thereunder, in so far as those provisions relate to the requisitioning of any such immovable property as is referred to in sub-section (1), shall, as from the 21st March, 1977, cease to operate except as respects things done or omitted to be done before such cesser and section 6 of the General Clauses Act, 1897 (10 of 1897), shall apply upon such cesser of operation as if such cesser were a repeal of an enactment by a Central Act.
 Explanation.—In this section “appointed day” means the 23rd September, 1977.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

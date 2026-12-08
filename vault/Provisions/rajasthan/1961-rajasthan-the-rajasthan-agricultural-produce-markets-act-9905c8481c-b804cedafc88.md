@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and extent. – (1) This Act may be called the Rajasthan Agricultural Produce Markets Act, 1961.
 (2) It extends to the whole of the State of Rajasthan.
+
+## Provision 2
+
 2. Definitions.- (1) In this Act, unless the subject or context otherwise requires, -
 (i) “agricultural produce” includes all produce whether of agriculture, horticulture, animal husbandry or otherwise as specified in Schedule;
 (ii) “Agriculturist” means a person who ordinarily by himself or by his tenants or hired labours or otherwise is engaged in the production or growth of agricultural produce, but does not include a trader or broker may also be engaged in the production or growth of agricultural produce;
@@ -194,10 +197,6 @@ Provided that the Chairman shall be amongst the members elected under sub-clause
 
 12. Members, etc, to be deemed public servants. – All members, officers and servants of every market committee and of its sub-committees and joint committees appointed under section 16 shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860(Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 13
 
 13. Execution of contracts. – (1) Every contract entered into by market committee shall be in writing and shall be signed on behalf of the market committee by its Chairman and two other members of the committee authorized by the committee in this behalf.
@@ -262,6 +261,9 @@ Provided that agricultural produce produced under contract farming may be bought
 
 17. Power to collect market fees. – The market committee shall collect market fees from the Licences in the prescribed manner on agricultural produce brought or bought or sold by them in the physical boundaries of principal market yards, sub-market yards and market sub-yards managed and run by the market committees formed and, private market yards, private market sub-yards, direct marketing collection centres, and private farmer-consumer market yards managed by persons holding licences or, any warehouses, silos, cold storages or other structures notified as markets or deemed markets, under this Act, at such rate as may be specified by the State Government, by notification in the official gazette, subject to a maximum of Rs 2/- per hundred rupees worth of agricultural produce:
 Provided that no mandi fee shall be liviable on fruits and vegetables, instead the market committee may collect user charges in respect of these articles for the services provided by the market committee from the buyer of the produce at such rate as may be specified in the bye-laws.
+
+## Provision 17A
+
 17A. "Power to collect Krishak Kalyan Fee.- (1) The market committee shall collect Krishak Kalyan fee from the licensees in the prescribed manner, on agricultural produce brought or bought or sold by them in the physical boundaries of principal market yards, sub-market yards and market sub-yards managed and run by the market committees formed and, private market yards, private market sub-yards, direct marketing collection centres, and private farmer-consumer market yards managed by persons holding licences or, any warehouses, silos, cold storages or other structures notified as markets or deemed markets, under this Act," at such rate as may be specified by the State Government, by notification in the Official Gazette.
 (2) The fee collected shall be deposited in Krishak Kalyan Kosh constituted under section 19-A."
 

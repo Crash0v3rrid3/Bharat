@@ -381,7 +381,3 @@ Provided that if the Market Committee is not reconstituted or if no person is ap
 (xxx) write off losses etc;
 (xxxi) any other matter which rs required to be or may be prescribed.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

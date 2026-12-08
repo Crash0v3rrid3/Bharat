@@ -11,6 +11,20 @@ Original: [[Statutes/central/2023-g-s-r-115-e-the-commission-for-air-quality-man
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Commission for Air Quality Management in National Capital Region and Adjoining Areas (Manner of removal of Chairperson or Member, other than an ex-officio Member) Rules, 2023.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.- (1) In these rules, unless the context otherwise requires, -
+(a) “Act” means the Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021 (29 of 2021);
+(b) “Chairperson” means the Chairperson of the Commission for Air Quality Management in National Capital Region and Adjoining Areas;
+(c) “Committee” means the Committee constituted under sub-section (1) of the section 4 of the Act;
+(d) “Member” means a member of the Commission for Air Quality Management in National Capital Region and Adjoining Areas other than ex-officio Member.
+(2) Words and expressions used herein and not defined but defined in the Act shall have the meanings as assigned to them in the Act.
+
 ## Provision 3
 
 3. Manner of Removal of Chairperson or any Member, other than an ex-officio Member.- (1) The Central Government may, on the recommendation of the Committee, remove from office the Chairperson or any member, other than ex-officio Member, who—

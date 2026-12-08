@@ -72,29 +72,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 12. Any person having multiple places of business within a State, requiring a separate registration for any of its places of business shall need to apply separately in respect of each place of business.
 13. After approval of application, registration certificate shall be made available on the common portal.
 
-## Provision 7
-
-7. Verification I hereby solemnly affirm and declare that the information given herein above is true and correct to the best of my knowledge and belief. Note – ‗Central Tax‘ stands for Central Goods and Services Tax; ‗State Tax‘ stands for State Goods and Services Tax; ‗UT Tax‘ stands for Union territory Goods and Services Tax; ‗Integrated Tax‘ stands for Integrated Goods and Services Tax and ‗Cess‘ stands for Goods and Services Tax(Compensation to States) FORM GST PMT –05 See rule 87(1) Electronic Cash Ledger (To be maintained at the Common Portal) GSTIN/Temporary Id – Name (Legal) – Trade name, if any Period - From ------- To -------- (dd/mm/yyyy) Act - Central Tax/State Tax/UT Tax/Integrated Tax/CESS/All (Amount in Rs.) Sr. Date of Time Reportin Referenc Tax Descriptio Type of Amount debited / credited (Central Tax/State Balance No deposit of g date e No. Period, if n Transactio Tax/UT Tax/Integrated Tax/CESS/Total) (Central Tax/State Tax/UT Tax/Integrated . /Debit deposi (by applicabl n Tax/CESS/Total) (dd/mm t bank) e Debit Ta Interes Penalt Fe Other Tota Ta Interes Penalt Fe Other Tota / yyyy) (DR) / x t y e s l x t y e s l Credit (CR) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Note –
-1. Reference No. includes BRN (Bank Reference Number), debit entry no., order no., if any, and acknowledgment No. of return in case of TDS & TCS credit.
-2. Tax period, if applicable, for any debit will be recorded, otherwise it will be left blank.
-3. GSTIN of deductor or tax collector at source, Challan Identification Number (CIN) of the challan against which deposit has been made, and type of liability for which any debit has been made will also recorded under the head ―description‖.
-4. Application no., if any, Show Cause Notice Number, Demand ID, pre-deposit for appeal or any other liability for which payment is being made will also be recorded under the head ―description‖.
-5. Refund claimed from the ledger or any other debits made against any liability will be recorded accordingly.
-6. Date and time of deposit is the date and time of generation of CIN as reported by bank.
-7. ‗Central Tax‘ stands for Central Goods and Services Tax; ‗State Tax‘ stands for State Goods and Services Tax; ‗UT Tax‘ stands for Union territory Goods and Services Tax; ‗Integrated Tax‘ stands for Integrated Goods and Services Tax and ‗Cess‘ stands for Goods and Services Tax(Compensation to States) FORM GST PMT –06 Challan for deposit of goods and services tax CPIN <<Auto Generated after submission Date <<Current date>> Challan Expiry Date --of information>> GSTIN <<Filled in/Auto Email address <<Auto Populated>> populated>> Name <<Auto Populated>> Mobile No. <<Auto Populated>> (Legal) Address <<Auto Populated>> Details of Deposit (All Amount in Rs.) Government Major Minor Head Head Tax Interest Penalty Fee Others Total Central Tax (----) Government of Integrated India Tax (----) CESS (----) Sub-Total State (Name) State Tax (----) UT (Name) UT Tax (----) Total Challan Amount Total Amount in words Mode of Payment (relevant part will become active when the particular mode is selected) e-Payment Over the Counter (OTC) Details of Instrument Cash  Cheque Demand Draft NEFT/RTGS Remitting bank Beneficiary name GST Beneficiary Account Number (CPIN) <CPIN> Name of beneficiary bank Reserve Bank f India Beneficiary Bank‘s Indian Financial System Code (IFSC) IFSC of RBI Amount Note: Charges to be separately paid by the person making payment. Particulars of depositor Name Designation/ Status (Manager, partner etc.) Signature Date Paid Challan Information GSTIN Taxpayer Name Name of Bank Amount Bank Reference No. (BRN)/UTR CIN Payment Date Bank Ack. No. (For Cheque / DD deposited at Bank‘s counter) FORM GST PMT –07 Application for intimating discrepancy relating to payment
-1. GSTIN
-2. Name (Legal)
-3. Trade name, if any
-4. Date of generation of challan from Common Portal
-5. Common Portal Identification Number (CPIN)
-6. Mode of payment (tick one) Net CC/DC NEFT/RTGS OTC banking
-7. Instrument detail, for OTC Cheque / Date Bank/branch on which payment only Draft No. drawn
-8. Name of bank through which payment made
-9. Date on which amount debited / realized
-10. Bank Reference Number (BRN)/ UTR No., if any
-11. Name of payment gateway (for CC/DC)
-12. Payment detail Central Tax State UT Tax Integrated Cess Tax Tax
-
 ## Provision 13
 
 13. Verification (by authorized signatory) I hereby solemnly affirm and declare that the information given herein above is true and correct to the best of my knowledge and belief. Note –

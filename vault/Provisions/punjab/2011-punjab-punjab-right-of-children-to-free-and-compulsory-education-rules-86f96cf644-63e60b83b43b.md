@@ -11,6 +11,28 @@ Original: [[Statutes/punjab/2011-punjab-punjab-right-of-children-to-free-and-com
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.-(l) ln these rules, unless the context otherwise requires,-
+(a) "Act" means the Right of Children to Free and Compulsory Education Act, 2009 (Central Act No. 35 of 2009)
+(b) "Anganwadi Centre" means a centre, established by the punjab Government under the Integrated Child Development Scheme of Government of India in the Ministry of Women and Child Development
+(c) "Director" means the Director, Public Instruction (Elementary Education), Punjab
+(d) "District Education Officer" means District Education Officer (Elementary Education) of the district concerned
+(e) "Form" means a Form, appended to these rules (0 "Pupil Cumulative Record" means the progress record of the child, based on his or her comprehensive and continuous evaluation in the school 448 puNJAB GOVT GAZ.(EXTRA.), OCT. 12,zAfi (AS\rN 20, 1933 SAKA)
+(g) "school mapping" means the planning of school location to overcome social barriers and geographical distance on the basis of mapping of 6-14 age group children
+(h) "uniformoo means uniform as prescribed for the students of the school
+(i) "weeker section" means as notified by the Punjab Government from time to time 0) "section" means the section of the Act; and
+(k) "State Govemment" means the Government of the State of Punjab in the Department of School Education
+(2) The words and expressions used in these rules, but not defined, shall have the same meaning, as assigned to them in the Act.
+PART-II
+RIGHT OF CHILDRENTO FREEAND COMPULSORY EDUCATION . 3. Special training for providing education.-(1) The School Management Committee or the Local Authority, as the case may be, shall identi$ children requiring special training, and organize such training in the following manner, namely
+(a) the special training shall be based on specially designed, age specific learning material, which shall be approved by the academic authority, as specified in sub-section (1) of section 29
+(b) it shall be provided in the classes held on the premises of the school or through the classes organized in a safe residential area
+(c) it shall be provided by teachers working in the schools, or by the teachers specially appointed by the School Management Committee or the Local Authority, as the case may be; and
+(d) the duration of such training shall be for a minimum period of three months, which may be extended further, based on periodical assessment oflearning progress ofthe children, for a maximum period not exceeding three years
+(2) The child, upon induction into the age specific class after obtaining the special training, shall continue to receive the special aftention ofthe teachers to enable him or her to successfully integrate with the rest of the class, academically and emotionally. PLTNJAB GOVT GAZ. (EXTRA.), OCT. 12,20n 449 (AS\rN 2A, 1-933 SAKA)
+PART-III DUTIES OF STA|E GOVERNMENTAND LOCALAUTHORITY
+
 ## Provision 4
 
 4. Sections 6 and 38.—Areas or limits of the neighborhood from schools.{l) The ares or limits of neighborhood within which a school has to be established on the recormmendation of a local authority by the State Government shall be as under
@@ -146,8 +168,4 @@ Provided, that in case of pre primary classes also, this norm shall be followed.
 (1) Fee charged from the children, other than the weaker section and disadvantaged group ofthe society ofthe school. Name of the Class Period Fee Building Computer Science Transpon Any I-otal Fund Fee Fund Fund other Fund Monthll Annualll (Please supply class-wise the similar information for all the classes being run,in the school) q PLrt\iJAB GOVT GAZ. (EXTRA.), OCT. 2, Zllt I (AS\rN 20, 1933 SAKA) {2) Mont}-wise and class-wise claim for the students belonging to,u,eaker section of the society studying in the school i Month Amount No. of Total Remarks students (Please supply class-wise the similar information for each class being run by the school)
 (3) Totat claim for admission underthe Right of chilclren to Free and Compuisory Eciuuaiion Act, 2009 for the private school:
 (4) Name of the Bank with address alongwith fype of account, Ac-count No. where the claim is to be Electronically Transferred: Verificatfun: It is cenified that the abovesaid particulars provided by the school for *ffi;liJ;u o btain ing the reimbursem ent of claim r".r s'2"" r; r" rn. weaker section and disadvantaged group of the society are correct with further under-taking that all provisions as containect in the Right of children to Free and com-pulsary Education Act, 2009, and the rules framed thereunder, are being com-plied with. Signature of the Autlrorised person (Managing Director/principal/Trustee etc.) HUSSAN I",AL, Secretary to Governmenl of Punjab, Department of School Education. LR(P) Govt. Press, {J.., Chd.
-
-**Citation candidates**
-
-- [[Provisions/central/2009-the-right-of-children-to-free-and-compulsory-education-act-83c13cd75c-bc1dee364251#Provision 8]]
 

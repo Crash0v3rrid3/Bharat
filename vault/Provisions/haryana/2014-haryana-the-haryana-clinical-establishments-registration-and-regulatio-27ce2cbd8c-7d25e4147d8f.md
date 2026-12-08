@@ -236,10 +236,6 @@ Provided that the State Authority for Clinical Establishment, after cancellation
 (e) such other matters, as may be prescribed.
 47. No Civil Court shall have the jurisdiction to entertain or proceed with a Bar of suit, settle, decide or deal with any matter which under this Act, is required to be jurisdiction. settled, decided or dealt with by an authority under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 48
 
 48. Power to remove difficulties.—If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act, as may appear to it to be necessary or expedient for removal of the difficulty:

@@ -41,10 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 CONSTITUTION OF TRUSTS
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 3
 
 3. Creation and incorporation of trust.—The duty of carrying out the provisions of this Act in any local area shall, subject to the conditions and limitations hereinafter contained, be vested in the Board to be called “The (name of town) Improvement Trust” hereinafter referred to as “the trust”, and every such board shall be a body corporate and have perpetual succession and a common seal, and shall by the said name sue and be sued.
@@ -496,10 +492,6 @@ Explanation.— Any person so empowered shall be deemed to be a public servant w
 (2) The Deputy Commissioner or the person empowered by the State Government under sub-section (1) may record in writing for the consideration of any such trust any observations that he may think proper in regard to the proceedings or duties of the trust.
 (3) Every trust shall submit such periodical reports to the Deputy Commissioner or other authority as the State Government may direct.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 66
 
 66. Power to suspend any resolution or order.—The Deputy Commissioner may, by order in writing, duly supported with reasons, suspend the execution of any resolution or order of a trust or prohibit the doing of any act which is about to be done or is being done in pursuance of or under the provisions of this Act, or in pursuance of any sanction or permission granted by the trust in the exercise of its powers under this Act, if, in his opinion the resolution, order or act is in excess of the powers conferred by law or contrary to the interests of the public or likely to cause waste or damage of trust funds or property, or the execution of the resolution or order, or the doing of the act, is likely to lead to a breach of the peace, to encourage lawlessness or to cause injury or annoyance to the public or to any class or body of persons.
@@ -701,10 +693,6 @@ SUPPLEMENTAL PROVISIONS
 
 95. Trustees, etc. deemed public servants. Contributions by trust towards leave allowances.—Every trustee, and every officer and official of the trust, shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Act 45 of 1860).
 96. The trust shall be liable to pay such contributions for the leave allowances, gratuity and pension of any official of the State Government employed as chairman or as an officer or official of the trust, as may be required by the conditions of his service under the State Government to be paid by him or on his behalf.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 97
 

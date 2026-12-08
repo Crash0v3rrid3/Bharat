@@ -324,10 +324,6 @@ Explanation.—For the avoidance of doubts, it is hereby declared that the power
 CHAPTER VI FUNDS,
 ACCOUNTS AND AUDIT
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
-
 ## Provision 34
 
 34. Contributions by Central Government.—The Central Government may, after due appropriation made by Parliament by law in this behalf, make in each financial year such contributions to the Central Board as it may think necessary to enable the Board to perform its functions under this Act.
@@ -417,20 +413,12 @@ Provided that the Central Government may appoint as many adjudicating officers a
 Provided that no such penalty shall be imposed without giving the person concerned an opportunity of being heard in the matter.
 (3) The amount of penalty imposed under the provisions of sections 41, 41A, 42, 43, 44, 45A and 48, shall be in addition to the liability to pay relief or compensation under section 15 read with section 17 of the National Green Tribunal Act, 2010 (19 of 2010).
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 17]]
-
 ## Provision 45C
 
 45C. Appeal.— (1) Any person aggrieved by the order passed by the adjudicating officer under section 45B may prefer an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010 (19 of 2010).
 (2) Every appeal under sub-section (1) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person.
 (3) The National Green Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such order as it thinks fit, confirming, modifying or setting aside the order appealed against.
 (4) Where an appeal is preferred against any order of the adjudicating officer under sub-section (1), such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal ten per cent. of the amount of the penalty imposed by the adjudicating officer.
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-national-green-tribunal-act-1901e84912-b9cc26606970#Provision 3]]
 
 ## Provision 45D
 

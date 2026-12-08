@@ -44,10 +44,6 @@ Provided that-
 (3) Where the repatriation was effected before completion of the police investigation or the Magistrate is of the opinion that the evidence is deficient, the repatriated prisoner shall be released upon his entering into a bond, with or without sureties, as the Magistrate may direct, to appear if and when so required, and in the meantime the Magistrate may order such further enquiry into the substance of the allegations as he thinks fit.
 (4) In every case falling under sub-section (3), the Magistrate may, if he is satisfied at any stage that there is no prospect of securing sufficient evidence to justify commencement of proceedings against the repatriated prisoner, direct that such prisoner be discharged from his bond.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 7
 
 7. Delegation of powers.—The Provincial Government may by order direct that the powers conferred on it by section 3, 4, 5 or 6 shall be also exercisable by such officer or authority and in such circumstances and under such conditions, if any, as may be specified in the order.

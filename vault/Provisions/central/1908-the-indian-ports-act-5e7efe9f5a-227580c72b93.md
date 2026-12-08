@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 POWERS OF THE GOVERNMENT
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 5
 
 5. Alteration of limits of ports.—(1) The Government may, *** subject to any rights of private property, alter the limits of any port in which this Act is in force.
@@ -178,6 +174,10 @@ PORT-DUES, FEES AND OTHER CHARGES
 (a) in case of ports other than major ports, the authority appointed under section 36;
 (b) in case of major ports, the Authority constituted under section 47A of the Major Port Trusts Act, 1963 (38 of 1963), exempt, subject to such conditions, if any, as it thinks fit to impose, any vessel or class of vessels entering a port subject to this Act from payment of port-dues and cancel the exemption, or may vary the rates at which port dues are to be fixed in the port, in such manner as, having regard to the receipts and charges on account of the port it thinks expedient, by reducing or raising the dues, or any of them or may extend the periods for which any vessel or class of vessels entering a port shall be exempt from liability to pay port-dues:
 Provided that the rates shall not in any case exceed the amount authorized to be taken by or under this Act.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/232300a596919cc1-1e6659228db8#Provision 47A]]
 
 ## Provision 35
 
@@ -504,4 +504,8 @@ I-BANDRA GROUP OF PORTS
 11. Kalyan. vessels of 10
 12. Thane. tons and upwards.
 13. Vessava.
+
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 

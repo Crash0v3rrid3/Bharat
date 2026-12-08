@@ -820,10 +820,6 @@ Explanation.—For the purposes of this Act, the term “disability” shall hav
 (3) Where an offence, under this Act is punishable with imprisonment for less than three years or with fine only, then, such offence shall be non-cognizable and bailable.
 (4) Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974) or the Commission for Protection of Child Rights Act, 2005 (4 of 2006) or the Protection of Children from Sexual Offences Act, 2012 (32 of 2012), offences under this Act shall be triable by the Children's Court.
 
-**Citation candidates**
-
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 87
 
 87. Abetment.—Whoever abets any offence under this Act, if the act abetted is committed in consequence of the abetment, shall be punished with the punishment provided for that offence.
@@ -970,10 +966,6 @@ Provided that during the course of hearing for amending any such orders, there s
 109. Monitoring of implementation of Act.—(1) The National Commission for Protection of Child Rights constituted under section 3, or as the case may be, the State Commission for Protection of Child Rights constituted under section 17 (herein referred to as the National Commission or the State Commission, as the case may be), of the Commissions for Protection of Child rights Act, 2005 (4 of 2006), shall, in addition to the functions assigned to them under the said Act, also monitor the implementation of the provisions of this Act, in such manner, as may be prescribed.
 (2) The National Commission or, as the case may be, the State Commission, shall, while inquiring into any matter relating to any offence under this Act, have the same powers as are vested in the National Commission or the State Commission under the Commissions for Protection of Child Rights Act, 2005 (4 of 2006).
 (3) The National Commission or, as the case may be, the State Commission, shall also include its activities under this section, in the annual report referred to in section 16 of the Commissions for Protection of Child Rights Act, 2005 (4 of 2006).
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-commissions-for-protection-of-child-rights-act-f05126f052-f86f86ae11ae#Provision 16]]
 
 ## Provision 110
 

@@ -50,12 +50,20 @@ STATE AMENDMENT Manipur In section 3 of the Disturbed Areas (Special Courts) Act
 (i) In clause (a) of the proviso, the word “and” appearing at the end shall be deleted, and the words, letters and brackets, “save in respect of the cases referred to in clause (aa)”, shall be inserted in the beginning, and
 (ii) below clause (a) of the proviso so amended, the following clause shall be added, namely:--“(aa) in respect of extensive and indiscriminate armed violence by members of any association declared as unlawful association under the Unlawful Activities (Prevention) Act, 1967, no period commencing from a date earlier than the date of publication of the notification, if any, under section 3 of the Armed Forces (Special Powers) Act, 1958 (28 of 1958) in respect of that area or earlier than two years before the date of publication of the notification under sub-section (1), shall be specified therein; and “. Vide Manipur Act 11 of 1982, s. 2 Rajasthan Insertion of new section 3A, in Central Act XIV of 1947.-After section 3 of the principal Act, the following new section shall be inserted, namely-"3A. Registrar and Assistant Registrar.-(1) The State Government shall, by notification in the Official Gazette, appoint a person to be the Registrar of Unions for the purpose of this Act for the whole of the State.
 (2) The State Government may, by similar notification, appoint a person to be the Assistant Registrar of Unions for any local area and may, by general or special order, confer on such person all or any of the powers of the Registrar of Unions under this Act." Vide Rajasthan Act 34 of 1958, s. 4 Insertion of new Chapter II-B in Central Act XIV of 1947.- After section 9B of the principal Act, the following new Chapter shall be inserted, namely:-"CHAPTER II-B Registration of Unions.
-9C. Maintenance of register.-It shall be the duty of the Registrar to maintain in such form as may be prescribed a register of Unions registered by him under the provisions of this Act.
+
+## Provision 9D
+
 9D. Application for Registration.-Any Union which has for the whole of the period of three months next preceding the date of its so applying under this section a membership of not less than fifteen per cent. of the total number of workmen employed in unit of an industry may apply in the prescribed form to the Registrar for registration as a Representative Union.
+
+## Provision 9E
+
 9E. Registration of Union.-On receipt of an application from a Union for registration under section 9D and on payment of the fee prescribed, the Registrar shall, if, after holding such inquiry as he deems fit, he comes to the conclusion that the conditions requisite for registration specified in the said section are satisfied and that the Union is not otherwise disqualified for registration, enter the name of the Union in the appropriate register maintained under section 9C and issue a certificate of registration in such form as may be prescribed:
 Provided that-
 (i) where two or more Unions fulfilling the conditions necessary for registration under this Act apply for registration in respect of the same unit of an industry, the Union having the largest membership of employees employed in the unit of the industry shall be registered; and
 (ii) the Registrar shall not register any Union if he is satisfied that the application for its registration is not made bona fide in the interest of the workmen but is made in the interest of the employers to the prejudice of the interest of the workmen.
+
+## Provision 9F
+
 9F. Cancellation of registration.-The Registrar shall cancel the registration of a Union-
 (a) if, after holding such inquiry, if any, as he deems fit he is satisfied-
 (i) that it was registered under mistake, misrepresentation or fraud; or
@@ -65,22 +73,29 @@ Provided further that the registration of a Union shall not be cancelled under t
 (iii) that the registered Union is being conducted not bona fide in the interests of workmen but in the interests of employers to the prejudice of the interests of workmen; or
 (iv) that it has instigated, aided or assisted the commencement or continuance of an illegal strike;
 (b) if its registration under the Indian Trade Unions Act, 1926 (Central Act XVI of 1926) is cancelled.
+
+## Provision 9G
+
 9G. Registration of another Union in place of existing registered Union.-(1) If at any time any Union (hereinafter in this section referred to as "applicant Union") makes an application to the Registrar for being registered in place of the Union (hereinafter in this section referred to as "representative Union") for a unit of an industry on the ground that it has a larger membership of workmen employed in such unit of the industry, the Registrar shall call upon the representative Union by a notice in writing to show cause within one month of the receipt of such notice why the applicant Union should not be registered in its place. An application made under this sub-section shall be accompanied by such fee as may be prescribed.
 (2) The Registrar shall forward to the Labour Commissioner of the State Government a copy of the said application and notice.
 (3) If, on the expiry of the period of notice under sub-section (1) and after holding such inquiry as he deems fit, the Registrar comes to the conclusion that the applicant Union complies with the conditions necessary for registration specified in section 9D and that its membership was during the whole of the period of three months immediately preceding the date of the application under this section larger than the membership of the representative Union, he shall, subject to the provisions of section 9D, register the applicant Union in place of the representative Union.
 (4) Every application made under this section shall be published in the prescribed manner not less than fourteen days before the expiry of the period of notice under sub-section (1).
+
+## Provision 9H
+
 9H. Application for re-registration.-(1) Any Union the registration of which has been cancelled on the ground that it was registered under a mistake or on the ground specified in sub-clause (ii) of clause (a) of section 9F may, at any time after three months from the date of such cancellation and on payment of such fees as may be prescribed, apply for re-registration. The provisions of sections 9D and 9E shall apply in respect of such application.
 (2) A Union the registration of which has been cancelled on any other ground shall, not, save with the permission of the State Government, be entitled to apply for re-registration.
+
+## Provision 9I
+
 9I. Appeal to Industrial Tribunal from order of Registrar.-(1) Any party to a proceeding before, the Registrar may, within thirty days from the date of an order passed by the Registrar under this Chapter, appeal against such order to the Industrial Tribunal:
 Provided that the Industrial Tribunal may, for sufficient reason, admit any appeal made after the expiry of such period.
 (2) The Industrial Tribunal may admit an appeal under sub-section (1) if on a perusal of the memorandum of appeal and the decision appealed against it finds that the decision is contrary to law or otherwise erroneous.
 (3) The Industrial Tribunal in appeal, may confirm, modify or rescind any order passed by the Registrar and may pass such consequential orders as it may deem fit. A copy of the orders passed by the Industrial Tribunal, shall be sent to the Registrar.
+
+## Provision 9J
+
 9J. Publication of orders.-Every order passed under section 9E or section 9F or section 9G and every order passed in appeal under section 9I shall be published in the prescribed manner." Vide Rajasthan Act 34 of 1958, s. 5
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-armed-forces-special-powers-act-82c6c75d65-a2c6b3761edb]]
-- [[Statutes/central/1976-the-disturbed-areas-special-courts-act-5054a6f298-65579e6e704f]]
 
 ## Provision 6
 
@@ -116,10 +131,6 @@ Provided that no such Deputy Chief Labour Commissioner or Joint Labour Commissio
 (4) The appropriate Government may, if it so thinks fit, appoint two persons as assessors to advise the Tribunal in the proceeding before it.
 STATE AMENDMENT Amendment of section 7A.—In clause (aa) of sub-section (3) of section 7A of the Industrial Disputes Act, 1947 (Central Act 14 of 1947), as inserted by the Industrial Disputes (Karnataka Amendment) Act, 1962 (Karnataka Act 6 of 1963), after the words “district Judge” the words “for a period of not less than three years”, shall be inserted. Vide Karnataka Act 35 of 1963, s. 2 Kerala Amendment of Section 7A.—In sub-section (3) of section 7A of the Industrial Disputes Act, 1947 (Central Act 14 of 1947) for clause (a), the following clause shall be substituted, namely:--“(a) he is, or has been, a judicial officer not below the rank of a District Judge, or is qualified for appointment as a Judge of a High Court; or”. Vide Kerala Act 28 of 1961, s. 2 Orissa Amendment of section 7A (Act 14 of 1947).—In sub-section (3) of section 7-A of the Industrial Disputes Act, 1947 (14 of 1947), after clause (a), the following new clause shall be inserted, namely:-“(aa) he has been a member of the Orissa Superior Judicial Service for a period of not less than seven years.” Vide Orissa Act 6 of 1960, s. 2
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-employees-provident-funds-and-miscellaneous-provisions-act-ba09e9c89d-a521bb469e76#Provision 7D]]
-
 ## Provision 7B
 
 7B. National Tribunals.—(1) The Central Government may, by notification in the Official Gazette, constitute one or more National Industrial Tribunals for the adjudication of industrial disputes which, in the opinion of the Central Government, involve questions of national importance or are of such a nature that industrial establishments situated in more than one State are likely to be interested in, or affected by, such disputes.
@@ -137,6 +148,10 @@ STATE AMENDMENT Amendment of section 7A.—In clause (aa) of sub-section (3) of 
 
 7D. Qualifications, terms and conditions of service of Presiding Officer.—Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation and removal and other terms and conditions of service of the Presiding Officer of the Industrial Tribunal appointed by the Central Government under sub-section (1) of section 7A, shall, after the commencement of the Tribunals Reforms Act, 2021, be governed by the provisions of Chapter II of the said Act:
 Provided that the Presiding Officer appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017 had not come into force.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 8
 
@@ -164,24 +179,6 @@ Provided that no notice shall be required for effecting any such change—
 9B. Power of Government to exempt.—Where the appropriate Government is of opinion that the application of the provisions of section 9A to any class of industrial establishments or to any class of workmen employed in any industrial establishment affect the employers in relation thereto so prejudicially that such application may cause serious repercussion on the industry concerned and that public interest so requires, the appropriate Government may, by notification in the Official Gazette, direct that the provisions of the said section shall not apply or shall apply, subject to such conditions as may be specified in the notification, to that class of industrial establishments or to that class of workmen employed in any industrial establishment.
 CHAPTER IIB
 GRIEVANCE REDRESSAL MACHINERY
-
-## Provision 9C
-
-9C. Setting up of Grievance Redressal Machinery.—(1) Every industrial establishment employing twenty or more workmen shall have one or more Grievance Redressal Committee for the resolution of disputes arising out of individual grievances.
-(2) The Grievance Redressal Committee shall consist of equal number of members from the employer and the workmen.
-(3) The chairperson of the Grievance Redressal Committee shall be selected from the employer and from among the workmen alternatively on rotation basis every year.
-(4) The total number of members of the Grievance Redressal Committee shall not exceed more than six:
-Provided that there shall be, as far as practicable, one woman member if the Grievance Redressal Committee has two members and in case the number of members are more than two, the number of women members may be increased proportionately.
-(5) Notwithstanding anything contained in this section, the setting up of Grievance Redressal Committee shall not affect the right of the workman to raise industrial dispute on the same matter under the provisions of this Act.
-(6) The Grievance Redressal Committee may complete its proceedings within thirty days on receipt of a written application by or on behalf of the aggrieved party.
-(7) The workman who is aggrieved of the decision of the Grievance Redressal Committee may prefer an appeal to the employer against the decision of Grievance Redressal Committee and the employer shall, within one month from the date of receipt of such appeal, dispose off the same and send a copy of his decision to the workman concerned.
-(8) Nothing contained in this section shall apply to the workmen for whom there is an established Grievance Redressal Mechanism in the establishment. Rajasthan Amendment of section 9D, Central Act 14 of 1947.-In the Industrial Disputes Act, 1947 (Central Act 14 of 1947), as amended by the Industrial Disputes (Rajasthan Amendment) Act, 1958 (Rajasthan Act 34 of 1958), in its application to the State of Rajasthan, hereinafter referred to as the principal Act, in section 9D, for the words "three months next preceding the date of its so applying", the words "at least three months during the period of six months immediately preceding the calendar month in which it so applies" shall be substituted. Vide Rajasthan Act 14 of 1970, s. 2 Amendment of section 9E, Central Act 14 of 1947.-In section 9E of the principal Act, the existing section shall be numbered as subsection (1) and after sub-section (1) so re-numbered, the following new sub-section shall be inserted, namely:-"(2) Once a union has been registered as a representative union under this Act, the registration of the union shall be held valid for a period of two years from the date of its registration and shall continue to hold valid unless the registration is cancelled under section 9F of this Act or another union is registered in its place according to section 9G of this Act." Vide Rajasthan Act 14 of 1970, s. 3 Amendment of section 9F, Central Act 14 of 1947.-In sub-clause (ii) of clause (a) of section 9F of the principal Act, after the words "continuous period of three months", the words "at any time after two years from the date of its registration" shall be inserted. Vide Rajasthan Act 14 of 1970, s. 4 Amendment of Chapter II-B, Central Act No.14 of 1947.- Chapter II-B of the principal Act, as inserted by the Rajasthan Act No. 34 of 1958, shall be renumbered as “CHAPTER IIC”. Vide Rajasthan Act 21 of 2014, s. 4 Amendment of section 9G, Central Act 14 of 1947.-In section 9G of the principal Act-
-(a) in sub-section (1)—
-(i) the words "at any time", occurring after the word "If" shall be deleted; and
-(ii) after the words "for a unit of an industry", the words "at any time after a lapse of two years from the date of registration of the representative union" shall be inserted; and
-(b) in sub-section (3), for the words "three months immediately preceding the date of the application", the words "at least three months during the period of six months immediately preceding the calendar month in which it so applied" shall be substituted. Vide Rajasthan Act 14 of 1970, s. 5 Amendment of section 9C, Central Act No. 14 of 1947.- Section 9C of the principal Act, as inserted by the Rajasthan Act No. 34 of 1958, shall be renumbered as “9CC”. Vide Rajasthan Act 21 of 2014, s. 5 Amendment of section 9D, Central Act No. 14 of 1947.- In section 9D of the principal Act, as inserted by the Rajasthan Act No. 34 of 1958, the existing expression “fifteen per cent” shall be substituted by the expression “thirty per cent”.
-CHAPTER III
-REFERENCE OF DISPUTES TO BOARDS, COURTS OR TRIBUNALS
 
 ## Provision 10
 
@@ -245,22 +242,46 @@ Explanation.—For the purpose the this sub-section “public utility service”
 (b) for prohibiting, subject to the provision of the order, strikes or lockouts generally or a strike or lockout in connection with any industrial dispute.
 (2) In case any industrial dispute is raised in respect of any provisions in the order of the State Government made under sub-section (1) within a period of three months of the order, it shall be referred by the State Government for adjudication to an Industrial Tribunal and the order shall lapse when the award of the Tribunal becomes enforceable:
 Provided, however, that the reference of the industrial dispute to adjudication shall not have the effect of staying the operation of the order”. Vide Rajasthan Act 14 of 1970, s. 6 Insertion of new Chapter III-A in Central Act XIV of 1947.- For section 10A of the principal Act, the following new Chapter shall be inserted, namely:-"CHAPTER III-A. Arbitration.
+
+## Provision 10B
+
 10B. Submission.-(1) Any employer and a Representative Union or, in the absence of any registered Representative Union, any other Union which is representative of employees may, by a written agreement, agree to submit any present or future industrial dispute or class of such disputes to the arbitration of any person whether such arbitrator is named in such agreement or not. Such agreement shall be called a submission.
 (2) A copy of every such submission shall be sent to the Registrar who shall register it in the register to be maintained for the purpose and shall publish it in such manner as may be prescribed.
+
+## Provision 10C
+
 10C. Submission when revocable.-Every submission shall in the absence of any provision to the contrary contained therein be irrevocable:
 Provided that a submission to refer future disputes to arbitration may at any time be revoked by any of the parties to such submission by giving the other party three months' notice in writing:
 Provided further that, before the expiry of the said period of three months the parties may agree to continue the submission for such further period as may be agreed upon between them.
+
+## Provision 10D
+
 10D. Proceedings in arbitration.-The proceedings in arbitration under this Chapter shall be in accordance with the provisions of the Arbitration Act, 1940 (Central Act X of 1940) in so far as they are applicable and the powers which are exercisable by a Civil Court under the said provisions shall be exercisable by the Industrial Tribunal.
+
+## Provision 10E
+
 10E. Special case may be stated to Industrial Tribunal.- The arbitrator may refer any question of law arising before him in any proceeding under this Act to the Industrial Tribunal for its decision. Any award made by the arbitrator shall be in accordance with such decision. 10F, Award by arbitrator.-The arbitrator shall, after hearing the parties concerned, make an award which shall be signed by him.
+
+## Provision 10G
+
 10G. Dispute to be referred to Industrial Tribunal if no arbitrator appointed.-Notwithstanding anything contained in this Chapter, if no provision has been made in any submission for the appointment of an arbitrator or where by reason of any circumstances no arbitrator is appointed, such dispute may be referred by the State Government for adjudication by the Industrial Tribunal.
+
+## Provision 10H
+
 10H. State Government may refer industrial dispute to Industrial Tribunal for adjudication.-
 (1) Notwithstanding anything contained in this Chapter the State Government may, at any time, refer an industrial dispute for adjudication by the Industrial Tribunal, if on a report made by the Conciliation. Officer or otherwise it is satisfied that-(A) by reason of the continuance of the dispute-
 (a) a serious outbreak of disorder or a breach of the public peace is likely to occur; or
 (b) serious or prolonged hardship to a large section of the community is likely to be caused; or
 (c) the industry concerned is likely to be seriously affected or the prospects and scope for employment therein curtailed; or, (B) the dispute is not likely to be settled by other means; or (C) it is necessary in the public interest to do so.
 (2) When the State Government makes a reference to the Industrial Tribunal for adjudication of any industrial dispute, any submission or any award of an arbitrator with regard to that industrial dispute shall stand as cancelled.
+
+## Provision 10I
+
 10I. Notice of award to parties.- (1) The arbitrator or the Industrial Tribunal as an arbitrator, as the case may be, shall forward copies of the award made by him or it to the parties, the Commissioner of Labour, the Registrar and the State Government.
 (2) On receipt of such award, the Registrar shall enter it in the register kept for the purpose.
+
+## Provision 10J
+
 10J. Completion of proceeding.- The arbitration proceeding shall be deemed to have completed when the award is published under section 17." Vide Rajasthan Act 34 of 1958, s. 6
 CHAPTER IV
 PROCEDURE, POWERS AND DUTIES OF AUTHORITIES
@@ -430,12 +451,6 @@ Explanation.—In this section and in sections 25C, 25D and 25E, “industrial e
 (ii) a mine as defined in clause (i) of section 2 of the Mines Act, 1952 (35 of 1952); or
 (iii) a plantation as defined in clause (f) of section 2 of the Plantations Labour Act, 1951 (69 of 1951).
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 25B
 
 25B. Definition of continuous service.—For the purposes of this Chapter,—
@@ -552,12 +567,6 @@ STATE AMENDMENT Andhra Pradesh In Section 25K The following shall be substituted
 (b) notwithstanding anything contained in sub-clause (ii) of clause (a) of section 2,—
 (i) in relation to any company in which not less than fifty-one per cent. of the paid-up share capital is held by the Central Government, or
 (ii) in relation to any corporation not being a corporation referred to in sub-clause (i) of clause (a) of section 2 established by or under any law made by Parliament, the Central Government shall be the appropriate Government. Rajasthan Amendment of section 25-L, Central Act No. 14 of 1947.---In clause (b) of section 25-L of the principle Act, for the expression “the Central Government shall be the appropriate Government”, the expression “the State Government shall have no powers under his this Chapter” shall be substituted. Vide Rajasthan Act 8 of 1984, s. 3
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 25M
 

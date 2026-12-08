@@ -53,11 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER - II
 GRANT OF RIGHTS, FUNCTIONS AND POWERS OF THE TRAMWAY OPERATOR.
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 3]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-
 ## Provision 3
 
 3. Application for operating system.—(1) A local authority in respect of a Municipal area within its jurisdiction or any other authority, agency or body of the State Government or a Government company may make an application for the development, construction, management, operation and maintenance of a tramway system in a municipal area.
@@ -506,10 +501,6 @@ CHAPTER - XII MISCELLANEOUS.
 ## Provision 70
 
 70. Officials of tramway operator to be public servants.—All persons in the employment of the tramway operator or a tramway official or a sub-contractor or in the employment of an entity by the State Government under section 10 or section 15 or a tramway official or a sub-contractor, as the case may be, to undertake any activities, shall, when acting or purporting to act in pursuance of the provisions of this Act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 71
 

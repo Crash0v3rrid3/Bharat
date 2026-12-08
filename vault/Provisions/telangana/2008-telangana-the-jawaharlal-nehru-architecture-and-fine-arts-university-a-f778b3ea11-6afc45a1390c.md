@@ -351,10 +351,6 @@ Provided that the statutes may provide for such preference to women, as is for t
 
 37. Members, officers, etc., to be public servants.—All members, officers and employees of the University, when acting or purporting to act in pursuance of any provisions of this Act, shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 38
 
 38. Right to Appeal.—Every employee or student of the University shall, notwithstanding anything contained in this Act, have a right to appeal to the Executive Council against the decision of any officer of the University affecting such employee or student within sixty days from the date of communication of such decision and thereupon the Executive Council may confirm, modify or reverse the decision appealed against:

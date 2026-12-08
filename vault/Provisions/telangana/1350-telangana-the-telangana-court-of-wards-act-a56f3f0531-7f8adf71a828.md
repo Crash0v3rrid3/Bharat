@@ -209,10 +209,6 @@ Provided that in no case the charges for supervision and management shall exceed
 
 32. Eviction of person from possession of ward‟s property.—The Court may summarily evict any person in possession of, or occupying in contravention of the provisions of this Act, any property under its superintendence. For this purpose the Court may exercise all the powers which a collector has under section 157 of the Telangana Land Revenue Act, 1317 F..
 
-**Citation candidates**
-
-- [[Provisions/telangana/1317-telangana-the-telangana-land-revenue-act-b837d491da-b100d22ad570#Provision 157]]
-
 ## Provision 33
 
 33. Rent, profits and other sums recoverable as land revenue.—The Court shall, in respect of rents, lease money or land revenue due in respect of the property under its superintendence, have the same powers possessed by a Collector for the recovery of land revenue under the Telangana Land Revenue Act, 1317 F.

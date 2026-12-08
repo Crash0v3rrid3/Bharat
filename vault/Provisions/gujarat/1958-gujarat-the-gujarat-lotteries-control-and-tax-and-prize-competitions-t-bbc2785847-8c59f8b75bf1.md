@@ -209,10 +209,6 @@ Explanation.-For the purposes of this section,-
 28. (1) No suit, prosecution or other legal proceedings shall be instituted against any officer of the Government for anything which is in good faith done or intended to be done under this Act or rules made thereunder.
 (2) No suit shall be instituted against the State and no prosecution or suit shall be instituted against any officer of the Government In respect of anything done or intended to be done, under this Act, unless the suit or prosecution has been instituted within six months from the date of the act complained of.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 29
 
 29. Appeal and revision.—(1) Any person aggrieved by any order passed under this Act by the Collector or any officer authorised under section 24 may appeal against such order * * * to such officer as the State Government may appoint in this behalf.
@@ -250,8 +246,4 @@ Provided that such repeal shall not affect,-
 (b) any legal proceeding or remedy in respect of such right, privilege, obligation or liability, or
 (c) the levy, assessment, collection or refund, of any tax or fee or the imposition or recovery of any penalty which may have become payable before the commencement of this Act, under any Act so repealed; and any such proceeding may be instituted, continued or disposed of and any such remedy may be enforced and any such tax or fee may be levied, assessed or collected or refund thereof made, and any such penalty may be imposed or recovered as if this Act had not been passed:
 Provided further that any licence for a lottery granted under any of the Acts hereby repealed and in force immediately before the commencement of this Act shall continue in force under this Act, unless it is inconsistent with any of the provisions of this Act. For Statement of Objects and Reasons See Bombay Government Gazette, 1958, Part V. p. 387. The word ―Gujarat’ was substituted for the word ―Bombay‖ by Guj. 15 of 2011, s. 3. These words were substituted for the words "State of Bombay" by the Gujarat Adaptation of Laws (State and Concurrent Subjects) Order, 1960. These wards were substituted for the words "State of Bombay" by the Gujarat Adaptation of Laws (State and Concurrent Subjects) Order, 1960. The words "a Presidency Magistrate or" were deleted by the Gujarat Adaptation of Laws (Stats and Concurrent Subjects) Order, 1960. The words "to the Commissioner or" were deleted by Guj. 15 of 1964, S. 4, Sch. These words were substituted for the words "State of Bombay" by/Gujarat Adaptation of Laws State and Concurrent Subjects) Order, 1960.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “stipulated time limit” means maximum time to provide the service by the designated officer or to decide the appeal by the appellate authorities as notified under section 3; and
 (l) “State Information Commission” means the State Information Commission constituted under sub-section (1) of section 15 of the Right to Information Act, 2005. (22 of 2005).
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 15]]
-
 ## Provision 3
 
 3. Notification of services, designated officers, first appellate authority, second appellate authority and stipulated time limits by the State Government.—The State Government may, from time to time, notify the services, designated officers, first appellate authority, second appellate authority and stipulated time limits for the purpose of this Act.

@@ -11,6 +11,14 @@ Original: [[Statutes/nagaland/2005-nagaland-the-nagaland-value-added-tax-act-dd2
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 102
+
+102. The Nagaland Sales Tax Act, 1967, shall be amended in the manner specified in schedule-VI to this Act. -93-Schedule-1 List of exempted goods (See Section 13 (i) SL Description of Condition & No. Goods Exception for Exemption
+1. 2 3
+1. Appalam, Vadam and vathal
+2. Artificial Limbs/shoes and such items used by physically handicapped mating
+3. Bamboo mating
+
 ## Provision 4
 
 4. 4.—Cart driven by animals

@@ -22,7 +22,3 @@ MINISTRY OF LABOUR AND EMPLOYMENT Niw Delhi, the 5th June 1958 G.S.R.—482.—I
 2. This amendment shall be deemed to have come into force on the 30th day of November. 1951 No PF.II/7(4)/58.1 P. D. GAIHA, Under Secy.
 NEW DELHI AND PUBLISHED JV THE MANAGER OF PUBLICATIONS, DELHI,
 
-**Citation candidates**
-
-- [[Statutes/madhya-pradesh/1923-madhya-pradesh-the-indian-boilers-act-6e57f95f5d-e8a773ca80af]]
-

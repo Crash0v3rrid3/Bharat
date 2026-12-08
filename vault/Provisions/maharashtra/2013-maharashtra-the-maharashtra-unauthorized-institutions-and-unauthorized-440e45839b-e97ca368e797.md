@@ -61,9 +61,7 @@ INTRODUCING UNAUTHORIZED COURSES
 
 **Citation candidates**
 
-- [[Provisions/maharashtra/1998-maharashtra-the-maharashtra-animal-and-fishery-sciences-university-act-3db73f8be9-079ec8f231b3#Provision 2]]
 - [[Statutes/maharashtra/1983-maharashtra-the-maharashtra-agricultural-universities-krishi-vidyapeet-71089b93a1-435168cd6758]]
-- [[Statutes/maharashtra/1999-maharashtra-the-maharashtra-university-of-health-sciences-act-57c7cac2a5-ced3e62b63b7]]
 
 ## Provision 3
 

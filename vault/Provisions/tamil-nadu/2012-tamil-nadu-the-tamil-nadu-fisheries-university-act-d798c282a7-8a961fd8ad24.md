@@ -331,7 +331,6 @@ CHAPTER VI. FUNDS AND ACCOUNTS.
 **Citation candidates**
 
 - [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 20]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
 
 ## Provision 33
 

@@ -36,8 +36,14 @@ Provided further that from the 1st September, 1978, ‘salary’ or ‘substanti
 
 3. Board of trustees and its meeting.– (1) The trustees of the Fund shall be the Directors of the Bank together with four members of the Fund nominated by the Directors for the time being and at every meeting of such trustees, the Chairman of the Bank shall be the Chairman of the meeting and in his absence one of the Directors shall be elected as the Chairman of the meeting.
 (2) The four members referred to in sub-regulation (1) shall each and all of them be employees of the Bank serving under different local head offices.
+
+## Provision 4
+
 4. Quorum for the meeting.- (1) The presence of at least five trustees of whom two shall be executive officers of the Bank shall be necessary to form a board for the transaction of business.
 (2) Each trustee shall have one vote and in all cases of an equal division, the Chairman shall have a casting vote.
+
+## Provision 5
+
 5. Committees of the Fund.- (1) The trustees may appoint any one from their number, who shall be an executive officer of the Bank, to carry on the ordinary business of the Fund including the exercise on behalf of the trustees of every power and discretion vested in the trustees under the regulations 12 to 20 and regulation 31.
 (2) The trustees may also appoint a committee from their number of whom at least one shall be an executive officer of the Bank, to carry on other ordinary business of the Fund including the sanctioning of payments to members.
 (3) Three trustees shall form a quorum of the committee.
@@ -70,10 +76,16 @@ Provided that if in the other Bank, the Provident Fund does not consist of any c
 (3) The amounts so credited shall thereafter be dealt with, in accordance with these regulations, as if the same represented contributions made by the said employee under these regulations, provided that the bank shall not be liable to make any contributions corresponding to the amounts so credited as aforesaid.
 (4) The said employee shall have no claim against the Bank or the trustees in respect of the said amounts save and except in accordance with these regulations.
 (5) The services rendered by the member admitted to the Fund under sub-regulation A, and sub-regulation B in the earlier establishment or institution shall for the purpose of regulation 16 and for no other purpose be deemed as service in the Bank C. In the event where an employee of the Bank leaves the service of the Bank and joining the service of any other establishment.– In the case where an employee of the Bank leaves the service of the Bank and joins the service of any other establishment/institution, the trustees shall, at the request of the employee made in writing and if the regulations in relation to the provident fund maintained by his new employer so permit, transfer the amount due to the employee from the Fund maintained by the Bank directly to the Provident Fund maintained by his new employer, but such transfer shall be subject to the provisions of regulation 23.
+
+## Provision 10
+
 10. Additional Contribution.- (1). Subject to provisions of sub-regulation (2) and with effect from the 1st April 1966, any member of the Fund may, at his option, subscribe towards the Fund, in addition to any sum that he shall subscribe in terms of sub-rule (1) of regulation 8, such sum as shall not, together with the sum subscribed by him in terms of that sub-rule (1), be more than twenty five percent of his salary.
 (2) A member desirous of exercising the option to subscribe to the Fund in terms of sub-regulation (1) shall advise in writing to the officer responsible for paying his salary the rate expressed in percentage of his salary at which he desires to subscribe and such rate shall not at any time be less than five percent of his salary and when once fixed can be altered only by written intimation by him to such officer not less than one calendar month in advance of the salary payment date for the month of April.
 (3) The subscriptions made under this rule shall also be credited to the members’ accounts in the books of the Fund, but no contributions equivalent to or in respect thereof shall be payable by the Bank.
 (4) The amount of a member’s or the Bank’s subscription in terms of sub-regulation (1) or sub-regulation(2) shall be rounded off to the next higher rupee, if it contains an element of paise. This provision shall come into effect from 1st April 1988.
+
+## Provision 11
+
 11. Investment of the Fund.- (1) All monies of the Fund except sums withdrawn under regulations 12,13,14,15,16 and 31 shall be deposited in the Bank in an account called “The Trustees of the State Bank of India Employees’ Provident Fund” and interest thereon at the appropriate rate referred to in sub-regulation (2) shall be paid by the Bank half-yearly or the said monies of the Fund or part of it may be invested by the trustees in any securities covered under rule 67 of the Income-tax Rules, 1962 in respect of the investment of Fund monies contributed to Provident Fund recognised under the Income-tax Act, 1961 or the Indian Trusts Act, 1882.
 (2) Every member shall be allowed interest at a rate fixed annually by the Executive Committee for the year ending on each the 31st day of March provided that the rate so fixed shall not be less than either-
 (a) one half percent above the average standard rate (adjusted up or down to the interest one quarter per cent) quoted by the bank for new deposits fixed for twelve months in the preceding year (ending on the preceding the 31st day of March); or
@@ -90,9 +102,15 @@ Provided that if in the other Bank, the Provident Fund does not consist of any c
 (b) An advance shall not, except for special reasons,-
 (i) exceed three months’ salary or half the amount of the member’s own subscriptions and interest thereon standing to his credit in the Fund, whichever is less; or
 (ii) be granted until at least a period of twelve months has elapsed after the final repayment of all previous advances, together with interest thereon.
+
+## Provision 13
+
 13. Recovery of Advances.- (1) An advance shall be recovered from the member in such number of equal monthly instalments as the trustees may direct, but such number shall not be less than twelve unless the member so elects, or in any case more than twenty-four.
 (2) A member may, at his option, repay more than one instalment in one month and each instalment shall be a number of whole rupees, the amount of advance being raised or reduced, if necessary, to admit of fixation of such instalments:
 Provided that where the amount advanced exceeds three months’ salary or half the amount of the member’s own subscriptions and interest thereon standing to his credit in the Fund, it shall be open to the trustees to direct that the amount be recovered in a maximum of thirty-six instalments.
+
+## Provision 14
+
 14. Recovery of Interest.- (1) After the principal of the advance has been fully repaid interest shall be recovered thereon at the rate of one-fifth per cent of the principal for each month or broken part thereof during the period between the withdrawal and complete re-payment of the principal.
 (2) The interest shall ordinarily be recovered in one instalment in the month after complete re-payment of the principal; but, if the period referred to in regulation 13 exceeds twenty months, interest may, if the member so desires, be recovered in two equal monthly instalments.
 
@@ -167,7 +185,13 @@ Explanation: If two or more marriages are celebrated simultaneously the amount a
 (5) The construction shall commence within six months from the date of withdrawal of the money and shall be completed within a period of one year from the date of commencement of construction or such longer period as the trustees may prescribe in any individual case where the commencement or completion of the structure is likely to be delayed owing to reasons beyond the control of the member.
 (6) The house shall be purchased or redeemed within three months from the date of withdrawal.
 (7) In the case of withdrawal under clause (e) of regulation 16 for re-payment of loan, the loan shall be repaid within three months of withdrawal.
+
+## Provision 19
+
 19. Documentary Evidence.- A member who has been permitted under clause (a) or clause (e) of regulation 16 to withdraw money from the Fund shall satisfy the trustees, if called upon to do so, by the production of tax receipts, title deeds or documents that the house remains in his sole ownership and that he has not parted with the possession thereof, by way of sale, mortgage, gift, or lease for a term exceeding three years without the previous permission of the trustees.
+
+## Provision 20
+
 20. Refund of excess withdrawal.--- (1) If any sum withdrawn by a member under regulation 17 is found to be in excess of that actually spent for the purpose for which the sum was withdrawn or is not applied for such purpose, the excess or the whole of such sum or so much thereof which has not been so applied, shall forthwith be repaid by him into the Fund, together with interest thereon at the rate specified under regulation 11 in respect of his balance in the Fund.
 (2) In default of the payment referred to in sub-regulation (1), the trustees shall request the Bank to recover the amount from the salary and allowances of the member either in a lump sum or in such number of monthly instalments as may be determined by them and the amount so recovered shall be credited to the account of the member in the Fund:
 Provided that the entire sum withdrawn shall be repaid into the Fund in the manner specified above if a member fails to comply with the provisions of regulation 17, 18 or 19 as may be relevant in the circumstances of the case.
@@ -228,13 +252,14 @@ Provided further that the widow or widows and the child or children of a decease
 Explanation.– For the purposes of this regulation, “Dependant” means a dependant of the member as defined in clause
 (c) of section 2 of the Provident Funds Act, 1925.
 (e) Notwithstanding anything contained in this regulation, on the death of a member, who is under a liability incurred by him to the Bank, the trustees may pay to the Bank out of the balance at his credit in the Fund any sum due by him to the Bank (not exceeding in any case the sums contributed by the Bank to his account in the Fund and any interest credited to his account on the sums so contributed) before making payment under this regulation.
+
+## Provision 28
+
 28. Cessation of Interest.- Interest on all monies standing in the books of the Fund to the credit of a member shall cease on the day he leaves the service of the Bank or the day on which he dies, whichever event shall first happen.
+
+## Provision 29
+
 29. Disqualification for Claim.- Except as is by the Provident Funds Act, or by these regulation expressly provided, no member or any person or persons claiming under or through him shall be entitled to claim payment of any money out of the Fund.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-provident-funds-act-0a783652f3-40918c34c24f#Provision 2]]
-- [[Provisions/central/1925-the-provident-funds-act-0a783652f3-40918c34c24f#Provision 4]]
 
 ## Provision 30
 

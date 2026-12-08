@@ -63,11 +63,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ze) ‗Waste Battery’ includes:  Used and/or End of Life Battery and/or its components or spares or parts or consumables which may or may not be hazardous in nature;  Pre-consumer Off-Spec Battery and its components or spares or parts or consumables;  Battery whose date for appropriate use has expired;  Battery which have been discarded by the user.
 (2) Words and expressions not defined in these rules will have the same meaning as defined in the Environment (Protection) Act, 1986.
 
-**Citation candidates**
-
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 4]]
-- [[Statutes/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5]]
-
 ## Provision 4
 
 4. Functions of Producer. – (1) Producer shall have the obligation of Extended Producer Responsibility for the Battery that they introduce in the market to ensure the attainment of the recycling or refurbishing obligations.

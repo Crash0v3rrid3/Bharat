@@ -265,10 +265,6 @@ CHAPTER VITI-SUPPLEMENTARY PROVISIONS
 43. udio ieputea u to onstitution of nihve~i~ ut ont1e and odies.—If any quest~on arises regarding the inlterpretation of any provisions of this Act or of any Sta<tJute, or regulation or as to wh;ether any person has been duly elected or appointed as, or is enrt'itled to be a · member of any authority or other body of the Uruver51ty,tihe matter shall be referred to -{the Chancellor whose decision- thereon shall be fl.nail:
 Provided that before taking any such decision the Chancellor shall give the person or persons to be affected,thereby a reasonable oppor tunity of being heard. Ex.planation.-In this section, the expression "body" includes any committee consti,uted by or under this Act.
 
-## Provision 44
-
-44. onstitution of mmittee. ·.—Wh.ere any authority of the Urui.versilty is given power by this ,/ Act or the statutes to appointJ Committees, such committees shall, save as othenvi.se provided, consist of members of the authority concerned and of such o!•ner persons, if any,.as the at.1!1.'hority in each case may think fit.
-
 ## Provision 45
 
 45. llin of casual cancies,.—Save as othenvise provided in 16Qis Act all casual vacancies F .among the memb~rs other than ex-officio m~mbe_rs, ~f- ?11,Y- auth~rity v by the person or body who appoiniled, elected or co-.opteq the member .whcse place has becon:ie vacarut., and the person appointed, eleoted or co-npted to a c.aslial ·vacat1cy shall be a member of such authol"iity or body for the residue ·o f the term for whicl\.:\lhe person; whose place he fills would have been a member. VacaDcY, etc. not 46. No act of the University or any authority or other body thereof to invalidate shall be invalid merely by reasons of:-

@@ -117,9 +117,6 @@ CONSTITUTION OF CORPORATION
 
 **Citation candidates**
 
-- [[Provisions/jammu-and-kashmir/1988-jammu-and-kashmir-the-jammu-and-kashmir-special-tribunal-act-b297c6a981-97fa083996c4#Provision 4]]
-- [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-act-6dc6eaf9e5-c49c90eb7bf7#Provision 249]]
-- [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-act-6dc6eaf9e5-c49c90eb7bf7#Provision 3]]
 - [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-corporation-act-fe54ad9283-b4d9ef33f48c#Provision 3]]
 - [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-corporation-act-fe54ad9283-b4d9ef33f48c#Provision 4]]
 
@@ -227,7 +224,6 @@ Explanation:–– For the purpose of sub-section (5) the expression “Panch of
 **Citation candidates**
 
 - [[Provisions/jammu-and-kashmir/2000-jammu-and-kashmir-the-jammu-and-kashmir-municipal-corporation-act-fe54ad9283-b4d9ef33f48c#Provision 30]]
-- [[Statutes/jammu-and-kashmir/1989-jammu-and-kashmir-the-jammu-and-kashmir-panchayati-raj-act-8930a9a8e5-345c0ed97374]]
 
 ## Provision 9
 
@@ -2858,8 +2854,14 @@ MUNICIPAL CORPORATION ACT,
 (3) The Commissioner may, with the previous approval of the Corporation and for reasons to be recorded, suspend a licence in respect of a private market for such period as he thinks fit or cancel such licence:
 Provided that no such licence shall be cancelled without giving an opportunity of being heard, to the licencee.
 (4) A private market of which the licence has been suspended or cancelled as aforesaid, shall be closed with effect from such date as may be specified in the order of suspension or cancellation.
+
+## Provision 317
+
 317. Prohibition of keeping markets open without licence etc.- (1) No person shall keep open for public use any market in respect of which a licence is required by or under this Act without obtaining a licence therefor or while the licence therefor is suspended or after the same has been cancelled.
 (2) When a licence to open a private market is granted or refused or is suspended or cancelled, the Commissioner shall cause a notice of the grant, refusal, suspension or cancellation to be pasted in such language or languages as he thinks necessary in some conspicuous place by or near the entrance to the place to which the notice relates.
+
+## Provision 318
+
 318. Prohibition on use of unlicensed market. -No person knowing that any market has been opened to the public without a licence having been obtained thereof when such licence is required by or under this Act or that the licence granted therefor is for the same time being suspended or that it has been cancelled, shall sell or expose for sale any animal or article in such market.
 
 ## Provision 319

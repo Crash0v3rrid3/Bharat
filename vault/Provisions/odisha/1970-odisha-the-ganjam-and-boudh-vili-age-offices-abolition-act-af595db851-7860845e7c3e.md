@@ -130,7 +130,3 @@ GANJAM AGENCY AREAS l. Mutha Head 21. Bada Kumaro
 50. Sudhiholder Mallik (24. Samasthanpaik
 25. Muthamallik 51. Assistant l\irntha Head J
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

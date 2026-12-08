@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) organised to carry on any political activity or to acquire or exercise political power through election or otherwise;
 (f) “religious institution” means an institution for the promotion of any religion or persuasion, and includes any place or premises used as a place of public religious worship, by whatever name or designation known.
 
-**Citation candidates**
-
-- [[Statutes/central/1959-the-arms-act-b629434678-21d48197bfec]]
-
 ## Provision 3
 
 3. Prohibition of use of religious institutions for certain purposes.—No religious institution or manager thereof shall use or allow the use of any premises belonging to, or under the control of, the institution—

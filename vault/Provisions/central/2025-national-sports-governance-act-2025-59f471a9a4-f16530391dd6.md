@@ -286,10 +286,6 @@ Provided that where the chairperson or member is proposed to be removed on any g
 (9) The Tribunal shall formulate its own procedure for the conduct of its 21. The members and other officers and employees of the Board or the Members, etc., to business including the timelines to be followed for the disposal of matters. Tribunal shall be deemed to be public servants within the meaning of of. clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023.
 (10) All expenses incurred in connection with the Tribunal shall be defrayed out of the Consolidated Fund of India. 22. (1) All cases under civil jurisdiction falling within the scope of this Act, in Transfer of which the National Sports Bodies are impleaded as parties and are pending before a
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 2]]
-
 ## Provision 18
 
 18. Removal of chairperson or members of Tribunal.—(1) The Central Government shall remove from office a chairperson or District Court or High Court immediately before the constitution of the Tribunal, member of the Tribunal who— shall be transferred to the Tribunal on and from such date as may be specified by the
@@ -346,10 +342,6 @@ MISCELLANEOUS Fund. 28. (1) There shall be constituted a Fund to be called the N
 (b) all other expenses for meeting the objects and for the purposes authorised by this Act. Accounts and 29. (1) The Board shall maintain proper accounts and other relevant records and audit. prepare an annual statement of accounts in such form as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.
 (2) The accounts of the Board shall be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him and any expenditure incurred in connection with such audit shall be payable by the Board to the Comptroller and Auditor-General of India.
 (3) The Comptroller and Auditor-General of India and any other person appointed by him in connection with the audit of the accounts of the Board shall have the same rights and privileges and authority in connection with such audit as the Comptroller and Auditor-General of India generally has, in connection with the audit of the Government accounts and, in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Board.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 215]]
 
 ## Provision 26
 

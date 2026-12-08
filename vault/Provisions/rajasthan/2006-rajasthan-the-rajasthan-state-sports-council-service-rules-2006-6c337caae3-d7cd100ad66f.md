@@ -184,6 +184,11 @@ SCHEDULE PART – I Method of Recruitment Post from which Name of Post Pay Quali
 5. Prestigious sports award winner (by Government of India or Government of Rajasthan) Will be preferred.
 1. Graduate of a University established by law in India.
 
+## Provision 04
+
+04. Clerk - 100% - Clerk/Cashier Post Mentioned in 4000-100-6000 (09) Storekeeper Col. No. 6. - Amongst the eligible
+1. Secondary
+
 ## Provision 1
 
 1. Secondary category other than passed form passed from Zamadar Post for a recognized recognized promotion to the post board. Lower Division Jamdar/Class – IV board. of LDC who has longer
@@ -219,24 +224,4 @@ SCHEDULE PART – I Method of Recruitment Post from which Name of Post Pay Quali
 02. 3050-75-3550-80- 90% 10% 1. As per rules prescribed by the State Govt. Class Servants post mentioned in 4590 Col. No. 6 Class IV Staff (Group – E) Method of Recruitment Post from which Qualification and Name of Post Pay Qualification and Experience for direct S.No. with percentage promotion is to experience for Scale and Scale No. recruitment be made promotion Direct Promotion 1 2 3 4 5 6 7 Five years Jamadar Class IV/Sweeper experience on the 100%
 1. 2610-3540 - - / Chowkidar/ post mentioned in
 (02) Orderly Col. No. 6 Class IV/Sweeper / Chowkidar/ Orderly
-2. 100% - 1. 5th Passed from recognized school. - -2550-3200
-(01) Part – III (Hostel Staff) Method of Recruitment Qualification and Post from which Qualification and Remarks Name of Post Pay S.No. with percentage Experience for direct promotion is to be experience for Scale and Scale No. recruitment made promotion Direct Promotion 7 8 1 2 3 4 5 6
-4. Graduate of University established by law in India. Relaxable in case of persons If no eligible with Diploma in person is available Hotel 5 Year experience on for promotion than Hostel Manager Management and the post mentioned post will be filled
-01. 6500-200-10500 50% 50% Catering awarded Hostel Supervisor in in Direct
-(12) by Govt. of India. Col. No. 6. Recruitment.
-5. 3 Years experience in Hotel or Circuit House or tourist bungalow / Catering establishment of repute 7 8 1 2 3 4 5 6 Graduate from a University established by Law in India, with 2 year practical experience in a Hostel / Circuit House / Tourist Bungalows / Catering establishment of repute. Or Hostel Supervisor
-02. 100% - Passed Higher Secondary - -5500-175-9000 Examination from any
-(11) recognized Board or equivalent qualification recognized by the government and Diploma in Hotel Management and Catering Awarded by the Government of India or University Or any other organization recognized by the Government. Should be 8th passed from a recognized School having experience of Cook 5 Year experience on working as a cook in
-03. 3050-75-4590 50% 50% Kitchen Boy the post mentioned recognized hostel/
-(06) in Col. No. 6. Restaurant or similar establishment for at least 5 years. 7 8 1 2 3 4 5 6
-1. Should be 8th passed from the recognized school having experience Kitchen Boy of working in recognized
-04. 2610-3540 100% - hostel or the Council or - -
-(02) any autonomous body’s hostel / R.T.D.C. Hostel or similar establishments for at least 1 year.
-1. Passed 8th Class from Guard / Security the recognized School. Guard
-05. 100% - - -2650-4000 Note: - Preference shall
-(03) be given to ex-serviceman.
-SCHEDULE (Deputation Post from GOR) Method of Qualification and Post from which Qualification and Name of Post Pay Recruitment with S.No. Experience for direct promotion is to experience for Remarks Scale and Scale No. percentage recruitment be made promotion Direct Promotion 1 2 3 4 5 6 7 8 Accounts Officer On Deputation from
-01. 100% - - - -(8000-275-13500) (13) Finance Department Assistant Engineer On Deputation from
-02. 100% - - - -(8000-275-13500) (13) P.W.D. Computer Programmer On Deputation from
-03. 100% - - - -(6500-200-10500) (12) DOIT
 

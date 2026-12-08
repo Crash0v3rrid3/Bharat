@@ -51,10 +51,6 @@ Explanation. The word “Bank” means—
 CHAPTER II
 DISCHARGE OF DEBT AND CONSEQUENCES THEREOF
 
-**Citation candidates**
-
-- [[Statutes/uttarakhand/1947-uttarakhand-the-united-provinces-panchayat-raj-act-3c2550f592-a0f23a17cdef]]
-
 ## Provision 3
 
 3. Discharge of debt and consequences thereof.—Notwithstanding anything contained in any other law for the time being in force or any contract or other instrument having force by virtue of any such law, and save as otherwise expressly provided in this Act, the consequences as hereinafter set forth shall, with effect from the date of commencement of this Act, ensure, namely:

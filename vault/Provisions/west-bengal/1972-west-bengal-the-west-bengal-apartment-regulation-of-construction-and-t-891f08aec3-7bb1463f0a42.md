@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 5. Agreement to precede advance payment.—Notwithstanding anything contained in any other law, a promoter who intends to transfer any apartment shall, before accepting any sum from an intending transferee as advance payment or deposit, enter into a written agreement for sale with such transferee which shall be registered as a document compulsorily registrable under clause (b) of sub-section (cid:9)
 (1) of section 17 of the Registration Act, 1908. XVII of 1972. (Sections 6-9.)
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-
 ## Provision 6
 
 6. No additions ort earlterations after disclosure(cid:9) of plans, etc.—After the plans, specifications and the nature of the fixtures, fittings and amenities are disclosed to an intending transferee under section 4 the promoter shall not make any alteration therein— (cid:9)

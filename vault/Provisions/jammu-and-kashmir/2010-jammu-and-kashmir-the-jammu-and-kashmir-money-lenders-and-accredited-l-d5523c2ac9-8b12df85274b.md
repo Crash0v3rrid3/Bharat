@@ -65,10 +65,6 @@ Explanation:––For the purpose of clause (p), “trader” means a person who
 (18) “rules” means rules made under this Act.
 CHAPTER II Appointment and Powers of Registering Authority, Registration of Money Lenders etc.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of registering authority.–– The Government may, by notification in the Official Gazette, appoint such persons, whether public officers or not, as it thinks proper, to be registering authorities of the money lenders and accredited loan providers for the purposes of this Act and may define the areas within which each such authority shall exercise his powers and perform his duties.

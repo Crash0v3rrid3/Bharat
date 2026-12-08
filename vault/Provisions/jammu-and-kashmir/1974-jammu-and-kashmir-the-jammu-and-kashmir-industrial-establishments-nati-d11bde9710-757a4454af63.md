@@ -41,10 +41,6 @@ Provided that in the case of an employee who works in a shift which extends beyo
 (e) any traveling concession;
 (h) “prescribed” means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Grant of National and Festival Holidays. —(1) Every employee shall be allowed in each calendar year a holiday of one whole day on the 26th January, 15th August and 2nd October and four other holidays each of one whole day for such festivals as the Inspector may, in consultation with the employer and the employees, specify in respect of any Industrial Establishment.

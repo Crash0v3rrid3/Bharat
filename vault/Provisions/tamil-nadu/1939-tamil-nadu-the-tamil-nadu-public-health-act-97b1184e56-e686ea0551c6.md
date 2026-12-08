@@ -298,7 +298,6 @@ Explanation. –For the purpose of this section, the expression “transferred t
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
 - [[Provisions/kerala/1955-kerala-the-travancore-cochin-public-health-act-905ac6c850-96dda6160e6c#Provision 6]]
 
 ## Provision 14
@@ -907,6 +906,9 @@ CHAPTER XV RULES, BY-LAWS, PENALTIES, ETC.
 ## Provision 131
 
 131. By-laws by local authorities.—Any local authority may make by-law, not inconsistent with this Act or the rules made thereunder or with any other law, for carrying out all or any of the purposes of this Act.
+
+## Provision 132
+
 132. In making a by-law, the local authority may provide that a breach thereof shall be punishable. - -
 (a) with fine which may extend to fifty rupees, and in case of a continuing breach with fine which may extend to fifteen rupees for every day during which the breach continues after conviction for the first breach; or
 (b) with fine which may extend to ten rupees for every day during which the breach continues after receipt of notice from the executive authority or the Health Officer to discontinue such breach.

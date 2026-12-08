@@ -458,10 +458,6 @@ CHAPTER VIII Cattle Trespass
 (2) The Government may, by notification, direct that in lieu of the fines fixed by section 12 of the Act referred to in sub-section (1), there shall be levied, in all or any of the areas to which this Act applies, for each goat or kid impounded under sub-section (1), such fine not exceeding rupees five as they think fit.
 CHAPTER IX Powers of Forest Officers
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 11]]
-
 ## Provision 62
 
 62. Government may invest forest officers with certain powers.—(1) (a) The Government may, by notification and subject to such terms and conditions as may be specified therein, invest any forest officer not below the rank of a Ranger with all or any of the following powers, namely:-

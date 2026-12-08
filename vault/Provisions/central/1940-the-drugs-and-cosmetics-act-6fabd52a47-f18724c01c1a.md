@@ -189,6 +189,7 @@ Provided further that the Central Government may, after consultation with the Bo
 
 **Citation candidates**
 
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 - [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 13]]
 
 ## Provision 12

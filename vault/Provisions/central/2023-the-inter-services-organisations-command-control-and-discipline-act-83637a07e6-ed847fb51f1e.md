@@ -41,12 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 SPECIAL PROVISION FOR CERTAIN FORCES
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-air-force-act-9b80bd314c-a43ae0f3ac28#Provision 4]]
-- [[Provisions/central/1950-the-army-act-0f928169cf-9e1c72453312#Provision 3]]
-- [[Provisions/central/1957-the-navy-act-501434f8aa-81b9078714db#Provision 3]]
-
 ## Provision 4
 
 4. Special provision for certain forces under Central Government.—(1) The Central Government may, by notification, specify any force or any part thereof, raised and maintained in India under the authority of the said Government, to which all or any of the provisions of this Act shall, with or without modifications, apply and accordingly all the officers referred to in clause (i) of sub-section (1) of section 3 shall be deemed to be officers within the meaning of the respective Acts relating to the said forces.

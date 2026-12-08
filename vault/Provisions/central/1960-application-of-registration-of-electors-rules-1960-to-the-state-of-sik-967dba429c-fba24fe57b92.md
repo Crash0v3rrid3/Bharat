@@ -19,7 +19,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 2. Application of the Registration of Electors Rules, 1960 to Sikkim.—Subject to the provisions of section 25A of the Representation of the People Act, 1950 (43 of 1950), the Registration of Electors Rules, 1960, in so far as they relate to the preparation or revision of the electoral roll of an assembly constituency in a State, shall apply in relation to the preparation or revision of the electoral roll of any assembly constituency in the State of Sikkim.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 25A]]
-

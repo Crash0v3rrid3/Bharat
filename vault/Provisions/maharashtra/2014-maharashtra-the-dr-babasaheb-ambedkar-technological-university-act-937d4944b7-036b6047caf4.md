@@ -1033,10 +1033,6 @@ FINANCE
 (d) any sum borrowed from the banks or any other agency, with the permission of the State Government.
 (3) The University Fund shall, at the discretion of the Executive Council, be kept in the State Bank of India, or in any Scheduled Bank as defined in the Reserve Bank of India Act, 1934 (2 of 1934), which holds a license issued by the Reserve Bank of India under section 22 of the Banking Regulation Act, 1949 (10 of 1949), or in Co-operative Bank approved by the State Government for the purposes of the University, or be invested in securities authorized by the Indian Trusts Act, 1882 (2 of 1882), or, subject to the maximum limit of rupees five lakhs, in the Unit Trust of India or in the shares of, or by giving loans to the consumers’ Co-operative Societies established for the purposes of the University, or any recognized institution.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 88
 
 88. Contingency Fund.— The University shall maintain a Contingency Fund under a separate head of account in the University accounts, to which the amount to be credited shall be such as may, from time to time, be granted as contributions or grants by the State or Central Government through the Director of Technical Education specially for this purpose. Such fund shall be used for meeting the initial expenditure and thereafter for making advances for the purposes of meeting unforeseen expenditure.

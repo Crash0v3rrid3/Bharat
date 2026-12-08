@@ -107,10 +107,6 @@ Explanation.— For the purposes of this section,—
 
 10. Commissioner for Sugar to be public servant.— The Commissioner for Sugar and every officer appointed under this Act shall be deemed to be public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 11
 
 11. Protection of action taken in good faith.— No suit, prosecution or other legal proceedings shall lie against Government or any officer or official for anything which is done or purported to have been done in good faith in pursuance of any provisions of this Act or any rule or order made thereunder.

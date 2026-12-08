@@ -30,6 +30,9 @@ THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT,
 (g) “scheduled area” means the whole of the City of Chennai and the villages notified in the Schedule;
 (h) “sink” with all its grammatical variations and cognate expressions includes digging, drilling, boring or deepening;
 (i) “well” means a well sunk for the purpose of searching or extracting groundwater and includes an open well, dug well, borewell, dug-cum-bore well, tube well, filter point or any contrivance which when installed, could be utilised for extracting groundwater.
+
+## Provision 3
+
 3. Grant of permit to sink well in the scheduled area.-- (1) Notwithstanding anything contained in any law for the time being in force, no person shall sink a well in the scheduled area unless he has obtained a permit in this behalf from the competent authority.
 (2) Any person desiring to sink a well in the scheduled area shall apply to the competent authority for the grant of a permit for this purpose and shall not proceed with any activity connected with such sinking unless a permit has been granted by the competent authority.
 (3) Every application made under sub-section (2) shall be in such form and contain such particulars as may be prescribed and shall be accompanied by such fee not exceeding two hundred and fifty rupees as may be prescribed).
@@ -52,6 +55,9 @@ Provided that no permit shall be refused unless the applicant has been given an 
 (i) such other matter as may be prescribed.
 (7) The permit shall be in such form as may be prescribed. NOTES Every person who desires to sink a well, whether it is a open well, dug well, bore-well, dug-cum-borewell, tube well, filter point for extracting groundwater in the city of Chennai or any villages of Kancheepuram and Thiruvallur districts specified in the Schedule to this Act shall apply to the competent authorities, (i.e., in the case of city of Chennai apply to the Chennai Metropolitan Water Supply and Sewerage Board and in the case of villages specified in the Schedule to this Act apply to the Collector or any officer authorised for the purpose) for grant of permit to sink a well. The applications shall be in Form-I appended to the Rules with one rupee court fee stamp affixed on it with necessary fees as may be prescribed. If the competent authority is satisfied, they shall grant a permit to sink
 THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT, a well in Form-IV and if they are not satisfied, they refuse to grant permit and the refusal to grant a permit shall be communicated to the applicant in Form-VII. Before refusing to grant a permit by the competent authority, the applicant should be given sufficient opportunity of being heard and only after examining his explanation, the competent authority should refuse to grant permit. The decision to grant permit or refusal to grant permit for sinking a well should be communicated to the applicant by the competent authorities within 90 days of the receipt of the application. Against the order of refusal to grant a permit to sink a well, the applicant can, within 15 days from the date of receipt of order, prefer an appeal against the order to the Government in the case of the order of refusal of the Board and to the District Revenue Officers concerned in the case of refusal order of the competent authorities of the villages concerned. The Government or the District Revenue Officer, as the case may be, may in their discretion allow further time of 15 days, if they are satisfied that the applicant had sufficient reasons for not preferring an appeal in time. The appeal petition shall be in writing on plain paper with one rupee court fee stamp affixed on it.
+
+## Provision 4
+
 4. Registration of existing wells and use of groundwater in scheduled area.-- (1) The competent authority shall, within such time as may be prescribed, prepare and maintain a register showing,--
 (a) the number of wells that were in existence in the scheduled area immediately before the date of commencement of this Act;
 2. the use of groundwater in the scheduled area for agricultural purpose immediately before the date of commencement of this Act;
@@ -79,6 +85,9 @@ Provided that the competent authority may in its discretion, allow such further 
 Provided that no order under this clause refusing to include or modify the particulars shall be passed unless the applicant has been given an opportunity of being heard.
 (5) The competent authority shall, upon application made by the owner or the occupier of the land concerned furnish an extract relating to his land in respect of which entries have been made in the said register on payment of such fee not exceeding two hundred and fifty rupees as may be prescribed. NOTES Under this section, the competent authorities (namely, officers granting permit and licence) should prepare and maintain a Register in Form-X showing the number of wells, its types, the purpose for which it is used and other particulars as specified in sub-section(2). The extract of the Register of wells should be published in the Tamil Nadu Government Gazette and displayed in the office of the Village Administrative Officers of the concerned villages and in the
 THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT, office of the Area Engineers of the Board in the city of Chennai. Any land owner or occupier who is aggrieved from the contents of the Register of wells pertaining to his well or deletion of his well from the register or for modification of particulars pertaining to his well shall within 30 days from th date of publications of the extracts of the Register of wells, apply in Form-XI and one rupee court fee stamp affixed on it with necessary fee to the competent authority. The competent authority can allow a further period of 30 days, if they are satisfied that the land owner or occupier had sufficient reasons for not making an application in time. The competent authority, after making an enquiry, pass orders within 30 days from the date of receipt of the applications. If the land owner or occupier aggrieved against the order of competent authority, he can make an appeal to the concerned District Revenue Officer in the case of Chennai city to the Government. The appeal should be preferred within 15 days from the date of receipt of order. The appeal petition shall be in writing in plain paper with one rupee court fee stamp affixed on it. The appellate authority can allow further time of 15 days, if they are satisfied that the appellant had sufficient cause for not preferring an appeal in time. The extracts of the Register of wells can also be obtained by the owner of well by applying in Form-XII with a fee of two rupees to the competent authority.
+
+## Provision 5
+
 5. Licence for extraction, use or transport of groundwater.-- (1) Notwithstanding anything contained in any law for the time being in force and subject to the provisions of sub-sections (2) to (7), on and from the date of commencement of this Act,--
 (a) no person shall extract or use groundwater in the scheduled area for any purpose other than domestic purposes;
 (b) no person shall transport groundwater by means of any lorry, trailer or any other goods vehicle.
@@ -136,22 +145,37 @@ THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT,
 (ii) any person extracting groundwater from any well,--
 (a) without the aid of any pumpset; or
 (b) with the aid of pumpset of capacity not exceeding 0.5 Horse Power in respect of any one well.
+
+## Provision 8
+
 8. Competent authority.-- (1) The competent authority for the purpose of this Act Shall be,--
 (a) in the City of Chennai, the Board; and
 THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT,
 (b) in relation to the villages specified in the Schedule, the*Collector of Chengalpattu or any officer not below the rank of Tahsildar, authorised by the Government in this behalf.
 (2) If the competent authority or any person duly authorised by it in this behalf has reason to believe that an offence under this Act has been, or is being, or likely to be, committed, the competent authority or the person so authorised may enter and inspect with such assistance as may be necessary at any time by day or by night, any place to satisfy itself or himself whether any of the provision of this Act or the rule made under this Act or of any of the terms, conditions and restrictions, subject to which the permit or licence has been granted are contravened or otherwise not complied with.
+
+## Provision 9
+
 9. Appeal.-- (1) Any person aggrieved by an order made under this Act may, within such period and in such manner and accompanied by such fee not exceeding two thousand rupees as may be prescribed, appeal to such authority as the Government may, by notification, specify in this behalf.
 (2) In deciding the appeal, the authority specified under sub-section (1) shall follow such procedure as may be prescribed and the decision of such authority on such appeal shall be final and shall not be called in question in any court of law.
+
+## Provision 10
+
 10. Offences and penalties.-- (1) If any person contravenes, or fails to comply with, any of the provisions of this Act or the rules made under this Act or of the terms, conditions and restrictions, subject to which the permit or licence has been granted, he shall be punished for the first offence with fine which may extend to two thousand rupees and for the second or any subsequent offence, with imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.
 THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT,
 (2) Any person who after having been convicted of any offence under this Act, continues to commit the same offence shall be punished with a further fine which may extend to five hundred rupees for every day during which he continues so to offend after such conviction.
+
+## Provision 11
+
 11. Offences by companies.-- (1) Where an offence punishable under this Act has been committed by a company, every person, who, at the time the offence was committed, was in-charge of, and was responsible to, the company, for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:
 Provided that nothing contained in this sub-section shall render any such person liable to any punishment, if he proves that the offence was committed without his knowledge or that he had exercised all due diligence to prevent the commission of such offence.
 (2) Notwithstanding anything contained in sub-section (1), where any offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to, any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 Explanation. -- For the purpose of this section—
 (a) “company” means anybody corporate and includes a firm or other association of individuals; and
 (b) “director” in relation to a firm means a partner in the firm.
+
+## Provision 12
+
 12. Offences under this Act to be cognizable.-- (1) Any offence punishable under this Act shall be a cognizable offence within the meaning of the Code of Criminal Procedure, 1974 (Central Act 2 of 1974).
 (2) No court shall take cognizance of any offence punishable under this Act, except upon a complaint in writing by the authority or an officer generally or specially authorised by the Government in this behalf.
 THE CHENNAI METROPOLITAN AREA GROUND WATER (REGULATION) ACT, 12-A. Seizure and confiscation of property.—(1) The Government may appoint an officer to be authorised officer to exercise the powers and perform the functions of the authorised officer under this section and sections 12-B and 12-G and different officers may be appointed as authorised officers for different areas.

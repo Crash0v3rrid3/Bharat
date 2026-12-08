@@ -141,11 +141,6 @@ Provided that the Central Government may, by notification in the Official Gazett
 (a) prescribe the standards of accounting; and
 (b) prescribe the standards of auditing, as recommended by the Institute of Chartered Accountants of India constituted under section 3 of the Chartered Accountants Act, 1949 (38 of 1949), for a class or classes of limited liability partnerships.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 3]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 132]]
-
 ## Provision 35
 
 35. Annual return.—(1) Every limited liability partnership shall file an annual return duly authenticated with the Registrar within sixty days of closure of its financial year in such form and manner and accompanied by such fee as may be prescribed.
@@ -411,10 +406,6 @@ MISCELLANEOUS
 (b) a Metropolitan Magistrate or a Judicial Magistrate of the first class, in the case of other offences, who shall be appointed by the Central Government with the concurrence of the Chief Justice of the High Court:
 Provided that until Special Courts are designated or established under sub-section (1), the Courts designated as Special Courts in terms of section 435 of the Companies Act, 2013 (18 of 2013) shall be deemed to be Special Courts for the purpose of trial of offences punishable under this Act:
 Provided further that notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), any offence committed under this Act, which is triable by a Special Court shall, until a Special Court is established under this Act or the Companies Act, 2013 (18 of 2013), be tried by a Court of Sessions or the Court of Metropolitan Magistrate or a Judicial Magistrate of the first class, as the case may be, exercising jurisdiction over the area.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 435]]
 
 ## Provision 67B
 

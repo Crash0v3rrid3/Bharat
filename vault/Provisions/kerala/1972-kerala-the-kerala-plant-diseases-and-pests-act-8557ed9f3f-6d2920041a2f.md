@@ -48,10 +48,6 @@ BE it enacted in the Twenty-third Year of the Republic of India as follows:— N
 (j) ”prescribed” means prescribed by rules made under this Act;
 (k) “State” means the State of Kerala.
 
-**Citation candidates**
-
-- [[Provisions/kerala/1963-kerala-the-kerala-electricity-duty-act-8eada34319-e7970617cb59#Provision 2]]
-
 ## Provision 3
 
 3. Power to declare plant diseases, pests, parasites and noxious weeds—Where it appears to the Government that any disease, pest, parasite or weed in any area is injurious to plants, or is likely to contaminate water supply or is obstructive to water-ways, and that it is necessary to take measures to eradicate such disease, pest, parasite or weed, or to prevent its introduction, Spread or re—appearance, the Government may, by notification in the Gazette, declare any area to be an affected area for such period as may be specified in the notification, and with reference to such area also—

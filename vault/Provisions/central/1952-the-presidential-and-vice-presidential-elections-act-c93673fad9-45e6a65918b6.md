@@ -58,10 +58,6 @@ Provided that in case an objection is raised by the Returning Officer or is made
 (7) The Returning Officer shall endorse on each nomination paper his decision accepting or rejecting the same and if the nomination paper is rejected, shall record in writing a brief statement of his reasons for such rejection.
 (8) For the purposes of this section, a certified copy of an entry in the electoral roll for the time being in force shall be conclusive evidence of the fact that the person referred to in that entry is an elector for that constituency, unless it is proved that he is subject to any of the disqualifications mentioned in section 16 of the Representation of the People Act, 1950 (43 of 1950).
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
-
 ## Provision 14A
 
 14A. Presentation of petition.—(1) An election petition calling in question an election may be presented on one or more of the grounds specified in sub-section (1) of section 18 and section 19, to the Supreme Court by any candidate at such election or—

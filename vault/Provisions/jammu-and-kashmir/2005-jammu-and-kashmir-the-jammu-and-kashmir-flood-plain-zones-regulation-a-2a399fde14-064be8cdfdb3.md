@@ -35,10 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) ‘water channel’ means the channel in which the flow of a river are generally confined.
 CHAPTER II Powers of the Flood Zoning Authority
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1988-jammu-and-kashmir-the-jammu-and-kashmir-special-tribunal-act-b297c6a981-97fa083996c4#Provision 4]]
-
 ## Provision 3
 
 3. Declaration of flood plain zoning. – (1) Where the Government considers it necessary or expedient to do so, it may by notification in the Government Gazette, declare the flood plain zoning in respect of a river that flows in the State shall be made in the manner hereinafter specified.

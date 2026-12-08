@@ -230,5 +230,4 @@ Provided also that no person who has received the amount otherwise than under pr
 - [[Provisions/central/1957-the-coal-bearing-areas-acquisition-and-development-act-7d487dfbd4-1d090895731e#Provision 7]]
 - [[Provisions/central/1957-the-coal-bearing-areas-acquisition-and-development-act-7d487dfbd4-1d090895731e#Provision 8]]
 - [[Provisions/central/1957-the-coal-bearing-areas-acquisition-and-development-act-7d487dfbd4-1d090895731e#Provision 9]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 

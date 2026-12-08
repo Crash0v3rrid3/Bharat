@@ -49,8 +49,3 @@ Provided that no order shall be made under this sub-section after the period of 
 STATEMENT OF OBJECTS AND REASONS It has been brought to the notice of the State Government that there have been numerous cas esor fraudulent defaults by Financial Establishments in the State and such Financial Establishments have b ixt receiving money by promising impracticable and unviable returns due to which persons of middle 4, poor classes are being cheated by such Financial Establishments. In majority of such cases Finan4 Establishments have intentionally failed to return the deposit on maturity or to pay interest or to render 4' specified service agreed against such deposits. The Reserve Bank of India has suggested to the s t'a it Government to make a law to protect the interests of such depositors. It has therefore been decided to make a law to provide for protecting the depositors who haa t deposited their money in such Financial Establishments. The Uttar Pradesh Protection of Interest of Depositors in Financial Establishments Bill, 2016 la introduced accordingly. By order,
 RANGNATH PANDEY, Pramukh Sachiv. titcr€0 7LOtit0-701110 148,81/441-1,1—W0-2016—(333)--599 Ifttit—(4,4-wit/ef/381:)748) Ift \TEOTIpt110—R01:110 7 370 ftift-10-6-2016—(334)-300 Attatft—(4)444Le'Ver/311183te)
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Statutes/central/1982-the-chit-funds-act-84f0d72c3d-cb55ad56c015]]
-

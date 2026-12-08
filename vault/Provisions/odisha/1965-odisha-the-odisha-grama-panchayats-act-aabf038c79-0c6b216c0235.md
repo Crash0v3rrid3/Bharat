@@ -48,6 +48,10 @@ Provided further that when any local area is excluded from a Munici-pality * * *
 CHAPTER - II
 GRAMA, GRAMA SASAN, GRAMA SABHA AND PALLI SABHA
 
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-odisha/54ff8e988f5f1c04-ebe033d7c655]]
+
 ## Provision 3
 
 3. Constitution of Grama:– (1) The State Government may for the purposes of this Act by declaration notified in the Gazette constitute any village or group of contiguous villages as a Grama and assign to such Grama, a name which shall be of one of the villages comprised within the Grama.
@@ -333,6 +337,10 @@ Provided that the disqualification under Clause (v) shall not apply to any perso
 (viii) Section 25 (1) (n) - Disqualification - Petitioner held to be inter-ested in a subsisting contract where final payment was not made by the date of nomination though work had been completed, Certificate had been issued and finally had been passed quantifying the amount payable to him-Held, despite the Contractor's execution of his part of the contract and passing of the final bill, if payment is not made, the Party has to fall back on the contract for enforcement of his right, the contract does not come to an end until the other party, namely, the Government performs its part by making the payment: 64 (1987) CLT 21.
 (ix) Section 25 (1) (i) and 25 (2) (d) - Disqualification - Non-payment of dues of Co-operative Society - “Accrued due” - Meaning of - There must have adjudicated arrear determined by appropriate authority as pro-vided in Section 68 of the Orissa Co-operative Societies Act, 1962 and after that, the “accrued due” must have remained unsatisfied during the stipulated period in spite of demand made for it - These are the precondi-tions for disqualification: 1985 (II) OLR 403: 60 (1985) CLT 435: 1986
 (1) CCC 8.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-odisha/54ff8e988f5f1c04-ebe033d7c655]]
 
 ## Provision 26
 
@@ -1157,6 +1165,10 @@ Explanation - For the purpose of sub-section (2), the expression 'V.L.Ws' means 
 (5) The Collector or such other Officer or person authorised in that behalf by the State Government shall have the right to take part in the proceedings at any meeting of the Grama Panchayat or a Committee thereof, but shall not be entitled to Vote at any such meeting:
 Provided that the persons referred to in Clause (a) shall also be en-titled to a notice of all such meetings.
 (6) The members of the Samiti elected under clause (b) of Sub-Section (1) of Section 16 of the Orissa Panchayat Samiti Act, 1959 from the concerned Grama shall take part in the proceedings at any meeting of the Grama Panchayat in relation to the said Grama except the meeting convened under Section 24 of the Act but shall not be entitled to Vote at THE ORISSA GRAMA PANCHAYATS ACT, 1964 81 any such meeting.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-odisha/54ff8e988f5f1c04-ebe033d7c655]]
 
 ## Provision 125
 

@@ -491,10 +491,6 @@ CHAPTER IV AUTHORITIES OF UNIVERSITY.
 (31) to appoint statutory auditor for annual audits of the university;
 (32) to conduct biannual external peer review of each department or centre by experts appointed by the Board of Management. The Board shall also review the results of the ranking in national and international approved agencies and suggest corrective action, if any.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-
 ## Provision 23
 
 23. Academic Council.—(1) The Academic Council shall be the principal academic authority of the university and shall be responsible for regulating and maintaining the standards of teaching, research and evaluation in the university. It shall also be responsible for laying down the academic policies in regard to maintenance and improvement of standards of teaching, research, extension, collaboration programmes in academic matters and evaluation of work load of the teachers.
@@ -979,10 +975,6 @@ Provided that, one member shall be a woman.
 (2) The other details and procedures provided in sections 80, 81, 82, 83, 84 and 85 of the Maharashtra Public Universities Act, 2016 shall be applicable mutatis mutandis to the university.
 CHAPTER VII
 ADMISSIONS, EXAMINATIONS, EVALUATION AND OTHER MATTERS RELATING TO STUDENTS.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/2017-maharashtra-the-maharashtra-public-universities-act-763847983a-ba1b333dd7a5#Provision 81]]
 
 ## Provision 52
 

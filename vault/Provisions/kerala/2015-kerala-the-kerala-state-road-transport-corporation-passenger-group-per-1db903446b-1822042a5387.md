@@ -30,11 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) "Scheme" means a scheme made under this Act;
 (j) "Social security" includes payment of pension to the employees also who have retired or retires from the services of the Corporation.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 27]]
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 3]]
-
 ## Provision 3
 
 3. Power of the Corporation to make schemes.—(1) The Corporation may, by notification in the Gazette, make schemes to introduce passenger group personal accident insurance coverage and improved passenger amenities to its passengers and for social security measures for its employees who have retired or retires from the services of the Corporation.
@@ -57,10 +52,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) provide for temporary arrangement of the amount credited to the Fund under this Act for the benefit of its employees who have retired or retires from the services of the Corporation;
 (3) Every scheme made under this Act shall be laid before the Legislative Assembly as soon as it is published in the Gazette.
 Explanation:—For the purposes of this section, the expression "Indian insurance company" shall have the same meaning assigned to that expression in clause (7A) of section 2 of the Insurance Act, 1938 (Central Act 4 of 1938).
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
 
 ## Provision 4
 

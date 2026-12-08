@@ -56,10 +56,6 @@ Provided further that the amounts from the separate account shall be withdrawn b
 Provided further that the promoter shall get his accounts audited within six months after the end of every financial year by a chartered accountant in practice, and shall produce a statement of accounts duly certified and signed by such chartered accountant and it shall be verified during the audit that the amounts collected for a particular colony have been utilised for the colony and the withdrawal has been in compliance with the proportion to the percentage of completion of the colony.
 Explanation.- For the purpose of this section, the term "schedided tatik meatis a bank included in the Second Schedule to the Reserve Bank of India Act, 1934.".
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-real-estate-regulation-and-development-act-a3595ec264-cfc9580feb4b#Provision 13]]
-
 ## Provision 7
 
 7. f -A ul t 14.—In the principal Act, after section 10, the following section shall be lncuion inserted, namely:- scction Punjab A "10-A. (1) The promoter shall not transfer or assign his majority i'i rights and liabilities in respect of a colony to a third Non-transfer of party without obtaining prior written consent from two-majority rights third allottees, except the promoter, and without the prior wntten approval of the competent authority:
@@ -82,10 +78,6 @@ Provided that any transfer or assignment permitted under provisions of this sect
 (3) a promoter has executed an agreement of sate of an apartment or a plot with a person and has not yet received from him all the amounts agreed to be paid, the latter shall not mortgage or create a charge against such apartment or plot without the previous consent of the promoter: PUNJAB GOVT. GAZ. (EXTRA). APRIL 16, 2021 141 (CHTR 26, 1943 SAKA)
 Provided that the promoter shall not withhold consent if the mortgage or charge is for the purpose of obtaining finance for the payment of amounts clue to the promoter.'.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-real-estate-regulation-and-development-act-a3595ec264-cfc9580feb4b#Provision 18]]
-
 ## Provision 9
 
 9. endment in 14 ol jab Act 14 ot 5.—In the principal Act, in section 14. for the existing proviso under sub- A section (2), the following proviso shall be substituted. namely:-"Provided that the promoter shall transfer free of cost the area under roads, open spaces, parks and sites meant for public utilities to the local authority or development authority or association of allottees, as the case may be, and this transfer would be exempted from stamp duty and any cess applicable.".
@@ -102,10 +94,6 @@ Provided that the promoter shall not withhold consent if the mortgage or charge 
 (4) The promoter of the project shall be an associate member of the association in respect of apartment(s) meant for allotment or sale, but not yet allotted or sold. When such apartment(s) is later on allotted, sold or otherwise transferred, the allottee shall become a member of the association and the promoter shall cease to be an associate member of the association in respect of such apartment from the date of possession.
 (5) The responsibility for administration and management of the apartments and maintenance and upkeep of common areas. infrastructure and common services of the project shall devolve on the association from the dut specified by the competent authority in the order passed under sub-section
 (13) of section 5.".
-
-**Citation candidates**
-
-- [[Provisions/punjab/1995-punjab-the-punjab-apartment-ownership-act-b0a03f9800-9b0f14279ab2#Provision 3]]
 
 ## Provision 14
 

@@ -105,10 +105,6 @@ MARRIAGES
 12. Register to be open for public inspection.—(1) The register maintained under this Act shall at all reasonable times, be open to inspection and certified extracts therefrom shall, on application, be given by the Registrar on payment of such fee as may be prescribed.
 (2) All extracts given under sub-section (1) shall be certified by the Registrar or any other officer authorized by the State Government to give such extracts as provided in section 76 of the Indian Evidence Act, 1872 (1 of 1872) and shall be admissible in evidence for the purpose of proving the marriage to which it relates.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 13
 
 13. Non- registration not to invalidate marriage.—No marriage in the State shall be deemed to be invalid solely by reason of the fact that it was not registered under this Act or that the memorandum was not delivered or sent to the Registrar or that such memorandum was defective, irregular or incorrect. (cid:9) COMPULSORY REGISTRATION OF (cid:2)(cid:3)(cid:4)(cid:4)(cid:5)(cid:6)(cid:7)(cid:6)(cid:8)(cid:9)(cid:10)(cid:6)(cid:11)(cid:12)(cid:13)(cid:6)(cid:14)
@@ -140,10 +136,6 @@ MISCELLANEOUS
 
 17. Registrars to be public servants.—The Chief Registrar, District Registrars, Additional District Registrars, Registrars and other officers and officials appointed under this (cid:3)(cid:4)(cid:4)(cid:5)(cid:6)(cid:7)(cid:6)(cid:8)(cid:9)(cid:10)(cid:6)(cid:11)(cid:12)(cid:13)(cid:6)(cid:14)(cid:15) COMPULSORY REGISTRATION OF (cid:10)
 MARRIAGES Act, while acting or purporting to act in pursuance of any of the provisions of this Act, shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 18
 

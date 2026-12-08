@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 RAJIV GANDHI NATIONAL INSTITUTE OF YOUTH DEVELOPMENT
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 4
 
 4. Incorporation of Institute.—(1) The Rajiv Gandhi National Institute of Youth Development shall be a body corporate having perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property and to contract, and shall, by that name, sue and be sued.

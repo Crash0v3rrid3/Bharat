@@ -31,7 +31,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) No stamp duty and registration charges shall be payable on any previous sale transactions made prior to any transaction referred to in sub-section (4).
 (6) The tenants, licensees or permissive users shall not be considered for conferring or recognising any property rights under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-

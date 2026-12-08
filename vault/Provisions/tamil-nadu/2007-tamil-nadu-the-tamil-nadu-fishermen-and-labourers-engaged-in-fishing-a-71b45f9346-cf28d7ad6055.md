@@ -122,6 +122,9 @@ Provided that during any such vacancy, the continuing members may act as if no v
 15. No act or proceedings of the Board shall be questioned or invalidated merely by reason of any vacancy in its membership or by reason of any defect in the constitution thereof. Enquiry into working of the Board
 16. (1) The Government may, at any time, appoint, any person to investigate or enquire into the working of the Board or scheme and submit a report to the Government in that behalf.
 (2) The Board shall give to the person so appointed all facilities for the proper conduct of the investigation or enquiry, and furnish to him such documents, accounts or information in possession of the Board as he may require. Supersession of the Board
+
+## Provision 17
+
 17. (1) lf the Government on consideration of the report referred to in sub section(1) of section 16 or otherwise is of the opinion.-
 (a) that the Board is unable to perform its functions; or
 (b) that the Board has persistently made default in the discharge of its functions or has exceeded or abused its powers, the Government may by notification, supersede the Board and reconstitute it in the prescribed manner, within a period of twelve months from the date of supersession. The period of supersession may be extended for sufficient reasons by a like notification by not more than six months:

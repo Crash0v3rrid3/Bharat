@@ -49,10 +49,6 @@ Explanation.––For the purposes of this sub-section, “foreign periodical”
 CHAPTER III
 AUTHORITIES
 
-**Citation candidates**
-
-- [[Provisions/central/1967-the-unlawful-activities-prevention-act-21fd22eb73-3dbad4677cf3#Provision 2]]
-
 ## Provision 5
 
 5. Press Registrar General and other officers.—(1) The Central Government may, by order, appoint a Press Registrar General of India for carrying out the purposes of this Act.
@@ -133,10 +129,6 @@ Explanation.—For the purposes of this section, the expressions “terrorist ac
 (7) The Press Registrar General may, after the cancellation of certificate of registration of a periodical under this section, issue a new certificate of registration to such periodical bearing another title, if the publisher of that periodical makes an application to that effect in conformity with the guidelines made under sub-section (3) of section 7.
 (8) The Press Registrar General may, in such circumstances and manner, as may be prescribed, authorise the specified authority to suspend or cancel the certificate of registration granted under section 7.
 
-**Citation candidates**
-
-- [[Provisions/central/1967-the-unlawful-activities-prevention-act-21fd22eb73-3dbad4677cf3#Provision 2]]
-
 ## Provision 12
 
 12. Annual statement to be furnished by periodical.—The publisher of a periodical shall furnish to the Press Registrar General an annual statement in respect of the periodical, at such time, in such form and giving such particulars, as may be prescribed.
@@ -170,10 +162,6 @@ Provided that the Press and Registration Appellate Board may admit an appeal aft
 (4) The manner and procedure to be followed for preferring appeals, calling for records and making inquires under this section shall be such as may be laid down by the Chairperson, Press Council of India.
 CHAPTER VII
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/1978-the-press-council-act-cab45df72d-be688d7bf27d#Provision 5]]
 
 ## Provision 16
 
@@ -228,8 +216,4 @@ Provided that no such order shall be made under this section after the expiry of
 (g) any penalty payable under the Act hereby repealed may be recovered in the manner provided by or under this Act, but without prejudice to any action already taken for the recovery of such penalty under the Act so repealed;
 (h) any certificate of registration issued or granted under the Act hereby repealed shall continue to have effect after the commencement of this Act under the same conditions as if this Act had not been passed.
 (3) The matters referred to in clauses (a) to (h) of sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of such repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

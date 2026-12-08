@@ -36,11 +36,6 @@ BENAMI TRANSACTIONS (PROHIBITION) ACT,
 (ii) Participant as an agent of a depository.
 Explanation:–– The expressions “depository” and “participant” shall have the meanings respectively assigned to them in clauses (e) and (g) of sub-section (1) of section 2 of the Depositories Act, 1996 (Central).
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 10]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-
 ## Provision 4
 
 4. Penalty.––(1) Whoever enters into any benami transaction shall be punishable with imprisonment for a term which may extend to seven years or with fine which may extend up to rupees five lacs or with both.

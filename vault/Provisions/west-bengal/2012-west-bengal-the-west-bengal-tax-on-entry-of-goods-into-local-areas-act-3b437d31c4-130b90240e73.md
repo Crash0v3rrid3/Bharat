@@ -68,7 +68,6 @@ Explanation.—Where any specified goods are consumed, used or sold in a local a
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 - [[Provisions/west-bengal/2003-west-bengal-the-west-bengal-value-added-tax-act-34c0d0cf19-94fff4130854#Provision 2]]
 
 ## Provision 5

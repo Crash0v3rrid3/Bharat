@@ -81,10 +81,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 DEFINITION AND DELIMITATION OF CANTONMENT
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Definition of cantonments.—(1) The Central Government may, by notification in the Official Gazette, declare any place or places along with boundaries in which any part of the Forces is quartered or which, being in the vicinity of any such place or places, is or are required for the service of such forces to be a cantonment for the purposes of this Act and of all other enactments for the time being in force, and may, by a like notification, declare that any cantonment shall cease to be a cantonment.
@@ -1205,10 +1201,6 @@ Provided further that the Board may if it considers it equitable in the circumst
 ## Provision 146
 
 146. Prohibition in respect of air pollutant.—No owner, occupier, lessee or any other occupant of the premises shall allow or cause to be allowed any air pollutant above the standards, laid down under clause (g) of sub-section (1) of section 17 of the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981).
-
-**Citation candidates**
-
-- [[Provisions/central/1981-the-air-prevention-and-control-of-pollution-act-1eb215eedf-7de5bb1040e0#Provision 17]]
 
 ## Provision 147
 

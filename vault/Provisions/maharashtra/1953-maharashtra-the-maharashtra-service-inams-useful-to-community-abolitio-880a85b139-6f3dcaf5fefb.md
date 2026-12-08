@@ -84,10 +84,6 @@ Explanation.— For the purposes of this sub-section, the term “market value o
 (5) In deciding appeals under sub-section (4), the Bombay Revenue Tribunal shall exercise all the powers which a Court has and follow the same procedure which the Court follows in deciding appeals from the decree or order of an original Court under the Code of Civil Procedure, 1908 (V of 1908).
 (6) In computing the period for filing appeals the provisions of sections 4, 5, 12 and 14 of the Indian Limitation Act, 1908 (IX of 1908), shall apply to the appeals made under this section.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 8
 
 8. Court-fees.— Notwithstanding anything contained in the Court-fees Act, 1870 (VII of 1870), every appeal made under this Act to the Bombay Revenue Tribunal shall bear a court-fee stamp of such value as may be prescribed.

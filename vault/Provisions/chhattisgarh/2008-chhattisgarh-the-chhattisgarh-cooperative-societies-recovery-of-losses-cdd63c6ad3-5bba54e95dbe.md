@@ -38,6 +38,9 @@ Provided further that the liability of a legal representative of the deceased, s
 (b) be executed according to the law for tbe time being in force for the recovery of arrears of land revenue; or
 (c) be executed by the Registrar or any other person empowered hy the Registrar in this behalf, by the- attachment and transfer in the manner as may be prescribed or sale or sale without attachment of any property of the person or a society against whom the order, decision or award has been obtained or passed:
 Provided that any appli,-,ation for the recovery under clause (b) shall be made to the Collector and shall be accotnpanieµ by a certificate signed by the Registrar or by any person authorised in this behalf.
+
+## Provision 6
+
 6. An order of delivery of possession of immovable property against any person passed R,:~toration of Pos under this Act shall be executed by the Registrar in the following manner, namely;- ·.-,~;-.sion. ~-
 (a). by serving a notice-on the.-person or persons in·possession requiring him/ them within such time as may appear reasonable after the receipt of the said notice, to vacate the same; and
 (b) if such notice is not obeyed, by removing or deputing a subordinate to ~move any person·who may refuse to vacate the same; and

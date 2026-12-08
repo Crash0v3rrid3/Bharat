@@ -100,10 +100,6 @@ DEEMED TO BE UNIVERSITY
 (l) In case of State Private University, an undertaking from the State Government specified in Regulation 6.1 (x).
 (m) Any other information or document which the advertisement/ application format specifies.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-
 ## Provision 8
 
 8. 4 Selection of Institutions of Eminence Deemed to be Universities After the receipt of application, a two stage approval process would be followed – issue of Letter of Intent (LOI) initially and finally issue of order for declaration as an Institution of Eminence Deemed to be University. The applications shall be processed in the following manner:

@@ -151,10 +151,6 @@ STATE AMENDMENT Uttar Pradesh Amendment of section 13 of Act XXV of 1955.—In s
 (a) a period of two years has elapsed since the passing of such decree, or
 (b) the case is one of exceptional hardship to the petitioner or of exceptional depravity on the part of the other party; or”. Vide Uttar Pradesh Act XIII of 1962, s. 2
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-hindu-adoptions-and-maintenance-act-84f4781c65-36e6d202247c]]
-
 ## Provision 13A
 
 13A. Alternate relief in divorce proceedings.—In any proceeding under this Act, on a petition for dissolution of marriage by a decree of divorce, except in so far as the petition is founded on the grounds mentioned in clauses (ii), (vi) and (vii) of sub-section (1) of section 13, the court may, if it considers it just so to do having regard to the circumstances of the case, pass instead a decree for judicial separation.

@@ -92,7 +92,13 @@ Provided that, subject to sub-rule (3), the following organisations may also be 
 CHAPTER IV
 CANCELLATION OR SUSPENSION OF CERTIFICATE OF REGISTRATION OR
 RECOGNITION
+
+## Provision 15
+
 15. Cancellation or suspension of certificate of registration or recognition.- The authority may cancel or suspend the registration of a valuer or recognition of a registered valuers organisation for violation of the provisions of the Act, any other law allowing him to perform valuation, these rules or any condition of registration or recognition, as the case may be in the manner specified in rule 17.
+
+## Provision 16
+
 16. Complaint against a registered valuer or registered valuers organisation.- A complaint may be filed against a registered valuer or registered valuers organisation before the authority in person or by post or courier along with a non-refundable fees of rupees one thousand in favour of the authority and the authority shall examine the complaint and take such necessary action as it deems fit:
 Provided that in case of a complaint against a registered valuer, who is a partner of a partnership entity or director of a company, the authority may refer the complaint to the relevant registered valuers organisation and such organisation shall handle the complaint in accordance with its bye laws.
 17. Procedure to be followed for cancellation or suspension of registration or recognition certificate.─ (1) Based on the findings of an inspection or investigation, or a complaint received or on material otherwise available on record, if the authorised officer is of the prima facie opinion that sufficient cause exists to cancel or suspend the registration of a valuer or cancel or suspend the recognition of a registered valuers organisation, it shall issue a show-cause notice to the valuer or registered valuers organisation:
@@ -136,11 +142,10 @@ VALUATION STANDARDS
 (3) The Chairperson and Members of the Committee shall have a tenure of three years and they shall not have more than two tenures.
 CHAPTER VI
 MISCELLANEOUS
+
+## Provision 20
+
 20. Punishment for contravention.- Without prejudice to any other liabilities where a person contravenes any of the provision of these rules he shall be punishable in accordance with sub-section (3) of section 469 of the Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 
 ## Provision 21
 
@@ -315,12 +320,6 @@ CERTIFICATE OF RECOGNITION REGISTERED VALUERS ORGANISATION RECOGNITION NO.
 4. This certificate of recognition shall be valid from insert start date. (Name and Designation) For and on behalf of the Authority Date: Place:
 ANNEXURE - III (See sub-rule (3) of rule 12 and clauses (f) and (g) of rule 14) Governance Structure and Model Bye Laws for registered valuers organisation Part I
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 247]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 1
 
 1. Governance Structure No person shall be eligible to be recognised as an registered valuers organisation unless it is a company registered under section 8 of the Companies Act, 2013 with share capital, and –
@@ -346,10 +345,6 @@ Explanation: “layer” in relation to a body corporate means its subsidiary;
 3. Not more than one fourth of the directors shall be registered valuers.
 4. More than half of the directors shall be independent directors at the time of their appointment, and at all times during their tenure as directors:
 Provided that no meeting of the Governing Board shall be held without the presence of at least one independent director.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
 
 ## Provision 5
 
@@ -441,12 +436,6 @@ Provided further that such additional requirements shall not discriminate on the
 (d) the use, analysis and storage of information and records;
 (e) evaluation of performance of members; and
 (f) any other matters that may be specified by the Governing Board.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 149]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 19
 

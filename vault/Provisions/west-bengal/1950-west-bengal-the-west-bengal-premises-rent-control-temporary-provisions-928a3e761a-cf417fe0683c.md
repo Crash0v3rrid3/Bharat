@@ -240,10 +240,6 @@ Explanation.—In this section essential supply or service includes supply of wa
 (2) On receipt of such application the Controller, after giving the landlord and the owner of the premises, if he be the not the landlord, opportunity of being heard, permit the permissi tenant to get the supply in accordance with the scheme set of the out in the tenant's application or in accordance with any landlord modified scheme.
 (3) On such permission being given, notwithstanding anything contained in any other law for the time being in force, the owner shall be deemed to have given the requisite consent under sub-section (2) of section 12 of the Indian Electricity Act, 1910, and the licensee shall not be liable to the owner for trespass for steps taken for supply of electricity according to the said permission.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 43
 
 43. f.—Any person affected by any order of the Controller supp ly made under thil. Act shall be entitled to be furnished certified with a copy thereof, duly certified by the Controller to be a correct copy, on payment of such fees as may be prescribed, of the and such copy shall be admissible in evidence in any Court Controlle of Law to prove the order of the Controller. (Chapter VIII.—Penalties and Miscellaneous.— Sections 44-47.)

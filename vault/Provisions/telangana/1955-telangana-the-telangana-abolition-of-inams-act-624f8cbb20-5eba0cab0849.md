@@ -56,10 +56,6 @@ ABOLITION AND VESTING OF INAMS AND THE CONSEQUENCES THEREOF.
 (i) the inamdar, kabiz-e-kadim, permanent tenant, protected tenant, and a non-protected tenant of inam lands and any person holding under them and a holder of an inam, shall as against the Government, be entitled only to such rights and privileges and be subject to such conditions as are provided for under this Act and any other rights and privileges which may have accrued to any of them in the inam before the date of vesting against the inamdar shall cease and shall not be enforceable against the Government or the inamdar.
 (3) Nothing contained in sub-sections (1) and (2) shall operate as a bar to the recovery by the inamdar of any sum which becomes due to him before the date of vesting by virtue of his rights as inamdar and any such sum shall be recoverable by him by any process of law, which, but for this Act, would be available to him.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 73]]
-
 ## Provision 4
 
 4. Registration of inamdars as occupants.—(1) Every inamdar shall, with effect from the date of vesting, be entitled to be registered as an occupant of all inam lands other than—
@@ -101,10 +97,6 @@ Provided that the protected tenant who is a poor person shall be entitled to be 
 (2) The non-protected tenant shall be ‗entitled‘, to compensation from the Government as provided for under this Act in respect of inam lands in his possession in excess of the limit prescribed in sub-section (1) whether cultivated or not.
 (3) No non-protected tenant shall be registered as an occupant of any land under sub-section (1) unless he pays to the Government as premium an amount equal to sixty times the land revenue for dry land and twenty times for wet land. The amount of permium shall be payable in not more than ten annual instalments along with the annual land revenue and in default of such payment, shall be recoverable as arrears of land revenue due on the land in respect of which it is payable.
 Provided that a non-protected tenant who is a poor person shall be entitled to be registered as an occupant under sub-section (1), without payment of any premium to the Government.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1950-telangana-the-telangana-tenancy-and-agricultural-lands-act-8a8b4b88cc-f0791a64b079#Provision 37]]
 
 ## Provision 9
 

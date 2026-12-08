@@ -181,11 +181,7 @@ APPEALS AND REVISION
 
 **Citation candidates**
 
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 13D]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Statutes/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 68
 
@@ -567,6 +563,13 @@ CHAPTER IX
 EXECUTION OF AWARDS, DECREES,
 ORDERS AND DECISIONS
 75. Manner of service of notice:- A notice under the provision to section 62 shall indicate the substance of the demand or debt due to the co-operative society and shall be served in the manner laid down for the service of summons in sub-rule (3) of rule 78. No order under section 62 shall be made until a period of thirty days has expired from the date of service of the notice.
+
+**Citation candidates**
+
+- [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 20]]
+
+## Provision 76
+
 76. Procedure in execution of awards etc.- (1) Any decree holder requiring the provisions of clause (b) of section 63 to be applied shall apply to the Recovery Officer within whose jurisdiction the defaulter resides of the property of defaulter is situated.
 (2) Every such application shall be made in the form specified by the Registrar and shall be signed by the decree holder. The decree holder may indicate whether he wishes to proceed against any immovable property mortgaged to the decree holder or other immovable property or secure the attachment of movable property.
 (3) On receipt of such application, the Recovery Officer shall verify the correctness and genuineness of the particulars set-forth in the application with the records, if any, in the office of the Registrar and prepare a certificate in writing in duplicate in the form specified by the Registrar, setting-forth the name and address of the defaulter and the amount due and forward the same to a sale officer.
@@ -725,10 +728,6 @@ A CO-OPERATIVE SOCIETY We, the undersigned, hereby apply for the registration of
 8. Capital with details of shares, deposits, fees etc.,:
 9. Value of shares and mode of payment:
 10. Names of members of Ad-hoc Committee, if any:
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 20]]
 
 ## Provision 11
 

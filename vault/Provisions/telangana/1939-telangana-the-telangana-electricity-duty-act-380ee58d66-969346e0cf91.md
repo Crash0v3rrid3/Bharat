@@ -21,10 +21,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) the National Thermal Power Corporation or any other corporation engaged in the business of supplying energy;
 (c) „prescribed‟ means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Levy of a duty in certain sales of electrical energy.—(1) Save as otherwise provided in sub-section (2), every licensee in the State of Telangana shall pay every month to the State Government in the prescribed manner, a duty calculated at the rate of six paise per unit of energy, on and in respect of all sales of energy, except sales to the Government of India for consumption by that Government or sales to the Government of India or a railway company operating any railway for consumption in the construction, maintenance or operation of that railway effected by the licensee during the previous month at a price of more than twelve paise per unit and on and in respect of all energy which was consumed by the licensee during the previous month for purposes other than those connected with the construction, maintenance and operation of his electrical undertaking and which, if sold to a private consumer under like conditions, would have fetched a price of more than twelve paise per unit.
@@ -58,10 +54,6 @@ Provided that no duty shall be leviable in respect of the energy consumed in the
 Explanation:- Save as provided in sub-section (4) of section 3, the duty recoverable from any person under this sub-section shall not be deemed to be part of the price charged for the energy by the licensee.
 (2) The licensee may, for the purpose of sub-section (1), exercise the power conferred on a licensee by sub-section
 (1) of section 24 of the Indian Electricity Act, 1910, for the recovery of any charge or sum due in respect of energy supplied by him.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
 
 ## Provision 8
 

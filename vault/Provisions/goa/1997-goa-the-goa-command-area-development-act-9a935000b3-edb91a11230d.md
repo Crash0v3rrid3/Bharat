@@ -487,10 +487,6 @@ CHAPTER – XIII
 
 46. Members of the Command Area Development Board and members of the staff of the Command Area Development Board Offices to be public servants.— Members of the Command Area Development Board and the members of the staff of the Command Area Development Board offices shall, while acting or purporting to act in pursuance of any of the provisions of this Act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 47
 
 47. Protection for acts done in good faith.— No suit, prosecution or other legal proceeding shall lie against the Government, the Command Area Development Board or any officer or servant of the Government or of the Command Area Development Board for anything which is in good faith done or purported or intended to be done in pursuance of this Act, or any rule made thereunder.

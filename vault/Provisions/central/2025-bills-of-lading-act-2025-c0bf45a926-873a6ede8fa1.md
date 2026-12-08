@@ -46,7 +46,3 @@ Provided that the master or other person so signing may exonerate himself in res
 (f) the reference made to the repealed Act under any other legislation, rule, order, or any other legal instrument and any such reference shall, in so far as it is not inconsistent with the provisions of this Act, be construed as a reference to this Act or its corresponding provisions.
 (3) Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 shall apply with regard to the effect of repeal. DR. RAJIV MANI, The above Bill has been passed by the HouseSse ocrf ePtaarrlyi atmo ethnet. Govt. of India. Dated the Chairman. Dated the President. LOADED BY THE MANAGER, GOVERNMENT OF INDIA PRESS, MINTO ROAD, NEW DELHI– AND PUBLISHED BY THE CONTROLLER OF PUBLICATIONS, DELHI–. GI(S )— - -.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

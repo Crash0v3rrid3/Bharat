@@ -397,10 +397,6 @@ Explanation.— For the purpose of this section,—
 
 60. Chairman, Directors and Officers, etc. to be public servants.— The Chairman, Directors and Officers and servants on deputation or of the Corporation, as the case may be, shall, while acting or purporting to act in pursuance of any of the provisions of this Act or rules or regulations made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Act 5 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 61
 
 61. Effect of provisions of Act inconsistent with other laws.— The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law.

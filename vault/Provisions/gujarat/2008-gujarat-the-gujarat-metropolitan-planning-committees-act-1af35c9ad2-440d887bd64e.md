@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) "Urban Development Authority" means an urban development authority constituted under sub-section (I) of section 22 of the Prc.JJdcat Gujarat Town Planning and Urban Development Act, 1976 for No.nor '-Ahmedabad, Surat. Vadodara and RaJkot_
 PART IV GUJARAT GOVERNMENT GAZETTE, £X., - - 19-
 
-**Citation candidates**
-
-- [[Statutes/gujarat/1993-gujarat-the-gujarat-panchayats-act-8f817a3d37-581242e994f3]]
-
 ## Provision 3
 
 3. Constitution of Metropolitan Planning Committee.—(1) The State Government shall, by notification in the Official Gazette constitute a Metropolitan Planning Committee in.every Metropolitan are< consisting of such number of persons not less than thirty and not more than foriy. five as it may determine.

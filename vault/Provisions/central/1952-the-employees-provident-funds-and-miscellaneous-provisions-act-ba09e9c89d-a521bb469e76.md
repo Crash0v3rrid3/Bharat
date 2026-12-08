@@ -311,11 +311,6 @@ Provided that nothing contained in the said Chapter shall operate to render inef
 Explanation.—In this sub-section and in section 17, “insurance fund” means any fund established by an employer under any scheme for providing benefits in the nature of life insurance to employees, whether linked to their deposits in provident fund or not, without payment by the employees of any separate contribution or premium in that behalf.
 (2) Without prejudice to the provisions of sub-section (1), if any amount is due from an employer whether in respect of the employee’s contribution (deducted from the wages of the employee) or the employer’s contribution, the amount so due shall be deemed to be the first charge on the assets of the establishment, and shall, notwithstanding anything contained in any other law for the time being in force, be paid in priority to all other debts.
 
-**Citation candidates**
-
-- [[Provisions/central/1909-the-presidency-towns-insolvency-act-377dcee92d-85508f08fb31#Provision 49]]
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 61]]
-
 ## Provision 12
 
 12. Employer not to reduce wages, etc.—No employer in relation to an establishment to which any Scheme or the Insurance Scheme applies shall, by reason only of his liability for the payment of any contribution to the Fund or the Insurance Fund or any charges under this Act or the Scheme or the Insurance Scheme, reduce, whether directly or indirectly, the wages of any employee to whom the Scheme or the Insurance Scheme applies or the total quantum of benefits in the nature of old age pension, gratuity Provident Fund or Life Insurance to which the employee is entitled under the terms of his employment, express or implied.
@@ -371,6 +366,10 @@ Explanation.—Forthe purposes of this section,—
 14B. Power to recover damages.—Where an employer makes default in the payment of any contribution to the Fund, the Pension Fund or the Insurance Fund or in the transfer of accumulations required to be transferred by him under sub-section (2) of section or sub-section (5) of section 17 or in the payment of any charges payable under any other provision of this Act or of any Scheme or Insurance Scheme or under any of the conditions specified under section 17, the Central Provident Fund Commissioner or such other officer as may be authorised by the Central Government, by notification in the Official Gazette, in this behalf may recover from the employer by way of penalty such damages, not exceedingthe amount of arrears, as may be specified in the Scheme:
 Provided that before levying and recovering such damages, the employer shall be given a reasonable opportunity of being heard:
 Provided further that the Central Board may reduce or waive the damages levied under this section in relation to an establishment which is a sick industrial company and in respect of which a scheme for rehabilitation has been sanctioned by the Board for Industrial and Financial Reconstruction established under section 4 of the Sick Industrial Companies (Special Provisions) Act, 1985,subject to such terms and conditions as may be specified in the Scheme.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/74cdd1146eeff834-c2445be5f129#Provision 4]]
 
 ## Provision 14C
 

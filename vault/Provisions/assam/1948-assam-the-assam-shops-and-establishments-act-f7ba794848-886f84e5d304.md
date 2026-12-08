@@ -56,10 +56,6 @@ Provided that, when there ~re conducted in an establishment for public entertain
 16. Inspection.—(J) The State l Government may, by notifica-tion, appoint such persons or such class of persons as it thinks fit to be Inspectors for the purposes of this Act within such local limits as it may assign to them resp('cthel y.
 (2) All Inspectors appojnted under sub.section (1) shall be deemed to be public serv-ants within the meaning of section 21 of the Indian Penal Code, 1860. Act XLV ef
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 17
 
 17. Powers o Inspectcrs.—S•,bject as may be prescribed, an Inspector. appointed under section 16 may, for the purposes of this Act and within the lcca limits for which he is aJ>point...d, at all reasonable tirnes enter into any place which 1s, or which he has reason to believe is, a shop or a commocial establi~hment or an.establishment for public entertainment or amusement, with such assis tants, being public servants, as may be prescribed, and make such examination of that place;; nd of any record, register or notice maintained theH in under the provisions of section 15 and may require such explanation of any su h record, register or notice as he may consider necessary for the purposes of this Act:

@@ -203,10 +203,6 @@ Explanation.— For the purpose of this sub-section "person" shall include the a
 (2) The opinion given by the Authority under sub-section (1) shall not be binding upon the State Government in formulating such policy or laws. 22(cid:9) THE KOLKATA GAZETTE, EXTRAORDINARY, OCTOBER 17, 2017(cid:9) PART III (Chapter V.— The Housing Industry Regulatory Authority.— Sections 34,35.)
 (3) The Authority shall take suitable measures for the promotion of advocacy, creating awareness and imparting training about laws relating to real estate sector and policies.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 34
 
 34. The functions of the Authority shall include — Authority. (a) to register and regulate real estate projects and real estate agents registered under this Act;
@@ -303,10 +299,6 @@ Provided that nothing contained in this clause shall apply to any employment und
 (d) enter into a contract of service with, or accept an appointment to a board of directors of, or accept an offer of employment with, an entity with which he had direct and significant official dealings during his term of office as such.
 (2) The Chairperson or Judicial Member or Technical or Administrative Member shall not communicate or reveal to any person any matter which has been brought under his consideration or known to him while acting as such.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 51
 
 51. Officer employ Appella Tribuna.—(1) The State Government shall provide the Appellate Tribunal with such e officers and employees as it may deem fit.
@@ -351,10 +343,6 @@ CHAPTER IX
 FINANCE, ACCOUNTS, AUDITS AND REPORTS
 70. The State Government may, after due appropriation made by State Legislature Government. by law in this behalf, make to the Authority, grants and loans of such sums of money as the State Government may think fit for being utilized for 'the purposes of this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 71
 
 71. (1) The State Government shall constitute a fund to be called the Housing Industry Regulatory Fund and there shall be credited thereto,—
@@ -398,8 +386,4 @@ Provided that the Authority shall, as far as practicable, be given an opportunit
 (a) the provisions of the said enactments shall apply in relation to any proceeding relating to any real estate project which commenced before this Act came into force unless otherwise agreed by the parties but this Act shall apply in relation to proceedings which commenced on or after this Act comes into force;
 (b) all rules made and notifications published, under the said enactment shall, to the extent to which they are not repugnant to this Act, be deemed respectively to have been made or issued under this Act. By order of the Governor,
 MADHUMATI MITRA, Secy. to the Govt. of West Bengal, Law Department.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

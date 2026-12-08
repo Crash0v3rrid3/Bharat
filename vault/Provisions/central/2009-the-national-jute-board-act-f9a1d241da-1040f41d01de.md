@@ -34,6 +34,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE NATIONAL JUTE BOARD
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation/central/bd59b2cd587e4d71-8135df172912#Provision 3]]
+
 ## Provision 3
 
 3. Constitution and incorporation of Board.—(1) With effect from the appointed day, the Central Government shall, by notification in the Official Gazette, constitute, for the purposes of this Act, a Board to be called the National Jute Board.
@@ -68,10 +72,6 @@ Explanation.—For the purpose of this clause, the expressions “medium enterpr
 (7) The Chairperson shall, in addition to presiding over the meetings of the Board, exercise and discharge such powers and duties of the Board as may be assigned to him by the Board and such other powers and duties as may be prescribed.
 (8) The Board shall elect from among its members a Vice-Chairperson who shall exercise such of the powers and perform such of the functions of the Chairperson as may be prescribed or as may be delegated to him by the Chairperson.
 (9) The Board shall meet at such times and places and shall observe such procedure in regard to the transaction of business at its meetings (including the quorum at meetings) as may be determined by regulations.
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 2]]
 
 ## Provision 4
 

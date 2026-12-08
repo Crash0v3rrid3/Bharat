@@ -159,11 +159,6 @@ Provided that the registered owner or the person having possession or control of
 (ii) the New Delhi Municipal Committee established under section 11 of the Punjab Municipal Act, 1911 (Punjab Act 3 of 1911), as extended to Delhi; and
 (iii) the Cantonment Board, Delhi, constituted under the Cantonments Act, 1924 (2 of 1924), for the performance of their respective functions under the said Acts and the payment shall be made in such proportion as may be prescribed.
 
-**Citation candidates**
-
-- [[Statutes/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e]]
-- [[Statutes/punjab/1911-punjab-the-punjab-municipal-act-22db1f5392-d986c4c800b6]]
-
 ## Provision 21
 
 21. Trial of offences.—No court inferior to that of a magistrate of the second class shall try an offence punishable under this Act.

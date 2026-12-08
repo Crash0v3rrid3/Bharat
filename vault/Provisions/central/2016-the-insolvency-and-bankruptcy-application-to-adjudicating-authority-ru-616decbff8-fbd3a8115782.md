@@ -316,7 +316,3 @@ SCHEDULE See sub-rule (3) of rule 10 S. No. Applicant Fee payable (in ₹) Appli
 2. Application by operational creditor 2000
 3. Application by corporate debtor 25000
 
-**Citation candidates**
-
-- [[Statutes/central/2016-the-insolvency-and-bankruptcy-code-5174089c1c-5dd0471f4d48]]
-

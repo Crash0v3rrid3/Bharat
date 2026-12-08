@@ -189,10 +189,6 @@ SCHEDULE III Securities and Exchange Board of India (Stock Brokers ***) Regulati
 (vi) activity such as underwriting and collection of deposits shall not be taken into account for the purpose of calculating the turnover;
 (c) after the expiry of five financial years from the date of initial registration as a stock-broker, he shall pay a sum of rupees five thousand for every block of five financial years commencing from the sixth financial year after the date of grant of initial registration to keep his registration in force.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-
 ## Provision 5
 
 5. (1) Every recognized stock exchange shall collect from every stock broker in cash segment, the fee payable under clause 3 in respect of—

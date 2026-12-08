@@ -189,9 +189,3 @@ Provided further that the Corporation may employ any such officer or employee in
 (b) affect any right, privilege, obligation or liability acquired accured or incurred under the substituted section; or
 (c) affect any penalty, forfeiture or punishment incurred in respect of any offence committed against substituted section; affect any investigation, legal proceedings or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment as aforesaid and any such investigation, legal proceedings or remedy may be instituted, continued or enforced, and any such privilege, forfeiture or punishment may be imposed as if this substitution has not been made.‖.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 107A]]
-- [[Statutes/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e]]
-- [[Statutes/chandigarh/1952-chandigarh-the-capital-of-punjab-development-and-regulation-act-04344ccbb5-95a167c6675a]]
-

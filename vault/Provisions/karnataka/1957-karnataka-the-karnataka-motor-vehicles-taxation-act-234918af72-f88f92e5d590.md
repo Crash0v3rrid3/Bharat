@@ -11,18 +11,26 @@ Original: [[Statutes/karnataka/1957-karnataka-the-karnataka-motor-vehicles-taxat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 5
+## Provision 3B
 
-5. Issue of taxation card.- (1) When the tax levied under section 3 in respect of a motor vehicle is paid, the taxation authority shall issue to the person paying the tax,—
-(a) a receipt in the prescribed form indicating therein the amount of tax paid; and
-(b) a taxation card in the prescribed form indicating therein the rate at which the tax is leviable and the period for which the tax has been paid:
-Provided that where a taxation card has already been issued in respect of a motor vehicle, the taxation authority shall, on payment of tax as aforesaid, cause to be made in the taxation card an entry of such payment and the period to which it relates.
-(2) No motor vehicle liable to tax under section 3, shall be held in the custody of any person unless the registered owner or person having possession or control of such vehicle has obtained a taxation card under sub-section (1) in respect of that vehicle.
-(3) No motor vehicle liable to tax under section 3 shall be used on any road or in a public place unless a valid taxation card obtained under sub-section (1) is carried in the vehicle.
+3B. Levy of Green Tax.- (1) There shall be levied and collected a cess called "green tax" in addition to the tax levied under this Act on the motor vehicles suitable for use on road as specified in column (2) of the table below at the rates specified in column (3) thereof for the purpose of implementation of various measures to control air pollution. TABLE Sl. Class and age of the vehicle Rate of cess No. in rupees 1 2 3 1 Non-transport vehicle completed 15 years from the date of its registration, at the time of renewal of certificate of registration as per sub-section (10), of section 41, of the Motor Vehicles Act, 1988,-
+(a) Two wheelers 250-00
+(b) Other than two wheelers 500-00 2 Transport vehicle completed 7 years from the date of 200-00 per its registration, at the time of renewal of fitness annum certificate as per section 56, of the Motor Vehicles Act, 1988,-
+(2) The provisions of the Act and the rules made thereunder excluding those relating to refund of tax shall, so far as may be, apply in relation to the levy, assessment and collection of the cess payable under sub-section (1), as they apply in relation to the levy, assessment and collection of motor vehicles tax under this Act.
+
+## Provision 4A
+
+4A. Rounding off of tax, etc.- The amount of tax (including tax payable in advance), penalty or any other amount payable and the amount of refund due, under this Act shall be rounded off to the nearest rupee and for this purpose, where such amount contains, a part of a rupee consisting of paise, then, if such part is fifty paise or more, it shall be increased to one rupee and if such part is less than fifty paise, it shall be ignored.
+
+## Provision 6
+
 6. Declaration by owner or person having possession of a vehicle.-
 (1) Every registered owner of, or person who has possession or control of, a motor vehicle liable to tax under this Act shall fill up and sign a declaration in the prescribed form, giving the prescribed particulars and shall deliver within the prescribed time the declaration to a taxation authority and shall pay to the said authority the tax which he is liable to pay in respect of such vehicle.
 (2) When a motor vehicle liable to tax under this Act is altered so as to render the registered owner or person who is in possession or control of such vehicle liable to the payment of an additional tax under section 8, such registered owner or person, as the case may be, shall fill up and sign an additional declaration in the prescribed form showing the nature of the alteration made and containing the prescribed particulars, and shall deliver such additional declaration together with the taxation card in respect of the motor vehicle to a taxation authority and shall pay to the taxation authority the additional tax payable under section 8. On receipt of such additional tax, the taxation authority shall issue to such owner or person a fresh taxation card in place of the original taxation card and shall cause an entry about such payment to be made in the taxation card.
 (3) Such owner or person shall, at the time of making payment of the tax under sub-section (1) or the additional tax under sub-section (2), produce before the taxation authority a valid certificate of insurance in respect of the vehicle complying with the requirements of Chapter VIII of the Motor Vehicles Act, 1939.
+
+## Provision 7
+
 7. Refund of tax.- (1) Where a tax on any motor vehicle has been paid for any period and it is proved to the satisfaction of the prescribed authority that the vehicle has not been used during the whole of that period, or a continuous part thereof, not being less than one calendar month, a refund shall be made of such portion of the tax and subject to such conditions as may be prescribed.
 (2) When a motor vehicle in respect of which the tax has been paid is altered in such manner as to cause it to become a vehicle in respect of which the tax is leviable at a lower rate, the person who has paid such tax shall be entitled on the production of a certificate signed by a registering authority stating that the vehicle had been so altered to a refund of a sum equal to the difference between the amount which would be refundable to him in accordance with the provisions of sub-section (1), on the surrender of the taxation card and the amount of the tax leviable on such vehicle at the lower rate.
 (3) Notwithstanding anything contained in sub-sections (1) and (2), where tax has been paid under sub-section (3) of section 4, the registered owner who has paid such tax shall be entitled to a refund of tax at the rate specified in Part C, Part CC, Part C1, Part C2, Part C3, Part C4 and Part C5 as the case may be of the schedule in the case of,—
@@ -33,11 +41,22 @@ Provided that in the case of removal of vehicle outside the State of Karnataka o
 (5) Notwithstanding anything contained in this Act and the Rules made thereunder, no refund of tax shall be allowed in respect of vehicles classified as Vintage or Classic cars where the tax is paid for the life time of the vehicle as per sub-section (1) of Section 3 of the Act, either on removal of the vehicle to any other State on transfer of ownership or on change of address or on the cancellation of registration.
 (6) Notwithstanding any order or direction contained in any judgment, decree or order of any Court, Tribunal or other authority, no refund of tax shall be allowed in respect of Motor Vehicles on which tax is levied or deemed to have been levied and collected under the fifth proviso to section 3 of the principal Act before the commencement of the Karnataka Motor Vehicles Taxation (Second Amendment) Act, 2007.
 Explanation.—For the purpose of this section tax includes surcharge and additional surcharge payable under sections 3A and 3B.
-8. Payment of additional tax.- When any motor vehicle in respect of which a tax has been paid is altered or proposed to be used in such a manner as to cause the vehicle to become a vehicle in respect of which a higher rate of tax is payable, the registered owner or person who is in possession or control of such vehicle shall pay an additional tax of a sum which is equal to the difference between the tax already paid and the tax which is payable in respect of such vehicle for the period for which the higher rate of tax is payable in consequence of its being altered or so proposed to be used and the taxation authority shall not grant a fresh taxation card in respect of such vehicle so altered or proposed to be so used until such amount of tax has been paid.
+
+## Provision 8A
+
 8A. Collection of tax escaping payment.- If at any time it is found that the amount of tax paid for any period in respect of any motor vehicle falls short of the tax payable under this Act, then, notwithstanding any incorrect entry or the absence of any entry in the certificate of registration relating to the motor vehicle regarding the tax payable in respect of such vehicle or the issue of a taxation card or an entry having been made in such taxation card regarding the payment of tax for such period, the taxation authority may, after notice to the registered owner or person having possession or control of the motor vehicle and giving him an opportunity of being heard recover the difference between the tax so paid and the tax payable by such owner or person.
+
+## Provision 8B
+
 8B. Further Additional Tax for misuse of Motor Vehicle.- When any motor vehicle in respect of which tax has been paid is misused or used not in accordance with the purpose for which the vehicle is registered or the permit is granted or is used in such manner as to cause the vehicle to become a vehicle in respect of which a higher rate of tax is payable, the registered owner or person who is in possession or control of such vehicle, shall for such misuse other than the one under sub-section (4) of section 3, pay a further additional tax of a sum which is equal to double the difference between the tax already paid and the tax which is payable in respect of such vehicle for the period for which the higher rate of tax is payable in consequence of its being misused or used not in accordance with the purpose for which the vehicle is registered or the permit is granted.
+
+## Provision 9
+
 9. Liability to pay arrears of tax.- (1) If the tax leviable in respect of any motor vehicle remains unpaid by any person liable for the payment thereof and such person before having paid the tax has transferred the ownership of such vehicle or has ceased to be in possession or control of such vehicle, the person to whom the ownership of the vehicle has been transferred or the person who has possession or control of such vehicle shall be liable to pay the said tax to the taxation authority.
 (2) Nothing contained in this section shall be deemed to affect the liability of the person, who has transferred the ownership or has ceased to be in possession or control of the vehicle, to pay the said tax.
+
+## Provision 10
+
 10. Levy of tax, etc., in the case of fleet owner.- Notwithstanding anything contained in sections 3, 6 and 7 a tax shall be levied on the gross revenue from fares and freights of Public Service Vehicles owned by a fleet owner at the rates of,-
 (i) five percentum in respect of public service vehicles referred to in the explanation to clause (aa) of sub-section (1) of section 2 operating within the limits of a city and within the radius of twenty five kilometers from the limits of the city as defined in clause (4) of section 2 of the Karnataka Municipal Corporations Act, 1976, (Karnataka Act 14 of 1976); and
 (ii) five per centum in other cases.
@@ -55,12 +74,14 @@ Provided that the fleet owner shall be entitled to a proportionate reduction in 
 Explanation: For the purpose of this section, gross revenue from fares and freights shall not include the amount reimbursed by the Government in respect of concessional passes issued by the Fleet Owner. 10-A. Levy of cess in the case of fleet owner.- (1) There shall be levied and collected by way of cess, at the rate of eleven percentum of the tax levied under section 10 on public service vehicles owned by fleet owner, of which ten percentum shall be for the purpose of various infrastructure projects across the State, equity investment in Bangalore Mass Rapid Transit Limited, Mukhya Manthri Grameena Rasthe Abhivruddhi Nidhi in the proportion of 57:28:15 respectively and one percentum for the purpose of Urban Transport Fund.
 (2) The cess levied under sub-section (1) shall be in addition to any tax levied under section 10.
 (3) The provisions of the Act and the rules made thereunder including those relating to refund or exemption from tax shall, so far as may be, apply in relation to the levy, assessment and collection of the cess payable under sub-section (1), as they apply in relation to the levy, assessment and collection of motor vehicles tax levied under section 10
+
+## Provision 10AA
+
 10AA. Tax free taxation card.- Notwithstanding anything contained in the preceding sections, a motor vehicle exempted from tax x x x under section 16, shall carry in the vehicle a tax free taxation card, obtained from a taxation authority on payment of the prescribed fee.
+
+## Provision 11
+
 11. Power of an officer of Police or the Motor Vehicles Department to stop a motor vehicle.- Any Police Officer or officer of the Motor Vehicles Department, in uniform, not below such rank as may be prescribed by the State Government in this behalf, may require the driver of any motor vehicle in any public place to stop such vehicle and cause it to remain stationary so long as may reasonably be necessary for the purpose of satisfying himself that the amount of the tax due in accordance with the provisions of this Act in respect of such vehicle has been paid.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1977-karnataka-the-karnataka-municipal-corporations-act-2f8f025c8f-af000a1e328c]]
 
 ## Provision 11A
 
@@ -70,83 +91,109 @@ Explanation: For the purpose of this section, gross revenue from fares and freig
 (2) If the tax due in respect of the vehicle seized and detained under sub-section (1), is not paid within thirty days from the date of such seizure and detention, the officer empowered by the State Government may, after giving a notice in writing to the registered owner and the person who had the possession or control of the vehicle immediately before such seizure and detention, and considering their objections, if any, recover the tax due by sale of such vehicle in the manner prescribed:
 Provided that the vehicle shall not be sold if the tax due is paid at any time before sale.
 
-## Provision 1
+## Provision 12A
 
-1. Inserted by Act 8 of 1987 & omitted by Act 10 of 1991 w.e.f. 1.4.1991. icabs;— aving a floor area not exceeding six quare meters for every square meter 750.00 aving a floor area exceeding six square eters for every square meter 700.00
-1. Sub-Item (4) inserted by Act 7 of 1995 w.e.f. 1.4.1995. R. ACT 35 Motor Vehicles Taxation 64
-2. Substituted by Act 5 of 1999 w.e.f. 1.4.1999 & again Substituted by Act 4 of 2002 w.e.f. 1.4.2002.
-3. Substituted by Act 4 of 2002 w.e.f. 1.4.2002.
-4. Substituted by Act 18 of 2014 w.e.f. 1.3.2014. Motor vehicles (contract carriages) plying for hire or reward and constructed or adopted to carry more than 12 passengers (excluding-driver and conductor/ attendant) XXX and complying with 1500.00 rule 151(2) of the Karnataka Motor Vehicles Rules, 1989, for every passenger
-1. Deemed always to have been omitted by Act 8 of 2007 w.e.f.
-1. 1.1958.
-2. Substituted by Act 8 of 2007 w.e.f. 1.4.2007.
-3. Substituted by Ac t 8 of 2016 w.e.f. 1.4.2016. Motor vehicles( contract carriages) plying for hire or reward and constructed or adopted to carry more than 12 passengers (excluding-driver and conductor/ attendant) other than those liable to be taxed under item 5(a) (i) for every passenger
-1. Substituted by Act 8 of 2007 w.e.f. 1.1.1958. 2500-00
-2. Substituted by Act 8 of 2007 w.e.f. 1.4.2007.
-1. Sub-item (a) substituted by Act 9 of 2003 w.e.f. 1.4.2003. Motor vehicles plying for hire or reward constructed or 1500.00 adapted to carry more than 12 passengers (excluding driver and conductor/ attendant) and complying with rule 151(2) of the Karnataka Motor Vehicles Rules, 1989 and covered by special permit issued under section 88 (8) of the Motor Vehicles Act,
-1. Sub-Item (5) substituted by Act 8 of 1997 w.e.f. 1.4.1997.
-2. Substituted by Act 8 of 2007 w.e.f. 1.4.2007 and again substituted by Act 7 of 2010 w.e.f.1.4.2010.
-3. Substituted by Ac t 8 of 2016 w.e.f. 1.4.2016. Motor vehicles (Luxury buses), plying for hire or rd, constructed or adapted to carry more than e passengers (excluding driver and conductor/ dant) and complying with rule 128 of Central Motor les Rules, 1989 or Motor Vehicles with pemits 642 Motor Vehicles Taxation 1957: KAR. ACT 35 granted under the Motor Vehicles (All India Permit for Tourist-Transport Operators) Rules 1993, plying hire or reward permitted to carry more than twelve passengers (excluding Driver and Conductor or Attendent) For every passenger 3500.00
-(b) X X X 7 (a) Campers van used for hire or reward based on floor 4700.00 area for every square meter
-(b) Motor vehicles registered as sleeper coaches and permitted to carry more than 12 passengers (excluding the driver and conductor or attendant) for every sleeper which the vehicle is permitted to carry - 3000.00
+12A. Trial of offences.- No court inferior to that of a Metropolitan Magistrate or a Judicial Magistrate of the First Class shall try an offence punishable under this Act or any rule made thereunder.
 
-## Provision 8
+## Provision 12B
 
-8. Omni buses and private service vehicles:—
-(a) x x x
-(b) Having floor area exceeding 5 square metres, but not exceeding 6 square metres, for every square metre 800.00
-(c) Having floor area exceeding 6 square metres but not exceeding 9 square metres, for every square metre 850.00
-(d) Having floor area exceeding 9 square metres but not exceeding 12 square metres, for every square metre 950.00
-(e) Having floor area exceeding 12 square metres, for every square metre 1100.00 1957: KAR. ACT 35 Motor Vehicles Taxation
-(f) (i) Owned by schools and exclusively used for conveyance of school children and staff of such schools, for every square metre of floor area 20.00
-(ii) Owned by other Educational Institutions and exclusively used for conveyance of students and staff of such institutions, for every square metre of floor area 80.00
-(iii) Owned by the Driving Training Schools, and exclusively used for Driving Training, for every square metre of floor area. 200.00
-(iv) Omni buses owned by religious or charitable institutions for imparting moral, spiritual education or used for charitable purpose, and registered and recognised as such by Endowment Commissioner or Charity Commissioner or approved by the Government of Karnataka, for every square metre of floor area. 150.00
-8A. Omini Buses and Private Service Vehicles held under lease agreement with industrial undertakings or companies for the purposes of providing transport conveyance to their employees from residence to factories/ companies vice-versa and such industrial undertakings or companies being holder of permit of such vehicles.
-(a) Having floor area exceeding 5 square metres but 1650-00 not exceeding 6 square metres, for every square metre.
-(b) Having floor area exceeding 6 square metres but not exceeding 9 square metres, for every square 1800-00 metre
-(c) Having floor area exceeding 9 square metres but 1950-00 not exceeding 12 square metres, for every square metre
-(d) Having floor area exceeding 12 square metres, for 644 Motor Vehicles Taxation 1957: KAR. ACT 35 every square metre 2250-00
-9. Ambulance or Hearse van used for hire or reward 250.00
-10. Motor Vehicles not themselves constructed to carry any load (other than water, fuel, accumu-lators and other equipment used for the purpose of propulsion, loose tools and loose equipment) used for haulage solely and weighing together with the largest number or trailers proposed to be drawn in weight laden,-
-(a) Not exceeding 3000 kgs. 195.00
-(b) Exceeding 3000 kgs. but not exceeding 5000 kgs. 360.00
-(c) Exceeding 5000 kgs. but not exceeding 7000 kgs. 780.00
-(d) Exceeding 7000 kgs. but not exceeding 9000 kgs. 1365.00
-(e) Exceeding 9000 kgs. but not exceeding 12000 kgs. 1625.00
-(f) Exceeding 12,000 kgs. but not exceeding 15,000 kgs. 1,785.00
-(g) Exceeding 15,000 kgs. 2300.00 plus Rs. 75 for every 250 kgs. or part thereof in excess of 15,000 kgs.
-11. XXX
+12B. Composition of offences.- The prescribed officer may accept, in the prescribed manner, from any person who has committed or is reasonably suspected of having committed an offence punishable under sub-sections (1) and (3) of section 12 such sum of money as may be prescribed, by way of composition of the offence which such person has committed or is reasonably suspected of having committed and on the payment of such sum of money to the prescribed officer such person, if in custody, shall be set at liberty and no further proceedings shall be taken against such person with reference to the same act.
 
-## Provision 15A
+## Provision 13
 
-15A. Imported cars of the year 1981 and later models manufactured or assembled outside India and owned by the persons other than companies, in weight unladen,—
-(a) Not exceeding 1500 kgs. 1000.00
-(b) Exceeding 1500 kgs. but not exceeding 2000 kgs. 1060.00
-(c) Exceeding 2000 kgs. but not exceeding 3000 kgs. 1220.00
-(d) Exceeding 3000 kgs. but not exceeding 4000 kgs. 1420.00
-(e) Exceeding 4000 kgs. but not exceeding 5000 kgs. 1620.00
-(f) Exceeding 5000 kgs. 1820.00
-(c) Additional Tax Payable in respect of 46 Motor Vehicles Taxation 1957: KAR. ACT 35 such vehicles used for drawing trailers 50.00
+13. Tax leviable as arrear of land revenue.- Any tax due under this Act shall be leviable as an arrear of land revenue. The motor vehicle in respect of which the tax is due or its accessories may be distrained or sold, whether or not such vehicle or accessories are in the possession or control of the person liable to pay the tax.
 
-## Provision 15
+## Provision 14
 
-15. More than 15 years. 300.00 50.00 50.00 Note:— In respect of vehicles for which the tax due prior to the First day of April, 1990 but has not been paid, such tax shall be collected at the rates existing prior to the First day of April, 1990. PART—A3 See Section 3(1) Item No. Class of Vehicles Life time tax
-1. Vintage Car x x x 500.00
-2. Classic Car x x x 1000.00 PART-A4 Lifetime tax for three wheeler Auto rickshaw carrying passengers (3+1) and goods carrier having Gross Vehicle Weight not exceeding 1500 Kgs. either used for hire or reward or not. Item Class of Vehicle Rate of Tax in No. rupees 1 2 3 A At the time of registration of new vehicle 2500-00 B If the vehicle is already registered and its age from the month of registration is;
-(i) Not more than 2 years 2400-00
-(ii) more than 2 years but not more than 3 years 2300-00
-(iii) more than 3 years but not more than 4 years 2 2 0 0 - 00
-(iv) more than 4 years but not more than 5 years 2100-00
-(v) more than 5 years but not more than 6 years 2 0 0 0 - 0 0
-(vi) more than 6 years but not more than 7 years 1900-00
-(vii) more than 7 years but not more than 8 years 1 8 0 0 - 0 0 1957: KAR. ACT 35 Motor Vehicles Taxation 6
-(viii) more than 8 years but not more than 9 years 1 7 0 0 - 0 0
-(ix) more than 9 years but not more than 10 years 1 6 0 0 - 0 0
-(x) more than 10 years 1500-00" 654 Motor Vehicles Taxation 1957: KAR. ACT 35 Part A 5 {See Section 3(1)} Lifetime Tax for Motor cars, Jeeps, Omni Buses and Private Service Vehicles. At the time of 13 % of 14 % of the 17% of the 18% of the 4% of the A Registration of New cost of the cost of the cost of the cost of the cost of the Vehicle Vehicle Vehicle Vehicle Vehicle Vehicle If the vehicle is already Percentage Percentage Percentage of Percentag Percentage registered and its age of the Life of the Life the Life Time e of the of the Life from the month of Time Tax Time Tax Tax levied Life Time Time Tax B Registration is: levied under levied under under Tax levied levied Clause A Clause A Clause A under under Clause A Clause A Not more than 2 years 1 93% 93% 93% 93% 93% More than 2 Years but 2 87% 87% 87% 87% 87% not more than 3 Years More than 3 Years but 3 81% 81% 81% 81% 81% not more than 4 Years More than 4 Years but 4 75% 75% 75% 75% 75% not more than 5 Years More than 5 Years but 5 69% 69% 69% 69% 69% not more than 6 Years More than 6 Years but 6 64% 64% 64% 64% 64% not more than 7 Years More than 7 Years but 7 59% 59% 59% 59% 59% not more than 8 Years 8 More than 8 Years but 54% 54% 54% 54% 54% 1957: KAR. ACT 35 Motor Vehicles Taxation 655 not more than 9 Years More than 9 Years but 9 not more than 10 49% 49% 49% 49% 49% Years More than 10 Years 10 but not more than 11 45% 45% 45% 45% 45% Years More than 11 Years 11 but not more than 12 41% 41% 41% 41% 41% Years More than 12 Years 12 but not more than 13 37% 37% 37% 37% 37% Years More than 13 Years 13 but not more than 14 33% 33% 33% 33% 33% Years More than 14 Years 14 but not more than 15 29% 29% 29% 29% 29% Years 15 More than 15 years 25% 25% 25% 25% 25% Notes: 1 In respect of vehicles for which life time tax was due prior to the 1st day of April 2010, but has not been paid,such tax shall be collected at the rates prevailing prior to such day along with the penalty due,if 2 Purchase Invoice shall be produced in respect of vehicles which are registered on or after 1st day of April 2007. 3.Cost of the vehicle in relation to a motor vehicle means –
-(a) In respect of a vehicle manufactured in India, cost of the vehicle as per the purchase invoice issued either by the manufacturer or by the dealer of the vehicle including the excise duty, sales tax, surcharge or cess, entry tax etc., as payable in the State of Karnataka; and
-(b) In respect of an imported motor vehicle, irrespective of its place of manufacture, the total cost incurred in importing the vehicle, that is to say, the value of the motor vehicle as endorsed in the Bill of Entry or such other document and assessed as such under the Customs Act. 1962, together with the Customs Duty levied, freight charges incurred and other taxes levied thereupon including additional duty/penalty levied if any, by the Customs Department or any other Department. 656 Motor Vehicles Taxation 1957: KAR. ACT 35 PART A6 See Section 3(1) Life time tax for goods vehicles having gross vehicle weight exceeding 1,500 Kgs. But not exceeding 5,500 Kgs. In weight laden, whether used for hire or reward or not. 1 2 3 4 A At the time of Registration of New 10,000 15,000 20,000 Vehicle B If the vehicle is already registered and its age from the month of Registration is: 1 Not more than 2 years 9,300 13,950 18,600 2 More than 2 Years but not more than 8,700 13,050 17,400 3 Years 3 More than 3 Years but not more than 8,100 12,150 16,200 4 Years 4 More than 4 Years but not more than 7,500 11,250 15,000 5 Years 5 More than 5 Years but not more than 6,900 10,350 13,800 6 Years 6 More than 6 Years but not more than 6,400 9,600 12,800 7 Years 7 More than 7 Years but not more than 5,900 8,850 11,800 8 Years 8 More than 8 Years but not more than 5,400 8,100 10,800 9 Years 9 More than 9 Years but not more than 4,900 7,350 9,800 10 Years 10 More than 10 Years but not more 4,500 6,750 9,000 than 11 Years 11 More than 11 Years but not more 4,100 6,150 8,200 than 12 Years 1957: KAR. ACT 35 Motor Vehicles Taxation 657 1 2 3 4 12 More than 12 Years but not more 3,700 5,550 7,400 than 13 Years 13 More than 13 Years but not more 3,300 4,950 6,600 than 14 Years 14 More than 14 Years but not more 2,900 4,350 5,800 than 15 Years 15 More than 15 years 2,500 3,750 5,000 Notes:
-1. In respect of vehicles for which tax was due prior to the 1st day of April, 2010, but has not been paid, such tax shall be collected at the rates prevailing prior to such day along with the penalty due,if any. 658 Motor Vehicles Taxation 1957: KAR. ACT 35 Part A7 See Section 3(1) Lifetime Tax for Construction Equipment Vehicles (As defined under Rule 2(ca) of the Control Motor Vehicle Rules, 1989 ) And vehicles fitted with Air Compressor and Generators Sl Class of vehicles Percentage of tax No levied A At the time of Registration of New 6 percent of the cost of Vehicles the vehicle B If the vehicle is already registered and its Percentage of the Life age from the month of Registration is: Time Tax levied under Clause A 1 Not more than 2 years 93% More than 2 Years but not more than 3 2 87% Years More than 3 Years but not more than 4 3 81% Years More than 4 Years but not more than 5 4 75% Years More than 5 Years but not more than 6 5 69% Years More than 6 Years but not more than 7 6 64% Years More than 7 Years but not more than 8 7 59% Years More than 8 Years but not more than 9 8 54% Years More than 9 Years but not more than 10 9 49% Years More than 10 Years but not more than 11 10 45% Years More than 11 Years but not more than 12 11 41% Years More than 12 Years but not more than 13 12 37% Years 1957: KAR. ACT 35 Motor Vehicles Taxation 659 More than 13 Years but not more than 14 13 33% Years More than 14 Years but not more than 15 14 29% Years 15 More than 15 years 25% Notes
-1. In respect of vehicles for which tax was due prior to the 1st day of April, 2010, but has not been paid,such tax shall be collected at the rates prevailing prior to such day along with the penalty due, if any.
-2. Purchase Invoice shall be produced in respect of vehicles which are registered on or after 1st day of April 2007.
+14. Transport vehicle permit to be ineffective if tax not paid.-Notwithstanding the provisions of the Motor Vehicles Act, 1939 (Central Act IV of 1939), if the tax or the instalment due in respect of a transport vehicle is not paid within the prescribed period the validity of the permit for the vehicle shall become ineffective from the date of expiry of the said period until such time as the tax is actually paid.
+
+## Provision 16A
+
+16A. Composition of tax.- (1) Notwithstanding anything contained in section 3, any person liable to pay tax on any motor vehicle under this Act, may at his option, instead of paying tax under the said section, pay such tax by way of composite amount, in respect of such class or classes of motor vehicles, as may be specified by the State Government, by notification, from time to time, subject to such conditions or restrictions as may be specified therein.
+(2) Every notification issued under sub-section (1) shall be laid before each House of the State Legislature in the manner specified in sub-section
+(2) of section 16.
+CHAPTER III
+MISCELLANEOUS
+
+## Provision 17
+
+17. Crediting of the proceeds of taxes.- All taxes collected under this Act shall be credited to such Head in the State Accounts as the State Government may by order specify.
+17A. x x x
+
+## Provision 18
+
+18. Utilisation of the proceeds of taxes.- The Head of State Accounts specified under section 17, shall be debited under the order of the State Government, with the following charges, that is to say:-
+(i) such amount as the Government may, by order determine on account of the expenses incurred in giving effect to the provisions of this Act;
+(ii) payments made to local authorities under section 20; and
+(iii) allotments made by the Government for such other purposes as may be consistent with, or necessary for, the more efficient administration of this Act.
+
+## Provision 19
+
+19. Local authorities not to levy tax or tolls.- Notwithstanding anything contained in any other law for the time being in force, no local authority shall levy a tax or toll on any motor vehicle registered in the State of Karnataka or in any other State in India or in any Union Territory in India, and any law authorising any such levy shall cease to be in force.
+Explanation.—For the purposes of this section ‘tax’ means the tax referred to in Entries 52 and 57 of List II of the Seventh Schedule to the Constitution of India.
+
+## Provision 20
+
+20. Assignment of proceeds of the tax.- (1) From the proceeds of the tax collected under this Act every year and subject to such conditions as the State Government may specify,-
+(i) there shall be paid to each local authority, which prior to the commencement of this Act was being paid any amount under section 22 of the Mysore Motor Vehicles Taxation and Tolls Act, 1951, or section 9 of the Bombay Motor Vehicles Tax Act, 1935, or section 10 of the Madras Motor Vehicles Taxation Act, 1931, or section 10 of the Coorg Motor Vehicles Taxation Act, 1932, a sum equivalent to the said amount, every year;
+(ii) there shall be paid annually to each local authority which at the commencement of this Act was levying tax or toll or both under any law on motor vehicles, a sum equivalent to the average annual income derived by such local authority during the three years ending on the 31st day of March 1957, from such tax or toll or both, as the case may be.
+(2) All sums payable to local authorities under this section shall be expenditure charged on the Consolidated Fund of the State.
+
+## Provision 21
+
+21. Protection for bona fide acts.- No suit, prosecution, or other legal proceeding shall lie against any person for anything in good faith done or intended to be done under this Act.
+
+## Provision 22
+
+22. Power to make rules.- (1) The State Government may, subject to the condition of previous publication, by notification, make rules for carrying out the purposes of this Act.
+(2) In particular and without prejudice to the generality of the foregoing power, the State Government may make rules for all or any of the following purposes, viz.,
+(a) to prescribe the manner in which the tax shall be paid;
+(b) to prescribe the form of any taxation card;
+(bb) to prescribe the manner and procedure in respect of sale of vehicle for recovery of tax under sub-section (2) of section 11A;
+(c) to prescribe the authority to which, the time within which and the manner in which an appeal may be made under section 15, the fees to be paid in respect of such appeal and the conduct and hearing of such appeal;
+(d) to prescribe the conditions in which duplicate taxation cards may be granted and the fee payable for such grant.
+(3) Any rule made under this section may provide that a breach thereof shall, on conviction, be punishable with fine which may extend to fifty rupees.
+(4) All rules made under this Act shall be laid, as soon as may be, after they are made, before the State Legislative Assembly while it is in session for a total period of thirty days which may be comprised in one session or in two or more Sessions and if, before the expiry of the said period, the State Legislative Assembly makes any modification in the rules or directs that any rule shall not have effect, the rules shall thereafter have effect, only in such modified form or be of no effect, as the case may be.
+
+## Provision 23
+
+23. Repeal and saving.- The Mysore Motor Vehicles Taxation and Tolls Act, 1951 ( Karnataka Act XII of 1951), as in force in the Mysore Area, the Madras Motor Vehicles Taxation Act, 1931 (Madras Act III of 1931), as in force in the Mangalore and Kollegal Area, the Bombay Motor Vehicles Tax Act, 1935 (Bombay Act XXXIV of 1935), as in force in the Belgaum Area, the Hyderabad Motor Vehicles Taxation Act, 1955 (Hyderabad Act VI of 1955), as in force in the Gulbarga Area, the Coorg Motor Vehicles Taxation Act, 1932 (Coorg Act I of 1932), as in force in the Coorg District, the Madras Motor Vehicles Taxation of Passengers and Goods Act, 1952 (Madras Act XVI of 1952), as in force in the Mangalore and Kollegal Area and the Madras Motor Vehicles Taxation of Passengers and Goods Act, 1952 (Madras Act XVI of 1952) as in force in the Bellary District are hereby repealed:
+Provided that such repeal shall not affect,—
+(a) the previous operation of the said enactments or anything duly done or suffered thereunder; or
+(b) any right, privilege, obligation or liability acquired, accrued or incurred under the said enactments; or
+(c) any penalty, forfeiture or punishment incurred in respect of any offence committed against the said enactments; or
+(d) any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, forfeiture or punishment as aforesaid; and any such investigation, legal proceeding or remedy may be instituted, continued or enforced, and any such penalty, forfeiture or punishment may be imposed as if this Act had not been passed:
+Provided further that any tax token or tax license issued under any of the repealed enactments shall continue to be valid for the period for which such token or license has been issued as if it were a tax license issued under this Act. 638 Motor Vehicles Taxation 1957: KAR. ACT 35
+SCHEDULE PART ‘A’ See Section 3(1) Item No. Class of vehicles Quarterly tax for vehicles fitted with pneumatic tyres 1 2 3 Rs.Ps
+1. Motor Cycles (including Motor Scooters and Cycles with attachment of propelling the same by mechanical power) owned by Central Government Employees or Defence Personnel or employees of public sector undertakings owned by Government of India including nationalised banks which are brought with them to the State of Karnataka on transfer for which lifetime tax, or tax quarterly or annually, as the case may be, has already been paid in other states or union territories 125.00
+2. Invalid carriages 10.00
+3. Goods Vehicles including mobile canteen, mobile library van, mobile workshop, mobile clinic, X-Ray van, Cash van
+(1) Vehicles in weight laden:-
+(a) XXX
+(b) XXX
+(c) Exceeding 5500 kgs. but not exceeding 12000 kgs. 1800-00
+(d) Exceeding 12000 kgs. but not exceeding 15000 kgs. 2200-00
+(e) Exceeding 15000 kgs 2200-00" plus Rs. 75-00 for every 250 kgs or part thereof in excess of 15000 Kgs 1957: KAR. ACT 35 Motor Vehicles Taxation 639
+(2) Additional tax payable in respect of goods vehicles specified in paragraph (1) used for drawing trailers for each trailer in weight laden,— for every 1000 Kgs. or part thereof - Rs. 100-00
+Provided that two or more goods vehicles shall not be chargeable under this item in respect of the same trailer.
+3A. Multiaxled Goods Vehicles other than articulated vehicles for which tax is levied under item No. 10 having weight laden exceeding 15000 kgs. 2200.00 plus Rs.75-00 for every 250 kgs. or part thereof in excess of 15000 kgs.
+4. Motor Vehicles other than those mentioned in item 5, 6, 7, 8 and 9 plying for hire and used for Transport of passengers.
+(1) Vehicles permitted to carry excluding driver),—
+(a) xxx
+(b)Motor Cabs other than those liable to be taxed in clause (c) for every passenger 100.00
+(c) Motor cabs registered outside the State and covered with a permit issued under sub-section (9) of section 88 of the Motor Vehicles Act, 1988 (Central Act 59 of 1988) for every passanger 500.00
+(d) x x x
+(e) x x x Motor Vehicles Taxation 1957: KAR. ACT 35
+1. Substituted by Act 12 of 1993 w.e.f. 1.4.1993.
+2. Sub-items (a) (d) and (e) omitted by Act 7 of 1995 w.e.f. 1.4.1995..
+3. Clause (b) and (c) substituted by Act 6 of 2000 w.e.f. 1.4.2000.
+4. Substituted by Act 18 of 2014 w.e.f. 1.3.2014.
+5. Inserted by Act 18 of 2014 w.e.f. 1.3.2014. a) Vehicles permitted to carry more than 12 engers (other than the driver and uctor) and plying exclusively on routes in the limits of cities and towns notified e Government, for every passenger h the vehicle is permitted to carry. 450.00
+1. Inserted by Act 12 of 1993 w.e.f. 1.4.1993 and renumbered as clause (a) by Act 7 of 2001 w.e.f. 1.4.2001
+2. Substituted by Act 7 of 2001 w.e.f. 1.4.2001.
+3. Substituted by Ac t 8 of 2016 w.e.f. 1.4.2016. For every standing passenger, ich the vehicle is permitted to carry Rs. 100.00
+1. Inserted by Act 7 of 2001 w.e.f. 1.4.2001. icles permitted to carry more 12 passengers (other than Driver and Conductor), or every seated passenger, which the ehicle is permitted to carry 900.00 or every standing passenger which the ehicle is permitted to carry 100.00
+1. Substituted by Act 12 of 1993 w.e.f. 1.4.1993.
+2. Substituted by Act 7 of 2001 w.e.f. 1.4.2001 & again substituted by Act 4 of 2002 w.e.f. 1.4.2002. and again substituted by Act 7 of 2010 w.e.f.1.4.2010.
+3. Substituted by Ac t 8 of 2016 w.e.f. 1.4.2016. x x
 

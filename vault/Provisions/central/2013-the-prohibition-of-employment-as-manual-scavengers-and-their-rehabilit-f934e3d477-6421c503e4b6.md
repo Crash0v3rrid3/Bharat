@@ -50,11 +50,6 @@ Explanation.—For the purpose of this clause,—
 (2) Words and expressions used and not defined in this Act, but defined in the Cantonments Act, 2006 (41 of 2006), shall have the same meanings respectively assigned to them in that Act.
 (3) The reference to a Municipality under Chapters IV to VIII of this Act shall include a reference to, as the case may be, the Cantonment Board or the railway authority, in respect of areas included within the jurisdiction of the Cantonment Board and the railway land, respectively.
 
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 10]]
-
 ## Provision 3
 
 3. Act to have overriding effect.—The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in the Employment of Manual Scavengers and Construction of Dry Latrines (Prohibition) Act, 1993 ( 46 of 1993) or in any other law, or in any instrument having effect by virtue of any other law.

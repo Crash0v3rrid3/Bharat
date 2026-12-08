@@ -48,12 +48,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (z) "UGC" means the University Grants Commission, established under section 4 of the University Grants Commission Act, 1956 (Central Act No. 3 of 1956); and
 (za) "University" means the Dr. K. N.Modi University, Newai (Tonk).
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 3]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-- [[Provisions/central/1985-the-indira-gandhi-national-open-university-act-3dac3b2122-8984c5d6df0f#Provision 28]]
-
 ## Provision 3
 
 3. Incorporation.–(1) The first Chairperson and the first President of the University and the first members of the Board of Management and the Academic Council and all persons who may hereafter become such officers or members, so long as they continue to hold such office or membership, are hereby constituted a body corporate by the name of the Dr. K. N. Modi University, Newai (Tonk).
@@ -124,6 +118,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 10. Application of General Fund.–The General Fund shall be utilized for meeting all expenses, recurring or non-recurring in connection with the affairs of the University:
 Provided that no expenditure shall be incurred by the University in excess of the limits for total recurring expenditure and total non-recurring expenditure for the year, as may be fixed by the Board of Management, without the prior approval of the Board of Management.
+
+## Provision 11
+
 11. Officers of the University.-The following shall be the officers of the University, namely:-
 (i) the Chairperson;
 (ii) the President;
@@ -354,6 +351,9 @@ Provided that if, for any reason whatsoever, the University is unable to finally
 ## Provision 36
 
 36. Convocation.–The convocation of the University shall be held in every academic year in the manner as may be prescribed by the Statutes for conferring degrees, diplomas or for any other purpose.
+
+## Provision 37
+
 37. Accreditation of the University.- The University shall obtain accreditation from the NAAC, as per the norms of the NAAC and inform the State Government and such other regulating bodies which are connected with the courses taken up by the University about the grade provided by the NAAC to the University. The University shall get renewed such accreditation from time to time as per the norms of the NAAC.
 
 ## Provision 38

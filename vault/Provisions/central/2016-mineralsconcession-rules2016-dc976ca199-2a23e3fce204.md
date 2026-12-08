@@ -11,116 +11,26 @@ Original: [[Statutes/central/2016-mineralsconcession-rules2016-dc976ca199-2a23e3
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 43
+## Provision 36
 
-43. sft^T f%9PT #fT3" W 3IW9FT.—»Hiflj( wm s^pr, 'arR^r Tfrsp^ RI+H RTTT, 1988 % iprinr ^^TrsrrFspr TrrPnr R =(^ufi y^d # f^Tcr di-Oy ir 45 f^r % *fnrr rr^q- #, TTFT if w^r TJT ^T R +H ^frrr T^RT TTFTO irr/^rt? % #j TT
+36. ^^ftsrw 3)i^H TT 3n%?r.-(i) PPTTT 35 % srsfcr n/Pf srw % FTP ^ rf STPFPT ^rr^T ^trf T^ -y*rft gf^^y ^ T H^+H qr STPT Trfim# ft sfp" w4\ sniM'-d TSPPPT fr, "j^f *r? *rpt;5p,f ^rr irft ^imf f% f TT ^PPPP f ^rnf -p<f ft dlfl'f % fpr TfPT f 'fpP" snpft Pd'-MRldf 'fsr 3JTT Tpfq- +U+K ^TT 3fPf TOfifttrft 3fh" itrft^T W^PP", ffpJ *F~d7P" ft fitwRPrr fsfr *PT3" fcwRrff ft T^FT Trff sr^r M-SFFTPT ft fr HTST-TTST 'j'-iiP-M ^rpf i
+(2) ^Tff^R" (1) f 3T?jfd" f f ft TSPtTR- it TTPT fc!.<-'-) Rl -4 i SfPq" TSTWf ft fqT^RT ^ 1" d pf ft d I -H 'si if TPf jfPT T fpP" f ft ^RP+d P-'-MRNI 'fspt f Ffrr, ft f ^RT ^Tf f ft jlinfl ifp" ilRP+d Pt-MRldi ^Pf ^Ttf T'/FPp- ~?. -<Pd T^Ft TSTWT fr f f rf i
+(3) *FPf5fJt SHIddH, TTRPPT (1) 3^7" -iMpl-LIH (2) if PtffPT Pi'-Mpllfl T?TT TRt Pi'-^Rlff;Tpfr *i*Hdlii TTFFT =T7T
+(4) f f nr Tp-wTpr, T^ff^nr (3) if RR>>d srf^FRg" ir^ P HH ^r % Ta^rRT, srrfsr fr T^:, TMMPd TT "jrrr^T ^^ n f ft TT TT f^sr if fnrr SRT 3fr%sr MiPd wrr n f f t, ft f f hr d ^.H ^TFT ?r<m sfp" ^qff=r ^rni?T i
+(5) f f pJ W + P, fTT f^PT if f f ft STTW f fft" flT 'ft, 'Pp'tsTW f^ JTlf^T ^T ffffl" fd'MI'T f lf d^T w f d" ^P^TT 'ff TT 3TT% »T ^PT RtMKd, f^RT% f f ^S f ft ^ppf iT^T 3?Tf^T ffqT ^fPTT %, ^4ff=T ^TT q%^fr I STS^W 11: « ^ +d *TPf5T
 
-## Provision 44
+## Provision 50
 
-44. a r ^# 3ft^r f^rq"#qrr.—'HHrfk wm ^r srr^TiTg-, ^t% RR^, T^T% ir ^i jJ\>A ^TTT if ?IR # ifrr^ PFPT OT^; if+-HH^ # oil c( r^arw #TW #. ^FT ^-jft, "Rmif #?pcra" 3rRnrF?r ft t % f^rn; TT R^T % Rnr m^^rr? P^T? %T #7r TK't T?" ir Tprr f%5Tr <HHNII I
-(ii) T^nif #r^yff ipH^-?J if, ?r^TfRnR ^MH ^^PT # 41 HI41 #PPT ^ff ^iIJJPI I
-(iv) "J^P" TPJiRRii, trrpfpj" T^rn; if sji+Rfd, ?rpf # tRhp #fpff % *FPI if TTT^ % ppr TTFXF'JT afppr ^T, -flp^pr ^TR" S7p-( ^PT, "T^T;fffpf % RrP "STT; «TPJ # 3TFP1" f^JPT #lpf % ^T if TTTfspT fw JIIIHM I f%wq #ffcr# J|UMI ^r% ^r ^?.—(1) •^Tjq- * P W, R^ ^7% ir yirt+41ii JTPPTTT? # SIPPT R ^T #PPT R+n'ir: 3|FPT f%^r = 52.9/100 x IC^ 3Tr?JP TT x srrtffmT ^ PT ^-ny+iRpr HP< "T Rm ^fT^ ^^.Hid^ t AI2O3 # "flpRprT^TTT if sfprw TT7^i%TnT #JPT 7R"9Pf 3fkcT fmv = ^jrr ip fSrrr *rf?T frrf^F CT WO3 ^ X W * f^TTT bTKfr'iTTf T?»f ?=r dT + iTTf % t%rr WO3 ^rf?f fSrf%^7 ?R ?T 2 d'l*-dH JTT5' # #?T?r f%5f^T #tTcT ^T •H+Rld W^H % f%TT y|l'-T|i^ ^T^T <(U<H 41H/H # wf?Rf "37IR Kiwn if
-
-## Provision 46
-
-46. wm « I ^N % w if 3Jrw Rsfrq- #T?T.—(1) ^rar STR-S^T^ TTR ^TT% q-R" ^jfsrrf^fi *IWRT sfp~ Tjm^r srm IRR-^TJT#f%n;TTTTTRT/^'Hi %smrp"T^, 'HHrfk ITRs^jnT^T%r%T?FR^Q*HM if ^TT ^T ifp"Tfkp? TTTT^TTT 3^PT ^fr^R" WT <RT spTTTTTTT I *l I- dl A| WR ^ j fr gTRT T1R TnfnjSR 3Jp" TTTT^T % Trir afp^ ^rfitspf ^T iTRSd + dRTP" ^FrftR f%5TT ^TT TWRT % 1
-(2) ^M 1J rfi-y ITR 55jn UTT, f%^ft tft i fe % f%rr frir afrfrrr Tfif9R" i^ ^i+.fHd ^r^r ^j WPT T%TT JTTT TRT ?TR" jfp~ T^TT wt wrf£nr f^TjT J)MNII 1
-(3) ^PTTT sffr '-hi 3-^ ^ sfhRR ^rf?t9Trr sfb" HTf % pTTT TT yfP)^ TJ^" % ^TT ^PTR" 3fTT '-bl^H % ifTRR P*'-l 41 H d TT "TTRTrr ^?%, 'flTTrftq" WTR s^fr ^ct^ JTTf, Tc^p TTW % f%TT, 5f^r ^# jrrRrd" ^T, TTR dp'Mid % *T4T rrfr #fr sfraR 1%R drraR # wrfoTR #TTT 1
-
-## Provision 47
-
-47. ^ I M ^* ^rrrf%%?r^srrff^^^r arfsj^n:.—^iPP-Jd+, '*TPRPTiw S?FT, ^r ariTmr % TRSTRT ^TT ^TFT T^R STE^nTXIII:H^PT
-48. <£t?T 3^T f ^T %^ f%^T sfr^TT ^ll^l): ^fr arfljR^-H 3TKRT ^T% 3T?fR" SRT"; TTT. f^TW % iftfR -irfpri^ -I.T "flld WFfl" ^Tf 7rf»T, f^HT 35 % TT-f^m- (1) %I srtflR TR^TSTT •MlPl + l % ^T'cT it *T^T ^rfSt ^FTT WTT^, ~^ ^fft n H?d" ^T ^T^T f^TT f%*ft R^IH, v|i|<v^l SRT^T 'ftTT wr. ft A) it 35 % ^^T-RTTT (2) ¥ ST'cfR" ^T #71" WT ^TFT^, ^T jri%f?PTR" "iT'-TTT •,N"<n. ft^ldl, 'fft^T 3m^T 3T^T 7TT?t % 1JIRR' % TRTT % f%TT -3^ H •>+,!•> ^PT f?RTT dT^sT €t H H I Pd # dT^W ^T TRPf f%^T TT, 3R" ^P f% mff VHJc-Tl, ftv|A|r, #7? 3rsr^T 3T^T TTTST 7T TTR" ^T# f%7Tr ITTdT f, 24 TfRSTd" difM+ # ^ T^
 50. STTTT So" Mk «mr 9T ^ ardT^r ^ i d M. - ^f sPnf^d ^ i d nt % yfdP +d, fVff iRd" TTJT 3T'--J^T f%rfr T^T^.TW 3T^3Tf&T-'3RR-TJT %T ?TP^7 ^f 37T9T: STTTT 9^ #T STTTf 9T d"-3T "J7T?T TTTTTT f%wf % ^TRSff % SR^P^T TT npTT iftTT
-51. gf^3T {4lHI*H) f^TW, 2015 % f^TTCT 13 ^ aTrfk ^IdM.-TSt iPHpaq- '•HRTTRT % SIHpd-d, f%^ft ^^FT T^Tai^! 3T!£RT f Wt yi"STW ^^slPd-^Tf-I^T TgrJlrff % wfR3f (d^lHI*T|) f^RT, 2015 % PRTT 8 % STSpR ^TRJ 'cRHfil nrfif+ ajrarr T7 TT^T H-,+I- ^r ?f?w ^TTrff fnff i STSTFT-XIV: yQ+<
-52. Wsft arRmrf snf%% wvft ^t viR+< w ^idM.-(l) ^rri ff^rsr f %w STT^T, TF '*jfir % IiT^ % ^^T^f-p ^r, Rnr TTT ^ p-jrnTrr m^t |, ^r w?r if TT^J ^ ^ +H ^RT srfa^di ^rrr wr iRaff^d" irir d i HI-+, yR+j- W ITTTR TT-f^rtr (2) ir (4) if ^rafsra- ffft ir ^R % cjiPVdtftR #mT i
-(2) fR ff% ^ -M i -H H if, dinj+ ypEv # T^R- # TTrrnrr, H^ddT drr d^f % Prrr -jrff ^rr^ # ^jfrr T^- Tdt ^ ^R wn ii - WS 3(i)j 'WPI ^T psi'P?: SfyjVK"!
-(3) ?P-fpf ffp f TIPST if. =tiPk yR+-» ft ^PT ft ^ R T, 'PPPP ftp PP f f%r, -j^ff ^ -r ^r ^ f^ ^ f^ W:
-(4) JMR^IM' (1) if RRw =IIR+ yR+-\ ipp ^nfm p?- PT -sm p?pr P^PT fpfr. srr n^r ^r^fr^ PP PP if fpRpJR fr i
-53. ^f *T3TP=F5t'Pr3H<+><-H: (1) T F R ^ P P PW ft HHlPd, W P Pp PPPP ST'PTT PP^P =JP % TpPPT ^T^T ?PPf IHMH % 5? ft ^TPT f PS^PP, ^T^T -H^+.W ^m 3Tpfrepjf piSTW SPPP pispr PPPT ?IPP pffppff, "Jf^rr *fr PTPPT pr. % 5m" PTP fr pgpri P# #1" pt frR, ppf fri fr, PP ^I+HH f^nrr P P PP PPT P P# PPT % ^^-m^ fr pfpp PPTPP SIP^F; SPT PT parppfl- ft prfsr PP, #PT tft PTTPTT ft. PrsiW ffpr JIIINII I
-(2) ycii*. Pif SfTPPpf telR^I P •Ml •M d ft +wR<i, ^-IM^Id. wK 3PPP R ^H fTP f Mp'MW ?P^P 'PPT PPPPT % P^ fT ^rrir % m-H^ if TPP pp ft srrfSr % PPP" ffpr ofituii sfp ?p w PP P PP?T ^ P ^K PPT, P P P F PP PPT PPPPT JplpPPP ^PT '+! M?P=I d ffPT Jf IU J| I I sre^iPr-XV: ?TTPV
-54. ^s-: SP P^H\ f ffrft PPTP «r PP fri i^vM PTPTP ffpr TPPP TT^T STPPJ f FTTT +I^^I^ ^fr pr PP PT^ pr pr •H + cll f PPPT J ( H R| aft PPT PPI" PPP 7-r^ PT ft H'+dl f 3TST^T 5Pft, stP M^IMM T^PPT t%TT 1TR" f HIMH IT ifR P +H ^TTFTT. lit l^T WP % T ^" 3^=PPT f PiTr ^TT PT^ ft^T % 3"PT ^T 77P" % itH^HI f ^TrfT T^T % TPPT T^PT PPT T TPTT' IPCPT f^5TP ^ Pr ?RT ft H^rTT |l 3rg^PT-XVI: P<^H #Toill^Pi
-55. R<^H aftrs^Tff^f: (1) ^r P P PP f TPW fpf TT, iPtsr PTTPPT PPPT, 1960 T^T JT'4T ^RMI % PVTT ^T ^t 7-|rr p)H+ PPT ?7f y^fdH W ff f%P TTTT graTWT f%TT ifPT % f%TT f^TTPPf ^jff % frpsrpr VTPPT (n^iu| ^JJ firfnTPT ^wP <iR JT| fr ?5TT^P) PiliiJd PPPT, 2015 ^TPJ f I < HW f SPfpT gPPT W ftW t yR^f f^TPPf PPPT, 1960 3TT ffpt '4t TPPT ft ^^RpT (TTfTPJ *fp" ?PTfPPPPT 7.^1 ippif ft W P ^ P) pTTPPf PPPT, 2015 3rfT ?PP 'Tf T^rf PT*t if f f ?^ q^f t, Trf%*mf^ *TPP ITPTTTT I 3TSJTnr-XVII: ^rfW
 
-## Provision 56
+## Provision 67
 
-56. *fff ^TT ^mP^Pf.—^T^T -H^ + H, 7§fp3T R=t,m f ffcT tt 3tP P> if arfvprPPT ^PPWT P ffpT p^rypp SPT ?PPPT % ar-iRT i r f^ H*fiq*-«r Tff f •Hwiim ft 3PJ?P%*ppfr f i P ^, ff PPPPSTP Pjt ft 3P4% "5P P| f PPT Pf-PITTPT fnft, piPpfr 3PTPJ TfH PTfTPf fpft I
-57. <s(P^ Ri||i|d % 3T«fpT 7^r3" #=r ^T RfdK.-ffrft wR"3T pTTPPf f STSfpf ^PP?T CpT f ffpfP if, TR ^&PPTP, 1952 (1952 ^PT 35) ft uvi 2 ft 1P-KPP (1) f #r (=r) P T'P pp-flTPPf ''TPf' ft Tp"flpp f irsfpr '-TIP gpfr p»fi pffipstr f f%Tr 3TPPJPT pr-yR^H+d -Sm ifr spfpTT fmr i
-
-## Provision 58
-
-58. ^P^S ffeff ft ^aK% ft ?TTf^f.—fP RW f 3TSfpf HJ+H STKTP f%Pt ^PP 'pffpp^lT ST^PP ipsPTPP ?PT 28 THI: GAZKTTII OF INDIA: FXTRAORDINARY ( P A K IH S\X:.M\>\
-(2) TT srfsrf^nr ?T«TT TTO mffo ^RHJ W ffrtriff % •srsffar "srs^r i i wr ^ # pr *r*ff TRHT f^rnFTT ^frr n-^; ^MRM =HR+ Rcivuf) tfriTfT rn^r H^<U ^pi ^if^RR*, *rrrcf|TT ?JR^FT^rr, w ji" !WT PiR'-i ^n^r if, firn ^nr ?r f%f^fr
-(2) Tt% Tsrf^sr PiiiAM srr^r. RRT qTTfcfr *-"JM % JMRAIH (1) if f%ff^ *j^n Hk n <JWT7? ^TT t. =rr ^ nr if, srfyf^nr ^rr ?ir%: snf^r 57r Rtin" ^ srsfhr, %#hr ^ ^ +H ^PT ^•-3f?fTJT^T ^T %#PT f^+i^ ^T ^J ^STTR^PT t, TT TTTT
-
-## Provision 63
-
-63. f%urf^ff % srf^rspir |^ ^Ryrii.—(1) w^r wi "^mw, ':rn:ff, iTf?fwf 3rssw s w^ %fnr =T^TT^ ^T^T ^n^r ^TTT y^iPid writ sffr TftNt w ^c|^ip+ ^rfsfisrw arf^r ^r % f^rn; sf^srr ?TTT 3ff^ T?iT^r srr^s ^ ^ m Tr ifr TTTT R^rrf^ff k; srfStsrw % f%TT 3fsinffsra- %, ^TTR ^nrr i vrrrftTT wrm % i ff % ^^iR^^+ ^f 30 f^ff * '4T?TT f%R-»^r ^f % fSpT VTSTT •sffwr 1 (^;) ar^fspir sr^rr 'jfsr ^ 3T«T^T ^3^T ^ft.-yiiaff %; iy*n % ^H n+R-f f%n; TTTT rffi-.^ui- T^ T^TTTT y^i qi
-(3T) ?rf% ^R^f P^iAIri wn~ #t uwr>, P.<MP-Id % srsffa" sH-i-d sr=r if f%tft T^RTJT Tfifir # TTJT ^<dr #. JII P;-iiAn it RRR^i ^t |, ?fr fm if^rsr # #ra" ^r, vif wfox Ht *rm # TpfW ir #T fVff % '4TR fir^p-i.. T^ MPJS ypM J3T5T sfR 3p^rar?rf^%9FFnr, |<^Mi<i # ^Rd f%qr ^TTTTTT; (Tf) P 4! 'A d UUW,, Vij M; HI" lfd"3T ^T TP<T TT 5in^T ^f WRHT ifR STRT 1 1 ff iTcfR" ^FT f^-Pr if fdfdR'd ajrsrq- # t>rr€ ^=ir^ cfhr JTRT t *rf%?, M^i»{ ^wf fNrn", ^ H-^ STR fif^r^;, T^TRT TR^T J#T3T -ifR "-^pfur.i. Rf??TRnT, Jii'i<iK # P-Mi;-Jd£rrff ?RT TRTT sfR + i ^ il ^r % Rfir 'irsff irxmfr ifr TOTR! >-i\dd 'fra •it-' '-jH'fyw^ f^-SfFRT ¥T M J -M S "I 3wTT t%TTT ?RT f^gfsTcT # 3TPT | TT?r f. <qg T'4t yPWf % f^nr T| #t w^Trwftr TT TJT # <*.MMlsr % *TP-T HH IM fnff, f?m% fRn; -qr^ ^ vRfr^ f%^i
 67. w^f ^ ^ TW n f ^ mt # srFff f, arfSi^Hi «n# *fiw.-(l) ir^r T^.TW •HRMMJ- -^v ^ w-^TTfTrr w / m, '•Mi^cfl'-i fFr ^ n, %#nr TT^+H % T^RTJ ^^rf f%'flTrT % N^i^-'sifd JI TATT, f%»ff '4T ^ ^T % 7f^Fr ifR vr-maTd irfsrPnrq- 2013 (2013 ^r 18) # STPT 2 % #^ (145) % 3T?nf?f f%rr ^TRT % sf> %#nr ^ R ^R ^TTT ^J ^%^-J;-?: fnn srfQ^Rd mft t%4t JT^STT m TT^T H^+IJ.. H-'+I'H ^TSTTST if srfil 4.^H I Trff ^% sm ^rr Rd-"Ji ¥r ^TT ^-^ q-prprfy f%fT% f%TT 'jtsTT fil>^|ti # ^TFft %, m?f # Mtll^fi I
 (2) T ^T HV+IJ TT-f^rfr (1) % srsffa" ^srrff # if i r f y ^ di % wsr if f%^ff sr=r SP-T^ ^J^T% -*TTT %T PT" t^.A)
 (3) ^T^T ^J+ I J, TT-f^TTT (1) * wffc sn^t f%^fr •irfm^m ix ^FTR- % *npfir, ?rf% TT^-T ^fipmi, yfy^^di n j ^ f ^d s^fsr €f-H^iPd^t#'q^'fTTr^Fr! am 18 % 3rsfN" ^d" f ^ wf % si^-ni' TJ^T% '4TTP"f%#f -*ft ST=T ir, ^fr t%^fr 'ai^R P-Mi-Md % brsfrr Tg^r ir '-uf^f ^T 1 ^77T ir f5<+,n T^fr 17ft T?T T^F" ^frff # it arf^^Hi ^w H^JJNRf ^ •M^IM frir TT ^ I ^M ^T -HImPi IPT T=T rr ^TT
 
-## Provision 69
+## Provision 13
 
-69. Hcf^ ^^ff% MR*H^I.—W^J T^T ^ 3f?Rt>T ?Snr # MP4)HI Trrg" ir ^ff% y^ % %?? #• -^R #% #;PT, ? -W # 30 r un GAZETTH OF INDIA EXTRAORDINARY |P.\RMI SK.:,(i|| (fro^-5(l)TOf) sn^tSTW ST^TT % OTT^ STCT jf5fT 3TVJ?if% % SHJ^T |<J 'STF^T f^ ^TT% WT# 3TT%^T TO ^T f%STPT TO"^TT?" ftfsrfcm
-(1) (2) (3)
-1. 3ii^+ TO^TO Wt tft fferf^ f t, if STTfrR- TOTOT 'A|Rd spr JTTTT Rpl" I) | SM-i+TOTOT ! jf»ft tft f^qf% f t. if SrrfJTR" TO^F o^R-rl TO TOT fvT% I) j snTOTT Of ^sro" I. srfro ! • TOT • oilRdifl TO 3TTO ^TTTT STTTO SPJT S PW n^mi
-5. 3jr^nT3Tg5n'RH<si % R ' A I KH TO di^ly 3TOTOTTOTOTTTTOTO di-H'si ?TTO JSTrtTO TOT (WRTITO STTSTR- TO TO^ f^TO ^jn/- Vtfk TOf f%.lff. TO TO *T TOTTO TO f^F TO TOR", R H I^ fTTO TO i H IH ^m^T 3TO r|| f |y Rr*T% TOSTOf *T 3TOTO TOT TO '•RTOTR" TTOTT TOT y R J1 (yRvjff) f%T% T^ STW TO ^M<i + £^j,<*> f 10 ijnr TO Rf-di- (fTOTO 3f) R cR Rrnr IJTOTW 3T^5rf% TOTRPT l
-11. iirsr^T Rc(vui
-11. 1 f%^rr
-11. 2 Tiro
-11. 3 "dl^+l (df^M) 11 4 1TOT •Hfeill
-11. 5 >Jm TO q>+1 RR d
-11. 6
-12. ^T -ffi TT siNd+ w H i RH ?r^f | TOT ^?f arrro^ % TO^T^T TTO »p" wr^r k ! ^ T^ sr Mrfr Trrft srfS^ro?rr H ^ I 41 #H^rfd" ^ I RH TO"^ff | ?
-13. TOT 3jRRd 5T? ^T 5T^ t TO^TT | ST/TOT ^rf% fr, TTT R n R R fd fro^or TTOT ^TPT
-13. 1
-13. 2 TO" TO f%fif^ f?«rf^" (TOTO": 3frd%Tr, TORHT, sr^frpr 3trf%)
-13. 3 ^TT V% i\*>£\M d i lM 3TSTTO TOT ^TT^ srH^l^uT TO M | LTTT II W5 3(i)j *TRcT ^FI TF^m: 3 M WI
-13. 4 f%f%?r sbr^"FTT CR *JHPM ?RRT #" i if% ^R tfnR--i Tr^sr ?r# % ?fr*nff wrfRRT I # 7?T% ITT QHHI ^ cR £p* # 7%^- iTNHI tp~ RlPfid ^FTT dlRu (w.) Tj^zrn ai^siRd in- Tjf5^1^ spjsrP^r-^ I^R" T^T % artfR" TgR *r ?ff mf*R t, (^) iji-err sRsrf^r ^rr itsTW st^Rd-*^ ?rdR TJT % 1RTT ^MCR t%*rr ft T=R i R ^d (^) ^ST^T 3R^TRT grr q^erw sid^Rd-rgTrdR TJT % RR; iRsr-jmr STFRR RRT nrr in 15. wr ^ H ^H 'TTnf % wr$ *(4riiR+ fNr£ *n=Fd~ # ?ri f ?: ^ t /^
-18. | ^FJT ^H<2+, 3rf&RAIH %"j^ram % arrfR" wnr^srr fr ?
-19. ! WT STT^FT it, 'irfSRil^ # STPT 10^; # TT-'clT7T (2) % W?(W) W, i<\4i (iv) t RR'> | ^M^T ! HRilldRfif 31ldd.d f^TT t ? 20.; wr mkttw,, f%?ft -*fr ^ ( i i n ii ^TTT srfsr73^ ^ ?rfr TRT wr t ? I ?JM~& T t/|pT uri^Hi MMJ"! w^nj f^RR f f% -jM^+d f^TJ TTTT Rcjjui *rff f sfrr t/^tT ?rfrw; 'JMdi TT^ fni.^K.d Trf%'*Tpr. "?m" 'fr 3iid<+ %f^rrar WTFT: Rdl +: 311^+1 % f^rtT 3rg%?r: (w;) 3)N^+, ?M m+H ^TTT Raff^T ^T ftsnrr if 7g-^r ^RTT ^PT f% arfaf^Em" w-ttwr i^r> •r^ -.m" w ftwi T^R: f% ^rf% 3tN^+ F^R Trtf ?TT ^R-d-Ml' # TTTfrmTTSR- f ?fr Tnf % JT'4t i%^RTPT wiwr n/fiRi^R" % ^ ff -H^.^I, "Mr vfr qrg ^ -jff f% w^ft ^rtrrw 7^" ft^R- TT fTrrr ^rnir T=T W STR^; I^R" T^RT, TT STRTR^R" WT ^r% ^tfR ^R RRTTT ^T; 3RRR" ^T? if T?T% sTPT ^q" ^TR" f, %T ^Idld if ^R/R" ^ff fRT I
-(w) aid^d, TT^; #^r#t #RT # f^^dcf if, 3TR1R", 3fr%??; % TrrfgpfR yRRisr ^KT R R RR ^pRTirf^r OTT ^tfgtr i (fdTTR- 5(2), 6(2), 7(2), 8(1) ^ 10 (2) 7#) f^TTBF 3)M<J+,/S)M<}+i ^7T ?TPT *T WT. gTFT 3HM1H ^T H'JUH f%Tr 3TI%^T ¥rRd" sft di-0'si. 3^HJH + i % ^TT-'O" Hid Id Tr^d" t%qT I d).
-(2) Rdi+: siidid w ^ ? ^ r ^r brfirfT^t % ^TTIT^T^T T^TTR" arg^t-f%w5(4), 7(4) 5f# *fl4^i ^Trftaw s^pn mr^m*\411 'jf spr 3^51 Rd srr^r ITFT 'ji^m yd.-iPd/?shT?:r TfT % f^rrr yidid ^ 'JH.M ^T ^n^r J R W f ^ TW R=t<ui 1. ( 7^ ST-SRl -=M R-d iff ^t JT^T TT^tfrrTrsrd" # f&rf^ if. <T^T sT^RT ^ Rd iff;£r MHIRUSR', #ffr tft f^rfrt ft, t ?f i F+H sr?^ ^ Rd w ^mr #>" wr f%% i) dl-0'si
-4. tr#8.TT ^rjslRd TI^T TT^T |^ 3<|dH WT TTcpT ^TJf % fSpr Tfcpj R;r)|j ^^Td- ^ (%)JRTW ^trq" wR*-fiH ^FTFT#ft swf&" ^TR": I'm II W'^ 3(i)J 'flra ^i jpsm •. nwmvn ss fr) M\4<i*. % f%TT 3T^%ST TT^ =f^ft fpT # P^Tpf if, SJjiRFT, STpT^T % TTfsTfW yptRPl" 5TT PtfipFr i^TTtrP^T ^Fff •MlfsjU ! stM**. TT^ oijRrt fpT # P5«Tpt if, SppTH' 3)M*i=ti % 5FT ^ ^t ?^TTSTp~d" jrprr dlpM>, I TTff 5PTTT '-dP+ddT #" WtfrTrrSFT ffW #?t f&Tpf IT THf ?TT WTpfTTSFT % *r4t oijR-d S H ^H T^ j^TT'dT^" dP^f I (^") "STpT^T % HT«T, 3)M<i+ {TJW> wrft % ITFT^r if) W ^rf&W ^RTT5^-+dl W wfpHT TTTpy d/.dld.^l ^T^d^T ?TFTT HlPd i TTT-*! MT- -d TTpJdpdl+V'JI if t%7ff MPdd~H % ?t^ar if n^T fW+l-> W dr+H i f ^T PW oil I'd I | ST^ft-IV %m 5(l0)(*r), 7(10)(^T) #r 8(3) fr) ^ f P>MKH ^srr % f^rtr #^ irc€f ¥T ^ T ^T dlPly 1% # *k •# *f. iTTTTT, ( W) ^. ?TTR #^ft "srRlP)^, 1956/2013 % JSTSTPT m^ if PPIP-H, QI-HCI d-.P'P"^ M ^H JPWT (WT^T d:r 'ftairfrR-), Rn+i dJl+d *idP-id (i^fffcr +idP-id WI wr), *rnrr if | ~STK ^ H " NH ^T TTJ*T *q-R ^ F RF % ^ 7^ ^JT^ wrr wr, ^f% 7-f^€ffrr +idP-tii *r fif^r ft f ("<HT%^") qrr (PP-MKH tw; Tr^rnrPt # -H-H Ir>i €f m^N") ("•HIIIP'H TP'W") ?r^ tsr RLMI^H g^sTT % ?fP~ T^ "H I •> dl -y W<T sirenr m^rfnT wrr (arsff if) ^ <i'H' # ^FTT % Prn; PRT ^TP TT^ 3njf^Tr^mffq- fw, Tr^rr^rPf %^T srra-s^p f 1 %=p=r +4Riil % f^rrr -?f^rf%ci\ OT?T if =<JPM^I/ST^T nid^+i wrr ¥p siiPdn ftrr diimi 1 w. ii^MMM (TF5T w wnr), ("TFJT") ^t P.•MI-Md wx RdJ«i (ti^'W ^T ^ "R-m-Md ^f^r") % ^ r^ TT T^T T^PTT ^ TT^f ir-ijfsTW sppffc^/jg-ffR- Tip-, Tg-R" f^TTT sfrv arMKd P JM I i| d TFTg" % f^HiP+.r| Rdi+ WZ. ^lP-1^1 % PHT^T ^T Prn; PYWT^T ^STT y ^H ^T^TT STrrfi^T ^ i T. w t^r w ?mr ("t%") 31^3+ %:ir?pTa" T^ r?rif s^rPfe f ^ rf TT^- ar?ff- r^ m^ # TTRT T^ P <\ 1 d d T H^ % arsffa- am^r % ^iRr=Tf ^r f r f^ w^r |^ ^Hd1<i wn; im^:} C*rr^fPr ^^rn; BT^?T it ("ycm^Pl Twrrr') n i^TpP?: €T SRT: 3T?. f^-TT?n^m Trpnff Tmrr if 'M\4^> # 3^ if ^ sHyPl^V^uFld sfrr »nf ^%r 4 ? P T fe THrr'jjPr ("yc^r-4.R") ^TFT % 7ST if ITT^T 3^TT f;
-1. fe?T 3^STT if T^q" it Tn<r TT«TR" PiP^d WTT # 7Tp>f 'F" dr+H ^RT # ^RTT R R R ' -i nP'r ?7T ^P JfRT d: fSfTT TTOT TTT^F- ^TTT 1% cnsfijf 3P^T +|vuf| ^T ^STf% 3T'4^T HlQd ^f^T # n^q" # 3TR"9d+dl % ptTT 3fV Pf^TT '4l TTTTFT jfr ft" f^r # TjT^'fPr JTT^T ^r 3rfsr^ H- Ffr, P^rr f^Fft ^c-iPd, sTr^sTur, +Rdd, p^sr 3TKT?T ar -^" % PPTT J-PT ^ PH d^i ^'•rnft TTT TT TTUTT ^r% ^5T ^ H" 5cTT t i H ^ #?" ^ n^ ^Pr % T^ t^ % -i i Pi rd i % WJ ir PWT - d i ii i H? •^••qrsrr srfsr^rriT % jTrrsr ?TP>TT PWf i rm sr-sraT ^pprr# if n\4<i* ?FT J ^H PF4T R=IK sr^nrr P^rrrf % ?rPr ?n-r -(fr TrPft ni 34 THH GAZBTTH OF INDIA: EXTRAORDINARY | I'AK I II Sic..?(i)|
-3. Mw, =rr% ^ PT rrm €t iM^+H TTfSr m?r i m^ n im f Mf m # JTW # ^STT^TT WJ ^FTT f m* HPT f\ TH ^ r r fR % spjpf *RPT fa; fe # f%tfr PIHSM jm m ^pgiT ^r ir T# STTT^T % R *4 SFFT RfiN; i'H!j ^ P^T 5PT i)'-MM ^T "STPTSTPP ^TFT % #^ % N^ft •3ff^FF" ^T ?ft ?PPTT f I
-4. Tm< JlRP+d % f^TT f%rff 9f# % Tj^q- if H j ^R TTf^f f f% PP7 ^ ^Z ^frff f%, R PT t^ # W T:>fP Pf T^TTfRf ^ JPfpf IN: % %ffr cJlfiH <£f f%?ff 7oq- if WT^d" fpiTT f%7ff ippT-TPPf TT;
-(i) f^r^r #<TT ifpvspprr P AI I;Jd *pra" % R^jpfi STR srff TT J M M P^T jfprrr;
-(ii) R*-d,d ^-TTT 3fP73pprT P-i-fI-Md ^PP3" % STsFt^T 3fN«- % + d"oiH % R'-MKR" ?p ?PFI ^ T^'-qfiPT dPTrT. 3FFP
-(iii) P <ii>Ad TPPI" % f^Nwf 3fp- smf w, 3T?ftr 3)M^+ % R *^ PPT ^ FT iFPrpr irpf TPP Fpfr srfu^pr i? yR-M T^TT 3PPTT ^ PT ^T?TT ! ifp- % ^T frrr f ^ fr f^T % ^ F ^ 3PPTT PW #rr 3JF if |p ppr 'if'-tPTT rHM-i* ^ TTPT ^ FT fpPfT rjrprg w dn f%Tft SP?T WT^T ITT ^fa"'ffMf if TpffSPT fd~?PT % 3f?ipf % # T?T% + H V| if ifpf Tfff ^PPf ^fPp; PT PFPr fPf, Pf ^pp'qfa" % artfR t^r ^r TT% +HWI ir ^=r ^r ^r Tfjfpr ^ FF i
-5. ^7% rf^T f%^r wr ^rTf tft Ttrnr f%^fi" =id"^M ^ ^RL^ ^-^ -jg^r SH'-H^., P^. ^'flrn. rfiq, ^TTfT^idi. * i l Rjii srargr f Mt ift sr^j% ^r TT#, % ^F^T ir, i%?ft °t-.d1R-M~i' ^r f pr #MT I --t>'«Mi ^ cfp-IF", f^r% R^-4 ^r TT?^TITR" W ?Tnj^FT^r *FT^TP"^mrr i 7, fr. 3fF" H ^ ^R %TTT% t% ^rrf RRd ^mff^t, PTTPTTT W if RRRi-d sf^Rr %TFFTT^T ?RI? '/m? if ^ ^ T^ft sfn- ^ f% ^ cTsr CTW; ^rnj T%TT ^sra ?R: sfR^f % Tfrm R^MKH % Wrj if ^rtm fi~m^ ^m % ^^jp- TP sr-fTr T?T% "iftfpf mfr +tWl # ^ dP?: 'fjf H# ff 3ffft 3fp ^>f% TTTf # *Ji.RVi;iT-iTWT 'jtW ^T ^f?T T^T ^T^T T^ U H I ft'l d ^TTTTT 1% ?psrr R'.MKH ^ wsr if 3FPJ?J # f^pr TT# sfrft w qff Tp-s; n^ ^Rd ^T ir 3Tr%^r TFT TFTd" f wr iprr t '^rp ?r^pfp T^ T^rnrj^" ^FT R4^,H PFPTT WU % i Tfpf siRRi-d f%4t ^T=T ^ #PT ^TT -jfr, ^PT T^: ••iniRd #r d i -ri >-\ ^^ WT^J ^TT% TJ# PiRjd if f^r TT TT TPrrqpf % 3f?Jpf ^ rf m 3fspp TrgT H# T»r t%rr ^rrdr t^r TT dr^pp TT TPTr-rfr % 3f?ff?r Tftff ^ I R rdl if ^ Rf P ff J)|IN|| I Tf^f TTRT Tf^pf ^rif % f%TT f^7 % R ^S ^ ff TRT T"»T H^f ^T' TPFfr I
-9. ^ ^qnjf^ -JTPTf €t Rfsr % 3frfN" 11 VH ^n^rrwrR" 3f»prr s?f# R^Pf ^pq; % ^ P ^ ^P^T if iprf?m Tjrq- T=T^T f%?ft;rr?, +iJdil 3r«raT sp^r 3?ri w % rf f%^ft % ^ I ^ H ^I \. f%onr iffif^p ipf T ifrfpr ^nfri
-10. fe % TPT fw SfprrijR- ^f n ^r % TO if jrr*t ^7% ^f 3 f f wp % i ^q- Tjrqr'jfR- =pr tp; % TT^PT if Tpddd T qpP^TCTf f^%7f ^f f Wr HT T^TfT I fm II w>s 3(1)j '*ira "*i \^mi •. 'mmv>\ Mf if Rl-H4- t^r %. 3TT% Trf&I^T srf&^rff % ^rpr, SftpTT f ^^ 3ftv jfr^r pfrqr ft I (^TTSTT) four 5(1 l)affc 9(1)^3
-1. (WHM TT^T%, TT^T%^R3frr^R^M f^W ("^T^T Hi*\<") # 3Tk fr
-2. 3)^PdWK+ fl ^W ^r^ft 3rf&f^nr 1956/2013 % arrfR '*TT^T if Fmfipr ^PHY^. n^rm pftanftnr W T wr, Tft Moflfd wrf^nr % f%^r ff a p^ #f 'j-jf+d ^ir 'AT^T m HNIP+ t, f^m% TPT STPT^ »Tri ^T 4 wr ?fwr ^r ^TlR) i±s!M w WFT % w ir *prfer f sfp- fSppf *nft vrpnfpT TPifHr afp" 'AT^T % PHI*TI f i ("3^pd.yK+") if sTrprfffSTF^P i f mr sr^prfi^-^f-g^n=r i^ # W IT sfrawr % ^T if if srw spprft" %f % fV THT ^TT ^T imrr fSrir di-Hy # 3TTffsTW srwr f%rr ?FJT ^T. R M+ f%rr spprfirsrp^; k wm sfp~ ^fn JI ( R +H TT^ R fH >J » H ) srfSR^, 1957 ('3tfSRAin") 3ffrTjfsrir 3^5rf^?%% Rpr^TT%.JPT% gir R wr % TFHT srimn; i>it -w AJ ?j\ w. d^-t-Hi••, snprffr % fSpr 'grRiTT ffnr ^rrf, R^Pirfi WTH STR Ri-MiRd f%ij STR ^T^ T^I ^ ' P ^n *i'ft-i "-J RRd spsFT, TPT^f€, yHR<i 3TK 4,J iJ"I 17- R^iv ^fTvrr ^ 3T55rirr?jp^r jffr sRsrirr ^rr - H ^M ^T 77 Pm; ^T^T T*T 'M<i*\\l\ if y*{+d 5rf%^rf%fT%^f srf # i r ^r srRlR^^ sfrr w srtfpT^TRTTTTT R^^i TT ^rffpr f%iTFTf 1
-2. 3T^?Tft'W3f^R TTW T^fTf FTffFT 3)^5iR«rr^; # Q H R H SM # ^ ( ^ t ), yR^ff % TTR- % wsr if i f ' im it^sifH R'-MIR-I ^% €r R^TT, 2015 ~% 'fhTT3rf * ffnr H%T, srr arf&f^n sfp" ^7% 3r?JR" ^TTTT Tfir fRwf if R R R^ ^ ir^p^T ^PTI 36 THE GAZHTTF, OF INDIA: EXTRAORDINARY |I'AKMI Src.,i(i)|
-(i) VH arf&f^PR" 3ffr T?T% srgfcr ^TTtr TTTT pi<M•HT sftr ST^T ^ ^PFR~F % T4TWRTT TT PP^T 5HiHHH ^P^PP
-(ii) iP^TPffHT^P ^PT vT<Mc-<Tl 3f|T 3T^q- 3T%f%rT ^ I d ll W dc+H f HM W^TTI
-(iii) cHHsiRsm-^ # ^r S^yllTl SPT !T^Tf SIPTMI' W WTT ^f if i - 'H ?TT *nff H.+'HM, ^Pr TT ^P?OXR" % WcT if ^PP f%m % y ^u wr^ff TrRter^r ^Pi wr ^I+P-M rrir Tj3rr=rir wr ^ MM ^P^PT ^FTT sfrr ^ Tp^r ir f%^fr ^^TPP TT ^ p fw ^PT i t pw TTTT frrr f%*ff H ^ l d, ^PT ^T o*T=rerFT #r Tpfft" TpspTT #T ^TfpT 3fR T^f j ^ r fr TT4T TPpf % TPT ^T^I ^rT^f-pr ^ yPjiJpf ^rnrr aTr TJf ^frf: atr irff ?TTJ ir ?prpSrd~ ^IrnT;
-(iv) M'jfd^'JI *p~SPr % f%TT 3pqrf ^f W fSPTTpPW, 'slPM 'qfrr W 'pPPP W TT PP-i'-PJI W TT i'P-lHP 3fR %? TT ^PW TTr^p- grPT iTfpq"-TTfPT T^ Pf ?jffrpf f%TT ^-PT =PT% ^W 3FT "TTPT ^fTTiTT I
-(v) ITT jpjsTfrT % ?T^cT fpT <TP% y-MHHl' % <*U IH fFT <ppff <jr-H+^ ^feTT TT Tf#P SII'OP^P ^TTZ TT •H J-M Pi ^PT T'rfp' ^T ^T Tf^rf trf srf?f TT Tbftr ^ ir ^rniRd w% ?rr ^ FT ^T •HJ-MPI WJ #Pr WT% TFP- # f%4r '^ZHT # fKpr irPr^-pj cfqi^+dAM-M- ^r •q^rrrT i
-(vi) ^-j5ilD sr^ % f Wt 'JTRT if cfp?r sp^rr TTTT ^rPr ^\H JP-P^T ?PW f%rr TTTT -JT^prfrr snr ir JTTTTT-JTJTTT T^ TJT^T PPTT TTTT IT4T (Vii) a ^ R s T R^ 5TTT f%TT TTTT ^rpf ^ TTTlf P'ili 7TTHT TTTSfrfT ^T T^TfT 7r>TTT -ifpr ^TT cH-jslfft % TS^ ^TTf^TT =f7PTT '!.
-(viii) l^T ipprffi- % ?P9"?T t ^TTTr T^ttr STT^F; #T '-ivfl+^JI TJWT ^FTT ^ MM ^m
-(i) ^TT^P 'fft-if, TTTirr-j^%4Hif irf%^f Trjs^ff %f?rrT -#^97^. TT?rr'<p3PT^ TPR ITTTT^ft ^T^PT. ^ ^pn ^1 J J^^UIT %;fHT^r sfry 3^7 -qfrr TP ir frir Tp?j-rf frp^r ?TT ip^r yPiMTI' ^rr ^TTP 7 ^, "3ft TT?fr •H.^+i. ^.iH^rnT Pr "'JsiTppir -P W^pf, TT7TTP7f T^ir 5PT ST^TSTT ^T if IrTpiT ^rr fT sfp" •srr^STr^rm' fTR ''TT if-jfr T^Viff TT=T -i^f^ii % fSTrr ntfi f f i ^ i. HTtTTPff, V^nTTTff #T J J ^ « MU % 37q-J- TT 3H% TTST-^T'-q" TT%W TPRTT jfrr '|H -• Ml HH iTppa; # ^fptPTW ^ PpTT. ^TITPT ^^RaT^P w Tgf 'rTTJ- T^T if f%TT TTTT j|TF?r 3pRf^rrn sfb- 3p-prPfT % SPTTTT ^pr4i ^rr f^ft ^ '^ % P%TT ^T ^ ^ = IR ip^ if f%7ff c-qR-d ^pr 5qf%rqT. fSpf fff iTpif TT^sr ^rir # ^d d -) d I FH", 7T;fr4T r4t TP%^T wr^T ifV ^cfpJTpf TH" TT T?T 'sFpTP ^P^T wr srfsnpTT fnrm
-(ii) Mf f ^ ff PitMicjH Tpfetfper # srar % 3 ( ^H ai^siPlsn^T ^m ft TTT RI.MKH rpt?hjf?r ^PT PiPdiQ-r =P^T -$r>-a^slRHP^P ir RUMKH Trf^^- # TTJT; irjif ^rrt % fSrrr pT3"ST %% ^PT jpflp^TR ^prrr I 7rf% ^-JJ ^^stfM ^ P^Tp+"i| iTR a^srfrrsTp-^ ^m Tjrff i%rr TTTT ?nrft cj 1R)r-=Tf # ^ ^r % gp? f%?f|- trf%^f% Ptspq" % *m?m ^ ^ PIUHMH TPTvrfrt # rrt t, rff inTT Trt%¥rfit f^spr sn^^f^fjrr^ ^PT H*|Pld +.i Pi Jii % ^T? TTprr f ^ rj ^rrmTTi Tg ^TTJ f wr IPPTT f f% TT TpPpflTT R OT TT ^rrf irgTsr ^r ^rff ^npr; sfr^
-(iii) 3<H,sipft?jp^P UT y-n'Rcii % SP^TTTT VH ^cs ir R'-MiRd ^rr f%rr irr?r TPT #t;prf wt wrrt ^PT ^P^T ?rr irfsrpp^ ^prrr Tnrg Br?| ^>T Tf^gr ip ^Pra" sprft % tftar +MTP^d TT R^MiRd ^ff f%rr TPTT t, ^T WTJ% m R'-'iif^^r T^' =PT 3rf^7R frprrr 3frr- ^7T% P%TT sfpr ^^rfptSTmf: ^Ft irir T^ft ^T ^PT ^H^T ^J + IJ TT '•frrpTPT ^TTTTT #prrp, ^TT TTTT T RT ^PT ^fr^p TT 3TT% PLIJKH TT 7T# f%TT TTTT ^f |
-3. 3 ^ ^prpq- TfT^rpr f%rff y pH (jff) % Tfg-?j if 3TTT% arrrwrJr % apRpfrrr ^frr WPr ^P^ir # I ^ JT ^T^fi f^ TTT TTTTJ H^+H ^Tt Trip 7ffrp3pf W. sffTTTT f ^T Tjr^q; off aprr^nr % Tpfnp MdPld yil-piitr #f> ^frpR T-aiy + lf»T?T ^ t. TT '•TTTTPI
-3. 4 7£g qT 3<IMId+H (Rffl^l Jfhpift % f%TT ?fP7f % Jl^fd T%-' f?*,JlT-i-/-+. WT SfP" ^T iTTSPT €r '.qpq~ % 'JM'|--f 3? srfsn^FTT RL+iTd: HTSP?T fnft) # f&rt% q?T ^ " l ^ fl m ?m n^WJ qr^rp' m mz. mw m drf^R n qTpr-?ppr qr:-<fp" T5^jir yM 1Rd"T%TTTTTTijarrrsf qrf Trfsf ^t ^PTT +^IUJIT sftr^f%^n?q"*R--W ^=p?^rmfr 11% w$iw^€r nf»r ^ f ^r f, siiHHi TT -HM 1 Pid wp-^r €f sr^rrfif ^FT "iTT%»r ^rnPf q^ff 1 TPT ^srr^ir # nfSr % yi+'-n ^ n^r * P ^K '(jfif "irfmnrT.
-3. 6 apprftsrp^ q5f f^rr wrk % f%i( sprfsfTr TWf; dlfdf) apprf^p^r ST^T wpnfipf ^fm qrr f%f%"d if Wn\ ^Iiu4ii sfp- TPT nmi+H # g^rr ^Piir ^t^+p qrr Ptftd if Mf ffifti Tf% n^rr mi dini+d H£I fmxx m^x t % ~w. ^TfVr spjsrRfHP^ m M jTl^-.d Trqr/wfhi" qfrs ir spprf^rpqr m spprirr qr T%TT ^M^H if ?9TPT w qif q^ ip5TT ^TTmrT qT 'jTpq" q" -m qrr q^" iraT uTnTTT sfr 3pprfH"mrqi ir Tppr-^rrpT q^ STTPTT fq^rr ^r atp- mff qrirqr ipp sr^rfq^rpq: q^ TPPT rfp % ipTT ¥pft Jiiiufi 3fp" ^TT% ?PT ^r qr q?ri ^j ^rr ^ffrft g#t ?r# # ^Tmfri
-3. 7 qf% if^3f (M ^ H 1" 3fp- ^1 s^i qq#r ^wrf ifR^ff # #rqrr) fprnq" RTPT, 2015 % TFTT qprmfr qr spprFPn q-%5T *)J+H ?PT ^l^T Hrqqr q: 3ff%9fT qrr itsfrfsTrf qrrif TpttsTT qPTf qq PT^^T ??pr # ?»P if, spfsrf^mrq; "PT qfJfc'-'Tq TT if, 3PT5rft"mTq; # sTctrcr 9TT%qT 3fP" f^?fqTf&qqrf % JMATNI if spprfir^rpq^ "jir ft f%*fT iTPT q: prn q-ifppqT q~Pf qq
-4. ^mft^pjR-^giT spprfff ^ vrk. Rd"^d ^raxft ^"4t q^if qq TqqfjR 'irppr % qq^pff % JPPTP- ^PTTI ^T spr^rfif % WJ ir f%4q fwrq # ?sp ir 3tp- 3Pf3TfT>?rpq; WTT TT^T ^•'q.i'' % ^ra"sff q?r wn iRd q^ir ?R q"4T rrpprf if qqf%qq w i ff qrq ?T^T qq ?rpr f%pft spq" TsrpT tp- mi S' TT q"spFqr qrrf q^^qq qT spfW ?pp qq Tpff qqf -qr +i4di^l d^f qpqri 38 THE GAZETTI"- OF INDIA: EXTRAORDINARY |I>AKII SI-C..>« i 11 3R^ft-VI (f^T7(1)M) ifSTT^d/lRd %gTH^5Rr^TiT,TgT%31'i<iM |f ^Fp" f%rr 3T1R ^" 3fl%5^ W W^T it*rr if. W t/fw Tf i^pT^ J^rrr |/w^ir f, f% ^ir/^rr ^r f?rwf k; S R IR *TRR TJT 3 R ^T f%TT UTTT I *.*f. (1) *T? Rd-"J| (2) R^nrr (3)
-1. JlM-i* W HW 3ffr WT (<r# arwr ^ R-d iff # SRT UHIRIIISR" # fferR if, T^T SPT^T ^-I Rd ji # IUJIPII'.SR, Mr 4t fferRt ^t, if SIIRM yd + oiiR-d ^r ^mr t%% i) (tpf irs^T oilRd'Mi # U-HI R) II9R €t f^«TR if, T^T 3PTTT Silf+d-MI # VFT U ^ I R I ^ R, i Ht *ft fferRf #r, if SIIRM yriij + °iiftd ^T WT f^nir i) 3TTt ^i|Rd TTif oijRdifi ^TT 3RT Ufj"lR)U9R ^TPR> ^STW JiH^Rd/iH+d 3R=rfccr R H^ * MJTI+VUI #TRrRr ^ ^ T #- ^ni Rd #Rff-T" 6. 'stPU (yR-Jll) Rt*f+ 73RR" TfT ^FTT 3)Rc! + S^,+ t i Tsrn; ITR m% yfd-Ji % jyiT'Mi w^f w cffhrrr (%fer in ^R-%f^)
-11. snr ^FT Rd-MJi
-11. 1 11,2 TJTBT 11 3 dl-d,*! (d^4lH)
-11. 4 wzpiwmi
-11. 5 f^irff •wWlRf* TTBrsTRT y »\ 141 % STRTTTT gnr ^r -q-+iRd'
-11. 6 ^l-'rfl-M TftSTW ^Htsfk JM 12. 7TTT# srffep- wi %M141 # «fi,nR) rfiRln ^r?ff % ?
-13. 5PTT 3iRRd ^r JR" srx if T^TTTf
-13. 1 j ^r Tr^TRT. S^Tf^ "iff 7^
-13. 2 gir # f^fSW f^«TR (^TfR; STTTf^RT, JRfgR, *i-=f jfT-^.d irrf^)
-13. 3 | wm^'i^M •3wc^m^Rw^T^fo3ryMi'<>M wwnr% ;*rm u- -w^ 3(i> *m\ ^T jmw^ -. smi^w 39
 13. 5 T^FT fit yniRd" ftfif.-'^R.' i d /stl M H+I •L^ vrfim/f^rT (*) JI^T T^T % ^T T^T ir ft mf^T %. 15. *jfsnr *i R-.ii iu # f sfrr wf^r (wRrsr at-d^Hf, w mm) RPTTT, 2015 % s ^r *j twrRpr
 16. WT 3TT%^T TTTT? % HW ftsTrRNl fVqT^ ?RT?T fit if f ? 5H7d#
 17. ?rRr# 1! i FTfArff
@@ -149,24 +59,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. 5 n d P Hi ".dgi'i Tg" 41 Rl d ^f^H=r f f% -jwk irjfr a-Rrf sfk TTR^TT m I # TR ^T^ fSpn t ^x i~n ^=R" TJT % Tfw ir iid^ui+di ^P«r i
 3. 7 3iivui=t,ril % 65 rftTT ^ t# ^j % afrrr-Tnr ?T'4T ^TT^T ^UHiarf ^ wj w Tf|t ^frr ^pr ^n THi'^'itd" TPT ^'dPcfl # % #f s
 3. 8 3idP Hi I.H^HI 3)RP +H 'd i H ui i ^rrm" f 1% I^T 3m^T % MP'JIWH^'I, TT4" 5T? rfr yfd JI prrnT^r % T^T ~VTW. %m d'^-iMi # irr r ft afi". 'ST^T sfrr ^ f ^r (RRijm sfrr Pd+if)) 3rR)P)J), 1957 3T?TWT TT% Tf^r ^d" ferm % TR-fiT^T 'KdlH: 3IH'PH+ % fSrrr iJd=H 3TR % dTR": JT^-jf if xrm fHl+i t, TH% acdJ'iRi+iP^i, PH'-n^+t, 79mm, yRPifMf sfp" ipprpT TrfFfTf3HT -n ^iTm>-i Wl II 'WS 3(i) W3 ^1 T I^: 3WWI 47 (-*MRH ^FTf TPT, WT Tf%d" ^ ^MHIil) 3fP~ (^R-d ^T Tfff, Wf ?rf%rf ^ ^=I»P) (7f?T Wf T^^TTd; *T "sfcRUi+tfi'" % ^ *T 3^7% ^^stH •M+^RFff ^TT 9ITT%T JTMT^rwr); 3f«m (oqf^r ^rr ^rm mff Tm^rn * mr *TRCT) mrfhr •HI^I-H srfgrf^nT 1932 (1932 ^r 9) % sffnfcr TsfpFr TTIT (TTTT m wm) T ^TJT 3r *^ if -HI^RlJ) if oij 4 y | A| ^ r|- f 7TSTT R M +I ^-jfl^.d ^TFfRPT WT IT ^T (^TT ^R Ti^TRT "3Jc)<u|+cff' % ^T t 3^Tf%rT Rr>T# srf$MR<T if ^T^T *T7?f if TT7TT *cfhprtf ft, W$\ "i^T *TT5T?PT J ¥P ^PP T^mfcHl P 'U, fd^TFm, WFrer. RRmr yRRfsnff ^frr sFprRT ^rRRrrft^r srrf^rTrnfr JiiuJir) BPTTT Tmr trm # (^rq# =fiTHTJT) TT^T*q?ft^fr (srRlRim, Rt*RTT^T PHIRH ^f) %^?rTTfhpr fr ^ R r ^m TTRFT^Th^r TTrrr (T^T TT% ^fs^rra; % "3r^<ui«t>dT" ^f "J^^^f^r-r R+i-fl 3TfJr55Tf%=r t ir^t ITT4" t TTTTT 7 ^ -^ * - ^r ^r^rni^fTFft 3ftr 3<^5tM HTT^%fMt ^r STTTTRT TTMT ^Tmrr); 3fV
-
-## Provision 2
-
-2. (^irfij^^T?rm. w r H %T *r ^ H M) ( ^t m ^ s ^ r a; "3nrfafr"% *~r if.i—IRM R F T# ^rRr^rR^ TT irsr n?'*r if Rrr *=fU,i fr, ^ T% JrcKifU+iRifl, R N K + T, i s m w, TJRRR-JTT 3fR sfrpmr n^j?f»rfr ^frr anfir^ TTTTT ^IINH); H Ri ^T HTR", WT ?rf|rf ^ sq^rrra") sfrr (^rRrr ^TT ?rnr, ^TTTT ?T%T ^ ^r^q-fzr) (T^- ^ T% q-s^j^ "^'dRJl" % ^^ TT i^HRid R n fl srRioJjR-d if ^T ?T?"^ if rnrr ^n+,i t, ^r% 3H% jH-'if^.iP'i'i. R'-Hi<Tf, ^STTTW. URRRPTT ifF" 3H%.3TV|5nW 'TTf^fMt ^Tf SI I f iN JTMT J)|IN||); 3f8fgr (*nft ^ m ^m % TTif affr T%) •JTr^fr^r fTT^Jrfr srRrR^rtf 1932 (1932 ^T 9) % ST^TR <fifFjrd 'CT ('W +T dra):-t. -Tin;t ;^TT if TTT#^rff if •=$4Hii) ^TT T% f ^rarr RIH+I 4 ^^ +IAI?H^ wr if ?rf (TST SW Trs^rPT "sf^rfeft" % ^r if.-i-Hl^ R i i fi arRioilRd if ^r^f n^ti ^ "ftrrr ^ l + i f, w ^i;H^id, T?T% ^T% "j^mtli+iP^i, R'-NII+I, Rf&^r yfdRf&^rf 3ffT SfgsTTTT JfTT?%fsrrff # DTTfiRr ITTdT J(!IN|); 3r«RT fTR "ffTtf # (+MH1 ^TT TnT) Tm; ^rr^t ITT (arfSRilH. R-H+ TT^TT Rj|Rd p") % TTyHT TTTfppT f STK fsTfFTT Tltrf^T 'f.l-yl"!'-' T?TT (^T ?W% TS^TTTT if "afcrfeft" % ^T if J-HRrf R-M^l bffv)^RH if ^f T^W if inrr J^RTPT ?f, 7/*R". 3rd^lR+iP'T'l 'ifrr -H^sIM ^TTT^fsTrff ^T »l IR H ITRT ^TTWT); 3fR (T) nw ^ +H H, w w Rdi+ (RHI'+) % JTW " STT ^ mw if ^rrft^r f^rsnr sftr arm % snrfHr ^m STTHTTTT mn% siwifcr 3JHvui+riT% sTFT^r srm?^SFT3^IRH fiprr# i 1, ^FT ^ r f rw if 'f^fl^d ?T^f m ^nfnr ft^rr TPTT I TTTT, 'ifHrrPrd" Hiff f%qr TFTT f r ?^ ^ f% WT TT -^r-qr srqfSrfr d" fr, P^IM-M ^HH^i t -J*I% wsr t ^nxr m -%$% 3?^^ frnr 1 2- i f d P dl TT7T|JTT TFHf *A**,\T % HTST yn'R^I:f^TTr | f% TCH^T Tg % iTcfT 3fP" +1^H^ fH~ *T d^TT TJ^TFT. iFff "^ P -MI -M r! -^dRafi t R f ^d T'tft Wf%3I3ff, STJ^sff iff " STcff % TR"£TRT ^TH" STT^ng f RT rT-STT !??. TT^T;TP~d\ TFTd" T ? w$r ar=T^T ^fif % f%T -jrrp-^pfr ffnT W»TT ^r^f ^fsr t ^ffr ^tfd" % ir^tfpr im in f% ifdPdl ^r TJ %: yrfR ^HH ^ 3T^T?r f%^T IPTT ft #r3?r%^o|*H H ^ Md ^ d R ^I Pf^iRd f^TT #T I
-3. ^TT TTfTfTT +1^fd 7F<r ft f iffr iidJ|J|+df Wl" TpT; W "iff " smfNt ^7T ^ FT W ^TPtd" f%TT TFTT t:
-3. 1 ijdPd~ iff " 3idV.U|<t,dT ^ 'd)jT}d 7T7% f f% iidPd~f I^TH" TfJT ' H ^M ^T ^ f%TT - ^v u|'-t,7ff ?FT frrr "3TR ^TTH *rrft sprfSra- M M d i »mf ?fr 171 ^nr affr -dim •#• ijff wrdr r|rr 1
-3. 2 sid"Ji+dl 3ft " sjdPdl qifad ^rrrr | f% ^ (H T^ jn^fS-^r %i ?TT £ f% sr=r % "PT " ffd^r w it srfim?-. ftrw f%rr ITTTf irgT q-j ifcTmr % j fr 3TT v^T £, T ^T f H + if if (7)Qd | I
-3. 3 ii d P dl ^Tf *-<fl+l^. WT'Tf f f% -J^% P i| 1 i| d cjfdld^t # TfrT TP^T ST T# t, ifrr "3Td" "7K TT5 ifrr ^TfTH f^PTT t ^PTT y*iR'iI. T S KK SfT " JTfdi^^lT ^rrm % f% P-MHd •if-dN'Jl % * T# TT?£TRt IH^T ^TSTT fm 1tmf% % TST H ^ TiT f I
-3. 4 iid^i+dl Tf ^iRd w^fr f f%r ^r?r ft^fr ST^T '^fft % wmr T^T ?T iFRW d# fwr t fim:3^r in^ir PPTT ^rr T^T f 31p- ^fTTf ijvq- sqi^rT ^TT 91'R-d^i WT ^T# Slf^T " '^WrnT ^TT %T ^# t Ql*)+ 3T?ffd" ddHM J^Td" 'TJT sTT^T PpTT XT
-3. 5 iidPrfi TTcrgpT ?Tf 'dirfid ^ r rf f%^r?r d"^t srwf 3frr «iPWi ^r^mu~^- fkm f, ifr^r '^Td" TJT% WJ if
-3. 6 sid^i+dl % 65 rffjr ^t#f %?^: ^ srra"-Tm" TTITT JIdMUI ^HHI iff iff " ?5fr TTTT ^rff # fpr TT ^^pjfi+d Tft 3fdPcTi ^r%ff 11
-3. 7 JidPcfl TiTTfrT 3)fdP+d Nf V"II ^T^WT | f% Tff 3fcP^f ^ '1P «lNM*-'-I, TTW ST^" iff ^fd J) P^rnPf % T^T "J^TfT SKT dM^m # 5TT 7^t «ft, ITd" Sff " ^fd"3f (Rtd^TfR 3ffT R + H) Jff&f^m. 1957 iT-iRT "17?%:!T^:T ^T fd^fTTf T Tf^aTTT ^T i - H W d - ^t I
-3. 8 iid-"iK,df H-Tf^prTT|%^gf if Td" Rdi+ mr. w&^svr afrr dj-t.H ^r ST^T %^T ^TT 'g^rard" vf%rr 11 •pi% Wrm % 7^T if TST^rn Jf ^T d"l fly 3fjT Tf^f aq^+d PlP^d ^f if STdTiT " ^7- f%TT | | "TTHT JTT^TT % fSfTT ^ J l# #T if ?TPT: ^HTIf; 3Jd')|J|+dT%f%n' i'Hfl 3?prir aidP-O % RTT -jrr^f 3ffr if HTH": «IF1 I l - W^ 3(i) ma ^T IFTO: W * W1 <I 3T^t-XI fWw35(1)(¥)W TOT w;. T. *PT R^'JI ft^ (vrf sm^T 55TT%RT ft TnfrftTTSR ft ferRt t, TviT ar^rr ^qf#T=nff ft r>*finfn»H\ "Mr -*fr f^rfd" ft, if snf^H ^P£W o-nRri w =TPT i%% i) f^rft ST^TST) i^9T ft wftsrr ft f&rRr t, sw*^ fr -wr^t srr^sr ft ^T^TT ft fff% Jr-sprr-sTr^T fr Trf+d' j ^7% fg; 3PjpT£r ft ffefRt if mrr CRT%ST TTfi? ?rrR- f f%rr ^TTFTT^ITJ" ft *ini'-d fff-t % ^T ^TJf, ftrrir f ro IT i nn ?fwr #r fdflf f^mf ^ FT »3 spj: ^ 'jjrrdT^ ferr TO —+-
-9. j =HidRd gm^rRdJui 10- j wr f^rifhr mux f sr?r -HHciH ff^rr f ? • j ?rf% ?rff, eft f^jff^T ?nnr ^ftm f 3TJT aiR^d ^rft ^rpr ?T^T d"'4T Rni-d if ^r ^R" f j FTTAT?^
-13. J-MRH,I ^r I H^ ft yR.4f ftHTsTT 14. ^7% ^ fcrrr f /f 1 3tH^+f ^rrerr frrr ^rfrrz mf^Fpffw^n if f%?ff M P d dd k: WJ if n^f *UWP~ wir dr+H ^Rd f%TT JIUMM I TT.. / / -TTTT.VI
-MINISTRY OF MINES
-NOTIFICATION New Delhi, the 4th March. 2016 C.S.R. 279(E).—In exercise of the powers conferred by Section 13. of the Mines and Minerals (Development and Regulation) Act. 1957 (67 of 1957). the Central Government hereby makes the following rules, namely:-
-CHAPTER I: PRELIMINARY
 
 ## Provision 1
 
@@ -380,12 +272,18 @@ CHAPTER V: PREPARATION OF THE MINING PLAN AND SYSTEM OF CERTIFICATION 13, Mining
 (3) The Central Government shall dispose of. with or without modifications, the proposal received from the State Government for approval of the system referred in sub-rule (I) or modification of a system referred in sub-rule (2) above within a period of six months from the date of receipt of such a proposal:
 Provided that the Central Government may revoke such approval for reasons to be recorded in writing and duly communicated to the State Government,
 (4) The Central Government may periodically review but not later than live years the system established by the State Government in this regard.
+
+## Provision 15
+
 15. Preparation of Mining Plan.- (i) F.very mining plan under clause (b) of sub-section (2) of Section 5 shall he prepared by a person having the following qualifications and experience:
 (a) a degree in mining engineering or a post-graduate degree in geology granted by a university established or incorporated by or under a Central Act. a Provincial Act or a Stale Act. including any institutions recognised by the University Grants Commission under Section 4 of the University Grants Commission Act. 1956 (3 of 1956) or any equivalent qualification granted by any universitv or institution outside India and recognised by Government of India: and
 (b) professional experience of five years of working in a supervisory capacity in the field of mining after obtaining the degree.
 (2) Modifications to a mining plan shall be carried out by a person qualified to prepare a mining plan.
 (3) it shall be the obligation of the lessee to ensure that the mining plan is prepared in accordance with the manual prescribed by the Indian Bureau of Mines in this regard.
 (4) Preparation and modification of a mining plan as referred to in clause (b) of sub-rule i I) ol' rule 13 i)( these rules shall be done in accordance with the system approved by the Central Government under sub-rule (3) ol rule 14 of these rules.
+
+## Provision 16
+
 16. Procedure for approval of the Mining Plan.- (1) The mining plan shall be submitted to the officer specified in clause (a) of sub-rule (1) of rule 13.
 (2) livery mining plan submitted lor approval under sub-rule ( 1) shall be accompanied by such fee as may be specified by the Indian Bureau of Mines.
 (3) I he Indian Bureau of Mines shall dispose of the application for approval oflhc mining plan within a period of ninety days from the date of receiving of such application:
@@ -402,14 +300,13 @@ Provided that any such application may be entertained after the said period of t
 (4) In case of modifications to a mining plan, the provisions of rule Id shall apply munuis mutandis.
 (5) In ease of a system established by the State Government, the modification of mining plan shall be in accordance with such system.
 CHAPTER VI: EXPIRY OF A MINING EEASE
+
+## Provision 18
+
 18. Auction post expiry of a mining lease.- On the expiry of the lease period, the mining lease shall be put up tor auction as per the procedure specified in the Act and rules made thereunder.
-19. Right of first refusal.- (1) The holder of a mining lease granted for captive purpose shall ha\c the right of first refusal at the time of auction held for such lease after the expiry of the lease period in the following manner:
-(a) to be eligible to exercise the right of first refusal, the lessee shall comply with the conditions of the mining lease, the Act and the rules made thereunder till its expiry;
-(b) prior to publication of the notice inviting tender, the State Government shall give a notice to the lessee requiring the lessee to specify his willingness or non-willingness to exercise the right of first refusal in writing, within a period of thirty days of receipt of such notice:
-(c) the notice inviting tender shall specify that the lessee holding the lease prior to expiry of the mining lease has the right of first refusal and shall also specify his willingness or non-willingness specified pursuant to sub-clause (b). if any:
-(d) upon conclusion of the second round of auction, the State Government shail issue a notice to the lessee seeking written confirmation of his willingness to exercise the right of first refusal within a period of seven days of conclusion of the second round of auction: fe) the notice given under clause (d) shall be acknowledged by the lessee and who shall, within a period ol' fifteen days of receipt of the notice issued under clause (d). exercise the right of first refusal in writing to the State Government, failing which it shall be construed that the lessee is not desirous of exercising the right of first refusal and the preferred bidder shall be entitled to a mining lease in the manner provided in the Mineral (Auction) Ruies. 2015: and
-(f) if the lessee exercises the right of first refusal in terms of clause (e) and matches the highest final offer price, the lessee shall deemed to be the preferred bidder in place of the earlier preferred bidder declared after the second round of auction and shall be entitled to the mining lease in the manner provided in the Mineral (Auction) Rules. 2015.
-CHAPTER VII: LAPSE, SURRENDER OR TERMINATION
+
+## Provision 20
+
 20. Lapsing of the mining lease.- (1) Subject to the conditions of this rule where mining operations are not commenced within a period of two years from the date of execution ol'the mining lease, or is discontinued for a continuous period of two years after commencement of such operations, the mining lease shall lapse.
 (2) The lapsing of a mining lease shall be recorded through an order issued by the State Government and shall also be communicated to the lessee.
 (3) Where a lessee is unable to commence the mining operations within a period of two years from the dale of execution of the mining lease or discontinuation of mining operations for reasons beyond his control, he may submit an application to the State Government, explaining the reasons for the same, at least three months before the expiry of such period of two years:
@@ -430,6 +327,9 @@ Provided that the State Government may seek such additional information, documen
 (9) Lvery application under sub-rule (7) shall be accompanied by a fee of rupees one lakh.
 (10) The State Government shall have the right to enforce the performance security of the lessee to carry out protective, reclamation and rehabilitation measures in the leased area of the mining lease which has lapsed.
 (11) The lessee shall pay any expenditure over and above the performance security incurred by the Stale Government, towards protective, reclamation and rehabilitation measures in the leased area of the mining lease which has lapsed.
+
+## Provision 21
+
 21. Surrender of the mining lease.- (I) The lessee may make an application for surrender of the entire area of the mining lease after giving a notice in writing of not less than twelve calendar months from the intended date of surrender. Such application shall be accompanied by an approved final mine closure plan:
 Provided that the lessee may make an application for surrender of a part of the area under mining lease only in case the lessee has been unable to obtain forest clearance lor such area and in such cases, the minimum area of the mining lease shall stand adjusted accordingly.
 (2) The State Government shall allow surrender of a mining lease under sub-rule ( I ) if the following conditions are satisfied:
@@ -437,10 +337,16 @@ Provided that the lessee may make an application for surrender of a part of the 
 (b) all dues with respect to the mining lease have been settled.
 (3) In ease of surrender of the entire area of the mining lease, the performance security prov ided by the lessee shall be forfeited.
 (4) The lessee shall pay any expenditure over and above the performance security incurred by the State tjovernment. towards protective, reclamation and rehabilitation measures in the leased area of the mining lease which has been surrendered.
+
+## Provision 22
+
 22. Termination.- In the event of termination of a mining lease under the provisions of sub-section f 1) of Section
 4A. or sub-rules (8). (9) and sub-rule (10) of rule 12. or sub-rule (11) of rule 23. rule 21 or sub-rule (2) of rule 61 of these rules, the State Government shall have the right lo enforce the performance securil} of the lessee to earn out protective, reclamation and rehabilitation measures in the area.
 (2) The lessee shall pay any expenditure over and above the performance security incurred by the State Government, towards protective, reclamation and rehabilitation measures in the leased area of the mining lease which has been terminated.
 CHAPTER VIII: TRANSFERS
+
+## Provision 23
+
 23. Transfer of mining lease or prospecting licence-cum-mining lease granted through auction.- (11 Where a prospecting licence-cum-mining lease or a mining lease has been granted through auction, the holder of" such concession (the transferor) may transfer such concession in the manner specified in this rule.
 (2) The holder of a mining lease or prospecting licence-cum-mining lease which has been granted only through auction may transfer his mining lease or prospecting licence-cum-mining lease, as the case may be. to anv person eligible to hold a mining lease or prospecting licence-cum-mining lease in accordance with the Act and the rules made thereunder (the transferee) with the previous approval of the State Government. (3.) The transferor and the transferee shall, prior to the transler. jointiv submit an application to the State Government in the format specified in Schedule IX. namely the "transfer application"", which shall also contain details of the consideration payable by the transferee for the transfer, including the consideration in respect ol the prospecting operations already undertaken and the reports and data generated during the operations.
 (4) The State Government within a period of ninety days from the date of receiving a transfer application made under sub-rule (3) shall convey its decision to approve or reject such transfer for reasons to be recorded in writing:
@@ -454,33 +360,65 @@ Provided further that no such transfer of a mining lease or of a prospecting lic
 (10) The State Government shall intimate the Indian Bureau of Mines in writing about any transfer ol' a transferable concession.
 (11) The State Government may. by an order in writing terminate any mining lease or prospecting licence-cum-mining lease, as the case may be. at any time if the lessee has. in the opinion ol' the Stale Government. committed a breach of any of the provisions of this rule or has transferred such lease or any right, title, or interest therein otherwise in accordance with this rule:
 Provided that no such order shall be made without giving the lessee a reasonable opportunity of stating his case.
+
+## Provision 24
+
 24. Termination of mineral concession not granted through auction which is in violation of transfer norms.-Where the holder of a mineral concession which has been granted otherwise than through auction is found to have-(
 (a) transferred the mineral concession, or any right, title or interest therein, including by way of assignment, sublet or mortgage, or
 (b) entered into or made any arrangement, contract or understanding whereby the mineral concession holder will or may be directly or indirectly financed to a substantial extent by. or under which the operations or undertakings of the holder of the mineral concession will or may be substantially controlled by. or under which the mineral will or may be supplied, delivered or sold at substantially lower than the fair market value thereof to. or under which the sale price or profit will or may be shared with, or under which significantly higher amount(s) than the normal industry norms will or may be paid for any operation(s) to. any person or body of persons other than the holder of the mineral concession. the Slate Government may. by order in writing, terminate such mineral concession:
 Provided that no such order shall be made without giving the holder of mineral concession a reasonable opportunity of stating his case.
 Provided further that the transfer of the mineral concession taken place or the arrangement, contract or understanding entered into with the previous consent in writing of the state government before 12"' January. 2015 i.e. the coming into force of the Mines and Minerals (Development and Regulation) Amendment Act. 2015 shall not be liable for any action under this rule.
+
+## Provision 25
+
 25. Encumbrance and enforcement of security interest.- (I) A person holding a transferable collection as provided in rule 23 shall be free to create any encumbrance over the transferable concession.
 (2) In the event of enforcement of security interest with respect to such encumbrance, the mineral concession shall be assigned only to such transferee who meets all the eligibility conditions which were required to be met by the transferor for grant of the mineral concession and in the manner as specified under rule 23:
 Provided that in such cases the creditors enforcing the security interest may submit the transfer application on behalf of the transferee.
 (3) No encumbrance shall be created over a mineral concession other than a transferable concession.
 CHAPTER IX: PROCEDURE FOR OBTAINING A PROSPECTING LICENCE OR IVIINING LEASE IN RESPECT
 OF LAND IN WHICH THE MINERALS VEST IN A PERSON OTHER THAN THE GOVERNMENT
+
+## Provision 26
+
 26. Applicability of this chapter.- The provisions of this chapter shall apply only to the grant oi prospecting licences and mining leases in respect of lands in which the minerals vest exclusively in a person oilier llian ihe Government.
+
+## Provision 27
+
 27. Order of the State Government.- (1) Any person claiming to be the owner of a land and desiring to grant a prospecting licence or mining lease, as the case may be. with respect to the said land shall make an application to the Slate Government for authorising grant of a prospecting licence or mining lease, as the ease may be.
 (2) The application shall be accompanied by documentary evidence to confirm that mineral rights vest in the applicant and the applicant is the owner of the land in respect of which the prospecting licence or mining lease. as the ease may be. is proposed to be granted.
 (3) The State Government shall, upon satisfying itself of the bona fides of the applicant, pass an order, in writing, within a period of ninety days from the dale of receiving the application made under sub-rule I I). rejecting the application or authorising the applicant to grant a prospecting licence or mining lease, as the case may be, with respect to such land.
+
+## Provision 28
+
 28. Conditions of prospecting licence.- Every prospecting licence granted pursuant to rule 27 shall be subject to such conditions as may be agreed upon in writing between the grantor of the licence and the lieeneee.
+
+## Provision 29
+
 29. Conditions of mining lease.- livery mining lease granted pursuant to rule 27 shall be subject to such conditions as may be agreed upon in writing between the grantor of the lease and the lessee:
 Provided that the lessee shall be obligated to:
 (a) comply with the provisions of the rules made under Section 18; lb) comply with the provisions of Chapter V regarding preparation of a mining plan and system of certification:
 (c) operate the mine in accordance with the mining plan: and
 (d) provide the State Government with a security deposit of the value of rupees five lakhs per hectare, as security for ensuring compliance with the mine closure plan.
-30. Submission of copy of licence or lease.- Every person obtaining a prospecting licence or a mining lease under this Chapter IX shall, within three months of the grant of such licence or lease, as the case ma\ be. submit to the State Ciovernment concerned, a certified copy of the licence or lease in duplicate.
+
+## Provision 31
+
 31. Communication of transfer or assignment.- 1-1 very transferee or assignee of a prospecting licence or a mining lease or of any right, title or interest therein shall, within one month of such transfer or assignment, inform ihe State Government of the transfer or assignment and of the terms and eonditions of such transfer and assignment
+
+## Provision 32
+
 32. Prohibition of working of mines.- If the Stale Government has reason to believe that the grant or transfer of a prospecting licence or a mining lease or any right, title or interest in such licence or lease is in contravention oi' any of the provisions of this Chapter IX. the State Government may. after giving the parties an opportunity to represent their views and with the approval of the Central Government, direct the parties concerned not to undertake any prospecting or mining operations in the area to which the licence or lease relates.
+
+## Provision 33
+
 33. Returns and statements.- The holder of a prospecting licence or a mining lease shall furnish to the State Ciovernment such returns and statements and within such period as may be specified as per the rules made under Section 18.
+
+## Provision 34
+
 34. Penalty.- in the event that any prospecting licence or mining lease is granted in eontra\ ention of the pro\ isions of this Chapter IX. the grantor of the licence or lease shall be liable to be penalized under the pro\ isions of rule 54.
 CHAPTER X: REVISION
+
+## Provision 35
+
 35. Application for revision.- (1) Any person aggrieved by:
 (a) any order made by the State Government or other authority in exercise of the powers conferred on it b\ or under the Act or the rules made thereunder; or (b! non-passing of any order by the State Government or other authority in exercise of the powers conferred on it by or under the Act or the rules made thereunder, within the time prescribed therefor may. within three months of (i) the date of communication of the order to him: or (ii) the date on which the time period for passing such order expired, apply to the Central Government in the form specified in Schedule XI for passing of an order, pursuant to Section 30.
 (2) The application should be accompanied by a bank draft for rupees ten thousand as application fee drawn on a Scheduled bank in the name of'Pay and Accounts Officer. Ministry of Mines' payable at New Delhi or by way of a bank transfer to the designated bank account of the Ministry of Mines:
@@ -494,33 +432,28 @@ Provided that in case where the revision application has been tiled for the reas
 (4) After considering the records referred to in sub-rule (3). the Central Government mas confirm. modify or set aside the order or pass such other order in relation thereto as the Central Go\ eminent may deem just ami proper.
 (5) Notwithstanding anything contained in this rule, the Central Government may for sufficient cause. pending the final disposal of an application for revision, stay the execution of the order against which any revision application has been made,
 CHAPTER XI: ASSOCIATED MINERALS
-37. Associated minerals.- fhe following shall be the group of associated minerals for the purposes of Section o namely:-
-(a) Apatite, Beryl. Cassiterite. Coiumbite. Lmerald. Felspar. Lepidolite. Pitchblende. Samarskite. Sehecliie. Topaz. Tantalite. Tourmaline.
-(b) Iron. Manganese. Titanium. Vanadium and Nickel minerals.
-(c) Lead. Zinc. Copper. Cadmium. Arsenic. Antimony. Bismuth..Cobalt. Nickel. Molybdenum and 1 ranium minerals, and Gold and Silver. Arsenopyrite. Chalcopyrite. Pynte. Pyrrhotitc and Pcntlanditc.
-(d) Chromium. Osmiridium. Platinum and Nickel minerals.
-(e) Kyanite. Sillimanitc. Corundum. Dumortierite and Topaz.
-(f) Gold. Silver. Tellurium. Selenium and Pyrite.
-(g) Fluorite. Chalcocite. Selenium and minerals of/inc. Lead and Silver.
-(h) fin and Tungsten minerals.
-(i) Limestone and Magnesile.
-(j) llmenite. Monazitc. Zircon. Ruliie. Leueoxene. Ciarnet and Sillimanitc.
-(k) Sulphides of Copper and Iron.
-(1) Magnetite and Apatite.
-(m) Magnesite and Chromite.
-(n) Celesite and Phosphatie Nodules.
-CHAPTER XII: MINERALS VALUATION
+
+## Provision 38
+
 38. Sale Value.- Sale value is the gross amounl payable by the purchaser as indicated in the sale invoice where the sale transaction is on an arms" length basis and the price is the sole consideration for the sale, excluding taxes, if any.
 Explanation For the purpose ofeomputing sale value no deduction from the gross amounl will be made In respect of royalty, payments to the District Mineral Foundation and payments to the National Mineral Exploration Trust.
+
+## Provision 39
+
 39. Payment of royalty.-(1) In case processing of run-of-mine is carried out within the leased area, then royalty shall be chargeable on the processed mineral removed from the leased area.
 (2) In case run-of-mine is removed from the leased area to a processing plant which is located outside the leased area, then royalty shall be chargeable on the unprocessed run-of-mine and not on the processed product.
 (3) Wherever the Act specifies that the royalty in respect of any mineral is to be paid on an Ad valorem basis. the royally shall be calculated at the specified percentage of the average sale price of such mineral grade concentrate, for the month of removal/consumption, as published by (he Indian Bureau of Mines.
 (4) Wherever the Act specifies that the royalty in respect of any mineral is to be paid based on London Meial Exchange or London Bullion Market Association price, the royalty shall be calculated at the specified percentage of the average sale price of the metal for the month as published by the Indian Bureau of Mines, for the metal contained in the ore removed or the total by-producl metal actually produced, as the case may be. of such mineral for the month.
 (5) Wherever the Act specifies that the royally of any mineral is to be paid on tonnage basis, the royally shall be calculated as product of mineral removed or consumed from the lease area and the specified rate of royalty. 70 THE GAZETTE 01- INDIA: EXTRAORDINARY PARI II Si-v. 3(i)|
+
+## Provision 40
+
 40. Provisional Assessment and Adjustment.- (1) At the time of removal or consumption ol' mineral from the mining lease area, the lessee shall calculate the amount of Royalty, payment to the District Mineral Foundation. payment to the National Mineral Exploration Trust, based on the latest available average sale price of the said mineral grade and pay the same to the Government as provisional pa) ment for the same.
 (2) Alter the publication of the Average Sale Price of the Minerals lor the month bv the Indian Bureau of Mines. due adjustment of the actual amounts payable against the provisional payment may be made:
 Provided that if for a particular mineral grade/concentrate, the average sale price lor a State for a particular month is not published by the Indian Bureau of Mines, the last available information published for that mineral grade/concentrate for that particular State by the Indian Bureau of Mines in the last six months prev ions to the month for which assessment is done shall be used, failing which the latest information for All India lor the mineral grade/concentrate, shall be used.
-41. Royalty chargeable on dry basis.- (1) In case of metallic ores where the royalty is chargeable on the metal contained in such ore. the royalty shall be charged on dry basis on the prices published by London Vlelai Exchange or London Bullion Market Association.
+
+## Provision 42
+
 42. Computation of average sale price.- (1) The ex-mine price shall be used to compute average sale price ol mineral grade/ concentrate.
 (2) The ex-mine price of mineral grade or concentrate shall be:
 (a) where export has occurred, the l'ree-on-board (l-'.O.B) price of the mineral less the actual expenditure incurred beyond the mining lease area towards transportation charges by road, loading and unloading charges, railway freight (if applicable), port handling charges/export duty, charges for sampling and analysis, rent for the plot at the stocking yard, handling charges in port, charges for stevedoring and trimming, any other incidental charges incurred outside the mining lease area as noli lied by the Indian Bureau of Mines from time-to-time, divided by the total quantity exported.
@@ -528,67 +461,79 @@ Provided that if for a particular mineral grade/concentrate, the average sale pr
 (d) where sale has not occurred, the average sale price published monthly by the Indian Bureau of Mines for that mineral grade/concentrate for a particular Stale-
 Provided that if for a particular mineral grade;concentrate, the information lor a State lor a particular month is not published by the Indian Bureau ol' Mines, the last available information published for that mineral grade/concentrate for that particular State by the Indian Bureau oi Mines in the last six months previous to the reporting month shall be used, failing which the latest information for All India for the mineral grade/concentrate, shall be used.
 (3) The average sale price of any mineral grade/concentrate in respect of a month shall be the weighted average ol the ex-mine prices of the non-captive mines, computed in accordance with the above prov isions. the weight being the quantity dispatched from the mining lease area of mineral grade/concentrale relevant to each ex-mine price.
-43. Publication of average sale price.- The Indian Bureau of Mines shall publish the average sale price of each mineral grade/concentrate removed from the mining leases in a month in a State within 45 days from the due date for tiling the monthly returns as required under the Mineral Concession Development Rules. 1988.
-44. Average sale price of metal.- The Indian Bureau of Mines shall publish every month, the average sale price ol the metal in Indian Rupees in the manner specilled below.
-(i) In respect of Aluminium. Copper. Lead. Nickel. Tin. and /.inc. the settlement price of London Meial Exchange for the said metals available during all the days of the month shall be multiplied by the reference rate, for the day. of the Reserve Bank of India, for the currency in which the price is obtained.
-(ii) In respect of Cold and Silver, the London Bullion Market Association auction price shall be taken.
-(iii) Where the Reserve Bank of India reference rale is not available for any day on which the London Melal Exchange/London Bullion Market Association price is available, the Reserve Bank of India reference rate for the immediately preceding day shall be used. L^n n w^s 3(i)| Wcf ^T TFTO: JfRT'-ffOT 7!
-(iv) The simple average for the month of the daily prices of the metal worked out in Indian Rupees as specified above shall be published by the Indian Bureau of Mines as the average sale price of ihe said metal for ihai month.
+
+## Provision 45
+
 45. Formula for calculating average sale price for metallurgical grade Bauxite to be used in alumina and aluminium extraction. Limestone, Tungsten.- (1) The State Government shall arrive at the average sale price o\' metallurgical Bauxite in the following manner: Average sale = 52.9/100 \ Percentage of AU'T in \ Average aluminium price in Price bauxite on dry basis Indian rupee for the month as published by IBM (2i The following procedure shall be used by IBM for publishing the average sale price of I imestone:
 (a) Weighted average of non-captive prices computed for all India for the month: or
 (b) 115% of the weighted average captive prices for the State for the month. whichever is higher. (.3) The following procedure be used by IBM for publishing the average sale price of Tungsten concentrate: Average = Lowest price of WO, per \ Average of RBI Reference rates ioi Sale Price.,.,, the month metric tonne lor the month Highest price of WO, per metric tonne for the month 2 The monthly prices available in Mineral Industry Surveys of I'SGS shall be taken bv the IBM for compiling the average sale price of tungsten concentrate.
-46. Average sale price in respect of run-of- mine.- (1) Based on such geological studies as may be deemed to be necessary and the data/information furnished in the Mining Plan by the lessee, the Indian Bureau of Mines shall establish the average percentages of lumps and fines present in run-of-mine for a State. Such average percentage of lumps and fines may be revised by Indian Bureau of Mines as and when found necessary.
-(2) The Indian Bureau of Mines shall publish the data sources and methodology used for arriving at such average percentages in respect of any mineral.
-(3) Using the average percentage of lumps and fines and the average sale prices of lumps and lines of that mineral grade for the month, the Indian Bureau of Mines shall publish the average sale price of all grades ol' run-of-minc. wherever required, for each State ever) month.
-47. Power to issue directions by Controller General.- Controller General of Indian Bureau of Mines mav issue necessary directions, as and when required, to give effect to the provisions of this chapter.
-CHAPTER XIII: PAYMENTS
-48. How the fees and deposit to be made:- Any amount payable under the Act or rules made thereunder except that payable in respect of revision petition under sub-rule (2) of rule 35. shall be paid in such manner as the State Government mav specify in this behalf.
+
+## Provision 49
+
 49. Payment of interest.- The State Government may. without prejudice to the prov isions contained in the Act or rules made thereunder, charge simple interest at the rate of 24% per annum on any rent, royalty or fee other than the fee payable under sub-rule (2) of rule 35 or other sum due to that Government under the Act or rules made thereunder or terms and conditions of any mineral concession from the sixtieth day ol' the expiry of the dale fixed by that Government for payment of such royalty, rent, fee or other sum and until payment of such royally. rent, fee or other sum is made.
 50. Payments under Section 9B and Section 9C- In addition to the payments specified herein, the holder of a mining lease or a prospecting lieence-cum-mining lease shall be required to pay monies to the District Mineral Foundation and the National Mineral Exploration Trust in accordance with the prov isions of Section 9B and Section 9C respectively, and the rules in relation thereto.
-51. Payments under Rule 13 of the Mineral (Auction) Rules, 2015.- In addition to the payments speciiled herein.. the holder of a mining lease or a prospecting licence-cum-mining lease shall be required to pay the applicable amount quoted under Rule 8 of the Mineral (Auction) Rules. 2015 to the State Government on a monthly basis.
-CHAPTER XIV: COMPENSATION
-52. Payment of compensation to owner of surface rights etc.- i 1) The holder of a mineral concession shall be liable to pay to the occupier of the surface of the land over which he holds the concession, such annual compensation as may be determined by an officer appointed by the State Government by notification in this behalf in the manner provided in sub-rules (2) to (4).
-(2) In the case of agricultural land, the amount of annual compensation shall be worked out on the basis of the average annual net income from the cultivation of similar land for the previous three years.
-(3) In the case of non-agricultural land, the amount of annual compensation shall be worked out on the basis of average annual letting value of similar land for the previous three years.
-(4) The annual compensation referred to in sub-rule (1) shall be payable on or before such dale as may be specified by the State Government in this behalf.
+
+## Provision 53
+
 53. Assessment of compensation for damage.- (1) After the cessation of mining aetixities as a consequence ot' expiry, lapsing, surrender or termination of a mineral concession, the State Government shall assess the damage. if any. done to the land by the reconnaissance or prospecting or mining operations, as the case may be. and shall determine the amount of compensation payable by the mineral concession holder, as the case may be. to the occupier of the surface land.
 (2) liver}' such assessment shall be made within a period of one year from the date of cessation of mining activities as a consequence of expiry, lapsing, surrender or termination of the mineral concession and shall be carried out by an officer appointed by the State Government by notification in this behalf.
 CHAPTER XV: PENALTY
+
+## Provision 54
+
 54. Penalty.- Any contravention of any provision of these rules shall be punishable with imprisonment tor a term which may extend to two years or with tine which may extend to rupees live lakhs, or with both, and in the ease of a continuing contravention, with additional fine which ma; extend to rupees lift; thousand for even day during which such contravention continues after conviction for the first such contravention.
 CHAPTER XVI: REPEAL AND SAVING
+
+## Provision 55
+
 55. Repeal and saving.- (1) On the commencement of these rules, the Mineral Concession Rules. 1960 shall cease to be in force with respect to all minerals for which the Minerals (Other than Atomic and 1 lydroearbons Energy Minerals) Concession Rules. 2015 are applicable, except as regards things, done or omitted to be done before such commencement.
 (2) On the commencement of these rules, with respect to the minerals to which these rules apply, any reference to the Mineral Concession Rules. 1960 in the rules made under the Act or any other document shall be deemed to be replaced with Minerals (Other than Atomic and Hydrocarbons Energy Minerals) Concession Rules. 2015. to the extent it is not repugnant to the context thereof.
 CHAPTER XVII: MISCELLANEOUS
-56. Amalgamation of leases.- The State Government may. in the interest of mineral development and with reasons to be recorded in writing, permit amalgamation of two or more adjoining leases held by a lessee:
-Provided that the period of amalgamated leases shall be co-terminus with the lease whose period will expire first.
-57. Extent of area granted under a mineral concession.- Extent of area granted under a mineral concession shall also include non-mineralised area required for all the activities falling under the detlnition of'mine' as defined in clause (j) of sub-section (1) of Section 2 of the Mines Act. 1952 (35 of 1952).
-58. Power to rectify apparent mistakes.- Any clerical or arithmetical mistake in any order passed by the Government or any other authority or officer under these rules and any error arising therein due to accidental slip or omission, may. within two years from the date of the order, be corrected by the Government, authority or officer, as the ease may be:
-Provided that no rectification order prejudicial to any person shall be passed unless such person has been given a reasonable opportunity of being heard.
+
+## Provision 59
+
 59. Copies of licences and leases and annual returns to be supplied to Government.- (1) A copy of e\eiy mineral concession granted or renewed under the Act and rules made thereunder shall be supplied by each. State Wl II W'J^ 3(i) W 3H i r a^: ^IfflHH'J 73 Government within two months of such grant or renewal to the Controller General. Indian Bureau of Mines and the Director General. Directorate General of Mines Safety.
 (2) A consolidated annual return of all mineral concessions granted or renewed under the Act and rules made thereunder shall be supplied by each State Government to the Controller General. Indian Bureau of Mines in such form as may be specified by him. not later than the 30lh day of June following the year to which the return relates, a copy of which shall also be supplied by the Stale Government to the Director General. Directorate General of Mines Safety at the same time.
+
+## Provision 60
+
 60. Lessor to supply certain information to the lessee.- Where any area has previously been held under a mineral concession, the person who was granted such concession shall make available to the new concession holder the original or certified copies of all pians including abandoned workings in that area. 6!. Change of name, nationality, etc. to be intimated.- (1) An applicant for. or the holder of a mineral concession shall intimate to the State Government within sixty days any change that may take place in his name, nationalilv or other particulars furnished to the State Government.
 (2) It" the holder of a mineral concession fails without sufficient cause to furnish the information referred to in sub-rule (1). the State Government may impose a line which may extend to live lakh rupees and in the ease ol continued contravention of the provisions of sub-rule (1) the State Go\ eminent may terminate the mineral concession:
 Provided that no such order shall be made without giving the concession holder a reasonable opportunity of stating his case.
+
+## Provision 62
+
 62. Previous approval of the Central Government or relaxation from the Central Government to be obtained through State Government.- Where'in any case, previous approval of the Central Government or relaxation from the Central Government is required under the Act or rules made thereunder, the application for such approval shall be made to the Central Government through the State Government.
-63. Facilities for training of students.- (1) livery owner, agent or manager of a mine shall permit researchers or students of mining, geological and mineral processing institutions approved by the Central Government or State Government to conduct research or acquire practical training of the mines and plants operated by them and provide all necessary facilities required for the training of such students.
-(2) Applications for research or training from students of institutions teaching mining, geology or mineral processing shall be forwarded to the owner, agent or manager of a mine through the Principal or Head of the Institution,
-(3) Cases of refusal to provide facilities for research or practical training by any owner, agent or manager of a mine shall be referred to the Controller General. Indian Bureau of Mines for his decision within a period o\ thirty days.
+
+## Provision 64
+
 64. Geophysical data to be supplied to the Geological Survey of India and the Department of Atomic Energy.-
 (1) A mineral concession holder shall furnish -
 (a) all geophysical data relating to prospecting or mining fields or engineering and ground water sur\e\s. such as anomaly maps, sections, plans, structures, contour maps. logging collected by him during the course of reconnaissance or prospecting or mining operations, to the Director General. Geological Survey of India. Calcutta and the Director of Geology and Mining of the State (by whatever name called) in which the reconnaissance or prospecting or mining operations are carried on.
 (b) all information pertaining to incidental investigations of atomic minerals discovered and slacked b\ him during the course of reconnaissance or prospecting or mining operations to the Director. Atomic Minerals Directorate for Exploration and Research, Hyderabad, and to the Director of Geology and Mining of the State (by whatever name called), in which the reconnaissance or prospecting or mining operations are earned on.
 (2) Data or information referred to in sub-rule (1) shall be furnished every year reckoned from the dale ol commencement of the period of the mineral concession.
+
+## Provision 65
+
 65. Special provisions relating to atomic minerals.- (1) Notwithstanding anything contained in the rules, the prospecting or mining operations shall be subject to following conditions:-
 (a) If the holder of a mineral concession discovers any atomic mineral in the area granted under concession, not specified in the concession, discovery of such mineral shall be reported lo ihe Director. Atomic Minerals Directorate for Exploration and Research. Hyderabad within thirty days from the dale of discovery of such mineral:
 (b) the concession holder shall not win and dispose of such atomic mineral and the same shall be dealt w itii in the manner prescribed in the rules made under Section 11B:
 (c) the quantities of atomic minerals recovered incidental to such prospecting/mining operations shall be collected and stacked separately and a report to that elf eel shall be sent to the Secretary. Department oi Atomic Energ). Mumbai and the Director. Atomic Minerals Directorate tor Exploration and Research. Hyderabad every three months lor such further action b_\ the concession holder as may be directed by the Atomic Minerals Directorate for Exploration and Research or the Department of Atomic Energy.
+
+## Provision 66
+
 66. Lease period for more than one mineral in an area.- Where more than one mineral is found in an area granted through auction, the period of lease for all minerals shall be co-terminus with that for which the lease-was originally granted. 67 Issue of notification where prospecting operations are to be undertaken.- (I) Where a prospecting operation is to be undertaken by the Geological Survey of India, the Indian Bureau of Mines, the Atomic Minerals Division of the Department of Atomic Energy of the Central Government, the Directorate o\~ Mining and Geology of any State Government (by whatever name called), or the Mineral Exploration Corporation limited. a Government Company within the meaning of clause (45) of Section 2 of the Companies Act. 2013 i IK i>\ 2013). and any such entity that may be notified for this purpose by the Central Government, the State Government shall issue a notification in the official Gazette giving details of the area, and the period for which prospecting operations are to be undertaken.
 (2) The State Government shall not grant any mineral concession to any other person for an area or a part thereof in relation to which a notification has been issued under sub-rule (1).
 (3) The State Government may revoke a notification issued under sub-rule (1). if the prospecting operations have been completed before the expiry of the period stated in the notification.
+
+## Provision 68
+
 68. Prospecting or mining operation by State Governments.- A State Government may. after prior consultation with the Central Government and in accordance with the rules made under Section IX. undertake reconnaissance, prospecting or mining operations of any mineral listed in Part C of the first Schedule to the Net in any area within that State which is not already held under any mineral concession:
 Provided that in such a case the State Government shall issue a notification in the Official Gazette giv ing details of the area and the period for which such operations are proposed to be undertaken:
 Provided further that, if the State Government fails to undertake reconnaissance, prospecting or miniim operations within the period mentioned in the notification, the notification so issued shall lapse at the expiry of the said period unless the period is extended by a fresh notification.
-69. Boundaries below the surface.- The boundaries of the area covered by a mining lease shall run verticalh downwards below the surface towards the centre of the earth.
+
+## Provision 70
+
 70. Pending Applications.- An application pending at the commencement of these rules, which is not inconsistent with the Act and rules made thereunder shall be disposed of in accordance with the prov isions of these rules.
 SCHEDULE I See rule 5(1)|
 FORMAT OF APPLICATION TO BE MADE BY A HOLDER OF A RECONNAISSANCE PERMIT FOR

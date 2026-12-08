@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) of this Section any amount due from an employer under the provision of this Act or the scheme framed thereunder shall be deemed to b the first charge on the assets of the establishment and shall, notwithstan­ ding anything contained in any other law for the time being in force, be paid in priority to all other debts.
 14. FUND DEEMED O BE RECOGNISED GRATUITY FUND UNDER INCOME-TAX AGT 1961 For the purpose of the Income-tax Act, 1961 the Gratuity Fund shall be deemed to be recognised Gratuity Fund within the meaning of Section 43 of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 61]]
-
 ## Provision 15
 
 15. PROTECTION AGAINST ATTACHMENT:— The gratuity payable under this Act to an employee shall not be liable to attachment in execution of any decree or order of any Civil, Revenue or Criminal Court. 16 MODE OF RECOVERY OF MONEY DUE FROM

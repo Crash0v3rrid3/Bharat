@@ -441,10 +441,6 @@ PART II Manufacture of Replica of Firearms
 (iii) date of the inspection of the specimen by the Directorate of Inspection.
 Illustration: If four different types are approved after inspection, the specimens will be described as A, B, C and D and the following shall be engraved on each replica in addition to the name of manufacturer vide sub-rule (1):-"A/001 (DD-MM-YYYY)" where,─ ‘A' represents the type of approved replica; '001' represents the serial number; and the date within brackets indicates the date of certificate of inspection recorded by the Directorate of Inspection.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 70
 
 70. Maintenance of records by manufacturer of replicas of firearms.─ (1) The manufacturer shall maintain records of manufacture and sale of replicas in the format given in the following table, namely:-– Table Serial Date Date of Name and Name and Particulars Particulars Balance No. of of disposal address of address of of export of Stock in certificate firearm purchaser arms permission hand manuf replica if sold to dealers to received if of acture manufac individual whom exported innocuous-tured in India supplied directly ness for sale or export
@@ -1067,10 +1063,6 @@ IDENTITY OF THE APPLICANT
 6. Address of the branch or representative office by which the application is being filed Telephone (office/residence) Mobile No. E-mail *Nearest Police Station *Note - Nearest Police Station means the police station under whose jurisdiction the place given in the address comes
 OTHER PARTICULARS OF THE APPLICANT
 
-**Citation candidates**
-
-- [[Statutes/central/1959-the-arms-act-b629434678-21d48197bfec]]
-
 ## Provision 19
 
 19. Whether the licensee, since the last renewal/issuance of licence has been –
@@ -1157,9 +1149,4 @@ IDENTITY OF THE SECOND ADDITIONAL LICENSEE
 2. Parent/Spouse Name
 3. Relationship with parent licensee
 4. Present Address District State Telephone Number Office Residence Mobile Number Nearest Police Station
-
-**Citation candidates**
-
-- [[Provisions/central/1959-the-arms-act-b629434678-21d48197bfec#Provision 5]]
-- [[Statutes/central/1959-the-arms-act-b629434678-21d48197bfec]]
 

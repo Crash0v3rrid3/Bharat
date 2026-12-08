@@ -127,10 +127,6 @@ Explanation.—For the purposes of this clause, “tariff” includes fares, rat
 (zh) to determine the amount of monetary penalty;
 (zi) any matter subsidiary or incidental to the matters referred to in this sub-section.
 
-**Citation candidates**
-
-- [[Provisions/central/2008-the-airports-economic-regulatory-authority-of-india-act-ed3e76b112-e8debd6d50d0#Provision 13]]
-
 ## Provision 11
 
 11. Power of Central Government to make rules to implement Convention.—(1) Subject to the provisions of section 34, the Central Government may, by notification in the Official Gazette, make such rules as appear to it to be necessary for carrying out the Convention relating to International Civil Aviation signed at Chicago on the 7th day of December, 1944 (including any Annex thereto relating to international standards and recommended practices) as amended from time to time.
@@ -154,10 +150,6 @@ Explanation.—For the purposes of this clause, “tariff” includes fares, rat
 (2) In any such case the Central Government may, without prejudice to the powers conferred by section 13, by notification in the Official Gazette, make such temporary rules with respect to aircraft and persons travelling or things carried therein and aerodromes as it deems necessary in the circumstances.
 (3) Notwithstanding anything contained in section 34, the power to make rules under sub-section (2) shall not be subject to the condition of the rules being made after previous publication, but such rules shall not remain in force for more than three months from the date of notification:
 Provided that the Central Government may by special order continue them in force for a further period or periods of not more than three months in all.
-
-**Citation candidates**
-
-- [[Statutes/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93]]
 
 ## Provision 15
 

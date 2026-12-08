@@ -56,10 +56,6 @@ PART VI - PRIVILEGES OF REGISTERED PRACTITIONERS
 (b) Sign or authenticate a medical or physical fitness certificate required by any law or rule to be signed or authenticated by a duly qualified medical practitioner;
 (c) Give evidence at any inquest or in any court of law as an expert under section 45 of the Indian Evidence Act, 1872 on any matter relating to medicine.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 38
 
 38. Exemption from serving on inquests – Not withstanding any thing in any other law for the time being inforce, every registered practitioner shall be exempt, if he so desires, from serving on any inquest or as a juror or assessor under the code of Criminal Procedure, 1898.

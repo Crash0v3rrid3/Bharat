@@ -37,10 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) in sub-section (5), for the words, figures, letters and brackets "under clause (ii) of section 46A or clause (a) of section 48", the words, figures and letter "under section 46A or section 48" shall be substituted;
 (10) in section 85, in sub-section (2), in clause (o), for the words and figures— Act V of (cid:9) "the Code of Criminal Procedure, 1898,", the words and .(cid:9) figures-of.(cid:9) "the Code of Criminal Procedure, 1973," shall be substituted and shall be deemed to have been substituted with effect from the 1st day of April, 1974.
 
-**Citation candidates**
-
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 2]]
-
 ## Provision 3
 
 3. Amendment of Ben. Act V of 1922.—In the Bengal Amusements Tax Act, 1922, after section 10, the following section shall be inserted:— "Other mode(cid:9) 10A. (1) Notwithstanding any proceeding being initiated under sub-section (1) of section 10, for recovery of any sum due on account of entertainments tax, surcharge, additional surcharge or penalty as a public demand in respect of cinematograph exhibition, the prescribed authority referred to in section 8A may, at any time or from time to time by notice in the prescribed form require any person from whom money is due or may become due to the proprietor or any person who holds or may subsequently hold money for or on account of such proprietor, to deposit into a Government Treasury or the Reserve Bank of India under the appropriate head of account, either forthwith upon the money becoming due or being held or at or within the time specified in the notice (not being before the money becomes due or is held), so much of the money as is sufficient to pay the amount due by such proprietor in respect of the arrears or the whole of the money when it is equal to or less than the amount due. 63 West Ben. Act (Section 3.)
@@ -177,11 +173,6 @@ Explanation.—For the purpose of this entry, the expression "Meat" shall includ
 (b) against serial No. 3 in column (1), the entries relating thereto in column (2) shall be omitted;
 (c) for the entries in column (2) against serial No. 8 in column (1), the following entries shall be substituted:— "Electrically operated office machines and apparatuses (including tabulating, duplicating, cash registering, cheque writing, accounting, statistical indexing and card-punching machines) and spare parts, accessories and components of all varieties of typewriters and office machines (whether electrically operated or not), excluding any such goods specified in any other Schedule.";
 (d) for serial No. 16 in column (1) and the entry relating thereto in column (2), the following serial Nos. and entries relating thereto shall be inserted in column (1) and column (2) respectively:— "16. Apparatus for making coffee under pressure, commonly known as espresso. 75 West Ben. Act (Section 6.)
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 4]]
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 17
 

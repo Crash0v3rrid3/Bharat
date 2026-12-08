@@ -27,6 +27,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Words and expressions used and not defined in these regulations but defined in the Act shall have the meanings respectively assigned to them in the Act.
 CHAPTER II
 SUBSCRIBER EDUCATION AND PROTECTION FUND
+
+## Provision 3
+
 3. Establishment of Fund.-The Fund under sub-section (1) of Section 41 of the Act shall be established by the Authority.
 
 ## Provision 4
@@ -97,6 +100,9 @@ COMMITTEE FOR THE FUND
 (2) The expenses including travel and other allowances of members of the committee, who are not officials of the Authority, and invitees who are not officials of the Authority, may be borne by the Fund.
 CHAPTER IV
 INVESTMENT, ACCOUNTS AND AUDIT
+
+## Provision 10
+
 10. Investment, maintenance of accounts and audit of accounts.- (1) The Authority shall ensure maintenance of proper and separate accounts and other relevant records in relation to the Fund giving therein the details of all receipts to, and, expenditure from, the Fund and other relevant particulars.
 (2) The accounts referred to in sub regulation (1) shall be prepared and audited before the expiry of six months from the end of each financial year.
 Explanation.— For the purpose of this sub-regulation, “financial year” means the period from the 1st day of April of a year to the 31st day of March of the following year.

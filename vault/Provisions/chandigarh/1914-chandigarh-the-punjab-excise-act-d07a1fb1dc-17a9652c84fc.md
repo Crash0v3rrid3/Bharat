@@ -183,6 +183,10 @@ LICENSES, PERMITS AND PASSES and 34. (1) Every license, permit or pass granted u
 (f) Where a license, permit or pass has been granted on the application of the grantee of a lease under this Act, on the requisition in writing of such grantee; or
 (g) At will, if conditions of the license or permit provide for such cancellation or suspension.
 
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
+
 ## Provision 37
 
 37. Power to cancel any other license.—When a license, permit or pass held by any person is cancelled under clause (a), (b), (c), (d), or (e) of Section 36, the authority aforesaid may cancel any other license, permit or pass granted to such person by or by the authority of the Lieutenant Governor of Delhi within the same district under this Act or under any other law for the time being in force relating to excise revenue or under the Opium Act, 1878 and the Excise Commissioner, may cancel any such license permit or pass granted to such person in any district to which this Act applies.

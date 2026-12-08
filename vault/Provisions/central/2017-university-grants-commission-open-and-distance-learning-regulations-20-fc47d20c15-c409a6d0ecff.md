@@ -19,10 +19,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) These regulations shall apply to a University referred to under clause (f) of section 2 of the University Grants Commission Act, 1956, an Institution Deemed to be University under section 3 of the said Act, for all degree programmes of learning at the undergraduate and post-graduate level, other than programmes in engineering, medicine, dental, pharmacy, nursing, architecture, physiotherapy and programmes not permitted to be offered in distance mode by any other regulatory body.
 (4) These regulations shall come into force from the date of their publication in the Official Gazette.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Recognition of Higher Educational Institutions offering programmes in Open and Distance Learning mode—

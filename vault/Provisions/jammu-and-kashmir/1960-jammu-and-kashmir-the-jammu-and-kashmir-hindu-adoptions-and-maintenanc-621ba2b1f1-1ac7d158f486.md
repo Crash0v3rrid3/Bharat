@@ -247,10 +247,6 @@ REPEALS AND SAVINGS
 
 29. Repeals.––Sub-section (2) of section 27 of the Hindu Succession Act 1956 (XXXVIII of 1956) is hereby repealed.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-hindu-succession-act-27202f877d-c71d58f88b54]]
-
 ## Provision 30
 
 30. Savings.––Nothing contained in this Act shall affect any adoption made before the commencement of this Act, and validity and effect of any such adoption shall be determined, as if this Act had not been passed.

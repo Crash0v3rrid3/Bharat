@@ -47,16 +47,6 @@ OF REDRESSAL COMPLAINT ( N DAYS! HRS/MTS) mi REERTINQ FQRMAT§ - GEARANTEED STAN
 7. Problem in Grid Substation
 8. Failure of 1 Power Transformer
 9. Period of Scheduled
-10. (i). Voltage fluctuations in case fault is identified ' '_ to a local _ '.-_ problem on the Transformer
-10. (ii).(a). Voltage fluctuation in case no expansion augmentation ofnetwork required
-10. (ii).(b). Voltage fluctuations . in case expansion augmentation ofnetwork required
-11. (i). Accuracy testing of Meter l 1.(ii). Defective! stuck Meter
-11. (iii). Burnt Meter
-12. (i). Consumer’s name change
-12. 01). Transfer of name to legal heir
-12. (iii). Load Reduction
-12. (iv). Change of ' Category
-12. (v). Shifiing of Meter/ Service Line BIC.
 
 ## Provision 13
 

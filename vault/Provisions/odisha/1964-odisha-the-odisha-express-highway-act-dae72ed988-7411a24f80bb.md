@@ -1,0 +1,111 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1964-odisha-the-odisha-express-highway-act:7411a24f80bb"
+source_text_sha256: "7411a24f80bb4829646894a309546ee8c4cd2036b718f302949e9c7477eff950"
+---
+
+# The ODISHA EXPRESS HIGHWAY ACT, 1964
+
+Original: [[Statutes/odisha/1964-odisha-the-odisha-express-highway-act-dae72ed988-7411a24f80bb]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title, extent and commencement. - (1) This Act may be called the Orissa Express Highway Act, 1964.
+(2) It extends to the whole of the State of Orissa.
+(3) It shall come into force on such date as the State Government may, by notification, appoint.
+
+## Provision 2
+
+2. Definitions. - In this Act unless the context otherwise requires-
+(a) “Express Highway” means any road declared to be an express highway in accordance with the provisions of Section 1 and includes-
+(i) any land acquired or demarcated with a view to constructing an express highway along it,-
+(ii) the slopes, berms, burrow-pits, footh-paths, pavements and side and catch and boundary drains attached to such road;
+(iii) all bridges, culverts, causeways, carriage ways or other structures built on or across such roads; and
+(iv) the trees, fences and posts and boundary furlong and mile stones and other highway accessories and materials stacked on the road ; and
+(b) “prescribed” means prescribed by rules made under this Act.
+
+## Provision 3
+
+3. Declaration of express highway. - (1) Whenever in the opinion of the State Government it is expedient in the public interest to provide for special communications for the transport of any particular class of goods, or for any particular class of vehicles, or any particular class of traffic the State Government may-
+(a) by notification declare any road constructed for such purposes, defining the limits thereof, to be an express highway and in like manner after the said limits;
+(b) from time to time alter or modify all or any of the purposes for which such express highway may be used; and
+(c) specify from time to time the extent to which such user shall be to the exclusion of any other user of the road as a highway.
+(2) All notifications issued under this section shall, as soon as they are issued, be laid before the State Legislature for a period of fourteen days which may be comprised in one or more sessions and shall be subject to such modifications as the legislature may make therein during the said period.
+
+## Provision 4
+
+4. Restrictions on the right of user. - Notwithstanding anything to the contrary in any other law or in any practice, custom or usage no right of user in respect of an express highway shall be exercised except in accordance with the provisions of this Act and the rules, orders and directions made or issued thereunder.
+
+## Provision 5
+
+5. Regulation of user by permits and licences. - The State Government may from time to time having regard to the specific purposes required to be served by any express highway and with a view to securing safety of traffic thereon and the prevention of damage thereto-
+(a) require permits and licences to be taken out by persons using any express highway in such form and manner, subject to such terms and conditions and on payment of such fees, if any, as may be prescribed:
+Provided that no fees shall be required to be paid in respect of a person using such highway as a pedestrian;
+(b) subject to such conditions as may be prescribed, prohibit or restrict the plying of vehicles of any laden weight on or over such express highway or such part thereof as is not designed to carry such vehicles;
+(c) close the express highway or any portion thereof for such period or periods as they deem fit for effecting repairs or protective works in respect of ail or any class of traffic;
+(d) impose minimum or maximum limits and other reasonable restrictions in respect of speed or laden weight of vehicles; or
+(e) otherwise control and regulate the user of such express highway so as to facilitate the unimpeded flow of such traffic for which the highway is mainly designed or for the time being is specially intended to subserve.
+
+## Provision 6
+
+6. Levy of tolls. - (1) The State Government may, in accordance with the rules to be made in that behalf, levy such rates of toll as they may, from time to time declare by notification in that behalf, for the carriage of any goods or for the carraige of any goods or for the passage of any vehicle or animal upon any express highway or portion thereof constructed, developed or maintained by the State Government and different rates of toll may be levied in respect of different express highways, or different portions thereof:
+Provided that no toll shall be levied in respect of any over bridge constructed on or across an express highway or in respect of any crossing thereon approved by the prescribed authority.
+(2) The collection of such tolls may be placed under the management of such persons, subject to such terms and conditions as the State Government may deem fit and proper. (2-a) The State Government may in such circumstances and subject to such conditions as may be prescribed and upon application made in that behalf by the owner of any goods vehicle or animal in respect of which toll is leviable under Sub-section (1), permit such owner to compound the toll payable in respect of the goods, vehicle or animal by paying in lieu thereof a sum fixed in such manner as may be prescribed.
+(3) In case of non-payment of any such toll on demand, the officers appointed to collect the same may seize the goods, vehicle or animals, as the case may be, on which the toll is chargeable or may seize any part of the goods or any part of the burden carried by the vehicle or animal of sufficient value to defray the toll; and, if any toil along with the cost arising from such seizure, remains undischarged for twenty-four hours, the case shall be brought before the officer appointed to superintend the collection of the said toll, who may sell the property seized for discharge of the toll, and all expenses occasioned by such non-payment, seizure and sale, and cause any balance that may remain to be returned, on demand, to the owner of the property, and the said officer, on receipt of the property; shall forthwith issue a notice that, at noon of the next day, exclusive of Sunday, or any closed holiday, he will sell the property by auction:
+Provided that, if, at any time before the sale has actually begun, the person whose property has been seized shall tender the amount of all the expenses incurred, and of double the toll payable by him, the said officer shall forthwith release the property seized.
+(4) No toll shall be paid for the passage of-
+(a) vehicles belonging to or in the service the Military, Naval or Air Force of the Union;
+(b) any fire service or ambulance vehicle; or
+(c) vehicles belonging to the Police Department of the State Government while carrying Police Officers on duty.
+(5) All Police Officers shall be bound to assist the toll collectors, when required, in the execution of this Act; and, for the purpose, shall have the same power which they have in the exercise of their common police duties.
+(6) Every person, other than the persons appointed to collect the tolls under this Act, who shall levy or demand any toll in respect of any express highway and also every person who shall unlawfully and extortionately demand, or take any other higher toll than the lawful toll, or under colour of this Act seize or sell any property knowing such seizure or sale to be unlawful, or in any manner unlawfully extort money or any valuable thing from any person under colour of this Act shall be liable on conviction before a Magistrate to imprisonment for any term not exceeding six calendar months, or to fine not exceeding two hundred rupees, any part of which fine may be awarded by the Magistrate to the person aggrieved but this remedy shall not be deemed to bar or affect his right to have redress by suit in the Civil Court.
+(7) The proceeds of all tolls levied under this Act in respect of any express highway shall be utilised meeting the expenses incurred by the State Government in the construction, maintenance and development of that highway and for purposes ancillary or incidental thereto.
+
+## Provision 7
+
+7. Delegation of powers. - The State Government may, by notification, delegate their powers under all or any of the provisions of this Act except Clause
+(a) of Sub-section (1) of Section 3, Section 5, Section 11 and Section 14 to be exercised by any officer or authority as the State Government may deem fit:
+Provided that in exercise of such powers the officer or authority concerned shall remain subject to the control of the State Government and to such directions as they may issue from time to time in that behalf.
+
+## Provision 8
+
+8. Penalty. - Any person found guilty of-
+(a) contravention of any of the provisions of this Act or any rule or order made thereunder; or
+(b) wilful disobedience of any directions issued or of any prohibition or restriction imposed under the said provisions or in pursuance thereof ; or
+(c) causing any damage to or obstruction on any express highway, shall on conviction be punished with fine which may extend to five hundred rupees, and in cases failing under Clause (c) shall in addition be liable to pay the cost of repair of such damage or the cost of removal of such obstructions, as the case may be.
+
+## Provision 9
+
+9. Compounding of offences. - An offence committed by any person under this Act may be compounded by any officer or authority, specially empowered by the State Government in that behalf, on payment of such sum as such officer or authority may determine and on payment thereof-
+(a) no proceedings shall be commenced against such person; and
+(b) if any proceedings have already been commenced against such person such proceedings shall not be further proceeded with.
+
+## Provision 10
+
+10. Bar of suit etc. - No suit, prosecution or legal proceedings shall be instituted against any authority or officer or person duly authorised under this Act in respect of anything in good faith done or intended to be done under this Act or the rules or orders made thereunder.
+
+## Provision 11
+
+11. Power to make rules. - (1) The State Government may, by notification and subject to the conditions of previous publication, make rules to carry out the purposes of this Act.
+(2) All rules made under this section shall, as-soon as they are made, be laid before the State Legislature for a period of fourteen days which may be comprised in one or more sessions and shall be subject to. such modifications as the legislature may make therein during the said period.
+
+## Provision 12
+
+12. Act to override other laws. - (1) On and after the declaration of a road as an express highway under Clause (a) of Sub-section (1) of Section 3, the provisions corresponding to any of the provisions of this Act, and applicable to such road, shall cease to have effect for so long as such declaration remains in fore.
+(2) Save as provided in Sub-section (1) the provisions of this Act and the rules and orders made thereunder shall have effect notwithstanding anything to the contrary contained in any other law or any practice, custom or usage having the force of law, for the time being in force.
+
+## Provision 13
+
+13. Savings. - Nothing contained in this Act shall-
+(a) have effect so as to override ally of the provisions of the National Highways Act, 1956; or
+(b) affect the rights of any local authority to make any excavation for the purpose of lying, making, altering, repairing or renewing ally sewer, drain, water-course or other work; or
+(c) affect the rights of any authority under any law for the time being in force to erect any support or make any excavation for the purpose of lying, making, altering, repairing or renewing any main pipe, sluice, weir, electric line, duct, drain or other apparatus in respect of gas, water, electricity, railways, tramways or trolley vehicles; or
+(d) affect the powers of the telegraph authority under the provisions of the Indian Telegraph Act, 1885.
+
+## Provision 14
+
+14. Removal of difficulties. - If any difficulty arises in giving effect to the provisions of this Act the State Government may, by order do anything not inconsistent with the provisions of this Act or the rules made thereunder which appears to them to be necessary for the purposes of removing the difficulties.
+

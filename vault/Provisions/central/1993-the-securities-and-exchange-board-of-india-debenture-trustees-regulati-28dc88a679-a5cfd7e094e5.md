@@ -60,11 +60,8 @@ Provided that, before rejecting any such application, the applicant shall be giv
 
 **Citation candidates**
 
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Statutes/central/2011-the-securities-and-exchange-board-of-india-substantial-acquisition-of-4dd3ad2c2c-8c883a8d7473]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+- [[Additional Documents/rules/central/cd3f81bf51d946ac-e998b0a04182]]
+- [[Provisions/additional/rules/central/cd3f81bf51d946ac-e998b0a04182#Provision 2]]
 
 ## Provision 6
 
@@ -104,10 +101,6 @@ Provided that a debenture trustee holding certificate of registration as on the 
 (5) The application for permanent registration made under sub-regulation (1) or (2) shall be dealt with in the same manner as if it were a fresh application for grant of a certificate of initial registration and the Board shall take a decision within three months from the date of receipt of all information.
 (6) The Board, on being satisfied that the applicant is eligible, shall grant a certificate of permanent registration in Form B and shall send an intimation to the applicant.
 (7) The grant of a certificate of permanent registration shall be subject to payment of fees specified in Schedule II of these regulations.” 43 Omitted by the SEBI (Debenture Trustees) (Amendment) Regulations, 2011, w.e.f. 5-7-2011. Prior to its omission, it read as under: "Renewal of certificate. 9(1) A debenture trustee may, if he so desires, make an application in Form A for renewal of certificate before three months of the expiry of the period of certificate. Conditions of registration.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 9A
 
@@ -241,10 +234,6 @@ Provided further that the requirement to convene a meeting of all debenture hold
 (2) The compliance officer shall immediately and independently report to the Board any non-compliance observed by him.
 (3) The compliance officer shall report any non-compliance, of the requirements specified in the listing agreement with respect to debenture issues and debenture holders, by the body corporate to the Board.
 (4) The Compliance Officer so appointed shall obtain certification in terms of the Securities and Exchange Board of India (Certification of Associated Persons in the Securities Markets) Regulations, 2007 or as may be specified by the Board. Information to the Board.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 71]]
 
 ## Provision 18
 
@@ -383,10 +372,6 @@ CODE OF CONDUCT
 13. A Debenture Trustee shall share information available with it regarding client companies, with registered credit rating agencies.
 14. A Debenture Trustee shall provide clients and debenture holders with adequate and appropriate information about its business, including contact details, services available to clients, and the identity and status of employees and others acting on its behalf with whom the client may have to contact.
 15. A Debenture Trustee shall ensure that adequate disclosures are made to the debenture holders, in a comprehensible and timely manner so as to enable them to make a balanced and informed decision.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 16
 

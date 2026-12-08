@@ -45,10 +45,6 @@ Explanation.—In this section, “State” has the same meaning as in article 1
 CHAPTER II
 TRANSFER TO PUBLIC OWNERSHIP OF GENERAL INSURANCE BUSINESS
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 4
 
 4. Transfer of shares of Indian insurance companies.—(1) On the appointed day, all the shares in the capital of every Indian insurance company shall, by virtue of this Act, stand transferred to and vested in the Central Government free of all trusts, liabilities and encumbrances affecting them.
@@ -207,10 +203,6 @@ Provided that all the functions of the Corporation specified in this sub-section
 (3) In the discharge of any of its functions, each acquiring company shall act so far as may be on business principles and where any directions have been issued by the Central Government or the Insurance Regulatory and Development Authority established under sub-section (1) of section 3 of the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999), shall be guided by such directions.
 (4) For the removal of doubts it is hereby declared that the Corporation and any acquiring company may, subject to the rules, if any, made by the Central Government in this behalf, enter into such contracts of reinsurance or reinsurance treaties as it may think fit for the protection of its interests.
 
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-
 ## Provision 20
 
 20. Balance of profit how to be utilised.—(1) After making provision for bad and doubtful debts, depreciation in assets, provident, superannuation, welfare and other funds, debts due to Government and all other matters for which provision is necessary under any law or which are usually provided for by insurance companies, every acquiring company shall distribute the balance of profit as dividends.
@@ -342,11 +334,6 @@ Provided that nothing contained in this clause shall be deemed to authorise the 
 38A. Powers of Insurance Regulatory and Development Authority of India not to apply to International Financial Services Centre.—Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Insurance Regulatory and Development Authority of India under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 39
 

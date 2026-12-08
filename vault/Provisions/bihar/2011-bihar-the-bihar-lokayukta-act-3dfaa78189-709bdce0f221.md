@@ -60,7 +60,6 @@ ESTABLISHMENT OF LOKAYUKTA
 **Citation candidates**
 
 - [[Provisions/bihar/2011-bihar-the-bihar-lokayukta-act-3dfaa78189-709bdce0f221#Provision 3]]
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 3]]
 
 ## Provision 3
 

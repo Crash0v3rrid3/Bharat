@@ -55,7 +55,3 @@ NOTIFICATION New Delhi, the 24th April, 2001 G.S.R. 292(E).- In exercise of powe
 (2) They shall come into force on the date of their publication in the Official Gazette.
 2. In the Telecom Regulatory Authority of India (Allowances to part-time members) Rules, 2000, in rule 7 for the words “powers to relax any provision” the words “powers to relax, after recording in writing the reasons thereof, any provision” shall be substituted. F. No. 15/3/2001- Restg. ANIL KUMAR, Jt. Secy. Footnote:- The principal rules were published in the Gazette of India vide No. G.S.R. 666(E) dated 18th August, 2000.
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 5]]
-

@@ -59,11 +59,6 @@ Provided that nothing in this section shall be deemed to affect any standing ord
 (b) where a person who for the purpose of fulfilling a contract with the owner of the industrial establishment employs workmen on the premises of the establishment for the execution of the whole or any part of any work which is ordinarily part of such establishment then in relation to such workmen, the owner of the industrial establishment;
 (2) sub-clause (iv) shall be, deleted; Vide Bombay Act XXXVI of 1956, s. 2 Maharashtra Amendment of section 2A of Act XX of 1946.—In the Industrial Employment (Standing Orders) Act, 1946, in its application to the State of Maharashtra (hereinafter, referred to as the “Principal Act”), section 2A shall be renumbered as sub-section (1) of that section, and after sub-section (1) so renumbered, the following new sub-section shall be added, namely:--“(2) Notwithstanding anything contained in the proviso to sub-section (1), model standing orders made in respect of additional matters included in the Schedule after the coming into force of the Act referred to in that proviso (being additional matters relating to probationers or badlis or temporary or casual workmen) shall unless such model standing orders are in the opinion of Certifying Officer less advantageous to them than the corresponding standing orders applicable to them under the said proviso also apply in relation to such workmen in the establishments referred to in the said proviso from such date as the State Government may, by notification in the Official Gazette, appoint in this behalf. " Vide Maharashtra Act LIV of 1974, s. 2
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Submission of draft standing orders.—(1) Within six months from the date on which this Act becomes applicable to an industrial establishment, the employer shall submit to the Certifying Officer five copies of the draft standing orders proposed by him for adoption in his industrial establishment.

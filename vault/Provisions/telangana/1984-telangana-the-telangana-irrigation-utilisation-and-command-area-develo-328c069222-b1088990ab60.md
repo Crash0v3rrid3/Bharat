@@ -166,10 +166,6 @@ Provided that where question arises as to whether the amount payable under this 
 (9) Notwithstanding that the cost of constructton of the field channel is met by the Government, the responsibility for maintenance of the field channel shall vest with the pipe Committee; and the beneficiaries of the field channel shall not acquire any right other than that of user only.
 (10) Any person, resisting the exercise of the powers, or having control over the property fails to give all facilities for their being exercised shall be deemed to have committed an offence under section 188 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 14
 
 14. Power to enter and survey, etc.,.—(1) The Land Development Officer, or any person authorised by him in this behalf may–

@@ -436,11 +436,6 @@ Provided that no financing bank, of which a co-operative society is a member, sh
 (2) Notwithstanding anything contained in the Registration Act, 1908, it shall not be necessary to register the mortgage-deed in respect of a mortgage of immovable property executed in favour of a co-operative land development bank or a primary society, of which the majority of the members are agriculturists, for the purpose of securing the repayment of a loan:
 Provided that the manager of, or any officer of the Government deputed by the State Government or the Registrar under section 24 to, such land development bank or where the mortgage has been executed in favour of a primary society, the manager of, or any officer of the Government deputed by the State Government or the Registrar under section 24 to, the central bank to which such society is affiliated, shall send, within such time and in such manner as may be prescribed, a copy of the mortgage-deed to the Registering Officer within the local limits of whose jurisdiction the whole or any part of the immovable property is situate, and the Registering Officer shall file such copy in his Book No. 1 prescribed under section 51 of the Registration Act, 1908. 190 XXXVIII of 1973.1 (Chapter V.—Privileges of co-operative societies.— Section 53.)
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-
 ## Provision 53
 
 53. power remi'tt c°ert ain duties, fees, getrca.n,tand to preference, exemption and concession.—(1) The State Government may by general or special order in the case of any co-operative society or class of co-operative societies remit any tax, cess or fee payable under any law for the time being in force or the rules framed thereunder in respect of which the State Government is competent to remit such tax, cess or fee.(cid:9)
@@ -925,10 +920,6 @@ Provided that the value of the property to be di strained and sold shall be equa
 
 110. Right of co- opertaive land development bank, central co-operative land development bank, central co-operative bank or apex housing society to purchase at a sale under this Chapter.—(1) It shall be competent to a co-operative land development bank, central co-operative land development bank, cent•al co-operative bank or the apex housing society to purchase the mortgaged property sold under this Chapter but the property so purchased shall be disposed of by such bank or the society, as the case may be, by sale within the 'period prescribed or, where a Trustee has been appointed, within such period as he may specify in accordance with the rules.
 (2) Nothing contained in section 14M or section 14Q of the West Bengal Land Reforms Act, 1955, shall apply to lands acquired West Ben. by a co-operative land development bank, central co-operative land development bank, central co-operative bank or the apex housing society as a raiyat by virtue of purchase or purchases referred to in sub-section (1).
-
-**Citation candidates**
-
-- [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818]]
 
 ## Provision 111
 

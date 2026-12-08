@@ -29,10 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) ‘Scheme’ means the proposal for the implementation of a set of works, as approved by the Commission under regulation 7 of these regulations.
 (2) The words and expressions used in these regulations and not defined herein, but defined in the Act or the regulations issued by the Commission, shall have the meanings assigned to them in the Act or in such regulations issued by the Commission; the words and expressions used herein but not specifically defined in these regulations or in the Act, but defined under any law, passed by a competent Legislature and applicable to the electricity industry in the State, shall have the meanings assigned to them in such law; and the words and expressions used herein, but not specifically defined in the regulations or in the Act or any law passed by a competent Legislature, shall have the meanings as are generally assigned to them in the electricity industry.
 
-**Citation candidates**
-
-- [[Provisions/central/2018-the-himachal-pradesh-electricity-regulatory-commission-deviation-settl-f4914cfcd5-a8d24b834a88#Provision 15]]
-
 ## Provision 3
 
 3. Utilization of Power System Development Fund.—The proposal(s) which meet the following criteria may be considered for funding from PSDF:—

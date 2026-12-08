@@ -150,13 +150,6 @@ Explanation.—For the purposes of this sub-section, the expression “appropria
 (3) The exhibition of a film, in respect of which an “A” certificate or a “S” certificate or a ‘‘UA’’ Certificate with any UA marker has been granted, to children below the age of three years accompanying their parents or guardians shall not be deemed to be an offence within the meaning of this section.
 (4) Whoever aggrieved by any imposed under clauses (d) to (f) of sub-section (1) or section 14, may prefer an appeal to such appellate authority within such period and in such form and manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 51]]
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 52]]
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 66]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 7A
 
 7A. Power of seizure.—(1) Where a film in respect of which no certificate has been granted under this Act is exhibited, or a film certified as suitable for public exhibition restricted to adults is exhibited to any person who is not an adult or a film is exhibited in contravention of any of the other provisions contained in this Act or of any order made by the Central Government, the High Court or the Board in the exercise of any of the powers conferred on it, any police officer may, *** enter any place in which he has reason to believe that the film has been or is being or is likely to be exhibited, search it and seize the film.

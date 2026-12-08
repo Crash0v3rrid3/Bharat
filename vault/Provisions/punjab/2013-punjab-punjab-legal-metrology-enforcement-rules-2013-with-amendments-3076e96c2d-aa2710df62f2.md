@@ -11,6 +11,19 @@ Original: [[Statutes/punjab/2013-punjab-punjab-legal-metrology-enforcement-rules
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-(1) These rules may be called the Punjab Legal Metrology (Enforcement) Rules, 2013.
+(2) They shall come into force on and with effect from the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions:- In these rules, unless the context otherwise requires.-
+(a) “Act” means the Legal Metrology Act, 2009.
+(b) “Government” Means the Government of the State of Punjab in the Department of Food, Civil Supplies and Consumer Affairs
+(c) “Schedule” means a Schedule appended to these rules, and
+(d) “Section” means a section of the Act.
+
 ## Provision 3
 
 3. Sections 23(2) and 53(2)(c).—Grant and renewal of license of manufacturer, repairer and dealer of Weights and Measures.-(1) Every manufacturer, repairer or dealer of weight or measures shall make an application for the issue of a license to the Controller or such other officer as may be authorized by him in this behalf, in the Form set out in Schedule IV,V and VI, as the case may be: “Provided that no license to repair shall be required by a manufacturer to repair weight or measure manufactured by him and used in the state other then the state of manufacturer of the same, but the manufacture shall inform 1298 PUNJAB GOVT. GAZ. (EXTRA), NOVEMBER 13, 2013 (KRTK 22, 1935 SAKA) in advance the legal metrology officer concerned about the repairing”: “Provided further that a person who bonafidely repairs any weight or measure owned or possessed by him shall not require a repairer license”.
@@ -358,8 +371,4 @@ NOTIFICATION The 19th March, 2020 No.5/9/2017-5CPA/227.-With reference to the Go
 (i) for the words "rupees one hundred", the words “rupees two hundred and fifty” shall be substituted; and
 (ii) In the first proviso, for the sign, letters and figures “@ Rs. 3000/-”, the words “at the rate of four thousand and five hundred rupees” shall be substituted.
 4. In the said Rules, for Rule 17, the following Rule shall be substituted, namely:-“17. Fee for compounding of offences. The fee for compounding of an offence under the said Act, shall be such as specified in Schedule-XIX, for respective category of offenders, subject however, to the maximum fine as specified under the relevant provisions of the Act, under which such offence falls.”
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 53]]
 

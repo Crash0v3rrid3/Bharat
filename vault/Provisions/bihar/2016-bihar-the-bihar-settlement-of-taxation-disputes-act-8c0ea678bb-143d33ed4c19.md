@@ -67,11 +67,6 @@ Explanation III. - If a party wishing to settle a dispute, has deposited any amo
 (1) has been deposited into Government Treasury, in the manner and within the time specified in this Act, shall be deemed to have been settled and it shall not be proceeded before any appellate authority.
 CHAPTER III Manner of Settlement of Disputes
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 10]]
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 94]]
-
 ## Provision 4
 
 4. Application for settlement. – (1) Any party wishing to settle a dispute shall furnish to the prescribed authority, an application in form SET-I, before fifteen days of the expiry of the Act.

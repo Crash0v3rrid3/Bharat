@@ -2,6 +2,8 @@
 
 - [[Provisions/andaman-and-nicobar-islands/1908-andaman-and-nicobar-islands-the-regiatrstion-act-2c7023b795-ddc792b47d64|The regiatrstion act, 1908 (Andaman and Nicobar Islands)]]
 - [[Provisions/andaman-and-nicobar-islands/1939-andaman-and-nicobar-islands-the-motor-vehicle-act-d04da67c02-45a37e765326|The Motor Vehicle Act, 1939 (Andaman and Nicobar Islands)]]
+- [[Provisions/andaman-and-nicobar-islands/1948-andaman-and-nicobar-islands-the-mimimum-wates-act-c956cefecc-02f4b5d9b3ba|The mimimum wates act, 1948 (Andaman and Nicobar Islands)]]
+- [[Provisions/andaman-and-nicobar-islands/1951-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-entertainm-889ea40d23-bb2874efa918|The andaman and nicobar islands entertainment tax regulation 1951]]
 - [[Provisions/andaman-and-nicobar-islands/1955-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-live-stock-30af515518-c942067740a6|The andaman and nicobar islands live-stock improvement regulation 1955]]
 - [[Provisions/andaman-and-nicobar-islands/1955-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-opium-smok-9d46c37bd3-eb7b01147761|The andaman and nicobar islands opium smoking prohibition regulation 1955]]
 - [[Provisions/andaman-and-nicobar-islands/1956-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-protection-c23dcc82c3-16605543817c|The Andaman and Nicobar Islands Protection of Aboriginal Tribal Regulation, 1956]]
@@ -18,6 +20,8 @@
 - [[Provisions/andaman-and-nicobar-islands/1994-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-panchayats-87595fe8b2-47ef261e6087|The Andaman and Nicobar Islands Panchayats Regulation 1994]]
 - [[Provisions/andaman-and-nicobar-islands/1997-andaman-and-nicobar-islands-andaman-and-nicobar-islands-panchayats-adm-dac40da35f-88fe3ca8bb7f|Andaman and Nicobar Islands Panchayats Administration Rules 1997]]
 - [[Provisions/andaman-and-nicobar-islands/2002-andaman-and-nicobar-islands-andaman-and-nicobar-islands-gram-panchayat-b8aec1c4f5-d91a1a3ba2d4|Andaman and Nicobar Islands Gram Panchayats Levy of Taxes and Fees Rules 2002]]
+- [[Provisions/andaman-and-nicobar-islands/2002-andaman-and-nicobar-islands-andaman-and-nicobar-islands-panchayats-lev-a1521f99fa-0fcc46a13290|Andaman and Nicobar Islands Panchayats Levy Assessment Collection and Appropriation of Taxes Duties Cess Tolls and Fees by Zilla Parishad Rules 2002]]
 - [[Provisions/andaman-and-nicobar-islands/2003-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-marine-fis-8286f9e1a0-2a3c736cb166|The Andaman and Nicobar Islands Marine Fishing Regulation, 2003]]
 - [[Provisions/andaman-and-nicobar-islands/2012-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-excise-reg-6a4bd18afd-c9a6ae9de3ff|The andaman and nicobar islands excise regulati0n, 2012]]
+- [[Provisions/andaman-and-nicobar-islands/2018-andaman-and-nicobar-islands-andaman-and-nicobar-islands-right-to-fair-00c7967940-d2c08b7206b5|Andaman and Nicobar Islands Right to Fair Compensation and Transparency in Land Acquisition Rehabilitation and Resettlement and Development Plan Rules 2018]]
 - [[Provisions/andaman-and-nicobar-islands/2019-andaman-and-nicobar-islands-the-andaman-and-nicobar-islands-grant-in-a-ee2891ed17-d61a41e24024|The Andaman and Nicobar Islands (Grant-in-Aid to Waqf Board) Rules, 2019]]

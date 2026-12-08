@@ -47,10 +47,6 @@ Provided also that there shall not be any levy of surcharge on the tax payable b
 (iii) ", the words, figures, letter and brackets ", or sub-clause (iiia)" shall be inserted;
 (4) after section 18A, the following section shall be inserted:—
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 18B
 
 18B. (1) Notwithstanding anything contained turnover of resales elsewhere in this Act,—
@@ -129,8 +125,4 @@ Provided further that the Government may, by general or special order, exempt fr
 (a) a local authority, or
 (b) a statutory body, or
 (c) a co-operative institution.". By order of the Governor, A. K. BHATT'ACHARYA, Secy. to the Govt. of West Bengal.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

@@ -92,10 +92,6 @@ FUNCTIONS OF THE COMMISSION
 (4) The Commission may, for the purpose of making recommendations under sub -section (1), consider or adopt any suggestion or recommendation made by any Committee or any other body or organisation, which was formed by the Government before the date of commencement of this Act.
 (5) The Government shall cause all the reports referred to in clause (b) of sub -section (1) to be laid before the Legislative Assembly along with a memorandum explaining the action taken or proposed to be taken on the recommendations relating to the State and the reasons for the non-acceptance, if any, of any of such recommendations.
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 10]]
-
 ## Provision 8
 
 8. Committees of the Commission.—(1) The Commission may appoint such Committees as may be necessary for dealing with such special issues as may be taken up by the Commission, from time to time.

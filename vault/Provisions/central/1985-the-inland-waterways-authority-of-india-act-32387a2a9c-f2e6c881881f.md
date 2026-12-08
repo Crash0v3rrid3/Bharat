@@ -37,6 +37,10 @@ Explanation.—If Parliament declares by law any other waterway to be a national
 CHAPTER II
 INLAND WATERWAYS AUTHORITY OF INDIA
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/eb1243618d1932dd-6d863f5ab85a#Provision 2]]
+
 ## Provision 3
 
 3. Constitution and incorporation of the Inland Waterways Authority of India.—(1) With effect from such date as the Central Government may, by notification in the Official Gazette, appoint in this behalf, there shall be constituted for the purposes of this Act an Authority, to be called the Inland Waterways Authority of India.

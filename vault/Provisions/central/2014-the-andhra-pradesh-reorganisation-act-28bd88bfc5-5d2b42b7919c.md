@@ -168,10 +168,6 @@ Provided that till such orders are issued, the liabilities on account of Public 
 (5) Where a sinking fund or a depreciation fund is maintained by the existing State of Andhra Pradesh for repayment of any loan raised by it, the securities held in respect of investments made from that fund shall be divided between the successor States of Andhra Pradesh and Telangana in the same proportion in which the total public debt is divided between the two States under this section.
 (6) In this section, the expression “Government security” means a security createdand issued by a State Government for the purpose of raising a public loan and having any of the forms specified in, or prescribed under, clause (2) of section 2 of the Public Debt Act, 1944 (18 of 1944).
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-
 ## Provision 55
 
 55. Floating Debt.—All liabilities of the existing State of Andhra Pradesh in respect of any floating loan to provide short term finance to any local body, body corporate or other institution, shall be determined on the following basis, namely:––
@@ -236,10 +232,6 @@ Provided that the Central Government may, after consultation with the successor 
 (2) No tolls, entrance fees or other charges of a like nature shall be levied after the appointed day in respect of any transport vehicle for its operations in any of the successor States under any such permit, if such vehicle was, immediately before that day, exempt from the payment of any such toll, entrance fees or other charges for its operations in the transferred territory:
 Provided that the Central Government may, after consultation with the State Government or Governments concerned, authorise the levy of any such toll, entrance fees or other charges, as the case may be:
 Provided further that the provisions of this sub-section shall not be applicable where any such tolls, entrance fees or other charges of a like nature are leviable for the use of any road or bridge which is constructed or developed for commercial purpose by the State Government, an undertaking of the State Government, a joint undertaking in which the State Government is a shareholder or the private sector.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
 
 ## Provision 73
 
@@ -369,17 +361,9 @@ INFRASTRUCTURE AND SPECIAL ECONOMIC MEASURES
 
 98. Amendment of section 15A of Act 43 of 1951.––In section 15A of the Representation of the People Act, 1951, after the words and figures “under the Tamil Nadu Legislative Council Act, 2010 (16 of 2010)”, the words and figures “and constituting the Legislative Council of the State of Telangana under the Andhra Pradesh Reorganisation Act, 2014” shall be inserted.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 15A]]
-
 ## Provision 99
 
 99. Amendment of section 15 of Act 37 of 1956.––On and from the appointed day, in section 15 of the States Reorganisation Act,1956, in clause (e), for the words “Andhra Pradesh”, the words “Andhra Pradesh and Telangana” shall be substituted.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 100
 

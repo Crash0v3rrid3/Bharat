@@ -11,31 +11,16 @@ Original: [[Statutes/central/2015-pension-fund-regulatory-and-development-author
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
+## Provision 3
 
-2. Definitions.- (1) In these regulations, unless the context otherwise requires,—
-(a) "Act" means the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013);
-(b) “account” means the custody accounts of the National Pension System Trust and that of any other pension scheme referred to in clause (b) of sub-section (1) of section of the Act and are maintained by the custodian;
-(c) “any other pension scheme” means a pension scheme referred to in clause (b) of sub-section (1) of section 12 of the Act;
-(d) “assets” means the securities held under the National Pension System on behalf of the subscribers and that of any other pension scheme referred to in clause (b) of sub-section (1) of section 12of the Act;
-(e) "custodial services" means safekeeping of securities or assets held under the National Pension System or any other pension scheme and providing services incidental thereto and includes-
-(i) maintaining accounts of securities or assets held;
-(ii) undertaking activities as a Domestic Depository in terms of the Depositories Act, 1996 (22 of 1996) or as permitted by the Securities and Exchange Board of India;
-(iii) collecting the benefits or rights accruing on the securities or assets;
-(iv) informing about the actions taken or to be taken by the issuer of the securities, having a bearing on the benefits or rights accruing on the securities or assets held; and
-(v) maintaining and reconciling records of the services referred to in sub-clauses (i) to (iv);
-(f) “Custodian of Securities” means an entity which has been granted a certificate of registration under sub-section (3) of section 27 of the Act by the Authority as a custodian of securities for the purpose of providing custodial and depository participant services for the pension schemes regulated by the Authority;
-(g) "Form" means any of the forms set out in the First Schedule;
-(h) “Schedule” means a schedule annexed to these regulations;
-(i) “securities” shall have the same meaning as assigned to it under the Securities Contracts (Regulation) Act, 1956 (42 of 1956) and includes such other instruments, permitted for investment by the Authority from time to time.
-(2) Words and expressions used and not defined in these regulations but defined in the Act, shall have the meanings respectively assigned to them in the Act.
-CHAPTER II
-REGISTRATION OF CUSTODIAN
 3. Certificate of Registration.- (1) The Authority shall register and grant an entity a certificate of registration as a custodian of securities.
 (2) The Authority may, if deemed necessary in the interest of the subscribers’ select one or more custodian of securities.
 (3) No custodian of securities shall commence any activity relating to a National Pension System or any other pension scheme under the Act except under and in accordance with the conditions of a certificate of registration granted by the Authority in conformity with the provisions of the Act, rules and these regulations.
 (4) Any custodian of securities, which had been associated with a pension scheme and appointed to act as such by the Interim Pension Fund Regulatory and Development Authority prior to the establishment of the Authority under the Act may continue to so act for a period of ninety days from the date of notification of these regulations, if it has made an application for grant of certificate of registration within the said period of ninety days, till the disposal of such application in the manner specified in regulation 15:
 (5) Where any existing custodian fails to make an application for grant of certificate of registration within the period specified in sub-regulation (3) or fails to comply with these regulations, shall cease to carry on an activity as custodian of securities and shall be subject to the directions of the Authority with regard to the transfer of records, documents or securities relating to its activities.
+
+## Provision 4
+
 4. Application for grant of certificate of registrations and application fee.- (1) The Authority may, as and when deemed fit, invite applications, for the selection of one or more custodians of securities
 (2) On and from the date of publication of notice of the selection process in a newspaper and on the website of the Authority, any entity which fulfils the eligibility conditions specified in regulation 8 and desirous to undertake the business of custodian of securities may make an application accompanied by non-refundable application fee as specified in Part A of the Second Schedule and to be paid in the manner specified in Part B thereof.
 
@@ -49,10 +34,19 @@ REGISTRATION OF CUSTODIAN
 (e) it, in the opinion of the Authority, is not in the interest of subscribers or the objective of orderly development of pension sector or both, or is not in the interest of the National Pension System or any other pension scheme.
 (2) Before rejecting an application on the grounds under sub-regulation (1), the applicant shall be given an opportunity to remove the objection, within time as may be specified by the Authority:
 Provided that where an application is rejected for the reason that it contains false or misleading information, no such opportunity shall be given and the applicant shall not make any application for grant of certificate of registration under these regulations or any other regulations for a period of six years from the date of such rejection.
+
+## Provision 6
+
 6. Furnishing of information and clarification.-(1)The Authority may require the applicant to furnish any further information or clarification, for the purpose of disposal of the application, and, thereafter, in regard to any other matter as may be deemed necessary by the Authority
 (2) The applicant shall furnish such information and clarification to the satisfaction of the Authority, within the time specified in this regard by the Authority.
+
+## Provision 7
+
 7. Verification of information.- (1) While considering the application, the information furnished by the applicant and its eligibility, the Authority may, if it so desires, verify the information in any manner it deems necessary, which may include physical verification of documents, office space, and inspect the availability of office space, infrastructure, and technological support which the applicant is required to have.
 (2) For the purpose of verification of information, the Authority may appoint any person including any of its officers or an external auditor.
+
+## Provision 8
+
 8. Eligibility criteria.- (1) For the purpose of grant of a certificate of registration, an applicant satisfying the following minimum eligibility criteria may submit its application for grant of certificate of registration:-
 (a) the applicant must be registered with the Securities and Exchange Board of India as a custodian of securities for the past five years on the date of application;
 (b) direct or indirect cross holding by any pension fund or its sponsor, Trustee Bank or central record keeping agency in the custodian of securities should be less than fifty per cent.;
@@ -75,11 +69,17 @@ Provided that where an application is rejected for the reason that it contains f
 (2) If any entity does not fulfil some of the other criteria specified in sub-regulation (2) of regulation 8, it may, request the Authority by making an application seeking exemption from such criteria.
 (3) Nothing contained in sub-regulation (2), confers the applicant any right to claim exemption.
 (4) The Authority, if feels, that the non-fulfilment of the conditions under sub-regulation (2) of regulation 8, of which relaxation is sought would not prejudicially affect the interest of the subscriber, it may grant exemption from some of the criteria to such entity for reasons to be recorded in writing. The Authority may in such circumstances impose such additional conditions as it may deem fit for grant of certificate of registration.
+
+## Provision 10
+
 10. Procedure for grant of certificate of registration and payment of registration fee.-(1) Any application received in response to the Authority’s invitation under regulation 4,, shall be evaluated in accordance with these regulations and the selection process and evaluation under such selection process as may be specified at the time of inviting application.
 (2) The best value proposal shall be given an opportunity to accept the asset service charges as determined under regulation 16.
 (3) On receipt of an intimation from the Authority under sub-regulation (2), the applicant shall pay to the Authority the non-refundable registration fee specified in Part A of the Second Schedule, in the manner specified in Part B thereof.
 (4) Upon acceptance of the registration fee from the Applicant, the Authority may, subject to such terms and conditions as it may specify, grant a certificate of registration in Form A..
 (5) No existing custodian of securities shall be entitled to claim any priority or privilege for grant of certificate of registration under the selection process.
+
+## Provision 11
+
 11. Terms and conditions of registration.-The certificate of registration granted to the applicant or the custodian of securities shall be subject to the following conditions, namely:-
 (a) it shall pay the registration fees and annual fee as specified in Part A of the Second Schedule, which shall be paid in the manner specified in part B thereof;
 (b) it shall provide all custodial and depository services related to all securities, permitted to be held under pension schemes regulated by the Authority;
@@ -95,12 +95,21 @@ Provided that where an application is rejected for the reason that it contains f
 (a) tripartite agreement with the pension fund and the National Pension System Trust;
 (b) any other agreement which is required for the efficient and orderly conduct of activities as custodian of pension schemes regulated by the Authority, as may be specified by it from time to time.
 (2) Besides the above mentioned agreements, the custodian of securities shall obtain necessary approvals from other sectorial regulators or any other authorities and it shall comply with the requirements of the intermediaries, depositories, clearing houses, exchanges with regards to opening of accounts, authorizing signatories, obtaining digital signatures, providing connectivity and software installation.
+
+## Provision 13
+
 13. Commencement of business.- (1)Upon completion of documentation by the custodian of securities and other related formalities for undertaking its operations for which it has been granted registration, the custodian of securities shall seek issuance of “certificate for commencement of business” from the Authority.
 (2) The Authority upon being satisfied that the custodian of securities is fully equipped to commence its operations may issue a “certificate for commencement of business for the National Pension System or other pension schemes” to the custodian of securities, in Form B set out in the First Schedule, after which the custodian of securities can undertake the operations and activities envisaged.
+
+## Provision 14
+
 14. Period of validity.- (1) Every certificate of registration granted under these regulations shall be valid for a period of five years from the date of grant of certificate of registration.
 (2) The Authority may, however extend the tenure of the Certificate of Registration, for such period as it may determine in the interest of the subscribers. Such extension shall be granted for reasons to be recorded in writing. Any extension granted to the Custodian of Securities upon expiry of tenure of registration shall be binding on the custodian of securities and the custodian of securities shall discharge its functions in accordance with the terms and conditions of the certificate of registration during the extension period as well.
 (3) During the validity of certificate of registration under sub-regulations (1) and (2), the certificate of registration granted to the custodian of securities shall be reviewed annually or at any other period or point of time as notified by the Authority and its continuity as such custodian of securities shall be decided thereupon by the Authority.
 (4) The custodian of securities shall be liable to Annual pay fee as specified in Part A and in the manner specified in Part B of the Second Schedule, on pro rata basis for the extended period.
+
+## Provision 15
+
 15. Transitory provisions for registration of existing custodian of securities appointed by Interim PFRDA. -
 (1) An existing custodian of securities, after notification of these regulations, shall make an application for continuation of its activities, within ninety days of such notification and the application shall be accompanied by-
 (a) the original certificate of registration or letter of appointment;
@@ -109,12 +118,21 @@ Provided that where an application is rejected for the reason that it contains f
 (d) any other information as may be required by the Authority during the processing of the application for registration.
 (2) The Authority may, consequent upon its satisfaction that the existing custodian of securities fulfills the conditions specified in these regulations and further that the grant of registration to such existing intermediary is in subscribers interest, register or re-register such intermediary for a period of one year only or till the selection of the custodian of securities is made in accordance with the selection process, whichever is earlier.
 (3) Any existing custodian of securities specified under sub-regulation (1) shall not be entitled to claim any priority or privilege for grant of certificate of registration under the selection process which may be undertaken under these regulations.
+
+## Provision 16
+
 16. Asset servicing charges.- (1) The asset servicing charges that can be levied by the custodian of securities on the asset held under the pension schemes regulated by the Authority shall be determined as per procedure laid down by the Authority.
 (2) The assets servicing charges shall be calculated on the basis of daily closing balance of assets held by the custodian of securities under the pension schemes regulated by the Authority on face value of debt instruments and of purchase price of equity instruments.
 17. Annual Fee Every Custodian of Securities shall deposit with Authority an Annual Fee as detailed in Second Schedule before the 15thof April each year or within 15 days of the issuance or extension of Certificate of registration.
 CHAPTER III
 GENERAL OBLIGATIONS AND RESPONSIBILITIES OF CUSTODIANS
+
+## Provision 18
+
 18. Code of conduct.-Every custodian of securities shall abide by the Code of conduct as stated in the Fourth Schedule.
+
+## Provision 19
+
 19. General obligations of custodian of securities.- (1) The custodian of securities shall exercise at all times reasonable care, prudence, professional skill and diligence while discharging its duties in the best interest of the subscribers.
 (2) The custodian of securities shall facilitate adequate infrastructure information technology, systems and procedures that are required for enabling it to co-ordinate with other intermediaries and entities and adapt to future changes including changes on account of technology advancements, changes in system specifications and services and undertake functional obligations specified by the Authority.
 (3) The custodian of securities shall take all necessary precautions to ensure that continuity of the record keeping is not lost or destroyed and that sufficient back up of records are available.
@@ -132,13 +150,22 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES OF CUSTODIANS
 (15) The custodian of securities shall maintain proper books of accounts, registers, records, documents and have adequate mechanisms for the purposes of reviewing, monitoring and evaluating the custodian’s controls, systems, procedures and safeguards.
 (16) The custodian of securities shall have its books of accounts audited quarterly by an internal auditor and submit an extract thereof relating to the assets or business of the pension funds to the Authority or the National Pension System Trust, as specified, within thirty days from the date of audit.
 (17) The custodian of securities shall adhere to all applicable rules, regulations, circulars or guidelines framed, recommended, mandated by any regulator, authority, clearing corporation, exchange or depository for various functions or services offerings to the National Pension System Trust.
+
+## Provision 20
+
 20. Monitoring, review and evaluating systems and controls.- (1) Every custodian of securities shall have adequate mechanisms for the purposes of reviewing, monitoring and evaluating the custodian's controls, systems, procedures and safeguards.
 (2) The custodian of securities shall cause to be audited annually or at any other periodicity as may be specified by the Authority through the mechanism referred to in sub-regulation (1), by an expert appointed in accordance with the Authority’s guidelines and forward the audit report to the National Pension System Trust within thirty days from the date of audit.
 (3) The National Pension System Trust shall be the nodal agency for monitoring, reviewing and evaluating of the operations of the custodian of securities..
+
+## Provision 21
+
 21. Appointment of compliance officer.-(1) Every custodian of securities shall appoint a compliance officer who shall be responsible for monitoring the compliance of provisions of the Act or the rules or the regulations made or notifications, guidelines, instructions, issued by the Authority or National Pension System Trust or the Central Government.
 (2) The compliance officer shall immediately and independently report to the Authority and the National Pension System Trust of any non-compliance observed by him or her.
 CHAPTER IV
 INSPECTION AND AUDIT
+
+## Provision 22
+
 22. Inspection and audit.- (1) The Authority may, if it considers necessary at any time, undertake directly or through its authorized representative, or an auditor, an inspection and audit of the books, accounts, records including the telephone records and electronic records and documents of the custodian of securities for any purpose, including the purposes as specified under this regulation.
 (2) The purposes referred to in sub-regulation (1) may include,-
 (a) to ascertain the infrastructural capabilities, systems and procedures;
@@ -149,6 +176,9 @@ INSPECTION AND AUDIT
 (f) to inquire suo motu into such matters as may be deemed fit in the interest of subscribers.
 (3) The Authority may appoint one or more authorized representatives or, appoint a qualified auditor to undertake the inspection or audit referred to in sub-regulation (1).
 Explanation.- For the purpose of this sub-regulation, the expression “qualified auditor” shall have the meaning derived from section 226 of the Companies Act, 1956 (1 of 1956).
+
+## Provision 23
+
 23. Notice before inspection or audit.-(1) Before undertaking an inspection or audit under regulation 22s, the Authority or its authorised representative or the auditor shall give ten working days’ notice to the custodian of securities:
 Provided that no notice shall be required if the Authority is satisfied that an inspection or audit is required for immediate safeguarding of the interest of the subscribers.
 (2) During the course of an inspection or audit, the custodian of securities against which the inspection or audit is being carried out shall be bound to discharge its obligations as provided in these regulations.
@@ -167,6 +197,9 @@ Provided that no notice shall be required if the Authority is satisfied that an 
 ## Provision 26
 
 26. Payment of inspection and audit fees.—The Authority shall be entitled to recover from the custodian of such expenses incurred by it for the purposes of inspection or audit undertaken directly or through its authorized representative under sub-regulation (1) of regulation 22.
+
+## Provision 27
+
 27. Inspection and audit by National Pension System Trust.- (1) The National Pension System Trust shall undertake directly or through its authorized representative, inspection or audit or both of the custodian of securities, on an annual basis or at such other period as may be specified by the Authority in relation to operational Service Level Agreements in accordance with the provisions of Pension Fund Regulatory and Development Authority (National Pension System Trust) Regulations, 2015. The custodian of securities shall allow the National Pension System Trust, or its authorized representative to have a reasonable access to the premises occupied by it, books of accounts, records, technology infrastructure, and provide necessary information as may be required by it for the purpose of such inspection or audit, as the case may be.
 CHAPTER V
 SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
@@ -208,6 +241,9 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 
 31. Appointment of designated authority.— (1) Where it appears to the designated member that any custodian of securities which has been granted certificate of registration under the Act, these regulations or any other concerned person has committed any default of the nature specified in regulation 28, he may appoint an officer not below the rank of a Chief General Manager, or any other officer of an equivalent rank, as a designated authority.
 (2) No officer who has conducted investigation or inspection in respect of the alleged violation shall be appointed as a designated authority.
+
+## Provision 32
+
 32. Issuance of notice.- (1) The designated authority shall, if it finds reasonable grounds to do so, issue a notice to the custodian of securities or any other concerned person requiring it to show cause as to why the certificate of registration granted to it, should not be suspended or cancelled or why any other action provided herein should not be taken.
 (2) Every notice under sub-regulation (1) shall specify the contravention alleged to have been committed by the noticee indicating the provisions of the Act, rules, regulations, directions or circulars in respect of which the contravention is alleged to have taken place.
 (3) There shall be annexed to the notice issued under sub-regulation (1) copies of documents relied on in making of the imputations and extracts of relevant portions of documents, reports containing the findings arrived at in an investigation or inspection carried out, if any.
@@ -218,6 +254,9 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 33. Reply by noticee.—(1) The noticee shall submit to the designated authority its written representation within the period specified in the notice along with documentary evidence, if any, in support thereof:
 Provided that the designated authority may extend the time specified in the notice for sufficient grounds shown by the noticee and after recording reasons of extension in writing.
 (2) If the noticee does not reply to the show-cause notice, within the time granted for the purpose, the designated authority may proceed with the matter exparte recording the reasons for doing so and make recommendation as the case may be on the basis of material facts available before him.
+
+## Provision 34
+
 34. Action in case of default.-After considering the representations, if any, of the noticee, the facts and circumstances of the case and applicable provisions of the Act, regulations, directions or circulars administered by the Authority, the designated authority shall submit a report, where the facts so warrant, recommending,—
 (a) suspension of certificate of registration for a specified period;
 (b) cancellation of certificate of registration;
@@ -236,6 +275,9 @@ Provided that the designated authority may extend the time specified in the noti
 
 36. Intimation of order.— (1)Every report made by a designated authority and every order passed by the designated member under these regulations shall be dated and signed.
 (2) A copy of the order passed under these regulations shall be sent to the custodian of securities or any person concerned and also placed on the website of the Authority.
+
+## Provision 37
+
 37. Penalty and adjudication.-The imposition of penalty, if any, on the custodian of securities or any person concerned shall be in accordance with the provisions of the Act and the Pension Fund Regulatory and Development Authority(Procedure for Inquiry by Adjudicating Officer) Regulations, 2015.
 
 ## Provision 38
@@ -293,28 +335,4 @@ PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY (CUSTODIAN OF SECURITIES) REGU
 CODE OF CONDUCT
 1. SUBSCRIBER PROTECTION
 1. 1 Subscribers or Authority or National Pension System Trusts-A custodian of securities shall make all efforts to protect the interests of subscribers and shall render the best possible service to the Authority or National Pension System Trusts having regard to the subscriber’s needs and the environments and his own professional skills.
-1. 2 High standards of service.- A custodian of securities shall ensure that it and its key management personnel, employees, contractors and agents, shall in the conduct of their business, observe high standards of integrity, dignity, fairness, ethics and professionalism and all professional dealings shall be affected in a prompt, effective and efficient manner. A custodian of securities shall be responsible for the acts or omissions of its employees and agents in respect to the conduct of its business.
-1. 3 Exercise of due diligence and no collusion.-A custodian of securities shall at all times render high standards of service, exercise due skill and diligence over persons employed or appointed by it, ensure proper care and exercise independent professional judgment and shall not at any time act in collusion with other custodians of securities or other intermediaries in a manner that is detrimental to the subscribers.
-1. 4 Fees. -A custodian of securities shall levy charges or fees for the services rendered as determined by the Authority
-II DISBURSAL OF AMOUNTS
-2. 1Disbursal of Amounts.-A custodian of securities shall be prompt in disbursing dividends, interests or any such accrual income received or collected by it on behalf of the Authority or National Pension System Trusts or subscribers.
-III DISCLOSURE OF INFORMATION
-3. 1 A custodian of securities shall ensure that adequate disclosures are made to the Authority, National Pension System Trust or pension fund in a comprehensible and timely manner so as to enable them to make a balanced and informed decision.
-3. 2 A custodian of securities shall not make any misrepresentation and ensure that the information provided to the Authority, National Pension System Trust or pension fund is not misleading.
-3. 3 A custodian of securities shall not make any exaggerated statement whether oral or written to the Authority, National Pension System Trust or subscribers, either about its qualification or capability to render certain services or its achievements in regard to services rendered to other Authority, National Pension System Trusts or subscribers.
-3. 4 A custodian of securities shall not divulge to anybody, either orally or in writing, directly or indirectly, any confidential information about the Authority, National Pension System Trusts or subscribers, which has come to its knowledge, without taking prior permission of the Authority or National Pension System Trusts except where such disclosures are required to be made in compliance with any law for the time being in force. IV. CONFLICT OF INTEREST
-4. 1 A custodian of securities shall avoid conflict of interest and make adequate disclosure of its interest and shall put in place a mechanism to resolve any conflict of interest situation that may arise in the conduct of its business or where any conflict of interest arises, shall take reasonable steps to resolve the same in an equitable manner. A custodian of securities shall make appropriate disclosure to the Authority or National Pension System Trust of its possible source or potential areas of conflict of duties and interest while acting as a custodian of securities which would impair its ability to render fair, objective and unbiased services.
-4. 2 A custodian of securities or any of its directors, or employee having the management of the whole or substantially the whole of affairs of the business, or an associate of the custodian of securities shall not, either through its account or their respective accounts or through their family members, relatives or friends indulge in any insider trading. V. COMPLIANCE AND CORPORATE GOVERNANCE
-5. 1 A custodian of securities shall ensure that good corporate policies and corporate governance is in place. It shall not engage in fraudulent and manipulative transactions in the securities listed on any stock exchange in India and shall not indulge in any unfair competition (including resorting to unfair means for inducing other intermediaries, Authority or National Pension System Trust) which is likely to harm the interests of other custodians of securities or subscribers or is likely to place such other intermediaries in a disadvantageous position while competing for or executing any assignment.
-5. 2 A custodian of securities shall take adequate and necessary steps to ensure that continuity in data and record keeping is maintained and that the data or records are not lost or destroyed. It shall also ensure that for electronic records and data, up-to-date back up is always available with it. In case of physical securities, the records to be maintained to facilitate obtaining duplicate title deeds.
-5. 3 A custodian of securities shall co-operate with the Authority, or any intermediary designated by the Authority, as and when required and shall not make any untrue statement or suppress any material fact in any documents, reports, papers or information furnished to the Authority or neglect or fail or refuse to submit to the Authority or other agencies with which it is registered, such books, documents, correspondence and papers or any part thereof as may be demanded or requested from time to time.
-5. 4 A custodian of securities shall ensure that any change in registration status, any penal action taken by any Authority or any material change in financials which may adversely affect the interests of the Authority or National Pension System Trust or subscribers is promptly informed to the Authority or National Pension System Trust
-5. 5 A custodian of securities shall maintain an appropriate level of knowledge and competency and abide by the provisions of any Act, regulations, circulars and guidelines of the Central Government, the Reserve Bank of India, the Securities and Exchange Board of India, the Authority, the stock exchange or any other applicable statutory or self regulatory or other body, as the case may be, and as may be applicable to the custodian of securities in respect of the business carried on by such custodian of securities. A custodian of securities shall also comply with the award of the Ombudsman passed under the Pension Fund Regulatory and Development Authority (Redressal of Subscriber Grievance) Regulations, 2015.
-5. 6 A custodian of securities shall ensure that the Authority is promptly informed about any action or legal proceedings, initiated against it in respect of any material breach or non-compliance by it, of any law, rules, regulations, and directions of the Authority or of any other regulatory body. VI. CUSTODIAN OF SECURITIES INFRASTRUCTURE REQUIREMENTS
-6. 1 A custodian of securities shall have internal control procedures and financial and operational capabilities which can be reasonably expected to protect its operations, the Authority, National Pension System Trust, subscribers and other registered entities from financial loss arising from theft, fraud, and other dishonest acts, professional misconduct or omissions.
-6. 2 A custodian of securities also registered with the Authority in any other capacity or category shall endeavour to ensure that arms length relationship is maintained in terms of both manpower and infrastructure between the activities carried out as a custodian of securities and other permitted activities.
-6. 3 A custodian of securities shall establish and maintain adequate infrastructural facility to be able to discharge its services as such custodian of securities to the satisfaction of the Authority or National Pension System Trusts, and the operating procedures and systems of the intermediaries/custodians of securities shall be well documented and backed by operations manuals.
-6. 4 A custodian of securities shall create and maintain the records of all documents and data in their in custody in such manner that the tracing of such document or data is facilitated in the event of loss of original records or documents for any reason.
-6. 5 (a) any of the employees of Custodian who are involved directly or indirectly shall not render, directly or indirectly any investment advice about any security in the publicly accessible media, whether real-time or non-real-time,, while rendering such advice;
-(b) in case an employee of the custodian of securities is rendering such advice, he shall also disclose the interest of his dependent family members and employer including their long or short position in the said security, while rendering such advice. HEMANT G. CONTRACTOR, Chairperson ADVT.-III/4/Exty./203/15(53)
 

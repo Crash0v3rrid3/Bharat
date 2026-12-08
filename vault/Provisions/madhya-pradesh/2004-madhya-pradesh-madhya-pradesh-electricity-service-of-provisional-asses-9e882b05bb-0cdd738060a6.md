@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The order a provisional -assessrnent:shall 'be - • "(cid:9).(cid:9).. served in the fOrm'apperuled iothese rules:.• •...• 7.. computation on-the basis-of.,.. . •.(cid:9) • •(cid:9).(cid:9) •..• - item number 6: •. .(cid:9) (3) 11 co person isavailable in the inspected premiles .t whorn•ihe provisional assesiment order cab beserved S.(cid:9) StateMent figardirii reasbnability:, with 'reaionable. diligence- or if any person refuses• to.. 9.. Total:amount in rupees(cid:9) • accept cir avaids to receive Such order.it shonebe affixed (in.figure and'words): at the inspeeted premises in the presence of two witnesses and in *such.case an•endo?sement to that effect. shall be To,(cid:9).-made in the copy of such order. An assessment order so affixecIshan be deemed to have been duly served to the.:Shri (cid:9) perso'ri or persons menfioned: in sub-rule (1) above. • Address
 (4) The person to whom the provisional assessment order has been'served upon may tile has objections or.(cid:9) Whereas -a case of unauthorized use. Of electricity acceptance within'? days from the date of receipt of the has been detected in your premises and an amount of .provisional order.(cid:9). Rs.' (cid:9) has been assessed for such use, you are. hereby served this order of provisional assessment. If You . 4. Filling of Form.—Thc form mentioned in these accept this assessment, you are required to deposit the rules shall be filled in triplicate and filled up by using dual assessed amount within seven days of service of this carbon. order:— •(cid:9) •(cid:9) '
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 180]]
-
 ## Provision 5
 
 5. Designated assesiing officers.—For the purpose Please not that in case. you accept the order: of . of provisional aisessment under Section 126 of the..Act, provisional assessment you shall not be subjectedro any the following 'officers 'of the licensee shall be:the furtherliability or any action by any authority: assessing officers,—
@@ -40,8 +36,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1)(cid:9) k1Md dclef (V1-hri) 4444(cid:9) 4114410-141 aif9-Pr skoil wr *11 aftwt." No. F-1-004-2007-XIII.—In exercise of the powers conferred by clause (k) of Section 180 read with sub-section
 (2) of Section 126 of the Electricity Act, 2003 (36 of 2003), the State Government, hereby, makes the following amendment in the Madhya Pradesh Electricity (Service of Provisional Assessment Order) Rules, 2004 namely:—
 AMENDMENT In the said rules, for rule 5, the following rule shall be substituted, namely:-417 418(cid:9) lit21SIt (1•3144, r•fici, 1 74 2013 "5. Designated assessing officers—For the purpose of provisional assessment, the following officers of the licensee Electricity Distribution Company or its authorized franchisee shall he the assessing officers,— An officer not below the rank of Junior Engineer for all low-tension connections up to 15 horse power; An officer not below the rank of Assistant Engineer for all low-tension connections more than 15 horse power; An officer not below the rank or Executive Engineer for all high-tension connections.". Titzftral41* (cid:9) 11:1 A 8211 311t411717, triVrR 1&17, WIN (cid:9)
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 126]]
 

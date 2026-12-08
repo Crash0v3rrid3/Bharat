@@ -185,10 +185,6 @@ MISCELLANEOUS . Travelling allowances to a Judge.—Every Judge shall receive su
 (2) The conditions of service of a Judge for which no express provision has been made in this Act shall be such as may be determined by rules made under this Act.
 (3) This section shall be deemed to have come into force on the 26th January, 1950 and any rule made under this section may be made so as to be retrospective to any date not earlier than the commencement of this section.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 23A
 
 23A. Vacation of High Courts.—(1) Every High Court shall have a vacation or vacations for such period or periods as may, from time to time, be fixed by the President, by order notified in this behalf in the Official Gazette, and every such order shall have effect notwithstanding anything contained in any other law, rule or order regulating the vacation of the High Court.

@@ -28,7 +28,3 @@ Provided that the period of limitation for any suit filed by the Board by virtue
 (b) the costs of the notice of demand and the costs of recovery;
 (c) any other matter which has to be, or may be, prescribed.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-

@@ -52,10 +52,6 @@ Provided that the provisions of this sub-section shall be applicable, in case of
 (3) All goods to which any Order under sub-section (2) applies shall be deemed to be goods the import or export of which has been prohibited under section 11 of the Customs Act, 1962 (52 of 1962) and all the provisions of that Act shall have effect accordingly.
 (4) Without prejudice to anything contained in any other law, rule, regulation, notification or order, no permit or licence shall be necessary for import or export of any goods, nor any goods shall be prohibited for import or export except, as may be required under this Act, or rules or orders made thereunder.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
-
 ## Provision 4
 
 4. Continuance of existing orders.—All Orders made under the Imports and Exports (Control) Act, 1947 (18 of 1947), and in force immediately before the commencement of this Act shall, so far as they are not inconsistent with the provisions of this Act, continue to be in force and shall be deemed to have been made under this Act.
@@ -151,10 +147,6 @@ Provided that the provisions of clause (b) shall be applicable, in case of impor
 ## Provision 11B
 
 11B. Empowering Settlement Commission for regularisation of export obligation default.— Settlement of customs duty and interest thereon as ordered by the Settlement Commission as constituted under section 32 of the Central Excise Act, 1944 (1 of 1944), shall be deemed to be a settlement under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74#Provision 32]]
 
 ## Provision 12
 

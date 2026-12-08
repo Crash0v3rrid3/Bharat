@@ -223,10 +223,6 @@ FINANCE, BUDGET AND ACCOUNTS
 (2) The Metropolitan Authority may keep in current or deposit account with the State Bank of India or with any Scheduled Bank as defined in the Reserve Bank of India Act, 1934 (II of 1934), which holds a licence issued by the Reserve Bank of India under section 22 of the Banking Regulation Act, 1949 (X of 1949), or with any other bank approved by the State Government in this behalf, such sum of money out of its Fund as may be prescribed, and any money in excess of the said sum shall be invested in such manner as may be approved by the State Government.
 (3) Such accounts shall be operated upon by such officers of the Metropolitan Authority as may be authorised by it by regulation made in this behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 18A
 
 18A. Loans Fund.— (1) As a part of the Mumbai Metropolitan Region Development Fund the Metropolitan Authority shall establish in district Bank accounts a Loans Fund for the purposes of

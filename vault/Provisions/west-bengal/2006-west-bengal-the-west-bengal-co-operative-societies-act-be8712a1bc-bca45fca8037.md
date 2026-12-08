@@ -464,7 +464,7 @@ Provided that the board may repay the amount due under the bonds to the holders 
 
 **Citation candidates**
 
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 54
 
@@ -618,7 +618,6 @@ Provided that if the sanctioned plan is not received before the general meeting,
 **Citation candidates**
 
 - [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 20]]
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
 
 ## Provision 91
 
@@ -997,10 +996,6 @@ FIRST SCHEDULE Power exclusively exercisable by the Registrar See section 13(1).
 4. Sub-section (4) of To sanction the institution of any section 150. prosceution under this Act.
 SECOND SCHEDULE Recovery of sums due See section 143. Serial No. Nature of sum due Method of recovery ( I ) (2)
 (3)
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 1
 

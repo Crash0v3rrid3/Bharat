@@ -33,6 +33,9 @@ Explanation - For the purpose of this clause the expression “capital investmen
 (i) “village industry” means an industrial business or enterprise which forms the normal occupation, whether whole-time or part-time, of the rural population of the State.
 CHAPTER II
 BOARD OF INDUSTRIES
+
+## Provision 3
+
 3. Establishment and constitution of Board of Industries and the term of office of its members, etc. - (1) There shall be established by the Government by notification, a Board of Industries for the State consisting of not less than seven and not more than nine members to advise the Government in regard to the grant of aid under this Act.
 (2) The Board shall consist of the following members, namely:-
 (i) two officers of the Government, not below the rank of a Deputy Secretary, to be nominated by the Government, out of whom one shall be from the Finance and Planning (Finance Wing) Department and the other from the Industries and Commerce Department;

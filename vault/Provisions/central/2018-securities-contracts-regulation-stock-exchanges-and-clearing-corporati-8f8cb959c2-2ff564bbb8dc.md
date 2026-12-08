@@ -169,10 +169,6 @@ Explanation: For the purpose of this regulation, “good delivery” shall mean 
 CHAPTER VII
 LISTING OF SECURITIES Listing
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 134]]
-
 ## Provision 45
 
 45. (1) Subject to the provisions of the applicable laws in force, a recognised stock exchange may apply for listing of its securities on any recognised stock exchange, other than itself and its associated stock exchange, if,—
@@ -279,10 +275,6 @@ SCHEDULE -I FORM A See regulations 4 and 12 Application for recognition of clear
 53. What are the names, qualifications and expertise of your key management personnel? FORM B See regulation 9 and 12 The Securities and Exchange Board of India No..................................... The Securities and Exchange Board of India, having considered the application for grant of recognition/renewal of recognition under regulation 4/regulation 12 of the Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018 by........ (name and address of clearing corporation) and being satisfied that it would be in the interest of the trade, in the interest of securities market and also in the public interest so to do, hereby grants, in exercise of the powers conferred by section 4 read with sub-section (4) of section 8A of the Securities Contracts (Regulation) Act, 1956, recognition to the said clearing corporation for.................. year/years ending....................... 20 ...... subject to the conditions stated herein below or as may be prescribed or imposed hereafter. Seal of the Board Date: Place: Mumbai Signature of Officer
 SCHEDULE - II
 PART - A See regulation 26(1) Code of conduct for the directors on the governing board
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 8A]]
 
 ## Provision 1
 

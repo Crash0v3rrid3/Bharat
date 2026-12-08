@@ -39,7 +39,3 @@ Provided further that an tpplication for !review under sub-section (I) (b) shall
 (2) The regulations made under sub-section ( ) shall be published in the Assam Gazette. Repeal and. ( ) The Assam Administrative Tribunal Ordinance, saving>. 19i, is hereby repealed.
 (2) Notwith8tanding such repeal, any order passed, notifications is~ued anything done or any action taken under the Assam Admin{atrative Tribunal Ordinance, 1976, shall b~ deemed to have been passed, issued, done or taken under the corr~sponding provisions of this Act. tJ. TAHBILDAR, Secretary to the Govt. of Assam, Legislative D epartment.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

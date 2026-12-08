@@ -86,7 +86,3 @@ Explanation: An insurance agent shall not be required to obtain written approval
 17. (1) The Insurance Regulatory and Development Authority (Insurance Advertisements and Disclosure) Regulations, 2000 shall be repealed from the date these Regulations come into force.
 (2) Unless otherwise provided by these Regulations, nothing in these Regulations shall deem to invalidate the Advertisements released prior to these Regulations coming into force. Dr. SUBHASH C. KHUNTIA, Chairman ADVT.-III/4/Exty./14/2021-22
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 41]]
-

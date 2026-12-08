@@ -131,10 +131,6 @@ Provided that the Authority shall be consulted in advance regarding the tariff, 
 (b) by allowing all stake-holders to make their submissions to the authority; and
 (c) by making all decisions of the authority fully documented and explained.
 
-**Citation candidates**
-
-- [[Provisions/central/1937-the-aircraft-rules-1937-5a2da2a370-1762a886e53f#Provision 88]]
-
 ## Provision 14
 
 14. Powers of Authority to call for information, conduct investigations, etc.—(1) Where the Authority considers it expedient so to do, it may by order in writing—
@@ -172,11 +168,6 @@ Provided further that nothing in this clause shall apply in respect of matters�
 (iii) which are within the purview of the Competition Act, 2002 (12 of 2003);
 (iv) relating to an order of eviction which is appealable under section 28K of the Airports Authority of India Act, 1994 (55 of 1994).
 (b) hear and dispose of appeal against any direction, decision or order of the Authority under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1994-the-airports-authority-of-india-act-260415e680-9cd6a9f2a964#Provision 28K]]
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14]]
 
 ## Provision 18
 
@@ -226,11 +217,6 @@ Explanation.—For the purposes of this section,—
 (b) "company secretary" means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 (56 of 1980) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (c) "cost accountant" means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959), and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) "legal practitioner" means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
 
 ## Provision 31
 

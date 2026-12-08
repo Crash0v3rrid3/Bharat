@@ -62,10 +62,6 @@ Provided that nothing in this sub-section shall, save as otherwise provided in t
 (b) any other college or institution affiliated to any other University mainly providing courses of study in subjects other than literature, dance, drama, sculpture, humanities, science, commerce, cognitive science and such branches of study as the State Government deems appropriate for the advancement of learning and dissemination of knowledge in such branches.
 Explanation.— For the avoidance of doubt it is hereby declared that the State Government shall have powers to decide whether a college or institution provides mainly the courses of study in subjects other than mentioned under clause (b) of sub-section (3) will be admitted to the privileges of the University or not.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 9
 
 9. Delegation of Powers.—The University may delegate such of its powers as it may deem expedient to any of its authorities referred to in section 22 or to any of its officers, and may, at any time, withdraw at its discretion any power so delegated.

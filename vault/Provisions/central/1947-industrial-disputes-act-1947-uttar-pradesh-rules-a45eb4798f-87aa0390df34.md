@@ -116,6 +116,10 @@ ANNEXURE (Please give replies against each item) Item No.
 6. Work in progress, item-wise and value-wise.
 7. Any arrangement regarding off-loading or sub-contracting of products or any components thereof.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/state-uttar-pradesh/c923c6110fe5e7b3-cd1cc1503edd#Provision 2]]
+
 ## Provision 8
 
 8. Position of the order book—item-wise and value-wise for a p.riod of sin months, and one year, next following and for the period after the expiry of the said one year.

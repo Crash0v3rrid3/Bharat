@@ -39,10 +39,6 @@ Explanation.—References to the Vice-Chairman in this Act shall be construed as
 CHAPTER II
 ESTABLISHMENT OF RAILWAY CLAIMS TRIBUNAL AND BENCHES THEREOF
 
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 123]]
-
 ## Provision 3
 
 3. Establishment of Railway Claims Tribunal.—The Central Government shall, by notification, establish a Claims Tribunal, to be known as the Railway Claims Tribunal, to exercise the jurisdiction, powers and authority conferred on it by or under this Act and under Chapter VII of the Railways Act, 1989 (24 of 1989).
@@ -106,6 +102,10 @@ Provided that neither the salary and allowances nor the other terms and conditio
 9A. Qualifications, terms and conditions of service of Chairman, Vice-Chairman and Member.—Notwithstanding anything contained in this Act, the qualifications, appointment, term of office, salaries and allowances, resignation, removal and other terms and conditions of service of the Chairman, Vice-Chairman and other Members of the Tribunal appointed after the commencement of the Tribunals Reforms Act, 2021, shall be governed by the provisions of Chapter II of the said Act:
 Provided that the Chairman, Vice-Chairman and Members appointed before the commencement of Part XIV of Chapter VI of the Finance Act, 2017, shall continue to be governed by the provisions of this Act, and the rules made thereunder as if the provisions of section 184 of the Finance Act, 2017, had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 10
 
 10. Provision as to the holding of offices by Chairman, Vice-Chairman, etc., on ceasing to be such Chairman or Vice-Chairman, etc.—On ceasing to hold office—
@@ -138,10 +138,6 @@ JURISDICTION, POWERS AND AUTHORITY OF CLAIMS TRIBUNAL
 (1A) The Claims Tribunal shall also exercise, on and from the date of commencement of the provisions of section 124A of the Railways Act, 1989 (24 of 1989), all such jurisdiction, powers and authority as were exercisable immediately before that date by any civil court in respect of claims for compensation now payable by the railway administration under section 124A of the said Act or the rules made thereunder.;
 (1B) The Claims Tribunal shall also exercise, on and from the commencement of Part XIV of Chapter VI of the Finance Act, 2017, the jurisdiction, powers and authority conferred on the Tribunal under Chapter VII of the Railways Act, 1989.
 (2) The provisions of the Railways Act, 1989 (24 of 1989) and the rules made thereunder shall, so far as may be, be applicable to the inquiring into or determining, any claims by the Claims Tribunal under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 124A]]
 
 ## Provision 14
 

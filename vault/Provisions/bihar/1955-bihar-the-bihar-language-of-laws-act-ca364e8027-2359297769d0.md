@@ -11,6 +11,12 @@ Original: [[Statutes/bihar/1955-bihar-the-bihar-language-of-laws-act-ca364e8027-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. --- (1) This Act may be called the Bihar Language of laws Act, 1955.
+(2) It extends to the whole of the State of Bihar.
+(3) It shall come into force on such date as the State Government may be notification, appoint and different dates may be appointed for different provisions.
+
 ## Provision 2
 
 2. Language to be used in Bills, etc. –The language to be used in—

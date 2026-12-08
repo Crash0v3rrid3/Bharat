@@ -107,10 +107,6 @@ Provided that they pay into the fund each time that interest would have been rec
 
 12. Prohibition endorsements on allonges.— Notwithstanding anything contained in Section 15 of the Negotiable Instruments Act, 1881 (XXVI of 1881), the holder of any debenture issued under the provisions of this Act and transferable by endorsement shall not be said to endorse the debenture or be called the endorser thereof, if when he signs the same for the purpose of negotiation he subscribes his signature for that purpose elsewhere than on the back of the debenture itself.
 
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 15]]
-
 ## Provision 13
 
 13. Issue of stock certificates.— (1) The Board may at their discretion at the time of issue or at any time during the currency of any debentures issued under the provisions of this Act, upon the application of the subscriber for or holder of, any such debentures, issue to him, in lieu of the debentures deliverable to or held by him, a certificate in the nature of a stock certificate in respect of each loan to which such debentures relate, which shall be in such form as the Board, with the previous consent of the State Government, shall from time to time determine.
@@ -121,17 +117,9 @@ Provided that they pay into the fund each time that interest would have been rec
 14. Payment to survivors of joint payees.— (1) Notwithstanding anything contained in Section 45 of the Indian Contract Act, 1872 (IX of 1872), when money in respect of any debenture or stock certificate issued under the provisions of this Act is payable to two or more persons jointly and either or any of them dies, the money shall be payable to the survivor or survivors of those persons.
 (2) Nothing herein contained shall affect any claim which the representative of the deceased person may have against the survivor or survivors in respect of the money payable jointly to him or them and the deceased.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 15
 
 15. Power of one or more joint holders to grant receipt.— Notwithstanding anything contained in Section 45 of the Indian Contract Act, 1872 (IX of 1872), where two or more persons are joint holders of any debenture or stock certificate issued under the provisions of this Act, any one of those persons may give an effectual receipt for any interest or dividend payable in respect of such debenture or stock certificate, unless notice to the contrary has been given to the Board by any other of those persons.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 16
 

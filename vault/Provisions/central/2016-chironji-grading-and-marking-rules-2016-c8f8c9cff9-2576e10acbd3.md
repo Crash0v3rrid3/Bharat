@@ -29,14 +29,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) "Schedule" means Schedules appended to these rules.
 (2) Words and expressions used in these rules and not defined but defined in the Agricultural Produce (Grading and Marking) Act, 1937 (1 of 1937) and the General Grading and Marking Rules, 1988 shall have the meanings respectively assigned to them in the said Act and rules.
 
-**Citation candidates**
-
-- [[Provisions/central/1937-the-agricultural-produce-grading-and-marking-act-0705278f7b-de6488515d66#Provision 3]]
-
 ## Provision 3
 
 3. Grade designations. — The grade designations to indicate the quality of Chironji shall be as set out in column
 (1) of the Table in Schedule II.
+
+## Provision 4
+
 4. Quality. - For the purposes of these rules, the quality of Chironji shall be as specified in Schedule II.
 
 ## Provision 5

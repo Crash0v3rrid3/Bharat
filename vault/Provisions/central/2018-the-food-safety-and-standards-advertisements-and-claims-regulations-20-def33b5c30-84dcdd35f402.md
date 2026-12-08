@@ -50,8 +50,9 @@ Explanation.- for the purpose of this sub-clause, “reduction of disease risk�
 Explanations.- For the purposes of this clause, recommended dietary allowances values as provided in current Indian Council of Medical Research Nutrient Requirements and Recommended Dietary Allowances for Indians shall be applicable and if Indian recommended dietary allowances is not available for any nutrient then values provided in Codex or World Health Organization guidelines shall be applicable;
 (o) “sugars” means all monosaccharides (glucose, fructose, etc.) and disaccharides (maltose, sucrose, lactose, etc.).
 (2) All other words and expressions used herein and not defined, but defined in the Act, rules or regulations made thereunder, shall have the meanings assigned to them in the Act, rules or regulations, respectively.
-3. Food business operator and marketers to follow general principles.- Every food business operator and marketer while advertising and publishing or disseminating marketing communication meant for promotion or sale of any article of food including labelling claims shall comply with the following general principles:
-Provided that advertisements and claims in respect of food meant for infants shall be in accordance with the Infant Milk Substitutes, Feeding Bottles and Infant Foods (Regulation of Production, Supply and Distribution) Act, 1992 (41 of 1992) Act).
+
+## Provision 4
+
 4. General principles.-
 (1) Claims must be truthful, unambiguous, meaningful, not misleading and help consumers to comprehend the information provided.
 (2) Claims shall not encourage or condone excess consumption of a particular food.
@@ -67,6 +68,9 @@ Provided that advertisements and claims in respect of food meant for infants sha
 (12) Claims in advertisements shall be consistent with information on the label of the food or beverage.
 (13) No advertisement shall be made for food products which is deceptive to the consumers.
 (14) Every declaration which is required to be made on advertisements under these regulations shall be conspicuous and legible.
+
+## Provision 5
+
 5. Nutrition claims.-
 (1) Nutrition claims may be.-
 (a) nutrient content claim; or
@@ -81,6 +85,9 @@ Provided that advertisements and claims in respect of food meant for infants sha
 (b) at least ten per cent. of recommended dietary allowances, for claims about micronutrients other than sodium.
 (5) In addition, where a comparative claim is made, the identity of the foods being compared and the amount of difference expressed as a percentage, fraction or an absolute amount shall be given in close proximity to the claim.
 (6) The equivalence claims in form of phrases such as "contains the same amount of nutrient as a food" and "as much nutrient as a food" may be used on the label or in the labeling of foods, provided that the amount of the nutrient in the reference food is enough to qualify that food as a "source" of that nutrient, and the labeled food, on per 100g or 100ml, is an equivalent, source of that nutrient (e.g., "as much fiber as an apple," and "contains the same amount of vitamin C as ….. glass of orange juice.")
+
+## Provision 6
+
 6. Non-addition claims.-
 (1) Non-addition of sugars.- (a) Claims regarding the non-addition of sugars to a food may be made if the following conditions are met, namely:-
 (i) no sugars of any type have been added to the food (Examples: sucrose, glucose, honey, molasses, corn syrup, etc.);
@@ -97,6 +104,9 @@ Provided that advertisements and claims in respect of food meant for infants sha
 (c) is one which is allowed to be added in particular products as specified in Food Safety and Standards (Food Product Standards and Food Additives) Regulations, 2011; and
 (d) has not been substituted by another additive giving the food equivalent characteristics
 (4) Additional conditions for non-addition claims.- The additional conditions or disclaimer statements may be used with non-addition claims to assist consumer understanding of the claims provided that the disclaimer statements shall be conspicuous and legible.
+
+## Provision 7
+
 7. Health claims.- (1) Health claims shall comply with the following conditions and declarations, namely:-
 (a) the health claim must consist of two parts, namely:-
 (i) information on the physiological role of the nutrient or substance or an accepted diet- health relationship; and
@@ -112,13 +122,22 @@ Provided that advertisements and claims in respect of food meant for infants sha
 (3) No reduction of disease risk claims shall be made that is not in accordance with the conditions specified in Schedule III.
 (4) Food articles that are fortified as per Food Safety and Standards (Fortification of Foods) Regulations, 2018 may make health claims as provided in Schedule IV and flexibility in the wordings of the claim statement is acceptable, if the meaning of the claim is not altered.
 (5) Where a claimed health benefit is attributed directly to the product, it shall be based on statistically significant results from well-designed human intervention studies, conducted by or under guidance of established research institutions, in line with the principles of GCP (Good Clinical Practices) and peer reviewed or published in a peer reviewed reputed scientific journal.
+
+## Provision 8
+
 8. Claims related to dietary guidelines or healthy diets.- (1) claims may be made related to a “healthy diet” or any synonymous term referring to the pattern of eating as per current Indian Council of Medical Research Dietary Guidelines for Indians and the label shall carry a statement relating the food to the pattern of eating described thereof.
 (2) Foods, which are described as part of a healthy diet, balanced diet shall not be based on selective consideration of one or more aspects of the food and shall also satisfy the criteria for other major nutrients related to the current Indian Council of Medical Research Nutrient Requirements and Recommended Dietary Allowances for Indians and Indian Council of Medical Research Dietary Guidelines for Indians, based on scientific evidence.
 (3) Foods shall not be described as “healthy” or be represented in a manner that implies that a food in and of itself will impart health.
 (4) Flexibility in the wordings is acceptable, if the claims remain faithful to the pattern of eating outlined in the current Indian Council of Medical Research Nutrient Requirements and Recommended Dietary Allowances for Indians and Indian Council of Medical Research Dietary Guidelines for Indians.
+
+## Provision 9
+
 9. Conditional Claims.- (1) a claim may be made where a food is by its nature high or low or free of a specific nutrient provided the name of the nutrient or substance is preceded by the words ‘natural or naturally’ in the claim statement.
 Explanation: “a naturally low (naming a nutrient or substance) food” or “a naturally (naming the nutrient or the substance) free food”.
 (2) claims containing adjectives such as “natural”, “fresh”, “pure”, “original”, “traditional”, “Authentic”, “Genuine”, “Real”, etc., when used, shall be in accordance with conditions laid down in Schedule V and the claims containing words or phrases like “home-made”, “home cooked”, etc., which may give an erroneous impression to the consumer shall not be used.
+
+## Provision 10
+
 10. Prohibited claims.- (1) no claims shall be made which refer to the suitability of the food for use in the prevention, alleviation, treatment or cure of a disease, disorder or particular physiological condition unless specifically permitted under any other regulations made under Food Safety and Standards Act, 2006 (34 of 2006).
 (2) There shall not appear in the label of any package, containing food for sale the words “recommended by the medical or nutrition or health professionals” or any words which imply or suggest that the food is recommended, prescribed, or approved by medical practitioners or approved for medical purpose.
 (3) No product shall claim the term “added nutrients”, if such nutrients have been added merely to compensate the nutrients lost or removed during processing of the food
@@ -126,7 +145,13 @@ Explanation: “a naturally low (naming a nutrient or substance) food” or “a
 (5) Claims which do give rise to doubt or suspicion about the safety of similar food or which may arouse fear shall not be made.
 (6) No health claims shall be made for foods that contain nutrients or constituents in quantity that increase the risk of disease or an adverse health-related condition.
 (7) No advertisements or claims for articles of foods shall be made by any food business operator that undermines the products of any other manufacturer for the purpose of promoting their products or influencing consumer behavior.
+
+## Provision 11
+
 11. Approval of claims.- The food business operator or marketer shall seek prior approval from the Food Authority for reduction of disease risk claims other than those that are defined and for which criteria are laid out under these regulations or any other regulations made under the Food Safety and Standards Act, 2006 (34 of 2006).
+
+## Provision 12
+
 12. Procedure for approval of claims.- (1) The food business operator shall submit an application along with applicable fees as prescribed by Food Safety and Standards Authority of India consisting of the following information, namely:-
 (i) Claim to be made;
 (ii) Name of ingredient, nutrient or substance on the basis of which the claim is to be made;
@@ -141,12 +166,21 @@ Explanation: “a naturally low (naming a nutrient or substance) food” or “a
 (5) After scrutiny, the Food Authority may pass a speaking order either for approval or rejection of concerned claims and may also suggest an amendment for the concerned claim.
 (6) The amended claim referred to in sub-regulations (5) may be submitted to the Food Authority within thirty days for reconsideration.
 (7) In case of rejection, the food business operator or marketer shall not use that claim in their advertising and marketing communication in respect of articles of food offered for sale or for promotion of sale, supply, use or consumption.
+
+## Provision 13
+
 13. Redressal of non-compliance.- (1) Any person who advertises or is a party to the publication of any advertisement or claims not complying with this regulation shall be penalised as per section 53 of Food Safety and Standards Act, 2006 (34 of 2006).
+
+## Provision 14
+
 14. Procedure for redressal of non-compliance.- (1) The misleading claims shall be referred to the food authority or the Food Authority may on its own motion take on file any misleading claim and the Food Authority may itself analyse or may appoint an agency or panel to analyse such misleading claims.
 (2) In case the agency or Food Authority requires information from the food business operator or marketer, the food authority will seek clarification failing which action shall be initiated as per sub-regulation (1) of regulation 13.
 (3) the food business operator or the marketer shall submit the information sought for within thirty days from the issue of the letter.
 (4) After scrutiny of the submitted information, the officer nominated by the Authority shall pass a speaking order within ninety days either for acceptance or rejection of submitted clarification on misleading claims.
 (5) The Food Authority may also suggest an improvement for the concerned claim and the improved claim shall be intimated to the Food Authority within forty- five days after issuance of letter.
+
+## Provision 15
+
 15. Corrective advertisement.- If an advertisement is found to be in violation of the provisions of these regulations, the Food Authority may, by order, require the concerned food business operator or advertiser to stop it immediately and to issue corrective advertisement within thirty days through the same medium for neutralising the effect of such advertisement.
 SCHEDULE – I See regulation 5 (3) and (4) and regulation 7 (1)(b)
 NUTRITION CLAIMS A claim that a food containing the nutrient mentioned in column (2) is likely to have the benefits as mentioned in column (3) or has the same meaning for the consumer may be made subject to the conditions as mentioned in column (4) below:
@@ -187,45 +221,4 @@ SCHEDULE – III See regulation 7 (3)
 HEALTH CLAIMS Introductory Health claims are structured on the following criteria:
 1. Health claims are always to be stated as part of a balanced diet. note:
 2. To obtain the claimed benefit two conditions are to be complied with a. A specified amount of the nutrient/ingredient per serving of the food for example 1 g ‘X’ nutrient) b. A statement that in order to obtain the claimed benefits, the daily intake of the nutrient/ingredient (for example 3g of ‘X’ nutrient) should be taken either from the same food or any other food that provides the beneficial nutrient/ingredient.
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-food-safety-and-standards-act-1115f520d2-91596090e242#Provision 53]]
-
-## Provision 3
-
-3. The health claims regarding vitamins and minerals – a statement regarding the RDA for the specific vitamin and mineral shall be given. Where no RDA is established by ICMR, the RDA provided in Codex/WHO guidelines shall be applicable.
-4. The claim statements provided below may be used on labels and/or advertisements.
-Provided further that Food Businesss Operators may choose to use same or similar terms in the claim statements as provide in the schedule under this regulation while ensuring that the intent and meaning of the claim is not changed. S I. No. Nutrient/Food-Health Conditions for claim Claim Statement Relationship 1 Calcium or Calcium and o the food is a source or high in Adequate Calcium (or Vitamin D and osteoporosis calcium or in calcium and vitamin D Calcium and Vitamin D) and intake throughout life, o a statement that the beneficial effect through a balanced diet are is obtained with a daily essential for bone health recommended intake (RDA) and to reduce the risk of osteoporosis 2 Sodium and Hypertension A food which Diets low in sodium may o is low in sodium (0.12g sodium/100g help in reducing the risk of or 100ml) high blood pressure. o a statement that the beneficial effect is obtained with a low sodium diet. 3 Dietary saturated fat and blood o low saturated fat Diets low in saturated fat cholesterol level o a statement that the beneficial effect contributes to the is obtained with a diet low in fat, maintenance of normal saturated fat and physical activity blood cholesterol levels. 4 Potassium and risk of high blood the food is a good source of potassium Diets containing good pressure and is sources of potassium and o low in sodium low in sodium, fat and o low in total fat and saturated fat. saturated fat may help reduce the risk of high blood pressure. 5 Alpha – linolenic acid (ALA) o the food contains at least 1g of Alpha – linolenic acid and blood cholesterol level omega-3 fatty acids per 100g or (ALA) contributes to the 100ml or 100kcal. maintenance of normal o statement that the beneficial effect is blood cholesterol levels. obtained with daily intake of 2g of ALA 6 Soluble Dietary Fibre and lipid o soluble dietary fibre from food Soluble Dietary Fibre taken profile sources including but not limited to as part of a diet may help in oats, barley, millets or mixtures the maintenance of normal thereof lipid profile. o contains at least 1g per serving o statement that the beneficial effect is obtained with daily intake of 3g of soluble dietary fibre. 7 Phytosterol or stanol food with phytosterol or stanol Foods containing plant and lipid profile o contains at least 1g plant sterols or sterols or stanols (as stanols per serving and applicable) containing at o a statement that the beneficial effect least 1g of plant sterols or is obtained with a daily intake of up stanols eaten twice a day to 3g per day. with meals for a daily intake of up to 3g may help in improving the lipid profile. 8 Beta-glucans (oats, barley) and o the food is oats and/or barley, Beta- glucans from oats or blood glucose o contains at least 4g beta-glucans for barley when taken as part each 30g of available carbohydrates of a meal may help in in the quantified portion reduction of rise in blood o statement that it is taken as part of glucose after that meal. the meal.
-SCHEDULE – IV See regulation 7 (4) Health Claims for Fortified Food Articles SI. No. Nutrients Claims
-1. Vitamin A Vitamin A helps against night blindness.
-2. Vitamin D Vitamin D supports strong bones.
-3. Vitamin B12 Vitamin B12 is important for maintaining normal functioning of Nervous system and blood formation.
-4. Folate & Folic acid Folate & Folic acid is important for foetal development and blood formation.
-5. Iron Iron fights Anemia.
-6. Iodine Iodine is required for normal growth, thyroid and brain function.
-7. Zinc Zinc supports a healthy immune system.
-8. Thiamine Thiamine is required for normal nerve and heart function.
-9. Riboflavin Riboflavin is necessary to release the energy from food.
-10. Niacin Niacin is necessary to release the energy from food.
-11. Pyridoxine Pyridoxine is necessary to release the energy from food.
-SCHEDULE – V See regulation 9 (2) Use of certain words or phrases The following words or phrases used as specified in column 1 shall be used according to the conditions listed in column 2: Sl. No. Column 1 Column 2
-1. Natural The word may be used to describe:
-(a) A single food, derived from a recognised source viz., plant, animal, microorganism or mineral and to which nothing has been added and which have been subjected only to such processing which would only render it suitable for human consumption like:
-(i) smoking without chemicals, cooking processes such as roasting, blanching and dehydration and physical refining;
-(ii) freezing, concentration, pasteurization, sterilisation and fermentation; and (Iii) packaging done without chemicals and preservatives.
-(b) Permitted food additives that are obtained from natural sources by appropriate physical processing.
-(c) Composite foods shall not themselves be described directly or by implication as “natural” but such foods may be described as “made from natural ingredients” if all the ingredients or food additives meet the criteria in (a) and (b) above:
-Provided that, the above principles shall also apply to use of other words or expressions such as “real”, “genuine”, when used in place of “natural “in such a way as to imply similar benefits.
-Provided further that the, claims such as “natural goodness”, “naturally better”, “nature’s way” shall not be used.
-2. Fresh (a) The term “fresh” shall only be used on products which have not been processed in any manner except, washed, peeled, chilled, trimmed or cut, irradiated by ionizing radiation not exceeding 1kGy or other processing necessary for making the product safe for consumption without altering its basic characteristics in any manner. If such processing also leads to extension in the shelf-life of the product the term “fresh” shall not be used.
-(b) The term “fresh” or “freshly” shall have no other connotation than the immediacy of the action being described. A food containing additives or subjected to packaging, storing or any other supply chain processes that control freshness shall not be termed as “freshly stored”, “freshly packed”, etc.:
-Provided that “Fresh” may be permitted to be used along with “frozen” if it is clear from the context. - “Frozen from fresh” “fresh frozen” “Freshly frozen”– which would indicate that the food was quickly frozen while still fresh.
-3. Pure (a) The term “pure” shall only be used to describe a single ingredient food to which nothing has been added and which is free from avoidable contamination and the levels of unavoidable contaminants shall need to be below the levels prescribed in the Food Safety and Standards (Contaminants, Toxins and Residues) Regulations, 2011 or in any other standard given under Food Safety and Standards Act, Rules and Regulations thereof.
-(b) Compound foods shall not generally be described, directly or by implication, as “pure” but such foods may be described as “made with pure ingredients” if all the ingredients meet the criteria in (a) above.
-(c) “Pure” shall not be included in any brand or fancy names, nor in coined or meaningless phrases, in such a way as to imply that a food that does not meet the criteria above is pure or made from pure ingredients. Sl. No. Column 1 Column 2
-4. Authentic, These terms may be used only if the label or advertisement Genuine, also clarify in what way the overall quality is tangibly justified and why the particular Real term has been used.
-5. Traditional The term “traditional” shall demonstrably be used to describe a recipe, fundamental formulation or processing method for a product that has existed for a generation (thirty years), should have been available substantially unchanged, for that same period.
-6. Original (a)The term “original” shall only be used to describe a food that is made to a formulation, the origin of which can be traced, and that has remained essentially unchanged over time. It should not contain replacements for major ingredients. It may similarly be used to describe a process, provided it is the process first used in the making of the food, and which has remained essentially unchanged over time, although it may be mass-produced.
-(b) To be termed “original”, a product shall not have changed to any material degree and shall remain available as the ’standard’ product when new variants are introduced. A product re-introduced onto the market after a period of absence shall only be described as “original” if it can be shown to meet these criteria. PAWAN AGARWAL, Chief Executive Officer ADVT.-III/4/Exty./356/18
 

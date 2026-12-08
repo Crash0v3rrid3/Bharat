@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.— (1) These rules may be called the Private Security Agencies Central Model Rules, 2020.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions. - In these rules, unless the context otherwise requires, -
 (a) ―Act‖ means the Private Security Agencies (Regulation) Act, 2005 (29 of 2005);
 (b) ―Agency‖ means the Private Security Agency;
@@ -22,22 +25,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) ―Form‖ means, a Form appended to these rules;
 (e) ―Licence‖ means a licence granted under the Act;
 (f) words and expressions not defined in these rules but defined in the Act, shall have the same meaning respectively assigned to them in the Act.
-3. Application for grant of licence. - (1) Every agency while making an application in Form I to the Controlling Authority for the grant of licence shall also enclose the Form II for verification of his antecedents.
-(2) If the applicant is a company, a firm or an association of persons, the application in Form I shall be accompanied by Form II for every proprietor or majority shareholder, partner or director of the company, as if they were also the applicants. In addition, he shall submit an Affidavit in Form III incorporating the details in relation to the provisions contained in sub-section (2) of section 7 of the Act.
-(3) On receipt of Form I, Form II, Form III, the Controlling Authority shall make such inquiries, as it considers necessary to verify the contents of the application and the particulars of the applicant.
-(4) The Controlling Authority shall utilise electronic databases of crime and criminals like the Crime and Criminal Tracking Networks and Systems (CCTNS), Interoperable Criminal Justice System (ICJS) for the purpose of verification of antecedents of the applicant.
-(5) Wherever any applicant’s antecedents have been verified in any other State earlier and licence is granted, it shall not be necessary for the Controlling Authority to verify the antecedents afresh provided that the licence for which antecedents are verified is under period of validity.
-(6) Form I shall be accompanied by a demand draft or banker’s cheque or electronic evidence showing the payment of fees as prescribed under sub-section (3) of section 7 of the Act, payable to the Controlling Authority of the State concerned where the application is being made.
-(7) The application referred to in sub-rule (1) shall be either personally delivered to the Controlling Authority or sent to him by registered post or through electronic means.
-(8) On receipt of the application referred to in sub-rule (1), the Controlling Authority shall after noting thereon the date of receipt by him of the application, grant an electronic or digital acknowledgement to the applicant.
-(9) The Controlling Authority, after receiving an application in Form I shall grant a licence to the private security agency in Form IV after making such enquiry as it considers necessary, and after compliance with the provisions of the Act:
-Provided that if the private security agency has already obtained a licence from the Controlling Authority of any other State then requirement of training of the licensee shall not be necessary.
-(10) The Controlling Authority either by itself or through its officer or any other means shall verify the premises of the private security agency at the address or addresses provided by the agency.
-(11) The Controlling Authority shall cause a physical copy of the licence to be delivered by post within fifteen days of issue to the principal office of the private security agency in the State concerned as mentioned in the application for grant of licence which the private security agency shall be bound to display at its place of business.
-(12) In case of rejection of the application for grant of licence, no order of refusal shall be made unless,-
-(a) the applicant has been given a reasonable opportunity of being heard; and
-(b) the grounds on which licence is refused is mentioned in the order.
-(13) The Controlling Authority shall pass an order on Form I within sixty days from the date of receipt of it complete in all respects.
+
+## Provision 4
+
 4. Conditions for grant of licence.-(1) The licensee shall successfully undergo a training relating to the private security as prescribed by the Controlling Authority within the time frame fixed by it.
 (2) The Controlling Authority shall frame the detailed training syllabus required for training the licensee.
 (3) The training shall be for a minimum period of six working days. The training shall broadly include the following subjects, namely;-
@@ -100,6 +90,9 @@ Provided that if the private security agency has already obtained a licence from
 (ii) The applicant continues to ensure the availability of the training for its private security guards and supervisors required under sub-rule (2) of rule 8 of these rules;
 (iii) The applicant continues to adhere to the licence conditions;
 (iv) The applicant has no criminal antecedents as may be verified from a database of crime and criminals.
+
+## Provision 7
+
 7. Verification of character and antecedents of the private security guard and supervisor. - (1) Before any person is employed or engaged as a security guard or supervisor, the Agency shall satisfy itself about the character and antecedents of such person in any one or more of the following manner, namely:-
 (a) by relying upon the character and antecedents verification certificate produced by the person:
 Provided that the character and antecedent certificate shall be valid and the Agency does not have any adverse report regarding the person’s character and antecedents from any other source;
@@ -109,6 +102,9 @@ Provided that the character and antecedent certificate shall be valid and the Ag
 (4) The authority to which the application is made shall ensure that character and antecedent verification report is issued within fifteen days of the receipt of the character and antecedent form.
 (5) Character and antecedents’ verification report once issued shall remain valid for five years irrespective of the change in employer status.
 (6) On the basis of character and antecedents’ verification, the Agency shall issue in Form VII a character and antecedents certificate and this certificate shall not be taken back by such Agency even if the person ceases to be the employee of that Agency.
+
+## Provision 8
+
 8. Security Training.- (1) The Controlling Authority shall frame the detailed training syllabus required for training the security guards in accordance with National Skill Qualification Framework. For entry level, this training shall be for a minimum period of hundred hours of classroom instruction and sixty hours of field training, spread over at least twenty working days. The ex-servicemen and former police personnel shall however be required to attend a condensed course only, of minimum forty hours of classroom instructions and sixteen hours of field training spread over at least seven working days.
 (2) The training shall include the following subjects, namely:-
 (a) conduct in Public and correct wearing of uniform;
@@ -136,6 +132,9 @@ Provided that the character and antecedent certificate shall be valid and the Ag
 (8) Based on training completed and requirement of the job, private security agency may have their own designations provided that no agency shall adopt any of the ranks of the armed forces, paramilitary forces or State Police Forces.
 (9) The Controlling Authority either by itself or through its officers may verify the training and skills imparted to the private security guards and supervisors of any private training agency.
 (10) The Controlling Authority may review the continuation or otherwise of licence of such security agencies which may not have adhered to the conditions of trained personnel on its rolls.
+
+## Provision 9
+
 9. Standard of physical fitness for security guards.- (1) A person shall be eligible for being engaged or employed as security guard if he fulfils the standards of physical fitness as specified below:-
 (i) Height, 160 cms (Female 150 cms), weight according to standard table of height and weight, chest 80 cms with an expansion of 4 cms (for females no minimum requirement for chest measurement).
 (ii) Eye sight: Far sight vision 6/6, near vision 0.6/0.6 with or without correction, free from color blindness, should be able to identify and distinguish color display in security equipments and read and understand display in English alphabets and Arabic numerals.
@@ -144,15 +143,6 @@ Provided that the character and antecedent certificate shall be valid and the Ag
 (v) The candidate should have dexterity and strength to perform searches, handle objects and use force for restraining the individuals in case of need.
 (2) A candidate should be free from evidence of any contagious or infectious disease. He should not be suffering from any disease which is likely to be aggravated by service or is likely to render him unfit for service or endanger the health of the public.
 (3) Agency shall ensure that every private security guard working for it undergoes a medical examination after every twelve months from his last such examination so as to ensure his continued maintenance of physical standard as prescribed for the entry level.
-
-## Provision 10
-
-10. Provision for Supervisors. – (1) There shall be one supervisor to supervise the work of not more than fifteen private security guards.
-(2) In case the private security guards are on security duty in different premises and it is not practical to supervise their work by one supervisor, the agency shall depute more number of supervisors so that at least for every six private security guards there is one supervisor available for assistance, advice and supervision.
-
-## Provision 11
-
-11. Appeals and procedure. – Every appeal under sub-section (1) of section 14 of the Act shall be preferred in Form IX signed by the aggrieved person or his authorized advocate and presented to the Home Secretary to the State Government in person or in electronic or digital form or sent to him by registered post.
 
 ## Provision 12
 
@@ -228,18 +218,9 @@ ENGAGE IN THE BUSINESS OF PRIVATE SECURITY AGENCY To The Controlling Authority T
 8. Other enclosures. Form II (See rule 3 and 5) Form for verification of Antecedents of Applicant NOTE: If the applicant is a company, a firm or an association of persons, this form shall be filled up by every proprietor or majority shareholder, partner or director of the company, as if they are also the applicants. Signature of the Applicant ----------------------------------------------------------------For official use only Form number Antecedents verification issued by: Date Fee Amount Rs. --------------Cash /D.D. -------------Name of Bank ------------ D.D No. -----------Date of Issue ---------------Please fill in BLOCK LETTERS: (CAUTION: Please furnish correct information. Furnishing of incorrect information or suppression of any factual information in the form will render the candidate unsuitable for grant of licence)
 1. Name of applicant (Initials not allowed) Last name -------------------------------- First name-------------------------------
 2. If you have ever changed your name, please indicate the previous name(s) in full
-3. Sex (male / female). ---
-4. Date of Birth (DD/MM/YYYY): ------------------------
-5. Aadhaar No.____________________
-6. PAN No.________________________
-7. Place of Birth: Village / Town -----------------------District ---------------------------State and Country -------------------------------
-8. Father's Full Name/ Legal Guardian's Full Name (including surname, if any): (Initials not allowed) -------
-9. Mother’s Full Name (including surname, if any): (Initials not allowed)
-10. If married, Full Name of Spouse (including surname, if any). (Initials not allowed)
-11. Present Residential Address, including Street No./police station, village and District (with PIN code) Telephone No./Mobile No.-----------------------------------------------------
-12. Please give the date since residing at the above-mentioned address: (DD/MM/YYYY)---------------------
-13. Permanent Address including Street No./police station, village and District (with PIN code)---------------
-14. If you have not resided at the address given at COLUMN (11) continuously for the last five years, please furnish the other address (addresses) with duration(s) resided. From …………….To.…………… Address
+
+## Provision 15
+
 15. In case of stay abroad particulars of all places where you have resided for more than one year after attaining the age of twenty-one years. ------------------------------------------------------
 16. Other Details:
 (a) Educational Qualifications.:
@@ -288,43 +269,4 @@ RENEWAL (See rule 5(4)) Sl. No. Date of Renewal Date of expiry 1. 2. 3. 4. Signa
 7. Father's Full Name/ Legal Guardian's Full Name (including surname, if any): (Initials not allowed) -------
 8. Mother’s Full Name (including surname, if any): (Initials not allowed)
 9. If married, Full Name of Spouse (including surname, if any). (Initials not allowed)
-10. Present Residential Address, including Street No. /police station, village and District (with PIN code) Telephone No./Mobile No.------------------------------------------------------------------------
-11. Please give the date since residing at the above mentioned address: DD/MM/YYYY
-12. Permanent Address including Street No./police station, village and District (with PIN code)------------
-13. If you have not resided at the address given at COLUMN (10) continuously for the last five years, please furnish the other address (addresses) with duration(s) resided. From …………….To.…………… Address
-14. In case of stay abroad particulars of all places where you have resided for more than one year after attaining the age of twenty-one years. ……………………………………………………………………………………………
-15. Other Details:
-(a) Educational Qualifications: ……………………………………………………..
-(b) Previous posts held along with name and address of employer:……………… …………………………………………………………………………………………….
-(c) Reason for leaving last employment:…………………… ………………………
-(d) Visible Distinguishing Mark on body: …………………………………………………
-(e) Height (cms):……………………………………….
-(f) Affidavit incorporating the provisions of Section 10 (1) & (2) of the Act enclosed: Yes/ No
-16. Are you working in Central Government/ State Govt/ PSU/ Statutory Bodies: Yes/ No
-17. Are you a citizen of India by: Birth/Descent/Registration/Naturalisation: If you have ever possessed any other citizenship, please indicate previous citizenship………………………
-18. Have you at any time been convicted by a court in India for any criminal offence & sentenced to imprisonment? If so, give name of the court, case number and offence. (Attach copy of judgment) ………………………………………………………………………
-19. Is/Are any criminal proceeding(s) pending against you before a court in India? If so, give name of court, case number and offence ……………………………………………… ……………………………………………………………………………………………
-20. Has any court issued a warrant or summons for appearance or warrant for arrest or an order prohibiting your departure from India? If so, give name of court, case number and offence.………………………………………………………………………………………
-21. Self Declaration: The information given by me in this form and enclosures is true and I am solely responsible for accuracy.
-22. Finger Prints: (Signature of applicant) Date …………. Place ………… Enclosures: …………………………………………………………………………………………………… …………………………………………………………………………………………………… (Signature of applicant) Form-VI (See rule 7(2)) Affidavit I……………………………S/o / D/o / W/o Mr./Ms. ……………………..resident of …………………………….. (Residential Address) offer myself for employment as a private security guard/supervisor in the private security agency M/s………………………….….. (Name of firm/agency/company) at ……………………….(Address of firm/agency/company). I do hereby solemnly affirm and declare as under:
-1. That I am a citizen of India.
-2. That I have attained the age of 18 years but have not attained the age of 65 years. My date of birth is………………..
-3. That I have not been convicted by a competent court.
-4. That I have not been dismissed or removed on grounds of misconduct or moral turpitude while serving in any of the armed forces of the Union, State Police Organisations, Central or State Governments or in any private security agency. Deponent Verification:- I,…………………………. hereby solemnly affirm on ………..(date) that the contents of above this affidavit are true and correct to the best of my knowledge and belief nothing has been concealed therein. Deponent Note: The provisions of section 10(2) of the Private Security Agencies (Regulation) Act, 2005 (29 of 2005) may be printed at the back of affidavit for awareness of deponent as follows: ―Section 10. Eligibility to be a private security guard.
-(2) No person who has been convicted by a competent court or who has been dismissed or removed on grounds of misconduct or moral turpitude while serving in any of the armed forces of the Union, State Police Organisations, Central or State Governments or in any private security agency shall be employed or engaged as a private security guard or a supervisor.‖
-FORM VII (See rule 7(6))
-CHARACTER AND ANTECEDENT CERTIFICATE (This certificate is issued under the provisions incorporated in the rules of the Private Security Agencies (Regulation) Act, 2005.) This is to certify that Mr. /Ms. ………………….., Son/Daughter of -------------------whose particulars are given below has good moral character and reputation and that the applicant has been staying at the following address(es) continuously for the last one year ……… ……………………………………………………………………………………………………… Date of Birth Place of Birth Educational Qualification: Profession: Present Address Permanent Address This certificate is issued on the basis of …………………. (Source of certificate) and shall be valid upto a period of five years from its date of issue. Issuing Authority Signature Name Designation Address/Tel.No. Date of Issue
-FORM VIII (See rule 8(5)) Training Certificate Serial number Name of the Training Agency Address of the Training agency Training Agency Recognition No………… The recognition of this agency is valid upto…………….(date) Certified that ___________ son/daughter of _______resident of ______has completed the prescribed training for the engagement or employment as a Private Security Guard/Supervisor confirming to National Skill Qualification Framework (NSQF) standards from ___ till ____. His signature is attested below. Signature of the Certificate Holder Signature of issuing authority Designation Place of issue Date of issue
-FORM IX (See rule 11) Form for Appeal An Appeal under section 14 of the Act Appellant _________________ S/o______________________ r/o______________ Versus Controlling authority/_____________ The _____________ above named appeal to the _______ (State Home Secretary) _________ from the order of (Controlling Authority) dated ____ day of________ and against refusal of licence to run Private Security Agency_______ and sets forth the following grounds of objection to the order appeal from namely __________
-1. ________________
-2. __________________
-3. _________________
-4. __________________ Enclosed list of documents Signature Name and Designation of the Appellant Date Place Form X (See rule 12) Register of Particulars (Register A: Management details) S.No. Name of Parent’s/ Present Permanent Nationality Date of joining/leaving person(s) Father’s address& Address the agency managing name phone no. the Agency 1. (Register B: Private Security Guards and Supervisor) (Register C: Customers) (Register D: Duty Roster) Form XI (See rule 13) Photo Identity card for Private Security Guard/Supervisor (Name of the Private Security Agency) Identity Card No………………….. Colour Name ----------------------- Photo Official Designation---------------------------------Employee no. ---------------------------Blood Group__________________ Date of issue ---------------Valid up to -----------------------Signature of the cardholder-----------Signature of the issuing authority Official seal F. No. 24021/8/2019-PM-1 VIVEK BHARADWAJ, Addl. Secy.
-MANOJ KUMAR
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-private-security-agencies-regulation-act-658efebfca-0f61aa04a7f8#Provision 10]]
-- [[Provisions/central/2005-the-private-security-agencies-regulation-act-658efebfca-0f61aa04a7f8#Provision 11]]
-- [[Provisions/central/2005-the-private-security-agencies-regulation-act-658efebfca-0f61aa04a7f8#Provision 9]]
 

@@ -45,12 +45,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (o) "State Planning Board" means the West Bengal State Planning Board established by the Government;
 (p) "Zilla Parishad" means a Zilla Parishad constituted under section 140 of the West Bengal Panchayat Act, 1973.
 
-**Citation candidates**
-
-- [[Provisions/west-bengal/1973-west-bengal-the-west-bengal-panchayat-act-56fb083664-d789ad21f517#Provision 140]]
-- [[Provisions/west-bengal/1973-west-bengal-the-west-bengal-panchayat-act-56fb083664-d789ad21f517#Provision 4]]
-- [[Statutes/west-bengal/1973-west-bengal-the-west-bengal-panchayat-act-56fb083664-d789ad21f517]]
-
 ## Provision 3
 
 3. General Council.—(1) There shall be a General Council comprising the hill areas in the district of Darjeeling.

@@ -245,11 +245,6 @@ Explanation - In this chapter -
 (e) the expression 'forgery' shall have the meaning assigned to it under section 463 of the Indian Penal Code, 1860 (45 of 1860);
 47. Commutation of pension during departmental or judicial proceedings -An employee against whom departmental or judicial proceedings have been instituted before the date of his retirement or a person against whom such proceedings are instituted after the date of his retirement shall not be eligible to commute a fraction of his provisional pension, or pension, as the case may be, authorised under these regulations during the pendency of such proceedings.
 
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 48
 
 48. Recovery of Pecuniary loss caused to the Bank –

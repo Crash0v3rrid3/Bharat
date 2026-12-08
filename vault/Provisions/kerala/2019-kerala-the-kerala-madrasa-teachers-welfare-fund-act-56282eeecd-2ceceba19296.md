@@ -81,9 +81,9 @@ Provided that no order of cancellation of membership shall be passed unless the 
 
 17. Power of the Board to borrow.— The Board may, from time to time, with the previous approval of the Government and subject to such terms and conditions, as may be specified by the Government, borrow money for the purposes of the Fund. 18, Non-official Members of the Board to be public servants.—Every non-official member of the Board and other officers of the Board including Chief Executive Officer shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
+## Provision 20
 
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
+20. Directions by Government.- __The Government may, from time to time, give directions to the Board, and the Board is bound to implement them.
 
 ## Provision 24
 

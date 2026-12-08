@@ -11,6 +11,138 @@ Original: [[Statutes/central/2013-aicte-regulations-for-national-employability-e
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 8
+
+8. 12 3utta.0.-z.41.34. tri on gLk tam attt 4cI t3
+8. 14 cli3069 itTITT/3/4ER *Kt(cid:9) 1 MIT 4INTT
+8. 15 (34,0 NY I04
+8. 16 traTTI, TM,0.rit MM. Wel Allivl MIT(cid:9) >1xHi
+8. 17 t-V21*TR t1Ilk en afer/4tm;TO it*
+8. 19 T3iaiT/c 8Ic1(cid:9) (PRIorilt,.
+8. 20 VC6.T1.#1.41., Witqffl 1 Oct ITI4T9 821 et, 9 WI Zfclin sl 30T6T8191 -0 9
+8. 22 Yid AT&T
+8. 23 3TR1 . q.,(cid:9) yt 03101 tor 0(cid:9) ocr Litt Ttftto oftarit
+9. 1 Skf- 8-4089 oftej * faotry*441/u044 * witt‘w A 31P-TTII Vt/fk t4 * atrott*ifi arim, kgim tinem 4 to **0.404 of3att srzpr fthzrr 1 111-111,4 41 4rftaasissrrm: 44111rtul 92 RI vi du um are *tam $ Ng 39-4g illiell(cid:9) grA, 1:11NW q w 41 * fa(cid:9) utrulTft Q4 de u4n uur *Om t RtE0 guru A 1/4411/4 ft
+9. 3 SrIttkul uf ufrir $ am* TrfOram Mt trA e-ri4vu uNrejarl A A.aut3nt Tuarrttlautaut,(cid:9).744krua.tigux.t1I. 9c4uf %AA ssair fkAtif * zmut 312reIT Sr.litt.Tickn. $ *min Awn% crrquAl nu lieru ar5-, 443r * **et t, *I ariur- u sTur a).*
+9. 4 9-1447u 30%94 $ uFiraurr A Tr *A tj 4-144R4 ra, tem- #11 Mg ThitaiT1311/q;1441/•it4111 * t ult
+10. 0 agari rur *mem war viarr R-4. *guar
+10. 1 7-4-4479 cae AMR * 41-4r TrIbgar* aswn*, isum T (cid:9) Amur we as tg A unu M791 itAft4R1 45 (cid:9) MU mural aatf4rmi;Tti &raw AMAMI TT 31•34104 mit
+11. 0 *RI * Tit either Ina gut wi apub-ru
+11. 1 uftwn um uR4 ur* ems $ *7i M CD 74(cid:9) 1) wrri rit uftern aA urA Atilaur/Art/vstil,r *1 tra t 3rrri mutter ft vikier 112 Wilt lft nftrei A MINN * fy fAuff4u *RI Era * arrdit4r. re& 9413/4400 9Aep1i A *ur area. *i, arm an:atm m-pi xr-4 -41 449 ur 1/449;+u ns ufkg RPM* U4 TA Alum A Prz *A 391-Aw utir *Teta A wt %it* * fanru ell
+12. 0 112 WIT4 TR 791ta l Rau Th-T lame t Vitt warm 12 1, witt*4 ultai A we* ultewr * tuu ideurar utt Art sate wn *rth t A kriticlu Ira A TS 1=(cid:9) *kart(cid:9) 31TETWI 3101**4 1923 (R1441-TP:141 fa fR TR WIT 71211ft) * Amami * 31TIR R-144tpt;Oleg 451 w <iTim* rur rum ZfR91 Z1117
+13. 0 simuf trt 4iviliel
+13. 1 7-44711 Mimi* nun T4 31717119 UWil ut lu•rel if ki(cid:9) 1/441rat tru Auff4u Itti ut uur/aur4r Ar*/.549., cr OM uftwor PM 4R WI t, * Muu 74 fequu uri efil
+14. 0 Amur virtu Taunt
+14. 1 lit(cid:9) 44719 liftg311 usi 9fteror Nut Al twi ilk trR uftrawr IF $A *WM wirurru it* •411/4:411 s 142 39' *It(cid:9) 44••.:q uftgarl *1, *1 Aftegurf mia ma tr4r Th At t MTV 014IT it In f4uffUr A Yr -Tum *IT TIR *7 tt t, *1 crfftikur Arm A Trudiu salmi 014144
+14. 414ut WIWI tril ST*9 f*-411,49:9r 1 rrtreu A wrm (Auartu gnr NIT* attchwiu)(cid:9) iiv.f 7-4u adieu fk* %41VII is- 29 G1/1R-2
+15. 0 trrftwlimplftlan (teuktid)
+15. 1;re rat gRI wit grrifh eat szlirepli 4 &T,s ru Ott * f'm Theta ^roil(cid:9) at * 4 t/ g EfirnlirtfW / CA Thl isrmr tam *urn
+15. 2 gRisrfiropiftrani tocul kr*a ti(cid:9) 71f3r * AT TR fi v01/4611 46 In 9 f;91-Acr 049041 t fit wr( '611-41Z14) cbathai 312mi Trm NT!, Tet tg. 4411-4) krittcr 3r599 * argn 6iint &mu KR 961, 41(cid:9) srf%669 67 724l MU t
+16. 0 Atig tratryr wftre-Turarkk- r
+16. 1 RI 41,r \* a e 61276T *941 612..gr (cid:9) f, We TR 1,(cid:9) t7IT Sifinat ef sittan 1brr gr Ter t f)Rte 943/4trin pificircur 6119 162 7-14.4Nof Tat 3Prinl1i URI 1,FREITITZI ER ftitti iza 'ti Tt aTa W06 it 963:rw Rdra(cid:9) ill
+16. 3 7911771 $t 36116961 div cf 77 WWI SPT6 4 el Oft zgf arrmg
+16. 4 44%;.1 cr-az 3111Teti grit iifRI-i16-4 XR 3Iftra ft W6 z1T6 weft Atm Tri** wirrra inau wtrrr
+17. 0 2111146 661T Ti(cid:9) <Ng W sir cyf 751 111176 2A-41 tit Wa? cnce, al 175(cid:9) nal wit uvrr ticifim cr.479 Otz 751 Ttn* was 999 fit 31667 igr *Tit * rrgi, cer Kr* * 9(cid:9).rur mu N3 V 1 ftz ) ar1-916.9 * 31W Ter& t/TTRIT nEfRit t
+17. 2 914 MA ei4imir sraz * ci**Tur 611T 31-11666 3146 WM t 3746T 6166 Ittrr mar t 96 sgt-4-79 ra TS t* *-4- ar2r9r 9199 149 *A met f6ftr * m-9 *I 9r 91 64 * 31-41t t* r.q vr-qr 9=6 tha-e3r 099 m%7 trg 9f ft -9-4.69-9f99 (64614-1111/4/wil/162/133 (am in—w's %: " tiftftte-1 1;r9 rrept Oft 'riftba attar Met awn mu art3Tr* IT ftgraa%-'T t VP' aRA t loo/- tqa $ affirm tett ent tr? rrtgs f$A *TA ara Tan tra wr cart>, ant, can/ (cid:9) et m >. g dl 4/ga 39 atat Thant (cid:9) <APP. S ant/ (cid:9) at attn. via 41 39 nta. Piui. (cid:9) rag> (cid:9) ararilit'Attrar. omit tr (cid:9) at artp• vica (cid:9) ars aut. IAARI1 (cid:9) Aalterr srae $(cid:9) tialarra wit4(cid:9) aptraftry ml fat At artr rim. atalImar *am irg(cid:9) wth t 1'45: * #
+1. --Ag-mv. car4a*Itratia/*tremt4t.. t . i ttatn. trill Ad rats I ITC el tea afar eel (cid:9) eiRM 4 lni 0044g10) f4f444. t atria Aircivr Alz * art 4 trAwan uttar Item t anuaRta *1 Mt at arr3/44-4 4 s-amprf> twr tr - iTO(cid:9) t, tit) et it Tel Ter(cid:9) utt erit vitt wain ffti Tral t tpll roc; kg A
+4. trit *4 lier *du, a* eye ems tat *it / < / > rant tat I aftvapan Wit naaraTttgat / TraW tr / Th g. *fl' 4441. ni akeart frnar/3/4 n traravA(cid:9) t Adtara i31-Thaa (cid:9) **et& <wrote> ez *RT. trr Al ere t evartrat . IOW{ ifterA- a artme tRy;3f* erg 5U Are *4 41 A444 wt tast el
+6. 0/Aarft aprott * aritai ze(cid:9) 60 4 fat tra uta ag1(cid:9) It4(cid:9) Itterr awl At* ata trd tit am %ad atilt t numci3o flk - r ITO erelr) arfkfttft TRAM 4 (cid:9) Am* arfzRatt t$ trca (cid:9) arra t f$ * &pm.1.41 Eqe: trA afblu nat wet! 4-44 JAW two urrit,01 we Aga pill(cid:9) tft gttrar Atf ant e (cid:9) Cum 5T ata Mt> &traawei IVI. tfdl) 8(cid:9) THE GAZETIT. OF INDIA: EXTRAORDINARY (cid:9) Pm III—SK. 414, 4f2finc -11- C'(cid:9) 4a vital* iwn ttfd(cid:9) t trer s(cid:9) reit it: am* Th4-11Wiltr (94991(cid:9) wal **9419 (cid:9) s(cid:9) inuf P(cid:9) s qcr wit t:
+1. witiwur *1 ewer ---- ai atrf aun as ---- ClAti t 3011 6141 ati sago wirlit * matt(cid:9) t
+2. (cid:9) St(cid:9) * taw wftwur a 3Ter aR iNHVIILft iTHIRct CR 048130 fit 31441 itrrwr 4 WI ilu•w(cid:9) dtwur cotit adkenf wer tlirr arti t1 c-4-4-Ai(cid:9) * fq 14u1att * 3419 * il11i11r..411citt S(cid:9) MI(cid:9) thrr **Nor wthig 1t•d ienwir wItwur wrwr(cid:9) t,;erg 619 It wit writ 3RT. wftw arerar *RI * it* 4 ft* 41 crn-r * zwiti arra wi war a** *94 11 *Pk 9tf etil
+3. Rrw• v seal * wur 11. entr arrwww, arawrir Sift(cid:9) *'aril Trwiwi R - qic 14991 atli f4Th4H1 wr 4ra vet * ai 6111 9/9 7tiri* * *41 arRiiaatr **ft TT 3fT4fa:Ad . Vi (cid:9) gftrai *(cid:9) NM 3174 124174-4Mfil 3187144 cRacurAccsf 4f4/4 t *Iv *19 utir AufAur *a a 414995* alti tiler* we.* 't slew ell . T 74-Ecni wIttei * *Er 4 erre 790*;Orem * awe? 91 41.0-1 99$499 writ tirri 3119 39Filftu nun 99tterr kraz mit - iftiiT sr* 4 3144 wrd fir Iterrt erliftrn *id I
+6. wzi inqr *1--114>takid(cid:9) * it* 9 an*(cid:9) th•bearr *1= 9 *Awn *1 tifecr * emu art fan *wt. 981 Aftlarrl a are * wrr 41 irftr ic•j4stur kr* Wr *lucid *1 T4471 craZ gre fdf)fate *1 and i tit 9r9A 11, wru '<it& avtil WRIT. Rum (ki**t;•r) t Wirer wftwur ar * ant WM** * ea tww 9d 1091
+7. witacor 1 iffevr f419 Reed* 99-selaj at gfatIM Th-T titu-r ttq 124-1 iTC1171 a MT 388Rft t -
+(t) zre awl RTITSR i ssi N TINT Th (cid:9) (faPci tw a srffi tricid(cid:9) in); or) fWicer &dui uri srfdzgor l tfa 4 **el 7:69 t (cid:9) werdr* * *ref iraz fterw (cid:9) 1/w* * tent 3dW9 a (cid:9) w-vte wr-ir insw a ‘secitm(cid:9) 4t 791t911 fite fitf9F419 tea dire * auww eV* rur (A,Ir a tdeor I bra a r *It Ter sewn tr arzer * (cid:9) * (cid:9) - tff z f etrir (cid:9) (cid:9)
+10. (cid:9) -AT SMIe.(cid:9) 4ttg Rftwor ffe (cid:9) elm mim ?P1T faverkei 45,fk W (cid:9) act (cid:9)alq *WA; *ear 444-444 ON 4 we eTszer Rerm t tllinrtr trill 441 arletr srfOrmoT Tram itzrr (cid:9) fti as ktimen t fe es411cr I
+12. D1111(cid:9) tem 1:01 Ing 3i. ' 9Wi $"1 10 VOW 71 1:0 tb7 ftZil usior is. 444444 4-44iwii;14-4711 Aftig(cid:9) tild #411 (cid:9) AA 4r Wit 3RTE171:a ewer edam *-14Sqe(cid:9) f4-44 iM Afbe tarar vs4cri 114-64 ciiskir v4714 444474 efacr 44 4k ezel flfeetbi f4444 afYt *A tr. 444 4R4 algit cove ti fi ewe ti at 4irre(cid:9) rr-fr(cid:9) tif4qr(cid:9) *treiRct f244(cid:9) wr emu 444444 44- 4 ure gt xlvieK;RN fe-ar war 3444r avierr er ar4a f.4r war aff t 74#49 vete* fey(cid:9) 44144 aft Tina wRir estawrooaf 9 47-7113-3 5•Z
+ALL INDIA COUNCIL FOR TECHNICAL EDUCATION
+NOTIFICATION F. No. - /Legal/AICTE/.—In exercise of it's powers conferred under sub•section of section 23 read with section 10 of the All India Council for Technical Education Act, 1987 (52 of 1987), the A I India Council for Technical Education, with an objective to offer on the job practical training to enhance employability of graduates / diploma holders or students pursuing graduation / diploma to increase their employability, makes the following Regulations:
+1. 0 SHORT TITLE, APPLICATION AND COMMENCEMENT
+1. 1 These Regulations may be called All India Council for Technical Education /National Employability Enhancement Mission (NEEM) Regulations, 2013.
+1. 2 These Regulations shall apply to any Societygnist/Company registered under section 25 of Companies Act, 1956 / Bodies of Central Government / Bodies of State Government seeking registration as agent under National Employability Enhancement Mission and registered agent.
+1. 3 These Regulations shall come into force with effect from the date their publication in the official gazette(cid:9) 1
+2. 0 OBJECTIVES
+2. 1 The objective of National Employability Enhancement Mission (NEEM) is to offer on the job practical training to enhance employability of a person either pursuing his or her graduation / diploma in any technical or non-technical stream or have discontinued studies of degree or diploma course to increase their employability(cid:9) 1
+3. 0 ELIGIBILITY OF A NEEM AGENT
+3. 1 Any Society/Trust/Company registered under section 25 of Companies Act, 1956 / Bodies of Central Government / Bodies of State Government shall be eligible to apply for registration as NEEM agent.
+3. 2 NEEM agent shall be in the business of training for at least five years
+3. 3 NEEM agent shall have at least a turnover of Rs.50 Crore per financial year for the previous three financial years or the parent company under which a section 25 company is formed to meet the objectives of NEEM may also have 50 crores turnover for the past three years.
+3. 4 The NEEM agent shall have to register with AICTE for being approved as NEEM agent.
+3. 5 The NEEM agent shall submit an affidavit as per proforma given in Appendix I for registration with AICTE in addition to the submission of data online for the purpose of such a registration
+3. 6 The NEEM agent shall have the capacity to place at least 10,000 students per year in registered companies or registered industries for the purpose of providing training under the objectives of NEEM •PM 111-1Evg 41 rata IFT trava: T: "
+3. 7 The Society/Trust/Company registered under section 25 of Companies Act, 1956 / Bodies of Central Government / Bodies of State Government seeking registration as NEEM agent shall submit an affidavit in the proforma appended to these Regulations stating that the information submitted by it in the application for registration is correct and if any information submitted by the applicant found incorrect in future, the NEEM agent so registered on the basis of such information shall be liable for revocation or withdrawal of its registration
+3. 8. If any member of Society/TrusUCompany registered under section 25 of Companies Act, 1956 or Society/Trust/Company registered under section 25 of Companies Act, 1956, is facing any enquiry including a vigilance enquiry or if there is any criminal investigation/prosecution by police or CBI, then such Society/Trust/Company registered under section 25 of Companies Act, 1956 shall not be eligible to apply and seek registration and approval as NEEM agent under these Regulations
+4. 0 ELIGIBILITY OF A TRAINEE UNDER NEEM
+4. 1 A person who has completed graduation / diploma or a person pursuing studies leading to graduation / Diploma and registered under NEEM is called a Trainee under NEEM
+4. 2 A person seeking training under NEEM shall be atleast 18 years of age and not more than 35 years of age as on the date of registration
+4. 3 A person seeking training under NEEM shall be an unemployed graduate / diploma holder of any technical or non-technical stream
+4. 4 A person seeking training under NEEM may be either pursuing his or her graduation / diploma in any technical or nontechnical stream or may have discontinued studies of degree or diploma course
+4. 5 Satisfies standards of physical fitness as prescribed by NEEM agent
+5. 0 NORMS OF CONTRACT FOR IMPARTING TRAINING UNDER NEEM
+5. 1 A contract shall be signed between NEEM and the NEEM Trainee to capture all terms & conditions which would govern the relationship 52 'pie NEEM training shall be deemed to have started from the date of joining of the NEEM(cid:9) I mince as mentioned in the contract letter as per proforma given in Appendix II
+5. 3 The NEEM contract shall not be either an offer or employment or a guarantee of employment or employment
+5. 4 Any remuneration/stipend paid to a trainee is a consolidated amount not subject to any other deductions of payment as applicable in a regular employment
+CO PERIOD OF TRAINING
+5. 1 NEEM training shall be in a registered company / Industry as registered with the NEEM agent
+5. 2 NEEM training shall be for a minimum of 3 months and a maximum of 24 months
+5. 3 The duration of NEEM training shall be determined by the nature of Industry or trade where a NEEM trainee would be engaged for imparting such training and shall be at the sole discretion of NEEM agent
+7. 0 TERMINATION OF TRAINING CONTRACT
+7. 1 The contract of the training shall expire on the expiry of the period of training as mentioned in the contract letter signed between the NEEM trainee and NEEM agent
+7. 2 Either party can terminate the contract by notifying in writing to the other party by giving a notice thirty days in advance NEEM agent can terminate the Training contract with the NEEM trainee on account
+7. 3 of any unlawful behavior on the part of the NEEM trainee or on account of repeated flouting of company / Industry policies or for continuous irregularity in attending to the scheduled training, as notified for the NEEM trainee NEEM trainee can terminate the contract entered into with the NEEM agent where
+7. 4 the NEEM agent fails to honour any of the terms of the contract by giving a written notice 30 days in advance, to the NEEM agent The selection of a NEEM trainee does not constitute an employment contract with
+7. 5 NEEM agent or the company / industry where the NEEM trainee is placed for training under the contract
+DESIGNATED TRADES AND INDUSTRIES FOR THE PURPOSE OF
+8. 0
+TRAINING UNDER NEEM
+8. 1 Automobile and Auto component
+8. 2 Chemicals and Pharmaceuticals
+8. 3 Electronics Hardware
+8. 4 Textiles and Garments
+8. 5 Leather and Leather Goods
+8. 6 Gem and Jewellery
+8. 7 Building and Construction
+8. 8 Food Processing
+8. 9 Handlooms and Handicrafts
+8. 10 Real Estate, Building hardware and Home furnishings
+8. 11 ITS or Software Services
+8. 12 ITES - BP° Services
+8. 13 Tourism Hos • itali(cid:9) and Travel Trade
+8. 14 Trans • • nation• Lo sties / Warehousi(cid:9) and Packa 'n
+8. 15 Organised Retail
+8. 16 Media, Entertainment, Broadcastin(cid:9) Content Creation & Animation
+8. 17 Healthcare Services
+8. 18 Banking / Insurance & Finance
+8. 19 Education / Skill Development Services
+8. 20 FMCG, Consumer Durables Goods
+8. 21 Telecom & Telecom Infrastructure
+8. 22 Multi-skill Manufacturing
+8. 23 An Other PRACTICAL. AND BASIC TRAINING OF NEEM TRAINEES
+9. 0 Each NEEM trainee shall be provided comprehensive training in the trade by
+9. 1 deployment in the premises of an employer / company / industry or in field o • rations de • ndin on the trade selected On-the-job training may be complemented by access to the cloud, satellite or such
+9. 2 other facilities that NEEM agent deems as appropriate for the training NEEM trainees who undergo training in the NEEM project would be required to
+9. 3 undergo related instruction and course curriculum devised under NVEQF or in consultation with Industry bodies like CII, FICII, ASSOCHAM etc. as may be (cid:9) (cid:9) required
+9. 4 NEEM agent will partner with various trainers and employers / company / industry for the completion of training of NEEM trainees
+10. 0 HEALTH AND SAFETY AND WELFARE OF TRAINEES
+10. 1 NEEM agent shall comply with the necessary provisions and the applicable Acts, to ensure welfare, safety and health aspects of the trainees while they undergo training
+11. 0 HOURS OF WORK, OVERTIME, LEAVE AND HOLIDAYS
+11. 1 Weekly and daily hours of work of a trainee while he / she undergoes training shall be as prescribed by the policy of the Employer I company / industry, where the trainees will be placed for the training
+11. 2 No trainee shall be required or allowed to be posted in the training beyond designated work hours, except with the approval of the designated supervisory authority
+11. 3 A Trainee shall be entitled to such leave as may be prescribed and to such holidays as are observed in the establishment where he is undergoing training
+12. 0 NEEM AGENT'S LIABILITY FOR COMPENSATION FOR INJURY
+12. 1 If personal injury is caused to a NEEM trainee, by incident/accident arising out of and in the course of his training as a NEEM trainee, NEEM agent shall be liable to pay compensation which shall be determined and paid, so far as may be, in accordance with the provisions of the Workman Compensation Ad, 1923 as amended from time to time
+13. 0 CONDUCT AND DISCIPLINE
+13. 1 In all matters of conduct and discipline, the NEEM trainee shall be governed by the rules and regulations as may be prescribed by the NEEM agent and or by the company / industry where the NEEM trainee will be placed for training
+14. 0 POST TRAINING SUPPORT
+14. 1 All NEEM trainees shall be given a completion training certificate at the end of training period
+14. 2 All NEEM trainees who complete the training program and reach the minimum threshold in the examination that may be prescribed shall be issued a training skill assessment certificate at the conclusion of NEEM training. The test location (online or offline) shall be notified by the NEEM agent
+15. 0 REMUNERATION / STIPEND
+15. 1 NEEM agent shall pay all enrolled NEEM trainees a remuneration / stipend which shall be at par with the prescribed minimum wage for unskilled category
+15. 2 Remuneration I Stipend shall be paid as a single consolidated amount and such payment will not attract any statutory deductions or payments applicable to regular employees since the NEEM contract assures training and does not constitute employment
+16. 0 DESIGNATED SUPERVISING AUTHOROTY / RECORDS
+16. 1 The designated supervising authority shall be NEEM agent or the company or the industry where the NEEM trainee will be placed
+16. 2 NEEM agent shall file monthly report in the format as prescribed by AICTE from time to time
+
 ## Provision 16
 
 16. 3 NEEM agent shall upload the NEEM trainee data on the AICTE web portal in the available formats thereon 5,29 011 /3— (cid:9) (cid:9)

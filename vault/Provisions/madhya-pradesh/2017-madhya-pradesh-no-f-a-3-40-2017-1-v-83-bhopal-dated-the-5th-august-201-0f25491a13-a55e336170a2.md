@@ -21,14 +21,23 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) The export as allowed under bond or Letter of Undertaking witadrawnin terms of sub-rule
 (3) shall be restored iramediately when the registered person pays the amount due.
 (5) “The Government, by way ofnotification, may specify the conditions and safeguards under which a Letter of Undertaking may be furnished in place ofabond. AeIVeT UGA, ais 5 BPTET 2017 870(1
+
+## Provision 139
+
 139. Inspection, search and seizure.- (1) Where the proper officer not below the rank of a Joint Commissioner has reasonsto believe that a place of business or any other placeis to be with the provisions of section 67, he shall issue an authorisation in FORM GST INS-of section 67, the proper officer or an authorised officer shall make an order of seizure in FORM GSTINS-02.
 (3) The proper officer or an authorised officer may entrust upon the the owner or the deal with the goods orthings except with the previous permission ofsuchofficer.
 (4) Where it is not practicable to seize any such goods, the proper officer or the authorised except with the previous permissionof suchofficer.
 (5) The officer seizing the goods, documents, booksor things shall prepare an inventory of unit, make, mark or model, where applicable, and get it signed bythe person from whom such 0(2) eames weras, feat 5 sere 2017 p 1 r 4 o 0 v. isiona B l on ba d sis an up d on se e c x u e r c i u t t y i f on or ofa re b l o e n a d s f e or o t f he sei v z a e l d ue g o o f o t d h s e.- g ( 0 1 0 ) d T s he in s F e O iz R ed M g G o S od T s IN m S a - y 04 be and re f l u e r a n s i e s d hi o ng n o a f ” a security in the form of a bank guarantee equivalent to the amount of applicable taX, interest and penalty payable.
 Explanation.- For the purposes ofthe rules under the provisions of this Chapter, the “applicable tax” shall include central tax and State tax or central tax and the Unionterritory tax, as the case mavbe and the cess, if any, payable under the Goods and Services Tax (Compensation to States) Act, 2017 (15 of 2017). ~ Q) In case the person to whomthe goods were released provisionally fails to produce the goods at the appointed date and place indicated by the proper officer, the security shall be encashed and adjusted against the tax, interest and penalty andfine, if any, payable in respect of such goods.
+
+## Provision 141
+
 141. Procedure in respect of seized goods.-(1) Where the goods or things seized are of perishable or t h h a i z n a g r s do or us th n e at a u m r o e u, nt a o n f d t i a f x t, he in t t a e x re a s b t le an p d er p s e o n n alt p y ay t s hat an is a o m r o m u a nt y b eq e u c i o v m al e en p t ay t a o bl t e he by ma t r h k e e t t ax p a r b i l c e e p o e f rs s o u n c, h wh g i o c o h d e s ve o r r is lower, such goodsor, as the case may be,things shail be released forthwith, by an order in FORM GST INS-05, on proof of payment. o (2 r ) things, Wh t e he re Co t m he mi t s ax s a i b o l n e e p r er m s a o y n f d a i il s s po t s o e pa o y f t s h u e ch am g o o u o n d t s r o e r fer t r h e i d ng t s o a in nd su t b h - e ru a l m e o ( u 1) n i t n re r a e l s i p z e e c d t o t f h t e h r e eb s y ai s d ha g l o l od b s e adjusted against the tax, interest, penalty, or any other amount payable in respect of such goodsorthings.
 CHAPTER - XVI
 DEMANDS AND RECOVERY
+
+## Provision 142
+
 142. Notice and order for demand of amounts payable underthe Act.- (1) The properofficer shall serve, along with the..
 (a) notice under sub-section (1) of section 73 or sub-section (1) of section 74 or sub-section (2) of section 76, a summary thereofelectronically in FORM GST DRC-01, _ specifying therein the details of the amountpayable.
 (2) Where, before the service of notice or statement, the person chargeable with tax makes payment ofthe tax and interest in accordance with the provisions of sub-section (5) of section 73 or, as the case maybe, tax, interest and penalty in accordance with the provisions of sub-section (5) ofsection 74, he shall inform the proper officer of such payment in FORM GST DRC-03 and the proper officer shall issue an acknowledgement, accepting the payment madeby the said person in FORM GST DRC-04.
@@ -38,6 +47,9 @@ DEMANDS AND RECOVERY
 (5) A summary ofthe order issued under sub-section (9) of section 73 or sub-section (9) of section 74 or sub-section (3) of section 76 shall be uploaded electronically in FORM GST DRC-07, specifying therein the amountoftax, interest and penalty payable by the person chargeable with tax.
 (6) The orderreferred to in sub-rule (5) shall be treated as the notice for recovery. AEAVe WTS, Ais 5 SAKA 2017 870 (3)
 (7) Any rectification of the order, in accordance with the provisicns of section 161, shall be made by the proper officer in FORM GST DRC-OS.
+
+## Provision 143
+
 143. Recovery by deduction from any money owed.-Where any amount payable by a person (hereafter referred to in this rule as “the defaulter”) to the Government underanyofthe provisions ofthe Act or the rules made thereunderis not paid, the proper officer may require, in FORM GST DRC-09, a specified officer to deduct the amount from any money owing to such defaulter in accordance with the provisions of clause (a) of sub-section (1) of section 79.,
 Explanation.-For the purposesofthis rule, “speciticd officer” shall mean any officer of the Central Government or a State Government or the Governmentof a Unionterritory or a local authority, or of a Board or Corporation or a company owned or controlled, wholly or partly, by the Central Governmentor a State Government or the Government of a Unionterritory or a local authority. 144, Recovery by sale of goods under the control of properofficer.- (1)Where any amount due from a defaulter is to be recovered by selling goods belonging to such person in accordance with the provisions of clause (b) of sub-section (1) of scction 79, the properofficer shall prepare au inventory and estimate the market value of such goods and proceedto sell only so muchof the goods as may be required for récovering the amount payable along with the administrative expenditure incurred on the recovery process.
 (2) The said zoods shall be sold through a process ofauction, including e-auction, for which a notice shall he issued in FORM GST DRC-10 clearlyindicating the goodsto be sold and the purpose ofsale.
@@ -47,9 +59,18 @@ Provided that where the goodsare ofperishable or hazardous nature or where the e
 (5) The proper officer shall issue a notice to the successful bidder in FORM GST DRC-11 requiring him to make the payment within a period offifteen days fromthe date of auction. On payment of the full bid amount, the proper officer shall transfer the possession of the said goods to the successful bidder and issue a certificate in FORMGST DRC-12.
 (6) Where the defaulter pays the amount under recovery, including any expenses incurred on the process of recovery, before the issue of the notice under sub-rule (2), the proper officer shall cancel the process of auction and release the goods.
 (7) The properofficer shall cancel the process and proceedfor re-auction where no bid is received or the auction is considered to be non-competitive due to lack of adequate participation or due to lowbids.
+
+## Provision 145
+
 145. Recovery from a third person.-(1)The proper officer may serve upon a person referred to in clause (c) of subsection (1) of scction 79 (hereafter reterred to-in this rule as “the third person”), a notice in FORM GST DRC-13 directing him to deposit the amount specified in the notice.
 (2) Where the third person makes the paymentof the amountspecified in the notice issued under sub-rule (1), the properofficer shall issue a certificate in FORM GST DRC-14to the third person clearly indicating the details of the liability so discharged.
+
+## Provision 146
+
 146. Recovery through execution of a decree, etc.- Where any amount is payable to the defaulter in the execution of a decree of a civil court for the payment of moneyor for sale in the enforcement of a mortgage or charge, the proper officer shall send a request in FORM GST DRC-15 to the said court and the court shall, subject to the provisions of the Code of Civil Procedure, 1908 (5 of 1908), execute the attached decree, and credit the net proceeds for settlementof the ammountrecoverable.
+
+## Provision 147
+
 147. Recovery by sale of movable or immovable property.-(1)The proper officer shall prepare a list of movable and immovable property belonging to the defaulter, estimate their value as per the prevalent market price andissue an order of attachmentor distraint and a notice for sale in FORM GST DRC- 16 prohibiting any 70(4) Femara UerTa, feain 5 SPP 2017 transaction with regard to such movable and immovable property as maybe required for the recovery ofthe amount due:
 Provided that the attachment ofeny property in a debt not secured by a negotiable instrument, a share in a corporation, or other movable property not in the possession ofthe defaulter except for property deposited in, or in the custody of any Court, shall be attached in the manner provided in rule 151.
 (2) The proper officer shall send a copy of the order of attachment or distraint to the concerned Revenue Authority or Transport Authority or any such Authority to place encumbrance on the said movable or immovable property, which shall be removed only on the written instructions from the proper officer to that effect.
@@ -70,26 +91,56 @@ Providedthat where the highest bid is made by more than one person and one ofthe
 (13) Any amount, including stamp duty, tax or fee payable in respectofthe transfer of the property specified in sub-rule (12), shall be paid to the Government by the person to whomthetitle in such property is transferred.
 (14) Where the defaulter pays the amount under recovery, including any cxpenses incurred on the process of recovery, before the issue of the notice under sub-rule (4), the proper officer shall cancel the process of auction and release the goods.
 (15) The proper officer shall cancel the process and proceed for re-auction where no bid is received or the auction is considered to be ncn-competitive due to lack ofadequate participation or due to lowbids.
+
+## Provision 148
+
 148. Prohibition against bidding or purchase by officer.-No officer or other person having any dutyto for, acquire or attempt to acquire anyinterest in the property sold.
+
+## Provision 149
+
 149. Prohibition against sale on holidays.-No sale under the rules underthe provision ofthis chapter shall take place on a Sunday or other general holidays recognized by the Governmentor on any day which has been notified by the Governmentto bea holiday forthe area in which the sale is to take place.
+
+## Provision 150
+
 150. Assistance by police.-The proper officer may seek such assistance from the officer-in-charge of the jurisdictional police station as may be necessary in the discharge of his duties and the said officer-in-charge shal} depute sufficient numberofpoliceofficers for providing such assistance. 151, Attachment of debts and shares, etc.- (1) A debt not secured bya negotiable instrument, a share in a corporation, or other movable property not in the possession of the defaulter except for property deposited in, or in the custody of any court shall be attached by a written order in FOKM GST DRC-16prohibiting.-(a} in the case of a debt, the creditor from recovering the debt and the debtor from making payment thereofuntil the receipt of a further order from the proper officer;
 (b) in the case of a share, the person in whose name the share may be standing from transferring the same or receiving any dividend thereon;
 (c) in the case of any other movable property, the person in possessionofthe same fromgiving it to the defaulter.
 (2) A copyof such order shall be affixed on some conspicuouspart ofthe office of the proper officer, and another copyshall be sent, in the case of debt, to the debtor, and in the case of shares, to the registered address of the corporation andin the case of other movable property, to the person in possessionofthe same. officer, and such paymentshall be deemedaspaid to the defaulter. ) Feayest wera, fai 5 ST 2017
+
+## Provision 152
+
 152. Attachment of property in custody of courts or Public Officer.-\Sherelhe property to be attached is in the cusiedyof any court or Public Officer. the proper officer shall send:ne order ofattachment to such court or officer, requesting that such property, ang any interest or dividend becoming payable thereon, may be held ull
+
+## Provision 153
+
 153. Attachment ofinterest in partnesship.- (1) Where the property t be attached consists of an interesi of the defaulter, being a partner, in the partnership property, the proper officer may make an order charging the share of such parmer in the partnership property and profits with payment of the amount due under the certificate, and may, by the same or subsequent order, appoint a receiver of the share of such partner in the profits, whether already declared or accruing. and of any other money which may become due to himin respect
 (2) The other partners shall be at liberty at any time to redeem the interest chargedor, in the case ofa sale being directed, to purchase the same. realised from the sale of goods, movable or immovable property. for the recovery 0f dues from a defaulter
 (a) first, be appropriated against the administrative cost ofthe recovery process:
 (b) next, be appropriated against the amounttobe recovered; oranyorineStateGoods and Services Tax Act.X23 and the rules made thereunder: and (da any balance, bé paid to the defaulter.
+
+## Provision 155
+
 155. Recovery through Jand revenue authority.-Where an amount is to be recovered in accordance with Collector or Deputy Commissioner ofthe district or any other officer authorised in this behalf in FORM GST DRC- 18 to recover from the person concerned, the amount specified in the certificate as if it were an arrear of Magistrate in accordance with the provisions afclause (f) of sub-section (1) of section 79 in FORMGST DRC-19 to recover from the person concerned, the amountspecified thereunderas if it were a fine imposed by him.
+
+## Provision 157
+
 157. Recovery from surety.-Where any person has becomesurety for the amount due by the defaulter, he maybe proceeded against under this Chapter as if he were the defaulter.
+
+## Provision 158
+
 158. Payment of tax and other amounts in instalments.-(1)On an application filed electronically by a taxable person, in FORM GST DRC- 20,seeking extension oftime for the paymentoftaxes or any amount due underthe Act or for allowing payment ofsuch taxes or amountin instalments in accerdance with the provisions ofsection 80, the Commissioner shall call for a report from the jurisdictional officer about the financial ability ofthe taxable personto pay the said amount. payment and/orto pay the amountin such monthlyinstalments. not exceeding twenty-four, as he may deem fit. Hees wWorga, feat 5 arret 2017 870
 (a) the taxable person has already Geraubed on the payment of any amount under the Act or the Intcgrated Goods and Services Tax Act. 2017or the Union Territory Goods and Services Tax Act. 2017 or anyofthe State Goods and Services Tax Act. 2017,for whichthe recovery process is On;
 (b) the taxable person has not been allowed to make paymentin instalments in the preceding financial 159, Provisional attachment of property.-(1) Where the Commissioner decides to attach any propertly, including bank account in accordance with the provisions ofsection 83, he shail pass an order in FORM GST DRC-22 to that effect mentioning therein, the details of property which is attached. which shall be removedonly on the written instructions from the Commissionertothat effect.
 (3) Where the property attached is of perishable or hazardous nature, and if the taxable person pays an amount equivalent to the market price of such property or the amount that is or may become payable by the taxable person, whichever is lower, then such property shall be released forthwith, by an orderin FORMGST DRC-23, an proof of payment.
 (4) Where the taxable personfails to pay the amount referred to in sub-rule (3) in respect ofthe said property of perishable or hazardous nature, the Commissioner may dispose of such property and the amount realized thereby shall be adjusted against the tax, interest. penalty, fee or any other amount payable by the taxable person.
 (5) Any person whose propertyis attached may, within seven days ofthe attachment under sub-rule (1), file an objection to the effect that the property attached was oris not liable to attachment, and the Commissioner may, after affording an opportunity of being heard to the person filing the objection. release the said property by an order in FORM GST DRC-23. release such property by issuing an order in FORM GST DRC- 23.
+
+## Provision 160
+
 160. Recovery from company in liquidation.-Where the companyis under liquidation as specified in section 88, the Commissioner shall notify the liquidator for the recovery of any amount representing tax, interest, penalty or any other amount due under the Act in FORM GST DRC -24. demand undersection 84 shall be issued in FORM GST DRC- 25.
+
+## Provision 162
+
 162. Procedure for compounding of offeaces.-(1)An applicant may, either before or after the institution of prosccution, make an application under sub-section (1) of section 138 in FORM GST CPD-01 to the Commissioner for compounding ofan offence.
 (2) Onreceipt ofthe application, the Commissionershall call for a report trom the concerned officer with reference to the particulars furnished in the application, or any other information, which may be considered relevant for the examination of such application.
 (3) The Commissioner, after taking into account the contents of the said application, may, by order in FORM GST CPD-02, on being satisfied that the applicant has co-operated in the proceedings before him and has made full and true disclosure of facts relating to the case, allow the application indicating the compounding amountand grant him immunityfrom prosecution or reject such application withia ninety days ofthe receipt of the application. Aeages wera, featio 5 see 2017

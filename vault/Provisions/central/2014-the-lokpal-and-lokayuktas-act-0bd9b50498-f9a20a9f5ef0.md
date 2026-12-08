@@ -102,10 +102,6 @@ Provided that no action under this section shall be taken in case of a person se
 (4) No matter in respect of which a complaint has been made to the Lokpal under this Act, shall be referred for inquiry under the Commissions of Inquiry Act, 1952 (60 of 1952).
 Explanation.—For the removal of doubts, it is hereby declared that a complaint under this Act shall only relate to a period during which the public servant was holding or serving in that capacity.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 15
 
 15. Matters pending before any court or committee or authority for inquiry not to be affected.—In case any matter or proceeding related to allegation of corruption under the Prevention of Corruption Act, 1988 (49 of 1988) has been pending before any court or committee of either House of Parliament or before any other authority prior to commencement of this Act or prior to commencement of any inquiry after the commencement of this Act, such matter or proceeding shall be continued before such court, committee or authority.
@@ -165,10 +161,6 @@ Provided that the Lokpal may extend the said period by a further period not exce
 (11) The Lokpal may retain the original records and evidences which are likely to be required in the process of preliminary inquiry or investigation or conduct of a case by it or by the Special Court.
 (12) Save as otherwise provided, the manner and procedure of conducting a preliminary inquiry or investigation (including such material and documents to be made available to the public servant) under this Act, shall be such as may be specified by regulations.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-central-vigilance-commission-act-6bfa575bab-842bc2244739#Provision 3]]
-
 ## Provision 21
 
 21. Persons likely to be prejudicially affected to be heard.—If, at any stage of the proceeding, the Lokpal—
@@ -186,10 +178,6 @@ Provided that the Lokpal may extend the said period by a further period not exce
 (3) Nothing contained in sub-sections (1) and (2) shall apply in respect of the persons holding office in pursuance of the provisions of the Constitution and in respect of which a procedure for removal of such person has been specified therein.
 (4) The provisions contained in sub-sections (1), (2) and (3) shall be without prejudice to the generality of the provisions contained in article 311 and sub-clause (c) of clause (3) of article 320 of the Constitution.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 19]]
-
 ## Provision 24
 
 24. Action on investigation against public servant being Prime Minister, Ministers or members of Parliament.—Where, after the conclusion of the investigation, the findings of the Lokpal disclose the commission of an offence under the Prevention of Corruption Act, 1988 (49 of 1988) by a public servant referred to in clause (a) or clause (b) or clause (c) of sub-section (1) of section 14, the Lokpal may file a case in the Special Court and shall send a copy of the report together with its findings to the competent authority.
@@ -204,11 +192,6 @@ Provided that while exercising powers of superintendence or giving direction und
 (3) Any officer of the Delhi Special Police Establishment investigating a case referred to it by the Lokpal, shall not be transferred without the approval of the Lokpal.
 (4) The Delhi Special Police Establishment may, with the consent of the Lokpal, appoint a panel of Advocates, other than the Government Advocates, for conducting the cases referred to it by the Lokpal.
 (5) The Central Government may from time to time make available such funds as may be required by the Director of the Delhi Special Police Establishment for conducting effective investigation into the matters referred to it by the Lokpal and the Director shall be responsible for the expenditure incurred in conducting such investigation.
-
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 4]]
-- [[Provisions/central/2003-the-central-vigilance-commission-act-6bfa575bab-842bc2244739#Provision 8]]
 
 ## Provision 26
 

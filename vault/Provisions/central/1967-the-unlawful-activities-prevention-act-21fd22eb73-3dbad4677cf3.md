@@ -65,10 +65,6 @@ Provided that nothing contained in sub-clause (ii) shall apply to the State of J
 CHAPTER II
 UNLAWFUL ASSOCIATIONS
 
-**Citation candidates**
-
-- [[Provisions/central/2008-the-national-investigation-agency-act-cef2cf87ff-48162d4e5abb#Provision 22]]
-
 ## Provision 3
 
 3. Declaration of an association as unlawful.—(1) If the Central Government is of opinion that any association is, or has become, an unlawful association, it may, by notification in the Official Gazette, declare such association to be unlawful.
@@ -427,10 +423,6 @@ MISCELLANEOUS
 (b) in the metropolitan areas of Mumbai, Kolkata, Chennai and Ahmedabad and any other metropolitan area notified as such under sub-section (1) of section 8 of the Code, below the rank of an Assistant Commissioner of Police;
 (ba) in the case of National Investigation Agency, below the rank of Inspector;
 (c) in any case not relatable to clause (a) or clause (ba), below the rank of a Deputy Superintendent of Police or a police officer of an equivalent rank, Shall investigate any offence punishable under Chapter IV or VI.
-
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 2]]
 
 ## Provision 43A
 

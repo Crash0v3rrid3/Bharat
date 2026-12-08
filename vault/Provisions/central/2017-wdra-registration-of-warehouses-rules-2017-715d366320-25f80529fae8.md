@@ -19,20 +19,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) A person having its warehouse registered as a warehouseman may make an application for registration of more warehouses.
 CHAPTER 3
 PROCESS OF APPLICATION FOR REGISTRATION
-4. Filing of application. - (1) A person desirous of commencing or carrying on the business of maintaining warehouse issuing negotiable warehouse receipt may make an application for registration of the warehouse to the Authority in accordance with these rules in the Form appended in the Second Schedule.
-(2) An applicant may submit an application in respect of one or more warehouses, either owned by him, or under his effective control.
-(3) The applicant may submit the application to the Authority in electronically or in such manner as may be specified by the Authority.
-(4) An application shall be treated as complete if, –
-(a) the application is submitted in the form and manner specified under sub-rule (1);
-(b) the application contains all documents specified under rules 15, 16, 17, 18, and 21; and
-(c) the application is accompanied with the fees as specified in rule 5.
-(5) The Authority may call for additional information from the applicant or warehouseman if it considers necessary to ascertain the eligibility of the applicant under these rules.
-5. Fees for application.- The applicant shall pay a non-refundable application fee to the Authority as specified in the Third Schedule.
-6. Acknowledgment of application.- (1) The Authority shall send an acknowledgement to the applicant within three working days of receipt of the application for registration.
-(2) Mere receipt of the application for registration or issuance of an acknowledgement by the Authority under sub-rule
-(1) shall not bind the Authority to issue a certificate of registration to the applicant.
-CHAPTER 4
-PROCESS FOR EXAMINATION OF APPLICATION AND REGISTRATION
 
 ## Provision 7
 
@@ -42,6 +28,9 @@ PROCESS FOR EXAMINATION OF APPLICATION AND REGISTRATION
 (2) The Authority may, if it finds that the applicant does not fulfill the requirements stated under sub-rule (4) of rule 4 or rule 15, 16, 17, 18 or 21, reject an application before a communication for physical inspection is issued.
 (3) where the Authority has issued a communication for physical inspection under rule 8, it may reject the application on the basis of the examination of the inspection report.
 (4) The Authority shall not reject an application unless it follows the procedure provided under rule 11.
+
+## Provision 8
+
 8. Inspection of warehouse.- (1) The Authority may, by itself or through an external person, conduct a physical inspection of the warehouse.
 (2) The Authority shall require a physical inspection of the warehouse listed in the application by sending a written or electronic communication to such effect to the applicant.
 (3) The written or electronic communication under sub rule (2) shall include the details of –
@@ -50,11 +39,20 @@ PROCESS FOR EXAMINATION OF APPLICATION AND REGISTRATION
 (c) any other details as may be required to be communicated to the applicant.
 (4) The Authority, through guidelines, shall specify the procedure for empanelment of the external person to conduct inspections.
 (5) The Authority shall, by order, specify the amount of inspection fee and the manner of payment of such fee to the external person for carrying out the inspection of the warehouse and warehouseman, as the case may be.
+
+## Provision 9
+
 9. Process of physical inspection for registration.- (1) The Authority or the external person shall conduct the physical inspection and collect information of physical parameters of the warehouse as per the requirements under rule 20 and any other requirement specified by the Authority, to the satisfaction of the Authority, and submit an inspection report to the Authority in such form as may be determined by the Authority through guidelines from time to time..
 (2) The external person shall complete the physical inspection of the warehouse of the applicant within twenty one working days of issuance of letter by the Authority.
 (3) The Authority shall send a copy of the inspection report to the applicant within ten working days of the date of receipt of the physical inspection report from the external person.
+
+## Provision 10
+
 10. Examination of physical inspection report.- (1) The Authority shall, within ten working days, examine the inspection report submitted under rule 9.
 (2) If the Authority is satisfied on the basis of application and the physical inspection report, that the warehouse does not meet the eligibility criteria under these rules, it shall reject the application, subject to the provisions of rule 11.
+
+## Provision 11
+
 11. Process for rejection of application.- (1) The Authority shall issue a notice to the applicant if it proposes to reject its application.
 (2) The notice shall provide at least fifteen working days to such applicant to make representations to the Authority.
 (3) The opportunity to make representations to the Authority under sub-rule (2) shall include a hearing before the concerned officer of the Authority, either in person or through written or electronic communication, as required in the notice.
@@ -65,12 +63,18 @@ PROCESS FOR EXAMINATION OF APPLICATION AND REGISTRATION
 (a) reject the application; or
 (b) allow additional time for replying to the notice.
 (8) The Authority, after following the procedure provided under sub-rule (6) or clause (a) of sub-rule (7), shall issue an order to the applicant stating reasons for rejecting the application, which shall also include details of the specific discrepancies between the application and the eligibility requirements under sub-rule (4) of rule 4 or rule 15, 16, 17, 18, 20 or 21.
+
+## Provision 12
+
 12. Grant of certificate of registration.- (1) If the Authority is satisfied that the applicant meets the eligibility requirements under these rules, it shall issue a written or electronic communication to the applicant asking it to submit the security deposit in accordance with rule 19 within a period of twenty - one working days.
 (2) If the applicant fails to submit the security deposit within the period specified under sub-rule (1), the application shall be deemed to have been rejected.
 Provided that the Authority may, if it is satisfied that the applicant was prevented by sufficient cause from submitting the security deposit within the said twenty-one working days, allow him to submit the security deposit.
 (3) If the applicant submits the security deposit in accordance with rule 19, the Authority shall issue a certificate of registration to the applicant in respect of the warehouse to the applicant within five working days in the form specified in the Fourth Schedule.
 (4) The certificate of registration issued under sub-rule (3) shall be valid for a period of five years from the date of issuance of the certificate, subject to the maintenance of ownership or continuous effective control over the warehouse concerned by the warehouseman.
 (5) After the grant of certificate of registration under this rule, the applicant shall be a warehouseman in respect of the warehouse, and be entitled to conduct the warehousing business from the date of issuance of the certificate of registration.
+
+## Provision 13
+
 13. Renewal and modification of registration.- (1) A warehouseman may submit an application for renewal or modification of the certificate of registration of warehouse in the form appended in the Second Schedule.
 (2) The application for the renewal shall be submitted at least three months prior to the expiry of its registration.
 (3) An application for renewal shall be accompanied with the fee as specified under the Third Schedule.
@@ -89,6 +93,9 @@ Provided that the Authority may, if it is satisfied that the applicant was preve
 (11) Modification of the certificate of registration in this rule shall be permitted for the following, namely:-
 (a) errors in the certificate of registration; and
 (b) a change in the goods to be stored in the warehouse.
+
+## Provision 14
+
 14. Surrender of the certificate of registration.- (1) If a warehouseman wishes to surrender his registration to conduct warehousing business in respect of one or more registered warehouses, he may make a request for such surrender to the Authority in such manner as may be specified by the Authority.
 (2) While disposing a request under this rule, the Authority may require the warehouseman to satisfy it with respect to the following factors –
 (a) the warehouseman has no pending obligations to deliver goods in respect of which it has issued negotiable warehouse receipts from such registered warehouse; and
@@ -100,10 +107,16 @@ Provided that the Authority may, if it is satisfied that the applicant was preve
 (7) The warehouseman shall not issue any negotiable warehouse receipt from the registered warehouse in respect of which it requests surrender, on and from the date of submitting the request under this rule, and until it receives a rejection order under this rule.
 CHAPTER 5
 ELIGIBILITY REQUIREMENTS FOR REGISTRATION OF A WAREHOUSE
+
+## Provision 15
+
 15. Identity of applicant.- (1) Every application shall be accompanied by necessary documents to establish the identity of the applicant as per the Fifth Schedule.
 (2) Every application shall be accompanied by necessary documents to demonstrate that the applicant is in –
 (a) ownership of the warehouse stated in the application as mentioned in the Sixth Schedule; or
 (b) effective control of the warehouse stated in the application as per the First Schedule.
+
+## Provision 16
+
 16. Fit and proper person.- (1) The Authority shall examine whether the applicant is a fit and proper person.
 (2) The Authority shall consider the applicant a fit and proper person if the applicant satisfies all of the following requirements —
 (a) the applicant, or any of its key managerial persons, has not been convicted by any court for any offence at any time in the preceding five years;
@@ -112,6 +125,9 @@ ELIGIBILITY REQUIREMENTS FOR REGISTRATION OF A WAREHOUSE
 (d) if the applicant is a person other than an individual, the documents mentioned in the Fifth Schedule should state that one of the objectives of the entity is to carry out the warehousing business;
 (e) the applicant or its affiliates are not assigned, by the Authority to carry out any other function under the Act; and
 (f) the applicant submits an undertaking to the effect that all the local laws have been complied with for carrying out the business of warehousing with respect to the warehouse.
+
+## Provision 17
+
 17. Insurance.- (1) The applicant or warehouseman shall have insurance coverage for the risks specified under this rule, in the manner as may be specified by the Authority from time to time.
 (2) The insurance coverage of the applicant or warehouseman with respect to the goods deposited in the warehouse, must be against at least —
 (a) fire;
@@ -123,6 +139,9 @@ ELIGIBILITY REQUIREMENTS FOR REGISTRATION OF A WAREHOUSE
 (4) The Authority may, by guidelines, specify additional requirements for insurance, including additional risks and the manner of coverage that a warehouseman may be required to take.
 (5) The Authority may require a warehouseman to provide periodic information regarding the insurance coverage required under this rule.
 (6) The applicant and warehouseman shall submit copies of all insurance policies to the Authority to exhibit compliance with the insurance requirements under this rule.
+
+## Provision 18
+
 18. Minimum net worth.- (1) The applicant shall meet the minimum net worth requirements as stated in the Seventh Schedule on the basis of the sum total of the capacity of the warehouses concerned and all registered warehouses belonging to the applicant.
 (2) The warehouseman shall maintain the minimum net worth requirements as specified in the Seventh Schedule at all times during the period of registration.
 (3) The applicant shall provide evidence of compliance with net worth requirements periodically to the Authority.
@@ -131,6 +150,9 @@ ELIGIBILITY REQUIREMENTS FOR REGISTRATION OF A WAREHOUSE
 (a) audited balance sheet for the last financial year;
 (b) provisional net worth certificate issued by applicant’s statutory auditor, provided that an audited balance sheet of the last financial year is submitted within a period of twelve months;
 (c) in case of persons not subject to audit, balance sheet certified by a chartered accountant.
+
+## Provision 19
+
 19. Security deposit.- (1)The Authority, in consultation with all the stake holders, shall, by notification in the official Gazette, specify the amount and the manner of the security deposit to be furnished by the applicant or the warehouseman but the warehouseman shall not increase charges payable by the depositors within the period of validity of negotiable warehouse receipts issued to them.
 (2) An applicant shall submit and maintain a security deposit to be held by the Authority during the period of registration of the warehouse.
 (3) The warehouseman shall ensure that the amount of the security deposit furnished is in compliance with these rules at all times, or at such periodic intervals as the Authority may specify from time to time.
@@ -145,10 +167,16 @@ ELIGIBILITY REQUIREMENTS FOR REGISTRATION OF A WAREHOUSE
 (a) an application for renewal of registration of the warehouse has been rejected and if the Authority is satisfied that the warehouseman has discharged his obligations as per the requirements of these rules;
 (b) a warehouseman surrenders his certificate of registration, and the Authority accepts such surrender; or
 (c) the certificate of registration of a warehouse is cancelled, and the Authority is satisfied that the warehouseman has discharged his obligations as per the requirements of these rules.
+
+## Provision 20
+
 20. Infrastructure requirements for a warehouse.- (1) The applicant shall demonstrate the compliance of the warehouse with the infrastructure requirements as specified by the Authority from time to time.
 (2) The Authority shall specify the manner in which an applicant shall be required to comply with the requirements set out under this rule.
 (3) The Authority may conduct or cause to be conducted a physical inspection of the warehouse to satisfy itself that the information submitted under this rule is correct.
 (4) The Authority may not grant a certificate of registration in respect of a warehouse concerned unless it is satisfied that the warehouse concerned meets the requirements under this rule.
+
+## Provision 21
+
 21. Standard operating procedure.- (1) An applicant shall not be granted a certificate of registration in respect of a warehouse unless he submits standard operating procedures in respect of all the warehouses.
 (2) The applicant may submit the same standard operating procedures in respect of more than one or all warehouses.
 (3) The standard operating procedures shall provide for the following aspects —
@@ -166,6 +194,9 @@ ELIGIBILITY REQUIREMENTS FOR REGISTRATION OF A WAREHOUSE
 (4) The standard operating procedure shall meet such minimum requirements in regard to the matters specified under sub-rule (3), as may be specified by guidelines by the Authority.
 CHAPTER 6
 PERFORMANCE REQUIREMENTS FOR WAREHOUSEMAN
+
+## Provision 22
+
 22. Compliance with registration requirements.- (1) A warehouseman shall at all times comply with -
 (a) the requirement of maintaining effective control of the warehouse as required under clause (b) of sub-rule
 (2) of rule 15;
@@ -176,6 +207,9 @@ PERFORMANCE REQUIREMENTS FOR WAREHOUSEMAN
 (f) infrastructure requirements as required under rule 20; and
 (g) compliance with its standard operating procedure in accordance with rule 21.
 (2) Every warehouseman shall put in place appropriate internal systems and controls to monitor its compliance with the requirements under this rule.
+
+## Provision 23
+
 23. Compliance with standard operating procedure.- (1) A warehouseman shall comply with its standard operating procedure submitted under rule 21 in respect of registered a warehouse at all times.
 (2) A warehouseman shall ensure that it takes measures to monitor its internal compliance with the standard operating procedure.
 (3) A warehouseman may modify, update or revise the standard operating procedure in respect of registered warehouse at any time, except when the Authority has directed the warehouseman of an inspection or investigation.
@@ -183,11 +217,17 @@ PERFORMANCE REQUIREMENTS FOR WAREHOUSEMAN
 (5) Any modification, updation or revision of standard operating procedure shall have no effect, unless it has been submitted to the Authority.
 (6) The Authority may reject any modification, updation or revision, unless it meets the minimum standards provided under sub-rule (4) of rule 21.
 (7) The Authority may specify the form and manner of modification, updation or revision of the standard operating procedure.
+
+## Provision 24
+
 24. Know your depositor requirements.- (1) The Authority may from time to time, specify-
 (a) the persons responsible, which may include the warehouseman, for collecting the documents to be submitted by the depositor for proving his identity and address before he can deposit goods with the warehouseman, and for the opening of any accounts or maintaining any records of the goods deposited against the name of such depositor; and
 (b) the manner in which such information shall be collected, and any other relevant requirements for depositors and persons responsible for collecting such information.
 (2) The list of documents that may be accepted as proof of the identity and the address of the depositor shall be such as are specified in the Eighth Schedule.
 (3) The Authority may, by guidelines, specify the form and manner of collecting such information, and allow for additional documents or information that shall be regarded as acceptable proof of identity and address of a depositor.
+
+## Provision 25
+
 25. General obligations of a warehouseman.- In the conduct of its warehousing business, a warehouseman shall -
 (a) issue a negotiable warehouse receipt only in respect of such goods that have been specified by the Authority from time to time;
 (b) deliver the goods referred to in a negotiable warehouse receipt, to the holder of the negotiable warehouse receipt on demand made by the holder after satisfying the warehousing lien;
@@ -201,9 +241,18 @@ PERFORMANCE REQUIREMENTS FOR WAREHOUSEMAN
 (j) not differentiate among depositors regarding use of and access to a warehouse;
 (k) not store goods belonging to itself in a registered warehouse; and
 (l) not sell, remove or dispose of the goods deposited in a registered warehouse except as permitted under the Act.
+
+## Provision 26
+
 26. Information contained in warehouse receipts.- A warehouseman must ensure that all warehouse receipts issued by it, negotiable or otherwise, comply with the requirements of section 11 of the Act and the rules, regulations and notifications made thereunder.
+
+## Provision 27
+
 27. Mandatory registration with e-negotiable warehouse receipt repository.- (1) With effect from such date as may be specified by the Authority, no warehouseman shall issue any negotiable warehouse receipts in physical form, and shall register with one or more repositories registered with the Authority for issuing negotiable warehouse receipts in electronic form.
 (2) The Authority shall provide sufficient time to the warehouseman to comply with the requirements of this rule.
+
+## Provision 28
+
 28. Disclosure of information.- (1). A warehouseman shall make a written disclosure to the Authority of any of the following events, namely:-
 (a) any change in the key managerial persons of the warehouseman, within fifteen days of such change;
 (b) any change in the ownership or capital structure of the warehouseman, within fifteen days of such change;
@@ -212,6 +261,9 @@ PERFORMANCE REQUIREMENTS FOR WAREHOUSEMAN
 (e) the initiation of a dispute in relation to the goods deposited in a warehouse or the negotiable warehouse receipt issued in relation to the deposited goods, immediately upon the initiation of the dispute; and
 (f) any change in location or capacity of the warehouses managed by the warehouseman, whether registered with the Authority or not, immediately on the occurrence of such change.
 (2) The Authority may, by order, require the warehouseman to make any additional disclosures and stipulate the form and manner in which a disclosure is required to be made.
+
+## Provision 29
+
 29. Submission of information regarding warehouse receipts.- (1) A warehouseman shall submit monthly reports to the Authority in such form and manner, including in electronic form, as may be specified by the Authority in this behalf.
 (2) The monthly reports to be submitted under this rule shall contain the following details of warehouse receipts in respect of the preceding month, namely:–
 (a) the total number of warehouse receipts (negotiable and non-negotiable) issued, redeemed, or cancelled;
@@ -222,18 +274,30 @@ PERFORMANCE REQUIREMENTS FOR WAREHOUSEMAN
 (3) The Authority may require additional information regarding the negotiable warehouse receipts issued by the warehouseman, or the goods stored by the warehouseman in registered warehouses.
 CHAPTER 7
 SUSPENSION OF REGISTRATION
+
+## Provision 30
+
 30. Suspension of registration.- (1) The Authority may suspend the registration of a warehouse belonging to a warehouseman for any violation of the provisions of the Act, or rules, regulations or guidelines made or any notifications issued thereunder, after issuing a show cause notice to the warehouseman.
 (2) The show cause notice shall include the following details —
 (a) the specific requirements of the Act, or of the rules or regulations made under the Act, that the warehouseman or the warehouse violates;
 (b) the action the warehouseman is required to take to rectify such violation; and
 (c) the time limit within which such corrective action may be taken.
+
+## Provision 31
+
 31. Effect of suspension.- (1) The Authority may by order in writing prevent the warehouse from issuance of any negotiable warehouse receipt during the period of suspension in respect of such warehouse.
 (2) The warehouseman shall, during the period of suspension of registration of the warehouse, continue to discharge its obligations in respect of negotiable warehouse receipts already issued by it.
 (3) The Authority may, during the period of suspension of a warehouse, conduct or cause to be conducted through an external person, an inspection of such warehouse to ensure compliance with the provisions of the Act, rules, regulations and guidelines made and any notification issued thereunder.
+
+## Provision 32
+
 32. Revocation of Suspension.- (1) The Authority may revoke the suspension of registration in respect of the warehouse if it is satisfied that the warehouseman has fulfilled the requirements mentioned in the show cause notice issued under sub-rule (2) of rule 30 and shall immediately communicate such decision to the warehouseman.
 (2) A warehouseman whose suspension in respect of the warehouses has been revoked, may commence the warehousing business from such warehouse after the revocation of suspension.
 CHAPTER 8
 CANCELLATION OF REGISTRATION
+
+## Provision 33
+
 33. Cancellation of registration.- (1) The Authority may cancel the registration of a warehouse if, -
 (a) the warehouse is in violation of the infrastructure requirements set out in rule 20;
 (b) the warehouseman is no longer able to demonstrate ownership of, or effective control over, the warehouse;
@@ -271,12 +335,18 @@ CANCELLATION OF REGISTRATION
 (d) any right that the applicant may have to get the matter referred to the Appellate Authority; and
 (e) the procedure of such reference.
 (10) The Authority shall issue an order in respect of each warehouse whose registration is cancelled.
+
+## Provision 34
+
 34. Effect of cancellation.- (1) On and from the date of cancellation of the registration of the warehouses, the warehouseman shall,
 (a) cease to conduct the warehousing business in respect of such warehouses; and
 (b) continue to discharge its obligations in respect of negotiable warehouse receipts issued by it.
 (2) The Authority may prevent the issuance of any negotiable warehouse receipts by a warehouse whose registration has been cancelled.
 CHAPTER 9
 MISCELLANEOUS
+
+## Provision 35
+
 35. Power of Authority in the event of potential loss to negotiable warehouse receipt holders.- (1) If the Authority determines that a warehouseman is not likely to make adequate efforts or has communicated his inability to preserve the quantity and quality of goods against which negotiable warehouse receipts have been issued by either relinquishing custody or control of deposited goods, or in any other manner, and such act or omission is likely to cause loss to the quantity and quality of goods against which negotiable warehouse receipts have been issued, the Authority may, for the purpose of preserving the quantity and quality of such goods, immediately take control of and manage, or take control of and liquidate the goods, as it may deem fit.
 (2) The Authority may act under sub-rule (1) only after the registration of the warehouse, -
 (a) has been suspended; or
@@ -287,7 +357,13 @@ MISCELLANEOUS
 (a) immediately inform all negotiable warehouse receipt holders of such warehouses, and provide sufficient time for taking delivery of goods;
 (b) appoint an external person for taking control, management and liquidation of the goods; and
 (c) recover from the warehouseman the costs of any action taken under this rule, and in the event of non-payment the security deposit of the warehouseman may be forfeited.
+
+## Provision 36
+
 36. Power to require information and communicate electronically.- The Authority may, by order in writing or electronically, require any report or information from the applicant, warehouseman and any other person.
+
+## Provision 37
+
 37. Transition provisions.- (1) Subject to the provisions of this rule, the registration of a warehouse registered prior to the commencement of these rules shall continue to be valid for its remaining period of registration.
 (2) Warehouse registered with the Authority prior to the commencement of these rules shall have to comply with the requirements stated in rules 22, 23, 24, 25, 26, 27, 28 and 29 within six months from such commencement.
 (3) A warehouseman registered with the Authority in respect of one or more warehouses prior to the commencement of these rules shall, within thirty days of such commencement, furnish to the Authority -
@@ -343,38 +419,8 @@ MISCELLANEOUS
 
 **Citation candidates**
 
-- [[Provisions/central/2007-the-warehousing-development-and-regulation-act-fa9a12f087-bddde4de1a3b#Provision 4]]
-
-## Provision 1
-
-1. Name of the warehouseman – (Company, Partnership Firm, Society, Trust, Individual, as applicable)
-
-## Provision 4
-
-4. Number of godowns/ storage units (if more than one) –
-
-## Provision 5
-
-5. Registered capacity of the warehouse –
-
-## Provision 6
-
-6. Conditions of registration –
-(a) The warehouseman agrees to comply with all the requirements under the Warehousing (Development and Regulation) Act, 2007 and all rules and regulations made thereunder, as well as any guidelines or requirements issued by WDRA from time to time.
-(b) Goods for which registration is granted for the purpose of issuing Negotiable Warehouse Receipts–
-(i)
-(ii)
-(iii)
-(iv)....
-(c) The certificate of registration is valid from — to — for the aforementioned goods, and only at the location specified in this certificate.
-(d) This certificate of registration is granted based on the representation of the warehouseman that the information submitted in the application for registration is true and correct. The certificate may be suspended or cancelled if any information is found to be incorrect or untrue.
-(e) The registration shall not be transferable.
-(f) The certificate of registration shall be liable to be suspended or cancelled in accordance with the procedure laid out by the Authority for violation of provisions of the Act, rules, regulations, notifications and guidelines/circulars issued by the Authority.
-(g) If suspended or cancelled, the Authority shall revoke or demand surrender of the certificate of registration, and the warehouseman shall act in compliance of any requirements specified by the Authority regarding revocation or surrender. • Signature of Authorised officer – • Seal of the Authority – • Date – • Place – The Fifth Schedule See rule 15 Proof of identity and address to be submitted along with application for registration The following will be regarded as valid documents to establish the identity and the address of the applicant –
-1. If the applicant is a natural person, an attested copy of any one of the documents listed below;
-(i) Aadhar card;
-(ii) Permanent Account Number (PAN) card (Only as identity proof);
-(iii) Driving license;
-(iv) Passport; or
-(v) Current passbook of post office/any scheduled bank having photo.
+- [[Provisions/additional/rules/central/90fc0f5fd4e231a2-7d5fcf5f8a93#Provision 17]]
+- [[Provisions/additional/rules/central/90fc0f5fd4e231a2-7d5fcf5f8a93#Provision 18]]
+- [[Provisions/additional/rules/central/90fc0f5fd4e231a2-7d5fcf5f8a93#Provision 20]]
+- [[Provisions/additional/rules/central/90fc0f5fd4e231a2-7d5fcf5f8a93#Provision 21]]
 

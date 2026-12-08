@@ -36,10 +36,6 @@ Provided that before publishing such notice, the Government shall call upon the 
 4. Transfer of land to Housing Board.—(1) Where any land has been acquired under section 3, the Government may transfer the land to the Housing Board constituted under section 3 of the Telangana Housing Board Act, 1956 (Act XLVI of 1956, for the purpose of executing housing schemes framed under that Act; and thereupon the land shall vest in such Board.
 (2) Where land is transferred under sub-section (1) to the Housing Board aforesaid, the Housing Board shall be liable to pay the cost of acquisition of the land.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1956-telangana-the-telangana-housing-board-act-3315f9ca10-e46e440c1e62#Provision 3]]
-
 ## Provision 5
 
 5. Right to receive Compensation.—Every person whose right, title or interest in any land is acquired under this Act shall be entitled to receive and be paid compensation as hereinafter provided.

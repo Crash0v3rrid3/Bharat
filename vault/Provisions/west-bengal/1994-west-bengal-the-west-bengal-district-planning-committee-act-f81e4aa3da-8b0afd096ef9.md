@@ -37,10 +37,6 @@ Explanation.—`Block" has the same meaning as in clause
 (k) "urban area" means an area within a Municipality;
 (1) "Zilla Parishad' means a Zilla Parishad, and includes Mahakuma Parishad for the sub-division of Siliguri in the district of Darjeeling, constituted under the West Bengal Panchayat Act, 1973.
 
-**Citation candidates**
-
-- [[Provisions/west-bengal/1973-west-bengal-the-west-bengal-panchayat-act-56fb083664-d789ad21f517#Provision 2]]
-
 ## Provision 3
 
 3. District Planning Committee.—(1) For every district the State Government shall constitute a District Planning Committee bearing the name of the district, except for the sub-division of Siliguri in the district of Darjeeling for which the State Government shall constitute a Planning Committee to be called Siliguri Sub-division Planning Committee.

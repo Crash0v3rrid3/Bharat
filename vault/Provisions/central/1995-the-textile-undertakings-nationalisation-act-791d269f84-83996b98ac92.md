@@ -41,12 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ACQUISITION AND TRANSFER OF THE TEXTILE UNDERTAKINGS
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 3
 
 3. Acquisition of rights of owners and vesting of the textile undertakings.—(1) On the appointed day, the right, title and interest of the owner in relation to every textile undertaking shall stand transferred to, and shall vest absolutely in, the Central Government.

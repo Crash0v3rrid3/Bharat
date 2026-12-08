@@ -45,10 +45,6 @@ Explanation.-The expression "processing of goods" includes any art or process fo
 (k) "prescribed" means prescribed by rules made under this Act;
 (l) "State-sponsored scheme" means a scheme sponsored or adopted by the State Government or an officer authorised by it in this behalf for development of agriculture or industry and notified as such by the State Government or the authorised Officer, by a notification in the Official Gazette for the purposes of this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-
 ## Provision 3
 
 3. Recovery of certain dues as arrears of land revenue.—(1) Where any person is a party-

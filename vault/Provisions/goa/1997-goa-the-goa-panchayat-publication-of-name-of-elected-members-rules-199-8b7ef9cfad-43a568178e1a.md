@@ -29,7 +29,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 3. Manner of publication of name of elected member.— The Director, on receipt of the name of elected member from the State Election Commission, shall arrange to publish or cause to be published in the Official Gazette the name of such elected member in the form appended hereto, for information of the public. -2-FORM In pursuance of sub-section (8) of section 7 of the Goa Panchayat Raj Act, 1994 (Goa Act 14 of 1994), read with rule 3 of the Goa Panchayat (Publication of name of elected members) Rules, 1997, it is hereby notified for the information of the public that the person specified in column (3) of the Schedule hereto have been duly elected as members of the Panchayat mentioned in corresponding entry in column (2) of the said Schedule from the wards shown against their names in the corresponding entry in column (4) of the said Schedule, in the General Elections held on —
 SCHEDULE ( ) ( ) ( )
 
-**Citation candidates**
-
-- [[Provisions/goa/1994-goa-the-goa-panchayat-raj-act-20082841f6-df3060c67707#Provision 7]]
-

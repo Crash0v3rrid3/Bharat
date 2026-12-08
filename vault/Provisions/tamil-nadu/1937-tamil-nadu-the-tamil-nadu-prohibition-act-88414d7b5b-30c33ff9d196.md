@@ -112,9 +112,15 @@ Provided that if the agreement relates to an offence under clause (aaa), clause 
 (d) maliciously and falsely lays information leading to a search, seizure, detention or arrest; or
 (e) in any other way maliciously exceeds his lawful powers, shall be punished with *** imprisonment which may extend to six months, or with fine which may extend to five hundred rupees, or with both.
 9. Punishment for vexatious delay -- Any officer or person exercising powers under this Act, who vexatiously land unnecessarily delays forwarding to a Prohibition Officer or to the officer-in-charge of the nearest police station as required by Section 38, any person arrested or any articles seized under this Act, shall be punished with fine which may extend to two hundred rupees.
+
+## Provision 10
+
 10. Punishment for abetment of escape of person arrested, etc. -- Any officer or person exercising powers under this Act who --
 (a) unlawfully releases or abets the escape of any person arrested under this Act, or abets the commission of any offence against this Act, or
 (b) acts in any manner inconsistent with his duty for the purpose of enabling any persons to be anything whereby any of the provisions of this Act may be evaded or broken, and any other officer of the State Government or of a local body who abets the commission of any offence against this Act, shall be punished with *** imprisonment which may extend to six months, or with fine which may extend to five hundred rupees, or with both.
+
+## Provision 11
+
 11. Punishment for offences not otherwise provided for.--Whoever is guilty of any willful act or intentional omission in contravention of any of the provisions of this Act or of any rule, notification or order made thereunder and not otherwise provided for in this Act, shall be punished with *** imprisonment which may extend to six months or with fine which may extend to five hundred rupees or with both.
 
 ## Provision 12
@@ -128,6 +134,9 @@ Provided that if the agreement relates to an offence under clause (aaa), clause 
 (2) any liquor lawfully imported, exported, transported, manufactured, held in possession or sold along with, or in addition to, any liquor liable to confiscation under this section;
 (3) any receptacle, package or covering in which anything liable to confiscation under clause (1) or clause (2), is found, and the other contents, if any, of such receptacle or package or covering and any animal, cart, vessel or other conveyance used for carrying the same:
 Provided that, if anything specified in clause (3) is not the property of the offender, it shall not be confiscated if the owner thereof had no reason to believe that such offence was being or was likely to be committed.
+
+## Provision 14
+
 14. Confiscation how ordered.- (1) When the offender is convicted or when the person charged with an offence against this Act is acquitted, but the court decides that anything is liable to confiscation, such confiscation shall be ordered by the court.
 (2) Where, during the trial of a case for an offence against this Act, the court decides that anything is liable to confiscation, the court shall order the confiscation;
 Provided that no animal, vessel, cart or other vehicle shall be confiscated under sub-section (1), or sub-section (2),if the Court after hearing the owner of such animal, vessel, cart or other vehicle and any person claiming any right thereto, is satisfied that the owner and such person had exercised due care in the prevention of the omission of such an offence.
@@ -211,6 +220,9 @@ Provided that were there is a difference of duty as between two licence periods,
 19. Licensce for tapping neera or padani, etc. – The Commissioner of Prohibition and Excise or the Functional Registrar of the Tamil Nadu Palm Products Development Board or any Registrar of the Tamil Nadu Palm Products Development Board or any other Officer authorized by the State Government in this behalf, may issue.
 (a) licences for the tapping of neera or padani for consumption thereof without fermentation or for use in the manufacture of jaggery, honey, biscuit, sugar and such other products as may be notified by the State Government or
 (b) permits for the possession, transport or sale of such neera or padani.(This clause was inserted by Section 19, of the Tamil Nadu Prohibition (Amendment) Act, 2017. (Tamil Nadu Act 26 of 2017)
+
+## Provision 20
+
 20. Permits and licences.-- The State Government or any officer empowered by them in this behalf may issue,--
 (a) permit authorizing any person to consume and possess for personal consumption any liquor other than those specified by the State Government under sub-clause (i) of clause (f) of sub-section (j) of Section 4 or intoxicating drug;
 (b) licences to any institution to possess liquor and issue it to such of its members as hold permits under clause (a); ***
@@ -227,6 +239,9 @@ Explanation.-- It is hereby declared that, in judging the suitability of the app
 (f) any other matter relevant to the purpose for which the licence or permit under this Act is sought for. 20-B. Co-operative societies to be given preference.— Where any co-operative society registered or deemed to have been registered under any law in force for the time being, makes an application for the grant of a licence under clause (d) of section 20, the authority competent to grant such licence shall, in granting such licence, give preference to such co-operative society over every other applicant. 20-C. Licence for possession and use of denatured spirit in the manufacture of specified commodities, etc.,-- Notwithstanding anything contained in this Act, no licence under this Act shall be issued—
 (i) for the possession and use of denatured spirit in the manufacture of Varnish (French Polish), Picture Varnish, Insulating Varnish, Paint Remover, Gasket Shellac, Printing ink or such other commodities as may be specified by the State Government, from time to time, except to the units of any department of the State Government or of any Government Company within the meaning of the Companies Act, 1956 (Central Act 1 of 1956) or any Corporation owned or controlled by the Central Government or the State Government and to manufactures or spirit based products who are registered with the Director-General of Technical Development, Government of India or the Director of Industries and Commerce, Chennai.;
 (ii) for the possession and sale, whether wholesale or retail, or denatured spirit or of Varnish (French Polish) except to the units of any department of the State Government or of any Government company within the meaning of the Companies Act,1956 (Central Act 1 of 1956) or any Corporation owned or controlled by the Central Government or the State Government or a co-operative society registered or deemed to have been registered under any law in force for the time being.
+
+## Provision 21
+
 21. Form and conditions of licences and permits.-- Every licence or permit granted under Sections 6-A, 17-B, 17-C, 18,*** or 20 shall --
 (1) be granted on payment of such fees, if any, for such period, and subject to such restrictions and limitations and, on such terms and conditions including—
 (a) the condition for deposit of such sum as may be prescribed as security for the observance of the terms and conditions of any such licence or permit;
@@ -235,6 +250,9 @@ Explanation.-- It is hereby declared that, in judging the suitability of the app
 (a) wastage of spirits in the distillery, blending unit, brewery or ware-house licensed or established under this Act; or
 (b) shortage of spirits in transport:
 Provided that different limits may be prescribed for different varieties of spirits.
+
+## Provision 22
+
 22. Counterpart agreement to be executed by licensees.-- Every person taking out any licence or permit under sections 6-A, 17-B,17-C,18,*** or 20 shall, if so required, execute a counterpart agreement in conformity with the tenor of his license or permit and give such security for the performance of the agreement as the State, or the Collector or the prescribed authority, as the case may be required. 22-A. Cancellation of licence granted under Tamil Nadu Distillery Rules, 1960.--
 (a) Every distillery licence granted in Form II under the Chennai City Distillery Rules, 1960 or deemed to have been granted under the Tamil Nadu Distillery Rules, 1981, for the manufacture of rectified spirit and denatured spirit, shall stand cancelled on the expiry of fifteen days from the 23rd May 1981.
 (b) Every person who held the licence which stands cancelled under clause (a), shall on application made within a period of fifteen days from the 23rd May 1981 or such further period as the State Government, may specify, from time to time, be entitiled to the grant of licence under Section 17-B and for the grant of privilege of manufacturing rectified spirit under sub- section (1) of Section 17-C and a licence under sub-section (2) of the said Section 17-C for the manufacture of rectified spirit and denatured spirit under the Tamil Nadu Distillery Rules, 1981, subject to the provisions of the said rules.
@@ -251,6 +269,9 @@ Provided that different limits may be prescribed for different varieties of spir
 (d) (i) Notwithstanding anything contained in sub-section (1-B) of section 17-C and without prejudice to the provisions contained in section 54, the State Government may make rules for grant of licences to such hotels, clubs and stores and depots run by the Defence Department, Government of India, as may be prescribed and for the purpose of carrying into effect the provisions of this section and sub-section (1-B) of section 17-C.
 (ii) Within a period of one month commencing on and from the 29th day of November 2003, the State Government shall, on payment of the price, take over the entire stock of Indian-made Foreign Spirits, if any, which on the 29th day of November 2003, is in possession of any holder of a licence which shall cease to be valid under clause (a).
 Explanation.-- For the purposes of item (ii) of this clause, the expression ―stock of Indian-made Foreign Spirits‖ shall include stocks in movement on the 29th day of November 2003, consequent on the orders placed by such holder with the suppliers in pursuance of permits granted by the Competent Authority under this Act.
+
+## Provision 23
+
 23. Power to cancel or suspend licences and permits.--
 (1) The State Government or the Collector or the prescribed authority, as the case may be, may cancel or suspend any such licence or permit—
 (a) if any payable by the holder thereof be not duly paid; or
@@ -272,6 +293,9 @@ Provided that such cessor shall not affect the previous operation of –
 Provided that nothing contained in this sub-section shall affect any liability in respect of such privilege incurred before the 1st day of June 1992.
 (2) The State Government may make rules for the refund of the proportionate fee and for the disposal of the unsold stock of Indian-made foreign spirits in the possession of any holder of the licence which has ceased to be in force under sub-section (1).
 (3) Notwithstanding anything contained in this Act or in any rule made thereunder or in any judgment, decree or order of any court or other authority, every application made for the renewal of any licence for selling, by retail Indian-made foreign spirits and pending before the State Government or before the Commissioner or any authority on the 12th day of May 1992 and every action taken or enquiry made in respect of such application, shall abate and all fees in connection with such application (including the application fee and the licence fee, if any) already paid shall be refunded.
+
+## Provision 24
+
 24. Penalty for breach of the conditions of licence and permits.-- In the event of any breach by the holder of such licence or permit or by his servants or by any one acting with his express or implied permission on his behalf, of any of the terms or conditions of such licence or permit, such holder, shall, in addition to the cancellation or suspension of the licence or permit granted to him, (be punished with imprisonment) for a term which may extend to three years and with fine which may extend to three thousand rupees. *** 24-A. Punishment for adulteration, etc., by licensed vendor or manufacturer.--Whoever, being the holder of licence or permit for the sale or manufacture of liquor under this Act, or whoever being an employee of the Tamil Nadu State Marketing Corporation Limited *** ***
 (a) mixes or permits to be mixed with the liquor sold or manufactured by him,--
 (i) any noxious drugs or any foreign ingredient likely to add to its actual or apparent into intoxicating quality or strength, when such admixture shall not amount to the offence of adulteration under section 272 of the Indian Penal Code (Central Act XLV of 1860); or
@@ -320,6 +344,9 @@ Provided that every person arrested under this section shall be admitted to bail
 (a) that any toddy is drawn, or the manufacture of any other liquor or of any intoxicating drug is carried on; or
 (b) that any liquor or intoxicating drug is kept for sale or stored; or
 (c) that an offence under **** section 5 has been, or is being committed; and may examine, test, measure or weigh any material still, utensil, implement, apparatus, liquor or intoxicating drug found in such place.
+
+## Provision 31
+
 31. Power to use force in case of resistance to entry. --- If any officer empowered to make an entry under sections 28,29 or 30 cannot otherwise make such entry, it shall be lawful for him to break open any outer or inner door or window and to remove any other obstacles to his entry into any such place.
 
 ## Provision 32
@@ -344,13 +371,22 @@ Explanation.- For the purpose of this section,-----―sonti soru‖ means a liqu
 ## Provision 33
 
 33. Arrest of person refusing to give name or giving false name.—Any person who may be accused or reasonably suspected of committing an offence against this Act and who on demand made by any Prohibition Officer or any officer of the Police or Land Revenue Departments or by any other person authorised in that behalf refuses to give his name and residence or who gives a name or residence which such officer or person has reason to believe to be false, may be arrested by such officer or person in order that his name and residence may be ascertained.
+
+## Provision 34
+
 34. Searches how to be made.----- All searches under the provisions of this Act shall be made in accordance with the provisions of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
+
+## Provision 35
+
 35. Duty of officials of all departments and local bodies to assist.---Officials of all departments of the State Government and of all local bodies shall be legally bound to assist any prohibition or Police Officer in carrying out the provisions of this Act.
 36. Offences to be reported, etc.,-- Every official employed by the State Government or by any local body, other than a Police or prohibition Officer, shall be bound to give immediate information at the nearest police station or to a Prohibition Officer of all breaches of any of the provisions of this Act which may come to his knowledge; and all such officials shall be bound to take all reasonable measures in their power to prevent the commission of any such breaches which they may know or have reason to believe are about or likely to be committed.
 
 ## Provision 37
 
 37. Land holders and others to give information.—All zamindars, proprietors, tenants, under-tenants and cultivators who own or hold land or house property on or in which there shall be any tapping for toddy or manufacture of liquor or intoxicating drugs shall, in the absence of reasonable excuse, be bound to give notice of the same to a Magistrate or to a Prohibition Officer or to an officer of the Police or Land Revenue Departments immediately the same shall have come to their knowledge.
+
+## Provision 38
+
 38. Persons arrested how to be dealt with.-----(1) When any person is arrested under the provisions of sections 28,29,32 or 33 the person arresting him shall, unless bail shall have been accepted under the provisions of sections 28,29 or 32, forthwith forward him to the nearest police station or to a Prohibition Officer, with a report of the circumstances under which such arrest was made.
 (2) Procedure of police Station Officer.--- On any such person being brought to a police station as aforesaid, the officer in-charge thereof shall either admit him to bail to appear when summoned, before himself, or before the prohibition Officer, if any, or any Police Officer within the limits of the jurisdiction of which Prohibition or Police Officer the offence, with which he is charged is suspected to have been committed, or in default of bail, shall forward him in custody to such officer.
 (3) Procedure of Police or Prohibition Officer empowered to enquire.- On any such person being brought in custody before a Prohibition or Police Officer as aforesaid or appearing before such officer on bail or when such officer as aforesaid has himself made the arrest, such Officer shall hold such enquiry as he may think necessary and shall either release such person or forward him, in custody to, or admit him to bail to appear before the Magistrate having jurisdiction to inquire into or try the case:
@@ -359,6 +395,9 @@ Provided that if such inquiry is not commenced and completed on the day on which
 ## Provision 39
 
 39. Persons arrested to be admitted to bail.—It shall be the duty of any officer arresting any person under the powers conferred by Section 28 or 29 and of any officer in-charge of a police station or any Police or Prohibition Officer before whom a person arrested is brought or appears under the provisions of Section 38 to release such person on bail if sufficient bail be tendered for his appearance before a Police or prohibition Officer or before a Magistrate, as the case may be.
+
+## Provision 40
+
 40. Bond of accused and sureties.--- (1) Before any person is released on bail, a bond in such sufficient but no excessive sum of money as the officer admitting him to bail thinks proper shall be executed by such person and by one or more sureties, conditioned that such person shall attend in accordance with the terms of the bond and shall continue to attend until otherwise directed by the Police or Prohibition Officer before whom he was bailed to attend, or by the Magistrate, as the case may be:
 Provided that the officer admitting any such person to bail, may, in his discretion, dispense with the requirement of a surety or sureties to the bond executed by such person.
 (2) The State Government shall, from time to time, determine the form of the bond to be used in any local area.
@@ -382,16 +421,37 @@ Provided that no such officer shall so summon any person to appear before him if
 ## Provision 43
 
 43. Terms of summons.—Every summons issued under section 42 shall state whether the person summoned is required to give evidence or to produce a document, or both and shall require shall him to appear before the said officer at a stated time and place.
+
+## Provision 44
+
 44. Examination of witnesses.--- Persons so summoned shall attend as required and shall answer all questions relating to such inquiry put to them by such officer. Such answer shall be reduced to writing and shall be signed by such officer.
+
+## Provision 45
+
 45. When attendance of witness be dispensed with and procedure in such cases.- It shall be lawful for a Police or a Prohibition Officer, instead of summoning to appear before him any person who, from sickness or other infirmity, may be unable so to do, or whom by reason or rank or sex, it may not be proper to summon to proceed to the residence of such person and thereto require him to answer such questions as he may consider necessary with respect to such inquiry; and such person shall be bound so to answer accordingly, and the provisions of Section 44 shall apply to such answers.
+
+## Provision 46
+
 46. Power of Police or Prohibition Officer to summon suspected persons.- Any Police or prohibition Officer may after recording his reason in writing, summon any person to appear before him whom he has good reason to suspect of having committed an offence under this Act. On such person appearing before such officer, the procedure prescribed by Sections 38 to 45 shall become applicable. The officer may also, if he considers it necessary for the investigation of the case, exercise the powers conferred by Sections 42 to 45 before summoning the persons suspected.
+
+## Provision 47
+
 47. Law relating to criminal Courts as to summoning of witnesses to apply.- The law for the time being in force as to summonses and compelling the attendance of persons summoned in criminal Courts shall, so far as the same may be applicable, apply to any summons issued by a Police or Prohibition Officer and to any person summoned by him to appear under the provisions of this Act.
 
 ## Provision 48
 
 48. Report of Police or Prohibition Officer to give jurisdiction to competent Magistrate. – When a Police or Prohibition Officer forwards in custody any person accused of an offence under this Act to the Magistrate having jurisdiction to inquire into or try the case, or admits any such person to bail to appear before such Magistrate, such officer shall also forward to such Magistrate a report setting forth the name of the accused person and the nature of the offence with which he is charged and the names of the persons who appear to be acquainted with the circumstances of the case, and shall send to such Magistrate any article which it may be necessary to produce before him. Upon receipt of such report, the Magistrate shall inquire into such offence and try the person accused thereof in like manner as if complaint had been made before him as prescribed in the Code of Criminal Procedure,1973 (Central Act 2 of 1974).
+
+## Provision 49
+
 49. Powers of Police or Prohibition Officer to cause attendance of witnesses before Magistrate.- When a Police or Prohibition Officer forwards in custody any person accused of an offence against this Act to the Magistrate having jurisdiction to inquire into to try the case or admits him to bail to appear before such Magistrate, such officer shall exercise all the powers conferred by the Code of Criminal Procedure,1973 (Central Act 2 of 1974). On an officer in-charge of a police station in respect to causing the appearance before such Magistrate of such persons acquainted with the facts and circumstances of the case as he considers it necessary, then such Magistrate shall examine as witnesses for the prosecution of such case.
+
+## Provision 50
+
 50. Procedure after arrest.- Any person arrested for an offence under this Act shall be informed, as soon as may be, of the grounds for such arrest and shall be produced before the nearest Magistrate within a period of twenty- four hours of such arrest excluding the time necessary for the journey from the place of arrest to the Court of the Magistrate; and no such person shall be detained in custody beyond the said period without the authority of a Magistrate.
+
+## Provision 51
+
 51. Police to take charge of articles seized.--- All officers in-charge of police stations shall take charge of and keep in safe custody pending the orders of a Magistrate or of a Prohibition Officer, all articles seized under this Act which may be delivered to them; and shall allow any Prohibition Officer who may accompany such articles to the police station, or who may be deputed for the purpose by his superior officer, to affix his seal to such articles and to take samples of and from them. All samples so taken shall also be sealed with the seal of the officer in-charge of the police station.
 
 ## Provision 52
@@ -430,10 +490,6 @@ Provided that the period so specified shall not extend beyond the date on which,
 CHAPTER VI
 RULES AND REGULATIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 125]]
-
 ## Provision 54
 
 54. Power to make rules.—(1) The State Government may make rules for the purpose of carrying into effect the provisions of this Act.
@@ -462,12 +518,21 @@ RULES AND REGULATIONS
 Provided that a notification issued under sub-section (1) of section 16 may have retrospective effect from a date not earlier than 1st November 1972;
 Provided further that the retrospective operation of any rule made or notification issued under this Act shall not render any person guilty of any offence in regard to the contravention of such rule or the breach of any of the conditions subject to which the exemption is notified in such notification when such contravention or breach occurred before the date on which the rule or notification is published, as the case may be.
 (3) All rules under this Act shall, as soon as possible after they are made, be placed on the table of the legislative Assembly shall be subject to such modifications by way of amendments or repeal as the Legislative Assembly may make within fourteen days on which the House actually sits either in the same session or in more than one session.
+
+## Provision 55
+
 55. Publication of rules and notifications.- All rules made and notifications issued under this Act shall be published in the Official Gazette and upon such publication, shall have effect as if enacted in this Act.
 CHAPTER VII
 LEGAL PROCEEDINGS
+
+## Provision 56
+
 56. Actions against the Government etc.- No actions shall lie against the Government or against any Prohibition, Police or other officer for damages in any civil Court for any act bonafide done or ordered to be done in pursuance of this Act. 56-A. Injunctions not to be granted in respect of sums payable in consideration of the grant of any privilege or fee or licences for manufacture, etc.- Notwithstanding anything contained in the Code of Civil Procedure, 1908 (Central Act V of 1908) or in any other law for the time being in force, no Court shall grant any permanent or temporary injunction or make any interim order restraining any proceeding which is being or about to be taken for.-
 (i) the recovery of any sum or fee or both levied in consideration of the grant of any exclusive or other privilege under this Act or the rules made there under or any fee including vend fee or any duty levied by or under this Act or the rules made there under;
 (ii) the grant of any privilege under Section 17-C or licence under section 17-B. 56-B. Bar of jurisdiction of Civil Courts.- No civil court shall have jurisdiction in respect of any matter which the Commissioner or other officer of the Tamil Nadu State Marketing Corporation Limited or other authority empowered by or under this Act has to determine and no injunction shall be granted by any court in respect of any action taken or to be taken by such Commissioner, officer, Corporation or other authority in pursuance of any power conferred by or under this Act.
+
+## Provision 57
+
 57. Courts to take judicial notice of appointments.- All Courts shall take judicial notice of all notification and orders conferring powers, imposing duties and making appointments under this Act.
 SCHEDULE I (See Section 2) Year Number Short title or subject Extent of repeal
 (1) (2) (3) (4) 1886 I Tamil Nadu Acts The whole. Tamil Nadu Abkari Act, 1886. 1905 I The Tamil Nadu Abkari Do. (Amendment ) Act, 1905. 1913 I The Tamil Nadu Abkari Do. (Amendment ) Act, 1913. 1915 I The Tamil Nadu Abkari Do. (Amendment ) Act, 1915.

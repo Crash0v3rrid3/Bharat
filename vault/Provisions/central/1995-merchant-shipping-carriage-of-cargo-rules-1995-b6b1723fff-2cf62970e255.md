@@ -163,6 +163,9 @@ Provided that such concentrates and other cargoes may be accepted for loading ev
 (6) Every ship carrying cargoes specified in Appendices A, B, and C of B.C. Code shall be issued with a certificate of compliances as specified in the Second Schedule. Such certificate shall be issued only after such ship complies with the requirements of these rules and the Code of safe Practice for Solid Bulk Cargoes (B.C. code.
 (7) Such certificate of compliance referred to in Sub-rule.
 (8) shall be in force for a period to 5 years from date of issue or such short period as specified in the certificate.
+
+## Provision 15
+
 15. Carriage of deck cargoes including timber deck cargo.--
 (1) When cargoes are carried on deck the master shall comply with the provisions of rule 6 of these rules.
 (2) Every vessel carrying timber deck cargo shall comply with the provisions of the timber code and the requirements of part V of Merchant Shipping (load Line) Rules, 1978.

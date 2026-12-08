@@ -1,0 +1,27 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:2013-himachal-pradesh-the-himachal-pradesh-private-clinical-establishments:030ab2073d15"
+source_text_sha256: "030ab2073d15c0124dd4dbc2b6fe0e73933cd167c4619af1caa224158a3dc4ef"
+---
+
+# The Himachal Pradesh Private Clinical Establishments (Registration and Regulation) Repeal Act, 2013
+
+Original: [[Statutes/himachal-pradesh/2013-himachal-pradesh-the-himachal-pradesh-private-clinical-establishments-080256f885-030ab2073d15]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title.- This Act may be called the Himachal Pradesh Private Clinical Establishments (Registration and Regulation) Repeal Act, 2013.
+
+## Provision 2
+
+2. Repeal of Act No. l of 2007 and savings.- The Himachal Pradesh Private Clinical Establishments (Registration and Regulation) Act, 2007 is hereby repealed:
+Provided that such repeal shall not affect,-
+(a) any right, privilege, obligation or liability acquired, accrued or incurred under the said Act; or
+(b) any penalty, forfeiture or punishment incurred in respect of any offence committed against the said Act; or
+(c) any investigation, legal proceedings or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment as aforesaid; andany such investigation, legal proceedings or remedy may be instituted, continued or enforced and any such penalty,
+THE HIMACHAL PRADESH PRIVATE CLINICAL ESTABLISHMENTS (REGISTRATION AND REGULATION) REPEAL ACT, forfeiture or punishment may be imposed as if the provisions of the said Act had not been repealed:
+Provided further that anything done or any action taken, including any appointment or delegation made, notification, order, or directions issued, rule made, registration made, license granted, license fee or any other fee imposed, under the Act so repealed shall, in so far as it is not inconsistent with the provisions of the Clinical Establishments (Registration and Regulation) Act, 2010 (Act No. 23 of 2010), be deemed to have been done or taken as if the Himachal Pradesh Private Clinical Establishments (Registration and Regulation) Act, 2007 (Act No.13 of 2007) had not been repealed and any such appointment, delegation, notification, order, direction, rules, registration, license, duty, license fee or other fee shall continue to be in force accordingly until suspended.
+

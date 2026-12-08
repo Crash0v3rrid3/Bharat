@@ -11,6 +11,123 @@ Original: [[Statutes/madhya-pradesh/1981-madhya-pradesh-the-madhya-pradesh-vinir
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 9
+
+9. Punisb ment to officer accepting mulpulated tender. - Wiloever, being an officer of a works departrr.ent, haviag l\uthority to accept < tender on behalf of a works department.-
+(a) abets the cGmnission of an offence under section 8 by:l;;~ptIl.> Jrrecommendin. for acceptance such tend~r; or
+(b) dishonestly manipulates evaluation of tenders with the object of giving benefit to a particular tenderer, shaH be punished with imprisonment of either description which may extend to three years or with fine or both..
+
+## Provision 23
+
+23. Punishment for false verification of loan utiIh:ation.-Whoever, being under p,rovisio a duty to verify and report proper utilization of a lo~mor subsidy falsely reports, verifies on and the . te;;tifiesto 6e proper utilization thereof, with reference to the purpose for which it was M illeg; 1 .sanctioned or advanced, when in fact it was not so rttiIised fully, or was utilised only partly. or WES r..ot utiLsed at all, in rehtioil to that purpo:;e,.unJcss it Wi,S diverted to some other J?ur-.ie6 pose with the prior sanctio,; of authority.which san~ti?ned o~advanced the loan or subSidy i, shall be punished with imprisonment of either desCriptIOnwhIch may extend to one year or il • with fine or both.. c~loniza1 II~ 2?
+CHAPTER VIII-OFFENCES RELATING TO ILLEGAL COLONIZATION camml ts be'I • . Definitions.- In. this chapter, the expressions,- ir;.~ 28.
+(a) "a colonizer~' me.ans a pe~~n ~ho, i?-.a local area', after taking nO objectiotl certificate or prIor permiSSIOnIn writIng, as the caSe may be,-
+(i) under section of the Madhya Pradesh Land Revenue Code, (No. C0nstruc of ), ' oint e year
+(ii) unde; the Urban Land, (Ceiling and Regulation) Act, (No. 33 of ), 30. the '. ! ,","",""i"' •. ".•,,-~........( __ 1'/.•~:..•••
+(iii) l;nder the Madhya pr.ldesh Mnnicir.lities Ac~,. 1961 (No. 31 of 1961), Civ)under the Madhya Pradesh Muaicipal Corporation Act. 1%6 (No. 23 o~ 19561.
+(v) under the Madhya Pradesh NJ.gar Tatha Gram Nivesh Adhiniyam, 1973 (No. 23 of 1973), :'." from the res~ect!ve au~hority competent. t? grant the.same or from a Nazul authority in case the land IS<sl,tuat.~In a Nazul area, dIVIdesthe land Intv plots, wit~ or withouf developing the are a translers or agrees to transfer them gradually or all at a time; to persons desirous of settling d,?wn on those plot~ by, const~ucting residential or n~n-r~sidel1tial or composite accommodatIOn and the expressIon' estahltshmentof colony, 'colollIzatlOn" "illegal colonizer" and "illegal colonization" shall be cpnstrued accordingly:
+Provided that no per30n shall undertake the estab lishment of colony unless he on payment of SUC!flee as may be prescribed for registration of coloniZers obtains a licence of colonization from the Collector of revenue district in which the land is situate: .. Provided further that, not with standing anything contained in Section 172 of Madhya Pradesh Land Revenue Code, 1959 (Np. 20 of 1959) more ommission to grant sanction for diversion of land within the paiod specified there in shall not amount to grant of sanction· for diversion for the purpose of this Cha,.pter.. .(b) "local are~".me~nsan area comprised within th~ limits of a Municipal Corporation a MUniCIpality class I, urban agglomeratIOn or a nazul area comprised in such limits and shall include a planning area notified under section 13 of the Madhya Pradesh Nagar Tatha Gram Nivesh Adhiniyam, 1973 (No. 23 of 1973) within or appurtenant to such limits;,
+(c) "plot holder" means a person who in a local area holds a plot under a deed of transfer or agreement vI transfer from a colonizer;
+(d) "Urban agglomeration" shall have the same meanings as is assigned to it in clause (a) of section 2 of the Urban Land (Ceiling and Regulation) Act, 1976 (No. 33.of 1976).
+25. Offence of illegal diversion of land.~A colonizer who, in contravention of the provisions of section 172 of the Madhya Pradesh Land Revenue 'Code, 1959 (No._20of 1959) and the rules made thereunder,· diverts the land or the part thereof, commits an offence of illegal diversion of land.
+
+## Provision 26
+
+26. Offence of illegal co'oll1zatioil. -\. c)lonizer who divides into plots his land or the land of any other per30n with the object of establishing a colony in breach of the I requirements contemplated in clause (a) of section 24, commits an offence of illegal colonization. I
+
+## Provision 27
+
+27. Punishment for illegal diversion and illegal colonization.-Whoever commits or abets thc'comm;ssion of an offence ofillegal diversion Orillegal colonization shall be punished with imprisonment which may extend to three years ~r with fin'~or both. 1 2B. Offence of illegal construction.-WllOever, C,)1structsa bui,lding in an area of illegal diversion or illeg.1colonisatio:l commits an off~nce of illegal construction.
+
+## Provision 29
+
+29. punishment for illegal constr'uction.-Whoever, commits an offence of illegal 1 construction shall be pun:shed with imprisonment of either description which may extend to 1 one year or with fine or both.
+
+## Provision 30
+
+30. Punishment for abetment of the offence of illegal construction.-Whoever. the area of illegal diversion or illegal colonization-(0 being.nofficer, having power to sanction layout or sanction a map for the cons-tructionof a building, grants, sanctions or approves such layout or the map: or ,(
+(if) b,::i:'lgat.10fficer under.a primlfY duty. ~od So kuowingly omi~s to report illegal dlversIOn ofland or 1.1IegliCOnstructIon of a building in such an area to the proper a nthori ty; or \ I 'aIlottc(
+(iii) b~ing;li.oncer or the; utilOri ty competent to sJ.uction electrical or water supply i'ment -~ '· connectIon grants such sanction with respect to the building in such area; or,tructio" I functio
+(iv) illeg:dly influences the officers afores":.id in graIlting such sanction or in omitting a term to m1kc a rcpxt of such ilIegll dive::-sionofknd or construction of a bUilding in such arC2, 32 ibeing c .shall be pu:ished with imprisonment of either description which may extend to one year or:~llot 1a with fine or both: I'~nd, allotme '. tend to I Pr.')vide tha. t noUli cO_Itdn.edin clause (iii) shall apply to the cases covered thereby I w,lere LIe C:>llector of the district COncerned certifies that in the public interest there is no ob-I jectio.l to p ~ovideelectricill and water supply conuectiollsto the buildings in the area ofillegal !t reing a dinr.:iio!1 or iIieg:d C)lO.lizltioil in existence immediately pdor to the 30th October, 1982. ~repan moti ve i 31. Transfer of plots in an area of illegal di,version or illegal colonization to be Certain f void.-(l) (a) Notwithstandinganythingcontainedin the Madhya Pradesh Land R.evenue o a" ther p term ~. Code, 1959 (No. 20 of 1959) transfer or ~greement of transfer of plots made by a coloniser ! • in an arel of illeg·d diversion or iIleg:.l colo;1izatio!l shaH be void; il
+(b) The CJilector m'ly after show cause notice to the parties take over the managemer:.t of the land, cause the area to be planned and developed and shall thereafter allot the 33. land preferentially a'm~ngst the plot holders in such manner and subject to such Condi- ler licen d~o. tions as may be prescribed,; 10 Act, as t
+(c) The allottee shaH O'~fulfil'l1~nt of the co,'1ditionsbe deemed to be a valid transferee lIiy, kno\ ofthe plot fr011 ~)h1is~r, aild the p)wersofthe Collector as' manager of the plot shz.II come to daintaiJ an end. whh imI
+(2) The l',·O.'f J OilS of thi section shall have retrosp~ctive effectionall tranSaction:; II. eer, dire w~lere;).lJtrJ.ctiO,lS 0;1 the are~l of illegll diversion or illegal colonisation had not com~ s~hem, k menced on the 8th September, 1982. plitnishat
+
+## Provision 32
+
+32. Forfeiture of the land involved in illegal colonisatlon.-The right, title and interest of the coloniser in the land under illegal colon izatioE, shaH upon and from the date II of cO;1Yictionof the c010nizer u;~der section 27, stand forfeited and vested in 1he State free CHAPTF from all encumbrances. I 35. I the State 2 CHAPTER VIII (A),-OFFENCES RELATING TO ALLOTMENT 9F GO VERNMENT transfer ( LAND ETC. no'~mal 32 (A). Definition.-In this Chapter "authority" means any authority constituted or relilef, sh: appointed byor u'lderal1Y law m-..d~by the State Legislature and for the time being in force. I - ".,'..'.' ~",--;~".",'' .,.t ' '(B). Punish ment for securing allot ment of land by misrepresenting facts.-Whoever:, intcntio~ally. knowingly or Wi' C0Trupt mot~ve, get:s lan, plot, house or flat allotted ?y illlsrepresntll1g any material fact in order to make himself eligilbe for such allot· ment which he would otherwise not hqve been so entitled in accordance with the rules ins-tructi.ollSmade Or issued by the State Government or by the authority entr'jsted with the functIOn o~such allotme~t, shall be punished with imprisonm;;:nt of either description for a term which may exteno tothree years or with fine or with both. . 32 (C). Punish ment for iUegal allot ment of land, houses or flats.- Whoever, bemg an officer, whether of the State Government or of the authority whose function it is to allot land; plot,house or flat, dishonestly, wrongfully, fradulently or for corrupt motive allots land, plot,house or flat in flagrant violation of law or instructions, 'governing or regulating such allotment, shall be punished with imprisonment of either description for a term whcih may ex-. tend to three yearS or with fine or with both., . 32 (D). Punish ment for change in layout with malafide intention.-Whoever, bemg an officer, whether of the State Government or of the authority whose function it is to prepare layout or divide laild i:lto plots,disaonestly,wrongfully, fraudulently or for corrupt motive changeS the layout in such a manner as to confer a distinct benefit to holders of certain plots and corresponding distinct disad'fantage' to some other holders of some other plots in the same layout, shall be punished with imprisonment of either description for a term which may extend to three years or with fine or with both.
+CHAPTER IX.-OFFENCES RELA TING TO TAMPERING WITH THE PUBLIC . D1STRffiUTION SYSTEM
+
+## Provision 33
+
+33. Tampering with the system by thelicenseddealel.-Whoever, being a dea· ler licensed under any Order issued' under section 3 of the Essential Commodities Act, 195 S (No. 10 of 1955), instead of supplying the 1essential commodity, declared by or under the said Act, as the State Government may, by notifiCation spedifyfor the pUrpo~ of this chapter to the publiC concerned in accordance with the scheme of tho public distribution system intentiona· 11y,knowingly or for corrupt motives transfers such ess~ntial commodity to other channels Or maintains false or fictitious account for the fair distribution of the same, shaH be punished with imprisonment of either description which may extend to three years or with fine or both.
+
+## Provision 34
+
+34. Abet ment of offence under section 33 by all officer.-Whoever, being an offi-.~ cer, directly or primarily incharge of supervising the prOper working of publiC distribution punishable under section133 shall be pu nished with inprisonment of either description which may extend to three years or with fine or both.
+CHAPTER X.-OFFENCE OF MANIPUL<\.TION OF TRANSFERS AND UNAUTHO-
+RISED ABSENCE OF OFFICERS
+
+## Provision 35
+
+35. punisllment for manipulation of transfers.-'--Whoever, being in the service of ·1 the State or of a public undertaking, secures or attempts to secure,his transfer or cancellation I tra:Usfer or p.)sting Or p£,o:notion otherwise than by representing or approaching through the normal official Or prescrib~d channels, or b~fore he has unSUCCessfullYexhaused all such cha-1 nnels, barring exceptiOaally hard ande!11~rgen t cas,es requiring immediateattention or relief, shall be punished with imprisonment of ejth~r dtscription which may extend to six t, months Or with fiI!e Or both. I
+Explanation.-No aid rendered in good faith in an exceptionally hard and emergent , case requiring immediate attention and relief to a person in the service of ~he \ ~,.._-~~~. -~.-.' .I nl? state oro( a pubiic. under taking ~n the tter of such transfer:- cance!1ation of transfer or po~tmg or pi'cmotJOJl shall amount tv abetruellt of the offence !4 under this secti~r. within the meaning of section '/ of the Indian Penal Code and ef 1860 (No 45 of 1860)., (
+
+## Provision 37
+
+37. Proof of sanction.-The sanction for prosecution of a govermnent servant for an offiellce unde this Act, issued under section 197 of the Code of Criminal Procedure-1973 (No.2 of 1974), and purporting to be duly authenticated and sealed, shaH be admi-ssible in evidence without formal proof: . Provided that, where the facts comtituting the offence do:not appear on the face of the .sanction, the Court may call the olicer authenticating the sanction to give evidence before it.
+
+## Provision 38
+
+38. Curability of tecbnical defects in tbe fot m of sanction.-Any technical .defect in the for.~al sa!1ctiongranted under &ection 197 of the Code of Criminal -P- rocedure 1973 (No.2 of 1974) for the jJf0secutioil of a person employed in connection with the affairs of the State shall not vitiate the trial. unless it is proved that it caused substantial prejUdice to the accused. --,
+
+## Provision 39
+
+39. Congnizance of otfences.-All offences under this Act shall be cognizable: ~~~. jnvestigate an offence. under this Act
+2. In Section 39 of the M db." ~.....•----:~~:--~-· -- a ya Pradesh Vm' d' ht B ~ " NIvaran Adhihiyam, 1982 (No 36 --.;c Ir IS a hrashta Acharan '. 1982) after the xisJt' fo. 1owmg proviso shall be mserted V a lL nd shall __ e mg proviso, the ·" a WIth effect from the 30!t:;hday of t b be deemed,to'have been inserted ex. coer, 1982, namely:_ ~ "Provided further that: the State G .- overnment ma.. . rt:he purpose of satisfying it If., y, at any tune for r lJf ' order passed by the Comm· ~e as to the. propriety of any ,. 7(/",. ISSloner > •• l~ {;,/ v, '_ ed authority either on 't. f the DIVISIOnas prescrib-s own motIOn or on elf by the prescribed authority shall call f r.erence made -- I -, or and examin th ,/ recon of any case pending befor. e e authority and may ass sue e. or dIsposed of by such thinks! fit." P harder m reference lthereto as it
+Provided secqndly that if on receiving an information of the commiSSIOn under this Act an officer specified under this section apprehends that delay may result in disappearance of,material piece of evidence, he may 1Substituted for the four provisions to Sec. 39 vide M. P. Vinirdishta Bhrashta Acharan Nivaran (Sanshodhan) Adhiniyam, 1984 (No. 50 of 1984). published in M. p. Ra.ipat.ra (Asadharan). dated 20-11-1984 at pp. 3170-73. forthwith dire~tan Executive Mag~itrate. silhordinate to him to proceed to TJ collect the eVidence or ensure agaInst disappearance of the facts relating thereto and fa;:;t3shall fortllwit'h b.;: reparted ty such Executive Magistrate NJ to the Co~m.i:ting Magistrate ha'.'ing jurisdiction and also to the offict:r ,specified under this section.
+Provided thirdly that no direction shall ~ issued u:l.der this section against a member .of the judicial service of the State save with the prior concUrrence of. the High Court:
+1. ~
+Provided fourt~ly that if the court while discharging or acquitting the accused findll r 2. (C sanction under section 197 of the Code of Criminal Procedure, 1973 (No. 2 of 1974), acted maliciously without just cause or excuse. he shall be pro- (2) secuted according to law for an offence punishable under section 182 or 211 (3) of the Indian Penal Code, as the case may be."
+(4)
+
+## Provision 42
+
+42. Code of CrimInal Procedure to apply.-Save as provided in this. Chapter the provisions of the Code of Criminal Procedur, 1973 (No.2 of 1974) shall apply to an offence under this Act:
+3. I
+4. I
+Provided that if an offence punishable under this Act is also punishable under any
+5. ( o1herenactment for the time being in forcethen notwithstanding any thing contained in that Act or in the Code of Criminal Procedure, 1973 (No.2 of 1974) to the contrary the 6. I provisions of section 39,40 and 41 of this Act shall apply.
+7. I
+8. (
+
+## Provision 43
+
+43. Provisions not to be derogatory to certain laws.-T..he Provisions of this Act shaiI be ill addition to and not in derogation of the provisions of the Prevention of Corruption,. l' Act, 1947 (No.2 of 1947) Indian Pep.al Code, 1860 (No. 45 of 1860), Indian F('r_~st A~t, 10. 1927 (No. 27 of 1927), the Madhya Pradesh Excise Act,1915 (No.2 of 1915), essential ·" 11. Commodities Act, 1955 (No. 10 of 1955) or any other law for the time being in furce and I
+12. I nothing contained herein snaIl exempt any person from any proceeding which migh t a part fro~ the sections under this Act, be instituted against him. I
+
+## Provision 44
+
+44. Rule making power.-(l)The State Government may make rules for carrying out the purposes of this Act. ' 13. i
+14. ( (:2) All rules made under this Act shall be laid on the table of the Legislative l t 15. A.ssembly. 16. ! I • 5. Repeat-The Madhya Pradesh Vinirdishta Bhrashta Acharan Nivaran, 17. Adhyadesh,1982 (No. 15 of 1982) is hereby repealed. 18. 19. 20. PAR,-f 2L; I FO FO FO J FO '; I j Notifi I t Notiw
+THE MADHYA PRADESH VINIRDISHTA BHRASHTA ACHARAN NlYARAN (REGISTRATON AND DEVELOP~.iENr OF COLONIES) RULES, 1982. TABLE 'OF CONTENTS
+PART I-'--PRELIMINARY
+1. Short title.
+2. Definitions-'. '(1) "Act".
+(2) "Development Authority".
+(3) "Form".·
+(4) "Section". PAR T II-'-LICENCB AND PERMISSION
+3. Application for Licence.
+4. Enquiry by Collector.
+5. Grant 'or refusal of Licence.
+6. Development of Colonization. 7.. Fee for Licence.
+8. Cancellatioil of Licence.
+9. Maintenance 'of Register.
+10. Establishment of colony.
+11. Presumption as to p~rmissioi of Collector.
+12. Effect of non-compliance of rule 10.
+PART III-MANAGEMENT OF COLONIES
+
 ## Provision 13
 
 13. I.—Notice of show cause.
@@ -23,6 +140,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 FORM II
 FORM III FOnM IV Notification No. 7027';'10894-82-X-I, dt. 25-11-1982 relating to noWied officer for the purpose of Sec. 39 of the M. P. Vinirdishta Bhrashta Acharan NivaraQ Adhiniyam. 1982. Notification No. F. 14-5--85-XLIX-IO, dated ~3rd ~eptember, 19&7regarding o1ticon competent to direct a Police Officerto lUvestigatean offence under this Act. Bnopal, the 14th Decembt;r 1982 . 8. No. 7362-8~-X-I. -lrl e~c:rc;s.;:0; the pow.;:rscOilferr0d by sub-s:ction (i) of secti(ln'~4 Ifrom a r:::ad wit~/jrst p,oviso to clause (a) of section 24:lttd sub-section (i) of section 31 of the, tra yen i Madhya l'radesh Vinirdishta Bhrashta Acharan Ni\laran Adhiniyam, 1982 (No. 36 of 1982) the State Oovernm~ilt hereby makes the following rules for registration of coloni?.ers, grantini Pr licences to them and taking over the management of the colonies, namely:-!lgiVen 9. I RULES Ilw~erel
 PART I-PRELIMINARY I!WI th te full ad. in the
+
+## Provision 1
+
 1. Shod t:tte. - T'les·c: rlll;;; m'lY b;; called the MadllY:l Pradesh VillirdishtaBhtashta' Achaean Nivarao (Registration and Development of Colonies) Rules, 1982.. II 10
 2. De(iQitions~- In th,;se ruL:ls, unless t\e coatext otherwise requires,-' estab1i~ to take
 (1) "Act" me,us the Madhya Pradesh Vinirdishta Bhra3hta Achatau Nivara n Collect Adhiniyam, 1982 (No. 36 of 1982); ColIcet '
@@ -30,27 +150,19 @@ PART I-PRELIMINARY I!WI th te full ad. in the
 (3) "Por:n" m~a'1S a forn ap;>ended to these rules; and \' sions of He
 (4) "Sectio'l" means a se~tion of the Act. deci I
 PART II-LICENCE AND PERMISSION' I Pre
-3. AppUc:ltion for LkeQce.- ~ny p::rson who iutends to unj~rtake the establish- I Pre ment of c.:>loaywithin th\:l m.:aning of clause (a) of section 24 shall apply in form I to the Collector within wllOse jurisdiction the land is situated for the grant of a licence. The 'I ".'. application should b.: accompanied by the treasury challan in token of payment of licence fee in the treasury.
+
+## Provision 4
+
 4. Eilquiry by Co!lector.- Tae Col1cctor may g¢t sllch inquiry made as he dee,ms fit. In p.uticJ.lar, he shoJ.ld sJ.tisfy himself Onthe following accounts. Firstly, the application 13. J. should be b::mafide. SeCondly; the applicant's financial status should be adeqUate and he fer of p: should be solvent to tl1e extent. of at least ten per ceut of the total CoSt of development. tb the Tbidly, the applica,lt has not beel ccnvicted for a' y offence involving moral turpitude. shCh. fbrm n S. Grant or Refusal o.f Licence. - Wuell the CoU:ctor deCides to grant licence, he IMg:J.ag shall grant the same in form II'subject to such terms, CJnditions aud restrictions, if any, as shCh pe he may deem fit to specify in. th.e licence. Reasons for grant or refusal of licel1ce shall be be t~'.ke reCOrded in writing. ( )
-6. Develop ment of Colollozatioo.- The licence shall entitle the licensee to unde 1 take the' developmeat of coloaization in the district'to which it relates SUbject to the pr visions of the Act and these rules. I.If
+
+## Provision 7
+
 7. Fee for Licence.- (1) Tue fee for licence stall be Rs. 500. SRecJil ~d aryy
 (2) the fee Shall be credited in the treasury tiuder the head "034 urban development- pc-rs C-othet reccipts-4-Licenc~ fees for Colonization".. agen { W II
 (3) The fee so cre~ited shall herefunded after deducting a sum of &s. where the .application for licence is rejected.. I ·InJ ""',J. S. CapceUation of Llcence.- The Collector 011his ow!i ~otidn or on infofl~ation froni a~y source and for reasons to be recorded in writing may can the licence for con-traventIOn of any of the termS, conditions or restrictions of licence; . Provided th~t no licence shall be clucelled unless an opportu~ii:y of being heard is given to the lIcensee. ', 9.. Maintenance of Reglster.-The Collector shall maintain a register in form III whereIn shall be enteredthefull details of the licences issued under these rules, together with terms, conditions or restrictions, subject to which licence is granted and it shall contain full address of the applicant. The licensee shall inform the Collector in case of any change in the address. '
-10. Establisb ment of colony.-Whenever· any licensee intends to undertake the establishment of colony within the meaning of clause (a) of section 24, he shall be required to take permission of the Collector for which purpose he shall intimat e in form IV to the Collector of the district for which he holds the licence. Suchan intimation shall reach the Collector at least 90 days before he takes up development or sale of plots in the colony..
-11. Presumption as to permission of Collector.-In case nO reply is received by the appliclntform within a period of days of the receipt of intimation, permission shall be presumed to have been granted. If the Collect,?r decides to make any inquiry, he shall inform the licensee to aw"it his orders. In such a case the licensee shall not proceed with colonization without Collector's permission.
-12. Effect of non-co mpliance of rule to.-If intimation is not sent as per the provi-sions of rule 10 the Collector may cancel the licence and initiate such other legal action he decides under the law:
-Provided that such cJ.nc~ilatiol shall riot make illegal the:;olonization initiated under a valid licence and w\ich tisfi~s the propisions of the Act and these rules: <;
-Provided further that a licence shall not be ci!.llcelled under this rule unless an oppor-tunity of being heard is given to the licensee and the Collector shall record in writing reasons for the cancellation of licence.
-PART III-MANAGEMENT OF COLONIES is 13. Notice of sbow cause.- (1) Whenever the fact of transfer or agreement of trans-fer of plots made by a coloniser in an area of illeg':l.ldiverson orilleglll'colonlzation comeS to the notice of the Collector and he cOilsiders it desirable to take over the management of such land under cl.uSC(b) ofsub-sectio:l. (1) of section 31, he shall issue a public notice""."in. form IV" and publish it in at least two local news p:lpers, of which one must be in ~ l ~ language, calling uponall the persons interested in the said ~and to show cause WI thm such period as may be specified therein, why the management of the said land should not le as be taken over by him. be ( ) If the address of any party interested is know,1 LOthe Collector, he shall cause a copy of the ':l.idnotice to besel'.t to his address. r-- 14. Consideration of replies to show cause notice.-On the exp;ry of the period specified in the notice, the Co Hector shdl cOl'!siderthe objections or suggestions, if any, received in relation to the netice, or otherwise and he may, if:::onsidercd neccssHy,require any p~rson who has filed any objection to present himself in person or through authorised agent with all relevent documents for oral hearing. -----------------------------'--------""Inrule 13 the words and figures "inForm IV" have been omitted vide the Notification' he No. 2660-973-83-X-I, dated 10th May 1983, Published in "lvI. P. Rajpl.tra" (Asadharan), dt. 10-5-1983. { -,~ ••••. -~".<-"~.-- "-.-I. , ' - ~S.Taking ov~r the Manage me~<:of the land o~ dropping tife Proceeding-After hearIng the ~erso~ If present onpa te fixed for that purpose and after making any further . enquiry in th(: matter which he may think proper, the ColI~ctor m&y-.
-(a) take-over. the. management of the land, if he finds any illegal diversion or illegal .COlomzatlon thereon:
-(b) drop !he pro.ceedings, if'~e i~satisfied that the land is not subjected to illegal dive. T( rSIon or Illegal colomza bon. _. TJ D
-16. Aid of Police in taking over tbe manage ment.-If the Collector apprehends any resistance or obstruction to the taking Over of the management of land by Or on behalf I/W. of the colonizer or any person claiming through colonizer, the Collector may take or cause sb.ta Bhl to be taken aid of the police for effectively taking over the management of the land to such an extent as the circumstance of the case may warrant. 2.
-17. Assistance for manage ment.-(1) In the discharge of his duty for management 3. ofland, the Collector may confer upon One Or more officer sub-ordinate to him or any other officer whose services may be placed at the disp:>sal of the Collector by the State Gove- (i~ rnment, such power or authority as may be necessary for proper mariagement, protection and preservation of the property and wherever necessary, forthe collection of rents and profits, for bripging defending any sui t or prosecution or any other legal proceedings for management, protection and preservation of the property. _ (iii (
-(2) The Collector may in addition appoint any agen t, servant or watchman for due management, pro~ection and preservation of ~he property. (
-(3) The officers, agent, servant and watchman shall be paid such remuneration, allo- ( wances or commission as the case may be, and at such rates, as may be approved by the State Government by general or special order. /' (
-18. Preparation or sche me for Develop ment and allot ment of land.-Where (. the management of any land is taken over by the Collector, he maydirect the local autho-rityor the Development Authority, if there is any, for the local area in which the land is (iv) situate to draw up a scheme for the development and alIotment of land to individual (v) plot-holders, if any. The scheme submitted by the local authority or the Development Authority may be appproved by the Collector without any modification or with such (vi) modifications as he may consider fit.
-19. PubUcation of scheme.-The scheme as finally approved by the Collector shall be published by putting it in his office for public inspection.. (viii
-20. Recovery of expenses incorred by the Collector.-The expenses incurred by .the Collector in the management of the land shall be included in the development charges of the land and shall be recoverable on "Pro rata" or any other reasonable and fair basis from persons to whom the plots have been allotted under the scheme. PAR T IV-PROCEDURE FOR GRANT OF SANCTION FOR PROSECUTION (xi)
+
+## Provision 21
+
 21. Procedure for issue of direction or grant of sanctien for prosecution.-
 (1) No officer whose duty is to issue any directioH on behalf of the State Government and an otht-r officer or authority shall prepare a case for bsuing any direction under the first proviso to section 39 of the Act in any case in which he may be directly or indirectly II We ( interested. In all such cases, the m:itter shall be rep:>rted to the State Government for such read)'· to fu m:ders as it may deem fit to pass for compliance. I
 (2) No officer of the State,GovernmeTlt shall process a case relating to grant of::ny sane-tiO:l or authenticate al!y san<.;tionin a case under seCtiol1197 of the Code of Crimml Proce-dure, (1973 No.2 of 1974), in the result whereofhe may be directly or indirectly interested. Place,I. Such case will be reported by him to the State Government for such orders as it deem fit to pclSS fdr compliance. II Dated...•.. FORM I (See Rule 3) Form of application for a !iceece under section 24 of the MadhYll Pradesh Vinirdishta Bhrashta AcharanNivaranAd4iniyam, 1982 To Dated.....•.... daY of...• The Collector, District. I/We request that a licence be granted to me/us under the Madhya Pradesh Vinirdi-shta Bhrashta Acharan Nivaran Adhiniyam,.
@@ -98,28 +210,4 @@ FORM III (See Rule 9) Regi ster I. Date "nd yeer of issue oflice-nce............
 1. Officer of the rank below the rank of a The CollectOr of the district in district level officer. which the offence is commI-tted..
 12I. Pres theBe
 2. Officer of the rank of a district level The Commissioner of the divi- '. naI. officer. sion in 'which the offence is; committed.~ Any I n.ot c. I
-
-## Provision 3
-
-3. I.—Officer out side tbe Secretariat, of the ~Secretary to the Government rank above the rank of a district level in the Department in which officer. the officer' mentioned ·in co-lumn (1) is for the time being employed or, as the caSe may be of the administrative De-partment undei' which the local body Or the Public Undertaking functions.
-4. Officer designated as Chief Secretary, The State Government. Additional Chief Secretary, Principal Secretary, Secretary S.pecial Secretary, NOTE. Deputy Secretary or Under Secretary in the State Government Or Chairman, Vice-Chairman, President, Vice Pre-sident. by whatever name called of the local body Or oftbe Public Under-.. taking.,
-(2) S· Officer of tbe Regist.rar's office of the Registrar' of the High Court. After Obtaining High "Court other than 6e Registrar ', " approval of •and an offiCerdesignated as a Judge or ' Righ Court. Magistrate and belonging to the State '. Judicial Service. U
-(1) (2) (3)
-6. The Regi:;trar f the High Court. The High court Afte.r obtaining
-7. Officer designated Secretary, Special State Government. concurrence of Secretary Deputy Secretary, or Under the Speaker of Secretary ofVidhan Sabha Secretariat. the Vidhan Sabha. After obtaining-
-8. Officer of the Vidhall Sabha Secre- Secretary, Vidhan Sabha. approval of the tariat other than thOSe mentioned Speaker. atgerlal No.7.
-9. Officer of the office of Lokayukt Lokayukt. andUp-Lokayukt. After obtaing IO.socretary, Deputy Secretary or Under State Government. concurrence of Secretary of P ubIic Service commi-t.he Chairman, ssion. P~blic Service -Commission. After approva I
-11. Officersof the offiCeof Public Service Secretary, Pubiic Service of the Chair-Com mission other than those men- Commission. man Public Ser-tioned at serial No. 10. vice Commission State Government.
-12. Presiding Officer of the Member of . the Board of Revenue orlabour Tribu· nal..
-(1) If associated with any offi-Any person (including a contractor) cer or person mentioned in Mt cover~d by any of the entries Column (1) of S. NoS. 1 to 12. against 8erial numbers 1 to 12 above. the same officer as is mentioned in the corresponding entry of this column of the respective serial number,
-(ii) if not associated with an officer or any of the persons mentioned in S. Nos. 1 to 12 in column (1) the Commissio· ner of the division in which the offence is committed. NOTB.-(l) In regard to the caSeSin which more than one officer of various levels are in.volved in an offence under the Act, the sanction{pe'rmission will be granted by tbe' fficer competent to accord such sanction in regard to the highest level officer which sh all be deemed to be proper sanction permission against all th c officers involved.
-(2) District level Officer mecns ~n omcer in charge of a district and includes an o1Bcerin charge of a division in the case of Public.WorksDepartment, Irrigation Department, Pablic Health Elliineering Department and Forest Depratment. Byorckr and In the name of the Governor of Madhya Pradesh, BRAHMA SWARUP, Addl. Chief Secy. ~-(~-,_.,_._. ----'. I J i Bhopal, the 23rd September 1987 \", No. p. 14-5-85-XLIX-IO.-~n exercise of the rowers conferr.:ld bysub-sec~ion (I) of St;ctioli 44 x(;ad with Section 39 of the Madhya Pradesh Vinirdishta Bhrashta Acharan Nivaran Adhiniyam, 1982 (No. 36 of 1982), the State Oovrnment hereby makes the :olIo'.V.ingrules ~o specify the presc.ribed authority on whose direction a police. offiCer shall mvestIgate an offence under the saId Ac~, namely.-. " RULES The officer" mentioned in column (2) of the table below shall be competentto direct a () Police Officer to investigate an offence under this Act in respect of an Clfficeror person men-. tioned in column (3) of the said table ~-TABLE S.No. Officer comoetent to directinvesti- Officer or person in respect of whom investi-gation on report submitted by the gation is to be made. Police OffiCer ( ) ( ) ---------- ---(3-) --------..•.~......• Th<:C,ommissioner of the Division in Officer up to and of the rank of a district level WhICKthe offence is committed. officer. 2 Secretary to the Government in the Officer above the rank of district level officer. department in which the Officer mentioned in column (3) is for the 2 time being employed Qt, as the' case ·' may be, of the Administrative De~ partment under which the local body or the public undertaking functions. ' 3 The State Government (i) An officers and 'employees working in the Secretariat of M. P. Government.
-(ii) 'Ch~irman, Vice-Chairman, President, Vice-President, Managing Director, by whatever name called of a local body or of a Public Undertaking, as the Case.may be.
-(iii) Presiding. officer or Member of the Board of Revenue or a State Tribunal.
-(iv) Secretary, Deputy Secretary or Under Secretary. of Public Service Commissi<m· 4 High Court.. All officers and employees working i~·the. o~ce. of GC the Registrar of.the High Court, mcludmg or Magistrate and belonging to the State Judicial Service. 5 Speaker of VidhanSabha " Officers orand above the level of Under Secre~ tary working in-t-he:Secretariat of the M. p. Vidhan Sabha. 6 &ecretary Vidhall Sabha All.officers and employees of the Vidhan Sabha Secretariat other than those mentioned at serial No. S. ,-~---... '.
-(1) (2) If .n 7 L')kayukt All Offi::~,5and elllJ!oyecs 'Jf t:le c;Jicc of L~ka-Ie yukt and Up-L'Jkayukt. U 8 Chairma!l, Pclb\ic ~;;rvice All officers and employeeS of the oJIice of Public Commission. S·~rvice Commission other than those men-tioned at Serial No. 3 (iv). a 9 Commissioner of the DiviJ:on III All persons not covered by any other entry of ., which the offence is committed. this tDb. le. - " t NOTE.-(l) In cases in which oJlicers of various levels are involved in an offence un-t der the Act, t11esanction/permission shdl be granted by the officer or auth-rity competcnt to accord ~JUchsanction in respect of the highest level officer
-(2) h respect of a'1Y perso'l (including a CO'l.tractor) who is involved in an offence u1der this Act in aS30ciatiOll with any officer or person mentioned in column
-(3) the s:lnction/p::rmission shall be graJited by the officer or authority camp::-tent to accord such sanction in respect of such officer or perSon in accor-dance with the above table.
-(3) District level officer means, an officer in-charge of a district and includes an officer in-Charge of a division in the case of Public Works Dep:l.ftmen.t, Irrig'1.tion De er. p'lftment, Public Health Engineering Department and Forest Deplftment
-2. Government of Madhya Pradesh, Home DepJ.rtment's X-S~ctioi Notificltion No. 7027-10894-82-x-I, dated 25th Novembel' 1982, is hereby rescinded. By order and in the name of the Governor of Madhya Pradesh· he R. L. VARSHNEY, Dy. Secoy, ;e-ver ..lic :he ier of GCPB -308 -SLMP -29-7-88 -50U. iug jge ate )ha at
 

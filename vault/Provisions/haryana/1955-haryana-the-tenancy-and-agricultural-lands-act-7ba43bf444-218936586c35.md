@@ -284,10 +284,6 @@ Provided that the Commissioner may entertain the appeal after the expiry of the 
 (d) issue of commission; be a civil court within the meaning of sections 480 and 1898).
 42. If, during the course of any proceedings under penalty for this Act, any person makes a declaration or a state- making= false punishable with imprisonment which may extend to six months, or with fine which may extend to one thousand rupees, or with both.
 
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 84]]
-
 ## Provision 43
 
 43. (1) Any person who is in wrongful ‘or un- Summaty evic-authoris ed possessi:o n of any land— on and fine.

@@ -11,43 +11,6 @@ Original: [[Statutes/kerala/1956-kerala-the-travancore-cochin-insolvency-act-0d1
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
-
-3. T1.—Insolvency jurisdiction.
-4. Power of Court to decide all questions arising in insolvency.
-5. General powers of Courts.
-PART IT. PROCEEDINGS FROM ACT OF INSOLVENCY TO DISCHARGE. ACT OF INSOLVENCY.
-6. Acts of insolvency. Petition.
-7. Petition and adjudication.
-8. Exemption of corporation etc., from insolvency pro ceedings.
-9. Conditions on which creditor may petition.
-10. Conditions on which debtor may petition.
-11. Court to which petition shall be presented.
-12. Verification of petition.
-13. Contents of petition.
-14. Withdrawal of petitions.
-15. Consolidation of petitions.
-16. Power to charge carriage of proceedings.
-17. Continuance of proceedings on death of debtor.
-18. Procedure for admission of petition.
-19. Procedure on admission of petition.
-20. Appointment of interim receiver.
-21. Interim proceedings against debtor.
-22. Duties of debtors.
-23. Release of debtors.
-24. Procedure at hearing.
-25. Dismissal of petitions.
-26. Award of compensation. 14 ORDER OF ADJUDICATION.
-27. Order of adjudication.
-28. Effect of an order of adjudication.
-29. Insolvent's property to comprise certain capacity.
-30. Stay of pendmg proceedings. . PublicatiOn of order of adJudication. PROCEEDINGS CONSEQUENT ON ORDER OF ADJUDICATION.
-32. Protection order.
-33. Power to arrest after adjudication.
-34. Schedule of creditors.
-35. Debts provable under the Act. ANNULMENT OF ADJUDICATION.
-36. Power to annul adjudication of insolvency.
-
 ## Provision 37
 
 37. v I.—Power to cancel one of concurrent orders of adjudi-cation.
@@ -108,6 +71,9 @@ Preamble. Whereas it is expedient to consolidate and amend the law relating to i
 
 1. 1.,j(-. - L ~.—Short title, extent and cW1tmencement.-(1) This Act may be called th,.. _ _ _- ~ l!lSQlYenrv...r"---'--!~ ~ ~-~~
 (3) It shall come into force on,such date as the Govern-ft. ment may, by notification in the Gazette, appoint.
+
+## Provision 2
+
 2. Definitions.- ( 1) In this Act, unless the context other wise requires,
 (a) "Collector" means the Chief Officer in charge of the revenue administration of the district and includes an acting or officiating Collector and also any officer appointed by the Government to exercise the functions of the Collector;
 (b) "creditor" includes a decree-holder, "debt" includes a judgment-debt, and "debtor" includes a judgment-debtor;
@@ -117,11 +83,18 @@ Preamble. Whereas it is expedient to consolidate and amend the law relating to i
 (f) "secured creditor" means a person holding a mort gage, charge or hen on the property of the debtor or any part thereof as a security for a debt due to him from the debtor; 00 --rransfer of property" inchides-a- transfer of any interest in property and the creation of any charge upon pro perty. r• 1ft. 11
 (2) Words and expressions used in this Act and defined in the Code of Civil Procedure, 1908, and not hereinbefore defined shall have the same meanings as those respectively attributed to them by the said Code. _
 PART I. CONSTITUTION AND POWERS <' COURT.
-3. Insolvency JUTUJdictiort.-The District Courts shall be the Courts having jurisdiction under this Act:
-Provided that the Government may, by notification in the Gazette, mvest any Court subordinate to a District Co~rt with jurisdiction in any class of cases, and any Court so mvested shall withm the local hmits of its jurisdiction have concurrent jurisdiction with the District Court under this Act.
+
+## Provision 4
+
 4. Power of Court to decide all questions aristng in insol vency.-{!) Subject to the provisions of this Act, the Court shall have full power to decide all questions whether of title or priority, or of any nature whatsoever, and whether involving matters of law or of fact, which may arise in any case of insol vency coming within the cognizance of the Court, or which the Court may deem it expedient or necessary to decide for the purpose of doing complete justice or making a complete distri bution of property in any such case. ( ) Subject to the provisions of this Act and notwith standing anything contained in any other law for the time being in force, every such decision shall be final and binding for all purposes as between, on the one hand, the debtor and the deb tor's estate and, on the other hand, all claimants against' him or it and all persons claiming through or under them or any of them. ( 3) Where the Court does not deem it expedient or neces sary to decide any question of the nature referred to in sub section ( 1), but has reason to believe that the debtor has a saleable interest in any property, the Co,urt may without further inquiry sell such interest in such manner and subject to such conditions as it may think fit.
+
+## Provision 5
+
 5. General powers of Courts.-(1) Subject to the provisions of this Act, the Court, in regard to proceedings under this Act, shall have the same powers and shall follow the same proce dure as it has and follows in the exercise of original civil jurisdiction. ( ) Subject as aforesaid, the High Court and the District Courts, in regard to proceedings under this Act in Courts sub ordinate to them, shall have the same powers and shall follow the same procedure as they respectively have and follow in regard to civil suits.
 PART II. Act of Insolvency.
+
+## Provision 6
+
 6. Acts of insolvency.-A debtor commits an act of insol vency in each of the following cases, namely;-
 (a) if he makes a transfer of all or substant!ally al~ his property to a third person for the benefit of his creditors generally;
 (b) if he makes a transfer of his property or of any part thereof with intent to defeat or delay his creditors;
@@ -132,18 +105,33 @@ PART II. Act of Insolvency.
 (f) if he petitions to be adjudged an insolvent under the provisions of this Act;
 (g) if he gives notice to any of his creditors that he has suspended, or that he is about to suspend, payment of his debts; or 'h) 1f he is imprisoned in execution of the decree of any Court for the payment of money.
 Explanation.-For the purposes of this section the act of an agent may be the act of the principal. Petition.
+
+## Provision 7
+
 7. Petttion and adjudicatwn.-SubJect to the conditions specified in this Act, If a debtor commits an act of insolvency, an msolvency petitiOn may be presented either by a creditor or by the debtor, and the Court may on such petition make an order (hereinafter called an order of adjudlCation) adjudging him an msolvent. E~;planation.-The presentation of a petition by the debtor shall be deemed an act of Insolvency withm the meaning of this section, and on such petitiOn the Court may make an order of adjudication. . 8. Exe111:ptwn of corpo_r~twn etc. from insolvency proceed mgs.-N? msolven~y petition sh~ll.be presented against any corporation or agamst any associatiOn or company registered under any enactment for the time being in force.
+
+## Provision 9
+
 9. Conditions on which creditor may petition.-~~) A cr~di~ tor shall not be entitled to present an insolvency petition agamst a debtor unless-
 (a) the debt owmg by the debtor to the creditor, or if two or more creditors join in the petltion, the aggregate amount of debts owing to such creditors, amounts to five hundred rupees, and
 (b) the debt is a liquidated sum payable either nnmedi ately or at some eertain future time, and
 (c) the act of insolvency on which the petition is grounded has occurred withm three months before the presen tation of the petition:
 Provided that where the said period of three months refer red to in clause (c) expires on a day when the Court is closed, the insolvency petition may be presented on the day on which the Court reopens. ( ) If the petitioning creditor is a secured creditor he shall in his petition either state that he is willing to relinquish his security for the benefit of the creditors in the event of the debtor being adjudged insolvent, or give an estimate of the value of the security. In the latter caRe, he may be admitted as a petitioning creditor to the extent of the balance of the debt due to him after deducting the value so estimated in the same way as if he were an unsecured creditor.
+
+## Provision 10
+
 10. Conditions on which debtor may petttion.-(1) A debtor shall not be entitled to present an insolvency petition, unless he is unable to pay his debts; and
 (a) his debts amount to five hundred rupees; or
 (b) he is under arrest or imprisonment in execution of the decree of any Court for the payment of money; or
 (c) an order of attachment in execution of such a decree has been made, and is subsisting, against his property. ( ) A debtor in respect of whom an order of adjudication made under this Act has been annulled, owing to his failure to apply, or to prosecute an application for Ms discharge, shall not be entitled to present an insolvency petition without the leave of the Court by which the order of adjudication was annulled. Such Court shall not grant leave unless it is satis fied either that the debtor was prevented by any reasonable cause from presenting or prosecuting his appli.cation, as the case may be or that the petition is founded on facts substan tially different from those contained in the petition on which the order of adjudication was made.
+
+## Provision 11
+
 11. Court to which petition shall be presented.-Every in S?lv~ncy petition. shall ~ presented to a Court having juris diction under this Act m any local area in which the debtor ordina~ily re.sides or carries on business, or personally works ~or gam, or If he has been arrested or imprisoned, where he is m custody: io
 Provided that no objection as to the place of presentment shall be allowed by any Court m the exercise of appellate or revisional jurisdiction unless such objection was taken in the Court by which the petition was heard at the earliest possible opportunity, and unless there has been a consequent failure of justice. be in writing and shall be signed and verified in the manner prescribed by the Code of Civil Procedure,, for signing and verifymg plaints.
+
+## Provision 13
+
 13. Contents of petition.-( ) Every insolvency petition presented by a debtor shall contam the following particulars namely:-
 (a) a statement that the debtor 1s unable to pay his debts;
 (b) the place where he ordinarily resides or carries on business or personally works for gain, or if he has been arrested or imprisoned, the place where he 1s in custody;
@@ -155,19 +143,46 @@ Provided that no objection as to the place of presentment shall be allowed by an
 (2) Every insolvency petition. presented by.a creditor or creditors shall set forth the particulars regardmg the debtor specified in clause (b) of sub-section ( 1) and shall also specify
 (a) the act of insolvency committed by such debtor together with the date of its commission; and
 (b) the amount and particulars of his or their pecuniary claim or claims against such debtor.
+
+## Provision 14
+
 14. Withdrawal of petitwns.-No petition, whether pre sented by a debtor or by a creditor, shall be withdrawn without the leave of the Court.
+
+## Provision 15
+
 15. Consol~dation of petitions.-Where two or more insol vency petitions are presented agamst the same debtor, or where separate petitions are presented against joint debtors, the Court may consolidate the proceedings or any of them, on such terms as the Court thinks fit.
+
+## Provision 16
+
 16. Power to charge carriage of proceedings.-Where the petitioner does not proceed with due diligence on his petition, the Court may substitute as petitioner any other creditor to whom the debtor may be indebted in the amount required by this Act in the case of a petitioning creditor.
+
+## Provision 17
+
 17. Continuance of proceedtngs on death of debtor.-If a debtor by or against whom an insolvency petition has been presented dies, the proceedings in the matter shall, unless the Court otherwise orders, be continued so far as may be necessary for the relialisation and distribution of the property of the debtor.
+
+## Provision 18
+
 18. Procedure for admission of petition.-The procedure laid down in the Code of Civil Procedure, 1908, with respect to the admission of plaints, shall, so far as it is applicable, be followed in the case of insolvency petitions. ,19. Procedure on admission of petition.-(1) Where an in solvency petition is admitted, the Court shall make an order fixing a date hearing the petition.
 (2) Notice of the order under sub-section (1) shall be given to creditors in such manner as may be prescribed.
 (3) Where the debtor is not the petitioner, notice of the order under sub-section (1) shall be served on him in the manner provided for the service of summons.
+
+## Provision 20
+
 20. Appointment of interim receiver.-The Court when mak ing an order admitting the petition may, and where the debtor is the petitioner ordinarily shall, appoint an interim receiver of the property of the debtor or of any part thereof, and may direct him to take immediate possession thereof or of any part thereof, and the interim receiver shall thereupon have such of the powers conferable on a receiver appointed under the Code of Civil Procedure, 1908, as the Court may direct. If an interim receiver is not so appointed, the Court may make such appointment at any subsequent time before adjudication and the provisions of this section shall apply accordingly. ' 22
+
+## Provision 21
+
 21. Interim proceedings agatnst debtor.-At the time of making an order admittmg the petitiOn or at any subsequent time before adjudicatiOn the Court may either of its own motion or on the applicatiOn of any creditor make one or more of the following orders, namely:-( 1) orders the debtor to give reasonable security for his appearance until final orders are made upon the petition, and direct that, in default of giving such security, he shall be detain ed m the civil prison;
 (2) order the attachment by actual seizure of the whole or any part of the property in the possession or under the control of the debtor, other than such particulars (not being his books of account) as are exempted by the Code of Civil Procedure, 1908, or by any other enactment for the time being in force from liability to attachment and sale in execution of a decree;
 (3) order a warrant to issue with or without bail for the arrest of the debtor and direct either that he be' detained in the civil prison until the disposal of the petition, or that he be released on such terms as to security as may be reasonable and necessary:
 Provided that an order under clause (2) or clause (3) shall not be made unless the Court is satisfied that the debtor, with intent to defeat or delay his creditors or to avoid any process of the Court,-( i) has absconded or has departed from the local limits of the jurisdiction of the Court, or is about to abscond or to depart from such limits, or is remaining outside them, or ( ii) has failed to disclose or has concealed, destroyed, transferred or removed from such limits, or is about to con ceal, destroy, transfer or remove from such limits, any docu ments likely to be of use to his creditors in the course of the hearing, or any part of his property other than such particulars as aforesaid.
+
+## Provision 22
+
 22. Duties of debtors.-The debtor shall on the making of an order admitting the petition produce all books of account, and shall at any time thereafter give such inventories of his property, and such lists of his creditors and debtors and of the debts due to and from them, respectively, submit to such exami nation in respect of his property or his creditors, attend at such times before the Court or receiver, execute such instru ments, and generally do all such acts and things in relation to :his property as may be required by the Court or receiver, or as may be prescribed.
+
+## Provision 23
+
 23. Release of debtors.-(1) At the time of making an order admitting the petition or at any subsequent time before adjudi cation, the Court may, if the debtor is under arrest or impri sonment in execution of the decree of any Court for the payment of money, order his release on such terms as to security as may be reasonable and necessary. ' 23 The Court may at any time order any person who has ~een released under this section to be re-arrested and recommitted to the custody from which he was released. ( 3) At the time of making any order under this section, the Court shall record in writini its reasons therefor.
 24. Procedure at hearing. (1) On the day fixed ~or the hearing of the petition, or on any subsequent d~y to which the hearing may be adjourned, the Court shall require proof of the following matters, namely:-
 (a) that the creditor or the debtor, as the case may be, is entitled to present the petition:

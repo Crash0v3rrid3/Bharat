@@ -149,11 +149,6 @@ Provided further, unless otherwise specified in this Act—
 CHAPTER II
 TRIBUNAL AND TAXING AUTHORITIES
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 4]]
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 4
 
 4. Taxing Authorities —
@@ -177,10 +172,6 @@ TRIBUNAL AND TAXING AUTHORITIES
 (b) compelling the production of books of accounts and other documents; and
 (c) issuing commissions for the examination of witness.
 (2) Any proceeding under this Act before the Tribunal, or any authority appointed under sub-Section (1) of Section 4 shall be deemed to be a “judicial proceeding” within the meaning of Section 193 and 228 and for the purposes of Section 196 of the Indian Penal Code, 1860 (XLV of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 6
 
@@ -363,10 +354,6 @@ Provided that if part of the goods purchased are utilised otherwise or lost or r
 (10) The methods that are used by a registered dealer in a tax period to determine the extent of availing the Input Tax Credit to which goods are used, or supplied or intended to be used, in the course of making taxable sales, shall be fair and reasonable or as prescribed. In the circumstances if any other methods are used, the prescribed authority may, after giving sufficient reason in writing, reject the method adopted by the registered dealer and calculate the amount of input tax credit after giving the registered dealer concerned an opportunity of being heard.
 (11) The State Government may, by notification in the official gazette, specify any goods or class of dealers that shall not be entitled to full or partial input tax credit.
 1. * The amendments, as made in Jharkhand Value Added Tax Act (Jharkhand Act 05, 2006) and as amended in sub-section (3) and sub-section (4) of section 18, by Jharkhand Act 10, 2015 dated 23 September, 2015, and Jharkhand Act 05, 2016 dated 9 February, 2016, shall be deemed to effective from 23 September, 2015. 2 * The amendments as made in Jharkhand Valu e Added Tax Act (Jharkhand Act 05, 2006) and as amended in clause (ix) of sub-section (8) of section 18, and in sub-section (10) of section 18, and insertion of clause (xviii) in sub-section (8) of section 18, by Jharkhand Act 10, 2015 dated 23 September, 2015, shall deemed to be effective from 23 September, 2015. 3 * The amendments as made in Jharkhand Value Added Tax Act (Jharkhand Act 05, 2006) and a proviso as inserted in clause (iii) of sub-section (4) of section 18, by Jharkhand Act 05, 2016 dated 9 February, 2016, shall be deemed to effective from 23 September, 2015. *(Added vide Noti. No. LG 63/leg dated 09.06.2017) **(deleted vide notification no. LG 13/leg dated 01.02.2018)
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
 
 ## Provision 19
 
@@ -708,8 +695,6 @@ Explanation:- A “person” in this Section includes all officers or authoritie
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
 - [[Provisions/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89#Provision 18]]
 
 ## Provision 50
@@ -742,11 +727,6 @@ Provided that, the amount of tax or penalty, interest or sum forfeited or all of
 (4) The prescribed authority may direct the assessment under Section 36 or 37 of such dealer in respect of the year containing the period covered by the said return to be taken up as early as practicable and adjust the grant of provisional refund against tax due, if any, as a result of that assessment.
 (5) If, on assessment, the provisional refund granted under sub-Section (3) is found to be in excess, then the excess shall be recovered as if it is tax due from the dealer under this Act.
 (6) Interest will be charged on such excess amount at the rate of two percent per month from the date of grant of provisional refund till the date of assessment.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-- [[Provisions/central/1992-the-foreign-trade-development-and-regulation-act-a4cf2e0a96-3c72551bec5b#Provision 5]]
 
 ## Provision 54
 

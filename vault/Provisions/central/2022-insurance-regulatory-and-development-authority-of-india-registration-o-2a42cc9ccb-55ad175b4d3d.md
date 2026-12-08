@@ -19,10 +19,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) at least one among the Chairperson of its Board, its Managing Director and its Chief Executive Officer, shall be Resident Indian Citizens.
 Explanation: For the purpose of this regulation, the expression “Resident Indian Citizen” shall have the same meaning as assigned to it in clause (o) of sub-rule (1) of rule 2 of Indian Insurance Companies (Foreign Investment) Rules, 2015.
 
-**Citation candidates**
-
-- [[Statutes/central/2015-indian-insurance-companies-foreign-investment-rules-2015-f2221ec05d-2f0f9101ea73]]
-
 ## Provision 9
 
 9. Requirements for foreign investment exceeding forty-nine percent In an Indian Insurance Company having foreign investment exceeding forty-nine per cent—
@@ -80,8 +76,4 @@ Provided that the Authority may direct the insurer to continue to service the ex
 INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA (Seal of the Authority)
 CERTIFICATE OF REGISTRATION Registration Number: ….xxx…. This is to certify that (Name of Insurer and address) ……(xxxx)……………………………………. has this day…..(xxx)….been registered in accordance with the provisions of sub section (2A) of section 3 of the Insurance Act, 1938 (4 of 1938) to transact the …….(xxx)……class of business. Given under the seal of the Authority at Hyderabad this….(xx) ….day of…(xxx)…two thousand and ………(xxx)……….. Signature (Competent Authority)
 INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA DEBASISH PANDA, Chairperson ADVT.-III/4/Exty./450/2022-23
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 3]]
 

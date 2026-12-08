@@ -11,6 +11,10 @@ Original: [[Statutes/tamil-nadu/1961-tamil-nadu-the-tamil-nadu-dowry-prohibition
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Jurisdiction of Dowry Prohibition Officer.- The Dowry Prohibition Officer shall exercise jurisdiction and powers under sub -section (1) of section 8 -B of the Act in such area as may be specified by the Government by notification in the Tamil Nadu Government Gazette.
+
 ## Provision 4
 
 4. Procedure for filing complaints.– A complaint may be filed by any aggrieved person or a parent or other relative of, such person or by any Recognised Welfare Institution or Organisation in writing to the Dowry Prohibition Officer, either in person or through a messenger or by post.

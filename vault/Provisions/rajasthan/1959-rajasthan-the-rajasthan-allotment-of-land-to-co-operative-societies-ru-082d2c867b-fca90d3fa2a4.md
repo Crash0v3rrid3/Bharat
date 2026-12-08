@@ -11,12 +11,21 @@ Original: [[Statutes/rajasthan/1959-rajasthan-the-rajasthan-allotment-of-land-to
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) These rules may be called the Rajasthan (Allotment of Land to Co-operative Societies) Rules, 1959.
+(2) They shall extend to the whole of Rajasthan.
+(3) They shall come into force at once.
+
 ## Provision 2
 
 2. Interpretation. – In these rules unless there is anything repugnant in the subject or context,-
 (i) “Co-operative society” means an agriculture co-operative society formed and registered under the Rajasthan Co-operative Societies Act, 1953 (Rajasthan Act IV of 1953) and consisting of not less than ten and not more than thirty landless persons who are residents of the particular village in which the co-operative society is formed or who undertake to reside in the village in which the land allotted to the society under these rules is situated.
 (ii) “Landless person” means a bona fide agriculturist by profession who cultivates or can reasonably be expected to cultivate land personally and who does not hold any land in his own name or in the name of any member of his joint family for cultivation.
 (iii) “Words and expression” defined in the Rajasthan tenancy Act, 1955 (Rajasthan Act. No. 3 of 1955) or in the Rajasthan Land Revenue Act, 1956 (Rajasthan Act No. 15 of 1956) shall, wherever used in these rules, be construed to have the meanings assigned to them by the said Acts.
+
+## Provision 3
+
 3. Allotment of land to co-operative Societies.- Land may, on application to the Tehsildar of the Tehsil, or in the case of land situated in a colony, to the Colonisation Officer concerned, be allotted to a co-operative society at the following scales, namely:-
 (i) If the number of members does not One hundred and fifty acres of exceed ten. unirrigated land.
 (ii) If the number exceed ten but does Two hundred acres of unirrigated not exceed fifteen. land.
@@ -36,6 +45,9 @@ Provided further that for purposes of allotment under this rule such of the memb
 (vi) the Block Development Officer in the case of villages situated in a Development Block. The allotment shall be made in a Majma-e-Am (General meeting) at the Panchayat headquarters. The date of the visit of the Tehsildar and the members of the Advisory Committee shall be notified in the village at least one week in advance. The applications of landless tenants shall be scrutinised in this meeting, at which an officer of the Co-operative Department shall also be present. After such scrutiny, the Tehsildar shall then and there handover the list of persons eligible for allotment to the officer of the Co-operative Department who will register the society then and there.
 1. Substituted by Notfn. No. F. 6(48) Rev.B/60 dt. 07.04.1960.
 2. Substituted by Notfn. No. F. 6(48) Rev.B/60 dt. 18.01.1961. If there is a difference of opinion between the membres of the Advisory Committee and the Tehsildar, the later shall refer the matter to the Collector for his decision.
+
+## Provision 5
+
 5. Conditions of allotment.- The allotment of land under these rules to a cooperative society shall be subject to the following conditions, namely,-
 (1) The allotment shall be on a lease for a period of twenty five years, renewable for a further period of twenty five years at the option of the cooperative Society.
 (2) The allotment shall be subject to payment of rent at the sanctioned rent rates applicable to the land and in the case of land situated in a colony, the premium and betterment levy, if any, shall have to be paid by the cooperative society; and the provisions of the Rajasthan Colonisation Act, 1954 (Rajasthan Act No. XXVII of 1954) and of the Rajasthan Colonisation (General Colony) Conditions, 1955 shall apply.
@@ -49,5 +61,8 @@ Provided that the cooperative society may effect a simple mortgage of the whole 
 (5) The cooperative society shall have to pay to the State Government, the price of the wells and permanent structures, if any existing on the Land, as well as the price of, trees growing on the Land at the rates prescribed for purposes of sections 80 and 81 of the Rajasthan Tenancy Act, 1955, (Rajasthan Act No. 3 of 1955).
 (6) The cooperative society shall not construct any permanent structures or buildings on the allotted land other than a building which comes under the definition of an improvement as defined by clause (19) of section 5 of the Tenancy Act.
 (7) No individual khatedari or Ghair Khatedari rights shall accrue in the allotted land to any member of the cooperative society.
+
+## Provision 6
+
 6. Allotment by Government.- Allotments on lands situated within a distance of 100 yards of a Railway fencing, allotments of lands situated within a radius of 10 miles of Jaipur City, and allotment in excess of the maximum fixed by rule 3, shall require the sanction of the Government for which the Tehsildar shall submit his recommendation in consultation with the Advisory Committee.
 

@@ -60,10 +60,6 @@ REORGANISATION OF THE UNION TERRITORY OF GOA, DAMAN AND DIU
 
 9. Parliamentary constituency of the Union territory of Daman and Diu.—The whole of the Union territory of Daman and Diu shall form one parliamentary constituency to be called the Daman and Diu parliamentary constituency and as soon as may be after the appointed day, election shall be held to the House of the People to elect a representative from that constituency, as if the seat of the member elected to the House of the People from that constituency has become vacant and the provisions of section 149 of the Representation of the People Act, 1951 (43 of 1951) shall, so far as may be, apply in relation to such election.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 149]]
-
 ## Provision 10
 
 10. Parliamentary constituencies.—On and from the appointed day,—
@@ -88,10 +84,6 @@ REORGANISATION OF THE UNION TERRITORY OF GOA, DAMAN AND DIU
 (3) For so long as the provisional Legislative Assembly constituted under this section is in existence,—
 (a) it shall be deemed to be the Legislative Assembly of the State of Goa duly constituted under the Constitution and shall be competent to discharge all the functions of a Legislative Assembly of a State under the Constitution; and
 (b) the members thereof, referred to in clause (a) of sub-section (1), shall be deemed to be the members of the Legislative Assembly of the State of Goa duly elected under the Constitution.
-
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
 
 ## Provision 14
 
@@ -211,10 +203,6 @@ Provided that the Governor of Goa may, after the appointed day, authorise by ord
 (a) declare any expenditure incurred out of the Consolidated Fund of the existing Union territory on any service in respect of any period prior to the appointed day during the financial year 1987-88 or in respect of any earlier financial year in excess of the amount granted for that service and for that year as disclosed in the report referred to in sub-section (1) to have been duly authorised; and
 (b) provide for any action to be taken on any matter arising out of the said reports.
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 33
 
 33. Distribution of revenues.—The President shall, by order, determine the grants-in-aid of the revenues of the State of Goa and the share of that State in the Union duties of excise, estate duty and taxes on income and for that purpose amend thereby the relevant provisions of the Additional Duties of Excise (Goods of Special Importance) Act, 1957 (58 of 1957), the Union Duties of Excise (Distribution) Act, 1979 (24 of 1979), the Estate Duty (Distribution) Act, 1962 (9 of 1962) and the Construction (Distribution of Revenues) Order,1985 in such manner as he thinks fit.
@@ -332,10 +320,6 @@ PROVISIONS AS TO ARRANGEMENTS, CORPORATIONS AND INTER-STATE AGREEMENTS
 
 53. Provision as to co-operative banks.—Notwithstanding anything contained in section 22 of the Banking Regulation Act, 1949 (10 of 1949), where by virtue of the provisions of Part II, a co-operative bank is newly formed on the appointed day or within three months thereof in the State of Goa or the Union territory of Daman and Diu, it may commence and conduct banking business without obtaining a licence under that section from the Reserve Bank of India, until it is granted such a licence or until it is informed by the Reserve Bank of India that such a licence cannot be granted to it:
 Provided that such bank applies to the Reserve Bank of India for such a licence within a period of three months from the date of formation of the Bank.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
 
 ## Provision 54
 

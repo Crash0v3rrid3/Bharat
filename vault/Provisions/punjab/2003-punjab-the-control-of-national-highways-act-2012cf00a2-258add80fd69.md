@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) “vehicle” means a barrow, sledge, plough, drag and any wheeled or tracked conveyance of any description capable of being used on a Highway.
 CHAPTER II ESTABLISHMENT OF HIGHWAY ADMINISTRATIONS AND TRIBUNALS, ETC.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-national-highways-act-ffa8572f82-97ecba4dbfb1#Provision 2]]
-
 ## Provision 3
 
 3. Establishment of Highway Administrations.—(1) The Central Government shall, by notification in the Official Gazette,—
@@ -157,10 +153,6 @@ Provided that an appeal may be admitted after the expiry of the said period of s
 (b) gazetted officer of the State Government; or
 (c) officer of the National Highways Authority of India constituted under section 3 of the National Highways Authority of India Act, 1988 (68 of 1988) or any other authority constituted under any other enactment, equivalent to a gazetted officer of the Central Government or the State Government, to exercise such powers and discharge such functions of the Highway Administration as may be specified in the notification.
 (2) The Highway Administration may specify in the notification under sub-section (1), the limits of the Highway within which or the length of the Highway on which an officer appointed under that sub-section shall exercise the powers and discharge the functions.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-national-highways-authority-of-india-act-bf34d1a3b7-cb3b4066d59d#Provision 3]]
 
 ## Provision 21
 

@@ -39,13 +39,34 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (o) "Tax token" means the tax token granted under sub-section (1) of Section 11.
 (p) "Tax" means the tax imposed under his Act and includes, Motor Vehicles Tax, Additional Motor Vehicles Tax and differential tax or Onetime tax which ever is applicable.
 (q) "Year" means a financial year.
+
+**Citation candidates**
+
+- [[Provisions/jharkhand/2000-jharkhand-the-jharkhand-motor-vehicle-taxation-act-a05b766a2f-98d97e7bd94e#Provision 26]]
+- [[Provisions/jharkhand/2000-jharkhand-the-jharkhand-motor-vehicle-taxation-act-a05b766a2f-98d97e7bd94e#Provision 27]]
+- [[Provisions/jharkhand/2000-jharkhand-the-jharkhand-motor-vehicle-taxation-act-a05b766a2f-98d97e7bd94e#Provision 5]]
+
+## Provision 3
+
 3. Appointment of taxing officers. - The State Government may, by notification appoint any person as Taxing Officer to exercise and perform within such areas may be specified in such notification, the powers and duties conferred and imposed on the Taxing Officer by this Act, or by Rules made thereunder.
+
+## Provision 4
+
 4. Remission for vehicles used solely for agriculture. - Nothing in this Act shall apply to a motor vehicle used solely for the purposes of agriculture.
 Explanation. - A motor vehicle used for transporting agricultural produce shall not for the purpose of this section, be deemed to be used solely for the purpose of agriculture.
+
+## Provision 5
+
 5. Levy of tax. - (1) Subject to other provision of this Act, on and from the date of commencement of this Act, every owner of a registered motor vehicle shall pay tax on such vehicle at the rate specified in Schedule-I. XXX
 (3) The State Government may, by notification from time to time, increase the rate of tax specified in the Schedules:
 Provided that no such increase shall, during any year exceeding fifty percent of the rate of taxes prescribed in the Schedules. New sub-section - 5(4) will be inserted after sub-section-5(3) of section 5 of Jharkhand Motor Vehicles Taxation Act, 2001 as following:-"5(4) In case of vehicle not having certificate of fitness and valid permit tax with penalty will be due from the date of default as if it were for vehicle having valid fitness and permit"(Jharkhand Motor Vehicle Taxation (Amendment) Act 2011 Gazette No.325 Dated 09.05.2011) A new sub- section 5 (5) shall be inserted in section 5 of the Jharkhand Motor Vehicles Taxation Act, 2001 as follows:-" Every owner of the transport vehicles, being more than 12 years old and personalized vehicles being more then 15 years old shall be liable to pay " GREEN TAX" at the rate of 10% on the total payable tax." (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019) Sub- Section 5 (6) in section 5 of the Jharkhand Motor Vehicles Taxation Act, 2001 shall be inserted. Section 5(6):- A rebate at the rate of 25% of total liable tax shall be permissible to all the vehicles which comes under the definition of "Battery operated vehicles under Central Motor Vehicles Rule 1989". (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
+
+## Provision 6
+
 6. Tax payable by a manufacturer or a dealer. - A tax at the annual rate specified in Schedule-Ill in lieu of the rates specified in Schedule-1 shall be paid by a manufacturer of or a dealer in motor vehicles, in respect of the motor vehicles in his possession in the course of his business as such manufacturer or dealer under the authorisation of trade certificate granted under the Central Motor Vehicles Rules, 1989. Replacement of schedule specified under section 6 of Jharkhand Motor Vehicles Taxation Act, 2001. "Schedule- III specified under section 6 of the Jharkhand Motor vehicles Taxation Act, 2001 for payment of tax shall be replaced by new specified schedule-III." (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
+
+## Provision 7
+
 7. Payment of tax. - (1) Onpersonalised vehicles, one time tax for the whole life of the vehicle shall be levied at the time of registration at the rates specified in Schedule-I:
 Provided that the personalised vehicle registered prior to February 1,1992 for which One-time tax has not been paid, shall have to pay One-time tax at the rates prescribed in Schedule-I within 30 days of the expiry of the existing tax token otherwise an interest at the rate of two per cent per month shall be charged on the amount of tax due together with the arrears and penalty, if any calculated up to 30th November, 1993 at the rate of annual tax leviable prior to 1st February, 1992. Proposed schedule I part A will replace schedule I part A in sub-section 1 of section 7 of Jharkhand Motor Vehicles Taxation Act, 2001. (Jharkhand Motor Vehicle Taxation (Amendment) Act 2011 Gazette No.325 Dated
 09. 05.2011) The specified schedule -1 part (A) under sub- section (1) of Section(7) of Jharkhand Motor vehicles taxation Act. 2001 shall be replaced by new specified schedule 1 part (A) "Provided that in case of non-payment of one time - tax within 7 days from the date of commencement of this act or in case of belated payment of one time tax, a simple interest at the rate of 2% per month on due tax shall be charged." (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
@@ -66,30 +87,63 @@ Provided that quarterly tax shall not be collected in respect of transport vehic
 (a) A valid certificate of registration and a valid certificate of insurance in respect of the motor vehicle complying with the provisions of the Motor Vehicles Act, 1988 shall be produced before the taxing officer; and
 (b) It shall be furnished to the taxing officer a declaration in duplicate in the prescribed form with the prescribed particulars specifying the taxing officer from whom the tax token, if any, had been last, obtained and showing that the tax payable against the vehicle has actually been paid. Sub- Section -7 in section 7 of Jharkhand Motor Vehicles Taxation Act, 2001 shall be inserted as follows:-" Sub section -"7" - One Time tax at the time of registration shall be levied at the rate of 4% (Four Percent) of the cost of the tractor excluding GST,
 Provided that one time- Tax at the time of Registration of Trailer of a tractor shall be liable to pay Rs. 5,000/- (Rupees Five Thousand)." (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
+
+## Provision 8
+
 8. Payment of differential tax. - (1) When a motor vehicle, in respect of which tax for any period has been paid is altered during such period or is proposed to be used during such period in such a manner in respect of which a higher rate of tax is payable, the owner of the vehicle, shall pay to the taxing officer a differential tax of a sum which is equal to the difference between the tax already paid and the tax which becomes payable in respect of such vehicle for the period for which the higher rate of tax is payable in consequence of the alteration or the proposed use as the case may be.
 (2) Payment of differential tax under sub-section (1) shall be made within such time and in such manner as may be prescribed.
 Explanation-I. - In determining the differential tax any broken period in a month shall be reckoned as a full month.
 Explanation-II. - A motor vehicle shall be deemed to have been altered if there is a change in the manner of its actual use irrespective of the facts as to whether such alteration has not been taken notice by the Registering Authority under Section 52 of the Motor Vehicles Act, 1988.
+
+## Provision 9
+
 9. Tax where to be paid. - (1) For newly registered vehicles, the tax shall be paid to the taxing officer in whose jurisdiction or the place of registration falls. The following proviso shall be inserted in sub- section 1 of section 9 of Jharkhand Motor Vehicles Taxation Act, 2001:-"Provided that the computerized Token issued under - "E- payment scheme launched by the State Government for the payment of road tax paid by the owner of the vehicle in proper manner through debit card/ credit card/ internet banking etc. shall be treated as a valid Tax-Token under the Act, Signature of the taxiing officer shall not be required on such tax token. Similarly tax token issued through "VAHAN" software shall not require the signature of the taxing officer" (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
 (2) For the vehicles which are already registered on or before the date of commencement of this Act, the tax shall be continued to be paid to the taxing officer to whom the tax was last paid just before the commencement of this Act.
 (3) If an owner of a vehicle other than a personalised vehicle changes his place of business or residence and his new place of residence or business falls within the jurisdiction of an other taxing officer, he can (a) either continue to pay the tax at the place where the previously paid tax, or (b) start the payment of the tax to the other taxing officer in whose jurisdiction his new residence or place of business falls:
 Provided that the new taxing officer shall not accept the payment of tax till the owner presents before him a "No objection Certificate" from the previous taxing officer in the manner and the form prescribed.
+
+## Provision 10
+
 10. Rebate on payment of tax paid in advance. - A rebate of 5% on the annual tax payable in respect of transport vehicles shall be allowed if such annual tax is paid in advance.
+
+## Provision 11
+
 11. Grant of tax token and receipt of payment of tax. - (1) The taxing officer shall grant a receipt and a tax token in the prescribed form in the prescribed manner to every person who pays motor vehicle tax or additional motor vehicle tax under Section 7 or differential tax under Section 8 in respect of any motor vehicle.
 (2) The taxing officer shall endorse the particulars of tax paid in the certificate of registration granted in respect of the vehicle under the Motor Vehicles Act, 1988.
+
+## Provision 12
+
 12. Refusal of acceptance of tax. - Subject to other provisions of this Act, the taxing officer shall not accept the tax or penalty, if any, in respect of a motor vehicle for the current period unless the arrears of taxes and penalties due in respect of the vehicle have been fully paid or settled. " Provided that in case of outstanding amount arrears of tax and penalty Rs. 50,000/- (Fifty Thousand) for goods and passenger vehicles Rs. 10,000/- (Ten Thousand) for three wheelers and Rs. 25000/- (Rs. Twenty Five Thousand ) for light motor vehicles an authority not below the rank of Transport commissioner or an officer authorized by him may order to accept such outstanding amount with current tax in monthly installment, preferably within two months after receipt of application which shall not in any case be more than four installments and in such case a provisional tax token may be issued by the taxing authority". (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
+
+## Provision 13
+
 13. Liability of successor to pay arrears. - (1) If the tax payable in respect of any motor vehicle remains unpaid by any person liable for payment thereof and such person before having paid the tax has transferred the ownership of such vehicle or has ceased to be in possession or control of such vehicle, the person to whom the ownership of the vehicle has been transferred or the person who has come in possession or control of such vehicle shall be liable to pay the said tax;
 (2) Nothing contained in this section shall be deemed to affect the liability of the person who has transferred the ownership or has ceased to be in possession or control of such vehicle, for payment of the said tax.
+
+## Provision 14
+
 14. Transport vehicles registered outside Jharkhand not to be used or kept for use unless tax paid. - Notwithstanding anything contained in Section 7, no transport vehicle under a permit granted by a competent transport authority of any other State under the provisions of Motor Vehicles Act, 1988 (Act no. 59 of 1988) shall be used or kept for use in Bihar unless there has been paid in respect thereof, tax calculated at the appropriate rate specified: In Schedule-I and additional motor vehicle tax as specified in Schedule-li for the entire period for which the permit is valid in the State of Jharkhand:
 Provided that motor vehicles plying in Jharkhand, under permits granted by appropriate Transport Authorities of such States as have agreed on reciprocal basis to exempt motor vehicles plying in those States under permit granted by competent Transport Authorities of this State, shall not be required to pay any tax under this section other than the additional motor vehicles tax:
 Provided further that the permit holders opting for the State of Jharkhand under the National Permit Scheme, granted by a competent transport authority of other State under sub-section (12) of Section 88 of the Motor Vehicles Act, 1988 shall be required to pay in respect thereof a sum to be fixed by the State Government as composite fee in lieu of the tax and additional tax on an annual basis in advance by bank draft or by other means prescribed to the officer authorised by such State Government in this behalf. Insertion of new proviso in section 14 of Jharkhand Motor Vehicles Taxation Act, 2001. Two new proviso will be inserted in section 14 of Jharkhand Motor Vehicles Taxation Act, 2001 as following:-" Provided that such motor vehicles which are registered in other States and being plied in the State of Jharkhand by owner of the vehicles, if they are found without valid tax payment/permit then period of operation for these vehicles will be deemed to be minimum of seventeen weeks prior to the date of being found (even if the vehicle has plied for a lesser period) and for such vehicles rates will be as given in sub-section 5 (read with section-14) of section - 7 of this Act for a minimum period of seventeen weeks." " Provided that motor vehicles found after expiry of valid temporary permit, amount due will be calculated for minimum of one week and maximum of one month after the expiry of temporary permit." (Jharkhand Motor Vehicle Taxation (Amendment) Act 2011 Gazette No.325 Dated
 09. 05.2011)
+
+## Provision 15
+
 15. Power of the State Government to exempt certain motor vehicles from payment of the tax. - (1) The State Government may, by notification make an exemption, reduction in the rate or other modification in regard to the tax payable in respect of any motor vehicle or class of motor vehicles.
+
+## Provision 16
+
 16. Grant of exemption token. - The Taxing Officer shall, in respect of motor vehicles which have been exempted from payment of tax under Section 15, grant an exemption token in the prescribed form.
+
+## Provision 17
+
 17. Prior intimation of a temporary discontinuance of use of a vehicle. - (1) Whenever any motor vehicle becomes incapable of use due to disability caused by mechanical breakdown or litigation or natural calamities or compelling personal reasons or due to other causes prescribed by State Government for any period more than a month, the owner shall, on or before the date of expiry of the term for which the tax has been paid, furnish to the taxing officer an undertaking duly signed and verified in the prescribed form and specifying the period aforesaid and the place where the motor vehicle is to be kept alongwith the current registration certificate, fitness certificate, and tax token, and such other particulars as may be prescribed and shall from time to time by furnishing, further undertaking give prior intimation to the concerned taxing officer of the extension, if any, of the said period and the changes, if any of the place where the motor vehicle shall be kept. The owner shall also surrender the permit of the vehicle to the Transport Authority which has granted permit to it with intimation to the Taxing Officer:
 Provided that no such undertaking shall relate to a period exceeding six months at a time.
 (2) If at any time during the period covered by an undertaking as aforesaid the motor vehicle is found being used or is kept at place in contravention of any such undertaking such vehicle shall for the purpose of this Act, be deemed to have been used through the said period without payment of tax.
 (3) In the absence of any undertaking delivered under sub-section (1) every motor vehicle liable to pay tax under this Act shall be deemed to have been used or kept for use within the State.
+
+## Provision 18
+
 18. Refund of tax. - (1) When any person has paid tax in respect of a motor vehicle, he shall be entitled to a refund in the following circumstances. -
 (a) Where an undertaking has been delivered under sub-section (1) of Section 17 in respect of such motor vehicle, which has not, in the opinion of taxing officer after due enquiry as prescribed, been found to be false, by the time the application for a refund is made, and the period specified in the said undertaking comprises any period for which tax has been paid in respect of such vehicle for each calendar month of the period for tax has been paid and which remained unexpired on the date of delivery of the said undertaking of an amount equal to one twelfth of the annual tax payable on such vehicle,
 (b) Where excess tax has been paid for any period due to over assessment made by the taxing officer or otherwise, the amount paid in excess of the amount payable, and
@@ -98,24 +152,54 @@ Provided that no such refund shall be made unless the person claiming the refund
 Provided further that the Taxing Officer will be competent to sanction such refunds upto a limit prescribed and in a case of excess amount refer the matter to the State Transport Commissioner or to any officer authorised by the State Government.
 (2) Any amount due to be refunded under clause (a) or clause (b) of subsection (1) may, at the option of the applicant be adjusted towards the tax due for any subsequent period:
 Provided that, if any, tax or penalty due from the applicant in respect of any previous period remains outstanding, the amount to be refunded shall be adjusted first towards the outstanding dues and the balance, if any, shall be refunded.
+
+## Provision 19
+
 19. Exemption and write off taxes. - If an undertaking has been delivered under sub-section (1) of Section 17 in respect of a Motor Vehicle and the period specified in the said undertaking comprises of any period for which tax has not been paid, the owner of a vehicle shall file an application alongwith necessary papers before the taxing officer on or before the date the tax was last paid, and the taxing officer shall conduct due enquiry as prescribed and if the undertaking has not been found false till the expiry of period for which exemption of payment for tax is claimed, he shall after being satisfied disposed of the claim in the prescribed manner:
 Provided that the taxing officer shall be competent to write off the arrears of the tax upto a maximum amount which may be prescribed by the State Government in case the arrears exceed the prescribed amount he may refer the matter alongwith necessary records, to the State Transport Commissioner or to any officer authorised by the State Government.
+
+## Provision 20
+
 20. Display of tax token. - No motor vehicle shall be used or kept for use within the State unless the valid tax token issued under Section 11 in respect of the said vehicle has been obtained and such token is displayed on the vehicle in the prescribed manner.
+
+## Provision 21
+
 21. Recovery of tax, penalty or fine as arrears of land revenue. -Replacement of section 21 by sub-section 21(a) and 21(b) New sub-section 21(a) and 21(b) will replace section 21 as following:-"21(a) Arrear Tax or Penalty will be recovered as per the process of recovery of land revenue. Motor vehicle or part-thereof having arrear of tax or penalty can be sold or auctioned irrespective of whether that vehicle is within or outof control of the person responsible for payment of arrear tax and penalty." "21(b)Every owner of vehicle (commercial or private) paying annual taxwill be required to give the details of his Bank Account and a Certificate of being in good financial condition from concerned bank with the application for registration or permit for such vehicles, in the case of default in tax payment the vehicle may be seized by registering authority or collecting authority.(Jharkhand Motor Vehicle Taxation (Amendment) Act 2011 Gazette No.325 Dated 09.05.2011)
+
+## Provision 22
+
 22. Search and seizure. - (1) Any taxing officer, or any officer of the Motor Vehicles Department not below the rank of Inspector of Motor Vehicle or any other officer specially authorised by the State Transport Commissioner in this behalf may-
 (a) enter at any time between sunrise and sunset any building or premises where he has reason to believe that a motor vehicle is kept; or
 (b) require the driver of any motor vehicle in any public place to stop such vehicle and cause it to remain stationary so long as may reasonably be necessary for the purpose of satisfying himself that the amount of tax in respect of such vehicles has been paid and the tax token has been obtained.
 (2) If the tax or penalty or both tax and penalty has not been paid in accordance with the provision of this Act the officer may, while proceeding under sub-section (1) seize the motor vehicles and detain it till the tax is paid and on such seizure the said officer shall take such step as he may consider proper for the temporary safe custody of the vehicle, and the owner, the person in-charge or the driver thereof shall be bound to comply with the order and directions as the said officer may in respect of the movement of such vehicle, issue for giving effect to such seizure:
 Provided that no such seizure shall be made and vehicle shall be retained in custody except in such manner and under such circumstances and subject to such conditions as may be prescribed by the State Government having regard to the reasonable convenience and facility of transport of the passengers and goods, if any. Insertion of sub-section 22(3) after sub-section 22(2) of section 22 of Jharkhand Motor Vehicles Taxation Act, 2001. "22(3) seized vehicles having tax or penalty arrear will be released only after certificate of having paid all the penalty and taxes is produced by the owner of the vehicle. (Jharkhand Motor Vehicle Taxation (Amendment) Act 2011 Gazette No.325 Dated 09.05.2011)
+
+## Provision 23
+
 23. Liability to pay penalty for non-payment of tax in time. - If the tax payable in respect of a vehicle other than personalised vehicle has not been paid during prescribed period, the person liable to pay such tax shall pay, together with arrears to tax, a penalty at the rate prescribed by the State Government.
+
+## Provision 24
+
 24. Restriction on use of motor vehicle in certain cases. - Any person liable to pay tax under this Act shall not use or allow the use of any motor vehicle where he has reason to believe that the tax token, tax receipt or permit have been forged, tampered or fraudulently obtained.
+
+## Provision 25
+
 25. Permits to be invalid in case of non-payment of tax within the prescribed period. - Notwithstanding anything contained in Motor Vehicles Act, 1988 (Act 59 of 1988), if the tax due in respect of a transport vehicle is not paid within the prescribed period, the permit shall be invalid from the date of expiry of the prescribed period till the tax is actually paid.
+
+## Provision 26
+
 26. Appeal. - (1) Any person aggrieved by any order or direction of the Taxing Officer or by seizure under sub-section (2) of Section 32 may, within the prescribed time and in the prescribed manner, prefer an appeal to prescribed authority on payment of such fees, as may be prescribed.
 (2) Every appeal shall be heard and disposed of in the prescribed manner
 (3) Every decision on such appeal shall, subject to provisions of Section 27, shall be final and shall not be called in question in any court of law.
 (4) The Appellate Authority may on his own motion call for the record of any case in which an order has been passed or a direction has been given by the Taxing Officer, or which relates to seizure or release of the vehicle under Section 22 and may pass such order in relation to the case as it deems fit if it finds that the order in question was without jurisdiction or illegal.
+
+## Provision 27
+
 27. Revision. - Any person aggrieved by any order of the Appellate Authority passed under Section 26 may, within prescribed time from the date of the order and in the prescribed manner on payment of prescribed fees apply to the prescribed authority praying for a revision of such order on the ground that the decision is not in conformity with law and the said Revisional Authority may pass such order as it may deem fit:
 Provided that the Revisional Authority shall not pass an order under this section prejudicial to any person without giving him a reasonable opportunity of being heard.
+
+## Provision 28
+
 28. Penalties. - (1) (a) Whoever uses a motor vehicle or keeps a motor vehicle for use without having paid tax or additional tax or differential tax in respect of such vehicle shall be punished with fine, not exceeding in the case of the first offence twice and in the case of a second or any subsequent offence three times the amount of annual tax payable for the motor vehicle in respect of which offence is committed.
 (b) Whoever intentionally delivers in respect of a motor vehicle any declaration or undertaking wherein the particulars required by or under this Act, is falsely given or incorrectly stated, shall, on conviction be punished with fine not exceeding for the first offence, twice and for every subsequent offence three times the amount of annual tax payable for the vehicle in respect of which the offence is committed.
 (2) Whoever not being a person liable to pay tax drives a motor vehicle knowing of having reasons to believe that the tax payable in respect of such vehicle has not been paid shall, on conviction, be punished for the first offence with fine which may extend to Rs. 300/- and for every subsequent offence with fine which may extend to Rs. 500/-.
@@ -123,8 +207,17 @@ Provided that the Revisional Authority shall not pass an order under this sectio
 (4) Any person who has claimed refund or exemption of tax on the basis of an undertaking given under Section 17 or 18 which is found to be misrepresentation of facts or fraud, shall, on conviction be punished for the first offence with a fine which may extend to the amount claimed for refund or exemption and for every subsequent offence four times the amount claimed for refund or exemption.
 (5) Any person who contravenes the provisions of Section 24 shall, be liable for punishment of a simple imprisonment which may extend to six months or to fine which may extend to Rs. 1,000/- or with both and the vehicle shall also be forfeited to the State Government.
 (6) Whoever contravene any of the provisions of this Act or the Rules made hereunder shall, if no specific penalty has been prescribed for the offence in the preceding sub-section, be punished with fine which may extend uptoRs. 500/- and in the event of such person having been previously convicted of any offence under this Act or in the Rules made thereunder, with a fine which may extend uptoRs. 1,000/-.
+
+## Provision 29
+
 29. Compounding of offence. - Where any person is accused of an offence under Section 28 except of an offence under sub-section (5) of Section 28, shall be lawful for him to pay to the prescribed officer by way of compounding for such offence, a sum of money as may be prescribed together with the amount of tax and penalty, if any, which may be due from him and such compounding shall have the effect of an acquittal and no further proceedings shall be taken against such person in respect of such offence.
+
+## Provision 30
+
 30. Bar of jurisdiction. - The liability of a person to pay the tax shall not be questioned or determined in any manner by any authority other than that as provided in this Act or in the Rules made thereunder and no prosecution, suit or other proceeding shall lie against any officer of Government for anything done or intended to be done in good faith under this Act.
+
+## Provision 31
+
 31. Power to make Rules. - (1) The State Government may subject to the condition of previous publication, make rules for the purpose of carrying into effect the provisions of this Act.
 (2) In particular and without prejudice to the generality of the foregoing powers such rules may provide for all or any of the following matters, namely-
 (i) To prescribe the form of any declaration, certificate and particulars to be stated therein.
@@ -140,6 +233,9 @@ Provided that the Revisional Authority shall not pass an order under this sectio
 (xi) The forms of "No objection Certificate" under Section 9 and the manner in which such certificate shall be issued.
 (xii) Any matter which is to be or may be prescribed.
 (3) Every such rule made shall be laid as soon as may be after it is made, before each house of the State Legislature while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions and if, before the expiry of the session in which it is so laid or the session immediately following, both houses agree in making any amendment in the rule or both houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be however, any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 32
+
 32. Repeal and savings. - (1) Bihar Motor Vehicles Taxation Ordinance, 1994 (Bihar Ordinance No. 2 of 1994) is hereby repealed.
 (2) Notwithstanding such repeal any notification, rule, regulation, order or notice issued or any appointment of declaration made or exemption granted or any confiscation made or any penalty or fine imposed, any forfeiture, cancellation or any other thing done, or any other action taken under the said Ordinance shall so far as it is not inconsistent with the provisions of this Act, be deemed to have been issued, made granted, done or taken under this Act. Any document referring to any of the provisions of the repealed Ordinance shall be construed as referring to the corresponding provision of this Act as if this Act was in force on the date action was done or taken.
 (3) Any penalty payable under any of the provisions of the repealed Ordinance may be recovered in the order in this Act but without prejudice to any action already taken for recovery of such penalty under the authority of the repealed Ordinance.
@@ -173,11 +269,4 @@ Provided that one time tax payable by such vehicles shall be calculated after de
 (b) Seating capacity not Rs. 550/- Per Rs. 700/- Per Rs. 810/- Per -less than 27 persons Seat Seat Seat and not more than 32 persons
 (c) Seating capacity not Rs. 650/- Per Rs. 820/- Per Rs. 975/- Per -less than 33 persons or Seat Seat Seat more
 (d) Volvo, Mercedes and - - - Rs. 1250/-equivalent buses Per Seat 5 Crane, Poklane and Mechanical digging One time tax at the rate of 7% of the cost of vehicles (Shoval in front and hand the vehicle excluding GST shall be levied for 12 digging device in rear side or otherwise years. installed working machine) generally For further five years 40% of one-time known as J.C.B., Boaring Machine or tax plus 10% green tax shall be levied. digging Machine/vehicles, built by other manufacturers. 6 Trailer (Other than tractor-Trailer)- More One time tax at the rate of 7% of the cost of than 5000 kgs registered laden weight the trailer excluding GST shall be levied. capacity. For further 5 years 40% of one- time tax plus 10 % green tax shall be levied. Schedule-III (See Section-5) Rates of tax to be paid by dealer or manufacturer Sl.No. Description of vehicles in Annual Tax per vehicle under a dealer or possession under a dealer or manufacturer manufacturer 1 Two Wheeler 200/- Two Hundred Per Vehicle 2 Other vehicles 300/- Three Hundred Per Vehicle 3 Chassis and Heavy Motor 400/- Four Hundred Per Vehicle Vehicles (Vide Jharkhand Motor Vehicle Taxation (Amendment) Act 2018 Gazette No. 95 Dated 31.01.2019)
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 43]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 52]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 88]]
 

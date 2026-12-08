@@ -11,6 +11,69 @@ Original: [[Statutes/rajasthan/1951-rajasthan-the-rajasthan-agricultural-pests-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement and extent.- (1) This Act may be called the Rajasthan Agricultural Pests and Diseases Act, 1951.
+(2) It shall come into force on such date* and in such parts of the State of Rajasthan as the State Government may from time to time, by notification in the Official Gazette direct.
+
+## Provision 2
+
+2. Interpretation.- (1) In this Act, unless there is anything repugnant in the subject or context,-
+(i) XXX
+(ii) "Insect pest" means any insect or other invertibrate animal which has been declared to be an insect pest by notification under section 3;
+(iii) "Inspector" means an inspector appointed under section 10;
+(iv) "notified area" means any area specified in the notification issued under section 3 in which a declaration made under the said section shall remain in force;
+(v) "occupier" means the person having for the time being the right of occupation of any land or premises or his authorized agent or any person in actual occupation of the land or premises and includes a local authority having such right of occupation or in such actual occupation;
+(vi) "Plant" includes all agricultural or horticultural crops, trees, bushes or herbs or the seed fruit or any other part thereof which is used for food of man or beast or for any purpose in connection with art or manufacture.
+(vii) "Plant disease" means any fungoid, bacterial virus parasitical or other disease declared to be a plant disease by notification under section 3; and
+(viii) "Prescribed" means prescribed by rules made under this Act.
+(2) X X X
+PART II
+PESTS AND PLANT DISEASES
+3. Power to declare insect pests and plant diseases and direct measures to eradicate or prevent them- Whenever it appears to the State Government that any pest or disease is injurious to plants in any local area and that it is necessary to take measures to eradicate Such pest, or disease or to prevent its introduction, spread or reappearance; the 'State Government, may, by notification in the Official Gazette-
+(i) declare that such pest or disease is an insect pest or plant disease;
+(ii) specify the local area within which and the period during which such declaration shall remain in force;
+(iii) Prohibit or restrict the movement or removal of any plant, earth, soil, manure or other thing from one place to another;
+(iv) direct the carrying out of such preventive or remedical measures, including the destruction of any insect pest or, plant disease of any plants as the 'State Government may deem necessary, in order to, eradicate such pest or disease or to prevent its introduction spread or re-appearance; and
+(v) prescribe the period within which it shall not be lawful to plant within a specified crop, the whole or any portion of the notified area.
+
+## Provision 4
+
+4. Duties of occupier on the issue of a notification under section 3.- (1) On the issue of a notification under section-3, every occupier within the notified area shall be bound to carry out the preventive or remedical measures mentioned in such notification.
+(2) Notwithstanding anything contained in this Act, in the event of a notified area being invaded or in danger of an invasion by locust, the Collector of the District or other officer authorized by him in this behalf may call upon any male person not below the age of fourteen years resident in the district to render all possible assistance in carrying out preventive or remedical measures and in the destruction of locust.
+Provided as follows:—
+(1) no person who is by virtue of old age, illness or physical disability, Incapable of rendering assistance or who lives at a distance of more than five miles from the place where his presence is required, shall be called upon to render any such assistance;
+(2) it shall not be necessary to notify every person individually for his services, and a proclamation by beat of drum or other customary mode shall be deemed sufficient notice to all affected persons residing in that village or locality;
+(3) any person who fails to render the assistance required of him under sub-section (2) shall on, conviction by a Magistrate, be punishable with fine which may extend to fifty-rupees or in default to simple imprisonment for a period not exceeding ten days, and the offence shall be tried summarily as provided in section 260 of the Code of Criminal Procedure, 1898.
+
+## Provision 5
+
+5. Power of inspector to enter upon any land or premises.- Any Inspector may, after giving the prescribed, notice enter upon any land or premises, situated in the notified area within his local jurisdiction, for the purpose of ascertaining-
+(i) Whether there is any insect pest, or plant disease on such land or premises; and
+(ii) Whether the preventive or remedical measures or both, as the case may require, mentioned in the notification issued under section 3, have been carried out.
+
+## Provision 6
+
+6. Notice to occupier to carry out preventive or remedical measures.- (1) If, on the Inspection of any land or premises under section-5, the inspector finds that there is any insect pest, or plant disease on such land or premises and that the preventive or remedical measures mentioned in the notification issued under section 3 have not been carried out, the inspector may, subject to any general or special orders of the State Government call upon the occupier of such land or premises, by notice in writing to carry out such preventive or remedical measures within the time specified in such notice.
+(2) Within seven days from the date of service of such notice on him under sub-section (1), the occupier may prefer an appeal to the Collector, or to such other Officer as the State Government may appoint.
+(3) On receipt of the appeal under sub-section (2) the Collector or other Officer, as the case may be, may extend the time specified in the notice under sub-section (1) and shall after giving the occupier an opportunity of being heard, pass such order on the appeal, as he thinks fit.
+(4) An order passed under sub-section (3) of this section, shall be final and conclusive and shall not be liable to be called in question in any court.
+
+## Provision 7
+
+7. Failure to comply with notice under section 6 and power of Inspector to carry out measures. - (1) if any occupier upon whom a notice has been served under sub-section(1) of section 6 does not comply with such notice within the time specified therein, or, if an appeal has been preferred under sub-section (2) of section 6, does not comply, with the order passed on such appeal, within the time specified in such order the inspector may carry out at the expenses of the occupier, the preventive or remedical measures mentioned in such a notice or order.
+(2) The costs of any preventive or remedical measures carried out under sub-section (1) shall be payable by the occupier and shall be recoverable from him as arrears of land revenue.
+(3) Any such occupier may, within thirty days from the date of the first demand of such costs from him, prefer an appeal to the Collector or to such other Officer, as the Government may appoint in this behalf on ground that–
+(a) the costs include charges for items other than the costs of labour material or use of implements; or
+(b) the charges for labour or material or use of implements are unreasonably high.
+(4) On receipt of the appeal under sub-section (3), the Collector Officer appointed by the State Government shall after giving the occupier an opportunity of being heard, pass such orders thereon, as he thinks fit.
+(5) An order passed under sub-section (4) shall be final and conclusive and shall not be liable to be called in question in any court.
+
+## Provision 8
+
+8. Duty of certain village officers’ to report appearance of insect pests or plant diseases.- (1) If any insect pest, or plant disease appears in any village adjoining a notified area, the Patwari or Lambardar of such village shall forthwith report the fact to such officer as the State Government may appoint in this behalf.
+(2) The Officer aforesaid shall on receipt of such report and after making such further inquiry, as he may deem necessary forward it to the State Government through the Director of Agriculture with his remarks thereon.
+
 ## Provision 9
 
 9. Offences and penalties.– (1) Whoever removes any plant, earth soil, manure or other thing in contravention of the directions, contained in a notification issued under section 3, shall on conviction by a Magistrate be punishable with fine which may extend to Rs 50/- or in default to simple imprisonment for a period not exceeding ten days.
@@ -19,9 +82,18 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 PART III
 GENERAL
 10. Appointments of Inspectors,- The State Government may, by notification in the Official Gazette, appoint persons as inspectors for such local areas, as may be specified in the notification.
+
+## Provision 11
+
 11. Bar of suits or other legal proceedings.- (1) No suit, roproasecution legal proceedings shall lie against the State Government or any officer of the State Government in respect of any thing in good faith done or intended to be done under this Act or for any damage to property caused by any action taken in good faith in carrying out the provisions of this Act.
 (2) No prosecution under this Act shall be commenced without the previous sanction of the Collector or other Officer autorised by the State Government in this behalf nor after three months from the date of the commission of the alleged offence.
+
+## Provision 12
+
 12. Delgation of power.- The powers conferred of the State Government under this Act may, with the exception of the powers under section 13, be delegated by the State Government to any officer.
+
+## Provision 13
+
 13. Rules.- (1) The State Government may from time to time make rules for the purpose of carrying into effect the provisions of this Act.
 (2) In particular and without prejudice to the generally of the foregoing provisions such rules may be made for all or any of the following purposes:-
 (a) the form or manner of giving notice under section 5;

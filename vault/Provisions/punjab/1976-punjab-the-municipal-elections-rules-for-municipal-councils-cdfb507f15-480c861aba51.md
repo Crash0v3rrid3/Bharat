@@ -27,6 +27,9 @@ PUNJAB GIIJVI I (IL ( R A I‘ K (I:><I‘.RAI. .3 .I—__. , Gobindgurh I fl. G
 27. Ralk’o:
 28. Raman ‘ Rampura Phool . Ropar . Snmana .. '1'9é4 ' \L N. of Municipal ,. ‘ . Semiram-~S‘ir_1.1_lml j , Tulwundvl Bin} . T‘urn‘ "Fa-run I 339. :‘V'Zi’x'a:
 SCHEDULE V in Municipal Serial Cdunc'ils,‘ No. Name /? Municipal C > Adflmpur Alwwlfiur . Ammfi Afiauibur Denim": . 13km .Bussi Ljfilthéna Bhud-iu' Dan; ”514153 11. quh bias! . Dhamflum . Dharm‘hm Patchgurh Chm-Ian ..-~~.. .4“... 1“.U_NJABGOVI.Q'AZ-(EXIRAJ. (max. ’,’ 1916'~SAKA N ) Name ‘ Municipal l. Kni‘térpur {. Lchmgnga . Mfifliha . Qudfun nag-N... EL-.._BEI1}9.8_S.-.._.. .. Shnaur 2?.1:2?ShamLCthd.“Huilufl'h-H'
+
+## Provision 29
+
 29. SUjaanfl'. -, " Jh;' J“ Hargobindpur
 SCHEDULE VI Réserva't'ion Baawkalan Eight: . Baihclhaur L 4:1." Barman . B‘éfg‘divh‘l' 3mm . Bhikbiwlnd w...“ ( KR’I‘K E"'th‘gz‘zir”‘I’am‘hayat al‘<l}gn I S flz-w e :of'tho huifiblel: ent)Ru. les.. EmcemfPres‘idénts 'o'r Mum-.9 {as may offILlal’bazattc " ‘Hw PUNJAB.QOVTGALCEXTRA. ,‘A-PRIL _ (VYSK. 551928 25,___2;006 - ' SAKA)
 GOVERNMENTOFPUNJAB - ' DEPARTMENT OF LOCAL

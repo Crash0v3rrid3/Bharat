@@ -35,10 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “special school” means any institution which imparts such primary education as is in the opinion of the State Government suitable for children suffering from any physical or mental defect;
 (l) “specified area” means any area within the jurisdiction of a local authority in which primary education is declared by that authority to be compulsory under section 4.
 
-**Citation candidates**
-
-- [[Statutes/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e]]
-
 ## Provision 3
 
 3. Schemes for primary education.—(1) It shall be the duty of every local authority to provide for compulsory primary education for children ordinarily resident within its jurisdiction, and for this purpose it shall, from time to time, submit to the State Government such proposals in the form of a scheme as it may think fit providing for such compulsory primary education in the whole or any part of the area within its jurisdiction for children of such ages and up to such class or standard as it may decide.

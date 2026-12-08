@@ -72,10 +72,6 @@ Provided that no such office or agency shall be established at any place outside
 Provided that the first managing director shall receive such salary and allowances as the Central Government may fix.
 (4) The term of office of, and the manner of filling casual vacancies among, the directors of the Corporation, other than the director referred to in clause (c) of sub-section (1), and the other terms and conditions of appointment of the directors of the Corporation shall, subject to the provisions of sub-section (3), be such as may be prescribed.
 
-**Citation candidates**
-
-- [[Statutes/central/1962-the-warehousing-corporations-act-3450dcb7cf-f50ab8328600]]
-
 ## Provision 8
 
 8. Disqualification for office of director.—A person shall be disqualified for being appointed as, and for being, a director of the Corporation—

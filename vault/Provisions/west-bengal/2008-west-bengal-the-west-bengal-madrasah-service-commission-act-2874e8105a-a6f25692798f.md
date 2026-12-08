@@ -104,7 +104,3 @@ PART III THE KOLKATA GAZETTE, EXTRAORDINARY OCTOBER 22, 2008 7 The West Bengal M
 (3) The State Government may, at any time after the dissolution of the Commission under sub-section (1), reconstitute the. Commission in accordance with the provisions of this Act. Removal of 22. If any difficulty arises in giving effect to the provisions of this Act, the State Government may take such steps or issue such orders not inconsistent with the provisions of this Act, as the State Government may consider necessary for removal of such difficulties. Cessation of 23. On and from such date when the Commission starts functioning under Committee. section 3 of this Act, the pending and incomplete work of Interim Committee constituted vide Notification No. 94-MD, dated the 21st January, 2008, issued by the State Government shall switch over to the Commission which shall have the power to dispose of the same and the Interim Committee shall cease to exist immediately. By order of the Governor,
 ANINDYA BHATTACHARYYA, Secy.-in-charge to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

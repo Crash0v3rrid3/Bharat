@@ -52,10 +52,6 @@ Provided that no such attachment shall defeat or prejudice any debt for which th
 7. Issue of short term bills.—(1} Subject to the p f “4 section 31 of the Reserve Bank of India Act, 1934, any local a y { to which the Government may by notification in the Gazett d . the provisions of this section, may, with the previous sanction of the “Goer nment, borrow money by means of the issue of bills or promissory noteinayable within any pertod, not exceeding twelve months, for any ~~ purpose for which such local authority may lawfully borrow money under the provisions of this Act.
 (2) The Government may, by general or special order, regu-late the conditions on which money may be borrowed or repaid under this section, —
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 31]]
-
 ## Provision 8
 
 8. Power of Government to make rules.—(1) The Government may, ZL by notification in the Gazette make rules to carry out the purposes of = this Act.
@@ -83,8 +79,4 @@ Provided that no such attachment shall defeat or prejudice any debt for which th
 Provided that nothing heiein contained shall be deemed—
 (a) to preclude any local authority from exercising the borrow-ing powers conferred on it by any special enactment now or hereafter
 (6) to affect the power conferred on any local authority by any such enactment to charge its funds, by guaranteeing the payment of interest on money to be applied to any purpose to which the funds of the local authority can legally be applied. (Madras Act | of 1888) as in force in the Malabar district referred to in sub-section (2) of section 5 of the States Reorganisation Act, 1956 (Central Act 37 of 1956) and the Travancore-Cochin Local Authorities Loans Act, 1951 (Act LX of 1951), are hereby repealed.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
 

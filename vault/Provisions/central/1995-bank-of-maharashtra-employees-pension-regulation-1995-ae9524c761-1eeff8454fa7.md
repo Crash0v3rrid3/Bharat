@@ -61,6 +61,9 @@ Provided that nothing contained in this regulation shall apply to any such emplo
 (3) Notwithstanding anything contained in sub-regulation (2), the appointing authority may, by order, commute retrospectively the periods of absence without leave as extraordinary leave. 4) (a) In the absence of a specific indication to the contrary in the service record, an interruption between two spells of service rendered by a bank employee shall be treated as automatically condoned and the pre-interrupt ion service treated as qualifying service
 (b) Nothing in clause (a) shall apply to interruption caused by resignation, dismissal or removal from service or for participation in a strike;
 Provided that before making an entry in the service record of the Bank employee regarding forfeiture of past service because of his participation in strike, an opportunity of representation may be given to such bank employee.
+
+## Provision 23
+
 23. Period of deputation to foreign service An employee deputed on foreign service to the United Nations or any other foreign body or organization may at his option.-
 (a) pay pension contribution in respect of his foreign service and count such service as qualifying service under these regulations; or
 (b) avail of the retirement benefits admissible under the rules of the foreign employer and not count such service as qualifying service under these regulations:
@@ -270,6 +273,9 @@ Provided that the employee governed by sub-regulation (3) of regulation 29 Shall
 CHAPTER IX
 GENERAL CONDITIONS
 42. Pension subject to future good conduct:- Future good conduct shall be an implied condition of every grant of pension and its continuance under these regulations.
+
+## Provision 43
+
 43. Withholding or withdrawal of pension.- The Competent Authority may, by order in writing, withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, if the pensioner is convicted of a serious crime or criminal breach of trust or forgery or acting fraudulently or is found guilty of grave misconduct;
 Provided that where a part of pension is withheld or withdrawn, the amount of such pension shall not be reduced below the minimum pension per mensem payable under these regulations.
 44. Conviction by Court:- Where a pensioner is convicted of a serious crime by a court of Law, action shall be taken in the light of the judgement of the Court relating to such conviction.
@@ -283,7 +289,13 @@ Explanation. - In this chapter,-
 (c) the expression " fraudulently" shall have the meaning assigned to it under Section 25 of the Indian Penal Code, 1860 ( 45 'of 1860)
 (d) the expression " Criminal breach of trust" shall have the meaning assigned to it under Section 405 of the Indian Penal Code, 1860(45 of 1860)
 (e) the expression " forgery" shall have the meaning assigned to it under Section 463 of the Indian Penal Code, 1860( 45 of 1860)
+
+## Provision 47
+
 47. Commutation of Pension during departmental or judicial proceedings.- An employee against whom departmental or judicial proceedings have been instituted before the date of his retirement or a person against whom such proceedings are instituted after the date of his retirement shall not be eligible to commute a fraction of his provisional pension, or pension, as the case may be, authorised under these regulations during the pendency of such proceedings.
+
+## Provision 48
+
 48. Recovery of Pecuniary loss caused to the Bank.-
 (1) The Competent Authority may withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, and order recovery from pension of the whole or part of any pecuniary loss caused to the Bank tf in any departmental or judicial P a g e 46 | 73 proceedings the pensioner is found guilty of grave misconduct or negligence or criminal breach of trust or forgery or for acts done fraudulently during the period of his Service:
 Provided that the Board shall be consulted before any final orders are passed:
@@ -292,7 +304,13 @@ Provided also that the departmental proceedings, if instituted while the employe
 (2) No departmental proceedings, if not instituted while the employee was in service, shall be instituted in respect of an event which took place more than four years before such institutions:
 Provided that the disciplinary proceedings so instituted shall be in accordance with the procedure applicable to discipline proceeding in relation to the employee during the period of his service.
 (3) Where the Competent Authority orders recovery of pecuniary loss from the pension, the recovery shall not ordinarily be made at a rate exceeding one-third of the pension admissible on the date of retirement of the employee..
+
+## Provision 49
+
 49. Recovery of Bank’s dues.-The Bank shall be entitled to recover the dues to the Bank on account of housing loans, advances, license fees, other recoveries and recoveries due to staff co-operative credit society from the commutation value of the pension or the pension or the family pension.
+
+## Provision 50
+
 50. Commercial employment after retirement.-
 (1) If a pensioner who immediately before his retirement was holding the post of an officer and wishes to accept any commercial employment before the expiry of one years from the date of his retirement, he shall obtain the previous sanction of the Bank to such acceptance: P a g e 47 | 73
 (2) Subject to the provision of sub-regulation (3), the Bank may, by order in writing, on the application by a pensioner, grant, subject to such conditions, if any, as it may deem necessary, permission, or refuse, for reasons to be recorded in the order, permission to such pensioner to take up the commercial employment specified in the application.
@@ -319,27 +337,37 @@ Provided further that in making any order under this sub regulation, the Bank sh
 (i) an employment in any capacity including that of an agent. under a company (including a banking company), co-operative society, firm or individual engaged in trading, commercial, industrial, financial or professional business and includes also a directorship of such company (including a banking company) and partnership of such, firm, but does not include employment under a body corporate, wholly or substantially owned or controlled by the Central Government or a State Government.
 (ii) setting up practice, either independently or as a partner of a firm, as advisor or consultant in matters in respect of which the pensioner a) has no professional qualifications and the matters in respect of which the practice is to be set up or is carried on are relatable to his official knowledge or experience, or b) has professional qualifications but the matters in respect of which such practice is to be set up are such as are likely to give his clients an unfair advantage by reason of his previous official position, or c) has to undertake work involving liaison or contact with the offices or officers of the bank.
 Explanation.- For the purpose of this clause, the expression " employment under a co-operative society" includes the holding of any office, whether elective or otherwise, such as that of President, Chairman, Manager, Secretary, Treasurer and the like, by whatever name called 'in such society.
+
+## Provision 51
+
 51. Nomination.-
 (1) The trust shall allow every employee governed by these regulations to make a nomination conferring on one or more persons.the right to receive the amount of pensionary benefits under these regulations in the event of his death before that amount becomes payable or, having become payable, has not been paid, such nomination shall be made in such form as may be specified by the Bank from time to time. P a g e 50 | 73
 (2) If any employee nominates more than one person under sub regulation (1) he shall in his nomination, specify the amount or share payable to each of the nominees in such a manner as to cover the whole of the amount of the pensionary benefits that may be payable in the event of his death.
 (3) A nomination made by an employee may, at any time, be modified or revoked by him after giving a written notice to the trust of his intention of doing so in such form as the Bank may from time to time specify.
 (4) A nomination or its revocation or its modification shall take effect to the extent it is valid on the date on which it is received by the trust.
+
+## Provision 52
+
 52. Date from which Pension becomes payable.-
 (1) Except in the case of an employee to whom the provisions of regulation 34 or regulation 46 apply, a pension other than family pension shall become payable from the date following the date on which an employee retires.”
 (2) Family Pension shall become payable from the date following the date of death of the employee or the pensioner.
 (3) Pension including family pension shall be payable for the day on which its recipient dies.
 Provided that pension including family pension to those who opted to join the Bank a Employees’ Pension Scheme on or after the 27th April, 2010 shall be payable with effect from the 27th November, 2009
+
+## Provision 53
+
 53. Currency in which pension is payable.-All pensions admissible under these regulations shall be payable in rupees in India only.
+
+## Provision 54
+
 54. Manner of payment of pension.-A pension fixed at a monthly rate shall be payable monthly on or after the first day of the following month. P a g e 51 | 73
-
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 55
 
 55. Power to issue instructions.— The Chairman and Managing Director of the Bank may from time to time issue instructions as may be considered necessary or expedient for the implementation of these regulations.
+
+## Provision 56
+
 56. Residuary provisions.-In case of doubt, in the matter of application of these regulations, regard may be had to the corresponding provisions of Central Civil Services Rules 1972 or Central Civil Services (Commutation of Pension) Rules, 1981 applicable for Central Government employees with such exceptions and modifications as the Bank, with the previous sanction of the Central Government, may from time to time determine. P a g e 52 | 73 Appendix-I (See Regulation 35)
 1. The formula for updating basic pension and additional pension in respect of employees who retired during the period 1.1.1986 to 31.10.1987 shall be as under
 (1) A. (a) 50 percent. of first Rs.1000 of the Rs.______________ (A) average emoluments reckonable for pension. Rs.______________

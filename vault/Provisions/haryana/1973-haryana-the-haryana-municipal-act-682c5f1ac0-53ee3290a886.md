@@ -11,10 +11,6 @@ Original: [[Statutes/haryana/1973-haryana-the-haryana-municipal-act-682c5f1ac0-5
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 5
-
-5. Notificationof intention to exclude lacal area from municipalty. ~Glusjonb f local area from municipality.—The State Govemment may, by notification',a nd in'such other manner as it may deem fit, declare its intenlion to exclude from a municipali. t);. a.n.y. loi..i. lr!?ieic ompris=d,t herein:and defined in rhe .<....... notificaiion.. which a notification has ben published under section may, if he objects to the cxclgrion pqoposed, submit,his,object/oiin writing through the ,, s Deputy Commissioner to the taie Govemment within six weeks,f rom -&hepublicatioonf the notificationand t.h e State G.o..v emrgem shall take his o, - b jectio.> n i. n to, c. o. n. s. i d -. e. rati, o n. -. -..,...... _. -,.,,, -,,. --..., - -.,.,.-.. --, -- -. * -..,,.. ...>,, -....,;,:. I:., -., ?, I,. - -...,,... L ( ) When six weeks From the publicat ion of the notification have expired and the State Government has considered the objections, if any, which have been submitted under sub-section (I,), the State Government may, by notification, exclude the local:&ea from the municipality.
-
 ## Provision 7
 
 7. ~ ~ f ~ c t o f exclusion of local area From municipality.—When a local area is excluded from a municipality under sect ion -
@@ -224,10 +220,6 @@ Provided that for payment of charges under clauses and (g) I no resolution of th
 (d) all dust, dirt, dung, ashes, refuse, animal matter or filth or rubbish of any kind or dead bodies of animals ,.collectedb y.the committee from the streets, houses, privies, sewers, cesspools or elsew here or deposited in places fixed by the committee under section 152; (e} all public lamps, lamp-posts, and apparatus connected therewith or appertaining thereto; fl all land or other property transferred to the committee by the State Government or acquired by gift, purchase or otherwise for local.p ub ic purposes;
 (g) all public streeti, nbt being land owned by the State r h e ~overnmeht,a nd payments, stones and ofher materials. thereof, and also trees growing on, and erections, marerials. implements, and things provided for, such streets;
 (h) Sharnlat Deh. any ( ) Where immovable property is tians ferred o thenvise than by the sale by the State ~overnmentl-o a committee for public purposes,.i t shall be deemed to be a condition of.s uch transfer,, unless specially provided to the contrary, that should the property be at any resumed by the Srate Government the compensation pay able therefor shall, notwithstanding anything to,thec o n t r q in R e Land Acquisition Act,, in no case exceed the amount, if.. any, paid to the State Government for the.mnsfer together with the cost or the present value,. whichever shall be less of any buildings erected or other works exe. c I: u. ted on the land by the committee. ,.I.. (1) The c, o m,. rnjtte. c. s hall m *. a - i. n:. t ai. n..,. a n.. i,; n v e n b t, a~, n - ~d a hap of, I all immoiable. of -which the cq- ttee is.prop@etor,,o, r which vests in it or which i tholcis in trust for thestate Government.. --I - ( ) The do piis of iu&' iriven tory and map shall be deposited in the office of the Deputy ~omiiijisi~neari d such' oiher officeror' authority as the State Gove~entmady&~c t and all changes, made,t herein shall.foah.wit h be communicated to the ~ i ~ u f y ~ C, o ~ s s oiro onth e e.rr..
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
 
 ## Provision 63
 
@@ -1093,10 +1085,6 @@ Explanation.- Any person so empowered shall be deemed to be a public servant wit
 (3) Every committee shall submit such periodical reports to thc Deputy Conirnissibner or bther authority as the State Government may dirixt. . The Deputy Commissioner may, by order in writing, suspend the execution of any resoIution or order of a committee, or joint committee or pohi bit the doing of any act which is about to be done, or is being done in pursuance of or under cover of this Act, or in pursuance of any sanction or granted by the committee in the exercise of its powers un'he'r this Act, if. in his opinion the resolution, order or act is in excess of the'ponvek confered by law or contrary to the intcrest of rhe pubIic or lj& elyto cause waste or damage of municipal funds or property, or the execution of the resolution or. order, or thc doing of the I act, is likely to load to a'brench of the peace, to encourage lhlessness, or itcause injury or annoyance to the public or to any class or body of penons.
 247. (1) In case of emergency the Deputy Commissioner may provide for the execution of any work, or the doing of any act which a committee is empowered to execute or do, and the immediate execution or doing of which is, in his opinion, necessary for the service or safety of the public, and may direct that the expenses of executing ihe work or of ( ) Should the expense bc nor so paid, the Deputy Commissioner may make an order directing the person having the custody of the balance of the municipal fund to pay the expense, or so much thereof as may from time to time be possible, from that balance, in priority to all other charges against the same.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 248
 
 248. Powers to provide for pcrfOrmance of duties in case of defaulr.—( ) When the Deputy ~ornmissioncarf ter dueenquiry is satisfy it by this Act, or by any order or rule under this Act, hc may, by an order in writing, fix a period for the performance of that duty; and, should it not be performed within the period so fixed, he may appoint some person LO perform it, and may direct that the expense thereof shall be paid, within such rime as he may fix, by the committee. I ( ) ~ h o b l dth e expense be not so paid, the Deputy Commissioner may make an order directing the person having the custody of the balance of the municipal fund to pay the expense, or so much thereof as may from time to time be possible, from that balance in priorily to a other charges against the same...
@@ -1261,6 +1249,9 @@ CHAPTER XV 277; ( ) Any committee constituted under thc Punjab Municipal Act, 19
 2. Ratia 13 Banvala ~. %aud
 55. Uklana Mandi . Mandi Dabwali
 58. Kalanwali
+
+## Provision 59
+
 59. Ellenabad PART 1 LEGISLATlVE 1)EPAIITMEN'I Notifica:ion The 7th December, 2004 No. Leg. 2712004.-The following Act of the Legislature of the State or ana received the asse~~oti the Governor of Haryana on the blh December, and is hereby published for general ~nformation: -Haryana Act No. 25 of 2001 THE tIARY.ANA MUNICW.41, (AMETVDkLl N'T) ACT, 2001 AN /i,r~ho.t o onrand rile Hui?mio ~llu~iioipAair r. 1973. Beile~~aetebyd theLegislatureoftIle State ofHilryana in ihe Fifty-fiRhYear he Republic of Indin as follows:---
 
 ## Provision 13G
@@ -1283,12 +1274,6 @@ PART - I
 HARYANA GOVERNMENT
 LAW AND LEGISLATIVE DEPARTMENT Notification The 19th April, 2018 No. Leg. 20/2018.— The following Act of the Legislature of the State of Haryana received the assent of the Governor of Haryana on the 3rd April, 2018 and is hereby published for general information:-HARYANA ACT NO. 17 OF 2018 THE HARYANA MUNICIPAL (AMENDMENT) ACT, 2018 AN ACT further to amend the Haryana Municipal Act, 1973. Be it enacted by the Legislature of the State of Haryana in the Sixty-ninth Year of the Republic of India as follows:-
 1. This Act may be called the Haryana Municipal (Amendment) Act, 2018. Short title.
-2. After section 7 of the Haryana Municipal Act, 1973 (hereinafter called the principal Act), Insertion of the following section shall be inserted, namely:- section A in ―7A. Time limit for delimitation and reservation of wards.- The work relating to of. the delimitation and reservation of wards of the municipal committee shall be completed six months before the completion of the tenure of municipal committee, failing which the State Election Commission shall go ahead with the process of preparation of electoral rolls and conduct of elections on the basis of existing delimitation and reservation of wards. ‖.
-3. In sub-section (1) of section 13A of the principal Act,- Amendment of
-(i) in clause (i), for the sign ―.‖ existing at the end, the sign and word ―; or‖ shall be Haryana Act substituted; and of.
-(ii) after clause (i), the following clause shall be added at the end, namely:-―(j) if he makes expenditure beyond the prescribed limit on his election or fails to submit his election expenditure statement.‖.
-4. In section 13H of the principal Act, the following words, figure and signs shall be added Amendment of at the end, namely:- section H of ―The Deputy Commissioner or such officer shall, send a list of those candidates. who contested but fail to lodge the account of election expenditure or made expenditure beyond the limit prescribed by the State Election Commission immediately after the completion of a period of thirty days from the declaration of election result. The State Election Commission shall accordingly pass an order of their disqualification under section 13F.‖.
-5. After section 13H of the principal Act, the following sections shall be inserted, namely:- Insertion of ―13I. Removal of an elected member having any disqualification at time of and K in election.- The State Election Commission may, after such enquiry, as it may deem fit and Haryana Act after giving an opportunity of being heard, by order, remove a member, if he was having any disqualification mentioned in section 13A or rules framed under this Act at the time of his election. The office of the member so disqualified shall become vacant immediately. 88 HARYANA GOVT. GAZ. (EXTRA.), APR. 19, 2018 (CHTR 29, 1940 SAKA)
 
 ## Provision 13J
 

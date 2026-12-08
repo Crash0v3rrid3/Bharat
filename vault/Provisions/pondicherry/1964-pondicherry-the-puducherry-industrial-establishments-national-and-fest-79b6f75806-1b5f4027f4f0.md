@@ -39,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) any sum paid to the employee to defray special expenses entailed on him by the nature of his employment;
 (e) any travelling concession.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Grant of National and Festival Holidays. – Every employee shall be allowed in each calendar year a holiday of one whole day on the 26th January,*1st May, the 15th August, 16th August and the 2nd October and *three other holidays each of one whole day for such festival as the Inspector may, in consultation with the employer and the employees, specify in respect of any industrial establishment:
@@ -73,6 +69,9 @@ Explanation. – For the purpose of this proviso a weekly or any other holiday o
 
 6. Inspectors. – (1) The Administrator may, by notification, appoint such persons or such class of persons as he thinks fit to be Inspectors for the purposes of this Act for such local limits as the Administrator may specify.
 (2) Every Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code (Central Act XLV of 1860).
+
+## Provision 7
+
 7. Powers of Inspectors. - Subject to any rules made by the Administrator in this behalf, an Inspector may, within the local limits for which he is appointed, -
 (a) enter, at all reasonable times and with such assistants, if any, who are persons in the service of the Government or of any local authority as he thinks fit to take with him, any place which is, or which he has reason to believe is, an industrial establishment.
 (b) make such examination of the premises and of any prescribed registers, records and notices and take on the spot or otherwise, the evidence of such person as he may deem necessary for carrying out the purposes of this Act;

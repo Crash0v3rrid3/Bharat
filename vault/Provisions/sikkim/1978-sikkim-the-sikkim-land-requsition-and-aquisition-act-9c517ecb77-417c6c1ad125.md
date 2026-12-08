@@ -79,10 +79,6 @@ Provided that no person shill enter into any building or upon any enclosed court
 (1) of section 8".
 (e) the manner of determination of and of giving notice of the award to. the persons interested under * * * sub-section (2) of section 8.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 19
 
 19. Certain laws to cease to apply.—The provisions of the Sikkim Public Security (Requisi-tioning and Acquisition.of Immovable Property) Rules, 1962, and any other law shall cease to apply and have any effect to any matter for which provision is made in this Act. .. ' ). SIKKIM OVERN~1ENT GAZETTE No. 67 Gangtok, Saturday, May 6, 1978

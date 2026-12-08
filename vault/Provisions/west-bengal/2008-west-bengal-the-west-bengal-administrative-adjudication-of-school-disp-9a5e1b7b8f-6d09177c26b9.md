@@ -160,9 +160,8 @@ SCHEDULE See section 2(n). Si. Short title of the specified State Act Act No. an
 4. The West Bengal Board of Madrash West Ben. Act XXXIX of 1994. Education Act, 1994.
 5. The West Bengal School Service West Ben. Act IV of 1997. Commission Act, 1997.
 6. The West Bengal Council of West Ben. Act XI of 2001. Rabindra Open Schooling Act, 2001.
+
+## Provision 7
+
 7. The West Bengal Schools (Control of West Ben. Act XIV of 2005. Expenditure) Act, 2005. By order of the Governor, B. K. SRIVASTAVA, Secy.-in-charge to the Govt. of West Bengal, Law Department.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

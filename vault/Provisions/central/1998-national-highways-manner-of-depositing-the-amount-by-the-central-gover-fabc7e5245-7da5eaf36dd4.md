@@ -27,3 +27,7 @@ Explanation—For the purpose of this rule,—
 (a) 'Act' means the National Highways Act, 1956 (48 of 1956),
 (b) the expression 'executing agency' shall have the same meaning as assigned to it under clause (d) of rule 2 of the National Highways Rules, 1957. F. No. RW/NH-11012/1/97-D-l K. R. BHATI, Jt. Secy-
 
+**Citation candidates**
+
+- [[Additional Documents/rules/central/4053187fae1bd123-24c9f0f286d3]]
+

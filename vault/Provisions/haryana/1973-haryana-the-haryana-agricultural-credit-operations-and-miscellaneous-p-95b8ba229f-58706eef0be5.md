@@ -76,7 +76,3 @@ SCHEDULE Declaration under section 4(1) 1, (aged years) residing at, being desir
 (2) Signature of Declarant.
 SARUP CHAND GOYAL, Secretary to Government, Haryana, Legislative Department. 11157 L.R.(P) —Govt. Press, Chd.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-

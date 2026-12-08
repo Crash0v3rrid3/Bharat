@@ -11,29 +11,122 @@ Original: [[Statutes/himachal-pradesh/1999-himachal-pradesh-the-himachal-pradesh
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.- In this Act, unless the context otherwise requires,-
+(a) “appointed day” means the day on which this Act comes into force;
+(b) “barrier or check-post” means a barrier or check-post established under section 5 of this Act;
+(c) “Commissioner” means the Commissioner appointed under section 7 of this Act;
+(d) “distance covered or being covered” means the total distance calculated from the first point from which goods are carried by road (by means of a mechanical vehicles or cart, except railways and airways) to the last point in the State;
+(e) “goods” mean the goods specified in column(2) of Schedule-I or Schedule-II, as the case may be, appended to this Act;
+(f) “Government” means the Government of Himachal Pradesh;
+(g) “Inspector” means the person authorised by the State Government to collect tax in respect of any goods and includes every Government servant posted in connection with the collection of tax;
+(h) “kilogram” means kilogram as defined in the Standard of Weights and Measures Act, 1976(60 of 1976);
+(i) “mechanical vehicle” means any mechanically propelled vehicle adapted for use upon roads whether the power of propulsion is transmitted thereto from an external or internal source and includes a chassis to which a body has not been attached and a trailer;
+(j) “notification” means a notification published in the Official Gazette;
+(k) “Official Gazette” means the Rajpatra, Himachal Pradesh;
+(l) “prescribed” means prescribed by rules made under this Act; (M) “Schedule” means the Schedule appended to this Act;
+(n) “State” means the State of Himachal Pradesh;
+(o) “tax” means the tax levied under this Act; and
+(p) “taxing authority” means any officer of the Excise and Taxation Department not below the rank of an Excise and Taxation Inspector appointed under sub-section (1) of section 7 of this Act and conferred upon him the powers under sub-section(2) or invested with powers under sub-section (3) of section 7 for carrying out the purposes of this Act.
+
+**Citation candidates**
+
+- [[Provisions/himachal-pradesh/1999-himachal-pradesh-the-himachal-pradesh-taxation-on-certain-goods-carrie-cea01a4a85-1a6764179465#Provision 5]]
+
+## Provision 3
+
+3. Levy and rate of tax.- (1) Subject to the provisions of this Act, there shall be levied and paid to the State Government a tax on every kind of goods specified, in column (2) of Schedule-I, carried by road by means of a mechanical vehicleor cart,except railways and airways.
+(2) Such tax levied on the goods specified in Schedule-I, shall be payable for a distance of every two hundred and fifty kilometres or part thereof covered or being covered within the State and at the following rates, namely:-
+(a) where the distance covered or at the rates as specified in being covered does not column (3) of Schedule-I and exceeds; 250 Kilometres
+(b) where the distance covered or at twice the rates as specified being covered exceeds250 in column (3) of Schedule- I kilometres.
+(3) On every kind of goods, specified in column (2) of Schedule-II, carried by road by means of a mechanical vehicle, cart, animal and human agency or any other means, except railways and airways, at any time, on or after the 17th day of July, 1976 but before the appointed day, there shall be deemed and always deemed to have been levied and paid to the State Government, a tax for a distance of every one hundred and fifty kilometres, or part thereof, covered within the State, and for the period mentioned in column
+(3) thereof and at the following rates, namely:-
+(a) where the distance covered does at the rates as specified in not exceed 150 kilometres. column (4) of Schedule-II;
+(b) where the distance covered at twice the rates specified in exceeds 150 Kilometres but does column (4) of Schedule-I; and not exceed 300 kilometres.
+(c) where the distance covered at thrice the rates specified in exceeds 300 kilometres. column (4) of Schedule-I
+(4) The net weight, value, volume and species of the goods for the purpose of assessment of tax shall be determined in the manner prescribed.
+Explanation.- The tax levied under this Act shall be in addition to any tax levied or leviable under the Himachal Pradesh Passengers and Goods Taxation Act, 1955 (15 of 1955).
+
+## Provision 4
+
+4. Mode of payment of tax.- The tax payable under this Act shall be paid by every person-in-charge of the mechanical vehicle, or cart in or on which the goods are carried or the person-in-charge of the goods during transport of carriage in the prescribed manner, into the Government treasury or State Bank of India or to the taxing authority of the district through which the goods are carried subject to the condition that such authority shall issue him a receipt in the prescribed form, in token of having received the amount specified therein.
+Explanation.—For the purpose of this Act, when any tax is paid by any person-in-charge of the goods during transport or carriage, such payment of tax shall be deemed to have been made by and on behalf of the person-in-charge of the mechanical vehicle or cart in or on which the goods are transported or carried. 4-A. Collection of tax by a person selling or causing or authorising to cause despatch of goods for carriage by road.- (1) Notwithstanding anything to the contrary contained in section 4, a person selling or purchasing or authorising to cause despatch or receipt of goods for carriage by road duly authorised by the {Excise and Taxation Commissioner}shall, in the prescribed manner, collect the amount of tax payable under section 3 from the person incharge of the mechanical vehicle or cart in or on which the goods are to be carried or the person-in-charge of the goods during transport or carriage and the person making such collection shall, in the prescribed manner, make payment of the same into the Government Treasury.
+(2) The person making such collection shall issue a certificate, in the prescribed manner, to the person-in-charge of the mechanical vehicle or cart in or on which the goods are carried or the person-in-charge of the goods during transport or carriage the case may be, and, on the production of the certificate, no tax shall be payable under section 4 of the Act.
+(3) If any person contravenes any or all of the provisions of sub-sections (1) and (2), the Taxing Authority shall, after giving an opportunity of being heard, by an order, in writing, direct that such person shall pay by way of penalty not exceeding twice the amount of tax payable under sub-section (1). ( -a) Such person as specified in sub-section(1) shall in the prescribed manner furnish a return every month to the Assistant Excise and Taxation Officer -Incharge of the District, within five days of the close of each month during which collection was made by him alongwith the treasury challan. (3-b) If a person specified in sub-section (1), fails without sufficient cause to comply with the requirements of the provisions of sub-section (3-a), the Commissioner or any person appointed to assist him under section 7 of the Act, may, after giving such person a reasonable opportunity of being heard, direct him to pay by way of penalty a sum not exceeding five thousand rupees. (3-c) If any person liable to pay tax under this Act, fails to pay the amount of tax due from him, he shall, in addition to the amount of tax, be liable to pay simple interest on the amount of tax due and payable by him at the rate of one percentum per month, from the date immediately following the last date on which the person should have paid the tax under this Act, for a period of one month, and thereafter, at the rate of one and a half percentum
+(4) The provisions of section 11 shall mutatis mutandis apply for recovery of any amount of tax payable and/or any penalty imposed but not deposited under this section.
+
+## Provision 5
+
+5. Establishment of check-posts or barriers and inspection of goods in transit.- (1) With a view to preventing or checking evasion of tax under this Act, the State Government may, by notification, direct the establishment of a check-post or the erection of a barrier or both on such road or roads as may be notified.
+(2) At every check-post or barrier or at any other place when so required by an officer-in-charge of the check-post or barrier or any other officer not below the rank of an Excise and Taxation Inspector, the driver or any other person-in-charge of the goods during transport or carriage, mechanical vehicleor animal or cart, shall stop the mechanical vehicle or animal or cart, as the case may be, and keep it stationary as long as may reasonably be necessary, and allow the aforesaid officer to examine the contents in the mechanical vehicle or animal or cart by breaking open the package or packages, if necessary, and inspect all records relating to the goods carried which are in the possession of such driver or other person-in-charge, who shall also furnish such other information as may be required by the aforesaid officer, and if considered, necessary, such officer may also search the goods, mechanical vehicle or animalor cart and the driver or other person-in-charge of the mechanical vehicle or animal or cart of the goods.
+(3) The persons specified in sub-section (2) shall keep with him the receipt in the prescribed form showing the tax paid by him under section 4 in respect of the goods being carried by him and produce on demand such receipt before an officer-in-charge of a check-post or barrier or any other officer not below the rank of an Excise and Taxation Inspector checking such mechanical vehicle xxxxxxxxxx or cart at any other place.
+(4) If the persons specified in sub-section (2) fails to produce the receipt as required under sub-section (3), the officer-in-charge of the check-post or barrier or any other officer referred to in sub-section (3), as the case may be, shall recover the tax at the place of inspection or check-post or barrier and issue him the receipt in the prescribed form.
+(5) If the goods on which the tax is payable under this Act, are passing through the check-post or the barrier falling first in the course of transit within the State, the persons specified in sub-section (2) or cart may pay the tax at such check-post or the barrier and obtain a receipt, in the prescribed form, against such payment.
+
+## Provision 6
+
+6. Exhibition table of tax and statement of penalties.- A table of the tax authorised to be taken at the office of the taxing authority or at any check-post or barrier, shall be exhibited, in a conspicuous place near or in such office, check-post or barrier, legibly written or printed in Hindi and English words and figures, to which shall be annexed, written or printed like manner, a statement of penalties for evading or refusing to pay the tax. 6-A. Procedure to maintain records through electronic data system etc.—(1) For the purpose of effective implementation of the provisions of this Act, the provisions of the Information Technology Act, 2000 and the rules made and directions issued thereunder, relating to procedure, shall apply mutatis mutandis.
+(2) Where any notice, communication or intimation is prepared on any electronic data processing system and is properly served on any dealer or person, the said notice, communication or intimation shall not be required to be personally signed by any officer or person and the said notice, communication or intimation shall not be deemed to be invalid on the ground that it is not personally signed by such officer or person.
+(3) Any person who makes an on-line application under any of the provisions of this Act, shall be required to make such application under his digital signature:
+Provided that where such application is filed without affixing digital signature, the said person shall be required to submit to the appropriate authority, a duly signed hard copy of such electronically made application as printed from the official website of the Excise and Taxation Department, Government of Himachal Pradesh within seven days of making an on-line application, failing which the application so made shall be rejected without any further notice.
+(4) The person who files return(s) alongwith the requisite enclosures electronically shall authenticate the same by affixing his digital signatures:
+Provided that where such return(s) is filed without affixing digital signature, the said person shall be required to submit to the appropriate authority, a duly signed hard copy of such electronically filed return(s) duly printed from the official website of the Excise and Taxation Department, Government of Himachal Pradesh, within fifteen days of the last date for filing of such return(s). If such person fails to do so, he shall be liable to pay by way of penalty a sum not exceeding five thousand rupees.
+
+## Provision 8
+
+8. Assistance to Inspectors and other taxing authorities.- All Police Officers shall be bound to assist the Inspectors and other taxing authorities, when required, in the performance of their duties under this Act, and for that purpose, shall have the same powers which they have in the discharge of their ordinary police duties.
+
 ## Provision 9
 
 9. Recovery of tax in case of refusal to pay or evasion.- (1) If the taxing authority having jurisdiction in the district or Inspector-in-charge of the check-post or barrier, as the case may be, is satisfied that any person–in– charge of the mechanical vehicle or cart has evaded payment of tax due under this Act, or such person has not made the payment of tax on demand, he may, for reasons to be recorded in writing and after hearing the said person; order detention of the mechanical vehicle or cart carrying such goods for such period as may reasonably be necessary and shall allow the same to proceed, only on the person specified in section 4 of the Act, making payment of the tax or furnishing to his satisfaction a security or executing a bond with or without sureties for securing the amount of tax, in the prescribed form.
 (2) In case the person specified in sub-section (1) fails to pay the tax due or furnish a bond referred to in sub-section (1) within 24 hours of the detention of such goods, the taxing authority or the Inspector-in-charge may cause the goods to be sold in prescribed manner.
 (3) The mechanical vehicle or cart detained under sub-section (1) shall be released only after payment of the tax payable under this Act.
+
+## Provision 10
+
 10. Penalties.- (1) Whoever contravenes or abets or fails to comply with any of the provisions of this Act or any rules made thereunder, or any order or direction made under any such provision or rule, shall, in addition to the payment of tax under this Act, be liable to pay a penalty equal to double the amount of tax or a sum of rupees one thousand, whichever is higher.
 (2) Any Taxing Authority may, after affording the person concerned a reasonable opportunity of being heard, impose the penalty mentioned in sub-section (1).
+
+## Provision 11
+
 11. Tax and penalty recoverable as arrears of land revenue.- The amount of any tax and penalty imposed under this Act, which remains unpaid after the due date shall be recoverable as arrears of land revenue.
+
+## Provision 12
+
 12. Appeal.- (1) An appeal shall lie to the Appellate Authority appointed by the State Government in this behalf, against any original order passed under this Act, within sixty day of the passing of such order:
 Provided that no appeal shall be entertained by such authority unless it is satisfied that the amount to tax and penalty imposed has been paid:
 Provided further that such authority, if satisfied that the person aggrieved is unable to make such payment, may, for reasons to be recorded in writing, entertain an appeal without such payment having been made.
 (2) Save as provided in section 13, an order passed by the Appellate Authority shall be final.
+
+## Provision 13
+
 13. Revision.- The Commissioner may, of his own motion, call for the record of any proceedings which are pending before, or have been disposed of by, any authority subordinate to him, for the purpose of satisfying himself as to the legality or propriety of such proceedings or order made therein and may pass such order in relation thereto as he may think fit.
 (2) The State Government may, by notification confer on any officer powers of the Commissioner under sub-section(1) to be exercised subject to such conditions and in respect of such areas as may be specified in the notification.
 (3) No order shall be passed under this section which adversely affects any person unless such person has been given a reasonable opportunity of being heard.
+
+## Provision 14
+
 14. Refund.- The taxing authority, either suo-motu or on application made to it, shall, in the prescribed manner, refund any amount of tax or penalty, paid in excess of the amount due under this Act, to the person who paid such amount in access:
 Provided that the refund under this section shall be subject to such conditions as may be prescribed.
+
+## Provision 15
+
 15. Power to amend Schedule-I.- (1) The State Government may, xxxxxxx add to or delete any goods specified in column (2) of Schedule-I and amend the rate of tax specified in column (3) thereof and thereupon the said Schedule-I shall stand amended accordingly:
 Provided that the rate of tax shall not be increased at any one time by more than 50% of the rate specified in Schedule-I:
 Provided further that the power to amend the Schedule shall not include power to grant exemption to any person in respect of any of the goods specified in Schedule-I.
 (2) Every notification issued under sub-section (1) shall, as soon as may be, after it is issued, be laid on the Table of the Legislative Assembly.
+
+## Provision 16
+
 16. Bar of Proceedings..- No suit, prosecution or other legal proceedings shall lie against any person authorised to act by or under this Act or the rules made thereunder for anything done, or purporting to have been done, in good faith under this Act or the rules made thereunder.
+
+## Provision 17
+
 17. Power to make rules.- The State Government may, by notification in the Official Gazette, make rules consistent with this Act, for securing the levy and collection of tax and generally for carrying out the purposes of this Act.
+
+## Provision 18
+
 18. Validation and exemption.- (1) Notwithstanding anything contained in any judgement, decree, or order of any court or other authority to the contrary, any assessment, levy or collection of any tax, on certain goods carried by road within the State (hereinafter in this section referred to as “aforesaid tax”), made or purporting to have been made or any action taken or anything done under the provisions of the Himachal Pradesh Taxation (on Certain Goods Carried by Road) Act, 1976(14 of 1976) and the Himachal Pradesh Taxation (on Certain Goods Carried by Road) Act, 1991 (10 of 1991) (hereinafter in this section referred to as “the said Acts”), at any time, on or after the 17th of July, 1976 but before the commencement of this Act, shall be deemed to be as valid and effective as if such assessment, levy or collection or action or thing had been made, taken or are done under the provisions of this Act and accordingly-
 (i) the aforesaid tax assessed, levied or collected or purporting to have been assessed, levied or collected under the provisions of the said Acts before the commencement of this Act shall be deemed to be and always deemed to have been validly assessed, levied or collected in accordance with law;
 (ii) no suit or other proceedings shall be maintained or continued in any court or before any authority for the refund of, and no enforcement shall be made by any court or authority, or any decree or order directing the refund of any such aforesaid tax which has been collected;
@@ -45,6 +138,9 @@ Provided further that the power to amend the Schedule shall not include power to
 (i) from questioning, in accordance with the provisions of this Act, the assessment, levy or collection of the aforesaid tax; or
 (ii) from claiming refund of the aforesaid tax paid by him in access of the amount due from him under this Act; and
 (b) no act or omission on the part of any person, before the commencement of this Act, shall be punishable as an offence which would not have been so punishable as if this Act had not come into force.
+
+## Provision 19
+
 19. Repeal and savings.- (1) The Himachal Pradesh Taxation (on Certain Goods Carried by Road) Act, 1991 is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken (including any rule, notification, order issued) under the repealed Act shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken or issued under the corresponding provisions of this Act.
 SCHEDULE-I See sub-sections (1) and (2) of section 3) Sl. No. Particulars of the goods on which tax is leviable Rate of tax
@@ -260,6 +356,9 @@ SCHEDULE-II See sub-section (3) of section 3 Sl No. Particulars of the goods Per
 (ii) From 28.10.94 Rs. 60/- per ton. to onwards
 22. All types of yarn (excluding (i) From 31.5.94 to 0.75 paise per Kg. or woolen yarn). 31.7.94 part thereof.
 (ii) From 1.8.94 0.20 paise per Kg. or onwards part thereof.
+
+## Provision 23
+
 23. Prepared explosives, safety From 31.5.94 Rs. 5/- per Kg. or fuses, detonating fuses, onwards part thereof. detonating caps, detonators and propellant powder. Note.- In this Schedule the word “onwards” shall mean the period ending on the day immediately before the appointed day.
 AUTHORITATIVE ENGLISH TEXT
 THE HIMACHAL PRADESH TAXATION (ON CERTAIN GOODS CARRIED BY ROAD) SECOND AMENDMENT ACT, 2012
@@ -273,22 +372,4 @@ ARRANGEMENT OF SECTIONS Sections:
 7. Validation and exemption.
 THE HIMACHAL PRADESH TAXATION (ON CERTAIN GOODS CARRIED BY ROAD) SECOND AMENDMENT ACT, 2012 (Act No. 1 of 2013) (Received the assent of the Governor on the 5th January, 2013 and was published both in Hindi and English in R.H.P. dated 15.1.2013, P. 5958-5962.) AN ACT further to amend the Himachal Pradesh Taxation (On Certain Goods Carried by Road) Act, 1999(Act No. 16 of 1999).
 BE it enacted by the Legislative Assembly of Himachal Pradesh in the Sixty-third Year of the Republic of India as follows:—
-
-## Provision 1
-
-1. Short title and commencement.—(1) This Act may be called the Himachal Pradesh Taxation (On Certain Goods Carried By Road) Amendment Act, 2012.
-(2) Save as otherwise provided in this Act, sections 2 to 6 shall be deemed to have come into force on 5th day of October, 1999. Sections 2 to 6 incorprated in principal Act
-
-## Provision 7
-
-7. Validation and exemption.—(1) Notwithstanding anything contained in any judgment, decree or order of any court or other authority to the contrary, any assessment, levy or collection of any tax, on certain goods carried by road within the State (hereinafter in this section referred to as “aforesaid tax”), made or purporting to have been made or any action taken or anything done under the provisions of the Himachal Pradesh Taxation (On Certain Goods Carried by Road) Act, 1999 (Act No. 16 of 1999) (hereinafter in this section referred to as “the said Act”), at any time, on or after the 5th day of October, 1999 but before the commencement of this Act, shall be deemed to be as valid and effective as if such assessment, levy or collection or action or thing had been made, taken or done under the provisions of this Act and accordingly-
-(i) the aforesaid tax assessed, levied or collected or purporting to have been assessed, levied or collected under the provisions of the said Act before the commencement of this Act shall be deemed to be and always deemed to have been validly assessed, levied or collected in accordance with law;
-(ii) no suit or other proceedings shall be maintained or continued in any court or before any authority for the refund of, and no enforcement shall be made by any court or authority, or any decree or order directing the refund of any such aforesaid tax which has been collected;
-(iii) recoveries, if any, shall be made in accordance with the provisions of the said Act of all amounts which would have been collected thereunder as such aforesaid tax as if this Act had been in force at all material times; and
-(iv) anything done or any action taken(including any rule or order made, notification issued or direction given or exemption granted or penalty imposed) under the said Act before the commencement of this Act shall be deemed always to have been validly done, taken or made in accordance with this Act.
-(2) For the removal of doubts, it is hereby declared that –
-(a) nothing in sub-section(1) shall be construed as preventing any person-
-(i) from questioning, in accordance with the provisions of this Act, the assessment, levy or collection of the aforesaid tax; or
-(ii) from claiming refund of the aforesaid tax paid by him in excess of the amount due from him under this Act; and
-(b) no act or omission on the part of any person, before the commencement of this Act, shall be punishable as an offence which would not have been so punishable as if this Act had not come into force.
 

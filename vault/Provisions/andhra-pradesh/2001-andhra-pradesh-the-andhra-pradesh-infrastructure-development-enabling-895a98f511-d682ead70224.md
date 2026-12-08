@@ -200,12 +200,6 @@ CONCILIATION PROCEEDINGS
 (3) If the required deposits under sub-sections (1) and (2) are not paid in full by the parties within thirty days of the direction, the Board may suspend the proceedings or may take a written order of termination of the proceedings to the parties, effective on the date of that order.
 (4) Upon termination of the conciliation proceedings, the board shall render an account to the parties of the deposits received and shall return any unexpended balance to the parties.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 30]]
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 66]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 53
 
 53. Admissibility of evidence in other proceedings – The provisions of section 81 of the Arbitration and conciliation Act, 1996 (Central Act. No. 26 of 1996) shall apply to the matters before the Board relating to admissibility of evidence in other proceedings.
@@ -223,10 +217,6 @@ MISCELLANEOUS
 61. Control by Government - (1) The Infrastructure Authority shall exercise its powers, and perform its functioning under the Act in accordance with the policy framed and guidelines laid down from time to time, by the Government and it shall be bound to comply with such directions, which may be issued, from time to time, by the Government for efficient administration and effective implementation of the Act.
 (2) If, in connection with the exercise of the powers and the performance of the functions of the Infrastructure Authority under the Act, any dispute arises between the Infrastructure Authority and the Government, the Government shall decide the matter and the Government’s decision shall be final.
 62. * * * * *
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 81]]
 
 ## Provision 63
 
@@ -268,10 +258,6 @@ Provided that nothing contained in this sub-section shall render any such person
 74. Protection of action taken in good faith - No suit, claim or other legal proceedings shall lie against the Infrastructure Authority or Conciliation Board or the Chairman or other members of the Infrastructure Authority or Conciliation Board or the staff or representatives of the Infrastructure Authority or Conciliation Board in respect of anything which is in good faith done or intended to be done under the Act or any rules or regulations or orders made there under.
 75. Members and staff of Infrastructure Authority or Conciliation Board to be Public Servants - The Chairman, other members and officers and other employees of the Infrastructure Authority or Conciliation Board Appointed for carrying out the objects and purposes of the Act, shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 76. Bar of Jurisdiction - Any order or proceedings under the Act including but not limiting to any notification of a Project as Infrastructure Project categorisation or prioritisation of Projects, Concession Agreement, bid process, selection of Developer, modification of any proposal, sanction of any proposal, implementation and execution of any Project, actions of Infrastructure Authority, Actions of the Government or the Government Agency or the Local Authority, actions of the Board, grievance or objection of any party or person or group inrespect of any Infrastructure Project, validity, legality, efficacy of any action or decision in respect of any Infrastructure Project of Infrastructure Authority or the Government or the Board, dispute settlement or dispute resolution in rested of any matters under the Act shall be heard only by High Court and by no other court or courts subordinate to the High Court.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 77
 

@@ -102,10 +102,6 @@ Explanation II.—Any plot of land having clear boundaries and lying entirely va
 CHAPTER II
 CONSTITUTION OF MUNICIPALITIES
 
-**Citation candidates**
-
-- [[Provisions/central/1994-the-manipur-panchayati-raj-act-b97f7425fe-37dcefda3ef0#Provision 98]]
-
 ## Provision 3
 
 3. Constitution of municipalities.—(1) The Governor shall, by notification, constitute—
@@ -227,10 +223,6 @@ Provided that no person shall be disqualified on the ground that he is less than
 (d) if he is not ordinarily resident within the ward from which he is seeking election.
 Explanation.—The expression “ordinarily resident” shall have the same meaning as assigned to it in section 20 of the Representation of the People Act, 1950 (43 of 1950).
 (2) If any question arises as to whether a member of a municipality has become subject to any of the disqualifications mentioned in sub-section (1) the question shall be referred for the decision of the Election Tribunal in such manner as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
 
 ## Provision 20
 
@@ -630,10 +622,6 @@ Provided that if the approval is not intimated within one month from the date of
 (2) The Governor shall cause every recommendation made by the Commission under this section together with an explanatory memorandum as to the action taken thereon to be laid before the Legislature of the State.
 CHAPTER VIII
 MUNICIPAL TAXATION
-
-**Citation candidates**
-
-- [[Provisions/central/1994-the-manipur-panchayati-raj-act-b97f7425fe-37dcefda3ef0#Provision 97]]
 
 ## Provision 74
 
@@ -1243,10 +1231,6 @@ Explanation.—For the purpose of this section a hotel or lodging-house keeper s
 CHAPTER XII
 PROCEDURE
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 31]]
-
 ## Provision 180
 
 180. Service of notice.—(1) Every notice, bill, form, summons or notice of demand under this Act, may—
@@ -1345,10 +1329,6 @@ Provided that no offence, arising from the failure to comply with a written noti
 
 199. Dispute as to compensation payable by municipality.—(1) When a dispute arises regarding the amount of compensation which the municipality is required by this Act to pay, it shall be settled in such manner as the parties may agree, in default of agreement, by the Deputy Commissioner upon application made to him by the municipality or the person claiming compensation.
 (2) If the municipality or the person claiming compensation is not satisfied with the decision of the Deputy Commissioner, it or he shall have a right to require the Deputy Commissioner to make a reference to the District Judge, in accordance with the provisions of section 18 of the Land Acquisition Act, 1894 (1 of 1894 ).
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 200
 
@@ -1507,10 +1487,6 @@ MISCELLANEOUS
 (2) The Election Tribunal constituted under section 103 of the Manipur Panchayati Raj Act, 1994 (26 of 1994), shall also be the Election Tribunal for the purposes of sub-section (1).
 (3) The decision of the Election Tribunal shall be final.
 
-**Citation candidates**
-
-- [[Provisions/central/1994-the-manipur-panchayati-raj-act-b97f7425fe-37dcefda3ef0#Provision 103]]
-
 ## Provision 216
 
 216. Power to make rules for election and election petition.—For the purpose of election of Chairperson, Vice-Chairperson and Councillor, the Government shall make rules for election and election petition under this Act.
@@ -1527,10 +1503,6 @@ MISCELLANEOUS
 218. Election to the municipalities.—(1) The superintendence, direction and control of the preparation of electoral rolls for, and conduct of, all elections to the Municipalities shall be vested in the State Election Commission constituted under section 98 of the Manipur Panchayati Raj Act, 1994 (26 of 1994 ).
 (2) Subject to the provisions of this Act, election to the municipality shall be held in accordance with the rules made by the Government in this behalf.
 (3) The Government shall, when so requested by the State Election Commission, make available to the State Election Commission such staff as may be necessary for the discharge of the functions conferred on the State Election Commission under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1994-the-manipur-panchayati-raj-act-b97f7425fe-37dcefda3ef0#Provision 98]]
 
 ## Provision 219
 
@@ -1549,10 +1521,6 @@ Provided that there shall be a preliminary publication of such electoral roll af
 (3) No person shall be entitled to be registered in the electoral roll for any municipal area if his name has already been registered as a voter in the electoral roll of any other local authority.
 Explanation I.—The expression “qualifying date” shall mean such date as the Government may by notification specify for the purposes of this Act.
 Explanation II.—The expression “ordinarily resident” shall have the same meaning as assigned to it in section 20 of the Representation of the People Act, 1950 (43 of 1950).
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
 
 ## Provision 221
 
@@ -1599,10 +1567,6 @@ Explanation—For the purposes of this clause, “Mayor or the President” shal
 (ii) the extent and type of available resources whether financial or otherwise;
 (b) consult such institutions and organisations as the Government may by order specify.
 (8) The Chairman of every District Planning Committee shall forward the development plan, as recommended by such Committee to the Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1994-the-manipur-panchayati-raj-act-b97f7425fe-37dcefda3ef0#Provision 96]]
 
 ## Provision 228
 

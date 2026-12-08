@@ -1,0 +1,40 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1982-chhattisgarh-the-chhattisgarh-karadhan-adhiniyam:3074e89019ff"
+source_text_sha256: "3074e89019ff0fd6be5fecf280d73bf8b4124b94f96d9282f37148d95cf3b2a9"
+---
+
+# The Chhattisgarh Karadhan Adhiniyam,1982
+
+Original: [[Statutes/chhattisgarh/1982-chhattisgarh-the-chhattisgarh-karadhan-adhiniyam-618a19b96f-3074e89019ff]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 9
+
+9. · Levy of mineral ~rer.s development tess on land under ritining ·lease. o. · 1 Power to.r~mow difficulty. ' I _.. -~-..J-• -,......... •..._.... --.. ·~~.:......: ·M.:'\DHYA ?EADESH ACT th~-~~~~~~~ ~htiif""'diiiir--;;·;;-i;.";;;tc.;.;~ ceas and ru,ne:r»I a.teas rlevelopment eesa WlUI mattet'I mddeW ibc:re-to.
+PART I-PRELIMINARY ~ ~~:;:,. 1. (1) This Act may be c:a,Ued the Madhya Pradelh Jtar~tin . teii,t.,d · Aclhiniyrun, 1,982. ;,. (3) ~t ll!h.all come into force_ on S lCh date as the State Government ' may, by ~o_tifi:cati.on, ~ppoint rund difl'erent dates rnay be appointed for different provioiona o:f this Act.. · PART ll-SCHOOL BUILDING CESS
+2. Inc this pn,;-t, unless the context otherwise requires,-~ -..{,a) "Code'' means the Madhya· Pradel!h Land Rev(ulue Code, 1059 • (No. ot~l9'59);
+(b) ''school_ building tHS" means the ~c.hool builcllilS, ces.s levied · under eeclion i a Goyernment lessee; ·
+(d) "holding'' means all land held· by a holder in th~ State in any c,ne or mo:r~ than one of the capacitiej' $peclfied· in clause (c);
+(e) ''member of a Sthedule Caste" means a. member pf any ca.8te, . race or tribe. or part of a group within a c~ race cw tribe specified as Scheduled Caste with respeot to the State 9f '"1- Madhya Prndesh tmder nrtt.cle 341 ot the ConstitutJ,on, Qt fu~;, I tribal conurumit:{ or i'.>fl.Xt. ot or group within a tribe or tribal comtntmlty spec:Jfied "-Z such with~ ~ the Sta~· ct M.ndhyo. Pradesh unda:r article 342 ol the ~tutioa ot fu~J -.
+(g) woros' and ~eESlona ua;ecl in tbu part and m,t, ~ herefn but defined in the C-Qde shall have th.e m~ -~ed-,to LM @r ~.. 3.. (1) There shall be levied and collected. firJr ~ n,vm~e ~ holder ~t the.rate o:t three rupe-es and 3ever1ty five plrlse J)e?' hectare:
+Provided that the prnvJaion of this aub-s-action shall, _in re~pect o!. a holdinJ held by a mt:-mlJcr c.f Schedu1ed Castec or 8eh8duled Tdbes sh,;U. 'have effect aa if for the worc1s "six i' e-dares", tlw words ''ten hectar~" ,"-· ·~~,r a.pct a s_haW place it. t!) ilie <:redit of separa_te fund tc;> be ¢alled the. ' ~ary ~chool. Buildings {l:b~ruction Fund and such cre_dit to the - /laid: fund· shal'l be an expmditure charged on the Consolidated Fund of the State of. Madhya Pi;ade&.. .. ·(2) The State Goyermmnt shall every year ma~~e its contribution 1:o of pui-pose,:ortlyjo,muc)lf.amiurit lri ·the credit.. o! 'thi?:fi.md' shal1'; be_,' ollott'ed:" tfo~;ernrttent'.\::f6r.. 'th!:lt dmrlct. '. ·,. '' -~ ' Qor1struc:ti6h:Fund/ inchding ·. the in.vestment or rff-l~1vcGtm<?nt of sums and '>piratloo of
+PART It'!-:-FOREST DEVELOPMENT_ce$s -,'.i/:;: '}fp.r;est,(:,.P~rtment''.· includes' t'tle. Fores,t Development. /! (b/th~ '~iJ;~~i~•,,i·~rest shan produce" have' the meaning assigned ".. tq,i-that, e~re.ssion. in cl_ause (4) of. section 2 of the Indian. :,,/,,/,;\Fo_i~~t Ad;.19,27_'(hh 1~:ot1927}i.....•.,. ·r """""·" ~ = = = ~: = -~ ,~ . == H ;- =~=-===;:=== t.:l
+(3) The forest development. ce¥' payable under s,iil>-sectl~n. (l),in •. _respect o fo.tcs.t produce sold or supplied py the Forest Department shall tie payable by tho p~rson to whorn the forest produco is ~ld · or supplied and shall be C\lllecte.:t by and re't:overed by the officer • official of the Foreut,-;Departrnerit ·, concerned with such sale or t;upp'Qy at the time of section (l) shall ftrsribe credi_led to the Con_solidateci:f\md of the.St•~te ..Con..~l_icfoted li'ui:{d of the State.an 'amount. equlyalent. to the proceeds of be fund,to called the Forest Development. Fund and such c:redlt to the : said- fund shall ·be. a:p expenditure charged on the Consolidated Fund, . of th~:.'State of Madhya Pn~desh. · . of the State Go,~~r'r,ment, be utilised for'-· ~•,_... • I
+(b).' atfo~·est_nt\rn{ re~f~i-e~tatlon and rehabilit.ation.of forest-~ and oI I},: <\;/;:: ":,,.,.: ' a. h. a li b.• ~. in ac;!C1rcfo~ce with thJ ruies made in this lbehalf: '. PART iv-MJNEJRAL, AREAS DEVELOP~ .. J <) 'r:: t o:f 1957); ,~
+(b) "land" ineaus· land held under a mining lease for undertaking
+(c)., mine.,ra. a~e~s development ceS,!\". meas cesa levied ' under ·u:naer 1957) r,:1d ind,1des.any paymenb made or likely to be made cnse m:,iy be for the tlght or raising minerals from th~ land under · the said Act; {e) ·words..\ nd (~xpresslons u~e<l bul not definert in this part and ---~-· ., ~ ( ',,,,,,,,.<..:,... ~ " to the ~l'!,y or dead n-.nt., t.i;. thu r.ase,nay be, wh.ich,wcr 111 histher. person towhom the mining Jeane is g.rau:!:ed. · . accord~ with the ru.les m~cle in this beh.al.f, be collect&d by \lOh! agendei'J.imd in such manner as may ~ prl?'..;cdbed ~:n.d. shall be ClppUed towari!B dlwelopmen t of. minernl bear~ areas.
+PART V-MISCELL.ANEOUS 10.:ilfi ~ny. difficulty ndses i~ givins effect to the provisions of th.15 Power to iremovo Act, the s.tate Government may, by <lirder not inconsistent with the difficulty, . ~ Provmd that no such order ·shall be made Qfter the expiry of a Engfanaticm.--;-Iri this section the expression "commencernetnt of the rel.evnnt' d~,t.e of co~nencement, appointed under sub-sectl.on (3) of.m:;tion 1, in ~ation to that provisiot). make T'l.Uis.to carry out the purposes of this Act. ru.lN. •lil
+(2) rules n{~de under this. Act shall be laid on the table of the State umslntive Assembly. ••,. '• m. an.fU'!T: ~ ii,,'T<'; 'j7@R ( f.RT ~ 1712002." fm:) ii, ffl ti a:r:!"ffi. ~ u. ;;ft_ 2-22 0.,1«>1~ 'NR/38 fu. f'ffif{, fc::'li'I> 30-5-2001." ( &lttltil~Oi ) ~~ gcfi1w1a ~ 97-1,; J ~. ~, fc::'li'I> 23 3ITTI 2002-~ 3, ffi> 1924 am: M'tl ~~ ciil<f "fci'lWT rm tj311t-1l/, ~ cfi<."l/101 'l;cR, U<./1"{ · ~- fc::'li'I> 23 3ITTI 2002 3T:f'1IB,ITT{ m ~ t ~. wtm,mur cfit ~ ii, ITT(( wi;mra f<n>:rr.mn t u \§\llM~ ii;~ ii; 11"! o'-ll:.11~~11'jmt ~- ~- a,i)<i<i!I, 5'1-~ 194 (34) I 94 (35) ( ~ 12 W_2002) 0f1lft•I$ ~ l ~ ) ~, 2002 = "lfllRf"'l ~ ~ ~ ii,.,,,l@~ fc 'IR-lJ w ~\ f1'-1fafoia ~ ii <Fe:,ffe.if.!'ffern 'l!i:-st! 3W-.!Rllll cj;j "ffi1Jll ' ~ tlnl<'lim iITTJ"IR (WlihR) 31f,#r,:rq, 2002 (,i;. 12 B'I. 2002) t_ 3 Tih1•11 ~. tlffil'l'I~ <RT'IR 31f,#r,:rq, 1982 ( ~ 15 WI_ 1982) (1'im ~~ ~ 31f,#r,:rq ~ T'!l wm~ m. ~ WI, * tl <!ft 'ITU ~ ~ 3'.!"l'!TT'I wii ~,1'll<ft >,;T ~ ~ ~%<1i'l!RT.
+
+## Provision 3
+
+3. ~ 31f,#r,:rq <!ft 'ITU 7 <!ft '3'l'ITU ( 1 ) ii~'' zj ~ •' ~..iR 'TT, ~' 'oT'! ~ ' ' B'fi m ;;rntrr. <fll:P:: mw, <fll:P:, ~ 23 ~ 2002 ~ 3053/21~3'!fl1R"9111/01.-'1Jffil~m'!'IR* ~ 348 ~'l UG (3) ~ ~ii, tlnlM~ <RT'IR (<ffil'R) ' 31f~. 2002 (sf;. 12 W_2002) cj;j am.fl ~W"fllR'f *mf~il~~f<!;1n " @T 't tlffil'l'I~:,;- W"fllR'f ii; 'lllJ '\'t <I'll ~~:j'ijl{, 3!ll. 'Q;fl. ") il Ci\ I, ' '!-'ilf"qq _ \9ffifl'I<! u;,r<r,!, ~ 23 3fiIB 2002
+CHHAITISGARH ADHINIYAM (No.12 of 2002) THE CHHATTISGARH KARADHAN (SANSHODHAN) ADHINIYAM, 2002
+An Act further to amend the Chhattisgarh Karadhan Adhiniyam, 1982 (No.15 of1982). or Be it enacted by the Chhattisgarh Legislature in the Fifty-third Year of the Republic India as follows:-I. (I) This Adhiniyam may be called the Chhattisgarh Karndhan (Sanshodhan) Adhiniyam, 2002 (No. 12 of 2002).
+(2) It extends to the whole of Chhattisgarh State.
+(3) It shall come in to force from the date of publication in the official Gazette. . The Chhattisgarh Karadhan Adhiniyam, 1982 (No. 15 of 1982) (hereinafter rcfe1Tc<l to as the Principal Act) shall have effect subject to the amendments specified in Section 3.
+3. In sub-section (I )of Section 7 of the Principal Act, forthe, words "two percent" the words "three percent" shall be substituted. Raipur: Member-in-charge Dated: \ t
+

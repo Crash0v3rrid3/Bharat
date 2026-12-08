@@ -24,10 +24,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) supplying fish to the public from such fishery, or
 (iii) any other object which the State Government may, by notification in the Official Gazette, declare as ancillary or incidental to the aforesaid objects.
 
-**Citation candidates**
-
-- [[Statutes/west-bengal/1954-west-bengal-the-west-bengal-estates-acquisition-act-cdb84b9db0-7e12dd0fa76e]]
-
 ## Provision 3
 
 3. Act to over: ride oth laws, et.—The provisions of this Act shall have effect notwithstanding anything to the contrary contained in any . other law or in any contract express or implied or in any instrument and notwithstanding any usage or custom to the contrary.

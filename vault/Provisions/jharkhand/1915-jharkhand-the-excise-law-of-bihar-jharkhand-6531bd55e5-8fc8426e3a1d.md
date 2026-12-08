@@ -44,6 +44,10 @@ Preamble - WHEREAS, the Legislature of the State of Bihar is not in session; AND
 (d) expressions used in this Ordinance but not defined herein shall have the same meaning as are respectively assigned to them in the Bihar and Orissa Excise Act, 1915 (Bihar and Orissa Act II of 1915) or the rules made thereunder.
 3. Prohibition of consumption or possession of intoxicants- Save as provided in this Ordinance no person shall posses or consume any intoxicant in the State of Bihar
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-jharkhand/fda9b3e9d6d2f673-797aae5134d9]]
+
 ## Provision 4
 
 4. Exceptions -(1) Noting in section 3 shall apply to –

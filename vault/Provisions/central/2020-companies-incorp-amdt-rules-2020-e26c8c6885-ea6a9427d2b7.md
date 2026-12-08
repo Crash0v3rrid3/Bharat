@@ -11,6 +11,54 @@ Original: [[Statutes/central/2020-companies-incorp-amdt-rules-2020-e26c8c6885-ea
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Companies (Incorporation) Amendment Rules, 2020.
+(2) They shall come into force with effect from the 23rd February, 2020.
+
+## Provision 2
+
+2. In the Companies (Incorporation) Rules, 2014 (hereinafter referred to as the said rules), for rule 9, the following rule shall be substituted, namely:-“9. Reservation of name or change of name.- An application for reservation of name shall be made through the web service available at www.mca.gov.in by using web service SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus: INC-32), and for change of name by using web service RUN (Reserve Unique Name) along with fee as provided in the Companies (Registration Offices and Fees) Rules, 2014, which may either be approved or rejected, as the case may be, by the Registrar, Central Registration Centre after allowing re-submission of such web form within fifteen days for rectification of the defects, if any, with effect from the 23rd February, 2020.”
+3. In the said rules, in rules 10, 12, sub-rule (1) of rule 19, sub-rules (1), (2), (3), (4), (7) and (9) of rule 38, for the words, letters, figures and brackets,, “Form No INC-32 (SPICe), wherever they occur, the letters, brackets, words and figures “SPICe+ (Simplified Proforma for Incorporating Company Electronically Plus: INC-32)” shall be substituted with effect from the 23rd February, 2020
+4. In the said rules, in rule 38, in the marginal heading, for the word, brackets and letters “Electronically (SPICE)”, the words, brackets and letters “Electronically Plus (SPICE+)” shall be substituted with effect from the 23rd February, 2020.
+5. In the said rules, in rule 38A,-
+(i) in the marginal heading, for the words, brackets and letters “and Employees’ Provident Fund Organisation (EPFO) Registration”, the words, brackets and letters “,Employees’ Provident Fund Organisation (EPFO) Registration and Profession Tax Registration and Opening of Bank Account” shall be substituted;
+(ii) for the letters “AGILE”, the letters “AGILE-PRO”, shall be substituted;
+(iii) after clause (c), the following clauses shall be inserted, namely:-“(c) Profession Tax Registration with effect from the 23rd February, 2020
+(d) Opening of Bank Account with effect from 23rd February, 2020.”.
+6. In the said rules, in the annexure,-
+(i) for forms “RUN, e-form No INC-32 (SPICe), and e-form No.INC-35 (AGILE), the following forms shall be substituted, namely:-Pursuant to sections 4, 7, 8(1), 12, 152 and e+ SPIC 3 of the Companies Act, 2013 read ith rules made thereunder – PART – A
+1. (a) Type of Company LLPIN
+(b) Class of Company
+(c) Category of Company
+(d) Sub-category of Company
+2. Main division of industrial activity of the company Description of the main division
+3. Particulars of the proposed or approved name i. ii
+PART - B
+4. Whether Articles of Association is entrenched o Yes o No Details of such articles Sr. No. Article Number Short description on entrenchment of the clause
+5. *
+6. *Capital structure of the company Total authorized share capital (in Rupees) Authorized share capital Equity Preference Unclassified Number of shares Nominal amount per share (in Rupees) Total amount (in Rupees) Total subscribed share capital (in Rupees) Subscribed share capital Equity Preference Number of shares Nominal amount per share (in Rupees) Total amount (in Rupees)
+(ii) *Details of number of members
+(a) Enter the maximum number of members
+(b) Maximum number of members excluding proposed employees
+(c) Number of members
+(d) Number of members excluding proposed employee(s) III. Address of the Company
+7. (a) *Correspondence address *Line I Line II *City *State/Union Territory * Pin code *District *Phone (with STD code) -Fax *email ID of the company Subscriber and Directors Details
+(a) *Number of first subscriber(s) to MOA and directors of the company Having valid Not having valid
+DIN DIN Total number of first subscribers (non-individual + individual) Number of non-individual first subscriber(s) Number of individual first subscriber(s) cum director(s) Total number of directors (director(s) who is/are not subscriber(s) + subscriber(s) cum director(s) as mentioned in above Row no. 3)
+(b) *Particulars of non-individual first subscriber(s) *Category *Corporate identity number(CIN) or foreign company Pre-Fill registration number(FCRN) or any other registration number *Name of the body corporate Registered office address or Principal place of business in India or Principal place of business outside India *Line I Line II *City *State /Union Territory *Pin code *ISO Country code Country *Phone (With STD/ISD code) -Fax *email id Particulars of the authorised person *First Name Middle Name *Surname *Father’s First Name Father’s Middle Name *Father’s Surname * Gender *Date of Birth *Nationality □ PAN □ Passport number Verify Details Aadhaar number *Place of Birth (District & State) *Occupation type *Area of Occupation *Educational qualification Present Address *Line I Line II *City *State /Union Territory *Pin code ISO Country code Country *Phone (With STD/ISD code) -Mobile Fax *email id Kind of shares subscribed Number of subscribed Amount of shares shares subscribed Equity shares Preference shares
+(c) *Particulars of individual first subscriber(s) (other than subscriber cum director) I *Director Identification number (DIN) Pre-Fill *Name Kind of shares Number of subscribed Amount of shares subscribed shares subscribed Equity shares Preference shares I *First Name Middle Name *Surname *Father’s first name Father’s middle name *Father’s surname *Gender *Date of Birth *Nationality Place of Birth Area of Occupation If ‘Others’ selected, please specify Educational Qualification * □ PAN □ Passport number Verify Details Aadhaar number *email ID Permanent Address *Line I Line II *City * State/ Union Territory Pin code *P *ISO Country code Country *Phone (with STD/ISD code) -Present address Line I Line II *City *State/ Union Territory *Pin code *ISO Country code Country *Phone (with STD/ISD code Submit the proof of identity and proof of address under attachments. I *Director Identification number (DIN) *Name *Gender *Date of Birth *Nationality *Designation *Category Whether □ Chairman □ Executive director □ Non-executive director *Name of the company or institution whose nominee the appointee is *email ID Number of entities in which director have interest (Need not to mention if such entity is having CIN/FCRN/LLPIN) *Registration number *Name *Address Nature of *Designation interest Percentage of Shareholding Amount Others (specify) I *First Name Middle Name *Surname *Father’s first name Father’s middle name *Father’s surname *Gender *Date of Birth *Nationality *Place of Birth Area of Occupation If ‘Others’ selected, please specify Educational Qualification * □ PAN □ Passport number Verify Details *Designation *Category Whether □ Chairman □ Executive director □ Non-executive director *Name of the company or institution whose nominee the appointee is *email ID Permanent Address *Line I Line II *City * State/ Union Territory *Pin code *ISO Country code Country *Phone (with STD/ISD code) -Present address Line I Line II *City *State/ Union Territory *Pin code *ISO Country code Country *Phone (with STD/ISD code Voter's identity card number Driving license number Aadhaar Number Submit the proof of identity and proof of address under attachments. Number of entities in which director have interest *Registration number *Name *Address Nature of *Designation interest Percentage of Shareholding Amount Others (specify) I *Director Identification number (DIN) *Name *Gender *Date of Birth *Nationality *Designation *Category Whether □ Chairman □ Executive director □ Non-executive director *Name of the company or institution whose nominee the appointee is *email ID Number of entities in which director have interest (Need not to mention if such entity is having CIN/FCRN/LLPIN) *Registration number *Name *Address Nature of *Designation interest Percentage of Shareholding Amount Others (specify) *First Name Middle Name *Surname *Father’s first name Father’s middle name *Father’s surname *Gender *Date of Birth *Nationality *Place of Birth *Area of Occupation If ‘Others’ selected, please specify *Educational Qualification * □ PAN □ Passport number Verify Details *Designation *Category Whether □ Chairman □ Executive director □ Non-executive director *Name of the company or institution whose nominee the appointee is *email ID Permanent Address *Line I Line II *City * State/ Union Territory *Pin code *ISO Country code Country *Phone (with STD/ISD code) -Present address *Line I Line II *City *State/ Union Territory *Pin code *ISO Country code Country *Phone (with STD/ISD code) -Voter's identity card number Driving license number Aadhaar Number Submit the proof of identity and proof of address under attachments. Number of entities in which director have interest *Registration number *Name *Address Nature of *Designation interest Percentage of Shareholding Amount Others (specify) V. OPC Nomination
+9. (a) *Nomination I *, the subscriber to the memorandum of association of do hereby nominate * who shall become the member of the company in the event of my death or incapacity to contract. I declare that the nominee is eligible for nomination within the meaning of Rule 3 of the Companies (Incorporation) Rules, 2014.
+(b) *Particulars of the Nominee Pre-Fill *Place of Birth (District & State) *Occupation type *Area of Occupation *Educational qualification Permanent Address *Line I Line II *City *State /Union Territory *Pin code *ISO Country code Country *Phone (With STD/ISD code) -Mobile Fax *email id *Whether present address is same as the permanent address □ Yes □ No Present Address *Line I Line II *City *State/Union Territory *Pin code *ISO Country code Country Phone (With STD/ISD code) Mobile Fax *Duration of stay at present address Years Months If Duration of stay at present address is less than one year then address of previous residence *Proof of identity *Residential Proof VI. Stamp Duty
+10. Particulars of payment of stamp duty VIII. Attachments Attachments
+1. *Memorandum of association;
+2. *Articles of Association;
+3. Declaration by first subscriber(s) and director(s) (Affidavit is not required to be attached);
+4. Proof of Office address (Conveyance/Lease deed/Rent Agreement along with rent receipts);
+5. Copy of the utility bills (not older than two months);
+6. Copy of certificate of incorporation of the foreign body corporate and resolution passed by foreign company or authority given through constitutional document;
+7. Resolution passed by promoter company;
+
 ## Provision 8
 
 8. Attach Attach Attach Attach Attach.—Interest of first director(s) in other entities;
@@ -66,9 +114,4 @@ DSC BOX
 (iii) in form No. INC-33, the letters, words and brackets “MOA language 0 English 0 Hindi SRN of form (RUN)” shall be omitted;
 (iv) in form No. INC-34, the letters, words and brackets “AOA language 0 English 0 Hindi SRN of form (RUN)” shall be omitted;
 (v) in Form No.URC-1, the words and letters “Form language 0 English 0 Hindi SRN of RUN” shall be omitted. F. No. 1/13/2013 CL-V, Vol.IV K.V.R. MURTY, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), vide number G.S.R. 250(E), dated the 31st March, 2014 and last amended vide number G.S.R.793 (E) dated the 16th October, 2019.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 154]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 

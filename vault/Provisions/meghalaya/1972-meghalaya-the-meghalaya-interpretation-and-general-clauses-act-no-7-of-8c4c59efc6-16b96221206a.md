@@ -87,10 +87,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (69) “writing” – expressions referring to writing shall be constructed as including reference to printing, typewriting, photography and other modes of representing or reproducing words in a vehicle form;
 (70) “year” means a year reckoned according to the Gregorian Calendar.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 4
 
 4. Definitions in enactments to apply unless the context otherwise requires.—In every enactment, where a word is defined -

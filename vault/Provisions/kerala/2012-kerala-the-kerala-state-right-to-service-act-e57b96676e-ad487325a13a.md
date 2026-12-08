@@ -11,6 +11,11 @@ Original: [[Statutes/kerala/2012-kerala-the-kerala-state-right-to-service-act-e5
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) This Act may be called the Kerala State Right to Service Act, 2012.
+(2) It shall come into force on such date as the Government may, by notification in the Gazette, appoint.
+
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -51,6 +56,9 @@ Provided that the second appellate authority may admit the appeal after the expi
 (7) An appeal under sub-section (4) shall be disposed of within a period equivalent to that of the stipulated time limit.
 (8) Where the designated officer does not comply with the direction given by the first appellate authority under sub-section (2) of this section, the person aggrieved by such non-compliance may file an application directly to the second appellate authority and such an application shall be disposed of in the same manner in which a second appeal is to be disposed of under this Act.
 (9) Where the designated officer does not comply with the direction for providing the service under sub-section (5) of this section, then the person aggrieved by such non-compliance may file an application directly to the second appellate authority and such an application shall be disposed of in the same manner in which a second appeal is to be disposed of under this Act.
+
+## Provision 7
+
 7. Procedure to be followed in appeal. -The first appellate authority and the second appellate authority, while deciding an appeal under this Act, shall have the same powers as are vested in a civil court while trying a suit under the Code of Civil Procedure, 1908 (Central Act 5 of 1908) in respect of the following matters, namely:—
 (a) requiring the production and inspection of documents;
 (b) issuing summons for hearing the designated officer and the appellant; and

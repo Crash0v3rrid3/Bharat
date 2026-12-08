@@ -23,7 +23,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 SCHEDULE S. No. Name of the Post Scale of Post No. of Posts . Registrar Rs. 12,000-375-16,500 . Principal Private Secretary Rs. 10,000-325-15,200 . Section Officer-cum-Court Officer Rs. 6,500-200-10,500 . Private Secretary Rs. 6,500-200-10,500 . Personal Assistant Rs. 5,500-175-9,000 . Hindi translator Rs. 5,000-150-8,000 . U.D.C. Rs. 4,000-100-6,000 . Steno/Typist Rs. 4,000-100-6,000 . L.D.C. Rs. 3,050-75-3,950-80-4,590 . Jamadar Rs. 2,610-60-3,150-65-3,540 . Peon/Farrash Rs. 2,550-55-2,660-60-3,200 . Driver Rs. 3,050-75-3,950-80-4,590. Notification: No. GSR 426(E), dated 28-7-1997.
 1. Substituted by the Securities Appellate Tribunal (Salaries and Allowances and Other Conditions of Service of the Officers and Employees) (Amendment) Rules, 2003, w.e.f. 9-7-2003.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-

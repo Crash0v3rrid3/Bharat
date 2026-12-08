@@ -204,10 +204,6 @@ Provided that it shall not be necessary for the members of such committees to be
 (2) All copies issued under this section shall be certified by the Chief Administrative Officer of the Board in the manner provided in section 76 of Indian Evidence Act, 1872.
 (3) The powers conferred on the Chief Administrative Officer by sub-section (2) may be exercised by such other officer or officers of the Board as may either generally or specially be authorized in this behalf by the board. TamiL NadU goverNmeNT gazeTTe exTraordiNar
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 27
 
 27. Powers and functions of the board.—(1) Subject to any rules that may be made under this act, the general superintendence of all trust and endowment shall vest with the board and it shall be the duty of the board to exercise its powers under this act, as to ensure that the trust and endowment under its superintendence are properly maintained, controlled and administered and the income thereof is duly applied to the objects and for the purposes for which such trust and endowment were created or intended:

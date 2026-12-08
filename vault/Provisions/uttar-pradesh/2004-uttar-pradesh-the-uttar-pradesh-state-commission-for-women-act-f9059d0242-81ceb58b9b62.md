@@ -27,6 +27,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER-II
 THE STATE COMMISSION FOR WOMEN
 
+**Citation candidates**
+
+- [[Additional Documents/act/uttar-pradesh/f2f71e0be1ec5cf1-b66ffcb9839d]]
+
 ## Provision 3
 
 3. Constitution of the Commission.—(1) The State Government shall, by notification, constitute a body to be known as the Uttar Pradesh State Commission for Women to exercise the powers conferred on, and to perform the functions assigned to, it under this Act,

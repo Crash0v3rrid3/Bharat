@@ -99,6 +99,19 @@ A B APPLICANT for return of documents. AND
 29. Seal and emblem.—The official seal and emblem of the Tribunal shall be such as the Govern- C D RESPONDENT ment may specify. DETAILS OF APPLICATION:
 30. Dress for the Members and Staff of the Tribu-
 
+## Provision 31
+
+31. Dress for the parties.--A legal practitioner or, (iii) Designation and office in which employed as the case may be, a presenting officer shall appear
+(iv) Office Address before the Tribunal in his professional dress if any, and if there is no such dress:— (v) Address for service of all notice
+2. Particulars of the respondent:
+(i) if a male, in a closed collared coat or in an open collared coat with white shirt, (i) Name and|or designation of the respondent trousers and a tie;
+(ii) Office address of the respondent
+(ii) if a female, in a saree or in any other dress (iii) Address for service of all notices in where or any other light colour.
+3. Particulars of the Order against which appli-cation is made: No. A-11O19|42(2)|85-AT The application is against the following order: P. G. LELE, Director.
+(i) Order No. FORM I (ii) Date
+(iii) Passed by (See rule 4)
+(iv) Subject in brief APPLICATION UNDER SECTION 1^ OF THE 4. Jurisdiction of the Tribunal: ADMINISTRATIVE TRIBUNALS ACT,l960 Tho applicant declares that the subject matter of the order against which he wants rcdressal For use in Tribunal's Office is within the jurisdiction of the Tribunal.
+
 ## Provision 9
 
 9. Details of the remedies exhausted:— The Registrar, The applicant declares that he has availed of all Orissa Administrative Tribunal the remedies available to him under the rele-vant service rules, etc. Bhubaneswar. (Give here choronologically the details of re-

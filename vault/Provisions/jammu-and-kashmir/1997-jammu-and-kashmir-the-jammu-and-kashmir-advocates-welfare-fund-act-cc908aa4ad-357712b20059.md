@@ -41,7 +41,6 @@ ADVOCATES WELFARE FUND ACT,
 
 **Citation candidates**
 
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 3]]
 - [[Provisions/jammu-and-kashmir/1997-jammu-and-kashmir-the-jammu-and-kashmir-advocates-welfare-fund-act-cc908aa4ad-357712b20059#Provision 22]]
 - [[Provisions/jammu-and-kashmir/1997-jammu-and-kashmir-the-jammu-and-kashmir-advocates-welfare-fund-act-cc908aa4ad-357712b20059#Provision 3]]
 - [[Provisions/jammu-and-kashmir/1997-jammu-and-kashmir-the-jammu-and-kashmir-advocates-welfare-fund-act-cc908aa4ad-357712b20059#Provision 5]]

@@ -28,10 +28,6 @@ Provided that felling of trees shall not be undertaken in a particular plot of l
 Explanation 1.—For the purposes of this section, "rural area" shall include all areas under Gram Panchayat and exclude the areas under Municipality, Notified Area Authority or Municipal Corporation.
 Explanation 11.—For the purposes of this section 'Municipality' and 'Notified Area Authority' shall have the same meaning as defined in the West Bengal Municipal Act, 1993. West Ben. Act
 
-**Citation candidates**
-
-- [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818]]
-
 ## Provision 6
 
 6. Procedtire for obtaining permission to fell trees.—(1) Every application under section 5 shall be in writing giving particulars of the tree, the details of the plot of land on which the tree is located and the reasons for felling the tree and shall be accompanied with such fee, as may be prescribed. THE KOLKATA GAZE rm., EXTRAORDINARY, APRIL 12, 2006(cid:9) PART HI The West Bengal Trees (Protection and Conservation in Non-Forest Areas) Act, 2006. (Sections 7-9.)

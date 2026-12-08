@@ -115,11 +115,6 @@ Provided that no share shall be payable to: 1) sons who have attained legal majo
 (3) and (4).
 Provided also that the widow or widows and the child or children of a deceased son shall receive between them in equal parts only the share which that son would have received if he has survived the subscriber and had been exempted from the provisions of clause (1) of the first provision. Note – Any sum payable under these rules to a member of the family of a subscriber vests in such member under sub-section (2) of Section 3 of the Provident Fund Act, 1925. ii) When the subscriber leaves no family -If a nomination made by him/her in accordance with the provisions of Rule 5 in favour of any person or persons subsists, the amount standing to his/her credit in the Fund or the part thereof to which the nomination relates, shall become payable to his/her nominee or nominees in the proportion specified in the nomination. Note 1 – When a nominee is a dependent of the subscriber as defined in clause (c) of Section 2 of the Provident Funds Act, 1925 the amount vests in such nominee under sub-section (2) of Section 3 of that Act. Note – when a subscriber leaves no family and no nomination made by him/her in accordance with the provisions of rule 5 subsists or if such nomination relates only to part of the amount standing to his/her credit in the Fund, the relevant provisions of clause (b) and sub-clause (ii) of clause (c) of sub-section (1) of Section 4 of the Provident Funds Act, 1925 are applicable to the whole amount or the part thereof to which the nomination does not relate.
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-provident-funds-act-0a783652f3-40918c34c24f#Provision 2]]
-- [[Provisions/central/1925-the-provident-funds-act-0a783652f3-40918c34c24f#Provision 4]]
-
 ## Provision 19
 
 19. Deduction – Subject to the condition that no deduction may be made which reduces the credit by more than the amount of any contribution by the Corporation with interest thereon credited under rules 10 and 11 before the amount standing to the credit of a subscriber in the Fund is paid out of the Fund, the Corporation may direct the deduction therefrom and payment to the Corporation of -a) any amount, if a subscriber has been dismissed form the service for grave misconduct: Provided that, if the order of dismissal is subsequently cancelled, the amount so deducted shall, on his/her reinstatement in the service be replaced at his/her credit in the Fund;
@@ -128,10 +123,6 @@ Provided also that the widow or widows and the child or children of a deceased s
 ## Provision 20
 
 20. Payment – When the amount standing to the credit of a subscriber in the Fund, or the balance thereof after any deduction under rule 19, becomes payable, it shall be the duty of the Accounts Officer, after satisfying himself when no such deduction has been directed under that rule, that no deduction is to be made to make payment as provided in Section 4 of the Provident Funds Act, 1925. Note – When the amount standing to the credit of a subscriber has become payable under Rule 17 or 18 the Accounts Officer shall authorise prompt payment of that portion of the amount standing to the credit of a subscriber in regard to which there is no dispute or doubt, the balance being adjusted as soon after as may be.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-provident-funds-act-0a783652f3-40918c34c24f#Provision 4]]
 
 ## Provision 21
 

@@ -27,6 +27,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Observance of work. – (1) The State Commission and the District Forum shall list sufficient matters on each working day, to ensure that the work does not finish before the close of the hearing hours as prescribed in Regulation 5 of the Consumer Protection Regulations, 2005.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/bf132696586794d0-b437fd64e548#Provision 5]]
+
 ## Provision 4
 
 4. Inspection of State Commission. — (1) The President or a Member of the National Commission duly authorised by him shall inspect each State Commission at least once in a calendar year and prepare a report of such inspection and submit the same to the National Commission within fifteen days of such inspection.

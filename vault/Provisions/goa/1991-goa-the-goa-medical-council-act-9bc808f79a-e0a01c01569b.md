@@ -123,6 +123,9 @@ Provided that, the number of vacancies shall at any time not exceed five.
 ## Provision 12
 
 12. Fees and allowances to members of Council and Executive Committee.— There shall be paid to the President, Vice-President and other members of the Council, and to the members of its Executive Committee, such fees and allowances for attendance at meetings, and such reasonable travelling allowance, as shall from time to time be prescribed.
+
+## Provision 12A
+
 12A. Honorarium /Remuneration to the President and office bearers.---- The Council may prescribe suitable honorarium/remuneration to the President and to such office bearers as it may deem necessary.
 
 ## Provision 13

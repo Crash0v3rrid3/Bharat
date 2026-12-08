@@ -86,6 +86,9 @@ Explanation= "non-resident Indian" means a person oflndian origin,' who is eithe
 (hi) in sub-section (3), for the words "five thousand rupees", the words "ten thousand rupees" shall be substituted;
 (iv) in sub-section (4), for the words "five thousand rupees", the words "ten thousand rupees" shall be substituted; and
 (v) in sub-section (S), for the words "five thousand rupees", the words "ten thousand rupees" shall be substituted.
+
+## Provision 22
+
 22. In the principal Act, sections 71 and 72 shall be omitted. ....... ' PUNJAB GUVT. GAZ. (EXTRA), APRIL 16, 2013 :CHTR26, 1935 SAKA) --Z-3-.-I-n-t-h-e-p-r-i'-1c-i-pAa"c' t, for section 75, the following section shall be substituted, namely> "75. (1) the commencement of this Act, the East Punjab,. )rban Rent Restriction Act, t 949 (East Pu.njab Act savings. No.Ill of i949), is hereby repealed:
 Provided that such repeal shall not affect.-
 (a) the previous operation of the Act so repealed or anything duly done or suffered thereunder;

@@ -53,10 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) Every process issued by an authorised inquiring authority for the attendance of any witness or for the production of any document shall be served and executed through the District Judge within the local limits of whose jurisdiction the witness or other person, on whom the process is to be served or executed, voluntarily resides or carries on business or personally works for gain, and, for the purpose of taking any action for the disobedience of any such process, every such process shall be deemed to be a process issued by the District Judge.
 (4) Every authorised inquiring authority making any departmental inquiry under this Act shall be deemed to be a civil court for the purposes of sections 480 and 482 of the Code of Criminal Procedure, 1898 (5 of 1898).
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 6
 
 6. Territorial limits in which powers specified in section 5 may be exercised.—For the purpose of exercising the powers specified in section 5, the territorial jurisdiction of every authorised inquiring authority shall extend to the limits of the territory to which this Act extends.

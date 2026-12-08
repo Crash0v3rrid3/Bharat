@@ -11,11 +11,8 @@ Original: [[Statutes/central/2007-energy-conservation-the-form-and-manner-for-su
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 4
+## Provision 6
 
-4. 'Ir‘,t(cid:9) OtiviviiM —re* aril 84it)t@t•ti-trifkr. sztaqi N.11711,3 * 5t411 f 71R 'WM ZTET, fiEfill*filzt 3 * zitN(cid:9) 01T-c *1 ** Tei,•aftfte4miiittagrefiziwT -ticirtiro (cid:9) • wtzw,..1w 444.0 vff TR.(cid:9) * rce-K -strtirfff is vir.iftral-wrzitkrT 3ftytitrim rig t
-5. -ak-ft (cid:9) -ma t 41fr(cid:9).sr-A-w. rfNfo (cid:9) 'Tff.fi-47,rviti 4 faro trfi (cid:9) ziftT5RiTrula 6idi, T9' 191114 'iii 3 *"3,:f-ritpf (1) g (cid:9) ('W) (cid:9) /A (X8(cid:9) fifkle 044fricti "Ft/ 61g 'SA 11111 (cid:9) 'WV Arfr 1 pa -4. io/6/2oo6-t) GI/ 0) THE GAZE11b OF INDIA:"EkTRAORDINARY 11gxr 1 ordvt.'64 11.14. r*-4 (cid:9) 1414t,* Tit TR V-Af aitt,40.4) AT* fetitir wt.*(cid:9) T. 13111121 Ditisttrr Ttri *ft (Zt1144-I(cid:9). • 3 (*)(cid:9) Ite!s4ipti 161 tr.-cortk(cid:9) t4Mtc1q 3T ITrt A•41i401 Vital *11, VAS, lt,..441171(cid:9) Ilfgaj(cid:9).(cid:9) • (wly *gm%(cid:9).(cid:9) •(cid:9) -(cid:9). , *.(cid:9) 4 • 1 (cid:9) 4.P:c • (cid:9) tir461 Thl *. i (cid:9) t limIN • * (cid:9), Thicr.(cid:9) atx.(cid:9) • (cid:9) • (cid:9).(cid:9) •
-5. '.(cid:9) 11 • (cid:9) 'ft, Wired* 4-414 Oh -f-Aft *trio
 6. * *410-'4t,itc41(1 .105(cid:9) bcsi(cid:9) ' lite (*to(cid:9) .(cid:9) Ricig4)(cid:9) kirrat (V) -..doti44-(11)(cid:9) '(Vit •.(cid:9). -.4tzkiZmillt701 reit4-fErsi vitt -.errqfern(cid:9) capts.(cid:9)
 7. 0
 71. rettot Tlitait(cid:9) 'RF14`
@@ -80,68 +77,4 @@ NOTIFICATION New Delhi, the 2nd' March, 2007 • 174(E).—in exercise of the po
 (a) submit in electronic form as well as hard copy to thedesignated agency, within three months, the first report iii thestatus of energy ooasuniption at the end of thepr,eviamifinancial year-in Form I of the Annexure; and
 (b) submit to the designated agencystibsequent 'reports* eadifmancial year iii the same Manner on the status Of energy conservation in Formal of theAnnexure. witT4tInee months of the close'of that financial year.
 (2) They Bureau may pre,scibe difforitfOnns foiliffereni*StonSfroin time to dine.
-4. Authentication of Data.---Every designated consumer`slantensure that all the data futnished under rule 3 are duly authenticated* the energy manager appointed.or designatedby the diaignated consumer, the Chief Executive or ' is nominee authorized for the purpose before it is seni,tit the designated (cid:9)under rule 3 of these rules. • 5. Supity4ifesta to-the lituretiu:,—(1) tvery designated $ i(cid:9) also firms the data in electronic fain as well as.hard cooyiiefetted to in dausts (a) and (14 of Stib4ule(1) ofgule 3 of tberoles,Aily autheliticated, in the manner prescribed in rule **Mese ni,les,.to theStirean'of Energy Efficien.(cid:9) • (cid:9) "(cid:9), U. N. PANTLA.R, Spl, Secy. Annexure Form-1 • Details of information regarding total energy consumed and specific energy consumption per Unit ofpioduction ' (See rule 3)
-1. Name of the Unit (cid:9)
-2. The Sector* to which unit falls (Refer Annex-1) •
-3. (a) Complete address of Unit's location (including Chief Executive's name & designation) with mobile. telephone, fax nos_ &
-(b) Year of Establishment •
-4. Registered Office address with telephone, fax nos. & e-mail fax nos. & e-mail of energy manager
-6. Production and capacity utilization details Year.(cid:9) Main Product Units Installed Actual %Capacity (Please.(cid:9) - Capacity Production Utilisation specify) (a) (b) (1)/a) x 100 Current financial •year Previous financial year -Curientfinancialyear. • Previousfinancial year-. 7.0(cid:9) Comitnuption audtost(cid:9) • CoksisuptiOn•and cost • 14edirielty-: -.(cid:9) • (4 yzutalliiMistrttNyh/year).. TotalCoitOtis: Million/year): PiaPtC4;a;i446Load.(kW). 4V) CsontraCtixf(kVA) with wry:
-(k) Com;eCted-lood(14) (B) -Own G.eneratiOn Thria.001ets (4 Annuaigeneration (yrdfioviriyhlyear) TotaiCost.-(Rs. Million/year). ..F ieLusvd (1.1SDADOX.SHS/LSFO)
-(iv) Gross calotific value OcCa1/14)
-(v) Annual fuel consumptiOn (td,n4e)
-(vi) To annual fuel cast (Rs; MilliOn), . (I)) Tiwo. 1ifttlwilinelienewitor • T Ainualvieraiion (ketrupaMilyear)
-(11) Fistlinad stilt(cid:9) was used •( C1011? 8(cid:9) IfOoal waspa stet Which grade i.e. cir= imported 'or-C/F opal of grade I:(cid:9) • Thrtoikcigkoine () A.tinUalstnepition (MillionkW1i/yuar)
-(6). Puelased (state which- type 0/fuel:liras used ' NO-, PI*10;CNG, Naphtha)(cid:9) • Cosi caktific value (lieal/SCM)
-(iv) Amitial fuelconsumption (SCM)
-(y) Total annual fuel cost.(Its.(cid:9). (C) Total generation of electricity (Million kWh/year) 4 (B) ta(i)4-14)441 (D) Electricity supplied•io the grid/others (specify) -. (Million kWh/year)(cid:9) • (E) total Electricity consumed (Million kWh/year).
-7. AM + C--D1
-7. 2 Fuel consul:option. and % cost for process heating (A) Coal () Gross calorific yalue (kCal/kg) 8 THE GAZE ITE OF INDIA; EXTRAORDINARY PART II-SEG 3(i) Current financial year (cid:9) Previous financial year
-(v) Quantity used for process beating (tonne/year
-(v) Total coal cost for process (Rs. Million/year) (B) Lignite (cid:9) • (cid:9) --() Gross datirific value (kCal,1cg) (i Quantity purchased (tOnne/year) k Quantity used for-Power generation (tonnes/year) (*) Qualltity used as rawnttat4ial if any (tonne/year)
-(y).9uitn.tity used for protialieating (tonne/year).
-(v) Total. lignite -cost forfio.cess (4.s: Million/year). _ (C) Blo-mass Other purchased(cid:9) foseld(pl. specify).." • bogguse,:rice husk, etc. (cid:9) •
-(1) -Average. moisture co14ent aifired (%) *ter-av Gross calta**iteaSfired(kCal/kg) •
-(iii)-*antiti Purchased (to:ant/year)
-(iv)-4iaitatity.u..Sed as ra,i:-inaterial, if any (tonne/year)
-(v) Quantity used for prooessleating (. tonne/year).
-(vi) Total haggase cost foi•proctss (Rs. Million/year). 73 Liquid ' (A) FUrnice011 -(x) Gross calorific value (kCalfkg) -(n) Quintity purchased (kUyear). Oh} QUantity used for powfir **aeration (Wyear) - (iv).Quantity used as raw mateilat if any (kUyear)
-(v) Quantity used for process heating (Wyear) •t
-(vi) TotalF.O.-Cost for procesil.Fating (Rs. Million/year) • - (B)(cid:9) Stoeir(l-Affs) .bresscalorifiCvalue(tcgtir4) Cli).91411qtY purer 011ie/Yee:4 (14: Quantity used for riower generation (tonne/year). •
-(iv) Quantity used-asrawmaterial, if any (tonne/year)
-(v) QUintity used tor-process heating (tonne/year)
-(vi) Total ILSHS Cost f*processheating (Rs. Million/y=4 (C) FLUgh gidPhui HeavY gtoelaiSBSI •
-(1) Grtiss calorific value (iCal/kg) R Quantity purchase (tonnes/year)
-(iii) Quantity:used for power generation (tonne/year)
-(iv) Quantity used.for rawmaterial; if any (tonne/year) .(v) Quantity used for process heating (tonne/year)
-(vi) Total 1-1SHS Cost for procesS heating (Rs. Million/year) (D) Diesel-oil
-(a) High Speed Diesel (IISD) (1.) Gross calorific value (kCallkg)
-(it) Quantity purchased (1(1.,/year) Quantity used for power generation (tonne/year)
-(iv) Quantity used as raw material, if any (kI iyear) . (v) Quantity used for process heating (1-.1,/year)
-(vi) Total 1-{SF Cost for process beating (Rs. Million/year) flt/T II—T M 3(i) nktff u6- 114:4: armurn —(cid:9) • Curr ent financial year Previous financial. year
-(b) Light Diesel 011CLD())
-(i) Gross cake' dvalue QcCal/kg) •
-(n) QuantitYPW`,sed (alYeaT) • -Quiintity used for power geneFaticav(idlYeas)
-(iv) Quantity used as ravi material; iffany (ItUyear) • - • (v) Quantity-used for process heating 4c:/year)
-(vi) Tocal-130 CP4 Pt *mess licathig (Rf,- Mi•lion/Yefr
-7. 4 *(cid:9) Gras •(cid:9). •( a -compremed Nfturidcre(CNG) -(cid:9) • • (1).Ctioss calorific(cid:9) (*al/Sa (cid:9) • • '01) "Quantity purthased(cid:9) sqvityea6 • (4 Quantity used fkavowergelieraike(niilliCat SCM/year.) Cry) Quantily USedssfaw.material;ifank(ntilliok SCM/Ye;a • (Y) QuantitY4s kit:1499:01 0040,31SCM/Year) (vi') Total oast f4sioiind 0) Licdfied PetratemiliGnii(Li'G)
-(i) gross calorialsie(keil/SCM)(cid:9)..
-(n) Quantiiypurchioled(cid:9) Schtliikar) fit) Quantity usedf or power generation (million SQ41/year)
-(iv) Quantity 'Used* rest Material, if any (nullion.ladWyear)
-(v)- Quantity iste for.ptocessteating (Intliktu SCM/Year)
-(vii) TOtal cost of LPG for process heating t4s, NtillionlYear Gas generated bypreductiwaste in the plaiii.**1,. used as 'fuel(cid:9) • () Nanae,
-0. i) Gross calorifir4lae.(lccal/SC Quantq-uSeitqorrisoisi hfAtthiliSPM/YeitT).
-(iv) Total costof bifoduct.gas far proCesplieating.. • (R.s. Million*si). (cid:9) •. 7.5(cid:9) Solid %wit -.(cid:9) • iaolid wasteielleridoll• kaki piii4antuse fold (0 Name(cid:9) • _ (cid:9) _ _
-(ii) Gross cilaciSetraltie (kCal/Kg)(cid:9) • • (iii) Quantity Used for process beating (tonne/year)
-(iv) Total cost of solid waste tor, prOcess beating ' •( Rs. Miilion/y*
-7. 6(cid:9) Liquid Waste • „ Liqidd effluent/waste generated m the plant and -used as hid 1
-(i) Name(cid:9). . (u) Gross calorific rattle (kCal/Kg)
-(iii) Qbantity used for process heating (tonneiyear).
-(iv) Total cost 'of liquid effluent for piocess heating (Rs. Million/year) -
-7. 7(cid:9) Others
-(i) Name(cid:9) •
-(ii) Average gross calorific value (kCalikg) Oil) Quantity used ifar power generation (tonnes/year)
-(iv) Quantity used foe process heat.(tonnes/year) 732 C:9°7.-12 (cid:9) (cid:9) 10 THE GAZETIE Of INDIA: EXTRAORDINARY fl),eisx II—SEc. 3(i) j Current finaalai year(cid:9) Previous financial year
-(v) Annual cost *Abe others source Annesure 1—Name of Sec ori ibleiniqum, cement, cheiniCa4(cid:9) fertilizers, gas cradcers, ironand Steel, naphtha crackers, pulp and Paper, pitiochemicals, petroleunirefinerles, sugar, textile. Armature 2—No tn(e*ng ore ) /1!M(cid:9) -(cid:9) Ifigh Speed Diesel PQ '•(cid:9) Likht Dies Oil Low Sulpkiir lleayy Stoci I ow Sulphur Furnce. 4. C.(cid:9) • Bicrlass tioetricity, ,Coalinported ••Inorian Coal grade F •. gituralf.las PiOallatural Gas Cave:aged Natural Gas Firma& Oil 1,4400ed Petroleum Gas Staiditid Cubic Metre (Lit ait 1.01325 ba
-1E. lte Litre Ten (10) latch
 

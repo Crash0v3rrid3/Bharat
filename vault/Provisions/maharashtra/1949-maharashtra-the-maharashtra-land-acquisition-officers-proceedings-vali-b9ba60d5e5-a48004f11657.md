@@ -46,7 +46,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 6. Insertion of new section 52A in Act I of 1894.— After section 52 of the Land Acquisition Act, 1894 (I of 1894), in its application to the Province of Bombay, the following section shall be inserted, namely:— “52A. Delegation.— Notwithstanding anything contained in the foregoing provisions, a Collector may, subject to the general or special orders of the Provincial Government, delegate any of his powers or functions under this Act to any officer not below the rank of a Mamlatdar or to a Land Acquisition Officer specially appointed by the Provincial Government in this behalf.”.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

@@ -131,10 +131,6 @@ REGISTRATION
 (ii) Every person whose name is entered in the register clause (i) shall be given a certificate of temporary registration in the prescribed form. Such certificate shall remain in force for such period as may be specified therein.
 (iii) Any person who possesses temporary registration under clause (i) shall not be eligible to stand as a candidate or to vote at any election held under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1947-the-indian-nursing-council-act-1e68c8ffa3-14b1432f12e9#Provision 11]]
-
 ## Provision 14
 
 14. Refusal of registration and removal and re- entry of names.—(1) Subject to such conditions as may be prescribed, the Council may, after giving an opportunity to the person concerned to be heard in his defense and after holding an inquiry in the prescribed manner, refuse to enter in the register the name of any person or may order the removal of the name of such person from the register.

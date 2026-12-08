@@ -241,10 +241,6 @@ Explanation: - In this section relative means the relations defined in section 2
 (6) The Executive Council shall not take any action in regard to the number, qualifications and emoluments of teachers and the fees payable to examiners except after considering the advice of the Academic Council and the Boards of Faculties concerned.
 (7) The Executive Council may subject to any conditions laid down in the Statutes delegate such of its powers, as it deems fit, to an officer or any other authority of the University or to a committee appointed by it.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 22
 
 22. Academic Council.—(1) The Academic Council shall be the Principal Academic Body of the University and subject to the provisions of this Act, the Statutes and the Ordinances, -

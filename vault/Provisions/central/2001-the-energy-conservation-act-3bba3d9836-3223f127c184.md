@@ -57,11 +57,6 @@ Provided that the State Government may specify a lower connected load or contrac
 CHAPTER II
 BUREAU OF ENERGY EFFICIENCY
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Statutes/bihar/1998-bihar-the-electricity-regulatory-commissions-act-9317953034-be97b321e723]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Bureau of Energy Efficiency.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Bureau to be called the Bureau of Energy Efficiency.
@@ -399,10 +394,6 @@ APPELLATE TRIBUNAL FOR ENERGY CONSERVATION
 ## Provision 30
 
 30. Appellate Tribunal.—The Appellate Tribunal established under section 110 of the Electricity Act, 2003 (36 of 2003) shall, without prejudice to the provisions of the Electricity Act, 2003, be the Appellate Tribunal for the purposes of this Act and hear appeals against the orders of the adjudicating officer or the Central Government or the State Government or any other authority under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 110]]
 
 ## Provision 31
 

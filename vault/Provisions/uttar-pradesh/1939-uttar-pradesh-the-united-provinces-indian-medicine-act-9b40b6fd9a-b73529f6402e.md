@@ -186,7 +186,3 @@ THE SCHEDULE See sections 27, 28, 29 and 30 Persons who are entitled to have the
 2. Vaidyas and Hakims who hold a degree or diploma granted by the Board.
 3. Vaidyas or Hakims who have passed an examination from any Ayurved or Unani Institution in the Uttar Pradesh or outside it recognized by the Board for purposes of registering. * * * *
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-

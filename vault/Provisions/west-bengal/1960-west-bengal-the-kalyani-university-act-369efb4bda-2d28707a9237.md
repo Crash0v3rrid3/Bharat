@@ -135,6 +135,9 @@ Provided that where any such action taken by the Vice-Chancellor prejudicially a
 (4) The Vice-Chancellor shall exercise such other powers as may be prescribed.
 17. (1) The Finance Officer shall be appointed by the The University. He shall be a whole-time officer of the University Finance Officer. and shall hold office for such period and shall be paid such salary from the University Fund as the University may decide.
 (2) If the Finance Officer is, by reason of leave, illness or other cause, temporarily unable to exercise the powers and perform the duties of his office, the University may appoint a person temporarily to exercise his powers and per-form his duties.
+
+## Provision 18
+
 18. (1) The Finance Officer shall exercise general Pow'?" duties supervision over the University Fund and advise the a0rhe *. -University in regard to all financial matters concerning the Finance University.(cid:9) Officer.
 (2) The Finance Officer shall be an ex-officio member of such subordinate authorities constituted by the University as may be prescribed and shall, subject to the control of the University, manage the property and investments of the University. He shall be responsible for the preparation of the annual budget and the annual accounts.
 (3) Subject to the control of the University, the Finance Officer shall be responsible for seeing that all monies are ex.cended for the purpose for which they have been granted or allotted.

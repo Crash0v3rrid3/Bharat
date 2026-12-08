@@ -170,8 +170,3 @@ Explanation.—The expression "tobacco" means any form of tobacco, whether cured
 (d) in rule 69, in sub-rule (3), for the word "twenty-four", the word "twelve" shall be deemed to have been substituted with effect from the 21st October, 2009. By order of the Governor,
 ASHIM KUMAR ROY, Secy.-in-charge to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-

@@ -11,6 +11,10 @@ Original: [[Statutes/central/2015-chhattisgarh-minor-mineral-rule-2015-no-7-e3c3
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. General Election to the 5-Bilaspur Sh. Lakhan Lal Sahu, Failure to lodge any House of People 2014 Behind Satnam Bhawan, account of election from the State of Daupara Distt.-Mungeli, expenses Chhattisgarh. Chhattisgarh.
+
 ## Provision 4
 
 4. —do— —do— Waman Rao Bagde —do— 358 Sundar Nagar, Raipur, Post-Sundar Nagar, Thana-Upadhyay Nagar, Raipur, Chhattisgarh.
@@ -27,6 +31,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 9. —do— —do— Chanduram Sahu, —do— Vill.-Durugpali, Tahsil-Pithora, Distt.-Mahasamund Chhattisgarh.
 (1) (2) (3) (4) (5)
+
+## Provision 10
+
 10. General Election to 9-Mahasamund Chandu Ram Sahu, Failure to lodge any the House of Vill.-Tundra, Post-Tundra, account of election People 2014 Distt.-Baloda-Bazar, expenses from the State of Chhattisgarh. Chhattisgarh.
 
 ## Provision 11

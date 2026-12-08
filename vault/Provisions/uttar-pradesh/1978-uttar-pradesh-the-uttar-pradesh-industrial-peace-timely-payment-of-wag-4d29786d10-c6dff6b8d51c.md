@@ -44,7 +44,3 @@ Explanation-- For the purposes of this section,-
 (1) The Uttar Pradesh Industrial Peace (Timely Payment of Wages) Ordinance, 1977 is hereby repealed.
 (2) Notwithstanding such repeal anything done or any action taken under the aforesaid Ordinance shall be deemed to have been done or taken under this Act as if the provisions of this Act were in force at all material times.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 5]]
-

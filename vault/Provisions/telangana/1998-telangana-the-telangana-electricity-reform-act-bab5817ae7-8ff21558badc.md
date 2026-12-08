@@ -186,11 +186,6 @@ Provided that for a meeting of the Commission to review any previous decision ta
 PART - IV
 POWERS OF THE STATE GOVERNMENT
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 76]]
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 12
 
 12. General powers of the State Government.—(1) The State Government shall have the power to issue policy directions on matters concerning electricity in the State including the overall planning and co-ordination. All policy direction shall be issued by the State Government consistent with the objects sought to be achieved by this Act and accordingly shall not adversely affect or interfere with the functions and powers of the Commission including but not limited to determination of the structure of tariffs for supply of electricity to various classes of consumers.
@@ -339,10 +334,6 @@ Provided that before granting the consent the Commission shall hear such person 
 (a) the holder of a supply licence which permits the holder of such licence to supply energy to other licensees for distribution by them; and
 (b) any person or Generating Company with the consent of the Commission.
 (5) Any agreement relating to any transaction of the nature described in sub-sections (1), (2), (3) or (4) unless made with or subject to such consent as aforesaid, shall be void.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d]]
 
 ## Provision 22
 
@@ -571,10 +562,6 @@ ARBITRATION AND APPEALS
 ## Provision 38
 
 38. Appeals from decisions of Electrical Inspectors.—Notwithstanding the provisions of sub-section (2) of section 36 of the Indian Electricity Act, 1910 in the absence of any express provision to the contrary in the Indian Electricity Act, 1910 or the Electricity (Supply) Act, 1948, or any rule made thereunder, an appeal shall lie from the decision of an Electrical Inspector (other than an Inspector of the Central Government or the Central Electricity Authority) to the Commission or to an arbitrator to be appointed by the Commission in terms of section 37.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
 
 ## Provision 39
 

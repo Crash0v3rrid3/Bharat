@@ -11,11 +11,6 @@ Original: [[Statutes/karnataka/1962-karnataka-the-karnataka-home-guards-act-5e52
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title and extent.—(1) This Act may be called the Karnataka Home Guards Act, 1962.
-(2) It extends to the whole of the State of Karnataka.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -119,25 +114,15 @@ Explanation.—For the purpose of this sub-section, duty includes any training a
 
 15. Amendment of Karnataka Act 4 of 1957.—In section 3 of the Karnataka Legislature (Prevention of Disqualification) Act, 1956, after clause (b), the following clause shall be inserted, namely:— “(bb) the office of a member of the Home Guards constituted under the Karnataka Home Guards Act, 1962;”
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1957-karnataka-the-karnataka-legislature-prevention-of-disqualification-act-0ecbe51338-33fec435a409]]
-
 ## Provision 16
 
 16. Repeal of certain Acts and savings.—The Bombay Home Guards Act, 1947 (Bombay Act III of 1947), the Mysore Home Guards Act, 1941 (Mysore Act XIV of 1941), the Madras Home Guards Act, 1948 (Madras Act I of 1948) and the Coorg Home Guards Act, 1950 (Coorg Act I of 1950) are hereby repealed:
 Provided that section 6 of the Karnataka General Clauses Act, 1899 ( Karnataka Act III of 1899) shall be applicable in respect of such repeal and 820 Home Guards 1962: KAR. ACT 35 sections 8 and 24 of the said enactment shall be applicable as if the said Acts had been repealed and re-enacted by this Act:
 Provided further that the members of the Home Guards constituted under any of the repealed Acts immediately before the coming into force of this Act, shall be deemed to be the members of the Home Guards constituted under this Act.
 
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
-
 ## Provision 17
 
 17. Repeal of Karnataka Ordinance No. 4 of 1962.—(1) The Karnataka Home Guards Ordinance, 1962 is hereby repealed.
 (2) Notwithstanding such repeal anything done or any action taken (including any notification issued or order, rule or appointment made) under the said Ordinance shall be deemed to have been done or taken, in the exercise of the powers conferred by or under this Act, as if this Act were in force on the date on which such thing was done or action was taken. KARNATAKA ACT NO 30 OF 2014 (First Published in the Karnataka Gazette Extra-ordinary on the Fifth day of September, 2014) THE KARNATAKA HOME GUARDS (AMENDMENT) ACT, 2014 (Received the assent of the Governor on the second day of September, 2014)
 An Act further to amend the Karnataka Home Guards Act, 1962. Whereas it is expedient further to amend the Karnataka Home Guards Act, 1962 (Karnataka Act 35 of 1962) for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the Sixty fifth year of the Republic of India as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Home Guards (Amendment) Act, 2014.
-(2) It shall come into force at once. By Order and in the name of the Governor of Karnataka, S.B. GUNJIGAVI Secretary to Government Department of Parliamentary Affairs
 

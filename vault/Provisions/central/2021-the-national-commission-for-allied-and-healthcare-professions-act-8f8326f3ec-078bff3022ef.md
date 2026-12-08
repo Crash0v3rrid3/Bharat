@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 NATIONAL COMMISSION FOR ALLIED AND HEALTHCARE PROFESSION
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Constitution and composition of Commission.—(1) With effect from such date as the Central Government may, by notification, appoint in this behalf, there shall be constituted a Commission to be called the National Commission for Allied and Healthcare Profession for exercising such powers and discharging such duties as may be laid down under this Act.
@@ -159,11 +155,6 @@ Provided that where there is more than one profession represented in a Professio
 (n) perform such other functions as may be entrusted to it by the Central Government or as may be necessary to carry out the provisions of this Act.
 (2) The Commission may delegate such of its functions to the Professional Council as it think necessary.
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-national-medical-commission-act-a6fc3a8b35-aaf5eab8879a#Provision 3]]
-- [[Provisions/chandigarh/1973-chandigarh-the-homoeopathy-central-council-act-9b71726343-71c0ae9cb5a7#Provision 3]]
-
 ## Provision 12
 
 12. National Allied and Healthcare Advisory Council.—(1) The Central Government shall constitute an Advisory Council to be known as National Allied and Healthcare Advisory Council to advise the Commission on the issues relating to allied and healthcare professionals.
@@ -230,10 +221,6 @@ Provided that on the removal of his name from the Central Register or State Regi
 Provided that the Interim Commission may engage experts from unrepresented professions specified in the Schedule as necessary.
 (3) The Interim Commission shall discharge the functions assigned to the Commission under this Act and shall follow its own procedures in discharging its duties.
 (4) The Central Government shall appoint a Secretary to the Interim Commission.
-
-**Citation candidates**
-
-- [[Provisions/central/2019-the-national-medical-commission-act-a6fc3a8b35-aaf5eab8879a#Provision 3]]
 
 ## Provision 21
 

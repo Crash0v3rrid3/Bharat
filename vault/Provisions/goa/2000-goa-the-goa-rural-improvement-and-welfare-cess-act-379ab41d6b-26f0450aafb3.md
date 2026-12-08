@@ -69,10 +69,6 @@ Provided that the Advisory Committee shall include an equal number of members re
 (a) with such assistance, if any, as it thinks fit enter at any reasonable time, any place which he considers it necessary for carrying out the purposes of this Act; and
 (b) do within such place anything necessary for the proper discharge of his duties.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 7
 
 7. Publication of annual report of activities financed under the Act.— The Government shall, as soon as may be, after the end of each financial year, cause to be published in the Official Gazette a report giving an account of the activities financed under this Act during the previous financial year, together with a statement of accounts.

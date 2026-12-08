@@ -42,6 +42,9 @@ ANNEXURE II Annexure II attached to and forming part of Balance Sheet as at 31st
 (b) On Deposit Account
 ANNEXURE IV Annexure IV attached to and forming part of Income and Expenditure Account for the year............. Payments to and provision for employees: (in rupees) - Salaries, Allowances, Wages and Bonus......................... - Contribution to Provident Fund, etc.......................... - Gratuity......................... - Staff Welfare Expenses.........................
 ANNEXURE V Annexure V attached to and forming part of Income and Expenditure Account for the year..........
+
+## Provision 1
+
 1. Establishment Expenses: (in rupees) - Maintenance of buildings and premises......................... - Maintenance of equipment......................... - Electricity......................... - Insurance......................... - Rates and Taxes......................... - Printing and Stationery......................... - Postage, Telegraphs, Telephones, etc.......................... - Travelling and Conveyance......................... - Legal and Professional Charges......................... - Advisory Committee Meeting Expenses......................... - Investor Education Expenses......................... - Audit Fees......................... - Other Expenses (Specify type of expenses, if amount exceeds 5% of gross income/receipts)
 ANNEXURE VI Annexure VI attached to and forming part of Income and Expenditure Account for the year....... - To Government......................... - To Banks......................... - To Others.........................
 

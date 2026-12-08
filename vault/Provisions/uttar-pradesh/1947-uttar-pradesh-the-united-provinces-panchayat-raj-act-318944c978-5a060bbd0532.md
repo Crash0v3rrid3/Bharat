@@ -324,10 +324,6 @@ CHAPTER IV Powers, Duties, Functions and Administration of Gram Panchayat
 (g) notify the setting apart of any public water-course for drinking or culinary purposes, and prohibit bathing, washing of clothes and animals or doing other acts likely to pollute the course so set apart;
 Provided that nothing shall be done under clause (g) which may affect a canal governed by the Northern India Canal and Drainage Act, 1873, without the prior permission of the authority prescribed by the State Government in this behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/1873-the-northern-india-canal-and-drainage-act-89dea259b8-9c0cd48fa27b#Provision 3]]
-
 ## Provision 18
 
 18. Improvement of sanitation – For the improvement of sanitation, a Gram Panchayat may, by notice, direct the owner or occupier of any land or building, taking into consideration his financial position and giving him reasonable time for compliance thereof –
@@ -671,6 +667,10 @@ Provided further that a Nyaya Panchayat shall not be deemed to cease to function
 (3) a civil case by or against the State Government or the Central Government or a public servant for acts done in his official capacity;
 (4) a civil case by or against a minor or a person of unsound mind, and
 (5) a civil case the cognizance of which by a Panchayat established under U.P. Village Panchayat Act, 1920, is barred by Section 25 of the United Provinces Debt Redemption Act, 1940.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-uttar-pradesh/ac3a5017d2f03f3c-9fe182cf8f64]]
 
 ## Provision 67
 

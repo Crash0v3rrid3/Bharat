@@ -175,10 +175,6 @@ Explanation.—For the purpose of this sub-clause, the participants of a scheme 
 CHAPTER II
 CONSUMER PROTECTION COUNCILS
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-food-safety-and-standards-act-1115f520d2-91596090e242#Provision 3]]
-
 ## Provision 3
 
 3. Central Consumer Protection Council.—(1) The Central Government shall, by notification, establish with effect from such date as it may specify in that notification, the Central Consumer Protection Council to be known as the Central Council.
@@ -606,6 +602,10 @@ Provided further that no President or members shall hold office as such after he
 
 56. Transitional provision.—The President and every other member appointed immediately before the commencement of section 177 of the Finance Act, 2017 (7 of 2017) shall continue to be governed by the provisions of the Consumer Protection Act, 1986 (68 of 1986) and the rules made there under as if this Act had not come into force.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
+
 ## Provision 57
 
 57. Other officers and employees of National Commission.—(1) The Central Government shall provide, in consultation with the President of the National Commission, such number of officers and other employees to assist the National Commission in the discharge of its functions as it may think fit.
@@ -998,8 +998,4 @@ Provided that no such order shall be made after the expiry of a period of two ye
 107. Repeal and savings.—(1) The Consumer Protection Act, 1986 (68 of 1986) is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken or purported to have been done or taken under the Act hereby repealed shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

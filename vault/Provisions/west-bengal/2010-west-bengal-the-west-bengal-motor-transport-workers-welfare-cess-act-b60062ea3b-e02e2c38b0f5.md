@@ -28,11 +28,6 @@ Provided that before imposing any such penalty, such owner shall be given a reas
 CHAPTER V Management of collections under this Act. e of 12. The Board shall maintain separate and proper accounts of c9llections under this Act as part of the Board's fund and maintain other relevant records in such form. and in such manner, as may be prescribed. co m. 13. The accounts of collections made under this Act shall be audited in such manner as may be prescribed. io nf 14. The Board shaJJ administer the collections under this Act and take such decisions regarding investment of such collecti.ons and utilization in schemes for motor transport workers in such manner as it considers necessary.
 CHAPTER VJ Miscellaneous.
 
-**Citation candidates**
-
-- [[Provisions/west-bengal/1979-west-bengal-the-west-bengal-motor-vehicles-tax-act-6d9501c1a6-462ebf8a7031#Provision 4]]
-- [[Statutes/west-bengal/1979-west-bengal-the-west-bengal-motor-vehicles-tax-act-6d9501c1a6-462ebf8a7031]]
-
 ## Provision 15
 
 15. Appeal.—(1) Any person aggrieved by any order made by an officer or an authority under this Act may appeal against the order to such appellate authority, in such form, in such manner, within such time and on payment of such fees as may be prescribed.

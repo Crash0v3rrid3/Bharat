@@ -38,10 +38,6 @@ DENTAL COUNCIL OF INDIA
 NOTIFICATION New Delhi, the 1st September, 2017 No. DE-87-2017.–In exercise of the powers conferred by clauses (g), (h) and (ha) of sub-section (2) of section 20 of the Dentists Act, 1948 (16 of 1948), the Dental Council of India, after consultation with the State Governments as required under clause (g) and (h) of the said Act, and in supersession of the Dental Council of India Revised MDS Course Regulations, 2007 except as respects things done or omitted to be done before such supersession, the Dental Council of India with the approval of the Central Government hereby makes the following regulations, namely:– PART– I
 PRELIMINARY
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e#Provision 20]]
-
 ## Provision 1
 
 1. Short title and commencement.– (1) These regulations may be called the Dental Council of India, Master of Dental Surgery Course Regulations, 2017.

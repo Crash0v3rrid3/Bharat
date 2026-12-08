@@ -113,6 +113,10 @@ Provided also that no preference shareholder, other than the Central Government,
 
 12. Shares to be approved securities.—Notwithstanding anything contained in the Acts hereinafter mentioned in this section, the shares of the State Bank shall be deemed to be included among the securities enumerated in section 20 of the Indian Trusts Act, 1882 (2 of 1882), and also to be approved securities for the purposes of the Insurance Act, 1938 (4 of 1938), and the Banking Regulations Act, 1949 (10 of 1949).
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 13
 
 13. Register of shareholders.—(1) The State Bank shall keep at its Central Office, a register, in one or more books of the shareholders, and shall enter therein the following particulars so far as they may be available:—
@@ -129,10 +133,6 @@ Provided that nothing in this sub-section shall apply to the shares held with a 
 13A. Register of beneficial owners.—The register of beneficial owners maintained by a depository under section 11 of the Depositories Act, 1996 (22 of 1996), shall be deemed to be a register of shareholders for the purposes of this Act.
 14. Branch registers.Omitted by the State Bank of India (Amendment) Act, 1993 (3 of 1994), s. 6 (w.e.f. 15-10-1993).
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 11]]
-
 ## Provision 15
 
 15. Trusts not to be entered on the register of shareholders.—No notice of any trust, express, implied or constructive, shall be entered on the register of shareholders or be receivable by the State Bank.
@@ -140,10 +140,6 @@ Provided that nothing in this section shall apply to a depository in respect of 
 Explanation.—For the purposes of section 13, section 13A and this section, the expressions “beneficial owner”, “depository” and “registered owner” shall have the meanings respectively assigned to them in clauses (a), (e) and (j) of sub-section (1) of section 2 of the Depositories Act, 1996 (22 of 1996).
 CHAPTER V
 MANAGEMENT
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 16
 
@@ -371,10 +367,6 @@ BUSINESS OF THE STATE BANK
 
 33. Other business which the State Bank may transact.—Subject to the other provisions contained in this Act, the State Bank may carry on and transact the business of banking as defined in clause (b) of section 5 of the Banking Regulation Act, 1949 (10 of 1949), and may engage in one or more of the other forms of business specified in sub-section (1) of section 6 of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 34
 
 34. Business which the State Bank may not transact.— ***.
@@ -498,10 +490,6 @@ MISCELLANEOUS
 43A. Bonus.—(1) No officer, adviser or other employee other than an employee within the meaning of clause (13) of section 2 of the Payment of Bonus Act, 1965 (21 of 1965) of the State Bank shall be entitled to be paid any bonus.
 (2) No employee of the State Bank, being an employee within the meaning of clause (13) of section 2 of the Payment of Bonus Act, 1965 (21 of 1965), shall be entitled to be paid any bonus except in accordance with the provisions of that Act.
 (3) The provisions of this section shall have effect notwithstanding any judgment, decree or order of any Court, tribunal or other authority and notwithstanding anything contained in any other provision of this Act or in the Industrial Disputes Act, 1947 (14 of 1947), or any other law for the time being in force or any practice, usage or custom or any contract, agreement, settlement, award or other instrument.
-
-**Citation candidates**
-
-- [[Provisions/central/1965-the-payment-of-bonus-act-5f78b07dd2-344bd9df9fc8#Provision 2]]
 
 ## Provision 44
 

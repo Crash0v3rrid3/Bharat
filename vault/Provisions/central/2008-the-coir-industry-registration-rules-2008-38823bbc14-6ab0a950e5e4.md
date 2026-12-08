@@ -15,30 +15,69 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Need for Registration – (1) The Coir establishments may register with the Coir Board within one month of the commencement of the business and shall be allotted a number which shall enable the Board to maintain up to date statistics regarding Coir industrial establishments.
 (2) Every industrial establishment shall furnish authenticated data such as business transaction details or statistics, etc. in the first week of every month failing which their registration with Board shall be deemed to have been cancelled.
+
+## Provision 4
+
 4. Application for Registration.-(1) Every application for registration under rule 3 shall be made to the Secretary or, as the case may be, the Officer authorized by him in this behalf in Form 1: * Provided that the Secretary or, as the case may be, the Officer may, if he is satisfied that there was sufficient cause for not making the application in time, by order and for reasons to be recorded in writing, entertain an application made after one month as referred to in sub rule (1) of rule 3. ** 5. Grant of certificate.- On receipt of an application, the Secretary or Officer shall, after making such enquiry as he deems necessary, register the Industrial Establishment, and issue a certificate in Form II with distinctive registration number allotted to it in the certificate within forty five days of the receipt of application duly filled up and supported by requisite documents.
+
+## Provision 6
+
 6. Period of validity.- Every registration made under these rules shall be valid for a period of three years and may, on application made by the Industrial Establishment, be renewed for any period not exceeding three years at a time.
+
+## Provision 7
+
 7. Application for renewal.- Every application for renewal of registration shall be made within thirty days in Form III along with the certificate of registration already granted before the date of expiry of registration: * Provided that the Secretary or, as the case may be, the Officer may, if he is satisfied that there was sufficient cause for not making the application in time, by order and for reasons to be recorded in writing, entertain an application made within thirty days from the date of expiry of registration: * Provided further that the Chairperson may, if he is satisfied that there were sufficient reasons for not making the application within the period as referred in the first Proviso, by order and for reasons to be recorded in writing, entertain the application within thirty days from the expiry of such period.
+
+## Provision 8
+
 8. Fees.- Every application for registration or renewal of registration of an Industrial Establishment under these rules shall be accompanied by a fee of Rs.10/- (Rupees Ten only).
+
+## Provision 9
+
 9. Duplicate certificate.- Where a certificate of registration granted under these rules is lost or destroyed, the Secretary may, after making such enquiry as he deems necessary, issue a duplicate certificate on payment of a fee of Rs.25/- (Rupees Twenty five only).
+
+## Provision 10
+
 10. Transfer of Industrial Establishment.- (1) Where an Industrial Establishment or any machine or equipment installed in such Industrial Establishment is transferred by way of sale, mortgage or otherwise, the transferee shall, within a period of thirty days from the date of transfer, apply to the Secretary or the Officer authorized by him for registering the transfer in Form IV.
 (2) The Secretary or the Officer authorized by him shall, after making such inquiry as he deems necessary, register the transfer and record an entry to that effect in the certificate of registration.
+
+## Provision 11
+
 11. Change of Place.- (1) If during the period when the registration of an Industrial Establishment is in force, the owner thereof desires to change the place where such Industrial Establishment is located, he shall apply to the Secretary or the Officer authorized by him at least thirty days in advance.
 (2) Every such application shall specify the new place and be accompanied by the certificate of registration already granted.
 (3) The Secretary or other Officer may, where he agrees to the change, enter the new place in the certificate of registration.
+
+## Provision 12
+
 12. Power to call for additional information.- (1) The Secretary or the Officer authorized by him may require an applicant to furnish within a specified period, such additional information as he may consider necessary for the purpose of registration and every such applicant shall be bound to furnish such information within the specified period.
 (2) The Secretary or the Officer authorized by him may, by order, refuse an application to register an Industrial Establishment, if the applicant fails to furnish the information or furnishes incorrect information:
 Provided that a copy of the order together with the reasons for the refusal shall be communicated to the applicant.
+
+## Provision 13
+
 13. Cancellation of registration.- Where the Secretary or, as the case may be, the Officer authorized by him is satisfied that any person has obtained a certificate by furnishing incorrect information or that he has contravened any of the provisions of these rules or of the conditions mentioned in the registration, the Secretary or, as the case may be, the Officer may, without prejudice to any other action that may be taken against such person, by order cancel the certificate:
 Provided that before canceling the certificate, the person concerned shall be given an opportunity to make his representation:
 Provided further that a copy of the order together with the reasons for the cancellation shall be communicated to the persons concerned. * 14. Appeal.- Any person aggrieved by an order under rule 12 or rule 13 may, within thirty days from the date of receipt by him a copy of the order, appeal to the Chairperson, who shall dispose of the appeal within thirty days from the date of receipt of such appeal.
+
+## Provision 15
+
 15. Exemption.- Notwithstanding anything contained in the foregoing rules, the Board may, by notification, exempt any industrial establishment located in any specified area from the operation of these rules, either permanently or for a specified period and may from time to time, by like notification, hike such period.
+
+## Provision 16
+
 16. Registration of exporter.- No person shall, after coming into force of these rules, export coir fibre, coir yarn or coir products or blended products unless he has been registered as an exporter under these rules.
+
+## Provision 17
+
 17. Application for Registration. - (1) every application for registration as an exporter under rule 16 shall be made to the Chairperson or, as the case may be, other Officer authorized by him in Form V and shall be accompanied by,-
 (a) a certificate regarding financial status issued by any bank, copy of PAN Card and copy of Importer-Exporter Code, and
 (b) a fee of Rs.10/- (Rupees Ten only)
 (2) The fee once remitted to the Board shall not be refunded under any circumstances.
 (3) If the application is not in the proper Form as annexed to these rules or does not contain or accompany the required particulars, the application shall be summarily rejected. ** (4) The Board may, if satisfied as to the suitability of the application, issue a certificate within fifteen days to the effect of having registered the applicant as an exporter in Form VI.
 (5) The applicant shall furnish within the period specified in this behalf such additional information in respect of the application as the Chairperson or the Officer authorized by him in this behalf may require.
+
+## Provision 18
+
 18. Period of validity.- Every registration granted to the exporter under these rules shall be valid for a period of three years and may, on application made by the exporter, be renewed for any period not exceeding three years at a time.
 19. Renewal of registration:- An exporter may apply for renewal of registration as an exporter in Form VII to the Secretary, Coir Board with a fee of Rs.10/- on or before 30th of the month succeeding the one in which the validity of the certificate expires: ** Provided that the Chairperson may entertain an application for renewal of the existing certificate on payment of an additional fee of rupees ten for the delay of first month or part thereof; rupees twenty for the delay of second month or part thereof; rupees forty for the delay of third month or part thereof; rupees eighty for the delay of fourth month or part thereof and so on subject to a maximum of rupees six thousand only.
 Provided further that if the exporter does not carry on any export business during the period in which he holds a valid certificate, the renewal certificate as an exporter for the next three years may not be considered:

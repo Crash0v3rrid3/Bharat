@@ -11,6 +11,12 @@ Original: [[Statutes/jammu-and-kashmir/2002-jammu-and-kashmir-the-jammu-and-kash
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) This Act may be called the Jammu and Kashmir preconception and Prenatal Sex Selection or Determination (Prohibition and Regulation) Act, 2002.
+(2) It shall extend to the whole of the State of Jammu and Kashmir.
+(3) It shall come into force on such date as the Government may, by notification in the Government Gazette, appoint.
+
 ## Provision 2
 
 2. Definitions. - In this Act, unless the context otherwise requires –

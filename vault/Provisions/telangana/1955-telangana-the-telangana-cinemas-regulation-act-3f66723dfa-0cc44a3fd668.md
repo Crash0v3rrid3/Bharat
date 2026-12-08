@@ -24,10 +24,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) ―place‖ includes a house, building, tent and any description of transport whether by water, land or air; and
 (5) ―prescribed‖ means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/2014-the-andhra-pradesh-reorganisation-act-28bd88bfc5-5d2b42b7919c]]
-
 ## Provision 3
 
 3. Cinematograph exhibition to be licensed.—Save as otherwise provided in this Act, no person shall give an exhibition by means of a cinematograph elsewhere than in a place licensed under this Act, or otherwise than in compliance with any conditions and restrictions imposed by such licence.
@@ -92,7 +88,6 @@ Provided that no appeal against the decision of the licensing authority under su
 
 **Citation candidates**
 
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 7]]
 - [[Provisions/telangana/1955-telangana-the-telangana-cinemas-regulation-act-3f66723dfa-0cc44a3fd668#Provision 9]]
 
 ## Provision 11

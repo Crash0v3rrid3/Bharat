@@ -224,6 +224,9 @@ DISTRIBUTION SYSTEM PLANNING AND SECURITY STANDARD
 (d) Prearranged shutdowns on lines and feeders
 (e) Blowing out of distribution transformer fuses
 (f) Individual fuse off calls
+
+## Provision 8
+
 8. STANDING COMMITTEE FOR DESIGN, CONSTRUCTION AND MAINTENANCE PRACTICES.-
 1. Standing Committee for design, construction and maintenance practices shall under the chairmanship of the technical Member/Director of the licensee be constituted by the licensee, within one month w.e.f. the commencement of this Code and shall comprise of-
 (a) the senior most Engineer (Planning) of the licensee
@@ -246,6 +249,9 @@ DISTRIBUTION SYSTEM PLANNING AND SECURITY STANDARD
 7. In case of single contingency; failure of any substation equipment controlling any outgoing 11 kV feeder, the load interrupted shall not generally exceed 50% of the total demand on the substation. The Distribution Licensee has to bring it down to 20% within a period of three years.
 8. There shall be adequate stand by capacity in the system.
 9. The design of the Distribution System shall accommodate the arrangements in such a way that the electricity supply need not be interrupted for more than the specified duration as per JERC (Standard of Performance) Regulations 2009 of Licensee in case of breakdown of any distribution transformer. Similarly in case of failure of 11 kV feeders including terminal equipment, the design shall accommodate an arrangement for the power supply not to be interrupted to the extent possible.
+
+## Provision 10
+
 10. CONSTRUCTION PRACTICES.-
 1. All electric supply lines and apparatus shall be of sufficient ratings for power, insulation and estimated fault current and of sufficient mechanical strength, for the duty, which may be required to be performed under the environmental conditions of installation, and shall be constructed, installed, protected, worked and maintained in such a manner as to ensure safety of human beings, animals and property.
 2. The relevant Code of Practices of the Bureau of Indian Standards, REC Standard, including National Electrical Code, if any, may be followed. The material and apparatus used shall conform to the relevant specification of the Bureau of Indian Standards where such specifications have been already laid.
@@ -257,6 +263,9 @@ DISTRIBUTION SYSTEM PLANNING AND SECURITY STANDARD
 (e) Code of Practices issued by the Bureau of Indian Standards for various equipment and maintenance practices; and
 (f) Instruction Manuals for installation, operation and maintenance issued by standard equipments manufacturer concerned.
 4. The standard tables for conductor size, fuse size, wire gauge, electrical clearance, ground wire size, insulation resistance and earth resistively etc. shall be included in the Construction and Maintenance Manuals. The licensee shall ensure that its construction and maintenance staff strictly observe these Manuals. The copy of Construction and Maintenance Manuals shall be furnished to the Commission.
+
+## Provision 11
+
 11. PREVENTIVE MAINTENANCE SCHEDULE AND INSPECTION MANUAL. -
 1. The licensee and the User shall prepare a Preventative Maintenance Schedule and Inspection Manual for various line and sub-station equipment installed in distribution system.
 2. The Preventive Maintenance Schedule and Inspection Manual shall cover the following:-
@@ -264,11 +273,17 @@ DISTRIBUTION SYSTEM PLANNING AND SECURITY STANDARD
 (b) Recommended Schedule for preventive maintenance; and
 (c) Recommended Schedule for overhauling.
 3. The inspection schedule and preventive maintenance schedule shall have daily, weekly, monthly, quarterly and annual periodic activity, to be carried out for various equipment.
+
+## Provision 12
+
 12. MAINTENANCE RECORDS.-
 1. The licensee as User shall maintain records of periodic inspections carried out in the standard formats prescribed in the Preventive Maintenance Schedule and Inspection Manual.
 2. Periodic testing of all the equipments such as transformers, switchgear, protective relays, etc., should be carried out as recommended by the manufacturer and the relevant Code of Practices issued by the Bureau of Indian Standards and the CBIP. These shall be carried out at the fixed intervals and the test results shall be recorded in the maintenance registers. Wherever the test results indicate a decline in the insulation resistance and/or deterioration of the equipment, preventive maintenance shall be carried out to ensure serviceability, safety and efficiency.
 3. The licensee shall maintain well trained hot-line maintenance personnel with all the required tools in good condition and conduct maintenance work by using hot-line technique, wherever possible, to reduce period of interruption.
 4. The consumers shall maintain their apparatus and power lines at all times conforming to the Electricity Rules, and these shall be suitable for connection to distribution system in a safe and reliable manner.
+
+## Provision 13
+
 13. ENERGY CONSERVATION.-
 1. The licensee, in order to minimize the overall requirement, energy conservation and Demand Side Management (DSM), shall accord high priority to ensure compliance of the Energy Conservation Act, 2001 and shall adhere to the guidelines of the Bureau of Energy Efficiency.
 2. The licensee shall ensure that the periodic energy audits, wherever made compulsory for power intensive industries under the Energy Conservation Act, 2001 are complied with by its consumers. Other industrial consumers may also be encouraged to adopt energy audits and energy conservation measures.
@@ -289,10 +304,6 @@ EMBEDDED GENERATOR UNIT-WISE DATA ANNEXU
 3. Generation Volts (kV);
 4. Rated kVA/kW
 5. Maximum and minimum Active Power sent out (kW) Reactive Power capability (kVAr), if any;
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 73]]
 
 ## Provision 6
 

@@ -11,6 +11,11 @@ Original: [[Statutes/rajasthan/2005-rajasthan-the-rajasthan-legislative-assembly
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These Rules may by called the Rajasthan Legislative Assembly (Officers and Members Emoluments and Pension) (Telephone Facility) Rules, 2005.
+(2) They shall come into force at once.
+
 ## Provision 2
 
 2. Definitions.– In these rules, unless there is anything repugnant in the subject or context otherwise requires:-
@@ -39,6 +44,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 5
 
 5. Telephone facility to Chairman of Committees.– The tele-phone facilities provided to the Chairman of Committee under section 9A of the Act, at their residence shall be subject to the 900 telephone calls per two months.
+
+## Provision 6
+
 6. General.- (1) Notwithstanding anything contained in these rules, the officers/members entitled to telephones facilities at their resi-dence under these rules equivalent to cabinet/State Minister shall not be entitled to claim telephone: allowance as a Member of Legislative Assembly under rule 3 of the Rajasthan Legislative Assembly Members (Telephone facility) Rules, 1982.
 (2) If telephone calls exceed the limit as mentioned in rule 3, 4 and 5 as the case may be, the excess amount beyond the limit shall be paid by the Officers/Members concerned. No. F.7(4)Sansad/2004 By order of the Governor (G.S. Seraph) Secretary to Government
 

@@ -51,20 +51,12 @@ Provided that different dates may be appointed for different provisions of this 
 CHAPTER II
 PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Authority.—(1)With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, an Authority to be called the Pension Fund Regulatory and Development Authority.
 (2) The Authority shall be a body corporate by the name aforesaid, having perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.
 (3) The head office of the Authority shall be in the National Capital Region referred to in clause (f) of section 2 of the National Capital Region Planning Board Act, 1985 (2 of 1985).
 (4) The Authority may establish offices at other places in India.
-
-**Citation candidates**
-
-- [[Provisions/central/1985-the-national-capital-region-planning-board-act-e129805224-16879f1cc4ba#Provision 2]]
 
 ## Provision 4
 
@@ -150,11 +142,6 @@ EXTENT AND APPLICATION
 (6) Any person governed under any of the schemes or funds referred to in sub-section (3) may, at his option, also join the National Pension System.
 CHAPTER IV TRANSFER OF ASSETS, LIABILITIES, ETC., OF INTERIM PENSION FUND REGULATORY AND
 DEVELOPMENT AUTHORITY
-
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Provisions/central/1951-the-all-india-services-act-5157babe49-f6e4ce2645c4#Provision 2A]]
 
 ## Provision 13
 
@@ -314,10 +301,6 @@ Explanation.—For the purposes of this sub-section, the expression “Governmen
 
 24. Certain restrictions on foreign companies or individual or association of persons.—The aggregate holding of equity shares by a foreign company either by itself or through its subsidiary companies or its nominees or by an individual or by an association of persons whether registered or not under any law of a country outside India taken in aggregate in the pension fund shall not exceed twenty-six per cent. of the paid-up capital of such fund or such percentage as may be approved for an Indian insurance company under the provisions the Insurance Act, 1938 (4 of 1938) whichever is higher.
 Explanation.—For the purposes of this section, the expression “foreign company” shall have the meaning assigned to it in clause (23A) of section 2 of the Income-tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 25
 
@@ -513,11 +496,6 @@ Explanation.—For the purposes of this section,—
 50A. Powers of Authority not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Authority under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 51
 

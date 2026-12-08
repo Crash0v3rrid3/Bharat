@@ -361,10 +361,6 @@ FUND, FINANCE, ACCOUNTS AND AUDIT
 (2) The Board may keep in current or in deposit account with the State Bank of India or with any Scheduled Bank as defined in the Reserve Bank of India Act, 1934 (II of 1934) which holds a license issued by the Reserve Bank of India under section 22 of the Banking Regulation Act, 1949 (X of 1949), or with any other bank approved by the Government in this behalf, such sum of money out of its Fund as may be prescribed and any money in excess of the said sum shall be invested in such manner as may be approved by the Government.
 (3) Such accounts shall be operated upon by such officers of the Board as may be authorized by it by regulations made in this behalf.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 38
 
 38. General application of Fund.— Subject to the provisions of this Act, the Fund of the Board shall be applied only to the payment of charges and expenses incidental to the matters specified in this Act and for any other purpose for which by or under this Act powers are conferred or duties are imposed upon the Board.
@@ -467,10 +463,6 @@ SUPPLEMENTARY AND MISCELLANEOUS PROVISIONS
 (i) The appointment of paper-setters, examiners, moderators, supervisors and other personnels validly made under the orders and subsisting immediately before the appointed day shall be deemed to have been made under and for the purposes of this Act, and such functionaries shall continue to hold office and discharge their duties and functions until fresh appointments are made under this Act.
 (j) The service regulations applicable to the officers and servants of the Board immediately before the appointed day shall be deemed to have been prescribed under this Act and shall, save as otherwise provided by or under this Act, continue to remain in force, until they are superseded or modified in accordance with the provisions of this Act.
 (k) All notices and orders made or issued by any authority and orders or circulars of the said Council immediately before the appointed day for or in connection with the purposes of the Board shall, in so far as they are not inconsistent with the provisions of this Act, continue to be in force and be deemed to have been made or issued under this Act, until they are superseded or modified in accordance with the provisions of this Act.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-nurses-act-e1c61321f3-bbec9cef878a#Provision 11]]
 
 ## Provision 53
 

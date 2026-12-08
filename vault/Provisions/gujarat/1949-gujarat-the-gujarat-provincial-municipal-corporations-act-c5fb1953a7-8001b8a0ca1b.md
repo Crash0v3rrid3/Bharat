@@ -829,10 +829,6 @@ Provided that the salary of no officer shall be altered to his disadvantage duri
 Provided that no such appointment shall extend beyond or be made after a lapse of six months from the date on which the vacancy occurs.
 46. The City Engineer and the Medical Officer of Health shall perform such duties as they are directed by or under this Act to perform and such other duties as may be of Health. required of them by the Commissioner.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1964-gujarat-the-gujarat-municipalities-act-bba3ccf320-4a725f823bf4#Provision 264B]]
-
 ## Provision 47
 
 47. (1) The Municipal Chief Auditor shall—
@@ -1032,10 +1028,6 @@ Provided that nothing in this sub-section shall be deemed to empower—
 (1)(b), 131 (1), 134, 137, 144, 152, 154, 160, 174, 176, 177, 188, 195, 196, 197, 201, 205, 207, 208, 209, 210, 212, 213, 214, 216, 220, 224, 232, 243, 268, 269, 270, 272 (2), 273, 274, 275 (1), 277, 278, 281, 298, 300, 301, 303, 304, 305, 310, 317, 319, 321, 322, 323, 324, 325, 328, 329, 330, 331, 332, 363, 364, 371 (2), 373, 386 (2), 439 (3), 439 (4), 441, 442, 445, 466, 481 except clause (a) of sub-section (1).
 (3) The Transport Manager shall not, except with the prior approval of the Transport Committee, make an order under sub-section (1) affecting his powers, duties or functions under any of the following provisions, namely:-43 (5), 67 (4) (b), 67 (4) (c), 71 (2), 73, 97, 344, 346, 348, 354, 355, 356, 358, 362, 481 except clause (a) of sub-section (1). Corporation may call 70. The Corporation may at any time call for any extract from any proceedings of for extracts from any committee or sub-committee constituted under this Act, and for any return, statement, account or report concerning or connected with any mattter with which any Committee, etc. such Committee or sub-committee is empowered by or under this Act to deal; and every such requisition shall be complied with by the Committee or sub-committee, as the case may be, without unreasonable delay.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 88]]
-
 ## Provision 71
 
 71. (1) The Corporation may at any time require the Commissioner—
@@ -1167,6 +1159,10 @@ Explanation.The balance, if any, available in any special fund shall not be d
 (b) an estimate of all balances, if any, which will be available for reappropriation or expenditure at the commencement of the next ensuing official year, and an estimate of the amounts to be transferred to the Municipal Fund during the next ensuing financial year under sections 359 and 360;
 (c) an estimate of the Corporation’s receipts and income from the Transport Un-dertaking in the next ensuing official year.
 Explanation.— The balance, if any, available, in any special fund shall not be deemed to be available for reappropriation or expenditure at the commencement of the next official year under clause(b) except in relation to expenditure which may be met from such fund under the rules, and the Transport Manager shall determine whether the whole or any part of such balance shall be taken into account as available for expenditure at the commencement of the next official year.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/3522880d9c3c3990-6bf736a141a1]]
 
 ## Provision 98
 
@@ -2151,7 +2147,6 @@ CHAPTER XVIII. Scavenging and Cleansing. Commissioner to 290. For the purpose of
 **Citation candidates**
 
 - [[Provisions/gujarat/1949-gujarat-the-gujarat-provincial-municipal-corporations-act-c5fb1953a7-8001b8a0ca1b#Provision 2]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 292
 
@@ -2685,10 +2680,6 @@ Provided as follows, namely:-
 (a) unless the said person neglects or refuses at the request of the Commissioner, truely to disclose the amount of the rent payable by him in respect of the said building or premises and the name and address of the person to whom the same is payable, the said person shall not be liable to pay on account of the said expenses any larger sum than, upto the time of demand, is payable by him to the owner on account of rent of the said building, land or premises; but it shall rest upon the said person to prove that the amount of the expenses demanded of him is in excess of the sum payable by him to the owner;
 (b) the said persons shall be entitled to credit in account with the owner for any sum paid by or recovered from him on account of the said expenses;
 (c) nothing in this section shall affect any agreement made between the said person and the owner of the building, land or premises in his occupation respecting the payment of the expenses of any such work, thing or measure as aforesaid.
-
-**Citation candidates**
-
-- [[Statutes/gujarat/1961-gujarat-the-ahmedabad-city-courts-act-0e5e175d70-70ad8ce90bd0]]
 
 ## Provision 441
 

@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.—(1) These regulations may be called the Pension Fund Regulatory and Development Authority (National Pension System Trust) Regulations, 2015. The aim of the regulations is to lay down the appointment of the Board of Trustees of the National Pension System Trust and for pension schemes under sub-clause (b) of sub-section(1) of Section 12 of the Act and to define their role and responsibilities, powers and functions to be exercised in relation to the affairs of such Trust vis-à-vis other intermediaries, for protection of interest of the subscribers.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.- (1) In these regulations, unless the context otherwise requires,-
 (a) “Act” means the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013);
 (b) “auditor” means a person who is qualified to audit the accounts of a company under section 224 of the Companies Act, 1956 (1 of 1956);
@@ -28,7 +31,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 CONSTITUTION AND MANAGEMENT OF NATIONAL PENSION SYSTEM TRUST
 AND APPOINTMENT OF TRUSTEES
+
+## Provision 3
+
 3. Establishment of National Pension System Trust.- There shall be established a trust to be known as the National Pension System Trust and the instrument of trust shall be in the form of a Trust Deed duly registered under the Registration Act, 1908 (16 of 1908), executed by the Authority in favour of the trustees named in such an instrument. The trust deed executed in favour of the trustees shall be deemed as the registration granted to the National Pension System Trust, as an intermediary, under the provisions of the Act and these regulations.
+
+## Provision 4
+
 4. Contents of Trust Deed.- (1) The Trust Deed shall contain the following particulars and indicative contents, namely:-
 (a) the preamble-specifying the background or objective of the trust-stating the rights of the subscribers and the manner in which these rights are vested in the trustees and particulars of the settlor and trustees, including the numbers of trustees;
 (b) the powers and functions of the Board of Trustees;
@@ -55,6 +64,9 @@ AND APPOINTMENT OF TRUSTEES
 (s) the Trust Deed shall not contain any clause which has the effect of—
 (i) limiting or extinguishing the obligations and liabilities of a trustee in relation to the subscribers under the Act; or
 (ii) indemnifying the trustees for loss or damage caused to the subscriber by the trustees’ acts of negligence or acts of commission or omission.
+
+## Provision 5
+
 5. Eligibility for appointment as trustees.- (1) The Authority shall appoint trustees to the Board of National Pension System Trust in accordance with these regulations.
 (2) No person shall be eligible to be appointed as a trustee of the Board of Trustees of the National Pension System Trust unless –
 (a) he or she is a citizen of India;
@@ -66,6 +78,9 @@ AND APPOINTMENT OF TRUSTEES
 (g) has furnished particulars as specified in Schedule I.
 (3) No intermediary under the National Pension System, sponsor or no director (other than independent director), officer or employee of such intermediary, or sponsor shall be eligible to be appointed as a trustee of the trust.
 (4) No person who is appointed as a trustee of the Board of Trustees of the National Pension System Trust shall be eligible to be appointed as a trustee of any other pension trust, or as director of any of the intermediaries registered with the Authority or its sponsor.
+
+## Provision 6
+
 6. Cessation of office of trustee.-The office of a trustee shall be treated as vacated if he or she-
 (i) dies;
 (ii) resigns;
@@ -76,18 +91,30 @@ AND APPOINTMENT OF TRUSTEES
 (vii) is convicted of any offence involving moral turpitude;
 (viii) does not attend two consecutive meetings of the trust, without obtaining leave of absence. However, this may be condonable at the discretion of the Authority for valid reasons to be recorded in writing; or
 (ix) any other ground in the opinion of the Authority, which warrants such removal.
+
+## Provision 7
+
 7. Term of office of trustees.- (1)Every trustee shall be appointed by the Authority for a term of three years which may, if the Authority deems fit, be extended not more than two years.
 (2) No trustee shall continue to hold office of a trustee or be eligible to be appointed as a trustee beyond the completion of a total period of five years as a trustee from the date of his or her first appointment as trustee of the National pension System Trust.
+
+## Provision 8
+
 8. Resignation and removal of trustees.- (1) Any trustee may, by thirty days notice in writing under his hand addressed to the Authority, resign his or her office. The office of the trustee shall fall vacant from the date on which his or her resignation has been accepted and he or she is relieved by the Authority. A trustee who has resigned, shall not be eligible for appointment as a trustee, for a period of two years from the date of his or her resignation.
 (2) Notwithstanding anything contained in sub-regulation (1), the Authority shall have the right to remove any trustee and such removal shall be pursuant to reasons to be recorded in writing.
 (3) The Authority shall have the powers to fill up any vacancy of the trustees under the National Pension System Trust as and when it occurs. Pending the filling up of any vacancies, the existing Board of Trustees shall have the power to act on behalf of the National Pension System Trust. The Authority shall ensure that the number of trustees do not fall below the minimum number of trustees so specified, at any point of time.
 CHAPTER III
 OBJECTIVES, MANAGEMENT OF NATIONAL PENSION SYSTEM TRUST AND RIGHTS,OBLIGATIONS,
 POWERS AND RESPONSIBILITIES OF TRUSTEE
+
+## Provision 9
+
 9. Objectives of National Pension System Trust.-(1)The National Pension System Trust is established for taking care of the assets and funds under the National Pension System in the interest of the subscribers and monitoring and evaluation of all operational and Service level activities under the National Pension System. The Authority may by issuance of appropriate guidelines direct that the National Pension System Trust shall have such other powers and duties in relation to any other pension scheme, referred to in clause(b) of sub-section (1) of section 12 of the Act, as may, in the interest of subscribers, be deemed necessary.
 (2) The securities purchased by each pension fund on behalf of, and in the name of the National Pension System Trust must be held in the custodial account of the National Pension System Trust.
 (3) Individual National Pension System subscribers shall be the beneficial owners of the National Pension System assets purchased using contribution made by the National Pension System subscribers.
 (4) The assets shall comprise cash, securities and any other instruments as specified in the investment guidelines issued by the Authority and held in the name of the National Pension System Trust on behalf of the subscribers.
+
+## Provision 10
+
 10. Management of the National Pension System Trust.- (1) The National Pension System Trust shall be managed by a Board of Trustees, consisting of a minimum of five trustees and not more than eleven trustees as may be appointed from time to time by the Authority.
 (2) Out of the trustees appointed, one trustee shall be designated by the Authority as Chairperson of the Board of Trustees of the National Pension System Trust. The Chairperson of the National Pension System Trust shall preside over all meetings of the Board of Trustees. At any meeting of the Board of Trustees, if the Chairperson is absent, one of the trustees shall act as the Chairperson of that meeting, provided that the requisite quorum of at least four trustees is present for conducting the meeting. The Board of Trustees may recommend to the Authority for removal of the Chairperson of the National Pension System Trust.
 (3) Where the number of trustees, appointed to the National Pension System Trust, at any time fall below eight in number, then three trustees shall constitute the quorum for the transaction of business at a meeting of the Board of Trustees.
@@ -95,6 +122,9 @@ POWERS AND RESPONSIBILITIES OF TRUSTEE
 (5) The Authority may appoint a Chief Executive Officer of the National Pension System Trust, who shall not be a trustee of such trust. The Chief Executive Officer shall be suitably qualified, having sufficient education and experience in the field of fund management, finance, law, economics or any other field that may be considered relevant for such post. The Chief Executive Officer shall be responsible for day-to-day administration and management of the National Pension System Trust, subject to the superintendence, direction and control of the Board of Trustees of the National Pension System Trust. He shall be aided and assisted by the staff of the National Pension System Trust in discharging the affairs of the trust and shall be guided by the Board of Trustees in discharge of his functions. The Chief Executive Officer may also exercise such powers as may be delegated under regulation 41 for the effective discharge of his responsibilities and in achieving the objectives of the trust. The compensation to the Chief Executive Officer shall be determined by the Authority and met by the National Pension System Trust or as the Authority may determine in this behalf.
 (6) No decision of the Board of Trustees shall be considered void merely on the ground of the existence of any vacancy in or any defect or irregularity in the constitution of the Board of Trustees.
 (7) Every trustee of the Board of Trustees shall furnish to the National Pension System Trust and to the Authority a statement of his or her beneficial and material interest which he or she may have in any other company or institution or body corporate by virtue of his or her position as a director, partner, proprietor, employee or in any other capacity on an annual basis within thirty days of the closing of a financial year.
+
+## Provision 11
+
 11. Powers and functions of the Board of Trustees.- (1) Subject to the provisions of the Act and these regulations, the Board of Trustees of the National Pension System Trust shall have the legal ownership of the trust and the funds, and that the general superintendence, direction and management of the affairs of the trust, and all powers, authorities and discretions appurtenant to or incidental to the purpose of the trust shall absolutely vest in the Board of Trustees:
 Provided that the beneficial interest shall always vest with the beneficiaries of the National Pension System Trust.
 (2) Without prejudice to the generality of powers and functions of the Board of Trustees to manage and administer the National Pension System Trust, the Board of Trustees shall have the following powers to-
@@ -118,6 +148,9 @@ Provided that the beneficial interest shall always vest with the beneficiaries o
 (xvi) pay for all costs, charges and expenses, incidental to the administration of the National Pension System Trust and the management and maintenance of the National Pension System Trust property; the custodian’s fees, management fees and any other fees unless specified otherwise by the Authority;
 (xvii) approve payment of fees or charges to the intermediaries, as may be decided by the Authority from time to time; (xviii)arrange for, after approval from the Authority, a suitable indemnity policy for the trustees from an Indian Insurance Company to provide indemnity to trustees for their bona fide actions carried out in good faith. The National Pension System Trust may provide for legal and other assistance to the trustees or its officers in case of any disputes or legal proceedings arising out of their bonafide actions, taken while acting as trustees;
 (xix) do all such other things as may be considered necessary or incidental to the management of the National Pension System Trust for furtherance of its objectives.
+
+## Provision 12
+
 12. Obligations, duties, responsibilities and liabilities of Board of Trustees.- The Board of Trustees shall be responsible for the monitoring of the operational and service level functions under the National Pension System or any other pension scheme regulated under the Act, if it isso directed by the Authority. The scope of the National Pension System Trust role shall include activities relating to exit of the subscriber from the National Pension System, redressal of subscriber grievances in accordance with the Pension Fund Regulatory and Development Authority (Redressal of Subscriber Grievance) Regulations, 2015 and other responsibilities, in particular, the following shall be obligations, duties, responsibilities and liabilities of the Board of Trustees, namely:-
 (a) the Board of Trustees (hereafter to be referred as it) shall execute the individual pension account as defined in clause(e) of sub-section (1) of section 2 of the Act in its name with the subscriber;
 (b) it shall be responsible for approving audited scheme financials, internal audit reports, inspection, compliance reports and any other reports, as specified by the Authority, which are to be submitted by the intermediaries to the National Pension System Trust. Such approved scheme and reports shall be presented to the Authority with qualifications and recommendations, if any, made by it:
@@ -155,6 +188,9 @@ Provided that the recommendations shall not be binding on the Authority in any m
 (zb) it shall authorise the Trustee Bank to act as its agent for the purpose of banking the funds in accordance with the provisions of the Act or the regulations made or guidelines or directions issued by the Authority;
 (zc) it shall ensure that the central recordkeeping agency exercises all due diligence and vigilance in carrying out its duties and in protecting the rights and interests of the subscribers and comply with the terms and conditions of the agreement between the National Pension System Trust and the central recordkeeping agency;
 (zd) it shall ensure that the point of presence and aggregators exercises all due diligence and vigilance in carrying out its duties and in protecting the rights and interests of the subscribers and comply with the terms and conditions of the agreement between the National Pension System Trust and such intermediaries, as the case may be.
+
+## Provision 13
+
 13. General and specific due diligence.- (1) The Board of Trustees shall exercise the following due diligence, namely:-
 (a) it shall review the desirability of continuance of the pension fund if substantial irregularities are observed and recommend to the Authority its observations;
 (b) it shall ensure that the trust property is properly protected, held and administered by the proper persons and by a proper number of such persons;
@@ -170,6 +206,9 @@ Provided that the recommendations shall not be binding on the Authority in any m
 (g) communicate in writing to all intermediaries of the deficiencies and for rectification of such deficiencies.
 CHAPTER IV
 ACCOUNTS AND MAINTENANCE OF RECORDS
+
+## Provision 14
+
 14. Maintenance of records. - (1) The National Pension System Trust shall maintain such books and accounts in such form and in a manner as may be determined by the Authority, in addition to those that are statutorily required to be maintained. The National Pension System Trust shall cause its accounts to be audited by a chartered accountant on every financial year in such manner as may be directed by the Authority from time to time.
 (2) The Board of Trustees shall give true and accurate accounts of all money received and spent and all matters in respect thereof in the course of management of the National Pension System Trust’s properties or in relation with carrying out the objectives and purpose of the National Pension System Trust as well as all the assets and liabilities related to the National Pension System Trust’s properties.
 (3) The Board of Trustees shall, prepare once every year, an annual report of the activities of the National Pension System Trust. A copy of the same along with the copy of the audited accounts at the end of the financial year be furnished to the Authority, not later than July,31st of the same calendar year.
@@ -182,6 +221,9 @@ ACCOUNTS AND MAINTENANCE OF RECORDS
 (vi) register for documents or records received and sent to the National Pension System intermediaries.
 CHAPTER V
 INSPECTION AND AUDIT
+
+## Provision 15
+
 15. Right to inspection and audit.- (1) Notwithstanding anything contained in Chapter IV, the Authority may, if it considers necessary at any time, undertake directly or through its authorized representative, inspection and audit of the books, accounts, records including telephone records and electronic records and documents of the National Pension System Trust for any purpose, including the purposes as specified under this regulation.
 (2) The purposes referred to in sub-regulation (1) may include,-
 (a) to ensure that the books of account, records including telephone records and electronic records and documents are being maintained in the manner required under these regulations;
@@ -193,23 +235,47 @@ INSPECTION AND AUDIT
 Explanation.- For the purposes of this sub-regulation, the expression “qualified auditor” shall have the meaning derived from section 226 of the Companies Act, 1956 (1 of 1956).
 (4) For the purpose of inspection or audit by the Authority, the National Pension System Trust shall provide reasonable access to all the information, documents, records and systems in its possession relating to the National Pension System and its services and shall also cause employees, subcontractors, suppliers and agents to produce any document, record and system reasonably required for inspection or audit and shall provide reasonable assistance in connection with the inspection or audit.
 (5) Any change or amendment required to be incorporated in the systems and procedures, arising out of the audit or inspection report and approved by the Authority, shall be effected within sixty days by the National Pension System Trust and informed to the Authority and required change or amendment shall be effected through the change control note procedure as defined by the Authority.
+
+## Provision 16
+
 16. Notice before inspection or audit.-Before undertaking an inspection or audit under the regulation 15, the Authority or its authorised representative or the auditor shall give ten working days notice to the National Pension System Trust or may conduct any inspection or audit without any prior notice if the Authority is satisfied that such inspection or audit is required for safeguarding the interest of the subscribers.
+
+## Provision 17
+
 17. Obligations of the National Pension System Trust on inspection or audit.- (1)It shall be the duty of every trustee, Chief Executive Officer, officer and employee of the National Pension System Trust, to produce to the Authority or its authorised representative or auditor such books, accounts, records including telephone records and electronic records and documents in his custody or control and furnish to it or him with such statements and information relating to activitiesentrusted to it or him by the Authority, as it or he may require, within such reasonable period as may be specified.
 (2) The National Pension System Trust shall allow the Authority or its authorised representative or the auditor to have reasonable access to the premises occupied by it or by any other person on its behalf and also extend reasonable facility for examining any books, records including telephone records and electronic records and documents in the possession of the National Pension System Trust or any such other person and also provide copies of documents or other material which in the opinion of the Authority or its authorised representative or auditor are relevant for the purposes of the inspection or audit.
 (3) The Authority or its authorised representative or auditor shall, in the course of inspection or audit, be entitled to examine or record statements of any trustee, Chief Executive officer, or employee of the National Pension System Trust.
 (4) It shall be the duty of every trustee, Chief Executive Officer and employee of the National Pension System Trust to give to the Authority or its authorised representative or the auditor all assistance which the Authority or its authorised representative or the auditor may reasonably require in connection with the inspection or audit.
 (5) The Authority may appoint a qualified valuer or direct a qualified valuer to be appointed by the National Pension System Trust, if so considered necessary by it. The expenses of valuation under this sub-regulation shall be borne by the National Pension System Trust.
+
+## Provision 18
+
 18. Submission of report to the Authority.-On completion of the inspection and audit, a report shall be submitted to the Authority, who shall, after consideration of the report, take such action as it may deem fit and appropriate in the interest of the subscribers.
+
+## Provision 19
+
 19. Payment of inspection and audit fees.-The Authority shall be entitled to recover such expenses incurred by it for the purposes of inspection and audit undertaken directly or through its authorised representative.
 CHAPTER VI
 ACTION IN CASE OF DEFAULT
+
+## Provision 20
+
 20. Definitions.- In this Chapter, unless the context otherwise requires,-
 (a) “designated authority” means an officer of the Authority appointed under regulation 22;
 (b) “designated member” means the Chairperson or a whole-time member of the Authority designated for the purpose;
 (c) “noticee” means the person to whom a notice has been issued under this Chapter.
+
+## Provision 21
+
 21. Contravention of provisions of Act, etc.- Where the National Pension System Trust or any of its officers or any person concerned contravenes any of the provisions of the Act or the regulations made or directions, instructions or circulars issued thereunder or the Trust Deed, the Authority may, without prejudice to any action under the Act or the regulations made or directions, instructions or circulars issued thereunder or the Trust Deed, by order take such action in the manner provided under these regulations
+
+## Provision 22
+
 22. Appointment of designated authority.- (1) Where it appears to the designated member that the National Pension System Trust or any other concerned person has committed any default of the nature specified in regulation 21 he may appoint an officer not below the rank of Chief General Manager, or any other officer of an equivalent rank as a designated authority.
 (2) No officer who has conducted investigation or inspection in respect of the alleged violation shall be appointed as a designated authority.
+
+## Provision 23
+
 23. Issuance of notice.- (1) The designated authority shall, if he finds reasonable grounds to do so, issue a notice to the National Pension System Trust or any other concerned person requiring it to show cause as to why any action under the provisions of the Act or these regulations should not be taken.
 (2) Every notice under sub-regilation (1) shall specify the contravention alleged to have been committed by the notice indicating the provisions of the Act, regulations, directions or circulars in respect of which the contravention is alleged to have taken place.
 (3) There shall be annexed to the notice issued under sub-regulation (1) copies of documents relied on in making of the imputations and extracts of relevant portions of documents, reports containing the findings arrived at in an investigation or inspection, if any, carried out.
@@ -220,34 +286,76 @@ ACTION IN CASE OF DEFAULT
 24. Reply by noticee. – (1) The noticee shall submit to the designated authority its written representation within the period specified in the notice along with documentary evidence, if any, in support thereof:
 Provided that the designated authority may extend the time specified in the notice for sufficient grounds shown by the noticee and after recording reasons of extension in writing.
 (2) If the noticee does not reply to the show-cause notice, within the time granted for the purpose, the designated authority may proceed with the matter ex parte recording the reasons for doing so and make his recommendations as the case may be on the basis of material facts available before him.
+
+## Provision 25
+
 25. Action in case of default.- After considering the representations, if any, of the noticee, the facts and circumstances of the case and applicable provisions of the Act, rules, regulations, directions or circulars administered by the Authority, the designated authority shall submit a report, where the facts so warrant, recommending, such action as he may deem fit including removal of any trustee or any officer of the National Pension System Trust, or debarring the trustee or the officer from being employed with any registered intermediary or issuing warning to the notice, as the case may be.
+
+## Provision 26
+
 26. Procedure for action on recommendation.- (1) On receipt of the report recommending measures from the designated authority, the designated member shall consider the same and issue a show cause notice to the noticee enclosing a copy of the report submitted by the designated authority calling upon the noticee to submit its written representation as to why the action, including passing of appropriate direction, should not be taken.
 (2) The noticee may, within twenty one days of receipt of the notice send a reply to the designated member who may pass appropriate order after considering the reply, if any received from the noticee and providing the person with an opportunity of being heard, as expeditiously as possible and endeavor shall be made to pass the order within one hundred and twenty days from the date of receipt of reply of the notice or hearing.
 27. The designated member may pass a common order in respect of a number of noticees where the subject-matter in question is substantially the same or similar in nature.
+
+## Provision 28
+
 28. Intimation of order.-(1) Every report made by a designated authority and every order made by the designated member under these regulations shall be dated and signed.
 (2) A copy of the order passed under these regulations shall be sent to the National Pension System Trust or other concerned person and also placed on the website of the Authority.
+
+## Provision 29
+
 29. Penalty and adjudication.-The imposition of penalty, if any, on the National Pension System Trust or any officer thereof or any person concerned shall be in accordance with the provisions of the Act and the Pension Fund Regulatory and Development Authority(Procedure for Inquiry by Adjudicating Officer) Regulations, 2015.
+
+## Provision 30
+
 30. Appeals to Securities Appellate Tribunal.-The National Pension System Trust or any officer thereof or any person concerned if aggrieved by any order passed by the designated member may prefer an appeal before the Securities Appellate Tribunal under sub-section (1) of section 36 of the Act.
 CHAPTER VII
 MISCELLANEOUS
+
+## Provision 31
+
 31. Revocation of the National Pension System Trust.-The National Pension System Trust shall be irrevocable, save at the instance of the Authority. In the event of revocation, all the funds, assets and other properties of the National Pension System Trust shall be transferred to another trust created by the Authority or shall vest with the Authority.
+
+## Provision 32
+
 32. Power to issue directions and amend the National Pension System Trust Deed.- The Authority,-
 (a) may from time to time, issue such guidelines or directions to the Board of Trustees of the National Pension System Trust as it may consider necessary for the proper implementation of the National Pension System or for the purpose of removing any difficulty which may arise;
 (b) shall direct the National Pension System Trust to alter, vary, modify, rescind, cancel or add to the Trust Deed any clause it may consider necessary in the interest of the subscribers and the Board of Trustees shall execute a deed of amendment on receipt of directions from the Authority to give immediate effect to any such variations, modifications, cancellations or additions thereto.
+
+## Provision 33
+
 33. Amendment to the Trust Deed.-Any amendment to the Trust Deed shall be made by a deed of amendment, but such an amendment shall not revoke any of the trusts herein declared or resume, recover or divert the National Pension System Trust’s funds or any part thereof or to apply the National Pension System Trust’s fund for any purposes other than the purposes of the National Pension System Trust.
+
+## Provision 34
+
 34. Provisions of Indian Trust Act, 1882 to override.- Without prejudice to what has been provided in these regulations, the National Pension System Trust and Board of Trustees shall be bound by the provisions of the Indian Trusts Act, 1882 (2 of 1882).
 CHAPTER VIII
 GENERAL OBLIGATIONS
+
+## Provision 35
+
 35. Systems and procedures.- The National Pension System Trust shall,-
 (a) have all the necessary systems and procedures that may be required to enable it to co-ordinate with other intermediaries;
 (b) be responsible for the acts of, or commissions or omissions by, its employees or the persons whose services it has procured.
+
+## Provision 36
+
 36. Monitoring, review, evaluating and inspecting systems and controls.-The National Pension System Trust,-
 (a) shall have adequate processes for reviewing, monitoring and evaluating its controls, systems, procedures and safeguards and that of other intermediaries;
 (b) must take necessary precautions, where its records are kept electronically, to ensure that continuity in recordkeeping is not lost or destroyed and that a sufficient back-up of records is available;
 (c) must ensure that its systems, processes and account be inspected annually by an expert and this expert must forward the inspection report within one month from the date of inspection to the Authority;
 (d) shall establish and maintain adequate infrastructural facilities to be able to discharge its role and responsibilities under the Act, rules and regulations and as per the agreement with pension fund, custodian, Trustee Bank or any other intermediary under the National Pension System, and its operating procedures and systems must be adequately documented and backed by operation manuals.
+
+## Provision 37
+
 37. Prohibition of assignment.-The National Pension System Trust shall not assign or delegate its functions to any other person unless such person is authorized by the Authority.
+
+## Provision 38
+
 38. Confidentiality.-The National Pension System Trusts shall ensure safety of all the records, data and information received by it under the National Pension System. Further, it shall maintain confidentiality with respect to all records, data and information received by it under the National Pension System. It shall not, without the prior permission of the Authority, produce or share such data or information as evidence or for any other purpose except as required by the process of law.
+
+## Provision 39
+
 39. Co-operation and support.-The National Pension System Trust shall,-
 (a) extend to other intermediaries all such co-operation that is necessary for the smooth functioning of National Pension System;
 (b) ensure the complete transfer of records or data to the Authority or other intermediaries as directed by the Authority.
@@ -257,6 +365,9 @@ GENERAL OBLIGATIONS
 40. Appointment of compliance officer. –
 (1) The National Pension System Trust shall appoint a compliance officer who shall be responsible for monitoring compliance of provisions of the Act, the rules and the regulations made, and notifications, guidelines and instructions issued by the Authority, matters relating to exit from the National Pension System and for redressal of subscriber grievances.
 (2) The compliance officer shall immediately and independently report any non-compliance observed by him or her to the National Pension System Trust and the Authority.
+
+## Provision 41
+
 41. Power to delegate.- The Board of Trustees of the National Pension System Trust may, by a special resolution passed, resolve that the powers exercised by it under these regulation shall, in relation to such matters and subject to such conditions, if any, as may be specified in the resolution, be exercisable also by the Chief Executive Officer.
 42. The trust deed, dated 27th February, 2008,alongwith any amendments thereto, shall be deemed to be the trust deed referred to in regulation 3. Such trust deed shall remain in full force and effect, until extinguished. All actions taken by the National Pension System Trust, under the trust deed dated 27th February, 2008, alongwith amendments thereto, shall remain valid and binding.
 CHAPTER IX
@@ -303,4 +414,8 @@ CODE OF CONDUCT FOR TRUSTEES UNDER OTHER PENSION SCHEME
 9. The trustees or any of the employees of the trust shall not render, directly or indirectly, any investment advice about any security in the publicly accessible media, whether real-time or non-real-time, unless a disclosure of his interest including long or short position in the said security has been made, while rendering such advice.
 10. Trustees shall maintain confidentiality of information of the subscribers under the pension scheme.
 11. Trustees shall communicate with the Authority and other intermediaries or entities of such pension scheme, in a timely, accurate and transparent manner. HEMANT G. CONTRACTOR, Chairperson ADVT-III/4/Exty./203/14
+
+**Citation candidates**
+
+- [[Provisions/central/2015-pension-fund-regulatory-and-development-authority-national-pension-sys-ac7bfce6cb-923223776f90#Provision 4]]
 

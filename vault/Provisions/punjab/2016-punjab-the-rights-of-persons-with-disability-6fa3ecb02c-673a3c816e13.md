@@ -53,10 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 RIGHTS AND ENTITLEMENTS
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 5
 
 5. Community life.—(1) The persons with disabilities shall have the right to live in the community.
@@ -97,11 +93,6 @@ Provided that nothing in this section shall be construed in any manner as to rel
 (2) The National Disaster Management Authority and the State Disaster Management Authority shall take appropriate measures to ensure inclusion of persons with disabilities in its disaster management activities as defined under clause (e) of section 2 of the Disaster Management Act, 2005 for the safety and protection of persons with disabilities.
 (3) The District Disaster Management Authority constituted under section 25 of the Disaster Management Act, 2005 shall maintain record of details of persons with disabilities in the district and take suitable measures to inform such persons of any situations of risk so as to enhance disaster preparedness.
 (4) The authorities engaged in reconstruction activities subsequent to any situation of risk, armed conflict or natural disasters shall undertake such activities, in consultation with the concerned State Commissioner, in accordance with the accessibility requirements of persons with disabilities.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-disaster-management-act-07072d654b-6b9f86d556e6#Provision 2]]
-- [[Provisions/central/2005-the-disaster-management-act-07072d654b-6b9f86d556e6#Provision 25]]
 
 ## Provision 9
 

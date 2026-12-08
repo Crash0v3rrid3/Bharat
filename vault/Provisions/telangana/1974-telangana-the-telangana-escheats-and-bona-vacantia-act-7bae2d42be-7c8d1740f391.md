@@ -100,10 +100,6 @@ Explanation.- For purposes of this section, the term moveable property does not 
 CHAPTER-V
 MISCELLANEOUS
 
-**Citation candidates**
-
-- [[Provisions/central/1878-the-indian-treasure-trove-act-45dcb1308c-b565cc8b2518#Provision 3]]
-
 ## Provision 15
 
 15. Delegation of power.—Notwithstanding anything in this Act, the Government may delegate their power to dispose of property under section 6 to the competent authority or to any officer not below the rank of a Collector.

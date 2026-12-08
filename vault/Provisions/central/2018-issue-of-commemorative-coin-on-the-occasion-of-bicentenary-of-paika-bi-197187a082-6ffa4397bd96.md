@@ -11,6 +11,15 @@ Original: [[Statutes/central/2018-issue-of-commemorative-coin-on-the-occasion-of
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Coinage (Issue of Commemorative coin on the occasion of Bicentenary of Paika Bidroha) Rules, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Denomination of coins.- The coins of two hundred rupees denomination shall be coined at the Mint for issue under the authority of the Central Government on the occasion of “Bicentenary of Paika Bidroha”.
+
 ## Provision 4
 
 4. Standard weight and remedy allowed. – The Standard weight of the coin of the above denomination coined to commemorate the occasion of Bicentenary of Paika Bidroha and the remedy allowed in making of coin shall be as specified in the Second Schedule to these rules First Schedule (See Rule 4)

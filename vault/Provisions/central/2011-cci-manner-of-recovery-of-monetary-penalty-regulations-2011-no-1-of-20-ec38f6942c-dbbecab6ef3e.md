@@ -35,6 +35,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (vi)(cid:9) 1l(cid:9) f51T;n 'qcii *1T WMM?f TR W4,m: tI mmiafl t m4qql fl9T M4iIUI4(cid:9) 51(cid:9) ii(cid:9) iii(cid:9) 1fciiI,(cid:9) t .(cid:9) 1, i;i '$1l)tl', f4m 4b.) AT ftA 41iiIci,c i(cid:9), • 12h (cid:9) S1cl PRM, 21T 1T MT(cid:9) t, 1b) MMR8 lbuicti-I WT
 (u) f4it t4(cid:9) ijju(cid:9) 511 fbi um *, TTT TTTqT-(cid:9) Jd 39(cid:9) k mm(cid:9) TE1T c1) ic111 tz I(cid:9) I*T (UW ?t(cid:9) II RT 3T R 3W1(cid:9) ic(cid:9) cR Rf cIl *, 1IE, mditA, i(cid:9) TT c r/i (cid:9)(cid:9) ul i k I I(cid:9) &(cid:9) rfTfk (cid:9) *i c mi w(cid:9) rzT zwtf:rT *: '- w(cid:9) T TB IIi' i zw 1if z cl 'jri-n 4 tRT ' R'H (VT) TqA &fr uu(cid:9) zbk i c ) AfiFfff 4 cfc(cid:9) 'ii u1M za (cid:9) q (cid:9) 4 WtA, TT II 3T 1(cid:9) (cid:9) f c I I i A WT TMM cb II 41 3W1'tT,(cid:9) T T(cid:9) t W&(cid:9) 4 TOW(cid:9) iiWi *ii. 4 (cid:9) si 1ct 4 () ult f (cid:9) q)4c (cid:9) c'i1d W4 lk c1t-i ii Aftm t 3i Willd qtq ffjij (3) t NQ-q ipM-tr3f 44 cii4lci ftq UO MMRA 3Wi 11 RITR 5T JGM cbctI t za fcb.i,(cid:9) TT, Ifii ci1i fl muq t qu 4(cid:9) &T cbIcU(cid:9) 10 tm 1IT T W KM(cid:9) {"ft(cid:9) 4 fb1(cid:9) TTT
 (i) lLc S Lbcl(cid:9) fr 'At(cid:9) ft cii4cii1(cid:9) c1ci 1T
+
+## Provision 10
+
 10. (cid:9) cj(cid:9) &R 'lPi.-ccl p ijiug(cid:9) ft WA t qVqM(cid:9) 31TF(cid:9) 3d4fN, ( ZUT ) 4 ijO wp& 4 &iftr 1i(cid:9) u1i iEM
 (1) W9M(cid:9) 41I41 'Nit(cid:9) 141 gRI; 30 ure iiiit, II t t, 3U1-(cid:9) TffR, 1961 (1961 151 43) (cid:9)(cid:9) PR III—NV9 41(cid:9) 1R 1 UM: 3TU1T 11(cid:9) 7 aPRM k c1cI c*it i41i tM, 9 19, 31PI-J5 3tftfmrr, 1961 (1961 T43)3TT t{ tff (cid:9) 35f ZA UM 39t UqW (2) t ifti MftMbl W4Tffi
 12. 3M--cb 31TfZI51 (cid:9) RT c1c 7t r(cid:9) c4j4 VMFRT
@@ -51,6 +54,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 THE COMPETITION COMMISSION OF INDIA
 NOTIFICATION New Delhi, the 8th February, 2011 The Competition Commission of India (Manner ofRecovery of Monetary Penalty) Regulations, 2011 (No. 1 of 2011) No. R-40007/Reg-Recovery/Notj/04-ccI,_In exercise of the powers conferred by clause (g) of sub-section (2) of Section 64 read with Section 36 and sub-section (1) of Section 39 of the Competition Act 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations to specify manner ofrecovery and monetary penalty, namely Short title and commencement-These regulations may be called the Competition Commission of India (Manner of tecovery of Monetary Penalty) Regulations, 2011.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.-
 (1) In these regulations, unless the context otherwise requires,-
 (a) "Act" means the Competition Act, 2002 (12 of 2003);
@@ -65,6 +71,9 @@ NOTIFICATION New Delhi, the 8th February, 2011 The Competition Commission of Ind
 (j) "recovery officer" means an officer authorised by the Commission to recover the penalty from the enterprise or the 'enterprise in default' as the case may be, as defined under these regulations;
 (k) "Secretary" means the Secretary appointed under sub-section (1) of section 17 of the Act and include an officer of the Commission authorised by it to function as Secretary; (I)(cid:9) "Tax Recovery Officer" means the Tax Recovery Officer as referred to in Explanation 2 to section 39 of the Act and defined in clause (44) of section 2 of the Income-tax Act, 1961 (43 of 1961);
 (2) Words and expressions used but not defined in these regulations shall have the same meanings respectively assigned to them in the Act or in the Companies Act, 1956 (1 of 1956) or in the Income—tax Act, 1961 (43 of 1961), as the case may be.
+
+## Provision 3
+
 3. (cid:9) Issuance of demand notice.-
 (1) Where a penalty has been imposed on an enterprise by the Commission, the Secretary shall issue a demand notice as set out in Form I appended to these regulations and shall serve it through the recovery officer, to the enterprise concerned after expiry of the period specified for the purpose in the order of imposition of penalty by the Commission at its last address known to the Commission and in the case of a joint account to all the joint holders of such account at their last addresses known to the Commission.
 (2) A demand notice issued under sub-regulation (1) shall provide a time of thirty days from the date of service of the demand notice to the enterprise concerned to deposit the penalty in the manner specified in the said notice:
@@ -84,6 +93,9 @@ Provided further that where as a result of an order of the Competition Appellate
 (3) When the payment of penalty Js made by the enterprise concerned, recovery officer shall bring it to the notice of the Secretary. In the case of default by the enterprise concerned he shall intimate to the Secretary and ensure thereafter issuance of recovery certificate to such an enterprise in default.
 (4) The recovery officer shall execute the recovery certificate to realise the amount of penalty imposed upon the enterprise in default in the manner specified in these regulations.
 (5) The recovery officer shall after issuance of recovery certificate proceed in accordance with the modes specified under these regulations for recovery, of the penalty imposed. Maintenance of Penalty Recovery Register.-
+
+## Provision 8
+
 8. (cid:9) The recovery officer shall maintain the penalty recovery register as set out in Form IV appended to these regulations and update the penalty recovery register regularly. Modes of Recovery.-Where the enterprise in default fails to pay the penalty within the stipulated time as mentioned in the recovery certificate, the recovery officer shall proceed to recover the penalty in the following manner,-
 (a) the recovery officer shall at any time after issuance of recovery certificate require any enterprise in default from whom penalty is due or may become due or any other enterprise who holds or may subsequently hold money for or on account of the enterprise in default, to pay to the Commission either forthwith upon the penalty becoming due or within the time specified in the recovery certificate so much of the money as is sufficient to pay the penalty due to the enterprise in default. If such other enterprise fails to pay the said s2cr/,i -y amount in lieu of the penalty then such enterprise shall also be treated in the same manner as an enterprise in default;
 (b) a recovery certificate may be issued to any enterprise who holds or may subsequently hold any money for or on account of the enterprise in default jointly with any other enterprise and for the purposes of this regulation, the shares of the joint holders in such account shall be presumed, until the contrary is proved, to be equal; (C) every enterprise to whom a recovery certificate is issued shall be bound to comply with such certificate, and, in particular, where any such notice is issued to a post office, banking company or an insurer, it shall not be necessary to produce any pass book, deposit receipt, policy, or any other document for the purpose of any entry, endorsement or the like being made before payment is made, notwithstanding any rule, practice or requirement to the contrary; any claim respecting any property, in relation to which a recovery certificate
@@ -99,12 +111,21 @@ Provided that such charge or transfer shall not be void if it is made,-
 10. Other modes of Recovery, After issuance of recovery certificate the recovery officer may also proceed to recover the amount of penalty through the modes mentioned below, in accordance with the rules laid down in the Second Schedule of Income-tax Act, 1961(43 of 1961), namely:-
 (a) by attachment and sale of movable property of the enterprise; and
 (b) by attachment and sale of immovable property of the enterprise. .j Reference by the Commission to the Income-tax authority.-Where the Commission is of the opinion, for reasons to be recorded in writing, that it would be expedient to recover the penalty imposed under the Act in accordance with the provisions of the Income-tax Act, 1961 (43 of 1961), it shall make reference under sub-section (2) of section 39 of the Act to the concerned Income-tax authority as set out in the Form V appended to these regulations for recovery of the penalty as tax due' under the Income-tax Act, 1961 (43 of 1961).
+
+## Provision 12
+
 12. Intimation of recovery by Income-tax authority.-
 (1) Where an intimation of recovery of penalty has been received by the Secretary from the Tax Recovery Officer, he shall ensure that recovery officer records it in the penalty recovery register immediately but not later than five days from the date of having received such intimation.
 (2) The Secretary shall review and obtain a progress report, at least once in three months, from the Tax Recovery Officer, of the progress made in the recovery of demands referred to the Tax Recovery Officer and shall place the progress of recovery of penalty before the Commission every month. 13 Monitoring and supervision in proceedings of recovery of penaIty-The Secretary shall place before the Commission all the cases where the recovery of penalty has not been made, along with details of action taken in each case including the details of references made under sub-section (2) of section 39 of the Act, at least once in a month.
+
+## Provision 14
+
 14. Refund of excess penalty.-Where by any order of the Competition Appellate Tribunal or the High Court or
 (1) the Supreme Court of India, as the case may be, it has been held,-that the enterprise is not liable to pay any penalty or liable to pay penalty less than the amount mentioned in any order or notice, the demand notice or the recovery certificate shall be withdrawn or modified and the amount of penalty, if paid, shall be refunded.
 (2) In case of a refund, the Secretary shall issue a refund order for such amount, under his signature and seal. 15 Power to determine procedure in certain circumstances.-In a situation not provided for in these regulations or the Competition Commission of India (General) Regulations, 2009, the Commission may determine the procedure, for specific matters, if so required.(cid:9) I
+
+## Provision 16
+
 16. Removal of difficulties.-In the matter of implementation of these regulations, if any doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon shall be binding. 'TM ffl_trg 41(cid:9) lg W.Uifl: aTMTM(cid:9) 21
 THE COMPETITION COMMISSION OF INDIA FORM I (See regulation 3)
 DEMAND NOTICE fUnder The Competition Act, 2002 (12 of 2003)1 To Subject: Notice of demand for the recovery of penalty imposed u/s(cid:9) of the Competition Act. 2002 (12 of 2003) -regarding. Whereas(cid:9) vide (cid:9) order(cid:9) dated(cid:9) in(cid:9) the(cid:9) matter(cid:9) of (case No (cid:9) the Competition Commission of kdia (the Commission) has imposed a penalty of Rs.__________ (Rupees(cid:9) j on_________ (Name of the concernedenterprise) having its office at_______________________________________ (address) and having(cid:9) PAN number under section (s) (cid:9)of the Competition Act, 2002 (12 Of 2003) (the Act); and Whereas a copy of the said order was duly served upon you on___________ (date); and in termsf of the above mentioned order, the penalty of Rs. (cid:9) (Rupees(cid:9) ) was payable on___________ (date); and Whereas you have not paid the said penalty within the time so specified; Now, therefore, you are required to deposit a sum of Rs. (cid:9)(Rupees(cid:9) _) within thirty days from the date of receipt of this notice through Chaltan. The payment of penalty shall be made in favour of 'Pay and Accounts Officer- Ministry of Corporate Affairs, New Delhi' in the account head 1475.00.105.05, sub-head-05 'Penalties imposed by Competition Commission of India'; (cid:9) In case you fail to deposit the entire demand imposed by the Commission within the aforesaid period, the Commission shall take any action as it deems necessary in accordance with law. Place:(cid:9) Signature................... Date(cid:9) Name....................... Designation: Secretary Competition Commission of India Seal S2 22(cid:9) ii I GAZETTE OF INDiA: EXTRAORDINARY(cid:9) PART lI-----SFc. 41
@@ -119,9 +140,4 @@ PENALTY RECOVERY REGISTER Under The Competition Act, 2002 (1 2of 2003) Serial No
 (b) date of the order 8 Whether penalty reduced/ waived stayed by any authority/court; if so,(a)name of the authority/ court
 (b) date of the order 9 Whether the Commission has modified the penalty order 10 Date of issuance of demand notice 11 Date of issuance of recovery certificate 12 Date of reference to the Income-Tax 13 Whether the provision of regulation 9 (g), is attracted, if so, details thereof 14 Date of the part payment, if any --T47 15 Date of full payment Date of credit by the bank 17 Whether any refund order has been issued by the Secretary: If so, the date of the order 18 Remarks, if any m— (cid:9) {TP1 4 shall be made unless the person or the enterprise or a party to the proceeding, during an ordinary meeting of the Commission, has been given a show cause notice and reasonable opportunity to represent his case before the Commission.";
 (9) in regulation 50, in sub-regulation (2), for the words, "rupees fifty per page", the words, "rupees twenty per page "shall be substituted. S. L. BUNKER, Secy. {ADVT.L114/69ZB/l0LExty. Note:(cid:9) The Competition Commission of India (General) Regulations, 2009 were published in the Gazette of India, Extraordinary, Part ill, Section 4, dated 22nd May, 2009. Subsequently amended by notification No. L-3(2)I Reglu-Gen. (Arndt.)2009-1 OICCI published in the Gazette of India, Extraordinary, Part III, Section 4, dated August, 2009 and No. L-3(2)fRegln-Gen. (Amdt.)/2009- 1O/CCI, published in the Gazette of Jndja, Extraordinary, Part-ill, Section 4, dated October 20, 2010. S 11
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 116]]
-- [[Provisions/central/2003-the-competition-act-d070cd7d8a-b4fbd16a2f39#Provision 39]]
 

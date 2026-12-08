@@ -218,10 +218,6 @@ Explanation.—For the purposes of this section—
 
 27. Officers to be public servants.— All officers acting under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 28
 
 28. Protection of persons acting in good faith and limitation of suits and prosecutions.— (1) No suit prosecution or other legal proceedings shall be instituted against any officer of the Government for anything which is in good faith done or intended to be done under this Act or the rules made thereunder.

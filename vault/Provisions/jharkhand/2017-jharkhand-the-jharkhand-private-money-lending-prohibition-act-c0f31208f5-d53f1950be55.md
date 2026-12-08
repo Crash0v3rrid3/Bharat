@@ -11,6 +11,13 @@ Original: [[Statutes/jharkhand/2017-jharkhand-the-jharkhand-private-money-lendin
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.-
+(1) This Act may be called the Jharkhand Private Money Lending (Prohibition) Act, 2016.
+(2) It shall extend to the whole of the State of Jharkhand.
+(3) It shall come into force on such date as the State Government may by notification in the Official Gazette, appoint.
+
 ## Provision 2
 
 2. Definitions- In this Act unless the subject or context otherwise requires –
@@ -51,20 +58,20 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 5. Punishment-
 (i) If any person after the commencement of this Act, shall carry on business of money lending, in contravention of section (4), he shall be punishable with imprisonment for a term which may extend to three years and with fine which may extend to five thousand rupees.
 (ii) Whoever having been convicted of an offence under this Act is again convicted of an offence under this Act shall be punishable with imprisonment for a term which may extend to five years and with fine which may extend to ten thousand rupees.
+
+## Provision 6
+
 6. Cognizance of Offence.-
 (1) Notwithstanding anything contained in the Code of Criminal Procedure, 1973(2 of 1974)-
 (a) no court inferior to that of a Judicial Magistrate of the first class shall try any offence under this Act; ( b) no court shall take cognizance of an offence under this Act except upon-
 (i) a police report of the facts which constitute such offence or,
 (ii) upon receiving a complain by the person aggrieved.
 (2) offence under section (4) shall be cognizable, non-bailable and non-compoundable:
+
+## Provision 7
+
 7. Rules.-The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.
 8. Repeal- The Jharkhand Money Lenders Act, 1974 is hereby repealed.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
 
 ## Provision 9
 

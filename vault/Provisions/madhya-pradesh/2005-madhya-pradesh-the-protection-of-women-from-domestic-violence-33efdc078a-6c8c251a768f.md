@@ -44,10 +44,6 @@ Provided that an aggrieved wife or female living in a relationship in the nature
 CHAPTER II
 DOMESTIC VIOLENCE
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-dowry-prohibition-act-6890d58833-2a6cd1d338ef#Provision 2]]
-
 ## Provision 3
 
 3. Definition of domestic violence.—For the purposes of this Act, any act, omission or commission or conduct of the respondent shall constitute domestic violence in case it—

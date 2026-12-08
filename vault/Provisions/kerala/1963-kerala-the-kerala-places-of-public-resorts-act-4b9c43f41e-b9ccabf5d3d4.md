@@ -96,10 +96,6 @@ Provided that before taking action under this sub-section, the licensing authori
 (b) to assist the licensmg authority or any officer authorised by him reasonably demanding his aid for the lawful exerCisc of any power vesting in such authority or officer under this Act or any rule made under it.
 (2) Any police officer who omits or refuses to perform any duty imposed on him by this section shall be deemed to have commit-ted an offence under section 41 of the Kerala Police Act, 1960 (Act 5 of 1961).
 
-**Citation candidates**
-
-- [[Statutes/kerala/1961-kerala-the-kerala-police-act-3688c20c7b-477fe30635a4]]
-
 ## Provision 18
 
 18. Exercise (1 pawns of polite qflimx by municipal servant.— The Government may empower any officer or servant of a local autho-Act.

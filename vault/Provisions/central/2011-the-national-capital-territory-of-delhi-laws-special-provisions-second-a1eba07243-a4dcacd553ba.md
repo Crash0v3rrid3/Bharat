@@ -18,10 +18,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) It shall come into force on the 1st day of January, 2012.
 (4) It shall cease to have effect on the 31st day of December, 2026, except as respects things done or omitted to be done before such cesser, and upon such cesser section 6 of the General Clauses Act, 1897 (10 of 1897), shall apply as if this Act had then been repealed by a Central Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 2
 
 2. Definitions.—(1) In this Act, unless the context otherwise requires,—
@@ -39,13 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “special area”, shall have the meaning assigned to it in clause (vi) of regulation 2 of the Building Regulations for Special Area, Unauthorised Regularised Colonies and Village Abadis, 2010 notified in the Gazette of India vide S.O. 97(E), dated the 17th January, 2011;
 (j) “unauthorised development” means use of land or use of building or construction of building or development of colonies carried out in contravention of the sanctioned plans or without obtaining the sanction of plans, or in contravention of the land use as permitted under the Master Plan or Zonal Plan or layout plan, as the case may be, and includes any encroachment.
 (2) The words and expressions used but not defined herein shall have the meanings respectively assigned to them in the Delhi Development Act, 1957 (61 of 1957), the Delhi Municipal Corporation Act, 1957 (66 of 1957) and the New Delhi Municipal Council Act, 1994 (44 of 1994).
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-development-act-7c63b40c6e-2b3b3280766d#Provision 57]]
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 481]]
-- [[Statutes/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e]]
-- [[Statutes/punjab/1911-punjab-the-punjab-municipal-act-22db1f5392-d986c4c800b6]]
 
 ## Provision 3
 

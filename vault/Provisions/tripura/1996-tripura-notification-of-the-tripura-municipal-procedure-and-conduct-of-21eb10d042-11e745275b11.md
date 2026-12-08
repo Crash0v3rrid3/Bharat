@@ -11,6 +11,13 @@ Original: [[Statutes/tripura/1996-tripura-notification-of-the-tripura-municipal-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. The Principal Secretaryto the Hon’ble Chief Minister, Tripura. - < 7 ‘
+3. The PS to the Hon‘ble Minister, Agriculture etc. Department, Tripura”. ' _ _ 1'
+4. The PS to the Hon’ble Minister, Health etc. Department, Tripura.
+5. The PS to the Hon'ble Minister, Education(Higher & School) etc. Department, Tripura.
+
 ## Provision 6
 
 6. I' 9 g I.—The PS to the Hon’ble Minister, UD etc. Department, Tripura.

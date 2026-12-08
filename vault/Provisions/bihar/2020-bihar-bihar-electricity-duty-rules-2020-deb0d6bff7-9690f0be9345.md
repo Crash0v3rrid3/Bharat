@@ -43,28 +43,13 @@ Explanation.-For the purposes of this sub-rule, the expression "person" shall no
 (b) The application for registration referred to in clause (a) shall be in Form I and shall be filed to the Officer-in-charge of the Circle within whose Jurisdiction the place of business of the assessee is located, within thirty days of his incurring liability to pay duty under the Act or within thirty days of the date of the publication of these rules in the official Gazette or of the date of engagement in the business of generating or supplying energy or the date of generating or consuming energy by such assessee, whichever is later. 29
 (4) The provisions of the Bihar Value Added Tax Rules, 2005 regarding disposal of an application for registration shall apply mutatis mutandis to an application made under sub-rule (3).
 
-## Provision 4
-
-4. Grant of certificate of registration.—
-(1) When the officer-in-charge of the Circle, after making such enquiry as he considers necessary, is satisfied that the applicant has given all the required information and that be application is in order, he shall register the applicant and grant him a certificate of registration in Form II within three days from the date of receipt of the application, which shall be made available to the applicant on the official website of the Commercial Taxes Department. Where, within three days from the date of receipt of an application, the application for registration has not been approved or rejected the application for grant of registration shall be deemed to have been approved.
-(2) The other provisions of the Bihar Value Added Tax Rules, 2005 regarding grant of registration shall apply mutatis mutandis to grant of registration under sub-rule (1).
-
-## Provision 5
-
-5. Amendment and cancellation of registration. –(1) If any assessee –
-(a) discontinues to generate or distribute energy; or
-(b) installs a new plant or makes any extension of the existing plant which is likely to result in the increased production of energy; or
-(c) sells or otherwise disposes of his business or any part of his business or effects any other change in the ownership, name or style of business; he, or if he is dead, his legal representative, shall within a period of thirty days of such discontinuance, installation, extension, sale or change, submit a report to that effect to the authority referred to in rule 3.
-(2) (a) Where, a report under sub-rule (1) or information received otherwise, necessitates amendment of the information furnished in Form I by an assessee, the authority referred to in rule 3, shall after making such enquiry as he thinks fit, amend the certificate of registrations and the provisions of the Bihar Value Added Tax Rules, 2005 regarding amendment of registration shall apply mutatis mutandis to such amendment..
-(b) When the authority referred to in rule 3, receives an application for the cancellation of a certificate of registration, or is otherwise satisfied that the registration certificate of an assessee should be cancelled, he shall, after making such enquiry as he thinks fit, and, on payment of duty by the assessee, due from him, by order, cancel the certificate with effect from the date specified in the order and the provisions of the Bihar Value Added Tax Rules, 2005 regarding cancellation of registration shall apply mutatis mutandis to such cancellation.
-
-## Provision 6
-
-6. Payment of duty.— Every assessee shall pay the full amount of duty due from him in respect of every month on or before the fifteenth day of the following month.
-
 ## Provision 7
 
 7. Method of payment.— Any duty or interest or penalty or fee under the Act shall be paid by challan in Form III in the manner specified in rule 27 of the Bihar Value Added Tax Rules, 2005.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-bihar/c07b0334c477864b-59829655f9af]]
 
 ## Provision 8
 
@@ -215,114 +200,4 @@ APPLICATION F (See The ……………………. …………………. Circle. 
 2. Name of the person ( incharge of management)-
 3. Registration No.
 4. Nature of business-
-5. Location of generating/captive power plant/distributing plant.-
-6. Name of the Treasury where the duty is to be deposited.-Place................................................... Signature.................................................. Date................................................... Designation............................................. Seal of the Office
-FORM-III Challan under the Bihar Electricity Duty Act, 2018 See Rule 7 Serial Number....................................................................... Treasury................................................................................................................................... Name of the Bank.................................................................................................................................. Branch Code...................................................................... Major Head: Electricity Duty Minor Head Challan of Amount paid to the Bank...................................................................................................... For the Month/Quarter/Year....................................................................................................... Name of the Circle to which the payment relates................................................................................... By whom Tendered:................................................................................................................................ Tendered on behalf of:............................................................................................................................ Registration No....................................................................................................................... Payment on Account of Amount • Admitted Duty • Assessed/Re-assessed Duty • Interest • Penalty/Fine • Fees • Appeal Fee • Revision Fee • Miscellaneous Total Rupees................................................................................................................................. (in words). Signature of Licensee/depositor.................................................... 39 Form -IV Notice of Demand under Section 18 of the Bihar Electricity Duty Act, 2018 See rule 8 No................................................ Date........................................... Office of the.................................................................................. of State Tax, ......................Circle To, Whereas a sum of Rs.................................................................on account of duty due and/or penalty imposed and/or interest payable under the Bihar Electricity Duty Act, payable by.............................................................................................................................................................. (Assessee under the Bihar Electricity Duty Act, 2018) bearing Registration No........................ who has failed to make payment of such amount; and Whereas money is due or may become due to the said dealer from you; or you hold or may subsequently hold money for/or on account of the said dealer; You are hereby required under section 18 of the Bihar Electricity Duty Act, 2018 to pay into the Government Treasury/ Bank by…………….. (date) any amount due from you to or held by you for or on account of the said dealer up to the amount of arrears shown above; You are further required to pay into the said Government Treasury/Bank any money, which may subsequently become due from you to the said dealer, up to the amount of arrears still remaining unpaid, forthwith on the money becoming due or being held by you. Please note that any payment made by you in compliance with this notice will be deemed under section 18(3) of the Bihar Electricity Duty Act, 2018 to have been made under authority of the dealer and the receipt from the Government Treasury/ Bank will constitute a good and sufficient discharge of your liability to the said dealer to the extent of the amount specified in the receipt. Please also note that if you discharge any liability to the dealer after receipt of this notice, you will be personally liable to the State Government under section 18(6) of the said Act to the extent of the liability discharged, or to the extent of the liability of the dealer for duty and/or penalty or interest, whichever is less. Please note further that the amount of money, which you are required to pay in pursuance of this notice or for which you are personally liable to the State Government as above, mentioned, shall, if it remains unpaid, be recoverable as an arrear of land revenue under section 18(5) of the Act. Necessary challan for depositing the money to the credit of Government in the said Treasury/Bank is enclosed herewith. A copy of this notice is being sent to................................................................................... (dealer). Place................................................... Signature.................................................. Date................................................... Designation............................................. Seal of the Office Memo No............................................ Dated........................................... Office of the.................................................................................. of State Tax.......................Circle To, Copy to M/s......................................................................................................................... (dealer). Signature...................................................... Designation................................................. Form V Monthly Return showing the units of Electricity Supplied, Electricity Duty recovered thereon and paid to Government See Rule 9(1) Name of the Assessee: Address: Registration Number: Month: Year: (Amount in Rs.) ) ( ) ( )%( ) ( ) ) + ( 2 3 4 5 6 7 8 9 10 11 12 13 14 I declare that the above statement/particulars are true and complete to the best of my knowledge and belief. Signature: Date: Place: Status: * Tariff category:
-1. Part A- Residential
-2. Part B- Commercial
-3. Part C- Agricultural
-4. Part D- Temporary
-5. Part E- Advertisements and Hoardings
-6. Part F- Industrial
-7. Part H- Mono and Metro Rail Form V-A Revised Monthly Return showing the units of Electricity Supplied, Electricity Duty recovered thereon and paid to Government See Rule 9(3) Name of the Assessee: Address: Registration Number: Month: Year: Original Return furnished on: (Amount in Rs.) ) ( ) ( )%( ) ( ) ( ) ( ) + ( 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Total I declare that the above statement/particular are true and complete to the best of my knowledge and belief. Signature: Date: Place: Status: * Tariff category:
-1. Part A- Residential
-2. Part B- Commercial
-3. Part C- Agricultural
-4. Part D- Temporary
-5. Part E- Advertisements and Hoardings
-6. Part F- Industrial
-7. Part H- Mono and Metro Rail 43
-FORM- VI Notice of Hearing under the Bihar Electricity Duty Act, 2018 (See Rule 11) No................................................ Date.............................................. Office of the.................................................................................. of State Tax, ......................Circle To, Registration. No. Address: (specify address as per latest information in Form-I) Email address:-
-(a) Whereas I am not satisfied without requiring your presence or production of evidence that return
-(s) furnished by you for the period mentioned below is/are correct and complete, I hereby require you to attend in person to produce or cause to be produced evidence on which you may rely in support of such return (s) at the following place and time according to the provisions of sub-section
-(2) of section 11 of the Bihar Electricity Duty Act, 2018.
-(b) Whereas you have not furnished returns for the period mentioned below, I propose to assess the duty payable by you for the said period in accordance with the provisions of sub-section (4) of section 11 of the Bihar Electricity Duty Act, 2018. Accordingly, you are hereby given an opportunity of being heard in the matter at the following place and time.
-(c) Whereas on information which has come to my possession I am satisfied that you are liable to pay duty but have nevertheless wilfully failed to apply for registration, I propose to assess the duty payable by you for the said period in accordance with the provisions of sub-section (4)of section 11 of the Bihar Electricity Duty Act, 2018. Accordingly, you are hereby given an opportunity of being heard in the matter at the following place and time. Period under reference.............................. Authority before whom to appear....................................... Place of hearing....................................... Date of hearing............................ Time of hearing.................................... Evidence required to be produced.-
-1. Books of Accounts maintained under section 7 of the Bihar Electricity Duty Act, 2018.
-2. All other relevant documents and papers relating to and in support of the return required to be verified or transactions undertaken by you during the period under reference. 3………………………………………… (Specify any other paper and document required to be produced) (Seal) Signature............. Date............................ Designation.............
-FORM-VII NOTICE OF DEMAND under the Bihar Electricity Duty Act, 2018 (See Rule 12) No................................................ Date........................................ Office of the.................................................................................. of State Tax, ......................Circle To Name of assessee................................................................................................................................... Registration. No................................................................................................................................. Address:.................................................................................................................................. (specify address as per latest information in Form-I) Email address ……………………………………………………………………………….. Please take notice that whereas *your assessment proceeding in respect of the period specified below has been completed *or the appeal / revision in respect of the period specified below has been disposed of, and, accordingly, you are hereby directed to deposit the following amount in the Government Treasury.
-1. (a) Date of disposal …………………………………………………………...................................
-(b) Kind of proceeding (specify whether assessment, appeal or revision)......................................
-2. Period under reference -......................................................................................................................
-3. Amount of demand - Rs...................................................................................................................... Less amount paid - Rs........................................................................................................................... Net demand/excess - Rs....................................................................................................................... (in words)
-4. Last date of payment-N.B.- On default after the due date the amount will be recovered as arrears of land revenue. Signature: Date.......... Designation: *Strikeout whichever is not applicable. 45 Form VIII Memorandum of Appeal under section 11 of the Bihar Electricity Duty Act, 2018 See rule 13(1) To, The........................................................................... of StateTaxes (Appeals) .............................................................................................Division. I....................................................................................................(full name), son of....... .......................................................................................................... (full name) hereby prefer this appeal against the order, dated....................................................... passed by ........................................................................................................... and furnish the following particulars for that purpose–
-1. Name and style of Firm.......................................................................................
-2. Registration No..................................................................................................
-3. Address to which the communication should ordinarily be dispatched:
-(a) Mohalla/Road................................................ (b) Village/Town.....................................................
-(c) Post Office................................................ (d) Police Station......................................................
-(e) Sub-Division............................................... (f) District................................................................
-(g) Pin code................................................................... (h) Telephone.................................................
-(i) E-mail Address............................................
-4. Period to which appeal relates........................................................................................................
-5. Date of service of demand notice.....................................................................................................
-6. Details of Turnover and Duty Assessed (To be furnished only in case of appeal against reassessment) Particulars As determined by the As admitted by Appellant Assessing Authority
-(1) (2) (3)
-(a) Gross Turnover
-(b) Dutiable Turnover
-(c) Total Amount of Duty Assessed or Re-assessed
-(d) Section under which Assessment or Re-assessment made
-7. Amount of Penalty, if any, imposed and the section under which it was imposed
-8. Details of payments made: Challan Number Date Amount 1................................................................................................................ 2...................................................................................................................
-9. Amounts in dispute:
-(a) Duty Rs....................................... (c) Interest Rs...................................................
-(b) Penalty Rs................................... (d) Total Rs............................................................
-10. List of Papers and Documents filed:
-(a) Certified copy of the order appealed against, together with the notice of demand.
-(b) Two extra copies of this memorandum.
-(c)............................................................................................................................................................
-(d)............................................................................................................................................................
-(e)...........................................................................................................................................................
-(f).............................................................................................................................................................
-11. Statement of facts of the case and prayer:
-(a) The facts of the case are as follows -
-(b) The points at issue are as follows -
-(c) Grounds of appeal are as follows -
-(d) Relief sought is as follows -47
-VERIFICATION I do hereby declare that the above particulars and statements are correct and complete to the best of my knowledge and belief. Place................................................... Signature......................................... Date................................................... Status..............................................
-ACKNOWLEDGEMENT Received on........................................... from......................................................................... memorandum of appeal in Form VIII, for the period................................................ together with/without the papers and documents specified at item 10 of the memorandum of appeal. The appeal number allotted is.......................................................... of.................................... Signature of Receiving Authority......................................... Designation........................................................................... Form IX Application for Revision under section 12 of the Bihar Electricity Duty Act, 2018 See rule 13(1) Before the Commercial Taxes Tribunal, Bihar, Patna I.............................................................................................. (full name), son of................................ (full name) hereby prefer this application for revision of the order dated.............................................. passed by......................................................................................................................... and furnish the following particulars for that purpose –
-1. Name and style of the business.........................................................................................................
-2. Registration Number.........................................................................................................................
-3. Address to which the communication should ordinarily be dispatched:
-(a) Mohalla/Road.................................................. (b) Village/Town..................................................
-(c) Post Office..................................................... (d) Police Station.....................................................
-(e) Sub-Division................................................. (f) District................................................................
-(g) Pincode........................................................ (h) Telephone.........................................................
-(i) E-mail Address.............................................
-4. Period to which the application relates..............................................................................................
-5. Details of Turnover and Duty Assessed (To be furnished only in case of an application for revision concerning an assessment/re-assessment) Particulars As admitted by the As determined by As determined in Applicant Assessing Authority appeal or revision
-(1) (2) (3) (4)
-(a) Gross Turnover
-(b) Duty leviable Turnover
-(c) Total Amount of Duty Re-assessed
-(d) Section under which Re-assessment made
-6. Amount of Penalty, if any, imposed and the section under which it was imposed 49
-7. Details of payments made: Challan Number Date Amount 1.............................................................................................................. 2..................................................................................................................
-8. Amounts in dispute:
-(a) Duty Rs....................................... (c) Interest Rs...................................................
-(b) Penalty Rs................................... (d) Total Rs............................................................
-9. List of Papers and Documents filed:
-(a) Challan No.................................................... dated................................................. showing deposit of fee payable on this application.
-(b) Certified copy of the appellate/re-visional order against which this application has been preferred.
-(c) True-typed copies of the final orders at the original stage, appellate stage and the preceding revisional stage or stages, if any.
-(d) Two extra copies of this application.
-10. Statement of facts of the case and prayer:
-(a) The facts of the case are as follows -
-(b) The points at issue are as follows -
-(c) The grounds for revision are as follows -
-(d) The relief sought is as follows -
-VERIFICATION I do hereby declare that the above particulars and statements are correct and complete to the best of my knowledge and belief. Place................................................... Signature of Applicant............................................. Date................................................... Status....................................................................
-ACKNOWLEDGEMENT Received on........................................... from.....................................................................an application for revision in Form IX, for the period................................................ together with/without the papers and documents specified at item 9 of the application. The revision number allotted is....................................................... of.................................... Signature of Receiving Authority................................................... Designation................................................................................... 51 Form-X Notice of Revision under section 13 of the Bihar Electricity Duty Act, 2018 See rule 15 No................................................ Date...........................................
-OFFICE OF THE COMMISSIONER, STATE TAXES, BIHAR, PATNA To, M/s......................................................................................................................................... Whereas there are reasons to believe that order passed in the case mentioned below prima facie appears to be erroneous, you are, hereby given an opportunity to show cause at the following date, time and place why the said order should not be revised. Case under reference..... Period under reference Date................................................... Signature.................................................... Time................................................... Designation................................................ Place................................................... Seal of the Office
-FORM XI ORDER OF Adjustment/Refund of the excess duty paid (See Rule 17) Book No SL. No Name of the Circle To, .................................(Name) Complete Address.................. Registration number........................... Subject:- Adjustment/Refund of duty. Whereas an amount of Rs......................................... remitted by you has been verified by the undersigned and it is found that an whereas an amount of Rs................................ has been claimed as excess amount, as per the assessment order enclosed. a. You are hereby informed that the said amount will be adjusted towards the duty to be remitted by you in the future months. You may deduct the said amount while filing your returns for the future months duly enclosing the copy of this order. b. The said amount of Rs............................... is being refunded to you vide this office letter No ............ dated................... duly enclosing the Cheque No.................... dated............... as the final settlement of the Duty from your installation detailed above. Place Date Signature Name Designation Encl: Copy of the assessment order 53 Form XII See sub rule (1) of rule 22 Purpose for which electricity is consumed Name of Consumer to whom electricity supplied: Address.................................................... RR Number: Energy Meter: Make, capacity, Class, SI No: CT: Make, capacity, Class, SI No: PT: Make, capacity, Class, SI No: Rate of duty per unit: IS 1 April 2 May 3 June 4 July 5 August 6 September 7 October 8 November 9 December 10 January 11 February 12 March Form XIII See sub rule (2) of rule 22 Place of Generation: Name plate details of generator/s installed: Energy Meter: Make, capacity, Class, SI No. CT: Make, Capacity, Class, SI No PT: Make, capacity, Class, SI No (*) Note
-(1) GENERATION:-IS Generator 1 Generator 2 Generator 3 Total units generated 1 2 3 4 5 6 7 8 9 10 2 3 Note: Difference between the reading of the last month and current month will be the total generation of that month.
-(2) Auxiliary consumption: Energy Meter: Make, capacity, Class, SI No CT: Make, capacity, Class, SI No PT: Make, capacity, Class, SI No File No- Bikri-kar /Vividh-35/2018-1652 By order of the Governor of Bihar, Dr. Pratima. Commissioner, State Tax-cum-Secretary. Website: http://egazette.bih.nic.in
-
-**Citation candidates**
-
-- [[Provisions/bihar/2018-bihar-the-bihar-electricity-duty-act-4a10e8c3dc-a7518314eceb#Provision 11]]
-- [[Provisions/bihar/2018-bihar-the-bihar-electricity-duty-act-4a10e8c3dc-a7518314eceb#Provision 12]]
-- [[Provisions/bihar/2018-bihar-the-bihar-electricity-duty-act-4a10e8c3dc-a7518314eceb#Provision 13]]
-- [[Provisions/bihar/2018-bihar-the-bihar-electricity-duty-act-4a10e8c3dc-a7518314eceb#Provision 18]]
-- [[Provisions/bihar/2018-bihar-the-bihar-electricity-duty-act-4a10e8c3dc-a7518314eceb#Provision 7]]
 

@@ -261,10 +261,6 @@ RETURNS, ASSESSMENT, RECOVERY AND REFUND OF TAX
 (f) in the case of any other person, by that person or by some person competent to act on his behalf.
 (6) For the purposes of sub-section (5) of this section and section 59 the expression “principal officer” shall have the meaning assigned to it under clause (35) of section 2 of the Income-Tax Act, 1961 (43 of 1961).
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 22
 
 22. Collection of tax only by registered dealers.—(1) No person who is not a registered dealer shall collect in respect of any sale of goods by him in Delhi any amount by way of tax under this Act, and no registered dealer shall make any such collection except in accordance with this Act and the rules made thereunder.
@@ -345,10 +341,6 @@ Explanation.—If the delay in making the refund during any of the periods refer
 (7) In any claim for refund, it shall not be open to the dealer to question the correctness of any assessment or other matter decided which has become final and conclusive or ask for a review of the same and the dealer shall not be entitled to any relief on such claim except refund of tax wrongly paid or paid in excess.
 (8) Any tax levied and collected under this Act in respect of sale in Delhi of any declared goods which are subsequently sold in the course of inter-State trade or commerce, shall be reimbursed to the person making the sale on the course of inter-State trade or commerce, in such manner and subject to such conditions as may be prescribed.
 Explanation.—For the purposes of sub-section (8), “declared goods” means goods declared by section 14 of the Central Sales Tax Act, 1956 (74 of 1956) to be of special importance in inter-State trade or commerce.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 31
 
@@ -831,8 +823,4 @@ Explanation.—The expression “cotton fabrics”, “rayon or artificial silk 
 20. Fertilizers.
 21. Water but not aerated water or mineral water or water sold in bottles or sealed containers.
 22. Tobacco as defined under the Central Excises and Salt Act, 1944 (1 of 1944).
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

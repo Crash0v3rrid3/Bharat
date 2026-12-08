@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) "notification" means a notification published in the Official Gazette;
 (e) "prescribed" means prescribed by rules made under this Act. 2(cid:9) The Hooghly River Bridge Act, 1969.,
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 5]]
-
 ## Provision 4
 
 4. Resigna- tion of Chairman and members.—The Chairman or any other member of the body of Commissioners may resign his office by giving notice in writing to the State Government and on such resignation being accepted by the State Government he shall be deemed to have vacated his office.

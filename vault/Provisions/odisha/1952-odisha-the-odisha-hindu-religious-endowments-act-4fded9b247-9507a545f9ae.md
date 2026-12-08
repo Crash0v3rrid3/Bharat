@@ -501,10 +501,6 @@ SYNOPSIS
 
 77. Granting of Copies:– The Commissioner shall grant copies of proceedings or other records, of his Office on payment of such fees and subject to such conditions as may be prescribed. Copies shall be certified by the Commissioner or such Officer as may be authorised by him in this behalf in the manner provided under Section 76 of the Indian Evidence Act, 1872 (1 of 1872).
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
-
 ## Provision 78
 
 78. Suits pending in Courts:– (1) Notwithstanding anything in any other law for the time being in force all suits instituted under the provisions of the Odisha Hindu Religious Endowments Act, 1939 (Odisha Act IV of 1939) and pending on the date of commencement of this Act shall stand transferred to the Courts of the Sub-ordinate Judges having jurisdiction and be heard by them:

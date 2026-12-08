@@ -416,10 +416,6 @@ Explanation— For the appointment of Chartered Accountants the panel approved b
 (4) Any meeting called under clause (c) or clause (d) of sub-section (3) shall have the powers of the general meeting or meeting of the committee of management, as the case may be, under the bye-laws of the society and its proceedings shall be regulated by such bye-laws.
 (5) When an inquiry is made under this section, the Registrar shall communicate the result of the inquiry to the society and, in the case of inquiry on an application under clause (a) of sub-section (2), also to the applicant co-operative society.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 66
 
 66. Inspection books and property of a co-operative society.—(1) The Registrar may of his own motion, or on the application of a creditor of a co-operative society, inspect or direct any person authorized by him by order in writhing in this behalf, to inspect books, cash and other property of the society;

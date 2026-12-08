@@ -74,9 +74,6 @@ Provided that this provision shall not apply to the private fire services mainta
 
 **Citation candidates**
 
-- [[Provisions/central/1957-the-delhi-development-act-7c63b40c6e-2b3b3280766d#Provision 57]]
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 349A]]
-- [[Provisions/central/1994-the-new-delhi-municipal-council-act-67993415b0-a6dee7fe3aac#Provision 260]]
 - [[Provisions/delhi/2009-delhi-the-delhi-fire-service-act-af7f417235-3e5bd67d101b#Provision 8]]
 
 ## Provision 7
@@ -129,6 +126,9 @@ CONTROL AND DISCIPLINE OF FIRE SERVICE
 (c) withdraws or abstains from the duties of his office without permission or without having given previous notice for 15 days or more; or
 (d) being absent on leave fails without reasonable cause to report himself for duty on expiration of such leave; or
 (e) accepts any other employment or office or engages himself in business in contravention of the provision of the Central Civil Services (Conduct) Rules, 1964; shall be punishable with imprisonment which may extend to 3 months, or with fine which may extend to an amount not exceeding three months’ pay of such member, or with both.
+
+## Provision 19
+
 19. Restriction respecting right to form association, etc.-
 (1) No member of the fire service shall, without the previous sanction in writing of the Government or of the prescribed authority;
 (a) be a member of, or be associated in any way with, any union, labour union, political association or with any class of trade union, labour union or political association;
@@ -219,6 +219,9 @@ CHAPTER – VI
 SPECIAL PROVISION FOR THE FIRE PROTECTION AND FIRE SAFETY
 MEASURES IN CERTAIN BUILDINGS AND PREMISES IN DELHI
 32. Special provision for multistoried building -Notwithstanding anything to the contrary contained in this Act, the multi-stories buildings shall be governed by the provisions for the fire prevention and fire safety measures hereinafter stipulated.
+
+## Provision 33
+
 33. Inspection of buildings, premises, etc.-
 (1) The nominated authority may, after giving three hours notice to the occupier, of if there be no occupier, to the owner of any building having such height as may be specified by rules framed under this Act or premises, enter and inspect the said building or premises at any time between sunrise and sunset where such inspection appears necessary for ascertaining the adequacy or contravention of fire protection and fire safety measures;
 Provided that the nominated authority may enter into and inspect any building or premises at any time if it appears to it to be expedient and necessary to do so in order to ensure safety of life and property.
@@ -291,10 +294,6 @@ MISCELLANEOUS
 49. Failure to take precautions - Whoever fails without reasonable cause to comply with any of the requirements specified in a notification issued under sub-section (1) of section 25 or of a direction issued under sub-section (2) of that section shall be punishable with fine which may extend to one thousand rupees or with imprisonment for a term which may extend to three months, or with both and where the offence is a continuing one with a further fine which may extend to five hundred rupees for every day after the first during which such offence continues.
 50. Penalty for willfully obstructing the fire fighting rescue operations - Any person who willfully obstructs or interferes with any member of the fire service who is engaged in fire fighting operations, shall be punishable with imprisonment for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both.
 51. False report - Any person who knowingly gives or causes to be given a false report of the outbreak of a fire to any person authorized to receive such report by means of a statement, message or otherwise shall be punishable with imprisonment which may extend three months or with fine which may extend to one thousand rupees, or with both.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 52
 

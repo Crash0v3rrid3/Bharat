@@ -47,10 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE NATIONAL MEDICAL COMMISSION
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of National Medical Commission.—(1) The Central Government shall constitute a Commission, to be known as the National Medical Commission, to exercise the powers conferred upon, and to perform the functions assigned to it, under this Act.
@@ -355,10 +351,6 @@ Explanation.—For the purposes of this Act,—
 (7) The Ethics and Medical Registration Board shall ensure electronic synchronisation of the National Register and the State Register in such a manner that any change in one register is automatically reflected in the other register.
 (8) The Ethics and Medical Registration Board shall maintain a separate National Register in such form, containing such particulars, including the name, address and all recognised qualifications possessed by a Community Health Provider referred to in section 32 in such manner as may be specified by the regulations.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 74]]
-
 ## Provision 32
 
 32. Community Health Provider.—(1) The Commission may grant limited licence to practice medicine at mid-level as Community Health Provider to such person connected with modern scientific medical profession who qualify such criteria as may be specified by the regulations:
@@ -385,10 +377,6 @@ Provided further that a foreign citizen who is enrolled in his country as a medi
 (2) Any person who contravenes any of the provisions of this section shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to five lakh rupees or with both.
 CHAPTER VI
 RECOGNITION OF MEDICAL QUALIFICATIONS
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 35
 
@@ -500,10 +488,6 @@ Provided that the Commission and the Autonomous Boards shall, as far as practica
 ## Provision 52
 
 52. Chairperson, Members, officers of Commission and of Autonomous Boards to be public servants.—The Chairperson, Members, officers and other employees of the Commission and the President, Members and officers and other employees of the Autonomous Boards shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 53
 

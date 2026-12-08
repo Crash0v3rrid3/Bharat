@@ -155,6 +155,13 @@ Provided further that the conditions of service applicable immediately before th
 Explanation- In this section, ‘notified date’ means such date, as is notified by the Government in this behalf.
 22. Transfer of Provident Fund to the Board- (1) The moneys standing to the credit under the Provident Fund Account of any officer or servant allotted from the service of the Government to the service of the Board on the date specified in the order under sub-section (1) of section 21 shall stand transferred to and vest in the Board with effect on and from such date.
 (2) The Board shall, as soon as may be after such date, constitute in respect of the moneys transferred to and vested in it under sub-section (1); a similar fund and may invest the accumulations under the fund in such securities and subject to such conditions, as may be specified by the Board with the approval of the Government.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
+## Provision 23
+
 23. Powers of Government or authorised officer to call for records, etc. -The Government or any officer authorised by them in this behalf, may call for and examine the records of the Board for the purpose of supervising the working of the Board and may pass such orders as they or he may think fit.
 24. Mode of recovery of sums payable into the Fund, etc., - Any sum payable into the Fund under this Act shall, without prejudice to any other mode of recovery, be recoverable on behalf of the Board as an arrear of land revenue.
 25. Penalty for obstructing inspection or for failure to produce documents, etc., - Any person who wilfully obstructs an Inspector in the exercise of his powers or discharge of his duties under this Act or fails to produce for inspection on demand by an Inspector any register, record or other document maintained in pursuance of the provisions of this Act or the rules made thereunder or to supply to him on demand true copies of any such document shall, on conviction, be punished, -
@@ -226,11 +233,4 @@ Provided that before issuing a notification under this sub-section, the Governme
 39. Amendment of section 8 of the Central Act 4 of 1936 - In sub-section
 (8) of section 8 of the Payment of Wages Act, 1936, before the Explanation, the following shall be inserted, namely:-"but in the case of any establishment to which the Andhra Pradesh Labour Welfare Fund Act, 1987 applies, all such realisations shall be paid into the Fund constituted under the said Act".
 40. Amendment of section 8 of Central Act 8 of 1923 - To sub- section (4) of section 8 of the Workmen’s Compensation Act, 1923, the following proviso shall be added, namely:-"Provided that in respect of a workman belonging to an establishment to which the Andhra Pradesh Labour Welfare Fund Act, 1987 applies, the Commissioner shall pay the said balance of the money into the Fund constituted under that Act in lieu of repaying it to the employer".
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 9]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 

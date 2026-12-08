@@ -48,11 +48,6 @@ Explanation- An apprentice means a person who according to the certified Standin
 (v) any gratuity payable on termination of employment;
 (l) “Welfare Commissioner” mean the Welfare Commissioner appointed under Section 17.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-- [[Statutes/central/1961-the-motor-transport-workers-act-2ad6c167e6-9ee80dcc345b]]
-
 ## Provision 3
 
 3. Constitution of Fund.—(1) The Government shall constitute a fund to be called the Orissa Labour Welfare Fund and, notwithstanding anything contained in any other law for the time being in force or in any contract or instrument, all unpaid accumulations shall be paid, at such intervals as may be prescribed, to the Board, and be credited to the fund and the board shall keep a separate account therefore until claims thereto have been decided in the manner provided in Section 8.
@@ -69,11 +64,6 @@ Explanation- An apprentice means a person who according to the certified Standin
 (j) grants, subsidies or advances made by the Government;
 (k) any money deposited under sub-section (1) of section 8 of the Workmen’s Compensation Act, 1923 as compensation in respect of a deceased workmen where the Commissioner for Workmen’s Compensation is satisfied after necessary enquiry that no dependant exists, subject however, to the deductions permissible under the said sub-section, as also any amount remaining undisbursed out of such deposits.
 (3) The sums specified in sub-section(2) shall be paid to, or collected by such agencies, at such intervals, and in such manner, and the accounts of the fund shall be maintained and audited in such manner, as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 9]]
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
 
 ## Provision 4
 
@@ -135,20 +125,12 @@ Provided that the Board shall not be liable to pay any sum in excess of that tra
 (a) for the first three month, at one per centum of the said amount for each complete month or part thereof after the last date by which he should have paid it according to the notice, and
 (b) for each complete month or part thereof thereafter, at one and half percentum of that amount during the time he continues to make default in the payment of that amount.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
-
 ## Provision 10
 
 10. Contribution to the Fund by employee and employer.—(1) Every employee shall contribute such sum, exceeding ten rupees, for every year and every employer shall, in respect of each employee. Contribute such sum, exceeding twenty rupees, for every year to the Fund, as may be prescribed.
 (2) Notwithstanding anything contained in any other law for the time being in force, the employer shall be entitled to recover from the employee. The employee’s contribution by deduction from his wages in such manner as may be prescribed and such deduction shall be deemed to be a deduction authorized by or under the payment of Wages Act, 1936.
 (3) Notwithstanding anything contained in any other law for the time being in force, any sum payable by the employer as its contribution including the sum recovered by the employer from the employees under sub-section (2) shall, in case the sum is not deposited into the fund within a reasonable period of time as may be prescribed be recoverable from the employer as if it is a claim under Section 15 of the Payment of Wages Act, 1936.
 11. The Government may, from time to time, make grants or advance loans to the Board to the extent of the Fund available for the purposes of this Act on such terms and conditions as the Government may, in each case, determine.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 
 ## Provision 12
 
@@ -188,6 +170,10 @@ Provided further that unpaid accumulations and fines shall be paid to the Board 
 15. Where the Fund or any portion thereof can not be utilized within a period of ninety days for fulfilling the objects of this Act, the Board shall invest the same in any of the securities specified in clauses (a) to (d) of section 20 of the Indian Trusts Act, 1882 or in fixed deposited bonds of the State Co-operative Bank or such other Co-operative Bank as the Government may, by notification specify from time to time, or in such other security as may be expressly authorized by the Government in this behalf.
 16. The Government may give to the Board such direction as in their opinion are necessary or expedient in connection with the expenditure from the Fund or for carrying out the purposes of this Act and the rules, and it shall be the duty of the Board to comply with all such directions.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 17
 
 17. Appointment and powers of Welfare Commission er.—(1) The Board shall, with the previous approval of the Government appoint an officer of the Labour Department of the Government not below the rank of Joint Commissioner who shall be the Chief Executive Officer of the Board.
@@ -223,10 +209,6 @@ Provided that the conditions of service as applicable to any such person immedia
 
 22. Mode of recovery of sums payable to Fund. 4 of 1938.—Any sum Payable into the Fund under this Act shall without prejudice to any other mode of recovery be recoverable on behalf of the Board as an arrear of land revenue:
 Provided that Government May confer power as it may feel expedient so to do on such officers as it deems fit to realize dues payable to the fund under the provision contained under section 15 of the Payment of Wages Act, 1936 to the extent the dues are recoverable from the employer.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 
 ## Provision 23
 
@@ -281,10 +263,6 @@ Provided that in the absence of special and adequate reason to the contrary, to 
 ## Provision 32
 
 32. Officers and employees of Board to be public servants.—All officers and employees of the Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 33
 

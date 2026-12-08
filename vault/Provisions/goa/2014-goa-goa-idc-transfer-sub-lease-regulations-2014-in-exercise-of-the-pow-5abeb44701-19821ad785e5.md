@@ -80,15 +80,6 @@ CHAPTER-I Transfer
 (iii) Any case which does not fall under the category of prohibited or permissible transfers as per these regulations shall be placed before the Board for a decision and the decision of the Board with approval of the Government shall be final and binding.
 (iv) Processing fees prescribed under clause 21 would be applicable in the cases covered under clause 7 (i), (ii) & (iii) above.
 
-## Provision 8
-
-8. Penalty in the event of unauthorized handing over of possession in categories covered under permissible transfers.— (i) In the event an allottee hands over the physical possession of the land/plot to a third party, it will be deemed to be an unauthorized transfer which shall not be recognized for any purpose, and the Corporation shall levy a penalty equal to 109a of the transfer fee per year or part thereof from the date of such unauthorized transfer, for having violated these regulations in addition to the applicable transfer fees. Should the allottee fail to regularize the unauthorized transfer by payment of fees and penalty within a notice period of 30 days the Corporation shall re-enter upon and resume the possession of the plot.
-(ii) All cases wherein the allottees have entered into agreements/Memorandum of understanding to transfer their lease hold rights over the allotted plot prior to the notification of these regulations shall be also processed in accordance with these regulations;—
-Provided that such allottees approach the Corporation with necessary documentation for processing their cases within a period of one year from the date of these regulations coming into force. After expiry of the specified one year period, all such cases shall be deemed to be unauthorized transfers which will attract penalty as prescribed under sub-clause (i).
-(iii) Penalty to be charged under clause 8 (i) & (ii) shall not exceed an amount equal to 100% of the prevailing rate per sq. mts.
-9. Any transfer on account of auction by the financial institutions pursuant to the issue of letter under clause 20 (b), shall be only for use under a category permitted by the Corporation and the fees prescribed under sub-clause 6 of Schedule III would be applicable.
-CHAPTER-II Sub-Lease
-
 ## Provision 10
 
 10. Procedure for Sub-lease.— (i) Upon receipt of an application in the prescribed form along with all the mandatory documents as specified under Schedule IV, the Corporation shall communicate the deficiency if any within a period of 21 working days or if the application is complete in all respects take a decision in respect of the permission referred to under clause 4 above and communicate by certificate of posting or registered A/D within a period of 45 working days failing which it shall be deemed to be granted. However, party shall be bound to pay all necessary fees and charges to the Corporation as per the prevailing rates and these regulations. The date of the dispatch of the letter shall be the date of the communication. The application would be treated as complete in all respects only after all the documents listed under Schedule IV are submitted by the applicant. The deeming provision shall not apply to the sub-leases prohibited under clause 11 (i).
@@ -240,20 +231,6 @@ SCHEDULE IV (See Clause 5)
 5. PAN cards.
 6. In case of companies:- Memorandum & Articles of Association along with incorporation certificate from the Registrar of Companies and a certified copy of Resolution passed by the company for setting up of project and the person empowered to act on behalf of the company and the shareholding pattern of the company.
 7. In case of partnership Firm:- Registered copy of Partnership deed along with the certificate from Registrar of Firms.
-8. EM Part I in case of Micro/Small & Medium unit and approval of the High Powered Co-ordination Committee in case of a large scale unit. - 14 -
-9. NOC from the Goa State Pollution Control Board from the pollution point of view, i applicable.
-10. NOC from the Directorate of Health Services, Panaji-Goa, if applicable.
-11. NOC from the Chief Controller of Explosives, if applicable.
-12. NOC from the Inspectorate of Factories & Boilers, Panaji, if applicable.
-13. NOC from the Directorate of Drug Administration, Government of Goa, if applicable.
-14. A copy of the letter of intent from the Government of India, Ministry of Industries, ew Delhi or SIA acknowledgment, if applicable.
-15. Annual report of the company for the last three years, if applicable.
-16. License under Fruit Products Order, if applicable.
-17. A letter by the allottee or its authorized personnel confirming the not applicability of any of the documents listed at 9 to 16 above, in his/her or its case. By order and in the name of the Goa Industrial Development Corporatio Shri S. V. Naik, Managing Directo Panaji, 30th July, 2014. ' Substituted vide Amendment Regulation 2016 in place of word and figure “value of Rs. 300/- per sq. mts.” Substituted vide Amendment Regulation 2016 in place of word and figure “and the Occupancy Certificate is obtained for part or whole of the building.” Clause omitted vide Amendment Regulation 2016 orignal clause read as follows:- “(b) Plot with partial building construction;” Substituted vide Amendment Regulation 2016 in place of expression “penalty equal to 109c per year or part thereof, of the prevailing premium rate per sq. mts. for the plot area” Substituted vide Amendment Regulation 2016. Original provisions read as follows:-
-
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1965-daman-and-diu-the-goa-industrial-development-act-ac8b9f5b0b-2f5157bcb1de]]
 
 ## Provision 29
 

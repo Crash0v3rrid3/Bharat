@@ -11,6 +11,13 @@ Original: [[Statutes/tamil-nadu/2010-tamil-nadu-the-anna-university-of-technolog
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent, Application and commencement. - (1) This Act may be called the Anna University of Technology, Madurai Act, 2010.
+(2) It extends to the area comprising the districts of Madurai, Dindigul, Theni, Ramanathapuram and Sivagangai in the State of Tamil Nadu.
+(3) It applies to all colleges and institutions situated within the University area and affiliated to, or approved by, the University in accordance with the provisions of this Act or the statutes, ordinances and regulations made thereunder and also to all colleges and institutions deemed to be affiliated to, or approved by, the University under this Act.
+(4) It shall come into force on such date as the Government may, by notification, appoint.
+
 ## Provision 2
 
 2. Definitions.— In this Act, unless the context otherwise requires,- (1) “academic year” means a period of twelve months commencing on such date as the Syndicate may specify in respect of all the colleges and institutions under the control of the University or any particular college thereof;
@@ -40,13 +47,12 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (25) “University Assistant Professor”, “University Associate Professor” or “University Professor” means an Assistant Professor, Associate Professor or Professor, respectively, appointed or deemed to be appointed as such by the University in the University departments, colleges and centres;
 (26) “University library” means a library maintained by the University, whether instituted by it or not.
 CHAPTER II. THE UNIVERSITY.
+
+## Provision 3
+
 3. The University. - (1) There shall be established a University by the name 'the Anna University of Technology, Madurai'.
 (2) The University shall be a body corporate, shall have perpetual succession and a common seal and shall sue and be sued by the said name.
 (3) The Headquarters of the University shall be located within the limits of the Madurai City Municipal Corporation or in any place within a radius of twenty-five kilometers around those limits.
-
-**Citation candidates**
-
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 3]]
 
 ## Provision 4
 
@@ -677,6 +683,9 @@ Provided that no casual vacancy shall be filled if such vacancy occurs within si
 ## Provision 58
 
 58. Proceedings of the University authorities and bodies not to be invalidated by vacancies.— No act or proceeding of any authority or other body of the University shall be invalidated merely by reason of the existence of any vacancy or of any defect or irregularity in the election or appointment of a member of any authority or other body of the University or of any defect or irregularity in such act or proceeding not affecting the merits of the case or on the ground only that the authority or other body of the University did not meet at such intervals as required under this Act.
+
+## Provision 59
+
 59. Removal from membership of the University. - (1) The Syndicate may-
 (a) on the recommendation of not less than two-thirds of the members of the Syndicate, remove, by an order in writing made in this behalf, the name of any person from the register of graduates; or
 (b) remove by an order in writing made in this behalf any person from membership of any authority of the University by a resolution passed by a majority of the total membership of the Syndicate and by a majority of not less than two thirds of the members of the Syndicate present and voting at the meeting, if such person has been convicted by a criminal Court for an offence which in the opinion of the Syndicate involves moral turpitude or if he has been guilty of gross misconduct and for the same reason, the Syndicate may withdraw any degree or diploma conferred or granted to that person by the University.

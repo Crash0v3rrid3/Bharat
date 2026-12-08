@@ -11,11 +11,6 @@ Original: [[Statutes/chhattisgarh/1974-chhattisgarh-constitute-of-permanent-comm
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 2
-
-2. ·•.—Director, Public Instruction, Chhattisgarh Member
-3. Secretary, Board of Secondary Education Member
-
 ## Provision 4
 
 4. •.—N.C.E.R.T., New Delhi Member 5, A Member of Navodaya Vidyalaya Member 6, M~naging Director, Text Book Cmporation Member 0Til<-1•1~ ~ U""l'W'I ii;° 'l1ll if 1!'ll 311?,'lllj<-li\, 11:'· ~- ~. ~m\re!. --.~ "

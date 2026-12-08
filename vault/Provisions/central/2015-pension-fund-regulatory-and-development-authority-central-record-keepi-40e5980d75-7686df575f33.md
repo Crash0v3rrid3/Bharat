@@ -119,6 +119,9 @@ Provided that the Authority may impose other conditions as it may deem fit in th
 (g) it shall at all times comply with the code of conduct as specified in Schedule II.
 (2) A request for prior approval, under clause (a) of sub-regulation (1) which is complete in all respects shall be disposed off by the Authority within a period of sixty days from the date of receipt of such request and where the decision of the Authority has not been communicated to the applicant within the said period of sixty days, the prior approval shall be deemed to have been granted.
 (3) Subject to compliance with the provisions of the Act, rules and regulations, the certificate granted to an applicant shall be valid for a term of ten years or such other term as may be specified by the Authority during selection process, unless surrendered by the applicant or suspended or cancelled by the Authority in accordance with these regulations.
+
+## Provision 11
+
 11. Effect of refusal to grant certificate or expiry of certificate.- (1) Where an existing central recordkeeping agency has failed to make an application or has been refused grant of certificate under these regulations, the central recordkeeping agency shall-
 (a) forthwith cease to act as the central recordkeeping agency;
 (b) transfer its activities to another entity which has been granted a registration certificate for carrying on such activity;

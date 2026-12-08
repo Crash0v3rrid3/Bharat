@@ -29,6 +29,7 @@
 - [[Provisions/meghalaya/1984-meghalaya-the-shillong-commerce-college-taking-over-of-management-act-a849f1c9ab-9f2518017ae1|The Shillong Commerce College (Taking-Over of Management) Act No.7 of 1984. (Meghalaya)]]
 - [[Provisions/meghalaya/1986-meghalaya-the-meghalaya-succession-to-self-acquired-property-khasi-and-5129f5c2f1-266bf2d30b85|The Meghalaya Succession to Self Acquired Property Khasi and Jaintia Special Provision Act, Act No. 8 of 1986]]
 - [[Provisions/meghalaya/2009-meghalaya-the-cmj-university-act-8ba0d0faff-f4abadd411a7|The CMJ University Act, 2009 (Act No. 4 of 2009) (Meghalaya)]]
+- [[Provisions/meghalaya/2011-meghalaya-the-meghalaya-infrastructure-development-finance-board-act-9170ee24c1-0477d8549fbd|The Meghalaya Infrastructure Development Finance Board Act, 2011 (Act No. 11 of 2011)]]
 - [[Provisions/meghalaya/2011-meghalaya-the-university-of-technology-and-management-act-4fb97f0655-56d5e196d94f|The University of Technology and Management Act, 2010 (Act No. 3 of 2011) (Meghalaya)]]
 - [[Provisions/meghalaya/2012-meghalaya-the-meghalaya-fire-and-emergency-services-act-b9248e02e6-bf517c648c42|The Meghalaya Fire and Emergency Services Act, 2012 (Act No. 5 of 2012)]]
 - [[Provisions/meghalaya/2012-meghalaya-the-meghalaya-heritage-act-8e0f4d9144-59f675e15df5|The Meghalaya Heritage Act, 2012 (Act No. 9 of 2012)]]

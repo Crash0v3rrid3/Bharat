@@ -11,6 +11,50 @@ Original: [[Statutes/chhattisgarh/1999-chhattisgarh-the-national-trust-act-38fc7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Constitution of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disability, etc. -
+(1) With effect from such date as the Central Government may, by notification, appoint there shall be constituted, for the purposes of this Act, a body by the name of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities, which shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract, and shall, by the said name, sue or be sued.
+(2) The general superintendence, direction and management of the affairs and business of the Trust shall vest in a Board which may exercise all powers and do all acts and things which may be exercised or done by the Trust.
+(3) The head office of the Trust shall be at New Delhi and the Board may, with the previous approval of the Central Government, establish offices at other places in India. ( 4) The Board shall consist of-
+(a) a Chairperson to be appointed by the Central Government from amongst the persons having expertise and experience in the field of autism, cerebral palsy, mental retardation and multiple disability;
+(b) nine persons to be appointed in accordance with such procedure as may be prescribed from amongst the registered organisations out of which three members each shall be from voluntary organisations, associations of parents of persons with autism, cerebral palsy, mental retardation and multiple disability and from associations of persons with disability, members;
+Provided that initial appointment under this clause/shall be made by the Central Government by nomination;
+(c) eight persons not below the rank of Joint Secretary to the Government of India nominated by the Government to represent the Ministries or Departments of Social Justice and Empowerment, Women and Child Development, Health and Family Welfare, Finance, Labour, Education, Urban Affairs and Employment and Rural Employment and Poverty Alleviation, Members, ex officio;
+(d) three Persons to be nominated by the Board representing the associations of trade, commerce and industry engaged in philanthropic activities, members;
+(e) The Chief Executive Officer, who, shall be of the rank of Joint Secretary to the Government of India, Member-Secretary, ex officio.
+(5) The Board may associate with itself, in such manner and for such purposes as may be determined by regulations, any person whose assistance or advice it may desire for carrying out the objects of the Trust:
+Provided that such person shall have a right to take part in the discussions relevant to that purposes but shall not have a right to vote at a meeting of the Board and shall not be a member for any other purposes:
+Provided further that the maximum number of persons so associated shall not exceed eight and so far as possible persons so associated shall belong to the registered organisations or from the professionals.
+
+## Provision 4
+
+4. Term of office of Chairperson and Members, meeting of Board, etc. -
+(1) The Chairperson or a Member shall hold office for a term of three years from the date of his appointment or until his successor shall have been duly appointed, whichever is longer:
+Provided that no person shall hold office as the Chairperson or other Member after he has attained the age of sixty-five years.
+(2) The conditions of service of the Chairperson and other Members shall be such as may be prescribed.
+(3) A casual vacancy in the Board shall be filled in accordance with the provisions of section 3 and a person appointed shall hold office only for the remainder of the term for which the member, in whose place he was appointed, would have held that office.
+(4) Before appointing any person as the Chairperson or a Member, the Central Government shall satisfy itself that the person does not and will not, have any such financial or other interest as is likely to affect prejudicially his function as such member.
+(5) No member of the Board shall be a beneficiary of the Trust during the period such Member holds office.
+(6) The Board shall meet at least once in three months at such time and place as may be determined by the Board by regulations and shall observe such rules of procedure in the transaction of business at a meeting as may be prescribed.
+(7) The Chairperson, if for any reason is unable to attend the meeting of the Board, any member elected by the Members present from amongst themselves at the meeting, shall preside at the meeting.
+(8) All questions which come up before any meeting of the Board shall be decided by a majority of votes of the Members present and voting, and in the event of an equality of votes, the Chairperson, or in his absence, the person presiding shall have a second or casting vote.
+5. Resignation of Chairperson and Members -
+(1) The Chairperson may resign his office by writing under his hand addressed to the Central Government: Provided that the Chairperson shall continue in office until the appointment of his successor is made by the Central Government.
+(2) A Member may resign from office by writing under his hand addressed to the Chairperson.
+6. Disqualifications -No person shall be a Member if he -
+(a) is, or becomes, of unsound mind or is so declared by competent court; or
+(b) is, or has been, convicted of an offence, which in the opinion of the Central Government, involves moral turpitude; or
+(c) is, or at any time has been, adjudicated as an insolvent.
+7. Vacation of office by Member -If a member-
+(a) becomes subject to any of the disqualifications mentioned in section 6; or
+(b) is, without obtaining leave of absence, absent from three consecutive meetings of the Board; or
+(c) tenders his resignation under section 5, his seat shall thereupon become vacant.
+8. Chief Executive Officer and Staff of Trust-
+(1) The Central Government shall appoint the Chief Executive Officer to exercise such powers and perform such duties under the direction of the Board as may be prescribed or as may be delegated to him by the Chairperson.
+(2) The Board shall, with the previous approval of the Central Government, appoint such other officers and employees as it considers necessary to carry out the objectives of the Trust.
+(3) The salary and allowances payable to, and the other terms and conditions of service of, the Chief Executive Officer, other officers and employees of the Trust shall be such as may be determined by regulations.
+
 ## Provision 9
 
 9. Vacancies in Board not to invalidate acts, etc. – No act or proceeding of the Board shall be called in question on the grounds merely of the existence of any vacancy in, or any defect in the constitution of the Board.
@@ -70,10 +114,6 @@ Provided that no such application shall be entertained by the local level commit
 Provided that while making recommendation for the appointment of a guardian, the local level committee shall provide for the obligations which are to be fulfilled by the guardian.
 (5) The local level committee shall send to the Board the particulars of the applications received by it and orders passed thereon at such interval as may be determined by regulations.
 
-**Citation candidates**
-
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 15
 
 15. Duties of Guardian – Every person appointed as a guardian of a person with disability under this Chapter shall, wherever required, either have the care of such persons of disability and his property or be responsible for the maintenance of the person with disability.
@@ -115,6 +155,9 @@ FINANCE, ACCOUNTS AND AUDIT
 (3) The Comptroller and Auditor General of India and any other person appointed by him in connection with the audit of accounts of the Trust shall have the same rights, privileges and authority in connection with such audit as the Comptroller and Auditor General of India generally has in connection with the audit of the Government accounts and in particular, shall have right to demand the production of books of account, connected vouchers and other documents and papers and to inspect any of the offices of the Trust.
 (4) The accounts of the Trust as certified by the Comptroller and Auditor General of India or any other person appointed by him in this behalf, together with the audit report thereon, shall be forwarded annually to the Central Government, and that Government shall cause the same to be laid before each House of Parliament.
 25. Annual Report -The Board shall prepare every year, in such form and within such time as may be prescribed an annual report giving a true and full account of its activities during the previous year and copies thereof shall be forwarded to the Central Government and that Government shall cause the same to be laid before each House of Parliament
+
+## Provision 26
+
 26. Authentication of orders etc.- All orders and decisions of the Board and instruments issued in the name of the Trust shall be authenticated by the signature of Chairperson, the Chief Executive Officer or any other officer authorised by the Chairperson in this behalf
 27. Returns and Information -The Board shall furnish to the Central Government such reports, returns and other information as that Government may require from time to time.
 CHAPTER IX

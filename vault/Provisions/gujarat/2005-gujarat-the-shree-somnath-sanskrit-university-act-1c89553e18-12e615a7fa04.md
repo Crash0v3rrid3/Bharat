@@ -475,10 +475,6 @@ Provided that no officer or employee shall be suspended, reduced in the rank, re
 37. Officers 45 of 1860. and employees to be public servants.—Every officer, teacher and other employees of the University shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 Explanation.- For the purposes of this section, any person, who is appointed by the University for a specified period or for a specified work of the University or, who receives any remuneration by way of compensatory allowance or fee for any work done from the University Fund, shall be deemed to be an officer or employee of the University while he is performing and in relation to all matters relatable to the performance of the duties and functions connected with such appointment of work.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 38
 
 38. Power of State Government to remove difficulties.—If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by an order published in the Official Gazette, make such provisions not inconsistent, with the provisions of this Act, as appear to be necessary or expedient for removing the difficulty:

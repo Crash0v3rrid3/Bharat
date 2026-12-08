@@ -35,10 +35,6 @@ Provided that such facilities shall not be provided to such leader, deputy leade
 (iii) is entitled to similar telephone and secretarial facilities by virtue of holding any office of, or representation in, a Parliamentary Committee or other Committee, Council, Board, Commission or other body set up by the Government; or
 (iv) is entitled to similar telephone and secretarial facilities provided to him in any other capacity by the Government or a local authority or Corporation owned or controlled by the Government or any local authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-salaries-and-allowances-of-ministers-act-4c408750d8-eb4ada97eed9#Provision 2]]
-
 ## Provision 4
 
 4. Power to make rules.—(1) The Central Government may, by notification in the Official Gazette, make rules for carrying out the provisions of this Act.

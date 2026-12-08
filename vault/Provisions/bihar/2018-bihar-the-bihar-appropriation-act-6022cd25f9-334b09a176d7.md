@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title, extent and commencement.— (1)This Act may be called the Bihar Appropriation Act,2018.
 (2). It shall extend to the whole of the state of Bihar.
 (3). It shall come intoforce with effect from 1st April 2017.
+
+## Provision 2
+
 2. Withdrawal of total Rs.- 5603,30,24,000 (Five thousand Six hundred Three crore Thirty lakh and Twenty four Thousand), out of the Consolidated Fund of the State of Bihar for the year 2017-18.-Total Rs.- 5603,30,24,000 (Five thousand Six hundred Three crore Thirty lakh and Twenty four Thousand), which will not be more than the amount mentioned in column-6 of the schedule of this Act from The Consolidated Fund of The State of Bihar to meet various expenses to be incurred related to the payment during the year commencing from 1st April, 2017 in relation to the services mentioned in column-2 of the Schedule of this Act.
 
 ## Provision 3

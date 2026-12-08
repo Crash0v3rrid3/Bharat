@@ -88,10 +88,6 @@ Provided that the provisions of this clause shall cease to apply to him upon the
 (h) if he has received, by virtue of his service in any post and in accordance with the terms and conditions of such service, any financial benefit (including Provident Fund, Gratuity, Pension or Compensation) upon retirement, resignation, retrenchment or termination of service; or
 (i) if he is a law officer or an employee of the Central Government or of any State Government or of any corporation or other body constituted under any law for the time being in force who has been enrolled as an advocate under the Advocates Act, 1961 and the rules made thereunder notwithstanding his being a hill-time salaried employee.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 30
 
 30. Power to rules.—(1) The State Government may, by notification, make rules for carrying out the purposes of this Act.

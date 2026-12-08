@@ -11,72 +11,255 @@ Original: [[Statutes/punjab/2011-punjab-the-legal-metrology-packaged-commodities
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 15
+## Provision 11
 
-15. I, I I.—Soaps I I
-(a) laundry 25g, 50g, 75g, 100g, 125g, 150g and thereatter In Soap " -multiples of 50g-....
-(b) Non·soapy,~ ~ '" '''' ' ' ' detergent 200g, 250g, 300g and thereatter in multiples of 100g cakesl bars.
-(c) Toilet Soap including all 15g, 25g, 50g, 6Og, 75g, 100g, 125g, 150g and thereafter kinds of bath in multiples of 50g. -soap (cakes). 65 ml (fruit based drinks only), 100 ml, 125ml(fruit based Aerated soft drinks only), 150 ml, 160ml, 175ml, 180ml, 200 ml, 16. drinks, non· 240ml, 250 ml, 300 ml, 330ml(in cans only), 350ml, alcoholic 400ml, 475ml, 500 ml, 600ml, 750 ml, 1 litre, 1.2 litre, beverages. 1.25 litre, 1.5 litre, 1.75 litre, 2 litre, 2.25 litre, 2.S litre, 3 litre, 4 litre and 5 litre. Mineral water 100 ml, 150 ml, 200 ml, 250 ml, 300 ml, 500 ml, 750 ml, and drinking 1 litre, 1.5 litre, 2 litre, 3 litre, 4 litre, 5 litre and in water multiples of 5 litre. 1 kg, 2 kg, 5 kg, 10 kg, 20 kg, 25 kg, 40 kg (for White Cement in bags. cenient only) and 50 kg. I Paint
-19. varnish etc.
-(a) Paint (other than paste paint 50 ml, 100 ml, 200 ml, 500 ml, 1 litre, 2 litre, 3 litre, 4 or solid paint) litre, 5 litre and thereafter In multiples of 5 litre. vamish, varnish stains, enamels.
-(b) Paste paint 500g, 1 kg, 1.5 kg, 2 kg, 3 kg, S kg, 7kg and thereafter and solid paint multiple of 5 kg. "
-(e) in the Fourth Schedule, against serial number 1S, for the entry in column 3 the entry "weight or volume" shall be substituted. F. No. WM-11(13)/2010 RAJIV AGARWAL, Secy. ote: The principal rules were published in the Gazette of India, vide, notification number G.5.R.202(E), dated 7th March, 2011 and last amended, vide, notification number G.S,R. 784 (E), dated 24th October, 2011. J (,' fd(TRAORD1NARY PART lI-&dlol! J:-S"b-••c don (I), \I,,"'n ,iRl"H.. ll. 2741 "If f&'It, \1!"'uaq,'I, 'fI', /., No. 2741 NEW DELHI, THURs\>AY, iUNE 6,.lO'.3IJY",ISTII)\. 16, 3Qill+<lIJlProt. ~ 3itt "16.,.~,. flrcRvr,jill..., (3Qfl~+<I1 ~ fbnJI:) li~tl.""1 ..... ~. 6 VJf\. 2013 In'.~.r.t. 359(31).~ ~. ~ 'mq'.~ ",RIel.,,,. 2009 (2010, ~ 1) ~1fRT. ,,""4'f rr 52 ~ 3'r-IfRT (2) $' tI17J(5I)$'lI1'\' '~. 3'f·1fRT (1) ~. ~ if;r ~ ~ ti!v ~ lIN fT.tr.r (iI$;;r # Nt ~. ~. 2011 'lfiT 3Ih: d"~'Iiii iIAA '" ~Mf:j~" r.nm- 1Iot1<ft t; lft/rct;-1 (1).... ~ lIIf' dill.... iI'I3I' fI1h; JIll!' fhI.!;r (ta t ~ ~ d..l tI.. finpr. 2013 tl
-(1) ~ 3q4ftia... ftmJr.. ~ -mm-# ~ ".,,,,.. tfIi' cnf\1r 't 'Ill{"' jbtl m.
-2. ~, lIJ'I'~ (it-P il ~ tlI1nr. 2011 *:~ *",.. :(¥), PoI1Pr 2 *'
-(i) U (a') "R~ f:lHi~na" U * l! Rr:ftllfiI",flIiv ~, '~-(W., -311\41"'. 3Qill'lirii' twr 3q"~+<I1 ",flit" t ~ 3lI' ~.~ 3!RIJr t!I;v;;not.. fin' '*<or # ~ 'lI'fC13IllfO\ 1IItt taelJi'ld, 't.p lRdT t. ( \ ~ *... ""• • a. t • (W' ~ ~Hiilid 3qr{...., ~ qft........ *"",",lii. 1iT .iiIi'ii' t1ft' ~.",uII.;;it H' ~ ~ 3'PIlJr.. fiN ia~mal lftit ~ #' "'* ~. _ IRI' ~ t... lift # *1""1311 )' _ ~ 'ff r.tt t ( ~ lII«ft to, (1!l3'r~ (E'),1f q(iij.' 1f;I' WIIf h GIiQ rrI , (8) r.t1Pi'3,".... ctt... UI ~,. 'fInr;mmn (Ji'),r.mr 18 it, 3V-tIrQ (7).. q'ftIi{ ~...f tlfilla pt-r.t1Pi' 1;pit! 2013 • ' "(8) 0> VR ''It;;ft' mAUl,' ' tI'1It ftlqu,.. ltiP.lt:l<li, Il~mdl, \ri, 3I,<I,a.a'•. 'IIJ' *' .mr ~ 1PiI' • Jilt mtiUj( • IAIir lilt 11(# 'fttv ~ M-III.(MIII..,.. 50 _:V{.. t-10 vi) 1!it' ~... iJRr 1If ~-+4",P.la "'" 3q..." " It"tii liT.... 'iIlal ~I
-(2)3q'-~ (1)* ~ Ilq",...1 '*I~<li, ftI~H\d', hiit; 31I<1ld4ia'I, 1If ft<m;, 1liI' *' 1ft;;It 1hr RI"uI(f. ~ 11m lilt lIN ~ <IJ #.r.l' ntv ~~.. t't h "" Q¥.U, ,r.mr 3'l'-r.rnr (' ) 3~#~ 3V-~ (2) ll; ~'Iffi{ t:t..... f:jfilld ~+.IIItc" '~;;mrot ~:-*' *' *' "(3).M(,tiI '.-Hii' i:t ~-~ "'Rlt:t.... 3I1ft;r' flI;v mT ~ ~;f:r mil' ofIit lilt ~ at '<liI,ftlt:llt" ~-ttJr.I' _ Ii_ ~. amJtr.• m....... 1lft ~ fh' ~ *' ftIV ~ ~ 'IIJ ~ "t:tH\<'IJ3Il ~ !t"lU 'IIJ lI''''d.<II3If ( ):( ) 131' , 1_ trm ' 3Ri".. Il,PR'~ cnrP f~
-2. trm lilt 3'I'-trm (1) liT aRia.. 'qRPR'~ ~~~' , 3_ 'fIRr.36 • 3.1I-trm (2) ' 3RiIl" lAI'P'R ~ 1I1IRf pi{ ~
-4. ",Rlifiri.. P ~...wftA';, ~,1Il~~,1Iiii' P'R ~ . c-.) \d M.J<'fIll;",* (3) #:-<-l1iH' W1RI' (2)ll; nr.t' "5 fIIr.~..iiik 10 ~_•." '1IIIl'.iiItt m,.. ~'Iffi{ "75 'VT-. 125';~., 150.,.., 25q. mi" IIIIl' •.iii:¥; Mii'I_flilfta fl;v ~ -n..r ,(8) IiH' 3 ll; ~ "30.0 vt,· ~ aik 3iiI; •• ~iiICf. "350 ~_, 400 'VT." ~ ' \' il-_ lOll *' (v1I) iJi!II3'.': ~8 ~ CI" ""Itt '1l> ~ 'It 1itI""~.a, lIflIftt' tWt '~. ~:­ "215 1A 'It' • ~ iQt. 25tr., SO, vr., 15 Vi., 100 Ill.,' 125 Ill., 150 vr., *' 200vr.,25Q1Il., SOD Jj'" 7.50 vr., 1 tIIr,~.; 1.5 !'r.vr., 2 liI;:vr:; lik Ht; 1QWR 1 1iI;:1Il. *' ~if', *' *' (W.) • QIrr II ~."100 Ill.".~ lit{ trIII't "met "125 vr." JA> lit{ _ lIiR.....f lIri flI;v 3lIiJl: (ii'), R ~ 1,0 4; mJr.l':- * *'
-(i) '''5 ~.vr. 1J"W'"' JRt' e'III' • 1R'Ifc{ SO Ill. t ifiJI''It '!lilt. vr.mt;',~., 175...., 300 'IJPI'., 7~ "!IT. 3li'jr.fiI.flIri 1IInr3lliJl: 3nliR'*
-(ii) I;; tnt;mr1ll'" _ *'1I11IJit"SO fit.itt., t q ~ ~ ~..;t. 175 Pt:oft., m 300 fit:ift., 150, 2 f it.ift., Jill; ~.tr.<r...... flIa flI;v;;miJt1 *' (lI), po".~ ~ "2 liI;.vr:' ~,3Ih' lI f{;l; 'I1<m( "2.slil;.vr., 3 f.Kvr." ".1Itr ~W~
-(3) _ ~ 16 !li' ~ "(Qir n ill n.l'9¥l lit{ ~ ',;;iN fqr;;mmri i. l li'. ~ ~-10(6)120131 ~ ~ 'Itm, ~ ~ *' ¥ 1tJ' ftcqvr:-,~,Rmf ~,,JfI'IIItIRO'" IITJr iI, 3" q',U (i), 31It1~ii"i ~, lIT..... r.t, ~o2(3r), ifIh' 1 Jmt, 2011;l; '~ " ••! tIa flInr ml t lik iIlfiI' '1("'" lift ~ lIT..... r.t. 426 (If) <nfIw' '¥, 2012 ~ ~ atlla., ft;1rrmrr 'lT1 MINISTRY OF'CONSUMER,AI'I'AIRS, FOOD AND PUBUC'DISTRIBUnON NOnFlCAnON New Delhi, the th JUN!, 2013-sulrsection (2) 'of SectiQII S7 of the Legal MetroIo!!Y Act. 200,9 (1 at: 2010),,the <:entral Government hereby namely:-1, (1) 'These ru~ may be calledlas'the Legal Meb;oIogy. (Padcaged Commodities) Amendment Rules, 2013, in,the Offidal Gazette.
-(a) 11'1 ri!Ie 2,-
-PART II-SEC.l(ill (I) iI~ QaU!;e (b), the f!iIkiwing cIiIuses shalf I!e Inserted, NlmeIY:-
-(bb) • Industrial consumer" means.the ~ Who b~ packagjld cOmmodities direcUy rrom' lhe Il1iII1L.1faCtUn!r for use by tti3t.industry;
-(be) "instlllJtiQnill ccnsiJmer" Il1I!ilns any I~ which' \lites oi' iIViIils ci:tIle fadllti~ QI' ser.rice in OlIInectioO with transport hotels, hpspitals or SI!Ql other seMoe institutions whidI buy packaqed commOdities·d irectly from thel11llnufactu'er for LISe by ~;iriStitutkJi;
-(il) in dau~ (k), the proviso shill! be omi.tted: (iI) In rule 3, the flcpIiIi1ation shill! be DtTIiI!ed;
-(e) in ruI\! 18, a!Q!r sUb-niIe (7), ~the foIIowtng ~f1IIe shill! lie inserted, with effi!ct from 1st day of J~y,2013,namelY:-"( ) (1) AI,I the marketing companies, '~rers, ~, irnportl!rs or distribulDrs of UqlJl!fied or ana~, pi' A4:urac:v dass-lU (Max. 50 kg, e=olOg) to ctJe<X the weight of the Uquefied Petroleum Gas ·cylinder.
-(2) The marketing companies, riIiInufad:urers, ~rs, ImpQrt~ or distributors referre,d to In sulHule (1); shilil p~to the delivery man to ~s,ure or weigh the Correct quantity of the Uq!lefied Petroleum Gas cylihdef.
-(d) In lYle ~, 'after subcrule (2), the foIlowi"!i su~rule slial! be.inserted, namely:-"(3.). Sum of compounding of ciffenoes.- The sum of-compOunding of offences cOmmitted under the said.Act shall be as specified in.the fQllowing Table; namely:~ TABLE Sr. No. Offence. Compoundi~g amount
-(1) (2) (3) ·If the aPPliCation for If the.apPIiCatioil fQr compounding' Is by retailers.or com'pounding is by whOlesale dealers man~cturers or importers i. Contravention of section 29 Rupees two thousanll Rupees ten thousand
-2. Contrawnlion of SUb-section (1) Rupees fiVe thollsand Rupees t,wenty five of Section.3 6 thousand
-3. COntravention of sub-section (2l RupeeS ten.t housand R~ fiftytholJ5and of Se!;tion 36 "
-4. seiling.of products f9r more than Rupees two thousand Rupees fiVe thoUl;atKI the milximum 'relaU prite (el in the Second Schedule, in coiumn (l),-(al,against serial nyrDbtlr 2, ·after the figures, letters and word,"S kg and 10 1Ig"; tffeflgures' and ~ "7Sg, 12Sg, ~ 25Qg,. shall be inSertell;.
-(b) ilgainst serial number 3, after,~ ftglRS lind 1eI!E(, "300g", the fl9~ and ietterS ";3509, 1OOg" .shal) be'lnSerted;
-(c) iIQ,alnst serial nUiriber 7, after the.figUfJ!S and letter "SOO!!", the figUres and letter "750g" sl)all lie '~; ,(d),~.~ number $, lOr the entry, the following entry shaft be ~, namdV:-"BelOw 259 no restridion, 259. ~, 759, lDOg, ~~, lSOg, 2oQg, 2S1k.l,. 500g; 750g, tkg,qkg, 2kg and·thereafter in.tliemujtiple d kg~i fi!!ures ,(e) "9iI1ns! ~ ~ 9, a~ the fIgures.and lettEr "UX!!)", the lind,letter '125g" shall be
-(f) against serial number iO,-,(!) after tbe,word, figure and ~ "multiple of kg" the.w OrdS, tigures and letters "below: 5og'no resIl1ctiOll, 175g, 3009i 7509" shall be insertEd; (Ii) " a~ \!Ie word "numerals', the wards. figures '!Ind 1etters,'!k!Iow 50 ml no ~i 175'rnl, 300 11'11, 759 ml" shall be~; (gJ against serial numbel' 12, after the figure and letter~" kg' the ligures and letters "2,Skg, kgH ' shitII be Inserted; (tI) agalnst;serial nurnl:!er:16"the bradcets and W9fd.s'·(In (:3n only.)" shall be omitted. '(E No. WM710(6)/2013) MANOl KUMAR PARIDA, Jt. Secy. Note:-The prindpal rules were published in the Gazette of India, Extraordinary, Par:( II, section 3, Sutrsection (i), Vide numbel: G.S.R..202(E). dat!!d the th, March, 20U and last amended, Vide, notifi(:3tion number G.S.R. 'l26(E), dated the 5th J!Jne, t012. Appearing on Page Nos. 730-731 Dated: 21-06-2014 am ~~, <mr flicl"1f'1Ch f'i:liHOi Q"m'1"l
-MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION ~ ~ Rffi\, 16 ~, 2014 m.q;y.f.!. 137.-~ m<!m:, MtI'O'l1'If<r.lA 31f~, 2009 (2010 <j;J I) 'lit tmT 52 'litO'!-tmT (2) ~~ (O!) ~ mOl rffi>c! O'!-tmT ( I ) l:lU """ ~ <j;J lI'Wr 'I>cl ~ MtI'O 'l1'I f<r.lA (~ -q <1li\ ~ ~) f.f/1l!, 20 II <j;J am m t. .mT'fl ~ fu1( f1"1f<.1f"'" f.f/1l! ormft 31'lfl!,:-\. (I) '" f.rI!t!i <j;J m&l'<l "'IT'! ~ 'l1'I f<r.lA (~ -q <1li\ ~~).mT'fl f.f/1l!, 2014 t 1
-(2) <11 ~,2014 <i>l~m
-2. MtI'O'l1'I f<r.lA (~ if <1li\ ~ ~) f.f/1l!, 2011 ~, f.f/1l! 6 ~ 0'!-f.f/1l! (7) ~ Wi'ffi!. f1"1f<.1f@(1 3l'o:..m<ro f.l;<n ~, 31'lfl!,:-"'*" " (8) ~, ~ ~ ll'oR (I'lT l"l 1'TR 1('t ~'fl ~ ~ ~ '11: ~:!&l ~ t.rn ~ wm i'I: am '!>T. <1'. ~ J; - ( ) oft. '('. 1if&lO, ~ (MtI'O'l1'I f<r.lA) am 'I!?:: 'i<'f f.f/1l! '1m! ~ u;;r:rlI-q 31f~ <1'. m.<j;J.R. 202( 31), 0Tfug 7 'lfif, 2011 ~ l:lU 'FI>lfm ~ 1J1< >t offirq .mT'fl31f~ <1'. m.<j;J.R. 359(31), 0Tfug 6~, 2013 l:lU 'FI>lfm ~ 1J1< 1 (Department of Consumer Affairs) NOTIFlCATION New Delhi, the 16th June, 2014 GS.R. 137.-ln exercise of powers conferred by sub-section (I) read with clause U) of sub-section (2) of Section 52 of the Legal Metrology Act, 2009 (I of I 0), the Central Government hereby makes the following rules further to amend the Legal Metrology (packaged Commodities) Rules 20 II, namely:-I. (I) These rules may be called as Legal Metrology (Packaged Commodities) (Amendment) Rules, 2014.
-(2) They shall come into force with effect from 1st July, 2014.
-2. In the Legal Metrology (packaged Commodities) Rules 2011, in rule 6, after sub-rule (7), the following shall be inserted, namely:-CAF&PDI (I )
-(2) "(8) Every package containing soap, shampoos, tooth pastes and other cosmetics and toiletries shall bear at the top of its principal display panel a red or as the case may be, brown dot for products of non-vegetarian origin and a green dot products of vegetarian origin.". F. No. WM-I0(38)/2013 B. N. DIXIT, Director (Legal Metrology) Note: The principal rules were published in the Gazene of India, vide notification number G.S.R. 202(E), dated the 7th March, 2011 and last amended vide notification number GS.R. 359(E), dated the 6th June, 2013. 2/7/2019 20141204 - Government Gazette 648-2014, II.3.i (E), 00001.png (640×906) https://www.greengazette.in/images/2014/12/Gazettes/Extra/20141204%20-%20Government%20Gazette%20648-2014,%20II.3.i%20(E),%20000… 1/1 of 3 n d i a ~he (5~a:te1te '--. " <i. "Ij~, ' hQf.lIII!,lif; l015~, ''jq'.i)ifd\~. ~ ~ tlJif",~"", ~6(Or"Jj"'ll'1q ('3qitl'RIl ~ "9'H'1) "'~~"''''I ortfuoft" ll{, lwr ''IT.'Iif.fit. s(ar).- ~ m<rn:, ~ ~ "~,.2009 (2010 'fit 1) <fihIm 52 <fi't ~ ( ) iJ; fi(~) 1l;!TN ttfc!;a a!l!lI<l (1) 1mT ~ ~1f$'il1fiT ~ ~ ~ ~ 1IT'l: ~ (~it 00 ~) f.t<ri:r. 2011 tiT ~ mTtwr ~ ~ ~ R"'~~'" ~ ~ ~. ~:-
-1. (1) \l!f "f.!<rIi't 'liT ~fp!r!P;ftt f~fiJoPfrcr fcm;:r (~if OO~) (;r~Wr-;) f.t.nU015, ~I ( ) ~'3q;j\TJ", il>~~f.tln:r,"(I",q.,.it3rf.t~~~~'liT~~1
-2. ~ lllir fctm;; (~it ~~) f.t<rIr, 2011 (~"~"~ ~ ~ ~ ~'1T<IJ ~), ~ ~ 2 if, -"
-(i) '~ (w w) "~ (WlT) 1l;'pnrr'IT R..,f§lI'm;;j ~ ~~; ~-"'.(W W)"afl~:i'lf1l", -"q>flifdl'"frU:m ",q 111'R1 I ~~;;ft~~ IDTI;3q4"'(11 ~ m 1l; ~ ~ if ~ ~ <t?r ~i{ ~f.Mdl ap.m" Idifi",f w.m ~ fctm""~ ili'4" 'fit<I1' t~ ~ 'IT',!,l'!i< f.T!Ii't 'if; ~~' <fit •.f l"1 UII <fit 1f{ ~I it (~ IT) '~ "q>ilifdl" ~ ~ ~ <it~Q(j ~ qP:"~,, ~, f dl.'" aW<lT' J"l( ~;;iT ~ ~,lmJ aq41!1~ ~ ~ it cit ~ 'fiT' ffti{ ~ f.hrhfl ~ f AA ft 1ft
-(ii) ~ (cPlf.l"'1~.~C1 W'tl'" aRl':ftilftld ~~.,~:. ." t:fq ~'ft; "'!iGifi< llfffi" ~'iI: SjiOjl,,!"1I.t~ ~ ~ ~;;ft, 1im~ ~ fRif !filf.l l., 200.6 (2006 1FT ) ltianft;, ~ ~ f.t<l+ff.. 3firo f f.:l ' it . ""', 3, B"ffi' fum 'iii, f.t<Jlf 6 it.. (I) ~.f.I<rq- ( ) it ~ qr f.:l"'1R1~d\,1tT-f.t4';t " ",. it ~-ft;1n~, ~;-m ~ \Wi'lifdl ftl ifif,,'lti~ it ft;1n m f'Ii(if ~I" "( ) ~ f.r<m if aiai'<fu aq<jfjftR Slfil'1i<'1~ mt f.t;rr ~ ~if; ar!ft;, ~ ...i j"lOI,f~ mlti~O{f4IRld ~'R~<1'TRT~W>rrt"
-4. i W f.rn:IT if; f.Ii'p:r 7" it. '. rt "1Tltit; ~T<O<:'
-(ii) \3ir-f.\<nl: ( ) if;~, f.I""lfflf€id ';,q--frt4't.r t ''' ' il, 2016 ~3Rf:~ ft;1n~, "(~) if; ¢i'I'ft, ~. ~ ~ ~. ~ ~ 'Itnr.~ ~' ~ ~ -it ~.~ w.r m:r,-itam-r ('f) <Sl dl'fll( ~ if' ~-~" ~ "R ~ ~ ~ <N aq<j'ttf ~ it ~ '.;Ri1f-~ ~~ "1TiRidT ~. '4W'R~' <fit ~;fit lJ11T'IT if f~rtl; ~ ~ <f,T 'iI I' ~ ;fit ~ it lJ1IIT' ~ ~I ,;fit ~ ~, % 'liT'lftfiT mr'.!"U ~ ~I ~ mR' ~ iIi'iT "1'T1:%1'" .;ffi; f.ntsTI #, f;f ' r ~ ~-f.nnr (1) ~ t<q{jifi(oilf,'G!W ~ft ~~' ~~ it;~, tR 1 "'' ~(j, 2016 it "'1W;f;ti;ft ~ m q;;fj't'kt t ~nt~l m w atR
-7. ~ ~ it f.t'llf 12 't;. ~-f.twf (7) ~, 'S "i,f 'I' ~.~. ~ ~,.~ .~ 't; ~ q'< '10. iflJ:f.l 'fl it, ~. ~ 'Fl'r' ~~ Di ~I 8..~ F.t<l+t't iii; ~ 13 it,,-fi !lif)(Oh ~ ' l -f.tl:rn ill ~ql'l1i l-f, ~"f'l1\e f.mT ~.~ ~.~if; tm; ~ ~ ~ ~ m "'( ) ~ ~"<f ~ it ~ ~ if ~ <fiT~, ~. <fit ~ ajlt ~ ~ <fit mm 'liT \fiR: it mm <fit 'tG" ~ if ~ if ~ f'tim "II t{lll I' . f'lt!'flw, ~ '3l '~ 't; IIqj"'fi i-f, ~ ~ <fiT ~ l'llm. > JTlJ t, ~ <fit mr ~ wmr ~ 1:f<I;c<fit f.R\;r lm 't; TI"J'if ~ ~ 'IllT.if; ~ 1J'ITT '~ ai<tit ~ fl'fIT it ~ ~~! ~:-.. ~ ~ f<li ~ ~ ~ ~~. afrr ~)'!cq(<?f~ <'!1lJ: ~~' it; -10..~ f.'t<t;lff if; ~ 32 m.am-
-(i) ' 'f.~ (1) it, '27 it 3'1' ai<tit ~ if; ~ tf( '27' all<:: 28' ~ ~~ 'liT
-(ii);JIl-~(2)it, 'll1"m\~~~#' ~.;;pr~~·"'I\('III m .;-m f.hrnT if, f.tlm if;" "3"'1-f.'hflr (1) it, c~ it;aR<'1fuid ~;jjT ~(y;fl'1 ap.m 12..;rtff.'tll+iT if, ~;fit.~ *!til.it, Sfi ~ 12 m ~ ~ 1If.Fe<f it ~ q'<, 1 2 3 1S0 Jl l. 200'mq, 250 VJl, 400 '1JI'I'I', sao l:(TI, 70.0 JTl, m 750 l:(TI, 800 WI'I", 1 fit-.>.IT., 1.S f.l>.m., 2 fil;.m. ail<;
-13. ®~~ifR:rtt"'ij\i"<fl 'if, WIj~ 3 *~~~ ~q~f.\"'1f?1~d:;fil;r .tfl91u ~ ~ arn; f'!Il Rld<fit ~:,aNfQ:;-,I 1-tOr. R. ~:~IL-9(86)/20,14J ;;ft. j¥"H~I,3fiR. n ;:f\c'~ ~ ~ 1fWf 'f;q"1q~, 3H'II!lI{O,.~ II, ~, ~n* (i ): it Cf:ftIg 7 ~, 201:1 <!it ~ If.m:.~.f.t 202(ilf) if;.• ~ ~:'IJlS ~ 4 (4 "jI<Sj,{" 2014 oRt ~.t. m.1\fiT'.f.t '810(31') Gro affi\lt; Rmm fil'it:!:. ~ I MINISllRY OF CONSUMER AFFAIRsjFOOD AND, PUBLICDISTIUBUTlON (pepartment or-Consumer Affairs) N;°TJFICi\TIOJ'f __ •.. 'I.... 01 .G.S.Jt 385(E);'--lneKtlFcis.e of ihe po,Vi\(S con felTed by sub-section (1).read with I'Jlluse of slilr seciion (2).ofseciion ~ ofthe:Legal Metrology Act, 1009,(1 of2'OJO), thefCenti-aIGovemmertt.herehy makes. the follOWIng ~u!es furthe~ tQ·alliend. tile Legal Metr~l()gylPackaged <itlmm'o.dities) RiJ1e$,':2Q I fI, lfllJPtly""
-1. (1) TheSe,rul", may fte·called as die Legal Metrolo-w (P.ackageil GUJllll.1odi.tie.s} (Amendment) Rules" 2015. Official Gazette,. 2, In the Legal MetrOJogy (Packagej:! Co~odiiies·) R:(j(es; 2Ql:1 (herei.oafier ~e(erted tq 'as ~.he said rules), in rule'2,-'(bb) "indlL$trial con.sumer" Jfi~ t S the consunjer \\:,hObuys l?'lIckaged comlIl'pdities ~dire~(ly ftom the; manufaeturer.'9r from an Impocter or.from wholesale de.aler for use by that.lndustrY· I and the'package shall have declaration' ' not for retail sale ';.. .(pc)' "instittitional coQS)Iffief' ineanstIJc. in.St.ittition_w ho. llires of av;lils..of tfie facJlities pi -seTV.ie.es: in e.onneetion with transp.ort,. hotel, 'hospital or oiher organisation which buy pac;kaged' commodities directly from the m:lI:m!actlireror frojfi an importer or fro.ln \iJhole·sa'r.. deal.e'r for use ~y'thal;I!WiIliion, and the packag.e·.shlill have d.ei:laratlon 'not fOF retail sale;;' (iiI in clause (If;), thefoiJowi.l)g prov(sq ~b.a)J be insert~, p.an;t.ely~ -"Provided tha:d'p(the'purposes" of'~~tajl foodpa~kage", the 'defiriiti.on1ofth", same contained anil' in'the rules.or regulations ma(\e,un<ter the. Food,safetY Standards:Ail, 2(j (34,0(2006), 'thaI! liPply.", J:, 10 the.said rules, fit rule,,~ lJ) for suli-l1!le ( )"the' fQllowing sub-mIl:' shalf be S)I)Jstif1!ted w:.e} I" Jiijiuary, 2016; Iialjle)y:-"(2) EveJ:Y package shall ·bear the name" addre.ss,,telephone numher, e"mail address 'of the' p'etson who can lie' ortb.e alfIce which; (ian be'c1nraeteil" in c~e Qf coifSOme{ cOf!ll'lainls·.". '(ii}alJer sub-OIle (8), the f owing,suli-'rul~ &halJ 00, iilS~rted, namely.,-"( ),W i:i4our prejudice,.IO the ptovislorts conJ!lin:e~ in tnis nile, if snail be pennissible to ~ a labe.! on imported paelgtges for makll\g'the deqlara.tions required' under tl;~se filles."·, 4, In the said rules, in rUle,1,-
-(i) in $\l!>-rule (I), for the words 'five cubic centmllitllrs.o I.ess' the words 'ten cubic, centimeters.or less' shall b!l s!Jbstituted;,
-(ii):after $ul1-rule (4), tfie following sli~rule shall be insen,ed w:e,f, 1M Janu!llY, 20.1'6; 'namely;-"( ) the,area nbt inelu,ding the top, bOllom,fiange at top and Dotlom.o{cans,.and sbo!llders and neck ofbotlle and jars',shall be detennined as follows, namely:-
-(a) in t4e 'c8!'e of a rectangullir package, wbere one entire sjpe 'can. properly be considered to be thc principal disp'la)' panel side, th'e prQduct of the heigl}t multiplied by the width of th,at side, '
-(b) in case of a cylindrical or n!l3rJy cyiindrical paCkage; 40 'per cent of the prOdUCl of the' heigjit 'Of the package multiplied by the circ,uinference,
-(c) in case of-any other shaped packagl;, 40 per cent of the,total surface of the pack<ige, or an are.a considered' to!(e a principill'display panel of-the package," S, In the said ruJe.,. in rule, in sub-rule (3), the.p roviso shall be·qlJlirted. :6, Iii the said rules,in rule lO, in,sub-rule (l),.iil tbe Explanation. for ihe wotds"ar-which thl! fa\!rory' is sifuat~c!" th~ vYords· 'a~which.the compan),ol"iinu is registered' shall be substituted w.cL !~ January, Q, 7, In.the said. rules, 'n rule 12, in sub-rule (7), for tlie figure, words; and letters 'S ~,ubic:cm. or jess', the wj1rds 't~ i cubic centimeters or less' 'shlill be substituted,
-8. In ihe said rules, in rule 13,-Ci) in sub-rule (5)', the following ExplamitiOI).shall be inserted, namely:-Expkmatiqn.- For the purposes' Qfthiso sub-rule, it is clarified that for indicating:the unit for iitr.e; the lett~r 'V may be adQP!~d to avoid confuSion whh the letter "l' and ligure' ' I ',;';, (ij}-alhwsub-rule (5), the followin!?> sub~rule sh'all be inserted, l)aJ.l!eJy:-"((6) wb<)re there ar~ number of pac~ges of the same commodity in if prepacKage; the, uU,mber of p~ckages and the q.uantity o(tach package shall be inpicated as a,~ujJplem~nt:ary quantity declaration iii the I'aekage,. £.xplanalion,- for the purposes of this sull-rule, where the net quanti.ty of a package is (,>ne hundred' grams. the' ilumber of paJ;kages,multiplied !iy the nef 'lu,antity' of.each package '~hal. be separately indi-catedin nJmbersmultiplied,by i~· individuaJ weight (j,e 10 ! umb~~ x 10 gram),".. ', In the said rules, in rol~ i, in clause (a),thefollowing proviso shall be inserted w,e.f. r" Januw:y, , namely.:- ' " t>e "Provided that the provisi('los Q(this.cJause slialLnot applicable,for tobacco and' tobacco. llrodu~ts.", In I0, the said rilles, in rule,~ ',n
-(i) sub-rule (I), for tn,e ffgures and word '21 to 31'. the figures. aQd word '27· and ~:,$hall be suqstiMed;.
-(ii) in sub-rule (2), the words. 'either in t!\e-Act or in,lhe rule!!' sh.. l~ be omitted. L 'In !he said rules, in rule 33, in sub-rule,(I), the WOrds '!Jf'lhe compbiindin,g pf'a case or a Colif! ,tecision.state.d in the applicat;ion! shall be omitep, ,I 2. In the said' rules, in the Second S"hed,tile, in the Table, for seriai' number r and \I)e entries relating thereto, !he (ollowing serial.number and the ~ntries,shall.lie sulistitvted> 'nameJy:-. eq :Lll:q. fS-_~ Sf. No. Commodities Quantities in which fo pe packed "2 3 ") Non-soapy Below' 50 gnd re$'ictiqn, 50g, 75g, '00g, 150g, detergents (powder) 200,g; 250g, 400g, 500g, 700g; 750g" 800g, Jk g, 1.5 kg, 2 kg and thereafter; in multiples of'! kg.".
-3. In th~ sakI niles, in the Third ScbedoJe, aft~t serial nutnber:i ·and, the entry relatillg th.erefo, t~e following sefial number and entry sh.alJ be' inserted,namely:-SL No. Name,of commQQity U4. CamphOr". F. No, WM-9(8,6)/2014 G. GURUCHA,RAN.,,A.qd. Secy. Note:":f,he principal rule.s"were publi'shed in ~e Gazette of India, Ei(tTao(dinaiy, part II, Section 3; ~ubcsectibn (i), vide notification nwnber G.SR (E.~, dated the 7th Marcl,1, 20 II and last.amended,,vide no,tiflcation number G.S.R. 87QCE), dated the 4th D~cember, 2014. vlk/kj.k Hkkx II—k.M 3—mi&k.M (i) izkf/dkj ls izdkf'kr No. 622 NEW DELHI, WEDNESDAY, SEPTEMBER 7, 2016/BHADRA 16, 1938 GI/ ( )
-MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION (Department of Consumer Affairs)
-NOTIFICATION New Delhi, the 7th September, 2016 G.S.R. 858(E).—In exercise of the powers conferred by sub-section (1) read with clause (j) of sub-section (2) of section 52 of the Legal Metrology Act, 2009 (1 of 2010), the Central Government hereby makes the following rules further to amend the Legal Metrology (Packaged Commodities) Rules, 2011, namely:-
+11. General provisions relating to declaration of quantity.-(l) In declaring the net quantity of the commodity contained in a package, the weight of wrappers and materials other than the commodity shall be excluded.--
+(2) Where a commodity in a package is not likely to undergo any variation in weight or measure, on account of the environmental conditions, the quantity declared on the package shall correspond to the net quantity which will be received by the consumer, and the declaration of quantity of such package shall not be qualified by the words 'when packed' or the like.
+(3) Save as otherwise provided in sub-rule (4), where a commodity in package is likely to undergo variations in weight or measure on account of environmental conditions and such variation is negligible, the declaration of quantity in relation to such package shall be made after taking into account such variation so that the consumer may receive not less than the net quantity of the commodity as declared on the package, and the declaration of quantity on such package shall not also be qualified by the words 'when packed' or the like.
+(4) The declaration of quantity in relation to commodities which 'are likely to '\ undergo significant variations in weight or measures on account of environmental or other conditions may be qualified by the words "when packed", as specified in the Third Schedule.
 
-**Citation candidates**
+## Provision 13
 
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 52]]
+13. Statement of units of weight, measure or number.- (1) The units of weight or measure or number shall be specified in accordance with the units specified in sub-rule (2) or sub-rule (3), as the case may be.
+(2) When expressing a quantity less than,-
+(a) one kilogram, the unit of weight shall be the gram;
+(b) one metre, the unit of length shall be the centimetre;
+(c) one square metre, the unit of area shall be the square decimetre;
+(d) one cubic metre, the unit of volume shall be one cubic centimetre;
+(e) one cubic decimetre, the unit of volume shall be the cubic centimetre;
+(f) one litre, the unit of volume shall be the millilitre.
+(3) When expressing a quantity of equal to or more than-
+(a) one kilogram, the unit of weight shall be the kilogram and any fraction of a kilogram shall be expressed in terms of decimal of sub-multiples of kilogram or in terms of grams;
+(b) one metre, the unit of length shall be the metre and any fraction of a metre shall be expressed in terms of decimal of sub-multiples of the metre or in terms of centimetre;
+(c) square metre, the unit of the area shall be the square metre and any fraction of a square metre shall be expressed in terms of decimal of sub-multiple of the square metre.
+(d) cubic metre, the unit of volume shall be the cubic metre and any fraction of a cubic metre shall be expressed in terms of decimal sub-multiple of the cubic metre;
+(e) one litre, the unit of volume shall be the litre and any fraction of a litre shall be expressed in terms of decimal of sub-multiple of the litre:
+Provided that where the quantity to be expressed is equal to one kilogram, one metre, one square metre, one cubic decimetre, one cubic metre or one litre, as the case may be, such quantity may be expressed at the option of the manufacturer or the packer or the importer, as the case may be, in terms of gram, centimetre, square decimetre, cubic centimetre, cubic decimetre or "mtllilitre as the case may be.
+(4) No number called the dozen, score, gross, great gross or the like shall be specified or indicated on any package.
+(5) Symbol of units:-(i) No system of units other than the International System of Units shall be used in furnishing the net quantity of the package;
+(ii) For items sold by number the symbol should be N or U.
+
+## Provision 14
+
+14. Declarations with regard to dimensions of certain commodities.-Where a package contains' commodities like bed-sheets, hemmed fabric materials, dhoties, sarees, napkins, pillow-covers, towels, table cloths or similar other commodities, the number and the dimensions of finished size of such commodities shall also be declared on the package or on the label affixed thereto:
+Provided that where the package contains more than one piece of different dimensions, the package shall also contain a declaration as to the, dimensions and the retail sale price of each such piece:
+Provided further that the dimensions of the commodities and the retail sale price thereof shall also be marked on each individual piece.
+
+## Provision 16
+
+16. Declarations to be made with regard to the number of usable sheets to be stated.-In the case of a package containing sheets like aluminum foil, facial tissues, waxed paper, toilet paper or any other type of sheet, the declaration of quantity on the package shall also include a statement as to the number of usable sheets contained in the package and the dimensions of each such sheet.
+
+## Provision 17
+
+17. Declarations with regard to the dimensions of container type commodities.--The commodities shall be expressed as bags, boxes, cups, pans or the like designed and sold in retail trade for being used as containers for other materials or objects and shall be labeled with the declaration of quantity as follows.--
+(i) for bag-type commodities, the number of bags which the package may contain, followed by linear dimensions of the bags, whether packaged in a perforated roll or otherwise;
+(ii) for square, oblong, rectangular or similarly shaped containers, the number of containers which the package may contain, followed by length, width, and if required, depth of the container.
+(iii) for circular or generally round-shaped containers, not being cups or the like the number of commodities contained therein followed by diameter and, if necessary, depth of the container.
+(iv) When the use of a container is related by label references, the standard weight or measure, to the capability of the container to hold a specific quantity of commodity or a class of commodities such references shall be included in the declaration of quantity.
+
+## Provision 18
+
+18. Provisions relating to wholesale dealer and retail dealers.-(l) No wholesale dealer or retail dealer or importer shall sell, distribute, deliver, display or store for sale any commodity in the packaged form unless the package complies with in all respects, the provisions of the Act and these rules.
+(2) No retail dealer or other person including manufacturer, packer, importer and wholesale dealer shall make any sale of any commodity in packed form at a price exceeding the retail sale price thereof.
+(3) Where, after any commodity has been· pre-packed for sale, any tax payable in relation to such commodity is revised, the retail dealer or any other person shall not make any retail sale of such commodity at a price exceeding the revised retail sale price, communicated to him by the manufacturer, or where the manufacturer is not the packer, the packer, and it shall be, the duty of the manufacturer or packer as the case may be, to indicate by not less than two advertisements in one or more newspapers and also by circulation of notices to the dealers and to the Director in the Central Government and Controllers of Legal Metrology in the States and Union Territories, the revised prices of such packages but the difference between the price marked on the package and the revised price shall not, in any case, be higher than the extent of increase in the tax or in the case of imposition of fresh tax higher than the fresh tax so imposed:
+Provided that publication in any newspaper, of such revised price shall not be necessary where such revision is due to any increase in, or imposition or, any tax payable under any law made by the State Legislatures: G I -;,f'rovided further that the retail dealer or other person, shall not charge such revised prices in relation to any packages except those packages which bear marking indicating that they were pre-packed in the month in which such tax has been revised or fresh tax has been imposed or in the month immediately following the month aforesaid;
+Provided also that where the revised prices are lower than the price marked on the package, the retail dealer or other person shall not charge any price in excess of t~e revised price, irrespective of the month in which the commodity was pre-packed.
+(4) Nothing in sub-rule (3) shall apply to a package which is not required, under these rules to indicate the month and the yej" in which it was pre-packed.
+(5) No wholesale dealer or retail dealer or other person shall obliterate, smudge or alter the retail sale price, indicated by the manufacturer or the packer or the importer, as the case may be, on the package or on the label affixed thereto.
+(6) The manufacturer or packer or the importer shall not alter the price on the wrapper once printed and used for packing.
+(7) All retailers who are covered under the Value Added Tax VAT or Turn Over Tax (TOT) and dealing in packaged commodities whose net content declaration is by weight or volume or a combination thereof shall maintain an electronic weighing machine of at least accuracy class III, with smallest division of atleast 1 g, with facility to issue a printed receipt indicating among other things, the gross quantity, price and the like at a prominent place in their retail premises, free of cost, for the benefit of consumers and the consumers may check the weight of their packaged commodities purchased from the shop on such machine.
+
+## Provision 19
+
+19. Inspection of quantity and error in packages at the premises of the manufacturer or packer.--(l) With a view to ascertaining whether any package or lot of packages complies with provisions of these rules in all respects, the Director, Controller or any Legal Metrology Officer empowered to inspect under section 15 of the Act (hereafter referred to in these rules as the "authorized person") may examine the packages and carry out the tests at the premises of the manufacturer or where the manufacturer is not the packer, of the packer and when he carries out such examination or tests, he shall draw samples from such lot of packages, in such manner and in such number as are specified in the Fifth Schedule and the tests aforesaid shall be carried out in accordance with the method speCified in the Sixth Schedule.
+(2) The Director, Controller or any Legal Metrology Officer shall enter in the Form set out in the Seventh Schedule, the detailed results of the tests carried out by him under sub-rule (1) and shall obtain, on the said Form, the signature of the manufacturer or, as the case may be, of the packer, or his authorized agent, or, in the absence of both, or on their refusal to affix such Signature, the signature of a competent witness and copy of the data sheet containing the result shall be given to the manufacturer or packer, as the case may be.
+(3) On the completion of the examination and tests carried out under sub-rule
+(1), the Director, Controller or any Legal Metrology Officer shall make a report indicating therein his findings with regard to the declarations required to be made under these rules and as to the net quantity actually contained in the sample packages and the extent of error, if any, noticed by him and furnish a copy of such report to the manufacturer or the packer, as the case may be.
+(4) If it appears from the report referred to in sub-rule (3) that-
+(a) the statistical average of the net quantity contained in the packages drawn as samples is lesser than the quantity declared on the packages or on the labels affixed thereto; or
+(b) any such package shows an error in deficiency greater than the maximum permissible error, the Director, Controller or any Legal Metrology Officer shall, if for good and sufficient reason, requested by the manufacturer or packer or his authorized agent, so to do, take out as soon as may be practicable, fresh samples and carry out fresh tests in accordance with the provisions of these rules and where fresh tests are made, the Director, Controller or any Legal Metrology Officer, as the case may be, shall collect a fee of two thousand five hundred rupees from the manufacturer or packer for carrying out the fresh tests.
+Provided that where fresh tests are carried out, no package contained in the lot, which was previously tested under this rule, shall be sold or distributed by the manufacturer or packer, as the case may be, unless the provisions of the sub rule (5) or as the case may be, sub-rule (6), are complied with.
+(5)(a) where, as a result of any test carried out under this rule, it is found that any package contained in the lot does not conform to all or any of the provisions of the Act or of these rules, the manufacturer or the packer shall make a cent per cent check of the packages contained in the lot and pick out from the lot the packages which conform to all the provisions of the Act and of these rules.
+(b) When the Director, Controller or any Legal Metrology Officer is satisfied that the packages picked out by the manufacturer or packer conforms to all the provisions of the Act and of these rules, he shall authorize the sale, distribution or delivery of such packages.
+(c) Where, as a result of such cent per cent check by the manufacturer or packer, any package is found to be not conforming to all or any or of the provisions of the Act or of these rules, such package shall not be sold, distributed or delivered until it has been re-packed, re-processed or relabeled, as the case may be, in accordance with the provisions of the Act and of these rules.
+(6) A lot of packages shall be approved for sale if, and only if, as a result of the tests carried out under this rule, it is found that- (a) the statistical average of the net quantity contained in the sample packages is equal to, or more than, the quantity declared on the package or on the label affixed thereto.
+(b) the extent of error in deficiency in none of such sample packages exceeds the maximum permissible error. © each such package bears thereon or on a label affixed thereto the declaration required to be made under these rules.
+(7) The requirement of mandatory declarations on the packages shall be ensured either at the factory level or at the depot of the factory.
+(8) For non-compliance of the provisions of this rule, action may be taken after seizing five representative samples of the packages as evidence and the rest of the packages may be released once compliance is ensured by the manufacturer or the packer, as the case may be.
+
+## Provision 20
+
+20. Action to be taken on completion of inspection of packages at the premises of the manufacturer or the packer.-
+(1) If it appears from the report referred to in sub-rule (3) of rule 19 that,-
+(a) the statistical average of the net quantity contained in the packages drawn as samples under that rule is lesser than the quantity declared on the packages or on the labels affixed thereto, or any such package shows an error in defiCiency greater than the maximum permissible error, or
+(b) any such package does not bear thereon or on label affixed thereto the declarations to be made under these rules, the Director, Controller or any Legal Metrology Officer shall take action as given below, namely:-
+(i) seize the packages drawn by him as samples and shall take adequate steps for the safe custody of the seized packages until they are produced in the appropriate court as evidence;
+(ii) based on the evidence initiate action for violations of the provisions of the Act and these rules:
+Provided that no such action shall be taken if fresh tests are carried out under sub-rule (4) of rule 19, but if after such fresh tests any such error or omission as is referred to in this sub-rule is detected, the Director, Controller or any Legal Metrology Officer shall take appropriate action as specified in this sub-rule in accordance with the provisions of the Act against the manufacturer or, as the case may be, the packer.
+(3) The disposal of the seized packages shall be made in accordance with the provisions of the Code of Criminal Procedure, 1973 (2 of 1974).
+21. Inspection of quantity and error in packages at the premises of the wholesale dealer or retail dealer (1) Ordinarily, any test in relation to the net quantity contained in a package shall not be carried out at the premises of the retail dealer or the wholesale dealer, unless-
+(i) a complaint is received by the Director or the Controller or any Legal Metrology Officer to the effect that the package sold or delivered to the complainant does not contain the quantity declared on such package or on the label affixed thereto;
+(ii) the Director or the Controller or any Legal Metrology Officer has reason to suspect that any package has been tampered with or that there has been any pilferage or leakage of the commodity contained in the packages;
+(iii) the Director or the Controller or any Legal Metrology Officer has reason to suspect that any package, or any label affixed thereto, does not bear thereon all or any of the declarations which are required to be made under these rules.
+(2) Where any test is carried out in pursuance of the provisions of sub-rule (1), the Director, Controller or any Legal Metrology Officer shall verify whether the quantity contained in the package corresponds to the quantity declared on such packages or any label affixed thereto and where quantity contained in package is less than the declared quantity, whether the deficiency is more than the maximum permissible error in relation to that commodity.
+(3) Where the Director, Controller or any Legal Metrology Officer finds on a test carried out under this rule that the error in deficiency in any package kept or stored for sale, distribution or deliverY atthe premises of the retail or wholesale dealer is more than the maximum permissible error in relation to that commodity, he shall seize such package and take appropriate action against the retail dealer or the wholesale dealer, as the case may be, in accordance with the provisions of the Act:
+Provided that where the package bears the legend 'when packed', no punitive action shall be taken against the retail dealer or wholesale dealer if the Director, Controller or any Legal Metrology Officer is satisfied after necessary test that the deficiency in the net quantity contained in package is due to environmental conditions.
+(4) Where as a result of any test made under this rule, it is found that the net quantity contained in the package conforms to the declared quantity or where there is a deficiency, such deficiency is not more than the maximum permissible error, the retail dealer shall be at liberty to sell or deliver or distribute such commodity at the price determined on the basis of the quantity found on such tests. (S) Where, as a result of any test made under this rule, it is found that any package, or any label affixed thereto, does not bear thereon all or any of the declarations required to be made under these rules, it shall be lawful for the Director, Controller or any Legal Metrology Officer to make such enquiries as to the source from which such package was received by the whole sale dealer or the retail dealer as the case may be, as he may think fit. .",,,, '... '.... '·',.... "'.''*"'LI'''.. _"_ _____... ",".. '''. ___
+
+## Provision 22
+
+22. Establishment of maximum permissible error on package.-
+(1) The maximum permissible error in relation to the commodities shall be such as is indicated in the First Schedule.
+(2) While establishing the maximum permissible error in relation to the net quantity of commodities contained in packages, due account shall be taken of the following causes which may lead to variation in quantity, namely:-
+(a) variations caused by unavoidable deviation in weighing, measuring or counting the contents of individual packages that may occur in good packaging practice;
+(b) variations caused by the ordinary and customary exposure to conditions, such as, climate, transport, storage or the like that normally occur in good distribution practice after the commodity is introduced in trade or commerce; and
+(c) variations due to the nature of packaging material or container.
+(3) The Director or Controller or the Legal Metrology officer shall determine, or cause to be determined, in relation to any commodity, the declaration in respect of the net quantity of which is permitted to be qualified by the words 'when packed'; the reasonable variations which may take place by reason of the environmental conditions.
+
+## Provision 23
+
+23. Deceptive packages to be repacked or in default to be seized.-
+(1) If, on the determination of the quantity contained in the sample packages, the Director or Controller or the Legal Metrology officer finds that the quantity contained in the package agrees with the declaration of the quantity made on G / -the package or label thereon but the package is a deceptive package, he shall require the manufacturer or the packer, as the case may be, to repack and re label such package and in the event of the omission or failure on the part of the manufacturer or the packer, as the case may be, to repack or re-Iabel such deceptive package, in accordance with the standards established by or under these rules, seize them, take appropriate punitive action in accordance with the Act and take adequate steps for the safe custody of such packages until they are produced in a court as evidence.
+Explanation: For the purpose of this rule, 'deceptive package' means a package which is so designed as to deliberately given to the consumer an exaggerated or misleading impression as to the quantity of the commodity contained therein, except where bigger dimensions of the package can be justified by the manufacturer or the packer, as the case may be, on the ground that such dimensions are necessary for giving protection to the commodity contained in such package or for meeting the requirements of the machine used for filling such package.
+(2) If the seized packages contain any commodity which is subject to speedy or natural decay, the Director or Controller or the Legal Metrology officer shall dispose of the commodity in accordance with the rules made under the Act.
+CHAPTER III
+PROVISIONS APPLICABLE TO WHOLESALE PACKAGES
+24. Declarations applicable to be made on every wholesale package Every wholesale package shall bear thereon a legible, definite, plain and conspicuous declaration as to -
+(a) The name and address of the manufacturer or importer or where the manufacturer or importer is not the packer, of the packer;
+(b) the identity of the commodity contained in the package; and (c ) the total number of retail package contained in such wholesale package or the net quantity in terms of standard units of weights, measures or number of the commodity contained in wholesale package;
+Provided that nothing in this rule shall apply in relation to a wholesale package if a declaration Similar to the declarations specified in this rule, is required to be made on such wholesale packages by or under any other law for the time being in force.
+CHAPTER IV
+EXPORT OF PACKAGED COMMODITIES
+
+## Provision 25
+
+25. Restrictions on sale of export packages in India.-An export package shall not be sold in India unless the manufacturer or packer has re-packed or relabeled the commodity in accordance with the provisions contained in Chapter II, and where any export package is sold in India without such re-packing or re labeling, such package shall be liable to be seized in accordance with the provisions of the Act.
+CHAPTER V
+EXEMPTIONS
+
+## Provision 26
+
+26. Exemption in respect of certain packages.-Nothing contained in these ~ 68 THE GAZETTE OF INOlA: EXTRAORDINARY PART n-SEC. 3(i)) rules shall apply to any package containing a commodity if-
+(a) the net weight or measure of the commodity is ten gram or ten millilitre or less, if sold by weight or measure;
+Provided that the declaration in respect of maximum retail price and net quantity shall be declared on packages containing 109 to 20g or 10ml to 20ml;
+(b) any package containing fast food items packed by restaurant or hotel and the like;
+(c) it contains scheduled formulations and non-scheduled formulations covered under the Drugs (Price Control) Order,1995 made under section 3 of the Essential Commodities Act, 1955 (10 of 1955);
+(d) agricultural form produces in packages of above 50 kg.
+CHAPTER VI
+REGISTRATION OF MANUFACTURERS, PACKERS AND IMPORTERS
+
+## Provision 27
+
+27. Registration of manufacturers, packers and importers.-
+(1) Every individual, firm, Hindu undivided family, society, company or corporation who or which pre-packs or imports any commodity for sale, distribution or delivery shall make an application, accompanied by a fee of rupees five hundred, to the Director or the Controller for the registration of his or its name and complete address; and every such application shall be made,-
+(i) in the case of an applicant pre-packing or importing any commodity on the date of commencement of these rules, within a period of ninety days from such commencement; or
+(ii) in the case of any applicant who or which commences pre-packing or importing of any commodity after the commencement of these rules, within ninety days from the date on which he or it commences such pre-packing.
+(2) Every application referred in sub-rule (1) shall contain the following particulars, namely:-
+(a) the name of the applicant;
+(b) the complete address of the premises at which the pre-packing or import of one or more commodities is made by the applicant; and
+(c) the name of the commodity or commodities pre-packed or imported by the applicant.
+Explanation: In this sub-rule, 'complete address' has the meaning assigned to it in the explanation to sub-rule (1) of rule 10.'
+(3) For making any alteration in the registration certificate issued under sub rule (1), a fee of rupees one hundred shall be paid by the concerned manufacturer or packer or importer to the Director or Controller.
+(4) On receipt of the application made under sub-rule (1), the Director or Controller, who shall be the Registering Authority, shall-
+(a) if the application is not complete in all respects, return the same to the applicant within a period of seven working days from the date of receipt of the application;
+(b) if the application is complete in all respects, register the applicant and grant a registration certificate to the applicant to that effect.
+
+## Provision 28
+
+28. Registration of shorter address permissible.-(1) It shall be lawful for any manufacturer or packer to make an application to the Director or the Controller for the registration of a shorter address, in addition to the complete address referred to in sub-rule
+(2) of rule 27.
+(2) The Director or the Controller may, if he is satisfied after inquiry that the shorter address is sufficient to enable the consumer or any other person to identify the manufacturer or the packer, register such shorter address.
+(3) Where a shorter address is registered by the Director or the Controller, it shall be lawful for the manufacturer or packer to state such shorter address on the label of each commodity pre-packed by him or it.
+
+## Provision 29
+
+29. Re9istration of manufacturers and packers, etc.-
+(1) The Director or the Controller shall enter in a register, to be maintained by him for the purpose, the name and complete address of each manufacturer or packer by whom application for such registration has been made to him under rule 27.
+(2) The register referred to in sub-rule (1) shall be open to the inspection of the public without payment of any fee.
+30. Compilation of lists of manufacturers or packers and their circulation. The Director/ Controller shall compile a State-wise list of the manufacturers and packers registered by him under rule 29 and shall drculate such list to the Controller of the concerned State to enable the Controller to take, or cause to be taken, samples at the premises of the manufacturer or, where the manufacturer is not the packer, of the packer.
+CHAPTER VII
+GENERAL
+31. (1) Any advertisement mentioning the retail sale price of the pre-packaged commodity shall contain a declaration as to the net quantity or number of the commodity contained in the package.
+(2) The font size of the net quantity in the advertisement shall be same as that of retail sale price.
+32. Penalty for contravention of Rules
+(1) Whoever contravenes the provisions of rules 27 to 31, he shall be punished with fine of four thousand rupees.
+(2) Whoever contravenes any other provision of these rules, for the contravention of which no punishment has been provided either in the Act or in the rules, he shall be punished with fine of two thousand rupees.
+33. Power to relax: The Central Government may, after ascertaining the genuineness of the compounding of a case or a Court decision stated in the application, permit a manufacturer or packer to pack for sale the packages for a reasonable period by relaxing one or more provision of these Rules with such corrective measures as may be specified.
+
+## Provision 34
+
+34. Repeal and savings.- (1) The Standards of Weights and Measures (Packaged Commodities) Rules, 1977 (herein under referred to as the said rules) are hereby repealed.
+Provided that such repeal shall not affect:
+(a) the previous operations of the said rules or anything done or omitted to be done or suffered therein; or
+(b) any right, privilege, obligation or liability acquired, accrued or incurred under the said rules; or
+(c) any penalty, forfeiture or punishment incurred in respect of any offence committed against the said rules; or
+(d) any investigation, legal proceedings or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment as aforesaid. And any such investigation, legal proceedings or remedy may be instituted, continued or enforced and any such penalty, forfeiture or punishment may be imposed as if the said rules had not been rescinded.
+(2) Notwithstanding such repeal anything done or any action taken or purported to have been done or taken including approval of letter, exemption granted, fees collected,any adjudication, enquiry or investigation commenced, license and registration of manufacturers, dealers, importers of pre-packaged commodities, or show cause notice, decision, determination, approval, authorisation issued, given or done under the said rules shall if in force at the commencement of the said rules continue to be in force and have effect as if issued, given or done under the corresponding provisions of these rules.
+(3) The provisions of these rules shall apply to any application made to the Central Government or as the case may be the State Government under the said rules for licence, registration of manufacturers, importers, dealers of pre-packaged commodities pending at the commencement of these rules and to any proceedings consequent thereon and to any registration granted in pursuance thereof.
+(4) Any legal proceeding pending in any court under the said rules at the commencement of these rules may be continued in that court as if these rules had not been framed.
+(5) Any appeal preferred to the Central Government or as the case may be the State Government under the said rules and pending shall be deemed to have been made under the corresponding provisions of these rules.
+THE FIRST SCHEDULE
+TABLE-I I1-~ 3(i) pennissible error, In I!xtess or In defidency, in the net quanHty declared in terms of length, area or number of any tomtnodlty nOt SpecIfIed In the First Schedule shall be as specified In Table II below:-TAIL! 41 The maximum jji!ltnlssible ertllI'! on net quantities declared by length, area or number ency up to me an erea r o ar a o THIi SEOONO«:HIDULE (See rule 5) Commodities to be packed in speclfledquanHties The following oommodlties shaH be packed in such quanbtles. by weigI1t. measure or number as are specified in the corresponding entries against them.
+51. No. o€ mmodities; Quantities in which to be piiGked
+1. 2.: 3. l00g. 200g, 300g. 400Q, SOO9,
+1. Baby food 6OO,g, 700 g, 800 9, 900g, 1 kg, 2kg, 5 kg and 10 kg. l00g, 200g, 300g, 'IOOg, 500!l,
+2. Weaning food. ! 600g, 7009, 800g, 900g, 1 kg, 2 kg, , 5 kg and 10 kg. 259, 509, 75g, 1009, 150g, 2oog, 2509, 300g and thereafter in multiples
+3. BiSCUits of;.00g up to 1 kg. Bread including brewn
+4. bread but exduding l00g and there after In of multiples 100g. bun. Un·canned packages of 25 g, 50 g, 100 g, 200 g, 500 g, 1 kg, 2 kg, 5 kg, and thereafter in 5. butter and margarine multiples of 5 kg. G1I11-10
+6. Cereals and Pulses 100g, 200g, 500g, I kg, 2 kg,S kg and thereafter multiples of 5 kg
+7. Coffee 25g,50g, 1OOg, 200g, 250g, 500g, Ikg and thereafter in multiples of Ikg.
+8. Tea 25g, 50g, 100g, 125g 250g, 500g, Ikg and thereafter in multiples of Ikg. Materials which may be constituted or 25 g, 50 g, 100 g, 125g, 200 g, 5009, I kg and thereafter in multiples of • reconstituted as 1 kg. , beverages. 50 g, 100 g, 200 g, 500 g, I kg, 2 kg, 3 kg, 5 kg and thereafter in multiples of 5 kg If net quantity is declared by volume the same number in Edible Oils Vanaspatl, 10 milliliters or liters, as the case may be. If the net quantity is declared by , ghee, butter oil VOlume, then the equivalent quantity in terms of mass to be declared in brackets in same size of letters! numerals 5v Below SOg no restriction, 9, 100g, 200g, 500 9, I kg and thereafter in 11.: MIlk Powder. multiples of 500 g. Below 50 g nO restriction, 50g, 100g, 200g. 500g, Non-soapy detergents : 12. 700g, lkg, 1.5 kg, 2 kg and thereafter, jn nlllitipies (powder) of 1 kg. Rlce(powdered), flour, lOOg, 200g, 500g, Ikg, 2kg, 5 kg and
+13. I atta, rawa thereafter in multiples of 5 kg. and sUJI. Below 50g in multiples of 109, 50g, 100g, 200g, 500g, 750g, I kg, 2 kg,S 14. • kg and thereafter in multiples of 5 kg.
+15. Soaps
+(a) Laundry Soap 50g, 75g, 100g, and thereafter in multiples of 50g. 50g, 75g, 100g, 125g, 150g, 200g, 250g, 300g and thereafter in multiples detergent cakes! bars. of 100g
+(c) Toilet Soap including all kinds of 25g, 50g, 75g, 100g, 125g, 150g and thereafter in multiples of Sag. bath,;cap (cakes).
+16. Aerated soft drinks, 65 ml (fruit based drinks only), 100 ml, 125ml(fruit based drinks only), 150 non-alcoholic ml, 200 ml, 250 ml, 300 ml, 330ml(in cans only), 500 ml, 750 ml, I litre,
+1. 5 litre, 2 litre, 3 litre, 4 litre and 5 litre.
+17. Minerai water and 100 ml, ISO ml, 200 ml, 250 ml, 300 ml, 500 ml, 750 ml, I litre, 1.5 litre, 2 , I Ifr.... '1 II-~ 3(i») drinking water litre, 3 litre, 4 litre and 5 litre. I kg, 2 kg, 5 kg, 10 kg, 20 kg, 25 kg, 40 kg (for White cement only) and
+18. Cement in bags. 50 kg.
+19. Paint varnish etc.
+(a) Paint (other than paste paint or solid 50 ml, 100 ml, 200 ml, 500 ml, I litre, 2 litre, 3 litre, 4 litre, 5 litre and paint) varnish, varnish thereafter in multiples of 5 litre. stains, enamels.
+(b) Paste paint and 500g, I kg, 1.5 kg, 2 kg, 3 kg, 5 kg, 7kg and thereafter mulbple of 5 kg. solid paint
+(c) Sase paint: 450 ml, 500 ml, 900 ml, 925 ml, 950 ml, 975 ml, I litre, 3.6 litre, 3.7 litre,
+3. 8 litre, 3.9 litre and 4 litre and no restriction above 4 litre.'
+THE THIRD SCHEDULE (See Rule 11(4)) Declarabon of quantity in relation to commodities (sold by weight or volume) which may be qualified by the words "When packed" Sf. No. Name of commodity I. All kinds of soaps
+2. lotions
+3. Cream (other than cream of milk)
+THE FOURTH SCHEDULE (See Rule 12(2» Exceptions referred to in Rule 12(2) I. The following commodibes in packaged focm may be sold by weight, measure or number as shown against the commodity:-TABLE
+51. Commodity Whether declaration to be expressed in terms No. of weight, measures or number or two or more of them I. 2. 3. I. Aerosol Products Weight
+2. Acids in liquid form Weight or volume
+3. Compnessed or liquefied Weight and equivalent volume THE GAZETIE OF INDIA: EXTRAORDINARY PART II-SE gas(but not liquefied petroleum gas) at stated temperature and pressure
+4. Curd Weight
+5. Electric cables Length or weight
+6. Electric wire Length or weight
+7. Fencing wire Number or weight B. Fruits, all kinds Number.or weight
+9. Furnace oil Weight or volume
+10. Non edible vegetable oil Weight or volume
+11. Edible oil, Vanaspati Weight or volume ghee and butter oil
+12. Heavy residual fuel oil Weight
+13. Industrial diesel fuel Volume
+14. Honey, malt-extract, Weight golden syrup- treacle
+15. Ice cream and other Volume similar frozen products
+16. Liquid chemicals Weight or volume
+17. Liquefied petroleum gas Weight lB. Nails, wood screws Number or weight
+19. Paints other than paste Volume paint or solid paint) Varnish varnish stains, enamels
+20. Paste paint, solid paint Weight
+21. Rasgul/a, Gulabjamun Weight and other sweet preparations
+22. Ready-made garments Number
+23. Sauces, all kinds Weight
+24. Tynes and tubes Number
+25. Yam Weight or length of yarn.
+26. Cosmetics including Weight or measure creams, shampoo, lotions and perfumes
+THE FIFTH SCHEDULE (See Rule 19) Manner of Selection of Sample Packages
+1. For determination of the net quantity for any commodity contained in a package, the sample size shall be such as is specified in the corresponding entry column 2 of the Table below against the lot size specified in Column 1 of the said Table. Lot Size Sample Size
+(1) ( ) Less than 4000 32 More than 4000 80
+2. The sample shall be selected at random in accordance with the manner specified in paragraphs 3 and 4.
+3. Where, for the determination of the net quantity of any commodity contained in a package it is necessary to take samples of packages stored by the manufacture or packer in a ware house, go-down or at any other place, the sample shall be selected at random, from ever lot of packages and shall be picked out from the top, bottom, center, right, left, front and rear of the stocks so that the samples may adequately represent the packages in the lot.
+4. Where, for the determination of the net quantity of any commodity contained in a package it is necessary to take samples fonm the place where the package is being filled such samples shall be selected from among the package which have already been filled, or in the alternatively, the requisite nurTt>er of empty containers may be taken over and each of them shall be adequately marked for proper identification and the tare weight of each container shall be accurately noted and thereafter the marked containers shall be introduced at random in the packing process so that, after the paci<ages are filled in may be possible to determine the net quantity
+Explanation: In this schedule 'sample size' means the umber of packages to be selected as sample.
+THE SIXTH SCHEDULE (See Rule 19) Determination of the Net Quantity of Commodities contained in Packages Part-I - Equipment 1, Equlpments required- (1) The Director, Controller or any Legal Metrology Officer authorized by or under the Act, to detenmine the net quantlty; of commodity contained in any package, shall be provided by the concerned Government with adequate equipments and facilities to cany out his work to the required degree of accuracy in an Expedient and efficient manner. 900 G1/11-11 78 THE GAZEITE OF INDIA: EXTRAORDINARY PART II-SE
+(2) The equipments, referred to in sub-paragraph (1), shall ordinarily consist of working standard weights and balances, or any other weight or measure declared by the Director to be suitable for determining the net quantity contained in the concerned package.
+(3) The Director, Controller or any Legal Metrology Officer shall, before determining the net quantity contained in any package, ensure that the working standards and other equipments are functioning properly.
 
 ## Provision 32A
 
@@ -93,77 +276,4 @@ NOTIFICATION New Delhi, the 7th September, 2016 G.S.R. 858(E).—In exercise of 
 1. 100 to 500 50 0.379 3
 2. 501 to 3200 80 0.295 5
 3. More than 3200 125 0.234 7”.
-15. In the said rules, in the Sixth Schedule, in Part-II, after item no 7, the following items shall be inserted, namely:-“8. Determination of mean or average net quantity or net volume.-After determining the individual values of net quantity or net volume or length or number of the commodity contained in the package, as per the procedure outlined in item numbers 3 to 6 of this Part, the mean or average value shall be calculated by summing up the individual values (x ) and dividing it by the number of sample packages (n) taken for testing, by the formula-Average Net value ( ) = ∑ x n.
-9. Determination of Standard deviation of values.-The standard deviation (σ) of individual values x is determined by the formula -σ=; where, x = individual values of net quantity or net volume or length or number, = average or mean value of net quantity or net volume or length or number.
-
-## Provision 10
-
-10. Corrected average net quantity or net volume.-The corrected average net quantity X is determined from the value of average net quantity by using the formula – X = + (σ x C), where C is the correction factor.”.
-16. In the said rules, in the Seventh Schedule,-
-(a) in Form A, in row B, relating to the commodity Classification, for the existing entries in column (2), the following entries in column (2) the following entries be substituted, namely:-“Lot size: Sample size: Maximum permissible error (g)”
-(b) in Form B, in row B relating to the commodity Classification, for the existing entries in column (2), the following entries be substituted, namely:-“Lot size: Sample size: Maximum permissible error” F. No. WM-10(4)/2016 P. V. RAMA SASTRY Jt. Secy. Note:- The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), vide number G.S.R.202(E), dated the 7th March, 2011 and last amended, vide, notification number G.S.R. 858 (E), dated the 7th September, 2016. ubZ fnYyh 7 uoEcj 2017 GI/ ( )
-MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION (Department of Consumer Affairs)
-CORRIGENDUM New Delhi, the 7th November, 2017 G.S.R. 1373(E).—In the notification of the Government of India in the Ministry of Consumer Affairs, Food and Public Distribution (Department of Consumer Affairs) number G.S.R. 629(E), dated the 23rd June, 2017, published in the Gazette of India, Extraordinary, Part-II, Section 3, Sub-section (i), dated the 23rd June, 2017, relating to the Legal Metrology (Packaged Commodities) Amendment, Rules, 2017,—
-(i) at page 11, line 33, in the Table-I, in column (3), for “1.5” read “2.0”;
-(ii) at page 12,—
-(a) line 26, for “(i)” read “(ii)”;
-(b) line 29, for “clause (c)” read “clause (nnn) and clause (r), respectively,”. F. No. WM-10(4)/2016 P. V. RAMA SASTRY, Jt. Secy. GI/ ( )
-MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION (Department of Consumer Affairs)
-NOTIFICATION New Delhi, the 2nd November, 2021 G.S.R. 779(E).––In exercise of the powers conferred by sub-section (1) read with clause (j) and (q) of sub-section (2) of section 52 of the Legal Metrology Act 2009, (1 of 2010), the Central Government hereby makes the following rules further to amend the Legal Metrology (Packaged Commodities) Rules, 2011, namely:–
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 52]]
-
-## Provision 5
-
-5. In the said rules, in rule 6, in sub-rule (1),––
-(i) in clause (d), the words, ―or pre-packed or imported‖ shall be omitted;
-(ii) in clause (e), for the words commencing with ―and the price in rupees and paisa‖, and ending with ―(d) MRP Rs. ₹ xx.xx(inclusive of all taxes):‖, the words ―in Indian currency:‖ shall be substituted;
-(iii) after sub-rule (10), the following sub-rule shall be inserted, namely:–– ―(11) The unit sale price shall be declared as–
-(i) ―Rs.__ per g‖ for pre-packaged commodities with net quantity of commodity less than one kilogram;
-(ii) ―Rs.__ per kg‖ for pre-packaged commodities with net quantity of commodity more or equal to one kilogram;
-(iii) ―Rs.__ per cm‖ for pre-packaged commodities with net length of the commodity less than one meter;
-(iv) ―Rs.__ per meter‖ for pre-packaged commodities with net length of the commodity more or equal to one meter;
-(v) ―Rs.__ per number‖;
-(vi) ―Rs.__ per ml‖ for pre-packaged commodities with net volume of the commodity less than one litre;
-(vii) ―Rs.__ per litre‖ for pre-packaged commodities with net volume of the commodity more or equal to one litre.‖.
-
-## Provision 6
-
-6. In the said rules, in rule 13, in sub-rule (5), for clause (ii), the following clause shall be substituted, namely:– ― (ii) for items sold by number, the number or unit or piece or pair or set or such other word which represents the quantity in the package shall be mentioned.‖.
-
-## Provision 7
-
-7. In the said rules, in rule 18,–
-(i) in sub-rule (2A), for the words, brackets, letters and figures, ―clause (nnn) and clause (r), respectively of sub-section (1) of section 2 of the Consumer Protection Act, 1986 (68 of 1986)‖, the words, brackets, letters and figures ―clause (41) and (47) of section 2 of the Consumer Protection Act, 2019 (35 of 2019)‖ shall be substituted;
-(ii) in sub-rule (7), for the words, brackets and letters, ―Value Added Tax (VAT) or Turn Over Tax (TOT)‖, the words, ―Goods and Service Tax‖ shall be substituted. F. No. I-10/22/2021 ANUPAM MISHRA, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i) vide G.S.R. number 202 (E). dated the 7th March, 2011 and last amended vide notification number G.S.R. 629 (E). dated the 23rd June, 2017. GI/ ( )
-MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION (Department of Consumer Affairs)
-NOTIFICATION New Delhi, the 28th March, 2022 G.S.R. 226(E).—In exercise of the powers conferred by sub-sections (1),read with clauses (j) and
-(q) of sub-section (2), of section 52 of the Legal Metrology Act, 2009 (1 of 2010), the Central Government hereby makes the following rules further to amend the Legal Metrology (Packaged Commodities) Rules, 2011, namely:-
-1. (1) These rules may be called the Legal Metrology (Packaged Commodities) Amendment Rules, 2022.
-(2) They shall come into force on the 1st day of October, 2022.
-2. In the Legal Metrology (Packaged Commodities) Rules, 2011 (hereinafter referred to as the said rules), in rule 1, in sub-rule (2), for the figures, letters and words “1st day of April, 2022”, the figures, letters and words “1st Day of October, 2022” shall be substituted.
-3. In the said rules, in rule 6,for sub-rule (11), the following sub-rule shall be substituted, namely:-“(11) The unit sale price in rupees, rounded off to the nearest two decimal place, shall be declared on every pre-packaged commodities in the following manner, namely:-
-(i) per gram where net quantity is less than one kilogram and per kilogram where net quantity is more than one kilogram;
-(ii) per centimeter where net length is less than one metre and per metre where net length is more than one metre;
-(iii) per mililitre where net volume is less than one litre and per litre where net volume is more than one litre;
-(iv) per number or unit if any item is sold by number or unit:
-Provided that for packages containing alcoholic beverages or spirituous liquor, the State Excise Laws and the rules made thereunder shall be applicable within the State in which it is manufactured.
-Provided further that declaration of unit sale price is not required for the pre-packaged commodities in which retail sale price is equal to the unit sale price.”
-4. In the said rules, in rule 33, sub-rule (2) shall be omitted.
-5. In the said rules, THE SECOND SCHEDULE shall be omitted.
-6. No prosecution shall be initiated against the manufacturer or packer or importer of pre packaged commodities for making declaration with effect from the 1st April, 2022 in accordance with Legal Metrology (Packaged Commodities) Rules, 2011, as amended by the Legal Metrology (Packaged Commodities) Amendment Rules, 2021 published vide number G.S.R. 779 (E), dated the 2nd November, 2021. F. No. WM-10/22/2021 ANUPAM MISHRA, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i) vide G.S.R. number 202 (E). dated the 7th March, 2011 and last amended vide notification number G.S.R. 779 (E). dated the 2nd November, 2021. GI/ ( )
-MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION
-NOTIFICATION
-(a) in sub-rule (1),-
-(i) in clause (a), before Explanation I, the following proviso shall be inserted, namely:-“Provided that in the case of an electronic product which is manufactured or packed or imported after the 15th July, 2022, the package of such product shall, for a period of one year from such date, declare the name of the manufacturer or packer or importer, as the case may be, on the package itself and such declaration shall also inform the consumers to scan the QR code for the address and other related information,in case such information is declared through the QR Code and not declared on the package itself;’
-(ii) in clause (b), the following proviso shall be inserted, namely:-“Provided that in the case of an electronic product which is manufactured or packed or imported after the 15th July, 2022, the package of such product shall, for a period of one year from such date, inform the consumers to scan the QR code for the common or generic name of the commodity and where such package contains more than one product, then for the name and number or quantity of each product, in case such information is declared through the QR Code and not declared on the package itself”;
-(iii) in clause (f), the following proviso shall be inserted, namely:-“Provided that in the case of an electronic product which is manufactured or packed or imported after the 15th July, 2022, the package of such product shall, for a period of one year from such date, inform the consumers to scan the QR code for the size and dimension of the commodity, in case such information is declared through the QR Code and not declared on the package itself”;
-(b) in sub-rule (2), the following proviso shall be inserted, namely:-“Provided that in the case of electronic product, which are manufactured or packed or imported after the 15th July, 2022, the package of such product shall, for a period of one year from such date, declare the telephone number and e-mail address, on the package itself and such declaration shall also inform the consumers to scan the QR code for other related information in case such information is declared through the QR Code and not declared on the package itself.”. F. No. I-12/21/2020-W&M ANUPAM MISHRA, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i) vide G.S.R. number 202 (E), dated the 7th March, 2011 and was last amended vide notification number G.S.R. 226 (E), dated the 28th March, 2022. S M U A R H E A N D D A E S R A M ' UR EN DER
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 52]]
-- [[Provisions/central/2019-the-consumer-protection-act-ecbc1e17f6-08a3ee96cacd#Provision 2]]
 

@@ -58,13 +58,6 @@ Explanation.—Where the personal law of an employee permits the adoption by him
 (r) “superannuation”, in relation to an employee, means the attainment by the employee of such age as is fixed in the contract or conditions of service as the age on the attainment of which the employee shall vacate the employment;
 (s) “wages” means all emoluments which are earned by an employee while on duty or on leave in accordance with the terms and conditions of his employment and which are paid or are payable to him in cash and includes dearness allowance but does not include any bonus, commission, house rent allowance, overtime wages and any other allowance.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 3]]
-- [[Provisions/central/1948-the-oilfields-regulation-and-development-act-5aed4dc36e-28307dc8b031#Provision 3]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 2A
 
 2A. Continuous service.—For the purposes of this Act,—
@@ -119,10 +112,6 @@ Provided that different dates may be appointed for different establishments or c
 (5) Where an employer fails to make any payment by way of premium to the insurance referred to in sub-section (1) or by way of contribution to an approved gratuity fund referred to in sub-section (2), he shall be liable to pay the amount of gratuity due under this Act (including interest, if any, for delayed payments) forthwith to the controlling authority.
 (6) Whoever contravenes the provisions of sub-section (5) shall be punishable with fine which may extend to ten thousand rupees and in the case of a continuing offence with a further fine which may extend to one thousand rupees for each day during which the offence continues.
 Explanation.—In this section “approved gratuity fund” shall have the same meaning as in clause (5) of section 2 of the Income-tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 5
 

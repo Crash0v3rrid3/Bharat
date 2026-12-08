@@ -70,10 +70,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 INTERCONNECTION
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 3]]
-
 ## Provision 3
 
 3. General obligations of broadcasters.— (1) No broadcaster shall engage in any practice or activity or enter into any understanding or arrangement including exclusive contracts with any distributor of television channels that prevents any other distributor of television channels from obtaining signals of television channel of such broadcaster for distribution.

@@ -176,10 +176,6 @@ Provided that the declaration is furnished within the prescribed time or within 
 (8) The provisions of sub-sections (6) and (7) shall not apply to any sale of goods made in the course of inter-State trade or commerce unless the dealer selling such goods furnishes to the prescribed authority referred to in sub-section (4) a declaration in the prescribed manner on the prescribed form obtained from the authority specified by the Central Government under sub-section (6) duly filled in and signed by the registered dealer to whom such goods are sold.
 Explanation.--For the purposes of sub-section (6), the expression “special economic zone” has the meaning assigned to it in clause (iii) to Explanation 2 to the proviso to section 3 of the Central Excise Act, 1944 (1 of 1944).
 
-**Citation candidates**
-
-- [[Statutes/central/1944-the-central-excise-act-3ca5262933-52a3d86a0a74]]
-
 ## Provision 8A
 
 8A. Determination of turnover.—(1) In determining the turnover of a dealer for the purposes of this Act, the following deductions shall be made from the aggregate of the sale prices, namely:—

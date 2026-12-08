@@ -156,10 +156,6 @@ Provided that the Central Government may, on a request being made to it by the E
 (d) accept deposits repayable after the expiry of a period which shall not be less than twelve months from the date of the making of the deposit on such terms as may generally or specially be approved by the Reserve Bank.
 (2) The Central Government may, on a request being made to it by the Exim Bank, guarantee the bonds and debentures issued by that Bank as to the repayment of principal and the payment of interest at such rate as may be fixed by that Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 46C]]
-
 ## Provision 13
 
 13. Loans in foreign currency.—Notwithstanding anything contained in the Foreign Exchange Regulation Act, 1973 (46 of 1973) or in any other law for the time being in force relating to foreign exchange, the Exim Bank may, for the purpose of granting loans and advances under this Act, borrow, with the previous consent of the Central Government, foreign currency from any foreign State or from any bank or financial institution in any foreign country or otherwise.
@@ -278,10 +274,6 @@ MISCELLANEOUS
 Explanation.—For the purpose of this sub-section, the expression “credit information” shall have the same meaning as in clause (c) of section 45A of the Reserve Bank of India Act, 1934 (2 of 1934), subject to the modification that “banking company” referred to therein shall mean the Development Bank, any scheduled bank or other financial institution as aforesaid.
 (3) Every director, member of a committee, auditor or officer or other employee of the Exim Bank or of the Development Bank whose services are utilised by the Exim Bank under the provisions of this Act, shall, before entering upon his duties, make a declaration of fidelity and secrecy in the form set out in the First Schedule.
 (4) Nothing contained in this section shall apply to the credit information disclosed under the Credit Information Companies (Regulation) Act, 2005.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
 
 ## Provision 31
 

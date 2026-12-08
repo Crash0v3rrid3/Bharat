@@ -11,6 +11,119 @@ Original: [[Statutes/central/1997-the-high-court-legal-services-committee-regula
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions. -- In these regulations, unless the context otherwise requires:
+(a) “Act” means The legal services Authorities Act 1987:
+(b) “Aided person” means a person to whom legal aid, legal advice or legal services has been provided in any form;
+(c) “Chief Justice” means the Chief Justice of the High Court;
+(d) “Chairman” means the chairman of the high court legal service committee
+(e) “Committee” means the high court legal service committee;
+(f) “Central Authority” means the national legal services authority constituted under section 3;
+(g) “High Court” means the high court of Judicature at Allahabad;
+(h) “Legal Service” includes rendering of any service in the conduct of any case or other legal proceeding before any Court or other authority or Tribunal and the giving of advice on any legal matter;
+(i) “Lok Adalat” means a Lok Adalat organised under chapterVI of the Act;
+(j) “Member” means a member of the committee;
+(k) “Rules” means the Uttar Pradesh state legal services authority rules1996;
+(l) “Secretary” means the secretary of High Court legal services committee;
+(m) “Section” means a section of the Act;
+(n) “State Authority” means Uttar Pradesh state legal services authority constituted under section 6;
+CHAPTER II Members. Functions, Secretary and Funds of the committee
+
+## Provision 3
+
+3. Members of the high court legal services committee.--(1) The Committee shall consist of the following ex-officio members:
+(a) a sitting judge of the High Court … Chairman nominated by the Chief Justice
+(b) Senior most Chief Standing Counsel of the... Member State Government at Allahabad
+(c) Senior most Chief Standing Counsel of the.... Member State Government at Lucknow
+(d) President of the High Court bar … Member association at Allahabad
+(e) President of the Advocates Association of … Member the High Court at Allahabad
+(f) President of the Avadh Bar Association at … Member Lucknow
+(g) Registrar of the High Court … Member
+(h) Additional Registrar of the High Court at … Member Lucknow
+(2) The Chief justice may nominate other members not exceeding nine, from amongst persons possessing the experience and qualifications specified in sub regulation (3)
+(3) A person shall not be qualified for nomination as a member unless he is:
+(a) an eminent social worker who is engaged in the upliftment of the weaker sections of the society including Scheduled castes Scheduled Tribes, women, children rural and urban labour;
+(b) an eminent person in the field of law or public administration; or
+(c) person of repute who is especially interested in the implementation of the legal services schemes.
+
+## Provision 4
+
+4. Term of Office and other conditions of the members.- (1) The term of the office of the members nominated under sub-regulation (2) of Regulation 3 shall be two years and such members shall be eligible for re-nomination.
+(2) A member nominated under sub-regulation (2) of Regulation 3 may be removed by the Chief Justice, if he:
+(a) fails without sufficient cause to attend three consecutive meetings of the Committee;
+(b) has been adjudged an insolvent;
+(c) has been convicted of an offence which in the opinion of the Chief Justice involves moral turpitude;
+(d) has become physically or mentally incapable of acting as a member; or
+(e) has, in the opinion of the Chief Justice, so abused his position as to render his continuance as member prejudicial to the public interest:
+Provided that no member shall be removed from the Committee under clauses
+(a), (d) or (e) without affording him an opportunity of being heard.
+(3) A member may, by writing under his hand addressed to the Chief, resign from the membership of the Committee and the resignation shall take effect from the date on which it is accepted by the Chief Justice.
+(4) If any member nominated under sub-regulation (2) of Regulation 3 ceases to be a member for any reason, the vacancy shall be filled up in the manner provided in these regulations for the residue of the term of the person in whose place he is nominated.
+(5) All non-official members nominated under sub-regulation (2) of Regulation 3 shall be entitled to payment of such travelling allowance and daily allowance in respect of journeys performed in connection with the work of the Committee at the rates as admissible to Group 'A' officer of the State Government.
+
+## Provision 5
+
+5. Functions of the Committee.- (1) It shall be the duty of the Committee to give effect to such policies, programmes and schemes of Legal Aid, Legal Advice and Legal Services as may be formulated and required by the Central Authority and the State Authority.
+(2) The Committee shall perform all or any of the functions, namely:
+(a) provide Legal Aid, Legal Advice and Legal Services to persons who are eligible for the purpose under the Act or the Rules;
+(b) organise and conduct Lok Adalats for High Court cases; and
+(c) encourage settlement of cases by way of negotiations, arbitration and conciliation.
+
+## Provision 5A
+
+5A. Constitution of sub-committee.- (1) The Committee may constitute a sub-committee for Lucknow Bench of the High Court for efficient performance of its functions.
+(2) The sub-committee shall consist of such members of the Committee as may be decided by the Chiarman.
+(3) The sub-committee shall perform such functions of the Committee as may be entrusted to it by the Committee, from time to time.
+(4) An officer of the High Court, Lucknow Bench, Lucknow, not below the rank of Joint Registrar, belonging to the Uttar Pradesh Higher Judicial Service, may be appointed by the Chairman to work as Secretary of the sub-committee in addition to his duties as such officer of the High Court he may be paid honorarium of the Rupees One thousand per month for the performance of the functions and discharge of the duties as Secretary of the sub-committee.
+
+## Provision 6
+
+6. Secretary of the Committee.- (1) An officer of the High Court, not below the rank of the Joint Registrar, belonging to the Uttar Pradesh Higher Judicial Service, may be appointed by the Chief Justice to work as Secretary of the Committee in addition to his duties as such officer of the High Court. He may be paid honorarium of Rs. 1,000 per month for the performance of the functions and discharge of the duties as Secretary.
+(2) The Secretary of the Committee shall be the principal officer of the Committee and shall:
+(a) be the custodian of all the assets, accounts, records and funds of the Committee and shall work under the supervision and direction of the Chairman;
+(b) maintain or cause to be maintained true and proper accounts of receipts and disbursements of the funds of the Committee in such form and in such manner as may be specified by the State Authority.
+(c) Exercise such powers and perform such functions and discharge such duties as may be assigned to him by the Chairman; and
+(d) Perform all other acts as may be expedient and necessary for efficient and proper performance of functions and discharge duties of the Committee.
+
+## Provision 7
+
+7. Transaction of business of the Committee.- (1) The Committee shall ordinarily meet once in every three months, on such date and at such place as may be fixed by the Secretary with the prior approval of the Chairman.
+(2) (a) All policy and other important matters shall be brought before the Committee for consideration and decision;
+(b) Any specific matter or matters as may be desired or required by the Committee, generally or otherwise, to be placed before it, shall be brought before the Committee for its consideration and decision;
+(c) A meeting of the Committee shall be presided over by the Chairman;
+(d) The Quorum for a meeting shall be seven members including the Chairman;
+(e) For every meeting of the Committee, at least two weeks’ notice shall be given to the members to attend the meeting; however, an emergent meeting may be convened by the Secretary, in accordance with the directions of the Chairman, on short notice;
+(f) In respect of emergent matters, the Chairman may exercise the powers and perform the functions and discharge the duties of the Committee. All such matters shall, however, be placed before the Committee for its information and approval.
+(3) One or more persons, who are engaged or interested in the upliftment of the weaker sections of the society who are considered suitable by the Chairman may be invited for any meeting in order to seek their views, co-operation and help. Such persons shall have no right to vote at such meeting.
+(4) The Committee shall regulate its own procedure.
+(5) All questions at the meetings of the Committee shall be decided by a majority of the members present and voting and in case of tie, the person presiding over the meeting shall have a second or casting vote.
+(6) The minutes of the proceedings of each meeting shall be truly and faithfully maintained by the Secretary. A copy of the minutes shall, as soon as may be after the meeting, be forwarded to the Chief Justice and the State Authority.
+
+## Provision 8
+
+8. Funds, Accounts and Audit of the Committee.- (1) The funds of the Committee shall consist of the following, namely:-
+(a) all sums of money paid or any grants made by the State Authority to the Committee for the purposes of the Act;
+(b) any grants or donations that may be made to the Committee by any person, under intimation to the State Authority, for the purposes of the Act;
+(c) any other amount received by the Committee under the orders of any Court or from any other source.
+(2) The funds of the Committee shall be maintained in a Scheduled Bank approved by the Committee. The Secretary shall operate the Bank accounts of the Committee in accordance with the directions of the Chairman.
+(3) All expenditure on Legal Aid, Legal Advice or other Legal Services, as also expenditure necessary for carrying out the various functions of the Committee shall be met out of the funds of the Committee.
+(4) The accounts of the Committee shall be maintained properly and in such manner as may be required by the Central or State Authority and shall in this regard be subject to the provisions of Section 18.
+CHAPTER III Legal Services
+
+## Provision 9
+
+9. Criteria for giving Legal Services.- (1) Legal Aid, Legal Advice or other Legal Services may be provided by the Committee in matters before the High Court or Central Administrative Tribunal at Allahabad and Lucknow and Board of Revenue at Allahabad and Lucknow or any other Authority constituted under any Law, other than District Courts to exercise judicial or quasi-judicial functions at Allahabad.
+(2) A person shall be entitled to legal Aid, Legal advice and other legal services if that person is:-
+(a) Member of a Scheduled Caste or Scheduled Tribe; or
+(b) victim of trafficking in human beings or beggar as referred to in article 23 of the Constitution of India or
+(c) a women or a child; or
+(d) a mentally ill or otherwise disabled person;or
+(e) a person under circumstances of underserved want, such as being Victim of a mass disaster, ethnic violence, cast atrocity, flood, drought, earthquake or industrial disaster; or
+(f) an industrial workman; or
+(g) in custody, including custody in a protective home within the meaning of clause (g) of Section 2 of the Immoral traffic ( Prevention) Act, 1956 or in a Juvenile Home within the meaning of clause (1) of Section 2 of the Juvenile Justice Act, 1986, or in a psychiatric Hospital or Psychiatric Nursing Home within the meaning of clause (g) of Section 2 of the Mental Health Act, 1987; or
+(h) In receipt of annual income from all sources up to rupees twelve thousand or other higher amount, as may be fixed, from time to time, under Rule 16 of the Rules.
+
 ## Provision 10
 
 10. Refusal to provide Legal Aid, Legal Advice or Legal Services. – (1) Legal Aid, Legal Advice or other Legal Services may be refused:-
@@ -34,6 +147,9 @@ Provided that payment of Court-fees process-fee and other expenses shall be allo
 
 12. Application for Legal Services. – (1) Any person requiring Legal Aid, Legal Advice or Legal Services may make an application addressed to the Secretary of the Committee.
 (2) The Committee shall maintain a register of application wherein in all applications for Legal Aid, Legal advice or Legal Services shall be entered and registered and the action taken on such applications shall be noted against the entry relating to each such application.
+
+## Provision 13
+
 13. Disposal of Applications. - (1) on receipt of an application for legal aid, legal advice or legal services the secretary shall scrutinise the application to satisfy himself that the same is in order as regards eligibility and other requirements of the rules and regulations and wherever warranted the applicant may be required to submit further information as may be necessary.
 (2) The Secretary shall consider the application and pass necessary order for granting or refusing to provide Legal Aid, Legal Advice or other Legal Service.
 Provided that where it is proposed to disallow the application, reasons for so doing shall be duly recorded in the register of applications maintained in the Committee:
@@ -49,6 +165,9 @@ Provided that order of the Chairman shall be obtained before an application is d
 
 15. Certificate of eligibility. – (1)Where an application for Legal Aid, Legal Advice or Legal Services is allowed, a certificate of eligibility shall be issued in favour of the applicant entitling him to Legal Aid, Legal Advice or Legal Services in respect of a proceeding.
 (2) The certificate of eligibility shall stand cancelled if the Legal Aid, Legal Advice or Legal Services is withdrawn and in every such case the advocate to whom the case of the person concerned is assigned, as also the court or judicial or quasi Judicial Authority before which the case is pending, shall be informed accordingly in writing.
+
+## Provision 16
+
 16. Cancellation of certificate of eligibility. - (1) The Committee may either on its own motion or otherwise cancel the certificate of eligibility granted under Regulation 15 in the following circumstances, namely:-
 (a) in the event of being found that the certificate of eligibility was obtained by the aided person by misrepresentation or fraud;
 (b) In the event of any material change in the circumstances of the aided person;

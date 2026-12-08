@@ -73,12 +73,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 AUTHORITIES TO BE APPOINTED OR CONSTITUTED UNDER THE ACT
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 2]]
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 20]]
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of Director and other officers.—(1) The Central Government may, for the purposes of this Act, appoint,—

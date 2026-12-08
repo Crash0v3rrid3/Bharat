@@ -57,12 +57,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ha) “State Co-operative Bank” has the same meaning as in the National Bank for Agriculture and Rural Development Act, 1981 (61 of 1981);
 (i) “year” means the financial year.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Statutes/central/1962-the-warehousing-corporations-act-3450dcb7cf-f50ab8328600]]
-
 ## Provision 2A
 
 2A. Construction of references to any law not in force or any functionary not existence in the State of Jammu and Kashmir*.—Omitted by the Jammu and Kashmir Reorganization (Adaptation of Central Laws) Order, 2020, vide notification No. S.O. 1123(E) dated (18-3-2020) and Vide Union Territory of Ladakh Reorganisation (Adaptation of Central Laws) Order, 2020, notification No. S.O. 3774(E), dated (23-10-2020).

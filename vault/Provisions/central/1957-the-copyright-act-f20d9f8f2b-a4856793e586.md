@@ -133,10 +133,6 @@ CHAPTER II COPYRIGHT OFFICE AND Appellate BOARD
 
 11. Appellate Board.—(1) The Appellate Board established under section 83 of the Trade Marks Act, 1999 (47 of 1999) shall, on and from the commencement of Part XIV of Chapter VI of the Finance Act, 2017, be the Appellate Board for the purposes of this Act and the said Appellate Board shall exercise the jurisdiction, powers and authority conferred on it by or under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 83]]
-
 ## Provision 12
 
 12. Powers and procedure of Appellate Board.—(1) The Appellate Board shall, subject to any rules that may be made under this Act, have power to regulate its own procedure, including the fixing of places and times of its sittings:
@@ -149,10 +145,6 @@ Provided that, if the Chairman is of opinion that any matter of importance is re
 (7) The Appellate Board shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (2 of 1974) and all proceedings before the Board shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of 1860).
 CHAPTER III
 COPYRIGHT
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 13
 
@@ -630,10 +622,6 @@ REGISTRATION OF COPYRIGHT
 Provided that in respect of an artistic work which is used or is capable of being used in relation to any goods or services, the application shall include a statement to that effect and shall be accompanied by a certificate from the Registrar of Trade Marks referred to in section 3 of the Trade Marks Act, 1999 (47 of 1999), to the effect that no trade mark identical with or deceptively similar to such artistic work has been registered under that Act in the name of, or that no application has been made under that Act for such registration by, any person other than the applicant.
 (2) On receipt of an application in respect of any work under sub-section (1), the Registrar of Copyrights may, after holding such inquiry as he may deem fit, enter the particulars of the work in the Register of Copyrights.
 
-**Citation candidates**
-
-- [[Provisions/central/1999-the-trade-marks-act-08b2744fe9-3c51cc90606f#Provision 3]]
-
 ## Provision 46
 
 46. Indexes.—There shall be also kept at the Copyright Office such indexes of the Register of Copyrights as may be prescribed.
@@ -752,10 +740,6 @@ Explanation.—For the purposes of this sub-clause, “any organisation” inclu
 (zc) the importation of copies of any literary or artistic work, such as labels, company logos or promotional or explanatory material, that is purely incidental to other goods or products being lawfully.
 (2) The provisions of sub-section (1) shall apply to the doing of any act in relation to the translation of a literary, dramatic or musical work or the adaptation of a literary, dramatic, musical or artistic work as they apply in relation to the work itself.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 12A]]
-
 ## Provision 52A
 
 52A. Particulars to be included in records and video Films.—(1) No person shall publish a sound recording in respect of any work unless the following particulars are displayed on the sound recording and on any container thereof, namely:—
@@ -833,10 +817,6 @@ Provided that the owner of the copyright shall not be entitled to any remedy in 
 (a) obtain an injunction against the continuance of such threats; and
 (b) recover such damages, if any, as he has sustained by reason of such threats:
 Provided that this section does not apply if the person making such threats, with due diligence, commences and prosecutes an action for infringement of the copyright claimed by him.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 34]]
 
 ## Provision 61
 

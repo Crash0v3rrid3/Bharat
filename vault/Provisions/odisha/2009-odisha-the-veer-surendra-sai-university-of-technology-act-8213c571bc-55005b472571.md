@@ -482,5 +482,4 @@ Provided that no such order shall be made under this section after the expiry of
 **Citation candidates**
 
 - [[Provisions/odisha/2009-odisha-the-veer-surendra-sai-university-of-technology-act-8213c571bc-55005b472571#Provision 3]]
-- [[Statutes/odisha/2002-odisha-the-biju-patnaik-university-of-technology-act-e9c39acd07-f81bef9c0538]]
 

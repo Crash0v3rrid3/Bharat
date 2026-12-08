@@ -17,6 +17,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) "Calcutta" means the town of Calcutta as defined in section 3 of the Calcutta Police Act, 1866 a. Act together with the suburbs oif the town of of 1866. Calcutta as defined by notification under, section a. Act 1 of the Calcutta Suburban Police Act, 1866; of 1866. n. Act (cid:9) (2) "district" means a Zilla referred to in the Bengal of 1864.(cid:9) Districts Act, 1864, but does not, in the case of the district of 24,Parganas, include any area comprised in the suburbs °If the town of Calcutta n. Act (cid:9) as defined by notification under section.1 of the of 1866.(cid:9) Calcutta Suburban Police Act, 1866;
 (3) "Home Guard" means a Home Guard constituted under section 3. . The Superintendent of Police in a district or the Constitu-Commissioner of Police in Calcutta may constitute for the tion of Home district or Calcutta, as the case may be, a body to be called Guards. the Home Guard, the members of which shall discharge such functions in relation to the protection. of persons, the security of property or the public safety as may be assigned to them in accordance with the provisions of this Act and the rules made thereunder. Pris4--Indian, 12 nP.; English, 3d. 2(cid:9) The West Bengal Home Guards Act, 1962. (Sections 4-9.)
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
+
 ## Provision 4
 
 4. Appoint- ment of members.—The Superintendent of Police in a district or the Commissioner of Police in Calcutta may appoint as members of the Home Guard so many persons, who are fit and willing to serve as such, as he is authorised by the State Government 'to appoint and may appoint any such member to any office oif command in the Home Guard.

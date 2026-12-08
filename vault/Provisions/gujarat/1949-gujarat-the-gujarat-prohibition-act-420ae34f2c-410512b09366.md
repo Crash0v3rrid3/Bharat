@@ -421,10 +421,6 @@ Provided that every licence, permit, pass or authorization shall be granted only
 (2) Where a licence, permit, pass or authorization held by any person is can-celled under sub-section (1), the authority aforesaid may cancel any other licence, permit, pass or authorization granted or deemed to have been granted to such persons under this Act.
 (3) Notwithstanding anything contained in this section, the State Government may, for reason to be recorded in writing, suspend or cancel any licence, permit, pass or authorization.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 112]]
-
 ## Provision 55
 
 55. Holder of licences, etc. not entitled to compen- sation or refund of fee for cancel- lation or suspension thereof.—No holder of a licence, permit, pass or authorization shall be entitled to any compensation for the cancellation or suspension of the licence, permit, pass or authoriza-tion under section 54 nor to a refund of any fee or deposit made in respect thereof.
@@ -876,10 +872,6 @@ Explanation.—For the purposes of sub-section (4), the reference to the Public 
 116B. Where in any trial for any offence of unlawful possession of liquor under this Act, it is proved that the accused person was in the possession of any sealed bottle bearing the original label indicating the name of any known brand of spirits, such as whisky, brandy, rum, gin, club cup, liqueurs, miik punch, or of wines such as champagne, moselle, burgundy, chianti, white wines, clarets, hocks, riesling, meceira, ginger-wine, port type, port vermouth, sherry wincarnis, vibrona, manola, buckfast, tonic-wine or of fermented liquors such as ale, beer, milk-stout (porter), cidar, and the name of its manufac-turer it shall be presumed that the accused person was in possession of liquor.
 116C. It shall be the duty of the Prohibition Officer or the Police Officer who has seized any liquor to forward immediately without any loss of time the sample of the same to the Forensic Science Laboratory of the State for detailed analysis report.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 74]]
-
 ## Provision 117
 
 117. Investiga- tions, arrests searches, etc., how to be made.—Save as otherwise expressly provided in this Act, all investigations, arrests, detentions in custody and searches shall be made in accordance with the provisions of the V of. Code of Criminal Procedure, 1898:
@@ -1030,10 +1022,6 @@ Explanation. — For the purposes of this section “inhabitants” shall includ
 (2) If a riot or unlawful assembly is imminent, or takes place, it shall be lawful for any Executive Magistrate or Police Officer who is present to direct that such place shall be closed and kept closed for such period as he thinks fit, and in the absence of any Executive Magistrate or Police Officei the person referred to in sub-section (1) shall himself close such place.
 (3) Any order given under this section shall be final.
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1951-daman-and-diu-the-bombay-police-act-d7939e2ec7-eda0ba018edf]]
-
 ## Provision 143
 
 143. Power of State Government to make rules.—(1) The State Government may make rules for the purpose of carrying’ out the provisions of this Act or any other law for the time being in force relating to excise revenues.
@@ -1130,4 +1118,8 @@ SCHEDULE II—(contd.) Year No. Short title Extent of Amendments 1 2 3 4 1902 IV
 (a) in sub-section (2), for the words and figures “under the Bombay Abkari Act, 1878, or the Opium Act, 1878” the words and figures “ under the Bombay Prohibition Act, 1949” shall be substituted;
 (b) in sub-section (2-A), for clauses
 (ii) and (iii), the following clause shall be substituted, namely:— “ (ii) section 65 or 68 of the Bombay Prohibition Act, 1949”.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-maharashtra/835ad497b8ddae98-1c2c31edbe2c]]
 

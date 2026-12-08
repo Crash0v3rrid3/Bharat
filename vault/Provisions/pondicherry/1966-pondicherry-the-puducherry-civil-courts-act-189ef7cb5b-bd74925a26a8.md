@@ -23,6 +23,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) “Government” means the Administrator appointed by the President under article 239 of the Constitution;
 (b) “High Court” means the High Court at Madras;
 (c) “Union territory” means the Union territory of Puducherry.
+
+## Provision 3
+
 3. Courts and their number and jurisdiction. -- (1) There shall be the following Courts in the Union territory *…, namely: -*(a) the Courts of the District Judge, (b) the Subordinate Judge’s Courts, and (c) the Munsif’s Courts. -:3:-
 (2) Appointments to the posts of District Judge, Sub-ordinate Judge and Munsif shall be made by the Government in accordance with rules made under article 309 of the Constitution:
 Provided that appointment to the post of District Judge shall be made after consultation with the High Court.
@@ -121,10 +124,6 @@ Provided that a Vacation Civil Judge appointed for Pondicherry or Karaikal regio
 (7) On the reopening of a Court of the District Judge, a Subordinate Judge’s Court or a Munsif’s Court after the annual vacations, all suits, appeals and other proceedings pending in the court of the Vacation Civil Judge which, but for this section, would have been instituted or pending in such Court of the District Judge, Subordinate Judge’s Court or Munsif’s Court, as the case may be, shall stand transferred to such Court of the District Judge, Subordinate Judge’s Court or Munsif’s Court and any decree, order or proceeding passed by the Vacation Civil Judge shall, after such transfer, be deemed to be a decree, order or proceeding passed by the court concerned.
 (8) Notwithstanding the provisions of sub-section (7), any appeal from the decree or order of the court of the Vacation Civil Judge shall, when such appeal is allowed by law, lie to the High Court. -:11:-
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 4]]
-
 ## Provision 18
 
 18. Abolition of Conseil du Contentieux Adminsratif. – (1) As from the commencement of this Act, the Court of Conseil du Contentieux Administratif shall stand abolished.
@@ -149,6 +148,9 @@ Provided that nothing in sub-section (1) or sub-section (2) shall be construed a
 ## Provision 22
 
 22. Effect on other laws. – The provisions of this Act shall have effect notwithstanding any thing inconsistent therewith contained in any other law in force in the Union territory.
+
+## Provision 23
+
 23. Power to remove difficulties. -- If any difficulty arises in giving effect to the provisions of this Act, the Government may, by order published in the Official Gazette, make such provisions as appear to it to be necessary or expedient for removing the difficulty.
 
 ## Provision 24

@@ -33,10 +33,6 @@ Explanation.—For the removal of doubts, it is hereby declared that where in re
 (f) “prescribed” means prescribed by rules made under this Act;
 (g) “producer” means a person carrying on the business of manufacturing sugar by the vacuum pan process.
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 3
 
 3. Levy Sugar Price Equalisation Fund.—(1) There shall be established a Fund, to be called the Levy Sugar Price Equalisation Fund.

@@ -198,7 +198,3 @@ Provided that copies of documents, plans and maps relating to a sanctioned schem
 (ii) Notwithstanding such repeal, any order or notification issued, any action taken under the Act, so repealed, shall be deemed to have been issued or done under the corresponding provision of this Act. D.M. JAMATIA LR & SECRETARY, LAW
 GOVERNMENT OF TRIPURA 93
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

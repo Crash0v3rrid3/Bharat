@@ -36,19 +36,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) “year” means a financial year.
 (2) Words and expressions used in this Act but not defined herein shall have the meaning assigned to them under the Bihar Value Added Tax Act, 2005 (Act 27 of 2005).
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Application of the provisions of the Bihar Value Added Tax Act, 2005 and Rules made thereunder.— Subject to other provisions of this Act and the Rules framed thereunder the 27 eb Z 2011 7 authority empowered for assessment, reassessment,collection of tax and enforce payment of tax, interest and penalty payable by a dealer under the Bihar Value Added Tax Act 2005 (Act 27 of 2005) shall do the work of assessment, reassessment, collection of tax and enforce payment of tax, interest and penalty payable under this Act and for this purpose he may exercise all or any of the powers assigned to them under the said Act and Rules made thereunder for the time being in force including the provisions relating to Tax returns, Tax assessment, Tax reassessment, escaped Tax assessment, recovery of tax, maintenance of accounts, inspection, search and seizure liability in representative character, refund, appeal, revision and reviews, appeal to the High court, compounding of offences and other miscellaneous matter and the provisions of the said Act shall, mutatis mutandis apply accordingly.
 (2) The powers conferred under sub-Section (1) shall be exercised by the authorities within such areas in respect of which authority has been conferred on them under sub-section (1) of Section 10 of the Bihar Value Added Tax Act 2005 (Act 27 of 2005).
 (3) Subject to such restrictions and conditions as may be prescribed, the Commissioner may, by order in writing, delegate any of his powers and duties under this Act to any of the officers appointed under sub-section (1) of Section 10 of the Bihar Value Added Tax Act 2005 (Act 27 of 2005).
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-bihar-value-added-tax-act-071632326b-2d66e8280cac#Provision 10]]
 
 ## Provision 4
 

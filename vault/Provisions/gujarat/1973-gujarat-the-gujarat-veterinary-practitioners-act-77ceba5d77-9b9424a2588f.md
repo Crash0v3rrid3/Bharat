@@ -240,10 +240,6 @@ Provided that the State Government may, by notification in the Official Gazette,
 25. Registesed pactitioners competent to give valid certificates or expert evidence.—(1) Notwithstanding anything contained in any law for the time being in force, any certificate required by any law to be signed or authenticated by a duly qualified veterinary practitioner shall be valid only if it has been signed or authenticated by a veterinary practitioner registered under this Act.
 (2) No person other than a veterinary practitioner registered under this Act shall be qualified to give evidence in any court of law as an expert under section 45 of the Indian Evidence Act, 1872 on any matter relating to veterinary science.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 26
 
 26. Prohibition against addition of any title, description etc., to name of any person, unless authorised to do so.—(1) No person shall add to his name any title, description, letters or abbreviations which imply that he holds a degree, diploma, licence, or certi-ficate or any other like award as his qualification to practise any system of veterinary science unless,

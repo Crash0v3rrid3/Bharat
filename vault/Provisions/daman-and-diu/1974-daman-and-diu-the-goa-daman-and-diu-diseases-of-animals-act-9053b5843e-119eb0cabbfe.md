@@ -44,10 +44,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 4. Veterinary Surgeons and Inspectors to be public servants.— Veterinary Surgeons and Inspectors appointed under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
 PART II
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 5
 
 5. Eradication of diseases in certain areas.— (1) The Government, with the object of eradicating as far as practicable any scheduled diseases, may, by notification in the Official Gazette—

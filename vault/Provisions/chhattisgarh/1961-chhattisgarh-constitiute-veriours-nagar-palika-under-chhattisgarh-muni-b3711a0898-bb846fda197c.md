@@ -42,10 +42,16 @@ SCHEDULE-2 The revised boundaries of the Nagar· Palika khairagarh is as below:-
 1. 14459 - ~ I 2. 300 ~ 360 I " ' ~
 3. (111(4111{ lt.flfllll{ 480 ~~. ~c!H HI 630 789 • "625 626 mtl~ 1~ m;p:r,r, ~ 21 ~ 2009 ( 1) (2) (3) (4) $fl4141<1. 290 ~fl-M141{1 375· 3i~l~1•I(, ~ • 346 ; l• 11191cil 522 ~ 207 ~~. ~. 189 366 I -, ~
 4. ~, 560 ~ 45~ : ~.N m1q/t{l 204
+
+## Provision 5
+
 5. ~ 447 ' ~ ~ _ililisil~c!.l: 860 . fq~lf('f~( 206 22048 ~mli~~.<14\~i•R,~.-~~.. '.;fTR,t,:w:rn~cf?.IT~~~~~3ll3W-mf mqy cfi ~ ~ 1 1<91f<:'icfil ~ Cn1" ~ mrft., ~amr.l~'~0'ffi{tll~m•ft~ffi~~~30r<3~ifuR~·'TI~W~3l~~~ m. r~ oll"fu;,.' tl) ~~-~ft~ 3lTCITTJ ~. cfil ~ c:fiilll<-t.ll if~·~~ f<:1f;.:14 ~ cfilllfw-111 ~ i '. ' Raipur, the 20th October 2009 \ NOTIFICATION · No. F. 1-21/18/2009.-In exercise of the powers conferred by Section 5 (I) (a) of Chhattisgarh Mu_nicipali ties Act, 1961 (No. 37 of 1961 ), the State Government, heretiy include the following Gram Panchayat in the boundry of Nagar Panchayat Sarangarh hereby signify their intention to constitute a Nagar Palika Sarangarh in District-Raigarh as given in the following Schedule:-. ·
 SCHEDULE-I The,varticulars of Nagar Palika Sarangarh is as under:-SI. No. Proposed Gram Panchayat Proposed Villages to be Population (Yr. 2001) to be included in Nagar included in Nagar Palika Palika Sarangarh Sarangarh (I) (2) (3) (4) \ l.. Sarangarh (Nagar Panchayat) 14459
 2. Chandai Joonadeeh 300 .. Khairha 360 ~nil~i1~ ~. ~ 21 ~ 2009 · 626 (1) \ , () (2) (3),_, (4)
 3. Ranisagar Ranisagar 480 d- Moharbhantha, Dewarpara. 630 Pratapganj 789 ~ Jhariyapara_ 290 Ghasiyapara 375 Kushalnagar, Bare_jbhantha 346 Tenganapalee 522 · Gadahabhantha 207 Barpalee 189 Buteepara, Tureepara '366
+
+## Provision 4
+
 4. Kutela Kutela 560 Bhojpur, 458 Chingareepalee t 204 ' '5. Sahaspur Sahaspur 447 Babakutee 860 ,) Vish~lpur 206 £. --/ Total 22048
 SCHEDULE-2 The revised_ boundaries of the Nagar Palika ·Sarangarh is as below:-The Boundaries of Nagar Palika Sarangarh shall include the boundaries of existing revenue Gram Panchayat Chandai, Ranisagar, Kutela, Sahaspur and Nagar Panchayat Sarangarh as weli"as the boundaries ofVi11ages which is shown in column No. 3. of Schedule 1. r Any person or any foc1I authority may submit his objection in writing to the Coll~ctor,·Di-strict-Raigarh on any official day and time withiri 30 days from the date of publication of the intention in the "Chhattisgarh Rajpatra" for the consideration of the State Government. -~-qgft,3lfcmm~. I ' f ci r ~%~y@R (~ mcfi cfcfi., 114-0. 09 /2003/20-01-03." Rcfic)%~~~- ~ : ~ ' ~30-5-2001." ( a4fii~i:(Oi ) ~U™ohl~ ~ !achlWld ~226 ~ ' ii•lclc::IF{, ~ 4 3llJ«r2009-~ 13, ~ 1931 ·MU4 Sf~ll~H ~ fqcfil:a fcrqrq, m ~, \ tj,U~l, ~ ch&-1101 ~ ~.~3Wffif2009 ( . ~V;li. 1-11/18/2009.~e'dl(-1•1~ 1 R41fcl<fit ~, 1961 ( ~ 37 ~ 1961) 'cfiT "1RI (1) (cfi) ID'U f-ffir.:.q;)ft,:n ~ mi:IT -q -afwtfcld qi{ij ~ ~ ~ ~-~ TJra"if ffl cfiT ~ Vcnc cfi«IT t":-~-1 ~ ~ q@ lfllJ ~ ~ ';fflJ ( 1). (2) (3)
 1. ~-~ (~$w.ra) 15976 2; mt!" 3751
@@ -58,8 +64,4 @@ SCHEDULE-I I The particulars of Nagar Palika Sivpur-Charcha is as under:~ SI. No
 3. Phoolpur 972
 4. Bishunpur 1070 21769
 SCHEDULE-2 The revised boundaries of the Nagar Palika Sivpur-Charcha is as below:-The Boundaries of Nagar Palika Sivpur-Charcha shall include the boundaries of existing revenue Gram Panchayat Sardi, Phoolpur, Bishunpur and Nagar Panchayat Sivpur-Charcha. Any person or any local authority may submit his objection in writing to the Collector, District-Koria, on any official day and time within 30 days from the date of publication of the intention in the..C hhattisgarh Rajpatra" for the cdnsideration of the State Government. · ' @'ffi<-l'lf t,(jGi/-lql<? -~ ';flll 'B' ~ dll~Wj.eR, . t,ra'-qgft, amrftm ~.
-
-**Citation candidates**
-
-- [[Provisions/chhattisgarh/1961-chhattisgarh-the-chhattisgarh-municipalities-act-751e72e268-442238438198#Provision 5]]
 

@@ -1001,10 +1001,6 @@ Explanation: For the purposes of this section “Dharani” means the digital pl
 (b) section 64 of the same Act shall be read as if it referred to the Municipal Council and Municipal Corporation concerned as well as the Government. 105-C. The Government may make rules not inconsistent with this Act for regulating the collection of the duty on transfer of property, the payment thereof to the Municipal Councils and Municipal Corporations concerned and the deduction of any expenses incurred by the Government in the collection thereof.
 FINANCE
 
-**Citation candidates**
-
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-
 ## Provision 106
 
 106. Definition of Municipal Fund.—(1) All the moneys received by the Municipality shall constitute a fund, which shall be called the Municipal Fund, and shall be applied and disposed of, subject to the provisions of the Act or other laws as prescribed by the Government. The Municipal fund consists of,-
@@ -1057,10 +1053,6 @@ FINANCE
 110. Audit of Accounts.—(1) The Government shall prescribe the procedure for auditing of the annual accounts of the municipal fund and the auditors shall be deemed to be ‘public servants’ within the meaning of section 21 of the Indian Penal Code, 1860.
 (2) The Municipality shall provide for pre-audit and internal audit of the regular accounts of the Municipality to the Municipal Council as per the rules prescribed under the Act.
 (3) The Government may appoint any person to carry out a special audit on specific accounts or whole of the accounts of any period relating to Municipality and submit the special audit report to the Government.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 111
 
@@ -2234,10 +2226,6 @@ MISCELLANEOUS
 
 283. Application of Term of ‘Public Servant’ to Municipal Officers, Agents and Sub-Agents. Central Act 45 of 1860.—Every municipal officer or employee, every contractor or agent, for the collection of any municipal tax, fee or other sum due to the Municipality, and every person employed by any such contractor or agent for the collection of such tax, fee or sum, shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 284
 
 284. Prohibition against removal of mark.—No person shall remove any mark set up for the purpose of indicating any level or direction incidental to the execution of any work authorised by this Act or by any bye-law, rule or order made under it.
@@ -2440,8 +2428,4 @@ Provided also that nothing in this clause shall apply to an ex-officio member.
 (2) Where a person ceases to be a member under sub-paragraph (1) (a) of Paragraph 4, he shall be restored to office for such portion of the period, for which he was elected, as may remain unexpired at the date of such restoration, if and when the sentence or order is annulled on appeal or revision, and any person elected to fill the vacancy in the interim shall, on such restoration, vacate office.
 (3) Where a person ceases to be a member under sub-paragraph (1) (l) of Paragraph 4, the Commissioner shall, at once, intimate the fact, in writing, to such person and report the same to the Municipality at its next meeting. If such person applies for restoration to the Municipality on or before the date of its next meeting, or within fifteen (15) days of the receipt by him of such intimation; the Municipality may, at the meeting next after the receipt of such application, or suo moto, restore him to the office of the member:
 Provided that a member shall not be so restored more than thrice during his term of office.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1993-telangana-the-telangana-scheduled-castes-scheduled-tribes-and-backward-43c53d7f0d-aa77f88748c5#Provision 5]]
 

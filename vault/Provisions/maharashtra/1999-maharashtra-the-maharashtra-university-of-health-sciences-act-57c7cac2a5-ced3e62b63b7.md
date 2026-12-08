@@ -846,7 +846,3 @@ THE MANAGER
 GOVERNMENT PRESS AND STATIONERY STORE Tarabai Park, KOLHAPUR 416 003. Phone: 0231-2650395, 2650402
 AND THE RECOGNISED BOOKSELLERS PDF compression, OCR, web optimization using a watermarked evaluation copy of CVISION PDFCompressor
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-

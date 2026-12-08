@@ -29,10 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) a portion of existing National Highways lying within towns having a population of 20,000 or more; and
 (b) roads in towns having a population of 20,000 or more connecting the points of the two or more National Highways at the boundary of the town.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-
 ## Provision 3
 
 3. Levy of toll and payment.—There shall be levied and paid to the Toll Collector on every mechanical vehicle passing over any toll facility, notified as such under the Act, a toll and at such rate, place and for such period as the Government may, from time to time by notification, determine:

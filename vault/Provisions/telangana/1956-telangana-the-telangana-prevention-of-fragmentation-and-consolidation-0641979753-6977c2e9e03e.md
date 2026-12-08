@@ -43,10 +43,6 @@ CHAPTER II. Determination of Local and Standard Areas and Treatment of Fragments
 4. Settlement of standard areas.—(1) The Government may, after such inqurry as it deems fit and after consultation with the Land Commission established under section 87A of the Telangana Tenancy and Agricultural Lands Act 1950, or such other authority as it may deem fit provisionally settle for any class of land in any local area the minimum area that can be cultivated profitably as a separate plot.
 (2) The Government shall, by notfiication in the Official Gazette and in such other manner as may be prescribed, publish the minimum areas provisionally settled by it under sub-section (1) and invite objections thereto.
 
-**Citation candidates**
-
-- [[Statutes/telangana/1950-telangana-the-telangana-tenancy-and-agricultural-lands-act-8a8b4b88cc-f0791a64b079]]
-
 ## Provision 5
 
 5. Determination and revision of standard area.—(1) The Government shall, after considering the objections, if any, received within four months of the date of publication of the notification under sub-section (2) of section 4 in the village concerned and making such further inquiry as it may deem fit, determine the standard area for each class of land in such local area.

@@ -58,12 +58,6 @@ CO-OPERATIVE SOCITIES ACT,
 (v) “Tribunal” means the Tribunal constituted under section 157.
 CHAPTER II REGISTRATION OF CO-OPERATIVE SOCIETIES.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-
 ## Provision 3
 
 3. The Registrar. —(1) The Government may appoint a person to be the Registrar of Co-operative Societies for the Union territory of Jammu and Kashmir for all types of Societies and may appoint a person or persons to assist him.
@@ -215,10 +209,6 @@ CHAPTER III
 MEMBERS OF CO-OPERATIVE SOCIETIES, THEIR RIGHTS AND
 LIABILITIES
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 45]]
-
 ## Provision 17
 
 17. Persons who may become members. ––(1) No person shall be admitted as member of Co-operative Society except the following, namely:––
@@ -245,10 +235,6 @@ Provided that no such order shall be made unless the person already admitted as 
 (7) Notwithstanding anything contained in sub-section (1), the Government or any person authorised by the Government may, having regard to the fact that the interests of any person or class of persons conflict or are likely to conflict with the objects of any Society or class of Societies, by
 CO-OPERATIVE SOCITIES ACT, general or special order published in the Government Gazette, declare that any person or class of persons engaged in or carrying on any profession, business or employment shall be dis-qualified from being admitted or for continuing as members or shall be eligible for membership only to a limited extent of any specified Society or class of Societies so long as such person or persons are engaged in or carry on that profession, business or employment as the case may be.
 (8) Notwithstanding anything contained in sub-section (1), any person desirous of making a deposit in Primary Agricultural Credit Society shall become a member of that Society by subscribing the minimum share capital specified in the bye-laws and on admission as such, he shall be entitled to full membership voting rights.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 11]]
 
 ## Provision 18
 
@@ -485,10 +471,6 @@ CO-OPERATIVE SOCITIES ACT,
 (b) any debenture issued by any such society and not creating, declaring, assigning, limiting or extinguishing any right, title or interest to or in immovable property except in so far as it entitles the holder to the security afforded by a registered instrument where by the society has mortgaged, conveyed or otherwise transferred the whole or part of its immovable property or any
 CO-OPERATIVE SOCITIES ACT, interest therein to trustees upon trust for the benefit of the holder of such debentures; or
 (c) any endorsement upon or transfer of any debentures issued by any such society.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
 
 ## Provision 41
 
@@ -989,10 +971,6 @@ CO-OPERATIVE SOCITIES ACT, person to whom any such debt is due, to receive payme
 (2) Where any such person fails to receive such notice or such payment, such debt or part thereof, as the case may be, shall cease to carry interest from the expiration of the period specified in the notice:
 Provided that where there is a dispute as regard the amount of any such debt the person to whom such debt is due shall be bound to receive payment of the amount offered by the Agriculture and Rural Development Bank towards the debt, but such receipt shall not prejudice the right, if any, of such person, to recover the balance claimed by him.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 76]]
-
 ## Provision 99
 
 99. Distraint when to be made. ––(1) If any instalment payable under a mortgage executed in favour of an Agriculture and Rural Development Bank or any part of such instalment has remained unpaid for more than one month from the date on which it fell due, the committee may in addition to any other remedy available to the Bank, apply to the Registrar for recovery of such instalment or part thereof by distraint and sale of the produce of the mortgaged land including the standing crops thereon.
@@ -1382,10 +1360,6 @@ CO-OPERATIVE SOCITIES ACT,
 ## Provision 155
 
 155. Registrar or person empowered by him to be civil court for certain purposes.–– The Registrar or any person empowered by him under the Act in this behalf shall be deemed, when exercising any power under this Act for the recovery of any amount by the attachment and sale or by sale without attachment of any property, or when passing any order on any application made to him for such recovery or for taking a step, in aid of such recovery, to be a civil court for the purposes of section 137 of the Limitation Act, 1963 (36 of 1963).
-
-**Citation candidates**
-
-- [[Statutes/central/1963-the-limitation-act-88f1f301ab-15268424113e]]
 
 ## Provision 156
 

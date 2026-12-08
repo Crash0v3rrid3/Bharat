@@ -790,10 +790,6 @@ MISCELLANEOUS Constitution of Land Tribunal * 109. (1) The Government may, by no
 (3) In deciding appeals under sub-section (1), the appellate authority shall exercise all the powers which a court has and follow the same procedure which a court follows in deciding an appeal against the decree of an original court under the Code of Civil Procedure, 1908 (Central Act 5 of 1908).
 (4) Where there has been any modification in an appeal from any decision or order of the Land Tribunal, such decision or order shall be modified accordingly. 185 Revision by High Court
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 113
 
 113. (1) Any person aggrieved by –
@@ -937,10 +933,6 @@ Provided that where a tenant has, on or after the 31st December, 1963, been evic
 (iii) Land used principally for growing peppervines 3-00
 2. Dry land principally cultivated with cashew 2-00
 3. Other dry land 2-50
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 3
 

@@ -156,7 +156,7 @@ Explanation: For the purpose of this section a "co-operative bank" means a socie
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
+- [[Additional Documents/legislation/state-andhra-pradesh/8047d60178596270-92bd8868b59e]]
 
 ## Provision 16
 
@@ -426,5 +426,5 @@ Provided that a notice of the general meeting shall also be sent with an invitat
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
+- [[Additional Documents/legislation/state-andhra-pradesh/8047d60178596270-92bd8868b59e]]
 

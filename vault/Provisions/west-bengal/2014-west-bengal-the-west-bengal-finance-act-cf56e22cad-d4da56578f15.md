@@ -132,7 +132,3 @@ Provided that whenever additional evidence is allowed to be produced, the Appell
 (c) after serial No. 77C in column (1) and the entry relating thereto in column (2), the following serial No. in column (1) and the entry relating thereto in column (2) shall be inserted:— "77D. Sanitary napkins the maximum retail price of which does not exceed rupees twenty-five.". By order of the Governor,
 MALAY MARUT BANERJEE, Secy. to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 3]]
-

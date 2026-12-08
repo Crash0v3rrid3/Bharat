@@ -79,12 +79,6 @@ Explanation:––Notwithstanding anything contained in any law for the time bei
 (25) ‘‘Urban Areas’’ mean areas falling within the limits of any Municipal Corporation, Municipal Council or Municipal Committee constituted under any law for the time being in force. STAMP ACT, ( A. D.)
 CHAPTER II Stamp Duties A.—Of the Liability of Instruments to Duty.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 44A]]
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 11]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 3
 
 3. Instruments chargeable with duty.—Subject to the provisions of this Act and the exemptions contained in Schedule I, the following instruments shall be chargeable with duty of the amount indicated in that schedule as the proper duty therefor respectively, that is to say—

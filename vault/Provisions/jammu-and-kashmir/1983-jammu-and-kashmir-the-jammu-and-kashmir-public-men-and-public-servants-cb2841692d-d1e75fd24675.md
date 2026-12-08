@@ -94,10 +94,6 @@ AND OTHER PROVISIONS ACT,
 11. Penalty for non-submission of returns.–– If any public servant with-out any reasonable cause which he shall be required to show, fails to submit the returns annually, he shall be guilty of committing criminal misconduct as specified in clause (e) of sub-section (1) of section 5 of the Prevention of Corruption Act, 1988 (49 of 1988), and shall be punishable under the said Act.
 CHAPTER IV Restriction on Property and Trade
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 5]]
-
 ## Provision 12
 
 12. Restriction to acquire and transfer property. ––(1) No public servant shall in his own name or in the name of any of his family member acquire or transfer any immovable property unless he has obtained permission in writ-ing, from the prescribed authority:

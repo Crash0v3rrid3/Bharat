@@ -108,10 +108,6 @@ MISCELLANEOUS
 
 26. Amendment of section 2, Act 43 of 1950.—Section 2 of the Representation of the People Act, 1950, shall be renumbered as sub-section (1) of section 2 and to the said section as so renumbered, the following sub-section shall be added, namely:— “(2) Any reference in this Act to an order made under section 6, section 9 or section 11 shall, unless the context otherwise requires, be construed as including a reference to any such order as modified under section 12, section 20 or section 22, as the case may be, of the Andhra State Act, 1953.”
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 2]]
-
 ## Provision 27
 
 27. Amendment of section 9, Act 81 of 1952.—In sub-section (3) of section 9 of the Delimitation Commission Act, 1952, for the words “and the orders made under either of the said Acts” the following shall be substituted, namely:— “the Andhra State Act, 1953, and the orders made under any of the said Acts.”

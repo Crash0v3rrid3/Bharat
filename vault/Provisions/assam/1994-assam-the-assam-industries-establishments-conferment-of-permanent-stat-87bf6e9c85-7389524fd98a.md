@@ -25,17 +25,25 @@ Explanation.-For the purposes of this· section; the number of days on which a w
 (i) he has been laid off under an agreement or as per mitted by standing orders made under the Indus trial Employment (Standing Orders) Act·: 1946 (Central Act XX of 1946) or unde:i.· any other law applicable to the industrial establishment;,.
 (ii) he has been on leave with full wages, earned in Uie previous years; (Hi) he has been absent due to temporary disablement caused by accident arising ou+ of and in the course of his employment; and
 (iv) in case of a female, she has been on inate.rnity leave; so. however, fhat the total period of such maternity eave does not exceed twelve weeks.
+
+## Provision 4
+
 4. Appointment of Inspectors.-{1) The Government .n:iay, by notification. appoint such persons or such class of persons as they think fit to be Inspectors for the purpose of this Act w ithin.such local limits as the Government may specify.
 (2) Every Inspector shall be deemed to be· a public servant within the meaning of Sectiort 21 of Indian Peri.al _ 5. Powers and duties of Inspectors.-Su_biect to any r ules made.b y the Government in this behalf, the ·inspector 590 T~~~ ASSAM GAZETTE, EXTRAO.RDF~ARY. APR. 22, 1994 (a} ~nter at all reasonable times and with such assis tanee; if any, who are persons in the service of the Government or of any local authority as he thinks ... nt to take with him, any industrial establishments;
 (b) 'make such examination of the industrial establish-. ment s and of any registers, records and notices and take on the spot or elsewhere the evidence of such persons as he may deem necessary, for carrying ... ~ ' out lthe,purposes of this Act; and, · {e) ex~rcise such other powers as may be necessary forr carrying out the purposes of:this Act. ~. 6. Penalties.-. (1) Every employ er who contravenes ,. · ~. the- provision of Section 3 of this Act shiaH be punishable -~ with fi.r~e which may extend to five thousand rupees and in the -case of continuing offence with a further fine which may ·extend to two hundred rupees for every day after the first · during which. the offence continues.
 (2) No prosecuti~n for an offence punishable under the,. ~ section shall be instituted except with the previous sanction ·of. the prescribed authority. I
+
+## Provision 7
+
 7. Act not apply to workmen employed in certain industrial establishment.-Nothing contained in this Act ·shall apply to workmen employed in an industrial estab lishment engaged in the construction of buildings, bridges, roads, canals, dflms or other construction works whether structural, mechankal or electrical.
+
+## Provision 8
+
 8. Cog·nizance of Offence.- N o Court inferior to that of a Judicial Magjstrate of the first- class shall try any offence under this · Act.
+
+## Provision 9
+
 9. Power to exempt.-The Government may, by notifi- 1 cation in the. Offici1al Gazette, exempt conditionally or un-. -~c nd:itiona ly any employ er or class of em ployers or any jndustrial establishment or class of industrial establish-· 10.. Pf)wer to. m al{e rules.- (1) The Government may -nake r,u,les to carry out the pu r poses of this Act. THE. ASSAM GAZETTE, EXTRAORDINARY, APR. 22, 1994 S9!
 (2) All rules made under this Act shall be published in the Official Gazette and unless they are expressed to come into force on a particular day, shall come into force on the day on which they are so published.
 (3) All notifications issued under this Act shall, unless they are expressed to come into force on a particular day shall come into force on the day on which they are publish ( 4) Every rule or notification issued under this Act shall as soon as after it is made or issued shall be laid before the Assam Legislative Assembly, and if, before the expiry of the session in which it is so placed or the next session, the legislature agrees in making any modification in any such rule or notification or the legislature agrees that the rule or notification should not be made or issued, the rule or notification shall, thereafter have effect only in such modified form or be of no effect as the case may be so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or notification. K. LASKAR, Secretary to the Govt. of Assam, Legislative Department.
-
-**Citation candidates**
-
-- [[Provisions/central/1966-the-beedi-and-cigar-workers-conditions-of-employment-act-baab4a0f1c-c16599b67f66#Provision 2]]
 

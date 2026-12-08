@@ -165,10 +165,6 @@ Provided that, no order shall be made by the Collector under this section, unles
 (3) The State Government may make rules in all matters connected with the enforcement of the said provisions in so far as they are applicable to the acquisition of such land, right or interest.
 (4) Notwithstanding anything contained in this section, where any land which is acquired has remained fallow for three successive years immediately preceding the date of the notification published under sub-section (1), the market value of such land shall not be assessed to be more than twice the amount of annual assessment payable in repect thereof.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 18
 
 18. Claim for amount for consequen- tial damage.—(1) Subject to the provision of the next succeeding section, whenever any land, other than the land acquired for the purposes of this Act, or any right of fishery, right of drainage, right of the use of water or other right of property, shall have been injuriously affected by any act done, or any scheme executed, under the provisions of this Act, 10 Maharashtra Khar Lands Development Act, 1979 1979: Mah. XI the person in whom such property or right is vested may prefer a claim in writing to the Collector for an amount for the acquisition, and thereupon the provisions of the Land Acquisition Act, 1894, in its application to the State of Maharashtra, shall, so far as may be, mutatis mutandis, apply for the determination of the amount, apportionment and payment thereof.

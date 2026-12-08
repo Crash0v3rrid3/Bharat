@@ -23,14 +23,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) “Prescribed” means prescribed by rules made by the Government under this Act;
 (c) “Village Assistant” means an officer appointed under sub-section (1) of section 4 of the Andhra Pradesh Abolition of Posts of Part-time Village Officers Act, 1985.
 
-**Citation candidates**
-
-- [[Provisions/andhra-pradesh/1985-andhra-pradesh-the-andhra-pradesh-abolition-of-posts-of-part-time-vill-78e92ea345-315924309ad6#Provision 4]]
-
 ## Provision 3
 
 3. Repeal of Act 8 of 1985.—(1) The Andhra Pradesh Abolition of Posts of Part-time Village Officers Act, 1985 is hereby repealed.
 (2) Upon such repeal, the provisions of section 8 of the Telangana General Clauses Act, 1891 shall apply.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 
 ## Provision 4
 

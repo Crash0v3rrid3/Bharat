@@ -63,6 +63,9 @@ Explanation:-Every payment made by an employee to the employer shall, for the pu
 (i) deductions for subscriptions to and for repayment of advances from, any provident fund to which the Provident Funds Act, 1925 (Central Act 19 of 1925) applies or any recognised provident fund as defined in section 2(38) of the Income Tax Act, 1961, (Central Act 43 of 1961) or any provident fund approved in this behalf by the Government during the continuance of such approval;
 (j) deductions for payments to co-operative societies approved in this behalf by the Government or any officer authorised by them in this behalf or to a scheme of insurance maintained by the Indian Post Office or the Life Insurance Corporation of India established under Life Insurance Corporation Act, 1956 (Central Act 31 of 1956):
 (k) deductions made with the written authorisation of the employee in furtherance of any savings scheme approved by the Government or the purchase of securities of the Central or State Government.
+
+## Provision 41
+
 41. Fines.- (1) No fine shall be imposed on any employee save in respect of such acts and omissions on his part as the employer, with previous approval of the Government or of the prescribed authority may have specified by notice under sub-section (2).
 (2) A notice specifying such acts and omissions shall be exhibited in the prescribed manner on the premises in which the employment is carried on.
 (3) No fine shall be imposed on any employee until he has been given all opportunity of showing cause against the fine or otherwise than in accordance with such procedure as may be prescribed for the imposition of fines.
@@ -82,10 +85,6 @@ Explanation:-For the purpose of this section, an employee shall be deemed to be 
 45. Deductions for recovery of advances - Deductions under clause (f) of sub-section (2) of section 40 shall be subject to the following conditions, namely:-
 (a) recovery of an advance of money given before employment began shall be made from the first payment of wages in respect of a complete wage-period but no recovery shall be made of such advance given for travelling, expenses;
 (b) recovery of advances of wages not already earned shall be subject to any rules made by the Government regulating the extent to which such advances may be given and the installments by which they may be recovered.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 46
 
@@ -108,6 +107,9 @@ Explanation:- (1) For the purposes of this section:-
 (f) the service compensation of an employee whose services have been terminated for any act, wilful omission or negligence causing any damage or loss to or destruction of property belonging to the employer, shall be forfeited to extend of the damage or loss caused;
 (g) 'disablement' means such disablement which incapacitates an employee for the work which he was capable of performing before the accident or disease resulting in such disablement.
 (2) An employee who has completed the age of sixty years or who is physically or mentally unfit having been so declared by a Registered Medical Practitioner or who wants to retire on medical grounds or to resign his service, may give up his employment after giving to his employer notice of atleast fifteen days and where no such notice is given, the service compensation payable to him shall be forfeited to the extent of fifteen days in lieu of the notice.
+
+## Provision 48
+
 48. Appointment of authority to hear and decide appeals arising out of termination of services. - (1) (a) The Chief Inspector may, by notification, appoint for any area as may be specified therein, any authority to hear and decide appeals arising out of the termination of service of employees under section 47:
 Provided that the Chief Inspector may on administrative grounds transfer any appeal arising in the territorial jurisdiction of any authority to the file of another authority for disposal, and such authority to whom the appeal is transferred by the Chief Inspector shall dispose of the appeal so transferred.
 (b) Any employee whose services have been terminated may appeal to the authority concerned within such time and in such manner as may be prescribed.
@@ -123,6 +125,9 @@ Provided that where it is proved to the satisfaction of the Court that such empl
 (5) Any amount directed to be paid under this section may be recovered -
 (a) if the authority appointed under sub-section (1) is a Magistrate, by the authority, as if it were a fine imposed by him as Magistrate; and
 (b) if the authority is not a Magistrate, by any Magistrate, to whom the authority makes application in this behalf as if it were a fine imposed by such Magistrate.
+
+## Provision 49
+
 49. Notice and payment of service compensation to employees in the case of transfer of establishment. - Where the ownership or management of an establishment is transferred, whether by agreement or by operation of law, from the employer in relation to that establishment to a new employer, every employee who has been in continuous employment for not less than six months in that establishment immediately before such transfer shall be entitled to the notice and the service compensation in accordance with the provisions of sub-section (1) of section 47:
 Provided that nothing in this section shall apply to an employee in any case where there has been a change of employers by reason of the transfer, if -
 (a) the employment of the employee has been interrupted by such transfer;
@@ -199,8 +204,14 @@ MISCELLANEOUS
 (4) Every employer shall give an order of appointment of his employee in the establishment before such employee joins the service and shall also furnish a copy of such order to the Inspector having jurisdiction over the area, within three days of issue of each such order:
 Provided that in case of an employee in the service at the commencement of this Act, the employer shall give such order of appointment within a period of three months from the date of such commencement.
 69. Restriction on double employment on a Holiday or during leave - No employee shall work in any establishment nor shall any employer knowingly permit an employee to work in any establishment on a day or part of a day on which the employee is given a holiday or is on leave in accordance with the provisions of this Act.
+
+## Provision 70
+
 70. Delegation of powers. - (1) The Government may, by, notification, authorise any officer or authority subordinate to them to exercise any one or more of the powers vested in them by or under this Act, except the powers mentioned in section 71 subject to such restrictions and conditions, if any, as may be specified in the notification.
 (2) The exercise of the powers delegated under sub-section (1) shall be subject to control and revision by the Government or by such persons as may be empowered by them in that behalf. The Government shall also have power to control and revise the acts or proceedings of any persons so empowered.
+
+## Provision 71
+
 71. Power to make rules. - (1) The Government may, by notification, make rules for carrying out the purposes of this Act.
 (2) In making a rule under sub-section (1), the Government may provide that a contravention thereof shall be punishable with fine which may extend to fifty rupees.
 (3) The power to make rules conferred by this section shall be subject to the condition of the rules being made after previous publication.
@@ -224,6 +235,9 @@ Provided that in case of an employee in the service at the commencement of this 
 (4) The Government may, by notification, exempt either permanently or for any specified period, any establishment or class of establishments, or persons or class of persons, from all or any of the provisions of this Act, subject to such conditions as they may deem fit.
 (5) Notwithstanding anything in the foregoing sub-sections the Government may, by notification apply or any of the provisions of this Act to any class of persons or establishments mentioned in those sub-sections other than those mentioned in clause (b) of sub-section (1) and modify or cancel any such notification.
 74. Application of the workmen's Compensation Act, 1923 - The provisions of the Workmen's Compensation Act, 1923 (Central Act 8 of 1923), and the Rules thereunder shall, so far as may be, apply to every employee to whom this Act applies.
+
+## Provision 75
+
 75. Protection of persons acting in good faith. - No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done under this Act.
 76. Power of Government to suspend provisions of the Act during fairs and festivals - On any special occasion in connection with a fair or festival or a succession of public holidays, the Government may, by notification, suspend for a specified period the operation of all or any of the provisions of this Act, subject to such conditions as may be specified in such notification.
 77. Application of this Act to Co-operative societies - Notwithstanding anything in the Andhra Pradesh Co-operative Societies Act, 1964, the provisions of this Act shall apply to the Co-operative Societies.
@@ -232,8 +246,4 @@ Provided that in case of an employee in the service at the commencement of this 
 Provided that -
 (a) every appointment, order, rule, notification or notice made, issued or given under the provisions of the Act so repealed shall, insofar as it is not inconsistent with the provisions of this Act, be deemed to have been made, issued or given under the provisions of this Act, unless and until superseded by any appointment, order, rule, notification or notice made, issued or given under this Act;
 (b) any proceedings relating to the trial of any offence punishable under the provisions of the Act so repealed shall be continued and completed as if the said Act had not been repealed but had continued in operation and any penalty imposed on such proceedings shall be recovered under the Act so repealed.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

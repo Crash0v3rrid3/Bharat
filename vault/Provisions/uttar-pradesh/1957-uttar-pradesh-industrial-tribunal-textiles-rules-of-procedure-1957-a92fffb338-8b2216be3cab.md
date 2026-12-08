@@ -54,6 +54,9 @@ Provided that the Presiding Officer may alter the date of the Tribunal and of it
 ## Provision 10
 
 10. Registration of references, etc.—On receipt of reference or petition which is in order, it shall be registered as a case in the appropriate register in Form B, C, D or E.
+
+## Provision 11
+
 11. Authority to represent.--The duly authorized agent shall file in the Industrial Tribunal written authority of appointment in Form 'A' appended to these rules, properly signed or marked by the party. Provided that when an agent is appointed by an Official of a Union, Association, Federation or Company, duly attested copy of the rule or authority entitling that official to appoint an agent, shall also be filed by the agent, along with his authority.
 
 ## Provision 12
@@ -91,6 +94,9 @@ Provided that the Presiding Officer may alter the date of the Tribunal and of it
 ## Provision 20
 
 20. Parties to explain relevancy. —The Industrial Tribunal may, at any stage, if it considers necessary, call upon the parties to disclose the relevancy of the oral and documentary evidence sought to be tendered.
+
+## Provision 21
+
 21. Summonses.--Summonses to witnesses shall issue in Form 'C'.
 
 ## Provision 22
@@ -99,6 +105,9 @@ Provided that the Presiding Officer may alter the date of the Tribunal and of it
 (a) If the witness is a Government servant, his pay and travelling allowance according to the rules contained in Financial Hand -book, Volume III, will be realized from the party summoning him and the same will be deposited in the Government Treasury under relevant head. The summoned Government servant will be issued a non-payment certificate in Form 'H' to enable him to draw his travelling allowance horn his department.
 (b) If the witness is not a Government servant, he would be entitled to travelling allowance, daily allowance, etc., as detailed in Schedule I.
 Provided, however, that if a party undertakes to pay the expenses of a witness direct to him, he need not deposit the expenses in the Industrial Tribunal, but that fact shall be mentioned in his application and in the summons, and the party shall do so at his own risk.
+
+## Provision 23
+
 23. Oath or solemn affirmation.--Oath or solemn affirmation shall be administered to a witness by a peon or official of the Industrial Tribunal.
 
 ## Provision 24

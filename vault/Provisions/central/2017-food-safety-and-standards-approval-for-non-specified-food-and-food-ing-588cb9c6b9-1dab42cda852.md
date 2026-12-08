@@ -11,6 +11,21 @@ Original: [[Statutes/central/2017-food-safety-and-standards-approval-for-non-spe
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 6
+
+6. These regulations have been finalised after consideration of the comments received from the stakeholders in this respect and shall immediately come in to force on the date of notification in the Official gazette of India. REGD. NO. D. L.- / III— GI/ ( ) o o o o o
+MINISTRY OF HEALTH AND FAMILY WELFARE
+NOTIFICATION New Delhi, the 11th September, 2017 F. No. 12/PA Regulation/Dir (PA)/FSSAI-2016.—Whereas the draft of the Food Safety and Standards (Approval for Non-Specified Food and Food Ingredients) Regulations, 2017 were published as required under section 92 of the Food Safety and Standards Act, 2006 (34 of 2006), vide notification of the Food Safety and Standards Authority of India number F.No. 12/PA Regulation/Dir (PA)/FSSAI-2016, dated the 31st January, 2017, in the Gazette of India, Extraordinary, Part III, Section 4, inviting objections and suggestions from the persons likely to be affected thereby, before the expiry of the period of thirty days from the date on which the copies of the Gazette containing the said notification were made available to the public; And whereas copies of the said Gazette were made available to the public on 9th February, 2017; And whereas objections and suggestions received from the public in respect of the said draft regulations have been considered by the Food Safety and Standards Authority of India; Now, therefore, in exercise of the powers conferred by clause (v) of sub- section (2) of section 92 of the said Act, the Food Safety and Standards Authority of India hereby makes the following regulations, namely:— Regulations 1 Short title and commencement.― (1) These regulations may be called the ‘Food Safety and Standards (Approval for Non-Specified Food and Food Ingredients) Regulations, 2017.’
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. Definitions.―(1) In these regulations, unless the context otherwise requires: -
+(a) “Act” means the Food Safety and Standards Act, 2006 (34 of 2006);
+(b) “Approval” means a permission to manufacture or import any article of food or food ingredients, intended directly or indirectly for human consumption, that has not been specified under any other regulations made under the Act;
+(c) “Food Authority” means the Food Safety and Standards Authority of India established under section 4 of the Act;
+(d) “Non-specified food” means any food other than proprietary food or food ingredients, including additives, processing aids and enzymes for which standards have not been specified in any regulation made under the Act.
+(2) The words and expressions used herein and not defined, but defined in the Act or rules or regulations made thereunder, shall have the meaning as assigned to them in the Act, rules or regulations.
+3. Prior approval for manufacture, storage, sale, distribution, import, etc.―(1) No person shall manufacture or import any non-specified food or food ingredient, as the case may be, except with the prior approval of the Food Authority.
+(2) The provisions of these regulations are in addition to, and not in derogation of, any other rules or regulations made under the Act.
+
 ## Provision 4
 
 4. Procedure for grant of prior approval.―(1) The manufacturer or importer of non-specified food shall submit an application in FORM – I of these regulations along with necessary documents and fee to the Food Authority.
@@ -26,32 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (11) Food Safety Officers and Designated Officers shall immediately inform the Food Authority of any complaint received regarding safety of any product approved by the Food Authority under these regulations.
 (12) The food business operator shall, after grant of approval apply for license as per the procedure specified in the Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011. FORM – I (See sub-regulation (1) of regulation 4) (Application for approval of non-specified food and food ingredient)
 1. Application for (Please tick √):-o Novel food or novel food Ingredients or processed with the use of novel technology o New additives o New processing aids including enzymes o Articles of food and food ingredients consisting of or isolated from microorganisms, bacteria, yeast, fungi or algae o Any other non-specified food, please specify
-
-## Provision 2
-
-2. General information:—
-(1) Name of the applicant
-(2) Name of the authorised person
-(3) Mobile No. / Phone No.
-(4) E-mail (All communications will only be made through the above email and phone number)
-(5) Name of the organisation
-(6) Address of the organisation/registered office
-(7) Licence number, if any
-(8) Nature of business
-(9) Name of the food product/ ingredient/additive/enzyme/processing aid, and proprietary name, if any
-(10) Justification of the name
-(11) Proposed product category
-(12) Source of food ingredient(s) (animal, chemical, botanical or micro-biological)
-(13) In case of animal, botanical or micro-biological source, genus and species of the organism shall be mentioned
-(14) Functional use
-(15) Intended use
-(16) Certificate of analysis from third party National Accredited Board of Laboratories (NABL) or International Laboratories Accreditation Cooperation (ILAC) recognised laboratories shall be provided. The certificate of analysis shall include physical, chemical and microbiological parameters relevant to the product along with the validated test method and other test methods, if any with references wherever applicable
-(17) Manufacturing process in brief
-(18) Regulatory Status (Mention the countries where the product is permitted for direct or indirect human consumption as food. If so, provide the level and purpose of consumption by the consumers with the relevant regulations along with the documentary evidence.)
-(19) Copy of agreement of relationship of applicant and manufacturer and other entities involved in the food business of the proposed product, namely, marketer, importer, re-packer
-(20) Safety Information(Documents on risk assessment or toxicity studies)
-(a) The information shall be based on safety or risk assessment review from published studies and safety studies conducted on the ingredient and food product by the applicant
-(b) Provide evidence to demonstrate that the proposed product or the ingredient will not adversely affect any specific population groups that is pregnant women, lactating mothers, children, elderly or any other vulnerable group
 
 ## Provision 3
 
@@ -96,5 +85,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) All data documentary evidence provided by the applicant shall be from international peer reviewed journals, international bodies including World Health Organization (WHO) and Food and Agricultural Organization (FAO). Only complete records or studies shall be provided.
 FORM-II (See sub-regulation (4) of regulation 4) (Approval/Rejection) Application No: Date of application: Name of organisation: Name of the applicant: Registered office address: Authorised person: Name of the food product: Product category: Composition: Ingredients Food Additives Name INS No Limits (GMP or mg/Kg) Application status: Approved/Rejected
 1. Conditions for approval:
-2. Reasons for rejection, if any: (Authorised Signatory) ADVT.-III/Exty./223/17 PAWAN AGARWAL, Chief Executive Officer
 

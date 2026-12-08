@@ -11,6 +11,25 @@ Original: [[Statutes/chhattisgarh/2002-chhattisgarh-the-chhattisgarh-audyogik-ni
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. ~ ~ (fl~ ~ 'Wl" <fil" ~ q') ~ ~ fi ~ ~ t ~ ~ ~ mn ~ ~ ~ ITT;rl.f.t;:rrfta ft 45 <F,fJl ~ ~ l!.-~ ~ 1894 (tr-{ I 894 <f>T ~ l) ci€ mu 4 i:j,;;:,',ITT 'l-:mf;, ~ fmi: ~ I S ~ fitcm" ~,:fi(f{ ~ ~ ~ IDU 1tfir ~ ~ qi) ~ ~ ~ 3m f:iir.m; rf<fl f.i"'>fi ~fq ~~~~<ITT all ii";;rH qi:;,JlITTl"{U( 3ffi d)~efi{Oj;f;t ~i4'.i:llfl:<6dl~ 30 ffl ~ ~ \ftw irrt ~ ~- ~ 'l~ ~~&,"~it" \Wf ~.IT{ i f ~ ~ atTTFl<li ~~ if WT'@~~ @.rm it
+5. ~ ~ mITT' <fl ~ mcW: ITT 31ffit ~ ~ ~ el€- ~ ~3't $ qR if ~ ~ <fi'!" cfRt@' it 30 <fiT4 wrn <tt ~:rm q~iJ1,:1.:i t ~ ~ <iil' ~ <{;I- dTtt& ~ 1s <f>nf ~ i\. \furl:,~ B 'ilT '1'1-~ if' ~ tt;;mM't. :a:rm~ 'WI' *
+6. ~ ~ t'r ~3i'f $ @"Q ~ ~ ~ <f;I- l1T{Rg 45 ~ ~ ~ <TT qf~ ~ ~ ~ c!;t ~ t'r aTm ft 75 ~ ~ ~ ~. ~ R;;n,fr~ it, ~ ~-m
+7. @l"Rr ~ ~ ~ {g.R' <TI ~ ~ ~ efi\ft ~ ~ ~ ~ <ii';;ir;rr ril ~ ~ m:n:o ~ m « e:R11~,,?i cli1' ~ cm:a s;!: ~ it;~ <fi'r ffi'ms' if 45 ~ ~ m i#;r qr.~ it ~ 75 ~ ~ ~ m, ~. ~ it zj",fr ~:w.Wra efIT ~. m m
+8. ~ ~'il" ~ ~ ~ ~ !lTim ~ if ~ 'lllPT cfil: T ~ ~. crrt a;eiar ~-~ ~ ~ ~ sniN<fi ttfulm', ~ 2 m W-l1J t ~ ~ 'lllPT cf;,' f.t~ ~ cliT s?iT ~. ~ 2843/21-3:f/~/Ol-qmf t muR ?fi ~ 348 ~ ~ (3) i\:i ~ if mfla,14 ~ ~ t t. ~ ~. 2002 (:if>. 7 WI, 2002) ~ ~ ~ ~ iji" ~ ~ ~ ~ ~ 3Tif. ~. lirthrr, -~. ( ) m,1w;; m, ~ ~
+CHHA TTISGARH ACT
+CHHA TTJSGA RH AU DYOGJK NIVESH PROTSA HAN ADHINJ INDEX
+CHAPTER-I
+PRELIMINARY l. · Short Title. Extent and Commencement.
+2. Definitions.
+CHAPTER-II
+INVESTMENT PROMOTION AUTHORITIES
+3. Districl Investment Promotion Committee.
+4. Cnnstitution of the District Investment Promotion Commiuee.
+5. Functions and over-riding powers of the Dislrict Investment Promotion Committee.
+6. Divisional investment promotion committee ilnd meetings thereof.
+
 ## Provision 16
 
 16. ~-.—Tri nsi t fonal Pro vi sinns.

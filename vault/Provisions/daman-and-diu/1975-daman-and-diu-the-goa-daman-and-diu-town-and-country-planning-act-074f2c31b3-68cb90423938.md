@@ -169,6 +169,9 @@ Provided that such period shall not be less than two months from the date on whi
 ## Provision 16
 
 16. Effect of regional plan.— On and from the date of publication of the regional plan under section 15 for an area, all development programmes undertaken within that area by any private institution or by any other person shall conform to the provisions of such regional plan. However, public projects/schemes/development works, undertaken by the Central Government or the Government shall be in conformity with the rules framed and procedures laid down by the Government for such projects/schemes/ development works.
+
+## Provision 16A
+
 16A. Development to conform to regional plan.- {(1) No person shall undertake any work of development in contravention of any provision of the regional plan as in force, except the project/schemes/development works under taken by the Central Government or the Government, either by himself or through his servant or agent or any other person and all such development work shall be in conformity with the provisions of the regional plan}
 (2) Whoever undertakes any work or development in contravention of the regional plan as in force, shall be punished with simple imprisonment which may extend to one year, or with fine of Rs. 10.00 lakh, or with both.
 (3) An offence under this section shall be cognizable.
@@ -183,6 +186,9 @@ Provided that such period shall not be less than two months from the date on whi
 Explanation:— for the purpose of section 17A—
 (i) “low lying land” means and includes any land below 50 cms. or more than from the adjoining ground level;
 (ii) “hilly land or sloppy land” means and includes any land having a gradient of 1:10 or more.
+
+## Provision 17B
+
 17B. Penalty for contravention of section 17A.- (1) Whosoever contravenes or abets the contravention of any of the provisions of section 17A, shall be punishable with simple imprisonment for a period which may extend to one year or fine which may not be less than Rs.10.00 lakh or with both.
 (2) An offence under this section shall be cognizable.
 
@@ -507,10 +513,6 @@ Provided that no compensation shall be claimed if such refusal or grant of permi
 (6) Notwithstanding anything contained in any other law for the time being in force, where any document required to be registered under the provisions of sub-section (1) of section 29 of the Registration Act, 1908, purports to transfer, assign, limit or extinguish the right, title or interest of any person, in respect of plots which are not as per Survey Plan issued by of Survey Department or plots which have no development permissions for such sub-division from Planning and Development Authority within a planning area or from the Town and Country Planning Department within a area other than a planning area, no registering officer appointed under the Act, shall register any document, unless the owner of such plot produces a certificate of sanction or a certificate of “no objection” from the Planning and Development Authority exercising jurisdiction in respect of the in respect of the planning area or from the Chief Town Planner (Planning) or such officer as may be authorised by him by notification in the Official Gazette, in respect of such other area:
 Provided that no such certificate of sanction or “no objection” shall be required to be produced if the sub-division of land or the making or layout of any property results from the rights of inheritance within a family.
 Provided further that no such certificate of sanction or no objection shall be required to be produced for the purpose of mortgaging immovable property in favour of any financial institution notified by the Government by a notification in the Official Gazette, for the purpose of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 29]]
 
 ## Provision 50
 
@@ -920,6 +922,9 @@ Provided that different rates may be specified for different parts of the planni
 ## Provision 101
 
 101. Rates of development charge.— The maximum and minimum development charges and the classification on the basis of which such maximum and minimum charges are fixed shall be such as may be prescribed.
+
+## Provision 101A
+
 101A. Rate of processing fee/fees for change of Zone.- The rate of processing fee or fees for change of Zone leviable under section 100A shall be such as may be notified by the Government.
 
 ## Provision 102

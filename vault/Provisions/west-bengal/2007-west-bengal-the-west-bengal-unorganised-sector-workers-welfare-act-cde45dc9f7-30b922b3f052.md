@@ -169,10 +169,6 @@ CHAPTER VII Miscellaneous.
 26. Chairperson, Vice- Chairperson, Members, Officers and employees to be public servants.—The Chairperson, the Vice-Chairperson, the members, and all the Officers and other employees including the Chief Executive Officers shall, while acting, or purporting to act, in pursuance of, or in exercise of any power conferred by or under, any provision of this Act or the rules made thereunder, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.(cid:9)
 27. No suit or other Legal Proceedings shall lie against any person in respect of anything which is in good faith done or intended to be done under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 28
 
 28. Power to remove difficulties.—(1) If any difficulty arises in giving effect to the provisions ofthis Act, the State Government may make such order, not inconsistent with the provisions of this Act, as appears to it to be necessary or expedient for the removal of the difficulty:

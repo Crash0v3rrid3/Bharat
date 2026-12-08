@@ -75,10 +75,6 @@ Explanation II.-‗land‘ shall not include the land appurtenant to a building;
 (iii) irrigated by a tube well constructed by the Government or any person:
 Provided that any land which has been registered as wet land in the land revenue accounts of the Government and on which no irrigated crop has been raised with the use of water from a Government source of irrigation in any four fasli years within a continuous period of six fasli years immediately before the specified date for want of supply of water from such source shall not be deemed to be wet land.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 5
 
 5. Standard holding for different classes of lands and computation.—(1) For the purposes of this Act, land shall be classified as set out in the First Schedule. The extent of land which shall constitute a standard holding for the class of lands specified in column (1) of the Table below shall be as specified against it in column (2) thereof:
@@ -229,10 +225,6 @@ Provided that as far as may be practicable, not less than one half of the total 
 (2) For the purposes of determining whether any transaction of the nature referred to in sub-section (1) in relation to a land situated in this State, took place on or after the notified date, the date on which the document relating to such transaction was registered shall, notwithstanding anything in section 47 of the Registration Act, 1908, be deemed to be the date on which the transaction took place, whether such document was registered within or outside the State.
 (3) The provisions of sub-section (1) shall apply to any transaction, of the nature referred to therein in execution of a decree or order of a civil court or of any award or order of any other authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 47]]
-
 ## Provision 18
 
 18. Declaration of future acquisitions.—(1) Where on or after the notified date there takes place –
@@ -382,8 +374,4 @@ Explanation IV.- In this Act, ‘Telangana area’ means the territories specifi
 Explanation.- In this Act, ‘land revenue’ means the land revenue as defined in clause (f) of section 2 of the Telangana Land Revenue (Enhancement) Act, 1967 or as determined under that Act together with additional land revenue as levied under that Act as on the notified date:
 Provided that in the case of land registered as dry in the land revenue accounts but deemed to be wet land under this Act or vice versa the land revenue in respect of the Iand so deemed shall be the same as for similar wet or dry land in the vicinity as the case may be;
 Provided further that in the case of any land in respect of which no land revenue is payable, the land revenue in respect of such land shall be the same as the land revenue payable for similar land in the vicinity.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1967-telangana-the-telangana-land-revenue-enhancement-act-f65eca27bc-77d5bf5fbc67#Provision 2]]
 

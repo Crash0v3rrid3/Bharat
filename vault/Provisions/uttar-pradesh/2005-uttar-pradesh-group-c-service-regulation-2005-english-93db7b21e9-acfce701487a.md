@@ -19,6 +19,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 10
 
 10. Age.—A candidate for direct recruitment to the various categories of posts in the service must have attained the minimum age of eighicen years and must not have attained the age of more than thirty five years on 15t day of July of the Calendar year in which vacancies arc advertised: Prothavt tihe udppere agde-li mit in the casc of candidates belonging to the Scheduled Castes, Scheduled Tribes and suclother calegories as may be notified by the Govenment from time to time, shall be vreater by such number of years as msy be specified.
+
+## Provision 11
+
 11. Character. - The character of a candidate for direct recruitment to a post in the service must be such as 10 render hum suitable in ll respects for employment in Govemment Services. The appointing authrity shall satisfy himself on this point. Non—Persons dismissed by the Union Governments, or a State Government, or by a Local Authority. or & Corporation, or body owncd or controlied by the Union Government, or a State Government shall be ineligible for appointment 1o any post in the service. Persons convicted of an offence involving moral turpitude shall also be incligible. A
 
 ## Provision 12

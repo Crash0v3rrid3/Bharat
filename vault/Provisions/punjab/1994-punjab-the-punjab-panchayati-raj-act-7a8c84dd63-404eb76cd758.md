@@ -221,11 +221,6 @@ Provided that where the remainder of period for which a Panch or Sarpanch is to 
 (4) No member of a Gram Panchayat shall vote on, or take part in the discussion of any question coming up for consideration at a meeting of a Gram Panchayat, if the question is one in which apart from its general application to the public, he has any pecuniary interest, and if the person presiding has such an interest, he shall not preside over the meeting when such question comes up for consideration.
 (5) If the person presiding Is believed by any member present at the meeting to have any such pecuniary interest in any matter under discussion, and if a motion to that be carried, he shall not preside at the meeting during such discussion or vote on or take part in it and in such a case any member other than that member of the Gram Panchayat may be chosen to preside at the meeting during the continuance of such discussion.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/punjab/1911-punjab-the-punjab-municipal-act-22db1f5392-d986c4c800b6]]
-
 ## Provision 25
 
 25. Standing Committees of Gram Panchayats. (1) Every Gram Panchayat shall constitute the following committees by election, namely. –
@@ -468,11 +463,6 @@ Provided that no fine shall exceed the maximum fine prescribed by the law for th
 59. Transfer of suits. (1) Any other court before whom a suit triable by a Gram Panchayat is filed shall transfer the suit to the Gram Panchayat of competent jurisdiction.
 (2) The District Judge or Collector may, for reasons to be recorded in writing, transfer any civil or revenue suit respectively from the Gram Panchayat to another Gram Panchayat of a competent jurisdiction or to another court subordinate to him.
 
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 77]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 60
 
 60. Exclusion of Gram Panchayat jurisdiction. No suit shall lie in a Gram Panchayat –
@@ -519,10 +509,6 @@ Provided that any member not concurring in the decision may record the dissentin
 74. Bar to legal practitioners. Notwithstanding anything contained in the Legal Practitioners Act, 1879, no legal practitioner shall be permitted to appear, plead or act before a Gram Panchayat for any party in any judicial proceedings under this Act.
 75. Appearance of agents. (1) A woman or any other person specially permitted by a Gram Panchayat, being a party to any judicial proceedings before it may appear through an agent authorized in this behalf.
 (2) For the purposes of this section ‘agent’ shall not include any legal practitioner or any person employed as a clerk to any legal practitioner or any petition writer or tout declared as such under section 36 of the Legal Practitioners Act, 1879.
-
-**Citation candidates**
-
-- [[Provisions/central/1879-the-legal-practitioners-act-3cc8d9e39a-2c7ba84df284#Provision 36]]
 
 ## Provision 76
 
@@ -821,6 +807,9 @@ Provided that the Vice-Chairman, if the Chairman is absent, and the Executive Of
 (2) Subject to such terms as may be agreed upon, a Panchayat Samiti may delegate any of the following duties to a Gram Panchayat, namely: -
 (i) (i) any matter under the direct administrative control of the Panchayat Samiti;
 (ii) (ii) the construction, maintenance or improvement of any property under the control or management of the Panchayat Samiti;
+
+## Provision 122
+
 122. Power of Panchayat Samiti to make bye-laws. - A Panchayat Samiti may, and if required by the State Government shall, from time to time, make by notification in the official Gazette bye-laws consistent with the provisions of this Act and the rules made thereunder, for carrying out all or any of the purpose of this Act, and, without prejudice to the generality of the forgoing power such bye-laws may make provision for all or any of the following matters, namely. –
 (i) (i) the time and place of the meetings of the Panchayat Samiti and its Committees;
 (ii) (ii) the manner in which the notice of the meetings and adjourned meetings shall be given;
@@ -849,6 +838,9 @@ Provided that the Vice-Chairman, if the Chairman is absent, and the Executive Of
 (xxx) (xxx) inspection and proper regulation of encamping grounds, ponds, sarais, backeries, dhabas, tandurs, smokeless chullahs, aerated water factories, flour mills, foodgrain godowns, slaughter-houses, dhobighats, markets and stalls;
 (xxxi) (xxxi) inspection and proper regulation of the premises used as staples, cow-houses or houses or enclosures for sheep, goats or swine; and (xxxii) (xxxii) inspection and proper regulation of buildings ordinarily utilized for the residence or treatment of persons suffering from infectious diseases.
 (2) The bye-laws made under this section shall be subject to previous publication.
+
+## Provision 123
+
 123. Penalty for infringement of bye-laws. - In making any bye-laws a Panchayat Samiti may direct that a breach of the same shall be punishable with fine which may extend to rupees five hundred and in the case of a continuing breach, with a further fine which may extend to five rupees for every day during which the breach is continued after conviction for the first such breach so, however, that it does not exceed in the aggregate five hundred rupees.
 
 ## Provision 124
@@ -862,10 +854,19 @@ Provided that the Vice-Chairman, if the Chairman is absent, and the Executive Of
 ## Provision 126
 
 126. Penalty for obstructions. – Any person willfully obstructing a Panchayat Samiti or any employee of the Panchayat Samiti or any person authorized by the Panchayat Samiti, in exercise of the powers conferred by this Act, shall be punishable with fine which may extend to fifty rupees.
+
+## Provision 127
+
 127. Prosecution. - Unless, otherwise expressly provided, no court shall take cognizance of any offence punishable under this Act or any rule or bye-law made thereunder, except on the complaint of or upon information received from the Panchayat Samiti or some person authorized by the Panchayat Samiti or by the Executive Officer in this behalf.
+
+## Provision 128
+
 128. Payment of compensation. - A Panchayat Samiti may pay compensation out of the Panchayat Samiti Fund to any person sustaining damage or injury to person in the exercise of any of the powers vested in the Panchayat Samiti or its employee under this Act, when such damage or injury is caused by the negligence of the Panchayat Samiti or its employees and the person sustaining the damage or injury is not himself in default in the matter in respect of which the power is exercised.
 129. Power to recover sums of money claimable by Panchayat Samiti - (1) Save as provided in Section 153 all sums of money claimable by a Panchayat Samiti under this Act may be recovered, on application to a Magistrate having jurisdiction in the district or any other place where the person from whom the money is claimable may for the time being be resident, by distress or sale of any immoveable property within limits of its Jurisdiction belonging to such person and the cost of such proceedings shall be recoverable in the same manner as the said sums of money.
 (2) An application made under sub-section (1) shall be in writing and shall be signed by the Executive Officer of the Panchayat Samiti but it shall not be necessary to present it in person.
+
+## Provision 130
+
 130. Power of Panchayat Samiti to delegate. - (1) Notwithstanding anything contained in this Act, a Panchayat a Samiti may by resolution delegate to the Chairman, Vice-Chairman, the Executive Officer or any other employee of the Panchayat Samiti or of the State Government, all or any of the powers conferred upon the Panchayat Samiti under this Act except the power to make by-laws.
 (2) The Chairman may, by an order In writing, delegates any Of his powers and functions also to the Vice-Chairman:
 Provided that he shall not delegate any powers or functions which the Panchayat Samiti expressly forbids him to delegate.
@@ -912,6 +913,9 @@ Provided that he shall not delegate any powers or functions which the Panchayat 
 (2) The Chairman of every Standing Committee shall in respect of the work of the Standing Committee be entitled to call for any information, return, statement, account or report from the office of the Panchayat Samiti and to enter on and inspect any immovable property of the Standing Committee.
 (3) Each Standing Committee shall be entitled to require attendance at its meetings any officer of the Panchayat Samiti who is connected with the work of the Standing Committee.
 (4) The Executive Officer shall under instructions of the Standing Committee, issue notices and secure the attendance of the officers of the Panchayat Samiti.
+
+## Provision 137
+
 137. Power of Panchayat Samiti to acquire hold and dispose of property. - (1) A Panchayat Samiti shall have the power to acquire, hold, dispose of property and to enter Into contracts:
 Provided that in all of acquisition or disposal of immovable property the Panchayat Samiti shall obtain the previous approval of the State Government.
 (2) All roads buildings or other works constructed by a Panchayat Samiti with its own funds shall vest in it.
@@ -944,6 +948,9 @@ Provided that the State Government may revoke any order made under this clause.
 (f) (f) charges and expenses incurred outside the Panchayat Samiti area when such application of funds is in the opinion of the Panchayat Samiti for the benefit of that area.,
 (g) (g) expenses and charges for the implementation of Community Development Programme subject to the general control and direction as the State Government or any other authority appointed by the State Government in this behalf, may from time to time Issue to the Panchayat Samiti with respect to the pattern and priority of the scheme under the aforesaid programme; and
 (h) (h) any other expenditure which the State Government may, on a recommendation of the Panchayat Samiti or otherwise declare to be a fit and proper charge on the Samiti Fund
+
+## Provision 141
+
 141. Minimum balance in Panchayat Samiti Fund. - Except with the previous sanction of the State Government the actual cash balance of the Panchayat Samiti Fund, excluding investments, the suspend balance of loans and grants of all kinds and receipts from the sale of land and buildings, shall not be permitted at any time to fall below an amount equal to ten per cent of the Panchayat Samiti income of the previous financial year excluding sales or maturity of investment and the amounts In suspense accounts:
 Provided that the actual coat price of such Post Office Cash certificate held by the Panchayat Samiti and such sums placed by the Panchayat, Samiti in fixed deposit with any bank as are not earmarked for specific purposes, may be reckoned as forming part of the actual cash balance.
 142. Annual Estimates of income and expenditure - (1) Every Panchayat Samiti shall on or before a prescribed day in each year hold, a meeting at which the Standing Committee for Finance, Audit and Planning shall submit to the Panchayat Samiti an estimate of income and expenditure hereinafter referred to as the "budget", of the Panchayat Samiti for the next financial year in such form as may be prescribed.
@@ -952,9 +959,21 @@ Provided that the actual coat price of such Post Office Cash certificate held by
 (4) The Zila Parishad will then consider the budget and if it has any recommendations to make, it will return these estimates to the Panchayat Samiti with such recommendations and the Panchayat Samiti shall thereupon either-
 (a) (a) accept and enforce the recommendations of the Zila Parishad; or
 (b) (b) if it does not accept the recommendations, or a thereof, repass the budget or the relevant part thereof, by a two-thirds majority of the total members of the Panchayat Samiti and thereafter, the budget, with such comments of the Panchayat Samiti shall be returned to the Zlia Parishad and thereupon, the Zila Parishad, after considering the aforesaid comments, pass order in regard thereto which shall be final.
+
+## Provision 143
+
 143. Audit of Accounts of Panchayat Samitis. - Accounts of the receipts and expenditure of every Panchayat Samiti shall be kept and made up in such form and manner as may he prescribed and the Panchayat Samiti shall make arrangements for the examination and audit of the accounts by such persons as the State Government appoints in this behalf.
+
+## Provision 144
+
 144. Inspection of Budget and Accounts of Panchayat Samiti. - Every Panchayat Samiti shall cause a copy of its budget sanctioned under Section 142 and of accounts made up under Section 143 to be kept at its office; and any member of the Panchayat Samiti may, at an reasonable times, inspect any such budget or account without payment of any fee.
+
+## Provision 145
+
 145. Publication of abstract of account of Panchayat Samitis. - A statement of the accounts of the Panchayat Samiti for each financial year, showing the Income of the Panchayat Samiti under each head of receipt, the charges for establishment, the works undertaken, the sums expended on each work and the balance, if any, of the Fund remaining unspent at the end of the year, shall be prepared by the Executive Officer in such form as may be prescribed, and an abstract of the same shall be published in the Official Gazette and in such other manner as the Panchayat Samiti may direct.
+
+## Provision 146
+
 146. The Local Rate. - (1) Except as hereinafter provided, all land shall be subject to payment of a rate to be called 'the local rate' at the rate of twenty-live passe per rupee of Its annual value.
 (2) The State Government may, by notification-
 (a) exempt any land or any class of land from the levy of the local rate;
@@ -964,8 +983,14 @@ Provided that the actual coat price of such Post Office Cash certificate held by
 
 147. Liability of local rate. - The land-holder shall be liable for the local rate:–
 Provided that where the land-holder pays the land revenue in kind to any assignee of revenue or any village headman shall be liable for the payment of local rate instead of the land-holder, and no demand shall be made by any such assignee, or village headman on the land-holder in respect of the payment of the rate.
+
+## Provision 148
+
 148. Appropriation of the proceeds of local rate. - The proceeds of local rate levied in the area of a Panchayat Samiti shall be allotted to that Panchayat Samiti and Zila Parishad in such ratio as the State Government it may consider appropriate:
 Provided that the State Government may direct that the whole or any portion of the net proceeds of the local rate levied within the Units of any Municipality or Cantonment, after deducting the expenses of collection shall be carried to the credit of the Municipal Fund or made available for the purpose of public Improvement In the Cantonment.
+
+## Provision 149
+
 149. Fixation measures by Panchayat Samitis. - (1) Subject to the general direction and control of the State Government and with the previous sanction of the Zila Parishad, the Panchayat Samitis may levy taxes, duties, cess and fees In accordance with the procedure specified in Section 150, -
 (a) (a) levy tolls on persons, vehicles or animals or any class of them at any toll-bar established by it on any road other than a kutcha road or any bridge vested in or under its management;
 (b) (b) levy tolls in respect of any ferry established by it or under its management;
@@ -979,6 +1004,9 @@ Provided that the State Government may direct that the whole or any portion of t
 (2) The Panchayat Samiti shall not undertake registration of a vehicle or levy fee therefore and shall not provide sanitary arrangements at places of worship or pilgrimage, fairs and melas within its jurisdiction or levy fee therefore if any, such vehicle has already been registered by any other authority under any law for the time being in force or if such provisions for sanitary arrangement as already been made by any other local authority.
 (3) The scales of tolls, fees or rates and the terms and conditions for the imposition thereof shall be such as may be provided by bye-laws.
 (4) Bye-laws to be made under sub-section (3) may provide for exemption from all or any of the tolls, fees or rates or in any class of cases.
+
+## Provision 150
+
 150. Procedure for imposing taxes under Section 149. - (1) A Panchayat Samiti may at a special meeting g pass a resolution to propose the imposition of any tax duty, cess or fee under Section 149, hereinafter, in this section referred to as tax.
 (2) When a resolution referred in sub-section (1) has been passed the Panchayat Samiti shall publish a notice deft~ the class of persons or description of property proposed to be taxed, the amount or rate of the tax to be Imposed and the manner of assessment to be adopted.
 (3) Any person likely to be affected by the proposed tax and object" to the same may within thirty days from the publication of the notice, send his objection in writing to the Panchayat Samiti and Samiti shall at a special meeting take his objection into consideration.
@@ -993,9 +1021,18 @@ Provided that the State Government may direct that the whole or any portion of t
 (8) that the proposed tax is to imposed as originally, proposed after further consideration the State Government shall take action in accordance with the provisions of sub-section
 (5).
 (10) A notification for the Imposition of a tax under this Act shall be conclusive evidence that the tax has been imposed in accordance with law.
+
+## Provision 151
+
 151. Power of Panchayat Samiti in to raise loans. - (1) The Panchayat Samiti may subject to the provisions of this Act, or any other law for the time being in force raise from time to time, with the approval of the State Government, loans for the purposes of this Act and create a sinking fund for the repayment of such loans.
 (2) A Panchayat Samiti may borrow money from the State Government or, with the previous sanction of the State Government, from banks or other financial institutions, for furtherance of its subjective on the basis of specific schemes as may be drawn up by the Panchayat Samiti for the purpose.
+
+## Provision 152
+
 152. Expenses of Panchayat Samiti. - The expenses of the Panchayat Samiti shall be charged to the Panchayat Samiti Fund.
+
+## Provision 153
+
 153. Recovery of rates, taxes etc. - All arrears of rates, taxes, fees, levies, tolls and cesses imposed under this Act and all arrears of sums due to from any contractor on account of the collection of such rates, taxes, tolls, fees, levies and cesses leased under this Act may be recovered as arrears of land revenue.
 
 ## Provision 154
@@ -1032,11 +1069,17 @@ Provided that –
 (i) the conditions of grant of leave allowance, more provident fund, pension, gratuity and annuity shall not be favourable than those prescribed for persons in the service of the State Government;
 (ii) no leave allowance, provident fund, pension, gratuity or annuity granted to an employee shall exceed the sum which, under any general or special order for the time being in force such employee would be entitled to if his service had been under the State Government.
 (2) Notwithstanding anything contained in sub-section (1), in respect of reservation of appointments and posts in favour of the members of Scheduled Castes and Backward Classes a Panchayat Samiti shall comply with such directions as may be issued by the State Government from time to time for ensuring adequate representation to such members in service under the Panchayat Samitis.
+
+## Provision 156
+
 156. Punishment and dismissal of employees of Panchayat Samitis. - (1) Subject to the right of appeal and revision under Section 216, a Panchayat Samiti may suspend, dismiss or otherwise punish its employees.
 (2) No employee of a Panchayat Samiti shall be dismissed or removed or reduced in rank until he has been given a reasonable opportunity of showing cause against the action proposed to be taken In regard to him:
 Provided that this sub-section shall not apply-
 (a) (a) where a person Is dismissed or removed or reduced In rank on the ground of conduct which has led to his conviction on a criminal charge; or
 (b) (b) where the Panchayat Samiti or any other authority empowered in this behalf by or under this Act is satisfied that for some reason, to be recovered by the Panchayat Samiti or the said authority in writing, it is not reasonably practicable to give to that person an opportunity of showing cause.
+
+## Provision 157
+
 157. State Government employees to be placed at the disposal of Panchayat Samitis. - (1) The State Government may by notification place at the disposal of a Panchayat Samiti such of its employees as are required for implementation of the schemes connected therewith and for such other duties and functions as may be assigned to them by the Panchayat Samiti from time to time.
 (2) The State Government employees referred to in sub-section (1) shall be under the administrative control of the Executive Officer of the Panchayat Samiti.
 (3) The conditions of service of the State Government employees referred to in sub-section (1) shall be the conditions of service applicable to the class of the State Government employees to which they belong and the provisions of Section 156 shall not be applicable to them:
@@ -1046,17 +1089,29 @@ Provided that the Panchayat Samiti shall, in respect of those employees exercise
 
 158. Government Employees Conduct Rules to apply to employees of Panchayat Samitis. – The Government Employees Conduct Rules, 1966 (or any other rules for the time being in force), as amended from time to time shall apply to the employees of a Panchayat Samiti in so far as they are not inconsistent with the provisions of this Act and the rules made thereunder:
 Provided that for the word "Government" and the words "Government employee" wherever they occur in the aforesaid rules, the words "Panchayat Samiti" and the words "Panchayat Samiti employee", respectively, shall be deemed to have been substituted.
+
+## Provision 159
+
 159. Employees of Panchayat Samiti not to be concerned in contracts. - (1) No employee of a Panchayat Samiti or a State Government employee whose services are placed at its disposal under Section 157 shall, in any way, be concerned or interested in any bargain or contract made with the Panchayat Samiti for any of the purposes of this Act.
 (2) If any such employee is so concerned or interested or undercolour of his office or employment, accepts any fee or reward whatsoever other than his proper salary and allowances, and is removed or dismissed from service on that account, he shall be debarred from future employment under this Act.
+
+## Provision 160
+
 160. Employees etc. to be public servants. - Every employee of a Panchayat Samiti, or of the State Government placed at its disposal under Section 157, every member and every contractor or agent appointed for the collection of tolls and fees shall be deemed to be a public servant within the meaning of Section 21 of the indian Penal Code, 1860.
 CHAPTER – VII
 CONSTITUTION OF ZILA PARISHADS AND CONDUCT OF THEIR
 BUSINESS
+
+## Provision 161
+
 161. Establishment of Zila Parishads. - (1) The State Government shall, by notification, direct that from the date which may be specified in the notification, there shall be constituted a Zila Parishad having jurisdiction, save as otherwise provided in this Act, over the entire district excluding such portions of the district as are included in a municipality or cantonment area or are under the authority of a municipal corporation or a notified area committee constituted under any law for the time being in force:
 Provided that a Zila Parishad may have its office in any area comprised within the excluded on of the district and in such area may exercise its powers and functions over the property and institutions under its own control or management:
 Provided further that Zila Parishads already constituted under the Punjab Panchayat Samiti Zila Parishads Act, 1961 shall be deemed to have been constituted under this Act.
 (2) Every Zila Parishad shall be the name of Zila Parishad be a body corporate by having perpetual succession and a common seal and subject to such restriction as are imposed by or under this Act or any other law for the time being in force, shall be vested with the capacity of suing or being sued in its corporate name, or acquiring, holding and transferring property or immovable, whether without or within the limits of the area over which it has authority, or entering Into contracts and of doing all things, necessary, proper or expedient for the purpose for which it is constituted.
 (3) Where a district is re-delimited, the State Government shall reconstitute the Zila Parishad for the re-delimited district under and in accordance with provisions of this Act.
+
+## Provision 162
+
 162. Composition of Zila Parishad. - (1) Every Zila Parishad shall consist of-
 (a) (a) the members directly elected from territorial constituencies In the district, each constituency electing one member.,
 (b) (b) all Chairmen of Panchayat Samitis.,
@@ -1077,6 +1132,9 @@ Provided further that the population of each territorial constituency shall, so 
 (2) Not less than one-third of the total number of seats reserved for the members of the Scheduled Castes under sub-section (1) shall be reserved for women belonging to the Schedule Castes.
 (3) Not less than one-third (including the number of seats reserved for women belonging to the Scheduled Castes) of the total number of seats to be filled by direct election in every Zila Parishad shall be reserved for Women and such seats may be allotted by rotation to different constituencies in a Zila Parishad.
 (4) One seat shall be reserved for Backward Classes in a Zila Parishad in which the population of Backward Classes is not less than twenty per cent of the total population of the District.
+
+## Provision 166
+
 166. Duration of Zila Parishads. - (1) Every Zila Parishad, except as is otherwise provided in this Act, shall continue for five years from the date appointed for the first meeting referred in Section 179 and no longer.
 (2) No amendment of any law for the time being in force shall have the effect of causing dissolution of a Zila Parishad, which is functioning immediately before such amendment, till the expiration of its duration specified in sub-section (1).
 (3) An election to constitute a Zila Parishad shall be completed-
@@ -1091,9 +1149,18 @@ Provided that where the remainder period for which the dissolved Zila Parishad w
 169. Reservation of offices of Chairmen and Vice-Chairmen of Parishads. There shall be reservation for the offices of Chairmen and Vice-Chairmen in the manner prescribed by the State Government-
 (a) (a) such number of offices of Chairmen and Vice-Chairmen of Zila Parishads for the persons belonging to the Scheduled Castes and the number of such offices bearing as nearly as may be the same pro-portion to the total number of offices in the State of Punjab as the population of the Scheduled Castes in the State of Punjab bears to the total population of the State of Punjab;
 (b) (b) not less than one-third of the total number of offices of the Chairmen and the Vice-Chairmen of the Zila Parishads in the State of Punjab shall be reserved for women.
+
+## Provision 170
+
 170. Rotation of reserved seats and offices after each Census. - The provisions of Section 107 in relation to the rotation of reserved seats and offices after each Census shall mutatis mutandis apply for reserved seats and offices of the Zila Parishads.
+
+## Provision 171
+
 171. Allowances to the Chairmen and Vice Chairmen and Member of Zila Parishad. - (1) The Chairman and Vice-Chairman of a Zila Parishad shall be entitled to such allowances, if any, as may be prescribed.
 (2) Every member of the Zila Parishad other than the Chairman and the Vice-Chairman shall be entitled to receive such sitting fee and other allowances as may be prescribed.
+
+## Provision 172
+
 172. Powers functions and duties of the Chairmen and Vice-Chairmen of Zila Parishads. - (1) The Chairman shall-
 (a) (a) convene and preside over and conduct meetings of the Zila Parishad.
 (b) (b) perform all the duties imposed and exercise all the powers conferred on the Chairman under this Act and rules made thereunder;
@@ -1132,8 +1199,14 @@ Provided that where the remainder of the period for which a member, Chairman or 
 (3) Upon dissolution of Zila Parishad under sub-section (1), the State Government shall constitute a Zila Parishad as specified under Section 161 and election to reconstitute such Zila Parishad shall be completed before the expiration of a period of six months from the date of dissolution:
 Provided that where the remainder of the period for which the dissolved Zila Parishad would have continued is less than six months, it shall not be necessary to hold any election under this sub-section for reconstituting the Zila Parishad for such period.
 (4) The Zila Parishad reconstituted upon the dissolution of the existing Zila Parishad before the expiration of its duration, shall continue only for the remainder of the period for which the dissolved Zila Parishad would have continued under section 166 had It not been so dissolved.
+
+## Provision 179
+
 179. Meetings of Zila Parishads. - (1) Every Zila Parishad shall hold meetings at least once in every three months, at such time and at the office of the Zila Parishad or such place which is a public place within local limits of the district concerned as the Chairman of the Zila Parishad may fix.
 (2) The provisions of Section 116 of this Act relating to the proceedings for holding meeting of the Panchayat Samitis shall mutatis mutandis apply in relation to the meeting of the Zila Parishads.
+
+## Provision 180
+
 180. Functions of Zila Parishads. - (1) Subject to such conditions as may be specified by the State Government from time to time, the Zila Parishad shall perform the following functions, namely: -
 (1) Agriculture: -
 (i) (i) promotion of measures to increase agricultural productions and to popularise the use of improved agricultural improvements and the adoption of improved agricultural practices;
@@ -1397,10 +1470,6 @@ Provided that the Director may at any time terminate such arrangement and thereu
 (i) (i) In the case of a Gram Panchayat the District Development and Panchayat Officer, and
 (ii) (ii) In the case of a Panchayat Samiti or a Zila Parishad, the Director; may make an order directing the person having custody of the fund of the Panchayat concerned, to make the payment in whole or in part from such fund and if such a person does not comply with the order, recover the amount from the fund of the Panchayat as arrears of land revenue.
 201. Power to call for proceedings of Panchayat. The State Government may call for and examine record of proceedings and the record of any executive order of any Panchayat or any officer or authority of the Panchayat for the purposes of satisfying itself as to the legality and propriety of any executive order passed therein and may confirm, modify or rescind the order.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 202
 

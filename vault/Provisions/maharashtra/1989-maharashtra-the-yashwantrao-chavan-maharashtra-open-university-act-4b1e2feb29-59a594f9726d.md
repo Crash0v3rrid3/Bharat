@@ -65,10 +65,6 @@ Provided that, there shall be credited and debited to such special head, only su
 Provided further that, the Board of Management may, by passing a special resolution, authorise transfer of any amount temporarily from one head to another in the University accounts.
 (5) The University Fund shall, at the discretion of the Board of Management, be kept in the State Bank of India, or in any Scheduled Bank as defined in the Reserve Bank of India Act, 1934, which holds a licence issued by the Reserve Bank of India under section 22 of the Banking Regulation Act, 1949, or in a Co-operative Bank approved by the State Government for the purpose, or be invested in securities 1989:Mah. XX Yashwantrao Chavan Maharashtra Open University 13 Act, 1989 authorised by the Indian Trusts Act, 1882, or, subject to the maximum limit of rupees five lakhs, in the shares of, or by giving loans to, the Consumers’ Co-operative Societies established for the purposes of the University, or recognised institutions.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 26
 
 26. Annual financial estimates.—(1) The annual financial estimates of the University for the ensuing finaicial year shall be prepared by the Finance Officer, under the direction of the Board of Management, at least five months before the commencement of the Financial year.

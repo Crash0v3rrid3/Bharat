@@ -11,6 +11,23 @@ Original: [[Statutes/central/2016-the-weapons-of-mass-destruction-and-their-deli
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Weapons of Mass Destruction and their Delivery Systems (Prohibition of Unlawful Activities) Implementation Rules, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.- In these rules, unless the context otherwise requires,-
+(a) "Act" means the Weapons of Mass Destruction and their Delivery Systems (Prohibition of Unlawful Activities) Act, 2005;
+(b) “Advisory Committee” means the Advisory Committee appointed under rule 3;
+(c) “member” means a member of the Advisory Committee and includes its Chairperson;
+(d) “notification” means a notification published in the Official Gazette;
+(e) "relevant activity" means any activity as identified under clause (j) of section 4 of the Act;
+(f) "section" means a section of the Act;
+(g) the words and expressions used in these rules and not defined but defined in the Act shall have the meanings respectively assigned to them in the Act.
+CHAPTER I Appointment of Advisory Committees, their composition, powers and duties
+
 ## Provision 3
 
 3. Appointment of Advisory Committees – The Central Government shall appoint the following Advisory Committees, namely:-
@@ -56,6 +73,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) Director, Policy Planning (Concepts and Training) Army ex officio member; Headquarters, Ministry of Defence-
 (l) Scientific Officer, Nuclear Controls and Planning Wing (NCPW), ex officio Member Department of Atomic Energy- Secretary;
 (2) The Chairperson and members of the Advisory Committee shall be appointed by a notification.
+
+## Provision 6
+
 6. Composition of Advisory Committee on Chemical Weapons and Related Items.- (1) The Advisory Committee on Chemical Weapons and Related Items shall consist of the following members, namely:-
 (a) Joint Secretary, National Authority Chemical Weapons ex officio Chairperson; Convention (NACWC)-
 (b) Director, Department of Chemicals and Petrochemicals, Ministry ex officio member; of Chemicals and Fertilizers-
@@ -115,6 +135,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 10
 
 10. Meetings of the Advisory Committee. – The Advisory Committee shall meet as and when the Chairperson deems necessary.
+
+## Provision 11
+
 11. Presiding at meetings. - The Chairperson shall preside at the meetings of the Advisory Committee.
 
 ## Provision 12
@@ -168,9 +191,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) to recommend reforms in Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) regulations outlined in Foreign Trade Policy and Hand Book of Procedures from time to time, without compromising on global security and non-proliferation objective.
 (2) The Advisory Committee may invite experts from other Government Departments or Public Sector Institutions in its meeting as per the requirement of agenda.
 CHAPTER II
+
+## Provision 18
+
 18. Identification, Designation, Categorization or Regulation of items related to certain activities.- For the purpose of identification, designation, categorization or regulation of the export, transfer, re-transfer, trans-shipment or transit of the items related to relevant activity under sub-section (1) of section 5 of the Act, the following items shall be regulated, namely:-
 (a) Items falling under the Special Chemicals Organisms Materials Equipment Technology (SCOMET) list as appearing in Appendix 3 of Schedule 2 of Indian Trade Clarification based on Harmonized System of Coding ITC (HS) Classification as notified under the Foreign Trade (Development and Regulation) Act, 1992 (22 of 1992) by the Director General of Foreign Trade.
 (b) Items falling under the Schedule of Prescribed Materials, Prescribed Equipment and Technology, notified under the Atomic Energy Act, 1962 (33 of 1962) by the Department of Atomic Energy.
+
+## Provision 19
+
 19. Licensing Authorities.- For the purpose specified under sub-section (2) of Section 7 of the Act-
 (a) The Director General of Foreign Trade or an officer authorized by him shall be the Licensing Authority for the purpose of export of items falling under Category 1 to 7 of the SCOMET (Special Chemicals Organisms Materials Equipment and Technologies) list as appearing in Appendix 3 of Schedule 2 of Indian Trade Clarification based on Harmonized System of Coding (ITC (HS)) Classification.
 (b) Joint Secretary, Industry and Minerals (I&M) in Department of Atomic Energy shall be the licensing authority for the purpose of export of the items falling under the Schedule of Prescribed Materials, Prescribed Equipment and Technology under the Atomic Energy Act, 1962 (33 of 1992). F.No. AE-I/1060/6/2016 AMANDEEP SINGH GILL, Jt. Secy.

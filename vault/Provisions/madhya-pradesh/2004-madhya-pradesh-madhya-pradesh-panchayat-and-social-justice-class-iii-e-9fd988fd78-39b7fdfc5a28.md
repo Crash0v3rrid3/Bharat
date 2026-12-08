@@ -11,45 +11,12 @@ Original: [[Statutes/madhya-pradesh/2004-madhya-pradesh-madhya-pradesh-panchayat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 12
+## Provision 7
 
-12. I I I I ! I I.—List of Candidates recommended by the Selection Committee.
-13. Direct recruitment by way of marginal competitive examination from clerical cadre to the post of Assistant Statistical Officer, Probation Officer, Panchayat and Social Education OrganiZer, Instructor (Panchayat Secretaries Training Centre and Sub-Auditor).
-14. Probation.
-15. Appointment by Promotion.
-16. Conditions relating to eligibilityfor promotion/transfer.
-
-## Provision 17
-
-17. I I.—Preparation of list of Suitable Candidates.
-18. Select List.
-19. Appointment in the Service from the Select List.
-20. Probation.
-21. Interp're~ation. :' Relaxation. " --- -: Saving.,,
-24. Repeal. Schedules
-MADHYA PRADESH PANCHAYAT AND SOCIAL
-JUSTICE CLASS-III (EXECUTIVE) SERVICE RECRUITMENT RULES, 2004 23-05-2009, Pub. in M.P. Rajpatra (Asadharan), dated 23-05-2009, p. 386
-(12).-Inexercise ofthe powers conferred by the proviso to Article 309 of the Constitution of India, the 'Governorof Madhya Pradesh hereby makes the followingrules for regulating the recruitment and conditions of service of the members of the Madhya Pradesh Panchayat and Social Justice Class-III (Executive)service, namely:-. Short title and commencemept.-(l) The short title of these rules may be called the Madhya Pradesh panchayat and Social Justice Class-III (Executive)Service Recruitment Rules, 2004..
-(2) They shall come into force with effect from the date of their publication in the "Madhya Pradesh Gazette"..
-2. Definitions.-In these rules, unless the context otherwise requires:-
-(a)..Appointing Authority~ in respect of the service or a. post means such authority to whom the powers to appoint in the service have been assigned by the Governme.nt; R.6 PAN. & SOCIAL JUSTICE CL.-III (EXE.)... RULES, 2004 (PR)
-(b) "Committee" means the epartmental Promotjon Committee/ Screening Committee/Selection Committee;
-(c) "Director" means the Director:Panchayat and Social Justice, Mad-hya Pradesh;
-(d) "Examination" means the competitive examination conduCted for the recruitment under Rule 11;
-(e) "Government" means the Government of Madhya Pradesh; (f1"Governor" means the Governor of Madhya Pradesh;.
-(g) "Other Backward Classes" means the other backward classes of citizens as specified by the State Government vide Notification No. F-8-5-, XXV-4-84, dated 26th December, 1984 as amended from time to time;
-(h) "Scheduled" means the Schedule appended to these rules; )-
-(i) "Scheduled Caste" means any caste, race or tribe or part of or group within a caste, race or tribe specified as Scheduled Caste with respect to the State of Madhya Pradesh under Article 341 of the Constitution of India; OJ "Schedule Tribe" means any tribe or tribal community or part of or. group within a tribe or tribal comm~nity specified as Scheduled Tribe with. respect to the State of Madhya Pradesh under Article 342 of the Constitu-. tion of India;
-(k) "Service" means the Madhya Pradesh Panchayat and Social Justice Class-III (Executive) Ser.rice:
-(1) "State" means the State of Madhya Pradesh. ... 3.:"Sc-ope'and Appl~tion::withbtii p'rejtitlite-'td the'generaJ.itjn5ftli~~--,-"O.,..,.---'--provisions contained in the Madhya Pradesh Civil Services (General Con-ditions of Service) Rules, 1961, these rules shall apply to every member of the Service..
-4. Constitution of Service.-The Service shall consist of the following persons, namely:-
-(a) Persons, who. at the -time--of coIIiIllencement of these rules are holding substantively/officiating the posts specified in Schedule-I;
-(b) Persons recruited to the semce before the commencement of these rules; and.__..__...._._._. _ ltra (c) Persons recruited to the service in accordanc'e with the provisions :ted of these rules. 386 5. £lassification, Scale of Pay etc.-The classification of the Service, the the scale of pay attached thereto and the number of.posts included in the the Service shall be in accordance with the provisions contained in Schedule-I: e of
-Provided that the Government may, from time to time add to or reduce SS- the number of posts included in the servict\ either on a permanent basis or temporary basis. wes 6. Method of Recruitment.-(l) Recruitment of the service, after the s-III Commencement of these rules, shall be made by the following methods, namely:-heir (a) By direct recruitment, by competitive examination or by inter-view or by both; res:- (b) By promotion of members of the Service as shown in Schedule-IV:.-~ans )een (c) By transfer or deputation of the persons who hold a substantive or officiating capacity in such posts in such service, as may be (PR) PAN. & SOCIAL JUSTICE CL.-III (EXE.)... RULES, R. s:..Jecifiedin this behalf by the State Government.
-(2) The number of persons recruited under clause (b) or clause (c) of sub-rule (1) shall not at any time exceed the percentage shown in Schedule-II of the number of duty posts as specified in Schedule-I.
-(3) Subject to the provisions of these rules, the method or methods for recruitment to be adopted for the purpose of filling any particular vacancy or vacancies in service, as may be required to be filled during any particular period of recruitment and the number of persons to be recruited by each method shall be determined on each occasion by the Appointing Authoritv in consultation with the Government.
-(4) Notwithstanding anything contained in sub-rule (1), if in the opinion ofthe Appointing Authority the exigencies ofthe service so require, the appointing authority may with prior Concurrence of the Government in the General Administration Department adopt such method of recruit-ment to the service' other than those specified in the said sub-rule as it may by order issued in this behalf, prescribe.
 7. Appointment to the service.-All appointments to the service after commencement of these rules, shall be made by the Appointing Authority and no such appointment shall be made except after selection by one of the methods of recruitmcnt specified in Rule 6.
+
+## Provision 8
+
 8. Conditions of Eligibility for Direct Recruitment.-In order to be eligible for selection/ examinations a candidate must satisfy the following conditions, namely:-'.' ''il) Age.-(i) He' must -have attained the a,gespecified in_~q.1llIl1(::q?.)_~f '_ Schedule III and not attained the age specified in column (4) of the said . Schedule on the first day of January next followingthe date of commen-.cement of the examjn'.ation/ selection.
 (ii) No candidate shall be eligible for appointment to a service or post, who has married before the minimum age fixed for marriage..
 (iii) No candidate shall be eligiblefor appointment to a service or post, who has more than two living children on ofwhom in born on or after 26th January, 2001.
@@ -73,8 +40,17 @@ Explanation.-The "term Ex-Service-man" denotes a person who belongs to any of th
 (2) Educational Qualification: The candidate must po.ssess the educational qualificatio.ns prescribed far the service as shown in Schedule-III; Pro.vided that-_.-- (a). In. exceptio.nal.cases the APPOinting-Autho.rity-may.treat as.. _. qualified any candidate, who tho.ugh nat po.ssessing any o.fthe qualificatio.ns prescribed in these rules, but has passed ex-aminatio.ns co.nducted by other Institutio.ns/Universities by such standard, which the appo.inting autho.rity co.nsiders the candidate to. appear in. eXaminatio.n/ selectio.n; and
 (b) Candidates, who. are otherwise qualified but have taken degrees fro.m fo.reign Universities,. being Universities nat specifically reco.gnised by the Go.vernment may alSo. be co.nsidered far appearing in the eXaminatio.n/ selectio.n at the discretio.n o.fthe . Appo.inting Autho.rity. '.- - - - ---__ _
 (3) Fees: The candidate must pay the fees prescribed by the Appoint-ing Autho.rity.
+
+## Provision 9
+
 9. Disqualification.-Any attempt an the part of a candidate.to. o.btain suppo.rt far his candidature by any m~ans may be held by the Appo.inting Autho.rity to. disqualify him far eXaminatio.n/ selectio.n.
+
+## Provision 10
+
 10. Appointing authority decision regarding eligibility of can-didates shall be final.-The decisio.n o.ftq.e Appo.inting Autho.rity as to. the eligibility o.r o.therwise o.f a candidate ~fo.r appearing in the examina-tio.n/ selectio.n shall be final and no. candidate, to. wham a certificate o.f admissio.n has nat. been issued by the Appo.inting Autho.rity shall be allo.wed to. appear in the examinatio.n/interview. -
+
+## Provision 11
+
 11. Direct Recruitment by selection.-(l) (i) Co.mpetitive examinatio.n far recruitment to. the serVice shall be held- at such intervals as the appo.inting autho.rity may iIi.co.nsultatio.n with the Go.vernment determine fro.m time to. time. R.12 PAN. & SOCIAL JUSTICE CL.-III (EXE.).... RULES, 2004 (PR)
 (ii) The examination shall be conducted by the appointing authority in accordance with such orders as may be issued by the Government from time to time.
 (2) There shall be reserved post for the candidates belonging to the Scheduled Castes, Scheduled Tribes and other Backward classes at the stage of direct recruitment in accordance with the provisions contationed in the Madhya Pradesh Lok Seva (Anusuchit Jatiyon, Anusuchit Jan Jatiyon Aur Anya Pichhade Vargon Ke Liye Arakshan) Adhiniyam 1994 (No.21 of 1994) and as per the orders issued by the Government from time ~~.
@@ -84,39 +60,33 @@ Explanation.-The "term Ex-Service-man" denotes a person who belongs to any of th
 (7) There shall be reserved post for ex-s~rvicemen accordance with the directions of the General Administration Departrnenf. T
 (8) In such cases, Where experience of some period has been prescribed as an essential condition for the filling up the posts to be filled in by direct recruitment and it is found in the opinion of the appointing. authority that sufficient number of candidates belonging to Scheduled Castes, Scheduled Tribes and Other Backward Classes may not be avail-able.the appointing_authority may relax such.condition_oLexp_exlenc_te_Q _ the candidates of scheduled castes available in sufficient number, the competent authority may relax such condition of experience to the can-didates of Scheduled Castes, Scheduled Tribes and Other Backward Classes after consultation with State Government.
 (9) If a sufficient number of candidate belonging to the scheduled "~ castes and the Scheduled Tribes are not available for filling all the vacancies reserved. for them, the remairllng vacancies shall not be filled from other candidates without prior permi~$ion of Government and vacan-cies shall be reserved for candidates belonging to the Scheduled Castes and Scheduled Tribes for the next selection..~
-12. List of Candidates recommended by the Selection Committee.-( ) The Selection Corpmittee shall prepare and forward a list to the appointing authority arranged in order or merit of the candidates who have qualified by such standards as determined by the selection committee may e determine and the list of candidates belonging to. the Scheduled Castes, e Scheduled Tribes and Other Backward Classes, who though not qualified by such standard, but are declared by the committee to be suitable for (PR) PAN. & SOCIAL JUSTICECL.-III (EXE.)... RULES, R. appointment in the service, with due regard to the ma~ntenance of efficien-/ cy in administration shall send to the Appointing Authority. The list shall I also be published for general public information.. j /!
-(2) Snbject to th~ provisions of these rules and of the Madhya Pradesh j CivilServices (General conditioD.sof service) Rules,. Candidates will I be considered for appointment to the available vacancies from the list in the order, in Which their names appear in the list. ! t (3)The inclusioll of a candidate's name in the list, confers no right to the appointment unless the appointing authOrity is satisfied after such enquiry as it may be considered necessary that the candidate is equitable in all respect for appointment to the Service.
-(4) The list shall be valid for a period of one year from the date of issue by the committee. appointing authority shall determine every year the date to conduct the marginal competative examination as per scheme stated in Schedule- V for the recruitment to the posts of Assistant Statistical Officer, Probation Officer,Panchayat and Social Education Organiser, Instructor (Panchayat Secretaries Training Centre) and Sub-Auditor from the clerical services of the Directorate of Panchayat and Social Justice and Regional Officers.
-(2) There shall be reserved post for the candidate belonging to Scheduled Castes, Schedukd Tribes and Other-Backward Classes -at the " --stage--ofdirect-recru-itment in accordance with the provisions of Madhya Pradesh Lok Seva (Anusuchit Jatiyon/ Anusuchit Jan Jatiyon Aur Anya Pichhade Vargon Ke LiyeArakshan) Adhiniyam, (No. of ) and according to the orders of the State Government issued from time to time. - (3)1bere, shall be reserved posts for the women candidates in accord-ance with. provisions of the Madhya Pradesh Civil Service (Special provi.sionfor the appointment of women) Rules,.-
-(4) In fillingthe vacancies so reserved, candidates who are members of the Scheduled Castes, Scheduled Tribes and Other Backward Classes shall be considered -for appointment in the r>tdet; ill wliich-Uieii-names---------appear in the list referred to in Rule, irrespective of their relative rC\Ilk in comparison to other candidates.
-(5) The list of qualified candidates as per merit and standard specified in Schedule-V and-ollie llst of those candidates of Scheduled Castes, Scheduled Tribes and Other Backward Classes, who are not qualified as per standard, but to whom the appointing authority has declared suitable for appointment in the service keeping iAview the maintenance of efficien-cy in the administration shall be preparec;l.The list shall remain effective finally for one year from the date of its pr~paration.
-(6) Subject to the provisions of these rules, the candidates will be considered in respect of appointment on the available vacancies in the order, in which their names appear in the list. The inclusion of name of any candidate in the list confers no right to the appointment, unless the appointing authority is satisfied after such -enquiry, as it may deem necessary, that the candidate is suitable in all respect for appointment to the service. R.17 PAN. & SOCIAL JUSTICE CL.-III (EXE.)... RULES, (PR) . Probation.-Every person appointed in the service shall be ap-pointed on probation for a period of two years. " 15. Appointment by Promotion.-(1) There shall be constituted a committee consisting of the members mentioned in Schedule-IV for making a preliminary selection for p::"omotionof eligible candidates:
-Providedthat if the nominated member other than the member presid-ing the promotion/ screening committee in respect of the posts to be filled up by promotion do not represent the category of Scheduled Caste or Scheduled Tribe~ then one member belonging to Scheduled Caste or Scheduled Tribes category of the same status shall be included in the promotion/ screening committee and the number of members of promo-tion/ screening comnlittee shall be extended to that limit.
-(2) The promotion of the members of service specified in column (2)of Schedule-IVto the posts as specified on column (3)there of, the eligibility of candidate, selection process and appointment by promotion shall be in accordance with the provisions as specified in Madhya Pradesh Public Service (Promotion)Rules, 2002.
-(3) Certification by the appointing authority.-Every Appointing Authority shall endorse on the promotion order to be issued by him, a certificate to the effect that he has complied with the provision of the Madhya Pradesh LokSeva (Anusuchit Jatiyon, Anusuchit Jan Jatiyon Aur Anya Pichhade Vargon Ke Liye Arakshan) Adhiniyam, 1994 (No. 21 of 1994) and the Madhya Pradesh Public Services (Promotion) Rules, 2002 and the instructions issued in the light of the provisions of the said Act -ana -n)' arid has Riiles the'state G6veiiurient tliatne full cbgriiiance of the -,----------. provisions of sub-section (1)of Section 6 of the said Adhiniyam.
-(4) The committee shall meet at such futervals as the Appointing Authority may direct but ordinarily not exceeding one year.
+
+## Provision 16
+
 16. Conditions relating to eligibility for promotion/transfer.- (1) Subject to the provisions of sub-rule (2),the committee shall consider the cases of all those persons, who as on the first day of January of that year .had completed such number of years of service, whether officiating or substantive in the posts from which promotion is to be made or any other ..post pr posts decl.~e~t~_ql.liv:aletnhtereto byJheGoyemment,.as spe_cified _ in column (3) of schedule IV and are within the Zone of consideration in accordance with the provision of sub rule (2).
 Explanation. -Manner of computation for eligibility for promotion period of qualifying service on 1st January of the relevant year, in which departmental promotion committee is convened shall be counted from the calendar year in which the public servant has joined the feeder cadre/part of service/pay scale of the post and not from the date of joining of the cadre / part of service/ pay scale of the post. \..
 (2) For the Zone of consideration for prwnotion the provisions of Madhya Pradesh Public Services (Promotion)R\iles, 2002 shall apply.
-17. Preparation of list of Suit~ble Candidates.-(1) The cominittee shall prepare a list of such persons as to satisfy the conditions prescribed in Rule-16 and as are held by the committee to be suitable for promo-tion/transfer to the service. The list shall be sufficient to cover the vacancies anticipated on account of retirement/promotion during the course of one year from the date of preparation of the select list. Areserve list consisting of 25 percent of the number of persons included in the said (PR) PAN. & SOCIAL JUSTICE CL..I I (EXE.) '" RULES, R.18 select list shall also be proposed to meet the unforeseen vacancies OCcur-ring during the course of the afores~d period.,
-(2) The criteria for preparation of select list shall be based on ~eniority subject to fitness as per provision of the Madhya Pradesh Public Services (Promotion)Rules, 2002.
-(3) The names of persons included in the select list shall be arranged in order of seniority in the service or posts as specified in column (1) of schedule N at the time of preparation of each select list.
-Explanation. -The person, whose name is included in' select list but who is not promoted during the validity of list. shall have no claim of seniority over those persons considered in a subsequent selection merely by the fact of his earlier selection.
-(4) If in the process of selection, review or revision it is proposed to supersede any member of the service, the cOmmittee shall record its reasons for the proposed supersession. . Select List.-(1) The appointing authority shall consider the list ' prepared by committee alongwith other documents received from the committee and unless its considers any change necessary approve list.
-(2) If the appointing authority considers it necessary to make any change in the list received from the cOmmitteehe shall inform the COmmit-tee of the'changes proposed and after taking into account the comments if any. of the committee any approve the list finally Withsuch modifications if any, as any in the opinion be just and proper.
-(3) The list as finally~ppr.-Qyeq.py)J1aep: pointing authOrity-shalfrroin--- _ --, -,-,----select list for promotion of the' members of service from the posts men-tioned in column (2) of Schedule-IV t the posts mentioned in column (3) of said Schedule.
-(4) The select list shall ordinarily be inforce for a period of one year, until it is reviewed or revised in accordance With sub- rule (4) of rule 16, but its validity shall not be extended beyond a total period of months from the date of its preparation: - -
-Provided that in the event of a grave lapse in the conduct or perfor-mance of duties on the part of any person included in the select list, ?- _ special review of the select list may--be--made-at -the- mstaiice-o( ilie '- appointing authOrity and if the COmmitteelnay, if it deems fit,-remove the name of such person from the select list. ' . Appointment in the Service from the Select List.-Appointments of the employees included in the Select List to the posts borne on the cadre of the service,shall folIowthe order in which the names of such employees appear in the select list.,, '
+
+## Provision 20
+
 20. Probation.-Every person prom\ oted the serv, ice shall be appointed on probation for a period of two years., . Interpretation.-If any question! arises relating to the interpreta-tion of these rules, it shall be referred to the Government, whose decision thereon shall be fmal.
+
+## Provision 22
+
 22. Relaxation.-Nothing in these rules shall be construed to limit or abridge the power of the Governor to deal Withthe case of any person, to whom these rules apply in such manne:r'_,as-inayappear to it to be just and equitable. PrOvided that the' case shall not be dealt With in any manner, less favourable to him than that provided in these rules. -------------------------'-----------------R.5 PAN. & SOCIAL JUSTICE CL. IV~... RECR. RULES, 2006 (PR) '23. Saving.-Nothing in these rules shall affect reservation, relaxation and other condition requi{-ed to be provided for the scheduled castes, scheduled tribes and other backward classes in accordance with the orders issued by the State Government from time in this regard.
 24. Repeal-AlI'rules corresponding to these and inforce immediately before the commencement of these rules are hereby repealed in respect of matters covered by these rules:
 Provided that any order made or action taken under the rules so repealed shall be deemed to have been made or taken under' the cor-responding provisions of these rules. Schedules not reproduced ( ).J
 MADHYA PRADESH PANCHAYAT AND SOCIAL JUSTICE CLASS IV SERVICES RECRUITMENT RULES, 2006 p: patra (Asadharan), dated - -, 1186(2).-In exercise of the powers conferred by_the proviso to Article of the Constitution of Ind,ia, the --Governor of Madhy:~rl?-raaesh:herebymakes:tlie--r6lloWiIig rules relating t -~ -,-~ the recruitment of the Madhya Pradesh and Social Justice Class N Services, namely:-
+
+## Provision 1
+
 1. Short title. -These rules may be called the Madhya Pradesh Panchayat and Social Justice Class IVServices Recruitment Rules, 2006.
-2. Application. -1bese rules shall apply to the posts as specified in -I Column (2) of the Schedule appended to these rules.
+
+## Provision 3
+
 3. Classification and Scales of Pay etC.-The Classification of the service the number of posts included in the Service and the Scale of pay ----attached-ther..eio-and the method of recruitment in the.service_and age liI1.1i,t _ and other matters shall be in accordance with the provisions contained in ColUmn (3) to (10) of the said Schedule.
-4. Reservation.-(l) There shall be reserved posts for the persons belonging to the Scheduled Castes, Scheduled Tribes and Other Backward Classes at the stage of the direct recruitment in accordance with the provisions contained in the Madhya Pradesh Lok Seva (Anusuchit J atiyon, Anusuchit Jan Jatiyon Aur Anya Pichhade Vargon Ke Liye Arakshan) Adhiniyam, 1994 (No. 21 of 1994). '
-(2) Reservation in promotion to the Government servants belonging to the Scheduled Castes, Scheduled Tribes will be made in accordance with the provisions of the Madhya Pradesh Public Services (Promotion) Rules, 2002.
-(3) Reservation for women candidates shall be made in accordance with the provisions of the Madhya Pradesh' Civil Services (Special Provisions for appointment of women) Rules, 1997.
+
+## Provision 5
+
 5. Conditions of Eligibility for Direct Recruitment. -In order to be eligible for selection/examination a candidate must satisfy the following conditions, namely:-
 

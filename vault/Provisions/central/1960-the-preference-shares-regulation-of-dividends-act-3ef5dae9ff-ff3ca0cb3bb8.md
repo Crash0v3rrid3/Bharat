@@ -28,10 +28,6 @@ Provided that it shall not apply to the State of Jammu and Kashmir* except to th
 (e) “stipulated dividend”, in relation to a preference share, means the fixed amount or the amount calculated at fixed rate which the holder of such share has a preferential right to be paid as dividend;
 (f) all other word and expressions used but not defined in this Act and defined in the Companies Act shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Regulation of dividends on preference shares in certain cases.—(1) Where the stipulated dividend in respect of a preference share of a company issued and subscribed for before the 1st April, 1960,—
@@ -48,10 +44,6 @@ Provided that it shall not apply to the State of Jammu and Kashmir* except to th
 (ii) by eleven per cent. of the stipulated dividend in the cases referred to in sub-section (3).
 (5) For the purposes of sub-section (1), sub-section (3) and sub-section (4), any reference therein to the stipulated dividend shall, in respect of a preference share issued and subscribed for on or before the 31st March, 1959, be construed as a reference to the stipulated dividend as on that day.
 (6) For the removal of doubts, it is hereby declared that any reference in this section and section 4A to deduction made from a dividend “on account of income-tax payable by the company” does not include any amount deducted by the company from the dividend under section 194 of the Income-tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 194]]
 
 ## Provision 4
 

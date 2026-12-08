@@ -11,6 +11,11 @@ Original: [[Statutes/central/2014-chapter-xii-the-companies-meetings-of-board-an
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. (1) Short title and commencement.- (1) These rules may be called the Companies (Meetings of Board and its Powers) Rules, 2014.
+(2) They shall come into force on the 1st day of April, 2014.
+
 ## Provision 2
 
 2. Definitions.-(1) In these rules, unless the context otherwise requires,—
@@ -20,6 +25,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “Form” or “e-Form” means a form set forth in Annexure to these rules which shall be used for the matter to which it relates;
 (e) “section” means the section of the Act.
 (2) Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said Rules.
+
+## Provision 3
+
 3. Meetings of Board through video conferencing or other audio visual means.- A company shall comply with the following procedure, for convening and conducting the Board meetings through video conferencing or other audio visual means.
 (1) Every Company shall make necessary arrangements to avoid failure of video or audio visual connection.
 (2) The Chairperson of the meeting and the company secretary, if any, shall take due and reasonable care-
@@ -56,18 +64,30 @@ Explanation.- A director participating in a meeting through video conferencing o
 (b) Every director who attended the meeting, whether personally or through video conferencing or other audio visual means, shall confirm or give his comments in writing, about the accuracy of recording of the proceedings of that particular meeting in the draft minutes, within seven days or some reasonable time as decided by the Board, after receipt of the draft minutes failing which his approval shall be presumed.
 (c) After completion of the meeting, the minutes shall be entered in the minute book as specified under section 118 of the Act and signed by the Chairperson.
 Explanation.-For the purposes of this rule, “video conferencing or other audio visual means” means audio- visual electronic communication facility employed which enables all the persons participating in a meeting to communicate concurrently with each other without an intermediary and to participate effectively in the meeting.
+
+## Provision 4
+
 4. Matters not to be dealt with in a meeting through video conferencing or other audio visual means.-(1) The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-
 (i) the approval of the annual financial statements;
 (ii) the approval of the Board’s report;
 (iii) the approval of the prospectus;
 (iv) the Audit Committee Meetings for consideration of accounts; and
 (v) the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.
+
+## Provision 5
+
 5. Passing of resolution by circulation.- A resolution in draft form may be circulated to the directors together with the necessary papers for seeking their approval, by electronic means which may include E-mail or fax.
+
+## Provision 6
+
 6. Committees of the Board.-The Board of directors of every listed companies and the following classes of companies shall constitute an Audit Committee and a Nomination and Remuneration Committee of the Board-
 (i) all public companies with a paid up capital of ten crore rupees or more;
 (ii) all public companies having turnover of one hundred crore rupees or more;
 (iii) all public companies, having in aggregate, outstanding loans or borrowings or debentures or deposits exceeding fifty crore rupees or more.
 Explanation.- The paid up share capital or turnover or outstanding loans, or borrowings or debentures or deposits, as the case may be, as existing on the date of last audited Financial Statements shall be taken into account for the purposes of this rule.
+
+## Provision 7
+
 7. Establishment of vigil mechanism.-(1) Every listed company and the companies belonging to the following class or classes shall establish a vigil mechanism for their directors and employees to report their genuine concerns or grievances-
 (a) the Companies which accept deposits from the public;
 (b) the Companies which have borrowed money from banks and public financial institutions in excess of fifty crore rupees.
@@ -75,6 +95,9 @@ Explanation.- The paid up share capital or turnover or outstanding loans, or bor
 (3) In case of other companies, the Board of directors shall nominate a director to play the role of audit committee for the purpose of vigil mechanism to whom other directors and employees may report their concerns.
 (4) The vigil mechanism shall provide for adequate safeguards against victimisation of employees and directors who avail of the vigil mechanism and also provide for direct access to the Chairperson of the Audit Committee or the director nominated to play the role of Audit Committee, as the case may be, in exceptional cases.
 (5) In case of repeated frivolous complaints being filed by a director or an employee, the audit committee or the director nominated to play the role of audit committee may take suitable action against the concerned director or employee including reprimand.
+
+## Provision 8
+
 8. Powers of Board.-In addition to the powers specified under sub-section (3) of section 179 of the Act, the following powers shall also be exercised by the Board of Directors only by means of resolutions passed at meetings of the Board.-
 (1) to make political contributions;
 (2) to appoint or remove key managerial personnel (KMP);
@@ -85,30 +108,51 @@ Explanation.- The paid up share capital or turnover or outstanding loans, or bor
 (7) to invite or accept or renew public deposits and related matters;
 (8) to review or change the terms and conditions of public deposit;
 (9) to approve quarterly, half yearly and annual financial statements or financial results as the case may be.
+
+## Provision 9
+
 9. Disclosures by a director of his interest.-(1) Every director shall disclose his concern or interest in any company or companies or bodies corporate (including shareholding interest), firms or other association of individuals, by giving a notice in writing in Form MBP 1.
 (2) It shall be the duty of the director giving notice of interest to cause it to be disclosed at the meeting held immediately after the date of the notice.
 (3) All notices shall be kept at the registered office and such notices shall be preserved for a period of eight years from the end of the financial year to which it relates and shall be kept in the custody of the company secretary of the company or any other person authorised by the Board for the purpose.
+
+## Provision 10
+
 10. Loans to Director etc. under section 185.-(1) Any loan made by a holding company to its wholly owned subsidiary company or any guarantee given or security provided by a holding company in respect of any loan made to its wholly owned subsidiary company is exempted from the requirements under this section; and
 (2) Any guarantee given or security provided by a holding company in respect of loan made by any bank or financial institution to its subsidiary company is exempted from the requirements under this section:
 Provided that such loans made under sub-rule(1) and (2) are utilised by the subsidiary company for its principle business activities.
+
+## Provision 11
+
 11. Loan and investment by a company under section 186 of the Act.- (1) Where a loan or guarantee is given or where a security has been provided by a company to its wholly owned subsidiary company or a joint venture company, or acquisition is made by a holding company, by way of subscription, purchase or otherwise of, the securities of its wholly owned subsidiary company, the requirement of sub-section (3) of section 186 shall not apply:
 Provided that the company shall disclose the details of such loans or guarantee or security or acquisition in the financial statement as provided under sub-section (4) of section 186.
 (2) For the purposes of clause (a) of sub-section (11) of section 186, the expression “business of financing of companies” shall include, with regard to a Non-Banking Financial Company registered with the Reserve Bank of India, “business of giving of any loan to a person or providing any guaranty or security for due repayment of any loan availed by any person in the ordinary course of its business”.
 (3) No company registered under section 12 of the Securities and Exchange Board of India Act, 1992 and also covered under such class or classes of companies which may be notified by the Central Government in consultation with the Securities and Exchange Board, shall take any inter-corporate loan or deposits, in excess of the limits specified under the regulations applicable to such company, pursuant to which it has obtained certificate of registration from the Securities and Exchange Board of India.
+
+## Provision 12
+
 12. Register.-(1) Every company giving loan or giving guarantee or providing security or making an acquisition of securities shall, from the date of its incorporation, maintain a register in Form MBP 2 and enter therein separately, the particulars of loans and guarantees given, securities provided and acquisitions made as aforesaid.
 (2) The entries in the register shall be made chronologically in respect of each such transaction within seven days of making such loan or giving guarantee or providing security or making acquisition.
 (3) The register shall be kept at the registered office of the company and the register shall be preserved permanently and shall be kept in the custody of the company secretary of the company or any other person authorised by the Board for the purpose.
 (4) The entries in the register (either manual or electronic) shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose.
 (5) For the purpose of sub-rule (4), theregister can be maintained either manually or in electronic mode.
 (6) Theextracts from the register maintained under sub-section (9) of section 186 may be furnished to any member of the company on payment of such fee as may be prescribed in the Articles of the company which shall not exceed ten rupees for each page.
+
+## Provision 13
+
 13. Special Resolution.-(1) Where the aggregate of the loans and investment so far made, the amount for which guarantee or security so far provided to or in all other bodies corporate along with the investment, loan, guarantee or security proposed to be made or given by the Board, exceed the limits specified under section 186, no investment or loan shall be made or guarantee shall be given or security shall be provided unless previously authorised by a special resolution passed in a general meeting.
 Explanation.-For the purpose of this sub-rule, it is clarified that it would sufficient compliance if such special resolution is passed within one year from the date of notification of this section.
 (2) A resolution passed at a general meeting in terms of sub-section (3) of section 186 to give any loan or guarantee or investment or providing any security or the acquisition under sub section (2) of section 186 shall specify the total amount up to which the Board of Directors are authorised to give such loan or guarantee, to provide such security or make such acquisition:
 Provided, that the company shall disclose to the members in the financial statement the full particulars in accordance with the provision of sub-section (4) of section 186.
+
+## Provision 14
+
 14. Investments of company to be held in its own name.-(1) Every company shall, from the date of its registration, maintain a register in Form MBP3 and enter therein, chronologically, the particulars of investments in shares or other securities beneficially held by the company but which are not held in its own name and the company shall also record the reasons for not holding the investments in its own name and the relationship or contract under which the investment is held in the name of any other person.
 (2) The company shall also record whether such investments are held in a third party’s name for the time being or otherwise.
 (3) The register shall be maintained at the registered office of the company. The register shall be preserved permanently and shall be kept in the custody of the company secretary of the company or if there is no company secretary, any director or any other officer authorised by the Board for the purpose.
 (4) The entries in the register shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose.
+
+## Provision 15
+
 15. Contract or arrangement with a related party.-A company shall enter into any contract or arrangement with a related party subject to the following conditions, namely:-
 (1) The agenda of the Board meeting at which the resolution is proposed to be moved shall disclose-
 (a) the name of the related party and nature of relationship;
@@ -137,10 +181,6 @@ Explanation.- (1) The Turnover or Net Worth referred in the above sub-rules shal
 (c) nature of relationship;
 (d) nature, material terms, monetary value and particulars of the contract or arrangement;
 (e) any other information relevant or important for the members to take a decision on the proposed resolution.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 16
 

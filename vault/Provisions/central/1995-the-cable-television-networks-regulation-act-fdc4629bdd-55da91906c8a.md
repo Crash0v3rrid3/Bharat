@@ -51,10 +51,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 REGULATION OF CABLE TELEVISION NETWORK
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 3]]
-
 ## Provision 3
 
 3. Cable television network not to be operated except after registration.—No person shall operate a cable television network unless he is registered as a cable operator under this Act.

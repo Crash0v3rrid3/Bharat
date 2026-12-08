@@ -29,13 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (vii) “prescribed” means prescribed by rules made under this Act.
 (2) The other words and expressions used but not defined in this Act shall have the meanings assigned to them in the Code.
 
-## Provision 3
-
-3. Act not to apply to certain inams.— Nothing in this Act shall apply to––
-(i) devastan inams or inams held for religious or charitable institution; and
-(ii) inams other than Bhil Naik Inams held for service useful to Government in a inam village or inam land.
-Explanation.––For the purposes of this section an inam held for a religious or charitable institution shall mean a Devasthan or Dharmadaya inam granted or recognised by the ruling authority for the time being for a religious or charitable institution and entered as such in the alienation register kept under section 53 of the Code or in the records kept under the rules made under the Pensions Act, 1871(XXIII of 1871).
-
 ## Provision 4
 
 4. Abolition of Bhil Naik Inam and resumption of inam village and lands.— Notwithstanding any settlement, grant, sanand or order or any law for the time being in force, with effect from and on the appointed date––
@@ -72,10 +65,6 @@ Explanation.–– For the purposes of this section and section 6, land shall be
 (4) Any person aggrieved by the award of the Collector made under sub-section (2) may appeal to the Maharashtra Revenue Tribunal constituted under the Bombay Revenue Tribunal Act, 1957 (Bom. XXXI of 1958) within 60 days from the date of the award.
 (5) In deciding appeals under sub-section (4), the Maharashtra Revenue Tribunal shall exercise all the powers which a Court has and follow the same procedure which the Court follows in deciding appeals from the decree or order of an original Court under the Code of Civil procedure, 1908 (V of 1908).
 (6) In computing the period for filing appeals the provisions of sections 4, 5, 12 and 14 of the Indian Limitation Act, 1908 (IX of 1908), shall apply to the appeals made under this section.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 8
 

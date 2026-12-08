@@ -337,10 +337,6 @@ CONCILIATION BOARD
 40. Judicial proceeding.—Every proceeding before the Board shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code, 1860 and the Board shall be deemed to be a Civil Court for the purpose of section 195 and Chapter XIV of the Code of Criminal Procedure, 1973.
 CHAPTER - VI CONCILIATION PROCEEDINGS.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 41
 
 41. Application and scope.—Any dispute, claim or difference arising out of or in connection with or in relation to any Concession Agreement or contract between the Government Agency or Local Authority on the one hand and the Developer on the other hand, shall as far as possible, be amicably settled between the parties. In the event of any dispute, claim or difference not being amicably resolved, such dispute, claim or difference shall be referred to the Conciliation Board.
@@ -357,10 +353,6 @@ CHAPTER - VI CONCILIATION PROCEEDINGS.
 43. The Board and certain Enactments Central Act 26 of 1996 Central Act 5 of 1908 Central Act 1 of 1872. Co-operation of the parties with the Board.—The provisions of section 66 of the Arbitration and Conciliation Act, 1996 shall apply to the Board as regards the Code of Civil Procedure, 1908 and the Indian Evidence Act, 1872.
 44. The parties shall co-operate with the Board and in particular, shall comply with requests by the Board to submit written materials, give evidence and attend meetings.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 66]]
-
 ## Provision 45
 
 45. Suggestions by parties for settlement of dispute. Settlement agreement.—Each party may on his own initiative or at the invitation of the Board, submit to the Board suggestions for the settlement of the dispute.
@@ -372,10 +364,6 @@ CHAPTER - VI CONCILIATION PROCEEDINGS.
 ## Provision 47
 
 47. Status and effect of settlement agreement. Central Act 26 of 1996.—The settlement agreement shall have the same status and effect as if it is an arbitral award on agreed terms on the substance of the dispute rendered by an Arbitral Tribunal under section 30 of the Arbitration and Conciliation Act, 1996 or its amendment or re-enactment as the case may be.
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 30]]
 
 ## Provision 48
 
@@ -416,10 +404,6 @@ CHAPTER - VI CONCILIATION PROCEEDINGS.
 
 53. Admissibility of evidence in other proceedings. Central Act No.26 of 1996.—The provisions of section 81 of the Arbitration and Conciliation Act, 1996 shall apply to the matters before the Board relating to admissibility of evidence in other proceedings.
 CHAPTER - VII INFRASTRUCTURE PROJECTS FUND.
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 81]]
 
 ## Provision 54
 
@@ -524,10 +508,6 @@ Provided that nothing contained in this sub-section shall render any such person
 
 75. Members and staff of Infrastructure Authority or Conciliation Board to be public servants. Central Act 45 of 1860. Bar of Jurisdiction.—The Chairman, other members and officers and other employees of the Infrastructure Authority or Conciliation Board appointed for carrying out the objects and purposes of the Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 76. Any order or proceeding under the Act including but not limiting to any notification of a Project as Infrastructure Project, categorisation or prioritisation of Projects, Concession Agreement, bid process, selection of Developer, modification of any proposal, sanction of any proposal, implementation and execution of any Project, actions of Infrastructure Authority, actions of the Government or the Government Agency or the Local Authority, actions of the Board, grievance or objection of any party or person or group in respect of any Infrastructure Project, validity, legality, efficacy of any action or decision in respect of any Infrastructure Project of Infrastructure Authority or the Government or the Board, dispute settlement or dispute resolution in respect of any matters under the Act shall be heard only by the High Court and by no other court or courts subordinate to the High Court.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 77
 

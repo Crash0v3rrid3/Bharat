@@ -23,6 +23,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The special characteristics of quality indicated by the grade designations are set out in columns 2 to 12 of the relevant Schedule.
 (3) The general characteristics of the quality of the rice of each specified variety are set out in column 13 of the relevant Schedule.
 4. Grade designation Marks -The grade designation mark shall consist of a label bearing a design (consisting of an outline map of India in conjunction with the word AGMARK) resembling that set out in Schedule I, specifying the grade designation and of the following colour:-Grade designation Colour of label Special White A Red B Blue
+
+## Provision 5
+
 5. Method of marking.-The grade designation mark label shall be securely attached to each container. In addition to the grade designation mark the following particulars shall also be clearly marked on the label:-a. Year of harvest, b. Net weight,
 SCHEDULE – I (see rule 4) Grade designation mark for rice
 SCHEDULE-II Grade designations and definition of quality of the variety of raw milled rice known commercially as Dehra Dun Basmati rice grown in the Dehra Dun Tahsil in the United Provinces (see rules 2 and 3) Special Characteristics Maximum Limits of tolerance Size of grain Grade Foreign Broken Frag- Other Damaged Weevilled Chalky Total 1,000 Length Breadth General characteristics desig- matter grains ments rices or discoloured grains grains kernel nation other inclu- grains weight than ding rice red grains

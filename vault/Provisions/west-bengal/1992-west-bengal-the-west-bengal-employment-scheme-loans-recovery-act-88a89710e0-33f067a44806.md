@@ -49,10 +49,6 @@ Explanation.—The provisions of this section shall also apply to any amount adv
 4. Act to override the Bengal Public Demands Recovery Act, 1913, in certain cases.—(1) Notwithstanding anything contained in the Bengal Public Demands Recovery Act, 1913, no appeal under section 51 of the Bengal Public Demands Recovery Act, 1913, against an order made by a Certificate-officer for recovery of any loan as a public demand shall be West Ben. Act XVIII of 1992. (Sections 5, 6) admitted unless the appeal is filed within 30 days from the date of passing of the order to be appealed against and, in the case of an appeal by an entrepreneur, unless the appellant deposits either twenty-five per cent. of the dues of the certificate or the amount admitted by him to be due, whichever is higher.
 (2) The amount deposited under sub-section (1) shall be adjusted against the dues'of the certificate or the amount admitted by the appellant to be due, as the case may be, and the balance, if any, shall be refunded to the appellant in such manner as the appellate authority may direct.
 
-**Citation candidates**
-
-- [[Statutes/arunachal-pradesh/1913-arunachal-pradesh-the-bengal-public-demands-recovery-act-9e7a4f3e06-9898599c8fff]]
-
 ## Provision 5
 
 5. Power to make rules.—The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.

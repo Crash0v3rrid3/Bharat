@@ -528,10 +528,6 @@ NON FINANCIAL REPORT (A) Statement of Non-Financial Information for Access Servi
 3. 3 Total bandwidth (Mbps) sold through leased circuits:
 3. 4 Transmission Capacity Details Length in Route Kilometer OFC: - Owned - Leased In Microwave: - Owned - Leased In Satellite
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-
 ## Provision 2
 
 2. 8 As per Schedule I of the Regulations 2012, the geographical area of operation is telecom circle for the following telecom services: • Access Service - Wireless (Full Mobility) • Access Service – WLL • Access Service – Wireline Product / Components wise separation

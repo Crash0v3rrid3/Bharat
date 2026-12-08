@@ -381,7 +381,3 @@ OFFENCES TRIABLE BY A VILLAGE COURT
 2. Offences under enactments (other than the Indian Penal Code (45 of 1860) and this Act) or any rules and bye-laws made thereunder which are punishable with fine only upto a limit of two hundred rupees.
 3. Offences under section 34 of the Police Act, 1861 (5 of 1861).
 
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 34]]
-

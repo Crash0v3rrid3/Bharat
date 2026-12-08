@@ -11,9 +11,16 @@ Original: [[Statutes/kerala/1960-kerala-the-kerala-habitual-offenders-act-f658cf
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Power of Government to direct reisira lion habitual offenders. - The Government may direct the District Magistrate to ii e a register of habitual offenders Lames within his district by entering therein the and ther prescribed particulars of such offenders.
+
 ## Provision 4
 
 4. Procediur for prcpaiii,c' rccister df habitual For the purpose of clilienders.— carrying out the direcuon given under serion 3, the Disuict Magistrate or any officer appointed by him in this behalf shall, by iodce in th prescribed form to be served in the prescribed manner, call upon every habitual offende in the district,— to appear before him at a dine id place in the notice; to furnish such infonnadort as diay be ne ssary to enable him to enter the name and other prescribed particulars of the habitu offender in the register; and to allow Lhe finger and palm inij1ressions, prints, and photographs of the habitual offender to be taken: Providccl that die name and other prescribed culais of a habitual offender shall not be entered in the rcgistcr inilcss ic h been aff I reasonable opportunity of showing cause why such enuy should no be made.
+
+## Provision 5
+
 5. Charge of register and al/era lions therein.-- 1) The register shall be placed in the custody of the Supenntendent of Police of the distii concerned, who shall, from time to time, report to die District Magistrate any alteration which ought in his opinion to be made therein.(cid:9) F
 (2) After die register has been placed in the stocly oldie S upen ntendent of Police no fresh cnuy shall be made in the register, it r shall any enuy be cancelled, except by, or uider an order in writing oldie Disui Magistrate.
 

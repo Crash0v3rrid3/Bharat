@@ -191,6 +191,10 @@ Provided further that an application by a Barkhalidar for being notified as Gira
 Provided that the Settlement Commissioner may direct generally or in individual case that an application which is not in the prescribed form shall be accepted.
 (3) Where a Girasdar makes an application on his own behalf as also on behalf of other Girasdars who are jointly entitled with him to allotment of land under this Act, the application under sub-section (1) shall further contain the names of persons on whose behalf the allotment is prayed for and the full particulars of the joint estate, and of Gharkhed of all such persons.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/7eb3c50a56e9d4b7-3c369e43a4ad]]
+
 ## Provision 20
 
 20. Inquiry by Mamlatdar and order of allotment.—(1) On receipt of an application under section 19, the Mamlatdar shall issue notice to the tenant or tenants concerned and, after giving the parties an opportunity of being heard, shall make an inquiry in the prescribed manner.
@@ -312,6 +316,10 @@ Provided that where any agricultural land or any portion thereof is allotted to 
 (i) all incidents of a Girasdari tenure shall be deemed to have applied, and to have always been applied, to such land or portion thereof upto the date of such allotment;
 (ii) the amount of six times the assessment paid by a tenant in respect of such land or portion thereof shall be refunded to him, after deducting therefrom any amount found to be due from him to the Girasdar under section 7 in repsect of such land or portion thereof, in excess of the amount of assessment paid by him to Government.
 (iii) Government shall pay to the Girasdar the amount of assessment recovered from the tenant in respect of such land or portion thereof and the amount deducted from the amount of six times the assessment as shown in clause (ii) above, after deducting therefrom twelve and a half per cent of the assessment on such land or portion thereof payable to Government under section 10.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-gujarat/7eb3c50a56e9d4b7-3c369e43a4ad]]
 
 ## Provision 33
 

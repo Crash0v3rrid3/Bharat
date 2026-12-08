@@ -44,11 +44,6 @@ Explanation.—For the purposes of this clause, “registered co-operative socie
 CHAPTER II
 REGULATION OF FISHING BY FOREIGN VESSELS
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 3]]
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 7]]
-
 ## Provision 3
 
 3. Prohibition of fishing in maritime zones of India by foreign vessels.—Subject to the provisions of this Act, no foreign vessel shall, except under and in accordance with—

@@ -15,10 +15,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 20. 19 Tamil Nadu Panchayats (Issue and Disposals of Audit Reports of Panchayat Union Council and District Panchayat) Rules – 2000 (G.O. (Ms) No.199, Rural Development (C-4) Department, Dated 31st July, 2000) In exercise of the powers conferred under clause (xviii) of sub – section (2) of section 242 of the Tamil Nadu Panchayats Act, 1994 (Tamil Nadu Act 21 of 1994) and in supersession of the rules relating to Issue and Disposal of Audit Reports of Panchayat Union Councils, the Governor of Tamil Nadu hereby makes the following rules:-RULES
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1994-tamil-nadu-the-tamil-nadu-panchayats-act-a87f590d68-a7b51056cec5]]
-
 ## Provision 1
 
 1. Short title – These rules may be called the Tamil Nadu Panchayats (Issue and Disposal of Audit Reports of Panchayat Union Council and District Panchayat) Rules, 2000.

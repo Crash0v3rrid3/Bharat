@@ -11,11 +11,280 @@ Original: [[Statutes/central/2017-coal-mines-regulation-2017-9e9f79dc53-b206b4b3
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement, application and extent.-(1) These regulations may be called the Coal Mines Regulations, 2017.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+(3) They shall apply to every coal mine.
+(4) They shall extend to the whole of India.
+
+## Provision 2
+
+2. Definitions.- (1) In these regulations, unless the context otherwise requires, -
+(a) “abandoned working” means such working as have been abandoned with no intention of working in future;
+(b) “Abandoned Mine Methane (AMM)” means a natural gas recovered from abandoned coal mines or part thereof;
+(c) “Act” means the Mines Act, 1952 (35 of 1952);
+(d) “approved safety lamp” and “approved electric torch” mean respectively, a safety lamp or an electric torch, manufactured by such firm and of such type as the Chief Inspector may, from time to time, specify by a general or special order;
+(e) “assistant manager” means a person possessing a Manager’s Certificate appointed in writing by the owner, agent or manager to assist the manager in the management, control, supervision and direction of the mine or part thereof, and who holds the rank immediately below the manager and superior to an overman and a sirdar;
+(f) “auxiliary fan” means a forcing fan or an exhausting fan used belowground wholly or mainly for ventilating one or more faces forming part of a ventilating district;
+(g) “average output” of any mine, means the average output per month during the preceding financial year of the total output from all workings within the specified mine boundaries;
+(h) “banksman” means a person appointed to superintend the lowering and raising of persons, tools and materials and to transmit signals at the top of a shaft or incline;
+(i) “booster fan” means a mechanical ventilator used belowground for boosting the whole current of air passing along the intake or return airway of a mine or ventilating district;
+(j) “coal” includes anthracite, bituminous coal, lignite, peat and any other form of carbonaceous matter sold or marketed as coal;
+(k) “Coal Mine Methane (CMM)” means a natural gas recovered from a coal mine or part thereof;
+(l) “Committee” means a committee appointed under section 12 of the Act;
+(m) “competent person” in relation to any work or any machinery, plant or equipment means a person who has attained the age of twenty years and who has been duly appointed in writing by the manager as a person competent to supervise or perform that work, or to supervise the operation of that machinery, plant or equipment, and who is responsible for the duties assigned to him, and includes a shot firer;
+(n) “contractor” means an individual, association of individuals, company, firm, local authority or local body who provides for the services or operations in a mine on contract basis, and includes a sub-contractor;
+(o) “deep-hole drilling and blasting” means drill holes more than three meters in depth and used for blasting in an opencast mining operation;
+(p) “designer” means an individual, association of individuals, company or institution who designs a coal mining system, method of coal mining, machinery, plant, equipment, appliance or substances for use in coal mines;
+(q) “discontinued working” means such working in a mine as have been discontinued for any reason and are inaccessible or rendered inaccessible but are likely to be worked again;
+(r) “District Magistrate” in relation to any mine, means the District Magistrate or the Deputy Commissioner, as the case may be, who is vested with the executive powers of maintaining law and order in the revenue district in which the mine is situated:
+Provided that in the case of a mine, which is situated partly in one district and partly in another, the District Magistrate for the purpose of these regulations shall be the District Magistrate authorised in this behalf by the Central Government;
+(s) “disused working” means such working in a mine where work has been temporarily stopped, but which are accessible and include unused working;
+(t) “explosive” shall have the same meaning as is assigned to it in the Explosives Act, 1884 (4 of 1884);
+(u) “face” means the moving front of any working place or the inbye end of any gallery, roadway or drift;
+(v) “fiery seam” means a seam in which a fire or spontaneous heating exists in the working belowground or in open cast workings lying within the precincts of a mine;
+(w) “financial year” means a period of twelve months from the first day of April to the last day of March of the successive year;
+(x) “flame proof enclosure” shall have the same meaning as defined under the Central Electricity Authority (Measures Relating to Safety and Electric Supply) Regulations, 2010;
+(y) “Form” means a form as may be specified by an order or instruction by the Chief Inspector under these regulations;
+(z) “gas” includes fume or vapour;
+(za) “gassy seam of the first degree” means a coal seam or part thereof lying within the precincts of a mine not being an open cast working whether or not inflammable gas is actually detected in the general body of the air at any place in its workings below ground, or when the percentage of the inflammable gas, if and when detected, in such general body of air does not exceed 0.1 and the rate of emission of such gas does not exceed one cubic meter per tonne of coal produced;
+(zb) “gassy seam of the second degree” means a coal seam or part thereof lying within the precincts of a mine not being an open cast working in which the percentage of inflammable gas in the general body of air at any place in the workings of the seam is more than 0.1 or the rate of emission of inflammable gas per tonne of coal produced exceeds one cubic meter but does not exceed ten cubic meters;
+(zc) “gassy seam of the third degree” means a coal seam or part thereof lying within the precincts of a mine not being an open cast working in which the rate of emission of inflammable gas per tonne of coal produced exceeds ten cubic meters;
+(zd) “general body of air” means the general atmosphere in a coal seam and includes the atmosphere in the roof cavities, but does not include general atmosphere in the sealed off area or in any borehole drilled in coal or in the adjacent strata;
+(ze) “goaf” means any part of workings below ground wherefrom a pillar or part thereof, or in the case of longwall workings, coal has been extracted but which is not a working place;
+(zf) “haul road” means any passage or road, which is maintained and used in connection with the working of opencast mines for plying of machinery within the precincts of a mine;
+(zg) “Heavy Earth Moving Machinery (HEMM)” means machinery used in opencast mines for digging, drilling (excluding hand held drills and drill machines capable of drilling hole of a diameter up to 50 mm), dredging, hydraulicking, ripping, dozing, grading, excavating, loading or transporting minerals or overburden;
+(zh) “incline” means an inclined passage or road either on the surface or belowground;
+(zi) “intrinsically safe” shall have the same meaning as defined under the Central Electricity Authority (Measures Relating to Safety and Electric Supply) Regulations, 2010;
+(zj) “inset” means a landing or platform in a shaft, and includes an excavation therefrom between the top and the bottom of the shaft;
+(zk) “machinery” means –
+(i) any locomotive or any stationary or portable engine, air compressor, boiler or steam apparatus which is, or
+(ii) any such equipment used for cutting, drilling, loading and transport of material which is, or
+(iii) any such apparatus, appliance or combination of appliances intended for developing, storing, transmitting, converting or utilizing energy which is, or
+(iv) any such apparatus, appliance or combination of appliances if any power is developed, stored, transmitted, converted or utilised thereby is, used or intended for use in connection with mining operations;
+(zl) “manager” means a manager appointed under regulation 27;
+(zm) “manufacturer” means an individual, association of individuals, company or institution who manufactures machinery, plant, equipment, appliance or substances for use in coal mines;
+(zn) “material” includes coal, stone, debris, or any other material;
+(zo) “mine”, for the purpose of chapter IV under these regulations, means all excavations within the mine boundary and all premises, plants, machinery and works as specified in clause (j) of sub section (1) of Section 2 of the Act and the same shall collectively constitute a mine;
+(zp) “misfire” means the failure to explode of an entire charge of explosives in a shot hole or blast hole;
+(zq) “month” means a calendar month;
+(zr) “official” means a person appointed in writing by the owner, agent or manager to perform duties of supervision in a mine or part thereof and includes an assistant manager, a ventilation officer, a safety officer, a sampling incharge, a dust in- charge, an overman, a sirdar, an engineer and a surveyor;
+(zs) “onsetter” means a person appointed to superintend the raising and lowering of persons, tools and materials and to transmit signals at any inset or shaft bottom;
+(zt) “overman” means a person possessing a Manager’s or Overman’s Certificate, appointed by the manager in writing, under any designation whatsoever, to perform the duties of supervision or control in a mine or part thereof, and is as such superior to a sirdar;
+(zu) “permitted explosive” means an explosive manufactured by such firm and of such types as the Chief Inspector may, from time to time specify by a general or special order;
+(zv) “pipeline” means a pipeline laid or being used in a mine for the purpose of pumping or supply of water, sand stowing or filling of material other than sand stowing, nitrogen flushing or for any other purpose including extraction of Coal Mine Methane (CMM), Abandoned Mine Methane (AMM) and other associated pipelines;
+(zw) “principal official” means the senior-most mine official in mining discipline on duty in the mine;
+(zx) “public road” means a road maintained for public use and under the jurisdiction of any Government or local authority;
+(zy) “quarter” means a period of three months ending on the 31st March, 30th June, 30th September and 31st December;
+(zz) “railway” means a railway as defined in the Railways Act, 1989 (24 of 1989);
+(zza) “Regional Inspector” means an Inspector of Mines having jurisdiction over a geographical area in which the mine is situated and over which he exercises his powers under the Act;
+(zzb) “river” means any stream or current of water, whether seasonal or perennial, and includes its banks extending up to the highest known flood level;
+(zzc) “risk” means combination of likelihood of a specific unwanted event and its potential consequences;
+(zzd) “roadway” means any part of a passage or gallery below ground which is maintained in connection with the working of a mine;
+(zze) “Schedule” means a Schedule appended to these regulations;
+(zzf) “shaft” means a way or opening leading from the surface to workings below ground or from one part of the workings belowground to another, in which a cage or other means of conveyance can travel freely suspended, with or without the use of guides;
+(zzg) “shot-firer” means a person so appointed under regulation 190;
+(zzh) “socket” means a shot hole or blast hole or part thereof remaining after being charged with explosive and blasted, and which is not known to be a misfired hole;
+(zzi) “supplier” means an individual, association of individuals, company or institution who supplies a technology, machinery, plant, equipment, appliance or substance for use in coal mines;
+(zzj) “tub” includes a wagon, car, truck or any other vehicle moving on rail(s) for conveying materials;
+(zzk) “ventilation district” means such part of a mine belowground as has an independent intake airway commencing from a main intake airway, and an independent return airway terminating at a main return airway, and, in the case of a mine or part thereof which is ventilated by natural means, the whole mine or part;
+(zzl) “working” means any excavation made or being made in a mine for search of or obtaining coal;
+(zzm) “working place” means any place in a mine to which any person has lawful access.
+(2) Words and expressions used in these regulations and not defined herein but defined in the Act shall have the meanings respectively assigned to them under the Act.
+CHAPTER II
+RETURNS, NOTICES AND RECORDS
+
+## Provision 3
+
+3. Notice of opening.- (1) The notice for commencement of any mining operation under section 16 of the Act shall be submitted in the Form and method as may be specified by the Chief Inspector for the purpose, accompanied by a plan showing the boundaries of the mine and the shafts or openings of the mine, tri-junction or revenue pillars and other prominent and permanent surface features to the Chief Inspector and a copy thereof to the Regional Inspector:
+Provided that in case of change in the boundary of a mine under regulations 121 and 122, a plan showing the new boundary shall be submitted within seven days of the said change.
+(2) The notice referred to in sub-regulation (1) shall be accompanied by,-
+(a) a copy of the surface plan prepared under clause (a) of sub-regulation (1) of regulation 65;
+(b) a copy of Safety Management Plan prepared under regulation 104:
+Provided that in respect of a mine which has already been opened, the plan referred to in clauses (a) and (b) shall be submitted within sixty days and one year respectively of coming into force of these regulations.
+(3) When a mine has been opened, the owner, agent or manager shall forthwith communicate the actual date of opening to the Chief Inspector, the Regional Inspector and to the District Magistrate.
+
+## Provision 4
+
+4. Annual returns.- (1) On or before 1st day of February in every year, the owner, agent or manager shall submit to the Chief Inspector,the Regional Inspectorand to the District Magistrate annual returns in respect of the preceding year in the Form and method as may be specified by the Chief Inspector for the purpose.
+(2) If a mine is abandoned or closed or workings thereof is discontinued over a period exceeding sixty days or if a change occurs in the ownership of a mine, the returns required under sub-regulation (1) shall be submitted within thirty days of such abandonment or closure or change of ownership or within ninety days of discontinuance, as the case may be.
+
+## Provision 5
+
+5. Notice of abandonment, closure or discontinuance.- (1) When it is intended to abandon or close a mine or seam or to discontinue workings thereof for a period exceeding sixty days, the owner, agent or manager shall give a notice in the Form and method as may be specified by the Chief Inspector for the purpose, to the Chief Inspector, the Regional Inspector and to the District Magistrate stating the reasons for such abandonment, closure or discontinuance and the number of persons likely to be affected thereby, not less than thirty days before such abandonment or discontinuance:
+Provided that when on account of unforeseen circumstances a mine is abandoned, closed or discontinued before the said notice has been given or without previous intention the discontinuance extends beyond a period of sixty days, the notice shall be given forthwith.
+(2) Notwithstanding anything contained in sub-regulation (1), when it is intended to abandon, close or discontinue for more than sixty days any working belowground over which is situated any property vested in the Government or any local authority or any railway or any building or permanent structure not belonging to the owner, the owner, agent or manager shall, not less than thirty days before the date of such abandonment, closure or discontinuance give notice of his intention to the Chief Inspector and the Regional Inspector.
+(3) When a mine or seam has been abandoned, closed or the workings thereof has been discontinued over a period exceeding sixty days, the owner, agent or manager shall, within seven days of the abandonment, closure or expiry of the said period of discontinuance, give to the Chief Inspector, the Regional Inspector and to the District Magistrate, notice in the Form and method as may be specified by the Chief Inspector for the purpose.
+
+## Provision 6
+
+6. Notice of reopening.- (1) When it is intended to reopen a mine or seam after abandonment, closure or discontinuance for a period exceeding sixty days, the owner, agent or manager shall, not less than thirty days before resumption of mining operations, give to the Chief Inspector, the Regional Inspector and to the District Magistrate notice in the Form and method as may be specified by the Chief Inspector for the purpose.
+(2) When a mine has been reopened, the owner, agent or manager of the mine shall forthwith communicate the actual date of the reopening to the Chief Inspector, the Regional Inspector and to the District Magistrate.
+
+## Provision 7
+
+7. Notice of change in ownership and appointment of agent, manager, etc.- (1) When a change occurs in the name or ownership of a mine or in the address of the owner, the owner, agent or manager shall, within seven days from the date of the change, give to the Chief Inspector and the Regional Inspector a notice in the Form and method as may be specified by the Chief Inspector for the purpose:
+Provided that where the owner of a mine is a firm or other association of individuals, a change –
+(i) of any partner in the case of a firm;
+(ii) of any member in the case of an association;
+(iii) of any director in the case of a public company; or
+(iv) of any shareholder in the case of a private company, shall also be intimated to the Chief Inspector and the Regional Inspector, within seven days from the date of the change.
+(2) When the ownership of a mine is transferred, the previous owner or his agent shall make over to the new owner or his agent, within a period of seven days of the transfer of ownership, all plans, sections, reports, registers and other records maintained in pursuance of the Act and of the regulations, or orders made thereunder, and all correspondence relating to the working of the mine relevant thereto; and when the requirements of this clause have been duly complied with, both the previous and the new owners or their respective agents shall forthwith inform the Chief Inspector and the Regional Inspector in writing.
+(3) When any appointment is made of an agent, manager, engineer, surveyor, ventilation officer, safety officer, or assistant manager or when the employment of any such person is terminated or any such person leaves the said employment, or when any change occurs in the address of any agent or manager, the owner, agent or manager shall, within seven days from the date of such appointment, termination or change, give to the Chief Inspector and the Regional Inspector a notice in the Form and method as may be specified by the Chief Inspector for the purpose.
+(4) The owner of a mine shall submit in writing to the Chief Inspector and the Regional Inspector, a statement showing the name and designation of every person authorised to act on behalf of the owner in respect of management, control, supervision or direction of the mine.
+(5) The statement referred to in sub-regulation (4) shall state the responsibilities of every such person and the matters in respect of which he is authorised to act on behalf of the owner.
+(6) Every person referred to in sub-regulation (4) shall be an agent for the mine or group of mines, as the case may be, in respect of the responsibilities as specified in the statement referred therein.
+(7) Any change, addition or alteration in the names or other particulars of the statement referred to in sub-regulation (4) shall be reported in writing to the Chief Inspector and Regional Inspector within seven days from the date of change, addition or alteration.
+
+## Provision 8
+
+8. Notice of dangerous occurrence or accident.- (1) When there occurs in or about a mine,
+(a) an accident causing loss of life or serious bodily injury in connection with any mining operation; or
+(b) a readily identifiable event with potential to cause an injury to persons at work, hereinafter referred to as “dangerous occurrence”, such as –
+(i) an explosion or ignition;
+(ii) a spontaneous heating or outbreak of fire, or appearance of smoke, or other indication of heating or outbreak of fire;
+(iii) fire in any part of workings or in any machinery;
+(iv) fall from height of any excavation, loading or transport machinery;
+(v) bursting of equipment under pressure;
+(vi) an influx of inflammable or noxious gases;
+(vii) an irruption or inrush of water or other liquid matter;
+(viii) an instantaneous failure of a pillar, part of a pillar or several pillars of coal (i.e., a ‘bump’) in working below ground;
+(ix) a premature collapse of any part of the working;
+(x) any accident due to explosives;
+(xi) a breakage or fracture of rope, chain, headgear, pulley or axle or bearing thereof, or other gear by which persons or materials are lowered or raised;
+(xii) an over winding of cages or other means of conveyance while men or materials are being lowered or raised;
+(xiii) a breakage or fracture of an essential part of winding engine, crankshaft, coupling, bearing, gearing, clutch, drum or drum shaft, or failure of emergency brake;
+(xiv) a bursting of any equipment containing steam, compressed air or other substance at high pressure;
+(xv) a breakage, fracture or failure of an essential part of any machine or apparatus whereby the safety of persons may be endangered;
+(xvi) a slide causing injury to any person, damage to any machinery, or interruption of normal mining operations;
+(xvii) failure of dump or side in opencast working; (xviii) a failure of any structure or installation whereby the safety of persons may be endangered; or
+(xix) spark generated due to electrical flash-over causing burn injury to any person, the owner, agent or manager shall forthwith inform the Regional Inspector about the occurrence by telephone, fax, e-mail or by special messenger; and shall also, within twenty-four hours of every such occurrence, give notice thereof in the Form and method as may be specified by the Chief Inspector for the purpose, to the District Magistrate, the Chief Inspector and the Regional Inspector and in the case of an accident mentioned in clause (a), also to the Competent Authority for payment of compensation:
+Provided that in case such notice is sent by e-mail, it shall be immediately followed by fax or letter.
+(2) The owner, agent or manager shall simultaneously exhibit a copy of the notice referred to in sub-regulation (1) on a special notice board at the office of the mine for a period of not less than fourteen days from the date of such exhibition.
+(3) When an accident causing loss of life, serious bodily injury or burn injury occurs in or about a mine in connection with the generation, storage, transformation, transmission, supply or use of electrical energy, the owner, agent or manager shall also forthwith inform the Inspector of Mines (Electrical) by telephone, fax, e-mail or by special messenger:
+Provided that in case such notice is sent by e-mail, it shall be immediately followed by fax or letter.
+(4) If death results from any injury already reported as serious under sub-regulation (1) or if an injury other than the serious injury becomes serious, the owner, agent or manager shall within twenty-four hours of his being informed of the same, give notice thereof to the District Magistrate, the Chief Inspector, the Regional Inspector and to the Competent Authority for payment of compensation and, if such death or injury is connected with any reason as specified under sub-regulation (3), also to the Inspector of Mines (Electrical).
+(5) In respect of every persons killed or injured as above, the owner, agent or manager shall send particulars in the Form and method as may be specified by the Chief Inspector for the purpose, within seven days of the occurrence, and also within fifteen days of the injured person returning to duty.
+
+## Provision 9
+
+9. Notice of disease.- Where any person employed in a mine contracts any disease notified by the Central Government in the Official Gazette under section 25 of the Act, the owner, agent or manager shall within three days of his being informed of the disease, give notice thereof in the Form and method as may be specified by the Chief Inspector for the purpose, to the Chief Inspector, the Regional Inspector, the Inspector of Mines (Medical), the District Magistrate, and to the Competent Authority for payment of compensation.
+CHAPTER III
+EXAMINATION AND CERTIFICATES OF COMPETENCY AND OF FITNESS
+
+## Provision 10
+
+10. Board of Mining Examination.- (1) For the purpose of these regulations, there shall be constituted a Board of Mining Examination (hereinafter referred to as ‘the Board’).
+(2) The Board shall consist of the Chief Inspector, who shall be its Chairman (ex officio), and five members possessing degree in mining engineering; with
+(a) first class Manager’s Certificate granted under regulation 11; or
+(b) practical experience of not less than two years in management, control, supervision and direction of a coal mine or part thereof; or
+(c) service in an institution imparting education in mining engineering at the degree or equivalent level; or
+(d) engagement in mining research or planning, to be appointed by the Central Government:
+Provided that the Board shall be so constituted that it shall include at least three members possessing qualifications laid down in clauses (a) and (b) and at least one member possessing qualifications laid down either in clause (c) or in clause (d).
+(3) Every member of the Board other than its Chairman shall hold office for a period of three years from the date of appointment, or until his successor is appointed, whichever is later:
+Provided that,–
+(i) a member may at any time resign his office by a notice in writing addressed to the Chairman;
+(ii) a member appointed under clause (c) of sub-regulation (2) shall cease to hold office upon his ceasing to serve in any such institution, as is referred to in that clause;
+(iii) a person appointed to fill a vacancy caused by reason of the death, resignation, or by reason of cessation of office under sub-clause (ii) or otherwise, shall hold office for the remaining period for which such member would have, but for such reason, continued as member.
+(4) A person who holds, or who has held, office as member of the Board shall, subject to the other provisions of this regulation, be eligible for re-appointment to that office.
+(5) A member of the Board other than the Chairman shall receive such remuneration as the Central Government may fix.
+(6) An Inspector nominated in this behalf by the Chief Inspector shall act as the Secretary to the Board (hereinafter referred to in these regulations as the Secretary).
+(7) Notwithstanding anything contained in this regulation, the Central Government may, if satisfied that it is necessary to do so in the public interest, re-constitute the Board even though the term of office of all or any of the members thereof has not come to an end.
+(8) Meetings of the Board shall be held as and when the Chairman considers them necessary, and unless otherwise decided by the Chairman, all meetings of the Board shall be held at Dhanbad.
+(9) (a) For every meeting of the Board, not less than ten clear days prior notice intimating the time and place of the proposed meeting and signed by the Chairman or the Secretary shall be given to each member who is not absent from India.
+(b) Such notice shall be delivered at, or posted to the usual place of residence of the member, and each such notice shall be accompanied by a list of items of business to be disposed off at that meeting.
+(c) Notwithstanding anything contained in clauses (a) and (b), in cases of urgency, an emergent meeting may be called for by the Chairman at any time by intimating the members, only two days in advance, of the time and date of such meeting and the subject matter for discussion at such meeting.
+(10) (a) The Chairman shall preside at every meeting of the Board.
+(b) If the Chairman is absent for any reason, members present shall elect one from among themselves to preside over the meeting; and the member so elected shall, for the purposes of that meeting, have all powers of the Chairman.
+(11) No business shall be transacted at a meeting of the Board unless at least three members, including the Chairman, are present:
+Provided that if at any meeting there is no quorum as aforesaid, the meeting shall automatically stand adjourned to a date which is seven days later or if that day is a public holiday to the next working day and the time, place and agenda for the adjourned meeting shall remain unchanged, and it shall thereupon be lawful to dispose off the business at such meeting, irrespective of the number of members attending.
+(12) (a) All matters which the Board is required to consider shall be considered at its meeting, or if the Chairman so decides, by circulation of the papers, to every member who is not absent from India.
+(b) When any matter is referred to by circulation of paper under clause (a), any member may request that it should be considered at a meeting of the Board, and the Chairman may direct that it shall be so considered but when two or more members so request, the Chairman shall direct that the matter shall be so considered at a meeting to be held.
+(13) (a) The Secretary shall place before the Board a list of business to be transacted at the meeting.
+(b) No business which is not included in such list shall be considered unless the Chairman permits.
+(14) (a) Every matter at a meeting shall be decided by the majority of votes of the members present at such meeting.
+(b) Every matter referred to the members by circulation under sub-regulation (12) shall be decided by the majority opinion of the members to whom the papers were circulated, unless the Chairman reserves it for consideration at a regular meeting to be held later.
+(c) In case of equal division of votes or opinions of the members, the Chairman shall have a casting vote or opinion.
+(15) (a) The Secretary shall record the minutes of each meeting in a bound-paged book kept for the purpose and copies of such minutes of meeting shall be circulated to all members present in India.
+(b) The minutes so recorded shall be confirmed at the next meeting of the Board and signed by the Chairman in token thereof.
+(16) (a) The Chairman, in addition to any other power and duties conferred upon him under these regulations, shall-
+(i) present all important papers and matters to the Board as early as possible;
+(ii) issue orders for carrying out the decisions of the Board;
+(iii) have power to refer, in his discretion, any matter to the Central Government for their orders; and
+(iv) have powers generally to take such action or pass such orders necessary to implement the decisions of the Board.
+(b) The Chairman may, during his temporary absence by reason of leave or otherwise, authorise any member of the Board to perform all or any of duties of the Chairman during such absence.
+(c) Unless the Chairman otherwise directs, all proceedings of the Board shall be conducted in-camera and be regarded as confidential.
+
+## Provision 11
+
+11. Certificate granted by Board.- (1) The certificates specified in sub-regulation (2) shall be granted by the Board.
+(2) Certificate granted by the Board shall be valid throughout the territories to which these regulations extend, and shall be of the following kinds, namely: – a) Manager’s first class certificate of competency to manage a coal mine (hereinafter referred to as a First Class Manager’s Certificate); b) Manager’s second class certificate of competency to manage a coal mine (hereinafter referred to as a Second Class Manager’s Certificate); c) Surveyor’s certificate of competency to survey the working of a mine (hereinafter referred to as a Surveyor’s Certificate); d) Overman’s certificate of competency to carry out inspections and duties as required under these regulations (hereinafter referred to as an Overman’s Certificate); e) Sirdar’s Certificate of competency to carry out inspections and duties as required under these regulations (hereinafter referred to as a Sirdar’s Certificate); f) Winding engineman’s certificate (hereinafter referred to as a Engine Driver’s Certificate) to drive a winding engine of any type or class; and g) Certificate of competency to test for the presence of inflammable gas (hereinafter referred to as a Gas Testing Certificate):
+Provided that any of the certificates aforesaid, other than an Engine Driver’s Certificate and a Gas Testing Certificate, may be restricted to mines having opencast working only, and this fact shall be endorsed on the certificate.
+
+## Provision 12
+
+12. Examinations and examiners.- (1) Certificate shall be granted to candidates after such examinations and in such form as the Board may specify:
+Provided that the Board may, subject to the conditions specified in bye-laws, exempt any person from appearing at the examination or part thereof for the grant of a certificate referred to in regulation 11.
+(2) The examination shall be held at such times and at such centres as may be fixed by the Board, and shall be conducted by examiners appointed by the Board.
+(3) The examiners referred to in sub-regulation (2) shall be subject to the orders of the Board in respect of all matters relating to the conduct of the examinations, and shall receive such remuneration as the Board, with the sanction of the Central Government, may fix.
+(4) The Board may make bye-laws as to the procedure for, and the conduct of the examinations and as to the granting of certificate of competency and of fitness as required under these regulations, and shall so far as may be practicable, provide that the standard of knowledge required for the grant of certificates of any particular class and the standard of medical fitness shall be uniform throughout the territories to which these regulations extend:
+Provided that the Board may take decision on any matter, not specified under the bye-laws, which may be brought to it for disposal.
+
+## Provision 13
+
+13. Submission of application.- (1) Application for an examination conducted by the Board shall be made to the Board not less than sixty days prior to the date fixed for the examination in a manner and on a form specified for the purpose.
+(2) Notice regarding the date and place of the examination for the Manager’s Certificate, Surveyor’s Certificate and Overman’s Certificates shall be published under the order of the Board in such periodicals or by any other means as the Board may direct, not less than sixty days prior to the date fixed by the Board for receiving applications.
+
+## Provision 14
+
+14. Age limit and general qualifications of candidates.- (1) No person shall be admitted as a candidate at any examination held by the Board unless he is twenty years of age.
+(2) No person shall be admitted as a candidate at any examination for a Manager’s Certificate, Surveyor’s Certificate, Overman’s Certificate or Sirdar’s Certificate unless he holds a valid first-aid certificate of the St. John Ambulance Association (India) or any other equivalent standard as may be specified by the Chief Inspector.
+(3) Every application for any examination as aforesaid shall be accompanied by,-
+(i) a certificate of age verified by a Gazetted Officer of the Government or by the headmaster of a recognised school of a higher secondary or equivalent standard:
+Provided that in the case of a person holding a matriculation or equivalent certificate, such certificate shall be submitted as evidence of age;
+(ii) a medical certificate obtained not more than one year prior to the date of his application, from a qualified medical practitioner not below the rank of a Civil Assistant Surgeon or from a Certifying Surgeon or from a medical practitioner holding at least a degree in Bachelor of Medicines and Bachelor of Surgery (M.B.B.S.) and registered with Medical Council of India, certifying the candidate to be free from deafness, defective vision or any other infirmity, mental or physical, likely to interfere with the efficiency of his work; and
+(iii) a certificate from some person of good repute as to the general good conduct and sobriety of the candidate.
+(4) No person shall be admitted as a candidate to any examination for Manager’s Certificate, Surveyor’s Certificate, Overman’s Certificate or Sirdar’s Certificate, unless he has passed the senior secondary school examination or intermediate examination or its equivalent from a recognised Board or University or passed a Diploma or Degree in Engineering or other equivalent qualifications approved in that behalf by the Central Government, and for an Engine Driver’s Certificate unless he satisfies the Board that he is literate.
+(5) (a) No person shall be admitted as a candidate at any examination for a Manager’s or an Overman’s Certificate, which is not restricted to mines having opencast working only, unless he has obtained at least a Sirdar’s Certificate, which is not restricted to mines having opencast working only and a Gas Testing Certificate; and
+(b) no person shall be admitted as a candidate at an examination for Manager’s Certificate or Overman’s Certificate restricted to mines having opencast working only, unless he has obtained at least a Sirdar’s Certificate:
+Provided that the Board may, subject to the conditions specified in bye-laws, exempt any person from the stipulations of the above sub-regulation.
+
+## Provision 15
+
+15. Practical experience of candidates for Manager’s Certificate examination.- (1) No person shall be admitted as a candidate at any examination for a First or Second Class Manager’s Certificate other than an exchange Certificate to which the provisions of regulation 21 apply, unless the Board is satisfied that he has had practical experience in coal mine as prescribed under sub-regulation (2) for a period of not less than six and five years respectively:
+Provided that a candidate-
+(a) who has received a diploma in mining or mining engineering or other equivalent qualification approved in that behalf by the Central Government, such period of experience shall be reduced to five and four years respectively; and
+(b) who has passed a degree in mining engineering or other equivalent qualification approved in that behalf by the Central Government, such period shall be reduced to two years for First Class Manager’s Certificate;
+Provided further that the experience referred to in this sub-regulation shall be the experience obtained after acquiring the relevant academic qualification.
+(2) The Board may specify, subject to the conditions laid down in bye-laws, the nature and other details of the practical experience required for Manager’s Certificate.
+
+## Provision 16
+
+16. Practical experience of candidates for Surveyor’s Certificate examination.- No person shall be admitted as a candidate at any examination for a Surveyor’s Certificate unless he has satisfied the Board that he has had not less than two years’ practical experience of surveying of a type the Board may specify, subject to the conditions laid down in bye-laws.
+Provided that such period shall be reduced to six months in the case of a candidate who has attended classes in theoretical and practical surveying at any educational institution approved by the Board subject to the conditions laid down in bye-laws.
+
+## Provision 17
+
+17. Practical experience of candidate for Sirdar’s Certificate examination.- (1) No person shall be admitted as a candidate at any examination for a Sirdar’s Certificate unless the Board is satisfied that he has had practical experience and training in a coal mine for a period of not less than three years:
+Provided that such period shall be reduced to a period of one year in the case of a candidate who has received a diploma or certificate in scientific and mining training after a course of at least two years at an educational institution, or who has taken a degree in scientific and mining subject at a university, approved in that behalf by the Board subject to the conditions laid down in bye-laws.
+(2) The Board may specify, subject to the conditions laid down in bye-laws, the nature and other details of the practical experience required for Sirdar’s Certificate.
+
+## Provision 18
+
+18. Practical experience of candidate for Engine Driver’s Certificate.- No person shall be admitted as a candidate at any examination for an Engine Driver’s Certificate unless the Board is satisfied that he has had practical experience of driving a winding engine or as an assistant to a qualified winding engine driver for a period of at least one year.
+
 ## Provision 19
 
 19. Number of attempts at examination.– No person shall be admitted for examination for a particular certificate beyond seven attempts from the date of coming into force of these regulations.
+
+## Provision 20
+
 20. Fees for grant of Certificates.- (1) Fees to be paid in respect of every application for the grant of a certificate shall be prescribed by the Board, subject to the conditions laid down in bye-laws.
 (2) The fee once paid shall not be refundable except where the candidate has died before the examination for grant of a certificate or where fee has been erroneously paid.
+
+## Provision 21
+
 21. Exchange Certificate.- (1) The Board may grant to any person, holding a Manager’s Certificate, Surveyor’s Certificate, Engine Driver’s Certificate, Foreman’s Certificate or Mate’s Certificate granted under any law for the regulation of mines in force in any other country or under the Metalliferous Mines Regulations, 1961 or its amended version made under the Act, a corresponding certificate of a similar class under these regulations, if he possesses such qualification and experience and passes such examination as the Board may stipulate, subject to the conditions specified in bye-laws.
 Provided that the Board may, subject to the conditions laid down in bye-laws, exempt any person from appearing at the examination or part thereof for the grant of an Exchange Certificate.
 (2) Every application for the grant of an Exchange Certificate under sub-regulation (1) shall be accompanied by,-
@@ -23,12 +292,18 @@ Provided that the Board may, subject to the conditions laid down in bye-laws, ex
 (ii) a certificate from some person of good repute as to the general good conduct and sobriety of the candidate:
 Provided that in the case of a Manager’s Certificate, the candidate shall possess practical training in India in the mines, for a period of not less than six months in such manner as may be specified by the Board subject to the conditions laid down in bye-laws.
 (3) Fees on the scale laid down in regulation 20 shall be paid in respect of every examination under this regulation.
+
+## Provision 22
+
 22. Duplicate Certificate.- If any person proves to the satisfaction of the Board that he has, without any fault on his part, lost or been deprived of a certificate granted to him under these regulations, the Board may upon realisation of the fee prescribed under sub-regulation (1) of regulation 20 and subject to the conditions laid down in bye-laws, cause a copy of the certificate to be delivered to him and the word “DUPLICATE” shall be stamped across every such copy.
 
 ## Provision 23
 
 23. Certificate to be delivered to the manager.– (1) When the holder of an Overman’s Certificate, Sirdar’s Certificate, Engine Driver’s Certificate and Gas Testing Certificate is employed in a mine in a capacity which requires the possession of the said certificate, he shall deliver such certificate to the manager of the mine in which he is for the time being employed.
 (2) The manager shall deliver to such person a receipt for the same, and shall retain the certificate in the office at the mine so long as the holder thereof is so employed, and shall return it to the holder on his ceasing to be so employed.
+
+## Provision 24
+
 24. Suspension or cancellation of Manager’s Certificate, Surveyor’s Certificate, Overman’s Certificate, Sirdar’s Certificate, Engine Driver’s Certificate or Gas Testing Certificate.- (1) If on the basis of a report of the Inspector, the Regional Inspector is of the opinion that the holder of a Manager’s Certificate, Surveyor’s Certificate, Overman’s Certificate, Sirdar’s Certificate, Engine Driver’s Certificate or Gas Testing Certificate is incompetent or is guilty of negligence or misconduct in the performance of his duties under the Act or under these regulations, he shall bring the matter to the notice of the Board.
 (2) The Board may, on the report of the Regional Inspector under sub-regulation (1), authorise an Inspector, not below the rank of the Inspector whose report formed the basis of the said opinion, to hold an enquiry in accordance with the procedure laid down in bye-laws, to determine whether or not such a person (hereinafter referred to as the delinquent) is fit to continue to hold such certificate.
 Provided that the Board shall, before the enquiry, furnish to the delinquent a statement of the case on which the enquiry is instituted.
@@ -37,12 +312,18 @@ Provided that the Board shall, before the enquiry, furnish to the delinquent a s
 (5) The Board may, after considering the evidence and other records and the written representation, if any, submitted by the delinquent, either cause further enquiry to be made in the case and thereupon or otherwise, either exonerate the delinquent of the charges against him or suspend or cancel the certificate, as it deems fit.
 (6) An appeal shall lie against any order of the Board under this regulation before the Central Government within thirty days of such order.
 (7) Where a certificate is suspended or cancelled under this regulation suitable endorsement may be made on such certificate or a duplicate thereof issued under regulation 22.
+
+## Provision 25
+
 25. Validity of certificate for managers and officials, etc.- (1) No person shall act as a manager or an official or a winding engineman in a mine after attaining the age of sixty years unless he has obtained, within the preceding one year, a medical certificate of fitness certifying him fit to carry out the duties prescribed for him in the Act and in these regulations and orders made thereunder:
 Provided that if the Chief Inspector or the Regional Inspector is of the opinion that a person as aforesaid, though less than sixty years of age, is medically unfit to carry on the duties assigned to him in the Act and in these regulations and orders made thereunder, the Chief Inspector or the Regional Inspector may, by an order in writing, require such person to obtain a medical certificate of fitness within such period, not exceeding three months, as he may specify therein; and no such person shall continue to act in any capacity as aforesaid after the period so specified unless he has obtained a medical certificate of fitness.
 (2) The medical certificate of fitness as aforesaid shall be obtained from such authority and in such form and manner as the Board may specify subject to the conditions laid down in bye-laws.
 (3) Notwithstanding anything contained in sub-regulation (1), no person shall act as manager or an official or a winding engineman in a mine after attaining the age of seventy years.
 CHAPTER IV
 INSPECTORS AND MINE OFFICIALS
+
+## Provision 26
+
 26. Qualifications of Inspectors.- (1) No person shall be appointed as Chief Inspector unless he holds a degree in mining engineering of an educational institution approved by the Central Government and also a First Class Manager’s Certificate granted under regulation 11.
 (2) No person shall be appointed as an Inspector unless he holds a degree in mining engineering of an educational institution approved by the Central Government and also a First Class Manager’s Certificate granted under regulation 11:
 Provided that –
@@ -83,7 +364,13 @@ Provided that where special difficulties exist which render compliance with thes
 (12) No manager shall be entrusted by the owner or agent with any work, nor shall he himself perform any work, which may necessitate his frequent or prolonged absence from the mine.
 (13) If any doubt arises as to any matter under sub-regulation (11) or sub-regulation (12), it shall be referred to the Chief Inspector for decision.
 (14) Except as hereinafter provided in sub-regulation (5), no manager shall act as manager or in any other capacity in another mine.
+
+## Provision 28
+
 28. Charge report of managers.- When there is a change of manager of any mine, the outgoing manager shall hand over to the incoming manager, a charge report in a format as may be specified by the Chief Inspector, by a general or special order and the charge report shall be signed by both the outgoing and incoming managers and a copy of the charge report shall be sent to the Regional Inspector.
+
+## Provision 29
+
 29. Qualification and appointment of safety officer.- In every belowground mine the average monthly output of which exceeds 5,000 tonnes or in every opencast mine the average monthly material handled of which exceeds 20,000 cubic metre, the manager shall be assisted in the work of promoting safe practices in the mine by a safety officer who shall be a person holding the following qualifications, namely:-
 (a) in the case of a belowground mine having an average monthly output in excess of 15,000 tonnes, a First Class Manager’s Certificate not restricted to opencast mines only;
 (b) in case of a mine having opencast workings with an average monthly material handled in excess of 50,000 cubic metre, a First Class Manager’s Certificate;
@@ -92,8 +379,14 @@ Provided that where special difficulties exist which render compliance with thes
 (e) in the case of a belowground mine having an average monthly output in excess of 5,000 tonnes but not exceeding 10,000 tonnes, holder of a First Class Manager’s Certificate or Second Class Manager’s Certificate not restricted to opencast mines only, or a degree or diploma in Mining or Mining Engineering approved by the Central Government:
 Provided that where special conditions exist, the Chief Inspector may by an order in writing and subject to such conditions as he may specify therein, permit or require the appointment of a safety officer in variation of these provisions:
 Provided further that where the Chief Inspector is of the opinion that, due to the large size of a mine, or due to other conditions existing at a mine, it is not possible for the safety officer to attend to his duties by himself, he may, by an order in writing and for reasons to be recorded therein, require the appointment of such number of persons holding such qualifications as he may specify in the order, to assist the safety officer.
+
+## Provision 30
+
 30. Appointment of assistant manager.- In every mine, the manager shall be assisted by assistant managers on the scale as may be specified by the Board.
 Provided that in specific cases, the Chief Inspector may relax the requirement of the appointment of assistant managers.
+
+## Provision 31
+
 31. Qualification and appointment of ventilation officer.- In every belowground mine consisting of gassy seams of first degree, the average output of which exceeds 5,000 tonnes or of second or third degree the average output of which exceeds 2,500 tonnes, the manager shall be assisted in the work of supervising the maintenance of ventilation system of the mine in accordance with the provisions of these regulations by a ventilation officer who shall be a person holding the following qualifications, namely:-
 (a) in the case of a mine consisting of gassy seams of first degree and having an average output in excess of 15,000 tonnes or a mine consisting of gassy seams of second or third degree and having an average output in excess of 10,000 tonnes, a Manager’s Certificate not restricted to open cast mines only; and
 (b) in every other case, a Manager’s Certificate not restricted to opencast mines only or a Degree or Diploma in Mining or Mining Engineering recognised by the Central Government:
@@ -117,6 +410,9 @@ Provided that –
 (a) notice of every such authorisation shall be sent to the Regional Inspector forthwith;
 (b) no such authorisation shall have effect for a period in excess of thirty days except with the previous written consent of the Regional Inspector and subject to such conditions as he may specify therein; and
 (c) the Regional Inspector may by an order in writing, revoke any authority so granted.
+
+## Provision 33
+
 33. Appointment and qualifications of senior officials.- (1) At every mine, one or more overman shall be appointed to hold charge of the different districts of the mine on each working shift unless otherwise specified by the Regional Inspector.
 (2) The district assigned to an overman under sub-regulation (1) shall not be of such a size, nor shall any additional duties other than his duties under these regulations be such, as are likely to prevent him from carrying out in a thorough manner, the duties assigned to him under these regulations.
 (3) For the purposes of this regulation, every person employed as an official subordinate to the manager and superior to the Sirdar shall hold either a Manager’s Certificate or an Overman’s Certificate.
@@ -184,6 +480,9 @@ MANUFACTURERS, OFFICIALS, COMPETENT PERSONS AND WORKMEN
 (d) all accidents and dangerous occurrences are investigated and appropriate remedial actions are taken;
 (e) the reporting of information and notices specified under regulation 8 is made to the Regional Inspector and to the Chief Inspector on accidents and dangerous occurrences.
 (6) The owner shall ensure regular health surveillance of workers exposed to occupational health hazards specific to mining operations.
+
+## Provision 38
+
 38. General responsibilities of supplier, manufacturer and designer.- A person who designs, manufactures, imports, provides or transfers machinery, equipment or substances for use in coal mines, shall -
 (a) ensure that the machinery, equipment or substances do not entail dangers for the safety and health of those using them correctly;
 (b) make available-
@@ -269,6 +568,9 @@ Provided that the manager may, by an order in writing, delegate this duty to an 
 (2) The safety officer shall ensure that an appropriate emergency plan as required under these regulations is put in place and the requirements of the same are implemented.
 (3) Except in an emergency, no duties other than those specified above shall be assigned to the safety officer.
 (4) The safety officer shall maintain in a bound paged book a detailed record of the work performed by him every day.
+
+## Provision 45
+
 45. Duties and responsibilities of assistant manager.- (1) The assistant manager shall carry out the duties assigned to him by the manager, and shall see that in the part of the mine assigned to him by the manager, all work is carried out in accordance with the provisions of the Act and of the regulations and orders made thereunder.
 (2) The assistant manager shall, subject to the orders of the manager, visit and examine the workings under his charge, or part thereof, on every working day.
 (3) The assistant manager shall, from time to time, carefully examine every travelable part of the mine or part thereof placed under his charge, whether frequented by work persons or not.
@@ -402,6 +704,9 @@ Provided that nothing contained above shall exempt the manager, assistant manage
 (b) examine the machinery and observe the pressure-recording or water gauge and the speed-indicator at intervals of not more than one hour, and shall enter the readings of the indicator in a bound paged book kept for the purpose at the fan-house;
 (c) immediately report to his superior official any stoppage of, damage to, or defect or derangement in the machinery, or any unusual variation in the water-gauge or other indicators and shall also immediately report to him any unusual circumstances in regard to mine ventilation which may come to his notice;
 (d) not leave his place until relieved by a duly appointed substitute where the ventilator is continuously operated.
+
+## Provision 52
+
 52. Duties of lamp room in-charge.- The person in-charge of a safety lamp-room shall-
 (a) be responsible for ensuring that all lamps in the safety lamp- room including safety lamps are properly maintained as per manufacturers specifications and in accordance with the provisions of these regulations;
 (b) see that the safety lamp-room is kept in a neat and tidy condition, and that all damaged and defective gauges, glasses and other parts of safety lamp are not kept or stored in such room;
@@ -475,6 +780,9 @@ Provided that nothing in this clause shall be deemed to prohibit the carrying, i
 (b) when he is informed of any danger in the shaft, not allow any person to descend except for the purpose of examination or repair and during the time that such examination or repair is going on, be on duty and listen for signals;
 (c) not permit any person descending the shaft to carry any intoxicating drink or drug, or allow any intoxicated person to descend.
 (3) The banksman shall not leave his place of work unless duly relieved by his successor.
+
+## Provision 57
+
 57. Duties of haulage engineman, attendant, etc.- (1) At the beginning of his shift, the haulage engineman shall examine the engine, its brake and all appliances in his charge, and shall satisfy himself that they are in good working order.
 (2) The haulage engineman shall, during his shift keep the haulage engine and apparatus connected therewith properly cleaned and oiled, and the engine-room clean and free of inflammable material.
 (3) The haulage engineman shall report immediately to the engineer or other competent person appointed for the purpose any defect which he has noticed in the engine, brake, drum, rope or other appliances under his charge.
@@ -518,6 +826,9 @@ Provided that nothing in this clause shall be deemed to prohibit the carrying, i
 (f) not allow any unauthorised person to enter the magazine;
 (g) not issue any explosive for which the stipulated shelf life has expired; and
 (h) if he discovers any shortage of explosives in the magazine, forthwith inform the manager in writing.
+
+## Provision 61
+
 61. Duties of register keeper and attendance clerk, etc.- (1) Every person appointed to keep register or other records required to be kept by or under the Act or under these regulations, or orders made thereunder, or to make entries therein, shall make the necessary entries in ink or by other means specified by the Chief Inspector with reasonable dispatch.
 (2) During the whole time that persons are at work, the attendance clerk shall remain on duty at attendance cabin which shall be provided near the workplaces, or in case of working belowground, near the outlet used by the work persons to enter and leave such workings.
 (3) No person who is not an employee of the mine or is not entitled to enter the mine under the Act or under the regulations, or orders made thereunder, or is not so authorised by the manager, shall enter the mine.
@@ -742,6 +1053,10 @@ Provided that in an emergency any other competent person may be permitted to ope
 (4) The name of the winding engineman on duty, together with the period of his shift shall be posted in the winding engine room:
 Provided that where the Regional Inspector is of the opinion that the duties of any winding engineman are unduly arduous, he may by an order in writing require the period of his shift to be reduced to such period, not less than five hours, as he may specify.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/2d5de4773ae6d939-11515f93bfe6#Provision 12]]
+
 ## Provision 77
 
 77. New winding installations.– (1) When it is intended to bring into use any new winding installation for lowering and raising of persons, the owner, agent or manager shall, not less than sixty days before such use, give notice of such intention to the Chief Inspector and Regional Inspector in such form as may be specified by the Chief Inspector which shall contain detailed specifications of the installation.
@@ -758,6 +1073,9 @@ Provided that the Chief Inspector may, by an order in writing, require that in t
 Provided further that where special difficulties exist which make compliance with the provisions of this regulation not reasonably practicable, the Chief Inspector may, by an order in writing and subject to such conditions as he may specify therein, relax the said provisions.
 (5) The grooves of sheaves or pulleys used in winding installation shall be suited to the diameter of the rope.
 (6) Every pulley or sheave used in connection with winding shall, while in motion, rotate in a vertical plane, and shall be maintained in such a condition that slipping is reduced to a minimum.
+
+## Provision 79
+
 79. Fittings of winding engines.- (1) At every shaft, including a shaft in the course of being sunk, where winding is effected by means of an engine, the provisions of sub-regulation (2) to sub-regulation (8) regarding winding engines shall apply.
 (2) There shall be on the drum such flanges, and also if the drum is conical or spiral such other appliances, as may be sufficient to prevent the rope from slipping or coiling unevenly.
 (3) Except in friction winder, the end of the rope shall be securely fixed in such a manner that the rope is not unduly strained.
@@ -885,6 +1203,9 @@ Provided that where special circumstances exist, the Chief Inspector may, by an 
 (i) the scaffold or platform shall be secured to the sides of the shaft in order to prevent it from swinging;
 (ii) the opening for the passage of the bucket or other means of conveyance, shall be so protected as effectively to prevent anything falling through it;
 (iii) the scaffold or platform shall not be lowered or raised except under the order of the authorised person or other competent person.
+
+## Provision 85
+
 85. Winding ropes, etc.- (1) (a) No rope, bar, link, chain or other attachment to a cage or other means of conveyance shall be used unless it is of good quality and manufacture, is free from any visible defect and is of adequate calculated strength:
 Provided that the Chief Inspector may, by an order in writing prohibit the use of any rope or type of ropes where, in his opinion such use is unsafe.
 (b) The attachment between the rope and the cage or other means of conveyance shall be of such type and be maintained in such manner as to obviate accidental disconnection.
@@ -927,6 +1248,9 @@ Provided further that detaching hooks used in sinking shafts shall be taken apar
 (b) Every detaching bell or plate used in connection with a safety-hook shall be examined, and the opening therein checked by calipers or gauges, once at least in every thirty days.
 (c) The operations and examinations required under this sub-regulation shall be carried out by or under the supervision of an engineer or other competent person, who shall record the date and other particulars thereof in a bound paged book kept for the purpose, and shall sign and date the same.
 (5) Non-destructive testing shall also be adopted for testing of vital components of machinery, such as drum shafts, brake tie rods and suspension gears at regular intervals and any harmful crack or flaw detected as a result of such tests shall be immediately reported to the Regional Inspector and use of such machinery or its components shall be discontinued forthwith.
+
+## Provision 87
+
 87. Precautions after recapping, etc.- (1) After every installation or recapping of a rope and every renewal or refitting of any suspension gear, the engineer or other competent person shall, after the cages or other means of conveyance fully loaded with materials have made five trips up and down the working portion of the shaft, examine the cappel and other parts of the suspension gear to see that they are in proper working order.
 (2) A report of every examination made under sub-regulation (1) shall be recorded in the bound paged book kept for the purpose, and shall be signed and dated by the person making the examination.
 
@@ -1051,6 +1375,9 @@ Provided that the Regional Inspector may, by an order in writing, prohibit the u
 (12) Except where haulage is effected by means of an endless rope, the coupling and uncoupling of tubs shall, as far as practicable, be done only when the tub or set of the tubs, and the rope if connected to the set, is not in motion.
 (13) As far as practicable, tubs shall not be coupled or uncoupled on a gradient.
 (14) No person shall ride on any tub or haulage rope.
+
+## Provision 95
+
 95. Brakes of haulage engines.- Every haulage engine shall be provided with an effective brake.
 
 ## Provision 96
@@ -1127,6 +1454,9 @@ Provided that the number of such wagons shall not exceed the number which can be
 (2) Where occupied buildings are situated within 15 meters of any haulage road, tramline, rail line or haul road, a substantial fence shall be provided and maintained between such buildings and the haulage road, tramline, rail line or haul road.
 CHAPTER X
 MINE WORKING
+
+## Provision 104
+
 104. Safety management plan.- (1) The owner, agent and manager of every mine shall-
 (a) identify the hazards to health and safety of the persons employed at the mine to which they may be exposed while at work;
 (b) assess the risks to health and safety to which employees may be exposed while they are at work;
@@ -1171,6 +1501,9 @@ Provided that the Chief Inspector may, by an order in writing and subject to suc
 Provided that the height of the bench shall not exceed six meters.
 (5) No tree, loose stone or debris shall be allowed to remain within a distance of three meters from the edge or side of the excavation.
 (6) No person shall undercut any face or side or cause or permit such undercutting as to cause any overhanging.
+
+## Provision 106
+
 106. Mechanised opencast working.- (1) In all mechanised opencast workings, the precautions specified in sub-regulation (2) to sub-regulation (6) shall be observed.
 (2) Before starting a mechanised opencast working, the owner and agent of the mine shall ensure that the mine, including its method of working, ultimate pit slope, dump slope and monitoring of slope stability, has been planned, designed and worked as determined by a scientific study and a copy of the report of such study has been kept available in the office of the mine:
 Provided that in case of mines where such a study has not been made, it shall be the responsibility of the owner and agent to get the said study made within one year from the date of coming into force of these regulations.
@@ -1181,7 +1514,13 @@ Provided that in case of mines where such a study has not been made, it shall be
 (b) if dumpers ply on the bench, three times the width of the dumper; or
 (c) the height of the bench, whichever is more.
 (6) Notwithstanding anything contained in sub-regulations (2), (4) and (5), the Chief Inspector may, by an order in writing and subject to such conditions as he may specify therein, require or permit the height and width of benches in variance with aforesaid.
+
+## Provision 107
+
 107. Reclamation.- All excavations made by opencast mining shall be suitably reclaimed by back filling or by any other means.
+
+## Provision 108
+
 108. Spoil-banks and dumps.- (1) While removing overburden, the top soil shall be stacked at a separate place, so that, the same is used to cover the reclaimed area.
 (2) The slope of a spoil bank shall be determined by the natural angle of repose of the material being deposited but, in any case, shall not exceed 37.5 degrees from the horizontal:
 Provided that where in any mine, a steeper slope of spoil bank has been recommended as a result of a scientific study by any scientific agency or institution, having expertise in slope stability, the Regional Inspector may, by an order in writing and subject to such conditions as he may specify therein, permit a steeper slope of the spoil bank.
@@ -1191,10 +1530,16 @@ Provided that where in any mine, a steeper slope of spoil bank has been recommen
 (6) A suitable fence shall be erected between any railway or public works or road or building or structure not belonging to the owner and the toe of an active spoil bank so as to prevent unauthorised persons from approaching the spoil-bank.
 (7) No person shall approach or be permitted to approach the toe of an active spoil bank where he may be endangered from material sliding or rolling down the face.
 (8) Adequate precautions shall be taken to prevent failure of slopes of the spoil banks or dumps.
+
+## Provision 109
+
 109. Transport rules.- (1) The manager of every mine shall frame and enforce a code of transport rules with due regard to the size and capacity of the transportation machinery in use and prevailing local conditions and a copy of the same shall be submitted to the Regional Inspector, who may, at any time, by an order in writing require such modifications in the transport rules, as he may specify therein:
 Provided that in mines where such machinery are already in use, the aforesaid transport rules shall be framed and enforced within ninety days from the date of coming into force of these regulations.
 (2) The manager shall hand over copies of the transport rules to all operators, drivers and officials concerned and shall also post such copies at all conspicuous places in the mine in languages comprehensible by the workers.
 (3) The Manager and such officials shall each be responsible for securing effective compliancewith the provisions of the transport rules, and no mine or part of a mine shall be worked in contravention thereof.
+
+## Provision 110
+
 110. Codes of practice.- (1) The manager of every mine shall, before introducing any machinery or new operation connected with his mine, frame and enforce “code of practice”, not being inconsistent with the Act or these regulations, for each such machinery or operation, as the case may be.
 (2) The codes of practice shall be framed with due regard to the type, size and capacity of the machinery or operation in use and prevailing local conditions and a copy of the same shall be submitted to the Regional Inspector, who may at any time, by an order in writing, require such modifications in the codes as he may specify therein:
 Provided that in mines where such machinery are already in use or operations in practice, the said codes of practice shall be framed and enforced within ninety days from the date of coming into force of these regulations.
@@ -1205,6 +1550,9 @@ Provided that in mines where such machinery are already in use or operations in 
 (d) the manner in which the records of examination shall be kept.
 (4) The owner, agent or manager of every mine shall hand over copies of such code of practices to concerned officials and persons and ensure effective enforcement thereof.
 (5) A copy of the codes of practice framed under sub-regulation (3) shall always be kept in the office of the mine and also at respective places of such operation or machinery.
+
+## Provision 111
+
 111. Development work.- (1) The dimensions of pillars and galleries, and the shape of pillars, formed in any seam or section shall be such as to ensure stability during the formation and extraction of pillars, and during the period between such formation and extraction.
 (2) Save with the previous permission in writing of the Regional Inspector and subject to such conditions as he may specify therein, no gallery in a seam or section shall exceed three meters in height or
 4. 8 meters in width at any place.
@@ -1238,9 +1586,15 @@ Provided that where pillar extraction is about to begin in a district, such spli
 
 113. Extraction of Coal by method other than bord and pillar system.– (1) No development or extraction of coal by a system other than bord and pillar system shall be commenced, conducted or carried out except with the previous permission in writing of the Chief Inspector and in accordance with such conditions as he may specify therein.
 (2) An application for permission under sub-regulation (1), shall be made accompanied by two copies of an upto date plan of the area where such development or extraction is proposed, showing details such as the manner and proposed extent of development or extraction.
+
+## Provision 114
+
 114. Saving.- (1) Nothing in regulation 111 or regulation 112 shall prevent the driving of any gallery through any pillar or the enlargement of any gallery beyond the limits specified by or under these regulations, where in the opinion of the manager such work is necessary for haulage, ventilation, drainage or any other purpose necessary for the proper working of the mine, if fourteen days’ previous notice in writing of the intention to commence such work has been given to the Regional Inspector.
 (2) Every notice under sub-regulation (1) shall be accompanied by an offset plan showing details of the operation.
 (3) If in the opinion of the Regional Inspector such work under sub-regulation (1) is likely to endanger the stability of the workings, he may, by an order in writing, require the completion, before commencing such drivage or enlargement, of such protective works as he may specify therein.
+
+## Provision 115
+
 115. Roads and working places.- (1) The roof and sides of all working places and travelling roadways, including airways and travelling roadways to second outlets, shall be made and kept secure.
 (2) Necessary arrangements shall be made to prevent premature collapse of workings; and adequate steps shall be taken to isolate, control or remedy any such collapse which may occur.
 (3) Whenever crush of pillars or any symptom of an impending collapse other than ordinarily caused by pillar extraction is detected, the manager shall inform the Regional Inspector forthwith.
@@ -1249,6 +1603,9 @@ Provided that where pillar extraction is about to begin in a district, such spli
 
 116. Powers of Inspectors.– (1) If in any mine or part thereof, it appears to the Regional Inspector that the provisions of regulations 105, 106, 111, 112 and 115 or of any order issued under any of these regulations have not been complied with, he may give notice in writing to the owner, agent or manager requiring him to take such protective measures, within such time, as he may specify in the notice.
 (2) In case of non-compliance with the requirements of the notice issued under sub-regulation (1), the Regional Inspector may, by an order in writing, prohibit the extraction of coal in the part or parts of the mine in which protective measures are required to be taken, until the requirements specified in the notice are complied with.
+
+## Provision 117
+
 117. Pointing out of contraventions during inspections.- (1) If the Chief Inspector or an Inspector, during his inspection of any mine, finds or comes to know about contravention of any of the provision of the Act or the regulations, rules, bye-laws or orders made thereunder, he shall enter such contravention in an interleaved, paged and bound register maintained in a Form as may be specified by the Chief Inspector for the purpose, and shall also point out such contravention to the owner, agent or manager, if present on the spot.
 (2) The Chief Inspector or the Inspector making the entry of the contraventions in the register referred to in sub-regulation (1) shall duly sign such entries with date, and take a carbon copy of the entries for his record:
 Provided that the Chief Inspector or the Inspector need not enter such contravention which require confirmation after a survey or further examination, and he may subsequently intimate the owner, agent or manager, specifying the contravention, if confirmed, and also any other contraventions which were, by inadvertence, not entered in the said register:
@@ -1260,6 +1617,9 @@ Provided further that an entry made in the register or the absence of an entry t
 (5) The register shall–
 (a) be kept available for inspection in the office of the mine for a period of at least three years after the date of making of the last entry in it; and
 (b) not be removed therefrom before the expiry of the said period, except by or with the previous approval in writing of the Regional Inspector.
+
+## Provision 118
+
 118. Multi-section and contiguous working.- (1) No work in a higher seam or section shall be done over an area in a lower seam or section which may collapse.
 (2) No working shall be made in more than one section in any seam, nor shall workings be made in any two seams lying within nine meters of each other, without the prior permission in writing of the Chief Inspector and subject to such conditions as he may specify therein.
 (3) Every application for permission under sub-regulation (2) shall be accompanied by two copies of a plan showing the proposed layout of the workings, section of the seam or seams, the depth of the seams from the surface, the rate and direction of dip, the proposed dimensions of pillars and galleries in each seam or section, and the thickness of the parting between the seams or sections.
@@ -1274,6 +1634,9 @@ Provided that the Chief Inspector may, by an order in writing and subject to suc
 (3) Every copy of the application for permission referred to in sub-regulation (2) shall also be sent in the case of a railway, to the railway administration concerned; and in the case of any public works as aforesaid, to such authority as the Central Government may direct by general or special order.
 (4) Notwithstanding anything contained in these regulations, the stability of such railway, road, works, building or structure shall not be endangered until it has been dismantled, diverted or vacated, as the case may be.
 (5) Where the stability of such railway, road, works, buildings or structure has been endangered due to any mining operations, the Chief Inspector may, by an order in writing, require the owner to construct in the mine belowground or on the surface such protective works within such time as he may specify in the order.
+
+## Provision 120
+
 120. Protective work before a mine is closed.- (1) The Chief Inspector may, by an order in writing, require the owner of any mine to which regulation 5 applies, to construct in the mine belowground or on the surface such protective works within such time as he may specify therein.
 (2) If the owner fails to construct such protective works within the time specified in the order referred to in sub-regulation (1), the Chief Inspector may get the work executed by any other agency, and the cost thereof, as certified by the Chief Inspector, shall be defrayed by the owner of the mine and recoverable from him as an arrear of land revenue.
 (3) Until the protective work have been constructed to the satisfaction of the Chief Inspector, the means of entering the mine at not less than two entrances shall be kept intact and in working order.
@@ -1336,6 +1699,9 @@ Provided that where this is not practicable, stay props or other suitable means 
 (19) Powered supports, hydraulic chocks, props and friction props shall be set securely and checked from time to time.
 (20) When any defect is detected in any powered support or hydraulic chock, the same shall be attended to as soon as possible and any defective hydraulic or friction prop shall be replaced immediately.
 (21) Where, by reason of any irregularity in the roof, floor or sides or due to any other reasons, any powered support or hydraulic chock becomes ineffective, conventional supports in sufficient number shall be used.
+
+## Provision 125
+
 125. Withdrawal of supports.- (1) Whenever supports are to be withdrawn, the withdrawal shall be done in such manner as the manager may by orders specify.
 (2) The orders referred to in sub-regulation (1) shall cover -
 (a) the supply and use of appropriate tools and safety contrivances;
@@ -1398,6 +1764,9 @@ Provided that if in the opinion of the Regional Inspector, any disused trench, p
 (6) Notwithstanding anything contained in these regulations –
 (a) where the danger arises from the presence of inflammable or noxious gas, the provisions of regulation 166 shall apply; and
 (b) where in any part of a mine the appearance of smoke or other sign indicates that a fire or spontaneous heating has or may have broken out, the provisions of regulation 138 shall apply.
+
+## Provision 131
+
 131. Working at height.- (1) No person shall work or travel on any ledge or footpath less than 1.5 meters wide, from where he is likely to fall more than 1.8 meters, unless he is protected by guard rails, fence or safety belt or rope suitably fixed and sufficiently strong to prevent him from falling.
 (2) When a plant, machinery, workshop or any other shed or structure is under construction, repair or renovation, and persons are allowed to work at heights, proper walkway, stairs or ladderway with hand rails, guards or stages and platforms with fencing shall be provided to avoid danger or risk of persons falling from height.
 (3) Every person permitted to work at height shall be provided with safety belt, of the type and standard suitable for the nature of work to be performed by him and approved by the Chief Inspector.
@@ -1407,6 +1776,9 @@ Provided that if in the opinion of the Regional Inspector, any disused trench, p
 (7) A code of safe practices shall be framed by the manager and implemented under the supervision and control of a competent person and official especially authorised for the purpose by the engineer and manager, to ensure such safety precautions while executing such work in the mine.
 (8) No untrained and inexperienced person or contractor shall be engaged for execution of any such work in the mine which involves working at heights and the dangers associated therewith.
 (9) A system of check list and issuing of work permit shall be maintained by the agent and manager where any such work in the mine which involves working at heights and the dangers associated therewith is undertaken.
+
+## Provision 132
+
 132. General precautions.- (1) No person shall cut or remove coal from or in the vicinity of any place unless it is his authorised working place.
 (2) Every person shall-
 (a) carefully examine his working place before commencing work and also at intervals during the shift; and
@@ -1519,6 +1891,9 @@ Provided that the Regional Inspector may, by an order in writing and subject to 
 (b) the prevention, detection, dealing and control of any heating or fire;
 (c) the examination and maintenance of the protective measures taken to control or isolate a fire or heating;
 (d) ensuring safety of persons engaged in the said operations, and the scheme shall be suitably modified and kept updated as the situation warrants.
+
+## Provision 139
+
 139. Equipment for fire-fighting.- (1) In every mine,-
 (a) unless expressly exempted in writing by the Regional Inspector, adequate quantity of water at sufficient pressure shall be provided to all working places belowground and all other places of fire risk such as coal stocks, spoil heaps containing carbonaceous material and exposed coal surfaces liable to heating, for the purpose of efficient fire fighting;
 (b) fire stations with suitable supply of fire-fighting equipment shall be established and kept maintained at convenient points, both on surface and belowground;
@@ -1784,6 +2159,9 @@ Provided that the provisions of this sub-regulation in so far as they require th
 (b) seven days’ prior notice of every such installation under clause (a), together with particulars of the survey aforesaid, shall be sent to the Regional Inspector.
 Explanation.– For the purposes of this regulation, it is clarified that the shifting of a booster fan from one place to another shall be deemed to be an installation of a booster fan.
 (2) The Regional Inspector may at any time, by an order in writing, require the use of any booster fan installed belowground in the mine to be discontinued.
+
+## Provision 156
+
 156. Installation and maintenance of mechanical ventilator.- (1) In every belowground coal mine where a booster or auxiliary fan is electrically driven, the drive motor, unless it is so constructed, installed, operated and maintained as to prevent the risk of open sparking, shall not be placed in a return airway.
 (2) The installation and maintenance of every mechanical ventilator and booster fan shall be supervised and controlled by a competent person appointed for the purpose.
 (3) A competent person appointed for maintenance of mechanical ventilator and booster fan shall once at least in every seven days, examine every mechanical ventilator and booster fan in use and shall record the results of such examinationin a bound paged book kept for the purpose and any serious defect revealed by such examination shall without delay be brought to the notice of the manager.
@@ -1843,6 +2221,9 @@ Provided that any such connection which is no more required shall be effectively
 (ii) 7.5 meters outbye of the discharge end of an air 75 pipe.
 (iii) At the maximum span of a longwall face:
 Provided that if in the opinion of the Chief Inspector or the Regional Inspector the compliance with the above provision is not practicable or not necessary, he may, by an order in writing and subject to such conditions as may be specified therein exempt partially or totally any mine from the provisions of this regulation.
+
+## Provision 161
+
 161. Auxiliary fans.- (1) Every auxiliary fan:
 (a) shall be installed, located and worked in such a manner that-
 (i) a sufficient quantity of air shall, at all times, reach it so as to ensure that it does not re-circulate air; and
@@ -1853,6 +2234,9 @@ Provided that if in the opinion of the Chief Inspector or the Regional Inspector
 (3) No person shall enter or remain in any place which is dependent for its ventilation on an auxiliary fan, unless such fan is operating efficiently:
 Provided that whenever the ventilation of any such place has been interrupted, whether by the stoppage of the fan or otherwise, no person shall so enter or remain therein, except for the purpose of restoring the ventilation, unless the place has been examined by a competent person and declared safe.
 (4) In every belowground working, conditions for installation of two or more auxiliary fans in the same ventilating district or split shall be specified by the Chief Inspector in a general order.
+
+## Provision 162
+
 162. Precautions against fire in ventilation appliances.- (1) Every mechanical ventilator on the surface shall be installed in a suitable fire proof housing.
 (2) In the case of every fan other than an auxiliary fan installed belowground, the coal or other carbonaceous material exposed in the sides, roof and floor shall be covered with masonry or other fire resistant sealant as protection against fire, for a distance of not less than 5 meters in every direction from the fan.
 (3) The covering of every shaft sealed off or covered for ventilation purposes, every fan drift, duct or casing and every part of a mechanical ventilator or fan within such drift, duct or casing, and every air-crossing and ventilation door shall be constructed of fire-proof material:
@@ -1861,6 +2245,9 @@ Provided that this regulation shall not apply to the small lid of a shaft-coveri
 ## Provision 163
 
 163. Ventilation plans to be brought up-to-date.– The manager shall ensure that as soon as any alteration is made in the ventilation of a mine involving the erection or removal of an air-crossing or stopping or the alteration in the position or installation of a ventilator or fan belowground, the erection, removal, alteration or installation, as the case may be, is notified to the surveyor who shall forthwith make necessary alterations on the ventilation plan maintained under regulation 65.
+
+## Provision 164
+
 164. Obstructions, interruptions and alterations.- (1) No material or debris shall be allowed to accumulate in any level, drive, crosscut, roadway or any other part of the workings belowground so as to impede the ventilation.
 (2) Every roadway and working belowground which is not adequately ventilated shall be fenced or barricaded so as to effectively prevent persons entering the same.
 (3) If any person becomes aware of any obstruction in, or interference with or deficiency of ventilation in any mine or part thereof, he shall,-
@@ -1869,6 +2256,9 @@ Provided that this regulation shall not apply to the small lid of a shaft-coveri
 (4) Whenever there is any interruption of ventilation by the stoppage of any mechanical ventilator, including an auxiliary fan installed belowground, the official in charge of the mine or part shall immediately take precautionary measures including withdrawal of men, if necessary, against dangers that may arise out of non-compliance with the provisions of regulation 153, to restore the ventilation in the mine or part thereof.
 (5) No person shall alter the general system of ventilation in any mine or part except with the written authority of the manager:
 Provided that in case of an emergency, an official of the mine may carry out such alteration as he may deem necessary for the safety of persons, but he shall as soon as possible inform his superior official and the manager about the same in writing.
+
+## Provision 165
+
 165. Precautions against gas during de-watering and re-opening.- (1) No disused mine or shaft shall be de-watered except under the constant supervision of a competent person and during such de-watering, approved safety lamps or torches shall be exclusively used, and there shall also be kept burning at every place where persons are at work, at least one approved flame safety lamp.
 (2) The first inspection of a mine or part which is re-opened after discontinuance of mining operations for a period exceeding seven days and of any part of a mine after being de-watered, shall be made by a competent person with an approved flame safety lamp or other approved apparatus for determining presence of inflammable or noxious gases and deficiency of oxygen and during such inspection, no additional light or lamp other than an approved electric torch or lamp shall be used.
 (3) The result of every such inspection shall be recorded in a bound paged book kept for the purpose, and shall be signed and dated by the persons making the inspection, and countersigned and dated by the manager.
@@ -1898,6 +2288,9 @@ Provided that where the danger arises from the presence of inflammable gas, no n
 
 168. Safety lamps to be used in belowground mines.– No lamp or light other than an approved safety lamp or torch or other installation permitted under the Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2010 shall be used or permitted to be used belowground in any mine:
 Provided that the Chief Inspector may, by an order in writing and subject to such conditions as he may specify therein, exempt any mine or part thereof from the operation of this regulation on the ground that on account of its special character the use of safety lamps is not necessary therein.
+
+## Provision 169
+
 169. Determination of percentage of inflammable gas and of environmental conditions.-
 (1) Where electric energy is used in any ventilating district, determination shall be made of the percentage of inflammable gas present in the general body of air and the following provisions shall apply in respect of such determination, namely:-
 (a) the determination shall be made by a competent person either by means of an apparatus of a type approved for the purpose by the Chief Inspector, or by analysis of samples of air:
@@ -1912,6 +2305,9 @@ Provided that when any alteration is made in the system of ventilation so as to 
 (d) particulars of every such determination under this regulation shall be recorded in a bound paged book kept for the purpose; and
 (e) if any determination in any ventilating district shows the percentage of inflammable gas to exceed one and a quarter, the supply of electric energy shall be cut off immediately from all cables and apparatus in the district, and a written report thereof submitted to the Regional Inspector forthwith.
 (2) If the Regional Inspector so requires by an order in writing in respect of any mine having workings belowground, determination shall, once at least in every thirty days, be made of temperature, humidity and such other environmental conditions at such points as the Regional Inspector may specify in the order.
+
+## Provision 170
+
 170. Monitoring devices.- (1) The Chief Inspector may, if he considers necessary for the safety of persons, require by an order in writing that in any mine or any class of mines belowground, approved environmental monitoring devices to continuously record information regarding environmental conditions, to be installed belowground within such time and subject to such conditions as he may specify therein.
 (2) The Chief Inspector may, if he considers necessary for the safety of persons, require by a general or special order in writing analysis of mine air samples by gas chromatography or other equivalent technique.
 
@@ -2018,6 +2414,10 @@ Provided that the person so appointed shall not perform any other duties, other 
 (7) No person shall be appointed as a competent person under this regulation unless he holds a Manager’s, Overman’s or Gas testing Certificate.
 Provided that, after coming into force of these regulations, a holder of Lamp Checker’s Certificate granted under regulation 12 of the Coal Mines Regulations, 1957, shall also deemed to be a competent person under this regulation.
 
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/2d5de4773ae6d939-11515f93bfe6#Provision 12]]
+
 ## Provision 180
 
 180. Use of safety lamps.– (1) Every safety lamp shall be numbered and so long as the lamp is in use the number thereof shall be maintained in a legible condition.
@@ -2074,6 +2474,9 @@ Provided that in case of opencast mine, site mixed slurry or emulsion explosives
 Provided that if any explosive is returned to the magazine or store or premises, they shall be re-issued before fresh stock is used.
 (3) Explosives shall be issued only to competent persons upon written requisition signed by the shot-firer or by an official authorised for the purpose, and only against their signature or thumb impression, which shall be preserved by the person in charge of the magazine or store or premises.
 (4) The person in charge of the magazine or store or premises shall maintain, in a bound paged book kept for the purpose, a clear and accurate record of explosives issued to each competent person and a similar record of explosives returned to the magazine or store or premises.
+
+## Provision 186
+
 186. Cases and containers for carrying explosives.- (1) No explosive shall be issued from the magazine or taken into any mine except in a case or container of substantial construction which is securely locked:
 Provided that cases or containers made of iron or steel shall be heavily galvanised and no case or container provided for carrying detonator shall be constructed of metal or other conductive material.
 (2) No detonator shall be kept in a case or container which contains other explosives, materials or tools and two or more types of detonators shall not be kept in the same case or container:
@@ -2116,6 +2519,10 @@ Provided that, after coming into force of these regulations, shot-firer holding 
 (iii) in the case of opencast mines, sixty, if a single shot exploder is used or if blasting is done with ordinary detonators and one hundred and twenty, if a multi-shot exploder is used:
 Provided that where special conditions exist, the Chief Inspector may by an order in writing and subject to such conditions as he may specify therein, permit number of shots to be fixed in variance with the aforesaid provisions.
 (6) The number of detonators issued to, and in the possession of, a shot-firer during his shift shall not exceed the maximum number of shots that he is permitted to fire under sub-regulation (5).
+
+**Citation candidates**
+
+- [[Provisions/additional/rules/central/2d5de4773ae6d939-11515f93bfe6#Provision 12]]
 
 ## Provision 191
 
@@ -2198,6 +2605,9 @@ Provided that where special conditions exist, the Chief Inspector may by an orde
 (4) Notwithstanding anything contained in sub-regulation (3), the Chief Inspector may, by an order in writing and subject to such conditions as he may specify, exempt any mine or part thereof from the operation of the provisions of sub-regulation (3), on the ground that the observance of its provisions is not necessary or reasonably practicable on account of the special conditions existing thereat.
 (5) Where the workings, either above or belowground, offer insufficient protection against flying fragments or missiles, adequate shelters or other protection shall be provided.
 (6) When two working places belowground have approached within 9 meters of each other, the shot-firer shall not fire any shot in any one of the said workings unless all persons have been withdrawn from the other working place and the same has been so fenced off as to prevent persons inadvertently coming in direct line of the shot.
+
+## Provision 197
+
 197. Precautions against dry coal dust.- No shots shall be fired at any place belowground unless the place itself and all accessible places, including roof and sides, within a distance of 18 meters have been treated in the manner specified in clause (b) of sub-regulation (3) of regulation 144 unless such places are naturally wet as specified in the said regulation.
 
 ## Provision 198
@@ -2220,11 +2630,17 @@ Provided that in case of special difficulties, the Chief Inspector may exempt an
 
 200. Approved shot-firing apparatus.– No shot shall be fired in a mine except by means of a shot-firing apparatus of a type approved by the Chief Inspector and subject to such conditions as he may, from time to time, specify by a general or special order:
 Provided that where special conditions exist, the Chief Inspector may, by an order in writing and subject to such conditions as he may specify therein, permit the use of any other shot-firing apparatus.
+
+## Provision 201
+
 201. Additional precautions in belowground mines.- (1) If in a ventilating district, presence of inflammable gas is detected in any place, no shot-hole shall be charged, stemmed or fired in that place or in any other place situated on its return side till such place has been cleared of gas and declared safe.
 (2) Immediately before charging a shot-hole or a round of shot-holes, and again before firing the shots the shot-firer shall carefully test for inflammable gas at all places within a radius of eighteen meters of the place of firing.
 (3) No shot-hole shall be charged if any break is found therein, or if inflammable gas is found issuing therefrom.
 (4) If after charging a shot-hole, inflammable gas is found in any place within the radius specified in sub-regulation (2), no shot shall be fired until the place has been cleared of gas and declared safe.
 (5) No delay-action detonator shall be used, except with the previous permission in writing of the Chief Inspector and subject to such conditions as he may specify therein.
+
+## Provision 202
+
 202. Blasting in fire areas in opencast mines.- Conditions for conduct of blasting in fire areas in opencast mines shall be specified by the Chief Inspector in a general order.
 
 ## Provision 203
@@ -2259,9 +2675,15 @@ Provided that in the case of working belowground if such cartridge or detonator 
 205. Special precautions in stone drifts.– In stone drifts,-
 (a) after shots have been fired, all loose rock shall be removed from the face, and the area lying within a distance of 1.2 meters from the face shall be thoroughly cleaned or washed down with water and carefully examined for presence of misfires or sockets, and without taking such precautions, the next round of shots shall not be fired; and
 (b) if any socket is found, it shall be dealt with in the manner provided in regulation 204.
+
+## Provision 206
+
 206. Duties of shot-firer at the end of his shift.- Immediately after the end of his shift, the shot-firer-
 (a) shall return all unused explosive to the magazine, or where a store or premises is provided under regulation 184, to such store or premises;
 (b) shall record, in a bound paged book kept for the purpose, the quantity or explosive taken, used and returned, the places where shots were fired and the number of shots fired by him, and misfires, if any, which shall be signed and dated by him.
+
+## Provision 207
+
 207. General precautions regarding explosives.- (1) No person, whilst handling explosives or engaged or assisting in the preparation of charges or in the charging of holes, shall smoke or carry or use a mobile phone or light other than an enclosed light, electric torch or lamp.
 (2) No person shall take any mobile phone or light other than an electric torch or an enclosed electric lamp into any explosive magazine or store or premises.
 (3) The owner, agent or manager shall take adequate steps to prevent pilferage of explosives during its storage, transport and use in the mine.
@@ -2273,6 +2695,9 @@ Provided that in the case of working belowground if such cartridge or detonator 
 (c) in case of leather shoes or boots, the sole shall also be of leather and without hobnails.
 CHAPTER XV
 MACHINERY, PLANT AND EQUIPMENT
+
+## Provision 208
+
 208. Use of certain machinery, equipment and devices in coal mines.- (1) No internal combustion engine or steam boiler shall be used belowground in a mine expect with the previous permission in writing of the Chief Inspector and subject to such conditions as he may specify therein.
 (2) In every gassy seam of the second or third degree, only flame proof electrical apparatus and equipment shall be used belowground unless otherwise provided for under the provisions of the Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2010:
 Provided that the Central Government or the Chief Inspector or an Inspector authorised by the Central Government may, subject to such conditions as may be specified, permit the continuance of the use of non-flame proof apparatus or equipment for a specified period, not exceeding one year, in any mine of the first degree gassiness, which has subsequently been classified as second or third degree gassiness.
@@ -2318,6 +2743,9 @@ Provided that the Central Government or the Chief Inspector or an Inspector auth
 (4) Every person in-charge of an air-receiver shall see that no extra weight is added to the safety valves and that the permissible pressure of air is not exceeded.
 (5) A competent person or persons appointed for the purpose shall, once at least in every seven days, make a thorough inspection of all machinery and plant in use, and shall record the result thereof in a bound paged book kept for the purpose.
 (6) In respect of electrical machinery and plant, the competent person shall be an engineer or electrician holding qualifications as specified in the Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2010.
+
+## Provision 214
+
 214. Belowground face equipment, continuous mining and coal cutting machines.- (1) All self propelled face equipment, including shuttle cars, which are used in belowground coal mines shall be equipped with substantially constructed canopies or cabs, located and installed in such a manner that when the operator is at the operating control of such equipment he shall be protected from falls of roof, face or side.
 (2) Methane monitors shall be installed on all roof bolting machines and cutting machines, continuous miners, longwall face equipment, loading machines and other mechanised equipment used to extract or load coal.
 (3) Roof bolting machines, continuous miners and coal loading equipments shall be equipped with adequate lighting to illuminate the workplace.
@@ -2351,6 +2779,9 @@ Provided that the Central Government or the Chief Inspector or an Inspector auth
 (18) The operator of a crane or hoist shall perform a check at the start of each shift and test the limit switch and a report thereof shall be maintained.
 (19) Transport routes for cranes shall be clear of obstructions and transport routes for wheeled or tracked cranes shall, as far as practicable be level.
 (20) Training shall be given to crane operators to ensure proper and safe operation of the crane and rigging loads.
+
+## Provision 216
+
 216. Design, operation and maintenance of heavy earth moving machineries (HEMMs) including trucks, tippers and dumpers.- (1) Every shovel, dragline, dozer and surface miner shall be so designed as to afford the operator clear and uninterrupted vision all around.
 (2) Every heavy earth moving machineries, including trucks and tippers, used in mine shall be fitted with such safety features or devices as the Chief Inspector may, from time to time, specify by a general order in writing.
 (3) Truck mounted drill machines designed for tube well drilling for sources of water shall not be used and only proper type of blast hole drill machine, especially designed for mining purpose, shall be used in the mine.
@@ -2367,6 +2798,9 @@ Provided that the training officer may be co-opted in the Board as observer.
 (3) No person except an engineer or other competent person under his supervision shall undertake any work on machinery and plant in which technical knowledge or experience is required.
 CHAPTER XVI
 EXTRACTION OF METHANE FROM WORKING COAL MINE OR ABANDONED COAL MINE
+
+## Provision 218
+
 218. Notice of Intention or proposal of exploration for methane.- (1) Whenever there is any proposal or intention to explore for presence of methane, in any coal seam or coal measure strata of any working or abandoned coal mines or part thereof, with an objective to exploit the methane or any other gases for captive, domestic or industrial purposes, the owner, agent and manager of the mine shall, not less than six months prior to the date of start of such exploration work, give notice in writing in the Form and method as may be specified by the Chief Inspector for the purpose, to the Chief Inspector and also to the Regional Inspector:
 Provided that in case of an abandoned mine, a notice of reopening shall also be submitted as specified under these regulations.
 (2) The notice so required under sub-regulation (1) shall be submitted along with-
@@ -2379,12 +2813,18 @@ Provided that in case of an abandoned mine, a notice of reopening shall also be 
 (3) The Chief Inspector may by an order in writing and subject to such conditions as may be specified therein require any alteration, modification and additional requirements to be incorporated in the exploration plan or the project.
 (4) No exploration plan or project as mentioned in sub-regulation (3) aforesaid shall be started or undertaken unless a written order or approval in that respect is obtained from the Chief Inspector.
 (5) The date of starting of the execution of exploration plan or project shall be communicated forthwith to the Chief Inspector and to the Regional Inspector.
+
+## Provision 219
+
 219. Submission of the exploration or abandonment of the exploration report.- (1) On completion of the exploration work in the mine or part thereof, a detailed exploration report complete in all respects shall be submitted to the Chief Inspector and a copy thereof to the Regional Inspector:
 Provided that an interim report, if so required by the Chief Inspector, shall also be submitted from time to time.
 (2) If during exploration, it is decided to abandon or discontinue further exploration in the area, mine or part thereof, a notice to that effect in the Form as may be specified by the Chief Inspector for the purpose, enclosing therewith the detailed exploration work carried thereon shall be submitted forthwith to the Chief Inspector and the Regional Inspector.
 (3) The plans and sections prepared adhering to general requirements under these regulations, showing the details of all the boreholes drilled, abandoned or incomplete with details such as diameter, depth and direction of every section of the borehole, extent of water, gas, etc., and any other information, shall be submitted along with the report mentioned under sub-regulation (2).
 (4) All the boreholes drilled or excavation made therein during exploration shall be effectively sealed or plugged so as to prevent any leakage of gas therefrom or any other gas or liquid matter flowing there into unless otherwise is required to be used further.
 (5) A record of all such boreholes giving details as mentioned in this regulation shall be maintained in a bound paged book kept for the purpose, duly signed and dated by the driller or drilling engineer, assistant manager and countersigned and dated by the manager.
+
+## Provision 220
+
 220. Notice of commencement of extraction of methane.- (1) Whenever there is any proposal or intention to commence or start extraction of methane from any coal seam or coal measure strata of any working or abandoned mines or part thereof, with an objective to exploit the methane or any other gases for captive, domestic or industrial purposes, the owner, agent and manager of the mine shall, not less than thirty days prior to the date of start of such extraction work, give notice in writing in the Form and method as may be specified by the Chief Inspector for the purpose, to the Chief Inspector and also to the Regional Inspector.
 (2) The notice so required under sub-regulation (1) shall be submitted along with a detailed project report prepared by an agency recognised for the purpose having knowledge, experience and expertise in the required fields and subjects incorporating the following, namely:-
 (a) the manner of extraction or exploitation work proposed to be undertaken and the details of organisation, agency and any other contractor by which all or the parts of the jobs are proposed to be carried out within such time period as planned or proposed;
@@ -2394,6 +2834,9 @@ Provided that an interim report, if so required by the Chief Inspector, shall al
 (e) plans and sections of the area prepared adhering to general requirements under these regulations, showing details of exploration work that is already completed and also the remaining area over which drilling or any other exploration work are yet to be undertaken.
 (3) The Chief Inspector may, by an order in writing and subject to such conditions as may be specified therein, require any alteration, modification and an additional requirement to be incorporated in the extraction plan or the project.
 (4) No extraction plan or project as mentioned in this regulation shall be started or undertaken unless a written order or approval in that respect is obtained from the Chief Inspector.
+
+## Provision 221
+
 221. Notice of closure, abandonment or discontinuance of extraction of methane.- (1) Whenever there is any proposal or intention to close or abandon or discontinue extraction of methane from any coal seam or coal measure strata of any working or abandoned mines or part thereof, the owner, agent and manager of the mine shall, not less than sixty days prior to the date of start of such closure, abandonment or discontinuance of extraction work, give notice in writing in the Form and method as may be specified by the Chief Inspector for the purpose, to the Chief Inspector and also to the Regional Inspector.
 (2) The notice so required under sub-regulation (1) shall be submitted with the following information, namely:-
 (a) the reasons of closure, abandonment or discontinuance;
@@ -2406,9 +2849,15 @@ Provided that an interim report, if so required by the Chief Inspector, shall al
 ## Provision 222
 
 222. Annual returns.– (1) On or before 1st day of February in every year, the owner, agent or manager shall submit to the Chief Inspector and the Regional Inspector annual returns in respect of the preceding year in the Form and method as may be specified by the Chief Inspector for the purpose.
+
+## Provision 223
+
 223. Manner of extraction of methane.- (1) Owner, agent and manager of every mine from where methane is extracted, shall prepare a standard manner of extraction of methane from the target seam or the coal measure strata and submit the same to the Chief Inspector for approval.
 (2) If methane is proposed to be extracted from an abandoned or closed mine or part thereof, or from a discontinued working of a mine or part thereof or from an existing working of a mine or part thereof, the owner, agent and manager of such mine shall also prepare a standard manner of extraction of methane from such place and submit the same to the chief Inspector for approval.
 (3) No extraction of methane from coal seam and the coal measure strata of a closed or abandoned or discontinued working of a coal mine or of a working mine or part thereof shall be done without permission in writing and subject to such conditions as may be specified therein is obtained from the Chief Inspector.
+
+## Provision 224
+
 224. Drill machine.- (1) The drill machine and each of its accessories shall, as far as practicable, be of non-inflammable material and any inflammable material, if used, shall be shrouded with substantial metallic covering to render it non-inflammable.
 (2) Drill machine shall be provided with—
 (a) an efficient head light capable of showing any obstruction in the working place ahead;
@@ -2426,24 +2875,48 @@ Provided that for repairs or tests, the drill machine can be operated by a compe
 (iii) ventilation; and
 (iv) general safety
 (7) The competent person making the examination under sub-regulation (6) shall record the results thereof in a bound paged book kept for the purpose duly signed by the competent person and countersigned by the manger.
+
+## Provision 225
+
 225. Drilling operation.- In connection with methane exploration or extraction activities in a belowground mine or part thereof, the conditions and other details for the conduct of drilling operation shall be specified by the Chief Inspector, by a general or special order.
+
+## Provision 226
+
 226. Production drilling and extraction of methane from boreholes.- (1) While drilling for exploration or extraction of methane through boreholes, all precautions and arrangements shall be made to ensure that no frictional or open spark occurs inside the borehole containing methane gas or likely to contain methane which may cause explosion or blow out in the borehole.
 (2) Before commencement of degasification from a hole, necessary arrangements shall be made to control the release of the methane through the degasification hole.
 (3) Arrangements shall be made and kept functional to ensure that there is no leakage of gas from the borehole.
 (4) Automatic gas and leakage detectors fitted with audio-visual alarm shall be provided at the collar of the borehole to give warning in the event of any leakage of inflammable gas or any other noxious gas from the borehole into the atmosphere.
 (5) In addition to the automatic detector mentioned in sub-regulation (4), a competent person shall check for the leakage of inflammable or noxious gases using hand-held gas detector at regular interval during the shift and a record thereof shall be maintained in a bound-paged book kept for the purpose, duly signed and dated by him and countersigned and dated by the assistant manager in-charge of the drilling operations and the manager.
+
+## Provision 227
+
 227. Ventilation plan for methane exploration or extraction belowground.- (1) A ventilation plan as required under clause (d) of sub-regulation (1) of regulation 65 shall be maintained, showing in addition, the position of each exploration and production borehole and gas transportation pipe lines.
 (2) Ventilation planning of the mine shall be done in consultation with the scientific body of repute, and quantity as well as quality of air reaching in each split and gallery through which gas transportation pipe line passes, shall be fixed.
 (3) Air measurement stations shall be fixed at each split through which gas transportation pipe line passes in belowground working and air measurement at all such stations shall be taken in each shift and the record thereof maintained in a bound paged book kept for the purpose, duly signed by the ventilation officer and Assistant manager in-charge of the methane exploration or extraction operations and counter signed and dated by the manager of the mine.
 (4) Whenever the normal ventilation of the mine is disturbed, all methane exploration or extraction activities shall be stopped forthwith and work shall not be resumed till the normal ventilation of the mine is restored.
 (5) A coal barrier of not less than 150 meter in thickness shall be maintained in the same seam from old boreholes and present working of the mine from where exploration or extraction of methane is in progress.
 (6) The ventilation plan and section required to be kept maintained under sub-regulation (1) shall be kept updated at specified intervals and shall be signed by the ventilation officer and assistant manager-in-charge of methane exploration or extraction operations, and countersigned and dated by the manager.
+
+## Provision 228
+
 228. Water and gas separation.- Water separation and removal equipment shall be installed at each degasification hole, at lower points in the main gas pipe line.
+
+## Provision 229
+
 229. Welding, cutting or fusion, etc.- In connection with methane exploration or extraction activities in a belowground mine or part thereof, a flame or electric welding, cutting or repairing apparatus may be used if prior permission in writing has been obtained from the Regional Inspector and subject to such conditions as he may specify therein.
+
+## Provision 230
+
 230. Methane gas transportation belowground.- The conditions and other details for methane gas transportation belowground shall be specified by the Chief Inspector, by a general or special order.
+
+## Provision 231
+
 231. Sectionalisation of methane pipe lines.- (1) The main gas pipelines shall be sectionalised so that in the event of rupture in the pipeline, the methane gas in the general body of the air gets diluted within the permissible limit.
 (2) Sectionalisation shall be accomplished with automatic control valves which shall be of spring loaded type and pneumatic valves that fail close.
 (3) The tracer tubing shall be connected to pneumatic valve on each degasification hole, which shall be activated (fail close) whenever pressure is lost in tracer tubing and also when the automatic control valves on the pipeline are actuated.
+
+## Provision 232
+
 232. Methane and other gas monitoring system in case of positive pressure in reservoir.- (1) A proper automatic on line or continuous methane monitoring system fitted with audio visual alarm shall be installed along the gas pipelines.
 (2) Methane monitors shall be placed at every five hundred meters interval along the main pipeline in the return air way or at closer interval if so required by the Regional Inspector.
 (3) Methane monitors shall be inter-faced to the electrically actuated valves attached to the tracer tubing.
@@ -2451,10 +2924,22 @@ Provided that for repairs or tests, the drill machine can be operated by a compe
 (5) All air that cross or passes the pipe-line shall be monitored by methane monitors.
 (6) Calibration of each methane monitor and the system so installed shall be done quarterly and record of the same shall be maintained in a bound paged book kept for the purpose duly signed by the competent person and counter signed by assistant manager-in-charge of methane exploration or extraction operations and the manager.
 (7) All gas monitors and automatic gas detecting system shall be of a type approved in writing by the Chief inspector and the repairs and calibrations of all such monitors and system shall be undertaken only at an approved laboratory.
+
+## Provision 233
+
 233. Communication.- Proper means of efficient and effective telephonic communication system shall be installed and maintained in between surface and belowground working and at the strategic points all along gas transportation pipe lines in belowground ground as well as on surface, which shall be of type approved by the Chief Inspector.
+
+## Provision 234
+
 234. Inspection and examination of machinery and equipment for methane exploration and extraction.- (1) All the installations, pipelines and safety system installed shall be examined daily by competent person authorised for the purpose and the results of all such examinations shall be recorded in bound paged book kept for the purpose duly signed by the competent person and countersigned by assistant manager-in-charge of methane exploration or extraction operations and manager.
 (2) Suitable log book shall be maintained wherein shall be recorded the repair or maintenance job in the pipeline and other installations and the record of the same shall be kept in a bound paged book kept for the purpose duly signed by the competent person and countersigned by assistant manager-in-charge of methane exploration or extraction operations and manager.
+
+## Provision 235
+
 235. Responsibility of owner, agents, managers, engineers, competent persons and officials.- The owner, agents, managers, engineers, competent persons and officials shall each be responsible for securing effective compliance with the provisions relating to exploration or extraction of methane from coal seam, working or abandoned coal mine or part thereof.
+
+## Provision 236
+
 236. General provisions.- (1) Owner, agent and manager in consultation with the expert agencies, shall frame suitable code of safe practices and standard operating procedures for development, extraction, storage, transport and all other related operations, required for extraction of abandoned mine methane or coal mine methane as the case may be.
 (2) The code of safe practices and standard operating procedures shall be circulated to all the concerned persons and officials who shall ensure their compliance.
 (3) A copy of the code of safe practices and standard operating procedures so framed shall be sent to the Regional Inspector who may examine and modify the same if so require.
@@ -2462,10 +2947,16 @@ Provided that for repairs or tests, the drill machine can be operated by a compe
 (5) Work persons, staff and officials involved in exploration or recovery of coal mine methane or abandoned mine methane project and activities shall not be changed normally unless replaced with equally trained and competent persons, staff or officials.
 CHAPTER XVII
 MISCELLANEOUS
+
+## Provision 237
+
 237. Fences.- (1) Every tank or reservoir or other dangerous place in or about a mine, which has been formed as a result of, or is used in connection with, mining operations, shall be kept securely fenced.
 (2) Every fence erected on the surface shall, once at least in every seven days, be examined by a competent person and a report of every such inspection shall be recorded in a bound paged book kept for the purpose, duly signed and dated by the person who made the examination.
 (3) Any fence, gate or barricade may be temporarily removed for the purpose of repairs or other operations, if adequate precautions are taken.
 (4) If any doubt arises as to whether any fence, guard, barrier or gate provided under this regulation is adequate, proper or secure, or as to whether the precautions taken under sub-regulation (3) are adequate, it shall be referred to the Chief Inspector for decision.
+
+## Provision 238
+
 238. Notices.- Where at any place smoking or unauthorised entry is prohibited, notices to that effect shall be posted at conspicuous places at every entrance to the place.
 
 ## Provision 239
@@ -2479,6 +2970,9 @@ MISCELLANEOUS
 (3) Where a footwear is provided otherwise than as specified in this regulation, the supply shall be made on payment of full cost.
 (4) The owner, agent or manager of a mine shall provide at suitable places in the mine dubbing and revolving brushes or make other suitable alternative arrangements for the cleaning of protective footwear by the persons using them:
 Provided that it shall be the responsibility of the person supplied with the protective footwear to arrange the repair of the same at his own cost.
+
+## Provision 241
+
 241. Use and supply of helmet.- (1) No person shall go into, or work, or be allowed to go into, or work in a mine, other than the precincts of a mine occupied by an office building, canteen, crèche, rest shelter, first aid room or any other building of a similar type, unless he wears a helmet of such type as may be approved by the Chief Inspector by a general or special order in writing:
 Provided that where the Chief Inspector is of the opinion that due to special circumstances, it is not necessary or reasonably practicable for any person or class of persons going into, or working in a mine to wear a helmet, he may, by a general or special order in writing and subject to such conditions specify therein, exempt such person or class of persons, from the operation of the provisions of this sub-regulation.
 (2) The helmet referred to in sub-regulation (1) shall be supplied free of charge, at intervals not exceeding three years or such other intervals as the Chief Inspector may specify by a general or special order in writing by the owner, agent or manager of a mine, who shall at all times maintain a sufficient stock thereof in order to ensure immediate supply as and when need for the same arises:
@@ -2566,13 +3060,25 @@ Provided that, if the place is disturbed or altered to prevent further accident 
 ## Provision 253
 
 253. Taking samples from mine.– Where for official purposes, an Inspector considers it necessary to take samples of any coal, rope or other material, the owner, agent or manager shall make over to him such samples in such quantities as he may require.
+
+## Provision 254
+
 254. Right of the workers’ representative to inspect register maintained under sub-section (1) of section 48 of Act.- The register maintained under sub-section (1) of section 48 of the Act shall be available for inspection to a workers’ representative authorized by the persons employed in the mine on an application made by him in this behalf.
 
 ## Provision 255
 
 255. Chief Inspector or authorized Inspector to exercise powers of Regional Inspector.– Any power granted under these regulations to the Regional Inspector may be exercised by the Chief Inspector or any other Inspector authorised in writing in this behalf by the Chief Inspector.
+
+## Provision 256
+
 256. Plans, sections and records.- Where special conditions exist, the Chief Inspector may permit preparation and maintenance of plans, sections and records required to be maintained under the provisions of these regulations, subject to the conditions as he may specify, in electronic form within the limits of error of survey and plotting, as specified under sub-regulation (3) of regulation 64.
+
+## Provision 257
+
 257. Publication of orders and instructions.- Orders and instructions under these regulations shall be published in the Official Gazette and by other suitable means as may be specified by the Chief Inspector.
+
+## Provision 258
+
 258. Appeal to the Chief Inspector.- (1) An appeal shall lie against an order made by the Regional Inspector under any of these regulations, to the Chief Inspector who may confirm, modify or cancel the order.
 (2) Every appeal under sub-regulation (1) shall be preferred within fifteen days of the receipt of the order by the aggrieved person.
 
@@ -2581,6 +3087,9 @@ Provided that, if the place is disturbed or altered to prevent further accident 
 259. Appeal to Committee.– (1) An appeal against any order made by the Chief Inspector under any of these regulations or against any order passed under regulation 258 shall lie, within twenty days of the receipt of the order by the aggrieved person, to the Committee constituted under section 12 of the Act.
 (2) Every order of the Chief Inspector, against which an appeal is preferred under sub-regulation (1) shall be complied with, pending the receipt at the mine of the decision of the Committee:
 Provided that the Committee may, on an application by the appellant, suspend the operation of the order appealed against, pending the disposal of the appeal.
+
+## Provision 260
+
 260. Repeal and savings.- (1) The Coal Mines Regulations, 1957 are hereby repealed.
 (2) Notwithstanding the repeal referred to in sub-regulation (1), anything done or any action taken under the regulations so repealed including any order or certificate issued, authorisation or permit granted or renewed, any order or direction made thereunder shall be deemed to have been done or taken or issued or granted or renewed or made under the corresponding provisions of these regulations.
 SCHEDULE See sub-regulation (2) of regulation 64

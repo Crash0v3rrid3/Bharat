@@ -81,10 +81,6 @@ Provided that no employee will be allowed to proceed on deputation to private or
 Provided that an employee who has been declared permanent shall be required to give three months notice.
 (3) Notwithstanding the provisions of sub rule (2) the appointing authority may, at its discretion, accept the resignation of the employee with immediate effect or with effect from any time before the expiry of the notice period.
 
-**Citation candidates**
-
-- [[Statutes/central/1983-oil-industry-development-board-employees-death-cum-retirement-gratuity-891920e3b0-e909067c100b]]
-
 ## Provision 15
 
 15. Termination of Service –

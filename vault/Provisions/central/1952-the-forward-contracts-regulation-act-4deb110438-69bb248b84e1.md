@@ -45,10 +45,6 @@ Explanation.—For the purpose of this clause,—
 CHAPTER II
 THE FORWARD MARKETS COMMISSION
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and constitution of the Forward Markets Commission.—(1) The Central Government may, by notification in the Official Gazette establish a Commission to be called the Forward Markets Commission for the purpose of exercising such functions and discharging such duties as may be assigned to the Commission by or under this Act.
@@ -404,10 +400,6 @@ Provided further that, subject to the preceding proviso, anything done or any ac
 (e) a fresh proceeding related to an offence under the Forward Contracts Act, may be initiated by the Security Board under that Act within a period of three years from the date on which that Act is repealed and be proceeded with as if that Act had not been repealed;
 (f) no court shall take cognizance of any offence under the Forward Contracts Act from the date on which that Act is repealed, except as provided in clauses (d) and (e);
 (g) clauses (d), (e) and (f) shall not be held to or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal to matters not covered under these sub-sections.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 29B
 

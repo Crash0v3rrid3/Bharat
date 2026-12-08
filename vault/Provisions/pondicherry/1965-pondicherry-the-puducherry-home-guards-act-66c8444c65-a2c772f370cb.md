@@ -54,6 +54,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 7. Powers, protection and control. – (1) A Home Guard when called out under section 6 shall have the same powers, privileges and protection as an officer of police appointed under any enactment for the time being in force.
 (2) No prosecution shall be instituted against a Home Guard in respect of anything done or purporting to be done by him in the discharge of his functions or duties as such Home Guard, except with the previous sanction of the Commandant General.
+
+## Provision 8
+
 8. Control of officers of police force. -- The Home Guards may be called out in aid of the Police Force and when they are so called out, they shall be under the control of the officers of the police force in such manner and to such extent as may be prescribed.
 
 ## Provision 9
@@ -61,6 +64,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 9. Certificate, arms, etc., to be delivered up by persons ceasing to be Home Guards. – (1) Every person who for any reason ceases to be a Home Guard shall forthwith deliver up to the Commandant or to such person and at such place as the Commandant may direct, his certificate of appointment or of office and the arms, accoutrements, clothing and other necessaries which have been furnished to him as such Home Guard.
 (2) Any Magistrate or, for special reasons which shall be recorded in writing at the time, any police officer not below the rank of an Assistant or Deputy Superintendent of Police may issue a warrant to search for and seize, wherever they may be found, any certificate, arms, accoutrements, clothing or other necessaries not so delivered up; and every warrant so issued shall be executed in accordance with the provisions of the Code of Criminal Procedure, 1898 (5 of 1898), by a police officer or if the Magistrate or the police officer issuing the warrant so directs, by an other person.
 (3) Nothing in this section shall be deemed to apply to any article which under the orders of the Commandant General has become the property of the person to whom the same was furnished.
+
+## Provision 10
+
 10. Punishment for neglect of duty, etc. --- (1) The Commandant or the Commandant General shall have authority to suspend, to reduce or to dismiss or to fine not exceeding fifty rupees, any Home Guard under his control, if such Home Guard on being called out under section 6, without reasonable cause neglects or refuses to obey such order or refuses to discharge his functions and duties as a Home Guard or refuses to obey any other lawful order or direction given to him for the performance of his functions and duties or is found guilty of any misconduct or breach of discipline.
 (2) The Commandant General shall also have authority to dismiss any Home Guard on the ground of conduct which has led to his conviction on a criminal charge.
 (3) When the Commandant or the Commandant General passes after inquiry an order suspending, reducing, dismissing or fining any Home Guard under sub-section (1), he shall record such order or cause the same to be recorded together with the reasons therefor and a note of the inquiry made, in writing, and no such order shall be passed unless the person concerned has been given an opportunity to be heard in his defence.
@@ -85,6 +91,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (4) Nothing in this section shall apply to an employer unless he had forwarded the application of the employee concerned for enrolment as Home Guard or been informed by the employee of his being a Home Guard at the time of applying for employment. 11 B. Pay and allowances. (1) Every member of the Home Guard shall, during the period of training or service in the Home Guard, receive from the Government such allowances as may be prescribed.
 (2) Where any such member was in any employment immediately before he is called out for training or service by an order under section 6, the employer shall be liable to pay to him for the period of training or service, the pay and allowances as if such member had not been so called out.
 (3) If an employer refuses or fails to pay any such member the pay and allowances as provided in sub-section (2), such pay and allowances may, on application by the member to the authority specified in this behalf, be recovered from the employer in such manner as may be prescribed.
+
+## Provision 12
+
 12. Power to make rules.- (1) The Government may make rules consistent with this Act-
 (a) regulating the powers exercisable by the District Magistrate, the commandant General and the Commandant under section 6 and providing for the exercise, by any officer of the Home Guards, of the said powers;
 (b) providing for the exercise of control by officers of the police force over members of the Home Guards when acting in aid of the police force;
@@ -92,13 +101,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) regulating the exercise by members of the Home Guards of any of the powers exercisable under section 7;
 (e) generally for giving effect to the provisions of this Act.
 (2) All rules made under this Act shall, as soon as may be after they are made, be laid before the Legislative Assembly of Puducherry while it is in session for a total period of fourteen days, which may be comprised in one session or in two successive sessions, and, if before the expiry of the session in which it is so laid or the session immediately following, the Ligislative Assembly makes any modification in the rule or decides that any such rule should not be made, that rule shall thereafter have effect, only in such modified form or be of no effect as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 13
+
 13. Home Guards to be public servants.- Home Guards acting under this act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
+
+## Provision 14
+
 14. Home Guards not disqualified from election to State Legislature or local bodies.- (1) A Home Guard shall not be disqualified for being chosen as, and for being, a member of the State Legislature merely by reason of the fact that he is a Home Guard.
 (2) Notwithstanding anything to the contrary contained in any other law for the time being in force, a Home Guard shall not be disqualified for being chosen as, and for being, a member of any local authority merely by reason of the fact that he is a Home Guard.
 THE FIRST SCHEDULE See section 4 (3) Declaration Form I, ……………………………….. Son of ………………………………………… resident of ………………………………………………… do hereby solemnly declare and affirm that I will truly serve as a Home Guard without favour of affection, malice or ill-will, communal or political bias, for a period of three years from the date of appointment including the period spent over training and that I further undertake to serve as a Home Guard at any time or any place in India during a further period of three years if I am called out for training or duty during such period. I will to the best of my skill and Knowledge discharge the duties of a Home Guard. Place: Date: Signature
 THE SECOND SCHEDULE See section 4 (3) Form of certificate of appointment Shri,…………………………………Son of shri………………………….resident of ……………………………………………………………………..has been appointed a Home Guard under section 4 (3) of the Puducherry Home Guards Act, 1965. When lawfully on duty, he shall have the same powers, privileges and protection as an officer of police appointed under any enactment for the time being in force. Date of appointment …………………… Place: Dated: Signature and Seal of the prescribed authority.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

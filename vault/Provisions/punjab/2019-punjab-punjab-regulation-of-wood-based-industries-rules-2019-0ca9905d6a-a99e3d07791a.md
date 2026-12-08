@@ -137,6 +137,9 @@ Provided that in case it is extended, not more than three months' extension shal
 ## Provision 18
 
 18. Section 32.—Rules not to apply in certain cases.--Nothing contained in these rules shall apply to the ordinary operations of domestic carpentry, furniture units, wooden toy and handicraft making units and firewood depots, which do not use or have the facility for sawing, converting, cutting and processing round log.
+
+## Provision 19
+
 19. Repeal and savings.- The Punjab Regulation of Saw Mills, Veneer and Plywood Industries Rules, 2006, are hereby repealed:
 Provided that any order issued or any action taken under the rules, so repealed, shall be deemed to have been issued or taken under the corresponding provisions of these rules.
 

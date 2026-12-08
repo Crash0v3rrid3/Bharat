@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (8) “tax” includes any toll, rate, cess, fee or other impost leviable under this Act.
 CHAPTER - II. Declaration of a Mining Settlement.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-
 ## Provision 3
 
 3. Declaration of area as Mining Settlement.—(1) Whenever it appears to the Government that it is necessary to provide for the control, sanitation and housing for workers of any area within which persons employed in a mine reside and for the prevention in such area of the outbreak and spread of epidemic diseases, the Government may, by notification, published in the Official Gazette and in such other manner, if any, as it may determine intimate its intention to declare such area to be a Mining Settlement for the purposes of this Act.

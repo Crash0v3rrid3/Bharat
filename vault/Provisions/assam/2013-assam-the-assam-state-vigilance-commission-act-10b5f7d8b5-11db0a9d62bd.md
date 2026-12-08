@@ -102,7 +102,3 @@ Provided also that the State Governmen t Central Act of may, by notification spe
 Explanation to section 7 of the Prevention of Corruption Act, 1988. THEASSAM. GAZETTE, EXTRAORDINARY, JANUARY,
 THE SCHEDULE (See Section 5 (3) Form of oath or affirmation to be made by the State Vigilance Commissioner or Vigilance Commissioner — “I, A.B. having been appointed State Chief Vigilance Commissioner (or Vigilance Commissioner) of the Assam State Vigilance Commission do swear in the name of God that I will bear true faith and solemnly affirm allegiance to the Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will duly and faithfully and to the best of my ability, knowledge and judgment perform the duties of my office without fear or favour, affection or ill-will and that I will uphold the Constitution and the laws. MOHD. ABDUL IIAQUE,
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 7]]
-

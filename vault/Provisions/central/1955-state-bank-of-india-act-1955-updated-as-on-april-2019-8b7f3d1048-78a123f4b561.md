@@ -11,10 +11,193 @@ Original: [[Statutes/central/1955-state-bank-of-india-act-1955-updated-as-on-apr
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 54
+
+54. Amendment of Act 47 of 1920.- ***** Omitted................................................ 49
+55. No proceeding to lie in India against Imperial Bank after appointed day............... 49
+56. References to the Imperial Bank, the Bank of Bengal, etc. in other laws............. 49
+
+## Provision 8
+
+8. Existing provident and other funds of the Imperial Bank. - For the persons who immediately before the appointed day are the trustees of the following funds, that is to say,-
+(a) the Imperial Bank of India Employees Provident Fund;
+(b) the Imperial Bank of India Employees Pension and Guarantee Fund;
+(c) the Bank of Bombay Officers Pension and Guarantee Fund;
+(d) the Bank of Madras Pension and Gratuity Fund;
+(e) the Bank of Madras Officers Provident and Mutual Guarantee Fund; there shall be substituted as trustees such persons as the Central Government may, by general or special order, specify.
+
+## Provision 13A
+
+13A. Register of beneficial owners.- The register of beneficial owners maintained by a depository under S.11 of the Depositories Act, 1996 (22 of 1996) shall be deemed to be register of shareholders for the purposes of this Act.
+14. ***** Omitted
+
+## Provision 18
+
+18. Central Board to be guided by directions of Central Government.- (1) In the discharge of its functions ………, the State Bank shall be guided by such directions in matters of policy involving public interest as the Central Government may, in consultation with the Governor of the Reserve Bank and the chairman of the State Bank, give to it.
+(2) All directions shall be given by the Central Government and, if any question arises whether a direction relates to a matter of policy involving public interest, the decision of the Central Government thereon shall be final.
+
+## Provision 19B
+
+19B. Power of Reserve Bank to appoint additional directors.- (1) If the Reserve Bank is of the opinion that in the interest of banking policy or in the public interest or in the interests of the State Bank or its depositors, it is necessary so to do, it may, from time to time and by order in writing appoint, with effect from such date as may be specified in the order, one or more persons as additional directors of the State Bank.
+(2) Any person appointed as additional director under sub-section (1) shall,—
+(a) hold office during the pleasure of the Reserve Bank and subject thereto for a period not exceeding three years or such further periods not exceeding three years at a time as the Reserve Bank may, by order, specify;
+(b) not incur any obligation or liability by reason only of his being an additional director or for anything done or omitted to be done in good faith in the execution of the duties of his office or in relation thereto; and
+(c) not be required to hold qualification shares in the State Bank.
+(3) For the purpose of reckoning any proportion of the total number of directors of the State Bank, any additional director appointed under this section shall not be taken into account.}
+
+## Provision 21B
+
+21B. Powers of Local Board.- In respect of the area falling within the jurisdiction of the local head office for which the Local Board has been constituted, a Local Board shall, subject to such general or special direction as the Central Board may give from time to time, exercise such powers and perform such duties and functions as may be entrusted or delegated to it by the Central Board.
+
+## Provision 21C
+
+21C. Local Committees.- (1) A Local Committee may be constituted by the Central Board for any area and shall consist of such number of members as may be prescribed.
+(2) The Chairman or the managing director nominated by him shall be an ex-officio member of every such Local Committee.
+(3) A Local Committee shall exercise such powers and perform such functions and duties as the Central Board may confer on or assign to it.}
+
+## Provision 24A
+
+24A. Supersession of Central Board in certain cases.- (1) Where the Central Government, on the recommendation of the Reserve Bank is satisfied that in the public interest or for preventing the affairs of the State Bank being conducted in a manner detrimental to the interest of the depositors or the State Bank or for securing the proper management of the State Bank, it is necessary so to do, the Central Government may, for reasons to be recorded in writing, by order, supersede the Central Board for a period not exceeding six months as may be specified in the order:
+Provided that the period of supersession of the Central Board may be extended from time to time, so, however, that the total period shall not exceed twelve months.
+(2) On supersession of the Central Board under sub-section (1), the Central Government may, in consultation with the Reserve Bank appoint an Administrator (not being an officer of the Central Government or a State Government) who has experience in law, finance, banking, economics or accountancy, for such period as it may determine.
+(3) The Central Government may issue such directions to the Administrator as it may consider necessary and the Administrator shall be bound to follow such directions.
+(4) Notwithstanding anything contained in this Act, upon making the order of supersession of the Central Board—
+(a) the chairman, managing director and other directors shall, as from the date of supersession, vacate their offices as such;
+(b) all the powers, functions and duties which may, by or under the provisions of this Act or any other law for the time being in force, be exercised and discharged by or on behalf of the Central Board, or by a resolution passed in the general meeting of the State Bank, shall, until the Central Board is reconstituted, be exercised and discharged by the Administrator appointed under sub-section (2):
+Provided that the powers exercised by the Administrator shall be valid notwithstanding that such power is also exercisable by a resolution passed in the general meeting of the State Bank.
+(5) The Central Government may, in consultation with the Reserve Bank, constitute a committee of three or more persons who have experience in law, finance, banking, economics or accountancy to assist the Administrator in the discharge of his duties.
+(6) The committee shall meet at such times and places and observe such rules of procedure as may be specified by the rules made under this Act.
+(7) The salary and allowances of the Administrator and the members of the committee shall be such as may be specified by the rules made under this Act and be payable by the State Bank.
+(8) On and before the expiration of two months before the expiry of the period of supersession of the Central Board, the Administrator of the State Bank shall call the general meeting of the State Bank to elect new directors and re-constitute the said Board.
+(9) Notwithstanding anything contained in any other law for the time being in force or in any contract, no person shall be entitled to claim any compensation for the loss or termination of his office on supersession of the Central Board.
+(10) The Administrator appointed under sub-section (2) shall vacate office immediately after the re-constitution of the Central Board.
+
+## Provision 29
+
+29. Powers and remuneration of managing director.- (1) A managing director -$$ *******
+(a) shall be a whole-time officer of the State Bank; ***
+(b) subject to the general control of the chairman *** shall exercise such powers and perform such duties as may be entrusted or delegated to him by the Central Board; and
+(c) when authorised by the chairman, shall preside at the meetings of the Central Board in his absence.
+(2) A managing director shall receive such salary and allowances as may be determined by the Central Government. *****
+
+## Provision 30
+
+30. Executive and other committees of the Central Board.- The Central Board may constitute such and so many committees, including an executive committee, of itself as it deems fit to exercise such powers and perform such duties as may, subject to such conditions, if any, as the Central Board may impose, be delegated to them by the Central Board.
+
+## Provision 31A
+
+31A. Meetings of Local Boards.- (1) A Local Board shall meet at such time and place and shall observe such rules of procedure in regard to the transaction of business at its meetings as may be prescribed
+(2) All questions at the meeting shall be decided by a majority of the votes of the members present and in the case of equality of votes, the person presiding at the meeting shall have a second or casting vote.
+(3) A member who is directly or indirectly concerned or interested in any contract, loan, arrangement or proposal entered into or proposed to be entered into by or on behalf of the State Bank, shall, at the earliest possible opportunity, disclose the nature of his interest to the Local Board and shall not be present at any meeting of the Local Board when any such contract, loan, arrangement or proposal is discussed unless his presence is required by the other members for the purpose of eliciting information, and no member so required to be present shall vote on any such contract, loan, arrangement or proposal;
+Provided that nothing contained in this sub-section shall apply to such member by reason only of his being -).
+(i) a shareholder (other than a director) holding not more than two percent of the paid-up capital in any public company as defined in the Companies Act, 1956 (1 of 1956), or any corporation established by or under any law for the time being in force in India or any co-operative society, with which or to which the State Bank has entered into or made, or proposes to enter into or make, a contract, loan, arrangement or proposal; or
+(ii) a director ex-officio of the State Bank ……...
+(4) If for any reason neither the president nor the vice-president is able to be present at a meeting of the Local Board, any member, other than the chief general manager, elected by the members present from amongst themselves, shall preside at the meeting.
+(5) Notwithstanding anything contained in this section, the chairman shall preside at any meeting of a Local Board at which he is present and in the absence of the chairman, the managing director authorized by the chairman, shall, whenever he is present, preside at such meeting.
+CHAPTER VI
+BUSINESS OF THE STATE BANK
+
+## Provision 35A
+
+35A. Arrangement with the State Bank on appointment of directors to prevail.- (1) Where any arrangement entered into by the State Bank with a company provides for the appointment by the State Bank of one or more directors of such company, such provisions and any appointment of directors made in pursuance thereof shall be valid and effective notwithstanding anything to the contrary contained in the Companies Act, 1956 (1 of 1956), or in any other law for the time being in force or in the memorandum, articles of association or any other instrument relating to the company, and any provision regarding share qualification, age limit, number of directorships removal from office of directors and such like conditions contained in any such law or instrument aforesaid, shall not apply to any director appointed by the State Bank in pursuance of the arrangement as aforesaid.
+(2) Any director appointed as aforesaid shall -
+(a) hold office during the pleasure of the State Bank and may be removed or substituted by any person by order in writing of the State Bank;
+(b) not incur any obligation or liability by reason only of his being a director or for anything done or omitted to be done in good faith in the discharge of his duties as a director or anything in relation thereto;
+(c) not be liable to retirement by rotation and shall not be taken into account for computing the number of directors liable to such retirement.
+CHAPTER VII
+FUNDS, ACCOUNTS AND AUDIT
+
+## Provision 36
+
+36. Integration and Development Fund.- (1) The State Bank shall maintain a special fund to be known as the Integration and Development Fund into which shall be paid -
+(a) the dividends payable to the Central Government on such shares of the State Bank held by it as do not exceed fifty-five per cent of the total issued capital; and
+(b) such contributions as the Central Government may make from time to time.
+Provided that if the balance in the Integration and Development Fund on the date of declaration of any dividends by the State Bank is rupees five crores or more, no amount shall be paid into that Fund under clause (a) and the dividends payable to the Central Government shall be paid to that Government; and if such balance on such date is less than rupees five crores, only so much of the dividends then payable as will bring such balance to rupees five crores shall be paid into that Fund and the balance of such dividends shall be paid to the Central Government.
+(2) The amount in the said Fund shall be applied exclusively for meeting -
+(a) losses in excess of such yearly sum as may be agreed upon between the Central Government and the State Bank and attributable to the branches established in pursuance of sub-section (5) of section 16;..........
+(aa)………
+(b) such other losses or expenditure as may be approved by the Central Government in consultation with the Reserve Bank.
+(3) Subject to the provisions of Sub-Section (2) the said fund shall be the property of the Central Government Reserve Bank and no shareholder of the State Bank or any other person shall have any claim to the amount held in the said fund
+(4) No amount applied for any of the purposes specified in sub-section (2) shall, for the purposes of the (Income-Tax Act, 1961 (43 of 1961)) be treated as income, profits or gains of the State Bank.
+
+## Provision 38A
+
+38A. Transfer of unpaid or unclaimed dividend.- (1) Where, after the commencement of the State Bank of India (Amendment) Act, 2010 (27 of 2010), a dividend has been declared by the State Bank but which has not been paid to a shareholder or claimed by any shareholder entitled to it, within thirty days from the date of declaration, the State Bank shall, within seven days from the date of expiry of the said period of thirty days, transfer the total amount of dividend which remains unpaid, or unclaimed, to a special account to be named, the "unpaid dividend account" maintained by it.
+Explanation.— In this sub-section, the expression "dividend which remains unpaid" means any dividend the warrant in respect thereof has not been encashed or which has otherwise not been paid or claimed.
+(2) Where the whole or any part of any dividend, declared by the State Bank before the commencement of the State Bank of India (Amendment) Act, 2010 (27 of 2010), remains unpaid at such commencement, the State Bank shall, within a period of six months from such commencement, transfer such unpaid amount to the account referred to in sub-section (1).
+(3) Any money transferred to the unpaid dividend account of the State Bank, in pursuance of this section which remains unpaid or unclaimed for a period of seven years from the date of such transfer shall be transferred by the State Bank to the Investor Education and Protection Fund established under sub-section (1) of section 205C of the Companies Act, 1956 (1 of 1956) for being utilised for the purpose and in the manner specified in that section.
+
+## Provision 43
+
+43. State Bank may appoint officer and other employees.- (1) The State Bank may appoint such number of officers, advisers and employees as it considers necessary or desirable for the efficient performance of its functions, and determine the terms and conditions of their appointment and service.
+(2) The officers, advisers and employees of the State Bank shall individually or jointly or with other officers, advisers and employees in a Local Committee exercise such powers and perform such duties as may by general or special order, be entrusted or delegated to them by the Central Board or its executive committee. 43A Bonus.- (1) No officer, adviser or other employee (other than an employee within the meaning of clause (13) of Section 2 of Payment of Bonus Act, 1965 (21 of 1965) of the State Bank shall be entitled to be paid any bonus.
+(2) No employees of the State Bank, being an employee within the meaning of clause (13) of Section 2 of the Payment of Bonus Act, 1965 (21 of 1965), shall be entitled to be paid any bonus except in accordance with the provisions of that Act.
+(3) The provisions of this section shall have effect notwithstanding any judgment, decree or order of any court, tribunal or other authority and notwithstanding anything contained in any other provision of this Act or in the Industrial Disputes Act, 1947 (14 of 1947), or any other law of the time being in force or any practice, usage or customer or any contract, agreement, settlement, award or other instrument.”
+
+## Provision 49
+
+49. Power of Central Government to make rules.- (1) The Central Government, in consultation with the Reserve Bank, may, by notification in the Official Gazette, make rules to provide for all matters for which provision is necessary or expedient for the purpose of giving effect to the provisions of this Act.
+(2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for -
+(a) the procedure for the payment of compensation under this Act;
+(b) the determination of persons to whom the said compensation shall be payable in all cases, including cases where shares in the Imperial Bank have been held by more than one person, or where they have been transferred before the appointed day but the transfer has not been registered or where the shareholder is dead.
+(c) the manner of appointment of a director under clause (ca) or clause (cb) (........) of section 19, and all other matters connected therewith or incidental thereto.
+(d) the time and place of meeting of the Committee and the rules of procedure to be observed by it under sub-section (6) of section 24A;
+(e) the salary and allowances of the Administrator and the members of the committee under sub-section (7) of section 24A.
+(3) Every rule made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 50
+
+50. Power of Central Board to make regulations.- (1) The Central Board may, after consultation with the Reserve Bank and with the previous sanction of the Central Government by notification in the official Gazette make regulations, not inconsistent with this Act and the rules made thereunder, to provide for all matters for which provision is expedient for the purpose of giving effect to the provisions of this Act.
+(2) In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for -
+(a) the nature of shares of the State Bank, the manner in which and the conditions subject to which shares may be held and transferred and generally all matters relating to the rights and duties of shareholders;
+(aa) the procedure for increasing issued capital by the issue of equity or preference shares under sub-section (2) and the manner of accepting money for issued capital, forfeiture and re-issue of shares under sub-section (5), of section 5;
+(ab) the manner of nominating an individual by one individual under subsection (1), the manner of nominating an individual by the joint holders under sub-section (2), the manner of varying or cancellation of nomination under sub-section (3), and the manner of nominating a minor under sub-section (4), of section 10A;
+(b) the maintenance of the register of shareholders, and the particulars to be entered in such register in addition to those specified in section 13, the safeguards to be observed in the maintenance of register of shareholders on computer floppies or diskettes or any other electronic form, the inspection and closure of the register of shareholders and all other matters connected therewith;
+(c) the holding and conduct of elections under this Act, including the allocation of elected directors to the various areas falling within the jurisdiction of each Local Head Office, and the final determination of doubts or disputes regarding the qualifications of candidates for election or regarding the validity of elections;
+(ca) the determination of areas falling within the jurisdiction of each local head office;
+(d) the powers, functions and duties of Local Boards and the restrictions, conditions or limitations, if any, subject to which they may be exercised or performed, the formation and constitution of Local Committees (including the number of members of any such Committee) and of committees of Local Boards, the powers, functions and duties of such Committees, the holding of meetings of Local Committees and committees of Local Boards and the conduct of business thereat;
+(e) the fees and allowances which may be paid to directors, or members of Local Boards or Local Committees for attending any meetings of the Central Board or of its committees or of the Local Boards or Local Committees, as the case may be, or for attending to any other work of the State Bank.
+(f) the manner in which the business of the Central Board or of Local Boards shall be transacted and the procedure to be followed at the meetings thereof;
+(g) the formation of committees of the Central Board and the delegation of powers and functions of the Central Board to such committees and the conduct of business in such committees;
+(h) *****
+(i) the manner in which general meetings shall convened, the procedure to be followed thereat and the manner in which voting rights may be exercised;
+(j) the holding of meetings of shareholders.......... and the business to be transacted thereat;
+(k) the manner in which notices may be served on behalf of the State Bank upon shareholders or other persons;
+(l) the provision of seals for the State Bank and the manner and effect of their use;
+(m) the conduct and defence of legal proceedings and the manner of signing pleadings;
+(n) the duties and conduct of officers, other employees, advisers and agents of the State Bank;
+(o) the establishment and maintenance of superannuation, pension, provident or other funds for the benefit of the employees of the State Bank or of the dependents of such employees or for the purposes of the State Bank, and the granting of superannuation allowances, annuities and pensions payable out of any such fund;
+(p) the form and manner in which contracts binding on the State Bank may be executed;
+(q) the terms, conditions, stipulations, restrictions and limitations, if any, in the transaction by the State Bank of its businesses in regard to the advancing or lending of money or the discounting or purchase of any instrument, negotiable or otherwise, with or without reference to any security, purpose, amount, period or otherwise;
+(r) the conditions subject to which alone, advances may be made to directors, members of Local Boards or of Local Committees or officers of the State Bank, or the relatives of such directors, members or officers or to companies, firms or individuals with which or with whom such directors, members, officers, or relatives, are connected as partners, directors, managers, servants, shareholders, or otherwise;
+(s) the statements, returns, and forms that are required for the purposes of this Act;
+(t) the payment of dividends, including interim dividends;
+(u) generally for the conduct of the business of the State Bank.
+(2A) All regulations made under this section shall have effect from such earlier or later date as may be specified in the regulations.
+(3) Notwithstanding anything contained in this section, the first regulations shall be made by the Reserve Bank with the previous sanction of the Central Government, and thereupon shall be deemed to be the regulations made by the Central Board under this section and shall have force accordingly until they are amended or repealed
+(4) Every regulation shall, as soon as may be after it is made under this Act by the Central Board, be forwarded to the Central Government and that Government shall cause a copy of the same to be laid before each House of Parliament, while it is in session, for a total period of thirty days, which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the regulation or both Houses agree that the regulation should not be made, the regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that regulation.
+
+## Provision 51
+
+51. Requirements of foreign law to be complied with in certain cases.- If, according to the laws of any country outside India, the provisions of this Act by themselves are not effective to transfer to and vest in the State Bank any asset or liability which forms part of the undertaking of the Imperial Bank and which is situate in that country, the Imperial Bank shall take all such steps as may be required by the laws of that country for the purpose of effecting or perfecting such transfer and vesting, and in connection therewith the Imperial Bank may realise any asset and discharge any liability and transfer the net proceeds thereof to the State Bank.
+
+## Provision 3A
+
+3A. Share Capital.- (1) The share capital of the State Bank shall consist of equity share capital or equity and preference share capital.
+(2) Equity share capital is that part of share capital, which is not preference share capital.
+(3) Preference share capital is that part of share capital which fulfils the following conditions namely:–
+(a) that as respects dividends, it carries a preferential right to be paid a fixed amount or an amount calculated at fixed rate or floating rate, which may be either free of or subject to income-tax; and
+(b) that as respect capital, it carries or will carry, on winding up, to repayment of capital, a preferential right to be repaid the amount of the capital paid-up or deemed to have been paid up, whether or not there is preferential right to the payment of either or both of the following amounts, namely:-
+(i) any money remaining unpaid, in respect of the amounts specified in clause (a) up to the date of winding up or repayment of capital, and
+(ii) any fixed premium or premium on any fixed scale, specified by the Central Board or its Executive Committee with the previous sanction of the Central Government.
+
 ## Provision 3B
 
 3B. Procedure for increasing issued capital by the issue of equity or preference shares.—Procedure for increasing issued capital by the issue of equity or preference shares.- The issued capital may be increased in accordance with the procedure, determined by the Central Board with due reference to the relevant SEBI regulation in respect of issue of capital:
 Provided that the issue of preference shares shall be in accordance with the guidelines framed by the Reserve Bank.
+
+## Provision 3C
+
 3C. Manner of accepting money for issued capital, forfeiture and reissue of shares.- (1) The Central Board or its Executive Committee may, from time to time, make such calls as it thinks fit upon the shareholders in respect of all monies remaining unpaid on the shares held by them whether on account of nominal value of shares or by way of premium, which are by the conditions of allotment not made payable at fixed times, by giving not less than fourteen days notice for payment thereof and each shareholder shall pay the amount of every call so made on him at the time and place appointed by the Central Board or its Executive Committee or on such subsequent date as may be fixed by the Central Board or its Executive Committee. A call may be made payable by instalments and shall date back to the time when the resolution of the Central Board or its Executive Committee authorising such call was passed:
 Provided that before the time fixed for payment of such call the Central Board or its Executive Committee may by notice in writing to the shareholder extend the time fixed for the payment or revoke the notice of call.
 (2) If the sum payable in respect of any call or instalment is not paid on or before the day appointed for payment thereof, the holder for the time being or allottee of the share in respect of which a call has been made or the instalment is due, shall pay interest on such sum at such rate as the Central Board or its Executive Committee may fix from time to time, from the day appointed for the payment thereof to the time of actual payment, but the Central Board or its Executive Committee may for reasons to be recorded in writing, waive wholly or in part, payment of such interest.
@@ -53,46 +236,6 @@ Provided further that any notice sent by post shall be deemed to have been serve
 (d) A notice or document may be served by the State Bank on the joint holder of a share by effecting service on the joint holder named first in the register in respect of the share and notice so given shall be sufficient notice to all the holders of the said shares;
 (e) A notice or a document may be served by the State Bank on the persons entitled to a share upon death or in consequence of the insolvency of a shareholder by sending it through post in a prepaid letter addressed to them by name, or by the title of representatives of the deceased, or assignees of the insolvent, or by any like description, at the address, if any, in India supplied for the purpose by the persons, claiming to be so entitled, or until such an address has been so supplied, by serving the document in any manner in which it might have been served if the death or insolvency had not occurred;
 (f) The signature to any notice to be given by the State Bank may be written or printed.”.
-4. Control over shares and branch registers.- (1) Subject to the provisions of the Act and these regulations and such directions as the Central Board may give from time to time, the register of shareholders (hereinafter referred to as “the register”) kept at the Central Office shall be maintained by, and be under control of the Central Board or its Executive Committee and the decision of the Central Board or its Executive Committee as to whether or not a person is entitled to be registered as a shareholder in respect to any share shall be final.
-(2) In particular, and without prejudice to the foregoing provision, the Central Board or its Executive Committee shall, as regards the entries in the register under its control have the power to examine and pass or refuse to pass transfers and transmissions and to approve or refuse to approve transferees of shares and to give certificates of shares.
-
-## Provision 5
-
-5. Parties who may not be registered as shareholders.—Parties who may not be registered as shareholders.- (1) Except as otherwise provided by these regulations, no minor or person who has been found by a Court of competent jurisdiction to be of unsound mind shall be entitled to be registered as a shareholder.
-(2) In the case of firms, shares shall be registered in the names of the individual partners, and no firm, as such, shall be entitled to be registered as a shareholder.
-
-## Provision 7
-
-7. Exercise of rights of joint holders.—Exercise of rights of joint holders.- If any share stands in the name of two or more persons the person first named in the register shall, as regards voting, receipt of dividends, service of notices and all or any other matter connected with the State Bank, except the transfer of the shares and right to make nomination, be deemed the sole holder thereof.
-8. *** Omitted. Subs. by Resn. C.B.S.B.I., dt. 29-11-1994 (w.e.f. 15-10-1993) for “whether the shareholder belongs to one of the categories of shareholders referred to in the proviso to section 11 of the Act, and if so, the category to which he belongs” Substituted by Resn..C.B.S.B.I. Dt. 02-05-2008 Omitted by Resn C.B.S.B.I. dt 29-11-1994(w.e.f.15-10-1993) “and the register to which” Omitted by Resn C.B.S.B.I. dt 29-11-1994(w.e.f.15-10-1993) “6.(1) A shareholder resident outside India shall furnish to the State Bank an address in India, and such address shall be entered in the registers and be deemed to be his registered address for the epurposes of the Act and these regulations.” Inserted by the State Bank of India General (Amendment) Regulations, 2013 (Regulation. 4), with effect from 3rd March, 2014, published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014. Omitted by Resn C.B.S.B.I. dt 29-11-1994(w.e.f.15-10-1993) “8. (1) The Branch Registers kept as the Local Head Office specified in column 1 below shall contain particulars of the shareholders whose registered addresses are within the areas respectively specified in column 2. Column 1 Column 2
-(i) The Branch Register at the Local Head Office, The State of Gujarat and the Union Territories of Goa, Ahmedabad. Daman, Diu, Dadra and Nagar Haveli excluding the territory of Goa.
-(ii) The Branch Register at the Local Head Office, The State of Karnataka. Bangalore.
-(iii) The Branch Register at the Local Head Office, Bhopal. The State of Madhya Pradesh.
-(iv) The Branch Register at the Local Head Office, The State of Orissa. Bhubaneswar.
-(v) The Branch Register at the Local Head Office, The State of Maharashtra and the Union Territories of Goa, Bombay. Daman, and Diu excluding the territories of Daman, Diu, Dadra and Nagar Haveli.
-(vi) The Branch Register at the Local Head Office, The State of …., West Bengal, …., ……, …….., Calcutta. ……… and Sikkim and the Union Territory of ………, …………, the Andaman and Nicobar Islands.
-(vii) The Branch Registers at the Local Head Office, The State of Haryana (excluding the districts of Faridabad, Chandigarh. Gurgaon and Sonepat). Himachal Pradesh, Jammu & Kashmir and Punjab and the Union Territory of Chandigarh.
-(viii) The Branch Register at the Local Head Office, The States of Assam, Nagaland, Manipur, Meghalaya, Gauhati. Tripura and the Union Territories of Mizoram and Arunachal Pradesh
-(ix) The Branch Register at the Local Head Office, The State of Andhra Pradesh. Hyderabad.
-(x) The Branch Register at the Local Head Office, The Central Eastern Zones of the State of Uttar Pradesh as Lucknow. defined in sub-regulation(3).
-(xi) The Branch Register at the Local Head Office, The States of Kerala. ……….. and Tamil Nadu and the Madras. Union Territories of Pondicherry and Lakshadweep.
-(xii) The Branch Register at the Local Head Office, New The State of Rajasthan, the Western Zone of the State of Uttar Delhi. Pradesh as defined in sub-regulation (3) and the Districts of Faridabad, Gurgaon and Sonepat in the State of Haryana and the Union Territory of Delhi.
-(xiii) The Branch Register at the Local Head Office, Patna. The State of Bihar.
-(2) Any territories not specified in sub-regulation (1), shall be included in the area of the branch register at the Local Head Office, Bombay.
-9. Inspection of registers.- (1) The register shall, except when closed under the provisions of these regulations, be open to the inspection of any shareholder, free of charge, at the places where they are maintained during business hours, subject to such reasonable restrictions as the State Bank may impose, but so that not less than two hours in each working day shall be allowed for inspection.
-(2) A shareholder shall not have the right himself to make a copy of any entry in any such register, but may, except when the register is closed, require a copy of any such register or of any part thereof on payment of charges at such rate as may be decided by the Central Board or its Executive Committee from time to time.
-10. Closing of share registers.- (1) The Central Board or its Executive Committee may close the register from time to time for such periods, not exceeding four weeks at any one time, as shall, in its opinion, be necessary.
-(2) A notice of the closing of the register shall be published in the Gazette of India and also in not less than two daily newspapers having wide circulation in India.
-11. Form of shares Certificates and manner of its preparation.- (1) Every share certificate shall be issued in such form as may be specified by the Central Board or its Executive Committee from time to time. Each share certificate shall bear a distinctive number and denoting the number of shares in respect of which it is issued. Every share certificate shall bear the name(s) of the shareholder(s).
-(2) Every share certificate may be engraved or lithographed or printed as the Central Board or its Executive Committee may from time to time determine and shall be signed on behalf of the bank by two persons duly authorised by the Bank. Every such signature may either be autographic or may be effected by a mechanical method. No share certificate shall be valid unless and until it is so signed. Share certificates so signed shall be valid and binding notwithstanding that, before the issue thereof, any person whose signature appears thereon may have ceased to be a person authorised to sign share certificates on behalf of the Bank;
-Provided that should the share certificate so prepared contain the signature of an authorised person who however is dead at the time of issue of the certificate, the Bank may, by a method considered by it as most suitable, cancel the signature of such a person appearing on the certificate and have the signature of any other authorised person affixed to it. The share certificate so issued shall also be valid.
-12. Issue of share certificates free of charge.- (1) A shareholder shall be entitled to one certificate for each fifty shares or multiples thereof registered in his name on any one occasion and one additional share certificate for the number of shares in excess thereof but less than fifty.
-(2) If the number of shares to be registered is less than fifty, one certificate shall be issued for all the shares.
-(3) If any shareholder requires more certificates than the number to which he is entitled under this regulation, the Central Board or its Executive Committee may have such additional certificates issued, at its (***) discretion.
-(4) In the case of shares held jointly by several persons, delivery of the relative certificate or certificates to one of such joint holders shall be sufficient delivery to all, and a receipt signed by any one of the joint-holders shall effectually bind all the joint holders.
-13. Renewal of share certificates.- (1) If any share certificate is worn out or defaced or tendered for sub-division, then upon production thereof the Central Board or its Executive Committee, the Central Board or its Executive Committee may order the same to be canceled, and have a new certificate or certificates issued in lieu thereof.
-(2) If any share certificate is alleged to be lost or destroyed, then upon production of such evidence of the loss or destruction thereof, as the Central Board or its Executive Committee may consider satisfactory and upon such indemnity with or without security as Central Board or its Executive Committee may require, and on payment to the State Bank of its costs, charges and expenses of and incidental to the matter, a new certificate in lieu thereof shall be given to the party entitled to such lost or destroyed certificate.
-(3) ***
 
 ## Provision 14
 
@@ -100,20 +243,8 @@ Provided that should the share certificate so prepared contain the signature of 
 RESERVE BANK OF INDIA
 CENTRAL OFFICE Bombay - I. COUNTERFOIL Share Transfer Warrant No............................... Dated........................19 Issued in favour of................................... ................................................................................ No. of shares.......................................................... Branch Register at.................................................. Initials..................................................................... SHARE TRANSFER WARRANT (Issued under paragraph 5 of the First Schedule to the State Bank of India Act, 1955.) No.............................. Dated......................... 19 Please transfer to....................... share (s) of the face value of Rs..................................... of the State Bank of India out of the shares standing allotted to the Reserve Bank of India under sub-section (1) of section 5 of State Bank of India Act, 1955. The share(s) may be registered in the name(s) of the transferee(s) on the branch register at For RESERVE BANK OF INDIA Secretary. State Bank of India. Share Transfer Department, Bombay.
 
-## Provision 15
+## Provision 16A
 
-15. Transfer of shares.—Transfer of shares.- (1) Without prejudice to the provisions of Regulations 14, every transfer of the shares of the State Bank shall be in writing in the following form or in any usual or common form which the State Bank shall approve: I/We.....................................of........................................in consideration of the sum of rupees ...................... paid to me/us by..............................of............................ hereinafter called “transferee(s)” do hereby transfer to the transferee(s)..................... share/shares of the State Bank of India numbered ......................and registered in the register.............................. to hold unto the transferee(s), his/their executors administrators and assigns, subject to the several conditions contained in the State Bank of India Act, 1955 and the rules and regulations made thereunder, and I/we, the transferee(s), do hereby agree to take the said share/shares subject to the conditions aforesaid and I/we, the transferee(s) request that I/we be registered in respect of the said share or shares in the register. Transferor................ Name................................................................................ Address............................................................................ Name................................................................................ Witness................ Address............................................................................ Occupation...................................................................... Transferee................ Name................................................................................ Address............................................................................ Witness................ Name................................................................................ Address............................................................................ Occupation......................................................................
-(2) The instrument of transfer of any share shall be submitted to the Central Board or its Executive Committee and shall be signed by the transferor and the transferee, and the transferor shall be deemed to remain the holder of such shares until the name of the transferee is entered in the share register concerned in respect thereof. Each signature to such transfer shall be duly attested by the signature of one credible witness who shall add his address and occupation.
-(3) Upon receipt by the Central Board or its Executive Committee of an instrument of transfer with the request to register the transferee, the Central Board or its Executive Committee shall, unless it declines registration under Regulation 16 cause the transfer to be registered.
-
-## Provision 16
-
-16. Power to refuse or suspend transfers.—Power to refuse or suspend transfers.- (1) The Central Board or its Executive Committee may decline to register any transfer of shares unless:--
-(a) ***
-(b) the instrument of transfer is accompanied by the certificate of the shares to which it relates, and such other evidence as the State Bank may reasonably require to show the right of the transferor to make the transfer;
-(c) it is satisfied after such inquiry as it may consider necessary that the transferee is qualified to be registered as a shareholder of the State Bank in respect of the shares covered by the instrument of transfer, ***.
-(2) ***
-(2) The Central Board or its Executive Committee may suspend the registration of transfer during any period in which the registers are closed.
 16A. Manner of nomination by a shareholder.- (1) The nomination to be made by every individual shareholder or the joint holders together where the shares are registered in the name of more than one individual, shall be in Form A set out in Schedule - I to these regulations.
 (2) Where the nominee is a minor, the shareholder or as the case may be, all the joint holders together, may furnish the name and address of another person who is not a minor whose name alone shall be registered as the shareholder in the event of the death of the shareholder or all the joint holders as the case may be, during the minority of the nominee.
 (3) The nominee shall be an individual and nomination in favour of a body corporate, trust, society, partnership firm and Karta of Hindu Undivided Family shall not be accepted.
@@ -126,6 +257,9 @@ CENTRAL OFFICE Bombay - I. COUNTERFOIL Share Transfer Warrant No................
 (10) A nomination or cancellation of nomination or variation of nomination shall be registered by the State Bank in the register kept for the purpose.
 (11) Notwithstanding anything contained in these regulations, in respect of any shares held by a person individually or jointly with any other person in a demat account, any valid nomination registered in such demat account as per the relevant provisions shall alone be deemed as a valid nomination in respect of such shares.
 Explanation: Any nomination in respect of shares held by a person in physical form shall be deemed to have been cancelled on conversion of such shares into dematerialised form and similarly any nomination in a demat account shall not be valid in respect of shares converted from demat form to physical form.
+
+## Provision 16B
+
 16B. Transmission of shares in case of nomination.- (1) On the death of the shareholder or on death of all the joint holders, as the case may be, any person who is entitled to the shares by virtue of a valid nomination, upon the production of such evidence as may be required by the Central Board or its Executive Committee and subject as hereinafter provided, elect, either –
 (a) to be registered himself as holder of the share; or
 (b) to make transfer of the share as the deceased shareholder could have made.
@@ -135,30 +269,20 @@ Explanation: Any nomination in respect of shares held by a person in physical fo
 (5) A person, who is entitled to the shares under sub-regulation (1) shall be entitled to the dividend and other advantages as if he were the registered holder of the share except that he shall not, before being registered as a shareholder in respect of his share, be entitled in respect of it to exercise any voting rights in the meetings of the shareholders:
 Provided that the Central Board or its Executive Committee may, at any time, give notice requiring any such person to elect either to be registered himself or to transfer the share, and if the notice is not complied with within sixty days, the Central Board or its Executive Committee may thereafter withhold payment of all dividends, bonus or other monies payable in respect of the share, until the requirements of the notice have been complied with.
 
-## Provision 17
-
-17. Transfer of name to another branch register.—(1) *** Omitted.
-(2) ***
-18. *** Omitted.
-19. Transmission of shares in the event of death, insolvency etc, of a shareholder.-
-(1) The executors or administrators of a decreased sole holder of a share, or the holder of a succession certificate issued under Part X of the Indian Succession Act, 1925 in respect of such share, or a person in whose favour a valid instrument of transfer of such share was executed by such person and by the deceased sole holder during the latter’s life-time shall be the only persons who may be recognised by the State Bank as having any title to the share of the deceased shareholder. In the case of a share registered in the names of two or more holders, the survivor or survivors and on the death of the last survivor, his executors or administrators or any person who is the holder of a succession certificate in respect of such survivor’s interest in the share, or a person in whose favour a valid instrument of transfer of the share was executed by such person and such last survivor during the latter’s life-time, shall be the only person who may be recognised by the State Bank as having any title to such share. The State Bank shall not be bound to recognise such executors or administrators unless they shall have obtained probate or letters of administration or other legal representation as the case may be from a court of competent jurisdiction in India
-Provided nevertheless that in any case where the Central Board or its Executive Committee shall in its (........) discretion think fit, it shall be lawful for the Central Board or its Executive Committee to dispense with the production of a succession certificate, letters of administration or such other legal representation upon such terms as to indemnity or otherwise as it may think fit.
-Provided further that nothing contained in this sub-regulation shall affect the right of any person who is entitled to the shares on account of a valid nomination.
-(2) Any such person becoming entitled to a share in consequence of the death of a shareholder and any person becoming entitled to a share in consequence of the insolvency, bankruptcy or liquidation of a shareholder shall upon production of such evidence, as the the Central Board or its Executive Committee may require, have the right -
-(a) to be registered as a share holder in respect of the share upon his satisfying the the Central Board or its Executive Committee in the same manner as if he were the proposed transferee under regulation 16 that he is qualified to be registered as a shareholder (***), or
-(b) to make such transfer of the share as the person from whom he derives his title could have made.
-20. Shareholder ceasing to be qualified for registration.- (1) It shall be the duty of any person registered as a shareholder, whether alone or jointly with another or others, forthwith upon ceasing to be qualified to be so registered in respect of any share to give intimation thereof to the the Central Board or its Executive Committee.
-(2) ***.
-(3) ***.
-
 ## Provision 20A
 
 20A. Delegation of powers and functions by Central Board or its Executive Committee.– It shall be competent for the Central Board or its Executive Committee by general or special direction, from time to time to delegate its powers and functions set out in sub-regulation (3) of regulation 12, regulation 13, sub-regulation (3) of regulation 15, sub-regulation (1) of regulation 16, sub-regulation (3) of regulation 16B and sub-regulation (2) of regulation 19 to any officer, company or agency and it shall also be competent for the Central Board or its Executive Committee to appoint “Registrars to an issue” and “Share transfer agents” as defined in the relevant SEBI regulation on such terms as it may deem fit.
 CHAPTER II - A
 SAFEGUARDS TO BE PROVIDED IN MAINTAINING THE REGISTER OF SHAREHOLDERS IN
 COMPUTERS
+
+## Provision 20B
+
 20B. Maintenance of Shares-Register in Computer Systems etc..- The particulars required to be entered in the Share Register under Section 13 read with those mentioned in Chapter II shall be maintained in the form of data stored in magnetic/optical/magneto-optical media by way diskettes, floppies, cartridges or otherwise (hereinafter referred to as the “media”) in computers to be maintained at such location as may be decided from time to time by the Chairman or managing director authorised by the chairman or any other Inserted by the State Bank of India General (Amendment) Regulations, 2013 (Regulation 7), with effect from 3rd March, 2014, published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014. Subs. by Resn. C.B.S.B.I., dt. 29-11-1994 (w.e.f. 15.10.1993) for “Local Board concerned”.. Subs. by Resn. C.B.S.B.I., dt. 29-11-1994 (w.e.f. 15.10.1993) for “Local Board”. Omitted by Resn. C.B.S.B.I., dt. 29-11-1994 (w.e.f. 15-10-1993) “and that, on registration, he will not be registered, on more than one register”. Subs. by Resn. C.B.S.B.I., dt. 29-11-1994 (w.e.f. 15.10.1993) for “Local Board concerned”. Omitted by Resn. C.B.S.B.I., dt. 29-11-1994 (w.e.f. 15-10-1993) “20.(2) A Local Board may at any time cause such enquiries to be made as it shall see fit for the purpose of ascertaining whether any person registered as a shareholder on the branch register under its control (whether alone or jointly with another or others) has ceased to be qualified to be an registered in respect of any share and upon being satisfied that any such person is registered, by inadvertence or otherwise, in respect of any shares held by him whether in his own name or jointly with another person or persons so as to make such total holdings in excess of the total nominal value of twenty thousand rupees it shall determine which of such shares shall be deemed to constitute such excess and shall inform the shareholder or, where such excess ins held jointly, each of the joint shareholders that in accordance with section 11 of the Act, he is, and in the case of joint holders they are, not entitled to the payment of any dividend on any such share nor to exercise any of the rights of a shareholder otherwise than for the purpose of the value of such share and shall make an entry in the register to that effect.
 (3) a determination of the Local Board under sub-regulation (2) shall be conclusive.” Substituted by the State Bank of India General (Amendment) Regulations, 2013, with effect from 3rd March, 2014 (Regulation 8), published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014.. Regulation prior to its amendment was “20A. Delegation of powers and functions by central Board or its Executive Committee.- It shall be competent for the Central Board or its Executive Committee by general or special direction, from time to time to delegate its powers and functions set out in sub-regulation (3) of regulation 12, regulation 13, sub-regulation (3) of regulation 15, sub-regulation (1) of regulation 16 and sub-regulation (2) of regulation 19 to any officer, company or agency and it shall also be competent for the Central Board or its Executive Committee to appoint “Registrars to an issue” and “Share transfer agents” as defined respectively in clauses (e) and (g) of rule 2 of the Securities and Exchange Board or India (Registrars to an issue and share transfer agents) Rules, 1993 on such terms as it may deem fit.” which was ins. by Resn. C.B.S.B.I. , dt. 29-11-1994.(w.e.f. 15-10-1993). Ins. by Resn. C.B.S.B.I., dt. 29-11-1994. (w.e.f. 15.10.1994). Substituted by the State Bank of India General (Amendment) Regulations, 2013 (Regulation 9), with effect from 3rd March, 2014, published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014, for the words “managing director”. official not below the rank of a Chief General Manager designated in this behalf by the Chairman (hereinafter referred to as “the designated official)”.
+
+## Provision 20C
+
 20C. Safe guards for protection of Computer System.- (1) The access to the system set out in Regulation 20B in which data is stored shall be restricted to such persons as may be authorised in this behalf by the Chairman or managing director authorised by the chairman or the designated official and the passwords if any, and/or the electronic security control systems shall be kept confidential under the custody of the said persons.
 (2) The access by the authorised persons shall be recorded in logs by the computer system and such logs shall be preserved with the officials/persons designated in this behalf by the Chairman or managing director authorised by the chairman or the designated official.
 (3) Copies of the back-ups shall be taken on removable media at intervals as may be specified from time to time by the Chairman or the managing director authorised by the chairman or the designated official, incorporating the changes made in the register of shareholders. At least one of these copies should be stored in a location other than the premises in which a processing is being done. This copy should be stored in a fire-proof environment with locking arrangement and at the requisite temperature. The access to the back-ups in both the locations shall be restricted to persons authorised in this behalf by the Chairman or managing director authorised by the chairman or the designated official. The persons so authorised shall record the access in a manual register kept at the location.
@@ -170,30 +294,8 @@ COMPUTERS
 CHAPTER III
 MEETINGS OF SHAREHOLDERS
 
-## Provision 21
+## Provision 28
 
-21. Notice convening a general meeting.—Notice convening a general meeting.- (1) A notice convening a general meeting of the shareholders signed by the chairman or the managing director authorised by the chairman shall be published at least twenty-eight days before the meeting in the Gazette of India and also by publication in not less than two daily newspapers having wide circulation in India
-(2) Every such notice shall state the time, date and place of such meeting, and also the business that shall be transacted at the meeting.
-22. Special general meeting.- (1) The chairman or in his absence managing director authorised by the chairman shall convene a special general meeting of shareholders, if so directed by the Central Board, or if a requisition for such a meeting has been received either from the Central Government or from other shareholders holding shares carrying, in the aggregate, not less than 20 per cent of the total voting rights of all the shareholders.
-(2) The requisition referred to in sub-regulation (1) shall state the purpose for which the special general meeting is required to be convened, but may consist of several documents in like form each signed by one or more of the requisitionists.
-(3) The time, date and place of a general meeting shall be decided by the Central Board:
-Provided that a special general meeting convened on requisition by the Central Government or other shareholders shall be convened not later than three months of the receipt of the requisition.
-23. Business at general meetings.- (1) No business other than that specified in sub-section (2) of section 42 of the Act shall be transacted or discussed at the annual general meeting, except with the consent of the chairman, unless not less than six weeks’ notice of the same has been given to the chairman either by the Central Government or by at least ten other shareholders qualified to vote at the meeting. Such notice shall take the form of a definite resolution to be put to the meeting, and shall be included in the notice of the meeting.
-(2) Except with the consent of the chairman, no business shall be transacted or discussed at any special general meeting, except the business for which the meeting has been specifically convened.
-24. Quorum at general meetings.- {No business shall be transacted at any meeting of the shareholders whether it is the annual general meeting or any special general meeting, unless a quorum of atleast five shareholders consisting of the Central Government represented by a duly authorised person and four other shareholders entitled to vote at such meeting in person or by proxy or by duly authorised representatives is present at the commencement of such business, and if within fifteen minutes from the time appointed for the meeting a quorum is not present the chairman may dissolve the meeting or adjourn it to the same day in the following week at the same time and place, and if at such adjourned meeting a quorum is not present, the shareholders who are present in person or by proxy or by duly authorised representative or by a duly authorised person shall form a quorum:
-Provided that no annual general meeting shall be adjourned to a date later than the date within which such annual general meeting shall be held in terms of the proviso to sub-section (1) of Section 42 of this Act and if adjournment of the meeting to the same day in the following week would have this effect, the annual general meeting shall not be adjourned but the business of the meeting shall be commenced either as soon within one hour from the time appointed for the meetings as a quorum may be present, or immediately after the expiry of one hour from that time and those shareholders who are present in person or by proxy or by duly authorised representative or by duly authorised person at such time shall form a quorum.}
-25. Chairman at general meetings.- (1)The chairman or in his absence, the managing director authorised by the chairman or in their absence, such one of the directors as may generally or in relation to a particular meeting be authorised by the chairman in this behalf, shall be the chairman of the meeting and in the absence of the chairman, the managing director authorised by the chairman and the person so authorised and failing any authorisation the meeting may elect any other director to be the chairman of the meeting.
-(2) The chairman of the general meeting shall regulate the procedure at all general meetings, and, in particular, shall have power to decide the order in which shareholders may address the meeting, to fix a time limit for speeches, to apply the closure when, in his opinion, any matter has been sufficiently discussed and to adjourn the meeting.
-26. Persons entitled to attend general meetings.- (1) All director, members of Local Boards or of any Local Committee and all shareholders of the State Bank shall, subject to the provisions of sub-regulation (2), be entitled to attend a general meeting.
-(2) A shareholder, not being the Central Government, a director or a member of a Local Board or of a Local Committee, attending a general meeting shall, for the purpose of identification and to determine his voting rights, be required to sign and deliver to the State Bank a form to be specified by the chairman authenticated or attested by a person authorised by him in this behalf and containing the following particulars:
-(a) his full name and registered address;
-(b) the denoting number of his shares;
-(c) whether he is entitled to vote and the number of votes to which he is entitled in person or as proxy or as a duly authorised representative.
-(3) (***)
-27. Voting at general meetings.- (1) Save as otherwise provided in section 24 of the Act, every matter submitted to a general meeting shall be decided by a majority of votes.
-(2) A declaration by the chairman of a general meeting that a resolution has been carried or rejected thereat upon a show of hands by those shareholders present who are entitled to vote on the resolution shall be conclusive, and an entry to that effect in the book of proceedings of the State Bank shall be sufficient evidence of that fact, without proof of the number or proportion of the votes recorded in favour of, or against, such resolution, unless immediately on such declaration a poll be demanded in writing on behalf of the Central Government or by at least four other shareholders present and entitled to vote at the meeting.
-(3) If a poll be duly demanded, it shall be taken either at once or at such time and place and either by open voting or by ballot as the chairman of the meeting may direct, and the result of the poll shall be deemed to be the resolution of the meeting at which the poll was demanded. At such, poll, voting shall be either in person or by proxy or by duly authorised representative, and the shareholders shall exercise the voting rights referred to in regulation 31.
-(4) The decision of the chairman of the meeting as to the qualification of any person to vote, and also in the case of a poll, as to number of votes any person is competent to exercise shall be final.
 28. Minutes of general meetings.- (1) The State Bank shall cause the minutes of all proceedings of general meetings to be entered in books kept for that purpose.
 (2) Any such minute, if purporting to be signed by the chairman of the meeting at which the proceedings were held, or by the chairman of the next succeeding meeting, shall be evidence of the proceedings.
 (3) Until the contrary is proved, every general meeting in respect of the proceedings whereof minutes have been so made shall be deemed to have been duly called and held, and all proceedings held thereat to have been duly held.
@@ -206,110 +308,10 @@ Provided that references in the said provisions to shareholders shall be deemed 
 CHAPTER IV
 VOTING RIGHTS OF SHAREHOLDERS
 30. *** Omitted.
-31. Determination of voting rights.- (1) Subject to the provisions contained in section 11 of the Act, each shareholder who has been registered as a shareholder for a period of not less than three months prior to the date of a general meeting shall, at such meeting, have one vote for each fifty shares held by him or it.
-(2) Every shareholder other than the Central Government entitled to vote as aforesaid who, not being a company is present in person or by proxy or who being a company is present by a duly authorised representative, or by proxy shall have one vote on a show of hands and in case of a poll shall have one vote for each fifty shares held by him or it for the whole period of three months prior to the date of such meeting.
-(3) The duly authorized person representing the Central Government shall have one vote on a show of hands and, in case of a poll, shall have one vote for each fifty shares held by it for the whole period of three months prior to the date of such meeting.
-32. Voting by duly authorised representative.- (1) A shareholder, being a company, may by a resolution authorise any of its officials or any other person to act as its representative at any general meeting of the shareholders and the person so authorised (referred to as “duly authorised representative” in these regulations) shall be entitled to exercise the same powers on behalf of the company which he represents, as if he were an individual shareholder of the State Bank. The authorisation so given may be in favour of two persons in the alternative and in such a case any one of such persons may act as the duly authorised representative of the company.
-(2) A person acting in pursuance of an authorisation given under this regulation shall not be deemed to be a proxy.
-(3) No person may attend or vote at any meeting of shareholders of the State Bank as a duly authorised representative of a company unless a copy of the resolution appointing him as a duly authorised representative certified to be a true copy by the chairman of the meeting at which it was passed shall have been deposited at the Central Office or, as the case may be, the local head office at the place where the meeting is to be held not less than 4 clear days before the date fixed for the meeting.
-(4) An appointment of a duly authorised representative shall, after the deposit of a certified copy of the resolution as aforesaid, be irrevocable for the meeting for which it is made and shall revoke any proxy previously deposited for such meeting by the company.
-(5) The Central Government may authorise any person to act as its representative at any general meeting of the shareholders and the person so authorised (referred to as ''duly authorised person" in these regulations) shall be entitled to exercise the same powers on behalf of Central Government, as if he were an individual shareholder of the State Bank. The authorisation so given may be in favour of two persons in the alternative and in such a case any one of such persons may act as the duly authorised person of the Central Government. Any authorisation given under this sub-regulation shall be informed in writing to the Central Office of State Bank not less than 4 clear days before the date fixed for the meeting and shall, thereafter, be irrevocable for the meeting for which it is made.
 
-**Citation candidates**
+## Provision 44A
 
-- [[Provisions/central/1955-state-bank-of-india-act-1955-updated-as-on-april-2019-8b7f3d1048-78a123f4b561#Provision 42]]
-
-## Provision 33
-
-33. Voting by duly authorised representa tive precludes voting by proxy.—Voting by duly authorised representative precludes voting by proxy.- No shareholder, being a company, shall vote by proxy so long as resolution of its directors under regulation 32 authorising any of its officials or any other person to act as its duly authorised representative at any general meeting shall be in force.
-34. Proxies.- (1) No instrument of proxy shall be valid unless in the case of an individual shareholder it is signed by him or by his attorney duly authorised in writing, or in the case of joint holders, it is signed by the shareholder first named in the (register) or his attorney duly authorised in writing or in the case of a company it is executed under its common seal, if any, or signed by its attorney duly authorised in writing:
-Provided that an instrument of proxy shall be sufficiently signed by any shareholder, who is for any reason, unable to write his name, if his mark is affixed thereto and attested by a Judge, Magistrate, Justice of the Peace, Registrar or Sub-Registrar of Assurances, or other Government Gazetted Officer or an officer of the State Bank.
-(2) No person shall be appointed as proxy unless he is entitled to attend the general meeting otherwise than as a proxy, provided that this sub-regulation shall not apply to proxy appointed by a company. (3) No proxy shall be valid unless it is duly stamped and unless, it together with the power of attorney or other authority (if any) under which it is signed, or a copy of that power or authority certified by a notary public or a magistrate, is deposited with the Central Office or other office designated from time to time by the chairman or managing director in this behalf, not less than seven clear days before the date fixed for the meeting.
-(4) No instrument of proxy shall be valid unless it is in the following form and dated, namely:─
-STATE BANK OF INDIA I/We......................................of................................being (a) shareholder(s) of the State Bank of India holding shares Nos............................................on the (register) at.......................... do hereby appoint ....................... of..................... (or failing him............................ of................................ ) as may/our proxy to vote for me/us and my/our behalf at a meeting of the shareholders of the State Bank to be held at ............................... on the..................... day of.............................. and at any adjournment thereof. Dated this............................. day of...................................
-(5) An instrument of proxy so deposited shall be irrevocable -
-(i) unless on or before the last day for the deposit of proxies there shall have been deposited at the local head office of the State Bank where the meeting is to be held a notice in writing under the hand or common seal of the grantor specifically stating -
-(a) the name of the person in whose favour the instrument was granted; and
-(b) that such instrument is revoked; or
-(ii) unless the same is deemed to be invalid under sub-regulation (6). In the case of an instrument of proxy granted in favour of two grantees in the alternative, it shall not be necessary to mention in the notice of revocation the name of the second or alternative grantee provided that the notice is otherwise sufficient to identify beyond doubt the instrument of proxy which it is intended to revoke.
-(6) If two or more instruments of proxy in respect of the same shares shall be deposited and if on or before the last day for deposit of proxies all but one of such instruments of proxy shall not have been duly revoked in accordance with the procedure laid down in sub-regulation (5) all such instruments of proxy shall be deemed invalid.
-(7) The due revocation of an instrument of proxy shall in no way prohibit the deposit of another valid instrument of proxy within the time specified in sub-regulation (3).
-(8) The grantor of an instrument of proxy which has become irrevocable under this regulation shall not be entitled to vote in person at the meeting to which such instrument relates.
-35. Appointment of an employee of the State Bank as duly authorised representative of proxy invalid.- No person may be appointed a duly authorised representative or a proxy who is an officer or an employee of the State Bank.
-CHAPTER V (ELECTION OF DIRECTORS) {36. *** Omitted
-37. Directors to be elected at General Meeting.- (1) The election of a Director by the shareholders on the register shall take place, (except as otherwise provided in the Regulation 40) at general meeting of such shareholders.
-(2) Where an election of a director is to be held at any general meeting the notice thereof shall be included in the notice convening the meeting. Every such notice shall specify the number of directors to be elected and the particular vacancies in respect of which the election is to be held.}
-38. List of Share- holders.- (1) For the purpose of election of a director under clause (c) of Section 19, a list shall be prepared of shareholders entered in the register by whom the director is to be elected.
-(2) The list referred to in sub-regulation (1) shall contain the names of the shareholders, their registered addresses, the number and denoting numbers of shares held by them with the dates on which the shares were registered and the number of votes to which they will be entitled on the date fixed for the meeting at which the election will take place and copies of list shall be available for purchase at least three weeks before the date fixed for the meeting at a price as may be decided by the Central Board or its Executive Committee from time to time, on application at the Central Office.
-
-## Provision 39
-
-39. Nomination of candidates for election.- (1) No candidate for election as a director (***) shall be validly nominated unless – Subs. by Resn. C.B.S.B.I., dt. 29-11-1994. (w.e.f. 15-10-1993) for “ELECTION OF DIRECTORS AND MEMBERS OF LOCAL BOARDS”. Omitted by the State Bank of India General (Amendment) Regulations, 2013 (regulation 17), with effect from 3rd March, 2014, published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014. The omitted regulation was: “36. Determination by lot of Directors and members of Local Boards to retire.- The determination by lot of the directors or members to retire under sub-section
-(5) of section 20 of the Act or under the proviso to sub-section (1) of section 21A of the Act shall be made at a meeting of the Central Board or the Local Board concerned, as the case may be, to be held not later than three months before the expiry of each successive period of one year specified in section 20 of the Act and of one year specified in section 21A of the Act and the result shall be declared immediately thereafter.” Subs. by Resn. C.B.S.B.I., dt. 29.11.1994 (w.e.f. 15-10-1993) for “37.(1) The election of a director by the shareholders on the principal register shall take place, (except as otherwise provided in regulation 40, at a general meeting of such shareholders and the election of a members of a Local Board by the shareholders on any branch register shall take place, (except as otherwise provided in regulation 40), at a local meeting of such shareholders.
-(2) Where an election of a director or a member of a Local Board is to be held at any general meeting or any local meeting, as the case may be, the notice thereof shall be included in the notice convening the meeting. Every such notice shall specify the number of directors or members of Local Board to be elected and the particular vacancies in respect of which the election is to be held.”. Subs. by Resn. C.B.S.B.I., dt. 29.11.1994 (w.e.f. 15-10-1993) for “38.(1) For the purpose of election of a director under clause (c) of sub-section (1) of sub-section 19, a list shall be prepared of shareholders entered in the principal register by whom the director is to be elected.
-(2) For the purpose of election of member of a Local Board under clause (d) of of sub-section (1) of section 21, a list shall be prepared of shareholders entered in the branch register by whom the member is to be elected.
-(3) Each such list as is referred to in sub-regulations (1) and (2) shall contain the names of the shareholders, their registered addresses, the number and denoting numbers of shares held by them with the dates on which the shares were registered and the number of votes to which they will be entitled on the date fixed for the meeting at which the election will take place and copies of such lists shall be available for purchase at least three weeks before the date fixed for the meeting at a price of one rupee per copy, on application at the Central Office or, as the case may be, at the Local Head Office in which the meeting is to be held.” Omitted by Resn. C.B.S.B.I., dt. 29.11.1994 (w.e.f. 15-10-1993) “or a member of a Local Board”.
-(a) he is, on the last date for receipt of nominations, not disqualified to be a director (***) under section 22 of the Act;
-(b) the nomination is in writing signed by at least two shareholders qualified to vote, (***), or by their duly constituted attorneys, provided that a nomination by the shareholder who is a body corporate may be made by a resolution of the directors of the said body corporate and where it is so made, a copy of the resolution certified to be a true copy by the chairman of the meeting at which it was passed shall be dispatched to the central office (***) and such copy shall be deemed to be a nomination on behalf of such body corporate;
-(c) the nomination paper contains a declaration signed by the candidate before a Judge, Magistrate, Justice of the Peace, Registrar, or Sub-Registrar of Assurances or other Government Gazetted Officer or an Officer of *** the State Bank, that he accepts the nomination, and is willing to stand for election, and that he is not disqualified for election under section 22.
-(2) No nomination shall be valid unless it is received, with all the connected documents or papers, in the central office (***) on a working day, not less than 14 clear days before the date fixed for the meeting.
-
-## Provision 40
-
-40. Publication of list of candidates.–.- (1) In the case of election of a director, on the first working day following the last date fixed for the receipt of nominations, the managing director authorised by the chairman, shall after such enquiry, as he thinks necessary, satisfy himself in regard to the provisions of regulation 39, and shall accept or reject the nomination of each candidate as may appear to him to be justified, and, in the case of rejection shall briefly record his reasons for so doing.
-(2) The decision of the managing director authorised by the chairman that a nomination is valid or invalid shall subject to the result of any reference under regulation 42 be final.
-(3) If there is only one valid nomination for any particular vacancy to be filled by election, the candidate validly nominated for such vacancy shall be deemed to be elected forth with and his name and address shall be published as so elected and in such an event there shall not be any election at the meeting convened for the purpose and if the meeting had been called solely for the purpose of the aforesaid election, it shall stand cancelled.
-(4) If the number of valid nominations for any particular vacancy exceeds one, the managing director authorised by the chairman shall cause to be published the names and addresses of candidates validly nominated for such vacancy and in such an event there shall be an election by ballot and not by show of hands at the meeting convened for the purpose.
-(5) All notices in pursuance of sub-regulation (3) and (4) shall be published in the Gazette of India and in not less than two newspapers having wide circulation in India.
-(6) The managing director authorised by the chairman shall send a copy of every such notice issued by him to the chairman.
-
-## Provision 41
-
-41. Assumption of office by the elected candidate.—Assumption of office by the elected candidate.- A Director (***) elected to fill an existing vacancy shall be deemed to have assumed office from the date following that on which he is, or is deemed to be, elected.
-
-## Provision 42
-
-42. Election disputes.—Election disputes.- (1) If any doubt or dispute shall arise as to the qualification or disqualification of a person deemed, or declared to be elected, or as to the validity of the election of a director (***) any person interested, being a candidate or shareholder entitled to vote at such election, may, within seven days of the date of the declaration of the result of such election, give intimation in writing thereof to the chairman *** and shall in the said intimation give full particulars of the grounds upon which he doubts or disputes the validity of the election.
-(2) On receipt of an intimation under sub-regulation (1), the chairman *** shall forthwith refer such doubt or dispute for the decision of a committee consisting of himself; and the directors nominated pursuant to clauses (e) and (f) (***) of section 19 of the Act.
-(3) Such committee shall make such enquiry as it deems necessary and if it finds that the election was a valid election, it shall confirm the declared result of the election or, if it finds that the election was not a valid election, it shall make such order and give such directions including the holding of a fresh election as shall in the circumstances appear just to the committee.
-(4) An order and direction of such committee in pursuance of this regulation shall be conclusive.
-CHAPTER VI
-CENTRAL BOARD AND ITS EXECUTIVE COMMITTEE
-43. ***Omitted.
-
-## Provision 44
-
-44. Meetings of the Central Board..- – (1) Meetings of the Central Board shall be convened by Omitted by Resn. C.B.S.B.I., dt. 29.11.1994 (w.e.f. 15-10-1993) “or a member of a Local Board”. Omitted by Resn. C.B.S.B.I., dt. 29.11.1994 (w.e.f. 15-10-1993) “or member of a Local Board”.. Omitted the words “or to the vice-chairman” by the State Bank of India General (Amendment) Regulations, 2013 (Regulation 19), with effect from 3rd March, 2014, published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014. Omitted the words “or to the vice-chairman” by the State Bank of India General (Amendment) Regulations, 2013 (Regulation 19), with effect from 3rd March, 2014, published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014. Omitted by Resn. C.B.S.B.I., dt. 29.11.1994 (w.e.f. 15-10-1993) “of sub-section (1)”. Deleted by Resn. C.B.S.B.I., dt. 20-11-1964. Substituted by the State Bank of India General (Amendment) Regulations, 2013, with effect from 3rd March, 2014 (Regulation 20), published in the Gazette of India, Extraordinary, Part III- Section 4, Dt.04.03.2014. The regulation prior to its amendment was: “44. Meetings of the Central Board.- (1) Meetings of the Central Board shall be convened by the Chairman or, in his absence, by the Vice-Chairman or in their absence by the Managing Director at least six times in each year and at least once in each quarter.
-(2) Any three directors may require the Chairman to convene a meeting of the Central Board at any time, and the Chairman shall, on receipt of the requisition, convene a meeting of the Central Board giving sufficient notice, provided that the date of the meeting so convened shall not be later than 21 days from the date of receipt of the requisition.
-(3) Meetings of the Central Board shall be held at the Central Office of the State Bank, or at such other place as the Chairman, or in his absence, the Vice-Chairman or in their absence the Managing Director may decide.
-(4) Ordinarily not less than 15 days’ notice shall be given of each meeting of the Central Board, and such notice shall be sent to every director at his registered address. Should it be found necessary to convene an emergency meeting, sufficient notice shall be given to every director in India to enable him to attend.
-(5) No business other than that for which the meeting was convened shall be discussed at a meeting of the Central Board except with the consent of the Chairman and a majority of the directors present unless one weeks’ notice has been given of the same in writing to the Chairman.
-(6) Five Directors, of whom not less than three shall be Directors holding office by virtue of clause (bb) of section 19 or elected under clause (c) of that section or nominated under clause (d) of the said section shall form a quorum for the transaction of business.
-(7) A copy of the proceedings of each Central Board meeting shall be circulated as soon as possible thereafter for the information of the directors, and shall be signed by the Chairman of that or the next succeeding meeting.” the chairman or in his absence, by the managing director authorised by the chairman at least six times in each year and at least once in each quarter.
-(2) Any three directors may require the chairman to convene a meeting of the Central Board at any time, and the chairman shall, on receipt of the requisition, convene a meeting of the Central Board giving sufficient notice, provided that the date of the meeting so convened shall not be later than 21 days from the date of receipt of the requisition.
-(3) Meetings of the Central Board shall be held at the Central Office of the State Bank, or at such other place as the chairman, or in his absence, the managing director authorised by the chairman may decide.
-(4) Ordinarily not less than 15 days’ notice shall be given of each meeting of the Central Board, and such notice shall be sent to every director at his registered address and if it is found necessary to convene an emergency meeting, sufficient notice shall be given to every director in India to enable him to attend.
-(5) No business other than that for which the meeting was convened shall be discussed at a meeting of the Central Board except with the consent of the chairman and a majority of the directors present unless one weeks’ notice has been given of the same in writing to the chairman.
-(6) Five directors of whom not less than three shall be the directors elected under clause (c) of section 19 of the Act or nominated under clause (d) of the said section shall form a quorum for the transaction of business.
-(7) A copy of the proceedings of each Central Board meeting shall be circulated as soon as possible thereafter for the information of the directors, and shall be signed by the chairman of that or the next succeeding meeting.
 44A. Participation of the directors in the meeting of the Central Board through videoconferencing or other electronic means.- Participation of a director in a meeting of the Central Board through videoconferencing shall be valid only if such participation is made from any office of the State Bank specified by the Central Board.
-
-## Provision 45
-
-45. Resolution without meeting of Central Board valid.—Resolution without meeting of Central Board valid.- (1) A resolution in writing signed by a majority of the directors of the Central Board shall be valid and effectual, and shall be deemed to be the resolution passed by the Central Board on the date on which it is signed by the last signatory to the resolution:
-Provided that if any dissenting director in writing requires that any resolution so passed shall be placed before a meeting of the Central Board, the resolution shall not be deemed to be valid and effectual, as aforesaid, unless the same is passed at such meeting.
-(2) Nothing in sub-regulation (1) shall apply to a resolution in respect of any matter relating to the making of advances or discounting of bills by the State Bank.
-
-## Provision 46
-
-46. Constitution and powers of the Executive Committee.—Constitution and powers of the Executive Committee.- (1) There shall be an Executive Committee of the Central Board consisting of the chairman, *** the managing directors, if any, the director nominated under clause (f) of section 19 of the Act and all or any of the other directors who are normally residents, or may, for the time being, be present at any place within India where the meeting is held.
-(2) Subject to the other provisions of these regulations and to such general or special directions as the Central Board may give from time to time, the Executive Committee may deal with any matter within the competence of the Central Board.
-47. Meetings of the Executive Committee.- (1) Meetings of the Executive Committee shall be held weekly, sufficient notice being given to the directors on the Executive Committee to attend the meeting. the
-(2) Four directors of whom not less than two shall be the directors elected under clause (c) of section 19 of the Act or nominated under clause (d) of the said section shall form a quorum for transaction of business:
-Provided that where, by reason of the provisions of sub-section (4) read with sub-section (3) of section 31 of the Act, any director is unable to be present and vote at a meeting of the Executive Committee, or while some particular business is being transacted by the Executive Committee, and in consequence thereof the number of directors present and eligible to vote is less than four, the quorum for such meeting or, as the case may be, for the transaction of that business shall be three of whom one shall be a director elected under clause
-(c) of section 19 of the Act or nominated under clause (d) of the said section.
-(3) The minutes of every meeting of the Executive Committee shall be laid before the Central Board as soon as possible after the meeting of the Executive Committee.
-(4) The provisions of the Act and, save as otherwise provided in this regulation, of these regulations shall apply to the meetings of the Executive Committee as if they were meetings of the Central Board. { CHAPTER VI A. JURISDICTION OF LOCAL HEAD OFFICES}
 
 ## Provision 47A
 
@@ -378,46 +380,13 @@ LOCAL BOARDS AND THEIR COMMITTEES
 49. *** Omitted. T L
 50. *** Omitted. Casu
 51. *** Omitted. P V
-52. Meetings of Local Boards.- (1) Meetings of a Local Board shall be convened by the secretary of the Local Board or, in his absence, by the deputy secretary from time to time as he may consider necessary having regard to the business to be transacted at such meetings.
-(2) Subject to the provisions of sub-section (5) of section 31A of the Act, the president or in his absence, the vice-president shall be the chairman of the meeting of the Local Board.:
-Provided that if both the president and the vice-president are absent from any meeting, the members present at the meeting shall elect a chairman of the meeting from amongst the members present.
-(3) ***
-(4) The chief general manager at each local head office shall be the ex-officio secretary of the Local Board constituted at that local head office, and the officer next senior in rank to him shall be the ex-officio deputy secretary.
-(5) Three members shall form the quorum for transaction of business at a meeting of the Local Board.
-(6) All questions at a meeting of the Local Board shall be decided by a majority of votes by the members present and in the case of equality of votes, the chairman of the meeting shall have a second or casting vote.
-(7) A copy of the proceedings of each meeting of the Local Board shall be circulated as soon as possible thereafter for the information of the members, and shall be signed by the chairman of that or the next succeeding meeting.
-(8) A copy of the minutes of a Local Board meeting shall also be sent forthwith to the chairman who shall cause the same to be laid before the Central Board.
-
-## Provision 53
-
-53. Adoption of resolution by Local Board by circulation.—Adoption of resolution by Local Board by circulation.- (1) A resolution in writing signed by a majority of the members of the Local Board shall be valid and effectual, and shall be deemed to be the resolution passed by the Local Board on the date on which it is signed by the last signatory to the resolution:
-Provided that if any dissenting member in writing requires that any resolution so passed shall be placed before a meeting of the Local Board, the resolution shall not be deemed to be valid and effectual, as foresaid, unless the resolution is passed at such meeting.
-(2) Nothing in sub-regulation (1) shall apply to a resolution in respect of any matter relating to the making of advances or discounting of bills by the State Bank.
-54. *** Omitted.
-55. Powers with regard to staff.- (1) Save as provided in sub-regulation (2), and as may be directed by the Central Board, a Local Board may exercise all the powers of the State Bank in respect of the staff serving in the areas in its jurisdiction.
-(2) (a) The appointing and/or promoting authority for various categories/grades of officers and employees shall be such as the Executive Committee may by general or special order designate from time to time.
-(b) No officer or employee of the Bank shall be dismissed, discharged, removed or retired from the service of the bank or reduced to a lower grade or post or to a lower stage in a time scale by an authority lower than the appointing authority.
-Explanation: For the purpose of clause (b), the term “appointing authority” shall mean and include the authority who has been designated as such in respect of such class or grade of officers or employees to which the officer or employee concerned, as the case may be, belongs at the time when such order is passed or any proceeding leading to such order or termination is initiated.
-(c) Nothing is this sub-regulation shall effect the powers of a disciplinary authority appointed or notified under any award, settlement under the Industrial Disputes Act, 1947, governing, affecting or regulating the service conditions of workmen of the Bank, and for the purpose of clause (b) above, the appointing authority shall be deemed to have been substituted by such disciplinary authority.
-(d) The salary and other emoluments to be granted to officers and other employees shall be as laid down in the Rules of Service approved by the Central Board and, where no such rules have been laid down, as fixed by the Executive Committee.
-(e) The power to grant pensions to officers and other employees leaving the service of the State Bank, other than pensions provided for under the rules of the pension funds respectively applicable to them, shall be reserved to the Central Board.
-(f) The grant of gratuities or other financial assistance, either temporary or permanent, to widows, children or other dependents of deceased officers or other employees shall be made by the Executive Committee of the Central Board except where grant of any such gratuity or financial assistance is authorised by any general direction given by the Central Board.
-Explanation: The term “officers” in this regulation shall include any employee to whom the rules of service generally applicable to officers, apply with or without modification.
-
-## Provision 56
-
-56. Constitution and powers of the Committee of the Local Board.—Constitution and powers of the Committee of the Local Board.- {(1) There shall be a Committee of each Local Board consisting of the chairman of the State Bank (or, if for any reason the chairman does not attend, the managing director, if the managing director is a member of such Local Board), the president (or, if for any reason he does not attend, the vice-president ) the (chief general manager) of local head office and any two members to be elected (in rotation from among the members) of the Local Board other than the chairman and the president.}
-(2) Subject to such general or special directions, as the Central Board may from time to time give, a Committee of the Local Board may deal with any matter within the competence of the Local Board.
-57. Meetings of the Committee of the Local Board.- (1) The meetings of the Committee of the Local Board shall be convened by the Secretary or, in his absence, by the deputy secretary from time to time as he may consider necessary having regard to the business to be transacted at such meetings.
-(2) Two members of the Committee shall form a quorum.
-(3) The minutes of the Committee of the Local Board shall be laid before the Local Board as soon as possible after each meeting. A copy of the minutes of each meeting of the Committee of the Local Board shall also be sent forthwith to the chairman who shall cause the same to be laid before the Committee of the Central Board.
-(4) Save as otherwise provided in these regulations, the provisions of the Act and these regulations shall apply to the meetings of the Committee of the Local Board as if they were meetings of the Local Board.
-CHAPTER VIII
-REMUNERATION OF DIRECTORS AND LOCAL BOARD MEMBERS
 
 ## Provision 58
 
 58. Chapter VIII not to apply to chairman..- – The provisions of this Chapter shall not apply to the chairman.
+
+## Provision 59
+
 59. Fees for Directors, etc..- (1) A director not being a managing director or an officer of the Central Government or of the Reserve Bank shall be paid fees by the State Bank at the following rates namely:-
 (a) for attending meetings of the Central Board: at such rate as may be advised from time to time by the Central Government for public sector banks;
 (b) for attending meetings of the Executive Committee: one half of the rate applicable for attending meeting of the Central Board;
@@ -435,6 +404,9 @@ REMUNERATION OF DIRECTORS AND LOCAL BOARD MEMBERS
 (3) Notwithstanding anything contained in sub-regulation (1), no traveling and halting allowances shall be payable to a director or member or a Local Board referred to in that sub-regulation for attending a meeting of the Executive Committee or a Committee of the Local Board except where the director or member has been specifically requested by the Bank to attend any such meeting or such payment is specially authorised by the Central Board.
 CHAPTER IX
 LOANS AND ADVANCES
+
+## Provision 61
+
 61. Definitions.- In this chapter, unless the context otherwise requires,
 (a) “indebtedness to the State Bank “ means-
 (i) the outstandings on loans, where the loans have been disbursed in full;
@@ -449,10 +421,6 @@ LOANS AND ADVANCES
 (ii) receipts, certificates or any other form of instruments issued by the State Bank in evidence of or representing amounts deposited with it; and
 (iii) any other security that may be specified by the Central Board from time to time as specified security generally or with reference to any particular purpose or category or borrowers;
 (e) “substantial interest” shall have the same meaning as in clause (ne) of section 5 of the Banking Regulation Act, 1949 (10 of 1949).
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 
 ## Provision 62
 
@@ -473,7 +441,13 @@ LOANS AND ADVANCES
 (b) the names of individuals with whom such director or member is connected as a partner or guarantor; etc.
 (c) the names of firms in which such director or member is interested as partner, manager, employee or guarantor; and
 (d) the names of companies of which such director or member is a director, manager, employee or guarantor or in which such director or member holds substantial interest.
+
+## Provision 65
+
 65. Employee not to grant loan or advance to himself.- No employee shall grant on behalf of the State Bank any loan or advance to himself or a joint family of which he is a member or a partnership with Employ which he is connected in any manner or a trust in which he is a trustee or a private or public limited company advance in which he holds substantial interest. himself
+
+## Provision 66
+
 66. Employee not to grant loan or advance to relatives.- Save and except against specified security or in cases as may otherwise be specified by the Central Board from time to time, no employee shall grant on behalf of the State Bank, any loan or advance to - advance t
 (a) a relative of his;
 (b) an individual in respect of whom a relative is a partner or guarantor;
@@ -495,6 +469,9 @@ LOANS AND ADVANCES
 74. *** Omitted. aff
 CHAPTER X
 MISCELLANEOUS
+
+## Provision 75
+
 75. Manner and form in which contracts binding on the State Bank may be executed.- (1) Contracts on behalf of the State Bank may be as follows:-
 (i) any contracts which, if made between private persons, would be by law required to be in writing signed by the parties to be charged therewith, may be made on behalf of the State Bank in writing signed by any person acting under its authority express or implied, and may in the same manner be varied or discharged;
 (ii) any contracts which, if made between private persons, would by law be valid although made by parol only and not reduced to writing may be made by parol on behalf of the State Bank by any person acting under its authority express or implied, and may in the same manner be varied or discharged;
@@ -513,8 +490,14 @@ MISCELLANEOUS
 ## Provision 78
 
 78. Joint responsibility of managing directors in administrative and staff matters..- – The chairman shall, whenever, managing directors are in office, endeavour to promote as large a measure as possible of joint responsibility among them in administrative and staff matters of the State Bank.
+
+## Provision 79
+
 79. Obligations to notify disqualifications of directors and members of Local Boards and Local Committees.- (1) If a director or a member of the Local Board or Local Committee becomes subject to any of the disqualifications set out in section 22 of the Act, he shall forthwith notify the fact as well as the date from which the disqualification became applicable to him, to the chairman.
 (2) The chairman shall inform the Central Government and the Reserve Bank as soon as it comes to his notice that any director or member of a Local Board or Local Committee has become subject to any of the disqualifications specified in section 22 of the Act.
+
+## Provision 80
+
 80. The Seals of the State Bank.- (1) The common seal of the State Bank shall not be affixed to any instrument except in the presence of at least three directors (one of whom shall be the chairman, *** or a managing director), who shall sign their names to the instrument in token of their presence, and such signing shall be independent of the signing of any person who may sign the instrument as a witness. Unless so signed, as aforesaid, such instrument shall be of no validity.
 (2) The State Bank shall have for use by the Local Boards at Mumbai, Kolkata and Chennai, and may have for the use of other Local Boards established under the Act, official seals which shall be facsimiles of the common seal of the State Bank with the addition of the name of the local head office where it is to be used.
 (3) An instrument to which an official seal is dully affixed shall bind the State Bank as if it had been sealed with the common seal of the State Bank.
@@ -537,8 +520,14 @@ MISCELLANEOUS
 (4) Any notice given in accordance with the foregoing provisions shall be deemed to have been duly given notwithstanding that the shareholder be then deceased and whether or not the State Bank had notice of his decease, and shall, in that event, be deemed to be a notice to his legal representatives.
 (5) All notices with respect to any registered shares to which persons are jointly entitled shall be given to whichever of such persons is named first in the (register) on which the shares are entered, and notice so given shall be sufficient notice to all the holders of said shares.
 (6) The signature to any notice to be given by the State Bank may be written or printed.
+
+## Provision 82
+
 82. Service of notice on State Bank.- A notice may be served on the State Bank by leaving it at, or sending it by post to, any local head office of the State Bank.
 82A. *** Omitted.
+
+## Provision 83
+
 83. Payment of dividend.- (1) An account of the profits of the State Bank shall be taken as on or after the date specified in terms of Section 39 of the Act every year, and a dividend, if any, shall be declared and paid, as soon as conveniently may be, thereafter. The Central Board may from time to time declare and pay or authorise the payment of such interim dividends as appear to it to be justified.
 (2) No dividend shall carry interest as against the State Bank.
 (3) Any one of several persons who are registered as joint holders of any share may give effectual receipts for all dividends in respect of such share.
@@ -686,8 +675,4 @@ RESERVE BANK OF INDIA, CENTRAL OFFICE, BOMBAY Share Transfer Warrant (Issued und
 THE STATE BANK OF INDIA (APPOINTMENT OF EMPLOYEE DIRECTORS) RULES, 1974
 THE STATE BANK OF INDIA (APPOINTMENT OF EMPLOYEE DIRECTORS) RULES, 1974 ‘S.O.399 (E) – In exercise of the powers conferred by section 49 of the State Bank of India Act, 1955 (23 0f 1955), the central Government in consultation with the Reserve Bank, hereby makes the following rules, namely:-
 CHAPTER 1 – Introductory
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 22]]
 

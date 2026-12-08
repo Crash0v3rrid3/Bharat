@@ -23,10 +23,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Amendment of section 2.–In section 2 of the principal Act, in sub-section (1), after clause (c), the following clause shall be inserted, namely:– „(ca) “industrial establishment” means an industrial undertaking or a company as defined under section 3 of the Companies Act, 1956 (1 of 1956) or a firm registered under section 59 of the Indian Partnership Act, 1932 (9 of 1932) which is engaged in any industry, or in any trade, business or service;‟.
 
-**Citation candidates**
-
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 59]]
-
 ## Provision 4
 
 4. Amendment of section 3.–In section 3 of the principal Act, in sub-section (1), the words “and to perform such other duties as may be entrusted to it by the Central Government” shall be inserted at the end.

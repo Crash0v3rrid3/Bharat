@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. tent.—( 1 ) This Act may be called the Haryana Aadhaar (Targeted Delivery of Financial and Short title. e Other Subsidies. Benefits and Services) Act. 2017. and
 (2) It extends to the whole of the State of Haryana,
 (3) It shall come into force on such date. as the Government may. by notification in the Official Gazette. appoint: and different dates may he appointed for different provisions of this Act and any reference in any such provision tel the commencement of this Act shall be construed as a reference to the commencement of that provision.
+
+## Provision 2
+
 2. () Tn this Act. unless the context otherwise requires.- Definitions.
 (a) "agency of Government' means any authority or body established or constituted by any Central or State law in the State of Haryana including the local bodies and any other belli), owned and controlled by the Government and includes the bodies whose composition and administration are predominantly controlled by the Government:
 (b) "benefit" means any advantage. gift. rev. ard, relief or payment. in cash or kind. provided to an individual or group of individuals and includes such other benefits, as may be notified by the Government. from time to time: (C) "Central Act" means the Aadhaar (Targeted Delivery of Financial and Other Subsidies. Benefits and Services: Act. 2UI6 (Central Act IX 0(2016):
@@ -32,6 +35,9 @@ Provided that until Aadhaar number is assigned to an individual. the individual 
 (u) "-mn-" ~{ 3rfii:rm %. ~ Cllfcffi m ~ ci; ~ em fu;-#.T ~ ~ eft ~ <mi CllCl'Xm, ~, ~l'ffiT m crmt 3R1 WT<Iill 3iR;rfIii ~ 3R1 i1cm:! 'lfr -wfiic;r.g, \iir ~ '&m, ~-'f!'l'I<l 1:1", ~ ctr "lTCt, ("\il) "f t I ~ Chl" ~ 3Tfinrm %. fcnm Cllfcffi zn ~ cf ~ em, ~ m CffiJ: cf; ~l! ii, ~ 'li qo'r~ ~, '<{~, ~, ~ 'flBl<mT m AA<:fTlT 3lR ~ ~ ~ fj(";lfuRhai <fl mfiic;r g. \Jl'r ~ mxT, 'Wm-'ffI'i<l ~, ~ ctr '''fM1 3m
 (2) ~ ~ ii:'¥'J fcp;:g 3l~~ dr-< ~ ~ ii l!~ ~~ ~f<M<n' ci;- q~ 3T~ NiT, \iiT ~ <Plrn. ~ 3l~ ii ~ TJ\; ~ I '~. ~ zn ~ ~, fcr;-m f1gll:Jct, ~ m fm, ~ tm; 'C.l:<:f ~ ~ m x >R m jfi f i h tT f T u 3i, i m 3. TR f fc c r p;- m m \ m ilTf < fi m -g fr, ~ c# r mf ~ u * ~~~ fcr f; c -m R f ~ r f.1f c u i; - ~ cf;- 1W if T f ~ cr;-m i C i ll ~ f cff f i. ' c i # q, r - m ~ t m: ~ Tfi <:l c m i; ~L c i; i - i ~ ~ ir4r3li,,':"T~ < f F 6i r ~ 1J Tfi{ ~ !; j; m ci; ~ C!JT ~ ~ ir ~ I\ TT m C !J ~ '( ~ ~ -g ct fq r, c;m Zrf.r i i ~ f ';mq 'cP jT T c! ~ ?'r::f 'lfr Tl " t l llx ~ 'ffism \ JI ' T f! C 1; - j~ m ~.,~ 'f fi c s t m r "li t m %. ITtlR,i,~ 'ill ~ ~ ~ ci; ~ ~ cp~'lT. <m~ ~ '\il<1" (!Cfi fcRfT ~ ciT TltlR 'ffism fPij~~I(1 ~ ctr '1'Ji -g, '(1'<l (!Cfi ~ ciT ""~i-""-$rfilR "'c,!;'rI,,j~ m 'frm ci; '!RC;A ci;- f~ ~ 3lR ~T<f ~ C!JT 'f!l'tT'l >I'~ fcp<.jT \3lT 'f!CI)i:H % I * * ~
 4. ~,;rfI ~ >fWl c#r fuR:T ~ cfR l1ffi c#r ~ 3iR ~ <:rTC;, ~-~ 1:1", 'ffi+:ff, f1tII7:JRf,<:li, ~ m mrr3l'f, ~ ~ W:rR ~~ fcI>-Ht ~ ctr ~ cpT ~\l ~ c;'jr\T, c#r 'Icfi ~ ~I ~ q; <fr 5. fcr>m (ffif, vIT ~ 3l~ * <TT ~ 3fJR ~ TJ\; * f.'m!11 ci;- 3TtfR 'f1<\~ c#r -rrt % ll~~ m c#r ~ci;- ~ ~ t. fu~ m<FiH m~ fcr;-m ~ zrr 3R1 cp~ci; <m Waf'T I fct% ~ 1ft CfT"ii, ~ m 3R1 fctfWfi ~ ~ -grft I
+
+## Provision 6
+
 6. (1) ~, ~I~ ii 3lf~~, ~ 3lf~ 'cP ~.-ff em C!JT<T\Pcr\1' cp,,;' cf; ful.; f.i<Tii Gi"'1T ~ % I
 (2) ~ 3~l<11l ci; 3TtT'R 'Fffm lTm ~ f.i<:r:r, ~ <H'T\; ~ cF <:rTC;, <Tmmu, ~ fcru I "1'""1 <,i.'1 ci; 'flC;.l cf; ~81 «<IT 'iJ!l"QTIT I ~.m
 7. (1) ~ ~ ~ ci; ciT ~ ~ ~ if ~ ~ ~ iTcft %. 'ill ~, ~ if:Cfi fffi 3TT<hT ~,:pi ~ cF ~~ it 3T'"'l*.f'rr\1 ~ \. 'Lf' T';f:j" Gi"'1T XlC(>-ctT t. \iii ~ ~ m q) ~ 3~ mfm !:iT. ~ 1z<:rr em { 'lfr TT ~ ~r ~ l~ ci; >fWl c#r ~ it it trtf c#r fClfu ctr WTTfTq ci; <:rTC; ~ fcI>m \JITC;'lT I

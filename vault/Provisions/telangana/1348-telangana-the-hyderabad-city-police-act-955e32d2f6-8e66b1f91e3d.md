@@ -37,6 +37,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 OF THE POLICE FORCE AND ADDITIONAL AND SPECIAL POLICE.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation/state-telangana/7b9e3679846666ea-55bfdd1cedcd#Provision 2]]
+
 ## Provision 4
 
 4. Organisation of Police.—For the City of Hyderabad there shall be appointed a Police force and its strength and constitution shall be as may be prescribed in accordance with the orders of the Government issued in this behalf from time to time.
@@ -365,10 +369,6 @@ POWERS OF POLICE OFFICERS TO ARREST WITHOUT WARRANT.
 
 38. Recovery of amount through Municipal Commissioner.—(1) The addition in the general tax imposed under the preceding section shall be recovered by the Municipal Commissioner from the persons liable therefor in the same manner as the general taxes are recovered.
 (2) The provision of section 204 of the Greater Hyderabad Municipal Corporation Act, 1955 shall apply to any such addition as if it were part of the general tax levied under the said Act. UNCLAIMED PROPERTY.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1956-telangana-the-greater-hyderabad-municipal-corporation-act-7f2c6a57ba-be92f2aa5936#Provision 204]]
 
 ## Provision 39
 

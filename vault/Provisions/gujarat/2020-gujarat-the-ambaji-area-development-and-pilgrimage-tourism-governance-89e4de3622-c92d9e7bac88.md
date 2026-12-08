@@ -49,10 +49,6 @@ CHAPTER II
 DECLARATION OF PILGRIMAGE TOURISM
 DEVELOPMENT AREA
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1976-gujarat-the-gujarat-town-planning-and-urban-development-act-32d90d7be1-5bdeafd63e73#Provision 2]]
-
 ## Provision 3
 
 3. ration of image ism opment.—(1) The State Government, for the purpose of securing planned Decl Pilgrimage Tourism development, administration and governance in and around Maa Ambaji Temple, District Banaskantha in the State of deve Gujarat, may, by notification in the Official Gazette, declare such area to be the Pilgrimage Tourism development area.

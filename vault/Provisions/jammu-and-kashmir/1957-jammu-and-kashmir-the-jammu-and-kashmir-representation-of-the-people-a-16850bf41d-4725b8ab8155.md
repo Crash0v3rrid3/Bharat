@@ -37,7 +37,6 @@ PART II Delimitation of Constituencies
 
 **Citation candidates**
 
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 25]]
 - [[Provisions/jammu-and-kashmir/1957-jammu-and-kashmir-the-jammu-and-kashmir-representation-of-the-people-a-16850bf41d-4725b8ab8155#Provision 12]]
 
 ## Provision 3
@@ -280,8 +279,6 @@ Provided further that such Tribunal, Board or Commission was presided over by a 
 
 **Citation candidates**
 
-- [[Provisions/central/1967-the-unlawful-activities-prevention-act-21fd22eb73-3dbad4677cf3#Provision 13]]
-- [[Provisions/central/1971-the-prevention-of-insults-to-national-honour-act-f17ff96f55-9b0cd33b0f2b#Provision 3]]
 - [[Provisions/jammu-and-kashmir/1957-jammu-and-kashmir-the-jammu-and-kashmir-representation-of-the-people-a-16850bf41d-4725b8ab8155#Provision 143]]
 
 ## Provision 25
@@ -724,11 +721,6 @@ Explanation:—For the purposes of this section,––
 (c) “Regional Rural Bank” established under section 3 of the Regional Rural Banks Act, 1976;
 (d) “corresponding new bank” having the meaning assigned to it in clause (da) of section 5 of the Banking Regulation Act, 1949; and
 (e) “Co-operative Bank” having the meaning assigned to it in clause (cci) of section 5 of the Banking Regulation Act, 1949 as modified by such clause (i) of clause (c) of section 56 of that Act. Chapter VIII — Election Expenses
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
 
 ## Provision 84
 

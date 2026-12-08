@@ -11,6 +11,11 @@ Original: [[Statutes/central/2018-mental-healthcare-rights-of-persons-with-menta
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) These rules may be called the Mental Healthcare (Rights of Persons with Mental Illness) Rules, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions. – (1) In these rules, unless the context otherwise requires, -
@@ -26,15 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The words and expressions used herein and not defined, but defined in the Act or, as the case maybe, in the Indian Medical Council Act, 1956 (102 of 1956) or in the Indian Medicine Central Council Act, 1970 (48 of 1970), in so far as they are not inconsistent with the provisions of the Act, shall have the meanings as assigned to them in the Act or, as the case may be, in those enactments.
 CHAPTER- II
 RIGHTS OF PERSONS WITH MENTAL ILLNESS
-
-## Provision 3
-
-3. Provision of half-way homes, sheltered accommodation and supported accommodation. – (1) The Central Government or the State Government, as the case may be, shall establish such number of half-way homes, sheltered accommodations and supported accommodations, at such places, as it deems fit, for providing services required by persons with mental illness, having regard to the following, namely:––
-(a) the expected or actual workload of the facility to be established;
-(b) the number of mental health establishments existing in the State;
-(c) the number of persons with mental illness in the State;
-(d) the geographical and climatic conditions of the place where such facility is to be established.
-(2) The half-way homes, sheltered accommodations and supported accommodations established by the Central Government, State Government, local authority, trust, whether private or public, corporation, co-operative society, organisation or any other entity or person shall follow the minimum standards specified by the Authority under sub-section (9) of section 18 or sub-section (6) of section 65, as the case may be.
 
 ## Provision 4
 

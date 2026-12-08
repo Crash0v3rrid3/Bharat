@@ -59,10 +59,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE NATIONAL DAIRY DEVELOPMENT BOARD
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 4
 
 4. Incorporation of National Dairy Development Board.—(1) The National Dairy Development Board is hereby constituted a body corporate by the same name, and as such body corporate, it shall have perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property and to contract, and shall, by that name, sue and be sued.
@@ -296,10 +292,6 @@ Explanation.—In sub-section “nationalised bank” means a corresponding new 
 (2) The procedure for making an application under sub-section (1) and for the disposal thereof shall be such as may be prescribed.
 CHAPTER VII
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 69]]
 
 ## Provision 32
 

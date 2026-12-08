@@ -229,10 +229,6 @@ Provided further that, in case of a reference, the bye-laws of the defaulting so
 (2) The period of limitation in the case of any other dispute except those mentioned in the foregoing sub-section which are required to be referred to the Registrar under the last preceding section shall be regulated by the provisions of the Indian Limitation Act, 1963, as if the dispute were suit, and the Registrar a Civil Court.
 (3) Notwithstanding anything contained in sub-section (1) and (2), the Registrar may admit as dispute after the expiry of the limitation period if the applicant satisfies the Registrar that he had sufficient cause for not referring the dispute within such period and the dispute so admitted shall be a dispute which shall not be barred on the ground that the period of limitation had expired.
 
-**Citation candidates**
-
-- [[Provisions/central/1890-the-charitable-endowments-act-649b89495d-bdf479685067#Provision 2]]
-
 ## Provision 97
 
 97. f.—(1) If the Registrar is satisfied that any matter referred to him or brought to his notice is Settlement a dispute within the meaning of section 94, the Registrar shall subject to the rules, decide disputes. the dispute himself, or refer it for disposal to a nominee or a board of nominees, appointed by the Registrar.
@@ -362,11 +358,6 @@ Provided that, no order to the prejudice of any society shall be passed, without
 (2) No Committee of Large Sized Multipurpose Cooperative Societies shall be placed under supersession for more than six months.
 (3) No Committee of the State Cooperative Bank or a Central Cooperative Bank shall be superseded without prior consultation with Reserve Bank.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-
 ## Provision 144
 
 144. Contribution of fund Abolition of cadre system.—No Society in Co-operative Credit Structure shall be directed by the State Government or otherwise required to contribute to any fund other than those for improving the net worth and owned fund of the society.
@@ -386,8 +377,4 @@ Provided that, no order to the prejudice of any society shall be passed, without
 Provided that the State Government may contribute equity in excess of the aforesaid limit only if equity infusion is required in the State Co-operative Bank, to enable it to comply with section 11 (1) of the Banking Regulation Act, 1949 (Central Act 10 of 1949).
 149. (1) No society in Co-operative Credit Structure shall be exempted by the State Government in any manner from the application of the provisions of this chapter without prior approval of the Reserve Bank or the National Bank. The State Government shall not do anything or take any action or issue any order or directive which may have effect of curtailing any of the freedoms or powers given under this chapter to the societies in Co-operative Credit Structure or adversely affect the operation of the provisions of this chapter.
 150. Promotion of Cooperative Socities: The State shall endeavour to promote voluntary H formation, autonomous functioning, democratic control and professional management of Co-operative Societies. NOTE Inserted by 1989 Amendment Act. s wef 1/4/2019 Insertion of new proviso to sub-section (1) of section 6 by 1992 Amendment Act.s.2wef 1.2.1993 1nserted of new sections 136,137,138, 139,, 140,141,142,143, 144,145,146,147,148 by 2010 Amendment Act. s wef 11/5/2010. 4A Substitution of s2(28) by 2013 Amendment Act.s.2(i)wef 12/2/2013 Substitution of s2(31) by 2013 Amendment Act.s.2(ii) 4C Insertion of new sub-section 35,36,37,38,39,40 ins 2 by 2013 Amendment Act.s.2(ii) Insertion of new section 74A and 748 afte s.74 by 2013 Amendment Act.s.4. 4E Substitution of s 76 by 2013 Amendment Act.s.5. 4F Substitution of s 79 by 2013 Amendment Act.s.6. 4G Substitution of s 82 by 2013 Amendment Act.s.7. 4H Insertion of new section 150 by 2013 Amendment Act.s.8.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 11]]
 

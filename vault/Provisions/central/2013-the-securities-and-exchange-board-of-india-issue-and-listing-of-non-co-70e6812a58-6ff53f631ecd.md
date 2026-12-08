@@ -233,6 +233,6 @@ SECURITIES AND EXCHANGE BOARD OF INDIA
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
+- [[Additional Documents/rules/central/fd0353f5c7592914-0a85df0b162b]]
 - [[Statutes/central/1957-securities-contracts-regulations-rules-1957-e300665c85-61b73649d6e3]]
 

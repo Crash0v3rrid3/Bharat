@@ -51,10 +51,6 @@ Provided further that the saJ.e'u nder clause (d) above, shall be done in accord
 Provided further that land in rural area and urban area which is free from encro~h ment shall be trans-ferred to the concerned Gram Pancbayat and concerned Municipal Committee re~-pectively on the terms and conditions as the State Government may by general or special order direct.
 (2) Every Tehsildat selling any evacuee property by public auction HARYANA GOVT. GAZ. (EXTRA), APR. 16, 2008 63 (CHTR. 27, 1930 SAKA) or otherwise under sub-section (1), shall be deemed to be a revenue officer within the meaning of sub-section (4) of section 89 of the Registration Act, 1908 (XVI of 1908).
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 89]]
-
 ## Provision 5
 
 5. Power to recover damages.—(1) Where a Tehsildar is satisfied that any person is or has at any time been in unauthorized occupation of any evacuee property or caused damages to evacuee property in any manner, then, without prejudice to any other action which may be taken against that person, the Tehsildar may, having regard to such principles of assessment of damages as may be prescribed, assess the damages on account of the use and occupation of such evacuee property and may, by order, require that person to pay the damages within such period and in such installments as may be specified in the order:
@@ -116,10 +112,6 @@ Provided further that no order which prejudicially affects the interest of any p
 ## Provision 17
 
 17. Officers to be public servants.—Every officer appointed under this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Act XLV of 1860). 66 HARY ANA GOVT. 'JAZ. (EXTRA.), APR. 16, 2008 (CHTR. 27,1930 SAKA)
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 18
 

@@ -173,10 +173,6 @@ Provided that the Government shall not pass any order prejudicial to any party u
 (4) Without prejudice to the provisions of the foregoing sub-sections, where the occupier of a factory or the owner of a khandasari unit or any other person competent in that behalf, enters into an agreement with a bank under which the bank agrees to give advance to him on the security of sugar produced or to be produced in the factory or khandasari unit, the said occupier, owner or other person, as the case may be shall provide in such agreement that such percentage, which shall not be less than fifty per cent of the total amount of advance, as may be prescribed, shall be set apart and be available only for payment to cane growers or other co-operative societies on account of the quantity of sugarcane purchased or to be purchased for the factory or khandasari unit during the current crushing season from those cane growers or from or through those societies and interest thereon and such societies, commission in respect thereof.
 (5) Every such occupier, owner or other person as aforesaid shall send a copy of every such agreement to the Collector and Cane Commissioner within a week from the date on which it is entered into.
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 20
 
 20. Power to declare varieties of cane as unsuitable for use in factories or khandasari units.—(1) The Cane Commissioner may, by order, declare that-

@@ -444,10 +444,6 @@ CHAPTER VI Miscellaneous Provisions
 41. Conditions of Service.— (1) The emoluments and terms and conditions of service of all the employees of the Board shall be as may be prescribed.
 (2) All salaried officers and employees of the Board including those appointed by the Board for specified periods or for specified work or who receive remuneration such as allowances, fees or other payments from the Board’s Fund shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 42
 
 42. Election to be by secret ballot.— Every election to the Board, the Executive Council, the Academic Council or any other authority of the Board under this Act shall be held by secret ballot by means of a single transferable vote and in such manner as may be prescribed.

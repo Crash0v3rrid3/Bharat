@@ -504,6 +504,9 @@ Explanation—In this section, the expression 'average pay' shall have meaning a
 ## Provision 69
 
 69. Cancellation of recognition of Unions—If in any proceeding it appears to the Industrial Court that any Union was recognized as a Representative Union by reason of a mistake, misrepresentation or fraud, or that it has contravened any of the provisions of the Act, the Industrial Court may, after giving such reasonable opportunity of being heard and after such enquiry as it may deem fit, direct that the recognition of such union shall be cancelled.
+
+## Provision 70
+
 70. Reference on point of Law or interpretation of Act and rules-.-
 (1) A civil or criminal court may refer any matter or any issue in any suit, criminal prosecution or other proceedings before it relating to an industrial dispute to the Industrial Court for its decision. Any order passed by such Court in such suit, prosecution or proceeding shall be in accordance with such decision.
 (2) The State Government may refer to the Industrial Court any point of law arising in any proceedings held under this Act. The Industrial Court shall not decide any such reference save in open Court and with the concurrence of a majority of the members of the Court present at the hearing of the reference.
@@ -663,10 +666,6 @@ Provided that where such premises are not the usual business premises of a perso
 (2) Any proceeding held by him for the purposes of obtaining information for such record shall be deemed to be a judicial proceeding within the meaning if section 192 of the Indian Penal Code, 1860 (No. XLV of 1860)
 CHAPTER—XVI Miscellaneous
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 96
 
 96. Amendment of Schedules—The State Government may, by notification, at any time, make any additions to or alterations in the industrial matters specified in Schedule I or II or delete there from any such matter;
@@ -716,10 +715,6 @@ Explanation—For the purposes of this section, the executive of a union means t
 ## Provision 103
 
 103. Certain officers to be public servants—The Registrar, an Assistant Registrar, a Conciliator, a Labour Officer, a Deputy Labour Officer, an Arbitrator, an Officer authorized under section 95, a Presiding Officer of a Labour Court, a member of the Industrial Court, the Board or a Court of Enquiry, and a member of the staff of any of the said Courts shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 104
 

@@ -491,7 +491,3 @@ Provided that-
 Provided that the said balance shall be administered and applied under sub-section (2) of section 16, only for the purposes of the market committees constituted for the notified areas within the territories specified in sub-section
 (1) of section 3 of the States Reorganisation Act, 1956.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-

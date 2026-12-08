@@ -976,6 +976,9 @@ Explanation 111_ -"electronic mail" shall include e-mail orfacsimile transmissio
 (b) issue of warrant for attachment, distress, and sale of movable property for recovery of tax due to the Municipality,
 (c) attachment and sale of immovable property for recovery of tax due to the Municipality, and
 (d) recovery of dues from a person about to leave the municipal area.
+
+## Provision 156
+
 156. (1) For the purpose of recovery of property tax on any land or building "",,-,u•-•'.-.ment of from any occupier, the Chief Municipal Officer shall, notwithstanding ent of rent by anything contained in the State Act relating to premises tenancy or I':UJ)"- ~ towards any other law for the time being in force, cause to be served on such occupier a notice requiring him to pay to the Municipality any rent due, or falling due, from him in respect of the land orthe building ality_ •••••_.IA-JJ to the extent necessary to satisfy the portion of the sum due for which he is liable under the said Act.
 (2) Such notice shall operate as an attachment of such rent unless the portion of the sum due shall have been paid and satisfied, and the occupier shall be entitled to credit in account with the person to whom such rent is due, any sum paid by him to the Municipality in pursuance of such notice: Provided that if the person to whom such rent is due is not the person primarily liable for payment of the tax on land or building, he shall be entitled to recover from the person primarily liable for payment of such tax any amount for which credit is claimed. '
 (3) If any occupier fails to pay to the Municipality any rent due or falling due, which he has been required topay in pursuance of the notice as aforesaid, the amount of such rent may be recovered from him by the Municipality as an arrear of tax under this Act.
@@ -1779,12 +1782,6 @@ Provided further that if the State Government considers any municipal area to be
 (3) On an application from a person interested, the Registrar of births and deaths of the concerned municipal area shall issue an extract from any entry in the register of births and deaths on payment of such fee as may be prescribed under clause (i) of sub-section (2) of section 30 of the Registration of Births and Deaths Act, 1969. Registration of 298. Subject to the provisions of the Registration of Births and Deaths Act, births and deaths. 1969, the Registrar of births and deaths of a municipal area shall cause registration of births and deaths taking place within that municipal area. Registration of name 299. (1) Subject to the provisions of the Registration of Births and Deat s of child or of alteration Act, 1969, and the rules, if any, made thereunder, when the bin:: of name. any child has been registered and the mime, if any by w. was registered, is altered or, if it was registered without a a e when a name is given to it, the parent or the guardian of suc c -, or other person proposing such name to be altered or given 132 within such period as may be prescribed by rules made under the said Acfdeliver to the Reqistrar of the area in which the birth was registered, such certificate as hereinafter provided, and the Registrar, upon the receipt of the certificate, shall, without any erasure of the original entry, forthwith enter in the register the name mentioned in the certificate as having been given to the child, shall initial and date such entry
 (2) The certificate shall be in such Form as may be provided by rules made under the Registration of Births and Deaths Act, 1969. 18 of 1969.
 
-**Citation candidates**
-
-- [[Provisions/central/1969-the-registration-of-births-and-deaths-act-ccd88b4dae-052e28dde46b#Provision 16]]
-- [[Provisions/central/1969-the-registration-of-births-and-deaths-act-ccd88b4dae-052e28dde46b#Provision 30]]
-- [[Provisions/central/1969-the-registration-of-births-and-deaths-act-ccd88b4dae-052e28dde46b#Provision 4]]
-
 ## Provision 300
 
 300. Correction of errors, or cancellation of entries, in registers of births or deaths.—The correction of errors, or cancellation of entries, in the registers of births and deaths shall be made in accordance with the provisions of the Registration of Births and Deaths Act, 1969.
@@ -2074,10 +2071,6 @@ Provided that where, in the opinion of the Municipal Court, immediate action to 
 (2) Every such suit shall be commenced within four months next after accrual of the cause of action, and the plaint therein shall contain a statement that a notice has been delivered or left as required under sub-section (1).
 (3) If the municipal authority, at the office of which, or the officer or the other employee of the Municipality or the person acting under the direction of any municipal authority or any officer or other employee of the Municipality, at the office or the residence of whom, a notice has been delivered or left under sub-section (1), satisfies the court having jurisdiction that the relief claimed was tendered to the plaintiff before the institution of the suit, the suit shall be dismissed.
 (4) Nothing in the foregoing provisions of this section shall apply to any suit instituted under section 38 of the Specific Relief Act, 1963. 47 of 1963.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 38]]
 
 ## Provision 351
 

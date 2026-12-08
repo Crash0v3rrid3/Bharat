@@ -149,7 +149,3 @@ SCHEDULE – III (See rule 18) Category Competent Authority to Appellate Authori
 15. Office Assistant.
 16. Driver S. SWARNA, Secretary to Government.
 
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/2016-tamil-nadu-the-tamil-nadu-government-servants-conditions-of-service-ac-6a046bd467-ac04933ab565#Provision 27]]
-

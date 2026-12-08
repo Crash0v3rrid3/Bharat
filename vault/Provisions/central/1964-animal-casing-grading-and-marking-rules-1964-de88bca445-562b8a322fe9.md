@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title and application. –
 (1) These Rules may be called the Animal Casing Grading and Marking Rules, 1964
 (2) They shall apply to casings obtained from cattle, sheep, goats and pigs and produced in India.
+
+## Provision 2
+
 2. Definitions.- In these rules unless the context otherwise requires,-
 (a) “Black node” means black knot usually caused by the residue of the ingesta or slime left behind in the casing;
 (b) “calibration” means,
@@ -40,22 +43,43 @@ Explanation.-For the purposes of this clause the diameter shall be found out by 
 (i) the entry of air into air-tight tin containers in which the casings are packed; and
 (ii) the use of poor quality salt;
 (k) “Schedule” means a Schedule to these rules.
+
+## Provision 3
+
 3. Description of rings and hanks.- (1) Casing may consist of bundles of rings or hanks.
 (2) (a) In the case of rings of Sheep and Goat Casings, a ring shall contain not more than 4 pieces and shall measure at least 21 meters (69 feet) in length, no single piece measuring less than 1.5 metres (5 feet).
 (b) In the case of rings of Hog casings, a ring shall contain not more than 4 pieces and shall measure at least 9 metres (29 feet), no single piece measuring less than one metre.
 (c) In the case of dry-ready to wet casings of sheep and goats, hanks, rings or cocoons may be made up of several pieces joined together with adhesive and other materials which have been duly approved (before hand) by the Agricultural Marketing Adviser to the Government of India; each single piece shall measure not less than 1.5 metres (5 feet).
 (3) (a) In case of Hanks of Sheep and Goat Casings, a hank shall consist of not more than 18 pieces and shall measure not less than 92 metres (302 feet) in length;
 (b) in the case of Hanks of Cattle Casings, a hank shall measure in length as follows: Dried Runners: 180 metres (590 feet); Dried middles: 90 metres (295 feet) or in packets of 25 metres; Salted Runners: 30 metres (98 feet); Salted Middles: 18 metres (59 feet). Note: No single piece shall measure less than one metre.
+
+## Provision 4
+
 4. Grade designations. - The grade designations to indicate the quality of casings shall be as set out in column 1 of Schedules I to IV.
+
+## Provision 5
+
 5. Characteristics of the various grade designation.- The special and general characteristics of the various grade designations shall be as set out against each designation in columns 2 and 3 of the Schedules I to IV.
+
+## Provision 6
+
 6. Grade designation marks.- The grade designation marks shall consist of a label bearing the design set out in Schedule V specifying the grade designation.
+
+## Provision 7
+
 7. Method of grading.- Grading of casings shall be done only at the authorised premises and according to the instructions issued from time to time by the Agricultural Marketing Adviser to the Government of India.
 8. Inspection. The Grade designation and other particulars of the casings shall be marked by the Inspecting Officer after the inspection is carried out by him.
 
 ## Provision 9
 
 9. Certificate of grading. – A certificate of Grading will be issued by the Agricultural Marketing Adviser to the Government of India, or by an officer authorised by him in this behalf, on a written request from the party.
+
+## Provision 10
+
 10. Method of packing.- Casings shall be packed either in hanks, or as the case may be, in rings at the authorised premises and strictly in accordance with the instructions issued in this regard from time to time by the Agricultural Marketing Adviser to the Government of India.
+
+## Provision 11
+
 11. Method of marking.- (1) A grade designation mark label shall be securely affixed to each package in a manner approved by the Agricultural Marketing Adviser to the Government of India.
 (2) In addition to the grade designation, the following particulars shall be clearly indicated on the label, namely:-
 1. Serial number,
@@ -66,6 +90,9 @@ Explanation.-For the purposes of this clause the diameter shall be found out by 
 6. Date of packing,
 7. Signature of the Inspecting Officer.
 Provided that an authorised packer may stamp or write his private trade mark on the package, if such private trade marks represent the same type and grade of casings as that indicated by the Agmark label and are duly approved by the Agricultural Marketing Adviser to the Government of India beforehand
+
+## Provision 12
+
 12. Special conditions of authorisation.- (1) Casing of one type only shall be packed in one lot.
 (2) In addition to the conditions specified in rule 4 of the General Grading and Marking Rules, 1937, every certificate of authorisation issued for the purpose of these rules shall be governed by the following conditions:-
 (a) the premises of authorised packers of casings shall be clean, tidy and in good sanitary conditions and shall provide adequate space and facilities for cleaning, processing, grading and packing of casings, official inspection and labeling of the inspected packages of casings.;

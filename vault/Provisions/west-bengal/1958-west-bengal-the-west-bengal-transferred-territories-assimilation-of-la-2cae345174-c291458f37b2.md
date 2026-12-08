@@ -57,7 +57,3 @@ Provided that the licensing authority may grant time, ' or extend the. time so g
 (7) The Bengal Municipal Act, 1932 (Bengal Act XV of 1932).
 (8) The Bengal Village Self-Government Act, 1919 (Bengal Act V of 1919). (91 The Bengal Local Self-Government Act of 1885 (Bengal Act III of 1885). (ID) The Bengal (Rural) Primary Education A t, 1921 'Bengal Art VII of 19301.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-bihar-and-west-bengal-transfer-of-territories-act-d796212666-36724e21369f#Provision 3]]
-

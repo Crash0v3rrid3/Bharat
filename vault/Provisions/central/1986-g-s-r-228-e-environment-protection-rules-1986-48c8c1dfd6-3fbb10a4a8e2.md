@@ -11,6 +11,11 @@ Original: [[Statutes/central/1986-g-s-r-228-e-environment-protection-rules-1986-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) These rules may be called the Lead Stabilizer in Polyvinyl Chloride (PVC) Pipes and Fittings Rules, 2021.
+(2) They shall come into force six months after the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Prohibition of use of lead or lead compounds.—(1) Every manufacturer and importer, of thePVC pipes and fittings falling in category A, B and C of the Schedule, shall ensure to comply with the limits of the lead extraction, as specified for the Indian Standards by the Bureau of Indian Standards (BIS) and the same is provided in column (3) of the said Schedule.

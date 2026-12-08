@@ -11,6 +11,11 @@ Original: [[Statutes/central/2016-pension-fund-regulatory-and-development-author
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These regulations may be called the Pension Fund Regulatory and Development Authority (Retirement Adviser) Regulations, 2016.
+(2) They shall come into force on the date of their publication in the Official Gazette. The objective of the regulations is to provide a framework for eligibility, registration process, fees etc. of Retirement Adviser and to define the scope of work and responsibility of the Retirement Adviser to ensure orderly growth of pension sector.
+
 ## Provision 2
 
 2. Definitions.- In this regulation, unless the context otherwise requires,—
@@ -29,13 +34,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Words and expressions used and not defined in these regulations but defined in the Act, shall have the meanings respectively assigned to them in the Act.
 CHAPTER II
 REGISTRATION OF RETIREMENT ADVISERS
+
+## Provision 3
+
 3. Application for grant of certificate.- (1) On and from the commencement of these regulations, any individual, firm or a corporate body or any registered trust or society, acting as a retirement adviser or desirous of acting as such or holding himself or itself out as a retirement adviser by providing or disseminating advice in any manner, either oral or in writing on National Pension System (NPS) or any pension scheme regulated by the Authority, to any potential or existing subscriber, with the object of facilitating opening of new accounts or offering advisory services to existing subscribers, shall obtain a certificate of registration to act as a retirement adviser from the Authority as provided under these regulations:
 (2) An application for grant of certificate of registration shall be made in Form A as specified in the First Schedule to these regulations and shall be accompanied by a non-refundable application fee to be paid in the manner specified in Second Schedule.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 139]]
-- [[Provisions/central/2013-the-pension-fund-regulatory-and-development-authority-act-73cc167136-66ebb9032df4#Provision 3]]
 
 ## Provision 4
 
@@ -47,16 +50,14 @@ REGISTRATION OF RETIREMENT ADVISERS
 (b) Any member of Institute of Chartered Accountants of India, Institute of Company Secretaries of India, Institute of Cost and Works Accountants of India, Institute of Actuaries of India or any other professional body as may be specified by the Authority, who provides retirement advice to his clients, incidental to his professional service;
 (c) Any other entity as may be specified by the Authority.
 Provided that such persons or entities shall comply with the general obligation(s) and responsibilities as specified in these regulations and shall be fully liable for any defaults, as provided under these regulations, notwithstanding that such persons or entities have not obtained or granted any certificate of registration under these regulations:
+
+## Provision 5
+
 5. Furnishing of further information, clarification and personal representation.- (1) The Authority may require the applicant to furnish further information or clarification regarding matters relevant to retirement advisory services for the purpose of consideration of the application filed under sub-regulation (2) of regulation 3.
 (2) The applicant or his authorised representative, if so required, shall appear before the Authority for personal representation in regard to processing and grant of registration or exemption where so applicable.
-6. Consideration of application and eligibility criteria.- For the purpose of the grant of certificate, the Authority shall take into account all matters which are relevant to the grant of certificate of registration and in particular the following, namely, —
-(a) whether the applicant is an individual, a body corporate or a registered partnership firm or society or trust registered under applicable law;
-(b) where the applicant is a body corporate, all the representatives of the applicant who provide retirement advice are appropriately qualified and certified as specified in regulation 7;
-(c) Where the applicant is a proprietary concern, firm, limited liability partnership or trust or society, proprietors or all partners or majority of trustees or members of the society who are engaged in giving retirement advice are qualified and certified as specified in regulation 7;
-(d) whether the applicant has the necessary infrastructure to effectively discharge the activities of a retirement adviser;
-(e) whether the applicant or any person directly or indirectly connected with the applicant has in the past been refused certificate by the Authority in regard to any functions or as an intermediary and if so, the grounds for such refusal;
-(f) whether any disciplinary action or other measures have been taken by the Authority or any other regulatory authority or by a government department or by any entity in the financial sector or by any professional body or institution against any person or entity, either directly or indirectly connected with the applicant under the respective Act, rules or regulations made thereunder in the past five years immediately preceding such application or such person has been convicted by any court for commission of any economic offence or involving moral turpitude in the past five years immediately preceding such application;
-(g) any other criteria that may be notified by the Authority, as may be deemed fit in the interest of subscribers.
+
+## Provision 7
+
 7. Qualification and certification requirement.-
 (a) The individual, proprietor, partners, trustees, members and representatives of a retirement adviser registered under these regulations, offering retirement advice shall possess the minimum qualifications of that being a Graduate in any discipline, at all times, and;
 (b) Individuals and the proprietor, partners, trustees, members and representatives of retirement advisers to ensure that the individuals offering retirement advice shall, at all times, possess a valid certification on retirement planning or retirement advisory services from an Institute accredited by the Authority.
@@ -65,25 +66,46 @@ Provided that such certification shall not be mandatory in the following cases:
 (ii) any Certified Financial Planner (CFP) or Associate Financial Planner (AFP)- Retirement Planning Certification/s, awarded by Financial Planning Standards Board India (FPSB India)
 (iii) any other cases as specified by Authority.
 Provided further that fresh certification or renewal of the existing certificate through completing continuous professional education by the accredited institute must be obtained before expiry of the validity of the existing certificate to ensure continuity in compliance with certification requirements.
+
+## Provision 8
+
 8. Security Deposit.- (i) Retirement Advisers which are body corporate or partnership firm or any registered trust or society, on registration shall provide security deposit in the form of bank deposit or performance guarantee of Rs. one lac to the Authority before commencement of its business. The deposit/ Guarantee shall be valid for a period of six months beyond the original or renewed period of registration so granted. Such security deposit or guarantee shall be issued by a scheduled commercial bank and where any bank is offering services of a retirement adviser, then security deposit shall be issued by another scheduled commercial bank.
 (ii) Retirement Advisers who are individuals or carrying on proprietary concerns, upon registration shall provide security deposit in the form of bank deposit or performance guarantee of Rs. ten thousand to the Authority before commencement of business. The bank deposit/Guarantee shall be valid for a period of six months beyond the original or renewed period of registration period so granted. The registration is liable to be cancelled if such deposit is not received within the time stipulated by the Authority, unless extended.
+
+## Provision 9
+
 9. Grant of certificate of registration.- The Authority on being satisfied that the applicant satisfies and complies with the requirements specified in regulation 6 shall send intimation to the applicant and on receipt of the payment of registration/renewal fees as specified in Second Schedule, shall grant a certificate of registration in Form B as specified under First Schedule, subject to observance of such terms and conditions accompanying such certificate of registration.
+
+## Provision 10
+
 10. Period of validity of certificate.- The certificate of registration granted under regulation 9 shall be valid for a period of three years from the date of its issue.
+
+## Provision 11
+
 11. Renewal of certificate.- (1) Three months before the expiry of the period of validity of the certificate, the retirement adviser may, if he so desires, make an application in Form A for grant of renewal of certificate of registration
 (2) The application for renewal under sub-regulation (1) shall be dealt with in the same manner as if it were an application made under sub-regulation (2) of regulation 3 for grant of certificate.
 Provided however that the Authority may also take into consideration, the performance of the retirement adviser during the original period of certification including the number of new accounts opened.
 (3). In case the application for renewal is not received within the time period stipulated in sub-regulation (1), the Authority may consider the application on receipt of the same along with the late fee as specified by the Authority. No application for renewal shall be accepted beyond a period of one hundred and eighty days from the date of expiry of existing registration.
 (4) An existing Retirement Adviser shall have no special rights or privilege for grant of such renewal by the Authority.
 (5) The Authority may if it deems fit, exempt at the time of renewal, any existing Retirement Adviser from satisfying any of the eligibility conditions, for reasons to be recorded in writing and such exemption may be granted with or without any conditions.
+
+## Provision 12
+
 12. Procedure where registration is refused.- (1) After considering an application made under regulation 3, if the Authority is of the opinion that a certificate should not be granted to the applicant, it may reject the application for reasons to be recorded in writing. The Authority may before rejecting the application give the applicant a reasonable opportunity of curing the deficiencies within a specified time period.
 (2) The decision of the Authority to reject the application shall be communicated to the applicant within thirty days of such decision.
 (3) Where an application for a certificate of renewal is rejected by the Authority, the applicant shall forthwith cease to act as a retirement adviser certified by Authority:
 Provided that nothing contained in this regulation shall affect the liability of the applicant towards the subscribers associated with it, under law.
+
+## Provision 13
+
 13. Conditions of certificate.-The certificate granted under regulation 9 shall, inter alia, be subject to the following conditions:-
 (a) the retirement adviser shall abide by the provisions of the Act and these regulations and features of National Pension System;
 (b) the retirement adviser shall forthwith inform the Authority in writing, if any information or particulars previously submitted to the Authority are found to be false or misleading in any material particulars or if there is any material change in the information already submitted;
 (c) the retirement adviser shall include the words ‘retirement adviser ’ in its name:
 (d) Provided that if the retirement advisory service is being provided by a separately identifiable department or division or a subsidiary, such separately identifiable department or division or subsidiary shall include the words ‘retirement adviser ’ in its name;
+
+## Provision 14
+
 14. Suspension and Cancellation of Certificate of Registration.- The certificate of registration issued to the Retirement Adviser shall be liable to be suspended, withdrawn, revoked or cancelled, as the case may be in the following cases, namely if the Retirement Adviser:
 (a) fails to comply with any of the conditions subject to which the certificate has been granted;
 (b) contravenes any of the provisions of the Pension Fund Regulatory and Development Authority Act, 2013, the regulations made thereunder and such other guidelines or directions issued by the Authority from time to time; or;
@@ -95,13 +117,22 @@ Provided that nothing contained in this regulation shall affect the liability of
 (h) acts in a manner detrimental to or against the interest of the subscriber or against public interest or does not promote orderly growth of National Pension System or violates the features of the said scheme;
 (i) against whom any investigation has been commenced by any agency or authority in relation to activities of fraud or financial impropriety or any orders of restraint, debarment, prohibition or like nature has been passed against it by any regulatory body or by the government or has been convicted for commission of any economic offences or involving moral turpitude by any court of law.
 (j) Any other acts of commission or omission as may be specified by the Authority through notification or circulars or guidelines.
+
+## Provision 15
+
 15. Fees to be charged by the Retirement Adviser.- (1) A Retirement adviser shall provide retirement advice and facilitate on-boarding to National Pension System and assist the subscriber in getting the subsequent services under National Pension System. The fees for retirement advice, on-boarding and subsequent services or transaction may be charged by the Retirement Adviser, subject to the maximum of charges as may be specified by the Authority. The upper ceiling for on-boarding for a prospect under National Pension System shall be Rupees one hundred and twenty only which shall be subject to revision by the Authority from time to time and as may be specified by the Authority through issuance of appropriate circular/guidelines/directions. Payment of on-boarding fee will be chargeable only on completion of the registration process/on-boarding of the subscriber and generation of individual pension account. For any subsequent services, the individual Retirement Adviser shall be entitled to charge upto Rupees. Twenty only per transaction or a maximum of Rupees One Hundred annually which may be subject to revision by the Authority from time to time, as may be specified in that behalf by issuance of appropriate notifications, guidelines, circulars or directions.
 (2) Retirement Adviser which is an individual or a firm or body corporate or any other entity, advising a prospect or subscriber or a group or class of subscribers collectively, may charge advisory fees, subject to any ceiling as may be specified by Authority, through issuance of appropriate notifications,guidelines, circulars or any other directions, if any. The fees in such cases shall be chargeable as per the written agreement between the prospect/subscriber and the Retirement Adviser. Further, a Retirement Adviser shall ensure that fees charged to the prospects/subscribers including the group of subscribers are fair and reasonable and commensurate to the services offered. All fee and charges collected shall be duly acknowledged by the retirement adviser by issuance of appropriate receipts for the service provided.
+
+## Provision 16
+
 16. Recognition of body or body corporate for monitoring of retirement advisers.- (1) The Authority may recognize any body or body corporate for the purpose of monitoring the activities of retirement advisers.
 (2) The Authority may, at the time of grant of recognition to such body or body corporate, delegate administration and supervision of retirement advisers to such body or body corporate on such terms and conditions as may be specified by the Authority.
 (3) The Authority may specify that no person shall act as a retirement adviser unless he or she or it is a member of such a recognized body or body corporate and in such event, provisions of these regulations and byelaws or articles of such body or body corporate shall apply mutatis mutandis to such retirement advisers.
 CHAPTER III
 GENERAL OBLIGATIONS AND RESPONSIBILITIES
+
+## Provision 17
+
 17. General responsibility.-
 (a) A Retirement Adviser shall act in a fiduciary capacity towards his prospects/subscribers and shall disclose all conflicts of interests as and when they arise;
 (b) A Retirement Adviser may have a tie up with the registered Points of Presence for providing services to the prospects. There shall be no restrictions on the number of Points of Presence with whom the Retirement Adviser may enter into such arrangements provided that the interests of the subscribers are not adversely affected.;
@@ -119,6 +150,9 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES
 (n) In case of change in control of firm of the Retirement Adviser, timely intimation shall be given to Authority;
 (o) Retirement Advisers shall furnish to the Authority information and reports as may be specified by the Authority from time to time.
 (p) It shall be the responsibility of the Retirement Adviser to ensure that its representatives and partners, as applicable, comply with the certification and qualification requirements as specified by Authority at all times.
+
+## Provision 18
+
 18. Scope of Work.- A Retirement Adviser shall undertake the following activities:
 (i) Creating awareness of National Pension System and other pension schemes regulated by Authority will be the core responsibility of the Retirement Adviser;
 (ii) To facilitate on-boarding of the prospective subscriber to National Pension System or other pension scheme regulated by Authority;
@@ -132,6 +166,9 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES
 (x) A Retirement Advisor shall be able to appropriately guide and advice the subscriber about the risk and return profiles of the different financial assets and also advise the most suitable ratio of fund allocation in each of the asset classes viz. Equity, Government Securities, Corporate Bonds after duly considering the profile of the prospect and prevailing market conditions, and expected growth in the various parameters of economy and financial markets. A retirement advisor shall not hold out any guarantee for the performance of any asset.
 (xi) Retirement Advisors may create awareness on the fund performance of each pension fund including comparison of the returns of the scheme and investments made by the pension funds, on the basis of information made available or approved by Authority.
 (xii) Retirement Advisors would transmit information and documents to intermediaries in a time bound manner and maintain utmost confidentiality at all times of personal information collected from subscribers and shall not use it for any other activity without the consent of the subscriber.
+
+## Provision 19
+
 19. Risk profiling. - Retirement Adviser shall ensure that,-
 (a) it obtains from the prospects or subscribers, such information as is necessary for the purpose of giving retirement advice, including the following:-
 (i) age;
@@ -153,6 +190,9 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES
 (ii) questionnaire is not structured in a way that it contains misleading questions.
 (e) once the assessment is done, risk profile of the prospect is communicated to the prospect;
 (f) risk assessment is updated periodically on the basis of the information provided by prospects or subscribers.
+
+## Provision 20
+
 20. Disclosures to prospects/subscribers.- (a) A retirement adviser shall disclose to a prospective subscriber, all material information about himself/itself including its business, disciplinary proceedings history, professional qualifications, the terms and conditions on which it offers advisory services, affiliations with other intermediaries and such other information as is necessary to take an informed decision on whether or not to avail his/its services;
 (b) A retirement adviser shall disclose to its prospect, any consideration by way of remuneration or compensation or in any other form whatsoever, received or receivable by it;
 (c) A retirement adviser shall disclose to the prospect any actual or potential conflicts of interest arising from any connection to or association with any intermediaries under National Pension System or any other pension scheme regulated by Authority, including any material information or facts that might compromise its objectivity or independence in the carrying on of retirement advisory services;
@@ -160,6 +200,9 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES
 (e) A retirement adviser shall draw the prospect’s attention to the warnings, disclaimers in documents, advertising materials relating to an investment choice and annuity choice which it is recommending to the prospect/subscriber;
 (f) A retirement adviser shall inform that National Pension System is not a tie-up with other products or offered in combination with other financial products or services provided by the retirement adviser;
 (g) A retirement adviser shall refrain from making any statements which are derogatory or disparages or distorts the image of National Pension System or that of the Authority in any manner.
+
+## Provision 21
+
 21. Maintenance of records.- (a) A Retirement Adviser shall maintain the following records,-
 (i) Know Your Customer records of the prospects or subscriber;
 (ii) Risk profiling sheet as specified in Fourth schedule as amended from time to time, duly filled up and signed by the subscriber Copies of agreements with prospects or subscribers, if any;
@@ -167,9 +210,18 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES
 (iv) Any other documents or records, as may be notified by the Authority.
 (b) The records may be maintained in physical or electronic format in such manner that it can be retrieved whenever required by the Authority or any other person authorised by the Authority.
 (c) A Retirement Adviser, other than an individual Retirement Adviser generating a fees of amount of more than the limit as specified by Authority for retirement advisory services, shall undertake yearly audit in respect of compliance with these regulations from a member of Institute of Chartered Accountants of India. Provided that in case of banks offering services of retirement adviser, the same shall be covered under the scope of its statutory audit.
+
+## Provision 22
+
 22. Appointment of compliance officer.- A Retirement Adviser which is a body corporate or a partnership firm or any registered trust or society shall appoint a compliance officer who shall be responsible for monitoring the compliance by the Retirement Adviser in respect of the requirements of the Act, regulations, notifications, guidelines, instructions issued by the Authority. For individual retirement advisers, compliances shall be the responsibility of such person in whose name the certificate of registration has been granted by the Authority.
+
+## Provision 23
+
 23. Redressal of grievances.- (a) A Retirement Adviser shall redress subscriber grievances promptly.
 (b) A Retirement Adviser shall abide by and be bound by the provisions of the Pension Fund Regulatory and Development Authority (Redressal of Subscriber Grievance) Regulations, 2015 as amended from time to time.
+
+## Provision 24
+
 24. Segregation of execution services.- Retirement Advisers which are banks, Non Banking Finance Companies (NBFCs) and body corporate providing distribution or execution services to their prospects shall keep their retirement advisory services segregated from other activities:
 Provided that such distribution or execution services can only be offered subject to the following:
 (a) The prospect shall not be under any obligation to avail the distribution or execution services offered by the Retirement Adviser.
@@ -184,20 +236,35 @@ INSPECTION
 (c) to ascertain whether the provisions of the Act and these regulations are being complied with by the retirement adviser;
 (d) to inspect into the affairs of a retirement adviser, in the interest of the pension sector or in the interest of subscribers.
 (2) In respect of banks offering services of retirement adviser, without prejudice to the powers of inspection as contained under sub-regulation(1), the Authority may request the Reserve Bank of India to exercise such powers, as may be required.
+
+## Provision 26
+
 26. Notice before inspection.- (1) Before ordering an inspection under regulation 25, the Authority shall give not less than ten days notice to the retirement adviser.
 (2) Notwithstanding anything contained in sub-regulation (1), where the Authority is satisfied that in the interest of the subscribers no such notice should be given, it may by an order in writing direct that the inspection of the affairs of the retirement adviser be taken up without such notice.
 (3) During the course of an inspection, the retirement adviser against whom the inspection is being carried out shall be bound to discharge its obligations as provided in regulation 25.
+
+## Provision 27
+
 27. Obligation of retirement adviser on inspection.- (1) It shall be the duty of every retirement adviser in respect of whom an inspection has been ordered under the regulation 25 and any other associate person who is in possession of relevant information pertaining to conduct and affairs of such retirement adviser, including representative of retirement adviser, if any, to produce to the inspecting authority such books, accounts and other documents in his custody or control and furnish him with such statements and information as the inspecting authority may require for the purposes of inspection.
 (2) It shall be the duty of every retirement adviser and any other associate person who is in possession of relevant information pertaining to conduct and affairs of the retirement adviser to give to the inspecting authority all such assistance and shall extend all such co-operation as may be required in connection with the inspection and shall furnish such information as sought by the inspecting authority in connection with the inspection.
 (3) The inspecting authority shall, for the purposes of inspection, have power to examine on oath and record the statement of any employees, directors, partners or person responsible for or connected with the activities of retirement adviser or any other associate person having relevant information pertaining to such retirement adviser.
 (4) The inspecting authority shall, for the purposes of inspection, have power to obtain authenticated copies of documents, books, accounts of retirement adviser, from any person having control or custody of such documents, books or accounts.
+
+## Provision 28
+
 28. Submission of report to the Authority.- The inspecting authority shall, as soon as possible, on completion of the inspection submit an inspection report to the Authority: Provided that if directed to do so by the Authority, the inspecting authority may submit an interim report.
+
+## Provision 29
+
 29. Action on the inspection report.-The Authority may after consideration of the inspection report and after giving reasonable opportunity of hearing to the retirement adviser(s) or its authorized representatives, issue such directions as it deems fit for the orderly growth of National Pension System or the subscribers including,-
 (a) requiring a retirement adviser not to provide retirement advice for a particular period;
 (b) requiring the retirement adviser to refund any money collected as fees, charges or otherwise to the concerned subscribers along with the requisite interest and compensation which may be prescribed by the Authority. In case of any loss caused to the subscriber(s) by an act of commission or omission on the part of Retirement Adviser, the Authority may invoke the Performance Guarantee submitted by the Retirement Adviser and Retirement Adviser may have to compensate the subscriber(s) in addition to Authority initiating penal action keeping in mind the extent of violation and level of violation as per the provisions of the Pension Fund Regulatory and Development Authority Act, 2013 and the applicable regulations.
 (c) prohibiting the retirement adviser from operating as a Retirement adviser for such period as may be specified.
 CHAPTER V
 SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
+
+## Provision 30
+
 30. Cancellation or suspension of certificate of registration.-(1) Without prejudice to any other action which may be taken by the Authority, the certificate of a registration granted to a Retirement Adviser is liable to be suspended, cancelled or withdrawn upon happening any of the following events, namely:-
 (a) fails to comply with any of the terms and conditions subject to which a certificate of Registration has been granted to it;
 (b) contravenes any of the provisions of the Act or the rules or the regulations made or guidelines, notifications, directions, instructions or circulars issued by the Authority thereunder;
@@ -224,12 +291,21 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 (2) The Authority may without prejudice to the powers under sub-regulation (1) instead of cancelling or suspending or withdrawing the certificate of registration, direct for varying or modifying the terms and conditions of the certificate of registration, as it may deem fit or pass any other order, as may be deemed beneficial in the interest of the subscribers, for reason to be recorded in writing.
 (3) No order of cancellation, termination or suspension of registration shall be made unless the person concerned has been given a reasonable opportunity of being heard under an inquiry conducted as per the Regulations.
 (4) Persons or entities who are permitted to carry on the activities pertaining to retirement adviser under Regulation 4, without having obtained a certificate of registration or in whose case such certificate is not required, may also be liable to such actions, including being debarred, prohibited or suspended from offering services as such retirement adviser.
+
+## Provision 31
+
 31. Effect of suspension or cancellation or withdrawal of certificate of registration.- (1) On and from the date of suspension or cancellation of the certificate of registration, the retirement adviser shall-
 (a) cease to transact fresh business under the National Pension System or other pension schemes, as the case may be;(b) take such action in respect of the assets, records, documents or information that may be in the custody or control of the retirement adviser, within the time limit and in the manner as may be required under the relevant regulations or as may be directed by the Authority;
 (c) transfer at its own cost the assets, records, documents or information that are in its custody or control to another retirement adviser in the form and manner as may be directed by the Authority; It shall also ensure that the transfer of all the relevant documents, record or information is made in accordance with the directions issued by the Authority. Any form of non-support or non-cooperation or obstructions from the retirement adviser shall render the retirement adviser liable for imposition of penalty;
 (f) the retirement adviser shall be subject to the directions of the Authority until all such transfers or actions are completed or until, the certificate of registration remains suspended.
+
+## Provision 32
+
 32. Appointment of designated authority.- (1)Where it appears to the designated member that any retirement adviser which has been granted certificate of registration under the Act, these regulations or any other concerned person has committed any default of the nature specified in regulation 32, he may appoint an officer not below the rank of a Chief General Manager, or any other officer of an equivalent rank as a designated authority.
 (2) No officer who has conducted investigation or inspection in respect of the alleged violation shall be appointed as a designated authority.
+
+## Provision 33
+
 33. Issuance of notice.- (1) The designated authority shall, if it finds reasonable grounds to do so, issue a notice to the retirement adviser or any other concerned person requiring it to show cause as to why the certificate of registration granted to it, should not be suspended or cancelled or why any other action provided herein should not be taken.
 (2) Every notice under sub-regulation (1) shall specify the contravention alleged to have been committed by the noticee indicating the provisions of the Act, regulations, directions or circulars in respect of which the contravention is alleged to have taken place.
 (3) There shall be annexed to the notice issued under sub-regulation (1) copies of documents relied on in making of the imputations and extracts of relevant portions of documents, reports containing the findings arrived at in an investigation or inspection, if any, carried out.
@@ -240,6 +316,9 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 34. Reply by noticee. –(1 The noticee shall submit to the designated authority its written representation within the period specified in the notice along with documentary evidence, if any, in support thereof:
 Provided that the designated authority may extend the time specified in the notice for sufficient grounds shown bythe noticee and after recording reasons of extension in writing.
 (2) If the noticee does not reply to the show-cause notice, within the time granted for the purpose, the designated authority may proceed with the matter exparte recording the reasons for doing so and make recommendation as the case may be on the basis of material facts available before him.
+
+## Provision 35
+
 35. Action in case of default.-After considering the representations, if any, of the noticee, the facts and circumstances of the case and applicable provisions of the Act, regulations, directions, guidelines, notifications or circulars issued or administered by the Authority, the designated authority shall submit a report, where the facts so warrant, recommending,-
 (a) suspension of certificate of registration for a specified period;
 (b) cancellation of certificate of registration;
@@ -247,12 +326,24 @@ Provided that the designated authority may extend the time specified in the noti
 (d) debarring the principal officer of the noticee from being employed or associated with any registered intermediary, for the period as may be specified;
 (e) imposition of any other condition, restrictions or compliances as may be deemed necessary upon the noticee or its principal officer or other officers or any other person concerned with it;
 (f) warning the noticee.
+
+## Provision 36
+
 36. Procedure for action on recommendation.- (1)On receipt of the report recommending measures from the designated authority, the designated member shall consider the same and issue a show-cause notice to the noticee enclosing a copy of the report submitted by the designated authority calling upon the noticee to submit its written representation as to why the action, including passing of appropriate direction, should not be taken.
 (2) The noticee may, within twenty-one days of receipt of the notice send a reply to the designated member who may pass appropriate order after considering the reply, if any received from the noticee and providing the person with an opportunity of being heard, as expeditiously as possible and endeavor shall be made to pass the order within one hundred and twenty days from the date of receipt of reply of the notice or hearing.
 (3) The designated member may pass a common order in respect of a number of noticees where the subject matter in question is substantially the same or similar in nature.
+
+## Provision 37
+
 37. Intimation of order.- (1)Every report made by a designated authority and every order passed by the designated member under these regulations shall be dated and signed.
 (2) A copy of the order passed under these regulations shall be sent to the retirement adviser or any person concerned with it and also placed on the website of the Authority.
+
+## Provision 38
+
 38. Penalty and adjudication.-The imposition of penalty, if any, on the retirement adviser or any person concerned shall be in accordance with the provisions of the Act and the Pension Fund Regulatory and Development Authority(Procedure for Inquiry by Adjudicating Officer) Regulations, 2015.
+
+## Provision 39
+
 39. Appeals to Securities Appellate Tribunal.-The retirement adviser or any person concerned, aggrieved by an order under these regulations, may prefer an appeal to the Securities Appellate Tribunal, against such order in accordance with the provisions of sub-section (1) of section 36 of the Act.
 Explanation.- For the purposes of this Chapter, the expression,-
 (a) “designated authority” means an officer of the Authority appointed under sub-regulation (1) of regulation 32;
@@ -260,7 +351,13 @@ Explanation.- For the purposes of this Chapter, the expression,-
 (c) “noticee” means the person to whom a notice has been issued under this Chapter.
 CHAPTER VI
 MISCELLANEOUS
+
+## Provision 40
+
 40. Power of the Authority to issue clarifications etc. -In order to remove any difficulties in the application or interpretation of these regulations, or for any other matter the Authority shall have the power to issue clarifications and guidelines in the form of notes or circulars which shall be binding on the retirement adviser or any person connected with it.
+
+## Provision 41
+
 41. Power of the Authority over entity recognized under regulation 16.- The Authority shall have the right to alter, modify and overrule any decision, action taken by the body or body corporate recognized under regulation 16
 
 ## Provision 42
@@ -321,30 +418,4 @@ INSTRUCTIONS
 5. EXECUTION SERVICES
 1. If the applicant is a body corporate, to explicitly mention whether the applicant proposes to offer distribution or execution services to its subscribers.
 2. If yes, the applicant has to provide a declaration that the services are being offered through a subsidiary or separately identifiable department or division.
-6. OTHER INFORMATION/DECLARATIONS/ REGULATORY ACTIONS.-
-(a) Details of all settled and pending disputes in the last 5 years.
-(b) Whether any previous application for grant of certificate made by any person directly or indirectly connected with the applicant has been rejected by the Authority; If yes, provide details of the same.
-(c) Whether any disciplinary action or orders of restraint, debarment or prohibition of any orders of such like nature has been taken by the Authority or any other regulatory authority or government against any person directly or indirectly connected with the applicant under the Act or the regulations made there under in the last 5 years immediately preceding the date of application. If yes, provide details of such action.
-(d) Whether the applicant/directors/promoters/ partners have been convicted/ indicted/involved in any economic offence or involving moral turpitude in the last 5 years immediately preceding the date of application. If yes, provide details of the same.
-(e) A credit report/ score from CIBIL for the applicant. (For applicants other than financial institutions & banking companies)
-(f) Declaration that the applicant, its representatives and partners, if any, are fit and proper persons based on the criteria as specified by Pension Fund Regulatory and Development Authority (Retirement Adviser) Regulations, 2016;
-(g) Declaration that the applicant shall not obtain any consideration by way of remuneration or compensation or any other form whatsoever, from any person other than the subscriber being advised, in respect of the underlying products or securities for which advice is provided to the subscriber.
-(h) Any other information considered relevant to the nature of services to be rendered by the applicant.
-7. DECLARATION STATEMENT I/We hereby agree and declare that the information supplied in the application, including the attachment sheets, is complete and true. AND I/ we further agree that, I/we shall notify the Authority immediately of any change in the information provided in the application.I/ We further agree that I/ we shall comply with, and be bound by the Pension Fund Regulatory and Development Authority Act, 2013 and the rules and regulations made thereunder including the Pension Fund Regulatory and Development Authority (Retirement Advisers) Regulations, 2016, and any guidelines/circulars/notifications/directions and instructions as may be issued by the Authority from time to time. I/ We further agree that as a condition of registration, I/ we shall abide by such operational instructions/directives as may be issued by the Authority from time to time. For and on behalf of (Name of the applicant) Authorized signatory/ Applicant (Signature) (Date and Place) FORM B Pension Fund Regulatory and Development Authority (Retirement Adviser) Regulations, 2016 See regulation 9 Certificate of registration as Retirement Adviser. In exercise of the powers conferred by sub-section 3 of section 27 of the Pension Fund Regulatory and Development authority Act, 2013 (23 of 2013), read with the regulations made there under, the Authority hereby grants a certificate of registration to _______________________________ act as a retirement adviser subject to the conditions specified hereunder and in the Act and in the regulations made thereunder II. The Registration Number of the retirement adviser is _____________ and shall remain valid until................ Date: Place: New Delhi For and on behalf of Pension Fund Regulatory and Development Authority
-SECOND SCHEDULE Pension Fund Regulatory and Development Authority (Retirement Adviser) Regulations, 2016 Regulation 9 FEES
-1. Every individual applicant shall pay non-refundable application fees of five hundred rupees and every applicant other than individuals shall pay non-refundable application fees of five thousand rupees, along with the application for grant or renewal of certificate of registration.
-2. Applicants which are individuals shall pay a sum of one thousand rupees as registration/ renewal fee at the time of grant or renewal of certificate by the Authority. 3 Applicants which are firms/body corporate/ registered trust /society shall pay a sum of ten thousand rupees as registration/ renewal fee at the time of grant or renewal of certificate by the Authority.
-4. The fee referred to in paragraph 2 and 3 shall be paid by the applicant within fifteen days from the date of receipt of intimation from the Authority by a demand draft in favour of 'PENSION FUND REGULATORY AND DEVELOPMENT AUTHORITY' payable at New Delhi. or as specified by the Authority from time to time.
-5. The quantum of fee under this schedule may be revised by the Authority from time to time by issuing appropriate circulars, directions or notifications. The Applicant shall be required to pay the applicable fee as notified by the authority.
-THIRD SCHEDULE Pension Fund Regulatory and Development Authority (Retirement Adviser) Regulations, 2016 See sub-regulation (14) of regulation 15
-CODE OF CONDUCT FOR RETIREMENT ADVISER
-1. Honesty and fairness A retirement adviser shall act with integrity, honesty, fairness and in the best interests of its subscribers and for orderly growth of National Pension System and pension sector at all times..
-2. Diligence A retirement adviser shall act with due skill, care and diligence in the best interest of the subscribers and shall ensure that its advice is offered after thorough analysis and taking into account available alternatives.
-3. Capabilities A retirement adviser shall have and employ effectively appropriate resources and procedures which are needed for the efficient performance of its business activities.
-4. Information about prospects/subscribers A retirement adviser shall seek from its prospects or subscribers, information about their financial situation, investment experience and retirement objectives relevant to the services to be provided and maintain confidentiality of such information.
-5. Information to its subscribers A retirement adviser shall make adequate disclosures of relevant material information while dealing with its prospects or subscribers.
-6. Fair and reasonable charges A retirement adviser advising a prospect may charge fees, subject to any ceiling as may be specified by the Authority, if any. The retirement adviser shall ensure that the fee charged to the subscribers is fair and reasonable.
-7. Conflicts of interest A retirement adviser shall try to avoid conflicts of interest as far as possible and when they cannot be avoided, it shall ensure that appropriate disclosures are made to the prospects and that the prospects are fairly treated.
-8. Compliance A retirement adviser including its representative(s) shall comply with all regulatory requirements applicable to the conduct of its business activities so as to promote the best interests of subscribers and maintain integrity in its dealings..
-9. Responsibility of senior management The senior management of a body corporate which is registered as retirement adviser shall bear the primary responsibility for ensuring the maintenance of appropriate standards of conduct and adherence to proper procedures by the body corporate. A retirement adviser shall place the interest of the subscriber over his self interest in conducting his activities under the National Pension System A retirement adviser shall refrain from making any derogatory, disparaging remarks or statements against the National Pension system or the Authority or other intermediaries. Fourth Schedule Approx. Monthly Expenditure per month (in Rs.) Rent _____ Food ______ Education ______ Health________ EMIs ____ Miscl.______ Monthly Investment Details (In Rs.) MFs/SIPs ______Bank Deposit/ FD/ RD_______ Shares/ Equity/ Bonds/ Debentures _____ Asset Details (value in Lakh) House _____ Car _______ Land ____ Gold, Jewellery, Bank Deposits etc. _____ Liabiilty Details (value in Lakh) House _____ Car _______ Personal Loan ___ Education Loan_____ Miscl. _______ Individual Risk Profiling On a scale of 1 to 5 kindly rate the following statements 1- Strongly Disagree; 2- Disagree; 3- No strong opinion/ Neutral view; 4- Agree; 5- Strongly Agree a. For investments I follow the dictum" Be Safe than Sorry" 1 2 3 4 5 „„ b. I find investment and other financial matters easy to understand. 1 2 3 4 5 c. My retirement savings would be enough to take care of post retiral expenses. 1 2 3 4 5 d. Investments in equity are safe. 1 2 3 4 5 e. I am concerned by the uncertaininty of the stock market. 1 2 3 4 5 f. Investments in Government Securities are safe 1 2 3 4 5 „g. I prefer the safety of keeping my money in the bank. 1 2 3 4 5 h. Risk and Return go hand in hand. 1 2 3 4 5 i. Inflation is going to be high in future. 1 2 3 4 5 j. High inflation is going to eat into my retirement savings. 1 2 3 4 5 k. I would need to supplement my retirement income by working post my reitirement. 1 2 3 4 5 l. Investments in Corporate Bonds are safe. 1 2 3 4 5 m. I generally look at the safest investments, even if it means less returns 1 2 3 4 5 „n. I associate the word ‘risk’ with the idea of ‘opportunity’. 1 2 3 4 5 Decleration: I hereby declare that I have willingly provided the abovementioned information to the Retirement Adviser. However, the said information is confidential and for the purpose of estimating the Individual Investment Risk Profile only. It should not be utilized for any other purpose or study without my express permission and/or consent. Signature Signature & Stamp Subscriber Retirement Adviser and Published by the Controller of Publications, Delhi-110054.
 

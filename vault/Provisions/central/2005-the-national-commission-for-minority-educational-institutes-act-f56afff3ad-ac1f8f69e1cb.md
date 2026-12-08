@@ -38,11 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE NATIONAL COMMISSION FOR MINORITY EDUCATIONAL INSTITUTIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 2]]
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of National Commission for Minority Educational Institutions.—(1) The Central Government shall, by notification in the Official Gazette, constitute a body to be known as the National Commission for Minority Educational Institutions to exercise the powers conferred on, and to perform the functions assigned to, it under this Act.

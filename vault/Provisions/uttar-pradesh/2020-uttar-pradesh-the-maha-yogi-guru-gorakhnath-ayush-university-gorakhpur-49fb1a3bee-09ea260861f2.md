@@ -338,10 +338,6 @@ NON-TEACHING STAFF OF THE UNIVERSITY
 CHAPTER-VIII
 STATUTES, ORDINANCES AND REGULATIONS
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 38
 
 38. Statutes.Subject to the provisions of this Act, the Statutes may provide for any matter Statutes relating to the University and shall, in particular, provide for:—

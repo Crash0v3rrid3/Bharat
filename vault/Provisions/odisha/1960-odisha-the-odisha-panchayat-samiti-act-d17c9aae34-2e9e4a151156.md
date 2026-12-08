@@ -102,6 +102,9 @@ Provided that the Chairman or Vice-Chairman, as the case may be, against whom a 
 Provided that for the purpose of completing the 'r' elections to a Samiti which has been d issolved, the Governruent may from time to time, extend the time fixed by them under this sub-section for its reconstitution.
 (2) Before publishing ' notification -.under sub-section ( I ) the Government shall communicate to the * ~amirith e grounds on which they propose to do so, fa a reasonable period for the Samiti to I " show cause against the proposal, and consider the cxphnations and objections, if any, of such ' Samitj. "
 (3) Upon the publication of such a no%ification all the members of the I( * Samiti including its Chaimaa shall forthGith be deemed to have vacated their ofices as such add fresh elations shall be held in the prescribed manner. ( ) During anyinterv$l bbefiveen the. dissolution a and the mnstihtion of simitid inct&a I ' under sub-section (;l.),'allo r-a ny of the powers and duties of the ' '* Samiti and its-c hsiman $ibe-' ' exercised and dischirged as far as..,&ay. + -. I I;. 158 THS O R ~ S SPAA NCHAYASTA MITAIC T, 1959 Or.A c( 7 be and "to such extent as the Government may determine by such person- or persms as they may appoint in that 'beblf. (6j For all or any of the reasons specified,i n sub-section ( I ) the Government may, by notification published in the prescribed manner instead of dis-solvi~g a =* Samiti and reconstituting it, ' supersede it for any period which they may deem fit. Thereupon the relevent. provisions of section shall, muralis ~nurundis apply..
+
+## Provision 42
+
 42. ( ) If, 'after the fresh dection held, uqder , 4 f~ S-U'si~onI. the last preceding section, the s* Samiti continues to be incompetent to perform or abuse.its powers, for all or,any of the reasons specsed in sub-section. - ( ) of section the Government may, by notification f ublished in the prescribed 'manner,. supersede it or a spedied p.eriod.
 (2) Before publishing a notification under sub-section. (I), the Government shall follow the procedure laid dqwn in subsection f ) of section t. '.* ( ) The supersessi6n of a SamitiiJ shall,. if no other date and t h e are fixed in the said noti-fication, take effect from. thk date of publication thereof and thereub o n all the members of, the -, ' be f d '* e e S m a e m d i ' t t i o h in a c v l e u va ' c g a t i i t d s - t C he h i a r ir o m ffi a -s n - s. h all:... - forthwith
 (4)_Onorbefore.the,:exp~y:of~e~periodof.ithe.. .' supersession notzed.-;u nder. jsub-section ( I ) the ,, % Gov&nment m y, by notificationDp.u blished m prescribed m a m r and-f'o r reasbns to be stated t h e ~ e in post& "h e the reconstitution-o f the '( '* S a d - for suc further period as they may deem fit, ' -
@@ -221,4 +224,9 @@ TABLEO F CONTENTS *THE ORISSA PANCHAYAT SAMlTl (AMENDMENT) ACT, 2003 Received It
 ## Provision 2
 
 2. Amendmen orissa A d of seclion 18. 7 01 1960.—In section 18 of the Orissa Panchayat Samiti Act, 1959 (hereinafter referred to as the principal Act), after sub-section (4), Ihe following sub-section shall be inserted. namely:-"(5) Every member of Ihe Zilla Parishad as specified in clause (a) of sub-section ( I ) of section 6 of the Orissa Zilla Parishad Act, 1991, representing constituency within the area of any Samiti, shall have right lo speak in. and otherwise lake part in Ihe proceedings of, all Ihe meetings of Ihe Samiti. except meetings convened under section 46-8 of this Acl.".
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-orissa/7425e1d4775d8982-0b9a494ab949]]
+- [[Additional Documents/legislation/state-odisha/54ff8e988f5f1c04-ebe033d7c655]]
 

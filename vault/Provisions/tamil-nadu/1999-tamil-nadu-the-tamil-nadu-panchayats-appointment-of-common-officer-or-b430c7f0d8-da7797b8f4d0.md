@@ -1,0 +1,40 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1999-tamil-nadu-the-tamil-nadu-panchayats-appointment-of-common-officer-or:da7797b8f4d0"
+source_text_sha256: "da7797b8f4d020dfe719ee6738ef01de936ce8fc27a3aa2af07793de90314951"
+---
+
+# The Tamil Nadu Panchayats(Appointment of Common Officer or Servant for Two or more Village Panchayats ) Rules, 1999.
+
+Original: [[Statutes/tamil-nadu/1999-tamil-nadu-the-tamil-nadu-panchayats-appointment-of-common-officer-or-b430c7f0d8-da7797b8f4d0]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1. Short title.- These Rules may be called the Tamil Nadu Village Panchayats ( Appointment of Common Officer or Servant for two or more Village Panchayats) Rules, 1999.
+
+## Provision 2
+
+2. Definition.- In these Rules unless the context otherwise requires, “Act” means the Tamil Nadu Panchayats Act, 1994 (Tamil Nadu Act 21 of 1994).
+
+## Provision 3
+
+3. Power of the Inspector to appoint Common Officer or Servant for two or more Village Panchayats.- The Inspector may, when necessary, require two or more Village Panchayats to appoint the same Officer or Servant to exercise or discharge any powers or duties of a similar nature for both or all of them.
+Provided that the Inspector shall consult the officer not below the rank of a Deputy Director of Public Health in respect of appointment in the public health establishment.
+
+## Provision 4
+
+4. Salary and allowances payable to the Officer or Servant.- The Village Panchayat concerned shall meet the salary and allowances payable to such Officer or Servant together with contributions payable towards his leave salary or Provident Fund in such proportion and in such manner as may be laid down by the Inspector with reference to the income of the Village Panchayats, the out turn of work of such Officer or Servant or any other data which the Inspector may consider suitable for the purpose.
+
+## Provision 5
+
+5. Power to punish the Officer or Servant.- The Inspector shall specify the Executive Authority of one of the Village Panchayats concerned for the purpose of exercising the powers referred to in Section 106 of the Act.
+
+## Provision 6
+
+6. Power of the Inspector.- If any of the Village Panchayats concerned is not satisfied with the exercise of the powers referred to in Rule 5 by the Executive Authority specified under the Rule, the Panchayat first mentioned may refer the matter to the Inspector whose decision on such reference shall be final.
+RAMESH CHANDRA PANDA
+SECRETARY TO GOVERNMENT
+

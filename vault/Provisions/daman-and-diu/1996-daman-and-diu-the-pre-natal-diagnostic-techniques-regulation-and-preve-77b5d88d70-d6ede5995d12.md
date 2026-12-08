@@ -14,18 +14,32 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 13
 
 13. Intimation of changes in employees, place or equipment. – Every Genetic Counselling Centre, Ge-netic Laboratory, Genetic Clinic, Ultrasound Clinic and Imaging Centre shall intimate every change of employee, place, address and equipment installed, to the Appropriate Authority within a period of thirty days of such change.
+
+## Provision 14
+
 14. Conditions for analysis or test and pre-natal diagnostic procedures.-
 1. No Genetic Laboratory shall accept for analysis or test any sample, unless referred to it by a Genetic Clinic.
 2. Every pre-natal diagnostic procedure shall invariably be immediately preceded by locating the foetus and placenta through ultrasonography, and the pre-natal diagnostic procedure shall be done under direct ultrasonographic monitoring so as to prevent any damage to the foetus and placenta.
-15. Meetings of the Advisory Committees.- The intervening period between any two meetings of Ad-visory Committees constituted under sub-section (5) of Section 17 to advise the Appropriate Au-thority shall not exceed sixty days.
+
+## Provision 16
+
 16. Allowances to members of the Central Supervisory Board.-
 1. The ex-officio members, and other Central and State Government officers appointed to the Board will be entitled to Travelling Allowance and Daily Allowance for attending the meetings of the Board as per the Travelling Allowance rules applicable to them.
 2. The non-official members appointed to, and Members of Parliament elected to the Board will be entitled to Travelling Allowance and Daily Allowance for attending the meetings of the Board as admissible to non-official and Members of Parliament as the case may be, under the Travelling Allowances rules of the Central Government.
+
+## Provision 17
+
 17. Public Information.-
 1. Every Genetic Counselling Centre, Genetic Laboratory, Genetic Clinic, Ultrasound Clinic and Imaging Centre shall prominently display on its premises a notice in English and in the local language or languages for the information of the public, to effect that disclosure of the sex of the foetus is prohibited under law.
 2. At least one copy each of the Act and these rules shall be available on the premises of every Genetic Counselling Centre, Genetic Laboratory, Genetic Clinic, Ultrasound Clinic and Imaging Centre, and shall be made available to the clientele on demand for perusal.
 3. The Appropriate Authority, the Central Government, the State Government, and the Govern-ment/Administration of the Union Territory may publish periodically lists of registered Genetic Counselling Centres, Genetic Laboratories, Genetic Clinics, Ultrasound Clinics and Imaging Cen-tres and findings from the reports and other information in their possession, for the information of the public and for use by the experts in the field.
+
+## Provision 18
+
 18. Code of Conduct to be observed by persons working at Genetic Counselling Centres, Genetic Labo-ratories, Genetic Clinics, Ultrasound Clinics, Imaging Centres etc.- All persons including the owner, employee or any other person associated with Genetic Counselling Centres, Genetic Laboratories, Ge-netic Clinics, Ultrasound Clinics, Imaging Centres registered under the Act/these Rules shall-i. not conduct or associate with, or help in carrying out detection or disclosure of sex of foetus in any manner; ii. not employ or cause to be employed any person not possessing qualifications necessary for carry-ing out pre-natal diagnostic techniques/procedures and tests including ultrasonography; iii. not conduct or cause to be conducted or aid in conducting by himself or through any other person any techniques or procedure for selection of sex before or after conception or for detection of sex of foetus except for the purposes specified in sub-section (2) of section 4 of the Act; iv. not conduct or cause to be conducted or aid in conducting by himself or through any other person any techniques or test or procedure under the Act at a place other than a place registered under the Act/the Rules; v. ensure that no provision of the Act and these Rules are violated in any manner; vi. ensure that the person conducting any techniques, test or procedure leading to detection of sex of foetus for purposes not covered under section 4(2) of the Act or selection of sex before or after conception, is informed that such procedures lead to violation of the Act and the Rules which are punishable offences; vii. help the law enforcing agencies in bringing to book the violators of the provisions of the Act and the Rules; viii. display his/her name and designation prominently on the dress worn by him/her; ix. write his/her name and designation in full under his/her signature; x. on no account conduct or allow/cause to be conducted female foeticide; xi. not commit any other act of professional misconduct.
+
+## Provision 19
+
 19. Appeals.-
 1. Anybody aggrieved by the decision of the Appropriate Authority at sub-district level may ap-peal to the Appropriate Authority at district level within 30 days of the order of the sub-district level Appropriate Authority.
 2. Anybody aggrieved by the decision of the Appropriate Authority at district level may appeal to the Appropriate Authority at State/UT level within 30 days of the order of the District level Appropriate Authority.
@@ -178,50 +192,6 @@ FORM FOR MAINTENANCE OF RECORDS IN CASE OF A PREGNANT WOMAN BY GENETIC CLINIC/UL
 (v) Cordocentesis
 (vi) Any other (specify)
 
-## Provision 12
-
-12. Any complication of procedure – please specify
-13. Laboratory tests recommended
-(i) Chromosomal studies
-(ii) Biochemical studies
-(iii) Molecular studies
-(iv) Pre-implantation gender diagnosis
-14. Result of
-(a) pre-natal diagnostic procedure (give details)
-(b) Ultrasonography (specify abnormality detected, if any). Normal/Abnormal
-15. Date(s) on which procedures carried out.
-16. Date on which consent obtained. (In case of invasive)
-17. The result of pre-natal diagnostic procedure were conveyed to ……..on….
-18. Was MTP advised/conducted?
-19. Date on which MTP carried out. Name, Signature and Registration number of the Gynaecologist/Radiologist/Director of the Clinic Date: Place
-DECLARATION OF PREGNANT WOMAN I, Ms.____________________________________________ (name of the pregnant woman) declare that by undergoing ultrasonography/image scanning etc. I do not want to know the sex of my foetus. Signature/Thump impression of pregnant woman
-3. Strike out whichever is not applicable or not necessary DECLARATION OF DOCTOR/PERSON CONDUCTING ULTRASONOGRAPHY/IMAGE SCANNING I, ________________________________________________________ (name of the person conducting ultrasonog-raphy/image scanning) declare that while conducting ultrasonography/image scanning on Ms._____________________________________________ (name of the pregnant woman), I have neither de-tected nor disclosed the sex of her foetus to anybody in any manner. Name and signature of the person conducting ultrasonography/image scanning/Director or owner of genetic clinic/ultrasound clinic/imaging centre. Important Note: i. Ultrasound is not indicated/advised/performed to determine the sex of foetus except for diagnosis of sex-linked diseases such as Duchenne Muscular Dystrophy, Haemophilia A & B etc. ii. During pregnancy Ultrasonography should only be performed when indicated. The following is the representative list of indications for ultrasound during pregnancy.
-1. To diagnose intra-uterine and/or ectopic pregnancy and confirm viability.
-2. Estimation of gestational age (dating).
-3. Detection of number of foetuses and their chorionicity.
-4. Suspected pregnancy with IUCD in-situ or suspected pregnancy following contraceptive fail-ure/MTP failure.
-5. Vaginal bleeding/leaking.
-6. Follow-up of cases of abortion.
-7. Assessment of cervical canal and diameter of internalos.
-8. Discrepancy between uterine size and period of amenorrhoea.
-9. Any suspected adenexal or uterine pathology/abnormality.
-10. Detection of chromosomal abnormalities, foetal structural defects and other abnormalities and their follow-up.
-11. To evaluate foetal presentation and position.
-12. Assessment of liquor amnii.
-13. Pre-term labour/pre-term premature rupture of membranes.
-14. Evaluation of placental position, thickness, grading and abnormalities (placenta praevia, retroplacental haemorrhage, abnormal adherence etc.).
-
-## Provision 15
-
-15. Evaluation of umbilical cord – presentation, insertion, nuchal encirclement, number of vessels and presence of true knot.
-16. Evaluation of previous Caesarean Section scars.
-17. Evaluation of foetal growth parameters, foetal weight and foetal well being.
-18. Colour flow mapping and duplex Doppler studies.
-19. Ultrasound guided procedures such as medical termination of pregnancy, external cephalic version etc. and their follow-up.
-20. Adjunct to diagnostic and therapeutic invasive interventions such as chorionic villus sampling (CVS), amniocenteses, foetal blood sampling, foetal skin biopsy, amnio-infusion, intrauterine infusion, placement of shunts etc.
-21. Observation of intra-partum events.
-22. Medical/surgical conditions complicating pregnancy.
-
 ## Provision 23
 
 23. Research/scientific studies in recognised institutions. Person conducting ultrasonography on a pregnant woman shall keep complete record thereof in the clinic/center in Form – F and any deficiency found therein shall amount to contravention of provisions of section 5 or section 6 of the Act, unless contrary is proved by the person conducting such ultrasonography. FORM G See Rule 10
@@ -247,9 +217,9 @@ REJECTION OF REGISTRATION UNDER THE PRE-NATAL DIAGNOSTIC TECHNIQUES (REGULATION 
 (g) Every folio (i.e. 2 pages) of the Register shall be authenticated by signature of the Appropriate Authority with date, and every subsequent entry shall also be similarly authenticated.
 APPENDIX-III
 THE PRE-NATAL DIAGNOSTIC TECHNIQUES (REGULATION AND PREVENTION OF MISUSE) (ADVISORY COMMITTEE) RULES, 1996 G.S.R. 540 (E), dated 26th November, 1996- In exercise of the powers conferred by Sec.32 of the Pre-natal Diagnostic Techniques (Regulation and Prevention of Misuse) Act, 1994 (57 of 1994), the Central Government hereby makes the following rules, namely:-
-1. Short title and commencement.-
-1. These rules may be called the Pre-natal Diagnostic Techniques (Regulation and Prevention of Misuse) (Advisory Committees) Rules, 1996.
-2. They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definitions.- In these rules, unless the context otherwise requires:-
 (a) “Act” means the Pre-Natal Diagnostic Techniques (Regulation and Pre-vention of Misuse) Act, 1994 (57 of 1994);
 (b) “Advisory Committee” means an Advisory Committee constituted under sub-section (5) of Section 17 of the Act;
@@ -275,27 +245,4 @@ Provided that any person holding office as a member of an Advisory Committee imm
 6. A casual vacancy in an Advisory Committee caused by the resignation, death, transfer or re-moval of any member or otherwise shall be filled by fresh appointment and the person so ap-pointed shall hold office for a period not exceeding the term of office of the member in whose place he is appointed.
 7. The Central Government or the State Government, as the case may be, may remove from office any member of an Advisory Committee before the expiration of his term of office.
 8. Every member of an Advisory Committee shall be entitled to draw traveling and daily allow-ances for journeys performed by him for attending the meetings (including a meeting adjourned for want of quorum), of the Advisory Committee or for the purpose of discharging any other duties prescribed under the Act, or under the Principle rules or under these rules, on the scale admissible to First Grade Officers of the Government of the State or of the Union Territory, as the case may be.
-4. Meetings of the Advisory Committees.- The intervening period between any two meetings of an Advisory Committee shall not exceed sixty days.
-5. Notice of meetings.-
-1. At least seven clear days’ notice of all meetings of the Advisory Committee shall be given to each member, but an urgent meeting may be called by the Chairman at three clear days’ notice:
-Provided that if the Chairman is not available, and a meeting is required to be held within the time limit prescribed in Rule 4, the Appropriate Authority may call a meeting with seven clear days’ notice after consultation with not less than four of the members of the Advisory Committee.
-2. The notice shall state the business to be transacted at the meeting and no business other than that stated shall be transacted at such meeting except with the consent of the Chairman or on his motion.
-6. Business ordinarily to be transacted at meetings.- The business of the Advisory Committee shall ordinarily be transacted at a meeting duly called in accordance with the provisions of these rules:
-Provided that the Chairman may, if he thinks fit, circulate any urgent matter among the members of the Advisory Committee for their opinion.
-7. Quorum.- At every meeting of the Advisory Committee, four members shall form a quorum.
-8. Chairman of the meeting.- Meetings of the Advisory Committee shall be presided over by the Chair-man or in his absence, or if no Chairman has been appointed, by a member elected by the members present from among themselves.
-9. Assistance to be rendered by the Appropriate Authority to the Advisory Committee.-
-1. Every meeting of the Advisory Committee shall be attended by the Appropriate Authority con-cerned.
-2. All secretarial and other assistance to the Advisory Committee for the discharge of its functions shall be provided by the Appropriate Authority.
-3. The Appropriate Authority shall issue the notice of meeting, agenda, notes on agenda and the minutes of the meeting, in consultation with the Chairman, subject to the provisions of Rules 5,6, 7 and 12.
-10. Decisions on questions before the Advisory Committee.-
-1. The advice tendered by the Advisory Committee shall be adopted, and in the event of any differ-ence of opinion amongst the members, the matter shall be put to vote and decided by a simple majority of the members present.
-2. The Appropriate Authority shall not have a right to vote.
-3. In the event of tie in votes, the Chairman or in his absence, the member presiding shall have a second or casting vote.
-4. The fact of any question having been decided by the process of voting instead of by adoption, shall be recorded in the minutes of that meeting of the Advisory Committee.
-11. Vacancies etc. not to invalidate proceedings of the Advisory Committees.- No meeting or proceed-ing of the Advisory Committee shall be invalid merely by reason of-
-(a) any vacancy in, or any defect in the constitution of the Advisory Committee; or
-(b) any defect in the appointment of a person to be a member of the Advisory Committee; or
-(c) any irregularity in the procedure adopted by the Advisory Committee not affecting the mer-its of the case.
-12. Record of proceedings of the Advisory Committee.- One set of the agenda, notes on agenda, sup-porting documents and minutes of every meeting of the Advisory Committee shall be authenticated by the signature of the Chairman or in his absence by the signature of the member presiding, and preserved by the Appropriate Authority as permanent records.
 

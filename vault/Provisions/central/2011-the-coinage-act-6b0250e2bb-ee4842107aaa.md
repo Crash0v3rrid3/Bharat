@@ -214,10 +214,6 @@ Provided that no such order shall be made under this section after the expiry of
 (d) revive or restore any jurisdiction, office, custom, liability, right, title, privilege, restriction, exemption, usage, practice, procedure or other matter or thing not now existing or in force.
 (3) The mention of particular matters in sub-section (1) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeals.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 28
 
 28. Continuance of existing coins.—Notwithstanding the repeal of the enactments and the Ordinance specified in sub-section (1) of section 27,—

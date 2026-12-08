@@ -79,10 +79,6 @@ Provided that the period so specified shall not, in the first instance exceed si
 (2) Notwithstanding anything contained in section 4-K, any such workman as is specified in sub-section (1) may, make an application direct to the Labour Court or Industrial Tribunal for adjudication of the dispute referred to therein after the expiry of forty-five days from the date he has made the application to the Conciliation Officer for conciliation of the dispute, and in receipt of such application the Labour Court or Industrial Tribunal shall have powers and jurisdiction to adjudicate upon the dispute, as if it were a dispute referred to it by the Government in accordance with the provisions of this act and all the provisions of this Act shall apply to such adjudication as they apply in relation to an industrial dispute referred to it by the Government.
 (3) The application referred to in sub-section (2) shall be made to the Labour Court or Industrial Tribunal before the expiry of three years from the date of discharge, dismissal, retrenchment or otherwise termination of service as specified in sub-section (1).
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 3
 
 3. Power to prevent strikes, lock- outs, etc.—If in the opinion of the State Government it is necessary or expedient so to, do for securing the public safety or convenience, or the maintenance of public order or supplies and services essential to the life of the community, or for maintaining employment, it may, by general or special order, make provision-
@@ -292,12 +288,6 @@ Provided that where a reference has been made to a Tribunal under this sub-secti
 (d) that the restarting of the undertaking will not result in hardship to the employer in relation to the undertaking; it may, after giving an opportunity to such employer and workmen for reasons to be recorded in writing direct, by order published in the Gazette, that the undertaking shall be restarted within such time (not being less than one month from the date of the order) as may be specified in the order.
 (2) Where the employer is aggrieved from an order passed under sub-section
 (1), he may refer the matter in the prescribed manner to the Tribunal for adjudication and the Tribunal may pass such orders as it thinks proper and reasonable in the circumstances of the case. vinces Industrial Disputes Act, 1947
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 7
 

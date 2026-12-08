@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) "member of the fire brigade" means any person appointed or enrolled under the West Bengal Fire Services Act, 1950;
 (c) "prescribed" means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Statutes/west-bengal/1950-west-bengal-the-west-bengal-fire-services-act-935cca6139-732b1dfe603f]]
-
 ## Provision 3
 
 3. Restrictions respecting right to form association, freedom of speech, etc.—(I) No member of the fire brigade shall without the express sanction of the State Government or of the authority prescribed in this behalf—

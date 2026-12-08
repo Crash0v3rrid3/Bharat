@@ -11,6 +11,62 @@ Original: [[Statutes/karnataka/2014-karnataka-the-karnataka-town-and-country-pla
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Title and commencement.- (1) These rules may be called the Karnataka Town and Country Planning (Regularisation of unauthorised Development or Constructions) Rules, 2014.
+(2) They shall come into force from the date of their publication in the official Gazette.
+(3) They shall apply to all unauthorised development that have come up on or after the date of approval of the first Master Plan of respective cities or towns, but before the date of 19th October, 2013.
+
+## Provision 2
+
+2. Definitions.- In these rules, unless the context otherwise requires,-
+(1) "Act" means the Karnataka Town and Country Planning Act, 1961(Karnataka Act 11 of 1963);
+(2) “Appellate Authority” means, the Appellate authorities specified below to hear the appeals against the orders passed by the Competent Authority, namely:-
+(i) For Bruhath Bangalore Mahanagara Plalike;
+(ii) For Bangalore Development Authority; and
+(iii) For Bangalore-Mysore Infrastructure Corridor Area Planning Authority, the Metropolitan Commissioner, Bangalore Metropolitan Region Development Authority shall be the Appellate Authority.
+(a) For other cities, having Corporations (Other than Bangalore), the respective Regional Commissioner; and
+(b) For other Urban Development Authorities, Planning Authorities and Municipalities, the Deputy Commissioner of the concerned district. shall be the appellate Authority;
+(3) "Architect /Engineer/Town Planner" means and includes a qualified Architect/Civil Engineer/Town Planner, who has been registered under concerned Urban Local Body;
+(4) "Competent Authority" means, the Authority competent to scrutinise the applications for regularisation and pass necessary orders, namely:-
+(i) In respect of land use violation and unauthorised development of layouts/sites, the competent authority shall be the Commissioner of the concerned Urban Development Authority or Member Secretary of the concerned Planning Authority;
+(ii) In respect of unauthorised development of buildings falling outside the limits of local authority but within the local planning area, the competent authority shall be the Commissioner of the concerned Urban Development Authority or Member Secretary of the concerned planning authority; and
+(iii) In respect of unauthorised development of buildings falling in the limits of local authority and within the local planning area, the competent authority shall be the Commissioner/Chief Officer of the concerned local authority.
+(5) "Market value" means the market value determined as per the guidance value of land in accordance with the section 45B of the Karnataka Stamp Act, 1957 as prevailing on the date of 19th October, 2013;
+(6) "Section" means section of the Act;
+(7) "Structural Engineer" means and includes a qualified Civil Engineer specialised in Structures, who has been registered under the concerned Urban Local Body;
+(8) "Unauthorised development" means the development carried out under the following categories, namely:-
+(i) “Unapproved and violated development” means the development made without obtaining prior approval from the Competent Authority and also in violation of Master Plan and Zonal Regulations; and
+(ii) “Approved and violated development” means the development carried out after obtaining approval from the Competent Authority but made in violation of Master Plan and Zonal Regulations.
+(iii) “Unapproved and Non-violated development” means the development carried out without obtaining prior approval from the Competent Authority but, the development carried out in accordance with Zonal regulations.
+(9) "Urban Areas Infrastructure Development Fund" means the fund established for crediting all proceeds collected through regularisation by the Competent Authority for the purposes specified in sub-section (16) of section 76FF of the Act.
+
+## Provision 3
+
+3. Types of unauthorized developments eligible to be regularised and Conditions for Regularization.- (1) Subject to section 76FF of the Act the following kinds of unauthorised developments are eligible for regularization, namely:-
+(a) Land use violations in contravention to Section 14 and 14-A of the Act;
+(b) Unauthorized sub-divisions in contravention to Section 17 of the Act; and
+(c) Unauthorised development of buildings in contravention to Section 14 and 15 of the Act.
+(2) All buildings which are completed with occupation certificate or PID Numbers or door number issued shall also be eligible for regularisation under these rules.
+
+## Provision 5
+
+5. Regularisation of change of Land use.- Regularisation of Development of buildings with Land use violations shall be subject to the following conditions, namely,-
+(i) Land use violation shall be examined with reference to the Master Plan as in force at the time of regularisation.
+(ii) Change of Land use shall not be permitted in lands reserved for parks and open spaces, roads, agricultural purpose, unless such exemption or specific provision is made in the Master Plan or Zoning Regulations.
+
+## Provision 6
+
+6. Conditions for regularisation of unauthorised sub-division of land/plot.- Regulation of unauthorized sub-division of land/plot shall be subject to following condition, namely:-
+(1) Only individual plot shall be considered, for regularisation which is registered before the date of 19th October, 2013.
+(2) No unauthorised subdivision or layout which does not have access to public road shall be regularised.
+
+## Provision 10
+
+10. Wide publicity for receiving applications.- (1) Wide publicity of the contents of these rules shall be given to the public informing details about the verification and implementation procedures involved.
+(2) The Competent Authority shall set up adequate number of receiving centres at various locations within its jurisdiction to receive application pertaining to the scheme. The competent authority may also make necessary arrangements for filing online application for regularisation by self declaration.
+(3) To ensure effective implementation of the scheme the Competent Authority may conduct orientation training for officers and staff to be assigned with the work of scrutiny of application. The Competent Authority may also conduct orientation training for consulting Architects/Engineers
+
 ## Provision 11
 
 11. Application for Regularisation.- (1) The application in Form –I for regularisation under these rules shall be filed by a person who is entitled to it to the competent Authority concerned within one year from the date of notification made by Government calling for application along with the calculated fee on self assessment subject to payment of shortfall if any intimated by the competent Authority and document specified below.
@@ -31,11 +87,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 12
 
 12. Violation after submission of application.– During verification if it is found that the applicant has undertaken further additions or extensions to the existing building, then such applications shall be rejected, duly forfeiting the entire regularisation amount and necessary legal action may be initiated against the owner of the building.
+
+## Provision 13
+
 13. Procedure for regularisation.- Applications shall be scrutinised in the following procedure, namely:-
 (1) On receipt of application for regularisation, the Competent Authority shall scrutinise the application on first-in first-out (FIFO) basis.
 (2) The Competent Authorities may also utilise the services of as many officers and staff including Technical personnel, namely, Architect or Engineers or Town Planners to take up scrutiny and inspection as may be required for the scrutiny.
 (3) In case of joint ownership of the development, the Competent Authority may issue notice to the owners, if any, who have not joined the application for regularisation, informing the status of the application.
 (4) While scrutinising the application, the Competent Authority may issue notice to the applicant for any incomplete details provided or for any clarifications required. If the applicant is the owner of a single or few premises in the building having multiple premises, the competent authority may issue notice to the owners or association of owners, if required for any details.
+
+## Provision 14
+
 14. Sequences of scrutinising the application.- (1) The Competent Authority shall scrutinise the application for different types of violated or unauthorised development, in the following sequences, namely:-
 (a) Land use violation;
 (b) Unauthorised sub division of plot or layout (converted and non converted); and
@@ -51,8 +113,14 @@ Provided that if land use violation is not eligible to be regularised as per the
 (9) If the application for regularisation is rejected, the Competent Authority shall, pass an order in form IV for rejecting the application for regularisation stating the reason for rejection.
 (10) In case, the application for regularisation is rejected, the fees remitted by the applicant, if any, on his self assessment shall be refunded (excluding scrutiny fee) to the applicant without interest within sixty days.
 (11) On remittance of the shortfall in regularisation fees by the applicant, along with interest, if applicable, the Competent Authority shall issue Regularisation Certificate in Form- III for the different types of unauthorised developments.
+
+## Provision 15
+
 15. Appeal.- (1) Any applicant aggrieved by the order passed by the Competent Authority under sub-rule (9), of rule 14 may prefer an appeal to the Appellate Authority.
 (2) All appeals shall be disposed off, as for as possible, within three months from the date of receipt.
+
+## Provision 16
+
 16. Regularisation Fees.- (1) The regularisation fees specified in these rules shall be in addition to the regular fees or charges normally levied and collected by the Competent Authority.
 (2) The regularisation fees for the land use violation shall be five times the fees prescribed under Section 18 of the Act and rule 37-A of the Karnataka Planning Authority Rules, 1965.
 (3) Fees prescribed for regularisation of unauthorised developments of layouts or sites (applicable for both converted and non-converted lands). The fees payable shall be as follows:-SI. Site area Prescribed amount per sq.m. in (Rupees) No. (sq. m) Bangalore Urban Other Corporation Other Areas and Rural districts Areas
@@ -60,6 +128,9 @@ Provided that if land use violation is not eligible to be regularised as per the
 2. < 60 - 120 160.00 80.00 50.00
 3. Above 120 600.00 250.00 150.00 4) The fee specified above is in addition to the fee to be collected by the Planning Authority under Section 18 of the Act. In addition to the above fee three percent (3%) for the sital area measuring up to 60 sqm., five percent (5%) for the sital area measuring 60 to 120 sqm. and fifteen percent (15%) for the sital area measuring above 120 sqm. as per Market value of land shall be collected in case Parks and Open Spaces and Civic Amenities are not provided.
 (5) In case of agricultural lands, regularisation shall be considered after conversion under Section 95 of the Karnataka Land Revenue Act, 1964.
+
+## Provision 17
+
 17. Fees prescribed for regularisation of unauthorised development of buildings.-
 (1) Fees prescribed for Setback violations for residential buildings shall be as follows:-Regularisation fee per square metre of Sl. Percentage of total violated area in accordance with No. violation percentage of market value of land (%) 1 up to 25% 6 2 >25% Upto 50% 8
 (2) Fees prescribed for Setback violations for non- residential buildings shall be as follows:-Regularisation fee per square metre of Sl. Percentage of total violated area in accordance with No. violation percentage of market value of land (%) 1 up to 12.50% 20 2 >12.50% Upto 25% 35
@@ -68,8 +139,14 @@ Provided that if land use violation is not eligible to be regularised as per the
 (5) Fees prescribed for buildings constructed in non-converted agricultural lands (In additions to the amount prescribed) shall be as follows:-Regularisation fee per square metre of SI. Type of Use total built-up area in accordance with No percentage of market value of building (%) 1 Residential 2.0 2 Non-
 4. 0 residential Note: If the setback and FAR are violated, for violated portions, prescribed fees shall be paid as mentioned in sub-rules (1), (2), (3) and (4).
 (6) Fees prescribed for building/portion of building constructed without the building plan approval but developed as per the Zoning Regulations. Regularisation fee per square metre of total SI. Type of use built-up area in accordance with percentage No of market value of building (%) 1 Residential 2.0 2 Non -residential 4.0 Note: If the setback and FAR are violated, for violated portions, prescribed fees shall be paid as mentioned in sub-rules (1), (2), (3) and (4).
+
+## Provision 18
+
 18. Scrutiny Fee.- (1) Scrutiny fee shall be collected by the Competent Authority at the rate of Rupee one per square meter of total plot area in case of plot in an unauthorised layout and Rupees two per square meter of total floor area of buildings.
 (2) The scrutiny fee shall be made available to the competent authority for the respective unauthorised development applied for regularisation.
+
+## Provision 19
+
 19. Deduction of betterment fee etc., from the total amount to be paid for regularization.- The payment of betterment levy, betterment fee, improvement charges, development charges, if any, paid under the Karnataka Municipal Corporations Act, 1976, the Karnataka Municipalities Act, 1964, the Karnataka Town and Country Planning Act, 1961, the Bangalore Development Authority Act, 1976 and the Karnataka Panchayat Raj Act, 1993 shall be deducted from the total amount to be paid for regularisation.
 
 ## Provision 20
@@ -79,10 +156,16 @@ Provided that if land use violation is not eligible to be regularised as per the
 (3) No amount from the fund shall be spent without the approval of the Regional Commissioner.
 (4) The annual report regarding the receipts and expenditures of the fund shall be sent to the Government.
 (5) The progress report shall be audited and submitted to Government periodically.
+
+## Provision 21
+
 21. Action to be taken in case of unauthorised development which are not regularised.-Action contemplated under sections 15 and 17 of the Act, shall be taken in the following cases, namely:-
 (a) Unauthorised development for which no application for regularisation is received within the prescribed time limit (including unauthorised developments for which occupation certificate/door nos. are issued)
 (b) Unauthorised developments which are not eligible to be regularised under these rules.
 (c) Unauthorised developments for which regularisation fees has not been paid within the stipulated time limit prescribed in these rules. (after receiving intimation from the Competent Authority).
+
+## Provision 22
+
 22. Repeal and Savings.- (1) The Karnataka Town and Country Planning (Regularisation of unauthorized Developments) Rules, 2007 shall be repealed.
 (2) Notwithstanding such repeal applications filled under the repealed rules shall be processed under these rules as if they were file before competent Authority under these rules. By order and in the Name of the Governor of Karnataka T. M. VASUDEVA RAO Under Secretary to Government Urban Development Department FORM-I (See Rule 11)
 APPLICATION FOR REGULARISATION OF UN-AUTHORISED DEVELOPMENT (Under Section 76-FF of the Karnataka Town and Country Planning Act, Section 321-A of Karnataka Municipal Corporations Act and Section 187-A of Karnataka Municipalities Act) Name of the applicant with address & telephone number for correspondence ……………………………….. ………………………….. ….. ……………………………….. Affix photograph of the applicant To …………………………………… …………………………………… ……………………………………
@@ -108,11 +191,4 @@ PART - II REGULARISATION OF BUILDINGS WITH LAND USE VIOLATIONS: Rule No 5 Sir / 
 4. Designated land use as per Master Plan-------------(Residential / Commercial / Industrial / Others)
 5. Actual usage of land /building: --------------------(Residential / Commercial / Industrial / Others)
 6. Photograph of land / building: Affix photograph of the land / building
-7. D.D. favouring competent Authority towards regular fees for change of land use under KTCP Act. :Amount:………………………… : D.D. No.-------------Date------: Bank:…………………………..
-8. D.D. favouring competent Authority towards scrutiny fee : Amount:………………………… : D.D. No.-------------Date------: Bank:………………………….. Note: Scrutiny fee shall be collected at the rate of Rs. 1.00 per square meter of total plot area in case of plot in an unauthorised layout and Rs.2.00 per square meter of total floor area of buildings.
-9. D.D. favouring competent Authority towards regularisation fee five times the fees prescribed under section 18 of the KTCP Act and Rule 37 (A) KPA Rules. : Amount:……………………………… : D.D. No.-------------Date------------: Bank:………………………………… Signature of the Applicant PART – III REGULARISATION OF UNAPPROVED AND NON-VIOLATED DEVELOPMENT /UNAPPROVED AND VIOLATED DEVELOPMENT / APPROVED AND VIOLATED DEVELOPMENT Sir / Madam, I hereby apply for regularization of unapproved development and non residential development / un approved and violated development / approved and violated development in layout
-(name).................................……………..…………..……………………Sy.No…….……………………… of………………………….village, plotNo……………………measuring………………, bearing door number / assessment number……………….. I belong to SC / ST / General:
-1. Property Boundaries: East -------------------: West -------------------: North -------------------: South -------------------
-2. Existing Road width in front of the plot in metres -----------------
-3. Accessibility to nearest …….... public road (Name of the road)
 

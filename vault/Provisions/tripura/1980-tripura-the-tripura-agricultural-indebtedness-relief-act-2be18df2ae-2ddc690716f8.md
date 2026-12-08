@@ -54,10 +54,6 @@ Explanation. The word “Bank” means—
 CHAPTER II
 RELIEF FROM INDEBTEDNESS
 
-**Citation candidates**
-
-- [[Statutes/uttarakhand/1947-uttarakhand-the-united-provinces-panchayat-raj-act-3c2550f592-a0f23a17cdef]]
-
 ## Provision 3
 
 3. Discharge of and consequences thereof.—Notwithstanding anything contained in any other law for the time being in force or any contract or other instrument having force by virtue of any such law, and save as otherwise expressly provided in this Act, the consequences as hereinafter set forth shall, with effect from the date of commencement of this Act, ensue, namely:
@@ -119,10 +115,6 @@ MISCELLANEOUS
 8. Powers of Tribunal and Appellate Tribunal.—(1) The Tribunal and the Appellate Tribunal shall have the same powers as are vested in a Civil Court under the Code of Civil Procedure, 1908 (Act V of 1908) for summoning and enforcing the attendance of any person and examining him on oath and for requiring production of any document.
 (2) In any proceedings under this Act any party may be represented by an agent authorised in writing, except by a legal practitioner as defined in Section 2 of the Advocates Act, 1961 (XXV of 1961).
 (3) The procedure to be followed by the Tribunal and the Appellate Tribunal in any -proceedings before it shall, subject to the provisions of this Act, be in accordance with such rules as may be prescribed.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 9
 

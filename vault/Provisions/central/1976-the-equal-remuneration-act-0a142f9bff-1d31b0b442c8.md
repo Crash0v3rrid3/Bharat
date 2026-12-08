@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “worker” means a worker in any establishment or employment in respect of which this Act has come into force;
 (j) words and expressions used in this Act and not defined but defined in the Industrial Disputes Act, 1947 (14 of 1947), shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-payment-of-gratuity-act-3201ccd6a4-7bcc900bfa25#Provision 2]]
-
 ## Provision 3
 
 3. Act to have overriding effect.—The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law or in the terms of any award, agreement or contract of service, whether made before or after the commencement of this Act, or in any instrument having effect under any law for the time being in force.

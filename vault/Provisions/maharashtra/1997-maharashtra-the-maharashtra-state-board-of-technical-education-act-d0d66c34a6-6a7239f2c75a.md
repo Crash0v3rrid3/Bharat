@@ -358,10 +358,6 @@ SCHEDULE Regions See section 2 (j) Region Area
 1. Aurangabad.. Ahmednagar, Aurangabad, Beed, Dhule, Jalgaon, Jalna, Latur, Nanded, Nashik, Osmanabad and Parbhani.
 2. Nagpur.. Akola, Amravati, Bhandara, Buldhana, Chandrapur, Gadchiroli, Nagpur, Wardha and Yavatmal.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
-
 ## Provision 3
 
 3. Pune.. Kolhapur, Mumbai, Navi Mumbai, Pune, Raigad Ratnagiri, Sangli, Satara, Sindhudurg, Solapur and Thane. MUMBAI: PRINTED AT THE GOVERNMENT CENTRAL PRESS. shtra Government Publication obtained from—

@@ -218,10 +218,6 @@ CHAPTER VI Power to evict persons from Board premises 53_. The State Government 
 (1) and thereupon such person shall hold the premises on the same terms on which he held them rimmediately before such notice was served on him
 Explanation.- For the purposes of this section and section 55 the expression "unauthorized occupation". in relation to any person authorized to occupy any Board premises, includes the continuance in occupation by him or by any person claiming tt:rough or un~er him of the premises after the authomty under which he was allowed to occupy the premises has been duly determined.
 
-**Citation candidates**
-
-- [[Statutes/central/1882-the-transfer-of-property-act-724150ffa8-183423182876]]
-
 ## Provision 55
 
 55. l'owe! to recove rent or damage as arrears of lan revenue.—(1) Subject to any rules made by the State Go vernment in this behalf and without prejudice to the provisions of section 54 where any person is in arrears of rent payable in respect of any Board premises, the competent authority may, by notice served (i) by post, or (iii) by affixing a copy of it on the outer door or some other conspicuom' part of such premises, or (iU) in such other manner as may be prescribed, order that person to pav the same within such time not less than fifteen days as may be specified in the notice. If such person refuses or fails to pay the arrears of rent w~thin the time specified in the notice, such arrears may be reco vered as arrears of land revenue.
@@ -301,11 +297,6 @@ Provided as follows:
 ## Provision 70
 
 70. Notice of suit agains' Hoard.—No person shall file any suit against the Board or against any officer or employee of the Board or any person acting under the orders of the Board, for any thing done or purporting to have been done iin pursu ance of this Act, without giving to the Board, officer or employee or person two month's previous notice in writing of the !intended suit and of the cause thereof, nor after six months from the date of the act complain ed of.
-
-## Provision 71
-
-71. Valuation of assets and liabities of th Board.—The Board shall at the end of every five years have a valuation of its assets and liabilities made -by a valuer appointed wii.th the approval of the State Go vernment:
-Provided that it shall be open to the State Govern ment to direct a valuation to be made at any time it may consider necessary.
 
 ## Provision 72
 

@@ -548,10 +548,6 @@ Explanation:— For the purposes of this sub-section, the “Reserve Bank of Ind
 (3) Subject to such conditions and limitations as may be prescribed and with the previous approval of the Government, the Board may, for the promotion and execution of any housing, improvement or building scheme under this Act, enter into financial arrangements with any banks or other financial institutions approved by the Government or with the Life Insurance Corporation of India established under section 3 of the Life Insurance Corporation Act, 1956 (Central Act 31 of 1956).
 (4) Subject to the provisions of this Act and to such conditions and limitations as may be prescribed, the Board may out of its funds grant loans and advances on such terms and conditions as it may determine to any co-operative society for the construction or improvement of houses.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
-
 ## Provision 68
 
 68. Guarantee by Government of loans.— The Government may guarantee in such manner as it thinks fit, the payment of the principal and interest of any loan proposed to be raised by the Board on debenture or of either the principal or the interest:

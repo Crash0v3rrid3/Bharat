@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) It shall extend to the whole of the State of Maharashtra except the Mumbai Metropolitan Region, as defined in clause (b) of section 2 of the Mumbai Metropolitan Region Development Authority Act, 1974 (Mah. IV of 1975), and the Scheduled Areas declared by the President of India, from time to time, in exercise of the powers conferred by paragraph 6 of the Fifth Schedule to the Constitution of India.
 (3) It shall be deemed to have come into force on the 13th June 2016.
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1975-maharashtra-the-mumbai-metropolitan-region-development-authority-act-505f9d350e-6a72940aad2e#Provision 2]]
-
 ## Provision 2
 
 2. Definitions.— In this Act, unless the context otherwise requires,—

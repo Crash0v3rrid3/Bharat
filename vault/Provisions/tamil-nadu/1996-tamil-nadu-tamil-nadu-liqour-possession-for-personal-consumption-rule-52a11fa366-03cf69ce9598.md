@@ -11,6 +11,11 @@ Original: [[Statutes/tamil-nadu/1996-tamil-nadu-tamil-nadu-liqour-possession-for
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Tamil Nadu Liquor (Possession for Personal Consumption) Rules,1996.
+(2) These rules shall come into force with effect on and from the 25 April 1996.
+
 ## Provision 2
 
 2. Possession of liquor for personal consumption.- No person shall possess the liquor mentioned in column (1) of the Table below, which have already been specified under sub – clause (i) of clause (j) of sub- section
@@ -21,8 +26,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Foreign Liquor 4.5
 (3) Beer 7.8
 (4) Wine 9.0 * Published in Part III, Section 1 (a) of the Tamil Nadu Government Gazette Extraordinary, dated the 17 April 1996
-
-**Citation candidates**
-
-- [[Provisions/tamil-nadu/1937-tamil-nadu-the-tamil-nadu-prohibition-act-88414d7b5b-30c33ff9d196#Provision 4]]
 

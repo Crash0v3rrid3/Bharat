@@ -108,7 +108,6 @@ FOOD SAFETYAND STANDARDS AUTHORITY OF INDIA
 
 **Citation candidates**
 
-- [[Provisions/central/1992-the-infant-milk-substitutes-feeding-bottles-and-infant-foods-regulatio-0992b76e5b-eeda6c4ef7de#Provision 2]]
 - [[Provisions/central/2006-the-food-safety-and-standards-act-1115f520d2-91596090e242#Provision 32]]
 - [[Provisions/central/2006-the-food-safety-and-standards-act-1115f520d2-91596090e242#Provision 33]]
 
@@ -377,10 +376,6 @@ Explanation.–For the purposes of this section,–
 (3) “organic food” means food products that have been produced in accordance with specified organic production standards;
 (4) “proprietary and novel food” means an article of food for which standards have not been specified but is not unsafe:
 Provided that such food does not contain any of the foods and ingredients prohibited under this Act and the regulations made thereunder.
-
-**Citation candidates**
-
-- [[Provisions/central/1940-the-drugs-and-cosmetics-act-6fabd52a47-f18724c01c1a#Provision 3]]
 
 ## Provision 23
 
@@ -1052,10 +1047,6 @@ Provided that such repeal shall not affect:—
 (2) If there is any other law for the time being in force in any State, corresponding to this Act, the same shall upon the commencement of this Act, stand repealed and in such case, the provisions of section 6 of the General Clauses Act, 1897(10 of 1897) shall apply as if such provisions of the State law had been repealed.
 (3) Notwithstanding the repeal of the aforesaid enactment and Orders, the licences issued under any such enactment or Order, which are in force on the date of commencement of this Act, shall continue to be in force till the date of their expiry for all purposes, as if they had been issued under the provisions of this Act or the rules or regulations made thereunder.
 (4) Notwithstanding anything contained in any other law for the time being in force, no court shall take cognizance of an offence under the repealed Act or Orders after the expiry of a period of three years from the date of the commencement of this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 
 ## Provision 98
 

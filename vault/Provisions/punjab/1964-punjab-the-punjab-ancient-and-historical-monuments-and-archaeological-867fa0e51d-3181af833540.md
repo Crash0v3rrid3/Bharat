@@ -158,17 +158,9 @@ ARCHAEOLOGICAL EXCAVATIONS
 
 21. Excavations in protected areas.—Subject to the provisions of section 24 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (Central Act 24 of 1958) an archaeological officer or an officer authorised by him in this behalf or any person holding a licence granted in this behalf under the Act (hereinafter referred to as the licensee) may, after giving notice in writing to the Director and the owner, enter upon and make excavations in any protected area.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
-
 ## Provision 22
 
 22. Excavations in areas other than protected areas.—Subject to the provisions of section 24 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (Central Act 24 of 1958), where an archaeological officer has reason to believe that any area, not being a protected area, contains ruins or relics of historical or archaeological importance he or an officer authorised by him in this behalf may, after giving notice in writing to the Director and the owner, enter upon and make excavations in the area.
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
 
 ## Provision 23
 

@@ -40,10 +40,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (rr) (Vide Slip)
 (s) “Transport permit” mean the permit issued for transport of liquor from the depot of the Tamil Nadu State Marketing Corporation Limited to the retail vending shop within the State.
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1981-tamil-nadu-tamil-nadu-liquor-licence-and-permit-rules-1981-45afff09a9-a8794ff2726d]]
-
 ## Provision 3
 
 3. Application for the grant of licence.– (1) As soon as may be after promulgation of the Tamil Nadu Prohibition (Amendment) Ordinance, 2003, the Corporation shall make an application to the Commissioner of Prohibition and Excise for the grant of licence for the retail vending of liquor in shops and bars for the whole of the State of Tamil Nadu.

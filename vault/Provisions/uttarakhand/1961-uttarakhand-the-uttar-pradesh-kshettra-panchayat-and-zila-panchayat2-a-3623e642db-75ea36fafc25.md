@@ -1353,9 +1353,5 @@ SCHEDULED POWERS OF KHAND VIKAS ADHIKARI Section Power or function Remarks 34(1)
 
 **Citation candidates**
 
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 31]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-- [[Statutes/uttarakhand/1904-uttarakhand-the-united-provinces-land-revenue-act-f377312b1e-e25193c7e554]]
-- [[Statutes/uttarakhand/1947-uttarakhand-the-united-provinces-panchayat-raj-act-3c2550f592-a0f23a17cdef]]
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 

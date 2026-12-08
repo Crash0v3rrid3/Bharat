@@ -45,11 +45,6 @@ Provided that where any question arises as to whether any industrial establishme
 (i) “wages” and “workman” have the meanings respectively assigned to them in clauses (rr) and
 (s) of section 2 of the Industrial Disputes Act, 1947 (14 of 1947).
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Submission of draft standing orders.—(1) Within six months from the date on which this Act becomes applicable to an industrial establishment, the employer shall submit to the Certifying Officer five copies of the draft standing orders proposed by him for adoption in his industrial establishment.

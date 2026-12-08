@@ -57,16 +57,3 @@ Provided that, if the Visitor does not approve of any of the persons so recommen
 Provided that notwithstanding the expiry of his term of office, the Chancellor shall continue to hold office until his successor enters upon his office.
 (4) The age of the Chancellors of Shri Lal Bahadur Shastri National Sanskrit University, New Delhi and of the National Sanskrit University, Tirupati shall not be more than seventy years as on the 1st day of January in the year during which the vacancy has arisen.
 
-## Provision 10
-
-10. Meetings of Court.—(1) An annual meeting of the Court shall be held on a date to be fixed by the Executive Council unless some other date has been fixed by the Court in respect of any year.
-(2) At an annual meeting of the Court, a report on the working of the University during the previous year, together with a statement of the receipts and expenditure, the balance-sheet as audited, and financial estimates for the next year shall be presented.
-(3) A copy of the statement of receipts and expenditure, the balance-sheet and the financial estimates referred to in clause (2) shall be sent to every member of the Court at least seven days before the date of the annual meeting.
-(4) Special meetings of the Court may be convened by the Executive Council or the Vice-Chancellor or if there is no Vice-Chancellor, by the Registrar.
-(5) Eleven members of the Court shall form a quorum for a meeting of the Court.
-
-## Provision 25
-
-25. Terms and conditions of service and code of conduct of other employees.—(1) All the employees of the University, other than the teachers and other academic staff shall, in the absence of any contract to the contrary, be governed by the terms and conditions of service and code of conduct as are specified in the Statutes, the Ordinances and the Regulations.
-(2) The manner of appointment and emoluments of employees, other than the teachers and other academic staff, shall be such as may be prescribed by the Ordinances.
-

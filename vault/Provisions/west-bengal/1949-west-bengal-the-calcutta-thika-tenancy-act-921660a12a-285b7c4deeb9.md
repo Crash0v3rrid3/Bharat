@@ -20,6 +20,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) on the ground that he,has refused to agree to pay rent at such enhanced rate as may be determined under section 25;
 (iv) except during any period limited by a registered lease under which a thika tenant may hold the land comprised in the holding, on the ground that the land is required by the landlord for his own occupation or for the purpose of building on the land or otherwise developing the land by discontinuing the system of letting to thika tenants; The Calcutta Thika Tenancy Act, 1949.(cid:9) 3 (Chapter 11—Incidents of thika tenancies.—Sections 4, 5.), on the ground that he has failed himself to use or
 (v) occupy a major part of the holding for his own. residential, manufacturing or business purpose_ for more than six consecutive months; (vi,) when he holds the land comprised in the holding under a registered lease, on the ground that the term of the lease has expired.
+
+## Provision 4
+
 4. It shall not be competent for a landlord to eject any Notice thika tenant from his holding unless the landlord has given before ejectment.-the thika tenant notice in the manner provided in section IV of (cid:9) 106 of the Transfer of Property Act, 1882-.(cid:9) (a) in the case where he wishes to eject the thika tenant on any of the grounds specified in clauses
 (i),(cid:9) and (v) of section 3 at least one month's notice in writing expiring with the end of a month of the tenancy; and
 (b) in the case where he wishes to eject the thika tenant on the ground specified in clause (iv) of section 3 at least three months' notice in writing expiring with the end of a month of the tenancy:
@@ -138,6 +141,10 @@ Provided that before any order is passed under this sub-section which is likely 
 (1) of section 5 or section 27, rescind or vary the decree or order in such manner as the (Chapter 1V—Appeals and certain special procedures.— Sections 29-32.) Court may think fit for the purpose of giving effect to such provision and a decree or order so varied by any Court shall be transferred by such Court to the Controller for execution under this Act as if it were an order made under and in accordance with the provisions of this Act.
 29. The provisions of this Act shall apply to all suits on of Act and proceedings, including proceedings in execution, for pending ejectment of a thika tenant which are pending at the date its and of commencement of this Act, and if any such suit or proceeding relates to any matter in respect of which the Controller is competent after the date of such commencement to pass orders under this Act, such suit or proceeding shall be transferred to the Controller who shall on such transfer deal with it in accordance with the provisions of this Act as if this Act had been in operation on the date of institution of the suit or proceeding:
 Provided that in applying the provisions of this Act to thika any suit or proceeding instituted for the ejectment of a tenant so transferred, the provisions regarding notice in section 4 of this Act shall not apply.
+
+**Citation candidates**
+
+- [[Provisions/west-bengal/1949-west-bengal-the-calcutta-thika-tenancy-act-921660a12a-285b7c4deeb9#Provision 4]]
 
 ## Provision 30
 

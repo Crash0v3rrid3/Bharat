@@ -436,10 +436,6 @@ Explanation:— For the purposes of this sub-section, the “Reserve Bank of Ind
 (3) Subject to such conditions and limitations as may be prescribed and with the previous approval of the Government, the Board may, for the promotion and execution of any rehabilitation scheme under this Act, enter into financial arrangements with any bank or other financial institutions approved by the Government or with the Life Insurance Corporation of India established under section 3 of the Life Insurance Corporation Act, 1956 (Central Act 31 of 1956).
 (4) Subject to the provisions of this Act and to such conditions and limitations as may be prescribed, the Board, may out of it’s funds, grant loans and advances on such terms and conditions as it may determine to any co•-operative society for the construction or improvement of houses.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
-
 ## Provision 56
 
 56. Guarantee by Government of loans.— The Government may Guarantee in such manner as it thinks fit, the payment of the principal and interest of any loan proposed to be raised by the Board on debenture or of either the principal or the interest:
@@ -680,10 +676,6 @@ CHAPTER IX Penalties and Procedure
 
 91. Punishment for acquiring share or interest in contract with Board.— If any member or any officer or other employee of the Board acquires, directly or indirectly, by himself or by any partner, otherwise than as such member, officer or other employee, any share or interest in any contract with, by or on behalf of the Board (not being a share or interest which, under section 6 it is permissible for a member to have without being thereby disqualified fit for being appointed a member) he shall be deemed to have committed the offence made punishable by section 168 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 92
 
 92. Cognizance and trial of offences.— (1) No court shall take cognizance of any offence punishable under this Act or any rule or regulation made thereunder unless complaint of such offence is made within six months next after the commission thereof.
@@ -787,10 +779,6 @@ Provided that no guarantee or subsidy shall be made under clause (a) and no mean
 ## Provision 107
 
 107. Members, officers and other employees of Board and committees deemed to be public servants.— All members, officers and other employees of the Board, the members of committees, and all other persons entrusted with the execution of any function under this Act, shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 108
 

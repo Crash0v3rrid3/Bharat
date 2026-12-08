@@ -58,7 +58,3 @@ Provided that in a case where the preference shares in respect of which dividend
 Explanation.—For the removal of doubts it is hereby declared that any reference in this section to deduction made from a dividend on account of the income-tax payable by the company does not include any amount deducted by the company from that dividend under section 194 of the Income-tax Act, 1961 (43 of 1961).”.
 3. In section 5, sub-section (2) shall be omitted.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 194]]
-

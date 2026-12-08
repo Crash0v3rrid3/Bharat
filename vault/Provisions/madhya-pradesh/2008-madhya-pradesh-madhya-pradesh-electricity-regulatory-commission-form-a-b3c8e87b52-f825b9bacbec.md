@@ -11,13 +11,6 @@ Original: [[Statutes/madhya-pradesh/2008-madhya-pradesh-madhya-pradesh-electrici
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
-
-3. Form in which and the time at which the State Commission shall prepare its Annual Accounts:—
-(a)(cid:9) The Commission shall prepare the Annual Statement of Accounts for every financial year in the manner specified below:
-(i)(cid:9) Receipts and Payments Account in Form-A Income and Expenditure Accounts in Form-B. Balance Sheet in Form-C.
-(b)(cid:9) The Annual Statement of Accounts shall be finalized by the Commission by 31st May following the year to which the. accounts'relate to.
-
 ## Provision 4
 
 4. Approval and Audit Of Annual Statement of Accounts.—(a) After finalization of Annual Statement of Accounts at the end of the financial year, the DDO shall submit Annual Statement of Accounts to the Commission for approval. After approval of the Commission the Annual Statement of Accounts shall be sent to the Comptroller & Auditor General of India (CAG) / Accountant General (AG) or any other person appointed by him, for audit. These approved accounts shall be signed on behalf of the Commission by at least two Members; one of them shall be the Chairperson, where there is one. These Comtnission..(cid:9) - • accounts shall also be signed by the Secretary of the

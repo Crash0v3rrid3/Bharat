@@ -105,10 +105,6 @@ Provided further that where there is any ditference of opinion between, a Board 
 11. No joint trial of child and adult. Central Act 2 of 1974.—(1) Notwithstanding anything in section 223 of the Code of Criminal Procedure, 1973, or any other law for the time being in force, no child shall be charged with or tried for any offence, other than an offence punishable either under section 302 or section 304 or section 392 or section 395 or section 396 of the Indian Penal Code, 1860 together with an adult.
 (2) If a child is accused of an offence for which under section 223 of the Code of Criminal Procedure, 1973 or any other law for the time being in force, such child and the adult would, but for the provisions of sub-section (1), have been charged and tried together, the Court taking cognizance of that offence shall direct separate trials of the child and the adult.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 12
 
 12. Procedure in inquiries and trials.—Save as otherwise expressly provided by or under this Act, a competent court, while holding an inquiry into and in the trial of cases and the conduct of proceedings under this Act, shall, subject to such procedure as may be prescribed follow as far as may be the procedure laid down for trials in summons cases in the Code of Criminal Procedure, 1973.
@@ -508,10 +504,6 @@ Provided that no such child or juvenile offender shall be transferred under this
 (3) Subject to the provisions of sub-section (2) the provisions of section 31 of the Indian Lunacy Act, 1912 or section 14 of the Andhra Pradesh Leprosy Act, 1953 shall apply to every child confined in a mental hospital or leper asylum under sub-section (1) after the expiration of the period for which he was ordered to be detained; and the time during which a child is confined in a mental hospital or leper asylum under that sub-section, shall be reckoned as part of the period for which he may have been ordered by the competent authority to be detained:
 Provided that where the removal of a child due to the unsoundness of mind or leprosy is immediately necessary, it shall be open to the authorities of the institution in which the child is detained to apply to a Court having jurisdiction under the Indian Lunacy Act, 1912 or the Andhra Pradesh Leprosy Act, 1953 as the case may be for an immediate order of committal to a mental hospital or a leper asylum until such time as the orders of the Government can be obtained in the matter.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 31]]
-
 ## Provision 80
 
 80. Transfer from one institution to another.—The Chief Inspector may, for reasons to be recorded in writing, direct any child or juvenile offender to be transferred from one children‟s home, certified school or fit person institution to another children‟s home, certified school or fit person institution:
@@ -536,10 +528,6 @@ Provided that the total period of detention of a child or a juvenile offender sh
 
 83. Removal of disqualification attaching to convictions.—When a juvenile offender is found to have committed any offence, the fact that he has been so found shall not have any effect under section 75 of the Indian Penal Code, 1860, or operate as a disqualification for office or any employment or election under any law.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 84
 
 84. Power to amend orders.—(1) Without prejudice to the powers of courts of appeal and revision, any custody order, supervision order or probation order may be amended by the competent authority which made such order in respect of the person named as custodian, supervisor or probation officer and such other details as may be deemed necessary:
@@ -560,10 +548,6 @@ Provided further that in case of emergency and for immediate necessity a committ
 
 87. Chief Inspector, Probation Officers and Inspectors and persons authorised to be deemed to be public servants. Central Act 45 of 1860. Central Act 2 of 1947. Protection of action taken under this Act.—The Chief Inspector, Probation Officers, Inspectors and Assistant Inspectors of certified schools and children‟s home and all other persons authorised or entitled to act under any of the provisions of this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 and of section 2 of the Prevention of Corruption Act, 1947.
 88. No suit, prosecution, or other legal proceeding shall be instituted against any person for anything which is in good faith done or intended to be done under this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 89
 
@@ -598,4 +582,8 @@ Provided that-
 ## Provision 91
 
 91. Provisions of Telangana Prevention of Begging Act, 1977 to cease to apply to Children. Telangana Act 12 of 1977.—The provisions of the Telangana Prevention of Begging Act, 1977 shall cease to apply to children to which this Act applies and section 8 of the Telangana General Clauses Act, 1891 shall apply on such cessor as if the said provisions had been repealed by a Telangana Act.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 

@@ -11,6 +11,13 @@ Original: [[Statutes/central/2019-nfra-amendement-rules-2019-154c271e0c-28534f93
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. In the said rules, after clause (c) of sub-rule (1) of rule 3, the following explanation shall be inserted, namely:-“Explanation.- For the purpose of this clause, “banking company” includes ‘corresponding new bank’ as defined in clause (d) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) and clause (b) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980) and ‘subsidiary bank’ as defined in clause (k) of section 2 of the State Bank of India (Subsidiary Bank) Act, 1959 (38 of 1959).”.
+4. In the said rules, in rule 5, for the figures, letters and words “30th April every year in such form as may be specified by the Central Government”, the figures, letters and words “30th November every year in Form NFRA-2” shall be substituted.
+5. In the said rules, in sub-rule (5) of rule 11, the following provisos shall be inserted, namely:-“Provided that where the disposal does not take place within the said period, the Division shall record the reasons for not disposing off the show-cause notice within the said period, and the chairperson, may, after taking into account the reasons so recorded, extend the aforesaid period by such additional period not exceeding ninety days as he may consider necessary:
+Provided further that the chairperson may, if he thinks fit, grant the said extension of period more than once.”.
+
 ## Provision 6
 
 6. In the said rules, in the Annexure, after Form NFRA-1, the following Form shall be inserted, namely:— FORM NFRA-2 Annual Return To Be Filed By Auditor With The National Financial Pursuant to section 132 of the Companies Reporting Authority Act, 2013 and rule 5 of the National Financial Reporting Authority Rules, 2018
@@ -128,8 +135,4 @@ AUDITOR
 2. Number of companies/bodies corporate in which such withdrawal took place during the past three years CIN/PAN of the Name of the company/body Reporting period for company/body corporate corporate which the withdrawal took place (DD/MM/YYYY) to (DD/MM/YYYY)
 8. QUALITY CONTROL POLICIES OF THE AUDITOR A statement of the quality control policies and procedures of the Auditor for its auditing practice during the reporting period
 10. CONSENT The Firm has consented to co-operate and comply with any request for information or the production of documents made by the National Financial Reporting Authority (NFRA) in furtherance of its powers and responsibilities under the Companies Act, 2013 and the National Financial Reporting Authority Rules, 2018 as amended from time to time. SIGNATURE OF PARTNER OR AUTHORISED OFFICER. F. No. 1/4/2016 CL-I K. V. R. MURTY, Jt. Secy. Note: The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3 of Sub-section (i) vide number G.S.R. 1111(E), dated the 13th November, 2018.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 

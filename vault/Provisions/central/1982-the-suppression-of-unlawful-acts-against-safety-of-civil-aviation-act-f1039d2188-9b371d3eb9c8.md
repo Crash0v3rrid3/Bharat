@@ -32,6 +32,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 OFFENCES
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation-act/central/8bcf22e1f3e41493-37a9ba3fcf49#Provision 2]]
+
 ## Provision 3
 
 3. Offence of committing violence on board an aircraft in flight, etc.—(1) Whoever unlawfully and intentionally—

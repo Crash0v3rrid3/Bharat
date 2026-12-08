@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ACQUISITION AND TRANSFER OF CERTAIN SHARES OF SIKKIM BANK
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 3
 
 3. Vesting in the Central Government of certain shares of Sikkim Bank.—(1) On the appointed day, all the shares in the share capital of the State Bank of Sikkim, other than the shares held by the State Government, shall, by virtue of this Act, stand transferred to, and shall vest in, the Central Government.
@@ -151,8 +147,4 @@ THE CENTRAL GOVERNMENT
 1. In this Schedule, “shareholder” means any person who, immediately before the appointed day, is registered as the holder of a share in the Sikkim Bank, other than the State Government of Sikkim.
 2. For every share in the share capital of the Sikkim Bank which, by reason of this Act, is transferred to and vested in the Central Government, the Central Government shall pay to every holder thereof in the manner specified in paragraph 3 of this Schedule an amount calculated at the rate of rupees fifty-five per share.
 3. Every person who is registered as the holder of a share in the Sikkim Bank on the appointed day and whose shares have been acquired under the provisions of this Act shall, for every such share so held by him, be paid an amount calculated at the rate specified in paragraph 2 by cheque drawn on the Reserve Bank of India.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

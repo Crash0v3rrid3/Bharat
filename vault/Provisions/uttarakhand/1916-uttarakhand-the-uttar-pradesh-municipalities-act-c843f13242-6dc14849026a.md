@@ -1372,7 +1372,4 @@ REPEALED ENACTMENTS Section 334(1) Section Description Fine or other punishment 
 **Citation candidates**
 
 - [[Provisions/central/1882-the-indian-trust-act-6cfea0045e-cbe285bd5abf#Provision 20]]
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 12]]
-- [[Statutes/central/1899-the-indian-stamp-act-f0f8e0eb0d-94577481c641]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 

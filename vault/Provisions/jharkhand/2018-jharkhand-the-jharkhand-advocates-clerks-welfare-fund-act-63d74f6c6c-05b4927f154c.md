@@ -73,10 +73,6 @@ Provided that the no order removing any member shall be passed unless the member
 (1) Any member nominated under clause (f) of sub-section (3) of section 4 may resign his office by giving three months notice in writing to the Chairperson of the Committee and no such resignation being accepted by the said Chairperson he shall be deemed to have vacated his office.
 (2) Any casual vacancy in the office of a member referred to in sub-section (1) shall be filled up, as soon as possible and a member so nominated to such vacancy sall hold office for the residue of the term of his predecessor.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 17]]
-
 ## Provision 7
 
 7. Act of the committee not be invalid by defect, vacancy, etc No act done or proceeding taken under this Act or the rule made thereunder by the Committee shall be invalidated merely by the reason of –

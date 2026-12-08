@@ -11,6 +11,29 @@ Original: [[Statutes/assam/1995-assam-the-lalung-tiwa-autonomous-council-act-0f7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. r'.Cl lSLATlVE DEPJ\RT.~\'lENT: LECJISLATlVE DR/\NCl Ti h~ 30th Oc!. 1995 No.LGL.51/95/233. -The foll owj11g Ad of ihc Ass:1111 Lq;i:;l:\\i\T f's:$~·mbly whic\i received the:1 ssc t ol' 1\\c Ciovornor is hc1\'by 1•uh \is!;c-d for gf:'r~er< l i1i!'orrn:1tio. 1578 THE ASSAM GAZETIE, EXTRAORDINARY, OCT. 30, 1995 ASSAM ACf NO. XXV OF 1995 (Received the assent of the Governor on 27th October, 1995)
+THELALUNG(TIWA)AUTONOMOUSCOUNCIL ACT, 1995 AN ACT To provide for the establishment of an administrative authority in the name and style of "THE LALUNG (TI\V A) AUTONOMOUS COUNCIL" and for certain matters inci dental thereto and connected therewith.
+Preamble. Whereas it is expedient to provide for the establish-ment of a Lalung (Tiwa) Autonomous Council within the State of Assam with maximum autonomy within the frame work of the Constitution, comprising of the satelite areas of Village Councils formed out of blocks of contiguous revenue villages, each having more than % population of Lalung (Tiwa) community, without having any compact area for social, economic, educational, ethnic and cultural advancement of the Lalnng community residing therein. It is hereby enacted in the Forty-sixth Year of the Re public of India, as follows:-CI-lAPTER - I
+PRELIMINARY l. ( l) This Act may be called the Lalung (Ti wa) Autonomous Council Act, 1995. C Ill Ill C Ill: C (2) It extends to the whole of the State of Assam.
+(3) It shall be deemed to have come into force on the l Jll day of July,.
+2. In this Act, unless the context otherwise rc <l u r es -
+(n) 'bye-law' means tile bye-law framed by the Gc11e1<1l Council; TH.E ASSAM GAZE TE, EXTRAORDJNARY. OCT. 30 1995 1579
+(b) 'Constituency' means a constituency referred to in section;
+(c) 'Constitution' means, the Constitution of India;
+(d) 'Council Area' means the Lalung Autonomous Council Area;
+(e) 'Elector' in relation to a constituency means a per son whose name is entered in the electoral roll of that con stituency; the Ceneral Council of the Lalung Autonomous Council constituted under Section 3(3) and 24;
+(g) 'Gaon Panchayat', 'Anchalik Panchayat' and 'Zila ( ) 'General Coun cil' means the General Council of the Lal ung Auto nomous Council referred to in section;
+(i) 'General Counci l Fund' and 'Village Council Fund' means the fu nds cons tituted under section 61; Assam;
+(k) 'Governor' rne~u:s the Clovcrnor of Assam; (!) 'member' means a member of the Vil1Hge Council or the General Council of t!Jc Executive Council, ns the case may be;
+(rn) 'M unicipality' has tile same mea11i ng as in the Assam Tviunicipal Act, 1956;
+(n) 'notification' m,:ans the notification issued under thi s t\c:r; A::sam; _
+(p) 'prescribed' means prescribed by rules made under lh i.s Act;
+(q) 's; tellite area' mea ns tile area of different reven ue \'il!aecs: '"'<r) 'Village Council' me<111s the Villrrgc Counci l rc
+(s) 'Vlllagc Council Arca' ca:-; th e area declared to Ix: liic urea of a Villngc Co ncil by the CJO\'Cnuncnt by no:i -t ou ~; cdl cd !lls l,alung J\utono ous Council within the S: e of Coul!Cil. 1\ s:::1m co mprising of tile;m~as of the Vill: ~c O rn11cils a~> ~: ASSAM GAZETTE, EXTRAORDINARY, OCT. 30. 1995. may be specified by the Government by notification in the Official Gazette.
+(2) The Lalung Autonomous Council sh,all have maxi mum autonomy within the frame-work of the Constitu tion. ( ) The Lalung Autonomous Council shalfhave a General Council and an Executive Council as provided hereinafter.
+
 ## Provision 4
 
 4. Vllluge c ou n c 11.—( ) There shall be a Village Council for eac.:b block of villages, each village having % or more Lalung popu lation. ( ) Each Village Council area shall consist of approxi mately 6000 to 8000 population. ( ) For the purposes of sub-section ( ) above, there shall be as many Village Council as may be specified by the Government by notification in the Official Gazette.

@@ -20,7 +20,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided rhar different dates may be appointed in respect of different matters referred to in clauses (a), (b) and (c) ----------------------~UlID~----------------
 LIST OF AMENDMENTS * The North-Eastern Areas (Reorganisation) (Tripura) Adaptation of Laws Order, 1973, w.e.I, 21.1.1972, L Tripura Official Language (Amendment) Act, 1979, w. e. f. 19.5, 1979. ----------ill-----------
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc#Provision 35]]
-

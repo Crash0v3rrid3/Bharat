@@ -375,6 +375,12 @@ Explanation.―Where the territory for which the Bar Council is to be constitute
 54. Term of office of members of first State Bar Councils.―Notwithstanding anything contained in this Act, the term of office of the *** elected members of *** a State Bar Council constituted for the first time, shall be two years from the date of the first meeting of the Council:
 Provided that such members shall continue to hold office until the State Bar Council is reconstituted in accordance with the provisions of this Act.
 
+**Citation candidates**
+
+- [[Additional Documents/act/central/941dc4c8115bcdfe-ea3ce2bb6705]]
+- [[Provisions/additional/act/central/941dc4c8115bcdfe-ea3ce2bb6705#Provision 14]]
+- [[Provisions/additional/act/central/941dc4c8115bcdfe-ea3ce2bb6705#Provision 8]]
+
 ## Provision 55
 
 55. Rights of certain existing legal practitioners not affected.―Notwithstanding anything contained in this Act.—
@@ -405,6 +411,14 @@ Provided that such members shall continue to hold office until the State Bar Cou
 (4) Notwithstanding anything contained in this Act, all persons who, immediately before the 1st day of December, 1961, were advocates on the roll of the court of Judicial Commissioner in any Union territory under any law in force in that territory shall, for the purposes of clause (a) of sub-section (1) of section 17, be deemed to be persons who were entered as advocates on the roll of a High Court under the Indian Bar Councils Act, 1926 (38 of 1926) and every such person may, on an application made in this behalf, be admitted as an advocate on the State roll maintained in respect of that Union territory.
 58AA. Special provisions in relation to the Union territory of Pondicherry.―(1) Notwithstanding anything contained in this Act, all persons who, immediately before the date on which the provisions of Chapter III are brought into force in the Union territory of Pondicherry, were entitled to practise the profession of law (whether by way of pleading or acting or both) under any law in force in the said Union territory or who would have been so entitled had they not been in public service on the said date, shall for the purposes of clause (a) of sub-section (1) of section 17, be deemed to be persons who were entered as advocates on the roll of a High Court under the Indian Bar Councils Act, 1926 (38 of 1926), and every such person may, on an application made in this behalf within such time as may be specified by the Bar Council of Madras, be admitted as an advocate on the State roll maintained in respect of the said Union territory.
 (2) Notwithstanding anything contained in this Act, every person who, immediately before the date on which the provisions of Chapter IV are brought into force in the Union territory of Pondicherry, was practising the profession of law (whether by way of pleading or acting or both or in any other way) by virtue of the provisions of any law in force in the said Union territory, who does not elect to be or is not qualified to be, enrolled as an advocate under sub-section (1), shall, notwithstanding the repeal of the relevant provisions of such law by the Pondicherry (Extension of Laws) Act, 1968 (26 of 1968), continue to enjoy the same rights as respects practice in any court or revenue office or before any authority or person and be subject to the disciplinary jurisdiction of the same authority which he enjoyed, or, as the case may be, to which he was subject, immediately before the said date and accordingly the relevant provisions of the law aforesaid shall have effect in relation to such persons as if they had not been repealed.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/941dc4c8115bcdfe-ea3ce2bb6705#Provision 14]]
+- [[Provisions/additional/act/central/941dc4c8115bcdfe-ea3ce2bb6705#Provision 8]]
+
+## Provision 58AB
+
 58AB. Special provisions with respect to certain persons enrolled by Mysore State Bar Council.-Notwithstanding anything contained in this Act or any judgment, decree or order of any court or any resolution passed or direction given by the Bar Council of India, every person who was admitted as an advocate on the State roll by the State Bar Council of Mysore during the period beginning with the 28th day of February, 1963, and ending on the 31st day of March, 1964, on the basis of his having obtained a certificate of pleadership from the High Court of Mysore, shall, save as otherwise provided, be deemed to have been validly admitted as an advocate on that State roll and accordingly entitled to practise the profession of law (whether by way of pleading or acting or both):
 Provided that where any such person has elected to be enrolled as an advocate on the roll of any other State Bar Council, his name shall be deemed to have been struck off the roll of the State Bar Council of Mysore from the date he was enrolled by the other State Bar Council:
 Provided further that the seniority of such person, whether his name is borne on the State roll of the State Bar Council of Mysore, or on the State roll of any other Bar Council, shall, for the purposes of clause (d) of sub-section (3) of section 17, be determined by reckoning the 16th day of May, 1964, as the date of admission.
@@ -442,4 +456,8 @@ REPEAL OF CERTAIN ENACTMENTS Short title Extent of repeal
 2. The Legal Practitioners (Fees) Act, 1926 (21 of 1926) The whole.
 3. The States Reorganisation Act, 1956 (37 of 1956) Section 53.
 4. The Bombay Reorganisation Act, 1960 (11 of 1960) Section 31.
+
+**Citation candidates**
+
+- [[Additional Documents/act/central/941dc4c8115bcdfe-ea3ce2bb6705]]
 

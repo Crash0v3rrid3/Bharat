@@ -74,7 +74,6 @@ Explanation.— In this clause:—
 **Citation candidates**
 
 - [[Provisions/goa/2012-goa-the-goa-lokayukta-act-c52e0e114d-9bfa31070fef#Provision 3]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 3
 
@@ -222,10 +221,6 @@ Provided that the Lokayukta or Upa-Lokayukta, as the case may be, may require an
 (6) Subject to the provisions of sub-section (4), no person shall be compelled for the purpose of investigation and inquiry under this Act, to give any evidence or produce any document, which he could not be compelled to give or produce in proceedings before a Court.
 (7) For prosecution for an offence of giving or fabricating false evidence under section 193 of the Indian Penal Code, 1860 (Central Act 45 of 1860), when such an offence is alleged to have been committed in, or in relation to any proceeding before the Lokayukta or Upa-Lokayukta, as the case may be, the provisions of section 195 and 340 of the Code of Criminal Procedure, 1973 (Central Act 2 of 1974), shall apply to the Lokayukta or Upa-Lokayukta, as they apply in relation to the same offence, when such offence is alleged to have been committed in, or relation to, any proceeding in any Court subject to the modification that a complaint under section 340 shall be signed by the Lokayukta or Upa-Lokayukta or such officer of the Lokayukta as the Lokayukta or Upa-Lokayukta may appoint and for the purpose of the said sections 195 and 340 the Lokayukta is declared to be Court.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 16
 
 16. Reports of Lokayukta.— (1) (a) If, after investigation of any complaint involving an allegation, the Lokayukta or the Upa-Lokayukta, as the case may be, is satisfied that such allegation is substantiated either wholly or partly, he shall, by report in writing within a period of ninety days from the date of the completion of inquiry to the Government, communicate his findings and recommendations and as far as possible along with the relevant documents, materials, and other evidence to the competent authority concerned and a copy of the report regarding the findings and recommendations shall be submitted to the Government.
@@ -246,10 +241,6 @@ Provided that the Lokayukta or Upa-Lokayukta, as the case may be, may require an
 (ii) specified under sub-clause (ix) of clause (q) of section 2, shall be deemed to have been placed under suspension:
 Provided that if the public functionary is a member of an All India Service as defined in section 2 of the All India Services Act, 1951 (Central Act 61 of 1951), the State Government shall take action to keep him under suspension in accordance with the Rules or regulations applicable to his service.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-all-india-services-act-5157babe49-f6e4ce2645c4#Provision 2]]
-
 ## Provision 17
 
 17. Initiation of Prosecution.— If, after investigation into any complaint, the Lokayukta or Upa-Lokayukta, as the case may be, is satisfied that the public functionary has committed a criminal offence and that he should be prosecuted in a court of law for such an offence, then he may pass an order to the effect and the appropriate authority shall initiate prosecution against the public functionary concerned:
@@ -264,10 +255,6 @@ Provided that if prior sanction of any authority is required under any law for t
 (c) for the purpose of supplying information under the Right to Information Act, 2005 (Central Act 22 of 2005).
 (d) for such other purpose as may be prescribed.
 (3) The Lokayukta or the Upa-Lokayukta, as the case may be, may at his discretion, make available, from time to time, the substances of cases closed or otherwise disposed off by him which may appear to him to be of a general, public, academic or professional interest in such manner and to such persons as he may deem appropriate.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 19
 

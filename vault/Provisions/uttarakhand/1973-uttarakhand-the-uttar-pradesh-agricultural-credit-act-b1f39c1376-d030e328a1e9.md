@@ -91,10 +91,3 @@ SCHEDULE Declaration under section 6 (1) of the Uttar Pradesh Agricultural Credi
 (1)
 (2) Signature of Declarant FORWARDER with compliments of the Sub-Registrar with a request to record the particulars of the charge created under the declaration in his office. Manager/ Agent, ............... Bank,…………. Place................ Returned with complements to the Manager/Agent............................................... Bank..................... The charge created under the declaration has been duly filed. Sub-Registrar ................................
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 51]]
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-- [[Statutes/uttar-pradesh/1966-uttar-pradesh-the-uttar-pradesh-co-operative-societies-act-41e0066fa6-5aadb7bbddb2]]
-

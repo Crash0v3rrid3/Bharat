@@ -11,6 +11,37 @@ Original: [[Statutes/central/2022-new-delhi-international-arbitration-centre-for
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Maintenance of accounts and records.- The Centre shall maintain its accounts and prepare its annual statement of accounts, balance sheet, receipt and payment account and income and expenditure statement in the Forms of financial statements as specified in Forms ‘A’, ‘B’ and ‘C’ and Schedules 1 to XXIII annexed to these rules.
+
+## Provision 4
+
+4. Incurring of Expenditure by the Centre.- The Centre shall follow the provisions of General Financial Rules, 2017 while incurring or authorising any expenditure.
+
+## Provision 5
+
+5. Preparation and submission of annual statement of accounts of the Centre.-receipt and payment account and income and expenditure statement in Forms ‘A’, ‘B’ and ‘C’ and the Schedules I to XXIII annexed to these rules.
+(2) The annual statement of accounts balance sheet, receipt and payment account and income and expenditure statement of the Centre along with the Schedules I to XXIII shall be authenticated by the Chief Executive Officer of the Centre or the Chairperson of an Audit Committee constituted with the approval of Chairperson of the Centre for this purpose.
+(3) The Accounts statements shall then be approved by the Chairperson of the Centre and forwarded to the Comptroller and Auditor General of India, for the purposes of audit, within three months of the end of the financial year.
+(4) The duly audited annual statement of accounts and balance sheet of the Centre as certified by the Comptroller and Auditor General of India along with the audit report thereon for every financial year shall be forwarded by the Centre to the Central Government for laying before both the Houses of Parliament. Form —‘A’
+FINANCIAL STATEMENT New Delhi International Arbitration Centre (Amount in Rs.) SL | CORPUS/CAPITAL FUND AND LIABILITIES Schedule Current Previous No. Year Year Q) (2) (3) (4) (5)
+1. _| Corpus/Capital Fund I
+2. | Reserves and Surplus IL
+3. _| Earmarked/Endowment Funds Il
+4. | Secured Loans and Borrowings IV
+5. | Unsecured Loans and Borrowings Vv
+6. _| Deferred Credit Liabilities VI
+7. _| Current Liabilities and Provisions VIL
+8. | TOTAL
+9. | ASSETS
+10. | Fixed Assets VII
+11. | Investments - From Earmarked/Endowment Funds Ix
+12. | Investments - Others xX
+14. | Miscellaneous Expenditure (to the extent not written of or adjusted)
+15. | TOTAL
+16. | Significant Accounting Policies XXII
+
 ## Provision 17
 
 17. | Contingent Liabilities and Notes on Accounts XXIII Chief Executive Officer, Chairperson Audit Chairperson, NDIAC art II—ave 3(i) ARPT TUST: TATA 21 INCOME AND EXPENDITURE ACCOUNT FOR THE PERIOD/YEAR ENDED SI. INCOME Schedule Current Previous No. Year Year Q) (2) (3) 4 (5) Grants/Subsidies XII

@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) "debtor" means a person by whom any dues are payable; 8% Electricity Board I978: T.N. Act 29
 (4) "prescribed authority" means any person or authority subject to the control of the Board and authorised, whether by virtue of office or otherwise by the State Govern-ment, by notification, to perform the functions of the pres-cribed authority under this Act in and for such area, as may be specified in the notification.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Billst state the date by which paymen are to be made and con sequences of non-payment.—(1) Every bill for dues payable to the Board by a debtor shall be in the form prescribed by the Board and shall specify conspicuously the date,by which such dues are to be paid and shall be served in such manner as may be prescribed by rules. I

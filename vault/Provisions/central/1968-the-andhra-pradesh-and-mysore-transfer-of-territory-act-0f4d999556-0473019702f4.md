@@ -35,11 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) for the entry against “I. Andhra Pradesh”, the following shall be substituted, namely:— “The territories specified in sub-section (1) of section 3 of the Andhra State Act, 1953, sub-section (1) of section 3 of the States Reorganisation Act, 1956, the First Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959, and the Schedule to the Andhra Pradesh and Mysore (Transfer of Territory) Act, 1968, but excluding the territories specified in the Second Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959.”; and
 (b) in the entry against “9. Mysore”, after the words and figures “States Reorganisation Act, 1956”, the words, brackets and figures “but excluding the territory specified in the Schedule to the Andhra Pradesh and Mysore (Transfer of Territory) Act, 1968” shall be inserted.
 
-**Citation candidates**
-
-- [[Statutes/central/1953-the-andhra-state-act-efee9027f0-4505ac95274e]]
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 5
 
 5. Extent of parliamentary and assembly Constituencies.—As from the appointed day, the transferred territory shall cease to be part of Madhugiri parliamentary constituency and Bagepalli assembly constituency in the State of Mysore as delimited in Order No. 11 of the Delimitation Commission made under section 10 of the Delimitation Commission Act, 1962 (61 of 1962), and shall form part of Hindupur parliamentary constituency and Hindupur assembly constituency in the State of Andhra Pradesh as delimited in Order No. 3 of the Delimitation Commission made under the said section.

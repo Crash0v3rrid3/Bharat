@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) “Notification” means the notification published in the Telangana Gazette and the word “notified” shall be construed accordingly; and
 (f) “prescribed” means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 3
 
 3. Attachment of properties on default in respect of deposits.—Notwithstanding anything contained in any other law for the time being in force,-

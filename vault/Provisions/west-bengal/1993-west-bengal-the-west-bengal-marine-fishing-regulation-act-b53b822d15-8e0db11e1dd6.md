@@ -110,10 +110,6 @@ Provided that the authorised officer may, for sufficient reasons to be recorded 
 (5) Every vessel registered under this section shall display in the prescribed manner a registration mark assigned to it by the authorised officer.
 (6) No vessel, other than a registered vessel, shall be entitled to a licence under section 7.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-marine-products-export-development-authority-act-471892098a-cc31b165c9e8#Provision 11]]
-
 ## Provision 10
 
 10. Information to be given to authorised officer about movement of fishing vessel.—Where a registered fishing vessel moves from the area of one port to the area of another port, the owner of such fishing vessel shall give information to that effect in the prescribed manner to the authorised officer by whom such fishing vessel was registered and also to the port officer having jurisdiction over the area to which such fishing vessel moves.

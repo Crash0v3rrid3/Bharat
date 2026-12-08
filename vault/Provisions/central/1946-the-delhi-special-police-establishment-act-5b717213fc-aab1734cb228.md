@@ -85,7 +85,3 @@ Provided that the Committee shall consult the Director before submitting its rec
 (2) Notwithstanding anything contained in sub-section (1), no such approval shall be necessary for cases involving arrest of a person on the spot on the charge of accepting or attempting to accept any gratification other than legal remuneration referred to in clause (c) of the Explanation to section 7 of the Prevention of Corruption Act, 1988 (49 of 1988).
 7. Repeal of Ordinance 22 of 1946. Rep. by the Repealing and Amending Act, 1950 (35 of 1950), s. 2 and Sch. I.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 7]]
-

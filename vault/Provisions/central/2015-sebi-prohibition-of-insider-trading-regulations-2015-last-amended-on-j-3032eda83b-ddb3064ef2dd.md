@@ -327,7 +327,6 @@ SECURITIES AND EXCHANGE BOARD OF INDIA
 
 **Citation candidates**
 
-- [[Provisions/central/2005-the-right-to-information-act-77cb29fcce-0c4db1822aef#Provision 8]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+- [[Additional Documents/rules/central/b7b022ee63ea95ad-96a49dbc6ffe]]
+- [[Additional Documents/rules/central/df7e2e5e0b4fa2f8-d3823f45ee75]]
 

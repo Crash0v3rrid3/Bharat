@@ -28,11 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE CENTRAL VIGILANCE COMMISSION
 
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 2]]
-- [[Statutes/central/2014-the-lokpal-and-lokayuktas-act-0bd9b50498-f9a20a9f5ef0]]
-
 ## Provision 3
 
 3. Constitution of Central Vigilance Commission.—(1) There shall be constituted a body to be known as the Central Vigilance Commission to exercise the powers conferred upon, and to perform the functions assigned to it under this Act and the Central Vigilance Commission constituted under sub-section (1) of section 3 of the Central Vigilance Commission Ordinance, 1999 (Ord. 4 of 1999) which ceased to operate, and continued under the Government of India in the Ministry of Personnel, Public Grievances and Pensions (Department of Personnel and Training) Resolution No. 371/20/99-AVD. III, dated the 4th April, 1999 as amended vide Resolution of even number, dated the 13th August, 2002 shall be deemed to be the Commission constituted under this Act.
@@ -117,11 +112,6 @@ Provided that till such time a notification is issued under this clause, all off
 (ii) such level of officials or staff of the corporations established by or under any Central Act, Government companies, societies and other local authorities, owned or controlled by the Central Government, as that Government may, by notification in the Official Gazette, specify in this behalf:
 Provided that till such time a notification is issued under this clause, all officials or staff of the said corporations, companies, societies and local authorities shall be deemed to be the persons referred in clause (d) of sub-section (1).
 
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 4]]
-- [[Provisions/central/2014-the-lokpal-and-lokayuktas-act-0bd9b50498-f9a20a9f5ef0#Provision 20]]
-
 ## Provision 8A
 
 8A. Action on preliminary inquiry in relation to public servants.—(1) Where, after the conclusion of the preliminary inquiry relating to corruption of public servants belonging to Group C and Group D officials of the Central Government, the findings of the Commission disclose, after giving an opportunity of being heard to the public servant, a prima facie violation of conduct rules relating to corruption under the Prevention of Corruption Act, 1988 (49 of 1988) by such public servant, the Commission shall proceed with one or more of the following actions, namely:—
@@ -129,10 +119,6 @@ Provided that till such time a notification is issued under this clause, all off
 (b) initiation of the disciplinary proceedings or any other appropriate action against the concerned public servant by the competent authority;
 (c) closure of the proceedings against the public servant and to proceed against the complainant under section 46 of the Lokpal and Lokayuktas Act, 2013 (1 of 2014).
 (2) Every preliminary inquiry referred to in sub-section (1) shall ordinarily be completed within a period of ninety days and for reasons to be recorded in writing, within a further period of ninety days from the date of receipt of the complaint.
-
-**Citation candidates**
-
-- [[Provisions/central/2014-the-lokpal-and-lokayuktas-act-0bd9b50498-f9a20a9f5ef0#Provision 46]]
 
 ## Provision 8B
 
@@ -192,10 +178,6 @@ EXPENSES AND ANNUAL REPORT
 (3) On receipt of such report, the President shall cause the same to be laid before each House of Parliament.
 CHAPTER V
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 4]]
 
 ## Provision 15
 
@@ -306,10 +288,6 @@ Provided further that no such extension shall be granted after the completion of
 (b) such officers as are appointed by the Central Government in corporations established by or under any Central Act, Government companies, societies and local authorities owned or controlled by that Government.
 (2) Notwithstanding anything contained in sub-section (1), no such approval shall be necessary for cases involving arrest of a person on the spot on the charge of accepting or attempting to accept any gratification other than legal remuneration referred to in clause (c) of the
 Explanation to section 7 of the Prevention of Corruption Act, 1988 (49 of 1988).”.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 7]]
 
 ## Provision 27
 

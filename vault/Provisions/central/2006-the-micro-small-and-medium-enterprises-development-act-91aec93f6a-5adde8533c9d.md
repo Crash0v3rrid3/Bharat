@@ -46,12 +46,6 @@ Explanation.—For the purposes of this clause,—
 CHAPTER II
 NATIONAL BOARDFOR MICRO, SMALLAND MEDIUM ENTERPRISES
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1981-the-national-bank-for-agriculture-and-rural-development-act-eec68d3dd4-7ce80eb67350#Provision 3]]
-- [[Provisions/central/1989-the-small-industries-development-bank-of-india-act-48c5cce734-4722760227e6#Provision 3]]
-
 ## Provision 3
 
 3. Establishment of Board.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Board to be known as the National Board for Micro, Small and Medium Enterprises.
@@ -138,12 +132,6 @@ Explanation 2.—It is clarified that the provisions of section 29B of the Indus
 (d) the possibility of promoting and diffusing entrepreneurship inmicro, small or medium enterprises; and
 (e) the international standards for classification of small and medium enterprises.
 (9) Notwithstanding anything contained in section 11B of the Industries (Development and Regulation) Act, 1951 (65 of 1951) and clause (h) of section 2 of the Khadi and Village Industries Commission Act, 1956 (61 of 1956),the Central Government may, while classifying any class or classes of enterprises under sub-section (1), vary, from time to time, the criterion of investment and also consider criteria or standards in respect of employment or turnover of the enterprises and include in such classification the micro or tiny enterprises or the village enterprises, as part of small enterprises.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 11B]]
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 29B]]
-- [[Provisions/central/1956-the-khadi-and-village-industries-commission-act-8b7f927285-4b9b10485172#Provision 2]]
 
 ## Provision 8
 

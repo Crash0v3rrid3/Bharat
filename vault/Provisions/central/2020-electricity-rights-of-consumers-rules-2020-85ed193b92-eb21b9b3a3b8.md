@@ -11,16 +11,8 @@ Original: [[Statutes/central/2020-electricity-rights-of-consumers-rules-2020-85e
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
+## Provision 2
 
-1. Short title and commencement.—(1) These rules may be called the Electricity (Amendment) Rules, 2020.
-(2) They shall come into force on the date of their publication in the Official Gazette.
-2. In the Electricity Rules, 2005, in rule 7,-
-(a) In the marginal heading, the word ―Consumer Redressal Forum and‖ shall be omitted;
-(b) sub-rule (1) and the proviso thereof shall be omitted. F. No. 23/05/2020-R&R GHANSHYAM PRASAD, Jt. Secy. Note: The Principal Rules were published 2005 in the Gazette of India vide notification number G.S.R. 379 (E), dated the 8th June, 2005 and last amended vide notification number G.S.R. 667(E), dated the 26th October, 2006.
-NOTIFICATION New Delhi, the 31st December, 2020 G.S.R. 818(E).—In exercise of the powers conferred by sub-section (1) read with clause (z) of sub-section (2) of section 176 of the Electricity Act, 2003 (Act 36 of 2003), the Central Government hereby makes the following rules, namely:-
-1. Short title and commencement.- (1) These rules may be called the Electricity (Rights of Consumers) Rules, 2020.
-(2) They shall come into force on the date of their publication in the Official Gazette.
 2. Definitions.- (1) In these rules, unless the context otherwise requires,-
 (a) ―Act‖ means the Electricity Act, 2003;
 (b) ―applicant‖ means an owner or occupier of any premises who files an application form with a distribution licensee for supply of electricity, increase or decrease in sanctioned load or contract demand, change in title or mutation of name, change in consumer category, disconnection or restoration of supply, or termination of agreement, shifting of connection or other services as the case may be, in accordance with the provisions of the Act, rules and regulations made thereunder;
@@ -42,7 +34,13 @@ NOTIFICATION New Delhi, the 31st December, 2020 G.S.R. 818(E).—In exercise of 
 (iv) for touring cinemas, theatres, circuses, fairs, exhibitions, melas or congregations.
 (o) ―unauthorised use of electricity‖ has the meaning as assigned to it under section 126 of the Act.
 (2) The words and expressions used and not defined in these rules but defined in the Act shall have the meanings assigned to them in the Act and in absence thereof, the meanings as commonly understood in the electricity supply industry.
+
+## Provision 3
+
 3. Rights and Obligations.- It is the duty of every distribution licensee to supply electricity on request made by an owner or occupier of any premises in line with the provisions of Act. It is the right of consumer to have minimum standards of service for supply of electricity from the distribution licensee in accordance with the provisions made in these rules.
+
+## Provision 4
+
 4. Release of new connection and modification in existing connection.- (1) The distribution licensee shall prominently display on its website and on the notice board in all its offices, the following; namely:-
 (a) detailed procedure for grant of new connection, temporary connection, shifting of meter or, service line, change of consumer category, enhancement of load, reduction of load or change in name, transfer of ownership and shifting of premises etc;
 (b) address and telephone numbers of offices where filled-up application forms can be submitted;
@@ -64,10 +62,6 @@ NOTIFICATION New Delhi, the 31st December, 2020 G.S.R. 818(E).—In exercise of 
 Provided that where such supply requires extension of distribution mains, or commissioning of new sub-stations, the distribution licensee shall supply the electricity to such premises immediately after such extension or commissioning or within such period as may be specified by the Commission.
 (12) If a distribution licensee fails to supply electricity within the period specified by the Commission, it shall be liable to a penalty as may be determined by the Commission, which shall not exceed one thousand rupees for each day of default.
 (13) For electrified areas up to 150 kW or such higher load as the Commission may specify the connection charges for new connection shall be fixed on the basis of the load, category of connection sought and average cost of connection of the distribution licensee so as to avoid site inspection and estimation of demand charges for each and every case individually. The demand charges, in such cases, may be paid at the time of application for new connection.
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 176]]
 
 ## Provision 5
 
@@ -108,21 +102,36 @@ Provided that the billing details of last one year for all consumers shall also 
 (10) If any bill is served with a delay of such period as specified by the Commission, not exceeding sixty days, the consumers shall be given a rebate of two to five percent as specified by the Commission.
 (11) The information regarding the authority with whom grievance or complaint pertaining to bill can be lodged shall be provided along with the bill and the same shall also be made available on distribution licensees’ website.
 (12) In case of vacation of premises, the distribution licensee shall arrange to take a special reading of the meter on receiving the consumer’s written request and issue a final bill including all arrears till the date of billing and issue a No-Dues Certificate on receiving final payment, within a time period not exceeding seven days from the receipt of such final payment.
+
+## Provision 7
+
 7. Method of payment of Bills.- (1) Consumer shall have the option to pay bills online or offline.
 (2) Bill amount of more than one thousand rupees or an amount specified by the Commission shall mandatorily be paid online. Commission shall specify a suitable incentive or rebate for payment through online system.
 (3) For bill amounts less than or equal to one thousand rupees consumer may pay the bill through cash or cheque or demand draft or electronic clearing system at designated counters of a bank or through credit or debit cards or online payment through distribution licensees’ web portal or any digital mode of payment and any change or further addition in the mode of payment shall be more user friendly for the consumers than the prevailing system.
 (4) The distribution licensee shall establish online portal as well as sufficient number of collection centres or drop boxes at suitable locations with necessary facilities, where consumer can deposit the bill amount with ease.
+
+## Provision 8
+
 8. Advance payment of bills.- (1) In case of post payment meters, when a domestic consumer gives prior information in writing about his continued absence from residence, the distribution licensee shall not send any notice or provisional bill to the consumer provided that the consumer pays the fixed charges for such period in advance and his supply line shall not be disconnected.
 (2) Interest shall be paid on advance amount paid under sub-rule (1), at such rate as may be decided by the Commission.
+
+## Provision 9
+
 9. Disconnection and reconnection.- (1) (a) In case a consumer desires that his meter to be permanently disconnected, he shall apply for the same to the distribution licensee and the licensee shall arrange for a special meter reading and prepare a final bill.
 (b) The disconnection shall be done immediately after payment of the final bill. The balance amount due to any consumption between the final reading and the permanent disconnection, if any, may be adjusted against the security amount with the distribution licensee. The remaining security deposit shall be refunded to the consumer within such period as specified by the Commission, not exceeding seven days.
 (2) In case the disconnection has been done on account of non-payment of past dues, the licensee shall reconnect the consumer’s installation within such time as specified by the Commission, not exceeding six working hours of receipt of past dues and other charges as applicable.
 (3) Pre-payment meters will be designed to automatically cut off supply when the amount credited is exhausted. This shall however not be treated as a disconnection and the supply will be resumed whenever the meter is recharged.
+
+## Provision 10
+
 10. Reliability of supply.- (1) The distribution licensee shall supply 24x power to all consumers. However, the Commission may specify lower hours of supply for some categories of consumers like agriculture.
 (1) The Commission shall specify the following parameters to maintain the reliability of supply by the distribution licensee; namely:-
 (a) total duration and frequency of outages per consumer in a year -a. System average interruption duration index (SAIDI); b. System average interruption frequency index (SAIFI);
 (b) the minimum outage time (in minutes) that the distribution licensee shall consider for the calculation of SAIDI or SAIFI, as the case may be
 (2) The distribution licensee shall put in place a mechanism, preferably with automated tools to the extent possible, for monitoring and restoring outages.
+
+## Provision 11
+
 11. Consumer as prosumer.-(1) While the prosumers will maintain consumer status and have the same rights as the general consumer, they will also have right to set up Renewable Energy (RE) generation unit including roof top solar photovoltaic (PV) systems – either by himself or through a service provider.
 (2) Renewable Energy (RE) generation unit may also be set up on other part of the premises of the prosumers, apart from the roof, however the total generation capacity of the RE unit shall not exceed the limit as specified by the Commission.
 (3) The Commission shall lay down regulations on Grid Interactive Roof top Solar PV system and its related matters with timelines of not exceeding six months from the date of notification of these rules, in case the same has not been notified.
@@ -151,8 +160,14 @@ Provided that the billing details of last one year for all consumers shall also 
 (12) In case of any delay on the part of distribution licensee without any just cause, the Licensee shall be liable to pay compensation to the consumer at a rate which shall not be less than five hundred rupees per day for each day of default.
 (13) The energy generated by prosumer shall be adjusted against energy consumed or the bill amount, depending on whether net metering or gross metering is applicable.
 (14) The distribution licensee shall pass on the financial incentives to the prosumers, as may be provided under various schemes and programmes of the Central and State Governments.
+
+## Provision 12
+
 12. Standards of performance.- (1) The Commission shall notify the standards of performance for the distribution licensees as per sub-section (1) of section 57 of the Act and in consonance with the rules or regulations made thereunder.
 (2) The Commission shall determine the compensation amount to be paid to the consumers by the distribution licensees for violation of standards of performance as per sub-section (2) of Section 57 of the Act.
+
+## Provision 13
+
 13. Compensation mechanism.- (1) Consumer shall be automatically compensated for those parameters which can be monitored remotely when it can be successfully established that there is a default in performance of the distribution licensee.
 (2) The Commission shall notify regulations for establishment of mechanism, by the distribution licensee, for automatic payment of compensation amount determined under the provisions of sub-section
 (2) of section 57 of the Act within six months from the notification of these rules.
@@ -169,9 +184,15 @@ Provided that the billing details of last one year for all consumers shall also 
 (ix) bill related complaints.
 (5) The distribution licensee, within six months from the date of notification of the regulations by the Commission under sub-rule (2), shall create an online facility on which consumers may register and claim the compensation amount. The information in this regard shall be widely circulated among consumers through appropriate means including mass media, bills, SMS, e-mails or by uploading on licensee’s website.
 (6) In all cases of compensation, the payment of compensation shall be made by adjustment against current or future bills for supply of electricity, within stipulated time from the determination of claim as specified by the Commission.
+
+## Provision 14
+
 14. Call Centre for Consumer Services.- (1) For providing common services like new connection, disconnection, reconnection, shifting of connection, change in name and particulars, load change, replacement of meter, no supply, the distribution licensee shall establish a centralised 24x toll-free call centre with effect from such date as may be specified by the Commission.
 (2) While other modes to provide services like paper application, email, mobile, website, etc., may continue, the licensees shall endeavour to provide all services through a common Customer Relation Manager (CRM) System to get a unified view of all the services requested, attended and pending, at the backend for better monitoring and analytics.
 (3) The CRM shall have facilities for sms,email alerts, notifications to consumers and officers for events like receipt of application, completion of service, change in status of application, etc; online status tracking and auto escalation to higher level, if services are not provided within the specified time period.
+
+## Provision 15
+
 15. Grievance redressal mechanism.- (1) The distribution licensee shall establish Consumer Grievance Redressal Forum (CGRF) under sub-section (5) of section 42 of the Act at different levels to cater the needs of the sub- division, division, circle, zone, company level. The forum shall be headed by an officer of the licensee of appropriate seniority. The forum shall consist of officers of the licensee and have not more than four members as consumer and prosumer representatives. The Appropriate Commission shall nominate one independent member who is familiar with the consumer affairs. The forum may be assigned different types of grievances depending on the nature of the grievance and the level at which it can be best resolved.
 Provided that the manner of appointment and the qualification and experience of the persons to be appointed as member of the forum and the procedure of dealing with the grievances of the consumers by the Forum and other similar matters would be as per the guidelines specified by the Commission.
 (2) The licensee shall specify the time within which various types of grievances by the different levels of the forums are to be resolved. Normally, a grievance shall be decided with in a period of thirty days and in any case not exceeding forty five days from the date of receipt of such grievance. The consumer aggrieved by the decision of sub-divisional or divisional or circle forum will have the option to approach the company level forum before making an appeal to the Ombudsman.
@@ -180,6 +201,9 @@ Provided that the manner of appointment and the qualification and experience of 
 (5) The distribution licensee shall set up a mechanism for monitoring of the grievances redressal.
 (6) The licensee will send quarterly reports to the Ombudsman and to the Commission, in respect of standards of performance, other performance parameters and consumer grievances related information showing the extent to which the time schedule has been followed in redressing the consumer grievances.
 (7) The performance of CGRF shall be monitored by the Commission.
+
+## Provision 16
+
 16. General Provisions.- (1) The distribution licensee shall provide access to various services such as application submission, monitoring status of application, payment of bills, status of complaints raised ,etc., to consumers through its website,web portal, mobile app and its various designated offices area-wise.
 (2) The distribution licensee shall provide all services such as application submission, payment of bills, etc., to senior citizens at their door-steps.
 (3) The details of scheduled power outages shall be informed to the consumers. In case of unplanned outage or fault, immediate intimation shall be given to the consumers through SMS or by any other electronic mode along with estimated time for restoration. This information shall also be available in the call center of the distribution licensee.

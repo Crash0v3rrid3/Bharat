@@ -11,6 +11,35 @@ Original: [[Statutes/odisha/1982-odisha-the-odisha-higher-secondary-education-ac
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. (1) This Act may be called' 'i& ' ~ i g h & ~ ~ i i d i v hyu cation Act,. , I, I.. - L,.,,,,,: !
+(2); ~t l=iteh&:t o thie whble thb state ' o f. ~ d ~ i a.
+(3) It a,m be'deemed to have come into force with effect f&m tho 7th day of. Sefi&&'iri '-... -,,,., 2,; i. h, -tIb. is-.. & t;-u' I1l&& - f &j. ntek,o;theik'i& reqws;, - -, : ). _.,.:!I-. ' ! _, "
+(a) '+depie, y*~" means, t&e year wmepcing on the. &st day of {une 4 (C) "&geJy means a Cqllege.affilist,d'to-anyU niversity; (4 "Committee" maas a Committee of the Council;,,,
+(e): c". C. Q. U O - Y*~ m + the eij.iIh'e i, ~' o f kiihir ~ ~ ~&;$d&d ~ ,, ' I, - I I. I I;:.,,.:., V) "Expmioatioo" mema an examination conducted by the C @ d i
+(8) "G over:nm&' m q t he Gqvequnent:o f - +e,,.Sta. t e of Ori, ss - a;.,
+(h) "Headmaster" meaas the head of the teaching staff of a Higher Secondary School by whatever name he may be desidite;
+(i) " Higher Secondary Course" means came immediately-'!fdflo$&j the High School Certifiate course and covering a peripd of two acadqp?ic Yw, whch is provided for eithter in a coUti+';Gr- d ' Ifighk?,Secondi~y:S chool and indud& Arts,. Scien*, Commerce- and Vocational Courses; Cf "Higher Secondary Education" means such, general and Vorrational edua* tion Forming ijh. itself a complete pdrposive w h l e which imrndhtdy follows Secondary Edutration as has bees defined in the Orissa Secondary EducationA ct, afid immediatklhly pseceiles a stage of eduation oantroud by any University;
+(k) "Higher Secopdary School" means an Educational institution prepating candidites fbr't he &nation of the Council sad recagnised as such by the Council, but does not include for the purpose of this Act and the RegUhtioni nude thereunder that pact of the instimtion w h i c h -, p r e candidates for examinations other than Higher Semndary Exarmnabon3 ;; ~ -: ~ G H ES ER a m m I 'B DUCAmoN Am,,,1982 - i ': I *.: " i (Secs. 2-3)'--. ' -. ' bthye C. Gbu-n?cp,l)e&n, prf,o -,+o rid biy*.: a ! & n ~ y. & kd so S c f b ~t~gon~ opf$ in&divifduja;lsi h.angd:Ir: f& k y l &'s&~edd & by t ' to the Higher Secondaq Examimtioncin ' aciordance with the Regulations and includes a College or part of a College which prepares candidates for suc.. h. exqrm-in,a tion;
+(m) " prescribed"'m&is '--p'rk&ibed by the ' remlations made under Ihe Act I (4" principal" means the head of the teaching s M o f a college by whatevex
+(p) "rmgaition" means a recognition for the puroses of adrmsslon to $e Its gmmmatial variations shall be construed accordingly; tr) "text-book" meas any,.book,,.gres@bedberd,,moreIn ded.$or theex.a m... ina-;I tion In accords*;' Gth the iegulatibns; by law. mditudtlon 3. (I.) Governmel.iIt,;Ih.a'l.l & - n s&hte'i &&il called 'ihe coii'&cil of I ' H.. ~, g,I h, - e,;. r S e i -d. a ry : ~ ~ n q l ~ ~ s bhea. la l, body corporafe,with perpefual sycesd,on and a common seal w~thp ower.t acquire and hold property, botli movable 'and imin'ov~ble. ' Dd aubject to the provisions of Lhis Act, to transfer any property held by it and to conttact.snd do all other things necessary for the purpose, s. of its constituhon and may me w' be'sued, In'its corpbrate.name; !,r:, -, I ~ !, ~ S ~:.,. 'r. !. -
+(3) he' 'Councii shall &&st 'of the' foll&ving.mehbeis, namely:-',
+(iii) ~ i r e d t boif Public ~nsiruction(H igher Education), Orissa,
+(v)~ k i d e n t,B oard o f ~b&ndtuyEducation, Orissa I - ' (vo Director of Technical Education and Training, 0ris, : (vii) Prin. cip, al, - R., - e gional College' of Educstion, ~ ' h&n. e s < w ' ar..:., I...' (ix) prin, c. i pal, - C;;-! o l:. l; e ge of P L, h. y < s I,i, ' ! c., a l E: d ' uc, atio,,,. n,. C, u.;; tta. c, k,.. -....,,..,,.,
+(x) Director, National Cadet Corps or his nosnee;';' " ' -', '..;P,.. $HE ORISSA HIGHER SECONDARY.EDUCATI;ON ACT;I982 Orissa Act of
+(6) Members to be nominated by + G overnment--L,.. -..
+(i) arepresentativeof the Education and Youth Semicis Department-not below the rank of a Depury Secretary; , I...,.,
+(ii) a representative of the Finance Department not below, the-rank of a Deputy Secretary;.
+(iii) ten Principals of Colleges including Junior Colleges, if a-ny; -... I... (iv) five Headmasters, o f m- ~, i g h e rS eco,. n da. - ry -Scho - ol, s t, o the exted~a valiable;
+(v) ten registered teachers of remggsed Colleges including. Junior Colleges;
+(vi) five registered teachers of Higher Secondary Schools to the extent avalible; ... (vii) three Circle Inspectors of Schools;
+(viji) not more than ten specialists in vocational subjects prescribed for the Higher Secondary Course... I I ( 1 Elected Members--
+(i) three members o f 't he Orissa bgistative Assembly to be elected from among themselevs;
+(ii) cine representative from each of the Unkersities in the Siate to be elected by the members of the respective Academic Councils from among themselves:
+(iii) one representative of the Board of Secondary Education to be elected by the members of the Board. ( ) T h e Council may coopied. persons not exceeding five. a~ extraordinary members for any bpecid purpose. (51 Notwithstanding anything contained in this Act, for thepurpose of constirut-jag' the Couadd for the &st time, the members specified in clause (c) of sub-section
+(3) shall be nominated by the 'Government, so far so may be, from among persons belonging to the categolies spec5ed in items (g to (iii) of that clause and the .members so nominated shall hold cffice for a pe~iodo f two years.
+
 ## Provision 4
 
 4. T c r m v et.—( ) Members other than ex offief and co-opted members shall ho1'd ofice for of m a a term of five years from the date of the notification under section.

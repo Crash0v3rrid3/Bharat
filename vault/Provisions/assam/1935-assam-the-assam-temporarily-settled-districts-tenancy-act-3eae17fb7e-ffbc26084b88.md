@@ -284,10 +284,6 @@ Provided that such tenant was under the terms '—} of his engagem ent with his 
 (3) The judgment-debtor, or any person whose interests are affected by the sale, may pay money into Court under this section.
 (4) Th e withdrawal of the amount deposited under this section or section 121 by the decree-holder landlord shall not operate as an admission of the trans­ ferability o f the holding sold in execution of the decree V
 
-**Citation candidates**
-
-- [[Statutes/arunachal-pradesh/1913-arunachal-pradesh-the-bengal-public-demands-recovery-act-9e7a4f3e06-9898599c8fff]]
-
 ## Provision 119
 
 119. r te­ ving ourt duct nt.—When a holding is advertised for sale—

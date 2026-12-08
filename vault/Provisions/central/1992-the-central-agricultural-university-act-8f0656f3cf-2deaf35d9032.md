@@ -403,7 +403,3 @@ Provided also that if there is no Professor or Reader, in a Department, the Dean
 11. (1) Every Librarian shall be appointed by the Board on the recommendation of the Selection Committee constituted for the purpose and he shall be a whole-time salaried officer of the University.
 (2) Every Librarian shall exercise such powers and perform such duties as may be assigned to him by the Board. Constitution, powers and functions of the Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1971-the-north-eastern-council-act-cf5b069e1e-8692b9de031a#Provision 3]]
-

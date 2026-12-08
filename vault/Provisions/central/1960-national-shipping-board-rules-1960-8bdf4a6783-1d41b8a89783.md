@@ -92,11 +92,6 @@ Provided that where the Central Government considers that a non-official member 
 108. Allowances to be paid to the official members: An official member shall be governed by the rules formed by the Central Government for grant of traveling allowance and daily allowance as applicable to him while discharging his official duties. Sd/-(S.K.Kakar) ( No.SS.18016/1/90-SL) Note: The principal Rules were published vide Notification GSR 92, dated 23.1.1960 and have been amended vide Gazette Notifications (GSR 1111, dated 24.9.1960 and GSR 12242, dated
 22. 10.1960.
 
-**Citation candidates**
-
-- [[Statutes/central/1954-the-salary-allowances-and-pension-of-members-of-parliament-act-85834730d2-2db5d4acda79]]
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 11
 
 11. Controlling office for the purpose of sanctioning travellling and daily allowances – The Director General or the Sr. Deputy Director General of Shipping shall be the Controlling Officer in respect of traveling allowance and Daily Allowance for the non-official Members of the Board. ( No.40-MD(134)/59) sd/-(S.K. GHOSH) Deputy Secretary to the Government of India

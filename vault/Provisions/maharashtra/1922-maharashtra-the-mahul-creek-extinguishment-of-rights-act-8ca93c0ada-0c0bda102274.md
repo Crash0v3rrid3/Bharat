@@ -26,7 +26,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Compensation shall be determined and awarded in accordance, as nearly as may be, with the provisions of the Land Acquisition Act, 1894 (I of 1894), by the said Collector, or, if his award is not accepted, by the Court.
 SCHEDULE (See section 2) The site of the drawbridge is about 600 feet, measured along the western edge of the Mahul Creek, to the north of the centre line of the Pakdi Creek, as shown on City Survey Sheet No. 587, and 900 feet measured along the western edge of the Mahul Creek to the south of the centre line of the Chandani Creek, as shown on City Survey Sheet No. 589. It is approximately 730 feet to the east of the old Tower situate near the Laxman Govind Salt Pan Works as shown on City Survey Sheet No. 587.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

@@ -11,6 +11,71 @@ Original: [[Statutes/rajasthan/1952-rajasthan-the-rajasthan-medical-act-18112b48
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 4
+
+4. Constitution of Council.-The said Council shall consist of the following members, namely:-
+(a) A President to be nominated by the Government;
+(b) Three members to be nominated by the Government;
+(c) One member to be elected from amongst the member of the faculty of medicine by the Senate of the University of Rajputana;
+(d) One member to be elected by and from among the staff of each Medical School or College affiliated to the University of Rajputana;
+(e) Three members to be elected from amongst themselves by registered practitioners who are graduates in Medicine or Surgery;and
+(f) Three members to be elected from amongst themselves by registered practitioners other than those referred to in clause (e).
+5. Nomination of Members in default of election:-If any electoral body referred to in section 4 does not, by such date as may be prescribed, elect a person to be a member of the Council, the Government shall nominate a member in his place; and any person so nominated shall be deemed to be a member as if he had been dully elected by such body.
+6. Disqualifications for Membership:-A person shall be disqualified for being elected or nominated a member of the Council if he:-
+(a) Is not a registered practitioners, or
+(b) Has been sentenced by any court for any non-bailable offence, such sentence not having been subsequently reversed or quashed,and such person’s disqualification on account of such sentence not having been removed by any order which the Government is hereby empowered to make,if it thinks fit,in this behalf,or
+(c) Is an undischarged insolvent, or
+(d) Has been adjudged by a competent court to be of unsound mind.
+7. Publictaion of names of members:-The names of every member elected or nominated under section 4 or section 5 shall be published by the Government in the Rajasthan gazette.
+8. Leave of absence to members:-The Council may permit any member to absent himself from meetings of the Council for any period not exceeding six months.
+9. Cessation of Membership:-
+(1) A member of the Council shall be deemed to have vacated his seat-
+(a) on sending his resignation in writing to the President or Registrar; or
+(b) on his absence without excuse sufficient in the opinion of the Council from three consecutive meetings of the Council, or
+(c) on his absence out of India for six consecutive months; or
+(d) on his becoming disqualified for election or nomination as a member for any of the reasons mentioned in section 6,or
+(e) on expiry of the term mentioned in section 11, and, in the case of a member electedunder clause (c) or clause (d) of section 4, on his ceasing to be a member of the Faculty of Medicine, or as the case may be, a member of the staff of a Medical School or College.
+(2) On the occurrence of any vacancy referred to in sub-section –(1) the President of the Council shall forthwith report the fact of such vacancy to the Government.
+10. Filling of Casual Vacancies:-When the place of a nominated or elected member of the Council becomes vacant by his death or by his ceasing to be a member as provided in sub-section(1) of section 9, a new member shall be nominated or elected within one month in the manner provided by section 4, and shall hold office so long as the member whose place he fills would have been entitled to hold office if such vacancy had not occurred:
+Provided that no act of the Council or of its members shall be deemed to be invalid by reason only that the number of members of the Council at the time of performance of such act was less then the number provided by section 4.
+11. Terms of office of members:-
+(1) The term of office of the first members elected or nominated under section 4 or section 5 shall commence on such days as may be appointed by the Government.
+(2) Subject to the provisions of section 9, sub-section (1),and section 10, the term of office of members shall be three years.
+(3) Any member shall, if not disqualified for any of the reasons mentioned in section 6, be eligible for re-election or re-nomination at the end of his term of office.
+12. Meetings:-
+(1) The Council shall make regulations to regulate-
+(a) the times and place at which its meeting shall be held,
+(b) the issue of notice convening such meetings,
+(c) the conduct of business threat, and
+(d) the appointment powers and duties and procedure of special committees including special committees appointed under sub-section(2) of section 19:-
+Provided that-
+(i) no business shall be transacted at any meeting of the Council unless a quorum of six members be present,and
+(ii) Save as provided in section 17 and section 25, all questions arising at any meeting of the Council shall be decided by the votes of majority of the members present and voting, or in case of any equality of votes, by the casting vote of thw member presiding at the meeting.
+(2) Until such time as the regulations referred to in sub-section(1) have come into operation,it shall be lawful for the President to summon a meeting at such time and place as to him shall seem expedient by letter addressed to each member.
+13. Payment of fees and travelling expenses to member:-There shall be paid to the members of the Council such fees for attendance at meetings of the Council or of special committees and such reasonable travelling expenses for such attendance for such journeys-under-taken in the discharge of their duties under this act, as may,from time to time, be allowed by the Council and approved by the Government.
+14. Registrar and establishment for the Council:-
+(1) With the previous sanction of the Government, the Council-a. Shall appoint a Registrar. b. May grant leave to such Registrar and appoint a person to act in his place, and c. Shall pay to the Registrar and to person (if any appointed to act in his place such salary and such allowances (if any) as the Council may determine.
+(2) The Council may appoint such other officers and such clerks and servants as it may consider necessary for the purposes of this Act, and shall pay them such salary as the Council may determine.
+(3) The Registrar shall act as secretary to the Council.
+(4) Every person appointed under sub-section (1) and sub section (2) shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.
+15. Register of Registered Practitioners:-
+(1) The Council shall as soon as conveniently may be after the commencement of this Act and from time to time as occasion may require, make orders for regulating the maintenance of a register of registered practitioners.
+(2) The said register shall be kept in such form as may be prescribed by rule made under section 33.
+16. Maintenance of Register by Registrar:-
+(1) The Registrar shall keep the register of registered practitioners in accordance with the provisions of this Act and of any orders made by the Council and shall from time to time make all necessary alterations in the registered addresses or appointments, and the registered qualifications or titles, of such practitioners and erase the names of any practitioners who have died.
+(2) To enable the Registrar to fulfill the duties imposed upon him by sub-section (1), he may send through the post a letter to any registered practitioners addressed to him according to his registered address or appointment to inquire whether he has ceased to practice or whether his residence or appointment has been changed, and if no answer to any such letter is received within a period of six months from its dispatch, the Registrar may erase the name of such registered practitioners from the register: Provide that any name erased under this sub-section may be re-entered in the register under the direction of the Council.
+17. Persons Entitled to be Registered:-Subject to the provisions hereinafter contained and on payment of such fees as may be prescribed in this behalf by regulations made under section 33, every person who:-
+(a) is possessed of any of the Indian medical qualifications for the time being recognized for the purpose of, and included in the First Schedule to, the Indian Medical Act,1933,or
+(b) is possessed of any of the foreign medical qualification for the time being recognized for the purpose of, and included in the Second Schedule to, the said Act, or
+(c) being possessed of a foreign medical qualification other than those referred to in clause(b), has been recommended for registration as a special case on individual merit by the Medical Council Of India established under section 3 of the said Act, shall be entitled to have his name entered in the register of registered practitioners, whether or not such person practice or intends to practice:
+Provided that the Council may refuse to permit the registration of the name of any persons
+18. Additional qualification for registration:-If the Council is satisfied that, in addition to the Indian medical qualifications for the time being included in the First Schedule to the Indian Medical Council Act, 1933, any title granted or qualification certified by any University, Medical College or School, Medical Corporation, examining body or other institution in India is a sufficient guarantee that persons holding such title or qualification possess the knowledge and skill requisite for the efficient practice of medicine, surgery and midwifery, it may make a report to that effect to the Government which may if it thinks fit, thereupon direct, by notification in the Rajasthan Gazette, that the holding of such title or qualification shall, subject to the provisions hereinafter contained and on payment of such fee as may be prescribed in this behalf, entitle any person to have his name entered in the register of registered practitioners.
+19. Power to Council to call for certain information from authorities of University, Medical College or school, Medical Corporation, etc:-
+(1) The Council shall have power to call on the governing body or authorities of any University, Medical College or School, Medical Corporation, examining body or other institution referred to in section 18-
+(i) to furnish such reports, returns or other information as the Council may require to enable it to judge of the efficiency of the instruction given therein in medicine, surgery and midwifery; and
+(ii) to provide facilities to enable any member of the Council (deputed by the Council in this behalf) to be presented at the examinations to be held by such University, College, School, Corporation, body or institution.
+(2) The Council shall have power to inspect any such University, College, School, Corporation, body or institution and may for this purpose appoint a special committee of not less than three or more than five members of the Council to inspect the same and submit a report in regard thereto to the Council.
+
 ## Provision 20
 
 20. Information to be furnished to Registrar with application for registration: - Every person who applies to have his name entered in the register of registered practitioners –

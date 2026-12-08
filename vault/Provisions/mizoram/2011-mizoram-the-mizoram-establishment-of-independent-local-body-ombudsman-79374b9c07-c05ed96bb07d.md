@@ -37,10 +37,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) ‘Public Servant’ means an employee or officer under the Village Council or an elected member of the Village Council and includes an employee or officer of any office or institution transferred to the Village Council under the provisions of this Act;
 (i) ‘Secretary’ means the Secretary of the Ombudsman referred to in section 6;
 (j) ‘State’ means the state of Mizoram.
+
+## Provision 3
+
 3. ESTABLISHMENT AND APPOINTMENT OF OMBUDSMAN.-
 (1) There shall be an authority for Village Councils constituted for the state known as ‘Ombudsman’ for making investigations and enquiries, in respect of charges on any action involving corruption or maladministration or irregularities in the discharge of administrative functions by Village 3 Ex-296/2011 Councils and Public Servants working under them, in accordance with the provisions of this Act and for the disposal of complaints in accordance with section 17.
 (2) The Ombudsman shall be a single member body appointed by a committee consisting of the Chief Minister of the State, the Speaker of the State Legislative Assembly and the Leader of the Opposition in the Legislative Assembly. The Ombudsman shall be selected from a panel of eminent persons of impeccable integrity and shall not be a serving State Government official.
 (3) A person appointed to be the Ombudsman shall, before he or she enters upon his office, make and subscribe before the Governor or some person appointed in that behalf by him, an oath or affirmation according to the form prescribed.
+
+## Provision 4
+
 4. TERM OF OFFICE AND CONDITIONS OF SERVICE OF THE OMBUDSMAN.-
 (1) A person appointed as Ombudsman shall hold office for a term of three years from the date on which he enters upon his office:
 Provided that, -
@@ -48,14 +54,23 @@ Provided that, -
 (b) the person appointed as Ombudsman may be removed from his office in the manner provided in section 5.
 (2) The person appointed as Ombudsman shall be entitled for salary and allowances as may be fixed by the State Government from time to time.
 (3) On expiry of his term of office as Ombudsman, he shall not be eligible for reappointment as Ombudsman or for further appointment to any office of profit under the State Government or in any corporation, company, society or university by or under the control of the State Government.
+
+## Provision 5
+
 5. REMOVAL OF OMBUDSMAN.-
 (1) The Ombudsman shall not be removed from his office, except by an order of the Governor, passed after an address by the State Legislative Assembly, supported by a majority of the total membership of the House and by a majority of not less than three-fifth of the members of the Legislative Assembly present and voting, has been presented to the Governor in the same session for such removal, on the ground of proved misbehavior or incapacity.
 (2) The procedure for the presentation of an address under sub-section (1) and for the investigation and proof of the misbehavior or incapacity of the Ombudsman shall be in accordance with the provisions of law made by the Legislative Assembly.
+
+## Provision 6
+
 6. STAFF OF OMBUDSMAN.-
 (1) The Ombudsman shall have a Secretary, and such other officers and employees as the State Government may determine in consultation with the Ombudsman to assist the Ombudsman in the exercise of its powers and discharge of its functions under this Act.
 (2) The appointment and conditions of service of the Secretary and the employees shall be such as may be specified by the State Government and as far as possible appointment on deputation from the State Government shall be resorted to.
 (3) The Ombudsman may require the assistance of any officer of any State Government Department in order to ascertain the veracity of an allegation under investigation and such officer shall be bound to render such assistance in addition and without detriment to his official duties. Ex-296/2011 4
 (4) The Ombudsman may utilize the services of any person having experience and expertise in any particular subject in deciding the questions before it.
+
+## Provision 7
+
 7. FUNCTIONS OF THE OMBUDSMAN.-
 (1) The Ombudsman shall perform all or any of the following functions, namely: -
 (a) Investigate into any allegation contained in a complaint or on a reference from the State Government, or that has come to the notice of the Ombudsman;
@@ -67,7 +82,13 @@ Provided that, -
 (iv) where the irregularity is due to omission or inaction cause to redress the omission and to rectify the mistake.
 (2) In addition to the functions enumerated in sub-section (1), the Ombudsman may pass an interim order restraining the Village Council from doing anything detrimental to the interest of the complainant if it is satisfied that such loss or injury will be caused to the complainant due to the alleged act.
 (3) The Ombudsman may by order, impose penalty in addition to compensation if it is of the opinion that the irregularity involves corrupt practice for personal gain.
+
+## Provision 8
+
 8. TIME LIMIT FOR INVESTIGATION OF COMPLAINTS.-A time limit may be prescribed for the Ombudsman to complete its investigations into complaints by the State Government.
+
+## Provision 9
+
 9. POWERS OF THE OMBUDSMAN.-
 (1) The Ombudsman shall, for the purpose of any investigation or enquiry under this Act, have the same powers as are vested in a Civil Court while trying a suit under the Code of Civil Procedure, 1908 (Central Act V of 1908) in respect of the following matters, namely: -
 (a) summoning and enforcing the attendance of any witness and examining him;
@@ -79,7 +100,13 @@ Provided that, -
 (2) Where the Ombudsman finds that the allegation contained in a complaint is without any substance or trivial in nature it may by order direct the complainant to pay to the opposite party so much of the amount specified in the order by way of cost.
 (3) Where the allegation contained in a complaint is about the loss or waste or misappropriation of the fund of the Village Council or in respect of the loss or inconvenience caused to a citizen, 5 Ex-296/2011 the Ombudsman may, during enquiry, collect evidence, determine the loss and direct in its order the amount to be realized from the person responsible.
 (4) If the amount to be paid as per the order passed by the Ombudsman under sub-section (2) or sub-section (3) is not paid within the period specified by it, the same shall be recoverable by Revenue Recovery Proceedings as if it were an arrears of land revenue.
+
+## Provision 10
+
 10. SERVICE OF STATE GOVERNMENT DEPARTMENTS.-The State Government may, at the request of the Ombudsman make available the services of officers and employee of the State Government including police personnel to assist the Ombudsman in the conduct of investigation and enquiry and in respect of such functions such Officer or employee shall be deemed to be the officer or employee of the Ombudsman.
+
+## Provision 11
+
 11. INVESTIGATION.-
 (1) The Ombudsman may, according to the provisions of this Act, enquire into any complaint filed before it under this Act.
 (2) Notwithstanding anything contained in this Act the State Government may refer any allegation of corruption or maladministration against a Village Council or a public servant which is within its knowledge or brought to its notice, to the Ombudsman and the Ombudsman shall enquire into it as if it was a complaint filed under this Act.
@@ -89,6 +116,9 @@ Provided that, -
 (b) any matter in respect of which an enquiry has been ordered under the Commission of Inquiries Act, 1952 (Central Act 60 of 1952) or any matter pending before a court;
 (c) any complaint filed after the expiry of three years from the date on which the matter complained against has taken place:
 Provided that the Ombudsman may entertain such complaint if the complainant satisfies that he had sufficient reason for not filing the complaint within the specified period.
+
+## Provision 12
+
 12. ENQUIRY.-
 (1) After an investigation if the Ombudsman is satisfied that, -
 (a) the complaint is frivolous or vexatious or is not made in good faith; or
@@ -97,14 +127,29 @@ Provided that the Ombudsman may entertain such complaint if the complainant sati
 (2) If, the Ombudsman is of opinion that there is a prima-facie case against the person or the Village Council complained of, it shall record its findings to this effect and send notices of the proposed enquiry to the complainant and to the opposite party.
 (3) The Ombudsman shall, subject to the provisions of this Act and the rules made there under, have power to regulate its procedures by fixing the time and place of sitting. Ex-296/2011 6
 (4) In any proceedings before the Ombudsman, no legal practitioner will be permitted to represent any person, unless the Ombudsman permits, by an order, a person to be represented by a legal practitioner for reasons to be recorded in writing.
+
+## Provision 13
+
 13. EXISTING CASES TO BE TRANSFERRED TO OMBUDSMAN.-
 (1) Notwithstanding anything contained in any other law, if any proceedings, filed and not disposed of under the said Act, before the constitution of Ombudsman as per the provisions of this chapter, relate to a public servant or Village Council as per the provisions of this Act, all cases with regard to such proceedings shall be transferred to the Ombudsman and the Ombudsman shall decide the cases in accordance with the provisions of this Act.
 (2) All cases, with regard to the loss, wastage and misappropriation of any land of the Village Council, pending before the State Government or any other authority and not disposed of just before the constitution of Ombudsman shall be disposed of by the ombudsman in accordance with the provisions of this Act.
+
+## Provision 14
+
 14. POWER TO INVESTIGATE AND RECOMMEND ACTION IN CERTAIN CASES.-The Ombudsman shall have the power to investigate and recommend action in complaints or grievance regarding abuse of office, corruption, maladministration against the Village Councils or its elected members, or where suspension of any resolution passed by the Village Councils or dissolution of the Village Councils is alleged. The State Government shall not have power to suspend or rescind any resolution passed by the Village Councils or take action against the elected representatives on the ground of abuse of office, corruption etc. or to supersede or dissolve the Village Councils. In all such cases, Ombudsman will send his report to the Governor for further action.
+
+## Provision 15
+
 15. STATE GOVERNMENT TO PLACE RECORDS BEFORE OMBUDSMAN IN CERTAIN CASES.-If the State Government feels that there is need to take immediate action against the Village Councils or their elected representatives on one or more of the grounds of abuse of office, corruption etc., it shall place the records before the Ombudsman for urgent investigation. In all such cases the Ombudsman will send his report to the Governor in a specific period.
+
+## Provision 16
+
 16. INITIATION OF PROSECUTION.-
 (1) If, after an investigation or inquiry, the Ombudsman finds that there is a prima-facie case against the accused involving a criminal offence, the Ombudsman may refer the complaint and the findings to a competent authority with recommendation to initiate prosecution.
 (2) The authority responsible, for initiating such prosecution shall conduct a detailed enquiry if necessary and charge a case.
+
+## Provision 17
+
 17. DISPOSALS OF COMPLAINTS.-
 (1) The Ombudsman may consider and dispose of complaints other than those involving criminal offences, in the following manner, -
 (i) Award compensation to a citizen in case of loss or grievance;
@@ -114,8 +159,17 @@ Provided that the Ombudsman may entertain such complaint if the complainant sati
 (v) Order other necessary remedial measures considering the facts and circumstances of the case.
 (2) Where the Ombudsman finds that the procedure or practice regarding the administration of Village Council gives room for complaint, it may give suggestions to the State Government or Village Councils relating to the measures for avoiding the recurrence of such complaint. 7 Ex-296/2011
 (3) The Ombudsman shall give annually a detailed report regarding the performance of its functions under this Act to the State Government and the State Government shall lay it before the Legislative Assembly with an explanatory memorandum.
+
+## Provision 18
+
 18. REPORT TO BE SENT TO GOVERNOR.-In case of complaints and grievances regarding corruption and maladministration against the Village Councils in general and its elected functionaries, the Ombudsman shall send its report to the Governor.
+
+## Provision 19
+
 19. REASONS FOR DISAGREEMENT WITH THE REPORT TO BE PLACED IN PUBLIC DOMAIN.-If there is disagreement with the recommendations of the Ombudsman in case of complaints and grievances regarding corruption and maladministration against the Village Councils in general and its elected functionaries, the Governor must place the reasons in the public domain.
+
+## Provision 20
+
 20. PROCEDURES TO BE PRESCRIBED.-The State Government may make rules in respect of the following matters, namely: -
 (i) The conditions of service of the Ombudsman and Ombudsman’s staff;
 (ii) The manner of filing complaints before the Ombudsman and the manner of filing cases either suo moto or on reference by State Government

@@ -235,9 +235,3 @@ CRITERIA FOR COMPULSORY DELISTING
 WHOLE TIME MEMBER
 SECURITIES AND EXCHANGE BOARD OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 21A]]
-- [[Statutes/central/2011-the-securities-and-exchange-board-of-india-substantial-acquisition-of-4dd3ad2c2c-8c883a8d7473]]
-

@@ -11,11 +11,6 @@ Original: [[Statutes/central/1994-national-housing-bank-employees-conduct-regula
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Shrot title, commencement and application.—
-(1) These regulations may be called the National CONDUCT Housing Bank Employees' (Conduct) Regulations.
-
 ## Provision 4
 
 4. Scope of an emulovee's service.—Unless in 1994. nny case it be otherwise distinctly provided, the whole time of an employee shall be at the dfsoosal

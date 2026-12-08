@@ -84,6 +84,9 @@ PROCEDURE OF INQUIRY AND REMOVAL OF CHAIRPERSON AND MEMBERS
 (3) The State Government shall forward to the Judge so appointed, copies of,—
 (a) The statement of charges against the Chairperson or Member, as the case may be;
 (b) Material documents and other evidences relevant to the inquiry.
+
+## Provision 11
+
 11. Powers of the Judge.- (1) The Judge so appointed, shall deliver or cause to be delivered to the Chairperson or Member, as the case may be, a copy of the statement of charges and a list of documents, if any, and shall require him to submit within such time as may be allowed, a written reply or statement of his defence.
 (2) The Judge shall be guided by the principles of natural justice and shall have power to regulate his own procedure including the fixing of places and time of the enquiry.
 (3) The Judge shall have, for the purposes of discharging his functions under these rules, the same powers as vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit, in respect of the following matters, namely:—

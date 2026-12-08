@@ -1,0 +1,8 @@
+{
+  "counts": {
+    "source_hashes_checked": 46303,
+    "edge_endpoints_checked": 15848
+  },
+  "error_examples": [],
+  "verification": "mechanical_integrity_only_not_legal_verification"
+}

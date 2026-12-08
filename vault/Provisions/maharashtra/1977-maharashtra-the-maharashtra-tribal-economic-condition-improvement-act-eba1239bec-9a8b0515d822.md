@@ -28,10 +28,6 @@ Provided that prices may be fixed or revised, from time to time, periodically or
 (2) When the prices are fixed or revised by the agents, they shall also comply with the guidelines issued in this behalf by the State Government, from time to time.
 (3) Nothing in sub-sections (1) and (2) shall affect the price fixed in respect of any agricultural produce (being a specified produce) under any f order made under section 3 of the Essential Commodities Act, 1955, . requiring persons holding in stock such agricultural produce to sell it to the State Government at a specified price.
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 8
 
 8. tate overn- ent, Tribal uthority r agent to urchase nd sell pecified roduece.—(1) The State Government, Tribal Authority or the agent authorised by the State Government in this behalf shall be bound to purchase at the price fixed under section 7 any specified produce offered for sale in the specified Tribal area.

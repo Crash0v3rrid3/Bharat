@@ -165,17 +165,9 @@ CHAPTER V Archaeological Excavations
 
 20. Excavations in protected areas.— Subject to the provisions of section 24 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (Central Act 24 of 1958) an archaeological officer or an officer authorised by him in this behalf or any person holding a licence granted in this behalf under this Act (hereinafter referred to as the licensee) may, after giving notice in writing to the Director and the owner, enter upon and make excavations in any protected area.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
-
 ## Provision 21
 
 21. Excavations in area other than protected areas.— Subject to the provisions of section 22 and section 24 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (Central Act 24 of 1958), where an archaeological officer has reason to believe that any area, not being a protected area, contains ruins or relics of historical or archaeological importance he or an officer authorised by him in this behalf may, after giving notice in writing to the Director and the owner, enter upon and make excavations in the area.
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
 
 ## Provision 22
 
@@ -192,17 +184,9 @@ CHAPTER V Archaeological Excavations
 (2) The provisions of sub-section (1) shall be subject to the provisions of section 24 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (Central Act 24 of 1958).
 CHAPTER VI Protection of Antiquities
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
-
 ## Provision 24
 
 24. Chapter not to apply in case of certain antiquities or class of antiquities.— The provisions of this Chapter shall not apply in the case of antiquities or class of antiquities in respect of which a notification has been issued by the Central Government under sub-section (1) of section 25 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (Central Act 24 of 1958).
-
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
 
 ## Provision 25
 
@@ -210,10 +194,6 @@ CHAPTER VI Protection of Antiquities
 Provided that no notification under this sub-section shall be made in respect of any antiquity for the compulsory acquisition of which an order has been made by the Central Government under sub-section (1) of section 19 of the Antiquities and Art Treasures Act, 1972 (Central Act 52 of 1972).
 (2) Every application for permission under sub-section (1) shall be in such form and contain such particulars as may be prescribed.
 (3) Any person aggrieved by an order refusing permission may appeal to the Government whose decision shall be final.
-
-**Citation candidates**
-
-- [[Provisions/central/1972-the-antiquities-and-art-treasures-act-544525b89c-59472206bc54#Provision 19]]
 
 ## Provision 26
 

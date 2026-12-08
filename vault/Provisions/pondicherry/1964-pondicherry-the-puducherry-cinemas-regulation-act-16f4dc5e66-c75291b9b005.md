@@ -62,6 +62,9 @@ Provided that no direction issued under this section shall require the licensee 
 
 8. Power of licensing authority to issue direction. – The licensing authority may, from time to time, issue directions to any licensee or licensees generally, requiring the licensee or licensees to exhibit in each show such slides of public interest as may be supplied by that authority;
 Provided that no direction issued under this section shall require the licensee to exhibit more than three such slides at, or for more than four minutes in any one show.
+
+## Provision 9
+
 9. Power to suspend exhibition of films in certain cases. -- (1) The Competent Authority may, if he is of opinion that any film which is being or is about to be publicly exhibited is likely to cause breach of the peace, by order in writing suspend the exhibition of the said film; and during such suspension, no person shall exhibit such film or permit it to be exhibited in any place in the State or any part thereof, as the case may be.
 (2) No order shall be issued under sub-section (1) until the person concerned has been given a reasonable opportunity of showing cause against the order proposed to be issued in regard to him:
 Provided that this sub-section shall not apply where the Competent Authority is satisfied that owing to any emergency or for some other reason, to be recorded by him in writing, it is not reasonably practicable to give to that person an opportunity of showing cause:
@@ -81,7 +84,6 @@ Provided that the Government or the Competent Authority may review their own ord
 
 **Citation candidates**
 
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 7]]
 - [[Provisions/pondicherry/1964-pondicherry-the-puducherry-cinemas-regulation-act-16f4dc5e66-c75291b9b005#Provision 10]]
 
 ## Provision 12

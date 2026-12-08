@@ -354,13 +354,6 @@ PROVISIONS RELATING TO HAZARDOUS PROCESSES
 (4) The Site Appraisal Committee shall have power to call for any information from the person making an application for the establishment or expansion of a factory involving a hazardous process.
 (5) Where the State Government has granted approval to an application for the establishment or expansion of a factory involving a hazardous process, it shall not be necessary for an applicant to obtain a further approval from the Central Board or the State Board established under the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974) and the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981).
 
-**Citation candidates**
-
-- [[Provisions/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5#Provision 4]]
-- [[Provisions/central/1981-the-air-prevention-and-control-of-pollution-act-1eb215eedf-7de5bb1040e0#Provision 3]]
-- [[Provisions/central/1981-the-air-prevention-and-control-of-pollution-act-1eb215eedf-7de5bb1040e0#Provision 5]]
-- [[Statutes/central/1974-the-water-prevention-and-control-of-pollution-act-850360a0bc-1c389e6de3c5]]
-
 ## Provision 41B
 
 41B. Compulsory disclosure of information by the occupier.—(1) The occupier of every factory involving a hazardous process shall disclose in the manner prescribed all information regarding dangers, including health hazards and the measures to overcome such hazards arising from the exposure to or handling of the materials or substances in the manufactures, transportation, storage and other processes, to the workers employed in the factory, the Chief Inspector, the local authority within whose jurisdiction the factory is situate and the general public in the vicinity.
@@ -597,10 +590,6 @@ Provided that the State Government may, in respect of any or all of the categori
 (iv) the total number of hours of overtime shall not exceed fifty for any one quarter.
 Explanation.—“Quarter” means a period of three consecutive months beginning on the 1st of January, the 1st of April, the 1st of July or the 1st of October.
 (5) Rules made under this section shall remain in force for not more than five years.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 1]]
 
 ## Provision 65
 
@@ -1019,10 +1008,6 @@ Provided that if no assessor is appointed by such body before the time fixed for
 
 115. Publication of rules.— (1) All rules made under this Act shall be published in the Official Gazette, and shall be subject to the condition of previous publication; and the date to be specified under clause (3) of section 23 of the General Clauses Act, 1897 (10 of 1897), shall be not less than forty-five days from the date on which the draft of the proposed rules was published.
 (2) Every rule made by the State Government under this Act shall be laid, as soon as may be after it is made, before the State Legislature.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
 
 ## Provision 116
 

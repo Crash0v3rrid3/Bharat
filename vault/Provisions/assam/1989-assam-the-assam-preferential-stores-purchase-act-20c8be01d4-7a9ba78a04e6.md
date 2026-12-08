@@ -11,6 +11,72 @@ Original: [[Statutes/assam/1989-assam-the-assam-preferential-stores-purchase-act
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 9
+
+9. For each Oov$rnment Co.-poration, Governurnnt Uoder taking, Assam Electricity Board, tht:rc shall bo a Purchase Con: mittee which shall inci;de two representatives from Ole or Stato Government, one of wt:ich sball be the Directcir lndust ies or his representative not below tho rauk of DeputJ Direc::1or and t•e other representing the inance Dcpanmcnt. e lU. Th~ decision of the Purchase Co.lmittce shali b1 cea tecorded in a min:~te' to be siguod by all members. 1be 1 sha deci~ion of the Purch:ise Committee 1hall be binding H. ng.... the Depar•mont. · on. 11. Th~ Purchasin~ authorities 1hall make aeceasary arrangem.e'lt for inspection of quality and quantity ett".. •f stor and arrange for pr~mpt payment of bills withi11 15 dayt.:-if receipt of the stores. Any dispute: about qualief \lnde. ~ cction f(2) ( ). .. I. 964 ~HE ASSAM GAZETTE. EXTRAORDINARY, JULY 18, 1989 Sanction.for. I!. Where it appears t.hat any Department, Company, Prosecution State Govetnment Undertaking or Organisation or Industrial Unit has contra'vrned any provision of the A1t or rule1 framed thereunder or any directive issued by the Board, the State Government may, ilfter such enquiry aa it deems nece s•ary, sal'lction prosecution of the Head of the Office, Organi sation, State Government Undertaking or Industrial Unit, as the case may be. Penalty for 13. Whoever contravenes any provision of this Act, shall offence. be punishable with the fine,not exceeding one thousand rupees. Cognizance 14. No court inferior to that of a Judicial Magistrate, of offence. First Class 1hall take cognizance and try any offence under this Act. · Offence. 15. · If any industrial units furnishes any false information or conceal information, defaults in supplying st~res in accor dance with commitments or supply short or substandard stores contrary to its commitment or indulge in any other unde1i rable activities such act or acts shall constitute an offence under this Act. Annual 16. All purchasing authorities shall submit ·to their res Return. pective administrative departments in the month of May every year an annual return of the purchase made during the last financial year. The administrative departments shall consoli date the1e returns and send them to the State Board in the month of June every year for review. Power to 17. The State Government may make rules for carrying make rules. out t h e purposes of this Act. Repf'al and 18. (1) The Assam Preferential Stores Purchase Rules, 1972, savings. are hereby repealed. · (2) Notwithstanding such repeal, any action under the Assam Preferential Stores Purchase Rules, 1972 shall be deemed to have been taken under this Act. Removal of 19. If any difficulty ari~es in giving effect to,the provisions difficulties. of this Act, the State.Government may by general or special ,order give such direction not inconsistent with the provisions of fhe Aot as appears to be necessary or expedient for remov ing such difficulty and the order of the State Government in such cases shall be final. Power to 20. The State Government may, by notification in the exempt. Official Gazette, after recording the reasons in writing exempt any unit from the operation of any provisions of this Act oa !UCh condition as it deems fit. •• • •J ~ ~lE i...S~AM GAZETT;, EXTRAOH.Dll~...i utY, JULY 18, ~ 965. ------------·--,--~
+SCHEDULE-. I (Se-ction-3)
+(1) The Board shall be constituted with the following Members-
+1. Commissioner, Industries Department Chairman.,
+2. Secretary, Industries Department Vice-Chairman. 3, Director, Industries Department Member-Secretary 4- Secretary, Public Works Department Member:
+5. Secretary, Finance Department Membe!.
+6. G'hief Engineer, P. w~. D. (Building) Member.
+7. Chief Engineer, P. W. D. (Roads) Member.
+8. Chief Engineer, Public Health Engineering.. Member. Department.
+9. Chief Engineer~ I rrigation Member. IO. Ghief Cortservator of;Forest (Gener~}) Member. '
+11. Director, Health Services Member. ~. Director, Public Instruction · Member,,
+13. Director, Technical Educatioa Member.
+14. Directol', Agrieulture Member.
+15. DirectoP General of Police (G) Member.
+16. Director, Rural Development Member-
+17. Director, Printing and Stationery Member. 18, Inspector General of Prisons Member,
+20. Chairman, Assam State Blectricity Boatd Member. 2i. ·Managing Director, Assam Small Indus- Member. tries Development Corportion Lt,d2
+22. Managing Director, Assam State Road Member. Transport Corporation Ltp. 966 ~E ASSAM GAZETTE. EXTRAORDINARY, JULY 18, 19119
+SCHEDULE-II Section 7 (1) (b)
+1. Hospital beds of Steel.
+3. Water buckets.
+5. Soaps.
+6. Phenyle.
+7. Handloom and K.hadi table-cloth.
+8. Handloom and Khadi curtains.
+9. Handloom and Khadi bed covers.
+10. Pesticides.
+11. Jcr-seys, Socks, l>atUs vests and · ganjis. Officers.
+13. Water ftitcrs. .1 4. Surgical Cotton, Gauze and absorbent cottons.
+15. Paints and Varnishes. 1f. Bicycles.
+17. Galvanised and Conduit pipes.
+18. Condu ~<Ors.
+19. Aluminium Utensil.
+20. Brooms.
+21. Roofing tiles. '
+22. Prestressed concrete pole.
+23. R. C. C. Spun Pipes.
+24. Garments. 25· Aluminium Furniture.
+26. Steel Folding Cot.
+27. Steel Kit Boxes.
+28. Rain Coat.
+29. Umbrella.
+
+## Provision 30
+
+30. Wax Candle. -3-1. Bed sheet.
+32. Cotton Bandages. ':WE ASSAM GAZE'ITE, EXTRAORDINARY, JULY 18, 1989 967
+SCHEDULE-Ill See -Section 7(I) (c), List of S.S.l. Products to be Marketed by Assam Small Industries Development Corporation Limited, Initially.
+1. Wire netting and Berbed wire.
+2. Sewing 'Machine.
+3. Canvas Articles.
+4. Drugs ancl pharmaceuticals and Clinical equipments.
+5. St~el· furniture.
+8. Plastic · item•~
+9. Cane & Bamboo ·itcriu.
+1O. Blecti'ical' · Acct orics~ w
+11. oodcn furnitures:<'
+12. Uniforms and Curtains.
+15. File Board/File C ' "er fBnvelopcs.
+14. Chatt pandls/Iuk. · IS. Iron Oates and· Grilli.' ' 968 THE ASSAM GAZETTE, EXTRAORDINARY, JULY 18, 1989
+SCHEDULE-IV SectiOn 7(1 1( c) GOVERNMENT OF ASSAM::rDEP.ARTMENT OF PUBLIC
+ENTERPRISES No. PE. 61/88/1 Dated Dispur, the 28th March 1988
+OFFICE MEMORANDUM Sub: Purchase of Products Manufactured ~y. Local -SSI Units ASIDC' Ltd. and.Dealt in by Assam Small Industries Deve lopment Corporation Ltd. In the matter of, purchases made by the Government Deptts. and other organisation and public · sector undertaking etc pursuant to the Cabinet decision on the subjei:t mentioned above the Governor of Assam is pleased to issue the following guide-lines which 'shall be strictly adhered to henceforth by all Government Deptts., their subordinate authorities, Government organisations and public sector undertakings while making their purchases of any SSI products wh,ich are dealt in or manufactured by ASIDC / Limited. ·
+
 ## Provision 1
 
 1. \.—Investments in the public sector are made on overall grounds of public policy, public enterprise~ have to be made viable and the capacities created should be utilised to the fullest extent. The. State Government Departments, their subordinate.authorities, Government Organisations and public sector undertaking shall, therefore, invariably make purchases of all their requirements for such items/materials/products from the ASIDC Limited, which the Corporation deals in or, manufactures. Qu'ality require ment and reasonable delivery schedules should, of course, be· enforced. A list of items Qf materials/products to be dealt in or manufactur<:<d by the ASIOC Limited, is given in Annexure-1. The ASIDC Limited, may regard to items as and when such assign arises.

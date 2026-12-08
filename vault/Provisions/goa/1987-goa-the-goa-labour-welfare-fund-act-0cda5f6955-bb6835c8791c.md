@@ -50,14 +50,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) any contribution paid by the employer to any pension or provident fund or under any scheme of social insurance, or
 (iii) any travelling allowance or the value of any travelling concession;
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 2]]
-- [[Provisions/central/1970-the-contract-labour-regulation-and-abolition-act-d286955f85-c761e97236f5#Provision 2]]
-- [[Provisions/daman-and-diu/1974-daman-and-diu-the-goa-daman-and-diu-shops-and-establishments-act-29eb0d9b38-6a59e8b51b60#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-- [[Statutes/central/1961-the-motor-transport-workers-act-2ad6c167e6-9ee80dcc345b]]
-
 ## Provision 3
 
 3. Labour Welfare Fund.— (1) The Government shall constitute a fund called the Labour Welfare Fund, and notwithstanding anything contained in any other law for the time being in force or in any contract or instrument, all unpaid accumulations shall be paid at such intervals as may be prescribed, to the Board, and be credited to the Fund and the Board shall keep a separate account therefor until claims thereto have been decided in the manner provided for in section 12.
@@ -72,10 +64,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) grants or advances made by the Government; and
 (i) all fines imposed and realised from employers by courts for violations of Labour Laws less the deduction made by Court towards administrative expenses.
 (3) The sums specified in sub-section (2) shall be paid to, or collected by such agencies, at such intervals and in such manner and the accounts of the funds shall be maintained and audited in such manner, as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 9]]
 
 ## Provision 4
 
@@ -144,10 +132,6 @@ Provided that, the Board shall not be liable to pay any sum in excess of that pa
 (7) If a claim for payment is refused, the employee or his heirs, legal representatives or assigns, as the case may be, may within sixty days from the date of receipt of the order of the Authority prefer an appeal to the District Court.
 (8) The decisions of the Authority, subject to appeal aforesaid, and the decision in appeal of the District Court, shall be final and conclusive as to the right to receive payment, the liability of the Board and also as to the amount if any.
 (9) If no claim is received within the period specified in sub-section (5), or a claim has been duly refused by the Authority or on appeal by the District Court, then the unpaid accumulation in respect of such claim shall accrue to, and vest in the Government as bona vacantio and shall thereafter, be deemed to have been transferred to, and form part of the Fund.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 
 ## Provision 13
 
@@ -362,17 +346,9 @@ Provided that before issuing a notification under this sub-section, the Governme
 
 39. Amendment of section 8 of Central Act IV of 1936.— In section 8 of the Payment of Wages Act, 1936 (Central Act 4 of 1936), in sub-section (8), in the last sentence, the following shall be added at the end, namely:— “but in the case of any establishment to which the Goa Labour Welfare Fund Act, 1986 applies, all such realisations shall be paid into the Fund constituted under the aforesaid Act.”
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
-
 ## Provision 40
 
 40. Amendment of section 8 of Central Act 8 of 1923.— To sub-section (4) of section 8 of the Workmen’s Compensation Act, 1923 (Central Act 8 of 1923), the following proviso shall be added, namely:— “Provided that in respect of a workman belonging to an establishment to which the Goa Labour Welfare Fund Act, 1986 applies, the Commissioner, shall pay the said balance of the money into the fund constituted under that Act in lieu of repaying to the employer.”
-
-**Citation candidates**
-
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
 
 ## Provision 41
 

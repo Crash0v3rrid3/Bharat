@@ -47,10 +47,6 @@ Explanation.––Any credit given by a seller to a buyer on the sale of any pro
 (f) “Government” means the Government of Jammu and Kashmir; and
 (g) “prescribed” means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-
 ## Provision 3
 
 3. Attachment of properties on default of return of deposit.–– Notwithstanding anything contained in any other law for the time being in force,––

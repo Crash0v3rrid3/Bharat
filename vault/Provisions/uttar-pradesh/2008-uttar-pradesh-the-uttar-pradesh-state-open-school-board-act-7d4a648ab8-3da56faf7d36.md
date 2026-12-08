@@ -285,10 +285,6 @@ CHAPTER-VII Supplemental Provisions
 37. The State Government may, by order in writing and stating the reasons therefore, suspend the execution of any resolution or order of the Board or of any committee constituted under this Act and prohibit the doing of any act which is purported to be done or is intended to be done under this Act, if the State Government is of opinion that such resolution, order or act is in excess of the powers conferred by or under this Act on the Board or any committee, as the case may be.
 38. The members of the Board or of any committee constituted under this Act, persons in the service of the Board and any other person appointed under this Act to Audit the accounts of the Board shall be deemed to be public servants within the meaning of section 21 of Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 39
 
 39. Indemnity.—No suit, prosecution or other legal proceeding shall lie against any person for anything in good faith done or intended to be done under this Act.

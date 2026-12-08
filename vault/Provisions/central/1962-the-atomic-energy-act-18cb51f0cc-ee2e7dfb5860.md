@@ -235,10 +235,6 @@ Provided that such compensation shall not, in any case, exceed the cost incurred
 (4) The Central Government may make rules prescribing the procedure to be followed in arbitrations under this Act and the principles to be followed in the apportionment of the cost of proceedings before the arbitrator and on appeal.
 (5) Save as provided in this Act, nothing in any law for the time being in force relating to arbitration shall apply to arbitrations under this Act.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 22
 
 22. Special provision as to electricity.—(1) Notwithstanding anything contained in the Electricity (Supply) Act, 1948 (54 of 1948), the Central Government shall have authority—

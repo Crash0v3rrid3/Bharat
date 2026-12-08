@@ -11,6 +11,11 @@ Original: [[Statutes/central/2016-investor-education-and-protection-fund-authori
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) These rules may be called the Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016.
+(2) They shall come into force with effect from the 7th September 2016.
+
 ## Provision 2
 
 2. Definitions.- (1) In these rules, unless the context otherwise requires,—
@@ -24,6 +29,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) “Member” means member of the Authority appointed under sub-section (6) of section 125 of the Act; and
 (i) “Section” means the section of the Act.
 (2) Words and expressions used in these rules and not defined herein but defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said rules.
+
+## Provision 3
+
 3. Fund.- (1) The Authority shall administer the Fund.
 (2) There shall be credited to the Fund, the following amounts, namely:-
 (a) all amounts payable as mentioned in clause (a) to (n) of sub-section (2) of section 125 of the Act;
@@ -40,10 +48,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (ii) Grants and donations given to the Fund by the State Governments, Companies or any other institutions for the purpose of the Fund as also the interest or other income received out of the Investments made from the Fund shall be credited to a separate sub-head under “800 – Other Receipts” below the MH 0075 – Misc. General Services.
 (iii) Amount booked under the above receipt head shall be transferred to the Fund account under Major Head ‘8235 – General and other Reserve Fund – 116 – IE & PF’ by the PAO, Ministry of Corporate Affairs after making suitable budget provision under Major Head ‘3451 – Secretariat Economic Services 797 – Transfer to Reserve Fund Deposit Account – Transfer to Investor’s Education and Protection Fund’. In case the amounts of receipts in a year is more than the budget provision made under Major Head 3451 transfer to the Fund, the difference shall be transferred to the Fund in subsequent year, after obtaining approval of the Budget Division of Department of Economic Affairs and after making adequate budget provision in the relevant year.
 (iv) Budget provision in connection with the activities to be financed from the Fund shall be made under Major Head 3451 – Secretariat Economic Services 090 Secretariat – Investor’s Education and Protection Fund. Actual expenditure under the head shall be recouped from the Fund and the amount so recouped shall be accounted for under the Major Head ‘3451’ as Deduct entry below Minor Head ‘902 – Deduct – amount met from Investor’s Education and Protection Fund’ with contra debit to Major Head – ‘8235 – General and Other Reserve Funds -116 – Investor’s Education and Protection Fund’.
+
+## Provision 4
+
 4. Accounts and audit.- (1) The Authority shall maintain proper accounts and other relevant records as given in Schedule to these rules and prepare an annual statement of accounts in such form as may be specified by the Central Government in consultation with the Comptroller and Auditor-General of India.
 (2) The accounts of the Authority shall be audited annually by the Internal Audit Party of the office of Chief Controller of Accounts and Comptroller and Auditor-General of India at such intervals and any expenditure incurred in connection with such audit shall be payable by the Authority to the Comptroller and Auditor-General of India.
 (3) The Comptroller and Auditor-General of India or any other person appointed by him in connection with the audit of the accounts of the Authority shall have the same rights and privileges and authority in connection with such audit as the Comptroller and Auditor-General generally has in connection with the audit of the Government accounts and, in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Authority.
 (4) The accounts of the Authority as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf together with the audit report thereon shall be forwarded annually to the Central Government and that Government shall cause the same to be laid before each House of Parliament.
+
+## Provision 5
+
 5. Statement to be furnished to the Fund.- (1) Any amount required to be credited by the companies to the Fund as provided under clause (a) to (n) of sub-section (2) of section 125 of the Act shall be remitted into the specified branches of Punjab National Bank, which is the accredited Bank of the Pay and Accounts Office, Ministry of Corporate Affairs and other authorised banks engaged by the MCA-21 system, within a period of thirty days of such amounts becoming due to be credited to the Fund.
 (2) The amount shall be tendered by the companies along with challan (in triplicate) to the specified Bank Branches of Punjab National Bank and other authorised banks under MCA-21 system who will return two copies of the challan, duly stamped in token of having received the amount, to the Company. The third copy of the challan will be forwarded along with the daily credit scroll by the receiving branch to its Focal Point Branch of the Bank for onward transmission to the Pay and Accounts Office, Ministry of Corporate Affairs.
 (3) Every company shall file with the concerned Authority one copy of the challan referred to in sub-rule (2) indicating the deposit of the amount to the Fund and shall fill in the full particulars of the amount tendered, including the head of account to which it has been credited.
@@ -59,6 +73,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) the amount to which each person is entitled;
 (d) the due date for transfer into the Investor Education and Protection Fund; and
 (e) such other information as may be considered relevant for the purposes.
+
+## Provision 6
+
 6. Manner of transfer of shares under sub-section (6) of section 124 to the Fund.- (1) The shares shall be credited to an IEPF suspense account (on the name of the company) with one of the depository participants as may be identified by the Authority within a period of thirty days of such shares becoming due to be transferred to the Fund:
 Provided that, in case the beneficial owner has encashed any dividend warrant during the last seven years, such shares shall not be required to be transferred to the Fund even though some dividend warrants may not have been encashed.
 (2) For the purposes of effecting transfer of such shares, the Board shall authorise the Company Secretary or any other person to sign the necessary documents.
@@ -86,6 +103,9 @@ Provided that for the purpose of the Securities and Exchange Board of India (Sub
 (10) If the company is getting delisted, the Authority shall surrender shares on behalf of the shareholders in accordance with the Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2009 and the proceeds realised shall be credited to the Fund and a separate ledger account shall be maintained for such proceeds.
 (11) In case the company whose shares or securities are held by the Authority is being wound up, the Authority may surrender the securities to receive the amount entitled on behalf of the security holder and credit the amount to the Fund and a separate ledger account shall be maintained for such proceeds.
 (12) Any further dividend received on such shares shall be credited to the Fund and a separate ledger account shall be maintained for such proceeds.
+
+## Provision 7
+
 7. Refunds to claimants from Fund. - (1) Any person, whose shares, unclaimed dividend, matured deposits, matured debentures, application money due for refund, or interest thereon, sale proceeds of fractional shares, redemption proceeds of preference shares, etc. has been transferred to the Fund, may claim the shares under provision to sub-section (6) of section 124 or apply for refund, under clause (a) of sub-section (3) of section 125 or under proviso to sub-section (3) of section 125, as the case may be, to the Authority by making an application in Form IEPF 5 online available on website www.iepf.gov.in along with fee, as decided by the Authority from time to time in consultation with the Central Government, under his own signature.
 (2) The claimant shall after making an application online in Form IEPF-5 under rule (1), send the same duly signed by him along with, requisite documents as enumerated in Form IEPF-5 to the concerned company at its registered office for verification of his claim.
 (3) The company shall, within fifteen days of receipt of claim form, send a verification report to the Authority in the format specified by the Authority along with all documents submitted by the claimant.
@@ -98,17 +118,13 @@ Provided that for the purpose of the Securities and Exchange Board of India (Sub
 (8) In case, claimant is a legal heir or successor or administrator or nominee of the registered security holder, he has to ensure that the transmission process is completed by the company before filing any claim with the Authority.
 (9) The claimant shall file only one consolidated claim in respect of a company in a financial year.
 (10) The company shall be solely liable under all circumstances whatsoever to indemnity the IEPF Authority in case of any dispute or lawsuit that may be initiated due to any incongruity or inconsistency or disparity in the verification report or otherwise. The IEPF Authority shall not be liable to indemnity the security holder or Company for any liability arising out of any discrepancy in verification report submitted etc leading to any litigation or complaint arising thereof.
+
+## Provision 8
+
 8. Power to direct payment of amount due to the Fund. - (1) The company shall furnish a statement to the Authority in Form No. IEPF 6 within thirty days of end of financial year stating therein the amounts due to be transferred to the Fund in next financial year.
 (2) The company shall also furnish a statement to the authority within thirty days of the closure of its accounts for the financial year stating therein the reasons of deviation, if any, of amounts detailed in sub-rule (1) above and actual amounts transferred to the Fund.
 (3) Authority shall furnish a report to the Central Government within sixty days of end of financial year giving details of companies who have failed to transfer the due amount to the Fund.
 (4) Authority shall also furnish a report to the Central Government by end of next financial year giving details of companies who have failed to file information referred to in sub-rule (8) of rule 5.
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 10B]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 2]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 10B]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 2]]
 
 ## Provision 9
 
@@ -119,9 +135,18 @@ Provided that for the purpose of the Securities and Exchange Board of India (Sub
 (d) without prejudice to the provisions of clause (c), all debts, obligations and liabilities incurred, all contracts entered into and all matters and things engaged to be done by, with or for the existing IEPF immediately before that date, for or in connection with the purpose of the said existing IEPF shall be deemed to have been incurred, entered into, or engaged to be done by, with or for, the Authority;
 (e) all sums of money due to the existing IEPF immediately before that date shall be deemed to be due to the Authority; and
 (f) all suits and other legal proceedings instituted or which could have been instituted by or against the existing IEPF, immediately before that date may be continued or may be instituted by or against the Authority.
+
+## Provision 10
+
 10. Returns and reports.- (1) The Authority shall furnish to the Central Government at such time and in such form and manner as may be specified or as the Central Government may direct, such returns and statements and such particulars with regard to its activity.
 (2) Without prejudice to the provisions of sub-rule (1), the Authority shall, within one hundred and eighty days after the end of each financial year, submit to the Central Government a report in such form, as may be specified, giving a true and full account of its activities during the previous financial year.
+
+## Provision 11
+
 11. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against the Central Government or Authority or any officer of the Central Government or any member, officer or other employee of the Authority for anything which is in good faith done or intended to be done under these rules.
+
+## Provision 12
+
 12. Repeal and savings. - (1) The Investor Education and Protection Fund (Awareness and Protection of Investors) Rules, 2001 and Investor Education and Protection Fund (Uploading of information regarding unpaid and unclaimed amounts lying with companies) Rules, 2012 are hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken or purported to have been done or taken under the rules repealed by sub-rule (1) shall, in so far as it is not inconsistent with the provisions of these rules, be deemed to have been done or taken under the corresponding provisions of these rules.
 SCHEDULE
@@ -261,9 +286,4 @@ REGISTERS AND BOOKS OF ACCOUNT TO BE MAINTAINED BY THE AUTHORITY
 (h) Grants and donation
 (i) Others, specify Total Attachments List of Attachment(s)
 2. Optional attachments, if any Attach Remove Declaration I have been authorized by the Board of directors’ resolution number* Dated *(DD/MM/YYYY) to sign and submit this form. To the best of my knowledge and belief, I declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed. *To be digitally signed by *Designation * DIN of the director; or PAN of the manager or CEO or CFO; or Membership number of the secretary; or PAN of Authorized person of the bank Note: Attention is also drawn to provisions of Section 448 and section 449 of Companies Act, 2013 which provide for punishment for false statement and false evidence. F. No. 05/27/2013-IEPF AMARDEEP SINGH BHATIA, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 448]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 449]]
 

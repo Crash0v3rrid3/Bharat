@@ -191,10 +191,6 @@ JURISDICTION UNDER THIS ACT J C u o v u e r n t i s l. e 54. (3) Notwithstanding
 (2) The court or the Magistrate _to whom the proceedings are so submitted may make such further inquiry, if any, as the court of magistrate may think fit and may pass such orders as the court or magistrate might have passed if the child had originally been brought before or tried by him., N0 joint 57. (1) Notwithstanding anything contained in section 223 of trial of child the Code of Crimina. Procedure, 1973 (2 of 1974) or any other; law and adult in for the time being in forcew no child shall be charged with or tried g ? i ’ g “ g 5 l. e W c he o m m e fo s r tab a l n i y she o d ff f e o n r ce th t e oget a i n ne a r w W h i e fh re an the ad t u r l ia t l, of if s a uc j h uve c n a i s l e e is co to urt tak h e as pl b a e c e e n.
 (2) If a child is. accused of an ofi‘ence for which under section 223 of the Code of (,‘riminal Procedure, 1973 (2 of 1974), or any other law for the timt. being in force, such child and the adult could, but for the provision of sub-section (1), have been tried together the court taking cogn zance of the offence shah direcfi separate trials of the child and the adult.
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 31]]
-
 ## Provision 58
 
 58. Presence of pm: in uvenile ourts.—Save as provided in this Act, no person shall be present at any sitting of a juvenile court except.
@@ -278,8 +274,4 @@ Provided that the court of session may entertain the appeal after the expiry of 
 (1) the recruitment and training of persons appointed to carry
 (m) the manner of detention of children under arrest or remanded
 (p) the manner in which a child may be committed to the care of a relative or other fit person, and the duties of such persons and the supervision of such children; {q) the contribution by parents and other persons liable to (1‘) the boarding out of children and the licensing and supervision
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

@@ -39,10 +39,6 @@ OFFENCES AND PENALTY
 (b) in the case of a second or subsequent offence, with imprisonment for a term which may extend to one year, but which shall not be less than three months and with fine which shall not be less than two thousand rupees, but which may extend to five thousand rupees.
 (3) No Para Veterinary and Allied Technician shall violate the provision of section 30 (b) of the Indian Veterinary Council Act, 1984 (Central Act No.52 of 1984).
 
-**Citation candidates**
-
-- [[Statutes/central/1984-the-indian-veterinary-council-act-d4067f29fb-16dc5d62cda5]]
-
 ## Provision 32
 
 32. Offences by hospitals, institutions etc., - (1) No dispensary, hospital, infirmary, Lying–in-operation theatre, laboratory or other similar institutions etc., shall employee any person as a Para Veterinary Technician unless such person is a Para Veterinary Technician registered under this Act.
@@ -90,8 +86,4 @@ MISCELLANEOUS
 (h) the custody of the fund of the Council and the ancillary matters under section 29;
 (i) any other matter which has to be or may be prescribed by rules made under this Act;
 (3) Every rule made under this Act shall immediately after it is made, be laid before the State Legislature if it is in session, and if it is not in session, in the session immediately following for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if, before the expiration of the session in which it is so laid or the session immediately following, the Legislature agree in making any modifications in the rule or in the annulment of the rule, the rule shall, with effect from the date of notification of such modification of annulment in the Andhra Pradesh Gazette is notified have effect only in such modify form or shall stand annulled, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

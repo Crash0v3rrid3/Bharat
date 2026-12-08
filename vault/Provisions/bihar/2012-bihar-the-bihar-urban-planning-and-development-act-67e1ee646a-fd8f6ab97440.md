@@ -11,6 +11,12 @@ Original: [[Statutes/bihar/2012-bihar-the-bihar-urban-planning-and-development-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and Commencement.- (1) This Act may be called The Digha Acquired Land Settlement Act, 2010.
+(2) It shall come into force on such date as the Government may, by notification in the Official Gazette, appoint.
+(3) It shall extend to the whole of the 1024.52 acres of land acquired by the Government at Digha, Patna for the purpose of the Bihar State Housing Board.
+
 ## Provision 2
 
 2. Definitions.—In this Act unless there is anything repugnant to the subject or context:
@@ -39,6 +45,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (w) "Unauthorised Occupants" includes those persons, who have settled over the acquired land by making illegal purchases of plots of land either through registered sale deed or through any other written instrument after acquisition of the acquired land and by raising construction of dwelling houses/commercial buildings there upon without there being any valid title and legal authority over the land.
 (x) "Sector" means the twelve neighbourhood sectors carved out of the acquired land by the Board by preparing the lay out plan thereof under the Bihar State Housing Board Act, 1982 indicating the same therein.
 CHAPTER-II
+
+## Provision 3
+
 3. Powers of the Board to frame and implement the Scheme.- Subject to the provision of this Act and subject to the approval of the State Government, notwithstanding the provisions made under Chapter-IX of the Bihar State Housing Board Act, 1982 or any other law to the contrary to the provisions of this Act, the Board shall frame schemes for settlement of acquired land in favour of unauthorised occupants by making formal allotment of the area under the unauthorised occupation to the respective occupant on such terms and conditions which the Board may consider proper and just to enforce and implement the same,
 Provided that the Board shall also determine the settlement charges and ex-gratia amount with the prior approval of the Government,
 Provided further that while framing any scheme the Board shall, without prejudice to its right to recover cost of acquisition of land including payment of interest and development charges, also consider the following criteria:
@@ -51,33 +60,75 @@ Provided further that the Board may realise settlement charges in one lump sum o
 (e) The Board while determining ex-gratia amount to erstwhile landowners or transferees may take into consideration the money which is likely to be realised on settlement of land in favour or unauthorised occupants.
 (f) The Board shall have the right to reject unauthorised occupants who do not turn up in response to the notice made in two local newspapers published from Patna within sixty days of such notice to accept the scheme and pay settlement charges as determined by the Board and in the eventuality of ejectment, the land together with all structures shall vest in the Board absolutely free from any encumbrance and the Board may settle the same to any other for housing or any other public purpose in the manner as it may deem fit and proper.
 (g) In case of failure of the unauthorised occupant or the erstwhile land owner/ transferees from the erstwhile land owners to respond to the notice made by the Board, for whatsoever reason, within 60 (sixty) days there from, they shall cease to have any claim over settlement/ ex-gratia amount.
+
+## Provision 4
+
 4. Cancellation of allotments and refund of the deposits made by allotees/ applicants, with the Board along with interest. - The Board may cancel the allotment/allotments made over the acquired land under the Bihar State Housing Board (Management and Disposal of Housing Estates) Regulation, 1983 framed under the Bihar State Housing Board Act, 1982 and make refund of the deposits made by such allottees/applicants along with compound interest @ 8% per annum from the date of its deposit till the date of refund,
 Provided that any allottee of the plot of land forming part of acquired land, who have accepted refund from the Board prior to enforcement of this Act shall have no claim for any additional amount.
+
+## Provision 5
+
 5. Previous allotment deemed to be annulled. - Notwithstanding, anything contained in this Act or in any other Act or rule or order any allotment made by the Board prior to enforcement of this Act on any portion of acquired land shall deemed to be annulled,
 Provided that such allottees of the land by the Board who are in actual physical possession of the land and have constructed residential or commercial buildings shall not be subjected to annulment.
+
+## Provision 6
+
 6. Settlement of land limited to certain area. - Settlement in accordance with provisions of this Act, rules or orders issued hereunder shall remain confined to an area of about 600 acres of land comprised in sector 3, 4, 5, 6, 7, 9, 11 and 12 wherein the unlawfully constructed area for residential or commercial purposes are spread over the maximum area of the Sector.
 Provided that the vacant land in said sectors shall remain with Board and the land owners/transferees shall be entitled for ex-gratia payment of the land.
+
+## Provision 7
+
 7. Board to take possession of vacant land.- The Board shall be entitled to take possession of vacant land comprised in an area of about 400 acres of land situated in Sectors 1, 2, 5, 8 and 10.
 Provided that the constructed portion in the form of dwelling houses or commercial buildings shall be entitled for ex-gratia payment as well as an additional amount for the constructed areas to be determined by the Board and approved by the Government.
 Provided further that while framing and implementing the scheme under Section-3, the Board may earmark a compact area for settlement in favour of only those unauthorised occupants who have constructed only their residential houses,
 Provided further that unauthorised occupants shall not be entitled to settlement in the area described in Section-7, except the area which has been earmarked by the Board in the scheme for the said purpose.
+
+## Provision 8
+
 8. State Government to provide Fund. - The State Government may provide sufficient fund to the Board for carrying out purposes of this Act and schemes framed thereunder.
 CHAPTER-III
+
+## Provision 9
+
 9. Constitution of an Authority. - (1) The Government shall constitute and Executing Authority, initially for a period of one year, consisting of three members, including the Chairperson, for the purposes of deciding the claims of ex-gratia amount as well as the settlement charge.
 (2) The chairperson shall be a serving or a retired senior Government servant, having knowledge of matters related to revenue administration.
 (3) The Chairperson and the members of the Authority shall hold office till the pleasure of the Government.
 (4) The Authority for the purpose of this Act shall have the same powers as are vested in a Civil Court under the Code of Civil Procedure, 1908 (Act 5 of 1908) to issue commission, to hold local inspection, to summon and enforce attendance of witnesses and to compel production of documents.
 (5) The proceedings before the Authority shall be deemed to be judicial proceedings, within the meaning of Section-193 and 228 of the Civil Procedure Code.
+
+## Provision 10
+
 10. Officers and Servants of the Authority. - The Board may, with the previous sanction of the State Government, appoint, such officers and servants to assist the Authority as it considers necessary for carrying on its business. The remuneration and other conditions of service of such officers and servants shall be such as may be prescribed by the Board and approved by the Government.
+
+## Provision 11
+
 11. Payment by the Board on account of Authority. - The amount necessary for the payment of remuneration, salaries, allowances and other contributions payable to the Chairperson and other members of the Authority and of the officers and servants of the Authority, shall be paid by the Board which shall create a corpus by depositing 1% of the settlement charge/Ex-gratia amount for meeting the cost to be incurred in the said regard in a separate account.
+
+## Provision 12
+
 12. Powers to make rules for the Authority. - (1) The Board may, from time to time, with the previous sanction of the State Government, make rules for carrying out purposes of this Act.
 (2) All such rules shall be published in the official Gazette.
+
+## Provision 13
+
 13. Bar on Jurisdiction of Courts. - Any decision/order made by the Authority in exercise of the powers conferred by or under this Act shall not be challenged in any Court.
 CHAPTER -IV
 MISCELLANEOUS
+
+## Provision 14
+
 14. Powers of Government to give directions to the Board and the Authority.- The Government may give the Board and the Authority such directions as in its opinion are necessary or expedient for carrying out the objects/ purposes of this Act and the Board and the Authority shall be bound to comply with such directions.
+
+## Provision 15
+
 15. Powers to remove difficulties.- The State Government, in case of any dispute, difficulty/impediment in giving effect to the provisions of this Act, may give orders notwithstanding the provisions of this Act, which it may deem necessary for the purposes of removing the dispute, difficulty/ impediment.
+
+## Provision 16
+
 16. Protection of action taken in good faith. - No suit, prosecution or other legal proceedings shall be initiated against the officials of State Government of the Board or its officials or the Authority or its officials who in good faith have done or intend to do any thing under this Act or under any rule or order made thereunder.
+
+## Provision 17
+
 17. Overriding effects and Savings. - (1) The provisions made under this Act, in case of any conflict/contradiction with the provisions made under the Land Acquisition Act, 1894 Transfer of Property Act, 1882 Bihar State Housing Board Act, 1982 and/or any other laws/rules/regulations for the time being in force, shall have the overriding effect.
 (2) Provided that in any other law/rule for the time being inforce, any order, notification circular, schemes, resolution made/issued in regard to the acquired land prior to enforcement of this Act, so far as it is not inconsistent with this Act, shall continue to be in force and shall be deemed to have been made/issued or passed under the provisions of this Act. 571 Website: http://egazette.bih.nic.in
 

@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title, extent and Commencement.—(1) This Act may be called The Bihar Private Schools (Fees Regulation) Act, 2019.
 (2) It extends to the whole of the State of Bihar.
 (3) It shall come into force with immediate effect.
+
+## Provision 2
+
 2. Definitions.- In this Act, unless the context otherwise requires-
 (i) "Act" means the Bihar Private Schools (Fees Regulation) Act, 2019;
 (ii) "Academic year" means the year commencing on the first day of April to the last day of March;

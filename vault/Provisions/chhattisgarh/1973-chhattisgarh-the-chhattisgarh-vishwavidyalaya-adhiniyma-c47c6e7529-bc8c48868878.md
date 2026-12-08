@@ -29,6 +29,9 @@ CHAPTER VIII AUDIT
 CHAPTER IX - APPOINTMENTS TO TEACHING POSTS INTHE UNiVERS!TY. .49. Appoir.tnwni of teaching posts. 47
 49A. Promotio~ of teachers. t.8
 50. Safaries of teacners paid by University. 48 Sections Page No. \ ) CH APT ER X- !::MERGENCY PROVISIOt~S.
+
+## Provision 51
+
 51. Stale Government to assume financial cor;lrol in certain circumstances. 48 I.. -!
 52. Powers o! Stc1le Government lo apply A.ct ih modified form with a view to provide belier administration of University in cerlain circumstances. SO
 53. Effect on expiration of the period of operation of notification under.section 52. 51 xi -C-HA.PTER STUDENTS. CONSULTATIVE COMMITTEE.
@@ -463,4 +466,14 @@ Provided ll;11;ieliuri ~l1all !ic t:1ke ur:uer l/1ic: seclio11 - ~ av0inst i.lll
 CHHATTISGARH ACT (No. 15 of 2018) THE CHHATTISGARH VISHWAVIDYALAYA (SANSHODHAN) ADHINIYAM, 2018 An Actto further amend the Chhattisgarh Vishwavidyalaya Adhiniyam, 1973 (No. 22 of1973). Be it enacted by the Chhattisgarh Legislature in the Sixty-ninth Year of the Republic of India, as follows:-I. (1) This Act may be called the Chhattisgarh Vishwavidyalaya (Sanshodhan) Adhiniyam, 2018.
 (2) It shall extends to the whole State of Chhattisgarh.
 (3) It shall come into force from the date of its publication in the Official Gazette.
+
+## Provision 4
+
+4. ~ ~.-$7 ~ 38 ~ ~ lR, Pik-fRfftm ETRT 'PT .~-enfcrcr ~ \Jll<), 3ll?.ffi,:- fi~ntt-1. if-wl ~.-"38. o!Ull~~I ~ ~ (1) ~ ~ c ~ m &!Ull~~I cf>l<:T ~Gffiffl~I
+(2) ct,144Rtiiq IDxT ~ 3l~ ~ ~ cITT ~ W<PTT, \lTI' ~ ~ oij~iflr -gg ~ ~ cB" ~a, aljl-J'tG--i ~ cITT"TTT I ~ ~ cb1" t<i"tqzct 31~ 3l t4'J cfi ci rITT" ~ "6 I
+(3) cfil<T4Rt"lq &RT ~ ~Slll~~,, 148 (4) lfff 1Tf;)r; E1 f l\'1,Jx{Q\ JfJ~, c; ~i ii e1rtffir il Q-qrn t-f1111,.. ftcfm~c5 5 ~-err cfi w-c:r ~ 2 <fi ~ (2) ~ ~fc ~ ~)cfJ1 -H~rt:F1. "xN:J,i.nl fc1~<lfc1Wfll( cfi ~ tR, ~ ~ ~ 7F fc)~cjfc)QIC'lll. ~,, ~ fcn<:rr ~ I -g ffil fl' 14 6. 'tfo'llfPI~ fc1~clfc1EJ1clll (~) ~ - 2008 ('P. fcl~qfcl€llcl 18 "fl 2008) ~ ~ 7 ~ ~-~ (4) <f> ~ (<31") (+i~n'c:8) 3Tt?l~•lM, 2008 ii. ~ -~Njvil fc1~c1fc1t1IW-l ' cf> ~ °Qx, ~ ~ (<P. 18 ~ ~ ~ f4~ctfc1£ll&lll, flx!!Gll" ~ fcnm 2008) cGI" tlm 7 "Giml· <PT '«~~t:FI. ~-;rm:. ~ sl!Fi 2019 ~ 2383/tl. 62/21-~;-m~./~- -.i./ 19.-lfffi'lif;~if; ~ 34gif;~ (3)if;~if~fcf1wrcfih-t1-Hi&N, ~ 05-03-2019cfil~~~ if;~~~~fcf;m~t. '8mlwl~ ~~if; -m:1~('{m>&11~llllj<-tl<, ~~~. ~~-( )
+CHHATTISGARH ACT
+THE CHHATTISGARH VISHWAVIDYALAYA (SANSHODHAN) ADHINIYAM, Act An t further amend the Chhattisgarh Vishwavidyalaya Adhiniyam, 1973 (No. 22 of 1973). Be it enact~d by the Chhattisgarh Legislature in the Seventieth Year of the Republic oflndia, as follows:-. (1) This Act may be called the Chhattisgarh Short titl Vis?wavidyalaya (Sanshodhan) Adhiniyam, 2019.
+(2) It shall extend to the whole State of Chhattisgarh.
+(3) It shall come into force from the date of its publication in the Official Gazette..
 

@@ -11,32 +11,6 @@ Original: [[Statutes/odisha/1979-odisha-the-odisha-cattle-and-poultry-feed-regul
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
-
-3. Lioencc to b ob~aiacd fo or red.—Pre- nixed cattle feed or pre-mixed poultry feed shall not be manufactured or processed for purposes of saie by m y person without a licence from the licensing authority. . The State Government may, by notification, appoint such number of oEcers as it thinks necessary, to be licensing authorities for the purposes of this Act.baving such Iocal jurisdiction 3s may be specified in the aotification. .. (1) Every person desiring to obtain a licence under this Act shall make an application in duplicate to the licensing authority in Form. 'A'.,
-(2) Every application made under sub-section
-(1) shall. be accompanied by the fee specified in section 6..
-
-## Provision 6
-
-6. FMSf or l i c e.—(1) The licence fee shall be sixty'rupees paya-ble alongwith the application for the grant oi. renewal of a licence. ( ) -ere an appfication for tho grant or rcncwal of a licence is rejected, the licence fee paid by &e applicant shall bc refunded. . (1).The ilic~ns&g au&~ri.t-y may recuse to cre grant,a licence to m y applicant.if,-
-(a) the ~pplicationi s defective in any respect;
-(b) the licence fee.has not beenipaid;
-(c) the,applicant does nat undertake \to ~WU-fa~tu,reo r process the feed )in n.onfwPity with the provisions of -this A@;
-(4), ~apeplic ant.is not soluent;
-(e) at any time 'his licence was w e u e d;.or Cf) the applicant does not have the p r w i b d machineries. f(2) The licensing -auth~~i-tmy& yr efuse -to renew a;ficene if,-
-(a) the quality of *fwd manufactured.or procesqed by the hcepsee has, at.any time, been found to be not in conformity.with the prescribed standard;
-(b) the feed manufactured arrprocessed by.the limnsee has., at a y t i q, been$ound to have been adulterated;
-(c) the licensee has been -irregular 51 inmanu-facturing or.processing feed;o r (dl due to consymplion of the f e ~ dg aanufa-otured or processed by.~eliiensee,a ny cattle,or poultry is found to hsrve&een subjected to:toxaemia or aqy -otherp. aison-ous-& eq.
-(3) The licensiqg authority, ~&ile. ref-u..s- i-n.g:,to rWew a &R?!w, shgu. s peqify pasdhs for such.refusal. in3is.,ordqrnaa,ol:$h$f, c>6&icate the order to tho. applicant. ( ) Whore,an appfic.ation.for a licence is not rejected under.sub1s.ectian. (I), the limnsing authority shall grant tho appgcagt!a.l icewe in:Form %':
-Provided that where the,l icenving authority doas not communicate to the applicant his order either grantmg or renewing or refusing to grant or renew the licen~,..a.peciod.of months of receiving the appliqation, &shall be deemed that the lic.e#c.e:has b.een @anfed. ORISSA THE CATTLA~N D POULTRYFE ED
-
-## Provision 8
-
-8. Pcriod or O' licence. Renewal of ICC~CC.—A licence granted under section 7 sh:!ll be valid for a period of one year from the date on which it is gl-anted.
-9. ( ) A licensee desiring to renew the licence, shall, before the date of expiry of the licence, mak an application for renewal in duplicate to the licensing authority in Form 'C' together with the f eespecifwd in section 6. ( ) On receipt of snch application together with the fee, the licensing authority may, unlcss it refuses to renew the licence, renew the same for a period of one year.
-(3) Where an application for renewal of a licence is duly made within the time specified in sub-section (l), the licence shaII continue to be effective till the date of passing of an order by the licensing authority on the application for renewal.
-
 ## Provision 10
 
 10. Conditions regarding maaufacturc.—(I) The standard of feed manufactured or prtcessed by a licensee shalI bo, as may be prescribed and every licensee shall be bound to adhere to the prescribed standard. ( ) No licensse shall manufacture any type of feed mentioned in Schedule I unless it conforms to f he prcscri bed standard.
@@ -71,11 +45,4 @@ SCHEDULE I (See Secriorz ) Types of feed-I. Starting csttlelpoultry feed
 3. Laying cattlelpoultry feed
 SCHEDULE XI Application for licence unde the Orissa Cattlu and Poultry Feed Regulation) Act, I. I. Name and address of the applicant . Address of the factory
 3. Description of the cattlelpouItry feed which. the applicant wishes to manufacture or process. . Plan of the factory and list of equipment . Whether any power is used in the manufacture of fecd. If so, state thc exact horse powey of the machine used.
-6. Total quantity and value of cattlelpoultry feed if any, manu-factured during the previous J'ear. -,.
-7. I I w e hereby nnder take to comply with ali the'''pr,ovisions of tile Orissa Cattle and Poultry Feed ( Regulation ) kt, 1979 and the rules made thereunder and the condiiions of,t:-;eIi cence.
-8. Ilwe have forwarded a sum o f RS:-.......- i n. r"-. respect of the licence fee. Sigrrainrc (s) of the App!icn,~t( s) FORM"B " (See Sectiu~z ) Government of...........................,.....,...,licence under the Orissa Cattle and Poultry Feed ( Regulation) Act,. Licence No..... I. Name and address of the licensee
-2. Addrcss, of the authorised p~.emisesf or manuTacure/processing
-3. Change of premises, if any.. -This Iirenee is granted under rhe provisions of the Orissa CattIe and Poultry Feed ( Regulation) Act, I979 for manufacturelprmessiag Place Date Licensing authority
-VALIDATIOANN D RENEWAL (I) ( ) ( ) ( ) ( ) Terms and conditions of limnce: . This licence shall be displayed in a prominent and conspicuous place in part of the birsiness premises opcn to the public. . The licensee shall comply wit the provisions of the Orissa Cattle and Po~if-iyF eecl (Regulation) Act, and the rules and orders made ther eundcr
-3. The licence shall come into force immediately and be valid for a period of one year from the date on which it is granted, unless sooner . The licensee shall, from time to time, report to the licensing authority any change in the premises of his business of manufacturing or processing the feed. FORM" C" ( See Seetim 9 ) Application for renewal of fiicence under the Orissa Cattle and Poultry Feed ( Regulation ) Act, 1979. To The Licensing Authority Ijwe hereby apply for renewal of the licence to carry on the busi-ness of manufacturing/p recessing cattlelpoultry feed under the name and style of The licensee desires the licence granted by the licensing authority for the S.. ta. t. e. o. f.........an. d.. a. l lotted licence No.. on the..day of..19..to be renewed. Tbe requisite fee for renewal of licence is deposited herewith, Sig~iatifr e (s) of the Applicant (s)
 

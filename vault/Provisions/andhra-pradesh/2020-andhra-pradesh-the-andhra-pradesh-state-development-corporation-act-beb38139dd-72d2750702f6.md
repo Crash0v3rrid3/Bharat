@@ -133,7 +133,3 @@ Provided that, where an offence has been compounded, the offender, if in custody
 36. Repeal of Ordinance No.14 of 2020 and saving - (1) The Andhra Pradesh
 (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance, shall be deemed to have been done or taken under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

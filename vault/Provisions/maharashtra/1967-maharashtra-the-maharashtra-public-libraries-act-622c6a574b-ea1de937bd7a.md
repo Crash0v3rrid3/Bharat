@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 STATE LIBRARY COUNCIL
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 4]]
-
 ## Provision 3
 
 3. Constitution of State Library Council.— (1) As soon as may be, after the commencement of this Act, the State Government shall, by notification in the Official Gazette, constitute for the purposes of this Act a Council to be called the State Library Council.

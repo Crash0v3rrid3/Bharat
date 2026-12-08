@@ -194,10 +194,6 @@ Provided that until such regulations are made, it shall be lawful for the Presid
 (4) The Registrar shall keep the registers up-to-date in accordance with the provisions of this Act and the rules and regulations made thereunder, and shall remove from the registers the names of registered practitioners who are dead or whose names are directed to be removed from the registers under sections 28, 29, 33 and 34.
 (5) The registers shall be deemed to be public documents under section 74 of the Indian Evidence Act, 1872 (Central Act 1 of 1872).
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 74]]
-
 ## Provision 21
 
 21. Appointment/Recruitment.— (1) A joint sitting of all the three Councils may appoint or employ such other officers and employees on prescribed by rules as it may deem necessary, for the purposes of this Act. The Registrar shall be the appointing authority of all office staff of the Councils and he shall also be the disciplinary authority:
@@ -205,10 +201,6 @@ Provided that the number and designations of such officers and employees and the
 (2) The method of recruitment and the conditions of service such as pay, allowances, promotions, leave, pension, gratuity and provident fund relating to the officers and employees appointed or employed under sub-section (1) shall be governed by the rules applicable to officers and employees of the Government of similar class/grade.
 (3) All officers and employees appointed or employed under sub-section (1) shall be under the direct control and supervision of the Registrar. The powers of the Registrar to punish, dismiss, discharge and remove any such officer or employees shall be governed by such rules as may be prescribed by the Government in this behalf.
 (4) All officers and employees appointed or employed under sub-section (1) shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 22
 
@@ -293,7 +285,13 @@ Provided that in the case of a person whose name has been entered in the registe
 (2) Such appeal shall be heard and decided by the Council in the manner prescribed by regulations.
 (3) The Council concerned may, of its own motion or on the application of any person, after such inquiries as the Council may deem fit to make and after giving an opportunity to the person concerned of being heard, cancel or alter such entry in the register, if in the opinion of the Council, such entry was fraudulently or incorrectly made.
 (4) The Council or its members or authorized officer may suo moto or on a complaint visit and inspect such places referred under clause (iii) of sub-section (1) of section 32 and may report to the Council concerned.
+
+## Provision 34
+
 34. Alteration of register by Government.- The Government may after, giving notice to the person concerned and to the Council concerned and after inquiry into his objections, if any, order that any entry in the register which shall be proved to the satisfaction of the Government to have been fraudulently or incorrectly made or brought about, be cancelled or amended.
+
+## Provision 35
+
 35. Appeal to Government from the decision of the Council.- An appeal shall lie to the Government from every decision of a Council under sections 25, 28 and 33. Such appeal shall be preferred within three months from the date on which notice of the order of the Council was issued, in such manner and subject to such conditions as may be prescribed by rules. C IV HAPTER
 MEDICAL PRACTITIONERS GENERALLY
 

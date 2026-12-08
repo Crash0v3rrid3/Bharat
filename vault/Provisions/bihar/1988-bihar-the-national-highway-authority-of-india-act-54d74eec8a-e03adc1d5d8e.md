@@ -89,10 +89,6 @@ FINANCE, ACCOUNTS AND AUDIT . The Central Government may, after due appropriatio
 (b) salary, allowances, other remuneration and facilities provided to the members, officers and other employees of the Authority;
 (c) expenses on objects and for purposes authorized this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-national-highways-act-ffa8572f82-97ecba4dbfb1#Provision 7]]
-
 ## Provision 19
 
 19. Budget.—The Authority shall prepare, in such forma and at such time in each financial year as may be prescribed, it budget for the next Financial year, showing the estimated receipts and expenditure of The Authority and forward the same to the Central Government.

@@ -157,10 +157,6 @@ Provided further that re-entry of the tenant shall not be allowed in the absence
 (h) that the tenant has given written notice to quit and in consequence of that notice, the landlord has contracted to sell the accommodation or has taken any other step, as a result of which his interests would seriously suffer if he is not put in possession of that accommodation.
 (3) In any proceedings for eviction under clause (e) of sub-section (2), the Rent Court may allow eviction from only a part of the premises, if the landlord is agreeable to the same.
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 106]]
-
 ## Provision 22
 
 22. Recovery of possession for occupation.—(1) Where an order for recovery of possession of any premises is made on the ground specified in clause (g) of sub-section (2) of section 21, the landlord shall be entitled to obtain possession thereof within a period of one month in the case of residential premises and two months in the case of non-residential premises from the date of passing of eviction order:
@@ -313,10 +309,6 @@ CHAPTER VIII. MISCELLANEOUS.
 ## Provision 42
 
 42. Members, etc. to be public Central Act servants. XLV of 1860.—All members of Rent Court, Rent Tribunal and Rent Authority appointed under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 43
 

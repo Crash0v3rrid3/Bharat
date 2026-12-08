@@ -11,6 +11,38 @@ Original: [[Statutes/tripura/2018-tripura-the-tripura-sports-registration-recogn
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement and extent. - (1) This may be called the Tripura sports (Registration, Recognition and Regulation of Associations) Act, 2018.
+(2) It shall come into force at once on the date of its publication in the Tripura Gazette.
+
+## Provision 2
+
+2. Definitions. - In this Act, unless the context otherwise require, -
+(a) "Ad-hoc Executive Committee" means an Executive Body which is temporarily entrusted with the management of the affairs of a Sports Association by the Registrar under Sections 24 and 25 of this Act;
+(b) "Affiliation" means establishment of a relationship for the purpose of achieving the objective of this Act;
+(c) "Annual General Meeting" means the annual meeting of the General Body of a Sports Association;
+(d) "Certificate of Affiliation" means the document issued by the Tripura Sports Council, a State Level Sports Association or a District Level Sports Association while granting affiliation under the provisions of this Act and shall include a letter of affiliation issued by the Tripura Olympic Association;
+(e) "District" means a revenue district in the State of Tripura; 2 Tripura Gazette, Extraordinary Issue, July 24, 2018 A. D.
+(f) "District Level Sports Association" means a sports unit, which represents a Revenue District, in a particular game or sports and is duly affiliated to the concerned State Level Sports Association, and is registered with the Registrar of Societies;
+(g) "Election" means election of the Executive Body of a Sports Association;
+(h) "Executive Body" means a group of duly elected persons who manage and control the affairs of a Sports Association, by whatever name such body may be called;
+(i) "Extraordinary General Meeting" means a special meeting of the General Body of a Sports Association other than an Annual General Meeting;
+(j) "General Body" means the body of all voting and non-voting members of a Sports Association:
+(k) "Government" means the Government of the State of Tripura;
+(l) "Observer" means a person appointed by the Registrar, the Tripura Sports Council, the Tripura Sports Director or a Sports Association for monitoring of Elections and any other proceedings of a Sports Association;
+(m) "Office Bearer" means any person who holds the post of the President, Vice President, Secretary, Joint Secretary or Treasurer in the Executive Body of a Sports Association;
+(n) "Primary Sports Body" means a sports unit operating in a revenue district which is neither a State Level Sports Association nor a District Level Sports Association and is working at Sub-Division or Block or Municipal/Nagar Panchayat or Panchayat/Village/Ward level and is constituted by individuals and is affiliated to a District Level Sports Association;
+(o) "Tripura Olympic Association" means the Association constituted for the purposes of representation of the State of Tripura in the National games and which is recognized as such by the Indian Olympic Association and is duly affiliated to the Tripura Sports Council;
+(p) "Tripura Sports Council" means the Council registered under the Societies Registration Act, 1860 bearing Registration No.3061 of 1998.
+(q) "Registrar" means the Registrar referred to in Section 4 of the Tripura State Co-operative Societies Act, 2001 (Act No. 16 of 2002) to perform the functions of the Registrar and includes any person appointed to assist the Registrar when exercising all or any of the powers of the Registrar; 3 Tripura Gazette, Extraordinary Issue, July 24, 2018 A. D.
+(r) "Regulations" means regulations framed by the Executive Body of a Sports Association in the matter of conducting tournaments, coaching, training, Umpire's clinic or any other matter not covered under the bye-laws;
+(s) "Special Resolution" means a resolution passed by two third majority of members present and voting in a General Body meeting, the minutes of which meeting are recorded and signed by the office Bearers and attested by the Observer, if any. Presence of at least half of the total number of voters shall constitute a quorum for this purpose:
+(u) "Sports Association" means a State Level Sports Association, District Level Sports Association or a Primary Sports Body constituted to promote sports and games in the State
+(v) "State Level Sports Association" means an elected representative body of District Level Sports Associations, for particular game or sports in the State which is duly affiliated to the Tripura State Sports Council and affiliated to Tripura Olympic Association; and is registered with the Registrar.
+(w) “Tripura Sports Directorate” means the Directorate of Youth Affairs & Sports, Tripura.
+CHAPTER - II Registration and Constitution
+
 ## Provision 3
 
 3. Compulsory registration. – Every Sports Association defined under this Act, other than a Primary Sports Body, is required to be registered under the provisions of this Act.
@@ -71,6 +103,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (1) A State Level Sports Association shall be constituted by a minimum of six District Level Sports Association;
 (2) A District Level Sports Association shall be constituted by a minimum of three Primary Sports Bodies.
 (3) A Primary Sports Body shall be constituted by a minimum of seven individuals.
+
+## Provision 11
+
 11. Composition of the Executive Body. - There shall be a minimum of five and a maximum of twenty one members including the office Bearers in the Executive Body of a Sports Association.
 
 ## Provision 12
@@ -110,9 +145,21 @@ CHAPTER - IV Settlement of Disputes
 (1) If any dispute arises touching the constitution, management activity, election or claim to affiliation of any Sports Association, the same shall be resolved through conciliation and arbitration.
 (2) The Arbitration and Conciliation Act, 1996 (Central Act No.26 of 1996), as amended from time to time, shall apply to the conciliation and arbitration proceedings, referred under sub-section (1). 8 Tripura Gazette, Extraordinary Issue, July 24, 2018 A. D.
 CHAPTER - V Accounts, Audit and Inspection
+
+## Provision 17
+
 17. Accounts. - Every Sports Association shall keep its accounts up to date.
+
+## Provision 18
+
 18. Audit. - Every State Level Sports Association shall get its accounts audited by a Chartered Accountant and shall make appropriate arrangement for auditing of accounts of its affiliated District Level Sports Associations. Note:- Chartered Accountant means a member of the Institute of Chartered Accountants of India within the meaning of Chartered Accountants Act, 1949 (XXXVIII) of 1949).
+
+## Provision 19
+
 19. Returns. - The statement of the audited accounts shall be sent within six months of the closing of the financial year by the Primary Sports Body to its District Level Sports Association, by the District Level Sports Association to its State Level Sports Association, and by the State Level Sports Association to the Tripura Sports Council and the Tripura Sports Directorate.
+
+## Provision 20
+
 20. Power to call for Records and Inspection. - (1) The Registrar, the Tripura Sports Council or the Tripura Sports Directorate may call for any record of a Sports Association required for an enquiry under this Act.
 (2) The State Level Sports Association may call for any record of an affiliated District Level Sports Association required for an enquiry under this Act.
 CHAPTER - VI Disaffiliation, Inquiry and Disqualification
@@ -230,6 +277,9 @@ Provided that all notifications issued under this sub-section shall be laid, as 
 35. Appeal. –
 (1) Any Sports Association or person aggrieved by an order made by the Registrar under the provisions of this Act may appeal against the order to the Secretary to the Government, Department of Youth Affairs and Sports, within thirty days of such an order being made;
 (2) The decision of the Secretary to the Government, Department of Youth Affairs and Sports made in such an appeal shall be final and a revision against his order shall lie with the High Court within thirty days of such an order.
+
+## Provision 36
+
 36. Savings. - All lawful actions taken or purported to have been taken by a Sports Association under the Societies Registration Act, 1860 prior to the commencement of this Act shall be deemed to have been taken by virtue of its being registered as a Sports Association under this Act. 15 Tripura Gazette, Extraordinary Issue, July 24, 2018 A. D. Schedule 'A' (See section 5,26, and 34) List of Documents necessary for Registration
 1. List of members attested by a Magistrate.
 2. List of elected members of die executive Body

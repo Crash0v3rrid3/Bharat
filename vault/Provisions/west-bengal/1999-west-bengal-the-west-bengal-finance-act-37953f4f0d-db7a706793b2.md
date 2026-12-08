@@ -37,6 +37,10 @@ Provided that the provisions of this section shall not apply to any appellate or
 (ii) in sub-section (2), for the words "any officer so authorised,", the words, figure and brackets "any officer referred to in sub-section (1)," shall be substituted;
 (iii) in sub-section (3), for the words "Every officer autho-rised under this section", the words, figure and brackets "Every officer referred to in sub-section (1)" shall be substituted.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-west-bengal/058c32c18a63ecee-b2053b4fc729]]
+
 ## Provision 6
 
 6. Amendment of West Ben. Act VIII of 1976.—In the West Bengal Urban Land Taxation Act, 1976, after section 14A, the following section shall be inserted and shall be deemed to have been inserted on the-15th day of March, 1999:— "Assessment(cid:9) 14B. (1) Notwithstanding anything contained in sub-section (1), or sub-section (2), of section 14, any return certain(cid:9) furnished by an owner in accordance with the provisions of sub-section (1), or sub-section (3), of section 12, in respect of any financial year or part thereof beginning with the financial year in which section 12 came into force and ending with the financial year that completed on the 31st day of March, 1999 (hereinafter referred to as the III of 1999. (Section 6.) eligible period) in respect of which no assessment under sub-section (1), or sub-section (2), of section 14 has been made, shall be accepted as correct and complete and all assessments in respect of such eligible period shall, subject to the provisions of sub-se;,tion (2), be deemed to have been made on the 30th day of July, 1999:

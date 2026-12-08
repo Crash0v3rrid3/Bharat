@@ -37,12 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) “village” means a revenue village, or a village within the meaning of the Panchayats Act and includes any local area which the State Government may declare to be a village for the purposes of this Act.
 (2) Words and expressions used in this Act but not defined shall have the meanings respectively assigned to them in the law relating to land revenue for the time being in force in any part of the State, as the context may require.
 
-## Provision 3
-
-3. Act to have over-riding effect.— The provisions of this Act shall have effect notwithstanding anything to the contrary contained in any other law for the time being in force.
-CHAPTER II
-GRAMDAN VILLAGE
-
 ## Provision 4
 
 4. Declaration of village as Gramdan village.— (1) Where, in a village—
@@ -298,10 +292,6 @@ Provided that, the right of any person who is in lawful possession of such land 
 (3) Notwithstanding anything contained in sub-section (1), the Collector may instead of cancelling the lease or ordering his eviction on any of the grounds falling under clause (b) or clause (c) of that sub-section, by order direct the Gram Mandal to assume management of the land in such manner, and for such period as he may specify; and make such further order as he may think fit for enabling the Gram Mandal to assume management of the land.
 (4) In any case where the management of any land is assumed under sub-section (3), the Gram Mandal shall, in such manner and at such intervals as may be prescribed, pay to the lessee the surplus income, if any, derived from the land during the period of management after deducting all amounts due to the Gram Mandal from the lessee on account of land revenue, rent, cesses, rates, taxes and other dues and on account of incumbrances, if any.
 (5) Any person aggrieved by any order of the Collector under this section may file an appeal to the Commissioner within forty-five days of the order. The Commissioner may, after giving the parties an opportunity of being heard, pass such order on appeal as he thinks just and proper. Subject to the decision of the Commissioner, every order of the Collector made under this section shall be final.
-
-**Citation candidates**
-
-- [[Provisions/gujarat/1906-gujarat-the-mamlatdars-courts-act-9e2c4ddcf0-f1d013b9d7ee#Provision 21]]
 
 ## Provision 31
 

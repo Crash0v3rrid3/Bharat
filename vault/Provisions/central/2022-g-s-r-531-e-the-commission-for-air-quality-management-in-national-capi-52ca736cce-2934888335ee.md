@@ -65,6 +65,9 @@ Provided that in the case of the officers and staff of the Commission appointed 
 (8) The officers and staff of the Commission who are not on deputation shall be governed by the National Pension System.
 (9) The officers and staff of the Commission who are on deputation shall be eligible for pension and retirement benefits, if any, as are available to them in their parent Ministry or Department or Organisation.
 (10) The Central Services (Medical Attendance) Rules, 1944 shall apply to the officers and staff of the Commission.
+
+## Provision 12
+
 12. Residuary provision.- Matters relating to the terms and conditions of service of the officers and staff of the Commission with respect to which no express provision has been made in these rules or such provisions have not been made by the Central Government, shall be referred by the Commission to the Central Government for its decision.
 
 ## Provision 13

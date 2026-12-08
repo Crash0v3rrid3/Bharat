@@ -44,10 +44,6 @@ Provided that where a person other than a member is appointed as Secretary, he s
 (2) A person associated with the Board under sub-section (1) for any purpose shall have the right to take part, in the discussions of the Board relevant to that purpose but shall not have the right to vote and shall not be a member for any other purpose.
 (3) The Government may, by order, depute one or more officers of the Government to attend any meetings of the Board and to take part in the discussions of the Board, but such officer or officers shall not have the right to vote.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-khadi-and-village-industries-commission-act-8b7f927285-4b9b10485172#Provision 4]]
-
 ## Provision 7
 
 7. Meetings of the Board.—(1) The Board shall meet at such times and places and shall, subject to the provisions of sub sections (2) to (4) observe such rules of procedure in regard to transaction of business at its meetings (including the quorum at meetings) as may be provided by the regulations made by the Board under this Act.

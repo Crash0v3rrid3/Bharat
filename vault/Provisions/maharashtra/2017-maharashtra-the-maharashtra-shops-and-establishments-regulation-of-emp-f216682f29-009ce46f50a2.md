@@ -56,7 +56,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 - [[Provisions/maharashtra/2017-maharashtra-the-maharashtra-shops-and-establishments-regulation-of-emp-f216682f29-009ce46f50a2#Provision 28]]
 - [[Provisions/maharashtra/2017-maharashtra-the-maharashtra-shops-and-establishments-regulation-of-emp-f216682f29-009ce46f50a2#Provision 6]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 3
 

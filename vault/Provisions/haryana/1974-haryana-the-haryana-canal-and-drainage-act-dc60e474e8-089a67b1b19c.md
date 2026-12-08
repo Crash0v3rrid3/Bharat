@@ -87,10 +87,6 @@ Provided that, if such Canal Officer or person proposes to enter into any buildi
 13. Po rep pay co.—(1) In case of any accident happening or being apprehended to a canal any Divisional Canal Officer or any person ent of acting under his general or special orders in this behalf may enter pensation. upon any lands adjacent to such canal and may execute all works shich may be necessary for the purposes of repairing or preventing such accident.
 (2) In every such case such Canal Officer or person shall tender compensation to the proprietors or occupiers of the said lands for all damage done to the same. If such tender is not accepted, the Canal Officer shall refer the matter to the Collector, who shall proceed to award compensation for the damage as through the State Government had directed the occupation of the lands under section 35 of the Land Acquisition Act, 1894.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 14
 
 14. Sta to of.—(1) There shall be provided and maintained, at the cost of the State Government, suitable means of crossing canals rossing canals. at such places as the State Government thinks necessary for the reasonable convenience of the inhabitants of the adjacent lands.
@@ -136,10 +132,6 @@ Provided that no such order shall be made without affording the person affected 
 (5) Any person aggrieved from the order of the Divisional Canal Officer in respect of compensation may prefer an appeal, within thirty days of the passing of the order to the Collector whose decision shall be final.
 22. On failure of any shareholder to execute the work within the period specified in the notice under sub-section (I) of section 19, the Divisional Canal Officer may proceed to carry out the work himself and the cost in proportion to the culturable commanded area under the scheme held by them shall be recoverable from the shareholders as arrears of land revenue.
 23. On execution of the scheme, the Divisional Canal Officer shall by requisition in writing, direct the shareholders to take over and water course maintain the watercourses and on failure of the shareholders to comply with this direction, he shall make arrangements for maintenance of 1974: Haryana Act 29 CANAL AND DRAINAGE 13. watercourse at the shareholders, cost in proportion to the culturable commanded area under the scheme held by them and the same shall be recoverable as arrears of land revenue.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 24
 

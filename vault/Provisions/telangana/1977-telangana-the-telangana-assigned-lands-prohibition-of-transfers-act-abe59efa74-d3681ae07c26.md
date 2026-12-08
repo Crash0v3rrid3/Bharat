@@ -37,10 +37,6 @@ Explanation:- For the purposes of computing the extent of land under this clause
 (5) “prescribed” means prescribed by rules made by the Government under this Act;
 (6) “transfer” means any sale, gift, exchange, mortgage with or without possession, lease or any other transaction with assigned lands, not being a testamentary disposition and includes a charge on such property or a contract relating to assigned lands in respect of such sale, gift, exchange, mortgage, lease or other transaction.
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 3
 
 3. Prohibition of transfer of assigned lands.—(1) Where, before or after the commencement of this Act any land has been assigned by the Government to a landless poor person for purposes of cultivation or as a house-site then, notwithstanding anything to the contrary in any other law for the time being in force or in the deed of transfer or other document relating to such land, it shall not be transferred and shall be deemed never to have been transferred; and accordingly no right or title in such assigned land shall vest in any person acquiring the land by such transfer.
@@ -70,10 +66,6 @@ Provided that no person so committed or imprisoned under this section shall be l
 (5) For the purposes of this section, where any assigned land is in possession of a person, other than the original assignee or his legal heir, it shall be presumed, until the contrary is proved, that there is a contravention of the provisions of sub-section (1) of section 3.
 4A. (1) Any person aggrieved by an order passed by the Mandal Revenue officer under sub-section (1) of section 4, may within ninety days from the date of receipt by him of such order appeal to the Revenue Divisional Officer.
 (2) Any person aggrieved by an order passed by the Revenue Divisional Officer under sub-section (1) of section 4 may, within ninety days from the date of receipt by him of such order appeal to the District Collector.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1864-telangana-the-telangana-revenue-recovery-act-9b248dfaec-0a503b66936a#Provision 25]]
 
 ## Provision 4B
 

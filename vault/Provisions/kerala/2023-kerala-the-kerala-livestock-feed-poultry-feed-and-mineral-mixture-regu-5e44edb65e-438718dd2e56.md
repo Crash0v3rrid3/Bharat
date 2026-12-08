@@ -59,7 +59,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/2019-the-consumer-protection-act-ecbc1e17f6-08a3ee96cacd#Provision 2]]
 - [[Provisions/kerala/2023-kerala-the-kerala-livestock-feed-poultry-feed-and-mineral-mixture-regu-5e44edb65e-438718dd2e56#Provision 10]]
 - [[Provisions/kerala/2023-kerala-the-kerala-livestock-feed-poultry-feed-and-mineral-mixture-regu-5e44edb65e-438718dd2e56#Provision 26]]
 - [[Provisions/kerala/2023-kerala-the-kerala-livestock-feed-poultry-feed-and-mineral-mixture-regu-5e44edb65e-438718dd2e56#Provision 38]]
@@ -302,10 +301,6 @@ Explanation:—For the purpose of this section,—
 ## Provision 33
 
 33. Members of State Feed Quality Consultative Committee, the Feed Safety Assurance Officers and other officers shall be public servants.—Members of State Feed Quality Consultative Committee, the Licensing Authority, the Feed Safety Enforcement Officers, the Feed Safety Assurance Officers and any person acting as authorised by them shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code,1860 (Central Act 45 of 1860) while they are acting or deemed to be acted under the provisions of this Act or the rules or regulations made thereunder.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 34
 

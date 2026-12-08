@@ -104,7 +104,3 @@ MISCELLANEOUS The agreement mentioned in sub-section (1) of section 9 and also a
 (2) The Agency, may, subject to the provisions of this Act and rules made thereunder, make regulations generally to carry out the purposes of this Act. Power to remove If any difficulty arises in giving effect to the provisions of this Act, the State Government (ii ilicu It es. may, by order, not inconsistent with the provisions of this Act, remove the difficulty:
 Provided that no such order shall be made after the expiry of a period of two years from tile commencement of this Act. itlAch, Winn WI W4I a.(cid:9) 14.21Talrl 711.Yllticn 4 4wF(cid:9) Wilatl, iitl 3Th-1F/1a-2013.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

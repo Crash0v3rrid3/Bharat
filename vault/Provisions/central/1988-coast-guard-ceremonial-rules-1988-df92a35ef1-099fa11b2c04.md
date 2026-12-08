@@ -11,61 +11,6 @@ Original: [[Statutes/central/1988-coast-guard-ceremonial-rules-1988-df92a35ef1-0
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 3
-
-3. Exercise of power vested in the holder of Coast Guard Office Chapter – 2
-STANDARDS AND DISTINGUISHING FLAGS
-4. The President
-5. Senior Officer's Flags
-6. Flags and Pennants Displaced
-7. Flags half-masted
-8. Alternative positions for the hoisting of flags and ensigns
-
-## Provision 9
-
-9. Mast Head Pennant Chapter – 3
-COLOURS
-10. The President's Colours
-11. Coast Guard ensign ashore
-12. Ships in commission
-13. Wearing the Coast Guard ensign
-14. Colours - hoisting and hauling down
-15. Lowering flags
-16. Half-masting colours
-17. Dressing Ship
-
-## Provision 18
-
-18. Launching of Coast Guard Ships Chapter – 4
-FLAGS IN BOATS
-19. Wearing the Coast Guard ensign in boats
-20. Flags/Pennants in boats
-
-## Provision 21
-
-21. Painting on boats Chapter – 5
-HONOURS AND MARKS OF RESPECT
-22. Marks of respect
-23. Bugle
-24. Piping the side
-25. The National Anthem
-26. Musical salutes
-27. The President
-28. Foreigners of high distinction
-29. President of a Republic, Royal personage, Senior Officers- passing in a boat
-30. Director-General
-31. Regional Commanders Coast Guard
-32. Saluting by civilian VIPs
-33. Inspector-General/Deputy Inspector-General
-34. Honours at departure as well as at reception
-35. Ceremonial for two ships passing between sunrise and sunset
-36. Salutes and marks of respect in boats
-37. Guards of Honour
-38. Hours of Guards and bands
-39. Coast Guard Personal Salute
-40. Salutes on board
-41. Salutes on shore
-
 ## Provision 42
 
 42. Inspection without arms Chapter – 6
@@ -77,63 +22,92 @@ PART II, SECTION IV
 MINISTRY OF DEFENCE
 NOTIFICATION Dated the 22nd November, 1988 S.R.O.- 15(E). In exercise of the powers conferred by sub-section (1) read with clause (m) of sub-section (2) of section 123 of the Coast Guard Act, 1978 (30 of 1978), the Central Govt. hereby makes the following rules regarding the ceremonials to be observed and marks of respect to be paid in the Coast Guard, namely:-The Coast Guard (Ceremonial) Rules, 1988 Chapter – I
 PRELIMINARY
+
+## Provision 1
+
 1. Short title and Commencement. - These rules may be called the Coast Guard (Ceremonial) Rules, 1988.
 (2) They shall come into force on the date of their publication in the Official Gazette.
-
-**Citation candidates**
-
-- [[Provisions/central/1978-the-coast-guard-act-ef2493e7d4-ff1a255a8b93#Provision 123]]
 
 ## Provision 2
 
 2. Definitions. - In these rules, unless the context otherwise requires,: — a. "Act" means the Coast Guard Act, 1978 (30 of 1978); b. "Coast Guard order" means an order issued by the Director General Coast Guard; c. "Government" means the Central Government; d. "Service" means the Indian Coast Guard Service; e. All words and expressions used but not defined in these rules and defined in the Act shall have the meanings assigned to them in the Act.
-3. Exercise of power vested in the holder of Coast Guard office. - Any power or jurisdiction given to, and any act or thing to be done by or before, any person holding any Coast Guard office for the purpose of these rules may be exercised by or done by or before, any other person for the time being authorised in that behalf according to the customs of the Service. Chapter – 2
-STANDARDS AND DISTINGUISHING FLAGS
+
+## Provision 4
+
 4. The President. - (1) The National Flag will be hoisted on board ships in harbour, on official buildings and enclosures only when President is present. It will be hauled down at the moment of departure.
 (2) Whenever the President embarks on any of the ships in harbour, the National Flag is to be hoisted at the mast or in the most conspicuous part of the ship.
 (3) National Flag at Jack Staff. — On occasions when a ship is underway with the President embarked, such ship and all escorting ships shall wear the National Flag at the Jack staff and shall wear the Coast Guard ensign and National Flag continuously day and night.
+
+## Provision 5
+
 5. A. Senior Officer's Flags. - The following flags shall be hoisted at the mast by entitled officers as their proper flags; -
 (i) Director General. - A blue flag with Coast Guard crest superimposed in the centre of the flag with three vertical stars in the upper, centre and lower cantons next to the fly.
 (ii) Inspector General. - A blue flag with Coast Guard crest superimposed in the centre with two vertical stars in the upper and lower cantons next to the fly.
 (iii) Deputy Inspector General, if Commanding a Coast Guard Region. -A blue flag with Coast Guard crest superimposed in the centre with one star in the centre next to the fly.
 (iv) Deputy Inspector-General other than Regional Commanders. - A blue pennant with Coast Guard crest superimposed in the centre with one star in the centre next to the fly. B. (i) Flags afloat. - Officers entitled to fly flags afloat are: Director-General, Inspector- General and Deputy Inspector- General in command of a Coast Guard Region.
 (ii) Flags ashore. - Officers entitled to fly a flag ashore are: Director-General and Regional Coast Guard Commanders.
+
+## Provision 6
+
 6. Flags and Pennants Displaced. - The President's flag shall always be worn at the mast, the flag/pennant of Director General/ lnspector-General/Deputy Inspector-General, if necessary, being shifted to another suitable location or ship as the case may require.
+
+## Provision 7
+
 7. Flag half-masted. - (1) In the event of the death of the President, ships and establishments shall half-mast colours from the day on which intimation of the death is received and they shall remain at half-mast until sunset on the day of the funeral or as ordered.
 (2) On the death of other dignitaries, orders concerning the ceremony to be observed shall be issued by the Director-General on each occasion. The usual procedure to be followed shall be for colours to be half-mast on the day of the funeral only.
+
+## Provision 8
+
 8. Alternative positions for the hoisting of flags and ensigns. - (1) In ships with mast and superstructures that do not allow the hoisting of flags and ensigns at the customary or authorised positions, such flags may be hoisted at another mast or, if necessary, at the yardarm.
 (2) Dressing-Lines. —When suitable centre-line positions cannot be provided aloft for dressing- lines blocks these should be sited at port or starboard yardarms as high as possible.
-9. Mast Head Pennant. - (1) All ships in commission and when not wearing a flag or pennant, shall fly at the masthead a Coast Guard Pennant, a blue pennant of 9 cms length with 9 cms breadth at the head and 4.5 cms at the fly, with Coast Guard emblem superimposed at the distance of 15 cms from the head.
-(2) If necessary, in order to avoid fouling radio aerials and other obstruction aloft, a shorter pennant may be flown, provided it can be easily seen at a short distance from the ship.
-(3) At shore establishment in Commission, a masthead pennant shall be flown at the head of the flag staff when a flag staff is fitted. Chapter – 3
-COLOURS
+
+## Provision 10
+
 10. The President's Colours. - (1) The President's Colours shall be paraded on shore in India on the following occasions, namely: -
 (a) by a Guard of Honour mounted for the President;
 (b) on the Republic Day;
 (c) on such important ceremonial occasions as may be ordered by the Director-General.
 (2) The President's Colours shall only be lowered to the President, foreign Sovereigns, Presidents of Republic States or Governors within their jurisdiction.
 (3) The President's Colours when carried uncased shall be received at all times with the highest respect with arms presented, officers saluting and the band playing the National Anthem.
+
+## Provision 11
+
 11. Coast Guard ensign ashore. - (1) On occasions of important ceremonial reviews or international Coast Guard displays ashore outside India, the Coast Guard ensign may be carried with Coast Guard landing parties at the discretion of the Senior Coast Guard officer present.
 (2) In countries the Government of which is recognised by the Government of India, the Coast Guard ensign may be carried by Coast Guard detachments on the following important ceremonial occasions, namely:-
 (a) when the Head of the State or his representative is present; or
 (b) when the omission of the Coast Guard ensign might cause misunderstanding or offence.
 (3) At the discretion of Director-General or Senior Coast Guard officer present, the Coast Guard ensign may be hoisted at a flag staff ashore in India or in a country the Government of which is recognised by the Government of India, on such occasions at the "Beating Retreat" or at the saluting base in a march past or review.
 (4) The parading of Coast Guard ensign is unauthorised except for the occasions specified in sub-rules (1), (2) and (3).
+
+## Provision 12
+
 12. Ships in commission. - (1) All Coast Guard Ships in commission shall wear the following colours: -
 (a) A Coast Guard ensign. - A blue ensign with Coast Guard emblem at the centre towards the fly.
 (b) The National Flag, which should be of smaller dimensions than the ensign; at the Jack staff when in harbour, at anchor or moored to a buoy or alongside. Ships in dock or ships in dockyard hands shall not wear the National Flag at the Jack staff.
 (c) A pennant as specified in rule 9,
 (2) Ships not in commission shall not wear colours except on occasion of their launch.
+
+## Provision 13
+
 13. Wearing the Coast Guard ensign. - (1) The Coast Guard ensign shall be worn:-
 (a) in harbour - at the ensign staff;
 (b) at sea-at the ensign staff whenever possible, but in bad weather or whenever the ensign staff is not available, for reasons, such as the ship being cleared for action, and the like, it should be worn on a staff in a suitable position on the after superstructure.
 (2) The Senior Officer present shall arrange for the necessary uniformity, especially as regards ships of the same class.
+
+## Provision 14
+
 14. Colours - hoisting and hauling down. - (1) Ships shall hoist their colours (National Flag and Coast Guard ensign) at 0800 hours daily or as directed by the Senior Officer; they are to be worn throughout the day, subject to the weather or as the Senior Officer may direct, until sunset, when they shall be hauled down.
 (2) When bands are ordered to play at the hoisting of the colours, they will play the Indian National Anthem.
 (3) When in a foreign port, bands shall play the national anthem of the country in which the port is situated, immediately after the Indian National Anthem.
 (4) When bands are not paraded, the bugle shall sound the general salute.
 (5) If there is sufficient light for the ensign to be seen, it shall be hoisted earlier or later than provided in the preceding sub-rules, unless there is sufficient reason to the contrary, whenever a ship takes up her berth, or gets underway, or on her passing, meeting, joining or parting from any other Indian Coast Guard ship, or on her falling in with any other ship or ships at sea, or when in sight of, and near, the land and specially when passing or approaching forts, batteries, signal or Coast Guard Stations, light houses or towns.
+
+## Provision 15
+
 15. Lowering flags. - Ships shall not on any account lower their flags to any foreign ships whatsoever, unless the foreign ships shall first, or at the same time, lower their flags to them.
+
+## Provision 16
+
 16. Half-masting colours. - (1) Colours half-masted for a funeral or inter-ment on shore shall be lowered at the time the funeral procession is due to leave the place where the body has been lying and re-hoisted when sufficient time has elapsed for the cremation or interment.
 (2) When the body leaves a ship, the colours shall be lowered when the body is removed from where it had been lying on board the ship and re-hoisted when sufficient time has elapsed for the cremation or interment.
 (3) For a funeral at sea, the colours shall be lowered when the body is removed from where it has been lying and re-hoisted when the funeral service is ended.
@@ -144,15 +118,16 @@ COLOURS
 (8) On the death (otherwise than in battle) of a Senior Officer whose flag is flying in one of the ships or Coast Guard Stations, his flag shall be half-masted and kept at half-mast until sunset on the day of funeral when it shall be hoisted close up and then finally struck.
 (9) If, however, the funeral is to take place at a distance from the ship or port in which the flag is flying, the flag shall be kept at half-mast until sunset on the day on which the body is removed from the ship or port for the purpose of burial or cremation.
 (10) Instructions regarding half-masting of colours on the death of the President as contained in rule 7 shall also be applicable in the event of the death of the Vice-President or the Prime Minister.
+
+## Provision 17
+
 17. Dressing Ship. - (1) All ships which are supplied with necessary material shall be dressed overall in port from the time of hoisting colours until sunset on the Republic Day and on the Independence Day.
 (2) Ships underway and those not fitted with dressing lines, shall dress only with ensigns at their mast-heads and National Flag at the Jack staff. This method shall also be adopted by other ships by orders of the Senior Officer present, should conditions render dressing ship overall inexpedient.
 (3) Ships shall also be dressed by order of the Senior Officer present when in the presence of a flag of a Head of a State on occasions of visits of a Head of State and on certain foreign ceremonial occasions when in the presence of ships, or in the waters of the concerned countries. The manner of dressing and time during which ship shall be dressed shall be stated on each of these occasions according to circumstances.
 (4) On occasions when ships are dressed in honour of an Indian ceremonial or personage, ships wearing flags/pennants of the Director-General/Inspector-General/Deputy Inspector-General shall wear the Coast Guard ensign only at masts not occupied by either of the above. Other ships shall wear the Coast Guard ensign at the mast/masthead.
-18. Launching of Coast Guard Ships. - (1) Colours shall be worn at all launching of ships whether dockyard or contract built, at which there is a "Naming Ceremony"; the Coast Guard ensign shall be worn at the ensign staff and the National Flag at the Jack staff. It shall not be necessary to hoist any other flag.
-(2) The largest size of the flag shall be: -
-(a) Ensign - 8 breadths.
-(b) National Flag - 6 breadths. Chapter – 4
-FLAGS IN BOATS
+
+## Provision 19
+
 19. Wearing the Coast Guard ensign in boats. - (1) Boats belonging to ships and Coast Guard work boats shall fly the Coast Guard ensign on the following occasions: -
 (a) in foreign waters;
 (b) when going alongside a foreign warship on all occasions during day and night.
@@ -161,13 +136,19 @@ FLAGS IN BOATS
 (3) In foreign waters, boats shall fly their ensigns when away from their ships at any time between dawn and dusk and on the occasions specified in clause (b) of sub-rule (1).
 (4) When the colours are half-masted in ships, boats ensign (if flown), shall also be half-masted.
 (5) When a corpse is being conveyed in a boat, either in Indian or foreign waters, that boat shall fly her ensign at half-mast.
+
+## Provision 20
+
 20. Flags/ Pennants in boats. - Senior Officers entitled to fly their flags or pennants and other officers holding an appointment in Command of a ship or shore establishment, when proceeding on a ceremonial occasion in a boat, may fly the flag, pennant or mast-head pennant applicable to their rank in the bows.
-21. Painting on boats. - (1) The barge and any other personal boats of the Director - General and other senior Officers of the Coast Guard shall be painted white.
-(2) Except for the condition in sub-rule (1) boats may be painted in any colour or combination of colours at the discretion of the Commanding Officer, subject to the approval of the concerned Regional Commander. Chapter – 5
-HONOURS AND MARKS OF RESPECT
+
+## Provision 22
+
 22. Marks of respect. - (1) The marks of respect are to be paid to VVIPs, Senior Officers and officers and officials on their arrival at and departure from Coast Guard ships and Coast Guard establishments.
 (2) These marks of respect are normally paid only between colours and sunset, but the Senior Officer concerned may waive this rule in special circumstances.
 (3) The "Alert" and piping the side are used on all occasions; guards and bands are paraded for ceremonial visits.
+
+## Provision 23
+
 23. Bugle. - The 'Alert' is a mark of respect due to rank and shall be sounded on the bugle, between the hours of colours and sunset, for the President, the Vice-President, the Prime Minister and the Defence Minister and if in uniform, for all Senior Officers when coming on board and leaving any ship or when visiting Coast Guard stations or establishments.
 
 ## Provision 24
@@ -176,6 +157,9 @@ HONOURS AND MARKS OF RESPECT
 (a) The President.
 (b) All Senior Officers in uniform, as provided in rule 5.
 (c) All general duty Officers of Coast Guard in uniform holding an appointment in command of a ship in commission (including a shore establishment, where the latter condition applies), or sea going tender and all non-general duty Coast Guard officers in uniform holding an appointment in Command of a shore establishment in commission, when proceeding on board or leaving one of the ships. Officers coming on board by a brow, should not be piped unless arriving at a prearranged time. The side shall not be piped at any shore station.
+
+## Provision 25
+
 25. The National Anthem. - (1) There are two versions of the National Anthem, namely:-
 (a) the full version, comprising the first stanza of the "Jana Gana Mana' -playing time approximately 52 seconds; and
 (b) the short version, comprising the first and the last line of the stanza-playing time approximately 20 seconds.

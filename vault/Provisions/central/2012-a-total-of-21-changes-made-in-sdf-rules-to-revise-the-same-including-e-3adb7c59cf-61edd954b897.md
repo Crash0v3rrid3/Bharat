@@ -11,6 +11,69 @@ Original: [[Statutes/central/2012-a-total-of-21-changes-made-in-sdf-rules-to-rev
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 6
+
+6. In the said rules, for rule. 6, the following rule shall be substituted, namely:-"6. Standing Committee.- As soon as may be after the coming into force of these rules, the Central Government may constitute a Standing Committee consisting of the following members, namely:- · ( ) Secretary, Department of Food and Public Distribution- Chairman;
+(2) Finance Secretary, Ministry of Finance or his representative not below the rank of Director- Member;
+(3) Secretary, Department of Agriculture and Cooperation or his representative not below the.rank of Director- Member;
+(4) Secretary in the Ministry of Finance (Department of Expenditure) or his representative not below ihe rank of Director- Member;
+(5) Secretary, Planning Commission or his representative not below the rank of Director -Member;
+(6) Joint Secretary, Ministry of Finance (Department of Financial Services) or his representative not below the rank of Director- Member;
+(7) Joint Secretary, Department of Food and Public Distribution -Member;
+(8) Chief Director, Directorate of Sugar Department of Food and Public Distribution -Member;
+(9) Director or Deputy Secretary in the Sugar wing of the 'Department of Food and Public Distribution - Member Secretary:
+Provided that the Central Government may nominate not more than two officers of that Government or of an educational or research institute, autonomous body or an undertaking of that Government having special knowledge of any aspect of sugar industry as additional members of the Committee as experts:
+Provided further that the Central Goverpment may invite representatives fi'om the industry or knowledge groups or fif\ancial institutions, to the meetings of the Standing ' Committee.
+7. !n the said rules, in rule 9, for the words "Three members in the case of the · Committee and two members", the words, "Five members in the case of the Committee and three members" shall be substituted. / I .i In the said rules. in rule,-
+(a) in·the first proviso, for the words "three members in the case of the Committee and two members'", the words "five members in the case of the Committee and three members" shall
+(b) in the second proviso, for the words, "three members of the Committee or two members", the words "five members of the Committee or three members" shall be substituted.
+9. · In the said rules, in rule 16,-(A) in sub-rule (l),-(a} for the \vords "its plant and machinery", the words "plant and machinery of its sugar f~ctory or any of its sugar factories" shall be s"ubstituted; · '
+(b) in clause {b),·
+(i) the words "or sponsored by the Technology Information, Forecasting and Assessment Council in respect of the Scheme Mission Mode Project on Sugar Production Technologies of the Department of Science and Technology shall normally be eligible for a loan under this rule" shall be omitted;
+(ii) for the first proviso, the following proviso shall be substituted, namely:-"Provided that a sugar undertaking that has availed of a loan in respect of a sugar factory under this rule shall not be eligible for any further loan under this rule during the period in which the previous loan under this rule or a loan under sub rule (l) of rule 21 in respect of that factory, alongwith interesHhereon, has not been fully repaid:";..
+(iii) in the second proviso, for the words "class or classes of sugar undertakings", the words "class or classes of sugar factories or sugar undertakings" shall be substituted; , (B) after sub-rule (I), the following sub-rule shall be inserted, namely:-"(IA) A sugar undertaking shall not be eligible to apply for a loan under this rule for ~ne or more of the following reasons or purposes, namely; -
+(a) a second hand project, equipment or machinery:
+Provided that a sugar undertaking shall be eligible to apply for a loan for a project \ i where second hand equipment or machinery has been used or is proposed to be used, subject. to the following conditions, namely:-
+(i) use of such second hand machinery or equipment shall not change the overall character of the projec~ which shall essentially consist of new plant, machinery and equipment; ·
+(ii) it shall technically be certified that the use of the second hand machinery or equipment shall not affect the overall efficiency and life of the project;
+(iii) the useful life of the second hand machinery or equipment so used shall not be less than the tenn of repayment of sugar development fund loan;
+(iv) subject to fulfillment of conditions specified in clauses (i) to (iii), the estimated or actual cost of machinery or equipment which are not new shall be deducted from the estimated or actual cost of the project before arriving at the eligible project cost for the purpose of sugar development fund loan;
+(b) refinancing;
+Explanation.- For the purpose of this clause, the term 'refinancing' includes availi'ng of loan for repayment of loan taken from atiy financial institution or scheduled bank before applying to a financial institution or bank for appraisal in which Sugar Development Fund component is proposed, but shall not include a 'bridge loan' taken in lieu of Sugar Development'fund component after submitting an application to the Standing Committee on Sugar Development Fund. •
+(c) financing of cost over run;
+(d) project commissioned prior to the date of application under these rules;
+(e) if such sugar undertaking is a defaulter in respect of repayment of loan availed under Sugar Development Fund or in payment of any dues under the Levy Sugar Price Equalization Fund in respect of any of its sugar factories."; (C) in sub-rule ( ), for the words "eleven", the word "two" shall be substituted; (D) for sub-rule ( ), the following sub-rule shall be substituted, namely:-"(6) Th!' Central Government may. after taking into consideration recommerdations made by 'the Co_mmittee or any other relevant factor. authorise payment to a sugar undertaking of such ainount -of loan. no(exceeding the amount required by the financial institution or a scheduled as bank, the case may be, to be contributed by' such sugar undertaking as promoter's contribution, as may be de!ermined by the Central Government:
+Provided that the loan from the Fund shall be granted if \he sugar undertaking contributes a minimum of ten percent of the loan applied for from its own resources as promoter's contribution:
+Provided further that the Central Government shall authorise payment of the said loan under this sub-rule only to such sugar undertaking who have fully repaid all the sums which have become due in respect of Sugar Development Fund and Levy Sugar Price:Equalisation Fund"·.. . ' (E) in sub-rule (9),-(~) in clause (i), for the words "Financia·l lnstitlltion or a Scheduled Bank, as the case may • be," the words "Nodal Agency so appointed by the Central Government on its behalf." shall be substituted; ~b) in clause (iv),-
+(i) for the words -..; period of eight years reckoned from the date of disbursement of fund Joan, whichever is earlier, and Joan from the fund along with interest due thereon shaJI be recoverable in annual instalments not exceeding five'', the words "a period of five years reckoned from the date of disbursement of fund loan, whichever is earlier, and loan from the fund along with interest due thereon shall be recoverable in half yearly instalments nqt exceeding ten" shall be substituted;
+(ii) t\le proviso shall be omitted; (F) sub-rule ( 11) shall be omitted. 10, In the said rules, in rule 16A,-
+(a) in sub-rule ( ). for the words "sugar factories", the words "sugar undertakings" shall b~ substituted; {P) in sub-rule (4), for the words "four equal annual installments", the words "eight equal 1\alfyearly installments" sha/1 be substituted. II. In the said rules, in rule 17,-
+(a) in sub-rule (1 ),-
+(i) for the words "in its area", the words "in the area in which its sugar factory or any of its
+(ii)·after clause (e), the following clause shall be inserted, namely:-"(ea) purchase of mechanical planters and harvesters;";
+(iii) for the provisos, the following provisos shall be substituted, namely:-"Provided that loans from the Fund shall be granted only if the Central Government is satisfied on the basis of the information given in Form Ill that no financial assistance is available for the purpose from any other agency, and if available, the amount thereof is,-· in the opinion of the Central Government, inadequate and needs to be supplemented by loans from the Fund.
+Provided further that the loan from the Fund shall be granted only if the Sugar Undertaking or the State Government contributes a minimum of ten per cent of the loan applied for from its own resources as margin money:
+Provided also that the Central Government may accord sanction for a loan under this rule to a sugar undertaking in respect of a sugar factory only on one occasion and no further loan under this rule shall be sanctioned during the period in which the previous loan under this rule or a loan under sub-rule (2) of rule 21 in respect of that sugar factory, along with interest thereon, has not been fully repaid:
+Provided also that a sugar undertaking shall not be eligible to apply for the loan under this rule if it is a defaulter in respect of repayment of Sugar Development Fund loan or payment of levy Sugar Price Equalization Fund in resp~t of any of its sugar factories: t:ss a J7 ~ J ?----b
+Provided also that where a sugar undertaking has not availed the loan sanctioned under this rule in respect of any of its sugar factories, it shall nof be eligible for grant of loan
+(b) in sub-rule (2), the following proviso shall be inserted, namely;-"Provided that the Central Government may appoint any agency for monitoring of· utilisation, progress of the implementation of the scheme and achievement of physical and financial targets of the scheme for which the loan is advanced and such agency shall give its report directly to the Central Government.";
+(c) in sub-rule (3), in clause (a), for the words "annual installments not exceeding four in ·number and the interest on the loan shall be paid annually", the words "half yearly installments not exceeding eight in number and the interest on the loan shall be paid half yearly" shall be substituted;
+(d) in sub-rule (4), for the words "twelve copies" and "eleven copies", the words "'three copies" and "two copies" shall respectively be substituted.
+
+## Provision 12
+
+12. In the said rules, in rule 17A.-
+(a) for the words "sugar factories", wherever they occur, the words "sugar undertaking" shall be substituted;
+(b) in sub-rule (I), for the words" in their specified areas'\ the words "in the area in which its sugar factory or any of its sugar factories is situated," shall be substituted;
+(c) in sub-rule (3), after the words "levy sugar price equalization fund", the words " in respect of all the sugar factories or units thereof under it," shall be inserted;
+(d) in sub-rule (4), for the words "four equal annual instalments", the words "eight equal half yearly instalments" shall be substituted.
+13. ln the said rules, in rule 19,-
+(a) for the words "sugar undertaking", wherever they occur, the words."sugar factory" shall be substituted;
+(b) in sub-rule ( 14),for the Words "to every sugar factory, which has", the words "to every sugar undertaking in respect of a sugar factory or such sugar factories which have", shall be · · substituted;
+(c) in sub-rule (14A),-
+(i) for the words, brackets and figures "in sub-rule (15) to a sugar factory", the words, brackets and figures "in sub-rule ( 15) to a sugar undertaking in respect of a sugar factory" shall be substituted;
+(ii) in the first, second and third proviso, for the words "sugar factory", the words "sugar . undertaking in respect of a sugar factory" shall be substituted.
+
 ## Provision 2
 
 2. ('lll.—3 I~. In the said rules, in rule 20,-

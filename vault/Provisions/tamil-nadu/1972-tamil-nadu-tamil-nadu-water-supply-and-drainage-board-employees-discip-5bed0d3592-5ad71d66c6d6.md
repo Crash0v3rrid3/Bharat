@@ -15,11 +15,23 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. – (a) These regulations may be called the Tamil Nadu Water Supply and Drainage Board Employees' (Discipline and Appeal) Regulations, 1972.
 (b) They shall come into force on and from the date of their publication in the Gazette.
+
+## Provision 2
+
 2. Applicability.- Subject to such exceptions as the Board may, from time to time, make in respect of specified cases or in respect of specified classes of employees, these regulations shall apply to all the employees of the Board including the employees of the Government of Tamil Nadu who have opted for service under the Board:
 Provided that nothing in these regulations shall deprive any employee of any right or privilege to which he is entitled to by or under any law for the time being in force.
 Provided further that in the case of employees appointed on contract, they shall, except in so far as they are not governed by the terms of contract, be regulated by the provisions of these regulations.
+
+## Provision 3
+
 3. Removal of doubts.- If any doubt arises as to whether these regulations apply to any employee or in regard to the applicability or otherwise of any of the provisions in these regulations, the matter shall be referred to the Board, whose decision shall be final.
+
+## Provision 4
+
 4. Definitions.- The terms used in these regulations shall have the same meaning as in the Tamil Nadu Water supply and Drainage Board Service Regulations.
+
+## Provision 5
+
 5. Penalties.- (a) the following penalties may for good and sufficient reasons or for any misconduct specified in regulation 6 and as hereinafter provided, be imposed upon members of the services under the Board, namely:
 (i) Censure;
 (ii) Fine (in the case of persons for whom such penalty is permissible under these regulations);
@@ -111,8 +123,14 @@ THE TABLE Class and Category of Penalty Competent Appellate employees authority 
 (c) The fact that a lower authority has imposed or declined to impose a penalty in any case shall not debar a higher authority from exercising his jurisdiction under this regulation in respect of the same case.
 (d) The order of a higher authority imposing or declining to impose in any case a penalty under this regulation shall supersede any order passed by a lower authority in respect of the same case.
 (e) The fact that a lower authority has dropped a charge against a person as not proved shall not debar a higher authority from reviving it for reasons to be recorded in writing and taking suitable action on the charge so revived.
+
+## Provision 8
+
 8. Disciplinary authority in certain cases. - (a) Where on promotion or transfer, a member of a class of a service in a division, category, or grade is holding an appointment in another division, category or grade thereof or in another class of service, no penalty shall be imposed upon him in respect of his work and conduct before such promotion or transfer except by an authority competent to impose the penalty upon a member of the class of service in the latter division, category or grade or class of service, as the case may be.
 (b) Where a person has been reverted or reduced from one class of service to another, or from one division, category or grade of a class of service to another division, category or grade thereof, no penalty shall be imposed upon him in respect of his work and conduct while he was a member of the class of service, division, category or grade, as the case may be from which he was reverted or reduced except by any authority competent to impose the penalty upon a member of such class of service, division, category or grade, as the case may be.
+
+## Provision 9
+
 9. Procedure for imposing of penalties. - (a) In every case where it is proposed to impose on an employee any of the penalties in item (I), (ii), (iii) and (v) regulation 5, he shall be given a reasonable opportunity to explain and to make representation as he may desire and the explanation and the representation, if any, made by him shall be taken into consideration before the order imposing the penalty is passed:
 Provided that the requirements of this sub-regulation shall not apply where it is proposed to impose on an employee any of the penalties aforesaid on the basis of facts which have led to his conviction by a Court martial or where the employee concerned has absconded or where it is for other reason impracticable to communicate with him.
 (b) In every case where it is proposed to impose on an employee any of the penalties in items (iv), (vi) to (viii) in regulation 5, he shall be given a charge sheet setting forth the grounds on which it is proposed to take action and any other circumstances which it is proposed to take into consideration in passing orders on the case. He shall be required to answer the charge or charges in a written statement within a reasonable time not exceeding one month and also to state whether he desires an oral inquiry or only to be heard in person. An oral inquiry shall be held if the employee desires such inquiry, or if so directed by the authority concerned. At that inquiry oral evidence shall be heard as to such of those allegations as are not admitted. The employee shall be permitted to produce witness in his defence and cross-examine any witness on whose evidence the charge rests. The officer conducting the inquiry may, for special and sufficient reasons to be recorded in writing, refuse to call a witness. The enquiring officer shall ask, in writing the delinquent employee immediately after the enquiry is over, whether he had a reasonable opportunity of presenting his case or if he has any complaint in this regard, the enquiring officer will examine the complaint and set right the matter. If it is considered that the alleged denial of reasonable opportunity is made with a view to delay the disciplinary proceedings, the enquiring officer will be competent to ignore the complaint and the reasons for not complying with the request should be recorded. After the inquiry has been completed, the person charged shall be entitled to put in if he so desires, a further written statement of his defence. If no inquiry is held and if he had desired to be heard in person, a personal hearing shall be given to him. In all cases where enquiry is conducted, sufficient record of the evidence and a statement of the findings and grounds thereof should be kept. After the enquiry or personal hearing referred to above has been completed, and if the authority competent to impose the penalty mentioned in that clause, is of the opinion on the basis of the evidence adduced during the enquiry, that any of the penalties specified therein should be imposed on an employee it shall make an order imposing such penalty and it shall not be necessary to give the person charge any opportunity of making representation on the penalty proposed to be imposed:
@@ -130,6 +148,9 @@ Provided that in case of a person appointed to a post by recruitment by transfer
 (e) (i) The competent authority or the enquiry officer, as the case may be, may in discretion give an opportunity to the accused employee to inspect any document connected with the enquiry but excluding any confidential papers which in its opinion shall not be disseminated but such request for inspection may for good and sufficient reasons (which need not be recorded nor communicated) be refused partially or wholly. The employee will not be entitled to copies of documents.
 (ii) No pleader or outsider representative shall be allowed to appear on behalf of the accused employee during the enquiry or during appeal hearing.
 (f) The competent authority may authorise any officer in Class I or Class II service superior service superior in rank to the employee to initiate departmental proceedings and to hold enquiry against the employee. On the findings of that Officer, the competent authority may award punishment or otherwise give a decision.
+
+## Provision 10
+
 10. Suspension. - (a) A member of a class of service may be placed under suspension from service, where
 (i) an enquiry into grave charges against him is contemplated or is pending, or
 (ii) a complaint against him of any criminal offence is under investigation or trial and if such suspension is necessary in the public interest.
@@ -137,6 +158,9 @@ Provided that in case of a person appointed to a post by recruitment by transfer
 (c) Where a penalty of dismissal, removal or compulsory retirement from service imposed upon an employee under suspension is set aside on appeal or on review under these regulations and the case is remitted for further enquiry or action or with any other directions, the order of his suspension shall be deemed to have continued in force on and from the date of the original order of dismissal, removal or compulsory retirement and shall remain in force until further orders.
 (d) Where a penalty of dismissal, removal or compulsory retirement from service imposed upon an employee of the Board is set aside or declared or rendered void in consequence of or by a decision of a Court of law and the disciplinary authority on a consideration of the circumstances of the case, decide to hold a further inquiry against him on the allegations on which the penalty of dismissal, removal or compulsory retirement was originally imposed, the employee shall be deemed to have been placed under suspension by the appointing authority from the date of original order of dismissal/ removal or compulsory retirement and shall continue to remain under suspension until further orders.
 (e) An order of suspension made or deemed to have been made under this regulation may at any time be revoked by the authority, which made or is deemed to have made the order or by any authority to which that authority is subordinate.
+
+## Provision 11
+
 11. Disciplinary action in respect of employees of State, Central Government or 10. outside bodies. - (a) If any employee to be proceeded against is an employee of the State or Central Government or of any other outside body and is on deputation to the Board, no punishment shall be imposed on him without the concurrence of the authority who lent his services to the Board. If it is considered that the penalty of compulsory retirement, reduction in rank, removal or dismissal is to be imposed, the competent authority shall complete the enquiry and revert the employee concerned to the State or Central Government or other employer, as the case may be and also forward the records of enquiry for such action as is considered necessary.
 (b) If a Board’s employee is on foreign service the foreign employer shall not impose any punishment of reduction, compulsory retirement, removal or dismissal is to be imposed, the foreign employer shall conduct the necessary enquiry, send the complete papers to the Board and also revert the employee to the Board's service for such actionas is considered necessary by the Board against him.
 (c) In case an employee referred to in clause (a) or (b) has to be suspended pending enquiry, the foreign employer shall place him under suspension, but shall report forthwith to the lending authority the circumstances leading to the suspension.
@@ -154,6 +178,9 @@ Provided that in case of a person appointed to a post by recruitment by transfer
 14. Appeal.- Every employee of the Board shall be entitled to appeal to the appellate authority prescribed in regulation 7 as hereinafter provided against an order passed by an authority –
 (a) Imposing upon him any of the penalties in regulation 5; and
 (b) Deducting or withholding the maximum pension including an additional person, admissible to him.
+
+## Provision 15
+
 15. (a) (1) Review by the Board.- An employee of the Board, in whose case the Board has passed original orders, shall be entitled to submit within a period of two months from the date on which the order was communicated to him a petition to the Board for review of the order passed by it on any of the grounds specified below –
 (a) that the order was not passed by the competent authority;
 (b) that reasonable opportunity of defending himself was not given;
@@ -169,6 +196,9 @@ Provided that in case of a person appointed to a post by recruitment by transfer
 3. Orders passed by the Chief Engineer Managing Director
 4. Orders passed by the Secretary to the Board Managing Director
 5. Orders passed by the Managing Director, Tamilnadu Water Supply and Tamilnadu Water Supply and Drainage Board Drainage Board
+
+## Provision 16
+
 16. Consideration of appeals.- (1) in the case of an appeal against an order imposing any penalty specified in regulation 5, the appellate authority shall consider.
 (a) Whether the facts on which the order was based have been established
 (b) Whether the fats established afford sufficient ground for taking actions; and
@@ -188,8 +218,17 @@ Provided further that no power of review shall be exercised by the Head of the D
 (ii) the authority which made the order in appeal or referred, is subordinate to him (B) No proceeding for review shall be commenced until after-
 (i) the expiry of the period of limitation for an appeal or
 (ii) the disposal of the appeal, where any such appeal has been preferred (C) An application for review shall be dealt with in the same manner as if it were an appeal under these regulation (B.P. Rt. No.359, dated 30.6.82)
+
+## Provision 17
+
 17. Submission of appeal.- Every person preferring an appeal shall do so separately and in his own name.
+
+## Provision 18
+
 18. Procedure for appeal.- Every appeal preferred under these regulations shall contain all material statements and arguments relied on by the appellate, shall contain no disrespectful or improper language and shall be;complete in itself. Every such appeal shall be addressed to the authority against whose order the appeal is preferred.
+
+## Provision 19
+
 19. Withholding of appeals. - An appeal may be withheld by the authority not lower than the authority against whose order it is preferred, if-
 (1) it is an appeal in a case in which under these regulations no appeal lies, or
 (2) it does not comply with the provisions of regulation 18, or
@@ -198,12 +237,30 @@ Provided further that no power of review shall be exercised by the Head of the D
 (5) it is addressed to an authority to which no appeal lies under these regulations:
 Provided that in every case in which an appeal is withheld the appellant shall be informed of the fact and the reasons for it:
 Provided further that an appeal withheld on account only of failure to comply with the provisions of regulation 18 may be resubmitted at any time within 15 days of the date;on which the appellant has been informed of the withholding;of the appeal, and if resubmitted in a form which complies with those provisions shall not be withheld.
+
+## Provision 20
+
 20. Appeals against withholding of appeals. - No appeal shall lie against the withholding of an appeal by a competent authority.
+
+## Provision 21
+
 21. Forwarding of appeal and submission of list of appeals withheld. - (a) Every appeal which is not withheld under these regulations shall be forwarded to the appellate authority by the authority against whose order the appeal is preferred with an expression of opinion.
 (b) A list of appeals withheld under regulation 18 with the reasons for withholding them shall be forwarded quarterly by the withholding authority to the appellate authority.
+
+## Provision 22
+
 22. Powers of an appellate authority.- An appellate authority of the Board may call for any appeal admissible under these regulations which has been withheld by a subordinate authority and may pass such orders thereon as it considers fit.
+
+## Provision 23
+
 23. Review of orders in disciplinary cases. - Any orders issued by an authority imposing any of the penalties specified in regulation 5 cannot be reviewed, revised or altered by that authority for any reason whatsoever, but only by the appellate authority, or any higher authority.
+
+## Provision 24
+
 24. Savings. - Nothing in these regulations shall operate to deprive any person of any right of appeal which he would have had if these regulations had not been made, in respect of any order passed before the date;of coming into force of these regulations. An appeal pending at the time when these regulations come into force shall be deemed to be an appeal under these regulations and disposed of accordingly.
+
+## Provision 25
+
 25. Memorial. - (a) Any employee (including an employee who was in the service of the Board) whose appeal under these regulations has been rejected by the appellate authority, may address a memorial to the Board in respect of that matter. The memorial shall be submitted to the heal of the office to which the employee belongs or belonged within six months from the date on which the final orders passed on appeal was communicated to the employee. No such memorial shall be withheld by any authority.
 (b) A memorial will be liable to summary rejection if-
 (i) the memorialist has not availed himself of the remedies provided by the regulations or orders applicable to the case:

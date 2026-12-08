@@ -31,11 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) “promissory note” includes a treasury bill;
 (i) “specified” means specified by the Bank in the Official Gazette.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-
 ## Provision 3
 
 3. Forms of Government securities.—A Government security may, subject to such terms and conditions as may be specified, be in such forms as may be prescribed or in one of the following forms, namely:—
@@ -83,10 +78,6 @@ Provided that the constituent as a beneficial owner of the Government security s
 (b) when a Government security is payable to two or more persons severally and either or any of them dies, the Government security shall be payable to the survivor or survivors of those persons or to the representative of the deceased or to any one of them:
 Provided that nothing contained in this section shall affect any claim which any representative of a deceased joint holder or deceased holders of a Government security or a surviving joint holder or holders of a Government security, as the case may be, may have against the survivor or survivors or representatives under or in respect of any Government security to which this section applies.
 Explanation.—For the purposes of this section, a body incorporated or deemed to be incorporated under the Companies Act, 1956 (1 of 1956), or the Co-operative Societies Act, 1912 (2 of 1912), or any other enactment for the time being in force relating to the incorporation of associations of individuals, shall be deemed to die when it is dissolved.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 9
 
@@ -211,10 +202,6 @@ Explanation.—For the purposes of this section,—
 
 26. Bank and its officers to be public officers.—For the purposes of section 124 of the Indian Evidence Act, 1872 (1 of 1872), the provisions of Part IV of the Code of Civil Procedure, 1908 (5 of 1908) relating to suits by or against public officers in their official capacity, and the provisions of rule 27 of Order V, and rule 52 of Order XXI of the said Code, the Bank and any officer of the Bank acting in his capacity as such shall be deemed to be a public officer.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 124]]
-
 ## Provision 27
 
 27. Misuse of subsidiary general ledger account facility.—Where a subsidiary general ledger account is opened by the Bank in favour of any holder of a Government security in terms of section 4 and,—
@@ -252,11 +239,6 @@ Explanation.—For the purposes of this section,—
 31A. Powers of Bank not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Bank under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centre Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 32
 

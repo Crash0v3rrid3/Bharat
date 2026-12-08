@@ -60,10 +60,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that, the amount of compensation for extinguishment of any right in any waste land which under the terms of the kaul or katuban lease was the property of the kaul-holder shall be the amount calculated at the rate of Rs. 25 per 100 acres of such land:
 Provided further that, in the case of extinguishment or modification of any other right of a kaul-holder or the right of any other person the Collector shall be guided by the provisions of sub-section (1) of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894).
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 8
 
 8. No compensation on account of land being made liable to payment of full assessment. — Nothing in section 7 shall entitle any person to compensation on the ground that any kauli or katuban land held by him on payment of a fixed assessment or rent either in cash or in kind which is lower in value than the full assessment payable in respect of such land in accordance with the provisions of the Code has been, under the provisions of this Act, made subject to the payment of such full assessment.

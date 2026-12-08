@@ -50,10 +50,6 @@ Explanation: For the purpose of this rule "certified copy" includes the copy whi
 (2) In case the appellant does not appear in person or through an authorised representative when the appeal is called for hearing, the Central Government may dispose of the appeal on merits:
 Provided that where an appeal has been disposed of as provided above and the appellant appears afterwards and satisfies the Central Government that there was sufficient cause for his non-appearance, when the appeal was called for hearing, the Central Government shall make an order setting aside the order and restore the appeal. Orders by Central Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-
 ## Provision 16
 
 16. The Central Government shall—

@@ -93,10 +93,6 @@ Provided that nothing in this sub-section shall apply to any land acquired under
 (4) The application under sub-section (2) shall be rejected if the partition applied for results in creating a holding, the area or land revenue of which will be below such limits as may be prescribed.
 (5) Expenses properly incurred in making partition of a holding shall be recoverable as a revenue demand in such proportion as the Collector may think fit from the co-holders at whose request the partition is made, or from the persons interested in the partition.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 62
 
 62. Division of survey numbers into new survey numbers.— Where any portion of cultivable land is permitted to be used under the provisions of this Code for any non--agricultural purpose or when any portion of land is specially assigned under section 18, or when any assessment is altered or levied on any portion of land under sub-section (2) of section 51, such portion may, with the sanction of the Collector, be made into a separate survey number at any time.
@@ -300,10 +296,6 @@ Provided that where the person acquiring the right is a minor or otherwise disqu
 Explanation I.— The rights mentioned above include a mortgage without possession, but do not include an easement or a charge not amounting to a mortgage of the kind specified in section 100 of the Transfer of Property Act, 1882 (Central Act 4 of 1882).
 Explanation II.— A person in whose favour a mortgage is discharge or extinguished, or lease determined, acquires a right within the meaning of this section. “Explanation III.— For the purpose of this Chapter the term “Mamlatdar of Taluka” includes Joint Mamlatdar; and in case of City Survey Records, the Inspector of Surveys and Land Records.
 97. Omitted
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 100]]
 
 ## Provision 98
 
@@ -634,6 +626,9 @@ Provided that, if the property so purchased is subsequently sold by the Governme
 ## Provision 164
 
 164. Recovery of moneys from surety.— Every person who may have become a surety under any of the provisions of this Code, or under any other enactment or any grant, lease or contract where under the sum secured is recoverable from the principal as an arrear of land revenue shall, on failure to pay the amount or any portion thereof which he may have become liable to pay under the terms of his security bond, be liable to be proceeded against under the provisions of this Code as a revenue defaulter; and all the foregoing provisions of this Chapter shall, so far as may be, be applicable to such person.
+
+## Provision 164A
+
 164A. Recovery of charges in respect of supply of electrical energy.- Any person who fails to pay, on demand, any charge for electrical energy or any other sum, due from him to the Government in respect of the supply of electrical energy to him, shall be liable to be proceeded against under the provisions of this Code as a revenue defaulter; and all the foregoing provisions of this Chapter shall, so far as may be, applicable to such person.
 CHAPTER XI Procedure of Revenue Officers
 

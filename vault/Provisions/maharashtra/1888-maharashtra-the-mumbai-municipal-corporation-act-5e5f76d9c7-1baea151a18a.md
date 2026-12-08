@@ -1826,10 +1826,6 @@ Explanation.—For the purposes of this sub-section the expression “ final dec
 (2) Nothing herein contained shall affect any claim which the representative of the deceased person may have against the survivor or survivors in respect of the debenture jointly payable to him or them and the deceased.
 (3) This section shall apply whether the death of the person to whom the debenture or security was jointly payable occured or occurs before or after this section comes into force.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 110C
 
 110C. Power of one IX of or two or more 1872. joint holders to grant receipts. Bom. IV of 1898. Bom. XVI of 1925.—Notwithstanding anything in section 45 of the Indian Contract Act, 1872, when two or more persons are joint holders of any debenture issued under this Act, or any previous Act relating to the municipal government of the city, or under the City of Bombay Improvement Act, 1898, or the City of Bombay Improvement Trust Transfer Act, 1925 any one of those persons may be given an effectual receipt for any interest or dividend payable in respect of such debenture unless notice to the contrary has been given to the Commissioner by any other of the holders.
@@ -1850,10 +1846,6 @@ Explanation.—For the purposes of this sub-section the expression “ final dec
 (f) the circumstances and manner in which duplicate stock certificates may be issued and the fees to be levied or the indemnity to be required on any such issue;
 (g) generally the measures to be adopted for carrying out the objects of this section. ( L-1) H 4094 (133-180)
 (4) No rule, or alteration or rescission of a rule, shall have effect until the same shall have been approved by the Government, and such approval shall have been published in the Official Gazette; and no rule, or alteration or rescission of a rule, shall be approved by Government until the same shall have been published for three weeks successively in the said Gazette.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 110E
 
@@ -2256,10 +2248,6 @@ Provided that, no tax at reduced rate shall be levied in respect of the resident
 Explanation.—For the purposes of this section, “ Special Development Project ” means,—
 (i) a development project undertaken either by the Government or by the Planning Authority, within the meaning of clause (19) of section 2 of the Maharshtra Regional and Town Planning Act, 1966; or
 (ii) “ a Mega Project ” within the meaning of the Package Scheme of Incentives, 2001, approved by the High Power Committee under the Chairmanship of the Chief Secretary to Government and declared by the State Government, by notification in the Official Gazette, to be the Special Development Project.
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/1977-maharashtra-the-maharashtra-housing-and-area-development-act-38590fa2dd-e353749fb7f1]]
 
 ## Provision 145
 
@@ -2772,10 +2760,6 @@ Provided that, no such appeal shall be heard by the High Court unless it is file
 219AB. The provisions of sections 128, 140A, 154A, 156 and 168, as amended by the Maharashtra Municipal Corporations and Municipal Councils (Third Amendment) Act, 2010 the Maharashtra Municipal Corporations and Municipal Councils (Amendment) Act, 2011 or the Mumbai Municipal Corporation and the Maharashtra (Urban Areas) Protection and Presention of Trees (Amendment) Act, 2012, as the case may be, shall have effect notwithstanding anything inconsistent contained in Chapter VIII or in any other provisions of this Act, or in any judgement, decree or order of any court.
 CHAPTER IX
 DRAINS AND DRAINAGE WORKS Municipal Drains
-
-**Citation candidates**
-
-- [[Statutes/maharashtra/2011-maharashtra-the-maharashtra-municipal-property-tax-board-act-56a2be5f85-7ba397ad7e32]]
 
 ## Provision 220
 
@@ -3849,10 +3833,6 @@ Provided that, nothing in this section shall apply to the area declared as slum 
 CHAPTER XII A
 CITY IMPROVEMENT
 
-**Citation candidates**
-
-- [[Provisions/maharashtra/1971-maharashtra-the-maharashtra-slum-areas-improvement-clearance-and-redev-1cb84b627e-e5152e929cb1#Provision 4]]
-
 ## Provision 354B
 
 354B. Bom. Transfer of XIII of right, etc. of 1933. the Board to the Bom. corporation. XVI of 1925.—(1) From the date on which the City of Bombay Municipal (Amendment) Act, 1933, comes into operation, all the property, interests, rights and liabilities of the Board of Trustees for the Improvement of the City of Bombay constituted under the City of Bombay Improvement Trust Transfer Act, 1925, in respect of any improvement scheme, street scheme, deferred street scheme, poorer classes accommodation scheme, reclamation scheme or police accommodation scheme, duly sanctioned or executed before the said date in accordance with the provisions of the City of Bombay Improvement Act, 1898, or the City of Bombay Improvement Trust Transfer Act, 1925, shall save in so far as they are restricted or modified by the provisions of this Chapter and of sections 91A, 91B and 91C vest in corporation.
@@ -3911,10 +3891,6 @@ CITY IMPROVEMENT
 (5) Notwithstanding anything contained in this section if the Corporation withdraw from the proposal to acquire any land under sub-section (2) such land shall be deemed to have been included in any statement of land in respect of which it is proposed to levy a betterment charge made in accordance with any notification drawn up under section 354 G:
 Provided that, the provisions of sub-sections (2) and (3) of section 354G shall apply in respect of such land with the modification that the period of thirty days referred to in the said sub-section (2) will be counted from the date on which notice was given to the owner that the proposal to acquire has been withdrawn. H 4094 (281-300)—
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 354I
 
 354I. Right of owner to demand acquisition or withdrawal by the corporation after the Iapse of two years from the date of notification.—(1) The owner of any land included in any statement of the land proposed to be acquired made in accordance with any notification drawn up under section 354G may at any time before the publication of a declaration under section 354M and after the expiry of one year from the date of such notification by written notice to the Commissioner setting out the particulars of such land call upon the Commissioner to acquire such land on behalf of the corporation.
@@ -3923,10 +3899,6 @@ Provided that, the provisions of sub-sections (2) and (3) of section 354G shall 
 (4) If the corporation withdraw from the proposal to acquire any land under sub-section (2) such land shall not be included in any statement of land proposed to be acquired made in accordance with any notification drawn up under section 354G until the expiry of two years from the date of the issue of written notice of withdrawal to the owner.
 (5) Notwithstanding anything contained in this section if the Corporation withdraw from the proposal to acquire any land under sub-section (2) such land shall be deemed to have been included in any statement of land in respect of which it is proposed to levy a betterment charge made in accordance with any notification drawn up under section 354G:
 Provided that the provisions of sub-sections (2) and (3) of section 354G shall apply in respect of such land with the modification that the period of thirty days referred to in the said sub-section (2) will be counted from the date on which notice was given to the owner that the proposal to acquire has been withdrawn.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 354J
 
@@ -4740,6 +4712,10 @@ Explanation.—For the purpose of this section a passenger’s baggage shall mea
 (2) The Commissioner may, from time to time, by public notice, appoint a place at which clothing, bedding, or other articles which have been exposed to infection from any dangerous disease may be washed; and no person shall wash any such article at any place not so appointed without having previously disinfected the same.
 (3) The Commissioner may direct the disinfection or destruction of bedding, clothing or other articles likely to retain infection.
 (4) The Commissioner may, in his discretion, give compensation for any article destroyed under sub-section (3).
+
+**Citation candidates**
+
+- [[Additional Documents/notification/central/90cfa55abd27fe6b-351bd2962c96]]
 
 ## Provision 428
 
@@ -5795,10 +5771,6 @@ CHAPTER XXI SUPPLEMENTARY PROVISION.
 521. Councillors, etc., to be deemed to be public servants.—l(1) The Commissioner, Director, Deputy Commissioner, General Manager and every councillor and every municipal officer or servant appointed under this Act and every person appointed to make a valuation under sub-section (1) of section 218B, and every contractor or agent for the collection of any municipal tax and every servant or other person employed by any such contractor or agent, shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.
 (2) Every Councillor shall be deemed to be a public servant within the meaning of clause (c) of section 2 of the Prevention of Corruption Act, 1988.
 521A. Notwithstanding anything contained in section 197 of the Code of Criminal Procedure, 1973 and section 19 of the Prevention of Corruption Act, 1988, in case of Councillor, the State Government shall be competent to accord previous sanction as required under the said sections 197 and 19.
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
 
 ## Provision 522
 

@@ -73,10 +73,6 @@ Explanation.—For the purposes of this section, “week” means a period of se
 (b) revise, from time to time, at such intervals as it may think fit, the rates of wages fixed under this section or specified in the order made under section 6 of the Working Journalists (Fixation of Rates of Wages) Act, 1958 (29 of 1958).
 (2) The rates of wages may be fixed or revised by the Central Government in respect of working journalists for time work and for piece work.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-working-journalists-fixation-of-rates-of-wages-act-4e6787d11f-41d3e53a9c1d]]
-
 ## Provision 9
 
 9. Procedure for fixing and revising rates of wages.—For the purpose of fixing or revising rates of wages in respect of working journalists under this Act, the Central Government shall, as and when necessary, constitute a Wage Board which shall consist of—

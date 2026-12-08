@@ -1,5 +1,6 @@
 # nagaland
 
+- [[Provisions/nagaland/1964-nagaland-the-nagaland-deputy-speaker-s-salary-allowances-act-334c0fe2a2-e20ed0ed6c1d|The Nagaland Deputy Speaker's Salary & Allowances Act,1964]]
 - [[Provisions/nagaland/1965-nagaland-the-nagaland-land-requisition-acquisation-act-885c1b0640-2afaab636b05|The Nagaland Land(Requisition & Acquisation) Act, 1965]]
 - [[Provisions/nagaland/1967-nagaland-the-nagaland-excise-act-6e0e306a18-1cd70997e42e|The Nagaland Excise Act 1967]]
 - [[Provisions/nagaland/1967-nagaland-the-nagaland-finance-sales-tax-act-7bd638bfc8-8d785043e6c0|The Nagaland Finance (Sales Tax) Act, 1967 (repealed by the NAGALAND SALES TAX (2nd AMMENDMENT) ACT, 1971, once in force)]]
@@ -18,8 +19,14 @@
 - [[Provisions/nagaland/1989-nagaland-the-nagaland-agriculture-produce-marketing-regulation-act-792a10ba57-815f42150ed6|The Nagaland Agriculture Produce Marketing (Regulation) Act,1988]]
 - [[Provisions/nagaland/1990-nagaland-the-nagaland-liquor-total-prohibition-act-341cf9d65b-2c5c47a75da2|The Nagaland Liquor Total Prohibition Act, 1989]]
 - [[Provisions/nagaland/1993-nagaland-the-nagaland-ownership-transfer-of-land-and-its-resources-act-ea0d54b3e9-b1fc236d23d7|The Nagaland (Ownership & Transfer of Land and its Resources Act,1990]]
+- [[Provisions/nagaland/2000-nagaland-the-nagaland-registration-of-tourist-trade-act-eac6d6fe4c-78b48ef77315|The Nagaland Registration of Tourist Trade Act, 2000]]
 - [[Provisions/nagaland/2001-nagaland-the-nagaland-municipal-act-399bd50bae-830f327bb36e|The Nagaland Municipal Act,2001]]
 - [[Provisions/nagaland/2005-nagaland-the-nagaland-value-added-tax-act-dd223b1813-22222509520e|The Nagaland Value Added Tax Act, 2005]]
+- [[Provisions/nagaland/2013-nagaland-the-north-east-christian-university-act-f371a7d868-02ef9706aca5|The North East Christian University Act, 2012 (Nagaland)]]
+- [[Provisions/nagaland/2014-nagaland-the-nagaland-medical-council-act-661c6bf440-59d1c3ebb398|The Nagaland Medical Council Act, 2014]]
+- [[Provisions/nagaland/2015-nagaland-the-nagaland-protection-of-interests-of-depositors-in-financi-a32301307e-206b47552a4e|The Nagaland Protection of Interests of Depositors (in Financial Establishment) Act, 2014]]
 - [[Provisions/nagaland/2017-nagaland-the-nagaland-goods-services-tax-act-ee105da73b-cbdf0182db5a|The Nagaland Goods & Services Tax Act, 2017]]
+- [[Provisions/nagaland/2018-nagaland-the-nagaland-appropriation-no-1-act-e4773db45f-98952a808b8e|The NAGALAND APPROPRIATION (NO.1) ACT 2018]]
+- [[Provisions/nagaland/2019-nagaland-the-nagaland-nursing-council-act-4ee352b787-1ba6f9e1ddcb|The NAGALAND NURSING COUNCIL ACT, 2019]]
 - [[Provisions/nagaland/2020-nagaland-the-nagaland-agricultural-produce-and-livestock-marketing-pro-603e0cdf2e-38ef490ab6bd|The NAGALAND AGRICULTURAL PRODUCE AND LIVESTOCK MARKETING (PROMOTION AND FACILITATION) ACT, 2020]]
 - [[Provisions/nagaland/2022-nagaland-the-nagaland-groundwater-regulation-and-control-of-developmen-ba7cd9e5ca-9a777a7ecf8e|The NAGALAND GROUNDWATER (REGULATION AND CONTROL OF DEVELOPMENT AND MANAGEMENT) ACT,2020]]

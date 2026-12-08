@@ -73,11 +73,6 @@ Provided that in the latter case the HEI shall ensure that the constitution of s
 (p) monitor the timely submission of reports by the ICC;
 (q) prepare an annual status report with details on the number of cases filed and their disposal and submit the same to the Commission.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 3
 
 3. 2 Supportive measures.—(1) The rules, regulations or any such other instrument by which ICC shall function have to be updated and revised from time-to-time, as court judgments and other laws and rules will continue to revise the legal framework within which the Act is to be implemented.
@@ -172,8 +167,4 @@ Provided further that the ICC may, for the reasons to be accorded in the writing
 (h) recommending the appropriate State Government for withdrawal of status as university in case of a university established or incorporated under a State Act.
 (i) taking such other action within its powers as it may deem fit and impose such other penalties as may be provided in the University Grants Commission Act, 1956 for such duration of time till the institution complies with the provisions of these regulations.
 (2) No action shall be taken by the Commission under these regulations unless the Institution has been given an opportunity to explain its position and an opportunity of being heard has been provided to it. Advt.-III/4/Exty./53 JASPAL S. SANDHU, Secy. UGC
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 12B]]
 

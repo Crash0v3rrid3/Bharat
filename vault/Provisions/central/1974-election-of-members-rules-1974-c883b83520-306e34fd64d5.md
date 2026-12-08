@@ -38,6 +38,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) such officer on being satisfied as to his identity has attested the mark as being the mark of that person. I (3) Any requirement under these rules that a notification, order, declaration, notice or list issued or made by any authority shall be published in the official Gazette shall, unless otherwise expressly provided in these rules, be construed as a requirement that it shall be published in the Delhi Gazette.
 (4) The General Clauses Act, 1897 (10 of 1897) shall apply for the interpretation of these rules as it applies for the interpretation of an Act of Parliament
 PART II Superintendence of Election and Administrative Machinery
+
+## Provision 3
+
 3. Superintendence and control of elections.- Subject to the superintendence, direction and control of the Director, the election officer shall co-ordinate and supervise all work in the Union Territory of Delhi in connection with the conduct of elections to the Committee.
 4. Returning Officers,- For every ward, the Director shall designate or nominate a Retuming Officer who shall be an officer of Central Government/ Delhi Administration or of a local authority:
 Provided that nothing in this rule shall prevent the Director from designating or nominating the same person to be the returning officer for more than one ward.
@@ -45,7 +48,13 @@ Provided that nothing in this rule shall prevent the Director from designating o
 Provided that every such person shall be an officer of Central Government/ Delhi Administration or of a local authority.
 (2) Every Assistant Returning Officer shall, subject to the control of the Retuming Officer, be HI—in linl to perform all or any of the functions of the Returning Officer
 Provided that no Assistant Returning Officer shall perform any of the functions of the Retuming Officer which relate to the scrutiny of nominations unless the Returning Officer is unavoidably prevented from performing the said functions. 6- General duty of the Retuming Officer.- It shall be the general duty of the Retuming Officer at any election to do all such acts and things as may be necessary for effectively conducting me election in die manner provided by these rules or orders made Uiereunder.
+
+## Provision 7
+
 7. Polling Stations for Wards.- The Election Officer shall, with the previous approval of the Director, provide a sufficient number of polling stations for each ward and shall publish, in such manner as the Director may direct, a list showing the polling stations so provided and the polling areas or groups of voters for which they have respectively been provided. 4 DELHI GAZETTE EXTRAORDINARY |PART IV
+
+## Provision 8
+
 8. Presiding Officers for Polling Stations.- (I) The Election Officer shall appoint a presiding officer for each polling station and such polling officer or officers as he thinks necessary, but he shall not appoint any person who has been employed by or on behalf of, or has been otherwise working for a candidate in or about the election:
 Provided that if a polling officer is absent from the polling station, the presiding officer may appoint any person who is present at the polling station other than a person who has been employed by or on behalf of-, or has been otherwise working for a candidate in or about the election, to-be the polling officer during the absence of the former officer, and inform the election officer accordingly,
 Provided further that nothing in this sub-rule shall prevent the election officer from appointing the same person to be the presiding officer for more than one polling station in the same premises.
@@ -53,15 +62,16 @@ Provided further that nothing in this sub-rule shall prevent the election office
 (3) If the presiding officer, owing to the illness or other unavoidable cause, is obliged to absent himself from the polling station, his functions shall be performed by such polling officer as has been previously authorised by the election officer to perform such functions during any such absence.
 (4) References in these rules to the presiding officer shall, unless the context otherwise requires, be deemed to include any person performing any function which he is authorised to perform under sub-rule
 (2) or sub-rule (3), as the case may be.
+
+## Provision 9
+
 9. General duty of the presiding officer.- It shall be the general duty of the presiding officer at a polling station to keep order thereat and to see that the poll is fairly taken.
+
+## Provision 10
+
 10. Duties, of a polling officer.- It shall be the duty of the polling officer at a polling station to assist the presiding officer for such station in the performance of his functions.
 PART HI Conduct of Elections
 CHAPTER I Nomination of Candidates
-
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 25]]
-- [[Provisions/central/1971-the-delhi-sikh-gurdwaras-act-282dbd672b-4dd2d53e3e24#Provision 13]]
 
 ## Provision 11
 
@@ -79,7 +89,13 @@ Provided that no election shall be held to fill a casual vacancy occurring withi
 (c) the last date for the withdrawal of candidatures, which shall be the second day after the date for the scrutiny of nominations or, if that day is a public holiday, the next succeeding day which is not a public holiday;
 (d) the date or dates on which a poll shall, if necessary be taken, which or the first of which shall be a date not earlier than the fourteenth day after the last date for the withdrawal of candidatures; and
 (e) the date before which the election shall be completed.
+
+## Provision 13
+
 13. Public notice of election.- On the issue of a notification under rule 12, the returning officer for the ward shall give public notice of the intended election in Form -1. inviting nominations of candidates for such election and specifying the place at which the nomination papers are to be delivered, which shall subject to any directions of the Director, be published in such manner as the Returning Officer thinks fit
+
+## Provision 14
+
 14. Symbols.-(l) The Director shall, by notification in the Delhi Gazette, specify the. reserved symbols to be allotted to the recognized religious parties recognised under sub-rule (3) and the free symbols to be allotted to other candidates who are not set up by any recognised religious party at elections and the conditions for allotment of Symbols.
 (2) Where at any such elections, more nomination papers than one are delivered by or oil behalf of a candidate, uie declaration as to symbols, made in the nomination paper first delivered and in case of rejection of that, the choice given in the subsequent nomination paper will be considered.
 (3) The Director may, by notification in the Delhi Gazette, recognize the religious parties fulfilling the conditions for allotment of reserved symbols to be allotted to a candidate at elections, set up by the said religious parties, subject to the following conditions, namely:-
@@ -90,7 +106,13 @@ Provided that no election shall be held to fill a casual vacancy occurring withi
 (a) it failed to setup candidates from at least five wards in the last general elections for the Delhi Sikh Gurdwaras Management Committee; and
 (b) the total valid votes polled in all wards in the last general election of members of the Delhi Sikh Gurdwaras Management Committee in favour of its candidates has been less than six per cent of the total valid votes polled in such elections:
 Provided that before taking action under this sub-rule, the Director shall afford a reasonable opportunity to the recognised religious party.
+
+## Provision 15
+
 15. Nomination of candidates for election.- Any person may be nominated as a candidate for election to fill a seat if he is qualified to be chosen to fill that seat under the provisions of the Act
+
+## Provision 16
+
 16. Presentation of nomination paper and requirements for a valid nomination.- (1) On or before the date appointed under clause (a) of rule 12, each candidate shall either in person or by his proposer, between the hours of eleven O'clock in the forenoon and three O'clock in the afternoon deliver to the returning officer at the place specified in this behalf in the notice issued under rule!3, a nomination paper completed in Form 2 and subscribed by the candidate himself as assenting to the nomination and signed by an elector of the ward as proposer.
 Provided mat a failure to complete or a defect in completing the declaration as to symbols in a nomination paper shall not be deemed to be a defect of a substantial character within the meaning of sub-rule
 (4) of rule 19:
@@ -102,6 +124,9 @@ PART IV | DELHI GAZETTE EXTRAORDINARY
 (4) Nothing in this rule shall prevent any candidate from being nominated by more than one nomination paper
 Provided that not more than four nomination papers shall be presented by or on behalf of any candidate or accepted by the Returning Officer for election in the same ward.
 (5) The candidates set up by a recognized religious party shall submit Form A and Form B duly signed by the authorized office bearers of the said party not later than 3.00 p.m. on the last date of making nominations for the elections. However, the recognized religious party may change or replace such candidate not later than 3.00 p.m. of the last date of making nominations.
+
+## Provision 17
+
 17. Deposit.- (1) A candidate shall not be deemed to be duly nominated for election from a ward unless be deposits or causes to be deposited a sum of five thousand rupees:
 Provided that where a candidate has been nominated by more than one nomination paper for election in the same ward, not more than one deposit shall be required of him under this sub-rule.
 (2) Any sum required to be deposited under sub-rule (1) shall not be deemed to have been deposited under that sub-rule unless at the time of delivery of the nomination paper under sub-rule (1) of rule 16 die candidate has eitiier deposited or caused to be deposited that sum in cash witii the returning officer or enclosed wim the nomination paper a receipt showing that the said sum has been deposited by him or on his behalf in the office of die Director,
@@ -594,6 +619,9 @@ ELECTORAL OFFENCES
 114. Disturbances at election meetings- (l)Any person who at a public meeting to which this rule applies acts, or incites other to act, in a disorderly manner for the purpose of preventing the transaction of the business for which the meeting was called together, shall be punishable with fine which may extend to two hundred and fifty rupees.
 (2) This rule applies to any public meeting in connection with an election held in any ward between the date of the issue of a notification under these rules calling upon the ward to elect a member and the date on which such election is held.
 (3) If any Police officer reasonably suspects any person of committing an offence under sub-rule (1), he may, if requested so to do by the chairman of the meeting, require that person to declare to him immediately his name and address and, if that person refuses or fails so to declare his name and address, or if the police officer reasonably suspects him of giving a false name or address, the police officer may arrest him without warrant
+
+## Provision 115
+
 115. Restrictions on the printing of pamphlets, posters etc.- (1) No person shall print or publish, or cause to be printed or published, any election pamphlet or poster which does not bear on its face the names and addresses of the printer and die publisher diereof.
 (2) No person shall print or cause to be printed any election pamphlet or poster-
 (a) unless a declaration as to the identity of the publisher diereof signed by him and attested by two persons to whom he is personally known, is delivered by him to die printer in duplicate; and
@@ -695,12 +723,6 @@ PART IV | DELHI GAZETTE EXTRAORDINARY 55 FORM 17 Appointment of Counting Agents 
 DELHI GAZETTE EXTRAORDINARY PART! FORM-18 Revocation of Appointment of Counting Aeent See Rule 74(4) Hection ttf the Delhi Sikh Gurdwara Management Committee from Ward No. To The Returning Officer Ward I,_ (the election agent of)/ a candidate at the §boj election hereby revoke the appointment of my/bis counting agent Signature of person revoking-PIace_ Date" N.B. Omit the? ds ( ) as necessary. r c # $ S
 PART IV DELHI, GAZETTE EXTRAORDINARY 57 FORM 19 -Final Result Sheet See Rules 77(11) and 79 (7) Election to the Delhi Sikh Gurdwara Management Committee from Ward. Poking Station No. Total votes found in No. of tendered vote the ballot box (es) ? -•• ' - _ _ - - — — - - - - — - _ _ _ _ - _ _ - —— Total
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 22]]
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 23]]
-- [[Statutes/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e]]
-
 ## Provision 1
 
 1. Total number of valid votes Candidate's valid votes Valid votes Number of Total of valid of rejected ballot papers. A B C D ballot papers votes 5th rram/i _-__—_ —_. -_—__.... -.... _ Total
@@ -778,10 +800,4 @@ Explanation:- In this clause the expression "vehicle" means any vehicle used or 
 (4) An offence punishable under clause (b) of sub-section (2) shall be cognizable.
 (5) No court shall take cognizance of any offence under section 24, or under section 28, or under clause
 (a) of sub-section (2) of this section, unless tiiere is a complaint made by order of, or under audiority from, die Director, Gurdwara Elections. %
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 25]]
-- [[Provisions/central/1971-the-delhi-sikh-gurdwaras-act-282dbd672b-4dd2d53e3e24#Provision 31]]
 

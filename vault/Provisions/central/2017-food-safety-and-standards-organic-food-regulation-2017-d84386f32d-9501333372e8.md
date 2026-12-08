@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) All other words and expressions used herein and not defined but defined in the Act or rules or regulations made there under shall have the meanings assigned to the same in the Act or rules or regulations respectively.
 CHAPTER II Organic Food Labelling and Certification
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-food-safety-and-standards-act-1115f520d2-91596090e242#Provision 4]]
-
 ## Provision 3
 
 3. Manufacture,pack, sell etc., of organic food.— No person shall manufacture, pack, sell, offer for sale, market or otherwise distribute or import any organic food unless they comply with the requirements laid down under these regulations.

@@ -37,11 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) There shall be paid to each Member a conveyance allowance of six thousand rupees per mensem.
 (4) There shall be paid to each Member as secretarial assistance of ten thousand rupees per mensem * * * * * * * * * *
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 67A]]
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 73]]
-
 ## Provision 4
 
 4. Travelling Allowance.–– In respect of every journey performed by a Member to a place outside Delhi on any business connected with his duties as a Member, he shall be entitled to travelling allowance at the rate applicable to Group ‘A’ officers of the highest of grade serving in connection with the Government. “5. Medical Facilities.–– A Member and members of his family shall be entitled to free medical treatment and or reimbursement and free accommoda-tion for the Member and members of his family, in hospitals run by the Government and all other panel or referral hospitals empanelled or declared as such by the Government, in accordance with the Medical Attendance Rules and the Delhi Government Employees Health Scheme as amended from time to time on priority basis as available to Group ‘A’ officers of the highest grade of the Government:

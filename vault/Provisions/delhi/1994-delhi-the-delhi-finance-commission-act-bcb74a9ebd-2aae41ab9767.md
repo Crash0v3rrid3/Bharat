@@ -39,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that no such order shall be made in any other law for the time being in force, be under this section after the expiry of two vears from the commencement of deemed to be legally bound to furnish such infor-this Act. mation within the meaning of section 176 of the Indian Penal Code, 1860 (45 of 1860).
 Explanation.—For the purposes of enforcing the be laid as soon as may be, on the table of the attendance of wittnesses, the local limits of the Legislative Assembly. jurisdiction of the Commission shall be the limits of the National Capital Territory of Delhi. 18. Repeal Ordinance 1 of 1994.—(1) The National Capital Territory of Delhi Finance Com-15, Protection of action taken under this Act.— mission Ordinance. (Ordinance of ) No suit, prosecution or other legal proceedings is hereby repealed. shall lie against the Chairman, or a member or the Sccretary or any employce for anything which (2) Notwithstanding such repeal, anything done is in good faith done or purported to be done under or any action taken under the said Ordinance, this Act. shall be deemed to have been done or taken under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 16
 
 16. Power to make rules—-(1} The Govern-ment may, make rules for carrying out the provi- R. T. L. DSOUZA, Under Secy. sions of this Act, (Legislative Affairs} Prin te d by the Ma: weg er, Govt. of Indi a Pr ess, Ring K oad, Maya Puri, New Delhi-110064

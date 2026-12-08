@@ -41,7 +41,3 @@ LEVEL MINIMUM ACADEMIC AND PROFESSIONAL QUALIFICATIONS
 3. Senior Secondary/ Bachelor of Physical Education (B.P.Ed.) or Bachelor of Physical Education (3PE) or Intermediate For Bachelor of Science (B.Sc) in Health and Physical Education and Degree in Sports Classes XI-XII) with at least 55% marks as per National Council for Teacher Education (Recognition Norms and Procedure) Regulations, 2009. Or At least 50% marks in the B.P.Ed. degree/B.P.Ed. (Integrated) 4 years professional degree in accordance with the and National Council for Teacher Education (Recognition Norms and Procedure) Regulations, 2007 notified on 10.12.2007) Or B.P.Ed, with atleast 55% marks'or B.P.E. Course (or its equivalent) 'of 3 years duration with at least 50% marks {in accordance with the National Council for Teacher Education (Form of application for recognition, the time limit of submission of application, determination of norms and standards for recognition of teacher education programmes and permission to start new course or training) Regulations, 2.002 notified on 13.11.2002 And
 (c) M.P.Ed. of at least 2 years duration from any National Council for Teacher Education recognized institution. JUGLAL SINGH, Member Secy. ADVT III/4/Ex.ty.A31/2014
 
-**Citation candidates**
-
-- [[Provisions/central/2009-the-right-of-children-to-free-and-compulsory-education-act-83c13cd75c-bc1dee364251#Provision 23]]
-

@@ -11,6 +11,11 @@ Original: [[Statutes/punjab/2021-punjab-punjab-consumer-protection-salary-allowa
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Punjab Consumer Protection (Salary, allowances and conditions of service of President and Members of the State Commission and District Commission) Rules, 2021.
+(2) They shall come into force on and with effect from the date of their publication in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions.- (1) In these rules, unless the context otherwise requires, —
@@ -92,14 +97,16 @@ Provided that nothing contained in this rule shall apply to any employment under
 (5) The salary, remuneration and other allowances shall be defrayed out of the Consolidated Fund of the State of Punjab.
 (6) The terms and conditions of the service of the President and the members of the District Commission and the State Commission shall not be varied to their disadvantage during their tenure of office.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 15
 
 15. Sections 30 and 44.—Oath of office and secrecy.— Every person appointed as the President or member shall, before entering upon his office, make and subscribe an oath of office in Form I and oath of secrecy in Form II.
+
+## Provision 16
+
 16. Cessation of notifications etc.- All notifications, instructions etc. regulating the salary, allowances and conditions of service of President and Members of the State Commission and District Commission shall cease to be in effect from the date of coming into force of these rules.
+
+## Provision 17
+
 17. Repeal and saving.- The Punjab Consumer Protection (appointment, salary, allowances and conditions of service of President and Members of the State Commission and District Forum) Rules, 2018, are hereby repealed:
 Provided that any order issued or any action taken under the rules so repealed, shall be deemed to have been issued or taken under the corresponding provisions of these rules. 1910 PUNJAB GOVT. GAZ. (EXTRA), AUGUST 24, 2021 (BHDR 2, 1943 SAKA) FORM I (See rule 15) Form of Oath of Office for the President and Member of the State Commission and District Commission I, ………………., having been appointed as the President/ Member in the State Consumer Disputes Redressal Commission, ……../ District Consumer Disputes Redressal Commission, do solemnly affirm/do swear in the name of God that I will faithfully and conscientiously discharge my duties as the President/Member of the State Commission/District Commission to the best of my ability, knowledge and judgment, without fear or favour, affection or ill-will and that I will uphold the Constitution and the laws of land. PUNJAB GOVT. GAZ. (EXTRA), AUGUST 24, 2021 1911 (BHDR 2, 1943 SAKA)
 FORM II (See rule 15) Form of Oath of Secrecy for the President and Member of the State Commission and District Commission I, ……………….., having been appointed as the President/Member of the State Consumer Disputes Redressal Commission, …………./ District Consumer Disputes Redressal Commission, …… do solemnly affirm/do swear in the name of God that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as President/Member of the State Commission/District Commission except as may be required for the due discharge of my duties as the President/Member.

@@ -260,10 +260,6 @@ Provided that the Custodian General may, for sufficient reasons to be recorded, 
 
 28. Certain officers to be public servants.–– The Custodian General, the Custodian and every other person duly appointed to discharge any duties imposed on them by this Act, or the rules or order made thereunder, shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 29
 
 29. Powers of the Custodian while holding inquiry under this Act.–– While holding any inquiry under this Act, the Custodian shall have the same powers as are vested in a Court under the Code of Civil Procedure, 1908 (5 of 1908), when trying a suit in respect of the following matters, namely:— STATE EVACUEES’ (ADMINISTRATION OF PROPERTY) ACT, ( A. D.)

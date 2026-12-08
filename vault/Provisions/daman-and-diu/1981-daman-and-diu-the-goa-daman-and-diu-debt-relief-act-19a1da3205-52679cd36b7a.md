@@ -74,12 +74,6 @@ Explanation any land belongs, it shall be decided by the Board whose decision th
 (ii) more than one hectare but less than two hectares of un-irrigated land in any other case, and who cultivates personally such land, and includes a person who cultivates such land as a tenant or share-cropper.
 CHAPTER II
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
-
 ## Provision 3
 
 3. Stay of suits, etc.— Notwithstanding anything contained in any other law for the time being in force or in any contract, custom or usage to the contrary,—
@@ -121,10 +115,6 @@ Provided that where the Board consists of one member, that member shall be a per
 ## Provision 8
 
 8. Members of Board deemed to be public servants.— The members of the Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 9
 

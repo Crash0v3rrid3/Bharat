@@ -67,6 +67,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) The full-time Chairperson shall be entitled to encashment of fifty per-cent. of earned leave standing to their credit at any time, subject to the condition that the encashment shall be permitted only once during any calendar year for a maximum of twelve days in a calendar year.
 (4) The President of India shall be the competent authority to sanction leave to the full-time Chairperson.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/central/013db0ec42a08f69-2ac5f8744feb]]
+
 ## Provision 10
 
 10. Sumptuary allowance.—The Chairperson shall not be entitled to sumptuary allowance.

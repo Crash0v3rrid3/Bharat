@@ -26,10 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 DECLARATION OF TALAQ TO BE VOID AND ILLEGAL
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 4
 
 4. Punishment for pronouncing talaq.—Any Muslim husband who pronounces talaq referred to in section 3 upon his wife shall be punished with imprisonment for a term which may extend to three years, and shall also be liable to fine.

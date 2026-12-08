@@ -34,8 +34,6 @@ ESTABLISHMENT AND PROCEDURE OF TREE AUTHORITY
 **Citation candidates**
 
 - [[Provisions/maharashtra/1975-maharashtra-the-maharashtra-urban-areas-protection-and-preservation-of-fb74c187d0-107db01bbf18#Provision 22]]
-- [[Statutes/maharashtra/1965-maharashtra-the-maharashtra-municipal-councils-nagar-panchayats-and-in-1646cf6f42-7fd24d3b871c]]
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
 
 ## Provision 3
 

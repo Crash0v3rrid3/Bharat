@@ -11,53 +11,6 @@ Original: [[Statutes/haryana/1974-haryana-hsamb-service-rule-1974-544d6191a1-f4a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. I I I.—(1) These rules may be called the Haryana State Agricultural Marketing Board short title and Service Rules, 1974. application
-(2) They shall apply to all employees in the Service of the Board except those governed by specific agreements:
-Provided that in the case of Government servants on deputa tion, they shall apply to the extent specified in the terms and conditions of th eir deputation.
-2. In these rules, unless the r:ontext otherwise requires:-
-(a) "Acr means the Punjab Agricultural Produce Markets Act, 1961,
-(b) " Chairman" means the Chairman of the Haryana State Agricultu ral Defin itions Marketing Board; *(bb) Chief Administrator" mea s the Chief Administrator of the Haryana State Agricultural Marketing Board;
-(c) "direct recruitment" means an appointment made otherwise than by promotion from within the Service or by transfer or deputation of an official aiready in servic_e ot_'th Government of India or any State Government;
-(d) "Education Board" means the Haryana Education Board established under theprovisions of theHaryana Boardof School Education Act, 1971, or any ot11er Education Board established by law in any of the States of India;
-(e) "Gove rn:nent" means the Haryana Government in the administrative departm ent; (0 "Re cognised University" means-
-(i) any University incorporated by law in India; or * Added by notification No. SSR-110/PA 23/61/S-43/80 dated 27.10.80 the 15th August, 1947, the Punjab. S:oo c, Dacca University; or
-(iii) any either Uni ' ersity w!;;ch as declared by the Government to be rec-,gnised university for the purposes of these rules: (g} s ecretary• means tile Secretary of the Haryana State Agricultural Marketing Board; (h} "Service" means the Haryana State A gric ultur al Marketing Board Service.
-PART-II RECRUITMENT TO SERVICE Number and *3. The Service shall comprise the posts st1own in Appendix A to these rulos: character of posts Provided that nothing in these ru les shall attect ti,e inherent rigtlt of the Board to add to or reduce the number of such posts or create new posts with differe nt designations either permanently or temporarily. l\lationality, 4 (1) No person shall be appointed t? the Service, unless he is domicile and (a) a citizef) of India; or character of
-(b) a subj ect of Sikkim; or cc1ndidat es appointed to (c} a sub ject of Nepal; or the Service.
-(d) a subj ect of Bhutan; or
-(e) a Tibetan refugeewho came over to India before the 1st. January. 1962, w1tl1 the intention of permanently selling in India; or (0 a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka ( formerly Ceylo,yand East African countries orKenya, U11anda and the United RPoublic ofTanzania (formerly Tanganika and Zanziba with thf; inten tion of pP.rrnar:onll 1 t!tlling in India:
-Provided that a p rson belonging to categories (c), (d), (e) and (f) shall be a person rn whose favour a certificate of eligibility has been issued by the Government and if he belongs to category
-(f), the certificate of eligibility will be issued for a period of one year, after which such a person will be retaioed in the Service subject to his hav ng acquired Indian Citizenship. examination or interview conducted by the recruilig author,cy on his furnis hing pro::·:- at he has , applied for the certificate and he may also provisionally:1a appoin ted subject tc -:: - ecess, a ·. certificate being issued to him by the government.,...,-
-(3) No person shall be appointed to the Service by direct recruitment unless -:: ·:: uces:-=-:
-(i) a certificate of character from the principal_,academic officer of a unive•s,::e s cl1o ol or institution las t attended if any; and similar certificate from two responsib e::::·s:-s::: eing his relatives, who are well acquinted with him in his private life and are unconnec'.i::-:.s""l' -, college, school or institution and;
-(ii) a medical certificate of physical fitness.JS wquire,ctu naer rule • t uf the Punjab Civil Seirivic e. Rues, Vol e I.Part- I. unless he is not less thaQ_seventeen years and notrl'lor than thirty years of · age on or before the first day of _January, next preceding th,e last day of submissii:m of fiJ'.lplication to the Board. ·... Castes, Scheduled Tribes §nd Backward Cl.:iss l:S. 1:.1: upper age limi: shall be such as m y be fJXed by t e government Iron, t rr; e lo t rn. GS R,PA 23 61/ -"Provided further that in_ the.case of candidate:; already in the service of S. 43,Da:ed the Board the upper age limit shall be thirty-five years or such other upper
-11. 7.1980 age limit as the State GovJrnment may, from time to time, fix" S(' -9-:::· 5 Go\lernment, the upper age limit shall be 35 years" e = I · dale::: 3 Appointmentto the 6osts specified in column 2 of the table given below, I I in the Service shall be made by the authorities m·entioned 9gainst each.in. ! column 3 of the table:- - -I s J.& .._. S: s..: ed vide No. GSR-P.A. 23/61/S, 43/amd (1)/80 dated 11-7-80 .... - s e-:ed vide No. GSR-P.A. 23/61/S, 43/amd (1)/80 dated 11-7-80 ,_., '.::.·::ation No. 176/Agril. $(1)/90/7315 dated 20-3-90 - -,-- - -=-====== - -= ===--=-- -.TABLE* Serial · Designation of post A ppoint ing Autho No. 1 2 3 1.. ·Superintending Engineer
-2. Regional Town Planner
-3. Administrative Officer
-4. · Chief Marketing Enforcement officer
-5. Officer on Sp.:::ial Duty Board
-6. Chief AccounL; fficer
-7. Chartered AcCOL,, tant 8..Co-Ordin ation Offic r
-9. Marketing Developr. ent Officer
-10. Executive Engineer
-11. Architect
-12. Sub Divisional Officer
-13. Project Officer - - - - - -- -- ChiefAdm 1ri s tr a tor 1 4. Asstt. Architect 1 5. Senior Marketing Enforcement Officer, _ Board 1 6. Assistant Accounts Officer
-17. Junior Accounts Executive
-18. Superintendent
-19. Marketing Enforceme nt Officer
-20. Inspecting officer (Grading)
-21. Assistant Project Officer
-22. Superintendent (Accounts)
-23. Divisional Ac_coun tant
-24. Deputy Superintendent
-25. Commercial Accountant
-26. Assistant/H ead Clerk =·
-27. P.A. to Chairman/Secretary -- - -:-:.:: --ninis trator.
-28. Architectural Assistant
-
 ## Provision 29
 
 29. /. ' I.—Senior Draftsman (Arch.)
@@ -69,7 +22,13 @@ Provided that a p rson belonging to categories (c), (d), (e) and (f) shall be a 
 35. Junior Draftsman (Arch.)
 36. Junior Engineer ·
 37. Technical Assistant
+
+## Provision 38
+
 38. Sub Divisional Clerk * Substituted vide No. GSR 55/PA. 23/61S - -.-
+
+## Provision 39
+
 39. 9!Ps£ /1 rs _. --....,.•." A. cc:9},r,*-
 40. Junior Scale Stenographers.
 42. Steno•typis'ts •.. 43.,1, _Assistant DrOO:tsJ!!-
@@ -89,6 +48,9 @@ Provided that a p rson belonging to categories (c), (d), (e) and (f) shall be a 
 67. Accountatnt/Head Clerk
 68. Senior Grader.... 69.. Mandi Superviso.r.
 70. Fee Collector Chief Ao n' ir,:;,,, a tor
+
+## Provision 73
+
 73. Care Take·r <:- • 7,1,, G r ad er ·::. -7 5. Assis tant Gr ader,. 7 6..Vaid/UpN aid
 7. No p e rso n shall t;,e app oin ted to the Service.unless he is in possession of q u ali fications and experience specified in column 2 of Appendix B to these rules in Qualification the case of direct recruitment and those specified in column 3 of the said appendix in the case of recruitment other than by direct recruitment. ·
 8. No person shall be e.ligible for appointment to any post in the service--a) Who has entered intoor contracted a marriag with a person having. spo use livin g; Disqualifi• or cation
@@ -170,29 +132,11 @@ Provided that any order made or action taken under the rule or resolution of the
 73. Care Takers 110-4-130/5-160/5·225 + 32 Rs. 15 special pay and Rs. 90-31-120/4-140
 74. Graders 4 110-4-130/5-160/5-2 25
 75. Assistant Graders 7 Vaid/Up-Vaid 4 100-4-140/5-160
+
+## Provision 77
+
 77. Tubewell Drive: s/Operator 3 90-3-120/4-140 15 100-4-140/5-160 I ' I i Subsituted vide No. GSA 110/PA 23/61/S-43/80 dated 27th October 1980 - j .. _..,_....- a,,,,,-- - · \ APPENDIX 'B' (See Rule 7 and 10) Sr. De signation Academic qualification::, Academic qualificatl c '1s and Method of recruitment N o. of Post. and Experience if any Experience If any, for appoin tm e nt for direct recruitment nt he r than by dir ect recrui tm ent . 2. 3. 4. 5. r,
 1. Superintending., 0. Sc.:g 1111•<11in ci ( C:1v1I) o r e <111lv a lc n t I) Promotion frorr, Engineer with n to tal 7 yo. w, !..P1vlc: o ilS 1.xccutive Executive Er.yineer r.nq11w c-r p rovidn cl th.i t quil lil icat1on s at or th o timr, ol pro111o t1on ha d n o t be en rel a xed ii) transfer or with tho 11pp r o v o1I o f tho S t a t e G o vt. deputation. ?.. YC CUIIVO f i Hjll ll 1•r " • •••• B,1chn lor of n gi ne c ring or equivalent 66-2/3% by promotion w1tt:,ix y1•. ar experi ence in the Board from Sub-Div ision I u._, S ub - Divi s ional Officer and has passed Officer; nnd tho departmental examination as pr o scribed by the Board; or Eight years' experic:."'r ', the "?rd as 33-1/3% by transfer or Sub-Divis ional O fi icer and ti:1s passed deputai ion ' departmenta l examinat ion as prescribed by the Board. Note: The mode of pr om otion will be 50% !or degree holders and 50% for others. - •►.-.-.. ' APPENDIX 'B' Sr. Designation Academic qualification:, Academic qua li ficatlc '1sand Method of recruitment No. of Post. and Exporicnco if any Experience If any, for appoin tment - for diruc.t rocruitmont other than by direct recruitment.
-1. 2. - 3. 4. 5. . Superintending.,... B.Sc. E, gineoring(Civil) or equivalent i) Promotion from Engineer with a total 7 years service as Executive Executive Er.gineer ngineer provirlnd that qualifications at or the time of pro, n o ti on had not been relaxed ii) transfer or with tho approval of the State Govt. deputation.
-2. ExecutiveEngineer,.... Bachelor of Engineering or equivalent - / % by promotion with six y,Jan, experience in the Board from Sub-Divsi ioni'I as Sub-Divisional Officer and has passed Officer, and tho departmental examination as proscribed by 'ho Board; or Eight ycart.' oxpcri...r-. ', the ?""''d as - / % by transfer or Sub-Di visional Officer and ti1s passed deputaiion ' departmental examination as prescribed by the Board. Note: The mode of promotion will be % for degree holders and % for others. ..·----=-. --- \ \ ' s. -\o be \ i\\ e d in \\iC tnanne! ' ,\. --- pos\ 3110d1e\O ...,a1io.1s ca\egories ol eacl' s . I \ ol \ pos\s ca\e· '" 3 0 rtorieS
-3. \ \n\o b\oc\<.S o\S,., 1 0 nos\s eacn-. \. 2 2 6 \) b'/ di1ec\ 2 < •,11.1\\rnen\ 6 ii) b'/..10· ' 3 2 tno \ i on, 1 or-n 50c\°1onal Q\\icetS \ I iii) b'/ p<O· ' \ tno\ion \1orn f\SS'tt 2 Qta\\Sf(\3f\ ' i -)J b'/ ptO· \ m o tion 110m sc c\ional Q \\iceisl \\. oca1tsrnan possessing 's af1\ica1ion ol tJ.IE.- s S s ,,,. o. t e - • ' \",. case suita.b, le ble cand i date s a<e noa\ va l a \1orn.sou<ce t. (1'1)1n e "acanc'/ sna1I1be \ ,,11ed b'/ I ditec a \ s rea t l. c l a r n n d1 n da ,e o \e - 2 nc souice . s no\ a'-'ai\able ttostnon nas 1
-(1) ot (iii) anda bliC be p peinted1n pl.I
-1. 2. 3. 4. ----,
-5. I interest as a stop-gap arrangement 'from other than the allott·ed source. such a persor, shall be liable to be re.verted to h original cadre when a... candidate frc,m the allott source is availabe and th-!i p e riod of service rendere.. by such person wlll not bt reckoned for the purpose
-7. Assistant Architect Degreeor equi valent diploma of seniority, i) Working as architectural assistant in architecture with atleast I) By promotion from the with three years experience in case one year's experience after.• Architectural Assistant; or of degree or its equivalentdiploma Qualification. holders; I. I ii) five year's experienceas Architec II) By transfer or deputatlo tural Assistant In case of State Board or Diploma holders.
-8. Superintendent i) Graduate of a recognised Alleast ten years service in Board/ Ill) by direct recruitment. Class Government OHices as Assistant Superintendents Assistant and above with at least In the service. Ii) has atleast ton years three years' experience In a experience as an l\sstt. or II) by transfer or deputation supervisory capacity. from Govt; or fi ve years supervirnry experience, In a Govt. Office. Iii) by direct recruitment Marketing Development -Atleast three years experience Officer By promotion from amongst
-10. So.n ior Matkotlno/' -- as Senior MarketingInspector Sr. Marketing Inspectors. Ins pect or /1- l-1E e At least three years experience By promotion as a Marketing Inspector or selection Grade Secretary.
-HEAD OFFICE STAFF . Superintendent I) Graduate of a recognised i) Graduate of recognised University; . (Accounts) University; and and i} By promotion; or Ii) passed SAS. examination ii) passed SA S. examination Iii) and has atleast three years ii) by transfer or deputation; Iii) alleast three years experience P.xoeriance of suoervisinQ iii) by Direct Recruitment of upervising the accounts. accounts. 1.. 3. 4.. 5. . Assistant Superin- i) Graduate of a recognised Atleast seven years experience i) By promotion from Assis-tendon! University; and as an Assistant In Board's office tants In Board's offices; or ii) has atleas t seven years or in 'A' Class Govt. office. ii) by transfer or deputation experience as an Assistant in from Govt. ol'fice; or Govt. Office Iii) By direct recruitment. . Senior Auditor i) Graduate of a recognised i) raduato of a recognised I) by transfer or deputatio; University; and University; and or ii) Passed S.A.S. examination ii) Passed S.A.S. examination Ii) by direct recru itment. . Accountant i) Graduate of a recognised I) Graduate o a rocognised University; i) By transferor deputation; Univer sity; and and or i1) A tlea t three years experience ii) atleast three years experience fi) by direct rocruitmont. in Accounts and Audit work in in accounts and audit work in a Govt. Govt. Office/Semi-Govt. body. Office /Sarni-Govt. body.
-15. Personal Assitant to i) Graduate of a recoginsed Atleast five year's exporionce I) By promotion the Chairman University as Senior Scale Stenographer ii) by transfer or deputa11on: ii) has alleast seven year's in the Board/Govt. office. or .service as stenographer in iii) by direct recruitment. a Govt. Office/local bodies/ Corporot1on. . AssistanVHead Graduate of a recognised i) in the case of f'rDmo tion, he i) By promotion; or Clerk University with five years has atleast five yt:ars experience ii) By transfer or dP.pu tauon; clerical experience in a Govt. as Clerk* or office/local body/Corporation/ ii) in the case of appointment iii) by direct appointment. Board. by transfer or deputation, he should be a Graduate of a recognised
-1. 2. I,:.
-17. Senior Scale i) Graduate of a recognised i) in cac promotion, he has i) Uy pron 1Jon o r Stenographer University; and alteast trn..:e years experie nce i i) By t ran sfer or deput,,t1u 11, ii) Possess speed of 120 words as Junior Scale Stenographer or per minute in short hand and has a speed of 120 Ws.P.M. iii) By Direct appointm ent. and 40 words per minute in in shorthand and 40 Ws.P.M. in type typewritni g. writing. ii) in case of appointment by transfer or deputation he shou ld be a graduate of a recognised University and should already be working on the post of a Senior Scale stenographer in ' A' Class Govt. Office. ·
-18. Junior Scale i) Graduate of a recogni sed i).in case of promotio_n he has i) By promotion or Stenographer University and at least three years service as a ii) by transfer or deputation ii) has passed in a compct1tivo Steno typist in the offic e of the Board iii) by direct appointment test held by the Board at the time and has acquired a speed of 100 Ws.P.M. of recruitment at the speed of in shorthand and 40 Ws.P.M. in typewriting. · 100 Ws.P.M. in short-hand and 40 ii) in the case of appointment by trans fer Ws.P.M. in type-wri ting. or deputation, he should be a Graduate of a recognised University and should already be working on the post of Junior scale Stenographer in 'A' class Govt. Office.
-19. Steno Typist. i) Has passed the matriculation i) in case of promotion he has acquired i) by promotion from Clerks examination or its equivalant a speed of 80 Ws.P.M. in short hand and or examination of recognised 30 Ws.P.M.. in type-writing. ii) by transfer or deputation University/Education Board. ii) in the case of appointm ent by or ii) and has the speed of 80 trans fer or deputation he should iii) by direct appointment Ws.P.M. in short hand and 30 already be working as steno typist Ws P.M. In type writing. 1n a n 'A' cla ss Govt. Office. ?O C le rk 5 I) Has p;issod tho m.:itri culat 1on 1) h;i s passed the matriculation i) by direct appo in tmen t; or oxaminat1011 or its cqu1va k, n t ('x,1mi11cJl1on or equivalent ii) by transfe r or deputatin; e xamina tion of a recog ni sed examinatio n in a r ecog ni sed or University/Ed uca tion Board Univ ersity/Education Board iii) by selection from emp and ii) Knows type-writing loy ees below the rank of ii) Knows type writing iii) has atleast one year service Clerk in the service of the in the Board/Govt. Office Board. ' if I I \ ' I: I 5.
-1. 2. 3. 4. i) By direct recruitment; or should have passed Patwa·r 2 1. Patwari ii) By transfer or deputation examination held by the· I RevenueDepartment. i) by direct recruitment: or i) Working knowledge of Hindi 1) Working knowledge of Hindi I
-22. Driver and English and English I ii) by transfer or deputation ii) atleasl five yoms ii) atleast five years. experience In driving driving exporionco i) by promotion. or 23 Restorer/ Has passed the Matriculation In the ca of promotion, he ii) by d irec t appointme nt Gestetner examination or Its equivalent has ?.dequ:-ito k no wl edge of Operator examination of a recognised Hindi ar.d English. Knowledge Un iversi ty/recognised Education of operating Gos totnor Board and has atloast one machine to the satis fac tion year's experience of operating of aprointing authority. a Gastetner Machine. CO NST RUCTION STAFF i) By promotion from the
-24. Architer lural Degree or its equivala nt Diplom a Degreeor its equivalant Senior Dra ftsman or diplc-na in Architecture; or Assistant 1n Architecture; or 1i) by transfe r or deputation ' State Board diploma in architec State Soard diploma 1n °' iii) by direct recruitmen t tural assistantship with atleast architectural assistansh1p w ith tn:ee years expe rience six years experi r ce after as Senior Dra ttsman or four quali fying. / years experience as senior Drafl:,manin case of n on qual11ied perso n. i) By promotion !rem-
-25. Senio r Dr ttsman Degr ee or its equivalent diploma Deg·ee or its equivalent Junior Draftsman (Architecture) in Architecture; or state Board diploma in architecture; or i1) by transfer or depu:ation diploma in architect;;ral assis Stale Sard diploma in archite-iii) by direct recrurlmen t tantship with atleas t four years::tu ra l a ss istantship with thre e years esperience experience. atter qualifying. as Junior, Drattsman; or six year "' xperience as Junior Drattsr-<_ o, a case of non - qualified persons. 4.....-..---"P
-1. 2. _-;;- 5. *25-A A Circle Head Atleasl live years experience i) by promotion from amongst Draftsman as Head Draftsman the Head Draftsman or ii) by transfer or deputation.
-26. Head Draf1sman Diplo'ma in draf1smanship...Diploma in Draftsmanship i) by transfer or deputation. (Civil) with five years experience (Civil) with five years ii) by Direct recruitmentor experience as assistant iii) By tran sfer or deputation Draftsman (Civil) · 27.,•.—Junior Draftsman State Board diploma in architec State Board diploma in architectural i) By promotion from Assis (Architecture) tural assistantshipw ith atleast assistantship with·one year's expe tant Draft sman or one year experience af1er ri ence as assistant draftsman; or ii) By tran sfer or deputation quali fying. · five years experienceas assistant or Draftsman in case of no_n Qualifi e d iii) by direct recruitment. pe r sons. I 's f, '
 
 ## Provision 28
 
@@ -211,6 +155,9 @@ FILED STAFF
 40. Fee Collector/Mandi i) Gradu ate of a recognised At least matriculate of a recogised i) By promotion; or Supervisor. Universi ty; and University/ Education Board with ii) by direct appointment. ii) adequate knowledge of Act and four years' experience as Auction Not e:- For the purpose of, Rules. Recorder/Care-taker/Clerk, in a promotion to the post:; of,. Marke t Comm ittee. Mand i Supe rvisors/ Fee, Collectors the Clerks_of Market Committee, Auction Recoro rs and Care TakArs shall also L entered in a joint list and their seniority. i b o n y u t e s t r h a e s p e p d o a s i t h n e a t m o llb f e t e n h t e d i i n e r t c t e h o r e n m t i in n u e d seNice. I\) N
 41. Cerk/Auction Should have passed the • i) 80 percent by direct Recorder Matriculation examination of recruitmen t. Care-Taker of a recognised University/ ii) 20 percen t by promotion Market Committee Educati on Boar d with knowledge ft om c l ass IV emp lo yees ol of typing.... the Market Committees ha ving one year service ' who are matri culates on the basis of seniority-cum merit..
 42. Grader Should have passed the Matri• Should have two years' experience i) By promotion; or cula'.ion examination of a of grading work as assistant ii) by direct recruitment. recognise d University /Educatio n grader Board in the second division. ·
+
+## Provision 43
+
 43. Assistant Graders Should have pased Matriculation By direc t recruitment. Examination of a recognised University/Education Board. - - - - - -- - - - - - --,,---- - - - - - - -- - - - - ·<,--.:,..__ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ C?P * Substituted vide notification No. 18/P. A 23/61/S. 43/80 dated 21-8-80..._ 16 b t.,\t 1 s:.: " }h " APPENDIX C" '. ' (See rule 15 (1)) S.No. Designation of Nature of Authority empo- Appellate Post Penality wered to impose authority penahty
 1. Super intendi ng (a) Warning. Board in respect En gin ee r with a copy of posts at s rial onthepersonal No. 1 to 11 and 15 G file regarding panalities mentioned at (d) V to (g) under Col. 3. e
 2. Regional Town (b) Censur e; 2. Chief Administrator r Planner (c) Withholding of in respect of posts n

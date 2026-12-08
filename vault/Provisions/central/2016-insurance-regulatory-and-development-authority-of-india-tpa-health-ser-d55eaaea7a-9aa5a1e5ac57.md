@@ -138,10 +138,6 @@ Provided that the above details shall be mandatorily included in the communicati
 (4) A TPA shall submit the returns pertaining to servicing of policies referred in Regulation 22 of these regulations, in such form as may be specified by the Authority.
 Provided the entities mentioned in this regulation namely foreign insurers, Central or State Government, that may engage the TPAs for rendering the services referred herein, may do so at their own risk. Such functions of the TPA shall not fall within the jurisdiction of the Authority.
 
-**Citation candidates**
-
-- [[Statutes/central/2016-insurance-regulatory-and-development-authority-of-india-health-insuran-a312caa5f0-9c35fcc52218]]
-
 ## Provision 23
 
 23. Code of Conduct for TPAs; Every TPA shall abide by the Code of Conduct as mentioned in Schedule – II of these Regulations.

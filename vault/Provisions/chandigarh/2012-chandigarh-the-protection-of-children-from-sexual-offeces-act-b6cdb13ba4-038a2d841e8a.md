@@ -52,6 +52,9 @@ THEGAZETTE OF INDIA EXTRAORDINARY (;) whocver commits penetrative sexual assault
 ## Provision 7
 
 7. SauIl -.uh.—Whoever, with sexuaJ intent: touches the vagina, penis, anus or breast ofttle child or makes the child touch the vagina, penis, anus or breast of such person or any other person, or does any other act with sexual inteot which involves physical contact without penetration is said to commit sc:xuaI assault. s.r IJ nffiGA7£ITEQ,. NDIA EXTRAORDlNJo.RY s
+
+## Provision 8
+
 8. Whoever. commits ~ual assault, shall he pWlished with imprisonment of either !'ur.l)hmmt for YQB. and sball,lso be liable to tioc D.--AOORAVA.'"ID SEXUAL A5SAUU AM) PUNISH.\oCENT"T DFXlI.
 9. (a) Whoever. being a police officer, commits sexual assault on a child- AurlVlled ""'" """, (.) within the Ilmits ofme poliu station or prmllse:s Ytt\ere he is appointed., or (i,) in the pm1'llscs of any station bouse ""flether or nOl sJtuakd in the police station to which he is appomkd; or
 (iii) in the COW'St ofms duties or otbcrw~: or
@@ -81,8 +84,14 @@ CHAPTERIU UK or duld for 13. Whoever, uses. cbikl in any form of~(includingprog.
 14. ru.1Sbrnmt (or.mr ~14 r..r........ POI_OII.pllle.—(I) Whoaer, uses. child or childrm for potuographic purposes shall be punished ~lth IDI.pCison.rnent ofeither ~.....h.icb may exteod to five years and shall.Iso be liable to fme and m the e-,'eot of secood or subsequent conviction with im.pnsomnent of either descnpbOO for. term whic:b tDI). extend to seven )C,rs and al be liable to fme.
 (1) Ifthe penon usmg the child for poi......a;Alk purposes comnutsIn oflincC' referred impnsonment ofCltberdtscripcion for I term ""ilich shall not be less than te:rl)urs but whicb may extend unprisonment for life, and shall also be liable to tint ( ) I(the pmo=l usingthe child for POUl i'..,wepurposes commns III offmcc referred to in section S, by dLJtttty participaung In poiflOCiapbic ICU. he: shall be punished....ith ngoroos imprisonmtnt for life and sball also be Iiablc: to rIM «() I(the penoo usingthe child for porrqxaphic pwposc:s commrts an offence referred to I\ sectioo 7, by directly parucipeting in potDOglIflbK IClS, he shall be punished with imprisonment ofeither dc:script:1Oa for. term wbicb shall not be kss than sU!:)Ul'1 but whicb may extend to eight years, and shall also be liable: to fine.
 (1) I(the penon usingthe child for poi"""i.....'Ue purposts oomtnlts an offence referred imprisonment ofeither description fer a term wbich shall DOt be kss than eighl yean but Vthich may extend 10 len years, and shall also be: liable to flOt. IS. An)' pmon. who stores, for commercial purposes In)' pornographic nwerial Ul any form Involving achild shall be: punished with imprisonment ofeither description which may extend to lhret years or with fine or with both. CHAPlElIV
+
+## Provision 16
+
 16. A person abets an offence, who-F.rsl.-- Instigates any penon to do thai offence; or SecondJy.- Engages with one ormore other pel'SOll or penon! in anyconspiracy for (he doing ofthat offence, ifan aet or illegal omiuion takes place in pursuance of that conspiracy, and in order to the doing ofthat offence; or Thud/)(-Intentionally aids, by any act or illegal omission, the doing of that offence. Ezplanallon J.-A person who, by wilful misrepresentation, or by wilful concealment ofa matcrial F1et, which be is bound to disclose, volwltarily CI\ISC1 or procures, or lnemplS to cause or procure a thing to be done, is SlId to instigate the doing of thai offence.
 Explanation /I.-Whoever. eithn prior to Of II the time ofcommission ofan act, does anythingin orderto facilitate the tommiuion ofttw Ie&, and thereby facilitates1becommission tbtttof, is said to aid the doingoftballCl of1hreal or use of force or other forms ofc:oercion, abduction, fraud, deception, abuse of power or of I position, vulnerat)llity or the giving or receivin& of payments or benefits 10 achieve the coosent ofI pnsoo havmg control over another person, for the purpose of lOy offence under this Act, is said to aic:lthe doing ofthaJ: act.
+
+## Provision 17
+
 17. Whoever abets any offence undc; this Act, iftbe act abetted is committed in consequence ofthe: abetment, shall be punished with punishment Pf'O\ided forthat offence. £XP/unation. -An ICl oroffence is said 10 be commiued in ronscqumte ofabctment, "hen it IS committed in coosequencc oflbt insl:iptio:t. or III pursuance: oftbe conspiracy (If" "lth the' aid, Vthicb COOSlitute5the abC'tmml..
 
 ## Provision 18

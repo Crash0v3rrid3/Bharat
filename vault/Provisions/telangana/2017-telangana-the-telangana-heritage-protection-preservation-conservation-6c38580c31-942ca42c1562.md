@@ -156,10 +156,6 @@ MUSEUMS
 (5) In case of any excavation undertaken in a private land the land may be acquired in the manner prescribed.
 (6) Even excavation finding shall be recorded and published in the manner prescribed.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
-
 ## Provision 19
 
 19. Telangana Heritage Fund.—There shall be a general fund known as Telangana Heritage Fund to which shall be credited,-

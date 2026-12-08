@@ -11,6 +11,90 @@ Original: [[Statutes/rajasthan/2006-rajasthan-the-rajasthan-technical-university
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Rajasthan Technical University Act, 2006
+(2) It extends to the whole of the State of Rajasthan.
+(3) It shall be deemed to have come into force on and from 31st December, 2005.
+
+## Provision 2
+
+2. Definitions.- In this Act, unless the subject of context otherwise requires,-
+(i) “Academic Council” means the Academic Council of the University as constituted under section 24;
+(ii) “affiliated college” means a college or institution which has been granted affiliation by the University; Amendment of section 2, Rajasthan Act No. 8 of 2006.- In clause (xxii) of section 2 of the Rajasthan Technical University Act, 2006 (Act No. 8 of 2006), the existing expression “Pharmacy,”, occurring after the existing expression “Town Planning and before the existing expression “Computer applications” shall be deleted. Through The Rajasthan Technical University (Amendment) Bill, 2010, Bill No. 6 of 2010.
+(iii) “AICTE” means All India Council for Technical Education, established under All India Council for Technical Education Act, 1987 (Central Act No. 52 of 1987);
+(iv) “authorities” means the authorities of the University as specified by or under this Act;
+(v) “Board” means the Board of Management of the University as constituted under section 22;
+(vi) “bodies” means the bodies of the University formed by the respective authorities;
+(vii) “collaboration” means collaborative academic activity of the University with other universities, academic institutions (local, regional, national or international), research institutions and organizations (research, agriculture, industry, trade and commerce);
+(viii) “constituent college” means a college or an institution which imparts technical education and is run and maintained by the University and includes a Faculty of the University;
+(ix) “Dean” means head of a Faculty of the University;
+(x) “Department” means a Department established, maintained and managed by the University;
+(xi) “Director” means a head of an institution including a centre, of a school or the University as designated by the Board of Management;
+(xii) “Faculty” means a Faculty of the University;
+(xiii) “Government aided technical institution” means technical institution receiving grant-in-aid from the State Government;
+(xiv) “Institutions” means Government aided technical institutions and private unaided technical institutions;
+(xv) “Management” means the trustees or the managing or governing body, by whatever name called, of any trust registered under the Rajasthan Public Trusts Act, 1959 (Act No. 42 of 1959) or any society registered under the Rajasthan Societies Registration Act. 1958 (Act No 28 of 1958) under the management of which one or more colleges or recognized institutions or other institutions are conducted and admitted of the privileges of the University;
+(xvi) “Ordinances” means Ordinances of the University made under the Act;
+(xvii) “Principal” means the Chief Executive Officer of a college, a Government aided technical institution or a private unaided technical institution; (xviii) “Private un-aided technical institution” means an institution set up by a private management with the prior approval of AICTE to conduct degree or diploma level courses of technical education and not receiving grant-in- aid from the State Government;
+(xix) “Regulation” means Regulations of the University made under this Act;
+(xx) “Statutes” means Statutes of the university made under this Act;
+(xxi) “teacher” means a person appointed or recognized by the University for the purpose of imparting instruction or conducting and guiding research and includes a person who may be declared by Statutes to be a teacher;
+(xxii) “technical education” means programmes of education, research and training in Engineering Technology, Architecture, Management, Town Planning, Computer applications and Applied Arts & Crafts and such other programmes as the AICTE may by notification in the Official Gazette, declare; (xxiii) “technical institutions” means institutions conducting programmes in the field of technical education;
+(xxiv) “University” means the Rajasthan Technical University established under this Act;
+(xxv) “University Department” means a Department established and maintained by the University;
+(xxvi) “University teacher” means a teacher appointed by the University.
+CHAPTER II
+THE UNIVERSITY
+
+## Provision 3
+
+3. Incorporation of the University.- (1) The Chancellor and the first Vice-chancellor of the University and the first members of the Board and the Academic Council and all persons who may hereafter become such officers or members, so long as they continue to hold such office or membership, will constitute a body corporate by the name of “Rajasthan Technical University” and shall have perpetual succession and a common seal and may by that name sue and be sued.
+(2) The University shall be competent to acquire and hold property both movable and immovable, to lease, sell or otherwise transfer or dispose of any movable or immovable property, which may vest in or be acquired by it for the purposes of this Act;
+Provided that no such lease, sale or transfer of such property shall be made without the prior approval of the State Government.
+(3) The Headquarters of the University shall be at Kota, which shall be head quarter of the Vice-Chancellor:-
+
+## Provision 4
+
+4. The objects of the University.- Following shall be the objects of the University, namely:-
+(i) To disseminate create and preserve the knowledge in the field of technical education for the advancement of mankind and understanding by the teaching, training, research, in general and in particular:-
+(a) to promote total quality and cost effective management of engineering, technology, management and other technical institutions;
+(b) to provide a network of technical education in the State to meet the demand of quality technical education and research;
+(c) to create a system of management for technical education based on the scientific tools of decision making and information systems;
+(ii) to develop work culture and promote dignity of labour through applied components in the syllabi and to promote entrepreneurship among students so as to make technical education a valid means of job creation, rather than creation the job seekers;
+(iii) to promote better interaction and co-ordination among different universities and colleges by all such means, generally to improve the governance of the University and facilities it provides for technical education;
+(iv) to generate and promote a sense of self-respect and dignity amongst the weaker sections of the society;
+(v) To strive to promote competitive merit and excellence as the sole guiding criterion in all academic and other matters relating to students;
+(vi) to extend its frontiers of academic excellence to rural, desert, tribal and backward areas;
+(vii) to set up centres of advanced technology in areas of high national relevance, with a view to fostering innovation and creativity.
+
+## Provision 5
+
+5. Powers and duties of the University.- The University shall have the following powers and duties, namely:-
+(i) to make provision for research and for the advancement and dissemination of knowledge, and generally to cultivate and promote the technical education and other branches of learning and culture and their interdisciplinary areas;
+(ii) to provide for establishment, on the University campus, of autonomous institutions like inter-university centres, research laboratories, modern instrumentation centres and like centres of learning, set up by the Central Government or State Government and university grants Commission or AICTE, which may be used by a University or college or group of universities or colleges or industries or any Non-Government Organization;
+(iii) to admit students to the various courses of study of the University and to conduct examinations or tests and lay down conditions in respect thereof;
+(iv) to institute and award degrees, post-graduate diplomas, post-senior secondary diplomas, certificates and other academic distinctions on the basis of examination or by other tests or otherwise;
+(v) to hold examinations and confer degrees and post-graduate diplomas and award post-senior secondary diplomas and certificates and other academic distinctions to, and on, persons, who-
+(a) have pursued a course of study in the University, constituent or affiliated college or institutions; or
+(b) have carried on research in the University, constituent or affiliated colleges or institutions;
+(vi) to confer honorary degrees or other academic distinctions as prescribed by the Statutes;
+(vii) to lay down the conditions of affiliation of course or colleges and recognition of institutions taking into account the credibility of the Management and the norms of academic performance of institution, faculties and subjects, as may be laid down, from time to time, and satisfy itself by periodical assessment or otherwise that those conditions are fulfilled;
+(viii) to designate a University Department, constituent college, affiliated college or institution, as an autonomous University Department, constituent college, affiliated college or institution, as the case may be, in accordance with the guidelines, if any, laid down by the University Grants Commission or AICTE;
+(ix) to monitor and evaluate the academic performance of affiliated colleges and recognized institutions for affiliation and periodical accreditation;
+(x) to inspect, where necessary, affiliated colleges and recognized institutions through suitable machinery established for the purpose, and take measures to ensure that proper standards of instruction, teaching and training are maintained by them, and adequate library, laboratory, hospital, workshop and other academic facilities are provided for;
+(xi) to hold and to manage trusts and endowments and institute and award fellowships, travelling fellowships, scholarships, studentship medals and prizes for teachers and students of the University and colleges;
+(xii) to co-operate or collaborate with any other University, institution, authority or organization for research and advisory services and for such purposes to enter into appropriate arrangement with other universities, institutions, authorities, or organizations to conduct certain courses as the situation may demand;
+(xiii) to rescind affiliation granted to colleges;
+(xiv) to explore the possibilities of augmenting the resources of the University by exploring or innovation activities such as research and development, consultancy, training programmes and providing services for different clients from industry, trade or any other Non-Government Organizations;
+(xv) subject to any other law for the time being in force, to undertake academic collaboration programmes with universities and institutions abroad, with the approval of the State Government;
+(xvi) to receive funds for collaboration programmes from foreign agencies subject to any Act, rules and regulations of the Central Government and State Government in that behalf;
+(xvii) to lay down for University teachers, service conditions including code of conduct, workload, norms of performance appraisal, and such other instructions or directions as, in the opinion of the University, may be necessary in the interest of academic standard; (xviii) to undertake development programmes in technical education, research, consultancy- based projects and training programmes for outside agencies, by charging fees, so as to generate resources;
+(xix) to fix, demand and receive or recover such fees and other charges as may be regulated by the Statutes, from time to time;
+(xx) to establish, maintain and manage various Departments as may be necessary to fulfil the objects of the university;
+(xxi) to do all such other acts and things as may be necessary for or incidental or conducive to the attainment of all or any of its objects;
+(xxii) to comply with and carry out any directives issued by the State Government from time to time, with reference to above powers, duties and responsibilities of the University.
+
 ## Provision 6
 
 6. Jurisdiction. – (1) Notwithstanding anything contained in any law for the time being in force the jurisdiction of the University shall extend to whole of the State of Rajasthan and all technical institutions shall be affiliated to the Rajasthan Technical University in accordance with the Statutes, Ordinances and Regulations made under this Act.
@@ -25,6 +109,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that the University may –
 (i) restrict the eligibility of admission to the courses of study of the University;
 (ii) make reservations in favour of the Scheduled Castes, the Scheduled Tribes, Other Backward Classes, girl students and other categories in accordance with any law or orders of the State Government for the time being in force.
+
+## Provision 8
+
 8. Visitation.-(1) The Vice-Chancellor shall have the right to cause asinspection, to be made by such person or persons, as he or she may direct-
 (a) of the University, its buildings, laboratories, libraries, museums, workshops and equipments: or
 (b) of any institution or hostel maintained by the University: or
@@ -37,6 +124,9 @@ Provided that the University may –
 (6) If the University does not take action within the time limit fixed, or if the action taken by the University is, in the opinion of the Chancellor, not satisfactory, the Chancellor may, after considering any explanation offered or representation make by the University, issue such direction as he or she may deem fit and the University shall comply with such direction.
 (7) If the University does not comply with such direction issued as per sub-section (6) within such time as may be fixed in that behalf by the Chancellor, shall at his or her discretion have power to appoint any person or body to implement such direction and make such order as may be necessary for the expenses thereof.” Amendment of section 8, Rajasthan Act No. 8 of 2006.- For the existing section 8 of the Rajasthan Technical University Act, 2006 (Act No. 8 of 2006), hereinafter referred to as the principal Act. Through The Rajasthan Technical University (Amendment) Bill, 2013 Bill No. 26 of 2013.
 CHAPTER III Officers of the University
+
+## Provision 9
+
 9. Officers of the University.- The following shall be the officers of the University, namely;
 (i) The Chancellor;
 (ii) The Vice-Chancellor
@@ -47,10 +137,16 @@ CHAPTER III Officers of the University
 (vii) The Deans of the Faculties;
 (viii) The Estate Officer and Dean of the Students Welfare;
 (ix) Such other officers as may be declared by the Statutes to be the Officers of the University.
+
+## Provision 10
+
 10. The Chancellor.- (1) The Governor shall be the Chancellor of the University. He shall, by virtue of his office, be the Head of the University and shall when present, preside at the convocations thereof.
 (2) Every proposal for the conferment of any honorary degree shall be subject to the confirmation by the Chancellor.
 (3) It shall be the duty of the Vice-Chancellor to furnish such information or records relating to the administration of the affairs of the University, as the Chancellor may call for.
 (4) The Chancellor shall have such other power as may be conferred on him by this Act or the Statutes or the Ordinances made thereunder.
+
+## Provision 11
+
 11. Vice-Chancellor.-(1) The Vice-Chancellor shall be a whole time paid officer of the University. Amendment of section 11, Rajasthan Act No. 8 of 2006.- For the existing section 11 of the Rajasthan Technical University Act, 2017 (Act (Act No. 8 of 2006). Through The Rajasthan Technical Universities Laws (Amendment) Bill, 2018, Bill No. 9 of 2018
 (2) No person shall be eligible to be appointed as Vice-Chancellor unless he is, a distinguished academician in the field of technical education having a minimum of ten years' experience as Professor in a University or college or ten years' experience in an equivalent position in a reputed research and/or academic administrative organization and, of highest level of competence, integrity, morals and institutional commitment.
 (3) The Vice-Chancellor shall be appointed by the Chancellor in consultation with the State Government from amongst the persons included in the panel recommended by the Search Committee consisting of –
@@ -80,6 +176,9 @@ Provided further that no order shall be made by the Chancellor unless the Vice-C
 (2) During the pendency or in contemplation, of any inquiry referred to in sub-section (1) the Chancellor may, in consultation with the State Government, order that till further order-
 (a) such Vice-Chancellor shall refrain from performing the functions of the office of the Vice-Chancellor, but shall continue to get the emoluments to which he was otherwise entitled;
 (b) the functions of the office of the Vice-Chancellor shall be performed by the person specified in the order.".
+
+## Provision 12
+
 12. Powers and duties of the Vice-Chancellor.-(1) The Vice-Chancellor shall be the principal executive and academic officer of the University and shall, in the absence of the Chancellor, preside at the convocations of the University.
 (2) The Vice-Chancellor shall be ex-officio Chairman of the Board and Academic Council.
 (3) The Vice-Chancellor shall be responsible for presenting to the Board for its deliberations and consideration matters of concern to the University. He shall have power to convene the meeting of the Board and Academic Council. Insertion of section 11A, Rajasthan Act No. 8 of 2006. - For Insertion of new section 11A of the Rajasthan Technical University Act 2006 (Act No. 8 of 2006). Through Notification dated 14th August, 2019 The Rajasthan Technical Universities Laws (Amendment) Act, 2019 (Act No. 16 of 2019)
@@ -89,6 +188,9 @@ Provided further that no order shall be made by the Chancellor unless the Vice-C
 (7) Where any action taken by the Vice-Chancellor under sub-section (6) affects any person in the service of the University to his disadvantage, such person may prefer an appeal to the Board within thirty days of the date on which action is communicated to him.
 (8) Subject as aforesaid, the Vice-Chancellor shall give effect to the orders of the Board regarding the appointment, suspension and dismissal of officers, teachers and other employees of the University.
 (9) The Vice-Chancellor shall be responsible for close coordination and integration of teaching, research and other work and shall exercise such other powers as may be prescribed by the Statutes or Ordinances.
+
+## Provision 13
+
 13. The Pro-Vice-Chancellor.- (1) The Vice-Chancellor, if he considers necessary, may appoint a pro-Vice-Chancellor from amongst the professors of the University.
 (2) The pro-Vice-Chancellor appointed under sub-section (1) shall discharge the duties in addition to his duties as a professor.
 (3) The pro-Vice-Chancellor shall hold office at the pleasure of the Vice-Chancellor.
@@ -99,6 +201,9 @@ Provided further that no order shall be made by the Chancellor unless the Vice-C
 (3) Notwithstanding anything contained in this Act or any other law for the time being in force, the Registrar shall be appointed by the State Government on deputation from amongst the officers in the services of the State of Rajasthan.
 (4) The Registrar shall be responsible for the custody of the records and the common seal of the University. He shall be ex-officio Secretary of the Board and Academic Council. He shall place before it all such information as may be necessary for the transaction of its business. He shall receive applications for entrance to the University and shall keep a permanent record of all syllabi, curricula and such other information as may be deemed necessary.
 (5) The Registrar shall perform such other duties as may be prescribed by Statutes or Ordinances or required of him from time to time by the Vice-Chancellor.
+
+## Provision 15
+
 15. Finance Officer.- (1) The Finance Officer shall be whole time officer of the University.
 (2) The Finance Officer shall be the principal finance, accounts and audit officer of the University. He shall work directly under the control of the Vice-Chancellor.
 (3) Notwithstanding anything contained in this Act or any other law for the time being in force, the Finance Officer shall be appointed by the State Government on deputation from amongst the officers of the Rajasthan Accounts Service.
@@ -109,6 +214,9 @@ Provided further that no order shall be made by the Chancellor unless the Vice-C
 (iv) ensure that no expenditure not authorized in the budget is incurred by the University otherwise than by way of investment.
 (v) disallow any expenditure which may contravene the terms of any Statutes or for which provision is required to be made by Statutes but has not been made; and
 (vi) ensure the compliance of the provisions of section 35.
+
+## Provision 16
+
 16. The Controller of Examination.- (1) The Controller of Examination shall be the whole time officer of the University.
 (2) The Controller of Examination shall be appointed by the Vice-Chancellor in accordance with the provision of Ordinances made in this behalf with approval of the Board.
 (3) The Controller of Examination shall be responsible for the due custody of the records pertaining to his work. He shall be ex-officio Secretary of the Examination Committee of the University and shall be bound to place before such committee all such information as may be necessary for the transaction of its business. He shall also perform such other duties as may be prescribed by the Regulations or as may be required from time to time, by the Board or the Vice-Chancellor but he shall not, by virtue of this sub-section, be entitled to vote.
@@ -116,6 +224,9 @@ Provided further that no order shall be made by the Chancellor unless the Vice-C
 (5) Subject to the superintendence of the Examinations Committee, the Controller of Examination shall conduct the examinations and make all the arrangements therefore and be responsible for the due execution of all process connected therewith.
 (6) The Controller of Examination shall not be offered nor shall be accept any recommendation for any work in the University except in accordance with an order of the State Government.
 (7) Where the Controller of Examination is, for any reason, unable to act or the office of the Controller of Examination is vacant, all the duties of the office shall be performed by such person as maybe appointed by the Vice-Chancellor, until the Controller of Examination resumes his duties or, as the case may be, the vacancy is filled.
+
+## Provision 17
+
 17. The Estate Officer and Dean of Students Welfare.- (1) The Board may appoint any one or more of the following officers, namely:-
 (i) The Estate Officer, and
 (ii) The Dean of Students Welfare
@@ -127,12 +238,24 @@ Provided further that no order shall be made by the Chancellor unless the Vice-C
 (d) to supervise the extra-curricular activates of the students
 (e) to assist in the placement of the graduates of the University, and
 (f) to organize and maintain contact with the alumni of the University.
+
+## Provision 18
+
 18. Deans of Faculties and their functions.-(1) There shall be a Dean of each Faculty.
 (2) The Deans of Faculties shall be appointed by the Vice-Chancellor in such manners as may be prescribed by the Statutes.
 (3) The Dean shall perform such functions as may be prescribed by the Statues.
+
+## Provision 19
+
 19. Other officers and employees.- The mode of appointment and the functions of other officers mentioned in clause (ix) of section 9, and of the employees of the University shall be such as provided in this Act or, as prescribed by Statutes, Ordinances and Regulations.
+
+## Provision 20
+
 20. Remuneration of officers and employees.- No officer or employee of the University shall be offered nor shall he accept any remuneration for any work in the University save as may be provided for in the Statues.
 CHAPTER IV Authorities the University
+
+## Provision 21
+
 21. Authorities of the University.- The following shall be the authorities of the University, namely:-
 (i) The Board of Management;
 (ii) The Academic Council;
@@ -141,6 +264,9 @@ CHAPTER IV Authorities the University
 (v) The Faculties;
 (vi) Boards of Studies;
 (vii) Such other authorities as may be declared by the Statues to be the authorities of the University.
+
+## Provision 22
+
 22. Constitution and composition of the Board of Management.-(1) The Board shall be the highest executive body of the University and shall consist of the following as members, namely:-
 (a) Chairman:-The Vice-Chancellor of the University.
 (b) Ex-officio Members:-
@@ -161,6 +287,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (3) The Chairman of the Board shall perform such functions and exercise such powers as are provided in this Act or as may be prescribed by the statutes.
 (4) The members shall serve without any additional pay but shall be entitled to daily allowance and travelling expenses as may be prescribed by the Statutes.
 (5) The minutes of meetings of the Board shall be recorded and maintained by the Secretary of the Board.
+
+## Provision 23
+
 23. Duties and functions of the Board.- Subject to other provisions of this Act, the duties and functions of the Board shall be as follows:-
 (a) to approve and sanction the budget of the University;
 (b) to acquire, to dispose of, to hold and to control the property and funds of the University and issue any general or special direction on behalf of the University;
@@ -174,6 +303,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (j) to meet at such times and as often as it deems necessary, provided however, that the regular meeting of the Board shall be held at least once in every three months;
 (k) to make Statutes, Ordinances and Regulations in the manner specified in this Act for smooth functioning of the University, and
 (l) to regulate and determine all matters concerning the University in accordance with this Act and the Statues and to exercise such powers and to discharge such duties as may be conferred or imposed on it by this Act and the Statutes.
+
+## Provision 24
+
 24. Academic Council.- (1) There shall be an Academic Council of the University, consisting of the following as members, namely:-
 (i) the Vice-Chancellor-ex-officio Chairman;
 (ii) Deans of Faculties;
@@ -189,6 +321,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (xii) the Registrar of the University, Member- Secretary.
 (2) The term of office of nominated members shall be two years.
 (3) One third of the members of the Academic Council shall constitute the quorum for a meeting.
+
+## Provision 25
+
 25. The Finance Committee.- (1) The Finance Committee shall consist of-
 (i) the Vice-Chancellor- Chairman;
 (ii) the Secretary to the Government, Technical Education Department;
@@ -200,6 +335,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (2) A member referred to clause (ii) or clause (iii) of sub-section (1) may, instead of attending any meeting of the finance Committee himself, nominate an officer not below the rank of a Deputy Secretary to the Government, to act on his behalf.
 (3) The Finance Committee shall advise the Board on matters relating to the administration of property and funds of the University. It shall, having regard to the income and resource of the University, fix limits for the total recurring and non-recurring expenditure for the ensuing financial year and may, for any special reasons, revise during the financial year the limits of expenditure so fixed and the limits fixed shall be binding on the Board.
 (4) The Finance Committee shall have such other powers and duties as may be conferred or imposed on it by this ACT or the Statutes;
+
+## Provision 26
+
 26. Composition and functions of Faculties.- (1) There shall be such Faculties in the University as may be prescribed by the Statues.
 (2) Each Faculty shall consist of the following:-
 (i) Dean of the Faculty - Chairman;
@@ -208,6 +346,9 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (iv) one post-graduate College Principal and one Post-graduate Department Head in each subject of the Faculty from affiliated colleges, nominated by the State Government;
 (v) two external experts nominated by the Academic Council.
 (3) Faculty shall perform such functions as may b prescribed by the Statutes.
+
+## Provision 27
+
 27. Examination Committee.- (1) There shall be an Examination Committee in the University, the constitution of which shall be as may be provided for in the Ordinances.
 (2) The Committee shall supervise generally all the examinations of the University, including moderation and tabulation, and perform the following other functions, namely:-
 (i) to appoint examiners and moderators and, if necessary, to remove them;
@@ -216,15 +357,24 @@ Explanation.- Ex-officio members mentioned at (i) to (ii) shall include their re
 (iv) to scrutinize the list of examiners proposed by the Board of Studies, finalize the same and declare the results of the University.
 (3) The Examination Committee may appoint such number of sub-committees as it thinks fit, and in particular may delegate to anyone or more persons or sub-committees the power to deal with and decide cases relating to the use of unfair means by the examinees.
 (4) Notwithstanding anything contained in this Act, it shall be lawful for an Examinations Committee or, as the case may be, for a sub-committee or any person to whom the Examinations Committee has delegated its power in this behalf under sub-section (3) to debar an examinee form future examinations of the University, if in its or his opinion, such examinees is guilty of using unfair means at any such examination.
+
+## Provision 28
+
 28. Teaching of the University.- (1) All teaching recognized by the University shall be conducted in the University Department or in collaged or institutions.
 (2) The authorities responsible for organizing such teaching shall be such as may be prescribed by the Ordinances.
 (3) The courses of study and curricula shall be such as may be prescribed by Ordinances and, subject thereto, by the Regulations.
+
+## Provision 29
+
 29. Supplementary provisions relating to membership.- (1) All casual vacancies among the members (other than ex-officio members) of any Authority of body of the University shall be filled as soon as possible by appointment, nomination or election according as the member whose place become vacant was appointed, nominated or elected and the person appointed nominated or elected to a casual vacancy shall be a member of such authority or body for the residuary period of the term for which the person whose place he fills would have continued but for the vacancy.
 (2) A person who holds any office in the University by virtue of his holding any other office of the University or otherwise shall hold such office as long as he holds the other office and thereafter till his successor is duly nominated, appointed or elected.
 (3) The Board may remove any person not being an officer of the University form membership of any authority or body or any employee of the University on the ground that such person or employee has been convicted of an offence involving moral turpitude or for taking part in subversive activities or for indulging in any act or acts unbecoming the prestige of the University.
 Provided that no such person or employee shall be removed under this sub-section unless he has been afforded a reasonable opportunity by the Board, to show cause as to why he should not be so removed and such cause has been considered;
 Provided further that prior approval of the State Government will be necessary for taking such action against a member of any authority or body of the University, nominated by the State Government.
 (4) If any question arises regarding any person who has been appointed, nominated or elected, as or is entitled to be, a member of any authority of the University subordinate to the Board or regarding any decision of the Board under this Act and the Statutes, the matter shall be referred to the Chancellor for his decision, and the decision of the Chancellor thereon shall be final.
+
+## Provision 30
+
 30. Proceedings of University authorities and bodies not to be invalidated by reason of any vacancy.- No act or proceeding of an authority or body of the University shall be invalidated by reason of the existence of a vacancy among its members or by reason of some person having taken part in the proceedings who is subsequently found not to have been entitled to do so.
 
 ## Provision 31
@@ -261,6 +411,9 @@ Provided further that prior approval of the State Government will be necessary f
 (vi) incur expenditure on any development work form the funds received form the State Government for any purposes other than for which the funds are received;
 (vii) taking for any decision regarding affiliated colleges resulting in increase of financial liability, direct or indirect, on the State Government.
 Explanation- The above conditions shall also apply in respect of the posts created from any other fund, which may in long term likely to cause financial implications to the State Government.
+
+## Provision 36
+
 36. Assumption of financial control by the State Government as emergency measure.- (1) The State Government shall have the right to cause an inquiry to be made, by such person or persons as it may direct, and to issue directions to the University, in respect of any matter connected with the finances of the University, where State Government funds are concerned.
 (2) If the State government is satisfied that owing to mal-administration or financial mismanagement in the University a situation has arisen whereby financial stability of the University has become insecure, it may, by a notification, declare that the finances of the University shall be subject to the control of the State Government and shall issue such other directions as it may deem fit for the purpose and the same shall be binding on the University.”.
 37. Statues- Subject to the provisions of this Act, the Statutes may provide for any matter and shall in particular provide for the following:-
@@ -313,6 +466,9 @@ Explanation- The above conditions shall also apply in respect of the posts creat
 ## Provision 44
 
 44. Annual Report. – The annual report of the University shall be prepared under the direction of the Vice-Chancellor and circulated among the members of the Board one month before the annual meeting of the Board at which it is to be considered. The annual report, as approved by the Board, shall be sent to the Government for being laid on the table of the House of the State Legislature.
+
+## Provision 45
+
 45. Accounts and audit.- (1) The annual accounts and balance sheet of the University shall be prepared by the Finance Officer under the direction of the by the University from whatever source and all amount disbursed or paid shall be entered in the accounts.
 (2) The Finance Officer shall, before such date as may be prescribed by the Statutes, prepare the budget of the University for the ensuing year.
 (3) The annual accounts and the annual financial estimates prepared by the Finance Officer shall be placed before the Board together with the remarks of the Finance Committee for approval and the Board may pass resolution with reference thereto and communicate the same to the Finance Officer who shall take action in accordance therewith.
@@ -342,6 +498,9 @@ Explanation- The above conditions shall also apply in respect of the posts creat
 Provided that no such order shall be made after twelve months from the date of the commencement of this Act.
 (2) All orders made under sub-section (l) shall be laid before the House of the State Legislature for fourteen days which may be comprised in one session· or in two successive sessions and if before the expiry of the session in which they are so laid or of the session immediately following, the House of the State Legislature makes any modification in any of such orders or resolves that any such order should not be made, such order shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done there under.
 (3) If any question arises regarding the interpretation of any provisions of this Act or any Statutes or Ordinances or Regulations made under this Act, or as to whether any person has been duly appointed as or is entitled to be a member of any authority or other body of the University, the matter may be referred to the Chancellor and shall be so referred if the Vice- Chancellor and any ten members of the Board so require. The Chancellor shall, after taking such advice from the State Government as he deems necessary, decide the question and his decision shall be final.
+
+## Provision 50
+
 50. Repeal and savings.- (1) The Rajasthan Technical University (Amendment) Ordinance, 2013 (Ordinance No. 14 of 2013) is hereby repealed.
 (2) Notwithstanding such repeal, all things done, actions taken or orders made under the principal Act as amended by the said Ordinance shall be deemed to have been done, taken or made under the principal Act as amended by this Act.
 GUMAN SINGH Secretary to the Government.

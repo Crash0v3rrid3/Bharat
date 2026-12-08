@@ -25,8 +25,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) “Recognised Centre” means the Recognised Centre as defined in clause (viii) of ordinance 2.1 of the Ordinances of the Regional Centre for Biotechnology, 2017;
 (e) “Regional Centre” means the Regional Centre referred to in clause (n) of section 2 of the Act.
 (2) Words or expressions used herein and not defined but defined in the Act or the Statutes of the Regional Centre for Biotechnology, 2017, or the Ordinances of the Regional Centre for Biotechnology, 2017, shall have the same meaning respectively assigned to them in the Act or the said Statutes or the said Ordinances.
+
+## Provision 3
+
 3. Regulations to be in addition to and supplement the Statutes and Ordinances.- The recognition of institutions of higher learning within India for the purpose of the Act, and to withdraw such recognition, shall primarily be regulated by the provisions contained in clause (c) of the article 2 of the Second Schedule annexed to the Statutes of the Regional Centre for Biotechnology, 2017 and ordinance 19 of the Ordinances of the Regional Centre for Biotechnology, 2017, and these regulations shall be in addition to and consistent with the provisions of the said Statutes and Ordinances so as to clarify and supplement them.
-4. Norms and standards for recognition of a Centre.- Every institution seeking the recognition of Regional Centre within India for its academic programme for the purposes of the Act shall meet the criteria as specified in ordinance 19 of the Ordinances of the Regional Centre for Biotechnology, 2017.
+
+## Provision 5
+
 5. Submission of proposal for recognition and approval process.- The proposal for recognising an institution of higher learning for the purposes of the Act and the process for approving such recognition shall be in the following manner, namely:-
 (a) an institution seeking recognition in India for its academic programmes falling under the purview of the Act and the Statutes and Ordinances made thereunder shall forward the requisite information in such format as provided in the schedule annexed to these regulations;
 (b) proposals for such recognition shall be received by the Registrar of the Regional Centre throughout the year and shall be presented to the Board of Studies in its next available meeting;
@@ -41,6 +46,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) only the regular research and academic staff of the Recognised Centre having Doctor of Philosophy or Doctor of Medicine degree with a minimum of three years’ research or teaching experience or both shall be eligible for recognition as an adjunct faculty of the Regional Centre and it shall purely be an academic affiliation to the faculty of the Recognised Centre without any financial obligation or any other entitlement at the Regional Centre;
 (b) research staff of the Recognised Centre having appointments in the pay band-3 (with grade pay Rs.7600) shall be eligible to be recognised as an Adjunct Assistant Professor, and research staff of the Recognised Centre having appointments in the pay band-4 (with grade pay Rs. 8700 or 8900) shall be eligible to be recognized as an Adjunct Associate Professor, and research staff of the Recognised Centre having appointments in the pay band-4 (with grade pay Rs. 10000), or higher scale, shall be eligible to be recognised as an Adjunct Professor; and
 (c) the head of the Recognised Centre shall recommend the names of the faculty for recognition as adjunct faculty at the Regional Centre and the recommendations along with bio-data of the recommended faculty, detailing the academic and research accomplishments and current level of appointments at the Recognised Centre, shall be submitted to the Board of Studies for its consideration and the recognition of the faculty of the Recognised Centre as a Regional Centre adjunct faculty shall be notified by the Registrar of the Regional Centre and displayed on the website of the Regional Centre.
+
+## Provision 7
+
 7. Recognition fee and annual fee payable by Recognized Centre. - To cover the cost of academic administration, management of student records, and conduct of thesis evaluation and other similar matters, a fee shall be chargeable from the Recognised Centre, as decided by the Board of Studies from time to time, payable to the Regional Centre and in addition, each student registered with the Recognised Centre shall pay the academic administration fee as fixed by the Board of Studies from time to time to the Recognised Centre.
 
 ## Provision 8
@@ -58,20 +66,7 @@ REGIONAL CENTRE FOR BIOTECHNOLOGY Format of application for seeking recognition
 2. Address:
 3. Mandate of the institution:
 
-## Provision 4
+## Provision 17
 
-4. Status of the Institution: State or Central Government – funded or autonomous society or self-supporting or any others:
-5. Year of establishment:
-6. Contact person (Name, Phone, e-mail):
-7. Courses presently conducted at the institution:
-8. Recognition by a university, if any:
-9. Courses for which seeking Regional Centre’s recognition: (Please provide details on the objectives and goals of the course, and its proposed structure)
-10. Proposed year of start of each course:
-11. Proposed intake of students per year:
-12. Number of Classrooms:
-13. Number of research laboratories:
-14. Central facilities:
-15. Details on the faculty:
-16. Number of support staff to manage the student affairs:
 17. Any other information about the Institution: (Please attach the recent annual report) Dr. SUDHANSHU VRATI, Chairperson of the Board of Studies” CHANDRA PRAKASH GOYAL, Jt. Secy. ADVT.-III/4/Exty./233/17 and Published by the Controller of Publications, Delhi-110054.
 

@@ -290,7 +290,6 @@ Explanation.—For the purposes of this section,—
 
 **Citation candidates**
 
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
 - [[Provisions/central/1986-the-spices-board-act-745a71bec1-e7f1c75a9aa5#Provision 11]]
 - [[Provisions/central/1986-the-spices-board-act-745a71bec1-e7f1c75a9aa5#Provision 17]]
 

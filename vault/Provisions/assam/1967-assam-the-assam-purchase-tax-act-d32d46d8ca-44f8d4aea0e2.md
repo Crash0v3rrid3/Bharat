@@ -48,10 +48,6 @@ Provided that no return submitt ed un der this section shall be valid unless it 
 Provided that before making the assessment, th e Commissioner may allow the de aler such further time as he th inks 6t to make the return or to comply with the terms of the notice issued under sub-section
 (2) of this section.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 9
 
 9. Canceltatio ol assess- r-ent,.—Where a dealer, in the case of an assessment completed under sub-section (4) of section 8, satisfies the Commissioner within one month from the date of issue of a notice of d emand as hereinafter provided, that he was pr evented by sufficient cause from making the return required by section 7, or that he did not receive the notice issued under sub section (~) of section 7 or sub-section (2) of section 8, or that he had not, a reasonable opportunity to comply, or was prevented by sufficient cause from complying with the terms of the notice, the Commissioner may cancel the assessment and make a fresh..ssessment in accordance with the provisions of ,ectioD 8. .ASJessment 10. (I) If in consequence of definite information In C<l;ses ofd whic h has come into his possession, the Commissione r e es v c a a si o o e n an. IS sati•s fi e d t h at any d ea I er, t I ioug h I i " a bl e to pay tax I ' in respect of any q uarter, has nevertheless failed to apply for registration and to make the return required of him, or that any taxable goods chargeable to tax have escaped assessme nt in allY quarter or have been under assessed, the Comm issioner may, at any time within eight years of th e expiry of that quarter, serve on the dealer liable to pay tax a notice, requir ing him to furnish within such period as m ay be mentioned in the notice, a return of taxable goods purchased in the prescribed form and may proceed to assess or re-assess th e dealer and the provisions of thi s Act shall, so far as may be, apply accordingly:

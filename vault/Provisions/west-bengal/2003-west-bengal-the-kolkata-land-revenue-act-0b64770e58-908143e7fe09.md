@@ -46,11 +46,6 @@ Provided that the Collector may transfer any appeal filed, before him for dispos
 (2) Any person aggrieved by the order passed by the Collector in an appeal may, within three months from the date of passing of such order, prefer an appeal before the West Bengal Land Reforms and Tenancy Tribunal established under clause (a) of sub-section (1) of section 4 of the West Bengal Land Reforms and Tenancy Tribunal Act, 1997.
 9. No suit or other legal proceedings shall be instituted in any civil court in respect of the determination and collection of any revenue or the omission to determine and collect any revenue under this Chapter.
 
-**Citation candidates**
-
-- [[Provisions/west-bengal/1993-west-bengal-the-west-bengal-municipal-act-7ac5f702c4-de642ea146bc#Provision 378]]
-- [[Provisions/west-bengal/1997-west-bengal-the-west-bengal-land-reforms-and-tenancy-tribunal-act-4d0910f9b7-4bd642170685#Provision 4]]
-
 ## Provision 10
 
 10. Payment of revenue.—(1) A raiyat shall pay revenue in such instalments, in such manner, and at such times, as may be prescribed.
@@ -90,8 +85,4 @@ CHAPTER IV Miscellaneous 15, The State Government may, by notification in the Of
 (2) No suit or other legal proceeding shall lie against State Government for any damage caused or likely to be caused for any injury suffered or likely to be suffered by virtue of any provisions of this Act or by anything in good faith done or intended to be done in pursuance of this Act or the rules made thereunder. Power to make 21. (1) The State Government may, after previous publication, make rules for carrying rules. out the purposes of this Act.
 (2) The rules so made shall have effect as if they were incorporated in this Act. Repeal and 22. (I) The Calcutta Land-revenue Act, 1850, shall stand repealed with effect from savings. such date as the State Government may, by notification in the Official Gazette, appoint.
 (2) Notwithstanding such repeal, anything done or any action taken under the Calcutta Land-revenue Act, 1850, shall be deemed to have been validly done or taken under the provisions of this Act. By order of the Governor, A. K. BHATTACHARYA, Principal Secy. to the Govt. of West Bengal & Secy., Law Department.
-
-**Citation candidates**
-
-- [[Statutes/west-bengal/1956-west-bengal-the-west-bengal-land-reforms-act-84fd394187-bc6dcb2b7818]]
 

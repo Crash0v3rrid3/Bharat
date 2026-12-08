@@ -41,7 +41,3 @@ EXPLANATORY MEMORANDUM 1, Clause (g) of Sub-section (2) of Section 61 of the Pet
 3. The levy of fee has been necessitated on account ofthe fact that scrutiny of such a large number of applications ‘on scarce regulatory resources available. 6 2° a gt
 4. In addition to levy of fee, the Boardis aiso required to determine through regulations the level of ‘other charges” that will be charged from entities for various functions to be discharged by under Section 11 of the Act. The Board is required to regulate the refiling, processing, storage, transportation, distribution, ‘marketing and sale of petroleum, and adequate supply of the specified items in all parts of the country and to promote competitive markets as well. The industry overseen by the Board is vast and varied in nature, covering as of now over 10,000 km of product pipelines, over 6000 km of natural gas pipelines and a number of city gas distribution networks, 19 refineries, 2 LNG tenrminals, over 300 over 6000 kerosene dealers, over 9,000 LPG distributorships, etc. Considering the limitation on the available resources for the purpose of overseeing this industry, the Board has also decided to levy "other charges" for discharging its vast and varied functions.
 
-**Citation candidates**
-
-- [[Provisions/central/2006-the-petroleum-and-natural-gas-regulatory-board-act-c71c02b6a5-db406dadc9dc#Provision 61]]
-

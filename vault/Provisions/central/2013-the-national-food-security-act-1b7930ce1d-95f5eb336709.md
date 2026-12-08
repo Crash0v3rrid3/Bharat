@@ -51,12 +51,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 PROVISIONS FOR FOOD SECURITY
 
-**Citation candidates**
-
-- [[Provisions/central/2007-the-maintenance-and-welfare-of-parents-and-senior-citizens-act-2d9d7ad2de-25a11f66f98f#Provision 2]]
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 3
 
 3. Right to receive foodgrains at subsidised prices by persons belonging to eligible households under Targeted Public Distribution System.—(1) Every person belonging to priority households, identified under sub-section (1) of section 10, shall be entitled to receive five kilograms of foodgrains per person per month at subsidised prices specified in Schedule I from the State Government under the Targeted Public Distribution System:

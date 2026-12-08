@@ -251,7 +251,3 @@ Provided that all the rules, regulations and orders relating to administration o
 (2) Notwithstanding such repeal, anything done or any action taken or any proceeding instituted or any order made or any notification issued under the Act so repealed shall be deemed to have been done or taken or instituted or made or issued under the corresponding provisions of this Act.
 (3) All reference in any other enactment to any of the provisions of the Act so repealed shall be construed as a reference to the corresponding provisions of this Act. FORM (See Section 17) ---------------------------------------has been appointed a member of the Tripura Police Service under Act No. 1 of 2007 and is vested with the powers, functions and privileges of a police officer. P.B Nath Additional Secretary, Law Government of Tripura
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

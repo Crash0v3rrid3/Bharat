@@ -109,10 +109,6 @@ Provided that no order shall be passed under this sub section without giving, in
 13. Where a private forest or waste-land of which the control has been vested in a Regional Forest-officer by a. notification under sub-section (2) of section 6 or under section 7 or under section 11 is, at the date of publication of such notification, held either exclusively or jointly with other property under a lease granted by the owner of such . forest or land before such date, the rent payable under the The West Bengal Prate Forests Act, 1948. 13 (Chapter II.Conservation of Private Forests and Afforest ation of Waste-lands.Sections 1416.) lease or under an order of apportionment made under clause
 (i) of sub-section ( ) of section 12 in respect of such forest or land during the period such forest or land remains so vested in the Regional:Forest-:-oflicer shall, subject to the prior payment of the land-revenue, if any, due to the Government thereupon, be a first charge upon the leasehold interest in such forest created by such lease.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 14
 
 14. ' er to r a ed st to ormed a rate te.·.—The Provincial Government may, if it. thinks it ex pedient, direct the Collector to partition off that part of an ord estate which comprises a vested forest info a separate estate; ves and the demand in respect of land-revenue and cess for which for the original estate was liable shall on such partition be be assessed upon and divided between the two separate estates so formed respectively iu such manner as the Provincial est Government may direct.
@@ -242,10 +238,6 @@ Provided that· no such order shall be made until the expiry of one month from t
 (4) A Forest-officer shall not be empowered under this section unless he is a Forest-officer of a rank not inferior to that of a Ranger. 52, Notwithstanding. anything contained in any other Act, when in any area in respect of which the Provincial Government has. made rules under clause (b) of sub-section ( ) of section 41 of the Indian Forest Act, 1927, any person X is found to be moving forest-produce without a pass from an offcer dulv authorised to issue the same, the burden of proof that such' person has not committed an offence under this Act in respect of such forest-produce shall lie on him.
 CHAPTER V. REGION FOREST-OFFICERS.
 
-**Citation candidates**
-
-- [[Provisions/central/1927-the-indian-forest-act-89876072ac-462a2140c652#Provision 41]]
-
 ## Provision 53
 
 53. Provin cial Gov ernment may inive Regional Forest officers with cer tain powers.—(1) The Provincial Government may in-vest any Regional Forest-officer with all or any of the. following powers, that is to say: st (a) power to enter upon any land, or to authorise.any officer to enter thereon with servants and work men, and to survey, demarcate.and male a map.
@@ -291,10 +283,6 @@ CHAPTER VIL, MISCELLANEOUS. ·
 63. (J) Sections 35, 36, 37 and 38 of the Indian Forest Repea Aet, 1927, in their application to West Bengal are hereby and repealed. saving
 (2) Such repeal shall not affect anything done or suffered or any obligation or liability accrued or a.y penalty incurred or any proceedings commenced before the commencement of this Act. · ( ) Any private forest or waste-land held under the control of a Forest-officer under section 3G of the Indian Forest Act, 1927, immediately before the commencement of this Act shall, on such commencement, notwithstanding the repeal of the said section, continue to be so held under the control of a Regional Forest-officer under the provisions of this Act applicable to a vested forest and shall be deemed to be a vested forest for the pm;poses of this Act. ment of this_ Act were being managed as a reserved or a pro tected forest under the provisions of section 38 of the· Indian Forest Act, 1927, shall, on such commencement, notwith standing the repeal of the saicl section, continue to be managed under the provisions of section 59 of this Act as a vested forest subject to such terms as may have been mutually • agreecl upon between the owner or owners of such lands and the Collector, and the application made under sub-section
 (1) of the said section 38 by the owner or owners of any such land shall be deemed to be an application made under the said section 59.
-
-**Citation candidates**
-
-- [[Statutes/central/1927-the-indian-forest-act-89876072ac-462a2140c652]]
 
 ## Provision 64
 

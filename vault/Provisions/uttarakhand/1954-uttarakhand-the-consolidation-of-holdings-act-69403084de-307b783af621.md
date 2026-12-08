@@ -266,6 +266,9 @@ MISCELLANEOUS
 ## Provision 40
 
 40. Proceedings before Director of Conso- lidation, Deputy Director of Consolidation, Settlement Officer Consolidation, Consolidation Officer and Assistant Consoli- dation Officer to be judicial Proceedings.—A proceeding before a Director of consolidation, Deputy Director of Consolidation, settlement officer, consolidation, consolidation officer and assistant Consolidation officer shall be deemed to be a judicial proceeding within the meaning of sections 193 and 228 and for the purposes of section 196 of the Indian Penal Code.
+
+## Provision 41
+
 41. Unless otherwise expressly provided by or under this Act, the provisions of Chapters IX and X of the U. P. Land Revenue Act, 1901, shall apply to all proceeding including appeals and applications under this Act. -A Affidavits to be filed in any proceedings under this Act, including an appeal or revision shall be made in the same manner arid conform to the same requirements as affidavits filed under the Code of Civil Procedure, 1908 and may be verified by any officer or other person appointed by the High Court under, clause (b) or by an officer appointed by any other court under clause
 (c) of section 139 of the said Code. h Consolidation of Holdings Act, 1953 Section 42-45A . (1) The State Government may appoint such authorities and officers, and for such areas as may be necessary to give effect to provisions of the Act.
 (2) The District Deputy Director of Consolidation may, subject to such directions as the director of Consolidation may, issue from time to time demarcate the circles to be assigned to Consolidation Lekhpals, Consolidators and other authorities appointed for the district under sub section (1). -A Notwithstanding anything contained in any law for the time being in force if the Consolidation Officer or the Settlement Officer, Consolidation is satisfied that a clerical or arithmetical error apparent an the face of the record exists in any document prepared under any provision of, this Act, he shall, either on his awn motion or on the, application of any person interested, correct the same.
@@ -352,8 +355,4 @@ Provided that the issue of the notification under this section shall not affect 
 (t) the transfer of proceedings from one authority or officer to another; and
 (u) any other matter which is to be or may be prescribed.
 (3) All rules made under this section shall, as soon as may, after they are made, be laid before each House of the State Legislature, while it is in session, for a total period of not less than thirty days comprised in its one session or two or more successive sessions and shall, unless some later date is appointed, take effect from the date of their publication in the Gazette, subject to such modification or annulments as the two Houses of the Legislature may, during the said period agree to make so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done thereunder.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
 

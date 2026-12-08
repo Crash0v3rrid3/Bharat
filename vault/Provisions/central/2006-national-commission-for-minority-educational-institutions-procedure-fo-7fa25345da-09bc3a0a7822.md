@@ -59,18 +59,33 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 7
 
 7. Documents to accompany memorandum of appeal.– Every memorandum of appeal shall be in quadruplicate and shall be accompanied by four copies of the order, under appeal, attested by a notary or the pleader.
+
+## Provision 8
+
 8. Rejection or amendment of Memorandum of appeal.-
 (1) Where the memorandum of appeal is not submitted in the manner prescribed above, it may be rejected, or be returned to the appellant for the purposes of being amended within a time to be fixed by the Commission or be amended then and there.
 (2) Where the Commission rejects any memorandum, it shall record the reasons for such rejection.
 (3) Where a memorandum of appeal is amended, the Chairperson, or such officer, as he appoints in this behalf, shall sign or initial the amendment.
+
+## Provision 9
+
 9. Application for condonation of delay.-
 (1) Where an appeal is filed after the expiry of the period of limitation specified therefore, it shall be accompanied by an application supported by an affidavit setting forth the facts on which the appellant relies to satisfy the Commission that he had sufficient cause for not filing the appeal within such period.
 (2) If the Commission sees no reason to reject the application, a notice thereof shall be issued to the respondent and the matter shall be finally decided by the Commission before it proceeds to deal with the appeal under rule 10.
+
+## Provision 10
+
 10. Power to dismiss appeal without sending notice to the authority under whose order the appeal is preferred.-
 (1) The Commission after fixing a day for hearing the appellant or his pleader and hearing him accordingly if he appears on that day may dismiss the appeal.
 (2) If on the day fixed or any other day to which hearing may be adjourned, the appellant does not appear when the appeal is called on for hearing, the Commission may make an order that the appeal be dismissed.
 (3) Where the Commission dismisses an appeal under sub-rule (1), it shall deliver an order recording in brief the grounds for doing so.
+
+## Provision 11
+
 11. Time within which hearing under rule 10 should be concluded.-Every appeal shall be heard under rule 10 as expeditiously as possible and endeavour shall be made to conclude such hearing within sixty days from the date on which the memorandum of appeal is filed.
+
+## Provision 12
+
 12. Day for hearing of appeal.-
 (1) Unless the Commission dismisses the appeal under rule 10, it shall fix a date for hearing the appeal.
 (2) Such day shall be fixed with reference to the current business of the Commission.
@@ -118,6 +133,9 @@ Explanation.– Nothing in this sub-rule shall be construed as empowering the Co
 Explanation.– A respondent aggrieved by a finding of the competent authority in the order on which the order appealed against is based may, under this rule, file cross-objection in respect of the order in so far as it is based on that finding.
 (2) Such cross-objection shall be in the form of a memorandum, and the provisions of rule 6, so far as they relate to the form and contents of the memorandum of appeal, shall apply thereto.
 (3) Where, in any case, in which any respondent has under this rule filed a memorandum of objection, the original appeal is withdrawn or is dismissed for default, the objection so filed may nevertheless be heard and determined after such notice to the other parties as the Commission thinks fit.
+
+## Provision 20
+
 20. Where evidence on record is sufficient, Commission may determine case finally.-Where the evidence upon the record is sufficient to decide the appeal, the Commission may finally decide the appeal.
 
 ## Provision 21
@@ -128,18 +146,33 @@ Explanation.– A respondent aggrieved by a finding of the competent authority i
 (b) the party seeking to produce additional evidence, establishes that notwithstanding the exercise of due diligence, such evidence was not within his knowledge or could not, after the exercise of due diligence, be produced by him at the time when the order appealed against was passed, or
 (c) the Commission requires any document to be produced or any witness to be examined to enable it to pronounce order, or for any other substantial cause, the Commission may allow such evidence or document to be produced, or witness to be examined.
 (2) Wherever additional evidence is allowed to be produced by the Commission, the Commission shall record the reason for its admission.
+
+## Provision 22
+
 22. Mode of taking additional evidence.-Such document may be produced or such witness examined or such evidence adduced before the Commission.
 
 ## Provision 23
 
 23. Order when and where pronounced.– The Commission, after hearing the parties or their pleaders and referring to any part of the proceedings, whether on appeal or in the competent authority from whose order the appeal is preferred, to which reference may be considered necessary, shall pronounce order, either at once or on some future day of which notice shall be given to the parties or their pleaders.
+
+## Provision 24
+
 24. Dissent to be recorded.-Any member of the Commission dissenting from the order of the Commission shall state in writing the decision or order which he thinks should be passed on the appeal, and he may state his reasons for the same.
+
+## Provision 25
+
 25. Adjournment of hearing.-The Commission may if sufficient cause is shown at any stage of proceedings grant time to the parties or any of them, and adjourn the hearing of the appeal.
+
+## Provision 26
+
 26. Order to be signed and dated.-Every order of the Commission shall be in writing and shall be signed by the Presiding Officer who pronounced the order.
 
 ## Provision 27
 
 27. Copies of orders to be furnished to parties.– Certified copies of the orders shall be furnished to the parties on the application to the Commission.
+
+## Provision 28
+
 28. Certified copy of orders to be sent to the competent authority whose order was appealed from.-A copy of the order, certified by the Secretary, or such officer as the Chairperson appoints in this behalf, shall be sent to the competent authority which passed the order appealed from.
 
 ## Provision 29
@@ -148,11 +181,17 @@ Explanation.– A respondent aggrieved by a finding of the competent authority i
 (1) Any person who is a party in an appeal or a pleader authorized by such person may make an application for inspecting the records of such appeal to the Secretary and the Secretary may allow the inspection of the record by such person or the pleader, as the case may be.
 (2) Any person or a pleader authorized by such person may make an application to the Secretary for obtaining a certified copy of any order of the Commission and the Secretary shall order furnishing of a certified copy of such order to such person or the pleader, as the case may be.
 (3) Every certified copy of the order of the Commission shall be prepared in the office of the Commission and shall be authenticated by the Secretary or any officer authorized by him in this behalf.
+
+## Provision 30
+
 30. Orders and directions in certain cases.-The Commission may make such orders or give such directions as may be necessary or expedient to give effect to its orders or prevent abuse of its process or to secure the ends of justice.
 
 ## Provision 31
 
 31. Working hours of the Commission.– Except on Saturdays, Sundays and other public holidays, the office of the Commission shall, subject to any other order, made by the Chairperson, remain open daily from 9:30 A.M. to 6:00 P.M. but no work, unless of an urgent nature, shall be entertained after 4:30 P.M. on any working day.
+
+## Provision 32
+
 32. Sitting hours of the Commission.-The sitting hours of the Commission shall ordinarily be from 10:30 A.M. to 1:30 P.M. and 2:30 P.M. to 5:00 P.M. subject to any general or special order made by the Chairperson of the Commission.
 
 ## Provision 33

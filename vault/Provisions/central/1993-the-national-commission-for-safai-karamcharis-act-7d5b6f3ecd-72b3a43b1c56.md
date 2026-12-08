@@ -18,10 +18,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.
 (4) It shall cease to have effect after the 29th day of February, 2004, except as respects things done or omitted to be done before such cesser, and upon such cesser section 6 of the General Clauses Act, 1897(10 of 1897), shall apply as if this Act had then been repealed by a Central Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—

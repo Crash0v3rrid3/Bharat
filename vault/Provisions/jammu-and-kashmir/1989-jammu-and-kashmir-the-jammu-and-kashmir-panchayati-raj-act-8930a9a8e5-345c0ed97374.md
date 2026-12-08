@@ -205,10 +205,6 @@ Provided that when the Proclamation under section 73 of the Jammu and Kashmir Re
 Provided that if the person so appointed is in service at the time of his appointment, he shall be deemed to have retired on superannuation from the date of his assumption of office as State Election Commissioner and shall be entitled to receive pension and other post retirement benefits in respect of that service.
 (5) The State Election Commissioner shall, before entering upon his office, make and subscribe before the Lieutenant Governor or any other person nominated in this behalf by him, an oath or affirmation in the following manner:–– I, ___________________having been appointed as the State Election Commissioner, do swear in the name of God/solemnly affirm that I will bear true faith and allegiance to the Constitution of India x x x x as by law established; that I will duly and faithfully and to the best of my ability, knowledge and judgment perform the duties of my office without fear or favour, affection or ill will.
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-jammu-and-kashmir-reorganisation-act-066cecda7a-776bc2ddb287#Provision 73]]
-
 ## Provision 36A
 
 36A. Term of office and other conditions of service of State Election Commissioner. ––(1) The State Election Commissioner shall hold office as such for a term of five years from the date on which he enters upon his office or until he attains the age of sixty-five years, whichever is earlier:

@@ -127,10 +127,6 @@ PRELIMINARY
 (w) "University library" means a library maintained by the University, whether instituted by it or not.
 CHAPTER II. THE UNIVERSITY.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 3
 
 3. The Universit.—(1) There shall be a University by the name the Manonmaniam . Sundaranar University

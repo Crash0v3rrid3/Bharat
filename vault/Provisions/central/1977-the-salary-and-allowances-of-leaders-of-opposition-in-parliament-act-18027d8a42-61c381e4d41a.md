@@ -28,11 +28,6 @@ Explanation.—Where there are two or more parties in opposition to the Governme
 (3) There shall be paid to each Leader of the Opposition a sumptuary allowance of one thousand rupees per mensem:
 Provided that on and from the 17th day of September, 2001, the sumptuary allowance shall be paid to each Leader of the Opposition at the same rate at which the sumptuary allowance is payable, under section 5 of the Salaries and Allowances of Ministers Act, 1952 (58 of 1952), to every other Minister who is a member of the Cabinet.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-salaries-and-allowances-of-ministers-act-4c408750d8-eb4ada97eed9#Provision 5]]
-- [[Statutes/central/1954-the-salary-allowances-and-pension-of-members-of-parliament-act-85834730d2-2db5d4acda79]]
-
 ## Provision 4
 
 4. Residence for Leaders of Opposition.—(1) Each Leader of the Opposition shall, so long as he continues as such Leader and for a period of one month immediately thereafter, be entitled without payment of rent to the use of a furnished residence and no charge shall fall on the Leader of the Opposition personally in respect of the maintenance of such residence.
@@ -50,10 +45,6 @@ Explanation.—For the purposes of this section, “residence” includes the st
 (b) travelling and daily allowances in respect of tours undertaken by him in the discharge of his duties as Leader of the Opposition, whether by sea, land or air.
 (2) On and from the commencement of the Salaries and Allowances of Officers of Parliament and Leaders of Opposition in Parliament (Second Amendment) Act, 2002, a Leader of the Opposition and his family, whether travelling together or separately, shall be entitled to travelling allowance at the same rates and for the same number of return journeys as admissible to a Minister and his family under sub-section
 (1A) of section 6 of the Salaries and Allowances of Ministers Act, 1952 (58 of 1952).
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-salaries-and-allowances-of-ministers-act-4c408750d8-eb4ada97eed9#Provision 6]]
 
 ## Provision 6
 
@@ -80,10 +71,6 @@ Provided that where a Leader of the Opposition is provided with conveyance facil
 ## Provision 9A
 
 9A. Exemption from liability to pay income-tax on certain perquisites received by a Leader of the Opposition.—Notwithstanding anything contained in the Income-tax Act, 1961 (43 of 1961), the value of rent free furnished residence (including maintenance thereof) provided to a Leader of the Opposition under sub-section (1) of section 4 shall not be included in the computation of his income chargeable under the heading “Salaries” under section 15 of the Income-tax Act, 1961.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 10
 

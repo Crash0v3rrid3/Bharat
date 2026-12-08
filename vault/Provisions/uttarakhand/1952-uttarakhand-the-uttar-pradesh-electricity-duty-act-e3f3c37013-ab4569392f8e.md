@@ -100,8 +100,3 @@ Explanation-- For the purposes of this section-
 (i) any other matter, which is to be or may be prescribed.
 (3) All rules under this Act shall, as soon as may be, after they are made, be laid before each House of the State Legislature while it is in session, for a total period of fourteen days in its one session, or more than one successive sessions and shall unless some later date is appointed, take effect from the date of their publication in the Gazette, subject to such modifications or annulments as the two Houses of the Legislature may during the said period agree to make, so, however that any such modification or annulment shall be without prejudice to anything previously done thereunder.
 
-**Citation candidates**
-
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

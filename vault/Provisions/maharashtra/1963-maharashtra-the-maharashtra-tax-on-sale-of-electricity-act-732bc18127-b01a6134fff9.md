@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) ―tax‖ means a tax imposed under this Act;
 (f) words and expressions used but not defined herein shall have their respective meanings as assigned to them under the Electricity Act.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Incidence of tax.— Subject to the provisions of this Act, there shall be levied and paid, at such rate and from such date, either prospective or retrospective, as may be specified by the State Government, by notification in the Official Gazette, a tax not exceeding fifty paise per unit, in respect of all sales of electricity to a consumer by a power utility:

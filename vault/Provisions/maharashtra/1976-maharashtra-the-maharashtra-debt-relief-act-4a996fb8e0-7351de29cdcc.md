@@ -385,10 +385,6 @@ Provided also that, if any officer of Government is appointed or declared by a c
 
 50. Power of District Judge to refer for disposal certain appeals to Assistant Judge empowered to hear appeals.— A District Judge may refer for disposal any appeal filed under section 49 to an Assistant Judge or a Civil Judge invested with power to hear appeals under section 27 of the Bombay Civil Courts Act, 1869.
 
-**Citation candidates**
-
-- [[Provisions/central/1869-the-bombay-civil-courts-act-4e316890dc-835e1606b275#Provision 27]]
-
 ## Provision 51
 
 51. Court-fees.— (1) Notwithstanding anything contained in the Bombay Court-fees Act, 1959 (Bom. XXXVI of 1959), the court-fees payable in respect of proceeding under this Chapter shall be at the following rates:—

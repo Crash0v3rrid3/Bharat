@@ -59,10 +59,6 @@ CHAPTER ,A. Deckmatian oj Bhunzidhari rights, conzpematiolz and land Revel?r te
 (viii) a person under detention or imprisonment. m the commencement of this Act:
 Provided that where a holding is held jointly by seve-.rdl landholders of whom one or more but not all are psrsons belonging to any of the abme categories, nothing in subs-section (11) shall apply to the share of these persons in the holding and such share shall be avsilable for the acquisition of Bhumidhari rigkit: by these persons.
 
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 5]]
-
 ## Provision 11
 
 11. Declaration ~a~~~~ n favour of. roprietors nd,xPerio~ lass of enants, ~ ~ f; i ~ ~ ~ t i o ~ evenue.—(1) Subject to the provisions d section 10, the Deputy Coinmissioner shall declzra as Bhumidhars pcrsons holding the foliowing lands, namejy: -
@@ -75,10 +71,6 @@ Provided thzl where land htId as Khud Kash'. by a proprietor beiovging t any of 
 (4) Every person, who is decared as Bhumidhar under this section, shall, with effect from the cmmenc'ement of this Act, be liable to pay to the Government for land, held by him as such. on account of land revenue, an amount which shall proportionately correspmd to the land revenue payable immediately before the commencement of this Act for the area in respect of which he is declared Bhunlidhar, with due regard to the class of soil comprised therein. to- \ gether with the cesses and lccal rates. Sub-tenants 12. (1) Every sub-tenant-of occu-pancy ex- (a) of an occupancy tenant other than an occupan-cy tenant under section 5 of the Punjab Tenancy Act, etc. 1887. or The Delhi Land Reforms Act, 1954 (Chapter 111-A. Decimation of Bhumidhrvi rights, compenrdion and land Revenue)
 (b) of an exproprietary tenant, or of a nOn-Gccu.-pancy tenant of over twelve years or less, or 'of a rsn: tree grantee or a grantee at a favourable r d e of rsiit. or1 (.c) of a tenant holding land un.'er a Patta Daaa-mi or Istamrari but without right d transfer by sale. who is recorded as such in thz fasli year, before the corri-mencement of this Act, shall be d e e ~ etlo be a non-oclu-pancy tenant of the land held by him and such land, icr the purposes of section 13, shall not be available to the oc-cupan.y tenant, enprogri-irry tenant 'r~n-oc~upnc)k' fi-ants, rect free graniee or nrantee ?i favowable rate of rent or Pattadar for acquir.tion of fi~cmidharir ights.
 (2) The piovisions of s~b-secti3(2~) o f section 10 ri:d apply, mutatis mutandis, to this sechor..
-
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 5]]
 
 ## Provision 13
 
@@ -114,10 +106,6 @@ Provided fmther that in any other case. i.e., where the last Bhumidhar had alrea
 (a) occupancy tenants under section 5 of the Punjab 'Teoancy Act, 1887, or
 (b) tenants holding land on Fatta Da~l-aroi r Ista-mrari, with right of transfer by sale, or
 (c) &proprietary tenants, occupancy teaants ather than those under section 5 of the Punjab Tenancy Act, 1887, grove holders or tenants holding land on Patta Dawami or Istamrari without right of transfer by sale.
-
-**Citation candidates**
-
-- [[Provisions/central/1887-the-punjab-tenancy-act-10c4e0ae22-7a6bc3ba646d#Provision 5]]
 
 ## Provision 16
 
@@ -169,6 +157,9 @@ Provided that any mortgage with possession existing on any such land shall, to t
 (3) If the axrmunt of coxyensation dms not exceed the amount recoverable from the Asami as specified in PI&-sectim (2), the same shall be deemed to have bsen qatisfied on hs ejectment, and the balance shall, subject to t3e Asamis right to the vahe of the standing crops and trces be re-coverable from him. D. Transfers (Bkumidhar,- and Asamis) erest of 31. The interest of a B5unidhar shall be transferable subject to the conditions hereinafter contained. erest of 32. The interest d an Asami shall not be transferable Asami except as expressly permitted by this Act. strictions '33. (1) No Bhumidhar shall have the right to transfer * the by sale or gift or oihenviss any land to any person, rjther than I nsfers a religious or charitable i~~stitutioonr any person in charge a 0: umidhar. of any such ghmdan movement, as the Chief Conmissioner may by catification in the Official G~zeltes, p~cify,w here as a result oftthe traosfer, the transferor shall be lzft with less than eight standard acres in the Union territmy of m&i
 Provided that the Chief Commissioner may exempt from the opcraticm of this section, the transfer of any land made before the 1st day of December, 1958, if the land covered by such transfer does not exceed one acre in area and is used or intended to be used for purposes c t k r than those mentioned in clause (13) of sectia 3.1 '(2) Nothing contained in sub-section (1) shal; pecludz the transfer of land by a Bhumidhar who holds kss than eight standard acres of land, if such transfer is ~f the entire land held by him:
 Provided that such BEumidhar may transfer a part of such land to any religious or charitable instituticn or other person referred to in su5section (1). Explam.ztion.-For the purposes of this section. a re-ligious or charitable institution shall mean an institution establishes for a religious purpose or a charitable purpose, as the case may be. ly simple 34. No Bhurnidhar shall have the right to mortgage age any land belonging to him as such where possession of thz h ~ ~ mi Odrtghage~d l~and is transferred or is agreed to be transfer- -wed. red in future to the mortgagee as security for the money I. advanced or to be advanced. The Delhi Land Rejorms Act, 1954 8 P jCh.~~pte1r 1-D. Traders (Bhunidhars and Asamis))
+
+## Provision 39
+
 39. No B!l,umidaar or Asami shall let, for any pried Letting of whatsoever, any land comprised in $is holding except 'and. the cases provid-ed fx in section 36. ExpEa,~at:o;.n.-~4nya rrangexent whereby a perssn;s entitled to a light merely to share 21 the produce griiblr / on the land in consideration of such person assisting cr partlcipaticg with the tenure-holder in the actual per:'nr-mance of agriculturzl operations is not a "lease".
 36. (1) A lshumidhzr who is- I.ease by
 (a) an unmarried woman, m if married, drvorced prsan. or sepa~atedfr om her husband, or a widav;
@@ -517,10 +508,6 @@ Provided that nothing in this section or in any law for the timz being in force,
 (b) no such suit or other proceeding shall be de-cided on the admission by the Pradhan or any repre-sentative of the Gaon Sabha with respect to the right title d any prson to the property in dispute, whether made on his own motion or on the authority of a reso-lution of the Gaon Panchayat unless sach admission has been authorised in writing by the Directcr d Panchayats. Delhi or by such other officer as the Chief Commissioner may specify in this behalf. DeM 161B. (1) Where in any suit or pmceeding before any Certain de-Ad of Civil or revenue court filed under sub-sectica (2) of section c ~ r: e ~ e: s: s a nd 36 of the l k h i Punchayat Raj Act, 1954, the ownership of any land has been decided in favour of any person other aside. than the Gaon Sabha before the date of passing of the Delhi Land Reforms (Amendment) Act, 1965, then, notwithstand-ing anything contained in clause (b) of sub-section (2) of bection 1 or in any other law for the time being in force such decree or order shall, on an application made by the ' Government of India within twelve months from that date or within such further period as the court may, for suflicient cause, allow, be set aside if in the revenue records ~f the fasli year ending on the 30th June, 1954, such land was The Delhi Laid Reform Act, 1954 (Chapter VI--Cwperarive Farms) not included in the holding uf the parson in whose favour the decree or order was passed or hi&p mdecessm~in~interest or was not recorded as being in the cultivation of such person or his predecesscx-in-interest.
 (2) 021 the setting aside af any decree or order in any suit or proceeding by or against the Gaon Sabha under sub-section (I), such suit or prameding; shall be tried or heard afresh with the Union of India added as a party.
 162. The Chief Commissioner may make 'rules for the purpose of carrying into effect the provisions of this Chapter. Ca-operaive Farms ' 163. Any ten or more members of a Gaon Sabha hold-ing between them Bhumidhari rights in thirty standard acres or mole in the area d a Gam Sabha and desiring to start a co-operative farm may apply in writing to the Registrar appointed under the Bombay Co-operative Societies Act, 1925, as extended to the State (hereinafter referred to as the Registrar) for the registration thereof.
-
-**Citation candidates**
-
-- [[Statutes/delhi/1955-delhi-the-delhi-panchayat-raj-act-e142feaa75-aa7cd45af86f]]
 
 ## Provision 164
 

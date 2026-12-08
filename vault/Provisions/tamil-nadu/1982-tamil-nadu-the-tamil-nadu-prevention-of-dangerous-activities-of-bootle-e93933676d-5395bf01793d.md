@@ -119,6 +119,10 @@ Provided that the period specified in the order made by the State Government und
 (2) The revocation or expiry of a detention order (hereafter in this sub-section referred to as the earlier detention order) shall not (whether such earlier detention order has been made before or after the commencement of the Tamil Nadu Prevention of Dangerous Activities of Bootleggers, Drug-Offenders, Goondas, Immoral Traffic Offenders and Slum-grabbers (Amendment) Act, 1986) bar the making of another detention order (hereinafter in this sub-section referred to as the subsequent detention order) under section 3 against the same person;
 Provided that in a case where no fresh facts have arisen after the revocation or expiry of the earlier detention order made against such person, the maximum period for which such person may be detained in pursuance of the subsequent detention order shall in no case extend beyond the expiry of a period of twelve months from the date of detention under the earlier detention order.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-tamil-nadu/4b153ab04f9499bd-663090c71c40]]
+
 ## Provision 15
 
 15. Temporary release of persons detained.—(1) The State Government, may, at any time, that any person detained in pursuance of a detention order may be released for any specified period, either without conditions or upon such conditions specified in the direction as that person accepts, and may, at any time cancel his release.

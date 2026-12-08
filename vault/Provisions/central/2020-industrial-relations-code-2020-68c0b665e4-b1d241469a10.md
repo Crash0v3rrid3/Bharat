@@ -127,23 +127,6 @@ Provided that for the purposes of Chapter III, "worker"—
 CHAPTER II
 BI-PARTITE FORUMS
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 3]]
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Provisions/central/1961-the-apprentices-act-06bec18642-c59c8854a6ad#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1976-the-sales-promotion-employees-conditions-of-service-act-1352fcdf90-5f933ee5dbfe#Provision 2]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 2]]
-- [[Provisions/central/1989-the-small-industries-development-bank-of-india-act-48c5cce734-4722760227e6#Provision 3]]
-- [[Provisions/central/2002-the-metro-railways-operation-and-maintenance-act-d31cd36846-9eaadfe5495d#Provision 2]]
-- [[Provisions/central/2008-the-unorganised-workers-social-security-act-56ceec7e97-cdcf0499e9d4#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-- [[Statutes/central/1955-the-working-journalists-and-other-newspaper-employees-conditions-of-se-ce1cbe4d04-724490c45a91]]
-
 ## Provision 3
 
 3. Works Committee.—(1) In the case of any industrial establishment in which one hundred or more workers are employed or have been employed on any day in the preceding twelve months, the appropriate Government may by general or special order require the employer to constitute a Works Committee, in such manner as may be prescribed, consisting of representatives of employer and workers engaged in the establishment:
@@ -480,7 +463,7 @@ Provided that a person who has held a post below the rank of Joint Secretary to 
 
 **Citation candidates**
 
-- [[Statutes/central/1952-the-employees-provident-funds-and-miscellaneous-provisions-act-ba09e9c89d-a521bb469e76]]
+- [[Additional Documents/act/central/90630b02d083f9c9-80201ba65373]]
 
 ## Provision 45
 
@@ -675,12 +658,6 @@ Explanation.—In this section and in sections 67, 68 and 69, industrial establi
 (ii) mine as defined in clause (j) of sub-section (1) of section 2 of the Mines Act, 1952; or
 (iii) plantation as defined in clause (f) of section 2 of the Plantations Labour Act, 1951.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 66
 
 66. Definition of continuous service.—In this Chapter, continuous service in relation to a worker, means the uninterrupted service of such worker, including his service which may be interrupted on account of sickness or authorised leave or an accident or a strike which is not illegal or a lock-out or a cessation of work which is not due to any fault on the part of the worker.
@@ -788,12 +765,6 @@ Provided that where a reference has been made to a Tribunal under this sub-secti
 (9) Notwithstanding anything contained in the foregoing provisions of this section, the appropriate Government may, if it is satisfied that owing to such exceptional circumstances as accident in the establishment or death of the employer or the like, it is necessary so to do, by order, direct that the provisions of sub-section (1), or, as the case may be, sub-section (3) shall not apply in relation to such establishment for such period as may be specified in the order.
 (10) The provisions of section 67 (other than the second proviso thereto) shall apply to cases of lay-off referred to in this section.
 Explanation.—For the purposes of this section, a worker shall not be deemed to be laid-off by an employer if such employer offers any alternative employment (which in the opinion of the employer does not call for any special skill or previous experience and can be done by the worker) in the same establishment from which he has been laid-off or in any other establishment belonging to the same employer, situate in the same town or village, or situate within such distance from the establishment to which he belongs that the transfer will not involve undue hardship to the worker having regard to the facts and circumstances of his case, subject to the condition that the wages which would normally have been paid to the worker are offered for the alternative appointment also.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 79
 
@@ -1152,8 +1123,4 @@ CONDITIONS OF SERVICE FOR CHANGE OF WHICH NOTICE IS TO BE GIVEN
 9. Introduction of new rules of discipline, or alteration of existing rules, except in so far as they are provided in standing orders.
 10. Rationalisation, standardisation or improvement of plant or technique which is likely to lead to retrenchment of workers.
 11. Any increase or reduction (other than casual) in the number of persons employed or to be employed in any occupation or process or department or shift, not occasioned by circumstances over which the employer has no control. DR. G. NARAYANA RAJU, Secretary to the Govt. of India. OADED BY THE MANAGER, GOVERNMENT OF INDIA PRESS, MINTO ROAD, NEW DELHI– AND PUBLISHED BY THE CONTROLLER OF PUBLICATIONS, DELHI–. GI— - -.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

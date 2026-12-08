@@ -320,10 +320,6 @@ PART IX. WATANDAR PATWARIS AND IRRIGATION PATWARIS.
 (3) All Irrigation Patwaris shall be deemed to be Government servants within the meaning of clause (9) of section 21 of the Indian Penal Code, 1860.
 PART X. MISCELLANEOUS.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 62
 
 62. Power of revision.—The Government may, for the purpose of satisfying itself as to the legality and the regularity of any proceeding of a Collector or an Irrigation officer, call for and examine the relevant papers of the proceedings under this Act. When on examining the papers of any case, the Government considers that the order or decision of such officer should be amended, it may amend or cancel such order or decision or pass such other order as it may think fit.

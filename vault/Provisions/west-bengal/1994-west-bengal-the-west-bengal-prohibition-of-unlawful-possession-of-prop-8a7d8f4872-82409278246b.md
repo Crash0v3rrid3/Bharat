@@ -27,12 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) distributing main, electric supply-line, main, overhead line, public lamp, service-line, or works, as defined in section 2 of the Indian Electricity Act, 1910, or
 (ii) main transmission lines, or tie-line, as defined in section 2 of the Electricity (Supply) Act, 1948. 591 The West Bengal Prohibition of Unlawful Possession of Property of Electrical Undertakings Act, 1994. West Ben. Act (Sections 3-6.)
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 2]]
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-
 ## Provision 3
 
 3. Penalty for unlawful possession of property of electrical undertakings.—Whoever is found, or is proved to have been, in possession of any property of any electrical undertaking reasonably suspected of having been stolen or unlawfully obtained shall, unless he proves that .such property came into his possession lawfully, be punishable—

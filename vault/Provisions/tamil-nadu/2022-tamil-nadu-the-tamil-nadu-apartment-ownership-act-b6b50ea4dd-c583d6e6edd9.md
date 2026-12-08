@@ -11,6 +11,12 @@ Original: [[Statutes/tamil-nadu/2022-tamil-nadu-the-tamil-nadu-apartment-ownersh
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) This Act may be called the Tamil Nadu Apartment Ownership Act, 2022.
+(2) It extends to the whole of the State of Tamil Nadu.
+(3) It shall come into force on such date as the State Government may, by notification, appoint and different dates may be appointed for different areas.
+
 ## Provision 2
 
 2. Definitions. - In this Act, unless the context otherwise requires,—
@@ -60,9 +66,15 @@ Explanation.— For the purposes of this clause, in cases where the person who d
 (y) “site area” means the area of the entire parcel of land covered under the plan;
 (z) “society” means any association existing on the date of coming into force of this Act, representing the majority of apartment owners in a property registered under the Tamil Nadu Co-operative Societies Act, 1983Tamil Nadu Act 30 of 1983 or the Tamil Nadu Societies Registration Act, 1975Tamil Nadu Act 27 of 1975;
 (aa) “subsequent apartment owner” means any person acquiring an apartment by way of purchase or by way of lease for a period of not less than thirty years or by inheritance from an apartment owner.
+
+## Provision 3
+
 3. Apartment to be heritable and transferable. - (1) Each apartment owner shall be entitled to the exclusive ownership and possession of his apartment.
 (2) An apartment, together with its undivided interest in the common areas and facilities, shall constitute a heritable and transferable immovable property within the meaning of any law for the time being in force:
 Provided that no apartment or its undivided interest in the common areas and facilities shall be partitioned or sub-divided for any purpose whatsoever.
+
+## Provision 4
+
 4. Declaration. - (1) The promoter or majority of apartment owners of a building, as the case may be, shall submit a declaration in such Form, as may be prescribed, in duplicate, accompanied with such fees and in such manner as may be prescribed, to the competent authority within ninety days from the date of issue of the completion certificate of the building by the appropriate authority: Provided that in respect of every building in existence on the date of commencement of this Act, the Form shall be submitted within one hundred and eighty days from that date.
 (2) On receipt of a declaration under sub-section (1), the competent authority may hold such inquiry, as deemed necessary, to ascertain whether —
 (i) the property comes within the purview of the Act; and
@@ -77,6 +89,9 @@ Provided that no apartment or its undivided interest in the common areas and fac
 (ii) subsequent to the acceptance of the declaration, if there is any alteration in the description or nature of the property or any part thereof to which such declaration relates; or
 (iii) consequent on re-development of the project under section 13.
 (2) An application for amendment of declaration shall, be submitted within such time, in such Form and manner, together with such fee as may be prescribed, to the competent authority. The provisions of sub-sections (2), (3) and (4) of section 4 shall apply to such application.
+
+## Provision 6
+
 6. Bye-laws. - (1) Every project shall be administered and governed in accordance with the bye-laws of the association. Bye-laws.
 (2) The bye-laws shall provide for the following, namely:-
 (i) the manner in which the association is to be formed, the election of a board of managers from among the apartment owners, the number of persons constituting the board, the number of members of the board to retire annually, the powers and duties of the board, the honorarium, if any, of the members of the board, the method of removal from office of members of the board, the powers of the board to engage the services of a secretary or manager, delegation of powers and duties to such secretary or manager;

@@ -11,6 +11,12 @@ Original: [[Statutes/himachal-pradesh/2008-himachal-pradesh-the-shimla-road-user
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Shimla Road Users and Pedestrians (Public Safety and Convenience) Act, 2007.
+(2) It extends to the Municipal limits of Shimla Town.
+(3) It shall come into force at once.
+
 ## Provision 2
 
 2. Definitions.- (1) In this Act, unless the context otherwise requires,—
@@ -48,6 +54,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) ‘temporary pass’ means a pass issued under section 8 of the Act; and
 (w) ‘tourist pass’ means a pass issued under section 9 of the Act.
 (2) All other words and expressions used, but not defined in this Act and defined in the Motor Vehicles Act, 1988 (59 of 1988), shall have the same meaning respectively assigned to them in that Act.
+
+**Citation candidates**
+
+- [[Provisions/himachal-pradesh/2008-himachal-pradesh-the-shimla-road-users-and-pedestrians-public-safety-a-86eec0b3bd-07f8bdf6f86f#Provision 16]]
+
+## Provision 3
+
 3. Restrictions on the use of vehicles on sealed and restricted roads.- (1) All sealed roads specified in Schedule-I shall be sealed to all motorized traffic, except the following vehicles, namely:-
 (i) official and security vehicles attached with the President of India, the Vice-President of India, the Prime Minister of India, the Governor of Himachal Pradesh and the Chief Minister of Himachal Pradesh:
 Provided that no vehicle other than public utility vehicle shall be permitted to ply on the Core Mall Road, except vehicles of the President of India, the Vice-President of India, the Prime Minister of India, the Governor of Himachal Pradesh, the Chief Minister of Himachal Pradesh and their accompanying official and security vehicles:
@@ -73,6 +86,9 @@ Provided that in cases where pass is required both for sealed and restricted roa
 (vii) upto two vehicles in respect of a hotel or other boarding place, not approachable from any other road, in order to carry guests from designated parking places or paid parking lots; provided that the vehicle is owned or leased by the hotel or boarding place for a period of not less than three months;
 (viii) Vehicles holding a valid temporary pass issued under section 8 of the Act; and
 (ix) Vehicles holding a valid tourist pass issued under section 9 of the Act.
+
+## Provision 4
+
 4. Issue of Passes.- (1) Vehicles shall be allowed to use roads specified in Schedule-I or II on grant of a ‘pass’ by the concerned authorities in the manner provided in this Act, subject to restrictions specified under section 3 and on general conditions specified under section 10 of the Act:
 Provided that no vehicle shall be granted a pass unless it has a valid ‘Pollution under Control Certificate’ issued by the concerned authority.
 (2) The pass shall be granted to provide access to residence or to an office in the public interest and shall be for only that sealed or restricted road that is reasonably required to access the nearest other road:
@@ -81,8 +97,14 @@ Provided that mere fact that residence or office is located on a sealed or restr
 (a) senior citizens and permanently disabled; and
 (b) those with garages/parking places / drive ways or other regular parking arrangement.
 (4) Not more than one pass shall be issued per family or residence on the grounds of residence on a sealed or restricted road, and the mere fact that the residence or official work place is on a sealed or restricted road shall not entitle the grant of a pass.
+
+## Provision 5
+
 5. Exemption in certain cases.- No pass shall be required to drive a motor vehicle between 11.00 PM and 7.00 AM on a restricted road:
 Provided that Government in order to prevent annoyance or danger to vehicles and pedestrians may impose such reasonable restrictions (including declaration of roads as one way or no traffic roads for specified times of the day) in respect of any sealed or restricted road as may be necessary having regard to the circumstances of a particular sealed or restricted road.
+
+## Provision 6
+
 6. Application for grant and renewal of a pass for sealed road and procedure.- (1) Application for grant of a pass for driving a vehicle on a sealed road shall be made in such form as may be specified by notification, and shall be addressed to the Under Secretary (Home) to the State Government.
 Provided that in the case of Speaker, Deputy Speaker or Members of the Himachal Pradesh Legislative Assembly, an application for grant or renewal of a pass for plying of a vehicle on a sealed road shall be addressed to the Secretary, Himachal Pradesh Legislative Assembly, who shall be competent to grant or renewal the pass:
 Provided further that in the case of the Members of Parliament from Himachal Pradesh, the application for grant or renewal of a pass for plying a vehicle on a sealed road shall be made to the Home Department by a person duly authorized by them:
@@ -110,6 +132,9 @@ Provided further that in respect of official vehicles of the Central Government,
 (7) All applications shall be acknowledged, registered and processed under the provisions of this Act and the rules made thereunder.
 (8) A pass for a sealed road shall be issued, in such form as may be specified by notification, under the signatures and seal of an officer not below the rank of Under Secretary (Home) to the State Government or the Secretary, Himachal Pradesh Legislative Assembly, as the case may be, on payment of fee as provided in sub-section (3) and the pass shall have a distinct colour and shape, as may be determined by the Home Department from time to time; and the pass shall be displayed on wind screen of the vehicle:
 Provided that if the pass is issued in respect of more than one sealed road, a consolidated pass may be issued on payment of fee as provided in sub-section (3), in such form, as may be specified by a notification.
+
+## Provision 7
+
 7. Application for grant and renewal of a pass for restricted roads and procedure.- (1) An application for grant of a pass for driving a vehicle on a restricted road shall be made, in such form as may be specified by notification, addressed to the Deputy Commissioner:
 Provided that in the case of the Speaker, Deputy Speaker or Members of the Himachal Pradesh Legislative Assembly, an application for grant or renewal of a pass for plying a vehicle on a restricted road shall be addressed to the Secretary, Himachal Pradesh Legislative Assembly, who shall be competent to grant or renew the pass:
 Provided further that in the case of the Members of Parliament from Himachal Pradesh, the application for grant or renewal of a pass for plying a vehicle on a restricted road shall be made to the Home Department by a person duly authorized by them:
@@ -150,6 +175,9 @@ Provided that if the pass is issued for more than one restricted road, a consoli
 (5) Temporary passes for sealed and restricted roads for the purpose of shooting of films or for any commercial or entertainment purpose may be granted by the Secretary (Home) to the State Government for a maximum period of 7 days on payment of a fee of Rs.3000 per day per private vehicle upto a maximum of 10 vehicles:
 Provided that in order to avoid danger or annoyance to pedestrians, conditions may be imposed while granting a pass, in relation to the hours of its validity and parking restrictions.
 (6) The application for issue of temporary passes under this section may be made by an authorized officer of the concerned Department.
+
+## Provision 9
+
 9. Grant of tourist pass.- (1) A tourist visiting Shimla Town may apply for a restricted road tourist pass at such tourist facilitation centres as may be specified by the Deputy Commissioner from time to time.
 (2) A tourist pass may be issued, on such conditions as may be specified in the pass on payment of fee of Rs. 100/- per day per vehicle per restricted road for a maximum period of 7 days subject to the condition that the plying of vehicle is not likely to cause danger or annoyance to pedestrians.
 (3) The pass shall have a distinct colour and shape, as may be determined by the Home Department from time to time and the tourist pass shall be displayed on window screen of the vehicle:
@@ -176,6 +204,9 @@ Provided further that the State Government may in the public interest regulate t
 (b) Deployment of sufficient traffic police, specially at peak hours in order to enforce the provisions of this Act;
 (c) Placement of Barriers at the entry and exit and other strategic points on sealed roads to ensure that vehicles do not use such roads as thoroughfares or drive at high speed; and
 (d) On the spot-checking, at frequent intervals, of the vehicles plying on the sealed or restricted roads, by an Executive Magistrate or Police Officer not below the rank of Assistant Sub-Inspector.
+
+## Provision 12
+
 12. Penalties.- (1) Whoever contravenes any of the terms and conditions of the pass, shall be punishable with a fine of Rs. 2000 or undergo simple imprisonment of 10 days in default thereof:
 Provided that each such offence may be compounded on the spot by a Police Officer in uniform not below the rank of Assistant Sub-Inspector for a compounding fee of Rs. 1000.
 (2) Subject to sub-section (1), whoever contravenes any of the provisions of this Act, shall be punishable with a fine of Rs. 3000 or undergo simple imprisonment of 15 days, in default thereof:
@@ -189,12 +220,25 @@ Provided that a police officer in uniform not below the rank of Assistant Sub-In
 (b) may, by specified date prior to the hearing of the charge, plead guilty to the charge and remit to the Court, by money order, the fine specified for the offence, and the plea of the guilt indicated in the money order coupon itself.
 (2) If the offence is not compounded, within 15 days of the commission of offence, as provided under section 12 of this Act, the police officer in uniform shall present the complaint along with conviction slip in the court of Chief Judicial Magistrate or the Judicial Magistrate, having jurisdiction, who shall, thereafter, within 30 days of the commission of offence, proceed further under sub-section (1).
 (3) The Court after having convicted the accused person of an offence under this Act, shall send the conviction slip to the District Magistrate concerned for taking further necessary action.
+
+**Citation candidates**
+
+- [[Provisions/himachal-pradesh/2008-himachal-pradesh-the-shimla-road-users-and-pedestrians-public-safety-a-86eec0b3bd-07f8bdf6f86f#Provision 12]]
+
+## Provision 14
+
 14. Cancellation of passes.- (1) If a pass holder is detected violating the terms and conditions of a pass, in addition to any penalty provided under section 12, the Secretary(Home) to the State Government may cancel the pass:
 Provided that no such order of cancellation shall be passed without affording a reasonable opportunity of being heard.
 (2) The Deputy Commissioner, Shimla and Superintendent of Police, Shimla, shall intimate the detection of any infringement of this Act, by a pass holder, which makes a pass liable for cancellation, to the Home Department.
 (3) A person whose pass has been cancelled for violation of terms and conditions of the pass shall not be eligible for grant of any pass in his name or in the name of any family member for the same vehicle within one year from the date of the cancellation order.
+
+## Provision 15
+
 15. Appeal.- (1) An appeal against the order of the Judicial Magistrate may be made to the Sessions Judge having jurisdiction, within 30 days from the date of the said order.
 (2) An appeal against cancellation of a pass may be made to the Additional Chief Secretary (Home) or the Principal Secretary (Home) to the State Government, as the case may be, within 15 days from the date of the cancellation order.
+
+## Provision 16
+
 16. Utilization of the proceeds of the fee and fines.-- (1) With effect from such date, as the State Government may, by notification in the Official Gazette, appoint, there shall be established for the purposes of this Act, a fund to be called “the Shimla Road Users and Pedestrians Amenities Fund”.
 (2) The fund shall be under the control of the State Government and there shall be credited thereto any sums of money as may be provided by the State Government for carrying out the purpose of this Act, and the balance to the credit of the fund shall not lapse at the end of the financial year.
 (3) The Home Department shall maintain proper accounts and other relevant records and prepare an annual statement of accounts in such manner as may be prescribed.
@@ -207,16 +251,40 @@ Provided that no such order of cancellation shall be passed without affording a 
 (v) carryout such other related activities as may be prescribed.
 (6) Proceeds of all fees and fines collected under this Act shall be credited to the Consolidated Fund of the State and shall be appropriated, if the State Legislature by law so provides, to the fund in such manner as may be prescribed, for being utilized exclusively for the purpose of the Act.
 (7) The fund shall be audited by the Examiner of the local audit Department.
+
+## Provision 17
+
 17. Power to amend Schedules. - The State Government may, from time to time, by notification in the Official Gazette, add to or delete from Schedule-I or Schedule-II any of the roads specified therein and thereupon the said Schedule shall stand amended accordingly.
+
+## Provision 18
+
 18. Powers to relax.- The State Government may, in the public interest, relax any of the provisions of this Act, for any class of persons or in respect of any road included in Schedules-I and II, for reasons to be recorded in writing, for a period not exceeding seven days at a time:
 Provided that no such relaxation shall be made in respect of the Core Mall Road.
+
+## Provision 19
+
 19. Bar of jurisdiction.- No civil court shall have any jurisdiction or power to entertain or decide questions relating to matters falling under this Act.
+
+## Provision 20
+
 20. Removal of difficulties.- If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act as appear to it to be necessary or expedient for removing the difficulty:
 Provided that no such order shall be made after the expiry of one year of the coming into force of this Act.
+
+## Provision 21
+
 21. Power to make rules.- (1) The State Government may, by notification, make rules consistent with this Act for carrying out the provisions of this Act.
 (2) Every rule made under this Act shall be laid, as soon as may be after it is made, before the Legislative Assembly while it is in session, for a total period of not less than ten days which may be comprised in one session or in two or more successive sessions and if before expiry of the sessions in which it is so laid or the sessions aforesaid, the Assembly makes any modification in the rule or decides that the rule should not be made, the rule shall, thereafter, have effect only in such modified form or be of no effect, as the case may be, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 22
+
 22. Application of other laws not barred.-The provisions of this Act shall be in addition to and not in derogation of, the provisions of any other laws for the time being in force.
+
+## Provision 23
+
 23. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against any officer of the State Government for anything which is in good faith done or intended to be done under this Act or the rules made thereunder.
+
+## Provision 24
+
 24. Repeal and savings.- (1) The policy guidelines to regulate traffic on sealed and restricted roads issued vide Home Department endorsement number Home-C(E)-2-1/2000, dated the 20th December, 2003 and any other guidelines, notifications or orders issued in this behalf, from time to time, are hereby repealed.
 (2) Notwithstanding such repeal, any action taken or anything done under the policy guidelines, notifications or orders so repealed, shall be deemed to have been done or taken under the corresponding provisions of this Act.
 SCHEDULE-I (See sections 2 and 3)

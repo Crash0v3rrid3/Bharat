@@ -111,10 +111,6 @@ Provided that if at any time the Tribunal consists of only two mem-bers, the dec
 Provided that the regulations so made shall be published in the Offi-cial Gazette.
 (9) All persons appointed under this section shall be deemed to be a public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 5
 
 5. Compulsory registration.—(1) No dealer shall carry on business in taxable goods unless he has been registered and possesses a certificate of registration.
@@ -308,10 +304,6 @@ Provided that the Commissioner may set off such sum against other dues from the 
 (a) In cases where the tax assessed has been reduced on appeal or revision, etc.from the date the order of the appel-late or revisional authority;
 (b) in other cases on the date an application for refund is made by the party claiming the refund.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-
 ## Provision 28
 
 28. Remission.—The State Government may, by rules, provide that in such circumstances and subject to such conditions as may be specified, a draw back, set off, or refund of the whole or any part of the tax paid in respect of any purchase of rew materials under this Act for use by any dealer in the manufacture of goods in Tripura for sale, be granted to such dealer.
@@ -389,6 +381,9 @@ Provided that no residential accommodation (not being a place of busi-ness-cum-r
 (2) enquire any person whom he has reason to believe to be a trus-tee, guardian, manager or agent to furnish him with a statement of the names of the persons with their addresses for or of whom he is a trustee, guardian, manager or agent;
 (3) require any person whom he has reason to believe to have obtained taxable goods from outside the State to furnish him with a state-ment of the names of persons with their address from whom he has obtained the goods and of the names and prices of the goods obtained; 29
 (4) require any person whom he has reason to believe to have despatched taxable goods to any place outside the State to furnish him with a statement of the names of persons with their addresses to whom he has des-patched the goods and of the names and prices of the goods despatched.
+
+## Provision 36A
+
 36A. Maintenance of Accounts by Carries.-Notwithstanding anything contained in any other Act, any transporter, carrier of transporting agent operating its transport business in Tripura, shall maintain proper account of goods transported to or outside Tripura through it in the manner prescribed and shall on demand by the Commissioner be liable to furnish in the prescribed manner such information as the Commissioner may require relating to the transportation of such goods and shall also be bound to produce books of accounts for inspection and examination by the Commissioner.
 
 ## Provision 37
@@ -407,6 +402,9 @@ Provided that no residential accommodation (not being a place of busi-ness-cum-r
 (3) The Officer-in-charge of the check-post or barrier for the pur-pose of satisfying himself that the provisions of sub-section (2) are not being contravened, and subject to such restrictions as may be prescribed, intercept, detain and search any vehicle or boat which may be suspected of being used for contravening such provisions.
 (4) The Officer-in-charge of the check post or barrier or any other Officer, who may be authorised by the State Government in this behalf may, for the purpose of verifying whether taxable goods are being transported in contravention of the provision of sub-section (2) of section 38 and subject to such restrictions as may be prescribed seize any taxable goods which, he has reason to belive, are being transported in contravention of the provisions of sub-section (2) together with any container or other materials for the pack-ing of taxable goods.
 (5) When any taxable goods are seized under sub-section (4). The Officer-in-charge of the check-post or barrier or any other officer referred to in that sub-section shall, as soon as may be, report the same to the Commis-sioner for appropriate action.
+
+## Provision 38A
+
 38A. (1) Disposal of seized goods.--The Commissioner may, subject to the provisions of section 32, dispose of by public auction any taxable goods seized under sub-section (2) of section 37 or under sub-section (4) of section 38, in such manner as may be prescribed, and so much of the sale proceeds
 1. Inserted by The Tripura Sales Tax (Second Amendment) Act, 1981, w. e. f. 4.5.1981.
 2. Inserted by The Tripura Sales Tax ( Third Amendment) Act, 1984, w. e. f. 12.7.1984.
@@ -426,10 +424,6 @@ Provided that no residential accommodation (not being a place of busi-ness-cum-r
 (2) compelling the production of documents;
 (3) issuing Commissioner for the examination of witnesses; and such procedings before the Tribunal or the Commissioner shall be deemed to be a
 1. Inserted by The Tripura Sales Tax (Second Amendment) Act, 1996, w. e. f. 31.3.1996. 32 "judicial proceedings" within the meaning of section 193 and 228 and for the purposes of section 196 of the Indian Penal Code, 1860 ( Act XLV of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 41
 
@@ -607,6 +601,9 @@ GOODS IN RESPECT OF WHICH TAX IS LEVIABLE UNDER SUB-SECTION (1) OF SECTION 3. Sl
 89. VCP, video cassette recorder, video cassette, tapes and parts and ac-cessories thereof, tape deck, audio cassettes, audio cassette recorder, player, changer, producer, video game equipments and articles 15%
 90. Noodles, vermicelli, spaghetti and soyabean products, cornflakes, laggagne, potato chips sold in packed form. 8%
 91. Soft drink powder, tablets, crystals or concentrate in liquid form which non alcoholic beverages are prepared. 12%
+
+## Provision 92
+
 92. Computer, computer games, component parts and accessories thereof and computer consumables, computer softwares including peripheral wquipments (e.g.- u.p.s. system etc. 4% 93 Liquor (both India made foreign liquor and country liquor) 20% ~~~~***~~~~ LIST OF AMENDMENTS.
 1. The Tripura Sales Tax (Amendment) Act, 1978, w. e. f. 11.8.1978.
 2. The Tripura Sales Tax (Second Amendment) Act, 1981, w. e. f. 4.5.1981.
@@ -618,8 +615,4 @@ GOODS IN RESPECT OF WHICH TAX IS LEVIABLE UNDER SUB-SECTION (1) OF SECTION 3. Sl
 8. The Tripura Sales Tax (Eighth Amendment) Act, 2000, w. e. f. 27.2.2000.
 9. The Tripura Sales Tax (Ninth Amendment) Act, 2000, w. e. f. 27.7.2000.
 10. The Tripura Sales Tax (Tenth Amendment) Act, 2001, w. e. f. 31.8.2001.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

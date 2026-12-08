@@ -85,10 +85,6 @@ PART IV Miscellaneous
 (2) The High Court may, likewise, withdraw the jurisdiction from the District Judge, *Senior Civil Judge or *Junior Civil Judge so invested.
 25. Seal of Court - Every Court under this Act shall use a seal of such form and dimensions as may, from time to time, be specified by an order of the High Court with the approval of the Government.
 
-**Citation candidates**
-
-- [[Provisions/andhra-pradesh/1974-andhra-pradesh-the-andhra-pradesh-districts-formation-act-cedbb5eb4d-2e17178f0fa6#Provision 3]]
-
 ## Provision 26
 
 26. Law to be administered by courts in deciding questions regarding succession, inheritance, marriage, etc – Where, in any suit or proceeding, it is necessary for any court under this Act to decide any question regarding succession, inheritance, marriage or any religious usage or institution-
@@ -117,8 +113,4 @@ Provided that where an Additional District Judge or a District Judge of a neighb
 34. Repeals and savings - (1) The Andhra Pradesh (Andhra Area) Civil Courts Act, 1873 (Central Act III of 1873), the Andhra Pradesh (Telangana Area) Civil Courts Act, 1954 (Act XXXVI of 1954) and section 17 of the Andhra Pradesh (Telangana Area) Small Causes Courts Act, 1330 (Act VI of 1330F) Fasli are hereby repealed.
 (2) The provisions of sections 8 and 18 of the Andhra Pradesh General Clauses Act, 1891(Act 1 of 1891) shall apply upon such repeal.
 35. Validation of proceedings taken before the commencement of this Act - All proceedings taken or orders judgments and decrees passed by any court before the date of the commencement of this Act shall be deemed always to have been validly taken or passed in accordance with law.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 4]]
 

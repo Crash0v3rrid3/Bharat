@@ -64,10 +64,6 @@ Provided that–
 CHAPTER - II
 ORGANISATION, SUPERINTENDENCE AND CONTROL OF POLICE
 
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 4]]
-
 ## Provision 4
 
 4. Creation of Police Commissionerate:– The Government may, by notification, create a Police Commissionerate for any area comprising the territorial area of anyone or more Corporations constituted under the Orissa Municipal Corporation Ordinance, 2003 and may Orissa Act include any other contiguous area as may be specified in the notification.
@@ -75,10 +71,6 @@ ORGANISATION, SUPERINTENDENCE AND CONTROL OF POLICE
 ## Provision 5
 
 5. Constitution of Commissionerate:– A Commissionerate created under Section 4 shall consist of such number of police personnel of the Orissa Police Force constituted under Section 2 of the Police Act, 1861 in the several ranks and have such organisation and 5 of 1861. functions and duties as the Government may, by general or special order published in the Gazette, determine.
-
-**Citation candidates**
-
-- [[Provisions/central/1861-the-police-act-bb4ff1d302-35b57c241a45#Provision 2]]
 
 ## Provision 6
 
@@ -458,10 +450,6 @@ Explanation:– A person, who during a period within one year immediately preced
 (ii) the Drugs and Cosmetics Act, 23 of 1940; or
 (h) on three or more occasions of an offence under Section 92 or 94 of this Act, the Commissioner may if he has reason to believe that such person is likely again to engage himself in the commission of any of the offences referred to in this Section, by order in writing, direct such person to remove himself beyond the limits of the area of the Commissionerate or any part thereof, by such route and within such time as the Commissioner may specify and not to enter or return to the said area of Commissionerate or any part thereof, as the case may be, from which he was directed to remove himself.
 
-**Citation candidates**
-
-- [[Statutes/central/1959-the-arms-act-b629434678-21d48197bfec]]
-
 ## Provision 48
 
 48. Period of operation of orders under Sections 45 to 47:– Any direction made under Section 45, Section 46 or Section 47 not to enter the area of the Commissionerate or any part thereof, shall be for such period as may be specified therein, and shall in no case exceed a period of two years from the date on which it was made.
@@ -516,10 +504,6 @@ Provided that the order appealed against shall remain in force pending the dispo
 55. Resistance to the taking of measure ments, etc.:– (1) If any person as aforesaid required to allow his measurements or photographs to be taken resists or refuses to allow the taking of such measurements or photographs, it shall be lawful to use all necessary means to secure the taking thereof.
 (2) Resistance to or refusal to allow the taking of measurements or photographs under this Act shall be deemed to be an offence under Section 186 of the Indian Penal Code, 1860.
 (3) Where an order under Section 45, Section 46 or Section 47 is set aside in appeal, all measurements and photographs (including negatives) taken under this Section shall be destroyed or made over to the person against whom such order is made.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 56
 
@@ -725,17 +709,9 @@ OFFENCES AND PUNISHMENTS
 (i) he forthwith gives information to the Commissioner or at a police station of such possession or offers and takes all reasonable means to ascertain and to give information as aforesaid of the name and address of the person from whom the possession or offer was received; or
 (ii) the property, being an article of common wearing apparel or otherwise, is incapable of identification from the written or printed information given and has been in no way concealed after the receipt of such information, on conviction, be punished with fine which may extend to five hundred rupees in respect of each such article of property so in his possession or offered to him.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 92
 
 92. Melting, etc. of property referred to in Section 91:– Whoever having received such information as is referred to in Section 91 alters, melts, defaces or puts away or causes or suffers to be altered, melted, defaced or put away, without the previous permission of the police, any such property as is referred to in that Section shall, on proof that the same was stolen property. within the meaning of Section 410 of the Indian Penal Code, 1860 or property in respect of which any offence punishable under of 1860. Section 417, Section 418, Section 419 or Section 420 of the said Code has been committed, be punished with imprisonment for a term which may extend to three years or with fine, or with both.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 93
 
@@ -749,10 +725,6 @@ OFFENCES AND PUNISHMENTS
 
 95. Cheating at games and gambling in street:– (1) Whoever by any fraud or unlawful device or malpractice in playing at or with cards, dice or other game or in taking part in the stakes or wagers, or gambling in betting on the sides or hands of the players, or in wagering on the event of any game, sports, pastime or exercise, wins from any other person, for himself or any other or others any sum of money or valuable thing, shall be deemed to have committed the offence of cheating within the meaning of Section 415 of the Indian Penal Code, 1860 and be liable to punishment, accordingly.
 (2) Whoever assembles with others, or joins any assembly in a street assembled for the purpose of gambling or wagering, shall, on conviction, be punished with fine, which may extend to five hundred rupees.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 96
 
@@ -919,10 +891,6 @@ Provided that with the sanction of Government or under any rule made by the Gove
 (a) any order or direction issued with apparent authority by the Government or by a person empowered in that behalf under this Act; or
 (b) any rule or regulation made under this Act.
 Explanation:– In this section, the expression “public servant” has the meaning assigned to it in Section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 124
 

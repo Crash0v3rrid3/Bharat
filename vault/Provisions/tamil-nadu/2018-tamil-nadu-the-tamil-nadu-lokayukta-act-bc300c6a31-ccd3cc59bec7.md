@@ -146,10 +146,6 @@ Provided that in the case of offi cers and employees referred to in clauses (c) 
 (3) The Lokayukta may inquire into any act or conduct of any person other than those referred to in sub-section (1), if such person is involved in the act of abetting, bribe giving or bribe taking or conspiracy relating to any allegation of corruption under the Prevention of Corruption Act, 1988 against a person referred to in sub-section (1):
 Provided that no action under this section shall be taken in case of a person serving in connection with the affairs of the Union, without the consent of the Central Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 13
 
 13. Matters not subject to inquiry.—(1) Except as hereinafter provided, the Lokayukta shall not conduct any inquiry under this Act, in the case of a complaint in respect of any action, if such action relates to any matter as follows:—
@@ -347,10 +343,6 @@ Provided that nothing contained in this sub-section shall render any such person
 (2) Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a Society or Association of persons or Trust (whether registered or not) and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any Director, Manager, Secretary or other offi cer of such Society or Association of persons or Trust, such Director, Manager, Secretary or other offi cer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
 CHAPTER - XI. MISCELLANEOUS.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 37
 
 37. Protection of action taken in good faith by any public servant.—No suit, prosecution or other legal proceedings under this Act shall lie against any public servant, in respect of anything which is done in good faith or intended to be done in the discharge of his offi cial functions or in exercise of his powers.
@@ -361,10 +353,6 @@ CHAPTER - XI. MISCELLANEOUS.
 TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY
 39. The Chairperson, Members, offi cers and other employees of the Lokayukta shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 40. The Lokayukta shall not inquire into any complaint, if the complaint is not made within a period of four years from the date on which the offence mentioned in such complaint is alleged to have been committed.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 41
 

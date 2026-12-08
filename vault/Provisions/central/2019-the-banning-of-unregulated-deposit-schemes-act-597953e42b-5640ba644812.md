@@ -85,14 +85,6 @@ STATE AMENDMENT Union Territory of Jammu and Kashmir Section 2.—In clause (1),
 CHAPTER II
 BANNING OF UNREGULATED DEPOSIT SCHEMES
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29B]]
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 3]]
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Banning of Unregulated Deposit Schemes. — On and from the date of commencement of this Act,—
@@ -293,11 +285,6 @@ INVESTIGATION, SEARCH AND SEIZURE
 (2) The reference made by the Competent Authority under sub-section (1) shall be deemed to be with the consent of the State Government under section 6 of the Delhi Special Police Establishment Act, 1946 (25 of 1946).
 (3) On the receipt of the reference under sub-section (1), the Central Government may transfer the investigation of the offence to the Central Bureau of Investigation under section 5 of the Delhi Special Police Establishment Act, 1946 (25 of 1946).
 
-**Citation candidates**
-
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 5]]
-- [[Provisions/central/1946-the-delhi-special-police-establishment-act-5b717213fc-aab1734cb228#Provision 6]]
-
 ## Provision 31
 
 31. Power to enter, search and seize without warrant. — (1) Whenever any police officer, not below the rank of an officer in-charge of a police station, has reason to believe that anything necessary for the purpose of an investigation into any offence under this Act may be found in any place within the limits of the police station of which he is in-charge, or to which he is attached, such officer may, with the written authorisation of an officer not below the rank of Superintendent of Police, and after recording in writing so far as possible, the thing for which the search is to be made and subject to the rules made in this behalf, authorise any officer subordinate to him,—
@@ -438,11 +425,4 @@ Provided further that only property, bank account or accounts or any transaction
 PART III AMENDMENT TO THE MULTI-STATE CO-OPERATIVE SOCIETIES ACT, 2002 Amendment of section 67 of Act 39 of 2002. —In the Multi-State Co-operative Societies Act, 2002, in section 67, in sub-section (1),—
 (a) after the words “receive deposits”, the words “from its voting members” shall be inserted;
 (b) the following Explanation shall be inserted, namely:— “Explanation.—For the removal of doubts, it is hereby clarified that a multi-State co-operative society shall not be entitled to receive deposits from persons other than voting members.”.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 220]]
-- [[Provisions/central/1978-the-prize-chits-and-money-circulation-schemes-banning-act-0cb00d0b4c-be0877a20c39#Provision 11]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 11AA]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 406]]
 

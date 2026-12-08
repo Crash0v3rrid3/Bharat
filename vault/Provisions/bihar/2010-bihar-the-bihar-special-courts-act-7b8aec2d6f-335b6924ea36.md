@@ -42,10 +42,6 @@ ESTABLISHMENT OF SPECIAL COURTS
 5. Declaration of cases to Be dealt with under This Act.— (1) If the State Government is of the opinion that there is prima-facie evidence of the commission of an offence alleged to have been committed by a person, who has held or is holding public and is or has been public servant within the meaning of section 2(c) of the Prevention of Corruption Act, 1988 in the State of Bihar, the State Government shall make a declaration to that effect in every case in which it is of the aforesaid opinion.
 (2) Such declaration shall not be called in question in any Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-
 ## Provision 6
 
 6. Effect of declaration.—(1) On such declaration being made, notwithstanding anything in the Code or any other law for the time being in force, any prosecution in respect of the offence shall be instituted only in a Special Court.

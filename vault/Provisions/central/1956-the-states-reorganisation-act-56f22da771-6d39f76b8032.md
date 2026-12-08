@@ -206,10 +206,6 @@ Provided that in any such case as is referred to in clause (c), the initial allo
 (b) any liability in respect of expenses incurred in or in connection with any such proceedings.
 (3) This section shall have effect subject to the other provisions of this Part relating to the apportionment of liabilities in respect of loans, guarantees and other financial obligations; and bank balances and securities shall notwithstanding that they partake of the nature of contractual rights, be dealt with under those provisions.
 
-**Citation candidates**
-
-- [[Provisions/central/1944-the-public-debt-act-e1de4975c6-d01197795223#Provision 2]]
-
 ## Provision 88
 
 88. Liability in respect of actionable wrong.―Where, immediately before the appointed day, an existing State is subject to any liability in respect of an actionable wrong other than breach of contract, that liability shall—

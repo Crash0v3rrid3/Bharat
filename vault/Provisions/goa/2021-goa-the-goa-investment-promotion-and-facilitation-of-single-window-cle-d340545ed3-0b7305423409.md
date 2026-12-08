@@ -456,10 +456,6 @@ Provided that the Municipal Corporation, Municipalities and the Village Panchaya
 
 55. Members, officers and employees of the Board or the Sub-Committee, constituted under this Act to be public servants.— All the members of the Board and Sub-Committee constituted under this Act and all officers and other employees of the Board or the Sub-Committee when acting or purporting to be acting in pursuance of any provisions of this Act or the rules and regulations made or orders or directions issued thereunder shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 56
 
 56. Bar of jurisdiction of courts.— No Court shall entertain any suit, application or other proceeding in respect of anything done, action taken, or order or direction issued by the Government or the Board or the Sub-Committee or any officer in pursuance of any power conferred by or in relation to their functions under this Act.

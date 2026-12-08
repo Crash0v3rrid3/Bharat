@@ -339,10 +339,6 @@ Provided that no such order shall be made after the expiry of the period of two 
 27. Validation.— (1) Notwithstanding anything contained in clause (v) of sub-section (2) of section 3 of the Environment (Protection) Act, 1986 (29 of 1986) or clause (d) of sub-rule (3) of rule 5 of the Environment (Protection) Rules, 1986, in the Coastal Regulation Zone Notification or the Island Coastal Regulation Zone Notification issued by the Government of India in the Ministry of Environment, Forest and Climate Change, in exercise of the powers conferred under the said Environment (Protection) Act, in the paragraph dealing with prohibited activities, after the last sub-paragraph, the following proviso shall be inserted and shall always be deemed to have been inserted with effect from the 19th day of February, 1991, namely:— “Provided that nothing contained in this paragraph shall apply to coastal aquaculture.”
 (2) The said notification shall have and shall be deemed always to have effect for all purposes as if the foregoing provisions of this section had been in force at all material times and accordingly notwithstanding anything contained in any judgment, decree or order of any court, tribunal or other authority, no coastal aquaculture carried on or undertaken or purporting to have been carried on or undertaken shall deemed to be in contravention of the said notification and shall be deemed to be and to have always been for all purposes in accordance with law, as if the foregoing provisions of this section had been in force at all material times and notwithstanding anything as aforesaid and without prejudice to the generality of the foregoing provisions, no suit or other proceeding shall be maintained or continued in any court for the enforcement of any direction given by any court of any decree or order directing the removal or closure of any coastal aquaculture *** activity or demolition of any structure connected thereunder which would not have been so required to be removed, closed or demolished if the foregoing provisions of this section had been in force at all material times.
 
-**Citation candidates**
-
-- [[Statutes/central/1986-environment-protection-rules-1986-0ce2d0b438-3d31c1596bfa]]
-
 ## Provision 28
 
 28. Validation of certain provisions and amendments retrospectively.—(1) Where a coastal aquaculture and activities connected therewith has been granted registration under this Act, then, notwithstanding anything contained in clause (v) of sub-section (2) of section 3 of the Environment (Protection) Act, 1986 (29 of 1986), or clause (d) of sub-rule (3) of rule 5 of the Environment (Protection) Rules, 1986 or in any other law for the time being in force:—
@@ -353,8 +349,4 @@ Provided that no such order shall be made after the expiry of the period of two 
 (i) notwithstanding anything contained in any judgment, decree or order of any court, tribunal or other authority, any action taken or anything done or purported to have been taken or done in accordance with the said provisions shall be deemed to be, and always to have been, for all purposes, as validly and effectively taken or done as if the said provisions had been in force at all material times;
 (ii) no suit or other proceeding shall be instituted, maintained or continued in any court for any action taken or anything done or omitted to be done in accordance with the said provisions; and
 (iii) no enforcement shall be made by any court of any decree or order or direction relating to removal or closure of any coastal aquaculture activity or demolition of any structure connected therewith or relating to any action taken or done or omitted to be done in accordance with the said provisions as if the provisions of sub-section (1), and the amendments made in sub-section (8) of section 13 had been in force at all material times.
-
-**Citation candidates**
-
-- [[Statutes/central/1986-environment-protection-rules-1986-0ce2d0b438-3d31c1596bfa]]
 

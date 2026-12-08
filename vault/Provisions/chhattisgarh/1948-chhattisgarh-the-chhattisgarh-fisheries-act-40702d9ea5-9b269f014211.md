@@ -19,10 +19,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 9. Officers Ito be deemed gublic servants.—All persons empowered to exercise powers and per forms duties under this Act shall be deemed to be public ser vants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 10
 
 10. Indemnity.—No suit, prosecution or 'other legal proceeding shall, lie against any person for anything which is in good faith~ done

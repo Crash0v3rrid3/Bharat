@@ -11,6 +11,21 @@ Original: [[Statutes/odisha/1981-odisha-the-odisha-industrial-infrastructure-dev
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 34
+
+34. Acquisition of unutilised. Surplus Uandsvinrifidustrial~ 's~ee:asn db ~rallotmem.i': ! to other Industrial. . power of the Corporation in case of certain defaults. by omcr of land in , I. - I, -'.,,,
+38. Penally for construction of use of lard and buildinge contrary to terms of holding.,,
+40. Power of entrg
+41. Officers of the Corporation may be v~ntq%~yi$~pherp owerr
+42. Overriding powers of,G overnment to iasue directions.,to, 1-1 aathorit(c~.
+43. Restriction of lcase permission in adjoining art&,-* c e d n ms$,., r , Executive Committee.!,. I
+46. Public notices how to be made known.,,,,,* - l, t l JcmL~r,!:!>,J,, . Notices. ctc. to fix, r I ea so nable timw b ',*-
+48. Fomisbing of returns, etc. . ~ransfero f existing areas and estates to fie Corporation . Withdrawal of area or estate or part thereof xiii . Default in performince of duty . Dissolution of Corporation . Authority for prosecution
+54. Composition of offences by board . Offences by companies . Penalty for obsltaotion
+57. Recovery of dues . Powor to make rules . Rejection of action taken in good fdth . Director, Officers a d staff of Corporation to be publio sertrante . EHst of provision inconsistent with othas lam ORISSA AC'r OF - *%HE ORlSSA D ~ S T I U A LIN FRASTRUCTURE DEVELOPMENT CORPORATIONACT, ' Received rhc, assent of he Presid~nt on rite 5th Ja~~sar1y 8I, firs
+WHEREAS it is expedient to make special provision for securing the orderly cdablisbment of industrie: in industrial itreas aud industrill estates in thc State of Orissa and to mist generaly in rhc organisalion thereof, and for rhat pur pose to establish an Industrial Infrastructure Development Corporation, and for purposee mnnccted with the matters aforesaid. It i s hereby cnactcd' by' tlrc Lc~islaturc'-otfh- c State of Orissa in thc Thirty first Year of the Republic,af India, as folIows:-
+PRELIMINARY
+
 ## Provision 1
 
 1. SahtsoPrt t rtl Cam,, mmt.—( I ) ThisAct may bc called thc Orissa Industrial Inirastructurc Develop-ment Corporalion Act,,. ( ) It oxtends to thc wholc of l,ic Stale of Orissa; . In this Act, unless thc context oti\erwisc requires: -

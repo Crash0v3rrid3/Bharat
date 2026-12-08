@@ -127,10 +127,6 @@ Provided that, when the emoluments consisted in whole or in part of the profits 
 (d) in the case of minerals, the amount of compensation shall be equivalent to the average of the annual income received by the alienee in respect of minerals during the three years immediately preceding the appointed day.
 Explanation.— For the purpose of this section the market value means the value as estimated in accordance with the provisions of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894), in so far as the said provisions may be applicable.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 16
 
 16. Method for awarding compensation to alienee.— (1) Any alienee entitled to compensation under sections 13, 14 or 15 shall, within the prescribed period, apply to the Collector for determining the amount of compensation payable to him under the said section.
@@ -142,18 +138,10 @@ Explanation.— For the purpose of this section the market value means the value
 (2) The application under sub-section (1) shall be made to the Collector within the prescribed period and in the prescribed form. The Collector shall, after holding an inquiry in the manner laid down, for the holding of a formal inquiry under the Code, make an award determining the amount of compensation in the manner and according to the method provided for in sub-section (1) of section 23 and section 24 of the Land Acquisition Act, 1894 (I of 1894).
 (3) Nothing in this section shall entitle any person to compensation on the ground that any alienated land which was wholly or partially exempt from the payment of land revenue has been under the provisions of this Act made subject to the payment of full assessment in accordance with the provisions of the Code.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 18
 
 18. Provision of Land Acquisition Act applicable to the term of award and previous approval required in certain cases.— (1) Every award under section 16 or 17 shall be in the form prescribed in section 26 of the Land Acquisition Act, 1894 (I of 1894) and the provisions of that Act shall, so far as may be, apply to the making of such award.
 (2) Where the officer making an award under this Act is Collector, but not a Collector appointed under the Code, and the amount of such award exceeds five thousand rupees, then the award shall not be made without obtaining the previous approval of the Collector appointed under the Code.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 19
 

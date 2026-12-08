@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE NATIONAL HIGHWAYS AUTHORITY OF INDIA
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-national-highways-act-ffa8572f82-97ecba4dbfb1#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of the Authority.—(1) With effect from such date as the Central Government may, by notification in the Official Gazette, appoint in this behalf, there shall be constituted for the purposes of this Act an Authority to be called the National Highways Authority of India.
@@ -138,10 +134,6 @@ FUNCTIONS OF THE AUTHORITY
 (b) authorising any person to institute any proceeding in respect of a duty or liability to which the Authority or its officers or other employees would not otherwise be subject under this Act.
 CHAPTER V
 FINANCE, ACCOUNTS AND AUDIT
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-national-highways-act-ffa8572f82-97ecba4dbfb1#Provision 7]]
 
 ## Provision 17
 

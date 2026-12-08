@@ -11,6 +11,12 @@ Original: [[Statutes/bihar/1977-bihar-the-bihar-industrial-establishments-nation
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. - (1) This Act may be called the Bihar Industrial Establishment (National and Festival Holidays and Casual Leave) Act, 1976.
+(2) It shall extend to the whole of the State of Bihar.
+(3) It shall come into force from such date as the State Government may appoint by a notification in the Official Gazette.
+
 ## Provision 2
 
 2. Definitions. – In this Act, unless there is anything repugnant in the subject or context –
@@ -34,10 +40,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) Any travelling allowance or the value of any travelling concession;
 (v) Any sum paid to the employee for defraying special expenses incurred on him due to the nature of his employment; or
 (vi) Any gratuity payable on the termination of employment.
-
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 3
 

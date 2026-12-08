@@ -22,11 +22,6 @@ CHAPTER III. Gram Panchayat.
 11. Establishment, constitution and incorporation of G1·a,m Panchayat.
 12. Term of office of members, Adhya.ksha and Upadhyal;;sha.
 
-## Provision 1
-
-1. hort title, xtent and ommenoo,. ent. \,Vest Ben. Act KXXIII of l951. 3en. Aot KV of l932. Cooch 3eb11r Act:v of 1903. Cooch 3ebur Act 'II of 1944. Vest Bon. et XVIII £ 1955. I of 192d.—(1) This Act may be called the West Bengal Panchayat Act, 1956.
-(2) It extends to the who-le o£ West Bengal, except the areas to which the provisions of the Calcutta Municipal.Act, 1951, the Bengal Municipal Act, 1932, the Cooch Behar Town Committee Act, 1903, the Cooch Behar Municipal.A.ct, 1944, the Chanclernagore Municipal.A.ct, 1955, and the Cantonments ct, 1924, or any parts or moclifications thereof apply or may hereafter be applied. (J) This section shall come into force at once; the remaining sections shall come into force on such elate or daies and in such area or areas as the State Government may, by notification, appoint ancl different dates may be appointed for different sections and for different areas.
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise reqmres,-
@@ -352,12 +347,6 @@ Provided that where an endowment or trust is rnar1e in farour of two or more Gra
 (2) Subject to such rules and such maximum rates or cales as may be JJrescribed by the State Government, an nchal Panchaat may levy the following fees and 1·ates:-
 (a) fees on the registration of vehicles; fees on plaints petitions ancl other processes in suits and cases instituted before the Naya
 (c) a fee for providing sanitary arrangements at places rPhe West Bengal Panchayat Act, 1956. {Part
-1. -G/iapter FlI !.-Finance and Ta.ation. 8ection.s -BO.)
-(d) a water rae, where arrangement for tle supply of water is made by the Gram lanchayat within its juris<lic..:tiou; liohtino rate where arranoemet for liohtino f pnblie Rtreets and places is made by the G-ram Panchayat within its jurisdiction;
-(f) a consen-aucy rale, where arrangement for clearing private latrines, urinals and cess-pools is made by the Gmm Panchayat witl1in its jurisdiction. (.J) The State Government may, by notification, exempt any class of pruperties or classes of properties specified in the notification from the ta.xes, rates or fees leviable under this section.
-(4) Any person who, in the opinion of the Anchal Panchayat, is too poor to pay one anna a month, shall be altogether exempted from payment of any tux, rate or fee under this A.ct. •. > The accounts of every Anclzal Pancha.yat and every GMm 1 anclwvat shall be audited annually or at shorter intena1s, by sul'h agency and in such manner as may be prescribed.
-59. (I) Ersery Gram Panchayat shall, at such time and in such manner as may be prescribed, prepare in each year a budget of 1ts estimated receipts and disbursements for the followmg year nnd after the Gram Sabha has considered it, as provided in section 9 submit it with such modification, if ay, as it may consider necessary to make, to the prescribed autlwnty for sanction through the Anchal Panchayat concerned, and the A.nclwl Panchayat shall forward the same to. the prescribed authority with such observations as it may tlnnk fit to make, and thereupon the presci-ibed author1t_y as shall pass the budget with such modifications, if any, 1t may think fit to make, and the Gram. Panchayat shall abide by the budget as passed by the prescribed authority.
-(2) ':L1he Gram. Panchayat may prepare in each year a supplementary estimate providing for any modificati_on of its budget and may submit it to the prescribed athorty for sanction in the manner indicated in the foregoing sub-sect1o.
 
 ## Provision 60
 

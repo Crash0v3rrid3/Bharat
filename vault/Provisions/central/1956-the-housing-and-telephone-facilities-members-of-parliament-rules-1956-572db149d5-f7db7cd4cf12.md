@@ -43,6 +43,9 @@ Explanation.- For the purpose of this sub-rule, the “broadband internet facili
 (4) The trunk calls bills of the members may be adjusted within the monetary equivalent of the ceiling of one lakh and fifty thousand local calls per annum as aforesaid. b{(4A) Where a member does not utilise the free telephone calls available to him on the three telephones provided under sub-rule (1), sub-rule (3) and sub-rule (5) of rule 4, in any year beginning on or after the 1st day of April, 2002, the balance unutilised telephone calls shall be carried forward to the subsequent years till his seat becomes vacant.}
 (5) Excess telephone calls made, over and above the pooled total of one lakh fifty thousand free local calls per annum in respect of the three telephones installed under sub-rule
 (1), sub-rule (3) and sub-rule (5) of rule 4, may be adjusted against the one lakh fifty thousand free local calls allowed on the three telephones for the next year. bb* * * * * * * * * * * * c{(7) A member is liable to make payment in respect of charges of local calls made in excess of total local calls available to him under sub-rule (1), sub-rule (3) and sub-rule (5) of rule 4.}
+
+## Provision 4B
+
 4B. Retention of Telephone by Family in case of Death of Members.--Where a Member dies during the term of his office, his family shall, for a period not exceeding two months from the death of the Member, be entitled to retain the telephone and avail of such facilities as were available to the said Member immediately before his death under the provisions of rules 4 and 4-A.
 
 ## Provision 5

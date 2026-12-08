@@ -11,10 +11,6 @@ Original: [[Statutes/haryana/1971-haryana-the-haryana-housing-board-act-06d6684f
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. hort Title.—These rules may be called the Housing Board, Haryana (Execution of Agreement) Rules, 1975.
-
 ## Provision 2
 
 2. efinitions.—In these rules, unless the context otherwise requires:-
@@ -95,10 +91,6 @@ SCHEDULE OF WORKS EXPENDITURE OF NEW SCHEME FOR THE YEAR 2008-2009(Rs. in lacs) 
 1. Panchkula Type-I 60 470.00 - 25.00 - - - - 470.00 - Scheme Sector-26(GHS) Type-II 96 930.00 25.00 - - - - 930.00 -HUDA
 2. Jagadhari EWS-I 188 470.00 - 100.00 - - - - 470.00 - -Do-Sector-17 EWS-II 344 700.00 100.00 - - - - 700.00 -
 3. Panipat Sector-18 Type-I 160 1600.00 - 25.00 - - - - 1600.00 - -Do-Type-II 130 910.00 25.00 - - - - 910.00 -Type-III 50 250.00 25.00 - - - - 250.00 -
-
-## Provision 10
-
-10. able.—Gurgaon, Deluxe 1 20.00 - 15.00 - - - - 20.00 15.00 Land avai Sector-31-32 HIG 8 80.00 60.00 - - - - 80.00 60.00 eated with pdfFactory trial version www.pdffactory.com 1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
 ## Provision 11
 

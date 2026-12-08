@@ -126,10 +126,6 @@ CHAPTER III. POWERS, DUTIES AND FUNCTIONS OF THE BOARD.
 (e) (i) to tender advice to the local authorities in respect of preparation of their budget estimates; and
 (ii) to make report to the State Government of its observations in relation to the budget estimates of local authorities generally or in relation to budget estimates of any local authority in particular;
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1964-gujarat-the-gujarat-municipalities-act-bba3ccf320-4a725f823bf4#Provision 82]]
-
 ## Provision 15
 
 15. Powers of the Board.—(1) The Board shall have power to call for any return, statement of accounts, report, statistics or other information from any local authority, other body or individual, which is required by it for the discharge and performance of its duties and functions under this Act, and such authority, body or individual shall be bound to furnish such information.

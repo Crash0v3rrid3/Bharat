@@ -112,7 +112,5 @@ MALAY MARUT BANERJEE, Secy. to the Govt. of West Bengal, Law Department.
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 5]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
 - [[Statutes/west-bengal/1994-west-bengal-the-west-bengal-sales-tax-act-f728c00423-6424095df9d0]]
 

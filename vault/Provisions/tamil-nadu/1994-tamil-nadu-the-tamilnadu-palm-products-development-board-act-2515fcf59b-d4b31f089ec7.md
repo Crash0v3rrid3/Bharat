@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) Chief Executive Officer to be appointed by the Government.
 (3) The Vice –President shall be elected from among the non-official members.
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1959-tamil-nadu-the-tamil-nadu-khadi-and-village-industries-board-act-83c76090af-a8e1b06be22e]]
-
 ## Provision 4
 
 4. Resignation of office by member.—Any non-official member may resign his office by giving notice in writing to the Government and on such resignation being notified by the Government in the Tamil Nadu Government Gazette, such member shall be deemed to have vacated his office

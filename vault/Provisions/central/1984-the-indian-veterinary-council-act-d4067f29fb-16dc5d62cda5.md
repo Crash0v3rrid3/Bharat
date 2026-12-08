@@ -516,10 +516,6 @@ DEGREES
 26. Orissa University of Agriculture and Bachelor of Veterinary Science and B. V. Sc. & A.H. Technology Animal Husbandry
 27. Osmania University Bachelor of Veterinary Science B. V. Sc. Bachelor of Veterinary Science and B. V. Sc. & A.H. Animal Husbandry
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 74
 
 74. Swamy Keshwanand Rajasthan Bachelor of Veterinary Science and B.V.Sc. & A.H. Agricultural University, Bikaner in respect Animal Husbandry (This qualification of— shall be a

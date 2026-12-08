@@ -32,6 +32,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (9) “ Unpaid accumulation” means all payments due to the employee but not made to them within a period of three years from the date they become due whether befoie or after the commencement cf this Act includ­ ing the wages, bonus or gratuity.
 (10) “ Wages” means wage.; as defined in section 2(A) of the Minimum Wages Act, 1918 (Act 11 ol 1948;;
 (11) “ Welfare Commissioner” means the Welfare Commissioner ap­ pointed under section 10;
+
+## Provision 3
+
 3. Welfare Fund.--II) There shall be constituted a Fund called the Assam Tea Plantations Employees Welfare Fund and notwithstanding anything contained in any other laws for the time being in force, the sums specified in sub section (2) shall be paid into the Fund.
 (2) The Fund shall consist of:...
 (a) all fines realised from the employees in the course of management of the plantation; . (b) all unpaid accumulations;

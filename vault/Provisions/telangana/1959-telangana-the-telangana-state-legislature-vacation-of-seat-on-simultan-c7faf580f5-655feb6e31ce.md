@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) where he is so chosen in a bye-election, on the date on which he is so chosen, and
 (b) where he is so chosen in a general election, on the date next preceeding the date the new Assembly is constituted under section 73 of the Representation of the People Act, 1951 (Central Act 43 of 1951).
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 73]]
-
 ## Provision 4
 
 4. Vacation of seat by a person who is chosen a member of both the Assembly and the Council.—(1) Any person who is chosen a member of both the Assembly and the Council and who has not taken his seat in either of the said Houses may, by notice in writing signed by him and delivered to the Speaker of the Assembly or the person authorised by him in that behalf and to the Chairman of the Council or the person authorised by him in that behalf, within fifteen days from the date, or the later of the dates on which he is so chosen, intimate in which of the Houses he wishes to serve, and thereupon, his seat in the other House shall become vacant.

@@ -68,10 +68,6 @@ Provided th1t in determining the amount of com· pemation whether in the case of
 (b) direct that the owner or occupier of the land shall not dispose of it or alter it without permission from the Government till the expiry of such period as may be specified in the order;
 (c) authorise any person to perform in respect of any land all or any of the functions referred to in sub-section (2) of section 4 of the Land Acquisition Act, 1894. ·. If any person contravenes any order made under this Act he shall be pur.ishable with imprison . nient for a term which may extend to one year or with fine which may extend to two thousand rupees or with both.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 17
 
 17. Saving.—Save as otherwise expressly provided in this Act decision or order made in exercise of any power conferred by or under this Act ~hall be called in question in any Court. f 18. (1) No suit, prosecution or other legal procee n ding shall lie a12ainst any person for anythin~ which I•S m• goo d,. f: a 1. t h d one or m. ten d e d to b e d one m • pursuance of this Act or any rule or any order made thereunder.

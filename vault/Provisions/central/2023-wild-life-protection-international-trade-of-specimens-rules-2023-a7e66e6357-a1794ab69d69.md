@@ -15,13 +15,22 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. –(1) These rules may be called the ‘Wild Life (Protection) International Trade of Specimens Rules, 2023’
 (2) They shall come into force on the date of their publication in the Official Gazette;
+
+## Provision 2
+
 2. Definition.- In these rules, unless the context otherwise requires,-
 (a) “Act” means the Wild Life (Protection) Act, 1972 (53 of 1972);
 (b) “Appendix” means Appendix specified under Schedule IV appended to the Act;
 (c) “Form” means form annexed to these rules;
 (2) The words and expressions used and not defined in these Rules but defined in the Act shall have the meanings respectively assigned to them in the Act.
+
+## Provision 3
+
 3. Application for trade of specimens.- (1) Every person engaging in trade of any specimen of species shall make an application electronically to the Management Authority in Form-I for permit or certificate for trade.
 (2) Every application made under sub-rule (1) shall be accompanied with a fees of one thousand rupees paid through electronic mode to the Management Authority.
+
+## Provision 4
+
 4. Procedure of export of specimen.- (1) Every application for export of any specimen of species shall be accompanied with-
 (a) a legal procurement certificate issued by an officer of the Forest Department not below the rank of Deputy Conservator of Forests having jurisdiction over the area in Form II;
 (b) a copy of licence issued under section 49 N;
@@ -37,6 +46,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) The Management Authority on being satisfied under sub-rule (4) shall grant an export permit or certificate of origin in case the specimen of the species listed in Appendix III of the Convention by Countries other than India in Form III:
 Provided that the export permit or certificate of origin in respect of a specimen of species shall not be granted for export to a country which has not adopted the convention.
 (6) Every permit or certificate of origin for export of specimen of species shall be valid for a period of six months from the date of its issue.
+
+## Provision 5
+
 5. Procedure of import of specimen.- (1) Every application for import of any specimen of species shall be accompanied with-
 (a) an export permit or a re-export certificate from the Management Authority concerned, of the country of export in case of any specimen of a species included in Appendix I of Schedule IV; and
 (b) an undertaking specified in Form IV to the effect that such specimen of a species shall not be considered for commercial purposes.
@@ -47,6 +59,9 @@ Provided that the export permit or certificate of origin in respect of a specime
 (b) the resolutions of the Convention are complied with; and
 (c) the provisions of the Act and rules made thereunder have been duly complied with.
 (5) Every permit for import of specimen of species shall be valid for a period of twelve months from the date of its issue.
+
+## Provision 6
+
 6. Procedure of re-export of specimen.- (1) Every application for re-export of any specimen of species shall be accompanied with-
 (a) a legal procurement certificate issued by an officer of the Forest Department not below the rank of Deputy Conservator of Forests having jurisdiction over the area and in case of confiscated specimens by an officer of not below the rank of Deputy Conservator of Forests in the department in Form II;
 (b) an import permit granted under sub-rule (4) of Rule 5 in the case of a specimen of a species listed in Appendix I of Schedule IV.
@@ -54,6 +69,9 @@ Provided that the export permit or certificate of origin in respect of a specime
 (b) the resolutions of the Convention are complied with; and
 (c) the provisions of the Act and rules made thereunder have been duly complied with.
 (3) Every permit for re-export of specimen of species shall be valid for a period of six months from the date of its issue.
+
+## Provision 7
+
 7. Procedure for introduction from the sea of any specimen of species.- (1) Any person intending to introduce any specimen of species included in Appendix I of Schedule IV in India shall make an application electronically to the management Authority for permission to do so.
 (2) Every application for introduction from the sea of any specimen of species shall be accompanied with an undertaking in Form IV to the effect that such specimen of a species shall not be used for commercial purposes.
 (3) On receipt of the application in Form I, the Management Authority shall within a period of fifteen days, seek advice of Scientific Authority to the effect that the introduction from the sea will not be detrimental to the survival of the species.
@@ -67,6 +85,9 @@ Provided that the export permit or certificate of origin in respect of a specime
 ## Provision 8
 
 8. Reporting of details of Scheduled Specimen and transaction thereof.– Every person engaging in trade of specimen of species listed in Schedule IV shall report the details of the scheduled specimen and the trade to the Management Authority in Form V within thirty days of such trade.
+
+## Provision 9
+
 9. Special provision relating to certain species.- (1) The validity of permit in case of export or re-export of specimens of timber species with annotation ‘Logs, sawn wood and veneer sheets’ may be extended for a further period of six months if the shipment has arrived in the port of final destination before the date of expiration of the permit and is being held in Customs bond.
 (2) Any person seeking extension for validity of a permit under sub-rule (1) shall apply to the management Authority in Form VI accompanied with a fees of five hundred rupees.
 (3) The Management Authority, on receipt of application under sub-rule (2), may extend its validity for a further period of six months in Form VII, if no previous extension has been granted.

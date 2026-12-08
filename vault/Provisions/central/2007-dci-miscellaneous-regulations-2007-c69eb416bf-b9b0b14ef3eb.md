@@ -31,7 +31,3 @@ NOTIFICATION New Delhi, the 20th February, 2015 No. DE-130-2014.-In exercise of 
 (v) The dental colleges should normally be given one opportunity for compliance in respect of their deficiencies.
 (vi) Doctors from the Defence Services those are active teachers should also be appointed as Council's Inspectors." Col. (Retd.) Dr. S. K. OJHA, Offg. Secy. ADVT.-Ill/4IExty./98/14 Foot Note: The Principal Regulations namely, "Dental Council of India (Miscellaneous) Regulation, 2007" were published in Part III, Section (4) of the Gazette of India vide Notification dated the 29th June, 2007.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-dentists-act-cd8d4b04ff-c3850bdc143e#Provision 20]]
-

@@ -410,12 +410,6 @@ MISCELLANEOUS
 51. Power to remove difficulties - (1) If any difficulty arises in giving effect to the provisions of this Act, or the rules, regulations, scheme or orders made thereunder, the State Government may by order published in the Official Gazette, make such provision, not inconsistent with the provisions of this Act as appears to it to be necessary or expedient for removing the difficulty.
 (2) Every order made under this section shall, as soon as may be after it is made, be laid before the State Legislative Assembly.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 76]]
-- [[Statutes/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b]]
-- [[Statutes/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d]]
-
 ## Provision 52
 
 52. Proceedings before the Commission to be Judicial Proceedings – All proceedings before the Commission shall be deemed to be judicial proceedings within the meaning of sections 193, 219 and 228 of the Indian Penal Code and the Commission shall be deemed to be a Civil Court for the purposes of section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973.

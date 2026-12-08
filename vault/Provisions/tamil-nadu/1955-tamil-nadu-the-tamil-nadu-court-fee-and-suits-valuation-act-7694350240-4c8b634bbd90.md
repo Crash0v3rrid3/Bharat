@@ -40,16 +40,6 @@ Provided that where the annuity is payable for less than five years: the fee sha
 
 9. Amendment of section 28.—In section 28 of the principal Act, for the expressions "rupees two hundred" and "rupees one thousand", the expressions "rupees one thossacd" and "rupees twenty thousand" shall,,,:;.ectively, be substituted.
 
-## Provision 10
-
-10. Amendment of section 29.—In section 29 of the principal Act,-
-(1) for the expression ''under section 9 of the Specific Relief Act, 1877 (Central Act I of 1877)", the expression "under section 6 of the Specific Relief Act, 1963 (Central Act 47 of 1963)" shall be substituted;
-(2) for the exprrssion "rupees two hundred", the expression "rupees five thousand" shall be substituted.
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-specific-relief-act-c7e53a2ac9-8a9fb5caf3ca#Provision 6]]
-
 ## Provision 11
 
 11. Amendment of section 30. Amendment of section 3'. Arnendmcnt of 37.—In section 30 of the principal Act, for the expression "rupees four hundred", the expression "mpees four thousand" shall be substituted.
@@ -71,10 +61,6 @@ TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY
 15. Amendment of section 45. Omission of section 46. Amendment of section 47. Substitution of section 50.—In section 45 of the principal Act, for the expression "rupees three hundred", the expression "rupees one rhousa~lGh iid f..: hundred" shall be substituted.
 16. Section 46 of the principal Act shall be omitted.
 17. In section 47 of rhe principal Act, for the expression "fifty rupees", the expression "five hundred rupees" shall be substituted.
-18. For section 50 $of the principal Act, the following section shall be substituted, namely:-"50. Suits not otherwise provided for.-In suits not othekwise provided for, fee shall be payable at the following rat&:-
-(i) In a Revenue Court. Rupees fifty
-(ii) In a District Munsif s Court Rupee$ three hundred. The City Civil Court, Chennai~ Rupees three hundred if the value of the or a Sub-court or a District subject matter is rupees thirty thousand Court. or less; rupees five hundred if the value is above rupees thirty' thousand but below rupees one lakh; and rupees seven hundred and fifty if the value is rupees one lakh and above.
-(iv) The High Court Rupees two thousand.
 
 ## Provision 19
 
@@ -196,7 +182,7 @@ Provided that if a caveat is entered and the application is registered as a suit
 
 **Citation candidates**
 
-- [[Provisions/central/1887-the-provincial-small-cause-courts-act-64a9c26f40-56e5e7dabcac#Provision 25]]
+- [[Additional Documents/act/state-tamil-nadu/3a6d3d2b27efde81-a0d5345fd859]]
 
 ## Provision 22
 
@@ -293,6 +279,10 @@ Provided that if a caveat is entered and the applicatior~1 s registered as a sui
 (iv) the office of Mavor or Den. utv. h4avor of the hlunicinal F..iv. e- ~... I.. I. I -., ~-.,. c ~ Corporationconstituted uncler any law for the tlme being rupees. in force or of('ha~~.rnaonr Vice-Chairman oTa Municipal Coiunc~lo r a I'anchayat Union C'ounc~l
 12. Application f o ~le ate to sue as an ind~gentp el son Ft\ e ilpees
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-tamil-nadu/3a6d3d2b27efde81-a0d5345fd859]]
+
 ## Provision 13
 
 13. t.—Applicatlo~fo~i leave to appeal as an indigent pelqon I:I\ e I upees.
@@ -303,64 +293,8 @@ Provided that if a caveat is entered and the applicatior~1 s registered as a sui
 (ii) the Appropriate Authority specified in the Not~fication Five repees under sub-section ( I ) of section 4 of the Tamil Nadu Board of Revenue Abolition Act. 1980. a Chief Executive Authority:
 (iii) the High Court: Ten rupees
 (iv) the Government. Ten rupees.
+
+## Provision 17
+
 17. Agreenlent in writins stating a question for the opinion oftlle Court under the Code of C i ~ ~Pirlo cedure. 1908---when presented to a District Munsif s (:out.t or rhe C'tty ( ( I ) Civil ('ourt of ('hennai. Sub-Court,--. -(I) \~hereth e value of the subJect-~nattcrtl oei ~lot I;jl'ty rupees. e~ceedK s. 30.000: ( ) where the value o f the ~ i ~ b j ~ c t - cr u~c~ec~tl~~ t t ~,~~li ~ ~n~lr.ctl Ks 30.000. rupecs. ( ) in other court Two hundred rupees. , 7 ' A M l l NAT)I J GOVERNMENT GAZETTE EXTRAORDINARY
-18. Caveat.--
-(i) In the High C'ourt: Twenty rupees.
-(ii) In other Courts; I'en rupees.
-19. For each menlorandurn of appearance in ~riminaclo urts-
-(i) When filed in any court other than the Sessions Two rupees. Court and the High Court;
-(ii) When filed in a Sess~onsC ourt; Three rupees.
-(iii) When filed in the H~ghC ourt; Five rupees.
-20. For any complaint under section 138 of the Negotiable Twenty five 1nst:uments Act, 188. rupees for every rupees fifty thousand subject to a maxlrnunl ofone thousand rupees.".
-18. The Tamil Nadu Court-fees and Suits Valuation (Amendment) Act, 1982 is heroby repealed. Order of the Governor) A. KRISHNANKUlTY NAIR, Secretary to Governt7zent, Law Dep.pn~-tment.
-TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINAR The following Act of the Tamil Nadu Legislative Assembly received the assent of the Governor on the 16th November 2007 and is hereby published fw general inhrmation.-ACT No. 4@O F 2007.
-An Act further to amend the Tamil Nadu Court-Fees and Suits Valuation Act, 1955.
-BE it enacted by the Legislative Assembly of the State of Tamil Nadu in the Fifty-eigi~thY ear of the Republic of India as follows:-
-
-## Provision 4
-
-4. Amendment of section 25.—ln section 25 of the principal Act,_
-(1) in clause (a), for the expression "rupees one thousand and five hundred", the expression "rupees five thousand'; shall be substituted;
-(2) in clause (b), for the expression "rupees one thousand", the expression "rupees five thousand" shall be substituted;
-(3) in clause (c), for the expression,,rupees two thousand,,, the expression "rupees five thousand" shall be substituted;
-(4) after clause (c), the following clause shall be inserted, namely:-t 26 TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY "(cc) where a defence of adverse possession is made, the same shall be treated as a counter claim and fee shall be computed on the market value of the immovable Property;";
-(5) in clause (d), for the expression "rupees one thousand", the expression "rupees five thousand" shall be substituted. Amendment of 5. ln section 30 of the principal Act,-
-(1) for the expression "rupees one thousand", the expression "rupees five thousand" shall be substituted;
-(2) the following proviso shall be added, namely:-"Provided that in cases where a defence of adverse possession is made, the same shall be treated as a counter claim and fee shall be computed on the market value of the immovable property.".
-6. ln section 37 of the principal Act, for sub-section (2), the following sub-Amendment of section shall be substituted, namely:-or property owned jointly or in common, by a plaintiff who is in joint possession of such property, fee shall be paid at the following rates:-When the plaint is Presented to-
-(i) the High Court; Rupees ten thousand.
-(ii) Courts other than Rupees five thousand.". lnsertion of 7. After section 53 of the Principal Act, the following section shall be new section inserted, namely:--A. "53-A. Fee on appeals from transfer suits.-
-(1) The fee payable on appeals from transferred suits shall be the fee paid or payable on the suit whichever is less.
-(2) The fee payable in appeals from suits transferred from the High Court in its original jurisdiction to the City Civil Court shall be the fee paid before the High Court. The fee on the appeal shall not be calculated'on the higher fee payable as if the plaint originally been filed before the City Civil Amendment of 8. ln section 69 of the principal Act, for the expression "half the amount", section. the expression "full amount" shall be substituted. Substitution of 9. For section 69-4 of the principal Act, the following section shall be section -A. substituted, namely:-.69-A. Refund on settlement of disputes under section 89 of code of Civil Procedure.-Where the Court refers the parties to the suit to any of the modes of settlement of dispute referred to in section 89 of the Code of Civil Procedure, (CentralAct V of ), the fee paid shall be refunded
-10. After section 74 of the principal Act, the following section shall be lnsertion of new section inserted, namely:-"74-A. Mandatory costs.- !n frivolous or speculative litigation, the court shall award cost to the winning party, which shall be the actual cost or equal to.the value of court-fee paid by the winning party whichever is less.". TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY 27
-11. ln Schedule I to the principal Act,- Amendment of
-(1) for the entries in columns (2) and (3) against Article 1 in column Schedule l.
-(1) thereof, the following entries shall, respectively, be substituted, namely:: "Plaint or written statement pleading Three per cent of the a set off or counter claim or amount or value of the presented memorandum of appeal subject matter in to any Court. dispute.";
-(2) for the entries in columns (2) and (3) against Article 6 in column
-(1) thereof, the following entries shall, respectively, be substituted, namely:-"Probate of a will or letters of Three per cent on the administration with or without will amount or value of the the grant of probate or is made, subject to a maximum of twenty-five
-12. ln Schedule ll to the principal Act,-
-(1) for the entries in columns (2) and (3) against Article 3 in column Schedule ll.
-(1) thereof, the following entries shall, respectively, be substituted, namely.-"Memorandum of appeal from an order inclusive of an order determining any question under section 144 of the Code of Civil Procedure, 1908, and not otherwise provided for when presented-
-(i) to any Court other than the High Court One hundred or to Government or to any Executive rupees. Officer other than the Government or the Appropriate Authority specified in the notification under sub-section (1) of section 4 of the Tamil Nadu Board of Revenue Abolition Act, 1980 or Chief
-(ii) to the High Court Two thousand
-(2) for the entries in columns (2) and (3) against Article 4 in column
-(1) thereof, the following entries shall, respectively, be substituted, namely.-"Application for setting aside arbitral award Three per cent of and for enforcement of the foreign award the value for under the Arbitration and Conciliation jurisdiction Act, 1996. subject to a i:;;H":1,:."
-(3) In Article 11,-
-(i) for the entry "Two rupees" in cotumn (3), against item (g) in column (2) thereof, the entry "Twenty rupees" shall be substituted;
-(ii) for items (h) and (i) in column ( ) and the entries retating thereto in column (3), the foilowing shall be substituted, namely:-28 TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY "(h) Application for arrest or attachment Twenty rupees. before judgment or for temporary injunction when presented to any Court.
-(i) Application or petition under section 47 Twenty rupees. and Order XXl, Rules 58 and 90 of the Code of Civil Procedure, 1908 filed in
-(iii) for the entry "One per cent of value of the subject matt subject to a maximum of rupees five thousand", in column (3) against ite
-(m) in column (2) thereof, the entry "three per cent of the value of the subje matter subject to a maximum of rupees one lakh" shall be substituted,
-(iv) for item (o) in column (2) and the entries relating thereto column (3), the following shall be substituted, namely:-"(o) Revision petition presented to the High Two hundred Court under section 115 of the Code of rupees."; Civil Procedure, 1908 or under section of the Provincial Small Cause Courts Act, 1887 or under the provisions of any other Act, arising out of a suit or proceeding.
-(v) for item (p) in column (2) and the entries relating thereto column (3), the following shall be substituted, namely:-"(p)Revision petition presented to a Two hundred Court.
-(vi) for item (r) in column (2) and the entries relating thereto column (3), the following shall be substituted, namely:-'(0 (i) Petition to the High Court under One thousand Article 226 of the Constitution for a rupees. Writ other than Writ of Habeas Corpus.
-(ii) Petition to the High Court under Five hundred Article 227 of the Constitution. rupees.";
-(vii) for the entry "Ten rupees" in column (3) against item ( in column (2) thereof, the entry "Twenty rupees" shall be substituted,
-(4) for the entries in columns (2) and (3) against Article 16 in colu
-(1) thereof, the following entries shall, respectively, be substituted, namel paper "Mukhtarnama, Vakalatnama or any Ten rupees."; signed by an advocate signifying or intimating that he is retained for a party, when presented to any Court. TAMIL NADU GOVERNMENT GAZETTE 29
-(5) for the entries in columns (2) and (3) against Articte'18 in column
-(1) thereof, the following entries shall, respectively, be substituted, narnely:-"Caveat. Twenty rupees.";
-(6) for the entries in columns (2) and (3) against Article 19 in column
-(1) thereof, the following entries shall, respectively, be substituted, namely:-"For each memorandum of appearance in Ten rupees."; Criminal Courts inciuding High Court.
-(7) For the entry "Twenty five rupees for every rupees fitty thousand subject to a maximum of one thousand rupees" in column (3) against Articie 20 in column (1) thereof, the entry "Half per cent ad valorem, subject to a maximum of rupees ten thousand" shall be substituted. (By order of the Governor) S.S. POOVALINGAM, Law Depaftment.
 

@@ -234,22 +234,10 @@ Provided that where any capital is provided to the Corporation under sub-section
 
 26. Borrowing powers.—A Corporation may, with the previous approval of the State Government, borrow money for the purpose of raising its working capital or meeting any expenditure of a capital nature in the open market or from a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), or section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980), a State Finance Corporation, established under section 3 of the State Financial Corporations Act, 1951 (63 of 1951), the Industrial Finance Corporation of India, established under section 3 of the Industrial Finance Corporation Act, 1948 (15 of 1948), the Industrial Development Bank of India, established under section 3 of the Industrial Development Bank of India Act, 1964 (18 of 1964), the Life Insurance Corporation of India, established under section 3 of the Life Insurance Corporation Act, 1956 (31 of 1956), or any other financial institution providing credit which is subject to the control of the Reserve Bank of India.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-state-financial-corporations-act-eaa5ab60a4-76d2e99ae23e#Provision 3]]
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 27
 
 27. Fund of the Corporation.—(1) Every Corporation shall have its own fund and all receipts of the Corporation shall be carried thereto and all payments by the Corporation shall be made therefrom.
 (2) Except as otherwise directed by the State Government, all moneys belonging to that fund shall be deposited in the Reserve Bank of India or with the agents of the Reserve Bank of India, or with the corresponding new banks constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), or section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980) or invested in such securities as may be approved by the State Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
 
 ## Provision 28
 
@@ -413,10 +401,6 @@ Explanation.—For the purpose of framing any scheme under this sub-section, “
 (f) the transfer or re-employment of any workmen of the Corporation to, or by, any such transferee, and, subject to the provisions of section 111 of the States Reorganisation Act, 1956 (37 of 1956), or any other enactment relating to reorganisation of States, the terms and conditions of service applicable to such workmen after such transfer or re-employment;
 (g) such incidental, consequential and supplemental matters as may be necessary to give effect to the approved scheme.
 (4) Where an order is made under this section transferring the assets, rights and liabilities of any Corporation, then, by virtue of that order, such assets, rights and liabilities of the Corporation shall vest in, and be the assets, rights and liabilities of, the transferee.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 48
 

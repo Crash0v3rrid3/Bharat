@@ -20,13 +20,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) expressions used and not defined in this Act or in the Telangana General Clauses Act, 1891 (Act I of 1891), but defined in the Code of Civil Procedure, 1908 (Central Act 5 of 1908), shall have the meanings respectively assigned to them in the said Code.
 CHAPTER II LIABILITY TO PAY FEE.
 
-## Provision 4
-
-4. Levy of fee in Courts and public offices.—No document which is chargeable with fee under this Act shall-
-(i) be filed, exhibited or recorded in, or be acted on or furnished by, any Court including the High Court, or
-(ii) be filed, exhibited or recorded in, any public office, or be acted on or furnished by any public officer, except on payment of the fee chargeable in respect of such document under this Act:
-Provided that a document in respect of which the proper fee has not been paid may be filed or exhibited in a Criminal Court if the Court deems it necessary in the interests of justice to do so.
-
 ## Provision 5
 
 5. Collection of proper fee on documents.—When a document on which the whole or any part of the fee payable under this Act has not been paid is produced or received in any Court or public office, the Court or the head of the office may, at any time, direct the person by whom such fee is payable to pay the fee or part thereof, as the case may be, within such time as may be fixed; and upon such payment, the document shall be dealt with as if the full fee had been paid in the first instance.
@@ -41,10 +34,6 @@ Provided that, where the causes of action in respect of reliefs claimed alternat
 (b) Nothing in this sub-section shall be deemed to affect any power conferred upon a Court by rule 6 of Order II in the First Schedule to the Code of Civil Procedure, 1908 (Central Act 5 of 1908).
 (4) The provisions of this section shall apply mutatis-mutandis to memoranda of appeals, applications, petitions and written statements.
 Explanation.- For the purpose of this section, a suit for possession of immovable property and for mesne profits therefrom shall be deemed to be based on the same cause of action.
-
-## Provision 7
-
-7. Determination of market value.—Save as otherwise provided, where the fee payable under this Act depends on the market value of any property, such value shall be determined as on the date of presentation of the plaint.
 
 ## Provision 8
 
@@ -270,10 +259,6 @@ Explanation.—Rent includes also damages for use and occupation payable by a te
 
 42. Suits under the Telangana Survey and Boundaries Act, 1923.—In a suit under section 14 of the Telangana Survey and Boundaries Act, 1923 (Act VIII of 1923), fee shall be computed on one-half of the market value of the property affected by the determination of the boundary or on rupees three hundred, whichever is higher.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1923-telangana-the-telangana-survey-and-boundaries-act-9fd005d067-a930c88d0f10#Provision 14]]
-
 ## Provision 43
 
 43. Suits to alter or cancel entry in a register.—In a suit to alter or cancel any entry in a register of the names of proprietors of revenue-paying estates, the fee payable shall be fifteen rupees.
@@ -281,10 +266,6 @@ Explanation.—Rent includes also damages for use and occupation payable by a te
 ## Provision 44
 
 44. Suits relating to public matters.—In a suit for relief under section 14 of the Religious Endowments Act, 1863 (Central Act 20 of 1863), or under section 91 or section 92 of the Code of Civil Procedure, 1908 (Central Act 5 of 1908), the fee payable shall be fifty rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1863-the-religious-endowments-act-b392ffe75c-92bae6f8111c#Provision 14]]
 
 ## Provision 45
 
@@ -374,10 +355,6 @@ Provided further that when, after the grant of a certificate under Part X of the
 (4) If, in any such case, the probate or letters of administration has or have been granted and the applicant amends the valuation to the satisfaction of the Collector and the Collector finds that the fee payable according to the true value of the estate has not been paid in full, he shall proceed under sub-section (4) of section 58; and if the fee paid is in excess of that payable according to the true value of the estate, the excess fee shall be refunded to the applicant.
 (5) (a) If the applicant does not amend the valuation to the satisfaction of the Collector, the Collector shall move the Court to which the application for probate or letters of administration was made for holding an inquiry into the true value of the property;
 (b) The Collector shall not move the Court under clause (a) after the expiry of six months from the date on which the inventory required by section 317 of the Indian Succession Act, 1925 (Central Act 39 of 1925), is exhibited.
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 317]]
 
 ## Provision 57
 
@@ -718,27 +695,4 @@ IN THE COURT OF RE: PROBATE OF THE WILL OF OR ADMINISTRATION OF THE ESTATE OF ),
 1. I (A.B.), solemnly affirm/make oath and say that I am the executor (or one of the executors or one of the next-of-kin) of deceased, and that I have truly set forth in Annexure A to this Form of Valuation all the estate of which the above named deceased died possessed or to which he was entitled at the time of his death, and which has come or is likely to come, to my hands.
 2. I further say that I have also truly set forth in Annexure B to this Form of Valuation all the items which I am by law allowed to deduct.
 3. I further declare that the said estate exclusive only of the last mentioned items ________________________________________________________________ under the value of
-4. I (A.B.) further declare that what is stated in this Form of Valuation is true to the best of my information and belief. (signed) A.B.------
-SCHEDULE III-contd.
-PART I-contd. ANNEXURE A. Valuation of the movable and immovable property of deceased. Rs. nP. Cash in hand and at the bank, household goods, wearing apparel, books, plate, jewels and the like. (State estimated value according to best of Executors or Administrators belief.) Property in Government securities transferable at the Public Debt Office. (State description and value on the date of the death of the deceased or on the date of the application, as the case may be). Immovable property, consisting of...... (State description and market value on the date of the death of the deceased or on the date of the application, as the case may be). Leasehold property.......... (If the deceased held any leases for years determinable, state the period of the lease and the estimated amount of rent inserting separately arrears due on the date of the death or on the date of the application as the case may be). Property in public companies........ Policies of insurance upon life, money out on mortgages and other securities, such as bonds, bills, notes and other securities for money. Debts.......... Stock in trade.......... Other property not comprised under the foregoing heads Total (State the estimated value, if any). ---------Deduct items shown in Annexure B in the manner provided in sub-section (2) of section 53... -------Net value of the Estate --------
-SCHEDULE III-contd.
-PART I-contd. ANNEXURE B.
-SCHEDULE OF DEBTS, ETC. Rs. nP. Amount of debts due and owing from the deceased, legally payable out of the estate Amount of expenses connected with funeral rites and ceremonies...... Amount of mortgage and encumbrances.. Property held in trust not beneficially or with general power to confer a beneficial interest.. Other property not subject to duty.. Total..
-PART II AMENDED FORM OF VALUATION OF ESTATE.
-IN THE COURT OF RE: PROBATE OF THE WILL OF (OR ADMINISTRATION OF THE ESTATE OF DECEASED.)
-1. I (A.B.) am the executor (or one of the executors or one of the next-of-kin, as the case may be) of
-2. Probate was (or letters of administration were) granted to me on
-3. It has now been discovered that the net value of the estate on which court-fee was paid was not correctly ascertained.
-4. I have now truly set forth in Annexure A to this amended Form of Valuation all the estate of the deceased at the date of __________________________________________________________________________________ which has come or is likely to come to my hands.
-5. I further have now truly set forth in Annexure B all the items which I am by law allowed to deduct.
-6. I further declare that the said estate, exclusive only of the last-mentioned items, at the date of ______________________________________ under the value of-
-7. I (A.B.) further declare that what is stated in this amended Form of Valuation is true to the best of my information and belief. (signed) A.B.----------
-SCHEDULE III-contd.
-PART II-contd. ANNEXURE A. AMENDED VALUATION OF THE ESTATE OF DECEASED. Total...... Deduct items shown in Annexure B in the manner provided in sub-section (2) of section 53. Amended net value of estate.. ANNEXURE B. AMENDED SCHEDULE OF DEBITS, ETC. Total......
-
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 376]]
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 34]]
-- [[Provisions/central/1996-the-arbitration-and-conciliation-act-6e43def621-9975af505f30#Provision 43]]
 

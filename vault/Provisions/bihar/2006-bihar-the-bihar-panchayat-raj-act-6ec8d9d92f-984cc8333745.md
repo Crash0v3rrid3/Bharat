@@ -1011,6 +1011,9 @@ Provided further that no such change of the electoral roll shall be made after t
 127. Determination of Elected Members after Census- Upon the publication of figures of each Census, the number of elected members of a Panchayat shall be determined by the State Government on the basis of the population of the Panchayat area as ascertained at that Census:
 Provided that the determination of the number as aforesaid shall not affect the then composition of the Panchayat unit until the expiry of the term of office of the elected members then in office.
 Provided further that notwithstanding any other provision contained in this Act, until the relevant figures for the census taken in the year 2011 are published, it shall not be necessary for the Government to re-determine the number of elected members on the basis of population of the Panchayat area ascertained at the 2001 census.
+
+## Provision 128
+
 128. Observers.- (1) The State Election Commission may nominate an Observer who shall be an officer of State Government to watch the conduct of election or elections in a constituency or a group of constituencies and to perform such other functions as may be entrusted to him by the State Election Commission.
 (2) The Observer nominated under sub-section (1) shall have the power to direct the Returning Officer for the constituency or for any of the constituencies for which he has been nominated, to stop the counting of votes at any time before the declaration of the result or not to declare the result, if in the opinion of the Observer, booth capturing has taken place at a large number of polling stations or at places fixed for the poll or counting of votes or any ballot papers used at a polling station or at a place fixed for the poll are unlawfully taken out of the custody of the Returning Officer or are accidentally or intentionally destroyed or lost or are damaged or tampered with to such an extent that the result of the poll at that polling station or place cannot be ascertained.
 (3) Where an Observer has directed the Returning Officer under this section to stop counting of votes or not to declare the result, the Observer shall forthwith report the matter to the State Election Commission and thereupon the State Election Commission shall, after taking all material circumstances into account, issue appropriate directions.
@@ -1218,10 +1221,6 @@ Provided that the State Government shall not pass any order prejudicial to any p
 (b) require any Panchayat to furnish any return, plan, estimate, statement, account or statistics, and,
 (c) require any Panchayat to furnish any information or report on any matter related/connected with such Panchayat.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 123]]
-
 ## Provision 157
 
 157. Power of the District Magistrate with regard to conduct of special meetings called to consider no confidence motion — If the District Magistrate suo motu or upon information being recieved from any source, is of the opinion that any irregularity or mistake is being committed so far as provisions related to conduct of any special meeting of a Panchayat to consider a no confidence motion is concerned, he shall have the power to issue such directions as considered necessary for complying with the provisions of the Act in that regard. He may also depute any officer to be present in such a meeting and to call for a report from such officer.
@@ -1250,6 +1249,9 @@ Provided that no order of the Zila Parishad passed under this section shall be c
 (2) In respect to orders passed under sub-section (3) of section 162 the appeal against the orders of the Gram Panchayat and the Panchayat Samiti shall lie with the District Magistrate or such other authority as may be prescribed and the appeal against the orders of Zila Parishad shall lie with the concerned Commissioner or such other authorities as may be prescribed.
 (3) Such appeal may be filed in the prescribed manner in within ninety days of the order.
 164. Powers and functions of the employees of Panchayat - Subject to the provisions of the Act, the rules framed thereunder and to any general or special direction given by the State Government in that respect, the officers and employees employed by the Panchayat and the officer and employees whose services have been placed at the disposal of the Panchayat by the State Government shall exercise such powers, perform such functions and discharge such duties, as the Panchayat may determine.
+
+## Provision 165
+
 165. Administrative control of Panchayat over projects, schemes etc. -
 (1) Subject to any general or special order of the State Government notified in the Official Gazette the function and administrative control of all State Government institutions, projects, schemes and offices located within the Gram Panchayat shall vest in the Gram Panchayat.
 (2) When such institutions, projects, schemes and offices serve the jurisdiction beyond one Gram Panchayat, the function and administrative control over that institution shall vest with the concerned Panchayat Samiti.
@@ -1310,10 +1312,6 @@ Provided that such repeal shall not affect-a. the previous operations of the sai
 (e) Notwithstanding such repeal, anything done or any action taken in exercise of any power conferred by or under the said Act shall be deemed to have been done or taken in exercise of the powers conferred by or under this Act, as if this Act were in force on the day on which such things or action was done or taken.
 (f) Notwithstanding such repeal the Gram Panchayats, Panchayat Samiti and Zila Parishads, which were validly constituted under the repealed Act, shall continue to function till the constitution and the first meeting of Gram Panchayats, Panchayat Samiti and Zila Parishads under this Act.
 (g) Notwithstanding such repeal all rules made under the repealed Bihar Panchayat Raj Act, 1993 shall continue to be operative till replaced by fresh rules made under this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 172
 

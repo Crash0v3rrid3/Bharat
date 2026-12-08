@@ -84,14 +84,6 @@ Explanation.—Where an employee is given in lieu of the whole or part of the wa
 (c) who is employed mainly in a managerial or administrative capacity; or
 (d) who is employed in a supervisory capacity drawing wage of exceeding fifteen thousand rupees per month or an amount as may be notified by the Central Government from time to time.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-apprentices-act-06bec18642-c59c8854a6ad#Provision 2]]
-- [[Provisions/central/1976-the-sales-promotion-employees-conditions-of-service-act-1352fcdf90-5f933ee5dbfe#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-- [[Statutes/central/1955-the-working-journalists-and-other-newspaper-employees-conditions-of-se-ce1cbe4d04-724490c45a91]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Prohibition of discrimination on ground of gender.—(1) There shall be no discrimination in an establishment or any unit thereof among employees on the ground of gender in matters relating to wages by the same employer, in respect of the same work or work of a similar nature done by any employee.
@@ -423,10 +415,6 @@ Provided that if, there is a dispute for payment at the higher rate, the employe
 CHAPTER V
 ADVISORY BOARD
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
-
 ## Provision 42
 
 42. Central Advisory Board and State Advisory Boards.—(1) The Central Government shall constitute the Central Advisory Board which shall consist of persons to be nominated by the Central Government—
@@ -506,10 +494,6 @@ Provided that the authority referred to in sub-section (1) may, entertain the ap
 Provided that where the said authority, appellate authority, Tribunal or arbitrator, as the case may be, is satisfied that the statements and particulars contained in the balance sheet or the profit and loss account of the corporation or the company are not accurate, it may take such steps as it thinks necessary to find out the accuracy of such statements and particulars.
 (2) When an application is made to the authority, appellate authority, Tribunal or arbitrator, as the case may be, referred to in sub-section (1), by any Trade Union being a party to the dispute or as the case may be, an appeal, and where there is no Trade Union, by the employees being a party to the dispute, or as the case may be, an appeal, requiring any clarification relating to any item in the balance sheet or the profit and loss account, then such authority, appellate authority, Tribunal or arbitrator, may, after satisfying itself that such clarification is necessary, by order, direct the corporation or, as the case may be, the company, to furnish to the Trade Union or the employees such clarification within such time as may be specified in the direction and the corporation or, as the case may be, the company, shall comply with such direction.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
-
 ## Provision 48
 
 48. Audit of account of employers not being corporations or companies.—(1) Where any claim, dispute or appeal with respect to bonus payable under this Code between an employer, not being a corporation or a company, and his employees is pending before any authority, appellate authority, Tribunal or arbitrator, as the case may be, as referred to in sub-section (1) of section 47 and the accounts of such employer audited by any auditor duly qualified to act as auditor of companies under the provisions of section 141 of the Companies Act, 2013 (18 of 2013), are produced before such authority, appellate authority, Tribunal or arbitrator, then the provisions of section 47 shall, so far as may be, apply to the accounts so audited.
@@ -517,10 +501,6 @@ Provided that where the said authority, appellate authority, Tribunal or arbitra
 (3) Where an employer fails to get the accounts audited under sub-section (2), the authority, appellate authority, Tribunal or arbitrator, referred to in sub-section (1), as the case may be, may, without prejudice to the provisions of section 54, get the accounts audited by such auditor or auditors as it thinks fit.
 (4) When the accounts are audited under sub-section (2) or sub-section (3), the provisions of section 47 shall, so far as may be, apply to the accounts so audited.
 (5) The expenses of, and incidental to, any audit under sub-section (3) including the remuneration of the auditor or auditors shall be determined by the authority, appellate authority, Tribunal or arbitrator, referred to in sub-section (1), as the case may be, and paid by the employer and in default of such payment shall be recoverable by the authority referred to in sub-section (3) of section 45 from the employer in the manner provided in that sub-section.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 141]]
 
 ## Provision 49
 
@@ -716,8 +696,4 @@ Provided that no such order shall be made under this section after the expiry of
 69. Repeal and savings.—(1) The Payment of Wages Act, 1936 (4 of 1936), the Minimum Wages Act, 1948 (11 of 1948), the Payment of Bonus Act, 1965 (21 of 1965) and the Equal Remuneration Act, 1976 (25 of 1976) are hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the enactments so repealed including any notification, nomination, appointment, order or direction made there under or any amount of wages provided in any provision of such enactments for any purpose shall be deemed to have been done or taken or provided for such purpose under the corresponding provisions of this Code and shall be in force to the extent they are not contrary to the provisions of this Code till they are repealed under the corresponding provisions of this Code or by the notification to that effect by the Central Government.
 (3) Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 (10 of 1897) shall apply to the repeal of such enactments.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

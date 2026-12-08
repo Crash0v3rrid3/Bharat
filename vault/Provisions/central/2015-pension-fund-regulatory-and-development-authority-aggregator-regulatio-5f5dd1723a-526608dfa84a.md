@@ -11,12 +11,21 @@ Original: [[Statutes/central/2015-pension-fund-regulatory-and-development-author
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement and application.- (1) These regulations may be called the Pension Fund Regulatory and Development Authority (aggregator ) Regulations, 2015. The Regulation aims to provide regulatory framework for registration of Aggregators and monitor implementation of National Pension System for the best interest of the target subscribers.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+(3) These regulations shall be applicable to the–NPS-Lite under National Pension System, (also referred to as NPS-Swavalamban), which is a low-cost, feature optimized group model, aimed at unorganised and economically disadvantaged sections of the society. These regulations shall also be applicable for implementation of Government of India “Swavalamaban Scheme” through National Pension System.
+
 ## Provision 4
 
 4. Application for registration. – (1)On and from the date of commencement of these regulations, an applicant meeting the eligibility criteria as specified in these regulations for grant of a certificate of registration as an aggregator shall make an application to the Authority along with a non-refundable application fee in Form A as specified in Schedule I or Form B as specified in Schedule II of these regulations.
 (2) An application, not complete in all respects and not conforming to the instructions specified in the Form A as specified in Schedule I or Form B as specified in Schedule II of these regulations shall be liable to be rejected:
 Provided that, before rejecting any such application, the applicant shall be given a reasonable opportunity to complete the application in all respects and rectify the errors, if any.
 (3) Any Aggregator, which was granted a permission to function as such by the interim Pension Fund Regulatory and Development Authority prior to the establishment of the Authority under the Act may continue to act as such for a period of ninety days from the notification of these regulations or, if it makes an application for grant of registration within ninety days of notification of these regulation, till the disposal of its application by the Authority.
+
+## Provision 5
+
 5. Application fee. -The applicant shall submit a non-refundable application fee of rupees ten thousand towards application and administrative fee for processing of application. The application fee shall be paid to the Authority in the manner specified in schedule III. The Authority may, for reasons to be recorded in writing, waive the requirement for payment of application fee in specific and deserving cases.
 
 ## Provision 6
@@ -65,16 +74,25 @@ Provided that the Authority or the Government of India may impose such other and
 (2) An aggregator shall, within ninety days before the expiry of five years from the date of registration or date of the payment of renewal fee last accepted by the Authority, make an application in the specified form together with a renewal fee of rupees twenty-five thousand. The Authority may, for reasons to be recorded in writing, permit renewal fee to be paid beyond the specified period, subject to payment of additional fee of rupees one thousand per month. However, no application for extension of time for payment of renewal fee shall be entertained beyond ninety days from the specified date:
 Provided that the Authority may, for reasons to be recorded in writing, waive the requirement for payment of renewal fee in specific and deserving cases.
 (3) The application to be filed for payment of renewal fee by an aggregator shall be in the form specified in Schedule V of Form C.
+
+## Provision 11
+
 11. Effect of refusal to grant of certificate of registration.- (1) Where, on and after the commencement of these regulations, an aggregator referred to in sub-regulation (3) of regulation 4 has failed to obtain registration, or an existing aggregator has not obtained or, has been refused the renewal of certificate (or permission) under these regulations, or has surrendered its certificate or permission or, has been directed to be wound up by an order of a court, such aggregator shall-
 (a) forth with cease to act as an aggregator;
 (b) transfer its activities to another aggregator which has been granted a certificate of registration as an aggregator and allow the subscribers to move to the other aggregator as directed by the Authority;
 (c) make provisions for liability incurred or assumed by the aggregator, if any;
 (d) take such other action, within such time limit and in such manner as may be required under the relevant regulations or as may be directed by the Authority.
 (2) while refusing grant or renewal of certificate of registration, as the case may be, under these regulations to an existing aggregator, the Authority may impose such conditions upon such entity as it deems fit for protection of the interest of subscribers of the aggregator and such conditions shall be complied with.
+
+## Provision 12
+
 12. Aggregator to submit security deposit.- (1) Each entity registered as an aggregator shall be required to submit a security deposit equivalent to one per cent of its net worth or rupees five lakh, which ever is higher. The maximum security deposit shall not exceed rupees twenty lakhs. The security deposit may be in the form of a demand draft, a bank guarantee from a scheduled commercial bank or in any other form as may be specified by the Authority from time to time.
 (2) No aggregator shall commence with the process of subscriber registration until it has deposited the security deposit referred to in sub-regulation (1) with the Authority.
 (3) In the event, the Authority is of the prima facie opinion that the aggregator is unable to perform or comply with its obligations under the conditions of certificate of registration or has committed violation of any provisions of the Act, rules or regulations, the Authority may direct the invocation of the security deposit as an interim measure, pending any inquiry or investigation against such aggregator. The proceeds of the security deposit shall be utilized for the protection of interest of the subscribers under the said aggregator in such manner as may be deemed fit by the Authority. This shall be besides any other action which may be taken by the Authority against the aggregator under the provisions of the Act, rules and regulations.
 (4) Where the security deposit has been invoked, as provided under sub-regulation (3) the Authority may direct the aggregator to furnish additional security deposit and the aggregator shall provide the same for due performance of its obligations.
+
+## Provision 13
+
 13. Revenue model for aggregator.-
 (1) The aggregator shall not be authorized to collect any sum from the subscriber towards their own fee or service charges.
 (2) The aggregator shall receive a fixed sum after each completed year of business or at any interval as may be specified by the Authority from time to time and the same shall be decided on a “Subscriber Acquisition cum Retention Model” approved by the Authority.
@@ -82,6 +100,9 @@ Provided that the Authority may, for reasons to be recorded in writing, waive th
 (4) The remuneration shall be paid by the Authority to each aggregator based on claim submitted by them and verified by the Authority. Procedure for preference o f c l a i m, i t s verification and consequent payment shall be as may be specified by the Authority from time to time.
 CHAPTER III
 DUTIES AND FUNCTION OF AGGREGATOR
+
+## Provision 14
+
 14. Role and responsibility of aggregator.- (1) The aggregator shall have the following duties, namely:-
 (a) promotion of National Pension System and awareness about the need for old age income security among its constituent group members;
 (b) compliance with the ‘Know Your Customer’ requirements in respect of potential subscribers under the National Pension System;
@@ -109,6 +130,9 @@ DUTIES AND FUNCTION OF AGGREGATOR
 (a) The Authority may, at its discretion and in the interest of subscribers, specify a pre- defined set of asset classes for investment.
 (b) The subscriber shall have the option to choose the investment mix and Pension Fund through the Aggregator.
 (c) The option to change the Pension Fund shall be available at a defined periodicity and in the manner to be specified by the Authority.
+
+## Provision 16
+
 16. Engagement of facilitator.-(1) An aggregator may, at its discretion engage services of another approved aggregator as a ‘facilitator’ to operationalise National Pension System-Swavalamban for the target groups.
 (2) A facilitator may be any organization or entity engaged in the financial services or financial products sector and shall be registered with any financial sector regulator in India. Nodal offices or entities running certain schemes for identified beneficiary groups under the Central and State Governments may also be engaged as a facilitator.
 (3) No individual shall be registered as a facilitator, except business correspondent whom banks may at their discretion engage as a facilitator.
@@ -138,6 +162,9 @@ DUTIES AND FUNCTION OF AGGREGATOR
 (a) the compliance by the aggregator with all the obligations, responsibilities and the fulfillment of the eligibility criteria on a continuous basis under these regulations and the relevant regulations that all disclosures made in form A or form B and under the relevant regulations are true and complete;
 (b) each aggregator prominently displays a copy of the certificate at all its registered offices;
 (c) the aggregator also prominently displays the name and contact details of the compliance officer to whom complaint may be made in the event of any subscriber grievance.
+
+## Provision 20
+
 20. Code of conduct.-The aggregator shall continuously abide by the code of conduct specified below:-
 (1) the aggregator shall avoid conflicts of interest in managing the affairs of the National Pension System -- Swavalamban subscribers and keep the interest of all subscribers paramount in all matters. In case of any conflict between the interests of a subscriber and that of the aggregator or its representative, precedence may be given to the subscribers’ interests.
 (2) the subscriber shall be provided with updated information on National Pension System-Swavalamban through fair disclosure mechanism as may be prescribed by the Authority from time to time to enable informed decision making by the subscriber. Conditions of such disclosures will be in the form, periodicity and in the manner specified by the Authority from time to time. The aggregator shall ensure that it has not given any undue or unfair advantage to any associates, facilitator or any entities in any manner detrimental to interest of the subscribers;
@@ -183,14 +210,26 @@ INSPECTION AND AUDIT
 (f) to inquire suo motu into such matters as may be deemed fit in the interest of subscribers.
 (3) The Authority may, appoint one or more authorized representatives or, appoint a qualified auditor to undertake the inspection or audit referred to in sub-regulation (I).
 Explanation.-For the purposes of this sub-regulation, the expression “qualified auditor” shall have the meaning derived from section 226 of the Companies Act, 1956 (1 of 1956).
+
+## Provision 22
+
 22. Notice before inspection and audit.- (1) Before undertaking an inspection or audit under regulation 21, the Authority or its authorized representative shall give ten working days notice to the concerned aggregator:
 Provided that no notice shall be required if the Authority is satisfied that an inspection or audit is required for immediate safeguarding of the interest of the subscribers.
 (2) During the course of an inspection, the aggregator against which the inspection and audit is being carried out shall be bound to discharge its obligations provided in these regulations.
+
+## Provision 23
+
 23. Obligations of aggregator on inspection and audit.- (1) It shall be the duty of the aggregator the affairs of which is being inspected or audited, and every director, officer and employee thereof, to produce to the Authority or its authorized representative or auditor, such books, accounts, records, and other documents in its custody or control and furnish it or him with such statements and information relating to the activities entrusted to it by the Authority, as it may require, within such reasonable period as may be specified.
 (2) The aggregator shall allow the Authority or its authorized representative, or auditor to have a reasonable access to the premises occupied by it or by any other person on its behalf and also extend reasonable facility for examining any books, records, documents and computer data in the possession of the aggregator or such other person and also provide copies of documents or other materials which in the opinion of the Authority or its authorized representative or auditor are relevant for the purpose of the inspection or audit.
 (3) It shall be the duty of the aggregator to give to the Authority or its authorized representative all assistance in connection with the inspection and audit which the Authority or its authorized representative may reasonably require.
+
+## Provision 24
+
 24. Submission of report.- (1) On completion of the inspection or audit, a report shall be submitted to the Authority, which after consideration of the report, may take such action as it may deem fit and appropriate in the interest of the subscribers.
 (2) The Authority may suo motu, or after consideration of the inspection report, as the case may be, order an investigation or inquiry to be conducted in the matter.
+
+## Provision 25
+
 25. Payment of inspection and audit fees.-The Authority shall be entitled to recover from the aggregator such expenses incurred by it for the purposes of inspection or audit undertaken by it directly or through its authorized representative.
 
 ## Provision 26
@@ -244,8 +283,14 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT.
 30. Cancellation or suspension of certificate of registration.—Where any aggregator which has been granted a certificate of registration under these regulations-
 (a) fails to comply with any of the conditions subject to which a certificate of registration has been granted to it;
 (b) contravenes any of the provisions of the Act or regulations or direction or circulars issued there under; the Authority may, without prejudice to any action under the Act or regulations or directions or circulars there under, by order take such action in the manner provided under these regulations.
+
+## Provision 31
+
 31. Appointment of designated authority.- (1) Where it appears to the designated member, that the aggregator or any other concerned person has committed any default of the nature specified in regulation 27, he may appoint an officer not below the rank of a Chief General Manager or any other officer of an equivalent rank as a designated authority.
 (2) No officer who has conducted investigation or inspection in respect of the alleged violation shall be appointed as a designated authority.
+
+## Provision 32
+
 32. Issuance of notice.- (1) The designated authority shall, if he finds reasonable grounds to do so, issue a notice to the aggregator or any other concerned person requiring it to show cause as to why the certificate of registration granted to it, shall not be suspended or cancelled or why any other action provided herein shall not be taken.
 (2) Every notice under sub-regulation (1) shall specify the contravention alleged to have been committed by the noticee indicating the provisions of the Act, regulations, directions or circulars in respect of which the contravention is alleged to have taken place.
 (3) There shall be annexed to the notice issued under sub-regulation (1) copies of documents relied on in making of the imputations and extracts of relevant portions of documents, reports containing the findings arrived at in an investigation or inspection, if any, carried out.
@@ -256,6 +301,9 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT.
 33. Reply by noticee. – (1) The noticee shall submit to the designated authority its written representation within the period specified in the notice along with documentary evidence, if any, in support thereof:
 Provided that the designated authority may extend the time specified in the notice for sufficient grounds shown by the noticee and after recording reasons of extension in writing.
 (2) If the noticee does not reply to the show-cause notice, within the time granted for the purpose, the designated authority may proceed with the matter exparte recording the reasons for doing so and make his recommendations as the case may be on the basis of material facts available before him.
+
+## Provision 34
+
 34. Action in case of default.- After considering the representations, if any, of the noticee, the facts and circumstances of the case and applicable provisions of the Act, regulations, directions or circulars administered by the Authority, the designated authority shall submit a report, where the facts so warrant, recommending,—
 (a) suspension of certificate of registration for a specified period;
 (b) cancellation of certificate of registration;
@@ -263,6 +311,9 @@ Provided that the designated authority may extend the time specified in the noti
 (d) debarring a principal officer of the noticee from being employed or associated with any registered intermediary or other registered person for the period specified in any registered intermediary or other registered person for the period specified in the order;
 (e) debarring a branch or an office of the noticee from carrying out activities for the specified period;
 (f) warning the noticee.
+
+## Provision 35
+
 35. Procedure for action on recommendation.- (1) On receipt of the report recommending measures from the designated authority, the designated member shall consider the same and issue a show cause notice to the noticee enclosing a copy of the report submitted by the designated authority calling upon the noticee to submit its written representation as to why the action, including passing of appropriate direction, shall not be taken.
 (2) The noticee may, within twenty-one days of receipt of the notice send a reply to the designated member who may pass appropriate order after considering the reply, if any received from the noticee and providing the person with an opportunity of being heard, as expeditiously as possible and endeavor shall be made to pass the order within one hundred and twenty days from the date of receipt of reply of the notice or hearing.
 (3) The designated member may pass a common order in respect of a number of noticees where the subject matter in question is substantially the same or similar in nature.
@@ -285,13 +336,25 @@ Explanation.- For the purposes of this Chapter, the expression,—
 (c) “noticee” means the person to whom a notice has been issued under this Chapter.
 CHAPTER VI
 MISCELLANEOUS
+
+## Provision 39
+
 39. Reports and disclosures. - The aggregator shall furnish or provide such reports and disclosure to Authority as it may specify or require from time to time.
+
+## Provision 40
+
 40. Confidentiality.-The aggregator shall maintain absolute confidentiality with respect to all records, data and information received by it under the National Pension System- Swavalamban. The aggregator shall not, without the prior permission of the Authority, produce or share such data or information as evidence, or for any other purpose, except as required by the due process of law.
+
+## Provision 41
+
 41. Directions.-Without prejudice to any order under Chapter V of these regulations, the Authority may, in the interest of the subscribers or for the purpose of securing the proper management of aggregator, issue, necessary direction including but not limited to any or all of the following: -
 (a) directing the aggregator to refund any contributions or money collected from the subscribers under National Pension System-Swavalamban scheme with or without interest;
 (b) any other direction which the Authority may deem fit and proper in the circumstances of the case:
 Provided that before issuing any directions the Authority shall give to the persons concerned a reasonable opportunity of being heard:
 Provided further that if the circumstances warrant that any interim direction is required to be passed immediately, the Authority shall give to the persons concerned a reasonable opportunity of being heard after passing the direction, without any undue delay.
+
+## Provision 42
+
 42. Power of the Authority to issue clarifications.-In order to remove any difficulties in the application or interpretation of these regulations, the Authority may issue clarifications and guidelines in the form of circulars, notifications or guidelines. HEMANT G. CONTRACTOR, Chairperson ADVT-III/4/Exty./203/14
 SCHEDULE I FORM A Pension Fund Regulatory and Development Authority (aggregator) Regulations, 2015 See regulation 4 (1) & (2) Application form for grant of certificate of registration for Government entities FOR REGISTRATION AS “AGGREGATOR”
 UNDER NATIONAL PENSION SYSTEM (NPS) - SWAVALAMBAN
@@ -332,16 +395,4 @@ UNDER NATIONAL PENSION SYSTEM - SWAVALAMBAN FOR MEMBERS OF <ORGANIZATION NAME> T
 6. I/we understand that the Authority reserves the right to accept or reject our request. It is hereby confirmed that I/we are entitled to act on behalf of our corporation/company/firm/organization and empowered to sign this letter as well as other such letters/documents which may be required for registration. Dated this Day of 20 (Signature)___________ Name:______________________ (In the capacity of)____________________ Duly authorized to sign the Consent letter for and on behalf of: (Name and Address of Organization) (Seal/Stamp of Organization) Aggregator Compliance Sheet Name of the entity Entity has net-worth of As on date of application for renewal Net-worth Certificate from Chartered Ref: sub-regulation (7) of Rs 50 Lakh and above Accountant is regulation 3 Equal to or more than Rs 1 Crore provided Yes No Entity financial status Whether entity has incurred losses in at least 3 years of the past five years Ref: sub-regulation (4) of Yes regulation 3 No Number of years for which loss was incurred to be indicated Legal Undertaking Absence of convictions and restraint orders by any Declaration in financial sector regulator or by the court of the law in Annexure 1 is Ref: sub-regulation (11) any of the preceding 5 years. provided of regulation 3 Yes No security deposit in the Undertaking in form of bank Annexure 2 is guarantee/ fixed provided deposit/ Demand draft Yes from any scheduled commercial bank in the No favour of Pension Fund Regulatory and Development Authority Performance for last 5 Statement in years and projected Annexure 3 is targets for next 3 years provided Yes No Dated this Day of 20 (Signature)___________ Name:______________________ (In the capacity of)____________________ Duly authorized to sign this undertaking for and on behalf of: (Name and Address of Organization) (Seal/Stamp of Organization) Annexure 1: Legal Undertaking It is hereby confirmed that I/we are entitled to act on behalf of our corporation/company/firm/organization and empowered to provide this undertaking that no penalties have been imposed on our organisation/its promoters/directors and no major strictures have been passed by any court of law or by any regulatory body/disciplining authority during the last five years. Dated this Day of 20 (Signature)___________ Name:______________________ (In the capacity of)____________________ Duly authorized to sign this undertaking for and on behalf of: (Name and Address of Organization) (Seal/Stamp of Organization) Annexure 2: Security deposit Undertaking It is hereby confirmed that I/we are entitled to act on behalf of our corporation/company/firm/organization and empowered to provide this undertaking that my/our institution, will submit a security deposit in the form of a fixed deposit, demand draft or a bank guarantee from any scheduled commercial bank at the time of renewal of the security deposit. I/We undertake to submit a fresh security deposit (if not submitted earlier) w.e.f. date of renewal as an Aggregator or the security deposit already submitted will remain valid for the period, after which fresh security deposit will be submitted to the Authority. Dated this Day of 20 (Signature)___________ Name:______________________ (In the capacity of)____________________ Duly authorized to sign this undertaking for and on behalf of: (Name and Address of Organization) (Seal/Stamp of Organization) Annexure 3: National Pension System-Swavalamban Performance Performance for last five years Target Achievement Targets v/s achievement Year 1 Year 2 Year 3 Year 4 Year 5 Persistency for last 5 years Next five years projections for Core business National Pension System-National Pension System -Swavalamban coverage Swavalamban Year 1: Year 2: Year 3: Year 4 Year 5 Dated this Day of 20 (Signature)___________ Name:______________________ (In the capacity of)____________________ Duly authorized to sign this undertaking for and on behalf of: (Name and Address of Organization) (Seal/Stamp of Organization)
 SCHEDULE VI Pension Fund Regulatory and Development Authority (aggregator) Regulations, 2015 See regulation 20(16) Disclosure of personal information by Aggregator
 1. Personal information means and includes any information that relates to a subscriber or allows a subscriber’s identity to be inferred, directly or indirectly, and includes: a. name and contact information; b. biometric information, in case of individuals; c. information relating to transactions in, or holdings of, financial products; d. information relating to the use of financial services; or e. such other information as may be specified by regulations.
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-pension-fund-regulatory-and-development-authority-act-73cc167136-66ebb9032df4#Provision 27]]
-
-## Provision 3
-
-3. A financial service provider may disclose personal information relating to a subscriber to a third party only if –
-(a) it has obtained prior written informed consent of the subscriber for the disclosure, after giving the subscriber an effective opportunity to refuse consent;
-(b) the subscriber has directed the disclosure to be made;
-(c) the PFRDA has approved or ordered the disclosure, and unless prohibited by the relevant law or regulations, the subscriber is given an opportunity to represent under such law or regulations against such disclosure;
-(d) the disclosure is required under any law or regulations, and unless prohibited by such law or regulations, the subscriber is given an opportunity to represent under such law or regulations against such disclosure.
 

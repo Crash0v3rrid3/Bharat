@@ -139,3 +139,8 @@ Provided that no order under this sub-section shall be passed by the Government 
 (2) Upon such repeal the provisions of section 8 of the Telangana General Clauses Act, 1891 or as the case may be, sub-section (5) of section 3 of the Telangana General Clauses Act, 1308 F shall apply.
 (3) The Andhra Pradesh Public Security Ordinance, 1992 is hereby repealed.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
+- [[Additional Documents/legislation/state-telangana/7b9e3679846666ea-55bfdd1cedcd]]
+

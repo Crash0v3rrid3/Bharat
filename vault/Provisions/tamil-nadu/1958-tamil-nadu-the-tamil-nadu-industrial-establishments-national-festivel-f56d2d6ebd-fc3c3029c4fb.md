@@ -46,8 +46,7 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
+- [[Additional Documents/legislation/state-tamil-nadu/b828ffd24ef277ff-429c1eb052eb]]
 
 ## Provision 4
 

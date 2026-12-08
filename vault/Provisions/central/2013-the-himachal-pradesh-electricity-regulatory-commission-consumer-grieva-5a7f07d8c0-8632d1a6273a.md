@@ -11,6 +11,44 @@ Original: [[Statutes/central/2013-the-himachal-pradesh-electricity-regulatory-co
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Definitions.- (1) In these Regulations, unless the context otherwise requires, -
+(a) “Act” means the Electricity Act, 2003(36 of 2003);
+(b) “Annexure” means the annexure to these Regulations;
+(c) “Commission” means the Himachal Pradesh Electricity Regulatory Commission;
+(d) “complainant” means and includes –
+(i) any consumer or consumers including their legal heirs or successors, having grievance/complaint against a licensee and lodging the same either directly or through their representatives, or
+(ii) any voluntary consumer association or associations, registered under the law for the time being in force and making the complaints in the larger common or similar interest of the consumers, or
+(iii) any person whose electricity connection is disconnected, or
+(iv) an applicant for a new connection for the supply of electricity;
+(d) “grievance” means, and includes any complaint, relating to any fault, imperfection, shortcoming or inadequacy in the quality, nature and manner of performance which has been undertaken to be performed by a licensee in pursuance of a licence, contract, agreement or under the Electricity Supply Code or in relation to the Distribution Performance Standards of the licensees, as specified by the Commission, and includes billing disputes of any nature and matters related to safety of the distribution system having potential of endangering life or property;
+(e) “Forum” means the Forum for Redressal of Grievances of Consumers required to be established, by the distribution licensee, pursuant to sub-section
+(5) of section 42 of the Act and the guidelines contained in these Regulations;
+(g) “licensee” means a licensee authorised to operate and maintain a distribution system for supplying electricity to the consumers in his area of supply and includes a deemed licensee;
+(h) “Member” means the Member of the Forum and includes the Chairperson of the Forum;
+(i) “Ombudsman” means an authority appointed or designated by the Commission, under sub-section (6) of section 42 of the Act, and these Regulations, with whom a representation may be made by any person, who is dissatisfied by the redressal or is aggrieved by the non-redressal of his grievances by the Forum;
+(j) “representation” means the representation made to the Ombudsman by a complainant, who is aggrieved by the order of the Forum (including the partial or full dismissal order), or non-redressal of his grievances by the Forum within the specified time or dissatisfaction with the order issued by the Forum or non-implementation of the Forum’s order by the licensee within the specified time;
+(k) “time lines” means the time specified in Annexure-I or any other provisions of these Regulations for processing any complaint or representation made under these Regulations.
+(2) The other words and expressions used and not defined in these Regulations, but defined in the Act, shall have the meanings respectively assigned to them in the Act.
+
+## Provision 4
+
+4. Interpretation.- These Regulations shall be construed harmoniously with the Electricity Supply Code specified by the Commission under the provisions of clause (x), and the Distribution Performance Standards of the licensee and under clause (za,), of sub-section
+(2) of section 181 of the Act and in case of any inconsistency with these Regulations, Distribution Performance Standards of the licensee and the Electricity Supply Code shall prevail.
+CHAPTER-II
+CONSUMER GRIEVANCES REDRESSAL FORUM (CGRF)
+
+## Provision 5
+
+5. Establishment of Forum.- (1) Every distribution licensee shall, within six months, from the grant of licence, establish, in its area of supply, under sub-section (5) of section 42 of the Act, a Forum for Redressal of Grievances of the consumers, in accordance with the guidelines contained in these Regulations:
+Provided that the distribution licensee may, by an order, after considering factors such as the number of representations received, disposal of representation within the specified time limit, ease of access for the consumer and the geographical area, establish more than one Forum in its area of supply and in that event each such Forum shall have the jurisdiction as the distribution licensee, out of its total area of supply, define the territorial jurisdiction of each Forum in such order.
+(2) In order to ensure that all grievances are disposed of within the specified time limit the Commission may, from time to time, direct the licensee to increase the number of Forums.
+
+## Provision 6
+
+6. Headquarters of Forum.- The head office of the Forum shall be preferably at the headquarters of the distribution licensee. The Forum may, with the overall objective of ensuring that the complaints/grievances are heard and redressed within the time limit specified under these Regulations, conduct its sittings preferably at the Revenue Divisional headquarters or at such other places, within its area of jurisdiction, as may be considered necessary and proper by it.
+
 ## Provision 7
 
 7. Constitution of Forum and a Appointments of its Members. - (1) The Forum shall consist of three Members including the Chairperson, who shall be persons of experience, ability, integrity and standing, and out of them –
@@ -29,18 +67,33 @@ Provided that a person to be nominated as Independent Member of the Forum shall 
 (v) has so abused his position as to render his continuance in office prejudicial to public interest; or
 (vi) has been guilty of proven misbehaviour.
 (3) The licensee shall immediately after the appointment of the Members (other than the Independent Member) but not later than seven days after the appointment, provide details to the Commission regarding qualifications and experience of the Chairperson or other Member, as the case may be.
+
+## Provision 8
+
 8. Removal of Member.- (1)An existing Member shall be liable to be removed from his office forthwith on any of the grounds mentioned in sub- regulation (2) of regulation 7.
 (2) No Member shall be removed from his office on any ground specified in sub-regulation (2) of regulation 7, unless the licensee has held an independent inquiry in accordance with such procedure as be directed by the Commission:
 Provided further that the Independent Member, nominated by the Commission under clause(ii) of sub-regulation (1) of regulation 7, shall be removed from his office only after the prior approval of the Commission.
+
+## Provision 9
+
 9. Presiding Officer of the Forum.- (1) The Member of the Forum appointed, by the licensee, under sub-clause(a) of clause (i) of sub-regulation (1) of regulation 7, shall be the Chairperson of the Forum.
 (2) The Chairperson shall have the general powers of superintendence and control over the Forum.
 (3) In case the Chairperson of the Forum is unable to discharge the functions owing to his absence, illness or any other cause, the Member appointed under sub-clause(b) of clause(i) of sub-regulation (1) of regulation 7, shall discharge the functions of the Chairperson, until the day when the Chairperson assumes his office.
+
+## Provision 10
+
 10. Tenure of Members.-(1)Every Member to be appointed by the licensee under Clause
 (i) of sub-regulation (1) of regulation 7, shall be appointed, and shall ordinarily hold office as such, for a period minimum of one year, but not exceeding three years:
 Provided that no Member, other than the Independent nominated Member of the Forum, shall hold office as such, after he ceases to be the officer of the licensee;
 (2) The Independent Member, nominated by the Commission, under Clause (ii) of sub-regulation (1) of regulation-7 shall hold office as such for a period of three years:
 Provided that no Independent Member of the Forum shall hold office as such, after he attains the age of sixty five years.
+
+## Provision 11
+
 11. Voting and consensus.- Two Members shall form the quorum for the Forum’s meeting and proceedings before the Forum and each Member shall have one vote. In case of equality of votes on any issue, the Chairperson or in his absence the person presiding shall have the second or casting vote.
+
+## Provision 12
+
 12. Vacancies.- (1) The licensee shall ensure that the post of a Member is not kept vacant for the period of more than 30 days:
 Provided that in case the licensee is unable to fill the vacant post within a period of 30 days, the Commission may, at the request of the licensee, grant such additional time, as it deems fit, to the licensee for the purpose of filling up of such vacancy.
 (2) No act or proceedings of the Forum shall be deemed to be invalid by reason of any defect in the constitution of the Forum or by reason of the existence of a vacancy amongst its Members.
@@ -52,12 +105,21 @@ Provided that in case the licensee is unable to fill the vacant post within a pe
 (1) of regulation 7; shall be governed by the terms and conditions of their employment with such a licensee and shall continue to draw the same salary as they are entitled to as regular employees of the licensee; and
 (b) the Independent Member nominated by the Commission under clause(ii) of sub- regulation (1) of regulation 7; shall be such as may be determined by theCommission.
 (2) The salary, allowances and other terms and conditions of service of the Member shall not be varied to his disadvantage after his appointment.
+
+## Provision 14
+
 14. Secretariat.- (1) The office, staff and other facilities required by the Members of the Forum, for efficient functioning of the Forum shall be provided by the licensee.
 (2) Out of such staff one person, not below the rank of the Section Officer or its equivalent, shall be designated as the full time Secretary of the Forum.
 (3) The expenses of the Forum, including all salaries, honorarium and allowances payable to the Members and its staff, shall be allowed as pass through expense in the Annual Revenue Requirements of the licensee.
+
+## Provision 15
+
 15. Particulars of the Forum to widely published.- The name, location, e-mail address, telephone and fax numbers of the Forum, shall be widely published through newspapers and displayed on the website and all the offices of the licensee and the Commission, and shall be intimated to the consumers through electricity bills. These particulars shall also be publicized through electronic media.
 CHAPTER-III
 RIGHT TO APPROACH THE FORUM
+
+## Provision 16
+
 16. Right to approach the Forum.- (1) The Complainant shall, in respect of matters falling under the jurisdiction of the Forum, have the right to approach the Forum directly, without exhausting any other remedy available to him through any Internal Executive Disputes Redressal Mechanism other than the Forum established under these Regulations existing within the licensee;
 (2) The Complainant can also approach the Forum in the following events:-
 (i) if the licensee fails to register a grievance/complaint; or
@@ -65,6 +127,9 @@ RIGHT TO APPROACH THE FORUM
 (iii) if the consumer/complainant is not satisfied with the redressal of hisgrievance/complaint by the licensee.
 CHAPTER-IV
 PROCESS FOR SUBMISSION AND REDRESSAL OF GRIEVANCES
+
+## Provision 17
+
 17. Submission of grievances.- (1) The complainant may submit his grievance, either in person or through post, e-mail or fax or online through the website of the Forum, giving the particulars of his grievance as specified in ANNEXURE-II:
 Provided that the Complainant shall, apart from three copies of his complaint/grievance for the use of the Forum, also submit to the Forum one additional copy for each of the respondents to be included as parties, either by Post or in person, even in cases where the representation is originally submitted through e-mail, fax or online:
 Provided that all the copies of the complaint/grievance to be submitted in aforesaid manner shall be complete in all respects, including the Annexure etc.:
@@ -80,6 +145,9 @@ Provided further that in case of receipt of grievance in the Complaint Receiving
 (6) On receipt of complaint made under sub-regulation(1) of this regulation, the Forum may, by order under intimation to the Complainant, allow the complaint to be proceeded with or rejected:
 Provided that no grievance shall be rejected, unless the Complainant has been given an opportunity of being heard.
 (7) Where a complaint is allowed to be proceeded with under sub-regulation(6), the Forum may proceed with the complaint in the manner provided under these Regulations.
+
+## Provision 18
+
 18. Prioritization of complaints.- As far as is possible and practical, the grievances shall be prioritized for redressal based on the following priority order:-
 (1) safety related issues
 (2) non-supply, connection/disconnection/quality/reliability of supply.
@@ -87,6 +155,9 @@ Provided that no grievance shall be rejected, unless the Complainant has been gi
 (4) billing-related issues
 (5) other issues:
 Provided that it should be ensured that all grievances are disposed of within the time lines specified under these Regulations.
+
+## Provision 19
+
 19. Limitations/ pre-conditions for submission of grievance. - The Forum may reject the grievance at any stage under any or more of the following circumstances:-
 (a) in cases where proceedings in respect of the same matter and between the same Complainant and the licensee are pending before any court, tribunal, arbitrator or any other authority, or a decree or award or a final order has already been passed by any such court, tribunal, arbitrator or authority;
 (b) in cases which fall under sections 126, 127, 135 to 139, 152, and 161 of the Act;
@@ -95,22 +166,43 @@ Provided that it should be ensured that all grievances are disposed of within th
 (i) frivolous, vexatious, malafide;
 (ii) without any sufficient cause; or
 (iii) where there is no prima facie loss or damage or inconvenience caused to the Complainant or the consumers who are represented by an association or group of consumers.
+
+## Provision 20
+
 20. Process. - (1) The Forum shall forward a copy of the grievance to the officer designated by the licensee authorised to accept the service of notices, and to appear and defend on its behalf and where no such officer is designated by the licensee, to the concerned officer of the licensee or the employee / employees / department named in the grievance.
 (2) The designated officer or the concerned officer, as the case may be, of the licensee shall furnish para-wise comments to the Forum on the grievance within the time lines specified in Annexure-I, failing which the Forum shall proceed on the basis of the material available on record.
 (3) The Forum may call for any record from the licensee or from the Complainant as is relevant for examination and disposal of the grievance, and both the parties shall be under obligation to provide such information, document or record as the Forum may call for and where a party fails to furnish such information, document or record and the Forum is satisfied that the party in possession of the record is withholding it deliberately, it may draw an adverse inference in relation thereto.
+
+## Provision 21
+
 21. Inspection. - (1) The Forum may direct the licensee to undertake an inspection or engage a third party to undertake such inspection with regard to the grievance, as may be required for expeditious redressal of the grievance or it may in special circumstances of a case and recording reasons therefore and at the instance and request of the Complainant, engage a third party (other than the licensee) to undertake inspection and obtain an independent report.
 (2) The expenses of such third-party inspection, except expenses of inspection at the request of the Complainant, shall be borne by the licensee, and to the extent reasonable and justifiable, such expenses shall be allowed as pass through expense in the determination of tariff in accordance with the relevant Regulations of the Commission:
 Provided that if inspection is taken up at the request of the Complainant, the expenses shall be deposited in advance by him, which may or may not be refunded by the Forum depending on whether the grievance is found to be of substance or not.
+
+## Provision 22
+
 22. Promotion of settlement by conciliation.- The Forum may in appropriate cases call the designated officer or the concerned officer of the licensee, as the case may be, for negotiations in order to seek redressal of the grievance filed before it and if the matter is settled through negotiations, it may be recorded as a decision and conveyed to the Complainant and the licensee by the order of the Forum.
+
+## Provision 23
+
 23. Hearing of representations.- (1) Where the Forum comes to the conclusion that the Complainant and the designated officer or the concerned officer of the licensee, as the case may be, are required to be heard for redressal of a grievance, the Forum shall call the Complainant and the designated officer or the concerned officer, as the case may be, with the details of the case and documents, if any, as may be necessary.
 (2) Where the complainant or the licensee or his representative is unable to appear before the Forum on the date fixed for hearing on more than two occasions consecutively the Forum may, for reason to be recorded in writing, dispense with the presence of such person and may decide the grievance ex-parte.
 (3) No adjournment shall ordinarily be granted by the Forum, unless sufficient cause is shown and the reasons for grant of adjournment have been recorded in writing by the Forum.
 (4) In cases where the Forum decides to grant the prayer made by any of the party for adjournment, it shall also make an order as to the cost, occasioned by the adjournment, which shall not be less than Rs. 1,000/- for each adjournment, to be paid by the defaulting party to the non-defaulting party and /or to the Forum:
 Provided that in case where the adjournment is sought by any party for the first time, no such cost shall be awarded.
+
+## Provision 24
+
 24. Appearance through an Advocate.- A complainant, distribution licensee or any other person who is a party to any proceedings before the Forum may either appear in person or authorise any person, other than an Advocate (within the meaning of the Advocates Act, 1961), to present his case before the Forum and to do all or any of the acts for the purpose.
+
+## Provision 25
+
 25. Interim Order. - Upon request of the complainant, the Forum may issue such interim orders pending final disposal of the grievance as it may consider necessary:
 Provided that the Forum shall have the power to pass such an interim order in any proceeding, hearing or matter before it, as it may consider appropriate if the complainant satisfies the Forum that prima facie, the distribution licensee has threatened or is likely to remove or disconnect the electricity connection, and has or is likely to contravene any of the provisions of the Act or any rules and regulations made thereunder or any order of the Commission, provided that the Forum has jurisdiction on such matters:
 Provided further that, except where it appears that the object of passing the interim order would be defeated by delay, no such interim order shall be passed unless the opposite party has been given an opportunity of being heard and an amount equal to ⅓ rd of the disputed amount is deposited in cash with the licensee and documentary evidence of such deposit has been furnished.
+
+## Provision 26
+
 26. Issuance of Order.- (1) On receipt of the comments from the licensee or otherwise and after conducting or having made such inquiry or local inspection conducted as the Forum may consider necessary, and after affording reasonable opportunity of being heard to the parties, the Forum shall take a decision.
 (2) If, after the completion of the proceedings, the Forum is satisfied that the allegations contained in the grievance are correct, it shall –
 (a) issue an order to the distribution licensee directing it to do one or more of the following things in a time-bound manner, namely:-
@@ -127,8 +219,14 @@ Provided that in the event of a grievance being disposed off after the specified
 (ii) on account of some mistake or error apparent from the face of the record;
 (iii) for any other sufficient reasons.
 (8) The Forum shall, within 30 days from the date of receipt of an application under sub-regulation (7) of this regulation, accept or reject such application.
+
+## Provision 27
+
 27. Compliance of the order of Forum. - (1) The licensee shall comply with the order of the Forum within 21 days or within such shorter period as may be directed by an order made by the Forum, from the date of receipt of the order. In appropriate cases, considering the nature of the case, the Forum, upon the request of the licensee, may extend the period for compliance of its order up to a maximum of three months. xxxxxxxxxxxx.
 (2) The concerned officer of the licensee shall furnish a compliance report of the order of the Forum within seven days from the date of compliance, to the Forum and to the complainant. The Forum shall keep a record of the compliance of its orders and review the same every month. In case of non-compliance of its orders, the Forum shall take up the matter with the higher authorities of the licensee for compliance. If even after that the order is not complied with, the Forum shall inform the Commission regarding such non-compliance.
+
+## Provision 28
+
 28. Representation against the Forum’s Order.- (1) A complainant may prefer a representation before the Ombudsman appointed/ designated by the Commission under the following circumstances:-
 (a) if the complainant is aggrieved by the non-redressal of the grievance by the Forum within the period specified,
 (b) if the complainant is not satisfied with the order passed by the Forum, and
@@ -138,6 +236,9 @@ Provided that in the event of a grievance being disposed off after the specified
 (b) in case the complainant is not satisfied with the Order passed by the Forum, within 30 days after issuance of the Order by the Forum;
 (c) if the complainant is aggrieved by the non-implementation of the Forum’s Order, by the licensee, within 30 days after the time limit specified for the implementation of the Order.
 (3) The Forum may settle any grievance in terms of an agreement reached between the parties at any stage of the proceedings before it and there shall be no right of representation before the Ombudsman against such an order.
+
+## Provision 29
+
 29. Reporting requirements.- (1) The Forum shall, within 15 days of the close of the quarter to which it relates, submit a quarterly report on disposal of grievances and also giving such details as the Commission may require, to the licensee, Commission and Ombudsman.
 (2) The quarterly report should be submitted in accordance with the format as specified in ANNEXURE III.
 (3) The Forum shall, within 45 days of the close of the financial year to which it relates, also furnish a yearly report containing a general review of the activities of the Forum during the financial year to the licensee, Commission and Ombudsman.
@@ -146,6 +247,9 @@ Provided that in the event of a grievance being disposed off after the specified
 (b) facilitate capacity building of the licensee to develop and implement a comprehensive consumer awareness vis-à-vis public interaction programme, explaining to the consumers their rights as consumers serviced by the licensee.
 CHAPTER-V
 OMBUDSMAN
+
+## Provision 30
+
 30. Qualifications, terms of appointment and removal of Ombudsman.- (1) In terms of sub-section (6) of section 42 of the Act, the Commission may, from time to time, appoint or designate a person as the Ombudsman to discharge the functions in accordance with sub-section (7) of section 42 of the Act.
 (2) The Commission may appoint or designate more than one Ombudsman for a licensee or a common Ombudsman or Ombudsman for two or more licensees considering factors such as the number of representations received, disposal of representations within the specified time limit, ease of access for the consumers and the geographical area.
 (3) The Commission shall invite applications through public advertisement for the appointment of the Ombudsman, and shall also form a Selection Committee for recommending names for the appointment of the Ombudsman by the Commission.
@@ -162,6 +266,9 @@ OMBUDSMAN
 (8) The Ombudsman shall hold office for a fixed term of three years:
 Provided that the Ombudsman shall not hold office as such after he attains the age of 65 years.
 (9) The Ombudsman may, by giving three month’s written notice or paying three months consolidated emoluments in lieu of the notice period, resign from his office.
+
+## Provision 31
+
 31. Office of the Ombudsman.- (1) The Ombudsman’s office shall preferably be located in the capital city of the State or at any District headquarters in the State:
 Provided that the Ombudsman may hold hearings or proceedings at various places, within the State, in order to expedite the disposal of representations received before him.
 (2) The Ombudsman appointed under sub- regulation (1) shall devote his whole time to the affairs of his office.
@@ -170,11 +277,17 @@ Provided that the Ombudsman may hold hearings or proceedings at various places, 
 (5) The Commission shall approve the budget estimates along with quarterly expenditure phasing for the year before the commencement of the financial year and the licensee shall release quarterly advance accordingly in the last month of the previous quarter for every succeeding quarter to the Ombudsman’s office.
 (6) The licensee shall make provision in the Annual Revenue Requirement of all expenses for recovery through tariff and actual expenses shall be adjusted during true up.
 (7) The name, location, email address and telephone numbers of the Ombudsmen shall be widely publicised through newspapers and displayed on the websites and the offices of the licensees and the Commission, and shall be intimated to the consumers through electricity bills. These may also be publicised through electronic media.
+
+## Provision 32
+
 32. Submission of Representation.- (1) The complainant may submit his representation, either in person or through post, e-mail or fax or on line through the website of the Ombudsman, giving the particulars of his grievance as specified in ANNEXURE-IV.
 (2) The representation under sub-regulation (1) shall be accompanied by the fees specified in the Table below, through Demand Draft or electronic payment mode – Table Sl. Nature of Representation Applicable fees for each No. representation in (Rs.)
 1. In relation to Low Voltage (LV) power supply 100/-
 2. In relation to High Voltage (HV) power supply 500
 3. In relation to Extra High Voltage power supply 1000/-
+
+## Provision 33
+
 33. Pre-conditions/ limitations for entertaining complainant’s representation.-
 (1) The representation may be entertained by the Ombudsman only if all of the following conditions are satisfied that:-
 (a) it has been filed by the complainant being the aggrieved consumer or the association representing the consumer/s;
@@ -194,11 +307,17 @@ Provided that the Ombudsman may entertain a representation after the expiry of t
 Provided that the decision of the Ombudsman in this regard shall be final and binding on the complainant and the distribution license:
 Provided further that no representation shall be rejected in respect of sub-clauses
 (a), (b) and (c) unless the complainant has been given an opportunity of being heard.
+
+## Provision 34
+
 34. Promotion of settlement by conciliation. - (1) As soon as it may be practicable to do so, but not later than seven days from the date of receipt of the representation, the Ombudsman shall serve a notice to the concerned officer of the licensee named in the representation along with a copy of the representation and endeavour to promote a settlement of the representation by mutual agreement between the complainant and the licensee through conciliation or mediation.
 (2) For the purpose of facilitating settlement of the representation, the Ombudsman may follow such procedures, as he may consider appropriate.
 (3) When a representation is settled through mediation of the Ombudsman, the Ombudsman shall make a recommendation which he thinks fair in the circumstances of the case and shall send the copies of the recommendation to the complainant and the licensee.
 (4) If the complainant and the licensee accept the recommendations of the Ombudsman, they will send a communication in writing, within 15 days of the date of receipt of the recommendations, stating clearly that the settlement communicated is acceptable to them, in totality, in terms of the recommendations made by the Ombudsman, and are in full and final settlement of the representation.
 (5) The Ombudsman shall make a record of such an agreement in his order and thereafter close the case.
+
+## Provision 35
+
 35. Hearing of representations.- (1) After registering the representation, the Ombudsman, within seven days of registration, shall call for records relating to the representation from the concerned Forum and the concerned Forum shall send the entire records, within seven days from the date of receipt of such notice, to the office of the Ombudsman.
 (2) The Ombudsman may require the licensee or any of the officials, representatives or agents of the licensee to furnish documents, books, information and data as may be required to decide the representation and the licensee shall duly comply with such requirements of the Ombudsman.
 (3) Where the representation is not settled by agreement within a period of 30 days from the date of receipt of the representation or within such extended period as the Ombudsman may deem fit duly considering the overall time limit specified, the Ombudsman may determine the manner, the place, the date and the time of the hearing of the matter as the Ombudsman considers appropriate.
@@ -211,6 +330,9 @@ Provided further that no representation shall be rejected in respect of sub-clau
 Provided that the Ombudsman shall have the power to pass such an interim order in any proceeding, hearing or matter before it, as it may consider appropriate if the complainant satisfies the Ombudsman that prima facie the distribution licensee has threatened or is likely to remove or disconnect the electricity connection, and has or is likely to contravene any of the provisions of the Act or any rules and regulations made thereunder or any order of the Commission, provided that, the Ombudsman has jurisdiction on such matters:
 Provided further that, except where it appears that the object of passing the interim order would be defeated by delay, no such interim order shall be passed unless the opposite party has been given an opportunity of being heard.
 (2) The Ombudsman shall be guided by the principles of natural justice, and subject to the other provisions of these Regulations, the Ombudsman shall have power to regulate its own procedure.
+
+## Provision 37
+
 37. Issuance of Order.- (1) The Ombudsman shall pass a written order giving reasons for all his findings and stating the nature of the reliefs to which the complainant is entitled as per the order.
 (2) The Ombudsman shall pass an order as early as possible, but in any case, within 60 days from the date of receipt of the representation and where there is delay in the disposal of a representation within the said period, the Ombudsman shall record the reasons for such delay.
 (3) The order passed by the Ombudsman shall set out -
@@ -228,6 +350,9 @@ Provided further that, except where it appears that the object of passing the in
 (ii) on account of some mistake or error apparent from the face of record;
 (iii) for any other sufficient reasons.
 (9) The Ombudsman shall, within 30 days from the date of receipt of an application under sub-regulation (8) of this regulation, accept or reject such application.
+
+## Provision 38
+
 38. Reporting requirements.-(1) The Ombudsman shall, within 30 days of the close of the period to which it relates, submit to the Commission a half-yearly report on all the representations filed before it.
 (2) The report shall cover-
 (a) facts of the representations;
@@ -241,7 +366,13 @@ Provided further that, except where it appears that the object of passing the in
 (b) facilitate capacity building of the licensee to develop and implement a comprehensive consumer awareness public interaction programme, explaining to the consumers their rights as consumers serviced by the licensee.
 CHAPTER –VI
 MISCELLANEOUS
+
+## Provision 39
+
 39. Power to remove difficulties.- If any difficulty arises in giving effect to any provisions of these Regulations, the Commission may, by a general or special order, direct the distribution licensee, the Forum or the Ombudsman to take suitable action, not being inconsistent with the Act, which appears to the Commission to be necessary or expedient for the purpose of removing the difficulties.
+
+## Provision 40
+
 40. Repeal and savings.- (1) The Himachal Pradesh Electricity Regulatory Commission (Guidelines for Establishment of Forum for Redressal of Grievances of Consumers) Regulations, 2003 and the Himachal Pradesh Electricity Regulatory Commission (Electricity Ombudsman) Regulations, 2004, are hereby repealed.
 (2) Notwithstanding such repeal –
 (a) anything done or any action taken or purported to have been done or taken including any appointment made, or any document or instrument executed or any direction given under the repealed regulations, shall, in so far as it is not inconsistent with the provisions of these Regulations, be deemed to have been done, taken, made or given under the corresponding provisions of these Regulations;
@@ -314,18 +445,4 @@ SUBMISSION OF REPRESENTATION BEFORE OMBUDSMAN Date*: __________ To The Ombudsman
 (d) The subject matter of the present representation has not been decided by any competent Authority/court/arbitrator, and is not pending before any such authority / court / arbitrator. Yours faithfully (Signature) (Complainant’s name in block letters) NOMINATION – (If the Complainant wants to nominate his representative to appear and make submissions on his behalf before the Ombudsman, the following declaration should be submitted.) I/We the above named consumer hereby nominate Shri/Smt. ……………………………………………………………………and whose address is ……..………………………………………………………………………………………… …………………………………………………………………………… ………...as my/our REPRESENTATIVE in the proceedings and confirm that any statement, acceptance or rejection made by him/her shall be binding on me/us. He/She has signed below in my presence.
 ACCEPTED (Signature of Representative) (Signature of Complainant) Notification and Orders issued Under The Himachal Pradesh Electricity Regulatory Commission (Consumer Grievances Redressal Forum and Ombudsman) Regulations, 2013
 NOTIFICATION Shimla, the 29th July, 2013 No. HPERC/Secy/610-A/2013:- In supersession of Order No.HPERC/Secy./610/AS/ MST/ /2008 dated 8th September, 2008 published in Rajpatra, Himachal Pradesh, dated the 11th September, 2008, the Himachal Pradesh Electricity Regulatory Commission in exercise of the power conferred by clause (b) of sub-regulation(1) of regulation 13 of Himachal Pradesh Electricity Regulatory Commission(Consumers Grievances Redressal Forum and Ombudsman) Regulations, 2013, hereby makes the following Order to determine the salary and allowances of the Nominated Independent Member of the consumers Grievances Redressal Forum (CGRF):-ORDER
-1. Short title and commencement.- (i) This Order may be called Himachal Pradesh Electricity Regulatory Commission (salary and other Allowances of the Nominated Independent Member of the Consumers Grievances Redressal Forum) Order,2013.
-(ii) This Order shall came into force on the date of its publication in the Rajpatra Himachal Pradesh.
-2. Remuneration and other Expenses.- (1) The nominated Independent Member of the Forum shall be paid-
-(i) a consolidated amount of Rs.25,000/-(rupees twenty five thousand only) per month towards remuneration; and
-(ii) such a member, on completion of his/her service as such for each period of one year rendered, after the commencement of this Order, shall be entitled to an hike of 10% of the consolidated amount:
-(iii) for official journeys outside the headquarters of the Forum; TA/DA as admissible to Grade-I Officer of the Licensee.
-(iv) conveyance allowance of Rs. 6000/- (Rupee six thousand only) per month, unless otherwise ordered by the Commission.
-Provided that the nominated Independent Member, who is functioning as such on the commencement of this order, shall be paid a consolidated amount of Rs.30,000/- (rupees thirty thousand only) per month, without any further hike. This revised rate will be paid to him w.e.f. 1st April, 2013.
-(2) The expenditure on account of above shall be borne by the Distribution Licensee(s). By order of the Commission -Sd-Secretary The HPERC (Terms and Conditions for appointment of Electricity Ombudsman) Order, 2014 and sub-regulation (4) of regulation 30 of HPERC (Consumer Grievances Redressal Forum on Ombudsman) Regulations, 2013.
-NOTIFICATION Dated, the 18th April, 2017 No.HPERC/Secy/609/-B/SK/RM/2017-142-146.—In exercise of the powers vested under sub-section (6) of section 42 of the Electricity Act, 2003 read with the Himachal Pradesh Electricity Regulatory Commission (Terms and Conditions for appointment of Electricity Ombudsman) Order, 2014 and sub-regulation (4) of regulation 30 of HPERC (Consumer Grievances Redressal Forum on Ombudsman) Regulations, 2013 as amended from time to time, the Himachal Pradesh Electricity Regulatory Commission is pleased to appoint Er. S.K.Sharda, Chief Engineer (Retd.) as Electricity Ombudsman for a term of 3 years from the date of his entering upon the said office or until he attains the age of 65 years, whichever is earlier. Other terms and conditions of his services shall be such as notified in Himachal Pradesh Electricity Regulatory Commission (Terms and Conditions for appointment of Electricity Ombudsman) Order, 2014. He shall have to take oath of office and secrecy before the Chairperson, Himachal Pradesh Electricity Regulatory Commission before entering upon his office. By order of the Commission, Sd/-Secretary.
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 42]]
 

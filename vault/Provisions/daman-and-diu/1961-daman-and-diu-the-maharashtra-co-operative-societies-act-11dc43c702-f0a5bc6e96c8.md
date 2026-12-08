@@ -17,121 +17,11 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) in the case of the Registrar, the Additional or Joint Registrar, in the office of the Registrar, and
 (b) In the case of a person appointed to assist the Registrar, the senior-most officer holding the next higher post, in the respective office. Shall unless other provision has been made in that behalf, hold temporarily the office of the Registrar or, as the case may be, of the person appointed to assist the Registrar in addition to his own office and shall be held to be the Registrar or the person appointed to assist the Registrar under this Act, until the Registrar or the person appointed to assist the Registrar resumes his office, or until such time as the successor is duly appointed and takes charge of his appointment.
 
-## Provision 16
+## Provision 40
 
-16. Change of liability.—
-(1) Subject to the provisions of this Act and the rules, a society may, by amendment of its bye-laws, change the form or extent of its liability.
-(2) When a society has passed a resolution to change the form or extent of its liability, it shall give notice thereof in writing to all its I members and creditors and notwithstanding anything in any bye-law or / contract to the contrary, any member or creditor shall, during a period of one month from the date of service of such notice upon him, have the option of withdrawing his shares, deposits or loans.
-(3) Any member or creditor, who does not exercise his option within the period specified in sub-section (2), shall be deemed to have assented to the change.
-(4) An amendment of the bye-laws of a society, changing the form or extent of its liability, shall not be registered or take effect until, either—
-(a) all members and creditors have assented, to deemed to have assented, thereto as aforesaid; or
-(b) All claims of members and creditors who exercise the option, given by sub-section
-(2), within the period specified therein, have been met in full or otherwise satisfied.
-
-## Provision 19
-
-19. Reconstruction of societies.— Where a proposal for a compromise or arrangement-
-(a) between a society and its creditors, or
-(b) between a society and its members, is approved at a special general meeting, called for the purpose, the Registrar may, on the application of the society or of any member or of any creditor of the society, or in the case of a society, which is being wound up, of the Liquidator, order reconstruction in the prescribed manner of the society.
-
-## Provision 22
-
-22. Person who may become member.—
-(1) Subject to the provisions of section 24, no person shall be admitted as a member of society except the following, that is to say-
-(a) an individual; who is competent to contract under the Indian Contract Act, 1872,
-(b) a firm, company or any other body corporate constituted under any law for the time being in force, or a society registered under the Societies Registration Act, 1860;
-(c) a society registered, or deemed to be registered under this Act;
-(d) the State Government or the Central Government;
-(e) a local authority;
-(f) a public trust registered under any law for the time being in force for the registration of such trusts:
-Provided that, the provisions of clause (a) shall not apply to an individual seeking admission to a society exclusively formed for the benefit of students of a school or college:
-Provided further that, subject to such terms and conditions as maybe laid down by the State Government by general or special order, a firm or company may be admitted as a member only of society which is a federal or urban society or which conducts or intends to conduct an industrial undertaking -
-Provided also that, any firm or company, which is immediately before the commencement of this Act, a member of a society deemed to be registered under this Act, shall have, subject to the other provisions of this Act, the right to continue to be such member on and after such commencement
-Explanation: For the purpose of this section an “urban society” means a society the business of which mainly falls within the limits of a municipal corporation, municipality, cantonment or notified area committee. (1-A) Not withstanding anything contained in sub section (1) the State Government may, having regard to the fact that the interest of any person or class of persons conflicts or likely to conflict with the objects of any society or class of persons conflicts or likely to conflict with the objects of any society or class of societies, by general or special order, published in the Official Gazette, declare that any person or class of persons engaged in or carrying on any profession, business or employment shall be disqualified from being admitted, or for continuing, as members or shall be eligible for membership only to a limited extent of any specified society or class of societies, so long as such person or persons are engaged in or carry on that profession, business or employment (as the case may be; and the question whether a person is or is not so engaged in or carrying on any profession business or employment or whether a person belongs or does not belong to such class of persons as declared under this sub section and has or has not incurred a disqualification under this sub section shall be decided by the Registrar under section 11. (1-B) Notwithstanding anything contained in sub section (1) where the Registrar has decided under Section 11 that a person has incurred a disqualification under sub section (1-A), the Registrar or the person not below the rank of District Deputy Registrar of Cooperative Societies, authorized by him in this behalf, may, by order, remove such person from membership of the society; and such person shall cease to be a member of the society on expiration of a period of one month from the date of receipt of;such order by him.
-(2) Where a person Is refused admission as a member of society, the decision (with the reasons therefore) shall be communicated to that person within fifteen days of the date of the decision, or within three months from the date of receipt of the application for admission, whichever is earlier. If the society does not communicate any decision to the applicant within three months from the date of receipt of such application, the applicant shall be deemed to have been admitted as a member of the society. If any question arises whether a person has become a deemed member or otherwise, the same shall be decided by the Registrar after giving a reasonable opportunity of being heard to all the concerned parties.
-
-## Provision 25
-
-25. Cessation of membership— A person shall cease to be a member of a society on his resignation from the membership thereof being accepted, or on the transfer of the whole of his share or interest in the society to another member, or on his death, or removal or expulsion 'from the society, or where a firm, company, any other corporate body, society or trust is a member on its dissolution or ceasing to exist. 25-A. Removal of names of members from Membership registers— The committee of a society shall remove from the register of its members the name of a person who has ceased to be a member or who stands disqualified by or under the provisions of this Act for being the member or continuing to be the member of a society:
-Provided that, if the society does not comply with the requirement of this section, the Registrar shall direct such society to remove the name of such person, and the society shall be bound to comply with such direction.
-
-## Provision 33
-
-33. Liability of past member and estate of deceased member.—
-(1) Subject to the provisions of sub-section (2), the liability of a past member or of the estate of a deceased member, of a society for the debts of the society as they stood;
-(a) in the case of a past member, on the date on which he ceased to be a member; and
-(b) in the case of a deceased member, on the date of his death, shall, continue for a period of two years from such date
-(2) Where a society is ordered to be wound up under any provisions of this Act, the liability of a past member or of the estate of a deceased member, who ceased to be a member or died, within two years immediately preceding the date of the order of winding up, shall continue until the entire liquidation proceedings are completed; but such liability shall extend only to the debts of the society as they stood on the date of his ceasing to be a member or death, as the case may be.
-
-## Provision 34
-
-34. Insolvency of members.— Notwithstanding anything contained in the Presidency-towns Insolvency Act, 1909, the Provincial Insolvency Act, 1920, or any corresponding law for the time being in force, the dues of a society from a member, in insolvency proceeding against him, shall rank in order of priority next to the dues payable by him to Government or to a local authority.
-
-## Provision 37
-
-37. Address of societies.— Every society shall have an address, registered in accordance with the rules, to which all notices and communications may be sent; and the society shall, send notice in writing to the Registrar, of any change in the said addresses, within thirty days thereof.
-
-## Provision 38
-
-38. Register of members.—
-(1) Every society shall keep a register of its members and enter therein the following particulars, that is to say,—
-(a) the name, address and occupation of each member;
-(b) in the case of a society having share capital, the share held by each member,
-(c) the date on which each person was admitted a member;
-(d) the date on which any person ceased to be a member; and
-(e) such other particulars as may be prescribed:
-Provided that, where a society has by or under this Act, permitted a member to transfer his share or interest on death to any person, the register shall also show against the member concerned the name of the person entitled to the shire or interest of the member, and the date on which the nomination was recorded.
-(2) The register shall be prima facie evidence of the date on which any person was admitted to membership, and of the date on which he ceased to be a member.
-
-## Provision 39
-
-39. Copy of Act, etc., to be open to inspection.— Every society shall keep at the registered address of the society, a copy of this Act and the rules and of its bye-laws and a list of members, open to inspection to the public, free of charge, during office hours or any hours fixed by the society therefore.
 40. Admissibility of copy of entry of evidence.-
 (1) A copy of any entry in any book, register or list, regularly kept in the course of business and in the possession of a society, shall, if duly certified in such manner as may be prescribed, be admissible in evidence of the existence of the entry and shall be admitted as evidence of the matters and transactions therein recorded in every case where, and to the same extent to which, the original entry would, if produced, have been admissible to prove such matters.
 (2) In the case of such societies, as the State Government may by general or special order direct, no officer of a society shall in any legal proceedings to which the society is not a party, be compelled to produce any of the society's books, the contents of which can be proved under the foregoing sub-section, or to appear as a witness to prove the matters, transactions and accounts therein recorded, unless by order of the Court or a Judge made for special cause.
-
-## Provision 41
-
-41. Exemption from compulsory registration of instruments relating to shares and debentures of society.— Nothing in clauses (b) and (c) of sub-section (1), of section 17, of the Indian Registration Act, 1908, shall apply-
-(a) to any instrument relating to shares in a society, notwithstanding that the assets of the society consist in whole or in part of immovable property; or
-(b) to any debentures issued by any society and not creating, declaring, assigning, limiting or extinguishing any right, title or interest to or in immovable property, except insofar as it entitles the bolder to the security afforded by a registered instrument whereby, the society has mortgaged, conveyed or otherwise transferred the whole or part of its immovable property, or any interest therein to trustees upon trust for the benefit of the holders of such debentures; or
-(c) to any endorsement upon, or transfer of, any debentures issued by any society
-
-## Provision 43
-
-43. Restrictions on borrowings.—
-(1) A society shall receive deposits and loans from members and other persons, only to such extent and under such conditions, as may be prescribed, or specified by the bye-laws of the society.
-(2) If in the opinion of the Registrar it is necessary so to do for ensuring safety of the funds obtained under sub-section (1), for proper utilization of such funds in furtherance of the objects of the society or societies concerned and for keeping them within the borrowing limit as laid down in the rules and bye-laws, the Registrar may, by general or special order, impose additional conditions on any society or class of society or such class of societies may receive deposits, issue debentures or raise loans from any creditor other than a Central Bank.
-
-## Provision 44
-
-44. Regulation of loan making policy.—
-(1) No society shall make a loan to any person other than a member, or on the security of its own shares, or on the security of any person who is not a member:
-Provided that, with the special sanction of the Registrar, a society may make loan to another society
-(2) Notwithstanding anything contained in the foregoing subsection, a society may make a loan to a depositor on the security of his deposit.
-(3) If in the opinion of the State Government, it is necessary in the interest of the society or societies concerned to do so, the State Government may, by general or special order, prohibit, restrict or regulate the lending of money by any society or class of societies on the security of any property:
-Provided that, the Registrar may, for ensuring safety of the funds of the society or societies concerned, for proper utilisation of such funds in furtherance of their objects and for keeping them within the loan making limits laid down in the rules, and bye-laws, with the approval of the Apex Bank, by general, or special order, regulate further the extent, conditions and manner of making loans by any society or class of societies to its members or other societies. 44-(A) Limit on interest in certain cases.— Notwithstanding anything contained in any agreement or any law for the time being in force, a society (including a Co-operative Bank but excluding an Agriculture and Rural Development Bank), shall not for any loan (including rehabilitation loan but excluding long term loan for irrigation or agricultural development purposes or loan exceeding rupees three thousand for non-agricultural or commercial purposes) given by it to any member (including a member-society) for a period not exceeding 15 years, whether the loan was given before or is given after the commencement of the Maharashtra Co-operative Societies (Second Amendment) Act, 1985, recover, in any manner whatsoever, on account of interest, a sum greater than the amount of the principal of the loan.
-
-## Provision 46
-
-46. Charge and set-off in respect of share or interest of members.— A society shall have a charge upon the share or interest in the capital and on the deposits, of a member or past member or deceased member and upon any dividend, bonus or profits payable to such member, respect of any debt due from such member or his estate to the society; and the society may set-off any sum credited or payable to such member in or towards payment of any such debt:
-Provided that, no co-operative bank shall have a charge upon any sum invested with it by a society out of the provident fund established by it under section 71, or its reserve fund; and no co-operative bank shall be entitled to set-off any such sum towards any debts due from the society.
-
-## Provision 47
-
-47. Prior claim of society.—
-(1) Notwithstanding anything in any other law for the time being in force, but subject to any prior claim of Government in respect of land revenue or any money recoverable as land revenue and to the provisions of sections 60 and 61 of the Code of Civil Procedure, 1908.
-(a) Any debt or outstanding demand, owing to a society by any member or past member or deceased member, shall be a first charge;
-(i) upon the crops or other agricultural produce raised in whole or in part whether with or without a loan taken from the society by such member or past member or deceased member
-(ii) upon any cattle, fodder for cattle, agricultural or industrial implements or machinery, or raw materials for manufacture, or work-shop, Godown or place of business supplied to or purchased by such member or past member or deceased member, in whole or in part, from any loan whether in money or goods made to him by the society; and
-(iii) upon any movable property which may have been hypothecated, pledged or otherwise mortgaged by a member with the society and remaining in his custody;
-(b) Any outstanding demands or dues payable to a society by any member or past member or deceased member, in respect of rent, shares, loans or purchase money or any other rights or amounts payable to such society, shall be a first charge upon his interest in the immovable property of the society
-Explanation -The prior claim of Government in respect of dues other than land revenue shall be restricted for the purpose of subsection (1) to the assets created by a member out of the funds in respect of which, the Government has a claim.
-(2) No property or interest in property, which is subject to a charge under the foregoing sub-section, shall be transferred in any manner without the previous permission of the society; and such transfer shall be subject to such conditions, if any, as the society may impose.
-(3) Any transfer made in contravention of sub-section (2) shall be void.
-(4) Notwithstanding anything contained in sub-sections (2) and (3), a society, which has one of its objects, the disposal of the produce of its members, may provide in its bye-laws, or may, otherwise contract with its members, —
-(a) That every such members shall dispose of his produce through the society, and
-(b) That any member, who is found guilty of a breach of the bye-laws or of any such contract, shall reimburse the society for any loss, determined in such manner as may be specified in the bye-laws.
 
 ## Provision 48A
 
@@ -145,22 +35,32 @@ Explanation -The prior claim of Government in respect of dues other than land re
 Provided that, where loans have been taken by the tenderer from more than one society, the purchaser may, keeping in view the extent of the dues, on account of financing of crop or seasonal finance or finance for other agricultural purposes, repayable during a period of not less than eighteen months and not more than five years and the extent of the dues of any Agricultural and Rural Development Bank and subject to such directions (if any) as may be issued by the State Government from time to time, determine the proportion in which the amount of deduction made shall be apportioned between the different lending societies.
 Explanation - For the purposes of this section, "purchaser" shall Include any person who pays the purchase price of any agricultural produce tendered for sale, or by whom payment of such price is made, whether on his own account or as an agent or on behalf of another person.
 
-## Provision 52
+## Provision 73AB
 
-52. Principal State Partnership Fund.—
-(1) An Apex society which is provided with moneys as aforesaid shall, with such moneys, establish a Fund to be called the "Principal State Partnership Fund".
-(2) An Apex society shall utilize the Principal State Partnership Fund for the purpose of
-(a) directly purchasing shares in other societies with limited liability;
-(b) providing money to a society to enable that society (hereinafter in this Chapter referred to as a "Central Society") to purchase shares in other societies with limited liability the latter societies being hereinafter in this Chapter referred to as "Primary societies";
-(c) Making payments to the State Government in accordance with the provisions of this chapter; and for no other purpose.
+73AB. Cessation of membership of committee held by virtue of office under Government etc.--Where a person is elected, co-opted, appointed or nominated as a member of committee of any society by virtue of his holding office under the Central Government or the State Government or in any local authority in any body corporate or in any organisation, he shall cease to be such member on the date on which he ceases to hold such office. 73-B. Reservation of seats on committees of certain societies for Scheduled Castes, Scheduled tribes, Other Backward Classes, De-notified Tribes (Vimukta Jatis), Nomadic Tribes, Special Backward Classes and for members of weaker section and election thereto.—
+(1) Notwithstanding anything contained in this Act or in the rules made there under or in any bye-laws of any society, on the committee of such society or class of societies as the State Government may, by general or special order, direct, four seats shall be reserved,—
+(a) One for the members belonging to the Scheduled Castes or Scheduled Tribes; (a -1) One for the members belonging to the Other Backward Classes; (a -2) One for the members belonging to the De-notified Tribes (Vimukta Jatis), Nomadic Tribes or Special Backward Classes; and
+(b) One for the members belonging to the weaker section.
+(2) The four reserved seats referred to in sub-section (1), shall unless where the bye-laws of the society already provide for the reserved seats, be in addition to the strength of the members of the committee of such a society or class of societies.
+(3) Any individual member of the society, or any elected member of the committee of a member-society, or any member of the committee of a member-society, whether elected, co-opted or appointed under this section, belonging to the Scheduled Castes or Scheduled Tribes, or Other Backward Classes or De-notified Tribes (Vimukta Jatis) or Nomadic Tribes or Special Backward Classes or as the case may be, weaker section, shall be eligible to contest the election to reserved seat and every person who is entitled to vote at the election to the committee shall be entitled to vote at the election to any such reserved seat.
+(4) Where no person is elected to any of the four reserved seats, then;
+(a) In the case of a society other than a society mentioned in clauses (b) and (c), the Chief Executive Officer such as the Chairman. Secretary or Manager or any other Officer by whatever designation called;
+(b) In the case of a society notified under Section 73-IC, the Registrar; and
+(c) In the case of a society specified under Section 73-G, the Collector; shall call a meeting of the elected members of the committee to co-opt a member or, as the case may be, members on the committee from amongst the persons entitled to contest the election under sub-section (3), and such meeting shall be presided over by the Chairman, if it is a society referred to in clause (a), or by the Collector or any other officer authorised by him, if it is a specified society, or by the Registrar or any other officer authorised by him, if it is a notified society. If no member is co-opted at such meeting, the Chairman or the Collector or, where the meeting is presided over by an officer authorised by the Registrar, such officer, as the case may be, shall, within a period of seven days from the date of such meeting, report the fact to the Registrar, and thereupon the Registrar shall, within a period of seven days from the date of receipt of such report by him or where the Registrar himself has presided over such meeting, within a period of seven days from the date of such meeting, appoint on the committee a person or persons, as the case may be, from amongst the persons entitled to contest the election to the reserved seats under sub-section (3).
+Explanation: For the purposes of this section;
+(a) a general or special order, if any, issued by the State Government under Section 73-B as it existed before the date of commencement of the Maharashtra Co-operative Societies (Amendment) Act, 1983 shall be deemed to have been issued under sub-section (1) of this section and shall continue to be in force until duly repealed or amended:
+(b) the expression "Scheduled Castes" includes "Nav-Boudhas" (b-1) the expression "Other Backward Classes, De-notified Tribes (Vimukta Jatis) and Nomadic Tribes and Special Backward Classes" means such classes or parts of or groups within such classes as are declared, from time to time, by the State Government to be Other Backward Classes, De-notified Tribes (Vimukta Jatis) and Nomadic Tribes and Special Backward Classes;
+(c) the expression "members belonging to weaker section" means a member or such class of members as the State Government may, by general or special order from time to time, declare
 
-## Provision 53
+## Provision 73BB
 
-53. Subsidiary State Partnership Fund.—
-(1) A Central Society which is provided with moneys by an Apex Society from the Principal State Partnership Fund shall with such moneys, establish a fund to be called the "Subsidiary State Partnership Fund".
-(2) A Central society shall utilize the Subsidiary State Partnership Fund for the purpose of
-(a) Purchasing shares in Primary Societies;
-(b) Making payments to the Apex Society in accordance with the provisions of this Chapter and for no other purpose.
+73BB. Reservation of seats for employees on committees of certain societies.-
+(1) On the committee of such society or class of societies as the State Government may, by general or special order, direct where the number of permanent salaried employees of the society is 25 or more;
+(a) if the number of members of the committee thereof is 11 or less-one seat; and
+(b) if the number of such members is 12 or more - one additional seat for every 10 members over and above the first 11 members shall be reserved for such employees. The seat so reserved shall be filled by selection made by the recognized union or unions and where there is no union at all or where there is a dispute in relation to such issues including whether a union is recognized or not, then the seats so reserved shall be filed by an election by such employees from amongst themselves in the prescribed manner. Any person selected or elected as a member of the committee to any reserved seat shall not be entitled to be elected as an officer of such society, or to vote at any election of officers
+Explanation - for the purposes of this section the members of the committee shall mean and include elected, appointed, nominated, co-opted as well as ex-officio members of the committee but it shall not include the representatives of the employees
+(2) No employee who is under suspension shall be eligible for being selected or elected or for being constituted as a member under subsection (1).
+(3) Subject to the provisions of sub-section (2), the term of a member representing the employees shall be co-terminus with the term of the committee as provided under the bye-laws of the society and after every fresh election of the members of the committee a fresh selection or election, as the case may be, of a member under sub-section (1), shall be necessary.
 
 ## Provision 73BBB
 
@@ -221,6 +121,17 @@ Provided that where the Collector fails to hold election to the committee of any
 (3) Notwithstanding anything in the bye-laws of any such society, only the committee of management shall be elected by a general body of members of the society; and all other committees authorised by or under the bye-laws may be constituted only by electing or appointing persons from among the persons who are members of the committee of management, and all such committees shall be sub-committees of the committee of management, and shall be subordinate to it. 73-H. Responsibility of committee to hold election before expiry of term.—
 (1) It shall be the duty of the committee of every society to arrange for holding the election of its members before the expiry of its term.
 (2) Where there is a willful failure on the part of the committee to hold election to the committee before the expiration of its term, the committee shall cease to function on the expiration of its term and the members thereof shall cease to hold office and the Registrar may himself take over the management of the society or appoint an Administrator (who shall not be from amongst the members of the committee the term of which has so expired) and the Registrar or Administrator shall hold election within a period of six months and the committee shall be constituted before the expiration of that period.
+
+## Provision 76
+
+76. Special general meeting.-
+(1) A special general meeting may be called at any time by the Chairman or by a majority of the committee and shall be called within one month-
+(i) on requisition in writing of one-fifth of the members of the society or of members the number of which is specified in the bye-laws for the purpose, whichever is lower, or
+(ii) at the instance of the Registrar, or
+(iii) in the case of a society, which is a member of a federal society at the instance of the committee of such federal society
+(2) Where any officer or a member of the committee, whose duty it was to call such meeting without reasonable excuse, fails to call such meeting, the Registrar may, by order declare such officer or member disqualified for being a member of the committee for such period not exceeding three years, as he may specify in such order and if the officer is a servant of the society, he may impose on him a penalty not exceeding one hundred rupees. Before making an order under this sub-section, the Registrar shall give, or cause to be given, a reasonable opportunity to the person concerned of showing cause against the action proposed to be taken in regard to him.
+(3) If a special general meeting of a society is not called in accordance with the requisition referred to in sub-section (1), the Registrar or any person authorised by him in this behalf, shall have power to call such meeting, and that meeting shall be deemed to be a meeting duly called by the committee.
+(4) The Registrar shall have power to order that the expenditure incurred in calling a meeting under sub-section (3) shall be paid out of the funds of the society or by such person or persons who, in the opinion of the Registrar, were responsible for the refusal or failure to convene the meeting.
 
 ## Provision 79AA
 
@@ -355,10 +266,6 @@ Provided that, any such instrument executed in favour of the bank before the dat
 
 126. Section 8 of the Act XXXII of 1956 to apply to mortgages and other instruments to an Agriculture and Rural Development Bank, subject to certain modifications. — Section 8 of the Hindu Minority and Guardianship Act, 1956 (XXXII of 1956) shall apply to mortgages and other instruments in favour of an Agriculture and Rural Development Bank, subject to the modification or that reference to the Court therein shall be construed as reference to the Collector or his nominee, and the appeal against the order of the Collector or his nominee shall lie to the Commissioner.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-hindu-minority-and-guardianship-act-c3f463902c-228c11bc5d8d#Provision 8]]
-
 ## Provision 127
 
 127. Restrictions on lease. —
@@ -381,10 +288,6 @@ Explanation: Security shall be deemed insufficient within the meaning of this se
 (1) Property purchased under section 133(3) by, and property transferred under section 100 to the Agriculture and Rural Development Banks, may be disposed of by such banks by sale within such period as may be fixed by the Trustee, subject to the condition that such sales shall be in favour only of agriculturists eligible to hold land under the Bombay Tenancy and Agricultural Lands Act, 1948, or any corresponding law for the time being in force, or in favour of Tribal, if such property belongs to a Tribal or may be leased out by them on such terms and conditions as may be laid down by the State Government from time to time.
 Explanation — for the purposes of this sub-section and section 133A, "Tribal" means a person belonging to a Scheduled Tribe within the meaning of the Explanation to Section 36 of the Maharashtra Land Revenue Code, 1966, and includes his successor in interest.
 (2) Nothing contained in any law for the time being in force fixing the maximum limit of agricultural holdings shall apply to the acquisition or holding of land by the Agriculture and Rural Development Bank under this section.
-
-**Citation candidates**
-
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 36]]
 
 ## Provision 131
 
@@ -452,6 +355,9 @@ Provided that, any person who suffers damage on account of unauthorized, imprope
 (b) out of the land for benefit of which the loan has been granted as if they were arrears of land revenue due in respect of that land;
 (c) from a surety (if any) as if they were arrears of land revenue due by him;
 (d) Out of the property comprised in the collateral security (if any) according to the procedure for the realisation of land revenue by the sale of immovable property other than the land on which the revenue is due.
+
+## Provision 139
+
 139. Officers or members of family not to bid at auction sale.-At any sale of moveable or immovable property, held under the provisions of this Chapter, no officer or employee or any member of the family of such officer or employee of an Agriculture and Rural Development Bank, except on behalf of the bank of which he is an officer or any employee, and no person having any duty to perform in connection with such sale, shall either directly or indirectly bid for or acquire or attempt to acquire any interest in such property.
 Explanation - For the purposes of this section, the expression "member of the family" means wife, husband, father, mother, brother, sister, son, daughter, son-in-law or daughter-in-law.
 
@@ -975,23 +881,6 @@ REGISTRATION
 (d) The proposed action contemplated under the provisions of sub-section (2) and (3) of section 21 A.
 CHAPTER III
 MEMBERS AND THEIR RIGHTS AND LIABILITIES
-19. Condition to be complied with for admission for membership etc.-No person shall be admitted as a member of a society unless;
-(i) he has applied in writing in the form laid down by the society or in the form specified by the Registrar, if any,
-(ii) his application is approved by the committee of the society in pursuance of the powers conferred on it in that behalf and subject to such resolution as the general body of members may in pursuance of the powers conferred on it in that behalf from time to time pass, and in the case of nominal, associate or sympathizer member, by an officer of the society authorised in that behalf by the committee;
-(iii) He has fulfilled all other conditions laid down in the Act, and the rules and the bye-laws.
-(iv) in case of firm, company or body corporate, society registered under the Societies Registration Act, 1860, a public trust registered under any law for the time being in force relating to registration of public trusts or a local authority, the application for membership is accompanied by a resolution authorizing it to apply for such membership
-19. A Procedure for tendering application to the Registrar for membership under section 23(1A).-
-(1) Where a society has refused to accept the application for membership from eligible person, such person shall tender an application to the Registrar in Form H-l together with requisite share money and entrance fee
-(2) The Registrar, on receipt of such application, shall forward the same to the society concerned together with requisite share money and entrance fee within thirty days from the date of its receipt.
-(3) The Society shall take the decision and communicate the same to the applicant within sixty days from the date of receipt of such application as provided in sub-rule (2) and if no decision is communicated to the applicant within the said period of sixty days, the applicant shall be deemed to have been admitted as a member of such society.
-(4) In case the society refuses to admit the applicant as its member, it shall communicate the decision within the period of sixty days mentioned in sub-rule (3) with reasons therefore and refund the share money and entrance fee with such communication. If the society fails to refund the said amount, it shall be liable to pay interest at 15% per annum on the said amount from the date of such communication and the said amount if not paid, shall be recovered as an arrears of land revenue.
-
-## Provision 27
-
-27. Supply of copies of documents by societies and fees therefore.—
-(1) A member of a society requiring a copy of any of the documents mentioned in subsection (1), of section 32, may apply to the society for the same. Every such application shall be accompanied by a deposit of such amount as may be decided by the committee, for recovering the cost of preparing the copies according to the following scale, namely:-For every 200 words or less English 40 Paisa Regional Language 50 paisa On receipt of the deposit, the society shall issue a receipt for the same.
-(2) Where the copies are prepared, the amount due from the member according to the scale laid down in sub-rule (1), shall be retained by the society as copying fees and the surplus amount, if any, remaining out of the deposit shall be refunded to the member at the time of supplying copies. Where the amount deposited by the member is found to be insufficient to cover the copying fees, the member shall be called upon to pay the deficit before taking delivery of the copies.
-(3) The copies shall be certified and signed as true copies by any person duly authorised in this behalf by the committee or under the bye-laws of the society.
 
 ## Provision 30
 
@@ -1013,7 +902,31 @@ INCORPORATION, DUTIES AND PRIVILEGES OF SOCIETIES
 ## Provision 46A
 
 46A. Restrictions on borrowings from non-members.— No society shall receive or raise loans from non-members (including any banking company other than the Central Bank), unless specially authorised by the Registrar and such non-members from whom any loan is received or, raised, gives an undertaking to the Society that any dispute arising out of the transaction shall be referred to the Registrar for decision under section 99. 46-B. Restrictions on credit sales to non-members.-Where the bye-laws of a society permit credit sales, such sales may be made to traders and other non-members, provided that the person to whom such sales are made gives an undertaking to the society that any dispute arising out of the transactions shall be referred to the Registrar or decision under section 91.
-47. Restrictions on transactions with non-members.-On the application of a member of any society or of his own motion, when it appears to the Registrar that it is necessary in the interest of the working of any particular society, to regulate or restrict transactions of such society with any non-member, the Registrar shall after giving an opportunity to the society of being heard, issue such directions as he may consider necessary regulating or restricting such transactions.
+
+## Provision 49A
+
+49A. Calculation of net profits.-
+(1) A society shall calculate the net profits by deducting the following from the gross profits for the year—
+(i) All interest accrued and accruing on amounts of over due loans (excepting overdue amounts of loans against fixed deposit, gold, etc.);
+(ii) Interest payable on loans and deposit;
+(iii) establishment charges;
+(iv) audit fees or supervision fees;
+(v) working expenses including repairs, rent and taxes:
+(vi) depreciation;
+(vii) bonus payable to employee under the Payment of Bonus Act, 1965;
+(viii) provision for payment of Income Tax;
+(ix) amount to be paid for contribution to the Education Fund at the State Federal Society which may be notified by the State Government, in this behalf;
+(x) amount to be paid for contribution to the Co-operative Cadre Employment Fund;
+(xi) provision for bad and doubtful debts;
+(xii) provision for share capital Redemption Fund;
+(xiii) provision for Investment Fluctuations Fund;
+(xiv) provision for retirement benefits to the employees;
+(xv) provisions for any other claims admissible under any other law;
+(xvi) Provision for bad debts and revenue losses not adjusted against any fund created out of profits.
+(2) In addition to the sums referred to in sub-rule (1) of this rule, the following sums shall be deducted by a society from its profits:—
+(i) contribution, if any, to be made, to any sinking fund or guarantee fund, constituted under the provisions of the Act, these rules or bye-laws of the society for ensuring due fulfillment of guarantee given by Government in respect of loans raised by the society.
+(ii) Provision considered necessary for depreciation in the value of any Security Bonds or Shares held by the society as part of its investments.
+(3) The net profit thus arrived at together with the amount of profits brought forward from the previous year, shall be available for appropriation.
 
 ## Provision 56B
 
@@ -1022,6 +935,9 @@ INCORPORATION, DUTIES AND PRIVILEGES OF SOCIETIES
 (2) Four copies of the authenticated provisional lists of votes shall be delivered by the Chief Executive of the society to the Registrar, 120 days before the date of expiry of the term of Committee. Copies of such lists shall be displayed on the notice board of the society. The District Election Officer and the Registrar shall, within 15 days from its receipt, call for inviting claims and objections from the members of the society.
 (3) If any Chief Executive Officer fails to deliver copies of the provisional lists of voters to the Registrar on or before the due date the Registrar shall himself or through any person authorised by him in this behalf, prepare such provisional list of voters and the expenditure incurred therefore shall be recovered from the Chief Executive Officer or other persons responsible therefore, as arrears of land revenue.
 (4) In the event of the Registrar taking action under the last preceding sub-rule, he shall also cause copies of the, provisional list of voters to be displayed on his notice board and on the notices board of the District Election Officer and of the society within ten days from the date of receipt of such list from the society for inviting claims and objections from the member of the society.
+
+## Provision 56C
+
 56C. Particulars to be included in the provisional list of voters.-
 (1) The provisional list of voters in case of individual share holders, shall contain the name, fathers or husbands name, surname, if any, with address recorded in the register of members in Form M-1 of every person entitled to be registered as voter with such other particulars as may be necessary to identify him.
 (2) Where a society is the member of a notified society, the notified society shall call for the name of representative duly authorised to vote at the election on behalf of the affiliated society, so as to reach it by 150 days prior to the date of expiry of term of office of the Committee.
@@ -1046,6 +962,9 @@ Provided that, in case where no other person is appointed as Returning Officer, 
 ## Provision 56G
 
 56G. Polling stations.— The Returning Officer shall, if necessary, provide a sufficient number of polling stations or any constituency, for which election is to be held and shall publish on the notice board of the society and in such other manner as he deems fit, a list showing the polling stations so provided and the polling areas for which they have respectively been provided.
+
+## Provision 56H
+
 56H. Appointment of Presiding Officer and Polling Officer.-
 (1) The Returning Officer shall appoint a Presiding Officer for each polling station and such polling officer or officers as he thinks necessary, but shall not appoint any person who has been employed by the concerned society or on behalf of, or has been otherwise working for a candidate in or about the election:
 Provided that, if a polling officer is absent from the polling station, the Presiding Officer may appoint any person who is present at the polling station, other than a person who has been employed by the concerned society or on behalf of, or who has been otherwise working for a candidate in or about the election, to be the polling officer during the absence of such officer, and shall inform the Returning Officer accordingly.
@@ -1364,26 +1283,6 @@ MANAGEMENT OF SOCIETIES
 (j) The Presiding Officer shall not speak or give any decision on the merit or otherwise of no-confidence motion;
 (k) Issue certificate in Form M-19 in favour of the society.
 
-## Provision 58
-
-58. Disqualification for membership of Committee.—
-(1) No person shall be eligible for appointment, or election or nomination or co-option or being continued as member of the committee or District Loan Committee of State Land Development Bank, if he is in default to any society, in respect of any dues from him either as borrower or is a defaulter within the meaning of section 73-FF or has incurred disqualification under clauses (ii), (iii), (iv), (v) and (vi) of sub-section (1) of section 73-FF.
-(2) When any member incurs disqualification as mentioned in sub-rule (1), the Chief Executive Officer or whatsoever name called, shall communicate the members that he has ceased to be a member of the committee, under certificate of positing. The Chief Executive Officer shall also report along with a copy of communication to the Registrar and also affix a copy thereof on the notice-board of the society. The publication of such copy of the notice or the receipt of such copy of the notice in the office of the Registrar shall be the conclusive proof of the fact that the person has duly received the communication. When any member ceased to be a member of the committee, the seat of such member shall be deemed to have fallen vacant from the date of such communication. The society shall not allow such persons to exercise any powers enjoy any rights and privileges and perform functions as members of the committee, under the Act and the rules and bye-laws made there under. If the Chief Executive Officer fails to take action as contemplated above, the Registrar shall after giving an opportunity to the person disqualified, issue communication of cessation of membership of such person from the committee of the society under certificate of positing and also by publishing a copy on the notice-board of his office.
-
-## Provision 61
-
-61. Annual statement of accounts including balance sheet, etc.— Within forty-five days of the close of every co-operative year, or within such extended period, as may be specified by the Registrar, in the case of any society or class of societies, the committee of every society shall prepare annual statement of accounts showing,—
-(i) Receipts and disbursements during the previous co-operative year;
-(ii) The profit and loss account for the year; and
-(iii) The balance sheet as at the close of the year. These statements of accounts shall be open to inspection by any member during office hours at the office of the society and a copy thereof shall be submitted within fifteen days from the date of preparation, to the auditor appointed by the Registrar for the audit of that society.
-
-## Provision 62
-
-62. Form for the balance sheet and the profit and loss account.—
-(1) The balance sheet and the profit and loss account to be laid before the annual general meeting of a society by the committee shall ordinarily be in Form N:
-Provided that, it shall be competent for the Registrar to permit a society or class of societies to adopt such other form as he may deem fit.
-(2) A copy of the balance sheet and profit and loss account to be presented at the annual general meeting under sub-section (2) of section 75 and a copy of the report of the committee under sub-section (3) of section 75 shall be fixed on the notice board of the society at least fourteen days before the date fixed for the annual general meeting.
-
 ## Provision 67A
 
 67A. Directions of Registrar to the society to make regulations on certain matters.—
@@ -1397,35 +1296,6 @@ Provided that, it shall be competent for the Registrar to permit a society or cl
 (a) the Committee or any officer of the society fails to attend the consultation, to produce record furnishing the information, attend for satisfying the doubts of Registrar or to carry out any other act or to comply with any of the provides of sub-rules (1), (2) and
 (3);
 (b) (b) after issue of order in sub-rules (3) and (4) of this rule, if the society is negligent in observance or fails to comply with the regulations, it shall be constructed as non-compliance of direction issued by the Registrar under section 79AA, if it relates to clause (b) and thereupon the provisions of section 79 shall be applicable mutatis mutandis. If the Committee or elected officer of the society is responsible for non-compliance of provisions of clauses (a) and (b) of this sub-rule, it shall, in addition to non-compliance of directives under sub-section (1) of section 79 and section 79AA, also be constructed as negligence in performance of duties imposed on it or upon him by the Act and the rules made there under and willful disobedience of instructions issued by the Registrar as contemplated in sub-section (1) of section 78.
-
-## Provision 69
-
-69. Procedure for appointment of auditors and for conducting audit.—
-(1) The audit of accounts of societies shall be conducted by Departmental Auditors or by certified auditors appointed by the Registrar from time to time on such terms and conditions as he deems fit:
-Provided that, any society or class of societies notified by the Registrar may get their accounts audited by an auditor selected from the panel of certified auditors maintained by the Registrar and published by him in the Official Gazette
-Explanation 1.—for purposes of this Chapter, audit shall include annual or periodical audit, continuous or concurrent audit and test or super audit and re-audit
-Explanation 2.—for purposes of this rule, "a certified auditor" includes,
-(a) A Chartered Accountant within the meaning of the Chartered Accountants Act, 1949.
-(b) A person who holds a Government diploma in Co-operative Accounts or A Government diploma in co-operation and accountancy, or
-(c) A person who has served as an auditor in the Co-operative Department of the State Government And whose name has been included by the Registrar in the panel of certified auditors maintained and published by him in the Official Gazette at least once every three years.
-(2) The audit under section 84 shall in all cases extend back to the last date of the previous audit and shall be carried out up to the last date of Co-operative year immediately preceding the audit or where the Registrar so directs in the case of any particular society or class of societies, such other date as may be specified by the Registrar.
-(3) The auditor shall submit an audit memorandum to the society and to the Registrar in the Form specified by the Registrar, on the accounts examined by him and on the balance sheet and profit and loss account as on the date and for the period up to which the accounts have been audited, and shall state whether in his opinion, and to the best of his information and according to the explanation given to him, the said accounts give all the information required by the Act in the manner so required and give true and fair view,—
-(i) in the case of the balance sheet of the State of society s affairs as at the end of the financial year or any other subsequent date up to which the accounts are made up and examined by him; and
-(ii) in the case of the profit and loss account, of the profit or loss for the financial year, or the period covered by the audit, as the case may be.
-(4) The audit memorandum shall state,—
-(i) Whether the auditor had obtained all the information and explanations which to the best of his knowledge and belief were necessary for the purpose of his audit;
-(ii) Whether in his opinion proper books of accounts, as required by the Act, the rules and the bye-laws of the society have been kept by the society so far as it appears from the examination of these books; and
-(iii) Whether the balance sheet and profit loss account examined by him are in agreement with the books of accounts and returns of the society.
-(5) Where any of the matters referred to in sub-rule (4) are answered in the negative or with a qualification, the audit memorandum shall specify the reasons for the answer.
-(6) The audit memorandum shall also contain schedules with full particulars of —
-(i) all transactions which appear to be contrary to he provisions of the Act, the rules or the bye-laws of the society;
-(ii) all sums which ought to have been but have not been brought into account by the society;
-(iii) any material impropriety or irregularity in the expenditure or in the realization of moneys due to the society;
-(iv) any money or property belonging to the society which appears to the auditor to be bad or doubtful debt; and
-(v) any other matters specified by the Registrar in this behalf.
-(7) The summary of audit memorandum as prepared by auditor shall be read out in a general meeting. The audit memorandum together with its accompaniments shall be open to inspection by any member of the society. The Registrar may however, direct, that any portion of the audit memorandum which appears to him to be of objectionable nature or not justified by facts shall be expunged and the portion so expunged shall not form part of the audit memorandum.
-(8) The Registrar may from time to time specify the form or forms in which the statements of accounts and information shall be prepared for audit, by the society.
-(9) On completion of his statutory audit, the auditor shall award an audit classification letter to the society whose accounts he has audited in accordance with the instructions issued by the Registrar from time to time. The list of societies to be published under sub-section (3) of section 12 shall also specify the audit class of the society.
 
 ## Provision 77E
 
@@ -1458,48 +1328,6 @@ Explanation 2.—for purposes of this rule, "a certified auditor" includes,
 (2) If the amount due under the award is not forthwith recovered, or the order there under is not carried out, it shall be forwarded to the Registrar with an application for execution along with all information required by the Registrar, for the issue of certificate under section 98. The applicant shall state whether he desires to execute the award by a civil court or through the Collector as provided under section 156.
 (3) On receipt of such application for execution, the Registrar shall forward the same to the proper authority for execution along with a certificate issued by him under section 98 and a proclamation issued under rule 82 in the manner prescribed therein.
 (4) Every order passed in appeal under section 97 shall also be executed in the manner laid down in sub-rules (2) and (3).
-
-## Provision 85
-
-85. Transfer of property which cannot be sold.—
-(1) When in execution of an order sought to be executed under section 98 any property cannot be sold for want of buyers, if such property is in the possession of the defaulter or of some person on his behalf, or of some person claiming it under a title created by the defaulter subsequent to the issue of the certificate by the Registrar or Liquidator under clause (a) or (b) of the said section, the Officer conducting the execution shall as soon as practicable report the fact to the Court or the Collector or the Registrar, as the case may be, and the society applying for the execution of the said order.
-(2) On receipt of a report under sub-rule (1), the society may, within six months from the date of the receipt of the report or within such further period as may for sufficient reasons be allowed in any particular case by the Court or the Collector or the Registrar, submit an application in writing to the Court, the Collector or the Registrar, as the case may be, stating whether or not it agrees to take over such property.
-(3) On receipt of an application under sub-rule (2), notices shall be issued to the defaulter and to all persons known to be interested in the property, including those whose names appear in the Record of Rights as persons holding any interest in the property, about the intended transfer.
-(4) On receipt of such a notice, the defaulter, or any person owning such property or holding an interest therein by virtue of a tide acquired before the date of the issue of a certificate under section 98, may, within one month from the date of the receipt of such notice, deposit with the Court or the Collector or the Registrar for payment to the society a sum equal to the amount due under the order sought to be executed together with interest thereon and such additional sum for payment of costs and other incidental expenses as may be determined in this behalf by the Court or the Collector or the Registrar, as the case may be.
-(5) On failure of the defaulter, or any person interested, or any person holding any interest in the property, to deposit the amount under sub-rule (4), the Court or the Collector or the Registrar, as the case may be, shall direct the property to be transferred to the society on the conditions stated in the certificate in Form ‘R’.
-(6) The certificate granted under sub-rule (5) shall state whether the property is transferred to the society in full or partial satisfaction of the amount due to it from the defaulter.
-(7) If the property is transferred to the society in partial satisfaction of the amount due to it from the defaulter, the Court or the Collector or the Registrar, as the case may be, shall, on the production by the society of a certificate signed by the Registrar, recover the balance due to the society in the manner laid down in section 98.
-(8) The transfer of the property under sub-rule (5) shall be effected as follows:—
-(i) In the case of moveable property—
-(a) Where the property is in the possession of the defaulter himself or has been taken possession of on behalf of the Court or the Collector or the Registrar, it shall be delivered to the society.
-(b) Where the property is in the possession of some person on behalf of a defaulter, the delivery thereof shall be made by giving notice to the person in possession directing him to give actual peaceful possession to the society, and prohibiting him from delivering possession of the property to any other person.
-(c) The property shall be delivered to a person authorised by the society to take possession on behalf of the society.
-(ii) In the case of immovable property—
-(a) Where the property is growing or standing crop, it may be delivered to the society before it is cut and gathered and the society shall be entitled to enter on the land, and to do all that is necessary for the purpose of tending and cutting and gathering it.
-(b) Where the property is in the possession of the defaulter or of some person on his behalf or some person claiming under a title created by the defaulter subsequent to the issue of a certificate under section 98 the Court or the Collector or the Registrar, as the case may be, shall order delivery to be made by putting the society or any person whom the society may appoint to receive delivery on its behalf in actual possession of the property and if need be by removing any person who illegally refuses to vacate the same.
-(c) Where the property is in the possession of a tenant or other person entitled to hold the same by a title acquired before the date of issue of a certificate under section 98, the Court or the Collector or the Registrar as the case may be, shall order delivery to be made by affixing a copy of the on certificate of transfer of the property to the society in some conspicuous place on the property and proclaiming to such person by beat of drum or other customary mode at some convenient place, that the interest of the defaulter has been transferred to the society.
-(9) The society shall be required to pay expenses incidental to sale including the cost of maintenance of live stock, if any, according to such scale as may be fixed by the Registrar from time to time.
-(10) Where land is transferred to the society under sub-clause (a) of clause (ii) of sub-rule (8) before a growing or standing crop is cut and gathered, the society shall be liable to pay the current year's land revenue on the land.
-(11) The society shall forthwith report any transfer of property under sub-clause (b) or (c) of clause
-(ii) of sub-rule (8) to the village accountant for information and entry in the Record of Rights.
-(12) The Society to which property is transferred under sub-rule (5) shall maintain for each such defaulter a separate account showing all the expenses incurred including payment to outside encumbrances, land revenue and other dues on the property and all the income derived from it.
-(13) The society to which property is transferred under sub-rule (5) shall use its best endeavor to sell the property as soon as practicable to the best advantage of the society as well as that of the defaulter, the first option being always given to the defaulter who originally owned the property. The sale shall be subject to confirmation by the Registrar. The proceeds of the sale shall be applied to defraying the expenses of the sale and other expenses incurred by the society and referred to in sub-rule (9) and (12) and to the payment of the arrears due by the defaulter under the order in execution and the surplus (if any), shall then be paid to the defaulter.
-(14) Until the property is sold, the society to which property is transferred under sub-rule (5) shall use its best endeavors to lease it or to make any other use that can be made of it so as to derive the largest possible income form the property.
-(15) When the society to which property is transferred under sub-rule (5) has realized all its dues, under the order in execution of which the property was transferred, from the proceeds of management of the property, the property, if unsold shall be restored to the defaulter.
-
-## Provision 91
-
-91. Interest on amounts due from a society under liquidation.— The creditor of a society, which is being wound up, may apply to the Liquidator for payment of interest on any debt due from the society up to the date of the Registrar's order for winding up. The rate at which interest shall be paid shall be in the case of the Maharashtra State Co-operative Bank or a Co-operative Bank permitted by the Registrar to finance societies, the contract rate and in any other case the rate which may be fixed by the Registrar which shall not exceed the contract rate:
-Provided that, if any surplus assets remain after all the liabilities, including liabilities on shares, have been paid off, further interest on such debts at a rate to be fixed by the Registrar but not exceeding the contract rate may be allowed to the creditors from the date mentioned above up to the date of the repayment of the principal.
-
-## Provision 92
-
-92. Disposal of records of society whose registration is cancelled.—
-(1) When an order directing a society to be wound up is issued under section 102 and no Liquidator is appointed, the Officers of the society is wound up shall, within fifteen days of the publication of the order in the Official Gazette, send by registered post or railway parcel, the records and books of the society to the Assistant Registrar or Deputy Registrar concerned or hand over the same to the departmental local auditor.
-(2) As soon as may be after the affairs of a society for which a Liquidator has been appointed have been wound up and an order canceling the registration is made under section 21, the Liquidator shall forward all the books and records of the wound-up society, and all his own papers and proceedings, by railway parcel to the Assistant Registrar or the Deputy Registrar concerned together with an account of his expenses, showing how the balance has been disposed off and attaching the receipt of the person to whom it was handed over.
-(3) All the books and records of a society, whose registration has been cancelled and the proceedings of liquidation, shall be destroyed by the Assistant Registrar or the Deputy Registrar, as the case may be, after the expiry of two years from the date of the order canceling the registration of the society.
-CHAPTER X
-LAND DEVELOPMENT BANKS
 
 ## Provision 93
 

@@ -64,15 +64,6 @@ Explanation.—For the purposes of this clause—
 CHAPTER II
 REGISTRATION OF FACTORS
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1937-the-agricultural-produce-grading-and-marking-act-0705278f7b-de6488515d66#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1952-the-forward-contracts-regulation-act-4deb110438-69bb248b84e1#Provision 2]]
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 2]]
-- [[Provisions/central/2007-the-payment-and-settlement-systems-act-2a478babbb-805686c57569#Provision 7]]
-
 ## Provision 3
 
 3. Registration of factors.—(1) No factor shall commence or carry on the factoring business unless it obtains a certificate of registration from the Reserve Bank to commence or carry on the factoring business under this Act.
@@ -178,10 +169,6 @@ Explanation.—For the purpose of filing of particulars of every transaction of 
 (3) On realisation of the assigned receivables or settlement of the claim against the debtors, the factor shall file satisfaction of the assignment of receivables in its favour, in such manner and subject to payment of such fees as may be prescribed in this behalf.
 (4) The provisions for registration of transactions contained in the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (54 of 2002) and the rules made thereunder shall, mutatis mutandis, apply to the record of assignment of receivables in favour of a factor in the Central Register with the Central Registry.
 
-**Citation candidates**
-
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 20]]
-
 ## Provision 20
 
 20. Public inspection.—(1) The particulars of transactions of assignment of receivables entered in the Central Register of such transactions under section 19 shall be open during business hours for inspection by any person on payment of such fee as may be prescribed.
@@ -278,10 +265,6 @@ MISCELLANEOUS
 (b) the form and manner in which the satisfaction of assignment of receivable or settlement of the claim shall be registered and the fee for filing such transactions under sub-section (3) of section 19;
 (c) fee for inspecting the Central Register under section 20; and
 (d) any other matter which is required to be or may be prescribed, in respect of which provision is to be made or may be made by rules.
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 33
 

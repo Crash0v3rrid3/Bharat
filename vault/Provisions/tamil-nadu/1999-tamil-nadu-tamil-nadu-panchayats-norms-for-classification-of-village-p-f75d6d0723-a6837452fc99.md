@@ -26,7 +26,3 @@ Explanation - For the purpose of these Rules, annual income of Village Panchayat
 RAMESH CHANDRA PANDA
 SECRETARY TO GOVERNMENT 28
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1994-tamil-nadu-the-tamil-nadu-panchayats-act-a87f590d68-a7b51056cec5]]
-

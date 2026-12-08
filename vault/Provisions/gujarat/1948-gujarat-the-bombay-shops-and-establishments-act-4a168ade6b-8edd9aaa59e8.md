@@ -52,10 +52,6 @@ Provided that in the case of an employee whose hours of work extend beyond midni
 (32) "Year" means a year commencing on the first day of January;
 (33) "Young person" means a person who is not a child and has not completed his seventeenth year.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Reference to time of day,.—References to the time of day in this Act are references to Indian standard time which is five and a half hours ahead of Greenwich mean time.
@@ -290,10 +286,6 @@ CHAPTER- VIII. HEALTH AND SAFETY.
 42A. In every establishment wherein a manufacturing process as defined in clause
 (k) of section 2 of the Factories Act, 1948, is carried on, there shall be provided and maintained a first-aid box containing such articles as may be prescribed.
 CHAPTER- IX. ENFORCEMENT AND INSPECTION.
-
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 43
 
@@ -634,10 +626,6 @@ SCHEDULE Contd. Serial Establishments, employees or other persons Provisions of 
 (1) adequate staff is engaged by the Bank for evening service.
 (2) If any employee is required to work more than working hour prescribed in section 14 of the Act he shall be paid over time wages at the rate prescribed under section 63 (1). Serial No Establishments, employees or other persons Provisions of the Act 1 2 3
 (3) No female worker is detained after 7.00 p.m. provided she gives her consent.
-
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1951-daman-and-diu-the-bombay-police-act-d7939e2ec7-eda0ba018edf]]
 
 ## Provision 115
 

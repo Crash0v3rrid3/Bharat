@@ -303,10 +303,6 @@ Provided that where the liquor or intoxicating drug is sold in a licenced shop t
 Provided that no such appeal shall lie unless the amount ordered to be paid under sub-section (1) is deposited in the court which passed such order:
 Provided further, that the High Court may entertain the appeal after the expiry of the said period of ninety days if it is satisfied that the appellant was prevented by sufficient cause from preferring the appeal in time.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 38
 
 38. Penalty for consumption in the Chemists‟ shop.—(1) A chemist, druggist, apothecary or keeper of a dispensary, who allows any intoxicant which has not been bonafide medicated for medicinal purposes to be consumed on his business premises by any person shall, on conviction, be punished with imprisonment for a term which may extend to three months and with fine which may extend to one thousand rupees.
@@ -593,4 +589,8 @@ Explanation.- For the purposes of this section:–
 Provided that section 8 of the Telangana General Clauses Act, 1891 shall be applicable in respect of the repeal of the said enactments and sections 8 and 18 of the said Act, shall be applicable as if the said enactments had been repealed and re-enacted by the Telangana Act:
 Provided further that such repeal shall not affect the right of the Government to continue to levy by virtue of the provisions of the Article 277 of the Constitution the gallonage fees on denatured spirits, methylated spirits and other spirits not fit for human consumption, which the Government were lawfully levying immediately before the commencement of this Act. Schedule xxx
 97. The Schedule omitted by G.O.Ms.No.162, Revenue (Excise-II) Department, dated 10.09.2015.
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
 

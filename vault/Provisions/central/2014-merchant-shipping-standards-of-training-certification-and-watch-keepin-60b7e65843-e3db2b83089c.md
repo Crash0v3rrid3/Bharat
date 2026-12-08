@@ -327,6 +327,9 @@ Provided that the period of thirty six months shall be reduced to thirty months,
 (a) hold a certificate of competency as officer in charge of a navigational watch (Second Mate of a foreign-going ship) on ships of 500 gross tonnage or more;
 (b) have approved sea-going service of not less than six months in the capacity of officer in charge of a navigational watch on ships of 500 gross tonnage or more; and
 (c) have completed approved education, training, examination and assessment and meet the standards of competence as specified in section A-II/2 of the STCW Code for Masters and Chief Mates on ships of between 500 and 3,000 gross tonnage.
+
+## Provision 25
+
 25. Minimum requirements for certification of Master (Master of a foreign-going ship) on ships of between 500 and 3,000 gross tonnage.- (1) Every Master on a sea-going ship of between 500 and 3,000 gross tonnage shall hold a certificate of competency in Form 6.
 (2) Every candidate for the certification shall,-
 (a) hold a certificate of competency as Chief Mate (First Mate of a foreign-going ship) on ships of between 500 and 3,000 gross tonnage;
@@ -521,6 +524,9 @@ Provided that the period of thirty six months shall be reduced to thirty months,
 (ii) approved pre-sea training or special training and approved sea-going service for a period of not less than six months; and
 (c) meets the standard of competence specified in section A-III/4 of the STCW Code.
 (3) The sea-going service, training and experience requirements by clause (i) and (ii) of sub-rule (2) shall be associated with engine room watch-keeping functions and shall also involve the performance of duties carried out on board the ship under the direct supervision of the Chief Engineer or the Officer in charge of an Engineering Watch or a certified rating duly documented in an approved rating training record book.
+
+## Provision 47
+
 47. Minimum requirements for certification of ratings as Able seafarer engine in a manned engine room or designated to perform duties in a periodically unmanned engine room.- (1) Every Able seafarer engine serving on a sea-going ship powered by main propulsion machinery of 750 KW propulsion power or more shall hold a certificate of proficiency.
 (2) Every candidate for the certification shall,––
 (a) be not less than nineteen years of age on the date of application;
@@ -663,6 +669,9 @@ MEDICAL CARE AND SURVIVAL FUNCTIONS
 (5) Minimum requirements for the issue of certificates of proficiency in personal safety and social responsibilities -every candidate for a certificate of proficiency in personal safety and social responsibilities shall,-
 (i) attend an approved training course in personal safety and social responsibilities; and
 (ii) meet the standard of competence set out in table A-VI/1-4 of the STCW Code.
+
+## Provision 58
+
 58. Minimum requirements for the issue of certificates of proficiency in survival craft, rescue boats other than fast rescue boats.- (1) Every candidate for a certificate of proficiency in survival craft and rescue boats other than fast rescue boats shall,––
 (a) be not less than eighteen years of age on the date of completion of the course;
 (b) have approved sea-going service of not less than twelve months or have attended an approved pre-sea training course and have approved sea-going service of not less than six months;

@@ -162,10 +162,6 @@ Provided further that, in the case of the extinguishment or modification of any 
 (5) In deciding appeals under sub-section (4), the Maharashtra Revenue Tribunal shall exercise all the powers which a Court has and follow the same procedure which a Court follows in deciding appeals from the decree or order of an original Court under the Code of Civil Procedure, 1908 (V of 1908).
 (6) The award made by the Collector subject to an appeal to the Maharashtra Revenue Tribunal and the decision of the Maharashtra Revenue Tribunal on the appeal shall be final and conclusive and shall not be questioned in any suit or proceeding in any Court.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 15
 
 15. Limitation.— Every appeal made under this Act to the Maharashtra Revenue Tribunal shall be filed within a period of sixty days from the date of the award of the Collector. The provisions of sections 4, 5, 12 and 14 of the Indian Limitation Act, 1908 (IX of 1908), shall apply to the filing of such appeal.

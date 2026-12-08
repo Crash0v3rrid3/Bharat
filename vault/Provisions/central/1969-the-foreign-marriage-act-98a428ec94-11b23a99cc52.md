@@ -150,7 +150,6 @@ PENALTIES
 **Citation candidates**
 
 - [[Provisions/central/1969-the-foreign-marriage-act-98a428ec94-11b23a99cc52#Provision 4]]
-- [[Statutes/central/1954-the-special-marriage-act-77eef45de1-3d65f32a7122]]
 
 ## Provision 19
 

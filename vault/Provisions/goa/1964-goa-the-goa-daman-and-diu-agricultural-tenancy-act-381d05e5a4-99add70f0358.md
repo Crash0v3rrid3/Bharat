@@ -68,10 +68,6 @@ Provided that if a question arises whether any person is in such service, such q
 (24) “Tribunal” means the Tribunal constituted under this Act; and”.
 (25) “year” means the year ending on the 31st day of March or on such other date as the Government may, by notification, appoint for any area.
 
-**Citation candidates**
-
-- [[Statutes/goa/1976-goa-the-goa-daman-and-diu-mundkars-protection-from-eviction-act-1e19c2d4f2-90815e609917]]
-
 ## Provision 3
 
 3. Extent of application.— (1) Where it is made to appear to the Government that any land, which was used immediately before the 1st of July, 1962 for an agricultural purpose, was subsequently converted to other uses, such as for raising crops of coconut, arecanut, cashew or mangoes or for any other non agricultural purpose, either for defeating and after giving to the landlord and the tenant a reasonable opportunity of being heard and after considering the objections, if any, direct that all or any of the provisions of this Act and the rules made there under shall apply to the land, and thereupon the land shall be deemed to be agricultural land in relation to the provisions made applicable thereto, notwithstanding anything contained in clause (1) of section 2. (1-A) When it is made to appear to Government that any land used for agriculture on or after the 1st July, 1962 is sought to be converted or used for any non-agricultural purpose, it may, if it considers such action necessary in the interest of agricultural production, the fur-therance of the objects of this Act, or the public interest, after giving to the landlord and the tenant a reasonable opportunity of showing cause, by order prohibit such use or conversion, or permit such use or conversion, on such terms and condition, as it may specify:
@@ -219,10 +215,6 @@ Provided that nothing in this sub-section shall preclude the rights of parties b
 Provided, however, that for the period during which such permission has been sought but has not been granted, the obligations of the tenant under this Act to the landlord shall devolve upon Government or the co-operative society or corresponding new Bank as the case may be”.
 Explanation.— For the purposes of sections 15 and 15A, the expression “corresponding new Bank” means a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (Central Act 5 of 1970.)
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 16
 
 16. Bar to attachment, seizure or sale by process of Court.— Save as expressly provided in this Act any interest in the land held by a tenant as such shall not be liable to be attached, seized or sold in execution of a decree or order of a Civil Court. 17- Repealed
@@ -328,6 +320,10 @@ Explanation II.— For the purposes of this sub-section, “freedom fighter” m
 (c) lost his job or means of livelihood or the whole or part of any of his property, by reason of his participation in the national movement for the liberation of Goa, Daman and Diu.
 (3) Where any land is disposed of under sub-section (2), the Mamlatdar shall determine the price of the land in accordance with the provisions of section 18C and the price so determined shall be paid in accordance with the provisions of section 18E.
 (4) Where any land or portion thereof is offered for sale under sub-section (2), but no person comes forward to purchase such land or portion, as the case may be, it shall vest in the Government free from all encumbrances subsisting on the tillers’ day and the purchase price payable by the Government to the landlord in respect of the land so vested in the Government shall be paid in cash.
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-goa/a41b46c0543cc484-3c586ec02f4d]]
 
 ## Provision 18K
 

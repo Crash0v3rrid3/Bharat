@@ -29,10 +29,6 @@ AUTHENTICATION Aadhaar purpose of establishing identity of an individual as a co
 (4) The Authority shall respond to an authentication query with a positive, negative or any other appropriate response sharing such identity information excluding any core Dbiometric information. number not right of, or be proof of, citizenship or domicile in respect of an Aadhaar number holder. evidence of citizenship or domicile. etc. Central 10. The Authority may engage one or more entities to establish and maintain the Identities Data Central Identities Data Repository and to perform any other functions as may be specified Repository. by regulations.
 CHAPTERIV 'UNIQUE IDENTIFICATION AUTHORITY OF INDIA
 
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-
 ## Provision 11
 
 11. Establishment of Authority.—() The Central Government shall, by notification, establish an Authority to be known as the Unique Identification Authority of India to be responsible for the processes of enrolment and authentication and perform such other functions assigned to it under this Act.
@@ -79,10 +75,6 @@ Provided that nothing contained in this clause shall apply to any employment und
 (c) the annual accounts for the previous year; and
 (d) the budget for the coming year.
 (4) The chief executive officer shall have administrative control over the officers and other employees of the Authority.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 19
 
@@ -215,11 +207,6 @@ Provided that nothing contained in this sub-section shall render any such person
 Explanation—For the purposes of this section—
 (a) “company” means any body corporate and includes a firm or other association of individuals; and
 (b) “director”, in relation to a firm, means a partner in the firm.
-
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 43]]
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
 
 ## Provision 44
 

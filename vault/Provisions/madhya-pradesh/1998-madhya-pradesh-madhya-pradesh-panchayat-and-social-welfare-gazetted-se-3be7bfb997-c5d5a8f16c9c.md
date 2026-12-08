@@ -11,47 +11,74 @@ Original: [[Statutes/madhya-pradesh/1998-madhya-pradesh-madhya-pradesh-panchayat
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 8
+## Provision 1
 
-8. Superin-tendent, Spe-cial Home. 9.: f;'., i.,1 Ii,'.~~. -' -- -.—Superin-tendent. Beg-.gars Home.
+1. Short title and commencement.-(l) These rules may be called the e Madhya Pradesh Panchayat'and Social Welfare (Gazetted) Service Recruit-g ment Rules, 1998. h ~ of ~. (2) They. shall come into force, with effect from the date their I publication in the Madhya Pradesr_ Gazette. £- 2.. Defirtitions.- In theserul~s, unless the context otherwise re-~ _ _ __ .~...... .- 'iuires,-. ~
+(a) "Appointing Authority" in resp~ct of the service means thE:Govern-.~ ment; (PR) PAN. & S. W. (GAZETTED) SERVICE RECR. RULES, R.
+(b) "Commission" means the Madhya Pradesh Public Service Commis-sion;
+(c) "Examination" m~ans the competitive examination for Recruitment conducted under rule 11;
+(d) "Government" means the Government'of Madhya Pradesh;
+(e) "Governor"means the Governor of Madhya Pradesh;
+(f) "Other Backward Classes" means the other backWard classes of citizens as specified by the State Government vide Notification No. F. 8-6-XXV-4-84, dated the 26th December 1984 as amended from time to time;
+(g) "Schedule': means Schedule appended to these rules;
+(h) "Scheduled Castes" means any caste, race or tribe or part of.or group within.a caste, race or tribe specified as Scheduled Castes with respect tot he State of Madhya Pradesh under Article 341 of the Constitu-tion of India;
+(i) "Scheduled Tribes" means any tribe, tribal community or part of or group within a tribe or tribal community specified as Scheduled Tribes with respect to the State of Madhya Pradesh under Article 342 of the Constitution of India; OJ "Service' means the Madhya Pradesh Panchayat and Social Welfare (Gazetted) Service;
+(k) "State" means the State of Madhya Pradesh.
+
+## Provision 6
+
+6. Method of Recruitment.-(l) Recruitment to the service, after the . commencement of these rules shall be made by the following methods, namely:- -".-
+(a) By Direct recruitment by competitive examination;
+(b) By promotion as shown in Column 2 of Schedule IV.
+(c) By transfer of persons who held in a substantive capacity such post in such services as specified in this behalf.. R.B PAN. & S. W. (GAZETI'ED; SERVICE RECR. RULES, (PR) /
+(2) The number of persons recruited under clause (b) or clause (c) of sub!mle ( ) shall not, at any time exceed the percentage as shown in t Schedule II of the number of posts as specified in Schedule-I.
+(3) Subject to the provisions of these rules, the method or methods of recruitment to be adopted for the pt:.rpose of filling any particular vacancy or vacancies in the services as may be required to be filled during any particular period of recruitment, and the number of persons to be recruited by each method, shall be determined on each occasion by the Government in consultation, with the Commission.
+(4) Notwithstanding anything contained in sub-rule ( ), if in the opinion of the Government the exigencies of the service so require, the Government may with prior concurrence of the General Administration Department adopt such method of recruitment to the service other then :l those specified in the said sub-ru e; as it may be order issued in this .behalf,prescribe;
+
+## Provision 18
+
+18. Appointment to the service from the select List.-(l} Appaint-ment af the Officers included in the select list to. the past barne an the cadre af the service shall fallaw the arder in which the name af such Officers appear in the select list: Pravided that, where the Administrative exigencies so.require, a per-san whase name is nat included n the select list and whase name is nat next in arder in the select list may.be appainted in the service if the Gavernment is satisfied that the vacancy is nat likelyto.last far mare than three manths.. . (2) It shall nat ardinarily be necessmy to. cansult the 'Com:filission- --befare appaintment.af a persan whase name is included "inthe select list to.the service unless during the periad intervening between the inclusian af his name in the select list and the date af the prapased appaintment there accurs any deteriaratian in his wark which, in the apinian: af the Gavernment is such as render him unsuitable far appaintment in the service.. \
+
+## Provision 19
+
+19. Probation.- Every.persan directly recruited to.the service shall be. appainted an protJatian far 8:,periadaf twa years:...
+
+## Provision 20
+
+20. Interpretation.- If any questian arises telating tat he interpreta-tian af these. rules it shall be referred to.the Gavernment whase decisian there an shall be.final... ./C '..•• __._..•
+21. Relaxation~- Nothing in these rules shall be construed to.limitar abridge the pawers af the Gavernar to.deal with the case af any pe~san to. wham, th~f)erules apply in such manner as may appear ~ahim to.be just and equitable:.. Pravided that the case shall nat be dealt with in anyinanner less favaurable to.him than that pravided in these rules.
+
+## Provision 22
+
+22. Repeal and Saving.- Allrules carrespanding to.these rules and in farce immediately befare their cammencemeht are hereby repealed in (PR)522 PAN. & S. W. (GAZETTED) SERVICE RECR. RULES, 1998 S S. Name of posts in- Number of posts Classification Pay Scale No. eluded in the service
+(1) (2) ( ) ( ) ( ) 15 Assistant Assistant Direc-Engineer tor Cadre Tech-nical Cadre 16 Administrative Assistant Direc- 2 " Rs. -Officer tor Cadre 17 Superintendent, Assistant Direc-Handicapped tor Cadre Children Home. Indore and Betul. 18 Account Officer Assistant Direc-RS. -(Departmental) tor Cadre Assistant Director Assistant Direc-tor Cadre 20 Kalapathak Assistant Direc-Officer tor Cadre 21 Nashabandi Assistant Direc-Praeharak tor Cadre 22 Senior Technical Assistant Direc-Assistant tor Technical Cadre \ . 23.Superintendent..Assistant Dh;ec-Deaf and Dumb tor Cadre School, I 24 Superintendent, Assistant Direc-Deaf School tor Cadre / 25 superint~dent, Assistant Direc- Panchayat and Rs.. -Mentally tarded tor Cadre Social Justice. Children orne Madhya Pradesh Class-II /, 26 Supe:htendent. Assistant Direc-State AduJt Deaf tor Cadre. and Mute Train-. ing Institute 27 Superintendent, Assistant Direc-Juvenile Home. tor Cadre Ujjain. Bhopal, Jabalpur 28 Superintendent. Assistant Direc-Handicapped tor Cadre Welfare Institute, Jabalpur ",f Superintendent. Assistant Direc-Observation Home tor Cadre 30 Superintendent. Assistant Direc-Foreman and tor Cadre Placement Officer.Ashraya-datt Karmshala Sch. PAN. & S. W. (GAZETl'ED) SERl,lICE RECR. RULES, 1998 (PR)523 s. Name of posts in- Number of pc.sts Classification Pay Scale No. eluded in the service
+(1).(2) (3) (4) (5) 31 Artificial Limb Assistant Direc- 1 " Rs. 8000-275-Specialist tor Cadre 13500 '32.Superintendent Assistant Direc- 2 " Rs. 8000-275-Special Scho.olfor tor Cadre 13500 Boys and Girls 33 Radio Assistant Assistant Direc- 1 " Rs. 8000-275-tor, Technical 13500 Cadre 34 Divisional Assistant Direc- 6 " Rs. 5500-175-Manager tor 9000 35 Lecturer, Blind, Assistant Direc- 5 " Rs. 5500-175-Mute H.S. tor 9000 School, Jabalpur 36 Superintendent, Assistant Direc- 2 " Rs. 8000-275-After Care Home tor Cadre 13500 37 Superintendent, Assistant Direc- 1 " Rs. 8000-275-Begger Home tor Cadre 13500
+SCHEDULE. II (See Rule-6) Name Name of the Post Nump,er of Post Percentage of Number of By Tem-of De-..Posts to be filled in'/.' porary part- Transfer By Direct By Promo~, merit from Recruit- tion of " ment vide M em b ers.' f' other ser-', Rule 6(l)(a)) se rvi' ce: vices vide Rule! vide 6(1)(b)). Rule 6(c))
+(1) (2) ---(3) ------ ( )---- --- -- -(5)- --- -(6)-Panch a- 1. Additional 1 100% On yatand Director:deputa-Social..- -.tlon from
+2. Joint Direc-.8 1000A.> Justice Direc-tor Depart-... torate ment. 3. Joint Direc- -1 Treasuries tor and Ac-(Finance) \ counts.
+4. Deputy 45 ';f 1000/0 Director 1
+5. Superinten- Deputy 100% dent Refor- Director matory. Cadre Seoni
+6. Principal, Deputy 1 1000Al Blind H.S. Director School. Cadre Jabalpur (PR)524 PAN. & S. W. (GAZETTED) . Executive Deputy Engineer Director (Technical Cadre) . Chief Deputy Probation Director Officer cum Cadre Deputy Director . Assistant Deputy Chief Director Probation Cadre Officer . Research Assistant and Statis- Director tical Officer Cadre . Monitoring Assistant Off:cer DIrector Cadre . Principal. Assistant Panchayat Director Secretary Cadre Training Centre . Regional Assistant Pr9bation Director OLlcer Cadre . DeputySu- Assistant perintendent, Director Refonnatory. Cadre Seani . Assistant,Assistant Engineer Director Technical Cadre : Administra- Assistant tive Officer.Director Cadre . Superinten- Assistant dent, Director Handi- Cadre capped Children Home. In-dore. Betul . Accounts Assistant Officer Director (Depart- Cadre mental) . Assistant Assistant Director Director Cadre .. Kalapathak Assistant Officer. Director Cadre AN. & S. W. (GAZETTED) SERVICE RECR. RULES, 1998 (PR)525 . Nashaban- Assistant I % % di Pracha- Director rak Cadre . Senior Assistant I % % .Technical Director. Assistant Technical Cadre . Superinten- Assistant % % dent, Deaf Director and Dumb Cadre School . Superinten- Assistant % % dent, Deaf Director School Cadre
+25. Superinten- Assistant % %:. dent Men- Director tally Retar- Cadre ded Home . Superlnten- Assistant % % dent, State Director AdultDeaf Cadre and Mute Trailling In-stitute,Indore . Superin- Assistant % % tendent,.. Director Juvenile Cadre Home, I . Superinten- Assistant % % dent, State Director Handi- Cadre capped Wel-fare Insti-tute, Jabal-pur . Superlnten- Assistant % % dent,Ob-: Director servation Cadre . Home .. Superinten- Assistant % dent Fore- Director man and Cadre Placement OfficerAsh-rayadatt \ Karmshala . Artificial Assistant '.; - On Limb Director ! (kputa-Specialist Cadre from " pllblic -.. Superin- Assistant 2 % % HCCillh tendent Director D<,part-Special Schools for Boys and Girls (PR)526 PAN. & S. W. (GAZE'ITED) SERVICE RECR. RULES, 1998 Sch. . Radio.Assis- Assistant % % tant Directar Technical Cadre . Divisianal % Manager . Lecturer, % Deaf and Dumb Schaal, Jabalpur . Superinten- Assistant % % dent After Directar Care Harne Cadre . Superinten- Assistant ()O/o % dent Beg- Directar gars Harne Cadre Note.-Where there is only one (1) Sanctioned Post, it shall be filled by rotation by promotion and by Direct Recruitment.
+SCHEDULE. III (Age and qualifications of persons to be .. - - -appointed by -direct recruitment). - - - - -(See R~le-8) Name af Name af the Mini- ' Maxi- Prescribed Other Remarks Depart- pasts mum mum qualifica- Items ment age age tian limit limit ( ) ( ) ( ) ( ) ( ) ( ) ( ) Panchayat. Assistant Past Direct Pasting af and Social Directar years,years Gradua- recruit- Officer an Justice tiOI~in mentby the techni-. Dcpart-Sacialagy Campett:.----cal' past ar ----- -mcnt. ORM.S.W. tive Ex- past reiat-. Principal 35 aminatian,ing to.the Panchayat years years Conducted T.V. train-Secretary, by the ing'shall Training Public Ser- be given in Centre vice Cam- the respec-miss ian tive trades . Manitaring \\1th the separately. ' Officer years, years cansult-. Assistant.' _n_ atian af -"-Chief years yearsl State Govt. Prabation' '-. 'Omcer ..~.. '...;.~ " R('s('arch '...... and Slatis- years years tical Ollker G. Rc~ional " I'nlhatlon years years Ofli(,l~r Sch. PAN. & S. W. (GAZEITED) SERVICE RECR. RULES, 1998 (PR) C.) (2) (3) ( ) (5) ( ) (7)
+7. Deputy Su- 21 35 Post " " perinten- years years Gradua-dent, tionin Refor- Psychology matory, or Sociol-Seoni ogy or M.S.W
+8. Superinten- 21 35 Post " " dent, State years years Gradua-Handi- tlon.sociol-capped ogy or Welfare In- M.S.W. stltute, Jabalpur. . Superin- 21 35 Post " " tendent. years years Gradua-Handi- tlon Sociol-capped ov.yor Children M.S.W. Home.
+10. Kalapathak 21 35 " " Adhikari. years years
 
 ## Provision 10
 
 10. -?J\ 0 ~j;';"1.,~ ~..~L~1(..i~.—Supertn-tendent, Hand-icapped Wel-fare Iristitute. Jabalpur. " "lI.Superin-.' I' /"~: \.:,',.~~,:"terident, Deaf and (", I School.
 12. Superin-_"tendent. Deaf and Dumb In-,., ". 'st.tfute. In-'(jore.
+
+## Provision 13
+
 13. 'Superin-. tendent. Handicapped r; 'i..: ',Home. , 'i:.: Superin-'tetident, Deaf Sthool. :.:'.'J~'::: _~ ;'.;:, Regional Pro,batlon Of-_~, l:~~hc~__.__ .-~l~~'-~:-..i~~~l~"?T . ministrative. q :)'.'. ') ij:)Accounts -Officer(De-,'; ,'p'irtmental) _<i(}l~hlAssistant ,ChiefProba-V."!'}/n() -119J Superin-btentlent. Men-tally Retar-'ded Home. (PR)532 PAN. & S. W. (GAZETI'ED) SERVICE RECR. RULES, 1998 Sc ( ) (2) (3) (4) ( ) ( ) (7) I 4..Assis. 4. Deputy F years " Seniority- On the post-tant Director cum- ing of the Of-I.Director (Techni- liability ficers. the (Techni-.cal) ( ) Ex-, I posts which cal). ecutive. are desig-Engineer nated the same as given below:-I !. Assistant Engineer ' 2. Radio As-sistant
 3. Senior Technical As-sistant. 5..Di'li- Principal 5 years " Seniority-sional Panchayat on cum-Manager. Secretary availa- suitability '''-. Training bility of Centre. posts. . Assis-. Re- 5 years " Seniority-tant Sta- search cum. tis tical and Statts-suitability Officer..tical Of-ficer. 2. Monitor-ing Officer.
-7. Proba- Kalapathak years " Seniority -tion As-.Adhikari. cum-sistant suitability (Non~ Gazetted) ,,. 8. ( ). Re- years ".Seniority- '. Proba- gional cum---------. -- - tion Of-- -Probation suitability fleer Officer. (Non-
-2. Deputy ..Gazetted) Superin-{2) Case tendent ,Worker Refor-(Non-i matory. GaZetted)
-(3) D1s- 3. Deputy trtct. Chief I Auditor. Probation ~; .(Non- Officer. \ Gaz~tted)'
-4. Super-intendent, Observa-tion Home. . Super-intendent, Juvenile Home. . PAN. & S. W. (GAZETTED) SERVICE RECR: RULES, 1998 (PR)533 ( ) ( ) ( ) ( ) (5) (6) ( ) ,. 6. Super-intendent, After Care Home.. ' -
-7. Super-intendent, Special Home.
-8. Super-intendent, Beggars Home.
-9. Assis-tant Direc-tor.,.
-10. Nasha-bandi Ad-hikari.
-11. Re-search Officer.
+
+## Provision 12
+
 12. Divi-sional Manager. . - 9: Lec- -. I:Super:'-.:. 3'years -.. '- -.:'''-'-''.".. Seni6nty.----- '.. '---.-------.-- -------------turer intendent, cum-Blind and suitabili ty Deaf and Dumb:
 10. 2. Super- 5 years Teacher.. intendent, Deaf and Deaf and Dumb Dumb.
-11. Su- 1. Superin- 5 years Seniority-. .:.-,.'...c. um:.."'....,;'. -'.__perlnten- tendent, suitabilitY--- - - _.__. -- _._.-- --.---.dent, State Adult Foremen. Dear and and Mute Place- Training ment Institute, Officer. Indore.
-2. Super-intendent, Handi-capped '..,.. Welfare In- '.! stitute, Jabalpur. .;-fl." ~.; ~. (PR)534 PAN.&B.,W" (GAZETTED)BERVICE,RECR.RULES,.1998 #(. In- Superin- 5 years 1. Chairman. ',.$enic;>nty-structor/ tendent of Public Ser:',:();'.cu.m-Nirde- School for vice ComJJlis-.. i,Merit sion or...,....., shak Mentally Warden Retarded Member...', i~; (Higher Home. nominated Pay by him. I,: (: ~.:'.:: Scale)/ 'L'f~
-2. Secretary: •. J."..;:; Photog-Social Jus-raphy Teacher. '-I
-3. Commis- '., '- '::';.. sioner / Direc-,.., ': ' tor So<.-':~... Justice-Mem-".'.. #. Oc- Superin- 5 years. Chairman SenJ~rity-cupation tendent. of Public Ser-;.,'cum-Therapist Handi- vice Commis~i.:iMent) Physio capped sion or '" Therapist Children Member ". Home nominated.,." . Secretary,:,,:;'; ... Social Jus- ":,);:. tice-Member..;'; .!,;;;::,;' I "-, 3.:0ommis-:,": -,,. sioner / Direc-.,;,;,. .I •• Justice-Mem~".",~. ber..:.:,,"...:. .. Lecturer 5 years ',,,$eniOrity- ',:' Teacher (Blind stlitaoility;., '"::)., ';: Home) ----_._- -- - -------"-- -
-15. Su-.,.,. -,AeJ.". 3 years petinten-." I,., J m ' ••• J. q; i. st; ra-dent.i,tive.Officer ,'! (Direc-..,. 2'.'~c-torate) counts (Mini- Officer. sterial) ..SeiIioHty-.. 1. Senior 5'years \ It Junior Technical.:-"'lu cufu-Techni- Assistant. ',i.\":.;suttability cal Assis-tant En-;';'j (Doordar-shan) 3, Radio AS&istant. #Subs. by Notfn. dated - -.
-SCHEDULE-III I.; Age and qualifications of persons to be appointed by direct recruitment .! (See Rule~8): (,~'(,;;) Name of Name of Posts I Asstt. Dir. Cadre iY' "(PresctiBedrqti.~lification. Other Remarks Mini- Maxi-:,.'" '.".' mum mum ~,.;.; '. Panchayat 1. Distt. Panchayat & Welfare OfficJr 21 30;:':Post' GraduatioIi~in'Sociolcigy 'i)' Direct In case of .& We S l o fa c r ia e l 2. Assistant Director I 21 30., ' ',. \,.: '!O!l:';j'!~ O ' R:.' )M.S,.W,;.,''f,, { "~\:::.il'''',J;;;>, m r e e n c t r c u o i m t- - O po f s fi t c i~ e g r o o n f Depart- 3)!BrihCipalf.!Pahcnayat Secy. Trninirig,! 30 petit,ive, the post ment. ~-;((~~~~ ' Exam. con- relating to 4.::;~pJPwjn~~})ffiA~iW% 21 I ' d th u e cte P d .Sc b y th e T ee h (9m~~r')
-5. ~)qh~1~F.objl~~Wl I.' I, ~;J il ~. ' \. -JlJ~" with the T.V., Train-ij';S~e~~~\1' ~iS~~ti~~ic~l ~ffi<:er; ~ o" -dO,~, consult- ing shall "t.: 'ation of be given in 7.. {), t. } Re; s;. ~ •' ~. c '- h " O ~ f... f. ic,.e '.' r,.;(, r".," ".".:; 21,...: ~,O -do ",; State Govt. the respec-
-8. PSYG~Jegist/ 21 30 Post Graduate in Psychology or tive trades 1ffi lDji/rSUpdtJRefbrmatdiijT(Seodil i'c'i 21~i' 30!; -d8i> llW3u15tit;: fStii\te'iHhiidiCapped Welfare fJ 30\; -do-21; 300 ,,"' I I __',,''J ~ !,;' \, ~~---_.-.-_._,-_ -=-.-.....,., _""'.=.....,.~~' •.•.....-""""!"'..•.•• '
-(1)
-(2) " (3) (4) (5) (6) (7)
-15. Chief Librarian 21 30 Diploma in concerned subject,~ )
-16. Kalapathak Adhikari 21 30 -do- ~ ~
-17. Nashabandi Pracharak '-" 21 30 P.G. in Sociology or M.S.W.
-18. Supdt. Deaf & Dumb and Blind 21 30 Diploma in concerned disability from School recognised Institution along with P.G. ~ in Sociology or M.S.W. ?o . 19. Supdt. Deaf School 21 30 !fJ . 20, Supdt. ~tate Adult Deaf & Mute 21 30 -do- ~ Training Institute Indore C
-21. Supdt. Special Home for Boys!& 21 30 -do-Girls ~ . 22. Supdt. Juvenile Home 21 30 -do- ~
-23. Supdt. Observation Home 21 30 -do- ~ . 24.Supdt. After Care Home 21 30 -do-', 25; Supdt. Beggars Home 21 30 -do-: ~ $
-26. Artist' 21 39 Graduate Or Diploma in Fine' Arts.. i &3 27: Phlcemeilt Officer 21 Compulsory:-,1. Graduate in Sociology & Psychology. .~
-2. Preference shall be given to those ~ persons who passes post graduate de-:::tl gree from any.recognised institutions ~. operating education & training to the t:tj IIandicapped. ~~ N
-3. Two years experience as teacher Or ~ ~ -Trainer of HandiCapped. ();) Desirable ,'. I-I '(1).•.. (2) I (3) (4) (5) I '. 1. In the field of welfare and educa-I I. I tion of handicapped high Training md QxpQriQncQin India or abroad. ! '2. Sufficient knowledge o(Hindi.
-28. Radio Assistant 25 30 Compulsory Graduate in Engineering, Second ~ Division in Electrical/Electronics En-gineering Or diploma in Doordarshan and experience for three years in T.V. Repairing, •Desirable Sufficient Knowledge of Hindi.
 
 ## Provision 29
 
@@ -60,6 +87,9 @@ SCHEDULE-III I.; Age and qualifications of persons to be appointed by direct rec
 2. B. Ed. Degree : Desirable
 1. Atleast two years experience in work with Mentally '-.. Retarded Children Home.
 30. Assistant Engineer DoordarshartJ. 21 30: Compulsory S~nior Technical Assistant.: Diploma in Electronic & ten years ex-~'Pericnce in maintenance of T.V. : Desirable : Sufficient knowledge of:!iindi. I
+
+## Provision 31
+
 31. Audiologist speech therapist 25 35: Compulsory , Graduate In speech therapy & ! audiology science from recognised : InstItutIOn. --- '-_ ~. M _
 (3) (4) (5)
 (2) Desirable' in 5:years;(ixp~nence 's~e'ech'th~rapy and audiology:l\C,\(,. 32: P ysio' therapist ' g;~~i:::7lhi:ee;y~ars dipI6ina in pnysio,'tnerapy from recognised In-stitution, L,; ",',: ' ;/_i,:.;\;!(.':;;.•:~'.:.~r.:~~:; Desirable':', 5 'exp~riencc in physiotherapy. Compulsory","", ':, 25 35
@@ -68,6 +98,9 @@ SCHEDULE-III I.; Age and qualifications of persons to be appointed by direct rec
 1. Joint Director Additiona I l Director 5 years i no. m C i h n a a i t r e m d an me o m f b P e. r Sc b. y or M sen er io it rit c y u. m ! i..:.: -j,..~: i . I him.
 2. ecleLaLY, OUl..icJ W~l-fare Member.
 3. Director, Social Wel-fare Member.
+
+## Provision 4
+
 4. According to the ," ".~. L:.' ~{)/ r,. :,,", ()\ l:,', I ! ._- I. ~ -:-.-.~...•.•~.•~~~,....,.._.-.•_""=""~~\".~ ~
 (3) (4) (5) (6) ( )
 (1) 2. Dy; Directo, r ( ) Joint Director 5 years n 1 o. m C i h n a a i t r e m d an me o m f P b. er Sc b ~ y or M sen er io it rit c y um O fic n er t s he th p e os f t o in ll g ow,o in f g the Of-. (Dy. Director Cadre) posts they are desig-him. nated same as given
@@ -78,43 +111,4 @@ SCHEDULE-III I.; Age and qualifications of persons to be appointed by direct rec
 4. Superintendent'Refor-matory, Seoni..
 5. Sahitya Prakashan Adhikari.
 6. Dy. Controller, Brail Press, Bilaspur
-7. District Rehabilita-tion Officer. All the above post would be promoted for the post '.-.:--.:-.,. of Joint Director. ' I I " I ( ) (3) ( ) ( ) (6) (7)
-3. Assistant Director 1. Directo~. 5 years. 1. Chairman of of P. Sc. Seniority- On the posting of the Of-Cadre. 2. Chief Probation Of- Or nominated member cum- ficers in the followmg flrPT ('nm Dy. DinHltor. by him. Suitability posts they are desig-
-3. Principal, Blind H.S. • 2. Secretary, Social Wel- nated saine as given School" Jabalpur.. fare Member. below:-
-4. Supdt. Reformatory, I 3. Director, Social 1. diRtt. Panchayat &'80-Seom. I Welfare, Member. cial Welfare Officer.
-5. Sahitya Prakashan 4. According to the 2, Chief Auditor. Adhikari. i " provision of rule 13. 3. Monitoring Officer.
-6. Py. Controller Brail
-4. Principal, Panchayat I Press.. Secretary Training
-7. Distt. Rehabilitation Centre. Officer.:
-5. Assistant Director. I
-6. Research Officer.. I 7. KalapathakAdhikari. ,. 8. Chief Librarian.. I i 9. Nnshabandi Pracharak. I I 10. Editor. II
-11. Artist. i
-12. Dy. Supdt. Refor-' I matory Seoni. I \.,.:'.; 13. Supdt. Observation j Home.
-14. Supdt. Juvenile Home. i 15. Supdt. Specia'IHome. " I 16. Supdt. After CH"re Home.. \ I. ( ) ( ) (4) (5) (6) (7)
-17. Supdt. Beggars Home.
-18. Supdt. Handicapped Welfare Institution Jabalpur. 19~:Supdt. Deaf & Dumb' SchoolF! \ ~:.' I.' 20: Supdt: D~afl& Dumb Inl;lilulion Indore.
-21. $updt: HandiCflpped Children Home. '
-22. Supdt: Deaf School. 23~,SupdLMultiple" Handicapped IHome~" 24. RegiopalPro'b~tion officer; ';, 25 'J~sy~hplogist. 26..Admi.nistrative Officer. 27.:A.ccounts OUicer.
-29. ',Supdt'.:Mentally, Retarded Horr;e. 30oi,,:Resear~h&: Statisti-c,al,Officer.::","'; ';,
-4. ' Assistant Dir,ector (Tech. 4r.q'Py,d)irector Technical 5 years 1'.!Chairinanio£'P.Sc. Or Seniority-', 1. Assistant 'Engineer. nical) tl)~:~cutiva:Bngm:eer nominatedomember by cum- 2: Radio ASsistant. (~):Al.ldiovisual him),;.";'Yi',I';!",;, Suitability. ! Seriior.,TechriitaF 'r (:: ~ IDqgineef';ffUU rcn,;\' 2,.'Se:cretarY,~SodialWel-I 5 Y1&f(.' ~'isi~'t¥~ ~~p.~~P: q,~cq ~~ci~all~pJ1~~~; ~~1;! ye~r~.f! ul,.,,9~a~~.~lffi;~ff ~~cU J( !)( ~~,ni9rt:Yr(\~ .._ _._._ _.,_ _._._~~~re.t~.rr'aimng. •... On _QrnOInmat~d memb.e~ cum-. Centre I availabilit by him. SuitabHity'--:~;u' 'rql(' v:~';"~!,'n":;' y of posts ". Secretary Social Wel-. 6.~Jlstaiir,Sifti~iical Of-:i..Re~~~ttiit&h3tatl~ti-.years fare Member. -do-~.rfic~¥.trji':l.,Lc.G~'- '-F:,';.'" hal~bffic~. 'i/':;', '::':' i..,.~i' 3. Director, Social ~:!'\fr:~~::;;::rJurr"~p.l.~!"f.~J\'-':2.!M'6hit'dritlgtOfficer., Welfare, Member. :~i~~~thak:Adhikari 5 years. 4. According to the -do-r:~.; ( P N r ' h 6 a li l; i ~ c G B b o i r ~ l' £ ~ t 1 e' T d) h. ~ ':' i: ~ \" tant ! _I":.";): provision,ofRule. 8.. Probation Officer:1. lRklc':oI{ilf~t6bation years. -do- -do-(Non-Gazetted) '.-,'J;'''' 'j i,:'pii~eWorker (Non- "2:'Dy. Superintend~nt. J.\':G-li~relttJmlJW,i:Jf,.u:u;c- ~31. )y:jclii~n)t~b~tion "... I r,)' i.4-.;~R~$ear*!~~JI:SL~k;- }I~aq~':-j},I~J;t':.. C. ' '. °' , 1~"::'.,::.~,:Tl/!?::'.::,) M~~ ~E~t Su~dt. Care Welfare Officer.
-11. Nashab~ndi Ad-,~;~,~:ll~~~,arcO~fficer. R!.y,i~~n-~.lr¥-cmager. !. ~
-10. Teacher Deaf and Dumb. !2:;S'u:tidtF1j~af'raHd:u;: years ~?'ill'll;:l (; :~' ( ) (3) (4) (5) (6)
-11. Supdt. Blind Karmshala., 1. Supdt. State Adult 5 yeal'S. 1. Chairman of P.Sc. Or Seniority-~. Deaf & Mute Training nominated member by cum-Institution Indore. him. Suitability.
-2. Supdt. Handicapped 2. SlitJctary, Social Wel-Jabalpur.,3. Director, Social :Welfare, Member. '4. According to the provision of Rule 13.
-12. InstructorlNir- 1. Supdt. Ashrayadatt 5 years -do -do-deshak/W arden. Karmshala.'
-13. Occupation Therapist 1. Supdt. Handicapped 5 years -do -do-Physio Therapist. Children Home.
-14. Teacher (Mentally 1. Supdt. Mentally 5 years -do -do-Retarded Home). Retarded Home.
-15. Teacher (Multiple Hand- 1. Supdt. (Multiple 5 years. -do- -do-icapped Home). ~ Handicapped Home)
-16. Teacher (Bl1ncfHome) 1. Lecturer. 3 years. -do -do-
-17. Superintendent (Direc- 1. Administrative Of- 3 years. -do- -do-torate) ficer.
-2. Accounts Officer.
-3. Chief Auditor. 18.,1.Assistant Artist. 1. Artist. 5 years
-2. Deputy Editor. 2. Editor.
-3. Assistant Librarian. 3. Chief Librarian.
-19. 1.Junior Tech. Assis- 1. Sr. Tech. Assistant. 5 years tant (boor:darshan) 2. Assistant Engineer.
-3. Radio Assistant. Note. 6- 1. Officers specified irithe M.P. Gazetted Officers recruitment rule 1984, viz. The posts of Di f Instructor Gram Sevika Training Centre, Superintendent Child 'Care Shelter Home. Leprosy Welfa .....,,..;-', '~\~'., "'.:::. • ~..,... MP~.'" I' ! ,I,, Integrated ChiJd Welfare Development Schejpe, Superintendent Womert Basti Home, Superintendent Destitute Women Home, Superin-tendenl Women Uddhar Grab, Manager Sh~lter Home, Supdt. term.residence Centre have been transferred to Mahila Bal- Vikas Department due to separate formation ofWothen and Child Dev. Department in the year 15th Aug. 1986, and inconsequence of transfer Adult Education in J~y ~994,to the Schooi Education department, the post of Pistt. Adult Education Officer, Nagrik Shiksha Adhikari have been proposed to' be elapsed... -1,\'.,:.'
-(2) Due to transfer of adult education school to the school education deptt. Considering.the seniority of 22 Project' Officer of village I functional literacy project, were retained in the department. They have been posted against,the vacant post of Deputy Director and their salary, being drawn against the post of Deputy f?irector. These Officer areeligi bIe for promotion in the cadre of Deputy director, therefore, in spite Q(.the proposed corrections, these officers have been proposed', to be kept in the zone of consideration for promotion; .; I.'. '
-(3) There is no.chance available for prOIt.otion to the new posts which have been added, and such said pos'ts for which there is no channel for promotion -isavailable. Therefore 'for are such posts as per national justice, due channel for promotion to be made available ' has heen proposed.' I. •.
-(4) At present-seven years service tenure)ias been fixed for the prohlotion to the post of Deputy Director Cadre in the recniitment. rules of Gazetted Officer. Most of the' p'ost of Class-I Officers arc lying vacaill Ju~to non availability of such Utlicers of long tenure: in t~e feeding c dre, du~ tv wltidl ale departmentalacttvltIes are being hampered. Therefore 5 years, Service tenure have been proposed in plac.e of the fixed tenure.
-(5) The Divisional M~nager Class-II Gazetted in the pay scale of Rs. 11640-2900, mentioned at serial No. In column NO.2 part (5) of have been proposedJ.Qrpi?~otion to the post Assistant;Director mentioned in column 3..', '. (6') In additiomil to the proposed schedule 4l the other posts mentiOl"le'din the recruitment rules (Gazetted) 1984, shall remain as they Ii.. '., are. ". . (7) Officers kept for promotion from the ndn~Gazetted posts as the Gazetted Posts, are eligible in posts"and shall not be justified to' i be kepton the same post for 'long time. I,'. ".;...,. !, I; ,I II 'I "
 

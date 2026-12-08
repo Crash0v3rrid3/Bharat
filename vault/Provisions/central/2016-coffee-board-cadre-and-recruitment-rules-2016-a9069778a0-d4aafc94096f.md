@@ -192,7 +192,3 @@ Provided that the Board may if satisfied that, such a marriage is permissible un
 (a) serial number 1 and entries relating thereto shall be omitted;
 (b) in serial number 2, in column (4) relating to ‘Revised pay structure as per 6th CPC, for the letters, figures and words, “PB-3, Rs.15600- Rs.39100 with Grade Pay Rs.7600”, the letters, figures and words “PB-4, Rs. 37400- Rs.67000 with Grade Pay of Rs.10000” shall be substituted. F. No. 9/3/2007-Plant B ALOK VARDHAN CHATURVEDI, Addl. Secy. Note:-The Principal rules were published in the Gazette of India, Extraordinary, Part-II, Section 3, sub-section (i), vide number G.S.R.198(E), dated the 20th March, 2014. I-IARIMDR Di9ita||ysignedby AA IXUIVIAAR:: + '
 
-**Citation candidates**
-
-- [[Provisions/central/1942-the-coffee-act-ccbc4549e8-5eca2c1cd459#Provision 48]]
-

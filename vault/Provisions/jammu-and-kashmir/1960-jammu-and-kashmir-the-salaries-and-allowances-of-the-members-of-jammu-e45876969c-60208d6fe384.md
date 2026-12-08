@@ -46,10 +46,6 @@ Provided further that where such absence has been explained to the satisfaction 
 (c) for days of absence in excess of eighteen... No in a session allowance.
 (3) Notwithstanding anything hereinbefore contained salary shall be paid to a member in respect of any period during which he remains in detention under any law for the time being in force.
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-jammu-and-kashmir-reorganisation-act-066cecda7a-776bc2ddb287#Provision 24]]
-
 ## Provision 4
 
 4. Travelling Allowance. —(1) A member of the Legislature of the Union territory of Jammu and Kashmir shall be entitled to the following rates of travelling allowance and daily allowance in respect of a journey to attend a session of Legislative Assembly of the Union territory of Jammu and Kashmir or a sitting of a Committee or for transacting any other business connected with the duties as such member:—

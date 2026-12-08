@@ -31,11 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “public authority”, means the Central Government *** or a State Government or a local authority; and, so far as regards tolls levied by a railway company under section 4 of the Indian Guaranteed Railways Act, 1879 (42 and 43 Vict. C. 41), or section 51 of the Indian Railways Act, 1890 (9 of 1890), includes such a railway company; and
 (j) “tolls” includes duties, dues, rates, rents, fees and charges, but does not include customs duties levied under the Indian Tariff Act, 1934 (32 of 1934), octroi duties or town duties on the import of goods, or fares paid for the conveyance of passengers on a tramway.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-air-force-act-9b80bd314c-a43ae0f3ac28#Provision 4]]
-- [[Provisions/central/1950-the-army-act-0f928169cf-9e1c72453312#Provision 3]]
-
 ## Provision 3
 
 3. Exemptions from tolls.—The following persons and property, namely: —

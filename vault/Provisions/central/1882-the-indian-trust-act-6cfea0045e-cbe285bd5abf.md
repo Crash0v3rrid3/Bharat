@@ -119,10 +119,6 @@ Illustration
 Provided that where there is a person competent to contract and entitled in possession to receive the income of the trust-property for his life, or for any greater estate, no investment in any of the securities or class of securities mentioned above shall be made without his consent in writing.
 Explanation.—For the purposes of this section, the expression “securities” shall have the same meaning as assigned to it in clause (h) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956).
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-
 ## Provision 20A
 
 20A. Power to purchase redeemable stock at a premium.—(1) A trustee may invest in any of the securities mentioned or referred to in section 20, notwithstanding that the same may be redeemable and that the price exceeds the redemption value:

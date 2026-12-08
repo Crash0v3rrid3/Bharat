@@ -72,10 +72,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) Every authorised Inquiring Authority making any departmental inquiry shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (II of 1974).
 (6) Any proceeding before every authorised Inquiring Authority making any departmental inquiry shall be deemed to be a judicial proceeding within the meaning of section 193 of the Indian Penal Code (XLV of 1860).
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 6
 
 6. Territorial limits in which powers specified in section 5 may be exercised.— For the purpose of exercising the powers specified in section 5, the territorial jurisdiction of every authorised Inquiring Authority shall extend to the Whole of the State of Maharashtra.

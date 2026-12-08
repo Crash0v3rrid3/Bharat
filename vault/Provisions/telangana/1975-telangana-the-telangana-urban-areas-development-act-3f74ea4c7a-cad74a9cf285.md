@@ -504,10 +504,6 @@ Explanation.— For the purpose of this section—
 47. Members and Officers to be public servants. Central Act 45 of 1860. Jurisdiction of courts.—Every member and every officer and other employee of the Authority shall be deemed to be public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 48. No court inferior to that of a Magistrate of the first class shall try an offence punishable under this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 49
 
 49. Sanction of prosecution.—(1) No prosecution for any offence punishable under this Act other than an offence referred to in sub-section (2) shall be instituted except with the previous sanction of the Authority or any officer authorised by the Authority.

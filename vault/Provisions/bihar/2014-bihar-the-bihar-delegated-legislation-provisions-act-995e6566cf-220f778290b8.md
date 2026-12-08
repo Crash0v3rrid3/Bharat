@@ -11,15 +11,6 @@ Original: [[Statutes/bihar/2014-bihar-the-bihar-delegated-legislation-provisions
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Bihar Co-operative Society Act 1935 (Bihar & Orissa Act 6, 1935) —The following new sub-section (5) shall be added after sub section(4) of section 66 of the said act 1935.-"(5) Every Rule made by the State Government under this Act shall be laid, as soon as may be after it is made, before each House of the State Legislature, while it is in session, for a total period of fourteen days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule."
-
-## Provision 2
-
-2. Bihar Home Guard Act, 1947 (Bihar Act 20, 1947) —The following new sub-section
-(3) shall be added after sub section(2) of section 13 of the said Act 1947.-"(3) Every Rule made by the State Government under this Act shall be laid, as soon as may be after it is made, before each House of the State Legislature, while it is in session, for a total period of fourteen days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule."
-
 ## Provision 3
 
 3. The Bihar Contingency Fund Act, 1950 (Bihar Act 19, 1950) —The existing provision under section 6 of the said Act, 1950 shall be numbered as sub-section (1) and thereafter the following sub-section (2) shall be added:-"(2) Every Rule made by the State Government under this Act shall be laid, as soon as may be after it is made, before each House of the State Legislature, while it is in session, for a total period of fourteen days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule".

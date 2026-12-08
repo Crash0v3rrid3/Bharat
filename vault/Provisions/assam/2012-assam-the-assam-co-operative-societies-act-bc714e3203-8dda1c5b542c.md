@@ -906,3 +906,7 @@ SCHEDULE-B (SEE SECTION 9) Subject matter for specific consideration when framin
 (6) I further order that the title and interest of............................... in the properties set out and described in the schedule below be soid as an arrear of land revenue under the provisions of Assam Land and Revenue Regulation Act, 1886 (Regulation I of 1886) and that, if the sale proceeds should be found insufficient to discharge the dues with subsequent interest at the above rate till the date of realization and costs in full.the balance be realized by attachment and sale of the other movable property of judgment- debtor as an arrear of land revenue
 (7) Further take notice that if you fail to pay the amount as ordered above within a period of thirty days from the date of service of Certificate you shall also be liable to prosecution under sub section(6) of section 114 of the Assam Cooperative Societies Act, 2007 in addition to other measures for the recovery of the amount payable by you. Schedule Dated Guwahati/.............. The......................... Registrar of Cooperative Societies, Assam N.B. The irrelevant words/ portions may be struck off and the relevant entries may be made where necessary. MOHD.A.HAQUE, Secretary to the Govt, of Assam, Legislative Department, Dispur.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-assam/89fc2bf22e74c761-a49669694536]]
+

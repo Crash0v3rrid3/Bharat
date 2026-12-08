@@ -144,6 +144,9 @@ Explanation. - For the purposes of this section, where any order of refund is ma
 58. (1) All sums credited to the Fund shall be utilised by the Government for the welfare of the consumers in such manner as may be prescribed.
 (2) The Government or the authority specified by it shall maintain proper and separate account and other relevant records in relation to the Fund and prepare an annual statement of accounts in such form as may be prescribed in consultation with the Comptroller and Auditor General of India.
 CHAPTER- XII Assessment Self-assessment.-
+
+## Provision 59
+
 59. Every registered person shall self-assess the taxes payable under this Act and furnish a return for each tax period as specified under section 39. Provisional assessment.-
 60. (1) Subject to the provisions of sub-section (2), where the taxable person is unable to determine the value of goods or services or both or determine the rate of tax applicable thereto, he may request the proper officer in writing giving reasons for payment of tax on a provisional basis and the proper officer shall pass an order, within a period not later than ninety days from the date of receipt of such request, allowing payment of tax on provisional basis at such rate or on such value as may be specified by him.
 (2) The payment of tax on provisional basis may be allowed, if the taxable person executes a bond in such form as may be prescribed, and with such surety or security as the proper officer may deem fit, binding the taxable person for payment of the difference between the amount of tax as may be finally assessed and the amount of tax provisionally assessed.
@@ -803,8 +806,17 @@ Explanation. - For the purposes of job work, input includes intermediate goods a
 (2) Except for the purposes of prosecution under this Act or any other Act for the time being in force, no person who is not engaged in the collection of statistics under this Act or compilation or computerisation thereof for the purposes of this Act, shall be permitted to see or have access to any information or any individual return referred to in section 151.
 (3) Nothing in this section shall apply to the publication of any information relating to a class of taxable persons or class of transactions, if in the opinion of the Commissioner, it is desirable in the public interest to publish such information. Taking assistance from an expert.-
 153. Any officer not below the rank of Assistant Commissioner may, having regard to the nature and complexity of the case and the interest of revenue, take assistance of any expert at any stage of scrutiny, inquiry, investigation or any other proceedings before him. Power to take samples.-
+
+## Provision 154
+
 154. The Commissioner or an officer authorised by him may take samples of goods from the possession of any taxable person, where he considers it necessary, and provide a receipt for any samples so taken. Burden of Proof.-
+
+## Provision 155
+
 155. Where any person claims that he is eligible for input tax credit under this Act, the burden of proving such claim shall lie on such person. Persons deemed to be public servants.-
+
+## Provision 156
+
 156. All persons discharging functions under this Act shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code. Protection of action taken under this Act.-
 157. (1) No suit, prosecution or other legal proceedings shall lie against the President, State President, Members, officers or other employees of the Appellate Tribunal or any other person authorised by the said Appellate Tribunal for anything which is in good faith done or intended to be done under this Act or the rules made thereunder.
 (2) No suit, prosecution or other legal proceedings shall lie against any officer appointed or authorised under this Act for anything which is done or intended to be done in good faith under this Act or the rules made thereunder. Disclosure of information by a public servant.-
@@ -832,12 +844,21 @@ Explanation. - In the case of firm, company or other association of persons, the
 Provided that no such rectification shall be done after a period of six months from the date of issue of such decision or order or notice or certificate or any other document:
 Provided further that the said period of six months shall not apply in such cases where the rectification is purely in the nature of correction of a clerical or arithmetical error, arising from any accidental slip or omission:
 Provided also that where such rectification adversely affects any person, the principles of natural justice shall be followed by the authority carrying out such rectification. Bar on jurisdiction of civil courts.-
+
+## Provision 162
+
 162. Save as provided in sections 117 and 118, no civil court shall have jurisdiction to deal with or decide any question arising from or relating to anything done or purported to be done under this Act. Levy of fee.-
+
+## Provision 163
+
 163. Wherever a copy of any order or document is to be provided to any person on an application made by him for that purpose, there shall be paid such fee as may be prescribed. Power of Government to make rules.-
 164. (1) The Government may, on the recommendations of the Council, by notification, make rules for carrying out the provisions of this Act.
 (2) Without prejudice to the generality of the provisions of sub-section (1), the Government may make rules for all or any of the matters which by this Act are required to be, or may be, prescribed or in respect of which provisions are to be or may be made by rules.
 (3) The power to make rules conferred by this section shall include the power to give retrospective effect to the rules or any of them from a date not earlier than the date on which the provisions of this Act come into force.
 (4) Any rules made under sub-section (1) or sub-section (2) may provide that a contravention thereof shall be liable to a penalty not exceeding ten thousand rupees. Power to make regulations.-
+
+## Provision 165
+
 165. The Government may, by notification, make regulations consistent with this Act and the rules made thereunder to carry out the provisions of this Act. Laying of rules, regulations and notifications.-
 166. Every rule made by the Government, every regulation made by the Government and every notification issued by the Government under this Act, shall be laid, as soon as may be after it is made or issued, before the State Legislature, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, the State Legislature agrees in making any modification in the rule or regulation or in the notification, as the case may be, or the State Legislature agrees that the rule or regulation or the notification should not be made, the rule or regulation or notification, as the case may be, shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation or notification, as the case may be. Delegation of powers.-
 167. The Commissioner may, by notification, direct that subject to such conditions, if any, as may be specified in the notification, any power exercisable by any authority or officer under this Act may be exercisable also by another authority or officer as may be specified in such notification. Power to issue instructions or directions.-
@@ -920,16 +941,4 @@ Explanation. - For the purposes of this clause-
 5. Sale of land and, subject to clause (b) of paragraph 5 of Schedule II, sale of building.
 6. Actionable claims, other than lottery, betting and gambling.
 Explanation. - For the purposes of paragraph 2, the term "court" includes District Court, High Court and Supreme Court. *inserted by 2019 Amd Act.s.31
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
 

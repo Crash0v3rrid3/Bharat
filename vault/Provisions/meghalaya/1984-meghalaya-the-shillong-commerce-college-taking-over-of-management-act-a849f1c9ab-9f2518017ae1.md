@@ -63,10 +63,6 @@ Provided further that the State Government may, in the public interest, at any t
 11. Over-riding effect of the Act.—(1) The provisions of this Act and the rules framed there under shall have effect notwithstanding anything in the Societies Registration Act, 1860 or in the Memorandum of Association or the Rules and Regulation of the College.
 (2) During the period this Act is in force, no member of the College shall exercise any right under section 13 of the Societies Registration Act, 1860.
 
-**Citation candidates**
-
-- [[Provisions/central/1860-the-societies-registration-act-d861cc6927-fc83e74ad38d#Provision 13]]
-
 ## Provision 12
 
 12. Repeal of Ordinance 1 of 1984.—The Shillong Commerce College (Taking-over of Management) Ordinance, 1984 is hereby repealed.

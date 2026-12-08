@@ -126,6 +126,9 @@ Provided also that where an officer resigns from service on or after 1st April, 
 (v) any other officer may be authorized by the Competent Authority, having regard to the exigencies of business, to travel by his own vehicle or by taxi or by the Bank’s vehicle. Entitlement by Steamer – Delux Cabin 52
 41. (2) i) For air or rail travel, a single fare for the officer will be reimbursed. ii) For travel by own vehicle, such rate on kilometer basis as may be decided by the bank from time to time, having regard to the type of vehicle used, the cost to be incurred and the terrain covered, will be reimbursed. iii) Where hiring of a taxi is permitted, the actual taxi charges will be reimbursed. iv) For travel by public motor or water transport, the actual fare will be reimbursed.
 41. (3) Actual expenses incurred for transport and porterage will be reimbursed.
+
+## Provision 41
+
 41. (4)(a) Halting Allowance.- On and from the 1st day of June, 2015 an officer shall be entitled to per diem Halting Allowance as specified in the table below, namely:-TABLE Grade/ Metro Major ‘A’ Area I Other Scales of (Rs.) Class Cities (Rs.) places Officers (Rs.) (Rs.) Officers in 1800 1300 1100 950 Scale VI & above Officers in 1500 1300 1100 950 Scale IV & V above Officers in 1300 1100 950 800 Scale I/II/III
 Provided further that where the total period of absence is less than eight hours but more than four hours, Halting Allowance at half the above rates shall be payable.
 Explanation: For the purpose of computing Halting allowance' per diem' shall mean each period of twenty four hours or any 53 subsequent part thereof, reckoned from the reporting time for departure in the case of air travel and the scheduled time of departure in other cases, to the actual time of arrival and where the total period of absence is less than twenty four hours ‘per diem' shall mean a period of not less than eight hours.
@@ -312,6 +315,9 @@ APPENDIX I Medical Scheme for the Officers/ Employees of IBA Member Banks, parti
 5. 8 Claims will be managed through the same Office of the Bank from where it is managed at present The Insurance Companies third party administrator will be setting up a help desk at that office and supporting the bank in clearing all the claims on real time basis.
 5. 9 In case of rejection of claims it would go through a Committee set up of the Bank, Third Party Administrator and United India Insurance Co Ltd. unless rejected by the committee in real time the claim should not be rejected.
 5. 10 There would be a continuity of this Scheme / benefits to the Retiring Officers / employees and their family and also to the Retired Officers / employees and their family. 111 Appendix II Mapping the underwriting, process, servicing and claims for the Medical Scheme of the Officers/employees and their family members of Indian Banks' Association Member Banks
+
+## Provision 1
+
 1. The policy will be issued in the name of Indian Banks' Association Member Banks and the list of the member banks would be mentioned giving the data of the officers /employees bifurcated into.-a) Officers with the data of their dependent family members. b) Clerical staff with the data of their dependent family members. c) Sub staff with the data of their dependent family members. The premium is decided by the number of officers/ employees uniformly but not based on th number of dependent family members. The collection of data of dependent family members at the initial stage may take long time. In such cases claims pertaining to dependent family members of officers / employees pending collection of data may be settled on certification and recommendation of the appropriate authority of the respective bank.
 2. The policy will commence on a uniform date for all the member banks to ensure they get the benefit of the large number of officers / employees which has been instrumental in the procurement of the most competitive premium quote and would eventually also reflect in a positive claim ratio.
 3. The member banks will submit their data and pay the premium to the lead Insurance Company viz. United India Insurance Co. Ltd., in proportion to their employee strength.
@@ -348,10 +354,6 @@ NOTIFICATION In exercise of the powers conferred by section 19, read with sub-se
 (b) Senior Management Grade: Scale V = Rs. 24140 – 620 – 26620 4 Scale IV = Rs. 20480 – 560 – 21040 – 620 – 24140 1 5 ( c) Middle Management Grade: Scale III = Rs. 18240 – 560 – 21040 – 620 – 22280 5 2 Scale II = Rs. 13820 – 500 – 14320 – 560 – 19920 1 10
 (d) Junior Management Grade: Scale I = Rs. 10000 – 470 – 12820 – 500 – 14320 – 560 – 18240 6 3 7 Note: Every officer who is governed by the scales of pay as in force as on 31st October, 2002 shall be fitted in the scale of pay set out as in this sub-regulation as on 1st November, 2002 on stage to stage basis, i.e. on corresponding stages from first stage onwards in the respective scales and the increments shall fall on the anniversary date as usual except where provided otherwise;
 (4A) Nothing in sub-regulations (1), (2), (3) and (4) shall be construed as requiring the bank to have at all times, officers serving in all these grades.‟
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 12]]
 
 ## Provision 4
 
@@ -940,11 +942,10 @@ EXPLANATORY MEMORANDUM The retrospective effect given in these regulations relat
 14. PL:MR:POL:91 02.11.2002 28.12.2002
 15. HRDD/MR/POL/91 09.03.2006 07.04.2006
 16. HRDD/MR/POL/91 04.09.2006 08.09.2006
+
+## Provision 17
+
 17. HRDD/OSR/POL/11(2) 18.12.2017 13.01.2018 - / REGD. NO. D. L.- / III .,,, /,
 PUNJAB NATIONAL BANK (HUMAN RESOURCES DEVELOPMENT DIVISION)
 CORRIGENDUM New Delhi, the 28th March, 2020 F. No. HRDD/POL/OSR(E). In the English Version of the notification of Punjab National Bank, dated 27th March, 2020, the date at Regulations 4(9), 5(3)(g), 7(1) and 41(4) (b) be read as 30th March, 2020. RAJESH VERMA, General Manager ADVT.-III/4/Exty./522/19 GI/
-
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 12]]
 

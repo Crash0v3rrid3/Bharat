@@ -170,10 +170,6 @@ Explanation – The expression ‘place of entertainment’ in case of a cable s
 (2) If any person prevents or obstructs the entry of any officer so authorised, he shall, in addition to any other punishment to which he is liable under any law for the time being in force, be liable on conviction before a Magistrate, to a fine not exceeding two hundred rupees.
 (3) Every officer authorised under this section shall be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code, 1860 (XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 21
 
 21. Seizure of Books of Accounts, etc.: – The Commissioner or any officer authorized in this behalf by him may seize any books of accounts, registers, admission tickets, counterfoil of tickets or any other documents from any place of entertainment where the entertainment is proceeding or from any place ordinarily used as a place for entertainment if the officer has reason to suspect that the provisions of this Act or any rules made thereunder are not complied with and retain the same for so long as may be necessary for the purpose of this Act and shall grant receipt to the proprietor of the same.

@@ -229,17 +229,6 @@ THE GAZETTE OF MEGHALAYA (EXTRAORDINARY) JUNE,
 CHAPTER II
 ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 92A]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 3]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 7
 
 7. (1) For the purposes of this Act, the expression Scope of supply. “supply” includes––
@@ -835,10 +824,6 @@ Provided that where any claim of refund arises from an order passed by an adjudi
 THE GAZETTE OF MEGHALAYA (EXTRAORDINARY) JUNE, be payable in respect of such refund from the date immediately after the expiry of sixty days from the date of receipt of application till the date of refund.
 Explanation.––For the purposes of this section, where any order of refund is made by an Appellate Authority, Appellate Tribunal or any court against an order of the proper officer under sub-section (5) of section 54, the order passed by the Appellate Authority, Appellate Tribunal or by the court shall be deemed to be an order passed under the said sub-section (5).
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 57
 
 57. The Government shall constitute a Fund, to be called Consumer the Consumer Welfare Fund and there shall be Welfare Fund. credited to the Fund,––
@@ -1066,11 +1051,6 @@ PART-IV THE GAZETTE OF MEGHALAYA (EXTRAORDINARY) JUN estate of the deceased, to 
 (a) is the guardian of a ward on whose behalf the business is carried on by the guardian; or
 (b) is a trustee who carries on the business under a trust for a beneficiary,
 THE GAZETTE OF MEGHALAYA (EXTRAORDINARY) JUNE, then, if the guardianship or trust is terminated, the ward or the beneficiary shall be liable to pay the tax, interest or penalty due from the taxable person up to the time of the termination of the guardianship or trust, whether such tax, interest or penalty has been determined before the termination of guardianship or trust but has remained unpaid or is determined thereafter.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 94
 
@@ -1574,10 +1554,6 @@ Explanation. - For the purpose of job work, input includes intermediate goods ar
 THE GAZETTE OF MEGHALAYA (EXTRAORDINARY) JUNE,
 (b) admit the document in evidence notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 145
 
 145. (1) Notwithstanding anything contained in any Admissibility other law for the time being in force, — of micro films, facsimile copies of documents and computer printouts as documents and as evidence.
@@ -1710,13 +1686,6 @@ WITHOUT CONSIDERATION
 1. Permanent transfer or disposal of business assets where input tax credit has been availed on such assets.
 2. Supply of goods or services or both between related persons or between distinct persons as specified in section 25, when made in the course or furtherance of business:
 Provided that gifts not exceeding fifty thousand rupees in value in a financial year by an employer to an employee shall not be treated as supply of goods or services or both.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 6
 

@@ -30,10 +30,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (j) “ship-of-war” means any ship belonging to the Armed Forces and includes any armed ship in the service of the Armed Forces and any other ship used as transport or auxiliary or in any other way for the purpose of prosecuting or aiding hostilities;
 (k) “ship papers” includes all books, passes, sea briefs, charter parties, bills of lading, customs receipts, manifests, certificates, licences, lists, tickets, notes, letters and other documents and writings delivered up or found on board a ship captured at sea or seized in port.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-air-force-act-9b80bd314c-a43ae0f3ac28#Provision 4]]
-
 ## Provision 3
 
 3. Establishment of Prize Courts.—(1) The Central Government may, by notification in the Official Gazette, constitute from time to time as many Prize Courts as the Central Government may determine to exercise the powers and discharge the functions conferred on a Prize Court by this Act and every such Prize Court shall exercise jurisdiction within the local limits of such area or areas as may be specified by the Central Government in the said notification.
@@ -119,10 +115,6 @@ Provided further that where a ship or aircraft after being so taken is set forth
 ## Provision 15
 
 15. Offences in respect of prize.—Every person who is guilty of a prize offence, that is to say, an offence which if committed by a person subject to naval law would be punishable under section 63, section 64, section 65, section 66 or section 67 of the Navy Act, 1957 (62 of 1957), shall be punished with imprisonment which may extend to two years or with fine or both.
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-navy-act-501434f8aa-81b9078714db#Provision 67]]
 
 ## Provision 16
 

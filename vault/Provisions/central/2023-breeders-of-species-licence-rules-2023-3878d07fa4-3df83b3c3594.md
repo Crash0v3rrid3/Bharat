@@ -15,28 +15,58 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. –(1) These rules may be called the Breeders of Species Licence Rules, 2023.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Definition.- (1) In these rules, unless the context otherwise requires,-a. ―Act‖ means the Wild Life (Protection) Act, 1972 (53 of 1972); b. ―Appendix I‖ means Appendix I to the Schedule IV; c. ―Application‖ means the application for obtaining Licence under the Act; d. ―Breeder‖ means a person engaged in breeding in captivity of the Scheduled specimen listed in Appendix I; e. ―Facility‖ means any establishment where captive breeding of animals and artificial propagation of plants listed in Appendix I; f. ―Form‖ means the Form annexed to these rules; g. ―Fitness certificate‖ means a certificate granted by a veterinary doctor registered with the Veterinary Council of India established under the Indian Veterinary Council Act, 1984 (52 of 1984). h. ―Licence‖ means a Licence granted under sub-rule (1) of rule 7
 (2) Words and expressions used but not defined in these rules and defined in the Act shall have the same meanings as assigned to them in the Act.
+
+## Provision 3
+
 3. Procedures for filing of applications for Licence.- (1) Any person who is engaged in breeding in captivity or artificially propagating a scheduled specimen listed in Appendix I shall, within a period of ninety days of the commencement of the Wild Life (Protection) Amendment Act, 2022 (18 of 2022), make an application to the Chief Wild Life Warden in Form I either in person or through electronic mode or through registered post addressed to the Chief Wild Life Warden of the concerned State or the Union territory.
 (2) Any person who intends to engage in breeding in captivity or artificially propagating a scheduled specimen listed in Appendix I or renewal of Licence shall make an application to the Chief Wild Life Warden in Form II.
+
+## Provision 4
+
 4. Fees for Licence.- Every application made under rule 3 shall be accompanied with a fee of twenty-five thousand rupees through electronic mode or in the form of Demand Draft drawn on any bank in India in favour of the Chief Wild Life Warden payable at the place where the office of Chief Wild Life Warden is situated.
+
+## Provision 5
+
 5. Registration of applications.- ( 1) The Chief Wild Life Warden may authorise an officer in his office not below the rank of Deputy Conservator of Forests to endorse the application, and on receipt of the application the authorised officer shall scrutinize the application as expeditiously as possible;
 (2) If on scrutiny, the application is found to be in order, it shall be registered and given serial number; ( 3) If the application on scrutiny is found to be defective, the same shall be returned to the applicant for rectifying the defects and resubmitting the corrected application within fifteen days from the date of its receipt;
 (4) If the applicant fails to rectify the defect within the period specified under sub-rule (3), the Deputy Conservator of Forests shall submit report to the Chief Wild Life Warden and the Chief Wild Life Warden may, by order and for the reasons to be recorded in writing, decline to register the application.
+
+## Provision 6
+
 6. Verification of application.- (1) The authorised officer, as referred to in rule 5 shall within seven days from the date of receipt of application forward the application to the concerned Deputy Conservator of Forests having jurisdiction over the area in which the facility is located for field verification.
 (2) The concerned Deputy Conservator of Forests, as referred to in sub-rule (1) shall verify the application and after conducting detailed inquiry submit report in Form III within a period of thirty days to the Conservator of Forests or Chief Conservator of Forests, as the case may be.
 (3) The Conservator of Forests or Chief Conservator of Forests on receipt of report referred to in sub-rule (2) shall forward it along with his recommendation in Form III to the Chief Wild Life Warden within a period of fifteen days from the date of receipt of such report.
+
+## Provision 7
+
 7. Grant of Licence.- (1) On examination of the facts mentioned in the application and report specified in Form III, the Chief Wild Life Warden shall, if,-
 (a) the resolutions of the Convention relating to breeding in captivity or artificial propagation of species listed in Appendix I of Schedule IV are satisfied; and
 (b) the provisions of the Act and rules made thereunder have been complied with; record an entry of the statement in a register and grant the Licence to the applicant in Form IV within a period of thirty days from the receipt of report in Form III.
 (2) The Licence shall be issued for a period of two years and may be renewed on application, if made under sub-rule (2) of rule 3.
+
+## Provision 8
+
 8. Cancellation of Licence.- (1) The Chief Wild Life Warden may, after considering the recommendation in Form III pass order for cancellation of Licence, if,-
 (a) the resolutions of the Convention relating to breeding in captivity or artificial propagation of species listed in Appendix I of Schedule IV are not satisfied;
 (b) the provisions of the Act and rules made thereunder have not been complied with; or
 (c) a false particular is furnished.
 (2) The Chief Wild Life Warden shall not cancel the Licence without giving the applicant an opportunity of being heard.
+
+## Provision 9
+
 9. Order to be signed and dated.- Every order issued under rule 7 or 8 shall be in writing and shall bear the signature, date and seal of Chief Wild Life Warden.
+
+## Provision 10
+
 10. Appeal.- Any person aggrieved by order under rule 8 may prefer an appeal to the State Government through registered post as specified in Form V.
+
+## Provision 11
+
 11. Maintenance of stock.- ( 1 ) Every person to whom a Licence under these rules has been granted shall maintain record of stock in case of artificially propagated specimen;
 (2) The Chief Wild Life Warden or the concerned Deputy Conservator of Forests having jurisdiction over the area as and when required, may call for record for inspection from the person to whom the Licence has been granted. F. No. WL-1/5/2023-WL BIVASH RANJAN, Addl. Director General of Forests (WL) & Director, Wild Life Preservation Form –I Application for Licence (See sub-rule (1) of rule 3) a. Name of the applicant engaged in breeding/artificial propagation 1 b. Aadhar Number of the applicant Address of the person engaged in breeding/artificial propagation (Along 2 with proof) 3 Phone Number and mobile number 4 email-id 5 Name and Address of facility 6 (a)Number of animals presently available in the facility
 (b) Details of plants presently available for artificial propagation 7 Details of the animal/plant species Common Scientific Convention Number of Juvenile/Adult/ Male/Female Country Name name on specimens sapling/tree State of International Origin Trade in Endangered Species of wild fauna and flora (CITES) import permit number 8 Details of Veterinary care facility 9 Details of Quarantine & immunization facilities 10 Purpose of Breeding/artificial propagation DGFT license Number for import / Reference no. of original stock under transfer 11 Letter number of No Objection Certificate (NOC) issued by the Chief Wild Life Warden 12 13 Any other relevant details Name & Signature Date: Place: Form –II Application for Licence/Renewal of Licence (See sub-rule (2) of rule 3) 1 a. Name of the applicant b. Aadhar number 2 Address of the Owner/stockholder/person applying for licence for captive breeding/artificial propagation (With proof) 3 Phone Number and mobile number 4 email-id 5 Name and Address of facility 6 (a) Number of animals proposed to be kept in the facility

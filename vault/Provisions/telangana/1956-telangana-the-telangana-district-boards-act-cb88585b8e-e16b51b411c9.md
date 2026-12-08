@@ -1423,10 +1423,6 @@ CHAPTER XV. Miscellaneous.
 
 206. Power of Board to call for evidence.—The Board shall have the powers of a Civil Court for the purpose of enforcing the attendance of witnesses and compelling the production of documents and every person required by the Board to furnish any information before it, shall be legally bound to do so within the meaning of section 176 of the Indian Penal Code, 1860 (XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 207
 
 207. Powers and duties of police in respect of offences and assistance to authorities.—Every police officer employed within the jurisdiction of a Board shall give immediate informaiion to the Board of any offence committed against this Act or the rules or bye-laws thereunder and shall be bound to assist all members, officers and servants of the Board in the exercise of their lawful authority.

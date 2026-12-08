@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title, extent and commencement. — (1) This Act may be called the Tirunelveli City Municipal Corporation Act, 1994.
 (2) It extends to the city of Tirunelveli. * (3) It shall come in to force on such date, as the Government may, by notification, appoint. * 1-6-1994 is the date on which this Act came into force vide Notification No. (2) MN/2021 (a-3)/94, GO Ms. No. 93, M.A &W.S 01.6.94 E 0286.
+
+## Provision 2
+
 2. Definitions. -Omitted
 (aa) `City of Tirunelveli' or `City' means the local area comprised in the Tirunelveli Municipality and includes any local area which after the date of the commencement of this Act, is included in the City but does not include any local area which after date of the commencement is excluded from the City".
 (b) "Corporation" means the Municipal Corporation of Tirunelveli constituted under section 3;

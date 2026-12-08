@@ -107,10 +107,6 @@ Provided that the Appellate Board may entertain an appeal after the expiry of th
 PART III
 DELIVERYOF BOOKS
 
-**Citation candidates**
-
-- [[Provisions/central/1978-the-press-council-act-cab45df72d-be688d7bf27d#Provision 4]]
-
 ## Provision 9
 
 9. Copies of books printed after commencement of Act to be delivered gratis to Government.—Printed *** copies of the whole of every book which shall be printed ***in India after this Act shall come into force, together with all maps, prints or other engravings belonging thereto, finished and coloured in the same manner as the best copies of the same, shall, notwithstanding any agreement (if the book be published) between the printer and publisher thereof, be delivered by the printer at such place and to such officer as the State Government shall, by notification in the Official Gazette, from time to time direct, and free of expense to the Government, as follows, that is to say:—

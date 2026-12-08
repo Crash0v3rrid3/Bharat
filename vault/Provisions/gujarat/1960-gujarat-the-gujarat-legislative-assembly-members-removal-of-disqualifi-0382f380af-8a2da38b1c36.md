@@ -43,6 +43,10 @@ Explanation—For the purpose of this entry, “compensatory allowance” shall 
 14. Guj. XXIII of 1962.—The office of a Director of the Gujarat Industrial Development Corporation nominated under clause (b), (c) or
 (d) of sub-section (1) of section 4 of the Gujarat Industrial Development Act, 1962, by reason only of his holding such office.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-gujarat/63623e05dc46c115-e2d49f984391]]
+
 ## Provision 15
 
 15. Guj. 5 of 1972.—The Office of Chairman or Member of the Gujarat Tribal Development Corporation constituted under the Gujarat Tribal Development Corporation Act, 1972.

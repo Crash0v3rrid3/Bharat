@@ -254,10 +254,6 @@ THE NATIONAL DAIRY DEVELOPMENT BOARD WORKMEN (CONDUCT, DISCIPLINE AND APPEAL) (A
 1. Mother Dairy, Delhi
 2. Indian Dairy Machinery Company
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-national-dairy-development-board-act-80110ccb65-dbe93fdf627a#Provision 48]]
-
 ## Provision 3
 
 3. Indian Immunologicals Deepak Tikku, Managing Director National Dairy Deveopment Board Vide Extra-ordinary Gazette of India, Part III – Section 4, No. 183 dated 10.09.2002 and Corrigendum published in Extra-ordinary Gazette of India, Part III, Section 4, No. 236 dated
@@ -301,8 +297,4 @@ Provided that the appellate authority may entertain the appeal after the expiry 
 (2) in every case in which an appeal is withheld, the appellant shall be informed of the factthe reason therefor.
 (3) An appeal withheld on account only of failure to comply with the provisions of regulations 43A may be resubmitted at any time within one month of the date on which the appellant has been informed of the withholding or the appeal, and, if resubmitted in a form which complies with the said provisions, it shall not be withheld. 43C Appellate authority may call for any appeal withheld. The appellate authority may call for any appeal which has been withheld under Rule 43B and deal with it in the manner laid down under regulation 43 and pass such orders thereon as it thinks fit”
 (16) In regulation 44, the following words “or on an application from the workman concerned: shall be inserted after the words “on its own motion” V KURIEN, Chairman National Dairy Development Board Vide Extra-ordinary Gazette of India, Part III – Section 4, No. 183 dated 03.12.1996 37
-
-**Citation candidates**
-
-- [[Provisions/central/1987-the-national-dairy-development-board-act-80110ccb65-dbe93fdf627a#Provision 48]]
 

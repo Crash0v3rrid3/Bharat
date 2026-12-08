@@ -11,6 +11,13 @@ Original: [[Statutes/tamil-nadu/2015-tamil-nadu-the-tamil-nadu-municipalities-re
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and Commencement.- (1). These rules may be called the Tamil Nadu Municipalities (Regulation of Sinking of Wells and Safety Measures) Rules, 2015.
+(2). They shall apply to the whole of the areas which come under the purview of the Acts as defined in clause (a) of rule 2. Ex.III-1(a) (102) 1
+(3). They shall apply to sinking of new wells as well as rehabilitation or deepening of existing wells.
+(4). They shall come into force at once.
+
 ## Provision 2
 
 2. Definitions.—In these rules, unless the context otherwise requires,-

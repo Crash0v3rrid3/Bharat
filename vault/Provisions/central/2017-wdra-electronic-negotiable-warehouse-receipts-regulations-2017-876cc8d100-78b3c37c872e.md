@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. – (1) These regulations may be called the Warehousing Development and Regulatory Authority (Electronic Negotiable Warehouse Receipts) Regulations, 2017.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Application. - These regulations shall apply to negotiable warehouse receipts issued in electronic form.
 
 ## Provision 3
@@ -54,6 +57,9 @@ Provided that in case of conversion of paper negotiable warehouse receipt to ele
 (5) In case electronic warehouse receipt is issued on deposit of goods in a warehouse pending quality assessment report from laboratory or any other kind of verification, it shall be converted to electronic negotiable warehouse receipt upon completion of such assessment or verification.
 (6) The repository shall intimate the depositor and warehouseman about the conversion to electronic negotiable warehouse receipt, through electronic means, mobile applications or such other means as may be laid down by the Authority and a print copy of the electronic negotiable warehouse receipt so created shall be given to the depositor, if requested.
 (7) The Warehouseman shall maintain the existing warehouse receipts and negotiable warehouse receipts issued in paper form for record purposes, for the period of time the underlying goods remain in the storage in part or full.
+
+## Provision 7
+
 7. Withdrawal of goods. - (1) Where the depositor or holder of negotiable warehouse receipt intends to take delivery of the goods, he shall clear the lien, if any, on the goods and also clear all dues of the warehouseman.
 (2) The depositor or holder of negotiable warehouse receipt shall submit a request to the repository or its agent, for withdrawal of the goods from his account.
 (3) The repository or its agent, after due verification, shall forward withdrawal of goods request made under sub-regulation (2) electronically to the warehouseman.
@@ -80,6 +86,9 @@ PLEDGE OF ELECTRONIC NEGOTIABLE WAREHOUSE RECEIPTS
 (6) The repository shall remove the pledge from a pledged electronic negotiable warehouse receipt upon instruction by the pledgee.
 CHAPTER – IV
 MISCELLANEOUS
+
+## Provision 10
+
 10. Rectification of errors or omissions.- (1) Where the information entered in to the system of a repository at the time of creating electronic negotiable warehouse receipt has some errors or the information is incomplete and any change is necessary to rectify such errors or omissions, the warehouseman shall, through the repository, –
 (a) make modifications in the electronic negotiable warehouse receipt to reflect correct and latest information; or
 (b) cancel the existing electronic negotiable warehouse receipt; and
@@ -89,6 +98,9 @@ MISCELLANEOUS
 (b) rectify errors or omissions in the electronic negotiable warehouse receipt; and
 (c) make such other modifications in the electronic negotiable warehouse receipt.
 (3) The repository shall notify to the holder of electronic negotiable warehouse receipt and the warehouseman in regard to such changes in electronic negotiable warehouse receipt, through electronic means, mobile applications or such other means as may be laid down by the Authority.
+
+## Provision 11
+
 11. Information of electronic Negotiable Warehouse Receipts.- The Authority may direct warehouseman, repository or any other related entity to furnish information relating to electronic Negotiable Warehouse Receipts and such other information to the Authority at periodic intervals. FORM A electronic Negotiable Warehouse Receipt / electronic Non- Negotiable Warehouse Receipt See Regulation 4
 1. Receipt Number: Dated:
 2. Name and complete postal address of Warehouse:

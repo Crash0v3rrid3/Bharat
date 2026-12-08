@@ -231,11 +231,6 @@ Provided further that the licensee shall before the said date install meters for
 (a) if grant of such licence is likely to adversely affect the operation of the power system or organised development of electricity industry or is not in public interest or in the interest of the consumers in the specified area of distribution or supply, or
 (b) unless the generating company undertakes to charge such tariff to the consumers in a specified area of distribution or supply of an existing licensee as is equal to or less than the 3tariff charged by such licensee in such area.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1910-bihar-the-indian-electricity-act-bcdf7b12f1-4359f3ff654b#Provision 3]]
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 20
 
 20. Grant of license.—(1) The Commission may, on an application made to it in such form and on payment of such fee as may be specified by regulations, grant a licence to any person-
@@ -436,10 +431,6 @@ Provided that where the Commission, departs from factors specified in clause (e)
 Explanation.- In this section —
 (a) “the expected revenue from charges” means the total revenue which a licensee is expected to recover from charges for the level of forecast supply in any financial year, in respect of goods or services supplied to consumers.
 (b) “Tariff” means a schedule of standard prices for transmission, distribution or supply of electric energy or charges for specified services, which are applicable to all such specified services provided to the type or types of purchaser or person who avails the service or consumer specified in the Tariff.
-
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 59]]
 
 ## Provision 33
 

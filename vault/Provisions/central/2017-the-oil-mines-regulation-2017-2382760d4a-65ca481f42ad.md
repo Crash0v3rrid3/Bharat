@@ -11,6 +11,13 @@ Original: [[Statutes/central/2017-the-oil-mines-regulation-2017-2382760d4a-65ca4
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement, application and extent.- (1) These regulations may be called the Oil Mines Regulations, 2017.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+(3) They shall apply to every oil mine.
+(4) They shall extend to the whole of India.
+
 ## Provision 2
 
 2. Definitions.– (1) In these regulations, unless the context otherwise requires:
@@ -128,18 +135,22 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The words and expressions used but not defined in these regulations, but defined in the Act shall have the meanings respectively assigned to them in the Act.
 CHAPTER-II
 RETURNS, NOTICES AND PLANS
-3. Notice of opening.- (1) The owner, agent or manager of a mine shall give notice of commencement of any mining operation under section 16 of the Act to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate in the Form and method specified by the Chief Inspector of Mines for the purpose, accompanied by a plan showing the geographical boundaries of the mine including locations of the installations and other prominent and permanent surface features and a copy of the Safety Management Plan prepared under regulation 131:
-Provided that no fresh notice shall be required in case of drilling of a new well or performing work-over activity in a well of the existing mine in mining area:
-Provided further that at the beginning of the year a drilling and Work-over plan in a mine shall be submitted to the Chief Inspector of Mines:
-Provided also that subsequently the actual well drilled with respect to drilling and work-over plan shall be intimated to the Regional Inspector along with annual return.
-(2) When a mine is opened the owner, agent or manager of the mine shall communicate forthwith the actual date of opening to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate.
+
+## Provision 4
+
 4. Annual returns.- (1) The owner, agent or manager shall submit to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate annual returns in respect of preceding year in the Form and method specified by the Chief Inspector of Mines for the purpose on or before the 1st day of February every year.
 (2) If a mine is abandoned or closed or working thereof is discontinued over a period exceeding four months or if a change occurs in the ownership of a mine, the owner, agent or manager of the mine shall submit returns required under sub-regulation (1) to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate within thirty days of abandonment, or closure, or change, of ownership, or within five months of discontinuance, as the case may be.
+
+## Provision 5
+
 5. Notice of abandonment, closure or discontinuance or reopening of mine.- (1) When it is intended to abandon or close a mine or discontinue a mine or working thereof for a period exceeding four months, the owner, agent or manager of the mine shall give a notice in the Form and method specified by the Chief Inspector of Mines for the purpose, to the Chief Inspector of Mines, the Regional Inspector and District Magistrate stating the reasons for such abandonment or closure or discontinuance and the number of persons likely to be affected thereby, not less than thirty days before such closure or discontinuance:
 Provided that where the mine is abandoned or closed or discontinued before giving the notice for a period exceeding four months in an unforeseen circumstance, the owner, agent or manager of the mine shall give notice forthwith.
 (2) When a mine is abandoned or closed or working thereof has been discontinued for a period exceeding four months, the owner, agent or manager of the mine shall, within fourteen days of closure or expiry of such discontinuance, give to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate, notice in the Form and method specified by the Chief Inspector of Mines for the purpose.
 (3) When it is intended to reopen a mine after abandonment, closure or discontinuance for a period exceeding four months, the owner, agent or manager of the mine shall, not less than thirty days before resumption of mining operations, give to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate, notice in the Form and method specified by the Chief Inspector of Mines for the purpose.
 (4) When a mine is reopened, the owner, agent or manager of the mine shall forthwith communicate the actual date of reopening to the Chief Inspector of Mines, the Regional Inspector and the District Magistrate.
+
+## Provision 6
+
 6. Notice of change in ownership, appointments, etc.- (1) (a) When a change occurs in the name or ownership of a mine or in the address of the owner, the owner, agent or manager of the mine shall, within fourteen days from the date of the change, give to the Chief Inspector of Mines and the Regional Inspector a notice in the Form and method specified by the Chief Inspector of Mines for the purpose:
 Provided that where the owner of a mine is a firm or other association of individuals, a change –
 (i) of any partner in the case of a firm;
@@ -168,7 +179,13 @@ Provided that in case such notice is sent by e-mail, it shall be immediately fol
 Provided that in case such notice is sent by e-mail, it shall be immediately followed by fax or letter.
 (4) If death results from any injury already reported as serious under sub-regulation (1) or if an injury other than the serious injury becomes serious, the owner, agent or manager of the mine shall within twenty four hours of his being informed of the same, give notice thereof to the District Magistrate, the Chief Inspector of Mines, the Regional Inspector and to the competent authority for payment of compensation and, if such death or injury is connected with any reason as specified under sub-regulation (3), also to the Inspector of Mines (Electrical).
 (5) In respect of every person killed or injured, the owner, agent or manager of a mine shall send particulars in the Form and method specified by the Chief Inspector of Mines for the purpose, within seven days of the occurrence, and also within fifteen days of the injured person returning to duty.
+
+## Provision 8
+
 8. Notice of disease.- Where any person employed in a mine contracts any disease notified by the Central Government under section 25 of the Act, the owner, agent or manager of a mine shall within three days of his being informed of the disease, give notice thereof in the Form and method specified by the Chief Inspector of Mines for the purpose, to the Chief Inspector of Mines, the Regional Inspector, the Inspector of Mines (Medical), the District Magistrate, and to the competent authority for payment of compensation.
+
+## Provision 9
+
 9. Plans.- (1) The owner, agent or manager of every mine shall keep the following plans accurate and up-to-date, namely:-
 (a) a key plan with reference to the national grid showing the area duly demarcated in which operations for winning of petroleum or natural gas and ancillary operations are carried on;
 (b) a surface plan showing the location of all installations including wells, production facilities and pipe lines with their access routes, railways, power transmission lines, public roads, buildings or other permanent structures not belonging to the owner, rivers and water courses within the mine:
@@ -184,44 +201,80 @@ Provided that the Chief Inspector of Mines may by an order in writing and subjec
 Provided that where in a mine the plan is maintained in electronic form, the owner, agent and manager of the mine shall ensure that the plan is digitally signed and not liable to alteration or tampering and secured in such a manner as to facilitate retrieval by owner, agent, manager and the Chief Inspector of Mines or an Inspector;
 (d) be accurate and maintained up-to-date not later than twelve months.
 (3) The plan required to be maintained under these regulations or any order made thereunder shall be kept available for inspection in the office of the mine and a list thereof shall be maintained.
+
+## Provision 10
+
 10. Preparation of plans, etc., by surveyor.- Every plan or section required to be maintained under these regulations or any orders made thereunder shall be prepared by or under the personal supervision of a surveyor and shall carry thereon a certificate by him to the effect that the plan or section or part thereof is correct and shall be signed and dated by the surveyor and counter-signed and dated by the manager of the mine on every occasion that the plan or section is brought up-to-date.
 CHAPTER – III
 INSPECTORS, MANAGEMENT AND COMPETENT PERSONS
+
+## Provision 11
+
 11. Qualification for Inspector.- (1) No person shall be appointed as Chief Inspector of Mines unless he holds a degree in mining engineering of an educational institution approved by the Central Government.
 (2) No person shall be appointed as Inspector of Mines unless he holds a degree in mining or petroleum engineering of an educational institution approved by the Central Government:
 Provided that -
 (i) In relation to electrical machinery installed in mines, the Central Government may appoint a person holding a degree in electrical engineering of an educational institution approved by it;
 (ii) In relation to other machinery or mechanical appliance installed in mines, the Central Government may appoint a person holding a degree in mechanical engineering of an educational institution approved by it;
 (iii) In relation to the provisions of the Act and of the rules and regulations which relate to matters concerning the health and welfare of persons, the Central Government may appoint a person holding a degree of bachelor of medicines and bachelor of surgery degree.
+
+## Provision 12
+
 12. Definition of mine for purposes of this Chapter.- For the purposes of this Chapter, all borings, boreholes, oil wells and accessory petroleum conditioning plants including gas wells, workshops, installations, and pipe conveying petroleum within an area duly demarcated by the owner or agent shall be deemed to be a mine:
 Provided that where special conditions exist, the Chief Inspector of Mines may, by an order in writing and subject to such conditions as he may specify therein, permit or require the division of any one such area into two or more separate mines.
+
+## Provision 13
+
 13. Appointment of agent.- (1) The owner of a mine shall submit in writing to the Chief Inspector of Mines and the Regional Inspector, a statement showing names and designation of every person authorised to act on behalf of the owner in respect of management, control, supervision and direction of the mine.
 (2) The statement shall also show the responsibility of every person in respect of matters for which such person is authorised to act on behalf of the owner.
 (3) Every such person shall be deemed to be agent for the mine or group of mines, as the case may be, in respect of the responsibility as specified in such statement.
 (4) The statement specified under sub-regulation (1) shall be submitted within one month from the date of opening or reopening of a mine or a group of mines, as the case may be:
 Provided that in case of a mine or group of mines, as the case may be, which has already been opened, such statement shall be submitted within a month of coming into force of these regulations.
 (5) Any change, addition or alteration in the names or other particulars of the statement referred to in sub-regulation (1), shall be reported in writing to the Chief Inspector of Mines and the Regional Inspector within fourteen days from the date of such change, addition or alteration.
+
+## Provision 14
+
 14. Qualification and appointment of manager.- (1) No person shall open, work or re-open a mine unless there is a duly appointed manager of the mine.
 (2) No person shall act or continue to act, or be appointed as manager of a mine under sub-regulation (1), unless he holds a degree or diploma in engineering or post-graduation in physics or geophysics or geology or chemistry of an educational institution recognised by the Central Government and has experience in the management and supervision of operations in oil mines for a period of not less than fifteen years in case of diploma in engineering and ten years in other cases.
 (3) No person shall act or be appointed to act as manager of more than one mine.
 (4) Where by reason of absence or for any other reason, the manager of the mine is unable to perform his duties under the Act, and the regulations or bye-laws and orders made thereunder, the owner or agent of the mine shall authorise in writing a person possessing the qualifications under sub-regulation (2) to act as manager of the mine.
 (5) The person so authorised to act as manager of the mine shall during the period of such authorisation have the same responsibility, discharge the same duties, and be subject to the same liabilities as the manager of the mine.
+
+## Provision 15
+
 15. Qualifications and appointment of deputy manager.- (1) At every mine having more than two installations, the owner, agent or manager of the mine shall appoint deputy manager at a scale of one deputy manager for every eight additional installations or part thereof, who shall assist the manager.
 (2) No person shall act or continue to act, or be appointed as deputy manager of a mine under sub-regulation (1), unless he holds a degree or diploma in engineering or post-graduation in physics or geophysics or geology or chemistry of an educational institution recognised by the Central Government and has experience in the management and supervision of operations in oil mines for a period of not less than eight years in case of diploma in engineering and five years in other cases.
+
+## Provision 16
+
 16. Qualification and appointment of installation manager.- (1) The owner, agent or manager of every mine shall ensure that every installation in the mine is placed under the charge of an installation manager appointed by him:
 Provided that, where in a mine, the owner, agent or manager of a mine is of the opinion that the size, nature, location and extent of certain installations are such that one installation manager can perform his duties in proper manner for more than one installation, he may appoint one installation manager to hold charge of more than one installation recording justifications thereof and clearly specifying the area of jurisdiction in every such case.
 (2) The Installation manager appointed under sub-regulation (1) shall hold a degree or diploma in engineering or a degree in science of an educational institution recognised by the Central Government and has experience in the management or supervision of operations in oil mines for a period of not less than five years in case of diploma in engineering and degree in science; and two years in case of degree in engineering.
+
+## Provision 17
+
 17. Qualification and appointment of safety officer.- (1) The owner, agent or manager of a mine shall appoint a safety officer to assist the manager of the mine in promotion of safety and occupational health at work:
 Provided that, where in a mine, the owner, agent or manager of the mine is of the opinion that, due to large size of the mine, or due to large number of installations in the mine, or due to other conditions existing in the mine, it is not possible for one safety officer to attend to his duties effectively by himself, the owner, agent or manager of the mine shall appoint such additional number of safety officers, clearly specifying their areas of jurisdiction, as may be adequate in carrying out duties effectively under these regulations.
 (2) The safety officer appointed under sub-regulation (1) shall hold degree or diploma in engineering; or degree in science; or degree in industrial safety of an educational institution recognised by the Central Government or post-graduate diploma in industrial safety from Regional Labour Institute and has experience in the management or supervision of operations in oil mines for a period of not less than eight years in case of diploma in engineering and degree in science; and five years in other cases.
+
+## Provision 18
+
 18. Qualification and appointment or authorisation of surveyors.- The owner, agent or manager of every mine shall appoint or authorize a person holding degree or diploma in mining or civil engineering of an educational institution recognised by the Central Government or certificate in surveying issued by Institution of Surveyors or surveyor’s certificate issued under the Act as surveyor to assist the manager of the mine as and when required and for carrying out the survey, levelling and for preparing plans and sections of the mine as required under these regulations and the orders made thereunder.
+
+## Provision 19
+
 19. Qualification and appointment of fire officer.- (1) The owner, agent or manager of every mine shall appoint a fire officer for fire fighting and to assist the manager on fire prevention measures:
 Provided that, where in a mine, the owner, agent or manager of the mine is of the opinion that, due to large size of the mine, or due to large number of installations in the mine, or due to other conditions existing in the mine, it is not possible for one fire officer to attend to his duties effectively by himself, the owner, agent or manager of the mine shall appoint such additional number of fire officers, clearly specifying their areas of jurisdiction, as may be adequate in carrying out duties effectively.
 (2) No person shall be appointed as fire officer unless he:-
 (a) holds degree or diploma in fire and safety engineering of an educational institution recognized by the Central Government and having experience in dealing and management of fire services for a period of one year in case of degree or two years in case in diploma; or
 (b) holds degree or diploma in engineering or degree in science and shall also have undergone divisional officers course of an educational institution recognised by the Central Government and having experience in dealing and management of fire services for a period of one year in case of degree or two years in case in diploma; or
 (c) has undergone station officer’s or sub-officer’s course from an institute specified by the Chief Inspector of Mines for the purpose and having experience in dealing and management of fire services for a period of ten years.
+
+## Provision 20
+
 20. Qualification and authorisation of competent persons for well perforation.- The owner, agent or manager of every mine shall authorise one or more persons to be competent persons for handling, transport and use of explosives meant for well perforation in accordance with the Oil Industry Safety Directorate standard, that is, OISD-STD-191 or its revised version.
+
+## Provision 21
+
 21. Appointment of officials and competent persons.- (1) The owner, agent or manager of every mine shall appoint such number of competent persons including officials, as is sufficient to secure, during each of the working shift,-
 (a) adequate inspection of the installation and the equipment thereof;
 (b) a thorough supervision of all operations at the installation;
@@ -230,6 +283,9 @@ Provided that, where in a mine, the owner, agent or manager of the mine is of th
 (2) The manager, deputy manager and installation manager of a mine shall ensure that the persons appointed under sub-regulation (1) are competent to perform duties assigned to them:
 Provided that no person shall be so appointed unless he is paid by the owner or agent and is answerable to the manager.
 (3) The record of all appointments made under sub-regulation (1) and duties assigned to the competent persons under sub-regulation (2) shall be maintained by the manager of the mine.
+
+## Provision 22
+
 22. General management.- (1) The owner, agent and manager of a mine shall provide for the safety, health, welfare, environment and proper discipline of persons employed in the mine.
 (2) Except in a case of emergency, no person who is not an official or a competent person shall give, otherwise than through the manager, instructions to a person employed in a mine, who is responsible to the manager.
 CHAPTER-IV
@@ -247,6 +303,9 @@ COMPETENT PERSONS AND WORKMEN
 (f) adequate training and re-training programs and comprehensible instructions on safety and health matters and on the work assigned are provided for workers, at no cost to them; and
 (g) all accidents and dangerous occurrences connected with mining operations are investigated and appropriate actions taken to prevent recurrence.
 (2) Where persons engaged in any operation of a mine are likely to be exposed to physical, chemical or biological hazards, the owner of the mine shall ensure that such persons are provided, at no cost to them, with suitable protective equipment, clothing as necessary and other facilities as required by these regulations.
+
+## Provision 24
+
 24. General responsibilities of supplier, manufacturer and designer.- A person who designs, manufactures, imports, provides or transfers machinery, equipment or substances for use in mines, shall-
 (a) ensure that the machinery, equipment or substances do not entail dangers for the safety and health of those using them correctly; and
 (b) make available-
@@ -265,6 +324,9 @@ COMPETENT PERSONS AND WORKMEN
 (a) the same safety and training requirements apply to the contractors and their workers as to the workers of the establishment;
 (b) where required, only such contractors are deployed who have been duly registered or held licenses; and
 (c) the contract specify safety and health requirements and sanctions and penalties in case of non-compliance and such contract shall include the right for mine officials to stop the work whenever a risk of injury is apparent and to suspend operations until the necessary remedies have been put in place.
+
+## Provision 26
+
 26. Duty of persons employed in mine.- (1) Every person employed in a mine shall comply with the provisions of the Act and of the regulations and orders made thereunder and to any order or direction issued by the manager or an official of the mine with a view to the safety or convenience of persons, not being inconsistent with the Act and these regulations; and he shall not neglect or refuse to obey such orders or directions.
 (2) Every person shall comply with the safety directives and be conversant with the safety instructions issued from time to time by the manager, deputy manager or installation manager of the mine.
 (3) Before beginning work, every person shall examine his place of work and the equipment that he is to use and shall forthwith report to his superior any dangerous defect that he may discover.
@@ -279,6 +341,9 @@ COMPETENT PERSONS AND WORKMEN
 (8) Every person shall wear protective equipment and clothing suited to his duties and to the weather conditions.
 (9) Every person receiving any injury or notice any injury in the course of his duty shall, as soon as possible, report the same to an official or the competent person in-charge of a first-aid station, who shall arrange for the necessary first-aid to the injured person.
 (10) No person shall, except with the authority of an official, remove or pass through any fence, guard barrier or gate, or remove any danger signal.
+
+## Provision 27
+
 27. Duty and Responsibility of manager.-(1) The manager of every mine shall be responsible for overall management, control, supervision and direction of the mine to ensure that the work is carried on in accordance with the provisions of the Act and of the regulations and orders made thereunder.
 (2) The manager of every mine shall ensure that sufficient supply of materials and appliances for the purpose of carrying out the provisions of the Act, the regulations and orders made thereunder and for ensuring the safety of the mine and persons employed therein, is always provided at the mine; and if he is not the owner or agent of the mine, he shall report in writing to the owner or agent of the mine when anything which he is not competent to order, is required for the aforesaid purpose and a copy of every such report shall be maintained.
 (3) The manager of a mine shall assign to every competent person and official his specific duty and on his appointment provide to him a copy of the regulations, rules and bye-laws and any orders made thereunder which affect him and he shall take all possible steps to ensure that every such person understands, carries out and enforces the provisions contained therein in a proper manner.
@@ -290,6 +355,9 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (8) The manager of a mine may suspend, or take such disciplinary action, or recommend as he thinks fit against, the work person for contravention of any provisions of the Act, or the regulations and orders made thereunder.
 (9) The manager of every mine shall frequently inspect the mine and maintain a record therein the findings of each of his inspections and also the action taken by him to rectify the defects mentioned, if any.
 (10) The manager of a mine shall identify operations of hazardous nature and ensure framing and usage of code of practice to be followed by persons engaged in the operation which shall be consistent with the Act and the regulations or orders made thereunder.
+
+## Provision 28
+
 28. Duty and Responsibility of deputy manager.- (1) The deputy manager of a mine shall carry out the duties assigned to him by the manager of the mine, and shall ensure that in the part of the mine or installations assigned to him by the manager, all work is carried out in accordance with the provisions of the Act and of the regulations or orders made thereunder.
 (2) The deputy manager shall –
 (a) ensure that all operations in the part of the mine assigned to him under sub-regulation (1) are carried out in accordance with the code of practice framed under these regulations;
@@ -297,6 +365,9 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (c) maintain a detailed report of the result of each of his inspection and also action taken by him to rectify the defects noticed, if any;
 (d) ensure that when any drilling rig, work-over rig and associated equipment, production equipment or pipeline is shifted or newly installed, it is given a trial run before being put into use; and kx II μk.M 3 (i) º Hkkjr dk jkti=k % vlk/kj.k 77
 (e) in the absence of manager, the deputy manager shall have the same responsibility and discharge the same duty and shall be subjected to same liabilities as manager, but not so as to exempt the manager therefrom.
+
+## Provision 29
+
 29. Duty and responsibility of installation manager.- The installation manager of a mine shall-
 (a) have charge and control of the installation and shall carry out such duties, as may be assigned to him by the manager or deputy manager;
 (b) ensure that in the installation assigned to him, all work is carried out in accordance with the provisions of the Act and the regulations or the orders made thereunder;
@@ -308,6 +379,9 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (h) ensure that all persons employed at the installation are thoroughly instructed and familiar with the provisions of the standing orders, standard operating procedures, code of practices and emergency plan made under these regulations relating to prevention of blowout and fire;
 (i) ensure that the provisions of the Act and the regulations or orders made thereunder relating to the installation, maintenance, operation or examination of machinery and equipment are properly carried out by himself or by officials or by competent persons or work persons, as the case may be, appointed for the purpose; and
 (j) during the construction of an installation or any operation thereat, when there is an emergency or apprehended emergency endangering the life or safety of any person or the stability and safety of the installation, himself take or cause to be taken such measures as are necessary or expedient to avoid the emergency.
+
+## Provision 30
+
 30. Duties of safety officer.- (1) The safety officer shall -
 (a) inspect, as often as may be necessary, the installations of the mine with a view to identify the dangers which may cause bodily injury or impair health of any person or environment;
 (b) advise the manager or deputy manager on measures necessary to prevent dangerous situations;
@@ -318,6 +392,9 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (g) maintain a detailed record of work performed by him every day.
 (2) The safety officer shall be assisted by adequate number of assistants for the discharge of his duties.
 (3) No duty other than those specified in sub-regulation (1) shall be assigned to the safety officer.
+
+## Provision 31
+
 31. Duty of fire officer.- (1) The fire officer shall -
 (a) ensure the compliance of the provisions of the Act and the regulations or orders made thereunder concerning fire detection, fire-fighting system and emergency plan and advise the manager and deputy manager on measures necessary to ensure adequate protection against fire;
 (b) ensure that code of practice for fire-fighting is prepared and implemented;
@@ -330,6 +407,9 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (i) assist the manager or other officials so authorised, to conduct enquiry into the causes and circumstances of all fires with a view to prevent recurrence in the mine; and
 (j) maintain detailed record of work performed by him every day.
 (2) No duty other than the duty specified in sub-regulation (1) shall be assigned to the fire officer.
+
+## Provision 32
+
 32. Duty and responsibility of competent person for well perforation.-(1) The competent person appointed or authorised under sub-regulation (1) of regulation 20 shall be responsible, under these regulations or orders made thereunder, for handling, transport and use of explosives in the mine in accordance with the Oil Industry Safety Directorate Standard, that is, OISD-STD-191 or its revised version.
 (2) The competent person for well perforation shall –
 (a) be responsible for the compliance by his assistants, if any, of such provisions and of any direction with a view to safety, which may be given to them by a superior official;
@@ -337,6 +417,9 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (c) be present when shot is being charged and shall himself fire the shot; and
 (d) be responsible when a shot has misfired to see that the gun is safely disarmed.
 (3) The competent person shall maintain detailed record of the work performed by him.
+
+## Provision 33
+
 33. Duty of competent person.- (1) Every competent person shall be subject to the orders of superior officials and shall perform his duty assigned to him in accordance with the provisions of the Act and of the regulations or the orders made thereunder.
 (2) The competent person shall not -
 (a) depute another person to perform his work without the sanction of his superior official;
@@ -345,12 +428,21 @@ Provided that the manager may, by an order in writing, delegate this duty to a d
 (3) The competent person shall, on the occurrence at his place of work any hazardous condition, take prompt corrective measures to eliminate the hazard.
 CHAPTER – V
 DRILLING AND WORK-OVER
+
+## Provision 34
+
 34. Derricks.- (1) The owner, agent and manager of a mine shall ensure that every part of a derrick, mast and sub-structure is of sound construction and strength, meeting the maximum load criteria for which it is designed and shall be maintained in safe working condition all the time.
 (2) The derrick shall be adequately secured to prevent it from overturning.
+
+## Provision 35
+
 35. Derrick platform and floor.- (1) The owner, agent or manager of a mine shall provide on every derrick or portable mast, a platform at least sixty centimetre wide on all sides of the crown block equipped on its outer edge with a two-rail railing at least one metre high and toe-board fifteen centimetre high.
 (2) The owner, agent or manager of a mine shall provide on every derrick, platform for persons to stand on while such persons handle pipe or other equipment racked in or on the derrick which shall cover the space from the working edge of the platform to the legs and girts of the derrick and be firmly secured.
 (3) The working edge of monkey board platform shall be so placed that there is adequate clearance for safe passage of travelling block.
 (4) The platform, floor and walkway shall be kept free of dangerous projection or obstruction and shall be so maintained that adequate protection against slipping is provided.
+
+## Provision 36
+
 36. Ladders.- (1) Every derrick shall be equipped with a ladder arrangement ensuring safe access to the elevated walking and working platform.
 (2) Access from ladder to working platform shall be properly secured with railings and toe boards.
 (3) Every ladder shall have rungs equally spaced and the top end of each ladder section shall extend not less than one metre above the platform.
@@ -358,8 +450,14 @@ DRILLING AND WORK-OVER
 Provided that nothing in this sub-regulation shall apply where personal fall arrest system is used on the ladder.
 (5) The landing platform shall be equipped with railings and toe-boards so arranged as to give safe access to the ladder.
 (6) The ladder leading from derrick platform to monkey board shall be provided with fall prevention device meeting with applicable Indian or international standard to prevent persons from falling.
+
+## Provision 37
+
 37. Safety belt and life line.- (1) The owner, agent or manager of a mine shall provide to every person who works above the first girt of a derrick, safety belt with full body harness and lifeline certified as per standard, that is, IS 3521 of the Bureau of Indian Standard or its revised version and he shall use the same unless otherwise protected against the danger of falling from height.
 (2) No person shall work or travel from where he is likely to fall for more than one metre and eighty centimetre unless he is protected by certified safety belt with full body harness and lifeline and shall use the same whilst at work.
+
+## Provision 38
+
 38. Emergency escape device.- (1) The owner, agent and manager of a mine shall ensure that an escape device with escape line and slide of adequate strength, as per the standard specified for the purpose by the Chief Inspector of Mines by a general or special order, is installed and maintained on every monkey board in such a manner that persons may come down safely from the monkey board to ground level in an emergency.
 (2) The escape line shall be securely fastened to the girt immediately above the monkey board and it shall be securely anchored to ground at a distance, from centre of cellar pit, not less than the height of the monkey board from the ground.
 (3) The landing place shall be provided with adequate quantity of sand or other suitable material for cushioning to prevent hard landing.
@@ -367,13 +465,25 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (5) The track rope of the emergency escape device shall have sufficient sag to avoid straining due to pre-tensioning.
 (6) The track rope or any part thereof shall have no damage or kink.
 (7) The braking unit pulleys of the emergency escape device shall be checked for free rotation prior to each installation and they shall be checked for any wear and cleaned to make it free from slippage.
+
+## Provision 39
+
 39. Weight indicator.- (1) The owner, agent or manager of a mine shall provide and use on every rig, a weight indicator to register a close indication of the load suspended from the casing line.
 (2) The weight indicator shall be maintained in working order and calibrated at intervals not exceeding six months.
+
+## Provision 40
+
 40. Escape exit.- The rig floor area and each draw-works engine floor area shall have not less than two escape exits placed on opposite sides to allow unobstructed escape.
+
+## Provision 41
+
 41. Guardrails, handrails and covers.- (1) The owner, agent and manager of a mine shall ensure that the floor openings and floor holes are guarded by a standard railing and toe-board or cover.
 (2) Where any person is allowed to work or pass through open-sided floor or platform of height one metre and eighty centimetre or more above the adjacent floor or ground level, the open-sided floor or platform shall be guarded by a standard railing.
 (3) The owner, agent and manager of a mine shall ensure that standard railing is provided on the inside of all mud tank runways, unless other means are available to prevent a person from falling into the mud tanks.
 (4) The open sided floor, walkway, platform or runway above or adjacent to dangerous equipment and similar hazards shall be guarded with a standard railing and toe-board.
+
+## Provision 42
+
 42. Draw-works.- The owner, agent and manager of a mine shall ensure that-
 (a) the draw-works is fitted with a suitable device with its control near the driller’s stand to stop the draw-works in case of an emergency;
 (b) no draw-works is operated unless all guards are in position and maintained;
@@ -381,27 +491,51 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (d) the brakes, linkage and brake flanges of draw-works are examined by a competent person once at least in every twenty four hours and if any defect is found during such examination, the draw-works are not used until such defect is remedied;
 (e) the result of every such examination specified under clause (d)is recorded by the competent person making the inspection;
 (f) the draw-works are provided with an automatic device which shall effectively prevent the travelling block from coming closer than two metres of the crown block on the one end and crashing on the rotary table at the other end;
+
+## Provision 43
+
 43. Cat-head and cat-line.- (1) The cat-heads operated manually shall be equipped with a guide divider to ensure separation of the first wrap of line or rope.
 (2) The key seat and projecting key on a cat-head shall be covered with a smooth thimble or plate.
 (3) When a cat-head is in use, a competent person shall be at the controls and in the event of any emergency, he shall immediately stop the rotation of the cat-head.
 (4) The operator of the cat-head shall keep his operating area clear and shall keep the portion of the cat-line not being used coiled or spooled.
+
+## Provision 44
+
 44. Tongs.- (1) The uncontrolled rotation of pipes shall be effectively prevented while making or breaking pipe connections and a back-up tong shall be used for this purpose whenever required.
 (2) The tong counter balance weights and lines shall be provided with guards to prevent accidental contact.
 (3) The ends of tong safety lines shall be secured with not less than three wire-line clamps, or crimped.
+
+## Provision 45
+
 45. Safety chains or wirelines.- The tongs, ends of rotary hose and suspension sheaves shall be fitted with safety chains or wire lines.
+
+## Provision 46
+
 46. Casing lines.- (1) The casing line shall be visually examined by a competent person once at least in every seven days and the condition of the wire as to wear, corrosion, brittleness and fracture shall be noted, and a report of every such examination shall be recorded by the person who made the examination.
 (2) If during any inspection, any defect or weakness is found by which the safety of persons may be endangered, such weakness or defect shall be promptly reported in writing to the installation manager or manager and until such weakness or defect is remedied, the casing line shall not be used.
 (3) The slip and cut operation shall be carried out under the supervision of the installation manager or other competent person who shall record the date and other particulars thereof and shall sign with date.
 (4) The Oil Industry Safety Directorate Standard, that is, OISD STD - 187 or its revised version for inspection, slip and cut procedure of casing line shall be complied with, so as to prevent excessive wear of the casing line.
+
+## Provision 47
+
 47. Rigging equipment for material handling.- (1) The rigging equipment including cranes for material handling shall be checked prior to and during its use to ensure that it is safe.
 (2) The rigging equipment shall not be loaded in excess of its recommended safe working load.
 (3) While operating cranes in the vicinity of overhead electric transmission line, adequate precaution shall be taken against accidental contact with the electric transmission line unless the same is kept de-energised during movement of the crane.
 (4) The rigging equipment and crane shall be inspected by a competent person at such interval and in accordance with the procedure as laid down by the manager or installation manager of the mine and he shall record the results of the inspection.
+
+## Provision 48
+
 48. Storage of materials.- (1) The materials stored in tiers shall be stacked, racked or otherwise secured to prevent sliding, falling or collapse.
 (2) The passage way shall be kept clear to provide for the free and safe movement of material handling equipment or persons.
+
+## Provision 49
+
 49. Construction and loading of pipe-racks.- (1) The construction of pipe racks shall be designed and maintained to support any load placed thereon.
 (2) The owner, agent or manager of a mine shall make adequate provision to prevent pipe, tubular material or other round material from rolling off pipe-racks.
 (3) No person shall go or be allowed to go between pipe-rack and a load of pipe during loading, un-loading and transferring operations of pipes unless effective protection device or system is provided to protect such person from being hit by any load of pipe in motion.
+
+## Provision 50
+
 50. Rigging-up and rig dismantling.- The manager of a mine shall ensure that-
 (a) the raising and installation of heavy load is performed during daylight hours unless adequate general lighting arrangement is provided at the place of work;
 (b) every loose part and tool of the rig is securely fastened;
@@ -411,6 +545,9 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (f) during rigging-up and rig dismantling, the wellhead is protected against damage from sliding or falling objects of the rig and associated material;
 (g) the components from a loft including nuts, bolts and cleats are lowered safely to the ground either singly, bundled or in containers; and
 (h) the code of practice for rigging-up and dismantling is framed and implemented and kept updated by a deputy manager or an installation manager authorised in this behalf.
+
+## Provision 51
+
 51. Mud tanks and pumps.- (1)The owner, agent or manager of the mine shall provide and maintain mud tanks and mud pumps of sufficient capacity for effective control of the well.
 (2) The owner, agent and manager of a mine shall ensure that-
 (a) the mud tanks are so designed and installed as to provide positive suction to mud pumps;
@@ -418,6 +555,9 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (c) the pressure relief valve is set to discharge at a pressure not more than ten per cent in excess of the established maximum working pressure of the pump, pipes and fittings;
 (d) the discharge from a pressure relief valve is piped to such a place which does not endanger persons and the discharge line is anchored securely; and
 (e) there is no valve between a pump and its pressure relief valve.
+
+## Provision 52
+
 52. Well control equipment and operation.- (1) The safe practice for work-over operations, well stimulation operations and blowout prevention equipment systems for drilling wells shall be in accordance with the Oil Industry Safety Directorate Guidelines, that is, OISD-GDN-182 and Oil Industry Safety Directorate Recommended Practices, that is, OISD-RP– 174 or their revised versions.
 (2) In well control equipment and operations, the manager of the mine shall ensure that--
 (a) well control fluid and equipment are available and installed and used as required;
@@ -435,6 +575,9 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 ## Provision 53
 
 53. Selection of well control equipment.- The selection of well control equipment shall be made in accordance with the Oil Industry Safety Directorate Recommended Practices, that is, OISD-RP–174 or its revised version.
+
+## Provision 54
+
 54. Periodic inspection and maintenance of well control equipment.- The owner, agent or manager of a mine shall-
 (a) establish by taking into consideration the original equipment manufacturer’s recommendations for inspection and maintenance procedures of well control equipment;.
 (b) ensure that the well control equipment is cleaned, visually inspected and preventive maintenance performed, before installation at the next well after inspection of each well;.
@@ -443,13 +586,22 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (e) comply with the spare parts requirement as per Original Equipment Manufacturer;
 (f) ensure that separate maintenance history or log book of the entire blow-out preventers, choke manifold and control units are maintained; and
 (g) ensure that all pressure gauges on the blowout preventers control system are calibrated at least once in every six months.
+
+## Provision 55
+
 55. Control system for blowout preventers.- The owner, agent or manager of a mine shall ensure that-
 (a) all ram preventers have locking mechanism and instructions for operating the controls are posted prominently near the control unit;
 (b) all controls of power operated blowout preventers are located within easy reach of the driller on the derrick floor;
 (c) a remote control panel for the blowout preventer is installed at ground floor level at a safe distance from the derrick floor;.
 (d) blowout preventers are connected to an accumulator system which shall be capable of providing fluid of sufficient volume to close all the blowout preventers in the stack and open hydraulically operated valve; and
 (e) all controls for blowout preventers are clearly identified with suitable markers;
+
+## Provision 56
+
 56. Testing of blowout preventer assembly.- The owner, agent and manager of a mine shall ensure that testing of blowout preventer assembly is conducted in accordance with the Oil Industry Safety Directorate Recommended Practices, that is, OISD-RP– 174.
+
+## Provision 57
+
 57. Precautions against blowout.- (1) The owner, agent or manager of a mine shall ensure that the following control equipment for the drilling mud system are installed and kept in use during drilling operations, namely:-
 (a) a pit level indicator registering increase or reduction in the drilling mud volume and a visual and audio warning device near the driller’s stand;
 (b) a device to accurately measure the volume of mud required to keep the well filled at all times;
@@ -472,6 +624,9 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (c) a competent person ascertains the condition of ventilation and presence of gas with a flameproof or intrinsically safe instrument so far as safety of person is concerned;
 (d) adequate number of self-contained breathing apparatus or any other apparatus of such make in accordance with the standards, that is, IS 10245 Part-2 or IS 10245 Part 1 of the Bureau of Indian Standards or its revised versions are available at or near the place for use in emergency; and
 (e) adequate fire-fighting facility is kept readily available for immediate use.
+
+## Provision 59
+
 59. Drilling and work-over operation.- (1) At the beginning of every shift, the instruments and controls at the driller’s stand, draw-works, mud pumps, sensing and monitoring instruments, mud logging, casing line, cat-line and blowout preventer assembly shall be examined by the person in- charge of the shift or a competent person and he shall satisfy himself that they are in good working order.
 (2) The manager of a mine shall ensure that a detail plan of operations relating to safety and geo-technical matters is formulated before the commencement of drilling operation or work-over plan for work-over operation for the individual well and the same is made available to installation managers, other concerned officials and competent person before the commencement of the said operation.
 (3) Before commencement of drilling or work-over operation, a pre-spudding or pre-work-over meeting shall be carried out to examine and ensure safe operation of drilling or work-over and other related activities, and the finding shall be recorded and signed by the members.
@@ -484,6 +639,9 @@ Provided that nothing in this sub-regulation shall apply where personal fall arr
 (10) The manager of the mine shall make risk assessment to fix the minimum distance between the well to be drilled and railway, public road, public works or other permanent structure not belonging to the owner:
 Provided that, no well shall be drilled within a distance of forty five metre of any railways, public road, public works or any other permanent surface structure not belonging to the owner.
 Explanation.- For the purposes of sub-regulation (10), the distance shall mean the shortest distance between the well and any railways, public road, public works or any other permanent surface structure not belonging to the owner measured in any direction on surface.
+
+## Provision 60
+
 60. Drill stem test.- (1) The owner, agent or manager of a mine shall ensure that prior to the commencement of drill stem test-
 (a) pressure test and function test of the blowout preventer assembly is conducted;
 (b) fire-fighting equipment is kept readily available for immediate use;
@@ -496,7 +654,13 @@ Explanation.- For the purposes of sub-regulation (10), the distance shall mean t
 (4) The gas produced to the atmosphere during a drill stem test shall be burnt through a flare-line or burners.
 CHAPTER VI
 PRODUCTION
+
+## Provision 61
+
 61. Well perforation.- No well perforation shall be carried out except in accordance with the Oil Industry Safety Directorate Standard, that is, OISD-STD-191 or its revised version.
+
+## Provision 62
+
 62. Well testing and activation.- (1) The Christmas tree and flow line including the associated fittings shall be tested by applying maximum pressure likely to be encountered and the result of such test be recorded before commencement of testing or activation of well.
 (2) The installation manager or an official shall perform well testing and activation under his direct supervision and he shall ensure that-
 (a) flow-lines are firmly anchored to the ground;
@@ -507,6 +671,9 @@ PRODUCTION
 (3) The installation manager or official referred to in sub-regulation (2) shall ensure that well control procedure is made available to every person at the site and he has understood the same, considering all eventualities before commencement of well testing.
 (4) The well testing and activation shall not be carried out beyond day light hours or under conditions of lightning, thunder, high wind and heavy rain, except with the permission of the manager based on job safety analysis and subject to observance of the control measures and other conditions he may specify.
 (5) A record of every permission referred to in sub-regulation (4) along with sufficient justification shall be maintained.
+
+## Provision 63
+
 63. Production facility.- (1) Whenever the owner, agent or manager of a mine proposes to construct any new production facility or carry out material alterations at existing production facility, which covers quick production system, early production system, oil collection station, group gathering stations, gas collecting station, gas compressor plant, central tank farm, intermediate tank farm, water injection plant, polymer injection plant, in-situ combustion plant or any other important facility in oilfield within any mine, he shall ensure that -
 (a) the following particulars are shown on the surface plan and a copy thereof is kept at the facility -
 (i) the name and location of any other production facility connected with the facility;
@@ -518,9 +685,18 @@ PRODUCTION
 (c) the production facility where the quantity of petroleum gas or liquid stored or handled exceeds three hundred tones respectively, and one lakh tonnes, the safety report in the form and method specified by the Chief Inspector of Mines for the purpose are made available at site; and
 (d) the detailed piping and instrumentation diagram of facility is maintained and kept updated and a copy of the same is kept available at the facility.
 (2) The owner, agent or manager of a mine shall ensure that the production facilities are of sound construction and required strength and designed, constructed, operated and maintained based on risk assessment.
+
+## Provision 64
+
 64. Storage tank.- Every tank for the storage of petroleum in bulk shall be designed, constructed, operated and maintained in accordance with the Oil Industry Safety Directorate Standard, that is, OISD-STD-118 or its revised version.
+
+## Provision 65
+
 65. Dyked enclosures.- (1) The petroleum storage tanks shall be located in dyked enclosures with roads all around the enclosure and all dyked enclosures shall be provided with proper discharge system to prevent accumulation of oil or water in the enclosures.
 (2) The layout and design of dyked enclosures for petroleum storage tanks shall be in accordance with the Oil Industry Safety Directorate Standard, that is, OISD-STD-118 or its revised version.
+
+## Provision 66
+
 66. General requirement for storage tank and dyked enclosures.- (1) The owner, agent or manager of a mine shall ensure that the design practice for the tanks used for storage of petroleum is in accordance with the Oil Industry Safety Directorate Recommended Practices, that is, OISD-RP-108 or its revised version.
 (2) The height of the storage tank shall not exceed one and half times its diameter or twenty metre, whichever is less.
 (3) The piping from and to any tank located in a dyked enclosure shall not pass through any other dyked enclosure and the piping connected to tanks shall run directly to outside the dyke to the extent possible to minimise piping within the enclosures.
@@ -538,11 +714,20 @@ Provided also that such earth resistance system shall not be used with storage t
 (12) The agent or manager of a mine shall provide walkway with handrail on the roof of the tank to facilitate inspection and checking of vents, flame arrestor and other facilities so that movement of personnel on roof is safe.
 (13) Every tank shall be painted and its numbering, safe filling height and reference height shall be painted on the tank to avoid operating errors.
 (14) No gauging or sampling of tank shall be undertaken during thunder or hail storms.
+
+## Provision 67
+
 67. Safety precaution in oil dispatch pump area.- The owner, agent or manager of a mine shall ensure that-
 (a) all moving parts of a pump are adequately guarded;
 (b) the discharge outlet of safety relief valve is fixed with the suction end of the pump;
 (c) the engine exhaust is fixed with spark arrestor;
+
+## Provision 68
+
 68. Manifold area.- The manager of every mine shall ensure that pressure gauge of suitable range and non-return valve are fitted on each inlet lines to the manifold.
+
+## Provision 69
+
 69. Process area.- (1) The manager of every mine shall ensure that in process area-
 (a) discharge line of safety relief valve or pressure safety valve of the pressure vessel is connected to the flare through a common header;
 (b) all bath heaters, indirect heaters and flare line are provided with remote ignition system;
@@ -553,7 +738,13 @@ Provided also that such earth resistance system shall not be used with storage t
 (g) records of vessels and testing of safety relief valve or pressure safety valve are inscribed on the vessels and on the safety relief valve and pressure safety valve.
 (2) In gas fired heaters, namely heater treaters, bath heaters and indirect heaters, the manager of the mine shall provide burner management system in case of new fired heaters which shall shut off gas supply to main and pilot burners in the event of pilot flame out and necessary provision of audible alarm on pilot flame out.
 (3) For the existing gas fired heaters, there shall be regular monitoring of hydrocarbon gas and record maintained by a competent person authorised in this behalf.
+
+## Provision 70
+
 70. Generator area.- Wherever generator set is used in a mine, the owner, agent and manager of a mine shall ensure that the same is maintained and operated in accordance with the Central Electricity Authority (Measures relating to safety and electric supply) Regulations, 2010 and the noise and emission levels in the nearby area are maintained within the limits specified under the Environment (Protection) Rules, 1986.
+
+## Provision 71
+
 71. Gas compressor shed or house.- (1) The gas compressors shed or house shall be located at a safe distance from heaters in accordance with the Oil Industry Safety Directorate Standard, that is, OISD-STD-118 or its revised version and shall have roofing and open from sides to avoid accumulation of heavier vapour or gas on the floor of compressor house.
 (2) The compressor shed or house shall be located near the battery limits to facilitate ease in maintenance and operation.
 (3) The compressors in the compressor shed or house shall be fitted with-
@@ -565,6 +756,9 @@ Provided also that such earth resistance system shall not be used with storage t
 (f) a remote isolation switch, wherever applicable, for emergency shutdown with manual reset at control panel.
 (4) The safety devices under sub-regulation (3) shall be inter-coupled with automatically operated hooter or audio alarm for indication to the operator.
 (5) The manager of every mine shall install adequate number of hydrocarbon gas detectors in gas compressor shed or house inter-coupled with audio alarm system which triggers at twenty per cent of lower explosive limit.
+
+## Provision 72
+
 72. General safety for production facility and installation.- The manager of every mine shall -
 (a) provide wind sock in the production facility or installations;
 (b) provide facility for washing eyes and display material safety data sheets in the chemical handling shed;
@@ -572,6 +766,9 @@ Provided also that such earth resistance system shall not be used with storage t
 (d) ensure that pipelines are painted as per colour code indicated in the standard, that is, IS 2379 of the Bureau of Indian Standards or its revised version and the said colour code are displayed in the installation;
 (e) ensure that display boards are posted in strategic locations for prohibitory messages; and
 (f) ensure that all relevant documents pertaining to new production facility regarding construction and material alterations are maintained and kept available at facility.
+
+## Provision 73
+
 73. Precautions during acidising operations.- (1) The manager of a mine shall ensure that-
 (a) acidising operations at a well is carried out under the direct personal supervision of an official authorised for the purpose;
 (b) prior to the acidising operation, all pressure lines and associated equipment are tested to a pressure ten per cent higher than the expected working pressure; and
@@ -579,6 +776,9 @@ Provided also that such earth resistance system shall not be used with storage t
 (2) The official shall ensure that -
 (a) no person other than those required for acidising operation remains in the vicinity of the well; and
 (b) material safety datasheet is displayed at the site of operation and the requirements of material safety data sheet and personal protective equipment and other protective facilities are provided.
+
+## Provision 74
+
 74. Precautions during fracturing operations.- (1) Fracturing operations at a well shall be carried out under the direct personal supervision of an official authorised for the purpose.
 (2) Prior to the fracturing operations, discharge pipeline up to the last valve on the wellhead shall be tested to a pressure ten per cent higher than the expected fracturing pressure.
 (3) A non-return valve shall be installed in each discharge line as close to the wellhead as practicable.
@@ -590,6 +790,9 @@ Provided also that such earth resistance system shall not be used with storage t
 (d) adequate fire-fighting equipment is made available for immediate use.
 (6) The pumping units shall be located cross wind at safe distance from the wellhead.
 (7) All high pressure pipes shall be anchored and secured.
+
+## Provision 75
+
 75. Precautions during loading and unloading of petroleum tankers.- (1) A competent person authorised for the purpose shall supervise and check every tanker for its fitness and safe condition, and loading and unloading of the tanker.
 (2) The loading and unloading of tankers carrying petroleum shall not be carried out beyond day light hours or under conditions of lightning, thunder, high winds and heavy rain, except with the permission of the manager of the mine based on job safety analysis and subject to observance of the control measures and other conditions as he may specify.
 (3) A record of every permission referred to in sub-regulation (2) along with sufficient justification shall be maintained by the manager of the mine or other competent person authorised for the purpose.
@@ -599,8 +802,14 @@ Provided also that such earth resistance system shall not be used with storage t
 (7) The owner, agent or manager of a mine shall make adequate arrangement for ventilation in the loading and unloading area to prevent accumulation of flammable vapour near ground level due to low ambient temperature.
 (8) Adequate fire-fighting equipment shall be kept readily available during loading and unloading of tankers for immediate use.
 (9) There shall be provision for spill containment.
+
+## Provision 76
+
 76. Effluent Treatment Plant for water produced from wells.- (1) The effluent treatment plant for water produced from wells shall be designed in such a manner that oil content in each discharge stream meets the stipulation as fixed by the Government of India in the Ministry of Environment, Forest and Climate Change.
 (2) The discharge point for water produced from the wells shall be placed in such a manner that such discharges shall not cause harm to the environment.
+
+## Provision 77
+
 77. Well servicing operations.- The manager of every mine shall-
 (a) prepare and implement a well servicing plan or work-over plan for each well to be serviced, detailing all activities to be done during the operations and a copy of the plan shall be kept at well site;
 (b) ensure that pre-work-over conference to examine and ensure safe operations and other related activities are held before commencement of well servicing operation,.
@@ -612,18 +821,27 @@ Provided also that such earth resistance system shall not be used with storage t
 (h) ensure that no well servicing operation is carried out at any livewell unless proper blowout preventer assembly is securely installed and maintained;
 (i) ensure pressure and function testing of the blowout preventer assembly before commencement of well servicing operation;
 (j) ensure that no tubing is pulled out of any well unless the well is properly killed.
+
+## Provision 78
+
 78. Artificial lifting of oil.- (1) The owner, agent or manager of a mine shall-
 (a) provide a properly constructed working platform at the well where artificial lift equipment is to be used unless a submersible pump is used for the purpose;
 (b) ensure that repairs, lubrication or greasing are not performed unless the pumping unit is stopped; and
 (c) ensure that all surface control valves for gas lift, intermittent gas lift or free plunger lift systems are clearly marked for ready identification;
 (2) The manager of every mine shall ensure that job safety analysis is conducted before carrying out artificial, secondary or enhanced oil recovery operation and suitable technical and other control measures thereof formulated.
 (3) The manager of every mine shall frame and circulate to all persons engaged therein a code of practice.
+
+## Provision 79
+
 79. Temporary closure of producing well.- The manager of every mine shall ensure that temporarily closed wells for a period exceeding thirty days are monitored periodically and wherever the wells are not monitored, the following precautions shall be taken, namely:
 (a) it shall be filled with mud or water or oil or salt solution or any special chemical so that the hydrostatic pressure of the fluid column over-balances the formation pressure to prevent leakage of petroleum at the wellhead;
 (b) the control valves of the Christmas tree shall be completely closed and control wheels be removed;
 (c) the Christmas tree shall be examined for leakage at least once in thirty days by a competent person authorised for the purpose and in case any leakage is detected during such examination, the competent person shall take immediate steps to stop it;
 (d) a report of every such examination shall be recorded and maintained by the person who made the examination;
 (e) the well head shall be preferably covered with suitably designed portable protective cover as a security measure.
+
+## Provision 80
+
 80. Plugging requirements for abandonment of wells.- (1) When it is intended to abandon a well, the manager of a mine shall ensure that-
 (a) all permeable formations are isolated with cement plug;
 (b) a cement plug of minimum length of fifty metre is placed at the bottom of the well or proper bridge plug;
@@ -633,7 +851,13 @@ Provided also that such earth resistance system shall not be used with storage t
 (2) Every abandoned well shall be clearly identified at site and on the plan.
 CHAPTER –VII
 TRANSPORT BY PIPELINE
+
+## Provision 81
+
 81. Application.- The regulations in this Chapter shall apply to transportation of petroleum by means of pipelines within any mine referred to in regulation 12.
+
+## Provision 82
+
 82. Procedure for laying of pipeline.- (1) No liquid and natural gas transmission pipeline and distribution of piping system shall be laid except in accordance with the Oil Industry Safety Directorate Standards, that is, OISD- STD-141 and OISD-STD-226 or their revised versions.
 (2) While laying a new pipeline, or making any alteration in the existing pipeline in oilfield within any mine, the owner, agent or manager of a mine shall:-
 (a) keep at the mine a surface plan of the area where the pipeline is proposed to be laid showing the extent of land over which right of use has been established and route of the pipeline clearly indicating the districts and states through which the pipeline would pass;
@@ -641,6 +865,9 @@ TRANSPORT BY PIPELINE
 (c) forward to such authority as the Central Government may by a general or special order specify, an intimation accompanying a plan where it is proposed to lay pipeline within forty-five metre of any public works in respect of which this regulation is applicable by reason of any general or special order of the Central Government or of any public road or building or of other permanent structure not belonging to the owner of the mine.
 (3) When any pipeline has been commissioned, the owner, agent or manager of the mine shall forthwith submit self-certification in support of complying with the requirements and communicate the actual date of commissioning to the Regional Inspector and a copy thereof be sent to the Chief Inspector of Mines and the District Magistrate.
 (4) The details of all new pipeline laid and any significant alteration in the existing pipelines made during the year in mine shall be maintained and a copy of it shall be forwarded to the Regional Inspector along with annual return.
+
+## Provision 83
+
 83. Design of pipeline and fittings.- (1) The owner, agent or manager of a mine shall ensure that-
 (a) the pipeline is designed in a manner that ensures adequate public safety under all conditions likely to be encountered during installation, testing, commissioning and operating conditions;
 (b) all materials and equipment are selected to ensure safety and suitability for the condition of use;
@@ -653,6 +880,9 @@ Provided that the distance between two consecutive sectionalising valves shall n
 (f) the pressure safety valves or other devices of sufficient capacity and sensitivity is installed to ensure the normal operating pressure in the pipeline network;
 (2) The owner, agent and manager of a mine shall ensure that adequate precaution is taken to protect the pipeline from washout, erosion, land slide, excessive load, impact or other likely hazards, which may cause serious movement or damage to the pipeline.
 (3) Where pipeline is laid across the railway or public road, casing pipe shall be extended as specified by the concerned authorities.
+
+## Provision 84
+
 84. Construction, laying and maintenance of pipeline.- (1) The pipeline shall be buried with minimum cover as specified in the Oil Industry Safety Directorate Standard, that is, OISD-STD-141 or its revised version.
 (2) The laying of pipeline shall be planned along a pre-identified surveyed route within right of way or right of use.
 (3) No pipeline shall be laid unless the land is under the sole control of the owner or right of use has been obtained.
@@ -669,6 +899,9 @@ Provided that the distance between two consecutive sectionalising valves shall n
 (a) obtain permission from the competent authority while crossing structures such as roads, railways or other public works;
 (b) ensure that the minimum hydraulic test pressure at any point along with the pipeline is maintained 1.25 times the internal design pressure; and
 (c) ensure that the test pressure is maintained for a minimum period of twenty-four hours except where specifically mentioned.
+
+## Provision 85
+
 85. Preparatory works before commissioning of pipelines.- The owner, agent and manager of a mine shall, before the commencement of the commissioning activities of pipelines, ensure that-
 (a) commissioning procedure is in place;
 (b) pressure testing is completed for entire pipeline and associated station piping;
@@ -678,11 +911,20 @@ Provided that the distance between two consecutive sectionalising valves shall n
 (f) all Golden joints are inspected and accepted;
 (g) geometric survey of pipeline section is carried out, if applicable; and
 (h) trained and experienced officials in adequate numbers are appointed for supervision of commissioning work of pipelines.
+
+## Provision 86
+
 86. Re-lay, renew or repair of pipeline.- Where the Chief Inspector of Mines is of the opinion that it is in the interest of public safety so to do, he may, by an order in writing, require the owner, agent or manager of a mine to relay, renew or repair such pipeline in accordance with requirements as may be specified in such order.
+
+## Provision 87
+
 87. Maintenance of Right of Way or Right of Use and inspection of crossings.- (1) The owner, agent or manager of a mine shall maintain a periodic pipeline patrol program to observe surface conditions on and adjacent to the pipeline right of way, indication of leaks, construction activity other than that performed by the company, and any other factors affecting the safety and operation of the pipeline.
 (2) The owner, agent or manager of a mine shall give special attention to activities and features such as road, building, erosion, excavation, encroachment and vegetation growth along the pipeline system.
 (3) Encroachment, pilferage, theft and other activities of miscreants shall immediately be brought to the notice of district administration and other concerned authorities.
 (4) The owner, agent or manager of a mine shall maintain right of way or right of use and access to various stations including valve location to ensure reasonable access to maintenance crews and ensuring visibility or availability of pipeline markers.
+
+## Provision 88
+
 88. Patrolling of Right of Way or Right of Use.- (1) The owner, agent or manager of a mine shall ensure that ground patrolling of right of way is carried out at least once in a month to observe surface conditions, leakage, any construction activity, encroachments, washouts and any other factors affecting the safety and operation of pipeline.
 (2) The manager of the mine shall ensure inspection of the roads and railway crossings at least once in three months by an official authorised for the purpose.
 (3) The manager of the mine shall ensure inspection of water body crossings at least twice a year, prior to and after monsoon or flash flood for exposure by an official authorised for the purpose.
@@ -691,6 +933,9 @@ Provided that the distance between two consecutive sectionalising valves shall n
 (b) Inspect right of way or right of use of the mine at least once in a year for the entire length of the pipeline preferably to be done after monsoon;
 (c) make the villagers and public along the right of way or right of use adequately aware of the possible consequence of leaks and this shall be included as a part of regular audit; and
 (d) maintain regular liaison with the police stations, local panchayats and district authorities along the right of way and right of use about the possible consequences of leakage and pilferage.
+
+## Provision 89
+
 89. Maintenance Procedure or Manual of pipeline system.- (1) The manager of every mine shall formulate and implement detailed operation and maintenance procedure or manual for control system and safety interlocks for entire pipeline system of a mine considering the recommendations made of the original equipment manufacturer and based on the local conditions.
 (2) The manual or procedure shall include preventive maintenance schedule with periodicity, that is, daily, weekly, monthly, half yearly and yearly and activities to be carried out during each schedule of maintenance.
 (3) The maintenance schedule shall include activities like detecting, isolating and repairing a leak in the pipe line in a safe and efficient manner in accordance with the code of practice developed and approved by the competent authority within the organisation.
@@ -701,13 +946,22 @@ Provided that the distance between two consecutive sectionalising valves shall n
 (8) The manager of a mine shall modify from time to time the plan and procedure of operating practice as the situation warrants in operating conditions through the management of change document, which shall be serially numbered and maintained at the mine with copies at the locations.
 (9) The management of change shall include the justification requiring the change of operating conditions and the benefit resulting thereof.
 (10) The management of change shall be closed with amending the “as built” drawing and the change made in the standard operating procedure along with the completion of the change.
+
+## Provision 90
+
 90. Pipeline replacement and revalidation policy.- (1) Every mine shall have a documented policy for repairing, replacement, re-evaluation of safe operating pressure and re-validation of residual life of all pipelines based on recommended practice developed by the owner.
 (2) The recommended practice may be based on the Oil Industry Safety Directorate standards, guidelines, safe operating procedures and applicable international standards.
+
+## Provision 91
+
 91. Abandonment or discontinuation of pipeline.- (1) A pipeline system that is no longer required for transportation shall be taken out of service with all hazardous fluid removed from the system.
 (2) In case the owner, agent or manager of the mine decides to abandon full or part of the pipeline system, he shall ensure that-
 (a) the pipeline section and facility are disconnected with positive isolation from all sources of supply prior to abandonment; and
 (b) the pipeline system and facility to be abandoned are purged with nitrogen gas, inert materials or inhibited water and after purging, the ends of the pipeline are positively isolated.
 (3) In case the owner, agent or manager of the mine intends to revive an abandoned or discontinued pipeline, he shall develop and sign the integrity assurance plan before such revival.
+
+## Provision 92
+
 92. Documentation.- The manager of a every mine shall maintain record of design, construction, map, maintenance, and pipeline health monitoring and operations as specified in this Chapter in hard copies or in electronic form at the mine.
 
 ## Provision 93
@@ -721,6 +975,9 @@ Provided that the distance between two consecutive sectionalising valves shall n
 (e) pipeline repair records.
 CHAPTER-VIII
 PROTECTION AGAINST GAS AND FIRE
+
+## Provision 94
+
 94. Storage and use of flammable material.- (1) No flammable material shall be stored within thirty metre of any oil well except for fuel in the tanks of the operation equipment:
 Provided that, where special conditions exist, the manager of the mine may permit such storage within the aforesaid limit in writing based on risk assessment made and subject to observance of the control measures under the charge of an official as he may specify therein.
 (2) The official specified in sub-regulation(1) shall-
@@ -728,6 +985,9 @@ Provided that, where special conditions exist, the manager of the mine may permi
 (b) use safety cans for handling and use of flammable liquid;
 (c) ensure that drainage from any fuel storage is in a direction away from the well and equipment;
 (3) Any flammable liquid having a flash point of less than sixty-five degree celsius shall not be used for cleaning purpose except with the prior permission in writing of the manager, deputy manager or an installation manager of the mine.
+
+## Provision 95
+
 95. Precaution against noxious and flammable gas.- (1) No person shall enter or be permitted to enter any cellar, sump, pit or any confined space or zone “0” hazardous area or the area where a flare has accidentally extinguished unless it has been examined by a competent person and found to be gas free.
 (2) Where any examination made under sub-regulation (1) shows the concentration of flammable gas in excess of the limit specified for the purpose under the Central Electricity Authority (Measures Relating to Safety and Electric Supply) Regulations, 2010, the supply of electric energy shall be cut off immediately from all cables and apparatus lying within thirty metre of the installation and all sources of ignition shall be removed from the said area and normal work shall not be resumed unless the area is made gas-free.
 (3) The manager of the mine shall provide fixed gas detection system for hydrocarbons and hydrogen sulphide gas, if present, at suitable locations in gas collection station and gas compression plant where there is likelihood of hazard due to gas leakage to continuously monitor the presence of flammable or toxic and to alert persons and initiate action manually or automatically to minimise the probability of exposure of persons and consequences of fire.
@@ -737,12 +997,18 @@ Provided that, where special conditions exist, the manager of the mine may permi
 (7) Every person other than those required for control measures shall be withdrawn to a safe area.
 (8) No normal operation shall be resumed unless checks with hydrogen sulphide gas detectors is made and the area has been examined and declared gas free by the installation manager.
 (9) The installation manager shall record and maintain at the installation, the particulars of every occurrence as to where and when the flammable gas was found, when it was removed, and the percentage thereof.
+
+## Provision 96
+
 96. Safe distance.- (1) No person shall smoke or be permitted to smoke within thirty metre of any well, separator, petroleum storage tank or other source of flammable gas.
 (2) The manager shall ensure that “no smoking” area in every mine is clearly demarcated.
 (3) No naked light or open flame or spark shall be permitted within thirty metre of any well or any place where petroleum is stored except with the permission of the manager as granted under sub-regulation
 (1) of regulation 94.
 (4) No flame type treater, crude oil treater or other flame-type equipment shall be placed or located within thirty metre of any well, separator, petroleum storage tank, except where such flame type equipment is fitted with a flame arrestor.
 (5) The manager of every mine shall maintain separation distance between blocks and production facilities in accordance with the Oil Industries Safety Directorates Standard, that is, OISD-STD-118 or its revised version or any other standard specified by the Chief Inspector of Mines by a general or special order based on quantitative risk assessment.
+
+## Provision 97
+
 97. Precautions against fire.- (1) The manager of the mine shall ensure that dead leaves or dry vegetation is not allowed to accumulate or remain, and any combustible material other than that required for use within a period of twenty-four hours is not stored, within a distance of fifteen metre from any oil well or fuel tank storage area.
 (2) Where an internal combustion engine is located within thirty metre of any well, separator or storage tank -
 (a) its exhaust pipe shall be insulated or sufficiently cooled and the end of the exhaust pipe shall be directed away from the well head; and
@@ -751,6 +1017,9 @@ Provided that, where special conditions exist, the manager of the mine may permi
 (a) provide with an air intake shut-off valve with readily accessible remote control arrangement where a diesel engine is located within thirty metre of a well;
 (b) provide with water bath treater, heater treater and flare line, a suitable device for remote ignition of burners; and
 (c) ensure to effectively earth all plant, machinery and derricks for dissipation of any static electric charge.
+
+## Provision 98
+
 98. Precautions during welding, cutting or grinding.- (1) No person other than a competent welder duly authorised by the manager shall carry out welding or cutting work requiring use of flame or electric welding apparatus.
 (2) No welder shall undertake any welding or cutting work in any classified hazardous area unless a written permit, called “hot work permit” in the form and method specified by the Chief Inspector of Mines is issued to the supervisor of the welder by the manager, deputy manager or installation manager and copies of every such hot work permit is maintained and kept available at the installation.
 (3) The person who has issued the permit shall explain the content of the hot work permit to the concerned welder and take his signature thereon to that effect before the commencement of hot work.
@@ -765,7 +1034,13 @@ Provided that nothing in this clause shall be deemed to prohibit the use of any 
 (f) when operation is carried out on pipeline which contain flammable fluid, the pipe be disconnected or blinded, the line be positively isolated, drained or purged with inert gas or water before hot work is undertaken and adequate precaution taken against build-up of pressure in the line while hot work is in progress:
 Provided that nothing in this clause shall be deemed to prohibit the use of hot-tapping machine on a running pipeline with prior written permission of the manager, deputy manager or an installation manager.
 (6) The installation manager shall ensure that where hot work permit is issued, welding and cutting operations are carried out in accordance with the said permits.
+
+## Provision 99
+
 99. Permit to work system for electrical installations.- The work on major electrical installations shall be carried out under “Permit to Work System” in accordance with the standard, that is, IS 5216 Part 1 of the Bureau of Indian Standards or its revised version.
+
+## Provision 100
+
 100. Fire-fighting equipment.- (1) The manager of every mine shall ensure that fire-fighting facility provided under these regulations conforms to the Oil Industry Safety Directorate Standards, that is, OISD-STD-116, OISD-STD-117 and OISD-STD-189 or their revised versions.
 (2) The owner, agent or manager of every mine shall provide the following fire fighting arrangements and equipment at every drilling and work-over rig, namely:-
 (a) adequate water storage, pumping facility, hose and nozzle; and
@@ -778,7 +1053,13 @@ Provided that nothing in this clause shall be deemed to prohibit the use of hot-
 (c) ensure that adequate number of fire tenders and equipment are kept readily available at convenient locations for use in emergency.
 (6) A fire officer shall once in every three months examine every fire extinguisher and discharge and refill it as often as may be necessary to ensure that it is in proper working order.
 (7) The fire officer shall record and maintain a report of every such examination or refilling under this regulation.
+
+## Provision 101
+
 101. Use of fire-fighting equipment.- The owner, agent and manager of a mine shall ensure that every person employed at any drilling rig, work-over rig, production facility, well head installation, storage tank or on such other work where fire-fighting equipment may be required to be used, are trained in use of such equipment and regular fire drills are held for the purpose.
+
+## Provision 102
+
 102. Emergency plan.- (1) The owner, agent and manager of every mine shall frame an emergency plan for implementation in the event of an emergency and submit a copy thereof to the Regional Inspector and District Magistrate.
 (2) The emergency plan referred to in sub-regulation (1) shall be prepared after carrying out risk assessment of the activities in the mines with respect to -
 (a) fire;
@@ -810,10 +1091,16 @@ Provided that nothing in this clause shall be deemed to prohibit the use of hot-
 (b) review and modify the emergency plan periodically and in particular before any alteration is carried out and submit a copy thereof to the Regional Inspector.
 CHAPTER- IX
 MACHINERY, PLANT AND EQUIPMENT
+
+## Provision 103
+
 103. Use of certain machinery and equipment.- The owner, agent and manager of every mine shall ensure that-
 (a) the appliance, equipment, machinery or other material that are used or may be used in the mine are of sound construction and of a type and specification conforming to an Indian or international standard identified for the purpose:
 Provided that such appliance, equipment, machinery or other material shall not be used in the mine unless the same has been tested and passed the test as per the standard and the manager has kept a record of the type, details of specification, reference of the particular standard, test criteria in accordance with the standard and status of testing, place of testing, copies of test report and any other relevant details; and
 (b) the code of practice and standard operating procedure for appliance, equipment, machinery or other material are complied with.
+
+## Provision 104
+
 104. Use of mobile cranes.- (1) The mobile crane shall not be used in mines for lifting loads beyond its rated capacity.
 (2) The mobile cranes used in mines shall be provided with-
 (a) a safe load indicator to give warning when overload occurs;
@@ -824,22 +1111,37 @@ Provided that such appliance, equipment, machinery or other material shall not b
 (4) The slings, as per the standard, that is, IS 2762 of the Bureau of Indian Standards or its revised version shall only be used with the mobile crane.
 (5) The owner, agent and manager of a mine shall permit only competent and trained operator of the crane to operate the mobile crane in the mines.
 (6) The mobile crane shall be examined by a competent person at such interval and in accordance with such procedure as laid down by the manager or deputy manager and the result of such inspection shall be recorded by the person making the inspection.
+
+## Provision 105
+
 105. Lifting appliance and gears.- (1) The manager shall ensure that lifting appliance and gear system intended to be used in the mine is properly maintained and operated for safety of the person.
 (2) The competent person authorised to operate the lifting appliance and gear in a mine shall ensure that -
 (a) the design, construction and installation of lifting appliance, gear and rope are in accordance with the standard specified by the Chief Inspector of Mines by a general or special order in writing; and
 (b) the selection of appliance and gear are suitable for the purpose for which they are intended for use and shall also be load tested for its rated capacity.
 (3) The owner, agent and manager of a mine shall ensure that job related training has been imparted to any person before he is engaged to operate the lifting appliances or gears in a mine.
+
+## Provision 106
+
 106. Classification of hazardous area.- (1) The hazardous area in an oil mine shall be classified into different zones as specified in the Schedule.
 (2) The manager shall ensure that –
 (a) a plan referred to in clause (b) of sub-regulation (1) of regulation 9 and also the different classes of hazardous zones of the mine, as classified under sub-regulation (1), shown in distinct colour wash, is maintained;
 (b) different classes of zones are distinctly marked at actual places in the field by suitable notice boards or other effective means; and
 (c) every person employed in the mine is made aware of the dangers associated and precautions to be taken in case of different classified hazardous zones.
+
+## Provision 107
+
 107. Use of electrical equipment in hazardous area.- (1) No person shall use electrical appliance, equipment or machinery including lighting apparatus in zone “0” hazardous area.
 (2) The owner, agent and manager of every mine shall ensure that the electrical appliance, equipment, machinery or other material that are used or may be used in zone “1” or zone “2” hazardous area of the mine is of a type and specification conforming to an Indian standard or an international standard adopted by the Bureau of Indian Standards through harmonisation, specified by the Chief Inspector of Mines by a general order notified in the Official Gazette:
 Provided that where no such standard exists, the Chief Inspector of Mines on merit, by a general order notified in the Official Gazette may accept an international standard:
 Provided further that the Chief Inspector of Mines on merit, by a general order notified in the Official Gazette may accept any other international standard equivalent to the harmonised standard:
 Provided also that such appliance, equipment, machinery or other material shall not be used in zone “1” and zone “2” hazardous area of the mine unless the same has been tested and passed the test as per the applicable standard and the manager has kept a record of the type, details of specification, reference of the particular standard, test criteria as per the standards and status of testing, place of testing, copies of test reports and any other relevant details.
+
+## Provision 108
+
 108. General provisions about construction and maintenance of machinery.- The owner, agent and manager of a mine shall ensure that all parts and working gear whether fixed or moveable including the anchoring and apparatus used as or forming part of the equipment of a mine and all foundations in or to which any such appliance is anchored or fixed are of good construction, suitable material, adequate strength and free from visible defect and shall be properly maintained.
+
+## Provision 109
+
 109. Maintenance system.- (1) The owner, agent and manager of a mine shall ensure that all machinery and equipment in the mine are maintained in an efficient working order and kept in good repair.
 (2) The manager shall ensure that a procedure is established for the maintenance of machinery and equipment.
 (3) The procedure referred to in sub-regulation (2) shall -
@@ -851,6 +1153,9 @@ Provided also that such appliance, equipment, machinery or other material shall 
 (c) to determine any remedial measures.
 (5) The procedure established under this regulation shall include a plan for implementation of the remedial measures identified.
 (6) All measuring gadgets, meters and relief valves shall be calibrated at intervals specified by the manufacturers.
+
+## Provision 110
+
 110. Internal combustion engines.- (1) The manager shall ensure that internal combustion engine of over thirty horse power is provided with means other than manual, for starting them:
 Provided that nothing in this sub-regulation shall be deemed to prohibit manual starting in an emergency.
 (2) Where compressed air is used for starting the engine, a non-return valve shall be provided in the compressed airline as close to the engine as practicable.
@@ -872,14 +1177,23 @@ Provided that nothing in this sub-regulation shall be deemed to prohibit manual 
 (8) The pressure relieving safety device shall be tested and calibrated at least once in a year and record of such test shall be maintained at the mine.
 (9) Every incoming gas line connected to any compressor shall be provided with a shut-off valve at a distance outside the compressor shed.
 (10) No repair shall be undertaken in respect of any gas compressor and pipelines and fittings connected to it unless the control valve of the inlet and discharge lines are closed and securely locked.
+
+## Provision 112
+
 112. Precautions regarding moving parts of machinery.- (1) In every mine, where winch is used, it shall be provided and used with a stopper, pawl or other reliable holder.
 (2) Every flywheel and every other dangerous exposed part of any machinery used as or forming part of the equipment shall be adequately fenced by suitable guards of substantial construction to prevent danger and such guards shall be kept in position while the parts of the machinery are in motion or in use but they may be removed for carrying out any examination, adjustment or repair if adequate precaution is taken.
 (3) No person shall be allowed to repair, adjust, clean or lubricate machinery in motion where there is risk of injury.
 (4) No person shall be allowed to shift or adjust a driving belt, chain or rope while the machinery is in motion unless a proper mechanical appliance is provided for the purpose.
 (5) No person in close proximity to moving machinery shall wear or be permitted to wear loose outer clothing.
 (6) No unauthorised person shall be permitted to enter in any engine room, including gas turbine, compressor, or other machine area, or in any way interfere with the machinery.
+
+## Provision 113
+
 113. Engine rooms and exits.- (1) Every engine, motor, compressor, turbine and pump room, and every room in which highly flammable materials are stored shall be kept clean, and be provided with at least two exits.
 (2) Every exit shall be clearly marked, properly maintained and kept free from obstruction.
+
+## Provision 114
+
 114. Working and examination of machinery.- (1) No machinery shall be operated by any person, otherwise than by or under the constant supervision of a competent person.
 (2) Every person in charge of a machinery, apparatus or appliance shall before commencing work ensure that it is in proper working order and if he observes any defect therein, he shall immediately report the fact to the installation manager or other competent person.
 (3) Every person in-charge of an air-receiver shall ensure that no extra weight is added to the safety valves and that the permissible pressure of the air is not exceeded.
@@ -887,6 +1201,9 @@ Provided that nothing in this sub-regulation shall be deemed to prohibit manual 
 (5) The electrical machinery and plant shall be under the charge of competent person holding a valid electrical supervisor’s certificate of competency, covering mining installation issued under the Central Electricity Authority (Measures Relating to Safety and Electric Supply) Regulations, 2010.
 CHAPTER - X
 GENERAL SAFETY PROVISION
+
+## Provision 115
+
 115. Code of practice.- (1) The manager shall, before introducing any machinery or new operation connected with the mine, frame and enforce code of practice, not being inconsistent with the Act or these regulations, for each such machinery or operation, as the case may be.
 (2) The code of practice shall be framed with due regard to the type, size and capacity of the machinery or operation in use and prevailing local conditions and a copy of the same shall be submitted to the Regional Inspector, who may at any time, by an order in writing, require such modifications in the code as he may specify therein:
 Provided that in a mine where such machinery or operation is already in use, the aforesaid code of practice shall be framed and enforced within ninety days from the date of coming into force of these regulations.
@@ -897,12 +1214,18 @@ Provided that in a mine where such machinery or operation is already in use, the
 (d) the manner in which the record of examination shall be kept.
 (4) The owner, agent or manager of every mine shall hand over copies of such code of practice to concerned officials and ensure effective enforcement thereof.
 (5) A copy of the code of practice referred to in sub-regulation (1) shall always be kept in the office of the mine.
+
+## Provision 116
+
 116. Housekeeping.- (1) The loose materials, which are not required for use, shall not be placed or left so as to dangerously obstruct the workplace and passage-way.
 (2) All projecting nails and ends of railings shall be bent or covered with protection to prevent injury.
 (3) The scrap, waste and rubbish shall not be allowed to accumulate in work places, access or egress.
 (4) Workplace and passage-way that are slippery owing to oil, mud or other causes shall be cleaned up and made safe.
 (5) The portable equipment shall be returned after use to its designated storage place.
 (6) The equipment, tools and small objects shall not be left lying about where they could cause an accident either by falling or causing person to trip.
+
+## Provision 117
+
 117. General lighting.- (1) The manager shall ensure provision of adequate general lighting arrangements during working hours at the following places, namely:-
 (a) where the natural lighting is insufficient;
 (b) derrick floor;
@@ -913,13 +1236,25 @@ Provided that in a mine where such machinery or operation is already in use, the
 (g) every place where persons are to work; and
 (h) every means of escape, access or egress.
 (2) The lighting provided in a mine shall as far as possible be so arranged as to prevent glare or eye strain.
+
+## Provision 118
+
 118. Electric lighting.- (1) Every electrical lighting apparatus used in hazardous area of a mine shall be of such type and specifications conforming to an Indian standard or an international standard adopted by the Bureau of Indian Standards through harmonisation, specified by the Chief Inspector of Mines by a general order notified in the Official Gazette:
 Provided that where no such standard exists, the Chief Inspector of Mines may on merit, accept an international standard specified by him by a general order notified in the Official Gazette:
 Provided further that the Chief Inspector of Mines may accept any other international standard equivalent to the harmonised standard specified by him by a general order notified in the Official Gazette:
 Provided also that such apparatus shall not be used in hazardous area of the mine unless the same has been tested and passed the tests as per the applicable standards and the manager has kept a record of the type, details of specification, reference of the particular standard, test criteria in accordance with the standards and status of testing, place of testing, copies of test report and any other relevant details.
 (2) The lighting system installed in the mine shall comply with the provisions of the Central Electricity Authority (Measures Relating to Safety and Electric Supply) Regulations, 2010.
+
+## Provision 119
+
 119. Standards of lighting.- The owner, agent or manager of every mine shall ensure that the standard of lighting in any specified area or place in a mine is in accordance with the Oil Industry Safety Directorate Recommended Practices, that is, OISD-RP -149 or its revised version.
+
+## Provision 120
+
 120. Emergency lighting.- In every mine adequate number of self contained portable hand lamps of the standard specified by the Chief Inspector of Mines, by a general or special order in writing, shall be kept available for immediate use in emergency.
+
+## Provision 121
+
 121. Supply and use of protective footwear.-(1) No person shall go into work or be allowed to go into work in a mine unless he wears a protective footwear of a type and specification conforming to an Indian standard or an international standard adopted by the Bureau of Indian Standards through harmonisation, specified by the Chief Inspector of Mines by a general order notified in the Official Gazette:
 Provided that where no such standard exists, the Chief Inspector of Mines may on merit specify an international standard, by a general order notified in the Official Gazette:
 Provided further that the Chief Inspector of Mines may, on merit, by a general order notified in the Official Gazette, specify any other international standard equivalent to the harmonised standard:
@@ -927,6 +1262,9 @@ Provided also that such footwear shall not be used in the mine unless the same h
 (2) The owner, agent and manager of a mine shall ensure supply of protective footwear referred to in sub-regulation (1) at interval not exceeding one year or such other intervals as the Chief Inspector of Mines may specify by a general or special order in writing:
 Provided that where such foot wear is damaged during its legitimate use, it shall be immediately replaced free of cost.
 (3) The owner, agent or manager of a mine shall provide protective footwear free of charge.
+
+## Provision 122
+
 122. Supply and use of protective helmet.- (1) No person shall go into, or work, or be allowed to go into work in a drilling rig or work-over rig or rig building or rig dismantling or at such other place of work where there is a hazard from flying or falling objects unless he wears a helmet of a type and specification conforming to an Indian standard or an international standard adopted by the Bureau of Indian Standards through harmonisation, specified by the Chief Inspector of Mines by a general order notified in the Official Gazette:
 Provided that where no such standard exists, the Chief Inspector of Mines may on merit specify an international standard by general order notified in the Official Gazette:
 Provided further that the Chief Inspector of Mines may on merit specify any other international standard equivalent to the harmonised standard by general order notified in the Official Gazette:
@@ -935,15 +1273,24 @@ Provided also that such helmets shall not be used in the mine unless the same ha
 (1) at intervals not exceeding three years and shall at all times maintain a sufficient stock of helmets in order to ensure immediate supply as and when need for the same arise:
 Provided that when a helmet is damaged during its legitimate use, it shall be immediately replaced.
 (3) The owner, agent or manager of mine shall provide protective helmet free of charge.
+
+## Provision 123
+
 123. Protective equipment.- (1) Every person engaged in the operation and every other person who may be exposed to the risk of injury, poisoning or disease arising from the operations shall be provided with-
 (a) depending upon the risk, suitable protective equipment including respiratory protective equipment, eye protectors, gloves, overalls and aprons; and
 (b) suitable protective outer clothing for use in rain and extreme weather conditions.
 (2) The owner, agent and manager of a mine shall ensure supply of the protective equipment under sub-regulation (1) free of charge.
 (3) Every person provided with protective equipment shall use the same while at work.
+
+## Provision 124
+
 124. Protection against noise.- (1) The owner, agent or manager shall take steps to reduce the noise level and to reduce the exposure of work persons to noise.
 (2) No person shall be allowed to work without appropriate ear protection in an area if he is exposed to an equivalent continuous noise level exceeding 90 dB(A).
 (3) No person shall enter or be allowed to enter an area in which the sound level is 140 dB(A) or more.
 (4) The Chief Inspector of Mines may, from time to time, by notification in the Official Gazette, specify the permissible noise exposure in any area or place in a mine.
+
+## Provision 125
+
 125. Communication.- (1) The owner, agent or manager of the mine shall provide and maintain efficient means of communication and an alternative means of signalling in good working order between manned installations including the office of the manager and other places of work and wherever possible, provide the communication by radio telephone.
 (2) The equipment for external communication shall be chosen on the basis of operational needs, type of activity and defined situations of hazard and accident.
 (3) The communication equipment and associated power supply shall be designed and protected so as to remain functional in situations of hazard or accident.
@@ -952,15 +1299,27 @@ Provided that when a helmet is damaged during its legitimate use, it shall be im
 (b) the voltage used in any one circuit shall not exceed thirty volts;
 (c) contact-makers shall be so constructed as to prevent accidental closing of the circuit; and
 (d) bare conductors, where used, shall be installed in suitable insulators.
+
+## Provision 126
+
 126. Safety while working at height.- Where any person is working at more than one metre and eighty centimetre height and where there is likelihood of fall hazard, the owner, agent or manager of mine shall provide a safety belt with full body harness as per the standard, that is, IS 3521 of the Bureau of Indian Standards or its revised version which shall be attached by means of a lifeline to a fixed anchor.
+
+## Provision 127
+
 127. Precautions against dust, toxic gases and ionizing radiations.- (1) The owner, agent and manager of a mine shall ensure the prevention and control of emission of dust, toxic gas, fume and ionising radiation at source as far as reasonably practicable.
 (2) A competent person shall instruct every person liable to be exposed to dust, toxic gas, fume and ionising radiation about the safe working method and technique.
 (3) The permissible limit of exposure to dust, toxic gas, fume and ionising radiation shall be as per the applicable regulatory requirements.
+
+## Provision 128
+
 128. Safety warning signs.- (1) The storage area and container of toxic, corrosive, flammable, poisonous and radioactive material shall be properly labelled and appropriately stored according to material safety data sheet content.
 (2) The warning sign shall be posted to denote any hazardous situation.
 (3) The warning sign shall be posted in area where the use of personal protective equipment is required.
 (4) The identification sign shall be clearly posted to locate emergency equipment and direction of escape route.
 (5) The manager shall ensure that the pipelines carrying steam or fluid at high pressure are clearly identified.
+
+## Provision 129
+
 129. Protection against pollution of environment.- (1) The owner, agent and manage of every mine shall comply with the standards and guidelines of the Environment (Protection) Rules, 1986 for discharging liquid effluent and gaseous emission, and for disposal of solid waste, drill cutting and drilling fluid applicable for oil drilling and gas extraction industry.
 (2) Any oil discharged from a well during its completion, testing and repair shall be collected in suitably constructed and adequately fenced disposal pits or tanks suitably located.
 (3) No disposal pit shall be constructed within forty-five metre of any railway, public road or of any public works or of other permanent structure not belonging to the owner.
@@ -975,12 +1334,18 @@ Provided that when a helmet is damaged during its legitimate use, it shall be im
 (i) flare-stack height shall be in accordance with the standards referred under sub-regulation (1);
 (ii) the flare-line shall be adequately anchored and provided with suitable means to prevent extinction of the flame; and
 (iii) when the gas-flow is intermittent, the flare-line shall be provided with a remote controlled electrical ignition device or any other suitable device to ensure continuous ignition of any gases.
+
+## Provision 130
+
 130. Fencing.- The owner, agent or manage of a mine shall-
 (a) provide the protected area surrounding every drilling or work-over rig with fence of not less than one metre and eighty centimetre in height;
 (b) provide permanent installation with protective wall of not less than one metre and eighty centimeter in height;
 (c) ensure that the well on land is securely fenced and gates are locked;
 (d) take precaution to prevent any unauthorised person from access to any place which has been duly fenced; and
 (e) ensure that every fence is examined once in every fourteen days by a competent person and a report of every such inspection is maintained at the site by the person who made the examination.
+
+## Provision 131
+
 131. Safety Management Plan.- (1) The owner, agent and manager of every mine shall prepare and implement safety management plan in respect of all operations of the mine in line with the health, safety and environment policy duly approved by the competent authority of the organization and the same shall be made in such a manner that-
 (a) the requirements of the Act and of these regulations, bye-laws and orders made thereunder are complied with in relation to any activity or in connection therewith;
 (b) the Safety Management Plan shall be prepared in English and in Hindi, if English is not understood by the relevant employees;
@@ -1008,31 +1373,70 @@ Provided that first safety audit for every such installation shall be completed 
 (5) The owner, agent or manager of mine shall maintain the reports of every audit carried out under sub-regulation (4).
 CHAPTER - XI
 MISCELLANEOUS
+
+## Provision 132
+
 132. Contractors, designer and service providers.- While hiring contractor, designer and service provider, the owner and the agent of the mine shall ensure that the contractors and the service providers as the case may be, are qualified to carry out the requirements under the Act, or the rules, regulations, bye laws or orders made thereunder, and that such contractor, designer and service provider comply with the requirements or duties assigned to them at the mine.
+
+## Provision 133
+
 133. General safety.- No person shall negligently or willfully do anything likely to endanger life or limb in the mine or negligently or willfully omit to do anything necessary for the safety of the mine or of the persons employed therein.
+
+## Provision 134
+
 134. Safety and health education and instructions.- Safety and health education and instruction programmes shall be organised regularly in every mine to make the workers safety conscious and instill an awareness of occupational safety and health at every level.
+
+## Provision 135
+
 135. Place of accident not to be disturbed.- (1) Whenever there occurs in a mine an accident causing loss of life or serious bodily injury to any person, the place of accident shall not be disturbed or altered before the arrival or without the consent of the Chief Inspector of Mines or the Inspector to whom notice of the accident is required to be given under subsection (1) of section 23 unless such disturbance or alteration is necessary to prevent any further accident, to remove bodies of the deceased or to rescue any person from danger, or unless discontinuance of work at the place of accident would seriously impede the working of the mine:
 Provided that where the Chief Inspector of Mines or the concerned Inspector fails to inspect the place of accident within seventy-two hours of the time of the accident, work may be resumed at the place of accident.
 (2) No person shall disturb or alter due to any reason whatsoever, the place of accident involving a fatal or serious accident, unless a sketch of the site illustrating the accident and all relevant details has been prepared in duplicate and such sketch has been duly signed by the manager or assistant manager, safety officer and the workmen’s inspector or, where there is no workmen’s inspector, by a work person nominated by the workers in this behalf, and such sketch shall also be supported by the photographs of the place of accident:
 Provided that if the place of accident is disturbed or altered to prevent further accident or to rescue persons from danger before the sketch could be prepared, the same shall be prepared immediately thereafter, giving all relevant details as existed before the place was disturbed or altered.
 (3) One of the authenticated sketches shall be delivered or sent to the concerned Inspector.
+
+## Provision 136
+
 136. Pointing out of contraventions detected during inspections.- (1) If the Chief Inspector of Mines or an Inspector during his inspection of any mine, finds or comes to know of any contravention of any provisions of the Act or the regulations, rules, bye-laws or orders made thereunder, he shall either himself intimate or cause the same to be intimated to the owner, agent or manager of the mine, of such contravention for their rectification.
 (2) The owner, agent or manager of the mine shall, within three days of the receipt of intimation under sub-regulation (1), display the contents thereof on the notice board of the mine for a period of at least fifteen days.
 (3) The owner, agent or manager of the mine shall, within a period not exceeding fifteen days from the date of receipt of the intimation under sub-regulation (1), intimate to the Regional Inspector the action taken to remedy each of the contraventions and the manner in which such contraventions have been remedied.
 (4) The agent or manager or in their absence the next senior most official of the mine shall accompany the Chief Inspector of Mines or Inspector during his inspection and note down immediately the contraventions pointed out by him on the spot.
 (5) The owner, agent or manager of the mine, shall as soon as possible, intimate to the Chief Inspector of Mines or the Inspector who made the inspection, details of action taken to remedy the contraventions, intimated under sub-regulation(1).
+
+## Provision 137
+
 137. Chief Inspector of Mines to exercise power of Regional Inspector.- Any power granted under these regulations to the Regional Inspector may be exercised by the Chief Inspector of Mines or any other Inspector authorised in writing in that behalf by the Chief Inspector of Mines.
+
+## Provision 138
+
 138. Signing of Returns, Notices and Correspondence.- All returns and notices required under or correspondence made in connection with the provisions of the Act and of the regulations or orders made thereunder shall be signed by the owner, agent or manager of the mine:
 Provided that in case of submission of the returns, notices and correspondences in electronic form, the owner, agent and manager of the mine shall ensure that the same is digitally signed and not liable to alteration or tampering and secured in such a manner as to facilitate retrieval by the owner, agent, manager of the mine and the Chief Inspector of Mines or an Inspector:
 Provided further that the owner, agent or manager may, by a power of attorney, delegate these functions to any other specified person:
 Provided also that in respect of notice of accident, the manager may delegate this function by written authorisation to any deputy manager or installation manager.
+
+## Provision 139
+
 139. Reports, records and registers.- The owner, agent and manager of the mine shall ensure that the reports, records and registers required to be maintained under these regulations are maintained in interleaved bound paged registers for the respective purposes and signed by the concerned competent person or official, as the case may be, and countersigned by the manager:
 Provided that in case of maintenance of reports, records and registers in electronic form, the owner, agent and manager of the mine shall ensure that the same is digitally signed and not liable to alteration or tampering and secured in such a manner as to facilitate retrieval by owner, agent, manager of the mine and the Chief Inspector or an Inspector of Mines:
 Provided further that the manager may authorise a deputy manager or installation manger to countersign any reports, records or register on his behalf, except in cases where the manager is specifically required under these regulations to countersign a report or record or register.
+
+## Provision 140
+
 140. Permissions, etc. granted by the manager.- Every manager on taking over charge of a mine shall review all permissions granted in writing under these regulations by his predecessor; and if he finds them to his satisfaction, he shall confirm the same by countersigning the permissions individually or issue fresh ones or cancel them, as the case may be.
+
+## Provision 141
+
 141. Publication of orders, forms and instructions.- The orders, forms and instructions under these regulations shall be published in the Official Gazette and by other suitable means as specified by the Chief Inspector of Mines.
+
+## Provision 142
+
 142. Power to relax.-Where in the opinion of the Chief Inspector of Mines, the conditions pertaining to a mine are such as to render compliance with any conditions contained in these regulations which are not reasonably practicable, he may by order in writing, and subject to such conditions as he may, specify therein grant exemption from the said provisions.
+
+## Provision 143
+
 143. Appeal to Chief Inspector of Mines.- Any person aggrieved by an order of a Regional Inspector may prefer to appeal to the Chief Inspector of Mines, who may confirm, modify or cancel the order and every such appeal shall be preferred within fifteen days of the receipt of the order by the appellant.
+
+## Provision 144
+
 144. Appeal to Committee.- (1) Any person aggrieved by an order of the Chief Inspector of Mines may prefer an appeal within twenty days of the receipt of the order to the Committee constituted under section 12 of the Act.
 (2) The owner, agent and manager of the mine shall comply with the order of the Chief Inspector of Mines against which appeal is preferred under sub-regulation (1):
 Provided that the Committee may, on application by the appellant, suspend the operation of the order appealed against, pending disposal of the appeal.
@@ -1051,26 +1455,4 @@ CLASSIFICATION OF HAZARDOUS AREA IN OIL MINE (cid:190) Zone “0”: This is an 
 (1) Flowing Well: A well area below the ground level shall be zone “1” hazardous area; the area lying up to 3.0 metre in horizontal direction from the edge of any cellars, trenches or pit and 0.5metre vertically above the callers trenches on sump shall be zone “2” hazardous area.
 (2) Artificially Lifted Well:
 (i) The area in wells equipped with sucker-rod pump to 3.0 metre above the ground level up to
-
-## Provision 3
-
-3. 0 metre horizontal in all directions from the well head shall be zone – “2” hazardous area. In case of cellar, an area below the ground level shall be zone “1” hazardous area; the area lying up to 3.0 metre in horizontal direction from the edge of any cellars and 0.5 metre vertically above the cellars shall be zone “2” hazardous area.
-(ii) The area in wells equipped with submersible electric motor driven pump or hydraulic sub-surface pump or gas lift wells shall be same as specified in clause B(1) when the well is provided with cellar or sump.
-(3) Well Under Production Test: The area within a radius of 8.0 metre from an open discharge of petroleum bearing fluid from a well under production test shall be zone “1” hazardous area. The area beyond zone 1 hazardous area for a future distance of 8 metre in all directions shall be zone “2” hazardous area.
-(4) Well Servicing Operations: The area within a radius of 10.0 metre in all direction from a well-pulling and other such well servicing shall be zone “2” hazardous area:
-Provided that where cellar or sump is present, the area within the cellar or sump shall be zone “1” hazardous area and the area up to 3.0 metre in horizontal direction from the edge of any cellars or sump and 0.5 metre vertically above the cellar or sump shall be zone “2” hazardous area.
-(5) Gas Vent: The area within a radius of 1.5 metre from open end of the vent extending in all direction shall be zone “1” hazardous area and area lying within a radius beyond zone “1” hazardous area up to 3.0 metre of the vent shall be zone “2” hazardous area. C. OIL and GAS PROCESSING AND STORAGE EQUIPMENT:
-(1) Oil – gas separation vessels, fire vessels, Dehydrator, stabilizer hydrocarbon recovery unit:
-(i) the area within a radius of 3.0 metre from any oil-gas separation vessel, fired vessel, dehydrator, stabiliser and hydrocarbon recovery unit shall be zone “2” hazardous area;
-(ii) any trench or pit below the ground level shall be zone “1” hazardous area and the area lying up to 3.0 metre in horizontal direction from the edge of any trench or pit and 0.5 metre vertically above the trench or pit shall be zone “2” hazardous area.
-(2) Gas Vent: The area within a radius of 1.5 metre from open end of the vent extending in all direction shall be zone “1” hazardous area and area lying within a radius beyond zone “1” hazardous area up to 3.0 metre of the vent shall be zone “2” hazardous area.
-(3) Relief Valve: The area within a radius of not less than 3.0 metre from discharge of a relief valve, extending in all direction shall be zone “2” hazardous area subject to the conditions that there shall be no electrical equipment in direct path of discharge from relief valve.
-(4) Pig Trap: The area within a radius of 1.5 metre of pig launching or receiving trap extending in all direction shall be zone “1” hazardous area. The area lying beyond zone “1” hazardous area and up to a radius of 3.0 metre in all directions pig launching/ receiving trap shall be zone “2” hazardous area.
-(5) Pump Or Gas Compressor:
-(i) Where a pump handling flammable liquid or a gas compressor located in open air or under well ventilated shed without wells, the area lying up to 3.0 metre in all directions from the pump or compressor shall be zone “2” hazardous area.
-(ii) Where a pump or a compressor is located in an adequately ventilated building, the entire interior of such building including an area within 1.5 metre of the vent shall be zone “2” hazardous area.
-(iii) Pits, sumps, trenches below the ground level shall be zone “1” hazardous area and the area lying up to 3.0 metre in horizontal direction from the edge of any trench or pit and 0.5 metre vertically above the pits, sumps or trenches shall be zone “2” hazardous area.
-(6) Storage Tanks:
-(i) In case of floating roof tank, the space above the floating roof and inside the enclosures up to top level of the enclosure wall shall be zone “1” hazardous area; the area beyond zone “1” hazardous area and up to a radius of 4.5 metre in all directions from tank shall and shell top shall be zone “2” hazardous area. In case of a dyke, zone “2” hazardous area shall extend vertically up to the height of the dyke and horizontally up to the physical boundary of the dyke.
-(ii) In case of fixed roof tank, the area inside the tank and within a radius of 1.5 metre from all opening including breather valve, dip hatch, thief hatch and safety valve shall be zone “1” hazardous area; the area zone “1” beyond hazardous area and up to a radius of 3.0 metre in all directions from tank shall and rood of the tank be zone “2” hazardous area. In case of a dyke, the sump in the dyke shall be zone “1” hazardous area and an area extending vertically up to a height of the dyke horizontally to the physical boundary of the dyke shall be zone “2” hazardous area. D. GENERAL:-Wherever sampling clock or bleed off valve is fitted, the area up to 1.5 metre in all directions from the release point shall be zone “2” hazardous area. F. No. S-66012/1/2008-ISH-II (IV) HEERALAL SAMARIYA, Addl. Secy.
 

@@ -35,10 +35,6 @@ MACHINE) ACT,
 (xx) Chaichoncha, (xxi) Pialonoro, (xxii) Samawar, (xxiii) Lemon Set, (xxiv) Chani;
 (g) “Special Tribunal” means the Special Tribunal constituted under section 4 of the Jammu and Kashmir Special Tribunal Act, 1988.
 
-**Citation candidates**
-
-- [[Provisions/jammu-and-kashmir/1988-jammu-and-kashmir-the-jammu-and-kashmir-special-tribunal-act-b297c6a981-97fa083996c4#Provision 4]]
-
 ## Provision 3
 
 3. Ban on manufacture of copper utensils by machine.–– Notwithstanding anything contained in any law for the time being in force, no person shall engage himself in the manufacture of any specified copper utensils by machine.

@@ -138,6 +138,10 @@ Explanation.—For the purposes of this sub-section, “net owned funds” shall
 (2) Where any person carrying on chit business has utilised the moneys collected in respect of such business before the commencement of this Act, otherwise than for the purposes specified in sub-section (1), he shall secure that so much of such moneys as have not been realised before such commencement are realised before the expiry of a period of three years from such commencement:
 Provided that the State Government may, if it considers it necessary in the public interest or for avoiding any hardship, extend the said period of three years by such further period or periods not exceeding one year in the aggregate.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 15
 
 15. Alteration of chit agreement.—A chit agreement shall not be altered, added to or cancelled except with the consent in writing of the foreman and all the subscribers to the chit.
@@ -189,6 +193,10 @@ Provided that the face value or market value (whichever is less) of the substitu
 (4) The security given by the foreman under sub-section (1), or any security substituted under sub-section (3), shall not be liable to be attached in execution of a decree or otherwise until the chit is terminated and the claims of all the subscribers are fully satisfied.
 (5) Where the chit is terminated and the Registrar has satisfied himself that the claims of all the subscribers have been fully satisfied, he shall order the release of the security furnished by the foreman under sub-section (1), or the security substituted under sub-section (3), as the case may be, and in doing so, he shall follow such procedure as may be prescribed.
 (6) Notwithstanding anything to the contrary contained in any other law for the time being in force, the security furnished under this section shall not be dealt with by the foreman during the currency of the chit to which it relates and any dealing by the foreman with respect thereto by way of transfer or other encumbrances shall be null and void.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 21
 
@@ -379,10 +387,6 @@ INSPECTION OF DOCUMENTS
 (4) The Reserve Bank may also forward a copy of the report on the inspection of the books and records of a foreman to the State Government within whose jurisdiction the registered office of the company, if the foreman is a company, or the place or the principal place of business of the foreman in any other case, is situated for such action as may be considered necessary.
 CHAPTER X
 WINDING UP OF CHITS
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45N]]
 
 ## Provision 48
 
@@ -644,10 +648,6 @@ STATE AMENDMENTS Karnataka Amendment of section 84.—In section 84 of the princ
 (2) Where a chit had been started by any bank before such commencement, such chit may be continued after such commencement until it is completed, and the provisions of the chit agreement and such laws, if any, as were applicable to it immediately before the commencement of this Act shall apply to such chit.
 Explanation.—For the purposes of this section “bank” means an approved bank or a co-operative bank as defined in clause (bii) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-
 ## Provision 87
 
 87. Power to exempt.—The State Government may, in consultation with the Reserve Bank, by notification in the Official Gazette, and subject to such conditions as may be specified in the notification, exempt any person or class of persons or any chit or class of chits from all or any of the provisions of this Act.
@@ -722,8 +722,4 @@ PART II.—FORM OF PROFIT AND LOSS ACCOUNT Expenditure Income
 10. To stationery, printing and Rs. advertisement......
 11. To other expenditure.... Rs.
 12. To balance of profit.... Rs. TOTAL Rs. TOTAL Rs.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

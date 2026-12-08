@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) “smoking” means smoking of tobacco in any form whether in the form of cigarette, cigar, beedis or otherwise with the aid of a pipe, wrapper or any other instruments;
 (j) “Notification” means the notification published in the Telangana Gazette and the word „notified‟ shall be construed accordingly.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
-
 ## Provision 3
 
 3. Declaration of non-smoking places.—As soon as may be after the commencement of this Act and thereafter from time to time, the Government may, by notification, declare any place of public work or public use in the State to be a non-smoking place for the purpose of this Act.
@@ -43,10 +39,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Appointment of authorised officers.—(1) The Government may, by notification, appoint one or more persons as authorised officers who shall be competent to act under this Act.
 (2) Every person appointed under sub-section (1) shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 5
 

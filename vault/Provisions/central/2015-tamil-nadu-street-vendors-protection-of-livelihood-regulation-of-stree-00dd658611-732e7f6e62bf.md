@@ -38,8 +38,14 @@ CONDITIONS
 10. Payment of vending fees (for grant of certificate of street vending) Signature of the applicant. FORM –IV (see clause 7 ) Street Vendor Identity Card Vendor’s Photograph(Passport size) Name of the Street Vendor: —————————— Date of Birth —————————— Age and Sex: —————————— Name of the local body: ———————————— Location of Vending: ———————————— Category of Vending: ———————————— Nature of Business: ———————————— Time of Business: ————————————
 NOTIFICATION-II No. SRO-A/19(c-2)/2015.—In exercise of the powers conferred by section 36 of the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Central Act 7 of 2014), the Governor of Tamil Nadu hereby makes the following Rules, namely:-RULES
 CHAPTER-I Preliminary
+
+## Provision 1
+
 1. Short title and extent. - (1) These rules may be called the Tamil Nadu Street Vendors (Protection of Livelihood and Regulation of Street Vending) Rules, 2015.
 (2) It extends to the whole of the State of Tamil Nadu.
+
+## Provision 2
+
 2. Definitions.-(1) In these rules, unless the context otherwise requires:-· (a) “Act” means the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Central Act 7 of 2014);
 (b) “Form” means a form appended to these rules;
 (c) “Government” means the Government of Tamil Nadu;
@@ -49,12 +55,21 @@ CHAPTER-I Preliminary
 (2) Words and expressions used, but not defined in these Rules shall have the same meaning respectively assigned to them in the Act.
 CHAPTER-II
 DISPUTE REDRESSAL MECHANISM
+
+## Provision 3
+
 3. Constitution of Grievance Redressal and Dispute Resolution Committees.- (1) The State Government shall constitute a Grievance Redressal and Dispute Resolution Committee for each local authority, under sub-section (1) of section 20 of the Act. The said committee shall consist of a Chairperson, who has been a Civil Judge or a Judicial Magistrate and two other professionals as members.
 (2) The Chairperson and members of a Grievance Redressal and Dispute Resolution Committee shall be appointed by the Government.
+
+## Provision 4
+
 4. Qualifications and experience for appointment as member in a Grievance Redressal and Dispute Resolution Committee.-A person shall be qualified to be appointed as a member of a Grievance Redressal and Dispute Resolution Committee, if he-
 (i) is above 35 years of age but is not more than 65 years of age; and
 (ii) possesses a Bachelor’s Degree from a recognized University; and
 (iii) (a) is a person of ability, integrity and standing and has adequate knowledge or experience of, at least, ten years in social work or in dealing with the problems relating to street vendors or of public affairs or of municipal or public administration; or is a retired officer of the Central / State Government from any Group ‘A’ post.
+
+## Provision 5
+
 5. Salary and other allowances and terms and conditions of the Chairperson and members of the Grievance Redressal and Dispute Resolution Committee.-
 (1) The Chairperson of the Grievance Redressal and Dispute Resolution Committee shall be appointed on part-time basis and he shall be paid an honorarium of Rs.2,000/- (Rupees two thousand only) per day of sitting in the above said committee.
 (2) A Member of the Grievance Redressal and Dispute Resolution Committee shall be appointed on part time basis and shall be paid an honorarium of Rs.1,500/- (Rupees one thousand five hundred only) per day of sitting in the above said committee.
@@ -66,10 +81,9 @@ DISPUTE REDRESSAL MECHANISM
 (e) has so abused his position as to render his continuance in office prejudicial to the public interest:
 Provided that the Chairperson or member of the said committee shall not be removed from his office on the grounds specified in clauses (d) and (e) except on an inquiry held by the Government in accordance with such procedure as it may specify in this behalf.
 (4) The terms and conditions of the service of the Chairperson and members of the Grievance Redressal and Dispute Resolution Committee shall not be varied to their disadvantage during their tenure of office.
-6. Form and manner of making application for redressal of grievance or resolution of dispute.- (1) Every application for redressal of a grievance or resolution of a dispute under sub-section (2) of section 20 of the Act shall be in Form ‘A’.
-(2) The application, in writing, shall be signed by the applicant and presented by him in person or through his authorised representative to the Superintendent of the Grievance Redressal and Dispute Resolution Committee or such other person as may be authorised by the Committee in this behalf.
-(3) The application shall be submitted in triplicate and shall be accompanied by a fee of Rs.500/- (Rupees five hundred only).
-(4) The application shall be accompanied by a copy of the order or notice, if any, against which the application is made and other relevant documents.
+
+## Provision 7
+
 7. Manner of verification of application and enquiry.-(1) Every application for grievance redressal, on receipt, shall be entered and numbered in seriatum by the Superintendent or the person authorised in this behalf by the Grievance Redressal and Dispute Resolution Committee in a register to be kept for this purpose.
 (2) The Superintendent or the person authorised in this behalf by the Grievance Redressal and Dispute Resolution Committee, as the case may be, after making an entry in the Register shall put up the application before the Grievance Redressal and Dispute Resolution Committee.
 (3) The Grievance Redressal and Dispute Resolution Committee shall fix a date for hearing of the application and shall issue notice of the hearing to the parties or shall cause a notice to be issued.
@@ -108,6 +122,9 @@ Provided that the local authority may condone the delay if it is satisfied that 
 (4) The Appeal Committee shall on the basis of submissions made before it by the parties and the records of the case and on the basis of field enquiry, if any, ordered to be conducted by it, pass such order, as it thinks fit, confirming, modifying or annulling the order appealed against within one hundred and eighty days from the date of receipt of the appeal by the local authority.
 CHAPTER-IV
 TOWN VENDING COMMITTEE
+
+## Provision 11
+
 11. Constitution of the Town Vending Committee.- (1) ln each local authority, one Town Vending Committee shall be constituted by the Government with the Municipal Commissioner or the Chief Executive Officer as Chairperson of the Committee: TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY 13
 Provided that the Government may, if it considers necessary, on the request of the concerned Local Authority may provide for constitution of more than one Town Vending Committees for each local authority after specifying their jurisdiction.
 (2) Each Town Vending Committee shall consist of fifteen members, inclusive of the Chairperson and its composition shall be as follows:-i) A Medical Officer of the local authority 1 ii) Police officers including Police incharge of Traffic 2 iii) An Officer from the local authority concerned 1 iv) Representatives of street vendors 6 v) Representatives of Traders Associations 1 vi) Representatives of Non-Governmental and Community based organisations 2 vii) Representatives of Resident welfare association 1
@@ -163,25 +180,35 @@ Provided that the nomination of a candidate shall not be rejected merely on the 
 (26) After the result of election has been announced, the result of the election and a report thereon shall be communicated to the local authority as well as to the Government by the returning officer within three days after the declaration of result.
 (27) After the declaration of the result of the election, the returning officer shall handover the ballot paper and records relating to the elections of the members of the Town Vending Committee to the local authority in a sealed cover. They shall be preserved safely by the local authority for a period of six months from the date of elections or till such time a dispute regarding elections, if any, filed is disposed of, whichever is later and shall thereafter be destroyed by the local authority. A copy of the handing over and taking over of ballot papers and records relating to elections shall be sent to the Government as well as the local authority by the returning officer along with his report of elections.
 
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 25]]
-- [[Provisions/central/2014-the-street-vendors-protection-of-livelihood-and-regulation-of-street-v-73823a6f03-e22c66c81030#Provision 36]]
-
 ## Provision 14
 
 14. Term of Town vending committee.– After completion of the above election, the local authority shall notify the constituition of the Town Vending Committee along with the names of all the members, in a prominent place in its office.
 (2) The term of a Town Vending Committee constituted under section 22 of the Act, unless dissolved earlier under rule 16, shall be five years from the date of its constitution.
+
+## Provision 15
+
 15. Removal of a member of Town Vending Committee.- If, in the opinion of the authority referred to in sub-rule (3) of rule 11, any member of a Town Vending Committee persistently makes defaults in the performance of his duties imposed on him by or under the Act and these rules or exceeds or abuses his powers, then the said Authority may, by order, remove such member from the committee:
 Provided that such member shall be given a reasonable opportunity of hearing before his removal.
+
+## Provision 16
+
 16. Dissolution of Town Vending Committee.- If, in the opinion of the authority referred to in sub-rule(3) of rule 11, a Town Vending Committee persistently makes defaults in the performance of duties imposed on it by or under the Act and these rules or exceeds or abuses its powers, then the said authority may, by order, dissolve such Town Vending Committee and shall constitute a fresh Town Vending Committee.
+
+## Provision 17
+
 17. Allowances of the members of Town Vending Committee.-The allowances payable to the members of a Town Vending Committee, who do not hold any office of profit, shall be Rs.1000/- (Rupees one thousand only) for attending a meeting of the Town Vending Committee. He shall be paid from the general fund of the local body concerned.
 18. Meetings of Town Vending Committee:- (1) The meetings of the Town Vending Committee shall be held at least once in three months and at other shorter intervals as may be necessary to transact its business:
 Provided that the first meeting of a Town Vending Committee shall be convened by the Chairperson within 45 days from the date of its constitution.
 (2) The business of the Town Vending Committee shall be conducted as per the rules applicable for the conduct of business of the Council of the local authority concerned.
 (3) The meetings of the Town Vending Committee shall be held at the Headquarters of the local authority concerned or at such other place within the jurisdiction of the local authority, as may be decided by the Chairperson, from time to time.
+
+## Provision 19
+
 19. Procedure for transaction of business of Town Vending Committee.-(1) The Town Vending Committee may follow such procedure for the transaction of its business as may be decided by the Chairperson in consultation with the members.
 (2) Subject to the provisions of the Act and these rules, the resolutions of a Town Vending Committee shall be passed by simple majority of the members present and voting in the meeting.
+
+## Provision 20
+
 20. Functions to be discharged by Town Vending Committee.- Without prejudice to any other provisions of the Act, a Town Vending Committee shall perform the following functions, namely:-
 (a) to conduct surveys within the area of its jurisdiction to identify street vendors in the area and arrange for their accommodation in accordance with the norms, plan and the holding capacity within the area of its jurisdiction;
 (b) to issue Certificate of Vending to an eligible street vendor after obtaining an undertaking from him to comply with the terms and conditions subject to which the Certificate of Vending is issued;
@@ -201,10 +228,16 @@ Provided that the first meeting of a Town Vending Committee shall be convened by
 (p) to recommend the Government for undertaking promotional measures to make available credit, insurance and other welfare schemes of social security for the street vendors;
 (q) to assist the Government to raise awareness among the public about the role of the street vendors in the economy; and
 (r) to perform such other functions for effective implementation of the Act and these rules, as may be delegated to the Town Vending Committee by the local authority and the Government.
+
+## Provision 21
+
 21. Powers of Town Vending Committee for temporary association of expert person. - (1) Subject to the provisions of the Act, a Town Vending Committee may associate any suitable person of repute having adequate knowledge and experience in the field, as expert to obtain technical or professional advice on matters relating to the street vendors.
 (2) The person to be associated as expert under sub-rule (1) shall be selected in a fair and transparent manner and by following the procedure for engagement of consultants and experts as technical or professional experts in Government Departments.
 (3) The persons associated as expert under sub-rule (1) shall be paid allowances as determined by the local authority.
 22. Employees of Town Vending Committee:- The local authority concerned shall with the prior approval of the Government, when so requested by a Town Vending Committee, make available to that Committee such employees as the local authority considers necessary for discharge of the functions conferred or imposed on the Town Vending Committee under the Act or these Rules.
+
+## Provision 23
+
 23. Manner of maintenance of records of street vendors by Town Vending Committee.- Every Town Vending Committee shall maintain up to date records as prescribed in the Scheme framed under sub-section (1) of section 38 of the Act, in electronic form or manually or in both forms as may be decided by the local authority.
 24. Space for functioning of the Town Vending Committee:-(1) The local authority concerned shall provide sufficient office space for the functioning of the Town Vending Committee and shall also depute its employees to carry out the ministerial and clerical functions of the Town Vending Committee.
 (2) The number of employees deputed for the office of the Town Vending Committee shall be a minimum of two in number not below the rank of Record Clerk and shall be increased as per the requirement of the workload faced by the Town Vending Committee in the opinion of the Chairperson.
@@ -239,44 +272,4 @@ APPEAL TO THE LOCAL AUTHORITY AGAINST THE DECISION OF THE TOWN VENDING COMMITTEE
 (a) stationary
 (b) mobile (b)
 5. Date of issue of Certificate of Vending: (attach a copy of Certificate of Vending, if issued)
-
-## Provision 6
-
-6. Nature of the order appealed against (Tick the appropriate) –: (a)
-(a) issuance of Certificate of Vending;
-(b) cancellation of Certificate of Vending; (b)
-(c) suspension of Certificate of Vending; (c)
-7. Grounds of appeal (give full details and attach more pages, if required): Signature of appellant
-DECLARATION I,.......................the appellant, do hereby solemnly declare that what is stated above is true to the best of my information and belief. Place: Date: Signature of appellant (Note:-Please attach all the relevant documents along with the appeal.) TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY 21 FORM D see rule 13(6))
-NOMINATION FORM FOR ELECTION OF MEMBERS OF TOWN VENDING COMMITTEE To The Returning Officer, Town Vending Committee Sir, I,......................................., wife/son/daughter of...................................., street vendor, vending in the area of jurisdiction of the Town Vending Committee, (Registration Certificate of Vending No..................... ) hereby propose the name of Shri/Smt/Ms.......................................................... wife/son/daughter of................................................. and a street vendor of the said Town Vending Committee (Registration Certificate of Vending No...................... ) as a candidate for the post of Member of the said Committee for the election to be held on.................................. Name and signature of the proposer.......................................... Registration/Certificate of Vending No........................................ I,...............................,wife/son/daughter of ……........................................... Registration/Certificate of Vending No.................................... of........................ Town Vending Committee, hereby second the above proposal. Name and signature of the proposer.......................................... Registration/Certificate of Vending No........................................
-DECLARATION BY THE CANDIDATE I,.................................................,wife/son/daughter of......................................... Registration/Certificate of Vending No..................... of..................... Town vending committee, hereby agree to my nomination for the election as Member of the ........................ Town vending committee. I further declare that-
-(i) I am not an employee of the said Town Vending Committee.
-(ii) I am eligible to vote in the above election.
-(iii) I do not incur any disqualification for election as Member of the said Town Vending Committee under the provisions of the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Central Act 7 of 2014) and the Tamil Nadu Street Vendors (Protection of Livelihood and Regulation of Street Vending) Rules, 2015 made thereunder. Name and signature of the proposer.......................................... Registration/Certificate of Vending No........................................ (FOR OFFICE USE ONLY) Received the nomination form at.......................a.m./ p.m. on........Signature of the Returning Officer......................... Seal:
-ACKNOWLEDGEMENT Received the nomination form of..................................... presented by Shri/Smt/Ms.............................. candidate/proposer/ seconder for election at.......... a.m./p.m. on................ Signature of the Returning Officer................................................... Seal:
-FORM- E see rule 13(13))
-BALLOT PAPER FOR ELECTION OF MEMBER OF A TOWN VENDING COMMITTEE Ballot paper of elections of Members of a Town Vending Committee representing street vendors, which is to be conducted under rule 13 of the Tamil Nadu Street Vendors (Protection of Livelihood and Regulation of Street Vending) Rules, 2015. The.......................................... Street Vending Committee .......................................... (Address) (Counterfoil) Ballot paper for the Post of........................... Date of Election.............................................. Sl. No...............................................................Registration/Certificate of Vending No.....................................................................Ballot Paper. Please mark x against one of the candidates to whom the votes are to be casted. Sl. No. Name of the Candidate Registration/Certificate Mark for casting vote of vending No. FORM – F
-LETTER OF NOMINATION OF AGENT see rule 13 (14)) I,......................................., son / wife / daughter of......................................., street vendor vending in the area of jurisdiction of the Town Vending Committee, (Registration/Certificate of Vending No...................... ) contesting for election of Member of the said Committee, hereby nominate the following person as my election agent/counting agent in the election of Members of the said Town Vending Committee to be held on............................ (specify the date):-Name and Signature of the Candidate Registration/Certificate of Vending No............................. I,.............................................son /wife/ daughter of.............………………..address……………………………………………………… am willing to be the election agent/account agent. Name and Signature of the Agent TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY 23 FORM-G (see rule 20(m)) Record of Registered Street Vendors
-(i) Name of the Street Vendor:
-(ii) Address of the Street Vendor:
-(iii) Sl.No. of Certificate of Vending:
-(iv) Sl.No. of Identity card:
-(v) Vending place and time:
-(vi) Nature of Business:
-(vii) Category of street vending:
-(vii) Any other particulars: FORM-H (see rule 25)
-RETURN TO BE FILED BY THE TOWN VENDING COMMITTEE The Town Vending Committee of.....Zone…… of ………………..Corporation/............................... Municipality/…………… Town Panchayat is hereby submitting the following return on the Vending Certificate issued to the Street vendors of the town.
-1. Name of the Town / Zone of a Corporation
-2. No. of Vending Zones identified
-3. No. of applications received
-4. No. of Vending Certificate issued
-5. Nature of business
-(i)
-(ii)
-(iii)
-(iv)
-(v)
-6. Total vending fees realised The Chairperson, Town Vending Committee, Zone-of …………............... Corporation/......................... Municipality/……………….. Town Panchayat.
-PRINTED AND PUBLISHED BY THE DIRECTOR OF STATIONERY AND PRINTING, CHENNAI
-ON BEHALF OF THE GOVERNMENT OF TAMIL NADU
 

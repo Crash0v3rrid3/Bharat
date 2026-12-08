@@ -29,10 +29,6 @@ STATE AMENDMENTS Kerala. Substitution of a new section for section 2, Central Ac
 (c) that he is a resident of the territories to which this Act extends, may by declaration in the prescribed form and filed before the prescribed authority declare that he desires to obtain the benefit of the provisions of this section, and thereafter the provisions of section 2 shall apply to the declarant and all his minor children and their descendants as if in addition to the matters enumerated therein adoption, wills and legacies were also specified.
 (2) Where the prescribed authority refuses to accept a declaration under sub-section (1), the person desiring to make the same may appeal to such office as the State Government may, by general or special order, appoint in this behalf, and such officer may, if he is satisfied that the appellant is entitled to make the declaration, order the prescribed authority to accept the same.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 11]]
-
 ## Provision 4
 
 4. Rule-making power.—(1) The State Government may make rules to carry into effect the purposes of this Act.
@@ -55,10 +51,4 @@ STATE AMENDMENTS Kerala. Substitution of a new section for section 2, Central Ac
 (5) Section 5 of the Punjab Laws Act, 1872 (4 of 1872);
 (6) Section 5 of the Central Provinces Laws Act, 1875 (20 of 1875); and
 (7) Section 4 of the Ajmere Laws Regulation, 1877 (3 of 1877). 4
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-punjab-laws-act-ebb0346080-13f4d4b53c2e#Provision 5]]
-- [[Provisions/central/1873-the-madras-civil-courts-act-cf26bf3c61-098c02b1ac28#Provision 16]]
-- [[Provisions/central/1876-the-oudh-laws-act-01dbc55583-ea337eaba988#Provision 3]]
 

@@ -11,6 +11,22 @@ Original: [[Statutes/uttar-pradesh/2021-uttar-pradesh-group-a-b-service-regulati
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 8
+
+8. In the said regulations for regulation 21 set out in Column-1 below, the regulation as set out in Column-2 shall be substituted, namely: * COLWMN-2. - - COLUMN-1 -Existing regulation Regulation as hereby substituted
+
+## Provision 21
+
+21. Seniority.- (1) Except as hereinafter 21. Seniority: The seniority of persons provided, the seniority of persons appoinied substantively appointed in any category of posts in any category of post in the service shall be shall be determined in accordance with the Uttar determined from the date of the order of Pradesh Government Servants Seniority Rules, substantive appointmenantd if two or more 199as 1ame,nde d from time to time. § it e persons are appointed together, by the order in which their names are afranged in the appointment order: §
+Providedwthat if the appointment order specified a particular back date with effect from which a person is substantively appointed that date will be deemed to be the date of order of substantive appointment and in other cases it will mean the date of issue of the order:
+Provided further that if more than one order of appointmaree nitssused in respectof any one selection, the seniority shall be as mentioned in the combined order of appointment issued under sub-regulation (2) of regulation 18.
+(2) The seniotity inter se of persons = appointed directly on the result of any one selection, shall be the same as determined by the Selection Committee:
+Provided that a candidate recruited directly may lose his seniority if he fails to join without valid reasons when vacancy is offered to him. The decision of the appointing authority as to the validity of reason shall be final. 373 RPH 2021 (Khadi Gramody1) odagta- d ¢ TR RN IFURY TAE, HAGAR,.
+(3) The seniority inter se of persons appointed by promotion on the result of any one selection shall be the same as it was in the cadre in which they were promoted.
+(4) Where appointments are made both by promotion and direct recruitment or from more sources is prescribed, the inter se seniority shall be determined by arranging the names in a cyclic order in a combined list, prepared in accordance with regulation 17 in such manner
+Provided that-are made in excess of the prescribed guota the pushed down, for seniority to subsequent year or year in which there are vacancies in
+(i) Where appointment from any source fall against such unfilled vacancics are. made in. - 4 i -appointed shall not get seniority of any earlier i s year but shall get the seniority of the year in - L e that in the combined list of that year to prepared placed at the top followed the names, in the cyclic order of the other appointees. COLUMN-1 COLUMN-2 bar unless his work and conduct are founto db e
+
 ## Provision 10
 
 10. f.—In the said regulations for €xisting Appendix ‘A" set out in Column-1 below, the Amendment

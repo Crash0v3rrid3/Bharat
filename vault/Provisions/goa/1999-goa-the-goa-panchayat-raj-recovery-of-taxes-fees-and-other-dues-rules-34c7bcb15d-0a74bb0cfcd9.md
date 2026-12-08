@@ -170,7 +170,3 @@ FORM OF WARRANT OF DISTRAINT (Here insert the name of the Secretary/Officer char
 FORM - V See rule 9 (1) (iii)
 FORM OF INVENTORY AND NOTICE OF SALE To, A. B. residing at ………………….. Take Notice that I have this ………………………… day of …………. distrained the goods and chattels specified in the inventory hereunder for the value of …………………… due from on account of tax/fee ………………………… together with Rs. ……………………………. due as fee for service of notice of demand, fee for warrant of distraint and that unless within seven days from the date of this notice, you pay into the Office of Panchayat of ……………………………/ Office of Zilla Panchayat of ………………… the said amount together with the cost of recovery, the said goods and chattels will be sold. Dated the ………………….. day of ………………….19 …………….. Secretary of the Village Panchayat of …………………... Chief Executive Officer/ /Authorised Officer of …………. Zilla Panchayat. Inventory of Articles Approx. Value Particulars of items seized Secretary of the village Panchayat of …………………… Chief Executive Officer/ /Authorised Officer of …………. Zilla Panchayat. By order and in the name of the Governor of Goa. K. N. S. Nair, Director of Panchayats and Ex-Officio Jt. Secretary. Panaji, 10th January, 2000.
 
-**Citation candidates**
-
-- [[Provisions/goa/1994-goa-the-goa-panchayat-raj-act-20082841f6-df3060c67707#Provision 154]]
-

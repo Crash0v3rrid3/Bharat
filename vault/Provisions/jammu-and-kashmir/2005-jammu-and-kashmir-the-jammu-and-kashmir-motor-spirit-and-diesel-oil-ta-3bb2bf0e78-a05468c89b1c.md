@@ -185,10 +185,6 @@ Provided that the Appellate Authority may for reasons to be recorded in writing 
 (3) All cases or proceedings on applications, made by the assessees or dealers under section 22 and pending on the date of commencement of the Jammu
 MOTOR SPIRIT AND DIESEL OIL (TAXATION OF SALES) ACT and Kashmir Taxation Laws (Amendment) Act, 2001 before the Commissioner shall stand transferred to the Tribunal for disposal as if these applications were made before the Tribunal. 22-C. Application of Limitation Act.–– The provisions of section 5 and section 12 of the Limitation Act, 1963 (36 of 1963), shall apply to appeals, revisions filed under this Act before Appellate Authority, Reviewing Author-ity or the Tribunal. 22-D. Powers of the Tribunal.––In discharging its functions under this Act, the Tribunal shall have the same powers as are exercisable by it under the Jammu and Kashmir General Sales Tax Act, 1962. 22-E. Statement of case to the High Court.–– The provisions of section 12-D of the Jammu and Kashmir General Sales Tax Act, 1962 shall mutatis mutandis apply for referring any question of law under this Act to the High Court.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 12]]
-
 ## Provision 23
 
 23. Review.— Any order made under this Act, other than an order made by a Criminal Court, may be reviewed by the officer making it or his successor, but not to the disadvantage of the person against whom it is made, unless he has done anything to mislead the officer passing the order. 23-A. Refunds.— The Petrol Taxation Officer shall, in the prescribed manner, refund to dealer any amount of tax, penalty or any other amount paid in excess of the amount due from him under this Act:

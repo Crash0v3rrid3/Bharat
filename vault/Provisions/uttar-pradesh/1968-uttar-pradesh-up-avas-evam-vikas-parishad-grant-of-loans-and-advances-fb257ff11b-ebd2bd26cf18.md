@@ -11,9 +11,23 @@ Original: [[Statutes/uttar-pradesh/1968-uttar-pradesh-up-avas-evam-vikas-parisha
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Uttar Pradesh Avas Evam Vikas Parishad (Grant of Loans and Advances) Rules, 1968.
+(2) They shall come into force with effect from the date of their publication in the official Gazette.
+
+## Provision 2
+
+2. Definitions.- In these rules unless there is anything repugnant in the subject or context-
+(i) ‘Act’ means the Uttar Pradesh Avas Evam Vikas Parishad Adhiniyam, 1965;
+(ii) Board means the Uttar Pradesh Avas Evam Vikas Parishad established under the Act.
+
 ## Provision 3
 
 3. Regulations. – Board shall frame regulation under Section 95 (i) (n) of the Act prescribing the terms and conditions and procedure regarding application, scrutiny, sanction, release and recovery of loans and advances to local bodies, co-operative housing societies, and individuals, the Regulations shall confirm to the standing instructions of the Government of India and the State Government in respect of each scheme.
+
+## Provision 4
+
 4. Conditions and limitations.- (1) The Board may grant loans and advances to any Nagar Mahapalika, Nagarpalika, Improvement Trust or any other local authority, and registered co-operative housing society or to any other person for acquisition and development of land and for construction of houses.
 (2) The grant of such loans and advances shall be subject to such terms and conditions as the Board may determine keeping in view-
 (i) The standing instructions of the Government of India and the Government of Uttar Pradesh regarding each scheme,

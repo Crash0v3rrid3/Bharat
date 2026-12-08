@@ -89,7 +89,3 @@ NOTIFICATION G.S.R. 148(E).– In exercise of powers conferred by clause (g) of 
 (i) In Appendix-I annexed thereto, the heading “1. Return on number of cases filed before the Authority for settlement of disputes and adjudicated upon” and the columns and entries thereunder shall be omitted;
 (ii) In Appendix-II, in Part-III, item number (i) and the entries relating thereto shall be omitted. F.No. 5-4/98-TCO (P.K. Tiwari) Deputy Secretary to the Government of India. Note: The principal rules were published in the Gazette of India vide G.S.R 80(E), dated the 10th February, 1999.
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 35]]
-

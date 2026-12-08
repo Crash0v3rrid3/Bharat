@@ -38,13 +38,6 @@ OBJECTIVES
 (3) ensure retrieval, destruction or reprocessing of food under recall.
 CHAPTER -III SCOPE
 
-## Provision 4
-
-4. Scope of the Food Recall Procedure.—These regulations shall apply to the food or food products that are determined or prima facie considered unsafe and/or as may be specified by the Food Authority from time to time.
-Explanation: Food articles which require the mandatory mention of statutory warnings related to consumption being “injurious to health” may not be treated as unsafe food as part of any recall plan unless they are specifically determined unsafe and injurious to health.
-CHAPTER IV
-FOOD RECALL PROCEDURE
-
 ## Provision 5
 
 5. Initiation of the food recall process.—(1) Every food business operator shall follow food recall procedure including complete process of recall, post-recall report, and follow-up action in order to ensure the effectiveness of the recall and prevent recurrence.
@@ -208,5 +201,4 @@ FOOD RECALL STATUS REPORT FORMAT Date: _____________ Food Authority’s Referenc
 FOOD RECALL TERMINATION REQUEST FORMAT Date: ____________ To The CEO, Food Authority ________ The Commissioner of Food Safety of the State or Union territory _________ Food Authority’s Reference No. for Recall: _________________________________ Food Business Operator Name & License No. & Registration No.: _______________________________________ Product Brand: ___________________ Food Name: __________ Date Code: ______________ Batch No. ______________ Manufacturing Date / Packaging Date __________ Best before / Expiry date ________________ Food Authority Contact: ______________________ Phone: _________________ Email: _____________ Ref: Request for Recall Termination Attention CEO, FSSAI/Commissioner of Food Safety of the State or Union territory I. ________________, the authorised representative of ………….(Name of the Company) state that the Company has initiated a recall of the above-listed product/products on ____ (date)____ that extended to the ________ level. Proper communications were made by phone, fax, email, mail and personal visits, and records of these communications have been provided to your offices which are annexed along.
 2. All requested Status Reports have been filed (indicated if or not within the proper time-frames), and the latest report is being submitted with this communication. _______ (Food Business Operator) _________ believes the above-listed product has been successfully recalled.
 3. In light of this executed recall, I hereby request that this food product recall be terminated.
-4. The following Actions are proposed to avoid recurrence in future: Signature Name and designation of Authorised Signatory Name of the company PAWAN AGARWAL, Chief Executive Officer ADVT.-III/4/Exty./392/16(187O)
 

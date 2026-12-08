@@ -18,6 +18,10 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) It shall be deemed to have come into force on the 27th day of July 2007.
 (4) It shall cease to have effect on the expiry of one year from the date of its commencement, except as respects things done or omitted to be done before such cesser, and upon such cesser, section 8 of the Tamil Nadu General Clauses Act, 1891 (Tamil Nadu Act I of 1891), shall apply as if this Act had then been repealed by a Tamil Nadu Act.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation/state-tamil-nadu/4b153ab04f9499bd-663090c71c40]]
+
 ## Provision 2
 
 2. Definitions.— (1) In this Act, unless the context otherwise requires,-

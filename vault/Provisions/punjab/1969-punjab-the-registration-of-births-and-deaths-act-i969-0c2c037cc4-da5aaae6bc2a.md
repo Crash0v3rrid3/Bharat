@@ -111,6 +111,9 @@ CHAPTER V which may extend to fifty rupees. MISCELLANEOUS (3) Any medical practi
 28. Protection of action taken in good faith.—( I) No suit, kept by Registrars; prosecution or other legal proceeding shall lie against the Government, the Registrar- (l) the correction of errors and the cancellation of entries in the register of General, any Registrar, or any person exercising any power of performing any duty births and deaths; under this Act for anything v.hich is in good faith good faith done or intended to be
 (m) any other matter which has to be, or my be, prescribed. done in pursuance of this Act or any rule or order made thereunder. l(3) E\e.y rule made under this Act shall be laid, as soon as may be after it is
 (2) No suitor other legal proceeding shall lie against the Government for any made, before *he State Legislature (Ins. by Act of 4 of I986, sec.2 and Sch. (w.e.f. d image cause to be caused by anything which is in good faith done or intended to be 1564986)). done in pursuance of this Act or any rule or order made thereunder.
+
+## Provision 31
+
 31. Repeal and saving.-~-(l) Subject to the provisions of seCtion 29, as
 
 ## Provision 29

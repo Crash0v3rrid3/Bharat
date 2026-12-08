@@ -32,11 +32,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (j) “State Government” means the State Government of Goa;
 (k) “Women” includes female children and/or adolescent girls.
 
-**Citation candidates**
-
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 3]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 3
 
 3. Application of other Laws not barred.— Save as otherwise provided, the provisions of this Act shall be in addition to and not in derogation of, any other law for the time being in force, except to the extent the provisions of the other law are inconsistent with the provisions of this Act.
@@ -195,10 +190,6 @@ CHAPTER V Miscellaneous
 ## Provision 21
 
 21. The Chairperson, members, etc., to be public servants.— The Chairperson, members, officers and other employees of the Commission shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 22
 

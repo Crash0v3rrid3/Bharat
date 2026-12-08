@@ -32,6 +32,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 4
 
 4. Payment of tax.—Unless all property taxes due at the date of the notice have been fully paid, no notice shall be deemed to be valid given under section 81 of the Act.
+
+## Provision 5
+
 5. Saving. -The transfer effected in assessment list maintained by the Cantonment Board shall not confer more rights than those available under section 81 of the Act.
 
 ## Provision 6
@@ -42,8 +45,4 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) A notice to the Chief Executive Officer or his authorised servant of the Board shall be given, or tendered with due acknowledgement in such form as may be specified by the Chief Executive Officer. F. No. 14(2)2016/D(Q&C) MANISH THAKUR, Jt. Secy. Form-A (See Rule 3) (Form of notice of transfer to be given when the transfer has been effected by instrument) To, The Chief Executive Officer, Cantonment Board, ………………………… Cantonment Sir, I,………………………………………………………., hereby give notice, as required by sub-section (1) of section 81 of the Cantonments Act, 2006, of the following transfer of property:-Description of the Property ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) ( ) Date of payment of the last bill: Period of the last bill: Signed (A.B.) …………………………………. Form-B (See Rule 3) (Form of notice of transfer to be given when the transfer has taken place other than by instrument) To, The Chief Executive Officer, Cantonment Board, ………………………… Cantonment Sir, I,………………………………………………………., hereby give notice, as required by sub-section(1) of section 81 of the Cantonments Act, 2006, of the following transfer of property:-Description of the Property Date of Name in which To whose Of Situation Number in Dimensions Boundaries Remarks notice the property is name it is to be what assessment of land at present transferred and it list entered in the the date on consist Cantonment which transfer Board Records is effected
 (1) (2) (3) (4) (5) (6) (7) (8) (9) Date of payment of the last bill: Period of the last bill: Signed (A.B.) …………………………………. Form-C (See Rule 3) (Form of notice of transfer to be given when the transfer has taken place by devolution) To, The Chief Executive Officer, Cantonment Board, ………………………… Cantonment Sir, I,………………………………………………………., hereby give notice, as required by sub-section(2) of section 81 of the Cantonments Act, 2006, of the following transfer of property:-Description of the Property Date Name in which To whose Of Situation Number in Dimensions Boundaries Remarks of the property is at name it is to be what assessment of land notice present entered transferred and it list in the his/her relation consists Cantonment with the Board Records deceased and his/her date of death
 (1) (2) (3) (4) (5) (6) (7) (8) (9) Date of payment of the last bill: Period of the last bill: Signed (A.B.) ………………………………….
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 81]]
 

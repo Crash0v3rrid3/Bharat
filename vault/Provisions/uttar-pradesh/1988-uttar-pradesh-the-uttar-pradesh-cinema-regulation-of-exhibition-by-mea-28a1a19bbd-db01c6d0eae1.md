@@ -21,8 +21,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) The licensee shall furnish the information and submit monthly returns as required by the Licensing Authority within the time prescribed by him. Dated....... 20 Licensing Authority,
 1. Substituted by Notification No. 139/11-6-2018-M(33)/2017 Dated 23.02.2018.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-cinematograph-act-ec5cdc5c97-6b26ea9b9a8b#Provision 3]]
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 17]]
-

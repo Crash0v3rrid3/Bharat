@@ -37,10 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iii) elsewhere, the District Magistrate:
 Provided that the State Government may, by notification in the Official Gazette, constitute for the whole or any part of the State of Maharashtra such other authority as it may specify in the notification to be licensing authority for the purposes of this Act.
 
-**Citation candidates**
-
-- [[Statutes/daman-and-diu/1951-daman-and-diu-the-bombay-police-act-d7939e2ec7-eda0ba018edf]]
-
 ## Provision 5
 
 5. Restrictions on powers of licensing authority.— (1) The licensing authority shall not grant a licence under this Act unless it is satisfied that—

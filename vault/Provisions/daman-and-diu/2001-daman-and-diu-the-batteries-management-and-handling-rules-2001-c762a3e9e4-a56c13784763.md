@@ -16,7 +16,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. SHORT TITLE AND COMMENCEMENT. –
 (1) These rules may be called the Batteries (Management and Handling) Rules, 2001.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. APPLICATION.-These rules shall apply to every manufacturer, importer, re-conditioner, assembler, dealer, recycler, auctioneer, consumer, and bulk consumer involved in manufacture, processing, sale, purchase and use of batteries or components thereof.
+
+## Provision 3
+
 3. DEFINITIONS.- In these rules, unless the context otherwise requires. -
 (a) ‘Act’ means the Environment (Protection) Act, 1986 ( 29 of 1986);
 (b) ‘assembler’ – means a person who manufactures lead acid batteries by assembling various components;
@@ -89,36 +95,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 13
 
 13. DUTIES OF CENTRAL POLLUTION CONTROL BOARD. – The Central Pollution Control Board shall compile and publish the date received every year from the State Boards. It shall review the compliance of the rules periodically to improve the collection and recycling of used lead batteries and apprise the Ministry of Environment & Forests, Government of India.
-
-## Provision 6
-
-6. Total number of used batteries of different categories as at Sl. No. 4 collected and sent to the registered recyclers* * enclose the complete list. Place ---------------Date ------------------ Signature of the authorised person FORM – V see rule 7 (iv)
-FORM FOR FILING RETURNS OF SALE OF NEW BATTERIES AND
-COLLECTION OF OLD BATTERIES To be submitted by dealers to the manufacturers by 31st May ( for sale during October-March) and 30th November ( for sale during April-September) every year
-1. Name and address of the dealer
-2. Name of the authorized person and full address with telephone and fax numbers
-3. Number of new Batteries sold during the period October-March/ April-September in respect of the following categories:
-(i) No. of (ii) Approximate Batteries w e ight (in Metric Category Tonnes)
-(i) Automative
-(a) four wheeler
-(b) two wheeler
-(ii) Industrial
-(a) UPS
-(b) Motive Power
-(c) Stand-by
-(iii) others Number of batteries sold
-(i) As replacement of used Batteries
-(ii) to bulk consumers
-(iii) to OEM
-(iv) to any other party
-4. Total number of used batteries of different categories as at Sl. No. 3 collected and sent to registered recyclers */designated collection centres/manufacturers * enclose the list of recyclers to whom batteries have been sent of recycling. Place ---------------Date ------------------ Signature of the authorised person F O R M – VI ( see rule 8 (i), 9 (1) & 9 (5)
-FORM FOR APPLICATION FOR REGISTRATION OF FACILITIES
-POSSESSING ENVIRONMENTALLY SOUND MANAGEMENT PRACTICE
-FOR RECYCLING OF USED LEAD ACID BATTERIES { To be submitted in triplicate }
-1. Name & Address of the unit
-2. Contact person with designation, Tel./Fax
-3. Date of Commissioning
-4. No. of Workers ( including contract labourers )
 
 ## Provision 15
 

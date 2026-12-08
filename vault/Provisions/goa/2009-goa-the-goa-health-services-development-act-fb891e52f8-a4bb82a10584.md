@@ -38,10 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) “Universal Mediclaim Scheme” means a medical Claim Scheme as notified by the Government from time to time.
 CHAPTER II Establishment and Constitution of the Corporation
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 3
 
 3. Establishment and incorporation.— (1) For the purpose of securing and assisting in the rapid and orderly establishment and organisation of establishments for health services for the purpose of implementing the Universal Mediclaim Scheme and health estates/medical tourism/health city etc., in the State of Goa there shall be established by the Government by Notification in the Official Gazette, a Corporation by the name the Goa Health Services Development Corporation.

@@ -260,10 +260,6 @@ Provided that this section shall not apply to payments made in the following cla
 (c) any other matter referred to the Finance Commission by the Administrator in the interest of sound finance of the Council.
 (2) The Administrator shall cause every recommendation made by the Commission under this section together within an explanatory memorandum as to the action taken thereon to be laid before the Legislative Assembly of the National Capital Territory of Delhi. Special Funds
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 107A]]
-
 ## Provision 54
 
 54. Constitution of special funds.—(1) The Council shall constitute such special fund or funds as may be prescribed by regulations and such other funds necessary for the purposes of this Act as may be so prescribed.
@@ -796,10 +792,6 @@ Provided that—
 
 129. Payment to survivors of joint payees.—When any debenture or security issued under this Act is payable to two or more persons jointly, and either or any of them dies, then, notwithstanding anything in section 45 of the Indian Contract Act, 1872 (9 of 1872), the debenture or security shall be payable to the survivor or survivors of such person:
 Provided that nothing in this section shall affect any claim by legal representative of a deceased person against such survivor or survivors.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
 
 ## Provision 130
 
@@ -1791,10 +1783,6 @@ Provided that all bye-laws made by the New Delhi Municipal Committee under sub-s
 CHAPTER XV
 SANITATION AND PUBLIC HEALTH Conservancy and sanitation
 
-**Citation candidates**
-
-- [[Statutes/punjab/1911-punjab-the-punjab-municipal-act-22db1f5392-d986c4c800b6]]
-
 ## Provision 261
 
 261. Provision for daily cleansing of streets and removal of rubbish and filth.—(1) For the purpose of securing the efficient scavenging and cleansing of all streets and premises, the Chairperson shall provide—
@@ -1847,10 +1835,6 @@ SANITATION AND PUBLIC HEALTH Conservancy and sanitation
 ## Provision 268
 
 268. Prohibition in respect of air pollutant.—No owner or occupier of any premises shall allow or cause to be allowed any air pollutant above the standards, laid down under clause (g) of sub-section (1) of section 17 of the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981).
-
-**Citation candidates**
-
-- [[Provisions/central/1981-the-air-prevention-and-control-of-pollution-act-1eb215eedf-7de5bb1040e0#Provision 17]]
 
 ## Provision 269
 

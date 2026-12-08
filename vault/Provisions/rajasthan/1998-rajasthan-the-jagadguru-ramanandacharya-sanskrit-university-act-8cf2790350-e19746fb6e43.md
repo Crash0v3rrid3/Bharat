@@ -11,16 +11,102 @@ Original: [[Statutes/rajasthan/1998-rajasthan-the-jagadguru-ramanandacharya-sans
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) This Act may be called the Jagadguru Ramanandacharya Rajasthan Sanskrit University Act,1998
+(2) It shall come into force at once.
+
+## Provision 2
+
+2. Definitions. - In this Act, unless the context otherwise requires,-
+(a) "teacher" means a professor, Associate Professor, Assistant professor, Reader or Lecturer or any other person appointed or recognised by the University or as the case may be, by an affiliated college, for imparting instructions to students or guiding research work or giving training and includes a person declared by the statutes to be a teacher;
+(b) "officer" means an officer as specified in section 10 or otherwise employed in the University, and designated as such under the statutes of the University;
+(c) "ordinance" or "an ordinance of the University" shall mean an ordinance made under section 26;
+(d) "approved" means approved by the University under the provisions of this Act;
+(e) "employee" means a person other than a teacher of the University, appointed in or by the University;
+(f) "hostel" means a place of residence maintained or recognised by the University for students of the University either as a part of or separate from a college;
+(g) "regular student" means a person who has taken regular admission in any department of the University, affiliated or constituent college or approved institution of the University for taking a course of study for a degree, diploma, certificate or other academic distinction;
+(h) "statutes" mean the statutes of the University governing the matters of policy and procedure in the University, made under this Act, and as amended from time to time;
+(i) "registered graduate" means a graduate registered under the provisions of this Act and the statutes;
+(j) "Principal" means the head of a constituent or affiliated college or the Chief Executive Officer duly appointed under this Act as such;
+(k) "authority" means an authority as specified in or declared under section 15;
+(l) "recognised" means recognised by the University under the provisions of this Act;
+(m) "State" means the State of Rajasthan;
+(n) "regulations" means the regulations made by any authority of the University under this Act;
+(o) "University" means the Jagadguru Ramanandacharya Rajasthan Sanskrit University established by this Act;
+(p) "University teacher" means a person appointed by the University under the provisions of this Act for imparting instructions;
+(q) "prescribed" means prescribed by the statutes, ordinances and regulations of the University;
+(r) "non collegiate student" means a person who is not a regular student;
+(s) "faculty" means a faculty constituted under the provisions of this Act;
+(t) "government" means the Government of Rajasthan;
+(u) "affiliated college" means a college admitted to the privileges of the University;
+(v) "institution" means an institution recognised or approved as such by the University under the provisions of this Act.
+
+## Provision 3
+
+3. Object of the University. - The University shall extend and regulate its functions for the following objects, namely:-
+(a) imparting education of the knowledge of the Sanskrit literature through various courses;
+(b) initiating and promoting research work in the Sanskrit literature and its various branches;
+(c) for undertaking extension education programmes in the Sanskrit literature;
+(d) training to the Sanskrit College teachers with a view to make their knowledge up to date;
+(e) organising specially designed orientation programmes in teaching methodologies and pedagogy;
+(f) updating and modernising curricular and undertaking the work relating to examination reforms; and
+(g) such other work, activities or projects as the University may deem proper to undertake in order to achieve the objects for which it has been established.
+
+## Provision 4
+
+4. University to be a body corporate. - (1) There shall be constituted in the State of Rajasthan a University by the name of the Jagadguru Ramanandacharya Rajasthan Sanskrit University.
+(2) The University shall consist of a Chancellor, a Vice-Chancellor, an Executive Council, an Academic Council and such other authorities and officer as may be specified in this Act or in the statutes made thereunder.
+(3) The University shall be a body corporate having perpetual succession and a common seal and may sue or be sued by its corporate name.
+(4) The University shall be competent to acquire, hold, manage, lease, sell or otherwise transfer any movable or immovable property including trust property which may be vested in or acquired by the University and may also borrow moneys from the Central Government or the State Government or any financial institution approved by the Government. The University may enter into contract and do all other acts or things which are necessary for the purposes of this Act.
+(5) In all suits and proceedings by or against the University, the pleadings shall be signed and verified by the officer authorised by the Vice-Chancellor.
+(6) The headquarters of the University shall be at Jaipur.
+
+## Provision 5
+
+5. Powers and functions of the University. - The University shall exercise the powers and discharge the functions as under:-
+(1) to establish faculties, departments or college for the advanced studies and teaching in various subjects of the Sanskrit literature and to maintain them according to the requirements;
+(2) to affiliate all Sanskrit colleges and Sanskrit training colleges established in the State;
+(3) to confer degrees, diplomas, certificates and other distinctions on such persons,-
+(a) who have persued a prescribed course of study in the University or its affiliated or constituent colleges or approved institutions as regular students or have appeared at and passed the examinations of the University, subject to the conditions prescribed in the ordinances and statutes;
+(b) who have not persued a course of study subject to the conditions determined by the University from time to time, in the University or its affiliated or constituent colleges or approved institutions but have appeared at and passed the examinations conducted by the University, in accordance with the provisions contained in the ordinances and statutes of the University:
+Provided that such persons have been residing within the State of Rajasthan for a period as specified by the University in the ordinances and statutes.
+(4) to prescribe course of study for the degree, diploma and certificate awarded by the University or for other purposes;
+(5) to provide for imparting of instructions for graduate, postgraduate studies and research work in Sanskrit literature in the University as also to conduct examination therefor;
+(6) to establish special Chair for the prosecution of studies in the Sanskrit literature;
+(7) to confer honorary degrees or other distinctions to important persons, scholars and experts approved by the manner prescribed in the statutes;
+(8) to make provisions for private education and training, in the manner prescribed in the statutes, ordinances and regulations;
+(9) to create posts of Professor, Associate professor and Assistant Professor and any other teaching and non-teaching posts required by the University and to make appointment thereon;
+(10) to inspect affiliated colleges and approved institutions and to maintain proper standards of teaching, instructions and training in them;
+(11) to construct, maintain and manage buildings, offices, residences, hostels, etc. for teachers, students, officers and staff;
+(12) to enforce and maintain discipline among the teachers, students, officers and staff and to make necessary arrangements in order to promote their welfare and to improve their service conditions;
+(13) to institute and award fellowships, scholarships, prizes etc. in accordance with the statutes;
+(14) to fix and collect fees and other charges as may be prescribed;
+(15) to borrow sums of money with the previous approval of the State Government;
+(16) to receive donations, grants, gifts (movable or immovable), presents and aid for the fulfillment of specified objects of the University;
+(17) to make grants from the funds of the University for assistance to extra mural teaching;
+(18) to seek co-operation from University Grants Commission, other Universities, Authorities and Institutions for the objects of the University; and
+(19) to do all such other acts which may, whether they are incidental to the aforesaid acts or not, be necessary to further the objects of the University or which may be incidental or ancillary to achieve these objects.
+
 ## Provision 6
 
 6. Territorial Jurisdiction.—Notwithstanding any-thing contained to the contrary in the University of Rajasthan Act, 1946, The Jai Narain Vyas University Act, 1962 (Rajasthan Act 17 of 1962), The Mohan Lal Sukhadia University Act, 1962 (Rajasthan Act 18 of 1962), The Kota Open University Act, 1987 (Rajasthan Act 35 of 1987), The Maharshi Dayanand Saraswati University Act, 1987 (Rajasthan Act 38 of 1987) and any other law for the time being in force, the jurisdiction of the University, regarding study and teaching of the Sanskrit literature, shall extend and the powers conferred by or under this act shall be exercisable throughout the territory of the State of Rajasthan.
+
+## Provision 7
+
 7. University open to all classes. - The University shall, subject to the provisions of the ordinances and the statutes, be open to all persons irrespective of their caste, creed, race, class or sex:
 Provided that no religious instruction or training shall be imparted in an academic institution affiliated to or recognised by this University which is wholly maintained or aided by the State Fund unless the consent, of the student, in the case of his being a major and, of the guardian of the minor, in the case of a minor, has been obtained.
+
+## Provision 8
+
 8. Teaching in the University. - (1) All teaching work recognised by the University shall be conducted either,-
 (a) in the University; or
 (b) in the affiliated colleges; or
 (c) in the recognised institutions.
 (2) The courses of study and other activities prescribed by the statutes, ordinances and regulations shall be observed by the University, all affiliated colleges and recognised institutions.
+
+## Provision 9
+
 9. Chancellor.-(l) The Governor of the State shall be the ex-officio Chancellor of the University and by virtue of that he shall be the Head of the University.
 (2) The Chancellor, when present in the convocation, shall preside over it.
 (3) X X X X
@@ -39,11 +125,17 @@ Provided that no religious instruction or training shall be imparted in an acade
 (5) The University shall, within the time limit so fixed, report to the Chancellor the action taken or proposed to be taken on the advice tendered by the Chancellor.
 (6) If the University does not take action within the time limit fixed, or if the action taken by the University is, in the opinion of the Chancellor, not satisfactory, the Chancellor may, after considering any explanation offered or representation made by the University, issue such direction as he or she may deem fit and the University shall comply with such direction.
 (7) If the University does not comply with such direction issued as per sub-section (6) within such time as may be fixed in that behalf by the Chancellor, the Chancellor shall at his or her discretion have power to appoint any person or body to implement such direction and make such order as may be necessary for the expenses thereof.
+
+## Provision 10
+
 10. Officers of the University. - The following shall, be the officers of the University:-
 (i) Vice-Chancellor;
 (ii) Registrar;
 (iii) All deans X X X (iii-a) Comptroller; and
 (iv) Any other person serving in the University who may be declared by the statutes to be the officer of the University.
+
+## Provision 11
+
 11. Vice-Chancellor.- (1) The Vice-Chancellor shall be a whole time paid officer of the University.
 (2) No person shall be eligible to be appointed as Vice-Chancellor unless he is distinguish academician having a minimum of ten years experience as Professor in a university or a college or ten years experience in an equivalent position in a reputed research and/ or academic administrative organisation.
 (3) The Vice-Chancellor shall be appointed by the Chancellor in consultation with the State Government amongst the persons included in the panel recommended by Search Committee consisting of -
@@ -68,6 +160,9 @@ Provided that same person shall be eligible for reappointment for a second term.
 (a) leave on full pay at the rate of one day for every eleven days of active service; and
 (b) leave on half pay at the rate of twenty days for each completed year of service:
 Provided that leave on half pay may be commuted as leave on full pay on production of medical certificate.
+
+## Provision 12
+
 12. Powers and responsibilities of the Vice-Chancellor. - (1) The Vice-Chancellor shall be the principal academic, administrative and executive officer of the University. In the absence of the Chancellor, he shall preside over the convocation of the University. He shall be the ex-officio Chairman of the Executive Council, Academic Council, the Board or Committee of which he is a member. He shall be authorized to be present, to participate and to speak at the proceedings of the meetings of authorities or other institutions of the University, but may not vote there at unless he is a member thereof.
 (2) The Vice-Chancellor shall also be responsible to ensure that the provisions of this Act and of the statutes and ordinances made thereunder are duly observed and he shall have all the powers necessary for this purpose.
 (3) The Vice-Chancellor shall also have the right to convene joint meetings of the Executive Council, Academic Council and Faculties.
@@ -76,10 +171,19 @@ Provided that leave on half pay may be commuted as leave on full pay on producti
 (5) He shall enforce compliance of the order made by Executive Council regarding appointment, penalty, dismissal or suspension of an officer or teacher of the University.
 (6) He shall exercise general control over the University and all the disciplinary powers shall vest in him.
 (7) He may exercise such other powers as may be prescribed for him by the statutes and ordinances.
+
+## Provision 13
+
 13. Registrar. - (1) The Registrar of the University shall be appointed by the Executive Council in the manner laid down in the Rajasthan Universities Teachers and Officers (Selection for Appointment) Act, 1974 (Rajasthan Act No. 18 of 1974) as amended from time to time and on the recommendation of the Selection Committee constituted thereunder.
 (2) The salary, emoluments and other conditions of service of the Registrar shall be such as may be determined by the Executive Council.
 (3) The Registrar shall be the ex-officio Member-Secretary of the Executive Council and Academic Council.
+
+## Provision 14
+
 14. Duties of the Registrar. - The Registrar of the University shall be the custodian of the records and common seal of the University. He shall also act as an ex-officio Secretary of the Executive Council and Academic Council. He shall perform such other functions also as may be prescribed by the statutes and ordinances or may be deemed necessary and directed by the Vice-Chancellor or Executive Council.
+
+## Provision 15
+
 15. Authorities of the University. - The following shall be the authorities of the University:-
 (i) Executive Council;
 (ii) Academic Council;
@@ -110,6 +214,9 @@ Provided that leave on half pay may be commuted as leave on full pay on producti
 Provided that the term of such nomination, shall not exceed three years:
 Provided further that a nominated member shall be eligible for re-nomination, at the discretion of the nominating authority:
 Provided also that whenever the nomination or re-nomination of such a member is withdrawn by the nominating authority, he shall be deemed to have vacated his office with immediate effect.
+
+## Provision 17
+
 17. Duties of the Executive Council. - The Executive Council shall subject to the conditions prescribed in this Act or in its provisions, exercise and discharge following powers and functions:-
 (i) to make, to amend and repeal the statutes and ordinances, subject to approval by the Chancellor;
 (ii) to hold, control and administer the property and funds of the University;
@@ -123,6 +230,9 @@ Provided also that whenever the nomination or re-nomination of such a member is 
 (x) to inspect, affiliate, recognise or approve Colleges, hostels or institutions and to withdraw the affiliation, recognition or approval subject to the statutes;
 (xi) to conduct examinations and to declare the results thereof; and
 (xii) to ensure proper standards of teaching and examinations in consultation with the Academic Council.
+
+## Provision 18
+
 18. Academic Council. - (1) The Academic Council shall consist of the following: -
 (i) Vice-Chancellor; (Ex-Officio)
 (ii) Deans of Faculties; (Ex-Officio)
@@ -137,6 +247,9 @@ Provided also that whenever the nomination or re-nomination of such a member is 
 Provided that the terms of such nomination shall not exceed three years:
 Provided further that a nominated members shall be eligible for re-nomination:
 Provided also that whenever the nomination or re-nomination of such a member is withdrawn by the nominating authority, he shall be deemed to have vacated his office with immediate effect.
+
+## Provision 19
+
 19. Functions of the Academic Council. - (1) The Academic Council, may make general regulations in respect of teaching and examinations of the University and shall be responsible for the maintenance of the standard of teaching and examinations.
 (2) Without prejudice of the generality of the aforesaid provisions and subject to the provisions of this Act, the Academic Council shall exercise and discharge following powers and functions:-
 (i) to make, amend and repeal the regulations and to determine courses of study and other activities, subject to the approval of Executive Council;
@@ -151,6 +264,9 @@ Provided also that whenever the nomination or re-nomination of such a member is 
 (x) to refer any subject or matter for consideration to the Faculties and the Board of Studies;
 (xi) to promote research; and
 (xii) to advise the Executive Council with regard to all other academic subjects and matters.
+
+## Provision 20
+
 20. Faculties. - (1) The University shall have following faculties:-
 (a) Faculty of Ved-Vedang;
 (b) Faculty of Darshan (Philosophy)
@@ -179,9 +295,15 @@ Provided also that whenever the nomination or re-nomination of such a member is 
 (g) to consider the matter referred to it by the Board of Studies, subject to its jurisdiction;
 (h) to organise joint meetings with other faculty or faculties with the approval of the Vice-Chancellor, such joint meetings shall be organised by the Vice-Chancellor or by any Dean nominated by him and shall be presided over by him only; and
 (i) to discharge such other functions as may be prescribed by the statutes.
+
+## Provision 21
+
 21. Research Centre. - (1) The University shall establish a Research Centre for continued specialised investigation and research in the different subjects of the Sanskrit literature and for edition and publication of rare works.
 (2) The constitution of the Research Centre, its composition and working system shall be regulated by the statutes.
 (3) The results and special achievements of the research shall be brought into light and the editing and publication thereof as also of the rare works shall be done as per direction of the Executive Council.
+
+## Provision 22
+
 22. Boards of Studies. - (1) The Constitution, the number of members and the mode of working of the Board of Studies shall be as under:-
 (a) There shall be a Board of Studies for each subject or group of subjects. The number of Boards of Studies in each faculty and the number of internal and external members for the faculty concerned, shall be fixed by the Executive Council on the recommendations of the Academic Council;
 (b) The Board of Studies shall be constituted by the faculty concerned for a period of three years;
@@ -202,6 +324,9 @@ Explanation. - "internal member" means a member, who is a teacher in the Univers
 (b) the Board of Studies shall bring to the notice of the Academic Council and Executive Council, the matters relating to examinations pertaining to the subject or the subjects and may refer the matters relating to improvement of curriculum to the faculty concerned;
 (c) any of the two Boards of Studies may, as and when Required by the Academic Council or Executive Council, hold a joint meeting, with the prior approval of the Vice-Chancellor, and both shall submit a joint report on the matter concerned. In such cases they shall elect one of the two conveners as the Chairman of the Joint meeting; and
 (d) The board of Studies shall prepare a panel of examiners in the subjects concerned in accordance with the statutes.
+
+## Provision 23
+
 23. Board of Inspection. - (1) The Board of Inspection shall consist of the following members; -
 (a) Vice-Chancellor;
 (b) Director of Sanskrit Education, Rajasthan; and
@@ -210,6 +335,9 @@ Explanation. - "internal member" means a member, who is a teacher in the Univers
 (a) The Board of Inspection shall dispose of the applications received for affiliation, recognition or, as the case may be, approval of the colleges and institutions subject to jurisdiction of the University and arrange for their inspection in the manner specified by the statutes and shall make recommendations to the Executive Council in respect of granting, continuing or cancelling affiliation, recognition or approval;
 (b) The Board shall appoint two committees consisting of five members each. One of them shall dispose of the applications for affiliation of the Colleges and the other shall deal with the applications received for approval of the institutions. These Committees shall be appointed for a period of three years; and
 (c) The Board may, subject to the approval by the Executive Council, make rules in respect of granting and withdrawing the affiliation, recognition and approval of the institutions and colleges.
+
+## Provision 24
+
 24. Statutes. -The Statutes containing such instructions, directions, proceedings or descriptions, subject to and in accordance with the provisions of this Act may be made on all or any of the following subject:-
 (a) conferment of honorary degrees;
 (b) holding of convocation to confer degrees;
@@ -226,11 +354,17 @@ Explanation. - "internal member" means a member, who is a teacher in the Univers
 (m) constitution of co-ordination committee to consider matters of common interest between the University and other Universities and the State Government;
 (n) degrees, diplomas and other special degrees to be awarded by the University; and
 (o) all such other matters on which the action could be taken under the provisions of this Act.
+
+## Provision 25
+
 25. Mode of making the statutes. - (1) New or additional statutes may be made or added or the existing statutes may be amended or cancelled by the Executive Council from time to time in the manner hereinafter appearing.
 (2) Any member of the Executive Council, may propose the draft of a statute to the Executive Council and the Executive Council may either approve the draft or amend or modify it completely or partially and shall refer the accepted, rejected, amended or, as the case may be, modified draft to the Chancellor for approval.
 (3) The Executive Council, on any draft of the statute affecting the status, power or constitution of any existing authority of the University, may not consider without giving to the authority an opportunity to express its or his opinion on the said proposal. Any such opinion shall be in writing which the Executive Council shall consider and refer alongwith its decision on the draft of the statute to the Chancellor for his approval.
 (4) The Chancellor may either return the draft statutes to Executive Council for reconsideration or, as the case may be, approve the draft statutes passed by the Executive Council.
 (5) The statutes passed by the Executive Council shall be valid subject to the approval of the Chancellor.
+
+## Provision 26
+
 26. Ordinances of the University. - Subject to the provisions of this Act and the statutes made thereunder, the Executive Council may make ordinance for all or any of the following matters: -
 (a) to lay down courses of studies for all degrees, diplomas and certificates of the University and to determine other co-curricular activities;
 (b) to prescribe conditions under which student shall be admitted to the Courses of Studies and other co-curricular activities, degrees, diplomas, certificates and other special degrees;
@@ -241,15 +375,33 @@ Explanation. - "internal member" means a member, who is a teacher in the Univers
 (g) to enforce compliance of the rules relating to transfer of students, by the affiliated colleges;
 (h) all matters, the disposal whereof is required to be made by the ordinances, as per provisions of this Act or the statutes made thereunder;
 (i) generally all matters which, in the opinion of the Executive Council, are necessary for exercising the powers conferred by this Act or the statutes made thereunder or for the discharge of the duties of the Executive Council.
+
+## Provision 27
+
 27. Mode of making Ordinances of the University.-
 (1) The Ordinance of the University, on the subjects contained in section 26, may be made by the Executive Council but no draft ordinance concerning admissions to the University or its examinations, courses of study, attendance and the appointment of examiners shall be considered unless it has been proposed by the Academic Council.
 (2) The Executive Council shall have not power to amend any draft proposed, under sub-section (1), by the Academic Council but the Executive Council may reject it or return it to the Academic Council for reconsideration together with the suggestions made by it on the draft as a whole or any part thereof.
 (3) All ordinances made by the Executive Council shall be submitted to the Chancellor for approval and all such ordinances shall take effect from the date of their publication in the Official Gazette after their approval by the Chancellor.
+
+## Provision 28
+
 28. Regulations. - The Academic Council may make regulations in the manner specified in the statutes, subject to the approval of the Executive Council, and consistent with this Act, statutes and ordinances and on the matters within its jurisdiction.
+
+## Provision 29
+
 29. Rules. - Any authority of the University and any other Board of the University specified in section 15 may make rules on all matters relating to their business, subject to the approval of the Executive Council and consistent with this Act, statutes and ordinances.
+
+## Provision 30
+
 30. Statutes, ordinances and regulation to be published in the Official Gazette and laid before the house of the State Legislature. - (1) Every statute, ordinance, regulation or rule of the University made from time to time, shall be published in the Official Gazette.
 (2) Every statute, ordinance, regulation or rule of the University made by amendment or otherwise after the commencement of this Act shall as soon as may be after it is made be laid before the House of the State Legislature while it is in session, for a total period of fourteen days which may be comprised in one session or in two or more successive sessions and if, before the expiry of the session in which it is so laid or the session immediately following, the House of the State Legislature agrees to make any modification in the statute, ordinance, regulation or rule or agrees that the statute, ordinance, regulation or rule should not be made, such statute, ordinance, regulation or rule shall thereafter have effect, only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that statute, ordinance, regulation or rule.
+
+## Provision 31
+
 31. Affiliation, recognition and approval. - Notwithstanding anything to the contrary contained in any other law for the time being in force in the State any Sanskrit College or Institution affiliated to, recognised, or, as the case may be, approved by any University established in the State immediately before the commencement of this Act under any existing law shall immediately after the commencement of this Act, be deemed affiliated to, recognised, or, as the case may be, approved by this University under this Act, and its affiliation, recognition, or, as the case may be, approval by that University shall be deemed discontinued and its affiliation to, recognition, or, as the case may be, approval by this University shall be continued subject to the provisions of this Act or the statutes, ordinances or regulations or rules made under this Act.
+
+## Provision 32
+
 32. University Funds.-(1) There shall be a general fund of the University to which all such incomes, fees and other receipts shall be credited under appropriate heads, as may be prescribed.
 (2) The money received as contribution, aid or grant from the Central Government or the State Government or any other money received from anyone else, as may be directed by the Board, shall be credited to the Pratisthan Nidhi of the University.
 (3) The whole or any part of the money, deposited in the Pratisthan Nidhi of the University, may be spent in such manner and for such purposes, as may be prescribed, or invested in such securities as are specified in Section 20 of the Indian Trusts Act, 1882 (Central Act 2 of 1882).
@@ -269,13 +421,35 @@ Explanation. - "internal member" means a member, who is a teacher in the Univers
 (g) take any decision resulting in increased financial liability, direct or indirect, for the State Government.
 Explanation:- The above condition shall also apply in respect of the posts created from any other fund, which may, in the long term, be likely to cause financial implications to the State Government. 32-C. Assumption of financial control by the State Government as emergency measure.- (1) The State Government shall have the right to cause an inquiry to be made, by such person or persons as it may direct, and to issue directions to the University, in respect of any matter connected with the finances of the University, where State Government funds are concerned.
 (2) If the State Government is satisfied that owing to mal-administration or financial mismanagement in the University a situation has arisen whereby financial stability of the University has become insecure, it may by a notification, declare that the finances of the University shall be subject to the control of the State Government and shall issue such other directions as it may deem fit for the purpose and the same shall be binding on the University.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
+## Provision 33
+
 33. Provident Fund and Pension Fund.-(I) The University shall, for the benefit of its teachers and employees, constitute a provident fund or a pension fund or formulate an insurance scheme in such manner and subject to such conditions as may be prescribed by the statutes.
 (2) Where any such provident fund or pension fund has been so constituted, the provisions of the Provident Fund Act, 1925 (Central Act XIX of 1925), shall apply to such fund.
+
+## Provision 34
+
 34. Restriction on getting remuneration by the Registrar, other employees and authorities.- No remuneration shall be offered to or accepted by the Registrar, other officers and authorities for any work done by him for the University without the prior permission of the State Government:
 Provided that nothing in this section shall in any manner affect the emoluments and conditions of service as mentioned in section 13 in case of the Registrar, or the provisions made elsewhere herein or in their absence those specified in the statutes, in other cases.
+
+## Provision 35
+
 35. Restriction on getting remuneration by the members of the Executive Council.-No member of the Executive Council shall get any remuneration for any work done by him for the University whether as an examiner or a tabulator or in any other capacity.
+
+## Provision 36
+
 36. Restriction on the term of office of the Board of Studies.-No book written or published by any member of a Board of Studies of the University shall be prescribed or recommended for study for any examination of the University so long as such person remains a member of the Board of Studies.
+
+## Provision 37
+
 37. Vacancy not invalidate proceeding.-No act done or proceeding taken by any authority or body of the University shall be questioned or deemed to be invalid by reason only of any vacancy in the said authority or body. 37-A. Transfer of manpower- Notwithstanding anything contained in any law for the time being in force, the Chancellor may, in order to give effect to the provision of this Act, on the advice of the State Government, make such orders as are deemed necessary, for transfer of any officer, teacher, employee or servant from any other University of which he is the Chancellor to the University constituted under this Act on such terms and conditions as may be specified in the order.
+
+## Provision 38
+
 38. Power to remove difficulties.-If any difficulty arises in giving effect to the provisions of this Act the State Government may, by notification in the Official Gazette, make such order, consistent with provisions of this Act, as may appear to it to be necessary or expedient:
 Provided that no such order shall be made after the expiry of three years from the commencement of this Act.
 

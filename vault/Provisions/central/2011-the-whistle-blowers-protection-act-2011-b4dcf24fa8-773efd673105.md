@@ -49,11 +49,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 PUBLIC INTEREST DISCLOSURE
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-- [[Provisions/central/2003-the-central-vigilance-commission-act-6bfa575bab-842bc2244739#Provision 3]]
-
 ## Provision 4
 
 4. Requirement 19 of 1923. of public interest disclosure.—(1) Notwithstanding anything contained in the provisions of the Official Secrets Act, 1923, any public servant or any other person including any non-governmental organisation, may make a public interest disclosure before the Competent Authority.

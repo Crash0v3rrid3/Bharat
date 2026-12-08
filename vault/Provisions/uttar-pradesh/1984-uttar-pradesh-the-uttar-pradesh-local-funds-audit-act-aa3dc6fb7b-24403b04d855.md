@@ -133,10 +133,6 @@ Provided, fourthly, that the liability of a legal representative of a deceased d
 
 14. Director, Auditor etc. to be public servant.—The Director and Officers and Auditors working under the Director and exercising or authorised to exercise powers under this Act or the rulesmade thereunder shall be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (No. 45 of 1860),
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 15
 
 15. Bar of suits.—Save as otherwise provided in this Act, no suit or other proceedings shall be brought in any civil court to call in question any order lawfully madeby any authority under this Act.

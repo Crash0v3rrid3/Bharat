@@ -83,7 +83,3 @@ IN THE MATTER OF THE AADHAAR (TARGETED DELIVERY OF FINANCIAL AND OTHER SUBSIDIES
 3. Order of condonation of delay, if any;
 4. Optional enclosures, if any. Verification I....................................(Name of the appellant or authorised representative) S/o, W/o, D/o indicate any one, as the case may be........................................age..........working as ..........................in the office of............................................. resident of ..................................do hereby verify that the contents of the paras................to.................are true to my personal knowledge (derived from official record maintained by the appellant in its usual course of business) and paras...................... to................. believed to be true on legal advice and that I have not suppressed any material facts. Date: Place: Signature and stamp of the appellant or authorised representative Name, address, contact details including mobile number and email address of the appellant or authorised representative (Aadhaar number/PAN/DIN)
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 33C]]
-

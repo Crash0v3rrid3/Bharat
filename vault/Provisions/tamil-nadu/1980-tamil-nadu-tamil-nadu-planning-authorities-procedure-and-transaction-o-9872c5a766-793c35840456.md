@@ -49,14 +49,29 @@ Explanation – the words “Public holiday” include Sunday and any other day 
 7. Method of deciding questions.– (a) All questions which may come before the Planning Authority at any meeting shall be decided by the majority of the members present and voting at the meeting and in case of equality of votes, the Chairman or the Presiding Authority shall have and exercise a second or casting vote.
 (b) At any meeting, unless voting is demanded by at least two-thirds of the members present a declaration by the Chairman or the Presiding Authority stating that a resolution is carried out or lost and an entry to that effect in the minutes of the proceedings shall for the number these rules, be conclusive evidence of the fact without proof of number or proportion of votes recorded in favour of, or against such resolution.
 (c) If voting as aforesaid is demanded, the votes of all the members present who desire to vote shall be taken under the direction of the Chairman or the Presiding Authority over such meeting and the result of the voting shall be deemed to be the resolution of the Planning Authority at such meeting.
+
+## Provision 8
+
 8. Business to be transacted.- Save as otherwise provided in the regulations mentioned above, no business shall be transacted and proposition shall be discussed at any meeting, unless it has been mentioned in the notice convening such meeting.
+
+## Provision 9
+
 9. Minutes of the proceedings.- (a) The minutes of the proceedings at each meeting of the Planning Authority shall drawn up and entered in a book to be kept for that purpose and shall be signed by the Chairman or the presiding authority of the meeting.
 (b) The Member-Secretary of the Planning Authority shall have the custody of proceedings and records of the meeting of the Planning Authority.
 (c) The Member-Secretary of the Planning Authority shall submit a copy of the minutes of each meeting to the Government through the Director of Town and Country Planning within fifteen days of meeting.
+
+## Provision 10
+
 10. Members not to vote on matters in which they are interested.- (a) No member of the Planning Authority shall vote or take part in the discussions on any question coming up for consideration at the meeting of the Planning Authority, if the question is one in which, apart from it general application to the public, he has any direct or indirect pecuniary or other interest for himself or his relatives.
 (b) If the Chairman or the Presiding Authority is believed by any member to have such interest or interest in any matter under discussion and if a motion to that effect be carried, he shall not preside at the meeting during such discussion or vote or take part in it. Any other members may be chosen or elected to preside at the meeting during the continuance of such part of the meeting.
 (c) The Chairman or the Presiding Authority may prohibit any member from voting or taking part in the discussions on any subject matter in the notice, in which the member is believed to have such interest or he may require the member to absent himself during the discussion and obtain for voting.
+
+## Provision 11
+
 11. Adjournment of meeting.- No resolution of Planning Authority shall modified or cancelled within three months after passing thereof except at a meeting of the Planning Authority specially convened therefore and by a resolution of the Planning Authority by not less than one half of the total number of member appointed.
+
+## Provision 13
+
 13. Motions and amendments.- (a) Every motion or any amendment thereof shall be received in writing and he duly moved.
 (b) Any motion or amendment included in the agenda may withdrawn by its proposer with the consent of the Planning Authority through a resolution.
 

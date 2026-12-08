@@ -35,6 +35,10 @@ Provided that if the number of seats reserved for Scheduled Castes and Scheduled
 5. Reservation of seats for Women - In every Village Panchayat, Panchayat Union Council and District Panchayat Council, not less than one-third shall be reserved for women 96
 7. PANCHAYAT ELECTIONS including the number of seats reserved for women belonging to Scheduled Castes and Scheduled Tribes or Backward Classes, out of the total number of seats fixed under Rule 3 of the Tamil Nadu Panchayats (Fixation of Strength of Members and Division of Wards) Rules, 1995.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/state-tamil-nadu/64a0de6bef8f9bb5-a7199fbfef7d]]
+
 ## Provision 6
 
 6. Reservation of seats in respect of offices of Presidents of Village Panchayats Chairmen of Panchayat Union Councils and District Panchayats – (1) Seats shall be reserved in the offices of Presidents of Village Panchayats, Chairmen of Panchayat Union Councils and Chairmen of District Panchayats for persons belonging to Scheduled Castes and Scheduled Tribes. The total number of seats in the offices so reserved shall bear as nearly as may be, the same proportion to the total number of offices in the Panchayats at each level in the State as the population of the Scheduled Castes and the Scheduled Tribes in the State bear to the total population of the State.

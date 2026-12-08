@@ -14,6 +14,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 1
 
 1. Short title.– These rules may be called the Tamil Nadu Local Planning Authority Planning and Development Fund Account Rules, 1979.
+
+## Provision 2
+
 2. Definitions.- In these rules, unless the context otherwise requires,-
 (i) The “Act” means the Tamil Nadu Town and Country Planning Act 1971, (Tamil Nadu Act 35 of 1972)
 (ii) “Fund account” means as a Local Planning Authority including a New Town Development Authority, Planning and Development Fund Account: and
@@ -37,8 +40,17 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) furnish the Planning Authority such information as it nay require conscerning the progress of the audit;
 (d) report to Planning Authority any loss or waste of moneys caused by neglect or miscounduct with the names of persons directly or indirectly responsible for such loss or waste;
 (e) forward to the Planning Authority the financial statement of the audit with a copy to the Director and also to the Government within a period of three months from the date of receipt of the annual financial statement from the Planning Authority or within such period as the Government, may notify, from time to time.
+
+## Provision 6
+
 6. Submission of audit report.- The Member Secretary shall place the audit report with his replies thereto, before the Planning Authority and submit it to the director within two monts from the date of receipt of the audit report through the Auditor together with a copy of his replies and the resolution of the Planning Authority approving them.
+
+## Provision 7
+
 7. Utilisation of the funds.- Utilisation of the fund shall be for the purposes specified in section 67 of the Act.
+
+## Provision 8
+
 8. Mode of Control.- (a) Moneys receive by the Planning Authorities shall be kept in any Nationalised Bank or State Co-Operative bank under two sets of accounts called as Local Planning Authorities Planning and Development FundAccount-I and Local Planning Authorities Planning and Development Fund Account-II (hereinafter called “ the Fund Account” and “Fund Account-II” respectively).
 (b) The moneys shall be appropriated in line with the Budget proposals after approval of the budget by the competent authority and with specific orders, wherever necessary, on each action, as the case may be.
 (c) The Fund Account-I shall embody all financial transactions of receipts and payments of the Local Planning Authority under the provisions of sections 66 and 67 of the Act. The Fund Account-I shall not deal with the credits and debits per-taining to the Integrated Urban Development Programme and other special schemes funded by the State or Central Governments.

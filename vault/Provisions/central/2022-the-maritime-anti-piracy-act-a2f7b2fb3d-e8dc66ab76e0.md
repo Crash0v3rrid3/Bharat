@@ -43,6 +43,10 @@ Explanation.—For the purposes of this clause, “aircraft” shall have the sa
 (k) “stateless person” means a person who is not considered as a national by any country by virtue of its laws.
 (2) The words and expressions used in this Act and not defined but defined in the Convention, the Indian Penal Code (45 of 1860), the Code or the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976), shall have the meanings respectively assigned to them in such Convention, the Codes or the Act.
 
+**Citation candidates**
+
+- [[Provisions/additional/legislation-act/central/8bcf22e1f3e41493-37a9ba3fcf49#Provision 2]]
+
 ## Provision 3
 
 3. Punishment for piracy.—Whoever commits any act of piracy, shall be punished—

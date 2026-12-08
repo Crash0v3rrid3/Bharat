@@ -43,10 +43,6 @@ Provided that none of the associate members shall have a right to vote or to sig
 (c) after considering all objections and suggestions which may have been received by it before the date so specified, determine by one or more orders the delimitation of constituencies and cause such order or orders to be published in the Official Gazette; and upon such publication, the order or orders shall have the full force of law and shall not be called in question in any court.
 (6) As soon as may be after such publication, every such order shall be laid before the Legislative Assembly of the concerned State.
 
-**Citation candidates**
-
-- [[Provisions/central/1969-the-assam-reorganisation-meghalaya-act-a4f34693dd-d452e5439b38#Provision 62]]
-
 ## Provision 23
 
 23. Power of Election Commission to maintain delimitation orders up-to-date.—(1) The Election Commission may, from time to time, by notification in the Official Gazette,—
@@ -80,10 +76,6 @@ Provided that for the purposes of this sub-section, the member representing the 
 (6) The Rules of Procedure and Conduct of Business of the Legislative Assembly of the Union territory of Tripura as in force immediately before the 1st November, 1971, shall, until rules are made under clause (1) of article 208, be the Rules of Procedure and Conduct of Business of the Legislative Assembly of the State of Tripura, subject to such modifications and adaptations as may be made therein by the Governor of that State.
 PART IV
 HIGH COURT
-
-**Citation candidates**
-
-- [[Provisions/central/1969-the-assam-reorganisation-meghalaya-act-a4f34693dd-d452e5439b38#Provision 62]]
 
 ## Provision 28
 
@@ -263,10 +255,6 @@ Provided that the Governor of Meghalaya may, after the appointed day, authorise 
 (a) declare any expenditure incurred out of the Consolidated Fund of the Union territory of Manipur or of Tripura on any service in respect of any period prior to the appointed day during the financial year 1971-72 or in respect of any earlier financial year in excess of the amount granted for that service and for that year as disclosed in the reports referred to in sub-section (1) to have been duly authorised, and
 (b) provide for any action to be taken on any matter arising out of the said reports.
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 47
 
 47. Reports relating to the accounts of the autonomous State of Meghalaya.—(1) The reports of the Comptroller and Auditor-General of India relating to the accounts of the autonomous State of Meghalaya in respect of any period prior to the appointed day shall be submitted to the Governor of Meghalaya who shall cause them to be laid before the Legislative Assembly of the State of Meghalaya.
@@ -308,10 +296,6 @@ Explanation.—For the purposes of this section,—
 (2) All property and assets held by the autonomous State of Meghalya immediately before the appointed day, including the property and assets apportioned or to be apportioned to the share of the autonomous State of Mehgalya by virtue of section 58 of the Assam Reorganisation (Meghalaya) Act, 1969 (55 of 1969) shall, on and from that day, pass to the State of Meghalya.
 (3) Subject to the provisions of sub-sections (1) and (2) of this section and section 52, all rights, liabilities and obligations whether arising out of any contract or otherwise, which are, immediately before the appointed day, the rights, liabilities and obligations of the existing State of Assam and all property and assets held by the existing State of Assam immediately before the appointed day shall be apportioned between the State of Assam and the State of Meghalaya in accordance with the provisions contained in the Sixth Schedule.
 
-**Citation candidates**
-
-- [[Provisions/central/1969-the-assam-reorganisation-meghalaya-act-a4f34693dd-d452e5439b38#Provision 58]]
-
 ## Provision 52
 
 52. Assets and liabilities (including public debt) relating to the Mizo District.—(1) All property and assets within the Mizo District which are, immediately before the appointed day, vested in the existing State of Assam shall, as from that day, vest in the Union.
@@ -322,10 +306,6 @@ Provided that for the purposes of this sub-section the total public debt of the 
 (5) Nothing in this section shall apply to any amount which may be payable by the Union to the existing State of Assam in respect of the expenditure incurred by that State in connection with internal disturbances in the Mizo District.
 PART VII
 PROVISIONS AS TO CERTAIN CORPORATIONS
-
-**Citation candidates**
-
-- [[Provisions/central/1969-the-assam-reorganisation-meghalaya-act-a4f34693dd-d452e5439b38#Provision 58]]
 
 ## Provision 53
 
@@ -485,17 +465,9 @@ LEGAL AND MISCELLANEOUS PROVISIONS
 
 72. Amendment of Act 2 of 1934.—On and from the appointed day, in section 21A of the Reserve Bank of India Act, 1934, in sub-section (1), the brackets and words “(including the autonomous State of Meghalaya)” shall be omitted.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 21A]]
-
 ## Provision 73
 
 73. Amendment of Act 64 of 1950.—On and from the appointed day, in section 47A of the Road Transport Corporations Act, 1950, in the Explanation to sub-section (1), after clause (ii), the following clause shall be inserted, namely:— “(iii) in relation to the Assam State Road Transport Corporation, shall mean the Government of the State of Assam or of Meghalaya as formed under the North-Eastern Areas (Reorganisation) Act, 1971.”.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-road-transport-corporations-act-bfb36d3479-d4def4cf0b1b#Provision 47A]]
 
 ## Provision 74
 

@@ -42,10 +42,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) The territorial jurisdiction of Gati Shakti Vishwavidyalaya shall extend to the whole of India, as specified in the First Schedule to this Act.
 (3) The Gati Shakti Vishwavidyalaya shall be sponsored and funded by the Central Government in the Ministry of Railways.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 3]]
-
 ## Provision 3G
 
 3G. Establishment of Sammakka Sarakka Central Tribal University.—There shall be established a Tribal University, which shall be a body corporate, to be known as the Sammakka Sarakka Central Tribal University, having its territorial jurisdiction extending to the whole of the State of Telangana, as specified in the First Schedule to this Act, to provide avenues of higher education and research facilities primarily for the tribal population of India.

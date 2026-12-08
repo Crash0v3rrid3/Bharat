@@ -45,11 +45,6 @@ Explanation.–For the purpose of this clause, ““generation”“ means a pe
 CHAPTER II
 FOREST RIGHTS
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-provisions-of-the-panchayats-extension-to-the-scheduled-areas-act-7b84ab725e-b1e7e0b5518b#Provision 4]]
-- [[Provisions/central/2003-the-biological-diversity-act-ccdf7a573c-40231fbb0983#Provision 2]]
-
 ## Provision 3
 
 3. Forest rights of Forest dwelling Scheduled Tribes and other tradional forest dwellers.–(1) For the purposes of this Act, the following rights, which secure individual or community tenure or both, shall be the forest rights of forest dwelling Scheduled Tribes and other traditional forest dwellers on all forest lands, namely:–

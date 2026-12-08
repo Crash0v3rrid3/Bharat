@@ -565,10 +565,6 @@ CHAPTER VI University funds and accounts
 (1) its income from fees, endowments, grants, donations and gifts, if any;
 (2) any contribution or grant made by the Central Government or any State Government or the University Grants Commis-sion established under section 4 of the University Grants Commission Act, 1956, or any like authority or any local of. authority or the Indian Council of Agricultural Research, and other receipts.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 46
 
 46. Other funds.(cid:9).—The University may have such other funds as may be prescribed by Statutes.

@@ -18,10 +18,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) It shall be deemed to have come into force on the 30th day of June, 2021.
 (4) It shall cease to have effect on the expiry of one year from the date on which this Act receives the assent of the President except as respects things done or omitted to be done before such cesser of operation of this Act, and section 6 of the General Clauses Act, 1897, shall apply upon such cesser of operation of this Act as if it had then been repealed by a Central Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-
 ## Provision 2
 
 2. Definitions.—(1) In this Act, unless the context otherwise requires,—

@@ -167,10 +167,6 @@ Provided further that the Commission may also pass directions under Section 129 
 PART-IV
 NORMS OF OPERATION
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 70]]
-
 ## Provision 15
 
 15. Charges for Auxiliary Energy Consumption in the Sub – Station The charges for auxiliary energy consumption in the Sub Stations for the purpose of air – conditioning, lighting, technical consumption etc shall be borne by the transmission licensee as part of normative operation and maintenance expenses.

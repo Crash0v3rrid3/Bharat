@@ -36,18 +36,10 @@ Provided that in the case of such arrears—
 (i) it shall not be necessary to issue a bill as contemplated by section 3; and
 (ii) any penalty chargeable for the non-payment of such arrears on the date by such dues were to be paid, in accordance with which rules or practice as hitherto prevailing, shall be de erned to be penalty duly prescribed under sub -section (2) of section 3: 70 HARYANA GOVT GAi. (EXTRA.), OCTOBER 27, 1970 `1 • (1CARTIKA 5, 1891 SAICA) • Provided further that the notice of demand for such arrears of dues and such penalty as contemplated by section 4, or as the case may be, a certificate aa required by sub -section ( ) of section 6 may be issued after the commencement of this Act.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 9
 
 9. sion er.iod n.—Notwithstanding anything in the Limitation Act, 1963, or any other Exte law, for the:time being in force, the period of limitation in respect of any suit filed or that may be filed by or on behalf of the Board—
 (a) by virtue of sub -section (1) of section 60 and section 60A of the Electricity (Supply) Act, 1948 (Central Act 54 of 1948), for the " recovery of any dues which have accrued before the date of the „ first constitution of the Board shall be, and shall always be deemed to have been, six years from the date of the first constitution of the Board;
 (b) for the recovery of any amount accruing after the date of first constitution of the Board, shall be, and shall always be deemed to have been, six years from the time from which the period of limi-tation began or would begin to run under the said Act against a like suit by a private person.
 SARUP CHAND GOYAL, Secretary to Government, Haryana, L egislative Department. ,18839 LR,11)—Govt. Press, Chd.
-
-**Citation candidates**
-
-- [[Statutes/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d]]
 

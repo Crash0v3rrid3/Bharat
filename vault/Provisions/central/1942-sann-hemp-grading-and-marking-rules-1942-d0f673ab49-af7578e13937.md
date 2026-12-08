@@ -11,17 +11,35 @@ Original: [[Statutes/central/1942-sann-hemp-grading-and-marking-rules-1942-d0f67
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and application.-
+(1) These Rules may be called the Sann Hemp Grading and Marking Rules, 1942.
+(2) They shall apply to Sann Hemp (Crotalaria Juncea) of specified trade descriptions grown in India as set out in the annexed Schedule.
+
 ## Provision 2
 
 2. Grade designation. – Grade designation to indicate the characteristics and quality of Sann Hemp of specified trade descriptions grown in India are set out in column I of the annexed Schedules.
+
+## Provision 3
+
 3. Definition of quality.- The definition of quality indicated by the grade designations is specified in columns 2 to 4 ( or 5 as the case may be) of the relevant Schedules.
+
+## Provision 4
+
 4. Grade designation mark.- The designation mark to be applied to each bale shall consist of a label bearing the design set out in Schedule-I specifying the grade designation.
+
+## Provision 5
+
 5. Method of marking.- The mark shall only be applied to Sann Hemp in full pressed bales. The grade designation mark label shall be securely attached to each bale in manner approved by the Agricultural Marketing Adviser. In addition to the grade designation mark the following particulars shall be clearly marked on the label:-
 (a) Serial number
 (b) Trade description
 (c) Year of harvest
 (d) Date of pressing
 Provided that an authorised packer may stamp a private trade mark on the grade designation mark label before the grade designation mark or separately insert the same on the bale, if such trade mark represents the same* description, quality and grade of Sann Hemp as that indicated by the Agmark label, and is duly certified by the Agricultural Marketing Adviser to that effect.
+
+## Provision 6
+
 6. Method of packing.- Sann Hemp shall be packed in bales of customary weight of 180 Kg. in an approved manner.
 7. In addition to the conditions specified in Rules 4 of the General Grading and Marking Rules, 1937, the conditions set out in Schedule X shall be the conditions of every Certificate of Authorisation issued for the purposes of these Rules Note: *For example the trade marks applied to the bales packed under Agmark grade I shall not contain any word like “Fine” or “Super Fine” or those on Benares 3 anything like Kesho 2 or Gopalpore 3.
 SCHEDULE –I (See Rule 4) Grade designation mark for bales of Sann Hemp

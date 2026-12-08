@@ -22,10 +22,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) "State" means the new State of Rajasthan as formed by section 10 of the States Reorganisation Act, 1956 (Central Act 37 of 1956.)
 (2) The provisions of the Rajasthan General Clauses Act, 1955 (Rajasthan Act 8 of 1955) in force in the pre-reorganisation State of Rajasthan shall as far as may be, apply mutatis mutandis to this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 3
 
 3. Establishment of the State Contingency Fund, the custody thereof and withdrawals therefrom,—(1) With effect from the appointed day there shall be established for the State a Contingency Fund in the nature of an imprest entitled the Contingency Fund of the State of Rajasthan, into which shall be paid from and out of the Consolidated Fund of that State a sum of Five hundred crores of rupees

@@ -131,10 +131,6 @@ CHAPTER II
 ESTABLISHMENT AND CONTROL
 3. Appointment of Excise Commissioner The Government may, by notification, appoint an officer as Excise Commissioner who, subject to the control and orders of the Government in this behalf, shall be the chief controlling authority in all matters connected with the administration of this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 4
 
 4. Powers and functions of Excise Commissioner The powers and functions of the Excise Commissioner shall be—
@@ -267,10 +263,6 @@ Explanation: For the purpose of this section, the expression "grievous hurt" sha
 39. Penalty for consumption of liquor in chemist s shop
 (1) If a chemist, druggist, apothecary or keeper of a dispensary, allows any liquor which has not been bonafidely medicated for medicinal purposes to be consumed on his business premises by any person, he shall be punishable with fine which may extend to five thousand rupees.
 (2) If a person consumes any such liquor on such premises, he shall be punishable with fine which may extend to two thousand rupees.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 40
 

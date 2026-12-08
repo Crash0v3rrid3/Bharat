@@ -47,13 +47,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (n) “Special Court” means a Court of Session designated as a Special Court under sub-section (1) of section 43 of the Prevention of Money-laundering Act, 2002 (15 of 2003).
 (2) The words and expressions used and not defined in this Act but defined in the Prevention of Money-laundering Act, 2002 (15 of 2003) shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prohibition-of-benami-property-transactions-act-5505d309d0-4dab8262bab7#Provision 2]]
-- [[Provisions/central/2003-the-prevention-of-money-laundering-act-cb3a1ee90b-3972436c55c3#Provision 43]]
-- [[Provisions/central/2003-the-prevention-of-money-laundering-act-cb3a1ee90b-3972436c55c3#Provision 49]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Application of Act.—The provisions of this Act shall apply to any individual who is, or becomes, a fugitive economic offender on or after the date of coming into force of this Act.
@@ -149,11 +142,6 @@ Provided that the period of twenty-four hours shall exclude the time necessary f
 (b) his electronic mail address submitted in connection with an application for enrolment under section 3 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016); or
 (c) any other electronic account as may be prescribed, belonging to the individual which is accessed by him over the internet, subject to the satisfaction of the Special Court that such account has been recently accessed by the individual and constitutes a reasonable method for communication of the notice to the individual.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 139A]]
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 3]]
-
 ## Provision 11
 
 11. Procedure for hearing application.—(1) Where any individual to whom notice has been issued under sub-section (1) of section 10 appears in person at the place and time specified in the notice, the Special Court may terminate the proceedings under this Act.
@@ -191,10 +179,6 @@ Provided that the period of twenty-four hours shall exclude the time necessary f
 Explanation.—For the purposes of this section, the expressions—
 (a) “company” means any body corporate and includes a firm, or other association of persons; and
 (b) “limited liability partnership” shall have the same meaning as assigned to it in clause (n) of sub-section (1) of section 2 of the Limited Liability Partnership Act, 2008 (6 of 2009).
-
-**Citation candidates**
-
-- [[Statutes/central/2009-the-limited-liability-partnership-act-c25e39b9e1-caee71887d5a]]
 
 ## Provision 15
 
@@ -269,11 +253,4 @@ Provided that no order shall be made under this section after the expiry of five
 26. Repeal and saving.—(1) The Fugitive Economic Offenders Ordinance, 2018 (Ord. 1 of 2018), is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance, shall be deemed to have been done or taken under this Act.
 THE SCHEDULE See section 2(l) and (m) Section Description of offence I. Offences under the Indian Penal Code, 1860 (45 of 1860) 120B read with Punishment of criminal conspiracy. any offence in this Schedule 255 Counterfeiting Government stamp. 257 Making or selling instrument for counterfeiting Government stamp. 258 Sale of counterfeit Government stamp. 259 Having possession of counterfeit Government stamp. 260 Using as genuine a Government stamp known to be counterfeit. 417 Punishment for cheating. 418 Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect. 420 Cheating and dishonestly inducing delivery of property. 421 Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors. 422 Dishonestly or fraudulently preventing debt being available for creditors. 423 Dishonest or fraudulent execution of deed of transfer containing false statement of consideration. 424 Dishonest or fraudulent removal or concealment of property. 467 Forgery of valuable security, will, etc. 471 Using as genuine a forged document or electronic record. 472 Making or possessing counterfeit seal, etc., with intent to commit forgery punishable under section 467. 473 Making or possessing counterfeit seal, etc., intent to commit forgery punishable otherwise. 475 Counterfeiting device or mark used for authenticating documents described in section 467, or possessing counterfeit marked material. 476 Counterfeiting device or mark used for authenticating documents other than those described in section 467, or possessing counterfeit marked material. 481 Using a false property mark. 482 Punishment for using a false property mark. 483 Counterfeiting a property mark used by another. 484 Counterfeiting a mark used by a public servant. 485 Making or possession of any instrument for counterfeiting a property mark. 486 Selling goods marked with a counterfeit property mark. 487 Making a false mark upon any receptacle containing goods. 488 Punishment for making use of any such false mark. Section Description of offence 489A Counterfeiting currency notes or bank notes. 489B Using as genuine, forged or counterfeit currency notes or bank notes. II. Offences under the Negotiable Instruments Act, 1881 (26 of 1881) 138 Dishonour of cheque for insufficiency, etc., of funds in the account. III. Offences under the Reserve Bank of India Act, 1934 (2 of 1934) 58B Penalties. IV. Offences under the Central Excise Act, 1944 (1 of 1944) Section 9 Offences and Penalties. V. Offences under the Customs Act, 1962 (52 of 1962) 135 Evasion of duty or prohibitions. VI. Offences under the Prohibition of Benami Property Transactions Act, 1988 (45 of 1988) 3 Prohibition of benami transactions. VII. Offences under the Prevention of Corruption Act, 1988 (49 of 1988) 7 Public servant taking gratification other than legal remuneration in respect of an official act. 8 Taking gratification in order, by corrupt or illegal means, to influence public servant. 9 Taking gratification for exercise of personal influence with public servant. 10 Punishment for abetment by public servant of offences defined in section 8 or section 9 of the Prevention of Corruption Act, 1988. 13 Criminal misconduct by a public servant. VIII. Offences under the Securities and Exchange Board of India Act, 1992 (15 of 1992) 12A read with Prohibition of manipulative and deceptive devices, insider trading and substantial section 24 acquisition of securities or control. 24 Offences for contravention of the provisions of the Act. IX. Offences under the Prevention of Money-laundering Act, 2002 (15 of 2003) 3 Offence of money-laundering. 4 Punishment for money-laundering. X. Offences under the Limited Liability Partnership Act, 2008 (6 of 2009) Sub-section (2) of Carrying on business with intent or purpose to defraud creditors of the Limited section 30 Liability Partnership or any other person or for any other fraudulent purpose. XI. Offences under the Foreign Contribution (Regulation) Act, 2010 (42 of 2010) 34 Penalty for article or currency or security obtained in contravention of section 10. 35 Punishment for contravention of any provision of the Act. Section Description of offence XII. Offences under the Companies Act, 2013 (18 of 2013) Sub-section (4) of Offer or invitation for subscription of securities on private placement. section 42 of the Companies Act, 2013 read with section 24 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) 74 Repayment of deposits, etc., accepted before commencement of the Companies Act, 2013. 76A Punishment for contravention of section 73 or section 76 of the Companies Act, 2013. Second proviso to Carrying on business of a company for a fraudulent or unlawful purpose. sub-section (4) of section 206 Clause (b) of Conducting the business of a company with intent to defraud its creditors, section 213 members or any other persons or otherwise for a fraudulent or unlawful purpose, or in a manner oppressive to any of its members or that the company was formed for any fraudulent or unlawful purpose. 447 Punishment for fraud. 452 Punishment for wrongful withholding of property. XIII. Offences under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 (22 of 2015) 51 Punishment for wilful attempt to evade tax. XIV. Offences under the Insolvency and Bankruptcy Code, 2016 (31 of 2016) 69 Punishment for transactions defrauding creditors. XV. Offences under the Central Goods and Services Tax Act, 2017 (12 of 2017) Sub-section (5) of Punishment for certain offences. section 132
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 9]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 24]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 42]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 

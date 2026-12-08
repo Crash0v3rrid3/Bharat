@@ -44,29 +44,6 @@ Provided that for the purpose of determining the amount of urban land tax under 
 CHAPTER II
 URBAN LAND TAX AUTHORITIES
 
-## Provision 11
-
-11. Procedure in case where no return is filed.—(1) Where the owner of urban land has failed to furnish the return under section 7, and the Assistant Commissioner has obtained the necessary information under section 9 he shall serve a notice on the owner in respect of each urban land specifying therein-
-(a) the extent of the urban land,
-(b) the amount which, in the opinion of the Assistant Commissioner, is the correct market value of the urban land, and direct him either to attend in person at his office on a date to be specified in the notice or to produce or cause to be produced on that date any evidence on which the owner may rely.
-(2) After hearing such evidence, as the owner may produce and such other evidence as the Assistant Commissioner may require on any specified points, the Assistant Commissioner shall, by order in writing determine the market value of the urban land and the amount of urban land tax payable in respect of such urban land.
-(3) Where the owner has failed to attend or to produce evidence in pursuance of the notice under sub-section (1), the Assistant Commissioner shall, on the basis of the information obtained by him under section 9, by order in writing determine the market value of the urban land and the amount of the urban land tax payable in respect of such urban land.
-
-## Provision 12
-
-12. Copy of order to be sent to the assessee, Commissio ner and Urban Land Tax Officer.—A copy of the order passed under section 10 or 11 shall be served on the owner in such manner as may be prescribed and a copy of the said order shall also be sent to the Commissioner and the Urban Land Tax Officer concerned. Market value 13. The market value determined under this to remain in Act with reference to any specified date shall force for remain in force for such period as the Government specified period may, from time to time, specify in this behalf and such period shall commence from such specified date. Notice of 14.(1) After the determination of the market demand. value and of the amount of the urban land tax under section 10 or 11, the Urban Land Tax Officer shall cause a notice of demand to be served on the assessee. Such notice shall specify the amount of the urban land tax payable by the assessee and shall contain such other particulars as may be prescribed. The present section was substituted by section 8 of the Tamil Nadu Urban Land Tax (Amendment) Act, 1975 (Tamil Nadu Act 49 of 1975) The original section 13 read as follows: -“13. Duration of urban land tax determined under section 10 or 11, (1) The amount of urban land tax determined under section 10 or 11, with the modification, if any, made in any appeal under section 20, shall remain in force, -
-(a) for a period of ten years from the 1st day of July of the fasli year in which the urban land tax is so determined, or
-(b) for a further period not exceeding ten years as the Government may direct.
-(2) After the expiration of the period of ten years referred to in clause (a) of sub-section (1), the Government may, and after the expiration of the further period referred to in clause (b) of sub-section (1), the Government shall, direct revision of the urban land tax.
-(3) All the provisions of this Act shall, as far as may be, apply to the determination of the urban land tax in pursuance of a direction under sub-section (2) as they apply to the determination of urban land tax for the first time after the date of the commencement of this Act.
-(4) For the purposes of revision of the urban land tax under sub-sections (2) and (3) -
-(a) the reference in section 6 of “the date of the commencement of this Act” shall be construed as a reference to the 1st day of July of the fasli year in which the direction under the said sub-section (2) is issued: and
-(b) the period of one month referred to in section 7 shall be computed from the date on which such direction is issued.” In the said section 13, for the heading “Duration of urban land tax determined under section 10 or 11. –” the heading “Market value to remain in force for ten years. –” was substituted by section 9 (i) of the Tamil Nadu Urban Land Tax (Amendment) Act, 1971, (Tamil Nadu Act 30 of 1971) For sub-section (1) of the said section 13, the following sub-section was substituted by section 9 (ii) of the Tamil Nadu Urban Land Tax (Amendment) Act, 1971 (Tamil Nadu Act 30 of 1971): -“(1) The market value determined finally under this Act shall remain in force -
-(a) for a period of ten years from the date of the commencement of this Act, or
-(b) for a further period not exceeding ten years as the Government may direct.” In sub-section (2), for the words “direct revision of the Urban Land Tax”, the words “direct revision of market value” was substituted by section 9 (iii) of the Tamil Nadu Urban Land Tax (Amendment) Act, 1971 (Tamil Nadu Act 30 of 1971). For sub-section(3), the following sub-section was substituted by section 9 (iv) of the Tamil Nadu Urban Land Tax (Amendment) Act, 1971 (Tamil Nadu Act 30 of 1971): -“(3) All the provisions of this Act shall, as far as may be, apply to the determination of the market value in pursuance of a direction under sub-section (2) as they apply to the determination of the market value for the first time after the date of the commencement of this Act.” In sub-section (4), for the words “revision of the Urban Land Tax”, the words “ revision of the market value” were substituted by section 9 (v) of the Tamil Nadu Urban Land Tax (Amendment) Act, 1971 (Tamil Nadu Act 30 of 1971).
-(2) The notice referred to in sub-section (1) shall call upon the assessee to pay within a period of fifteen days from the date of service of the notice the urban land tax specified in the notice.
-(3) Where the urban land tax payable by assessee is not paid before the expiry of the period specified in the notice, the urban land tax shall be recovered from the assessee as arrears of land revenue. e notice 15. In respect of the urban land tax payable nd for for every fasli year or part thereof there shall be a separate notice of demand, containing the particulars mentioned in section 14, and it shall be served on the assessee. land tax 16. If the Assistant Commissioner has reason g to believe that for any reason any urban land has escaped assessment or has been wrongly or incorrectly assessed for any fasli year, he may, within such period and after following such procedure as may be prescribed, proceed to assess or re-assess such urban land and the provisions of this Act shall, as far as may be, apply to such assessment or re-assessment. land tax 17. The urban land tax shall st notwithstanding anything contained in any other law for the time being in force made by the Legislature of the State, or any custom, usage or contract or decree or order of a court or other authority but subject to any tax or other amount due to the Central Government under any law in force be a first charge upon the urban land and upon the immovable property, on such urban land and belonging to the person liable to pay such tax.
-
 ## Provision 18
 
 18. Recovery from occupier of urban land in certain cases.—(1) Where the owner of any urban land is himself not the occupier thereof and is in default of payment of the urban land tax, such tax may be recovered from the occupier of such urban land in the manner prescribed.
@@ -212,10 +189,6 @@ Provided that no such rectification which has the effect of enhancing an assessm
 34. Power to call for information.—Where, for the purposes of determining the urban land tax payable by any person, it appears necessary for any authority or officer referred to in section 3 to obtain any statement or information from any person, it or he may serve a notice requiring such person on or before a date to be therein specified, to furnish a statement or information on the points specified in the notice and that person shall, notwithstanding anything in any law to the contrary, be bound to furnish such statement or information to such authority or officer:
 Provided that no legal practitioner shall be bound to furnish any statement or information under this section based on any professional communication made to him otherwise than as permitted by section 126 of the Indian Evidence Act, 1872 (Central Act I of 1872)
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 126]]
-
 ## Provision 35
 
 35. Service of notice.—(1) A notice under this Act may be served on the person therein named, either by post, or, as if it were summons issued by a court under the Code of Civil Procedure, 1908 (Central Act V of 1908).
@@ -327,8 +300,6 @@ BE it enacted by the Legislature of the State of Tamil Nadu in the Thirty –sev
 ## Provision 10
 
 10. Amendment of section 37, Tamil Nadu Act 12 of 1966. – In section 37 of the principal Act, for the words “the Commissioner”, the words “the Director” shall be substituted.
-11. Amendment of section 39, Tamil Nadu Act 12 of 1966.- In section 39 of the principal Act for the words “the Commissioner”, the words “the Director” shall be substituted. TAMIL NADU GOVERNMENT GAZETTE EXTRAORDINARY 331
-12. Amendment of section 40, Tamil Nadu Act 12 of 1966.- In Section 40 of the principal Act, for the words “the Commissioner”, the words “the Director” shall be substituted.
 
 ## Provision 13
 

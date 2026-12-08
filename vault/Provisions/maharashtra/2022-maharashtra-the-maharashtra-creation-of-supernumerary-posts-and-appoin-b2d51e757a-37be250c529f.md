@@ -11,10 +11,6 @@ Original: [[Statutes/maharashtra/2022-maharashtra-the-maharashtra-creation-of-su
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title.— This Act may be called the Maharashtra Creation of Supernumerary Posts and Appointment of Selected Candidates Act, 2022.
-
 ## Provision 2
 
 2. Definitions.— In this Act, unless the context otherwise requires,—

@@ -261,7 +261,3 @@ Provided that notwithstanding anything contained in the Industrial Disputes Act,
 Provided further that where the Science and Engineering Research Board has established a provident fund, superannuation, welfare or other fund for the benefit of officers and other employees employed in the Science and Engineering Research Board, the monies relatable to the officers and other employees whose services have been transferred by or under this Act to the Foundation shall, out of the monies standing, on the dissolution of the Science and Engineering Research Board, to the credit of such provident fund, superannuation, welfare or other fund, stand transferred to, and vest in, the Foundation, and such monies which stand so transferred shall be dealt with by the said Foundation, in such manner as may be prescribed.
 (4) The mention of the particular matters referred to in sub-section (3) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

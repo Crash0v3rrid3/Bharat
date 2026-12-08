@@ -40,10 +40,6 @@ CHAPTER II
 THE NATIONAL TRUST FOR WELFARE OF PERSONS WITH AUTISM, CEREBRAL PALSY, MENTAL
 RETARDATION AND MULTIPLE DISABILITY
 
-**Citation candidates**
-
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 3
 
 3. Constitution of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disability, etc.—(1) With effect from such date as the Central Government may, by notification, appoint there shall be constituted, for the purposes of this Act, a body by the name of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities, which shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract, and shall, by the said name, sue or be sued.
@@ -145,10 +141,6 @@ Explanation.—For the purposes of this sub-section, the expression,—
 CHAPTER V
 PROCEDURE FOR REGISTRATION
 
-**Citation candidates**
-
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
-
 ## Provision 12
 
 12. Procedure for registration.—(1) Any association of persons with disability, or any association of parents of persons with disability or a voluntary organisation whose main object is promotion of welfare of persons with disability may make an application for registration to the Board.
@@ -168,10 +160,6 @@ LOCAL LEVEL COMMITTEES
 (c) a person with disability as defined in clause (t) of section 2 of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 (1 of1996).
 (3) A local level committee shall continue to work for a period of three years from the date of its constitution or till such time it is reconstituted by the Board.
 (4) A local level committee shall meet at least once in every three months or at such interval as may be necessary.
-
-**Citation candidates**
-
-- [[Statutes/chhattisgarh/1996-chhattisgarh-the-persons-with-disabilities-equal-opportunities-protect-aad2e533c3-429e9aa32fdc]]
 
 ## Provision 14
 

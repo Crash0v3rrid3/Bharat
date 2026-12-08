@@ -140,10 +140,6 @@ Provided that for such existing products, the Appointed Actuary shall certify th
 (e) An Insurance Web Aggregator shall not offer any rebate or discount or any other inducement to the prospect which will be a violation of Section 41 of the Insurance Act, 1938.
 CHAPTER VIII Conduct of business of Insurance Web Aggregators
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 41]]
-
 ## Provision 31
 
 31. Duties and Functions of Insurance Web Aggregator – The duties and functions of Insurance Web Aggregators are given in Form P (Duties and Functions of Insurance Web Aggregator) of Schedule IV of these regulations.
@@ -236,8 +232,4 @@ SCHEDULE – AA (See Regulation 8A) Undertaking from an insurance intermediary t
 6. majority of the directors on the Board are resident Indian citizens;
 7. majority of Key management persons are resident Indian citizens. Signature of the PO/ CEO/ Managing Director
 9. Inserted by the IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2019 notified on 30th October, 2019.
-
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 

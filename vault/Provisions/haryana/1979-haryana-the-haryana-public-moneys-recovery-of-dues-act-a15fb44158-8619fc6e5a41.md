@@ -42,7 +42,3 @@ URBAN ESTATES DEPARTMENT Notification The 8th October. 2008 NO. LAC (G) NTLA•2
 HARYANA GOVERNMENT
 INDUSTRIES AND COMMERCE DEPARTMENT Notification The 8th October, 2008 No. 49/95/08-1-1B-1.—Inexercise of powers conferred by clause (b) of Section 2 of the Haryana Public Moneys (Recovery of Dues) Act, 1979 (24 of 1979) the Governor of Haryana hereby specifies theHaryana State Industrial and lnfrastructural Development Corporation to be a Corporation for the purpose of the said clause. Y.S.MALIK, Commissioner and Secretary to Government Haryana, Industries and Commerce Department.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

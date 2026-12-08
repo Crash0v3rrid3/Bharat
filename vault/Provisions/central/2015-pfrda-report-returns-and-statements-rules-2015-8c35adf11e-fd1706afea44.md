@@ -11,6 +11,18 @@ Original: [[Statutes/central/2015-pfrda-report-returns-and-statements-rules-2015
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Definitions.-(1)ÑIn these rules, unless the context otherwise requires,-
+(a) "Act" means the Pension Fund Regulatory and Development Authority Act, 2013;
+(b) “Appendix" means Appendix annexed to these rules;
+(c) “annual report” means the report prepared by the authority under rule 9:
+(d) “financial agency” or “financial agencies” means the Reserve Bank of India established under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934), the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) and the Insurance Regulatory and Development Authority established under section 3 of the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999).
+(e) “Financial Year” means the period beginning from the 1st day of April each year to 31st day of March of the succeeding year;
+(f) “other agencies” means the national and international agencies such as the International Monetary Fund (IMF), the World Bank, the Asian Development Bank (ADB) and Industry Associations such as Federation of Indian Chamber of Commerce and Industry (FICCI), Associated Chambers of Commerce of India (ASSOCHAM), Confederation of Indian Industries (CII), etc; and
+(g) “section” means a section of the Act.
+(2) All other words and expressions used in these rules but not defined and defined in the Act shall have the same meanings respectively assigned to them in the Act.
+
 ## Provision 3
 
 3. Furnishing of quarterly returns and statements.:–The Authority shall furnish quarterly, to the Central Government, returns and statements on the matters specified in Appendix-I.

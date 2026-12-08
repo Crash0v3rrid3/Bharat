@@ -39,14 +39,6 @@ PART II
 QUALIFICATIONS AND DISQUALIFICATIONS
 CHAPTER I.—Qualifications for Membership of Parliament
 
-**Citation candidates**
-
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 25]]
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 13A]]
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 13AA]]
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 27]]
-
 ## Provision 3
 
 3. Qualification for membership of the Council of States.—A person shall not be qualified to be chosen as a representative of any State *** or Union territory in the Council of States unless he is an elector for a Parliamentary constituency in India.
@@ -205,10 +197,6 @@ Provided that where a general election is held otherwise than on the dissolution
 (2) For the said purpose, the Governor or Administrator, as the case may be, *** shall, by one or more notifications published in the Official Gazette of the State on such date or dates as may be recommended by the Election Commission, call upon all Assembly constituencies in the State to elect members in accordance with the provisions of this Act and of the rules and order made thereunder:
 Provided that where a general election is held otherwise than on the dissolution of the existing Legislative Assembly, no such notification shall be issued at any time earlier than six months prior to the date on which the duration of that Assembly would expire under the provisions of clause (1) of article 172 *** or under the provisions of section 5 of the Government of Union Territories Act, 1963 (20 of 1963), as the case may be.
 
-**Citation candidates**
-
-- [[Statutes/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc]]
-
 ## Provision 15A
 
 15A. Notification for certain elections to Legislative Councils.—For the purpose of constituting the Legislative Council of the State of Madhya Pradesh under the State Reorganisation Act, 1956 (37 of 1956) and constituting the Legislative Council of the State of Andhra Pradesh under the Andhra Pradesh Legislative Council Act, 2005 (1 of 2006), and constituting the Legislative Council of the State of Tamil Nadu under the Tamil Nadu Legislative Council Act, 2010 (16 of 2010) and constituting the Legislative Council of the State of Telangana under the Andhra Pradesh Reorganisation Act, 2014 (6 of 2014) the Governor of each of the aforesaid States shall by one or more notifications published in the Official Gazette of the State on such date or dates as may be recommended by the Election Commission, call upon the members of the Legislative Assembly of the State and all the Council constituencies to elect members in accordance with the provisions of this Act and of the rules and orders made thereunder.
@@ -328,10 +316,6 @@ Explanation.—For the purposes of this section and section 29C,—
 (c) “contribution” has the meaning assigned to it under section 293A, of the Companies Act, 1956 (1 of 1956) and includes any donation or subscription offered by any person to a political party; and
 (d) “person” has the meaning assigned to it under clause (31) of section 2 of the Income-tax Act, 1961 (43 of 1961), but does not include Government company, local authority and every artificial juridical person wholly or partially funded by the Government.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 29C
 
 29C. Declaration of donation received by the political parties.—(1) The treasurer of a political party or any other person authorised by the political party in this behalf shall, in each financial year, prepare a report in respect of the following namely:—
@@ -345,11 +329,6 @@ Explanation.––For the purposes of this sub-section, “electoral bond” mea
 PART V
 CONDUCT OF ELECTIONS
 CHAPTER I.—Nomination of Candidates
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 31]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 139]]
 
 ## Provision 30
 
@@ -436,10 +415,6 @@ Provided that in case an objection is raised by the returning officer or is made
 (6) The returning officer shall endorse on each nomination paper his decision accepting or rejecting the same and, if the nomination paper is rejected, shall record in writing a brief statement of his reasons for such rejection.
 (7) For the purposes of this section, a certified copy of an entry in the electoral roll for the time being in force of a constituency shall be conclusive evidence of the fact that the person referred to in that entry is an elector for that constituency, unless it is proved that he is subject to a disqualification mentioned in section 16 of the Representation of the People Act, 1950 (43 of 1950).
 (8) Immediately after all the nomination papers have been scrutinised and decisions accepting or rejecting the same have been recorded, the returning officer shall prepare a list of validly nominated candidates, that is to say, candidates whose nominations have been found valid, and affix it to his notice board.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
 
 ## Provision 37
 
@@ -605,10 +580,6 @@ Provided that the votes at every election to fill a seat or seats in the Council
 (c) any person belonging to a class of persons notified by the Election Commission in consultation with the Government to give his vote by postal ballot, and not in any other manner, at an election in a constituency where a poll is taken subject to the fulfilment of such requirements as may be specified in those rules;
 (d) any person subjected to preventive detention under any law for the time being in force to give his vote by postal ballot, and not in any other manner, at an election in a constituency where a poll is taken, subject to the fulfilment of such requirements as may be specified in those rules.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
-
 ## Provision 61
 
 61. Special procedure for preventing personation of electors.—With a view to preventing personation of electors provision may be made by rules made under this Act:—
@@ -634,10 +605,6 @@ Provided further that by reason of the prohibition to vote under this sub-sectio
 63. Method of voting. Omitted by the Representation of the People (Amendment) Act, 1961 (40 of 1961), s. 14 (w.e.f. 20-9-1961).
 CHAPTER V.
 COUNTING OF VOTES
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
 
 ## Provision 64
 
@@ -736,11 +703,6 @@ Explanation.—For the purposes of this section,—
 (v) “dependant children” means sons and daughters who have no separate means of earning and are wholly dependant on the elected candidate referred to in sub-section (1) for their livelihood.
 CHAPTER VIII.
 ELECTION EXPENSES
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1976-the-regional-rural-banks-act-f1142c329d-1c334814f663#Provision 3]]
 
 ## Provision 76
 
@@ -1271,10 +1233,6 @@ TO DISQUALIFICATIONS OF MEMBERS
 (2) The Commission shall also have the power to require any person, subject to any privilege which may be claimed by that person under any law for the time being in force, to furnish information on such points or matters as in the opinion of the Commission may be useful for, or relevant to, the subject-matter of the inquiry.
 (3) The Commission shall be deemed to be a civil court and when any such offence, as is described in section 175, section 178, section 179, section 180 or section 228 of the Indian Penal Code (45 of 1860), is committed in the view or presence of the Commission, the Commission may after recording the facts constituting the offence and the statement of the accused as provided for in the Code of Criminal Procedure, 1898 (5 of 1898), forward the case to a magistrate having jurisdiction to try the same and the magistrate to whom any such case is forwarded shall proceed to hear the complaint against the accused as if the case had been forwarded to him under section 482 of the Code of Criminal Procedure, 1898 (5 of 1898).
 (4) Any proceeding before the Commission shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code (45 of 1860).
-
-**Citation candidates**
-
-- [[Provisions/central/1963-the-government-of-union-territories-act-debd4644a6-bcd8a29bb1dc#Provision 14]]
 
 ## Provision 146A
 

@@ -228,10 +228,6 @@ CHAPTER IV Miscellaneous
 (3) The Assessors and the Surveyors shall be paid such allowances in such manner as may be prescribed.
 (4) An Assessor or a Surveyor shall perform his functions and discharge his duties in such manner as may be prescribed.
 
-**Citation candidates**
-
-- [[Statutes/west-bengal/1954-west-bengal-the-west-bengal-estates-acquisition-act-cdb84b9db0-7e12dd0fa76e]]
-
 ## Provision 27
 
 27. Report of Assessor or Surveyor.—The facts in regard to any of the matters referred to in sub-section (1) of section 26 ascertained by an Assessor or Surveyor in a proceeding or trial, shall be evidence in, and shall form part of the record of, such proceeding or trial:

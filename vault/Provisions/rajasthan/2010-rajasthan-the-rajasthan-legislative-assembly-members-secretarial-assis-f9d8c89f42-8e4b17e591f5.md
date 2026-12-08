@@ -11,6 +11,11 @@ Original: [[Statutes/rajasthan/2010-rajasthan-the-rajasthan-legislative-assembly
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) These rules may be called the Rajasthan Legislative Assembly Members (Secretarial Assistance) Rules, 2010.
+(2) They shall be deemed to have come into force on and from the 1st day of April, 2010.
+
 ## Provision 2
 
 2. Definitions.– In these rules, unless the subject or context otherwise requires,-

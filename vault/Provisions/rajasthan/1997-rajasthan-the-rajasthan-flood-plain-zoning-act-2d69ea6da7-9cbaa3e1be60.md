@@ -106,10 +106,6 @@ MISCELLANEOUS 25 Preventing Flood Zoning Authority from doing an act to be an of
 30. Power to make rules:
 1. The State Government may, by notification in the Official Gazette make rules to carry out the purposes of this Act.
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 2
 
 2. In particular and without prejudice to the generality of the foregoing provisions, such rules may provided for – a. The manner in which charts and records shall be maintained; b. The form and manner in which application under section 20 shall be made and the manner in which such application shall be disposed of; Any other matter which has to be, or may be, prescribed.

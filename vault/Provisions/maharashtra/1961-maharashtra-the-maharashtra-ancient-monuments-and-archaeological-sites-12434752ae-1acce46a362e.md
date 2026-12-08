@@ -194,10 +194,6 @@ ARCHAEOLOGICAL EXCAVATIONS
 
 23. Excavations in protected areas.— Subject to the provisions of section 24 of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (24 of 1958), an archaeological officer or any person holding a licence granted in this behalf under this Act (hereinafter referred to as “the licensee”) may, after giving notice in writing to the Collector and the owner, enter upon and make excavations in any protected area.
 
-**Citation candidates**
-
-- [[Statutes/central/1958-the-ancient-monuments-and-archaeological-sites-and-remains-act-e344d1c73a-fad433d77b5a]]
-
 ## Provision 24
 
 24. Compulsory purchase of antiquities, etc., discovered during excavation operation.—

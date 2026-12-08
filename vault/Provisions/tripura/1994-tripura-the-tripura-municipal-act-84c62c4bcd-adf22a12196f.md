@@ -395,18 +395,10 @@ Provided that there shall be a preliminary publication of such electoral roll af
 Explanation I- The expression "qualifying date" shall mean such date as the State Government may by notification specify for the purposes of This Act.
 Explanation IZ- The expression "ordinarily resident" shall have the same meaning as assigned to it in section 20 of the Representation of the people Act, 1950.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 20]]
-
 ## Provision 53
 
 53. Disqualification for registration in an electoral. roll Appeal.—The disqualifications for registration in an electrol roll for a Municipal area shall be the same as provided in section 16 of the Representation of the people Act, 1950.
 54. Any person aggrived by any entry in, or commission from, the electoral roll or by the order or decision of the election authority may, within fifteen days from the date of final publication of the electoral roll or from the date of the decision or the order of the electoral authority, as the case may be, appeal to such appellate authority as the State Government may by notification appoint and if, on such appeal, the said appellate authority directs any modification or addition to be made in the electoral roll or the decision or the order of the election authority, the electoral roll shall accordingly be corrected or the decision or the order shall be modified, as the case may be, and such decision on appeal shall be published in the manner provided for final publication of an electoral roll.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 16]]
 
 ## Provision 55
 

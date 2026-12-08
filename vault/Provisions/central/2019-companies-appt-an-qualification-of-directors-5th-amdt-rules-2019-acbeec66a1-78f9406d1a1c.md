@@ -29,7 +29,3 @@ Explanation: For the purposes of this rule,-
 (b) an individual who has obtained a score of not less than sixty percent. in aggregate in the online proficiency self-assessment test shall be deemed to have passed such test;
 (c) there shall be no limit on the number of attempts an individual may take for passing the online proficiency self-assessment test.” F. No. 8/4/2018-CL-I- Part II K. V. R. MURTY, Jt. Secry. Note:—The principal rules were published in the Gazette of India, Extraordinary, Part II, Section 3, sub-section (i) vide notification number G.S.R. 259(E) dated the 31st March, 2014 and were last amended vide notification number G.S.R. 750(E) dated the 30th September, 2019.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 150]]
-

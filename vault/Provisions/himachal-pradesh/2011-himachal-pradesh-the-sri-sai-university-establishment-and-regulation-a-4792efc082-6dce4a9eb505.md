@@ -43,10 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) “University” means SRI SAI University, Palampur, Himachal Pradesh.
 (w) “Regulatory Commission” means the Himachal Pradesh Private Educational Institutions Regulatory Commission, established under section 3 of the Himachal Pradesh Private Educational Institutions (Regulatory Commission) Act, 2010 (Act No. 15 of 2011).
 
-**Citation candidates**
-
-- [[Statutes/himachal-pradesh/2011-himachal-pradesh-the-himachal-pradesh-private-educational-institutions-fd6c822d3b-3ca760fab10e]]
-
 ## Provision 3
 
 3. The objects of the University.—The objects of the University shall include,-

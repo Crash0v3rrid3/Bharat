@@ -68,6 +68,9 @@ SCHEDULE of the Act; ( f) "Board" means the Board of Directors of the Bank;
 (zf) all other words and expressions used in these regulations but not defined, and defined in the Act or the Service Regulations or Settlements shall have the same meanings respectively assigned to them in the Act, the Service Regulations or Settlement, as the case may be. 2387 GI/95
 CHAPTER II
 APPLICATION AND ELIGIBILITY
+
+## Provision 3
+
 3. Application.-These regulations shall apply to employees who,-
 (1) (a) were in the service of the Bank on or after the 1st day of January, 1986 but had retired before the 1st day of November, 1993; and
 (b) exercise an option in writing within one hundred and twenty days from the notified date to become member of the Fund; and
@@ -92,16 +95,28 @@ Provided further that the family of such a deceased employee shall apply in writ
 (a) exercise an option in writing within one hundred and twenty days from the notified date to become a member of the Fund; anH
 (b) refund within sixty days of the expiry of the said period of one hundred and twenty days specified in clause (a) above the entire amount of the Bank's contribution to the Provident Fund, including interest accrued thereon together with a further simple interest at the rate of six per cent per annum from the date of settlement of the Provident Fund account of the employee till the date of refund of the aforesaid amount to the Bank;
 (9) Notwithstanding anything contained in sub-regulations (1), (2), (3), (5) and (8) an option exercised before the notified date by an employee or the family of a deceased employee in pursuance of the settlement shall be deemed to be an option for the purpose of this Chapter if such an employee or the family of the deceased employee refund within sixty days from the notified date, the amount of the Bank's contribution to the Provident Fund including interest accrued thereon together with a further simple interest in accordance with the provisions of this Chapter and in case employer's contribution of Provident Fund has not been received from Provident Fund Trust, has authorised or authorises within sixty days from the notified date, the trustees of the Provident Fund of the Bank to transfer the entire contributions of the Bank to the Provident Fund including interest accrued thereon in accordance with the provisions of this Chapter to the credit of the Fund constituted for this purpose under Regulation 5.
+
+## Provision 4
+
 4. Option to subscribe to the Provident Fund. -
 (1) Notwithstanding anything contained in sub-regulation (4) of Regulation 3, an employee who joins the service of the Bank on or after the notified date at the age of thirty-five years or more, may, within a period of ninety days from the date of his appointment, elect, to forego his right to pension, whereupon these regulations shall not apply to him.
 (2) The option referred to in sub-regulation (1) and Regulation 3, once exercised, shall be final.
 CHAPTER III
 THE FUND
+
+## Provision 5
+
 5. Constitution of the Fund. -
 (1) The Bank shall constitute a Fund to be called the "Vijaya Bank (Employees') Pension Fund" under an irrevocable trust within one hundred twenty days from the notified date.
 (2) The Fund shall have for its sole purpose the provision of the payment of pension or family pension in accordance with these regulations to the employee or his family.
 (3) The Bank shall be a contributor to the Fund and shall ensure that sufficient sums are placed in it to enable the trustees to make due payments to beneficiaries under these regulations.
+
+## Provision 6
+
 6. Liability of the Provident Fund Trust. -The Provident Fund trust shall, immediately after the constitution of the Fund, transfer to the Vijaya Bank (Employees') Pension Fund, the accumulated balance of the contribution of the Bank to the Provident Fund and interest accrued thereon upto the date of such transfer in respect of every employee.
+
+## Provision 7
+
 7. Composition of the Fund. -The Fund shall consist of the following, namely, -
 (a) the contribution by the Bank at the rate often per cent per month of the pay of the employee;
 (b) the accumulated contributions of the Bank to the Provident Fund and interest accrued thereon upto the date of such transfer in respect of the employees;
@@ -111,30 +126,62 @@ THE FUND
 (f) the additional annual contribution made by the Bank in accordance with the provisions contained in Regulation 11 of these Regulations;
 (g) any income from investments of the amounts credited to the fund;
 (h) the amount consisting of contribution of the Bank alongwith interest refunded by the family of the deceased employee.
+
+## Provision 8
+
 8. Board of Trustees. -
 (1) The Board of trustees shall consist of such number of persons not less than three and not more than nine, as may be determined by the Board, to be appointed by the Bank.
 (2) The power to appoint the trustees shall be vested with the Bank and all such appointments shall be made in writing.
 (3) The Bank shall nominate one of the trustees to be the Chairman of the Board of Trustees. The Bank shall also nominate a trustee to be an alternate Chairman who shall act as Chairman in the absence of the Chairman.
+
+## Provision 9
+
 9. Trustees to carry out the directions of the Bank. -The trustees shall comply with all such directions as may be given by the Bank for the proper functioning of the Fund.
+
+## Provision 10
+
 10. Books of accounts of the Fund. -
 (1) The accounts of the Fund shall contain the particulars of all financial transactions relating to the fund in such form as may be specified by the Bank.
 (2) Within one hundred and eighty days from the closing of each financial year, the trust shall prepare a financial statement of the trust indicating therein the general account of assets and liabilities of the trust and forward a copy of the same to the Bank.
 (3) The accounts of the fund shall be audited in accordance with the provisions of Section 10 of the Act.
+
+## Provision 11
+
 11. Actuarial Investigation of the Fund. -The Bank shall cause an investigation to be made by an Actuary into the financial condition of the Fund every financial year,on the 31st day of March, and make such additional annual contributions to the Fund as may be required to secure payment of the benefits under these regulations:
 Provided that the Bank shall cause an investigation to be made by an Actuary into the financial condition of the Fund, as on the 31st day of March immediately following the financial year in which the Fund is constituted.
-12. Investment of the Fund. -All moneys contributed to the Fund or received or accruing after that date by way of interest or otherwise to the Fund, may be deposited in a Post Office Savings Bank Account in India or in a current account with any scheduled bank or utilised in accordance with the provisions of the Indian Trust Act, 1882 (2 of 1882).
-13. Payment out of the fund:-The payment of benefits by the trust shall be administered for grant of pensionary benefits to the employees of the Bank or the family pension to the familes of the deceased employees of the Bank.
-CHAPTER IV
-QUALIFYING SERVICE
+
+## Provision 14
+
 14. Qualifying service.-Subject to the other conditions contained is, 'j^-se regulations, an employee who has rendered a minimum of ten years of se-v',•• r -.., the Bank on the date of his retirement or the date on which he is deemed to lipve retired shall qualify for pension.
+
+## Provision 15
+
 15. Coininer.f^i^i'r.t of qualifying service.-Subject to the provisions- contained in these regulations, qualifying service of an employee shall commence from the date he takes charge of the post to which he is first appointed on a permanent basis.
+
+## Provision 16
+
 16. Counting of service on probation. -Service on probation against a post in the Bank if followed by confirmation in the same or any other post shall qualify.
+
+## Provision 17
+
 17. Counting of periods spent on leave. -All leave during service in the Bank for which leave salary is payable shall count as qualifying service:
 Provided that extraordinary leave on loss of pay shall not count as qualifying service except when the sanctioning authority has directed that such leave not exceeding twelve months during the entire service, may count as service for all purposes including pension.
+
+## Provision 18
+
 18. Broken period of service of less than one year.-If the period of service of an employee includes broken period of service less than one year, then if such broken period is more than six months, it shall be treated as one year and if such broken period is six months or less, it shall be ignored.
+
+## Provision 19
+
 19. Counting of period spent on training. -In the case of an employee who is permanently transferred to a service in the Bank from any other bank on merger, amalgamation of any other bank with the Bank to which these regulations apply, the continuous service rendered by such an employee in any other bank on permanent basis, if any, followed without interruption, by permanent appointment, or the continuous service rendered under that bank in a permanent capacity, as the case may be, shall qualify:
 Provided that nothing contained in this regulation shall apply to any such employee who is appointed on contract basis or on daily wage basis or on consolidated wages.
+
+## Provision 21
+
 21. Period of suspension.-Period of suspension of an employee pending inquiry shall count for qualifying service where, on conclusion of such inquiry, he has been fully exonerated or the suspension is held to be wholly unjustified, and in other cases, the period of suspension shall not count as qualifying service unless the Competent Authority passing the orders under the Service Regulations or Discipline and Appeal Regulations or Settlements governing such cases expressly declares at the time that it shall count to such extent as such authority may declare.
+
+## Provision 22
+
 22. Forfeiture of servlce.-
 (1) Resignation or dismissal or removal or termination of an employee from the service of the Bank shall entail forfeiture of his entire past service and consequently shall not qualify for pensionary benefits;
 (2) An interruption in the service of a Bank employee entails forfeiture of his past service, except in the following cases, namely:-
@@ -145,13 +192,25 @@ Provided that nothing contained in this regulation shall apply to any such emplo
 (4) (a) In the absence of a specific indication to the contrary in the service record, an interruption between two spells of service rendered by a bank employee shall be treated as automatically condoned and the pre-interruption service treated as qualifying service;
 (b) Nothing in clause (a) shall apply to interruption caused by resignation, dismissal or removal from service or for participation in a strike: 2386 GI/95
 Provided that before making an entry in the service record of the Bank employee regarding forefeiture of past service because of his participation in strike, an opportunity of representation may be given to such bank employees.
+
+## Provision 23
+
 23. Period of deputation to foreign service.-An employee deputed on foreign service to the United Nations or any other foreign body or organisation may at his option,-
 (a) pay pension contribution in respect of his foreign service and count such service as qualifying service under these regulations; or
 (b) avail of the retirement benefits admissible under the rules of the foreign employer and not count such service as qualifying service under these regulations:
 Provided that where an employee opts for clause (b), retirement benefits shall be payable to him in India in rupees from such date and in such manner as the Bank may, by order specify.
+
+## Provision 24
+
 24. Military service.-An employee who has rendered military service before appointment in the Bank shall continue to draw the military pension, if any, and military service rendered by the employee shall not count as qualifying service for pension.
+
+## Provision 25
+
 25. Period of deputation to an organisation in India.-Period of deoutation of an employee to another organisation in India will count as qualifying service:
 Provided the organisation to which he is deputed or the employee pays the pensionary contributions at the rates specified in sub-regulation (a) of Regulation 7 of these regulations or at the rates specified by the Bank at the time of deputation, whichever is higher to the Bank.
+
+## Provision 26
+
 26. Addition to qualifying service In special circumstances.-An employee shall be eligible to add to his service qualifying for superannuation pension (but not for any other class of pension) the actual period not exceeding one fourth of the length of his service or the actual period by which his age at the time of recruitment exceeded the upper age limit specified by the Bank for direct recruitment or a period of five years, whichever is less, if the service or post to which the employee is appointed is one -
 (a) for which post-graduate research.or specialist qualification or experience in scientific, technological, or professional fields, is essential; and
 (b) to which candidates of age exceeding the upper age limit specified for direct recruitment are normally recruited;
@@ -159,12 +218,21 @@ Provided the organisation to which he is deputed or the employee pays the pensio
 Provided that this concession shall not be admissible to an employee unless his actual qualifying service at the time he quits the service in the Bank is not less than ten years;
 Provided further that this concession shall be admissible if the recruitment rules in respect of the said service or post contain specific provision that the service or post is one which carries benefit of this regulation;
 Provided also that the recruitment rules in respect of any service or post which carries the benefit of this regulation shall be made with the approval of the Central Government.
+
+## Provision 27
+
 27. Counting of service rendered on permanent part-time basis.-
 (1) In case of an employee who was employed on scale wages and on a permanent part-time basis in the service of Bank and was contributing to the Provident Fund, such service rendered by him on a permanent part-time basis from the date he became a member of the Provident Fund shall be counted as qualifying service.
 (2) The length of qualifying service of the employee referred to in sub-regulation (1) for the purpose of calculating the amount of pension shall be determined in accordance with Appendix IV.
 CHAPTER V
 CLASSES OF PENSION
+
+## Provision 28
+
 28. Superannuation Pension.-Superannuation pension shall be granted to an employee who has retired on his attaining the age of superannuation specified in the Service Regulations or Settlements.
+
+## Provision 29
+
 29. Pension on Voluntary Retirement.-
 (1) On or after the 1st day of November, 1993, at any time after an employee has completed twenty years of qualifying service he may, by giving notice of not less than three months in writing to the appointing authority retire from service;
 Provided that this sub-regulation shall not apply to an employee who is on deputation or on study leave abroad unless after having been transferred or having returned to India he has resumed charge of the post in India and has served for a period of not less than one year;
@@ -184,6 +252,9 @@ Provided that the request for such withdrawal shall be made before the intended 
 (3) Where the Medical Officer approved by the Bank has declared the employee fit for further service of less laborious character than that which he had been doing, he should, provided he is willing to be so employed, be employed on lower post and if there be no means of employing him even on a lower post, he may be admitted to invalid pension.
 (4) No medical certificate of incapacity for service may be granted unless the applicant produces a letter to show that the Competent Authority is aware of the intention of the applicant to appear before the medical officer approved by the Bank.
 (5) The medical officer approved by the Bank shall also be supplied by the Competent Authority in which the applicant Is employed with a statement of what appears from official records to be the age of the applicant.
+
+## Provision 31
+
 31. Compassionate Allowance.-
 (1) An employee, who is dismissed or removed or terminated from service, shall forefeit his pension:
 Provided that the authority higher than the authority competent to dismiss or remove or terminate him from service may, if -
@@ -191,18 +262,30 @@ Provided that the authority higher than the authority competent to dismiss or re
 (ii) the case is deserving of special consideration, sanction a compassionate allowance not exceeding two-thirds of the pension which would have been admissible to him on the basis of the qualifying service rendered upto the date of his dismissal, removal, or termination.
 (2) The Compassionate Allowance sanctioned under the proviso to sub-regulation
 (1) shall not be less than the amount of minimum pension payable under Regulation 36 of these regulations.
+
+## Provision 32
+
 32. Premature Retirement Pension.-Premature Retirement Pension may be granted to an employee who, -
 (a) has rendered minimum ten years of service;
 (b) retires from service on account of orders of the Bank to retire prematurely in the public interest or for any other reason specified in Service Regulations or Settlement, if otherwise he was entitled to such pension on superannuation on that date.
+
+## Provision 33
+
 33. Compulsory Retirement Pension.-
 (1) An employee compulsorily retired from service as a penalty on or after 1st day of November, 1993 in terms of Discipline and Appeal Regulations or Settlement by the authority higher than the authority competent to impose such penalty may be granted pension at a rate not less than two-thirds and not more than full pension admissible to him on the date of his compulsory retirement if otherwise he was entitled to such pension on superannuation on that date.
 (2) whenever in the case of a bank employee the Competent Authority passes an order (whether original, appeallate or in exercise of power of review) awarding a pension less than the full compensation pension admissible under these regulations, the Board of Directors shall be consulted before such order is passed.
 (3) A pension granted or awarded under sub-regulation(i) or, as the case may be, under sub-regulation (2), shall not be less than the amount of rupees three hundred and seventy five per mensem.
+
+## Provision 34
+
 34. Payment of pension or family pension in respect of employees who retired or died between 1.1.1986 to 31.10,1993.-
 (1) Employees who have retired from the service of the Bank between the 1st day of January, 1986 and the 31st day of October, 1993 shall be eligible for pension with effect from the 1st day of November, 1993.
 (2) The family of a deceased employee governed by the provisions contained in sub-regulation (7) of Regulation 3 shall be eligible for family pension with effect from the 1st day of November, 1993.
 CHAPTER VI
 RATE OF PENSION
+
+## Provision 35
+
 35. Amount of Pension.-
 (1) In respect of employees who retired between the 1st day of January, 1986 but before the 31st day of October, 1987, mslc pension and additional pension will be updated as per the formu':, oivg.i;n Appendix-1. (Z) In 'V <",Bse of an employee retiring in accordance with the provisions of the Service Regulations or Settlement after completing a qualifying service of not less than thirty three years the amount of basic pension shall be calculated at fifty per cent of the average emoluments.
 (3) (a) Additional pension shall be fifty per cent of the average amount of the allowances drawn by an employee during the last ten months of his service;
@@ -213,14 +296,23 @@ Explanation:- For the purpose of this sub-regulation "allowances"means allowance
 (6) (a) In the case of an employee retiring before completing a qualifying service of thirty-three years, but after completing a qualifying service of ten years, the amount of pension shall be proportionate to the amount of pension admissible under sub-regulations (2) and (3) and in no case the amount of pension shall be less than the amount of minimum pension specified in these regulations.
 (b) Notwithstanding anything contained in these regulations, the amount of invalid pension shall not be less than the ordinary rate of family pension which would have been payable to his family in the'event of his death while in service.
 (7) The amount of pension finally determined under this regulation shall be expressed in whole rupee and where the pension contains a fraction of a rupee, it shall be rounded off to the next higher rupee.
+
+## Provision 36
+
 36. Minimum pension.-The amount of minimum pension shall be.-
 (a) rupees three hundred and seventy five per month in respect of an employee other than a part-time employee who had retired before the 1 st day of November, 1993;
 (b) rupees one hundred and twenty five per month in respect of a part-time employee who had retired before the 1st day of November, 1993;
 (c) rupees seven hundred and twenty per month in respect of an employee other than part-time employee who retires on or after the 1st day of November, 1993; and
 (d) rupees two hundred and forty per month in respect of a part-time employee who retires on or after the 1st day of November, 1993.
+
+## Provision 37
+
 37. Dearness Relief.-
 (1) Dearness- relief shall be granted on basic pension or family pension or invalid pension or on compassionate allowance In accordance with the rates specified in Appendix II.
 (2) Dearness relief shall be allowed on full basic pension even after commutation.
+
+## Provision 38
+
 38. Determination of the period of ten months for average emoluments.-
 (1) The period of the proceeding ten months for the purpose of average emoluments shall be reckoned from the date of retirement.
 (2) In the case of voluntary retirement or premature retirement, the period of the proceeding ten months for the purpose of average emoluments shall be reckoned from the date on which the employee voluntarily retires or is premature retired by the Bank.
@@ -241,6 +333,9 @@ Provided that in no case a family pension in excess of the maximum prescribed un
 (c) after the expiry of the period referred to in clause (a), the family, in receipt of family pension under that clause or clause (b) shall be entitled to family pension at the rate admissible under sub-regulation (i).
 (4) Notwithstanding anything contained in these regulations where the family of a deceased employee opts for pension in accordance with sub-regulation (5) of Regulation 3 or is governed by the provisions contained in sub-regulation (6) or
 (7) or (8) of Regulation 3, such family of the deceased shall be eligible for family pension under these regulations.
+
+## Provision 40
+
 40. Period of payment of family pension. -
 (1) The period for which family pension is payable shall be,
 (a) in the case of a widow or a widower, upto the date, of death or remarriage. whichever is earlier;
@@ -286,6 +381,9 @@ Provided that where in a rase the judicial separation is granted on the ground o
 (c) the provisions of sub-clauses (a) and (b) shall also apply for the family pension becoming payable on the death of an employee after his retirement.
 CHAPTER VIII
 COMMUTATION
+
+## Provision 41
+
 41. Commutation.-
 (1) An employee shall be entitled to commute for a lump sum payment of a fraction not exceeding one-third of his pension:
 Provided that in respect of an employee who is governed by sub-regulation (5) of Regulation 3 of these regulations, the family of such employee shall also be entitled to commute for a lump sum payment a fraction not exceeding one-third of the pension admissible to the employee.
@@ -324,10 +422,18 @@ Provided that the employee governed by sub-regulation (3) of Regulation 29 shall
 (g) in respect of whom invalid pension under Regulation 30 or compassionate allowance under Regulation 31 or compulsory retirement under Regulation 33 is admissible, commutation shall become absolute on the date of medical certificate given by a medical officer approved by the Bank.
 CHAPTER IX
 GENERAL CONDITIONS
-12. Pension subject to future good conduct.-Future good conduct shall be an implied condition of every grant of pension and its continuance under these regulations.
+
+## Provision 43
+
 43. Withholding withdrawal of pension.-The Competent Authority may, by order in writing, withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, if the pensioner is convicted of a serious crime or criminal breach of trust or forgery or acting fradulently or is found guilty of grave misconduct;
 Provided that where a part of pension is withheld or withdrawn, the amount of sucn pension shall not be reduced below the minimum pension per mensem payable under these regulations.
+
+## Provision 44
+
 44. Conviction by Court.-Where a pensioner is convicted of a serious crime by a Court of Law, action shall be taken in the light of the judgement of the court relating to such conviction.
+
+## Provision 45
+
 45. Pensioner guilty of grave misconduct. -In a case not falling under Regulation 44 if the competent Authority considers that the pensioner is prima facie guilty of grave misconduct, it shall, before passing an order, follow the procedure speci-fied in Vijaya Bank, Officer Employees' (Discipline and appeal) Regulations, 1981 or in Settlement as the case may be.
 46. Provisional Pension
 (1) An employee who has retired on attaining the age of superannuation or otherwise and against whom any departmental or judicial proceedings are instituted or where departmental proceedings are continued, a provisional pension, equal to the maximum pension which would have been admissible to him, would be allowed subject to adjustment against final retirement benefits sanc-tioned to him, upon conclusion of the proceedings but no recovery shall be made where the pen-sion finally sanctioned is less than the provisional pension or the pension is reduced or withhold etc., either permanently or for z specified period.
@@ -338,7 +444,13 @@ Explanation. - In this chapter,
 (c) the expression" fraudulently" shall have the meaning assigned to it under section 25 of the Indian Penal Code, 1860 (45 of 1860);
 (d) the expression "criminal breach of trust" shall have the meaning assigned to it under section 405 of the Indian Penal Code, 1860 (45 of 1860); 2387 Gl/95
 (e) the expression "forgery" shall have the meaning assigned to it under section 463 of the Indian Penal Code, 1860 (45 of 1860).
+
+## Provision 47
+
 47. Commutation of pension during departmental or judicial proceedings.-An employee against whom departmental or judicial proceedings have been instituted before the date of his retirment or a person against whom such proceedings are instituted after the date of his retirement shall not be eligible to commute a fraction of his provisional pensioner pension, as the case may be, authorised under these regulations during the pendency of such proceedings.
+
+## Provision 48
+
 48. Recovery of Pecuniary loss caused to the Bank.-
 (1) The Competent Authority may withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, and order recovery from pension of the whole or part of any pecuniary loss caused to the Bank if in any departmental or judicial proceedings the pensioner is found guilty of grave misconduct or negligence or criminal breach of trust or forgery or acts done fraudulently during the period of his service;
 Provided that the Board shall be consulted before any final orders are passed;
@@ -346,7 +458,13 @@ Provided further that departmental proceedings, if instituted while the employee
 Provided also that no departmental or judicial proceedings, if not initiated while the employee was in service, shall be instituted in respect of a cause of action which arose or in respect of an event which took place more than four years before such institution.
 (2) Where the Competent Authority orders recovery of pecuniary loss from the pension, the recovery shall not ordinarily be made at a "ate exceeding one-third of the pension admissible on the date of retirement of the employee;
 Provided that where a part cf pension is withheld cr withdrawn, the amount of pension drawn by a pensioner shall not be less than the minimum pension payable under these regulations.
+
+## Provision 49
+
 49. Recovery of Bank's dues.-The Bank shall be entitled to recover the dues to the Bank on account of housing loans, advances, licence fees, other recoveries and recoveries due to staff co-operative credit society from the commutation value of the pension or the pension oi- the family pension.
+
+## Provision 50
+
 50. Commercial employment after retirement.-
 (1) if a pensioner who immediately before his retirement was holding the post of an officer and wishes to accept any commercial employment before the expiry of two years from the date of his retirement, fie shall obtain the previous sanction of the Bank to such acceptance:
 (2) Subject to the prevision of sub-regulation (3), the Bank may, by order in writing,on the application by a pensioner, grant,subject to such conditions, if any, as it may deem necessary, permission, or refuse, for reasons to be recorded in the order, permission to such pensioner to take up the commercial employment specified in the application.
@@ -373,18 +491,36 @@ Provided further that in making any order under this sub-regulation, the Bank sh
 (i) an employment in any capacity including that of an agent, under a company (including a banking company), co-operative society, firm or individual engaged in trading, commercial, industrial, financial or professional business and includes also a directorship of such company (including a banking company), and partnership of such firm but does not include employment under a body corporate, wholly or substantially owned or controlled by the Central Government or a State Government;
 (ii) setting up practice, either independently or as a partner of a firm, as advisor or consultant in matters in respect of which the pensioner -(A) has no professional qualifications and the matters in respect of which the practice is to be set up or is carried on are relatable to his official knowledge or experience, or (B) has professional qualifications but the matters in respect of which such practice is to be set up are such as aie likely to give his clients an 4unfair advantage by reason of his previous official position, or (C) has to undertake work involving liaison or contact with the offices or officers of the Bank.
 Explanation.- For the purpose of this clause, the expression "employment under a co-operative society" includes the holding of any office,whether elective or otherwise, such as that of President, Chairman, Manager, Secretary, Treasurer and the like,by whatever name called in such society.
+
+## Provision 51
+
 51. Nomination.-
 (1) The trust shall allow every employee governed by these regulations to make a nomination conferring on one or more persons the right to receive the amount of pensionary benefits under these regulations in the event of his death before that amount becomes payable or, having become payable, has not been paid. Such nomination shall be made in such form as may be specified by the Bank from time to time.
 (2) If any employee nominates more than one person under sub-regulation (1), he shall, in his nomination, specify the amount or share payable to each of the nominees in such a manner as to cover the whole of the amount of the pensionary benefits that may be payable in the event of his death.
 (3) A nomination made by an employee may, at any time, be modified or revoked by him after giving a written notice to the trust of his intention of doing so in such form as the Bank may from time to time specify.
 (4) A nomination or its revocation or its modification shall take effect to the extent it is valid on the date on which it is received by the Trust.
+
+## Provision 52
+
 52. Date from which pension becomes payable. -
 (1) Except in the case of an employee to whom the provisions of Regulation 43 and Regulation 46 apply a pension other than the family pension-shall become payable from the date following the date on which an employee retires.
 (2) Family pension shall become payable from the date following the date of death of the employee or the pensioner.
 (3) Pension including family pension shall be payable for the day on which its recipient dies.
+
+## Provision 53
+
 53. Currency in which pension is payable. -All pensions admissible under these regulations shall be payable in rupees in India only.
+
+## Provision 54
+
 54. Manner of payment of pension. -A pension fixed at a monthly rate shall be payable monthly on or after the first day of the following month.
+
+## Provision 55
+
 55. Power to Issue Instructions.-The Chairman and Managing Director of the Bank may from time to time issue instructions as may be considered necessary or expedient for the implementation of these regulations.
+
+## Provision 56
+
 56. Residuary provisions.-In case of doubt, in the matter of application of these regulations, regard may be had to the corresponding provisions of Central Civil Services Rules, 1972 or Central Civir Services (Commutation of Pension) Rules, 1981 applicable for Central Government employees with such exceptions and modifications as the Bank, wHh the previous sanction of the Central Government, may from time to time, determine. Sd/-K. P. HEGDE, Deputy General Manager
 APPENDIX - I (See Regulation 35) The formula of updating basic pension and additional pension in respect of employees who retired between the 1st day of January, 1986 and the 31st day of October, 1987 shall be as under: A. 1. Basic pension shall be increased by an amount of;
 (a) 50 per cent of first Rs. 1000 of RR the average emoluments reckonable for pension.
@@ -421,10 +557,4 @@ APPENDIX - HI (See Regulation 39) The ordinary rates of family pension shall be 
 (2) Scale of pay for the purpose of calculation of family pension as above shall be the aggregate of "Pay" as defined in sub-Clause (r) of Regulation 2 and "allowances" as defined in the explanation to sub-regulation (3) of Regulation 33.
 (3) In the case of a part-time employee, the minimum amount of family pension and maximum amount of family pension shall be in proportion to the rate of scale wages drawn by the em-ployee.
 APPENDIX - IV (See Regulation 27) Actual service on scale Length of corresponding wages rendered on qualifying service for each permanent part-time year of service rendered on basis in one week permanent part-time basis for calculating the amount of pension Six hours or more but One third of a year upto 13 hours; More than 13 hours but One half of a year upto 19 hours; More than 19 hours but Three fourth of a year upto 29 hours; More than 29 hours One year Sd/— K. P. HHGDE, Deputy General Manager 2387GI/95
-
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

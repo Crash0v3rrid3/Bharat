@@ -354,10 +354,6 @@ ADJUDICATION OF CERTAIN CONTRAVENTIONS
 
 39. Appeals on matters relating to section 32.—Any person aggrieved by an order of the Designated Appeals Committee under section 36, in so far as it pertains to matters under sub-section (1) of section 32, or an order of the Central Government under sub-section (2) of section 32, may prefer an appeal to the Telecom Disputes Settlement and Appellate Tribunal constituted under section 14 of the Telecom Regulatory Authority of India Act, 1997 (24 of 1997), within a period of thirty days from the date on which a copy of the order is received by such authorised entity or assignee.
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 14]]
-
 ## Provision 40
 
 40. Appeals on matters relating to section 33.—Any person aggrieved by an order of the Designated Appeals Committee under section 36, in so far as it pertains to matters under section 33, may prefer an appeal to any civil court having jurisdiction over the matter.
@@ -444,10 +440,6 @@ Explanation.—For the purposes of this section,
 ## Provision 54
 
 54. Employee of authorised entity not to be compelled to appear as witness.—No employee of an authorised entity shall, in any legal proceeding to which such authorised entity is not a party, be compelled to appear as a witness to prove the information contained in any electronic records submitted under sub-section (4) of section 65B of the Indian Evidence Act, 1872 (1 of 1872), except as required by order of the Court or a Judge made for special cause.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 65B]]
 
 ## Provision 55
 
@@ -537,10 +529,6 @@ REPEAL AND SAVINGS
 60. Repeal of certain Acts and savings.—(1) Subject to the other provisions of this section, the enactments namely, the Indian Telegraph Act, 1885 (13 of 1885), and the Indian Wireless Telegraphy Act, 1933 (17 of 1933), are hereby repealed.
 (2) Notwithstanding the repeal of the provisions aforesaid, anything done or any action taken including any grant of license, registration or assignment, any order, or proceeding, pending or ongoing, under the repealed provisions shall be deemed to have been done or taken under this Act, and the provisions of this Act shall have effect in relation thereto.
 (3) The provisions of Part-III of the Indian Telegraph Act, 1885 (13 of 1885) shall continue to apply to all cases pertaining to laying down of transmission lines under section 164 of the Electricity Act, 2003 (36 of 2003) as if the Indian Telegraph Act, 1885 has not been repealed, and the provisions of Part-III of the Indian Telegraph Act, 1885 shall continue in force with reference to section 164 of the Electricity Act, 2003 till such time as section 164 of the Electricity Act, 2003 is amended.
-
-**Citation candidates**
-
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 164]]
 
 ## Provision 61
 

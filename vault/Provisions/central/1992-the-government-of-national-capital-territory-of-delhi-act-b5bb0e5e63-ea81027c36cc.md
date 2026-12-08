@@ -359,6 +359,10 @@ THE GOVERNANCE OF NATIONAL CAPITAL TERRITORY OF DELHI
 (n) “Principal Home Secretary” means the Additional Chief Secretary or Principal Secretary or Secretary, as the case may be, who is Head of the Home Department of the Government of National Capital Territory of Delhi; and
 (o) “Secretary” means the Additional Chief Secretary or Principal Secretary or Secretary, as the case may be, who is Head of the concerned Department of the Government of National Capital Territory of Delhi.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/central/66cfe9dcfd137bf9-35e84662d247]]
+
 ## Provision 45B
 
 45B. Public Service Commissions for National Capital Territory of Delhi.—(1) The Union Public Service Commission shall be the Public Service Commission for Group ‘A’ and Group ‘B’ gazetted posts in the National Capital Territory of Delhi.

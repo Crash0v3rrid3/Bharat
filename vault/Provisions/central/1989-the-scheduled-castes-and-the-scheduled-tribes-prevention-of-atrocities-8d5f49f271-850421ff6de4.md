@@ -45,11 +45,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 OFFENCES OF ATROCITIES
 
-**Citation candidates**
-
-- [[Provisions/central/2007-the-scheduled-tribes-and-other-traditional-forest-dwellers-recognition-7812ee3274-1b41e8f43f85#Provision 3]]
-- [[Provisions/central/2013-the-prohibition-of-employment-as-manual-scavengers-and-their-rehabilit-f934e3d477-6421c503e4b6#Provision 2]]
-
 ## Provision 3
 
 3. Punishments for offences atrocities.— (1) Whoever, not being a member of a Scheduled Caste or a Scheduled Tribe,—
@@ -241,10 +236,6 @@ MISCELLANEOUS
 ## Provision 16
 
 16. Power of State Government to impose collective fine.—The provisions of section 10A of the Protection of Civil Rights Act, 1955 (22 of 1955) shall, so far as may be, apply for the purposes of imposition and realisation of collective fine and for all other matters connected therewith under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1955-the-protection-of-civil-rights-act-a7b0c43868-f4b4c27c3878#Provision 10A]]
 
 ## Provision 17
 

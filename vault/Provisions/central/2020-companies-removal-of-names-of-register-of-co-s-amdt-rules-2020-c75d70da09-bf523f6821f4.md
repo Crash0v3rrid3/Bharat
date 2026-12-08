@@ -24,6 +24,5 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 248]]
 - [[Provisions/central/2016-companies-removal-of-names-of-companies-from-the-register-of-companies-e213630e9c-1f9c0f6c043a#Provision 4]]
 

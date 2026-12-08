@@ -60,8 +60,17 @@ Provided that if the immovable property is situated beyond the limits of the Can
 (v) that the Cantonment Board shall not give its consent in pursuance of clause (iv) without the previous sanction of the Central Government if such consent is sought for use of the leased property for a purpose for which the Cantonment Board could not itself apply the property under section 123 of the Act;
 (vi) that where the lessee, in contravention of the terms of the lease and without the consent of the Cantonment Board, uses the leased property for any purpose to which the Cantonment Board could not itself utilize the property under section 123 of the Act, the Cantonment Board shall forthwith abrogate the lease, and any fresh lease of the same property to the lessee shall be granted only with the previous sanction of the Central Government and on such terms as the Central Government may direct:
 Provided that subject to the provisions of section 257 of the Act, any immovable property which is, or includes a part of a street shall not be given on lease.
+
+## Provision 9
+
 9. Power to transfer immovable property to the Central Government.-Notwithstanding anything contained in these rules, the Cantonment Board may transfer to the Central Government any immovable property which vests in and belongs to it under section 122 of the Act, but not so as to affect any trusts or public rights subject to which the property is held.
+
+## Provision 10
+
 10. Power to acquire and transfer movable property.-Subject to the provisions of section 123 of the Act, the Cantonment Board may acquire any movable property that may be required for the purposes of the Act, and may transfer any movable property which vests in and belongs to the Cantonment Board in any way and on any terms that it may, by resolution at a general meeting, determine to be expedient and reasonable.
+
+## Provision 11
+
 11. Entry, inspection by Defense Estates Officer.-
 (1) The Defence Estates Officer, or any person authorised by him by general or special order may, with or without assistants or workmen, enter into or upon any building or land vesting in Cantonment Board under section 122 of the Act, for the purpose of making any enquiry, inspection, measurement, valuation or survey, which such officer or person may consider necessary, or of examining or inspecting any works which have been, are being, or are to be executed in or on such building or land.
 (2) In the performance of the duties specified in sub-section (1), such officer or person shall observe the same procedure for the purposes of entry and inspection as is laid down in Chapter XV of the Act. F. No. 14(4)/2009-D(Q&C) MANISH THAKUR, Jt. Secy. ( ) ( ) ( ) ( )
@@ -78,10 +87,4 @@ NOTIFICATION New Delhi, the 1st December, 2017 S.R.O. 33(E).—In exercise of po
 1. Ambala VII
 2. Fatehgarh II and III
 3. Jammu VI F. No. 14(2)/2012-D(Q&C)/Vol-II MANISH THAKUR, Jt. Secy.
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 12]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 15]]
-- [[Provisions/central/2006-the-cantonments-act-c189a60319-f2eace79f3f7#Provision 34]]
 

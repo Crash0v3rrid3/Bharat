@@ -41,3 +41,7 @@ Provided that no Member shall hold office as such after he has attained the age 
 9. Accommodation: A Member is entitled for House Rent Allowance at the rate of 30% of the basic pay drawn, if he/she stays in Delhi. Outside Delhi, he/she shall be entitled to rented unfurnished accommodation with built up area measuring around 300 sq. meters in the National Capital Region (NCR) with suitable open land area appurtenant as permissible under the regulation of the concerned municipal bodies.
 10. Saving: Any matter, not expressly provided in these rules, shall be referred in each case to the Central Government for its decision and the decision of the Central Government thereon shall be final. F.No.Q. 14011/1/97-CPW VIJAI SHARMA, Jt Secy.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/central/013db0ec42a08f69-2ac5f8744feb]]
+

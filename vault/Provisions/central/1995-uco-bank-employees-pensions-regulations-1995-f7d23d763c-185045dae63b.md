@@ -115,10 +115,6 @@ Provided further that the family of such a deceased employee shall apply in writ
 (ii) refund within thirty days after expiry of the said period of sixty days, the entire amount of bank’s contribution to Provident Fund and interest accrued thereon, received upon death of an employee, together with an amount equal to fifty six per cent of the said amount of bank’s contribution to the Provident Fund and interest thereon received on death of employee.
 15. Pension to those shall be who opt to join the Pension Fund stated under Clause-3(ii) shall be payable w.e.f. 27.11.2009 and employees who retired/ family of employees who died after 27.11.2009, as stated under Clause-3(12)/3(13)/3(14) as the case may be, shall get pension/ family pension from the respective date of retirement/death.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-
 ## Provision 4
 
 4. Option to subscribe to the Provident Fund. – (1) Not withstanding anything contained in sub-regulation (4) of regulation 3, an employee who joins the service of the Bank on or after the notified date at the age of thirty-five years or more, may, within a period of ninety days from the date of his appointment, elect, to forego his right to pension, whereupon these regulations shall not apply to him.
@@ -341,6 +337,9 @@ Explanation – For the purpose of this Sub-regulation “allowances” means al
 (6) (a) In the case of an employee retiring before completing a qualifying service of thirty-three years, but after completing a qualifying service of ten years of ten years, the amount of pension shall be proportionate to the amount of pension admissible under sub- regulations (2) and (3) and in no case the amount of pension shall be less than the amount of minimum pension specified in these regulations.
 (b) Notwithstanding any thing contained in these regulations, the amount of invalid pension shall mot be less than the ordinary rate of family pension which would have been payable to his family in the event of his death while in service.
 (7) The amount of pension finally determined under this regulations shall be expressed in whole rupee and where the pension containing a fraction of a rupee, it shall be rounded off to the next higher rupee.
+
+## Provision 36
+
 36. Minimum Pension. - The amount of minimum pension shall be,
 (a) rupees three hundred and seventy five per month in respect of an employee other than a part-time employee where the employee had retired before 1 s t day of November, 1992 ( in case of workmen) or before 1st day of July, 1993 (in case of officers) and proportionate amount thereof in relation to the rate of scale of wages in the case of a part-time employee who had retired before the 1 s t day of November, 1992;
 (b) rupees seven hundred and twenty per month in respect of an employee other than a part-time employee, where the employee retired on or after the1st day of November, 1992 (in case of workmen) or on or after the 1st day of July, 1993 (in case of officers) and proportionate amount thereof in relation to the rate of scale of wages in the case of a part time employee who retired on or after the 1St day of November, 1992;
@@ -447,6 +446,9 @@ Provided that where in a case the judicial separation is granted on the ground o
 (c) the provisions of sub-clauses (a) and (b) shall also apply for the family pension becoming payable on the death of an employee after his retirement.
 CHAPTER VIII
 COMMUTATION
+
+## Provision 41
+
 41. Commutation.- (1) An employee shall be entitled to commute for a lump sum payment of a fraction not exceeding one-third of his pension;
 Provided that in respect of an employee who is governed by sub-regulation (5) of regulation 3 of these regulations, the family of such employee shall also be entitled to commute for a lump sum payment a fraction not exceeding one-third of the pension admissible to the employee.
 (2) An employee shall indicate the fraction of pension which he desires to commute and may either indicate the maximum limit of one-third pension or such lower limit as he may desire to commute.
@@ -501,11 +503,6 @@ Explanation. – In this chapter –
 (c) The expression “fraudulently” shall have the meaning assigned to it under section 25 of the Indian Penal Code, 1860 (45 of 1860);
 (d) The expression “criminal breach of trust” shall have the meaning assigned to it under section 405 of the Indian Penal Code, 1860 (45 of 1860);
 (e) The expression “ forgery” shall have the meaning assigned to it under section 463 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 47
 

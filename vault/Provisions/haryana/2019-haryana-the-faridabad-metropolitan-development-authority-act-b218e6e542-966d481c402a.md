@@ -393,11 +393,5 @@ Provided that no order shall be made under this section after the expiry of two 
 
 **Citation candidates**
 
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 71]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 135]]
-- [[Provisions/haryana/1975-haryana-the-haryana-development-and-regulation-of-urban-areas-act-0456373bf0-61964375fa93#Provision 3]]
 - [[Provisions/haryana/1977-haryana-the-haryana-urban-development-authority-act-d60ca94a80-2e297afb4f45#Provision 3]]
-- [[Provisions/haryana/1994-haryana-the-haryana-municipal-corporation-act-720de57e6c-67eeaa93961a#Provision 221]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-- [[Statutes/haryana/1975-haryana-the-haryana-development-and-regulation-of-urban-areas-act-0456373bf0-61964375fa93]]
 

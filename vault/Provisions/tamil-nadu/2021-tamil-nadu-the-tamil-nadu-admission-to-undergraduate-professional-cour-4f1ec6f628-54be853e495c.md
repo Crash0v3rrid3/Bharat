@@ -35,7 +35,7 @@ Explanation.— For the purpose of this definition, children belonging to weaker
 
 **Citation candidates**
 
-- [[Provisions/central/2009-the-right-of-children-to-free-and-compulsory-education-act-83c13cd75c-bc1dee364251#Provision 12]]
+- [[Additional Documents/act/state-tamil-nadu/edf4b8932e409044-5d79846a7d62]]
 
 ## Provision 3
 

@@ -78,15 +78,6 @@ Provided that where the nominal value of share capital is within the limits spec
 CHAPTER II
 REGULATION OF FOREIGN CONTRIBUTION AND FOREIGN HOSPITALITY
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 29A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Prohibition to accept foreign contribution.—(1) No foreign contribution shall be accepted by any—
@@ -108,11 +99,6 @@ Explanation 2.—In clause (c) and section 6, the expression "corporation" means
 (3) No person receiving any currency, whether Indian or foreign, from a foreign source on behalf of any person or class of persons, referred to in section 9, shall deliver such currency—
 (a) to any person other than a person for which it was received, or
 (b) to any other person, if he knows or has reasonable cause to believe that such other person intends, or is likely, to deliver such currency to a person other than the person for which such currency was received.
-
-**Citation candidates**
-
-- [[Statutes/central/2000-the-information-technology-act-e65739f477-6590060c6a1c]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
 
 ## Provision 4
 
@@ -179,10 +165,6 @@ Provided that no such prohibition or requirement shall be made unless the Centra
 10. Power to prohibit payment of currency received in contravention of the Act.—Where the Central Government is satisfied, after making such inquiry as it may deem fit, that any person has in his custody or control any article or currency or security, whether Indian or foreign, which has been accepted by such person in contravention of any of the provisions of this Act, it may, by order in writing, prohibit such person from paying, delivering, transferring or otherwise dealing with, in any manner whatsoever, such article or currency or security save in accordance with the written orders of the Central Government and a copy of such order shall be served upon the person so prohibited in the prescribed manner, and thereupon the provisions of sub-sections (2), (3), (4) and (5) of section 7 of the Unlawful Activities (Prevention) Act, 1967 (37 of 1967) shall, so far as may be, apply to, or in relation to, such article or currency or security and references in the said sub-sections to moneys, securities or credits shall be construed as references to such article or currency or security.
 CHAPTER III
 REGISTRATION
-
-**Citation candidates**
-
-- [[Provisions/central/1967-the-unlawful-activities-prevention-act-21fd22eb73-3dbad4677cf3#Provision 7]]
 
 ## Provision 11
 
@@ -530,7 +512,6 @@ Provided that no order shall be made under this section after the expiry of two 
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 - [[Provisions/central/2010-the-foreign-contribution-regulation-act-a8bc9adf06-686617982f10#Provision 10]]
 - [[Provisions/central/2010-the-foreign-contribution-regulation-act-a8bc9adf06-686617982f10#Provision 3]]
 - [[Provisions/central/2010-the-foreign-contribution-regulation-act-a8bc9adf06-686617982f10#Provision 50]]

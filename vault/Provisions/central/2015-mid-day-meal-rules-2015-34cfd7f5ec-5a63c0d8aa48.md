@@ -53,6 +53,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 8. Testing of Meals by accredited Laboratories – (1) Hot cooked meal provided to children shall be evaluated and certified by the Government Food Research Laboratory or any laboratory accredited or recognized by law, so as to ensure that the meal meets with the nutritional standards and quality specified in Schedule II to the Act. The Food and Drugs Administration Department of the State may collect samples to ensure the nutritive value and quality of the meals.
 (2) The Department referred to in sub-rule (1) shall collect the samples at least once in a month from randomly selected schools or centralised kitchens and send such samples for examination to the laboratories referred to in sub-rule (1).
+
+## Provision 9
+
 9. Food Security Allowance. - (1) If the Mid-Day Meal is not provided in school on any school day due to non-availability of food grains, cooking cost, fuel or absence of cook-cum-helper or any other reason, the State Government shall pay food security allowance as defined in clause (c) of rule 2 to every child referred to in rule 3 by 15th of the succeeding month in the manner provided herein below:-
 (a) Quantity of Food grains as per entitlement of the child; and
 (b) Cooking cost prevailing in the State.
@@ -61,5 +64,8 @@ Provided that in case a child has not taken food on offer for whatever reasons, 
 Provided further that no claim shall lie with State Government or Centralised Kitchen for reasons of quality of food grains and meal:
 (3) The State Government shall take action to fix responsibility on the person or agency in accordance with the procedure laid down, if mid day meal is not provided in school on school days continuously for three days or at least for five days in a month.
 (4) Wherever an agency of Central Government is involved, the State Government shall take up the matter with Central Government which shall resolve the matter within a month.
+
+## Provision 10
+
 10. Saving. - Nothing in these rules shall affect the guidelines issued in this behalf or likely to be issued by the Central Government regarding the activities relating to Mid Day Meal Scheme. F. No. 1-6/2009-Desk(MDM) GAYA PRASAD, Director (Mid Day Meal)
 

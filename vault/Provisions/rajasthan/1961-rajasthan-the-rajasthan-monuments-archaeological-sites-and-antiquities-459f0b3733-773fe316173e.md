@@ -11,6 +11,67 @@ Original: [[Statutes/rajasthan/1961-rajasthan-the-rajasthan-monuments-archaeolog
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 36
+
+36. Power to correct mistakes, etc.- Any clerical mistake, patent error or error arising from accidental slip or omission in the description of any ancient monument or archaeological site and remains declared to be of national importance by or under this Act may, at any time, be corrected by the Central Government by notification in the Official Gazette.
+37. Protection of action taken under the Act- No suit for compensation and no criminal proceeding shall lie against any public servant in respect of any act done or in good faith intended to be done in the exercise of any power conferred by this Act.
+38. Power to make rule- (1) The Central Government may, by notification in the Official Gazette and subject to the condition of previous publication, make rules for carrying out the purposes of this Act.
+(2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:-
+(a) the prohibition or regulation by licensing or otherwise of mining, quarrying, excavating blasting or any operation of a like nature near a protected monument or the construction of buildings on land adjoining such monument and the removal of unauthorised buildings;
+(b) the grant of licenses and permissions to make excavations for archaeological purposes in protected areas, the authorities by whom, and the restrictions and conditions subject to which, such licenses may be granted, the taking of securities from licensees and the fees that may be charged for such licensees;
+(c) the right of access of the public to a protected monument and the fee, if any, to be charged therefore;
+(d) the form and contents of the report of an archaeological officer or a licensee under clause (a) of sub-section (1) of section 23;
+(e) the form in which applications for permission under section 19 or section 25 may be made and the particulars which they should contain;
+(f) the form and manner of preferring appeals under this Act and the time within which they may be preferred;
+(g) the manner of service of any order or notice under this Act;
+(h) the manner in which excavations and other like operations for archaeological purposes may be carried on;
+(i) any other matter which is to be or may be prescribed.
+(3) Any rule made under this section may provide that a breach thereof shall be punishable-
+(i) in the case of a rule made with reference to clause (a) of sub-section (2), with imprisonment which may extend to three months, or with fine which may extend to five thousand rupees, or with both;
+(ii) in the case of a rule made with reference to clause (b) of sub-section (2), with fine which may extend to five thousand rupees;
+(iii) in the case of a rule made with reference to clause (c) of sub-section (2), with fine which may extend to five hundred rupees.
+(4) All rules made under this section shall be laid for not less than thirty days before each House of Parliament as soon as possible after they are made and shall be subject to such modifications as Parliament may make during the session in which they are so laid or the session immediately following.
+39. Repeals and savings- (1) The Ancient and Historical Monuments and Archaeological Sites and Remains (Declaration of National Importance) Act, 1951and section 126 of the States Reorganisation Act, 1956 (37 of 1956), are hereby repealed.
+(2) The Ancient Monuments Preservation Act, 1904 shall cease to have effect in relation to ancient and historical monuments and archaeological sites and remains declared by or under this Act to be of national importance, except as respects things done or omitted to be done before the commencement of this Act.
+PART II-SECTION 3 – SUB-SECTION (ii) NEW DELHI, THURSDAY, OCTOBER 15, 1959/ASVINA 23, 1881
+MINISTRY OF SCIENTIFIC RESEARCH AND CULTURAL AFFAIRS
+NOTIFICATIONS NEW DELHI, THE 15TH OCTOBER, 1959 ANCIENT MONUMENTS AND ARCHAEOLOGICAL SITES AND REMAINS RULES 1959
+CHAPTER I PRELIMINARY 1
+1. Short title, date and commencement: (1) These rules may be called the Ancient Monuments and Archaeological Sites and Remains Rules, 1959.
+(2) They extend to the whole of India, but rules 24, 25, 27, 28, 29 and 30 shall not apply to the State of Jammu and Kashmir.
+(3) They shall come into force on the 15th day of October, 1959.
+2. Definitions- In these rules, unless the context otherwise requires-
+(a) “construction” means the construction of any structure and includes additions to or alterations of an existing building;
+(b) “copying”, together with its grammatical variations and cognate expressions, means the preparation of copies by drawing or by photography or by mould or by squeezing and includes the preparation of a cinematographic film with the aid of a hand-camera which is capable of taking films of not more than eight millimeters and which does not require the use of a stand or involve any special previous arrangement;
+(c) “filming”, together with its grammatical variations and cognate expressions, means the preparation of a cinematographic film including video film with the aid of a camera which is capable of taking films of more than eight millimeters and which requires the use of a stand or involves other special previous arrangements;
+(d) “form” means a form set out in the Third Schedule;
+(e) “mining operation” means any operation for the purpose of searching for or obtaining minerals and includes quarrying, excavating, blasting and any operation of a like nature;
+(f) “prohibited area” or “regulated area” means an area near or adjoining a protected monument which the Central Government has, by notification in the Official Gazette, declared to be a prohibited area, or, as the case may be, a regulated area, for purposes of mining operation or construction or both;
+(g) “Schedule” means a Schedule to these rules; and
+(h) “section” means a section of the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (24 of 1958).
+CHAPTER II
+ACCESS TO PROTECTED MONUMENTS
+3. Monuments governed by agreement- (1) Access to protected monuments in respect of which an agreement has been entered into between the owner and the Central Government under section 6, or in respect of which an order has been made by that Government under section 9, shall be governed by the provisions of the agreement or, as the case may be, the order; and nothing in rules 4, 5, 6 or 7 shall be construed as affecting any such agreement or order.
+(2) A copy of the relevant provisions of every such agreement or order shall be exhibited in a conspicuous part of the monument concerned.
+4. Parts of monuments not open- The Director-General may, by order, direct that any protected monument or any specified part thereof shall not be open, permanently or for a specified period, to any person other than an archaeological officer, his agents, subordinates and workmen and any other Government servant on duty at such part.
+5. Monuments when kept open- (1) The protected monument specified in the First Schedule shall remain open during the hours specified against them in that schedule; protected monuments which are not so specified and to which neither rule 3 nor rule 4 applied shall remain open from sunrise to sunset:
+Provided that an archaeological officer by notice to be exhibited in a conspicuous part of a protected monument, direct that a protected monument or part thereof shall be closed temporarily for such period as may be specified by the notice.
+(2) Nothing in this rule or in rule 6 shall apply to an archaeological officer, his agents, subordinates and workmen or to any other Government servant on duty at a protected monument.
+6. Entrance Fee- No person above the age of fifteen years shall enter any protected monument or part thereof specified in the Second Schedule except on payment of a fee of twenty naye paise:
+Provided that the Director-General may, by order, direct that, on such occasions and for such periods as may be specified in the order, no fee shall be charged for entry in to a protected monument or part thereof.
+7. Holding of meetings, etc., in monuments- (1) No protected monument shall be used for the purpose of holding any meeting, reception, party, conference or entertainment except under and in accordance with a permission in writing granted by the Central Government.
+(2) Nothing in sub-rule (1) shall apply to any meeting, reception, party, conference or entertainment, which is held in pursuance of a recognized religious usage or custom.
+8. Prohibition of certain acts within monuments- No person shall, within a protected monument-
+(a) do any act which causes or is likely to cause damage or injury to any part of the monument; or
+(b) discharge any fire-arms; or
+(c) cook or consume food except in areas, if any, permitted to be used for that purpose; or
+(d) hawk or sell any goods or wares or canvas any custom for such goods or wares or display any advertisement in any form or show a visitor round for monetary consideration, except under the authority of, or under, and in accordance with the conditions of, a license granted by an archaeological officer
+(e) beg for alms; or
+(f) violate any practice, usage or custom applicable to or observed in the monument; or
+(g) bring, for any purpose other than the maintenance of the monument,
+(i) any animal, or
+(ii) any vehicle except in areas reserved for the parking thereof.
+
 ## Provision 9
 
 9. Penalty- Whoever—
@@ -203,10 +264,6 @@ NOTIFICATION Jaipur, May 20, 1961 No. F.19(2) Home (A-Gr.II)60- In exercise of t
 43. Banjaron-ki-Chhatri containing pillars Lalsot Dausa similar to the railing pillars of Bharhut Stupa
 44. Ancient Mound Maheshra Dausa
 45. Ancient Mound Raniwas Dausa
-
-**Citation candidates**
-
-- [[Provisions/central/1878-the-indian-treasure-trove-act-45dcb1308c-b565cc8b2518#Provision 19]]
 
 ## Provision 46
 

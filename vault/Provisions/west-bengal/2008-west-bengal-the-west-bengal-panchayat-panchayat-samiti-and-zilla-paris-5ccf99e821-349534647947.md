@@ -11,6 +11,35 @@ Original: [[Statutes/west-bengal/2008-west-bengal-the-west-bengal-panchayat-panc
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short Title and commencement. - (1) These rules may be called the West Bengal Panchayat (Panchayat Samiti and Zilla Parishad) Budgct Rules, 2008.
+(2) They shall come into force on the date of their final publication in the Official Gazette. 2 THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 Part I 2, Definitions, interpretations and application. - (1) In these rules, unless the context otherwise requires, -
+(a) “Act” means the West Bengal Panchayat Act, 1973 (West Ben, Act XLI of 1973);
+(b) “Elector” means a person registered at any time in the electoral roll in force pertaining to a constituency of a Gram Panchayat delimited for the purpose of last preceding general election to the Gram Panchayat;
+(c) “Financial year” means the year commencing on the Ist day of April and ending on the 31st day of March of the following calendar year;
+(d) “Form” means a Form appended to these rules, and includes a translation thereof in Bengali or Nepali;
+(e) “Zilla Parishad” includes Mahakuma Parishad.
+(2) Words and expressions used but not otherwise defined in these rules shall have the meanings respectively assigned to them in the Act.
+(3) The Bengal General Clauses Act, 1899 (Ben. Act I of 1899), shall apply for the interpretation of these rules as it applies for the interpretation of an Act of the West Bengal Legislature.
+(4) These rules shall apply to all Panchayat Samitis and Zilla Parishads within the State.
+PART II
+CHAPTER II Panchayat Samiti Budget
+
+## Provision 5
+
+5. Consideration of outline budget by Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti. - The outline budget so prepared under sub-rule (2) of rule 4 shall be laid before Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti for its consideration on or before the 15th November in each year on taking into consideration, inter alia, the draft budget proposals of the Gram Panchayats within jurisdiction; such outline budget shall be modified, if necessary, having regard to the observations and decisions of the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti in the said mecting.
+
+## Provision 6
+
+6. Adoption of outline budget as draft budget by the Panchayat Samiti. - (1) The outline budget as referred to in tule 5 shall be laid in a meeting of the Panchayat Samiti specially convened for the purpose on or before the 30th November in each year.
+(2) The notice of the meeting referred to in sub-rule (1) shall be accompanied by a copy of the outline budget. The members of the Panchayat Samiti may send their objections and suggestions, if any, on the budget estimate so prepared to the Executive Officer of the Panchayat Samiti at least three days before the date of the meeting of the Panchayat Samiti:
+Provided that in addition to the written objections and suggestions received, the Sabhapati, Sahakari Sabhapati or any other member presiding over the meeting may, during the meeting, allow any member to express his objection or suggestion for consideration in the meeting.
+(3) The Panchayat Samiti shall consider the outline budget along with the objections and suggestions received or raised in the meeting and adopt the outline budget with modification, if any, as draft budget.
+7. Publication of Draft Budget. ~ (1) The draft budget adopted under sub-rule (3) of rule 6 in Form 2 shall be published and pasted in the notice board of the office of the Panchayat Samiti and the office of each Gram Panchayat within its jurisdiction on or before the 10th December in each year. All such publications shall be accompanied by a notice in Form 3 inviting the interested persons to submit their objections and suggestions, if any, within 15 days from the date of publication.
+(2) Immediately after adoption of draft budget, a notice in Form 3 shall be published alongwith a copy of the draft budget at not less than three places within the locality where people visit in large number, inviting the electors of the Panchayat Samiti and other interested persons to submit their objections and suggestions, if any, within 15 days from the date of publication of the draft budget.
+(3) A copy of the draft budget shall be forwarded to the Zilla Parishad having jurisdiction, on or before the 10th December in each year. The Zilla Parishad shall send its views, if any, within 15 days to the Panchayat Samiti.
+
 ## Provision 8
 
 8. Final approval of Budget by Panchayat Samiti, — (1) Ina meeting convened on or before the 15th January in each year, the Artha Sanstha Unnayan O Parikalpana Sthayee Samiti shall consider, with respect to the draft budget, all objections and suggestions, if any, of the electors and others and views, if any, of the Gram Panchayats and Zilla Parishad and draw up a modified budget proposal, if necessary, for placing it along with its views and recommendations to the Panchayat Samiti for its approval.
@@ -33,9 +62,15 @@ Provided further that notwithstanding anything to the contrary contained in any 
 Provided also that at least three days notice for the adjourned mecting shall be served upon each member:
 Provided also that such meeting shall be repeatedly convened until attendance of at least half of the cxisting members is obtained in the meeting.
 (5) Acopy of the approved supplementary budget shall be forwarded to the Zilla Parishad, the District Magistrate and the Sub-Divisional Officer having jurisdiction and also to the Treasury where the Panchayat Samiti fund is lodged on or before the 10th March of the current year.
+
+## Provision 10
+
 10. Special allotment of fund after approval of supplementary budget.- (1) If any situation arises when the Panchayat Samiti receives any special allotment of fund, the estimates of which have not been included either in the budget or in the supplementary and revised budget estimates, the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti shall, in a meeting, provide for such special allotment in the supplementary and revised budget estimates and, on such provision being made, the supplementary and revised budget estimates shall stand accordingly modified. The estimates so modified shall be laid in the next meeting of the Panchayat Samiti for ratification:
 Provided that such meeting of the said Sthayee Samiti ot of the Panchayat Samiti may be convened as an emergent meeting, if the situation so warrants.
 (2) Acopy of the supplementary and revised budget estimates so modified shall be hung up in the notice board of the Panchayat Samiti and another copy shall be forwarded to the Zilla Parishad, the District Magistrate and the Sub-Divisional Officer having jurisdiction and also to the Treasury where the Panchayar Samiti fund is lodged.
+
+## Provision 11
+
 11. Reappropriation of fund in the budget and the supplementary and revised estimates.- The amount provided under any head of account in the budget of the Panchayat Samiti may, by a resolution of the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti be transferred by reappropriation to any other head of account:
 Provided that no reappropriation shall be made —
 (i) _ in respect of the fund placed at the disposal of the Panchayat Samiti by any Department of the State Government or by any locai authority or by any other organization for a specific purpose without the approval of such Department or local authority or organization; and Parry THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 5
@@ -48,19 +83,31 @@ Provided further that the revised time schedule shall be intimated by the Execut
 (3) On receipt of the draft budget prepared under sub-rule (2) the Artha, Sanstha, Unnyan O Parikalpana Sthayee Samiti of the Zilla Parishad shall approve the budget in a meeting after such modifications as deemed appropriate within 30th April of the financial year to which the budget relates. The budget so approved shall be placed in the next meeting of the Zilla Parishad for ratification along with such appropriate order as it may deem fit.
 (4) The budget approved with modifications, if any, under sub-rule (3) shall be forwarded to the Panchayat Samiti concerned as its budget for the said financial year and shall be deemed to be the budget approved under rule 8. The Panchayat Samiti in its financial administration shall not deviate from such budget save and except under the provisions of rules 9, 10 and 11 as may be required.
 (5) Copies of budget so approved under sub-rule (3) shall be published in the office of the Zilla Parishad, the District Magistrate and the Sub-Divisional Officer having jurisdiction and forwarded to the District Treasury or Sub-Divisional Treasury, as the case may be, where the Panchayat Samiti fund is lodged. Copies of the budget shall also be published in the places referred to in sub-rule (1) of rule 7.
+
+## Provision 13
+
 13. Ad interim budget of Panchayat Samiti. - (1) If under unavoidable circumstances, it docs not become possible for the Artha, Sanstha, Unnyan O Parikalpana Sthayee Samiti to prepare and place the complete budget for final approval of the Panchayat Samiti for the following financial year in a meeting of the Panchayat Samiti on or before the preceding 31st March, the Artha Sanstha Unnyan O Parikalpana Sthayee Samiti shall place an ad interim budget for the quarter of April to June of the following financial year in a meeting of the Panchayat Samiti specially convened for the purpose on or before the preceding 31st March.
 (2) The Panchayar Samiti shall approve the ad interim budget with modifications, if any.
 (3) Acopy of the approved ad interim budget shall be forwarded to the Zilla Parishad, the District Magistrate and the Sub-Divisional Officer having jurisdiction and also to the Ti teasuty where the Panchayat Samiti fund is lodged.
 (4) The Artha, Sanstha, Unnyan O Parikalpana Sthayee Samiti shall place the complete budget of the concerned year incorporating the receipts and payments shown in the ad interim budget on or before the 31st May of the same year in a meeting of the Panchayat Samiti specially convened for the purpose for approval in the presence of at least half of the existing members:
 Provided that for the purpose of this sub-rule, the procedure laid down in rules 4, 5, 6, 7 and 8 shall apply mutatis mutandis, subject to the variation of dates as may be appropriate. 6 THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 {Pagr I
 CHAPTER III Zilla Parishad Budget
+
+## Provision 14
+
 14. Projection of allocation of fund in the following year to Zilla Parishad.- (1) The Executive Officer of the Zilla Parishad shall take steps to ascertain, by the 10th September in each year, from the Panchayat and Rural Development Department and also from other Departments of the State Government as to the amount of the probable grants, contributions and other allotments of fund that may be available from the Central or the State Government under plan or non-plan heads for the following financial year:
 Provided that in the absence of any reliable data on likely availability of fund under a head of account in the following year, the Executive Officer shall work out the average allocation of fund during the preceding three years in that head of account and shall presume that such average allocation of fund enhanced by ten per cent of the amount shall be available during the following year.
 (2) The Executive Officer of the Zilla Parishad shall also assess the amount of the expected collection and accrual of fund out of the own resources of the Zilla Parishad for the following financial year on or before the 10th September in each ycar.
+
+## Provision 15
+
 15. Preparation of annual budget of estimated receipts and expenditure of Zilla Parishad.- (1) On ascertaining. as far as practicable, the information envisaged in rule 14, the Sabhadhipati as Karmadhyaksha of the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti shall convene a meeting of that Sthayee Samiti and determine, in consultation with the other members present, apportionment of share of fund for each Sthayee Samiti taking into consideration the functional areas of each such Sthayee Samiti for the purpose of preparation of Sthayee Samiti wise outlinc budget. On obtaining the information about the quantum of fund likely to be available, the Sthayee Samiti shall consider the proposals relating to their functional areas received, if any, from the Panchayat Samitis and from the Gram Panchayats through the Panchayat Samitis as also the proposals prepared at the Zilla Parishad level. They shall then identify and prioritise the activities that should be undertaken in the following year indicting the source and quantum of fund required for cach such activity. Accordingly, all these Sthayee Samitis with the help of the Secretary of the respective Sthayee Samiti shail prepare outline budget in Form 1 for the following year and shall place them before the Sabhadhipati of the Zilla Parishad on or before the 30th September in each year.
 (2) On receiving the Sthayee Samiti wise outline budget referred to in sub-rule (1), the Secretary of the Zilla Parishad who is also the Secretary of the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti, shall, under the directions of the Sabhadhipati and the Executive Officer of the Zilla Parishad, draw up an outline budget of Zilla Parishad in English and in vernacular of the district in Form 2 on or before the 15th October in cach year the fund apportioned to each Sthayee Samiti including Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti under different heads of accounts with due regard to different components of its approved plan.
 (3) The Executive Officer of the Zilla Parishad having regard to the views of the District Planning Committee, if any, made in this behalf and making consultation with the district level heads of offices of the Departments of the State Government having functions devolved upon the Zilla Parishad, shall cause modification as may be deemed necessary, of the outline budget prepared under sub-rule (2) and place them before the Sabhadhipati on or before the 15th November in each year for further course of action.
 16. Consideration of outline budget by Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti. The outline budget so prepared under sub-rule (3) of rule 15 shall be laid before Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti for its consideration on or before 25th December in each year on taking into consideration, inter alia, the draft budget proposals of the Panchayat Samitis within its jurisdiction; such outline budget shall be modificd, if necessary, having regard to the observations and decisions of the Artha Sanstha Unnayan O Parikalpana Sthayee Samiti in the said meeting.
+
+## Provision 17
+
 17. Adoption of outline budget as draft budget by the Zilla Parishad.- (1) The outline budget as referred to in rule 16 shall be laid before the meeting of the Zilla Parishad specially convened for the purpose on or before the 5th January of the following calendar year.
 (2) The notice of the meeting referred in sub-rule (1) shall be accompanied by a copy of the outline budget and shall be sent to each member of the Zilla Parishad. The members of the Zilla Parishad may send their objections and suggestions, if any, about the budget to the Executive Officer of the Zilla Parishad at least three days before-the date of the mecting of the Zilla Parishad:
 Provided that in addition to the written objections and suggestions received, the Sabhadhipati, Sahakari Sabhadhipati or any other member presiding over the meeting, may, during the meeting, allow any member to express his objection or suggestion for consideration in the meeting; Part I} THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 7
@@ -94,10 +141,16 @@ Provided also that such meeting shall be repeatedly convened until attendance of
 (5) A copy of the approved supplementary budget shall be forwarded to the Panchayat and Rural Development Department and such other Departments of the State Government as may have any alteration in the departmental budget provision made in relation to the fund of Zilla Parishad and the Treasury of the District where the Zilla Parishad fund is lodged, on or before the 10th March in each year. Copies of the budget shall also be published in the places referred to in sub-rules (1) and (2) of rule 18. 21, Special allotment of fund after approval of supplementary budget. - (1) If any situation arises when the Zilla Parishad receives any special allotment of fund, the estimates of which have not been included either in the budget or in the supplementary and revised budget estimates, the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti shall, in a meeting, provide for such special allotment in the supplementary and revised budget estimates and, on such provision being made, the supplementary and revised budget estimates shal! stand accordingly modified. The estimates so modificd shall be laid in the next meeting of the Zilla Parishad for ratification:
 Provided that such meeting of the said Sthayee Samiti or of the Zilla Parishad may be convened as an emergent mecting if the situation so warrants.
 (2) Copies of supplementary and revised budget estimates so modified shall be hung up in the notice board of the Zilla Parishad and forwarded to the Panchayat and Rural Development Department and other Departments of the State Government from which the special allotment of fund has been received and the Treasury of the District where the Zilla Parishad fund is lodged.
+
+## Provision 22
+
 22. Reappropriation of fund in the budget and the supplementary and revised estimates.- The amount provided under any head of account in the budget of the Zilla Parishad may, by a resolution of the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti, be transferred by reappropriation to any other head of account:
 Provided that no reappropriation shall be made — @) in respect of the fund placed at the disposal of the Zilla Parishad by any Department of the State Government or by any local authority or by any other organization for a specific purpose without the approval of such Department or local authority or organization; and
 (ii) without adequate provision to discharge the obligatory liabilities of the Zilla Parishad under the Act or the rules made thereunder or in violation of the conditions of any grant made by the State Government or any local authority or by any other organization:
 Provided further that such reappropriation of fund by such resolution shall be placed before the next meeting of the Zilla Parishad for ratification. Part T THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 9
+
+## Provision 23
+
 23. Power to vary dates. - (1) When a Zilla Parishad, under the circumstances beyond its control, fails to comply with the time schedule prescribed for one or more stages for the preparation and approval of its budget, the Zilla Parishad shall adopt a resolution recording the reason for its failure and shall fix up the dates by which each of the incomplete stages of action for preparation or approval of the budget shall be completed by the Zilla Parishad. On adoption of such resolution, the Sabhadhipati and the Executive Officer of the Zilla Parishad shall take steps to strictly adhere to the revised time schedule for adoption of the final budget:
 Provided that the decision of the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti for revision of dates shall be placed in the next meeting of the Zilla Parishad for ratification:
 Provided further that the date of approval of the budget by the Zilla Parishad under rule 19 shall not be extended beyond the 31st March preceding the financial year to which the budget relates, and the date of approval of the supplementary and revised budget estimate under rule 20 shall not be extended beyond the 20th March of the current financial year:
@@ -116,12 +169,18 @@ Provided that for the purpose of this sub-rule, the procedure laid down in rules
 25. Expenditure in excess of budget provision — (1) No expenditure in excess of sanctioned budget provision shall be incurred under any head unless budget allocation of such excess amount is provided by revision of budget or by re-appropriation. 10 THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 Parr I
 (2) Quarterly Budget Variance Report in Form 4 shall be prepared and maintained by the Secretary of the Panchayat Samiti and in case of Zilla Parishad by the Secretary or the Financial Controller and Chief Accounts Officer at the end of first six months of the year and placed before the Artha, Sanstha, Unnayan O Parikalpana Sthayee Samiti. This report shall indicate that the expenditure incurred to date under various heads of accounts is within the allocation provided in the budget or if on any occasion the expenditure exceeds the budgeted provision, the head’of account from which the excess amount shall be drawn has been clearly shown. Whenever the Panchayat Samiti or Zilla Parishad considers a proposal for expenditure, the aforementioned officer shall verify the Budget Variance Report for availability of fund and on being satisfied that sufficient budget allocation is available, he shall place the proposal before the Artha, Sanstha, Unayan O Parikalpana Sthayee Samiti for consideration. Updated entries of various expenditures in the Budget Variance Report shall be made on the basis of Cash Book, Subsidiary Cash Book and Form 27 of the West Bengal Panchayat (Zilla Parishad and Panchayat Samiti) Accounts and Financial Rules, 2003.
 CHAPTER IV Miscellancous
+
+## Provision 26
+
 26. Effect of non-presentation of budget. - (1) The State Government and the Zilla Parishad shall not release any fund to a Panchayat Samiti during a financial year until the budget approved under rule 8 for the same financial year is received by the Zilla Parishad having jurisdiction. Similarly, the Panchayat and Rural Development and other Departments of the State Government shalf not release any fund to a Zilla Parishad during a financial ycar until the budget approved under rule 19 for the same financial year is received by the State Government.
 (2) The Treasury to which the fund of the Panchayar Samiti or the Zilla Parishad is lodged, shall not honour any cheque issued by the Panchayat Samiti or the Zilla Parishad until the approved budget or the ad-interim budget, as the case may be, is received by the Treasury concerned.
 
 ## Provision 27
 
 27. Special power of State Government. — For the purpose of giving effect to, and for the removal of any difficulty that may arise in the implementation of, the provisions of these rules, the State Government may, as and when necessary, issue general or special directions not inconsistent with the provisions of these rules or the Act. ‘
+
+## Provision 28
+
 28. Repeal and Savings. - On the coming into force of these rules, the provisions of the West Bengal Panchayat (Budget and Appropriation of Fund) Rules, 1996 shall stand repealed:
 Provided that such repeal shall not affect or prejudice in any manner the previous operation of the said rules with respect to anything done or omitted to be done thereunder. FORM 1 see rule 4(1) and rule 15(1) Budget estimate for the year............... OF 6 assis nase cases aT talent mneinne «enamel Sthayee Samiti Of ceeicee tcc ree ee eeeaerneetaa eeec eeens Panchayat Samiti / Zilla Parishad Head of Account | Budget estimate of current year | Budget estimate for the next year | Remarks Casesrecsiers year) (censceneesee year) qd (2) G3) (4) Allocation Expendit ure Allocation Expenditure
 1. #Grants, Contributions from the Central or the State Government or the **Zilla Parishad: (# Indicate source of fund from each Deptt. and Zilla Parishad separately, ** in case of Panchayat Samiti.) Part IJ THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 It Allocation Expendit ure Allocation Expenditure A, Plan fund: Names of subjects......
@@ -137,49 +196,4 @@ Provided that such repeal shall not affect or prejudice in any manner the previo
 (ii)
 (iii)
 (iv)
-
-## Provision 3
-
-3. gon.—Other receipts. Total: Karmadhyaksha Of, cetcccccsceccnececees Sthayee Samiti Panchayat Samiti / Zilla Parishad 12 THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 Parr I FORM2 {see rules 7(1), 9(2), 15(2) and 20(2) Budget estimate for the year.......6 e.c.ce.ec. e.ev.ee OF oe ceeee ce ceeee tes ca ene raeeaee Panchayat Samiti/ Zilla Parishad
-RECEIPTS SI. Head of Actual receipts for | Budget estim ate | Revised estimates | Budget estimate | Remarks No. Receipts the preceding year | for the current | for the current | for the next year (sswerswcowers year) year evens Year) (wesanse Year) (seeerecessere¥ear) Non-| Plan | Total | Non-|Plan|Total | Non-| Plan! Total | Non- | Plan| Total Plan Plan Plan Plan 1 2 3 4 a 6 7 Zilla Parishad! Panchayat Samiti Own Fund (Find out own resources like rate, fees, tolls, donation ete.: 1 | a) Indicate each source of fund separately b} Names of
-(i)
-(ii) Gi)
-(iv) Non-Plan fund Received from P&RD Department of the State Government/ Zilla Parishad Sanstha Unnayan O Parikalpana Sthayee Samiti only) 2 | Names of Subjects...
-(i) Pay & allowances of employees
-(ii) Remuneration & honorarium of office bearers
-(iii) T.A. of Office bearers, members & employees
-(iv) Contingency 3} Loans, Advances & Deposit: Part F THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 SI. Head of Actual receipts for Budget estimate Revised estimates Budget estimate Remarks No. Receipts the preceding year for the current for the current for the next year year (....... Year) (seceeee Year) year) Non- Pian | Total Non- Plan} Total Non- | Pian| Total Plan Plan Plan 2 4 5 6 Donations, Subscriptions and Endowment: Plan Fund received from the State Government (Other than P&RD Department): Names of Subjects.....
-(i)
-(ii)
-(iti)
-(iv) Expenditure against Plan Fund received from the P&RD Department of the State Government: Names of Subjects.....
-(i)
-(ii)
-(iii)
-(iv) Grant-in-aid under GOI Sponsored Schemes: Names of Subjects.....
-(i)
-(ii) Gv) Other payments: Interest on Deposits in Bank/ Post Office: Misc. Expenditure, if any, not classified above: Total Receip t except opening balance: 12 Opening Balance: 13 Grand Total: Executive Officer Sabhapati/ Sabhadhipati Panchayat Samiti / Zilla Parishad Panchayat Samiti / Zilla Parishad THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 Parr Expenditure SI. Head of Name of Actual Budget estimate Revised estimates Budget estimate Remarks No. Expenditure Sthayec expenditure for for the current for the current for the next year Samiti the preceding year Year) year Plan Total Non- Plan Total Non- Non- Plan} Total Plan Plan Plan 2 4 Expenditure against Zilla Parishad/ Panchayat Samiti Own Fund a) Names of Subjects.......
-(i): Gi)
-(ii)
-(iv) Expenditure on Non-Plan fund Received from P&RD Department of the State Government/ Zilla Parishad (For Artha Sanstha Unnayan O Parikalpana Sthayee Samiti only) Names of Subjects...
-(i) Pay & allowances of employees i) Remuncration & honorarium of office bearers
-(iii) TA. of Office bearers, members & employees
-(iv) Contingency Expenditure incurred against Loans, Advances & Deposit: ParrI THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 15 SL. Head of Name of Actual Budget estimate | Revised estimates | Budget estimate | Remarks No| Expenditure | Sthayee | expenditure for | for the current | for the current | for the next year Samiti the preceding year Gecsienes Year) Go Year) year Gec stitic nme year) Non- | Plan| Total} Non-| Plan|Total Non- | Plan Total | Non- Plan|'Total Plan Plan Plan Plan 1 2 3 4 5 6 7 8
-4. ) Expenditure incurred against Donations, Subscriptions and Endowment:
-5. | Expenditure against Plan Fund received from the State Government (Other than P&RD Department): Names of Subjects.......
-(i)
-(ii) ii)
-(iv)
-6. | Expenditure against Plan Fund received from the P&RD Department of the State Government: Names of Subjects....... @
-(ii)
-(ili)
-(iv)
-7. | Grant-in-aid under GOI Sponsored Schemes: Names of Subjects.......
-(i)
-(ii) dii) diy)
-8. Other payments: 16 THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 {Parr I si N. o. | Ex H pe e n a d d i t o u f r e | N S a S t a m h m a e i y t e i e o f e t x h p e e A n c p d t r i u e t c a u e l r d e i ng fo r | B f u o d r gc t t he y ea e c r s u t r i r m e a n t t e |R f e o v ( r i c s e e t c d he e e c s Y u t e r i a r m r e a ) n t t e s B fo u r C dg t o h e e e t e n s e t x Y i t e m ar a y ) t e e ar {Remarks year (as cases sow e year) Coreeeeee eean e year) Non-| Plan Total { Non- Plan|Total Non-| Plan Total Non-| Planj‘fotal Plan Plan Plan Plan _ 1 2 3 4 5 6 7 8
-9. | Interest on Deposits in Bank/ Post Office/ Payment:
-10. | Misc. payment, if any, not classified above: 1k.) Total expenditure except closing balance:
-12. | Closing Balance:
-13. | Grand Total: Sabhapati/ Sabhadhipati Panchaya E t x cc S u a t m i i v t e i / O f Z f il i l c a e r Parishad Panchayat Samiti / Zilla Parishad FORM3 see rules 7(2) and 18(2) Office Of...0..cceee ce cenca recne eeere e ecste ceee ere etenneer nes Panchayat Samiti / Zilla Parishad Dat......ccsceeeceeeeseeeeeee 1 0 ee NOTICE T i A a b N h r e n G. e e f f.. o o r r. r d e m r e. a a q. f e t u. t i. e o. s b c n. t u c. e d c d c e g c e e T e t e t e h ee o e e o e r f e f c e i e e e l t l e c e h e e er e c e t t e n e h o e. e e e e r i e. s ( r e d n. e a o t r o. f e e b n ). j e. e e.. c t D. - o t. i i. s. o. t t n h. e r e. s i s. c: t e E: a s x e n e e f e t r d o e c e r e r u e s e e t t s e ee h i u n s e s v g e e e e g ee y e e e e s ee a e O t e r ne f i e. f o s. es i n. c. s P e.,. r a P. n a. c i. n o f - h f c -. a a h.. n y a -. y a + y., + t. a. t i. i s n. S. a S h. t m a e - h i m r: e t i e. i t b c i f 0 y e o / e / r Z p m Z i u i l P b l l l l a a o a f i n s c P P h a h a e a a r d r m y i i e a s s t t h m h o a a o - d d d r S a a a y m W a n n i i d d t t h h i u i e n m. o.. t /. h.. e Z.. r o i.. l n.. l. a. i. n t.. h t - P e e. a r + r e d 0 s i r 0 t s a e - f h d t - a e d e. b f r u u e n d f r c g o t r e e i e t o g n e B a n o l r e n o i r c e a k o l s r Executive Officer 3 eaten eatin eerie nn Panchayat Samiti / Zilla Parishad Parr I THE KOLKATA GAZETTE, EXTRAORDINARY, JULY 30, 2008 {7 Form -4 {see rule 25 (2) Quarterly Budget Variance Report exsweresisesiihs eoRiteits ameiren ste Name of Panchayat Samiti / Zilla Parishad Quarterly Budget variance Report for the period from............:00sebOsscceeeeserraseeees Sk Head of Budget Progressive | Progressive | Progressive|Progressive| Variance(In casc of | Remarks No. | Reccipts/ Estimates totalatthe | totalatthe | totalatthe | totalatthe | excess expenditure, Expenditure forthe |endof i" Qtr.) endof2nd | endof3rd | endof4th | the head of account current Year Qt. Qtr. Qn from which the excess expenditure is met and the amount of such excess expenditure) (+/—) # The Variances for all the Reccipts head and Expenditure shall be computed quarterly. Secretary/ Financia Controller & Chief Accounts Officer Sears steteg teers Panchayat Samiti / Zilla Parishad By order of the Governor, M. N. ROY, Principal Secretary to the Govt. of West Bengal. Published by the Controller of Printing and Stationery, West Bengal and printed at Saraswaty Press Ltd. (Government of West Bengal Enterprise), Kolkata 700 056
 

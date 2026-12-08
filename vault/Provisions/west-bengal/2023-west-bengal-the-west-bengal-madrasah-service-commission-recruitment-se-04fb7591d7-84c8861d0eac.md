@@ -47,6 +47,9 @@ CHAPTER-III Method & Manner of selection
 (7) Marks of TET will not be taken into consideration for preparation and publication of Final Merit List.
 (8) In case of recommendation on compassionate ground i.e., Death-in-harness & permanently incapacitation category, the Commission may select from the enlisted candidates on the basis of Interview and verification of qualifications even in relaxation of the any test or examination as may be decided by the Commission.
 CHAPTER-IV Vacancies and Advertisement
+
+## Provision 8
+
 8. Vacancies.-
 
 ## Provision 2
@@ -253,6 +256,9 @@ Provided that this rule shall not apply to the transfer on special ground under 
 ## Provision 35
 
 35. No Objection Certificate.— The Head of the Institution /Secretary of Managing Committee /the Administrator, of the concerned Madrasah, shall issue No Objection Certificate to an incumbent to be recommended for General Transfer or Mutual Transfer or Transfer on special ground under these rules.
+
+## Provision 36
+
 36. Counselling, Recommendation and Appointment etc. -For the purpose of General Transfer, Mutual Transfer and transfer on Special Ground, the provisions of Chapter IX of these rules shall be followed mutatis mutandis.
 CHAPTER-XII Miscellaneous
 

@@ -158,10 +158,6 @@ Provided that a person who frequents the house or place referred to in clause (c
 
 19. Every officer to be public servant. Central Act 45 of 1860.—Every officer of the Government and every person acting under the provisions of this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 20
 
 20. Bar of certain proceedings.—(1) No suit, prosecution or other proceedings shall lie against any officer or employee of the Government for any act done or purporting to be done under this Act, without the previous sanction of the Government.

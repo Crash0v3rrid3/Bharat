@@ -316,10 +316,6 @@ Provided that in case of capital goods or plant and machinery, the taxable perso
 CHAPTER—VII
 TAX INVOICE, CREDIT AND DEBIT NOTES Tax invoice
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-
 ## Provision 31
 
 31. (1) A registered person supplying taxable goods shall, before or at the time of,—
@@ -413,10 +409,6 @@ Provided that no such rectification of any omission or incorrect particulars sha
 41. (1) Every registered person shall, subject to such conditions and restrictions as may be prescribed, be entitled to take the credit of eligible input tax, as self-assessed, in his return and such amount shall be credited on a provisional basis to his electronic credit ledger.
 (2) The credit referred to in sub-section (1) shall be utilised only for payment of self-assessed output tax as per the return referred to in the said sub-section. Matching, reversal and reclaim of input tax credit
 
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 42
 
 42. (1) The details of every inward supply furnished by a registered person (hereafter in this section referred to as the "recipient") for a tax period shall, in such manner and within such time as may be prescribed, be matched—
@@ -494,10 +486,6 @@ Explanation.—For the purposes of this section,
 50. (1) Every person who is liable to pay tax in accordance with the provisions of this Act or the rules made thereunder, but fails to pay the tax or any part thereof to the Government within the period prescribed, shall for the period for which the tax or any part thereof remains unpaid, pay, on his own, interest at such rate, not exceeding eighteen per cent., as may be notified by the Government on the recommendations of the Council. **Provided that the interest on tax payable in respect of supplies made during a tax period and declared in the return for the said period furnished after the due date in accordance with the provisions of section 39, except where such return is furnished after commencement of any proceedings under section 73 or section 74 in respect of the said period, shall be leived on that portion of the tax that is paid by debiting the electronic cash ledger.”.
 (2) The interest under sub-section (1) shall be calculated, in such manner as may be prescribed, from the day succeeding the day on which such tax was due to be paid.
 (3) A taxable person who makes an undue or excess claim of input tax credit under sub-section (10) of section 42 or undue or excess reduction in output tax liability under sub-section (10) of section 43, shall pay interest on such undue or excess claim or on such undue or excess reduction, as the case may be, at such rate not exceeding twenty-four per cent., as may be notified by the Government on the recommendations of the Council. Tax deduction at source
-
-**Citation candidates**
-
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
 
 ## Provision 51
 
@@ -782,11 +770,6 @@ Provided that where any partner retires from the firm, he or the firm, shall int
 Provided further that if no such intimation is given within one month from the date of retirement, the liability of such partner under the first proviso shall continue until the date on which such intimation is received by the Commissioner. Liability of guardians, trustees, etc.
 91. Where the business in respect of which any tax, interest or penalty is payable under this Act is carried on by any guardian, trustee or agent of a minor or other incapacitated person on behalf of and for the benefit of such minor or other incapacitated person, the tax, interest or penalty shall be levied upon and recoverable from such guardian, trustee or agent in like manner and to the same extent as it would be determined and recoverable from any such minor or other incapacitated person, as if he were a major or capacitated person and as if he were conducting the business himself, and all the provisions of this Act or the rules made thereunder shall apply accordingly. Liability of Court of Wards, etc.
 92. Where the estate or any portion of the estate of a taxable person owning a business in respect of which any tax, interest or penalty is payable under this Act is under the control of the Court of Wards, the Administrator General, the Official Trustee or any receiver or manager (including any person, whatever be his designation, who in fact manages the business) appointed by or under any order of a court, the tax, interest or penalty shall be levied upon and be recoverable from such Court of Wards, Administrator General, Official Trustee, receiver or manager in like manner and to the same extent as it would be determined and be recoverable from the taxable person as if he were conducting the business himself, and all the provisions of this Act or the rules made thereunder shall apply accordingly. 86 Special provisions regarding liability to pay tax, interest or penalty in certain cases
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 44AB]]
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 148]]
 
 ## Provision 93
 
@@ -1242,10 +1225,6 @@ Provided that the principal shall not supply the goods from the place of busines
 (5) Notwithstanding anything contained in sub-sections (1) and (2), any waste and scrap generated during the job-work may be supplied by the job-worker directly from his place of business on payment of tax, if such job-worker is registered, or by the principal, if the job-worker is not registered.
 Explanation.—For the purposes of job-work, input includes intermediate goods arising from any treatment or process carried out on the inputs by the principal or the job-worker. Presumption as to documents in certain cases
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-
 ## Provision 144
 
 144. Where any document—
@@ -1342,15 +1321,6 @@ Provided also that where such rectification adversely affects any person, the pr
 (2) The power to issue notification under sub-section (1) shall include the power to give retrospective effect to such notification from a date not earlier than the date of commencement of this Act.
 Explanation.— For the purposes of the section, the expression "force majeure" means a case of war, epidemic, flood, drought, fire cyclone, earthquake or any other calamity caused by nature or otherwise affecting the implementation of any of the provisions of this Act. Service of notice in certain circumstances
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 3]]
-
 ## Provision 169
 
 169. (1) Any decision, order, summons, notice or other communication under this Act or the rules made thereunder shall be served by any one of the following methods, namely:—
@@ -1397,10 +1367,6 @@ ACTIVITIES TO BE TREATED AS SUPPLY EVEN IF MADE WITHOUT CONSIDERATION
 1. Permanent transfer or disposal of business assets where input tax credit has been availed on such assets.
 2. Supply of goods or services or both between related persons or between distinct persons as specified in section 25, when made in the course or furtherance of business:
 Provided that gifts not exceeding fifty thousand rupees in value in a financial year by an employer to an employee shall not be treated as supply of goods or services or both.
-
-**Citation candidates**
-
-- [[Provisions/pondicherry/1965-pondicherry-the-puducherry-general-clauses-act-4d5c9e858a-399e4589b2b6#Provision 2]]
 
 ## Provision 1
 

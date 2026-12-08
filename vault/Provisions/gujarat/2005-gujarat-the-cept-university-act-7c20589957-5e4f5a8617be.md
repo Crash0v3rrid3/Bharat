@@ -362,10 +362,6 @@ SUPPLEMENTARY PROVISIONS
 Explanation.- For the purposes of this section, any person, who is appointed by the University for a specified period or for a specified work of the University or, who receives any remuneration by way of compensatory allowance or fee for any work done from the University Fund, shall be deemed to an officer or employee of the University while he is performing and in relation to all matters relatable to the performance of the duties and functions connected with such appointment of work.
 32. Notwithstanding anything contained in section 41 of the Hemchandracharya North Gujarat University Act, 1986, the rights conferred on the institution to the Hemchandracharya North Gujarat University as a College are hereby withdrawn as if it were an order of the State Government under the said section 41.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1986-gujarat-the-hemchandracharya-north-gujarat-university-act-34e0e88db1-6f103d8a63ec#Provision 41]]
-
 ## Provision 33
 
 33. Transfer and completion of courses of students of institutions of CEPT.—Any student of such institutions who immediately before the date of commencement of this Act studying or was eligible for any examination of the Hemchandracharya North Gujarat University shall be transferred to the University and permitted to complete his course in preparation of such examination and the University shall provide for such period and in such manner as may be prescribed by the regulations for the instructions, teaching, training and examinations of such students in accordance with the courses of study of the Hemchandracharya North Gujarat University. 23

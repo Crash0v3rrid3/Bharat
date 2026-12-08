@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) “State” means the State of Haryana;
 (n) “State Government” means the Government of the State of Haryana.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-
 ## Provision 3
 
 3. Haryana Enterprise Promotion Board.—(1) The State Government shall, by notification constitute the Haryana Enterprises Promotion Board under the Chairmanship of the Chief Minister and such other members, as may be prescribed.

@@ -42,10 +42,6 @@ NOTIFICATION New Delhi, the 24th January. 2012 GSR. 40(E).—-Whereas the draft 
 (5) Each package shall contain mustard seeds or rape seeds of the same type, and of the same grade designation
 (6) Each package shall be properly and securely closed so as to drsallow ' spilling.
 
-**Citation candidates**
-
-- [[Provisions/central/1937-the-agricultural-produce-grading-and-marking-act-0705278f7b-de6488515d66#Provision 3]]
-
 ## Provision 7
 
 7. '.—Method of Markrng - (1) The grade designation mark shall be securely affixed to or prrnted on each package In a manner approved by the Agricultural Marketing AdViser or an officer authorised by him in this behalf in accordance wrth rule 11 of the General Grading and Marking Rules, 1988
@@ -88,8 +84,4 @@ GRADE DESIGNATION AND QUALITY OF MUSTARD AND RAPE SEED (OIL SEED! 1 (3). Mustard
 (a) to Withstand transport and handling, and
 (b) to arrive in satisfactory condition at the place of destination,
 (ii) mustard and rape Seeds shall be stored in appropriate cool and dry place maintained in a clean and hygienic condition For the purposes of thus Schedule,-‘Extraneous mattef means,-organic matter conststs of husk, straws. weed seeds and other Inedlble g In ra o i r n g s anic matter consusts of sand, gravel, dlrt, pebbles. stones, lumps of earth, clay and mud, ‘Damaged and discoloured seeds" means seeds that are internally damaged or dis-coloured, damage and duscoloratnon mateqally effecting ’ the quallty; "Immature and shriveled seeds" means seeds that are not properly developed 'Deed seeds‘ are those seeds which are duds and can easily be crushed by hands “Other edible seeds" means edible seeds (Including all seeds) other than the one which us under consideration ‘ F No 1301’1/1/2011-M m RAJENDRA KUMAR TlWARl, Jt Secy {Mame-ting)
-
-**Citation candidates**
-
-- [[Statutes/central/1988-general-grading-and-marking-rules-1988-d9441a84b0-0e8cebe792a0]]
 

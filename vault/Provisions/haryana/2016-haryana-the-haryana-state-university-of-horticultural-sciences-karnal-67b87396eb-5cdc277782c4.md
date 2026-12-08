@@ -432,10 +432,6 @@ Provided that the State Government shall not pass any order adversely affecting 
 
 44. Officers to be public servant.—The officers and officials appointed under this Act while acting or purporting to act in pursuance of any of the provisions of the Act, shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 45
 
 45. Annual report.—The annual report of the University giving details of broad programmes, policies and finances, amendments of Statutes made during the year shall be prepared under directions of the Vice-Chancellor and be submitted to the Board on or after such date, as may be prescribed by the Statutes and the Board shall consider the report at its meeting.

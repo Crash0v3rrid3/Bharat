@@ -43,10 +43,6 @@ Provided that this Act shall be applicable to the whole of the territory to whic
 CHAPTER II
 GUARANTEE OF EMPLOYMENT IN RURAL AREAS
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 3]]
-
 ## Provision 3
 
 3. Guarantee of rural employment to households.—(1) Save as otherwise provided, the State Government shall, in such rural area in the State as may be notified by the Central Government, provide to every household whose adult members volunteer to do unskilled manual work not less than one hundred days of such work in a financial year in accordance with the Scheme made under this Act.
@@ -69,10 +65,6 @@ Provided that until any such Scheme is notified by the State Government, the Ann
 Provided that different rates of wages may be specified for different areas:
 Provided further that the wage rate specified from time to time under any such notification shall not be at a rate less than sixty rupees per day.
 (2) Until such time as a wage rate is fixed by the Central Government in respect of any area in a State, the minimum wage fixed by the State Government under section 3 of the Minimum Wages Act, 1948 (11 of 1948) for agricultural labourers, shall be considered as the wage rate applicable to that area.
-
-**Citation candidates**
-
-- [[Provisions/central/1948-the-minimum-wages-act-1948-with-delhi-amendment-3f019b4ac7-6a8f65f06ca0#Provision 3]]
 
 ## Provision 7
 

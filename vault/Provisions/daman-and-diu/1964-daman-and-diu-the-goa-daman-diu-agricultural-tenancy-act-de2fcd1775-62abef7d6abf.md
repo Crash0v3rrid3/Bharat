@@ -106,6 +106,10 @@ Explanation II. — For the purposes of this sub-section, “freedom fighter” 
 (3) Where any land is disposed of under sub-section (2), the Mamlatdar shall determine the price of the land in accordance with the provisions of section 18C and the price so determined shall be paid in accordance with the provisions of section 18E.
 (4) Where any land or portion thereof is offered for sale under sub-section (2), but no person comes forward to purchase such land or portion, as the case may be, it shall vest in the Government free from all encumbrances subsisting on the tillers’ day and the purchase price payable by the Government to the landlord in respect of the land so vested in the Government shall be paid in cash.
 
+**Citation candidates**
+
+- [[Additional Documents/rules/state-goa/a41b46c0543cc484-3c586ec02f4d]]
+
 ## Provision 18K
 
 18K. Restrictions on transfers of land purchased under this Chapter.— No land purchased by a tenant under this Chapter shall be transferred by sale, gift, exchange, mortgage, lease or assignment without the previous sanction of the Mamlatdar:

@@ -37,10 +37,6 @@ RESTRICTIONS ON SHARING OF IDENTITY INFORMATION
 (4) The Authority may share demographic information and photograph, and the authentication records of an Aadhaar number holder when required to do so in accordance with Section 33 of the Act.
 (5) The Authority may, for omitting or deactivating an Aadhaar number and information relating thereto, pursuant to an inquiry as referred to in sub-regulation (1) of regulation 29 of the Aadhaar (Enrolment and Update) Regulations, 2016, give access to or use or disclose information of the Aadhaar number holder, in its possession or control, including information stored in the CIDR, in accordance with sub-regulation (1A) of regulation 29 of the said regulations.
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-enrolment-and-update-regulations-2016-79d38ac5d1-533fa2a5fc09#Provision 29]]
-
 ## Provision 4
 
 4. Sharing of information by a requesting entity.—(1) Core biometric information collected or captured by a requesting entity from the Aadhaar number holder at the time of authentication shall not be stored except for buffered authentication as specified in the Aadhaar (Authentication and Offline Verification) Regulations, 2021, and shall not be shared with anyone for any reason whatsoever.
@@ -75,10 +71,6 @@ RESTRICTIONS ON SHARING OF IDENTITY INFORMATION
 8. Redressal of grievances of Aadhaar number holders.—In the event the identity information of an Aadhaar number holder has been shared or published in a manner contrary to the provisions of the Act or regulations, the Aadhaar number holder may raise queries and grievances in accordance with the regulation 32 of the Aadhaar (Enrolment and Update) Regulations, 2016.
 CHAPTER III
 MISCELLANEOUS
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-enrolment-and-update-regulations-2016-79d38ac5d1-533fa2a5fc09#Provision 32]]
 
 ## Provision 9
 

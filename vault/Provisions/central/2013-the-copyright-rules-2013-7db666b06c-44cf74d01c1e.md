@@ -22,6 +22,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 19. 57, shall have the meanings rcspcctivclv assigned to them in that Act. '!WTII-? 3(i)
 CHAPTER II
 THE COPYRIGHT BOARD
+
+## Provision 3
+
 3. Terms and conditions of the Office of the Chairman and members of the Board. -
 (1) The Chairman and other members of the Board shall be appointed for such period not exceeding five years as the Central Government may in each case deems fit:
 Provided that the Chairman and the other member shall hold office as such after he has attained.e-
@@ -64,6 +67,9 @@ COMPULSORY LICENCES IN WORKS WITHHELD FROM PUBLIC r 6 u o. b ad l A i c s a p h 
 (4) Every application for communication of the work to the public by broadcast shall be accompanied with adequate evidence along with reasons or groundsto show that the owner of copyright has refused to allow-
 (a) the communication of the work by broadcast to the public; or
 (b) in the case of sound recording, the reasons for the applicant to consider the terms unreasonable.
+
+## Provision 7
+
 7. Notice of application. -(1) A copy of applicationunder rule 6 along with the documents relied upon shall be served on the owner of the copyright by registered post.
 (2) The Board shall give an opportunityof being heard to the owner of the copyright a c n o d py t r h i e gh a t p o p f lic th a e nt w an o d rk, also a, nd wh s e h re a v l e l r ta p ke rac s t u i c c h abl e e v, id to enc a e ny p in ers r o e n spec c t laim of ing the an a y pp i l n i te c r a es t t ion, in as the it deems fit. ( 3) The Board may, if satisfied, direct the Registrar of Copyright to grant licence applied for to the applicant or, if there are more than one, to such of the applicants as, in the opinion of the Board, would best serve the interest of the general public.
 (4) Every such licence shall be subject to the conditions provided in section 31 including the payment of compensation or royalties and shall specify-
@@ -76,10 +82,16 @@ COMPULSORY LICENCES IN WORKS WITHHELD FROM PUBLIC r 6 u o. b ad l A i c s a p h 
 (c) such other matters as may be considered relevant by the Board.
 (ii) in case of communication of any work to the public by broadcast s ( l a o ) t ti i m n e clu sl d ot in i g n th w e hic re h pea th t e b b r r o o a ad d c c a a s s t t; takes place and different rates - for different time
 (b) different rates for different classes of works; ( ( d c) ) t s h u e ch pr o e th v e a r ili m n a g tte s r t s anda as rds may of b r e oy c a o l n ti s e id s er p ed ayab re le lev i a n nt this by re t g he ard Bo fo ar r d. such works; and l p l a 9 i i n u c c. d b e e E n l n i s x c c a e t f e e e te, o n r r s e i x w c o t n a e o n s o n m t d ic m e o f u o f s r n u t i t c o c h h s a e u t t i h f o p f p e n i e e c r r i o i e i o w o n n d d t o e. r f t o r h e f a e o so f l n i w c s t e o h n r e k ce c u. t n o o a p + b p y l - e T u ri b h g e l h i t c o t, b r w B e y h - o p e b a u r r r e d o b v a li e d s r m c h a ay s p t, t r h a e w o c n i t t i w h c t i h o a n e r b k le t a h, p e o p r i l f p ic p e i a t r e t i r o i i f s o d o n r s m a s t p o is e f f c t i h e t i h f e d i e ed w l t i h o c a r i e k n t ns t t h e h i e e e n
+
+## Provision 10
+
 10. Cancellation of licence.-The the licensee, cancel the licence Board may, after giving an opportunity of being heard to on any of the following grounds, namely:-l c ( i o a c m e ) n m t c h e u a n t i o c r a th ti e w on it l h ic in ens o t e f h e e th t h e im as e wo f e a r x k il t e en d d to ed to pu re o b n - l p ic u th b e l b is a y h pp b l t r i h o c e a a d ti w c o a o n s rk t of w or t i h th e p in e l r i f c o e t r h m n e se t e t i h m; e e wo s r p k ecif in ied pub i l n ic th o e r a ( n b d ) that the licence was obtained by fraud or misrepresentation as to any essential fact;
 (c) that the licensee has contravened any of the terms and conditions of the licence.
 CHAPTERV
 COMPULSORY LICENCE TO PUBLISH OR COMMUNICATE TO THE PUBLIC THE WORK OR TRANSLATION fflEREOF
+
+## Provision 11
+
 11. Application for licence. - (1) An application for a licence under section 31A to publish communicate to the public the work or translation thereof, in any language, any unpublis or hed work or any work published or communicated to the public and the work is withheld from the public in India, the author is dead or unknown or cannot be traced, or the owner of the copyright in such work cannot be found, shall be made by any person in Form III and shall be accompanied by the fee specified in the Second Schedule:
 Provided that in case the desired author is dead such application.for publication of the work can be made only if there is a failure to publish the work within the time specified by the Central Government as provided in sub-section (6) of section 31A.
 (2) Every such application shall be made in respect of one work only and in respect of translation of a work into one language only.
@@ -91,14 +103,23 @@ Provided that in case the desired author is dead such application.for publicatio
 (e) in case of communication to the public of the work the medium in which it is to be communicated to the public. O lic f e fi n c c ia e l ( s 6 h G a ) a l z l e T t h t b e e e se g a n r n t a d nt to on o th f t e he e o v t e w h ry e e r bsi p t s e u a c r h ti o e f s li t c c h e o e n nc c C e e rn o e p d s y. h r a i l g l, ht as Off s i o c o e n an as d p th o e ss B ib o l a e r, d b a e nd no a tif c ie o d py i o n f t t h h e e t i o n 1 t 2 o. be c M o d n a e n s p i n d e o e r s ra it t e io d o n f b d y e t t h t e e h r e m fo a in l p l p i o n l w i g c i a n n r g t o. y -s a - l T ti h e e s. - B T o h a e rd m B ay oard whil s e hall de d t e e t r e m rm i i n ne ing t t h h e e a r m o o y u a nt lty o sh f al r l oy t a a l k t e y
 (a) the prevailing standards of royalties with regard to such works; and
 (b) such other matters as may be considered relevant by the Board. l 1 i 3 c. en E s x e t e e, ns i i f on it is o s f ati t s h f e ied per th io at d th o e f l l ic ic e e n n s c e e e.- was TI f 1 o e r suf B fi o c a i r e d nt m r a e y as, ons on u th n e able app t l o ica p t r io o n duce of a t n h d e publish the translation or reproduce the work or communicate the work to the public within the period specified in the licence, extend such period.
+
+## Provision 14
+
 14. Cancellation of licence. -The Board may, after giving an opportunity to the licensee of being heard, cancel the licence on any of the followinggrounds, namely:-· t ( h a e ) th p a u t bl t i h c e t l h i e cens w e o e rk ha w s ith fa in iled th t e o p ti r m o e duc s e pe a c n if d ied pub in lish the suc l h icen w c o e rk or or w co it m hi m n uni t c h a e te tim t e o extended on the application of the licensee;
 (b) that the licence was obtained b:>f4raud or misrepresentation as to any essential fact;
 (c) that the licensee has contravened any ofthe terms and conditionsof the licence. s 1 u 5. b- N se ot c ic ti e on for termination of licence. =-Notice for termination of licence under proviso to (I) or sub-section (2) of section 32.B shall be served on the person holding the licence by the owner of copyright in Form IV.
 16. Notice for publication of a work in case of death of original owner. The Central Government, if decides to make a request under sub-section (6) of section 3 I - A, shall specify a minimum period of six months and a maximum of one year for publication of work by the heirs, executors or legal representatives of the author of work.
 CHAPTER VI
 COMPULSORY LICENCE FOR BENEFIT OF DISABLED
+
+## Provision 17
+
 17. AppJication for licence. -(I) An application for a licence under section 31B to publish any work in any format useful for person with disability shall be made in Form V and shall be accompanied by the fee specified in the Second Schedule.
 (2) Every such application shall be made in respect of one work only
+
+## Provision 18
+
 18. Notice of application. - (I) A copy of application under rule 17shall be served by registered post on the owner of copyright and if the owner of such copyright is not known or I? 3(i)l is not traceable, a copy of the application shall be served by registered post on the publisher whose name appears on the work.
 (2) The Board shall give an opportunitoyf being heard to the owner of the copyright and the applicant and also, wherever practic:l'?iolt1ot,any person claiming any interest in the copyright of the work, and shall take such evidence m respect of the application,as it deems fit.
 (3) If the Board is satisfied that the Ilceece for publicationof the work in-the format applied for may be granted to the applicant, or if there are more applicants than one, to such of the applicants, as, in the opinion of the Board, wosld best serve the interest of the disabled persons, it shall direct the Registra.r ofCopyrirJr,f!tn grant licence accordingly.
@@ -108,15 +129,27 @@ COMPULSORY LICENCE FOR BENEFIT OF DISABLED
 (d) the rate at which royalties in respect of the copies of such work sold to the disabled persons shall be paid to the owner of the copyright in the work; and
 (e) the person to whom such royaltiesshall be payable.
 (5) The grant of every such licence shall, as soon as possible, be notified in the Official Gazette and the website of the Copyright Office and the Board and a copy of the licence shall be sent to the other parties concerned.
+
+## Provision 19
+
 19. ?anner of determining royalties. - The Board shall determine the royalties payable to the owner of the copyright under sub-section (4) of section 31 B. The Copyright Board may while determining royalty shall take into consideration the fo:!owing:-
 (a) the proposed price at which a copy of such work shall be made available to disabled persons;
 (b) the prevailing standards of royalties in regard to such works taking into consideration; (c) the cost involved in making the accessible formats for the disabled person; and
 (d) such other matters as may be considered relevant by the Copyright Board.
+
+## Provision 20
+
 20. Extensiomi ot the period of licence. -_The Board may, on the application of the licensee and after notice to the owner of the copyright, wherever practicable, if it is satisfied that the licensee was for sufficient reasons unable to produce and publish the work within the period specified in the licence, extend such period.
+
+## Provision 21
+
 21. Cancellation of licence. - The Board may. after giving an opportunity of being heard to the licensee, cancel the licence on any of the following grounds, namely:-
 (a) that the licensee has failed to produce and publish such work within the time specified in the licence or within the time extended on the application of the licensee;
 (b) that the licence was obtained by fraud or misrepresentation as to any essential fact;
 (c) that the licensee has contravened.any of the terms and conditions of the licence; p (d u ) b t l h i e shi o n wn g er in th o e f t s h am e e cop fo y r r m ig at ht w h i a th s s s a am ti e sfied or t l h o e we r r eq p u r i i r c e e m f e o n r t w o h f ic t h he c d o is m ab p le u d lsor p y ers l o i n cenc b e y was granted.
+
+## Provision 22
+
 22. Notice for termination of licence.- Notice for termination of licence granted under sub-section (3) of section 31B shall be served on the person holding the licence by the of copyright in Form IV. owner
 CHAPTER VII
 STATUTORY LICENCE FOR COVER VERSIONS 2 b 3 e. i N n o g tke a sou fo n r d m r a e k c i o n r g din C g ove in r re V sp e e r c si t on. of - an ( y I) l A it n e y rar p y er, so d n ram i a n ti t c end o i r ng m t u o si m ca a l ke w a ork cover unde v r ers s i u o b n, section (I) of section 31 C shall give a notice of such intention to the owner of the copyright t i h n e such works and to the Registrar of Copyrights at least fifteen days in advance of making cover version and shall pay to the owner of the copyright in the original literary,dramatic m an i d nim m u u m sical of f w if o t r y ks t, hou a s l a o n n d g w c i o th pies the and not i i f ce th, e th n e um a b m e o r unt is m o o f re, roy f a o l r tie a s ll d t u h e e c in opi r e es s pe o c f t of a version to be made, at the rates determined by the Board in this regard under rule 27 cov a e n r d provide copies of all covers and labels with which the cover version is to be sold.
@@ -133,6 +166,9 @@ Explanation: For the purpose of this rule "cover version" means a sound recordin
 (h) the details of the advance payment of royalties paidas determined by the Board in this regard under rule. 2 v w 4 e o. rs r i k C o s n, ond e t i h x ti e c o e n p p s t ro t d o t u o c th e b e e r s e f h x o a t l e l l l n o t w m ed a as inta m w in h a il y e b th e e ma t i e n k c t in e h g g n r ic it c a y o l v l e y o r f n th e v e c en e o i s o r s n i a. g r i y n · a f - o l -( r l 1 it ) t e h r e a W ry p h, u il r e p d o ra s m e ma a t k i o c i f ng m or t a h k e m in u c g s o i v c e t r a h l e version. o o c r r on l l f a a u b y s e e o l u ( t 2 i t n h ) o e c T r l h u p g e d u e i b n c t o l g u v i e c r p a s a n i s y m v i to l e l a a r r s b t i h e o e l n to o id r t s h e h a c n a t a t l r l i to t o y n f no t o t h f e or b th e o i e n ri i l o s g a s y i r u n i e c g a d a l i r s n d i o n ? u o s n l r a o d n u y w nd r e e b fo c s r r i o m e te r c d o i r o n h d f g a i v n p w i g a n h. c g ic k h d a e g s i i i s n g g n li o k r o e r l w y c i o t t h o lou m r an i y s s le c a h co d e v m er e or
 (3) The cover version shall not use the label of the original sound recording and shall state in bold letters on the cover that it is a cover version made under section 31 C. contain ( t 4 he )T n h am e e cove o r r d v e e p rs i i c o t n in s a h n a y ll w p ay rom any ine p n er tl f y o d rm isp e l r a o y f t a h n e e n a a r m li e e s r s o o f i u n p n c e d o r r f r e o p c r o o m r r a d e t i r e n s d g a. n o d f t s h h e all sam n e ot cinematographfilm in which such sound recording was work or any 2 v a 5 e d. r d s i i t N o i n o o n ti a c l u e nd c e f o r o p r i a e m s li a d c k e u n i r n s i e g ng a g th d r e d a i n t p i t o e e n r d a i l o u d nd f e c o r r o? w s i e h e c i s t c i h o o n f h C e ov g e C a r ve af v te n e r o n t i i o c g n e ivi f n o. g r -A m no a ti k c p i e e n r g so a n n co d ve w r i h n o te v n e d m r s si a o d n e to c u m o n v a d e k r e e r s n e o c ti t c io e n u 3 nd t e C r or rul d e es 2 ir 3 ing an to d c c o o n m tin p u l e y w w i i t t h h a th ll e th m e ak c i o n n g dit o i f on c s over inc v l e u r d si i o n n g t s h h e all pa g y i m ve en fr t es o h f a a d d v v a a n n c c e e royalties determined by the Board in this regard under rule 27. 2 p 6 r. in M ci a p i a n l ta p i l n a i c n e g of o b f usi r n e e c s o s rds. a re -( gist t e ) r T c h o e nta p i e n rs i o n n g th m e ak d i e n ta g ils cove o r f to v ta e l rsi n o u n mbe s r hall of m c a o in p t i a e i s n m at ad i e t, s sold and number of copies remaining in stock, except in the case of sale by on-line downloads.
 (2) The person making such cover version shall maintain separate books of accounts containing particulars about the total expenditure in making cover version under different heads of expenditure along with total income derived from the sale of number of copies of such cover version. TI-IE GAZETTE OF INDIA: EX1RAORDINARY PART11--SEC. 3(i) r p d o e e f u l r e ) m v t y h a i e n s a s t u p io t e ( h r n e 3 s o x o ) r t n r i a s T o c e f h t d s e m the a re a a k t c g p i o e e n t r n r h g s d t e o s i n r, c o o r o v r w m e e r n g r a e i p k s r t i c v e e n o e s r s g e r s t s. n i t o s a a u n n t c i d h ve s b h c o a ov l o l e k r on s be o v h f e o is r p s a e i c n o c b n o e u h n f a o ts a l r f nd in, d k s u · p i e f r e p i n c n t e t g a i e t o d t n t e h h d e e, to p b th u r th i s e e n i y n c e o i m w s p s n a a e y r l p h o o l b a u o t c r a s f e i r n i o g w f h c it t o b h s p us i o e i p r n s r e i h o s o i s f s r
+
+## Provision 27
+
 27. Manner of determining constitution either royalties. - (I) The Board shall immediately after its i n n o v ti i c te e s o u f gg it e s sti i o n n te s ntio f s o n u r o d to m e o t t f e u ix rm r o o i r n y i a on n lt g ie t r h s e e ce fo ip r t m of ak a in re g qu c e o s v t er fro ve m rsio a n ny i u n n t d e e r r este s d ectio pe n rson 31 C giv a e nd pu m b a li y c t m G he a a z j e o B t r t o e a p rd a ( r. 2 a t n ) d o T f h th e th e e n s o a c m t o i e c u e ntr t y u o nd b a e e n r d re s s u - h p b a u - l s l b e l c i p s ti o h o s e n t d th ( e i I n ) sa tw m sh o e all d o a n b i e ly th p e n u e b w w s li e s b h s e p it d a e per b s o y f t t h h h e e av C i B n o o g a p rd y ci r r i c g i u n h la t t t h i O o e f n fi O ce f i f n ic a i t n a h d l e
 (3) Any owner of copyright version or any other interested or any person involved in the business of making cover f o p o f u r b m r l o a ic y ts a. n lt o i t e ic s e to un b d e er fix s e u d b-r i u n le clu ( d 1) i p n er m g so d a n y iffe m r g e i a n v y t e w s ra u i t t g e h s g in es f t o i t o h r n ir s d t i y ff w e d i r a t e h y n s t a f d r w o e m q o u rk a t s t h, e e e J d v a a i n d te e g n u c o a e f g p e a u s s b, m l t i o e c d a i t t a h i e on r a a n te d of
 (4) The Board shaJI, after giving made relevant suggestions under sub-rule an (3 o ), pp co o n r s t i u d n er ity s o u f ch be s i u n g g g h e e s a ti r o d ns t, o t a h s e it pe d r e s e o m ns s f w it h. o c s th e o e c n ti s o s i n u d g e g r ( ( a 5 e 2 t ) s ) i t o i T o n o h n f e t s h, e sec B f t d o i o o e a l n t J r e d o rm w 3 i s n 1 i h n e a C l g l fa t. h c e t T w o h r i r e t s h o, i y n n a a lt m a i B e e o s p l a e y r r p d: i a o y d w ab h o l f i e Je tw to o de th m t e e on r o t m h w s n i e n r i f n ro g m o t f he t t h h e e roy c la a o s l t p ty y d r a i t s g e h h aJ t o J f un r t d a e k e c r e eip s i u t n b t o o f
@@ -155,8 +191,14 @@ WORKS AND SOUND RECORDING r i t i a p s o 2 n o n n o u 9 y d u. t b a a t n h h
 (i) Name, if any, of the programme in which the works are to be included;
 (j) Details of time slots, duration and period of the programme in which the works are to be included; ·
 (k) Details of the payment of royalties at the rates fixed by the Board; and (I) Address of the place where the records and books of accounts are to be maintained for inspection by the owner of rights.
+
+## Provision 30
+
 30. Maintaining of records.-(1) Records containing the details of the owners in respect of total number of works broadcast, the details of such works and the time slot, duration and period of the broadcast shall be maintained by the broadcasting organisation at its principal place of business and shall be open to inspection on prior notice by the owner of rights or his duly authorised agent or representative in the works during business hours and may obtain copies of relevant extracts from such records at their cost. The broadcasting organisation shall maintain separate records for radio broadcasting and television broadcasting.
 (2) The broadcasting organisation shall maintain separate books of accounts for communication to publicby way of broadcast containing such details as may be determined by the Board at the time of fixing the rate of royalty and render to the owners of rights such reports and accounts.
+
+## Provision 31
+
 31. Manner of determining royalties. - (1) The Board shall immediately after its constitution either suo motu or on receipt of a request from any interested person, give public notice of its intention to fix royalties for communication to the public of literary or musical work and sound recording under section 31 D and may invite suggestions for determining the same. Such notice shall be given separately for radio and television broadcasting. 'IWTII-? 3(i)
 (2) The notice under sub-rule (1) shall be published by the Board in the Official Gazette and shall be re-published in two daily news papers having circulation in the major part of the country and shall be posted on the website of the Copyright Office and the Board.
 (3) Any owner of copyright or any broadcasting organisation or any other interested within thirty days from the date of publication of public notice under sub-rule (1) person may shall give suggestions with adequate evidence as to the rate of royalties to be fixed including different rates for different works and different formats.
@@ -201,6 +243,9 @@ LICENCES FOR TRANSLATIONS
 (a) the proposedretail price of a copy of the translation of the work;
 (b) the prevailing standards of royalties with regard to translation of works; and
 (c) such other matters as may be considered relevant by the Board. 3 a li 6 n c. d en E s a e x f e t t e e r ns w i n o as o n tic f e o o r f to t s h u e t f h f e i p ci e e o r w n i n t o er d re o as f o o l n f ic s e t n h c e e. u c n o ab p - l y e Th ri e g to ht p,w r B o h o d er a u e r v c d e e. r m a a n y d p, r p a o c u n t b i t l c h i a e sh b a l t e h p e, p if li t i r c t a a n i t s s i l o a s t n a io t o i n s f fi t e h d e wit l h t i h c in a e t nse t t e h h e e period specifiedin the licence, extend such period. opportunityof
+
+## Provision 37
+
 37. Cancellation of licence. -The Board may, after givingthe licensee an being heard, cancel the licence on any of the following grounds,namely:-
 (a) that the licensee has failed to produce and publishthe translation within the time specified in the licence or within the time extended on the applicationof the licensee;
 (b) that the licence was obtained by fraud or misrepresentationas to any essential fact; and
@@ -209,6 +254,9 @@ CHAPTERX
 RE-PRODUCTION OF
 LICENCE FOR PUBLICATION, TRANSLATION AND WORK 3 s 8 ec. tion App 3 l 2 ica a t n i d on se fo c r tion licen 3 ce 2. A - to ( p 1 u ) b A li n sh ap or pli to cat t i r o an n sl f a o t r e a l a i n c y ence wor u k nde i r n a s n u y b-se la c n ti g o u n age (lA or ) o to f reproduce any publishedwork shall be made in Form VII and shall be accompanied by the fee specifiedin the Second Schedule.
 (2) Every such application shall be in respect of one work only and in respect of translation of a work into one language only. TI-IE GAZEITE OF INDIA: EXTRAORDINARY !'ART II SEC. 3(1)
+
+## Provision 39
+
 39. Notice of application. - (1) A copy of such application shall be served by registered post on the owner of copyright
 (2) The Board shall give an opportunity of being to the applicant and also, wherever practicable, to any person claiming any interest in the copyright of the work, and may take such evidence in respect of the application, as it may deem fit.
 (3) If the Board is satisfied that the licence for a translation of the work in the language or for publication or for reproduction of the work, applied for may be granted to the applicant, or if there are more applicants than one, to such of the applicants, as in the opinion of the Board, would best serve the interest of the general public, it shall grant a licence within a period of two months.
@@ -218,22 +266,43 @@ LICENCE FOR PUBLICATION, TRANSLATION AND WORK 3 s 8 ec. tion App 3 l 2 ica a t n
 (c) in the case of translation of the work, the language in which the translation shall be produced and published; and
 (d) the person or persons to whom such royalties shall be payable.
 (5) The grant of every such licence shall, as soon as possible, be notified in the Official Gazette and shall be posted on the website of the Copyright Office and the Board and a copy of the licence shall be sent to the other parties concerned.
+
+## Provision 40
+
 40. Manner of determining royalties. --The Board shall determine the royalties payable to the owner of the copyright under clause (i) of sub-section (4) of section 32 and clause (i) of sub-section (4) of section 32A of the Act. The Board may while determining the royalty shall take into consideration the following, namcly->-
 (a) the proposed retail price of a copy of such work;
 (b) the prevailing standards of royalties with regard to such works; and
 (c) such other matters as may be considered relevant by the Board.
+
+## Provision 41
+
 41. Extensi-. if the period of iicence.-The Board may, on the application of the licensee and after notice to the owner of the copyright, wherever practicable, if it is satisfied that the licer.s;e was suffic ent reasons unable to produce and publish the translation or for publish or reproduce the: work within the period specified in the licence, extend such period.
+
+## Provision 42
+
 42. Cancellation of licence. The Board may, after giving the licensee an opportunity of being heard, cancel the icence on any of the fol lowing grounds, namely.->
 (a) that the licensee has foiled to produce and publish such work within the time specified in the I or within the time extended on the application of the licensee; 'l.WTII--? 3(i)
 (b) that the licence was obtained by fraud or misrepresentation as to any essential fact; and
 (c) that the licensee has contravened any of the terms and conditions of the licence.
+
+## Provision 43
+
 43. Notice for termination of licence. -Notice for termination of licence under proviso to sub-section (1) or sub-section (2) of section 32-B shall be served on the person holding the licence by the owner of copyrtght in Form IV of the First Schedule annexed to these rules.
 CHAPTER XI
 COPYRIGHT SOCIETIES
+
+## Provision 44
+
 44. Conditions for submission of application for registration of copyright society. - (1) Any association of persons, having an independent legal personality, comprising seven or m th o e re pu a rp u o th se ors of an c d ar o ry th i e n r g o o w n ners the b o u f si r n i e g s h s ts o ( f he i r s e s i u n in a g fte o r r re g f r e a rr n e t d ing to lic as enc " e th s e a in pp re li s c p a e n ct t") of fo a rm r e i d ght fo o r r set of rights in specific categories of works may file with the Registrar of Copyrights an application in Form VIII for submission to the Central Government for grant of permissionto such business and for its registration as a copyright society. The Central Government c m a a rr y y g o r n ant registration of the society for a period of five years under sub-section (3A) of section 33.
 (2) An application under sub-rule (1) of rule 44 shall be signed by the Chairman, all other members of the Governing Council (by whatever name called) with such number of p au e t r h so or n s s a e n l d ect o e t d her fr o o w m ners amon o g f rig th h e t, i m f e a m ny b, ers for o th f e th p e urp s o o se ciet o y f t c he ons a i d s m tin in g istr o a f tio e n qua o l f n th u e mb s e o r ciet o y f and the Chief Executive Officer of the applicant (who need not be a member).
 (3) The business of issuing or granting licence in respect of literary, dramatic, musical and artistic works incorporated in a cinematograph film or sound recording shall be carried out only through a copyright society duly registered under section 33 of the Act.
+
+## Provision 45
+
 45. Membership of Copyright Society. -Membership of every copyright society shall be open to all the authors and other owners of a right or set of rights in specific categories of works for which it is registered.
+
+## Provision 46
+
 46. Conditions for grant of permission to carry on copyright business. -{ l) An applicant referred to in rule 44 for registration of it as a copyright society shall not be eligible to be considered for such registration unless-
 (i) the instrument by which the applicant is established or incorporated creates a commitment on it to deal with only the business of issuing or granting licences in respect of a right or set of rights in specific categories of works and other activities ancillary thereto; and
 (ii) the applicant is willing to comply with the provisions of the Act and the rules rights in specific categories of works to any other person or copyright society: administering rights corresponding to the right or set of rights administered by the applicant the right or set of rights administered by the applicant, or for administering in India the rights . Application and conditions for re-registration or renewal of existing copyright society. -(I) A Copyright society registered section and desirous of carrying on the business as a copyright society shall submit an application for re-registration in Form-IX to
@@ -246,14 +315,23 @@ COPYRIGHT SOCIETIES
 Provided that no such application shall be rejected without giving an opportunity of being heard to the applicant. Registra ( r 2) of U C po o n pyr th ig e ht r s eg sh i a s l t l ra i t s i s o u n e o a f ce a rti c fi o c p at y e rig o h f t r s e o g c i i s e t t r y ati b o y n i t n he Fo C rm e - n X tral un G de o r vern h m is en h t, and a t n he d seal. (3)0n and from the date of its registration as specifiedin the certificate of registration, the copyright society shall be entitled to commence and carry on the permitted'copyright business in the name by which it has been so registered and the applicant shall -
 (a) maintain its own website giving all information pertainingto its activities; and ( m a b c a c ) o n u a h n g a t v a e n e m ts en p t ro a p n e s d r uch ot i h n e f a r r s ast C r ru e h c q i t e u u f r i e re E d xe s c t s a u u f t c f i h ve ap as p O o f o i f n f i f c t i e c e e r d, at b l t i u h c e i e ld n t i s i n m i g n e g a o o n f f d f a ic p e n p r e s l c, y es i s n a g r l y eg fo a r l r o o e f f f g f i i c c is i e a t r l s r s atio a f n n o d r.
 (4) The Copyright Society shall carry on business of issuing or granting licences only in respect of the right or the set of rights in the specific categories of works for which it is registered and shall not issue or grant licence in respect of any other right or set of rights in those or other categories of works for which it is not registered.
+
+## Provision 50
+
 50. Order of inquiry, suspens'ion of registration and appointment of administrator.--(1) If the Central Government, on a complaint of the Registrar of Copyrights or a member of the copyright society, has reason to believe that the copyright society is being managed in a manner detrimental to the interests of its members concerned or for non-compliance of requirements under section 33A, sub-section (3) of section 35 and section 36 of the Actor any change carried out in the instrument by which the copyright society is established or incorporated and registered by the Central Government, without prior notice to it shall, provide a copy of the complaint to the society and require the society to submit a written statement within fifteen working days.
 (2) If, after considering the written statement furnished by the society, the Central Government is prima facie satisfied:-
 (a) it shall order an inquiry under sub-section (4) of section 33, into the allegations and appoint an inquiry officer not below the rank of a Deputy Secretary to the Government of India for holding an inquiry. During inquiry, if the Central Government is of the opinion that in the interests of the members concerned, it is necessary so to do, it may, by order, suspend the registration of the society for a period not exceeding one year, and shall appoint an administrator to discharge the functions of the copyright society; or
 (b) it may, in the interests of the members concerned, suspend the registration of the society for a period not exceeding one year and appoint an administrator to discharge the functions of the copyright society and further order an inquiry as per clause (a).
 (3) The person appointed as administrator shall be a person with sufficient experience in administration or accounting of copyright matters.
+
+## Provision 51
+
 51. Procedure for holding Inquiry.- (1) The inquiry officer appointed under rule. 50 shall conduct the inquiry having regard to the principles of natural justice.
 (2) The inquiry officer may, if he considers necessary, engage a chartered accountant or an audit officer in the office of the Comptroller and Auditor-General oflndia or any legal, financial, copyright consultant to assist him in the inquiry.
 (3) The copyright society concerned shall render all assistance and shall make available all such documents as may be called for by the inquiry officer to enable him to complete the inquiry within a period of three months or such further time as may be allowed by the Central Government. 'IWTII-? 3(i)
+
+## Provision 52
+
 52. Powers and Functions of the Administrator.- (I) On appointmentof the administrator s s u o o nd c c e i i r e e t t y y ru o s l t e h h a e l r l 50 t v h e r a s e t n ad t i h n w e i h t g h im ene su r a a b n l d -se b c a t o l i l o d n y oth s e h ( r a 5 ll ) re o s p f ta r n e s d s e e c n ti d t o a i n s ti s v o e l 3 v 3 ed o b. f od t i h e e s A or ct, co a m ll m p i o tt w ee e s rs o o f f t t h h e e c c o o p p y y r r i i g g h h t p s b t e e an r fo i d o re d re o t ( f h v 2 e i ) s v u e e s d T x p h p e e a n i t r s y i a t o h d n e o m. f i e n t n h i d s e tra o p t f o er r t i h o e d s p h o a e f l r l io su d a s r p r o a e n f n g s e s i u o s n p f e o n r f s a i i o t l h n i e ng f r o w e r c h o t i n h c s e h t i i r, tut t i r h o e e n m b a o i d n o i i e f n s g the t s e o rm d s, i u s p s e o e l r x v s c e e l d d u e d d in bo g s d h i t a e h l s e l s 5 o 3. cie C t a y nc a e s lla s t u io ch n m o ay f re b g e ist c r a a n t c io el n led of by a t c h o e py C ri e g n h tr t al so G c o ie v t e y rn.- m T e h n e t a r f e t g er istr g a i t v io in n g o t f he a c c o o p p y y r r i i g g h h t t society a reasonable opportunity of being heard, if f ( o a u ) nd any to o b f e th un e tru p e arti o c r ul i a n r c s orre fu ct rnis a h n e d d m i i n sle th a e di a n p g p in lication for registration is, at any time, any manner; or
 (b) after holding an inquiry by an officer duly appointed by the Central Government, the Central Government is satisfied that--
 (i) the copyright society failed to cooperate with the inquiry officer;
@@ -273,8 +351,14 @@ Provided that in case of literary or muskal works the work along with the record
 (3) or other owner to the rights under the be free to withdraw agreement laid down in such authorisation the agreement. included in the
 (4) The royalty, for any Dr cmematograph film, shared on equal basis with assignee of copyright the utilisation of such work in any form other than for the commanication to the public of the work.along with the cinematograph film in a cinema hall shall not be assigned to any other copyright society other than to the society for which it is intendedto be registered.
 (5) The right to receive royalty, for any literary or musical work included in the sound recording which does not form part of any cinematograph film, shared on equal basis for any utilisation of such works with the assignee of copyright shall not be assigned to any other copyright society other than to the society for which it is intended to be registered.
+
+## Provision 55
+
 55. Conditions subject to which a copyright society may issue licences, collect royalties and distribute such royalties.- (1) A copyright society may issue licences and collect royalties in accordance with Tariff Scheme in relation to the right or the set of rights in the specific categories of works for which the copyright society is registered as it has been authorised to administer in writing by the members for the period for which it has been so authorised.
 (2) The royalty so collected shall be distributed in accordance with the Distribution Scheme subject to a deduction not exceeding fifteen per cent. of the annual total collection on account of administrative expenses incurred by the copyright society and a further deduction not exceeding five per cent. for the Welfare under rule 71. P re ro g v i i s d t e r d ation that dedu a ct cop u y p rig to ht tw s e o n c t i y ety pe m r ay cent initial tot p al erio co d lle o c f tion two on yea · r a s ccount of i o ts f administrative expenses incurred by the society.
+
+## Provision 56
+
 56. Tiuiff Scheme (1) As soon as may be, later than three months from the d s s a h e t a t e l t l in o g n fram o w u e t hich t a he sc a h n e c a m o tu e p re.- yri o g f a h n t t d ari s f o f q c u i a e to n ty tu b m e has ca o l b f le e d come entitled to com p m r e o n p ce o u s n e d s er it to s se c c c t o i o o p ll n y ec r t igh 3 i t A n bu o re f si s n p th e e e s c s t, Ac o t i f t administered by it. right OJ' r,1ery copyright society shall display by posting it on its website.
 (3) The Tariff Scheme shall indicate the separate rates for-different categories of users; media of exploitation, ls telephone, broadcast or internet;
 (c) dH)erenttypes of exploitation by an individual or by groups or multiple use or for advertising;
@@ -284,6 +368,9 @@ Provided that in case of literary or muskal works the work along with the record
 (5) The copyright society shall collect the royalties a licensee advance where the Tariff Scheme provides for lump sum payment of royalties cases where the Tariff Scheme provides for payments in installments, each instaHment shall be collected in advance. However, in cases where the Tariff Scheme provides for the payment of royalties based on actual use, the copyright society may collect an advance at the time of issue of licence and settle the final payment based on actual use at the end period for which the licence is issued or granted.
 Provided that the copyright society shall. not receive any payment in the nature of minimum guarantee from alicensee whose royalty payments are based on actual use which are to be settled with the society· at the end of the licence period except where, any exceptional circumstances are specifically included i!l ":'ariff Scheme and the individual case has been approved by the Governing Council.
 (6) The copyright society may revise the Tariff Scheme periodically but not earlier than a period of twelve months by following the rules. It shall publish the date of coming into of the revised Tariff Scheme at least before two months in advance and the same shall be posted its website. ras GAZEITE OF INDIA; EXTRAORDINARY PART --Sr:c. 3(i)
+
+## Provision 57
+
 57. Appeal to the Board on Tariff Scheme.- (l)Any person aggrieved by the Tariff Scheme may appeal to the Board under section A along with the fee specified in the Second Schedule.
 (2) The Board, if satisfied with the grounds of the appeal, shall
 (a) serve a copy of the appeal to the copyright society; and
@@ -294,6 +381,9 @@ Provided that the copyright society shall. not receive any payment in the nature
 (a) the prevailing standards of royalties in regard to such commercial exploitation of works; and
 (b) such other matters as may be considered relevant by the Board.
 (6) The Board shall dispose of the appeal within a period of three months from the date of its filing.
+
+## Provision 58
+
 58. Distribution Scheme.- (I) A copyright society shall frame a scheme to be called the "Distribution Scheme" setting out the procedure for distribution of royalties specified in the Tariff Scheme among the members whose names are entered in the Register of Authors and Owners maintained under clause (i) of rule 59 for the approval of the General Body of the c s o o p ci y e r t i y g, h a t s so so c o i n ety as has ma b y eco b m e e, b e u n t tit i l n ed no to ca c se omme l n a c t e er tha i n ts c th o r p ee yri m gh o t nth b s usin f e r s o s m. the date on which a
 (2) The distribution shall, reasonably, be in proportion to the royalty income of the copyright society derived from the grant of licences for right or set of rights in the specific categories of works for which it is administering each author and other owners of right.
 (3) There shall be no discrimination between authors and other owners of rights in the distributiono_f royalties by the copyright society.
@@ -304,6 +394,9 @@ Provided that the copyright society shall. not receive any payment in the nature
 (8) The Distribution Scheme shall ensure that the royalties to all members are distributed at least once in a quarter.
 (9) The copyright society shall not make any payment in the nature of minimum guarantee to its members against the share of royalties due to its members.
 (10) The royalties collected based on the Tariff Scheme for the licensing of the rights in the literary or musical works included in a cinematograph film or sound recording shall be shared on an equal basis with the authors of literary or musical works and the owners of rights in cinematograph film or sound recording under sub-section (I) of section 18.
+
+## Provision 59
+
 59. Management of Copyright Society.-(l)Every copyright society shall have-
 (a) a General Body consisting of all the authors and other owners of right or set of rights in the specific categories of works for which the copyright society has been authorised to issue or grant licences;
 (b) a Governing Council with a Chairman and a minimum of six. other members; and
@@ -320,6 +413,9 @@ Provided that the copyright society shall. not receive any payment in the nature
 (4) The copyright society shall keep a record ofthe members who have given their approval and those who have objected thereto.
 (5) Approval of the Schemes shall be by a majority of members present in person and voting.
 (6) The copyright society shall not amend any approved Scheme except with the prior approval of the General Body.
+
+## Provision 61
+
 61. Meetings of the Society.- (1) Every copyright society shall hold a General Body meeting of all its members as its annual General Body meeting before the 31st day of March every year.
 (2) A special meeting of the General Body called extra ordinary General Body meeting of all its members may also be held, if considered necessary, by two thirds majority of the Governing Council.
 (3) The meetings of General Body and Governing Council shall be held in the town or city in which its registered office is situated or such other convenient place as decided by the Chairman of the society. ,wt 11-? 3(i) t m he eet m in e g e ( t 4 i a n ) n g d Th a t e h n e d n s o a i t t m ic e s e hal s f l h o a r l a l n G d b e e n s e p p r e a o l c s i t f e B y d o t o d h n e y th a m e g e e e w n ti e d n b a g si, te ti s m ha e o l, f l th d b e a e te s i o ss a c u n ie e d d ty. ad b d ef r o e r s e s t o w f en th ty e -on ve e nue da o y f s th o e f
@@ -339,6 +435,9 @@ Provided that the copyright society shall. not receive any payment in the nature
 (v) annual report approved by the General Body giving full and detailed account of all its activities during the year;
 (vi) the list of the members to whom royalties are not distributed and the reasons for the same; and
 (vii) the list of the members to whom royalties have been distributed together with the amounts so distributed. '
+
+## Provision 66
+
 66. Code of Conduct for copyright societies.-Every copyright society shall conform to the following Code of Conduct as follows:-( 1)Every Society shall make available on its website-
 (a) certificate of registration as a Copyright Society;
 (b) basic documents of governance such as memorandum of association, articles of association, constitution or charter;
@@ -380,14 +479,23 @@ CHAPTER XIII
 REGISTRATION
 OF COPYRIGHT 69..—Form of Register of Copyrights physical and electronic form in six parts,.- nam () ely T: h - e Register of Copyrights shall be kept in Part I - Literary works other than compilations including computer programmes, tables and computer data bases and dramatic works. Part II -Musical works Pa III Artistic works Part IV Cinematograph - films Part V -Sound recordings Part VI Computer - programmes, tables and compilations including data bases. computer
 (2) The Register of Copyrights shall contain the particulars specified in Form-XIII.
+
+## Provision 70
+
 70. Application for Registration p c a o r p 1 y ti r c i u g l h a t rs sh of all co b p e yr m ig ad h e t en in tere F d orm i - n XI th V o e f C R an e o d g p i y s e t r v e i e r g ry h o t f.- a C pp o l p ic ( y I a r ) t i i g o E h n v t e s f r h o y a r ll a r p e b p g e l i i s c m t a r a a t d i t o e io n n in f o o F f r o c r r m e h g a -X i n s g V tr e. a s tio in n th o e f accompan (2 ie ) d Eve b r y y th f e uch fee ap s p p l e i c c i a f t i i e o d n in sha th ll e b S e ec i o n nd resp S e c c h t ed o u f le one in w th o i r s k be o h n a l l y f., and shall be e or nclo ow se ne d r (3 w ) i o t E h f v r e a i n r g y h o t a. r p i p g If l i i n c a t a h l t e io co n a py pp s l h i o c f o a u t n i o l o d n o b b e j i e s s c i t g s i n o ub e n m d c it o e t r e n t d l if y ica b b t y e y th th i e s e su a e p o d w p n l e i r b c y an t t h, o e f a w c u h o th o p o y r r m ig a i y n ht h, b is e it f a a n s v h o a a u l u r l. tho b r e two copi ( e 4 s ) E of ve th ry e a w p o p rk li. cation for registration of an unpublished work shall be accompanied by accompanied shall be
 (5) Every:ipplic:itionfor registration of a computer programme by the source and object code.
 (6) Every application for registration in respect of an artistic work which is used or is c t r i i h e d n a a f e p t e n t r a h t r i b e e e c d l f a e f l n e a c m o t t e f o wi b t a h e i n n o i d n f, o g s r e s o c r h u d t a i s o e l e t l h n d c a e t b p i e n t n i o v r a o e e c f l a l a y c p ti o t o h p s m e n i l m i p c i T l a a t a o r n r t a i i d o e a e n t d n o y ha b M s s y g u a c o r b h k a o e s e d n c a s r e, t r i A t s m s i t u c f i a i t c c c d, h a e te w 1 a 9 o u p 9 n rk p d 9 f e r l, o i r c m h t a a o s t t h i a o t t t h b h n e e e e A n sh c R e t a f l e r f l e g e f c o i g t i s r n i t s c r s l a t t u u e h r d c a r h e t e o d f r n u a o e n T g s d r t i a e t a s r d r t a t e e r d m a e t e h t n i a M t o t m n ar a A k b r s t c k o y t, other than the applicant. any person b a e c i c n o g mp r ( e a 7 g n ) i i E e st d v e e r b r e y y d a a a p s s p ta l t a i e c m a e d t n i e t o si n gn f i o n r t u h r e n e d g e f i r o s r t m ra th ti e o o f n a D n in es a r i f e g f s i n d p s a e v c i t t Ac o t c f, o a n n t 2 a 0 i a n 0 rt 0 i i n s, t g ic s t u h w c e h or f k o a ll p o w p w h l i i i c n c h g a, ti i o s n n a c m a s p e h a l a y b ll: l - e b o e f ( ( a b ) ) i i t t h h a a s s n n o o t t b b e e e e n n r a e p g p is l t i e e r d e t d o u a n n der arti t c h l e e D th e r s o ig u n g s h A i c n t d, us 2 t 0 ri 0 a 0 l; p a r n o d cess and reproduced than fifty times.
 (8) Every such applicationcan be filed in the Copyright Office by person or by post or by on line filing facility as providedon the website of the Copyright Office. person w (9 h ) o Th c e laim pe s rso o n r h a as pp a l n y y ing int f e o r r est reg in ist th r e ati s o u n b s j h e a c l t l -m g a iv tt e er no o ti f ce the of co h p is yr a i p g p h l t i o c r at d i i o s n pu to te e s ve t r h y e rights of the applicant to it. w sa it t h is in fied ( th 1 i 0 r a ) t b y o I u f t da no y t s he o o b f j c e o t c r h r t e e i c o tn n r e e s c s to eip su t c o h o f f r t t e h h e g e is a t p r p a a p r ti t l o i i c c n u at l i i s a o r n s re, c g t e h i i e v ve e d n Re i g b n i y st t r t h h a e e r o R a f p eg p C i l s i o c tr p a a y t r i r o i o g n f h, t C e s n o te p r s y ha ri ll g s, u h c t h i s f particularsin the Register of Copyrights. t p d h e a e e r m t t i s im cu e l ( f a 1 i s r t 1, s p ) e g e I n c i f t v i e f t r e h i n e e d s i R n u in c e h g th s i e u s b p tr - a a r a u r p r l t e p i o c l f i u c ( l C 7 a a ) t o r i, s o p o n y o r,, f ri h g i e t f h h e h t o e s r r w e o s r o c h r e k e i s v h e e m s i a n y i,: a t n h y e n a o f t t o e R r b s e a j g e t h i c i s o s f t l t i i d e e o i d r n n s g o a f f b o o s r u u C t c s o h u p c th y h i e n ri q r g c e u h o g i r t r r i s y e s c t t a n r a s e a s s t s i h h o e e nw o o o r r i f th s t s i h n h h e e e
 (12) The Registrar of Copyrights shall give an opportunityof hearing before rejecting the any application filed for registrationof any work. entries ( m 1 a 3 d ) e Th in e th p e roc R es e s gist o e f r r o e f gi C st o r p a y ti r o i n gh i t s s d is ee s m i e g d ned to an b d e i c s o su m ed ple b t y ed R o e n g l i y str w a h r en of C a o c p op y y rig o h f ts th o e r by Deputy Registrar of Copyrights, to whom such authority is delegated. TI-IE GAZETfE OF INDIA: EXlRAORDINARY PARTII-S
 (14) The Registrar of Copyrights shall, as soon as may be, send, wherever practicable, a copy of the entries made in the Register of Copyrights to the parties concerned.
+
+## Provision 71
+
 71. Correction and rectification of entries in the Register of Copyrights (l)The Registrar of Copyrights may, either suo motu or on application of any interested.- person, amend, or alter the Register of Copyrights for the entries specified in section 49, after giving, wherever practicable, to the person affected by such amendment or alteration, an opportunity to show cause against such amendment or alteration, and communicate to such person the amendment or alteration so made.
 (2) The Registrar of Copyrights shall rectify the entries made in the Register of Copyrights after an order is being passed by the Board on an application made by the Registrar of the Copyrights in this behalf under section 50.
+
+## Provision 72
+
 72. Indexes.- ( 1) There shall be kept at the Copyright Office the following indexes both in physical and electronic form for each part of the Register of Copyrights, namely:-
 (i) a general Author Index;
 (ii) a general Title Index;
@@ -395,6 +503,9 @@ OF COPYRIGHT 69..—Form of Register of Copyrights physical and electronic form 
 (iv) a Title Index of works in each language.
 (2) Every Index shall be arranged alphabeticallyin the form of cards.
 73. Inspection of the Register of Copyrights and Indexes The Register of Copyrights and Indexes thereof shall at all reasonable time be open to inspection by any person in such manner and subject to such conditions as the Registrar of Copyrights may specify. The online search or inspection of the Register of Copyrights and Indexes can be utilised by making online payment of fee as specified in the Second Schedule.
+
+## Provision 74
+
 74. Copies and extracts of the Register of Copyrights and Indexes.-{1) Any person shall be entitled to take copies of, or make extracts from, the Register of Copyrights or Indexes on payment of the fee as specified in the Second Schedule subject to supervision as the Registrar of Copyrights may arrange.
 (2) The Registrar of Copyrights shall, on an.application made in that behalf and on payment of the fee specified in the Second Schedule, furnish a certified copy of entries made in the Register of Copyrights and Indexes thereof. 'IWTII-? 3(i)
 CHAPTER XIV
@@ -413,6 +524,9 @@ STORAGE OF TRANSIENT OR INCIDENTAL COPIES OF WORKS . (1) Any owner of copyright 
 CHAPTER XV
 MAKING OR ADAPTING THE WORK BY ORGANISATIONS WORKING FOR
 THE BENEFIT OF PERSONS WITH DISABILITIES
+
+## Provision 76
+
 76. Maintenance of records.- The organisation working for the benefit of the persons with disabilities and intending to adapt, reproduce, issue of copies or communication to public of any work in any accessible format shall maintain at its principal place of business a register containing the following details, namely:-
 (a) the name of the work, author or owner or publisher along with year of publication;
 (b) the details of the accessible format in which the work is produced;
@@ -424,16 +538,25 @@ THE BENEFIT OF PERSONS WITH DISABILITIES
 (b) the accessible format is intended solely for the use of persons with disabilities who cannot enjoy the normal format of the work; and
 (c) any distribution of the accessible format to any person who can enjoy the normal format of the work will lead to stopping the supply of further works in accessible formats and such other legal consequences as are applicable.
 Explanation.-For the purposes of this Chapter, the term "accessible format" shall include Braille, Daisy, large print, talking books, digital formats and all other formats that can be used by persons with disabilities.
+
+## Provision 78
+
 78. Contracts with third parties engaged by organisations working for persons with disabilities·.- An organisation working for persons with disabilities may engage any third ? II-? 3(i) party as its agent to undertake any of the activities permitted under clause (zb) of sub-section
 (1) of section 52, on its behalf and shall enter into appropriate contracts with such third party to ensure that such third party undertakes such activities only on behalf of the organisation and not otherwise.
 CHAPTER XVI
 IMPORTATION OF INFRINGING COPIES
+
+## Provision 79
+
 79. Importation of infringing copies. -{1) Every notice, under sub-section (1) of section 53, shall be made to the Commissioner of Customs, or to any other officer authorised in this behalf, by the Central Board of Excise and Customs in accordance in Form-XVI and shall be accompanied by fee as specified in the Second Schedule.
 (2) The person who gives notice under in sub-rule (1) shall deposit, within the time specified by the Commissioner, such amount as the Commissioner-may deem fit as security having regard to the likely expenses on demurrage, cost of storage and compensation to the importer in case it is found that the works are not infringing copies.
 (3) The Commissioner or the officer duly authorised in this behalf, on arrival of such works, if satisfied, shall suspend the clearance of such works for a period of fourteen days and shall inform the arrival and detention of work to the person who has given the notice.
 (4) At the request of the importer or his duly authorised agent, Commissioner or the officer duly authorised in this behalf, shall inform the name and address of the person who gave the notice.
 (5) The Commissioner or the officer duly authorised in this behalf, shall release the consignment on expiry of a period of fourteen days, in case the person who gave notice failed to produce an order from the competent court having jurisdiction restraining him from releasing the suspended consignment of works.
 CHAPTER XVII Technological Protection Measures
+
+## Provision 80
+
 80. Maintaining of records.-{1) Any person who is permitted to circumvent technological protection measures under clause (a) of subsection (2) of section 65A of the Act may approach any person, who can assist him to circumvent the technological protection
 (2) Any such person facilitating circumvention of technological protection measures for another person shall maintain a record containing details of the person who requested for assistance, containing the following details, namely:-
 (a) the name, complete postal address, photograph, e-mail address and telephone number or other contact details of the person; THE GAZETIE OF INDIA: EXTRAORDINARY (PAKf -SEC. 3(i)
@@ -445,6 +568,9 @@ CHAPTER XVII Technological Protection Measures
 CHAPTER XVIII
 MISCELLANEOUS
 81. Mode of making app}lcations, etc Every application, notice, statement or any other document to be made, given, filed or sent under the Act or under these rules may, unless otherwise directed by t? authority concerned, be sent bf hand or registered post or by online filing procedure made available on the website of the Copyright Office or Copyright Board.
+
+## Provision 82
+
 82. Mode of communication by the Copyright Board, etc.- Even· written intimation from v the Copyright Board, the Copyright Office or the Registrar of Copyrights shall be deemed to have been duly communicated to any person if such intimation is sent to the known address of such person by registerea post.
 83. Fees (1) The feespayable under the Act in respect of any matter shall be as specified in the Second Schedule. I
 (2) The fees may be paid to the Registrar of Copyrights, New Delhi, by a postal order or a bank draft issued by a Scheduled Bank as defined in the Reserve bank of India Act, 1934, or by deposit into a Government Treasury or a branch of the Reserve Bank of India or the State Bank of India under the head of account ? Major Head -0070; 60 Other Services; Minor Head-113; Copyright Registration Fees" or by payment gateway provided in online-filing facility of the CopyrightOffice website copyright.gov.in.
@@ -454,6 +580,9 @@ MISCELLANEOUS
 (6) No fee is required to be paid for taking extracts from Register of Copyrights or indexes for official purposes by the Central Government or the State Government
 84. Right of audience In any proceedings before the Board or the Registrar of Copyrights any party may appear and be heard either in person or by a pleader or other person duly authorised by such party.
 85. Costs The cost incidental to the proceedings before the Board or the Registrar of Copyrights shall be in the discretion of the Board or the Registrar of Copyrights, as the case maybe.
+
+## Provision 86
+
 86. Repeal.-The Copyright Rules, 1958, are hereby repealed without prejudice to anything done under such rules before the coming into force of these rules. TI-IE GAZETIE OF INDIA: EXIRAORDINARY PART ·-SEC. 3(i)
 FIRST SCHEDULE FORM-I Notice of Relinquishment of Copyright See rule 4 To The Registrar of Copyrights, Copyright Office, New Delhi. Sir, In accordance with section 21 of the Copyright Act, 1957 (14 of 1957), I hereby give notice that, with effect from the date of this notice, I do relinquish, to the extent specified in the enclosed affidavit, my rights in the work described in the said affidavit. Yours faithfully, Place Date (Signature) Form of Affidavit referred to above I, of (full name in block letters) do hereby or (address) solemnly affirmation state that-
 (1) I am the author of the work described in the statement below;
@@ -465,8 +594,4 @@ STATEMENT Description of the work:
 (c) Full name, address and nationality of the author;
 (d) Language of the work, if any;
 (e) Name, address and nationality of the publisher, if any; (/) Year of first publication, if any;
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-copyright-act-f20d9f8f2b-a4856793e586#Provision 21]]
 

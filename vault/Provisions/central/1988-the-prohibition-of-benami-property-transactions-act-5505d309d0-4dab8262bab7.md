@@ -81,11 +81,7 @@ PROHIBITION OF BENAMI TRANSACTIONS
 
 **Citation candidates**
 
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 53A]]
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 2]]
-- [[Provisions/central/1932-the-indian-partnership-act-46715dbaf9-5447d63d50c6#Provision 4]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+- [[Provisions/additional/legislation-act/central/1680fc9521470689-0b8f7c063d89#Provision 3]]
 
 ## Provision 3
 
@@ -110,13 +106,13 @@ PROHIBITION OF BENAMI TRANSACTIONS
 CHAPTER III
 AUTHORITIES
 
+**Citation candidates**
+
+- [[Additional Documents/legislation/central/f1d84fb27697e72f-ae3d6671f611]]
+
 ## Provision 7
 
 7. Adjudicating Authority.—The competent authority authorised under sub-section (1) of section 5 of the Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976 (13 of 1976) shall be the Adjudicating Authority to exercise jurisdiction, powers and authority conferred by or under this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1976-the-smugglers-and-foreign-exchange-manipulators-forfeiture-of-property-5d59600586-c92ec5314fff#Provision 5]]
 
 ## Provision 8
 
@@ -182,10 +178,6 @@ AUTHORITIES
 (5) For the purposes of this section, “reporting entity” means any intermediary or any authority or of the Central or the State Government or any other person as may be notified in this behalf.
 Explanation.—For the purposes of sub-section (5), “intermediary” shall have the same meaning as assigned to it in clause (n) of sub-section (1) of section 2 of the Prevention of Money-Laundering Act, 2002 (15 of 2003).
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-prevention-of-money-laundering-act-cb3a1ee90b-3972436c55c3#Provision 2]]
-
 ## Provision 20
 
 20. Certain officers to assist in inquiry, etc.—The following officers shall assist the authorities in the enforcement of this Act, namely:—
@@ -199,15 +191,6 @@ Explanation.—For the purposes of sub-section (5), “intermediary” shall hav
 (h) officers of the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992);
 (i) officers of any other body corporate constituted or established under a Central or a State Act; And
 (j) such other officers of the Central Government, State Government, local authorities or banking companies as the Central Government may, by notification, specify, in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 117]]
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 5]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 36]]
 
 ## Provision 21
 
@@ -505,6 +488,9 @@ OFFENCES AND PROSECUTION
 (2) The penalty under sub-section (1) shall be imposed by the authority who had issued the summons or called for the information.
 (3) No order under sub-section (2) shall be passed by the authority unless the person on whom the penalty is to be imposed has been given an opportunity of being heard:
 Provided that no penalty shall be imposed if, such person proves that there were good and sufficient reasons which prevented him from complying with the summons or furnishing information.
+
+## Provision 54B
+
 54B. Proof of entries in records or documents.--The entries in the records or other documents in the custody of an authority shall be admitted in evidence in any proceedings for the prosecution of any person for an offence under section 3 or this Chapter, as the case may be, and all such entries may be proved either by—
 (i) the production of the records or other documents in the custody of the authority containing such entries; or
 (ii) the production of a copy of the entries certified by the authority having custody of the records or other documents under its signature stating that it is a true copy of the original entries and that such original entries are contained in the records or other documents in its custody.
@@ -516,18 +502,10 @@ Explanation.—For the purposes of this section, “competent authority” means
 CHAPTER VIII
 MISCELLANEOUS
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 56
 
 56. Repeal of provisions of certain Acts.—(1) Sections 81, 82 and 94 of the Indian Trusts Act, 1882 (2 of 1882), section 66 of the Code of Civil Procedure, 1908 (5 of 1908) and section 281A of the Income-tax Act, 1961 (43 of 1961), are hereby repealed.
 (2) For the removal of doubts, it is hereby declared that nothing in sub-section (1) shall affect the continued operation of section 281A of the Income-tax Act, 1961 (43 of 1961) in the State of Jammu and Kashmir.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 281A]]
 
 ## Provision 57
 

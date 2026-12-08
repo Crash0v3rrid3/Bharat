@@ -206,9 +206,8 @@ Provided that where the Commissioner is satisfied that any revision application 
 (j) in the entry in column (2) against serial No. 84 in column (1) for the words "and parts thereof', the words "and parts thereof but excluding tyres and tubes" shall be substituted;
 (k) in the entry in column (2) against serial No. 89 in column (1), for the words "pen of all varieties and descriptions", the words "pen of all varieties and descriptions including its parts" shall be substituted;
 (27) in Schedule D, the following entries in column (1) and the entries in column (2) shall be inserted:— "1. Chewing tobacco, and pan masala of any type, when sold in a packaged condition.
+
+## Provision 2
+
 2. Cigar, Cheroot, and Cigarettes.". By order of the Governor, B. K. SRIVASTAVA, Secy.-in-charge to the Govt. of West Bengal, Law Department.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 6A]]
 

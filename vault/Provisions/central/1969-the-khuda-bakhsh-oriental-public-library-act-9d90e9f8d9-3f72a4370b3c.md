@@ -137,10 +137,6 @@ FINANCE, ACCOUNTS, AUDIT AND REPORTS
 (2) The Board may expend such sums as it thinks fit for performing its functions under this Act and such sums shall be treated as expenditure payable out of the Fund.
 (3) A sum of money not exceeding such amount as may be provided by regulations made under this Act may be kept in current account with any scheduled bank as defined in section 2 of the Reserve Bank of India Act, 1934 (2 of 1934), or any other bank approved by the Central Government in this behalf, but any moneys in excess of that sum shall be deposited in the Reserve Bank of India or with the agents of the Reserve Bank of India or invested in such manner as may be approved by the Central Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-
 ## Provision 20
 
 20. Budget.—(1) The Board shall, by such date in each year as may be specified by the Central Government, submit to it for approval a budget for the next financial year in the form specified by it, showing the estimated receipts and expenditure, and the sums which would be required from the Central Government during that financial year.

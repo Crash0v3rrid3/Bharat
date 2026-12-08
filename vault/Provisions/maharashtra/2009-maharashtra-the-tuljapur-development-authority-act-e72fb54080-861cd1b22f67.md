@@ -98,10 +98,6 @@ Provided further that, no fees shall be charged by the concerned Government or S
 CHAPTER IV
 BUDGET, ACCOUNTS AND AUDIT
 
-**Citation candidates**
-
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
-
 ## Provision 8
 
 8. Budget, accounts and audit.— (1) The Development Authority shall prepare its budget for the ensuring financial year and shall submit the same to the State Government, by such date and in such form as may be prescribed.

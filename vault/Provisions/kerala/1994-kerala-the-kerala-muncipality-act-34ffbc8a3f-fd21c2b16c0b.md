@@ -136,6 +136,9 @@ Provided further that in Municipalities where the office of the Chairperson is t
 18. Substituted for the words "may be allotted by the Government" by Act 14 of1999, w.e.f. 24-3-1999. ' ' ' * Inserted by Act 8 of 1995.
 19. Further proviso added by Act 14 of1999, w.e.f. 24-3-1999.
 (c) Where there are no Chairmen of Standing Committees to hold the office of the Chairpersons as provided under clauses (a) and (b), an elected Councillor nominated by the Government shall exercise the powers and perform the duties of the Chairperson of the Municipality for the period referred to in the said clause.
+
+## Provision 12
+
 12. Election of the Chairperson and Deputy Chairperson.-
 (1) The meeting to elect the Chairperson or Deputy Chairperson shall be convened within three weeks from the date of publication of the names of the elected Councillors, by the State Election Commission, on such date as may be fixed by the State Election Commission.
 (2) The State Election Commission shall designate or nominate an officer of the Government as the returning officer for the election of the Chairperson or Deputy Chairperson.
@@ -416,6 +419,9 @@ Provided the number of persons so invited shall not, in any case, exceed one-thi
 (4) The Local Self Government Institutions concerned may, with their mutual agreement, vary or revoke regulations made under sub-section(3).
 (5) Notwithstanding anything contained in sub-section(3), Government may issue such directions as they think necessary or desirable in respect of all or any of the matters referred to therein and the Joint Committee shall be bound to comply with such directions.
 (6) Where any dispute or difference of opinion arises between S the Local Self Government Institutions in respect of the constitution or functioning of a Joint Committee under this section it shall be referred to the Government, whose decision thereon shall be final.
+
+## Provision 38
+
 38. PRESIDENCY OF COUNCIL.- (1) Every meeting of the Council of a Municipality shall be presided over by the Chairperson or in his absence by the Deputy Chairperson or "Athe Chairman of the Standing Committees in the order specified in sub-section(l) of section 20 and in that absence, by a Councillor chosen by the Councillors present from among themselves:
 Provided that, where two or more Councillors are proposed and seconded the Secretary, or, in his absence, the officer authorised to perform the functions of the Secretary shall conduct the election in such manner, as may be prescribed.
 (2) The Chairperson or the person presiding shall control the meeting and shall decide all points of order arising at or in connection with a meeting. There shall be no discussion on a point of order and the decision taken by the Chairperson or the person presiding shall, save as otherwise provided in this Act, be final.
@@ -446,6 +452,9 @@ Provided that no such dispute referred after the expiry of fifteen days from the
 55. Substituted for the word by Act 14 of1999, w.e.f. 24-3-1999.
 56. Substituted for the word Act 14 of1999, w.e.f. 24-3-1999.
 57. Substituted for "the Municipalities " by Act 14 of 1999, w.e.f. 24-3-1999. 57A. Substituted by Act 8 of1995, w.e.f. 5-8-1995.
+
+## Provision 57B
+
 57B. Substituted for the word by Act 14of2000, w.e.f. 18-1-2000. 5578C..S Pecrtoiovins o 0o msuitbtsetdit ubtye Ad cbty 1 A4c ot f1240 0o0f, 9w.e.,f.w 1.e.-f. -2240-030-1. 999.
 
 ## Provision 41
@@ -920,10 +929,6 @@ Explanation.—In this section "legislative assembly constituency" means, the co
 ## Provision 87
 
 87. DISQUALIFICATION OF PERSONS CONVICTED FOR CERTAIN OFFENCES.— Every person convicted of an offence punishable under Chapter IX-A of the Indian Penal Code, 1860 (Central Act 45 of 1860) or under any other provisions of law referred to in section 8 of the Representation of the People Act, 1951 (Central Act 43 of 1951) or under any law or rule relating to the infringement of the secrecy of an election, shall be disqualified from voting or from being elected in any election to which this Act applies or from holding the office of Councillor of a Municipality for a period of six years from the date of his conviction.
-
-**Citation candidates**
-
-- [[Provisions/central/1951-the-representation-of-the-people-act-f1dc3c3383-8f64d7d06f7e#Provision 8]]
 
 ## Provision 88
 
@@ -2448,10 +2453,6 @@ Provided further that the short fall in the escrow account would be made good fr
 301. Payment to survivors of joint payees.— Where any debenture or security issued under this Act is payable to two or more persons jointly, and either or any of them dies, then, notwithstanding anything contained in section 45 of the Indian Contract Act 1872 (Central Act 9 of 1872), the debenture or security shall be payable to the survivor or survivors of such persons:
 Provided that nothing in this section shall affect any claim by the representative of a deceased person against such survivor or survivors.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-
 ## Provision 302
 
 302. RECEIPT BY JOINT HOLDER FOR INTEREST OR DIVIDEND.— Where two or more persons are joint holders of any debenture or security issued under this Act, any one of such person may give an effectual receipt for any interest or dividend payable in respect of such debenture or security, unless notice to the contrary has been given to the Municipality by any other of such persons.
@@ -3781,10 +3782,6 @@ CHAPTER XXTTT APPEALS AND REVISION
 CHAPTER XXIV
 PENALTIES
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-
 ## Provision 511
 
 511. General provisions regarding penalties specified in the Schedule.—(I) Whoever-
@@ -3812,10 +3809,6 @@ Explanation.— The entries in column (3) of the Fourth Schedule and the Fifth S
 Provided that no person shall, by reason of being a shareholder in or member of any company, be held to be interested in any contract entered into between such company and the Municipality unless he is a director of such company:
 Provided further that nothing in this section shall apply to a teacher, employed by a Municipality who, with the sanction of the Government enters into a contract with the Municipality with regard to the utilisation, for the purpose of a school, of any land or building owned by him or in which he has share or interest.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 514
 
 514. PENALTY FOR OMISSION TO TAKE OUT LICENCE FOR ANIMALS.— (1) Every owner or person in charge of any animal liable to tax under section 260, who omits to obtain a licence, shall, on conviction be punished with fine not exceeding fifty rupees and shall also pay amount of the tax payable by him in respect of such animal.
@@ -3841,10 +3834,6 @@ Provided that the unlawful construction, reconstruction or digging of well carri
 ## Provision 516
 
 516. Wrongful restraint of Secretary and his delegates.— Every person who prevents the Secretary or any person to whom the Secretary has delegated his powers, for entering on any land or building, from exercising his power of entering there shall be deemed to have committed an offence under Section 341 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 517
 
@@ -4089,10 +4078,6 @@ Provided that a person aggrieved by any irregularity shall be entitled to claim 
 (b) to assist the Chairperson, the Secretary or any Officer or employee of a Municipality demanding his aidfor the exercise of any power vested in them under this Act in or any rule, bye-law or regulation made thereunder.
 (2) Any Police Officer who omits or refuses to perform any duty imposed on him by this Act shall be deemed to have committed an offence under clause (d) of section 41 of the Kerala Police Act, 1960 (5 of 1960).
 
-**Citation candidates**
-
-- [[Statutes/kerala/1961-kerala-the-kerala-police-act-3688c20c7b-477fe30635a4]]
-
 ## Provision 551
 
 551. Power of police officer to arrest persons.— (1) Where any police officer sees any personcommitting an offence against any of the provisions of this Act or of any rule or bye law made thereunder he shall, if the name and address of such person are unknown to him and if the said person, on demand, declines to give his name and address or gives a name and address, which such officer has reason to believe to be false, arrest such person.
@@ -4106,10 +4091,6 @@ Provided that a person aggrieved by any irregularity shall be entitled to claim 
 ## Provision 553
 
 553. APPLICATION OF TERM PUBLIC SERVANT TO OFFICERS AND EMPLOYEES OF MUNICIPALITY, AGENTS AND SUB AGENTS.— Every officer or employee of a Municipality, every contractor or agent for the collection of any municipal tax, fee or other sum due to the Municipality and every person employed by any such contractor or agent for the collection of such tax, fee or sum shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 554
 

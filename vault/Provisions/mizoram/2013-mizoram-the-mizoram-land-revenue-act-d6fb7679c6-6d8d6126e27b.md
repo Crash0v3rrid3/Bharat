@@ -23,6 +23,9 @@ Provided that a banking company, non-banking financial institution, co-operative
 (b) a Municipal Corporation or municipality constituted under any law.
 (c) any person or member of a Gorkha community domiciled in the State of Mizoram as described in Section 2(16).
 106. Bar of suit in Civil Courts No suit shall be brought in any civil court to set aside or modify any order made in respect of land revenue assessment, collection of land revenue or taxes or imposition of penalty on arrear.
+
+## Provision 107
+
 107. Suit, etc., against authority and officers acting in good faith No suit, prosecution or legal proceeding shall lie against any authority or officer for anything done in good faith under this Chapter. - 29 - Ex-218/2013
 CHAPTER – X
 OWNERSHIP OF AN APARTMENT IN A MULTI STOREYED BUILDING

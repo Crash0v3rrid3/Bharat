@@ -14,8 +14,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 3
 
 3. vr.—( I) (cid:9) *lfWi i971711 *117 731PET 9t1117-4119 '3-Md frifetwl Wift -* (cid:9) 71071 -9-rta fo7fir 4441TITI 3Tdrff.
-4. (11540 (cid:9) 3T1Z14.--( 1 ) (cid:9) * Aalci^l tq tfik4R4 * fmt 3Tiki WI* wc,i( 3rtri-I T frc.7171 I
-(2) 71--ft (1) * (cid:9) 51-44- 31049-xil * TIM 4 fig-444_4d Amr f4z W1#- 1 I ("w) a, §1,- gra Trdrff (cid:9) rcrq 1:1 '14'7 *1 alf471--IT,ff (3g) IT7rta'S-At (f;:4 1,u.14M71) 114141tuil, 2004 * flqi-f 3 * (cid:9) qt "alit 4 (cid:9).5rmfbra Ara I
+
+## Provision 5
+
 5. 4R.--( 1) (cid:9) +101R, i atTci TigEz.11.1VZ fc-
 (i) 33T4-g--4-1 R41 (cid:9) 31'11 (1-1) ?iv:1. 4 4 370-T311 (cid:9) f-641441*; ar-4- c4aftliti ffrfrg iTw 4 i 34 -4u aft 1474 6 sfrvifigd fff4u 31R vral arog, 3TrEcw arlg-TT NKR -*7 till . (2) TER 1. tTZ -qe ittAftaTr4A'T*I (cid:9) t.1 WPF 314M * (cid:9) 3Tikc% (cid:9) f4Era -F4 4 *vrk*-1 --R (cid:9) 1-4g rwrt *71 * /Am 4)* (3 ) -374444 (1) 3ir4- 13Q- fizi (cid:9) 4 (2) *Wg.93/FIT 34t (cid:9) •311ilt19'*1 tfti TIR 1-116* 31C{ 31T-4-C1-113 ftzi (cid:9) at (cid:9) TTT 3Trkr (cid:9) ',Sea * *-1 ‘1" "*-t 3flIirr5dfWzr 7711 I ( 4 ) 71-fi'14 ( 1) * "ffTIkl 7rITIE, (cid:9) Alit fWR vi (cid:9) Tft13114 (cid:9) * fffR (cid:9).011 AE ( ) . Vrig; thitc U f atm (cid:9) ) liqthrsira wT4
 (ii) 10 #0144 INVi*VZ Zr 133A wtt xr (cid:9) If1d4731.4..3c,4 -' V;
@@ -85,15 +86,9 @@ NOTIFICATION Mumbai, the 26th June, 2012 G.S.R. 158.— In exercise of the power
 (g) "licence" means the licence issued under rule 3;
 (h) "radiation processing" means processing of food and allied products by radiation.
 (2) Words and expressions used in these rules and not defined but defined in the Act shall have the meanings assigned to them in the Act, 3, Ciondition for operating a facility.—No person shall operate a facility without obtaining a licence for radiation processing of food and allied products under these rules.
-4. Application far licence.--(I) An application for licence to operate a facility shall be made to the Central t ov anon: rit in Fonn-1.
-(2) Fvcry application under sub-rule (1) shall be accompanied by -
-(a) a licence fee of rupees ten thousand payable by bank draft; and
-(b) a certified copy of the licence issued under rule 3 of the Atomic litergy (Radiation Protection) Rules, 2004. S. lieenee.--(1) Where the Central Government, is satisfied that
-(i) the application is complete in all respects; and
-(1) requirements of rule 4 are complied with; shall, within a period of one month from the date of receipt and subject to the terms and conditions specified in rule 6, grant licence to Ole applicant.
-(2) Where the Central Government is not satisfied, it may, after giving the applicant a reasonable opportunity of being heard. refuse to grant the licence by an order in writing setting forth the reasons for its refusal.
-(3) Every order under sub-rule (I) or sub-rule (2) shall be communicated to the applicant within a period nforic month from the date of order by sending a copy of such order by registered post on the address mentioned in the application.
-(4) The licence issued under sub-rule ( 1 ) shall be valid for a period of five years from the date of issue.
+
+## Provision 6
+
 6. Terms and conditions of licence.---The licensee shall -
 (a) operate the facility using one of the following sources;
 (i) Gamma radiation;
@@ -110,6 +105,9 @@ DATE OF PROCESSING appoint personnel having such qualification and have undergon
 (g) maintain product processing record in Form II for a period of five years and issue a certificate of radiation processing; (10 provide security to the.facility at all times;
 (i) hold a valid licence under Atomic Energy (Radiation Protection) Rules, 2(144, and
 (j) hold a valid licence under the Prevention of Food Adulteration Act, 1954.
+
+## Provision 7
+
 7. Inspection.--(1) Any person duly authorised under sub•section (4) of section 17 of the Act may, for the purposes of enforcement of these rules, inspect the facility.
 (2) For the purpose of carrying out inspection, the person authorised under sub-rule (1) shall have access to any place within the facility and to all documents and records relating to the radiation processing of food and allied products.
 (3) The person authorised under sub-rule (1) shall have powers to verify that the—

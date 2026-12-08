@@ -54,10 +54,6 @@ Explanation- Every deduction other than a deduction made on account of, deviatio
 CHAPTER II Market Area and Market Yards Declaration of 5. (1) Where the State Government is of opinion that it is necessary or intention to expedient in the public interest to regulate the sale and purchase of any agricultural regulate and produce in any area, ***, and for that purpose to declare that area as a Market Area, it may, by notification in the Gazette, and in such other manner as may be prescribed, declare its intention so to do, and invite objections against the proposed declaration. esh Krishi Utpadan Mandi Act, 1964 Section
 (2) Any objection under sub-section (1) may be preferred within such period as may be prescribed and shall be addressed to the Director, who shall forward the same, with his comments thereon, to the State Government.
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 6
 
 6. Declaration of Market Area.—On the expiry of the period referred to in section 5, the State Government shall consider the objections received within the said period and may thereupon declare, by notification in the Gazette, and in such other manner as may be prescribed, that the whole or any specified portion of the area mentioned in the notification under section 5 shall be the Market Area in respect of such agricultural produce, and with effect from such date as may be specified in the declaration.

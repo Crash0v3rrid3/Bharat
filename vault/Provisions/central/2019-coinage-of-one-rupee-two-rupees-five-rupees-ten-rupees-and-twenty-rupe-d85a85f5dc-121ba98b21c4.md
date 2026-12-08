@@ -15,14 +15,26 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement.–(1) These rules may be called the Coinage of One Rupee, Two Rupees, Five Rupees, Ten Rupees and Twenty Rupees Rules, 2019.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Denomination of Coins.-The coins of One Rupee, Two Rupees, Five Rupees, Ten Rupees and Twenty Rupees shall also be coined at the Mint for issue under the authority of the Central Government.
+
+## Provision 3
+
 3. Dimension and Composition of Coins.-The coins of the above denominations mentioned in rule 2 shall conform to the following dimensions and composition, namely:-Shape and outside Number of Denomination of coins Metal composition diameter serrations
 (1) (2) (3) (4) Ferritic Stainless Steel Circular One Rupee Containing Iron -83%, 20 Milli-meters NIL Chromium -17% 50 wider Ferritic Stainless Steel Two Rupees Circular serrations on Containing Iron -83%, edge Chromium -17% 23 Milli-meters Nickel Brass Circular Copper: 75% Five Rupees NIL 25 Milli-meters Zinc: 20% Nickel: 05%
 OUTER RING Nickel Brass Ten Rupees Circular 100 Serrations Copper: 75% on edge 27 Milli-meters Zinc: 20% Nickel: 05%
 CENTRE PIECE Nickel Silver Copper: 65% Zinc: 15% Nickel: 20%
 OUTER RING Nickel Silver Copper: 65% Zinc: 15% 12 Edged Nickel: 20% Twenty Rupees (Polygon) NIL
 CENTRE PIECE 27 mm Nickel Brass Copper: 75% Zinc: 20% Nickel: 05%
+
+## Provision 4
+
 4. Design.-The design of the coins shall be as specified in the First Schedule to these rules.
+
+## Provision 5
+
 5. Standard Weight and Remedy allowed.-The standard weight of the coins of the above denomination and the remedy allowed in making of such coins shall be as specified in the Second Schedule to these rules.
 FIRST SCHEDULE (See rule 4)
 (a) ONE RUPEE:

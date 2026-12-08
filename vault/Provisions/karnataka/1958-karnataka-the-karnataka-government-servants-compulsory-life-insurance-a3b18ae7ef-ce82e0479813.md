@@ -243,7 +243,3 @@ INDEMNITY BOND Agreement executed this the ……………… day of ………�
 (3) …………………………… Signed and delivered by above named payee and sureties in the presence of: Witness:- Witness:-
 (1)……………………………. (2)………………………………. Occupation…………………… Occupation…………………… Address……………………….. Address……………………….. N.B.- To be executed on a sufficient Stamp Paper under the provisions of the Stamp Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
-

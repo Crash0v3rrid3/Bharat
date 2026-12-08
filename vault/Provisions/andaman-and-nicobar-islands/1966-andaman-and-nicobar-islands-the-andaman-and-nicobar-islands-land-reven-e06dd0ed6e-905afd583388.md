@@ -213,10 +213,6 @@ APPEAL, REVISION AND REVIEW
 (c) granting or rejecting an application for stay; or
 (d) of an interim nature.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-
 ## Provision 30
 
 30. Limitations of appeals.—No appeal shall lie-
@@ -505,10 +501,6 @@ Explanation 1- For the purpose of this section, right in land does not include a
 Explanation II- A person, in whose favor a mortgage is redeemed or paid of a lease is determined, acquires a right within the meaning of this section.
 Explanation III- Intimation in writing required to be given to the patwari under this Section may be given through a messenger or in person or may be sent by registered post.
 (2) Any such person as is referred to in sub-section (1) may also report in writing his acquisition of such right to the Tehsildar within six months from the date of such acquisition.
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 100]]
 
 ## Provision 85
 
@@ -924,11 +916,6 @@ Provided that where within a period of four months after the receipt of any appl
 (vi) a banking institution notified by the Central Government under section 52 of the banking Regulation Act, 1949l
 (vii) any other financial or banking institution notified by the Central Government in the official Gazette as a bank for the purpose of this Regulation. ♠ Proviso dated vide Notification No. No. 128/F.Np. 52-3/76-J I dated 24-7-1986 ♥ As amended vide Notification No. No. 128/F.Np. 52-3/76-J I dated 24-7-1976. In the Principal Regulation, the power vested with the Chief Commissioner which has been deligated to the DC vide Notification No. 124/75/52-1/75-J.I dated 2-9-1976. * Explanation below sub-section (9) re-numbered as Explanation I and after Explanation I so renumbered, the Explanation II inserted vide Notification No. 128/F.No. 52-3/76-J I dated 24.7.1976.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 160
 
 160. Forfeiture in case of certain transfers.—If a transfer of interest in land is made in contravention of the provisions of clause (ii) of sub-section (2) of section 159 the interest so transferred shall stand forfeited to the Government in accordance with such rules as may be made in that behalf.
@@ -1062,10 +1049,6 @@ CHAPTER XV Co-operative Farms
 ## Provision 184
 
 184. 2 of 1912 Bye laws of the farm.—Every application submitted under section 179 shall be accompanied with a copy of the proposed bye-laws of the cooperative farm and such bye-laws shall be deemed to be the bye-laws required to be field under subsection (3) of section 8 of the co-operative Societies Act, 1912.
-
-**Citation candidates**
-
-- [[Provisions/central/1912-the-co-operative-societies-act-da9dd95baa-3159188714fc#Provision 8]]
 
 ## Provision 185
 

@@ -74,13 +74,6 @@ Explanation.—For the purposes of this clause, the expression “unregistered p
 CHAPTER II
 ADMINISTRATION
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 2]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 2]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 24]]
-- [[Statutes/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1]]
-
 ## Provision 3
 
 3. Appointment of officers.––The Board may appoint such central tax officers as it thinks fit for exercising the powers under this Act.
@@ -101,11 +94,6 @@ Provided that the integrated tax on goods other than the goods as may be notifie
 (5) The Government may, on the recommendations of the Council, by notification, specify categories of services, the tax on inter-State supplies of which shall be paid by the electronic commerce operator if such services are supplied through it, and all the provisions of this Act shall apply to such electronic commerce operator as if he is the supplier liable for paying the tax in relation to the supply of such services:
 Provided that where an electronic commerce operator does not have a physical presence in the taxable territory, any person representing such electronic commerce operator for any purpose in the taxable territory shall be liable to pay tax:
 Provided further that where an electronic commerce operator does not have a physical presence in the taxable territory and also does not have a representative in the said territory, such electronic commerce operator shall appoint a person in the taxable territory for the purpose of paying tax and such person shall be liable to pay tax.
-
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 12]]
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
 
 ## Provision 6
 
@@ -266,10 +254,6 @@ Explanation.––For the purposes of this sub-section, person receiving such se
 (g) the location of the fixed land line through which the service is received by the recipient is in the taxable territory.
 (13) In order to prevent double taxation or non-taxation of the supply of a service, or for the uniform application of rules, the Government shall have the power to notify any description of services or circumstances in which the place of supply shall be the place of effective use and enjoyment of a service.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-
 ## Provision 14
 
 14. Special provision for payment of tax by a supplier of online information and database access or retrieval services.––(1) On supply of online information and database access or retrieval services by any person located in a non-taxable territory and received by a non-taxable online recipient, the supplier of services located in a non-taxable territory shall be the person liable for paying integrated tax on such supply of services:
@@ -294,8 +278,6 @@ REFUND OF INTEGRATED TAX TO INTERNATIONAL TOURIST
 
 **Citation candidates**
 
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 69A]]
-- [[Provisions/central/2017-the-central-goods-and-services-tax-act-8012a320df-d6ca880aa931#Provision 2]]
 - [[Provisions/central/2017-the-integrated-goods-and-services-tax-act-96954e6e2e-618b2bbfc2d1#Provision 14]]
 
 ## Provision 15

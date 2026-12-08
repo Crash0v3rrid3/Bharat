@@ -211,11 +211,6 @@ CERTIFICATION Certified that the information given herein are correct, complete 
 1. Approved Investments
 2. Other Investments c. Approved Investments d. Other Investments (not exceeding 15%) Total Certification: Certified that the information given herein are correct, complete and nothing has been concealed or suppressed, to the best of my knowledge and belief. Date: Signature: Full name: Authorised Signatory Note:
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 27]]
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 27A]]
-
 ## Provision 2
 
 2. Has the investment made by the insurer in Financial and Insurance Activities sector as per National Industrial Classification (All Economic Activities) – 2008 not exceeded 25% of its total investment assets?

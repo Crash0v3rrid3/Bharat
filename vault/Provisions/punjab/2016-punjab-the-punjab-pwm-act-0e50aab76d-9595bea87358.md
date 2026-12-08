@@ -11,6 +11,27 @@ Original: [[Statutes/punjab/2016-punjab-the-punjab-pwm-act-0e50aab76d-9595bea873
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. od. The Pinjab Plastic: Carty Bags (Manufacture, Usage and Repeal and Disposal) Control (Amendment) Ordinance, 2016 (Punjab. Ordinance No. | Saving. -PU Z
+NJAB GOV ( T A S A G R A Z. (EXT R S A A ) K A) J UNE, of 2016), is hereby repealed, g b u e n e d n e r d ( o t n ) h e e N O o o r r t d w t i a i n k t a e h n n c s e t u a n n d r e d e r f i e n r g t r h e e d s c u t o c o r h r i e n r s e s p p u o e b a n - l d, s i e n c g a t n i y o p t n r h o i v n ( i 1 g ) s, i o d s n o h s n a e l o l f o t b r h e i a s d n A y e c e t m a. e c t d i on t o t h a a k v én e.”
+VIVEK PURI, Secretary to Government of Punjab, Department of. Legal and Legislative Affairs: !: ¢
+GOVERNMENT OF PUNJ
+DEPARTMENT OF LEGAL AND LEGISLATIVE AFFAI THE PUNJAB PLASTIC CARRY BAGS. (MANUFUASACGE TANUD DRISEPOS,AL ) z CONTROL: ACT, 2005 (PUNJAB ACT-NO. OF ) ~— } ‘“ ‘ “Rs 8,00
+THE PUNJAB PLASTIC CARRY BAGS (MANUFACTURE, USAGE AND DISPOSAL) CONTROL ACT, 2005 (PUNJAB ACT NO. 17 OF 2005)
+CONTENTS Sections i
+2. Definitions: z 1 5 Permission to manufacture carry bags from recycled plastic 4 6 Manufacturer to print on carry bags his name, address, 4 registration number and other particulars '
+7. Prohibition to use carry bags or containers manufactured 4 i from recycled plastic:
+11. Provision for placement of receptacles 6 42, Power of local authority for removal of garbage 6
+17. Compounding of offences 8
+18. Appeals 8 , 19. | Powers of State Government to issue directions to the 8 & Ne . Power to amend Schedule ai. Power to delegate
+23. Cognizance of offences
+24. - Other Jaws not affected
+25. Power to make mules
+26. Repeal and saving 'THE PUNJAB PLASTIC CARRY BAGS (MANUFACTURE,
+USAGE AND DISPOSAL) CONTROL ACT, 2005 (PUNJAB ACT NO. 17 OF 2005) r G 2 a 0 z 0 e 5 t, t e a ( nd E x R t w e r a c a s e o i r v f d i e i r d s n t a r p t y u h ) e b, l i a L s s e s h g e e i n d s t l a f o o t f r i v t g e h e e n S e u G r p a o l p v l e e r i m n n e o f n o r t r, m o a f t d i a P o t u n e n d j i a n t b h e t h o e 1 n 6 t P h t u h n e D j e a 1 c b 1 e t m h b N G e o o r v v, e e r m n 2 b 0 m e 0 e 5 r n., t p a u u o A n s b t n d e h l e i f r A c; o e r a p t p n l l a d t a s h c t e t f e o i o s c r m p, a r p t o t d t r v h r e o e i a r d d i s p u e n r c s o t S c h s o o a i r n n b d J n i. r t e t h o c S i e m t e o w e n c e d o t r h n s o e t, t f r h o r f d e l e o i r c r s e r y p w o c e o i n l s s t e t h a t d l o h r e o p i r o l n m f a g a s i n t n n o i c u a c n i f n - d a d e b a c n i n t t m o d u a a - l r i d P e n e i t t g g a h r o e m i f r a n e e d i p n t a l n o t a. b g e s l d t e c i l c c e p a a l c r n a a r s e r y t n t i y v c b i a r b g w s a o a, g n s s m t e e th n a e n t i i d n r Year of th B e g R it e p e u n b a l c i t c e d of b y I n t d h i e a L a e s g i f s o l l a l t o u w r s e o f the St o a s te of Punjab in the Fifty-sixth (Manufact 1 u. r e, (1 ) Us T a h g i e s a A nd c t Di m s a po y s al b ) e C c o a n l t l r e o d l A t c h t e, 2 P 0 u 0 n 5 j, a b Plastic Carry Bags Short title and
+SORICRECHICHE 14 and 17 (, 2 ) wh It i c s h ha ll s ha c ll o me c om i e n to in f t o o rce f orc at e o a n f c t e e, r t e h x e c ep ex t p ir t a h t e io p n r, o v o i f s i a o n p s e ri o o f d se o c f t i o o n n e s hundred and eighty days from the date. of its commencement.
+
 ## Provision 2
 
 2. In this Act, unless the context otherwise requires, — Definitions.

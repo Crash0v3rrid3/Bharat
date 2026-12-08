@@ -32,10 +32,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (b) contingency allowance of three thousand and five hundred rupees per mensem; and
 (c) constituency allowance of five thousand rupees per mensem.
 (3) The Deputy Speaker shall also be entitled to receive allowance for each day during the whole of his term of office at the rate of rupees five hundred.
+
+## Provision 6
+
 6. Medical facilities to Speaker and Deputy Speaker. -- The Speaker and the Deputy Speaker and the members of their families shall be entitled free of charge to accommodation in hospitals maintained by the Government and also to medical treatment in accordance with the Medical Attendance Rules, as amended from time to time, applicable to *Group ‘A’ Officers of the highest grade serving in connection with the administration of the Union Territory of Puducherry.
 
 ## Provision 7
 
 7. Speaker and Deputy Speaker not to draw any salary as members of the Assembly. – The Speaker and the Deputy Speaker shall not be entitled to receive any sum out of funds provided by the Assembly by way of salary or allowances in respect of their membership of such Assembly.
+
+## Provision 8
+
 8. Notification respecting appointment of Speaker, etc., to be conclusive evidence thereof. -- The date on which any person became or ceased to be a Speaker or Deputy Speaker shall be published in the Official Gazette of the Union Territory of Puducherry and any such notification shall be conclusive evidence of the fact that he became or ceased to be the Speaker or the Deputy Speaker on that date for all the purposes of this Act.
 

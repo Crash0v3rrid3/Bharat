@@ -476,10 +476,6 @@ Provided that nothing contained in this section shall apply to any modifications
 (2) A Special Economic Zone shall, with effect from such date as the Central Government may notify, be deemed to be a port, airport, inland container depot, land station and land customs stations, as the case may be, under section 7 of the Customs Act, 1962 (52 of 1962):
 Provided that for the purposes of this section, the Central Government may notify different dates for different Special Economic Zones.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 7]]
-
 ## Provision 54
 
 54. Amendment to First Schedule.—(1) The Central Government may, having regard to the objects of this Act, and if it considers necessary or expedient so to do, by notification add to, or as the case may be, omit from the First Schedule any enactment specified therein.
@@ -651,10 +647,4 @@ Explanation.—For the purposes of this sub-section “Offshore Banking Unit” 
 THE THIRD SCHEDULE (See section 57)
 AMENDMENT TO CERTAIN ENACTMENTS
 PART I AMENDMENTS TO THE INSURANCE ACT, 1938 (4 OF 1938)
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 23]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 6]]
 

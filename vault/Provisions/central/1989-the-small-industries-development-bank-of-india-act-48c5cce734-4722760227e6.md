@@ -66,15 +66,6 @@ CHAPTER II
 ESTABLISHMENT OF THE SMALL INDUSTRIES DEVELOPMENT BANK OF
 INDIA AND CAPITAL THEREOF
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-industries-development-and-regulation-act-556d2dd0a2-075e2d2da142#Provision 11B]]
-- [[Provisions/central/1951-the-state-financial-corporations-act-eaa5ab60a4-76d2e99ae23e#Provision 46]]
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1972-the-general-insurance-business-nationalisation-act-15d21c15ed-f1c8ec27cb78#Provision 9]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 3
 
 3. Establishment and incorporation of Small Industries Development Bank of India.—(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a corporation to be known as the Small Industries Development Bank of India.
@@ -265,10 +256,6 @@ Provided that the Central Government may, on a request being made to it by the S
 (d) accept deposits repayable after the expiry of such period and on such terms as may be generally or specially approved by the Board.
 (2) The Central Government may, on a request being made to it by the Small Industries Bank, guarantee the bonds and debentures issued by that Bank as to the repayment of principal and the payment of interest at such rate as may be fixed by that Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 46C]]
-
 ## Provision 16
 
 16. Investment.—The Small Industries Bank may invest (whether by way of deposits in banks or otherwise) the amounts available in the Small Industries Development Assistance Fund or the Small Industries General Fund or any other fund or account which are not for the time being required for the transaction of business in such manner as may be approved by the Board.
@@ -315,20 +302,12 @@ Provided that nothing in this sub-section shall apply to the shares held with a 
 (3) Notwithstanding anything contained in the Indian Evidence Act, 1872 (1 of 1872), a copy of, or extract from, the register of the shareholders, certified to be a true copy under the hand of an officer of the Small Industries Bank authorised in this behalf, shall, in all legal proceedings, be admissible in evidence.
 (4) The Register of beneficial owners maintained by a depository under section 11 of the Depositories Act, 1996 (22 of 1996) shall be deemed to be a Register of the shareholders for the purposes of this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 11]]
-
 ## Provision 20C
 
 20C. Trust not to be entered on the register of shareholders.—Notwithstanding anything contained in section 20B, no notice of any trust, express, implied or constructive, shall be entered on the register of shareholders or be receivable by the Small Industries Bank:
 Provided that nothing in this section shall apply to a depository in respect of the shares held by it as a registered owner on behalf of a beneficial owner.
 Explanation.—For the purposes of section 20B and this section, the expressions “beneficial owner”, “depository” and “registered owner” shall have the meanings respectively assigned to them in clauses (a),
 (e) and (j) of sub-section (1) of section 2 of the Depositories Act, 1996 (22 of 1996).
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 20D
 
@@ -479,10 +458,6 @@ Explanation.—For the purposes of this section, “appointed day” means the d
 (2) The Small Industries Bank may, for the purpose of the efficient discharge of the functions under this Act, collect from or furnish to the Central Government, Reserve Bank, Development Bank, State Bank, any subsidiary bank, nationalised bank or other scheduled bank, State Cooperative Bank, State Financial Corporation, State Industrial Development Corporation, State Small Industries Corporation or the National Small Industries Corporation or such other institutions as may be specified by the Board, credit information or other information as it may consider useful for the purpose, in such manner and at such times, as it may think fit.
 Explanation.—For the purpose of this sub-section, the expression “credit information” shall have the same meaning as in clause (c) of section 45A of the Reserve Bank of India Act, 1934 (2 of 1934), subject to the modification that “banking company” referred to therein shall mean a bank, corporation or other institution referred to in this sub-section.
 (3) Every Director, member of a committee, auditor, officer or other employee of the Small Industries Bank *** whose services are utilised by the Small Industries Bank under the provisions of this Act, shall, before entering upon his duties, make a declaration of fidelity and secrecy in the form set out in the First Schedule to this Act.
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
 
 ## Provision 37
 

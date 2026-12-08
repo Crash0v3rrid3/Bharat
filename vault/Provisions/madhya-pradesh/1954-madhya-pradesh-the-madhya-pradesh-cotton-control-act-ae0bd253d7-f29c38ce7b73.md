@@ -58,7 +58,3 @@ THE MADHYA PRADESH COTTON CONTROL ACT, behalf for examination and report to LlIC
 (4) Rules made under this section shall be subject to het condition of previous publication.
 16. (1) 'The Central Provinces and Berar Cotton Contol Repeal and saving.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

@@ -55,11 +55,6 @@ SECTION II
 QUALITY OF SERVICE PARAMETERS FOR
 WIRELESS DATA SERVICES
 
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 3]]
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
-
 ## Provision 3
 
 3. Quality of Service parameters for wireless data services.—(1) Every Cellular Mobile Telephone Service provider or Unified Access Services provider shall meet the following Quality of Service benchmarks for the wireless data services in respect of each specified parameter, namely:-for each plan by the service provider and reported to TRAI Packet data subscribed speed.

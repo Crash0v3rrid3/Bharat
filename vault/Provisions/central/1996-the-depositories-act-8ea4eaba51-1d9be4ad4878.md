@@ -38,12 +38,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 CERTIFICATE OF COMMENCEMENT OF BUSINESS
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-
 ## Provision 3
 
 3. Certificate of commencement of business by depositories.—(1) No depository shall act as a depository unless it obtains a certificate of commencement of business from the Board.
@@ -75,10 +69,6 @@ RIGHTS AND OBLIGATIONS OF DEPOSITORIES, PARTICIPANTS, ISSUERS AND BENEFICIAL OWN
 (1B) Every depository, on receipt of intimation from a participant, register any issue of new shares in favour of any bank or financial institution or asset reconstruction company or any other assignee of such bank or financial institution or asset reconstruction company, as the case may be, by conversion of part of their debt into shares pursuant to reconstruction of debts of the company agreed between the company and the bank or financial institution or asset reconstruction company.
 Explanation.—For the purpose of this section, the expressions “asset reconstruction company”, “bank”, and “financial institution” shall have the meanings assigned to them respectively under clauses (ba), (c) and (m) of sub-section (1) of section 2 of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (54 of 2002).
 (2) If a beneficial owner or a transferee of any security seeks to have custody of such security, the depository shall inform the issuer accordingly.
-
-**Citation candidates**
-
-- [[Provisions/central/2002-the-securitisation-and-reconstruction-of-financial-assets-and-enforcem-0153df3c2f-e8482e7ccbb9#Provision 2]]
 
 ## Provision 8
 
@@ -160,33 +150,17 @@ Explanation.—For the removal of doubts, it is hereby declared that power to is
 
 19B. Penalty for failure to enter into an agreement.—If a depository or participant or any issuer or its agent or any person, who is registered as an intermediary under the provisions of section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), and is required under this Act or any rules or regulations, made thereunder, to enter into an agreement, fails to enter into such agreement, such depository or participant or issuer or its agent or intermediary shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees for every such failure.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-
 ## Provision 19C
 
 19C. Penalty for failure to redress investors’ grievances.—If any depository or participant or any issuer or its agent or any person, who is registered as an intermediary under the provisions of section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), after having been called upon by the Board in writing, to redress the grievances of the investors, fails to redress such grievances within the time specified by the Board, such depository or participant or issuer or its agents or intermediary shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 19D
 
 19D. Penalty for delay in dematerialisation or issue of certificate of securities.—If any issuer or its agent or any person, who is registered as an intermediary under the provisions of section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), fails to dematerialise or issue the certificate of securities on opting out of a depository by the investors, within the time specified under this Act or regulations or bye-laws made thereunder or abets in delaying the process of dematerialisation or issue the certificate of securities on opting out of a depository of securities, such issuer or its agent or intermediary shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-
 ## Provision 19E
 
 19E. Penalty for failure to reconcile records.—If a depository or participant or any issuer or its agent or any person, who is registered as an intermediary under the provisions of section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), fails to reconcile the records of dematerialised securities with all the securities issued by the issuer as specified in the regulations, such depository or participant or issuer or its agent or intermediary shall be liable to a penalty which shall not not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 
 ## Provision 19F
 
@@ -339,11 +313,6 @@ Explanation.—For the purposes of this section,—
 (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of Cost and Works Accountants Act, 1959 (23 of 1959) and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;
 (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 2]]
-
 ## Provision 23D
 
 23D. Limitation.—The provisions of the Limitation Act, 1963 (36 of 1963) shall, as far as may be, apply to an appeal made to a Securities Appellate Tribunal.
@@ -362,11 +331,6 @@ Provided that the Supreme Court may, if it is satisfied that the appellant was p
 23G. Powers of Board not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Board under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 24
 
@@ -391,10 +355,6 @@ Provided that the Supreme Court may, if it is satisfied that the appellant was p
 (g) the eligibility criteria for admission of securities into the depository under sub-section (2) of section 17;
 (h) the terms determined by the Board for settlement of proceedings under sub-section (2) of section 19-IA;
 (i) any other matter which is required to be, or may be, specified by regulations or in respect of which provision to be made by regulations.
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 30]]
 
 ## Provision 26
 

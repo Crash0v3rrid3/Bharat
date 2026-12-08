@@ -25,7 +25,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 7. G.S.R. 175 (E) 16.02.2018
 8. G.S.R. 560(E) 13.06.2018
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 92]]
-

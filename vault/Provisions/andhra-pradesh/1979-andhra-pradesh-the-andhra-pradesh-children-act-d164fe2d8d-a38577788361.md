@@ -74,10 +74,6 @@ Provided further that where there is any difference of opinion between a Board a
 (2) If a child is accused of an offence for which under section 223 of the Code of Criminal Procedure 1973, or any other law for the time being in force, such child and the adult would, but for the provisions of sub-section (1), have been charged and tried together, the Court taking cognizance of that offence shall direct separate trials of the child and the adult.
 12. Procedure in inquiries and trials - Save as otherwise expressly provided by or under this Act, a competent court, while holding an inquiry into and in the trial of cases and the conduct of proceedings under this Act, shall, subject to such procedure as may be prescribed follow as far as may be the procedure laid down for trials in summons cases in the Code of Criminal Procedure, 1973 (Central Act 2 of 1974).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 13
 
 13. Sittings, etc., of Juvenile Courts or Boards – (1) A Board or juvenile court shall hold its sittings at such places, on such days and in such manner as may prescribed.
@@ -182,6 +178,9 @@ SPECIAL OFFENCES IN RESPECT OF CHILDREN
 49. Penalty for giving intoxicating liquor or dangerous drug to child-Whoever gives or causes to be given to any child any intoxicating liquor or dangerous drug except under a prescription in writing of a Registered Medical Practitioner, or in case of sickness or other urgent cause, shall, on conviction, be punished with imprisonment which may extend to three months or with fine which may extend to two hundred rupees or with both.
 50. Seizure by police officer of any beedies, cigarettes, tobacco or smoking mixture in possession of child - (1) Any police officer may, seize any beedies, cigarettes, tobacco, or smoking mixture in the possession of a child whom he finds smoking in any street or public place and any beedies, cigarettes, tobacco or smoking mixture so seized be disposed of in such manner as may be prescribed.
 (2) Any police officer finding a child smoking or in possession of any beedies, cigarettes, tobacco or smoking mixture in any street or public place shall see that information of the fact is given to the parent or guardian of the child.
+
+## Provision 51
+
 51. Penalty for permitting child to enter place where liquor or dangerous drug is sold.- Whoever takes a child to any place where intoxicating liquor or dangerous drug is sold or whoever being the proprietor, owner or a person incharge of such place, permits a child to enter such place or whoever causes or procures a child to go to such place shall, on conviction, be punished with fine which may extend to two hundred rupees.
 52. Inciting child to bet or borrow - Whoever by words either spoken or written or by signs, or other-wise, incites or attempts to incite a child to make any bet or wage or to enter into or take any share or interest in any betting or wagering transaction or to borrow money or to enter into any transaction involving the borrowing of money, shall, on conviction be punished with imprisonment for a term which may extend to three months or with fine which may extend to five hundred rupees, or with both.
 53. All owing or permitting child to be in brother - Whoever allows or permits a child over the age of four years to reside in or to frequent a brothel, shall, on conviction be punished with imprisonment for a term, which may extend to two years or with fine, which may extend to one thousand rupees, or with both.
@@ -339,9 +338,4 @@ Provided that-
 (e) all appeals against orders of courts appointed under any of the above Acts, which would have laid under any of those Acts shall be deemed to be appeals from orders made by courts under this Act and shall be presented to the courts empowered to hear appeals under this Act and shall be disposed of accordingly;
 (f) any appointment, notification, notice, rule or form made or issued under any of the above Acts shall continue to be in force and be deemed to have been made or issued under the provisions of this Act in so far as such appointment, notification, notice, order, rule or form is not inconsistent with the provisions of this Act and shall continue to be in force unless and until it is superseded by any appointment, notification, notice, order, rule or form made or issued under this Act.
 91. Provisions of Andhra Pradesh Prevention of Begging Act, 1977 to cease to apply to Children - The provisions of the Andhra Pradesh Prevention of Begging Act, 1977 (Andhra Pradesh Act, 12 of 1977) shall cease to apply to children to which this Act applies and section 8 of the Andhra Pradesh General Clauses Act, 1981 shall apply on such cessor as if the said provisions had been repealed by an Andhra Pradesh Act.
-
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 31]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

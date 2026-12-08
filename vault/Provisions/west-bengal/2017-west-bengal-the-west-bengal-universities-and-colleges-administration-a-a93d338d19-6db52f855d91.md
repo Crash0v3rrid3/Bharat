@@ -65,7 +65,3 @@ PART III THE KOLKATA GAZETTE, EXTRAORDINARY, MARCH 22, 2017(cid:9) 9 (Chapter VI
 (2) The decision of the State Government shall, in every case, be final in regard to any dispute in between the State Government and the College or the University in effecting the provisions of this Act. Power to relax. 20. The State Government shall have the power to relax any of the provisions of this Act or any rule, notification, order, schemes or by-laws made under this Act in relation to any college or any University in the interest of public service. Overriding effect. 21. Notwithstanding anything contained in any other law or in any custom or usage for the time being in force, or in any Statutes, Ordinances, Rules and Regulations made by any authority under any law for the time being in force that is repugnant to the provisions of this Act, the provisions of this Act, to the extent of such repugnancy, shall have overriding effect against any such law, custom, usage, Statutes, Ordinances, Rules and Regulations. avings. 22. Anything done or purported to have been done in pursuance of any law for the time being in force by the State Government immediately preceding the date of coming into effect of this Act, shall have effect to the extent it is not inconsistent with the provisions of this Act, as if this Act had not yet come into effect. By order of the Governor,
 MADHUMATI MITRA, Secy. to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-

@@ -731,17 +731,9 @@ Explanation II.— A person in whose favour a mortgage is discharged or extingui
 Explanation III.— For the purpose of this Chapter the term “Mamlatdar of Taluka” includes Joint Mamlatdar; and in case of City Survey Records, the Inspector of Surveys and Land Records.
 (2) The provisions of sub-section (6A) and (6B) of section 32 shall mutatis mutandis apply for amending any entry in the Table in sub-section (1).
 
-**Citation candidates**
-
-- [[Provisions/central/1882-the-transfer-of-property-act-724150ffa8-183423182876#Provision 100]]
-
 ## Provision 97
 
 97. Omitted 97.— Acquisition of the rights by the Government.— Notwithstanding anything contained in any Judgment, Order, Interim Order, or pending proceeding before any court or the like, the Mamlatdar of the taluka shall, within a period of fifteen days from receipt of records relating to possession obtained under Section 16 of the Land Acquisition Act, 1894 (Central Act 1 of 1894), mutate the relevant survey record in favour of the acquiring Department of the Government mentioned in the Award, without following the procedure as envisaged under section 96, and submit a copy of the mutated land index form to the Director of Settlement and Land Records for carrying out partition of the said property.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
 
 ## Provision 98
 
@@ -1075,6 +1067,9 @@ Provided that, if the property so purchased is subsequently sold by the Governme
 ## Provision 164
 
 164. Recovery of moneys from surety.— Every person who may have become a surety under any of the provisions of this Code, or under any other enactment or any grant, lease or contract where under the sum secured is recoverable from the principal as an arrear of land revenue shall, on failure to pay the amount or any portion thereof which he may have become liable to pay under the terms of his security bond, be liable to be proceeded against under the provisions of this Code as a revenue defaulter; and all the foregoing provisions of this Chapter shall, so far as may be, be applicable to such person.
+
+## Provision 164A
+
 164A. Recovery of charges in respect of supply of electrical energy.- Any person who fails to pay, on demand, any charge for electrical energy or any other sum, due from him to the Government in respect of the supply of electrical energy to him, shall be liable to be proceeded against under the provisions of this Code as a revenue defaulter; and all the foregoing provisions of this Chapter shall, so far as may be, applicable to such person.
 CHAPTER XI Procedure of Revenue Officers
 

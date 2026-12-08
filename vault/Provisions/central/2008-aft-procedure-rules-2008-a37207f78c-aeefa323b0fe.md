@@ -11,20 +11,6 @@ Original: [[Statutes/central/2008-aft-procedure-rules-2008-a37207f78c-aeefa323b0
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 10
-
-10. FOREIFH S B A PR GV S A 2R w A, 7 B far g 5 w aes I—aE4 SRR ) TR ¢ STEE Rreare wvan g ofie #9 Rt wrqm dea &) i R &) T W 2 Lics Y 3 ms%@mm
-2. a arer e @ e () W 7 (v o )
-(v) ang:sfitwwvfim 5
-(vii) U:
-(viii) mmswfimmmememafimm:
-(ix) gdaeit Pravem @1 =k, ol P & -
-(x) <A R axawrh @ am
-(i) et /mageW,
-(xiii) sferg ® aftwr -FIE | . (i& tswmEr) ST STE A Rt Uedt W st e @ e v o afRe & | | e (AR ) T T € 4 7 AR 30 s 3 e # ww € aw A Rl 99 0w ¥ e 98 g o e nesial(AT) SR g w9W T & @ W IRed U $ e w 56 99 9 UNes SR Ha B Wyl R e & ewnaw
-MINISTRY OF DEFENCE
-NOTIFICATION New Delhi, the 17th September, 2008 S.R.0. 26(E).—In excrcise of the powers conferred b} ‘i:lauscs (P, (g) and (k) of sub-scction {2) of Section of the Armed Forces Tribunal Act, 2007 (55 0f2007), the Central Government hereby makes the following rules, namely:— L Short title and commencement.—(1) These Rules may be called the Armed Forces Tribunal (Procedure) Rules, 2008. {2) They shall come into force from the date of publication in the Official Gazette.
-
 ## Provision 5
 
 5. R.0. 26(E).—In exercise of the powers conferred by‘clauses (f), (2) and (k) of sub-section (2) of Section 41 of 1he Armed Forces Tribunal Act, 2007 (55 0f2007), the Central Governmml hereby makes the following rules, namely:—
@@ -34,34 +20,132 @@ NOTIFICATION New Delhi, the 17th September, 2008 S.R.0. 26(E).—In excrcise of 
 1. Short title and commencement.—(1) These Rules mFy be called the Armed Forces Tribunal (Procedure) Rules, 2008,
 (2) They shall come into force from the date of pnblic';akion in the Official Gazette. |
 
+## Provision 3
+
+3. Language of the Tribunal. - 1. The language of the Tribunal shall be English:
+Provided ‘that the parties to a proceeding before the Tribunal may file documents drawn up in Hindi:
+Provided further that - (a) the Bench may, in its discretion permit the use of Hindi in the proceedings; ‘
+(b) the Bench hearing the matter may, in its discretion, direct English translation of pteadings and documen}s to be filed.
+(2) No document in a language other than English intended to be used in any proceeding shall be received by the Registrar unless it is accompanied by a
+(3) The Bench may, in its discretion, make final orders either in Hindi or in English translation thereof shall simultaneously be prepared and kept on record.
+
+## Provision 4
+
+4. Procedure for filing applic;ations. - (1) An application to the Tribunal shall be presented in Form I by the applicant in person or by an agent or by a duly authorised legal practlt“loner to the Registrar or any other officer same or be sent by registered post‘or by courier with acknowledgment due addressed to the Registrar of the Bench concerned. '
+(2) (i) The application under sub-rule (1) shall be preéented in triplicate in of the impugned order against which the application is filed; shall also be indicated in the index. 3) Where the number of respondents is more than one, as many extra thereto in paper-book form as are the number of respondents together with 1/08—4 unused file size envelope bearing the full address of each respondent shall be furnished by the applicant: |
+Provided that where the number of réspondents is more than five, the Registrar may permit the applicant to file extra copies of the application at the time of issue of notice to the respondents. slip in Form II which shall be signed by the Registrar or the Officer receiving the application on behalf of the Registrar in écknowledgement of the receipt of the application.
+(5) Notwithstanding anything contained in sub-rules (1) to (3), the Tribunal may permit more than one person, other than the person serving in the regular Army, Navy or Air Force to join together and fle a single application if it is for, that they have a common interest in the matter:
+Provided that all affected persons are impleaded as parties and they join together to file such an application, When they are likely to be affected by the I decision in the case,
+5. Presentation and scrutiny of appllq‘atinns‘
+(1) The Reagistrar or the officer authorised under rule 4 shall endorse the date shall endorse the date of its receipt and isend the duplicate index to the
+(2) 1f, on scrutiny, the application is found to be in order, it shall be duly his presence, and if the said defect is not farmal in nature, the Registrar may for sufficient cause return the said applicatiori for rectification or amendment to any, and he shall be required to rectify the same within such time as may be stipulated by the Registrar. under sub-rule (3), the Registrar may by order and for reasons to be recorded in writing, decline to register the appllcatmn and place the matter before the Bench for appropriate orders. Such matter may be dealt with and disposed by the Bench in chamber. Chairperson concerned, in the case of any other Bench and such appeal may be Chairperson concerned or in their absence by any Member authorised by the Chairperson by special or general order, whose decision thereon shall be final.
+
+## Provision 6
+
+6. Place of filing application. -
+(1) An application shall ordinarily be filed by the applicant with the Registrar of the Bench within whose jurisdiction — ‘:
+(ii) where the cause of action, whoally or in part, has arisen:
+Provided that with the leave of the Cha‘irperson the application may be filed with the Registrar of the Principal Bench and subject fo the orders under disposed of by the Bench which has jun‘?bdictiun_over the matter.
+(2) Notwithstanding anything contained in sub-rule (1), a person who has option, file an application with the Reglstrar of the Bench within whose jurisdiction such person is ordinarily resrdmg at the time of filing of the accompanied by a fee of rupees two hunured and fifty to be remitted either in the form of crossed demand draft on & nationalized bank in favour of the Registrar of the concerned Bench and pa!’able at the main Branch of that bank crossed Indian Postal Order drawn in favour of the Registrar of the concerned Bench and payable at the post office of the station where the said Bench is situate:
+Provided that where the Tribunal permits a single application to be filed hundred::
+Provided further that where the Tribunal is satisfied that an applicant is unable to pay the prescribed fee on ground of It;d!gence, it may exempt such
+
+## Provision 8
+
+8. Contents of application. - (1) Every application filed under section on one side of thick paper of good quality with an inner margin of about three
+(2) Paragraphs shall be divided into sub-paragraphs and numbered consecutively. Each paragraph shall contain, as nearly as may be a, separate accounts of events.
+(3) Dates of Gregorian Calendar shall a!so be given where Saka or other dates are used.
+(4) At the foot of every -application there shall appear the mame and signature of the applicant or-the agent or legal practitioner, if any, who has drawn and settled it, |
+(5) The particulars to be stated in address for service shall as far as possible contain the following: -(i the name.of the road, street, lane or municipal or other number of
+(i) thename of the town or village;
+(i) the post office or postal district together with pin code; and appointment held, unit or office or pension payment order (PPO) number necessary to identify fl1e addressee. ¥mi—av=4 WRE Tl T 2 SR
+(7) 1t shall not be necessary to present a separate application to seek an
+(8) Anapplicant may, subsequent to the filing of an application made under the Act, may apply for an interim order or direction. Such an application shall,
+
+## Provision 9
+
+9. Documents to be annexed to the application.- (1) The following documents:shall be annexed to the application: -
+(i) an attested true copy of the order against which the application is filed; referred to in the application; and
+(iit) -an index of the documents.
+(2) The documents referred to in sub-rule (1) may be attested by a legal practitioner or by a Gazetted Officer and each document shall be marked
+Provided that where an application is filed by a legal practitioner, it shall be accompanied by a duly executed "Vakalatnama®.
+
+## Provision 11
+
+11. Service of notices and processes issued by the Tribunal. - (1) Notices to be issued by the Tribunal may be served to the party by any of the following modes ~ | 0 service by the party itself;
+(iii) by registered post or a courier agency 'with acknowledgment
+Provided that if the Tribunal does not specify the mode of service, notice may be sent by registered post “with acknowledgment due” and the provision of Order V of First Schedule to the Code of Civil Procedure, 1908 (5 of 1908) shall apply to such mode of service.
+(2) Where notice issued by the Tribunal |s served by the party himself by ‘hand delivery’ (dasti), he shall file with the Registry of the Tribunal, the
+(3) Notwithstanding anything contained in sub-rule (1) the Tribunal may, taking into account the number of respondents and their places of residence or work and other circumstances, direct that notice of the application shall be substituted service, as it appears to the Tribunal just and proper, The Tribunal may also, in its discretion, having regard to the nature of the tase, direct the for all the three services Headquarters, Army, Navy and Air Force and the Ministry of Defence.
+(4) Every notice issued by the: Tribunal shall unless otherwise ordered, be accompanied by a copy of the application and a copy. of the impugned order.
+(5) Every applicant shall pay the following fee for the service or execution of processes, in respect of an. application where the number of respondents exceeds five: -
+(i) a sum of rupees fifty for each respondent in excess of five respondents; or
+(i) where the service is in such a manner!as the Tribunal may direct under effecting the service, as may be determined by the Tribunal. ST = TEIYA | ST writing, direct that the application shall be heard notwithstanding that some of the respondents have not been served with notice of the application:
+Provided that no application shall be heard unless -
+(ii) notice of the application has been served on the authority which passed
+(i) the Tribunal is satisfied that the interests of the respondents on whom notice of the application has ‘not f)een served are adequately and sufficiently represented by the other respondents on whom notice of the
+(8) The office of the Department or Ministry receiving notices or documents from the Tribunal shall mention name and designation along with office stamp, date and time of receipt on the acknowledgement slip before the same are returned to the Tribunal,
+
+## Provision 12
+
+12. Filing of reply and other documents by the respondents. - (1) reply to the application and the documents relied upon in paper-book form with him.
+(2) In the reply filed under sub-rule (1), the respondent shall specifically admit, deny or explain-the facts stated'by the applicant in- his application and may also state such additional facts as may be found necessary for the just decision of the case. It shall be signed and verified as a written statement by the respondent or any other person duly authorised by him in writing in the Procedure 1908 (5 of 1908).
+(3) The documents referred to in sub-rule (2) shall also be filed along with the reply and the same shall be marked as R1, R2, R3 and so on. documents as mentioned in sub-rule (2) on the applicant or his legal
+(5) The Tribunal may allow filing of the reply after the.expiry of the prescribed period with the leave of the Tribunal, or where appropriate order manner as provided under -Order-6, Rule 17-of the Code of Civil Procedure, 1908 (5 of 1908). Department ‘of the Union of ‘India ‘may verify the pleadings and other documents to be filed ‘for and on' behalf of the Union of India before the Tribunal. -
+
+## Provision 43
+
+43. Filingof written-statements before the Benches expeditiously. -statements/reply on the date fixed for hearing to enable the Tribunal to dispose of the application filed before It as expeditiously as possible. If for any-‘reasons, the -service ‘Headquarter or ‘the ‘Department/Ministry is unable to“file their statements on the date fixed, they will produce through a responsible official, ‘the case further on the basis of the recards/documents and written statements may be filed subsequently. 14, ‘Date andplace of-hearing'tobe notified. - The Tribunal shall notify to ‘the parties the date -and the: place (of -hearing of the -applicationsin such ~manner as the Chairperson may. by general or special order direct. hearingof transferred cases and, as far as possible, hear and decide the cases according to the calendar.
+
 ## Provision 16
 
 16. Action onapplication for applicant’s default. - (1) Where on the ) M =R. SAEEE . | the Tribunal that there was sufflclen‘t cause for his non-appearance when the » —_— |
 Provided that, where the case! has been disposed of on merits the same shall not be reopened except by way *)f review.
+
+## Provision 17
+
 17. Ex parte hearing and disposal of application. - (1) Where on the date fixed for hearing the appli&udon or on any other date to which such hearing may be adjourned, the appli&nt appears and the respondent does not appear when the application Is calllefi for hearing, the Tribunal may, in its discretion adjourn the hearing or heall‘ and decide the application ex parte.
 (2) Where an application has beein heard ex parte against & respondent or respondents, such respondent or r?spondents may apply within thirty days from the date of the order to the Trll‘:unal for an order to set aside and if such respondent or respondents satisfy the Tribunal that the notice was not duly served, or that he or they were ‘prevented by any sufficient cause from an order setting aside the ex parte rilearing as against him or them upon such terms as it thinks fit, and shall ‘appnint a day for proceeding with the application: &
 Provided that where the ex parte hearing of the application is of such nature that it cannot be set aside as against one respondent only, it may be set aside as against all or any of the athér respondents also:
 Provided further that in case!s covered by sub-rule (6) of rulell, the Tribunal shall not set aside ex parte hearing of an application merely on the ground that such notice was not served upon a respondent or respondents.
+
+## Provision 18
+
 18. Application forreview. - (1) No application for review shall be entertained unless it Is filed within thirty days from the date of receipt of copy of the order sought to be reviewed.
 (2) An application for review 5h7| ordinarily be heard by the same Bench | 3 GI|o8- 5
 (4) Where an application for review 01 any judgment or order has been disposed of, thereafter no application for further review shall lie.
 (5) No application for.review shall be entertained unless it is supported by a duly sworn affidavit indicating therein the source of knowledge, personal or otherwise. The counter-affidavit in review ‘applicatlon will also be a duly sworn 19, Substitution of legal representatives. - (1) !n‘the case of death of a party during the pendency of the proce: ‘ ings before the Tribunal, the legal heir or representatives of the deceased party may apply within ninety days of the date of such death for being brought on lrecord as a necessary party.
 (2) Where no application is received from the legal heir or representatives within the period specified in sub-rule (1), the proceedings against the
 Provided that for good and sufficient reasons the Tribunal, may on an application, set aside the order of abatem‘ent and substitute the legal heir or representatives.
+
+## Provision 20
+
 20. Adjournment of hearing. - (1) The Tribunal may if sufficient cause is shown at any stage of proceedings grant time to the parties or any of them, and adjourn the hearing of the application.| The Tribunal may make such order as it deems fit with respect to the costs occasioned by the adjournment. All adjournments shall be to a day certain an‘d no application or matter shall be adjourned sine die except for reasons recurTed in writing.
 (2) The Tribunal shall have the power to decline an adjournment and also to
 Provided that where the Tribunal deems it necessary, for reasons to be recorded in writing, it may allow oral evidence to be adduced.
+
+## Provision 21
+
 21. Order to be signed and dated. - Every order of the Tribunal shall be Court. NI 1 T. STHER
 22. Publication of orders, - ‘Such of the orders of the Tribunal, as are deemed fit for publication in any authoritative report or Military Law Journal or as the Chairperson may specify by gen‘eral or special order. e
+
+## Provision 23
+
 23. Communication of orders td the parties. - (1) Every interim order, granting.or refusing or modifying interim relief and final order shall be communicated tc; the applicant and to the concerned respondent or to their order need not be sent to any respondent who has not entered appearance:
 Provided further that when the applicants or the respondents are {
 (2) If the applicant or the respondent to any proceeding requires a copy of and conditions and on payment of such fee as may be fixed by the Chairperson
+
+## Provision 24
+
 24. Inspection of the Records. - (1) Inspection of records of a pending or decided case before the Tribunal shall be allowed only under the orders of the Registrar,
 (2) The parties to any case or thir legal practitioner may be allowed to inspect the record of the case on making an application in writing to the Registrar, |
 
 ## Provision 25
 
 25. Powers of the Tribunal with regard to certain orders and directions, - Nothing in these rules shall be deemed to limit or otherwise directions as may be necessary or expedient to give effect to its orders or to I08—6 THE GAZETTEOF INDIA': EXTRAORDINARY PaxT 11—S¢c.4
+
+## Provision 26
+
 26. Commission for local inqulrfi and accounts. - (1) Whenever it becomes necessary in the course of proceedings before the Tribunal to appoint @ commission to make a local inquiry or to examine documents or accounts, the Chairperson or the Vice-Chairperson may issue orders for such appointments, specifying therein -
 (i) the precise matter of the inquiry; and
 (i) the reason asking why the evidénce bearing on that matter could not ‘ reasonably have been taken in tfie usual ‘way in the proceedings in the Tribunal: competent in the particular form of accounts. 3) The Tribunal shall exercise gréat care in selecting persons for habitual employment of the same person should be avoided. |
@@ -84,12 +168,24 @@ Provided that no such persor shall by employed as a Clerk:
 (8) A register of all the clerks registered under sub-rule (2) shall be maintained in the office of the Registrar of each Bench. clerks unless the Registrar by general or special order otherwise permits.
 (10) Whenever a legal practitioner ceases to employ a registered clerk, he shall notify the fact at once to the Registrar by means of a letter enclosing therewith the identity card issued to his clerk by the Registry, and on receipt of such letter the name of the said registered clerk shall be struck off from the
 (11) * 'No legal practitioner shall employ as his clerk any person who is prohibited in the sub rule (b) above.
+
+## Provision 28
+
 28. Working hours of the Tribunal. - The offices of the Tribunal except on Saturday, Sundays and other public holidays, shall remain open daily from 9.30 AM. to 5.30 P.M. subject to any general or special order made by the Chairperson. Any urgent matter filed before 12 noon shall be put before the Bench for hearing on the following working day. In exceptional cases, it may be received thereafter for hearing on the same day with the leave of the
+
+## Provision 29
+
 29. Sitting hours of the Tribunal. - Unless otherwise ordered by the concerned with the prior approval of the Chairperson, the Tribunal, including Vacation Bench shall hold its sitting on all working days from 10.00 A.M. to
 1. 00 P.M, and from 2.00 P.M. to 4.30 P.M.
+
+## Provision 30
+
 30. Functions of the Registrar. - (1) The Registrar shall have the are assigned to him under these rules or by the Chairperson or the Vice-M US| SR | | |
 (3) In the absence of the Registrar, the Additional Registrar or any other officer to whom the powers and functlo‘hs of the Registrar are delegated by the Registrar.
 (4) The Registrar may if the circu;stances so require, or if so directed by the Bench, at any time adjourn any| matter and lay the same before the concerned Bench. |
+
+## Provision 31
+
 31. Powers and duties of Registrar. - The Registrar shall have the following powers and duties subject io any general or special order of the Chairperson or the Vice-Chairperson of fi‘he Bench concerned, namely: -(0 to receive all applications and‘other documents including transferred before they are registered; ‘
 (i) to require any application presented to the Tribunal to be amended in accordance with the Act and the;rules; |. ’ hearing of the applications or other proceedings and issue notices thereof; |
 (v) todirect any formal —amendmentiof records; the time for filing such appllcatl‘ ns and to grant time, not exceeding 30 days, for filing a reply or rejulnnj; r if any, and to place the matter befor the Bench for appropriate orders after the expiry of the aforesaid period;
@@ -100,6 +196,9 @@ Provided that no such persor shall by employed as a Clerk:
 (xiii) registration of the legal practltloner's‘ clerk. inspect or cause to be inspected theikeglsny of the other Benches under general or special orders as may be Fssued by the Chalrperson from time to time. 32, sSeal and embiem, -
 (1) The official seal and emblem.of éhe Tribunal shall be such as the custody of the Registrar, ‘
 (2) Subject to any general or special dn‘-ection by the Chairperson, the seal process save under the authority !ln writing of the Registrar or the Additional Registrar. | the Additional Registrar.
+
+## Provision 33
+
 33. Dress of the Members and staff + the Tribunal. - The dress for the Members of the Tribunal including Chairperson and' Vice-Chairperson and the staff shall be such as the Chairperson r‘n‘ y specify.
 
 ## Provision 34

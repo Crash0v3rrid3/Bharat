@@ -36,15 +36,6 @@ Explanation I.—An inferior proprietor is not, as such, a tenant:
 Explanation II.— The holder of a survey-number in a village let in farm by the Government, or held by a gaontia in the Sambalpur District, is a tenant of the farmer or gaontia for the time being.
 CHAPTER II. OF TENANTS GENERALLY. A.-Classification of Tenants.
 
-## Provision 3
-
-3. Classes of tenants.—There shall be five classes of tenants, namely:-
-(1) absolute occupancy-tenants;
-(2) occupancy-tenants;
-(3) village-service-tenants;
-(4) sub-tenants; and
-(5) ordinary tenants. B.-Provisions relating to Rent.
-
 ## Provision 4
 
 4. Presumption as to amount of rent payable.—In all suits and proceedings between landlord and tenant, the rent payable for any agricultural year by a tenant in respect of his holding shall be resumed, until the contrary is proved, to be the rent payable in respect of the holding in the agricultural year immediately preceding that year.

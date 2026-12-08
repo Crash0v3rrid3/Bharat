@@ -37,10 +37,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (p) “stamp” means the Himachal Pradesh Advocate's Clerks Welfare Fund stampprinted and distributed under section 12; and
 (q) “vakalatnama’ means a vakalatnama, memorandum of appearance or any otherdocument by which an Advocate or any other local practitioner is empowered toappear and plead before any court, tribunal or other authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 17]]
-
 ## Provision 3
 
 3. Advocate’s Clerks Welfare Fund.—(1) The Government shall, by notification,constitute a Fund to be called “the Himachal Pradesh Advocate's Clerks Welfare Fund”.

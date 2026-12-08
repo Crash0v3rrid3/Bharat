@@ -11,6 +11,12 @@ Original: [[Statutes/assam/2017-assam-the-assam-state-capital-reglon-development
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 7
+
+7. The main object of the Authority shall be to secure the development of the State the Autborit;f Capital Region according to the Regional Plan, and for that purpose the functions of the Authority shall. -
+(a) prepare the Regional Plan for the area under State Capital Region; TIJE ASSAM GAZETTE, EXTRAORDINARY, OCTOBER 30, 2017 4703 Development Schemes and Project Plans by concerned Development Authority, Corporation, local bodies, Panchayat and various Government Departments;
+(c) to arrange for, and oversee, the financing of selected development projects in the State Capital Region through Government fund and other sources ofrevenue;and ( d) review of Phys teal. Financial and Economical Plan in respect of the Authortty.
+
 ## Provision 8
 
 8. Pawers of the Authority.—The powers of the Authority shall include the powers to, -
@@ -77,10 +83,6 @@ FINANCE, ACCOUNTS AND AUDIT ?1. (l) There shall be a fund for.the Metropolitan A
 (h) all moneys borrowed by the Authority; (I) aJI money recelved by the Authority by way of rents and profits or in any other manner from any other source.
 (2) The State Government shall, every year, make a grant to the Authority of a sum equivalent to the administrative expenses of the Authority till the Authority Is able to meet its administrative expenses out of its own sources;
 (3) The Authority may k~p in current or deposit account with the State Bank of India or with any Scheduled Barik as defined tn the Reserve Bank of India Act, 1934, No. Central Act No 2 of 1934; Central Act No. 10 of 19-4-9 which holds a license issued by the Reserve Bank of India under section 22 of the Banking regulation Act, 1949, or ~ With any other bank approved by the State Government In this b~half, such sum of money out of Its Fund as may be prescrtbed, and any money tn excess of the satd sum shall be invested ln such manner as may be approved by the State Government. (4 ) Such accounts sh-all be operated upon by such officers of the Authority as may be authorized by it by regulation made in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 22]]
 
 ## Provision 22
 

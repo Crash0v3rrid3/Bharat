@@ -239,10 +239,6 @@ Explanation 2.—In this section “prisoner” means a convicted criminal priso
 CHAPTER IX
 VISITORS TO PRISONERS
 
-**Citation candidates**
-
-- [[Provisions/karnataka/1964-karnataka-the-karnataka-prisoners-act-cf4e43ccd4-37fe93f84cb4#Provision 11]]
-
 ## Provision 40
 
 40. Visitors to civil and unconvicted criminal prisoners.—Due provision shall be made for the admission, at proper times and under proper restrictions, into every prison, of persons with whom civil or unconvicted criminal prisoners may desire to communicate, care being taken that, so far as may be consistent with the interest of justice, civil prisoners or prisoners under trial or prisoners intending to prefer an appeal or petition against their conviction, may see their duly qualified legal advisers, without the presence of any other person.
@@ -447,10 +443,6 @@ MISCELLANEOUS
 
 67. Repeal and savings.—The enactments specified in the Schedule to this Act are hereby repealed:
 Provided that section 6 of the Karnataka General Clauses Act, 1899 Karnataka Act III of 1899), shall be applicable in respect of such repeal and section 8 and section 24 of the said Act shall be applicable as if the said enactments are enactments within the meaning of the said Act and had been repealed and re-enacted by this Act.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 
 ## Provision 68
 

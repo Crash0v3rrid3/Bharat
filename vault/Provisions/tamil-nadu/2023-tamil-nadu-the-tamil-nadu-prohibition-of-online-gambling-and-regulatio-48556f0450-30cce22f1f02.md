@@ -11,6 +11,11 @@ Original: [[Statutes/tamil-nadu/2023-tamil-nadu-the-tamil-nadu-prohibition-of-on
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. - (1) This Act may be called the Tamil Nadu Prohibition of Online Gambling and Regulation of Online Games Act, 2022.
+(2) It shall come into force on such date as the State Government may, by notification, appoint.
+
 ## Provision 2
 
 2. Definitions. - In this Act, unless the context otherwise requires,—
@@ -42,6 +47,9 @@ Explanation.— For the purpose of this clause, wagering or betting shall be dee
 (s) “State” means the State of Tamil Nadu;
 (t) words and expressions used herein and not defined in this Act but defined in the Information Technology Act, 2000 Central Act 21 of 2000 shall have the meaning, respectively, as assigned to them in that Act.
 CHAPTER II THE TAMIL NADU ONLINE GAMING AUTHORITY.
+
+## Provision 3
+
 3. Establishment of Tamil Nadu Online Gaming Authority. - (1) The Government may, by notification, establish with effect from such date as may be specified in the notification, an Authority to be called the Tamil Nadu Online Gaming Authority, to exercise the powers conferred on, and perform the functions assigned to it under this Act.
 (2) The Authority shall consist of the following Members nominated by the Government, namely:-
 (a) an officer, who has retired from a post not below the rank of Chief Secretary to the Government - the Chairperson;
@@ -50,6 +58,9 @@ CHAPTER II THE TAMIL NADU ONLINE GAMING AUTHORITY.
 (d) an eminent psychologist - Member; (e) an expert in the fi eld of online gaming – Member.
 (3) The Chairperson and Members of the Authority shall receive such salary and allowances as may be determined by the Government.
 (4) The Government may, in consultation with the Authority, provide such officers and employees, as deemed necessary, to the Authority, for the efficient discharge of its powers and functions under this Act.
+
+## Provision 4
+
 4. Functions of Authority. - (1) The Authority shall perform the following functions, namely:-
 (a) regulate online games;
 (b) issue certificate of registration to local online games providers;
@@ -62,10 +73,16 @@ CHAPTER II THE TAMIL NADU ONLINE GAMING AUTHORITY.
 (i) advise the Government on any matter regarding online gaming; and
 (j) perform such other functions as may be prescribed.
 (2) The Authority may constitute such number of committees from among its members, as it deems fit, for the efficient discharge of its duties and performance of its functions under this Act.
+
+## Provision 5
+
 5. Power to make regulations. - (1) The Authority may, by notification, with the previous approval of the Government, make regulations consistent with the provisions of this Act or the rules made thereunder, to carry out the provisions of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, such regulations may provide for, —
 (a) time limit, monetary limit, age restriction or such other restrictions in regard to playing of online games; and
 (b) procedure to regulate its own functions.
+
+## Provision 6
+
 6. Power to obtain information. - (1) The Authority, or any officer empowered by it, in order to perform the functions conferred on it by or under this Act, may take such steps as may be necessary to obtain any information from any online games provider or online game player.
 (2) The Authority may give directions, requiring any online games provider or person in-charge of any online gaming website, establishment or premises, where any activity relating to online gaming is carried out to furnish such information as deemed necessary.
 (3) The Authority shall, while discharging any of its functions under this Act, have the same powers as are vested in a Civil Court while trying a suit under the Code of Civil Procedure, 1908 Central Act V of 1908, in respect of the following matters, namely:—

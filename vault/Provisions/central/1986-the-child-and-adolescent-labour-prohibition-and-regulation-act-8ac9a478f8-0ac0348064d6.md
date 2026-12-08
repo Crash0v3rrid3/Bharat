@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 PART II
 PROHIBITION OF EMPLOYMENT OF CHILDREN IN CERTAIN OCCUPATIONS AND PROCESSES
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 67]]
-
 ## Provision 3
 
 3. Prohibition of employment of children in any occupation and process.—(1) No child shall be employed or permitted to work in any occupation or process.
@@ -195,11 +191,7 @@ STATE AMENDMENT Gujarat Amendment of section 14D of 61 of 1986.- In the principa
 
 **Citation candidates**
 
-- [[Provisions/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2#Provision 67]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 40]]
-- [[Provisions/central/1961-the-motor-transport-workers-act-2ad6c167e6-9ee80dcc345b#Provision 21]]
 - [[Provisions/central/1986-the-child-and-adolescent-labour-prohibition-and-regulation-act-8ac9a478f8-0ac0348064d6#Provision 14]]
-- [[Statutes/central/1958-the-merchant-shipping-act-4e67a062f0-ef3178ad5c87]]
 
 ## Provision 16
 

@@ -185,10 +185,6 @@ Provided that, where a mercantile agent is, with the consent of the owner, in po
 
 29. Sale by person in possession under voidable contract.—When the seller of goods has obtained possession thereof under a contract voidable under section 19 or section 19A of the Indian Contract Act, 1872 (9 of 1872), but the contract has not been rescinded at the time of the sale, the buyer acquires a good title to the goods, provided he buys them in good faith and without notice of the seller’s defect of title.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 19A]]
-
 ## Provision 30
 
 30. Seller or buyer in possession after sale.—(1) Where a person, having sold goods, continues or is in possession of the goods or of the documents of title to the goods, the delivery or transfer by that person or by a mercantile agent acting for him, of the goods or documents of title under any sale, pledge or other disposition thereof to any person receiving the same in good faith and without notice of the previous sale shall have the same effect as if the person making the delivery or transfer were expressly authorised by the owner of the goods to make the same.

@@ -11,6 +11,11 @@ Original: [[Statutes/bihar/1984-bihar-the-indira-gandhi-institute-of-medical-sci
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) This Act may be called the Indira Gandhi Institute of Medical Science (Amendment) Act, 2019.
+(2) It shall come into force at once.
+
 ## Provision 2
 
 2. Amendment in Section-12 of Bihar Act, 10, 1984.– The following new proviso shall be added at the end of subsection (1) of section-12 of the said Act, 1984:-"Provided that the term of the outgoing director, maximum one time only, may be extended, by the government for a period of three years or part thereof, but not beyond 65 years of age."

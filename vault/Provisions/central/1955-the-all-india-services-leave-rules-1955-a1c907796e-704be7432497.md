@@ -39,10 +39,6 @@ Provided that a reasonable opportunity to explain the reason for such absence or
 8. Combination of leave—Except as otherwise provided in these rules, any kind of leave under these rules may be granted in combination with or in continuation of any other kind of leave.
 9. Grant of leave beyond the date of retirement 9(1) No leave shall be granted to a member of the Service beyond the date on which he retires from service under Rule 16 of the All India Services (Death cum Retirement Benefits) Rules, 1958. 9(2) 9(3) 9(4) The Government shall suo motu sanction to a member of the Service who is deemed to have retired from service under sub-rule (1) of rule 5A of the All India Services (Death-um-Retirement Benefits) Rules, 1958, the cash equivalent of leave salary in respect of the period of earned leave at his credit on the deemed date of his retirement to the extent permissible under the orders issued by the Central Government in regard to the officers of the Central Civil Services, Group ‘A’. 9(5)
 
-**Citation candidates**
-
-- [[Statutes/central/1958-all-india-services-death-cum-retirement-benefits-rules-1958-438981fc18-d6072076e656]]
-
 ## Provision 10
 
 10. Rate and amount of earned leave — 10(1)(a) The leave account of a member of the Service shall be credited with 30 days earned leave in calendar year. This shall be done in advance in two instalments of 15 days each on the 1st of January and July, every year:

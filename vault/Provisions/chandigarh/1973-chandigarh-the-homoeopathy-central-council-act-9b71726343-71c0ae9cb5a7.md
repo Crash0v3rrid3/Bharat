@@ -185,10 +185,6 @@ RECOGNITION OF MEDICAL QUALIFICATIONS
 (d) the rights conferred by or under the Indian Medical Council Act, 1956 (102 of 1956) including the right to practise medicine as defined in clause (f) of section 2 of the said Act or the Indian Medicine Central Council Act, 1970 (48 of 1970) of persons possessing any qualifications included in the respective Schedules to the said Act.
 (4) Any person who acts in contravention of any provision of sub-section (2) shall be punished with imprisonment for a term which may extend to one year, or with fine which may extend to one thousand rupees, or with both.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
-
 ## Provision 16
 
 16. Power to require information as to courses of study and examinations.—Every University, Board or medical institution in India which grants a recognised medical qualification shall furnish such information as the Central Council may, from time to time, require as to the courses of study and examinations to be undergone in order to obtain such qualification, as to the ages at which such courses of study and examinations are required to be undergone and such qualification is conferred and generally as to the requisites for obtaining such qualification.

@@ -31,8 +31,7 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15K]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 15L]]
+- [[Additional Documents/rules/central/fd0353f5c7592914-0a85df0b162b]]
 
 ## Provision 3
 

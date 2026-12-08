@@ -230,16 +230,6 @@ Provided that the Board may without such sanction charge to capital expenditure 
 (3) The Auditor shall have the same rights, privileges and authority in connection with the audit of the accounts of the Board as the Comptroller and Auditor General of India has in connection with the audit of the Government accounts and in particular, shall have the right to demand production of books of accounts, connected vouchers and other documents of the Board.
 92. Publication of audit report - (1) Within fourteen days after the audit and examination of the accounts of the Board have been completed, the Auditor shall forward copies of the audit report to the Government and to the Board. ( 2) The Government shall cause every audit report to be laid for not less than thirty days before the State Legislature as soon as may be after such report is received by the Government.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 45]]
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 15]]
-- [[Provisions/central/1881-the-negotiable-instruments-act-3a36161f80-16ebf89d07a0#Provision 35]]
-- [[Provisions/central/1908-the-indian-ports-act-5e7efe9f5a-227580c72b93#Provision 36]]
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 141]]
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 45]]
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 48]]
-
 ## Provision 93
 
 93. Board to remedy defects and irregularities pointed out in audit report – The Board shall forthwith take into consideration any defects or irregularities that may be pointed out by the Auditor, in the audit report on the income and expenditure of the Board and shall take such action thereon as the Board may think fit and shall also send a report of the action so taken to the Government.
@@ -269,11 +259,6 @@ Provided that, the Government may, at any time before the expiration of the peri
 CHAPTER – X
 PENALTIES
 99. Persons employed under this Act to be Public servants for certain purposes - Every person employed by the Board under this Act shall, for the purposes of the Prevention of Corruption Act, 1988, be deemed to be a public servant within the meaning of Section 21 of the Indian Penal Code, 1860 (Act No XLV of 1860) as well as under section 2 of the Prevention of Corruption Act, 1988 (Act No 49 of 1988).
-
-**Citation candidates**
-
-- [[Provisions/central/1988-the-prevention-of-corruption-act-3ef8f7c02d-473a5edbde81#Provision 2]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 100
 

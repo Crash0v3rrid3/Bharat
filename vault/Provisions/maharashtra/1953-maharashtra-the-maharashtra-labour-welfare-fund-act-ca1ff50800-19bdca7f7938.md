@@ -48,11 +48,6 @@ Explanation.—For the removal of doubt, it is hereby declared that where an est
 (12) “Welfare Commissioner” means the Welfare Commissioner appointed under section 11.
 2A. Construction of certain references in the Act Deleted by Mah. 36 of 1961 s.6.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Welfare Fund.— (1) The State Government shall constitute a fund called the Labour Welfare Fund, and notwithstanding anything contained in any other law for the time being in force or in any contract or instrument, all unpaid accumulations shall be paid at such intervals as may be prescribed to the Board, which shall keep a separate account therefor until claims thereto have been decided in the manner provided in section 6A, and the other sums specified in sub-section (2) shall be paid into the Fund.
@@ -123,10 +118,6 @@ Provided that, the Board shall not be liable to pay any sum in excess of that pa
 (8) The decision of the Authority, subject to appeal aforesaid, and the decision in appeal of the Court of Small Causes, or as the case may be, the District Court, shall be final and conclusive as to the right to receive payment, the liability of the Board to pay and also as to the amount, if any.
 (9) If no claim is made within the time specified in sub-section (5), or a claim has been duly refused as aforesaid by the Authority, or an appeal by the Court, then the unpaid accumulations in respect of such claim shall accrue to, and vest in, the State as bona vacantia, and shall thereafter, without further assurance be deemed to be transferred to, form part of, the Fund.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
-
 ## Provision 6BB
 
 6BB. Contributions.— (1) The contribution payable under this Act in respect of an employee in an establishment shall comprise contribution payable by the employer (hereinafter referred to as ‘the employer’s contribution’), contribution payable by such employee (hereinafter referred to as ‘the employee’s contribution’) and the contribution payable by the State Government, and shall be paid to the Board and form part of the Fund.
@@ -181,6 +172,10 @@ Provided further that unpaid accumulations and fines shall be paid to the Board 
 ## Provision 9
 
 9. Investment of Fund.— Where the Fund or any portion thereof cannot be applied at any early date for fulfilling the objects of the Act, the Board shall invest the same in of the securities specified in clauses (a) to (d) and (f) of section 20 of the Indian Trusts Act, 1882 (11 of 1882).
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 10
 
@@ -278,8 +273,4 @@ Provided that, before issuing the notification under this sub-section, the State
 ## Provision 23
 
 23. Amendment of section 8 of Act IV of 1936.— In section 8 of the Payment of Wages Act, 1936 (IV of 1936), to sub-section (8) the following shall be added, before the Explanation, namely:— “but in the case of any factory or establishment to which the Bombay Labour Welfare Fund Act, 1953 (Bom. XL of 1953), applies all such realisations shall be paid into the Fund constituted under the Act.”.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
 

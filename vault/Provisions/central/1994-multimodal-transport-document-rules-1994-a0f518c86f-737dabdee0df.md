@@ -1,0 +1,21 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:cpt:1994-multimodal-transport-document-rules-1994:737dabdee0df"
+source_text_sha256: "737dabdee0df9c75edfdcff4ff350b7942dcc5825961c22cc0173c1540dff038"
+---
+
+# Multimodal Transport Document Rules, 1994
+
+Original: [[Statutes/central/1994-multimodal-transport-document-rules-1994-a0f518c86f-737dabdee0df]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 8
+
+8. Anvdefau-l tincarrvirrgtheitemsbytheemployeesofthe,,Carrier,,thedamages shall b.-e^ b"oiir-ir-ex b-y..............-...-..'.........-..-"-."-"..".". "L(.n(naarnrnee <if Cirrier/Trarannssppoorrtteerr)) -. to,crcnsiqyl,ll-tAt-trshall be replied by
+
+## Provision 9
+
+9. Any obl.'ction or.doubt relating "C"-ir'-//i"#iiiingwiti'in'.........-....-"-....daysbJforedeliverythereof' specimens are for guidance' Contents *I uuty according to the terms and 'These conditions o'f the agreemmt and prwailing circumstances' lion or corEtruction of In witness whereof the parties hereto have assigned this agreenrent on the date, montn and yeaifirst mentioned above at...............................................(place) in the Presence of............. Sigra ture on behalf of ComPanY Signarure on behalf of Carrier Witnesses: Witnesses: i................. 1..... SPECIMENSOFCAREIAGECO}.IIRACTAGREEMENIS A greement B etween Manufacturing Company and a Transport Corrrpany for Supply of Goods ^. ot.............................between the.....................Company (name of ihe Company) havine thL registered office at.................(name of the place)' heieinafter called thd uio"iu"t"'ring S:epqyd*"oNEPARTandMessers.....1...-.....-......1"ameofthetransporiCo*p*yy OTHERPAR} p to r o W d H u E c R t s E ) A a S r t ( h 4 m e e i M n s ti a o n n d u e fa s i z c r o h o n r u r e s in s / g-p t la Co c o e m d a p ip a n o y i n i i s n t t I h n a e d i p a 's r o u' d p ' u p c l e ie r r o f f....,.....;.. t.;.. t. '. -..... i ( - d ' e !" sc " r a ib, e the rytrEryAs the party in the secrcnd part has agreed to render services by wav of recelunt the products from the Manufacturing Company and to supply the sime t its 1_"1,::_/,r.:ll"o rn various parts in Ir,dia on behalf of thi Minufacturing Company on terrns and conditions menfioned in this Agreemen t. Now, therefore, this agreement rvitnesseth as under: ...,0) The transport company will supply the goods and products for and on beharf of .^e Manuracturing company, provided that nothhg hereinthder contained shall prevent .,..e manuractunng cornpany hom supplying itself directly without the involvemerit of the transport company. ( ) The contract will be for the term of.....................years/months from the date of execution.of this agreement determinable nevertheless it the option.r p*ty- uy giving to the other............................month notice. "itr,"i 111,1i^3_,*^:_":ll-8..91p*y during this ag€ncy atreernent will pay the commission/considerarion 6{ k.,....:............(riention itre imo'unty "" "ii--ripiri*l t P ra: n m sp fl o t? rta 1 t, io ^ n r_, l s p u p p l p ie lie d d directly or indirectly as to which the transporti ccoommppaannvy shili have its absolute d iscreiiirn. ( ) The said consideration/amormt sha be paid..................(mention this term of paymmt). (slllit rhe transport comp.y sha the goods/producis at its own risk and responsibilities. *--^_!Ul^T: r".:port,company shall arrange its own mode of transport as per the transport rules and regulations. a"9 Ty acrion in this respect shall be tenabre onry in the Courts....................(meniion the jurisdiction). In rvitness whereof the parties.herc.lt_r have signed at........... (hercunto this agreement the date, months and vbar irst herebefore rl.,nr,;*. ,"-^..^tJS.d, Sualed and Delivered by within named.... name of tht.Company) tnrough..................Mr......................(name of signatorv) in the presence oi............. nain* 6i person/authority). Sigpature of the officer of Manufacturing Company Cgmpany)throughMr.................-(nameofofficer)inrheprcsenceofVi..._.-...f"""I""f officer present). Signature of the officer of the Transport Cchpany
+

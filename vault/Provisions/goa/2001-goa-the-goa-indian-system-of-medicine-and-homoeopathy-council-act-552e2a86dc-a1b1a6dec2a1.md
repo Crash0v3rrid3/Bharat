@@ -159,10 +159,6 @@ Provided further that the powers of the Board to punish, dismiss, discharge and 
 (4) All questions of recruitment, promotion, leave, provident fund and other conditions of service relating to staff of the Board shall be governed by rules, framed by the Government.
 (5) The Registrar or any other officer or servant appointed under this section shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code 1860 (Central Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 22
 
 22. Order by Board for maintenance of register.— (1) The Board shall, as soon as may be after the commencement of this Act, and from time to time as occasion may require, make orders regulating the maintenance of a register.
@@ -273,10 +269,6 @@ CHAPTER VI Privileges of Registered Practitioners
 (a) sign or authenticate a birth or death certificate required by any law or rule to be signed or authenticated by a duly qualified homoeopathic practitioner;
 (b) sign or authenticate a medical or physical fitness certificate required by any law or rule to be signed or authenticated by a duly qualified homoeopathic practitioner;
 (c) give evidence at any inquest or in any court of law as an expert under section 45 of the Indian Evidence Act, 1872 (Central Act 1 of 1872), on any matter relating homoeopathy practitioner.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 38
 

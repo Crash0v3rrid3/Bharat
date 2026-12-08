@@ -26,10 +26,6 @@ REMITTANCES OF FOREIGN EXCHANGE
 Explanation.—For the purposes of this clause, “specified date” means the 1st day of December, 1991 or such other later date as the Central Government may, by notification in the Official Gazette, specify in this behalf;
 (c) all other words and expressions used in this Chapter but not defined and defined in the Foreign Exchange Regulation Act, 1973 (46 of 1973) shall have the meanings respectively assigned to them in that Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Immunities.—(1) Notwithstanding anything contained in any other law for the time being in force,—

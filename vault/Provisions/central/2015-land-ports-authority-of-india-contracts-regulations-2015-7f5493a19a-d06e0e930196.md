@@ -27,12 +27,18 @@ NOTIFICATION New Delhi, the 61h November. 2015
 
 0. 53. 850(E).—In exercise of the powers conferred by sub-section (1) read \rlth CiflLEr.‘ (c) of sub-section (2) of Seclion 35 and sub-section (2) of Section 18 of the Land Ports.-\uthonr_\' of lndia Act, 2010 (31 of 2010), the Land Ports Authority ot‘lndia with the previous npprmal of the Centnl Government, hereby makes the following regulations. namely:-I. Short title and commencement.-(|)These regulations may be called the Land Ports Authority of India (Contracts! Regulations. 1015.
 (2) They shall come into force on in: date ol‘thcir publication in the oflicinl Gazette. WIFEVE 30) WNW:srmuim
+
+## Provision 2
+
 2. Definitions.-(I) In these regulations, unless the context otherwise requires,-
 (a) “Act" means the Land Ports Authority ol‘lndia Act, 2010 (3| of ZOIO);
 (b) ”Authority" means the Land Ports Authority of India constituted under section 3 oftlte Act,
 (e) "Chairperson" shall have the meaning assigned to it in clause (b) ofsection 0f the Act;
 (d) “Member" means a member ofthe Authority,
 (2) Words and expressions used herein and not defined, but defined in the Act, shall have the meanings respectively assigned to them in the Act.
+
+## Provision 3
+
 3. Contracts or class of contracts, which are required to be sealed with the common seal of the Authority.- The following contracts or class ofcontracts shall be sealed with the common seal of the Authority, namely:-
 (a) Contracts to be made with the previous approval ofthe Central Government under sub-section (1) of section 18 ofthe Act;
 (b) Contracts to be made with the approval of the Authority where the period of the contract is over

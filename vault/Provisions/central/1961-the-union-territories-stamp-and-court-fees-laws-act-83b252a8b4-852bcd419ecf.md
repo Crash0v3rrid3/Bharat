@@ -23,27 +23,15 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Repeal of Court-fees Act, 1870, as in force in Himachal Pradesh.—On the date on which the Court-fees Act, 1870 (7 of 1870), as in force in the State of Punjab, is extended to the Union territory of Himachal Pradesh by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950), the Court-fees Act, 1870, as in force in that Union territory immediately before the date of such notification, shall stand repealed.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-union-territories-laws-act-38127a64bd-0f047e4497ee#Provision 2]]
-
 ## Provision 4
 
 4. Repeal of Court-fees Act, 1870, as in force in Manipur and Tripura.—(a) On the date on which the Court-fees Act, 1870(7 of 1870), as in force in the State of Assam, is extended to the Union territory of Manipur by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950), the Court-fees Act, 1870, as in force in that Union territory immediately before the date of such notification, shall stand repealed.
 (b) On the date on which the Court-fees Act, 1870 (7 of 1870), as in force in the State of Assam, is extended to the Union territory of Tripura by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950), the Court-fees Act, 1870, as in force in that Union territory immediately before the date of such notification, shall stand repealed.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-union-territories-laws-act-38127a64bd-0f047e4497ee#Provision 2]]
-
 ## Provision 5
 
 5. Repeal of Indian Stamp Act, 1899, as in force in Manipur and Tripura.—(a) On the date on which the Indian Stamp Act, 1899 (2 of 1899), as in force in the State of Assam, is extended to the Union territory of Manipur by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950), the Indian Stamp Act, 1899, as in force in that Union territory immediately before the date of such notification, shall stand repealed.
 (b) On the date on which the Indian Stamp Act, 1899 (2 of 1899), as in force in the State of Assam, is extended to the Union territory of Tripura by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950), the Indian Stamp Act, 1899, as in force in that Union territory immediately before the date of such notification, shall stand repealed.
-
-**Citation candidates**
-
-- [[Provisions/central/1950-the-union-territories-laws-act-38127a64bd-0f047e4497ee#Provision 2]]
 
 ## Provision 6
 

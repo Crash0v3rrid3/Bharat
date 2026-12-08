@@ -2152,10 +2152,6 @@ Provided that such expenses shall be refunded only if the same has not already b
 (6) The Secretary of the Board shall have the power to hire a building for the efficient use of the Board on such rent as may be assessed by the Public Works Department.
 (7) The Secretary of the Board shall have the powers to make appointments on contract basis in accordance with the requirements of the Board.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-building-and-other-construction-workers-welfare-cess-act-5250c53fed-74fa23b4281b#Provision 3]]
-
 ## Provision 260
 
 260. Sections 12 and 62.—Membership.—Every building worker, who has completed eighteen years of age, but has not completed sixty years of age and who is not a member of any other Welfare Fund established under any law for the time being in force and who has completed a period of ninety days of service in the State of Punjab as a building worker as provided under these rules in the year immediately preceding, shall be eligible for membership to the Fund.

@@ -199,7 +199,6 @@ Provided that, in the -case of any person whose name does not appear in the late
 
 **Citation candidates**
 
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 - [[Provisions/west-bengal/1961-west-bengal-the-paschim-banga-ayurvedic-system-of-medicine-act-4d69842b20-a55bb99ab4aa#Provision 19]]
 
 ## Provision 37

@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) "property-holder" means a person holding property whether as an owner or otherwise and includes a holder of land holding the land either as an occupant or a tenant of such land.
 Explanation.-In this clause "person" or "holder" means a person who has attained the age of majority according to the Indian Majority Act, 1875 but where property or land is held by an undivided Hindu family or by two or more persons jointly, it is sufficient, if at least one of the members of such family or one of such joint holders has attained the age of majority according to the said Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1869-the-bombay-civil-courts-act-4e316890dc-835e1606b275#Provision 19]]
-
 ## Provision 3
 
 3. Collector to be Court of Wards.—Subject to the provisions of section 10, the Collector shall be the Court of Wards for the limits of his district:

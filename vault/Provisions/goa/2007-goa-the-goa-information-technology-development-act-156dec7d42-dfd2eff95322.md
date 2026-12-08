@@ -36,10 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (l) “Government” means the Government of Goa.
 CHAPTER II Establishment and Constitution of the Corporation – 3 –
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 3
 
 3. Establishment and incorporation.— (1) For the purpose of securing and assisting in the rapid and orderly establishment and organization of Integrated Information Technology Township/Information Technology Parks, there shall be established by the Government, by notification in the Official Gazette, a Corporation by the name of the Goa Information Technology Development Corporation.
@@ -424,10 +420,6 @@ Provided that, consultation with the Corporation shall not be necessary on the f
 ## Provision 55
 
 55. Members, officers and staff of Corporation to be public servants.— All members, officers and servants of the Corporation shall, when acting or purporting to act in pursuance of any of the provisions of this act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 56
 

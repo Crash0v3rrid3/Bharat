@@ -43,11 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 ACQUISITION OF THE RIGHTS OF OWNERS OF SICK TEXTILE UNDERTAKINGS
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-
 ## Provision 3
 
 3. Acquisition of rights of owners in respect of sick textile undertakings.—(1) On the appointed day, every sick textile undertaking and the right, title and interest of the owner in relation to every such sick textile undertaking shall stand transferred to, and shall vest absolutely in, the Central Government.

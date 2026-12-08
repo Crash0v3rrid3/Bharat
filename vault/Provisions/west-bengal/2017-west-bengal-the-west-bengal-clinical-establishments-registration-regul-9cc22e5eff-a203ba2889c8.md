@@ -274,7 +274,3 @@ Provided that no such order shall be made after the expiry of a period of two ye
 (4) Notwithstanding anything contained in sub-section (2), the clinical establishment for which license was granted before the commencement of this Act shall be governed by the provisions of repealed Act till the expiry of the terms of existing license. By order of the Governor,
 MADHUMATI MITRA, Secy. to the Govt. of West Bengal, Law Department.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

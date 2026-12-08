@@ -229,7 +229,3 @@ Provided that if the respondent does not appear before the Committee at the time
 7. Name(s) of person who have knowledge of the ……………………………………………. facts of the case …………………………………………… Date: Place: Signature of the Complainant
 VERIFICATION I, ……………………………………………………., the Complainant, to hereby declare that what is stated above is true to the best of my information and belief. Verified today the …………………………………………… day of …………………20 ………. at……………………… Date: Place Signature of the Complainant …………………………………………….. 21
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 21B]]
-

@@ -58,10 +58,6 @@ Provided that no person so committed or imprisoned under this section shall be l
 (2) Where, in any proceedings taken under this section, or in consequence of anything done under this section, a question arises as to whether any land is the property of the Government, such land shall be presumed to be the property of the Government until the contrary is proved.
 (3) Notwithstanding anything in this Act, but subject to the provisions of section 12A, any order of eviction passed by the District Collector under sub-section (1) shall be final and shall not be questioned in any court.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1864-telangana-the-telangana-revenue-recovery-act-9b248dfaec-0a503b66936a#Provision 25]]
-
 ## Provision 8
 
 8. Power to make rules.—The State Government may make rules or orders either generally or in any particular instance,-

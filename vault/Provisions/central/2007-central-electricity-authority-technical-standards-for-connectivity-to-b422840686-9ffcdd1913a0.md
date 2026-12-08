@@ -14,11 +14,20 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 9
 
 9. l I. !.—~ ~ ~ ~~ ~ ci; Wll!. l'll'f.i $ 30,ro!I o'I-~ <f> ~. -.ioi~ fll;"l ofl W, t <ii '§RI ~fl!;,,_~ I ~ (f<lf.mq.i. 5 ~) m~~~~l!T'lqi 'IWT I ~. m
+
+## Provision 1
+
 1. <fil<l~Ullffi if>~ ii:ci' am~=~ ( 1) ~~ ~ 3011"<ll'R ir-itl.-1,t ·!i,Mii o!lP1 ~~cit!! 'ffill;;mii . ~ qif 3l'jB\lJJ ~ I
 (2) ~ ~ 3lR ~ 00 ~'TI i!'l'M"T WTil ~ ~. ~l!R"ITT (~) 3T""1 ~ ~ ~31l<ll'1(31lmit) "lf'f<!;~3Jllm"ffi'ffi~~ (~~)3l'l<t!f.1;m3T'<i'll'lR ~~ 'iR'!i q;J ~,rl,t I = • ~ <t;;(<{ 'TI,f.1;m ~ ~ ~ ~ ~ 3!1<!T'l ( 3lJIBR) 'fFl"p' q;i ~ ~ o!loT t m < l'la ~'lil ~ ii ~'6'8 -at 'ITT!.m',m VolR'ft ~. 3TNml 'll"ff<'ft ~. ~ <1T'l"lA, $ om -,-mi-if~=~ <It fcffl( lffi'lq, 'l'!tm: 31~ min>R ~ ~ 1
 (3) w:nf:;ra '§f<t111afi.t atm1il'I 3lR '5l"!R'A ii <l'rg, <!;li'R, ~.~.~Ill'!, o11<llA 311W~. ~.~ afR ~~'ll"llc11W:f<!;mfli;"lofRJ·~ I = · (4) ~~ i;ro o'lm"T q;i 3lf"""1'f'!, W!R'R om ffi-~ ~ <t'l 111 om 'Im 73 <t 3inm! 'Sllf~ IDU ~ Wffl "lTffi <f> awm '(.1T;T, "I'! ~ ~ 'ffilj_ f}i I /
 2. W8:tf ~'lq;ID ~~an~, 1956 <I½ fl.lf.l'l"l <j;'f 11'-l cl'!> 3'lj'llffi m,'"" cl'!> fu ~~ ~ ~ (~11,<i ~ 3TI'lf<I) ~<'11'1."lm*" I •.
+
+## Provision 3
+
 3. ~ 'i,-~ ~~ ~ 'q;'~ 'l.-~ lie 'ITT'l;;;'\ ri ~ffl'i afR =-it{-~ ~ ~< l ~ ~ s311, m ~ ~ w ~ 'l-~ ~ '5f<l'Ol m aT '1li ~ 1 ~ ~. - afR ~ am ~ jjq; mflrn;;it mr!f <ift W<11 'lil '{giR iim· ~ ll!l'e!I m ·""1 ~ '1li ~ mr<ft 11ft ftom ii, mr-i ai= mr-i ~ 'l1fflti -if G:t1ci~--< 19~ .6 nm GAZE'ITE OF INDIA:EXTRAORDTNARY fP ART 111-soc. 4 J -"1:-~~<fil 3ll'liR ~11~1H:OITafm 'ifli ~..ftt ~~) ~ ~~ lillll '11: 31Ttliful.traTl. =I o 'l 8.1m if~ 'I,-~ ~ mmrr ~ am Wf'l\lll mm"1l -it,mrr ~ m <~ -,t fu:t ~ 'ifli 11ftro~ mftlcl -~ 'f'lR,;; = >, ~ m - 'I:-~ m lITTRN'l,.,, ~ m >t fut!: 'l-~ ~ -~ 'l-~ ~ <fi ~ ~ o11 m;mt i~'l--~-~ ~ ~ ~ ~ ~ <~ )-so-it~~f<l;,:no11~<1T WI
+
+## Provision 4
+
 4. ~ •~ ~ ~"" (~ <fi a;ftll<l!'CA..ftt ~ ) ftlf.rfq, 2006 if 'Im-~ Rll'TT,t ~ lim ~ ,. s. -Wf~<lt.R.a'tilm~U'R~ ~.~am:~--~q;f~'f(.'51l~<ll~ilr'fif~~7;ffl{'ll, "fflrn::-( '&) ·.i=tPm ~ e.mn'l.f'.IAI; (TJ) ~~'!i1~m'li"""'1; am: ('!) ~ oljq'Wfl '!i..,q <R-TT; ' (&') ~"lFffl!3ll '!i j~~iHll'lfa <f;T oll<f'<A..,q;rnJ I
 (2) ~<l"ll3lJUtl'nffl<f;~~,t,;m~,;'.~<f;Til'l!P.m'fiFfgl!ffl~'!i1timll'II ~~~~IDUM~ I
 6. ~ ~m'll~. ( l ) ~ll"lTffi<f;!~~~~"~~i/.~<f;T'lill<@A'fifu't!:mT;;rni_>Tl <l"ll ~ 31Ylc11'~ 'fi ~:~-a~ ffl "'1-~<'lltR <!"lT ~~~I W:~ll~ ~ $!,t 'mR ~ 'J!Uir.ft zyif 'Iii '@ ~if~ i\ ~ ml 1-~ ~ ~ ~ ~ 3TI'l'I-~ 'IW~ ~ 3ffif'lR ~ ~ >iT 'TT '!ill~ I · ~ ~u w:fua m'Tl ~,,- ar:IUtl<nffl =ft if 11.'1'> W:lffl fu:t <lir ~ m 'f( ~ Jl'llq t, ~ll,t ~if~~~~1~~ I
@@ -148,6 +157,5 @@ Provided that whenever an International Standard or International Elcctrotechnic
 
 **Citation candidates**
 
-- [[Provisions/central/2003-the-electricity-act-f974128dd8-0980e6a775f9#Provision 177]]
 - [[Statutes/central/2005-the-electricity-procedure-for-previous-publication-rules-2005-2992303dfd-6dc08d231a14]]
 

@@ -27,6 +27,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Constitution of Advisory Committee. – (1) The Government shall constitute an Advisory Committee of not more than ten members.
 (2) The Constitution and functions of the committee shall be as may be prescribed.
+
+## Provision 4
+
 4. Levy of cess. -- (1) The Government may, after consulting the Advisory Committee, by notification, levy a cess not exceeding 70 paise per quintal on sugarcane brought into any area specified in such notification, for consumption, use or sale therein.
 (2) Subject to the maximum aforesaid, the Government may, from time to time, after consulting the Advisory Committee, by notification, alter the rate of levy of such cess.
 (3) The Government may by order, remit in whole or in part any cess paid or payable under this section in respect of any sugarcane specified in such order.

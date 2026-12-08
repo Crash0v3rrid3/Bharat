@@ -277,10 +277,6 @@ Explanation.— Every payment made by an employee to the employer shall, for the
 (j) deductions for payments to co-operative societies approved in this behalf by the Government or any officer authorised by them in this behalf or to a scheme of Insurance maintained by the Indian Post Office or the Life Insurance Corporation of India established under the Life Insurance Corporation Act, 1956 (Central Act 31 of 1956);
 (k) deductions made with the written authorisation of the employee.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 33
 
 33. Fines.— (1) No fine shall be imposed on any employee save in respect of such acts and omissions on his part as the employer, without the previous approval of the Government or of the prescribed authority, may have specified by notice under sub-section (2).

@@ -11,9 +11,75 @@ Original: [[Statutes/maharashtra/1981-maharashtra-the-maharashtra-housing-and-ar
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.-
+(i) These rules may be called the Maharashtra Housing and Area Development (Disposal of Land) Rules, 1981.
+(ii) They shall come into force at once.
+
+## Provision 2
+
+2. Definition. - In these rules, unless the context otherwise requires,-
+(a) "Act" means the Maharashtra Housing and Area Development Act, 1976 (Mah. XXVIII of 1977); +(aa) 'Commercial Center' means any specific area referred to as such in which Authority has constructed or proposes to construct a building or a group of buildings consisting of tenements intended to be used for a commercial purpose or any other non-residential purpose, as may be approved by the Authority;
+(ab) 'Commercial tenement' means a tenement in a building constructed by the Authority in a commercial center; +Inserted by notification No.ARD, 1080/943-IX dated 18.11.1982.
+(b) "Denotified tribe" means such tribes or tribal communities in the State as specified by the Government,
+(c) "Ex-Serviceman" means a former member of the armed forces of the Union (not being a person who has ceased to be a member of the armed forces as a result of his being duly dismissed after a court martial or on account of bad character or as a result of desertion or who has been arrested); *(d) "Freedom Fighter" means a person who receives pension duly granted by the Government of Maharashtra or the Government of India or who has been awarded a Tamrapatra or Sanmanpatra on account of his participation in the National Movement for emancipation of India or the next-of-kin or dependent of such person, namely, the widow or widower, father, or mother, son, daughter, grand-son, granddaughter, son's wife, grand-son's wife, widow of predeceased son or grandson; *Substituted by notification No.MAH 1086/490/D.XII dated 22.5.1987.
+(e) "Government" means the Government of Maharashtra;
+(f) "Household income" means the income from all sources earned by a person and his or her spouse; *(g) 'Journalist' means a person whose principal avocation is that of a journalist and who is employed as such in, or in relation to, any newspaper establishment, and includes an editor, a leader writer, news editor, feature writer, copy tester, reporter, correspondent, cartoonist, news photographer, proof reader and a person who contributes regularly and meaningfully on matters of public interest to renowned weeklies, magazines and periodicals as a free lancer, but does not include any such person who-
+(i) is employed mainly in a managerial or administrative capacity; or
+(ii) being employed in a supervisory capacity, performs either by the nature of the duties attached to his office or by reason of the powers vested in him, functions mainly of a managerial nature; * Substituted by notification No.ARD 1080/365-X dated 28.1.1982.
+(h) "land appurtenant" means the land which is required to be kept open around a building, in accordance with the Development Control Rules of the concerned Planning Authority
+(i) "Neo-Buddhist" means a person belonging to a Scheduled Caste. A Scheduled Tribe, a Nomadic Tribe or Denotified Tribe, who has been converted to Buddhist faith.
+(j) "Nomadic Tribe" means a tribe or tribal community in Maharashtra recognized as such by Government.
+(k) "Planning Authority" means, in relation to Municipal areas, the Municipal Corporation or the Municipal Council, as the case may be; +(kk) "Plot" means a demarcated place of vacant land in an approved layout of an area development scheme in an urban area prepared by the Board and approved by the Planning Authority and includes a developed plot with or without plinth area having all or any of the infrastructural facilities such as common roads, electricity, water supply, drainage, provided by the board; • Inserted by notification No.ARD 1080/(1156)-IX dated 17.12.1983. *(l) 'Schedule Castes' means such castes, races or tribes or parts of or groups within such castes, races or tribes as are deemed to be Scheduled Castes in relation to the State of Maharashtra under article 341 of the Constitution of India;
+(m) 'Schedule Tribes' means such tribes or tribal communities or parts of, or groups within, such tribes or tribal communities as are deemed to be Scheduled Tribes in relation to the State Maharashtra under article 342 of Constitution of India residing in any part of the State of Maharashtra; * Substituted by Notification No.ARD 1080/365-X dated 28.1.1982.
+(n) "Vacant land" includes land which has been built upon unauthorisedly but excludes land appurtenant;
+(o) Words, expressions used in these rules but not defined therein shall have the same meaning respectively assigned to them in the Act.
+PART II
+DISPOSAL OF VACANT LANDS
+
+## Provision 3
+
+3. Publication of list of vacant lands available for disposal. - At the commencement of every financial year the Authority shall publish, on notice boards of all its offices, a complete list of every vacant land together with its location map available for disposal during the course of the financial year.
+4. Disposal in accordance with area development schemes and layouts:-
+(1) Where the Authority has acquired vacant lands for the purpose of development of existing urban areas to ensure an orderly urban development, the Boards shall prepare a detailed area development scheme and after obtaining the approval to the layout from the appropriate planning Authority shall obtain administrative approval to the scheme from the Authority.
+(2) The Authority shall, while according approval to a scheme, give directive to the Board about the manner of disposal of the vacant lands or plots therein, and may reserve to itself, for reasons to be recorded, the right to dispose of any vacant land or plot in the scheme.
+(3) The disposal of vacant lands under these rules shall be in accordance with area development scheme and the layout so approved.
+5. Disposal of land by lease:-
+(1)*Subject to the provisions of rule 5A and except for the purpose of raising loans, the vacant lands shall ordinarily be disposed of by a grant of lease.
+(2) Subject the directions given by the Authority from time to time, the Chief Officer, may dispose of any vacant land or plot reserved for residential use in the approved schemes, by a lease to be granted in consideration of premium or rent or both for a term not exceeding 90 years and in the manner prescribed in the regulations to be made by the Authority for the purpose.
+(3) The premium and lease rent to be charged shall be worked out in a manner to be laid down by the Authority in its regulations or by charging lease rent on the market value at a rate to be decided by the Authority. * Substituted for the words "Except for the purpose" by Notification No.ADL-1085/1706/D-X dated
+
+## Provision 15
+
+15. 4.1986. Transfer of land not required for purpose of authority, to original owner. -+5A Notwithstanding anything contained in rule 5 or any other rule of these rules, the authority may, with the previous sanction of the State Government, and on such terms and conditions as it may deem fit, transfer by conveyance land or any part thereof acquired by the State Government under section 41 of the Act and made available to it under Sub-section (3) of section 42 thereof, to the original owner of the land, if such land or any part thereof is not required by the authority for the purpose of the execution of any of its schemes. +Inserted by Notification No.ADL – 1085/1706/D-X/dated 15-4-1986.
+
+## Provision 6
+
+6. Concessions to Schools etc. - The Authority may dispose of vacant land at a concessional rate of premium and lease rent or of lease rent, as the case may be, for any of the following purposes, namely:-
+(a) Educational Institutions,
+(b) Hospitals or dispensaries,
+(c) Gymnasiums,
+(d) Play-grounds,
+(e) Institutions for the blind, dumb, deaf or for persons physically or mentally handicapped in any other manner as decided by the Authority,
+(f) any other public purpose subject to the approval of the Government:
+Provided that, the Authority shall satisfy itself, for the reasons to be recorded in writing, the lease shall provide the amenity in a manner which subserves the common good and will not exploit it for profit:
+Provided further that, the institutions are open to all persons without restrictions on grounds of religion, caste, creed or place of residence.
+7. Concessions for residential use, -
+(1) The Authority may also dispose of vacant land for residential purposes to individuals or to co-operative housing societies at concessional rates of premium and lease rent or of lease rent regard being had to the total household income, percentage of expenditure on food and clothing in the total consumption expenditure of the household and the likely surplus which the individual or the member of the co-operative housing society would be able to set apart for housing.
+(2) The Authority shall, by regulations, formulate groups in which every person can be classified on the basis of the factors enumerated in sub-rule(1) and prescribe rates of concessions admissible to each of such groups.
+
+## Provision 8
+
+8. Disposal of Land for industrial and Commercial purposes. - The disposal of vacant land for industrial or commercial purpose shall be strictly in accordance with the approved layout and subject to the provisions of any other law for the time being in force governing the setting up of new industrial or commercial establishment:
+Provided that, the restrictions of the approved layout shall not apply to the lease of vacant land for a short period not exceeding three moths, for the purposes of a fair, exhibition, circus, drama and festival.
+
 ## Provision 9
 
 9. Disposal of land for religious purposes. – No vacant land shall be leased by the Authority for a religious purpose except with the previous sanction of the State Government.
+
+## Provision 10
+
 10. Power of the Authority to permit laying of water mains in or over its lands.-
 (1) The Authority may permit the laying of water mains, pipes and underground cables and construction of cess-pools, through, on, over or underneath any land vested in the Authority on payment of an annual sum (rent) not exceeding five per cent of the market value of the land occupied for the purpose.
 (2) The Authority may permit the erection of poles, towers, stayrods or stayrails for overhead cables on its lands on payment of annual rent at the rate of twenty-five paise per pole and fifty paise per tower, stayrod or stayrail.
@@ -34,6 +100,9 @@ DISPOSAL OF TENEMENTS
 18. 11.1982 *Proviso substituted by Notification No.1083/(1297/IX dated 22.10.1984.
 PART - IV
 MISCELLANEOUS
+
+## Provision 13
+
 13. Reservation of tenements.-+(1) In respect of every group of tenements, or plots of Vacant Land in a layout to be disposed of for residential use, the Authority shall reserve, for the following categories of persons, tenements / plots in the percentages shows against them:-Category *(1) Scheduled Castes including Neo-Buddhist.. 11% (1-a) Scheduled Tribes.. 6% (1-b) Nomadic Tribes.. 1.1/2% (1-c) Denotified Tribes.. 1.1/2%
 (2) Journalists.. 2.5%
 (3) Freedom Fighters.. 2.5% Blind or physically handicapped persons or person in absolute need of

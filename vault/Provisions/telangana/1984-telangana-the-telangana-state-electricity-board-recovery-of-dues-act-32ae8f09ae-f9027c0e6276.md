@@ -31,10 +31,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (6) “prescribed” means prescribed by rules made under this Act;
 (7) “prescribed authority” means any person authorised, whether by virtue of office or otherwise, by the Government by notification, to perform the functions of the prescribed authority under this Act in and for such area, as may be specified in the notification.
 
-**Citation candidates**
-
-- [[Provisions/bihar/1948-bihar-the-electricity-supply-act-604cc96392-23f9c675953d#Provision 5]]
-
 ## Provision 3
 
 3. Bills to state the date by which payments are to be made and consequences on non-payment.—(1) Every bill for dues payable to the Board by a debtor shall be in the prescribed form and shall specify conspicuously the amount of dues and the date by which such dues are to be paid.

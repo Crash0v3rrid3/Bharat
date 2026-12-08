@@ -93,17 +93,6 @@ Explanation.—For the removal of doubts, it is hereby clarified that the term �
 CHAPTER II
 OFFENCE OF MONEY-LAUNDERING
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 3]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 2]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 2]]
-- [[Provisions/central/1961-the-deposit-insurance-and-credit-guarantee-corporation-act-9973905bf4-e5ef24fd014a#Provision 2]]
-- [[Provisions/central/1987-the-national-housing-bank-act-1ebe0b8eac-b52e726f5275#Provision 2]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 2]]
-- [[Statutes/central/1982-the-chit-funds-act-84f0d72c3d-cb55ad56c015]]
-
 ## Provision 3
 
 3. Offence of money-laundering.—Whosoever directly or indirectly attempts to indulge or knowingly assists or knowingly is a party or is actually involved in any process or activity connected with the proceeds of crime including its concealment, possession, acquisition or use and projecting or claiming it as untainted property shall be guilty of offence of money-laundering.
@@ -236,12 +225,6 @@ Provided further that no notification under the first proviso shall be issued wi
 (4) If, for identification of a client or beneficial owner, authentication or offline verification under clause (a) or clause (b) of sub-section (1) is used, neither his core biometric information nor his Aadhaar number shall be stored.
 (5) Nothing in this section shall prevent the Central Government from notifying additional safeguards on any reporting entity in respect of verification of the identity of its client or beneficial owner.
 Explanation.—The expressions “Aadhaar number” and “core biometric information” shall have the same meanings as are respectively assigned to them in clauses (a) and (j) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).
-
-**Citation candidates**
-
-- [[Provisions/central/1967-the-passports-act-f08d524548-3b0a25f45ec7#Provision 4]]
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 11]]
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
 
 ## Provision 12
 
@@ -399,10 +382,6 @@ APPELLATE TRIBUNAL
 
 25. Appellate Tribunal.—The Appellate Tribunal constituted under sub-section (1) of section 12 of the Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976 (13 of 1976) shall be the Appellate Tribunal for hearing appeals against the orders of the Adjudicating Authority and the other authorities under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-smugglers-and-foreign-exchange-manipulators-forfeiture-of-property-5d59600586-c92ec5314fff#Provision 12]]
-
 ## Provision 26
 
 26. Appeal to Appellate Tribunal.—(1) Save as otherwise provided in sub-section (3), the Director or any person aggrieved by an order made by the Adjudicating Authority under this Act, may prefer an appeal to the Appellate Tribunal.
@@ -455,10 +434,6 @@ Provided that the Appellate Tribunal may, after giving an opportunity of being h
 39. Right of appellant to take assistance of authorised representative and of Government to appoint presenting officers.—(1) A person preferring an appeal to the Appellate Tribunal under this Act may either appear in person or take the assistance of an authorised representative of his choice to present his case before the Appellate Tribunal.
 Explanation.—For the purposes of this sub-section, the expression “authorised representative” shall have the same meaning as assigned to it under sub-section (2) of section 288 of the Income-tax Act, 1961 (43 of 1961).
 (2) The Central Government or the Director may authorise one or more authorised representatives or any of its officers to act as presenting officers and every person so authorised may present the case with respect to any appeal before the Appellate Tribunal.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 288]]
 
 ## Provision 40
 
@@ -602,21 +577,6 @@ Provided that the Central Government may empower an officer below the rank of Di
 CHAPTER IX
 RECIPROCAL ARRANGEMENT FOR ASSISTANCE IN CERTAIN MATTERS AND PROCEDURE FOR
 ATTACHMENT AND CONFISCATION OF PROPERTY
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 6]]
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 3]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 3]]
-- [[Provisions/central/1952-the-forward-contracts-regulation-act-4deb110438-69bb248b84e1#Provision 3]]
-- [[Provisions/central/1952-the-forward-contracts-regulation-act-4deb110438-69bb248b84e1#Provision 6]]
-- [[Provisions/central/1956-the-securities-contracts-regulation-act-2a7a5fb77e-928e5f2e0c44#Provision 4]]
-- [[Provisions/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363#Provision 117]]
-- [[Provisions/central/1980-the-company-secretaries-act-3160105873-f3dee0ff788e#Provision 3]]
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 5]]
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 3]]
-- [[Provisions/central/1999-the-foreign-exchange-management-act-07cd4e6856-2cb601c5e5ed#Provision 36]]
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 
 ## Provision 55
 
@@ -829,12 +789,4 @@ OF MARITIME NAVIGATION AND FIXED PLATFORMS ON CONTINENTAL SHELF ACT, 2002 (69 OF
 (1) Part A; or
 (3) the offences against property under Chapter XVII of the Indian Penal Code (45 of 1860).
 (4) The offence of wilful attempt to evade any tax, penalty or interest referred to in section 51 of the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 (22 of 2015). 50
-
-**Citation candidates**
-
-- [[Provisions/central/1959-the-arms-act-b629434678-21d48197bfec#Provision 5]]
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 12]]
-- [[Provisions/central/1985-the-narcotic-drugs-and-psychotropic-substances-act-89519c475c-800bd980ce7e#Provision 9A]]
-- [[Provisions/central/2015-the-black-money-undisclosed-foreign-income-and-assets-and-imposition-o-c6e9b18e9f-df30b5806cff#Provision 51]]
-- [[Statutes/central/1959-the-arms-act-b629434678-21d48197bfec]]
 

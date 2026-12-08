@@ -154,6 +154,10 @@ Provided that, the Board may, if satisfied that a beneficiary is unable to pay h
 
 17. Investment of fund.— Where the fund or any portion thereof cannot be applied at any early date, in performing the functions of the Board, the Board shall invest the same in any of the securities specified in clauses (a) to (d) and (f) of section 20 of the Indian Trusts Act, 1882 (2 of 1882).
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
+
 ## Provision 18
 
 18. Powers of Board to borrow.— The Board may, from time to time, with the previous sanction of the State Government and subject to the provisions of this Act, borrow any sum required for the purposes of this Act.

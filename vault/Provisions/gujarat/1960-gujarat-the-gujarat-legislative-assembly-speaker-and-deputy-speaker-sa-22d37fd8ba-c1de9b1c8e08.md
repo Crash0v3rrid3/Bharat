@@ -84,7 +84,3 @@ Explanation—For the purposes of this section, the expression “a member`` of 
 (5) Any rescission or modification so made by the State Legislature shall be published in the Official Gazette and shall thereupon take effect.
 14. Repeal of Guj. Ord.No.IV of 1960. The Gujarat Legislative Assembly (Speaker and Deputy Speaker) Salaries and Allowances Ordinance, 1960 is hereby repealed and the provisions of sections 7 and 25 of the Bombay General Clauses Act, 1904 shall apply to such repeal as if that Ordinance were an enactment.
 
-**Citation candidates**
-
-- [[Statutes/gujarat/1960-gujarat-the-gujarat-legislative-assembly-members-salaries-and-allowanc-8c7934ffee-6ec5b4576cb3]]
-

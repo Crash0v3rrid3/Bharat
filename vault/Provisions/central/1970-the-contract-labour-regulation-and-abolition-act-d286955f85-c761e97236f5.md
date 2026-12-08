@@ -61,11 +61,6 @@ Explanation.—For the purpose of sub-clause (iii) of this clause, the expressio
 CHAPTER II
 THE ADVISORY BOARDS
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-- [[Provisions/central/1952-the-mines-act-a09aad47a8-6fedb044635f#Provision 2]]
-
 ## Provision 3
 
 3. Central Advisory Board.—(1) The Central Government shall, as soon as may be, constitute a board to be called the Central Advisory Contract Labour Board (hereinafter referred to as the Central Board) to advise the Central Government on such matters arising out of the administration of this Act as may be referred to it and to carry out other functions assigned to it under this Act.

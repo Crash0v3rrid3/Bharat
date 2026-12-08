@@ -11,6 +11,39 @@ Original: [[Statutes/tamil-nadu/1953-tamil-nadu-the-tamilnadu-factories-welfare-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement. ---- (1) These rules may be called the Tamil Nadu Factories (Welfare Officers) Rules, 1953. 1
+(2) They shall extend to the whole of the state of Tamil Nadu including the Kanyakumari district and Shencottah taluk of the Tirunelveli district and the territories specified in the Second Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959 (Central Act LVI of 1959).
+(3) They shall come into force on such date as the State Government may, by notification in the Tamil Nadu Government Gazette, appoint in this behalf.
+
+## Provision 2
+
+2. Definitions. - In these rules, unless the context otherwise requires: -
+(a) " Act " means the Factories Act, 1948 (Central Act LXIII of 1948);
+(b) the expressions " Factory " and " Occupier " have the meanings respectively assigned to them in the Act.
+
+## Provision 3
+
+3. Number of Welfare Officers. - Within six months of the date specified in a notification issued under sub-rule (2) of rule 1, the occupier of every factory where five hundred or more workers are employed, shall appoint at least one Welfare Officer:
+Provided that where the number of workers exceeds two thousand, one Welfare Officer to be designated as Assistant Welfare Officer, shall be appointed for every two thousand workers or a fraction thereof, if such fraction exceeds five hundred:
+Provided further that in a factory, -
+(i) where five hundred or more, but not more than 2,000 workers, are employed and the majority of the workers are women, the Welfare Officer to be appointed shall be a woman.
+(ii) where the number of workers exceeds 2,000 of whom more than 500, but not more than 2,000 are women, the Assistant Welfare Officer to be appointed under the first proviso shall be a woman; and
+(iii) where the number of women workers exceeds 2,000 the Assistant Welfare Officer to be appointed shall be women at the rate of one Assistant Welfare Officer for every 2,000 women workers or fraction thereof, if such fraction exceeds 500.
+
+## Provision 4
+
+4. Qualification.- No person shall be eligible for appointment as Welfare Officer unless he possess the following qualifications, namely:
+(a) (i) A degree of Master of Labour Management or Bachelor of Labour Management or B.A. (Labour Management) or M.A. (Labour Management) awarded by the Tamil Nadu Institute of Labour Studies,Chennai or by any University; or
+(ii) Any Post Graduate degree in Social Work or Social Welfare or Social Dynamics with Industrial Management or Personnel Management and Industrial Relations or Allied Sociology or Labour and Social Welfare or Sociology or Social Service or Social Science or Sociology and Economics or Social Technique or Industrial Relations and Labour Welfare or Commerce (Personnel Management and Industrial Relations) or M.B.A. (Master of Business Administration) awarded by any of the Institutions recognised by the Government of Tamil Nadu specified in the Annexure or the Institutions recognised by the University Grants Commission for the purpose of its grant; or
+(iii) A degree in Bachelor of Law awarded by any University recognized by the University Grants Commission for the purpose of its grants; or
+(b) (1) A degree awarded by any University other than the degree or Post graduate degree specified in clauses a (i), (ii) and (iii) above; and
+(2) A diploma in Labour Administration or Labour Laws and Administrative Laws or Personnel Management, Industrial Relations and Labour Welfare or Social Work or Social Science or Personnel Management and Labour Relations or Social Welfare with Labour Laws on Industrial Relations or Labour Laws or Social Service Administration or Labour Welfare or Social Work or Labour Training Course or Social Sciences or Industrial Psychology and Industrial Relations or Labour Welfare and personnel Management or Industrial Sociology, Labour Welfare and Personnel Management or Social Welfare or Social Science or Social Technique or Personnel Management and Industrial Relations or Human Resources Development in Industry or Business Administration as a main subject of any University or Institutions recognised by the Government of Tamil Nadu as specified in the Annexure or the institutions recognised by the University Grants Commission for the purpose of its grant;
+(c) Adequate knowledge of Tamil and English Languages:
+Provided that these qualifications shall not apply to any person who is a Government Servant and is deputed to a factory to work as Welfare Officer:
+Provided further that in the case of a person who is already acting as a Welfare Officer, the State Government may, subject to such condition as they may specify as relax all or any of the above said qualifications.
+
 ## Provision 5
 
 5. Recruitment of Welfare Officers. — (l) When the vacancy of the post of Welfare Officer is proposed to be filled by direct recruitment other than by deputation of a Government Servant then the vacancy shall be advertised in two newspapers having wide circulation in the State one of which shall be in Tamil and the other in English:
@@ -18,6 +51,9 @@ Provided that the vacancy in a Government Establishment, Quasi Government Establ
 Provided further that when the vacancy is proposed to be filled by transfer or promotion from among the staff in the factory or group of factories belonging to the same Occupier, the vacancy shall be widely published among the prospective staff by suitable methods,
 (2) Selection for appointment to the post of Welfare Officer by direct recruitment, transfer or by promotion shall be made from among the candidates applying for the post, based on the advertisement made by the Occupier under sub-rule (1) after wide publicity made among the prospective staff by suitable methods by the Occupier, through a Selection Committee appointed by the Occupier of the factory.
 (3) After the appointment to the post of Welfare Officer is made, it shall be notified by the Occupier, to the State Government or such other authority as the State Government may specify for the purpose (that is, the Chief Inspector of Factories) within 30 (thirty) days from the date of such appointment giving the details of the qualifications, age, pay, previous experience and other relevant particulars of the person appointed and the terms and conditions of his service.
+
+## Provision 6
+
 6. Conditions of Service of Welfare Officer. - (1) A Welfare Officer shall be given appropriate Status corresponding to the status of a member of a factory executive staff.
 (2) The scale of pay and the allowances to be paid to the Welfare Officer and other conditions of service shall be the same as those of the other officers of corresponding status in the factory.
 (3) No penalty shall be imposed upon a Welfare Officer, unless he has been first informed in writing of the grounds on which it is proposed to take action and has been afforded an adequate opportunity of defending himself.
@@ -42,8 +78,14 @@ Provided further that when the vacancy is proposed to be filled by transfer or p
 (n) to work for the improvement of educational facilities and to promote adoption of the family welfare measures amongst the workers.
 (o) to implement the scheme of eradication of illiteracy among the workers in co-ordination with the Education Department authorities or any other agencies, as the case may be. 7-A. Welfare Officers not to deal with disciplinary cases or appear on behalf of the management against workers. - No Welfare Officer shall deal with any disciplinary case against a person employed in a factory or appear before a conciliation officer, court or tribunal on behalf of the management of the factory against a person or persons employed in the factory, except when he is required by the conciliation officer, court or tribunal to appear as an independent witness:
 Provided that nothing in this rule shall be deemed to prohibit a person employed in a factory from approaching the Welfare Officer in respect of a grievance arising out of any case of disciplinary action against him.
+
+## Provision 8
+
 8. Powers o f e x e m p t i o n. - The State Government may by notification in the Official Gazette, exempt any factory or class or description of factories from the operation of all or any of the provisions of these rule except rules I to 3 subject to such conditions as may be specified:
 Provided that the State Government may, by notification in the Tamil Nadu Government Gazette, exempt any Jail factory in which the Superintendent of that jail is appointed as the ex officio Welfare Officer from the operation of all or any of the provisions of these rules subject to such conditions as may be specified.
+
+## Provision 9
+
 9. Repeal. - The Andhra Pradesh Factories (Welfare Officers) Rules, 1954, in their application to the territories specified in the Second Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959 (Central Act 56 of 1959), are hereby repealed.
 THE ANNEXURE See Rules 4(a) (ii) and rule 4(b) List of Degrees and Diplomas for appointment to the Post of Welfare Officer recognised by the Government of Tamil Nadu under rule 4(a) (ii) and rule 4(b) of the Tamil Nadu Factories (Welfare Officers) Rules, 1953. Sl.No. Degrees / Diplomas Institutions
 (1) (2) (3) Madras School of Social Work,

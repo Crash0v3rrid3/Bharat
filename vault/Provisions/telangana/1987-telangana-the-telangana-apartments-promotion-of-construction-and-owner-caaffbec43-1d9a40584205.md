@@ -77,10 +77,6 @@ Provided that, if the promoters proceed with the construction of the building co
 
 5. Agreement to precede advance payment.—A promoter who intends to transfer any apartment shall before, accepting any sum of money as advance payment or deposit, which shall not exceed twenty percent of the price, enter into a written agreement of sale with the intending transferee and the same shall be registered as a document compulsarily registerable under clause (b) of sub-section (1) of section 17 of the Registration Act, 1908.
 
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
-
 ## Provision 6
 
 6. No alterations after disclosure of plans etc.—(1) After the plans, specifications and the nature of the fixtures, fittings amenities and common areas as sanctioned by the Iocal authorities or Urban Development Authority concerned are disclosed to an intending transferee under section 4 and a written agreement of sale is entered into under section 5, the promoter shall not make any additions and alterations therein:
@@ -149,10 +145,6 @@ Provided that the holders of all charges and other encumbrances, affecting any o
 ## Provision 17
 
 17. Instruments of declarations etc. compulsorily registerable.—All instruments relating to the Declaration or any amendment thereto referred to in section 14 or the withdrawal of a property from the provisions of this chapter referred to in section 15 shall be deemed to be instruments compulsorily registerable within the meaning of clause (b) of sub-section (1) of Section 17 of the Registration Act, 1908.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 17]]
 
 ## Provision 18
 

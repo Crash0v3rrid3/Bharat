@@ -56,10 +56,6 @@ Provided also that during the continuation of Proclamation issued under section 
 (b) Chief Secretary (Member–Secretary).
 (2) The Ombudsman shall, before entering upon office, make and subscribe before the Lieutenant Governor an oath or affirmation in the prescribed form.
 
-**Citation candidates**
-
-- [[Provisions/central/2019-the-jammu-and-kashmir-reorganisation-act-066cecda7a-776bc2ddb287#Provision 73]]
-
 ## Provision 4
 
 4. Term of office and conditions of service of Ombudsman. ––(1) The Ombudsman shall hold office for a term of three years from the date on which he enters upon his office:

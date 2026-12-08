@@ -103,5 +103,8 @@ Provided also that the provisions of this section shall be applicable in respect
 4. Motor car, price of which exceeds rupees ten lakh.
 5. Television of any type. maximum retail price of which exceeds rupees twenty-five thousand.
 6. Mobile phone of any type. maximum retail price of which exceeds rupees twenty thousand.
+
+## Provision 7
+
 7. Watches, maximum retail price of which exceeds rupees fifteen thousand.". By order of the Governor, B. K. SRIVASTAVA. Secy.-in-charge to the Govt. of West Bengal, Law Department.
 

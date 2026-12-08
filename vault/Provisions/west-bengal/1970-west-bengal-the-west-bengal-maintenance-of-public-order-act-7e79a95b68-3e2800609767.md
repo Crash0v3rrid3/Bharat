@@ -57,10 +57,6 @@ CHAPTER III Prevention of subversive acts
 (2) The provisions of sub-section (1) shall apply in relation to any omission on the part of a person to do anything which he is under a duty imposed on him by any law or an order of any competent authority to do, as they apply to the doing of any act by a person.
 (3) If any person contravenes any of the provisions of this section, he shall be punishable with imprisonment for a term which may extend to seven years, or with fine, or with both.
 
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 2]]
-
 ## Provision 9
 
 9. alty versive s.—If any person commits any subversive act, he shall be Pe punishable with imprisonment for a term which may extend to fo ten years, or with fine, or with both.
@@ -138,4 +134,9 @@ Explanation—In this section "Calcutta" has the same mean-ing as in sub-section
 24. (1) The State Government may, by notification, make rules for carrying out the purposes of this Act.(cid:9) Power to In particular, and without prejudice to the generality of the foregoing power, such rules may provide for the manner of publication and service of notices referred to in sub-section of section 17. (1) (President's Act Reasons for the enactment Bill seeks to make special provision for the maintenance of public order by the prevention of illegal acquisition, possession or use of arms and explosive substances and the suppression of subversive activities endangering public safety and tranquillity. The existing laws being inadequate for dealing with the abnormal law and order situation in West Bengal, it is essential to enact this Bill containing provisions designed to meet the present needs.
 2. The Committee constituted under the proviso to sub-section (2) of section 3 of the West Bengal State Legislature (Delegation of Powers) Act, 1970 (17 of 1970), has been consulted before enactment of this measure as a President's Act.
 WBGP- - A- M
+
+**Citation candidates**
+
+- [[Additional Documents/act/state-west-bengal/51784a4676891d89-4589c6e3f196]]
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
 

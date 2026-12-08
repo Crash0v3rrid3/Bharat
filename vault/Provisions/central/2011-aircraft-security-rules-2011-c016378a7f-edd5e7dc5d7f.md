@@ -62,6 +62,9 @@ Explanation:- For the purposes of this clause “grievous hurt” shall have the
 (zc) “unattended baggage” means baggage at an aerodrome with or without a baggage tag which is not picked up by or indentified by a passenger or any other person;
 (zd) “vital installation” means any facility on or connected with an aerodrome, which, if damaged or destroyed, would seriously impair the functioning of the aerodrome.
 (2) Words and expressions used herein and not defined but defined in the Act shall have the same meaning as is assigned to them in the Act.
+
+## Provision 3
+
 3. Duties of commissioner.- The commissioner shall;-
 (a) establish, develop, implement, maintain and review the national civil aviation security programme consistent with the provisions of Annes-17 to the convention to safeguard civil aviation operations against acts of unlawful interference and threat perception taking into account the safety, regularity and efficiency of flights;
 (b) make order necessary to carry out national civil aviation security programme;
@@ -99,9 +102,18 @@ Provided that the Commissioner, keeping in view the threat or any other reason, 
 (b) all-weather road for patrolling by the security personnel; and
 (c) observation or command posts for the security personnel;
 Provided that the Commissioner may, taking into consideration the security perceptions make such order in writing as may be deemed appropriate for security arrangements.
+
+## Provision 8
+
 8. Aerodrome security programme.- Every aerodrome operator shall, with the approval of Commissioner, make and comply with aerodrome security programme in accordance with the national civil aviation security programme and any amendment to such programme shall be made after the approval of the Commissioner.
+
+## Provision 9
+
 9. Security clearance for operations at aerodrome.- (1) No aerodrome operator shall commence operation at aerodrome without obtaining the clearance of security arrangements and the approval of the aerodrome security programme from the Commissioner.
 (2) Where the Commissioner is satisfied that any aerodrome operator has contravened or failed to comply with the provision of these rules, he may, after given him an opportunity of being heard, and for reasons to be recorded in writing, suspend or cancel the security clearance and security programme granted or approved by him.
+
+## Provision 10
+
 10. Handling of unattended or suspect baggage.- The aerodrome operator shall-
 (a) construct and maintain a protected and isolated area for placing a suspect or unattended baggage; and
 (b) get the same investigated and disposed off.
@@ -110,6 +122,9 @@ Provided that the Commissioner may, taking into consideration the security perce
 
 11. Business establishment at aerodrome – No aerodrome operator shall allow the setting up of any business establishment in the security restricted area of aerodrome without obtaining security clearance in this regard from the Commissioner;
 Provided that where any business establishment is established in the security restricted area after the approval of the Commissioner, the owner of the business establishment shall make and comply with business establishment security programme in accordance with the national civil aviation security programme.
+
+## Provision 12
+
 12. Protection of facilities owned by aerodrome operator.- Every aerodrome operator shall demarcate and protect all vital installations owned by him including technical and maintenance, power supplies, electrical sub-station, control towers and other building used by air traffic services and communication facilities.
 
 ## Provision 13
@@ -119,6 +134,9 @@ Provided that where any business establishment is established in the security re
 (3) The Aviation Security Group shall work under the general supervision and direction of the aerodrome in-charge.
 (4) The aerodrome operator shall provide such facility and support to the Aviation Security Group as may be approved by the Commissioner.
 (5) In emergent situations, the Commissioner may make necessary changes in the deployment of Aviation Security Group.
+
+## Provision 14
+
 14. Duties of the Chief Aerodrome Security Officer.- The Chief Aerodrome Security Officer shall perform following duties, namely:-
 (i) safeguarding of passengers, crew, ground personnel and other aerodrome users, aircraft, aerodrome and related facilities including vital installations;
 (ii) enforcement of access control measures into the restricted area of the aerodrome;
@@ -131,12 +149,24 @@ Provided that where any business establishment is established in the security re
 (ix) supervise the movement of persons in the restricted areas;
 (x) maintenance of liaison with local police and intelligence agencies; and
 (xi) any other duty assigned by the Commissioner.
+
+## Provision 15
+
 15. Ground handling service.- No ground handling service provider shall be allowed to provide ground handling services at any aerodrome without obtaining the security clearance and the approval of its security programme form the Commissioner.
+
+## Provision 16
+
 16. Contingency Plan.-
 (1) The aerodrome operator shall make contingency plans to deal with acts of unlawful interference with the approval the Commissioner.
 (2) The contingency plan shall be tested at such regular intervals as may be specified by the Commissioner.
+
+## Provision 17
+
 17. Disembarkation of unruly passenger.- The Chief Aerodrome Security Officer or any other Officer of Aviation Security Group authorized by him in this behalf shall, on a written request of the pilot-in-Command, disembark any person from the aircraft on grounds of risk to safety and security of the passengers and the crew.
 PART III – AERODROME ACCESS CONTROL
+
+## Provision 18
+
 18. Entry into aerodrome.-
 (1) The entry into aerodrome shall be permissible only to the persons having admission ticket or aerodrome entry permit.
 (2) The entry ticket to the aerodrome shall be issued by the aerodrome operator.
@@ -153,9 +183,15 @@ Provided that a passenger in the process of embarking, disembarking or in transi
 (9) Notwithstanding anything contained in this rule, the aerodrome operator or the Commissioner, may, if he is satisfied that it is necessary or expedient so to do in the interest of security,-
 (i) refuse admission to any person in the aerodrome; or
 (ii) require any person to leave the aerodrome.
+
+## Provision 19
+
 19. Entry into security restricted area.- (1) The aircraft operator shall make arrangement for movement of person and vehicles to and from the aircraft in security restricted areas at each aerodrome.
 (2) Before granting access to security restricted areas, the aviation security group shall screen every person, vehicle, baggage, belongings or supplies.
 (3) The entry of vehicles in the security restricted area shall be permissible after obtaining entry permit or special permission from the Commissioner.
+
+## Provision 20
+
 20. Prohibition to carry weapons or explosive.- (1) No person shall enter aerodrome or the aircraft with any arm, ammunition or explosive;
 Provided that the provisions of this sub-rule shall not be applicable
 (i) to the Aviation Security Group, Armed forces and police personnel required to carry their arms or ammunition in connection with the performance of their duties; and
@@ -173,6 +209,9 @@ Provided that the provisions of sub-rule (1) and this rule shall not be applicab
 ## Provision 22
 
 22. Certification of screener. – The screening duty shall be performed by such officer who has been certified by the Commissioner.
+
+## Provision 23
+
 23. Prohibition on carriage of certain goods.-
 (1) The Commissioner may by an order in writing prohibit the carriage of certain goods on persons or in cabin baggage of passenger and crew member which, in his opinion, is likely to be used for committing unlawful interference with civil aviation.
 (2) Where prohibited goods are detected during screening, the passenger shall not be allowed to board the aircraft and action may be taken against him in accordance with the provisions of these rules or any other law for the time being in force.
@@ -212,6 +251,9 @@ PART V – SECURITY MEASURES BY AIRCRAFT OPERATORS
 (a) lock cockpit doors of aircraft during, all phases of flight, unless required to be opened for operational reasons;
 (b) establish and maintain communication system between the flight crew and cabin crew during flight; and
 (c) assign responsibility of access control of cock-pit to pilot-in-command.
+
+## Provision 30
+
 30. Deployment of in-flight security officer.-
 (1) Aircraft operator shall carry such number of in-flight security officer on board a passenger aircraft, as the Commissioner may specify by an order in writing.
 (2) Aircraft operator shall declare to the pilot-in-command the number of armed persons and their seat location.

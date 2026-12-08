@@ -35,10 +35,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) "roll" means a roll of law clerks prepared and maintained under section 8;
 (g) "State Council" means a council of law clerks constituted under section 3.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 3
 
 3. State Council.—(1) There shall be a State Council consisting of twenty-seven members elected from amongst the law cleks on the roll in such manner and from such constituencies as may be prescribed. VI of 1997. (Chapter 1.—Preliminary.--Section 4.)
@@ -215,10 +211,6 @@ CHAPTER V Conduct of law clerk
 (2) The State Government shall form an Appellate Committee with persons who, for at least seven years, held a judicial post under the State Government or who, for at least seven years, have been practising advocate enrolled in the Bar Council of West Bengal constituted under section 3 of the Advocates Act, 1961.
 (3) Every such appeal shall be heard by the Appellate Committee which may dismiss the appeal and uphold the order or reverse or alter, in any manner, the decision of the Disciplinary Committee of the State Council, as the case maybe, and such decision of the Appellate Committee shall be final:
 Provided that the Appellate Committee shall not pass any order so as to prejudicially affect the person aggrieved without giving him a reasonable opportunity of being heard.
-
-**Citation candidates**
-
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 3]]
 
 ## Provision 24
 

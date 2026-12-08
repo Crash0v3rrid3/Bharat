@@ -239,10 +239,6 @@ Provided that when the Chairperson is required to abstain as aforesaid, the meet
 
 33. Members, officers and staff of Corporation to be Public sewants.— All officers and servants of the Corporation shall, when acting or purporting to act in pursuance of any of the provisions of this Act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (XLV of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 34
 
 34. Power to remove doubts and difficulties.— If any doubt or difficulty arises in giving effect to the provisions of this Act, the Government may, by order, make provision or give such direction not inconsistent with the express provisions of this Act, as may appear to it to be necessary or expedient for the removal of doubt or difficulty:

@@ -38,10 +38,6 @@ Provided that no such permission shall be granted unless the Chief Wild Life War
 (7) Every licensed dealer, at the time of each sale, issue a voucher in relation to the specified animal or animal article, trophy or uncured trophy, referred to in sub-rule (I), to the person authorised to purchase.
 (8) Each voucher shall contain the following particulars, namely:— a. date of issue of voucher; b. the amount of price realised or to be realised; c. name and address of the licensed dealer issuing the voucher; d. name and address of the person to whom the voucher is issued; e. permission number of the person authorised to purchase; f. description of the specified animal or animal article or trophy or uncured trophy derived therefrom and number; g. whether such specified animal/animal article or trophy or uncured trophy was required to be declared under section 44 of the Wild Life (Protection) Act 1972 (53 of 1972), and if so, whether it has been declared; h. signature of the licensed dealer issuing the voucher; i. signature of the person to whom the voucher is issued.
 
-**Citation candidates**
-
-- [[Provisions/central/1972-the-wild-life-protection-act-6fb7baf21b-58ddc80892d1#Provision 44]]
-
 ## Provision 6
 
 6. Taxidermy or making animal article.– (1) Every licensed taxidermist or licensed manufacturer shall, at the time of returning the trophy or animal article, issue a voucher to the owner of the said trophy or animal article.

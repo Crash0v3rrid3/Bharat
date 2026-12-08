@@ -923,7 +923,3 @@ Provided that if any elected member of a gram Panchayat, Panchayat Samiti and Zi
 (2) Notwithstanding such repeal of the said Acts anything done, any action taken, order issued, notification published, proceeding started, appeal preferred, legal effect produced, by or under the provisions of the said Acts, shall be deemed to have been respectively done, taken, issued, published, started, preferred or produced by or under the corresponding provisions of this Act.
 SCHEDULE Form of oath or affirmation to be made by member of a Gram Panchayat, a Panchayat Samiti or a Zilla Parishad. ( See Section 217 ) I, A.B.C.---------------------------------------- having been declared a member of Gram Panchayat/ Panchayat Samiti/ Zilla Parishad do swear in the name of God solemnly affirm that I will bear true faith and allegiance to the Constitution of India as by law established, and I will faithfully discharge the duties upon which I am about to enter.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 31]]
-

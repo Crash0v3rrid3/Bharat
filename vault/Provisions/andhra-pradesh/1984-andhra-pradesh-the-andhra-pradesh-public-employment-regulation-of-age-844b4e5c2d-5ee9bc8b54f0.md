@@ -44,10 +44,6 @@ Explanation II - For the removal of doubts, it is hereby declared that –
 (2) A Government employee belonging to the State Cadre / Multi-zonal Cadre falling in the territories of both the State of Andhra Pradesh and the State of Telangana, who by a general or a specific order of the Government of India under sub-section (1) of section 77 of the said Act, 2014, is serving provisionally and retires on attaining the age of fifty eight years and on his final allotment, subsequently to the State of Andhra Pradesh by the Government of India under sub-section (2) of section 77 of the said Act but before attaining the age of sixty years, shall be re-inducted into service / post with effect from the date of his final allotment to the State of Andhra Pradesh without break in service: P rovided that an employee who attained the age of sixty years before the final allotment to the State of Andhra Pradesh by the Government of India, the service rendered in the State of Telangana till the date of his retirement shall be considered notionally as if, he has rendered service in the State of Andhra Pradesh for the purpose of calculation of his pensionary benefits.
 (3) The service conditions of the employee of State Cadre I Multi-zonal Cadre working provisionally in the State of Andhra Pradesh and finally allotted by the Government of India under sub-section (2) of section 77 of the said Act, 2014 to the State of Telangana shall be governed by the relevant laws I rules of the State of Telangana on such final allotment.
 
-**Citation candidates**
-
-- [[Provisions/central/2014-the-andhra-pradesh-reorganisation-act-28bd88bfc5-5d2b42b7919c#Provision 77]]
-
 ## Provision 4
 
 4. Act to override other laws – The provisions of this Act shall have effect notwithstanding anything in consistent therewith contained in any other law, for the time being in force.

@@ -167,11 +167,6 @@ Explanation.—For the purposes of this section, the expression “bank” means
 (ii) a subsidiary bank as defined in the State Bank of India (Subsidiary Banks) Act, 1959 (38 of 1959);
 (iii) a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) or under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980).
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 16
 
 16. Grants, donations, etc., to Commission.— The Commission may receive gifts, grants, donations, benefactions, endowments, bequests from the Central Government, the State Government and other State Governments, companies, industries, institutions, individual or from any other sources. Such receipts, particularly those from the bilateral or multilateral agencies shall, however, be subject to the overall policy guidelines, if any, of the Central Government and the State Government.

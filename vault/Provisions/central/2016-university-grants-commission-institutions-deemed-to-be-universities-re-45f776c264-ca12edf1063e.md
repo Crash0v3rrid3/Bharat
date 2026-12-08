@@ -426,7 +426,3 @@ Provided that in case of reasonably credible reports being received of financial
 23. 0 Legal Proceedings: i) For the purpose of Section 6 of the Societies Registration Act, 1860, the person in whose name the institution deemed to be university may sue or be sued shall be the Registrar. ii) No suit or legal proceedings shall lie against the Central Government or the Commission or the institution deemed to be university or an Officer of the institution deemed to be university or a member of the authority of the institution deemed to be university in respect of anything done or purported or intended to be done in pursuance of any of these Regulations.
 24. 0 Alteration, Amendments and Additions to the Rules governing the functioning of the institution deemed to be university: No Rule and Bye law governing the functioning of the institution deemed to be university may be altered, amended and added to by the Board of Management or such other competent body to the effect that it is in conflict with or to the detriment of the provisions of these Regulations; and, no alteration, amendment or addition to the Rules and bye laws shall be given effect to without the prior approval of the Commission in accordance with the provision of the Societies Registration Act, 1860 or the relevant Public Trust Act or Companies Act as in force for the time being. PRAVEEN KUMAR, Jt. Secy. ADVT. III/4/Exty./166 (113)
 
-**Citation candidates**
-
-- [[Provisions/central/1860-the-societies-registration-act-d861cc6927-fc83e74ad38d#Provision 6]]
-

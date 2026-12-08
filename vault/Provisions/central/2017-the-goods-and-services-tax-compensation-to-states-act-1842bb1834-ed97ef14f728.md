@@ -110,11 +110,6 @@ Provided that no such cess shall be leviable on supplies made by a taxable perso
 Provided that where the cess is chargeable on any supply of goods or services or both with reference to their value, for each such supply the value shall be determined under section 15 of the Central Goods and Services Tax Act for all intra-State and inter-State supplies of goods or services or both:
 Provided further that the cess on goods imported into India shall be levied and collected in accordance with the provisions of section 3 of the Customs Tariff Act, 1975 (51 of 1975), at the point when duties of customs are levied on the said goods under section 12 of the Customs Act, 1962 (52 of 1962), on a value determined under the Customs Tariff Act, 1975.
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 12]]
-- [[Provisions/central/1975-the-customs-tariff-act-bfd1a33481-e1aea9aae706#Provision 3]]
-
 ## Provision 9
 
 9. Returns, payments and refunds.—(1) Every taxable person, making a taxable supply of goods or services or both, shall—

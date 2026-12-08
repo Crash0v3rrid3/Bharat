@@ -41,11 +41,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) any sum paid to an employee to defray special expenses entailed on him by the nature of his employment;
 (e) any travelling concession.
 
-**Citation candidates**
-
-- [[Provisions/karnataka/1962-karnataka-the-karnataka-shops-and-commercial-establishments-act-4674564d76-4fcd4e932412#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Grant of National and festival Holidays.—(1) Every employee shall be allowed in each calendar year, a holiday of one whole day on the 26th January, 15th August, 2nd October and five other holidays each of one whole day for such festivals as the employer may specify, from out of the list of festivals specified in the Schedule appended to this Act in consultation with the trade unions or in the absence of any trade union in consultation with the employees or their authorised representatives in such manner as may be prescribed:

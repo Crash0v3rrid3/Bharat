@@ -57,10 +57,6 @@ Explanation.—Where any of the provisions of a special Act are inconsistent wit
 (z) “warrant-case” means a case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years.
 (2) Words and expressions used herein and not defined but defined in the Information Technology Act, 2000 (2 of 2000) and the Bharatiya Nyaya Sanhita, 2023 shall have the meanings respectively assigned to them in that Act and Sanhita.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 20]]
-
 ## Provision 3
 
 3. Construction of references.—(1) Unless the context otherwise requires, any reference in any law, to a Magistrate without any qualifying words, Magistrate of the first class or a Magistrate of the second class shall, in relation to any area, be construed as a reference to a Judicial Magistrate of the first class or Judicial Magistrate of the second class, as the case may be, exercising jurisdiction in such area.
@@ -222,10 +218,6 @@ Provided that any offence under section 64, section 65, section 66, section 67, 
 (i) the High Court; or
 (ii) any other Court by which such offence is shown in the First Schedule to be triable.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
-
 ## Provision 22
 
 22. Sentences which High Courts and Sessions Judges may pass.—(1) A High Court may pass any sentence authorised by law.
@@ -254,10 +246,6 @@ Provided that—
 (a) in no case shall such person be sentenced to imprisonment for a longer period than twenty years;
 (b) the aggregate punishment shall not exceed twice the amount of punishment which the Court is competent to inflict for a single offence.
 (3) For the purpose of appeal by a convicted person, the aggregate of the consecutive sentences passed against him under this section shall be deemed to be a single sentence.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 9]]
 
 ## Provision 26
 
@@ -326,10 +314,6 @@ POWERS OF SUPERIOR OFFICERS OF POLICE AND AID TO THE MAGISTRATES AND THE POLICE
 (i) “village” includes village lands;
 (ii) the expression “proclaimed offender” includes any person proclaimed as an offender by any Court or authority in any territory in India to which this Sanhita does not extend, in respect of any act which if committed in the territories to which this Sanhita extends, would be an offence punishable under any of the offence punishable with imprisonment for ten years or more or with imprisonment for life or with death under the Bharatiya Nyaya Sanhita, 2023;
 (iii) the words “officer employed in connection with the affairs of the village” means a member of the panchayat of the village and includes the headman and every officer or other person appointed to perform any function connected with the administration of the village.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 191]]
 
 ## Provision 35
 
@@ -747,11 +731,6 @@ PROCESSES TO COMPEL THE PRODUCTION OF THINGS A.—Summons to produce
 (f) obscene objects referred to in section 294 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023);
 (g) instruments or materials used for the production of any of the articles mentioned in clauses (a) to (f).
 
-**Citation candidates**
-
-- [[Provisions/central/1962-the-customs-act-1962-ce5c2f9d3c-d1049c0b7631#Provision 11]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 294]]
-
 ## Provision 98
 
 98. Power to declare certain publications forfeited and to issue search-warrants for same.—(1) Where—
@@ -761,10 +740,6 @@ PROCESSES TO COMPEL THE PRODUCTION OF THINGS A.—Summons to produce
 (a) “newspaper” and “book” have the same meanings as in the Press and Registration of Books Act, 1867 (25 of 1867);
 (b) “document” includes any painting, drawing or photograph, or other visible representation.
 (3) No order passed or action taken under this section shall be called in question in any Court otherwise than in accordance with the provisions of section 99.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 299]]
 
 ## Provision 99
 
@@ -796,10 +771,6 @@ PROCESSES TO COMPEL THE PRODUCTION OF THINGS A.—Summons to produce
 (6) The occupant of the place searched, or some person in his behalf, shall, in every instance, be permitted to attend during the search, and a copy of the list prepared under this section, signed by the said witnesses, shall be delivered to such occupant or person.
 (7) When any person is searched under sub-section (3), a list of all things taken possession of shall be prepared, and a copy thereof shall be delivered to such person.
 (8) Any person who, without reasonable cause, refuses or neglects to attend and witness a search under this section, when called upon to do so by an order in writing delivered or tendered to him, shall be deemed to have committed an offence under section 222 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 222]]
 
 ## Provision 104
 
@@ -967,11 +938,6 @@ SECURITY FOR KEEPING THE PEACE AND FOR GOOD BEHAVIOUR
 (b) any matter concerning a Judge acting or purporting to act in the discharge of his official duties which amounts to criminal intimidation or defamation under the Bharatiya Nyaya Sanhita, 2023;
 (ii) makes, produces, publishes or keeps for sale, imports, exports, conveys, sells, lets to hire, distributes, publicly exhibits or in any other manner puts into circulation any obscene matter such as is referred to in section 294 of the Bharatiya Nyaya Sanhita, 2023, and the Magistrate is of opinion that there is sufficient ground for proceeding, the Magistrate may, in the manner hereinafter provided, require such person to show cause why he should not be ordered to execute a bond or bail bond, for his good behaviour for such period, not exceeding one year, as the Magistrate thinks fit.
 (2) No proceedings shall be taken under this section against the editor, proprietor, printer or publisher of any publication registered under, and edited, printed and published in conformity with, the rules laid down in the Press and Registration of Books Act, 1867 (25 of 1867) with reference to any matter contained in such publication except by the order or under the authority of the State Government or some officer empowered by the State Government in this behalf.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 294]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 299]]
 
 ## Provision 128
 
@@ -1205,10 +1171,6 @@ Explanation.—A “public place” includes also property belonging to the Stat
 
 155. Penalty for failure to comply with section 154.—If the person against whom an order is made under section 154 does not perform such act or appear and show cause, he shall be liable to the penalty specified in that behalf in section 223 of the Bharatiya Nyaya Sanhita, 2023, and the order shall be made absolute.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 223]]
-
 ## Provision 156
 
 156. Procedure where existence of public right is denied.— (1) Where an order is made under section 152 for the purpose of preventing obstruction, nuisance or danger to the public in the use of any way, river, channel or place, the Magistrate shall, on the appearance before him of the person against whom the order was made, question him as to whether he denies the existence of any public right in respect of the way, river, channel or place, and if he does so, the Magistrate shall, before proceeding under section 157, inquire into the matter.
@@ -1241,10 +1203,6 @@ Provided that the proceedings under this section shall be completed, as soon as 
 160. Procedure on order being made absolute and consequences of disobedience.—(1) When an order has been made absolute under section 155 or section 157, the Magistrate shall give notice of the same to the person against whom the order was made, and shall further require him to perform the act directed by the order within the time to be fixed in the notice, and inform him that, in case of disobedience, he shall be liable to the penalty provided by section 223 of the Bharatiya Nyaya Sanhita, 2023.
 (2) If such act is not performed within the time fixed, the Magistrate may cause it to be performed, and may recover the costs of performing it, either by the sale of any building, goods or other property removed by his order, or by the distress and sale of any other movable property of such person within or without such Magistrate's local jurisdiction, and if such other property is without such jurisdiction, the order shall authorise its attachment and sale when endorsed by the Magistrate within whose local jurisdiction the property to be attached is found.
 (3) No suit shall lie in respect of anything done in good faith under this section.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 223]]
 
 ## Provision 161
 
@@ -1348,10 +1306,6 @@ Provided further that—
 (ii) proceed with investigation when there exists a prima facie case.
 (4) Any person aggrieved by a refusal on the part of an officer in charge of a police station to record the information referred to in sub-section (1), may send the substance of such information, in writing and by post, to the Superintendent of Police concerned who, if satisfied that such information discloses the commission of a cognizable offence, shall either investigate the case himself or direct an investigation to be made by any police officer subordinate to him, in the manner provided by this Sanhita, and such officer shall have all the powers of an officer in charge of the police station in relation to that offence failing which such aggrieved person may make an application to the Magistrate.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 124]]
-
 ## Provision 174
 
 174. Information as to non-cognizable cases and investigation of such cases.—(1) When information is given to an officer in charge of a police station of the commission within the limits of such station of a non-cognizable offence, he shall enter or cause to be entered the substance of the information in a book to be kept by such officer in such form as the State Government may by rules prescribe in this behalf, and,—
@@ -1406,10 +1360,6 @@ Provided further that if such person is willing to attend at the police station,
 Provided that statement made under this sub-section may also be recorded by audio-video electronic means:
 Provided further that the statement of a woman against whom an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023 is alleged to have been committed or attempted, shall be recorded, by a woman police officer or any woman officer.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 124]]
-
 ## Provision 181
 
 181. Statements to police and use thereof.—(1) No statement made by any person to a police officer in the course of an investigation under this Chapter, shall, if reduced to writing, be signed by the person making it; nor shall any such statement or any record thereof, whether in a police diary or otherwise, or any part of such statement or record, be used for any purpose, save as hereinafter provided, at any inquiry or trial in respect of any offence under investigation at the time when such statement was made:
@@ -1439,10 +1389,6 @@ Provided also that if the person making the statement is temporarily or permanen
 Provided also that if the person making the statement is temporarily or permanently, mentally or physically disabled, the statement made by the person, with the assistance of an interpreter or a special educator, shall be recorded through audio-video electronic means preferably by mobile phone;
 (b) a statement recorded under clause (a) of a person, who is temporarily or permanently, mentally or physically disabled, shall be considered a statement in lieu of examination-in-chief, as specified in section 142 of the Bharatiya Sakshya Adhiniyam, 2023 such that the maker of the statement can be cross-examined on such statement, without the need for recording the same at the time of trial.
 (7) The Magistrate recording a confession or statement under this section shall forward it to the Magistrate by whom the case is to be inquired into or tried.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 124]]
 
 ## Provision 184
 
@@ -1554,11 +1500,6 @@ Provided that supply of report and other documents by electronic communication s
 (9) Nothing in this section shall be deemed to preclude further investigation in respect of an offence after a report under sub-section (3) has been forwarded to the Magistrate and, where upon such investigation, the officer in charge of the police station obtains further evidence, oral or documentary, he shall forward to the Magistrate a further report or reports regarding such evidence in the form as the State Government may, by rules, provide; and the provisions of sub-sections (3) to (8) shall, as far as may be, apply in relation to such report or reports as they apply in relation to a report forwarded under sub-section (3):
 Provided that further investigation during the trial may be conducted with the permission of the Court trying the case and the same shall be completed within a period of ninety days which may be extended with the permission of the Court.
 
-**Citation candidates**
-
-- [[Provisions/central/2012-the-protection-of-children-from-sexual-offences-act-11797e17d0-f50b9552cc6f#Provision 10]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
-
 ## Provision 194
 
 194. Police to enquire and report on suicide, etc.—(1) When the officer in charge of a police station or some other police officer specially empowered by the State Government in that behalf receives information that a person has committed suicide, or has been killed by another or by an animal or by machinery or by an accident, or has died under circumstances raising a reasonable suspicion that some other person has committed an offence, he shall immediately give intimation thereof to the nearest Executive Magistrate empowered to hold inquests, and, unless otherwise directed by any rule made by the State Government, or by any general or special order of the District or Sub-divisional Magistrate, shall proceed to the place where the body of such deceased person is, and there, in the presence of two or more respectable inhabitants of the neighbourhood, shall make an investigation, and draw up a report of the apparent cause of death, describing such wounds, fractures, bruises, and other marks of injury as may be found on the body, and stating in what manner, or by what weapon or instrument (if any), such marks appear to have been inflicted.
@@ -1623,10 +1564,6 @@ JURISDICTION OF THE CRIMINAL COURTS IN INQUIRIES AND TRIALS
 
 202. Offences committed by means of electronic communications, letters, etc.—(1) Any offence which includes cheating, may, if the deception is practised by means of electronic communications or letters or telecommunication messages, be inquired into or tried by any Court within whose local jurisdiction such electronic communications or letters or messages were sent or were received; and any offence of cheating and dishonestly inducing delivery of property may be inquired into or tried by a Court within whose local jurisdiction the property was delivered by the person deceived or was received by the accused person.
 (2) Any offence punishable under section 82 of the Bharatiya Nyaya Sanhita, 2023 may be inquired into or tried by a Court within whose local jurisdiction the offence was committed or the offender last resided with his or her spouse by the first marriage, or the wife by the first marriage has taken up permanent residence after the commission of the offence.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 82]]
 
 ## Provision 203
 
@@ -1706,10 +1643,6 @@ CONDITIONS REQUISITE FOR INITIATION OF PROCEEDINGS
 
 216. Procedure for witnesses in case of threatening, etc.—A witness or any other person may file a complaint in relation to an offence under section 232 of the Bharatiya Nyaya Sanhita, 2023.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 232]]
-
 ## Provision 217
 
 217. Prosecution for offences against State and for criminal conspiracy to commit such offence.—(1) No Court shall take cognizance of—
@@ -1722,12 +1655,6 @@ CONDITIONS REQUISITE FOR INITIATION OF PROCEEDINGS
 (3) No Court shall take cognizance of the offence of any criminal conspiracy punishable under sub-section (2) of section 61 of the Bharatiya Nyaya Sanhita, 2023, other than a criminal conspiracy to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards, unless the State Government or the District Magistrate has consented in writing to the initiation of the proceedings:
 Provided that where the criminal conspiracy is one to which the provisions of section 215 apply, no such consent shall be necessary.
 (4) The Central Government or the State Government may, before according sanction under sub-section (1) or sub-section (2) and the District Magistrate may, before according sanction under sub-section (2) and the State Government or the District Magistrate may, before giving consent under sub-section (3), order a preliminary investigation by a police officer not being below the rank of Inspector, in which case such police officer shall have the powers referred to in sub-section (3) of section 174.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 353]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 47]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 61]]
 
 ## Provision 218
 
@@ -1742,10 +1669,6 @@ Provided also that no sanction shall be required in case of a public servant acc
 (4) Notwithstanding anything contained in sub-section (3), no Court shall take cognizance of any offence, alleged to have been committed by any member of the Forces charged with the maintenance of public order in a State while acting or purporting to act in the discharge of his official duty during the period while a Proclamation issued under clause (1) of article 356 of the Constitution was in force therein, except with the previous sanction of the Central Government.
 (5) The Central Government or the State Government, may determine the person by whom, the manner in which, and the offence or offences for which, the prosecution of such Judge, Magistrate or public servant is to be conducted, and may specify the Court before which the trial is to be held.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 200]]
-
 ## Provision 219
 
 219. Prosecution for offences against marriage.—(1) No Court shall take cognizance of an offence punishable under sections 81 to 84 (both inclusive) of the Bharatiya Nyaya Sanhita, 2023 except upon a complaint made by some person aggrieved by the offence:
@@ -1759,27 +1682,13 @@ Provided that—
 (5) Any document purporting to be such an authorisation and complying with the provisions of sub-section (4), and any document purporting to be a certificate required by that sub-section shall, unless the contrary is proved, be presumed to be genuine and shall be received in evidence.
 (6) No Court shall take cognizance of an offence under section 64 of the Bharatiya Nyaya Sanhita, 2023, where such offence consists of sexual intercourse by a man with his own wife, the wife being under eighteen years of age, if more than one year has elapsed from the date of the commission of the offence.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 64]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 82]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 84]]
-
 ## Provision 220
 
 220. Prosecution of offences under section 85 of Bharatiya Nyaya Sanhita, 2023.— No Court shall take cognizance of an offence punishable under section 85 of the Bharatiya Nyaya Sanhita, 2023 except upon a police report of facts which constitute such offence or upon a complaint made by the person aggrieved by the offence or by her father, mother, brother, sister or by her father’s or mother’s brother or sister or, with the leave of the Court, by any other person related to her by blood, marriage or adoption.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 85]]
-
 ## Provision 221
 
 221. Cognizance of offence.— No Court shall take cognizance of an offence punishable under section 67 of the Bharatiya Nyaya Sanhita, 2023 where the persons are in a marital relationship, except upon prima facie satisfaction of the facts which constitute the offence upon a complaint having been filed or made by the wife against the husband.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 67]]
 
 ## Provision 222
 
@@ -1796,10 +1705,6 @@ Provided that where such person is a child, or is of unsound mind or is having i
 (6) Nothing in this section shall affect the right of the person against whom the offence is alleged to have been committed, to make a complaint in respect of that offence before a Magistrate having jurisdiction or the power of such Magistrate to take cognizance of the offence upon such complaint.
 CHAPTER XVI
 COMPLAINTS TO MAGISTRATES
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 356]]
 
 ## Provision 223
 
@@ -1912,11 +1817,6 @@ Illustrations.
 (c) A is accused of murder, cheating, theft, extortion, or criminal intimidation, or using a false property-mark. The charge may state that A committed murder, or cheating, or theft, or extortion, or criminal intimidation, or that he used a false propertymark, without reference to the definitions, of those crimes contained in the Bharatiya Nyaya Sanhita, 2023; but the sections under which the offence is punishable must, in each instance be referred to in the charge.
 (d) A is charged under section 219 of the Bharatiya Nyaya Sanhita, 2023, with intentionally obstructing a sale of property offered for sale by the lawful authority of a public servant. The charge should be in those words.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 118]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 219]]
-
 ## Provision 235
 
 235. Particulars as to time, place and person.—(1) The charge shall contain such particulars as to the time and place of the alleged offence, and the person (if any) against whom, or the thing (if any) in respect of which, it was committed, as are reasonably sufficient to give the accused notice of the matter with which he is charged.
@@ -1948,10 +1848,6 @@ Illustrations.
 (d) A is charged with the murder of Khoda Baksh on the 21st January, 2023. In fact, the murdered person's name was Haidar Baksh, and the date of the murder was the 20th January, 2023. A was never charged with any murder but one, and had heard the inquiry before the Magistrate, which referred exclusively to the case of Haidar Baksh. The Court may infer from these facts that A was not misled, and that the error in the charge was immaterial.
 (e) A was charged with murdering Haidar Baksh on the 20th January, 2023, and Khoda Baksh (who tried to arrest him for that murder) on the 21st January, 2023. When charged for the murder of Haidar Baksh, he was tried for the murder of Khoda Baksh. The witnesses present in his defence were witnesses in the case of Haidar Baksh. The Court may infer from this that A was misled, and that the error was material.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 180]]
-
 ## Provision 239
 
 239. Court may alter charge.—(1) Any Court may alter or add to any charge at any time before judgment is pronounced.
@@ -1979,10 +1875,6 @@ Illustration. A is accused of a theft on one occasion, and of causing grievous h
 (2) Offences are of the same kind when they are punishable with the same amount of punishment under the same section of the Bharatiya Nyaya Sanhita, 2023 or of any special or local law:
 Provided that for the purposes of this section, an offence punishable under sub-section (2) of section 303 of the Bharatiya Nyaya Sanhita, 2023 shall be deemed to be an offence of the same kind as an offence punishable under section 305 of the said Sanhita, and that an offence punishable under any section of the said Sanhita, or of any special or local law, shall be deemed to be an offence of the same kind as an attempt to commit such offence, when such an attempt is an offence.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 303]]
-
 ## Provision 243
 
 243. Trial for more than one offence.—(1) If, in one series of acts so connected together as to form the same transaction, more offences than one are committed by the same person, he may be charged with, and tried at one trial for, every such offence.
@@ -2006,21 +1898,6 @@ Illustrations to sub-section (3)
 Illustration to sub-section (4)
 (l) A commits robbery on B, and in doing so voluntarily causes hurt to him. A may be separately charged with, and convicted of, offences under sub-section (2) of section 115 and sub-sections (2) and (4) of section 309 of the Bharatiya Nyaya Sanhita, 2023.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 131]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 195]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 201]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 248]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 263]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 309]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 317]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 331]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 337]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 341]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 351]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 9]]
-
 ## Provision 244
 
 244. Where it is doubtful what offence has been committed.—(1) If a single act or series of acts is of such a nature that it is doubtful which of several offences the facts which can be proved will constitute, the accused may be charged with having committed all or any of such offences, and any number of such charges may be tried at once; or he may be charged in the alternative with having committed someone of the said offences.
@@ -2040,11 +1917,6 @@ Illustrations.
 (a) A is charged, under sub-section (3) of section 316 of the Bharatiya Nyaya Sanhita, 2023, with criminal breach of trust in respect of property entrusted to him as a carrier. It appears, that he did commit criminal breach of trust under sub-section (2) of section 316 of that Sanhita in respect of the property, but that it was not entrusted to him as a carrier. He may be convicted of criminal breach of trust under the said sub-section (2) of section 316.
 (b) A is charged, under sub-section (2) of section 117 of the Bharatiya Nyaya Sanhita, 2023, with causing grievous hurt. He proves that he acted on grave and sudden provocation. He may be convicted under sub-section (2) of section 122 of that Sanhita.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 117]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 316]]
-
 ## Provision 246
 
 246. What persons may be charged jointly.—The following persons may be charged and tried together, namely:—
@@ -2056,10 +1928,6 @@ Illustrations.
 (f) persons accused of offences under sub-sections (2) and (5) of section 317 of the Bharatiya Nyaya Sanhita, 2023 or either of those sections in respect of stolen property the possession of which has been transferred by one offence;
 (g) persons accused of any offence under Chapter X of the Bharatiya Nyaya Sanhita, 2023 relating to counterfeit coin and persons accused of any other offence under the said Chapter relating to the same coin, or of abetment of or attempting to commit any such offence; and the provisions contained in the former part of this Chapter shall, so far as may be, apply to all such charges:
 Provided that where a number of persons are charged with separate offences and such persons do not fall within any of the categories specified in this section, the Magistrate or Court of Session may, if such persons by an application in writing, so desire, and if he or it is satisfied that such persons would not be prejudicially affected thereby, and it is expedient so to do, try all such persons together.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 317]]
 
 ## Provision 247
 
@@ -2226,10 +2094,6 @@ Provided that any amount paid to an accused person under this section shall be t
 CHAPTER XXI
 TRIAL OF SUMMONS-CASES BY MAGISTRATES
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 8]]
-
 ## Provision 274
 
 274. Substance of accusation to be stated.—When in a summons-case the accused appears or is brought before the Magistrate, the particulars of the offence of which he is accused shall be stated to him, and he shall be asked whether he pleads guilty or has any defence to make, but it shall not be necessary to frame a formal charge:
@@ -2292,14 +2156,6 @@ SUMMARY TRIALS
 (2) The Magistrate may, after giving the accused a reasonable opportunity of being heard, for reasons to be recorded in writing, try in a summary way all or any of the offences not punishable with death or imprisonment for life or imprisonment for a term exceeding three years:
 Provided that no appeal shall lie against the decision of a Magistrate to try a case in a summary way under this sub-section.
 (3) When, in the course of a summary trial it appears to the Magistrate that the nature of the case is such that it is undesirable to try it summarily, the Magistrate shall recall any witnesses who may have been examined and proceed to re-hear the case in the manner provided by this Sanhita.
-
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 20]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 306]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 317]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 331]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 351]]
 
 ## Provision 284
 
@@ -2403,10 +2259,6 @@ Explanation.—For the purposes of this Chapter, the expression "Public Prosecut
 300. Non-application of Chapter.—Nothing in this Chapter shall apply to any juvenile or child as defined in section 2 of the Juvenile Justice (Care and Protection of Children) Act, 2015 (2 of 2016).
 CHAPTER XXIV
 ATTENDANCE OF PERSONS CONFINED OR DETAINED IN PRISONS
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-juvenile-justice-care-and-protection-of-children-act-e43029838b-0986652aafc0#Provision 2]]
 
 ## Provision 301
 
@@ -2661,7 +2513,6 @@ Illustrations.
 
 **Citation candidates**
 
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 26]]
 - [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 208]]
 
 ## Provision 338
@@ -2746,10 +2597,6 @@ Provided also that—
 (d) where a witness is present in Court but a party or his advocate is not present or the party or his advocate though present in Court, is not ready to examine or cross-examine the witness, the Court may, if thinks fit, record the statement of the witness and pass such orders as it thinks fit dispensing with the examination-in-chief or cross-examination of the witness, as the case may be.
 Explanation 1.—If sufficient evidence has been obtained to raise a suspicion that the accused may have committed an offence, and it appears likely that further evidence may be obtained by a remand, this is a reasonable cause for a remand.
 Explanation 2.—The terms on which an adjournment or postponement may be granted include, in appropriate cases, the payment of costs by the prosecution or the accused.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
 
 ## Provision 347
 
@@ -2851,11 +2698,6 @@ Provided that no appeal against conviction shall lie after the expiry of three y
 (8) The composition of an offence under this section shall have the effect of an acquittal of the accused with whom the offence has been compounded.
 (9) No offence shall be compounded except as provided by this section.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 190]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 356]]
-
 ## Provision 360
 
 360. Withdrawal from prosecution.—The Public Prosecutor or Assistant Public Prosecutor in charge of a case may, with the consent of the Court, at any time before the judgment is pronounced, withdraw from the prosecution of any person either generally or in respect of any one or more of the offences for which he is tried; and, upon such withdrawal,—
@@ -2909,11 +2751,6 @@ Provided further that in camera trial shall be conducted as far as practicable b
 Provided that the ban on printing or publication of trial proceedings in relation to an offence of rape may be lifted, subject to maintaining confidentiality of name and address of the parties.
 CHAPTER XXVII
 PROVISIONS AS TO ACCUSED PERSONS OF UNSOUND MIND
-
-**Citation candidates**
-
-- [[Provisions/central/2012-the-protection-of-children-from-sexual-offences-act-11797e17d0-f50b9552cc6f#Provision 10]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
 
 ## Provision 367
 
@@ -3042,10 +2879,6 @@ PROVISIONS AS TO OFFENCES AFFECTING THE ADMINISTRATION OF JUSTICE
 (2) In every such case the Court shall record the fact constituting the offence, with the statement (if any) made by the offender, as well as the finding and sentence.
 (3) If the offence is under section 267 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023), the record shall show the nature and stage of the judicial proceeding in which the Court interrupted or insulted was sitting, and the nature of the interruption or insult.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 267]]
-
 ## Provision 385
 
 385. Procedure where Court considers that case should not be dealt with under section 384.—(1) If the Court in any case considers that a person accused of any of the offences referred to in section 384 and committed in its view or presence should be imprisoned otherwise than in default of payment of fine, or that a fine exceeding two hundred rupees should be imposed upon him, or such Court is for any other reason of opinion that the case should not be disposed of under section 384, such Court, after recording the facts constituting the offence and the statement of the accused as hereinbefore provided, may forward the case to a Magistrate having jurisdiction to try the same, and may require security to be given for the appearance of such person before such Magistrate, or if sufficient security is not given, shall forward such person in custody to such Magistrate.
@@ -3141,18 +2974,9 @@ Provided that where there are more accused persons than one, and one or more of 
 (6) The State or the District Legal Services Authority, as the case may be, to alleviate the suffering of the victim, may order for immediate first-aid facility or medical benefits to be made available free of cost on the certificate of the police officer not below the rank of the officer in charge of the police station or a Magistrate of the area concerned, or any other interim relief as the appropriate authority deems fit.
 (7) The compensation payable by the State Government under this section shall be in addition to the payment of fine to the victim under section 65, section 70 and sub-section (1) of section 124 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 124]]
-
 ## Provision 397
 
 397. Treatment of victims.—All hospitals, public or private, whether run by the Central Government, the State Government, local bodies or any other person, shall immediately, provide the first-aid or medical treatment, free of cost, to the victims of any offence covered under section 64, section 65, section 66, section 67, section 68, section 70, section 71 or sub-section (1) of section 124 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023) or under sections 4, 6, 8 or section 10 of the Protection of Children from Sexual Offences Act, 2012 (32 of 2012), and shall immediately inform the police of such incident.
-
-**Citation candidates**
-
-- [[Provisions/central/2012-the-protection-of-children-from-sexual-offences-act-11797e17d0-f50b9552cc6f#Provision 10]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 124]]
 
 ## Provision 398
 
@@ -3271,10 +3095,6 @@ Provided that nothing in this section shall apply to persons the proceedings aga
 (c) in respect of whom an order has been made or a sentence has been passed under section 401 by any Magistrate, may appeal to the Court of Session.
 (4) When an appeal has been filed against a sentence passed under section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023, the appeal shall be disposed of within a period of six months from the date of filing of such appeal.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
-
 ## Provision 416
 
 416. No appeal in certain cases when accused pleads guilty.—Notwithstanding anything in section 415, where an accused person has pleaded guilty and has been convicted on such plea, there shall be no appeal,—
@@ -3303,10 +3123,6 @@ Provided that an appeal may be brought against any such sentence if any other pu
 (b) to the High Court, if the sentence is passed by any other Court.
 (3) When an appeal has been filed against the sentence on the ground of its inadequacy, the Court of Session or, as the case may be, the High Court shall not enhance the sentence except after giving to the accused a reasonable opportunity of showing cause against such enhancement and while showing cause, the accused may plead for his acquittal or for the reduction of the sentence.
 (4) When an appeal has been filed against a sentence passed under section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023, the appeal shall be disposed of within a period of six months from the date of filing of such appeal.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 71]]
 
 ## Provision 419
 
@@ -3760,10 +3576,6 @@ Provided also that no person shall, if the offence alleged to have been committe
 (3) If such person is thereafter arrested without warrant by an officer in charge of a police station on such accusation, and is prepared either at the time of arrest or at any time while in the custody of such officer to give bail, he shall be released on bail; and if a Magistrate taking cognizance of such offence decides that a warrant should be issued in the first instance against that person, he shall issue a bailable warrant in conformity with the direction of the Court under sub-section (1).
 (4) Nothing in this section shall apply to any case involving the arrest of any person on accusation of having committed an offence under section 65 and sub-section (2) of section 70 of the Bharatiya Nyaya Sanhita, 2023.
 
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 70]]
-
 ## Provision 483
 
 483. Special powers of High Court or Court of Session regarding bail.—(1) A High Court or Court of Session may direct,—
@@ -3773,10 +3585,6 @@ Provided that the High Court or the Court of Session shall, before granting bail
 Provided further that the High Court or the Court of Session shall, before granting bail to a person who is accused of an offence triable under section 65 or sub-section (2) of section 70 of the Bharatiya Nyaya Sanhita, 2023, give notice of the application for bail to the Public Prosecutor within a period of fifteen days from the date of receipt of the notice of such application.
 (2) The presence of the informant or any person authorised by him shall be obligatory at the time of hearing of the application for bail to the person under section 65 or sub-section (2) of section 70 of the Bharatiya Nyaya Sanhita, 2023.
 (3) A High Court or Court of Session may direct that any person who has been released on bail under this Chapter be arrested and commit him to custody.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 70]]
 
 ## Provision 484
 
@@ -3885,11 +3693,6 @@ Explanation.—For the purposes of this section, “property” includes—
 
 501. Destruction of libellous and other matter.—(1) On a conviction under section 294, section 295, or sub-sections (3) and (4) of section 356 of the Bharatiya Nyaya Sanhita, 2023, the Court may order the destruction of all the copies of the thing in respect of which the conviction was had, and which are in the custody of the Court or remain in the possession or power of the person convicted.
 (2) The Court may, in like manner, on a conviction under section 274, section 275, section 276 or section 277 of the Bharatiya Nyaya Sanhita, 2023, order the food, drink, drug or medical preparation in respect of which the conviction was had, to be destroyed.
-
-**Citation candidates**
-
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 277]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 356]]
 
 ## Provision 502
 
@@ -4241,19 +4044,4 @@ WHEREAS.........................................................................
 
 - [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 394]]
 - [[Provisions/central/2023-the-bharatiya-nagarik-suraksha-sanhita-7505d6b15b-d4b87ebb09b7#Provision 84]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 103]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 105]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 108]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 117]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 13]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 147]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 151]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 179]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 198]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 229]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 303]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 307]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 309]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 310]]
-- [[Provisions/central/2023-the-bharatiya-nyaya-sanhita-d3ce1f0c8d-f60f150f9d6c#Provision 8]]
 

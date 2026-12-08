@@ -11,6 +11,34 @@ Original: [[Statutes/central/1986-karnataka-administrative-tribunal-procedure-ru
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 25
+
+25. 1771477.1 Fr rr 7 1.' 71' (ix),,tar:rz Ti 2Ti vt•Fitik-cr 44 viffT,IT tT 'A-TTur t wrir at,744"44 fT, 47.77r 7 771rTr rr.-kir- *r irmilfrz *TAT; rratiertor flererrii *I' (147..:ITT1Th i'7 R7Tir1741.;17 flITT,I
+(x) zrrilq Wr:4-4 * 074 11 serr*rt 7b-r14r a1grerfir tr 4; -7'07 srlerfref kr stile-11T; r't-, ITT 4104Thrrn AFT TT6T;
+(2) q,41. 3f 171=r rig,':71.7. 717:1 77f ltiki f;TP* (x1) We R-7 f6476.71 616T-6187 ZT VT*. TTFT TT.:.,01414 (inn 4mntvT 1117 30 f:4 7, 7r 17“17r r 717 37131 TrITT T7-11 51394:;:r PI: T cikT4 3 CT T ITf4IT 817 ATPir 94T fiTtrt TrcTr; 26.;cfilirrrr 437 7(1:---74f777 7.71 iFifef:7etT7n (Xl1) qr-c.4-7rt *1 gIVHw t TZT001 ITV 7.006:8 rticl sacAs-Tyr.r;c *14?". 7itr7R7 gtu firm:Trt, rfth a* -666T f616T0T +76T I crricr *.r,rerff qi 9 - 614-rfrT.Trr 11.00 p•;;5- 4 2. 00 29: VT 741: 66frT 779Etzt., T,ET 411-t 631.&7 81717 647 sfR 3.00 01'.'.7 4 5.00 7-7 rrr-,r-tri i tiff ti TT leift. 5n,' I
+27. 47friTT r4ti: 1.) 7,F f.T1 cr9-F7,77 30. wfwvit * tr,tai 1/4:A TITrarti CFP: IfIrTT -* trfili4r *t TriSTL:TF T./Tr'tett ?I.1.V; T:Tt 7-7T 41 IT 6T art-8404,orrtir titan rem za-r.m-g th fprirft Wii.4;.7447 6%;:Tri. f r rfrkril sifs-47T fri, tfurr Cl, 3r 0.17 3.,-; crEPIT ( 2)F,r/TK W.T6f 6181.1.6 71T-T.:749'TT 7fT FIT*; ntr Tf4g7C T44:1 31. 6 06.1t Tr fKg tirrz:504 Ithr Egirrir 47471-{.0, Y157177, 7F,:rwrir *,-.1874T 3r441 railfz-0 s'riTrw 2467iTrifF TT Tr ITT I irft *rt. tr, tr7rr re ct 0.4 era' crTirf t r--If Ta (3 x ) a T 'i. v F7 1 c 1 if -,:TT r i rur: tt:7 4F r rirlt, r T ' F r I i f; t 7 7 I: (i) Frz, rrssr If ttf 9 64 T 7:TI YI Trk T zu. tr-rq)z rirc drr: r1c V vtgr 04T647 c TP *41 * a7Hr 6TPIT ITJ-r Ill oriel TT /ft; v.T 7rir1 (TT1T, ( 4) 718TT7 177:: 11t.41 Tr.16;1 7. reer 7047MT 4 vir 0.1/4 EETEP,EE,- E rTrrfar f'St.71@, Inn 4 allr,;fr I T'''4 FrTk iT * 1-61-FT, T1eri TfriT eir I
+(5) 7.14,717 T$Ti fir; (:if' 0. 1r1T r -TIT LiTI77-11019/2 Ft, rirarcur 4rr fir v.71;r7r, =rRV trf 774- *Trt-crrtiiff Tel t. flam. e -Wr TT EFT 116T, ( 17FITTLT it tr;n1-4. % 1/6.V.40.): (:Ti sawkg aW4 rrr IfrirCq • frit Tit. lit 64'6'4n' 6 t.: Ti jr 4,r,"
+
+## Provision 3
+
+3. 0:4 Tim 4.r 44,3 f, Effro. 41 prET 4fri4E 74f 1 74-13444)F T4:4:1-47 40 4147 I741# fi -4 T 71:47.711 17 fit F$97 vrr ).-417 17 1.vI t 1401 lEfix -i.4r 41 T717 Ik 4401 f--441 wx 71114-4-471 )11444 i.sT1744 I4. fs r q144;4r4)475 97-41
+
+## Provision 41
+
+41. {:1- WIr 4T-41444 9a, 1( -Tri4fpr 441441. TIC a 34. -74.4177f-47T C. if 444 T Er 1,4c 4.if 411E744, Fe TfTho ia7T iTi; T4-44 4424 41 71-t 414-ifiT 4 It# if; W1;414-'44, 411r#74 7:441) 41:
+747. frs/r )71" 177:74 ft1rci.i 7.1 t;}. Wit f4-4 --cz 47: 7-7'76 •:7-4 E 344 4 14 fsrirt 4 fist( TT-4; s, qrAt tth.4 f - Tin 7144-,4•7 TT 77 f1-4r - 77 i. 4141. 1t) 411:4144 ) 371 (.;;;: =TT( 577; 574. 1,7 4 qigrT 35iT --71,4 K 44454. 741 f4'4
+(71) 11-11. -rf-7.1. 7.771 11014 (tt) 11 t'ff7r, V:151
+(111) 71.1A:147 111 74157 14:4.4.(11 -771.9711 (4l) 7:11T4f.T.T! Ts:411(f. (IV) 4111 9:1:71" 97 174..)711.7Th.:7 i.-471. 77 47147. 4144 71,T4.5 34411 ) 47,..4 -177 9.4" 7 77 117- 71 77.477.411 I. 7-7344 =477 4411. ) 7-14711 k.41 77174 C. e. ),#4144)-1 44.4 ):4; 17 4;1'4 %TT I -4:1 4-'1'4 1-4 -4F; 4 54 7.4) -1417 (V) 'PM 7:7 1471 44444ift.4 urvr Wrt =rev; -44Fr.:44 ivm. 7N7777' 717 1:-(7 (77 --51-171 it TT.14•1P) 4.114:1# 07 7449 iF,4
+2. srro,-; TI,IP1f, 41 Ti 4 w-TE14E+11i (If
+(i);-ma i.
+(ii) frrariatti q,1 T"1.1
+(111) =1.7747: tr. -4TE(i
+(iv) 97.,-47 +777Zl."77747:TJ 4417" (977T qs.11 (.17 171+7 17177p (V) vt:711‘711-14 7711 -777377 (Vi) 4. Ti".4" • e 4.i111:1( r1": Taft
+3. 321. #44-4 4• f,)T-T )74i), 44445 4417 fir'istire T 44 # 144 siE W*77 fff7771.1.19111c 417;7S *1: 1147.7..1:54 r#4144tt f#1414-f;4. 44 'flit?{'!
+(i) ¶4.4 4 1 2917 7 rvits: En* 4 V T IT 15 44i.44 evntf 4.1 32•14 #
+(ii) D:74 -5-.4ft(,(1 4) 4.47 -,r E 444. 17 1 14 '''' • 1,5 .. TT t711)77i a tit /Trait tn. #44 # 14431 li411 k sr; ( ( 1 iv 11 ) ) ; F:fenr: Fon r 4.4 rill 44 tr'745 11:4 41 it f37441 Ts'. I ritles pow,.
+4. tritowe.afialfT.T: iqq, qe rtryti !Err t f C441417 Nor fizz re 5tbS1 TITSTrtel 47:f Fem-T/ gfairuv /11,(T4.frrr;mein
+
 ## Provision 7
 
 7. Application fee.—Every application filed with
@@ -19,6 +47,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Procedure for filing applications.—(1) An appli-the Registrar shall be accompanied by a fee of cation to -the Tribunal shall l_ oressinted in Form No. 1 by the applicant in person er by an agent or by a Rs. 50 (rupees fifty only) which shall be paid in court fee stamps affixed on such an application: duly authorised advocate, to the Registrar or any other officer authorised by the Registrar to receive Provided that where- the Tribunall permits a single applications or sent by registered post with acknow- application to be filed, either by more than one per-legement due addressed to the Registrar. son or by an Association, the fee payable shall be Rs. 50 (rupees fifty) only.
 (2) The application under sub-rule (1) shall be presented in three complete sets in a paper book form
+
+## Provision 8
+
 8. Contents of application.-(1) Every application along with one unused file size envelore bearing full Filed under ride 4 shall set forth concisely under dis-address of the respondent. Where the number of tinct heads, the grounds for such application. Such respordeats is more than one, as many extra ecpies grounds shall be numbered consecutively and typed of the application in pacer book form as the number on a thick paper of good quality in double space on of respondents - together with required number of un-one side. used file size.envelopes bearing the full address of each respondents shall be furniihed by the applicant. (2) la shall not be necessary to present a separate application to seek an interim order or direction if
 (3) The applicant may attach to and present with the application contains a prayer seeking an interim his application a receipt slip as in Form No. 2 which order or direction rending final disposal of the appli-shall be signed by the Registrar or the officer re-cation. ceiving the applications on behalf of the Registrar in acknowledgement of the rotecipt of the application. (3) An applicant may subsequent to the filing of
 (4) Notwithstanding anything contained in sub- application under section 19 of the Act, apply for an interim order or direction: Such an application shall, riles (1), (2) and (3), the Tribunal may permit— as far as possible, be in the same form as is prescrib-
@@ -39,6 +70,9 @@ ICC--- J ( notice of the application has been served on
 (1) A copy of the application in the paper book the Tribunal is satisfied that the interests
 (iii) shall ordinarily be served on each of the respondents of the respondents on whom notice of the by the Registrar in one of the following modes; application has not been served are adequa-hand delivery (dastii through the applicant tely and sufficiently represented by the es-
 (i) pondents on whom notice of the applica-tion has been served. with acknowledgement
+
+## Provision 12
+
 12. Filing of reply and other respondents.--ment by any of above modes. (1) Each respondent intending to contest the ap-lication shall file three complete sets containing the ( ) Where the notice issued by the Tribunal is reply to the application alongwith the documents re-himself by hand delivery served by the applicant lied upon by him, in a paper book form, with the (Dasti), he shall file with the Registrar the acknow Registrar within one month of the date of service of ledgement together with an affidavit of service and the notice of the application on hint. be sufficient service.
 (3) Notwithstanding anything contained in sub- pondent shall specifically admit, deny or explain the rule (1), the Registrar may, taking into account the facts stated by the applicant in his application and number of respondents and their places of residence may also state such additional facts as may be found or work and other circumstances, direct that notice necessary for the just decision of the case. It shall of the application shall be served upon the respondents be signed and verified as a written statement by the in any other manner, including any manner of subs- respondent or any other person duly authorised tituted service, as it appears to the Registrar just and him in writing in the same manner as rrovided for in Order VI, rule 15 of the Code of Civil Procedure. convenient. ( ) Standing Counsels appointed by Government (3) The documents referred to in sub-rule (2) shall bunal may deem fit having regard to the nature and The respondent shall also serve a copy. of the
 (4) urgency of the matter. reply along with copies of documents as mentioned in
@@ -101,54 +135,4 @@ Provided further that no Tribunal shall set aside shall be issued under the sign
 (5) The Registrar shall, subject to any general or as the case may be, a presenting officer shall appear special direction by the Chairman, affix the official before the Tribunal in his prefessional dress if any, seal of the Tribunal on any order, notice or other and if there is no such dress,— process. 0) if a male, in a close collared or in an open
 (6) The Registrar shall have the power to authorise collared coat with white shirt, trousers and in writing the affixing of the seal of the Tribunal on a tie or in a lounge suit; a certified copy of any order of the Tribunal.
 (ii) if a female, in a saree or in any other dress
-
-## Provision 28
-
-28. Additional powers and duties of Registrar.— in white or any other customary dress of In addition to the powers conferred elsewhere in these sober colour. rules, the Registrar shall have the following powers and duties subject to any general or special order of No. A-11019121186-AT) the Chairman or the Vice-Chairman of the Bench P. G. LELE, Director (AT) concerned, namely:—
-(1) to receive all applications and other docu-ments including transferred applications; KARNIATAKA ADMINISTRATIVE TRIBUNAL
-BANGALORE
-(ii) to decide all questions arising out of the FORM NO. scrutiny of the applications before they are registered;
-APPLICATION UNDER SECTION OF THE ADMI-to require any application presented to the NISTRATIVE TRIBUNAL ACT,. Tribunal to be amended in accordance with the Act and the rules; Title of the Case: INDEX iv) subject to the directions of the Tribunal to other proceedings and issue notices thereof; No, N.° v) to direct any formal amendment of records; Application (vi ) to order grant of copies of documents to. parties of the proceedings;.
-(vii) to grant leave to inspect the records of the.
-(viii) to dispose of all matters relating to the ser- In Tribunal's Office vice of notices or other processes, applica-tions for the issue of fresh notices or for Or extending the time therefor; Date of Receipt by post
-(ix) to requisition records from the custody of For Registrar any court or other authority; IN THE KARNATAKA ADMINISTRATIVE TRIBUNAL before any court of law or any other authority or any BANGALORE other Bench of the Tribunal and nor any such application writ petition or suit is pending before any of them;
-BETWEEN B APPLICANT In case the applicants had previously filed any applica-tion, writ petition or suit, the stage at which it is AND D RESPONDENT pending and if decided, the gist of the decision should be given with reference to the Annexures. DETAILS OF APPLICATION:
-9. Relief(s) sought
-1. Particulars of the applicant:
-(i) Name of the applicant. In view of the facts mentioned in para 6 above, the app-licant prays for the following"relief (s):—
-(ii) Name of Father/Husband
-(iii) Age of the applicant Specify below the relief(s) sought explaining the ground
-(iv) Designation and particulars of office (Name and for relief(s) and the legal provisions (if any) relies; upon. station) in which employed/or was last employed 10. Interim order, if any prayed for: before ceasing to be in service. Pending final decision on the application, the
-(v) Office address applicant seeks issue of the following interim order:
-(vi) Address for service of notices. (Give hare the nature of the interim order prayed for with reasons).
-2. Particulars of the respondent:
-(i) Name of the respondent 11. List of enclosures:
-(ii) Name of Father/Husband I.
-(iii) Aga of the respondent
-(iv) Designation and particulars of office (name and 2. station) in which employed..
-(v) Office address 4.
-(vi) Address for services of notices. 3, particulars of the order against which application is VERIFICATION made. I (Name of the The application is against the following order: applicant), S/o, D/o. W/o Age-working as in
-(i) Order No. the office of/Department of With reference to Annezure and residing at
-(ii) Date do hereby verify that the contents of paras I to 5 are true to my personal knowlege and para 14 to
-(iii) Passed by believed to be true on legal advice and that I have not su-
-(iv) Subject, in brief. pressed any material fact.
-4. Jurisdiction of the Tribunal: Signature of the applicant The applicant declares that the subject matter of the order against which he wants redressal is within the jurisdic- Date: tion of the Tribunal. Place:
-5. Limitation: To The apalicant further declares that the application is The Registrar, within the limitation prescribed in section 21 of the Admi- Karnataka Administrative Tribunal, nistrative Tribunals Act, 1985. Bangalore.
-
-## Provision 6
-
-6. Facts of the case: The facts of the case are given below:— FORM NO. 2 .(Give here a concise statement of facts in a chronologicai See Rule 4(3)1 order, each paragraph containing as nearly as possible RECEIPT SLIP a separate issue, fact or otherwise). Receipt of the Application file in the Karnataka Ad-
-7. Details of the remedies exhausted ministrative Tribunal by The applicant declares that he has availed of all t he Shri/Kum/Smt. remedies available to him under the relevant service rules, working ar in etc. the Department.Office of (Give here eheirelo.elealiy the details of representations residing at made and the outcome of.:sich representations with re- is hereby acknowieged. ference to the Annexure numbers). For Registrar,
-8. Matters not previously filed or pending with any other Karnataka Administrative Tribunal court. BANGALORE The applicant further declares that he had not previously Date filed any applic stions, writ petition or suit regarding the matter is respect of which this application has been made SEAL: P1-a IOU III WNW: MUM! 3(01 FORM NO. 3 I, (ant above named) do hereby affirm that the particulars relating See Rule 24(2) to me given above are true. APPLICATION FOR THE REGISTRATION OF A Signature of Clerk CLERK
-3. Whether the legal practitioner has a clerk already registered Attested in his employ and whether the clerk sought to be registe passport size red is in lieu of or in addition to the clerk already regis-Photograph to be pasted tered.
-4. Whether the clerk sought to be registered is already regi-tered as a clerk of any other legal practitioner and is so,
-1. Name of legal practitioner on whose the name of such practitioner. behalf the clerk is to be registered. (legal
-2. Particulars of the clerk to be practitioner) certify that the particulars given above are true registered to the best of my information and belief and that I am not
-(i) Full Name: aware of any fact which would render unsuitable the registra-(in capital) tion of the said
-(name) as a clerk. Furthr, I enclose 2 Passport size Photo-di) Father's Name: graphs of the applicant duly attested by me.
-(iii) Age and Date of Birth: Signature of legal practitioner
-(iv) Place of Birth: Date: To
-(v) Nationality: The Registrar,
-(vi) Educational Qualifications Karnataka Administrative Tribunal
-(vii) Particulars of previous employment, if soy. Bangalore. Nig GI/56-3 PRINTED BY THE MANAGER GOVT. OF INDIA PRESS, RING ROAD, NEW DELHI-AND PUBLISHED BY CONTROLLER OP PUBLICATIONS, DELHI-, 1986
 

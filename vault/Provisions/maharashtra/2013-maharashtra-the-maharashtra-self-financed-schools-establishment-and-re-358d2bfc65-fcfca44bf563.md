@@ -44,10 +44,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (i) defined in the Right of Children to Free and Compulsory Education Act, 2009 (35 of 2009) or the rules made thereunder shall have the meanings respectively assigned to them in that Act or the rules; or
 (ii) defined in the Maharashtra Primary Education Act (LXI of 1947) or the Maharashtra Secondary and Higher Secondary Education Boards Act, 1965 (Mah. XLI of 1965) or the Maharashtra Educational Institutions (Transfer of Management) Act, 1971 (Mah. XLIX of 1971) or the Maharashtra Educational Institutions (Management) Act, 1976 (Mah. XIII of 1976) or the Maharashtra Employees of Private Schools (Conditions of Service) Regulation Act, 1977 (Mah. III of 1978) shall, as the context may require, have the meanings respectively assigned to them in or under these Acts.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-companies-act-1c519c04a0-b785eac3fec6#Provision 8]]
-
 ## Provision 5
 
 5. No financial assistance by State Government to school established on self-financed basis.— (1) An application, for establishing a new school or for up-gradation of a school anywhere in the State by private management of registered company or a registered trust or a registered society or a local authority shall, and shall only, be on the condition that such school shall be established, maintained and administered or up-graded on self-financed basis. Subject to the provisions of sub-section (2) of section 12 of the Right of Children to Free and Compulsory Education Act, 2009 (35 of 2009), all expenses in a school for any purpose whatsoever shall be met with by the management itself ; and neither any grant-in-aid or financial assistance shall be sought from the State Government or from a local authority, nor shall the State Government or the local authority be liable to meet any liability in the form of legal dues whatsoever incurred by such management of the school.
@@ -55,10 +51,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) If the endowment fund falls short of the total liability in the form of legal dues incurred by the management, which has obtained a permission to establish or up-grade a school on self-financed basis, the office bearers and the members holding office for the time being in force of the management of a school, shall be jointly and severally liable to meet such liability in equal proportion:
 Provided that, nothing contained in this sub-section shall render any such person liable as aforesaid, if he proves that such liability was incurred without his knowledge or that he exercised all due diligence to prevent incurring such liability.
 (4) Notwithstanding anything contained in sub-section (3), where a liability in the form of legal dues has been incurred by the management and it is proved that the liability has been incurred with the consent or connivance of, or is attributable to any neglect on the part of any secretary, manager, or any staff, then such secretary, manager, or staff, shall also be deemed to be liable to meet such liability.
-
-**Citation candidates**
-
-- [[Provisions/central/2009-the-right-of-children-to-free-and-compulsory-education-act-83c13cd75c-bc1dee364251#Provision 12]]
 
 ## Provision 6
 

@@ -197,10 +197,6 @@ Provided no such order shall be made except after giving the Board or the person
 
 25. Members etc. are Public Servant.—The Chairman, the Vice-Chairman, the Registrar, the Controller of Examination, the Law Officer, the Accounts Officer and all other persons as may be appointed under this Act, shall, while acting or purporting to act under this Act, be deemed to be Public Servant within the meaning of section 21 of the Indian Penal Code, 1860. 45 of 1860
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 26
 
 26. Report of the Board.—It shall be the duty of the Board to present annually to the State Government, within 31st December of every Calendar year, a report on the work done by the Board and on receipt of such report the State Government shall cause a copy thereof to be laid before the State Legislature.

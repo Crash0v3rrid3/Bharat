@@ -154,10 +154,6 @@ RATES OF ROYALTY
 (iii) Gasoline from gas at well read
 (iv) Oil Shale Ditto
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 2
 
 2. Agate Rs. 55/— per tonne

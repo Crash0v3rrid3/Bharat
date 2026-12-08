@@ -310,7 +310,3 @@ Explanation.—For the purposes of this section, in computing the period of thre
 (c) in rule 64, for the words "thirty-six per centum", the words "twenty-four per centum" shall be substituted;
 (b) in rule 69, in sub-rule (3), for the "words thirty-six per centum", the words "twenty-four per centum" shall be substituted.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
-

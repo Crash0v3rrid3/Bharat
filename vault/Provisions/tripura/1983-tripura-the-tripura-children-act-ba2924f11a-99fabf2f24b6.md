@@ -389,10 +389,6 @@ Provided that no child while in such custody shall be married except with the pe
 
 55. Officers, appointed under the Act to be public servants.—Probation officers and other officer, appointed in pursuance of this Act shall be deemed to be public servants within the meaning of Section 21 of the Indian Penal Code, 1860 (Act 45 of 1860).
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 56
 
 56. Procedure in respect of bounds.—The provisions of Chapter XXXII of the Code of Criminal Procedure, 1973 (Act 2 of 1974) shall, as far as may be, apply to bonds taken under this Act.

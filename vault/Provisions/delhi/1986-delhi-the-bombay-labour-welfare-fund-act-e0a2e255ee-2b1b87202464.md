@@ -29,15 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) ^t# f fen? Tg t¥afTRT ilRTT fV"^f fOTT WFFTT %
 (1) srsTir gtrt 'TTH ^ f?rq S #F ?rffer-^ft %tm, g^cr '. s. sfti ^r Varr ?Fr #..wftg':~^rf ffw-ffJFrTT srsrrff^
 (2) ^r# trwra, sc^r ^sPsr'-Trrcr ^ #r^ 3K TOT IT sf g< jfqTt ff 5ff ?rtaFnnr % g^R'af iSrc tfcrr w i TTBFT ^ OT ^. ff oMRi^l ^T T |: ^ feR '?TT!?T3 ^prf Tiftr garr §r ^FfmT 1 ^ V ?rftffnW.'.# ^ wf t3?T f^SSf""%fen? fe^f f ft #s *?ft 5T?rT^^ qfft mm mft wn %tTs^x -^TF:... W$ttk *ar> (^) if faf^s srfsnRrf^iff % faWf §er it •faftf^r 4Wh i - "'•--,;"•-, altera Ppm ^pf^rrfq'5 ^ ^T # 5Rff =PT %??r ^T <%f%->
-10. shi--^T SPJTRRT %fa5lT '•:--SSTTCRf, •fff':^'. 3?T ft^T € ^ IT 'sft Mar % && % sraa: if;Sft Is- srfafem % w%i' sret-...W '!WR ^^T^ fan? TI% "TT T^JT T ^^ % g ^ g- - % ^py '(2) 5frT fann IRTT 1 '• • .-.14.; ^-?T^r f>Tfa#T ^ w?r^nf^rftfs WMjt$te~>$'i-) ffii ^r faf? 5RTf arT< ftf^r.''fw^5rnff ¥t ^g^-jr.;?fft gw. ,,^ITTO m ^ j T - #' ft^fajT.sffc Tfaff: — ( l) OTRf^ ' % wtsw;sp% %f en?w rawn ferfa^ftr..?frt'^pfTr5r^ *T>rR^'^
-(2) ^rsmr *i 1, f it w; s'tnsr ^ntTT^ srftwrrfr §ftr 1
-(3) WH 5rm?r ^T.^ ii^-^ptr far ^5 ^5 o^ftrWcr ^xf ar# sifg-nm *fk 3W srata'smn? TIT fatnff % irrsfaff *?r .=3pr/ fafg- ^ wr{W.?rw #,W^t 5ifer?rff 0 n€ rr % #a-^ ^ff tTRT^; ?<r I fMSfM^flPTT ^r '•# I * c ?S Mtm %f en?• - ?W.t -. str ^r 5nt^r 5t fs srfaferft- sflr 3.3%;afe^3tJ? it?f eppif%. gwfef i •|iflra,.;f ff *tk jsff sf ^t^a- SPTH fewif p srfsr-'-. ?TT^T 5ftT fnTfstrrf, I f*n*r ^ it % wsr if %0. %. ?ifr% fafi JTT W% ?wfar ^rnr. *n? fHipff # wsffasfrs' snrf art?t r? ^XH m srfa5T iVfr 1::. ;-. |, ?r? ^,i?% w*rfxf? ^r %m ff wia'irRPfr frrr s^ ferfw . is. mrm ^ ifii % gSrS^r % '%ft - 3^:3|.;^ST|'^f • 12,f ertraaft••#•'f airfecr.—1954j pr f?wfr ^rfanw 5 ^.
-(1) B5Wfr;?pF%;#T^rW <Tf*«*ff % ffsfa" if'?rf"sr#&f srr f^tfW: sffe^-^rfp- ^t ^ fVtfr srfatT ^>Yf er%^ ^ t ^^ feff *rdt %f en?f erftererf epjffr'i n: srtrr 1 faj?# <prnr WJ gau ?ftt fera% rT Vif..sf!r %'rr^ ^ | r f:% w R ^ f. ^ p ff ^ >f T% 5ErfsriwT, 1954 $'-wg'nr fepftvgg # spit if frfifai PT^ST#
-16. srsmw TT srrrsrscr srferTfr w VT^rtg-, ?rrfa #t JTPT ^ Hfir^p HTT ftfTT |, SST SiSffeMt % SpftSTiff % f?T^ # f ri % srfVr%sff ^ HR w%fir, ^^^rr fa&m m ?r^r ?ftr fSffl^R? I ?fk ifgf ?«rp?iq- qfefmr' f3r?T# #wt ^% fe$t$0 p fen? ^f ^3 ?rfstPRT % wfri r^p?Tf isorrT ^T 11
-17. ^ ^ • m• ^q. xrik # g-fjfr % s*r; ^jfe ~ -^• ^fs-
-(2) ^rf ffrcf«RT—.: fem" % ?r#q- frf.^r m ftfe t ^ *ff Trfer, igrjg S. f^|V '. ?ffefwT % -swtoff ^?tf eprrfef?rg f^,%. fefit;fl^ CRTTETT % isq- iff ^sfnr. i fn "Tf%T.*f feff iiPf^-w wm TT "sr^rr ^T ^%r,
-(w)- $# •srfWf ^r Rfpf ^x H%TT sfff er%^ r ^rrtr' 1.:-•-.13. «i^S%*i.:%.nra^T. f=r?RR spiNrrPc^? ^ ' ^ r m^:—• inffer —Tif 3!Tfa$T arrqspr^ f%^ f ^ f r ? ^^ gr^r^f wfaM % wr ^ if Jirsff.?Tra;%(T %. q-cfw ^%:^f«ff % fc%^ ^ i, kn wra% f^fv % W OT % -srffjf % ^ - ^ q- ^#grftffk if;#fr Tg^Trr I JIT ?ff:5ffsrfercrfr % ^Rfsr trT/^ff^EfRsRn? ;i£i wr% Pi*ia"i f %^r sftr M t fe ^ rr fepr% fercr JJ-RTRT^ *m ferwf. %• swif'•% ^ f el w.^ ^rf ^fer?JT, 'f^m fert* I sfk'^.s^:«TTtftT^ if%qT w ?ffT f%!fffeTa- f ^f qT ?T«T ??crrt3ff ^"r fatrm % %i? irt>rf art?^ nt qr irepf ^x^ 5!Tf^r 5^r srftrfwT fflx ^^ srarq: g^Tm: *rq fer^f ^r ^rriff Jf in ^ farm ^ r r^ ^f-sp ?rRpff #irfir- M ^rr% vx mm • ^T^ *f mm x%m I cfr -?>tfe TT, • -. . ir.t%*rr qr ^rf^: ^ #:^ ft w;.^ |t" rr%irr irr' wff %^r ft^fer; 'iff, %q-, wf^r '•prfsr % #sfa";.W ?fiff i '^fecr 1w srrtrirT sfh; -.. ' sr^rrsr if. %*ft *ff ^rr #- sfjjft srroat %^?r anrfn ff ^fecr fr*?T . w I ?#. ".ajtrfrf• ^Jic%. "TST| S? it ' ^? ffift i .. - (9) w sgfafaqTT % gafq-..f^Rf ^mswf ^ ^357 ?ftT & *m ^>| rsrwreprara 17^ % ?raF;r ^wfT feft srma $f: sftr Prtfsm. # ^ #.w;. (e^r) ^fJfW ?rrir w ^t «fti ^r srpRPff sfk f%f w
-(3). ^tf srrqt^pr srrtTff'w'.FSnT ^f S#ri:'arsf. J J ^W ' • (sr) f^Fa =ft •?rf%' ?rw q?t af?pr?raT fira^ ^;. sft? CT-•'(•?r) ^ ?rfaf^riT %,?rat^ xt arr^ ^r?r Tftr^ff ^ftx ?r%-• is.' sft? %t'^f5^ir4r(ij ^ w i Ww OTTsmr ft arrar | . %^-. ^ftx sftf Tt #sft 3rr% srr^t f%3xf"pn; .ft. sW i fw ^aMm gm *rr -'33% • wafrr - srfafffrcr' frff i Trf^w ?fk ?jpff, %."fMrcw-'^rffg- aft.prfa % fer fff^fr | 5tfk §t5tKff ^T fenvn; lfw>r fcrr |, <ff wf*ra>' fesft w r a. if ^faf^rr grrcr sfti . mg, ^st am % srsftjf srfa^TT. arm ^f % <j#, jrsmr^ •ft? $ H SffsT ^T | p- ^fSRT ^r^f ^ 'jf^WW r^TT ?irr fifr 20- sfrl % H5FT, wrnr. ?rPT^r.. ffrrt^ ^ sft¥" % jrwf. FrB^t^Tff sjrc • srrsTff.<rc, sPr ftf ft 'faflx qmrr. 1 WEpfe ^ ^fr^^^ ^ wft arfa^irf.5ftT %^r, urcftir z*z "'•'.• (2) wft % srfa^ra-sr % q-f^rar sftr w«r cW '^^r T^ifs^- ifflctr ft aTtr 21 ^ sr^f ^v wtjrc.'^fW &^??m^ am^r 1 -%$iv<fi&n affirr| cr«f ?w'^r srfafwr:% srafa sffi # srforcf, sp^ff sfrT s^ff ^T jpfw qr tim?r, sftt zn-;^f% rr^r ^fg^rfr
 
 ## Provision 19
 
@@ -104,16 +95,15 @@ Provided that, the Board shall not be liable to pay Act,. any sum in excess of t
 (ii) thereafter, at one and a half percent of expenditure is or is not debita.ble to the Fund, the matter-shall be referred to the Administrator and the ..'. that amount for each completed month, decision given by-the Administrator shall be final. during the time he continues to make de fault in the payment of that amount; 75) It shall be lawfulfor the Board to continue any
 Provided that, the Welfare Commissioner may, sub activity financed from the labour welfare fund of any " T ject'to such conditions as may be prescribed, remit establishment, if the said fund is duly transferred to the whole or any part of the penalty in respect of any the Board.
 8. Power of Board to borrow. The Board may from
+
+## Provision 7
+
 7. Vesting and application of Fund. <1) The fund.-"ilaie.'to.time with the: previous sanction of the Ad shall vest in and be held and applied by the Board as ministrator and subject to the provisions of this Act Trustees subject to the provisions and for the purpose and to such conditions as may be'specified in this be of this Act. The moneys therein shall be utilized by half borrow any sum required for the ourpose of this the Board to defray the cost of carrying out measures Act. * " •. •; <qWrII--'3 '5'3(i) *rrea' ^r TFSFfsr; ptrajW 13 P I. Investment of Fund (11 of 1882).—Where the provisions of this Act and the rules made" there "Fund or any portion thereof cannot be applied at under::•—•"• -': any early date for fulfilling the objects of the Act,
 Provided that— the Board shall invest the same in any of the securities specified in clauses (a) to (d) and (f) of section 20 of the Indian Trusts Act, 1882. (a) during the period of such employment all matters relating to pay, leave, retirement, allowances, pensions, provident fund and
 
 **Citation candidates**
 
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
-## Provision 10
-
-10. Directions by Administrator to Board.—The other conditions of service of the said staff Administrator may give the Board such directions as shall be regulated by the rules for the time in his opinion are necessary or expedient in connec being applicable to persons employed in tion with expenditure from the Fund or for carrying v connection with the affairs of the Union out the other purposes of the Act. It shall be the territory of Delhi or such other rules as duty of the Board to comply with such directions. may be from time to time be made by the Administrator.
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 11
 
@@ -142,10 +132,6 @@ Provided that, in the absence of special and-ade quate reasons to the contrary t
 18. Supersession of Board.—(1) If the Adminis Of the Board to'-the 'Welfare Commissioner trator is satisfied that the Board has made default and the conditions arid-limitations subject -lift *pexfferm"thg any" duti^. imposed On it %y or under to which the pow%t^s^?pe% exercised or ~lhis%cf or lias abused its power, the'Administrator functions discharged; :;may=-%y -notification in the/Demi.Gazette -supersede iM r%cOhstitute the Board in the;'manner-prescribed for constitution of the Board *'.'•" -m (h) the percentage of the annual income of the ""*jt Fund beyond which the Board may not spend on the staff and on other administra--"• trve imemfeexs;. *:: ' '.'•; ~7 .-^Provided that before issiurtg the notification, under ffxis &ub-seotion, the.AdmlnstratOr will give,a reason-i able opportunity..'to the Board to~-show cause why (i) the ^Registers and records to Tse.-mainfamed if.should not 'be superseded and shall consider the and returns to be sent to the Board-under explanations and objections, if- aay, of the Board. tiiss *HCt; Afcj) the publication of the report of the activities 22. Exemptions.—The -Administrator may by financed from the Fund together with a.notification, in the Delhi Gazette exempt any class statement of receipts and expenditures of of establishment from all or any of the provisions of _the Fund and statement of accounts; - this Act subject to such conditions as may be speci fied in the notification.
 (k) any other matter which under this Act is or may be prescribed., 23. Amendment of section 8 of Act IV of 1936.—^ In section 68 of the Payment of Wages Act, 1936
 (3) (Qmitted). in its application to the Union Territory of Delhi, to sub-section (8) to the following shall be. added,
-
-**Citation candidates**
-
-- [[Statutes/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f]]
 
 ## Provision 20
 

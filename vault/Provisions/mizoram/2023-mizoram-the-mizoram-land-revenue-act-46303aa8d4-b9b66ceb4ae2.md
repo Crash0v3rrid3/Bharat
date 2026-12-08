@@ -11,6 +11,31 @@ Original: [[Statutes/mizoram/2023-mizoram-the-mizoram-land-revenue-act-46303aa8d
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. Amendment of rule 3.-In rule 3 of the Mizoram (Land Revenue) Rules, 2013 (hereinafter referred to as the Principal Rules), after sub-rule (7), the following sub-rules shall be inserted, namely:-“(8) For allotment or settlement of any category of land to any organizations or institutions or firms or companies or NGOs or individuals, the Government shall, by notification from time to time in the Official Gazette, classify the land to which the Act applies, into various grades as it deems fit for the determination of land valuation, land revenue, taxes, etc. Such classification shall be based on the physical features, nearness to road, railway station, bus route; availability of irrigation facilities, transport and communication, water supply and electricity, basic amenities like public office, hospital, educational institutions, development activities, industrial improvements and the purpose for which the land is being put to use.
+(9) The Government shall, by notification from time to time in the Official Gazette, fix the rate of land value per hectare or square metre for different grades of land under each different class of lands based on the current market value of the land.”
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-mizoram/0b6f705cbd022f32-48fa6e88fed8]]
+
+## Provision 3
+
+3. Insertion of new rule 15A.-After rule 15 of the Principal Rules, a new rule 15A shall be inserted as follows, namely:-“15A. Terms and conditions in respect of Property Card in Village-inhabited area (Abadi) for residential purposes: Ex-225/2023 - 2 -
+(1) For settlement of house site in Village-inhabited area for residential purpose, an application is to be filed as prescribed in Form-7A. For granting conversion of House Pass into Property Card a pass holder shall comply with the conditions prescribed by the Government from time to time.
+(2) Land to be settled with the holder is for dwelling purpose and the land shall not be utilized for another purposes.
+(3) Conversion of land held under House Pass into Property Card shall be confined to the area recorded under House Pass:
+Provided that in case there is excess or surplus area inside the survey and demarcation of land recorded under House Pass if the pass holder wishes to convert his House Pass into Property Card, the House Pass holder shall have to pay a redemption fee and land revenue for the excess area. The redemption fee shall be determined by the Government whereas land revenue payable shall be calculated from the date of allotment of land into House Pass. The said amount shall be deposited before finalization of the case. The case may be considered subject to a maximum limit as prescribed in sub-rule (2) of rule 12 of these rules. In case of refusal to grant conversion, the same will be refunded within one month.
+(4) For settlement of a house site land held under a House Pass, there must be a house constructed by a House Pass holder within the period of five years from the allotment or the land shall have been properly fenced within the boundaries of the allotted land with durable materials such as heartwood and bamboo, etc. and the land should also be prepared for construction of a house.
+(5) No transfer of the land, either in part or in whole shall be made except in accordance with the provisions of the Act.
+(6) The Card holder shall comply with any order issued by the Government or Officer so authorized for improvement of sanitation and to keep the land free from danger to life and properties such as epidemic disease, fire, etc.
+(7) The land may partly or wholly be acquired by the Government of Mizoram or Officer so authorized for public purposes or for infrastructural development on payment of reasonable compensation.
+(8) Property Card or rights over land shall be cancelled by the Revenue Authority if it is found that the Property Card is obtained in violation of any provisions under section 33 of the Act.
+(9) In the Property Card, the nature of title, annual land revenue and tax payable per year, location, area, site plan, classification of land and such other particulars, if any, should clearly be mentioned. In addition, No Objection Certificate, Non-Encumbrance Certificate and Land Valuation Certificate may also be issued as prescribed in Form-6, 6A and 6B whenever necessary.
+(10) The Competent Authority, on being satisfied that the applicant fully agrees to the terms and conditions prescribed under these rules, and after obtaining his signature on the Property Card as a token thereof, shall issue the said Card as prescribed in Appendix-IIA.
+(11) The Property Card may be changed or altered in accordance with the Act and rules as amended from time to time.” - 3 - Ex-225/2023
+
 ## Provision 4
 
 4. Insertion of new Appendix.-After Appendix – II of the Principal Rules, Appendix – IIA shall be inserted, namely:-APPENDIX – IIA Photo of Card Holder

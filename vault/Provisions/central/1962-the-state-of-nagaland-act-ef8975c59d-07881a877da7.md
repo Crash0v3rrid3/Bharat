@@ -76,10 +76,6 @@ REPRESENTATION IN THE LEGISLATURES The Council of States
 (2) The whole of the State of Nagaland shall form one parliamentary consituency to be called the parliamentary constituency of Nagaland for the purpose of filling the seat allotted to that State in the House of the People.
 (3) For the period referred to in clause (2) of article 371A, section 13D of the Representation of the People Act, 1950 (43 of 1950), shall apply in relation to the parliamentary constituency of Nagaland with the modification that it shall be necessary to prepare and revise separately the electoral roll for that part of the said parliamentary constituency which comprises the Tuensang district and the provisions of Part III of that Act shall apply in relation to the said part as they apply in relation to an assembly constituency.
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-representation-of-the-people-act-91655f05a4-77e9a96b5af5#Provision 13D]]
-
 ## Provision 10
 
 10. Provision as to sitting member.—The sitting member of the House of the People representing, immediately before the appointed day, the Naga Hills-Tuensang Area shall, as from that day, represent the State of Nagaland in that House and shall continue to do so until a person is elected in accordance with law to fill the seat allotted to the parliamentary constituency of Nagaland. The Legislative Assembly
@@ -206,10 +202,6 @@ Explanation.—In this section, the expression “appropriate Government” mean
 ## Provision 29
 
 29. Amendment of Act 37 of 1956.—As from the appointed day, in section 15 of the States Reorganisation Act, 1956, in clause (c), for the words, “and Assam”, the words “Assam and Nagaland” shall be substituted.
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
 
 ## Provision 30
 

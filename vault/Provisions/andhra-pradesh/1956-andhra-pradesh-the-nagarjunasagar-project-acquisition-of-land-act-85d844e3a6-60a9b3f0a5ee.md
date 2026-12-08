@@ -37,7 +37,3 @@ Explanation — In this section, the expressions ‘commencement of this Act’ 
 5. Power to make rules - (1) The Government may, by notification in the Andhra Pradesh Gazette, make rules to carry out the purposes of this Act.
 (2) All rules made under this section shall be laid for not less than fourteen days before the Legislative Assembly, as soon as may be after they are made, and shall be subject to such modifications whether by way of repeal or amendment, as that Assembly may make during the session in which they are so laid. ).
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

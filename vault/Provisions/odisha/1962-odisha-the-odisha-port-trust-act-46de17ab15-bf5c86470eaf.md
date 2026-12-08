@@ -11,6 +11,23 @@ Original: [[Statutes/odisha/1962-odisha-the-odisha-port-trust-act-46de17ab15-bf5
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 77
+
+77. Board not to Iease rates without sanction .- Fines and penalties payable to Board
+79. Payment of balance of Port Fund to Board . Time for payment of rates on goods . Lien of rates
+82. PriGrity of lien of Board over other Iiens and @aims . Preservation of lien for freight after goods are I andd . Retention of such goods until lien is discharged . Discharge of shipowner's lien for freight . Sale of goods after two months if rated or rents arc not paid or lien for . Notice of sale . Notice or sde to owner . Recovery of rat i s and charges by distraint of vwsel.
+91. Grant -ofp or t-clearance after payment of rates . Alternative remedy by suit S E C ~ ~ O N ~
+CHAPTER fX
+94. App ointment of Pilots . Rules and Regulations regarding Pilots . Expenditure on Pilotage
+CHAPTER X
+97. Power. of Government to make rules under the Act . Regulations when to takt effect
+99. Power to frame bye-law6
+100. Bye-Iaws when to have tffcct WI. ~&altiesf or infringemeat of byelaws .. Exhibition of bye-law and scales of rates ahd charps . Cancellation of byelaws 104, Penalty for -being interested in contracts with Board
+105. Penalty for obtaining i11egd gratification . Penalty for refusing or neglecting to appear before an auditor aC
+107. penalty for infringement of section 29, 30 or 32
+108. Penal@ for depositing filth, etc. on the wharves or fore-shore
+109. Penalty for setting up wharves, quays, etc., without permission1 -11 0. Penalty for understating quantity or 'weight of goods or incorrectly des-crib'i them. 11 1. Pendty for evading &ta, etc.
+
 ## Provision 112
 
 112. Recovery of value of damage to property of Board 11 3,. ~ognizdceaoff f- against Act or bye-law 11 4. Saving of power of Customs Collector under exijting Iaw 15.,.—Limitation of proceeding in respect of things done under the Act . Saving of liability of Board for acts of officers or sen&

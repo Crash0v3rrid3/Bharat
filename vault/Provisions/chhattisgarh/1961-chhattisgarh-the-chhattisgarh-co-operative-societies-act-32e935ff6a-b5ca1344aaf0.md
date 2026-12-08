@@ -32,6 +32,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 17
 
 17. rtion of Chapter.—For Chapter X of the Principal Act. the following new chapter shall he suhstituted. Ins X. namely:-"Chapter X Constitution of' Tribunal
+
+## Provision 77
+
 77. Chhattisgarh State Co-operative Tribunal.-( I) The State Government shall, hy notification. constitute a Tribunal called the Chhallisgarh State Co-operative Trihunal to exercise the powers and to discharge the functions conferred or imposed on the Trihunal hy or under this Act and the Chhattisgarh Swayatta Sahkarita Adhiniyam. 1999 (No 2 of 2000).
 (2) The Trihunal shall consist of the Chairman and two other members. ( ) (a) No person shall he qualified to he the Chairman or the Trihunal unless he had heen a Judge of a High Court or has held the oflice of a Distt. Judge for not less than five years ( h) or the other two memhers. one shall he an officer or l:O operative department not below the rank of Additional Registrar and the other shall he non -official closely as sociated with the co-operative movement or an Advocate or a Pleader having: practical experience in the co-opera tive movement for a period of not less than fifteen years;
 Provided that if the State Goverment thinks lit. the Tribunal may consist of a single person.
@@ -51,6 +54,9 @@ Provided -•further that no such ordcr sh al I he varicd, amended or revised un
 (a) proof of facts by affidavits;
 (b) summoning and enforcing the attendance of any person and examining him on oath; ( c) compelling discovery or the production of any document; and
 (d) issuing commissions for the examination of witnesses. ( ) In the case of any such affidavit, any ofticer appqinted by the Tribunal in this behalf may administer oath to the deponent.
+
+## Provision 78
+
 78. Appeals before the Registrar and Tribunal.-( I) Save where it has been otherwise provided, an appeal shall lie from every original order upder this Act or the rules made thereunder:
 (a) If such order is passed by any o11icer subordinate to Registrar other than Additional Registrar or Joint Reg istrar, whether or not the officer passing the order is · invested with the powers of the Registrar. to the Registrar;
 (b) If such order is passed by the Registrar, Additional Registrar or Joint Registrar, to the Tribunal.
@@ -58,10 +64,9 @@ Provided -•further that no such ordcr sh al I he varicd, amended or revised un
 (ii) that the order has failed to determine some material issue of law: or
 (iii) that there has been a substantial error or defect in the pro cedun: as prescribed by this Act which may have produced error or defect in the decision of the case upon merits. (~) Every appeal shall be presented in the prescribed manner to the appellate authority concerned within sixty days from the date on which the order appealed against was communicated to the party affected by the order:
 Provided that in computing the period of limitation under this sub-section the time required for obtaining a copy of the order appealed against shall be excluded. 78-A. Extension of period oflimitation by appellate authority in certain cases. In all cases in which it is provided under this Act that an appeal may be filed against any decision or order within a specified period, the appellate authority may admit an appeal after the expiry of such period if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within such period.
-79. No appeal or review in certain cases.- Notwithstanding anything to the contrary contained in this Act. where with previous sanction in writing or on the requisition of the Reserve Bank of India-
-(i) an order for the winding up of a co-operative bank: or
-(ii) for a scheme of compromise or arrangement or reconstruction or re-organisation or amalgamation: or
-(iii) an order of supersession or suspension of the Board by whatever name called of a Co-operative Bank and the appointment of an of ficer-in-charge therefore, has been made. No appeal or review shall lie or be permissible against that, and such order or the sanction or requisition of the Reserve Bank of India shall not be liable to be called in question where such order, scheme compromise. arrangement. reconstruction, re-organisation or amalgamation is passed or made.
+
+## Provision 80
+
 80. Transfer or withdrawal of cases.- Subject to the provision of section 78, the Registrar. Additional Registrar or Joint Registrar may make over any case or class of cases arising under the provisions of this Act. for decision before him to any officer subordinate to him competent to decide such case or. class of cases or may withdraw any case or class of cases for decisions before any such otlicer and may proceed to deal with such case or class of cases himself or refer the same to any other otlicer subordinate to him and competent to decide such case or class of cases. 80-A. Power of Registrar to call for proceedings of subordinate officers and board of a society and to pass order thereon.- The Registrar may, at any time on his own motion or on the application made by any party, call for and examine the record of any enquiry or the proceedings by any subordinate officer or a decision of board of a society for the purpose of satisfying himself as to the legality or propriety of any decision or order passed and as to the regularity of the proceedings of such officer or board. If in any case, it appears to the Registrar that any decision or order or proceedings so called for should be modified, annulled or reversed, the Registrar, may pass such order thereon as he may deem tit: 80 ( 38) g:,:ih-P,~ m, ~ 13 1:f){cfU 2013
 Provided that no order under this Section shall be made to the prejudice of any party unless such party has had an opportunity of being heard:
 Provided further that the powers conferred on the Registrar under this Section, shall not be delegated to any otlicer below the rank of Joint Registrar. 80-8. Power to make interlocutory orders.- When an application for appeal or review is made to Tribunal, or Registrar under this Act, it may in order to prevent the ends of justice being defeated, make such interlocutory orders pending the decision of the appeal or application, as the case may be, as may appear to it/ him to be just and convenient, or make such orders as may be necessary for the ends of justice, or to prevent the abuse of legal process. 80-C. Stay of execution of orders.-( I) An officer appointed under section 3 who has passed any order or his successor in office may, at any time before the expiry of the period prescribed for appeal 'direct the execution of such order to be stayed for such time as may be required for filing an appeal and obtaining a stay order from the appellate authority.
@@ -100,12 +105,4 @@ Explanation.- ·'major penalty" may be the order of demotion from the present po
 (iii) Any salaried officer punished or removed under clause (i) or (ii) of sub-section (4 ) shal I be deemed to have been punished under the relevant provisions of the service rules of the concerned society; and in case of his compulsory retirement or termination from the services, such officer shall not be eligible to hold any office of any co-operative society:
 Provided that the powers conferred on the Registrar under sub-section (4) of this Section shall not be delegated to any officer below the rank of Joint Registrar:
 Provided further that the vacancy arising out of the removal of such salaried officer under this sub-section shall be filled immediately by the Appointing Authority or the Registrar, as the case may be."
-
-## Provision 9
-
-9. Amendment of Section 58.—In Section 58 of the Principal Act,-
-(i) in sub-section ( ),-
-(a) for the punctuation fu ll stop ".'' the punctuation":" shall be substituted; and
-(b) after the third proviso, the fo llowing shall be added, namely:-"Provided also that in case of Co-operative Bank, if the Reserve Bank so requires; the Registrar shall cause to conduct special audit of the financial accounts of the Co-operative Bank and furnish the report of such audit in such manner and within such time as may be prescribed by the Reserve Bank."
-(ii) after sub-section (7), the following shall be added, namely:-"( ) In case of primary agricultural credit co-operative society, such prudential norms stipulated by the Reserve Bank including nonns for capital to risk weighted assets ratio, shall be prescribed by the Registrar in consultation with National Bank" M.._ak:N'I (3} of ection 58-B of the Principal Act, for the words "State word "Tribunal" hall be sub titut d. by CamScanner
 

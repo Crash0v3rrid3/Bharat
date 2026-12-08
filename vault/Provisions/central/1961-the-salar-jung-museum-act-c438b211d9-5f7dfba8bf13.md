@@ -69,7 +69,3 @@ PART I All the antiques, curios, cabinets, works of art, statues, paintings, fur
 PART II The entire library including books, qatas and manuscripts in all languages whether printed or handwritten on paper or other material, included in the list marked B annexed to the said compromise petition.
 PART III The land admeasuring about 28,390 sq. yds. described and delineated in the plan marked C annexed to the said compromise petition.
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-

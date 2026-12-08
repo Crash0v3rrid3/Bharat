@@ -199,6 +199,9 @@ GROUND FLOOR (A) OFFICE ROOM
 PART IV-B) GUJ. ‘@OVT. GAZ. EX., 510-1088 170411 Side Teapoy. Dressing Table. Puffy Easy Chair. FIRST FLOOR BED ROOM (2) Y Pillow with white cover. X Rajai with white cover. l Side Teapoy. Dressing table. Easy Chair. e Dressing Puffy.
 LOUNGE (FIRST FLOOR) H) GROUND FLOOR. () DRAWING ROOM. b. Sofa two seated. b, Sofa Chair. b. Teapoy. b, Side Teapoy. b. End Teapoy. . Right Angle Teapoy. . Wall Unit. . Woollen Qarpeet. D DD OB B D B O D P 170-12 " GUJ. dOVT. GAZ. BX., 5-10-1988 PART IV-B 1 2 3 () DINNING ROOM 63, Dining Table with formica top 1
 64. Side Board. 1
+
+## Provision 63
+
 63. Dinning Chair. - 10 (K) KITCHEN
 67. Indane gas conntction with Hot Plate and cylinder. O
 68. Wooden stool. (L) GENERAL
@@ -211,6 +214,9 @@ LOUNGE (FIRST FLOOR) H) GROUND FLOOR. () DRAWING ROOM. b. Sofa two seated. b, So
 717. Steel cupboard.
 78. Plastic Backet.
 79. Cane Garden Chair.
+
+## Provision 81
+
 81. ‘C’ type table. 82, Three in one teapoy. 84, Steel Glass. - 1
 86. Tray.:
 87. Wall clock. g

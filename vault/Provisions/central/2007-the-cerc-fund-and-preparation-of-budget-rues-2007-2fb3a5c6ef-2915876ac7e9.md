@@ -11,6 +11,20 @@ Original: [[Statutes/central/2007-the-cerc-fund-and-preparation-of-budget-rues-2
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 4
+
+4. Application of the Fund. - 'lhe Fund shall be applied for meeting -
+(a) of the salary, allowances and other remuneration the Chairpenon, Members, Secretary, Officers and other employees of the Central Comtnission;
+(b) the expenses of the Central Commission in discharge of its functions under section 79 ofthe Act;
+(c) the expenses on objects and for purposes authorised by the Act
+
+## Provision 10
+
+10. Audit of the Accounts. - (l) The accounts of the Central Commission shdl be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him.
+(2) The accounts of the Central Commission as certified by the Comptoller and Auditor-General oflndia or any other person appointed by him in this b,ehalf, together with audit report thereon shall be forwarded annually to the Cental Government by the Central Commission to enable it to place the audit report before each House of Parliament. r-@g(Df qRnsrlrqqi, (q AI\O{E,XURf, - I Revised Estimates of (Curr€nt Yeary Budget Estimeles of(Next Y€ar) Hcad of Actuals Last Budgct Actuals of first 6 months Actuals for the la$ Acrount two Years Allotment (prev 2 years and FY) 6 months (prev rrcrs), I 2 E E Estimate last Total Revised Budgct Estimate Differcnog betwecn months (FY) Estimate Allotmcnt & RE (fJ14) ll l t t3 Differencg between (BE & RE) Reasons for Variatior (12-r l) t l5 Notel: Heads of Account shall be as per list at App€ndix A Note 2: Budgetary provisions shall be explained with deoihd mcmomnda'as listed at Appendix B. er.ilVfnnr-U Final Crant Ststem€nt (Financial year) Hcad of Revised Actuals of Requiremenr Total Final Net, Remarks Account Allotrnent first t 0 lsst Grant SavingV received months months Excess' 5i I 1 Nolc l: Heads ofAccount shall beasperlistar Appendix A. Note 2:. Budgetary provisions shari be exprainei with detaired memoranda as risted at Appendix B. THEGAATIEOF INDLA I EXTRAORDINARY tr--Sra A Dctcilcd Hegds of Accouat (witb descrlptior) under whicb CERC sbrll furtrish b{gct Strtements atrd ErploDatory Memoranda thereto Descripion EI{I Fee end Chrrges ., Charges
+2. 1 Fines I Totrl I
+2. 1 Othcrs (Spcci$) Grsnd Totsl 3, Grrnts
+
 ## Provision 7
 
 7. 6.—Ciifts and l)onations l6 , TI{LGAU-I-TEOF INDLA: PARr il ! I il t- I a c lil lll I tr F'!, -c iI -f tr il u) tr-I t,) .o F.: Laq E l ir a! :.L p. \J. z..J I J I a I t-a I il i-: a. I z F I I c ': - L i, I,l i;! = =< I:E I U a tritG a,, r / l. - "= saoE -a Eo (r.= * q.' a o 8,1.,6 E o ? = ia. -oo t-al (n b -c =:-.E ) o -/ -t tr U C E ! - = o: l I r1 .ri Schedule 2: Add excess of Incomc over Expcnditurc/lrss exccss ofExpenditure ovcr Incomc I,N dI \ Curent Yca - Prcvious Year h d I Capital Reserve s\ As per last Acrount \ Addirion during the year \ ,ess: Deductions during the vear 2. tIl Rcvaluation Reserve As per last Account Addition during the ycar Less: Deductions during the year 3. Special Reserves As per last Account I Addition during the year L€ss: Deductions du year,

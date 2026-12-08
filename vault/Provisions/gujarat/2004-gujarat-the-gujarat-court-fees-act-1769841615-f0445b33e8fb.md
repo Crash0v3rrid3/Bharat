@@ -99,10 +99,6 @@ Provided that where such amount exceeds the value of the land or interest, the a
 (ii) if such appeal is preferred by any other person – one-half of the ad valorem fee leviable on the amount at which the relief is valued in the memorandum of appeal according to the said scale:
 Provided that if such person succeeds in the appeal, he shall be liable to make good the deficit, if any, between the full ad valorem fee payable on the relief awarded in the appeal according to the said scale and the fee already paid by him; and the amount of such deficit shall, without prejudice to any other mode of recovery, be recoverable as an arrear of land revenue.
 
-**Citation candidates**
-
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 173]]
-
 ## Provision 8
 
 8. Inquiry to valuation of suits.—If the Court is of opinion that the subject matter of any suit has been wrongly valued or if an application is made to the Court for the revision of any valuation made, the Court may determine the correct valuation by holding such inquiry as it thinks fit for such purpose, and revise the valuation.

@@ -148,10 +148,6 @@ SECRETARY TO GOVERNMENT 31 APPENDIX – A (See Rule 3) ADMINISTRATION REPORT OF 
 5. Are weights and measures tested in the Panchayat Village, and if so, give details;
 6. Were any bye-laws framed? If so, state their nature; and
 
-**Citation candidates**
-
-- [[Statutes/tamil-nadu/1994-tamil-nadu-the-tamil-nadu-panchayats-act-a87f590d68-a7b51056cec5]]
-
 ## Provision 7
 
 7. General remarks. if any. 37 APPENDIX – B (See Rule 3)

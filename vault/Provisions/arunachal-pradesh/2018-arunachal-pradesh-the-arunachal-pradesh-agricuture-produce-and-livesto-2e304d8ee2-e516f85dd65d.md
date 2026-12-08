@@ -481,7 +481,3 @@ REPEAL AND SAVINGS
 (iv) On issue of direction clause (ii) under sub section section (2), the provisions of Section shall apply as from the date specified in the direction as if the Market Committee stood dissolved on that date.
 128. If any difficulty arises in implementation of any provisions of this Act, the Power to State Government may, as exigency requires, by order not inconsistentwith the remove provisions of this Act, do anything which appears to it to be necessary or expedient difficulty. for the purpose of removing the difficulty. G.S. Meena, IAS Commissioner to the Government of Arunachal Pradesh, Itanagar.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

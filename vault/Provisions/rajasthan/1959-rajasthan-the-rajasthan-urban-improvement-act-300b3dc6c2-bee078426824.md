@@ -51,10 +51,6 @@ WHEREAS it is expedient to make provision for the improvement and expansion of U
 
 13. Interpretation of Flexibility.—"The law, howsoever rigid it may be, has to be interpreted in a flexible manner so as to see that the rule of law is not abrogated and merely on technical grounds a party is not deprived of being heard as regards the merits of the case.—Balu Ram vs. Ariun Lai, AIR 1978 All 243 (SJ).
 
-## Provision 14
-
-14. Interpretation of Judgments.—^Judgments of Courts are not to be construed as statutes. To interpret words, phrases and'provisions of a statute, it may become necessary for Judges to embark into lengthy discussions but the discussion is meant to explain and not to define. Judges interpret statutes they do not interpret judgment. They interpret words of statues; their words are not to be interpreted as statutes.—Amar Nath vs. State of Punjab, AIR 1985 SC 218 at p. 227 = 1985 (1) s ec 345.
-
 ## Provision 15
 
 15. Value of History in interpretation—^Tlie interpreter of the statute must take note of the well known historical facts. In conventional language the interpreter must put himself in the arm chair of those who were passing the Act i.e. the Member of the Parliament. It is the collective will of the Parliament with which the Supreme Court is concerned.—Dowack System Pvt. Ltd.(M/s.) vs. Union of India, AIR 1988 SC 782 at p. 797 = 1988 (2) UJ 54 (SC) = 1988 (2) SCC 299 = 1988

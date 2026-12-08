@@ -121,10 +121,6 @@ Provided that in respect of sinking a well for the purpose of irrigation or drin
 (3) The Authority within forty five days of receipt of an application under sub-section (2), may, on the advice of the Technical Officer, for reasons to be recorded in writing, grant permission for the sinking of a well for irrigation or drinking water purpose, if it is satisfied that such sinking shall not adversely affect the public drinking water source or refuse to grant permission if such sinking affects such source adversely.
 (4) Every permission granted under sub-section (3) shall be subject to the condition that the authority may for the reasons to be recorded in writing, by order, prohibit, restrict or regulate from time to time the extraction of water from such well if in its opinion it is necessary so to do in the public interest and also such other conditions and restrictions as may be prescribed.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1998-telangana-the-telangana-electricity-reform-act-bab5817ae7-8ff21558badc#Provision 13]]
-
 ## Provision 11
 
 11. Over Exploited areas.—(1) The Authority may on the advice of the technical expert, declare a particular ground water basin as over exploited for a period of not more than six months which, after review, may be extended for a further period of not more than six months at a time.

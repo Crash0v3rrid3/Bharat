@@ -171,10 +171,6 @@ CHAPTER III Powers and duties of Gram Panchayat.
 (m) the constitution and administration of the Nyaya Panchayat established under this Act; and
 (n) the performance of such functions as may be transferred to it under section 31 of the Cattle-trespass Act, 1871.(cid:9) 276 XLI of 1973. (Part IL—Gram Panchayat.—Chapter /IL—Powers and duties of Gram Panchayat.—Sections 20, 21.)
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 31]]
-
 ## Provision 20
 
 20. Other duties of Gram Panchayat.—(1) A Gram Panchayat shall also perform such other functions as the State Government may assign to it in respect of—
@@ -652,10 +648,6 @@ Provided that the Nyaya Panchayat, if it thinks fit so to do, may dispense with 
 (2) The parties to suits triable by a Nyaya Panchayat may appear by agent.
 Explanation.—"agent" in sub-sections (1) and (2), means a person who is authorised in writing to appear and plead for either party.
 (3) Notwithstanding anything contained in sub-section (1) or sub-section (2), no person whose name is included in a list of touts farmed and published by Sub-divisional Magistrate under section 80A of the Registration Act, 1908, shall be permitted to appear as an agent 16 of. of a party before a Nyaya Panchayat.
-
-**Citation candidates**
-
-- [[Provisions/central/1908-the-registration-act-d2a486aec8-cd9461e461ac#Provision 80A]]
 
 ## Provision 84
 

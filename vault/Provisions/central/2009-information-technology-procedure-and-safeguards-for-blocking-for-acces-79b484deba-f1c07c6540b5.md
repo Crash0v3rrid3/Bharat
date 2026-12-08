@@ -27,10 +27,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (lii) any agency of the Central Government, as may be notified in the Official Gazette. by the Central Government;
 (h) "requesr means the request for btocfertg of access by the public any information generated. transmitted, received, stored or hosted m any computer resource; (*> 'Review Committee' means the Review Committee constituted under rule 419A of Indian Telegraph Rules. 1951 3- Designated Officer.— The Central Government shall designate by notification in Ofloal Gazette, an offcer of the Central Government not below the rank of a *oint Secretary, as the *Oes*gnated Office^. 'or the purpose of issuing direction for blocking for access by the puWic any information generated. transmitted, recerved. stored or hosted in any computer resource under sub-section (2) of section 69A of the Act.
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 69A]]
-
 ## Provision 4
 
 4. Nodal officer of organisation.— Every organisation for the purpose of these rules, shall designate one of its officer as the Nodal Officer and shall intimate the same to the Central Government in the Department of Infornwtion Technology under the Ministry of Communications and Information Technology. Government of India and also publish the name of the said Nodal Officer on their web&lc 5 Direction by Designated Officer.— The Designated Officer may. on receipt of any request from the Nodal Officer of an organisation or a competent court, by order oVect any Agency of the Government or intermediary to bfock for access by the public any information or part thereof generated, transmitted recerved. stored or hosted in any computer resource for any of the reasons specified in sub-section (t) of section 69A of the Act 6 Forwarding of request by organisation.— (1) Any person may send their complaint to the Nodal Officer of the concerned organisation for blocking of access by the puWic any information generated. transmitted, recerved. stored or hosted in any computer resource:

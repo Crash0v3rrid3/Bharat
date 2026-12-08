@@ -26,10 +26,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (e) "section" means section of the Act;
 (f) all other words and expressions used in these rules but not defined and defined in the Act shall have the meanings respectively assigned to them in the Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
-
 ## Provision 3
 
 3. Inquiry by adjudicating officer.—For the purposes specified in sub-section (1) of section 105 C and in these rules, the adjudicating officer shall hold inquiry under these rules in the manner specified in rule 4.

@@ -80,11 +80,6 @@ Provided that, where any such Act, Regulation, Ordinance, notification, order, s
 (50) expressions referring to "writing" shall be construed as including references to printing, lithography, photography and other modes of representing or reproducing words or figures in a visible form on any substance; and
 (51) "year" shall mean a year reckoned according to the British calendar;
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-- [[Statutes/central/1960-the-bombay-reorganisation-act-1f07f6d229-6a721b3872c5]]
-
 ## Provision 4
 
 4. Application of certain of the foregoing definitions to previous Bombay Act.—The definitions in section 3 of the following words-that is to say, "abet", "affidavit", Bombay area of the State of Gujarat, * * *, "chapter", * * *, "Collector", "Commissioner", "good faith", * * *, * * *, * * * * *, Kutch area of the State of Bombay, "immoveable property", "imprisonment", "Magistrate", "month", "moveable property", "oath", "Part", "person", pre-Re-organisation State of Bombay, Saurashtra area of the *State of Bombay, * * * "Schedule", "section", *State of Bombay, State of Gujarat, "swear", transferred territories, "vessel", * * * * * * * *, "writing", and "year", apply also, unless there is anything repugnant in the subject or context, to all Bombay Acts made before the commencement of this Act. General Rules of Construction.

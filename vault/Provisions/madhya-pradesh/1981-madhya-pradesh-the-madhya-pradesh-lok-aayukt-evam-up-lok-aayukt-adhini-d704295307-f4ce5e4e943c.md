@@ -45,10 +45,6 @@ Explanation:– For the purpose of this sub-clause “ family” means husband, 
 (ii) in the case of any other public servant. – Such authority, as may be prescribed;
 (iii) “Secretary” means the Chief Secretary, a Principal Secretary, an Additional Chief Secretary and a Secretary to Government of Madhya Pradesh and includes an Additional Secretary and a Special Secretary.
 
-**Citation candidates**
-
-- [[Statutes/madhya-pradesh/1960-madhya-pradesh-the-madhya-pradesh-co-operative-societies-act-0d83618398-55e9e23c676f]]
-
 ## Provision 3
 
 3. Appointment of Lokayukt and Up-Lokayukt. – (1) For the purpose of conducting investigations in accordance with the provisions of this Act, the Governor shall, by warrant under his hand and seal, appoint a person to be known as the Lokayukt and one or more persons to be known as Up-Lokayukt. Provided that –
@@ -189,8 +185,4 @@ Provided that the Lokayukt or Up-Lokayukt, as the case may be, may, if he consid
 (1) That I am the complainant in this case,
 (2) That the statements of this complaint petition have been read by / read over to me and understood / heard by me and that they are true to the best of my knowledge and belief,
 (3) That the fact stated by me in paras …. to …. are true to the best of my knowledge and facts stated in paras …..to ….. are true to my belief and derived from the information given to me by Shri ………/ document which, I believe to be true. Date ……….. …………………………………………….. Signature or thumb mark of the deponent. Identification I,……………. identify the signature / thumb mark of Shri ……… who has signed / has given thumb mark on this affidavit in my presence. …………………… Signature and address of the identifier with date Affidavit sworn before me ………………. Designation of the authority before whom affidavit is sworn. Date …….. Palce …….
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

@@ -45,10 +45,7 @@ THE NATIONAL HUMAN RIGHTS COMMISSION
 
 **Citation candidates**
 
-- [[Provisions/central/1990-the-national-commission-for-women-act-d33ca7dc67-85ec509a659f#Provision 3]]
-- [[Provisions/central/1992-the-national-commission-for-minorities-act-4c049b4ce4-06e42e55f5ec#Provision 3]]
-- [[Provisions/central/2006-the-commissions-for-protection-of-child-rights-act-f05126f052-f86f86ae11ae#Provision 3]]
-- [[Provisions/central/2016-the-rights-of-persons-with-disabilities-act-54cbc6f40b-a04d69af8a26#Provision 74]]
+- [[Additional Documents/act/central/e417df7b68cefb3b-14cc70176578]]
 
 ## Provision 3
 

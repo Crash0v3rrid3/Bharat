@@ -17,10 +17,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 MINIOSF TDERFEYNC E
 NOTIFICATION New Delhi, the 18th May, 2009 S.R.O. 07(E).—In exercise of the powers conferred by Section 10 read with clause (c) of sub-section (2) of Section 41 of the Armed Forces Tribunal Act, 2007 (55 of 2007), the Central Government hereby makes the following Rules, namely:—.
 
-**Citation candidates**
-
-- [[Provisions/central/2007-the-armed-forces-tribunal-act-ad49da3c4f-439b6e3e2702#Provision 41]]
-
 ## Provision 1
 
 1. Short title and commencement. — (1) These Rules may be called the Anned Forces Tribunal (Salaries, Allowances and Conditions of Service of Chairperson and Members) Rules, 2009.,

@@ -276,6 +276,7 @@
 - [[Provisions/jammu-and-kashmir/2011-jammu-and-kashmir-the-jammu-and-kashmir-opium-smoking-act-733301208c-7eacaa7ab693|The JAMMU AND KASHMIR OPIUM SMOKING ACT, 2011 (1954 A. D.). (Act No. XXXVII of 2011)]]
 - [[Provisions/jammu-and-kashmir/2011-jammu-and-kashmir-the-jammu-and-kashmir-pharmacy-act-2d8e151fbc-ff27dada1d3a|The JAMMU AND KASHMIR PHARMACY ACT, 2011]]
 - [[Provisions/jammu-and-kashmir/2011-jammu-and-kashmir-the-jammu-and-kashmir-prohibition-of-ragging-act-da8370259b-4a5a8b36e32d|The JAMMU AND KASHMIR PROHIBITION OF RAGGING ACT, 2011]]
+- [[Provisions/jammu-and-kashmir/2011-jammu-and-kashmir-the-jammu-and-kashmir-public-services-guarantee-act-33f49befc3-13533593022e|The JAMMU AND KASHMIR PUBLIC SERVICES GUARANTEE ACT, 2011.]]
 - [[Provisions/jammu-and-kashmir/2011-jammu-and-kashmir-the-jammu-and-kashmir-state-vigilance-commission-act-a7aa7b2895-970b71d42ef9|The JAMMU AND KASHMIR STATE VIGILANCE COMMISSION ACT, 2011. (Act No. I of 2011)]]
 - [[Provisions/jammu-and-kashmir/2011-jammu-and-kashmir-the-transfer-of-land-validating-act-svt-ba2a4fffb3-1e3ca44bcc78|The TRANSFER OF LAND (VALIDATING) ACT, SVT. 2011 (1954 A. D.) (Act No. XXVI of Svt. 2011) (Jammu and Kashmir)]]
 - [[Provisions/jammu-and-kashmir/2012-jammu-and-kashmir-the-jammu-and-kashmir-nursing-council-act-bc86aaa936-a0c249b523bb|The JAMMU AND KASHMIR NURSING COUNCIL Act, 2012 (Act No. IV of 2012)]]

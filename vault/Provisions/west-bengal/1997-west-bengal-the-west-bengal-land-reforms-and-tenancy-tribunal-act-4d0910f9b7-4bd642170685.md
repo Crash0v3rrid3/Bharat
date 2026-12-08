@@ -121,7 +121,6 @@ Provided that any interim order granted in a matter, proceeding or case by the H
 **Citation candidates**
 
 - [[Provisions/west-bengal/1997-west-bengal-the-west-bengal-land-reforms-and-tenancy-tribunal-act-4d0910f9b7-4bd642170685#Provision 6]]
-- [[Statutes/west-bengal/1954-west-bengal-the-west-bengal-estates-acquisition-act-cdb84b9db0-7e12dd0fa76e]]
 
 ## Provision 10
 

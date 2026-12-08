@@ -28,11 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 REGISTRATION ESTABLISHMENT
 
-**Citation candidates**
-
-- [[Provisions/central/2016-the-aadhaar-targeted-delivery-of-financial-and-other-subsidies-benefit-d2e6685637-b6069ab85b88#Provision 2]]
-- [[Provisions/central/2016-the-juvenile-justice-care-and-protection-of-children-act-e43029838b-0986652aafc0#Provision 2]]
-
 ## Provision 3
 
 3. Registrar General of India.—(1) The Central Government may, by notification in the Official Gazette, appoint a person to be known as the Registrar General of India, India.
@@ -83,10 +78,6 @@ Explanation.—For the purposes of this sub-section, the expressions, —
 CHAPTER III
 REGISTRATION OF BIRTHS AND DEATHS
 
-**Citation candidates**
-
-- [[Provisions/central/2005-the-disaster-management-act-07072d654b-6b9f86d556e6#Provision 2]]
-
 ## Provision 8
 
 8. Persons required to register births and deaths.—(1) It shall be the duty of the persons specified below to give or cause to be given, either orally or in writing with signature, according to the best of their knowledge and belief, within such time as may be prescribed, information to the Registrar of the several particulars including the Aadhaar number of parents and the informant, if available, in case of birth, required to be entered in the forms prescribed by the State Government under sub-section (1) of section 16,—
@@ -107,11 +98,6 @@ Explanation.—For the purposes of this clause, the expressions “surrogacy” 
 Provided that any person who finds such child or dead body, or in whose charge such child or dead body may be placed, shall notify such fact to the headman or officer aforesaid;
 (f) in any other place, such person as may be prescribed.
 (2) Notwithstanding anything contained in sub-section (1), the State Government, having regard to the conditions obtaining in a registration division, may by order require that for such period as may be specified in the order, any person specified by the State Government by designation in this behalf, shall give or cause to be given information regarding births and deaths in a house referred to in clause (a) of sub-section (1) instead of the persons specified in that clause.
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-juvenile-justice-care-and-protection-of-children-act-e43029838b-0986652aafc0#Provision 2]]
-- [[Provisions/central/2021-the-surrogacy-regulation-act-f5a12df062-3f43ad5af09d#Provision 2]]
 
 ## Provision 9
 
@@ -175,10 +161,6 @@ Provided that no certificate relating to any death, issued to any person, shall 
 (f) issuance of a passport;
 (g) issuance of an Aadhaar number; and
 (h) any other purpose as may be determined by the Central Government.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 76]]
 
 ## Provision 18
 

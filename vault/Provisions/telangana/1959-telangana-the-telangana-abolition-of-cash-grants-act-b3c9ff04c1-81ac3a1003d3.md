@@ -33,10 +33,6 @@ Provided that the payment of cash grant mentioned in this sub-section shall be m
 (3) For the removal of doubts, it is hereby declared that the provisions of section 5 of the Telangana Atiyat Enquiries Act, 1952 shall apply to the cash grants continued by this Act as they apply to Atiyat grants under that Act.
 (4) The Government may, by notification in the Telangana Gazette, alter, add to or cancel the entries in the Schedule.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1952-telangana-the-telangana-atiyat-enquiries-act-204a128931-0850caa515d3#Provision 5]]
-
 ## Provision 4
 
 4. Abolition of certain Cash Grants and payment of compensation therefor.—(1) Notwithstanding anything contained in any law, custom, usage, sanad or decree or order of a court or other authority and subject to the provisions of sub-section (2) all cash grants specified in Part A of the Schedule which were payable or enforceable during the year commencing on the 1st April 1952 or any subsequent financial year, and all cash grants specified in Part B and Part C of the Schedule which were payable or enforceable during the year commencing on the 1st day of July 1954 or any subsequent financial year, shall be discontinued and cease to have effect-

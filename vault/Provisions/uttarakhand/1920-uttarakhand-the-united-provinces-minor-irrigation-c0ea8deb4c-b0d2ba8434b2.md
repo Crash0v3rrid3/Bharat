@@ -117,9 +117,3 @@ MISCELLANEOUS Vesting or 45. Every work shall be deemed to be vested in the pers
 (3) In making any rule under this section the State Government may declare that a breach of such rule is punishable under this Act.
 (4) All rules made under this section shall be published in the official Gazette, and, on such publication, shall have effect as if enacted in this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1873-the-northern-india-canal-and-drainage-act-89dea259b8-9c0cd48fa27b#Provision 5]]
-- [[Provisions/central/1873-the-northern-india-canal-and-drainage-act-89dea259b8-9c0cd48fa27b#Provision 6]]
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-

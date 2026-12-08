@@ -268,7 +268,3 @@ Provided further that any lawful transferee of the title to such land or buildin
 (b) All notifications issued under this Act shall, unless they are expressed to come into force on a particular day, come into force on the day on which they are published.
 (5) Every rule made or notification issued under this Act, shall, as soon as possible after it is made or issued, be placed on the table of both Houses of the Legislature and if, before the expiry of the session in which if is so place or the next session, both Houses agree in making any modification i» any Such rule or notification or both Houses agree that the rule or notification should not be made or issued, the rule or notification shall thereafter have effect only in such modified form or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or notification. Act to 61. The provisions of this Act shall have effect notwithstanding override anything inconsistent therewith contained in any other law custom, usage or contract. Tamil Nadu 62. For the removal of doubts it is hereby declared that with Act of effect on and from the appointed day the Tamil Nadu Private Forests (Assumption of Management) Act, 1961. shall cease to apply to forests which have vested in the Government under Section 3.
 
-**Citation candidates**
-
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 12]]
-

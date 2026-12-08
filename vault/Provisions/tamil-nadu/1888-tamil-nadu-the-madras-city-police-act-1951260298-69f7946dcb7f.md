@@ -11,6 +11,17 @@ Original: [[Statutes/tamil-nadu/1888-tamil-nadu-the-madras-city-police-act-19512
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 4
+
+4. After section 34 of the principal Act, the follow- Insextionof new ing section shall be inserted, namely:- section -A m 34-A. Penalty for selling tickets for admission " to any place of entertainment in certain circumstances.-( ) Whoever sells or attempts to sell except under the authority of, and at the place provided for and at the price fixed in this behalf by, the proprietor of any entertain-ment, any ticket for admission to any place of such enter-tainment, shall be liable on conviction to fine not exceeding one hundred rupees, or to imprisonment not exceeding three months, or to both.
+(2) Any police officer, not below the rank of a head constable, may arrest, without warrant, any person who, in his view, commits any offence punishable under sub-section (1) or seize any ticket in respect of which he is satisfied that any such offence has been committed.
+(3) A Judicial Magistrate trying an offence punishable under sub-section (I), may, without prejudice to any other punishment that may be imposed under sub-section (I), direct the forfeiture of any ticket seized under sub-section
+(2).
+Explanation.-In this section, " proprietor in relation " to an entertainment includes any person, responsible for the conduct and management of such entertainment.".
+5. In section 40-A of the principal Act,-
+(1) in sub-section (I), in the proviso, for the words Tam Nadu Ac and letters "Fort St. George Gazette ", the words " Tamil Of. Nadu Government Gazette " shall be substituted;
+(2) in sub-section (2), for the words and letters Fort St. " George Gazette ", the words Tamil Nadzl Government " Gazette " shall be substituted. 430 Madras CitY Police:T.N. Act 17
+
 ## Provision 6
 
 6. Amendment o sectlon 41, Tamil Nadu 111 of 1888.—In section 41 of the principal Act,--
@@ -56,7 +67,4 @@ An Act further to amend the Madras City Police Act, 1888. In exercise of the pow
 (7) in section 71,-- (a) before clause (i), 'the folloiving proviso ahall ' ' be inserted, namely:-+ ' "~tbvided t h t a a r s o n convicted for an offence r. = under clause (xvi) shall. also be liable to pay by. way of: -: - *--, .A-compensation to the owner or. occupier such amount not e x ~ d i n fgiv e hundred rupees as the court may,, by order, direct which may, in tKe opinion of the court -ber easonalily incurred by suclrowner or,occupier in erasing and colour-wasMng the'portion of the public place or any building, + other monunpept, statue, ehigy,, post, wall, fence, tree or erection* therein which has been defaced, disfigured,.., written upon or otherwise marked."; . - s.r., . _'.. J. '.
 (b) in clause (xvi), for the word "whoever", the.I,.I worgs:"whoever whether by himself or by any other per-son on his Behalf" shall be substituted. .I -. ? m u m. ',') TW 433 '3j 6~~ ig slk,. THE TAMIL NADU PAYMENT OF S A L ~ E (AMENDh.IENT)*A CT, 198 1, _ ,,,.,,,' Received the as$& of the Governor on the 6th June 1981,
 An Act further !o omend the Tumil Nadu Payment of W@# Act, 1951. Bait enacted by the Legislature of the ~ t a i oef Tamil N~JU is-the Thirty"~eeond-Y ear of the h p u W: d k qdia as follows:-, ' <. *
-1. (1) ~ h i $; ~mcayt be,calledt he Tamil N ~ d Wp ymegt o. f Sdatles (Amendment) A@, t38L,..-.. be
-(2) (i) Clause (1) of eection 2 shall deemed to L~( come into force on the 1st May 1981.
-(ii) Clause (3) of section 2 shall be deems to have come into force on the 1st July
 

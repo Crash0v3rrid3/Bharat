@@ -57,6 +57,9 @@ Provided that if the occupier refuses to disclose the correct amount of the rent
 (7) For every distraint and attachment made in accordance with the foregoing provisions a fee of such amount not exceeding two and a half percent of the amount of the tax due as shall in each case be fixed by the board, shall be charged, and the said fee shall be included in the costs of recovery. Recovery from a person about to leave Delhi 90.
 (1) If the Board has reasons to believe that any person from whom any sum is due or is about to become due is about to move from Delhi, he may direct the immediate payment by such person, of the sum of due or about to become due, and cause a notice of demand for the same to be served on such person.
 (2) If, on the service of such notice, such person does to forthwith pay the sum so due or about to become due, the amount shall be livable but distress or attachment and sale in the manner herein before provided, and the leviable by distress of attachment and sale may be issued and executed without any delay. Offences and Penalties
+
+## Provision 91
+
 91. Save as otherwise provided in this Act whoever. -a. Contravenes any provision of any of the sub sections or sections of this Act mentioned in the column 1 of the table in the fourth schedule; or b. Fails to comply with any order or direction lawfully given to him or requisition lawfully made upon him under any of the said section, sub-sections, clauses, provisions or other provisions, shall be punishable. I. With fine which may extend to the amount, or with imprisonment for a term which may extend to the period, specified in that behalf in column 3 of the said table or with both; and II. In the case of a continuing contravention or failure, with an additional fine which may extend to the amount specified in column 4 of the table for every day during which such contravention or failure continues after conviction for the first such contravention or failure. Prosecutions
 92. No court shall proceed to the trial of any offence except on the complaint of or upon information received from the Chief Executive Officer or any other officer authorized by the Board by a general or special order in this behalf. Compounding of offences 93.
 (1) The Board may, either before or after institution of the proceedings, compund any offence under this Act:
@@ -76,8 +79,4 @@ Provided that no offence shall be compounded unless the offender has paid all du
 (c) 5000 500 (Industrial)
 (3) For unauthorized 1000 -connection with sewer Drain Section 81 Non-removal of unauthorized 2000 100 Sub-Section (1) encroachments over Board’s water line/ sewer line/ drainage works Section 84 Obstruction of services 1000 100 provided by Board Section 101 Connection with water works 2000 100 or drains without written permission Section 107 Obstruction of molestation in 5000 100 execution of works This bill has been passed on 1st January 1998, Legislative assembly of the national Capital Territory of Delhi. SD/-(Charti Lal Goyal)
 SECRETARY Legislative assembly of the national Capital National Capital Territory of Delhi Dated: 12 – 01 – 2001 Reserve the Bill for the consideration of the Corporation Secretary Legislative Assembly of the National Capital Territory of Delhi Sd/ -K. R. Narayanan President of India
-
-**Citation candidates**
-
-- [[Provisions/central/1989-the-railways-act-80c2cc6195-aff8e3efa36c#Provision 12]]
 

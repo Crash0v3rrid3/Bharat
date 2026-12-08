@@ -11,6 +11,18 @@ Original: [[Statutes/central/2013-prasar-bharati-broadcasting-corporation-of-ind
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. ~ ~ ~ ~.-( i ) ~ fqf.1qiff Cfi1m~1T11 m '1T«fi (~ "'SmT{Uf f.rrrq) C1Cfl4lfoll1 't oq(ff ~I 2013 I
+2. ~ ~,.q. ~ 3fn" b.q. ~ aa•tiwt-~ "tR; <fit mszn, ~ -q h 3fR ~ -q <n ~d1Lfl Cf 6Tm ~ ~ ~PM41' <ITT ~ ~ct~ 2 ~ 4 i¥ fctP1Rte f I GI/ (I) '° Mt ~ ~ <D i I i ~ i ~ ~ §: 1 I~ ~ '1' i ~ ~ j! i ~N; ~ '. if. ll·i~i"i 1 I j. .4 i r! ~ Ii!~, t & ~I· I ~ ~1 ~i >II; -#' i U I t rs: w ~ 1; . t ~ 1~ ~ ~ "'4f w-~~ < ¥ ~ ~ ~ ~ ~ I i ti ~ i ii ~ 7j i i I l 1 ! i t df! 1i ~ ~~ ~ ! ~ ~ ~ ~ ~ i ~ 11 ~i ~ l J I i Jj & ~ i i ~'1' J I i1f ~r ~ ~ 1 I g ~ 1i ' ' l ~ '~ ' & i ~~ ~ ~ g I j i ~ ~ ~ .l i ~ ~ \ ~ i .1 1 ~ i 1 ! I ~ I i ~ 1 i I if i t r-~I i & 1 ~ m ~ ~ ~ THE
+GAZETTE OF INDIA : EXTRAORDINARY PART SEC. ~ ~ I& ~ .§ ~ ~ ~ ~~~J ~ ~ ~ ~ ~ ~ ~~ I I & ~~~~i ~~tt~ ~ ~ " ,~ ' ~ ~ ~ ·~ I!~ I ~ I% .I C ~ 'WT -~ 0 N LO N V 0,p-.IV> •o I I ~ I I i ~ '.! m I i ~, .c ~i-ff THE
+GAZEITE OF INDIA PART ) I ~ w.; w w J ~ ~ E ~ ! ¥ ~~ ~& ~ I iH¥g: ! 1Jlil~ ~1~4&~~ 1 ¥ I~¥ ~ I ~ ;:it ~fl . J Ii~ !i:i~: ~lti¥ I f -~ ~ ! I ~ ~ I ~ -~ I 1 ' 1 ~~~ ~ ~ -=-~I I ~ ~ ~ ~ ~ ~ ¥ ~~ Ii~~ & ~~~ & ii~ N~fi ~ ~~ if jl~ ~i1lilitt1illll1i-l.I ~lji~~lit~!~1I ~-~ ~~ iJ~~N~~1 t1i:;tt~i~:1~& ~11!11~ I ' ~ ~ ~ ~ ~ -~ ~ I ~ !' ~ ~ I i~~i~ ~ ' I ~ ~)I I ~ (~. W<J) <U.~.~· ~. ~ (~
+PRASAR BHARATJ (BROADCASTING CORPORATION OF INDIA)
+NOTIFICATION No. N-101312013-PPC.- ·in exercise of the powers conferred by section 9 and sub-section (5) of section 11 read with clause
+(d) of sub-section (2) of section 33 of the Prasar Bharati (Broadcasting Corporation of India) Act, 1990 (25 of 1990) and in supersession of the Prasar Bharati (Broadcasting Corporation of India) (Junior Engineering Posts) Service Regulations, 2002, in so far as it relates to the post of Technician, except as respects things done or omitted to be done before such supersession, the Prasar Bharati (Broadcasting Corporation of India), with the prior approval of the Central Government, hereby makes the following regulations, namely:-
+1. Short title and commencement - (1) These regulations may be called the Prasar Bharati (Broadcasting Corporation of India) (Technician) Recruitment Regulations, 2013. \~
+(2) They shall come into force on the date of their publication in the Of1icial Gazette.
+
 ## Provision 2
 
 2. Number of posts, Pay Band and Grade Pay or Pay Scale - The number of said post, its pay band and grade pay or pay scale shall be as specified in columns 2 to 4 of the Schedule annexed to these regulations. 3.,....,.,., ~ I f ~.—Method of recruitment, age limit, qualifications, etc. - The method of recruitment, age limit.. qualifications and other matters relating to the said post shall be as specified in columns 5 to 12 of-the said Schedule. '

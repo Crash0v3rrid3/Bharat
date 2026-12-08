@@ -188,6 +188,9 @@ Provided the organisation to which he is deputed or the employee pays the pensio
 Provided that this concession shall not be admissible to an employee unless his actual qualifying service at the time he quits the service in the Bank is not less than ten years;
 Provided further that this concession shall be admissible if the recruitment rules in respect of the said service or post contain specific provision that the service or post is one, which carries benefit of this regulation;
 Provided also that the recruitment rules in respect of any service or post, which carries the benefit of this regulation, shall be made with the approval of the Central Government.
+
+## Provision 27
+
 27. Counting of service rendered on permanent part-time basis.-
 (1) In case of an employee who was employed on scale wages and on a permanent part-time basis in the service of Bank and was contributing to the Provident Fund, such service rendered by him on a permanent pat-time basis from the date he became a member of the Provident Fund shall be counted as qualifying service.
 (2) For the purpose of calculating the amount of pension in respect of a part-time employee who was/is initially recruited on a lower scale wage and later fitted on higher scale wages including full scale wages, the length of qualifying service shall be determined in accordance with Appendix IV.
@@ -247,10 +250,6 @@ Explanation: - For the purpose of this sub-regulation "allowance" means allowanc
 (b) Notwithstanding anything contained in these regulations, the amount of invalid pension shall not be less than the ordinary rate of family pension which would have been payable to his family in the event of his death while in service.
 (7) The amount of pension finally determined under these regulations shall be expressed in whole rupee and where the pension contains a fraction of a rupee, it shall be rounded off to the next higher rupee.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-
 ## Provision 36
 
 36. Minimum Pension – The amount of minimum pension shall be.-
@@ -265,6 +264,9 @@ Provided that on and from 1st day of May 2005 the provisions of this clause shal
 37. Dearness Relief.
 (1) Dearness relief shall be granted on basic pension or family pension or invalid pension or on compassionate allowance in accordance with the rates specified in Appendix II.
 (2) Dearness relief shall be allowed on full basic pension even after commutation.
+
+## Provision 38
+
 38. Determination of the period of ten months for average emoluments. -
 (1) The period of the preceding ten months for the purpose of average emoluments shall be reckoned from the date of retirement.
 (2) In the case of voluntary retirement or premature retirement, the period of the preceding ten months for the purpose of average emoluments shall be reckoned from the date on which the employee voluntarily retires or is premature retired by the Bank.
@@ -385,12 +387,21 @@ Provided that the employee governed by sub-regulation
 (g) in respect of whom invalid pension under regulation 30 or compassionate allowance under regulation 31 or compulsory retirement pension under regulation 33 is admissible, commutation shall become absolute on the date of the medical certificate given by a medical officer approved by the Bank.
 CHAPTER IX
 GENERAL CONDITIONS
+
+## Provision 42
+
 42. Pension subject to future good conduct.-Future good conduct shall be an implied condition of every grant of pension and its continuance under these regulations.
 43. Withholding or withdrawal of pension.
 (1) The Competent Authority may, be order in writing, withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, if the pensioner is convicted of a serious crime or criminal breach of trust or forgery or acting fraudulently or is found guilty of grave misconduct:
 Provided that where part of pension is withheld or withdrawn, the amount of such pension shall not be reduced below the minimum pension per mensem payable under these regulations.
 (2) An appeal against an order under sub-regulation (1) shall be to an authority higher than the authority passing the order appealed against and such higher authority shall pass such order on the appeal as he deems fit.
+
+## Provision 44
+
 44. Conviction by Court.-Where a pensioner is convicted of a serious crime by Court of Law, action under regulation 43 shall be taken in the light of the judgement of the court relating to such conviction.
+
+## Provision 45
+
 45. Pensioner guilty of grave misconduct.-In case not falling under regulation 44, if the Competent Authority considers that the pensioner is prima facie guilty of grave misconduct, it shall, before passing an order under regulation 43, follow the procedure specified in United Bank of India Officer Employees‟ (Discipline & Appeal) Regulations, 1976 in Settlement, as the case may be.
 46. Provisional Pension.
 (1) An employee who has retired on attaining the age of superannuation or otherwise and against whom any departmental or judicial proceedings are instituted or where departmental proceedings are continued, a provisional pension, equal to the maximum pension which would have been admissible to him, would be allowed subject to adjustment against final retirement benefits sanctioned to him, upon conclusion of the proceedings but no recovery shall be made where the pension finally sanctioned in less than the provisional pension or the pension is reduced or withheld etc., either permanently or for a specified period.
@@ -401,7 +412,13 @@ Explanation.- in this chapter,
 (c) the expression "fraudulently" shall have the meaning assigned to it under section 25 of the Indian Penal Code, 1860 (45 of 1860);
 (d) the expression "criminal breach of trust" shall have the meaning assigned to it under section 405 of the Indian Penal Code, 1860 (45 of 1860);
 (e) the expression "forgery" shall have the meaning assigned to it under section 463 of the Indian Penal Code, 1860 (45 of 1860).
+
+## Provision 47
+
 47. Commutation of pension during departmental or judicial proceedings.-An employee against whom departmental or judicial proceedings have been instituted before the date of his retirement or a person against whom such proceedings are instituted after the date of his retirement shall not be eligible to commute a fraction of his provisional pension, or pension, as the case may be, authorise under these regulation during the tendency of such proceedings.
+
+## Provision 48
+
 48. Recovery of Pecuniary loss caused to the Bank.-
 (1) The Competent Authority may withhold or withdraw a pension or a part thereof, whether permanently or for a specified period, and order recovery from pension of the whole or part of any pecuniary loss caused to the bank if in any departmental or judicial proceedings the pensioner is found guilty of grave misconduct or negligence or criminal breach of trust or forgery or for acts done fraudulently during the period of his service:
 Provided that the Board shall be consulted before any final orders are passed:
@@ -572,9 +589,4 @@ Provided that on and from 1st day of May 2005, in respect of employees who retir
 (1) Dearness relief is not payable on additional family pension.
 (2) In case the aggregate of updated basic family pension and updated additional family pension falls short of Rs.375, the pensioner may be paid Rs.375 with dearness relief thereon in which case no updated additional family pension shall be payable. TABLE Pay Range Amount of Family pension
 (2) Below Rs.664 30 per cent of the „Pay‟ shall be the basic family pension plus 30 per cent of allowances which are counted for making contributions to Provident Fund but not for dearness allowance shall be the additional family pension with a minimum of Rs.100 and maximum of Rs.166 Rs.664 and above but below 15 per cent of the „Pay‟ shall be Rs.1992 the basic family pension plus 15 per cent of allowances which are counted for making contributions to Provident Fund but not for dearness allowance, shall be the additional family pension with a minimum of Rs.166 and maximum of Rs.266 Rs.1992 and above 12 per cent of the 'pay' shall be the basic family pension plus 12 per cent of allowances which are counted for making contributions to Provident Fund but not for dearness allowance shall be the additional family pension with a minimum of Rs.266 and maximum of Rs.415
-
-**Citation candidates**
-
-- [[Provisions/central/1923-the-official-secrets-act-812677cd23-bd1c88b6bb4e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 

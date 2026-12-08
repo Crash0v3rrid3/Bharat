@@ -30,11 +30,6 @@ Explanation.- Every branch of a firm, company, corporation or other corporate bo
 (i) " Tribunal" means the Tribunal constituted under section 19 of the Gujarat Value Guj. of Added Tax Act, 2003 and discharging the functions of the Tribunal assigned to it by or under this Act;
 (j) "year" means the financial year.
 
-**Citation candidates**
-
-- [[Provisions/gujarat/1964-gujarat-the-gujarat-municipalities-act-bba3ccf320-4a725f823bf4#Provision 2]]
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 3
 
 3. Levy and charge of.—(1) Subject to the provisions of article 276 of the Constitution and of this Act, there ax. shall be livied and collected a tax on professions, trades, callings and employments by the Designated Authority for the benefit of the Panchayats, Municipalities, Municipal Corporations or as the Case May be the State.
@@ -125,10 +120,6 @@ Provided that in any particular case the appellate authority may dispense with t
 (i) confirm, annul, reduce, enhance, or otherwise modify the assessment or penalty or interest, or
 (ii) set aside the assessment or penalty or interest and direct the authority which made the assessment or imposed the penalty or charged the interest to pass, a fresh order after further inquiry on specified points.
 (5) No order under this section shall be passed without giving the appellant or his representative, and where the appellate authority is the Tribunal, without giving the authority whose order or direction is the subject of the appeal or his representative, a reasonable opportunity of being heard.
-
-**Citation candidates**
-
-- [[Statutes/gujarat/2005-gujarat-the-gujarat-value-added-tax-act-5d1b693652-4ba928096173]]
 
 ## Provision 14
 

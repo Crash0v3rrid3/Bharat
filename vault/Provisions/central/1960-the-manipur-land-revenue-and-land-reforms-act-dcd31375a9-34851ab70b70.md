@@ -1146,7 +1146,3 @@ THE SCHEDULE See Section 170 (1)
 1. The Assam Land and Revenue Regulation, 1886 (Assam Act I of 1886), as extended to the Union Territory of Manipur by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950).
 2. The Bombay Vidardha Region Agricultural Tenants (Protection from Eviction and Amendment of Tenancy Laws) Act, 1957 (Bombay Act IX of 1958), as extended to the Union territory of Manipur by notification under section 2 of the Union Territories (Laws) Act, 1950 (30 of 1950).
 
-**Citation candidates**
-
-- [[Provisions/central/1950-the-union-territories-laws-act-38127a64bd-0f047e4497ee#Provision 2]]
-

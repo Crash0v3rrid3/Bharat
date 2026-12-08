@@ -54,9 +54,7 @@ Explanation – For the purposes of this Act, where an establishment consists of
 
 **Citation candidates**
 
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-- [[Statutes/central/1961-the-motor-transport-workers-act-2ad6c167e6-9ee80dcc345b]]
+- [[Provisions/additional/legislation-act/state-tamil-nadu/528eb360e352c649-154e26a7db01#Provision 2]]
 
 ## Provision 3
 
@@ -78,7 +76,7 @@ Explanation – For the purposes of this Act, where an establishment consists of
 
 **Citation candidates**
 
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 9]]
+- [[Provisions/additional/legislation/state-tamil-nadu/b828ffd24ef277ff-429c1eb052eb#Provision 36]]
 
 ## Provision 4
 
@@ -129,7 +127,13 @@ Provided that a member of the State Legislature shall cease to be a member of th
 (a) of any vacancy or defect in the constitution of the Board or the committee; or
 (b) of any defect or irregularity in the appointment of a person acting as a member there of; or
 (c) of any defect or irregularity in such act or proceeding not affecting the merits of the case.
+
+## Provision 12
+
 12. Functions of the Board.-- The functions of the Board shall be the administration of the Fund and such other functions as may be assigned by or under this Act.
+
+## Provision 13
+
 13. Unpaid accumulations and claims thereto.--- (1) All unpaid accumulations shall be deemed to be abandoned property.
 (2) Any unpaid accumulation paid to the Board in accordance with the provisions of section 3 shall on such payment, discharge an employer of his liability to make payment to an employee in respect thereof, but to the extent only of the amount paid to the Board, and the liability to make payment to the employee to the extent aforesaid shall, subject to the succeeding provisions of this section, be deemed to be transferred to the Board.
 (3) As soon as possible after the payment of any unpaid accumulation is made to the Board, the Board shall –
@@ -142,21 +146,26 @@ Provided that the Board shall not be liable to pay any sum in excess of that pai
 (7) If a claim for payment is refused, the employee or his heirs, legal representatives or assigns, as the case may be, may, within sixty days from the date of receipt of the order of the Authority, prefer an appeal in the City of Madras to the Madras City Civil Court, and elsewhere to the District Court. 1 Subs. by Act 37 of 1982, s. 4 (w.e.f. 15th September, 1982)
 (8) The decision of the Authority, subject to appeal aforesaid, and the decision in appeal of the Madras City Civil Court, or as the case may be, the District Court shall be final and conclusive as to the right to receive payment, the liability of the Board to pay and also as to the amount, if any.
 (9) If no claim is received within the period specified in sub-section (5), or a claim has been refused by the Authority, or on appeal by the Madras City Civil Court or the District Court, then the unpaid accumulations in respect of such claim shall accrue to, and vest in, the State as bona vacantia and thereafter be deemed to have been transferred to, and form part of, the Fund.
+
+## Provision 14
+
 14. Interest on unpaid accumulations, or fines after notice of demand. --- (1) If an employer does not pay to the Board any amount of unpaid accumulations, or fines realised from the employees, within the time specified by or under this Act, the Secretary may serve or cause to be served a notice on such employer to pay the amount within the period specified therein which shall not be less than thirty days from the date of service of such notice.
 (2) If the employer fails, without sufficient cause, to pay any such amount within the period specified in the notice, he shall, in addition to that amount, pay by way of penalty to the Board simple interest---
 (a) for the first three months at one per cent. of the said amount for each complete month or part thereof after the last date by which he should have paid it according to the notice; and
 (b) for each complete month or part thereof thereafter at one and a half percent. of that amount during the time he continues to make default in the payment of that amount:
 Provided that, the Secretary may, subject to such conditions as may be prescribed, remit the whole or any part of the penalty in respect of any period.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
-
 ## Provision 15
 
 15. Contribution to the Fund by employee and employer.— (1) Every employee shall contribute a sum not exceeding ten rupees, per year, as may be prescribed, from time to time, to the Fund and every employer shall, in respect of each such employee, contribute a sum not exceeding twenty rupees, per year, as may be prescribed, from time to time, to the Fund and the Government shall, in respect of each such employee, contribute a sum not exceeding ten rupees, per year, as may be prescribed, from time to time, to the Fund
 (2) Notwithstanding anything contained in any other law for the time being in force the employer shall be entitled to recover from the employee the employee’s contribution by deduction from his wages in such manner as may be prescribed and such deduction shall be deemed to be a deduction authorized by or under the payment of Wages Act, 1936 (Central Act IV of 1936) or the Tamil Nadu Shops and Establishments Act, 1947 (Tamil Nadu Act XXXVI of 1947).
+
+## Provision 16
+
 16. Grants and advances by the Government.--- The Government may, from time to time, make grants or advance loans to the Board for the purposes of this Act on such terms and conditions as the Government may, in each case, determine. 1 Subs. by Act 44 of 1995, s. 2 (w.e.f. 30th May, 1996). 2 Ins. by Act 37 of 1982, s. 5 (w.e.f. 15th September, 1982)
+
+## Provision 17
+
 17. Vesting and application of Fund. --- (1) The Fund shall vest in, and be held and applied by, the Board as trustees subject to the provisions, and for the purposes, of this Act. The moneys therein shall be utilised by the Board to defray the cost of carrying out measures which may be specified by the Government from time to time to promote the welfare of employees and of their dependants.
 (2) Without prejudice to the generality of the provisions of sub-section (1), the moneys in the Fund may be utilised by the Board to defray expenditure on the following, namely: --
 (a) community and social education centres;
@@ -180,6 +189,9 @@ Provided further that unpaid accumulations and fines shall be expended by the Bo
 ## Provision 18
 
 18. Power of Board to borrow.—The Board may, from time to time with the previous sanction of the Government and subject to the provisions of this Act and to such conditions as may be prescribed in this behalf borrow any sum required for the purposes of this Act. 1 Ins. by Act 37 of 1982, s. 6 (w.e.f. 15th September, 1982)
+
+## Provision 19
+
 19. Deposit of Fund and placing of accounts and audit report before the State Legislature.- (1) All moneys and receipts forming part of the Fund shall be deposited in the Reserve Bank of India constituted under the Reserve Bank of India Act, 1934 (Central Act 11 of 1934), or in the State Bank of India constituted under the State Bank of India Act, 1955 (Central Act 23 of 1955), or any corresponding new Bank as defined in the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (Central Act 5 of 1970), or in the State Co-operative Bank or in any Central Co-operative Bank as defines in section 73-A of the Tamil Nadu Co-operative Societies Act, 1961 (Tamil Nadu Act 53 of 1961) or in any corporation owned or controlled by any State Government or the Central Government and such account shall be operated upon by such officers of the Board as may be authorised by the Board and in such manner, as may be prescribed.
 (2) The Accounts of the Board, as certified by the auditor, together with the audit report thereon, shall be forwarded yearly to the Government and the Government may issue such instructions to the Board in respect thereof as they deem fit and the Board shall comply with such instructions.
 (3) The Government shall –
@@ -189,8 +201,14 @@ Provided further that unpaid accumulations and fines shall be expended by the Bo
 ## Provision 20
 
 20. Power of the Government to give directions to the Board.— The Government may give the Board such directions as in their opinion are necessary or expedient in connection with expenditure from the Fund or for carrying out the purposes of the Act and it shall be the duty of the Board to comply with such directions.
+
+## Provision 21
+
 21. Appointment and powers of Secretary.- (1) The Board may with the previous approval of the Government appoint a Secretary who shall be the Chief Executive Officer of the Board.
 (2) It shall be the duty of the Secretary to ensure that the provisions of this Act and the rules made there-under are duly carried out and for this purpose he shall have the power to issue such orders not inconsistent with the provisions of this Act and the rules made thereunder as he deems fit including any order implementing the decisions taken by the Board under this Act or the rules made thereunder.
+
+## Provision 22
+
 22. Inspectors.- (1) An Inspector of Factories appointed under sub-section (1) of section 8 of the Factories Act, 1948 (Central Act LXIII of 1948), shall be an Inspector for the purposes of this Act in respect of all factories within the local limits assigned to him.
 (2) The Government may, by notification, appoint such other persons as they think fit to be Inspectors for the purposes of this Act and may define the local limits within which and the class of establishments in respect of which they shall exercise their functions.
 (3) Subject to any rules made in this behalf, an Inspector shall have power to do all or any of the following matters within the local limits for which he is appointed— 1 Ins. by Act 37 of 1982, s. 7 (w.e.f. 15th September, 1982)
@@ -198,17 +216,19 @@ Provided further that unpaid accumulations and fines shall be expended by the Bo
 (b) require the production of any prescribed register and any other document in possession of the employer in connection with the sums payable to the Fund;
 (c) to enter at all reasonable times any premises with such assistance as he may think fit;
 (d) to exercise such other powers as may be prescribed.
+
+## Provision 23
+
 23. Allotment of certain officers and staff to the Board.- (1) As soon as may be after the commencement of this Act, the Government may after consulting the Board direct by general or special order that such of the Officers and other servants serving immediately before the notified date in connection with the affairs of the State as are specified in such order shall be allotted to serve in connection with the affairs of the Board with effect on and from such date as may be specified in such order:
 Provided that no such direction shall be issued in respect of such officer or other servant without his consent for such allotment:
 Provided further that the conditions of service applicable immediately before the notified date to any such person shall not be varied to his disadvantage except with the previous approval of the Government.
 (2) With effect on and from the notified date the Officers and other servants specified in such order shall become employees of the Board and shall cease to be officers or servants of the Government.
 Explanation: In this section, ‘notified date’ means such date as is notified by the Government.
+
+## Provision 24
+
 24. Transfer of Provident Fund to the Board.- (1) The moneys standing to the credit under the Provident Fund Account of any officer or servant allotted from the service of the Government to the Board’s service, on the date specified in the order under sub-section (1) of section 23 shall stand transferred to and vest in the Board with effect on and from such date.
 (2) The Board shall, as soon as may be, after such date constitute in respect of the moneys and other assets which are transferred to and vested in it under sub-section (1), a similar fund and may invest the accumulations under the Fund in such securities and subject to such conditions, as may be specified by the Board with the approval of the Government.
-
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
 
 ## Provision 25
 
@@ -218,8 +238,17 @@ Explanation: In this section, ‘notified date’ means such date as is notified
 
 26. Appointment of clerical and other staff by Board. – The Board may, subject to the provisions of section 23, appoint such other officers and servants as it considers necessary for the efficient performance of its functions;
 Provided that the expenses of the staff so appointed and other administrative expenses shall not exceed such percentage of the annual income of the Fund as may be prescribed
+
+## Provision 27
+
 27. Powers of Government to call for records.--- The Government or any officer authorised by the Government may call for the records of the Board, inspect the same and may supervise the working of the Board.
+
+## Provision 28
+
 28. Mode of recovery of sums payable to Board.--- Any sum payable to the Board or into the Fund under this Act shall, without prejudice to any other mode of recovery, be recoverable on behalf of the Board as an arrear of land revenue.
+
+## Provision 29
+
 29. Penalty for obstructing inspection or for failure to produce documents, etc.-- Any person who willfully obstructs an Inspector in the exercise of his powers of discharge of his duties under this Act or fails to produce for inspection on demand by an Inspector any register, record, or other documents maintained in pursuance of the provisions of this Act or the rules made thereunder or to supply to him on demand true copies of any such document shall, on conviction, be punished –
 (a) for the first offence, with imprisonment for a term which may extend to three months, or with fine which may extend to five hundred rupees, or with both; and
 (b) for a second or subsequent offence, with imprisonment for a term which may extend to six months or with fine which may extend to one thousand rupees, or with both:
@@ -238,6 +267,9 @@ Provided that nothing contained in this sub-section shall render any such person
 Explanation – For the purposes of this section –
 (a) “company” means a body corporate and includes a firm or other association of individuals; and
 (b) “director” in relation to a firm means a partner in the firm.
+
+## Provision 32
+
 32. Limitation of prosecution. -- No court shall take cognizance of an offence punishable by or under this Act unless a complaint thereof is made within six months of the date on which the offence is alleged to have been committed.
 
 ## Provision 33
@@ -246,6 +278,9 @@ Explanation – For the purposes of this section –
 (i) to require the production of any document in possession of the employers of the establishment in connection with such money to satisfy itself as to whether such money is being applied for such purpose;
 (ii) to call for any information from such employers of the establishment as it may deem relevant; and
 (iii) to issue such directions to the employers of such establishment as it may deem fit for the purpose of utilizing the Fund for promoting the welfare of the employees.
+
+## Provision 34
+
 34. Penalty for non-compliance with the direction of the Board. --Any person who wilfully fails to produce any document required by the Board or to furnish any information called for by the Board or willfully fails to comply with any directions issued by the Board under section 33 shall on conviction be punished with—
 (a) for the first offence, with imprisonment for a term which may extend to three months, or with fine which may extend to five hundred rupees, or with both; and
 (b) for a second or subsequent offence, with imprisonment for a term which may extend to six months or with fine which may extend to one thousand rupees, or with both:
@@ -254,6 +289,9 @@ Provided that, in the absence of special and adequate reasons to the contrary to
 ## Provision 35
 
 35. Annual Report. – The Board shall as soon as may be after the end of each year, prepare and submit to the Government before such date and in such form as may be prescribed a report giving an account of its activities during the previous year and the report shall also give an account of the activities, if any, which are likely to be undertaken by the Board in the next year; and the Government shall cause every such report to be laid before the State Legislature as soon as may be after it is received by the Government.
+
+## Provision 36
+
 36. Supersession of the Board. -- (1) If the Government are of opinion that the Board is unable to perform, or has persistently made default in the performance of the duty imposed on it by or under this Act or has exceeded or abused its powers, they may, by notification, supersede the Board for a period not exceeding six months as may be specified in the notification:
 Provided that before issuing a notification under this sub-section, the Government shall by notice require the Board to show cause within such period as may be specified in the notice why it should not be superseded and shall consider the explanations and objections, if any, of the Board.
 (2) Upon the publication of a notification under sub-section (1) superseding the Board,--
@@ -320,9 +358,8 @@ Provided that before issuing a notification under this sub-section, the Governme
 (g) the manner and the form relating to the maintenance of the accounts of the Board.
 (3) No regulation or its cancellation or modification shall have effect until the same shall have been approved by the Government.
 (4) The Government may, by notification, rescind any regulation made under this section and thereupon, the regulation shall cease to have effect. 1 Ins. by Act 13 of 1994, s. 3 (deemed to have come into force on the 1st April, 1975).
+
+## Provision 43
+
 43. Amendment of section 8, Central Act IV of 1936.--- In section 8 of the Payment of Wages Act, 1936 (Central Act IV of 1936), in sub-section (8), in the last sentence the following shall be added at the end, namely: ----“but in the case of any establishment to which the Tamil Nadu Labour Welfare Fund Act, 1972 applies all such realisations shall be paid into the Fund constituted under the aforesaid Act.”
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
 

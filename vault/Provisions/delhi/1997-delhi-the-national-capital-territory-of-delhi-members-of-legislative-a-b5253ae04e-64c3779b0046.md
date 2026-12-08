@@ -37,7 +37,3 @@ Provided that the Chairman, Director or Member of any of the aforesaid Board or 
 2. ins. by sec. 9 of Delhi Act 5 of 2003.
 3. ins, by sec. 3 of Delhi Act 4 of 2006
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-government-of-national-capital-territory-of-delhi-act-b5bb0e5e63-ea81027c36cc#Provision 15]]
-

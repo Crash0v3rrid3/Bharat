@@ -494,10 +494,6 @@ Explanation - For the purpose of this sub-section, "Land" means -
 92. Land may be set apart for special purposes - (1) Subject to the general orders of the State Government, the Collector may set apart land for any special purpose, such as, for free pasturage of cattle, for forest reserve, for development of abadi or for any other public or municipal purpose; and such land shall not be used otherwise than for such purpose without the previous sanction of the Collector.
 (2) xxx
 
-**Citation candidates**
-
-- [[Provisions/rajasthan/1955-rajasthan-the-rajasthan-tenancy-act-8cf70f58cb-794b82c2ad58#Provision 212]]
-
 ## Provision 93
 
 93. Regulation of use of Pasturage – The right of grazing on pasturage land shall extend only to the cattle of the village or villages for which such land has been set apart and shall be regulated by rules made by the State Government.
@@ -1164,6 +1160,9 @@ Provided that no interest save those of the defaulter alone shall be affected by
 (c) the cost of the sale. If such deposit is made within the thirty days, the Collector shall pass an order setting aside the sale:
 Provided that, if a person applie under Section 247 to set aside such asale, he shall not be entitled to make an application under this section:
 Provided also that if the land has been sold free of encoumbrances under Section 236, the encumberances shall be revived as soon as the sale is et aside under this section.
+
+## Provision 247
+
 247. Application to set aside the sale for irregularity etc. - At any time within thirty days from the date of the sale, an application may be made to the Collector to set aside the sale on the mound of some material Irregularity or mistake in publishing or conductinng It. But no sale shall be set aside on such ground unless the applicant proves the satisfaction of the Collector that he has substantial injury by reason of such irregularlity or mistake.
 248. Order confirming or setting aside sale - On the expiration of thirty days from the date of the sale if no such application as is mentioned in Section 246 or Sech`on 247 has been made, or if such application has been made and rejected the Collector shall pass on order confirming the sale and, if such application under Section 247 is made and allowed, the Collector shall pass on order setting aside the sale.
 

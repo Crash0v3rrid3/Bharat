@@ -11,6 +11,13 @@ Original: [[Statutes/chandigarh/2013-chandigarh-the-sexual-harassment-of-women-a
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 8
+
+8. 0. 3606(E).-In exerciae of the powers conferred by sub-section (3) of Section I or the Sexua l Ha rassment of Women a t Workplace (Po·evention, Prohibition and Redressal) Act, 2013 (14 of 13), the Central Government hereby appoints the 9th day of December, 20 13 as the date on which the provisions of the said Act shall come into force. IJl'. No. 19·5/ 2013 -WW) Dr. SHREERANJAN, J t. Secy.
+S I S IJ EXTRAORDmARY 'WI II - ~ 1 ·_-:-;_-~:--=========-=--::::: 'H· 181 ~ ~. ~~ ~, / ~, (~) No. IH) ~EW DELHI, TUESDAY, APRil, 23, 2013/ V AISAKHA, (SAKA) MINISTRY OF LAW ANJ> JUSTICE New Delhi, the 23rd April, 20 13/Vaisakha 3, 1935 (Saka) The following Act of Parliament received the assent of the Prcsirlent on the THE SEXUAL HARASSMENT OF WO).t1EN AT WORKPLACE (PREYENJ'IOi\1, PROIIIRJTION AND REDRESSAL) ACT, 2013 (No. 14 OF 2013) 22nd April. 2013.
+An Act to provide protection against sexual harassment of women at workplace and for the prevention and rcdrcssal ofc omplaints of sexual harassment and i()r matters connected therewith or incidental thereto. WIIERt..,s ~cxual harassment results in violation of the fundamental rights of a woman to 1:quality undn ar1icles I t and 15 of the Constitution oflndia and her right to life tlnd to live with dignity um.ler article 21 of the Constitution and right to practice;my proft:ssion or to carry on any occupation, trade or business which includes a right to a safe environment free fi·orn sexual harassment; A:-;o WHEREAS the protection against sexual harassment arid the right to work with dignity arc universally recognised human rights by international conventions and insrruonents such a~ Convention on the Elimination of all fonns of Discrimination against Women, which has been ratified on the 25th June, 1993 by the Government of India: 1\:-.r> wi!H<I AS it is expedient to nwkt: provisions fi.>r giving effect to the said Convention for protection of women against sexual harassment at workplace. 2 THE GAZETTE OF 1:-.JDIA EXTRAOROJ:-.IARY PART II U,; it enacted by Parliament in the Sixty-fourth Ycarofthe Republic of lndiaas follows:--· Cl!APTERI I. (/)This Act may be called the Sexuall-larassment of Women at Workplace (Prevention, Prohibition and Rcdrcssal) Act, 2013.
+(2) It extends to the whole of India. (J) It shall come into force on such date as the Central Government may, by notification in the Ollicial Gazette, appoint. ·
+
 ## Provision 2
 
 2. Dcrn1it10ns.—In this Act, unless the context otherwise requires, -..

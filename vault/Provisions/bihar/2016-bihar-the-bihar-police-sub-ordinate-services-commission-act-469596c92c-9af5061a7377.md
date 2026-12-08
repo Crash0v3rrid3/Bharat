@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title, Extent and Commencement.— (1) This Act may be called 'The Bihar Police Sub-ordinate Services Commission Act, 2016'.
 (2) It shall extend to the whole of the State of Bihar.
 (3) It shall come into force on such date as the State Government may publish the same, by notification, in the official Gazette.
+
+## Provision 2
+
 2. Definitions.- In this Act, unless any thing is repugnant to the subject or context. -
 (i) "Act" means 'The Bihar Police Sub-ordinate Services Commission Act, 2016;
 (ii) "Commission" means, Bihar Police Sub-ordinate Services Commission constituted under this Act;

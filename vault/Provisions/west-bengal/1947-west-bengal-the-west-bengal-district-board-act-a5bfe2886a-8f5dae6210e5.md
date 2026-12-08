@@ -11,6 +11,12 @@ Original: [[Statutes/west-bengal/1947-west-bengal-the-west-bengal-district-board
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 2
+
+2. In this Act, the expression "Boundary Commission" Definition.. means the Boundary Commission referred to in the Indian Independence Act, 1947. -3. Notwithstanding anything contained in the Bengal Dissolution Local Self-Government Act of 1855 or in anY other law for of certain the time being in force, on and froni the date on which the award of the Bmindary Commission came into fprce the district boards of the districts of Nadia, Dinajpur,' Malda and Jalpaiguri constituted under the said Act shall be deemed to have been dissolved and every member of each such board shall be deemed to have ceased to hold office as such member in so far as such boards had authority over any area included within West Bengal under the said award.
+4. (1) Notwithstanding anything contained in the Constitu-Bengal Local Self-Government Act of 1885 or in any other tion of law for the time being in force, the Provincial Government district may, by notification in the Official Gazette, constitute district boards. boards of the districts of,. Navadwip, West Dinajpur, Malda and Jalpaiguri in such manner and consisting of such number of members as it may determine in this behalf.
+(2) The district boards constituted under sub-section (1) shall be deemed to have been constituted on and from the date on which the award of the Boundary Commission came into force. The West Bengal District Boc;ols Act, 1947. (Sections 5=7.)
+
 ## Provision 5
 
 5. Term of (cid:9) office of (cid:9) members.—The Provincial Government may, by notification in the Official Gazette, fix the termof office of members of the district boards constituted under section 4: ': ' (.1

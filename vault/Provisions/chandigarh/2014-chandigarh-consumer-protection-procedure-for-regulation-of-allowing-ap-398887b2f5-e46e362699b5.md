@@ -108,7 +108,3 @@ DECLARATION I certify that the foregoing information is correct and complete to 
 (vi) An Agent or non-advocate or representative shall not act contrary to the interest of the party to whom he represents.
 (vii) Separate register of accreditation for Agents, non-advocates and representatives shall be maintained by the Consumer Forum. No. A-1(RGL)/NCDRC/2011 H.D. NAUTIYAL, Registrar Printed by the Manager, Government of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-110054
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-

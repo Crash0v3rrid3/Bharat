@@ -89,11 +89,6 @@ Provided that different dates may be appointed for different provisions of this 
 CHAPTER II
 RAILWAY ADMINISTRATIONS
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-railway-protection-force-act-4af9ef0838-0f60423947a4#Provision 2]]
-- [[Provisions/central/1987-the-railway-claims-tribunal-act-a74d494e59-ff6b8cdd5b10#Provision 3]]
-
 ## Provision 3
 
 3. Zonal Railways.—(1) The Central Government may, for the purpose of the efficient administration of the Government railways, by notification constitute such railways into as many Zonal Railways as it may deem fit and specify in such notification the names and headquarters of such Zonal Railways and the areas in respect of which they shall exercise jurisdiction.
@@ -297,10 +292,6 @@ LAND ACQUISITION FOR A SPECIAL RAILWAY PROJECT
 (2) Every objection under sub-section, (1), shall be made to the competent authority in writing, and shall set out the grounds thereof and the competent authority shall give the objector an opportunity of being heard, either in person or by a legal practitioner, and may, after hearing all such objections and after making such further enquiry, if any, as the competent authority thinks necessary, by order, either allow or disallow the objections.
 Explanation.—For the purposes of this sub-section, “legal practitioner” has the same meaning as in clause (i) of sub-section (1) of section 2 of the Advocates Act, 1961(25 of 1961).
 (3) Any order made by the competent authority under sub-section (2) shall be final.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 20E
 
@@ -839,10 +830,6 @@ SPECIAL PROVISIONS AS TO GOODS BOOKED TO NOTIFIED STATIONS
 (b) “notified station” means a station declared to be a notified station under section 89;
 (c) “State Government”, in relation to a notified station, means the Government of the State in which such station is situated, or where such station is situated in a Union territory, the administrator of that Union territory appointed under article 239 of the Constitution.
 
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
-
 ## Provision 89
 
 89. Power to declare notified stations.—(1) The Central Government may, if it is satisfied that it is necessary that goods entrusted for carriage by train intended solely for the carriage of goods to any railway station should be removed without delay from such railway station, declare, by notification, such railway station to be a notified station for such period as may be specified in the notification:
@@ -879,10 +866,6 @@ Provided that—
 (b) in the case of an essential commodity being any grade or variety of foodgrains, edible oil-seeds or edible oils in respect were of no notification issued under sub-section (3A) of section 3 of the Essential Commodities Act, 1955 (10 of 1955), is in force in the locality in which the notified station is situated, the price payable shall be calculated in accordance with the provisions of sub-section (3B) of that section;
 (c) in the case of an essential commodity being any kind of sugar in respect whereof no notification issued under sub-section (3A) of section 3 of the Essential Commodities Act, 1955 (10 of 1955), is in force in the locality in which the notified station is situated, the price payable shall, if such sugar has been booked by them producer to himself, be calculated in accordance with the provisions of sub-section (3C) of that section.
 Explanation.—For the purposes of this clause, the expressions “producer” and “sugar” shall have the meanings a signed to these expressions in the Explanation to sub-section (3C) of section 3, and clause (e) of section 2 of the Essential Commodities Act, 1955 (10 of 1955), respectively.
-
-**Citation candidates**
-
-- [[Statutes/central/1955-the-essential-commodities-act-cdfb3f1690-86d0fd867122]]
 
 ## Provision 91
 
@@ -1627,8 +1610,4 @@ MISCELLANEOUS
 (a) anything done or any action taken or purported to have been done or taken (including any rule, notification, inspection, order or notice made or issued, or any appointment or declaration made or any licence, permission, authorisation or exemption granted or any document or instrument executed or any direction given or any proceedings taken or any penalty or fine imposed) under the repealed Act shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act;
 (b) any complaint made to the Railway Rates Tribunal under sub-section (1) of section 41 of the repealed Act but not disposed of before the commencement of this Act and any complaint that may be made to the said Tribunal against any act or omission of a railway administration under the repealed Act shall be heard and decided by the Tribunal constituted under this Act in accordance with the provisions of Chapter VII of this Act.
 (3) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeal.
-
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 6]]
 

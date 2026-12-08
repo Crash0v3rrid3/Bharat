@@ -33,11 +33,6 @@ ESTABLISHMENT
 (2) If any financial establishment defaults any repayment of deposit on maturity along with any benefit in the form of interest, bonus, profit or in any other form as promised or fails to render service as assured against the deposit, every person including the promoter, partner, director, manager or any other person or an employee responsible for the management of or conducting of the business or affairs of such financial establishment shall be punished with imprisonment for a term which may extend upto seven years and with fine upto two lakh rupees. Such financial establishment shall also be liable for a fine which shall not be less than five lakh rupees or where such deposit is quantifiable in terms of money twice the defrauded amount whichever is more:
 Provided that in the absence of special and adequate reasons recorded, the imprisonment shall not be less than three years with fine which shall not be less than fifty thousand rupees as against each individual and not less than two lakh rupees against such financial establishment.
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Statutes/central/1982-the-chit-funds-act-84f0d72c3d-cb55ad56c015]]
-
 ## Provision 4
 
 4. (1) Notwithstanding anything contained in any other law for the time Attachment of being in force,— properties on

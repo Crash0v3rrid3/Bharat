@@ -92,10 +92,6 @@ Explanation II.— In the case of joint family, land shall be deemed to be culti
 (31) “Tribunal” means the Surplus Lands Determination Tribunal or; as the case may be, the Land Distribution Tribunal constituted under section 2A;
 (32) words and expressions used in this Act, but not defined, shall have the meanings assigned to them in the Code.
 
-**Citation candidates**
-
-- [[Statutes/dadra-and-nagar-haveli-and-daman-and-diu/1947-dadra-and-nagar-haveli-and-daman-and-diu-the-bombay-prevention-of-frag-272d0113b8-bbc4b1ab7d31]]
-
 ## Provision 2A
 
 2A. Constitution and reconstitution of Tribunals.— (1) The State Government may, by notification in the Official Gazette, from time to time, constitute as many Tribunals as may be necessary for such area or areas and for such purpose or purposes of this Act or for such provision or provisions thereof as may be specified in the notification.
@@ -438,13 +434,6 @@ Explanation.— For the purposes of this sub-section, the expression “dispose 
 (b) for rehabilitation of the project affected persons of a public project notified by the Government for this purpose.
 (4) The * * * particulars of land to be granted under sub-section (3) shall be such as the State Government may, having due regard to the need to maintain the integrity of the farm in one or more compact blocks, by order in writing, specify. 28-1B. Supply of raw material and regulation of fair price. Deleted from 1st October 1969 by Mah. 50 of 1973, s. 4(1). 28-A. Special provision in respect of certain holdings to ensure their integrity, etc. Deleted by Mah. 21 of 1975, s. 22.
 
-**Citation candidates**
-
-- [[Provisions/central/2013-the-right-to-fair-compensation-and-transparency-in-land-acquisition-re-a45836164c-6ef1aead8bfe#Provision 2]]
-- [[Provisions/maharashtra/1966-maharashtra-the-maharashtra-land-revenue-code-8f7d2680e6-feafe9fde4fd#Provision 2]]
-- [[Statutes/maharashtra/1965-maharashtra-the-maharashtra-municipal-councils-nagar-panchayats-and-in-1646cf6f42-7fd24d3b871c]]
-- [[Statutes/maharashtra/1966-maharashtra-the-maharashtra-regional-and-town-planning-act-7fd251196c-458d4f73b28d]]
-
 ## Provision 29A
 
 29A. Conversion of Occupancy of land granted under section 27.— Notwithstanding anything contained in section 29, the Collector may convert lands granted under section 27 on Class-II occupancy into Class-I occupancy,—
@@ -619,10 +608,6 @@ Provided that, nothing in this clause shall apply to land used for raising of ga
 (b) under the provisions of sub-section (2), after it ceases to answer to any of the descriptions as specified in that sub-section, or if there is any breach of the condition subject to which exemption was granted in respect of that land; and upon so ceasing to be exempted land, the provisions of this Act shall apply to such land as they apply in relation to other land, but with the modifications that the return to be submitted under section 12 shall be submitted within three months, from the date on which the land ceases to be exempted.
 (4) If any question arises as to whether there is a breach of any condition imposed in any case under sub-section (2), the State Government shall decide the same after giving an opportunity to the party interested of being heard, and the decision of the State Government shall be final.
 (5) No land, which immediately before the commencement date was exempted land, shall subject to the provisions of sub-sections (1) and (2), continue to be exempted land after such commencement date, and, upon such land ceasing to continue to be exempted land, the provisions of sub-section (3) shall mutatis mutandis apply but with the modification that the return to be submitted under section 12 shall be submitted within three months from the commencement date.
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 51]]
 
 ## Provision 48
 

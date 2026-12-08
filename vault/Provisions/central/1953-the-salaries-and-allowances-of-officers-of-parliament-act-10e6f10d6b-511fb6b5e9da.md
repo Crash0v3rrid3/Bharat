@@ -41,10 +41,6 @@ Provided that on and from the 17th day of September, 2001, the sumptuary allowan
 (a) the Speaker of the House of the People at the same rate at which the sumptuary allowance is payable, under section 5 of the Salaries and Allowances of Ministers Act, 1952 (58 of 1952), to every other Minister who is a member of the Cabinet;
 (b) the Deputy Chairman and the Deputy Speaker at the same rate at which the sumptuary allowance is payable, under section 5 of the Salaries and Allowances of Ministers Act, 1952 (58 of 1952), to a Minister of State.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-salaries-and-allowances-of-ministers-act-4c408750d8-eb4ada97eed9#Provision 5]]
-
 ## Provision 6
 
 6. Travelling and daily allowances to officers of Parliament.—(1) Subject to any rules made in this behalf under section 11, an officer of Parliament shall be entitled to—
@@ -54,10 +50,6 @@ Provided that on and from the 17th day of September, 2001, the sumptuary allowan
 (b) travelling and daily allowances in respect of tours undertaken by him in the discharge of his official duties, whether by sea, land or air.
 (1A) On and from the commencement of the Salaries and Allowances of Officers of Parliament and Leaders of Opposition in Parliament (Second Amendment) Act, 2002 (56 of 2002), an officer of Parliament and his family, whether travelling together or separately, shall be entitled to travelling allowance at the same rates and for the same number of return journeys as admissible to a Minister and his family under sub-section (1A) of section 6 of the Salaries and Allowances of Ministers Act, 1952 (58 of 1952).
 (2) Any travelling allowance under this section may be paid in cash or free official transport may be provided in lieu thereof.
-
-**Citation candidates**
-
-- [[Provisions/central/1952-the-salaries-and-allowances-of-ministers-act-4c408750d8-eb4ada97eed9#Provision 6]]
 
 ## Provision 7
 
@@ -71,10 +63,6 @@ Provided that the spouse of such Speaker shall not be entitled to receive pensio
 (3) Subject to any rules made in this behalf under section 11,—
 (a) such spouse, for the remainder of her life; and
 (b) the minor children of such Speaker, shall be entitled to medical attendance and treatment, free of charge.
-
-**Citation candidates**
-
-- [[Statutes/central/1954-the-salary-allowances-and-pension-of-members-of-parliament-act-85834730d2-2db5d4acda79]]
 
 ## Provision 8
 
@@ -93,10 +81,6 @@ Provided that the spouse of such Speaker shall not be entitled to receive pensio
 10A. Exemption from liability to pay income-tax on daily allowance received by the Chairman and certain perquisites received by an officer of Parliament.—Notwithstanding anything contained in the Income-tax Act, 1961 (43 of 1961),—
 (a) in computing the total income of a previous year of the Chairman of the Council of States, any income by way of an allowance referred to in sub-section (1) of section 3 shall not be included;
 (b) the value of rent free furnished residence (including maintenance thereof) provided to an officer of Parliament under sub-section (1) of section 4 shall not be included in the computation of his income chargeable under the head “Salaries” under section 15 of the Income-tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 11
 

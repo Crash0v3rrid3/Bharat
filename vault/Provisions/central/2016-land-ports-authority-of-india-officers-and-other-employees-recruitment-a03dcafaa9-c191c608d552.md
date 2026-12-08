@@ -19,6 +19,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 ## Provision 2
 
 2. Number of posts, classification and scale of pay. – The number of posts, their classification and scale of pay attached thereto shall be as specified in columns (2) to (4) of the Schedule annexed to these regulations.
+
+## Provision 3
+
 3. Method of recruitment, age-limit, qualification, etc. - The method of recruitment, age-limit, qualifications and other matters relating to the said posts shall be as specified in columns (5) to (13) of the aforesaid Schedule.
 
 ## Provision 4

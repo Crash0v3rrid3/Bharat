@@ -25,6 +25,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) “long term period’’ means any period exceeding twelve months;
 (d) “prescribed’’ means prescribed by rules made by the State Government under this Act;
 (e) ‘‘purchaser ’’ means any person, including any company or association or body of individuals, whether incorporated or not, who purchases or is supplied or obtains any forest-produce from the State Government under any agreement.
+
+## Provision 3
+
 3. Power of Government to revise agreements for sale or supply of forest produce.-Notwithstanding anything contained in any law for the tune being in force and in any Agreement subsisting on the date of commencement of this Act or in any agreement, which may be entered into by the State Government with any purchaser on or after the date of commencement of this Act, it shall be lawful for the State Government, from time to time, by order published in the Official Gazette, to add to, substitute, delete or otherwise amend any of the terms and conditions of any such agreement, for one or more of the following purposes, namely:—
 (a) to provide for a revision or a periodical revision of the price or rate for sale or supply of forest-produce to the purchaser, where such agreement does not provide for any such revision or periodical revision, as the case may be and where such periodical revision is provided in the agreement, to provide for reducing or enhancing the period of revision;
 Provided that, the price or rate once fixed shall not be liable to be revised by the State Government for a period of at least twelve months from the date on which such price or rate has come into force;

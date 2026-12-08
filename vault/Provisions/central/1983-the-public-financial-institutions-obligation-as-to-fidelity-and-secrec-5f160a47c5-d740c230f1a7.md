@@ -34,12 +34,6 @@ Explanation.—For the purposes of this sub-section, the expression “credit in
 (b) of this sub-section or a public financial institution.
 (3) Nothing contained in this section shall apply to the credit information disclosed under the Credit Information Companies (Regulation) Act, 2005 (30 of 2005).
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 4
 
 4. Declaration of fidelity and secrecy.—Every director, member of any committee, auditor or officer or any other employee of a public financial institution to which this Act applies, shall,—

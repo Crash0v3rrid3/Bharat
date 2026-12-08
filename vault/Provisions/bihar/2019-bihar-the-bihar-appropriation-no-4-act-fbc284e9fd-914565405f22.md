@@ -11,6 +11,13 @@ Original: [[Statutes/bihar/2019-bihar-the-bihar-appropriation-no-4-act-fbc284e9f
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.-
+(1) This Act may be called the Bihar Appropriation (No-4) Act, 2019.
+(2) It shall extend to the whole of the state of Bihar.
+(3) It shall come intoforce with effect from 1st April 2019.
+
 ## Provision 2
 
 2. Withdrawal of total Rs.- 12457,61,90,000 (Rs. Twelve thousand four hundred fifty seven crore sixty one lac and ninety thousand), out of the Consolidated Fund of the State of Bihar for the year 2019-20.—Total Rs.- 12457,61,90,000 (Rs. Twelve thousand four hundred fifty seven crore sixty one lac and ninety thousand), which will not be more than the amount mentioned in column 6 of the schedule of this Act may be withdrawn from The Consolidated Fund of The State of Bihar to meet various expenses to be incurred related to the payment during the year commencing from 01 April, 2019 in relation to the services mentioned in column 2 of the Schedule of this Act.

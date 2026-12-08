@@ -11,6 +11,15 @@ Original: [[Statutes/central/2009-university-grants-commission-affiliation-of-co
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 37
+
+37. Magadh University, Bodh Gaya.-824 234 1962
+38. Maulana Mazharul Haque Arabic & Persian University, 2004 3 Polo Road, Patna-800 001 (Bihar). *.
+
+## Provision 39
+
+39. Nalanda Open University, Patna.-800 001 * 1995
+
 ## Provision 40
 
 40. Patna University, Patna–800 005 1917
@@ -123,6 +132,9 @@ KARNATAKA
 MADHYA PRADESH
 120. Awadesh Pratap Singh University, Rewa-486 003 1968
 121. Barkatullah University, Bhopal-462 026. 1970
+
+## Provision 122
+
 122. Devi Ahilya Vishwavidyalaya, Indore.-452 001 1964
 123. Jawaharlal Nehru Krishi Vishwavidyalaya, Jabalpur-482 1964 004
 124. Jiwaji University, Gwalior-474011 1964
@@ -320,10 +332,6 @@ NCT OF CHANDIGARH
 ## Provision 5
 
 5. Chattisgarh The Commissioner cum Principal Secretary Higher Education D.K.S. Bhawan, Mantralaya, Room No.266 Raipur – 492 001 (Chhattisgarh)
-
-## Provision 6
-
-6. Goa The Secretary (Education) Department of Hr. & School Education Govt. of Goa New Secretariat Complex Room No.207, 3rd Floor, Porvorim, Goa – 403 521
 
 ## Provision 7
 

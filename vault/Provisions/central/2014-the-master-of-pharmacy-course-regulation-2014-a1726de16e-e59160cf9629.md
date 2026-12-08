@@ -21,10 +21,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 17. Approval of examinations. – Examinations mentioned in regulations 10 shall be held by the examining authority which shall be approved by the Pharmacy Council of India under sub-section (2) of Section 12 of the Pharmacy Act, 1948. Such approval shall be granted only if the examining authority concerned fulfills the conditions as specified in Appendix–B to these regulations.
 
-**Citation candidates**
-
-- [[Provisions/central/1948-the-pharmacy-act-097576e4e7-d0997d79b4ca#Provision 12]]
-
 ## Provision 18
 
 18. Certificate of passing examination. – Every student who has passed the examinations for the M.Pharm (Master of Pharmacy) programme shall be granted a degree certificate by the Examining Authority.

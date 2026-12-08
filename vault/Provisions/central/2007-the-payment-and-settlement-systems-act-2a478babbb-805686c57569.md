@@ -55,11 +55,6 @@ Provided that if any doubt or difference arises as to whether a particular risk 
 CHAPTER II
 DESIGNATED AUTHORITY
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 56]]
-
 ## Provision 4
 
 4. Payment system not to operate without authorisation.—(1) No person, other than the Reserve Bank, shall commence or operate a payment system except under and in accordance with an authorisation issued by the Reserve Bank under the provisions of this Act:
@@ -74,7 +69,6 @@ Explanation.—For the purposes of this clause, “public sector banks” shall 
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 - [[Provisions/central/2007-the-payment-and-settlement-systems-act-2a478babbb-805686c57569#Provision 7]]
 
 ## Provision 5
@@ -144,10 +138,6 @@ REGULATION AND SUPERVISION BY THE RESERVE BANK
 ## Provision 10A
 
 10A. Bank, etc., not to impose charge for using electronic modes of payment.—Notwithstanding anything contained in this Act, no bank or system provider shall impose, whether directly or indirectly, any charge upon a person making or receiving a payment by using the electronic modes of payment prescribed under section 269SU of the Income-tax Act, 1961 (43 of 1961).
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
 
 ## Provision 11
 
@@ -239,10 +229,6 @@ Explanation.—For the purposes of this section, the expressions—
 (b) “scheduled commercial bank” shall mean a “banking company”,“ corresponding new bank”, “State Bank of India” and “subsidiary bank” as defined in section 5 of the Banking Regulation Act, 1949 (10 of 1949) and included in the Second Schedule to the Reserve Bank of India Act,1934 (2 of 1934).
 CHAPTER VI
 SETTLEMENT OF DISPUTES
-
-**Citation candidates**
-
-- [[Provisions/central/1949-the-banking-regulation-act-68c7a87d70-22ac71070400#Provision 5]]
 
 ## Provision 24
 
@@ -348,11 +334,6 @@ Explanation.—For the purposes of this section, the expression “designated tr
 34B. Powers of Reserve Bank not to apply to International Financial Services Centre.— Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Reserve Bank under this Act,—
 (a) shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);
 (b) shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.
-
-**Citation candidates**
-
-- [[Provisions/central/2005-the-special-economic-zones-act-90c90ccc2a-d08bb9c46ff1#Provision 18]]
-- [[Provisions/central/2019-the-international-financial-services-centres-authority-act-7dd12b6375-e03d9bac79c6#Provision 4]]
 
 ## Provision 35
 

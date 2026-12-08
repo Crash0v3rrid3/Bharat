@@ -11,6 +11,44 @@ Original: [[Statutes/central/2018-the-food-safety-and-standards-recognition-and-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and Commencement.- (1) These regulations may be called the Food Safety and Standards (Recognition and Notification of Laboratories) Regulations, 2018.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+2. Definitions (1) In these regulations, unless the context otherwise requires, --
+(a) “Act” means the Food Safety and Standards Act, 2006 (34 of 2006);
+(b) “accreditation” means a third party attestation of the competence of a food laboratory to carry out its function effectively;
+(c) “accreditation body” means an authority that performs accreditation;
+(d) “adequacy audit” means an audit conducted on site prior to notifying a laboratory to ensure that essential requirements of testing and other related facilities are available in a food laboratory;
+(e) “audit” means an audit conducted after notifying a food laboratory to ensure its overall competence to carry out testing of food items and maintenance of specified standards in accordance with the provisions of the Act and the rules and regulations made thereunder;
+(f) “notified food laboratory” means a food laboratory notified by the Food Authority under sub-section (1) of section 43;
+(g) “referral food laboratory” means a food laboratory established or recognized by notification by the Food Authority under sub section (2) of section 43;
+(h) “reference food laboratory” means a food laboratory referred to in regulation 3;
+(i) “section” means a section of the Act.
+(2) All words and expressions used herein and not defined, but defined in the Act, rules or regulations made thereunder, shall have the meanings as assigned to them in the Act, rules or regulations, respectively.
+
+## Provision 3
+
+3. Appointment of reference laboratories.- (1) The Food Authority may recognise any notified food laboratory or referral food laboratory as reference laboratory for the purpose of developing methods of testing, validation, proficiency testing and training.
+(2) The reference laboratory shall carry out the following functions, namely:-
+(a) be a resource center for provision of information for certified reference materials and reference materials;
+(b) develop standards for routine testing procedures and reliable testing methods;
+(c) provide technical support in the area of competence;
+(d) evaluate the performance of other notified laboratories;
+(e) coordinate exchange of information amongst notified food laboratories;
+(f) collaborate for data generation among the network of notified food laboratories and referral food laboratories and collate the data related to their specific domain; and
+(g) such other functions as may be specified by the Food Authority.
+
+## Provision 4
+
+4. Criteria for notifying and recognising food laboratories.- For being recognised and notified, every food laboratory shall have-
+(a) accreditation against ISO/IEC 17025 by the National Accreditation Board for Testing and Calibration Laboratories or such other equivalent accreditation agency as may be approved by the Food Authority;
+(b) adequate capability and competence for testing of food safety and quality parameters as per the requirements of the Act;
+(c) person possessing qualification and experience required for being appointed as Food Analyst under rule 2.1.4
+(1) of the Food Safety and Standards Rule, 2011:
+Provided that a food laboratory accredited by an accreditation body having authorised signatory designated by such accreditation body, shall also be considered for being notified subject to the condition that such authorised signatory shall, within one year from the date of such notification, acquire the qualification and experience required for being appointed as Food Analyst under the said rule; and
+(d) the infrastructure and facilities including equipments required for carrying out the analysis as per the scope applied for.
+
 ## Provision 5
 
 5. Procedure for notification of food laboratories. – (1) A food laboratory desirous of being notified under sub-section (1) of section 43 may, if it fulfills the criteria specified in regulations 4, submit an application in Form-A through online platform of the Food Authority along with the documents specified therein and a fee of rupees One thousand.
@@ -24,8 +62,14 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Provided that no such security deposit shall be payable by a laboratory owned or controlled or funded or operated by any statutory body or Government institution or Government-aided or funded institution including research institution or University recognised under the University Grants Commission Act, 1956 (3 of 1956).
 (9) The Food Authority shall, by notification in the Official Gazette, notify the food laboratory and also upload on its website the details of notified laboratories including scope of accreditation of such laboratories.
 (10) The agreement executed under sub-regulation (7) shall come into force with effect from the date of notification under sub-regulation (9) and shall be valid till the validity of accreditation certificate issued by an accreditation body or till the recognition and notification is continued by the Food Authority, whichever is earlier.
+
+## Provision 6
+
 6. Renewal of agreement.- (1) A notified food laboratory or, as the case may be, a referral food laboratory, desirous of continuing recognition and notification, shall make an application for renewal of agreement in Form- A, sixty days prior to the date of expiry of the agreement in the same manner as specified in sub-regulations (1) and (2) of regulation 5.
 (2) Where, on the basis of audit reports and other relevant records, the Food Authority is satisfied that the food laboratory continues to meet with all the requirements as specified in these regulations; it may renew the agreement for a further period till the validity of renewed accreditation certificate of such laboratory.
+
+## Provision 7
+
 7. Change in name, address, scope, etc..- Any change in the name, address, constitution or scope of accreditation of a notified food laboratory or referral food laboratory, as the case may be, shall be brought to the notice of the Food Authority through its online platform within fifteen days of such change along with the following documents, namely:-
 (a) relevant document with respect to change of address, change of name of food laboratory and change of constitution and change in the scope of accreditation, as the case may be.
 (b) revised accreditation certificate or communication from the accreditation body regarding change of address, change of name of food laboratory, change of constitution or change in scope of accreditation, as the case may be.
@@ -37,6 +81,9 @@ Provided that no such security deposit shall be payable by a laboratory owned or
 (b) a scheduled audit which shall be at least once every year; and
 (c) an annual surveillance audit.
 (2) On receipt of a complaint regarding the functioning of a food laboratory, the Food Authority may carry out investigation of such compliant.
+
+## Provision 9
+
 9. Obligation of food laboratories.- (1) A food laboratory shall have the following obligations, namely:-
 (a) it shall perform all tests in the approved premises as per the valid scope of recognition:
 Provided that such laboratory may get tests carried out through sub-contracting with any other food laboratory with prior permission of the Food Authority.
@@ -56,6 +103,9 @@ Provided that in case sample is submitted by the food business operator or consu
 (ii) number of samples failed, specifying the parameter or test and other details;
 (m) it shall not make any misrepresentation or carryout any activity which may bring disrepute to the Food Authority; and
 (n) it shall adhere to the testing charges as fixed by the Food Authority.
+
+## Provision 10
+
 10. De-notification and de-recognition of food laboratories.-(1) The Food Authority may de-notify or de-recognise any food laboratory on any of the following grounds, namely:-
 (i) the food laboratory has been declared an insolvent;
 (ii) the food laboratory has failed to comply with the provisions of the Act or any rules or regulations made thereunder;
@@ -71,6 +121,9 @@ Provided that in case sample is submitted by the food business operator or consu
 (4) In case the food laboratory fails to rectify its shortcomings for which its activities have been suspended under sub-regulation (2) or where a food laboratory has been subjected to suspension for more than two times within the period of validity of its accreditation or on ground specified under clause (i), (vii), (viii) and (ix) of sub-regulations
 (1), the Food Authority may de-notify or, as the case may be de-recognise such food laboratory by notification in the Official Gazette.
 (5) A food laboratory which has been de-notified or de-recognised under sub-regulation (4) shall not be eligible to be notified as notified food laboratory or referral laboratory, as the case may be, and shall not apply for period of at least two years from the date of such de-notification or de-recognition as the case may be.
+
+## Provision 11
+
 11. Appeal.- (1) A food laboratory which is aggrieved by the order of rejection of application under sub-regulation
 (6) of regulation 5 or by the order of suspension of its activities under sub-regulations (2) or by the order of de notification or de-recognition under sub-regulation (4), of regulation 10, may prefer an appeal to the Central Government within a period of thirty days from the date of such order,
 (2) The Central Government may entertain the appeal after the expiry of the said period, if it is satisfied that the appellant was prevented by sufficient cause from filing in appeal in time.

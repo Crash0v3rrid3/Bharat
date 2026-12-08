@@ -58,16 +58,6 @@ OF RESERVED FORESTS
 
 3. Power to reserve forests:– The State Government may constitute any land which is the property of Government or over which the Government have proprietary rights of a reserved forest in the manner hereinafter provided.
 
-## Provision 4
-
-4. Notification by State Government:– (1) Whenever it is proposed to constitute any land a reserved forest, the State Government shall issue a notification in the Official Gazette:
-(a) declaring that it is proposed to constitute such land, a reserve forest;
-(b) specifying, as nearly as possible, the situation and limits of such lands; and
-(c) appointing an officer (hereinafter called “The Forest Settlement Officer”) to inquire into and determine the existence’, nature and extend of any rights or privileges alleged to exist in favour of any person in or over any land comprised within such limits, or in or over any forest produce, and to deal with the same as provided in this Chapter.
-Explanation:– For the purpose of Clause (b), it shall be sufficient to describe the limits of the forest by roads, rivers, bridges or other well known or readily intelligible boundaries.
-(2) The Officer appointed under Clause (c) of Sub-Sec. (1) shall ordinarily be a person not holding any forest office except that of a Forest Settlement Officer.
-(3) The Divisional Forest Officer not below the rank of a Range Officer authorised by him in that behalf, may represent the Forest Department at the enquiry conducted under this Chapter.
-
 ## Provision 5
 
 5. Bar to accrual of forest rights and bar of suits:– (1) After the issue of a notification under Section 4, no right shall be acquired in or over the land comprised in such notification, except by succession or under a grant or contract in writing made or entered into by or on behalf of the State Government or some person in whom such right was vested when the notification was issued; and no fresh clearing or breaking of land for cultivation or for any other purpose or construction of shed or other structures shall be made in such land except in accordance with such rules as may be made by the State Government in that behalf.
@@ -638,19 +628,11 @@ CATTLE TRESPASS
 
 75. Cattle Trespass Act, 1871 to apply:– Cattle trespassing in a reserved forest or in any portion of a protected forest which has been lawfully closed to grazing shall be deemed to be cattle doing damage to a public plantation within the meaning of Section 11 of the Cattle Trespass Act, 1871 (1 of 1871) and may be seized and impounded as such by any Forest Officer or Police Officer.
 
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 11]]
-
 ## Provision 76
 
 76. Power to alter fines fixed under the Cattle Trespass Act, 1871:– The State Government may, by notification, direct that, in lieu of the fines fixed under Section 12 of the Cattle Trespass Act, 1871 (1 of 1871), there shall be levied for each head of cattle impounded under Section 75 such fines as they think fit, but not exceeding the following, that is to say — For each elephant Fifty rupees For each buffalo or camel Ten rupees For each horse, mare, gelding, pony, colt, filly mule, bull, bullock, cow or heifer Five rupees For each calf, ass, pig, ram, ewe, sheep, lamb, goat or kid Two rupees
 CHAPTER - X
 OF FOREST OFFICERS
-
-**Citation candidates**
-
-- [[Provisions/central/1871-the-cattle-trespass-act-d26d9b6f57-c258f143402a#Provision 12]]
 
 ## Provision 77
 
@@ -743,10 +725,6 @@ Provided that no share shall be confiscated until the person entitled thereto, a
 
 89. Recovery of penalties due under bond:– When any person in accordance with any provision of this Act, or in compliance with any rule, binds himself by any bond or instrument to perform any duty, or covenants by any bond or instrument that he or his employees and agents will abstain from any act, the whole sum mentioned in such bond or instrument as the amount to be paid in case of a breach of the conditions thereof may, notwithstanding anything in Section 74 of the Indian Contract Act, 1872 (9 of 1872), be recovered from him in case of such breach as if it were an arrear of public demand.
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 74]]
-
 ## Provision 90
 
 90. Power of Government to apply the provisions of the Act to certain lands of Government or Local Authority:– The State Government may, by notification, declare that any of the provision of this Act shall apply to any land on the banks of canals or the sides of roads which are the property of the State Government or a local authority and thereupon such provisions shall apply to such lands accordingly.
@@ -762,5 +740,4 @@ SCHEDULE Serial No. Designation of Officer Jurisdiction
 1. Chief Conservator of Forests Whole State,
 2. Additional Chief Conservator of Forests Whole State
 3. Conservator of Forest-in-Charge All Forest Divisions of Territorial Circle of his Circle
-4. Chief Wild Life Warden Wild Life Conservation Division, Chandbali The Odisha Forest Act, 1972-Section 72(1) Notification under 27th May, 1983 No. 11783-9F. Legal-173/80- F.F.A.H.- In exercise of the powers conferred by Sub-Section(1) of Section 72 of the Odisha Forest Act, 14 of 1972, the State Government do hereby empower all Divisional Forest Officers, all Assistant Conservators of Forests attached to the Territorial Forest Divisions and all Range Officer-in-Charge of the Territorial ranges of the State to accept compensation from any person who committed or in respect of whom it can be reasonably inferred that he has committed any forest offence other than an offence under Section 66 or Section 67 of the said Act, in accordance with the provisions laid down in Clauses (i), (ii) and (iii) of the said Sub-Section, read with the Odisha Forest (Detection, Enquiry and Disposal of Forest Offence) Rules, 1980.
 

@@ -122,10 +122,6 @@ RULES AND REGULATIONS
 (4) Tbc
 CHAPTER-IX .MISCELLANEOUS
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 33
 
 33. Peualty for cllsh-c; ol Certllka~.—Any person who:-
@@ -138,49 +134,13 @@ CHAPTER-IX .MISCELLANEOUS
 (2) o court iilferiM t that of a Magistrate of the first class shall tcy any (tffence punishable under this Act.
 35. ThcM:andahballfw:llishsuch~copiesofi<sminute, tsofi accou ts.andother informalioll eo Che Sul,e Govcrmnent as the State Go~m ay require.
 
-## Provision 36
-
-36. ~,wtr, to.tlWH41 '"Sch~ -.—The State Government may by notification amend the Schedule. I g. If at any time it appears ro the State Government that the Mand al has failed to exercjse, o.r has exceeded or, abused any powers conferred upon it by or under this Act, or has failed to perform any of the duties imposed upon it by or under this Act, the State Ooverntnent may, if it con i ders such failure, excess or abuse, to be of a serious character. notify the particulars thereof to dle Manda?, requiring-it ro remedy such failure, excess or abuse ithin the-period specified in the notice, and if the Mandal fail to remedy such failure, exces or abuse within the period specified in the notice-, the Stace Government may di o1ve the M.andal and cause all m; any of the pow~l'S and duties of the Mandal to be exercised by such person and for such period not exceeding two years as it may think fit, and shall take steps to bring into existence a new. I Man~. 198 (25)
-SCHEDULE See under Section,2 (d) Practitioner in Mod;tn Medicine and Surgery
-STATEMENT OF OBJECTIVES AND REASONS
-1. There ii a areal need of providing medical faciliti°es int he remote areas of Chhattisgarh. There is a gre t paucity of qualified doctors in the state. As a result of this people in remote areas are not able to aet proper medical care. As a result of this-many unqualified persons have started practiolng medicine in remote areas. Doctors with MB BS degree do not want to work in remote areas. For this reason ther~ is a great need to start a course in Medicine and Surgery, which can provide doctors for rural areas. Tbis can be done only by starting a three years course in Medicine and Surgery. It was therefore considered necessary to constitute a Chikitsa Mandal.. to regulate the education, and practice of Practitioner in Modern Medicine and Surgery, and}_; this bill is brought for this purpose.
-2. Hence this bill. Raipur: Dated: Member-in-Charge. ======================e=~=ft=e=•l4=·={1=~=q~='=~=1=i~=23=3Pmf==2=00=7===================== =(=3 ~ =) CHllATI'IS«;JAJUI. ACT (No. 9 of ' ro ) TilE CIDIATTISGARB • CBIKIT I S~ MANDAL I (SA • NSHODHAN) ACT, 2007_ ~I II
-An Act further to amend the Chhattbgarlt(lilldtsll Mandal Adbiniyam, 2001 (No. 7 of2001). Be it enacted byQte Cbhattisgarh Lepslature in~ Fjfty.-eightb Year of the Republic of India. as follows:-I. ( ) This Act may be called the Chhattisgarh Ch.iki.tsa Mandal (Sanshodhan) Shon dtJe ud Com-Adhiniyam. '1!.XYI.. mmammt.
-2. In Section 2 of the Chhattisgarll Cbilcitsa M.anda Adhiniyam, 2001 (No. 7 of200I) AmeDdmalt of Scc-(hereinafter referred to as the Principal Act),- t oa l. For clause (c), the following clause shall~ substituted, ~ly:-"(C);'Medicine" means, Modem and Holistic Medicine and all its ~ - " Mcdicioc".. w-'1~ml ~\il'R~ ~- awmr-~ i. U?W-"ID.~. ( 3-lfll~F(0I ) vm.tcfiR a ~ Yc fi I~ I . ~ -~, ~3{l"{~mmfflfcMTT m. ti,m.14, t-. ~-,m, ~.. ~ I r · -tl - l( ).-'tRtl%'llfqtJR%~ a:1,ir-n,=dltP1r; ~<1;;qq1am si&ufq,;1 f%'ln~ an~. Offifl•I<# ( ~ 7 tff..2001) ~: a:tuw:f-1 S,l ltQ fi:c iii ~
-1. lif~ -::rri:{, fcffim itci llfN.
-2. ~ ~-2 \J'ffitl'iiJ filfq,ffil lfsMctil ~
-3. ~ ~
-5. ~"" ~ -
-6. ~~ •.:,1qif.+.d ~..,; ~
-7. f1dlifild ~ - qif..,d ~;RI~ .. ~~~~~ ~HC•lldlt "l.fif.
-9. 3ttifif@ii4i ~ 1,, 0.. ~~i ~-~ ~-3 ~qil~lfm4i ~-4 qf.si:fiH ('gCH\~1 ~
-13. _........., l:t ~ 'ltrafiR ~ ~ fflPJI ~ ~-. '=t'1t ~~ ~- ~ ~ ~ mtl 'MNcfi'B ~ ~ m. 1s. ~ -q '1.Wl«lJ ~ 'tfRID "itf
-16. ~ma~q,1$. ,1. ~~~<nTf.rit!SUl.
-18. ~q,1~. m1lt 1i; ~. ~ s 'ti{ 198 (I) 3l~-s ~ ~ ~ ~ t(ci <ti&fi:lrtla101
-19. ~ ~ v:ct 3R 311'~. ~~10 101.
-20. ~~~-
-21. ~<iil ~am
-22. "3'(fll~~ · ~ 23.
-24. ~-31l2l'JlJ- 7 (f-rl~1<ti{UI ~ ~ {ftiH:C:{
-25. (f,iH{lcfi(Oj ~ "{f';;q ~
-26. ~~~ "5mm!'{l;;q~if~ ~fi-
-27. w;q ~ ij m"Tl"R. 2$. ~'Q~.
-19. ~~ -~ ~~
-30. ~ i f ~ ~ ~ 1R ~Et. 3lUU'll'-8 fc1M~q ~~ m.
-
 ## Provision 31
 
 31. I 1 ).—f.;t.rq ~ <tft m. . fclf.rq-q "if-lR . amtll<iil~-
 35. ifffl bl'U cft;;rA <TTffi ==m
-36. ~ if mfr~ <tIT llfa>. . -u;;q bl'U~-- 00 a .-.l N I 19 (3) ~m:-
-(1) 1mf~ f1'-'lfclfisld
-(i) -u-;;:q~if~:i'ara~~T-iff-ql)mffi@~~-* *clre: ~ ~ 3Jfllf.rqtJ ~'vra'!lml'"'i!~ ~ ~ ' Qll TJo-1 cf,l ~ii~ qrf it -a m m.
-(ii) l'fvlt "fficiiR ~ 1Tll- f.:re"fi@ -qi"q ~ f1Ciljlill( ~:-(~) ~nfis= Q.¼flffll1_)(11 0tih-111;; WRHtmfl <lil ~ ~ll. ~ ~ ~ m ~ ~ ~ ~ if l) ~- ~ ~ -(W) ~ f~fcfit'Eil. if* l)~ 'Q,qi i~f -
-(11) ~ ~ ~""" f~f~<'Eil ~ ~ wf- l) ~ l) l1Tft. ('Ef) 3l1tra@T.
-(2) ~~~-=wt- ~'ltif~~if~~~.~~ l\am~'q{~~~~m ~~-<'I ii) -q- 'lff«l ~ ~ 1ft.,;-:ir 1',,
-(11) ~ (\cUft141 if~ TI, "q'f m,
-(lf) q( W@ ~ ~..qJ~k ~ ~ ~ -rrqi ~. m m,
-(lf) ~ f.fim 3i~@ciidl ~ ~ ~ ~ ~ 1'flrl 'llT (~ ~~<fir~3T'fc0~~1'ictq@T~m. m <~> ~,rq-u-;;iq~~~~l'flilm.
+
+## Provision 6
+
 6. (,) {{t ~ if ~ ~ ~ ~ ~~,fll-f.tffi@' ~~ mfug-l)~ ~... ~i'l'II ' lt ~ ~4~~(2)~~~~~t~.-,t~3'i:iltlt~IBC(~tlT{Vl ·Mil\ia~ ~-~: ~mcuT~.~<fi'fif1qfFint~~V(IIT~~irn.nVTT ~~trro4"'1" ~ (1) *m(ji) 3ffll@,fll-~~~1ltt~ll*~"<R~ffl.
 (2) otl:1TU ( ) at,-rht~q;r~~*"tff"iffil 'lt"tR~q@J~aif(lq;~'q{ ~ 'WIT ~ ~ ~ ~ 'R f.fim 3R' ~ <1i qe.41fftqfn f.rcriif:r, 'llT ~ ~ m~ - -
 7. 'tjffl ~ f.1ceff"4d 'll'T-:nit-f.Jffirn' ~ f.fim ' I i ~ ~ r;Rt ~ 'Um lt ~-~,rc: flRrifira lff f. ~ ~ ~ 'C'T'ff ~-'Q;I', ,r-;; ii-~ ~ ~ ~ ~w~vvs Ei ~ ---:' !~ t i~ i -- N .~i - ' -l - !D - S ' i iiJ-~J rillli! Ji iel .!.!"'a~ ff~ w~ N ll1i1 ,11~1, IJ f i ~ ! ,f; ! 1 r, 'if It" Ii $ ~ I ,I<' f i'" h ~J l\'Ji 1!1.i: I;, l''IEi 1, 11 l!i•I I l. ,.ti til 1-: 1Jnri<;' ltJJ i~ it 1 1'" i~'!f $ 1 --fh ·w h wJ L,. 1 ~ lt'j 1 JI t;~J !?•-h.; it I I· -~ I ~ g ~ &': -~ 'If 'lt I i t•i 1; ,,1 t, I ~ I i ,...! I 1 f'if I: ""'~'if II w i,,,. i ;!J l!I ~,!Jt lr l 11·1 1 1 I ~ j ~ I ! ! f-t, ¥' I-~ I i;,,! ~i ii df 'if ·t :d!,!,f w'w t·'If 'j iji,1 1;; 1~1•d~ -~ ~-~ ~ ,p-~ ~ ~ ~ i ~ I itlt1· ~ ~ cs= f I I I, i ! J ,I! -~ "" 1, ~ ! I j Ii --~i ~-~ f. ~ ~h i~r...,, i ~ ' ~ !I I ! ! ~ t f I~; fp; $= ! ! ~It ! t ~ i I j t ~-~ L! I i, ~i ~ f ' 1' t ft t I I WI u 1-J J f rfH ~ 0\ "ttf ihil~Plr; ~. ft-liq; 18 2001
@@ -312,6 +272,9 @@ FUND OF THE MANDAL 2(. (I TheMandal hall abtih fundtobccallcdlhefundofthcManda.L
 (5) Th dal shall and when required, p uch date as m y be prescribed and th p apply to ucb supplementary bud et.
 CHAPTER-VD no
 REG T AND TE REGISTER
+
+## Provision 25
+
 25. (I) The Maadal lbal cause IO be mainca.incd in the presaibcd manner a register of Pnctiti in Mode.-. Modiciac ud Sur-gecy i"Actil:J CCS to be known the t.a.lc Rc1isw". who po$liiC$S any of cbc tcCOg1liz.cd qualificati \!'.Id~~- bc lhc duty of the Scccecay to keep I.be Re · i accordanoe with pr m, visiom of dus Aa ud of uy oolers made by the Manda! and from time to lime re i ,,, the register and publish it in the official gaz.elt, in ch manner m "J be prescribed.
 (3) State Register shall be deemed be a public document wilhin Lhe m ning of he lndian E idence Act. 1872 and may be pro ed by copy published in lhe o 1cial gazette. p eldM, 26. The Mandal may upoa refm:ace Scm:wy orothc:rwiie by order, prohibit the cnuy in, .. pmlikeauyla, or order the removal from the Sl&lc Re i lhc name of any person:-oe-1". ( \ o bas been $Cnlcn d by criminal coon to imprisonment for an of cnce indi ating m th opinion ofthcMandal ucb d ect in haracl r would rendenhe cnr llment orcon tinuan of his name in th Si.ate RegisLer unde 1rnble; or
 (b) Whom the ~ fter nable inquiry bas f un guilty of infamous c nJucc rn any pro£ ion re peel by a majority oft o thirds of th membc Pl\ nl and voting at th meeting. i Pro ided lha no der shall be p under I.bis cctioo ithout giving reaso I opprow-nity of being heard to the person concerned.
@@ -357,6 +320,9 @@ STAIBMENT OF OBJECTIVES AND REASO S
 (c) Four months in a Communicy Health Centre.
 (d) Four months in a Di tri t Hospital (one month ch in bstetrics Depanmenl, Pa ialric!> Depan m nt, Medicine Department and Surgery Department) Th Chi I Medical Officer of the dj trict concerned, hllll issue a cen.ificate on lh basi of those i · ucd hy Lhc departmenls concerned af~ r uccessful completion of the ro ting internship... By order a.nd in lhe. name or the Govern r of Chhau i garh. B. L. AGRA AL. rctary. 0iilti IG ~. ~ 23 ~ 2007 478 (3) CHHATnSOARH ACT ( o. 9 of 2007 ) THE CHHATTISGARB CJDKITSA MANDAL (SANSBODBAN) ACT, 2007 An Ad rurtber to amend the ChhatthgarkChlkitsa Manda) Adhiniyam, 2001 (No. 7 of2001). Be it enacted by I.be Cbhattisgarh Legi laturc in the FJfty-ei gbth Y car of the Republic ofI ndia, as follows:-I. (1) Thi Act may be called the Chbattisgarh Chikitsa P4andal (Sanshodhan) Short title and C«a Adhiniyam.. 2007. mmammL
 (2) It shaU oome i.nto force from the date of its pu lication in the Official Oaz.ette.
+
+## Provision 2
+
 2. In Section 2 of the Chhattisgarh Chi.kits& Ma1lda Adhiniyam.. 2001 (No. 7 of2001) Amadmmt or Sec-(bercinafter referred to as the Principal Act).- lioa. For clause (c), the following clause shall be substituted, namely:-"(C) "Medicine" means, Modem and Holistic Medicine and all its branches."
 3. In the Principal Act and i Schedule wherever the words "Practitioner in Alternative Medicine" occur, they hall be substimed by the wordS "Practitioner in Modem and Holistic Medicine". n -~, m ~. ~ 3R c f'1'@ ~ ~ m; ~ - 114J-009n00312.0-01-03. '' >%-m~~-~ 2-u'dl~•,4 ~38 fb'. 1'. ~ 30-5-2001. II ( 3ttUtll<0I ) en ~ ~ Q I ~Id 228-at ~ ~. ~ 23 atrmf 2007-'fm,, ~ 1929 fcttn4l cfill.f ~ ~ ~ ~1111ffif~.~ ~ ~ 27 atTffit 2007 ~ 74SOl1ft. 1s1n1-at111L/B. Tt.101. eiilt-1 14 ~lNt~ f?li::t~r&a a1fl1Pl4q f.im"q'{~ 11-oa-2001 ~ w:dlt w, ~ ~ l\ aa(tA:ll<I<. ~ ·~.~~ 478 (1) 23~2007 ~lffifl' I~ ~ ( ~ 9 lr-1.2007) &iftft•lf f'itPcfiit4t ~ ~. 2001 ( ~ 7 W{. 2001 ) W 3frt limftra ~ tu arlbf.t ~ ~ ~ ol{dlcl➔~ cfff if mfttt•lif ~~-ml F-IL-tfclf&a lilt 'q 'Zll ~ ii:-. wtiht 14 ficl%t\lt lffil ac~f.tqq, 2001 ( ~ 7 v-t_ 2001) (.it~~~" I@ ~ % lill if f.tf& t), "4>i qm 2if,-J. • 11.l't 4'.4l\+ul{1Will ~ •.- qf u-or.s,~l.Jle€ <-'N« ~ • ' ll ~~ 1K • · ~ f" ~it-a-1'1afR4 WlR" ~ ' 7450ftt. 181n1-avsll./W. 'll./07. -'llffil ~~ ~ ~ 348 (3) ~ ~ 1f Yffltll •~ f-ccf•te ~ f-tq'i, "1007 (ffi'i 9 lfl.2007) fiJ ~ ~ ~ ~lfflV<fiR °i ~Y<51ftsa f.f;1=T ~ t. dffl~•i % l JGq'q@ % -;nq "Q tTtn dfl~flljtil(, ~ fttr c51{{, oll-lW<R
 

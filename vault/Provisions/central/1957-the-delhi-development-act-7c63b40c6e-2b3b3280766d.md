@@ -42,10 +42,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 THE DELHI DEVELOPMENT AUTHORITY AND ITS OBJECTS
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 3
 
 3. The Delhi Development Authority.—(1) As soon as may be after the commencement of this Act, the Central Government shall, by notification in the Official Gazette, constitute for the purposes of this Act an authority to be called the Delhi Development Authority (hereinafter referred to as the Authority).
@@ -328,11 +324,6 @@ Provided that no such order shall be made unless the owner or the person concern
 
 31B. Appellate Tribunal.—The Appellate Tribunal or Appellate Tribunals constituted under section 347A of the Delhi Municipal Corporation Act, 1957, (66 of 1957) shall be deemed to be the Appellate Tribunal or Appellate Tribunals for deciding appeals under section 31C, and the provisions of section 347A and section 347C of the Delhi Municipal Corporation Act, 1957, and the rules made thereunder, shall, so far as may be, apply for the purposes of this Act as they apply for the purposes of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 347A]]
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 347C]]
-
 ## Provision 31C
 
 31C. Appeals.—(1) Any person aggrieved by any of the following orders made under this Act, may prefer an appeal to the Appellate Tribunal, namely:—
@@ -352,10 +343,6 @@ Provided that the Appellate Tribunal may entertain an appeal after the expiry of
 (2) The provisions of sub-sections (2) and (3) of section 31C and the provisions of section 347C of the Delhi Municipal Corporation Act, 1957 (66 of 1957), and the rules made thereunder, shall, so far as may be, apply to the filing and disposal of an appeal under this section as they apply to the filing and disposal of an appeal under the said section 31C.
 (3) An order of the Lieutenant Governor on an appeal under this section, and subject only to such order, an order of the Appellate Tribunal under section 31C and subject to such orders of the Lieutenant Governor or an Appellate Tribunal, an order of the Authority, officer of the Authority, local authority or competent authority referred to in sub-section (1) of that section shall be final.
 Explanation.—In sections 30, 31, 31A and 31D, “competent authority” in relation to a local authority means any authority or officer of that local authority empowered or authorised to order demolition or stoppage of buildings or works, in accordance with the provisions made by or under the law governing such local authority.
-
-**Citation candidates**
-
-- [[Provisions/central/1957-the-delhi-municipal-corporation-act-cdd886f44a-066871cd769e#Provision 347C]]
 
 ## Provision 31E
 

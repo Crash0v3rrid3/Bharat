@@ -44,10 +44,6 @@ REGISTRATION OF INVESTMENT ADVISERS Application for grant of certificate.
 Provided that a person acting as an investment adviser immediately before the commencement of these regulations may continue to do so for a period of six months from such commencement or, if it has made an application for a certificate under sub-regulation(2) within the said period of six months, till the disposal of such application.
 (2) An application for grant of certificate of registration shall be made in Form A as specified in the First Schedule to these regulations and shall be accompanied by a non-refundable application fee to be paid in the manner specified in Second Schedule. Exemption from registration.
 
-**Citation candidates**
-
-- [[Provisions/central/2011-the-securities-and-exchange-board-of-india-substantial-acquisition-of-4dd3ad2c2c-8c883a8d7473#Provision 2]]
-
 ## Provision 4
 
 4. The following persons shall not be required to seek registration under regulation 3 subject to the fulfillment of the conditions stipulated therefor,—
@@ -305,8 +301,4 @@ CODE OF CONDUCT FOR INVESTMENT ADVISER
 9. Responsibility of senior management The senior management of a body corporate which is registered as investment adviser shall bear primary responsibility for ensuring the maintenance of appropriate standards of conduct and adherence to proper procedures by the body corporate. U. K.SINHA
 CHAIRMAN
 SECURITIES AND EXCHANGE BOARD OF INDIA
-
-**Citation candidates**
-
-- [[Provisions/central/1992-the-securities-and-exchange-board-of-india-act-593255983c-5119161b246a#Provision 12]]
 

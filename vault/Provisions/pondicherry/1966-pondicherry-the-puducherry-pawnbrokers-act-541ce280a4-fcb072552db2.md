@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 5. Pawnbrokers to exhibit their names over shops, etc. – Every pawnbroker shall --
 (a) always keep exhibited in large characters over the outer door of his shop or place of business his name with the word Pawnbroker in the chief language of the locality; and
 (b) always keep placed in a conspicuous part of his shop or place of business so as to be legible to all persons resorting thereto the information required to be printed on pawn tickets by rules made under this Act in the chief language of the locality.
+
+## Provision 6
+
 6. Interest and charges allowed to pawnbrokers.-*(1) Notwithstanding anything contained in the Decree dated 22nd September, 1935, no pawn broker shall charge interest in respect of a loan on a pledge at a rate exceeding such rate as the State Government may, by notification, fix from time to time:
 Provided that the rate of interest, as may be fixed by the State Government, shall be correlated to the current bank rates of lending, as may be fixed by the Reserve Bank of India, from time to time.
 (2) A pawnbroker may demand and take from the pawner such charges and in such cases as may be prescribed.
@@ -83,6 +86,9 @@ Provided further that within twenty-four hours of the removal of the books, acco
 11. Redemption of pledge. – (1) Every pledge shall be redeemable within one year from the date of pawning, exclusive of that day; and there shall be added to that year of redemption seven days of grace within which every pledge shall continue to be redeemable.
 (2) A pledge shall further continue to be redeemable until it is disposed of as provided in this Act, although the period of redemption and days of grace have expired.
 Explanation. – Where the contract between the parties provides a longer period for redemption than one year, the provisions of this section shall be read and construed as if references to such longer period had been substituted for the references to the period of one year therein.
+
+## Provision 12
+
 12. Sale of pledge and inspection of sale book. --- (1) Subject to the provisions of any other law, a pledge pawned shall not be disposed of by the pawnbroker otherwise than by sale at a public auction, conducted in accordance with such rules as may be prescribed.
 (2) (Omitted)
 (3) At any time within three years after the public auction the holder of the pawn-ticket may inspect the entry relating to the sale either in the pawnbroker’s book or in such catalogue of the auction as may be prescribed.

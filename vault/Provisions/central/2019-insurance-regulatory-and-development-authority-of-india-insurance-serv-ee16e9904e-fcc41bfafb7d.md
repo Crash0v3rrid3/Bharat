@@ -45,10 +45,6 @@ SCHEDULE-III Types, procedure and conditions for Life and General Insurance prod
 (iv) Service charge for each type of the service.
 (v) The policy servicing details may include: a) Process for printing of the policy b) Process for printing of endorsement c) Process for collection of premiums and remittance to insurers d) Process for change of address e) Process for Assignment / Nomination / Change of Nomination f) Process for assisting in revival g) Process for Partial Withdrawals h) Process for Surrender Benefit Claims i) Process for Death Claims j) Process for Maturity Claims k) Processes for other Service operations as may be specific for the products. 4) Every insurer shall have the following documents in the Policy Servicing Manual: a) Name of the product b) Copy of the on-line e-proposal form to be used in the CPSC Centre. c) Copy of the Policy document to be printed at the CPSC Centre with e-policy stamping / e-signature, etc. d) Copy of the forms to be used such as i. Nomination Form ii. Change of Nomination Form iii. Assignment Form iv. Revival Form v. Partial Withdrawals Form vi. Survival Benefits Form / Death Claim Form vii. Maturity Claim Form viii. Any other form that the insurer will require for servicing the Policy 5) The insurers shall accept the insured’s/ policyholder’s biometric thumb impression on the proposal form and biometric IRIS instead of obtaining a wet signature on the proposal form, as his/her consent of the proposal form.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 64VB]]
-
 ## Provision 3
 
 3. Conduct in matters relating to Sales practices. —The CPSC-SPV through the RAP and VLE-Ins shall:
@@ -156,8 +152,4 @@ SCHEDULE-VII (Regulation 21) Amendment to Insurance Regulatory and Development A
 ## Provision 1
 
 1. Regulation 2 – Definitions d) “Insurance Intermediary” is as defined in Section 2(1)(f) of the Insurance Regulatory and Development Authority Act, 1999 and for the purpose of this regulation includes -Insert “4A. Common Public Service Centre-SPV” after “4. Insurance Marketing Firm”.
-
-**Citation candidates**
-
-- [[Statutes/central/1999-the-insurance-regulatory-and-development-authority-act-426a94816c-fd166374b94f]]
 

@@ -80,10 +80,6 @@ Provided that the State Government may, on the recommendation of the Hi;;h Court
 CHAPTER III
 APPELLATE JURISDICTION
 
-**Citation candidates**
-
-- [[Provisions/central/1925-the-indian-succession-act-8a7b550b8c-ac3f9304ac47#Provision 388]]
-
 ## Provision 13
 
 13. Appellate Jurisdiction,.—(I) Save as otherwise provided by any law for the time being in force, appeals from decrees or orders of Courts exercising original Jurisdiction shall lie as follows:~

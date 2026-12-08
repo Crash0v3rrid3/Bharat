@@ -143,7 +143,7 @@ Explanation shall be substituted, namely:— '4Eoplanation.—In this section, t
 
 **Citation candidates**
 
-- [[Statutes/west-bengal/1956-west-bengal-the-howrah-improvement-act-d296b4df55-f77800df3afc]]
+- [[Additional Documents/act/state-west-bengal/5f72cea25bd95e9e-b3b4d1e24d9f]]
 
 ## Provision 37
 
@@ -168,7 +168,7 @@ Explanation shall be substituted, namely:— '4Eoplanation.—In this section, t
 
 **Citation candidates**
 
-- [[Statutes/west-bengal/1956-west-bengal-the-howrah-improvement-act-d296b4df55-f77800df3afc]]
+- [[Additional Documents/act/state-west-bengal/5f72cea25bd95e9e-b3b4d1e24d9f]]
 
 ## Provision 43
 
@@ -213,11 +213,6 @@ Explanation shall be substituted, namely:— '4Eoplanation.—In this section, t
 56. in sub-section (1) of section 327, for the words "under this Act", the words and figures "under the Calcutta Municipal Act, 1923, as in force in the municipality of Howrah or under the Bengal Municipal Act, 1932, or under this Act" shall be substituted;
 57. in sub-section (2) of section 330, for the words and figures "under the Calcutta Municipal Act, 1923, or under this Act", the words and figures "under the Calcutta Municipal Act, 1923, as in force in. the municipality of Howrah or under the Bengal Municipal Act, 1932, or under this Act" shall be substituted;
 58. in sub-section (2) of section 337, for the words and figures. "section 6 of the Presidency Small Cause Courts Act, 1882, or section 25 of the Provincial small Cause Courts Act, 1887, as the case may be,", the words "section 25 of the- Provincial Small Cause Courts Act, 1887," shall be substituted; The Howrah Alitnicipal Act, 1965.(cid:9) 15 (Schedule B.)
-
-**Citation candidates**
-
-- [[Provisions/central/1882-the-presidency-small-cause-courts-act-286eff4867-f5554714c6ab#Provision 6]]
-- [[Provisions/central/1887-the-provincial-small-cause-courts-act-64a9c26f40-56e5e7dabcac#Provision 25]]
 
 ## Provision 59
 
@@ -300,5 +295,8 @@ Explanation shall be substituted, namely:— '4Eoplanation.—In this section, t
 82. in Schedule XIV,—
 (a) in sub-rule (3) of rule 20, the word "unfiltered" shall be omitted;
 (b) in the proving to sub-rule ( ) of rule 30, the word "unfiltered" shall be omitted;
+
+## Provision 83
+
 83. Schedule XXIII shall be omitted. 1VBGP066/7-0,14.-511'!
 

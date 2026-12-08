@@ -70,10 +70,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER II
 SUBSCRIPTION TO BROADCASTING SERVICES RELATED TO TELEVISION
 
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 3]]
-
 ## Provision 3
 
 3. Provision of broadcasting services related to television.— (1) Every distributor of television channels shall, before providing broadcasting services related to television, set up and operationalize subscriber management system integrated with conditional access system for ensuring efficient and error-free distribution of encrypted broadcasting services related to television to the subscribers by recording and providing individualised preferences for channels, billing and refunds and the distributor shall ensure that such subscriber management system complies with the provisions of the applicable regulations and the tariff orders notified by the Authority from time to time.

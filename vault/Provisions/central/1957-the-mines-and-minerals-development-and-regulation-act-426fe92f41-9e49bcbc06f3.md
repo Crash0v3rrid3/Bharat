@@ -561,7 +561,3 @@ THE SEVENTH SCHEDULE See sections 3 (aaa), 10BA(2) and 10BA(3) Minerals
 28. Zinc bearing minerals.
 29. Zirconium bearing minerals and ores including zircon.
 
-**Citation candidates**
-
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
-

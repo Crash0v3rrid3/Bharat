@@ -36,10 +36,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (m) “State Government” means the (Government of Goa).
 CHAPTER II Establishment and Constitution of the Corporation
 
-**Citation candidates**
-
-- [[Statutes/punjab/1894-punjab-the-land-acquisition-act-339ee3e3bb-4606209d7b2c]]
-
 ## Provision 21
 
 21. Deposits.— The Corporation may accept deposits on such conditions as it deems fit from persons, authorities or institutions to whom allotment or sale of land, buildings or sheds is made or is likely to be made in furtherance of the objects of this Act.

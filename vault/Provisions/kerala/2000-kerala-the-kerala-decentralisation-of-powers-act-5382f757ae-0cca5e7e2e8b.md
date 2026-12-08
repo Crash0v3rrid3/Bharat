@@ -11,6 +11,44 @@ Original: [[Statutes/kerala/2000-kerala-the-kerala-decentralisation-of-powers-ac
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 4
+
+4. Amendmc1>t to Act II of I890.-Jn the Madras Canals and Puhhc Ferries Act, 1890 (Madras Act II of 1890),-(I) m section 3 after the definition of the term "ferry" the following ~hall be mse ted, namely·-""2'v1unicipa1ity" means a to.l'n pancha)at, municipal counCil or a muniCipal corporatwn comtltuted under sectwn 4 of the Kerala Mumcipality Act, 1994 (20 of 1994), "Panchayat" means a vllla3c panchayat, constituted under sectwn 4 of the Kerala Panchayat Raj Act, 1994 (13 of' 1994).";
+(2) for s~ct n 6, th~ followmg sections shall be substituted namely -"6. Power of a Munzcrpalzl)· or a Panchayat to fix fees and rates of toll and to cstablzsh toll statzons -(I) The Panchayat or municipality may from tunc to ttme-
+(a) fix rates of fees payable for the licensing or registration ofve%els,
+(b) With the ptior permtssion of the Government estabhsh statwns at which tolls be levied on along a canal or on passengers, vehtcles, animals or goods landed thercfwm, and fix the rates of
+(c) fix fees for the use of pubhc landmg places, wharves, pters, Jetttes, do::k~, basms, lie-byes, s1dm_ss, shed> or warehouses wluc.h arc owned by them and provided for the accommodation of vessel~ usmg a canal of good'> passengets canied or to be carried thereon and for dem,urage on ves.,cl'i or goods dctamed therem.
+(2) An 01dcr of~uch tolls or fees undCl clauses (b) and (c) ofsub-~ectwn (I) shall be exlubited to public v1cw m Engli~h and the vern..c.ular language of the chstnct at the places where such tolls or are leviable 61\ Tranifer of exzstzng femes to Munzctpalztzes and Panclzayats.-All the fcrnes of the Government shall by v1rtue of tins secuon be transfened to the i'dumcipalny or the Viliage Panchayat as the case may be, for management.", ( ) for section 10, the following sectwn shall be substttuted, namely.-'I 0 Po,,:er of Munzczpalzl) or Panclza;•at to provzde for management of femes.-(!) A MumCipahty or a Panchayat may-290
+(a) provide for the management of any public ferry; or
+(b) authorise any person to convey passengers, animals, vehicles or goods across a channel by meam of vessels at any public ferry.
+(2) All vessels used by a person authonsed under clause (b) of sub-sectiOn ( 1) shall be licensed and the Mumc1pality the OI Panch.1yat, as the case may be, may fix the fees payable for such licence.
+(3) In the cases referred to in clauses (a) and (b) of sub-sectiOn (I) the muniCipality or the panchayat may levy charges at such rates as they may fix upon passengers, ammals, vehicles and goods conveyed across the ferry. /
+(4) A notice m English and Malayalam specifymg th(' charges leviable at a ferry under ~ub-scctwn (3) shall be exhibited to public view on each side of the feuy "; ( 4) after section I 0, the followmg section shall be inserted, namely:-" I 0 \ Power to take actzon for default by a Panchayat or a A1umcz-pahf)' -- ( ) If at any time, It appears to the Government that a pa.nchayat or a mumopahty has made defa.ult m performmg any duty unposed by or under this Act or in carrymg out any order<. lawfully issued by the Government, the Government may, by order wntmg, fix a penod for the.performance of such duty, or the car ymg out of such order.
+(2) If such duty IS not perfm·med or such 01der IS not carl'led out witlun the penod fixed under sub-sectiOn (I). the Government may, after giving a reasonable opportumt\ to the panchayat or mumo pahty, as the case may be, to explam why furthe1· action under tillS sectiOn may not be pursued, appomt any officer or authonty to perform the duty or to carry out the functions a.nd may direct that the expenses mcurred therefor shall be paid from the fund of the Panchayat or the Mu111Clpahty, as the case may be, w1thm such tune as may be ~pecdied by the Goveinmcnt ", Sectwn 22 shall be omitted 'l. Amen1ment to Act III cif 1939 -In the Madras Pubhc Health Act, 1939 (Madras Act III of 1939),-
+(1) sectwn I fo snb-~ectwn (2), the follo.vmg sub-~~ction ~hall he substituted, namely -~91 "(2) It extends to the whole of the Malaba D1stnct and the Kas.ugod taluk of south Kanara d1stnct as defined m clause (b) of of the States Rcmgamsatwn Act, 1956 (Central Act 37 of 1956)", ( ) Section 2 shall be Omitted;
+(3) m sect1on 3, -
+(a) clause (3A) shall be omitted,
+(b) for clauses (8) and (9), the following clauses shall 1espectively be substituted, namely.-"(8) "Executtvc Authority" means any functionary of the loc,1l authouty concerned, who IS vested with general excctttive powc1s under the Kcrala P,mchayat Raj Act, 1994· (13 of 1994) or the Kerala Mumc1pality Act, 1994 (20 of 1994) or the local Tahs1ldar, as the case may be,
+(9) "Ell.ecutJve Office1" means the paid officer, if any_ of the local authonty who With general cxecuttve powe1s in the local area for which such authouty Is constituted under the Kerala Panchayat Raj Act, 1994 ( 13 of 1994) or the Kerala MumCI pa!tty Act, 1994 (20 of 1994) o·ri' • a•n. y. officer subordmate to the local Tahsil dar, as the case may be,
+(c) for clause (20), the following shall be substituted, namely:-"(20) "local authority" means a panchayat at any level con under sect1on 4 of the Kerala Panchayat Raj Act, 1994 (13 of 1994) or a mumcipality constituted under sectiOn 4 of the Kerala Mumupahty Act, 1994 (20 of 1994)";
+(d) fm clause (36) the followmg clause shall be substituted, namely:-"(36) "Urban local authouty" means a mumcipahty con 5tltuted under section 4 of the Kcrala MumCipality Act, 1994 (20 of 1994.) ·". ' '
+(4) m 4,-
+(a) m sub--;cctiOn ( l), the words "of Madras" shall be omJtted.
+(b) and m subsequent sectwns for the words "D1rector of Public Health" wherever they occur the words "Du ector of Health Services" shall be substituted;
+(5) for section 9, the following section shall be substituted, namely.-292 "9. Appointment or nommation of health officer.- ( 1) Every v1llage panchayat and mumcipahty shall have a Health Officer.
+(2) Where in the area of a villa({e panchayat or municipality chen· is no health officer posted, the Government may nominate a mcdiGal officer scrvmg any health mstttuuon under the comml of the village panchayat or municzpahty, as the case may be, to funcllon as the Health Officer ex-o.fficzo of that v1llage pancha yat or mumc1pah tv.
+Provided that if no such medzcal officer as aforesaid is available for nomination, the Government may nommatc a mcdtcal officc1· under the control of a nearby Village Panchayat or Mumcipality to function as the Health Officer e>.-oj}iczo "; (6 ) after section 16, the following section shall be inserted, namely:-"16A. Local authonty to manage health znstztutzons.-( I) The local authority shall manage health mstitutions transfened to 1t by Government.
+(2) No sale, mortgage, lease, pledge, "c.harge or tramfer r,f possession of any land appurtenant to a health institUtiOn transferied to a loc.il authonty shall be made and such land shall not be u-;ed for any purpose other than the purposes for which 1t was transferred to a local authority.
+(3) The Government may issue directions to the local authority on matters relating to health pohcy, planmng for health faCilities, standards to be maintained, mode of admmJstration and 1t shall be the duty of the local authority to can-y them out.";
+(7) section 143 B shall be omitted.
+
+## Provision 6
+
+6. Amendmmt of Madras Act 18 of 1943.-ln the Madras lru~ation Works (Repairs, Improvement and ConstructiOn) Act, 1943 (Madras Act XVIII of 1943),-( I) to section 6, the following explanation shall be added name!y:-''Explanation.-For the purpose of this section, 'District Collector' means the Secretary as defined m clause (43) of sectiOn 2 of the Kerala Mumcipahty Act, 1994 (Act of 1994) or m clause (XL) of Section 2 of the Kerala Panchayat Raj Act, 1994 (Act 13 of 1,94)
+(2) in sub-section (I) of section 7,-
+(i) the words "Fort St. George" shall be omitted; 293
+(it) for the wo ds "to any person or authority subordinate to the State Government"· the words "to the Panchayat and Mumct paliues, as the case may be, constituted under the Kerala Panchayat Raj Act, 1994 (13 of 1994) and the Kerala Municipality Act, 1994 ( of 1994) respecttvely", shall be substituted.
+
 ## Provision 7
 
 7. - /.—Amendment to Madras Act VII of 1941.-ln the Malabar lrrigct tion Works (Construction and Levy of C~s~) Act, 1947 (Madras Act VII of 1947),-( ) in section 2,-( ) clause (a) shall be relettered as clause (aa), and before clause (aa) as so relettered the followmg clause shall be inserted, namely-"(a) "Collec.or" means the Sec etary as defined in clause (:XI.) of sectiOn of the Kerala Panchayat RaJ Act, 1994 ( 13 of 199'!) or m dame (43) of section 2 of1he Kcrala Mumctpahty Act, ~>i ( of 1994),"; ( ) clause (d) shall be relettered as clause (db) and before clause (db) as so relettered the followmg clauses shall be inserted, namely.-"(d) "Mumcipality" means a Mumctpahty constituted undet section 4 of the Kerala Mumctpality Act, 1994 ( of 1994),
@@ -21,6 +59,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) m Section 7,-
 (a) in sub-sectwn (1), the words "Fort St. George" shall be omitted;
 (b) for clause (b) of sub-section 2, the followmg clause shall be substituted, namely:-"(b) The delegation of the powers of the Government under sectwn 3 to the Panchayat constituted under section 4 of the Keral a Panchayat Raj Act, 1994 (13 of 1994) or to the Mumcipality con stituted under sectwn 4 of the Kerala Municipahty Act, 1994 (20 of 1994) 01 any other authotity or any officer of the Govctnmcnt ;ond the control and reviswn of the acts and proceedmgs of any such au thou ty or ofllcer. ".
+
+## Provision 9
+
 9. Amendment to Act 34 of 1950.-In the Travancore-Cochin Ftsherie~ Act, 1950 (34 of 1950),-( 1) m section 2, after the definition of "Fixed engine" the following definitiOn shall be inserted, namely.-" "local authority'' means a village panchayat constituted under sectiOn 4 of the Kerala Panchayat Raj Act, 1994 ( 13 of 1994) or a muntclpzhty constituted undc section 4 of the Kcrala Municipality Act, '9'H (20 of 1994),"; ,2) m sectwn 6 for the words "one hundred rupees" the words "one thousand rupees" shall be substituted;
 (3) in sub-sectwn (I) of section 7, for the words "two hundred rupees" the words "two thousand 1·upees" shall be substituted;
 (4) in sub-section (I) of section 8, for the words "two hundred rupees" the words "two thousand rupees" shall be substituted,
@@ -34,6 +75,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) for clause (1), the followmg clause shall be substituted, namely-"(t) "Collector" mcam the Dt~tnct Collector or Secretary of a village panchayat or a mumctpahty nottfied by the Government for thts purpose '. , (b) aftet clause (u), the followmg clauses shall be inserted, namely·--...( "(m) "Mumeipahty" means a mumcipahty constituted under sectton 4 of the Kerala Muniopahty Act, 1994 (20 of 1994);
 (tv) "Panchayat ' a vtllage panchayat constttuted under ~ection 4 of the Kerala Panchayat RaJ Act, 1994 (13 of 1994).".
 (2) after section 3, the followmg section ~hall be mserted, namely:-291) ' 3A. ExPrczse of the powers of Government by the panclzayaf or municzpalzty -The powers conferred on the Government under this Act cxccpt the power under sub-section (2) of section 7 shall be "' exercised by the Panchayat or Mumcipality or such authonty or ' Officer as 1t may authonse subjeCt to such conditions and restrictions as may be specified by the 'Government by notification in the Gazette.".
+
+## Provision 11
+
 11. Amendment to Act I 6 of I 955.-In the Travancore-Cochin Public Health Act, 1955 (XVI of 1955),-( I) m section 2,-
 (a) clause (6A) shall be om ~ted;
 (b) for clause (10), ·the following clause, shall be substituted, namely:--"(10) "Executive Authonty" means any functionary of the local authority concerned, who is vested with general executive powers under the Kcrala Panchayat RaJ Act, 1994 (13 of 1994) or the Kerala Mumcipahty Act, 1994 (20 of ~ ) or the local Tahsil dar, as the ca•.e may be;";
@@ -46,6 +90,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) No sale, mortgage, lease, pledge, charge or transfer of possessiOn of any land appurtenant to a health mstitutwn u·ansferrcd to a loc<tl auth0nty shall be made and such land shall not be used for any purpose other than the purposes for which 1t was transferred to a local authonty
 (3) The Govemment m..1y Issue directiOns to the local authority on matteJ"s relatmg to health policy, planning for health faCilities, standards to be mamtamed, mo::lc of admmJstratiOn and It 5hall be. the duty of the local authonty to carry them out.".
 (5) SectiOn 154A shfil! be omitted. 12 Amendment to Acl 3 tif,1955 -In the Madras Irngatwn (Levy of Betterment Contnbutwn) Act, 1955 (Madras Act 3 of 1955) aftll' sect1on 12, the followmg sectwn shall be inserted, namely.-"12A Exemsc of the powers ~/ Government by the Vzllagf' Panchayat or the Mumc:palzty and tts employees -The powers conferred on chc Government under this Act except the power under section 13 shall, subJect to such conditions and restnct10ns as may be prescribed, be exerc1scd by the Village Panchayat or Mumcipahty, as the case may be, constituted under the Kerala Panchayat Raj Act, 1994 (13 of ' 298 1994) and the Kerala Mumctpality Act, 1994 (20 of I 994) rcspe ctively or such other authority or officer as it may authonse, m respect of 1rngat.10n works other than maJOr proJects ".
+
+## Provision 13
+
 13. Amendment to Act 7 of 1956.-In the Travancorc-Cochm Irri gation Act, 1956 (7 of 1956),-
 (1) m sect10n 2,-
 (a) for clause (1), the followmg clause shall be substituted, namely:--"(I) "Collector" means the Distnct Collector or Secretarv of a Panchayat or a Mumcipahtv notified by the Go\'etnment for this purpose;"; t ~: ) after clause (10), the followmg clause shall be inserted, namely:--"(!Oa) "Mumcipahty" means a. muntCipa!tty constituted under section 4 of the Kerala Mumcipahty Act, 1994 (20 of 1994),";
@@ -89,6 +136,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (a) Pre-primary Schools and P:1· Village Panchayat having juris mary schools in 1u ral areas chctwn oVer the area m wh1ch I the school ts situate. I J J 303
 (b) High Schools (mcludmg lo\\cr DistriCt Pancha) at ha"mg JUns pnmary or upper prima y diCI!on er the area in v. hich \ secuon attached to !ugh the <chool situate. IS schools) and h1gher secondary schools in rural areas
 (c) Pre-primary ~chools, primary Muninpahty havmg JUTi~dJctlon schools, Upper pnmary over the a~ca m wh1ch the school schools. high ~chools and IS ~i tua te. higher secondary schools;n urban areas
+
+## Provision 5B
+
 5B. Rerlrzclzon on ahenalrnn of proper/)' of Government Schools.-Not w1th5tanding anythmg contained any law for the time bcmg in fmcr_· or m any dec1ee, judgement or order of any court, no sale, mortgage, lease, pledge. charge or transfer of posse<~ion of any l,md appurtenant to a Government School ve~ted wlth a local authouty under section 5A ~hall be made and mch land shall not be used for any purpose other than <"du<:ational pu rP,Oscs:
 Provided that nothmg contamed m this section shall proh•bit ~urrender of any such land With the permisSion of the Government for the purpose of widemng of any road.";
 (3) after ~ectton I 0, the followmg section ah all be inserted, namely-"I OA. TemporarJ appozntment of teachers.-Su.bJcCt to ~uch terms and conditiOns as may be prcscnbed by the Government, the local authontymay make tempmo.1y appointment toany tcmporaryvacancy of a teacher Ill any ~chool under its management through the Employ ment Exchange f10m arrong persom \dJO po~sr~s quahf.u t on~ pre~cnbed under sectiOn 10, and such appointment shall be made only upto the date of closmg of the school for the annual vacation or till a regular candidate~~ appointed agamst such vacancy, whichever 1s earlier ''; ·- \
@@ -105,6 +155,9 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (5) The electiOn of the members of the Di~trict Educational Authollty shall be conducted such manner as may be pre~cribed
 (6) The term of office of a member elected or· nommatcd to fill a <a sual vacancy shall be for so long only as the member whose place has been filled '~ otiid h<I\'c been cnutlcd to hold office If the vacancy had not occurred. 305
 (7) It shall be lawful for the District Educational Authority to cxerose its powers under this Act notwithstanding any vacancy m the Authonty.
+
+## Provision 18
+
 18. Functwns if the Dzstrzct Educatwnal Authorzt;•.-The District Educational Authority shall,-
 (i) assess the educational needs of the district by conducung surveys or otherwise and prepare each year, schemes for the develop ment of education and submit the same to the Di5tnct Planmng Committee mcluding the necessit), If any, for opemng new schools or upgradmg of existing schools;
 (ii) supervise the implementation of the schemes related to the health and nutrition of school children;
@@ -114,6 +167,9 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (6) In section 34 for the words "Education Department" the word "Education Department or the local authority" shall be sub stituted;
 (8) For section 34A, the following sectiOn shall be substituted, 11amely.-"34A. Drznkzng water and tozlet Jaczlztzes schools- The manager of every a1ded school or recogmsed school shall arran12e adequate toilet and dnnkmg water facihtic~ in the 5chools and furni'h a report to the Secretary of the local authority on such arrangements before the beginning of each academic year. 306
 (2) On receipt ofareport under sub-section (1), theSecretary of the local authonty or the officer authonsed by him in this behalf shall impect and certify the adequacy of the arrangements made by the manager under that sub-sectiOn. { ) The local authority shall arrange adequate toilet and drinking water facilities in the school& the management of wh1ch are vested m 1t under secuon 7A.". I 9 Amendment of Act 30 of 1960.-In the Keraia Government Land A~s gnment Act, 1960 (30 of 1960) the ex1sting section 3 shall be numbered as sub-section (I) of that sectiOn, and after the sub sectiOn so re-numbered, the following sub-sectiOn shall be mserted, namely-"(2) No Government land assignable for public purpose may be assigned under sub-sectwn (I) without consultmg the local authority as defined m ~he Kerala Panchayat RaJ Act, 1994 ( 13 of 1994) or the Kerala Mumc1pality Act, 1994 (20 of 1994) a~ the c.'se may be, and if such local authonty 1eqmres such land, for carry ing out any of the functions assigned to it, Government rna) set apart •,uch land for that pmpose.".
+
+## Provision 20
+
 20. Amendment of Act 37 of 1961.-ln the Kerala Survey and Bound.wcs Act, 1961 (37 of 1961), after sectiOn 4, the foiiO\~ing section shall be Inserted, namely:-. "4A. Government may dzrect the survry and demarcat1011 of atry land; bPlongzng to local authorzty -Whenever a local authority as defined m the Kerala Panchayat RaJ Act, I 994 (I 3 of 1994) or in the Kerala Municipality Act, 1994 ( of 1994) requests the Government for ~m·veying and demarcating the boundaries of any la,nd vested or owned by 1t, the Government or any officer or authonty authonscd by the Government in this behalf, by notification in the Ga.tettc shall get the land surveyed and demarcated "
 21. Amendment to Act 26 of 1961 -In the Kerala Cattle Trespass Act, 1961 (26 of I96I),-(I) In section 2,-
 (a) clause (2) shall be onutted,
@@ -137,6 +193,9 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (9) in sub-section (1) of section 15, the words "or by such officer, as the case may be" shall be omitted;
 (10) in sub-section (I) of section 17, the words "or where there is no Mumcipal Corpo1ation, Mumc1pal Council Panchayat m such manner as the Government may from time to ume, direct" shall be omitted; (II) msub-sectJon (2) ofsection 18 the words "theDirector or" and the words "or the Magistrate acting under Chapter V of this Act or a Civil Court, in w1itmg, stating the reasons for such order," shall be omitted; (I ~n m section I 9, for the words "the Distnct Magistrate or any Magistrate authonsed to receive and try charges without reference by the Magistrate ofthe district" the words "local authority" shall be substituted, (I 3) in sections 20 and 21 the words "the Magistrate" wherever they occur the words "Secretary of the local authority" shall be subst tuted; ( 14) in section 22, for the words "in the manner provided for the recovery of fines under the Code of Criminal Procedure, 1898" the words ''as if t were arrears of public revenue due on land'' shall be substituted;
 (15) section 31 shall be omitted.
+
+## Provision 22
+
 22. Amendment to Act 20 of 1961.-ln the Kerala Local Authorities curertainments Tax Act, 1961 (20 of 1961),-(I) in section 2, for clause (6), the following clause shall be substitut(:d, namely·-"(6) "Local authority" means a. village panchayat con stituted under section 4 of the Kerala Panchayat Raj Act, 1994 (I 3 of 1994) ol' a municipality constituted under section 4 of the Ketala Murucipality Act, I 994 (20 of 1994)."; (2;, in section 3,-~:a) for the words "not less than fifteen per cent and not f-more than thirty per cent", the words "not less than twenty four per cent.md not more than forty eight per cent" shall be substttuted; I b) the following proviSo shall be mserted, namely:-"Provided that the rate thus fixed shall not be lower than the sum 1 _ j of the entertainment ta~ levied under this section and additional tax J on entertamment levied -u-ncle' t_h_e_K_e_ra_I_a_A_d_di_t_I_o_n_a_l _T_a_x_o_n_E_n_t_e_r_tal_·_n_-__ 309 ment and Surcharge on Show Tax Act, (22 of ) prevail ing m the atea prwr to the date of commencement of the Kerala DecentralisatiOn of Powers Act, 2000 "
 (3) afte section 3. the follo\\tr.~ ~cction ~hall be inserted, namely-' "3A. Entertaznmmt tar O~< sealmg capnczty -Notwithstanding anythmg contamcd Jn ~ectwm 3 and 4, a local <~uthOltty may levy tax based on sratmg capaetty m the manner,.,
 (4) m sectwn 6A,-word~ "hunrhecl rupee~" shall be •,t•bstitutcd,
@@ -154,11 +213,17 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (a) for the words "Dnector or such other officer not below the rank of Deputy Director as may be authorised hy lum ", the w d~ "the Government any officer authorised by the Govemment"
 (b) the words "provided that in the ca~e of the bye-laws made by a mumcipal corporatiOn the apptoval shall be that of the Government" shall be omitted;
 (c) the Explanation shall be omitted
+
+## Provision 23
+
 23. Amendment to Act 40 of J9G3 -In the Kerala Places of Public Resort Act, 1963 (40 of 1963).-
 (a) for section 5, the followmg sectiOn shall be substituted, namely "5 Authorzty to whom apphcatwn should be made.-An application under section 4 shall be made to the SecrctaJ'Y of the municipality or the village panchayat as the case may be.",
 (b) for sub-section (3) of section II, the following shall be substituted, na mcly -"(3) The appeal shall lie to the c.ounnl of the mumcipahty or, as th-e case may be, the \illage panchayat conceined.",
 (c) in section 13, for the w01d "Goveinmcnt", wheiever It occurs, the words, figures and biackct~ "the Appellate Tubunal~ constituted under sectwn 271 S ofthe Kerala Panchayat RaJ Act, 1994 (l3of 1994)" shallbcsubstituted,
 (d) m ~ection 16,-(I) ~ub-sectwn ( ). for thr 'AOid~ ·'five hundied ntpc<"s" the wotds "n,o thousand and five hum:1cd tupces' ~hall ht> substituted; ( ) after ~ub-sccuon (4) the follo\\IJlg sub-seuwn ~hall be mse tt>d, namely·-"(')) The !Jcensmg authonty may, subject to such JC~t •ct n and cont1ol as may be presc1ibed, compound.my oflcnce punp,!,dblt under th1s Act, or any tules 01 bye-la\\S n adc dtcJcundeJ v.J,Jch may, by JUles. be declaied compoundable...
+
+## Provision 24
+
 24. Amendmmt to Act 30 of 1963.-In the Kerala Local Authonues LoansAct, 1963 (30ofl963),-311 (I) m ~cction 2, f ci<Jusc (I), the ftlllowmg shall be substi tuted, namely -"(I) "local nutho11ty" means any penon lcgall)' entitled to the contJOI OI management of any loca I fund legally entitled to lmfose any cess, 1a te, duty, lee or tax dnd mcludc~ the Panchayat or the CounCil of the MuniC!pahty, <JS the case may be, and <Jiso mcludes the SccJctaiy of~uch local authoi·Hy 1f he ha~ been 5prcJfically autho11sed by the local autho11ty for discharging the dunes and functiOns unde th1s Act. E:>.planatwn.-A pe ~on mcam and mcludes any authority 01 body co pora te.";
 (2) m sectiOn 3, after sub-~ect on (2), the followmg sub-sectiOn ~hall be mserted, namely-' ( ) The bon owmg pO\\ ers of a local a utholl y shall be fixed b) the Gove1nment miclation to the annual mcomc of that local au thori ~ · P1ov1ded that nothmg m this sectiOn ~hall affect the Issuance of Revenue Bonds by the local autl·onty by plcdgmg the IeHnue stream f10m the piOJCCt nngfenccd by escrow accounts and credit enhance nlrnts." Amwdment of Act I of I --In the Ke ala Land Develop-m< r Act, 1964 (17 of 1964),-
 (1) section 2,-( a) before clause (b), the followmg cia usr sha II be msc rted, namely-"(a) ·'Boa1d' means the Kerala Land Development Board constituted under sectiOn 3;";
@@ -212,6 +277,9 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (c) in sub-.section (3), for the \\Ords "01 any other officer" the ds "or the ag a! officer of the local au thon ty" shall be
 (d) m sub-sectiOn (4), for the words "or any othc offifcr" the words "or the agncultlllal officer of the local authority':hall be substituted,
 (c) m sub-scchon (5), foe the words "or other officer" the words "o the agricultural officer of the local authonty" sh'all be substituted; 316 I ( 4) in section ( 5), for the words "or the officer" the wo ds f "or the ag1icultural officc of the local authouty" ~hall be ~ub~tituted.
+
+## Provision 28
+
 28. Ammdmerzt to Act 2 uf 1969.-Jn the Kerala P;Hks Plav fields I ( 1) m sectton I,-
 (1) for sub-scctwn (4), 1hc follo\'\mg ~ub-~ectwn 5h:ill le ~· bsti utcd, namely.-"(4) It shall J.pply to every murilcipahty constituted under section 4 of thr Kerala MuniCipality Act, 1994 (20 of 1994) and evcl'l village panchayat constituted undc secuon 4 ofthe Kerala Panchayat Raj Act, 1994 (13 of 1994).",
 (u) sub-secuon (3) shall be omitted,
@@ -230,6 +298,9 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (f) ~ection 13A shall be omitted. 29 Ame dment of Act 25 of 1968.-ln the Kerala Pubhc Building~ (Eviction of Unauthorised Occupants) Act, 1968 (25 of 1968),-( l) section 2, for clause (b), the folLowing clause shall be substituted, namely:-"(b) "local authority" means a panchayat at any level constituted under the Kerala Panchayat Raj Act, 1994 or a Mumci pahty constituted under the Kerala Mumcipality Act, 1994 or any other authority, by whatever name called, constituted under any law for the time being m force for the development of any local area,".
 (2) in section 3, for sub-clause (1) of the provi~o to clause
 (a), the following sub-clause shall be substituted, namely.-3/334-42 318 "(1) In the case of a local authouty, tl _ Secreta I) of th<" local authonty and the case of any other authority, the executive authority of that authonty "
+
+## Provision 30
+
 30. Amendme11l of Act 19 of 1971.-In the Ke1ala State Housin15 Board.\ct, 1971 (19 of 1971),-
 (1) m sectiOn 2, after clause 9, the follov. mg clause shall be inserted, namely -"(9A) "local authottty" means;- P;,nchay<t at any lf'\'el constituted undet' the Ke12la Panc.ha)'<H Raj Act, 1994 (13 of 1994) or a Munictpahty comtitutcd uncf'l the Kcral.t Mumc1pahty Act, 1994 (20 of 1994),
 (2) in SeCtiOn 1,--(. t) clause (c),-
@@ -246,7 +317,13 @@ Provided that nothmg contamed m this section shall proh•bit ~urrender of any s
 (ii) after clause (c), the following clause shall be inserted, namely:-''(cc) "local authm;ty" means a distuct panchayat consti tuted under section 4 of the Kei ala Panchayat RaJ Act, 1994 ( 13 of 1994) or a mumcipality constituted under sectiOn 4 of the Kerala Municipality Act, 1994 ( of 1994).",. ( ) in clause (d) of sectiOn 3, for the words "the District Collector" the words "the local authority" shall be substituted;
 (3) for the words "the District Collectoi" occuning in sub section (I) ofscction 4, wb-scction (I) of section 7, clauses (a) and (b) of sub-section (I) of section 8, sub-sections (I), (2) and (3) of sectiOn 9 and section 12, the words "Secietary of the local authoiity" shall re~pectively be substituted; ' (4 ) m section 12, for the word~ "All Village Officers, VIllage Extension Officers", the words "The Agricultural Office1s m cha1ge of a village panchayat area or a mumcipal area" and for the words " make a further report to the Government" the word~ "make a report to the local authority concerned and the Government" shall J ' respectively be substituted, ~
 (5) for section 13,the follo\lingshall besubstitutcd,namcly " 13. Appomtment of ft~spectzng OJ!icers.-The Government or the local authority concerned may appomt Agricultural Officers charge of village panchayat area or mumcipal aica a~ Inspectmg Oflicers J thereof.''. I
+
+## Provision 32
+
 32. Amendment to Act 19 of I 976.-In the Kerala Motor Vehicles Taxation Act, 1976 ( 19 of 1976), for section 19, the following section I shall be substituted, namely.-" 19. Sharzng of the proceeds of tax u ztlz local authorzlzes -F1 om the p10ceeds of the tax collected under this Act every yca there shall be paid before the end of the succeedmg year to each local authouty such sha1e thereof as the Government may fwm time to time fi:... With reference to the recommendatiOn, if any, made in this behalf by the State Finance Commission constituted under Article 243 I of the Comu I I t•Ithn of India.". { < !
+
+## Provision 33
+
 33. Amendment to Arf 5 of 1977.-In the Kerala Tolls Act, 1976 (6 of 1977),-j (I) m section 2 after clause (c), the following clause ~hall be inserted, namely.-l 321 "(ca) "Local Aithority" means a panchayat at any level constituted under section 4 of the Kerala Panchayat RaJ Act, 1994. ( 13 of 1994) or a mumcipahty constituted under sectiOn 4 of the Kerala Municipality Act, 1994 (20 of 1994),";
 (2) after sectwn 3A, the following section shall be mserted namely-"3AA. Levy of Toll ·by local auth~ntzes.-(1) Notwithstanding anythmg contamed in section 3 or section 3A, a local authority may levy at toll on every motor vehicle entering a bndge constructed by It on any road or land vested m It utihsmg \vholly or partly its own funds or funds raised by It by loans from financial msutuuons, and declared open for traffic on after 1st day of Apnl 2000.
 (2) The toll under section (I) shall be levied at such rate and for such pcnod as the local authority may declare to be necessary for the reco\ cry of the amounts expended upon such bridge by the local authority or such portiOn thereof as may be decided by the local authOJity together With mterest and other ovcihcad charges, at such rates as It may fix.

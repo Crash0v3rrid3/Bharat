@@ -11,6 +11,15 @@ Original: [[Statutes/central/2009-standards-of-quality-of-service-of-basic-telep
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement and application.--- (1) These regulations may be called the Standards of Quality of Service of Basic Telephone Service (wireline) and Cellular Mobile Telephone Service Regulations, 2009.
+(2) They shall come into force with effect from the 1st day of July, 2009.
+(3) These regulations shall apply to ----all service providers including Bharat Sanchar Nigam Limited and Mahanagar Telephone Nigam Limited, being the companies registered under the Companies Act, 1956 (1 of 1956) providing,--
+(i) Basic Telephone Service;
+(ii) Unified Access Services;
+(iii) Cellular Mobile Telephone Service;
+
 ## Provision 2
 
 2. Definitions.— (1) In these regulations, unless the context otherwise requires,-
@@ -51,87 +60,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) Words and expressions used but not defined in these regulations and defined in the Act and the rules and other regulations made thereunder shall have the meanings respectively assigned to them in the Act or the rules or the regulations, as the case may be.
 SECTION II QUALITY OF SERVICE (QoS) PARAMETERS FOR BASIC
 TELEPHONE SERVICE (WIRE LINE)
-3. Quality of Service Parameters in respect of which compliance reports are to be submitted to the Authority.- (1) Every basic telephone service provider shall meet the following Quality of Service benchmarks for the basic telephone service (wireline) in respect of each specified parameter, namely:-erial Name of Parameter Benchmark Averaged mber over a period
-(i) Fault incidences ≤ 5 One (No. of faults/100 Quarter subscribers /month)
-(ii) Fault repair by next For urban areas: One working day Quarter By next working day: ≥ 90% and within 3 days: 100%. For rural and hilly areas: By next working day: ≥ 90% and within 5 days: 100%. Rent Rebate Faults pending for >3 days and ≤7 days: Rent rebate for 7 days. Faults pending for >7 days and ≤15 days: Rent rebate for 15 days. Faults pending for >15 days: rent rebate for one month. (MTTR) Quarter or,
-(b) Answer to Seizure ≥ % One Ratio (ASR) Quarter
-(2) The compliance of the parameters specified in sub-regulation (1) shall be reported to the Authority by the service provider.
-(3) The Authority may, from time to time, through audit and objective assessment of quality of service conducted either by its own officers or employees or through an agency appointed by it, verify and assess the performance by the basic telephone service provider of the Quality of Service benchmarks of each parameter for the basic telephone service (wireline) specified in sub-regulation (1).
-4. Quality of Service parameters in respect of which compliance is to be monitored by the service provider.-(1) Every basic telephone service provider shall meet and monitor the following Quality of Service benchmarks for the basic telephone service (wireline) in respect of each specified parameter, namely:-
-(2) The compliance of the Quality of Service benchmarks of each parameter for the basic telephone service (wireline) specified in sub-regulation (1) which are required to be monitored by the concerned service provider, need not be reported to the Authority.
-(3) The basic telephone service provider shall maintain records of its compliance of the Quality of Service benchmarks of each parameter for the basic telephone service (wireline) specified in sub-regulation (1).
-(4) The Authority may, if it considers it expedient so to do, and to ensure compliance of the provisions of sub-regulation (1), at any time, ---
-(a) direct any of its officers or employees or an agency appointed by the Authority to inspect the records maintained under sub-regulation (3); or,
-(b) get the records maintained under sub-regulation (3) audited.
-SECTION III QUALITY OF SERVICE (QoS) PARAMETERS FOR
-CELLULAR MOBILE TELEPHONE SERVICE
-5. Quality of Service parameters in respect of which compliance reports are to be submitted to the Authority.-(1) Every cellular mobile telephone service provider shall meet the following Quality of Service benchmarks for cellular mobile telephone service in respect of each specified parameter, namely:-Serial Name of Parameter Benchmark Averaged over a Number period A Network Service Quality Parameters:
-(i) Network Availability
-(a) BTSs Accumulated ≤ 2% One Month downtime (not available for service)
-(b) Worst affected BTSs due One Month ≤ 2% to downtime
-(ii) Connection Establishment (Accessibility)
-(a) Call Set-up Success One Month Rate (within licensee's own ≥ 95% network)
-(b) SDCCH/ Paging One Month ≤ 1% Channel Congestion
-(c) TCH Congestion ≤ 2% One Month
-(iii) Connection Maintenance (Retainability)
-(a) Call Drop Rate ≤ 2% One Month
-(b) Worst affected cells ≤ 5% upto 31.03.2011 One Month having more than 3% TCH ≤ 3% From 01.04.2011 drop (call drop) rate
-(c) connections with good One Month ≥ 95% voice quality
-(iv) Point of Interconnection ≤ 0.5% One Month (POI) Congestion ( on individual POI) B Customer Service Quality Parameters:
-(v) Metering and billing Not more than 0.1% of bills One Billing credibility – post paid issued should be disputed Cycle over a billing cycle
-(vi) Metering and billing Not more than 1 complaint One credibility –- pre-paid per 1000 customers i.e. 0.1% Quarter complaints for metering, charging, credit, and validity
-(2) The compliance of the parameters specified in sub-regulation (1) shall be reported to the Authority by the service provider.
-(3) The Authority may, from time to time, through audit and objective assessment of quality of service conducted either by its own officers or employees or through an agency appointed by it, verify and assess the performance by the cellular mobile telephone service provider of the Quality of Service benchmarks of each parameter for the cellular mobile telephone service specified in sub-regulation (1).
-6. Quality of Service parameter in respect of which compliance is to be monitored by the service provider.(1) Every cellular mobile telephone service provider shall meet and monitor the following Quality of Service benchmarks for cellular mobile telephone service in respect of the specified parameter, namely:-Serial Name of Benchmark Number Parameter 1 Service Coverage For In-door coverage the signal strength at street level shall be ≥ -75 dBm and In-vehicle shall be ≥ -85 dBm.
-(2) The compliance of the Quality of Service benchmarks of the parameter for the cellular mobile telephone service specified in sub-regulation (1) need not be reported to the Authority.
-(3) The service provider shall,….
-(a) measure the service coverage through drive tests of the cellular mobile telephone network at periodic intervals and take remedial action to address problems related to coverage including interference, call drop and voice quality revealed during such drive tests;
-(b) maintain the records of such drive tests and the action taken on the problems related to coverage including interference, call drop and voice quality revealed during such drive tests; and
-(c) provide to the Authority or its authorized agency or representative, on demand, for verification, the records maintained as per clause (b) above.
-(4) The Authority may, through drive tests of the cellular mobile telephone network conducted either by its own officers or employees or through an agency appointed by it or through joint drive tests with the service provider, assess the quality of the service coverage, and the service provider shall facilitate such drive tests.
-(5) The service provider shall, suo motu, take all remedial action to rectify shortcomings or deficiencies, if any, detected during the joint drive tests referred to in sub-regulation (4) without waiting for any communication from the Authority and submit to the Authority ----
-(a) its action plan, within thirty days of such drive tests, for remedying the shortcomings or deficiencies; and
-(b) its final compliance report within such time limit as indicated in the action plan or such reduced time limit as may be indicated by the Authority in response to the action plan of the service provider referred to in clause
-(a), as the case may be.
-(6) In respect of a drive test conducted by the Authority under sub-regulation (4) either by its own officers or employees or through an agency appointed by it, the service provider shall submit to the Authority -----
-(a) its action plan for removal of the shortcomings or deficiencies, within thirty days of receipt by it of the communication from the Authority about such shortcomings or deficiencies based on such drive test; and
-(b) its final compliance report within such time limit as indicated in the action plan or such reduced time limit as may be indicated by the Authority in response to the action plan of the service provider referred to in clause
-(a), as the case may be.
-(7) The Authority may, if it considers it expedient so to do, and to ensure compliance of the provisions of sub-regulation (1), at any time, ---
-(a) direct any of its officers or employees or an agency appointed by the Authority to inspect the records maintained under sub-regulation (3); or,
-(b) get the records maintained under sub-regulation (3) audited.
-SECTION IV
-CUSTOMER PERCEPTION OF SERVICE FOR BASIC
-TELEPHONE SERVICE (WIRELINE) AND CELLULAR MOBILE
-TELEPHONE SERVICE
-7. Quality of Service parameters to be reflected in customer perception of service….. The performance of the service providers in respect of the following Quality of Service benchmarks for the basic telephone service (wireline) or cellular mobile telephone service or both, as the case may be, in respect of each specified parameter, shall be subject to periodic assessment by the authority through customer satisfaction surveys, which may be conducted by the Authority either through its own officers or employees or through any agency appointed by it, namely:-Serial Name of Parameter Benchmark Number
-SECTION V
-RECORD KEEPING, REPORTING AND PUBLICATION OF
-QUALITY OF SERVICE PERFORMANCE
-8. Record Keeping……(1) Every service provider shall maintain documented process of collection of data for each Quality of Service parameter specified by the Authority in regulation 3, regulation 4, regulation 5 and regulation 6 and submit to the Authority, within sixty days of notification of these regulations, the documented process of collection of data of each Quality of Service parameter, indicating the correlation with the primary data which are derived from system counters or codes in Operation and Maintenance Centre or Network Management System or Mobile Switching Centre or telephone exchange, along with record keeping procedure.
-(2) Every service provider shall maintain complete and accurate records of its compliance of benchmark of each Quality of Service parameter specified in regulations 3, regulation 4, regulation 5 and regulation 6 in such manner and in such formats as may be directed by the Authority, from time to time.
-(3) The Authority may, from time to time, either by order or by direction, specify uniform record keeping procedures and formats, including guidelines on measurement methodology for various Quality of Service parameters specified in these regulations, to be followed by the service providers.
-(4) The Authority may, if it considers it expedient so to do, and to ensure compliance of the provisions of sub-regulations (2) and (3), at any time, direct any of its officers or employees or an agency appointed by the Authority to inspect the records maintained under sub-regulations (2) and
-(3) or to get such records audited.
-(5) The Authority may, if it considers it expedient so to do, require the concerned service provider to get the records maintained by it under sub-regulations (2) and (3) audited through an agency as may be specified by the Authority and submit the report in respect of such audit to the Authority and the cost of such audit shall be borne by the concerned service provider.
-9. Reporting…….Every service provider shall submit to the Authority its compliance reports of benchmarks in respect of each Quality of Service parameter specified under regulation 3 and regulation 5 in such manner and format, at such periodic intervals and within such time limit as may be specified by the Authority, from time to time, by an order or direction.
-10. Publication……(1) The Authority may publish, in such manner and in such format, as may be decided by the Authority from time to time ------
-(a) the compliance reports of benchmarks of each Quality of Service parameter reported to it by the service providers in accordance with regulation 9;
-(b) the results of the audit and objective assessment of Quality of Service undertaken by the Authority or its authorised agency as per sub-regulation
-(3) of regulation 3, sub-regulation (3) of regulation 5 and sub-regulations
-(4) and (5) of regulation 8; and
-(c) the results of the customer satisfaction surveys undertaken by the Authority as per regulation 7 ------through its website or through press releases or through advertisements in the newspapers, for the information of the general public.
-(2) Every service provider shall publish, for the information of the consumers, its performance with respect to the benchmark of Quality of Service parameter specified in regulation 3, regulation 4, regulation 5 and regulation 6, in such manner and in such format, as may be directed by the Authority from time to time.
-11. Review…… (1) The Quality of Service parameters specified in regulation 3, regulation 4, regulation 5, regulation 6 and regulation 7 may be reviewed by the Authority from time to time.
-(2) The Authority, on reference from any affected party for good and sufficient reasons, may review and modify these regulations.
-12. Over-riding Effect …… Wherever higher quality parameter has been stipulated as a condition of licence, the Quality of Service as required by the licence shall have precedence over the parameters specified in these regulations.
-13. Repeal and Saving…..(1) The Regulation on Quality of Service of Basic and Cellular Mobile Telephone Services, 2005 (11 of 2005) is hereby repealed.
-(2) Notwithstanding such repeal, anything done or any action taken under the said Regulation shall be deemed to have been done or taken under the corresponding provisions of these regulations.
-
-**Citation candidates**
-
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 3]]
-- [[Provisions/central/1885-the-indian-telegraph-act-1885-74b1b0d242-72bd8c648daa#Provision 4]]
 
 ## Provision 14
 
@@ -181,8 +109,4 @@ QUALITY OF SERVICE PERFORMANCE
 (f) No comments.
 (g) In some cases it is difficult to achieve the value of <3 and such cases be exempted from reporting to TRAI.
 3. 2.2 Most of the service providers have not commented on this parameter. Some of the service providers, who are providing basic service, have suggested that the benchmark may be modified from <3 to <5. From the monitoring of performance of service providers against this benchmark it is seen that more than 40% of service providers are not meeting the benchmark and in the case of these operators their performance is around 5. In rainy seasons the number of fault incidences tends to be high due to cable faults, moisture etc. In urban areas and metro cities lot of construction activities are going on and due to this frequent cable cuts occur and large number of telephone lines get affected. Considering the above, the Authority has decided to modify the benchmark for this parameter to ≤ 5.
-
-**Citation candidates**
-
-- [[Provisions/central/1997-the-telecom-regulatory-authority-of-india-act-eb1025905d-8a09171e40a1#Provision 11]]
 

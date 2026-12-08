@@ -170,8 +170,3 @@ UNFAIR PRACTICES Prohibition of Unfair Practices in the Loading and Unloading Ac
 (22) Compel to do the work of loading or unloading more than the prescribed load limit or without permitting the worker to avail the break prescribed under the Act. 159
 STATEMENT OF OBJECTS AND REASONS FOR LOADING AND UNLOADING (REGULATION OF EMPLOYMENT AND WELFARE) ACT, 2017 This legislation is intended for the protection of the rights and regulation of the duties of the workers engaged in loading and unloading and transportation of goods and articles for domestic as well as commercial purposes. On the one hand, the wages and employment of the workers involved has not been streamlined. On the other hand, these workers indulge in unfair trade practices and the same is also required to be checked. It has therefore become imperative to undertake a comprehensive legislation for regulating the employment and wages of the loading and unloading workers in addition to restricting their unfair trade practices. The Bill seeks to achieve the above objects.
 
-**Citation candidates**
-
-- [[Provisions/central/1951-the-plantations-labour-act-e46974f9b8-f12f85b955c9#Provision 2]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

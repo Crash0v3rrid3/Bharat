@@ -11,6 +11,11 @@ Original: [[Statutes/kerala/2019-kerala-the-kerala-farmers-welfare-fund-act-5f55
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title and commencement.- (1) This Act may be called the Kerala Farmers' Welfare Fund Act, 2019.
+(2) It shall come into force at once.
+
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,-
@@ -68,6 +73,9 @@ Provided that those persons who are members of any other welfare fund and are re
 (7) Subject to the provisions of this Act, the Scheme framed under sub-section (1) may provide for the matters specified in sub-section (5) and in the Schedule.
 (8) Government may, by notification, make any addition, amendments or variations to the scheme framed under this section, either prospectively or retrospectively.
 (9) The Scheme framed under this section shall be laid as soon as may be it is framed before the Legislative Assembly, while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if before the expiry of the session in which it is so laid or the session immediately following, the Legislative Assembly makes any amendment in the Scheme or decides that the Scheme should not be made, the scheme shall, thereafter have effect only in such form as amended or be of no effect, as the case may be. However, that any such amendment or annulment shall be without prejudice of the validity of anything previously done under that scheme.
+
+## Provision 4
+
 4. Membership in the Fund.- (1) Any Farmer, who has completed the age of eighteen years shall be eligible to register as a member in the Fund as per the provisions of this Act and Scheme:
 Provided that, in case, if the amount of Kissan Abhiman Scheme is transferred to the Fund under sub-section (1) of section 29, the members of the said Scheme shall be deemed to be the members of the Fund from the date of such transfer:
 Provided further that, any farmer who has completed the age of fifty six years as on the date of commencement of this Act, shall be eligible to be a member of the Fund upto the age of sixty five years.
@@ -77,12 +85,21 @@ Provided that no application for registration as a member shall be rejected with
 (4) Any person aggrieved by the decision under sub-section (3) may within such time as specified in the Scheme, prefer an appeal to the Chief Executive Officer or any other authority specified by the Government in this behalf and after conducting necessary inquiry on the appeal petition and after giving an opportunity of being heard to the appellant, the Chief Executive Officer or such other authority shall take a decision on such appeal within thirty days from the date of its receipt, and such decision shall be final.
 (5) Every member shall be given a membership certificate, identity card and a pass book with the details recorded, in such format and manner as may be prescribed and a register regarding this shall be maintained in the office concerned.
 (6) The Chief Executive Officer shall make necessary arrangements for maintaining the prescribed registers and other records for the purposes provided in this section.
+
+## Provision 5
+
 5. Cancellation of membership in the Fund.- (1) If it is found that a member has done any kind of manipulation or has given false information in connection with the conditions for the membership or to obtain the benefits as per the Scheme at any time, his membership shall be cancelled:
 Provided that no order of cancellation of membership shall be issued, without giving the member a reasonable opportunity of being heard:
 Provided further that any member who is aggrieved by the cancellation of membership may prefer an appeal to the Government within such period as may be specified in the scheme.
 (2) If a member makes default in the payment of contribution continuously for a period of one year his membership in the Fund shall be ceased.
+
+## Provision 6
+
 6. Revival of membership.- The membership may be revived on the payment of arrears with annual interest at the rate as may be prescribed within three years from the date of cessation of membership as per sub-section (2) of section 5:
 Provided that if the Board is satisfied that there is sufficient cause for non-payment of contribution, the interest may be waived.
+
+## Provision 7
+
 7. Informations be maintained.- Informations which are necessary for the implementation of the Scheme shall be maintained in all Krishibhavans in the manner prescribed. The Board shall periodically update the information required for the implementation of the scheme through a centralized Information Technology based platform.
 
 ## Provision 8
@@ -104,7 +121,13 @@ Provided further that on the recommendation of the Board, the Government may, by
 (d) issuing commissions for the examination of witnesses;
 (5) Any enquiry under this section shall be deemed to be a judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code,1860 (Central Act 45 of 1860) and for the purpose of section 196 of the said Code.
 Explanation.–For the purpose of this section “trader” means an entrepreneur or industrialists or industrial institutions, who converts the agricultural products produced by the farmers into value added products.
+
+## Provision 10
+
 10. Members shall take insurance policy.- The members shall join the insurance scheme as decided by the Board.
+
+## Provision 11
+
 11. Constitution of the Board.- (1) On the commencement of this Act, the Government may, by notification in the gazette, constitute a Board by name the ‘Kerala Farmers' Welfare Fund Board' for the administration and management of the Fund and to supervise and implement the functions of payment of financial assistance from the Fund and related activities.
 (2) The Board shall be a body corporate by the name aforesaid, having perpetual succession and common seal and shall in the said name sue and be sued.
 (3) The Government shall, by notification in the gazette, nominate a person having proficiency in agricultural sector as Chairperson of the Board.
@@ -128,6 +151,9 @@ Explanation.–For the purpose of this section “trader” means an entrepreneu
 (6) The limit of amount to be spent for the administrative expenses of the Board from the Fund shall be ten percent of the contribution.
 (7) The Board shall administer the Fund vested in it, in such manner as specified in the Scheme.
 (8) The Board may, with the prior approval of the Government and subject to such restrictions and conditions as it may specify, delegate the powers and functions under this Act or Scheme to the Chairperson or to the Chief Executive Officer of the Board or to any officers or employees authorised under sub-section (1) of section 15, as it may consider necessary for the efficient administration of the Fund.
+
+## Provision 12
+
 12. Meetings of the Board.- (1) The Board shall meet at least once in three months to transact its business.
 (2) The quorum for a meeting of the Board shall be three Official Directors and six non-official Directors including the Chairperson.
 (3) In the absence of the Chairperson, a Director elected from among the Directors present at the meeting shall preside over the meeting of the Board.
@@ -149,35 +175,64 @@ Provided that it shall not be necessary to record the reason for removal in writ
 (e) does not attend three consecutive meetings of the Board, without its permission, Government may remove him from the said official position, finding that he is ineligible to continue in that position:
 Provided that before removing a Director of the Board under clause (e), he shall be given a reasonable opportunity to show cause why he should not be removed.
 (2) A non-official Director removed from the Board under clause (e) of sub-section (1) shall be disqualified for being nominated as a Director for a period of one year from the date of his removal.
+
+## Provision 15
+
 15. Appointment of officers and employees.- (1) The Government may, for assisting the Board in performing the duties and functions of the Board under this Act and the Scheme, appoint a Chief-Executive Officer and officers specified in sub-section (5) of section 11, on deputation basis and appoint such other officers and staff as may consider necessary, directly and authorise other officers and employees including Agricultural Officers in Agriculture Department, by order.
 (2) Subject to the provisions of sub-section (3), the method of appointment, salary, allowances and other conditions of service of other officers and employees appointed under sub-section (1), shall be determined by the Board with the approval of the Government.
 (3) The provisions of clauses (a), (b) and (c) of rule 14 and the provisions in rules 15, 16, 17 and 17A of the Kerala State and Subordinate Service Rules, 1958 as amended from time to time shall be complied, mutatis mutandis in the case of appointment through direct recruitment to the posts in the services under the Board.
+
+## Provision 16
+
 16. Sitting fees, travelling allowance and daily allowance to the Directors of the Board.- The sitting fees, travelling allowance and daily allowance for the non-official Directors of the Board shall be at such rates as may be specified in the Scheme.
+
+## Provision 17
+
 17. Remittance of contribution.- (1) Every farmer who is a member of the Fund shall pay the amount to be paid to the Fund in time.
 (2) Every farmer shall remit the contribution payable to the Fund under section 8, through online or by other manner specified in the scheme and it shall be the duty of Agricultural Officer concerned to remit such remitted amount to the Fund in the manner specified in the scheme.
+
+## Provision 18
+
 18. Kerala Farmers' Welfare Fund Stamp.- (1) The Board may print in Government press, stamps of the value not exceeding fifty rupees, in such form and manner, as may be prescribed and stamped as “Kerala Farmers' Welfare Fund Stamp” as decided by it with the prior permission of Government.
 (2) On the recommendation of the Board, the Government may issue order directing to affix the Farmers' Welfare Stamp in specified categories of applications submitted to various offices or institutions of the Government and in the specified categories of certificates, records and other documents issued by such offices or institutions as fixed by the Government.
 (3) The stamps printed as per this section shall be under the custody of the Board and the distribution and sale of the stamp shall be in such manner as may be prescribed.
+
+## Provision 19
+
 19. Power to summon witnesses and take evidence.- (1) The Board shall, for the purposes of inquiry under this Act, have the same powers as are vested in a civil court while trying a suit under the Code of Civil Procedure, 1908 (Central Act 5 of 1908) in respect of the following matters, namely:-
 (a) enforcing the attendance of any person or examining him on oath;
 (b) requiring the discovery and production of documents;
 (c) receiving evidence on affidavits; and
 (d) issuing commissions for the examination of witnesses.
+
+## Provision 20
+
 20. Bar on jurisdiction of Civil Courts.- No Civil Courts shall have jurisdiction to settle, decide, deal with any question or to determine any matter which is by or under this Act or the Scheme required to be settled, decided or dealt with or to be determined by the Government or the Board or the Chief Executive Officer or any other officer authorised by the Board.
+
+## Provision 21
+
 21. Directors of the Board etc. to be Public Servants.- Every Director of the Board, Chief Executive Officer, other officers and employees of the Board appointed under this Act shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (Central Act 45 of 1860).
+
+## Provision 22
+
 22. Protection of action taken in good faith.- No suit or other legal proceeding shall lie against any Director of the Board or the Chief Executive Officer or any other officers in respect of anything which is in good faith done or intended to be done under this Act or Scheme.
+
+## Provision 23
+
 23. Power of the Board to borrow.- The Board may, from time to time, with the previous approval of the Government and subject to such terms and conditions as may be specified by the Government, borrow money for the purposes of the Fund.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 24
 
 24. Directions of the Government.–(1) The Government may issue general directions to be followed by the Board.
 (2) While exercising the powers and performing its duties under this Act, the Board shall not depart from any general directions issued under sub-section (l), except with the prior sanction of the Government.
+
+## Provision 25
+
 25. Power to supersede Board.- (1) If the Government is satisfied that the Board has persistently made default in the performance of the duties imposed on it, by or under the provisions of this Act or the Scheme or has exceeded or abused its powers, the Government may, by notification in the Gazette, supersede the Board for such period not exceeding six months, as may be specified in the notification.
 (2) In the case of supersession of the Board under sub-section (1) the Government may appoint Administrator for the administration of the Board.
+
+## Provision 26
+
 26. Audit of the Accounts of the Fund.- (1) The Board shall appoint Auditors to audit the accounts of the Fund.
 (2) The accounts of the Fund shall be examined and audited by such auditors once in every year.
 (3) Government may, in respect of the audit report, or further proceeding, as it deems proper, may further examine the audit report through Accountant General.
@@ -187,8 +242,14 @@ Provided that before removing a Director of the Board under clause (e), he shall
 27. Annual Report and Audited Statement of Accounts.—(1) The annual report of the Board shall be prepared by the Chief Executive Officer, under the directions of the Board, and after approval by the Board, a copy of the report together with the audited statement of accounts shall be submitted to the Government within six months after the expiry of every financial year.
 (2) The Government shall, as soon as the annual report submitted under sub-section
 (1) is received, cause the same together with the audited statement of such accounts to be laid before the next session of the Legislative Assembly immediately follows.
+
+## Provision 28
+
 28. Power to make Rules.- (1) The Government may, by notification in the Gazette, make rules either prospectively or retrospectively for carrying into effect the provisions of this Act and for all other purposes of the Scheme.
 (2) Every rule made under this Act shall be laid, as soon as may be after it is made, before the Legislative Assembly, while it is in session for a total period of fourteen days which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, the Legislative Assembly makes any amendments in the rule or decides that the rule should not be made, the rule shall, thereafter, have effect only in such amended form or be of no effect, as the case may be. However, that any such amendment or annulment shall be without prejudice to the validity of anything previously done under that rule.
+
+## Provision 29
+
 29. Provisions for the transfer of fund from Kissan Abhiman Scheme.- (1) Notwithstanding anything contained in any other law for the time being in force, from the date notified by the Government for this purpose, all amounts in the credit of the existing Kissan Abhiman Scheme for the payment of pension to the small scale marginal farmers shall stand transferred to and credited to the Fund.
 (2) All the rights and disputes regarding the 'Kissan Abhiman Scheme' may be decided by the Board.
 (3) From the date on which the Fund is transferred as per sub-section (1), the amount given by the Government annually for disbursing pension to the members of Kissan Abhiman Scheme shall be disbursed through Board.

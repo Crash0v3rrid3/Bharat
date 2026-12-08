@@ -46,10 +46,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (y) “University” means the National Aviation University established under this Act;
 (z) “University Grants Commission” means the Commission established under section 4 of the University Grants Commission Act, 1956 (3 of 1956).
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 3
 
 3. Establishment of University.—(1) There shall be established a University by the name of “Rajiv Gandhi National Aviation University”.

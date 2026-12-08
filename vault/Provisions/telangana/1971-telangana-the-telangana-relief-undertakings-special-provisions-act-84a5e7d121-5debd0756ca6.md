@@ -44,6 +44,10 @@ Provided that in computing the period of limitation for the enforcement of such 
 (2) A notification under sub-section (1) shall have effect from such date, not being earlier than the date referred to in sub-section (1) of section 3, as may be specified therein, and the provisions of section 15 of the Telangana General Clauses Act, 1891, shall apply to the power to issue such notification.
 (3) Nothing in this section shall affect the rights, privileges, obligations and liabilities accruing from or arising out of any contract, agreement, assurance of property, settlement, award, standing order or other instrument in force, decree, judgment or final order of a court to which the Central Government or any institution wholly or partly financed by that Government is a party or with which the Central Government is concerned.
 
+**Citation candidates**
+
+- [[Additional Documents/act/state-telangana/069231061951f7e2-278107b3c146]]
+
 ## Provision 5
 
 5. Power of Government to amend the Schedules.—The Government may, by notification, add to, alter or amend the First Schedule or the Second Schedule, and on any such notification being issued the First Schedule or the Second Schedule, as the case may be, shall be deemed to be amended accordingly:

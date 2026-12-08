@@ -160,10 +160,6 @@ STATE AMENDMENTS Assam Substitution of Section 26.—In the principal Act, for s
 (3) Any compensation awarded under sub-section (2) may be recovered as if it was a fine imposed under this section.”;
 (c) the second paragraph shall be numbered as sub-section (4) of that section and in sub-section (4) so numbered the words “the foregoing portion of” shall be deleted; Vide Bombay Act XXXIV of 1950, s. 2
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 27
 
 27. Penalty on pound-keeper failing to perform duties.—Any pound-keeper releasing or purchasing or delivering cattle contrary to the provisions of section 19, or omitting to provide any impounded cattle with sufficient food and water, or failing to perform any of the other duties imposed upon him by this Act, shall, over and above any other penalty to which he may be liable, be punished, on conviction before a Magistrate, with fine not exceeding fifty rupees. Such fines may be recovered by deductions from the pound-keeper’s salary.

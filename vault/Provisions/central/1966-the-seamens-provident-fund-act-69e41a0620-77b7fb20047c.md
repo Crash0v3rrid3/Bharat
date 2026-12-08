@@ -53,11 +53,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (3) All moneys in the Fund shall be deposited in an approved bank or be invested in such securities as may be approved by the Government.
 Explanation.—In this section, “approved bank” means the State Bank of India constituted under section 3 of the State Bank of India Act, 1955 (23 of 1955), or a subsidiary bank as defined in clause (k) of section 2 of the State Bank of India (Subsidiary Banks) Act,1959 (38 of 1959), or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980).
 
-**Citation candidates**
-
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-
 ## Provision 5
 
 5. Constitution of Board of Trustees.—(1) The Government shall, by notification in the Official Gazette, constitute, with effect from such date as may be specified therein, a Board to be known as the Board of Trustees of the Seamen’s Provident Fund which shall be a body corporate having perpetual succession and a common seal and may, by that name, sue and be sued.
@@ -126,11 +121,6 @@ Provided that the amount of contribution aforesaid shall, in so far as it relate
 ## Provision 13
 
 13. Priority of payment of contributions over other debts.—Where any employer is adjudicated insolvent, or, being a company, an order for winding up is made, the amount due from the employer in respect of any contribution payable to the Fund, damages recoverable under section 18 or any charges payable by him under any other provision of this Act or under any provision of the Scheme shall, where the liability therefor has accrued before the order of adjudication or winding up is made, be deemed to be included among the debts which under section 49 of the Presidency Towns Insolvency Act, 1909 (3 of 1909), or under section 61 of the Provincial Insolvency Act, 1920 (5 of 1920), or under section 530 of the Companies Act, 1956 (1 of 1956), are to be paid in priority to all other debts in the distribution of the property of the insolvent or the assets of the company being wound up, as the case may be.
-
-**Citation candidates**
-
-- [[Provisions/central/1909-the-presidency-towns-insolvency-act-377dcee92d-85508f08fb31#Provision 49]]
-- [[Provisions/central/1920-the-provincial-insolvency-act-853a27b554-71f38b735096#Provision 61]]
 
 ## Provision 14
 

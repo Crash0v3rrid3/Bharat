@@ -32,10 +32,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 6. Responsibility of intermediary — The intermediary or person in*charge of computer resource Shalt be responsible for the actons of their employees also, and in case of violation of the provision of the Act and rules made thereunder pertainng to maintenance of secrecy and confidentiality of information or any unauthorised monitoring or collection of traffic data or information, the intermediary pr person in-charge of computer resource shal be liable for any action under the relevant provision of the laws for the time being in force.
 
-## Provision 7
-
-7. Review of directions of competent authority — The Review Committee shall meet at least once in two months and record its findings whether the directions issued under sub-rule (2) o* rule 3 are in accordance with the provisions of sub-section (3) of secbon 69B of the Act and where the Review Committee is of the opinion that the directions are not in accordance with the provisions referred to above, < may set aside the directions and issue order for destruction of the coptf*. inc*ud«g corresponding electronic record of the monitored or cotected traffic data or information.
-
 ## Provision 8
 
 8. Destruction of records — M) Every record, including electronic records pertaining to such Erections lor monitoring or collection of traffic data shall be destroyed by the designated officer after the cxpwy of a period of n ne months from the receipt of direction or creation of record, whichever is Later except in a case where the traffic data or information is, or likely to be. required for functional requ*ements

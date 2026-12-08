@@ -47,10 +47,6 @@ Provided that nothing in this section shall apply to the pay, pension and other 
 (b) sub-divide each group * * * * into companies, and each company into platoons;
 (c) post any group, * * company or platoon at such places as the State Government or the officer empowered by it in this behalf may deem fit.
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 4
 
 4. Superintendence, control and administration of Force.— The superintendence of and control over the State Reserve Police Force shall vest in the State Government; and the State Reserve Police Force shall be administered by the State Government in accordance with the provisions of this Act and of any rules made thereunder, through such officers as the State Government may from time to time appoint in this behalf.

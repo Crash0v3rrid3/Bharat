@@ -70,11 +70,6 @@ Explanation.—Where more than one mediator is appointed for a mediation, refere
 CHAPTER III
 MEDIATION
 
-**Citation candidates**
-
-- [[Provisions/central/2000-the-information-technology-act-e65739f477-6590060c6a1c#Provision 15]]
-- [[Statutes/central/2016-the-commercial-courts-act-c234caafb3-9207813a79d5]]
-
 ## Provision 4
 
 4. Mediation agreement.—(1) A mediation agreement shall be in writing, by or between parties and anyone claiming through them, to submit to mediation all or certain disputes which have arisen or which may arise between the parties.
@@ -102,10 +97,6 @@ Provided that pre-litigation mediation in matters of commercial disputes of Spec
 (6) Notwithstanding anything contained in sub-sections (1) and (2) and the Motor Vehicles Act, 1988 (59 of 1988), when an application for compensation arising out of an accident is made before the Claims Tribunal, if the settlement as provided for in section 149 of that Act is not arrived at between the parties, the Claims Tribunal shall refer the parties for mediation to a mediator or mediation service provider under this Act.
 (7) Where the parties arrive at a settlement agreement under sub-section (6), it shall be placed before the Claims Tribunal for its consideration.
 (8) If the parties do not reach to settlement agreement under sub-section (6), a non-settlement report prepared by the mediator shall be forwarded to the Claims Tribunal, which has referred the matter for mediation, for adjudication.
-
-**Citation candidates**
-
-- [[Provisions/central/2016-the-commercial-courts-act-c234caafb3-9207813a79d5#Provision 12A]]
 
 ## Provision 6
 
@@ -220,10 +211,6 @@ Provided that the mediated settlement agreement under this section may be regist
 Explanation.—For the removal of doubts, it is clarified that nothing contained in this sub-section shall affect the rights of parties to enforce the mediated settlement agreement under section 27 or challenge the same under section 28.
 (2) The registration referred to in sub-section (1) may be made by the parties or mediation service provider within a period of one hundred and eighty days from the date of receipt of authenticated copy of mediated settlement agreement:
 Provided that mediated settlement agreement may be allowed to be registered after the expiry of period of one hundred and eighty days on payment of such fee as may be specified in consultation with the Authority or any other body referred to in sub-section (1).
-
-**Citation candidates**
-
-- [[Provisions/central/1987-the-legal-services-authorities-act-fb1b641c1d-dd8e789e0dd8#Provision 22E]]
 
 ## Provision 21
 
@@ -587,12 +574,6 @@ THE FOURTH SCHEDULE (See section 59) In the Code of Civil Procedure, 1908 (5 of 
 (i) under Part V, under the heading SPECIAL PROCEEDINGS, the sub-heading “ARBITRATION” shall be omitted;
 (ii) for section 89, the following section shall be substituted, namely:—
 
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 28]]
-- [[Provisions/central/2016-the-rights-of-persons-with-disabilities-act-54cbc6f40b-a04d69af8a26#Provision 2]]
-- [[Provisions/central/2017-the-mental-healthcare-act-5391a9d579-37dcdc2caaa3#Provision 2]]
-
 ## Provision 89
 
 89. Settlement of disputes outside the Court.—Where it appears to the Court that the dispute between the parties may be settled and there exists elements of settlement which may be acceptable to the parties, the Court may—
@@ -606,10 +587,6 @@ THE SIXTH SCHEDULE (See section 61) In the Arbitration and Conciliation Act, 199
 (i) in sub-section (1), the words “mediation, conciliation” shall be omitted;
 (ii) in sub-section (2), in clauses (e), (f) and (i), the words "and conciliation" wherever they occur shall be omitted;
 (b) for sections 61 to 81, the following sections shall be substituted, namely:—
-
-**Citation candidates**
-
-- [[Provisions/central/1987-the-legal-services-authorities-act-fb1b641c1d-dd8e789e0dd8#Provision 20]]
 
 ## Provision 12A
 

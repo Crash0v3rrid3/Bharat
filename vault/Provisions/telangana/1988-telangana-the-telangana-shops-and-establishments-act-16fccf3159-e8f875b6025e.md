@@ -309,10 +309,6 @@ Explanation:- Every payment made by an employee to the employer shall, for the p
 (j) deductions for payments to co-operative societies approved in this behalf by the Government or any officer authorised by them in this behalf or to a scheme of insurance maintained by the Indian Post Office or the Life Insurance Corporation of India established under Life Insurance Corporation Act, 1956;
 (k) deductions made with the written authorisation of the employee in furtherance of any savings scheme approved by the Government or the purchase of securities of the Central or State Government.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-income-tax-act-9664bc8798-106dc5f2b363]]
-
 ## Provision 41
 
 41. Fines.—(1) No fine shall be imposed on any employee save in respect of such acts and omissions on his part as the employer, with previous approval of the Government or of the prescribed authority may have specified by notice under sub-section (2).
@@ -469,10 +465,6 @@ CHAPTER-X APPOINTMENT, POWERS AND DUTIES OF THE CHlEF INSPECTOR AND INSPECTORS.
 60. Chief Inspector and Inspectors to be public servants.—The Chief Inspector and every Inspector shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 CHAPTER-XI
 PENALTIES FOR OFFENCES
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 61
 

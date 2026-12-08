@@ -11,6 +11,12 @@ Original: [[Statutes/bihar/2016-bihar-the-bihar-industrial-investment-promotion-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Bihar Industrial Investment Promotion Act, 2016.
+(2) It shall extend to the whole of the State of Bihar.
+(3) It shall come into force on such date as the State Government may, by notification, appoint.
+
 ## Provision 2
 
 2. Definitions. – In this Act, unless the context otherwise requires.-
@@ -33,6 +39,13 @@ REGISTRATION OF INDUSTRIAL UNITS, AND CONSTITUTION, POWERS AND
 FUNCTIONS OF STATE INVESTMENT PROMOTION BOARD,
 INDUSTRIAL DEVELOPMENT COMMISSIONER AND SECRETARIAT OF
 STATE INVESTMENT PROMOTION BOARD
+
+**Citation candidates**
+
+- [[Provisions/bihar/2016-bihar-the-bihar-industrial-investment-promotion-act-40d90951fe-e6b992571ac6#Provision 5]]
+
+## Provision 3
+
 3. Registration of Industrial Units.- (1) Registration of an industrial unit shall be voluntary, except for those industries manufacturing items which require an industrial license under the Industries (Development & Regulation) Act, 1951.
 (2) However, a unit which requires clearances/assistance provided by the Union and State Governments shall file the Common Application Form (CAF) in electronic form.
 (3) The Micro, Small and Medium Enterprises unit shall also file the online Udyog Aadhar Memorandum after commencement of production.
@@ -44,6 +57,9 @@ STATE INVESTMENT PROMOTION BOARD
 (c) It shall guide and advise the Department on Bihar State Industrial Investment Policy.
 (d) State Board in each meeting shall also review the progress in the working of the Secretariat of the State Investment Promotion Board and shall give appropriate instructions to ensure speedy processing of investment proposals.
 (e) The state board shall recommend action against the competent authority if the competent authority has not carried the prescribed responsibility under this act.
+
+## Provision 5
+
 5. Secretariat of the State Investment Promotion Board.- Secretariat of the State Investment Promotion Board shall be constituted, which shall assist the Chairman and the Board Members in examining and appraising the investment proposals received. The Secretariat shall be bound to place the investment proposal before the State Board within a period of 30 days from the date of receipt of such proposal. The composition of the Secretariat, its functions in regard to promotion and facilitation of investment, its remuneration and incidental matters shall be as laid down in the rules.
 6. Constitution of Secretariat of theState Investment Promotion Board.
 (1) Industrial Development Commissioner: There shall be an Industrial Development Commissioner who shall be the head of the Secretariat. Principal Secretary, Department of Industries, Government of Bihar shall ordinarily be the Industrial Development Commissioner unless otherwise decided by the State Government.
@@ -67,19 +83,53 @@ STATE INVESTMENT PROMOTION BOARD
 (g) prepare sector and product wise information for prospective investors and disseminate through web sites, print and visual media and other means as may be directed by the Department.
 (4) The members of the Secretariat shall examine and recommend for clearance to the respective competent authority online.The respective competent authority shall be bound to take a decision within 30 days of receipt of such recommendation or within a time limit prescribed by the concerned acts or rules under which the clearance is being granted. The clearance shall be communicated to the secretariat online within the stipulated time which shall be made available to the investor. In case the concerned department fails to grant clearance or take a decision, the clearance would be deemed to have been granted and the Secretariat shall issue a clearance in this regard. The concerned competent authority shall comply with the clearances issued by the Secretariat and shall not have any powers to review the decision of the Secretariat. The above mode of giving clearance shall be applicable as and when a request for clearance will be received from the investor through a common application form.
 (5) The Commissioner shall have powers to direct a public authority to carry out investigation, enquiry and seek a report on issues related to clearance under the various acts required for investment proposals within a specified time limit. The Commissioner shall have powers to give directions to public authority to take decisions within a prescribed time limit.
+
+## Provision 7
+
 7. Financial Incentives to eligible industrial units.- The Secretariat shall ensure the timely sanction and disbursement of financial incentives to eligible industrial units in terms of the Policy as notified from time to time. The investors shall apply for all financial incentives through the Common Application Form to the Secretariat. The Secretariat shall process the application for financial incentives. The competent authority for sanction and the timeframe within which it shall be sanctioned shall be prescribed in rules. Chapter III:MISCELLANEOUS
+
+## Provision 8
+
 8. Self-certification.- (1) Application for clearances and any accompanying document may be self-certified by the applicant or authorized person.
 (2) Clearances will be issued on the basis of self-certification, and verification, where necessary, shall be conducted after the issue of such clearances.
 (3) The State Government may also by a notification indicate those provisions under which where self-declaration shall be deemed to be a sufficient document for compliance.
 (4) If on verification, the self-certification is found to be incorrect, clearances issued on the basis of such self-certification shall be cancelled and the person/s responsible for false self-certification shall be liable for prosecution under Section 197 of the Indian Penal Code.
+
+## Provision 9
+
 9. Exemption.- The State Government may, by a notification exempt any clearance from any of the provision of the Act.
+
+## Provision 10
+
 10. Authorisation.- The State Government may, by a notification authorise the secretariat for grant of any clearance required for investment.
+
+## Provision 11
+
 11. Penalty.- (1) Any public authority who fails to comply with the directions of the State Board and the Secretariat within the prescribed time shall on conviction be punishable with a fine which may extend to ten thousand rupees for the first offence and for second or the subsequent offence may extend to fifty thousand rupees.
 (2) Where an offence under this Act is committed by a Public Authority, if the Commissioner is satisfied that the authority has failed to discharge the duties assigned to him under this Act, without assigning sufficient and reasonable cause, may recommend action against him under the service rules applicable to him.
+
+## Provision 12
+
 12. Rights of the Investor.- Notwithstanding anything contained in section 3(2) of this act, every investor is free to apply directly to the relevant Statutory Authority for obtaining necessary clearances for establishing and commencing operation of their enterprises.
+
+**Citation candidates**
+
+- [[Provisions/bihar/2016-bihar-the-bihar-industrial-investment-promotion-act-40d90951fe-e6b992571ac6#Provision 3]]
+
+## Provision 13
+
 13. Integrated clearance system.- An online system of giving clearance and approval shall be developed. The Common Application Form and the supporting documents shall be received online and the clearance shall be communicated online.
+
+## Provision 14
+
 14. Power to give directions.- The State Government may, from time to time, issue to the State Board, Secretariat and Public Authority such general or special directions related to the policy which is not inconsistent with the provisions of this act and is necessary or expedient for the purpose of carrying out the objects of this Act and the concerned Board, Secretariat and Public Authority shall be bound to follow and act upon such directions.
+
+## Provision 15
+
 15. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against any person for anything which is done or intended to be done in good faith under this Act or any rules made there under.
+
+## Provision 16
+
 16. Power to make rules.- (1) The State Government may by notification make rules for carrying out all or any of the purposes of this Act.
 (2) In particular and without prejudice to the generality of the foregoing power, provisions may be prescribed in such rules for all or any of the following matters, namely:
 (a) the process for approving investment proposals by the State Board;
@@ -89,11 +139,10 @@ STATE INVESTMENT PROMOTION BOARD
 (e) the manner and periodicity of verification by inspecting agencies under various Statutes and the penalties to be imposed for false and inaccurate self-declaration; and
 (f) online monitoring system and issue of clearances/approvals.
 (3) Every rule made under this Act shall be laid before the State Legislature by the State Government.
+
+## Provision 17
+
 17. Repeal and Saving.- (1) The Bihar Single Window Clearance Act, 2006 (Bihar Act 9 of 2006) is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken or purported to have done or taken under the said Act shall, be deemed to have been done or taken under this Act as if this Act was in force on such day on which such thing was done or such action was taken. By order of the Governor of Bihar,
 SANJAY KUMAR, Secretary to Government. Website: http://egazette.bih.nic.in
-
-**Citation candidates**
-
-- [[Provisions/central/2006-the-micro-small-and-medium-enterprises-development-act-91aec93f6a-5adde8533c9d#Provision 2]]
 

@@ -15,6 +15,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 1. Short title and commencement. – (1) These Regulations may be called the Prasar Bharati (Broadcasting Corporation of India) Junior Administrative Posts Recruitment Regulations, 2021.
 (2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
 2. Application.- These regulations shall apply to the posts specified in column (1) of the Schedule annexed to these regulations.
 
 ## Provision 3
@@ -25,6 +28,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Method of recruitment, age-limit, qualifications, etc. – The method of recruitment, age-limit, qualifications and other matters relating to the said posts shall be as specified in columns (5) to (12) of the aforesaid Schedule.
 5. Seniority - The inter-se seniority of employees who are appointed under these regulations shall be in accordance with the general instructions issued by the Department of Personnel and Training from time to time.
+
+## Provision 6
+
 6. Disqualification. - No person, -
 (a) who has entered into or contracted a marriage with a person having a spouse living; or
 (b) who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to the said posts:

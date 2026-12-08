@@ -412,10 +412,6 @@ Provided that it has been taken in the presence of the accused person and record
 81. (1) No suit, prosecution or other legal proceedings shall lie against any forest officer for anything which is in good faith done or intended to be done in pursuance of this Act or any rule or order made thereunder.
 (2) No suit or other legal proceedings shall lie against the Government for any damage caused or likely to be caused for anything which is in good faith done or inten-ded to be done in pursuance of this Act or any rule or order made thereunder.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 82
 
 82. Forest officer not to trade.—No forest officer shall, either as principal or an agent or in any other capacity, trade in timber or otber forest produce or become interested in any lease or mortgage of any forest within or outside the State of Sikkim
@@ -468,10 +464,6 @@ Provided that the Government may, for reasons to be recorded in writing, order t
 ## Provision 88
 
 88. Recovery Of penalties due under bond.—When any person in accordance with any provision of this Act, or in co P 1i a c e with any rule made there-under, binds himself by any bond or instrument to perform any duty or act, or covenants by any bond or instrument tbat he, or that he and his servant and agents will abstain from any act, the whole sum mentioned in such bond or instrument as the amount to be paid in case of such breach of the conditions there-of, may notwithstanding anything in section 74 of the Indian Contract Act, 1872, be recovered from him in case of such breach as if it were an arrear of land revenue.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-contract-act-22faecc11a-0eed15f53f5a#Provision 74]]
 
 ## Provision 89
 

@@ -85,10 +85,6 @@ Explanation: for the purpose of this rule mining operations shall include the er
 (1) The State Government shall at all times have the right of pre-emption of the minerals or products of minerals won from the land in respect of which the lease has been granted, the price to be paid being the fair market price prevailing at the time of pre-emption.
 (2) In order to assist in arriving at the said price the lessee shall, if so required furnish to the State Government for its confidential information, the description and prices of such minerals or products thereof sold to other customers and of charters entered in to of freight for carriage of the same.
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-university-grants-commission-act-2e478039a1-461ba3cbc0a8#Provision 4]]
-
 ## Provision 40
 
 40. 4.—Liberties, powers and Privileges of the lessee- Subject to the restrictions and conditions mentioned in rule 41 and the directions issued from time to time, by the Ministry of Environment, Forest and Climate Change of Government of India, a person holding a mining lease under these rules may have the liberty, power and privilege which are as under:-

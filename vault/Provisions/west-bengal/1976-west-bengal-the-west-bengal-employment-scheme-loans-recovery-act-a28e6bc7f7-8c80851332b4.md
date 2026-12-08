@@ -20,10 +20,6 @@ Explanation.—The provisions of this section shall also apply to any amount adv
 
 4. ct to verride the engal ublic emands ecovery ct, 1913 in ertain ases.—Notwithstanding anything contained in the Bengal Public Demands Recovery Act, 1913, no appeal under section 51 of the Bengal Public Demands Recovery Act, 1913, against an order made by a Certificate Officer for recovery of any term loan as a public demand shall be admitted by the appellate authority unless the appellant deposits either twenty-five per cent. of the dues of the certificate or the amount admitted by the appellant to be due, whichever is higher.
 
-**Citation candidates**
-
-- [[Statutes/arunachal-pradesh/1913-arunachal-pradesh-the-bengal-public-demands-recovery-act-9e7a4f3e06-9898599c8fff]]
-
 ## Provision 5
 
 5. ower to ake rules.—The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.(cid:9) est Ben. 6. (1) The West Bengal Employment Scheme Loans (Recovery) . Ordinance, 1976, is hereby repealed.(cid:9) s

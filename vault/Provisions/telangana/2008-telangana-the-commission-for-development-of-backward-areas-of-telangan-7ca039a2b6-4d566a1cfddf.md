@@ -115,10 +115,6 @@ MISCELLANEOUS
 16. (1) If any difficulty arises in giving effect to the provisions of this Act, the Government may by order published in the Official Gazette make provisions not inconsistent with the provisions of the Act as appear to them to be necessary or expedient for removing the difficulty.
 (2) Every notification made under this section shall, as soon as may be after it is made, be laid before the Legislature of the State of Telangana.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 17
 
 17. Power to make rules.—(1) The Government may by notification in the Official Gazette, make rules for carrying out all or any of the provisions of this Act.

@@ -11,11 +11,32 @@ Original: [[Statutes/chhattisgarh/2018-chhattisgarh-the-chhattisgarh-fire-and-em
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 4
+
+4. ~ 3-!r".-J!;!ll--11 ~ 31141ci¢1<:1l flcrr.
+
+## Provision 5
+
+5. ~r".-J!;!ll--11 ~ cJ)T ~
+
+## Provision 9
+
+9. 3-lr"ri !;!ll-11 w:JlTIT, 3-lfr.-'l!;!il--j.-J fuc;rr_ 3-!r".-J!;!ll-11 3-l""j-fcri:rTiTi" 3ITT;,:ifr1!;/ll--j ~ cJ)T Tfo-=r. . 3lfr.-J!;/ll--j.-J ~ cm- -qJ-fUT-Lf' f ~ ~-. 3lfr.-J!;/ll--j.-J ~ cfi ~ cJ)T ~-. l--li:51Pl~!;/I¢ ctt ~ ~ -. 3-1fr1!;!ll--11 "C;ct 3-ll41ci¢1<:1l oo if f<'!tix~cic.fil ctt 1Wfc!TT. 31'R!TTT-cTA 3rf f.l cm o ~ "f<J-ITTlf.-J"
+14. f.:rcrR"c.fi" '37=fm. wa-rr
+15. ~ if 3-lfr.:r xTc.fi"mi=r 3:fR 3-lr'1" '37=fm x-cr- R<ffercT ITT. . 3-lfr.:r q ~ q ct,RUT ffi m 3-1 R'1 !;!I l--j 1 ci,- ~ if ~,nm ~ ~ crrcq- 3t mmi-iAcm-~.
+11. 3-lfr.:r 3:fR / m q-qfq ci,- 3-lcR-R "4"x" 3-1 R'1 !;! l--j 1 "C;ct;,:i I q I a Cf) 1c 111 x'lcrr ci,- ~ cF)" wa-rr . 3-lfr.:r ~ ctt ~ -wa-rr
+19. 3-lFl ~ <B" ~ m -fh ~ cB" ~ if mffi.
+20. 3-lfr.:r itcnmi=r ~ ci,- ~ ~ ~ m ~mfr q ~-600 ( 3lt:1ll<l-'qlx Jl~-i:tl•H ~ Jll41cl<f>lc.4)"1 ~ <f;T ~~ ~ 3r-!~
+21. ~ - ~fM~11. ~ m +M'nTT \ifRT.
+
 ## Provision 22
 
 22. il',.—0-1fr1~ll-l-i ~ m. q5)- ~ cmfm ~ m ~ 3ITT cf ~ cB' ~ 'if! 'lWT ll' ~ fc \ifR ~ enur mrr . 0-1Fr-1:i1ii.-i ~ 0l1q1a¢1C>1~-1 q5l' ~ * ~ TTcWfcfj' WIT mfta' ~- • * ~-
 24. cmfm ci, '3fc:1-i ~ . ~ ~ q5l' ~ ffl ~ ffltfr ~tl. 3lt:1ll<l-q-rq m ~~-i:tl>l-i <JR, ~ 3Rl lJ'J'fffi <f;T ~lJ~
 26. 0lfr-i:ill-11 ~ "cf)l '3q%ul. m
+
+## Provision 27
+
 27. 0-lfr'i:ill-1-i ~ "cf)l f.'mRur, ~ ct)- ~-. ~ "cf)l TfcFf. nw mrr * . ~ cti- ~ ~ 0-1Fr.-i~1l-11 ~ 0l1q1a¢1&1.-i qRf1ll1(rl-1 ~ ~-m ~w
 31. ~ ~ 'll x-1fA:i~a ~ l-lt:1f'.1~:il¢ ctl" ~ -.. ~llf <lilll 'lfcAT cB' ~ ~ ll' W-3lt:1ll<l- U: wm ~ -q' ~ 1l<FTT' ~ tJfum' -it' 3lfr.:r ~mlf ~ 3lfr.:r ~ ($ ~ ~ m !,llq'ell-i
 34. ~ -
@@ -32,10 +53,16 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 43. '(rl""&f 3lTCffef "# crrm ~ ~ ~ -.:itl'.
 44. '(ri""&f c.B'~~-
 45. 31'~ ~ ct)- 3ltirQIITT. 46.:ffem ~ 3ITT ~ ct)- ~ cAT.
+
+## Provision 47
+
 47. ~ ~ 'i'i fclq;&1a. 600 (2) 48.;5jfi'.-rn1-1.-J i:cf ~ cl5Tm ii 011.-J':flcb'< ~ ~ ~ cR" ~
 49. ~ IB!lt.
 50. 311TTltT~~cfi~~wmR.
 52. •'i.ll/.ll &1 <- cfi ~ qi' ffl. ~qiTWR. 53. . ~ -maror.
+
+## Provision 55
+
 55. ~ c#r ~ ~ qi' ~qi'fcTTcpffl<l>m.-TT. 56.
 57. 3TcRl<-f 3ITT 'Wfuf.
 58. ~ GIB 311TTltT.
@@ -107,6 +134,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (6) ~ ~- \iTI" ~ "lfti~c: cf>~~ m 3TITT "fl ~ E. ~ "Q""cf>R cf> ~ mfu cr ~ "fl cm, ~ cf) ~- ~ "lfti~c: m ~ ~.-Jl"lif¢a 3T1R ~ 3m t "l ftl ~ c: cf>T C()X ~ I
 (7) \31l- tlffi (6) cf> 3TtfR 3™, ~ ~ 3lR ~ ~- ~ TTli" ~ ~ v!TC. ~ ~ ~ 3T'R ~ m 3TITT, ~~~~\jiTxtrt. ~~~~cR ~~~,
 (a) 131l-tlffi (7) cf> 3Ttl'R ~ ~ ~ "If ~ 3TITTr. 3TTdll "ITT7TT I 3ffr.:T ~/m ofqJq 11. ~ ~ ITT. ~,:rr: ~ ~ t 1f 3Tfr.r "fl ~ cr> 3Tcffix i:rx. ct ~ 1R 31fl'.-J~l'1.-J 3ffi 31141dcf>l~.-J fflT cf> ~ ~ ~. \iTT l "cfd" x-QIB 1R 3Tfl'.-J~l'1'1 4Rillc1•li cf, WITT! g_ _ 3lf.-J~~ISJ.-J °{!ci 3ll41c'l<f>l.>1l.-J ~ ct (~) ~ ~- \iTI" 31fl'.-i~1J.J-1 cf> qRiJ1c.:i # 3T2.Tcll fcR\T cn°r ~ ~ cf}) ~l~lll. m ~ ~ ~ ~im 1f 3TtAT ~ ~ rZlcl'clR m ~ ~ ~ "ITT. q,T 31fl'.-l~l"l.-J "qcf 3Tl41c'l4il<'11.-J fflT "cf>T ~ ~ ~ ~ ~ g 3T2.Tcll ~ -gg ~ C()X ~ E.: m (GT) ~ ~ ~ m $ -i:JPf q,T, ~ 3TPT wfl 3tR / m ~ cpnf wm, 1R "ITT.~ C()X ~ g, (cfr;,) 3lfl'.-J~l"l.-J ~ cf>~ 3lR f'qfc cpnf f.'la:i1~a ffl cf> ~ "fl, ~ ~ ~ q," ~ <TT ' cfj~On· q,j" ~ cf> ~. -~ ~ cfx "fl. cil-$Cfi'I-$ C()X ~ g_ ~ ffl "fl <f2ITTfl,cl <gt:fITTTR"ITT~EI (~) ulc ~ "fl \ffi ITT # ulc ~ "fl ~ wm'r ~ m. q,T ~ C()X ~ g c'llfcp "' x'! x~. ~ TT T wfl 1f ~ ~ cf> x'll~ "1c I Wd ~ "ITT "fief) <'f~ ~ TT T q,T ~ m 3TPT cf> ~ q,T ~ ~ ~ cnrif fq,lJ1f.cla ffl cf> ~ cf> ~. ~llfl<Flll <TT ~ ~ "fl ~ ulc •/.fa·:flf!•lit (NfQ;, ~ 18 ~ 2018 '600 ( 13) '•, * ' ~ * lJT l ~ f.. c. p, 3ff, ~ m ~ m \iffl ~ 3Rl ~ t ~ <ITT ~ <ITT ~ ('Cffcl) oifi'1~11-11 cfi cWf if onm ~ ffl cl@ cWTT <Ft ~ cPT * ~. * * ~ ~ ~-~ mR wmt ~ ~ it ~ ~ w=rR tr ~ <ITT "ITTTTTT <ITT ~ t 3tR <IB ~ <ITT ~ t fcp- ~ m <Ft ~ -th'- ~ t 3tR ~ crtt mffxan 3tR wan * ~ m ~ fcp- ~ ~ cf; "ITTTTTT x-fol'q if ~ ~ ~ cf>T 'ITTW; (u:) ~ ~. ul1" 0lfi'1~ll-11 3lR <f'cTTcT cITT?:TT if Jifi'.:i~ll-11 ~ Jl 141 t1cb Ic fH ~ ~ cf>T \J111 i$FJ-5'< 3TcffitT <TT oTTm ~ <Rel "ITT, cf>T fi'I '<lfc I'< <ITT ~ t 3ITT ~- ~ ~* ~ cf>T <TT 1'11 «"li:BI ~ ~ if,* ~ ~ °11c W~ ~ ~ rfll,, "c1Tfusr. r'INc lfl ~ <ITT ~m.wqtif1 t ("fflc'f) flll-11.-llci: ~ ~ '11T <ITT ~ ~ fcl:, JJfi'.=t~ll-11 m uficR m ~ <Ft wan m ~ ~ \TT-!cbT ~ >lcf@ "ITT I
+
+## Provision 18
+
 18. ~/~/* ~ ~ ~ 31'R ~ m ~ ~ 3lfr.-r m, m ~ ~ llf 'ffllcR, ~ fcp- W'fA' &RT fctfITT, ~ am:i cf>, Rllr ~ if 3lfr.:r wan ~ <Ft ~ )~. u * 1" ~ ~ 31'R ~f.ttr. ~ 3l~ <A"TTT 11-it ~ if <1'2TT ~ 3lfi'.=t ~2TTI-J cf2TT 3lfr.:r wan ~ ~ <ITT ~ 3lR ~ wmTl ~ ~ 4 Rill c11 ffl 'tlr ~ilc I wrn . (1) ~~~<TT~3l~~'l'fq,'f<Tf~* 3lfr.-r ~ ~ l-fi51r1<~ 1c 3 f> l R m ~ 11l-fifcl:,a m fu <I c T I T T T ~ fr. ~ ~ * - ll f tT r R n T ff er 1 8 m, * * 3 & l R ~ T ~ ci, f. U tt lR r l st> ci ", l 1 <T ff T l fR l't -x - i)' ~ x-fol'q -it ~ ~ ~ <Ft ~ -aTT, ~ 'lf\m, mfur. 3lfr.:r wan ~ <Ft ~ ffl it ~ ~ t m ~ ~ ~ &RT. ~ ~ ~ 3ITT 1r~-12~ ~ ~ ~ W<lT TJ<TT 'fll'fW ~ I
 (2) \Jlol ~ ~. ul1" 3lfr., wan~ <Ft~*~ '3f1'<C:141 ~- ui/fcrn~-,,?1 *~ 'i:i-TTc1T* i m ~ m <Ft ffl, ul1" ~ ~ ~ ~ ~ ~ ~ t tffuR <ITT ~ ~ '<,fi.:l-!*fc;ia ~ fcp- l-f*i r1<~1cf> &RT ~ W<JT \ilTTT, WTfm ~ -it &.1 faml-1 ~ im:r*~m~1-fflT*~if'iNmcfWTW<l'Tw ~ I * *~it
 (3) *'(-lc f-tlRT *(2) 3l~ WTfm t<r ffl <fiT '+I-, ~ ~ ~ if cfWf W<lT ~ I . ( 1) ~ 'l'fq,'f ~. cIB ~ wan r1<~11c1ll Rffi-~. 3lfr.-r xT<P~ ~ q~1fc;i<1l-f ~. 1934 (1934 <ITT 30) ~ P1lll-flck, ~ ci, 11Gl<f iq lffiWp fclf(f))ccf> ~. 1884 (1884 <ITT 4) ~ 3lfr.:r "<T'cb2TTI-J ~ <TT ~ <ITT ~ 'lfffif <Ft f.1 ll 1-J Iq * (fl 3l'tfr-:r *~ ~ mft ~ <TT ~ -f.ml-JT m 'ITTcrnAT ~ ~ llf. ~ 'l'fcf /{!'la '<11c f> ~-2TTTIT m ~ ~ 'l'fcf / ~~ ~ 1-fflT ~ m* ~. ~ 'l'fc*f m ~ 1-fflT it 3lfr.:r "<T'cb2TT'1 ~ * w~ ~ m 'lfcAT it tTRT 14 <Ft '(-lcf-tlRT (2) 3l'tfr-:r <1'2TT fcifITT, ~ J1fi'1~ll-11 '34cf>'<u(1 <Ft clfcR{);T ffl o2TT ~ <TT ~. Pt<11-JI jfl I'<, 'fl'ft fu.m'r -it. ~ ~ -it. 3lfr.:r "<T'cb2TT'1 ~ <ITT 3TJXaTOT ffll ~,l t U t ! i i i i " if;~ ifi~ P I ! ~ii t• ! ~r u • 1&!1;H !~ i1%'fi'~,tt t,,.<W:l\'Jt~ " i~ii %§ .f fiti1s I I i t i1 '!;I*,µ-~11& f;t;fJ,µ-.. ;iff:io:/ ~~~t- i& -~ i~: < ~ J-~ !~ ~ t~i r!:,,.i!~~ !,:!~=~l: ! ~J.;f j ~} 1 ffil ILJJ. i , - -- ~i ~ ~ n ~ ~ i < i g~ ~ ~-d1!lu~ ~ b ~ ~ ~ ~ tN N N ~ ; 1~ f~ iG . 10}~ i"l.f ~ ~ ~ qfr ~. 'GTT ~ ~ cfi mmrA1 cfi JltTrl fcp-m '5lT m t, cfi ~ ~ ~ JJfi'1WF1 s;cf 3ll41cicJ'5IC1l wrf <f/T ~ ~ 'GTT,-cITTtaT cfi ~ ~ <f>-Tm m ~ ~ <fi ~ ~ <f>T m ~ JltTrl ~ fcITT:Tr f.'n:r=r m \JJRt ~ <f>T '51 I 1 '$1 cJ'5..: '3 &-a t-11 cf,f cITtft "4"PTT v1Tffi t J,JcIT
@@ -349,4 +379,8 @@ Explanation.- For the purposes of this section -I. 'Company' means a body corpor
 111. constitution of Fire Districts, comprising such numbers of Fire Stations under Section 9: IV. form of certificate to Fire Officers under sub-section ( I) of ection 10: V. purpose of meetings or demonstrations under sub section (2) of Section 25;. VI. mode of assessment, collection and enforcement of payment of Fire Tax levied under Section 27; VII. manner in which Fire Tax collected under Section 27 shall be paicj to Government; VIi I. fee on deployment or Fire and Emergency Service beyond the limits of the State under sub-section ( I) of Section 29 and/or to other areas under Section 36; IX. fee for the services of rendered by the Fire and Emergency Service under sub-section (4) of Section 28; X. terms for reciprocal fire-fighting arrangements with other Fire and Emergency Services under Section 30; XI. the minimum standards for fire prevention and fire safety measures for the purpose of sub-section (2) of Section 14; Xll. form of declaration under sub-section (2) of Section 15; XII I. form of notice under sub- section ( 4) of Section 16; XIV. form of appeal and fees under sub-section (7) of section 16 and sub-section (2) of Section 34; XV. officers of the Fire and Emergency Services, and the amount for compounding of offences under sub section (I) of Section 51; XVI. rules for the operation of the fire prevention and life safety fund under sub-section (3) of Section 28; XVII., constructing or providing fire stations or hiring places for accommodating the members of the Fire and Emergency Service and its firefighting appliances; XVIII. giving rewards to persons, who have given notice of fire and to those who have rendered effective service to the Fire and Emergency Service on the occasion of fire; XIX. the training, discipline and good conduct of the members of the Fire and Emergency service; XX. regulating and controlling the powers, duties and functions of the Director General; XX!. generally, for the maintenance of the fire and Emergency Service in a due states of efficiency; XXII. regulating installation ofpandals and shamianas; ( ) XX! 11. determining the description and quantity of fire fighting and rescue equipment including appliances, clothing and other necessaries to be furnished to the Fire and Emergency Service; XXIV. institution, management and regulation of any Fire and Emergency ervice fund for any purpose connected with policy administration; XXV. assigning duties to Fire Officers of all ranks and grades, and prescribing che manner in which and the conditions subject to which, they shall exercise and perform their respective powers and duties; XXVI. any other matter which is required to be, or may be, provided by rules.
 (3) Every rule made by the Government under this Act shall be laid as soon as may be, before the House of the Legislative Assembly while it is in session for a total period of thitty clays which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, the House of the Legislative Assembly agrees in making any modifications in the rule or the House of the Legislative Assembly agrees that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule. Delegation of powers. 60. (I) The Government or the Director General or any Fire Officer may, direct that any power exercisable by it under this Act shall, subject to such conditions, if any, as may be specified in the notification, be exercisable by any of the officers of the Government or by the. Director General or by any Fire Officer.
 (2) The Director General may. by order, direct that any power conferred or any duty imposed on him by or under this Act shall, in such circumstances and under such conditions, if any, as may be specified in the order, be exercised and performed also by any officer of the Fire and Emergency Service speci fied in the order. Power to remove 61.. ( I) If any difficulty arises in giving effect to the provisions of Difficulties. this Act, the Government may, by an order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act, as may appear to it to be necessary or expedient for removing the difficulty. ( ) Every order made under this Section shall be laid. as soon as may be after it is issued, before the Legislative Assembly of State.
+
+**Citation candidates**
+
+- [[Provisions/chhattisgarh/2018-chhattisgarh-the-chhattisgarh-fire-and-emergency-service-act-189907ea48-fff59317b880#Provision 9]]
 

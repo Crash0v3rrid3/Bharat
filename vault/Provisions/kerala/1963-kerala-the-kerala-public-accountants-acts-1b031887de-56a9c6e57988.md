@@ -64,6 +64,5 @@ T HE SCHEDULE (See section 9) Acts
 
 **Citation candidates**
 
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
 - [[Provisions/kerala/1963-kerala-the-kerala-public-accountants-acts-1b031887de-56a9c6e57988#Provision 2]]
 

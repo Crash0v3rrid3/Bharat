@@ -11,27 +11,8 @@ Original: [[Statutes/kerala/1958-kerala-the-kerala-agricultural-pests-and-diseas
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 16
+## Provision 2
 
-16. •.—Pumshment for offence under section 6 or section 8.
-17. Contravenmg notlfication under sectiOn 3 (1) {b) to be an offence and punishment therefor.
-
-## Provision 18
-
-18. •.—Compensation for trees and plants des.royed by occupier.
-19. CompensatiOn not payabl~ for noxious'" ccdH destroyed.
-20. Institution of prosecutions or other legal proceedmgs under the Act.
-21. Appointment of inspectmg officers.
-22. Delegation of powers.
-23. Power to make rules.
-24. Rules to be laid before the Legislative Assembly.
-25. Repeal. 58 ACT 17 OF 1958
-THE KERALA AGRICULTURAL PESTS AND DISEASES ACT, 1958 An· ACT to make provision for preventing tht spread of insect pests, plant diseases and noxious weeds withm the State of Kerala
-Preamble.-WHEREAS it is expedient to take measures to prevent the spread of insect pests, plant diseases and noxious weeds injurious to health or to crops, plants, trees or watersupply or obstructive to water ways within the State of Kerala; Be it enacted in the Nmth Year of the Republic of India as follows:-
-PART I
-PRELIMINARY I. Short title, extent and commencement.-( I) This Act 11!3Y be -called the Kerala AgriCultural Pest<> and Diseases Act,::>.
-(2) It extends to the whole of the State of Kerala.
-(3) It shall come into force at once.
 2. Interpretatwn.-In this Act, unless the context otherwise requires,-
 (a) "insect pest" means any msect or other invertebrate animal which has been declared by notification under section 3 or section 9 of this Act to be an insect pest,
 (b) "plant disease" means any fungoid, bactenal, parasitical or other disease which has been declared by notification under section 3 or section 9 of this Act to be a plant disease;
@@ -40,19 +21,41 @@ PRELIMINARY I. Short title, extent and commencement.-( I) This Act 11!3Y be -cal
 (e) "occupier" means the person having for the time bemg the right of occupation of any land, premises, or water or his authorised agent or any person in actual occupation of the land, premises or water, and includes a local authortty and a company havmg such 1·ight o occupation or in such actual occupation; 59 {f) "notified area" means the area covered by a notification published under section 3 or section 9;
 (g) "Director of Agriculture" means an officer appointed by the Government to be the Director of Agriculture and includes every person who for the time being performs the duties of the office; {h) "prescribed" means prescnbed by notification or rules mad() under this Act. PART ll
 OF INSECT PESTS, PLANT DISEASES AND NOXIOUS WEEDS
+
+**Citation candidates**
+
+- [[Provisions/kerala/1958-kerala-the-kerala-agricultural-pests-and-diseases-act-b0215020fc-eec363ebebdd#Provision 3]]
+
+## Provision 3
+
 3. Notification by the Government of areas affected by insect pests, plant diseases noxious weeds.-(1) If the Government consider that any pest, diseaRe or weed in any local area is dangerous to health or is injunous io crops, plants, trees or water-supply or is obstructive to water-ways and that It is necessary to take measures to eradwate it or to prevent its introductiOn or re-appearance, they may, by notification in the Gazette,
 (o) declare that such pest, disease or weed il! an insect pest, a plant disease or a noxious weed;
 (b) prohibit or restrict the removal of any plant from one place to another or pcescribe such other preventive or remedial measures as may be necessary in respect of such pest, disease or weed, and
 (c) define the local area within whiCh and the period during which such notification shall be m force.
 (2) Where the preventive or remedial measures prescribed in subsection (I) include the removal or destruction of any plant in order to eradicate or prevent the mtroductwn or re-appearanoe of any insect pest, such notification shall, prior to the date on which the notification shall come mto force, be proclaimed in the local area dt-fined in the notification in such manner as may be prescribed;
+
+## Provision 4
+
 4. Liabtlity on the occupiers.-On the issue of a notification under sectiOn 3, every occupier '"ithm the notified area shall be bound to carry out the remedial and preventive measures prescnbcd m such notificatiOn.
 Explanation.-For the pm pose only of this section, the GO\·ernment shall be deemed to be the Of'CUpier m the case of all lands whwh are the property of Government Withm the meaning of sectwn 3, subsectiOn
 (1), of the Kerala Land Conservancy Act 1957.
+
+## Provision 5
+
 5. Rtglft of entry.-Any officer appomted !J.nder sectiOn 21 may enter on any land or water within the notified area and take such action as may be necessary in order to ascertam-60
 (a) whether any insect pest, plant disease or noxious weed is there present; and
 (b) whether the prescribed remedial or preventive measures or both, as the case may require have been taken.
+
+## Provision 6
+
 6. Procedure where meaYures prescribed to eradica~e inYect pests in dude removal or destrucl.ion of plants.-Where the remedial or preventive measures prescribed by a notification under section 3 mclude the removal or destruction of any plant in order to eradiCate or prevent the introduc tion or re-appearance of any insect pest, any occupier who falls to •remove such plant on or before the date speCified m the notificatiOn shall be deemed to have committed an offence under th1s Act and the removal or destruction of such plant may be earned out by the mspect ing officer or under his supervision.
+
+## Provision 7
+
 7. Inspecting officer may serve a notice on occupier io take remedial or preventive action.-(1) If any mspectmg officer appomted under section 21 finds that any prescnbed m section 6 have not bee~ properly carried out, be may, subject to such rules as the C':r0vernment may prescribe under sectwn 23, clause (e), call upon the occupier by notice in writmg to carry out the prescnbed remedial or preventive measures within a time to be specified m such notice. ( ) The occupier may, withm seven days of the servic:e upon him of such notice, prefer an appeal to the prescnbed officer •w ho may make such an order as he thmks.fit. The deciswn on such appeal shall be final. ( ) The officer receivmg the appeal may extend the time specified in the notice under sub-section (l).
+
+## Provision 8
+
 8. Occupier Ja~lmg to comply with the notice served on him commits an offence.-If any occupier upon whom notice has been serve-d under section 7 fails to comply with the notice w1thin the t1me specified by the inspecting officer, or, in cases where an appeal has been preferred, by the prescnbcd officer on appeal, he shall be deemed to have ~com­ mitted an offence under this Act and the prescr1bed remed1al or preven tive measures may be carried out by the msp3ctmg officer or under his superviswn. ' . Prevenetive or remedial masures in emergent cases.- ( ) Not withstandmg anything contamed in sections 3 to 8, If the Government are satisfied that any pest or d1sease injurwus to crops, plants or trees is prevalent in any local area and that immediate preventive or remed1al measures have to be taken, they may, by notifiCJ.tion in the Gazette,-61
 (a) declare that such pest or disease is an insect pest or plant. disease;
 (b) prescribe such preventive or remedial measures as may be necessary in respect of such pest or disease;
@@ -75,6 +78,9 @@ Provided that no such application shall he unless-(!} it is made Within thirty d
 10. 0.—Recovery from the occupkr o' cost of preventive or remedial measures earned out by the inspecting officer.-(!) If any prescrtbed remedial or preventive meaBures are carried out by the inspecting officer under seetwn 6 or sectiOn 8, the cost of such measures or such portion thereof as may be determmed by the Government shall be recoverable from the occupier as 1f it were an arrear of land revenue, but such occupier may appeal to the Revenue DivisiOnal Officer within thirty days from the date of demand on the ground that-(a ) charges for Items other than cost of labour, material or use of Implements have been included, or
 (b) the charges for labour, matenal or use of implemenLs are unduly !ugh.
 (2) The order of the Revenue Divisional Officer on such.. 1.ppeal shall be final.
+
+## Provision 11
+
 11. Destruction of trees or plants in execution of remedial or preventive \ m.easurss and compensation therefor.-(1) If in carrying out any prescnbed remedial or preventive measures under section 6 or sectiOn 8 or sectiOn 9 the mspectmg officer destroys or causes to be destroyed-
 (a) any tree wh1eh IS mfected with the msect pest or plant disease, or
 (b) any plants, not being trees, some or all of whiCh are affected by the insect pest or plant disease but which are grown so closely together that it is not ordmanly practicable to treat "each plant individually, or
@@ -84,27 +90,34 @@ Provided that no compensation shall be payable for cotton plunts the destruction
 (3) For the purposes of this section, value shall mean the valno of the tree or plant at the time of its destructio".
 12. Clatms for compensation how and and when to be made -All claims for compensatiOn under section II or section 18 shall be mndo in writmg to the valumg officer a.ppointed by t.he Government witlun one month from the service of the notice mentwned in sub-sectiOn (I) of section II or withm one month from the date of destruction of tho tree or plant, as the case may be, by the occuper:
 Provided that when the valuing officer is satisfied that the occuplqr had suffictent cause for not making the claims within the period of ono month aforesaid, he may admit such claims aft<'r the said period If they are made within two months from the date of service of the notice or destructiOn of the tree or plant, as the case may be. )>
+
+## Provision 13
+
 13. Award of compensation.-(!) The valumg officer, after making such mquiry and taking such evidence as he may consider necessary, shall award compensatiOn not exceeding the rates presCJ t bed in sect ion and transmit or cause to be transmitted copies of his a\\ard m wn11ng to the occupier and to the inspectmg officer.
 (2) The date within which and the officer before whom an appeal may be preferred shall be entered in the award.
+
+## Provision 14
+
 14. Appeal against award.-Either the occupier or the inspecting officer may, withm thirty days of the date of receipt of the award, prefer an appeal against such award to the prescribed officer whoso decisiOn shall be final. • 15. Obltgation of village officers to report on insect pest~. plant diseaM8 noxious weed -All village officers and such other officers as may bn ' ' prescnbed, of villages in taluks adjoinmg a notified area. Withm whoso village limits a pest, dtsease or weed Similar to the msect pest, plant. disease or noxious weed withm the notified area appears, shall report. the same to the Collector.
-16. Punishment for offence under sectwn 6 or section 8.- Any ono convicted by a Magistrate of an offence under section 6 or se<ltion 8 of this Act shall be liable to fine not exceeding fifty rupees or in default to simple imprisonment for a period not exceeding ten days. 64
-17. Contravening notification under section 3 ( ) (b).to be an offence and punishment therefor-If any person contravenes a notification under sectton 3, sub.settion (1), clause (b), of thiS Act prohrbrting or restricting the removal of any plant from one place to another, he shall be deemed to have commrtted an offence under thrs Act. Any one convicted by a MagiStrate of such an offence shall, in addition to confiscation and destructiOn of the plant in respect of which the offence was committed, be habe to fine not exceeding fifty rupees or m default to simple im prisonment for a penod not exceeding ten days
-18. Compensation for trees and plants destroyed by' occupier.-Where an occupter destroys any trees or plants in obedtence to a notice issuoo under section 7, he shall be entrtled to such compensation as he would have been entitled to under section II if such tree or plant had been destroyed by the inspecting officer.
-19. Compensation not payable for noxious weeds destroyed. Notwrthstandmg anything in this Act, no compensation shall be payable for any noxious weed destroyed.
-20. Institution of prosecutions or other legal proceedings under the Act. ( 1) No suit, prosecution or other legal proceedings shall lie against any officer for anythmg done under thrs Act in good faith or for any damage to ·property caused by any action taken in good farth in carrying out the provisions of this Act.
-(2) No prosecution under thrs Act shall be commenced without the prevwus sanction of the Collector.
-(3) No prosecution u~der !his Act shall be commenced after six months from the date of the alleged offence.
+
+## Provision 21
+
 21. Appointment of inspecting officers.-The Government may, from time to time, appoint inspectmg officers for the purpose of carrymg out the duties prescnbed in sections 5, 6 and 7. 22 Delegatwn of powers.-The Government may, by notdication in the Gazette, delegate all or any of their powers under this Act except those conferred by sectton 23 to the Drrector of Agriculture or any other officer or to any local authonty or the president or chairman of any local authonty.
+
+## Provision 23
+
 23. Power to make rules.-The Government may, by notification in the Gazette, make such rules not inconsrstent wrth the provisrons of thrs Act as may, from trme to trme, be necessary-
 (a) prescribmg the methods of publication of description of msect pests, plant diSeases and noxious weeds and of the treatment to be followed; 65
 (b) prescribing the qualifications required of inspecting ofllccrs;
 (c) prescnbing the procedure to be followed in making an award under sectiOn 13 and the methods and conditions of valuation of trees and plants; •
 (d) prescribing the officers to whom appeals may be made ami the procedure to be followed m respect of such appeals,
 (e) prescnbing the procedure, notices and method of se vico thereof, notifications, registers and other processes needed for tho effectual "'orking of this Act, and {f) generally for carrymg out the purposes of this Act,
+
+## Provision 24
+
 24. Rules to be la~d before the Legtslative Assembly.-AII rule made under this Act shall be laid for not less than seven days before the Legislative Assembly as soon as possible after they are made and shall be subJect to such modifications as the Legislative Assembly may make during the sessiOn m which they are so la1d
+
+## Provision 25
+
 25. Repeal.-The Travancore-Cochm Agricultural Pests and Diseases Act, 1955 and the Madras Agricultural Pests and Diseases Act, 1919, as in force in the Malabar Distrwt referred to in sub-section {2) of section 5 of the States Reorganisation Act, 1956 (Central Act 37 of 1956), are hereby repealed.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032#Provision 5]]
 

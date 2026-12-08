@@ -31,10 +31,6 @@ Explanation.- The expression „rain-fed tank‟ means a tank which derives supp
 (h) “Tahsildar” means the Tahsildar in whose jurisdiction the wet land is situate and includes a Deputy Tahsildar in independent charge of a taluk or sub-taluk and any other officer of the Revenue Department not below the rank of a Deputy Tahsildar empowered by the Government to exercise the powers and perform the functions of the Tahsildar under this Act;
 (i) “wet land” means land registered as wet, single crop wet, or double crop wet or compounded double crop wet or special rate wet land, in the land revenue accounts of the Government, or assessed as such, but does not include a wet land which is registered in the land revenue accounts of the Government as being irrigated under any well, spring channel, parrekalva, naddinala, vagunala, kasam, sona, bila, uppalwatbonda, doruvu, bhurki, kole or by crossbunding.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1967-telangana-the-telangana-land-revenue-enhancement-act-f65eca27bc-77d5bf5fbc67#Provision 2]]
-
 ## Provision 3
 
 3. Levy of additional land revenue assessment on wet lands.—(1) In respect of every wet land in the State held by a pattadar and served by a Government source of irrigation, there shall be levied and collected by the Government from the pattadar for every fasli year commencing on the first day of July, 1974 and for each subsequent fasli year, an additional land revenue assessment at the rate of one hundred per cent of the land revenue payable thereon for that fasli year.

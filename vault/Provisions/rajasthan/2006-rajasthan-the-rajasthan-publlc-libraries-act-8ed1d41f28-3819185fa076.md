@@ -16,6 +16,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 1. Short title, extent and commencement. – (1) This Act May be called the Rajasthan Public Liabraries Act, 2006
 (2) It extends to the whole of the State of Rajasthan.
 (3) It shall come into force on such date as the State Government may, by notifications in the Official Gazette,appoint.
+
+## Provision 2
+
 2. Definitions.- In this Act, unless the context otherwise requires,-
 (a) ’’book’’ includes-
 (i) every voiume,part or division of a volume and pamphlet in any language;
@@ -46,6 +49,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (s) ”rules” or ” regulation” means the rules or regulation made under this Act;
 (t) ”year” means a period commencing on 1st April and ending on 31st March next following.
 CHAPTER II State Library Council
+
+## Provision 3
+
 3. Constitution of the State Library council.- (1) As soon as may be after the commencement of this Act, the State Government shall, by notification in the Official Gazette, constitute for the purposes of this Act,a Council to be called the Rajasthan state Library Council with effect from such date as may be specified in the notification.
 (2) The Council shall consist of the following member, namely:-
 (a) EX-officio member –
@@ -67,7 +73,13 @@ CHAPTER II State Library Council
 (iii) Two eminent scholars nominated by the Chairperson;
 (iv) Two members of the Rajasthan Legislature Assembly to be nominated by the Speaker of the Rajasthan Legislature Assembly.
 (3) The power, duties and functions of the Chairperson of the council shall be such as may be prescribed.
+
+## Provision 4
+
 4. Headquarters of the Council.- the Headquarters of the council shall be at Jaipur or at such other place as the State Government may, by notification in the Official Gazette, specify.
+
+## Provision 5
+
 5. Powers and functions of the Council.- The powers and functions of the council shall be as follows, namely:-
 (i) to advise the State Government on a reference made to it or on its own motion, in regard to all matter connected with the administration of this Act and the rules;
 (ii) To approve the expenditure out of the state library Development fund in accordance with the rules;
@@ -85,17 +97,35 @@ CHAPTER II State Library Council
 (xiv) to suggest for raising finances and for promotion of library service;
 (xv) to prepare long term and short term plans for improving the library service in the State;
 (xvi) to exercise such powers, and to perform such functions, as are conferred on, or entrusted to it by or under this Act or the rules made thereunder;
+
+## Provision 6
+
 6. Term of office of members.-(1) The nominated member of this council shall hold office for a period three years from the date of his nomination.
 (2) when a member ceases to hold the post by virtue of which he was so nominated, he shall ceases to be a member of the Council.
+
+## Provision 7
+
 7. Filling up of vacancy.- If any vacancy arises in the office of a nominated members of the council on account of death, resignation or otherwise the same shall be filled up, as soon as possible.
+
+## Provision 8
+
 8. Meeting of the Council.- (1) The Council shall meet on such dates, at such time and places and shall observe such rules of procedure in regard to the transaction of business at its meeting (including the quorum of such meeting) as may be provided by regulations;
 Provided that the council shall meet at least twice in a year but six months shall not intervene between two successive meetings.
 (2) The Chairperson of the Council may, whenever he thinks fit,call a meetings of the Council; and shall, upon written request of not less than one-third of the total number of members of the Council,call a special meeting of the Council on a date not later than thirty days after the receipt of such request:
 Provided that no special meetings shall be demanded within a period of two months from the date of last meetings of the Council.
 (3) the Chairperson or in his absence, the Vice – Chairperson or in absence of both, any member chosen by the members present from among themselves shall preside over a meeting of the Council.
+
+## Provision 9
+
 9. Constitution of Committees.-The Council may constitute such committees consisting of such number of members of the Council for performing such functions, as may be provided by regulations.
+
+## Provision 10
+
 10. Payment of allowances to members of Council.-For the performance of their duties under this Act, the members of the Council or its committees shall be paid such allowances and at such rates,as may be prescribed.
 CHAPTER III
+
+## Provision 11
+
 11. Director of public Libraries.- For the purposes of this Act, the existing Director of Language and Libraries shall be the Director of Public libraries.
 12. Function of Director-(1) Subject to superintendence, direction and control of the State Government, the Director shall be responsible for the administration of this Act.
 (2) In particular and without prejudice to the generality of the provision contained in sub-section (1),the Director shall-
@@ -112,13 +142,22 @@ CHAPTER III
 (k) prepare and submit report as required under section 22;
 (l) exercise such other powers and perform such other functions and duties, as may be conferred or imposed on him by or under this Act and the rules.
 CHAPTER IV
+
+## Provision 13
+
 13. Establishment And Management of Public Libraries.-(1) The State Government may establish and maintain State Central Library for the State and Divisional Library for a division, District Library for a district, Panchayat Samiti Library for a Panchayat Samiti and such other village libraries as it may think necessary.
 (2) Every library establishment under sub-section (1) shall be managed, organised and developed by the Director.
+
+## Provision 14
+
 14. Constitution of Library advisory Committee.-(1) There shall be constituted for each library a Library Advisory Committee.
 (2) Library Advisory Committee for the State Central Library, Divisional Library and District Library shall be constituted by the State Government.
 (3) Library Advisory Committee for the Libraries other than those mentioned in sub-section (2) shall be constituted by the Director.
 (4) The constitution and functions of the Library Advisory Committees shall be such as may be prescribed.
 CHAPTER V Finance for Public Libraries
+
+## Provision 15
+
 15. Budget for Public Libraries.-(1) The Director shall prepare, every year, the annual budget proposal for the Directorate of Public Libraries for plan and non-plan expenditure and submit it to the State Government.
 (2) The Director shall utilise the grant so sanctioned to defray the expenditure for the following purposes, namely:-
 (a) to carry out the purposes of this Act and rules;
@@ -126,6 +165,9 @@ CHAPTER V Finance for Public Libraries
 (c) to maintain and develop the public libraries in the State;
 (d) for the payment of grant-in-aid and other financial assistance to the public libraries. public library associations;
 (e) for such other purposes as may be prescribed.
+
+## Provision 16
+
 16. State Library Development Fund.-(1) There shall be a fund to be called the State Library Development Fund for modernization and development of public in the State.
 (2) The State Library Development Fund shall consist of –
 (a) grant received from the State Government other than the grant specified in sub-section (2) of section 15;
@@ -135,26 +177,49 @@ CHAPTER V Finance for Public Libraries
 (a) modernization and development of public libraries in the State;
 (b) payment of allowances to the members of the Council under section 10;
 (c) such other purposes as may be prescribed.
+
+## Provision 17
+
 17. Vesting of property held for purpose of public libraries.-All property movable and immovable held or acquired for the purpose of any public library established and maintained by the State shall vest in the State Government
 CHAPTER VI
+
+## Provision 18
+
 18. Recognition of public libraries.-The Director may, in accordance with the rules and subject to any general of special orders of the State Government made in this behalf, recognize any library run by any voluntary agency registered under the Rajasthan Societies Registration Act, 1958 (Act No.28 of 1958) or under the Rajasthan Public Trust Act,1959 (Act No.42 of 1959) or any library run by local authority, open for use to the public, as a public library for the purpose of payment of grant-in-aid or other financial assistance to it
+
+## Provision 19
+
 19. Recognition of public library association.-With a view to providing an incentive to library activities in the State, the Director may, in accordance with the rules, recognize any public library association in the State, registered either under the Rajasthan Societies Registration Act,1959 (Act no.28 of 1958) or the Rajasthan Public Trust Act,1959 (Act No.42 of 1959) for the purpose of payment of grant-in-aid or other financial assistance to it.
 CHAPTER VII
+
+## Provision 20
+
 20. Reports and returns.- Every person who is incharge of the management of a public library and every person who is incharge of public libraries association shell submit such reports and returns and furnish such information as the Director may, from time to time require, to the Director or any person authorised by him in this behalf.
+
+## Provision 21
+
 21. inspection of pubic libraries and public library association.- The Director or an officer authorised by him in this behalf shall have power to inspect public libraries and public libraries associestion or any institution attached thereto or any institution conducting the training courses in libeaey service and library and information sciense receving financil assistance,for the purpose of satisfying himself that the provisions of this Act and the rules made thereunder are carried out.
+
+## Provision 22
+
 22. Submission of Annual Report.- within six months from the end of every year, the Director shall prepare an annual report, on the working and administration of,and the progress made by, public libraries and public library association in at year togather with such information and particulars as may be prescribed and submit the same to the State Government. Chapter viii Miscellaneous
+
+## Provision 23
+
 23. Member of the Council to be public servant.-All the members of the Council shall,while acting or purporting to act in pursuance of the provisions of this Act or any rules and regulations made thereunder, be deemed to be public servants within the meaning of section 21 of the Indian penal code,1860 (Central Act No.45 of 1860).
+
+## Provision 24
+
 24. Protection of action taken in good faith.- No suit, prosecution or other legal proceedings shall lie against the Council or any member and officer or servant for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act or any rules and regulations made thereunder.
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 25
 
 25. Acts and proceedings of the Council presumed to be valid,- No act or proceeding of the Council or of any of its committees shall be invalid merely by reasons of –
 (a) any vacancy therein or any defect in constitution thereof; or
 (b) any irregularity in its procedure not affecting the merits of the case.
+
+## Provision 26
+
 26. Power to make rules.-(1) The State Government may, by notification in the Official Gazette,make rules for carrying out the purposes of this Act.
 (2) In particular and without prejudice to the generality of the forgoing power, such rules may be made to provide for all or any of the following matters namely:-
 (a) the powers, duties and functions to be performed by the Chairperson under sub-section (3) of section 3;
@@ -170,6 +235,9 @@ CHAPTER VII
 (k) the information and particulars to be included in the annual report under section 22;
 (l) any other matter which is to be or may be prescribed under this Act,
 (3) All rules made under this Act shall be laid,as soon as may be after they are so made, before nthe House of the State Legislature, while it is in session, for a period of not less then fourteen days which may be comprised in one session or in two successive sessions and if before the expire of the session in which they are so laid or the session immediately following, the House of the State Legislature makes any modification in any such rules or resolves that any such rules should not be made,such rule shall thereafter have effect only in such modified from or be of no effect, as the case may be, so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done thereunder.
+
+## Provision 27
+
 27. Power to make regulations.-(1) The Council may make regulations not inconsistent with the provisions of this Act and the rules made thereunder enabling it to discharge its functions under this Act.
 (2) In particular and without prejudice to the foregoing powers, such regulations may provide for all or any of the following matters, namely:-
 (a) the time, date and place at which the Council shall meet and the rules of procedure the Council shall observe in regard to transaction of its business at its meeting under sub-section(1) of section 8;

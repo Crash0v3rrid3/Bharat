@@ -66,10 +66,6 @@ AUTHORITY
 (b) include in development area any other area.
 (3) The provisions of sub-sections (3) to (8) of section 13 of the Telangana Urban Areas (Development) Act, 1975 shall mutatis mutandis applicable for the purpose of this Act.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1975-telangana-the-telangana-urban-areas-development-act-3f74ea4c7a-cad74a9cf285#Provision 13]]
-
 ## Provision 4
 
 4. Constitution of the Hyderabad Metropolitan Development Authority.—(1) As soon as may be, after the date of commencement of this Act, the Government may, by notification constitute the Hyderabad Metropolitan Development Authority for the Hyderabad Metropolitan region notified under section 3.
@@ -575,7 +571,6 @@ Provided that,-
 
 **Citation candidates**
 
-- [[Provisions/telangana/2007-telangana-the-telangana-metropolitan-planning-committee-act-c949b2c5f0-7e66cfbf7a31#Provision 10]]
 - [[Provisions/telangana/2008-telangana-the-hyderabad-metropolitan-development-authority-act-ee79d1bdcd-4ceddb8b7dc7#Provision 3]]
 
 ## Provision 54

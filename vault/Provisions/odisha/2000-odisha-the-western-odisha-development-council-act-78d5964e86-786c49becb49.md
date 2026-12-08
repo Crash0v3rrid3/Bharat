@@ -50,6 +50,9 @@ Provided that the Council shaI be given reasonable oppottnniry of being,head bef
 (2) On such repeal- 199%.
 (a) all praperlies, funds and dua which were vested in, and realisable by the Western Orissa Development. Council constituted under the Aa so repealed, shall vest in and be redlsablo by, the Government; and
 (b) a ll liabilities enlbrceable against the said Council shall bo enfomablc against the Government to the extent of properties, funds and dues vested in, and realised by the Government. *THE WESTERN ORISSA DEVEL OFMENT. COUNCIL:(AMEN~MENT). ACT, 2001 Received the assent of the ~ o v k ~oon rth e 16th J; / ~20 0 1, first published in, an earaordinaw issue of the Orissa G azette, dated the 19th July, 200 7 (No. 735')l;' AN ACT TO AMEND THE WESTERN ORISSA DEVELOPME~NT - -COUNCIL ACT, 2000 I .;P .J BE dhy- - I it enacted by the Legislature of the State of Qriora in the second Year of the Republic of India as follows:-, I. Shorttitle
+
+## Provision 1
+
 1. This Act may be called the Western Orissa Development Council .hmendment) ~ c t.2 00 1...,.. -., f.,. -.; Amendment 2. In the Western Orissa Development Council ~ c t,00~0 (hereinafter Oriasa-af sseetron * referred lo as the principal ~ c t ), - I I. -> *:,,;.:.-loaf
 (a) subdection (2) of section 4 shall be omitted and.s.ub-section (1):,:I,;.,. thered shall be renumbered as section 4, and
 (6) In section 4 as so renumbered,- ".,ui+;,:, TI-: -. I: ~. ~;, C I.: ~,

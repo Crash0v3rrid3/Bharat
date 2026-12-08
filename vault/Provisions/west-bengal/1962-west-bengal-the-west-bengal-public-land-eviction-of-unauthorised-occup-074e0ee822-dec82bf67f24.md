@@ -29,6 +29,10 @@ Provided that no order under • this sub- oection shall be Made to the prejudic
 (a) if a Magistrate, enforce delivery of possession of such public land or part to the owner after evicting the person concerned, or 4 The West Bengal Public. Land (Eviction of (Sections 6 (cid:9) 9.) ( b) if not a Magistrate, apply to a Magistrate, or, in Calcutta. as defined in section 3 of the Calcutta Police Act, 1866, to the Commissioner of Police, Ben. Iv of Calcutta, and such Magistrate or Commissioner of Police, as the case may be, shall enforce delivey of possession of such public land or part to the owner after evicting the person- concerned.
 (2) The costs of enforcing. such delivery of -possession after evicting the person concerned shall be payable by the person concerned within such time as the Collector map, by order, direct.
 
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-west-bengal/8c3861f9e397867c-32d5f51ddd76]]
+
 ## Provision 6
 
 6. Damage and cost recovera as public demand.—Any sum payable by any person as damages costs under an order of the Collector under this Act shall 1)c • rftcoverable s(cid:9) public demand. `7. An ap'peal from an order made under this Act shall lie to—

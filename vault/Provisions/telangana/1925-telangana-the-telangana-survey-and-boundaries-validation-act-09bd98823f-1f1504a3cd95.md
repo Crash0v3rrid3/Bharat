@@ -20,7 +20,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 3. Amendment of section 11 of the Principal Act.—The provisions contained in the Telangana Survey and Boundaries Act, 1923 (Act VIII of 1923), are hereby enacted with the substitution of the words “A copy of the order and a copy of the map recording the boundaries as determined under section 9, 10 or 11 (1) shall be furnished to any person interested in such order or map” for the words “A copy of the order under section 10, or 11 (1) and a copy of the order regarding the boundaries as determined under section 9, 10, or 11 (1) shall be furnished to any person interested in such orders” occuring in sub-section (2) of section 11 of the Telangana Survey and Boundaries Act, 1923 (Act VIII of 1923.) And the said provisions with the said substitution shall be deemed to have been in force with effect from the 29th day of May 1923.
 
-**Citation candidates**
-
-- [[Provisions/telangana/1923-telangana-the-telangana-survey-and-boundaries-act-9fd005d067-a930c88d0f10#Provision 11]]
-

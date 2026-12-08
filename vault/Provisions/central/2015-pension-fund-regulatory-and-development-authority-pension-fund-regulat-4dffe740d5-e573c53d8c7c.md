@@ -109,6 +109,9 @@ Provided that where an application is rejected for the reason that it contains f
 9. Procedure for grant of certificate of registration and registration fee.— (1) The applications received in response to the Authority’s invitation under the selection process for registration of the pension fund will be evaluated in accordance with the criteria specified in these regulations and the selection process, at the time of inviting such applications.
 (2) The best value proposal shall be given an offer to accept the investment management fees as determined under regulation 20.
 (3) After receiving the acceptance of offer given under sub-regulation (2), the Authority may, subject to such terms and conditions as it may specify, permit the Applicant to set up a pension fund and on receipt of the non-refundable registration fee as specified in Part A of Schedule III in the manner specified in Part B (explanations) thereof, may grant a certificate of registration to the pension fund in the format as specified in Schedule I.
+
+## Provision 10
+
 10. Documentation with intermediaries. - (1) before commencement of operations, the pension fund shall interalia execute the following agreements:-
 (a) Investment Management Agreement with the National Pension System Trust as specified in Schedule XI;
 (b) Non-disclosure agreement with the National Pension System Trust;
@@ -116,6 +119,9 @@ Provided that where an application is rejected for the reason that it contains f
 (d) Any other agreement as may be specified by the Authority.
 (2) In case of any divergence between the intermediaries on the interpretation of the agreements, the same shall be forwarded for such determination by the Authority, whose decision shall be final.
 (3) The pension fund shall obtain necessary approvals from other sectoral regulators under applicable Acts or laws and shall comply with the documentation requirements of the other intermediaries with regard to opening of accounts, authorizing signatories, obtaining digital signatures, providing connectivity, software installation and other like matters so that it suffers no disability under law or otherwise to act as pension fund.
+
+## Provision 11
+
 11. Commencement of business. - (1) Upon completion of documentation by the pension fund and other related formalities for undertaking its operations for which it has been granted certificate of registration, the pension fund shall seek issuance of “certificate for commencement of business” from the Authority.
 (2) At the time of seeking the certificate of commencement of business, the sponsor or pension fund shall represent and warrant that it has the necessary approvals and permission to act as pension fund and suffers from no disability in law or otherwise to act as such.
 (3) The Authority upon being satisfied that the pension fund is fully equipped to commence its operations for managing the scheme assets, may issue “certificate for commencement of business” to the pension fund in the format specified in Schedule IV pursuant to which the pension fund can operationalize the business.
@@ -143,20 +149,38 @@ Provided that where an application is rejected for the reason that it contains f
 13. Annual Fee.— Every pension fund shall deposit with the Authority before the 15thof April each year or within 15 days of grant of certificate of registration an annual fee as specified in Schedule III or as amended by the Authority from time to time.
 CHAPTER III
 SCHEMES, VALUATION, ACCOUNTING, INCOME RECOGNITION
+
+## Provision 14
+
 14. Schemes and investment guidelines.- (1) The pension fund shall manage schemes as notified by the Authority on such terms and conditions and in accordance with such norms of management of corpus of pension fund, including investment guidelines as approved by the Authority from time to time.
 (2) No pension fund shall, directly or indirectly invest outside India, the funds of subscribers.
 (3) There shall not be any implicit or explicit assurance of benefits except under market based guarantees mechanism to be purchased by the subscriber.
 (4) The subscriber, seeking minimum assured returns, shall have an option to invest his funds in such schemes providing minimum assured returns as may be notified by the Authority;
 (5) The pension fund shall provide the subscriber an option of investing upto one hundred per cent of his funds in the Government securities.
+
+## Provision 15
+
 15. Valuation of scheme assets.-The securities held in the name of National Pension System Trust and managed by the pension funds under the pension schemes regulated by the Authority shall be valued in accordance with the guidelines issued by the Authority from time to time.
+
+## Provision 16
+
 16. Non-performing assets, recognition, classification and provisioning.-(1) In respect of non-performing assets, income recognition, classification and provisioning should be in compliance with the guidelines issued by the Authority from time to time.
 (2) The National Pension System Trust shall monitor the trends and identify slippages of performing assets and income recognition, classification, provisioning and recovery of non-performing assets under report to the Authority.
+
+## Provision 17
+
 17. Books of accounts and records.- (1) The pension fund shall maintain books and records about the operation of pension schemes to ensure compliance with the provisions of the Income-tax Act, the Companies Actor under any other Act in force and in such manner as may be required or called for by the Authority.
 (2) Every pension fund shall keep and maintain proper books of accounts, records and documents, for each scheme so as to give a true and fair view of the state of affairs of the scheme and shall intimate to the Authority and National Pension System Trust the place where such books of account, records and documents are maintained, if not maintained at the registered office of the pension fund. Pension fund is solely responsible for the maintenance and correctness of books of accounts, records and documents.
 (3) The pension fund shall follow the accounting policies as may be specified by the Authority from time to time.
+
+## Provision 18
+
 18. Net asset value for schemes. - (1) The initial price of each unit for every scheme shall be ten rupees.
 (2) The pension fund shall compute the net asset value of each scheme by dividing the net assets (to be derived by subtracting allowable charges approved by the Authority from the value of assets) of the scheme by the number of units outstanding on the valuation date of each scheme.
 (3) The net asset value of units for each Scheme shall be calculated and declared on each “Business Day”.
+
+## Provision 19
+
 19. Annual Report and Auditors Report.- (1) A pension fund shall prepare an annual report in respect of each financial year as detailed in Schedule VII so as to provide appropriate details of the scheme-wise disposition of the assets at the relevant accounting date and the performance during that period, together with information regarding distribution and accumulation of income accruing to the subscribers in a true and fair manner, in compliance with these regulations or guidelines issued by the Authority from time to time.
 (2) The pension fund shall be required to get the accounts of its schemes audited in the manner specified by the Authority and the audit report shall form a part of the annual report. The auditor shall report to the National Pension System Trust.
 (3) Every pension fund shall within sixty days from the date of closure of each financial year forward to the National Pension System Trust a copy of the audited annual report and other information including details of investments and deposits held by it so that its entire scheme-wise portfolio is disclosed to the National Pension System Trust.
@@ -167,6 +191,9 @@ SCHEMES, VALUATION, ACCOUNTING, INCOME RECOGNITION
 (8) The annual report shall be available for inspection at the Head Office of the pension fund and a copy thereof shall be made available to any subscriber on payment of such nominal fee of two hundred rupees or such other fee as may be specified by the Authority.
 (9) The pension fund shall within one month from the close of each half year that is 31st March and 30th September of a year, disclose its scheme wise unaudited financial statements along with statement of scheme portfolio on its web site.
 (10) The half-yearly unaudited report referred in sub-regulation (9) shall contain details as specified by the Authority or the National Pension System Trust from time to time and such other details which are necessary for the purpose of providing a true and fair view of the operations of scheme.
+
+## Provision 20
+
 20. Investment management fee.- (1) In consideration for the services provided, the pension fund shall be entitled to charge an investment management fee from the subscriber.
 (2) The rate and manner of charging the investment management fee shall be determined in accordance with the procedure as may be laid down by the Authority from time to time and shall be subject to such revision as deemed necessary in subscribers interest and for orderly growth of the pension sector.
 (3) The investment management fee is to be calculated on the assets under management on a daily accrual basis and-paid to the pension fund at the end of every quarter of a year.
@@ -174,7 +201,13 @@ SCHEMES, VALUATION, ACCOUNTING, INCOME RECOGNITION
 (5) The pension fund shall load their charges (investment management fees) onto the net asset value on daily basis and the accrued charges (income) will be collected by them at the end of each quarter, from the scheme bank accounts maintained with Trustee Bank after approval of the National Pension System Trust.
 CHAPTER IV
 GENERAL OBLIGATIONS AND RESPONSIBILITIES OF PENSION FUND
+
+## Provision 21
+
 21. Code of conduct.-Every sponsor or pension fund shall abide by the code of conduct as set out in the Schedule VI.
+
+## Provision 22
+
 22. Duties and functions of pension fund.- (1) The management of pensions schemes shall be carried in accordance with the objects of the schemes, provisions of the Act, Trust Deed, rules, regulations, guidelines and circulars issued by the Authority from time to time and within the time lines as specified by the Authority or the National Pension System Trust.
 (2) The day-to-day management of the pension funds shall be done by the pension fund on behalf of the National Pension System Trust.
 (3) The pension fund shall, at all times render high standards of service, exercise reasonable care, prudence, professional skill, promptness, diligence and vigilance while discharging its duties in the best interests of the subscribers. The pension funds shall avoid speculative investments or transactions.
@@ -192,15 +225,27 @@ GENERAL OBLIGATIONS AND RESPONSIBILITIES OF PENSION FUND
 (15) The pension fund shall be subject to review of its operations and performance by the National Pension System Trust.
 (16) The pension fund shall be subject to audit of pension schemes by the National Pension System Trust.
 (17) The pension fund shall be subject to other audit and inspection by the Authority.
+
+## Provision 23
+
 23. Monitoring, review and evaluating systems and controls. - (1) every pension fund shall have adequate mechanisms for reviewing, monitoring and evaluating the controls, systems, procedures and safeguards.
 (2) The National Pension System Trust shall be the nodal agency for monitoring, reviewing and evaluation of the pension fund operations or performance.
+
+## Provision 24
+
 24. Appointment of compliance officer.- (1) Every pension fund shall appoint a compliance officer from amongst the senior management level officers, who shall be responsible for monitoring the compliance by it of the provisions of the Act, the rules or the regulations made or notifications, guidelines or instructions issued by the Authority.
 (2) The compliance officer shall immediately and independently report, any non-compliance observed by him or her, to the Authority or the National Pension System Trust.
+
+## Provision 25
+
 25. Information to Authority or National Pension System Trust.- (1) The Authority or the National Pension System Trust may, at any time, call for any information from a pension fund with respect to any matter relating to its activity as a pension fund.
 (2) Where any information is called for by the Authority or National Pension System Trust under sub-regulation
 (1), it shall be the duty of the pension fund to furnish such information within such period as the Authority or the National Pension System Trust may specify.
 CHAPTER V
 INSPECTION AND AUDIT
+
+## Provision 26
+
 26. Inspection and audit.- (1) The Authority may, if it considers necessary at any time, undertake directly or through its authorized representative, or an auditor, an inspection and audit of the books, accounts, records including the telephone records and electronic records and documents of the pension fund for any purpose, including the purposes as specified under this regulation.
 (2) The purposes referred to in sub-regulation (1) may include,-
 (a) to ascertain the infrastructural capabilities, systems and procedures;
@@ -213,20 +258,38 @@ INSPECTION AND AUDIT
 (a) appoint one or more authorized representatives or, appoint a qualified auditor to undertake the inspection or audit referred to in sub-regulation (1);
 Explanation.- For the purposes of this sub-regulation, the expression “qualified auditor” shall have the meaning derived from section 226 of the Companies Act, 1956 (1 of 1956).
 (b) appoint a qualified valuer or direct a qualified valuer to be appointed by the National Pension System Trust, if so considered necessary by the Authority and the expenses for carrying out any valuation under this clause shall be borne by the pension fund.
+
+## Provision 27
+
 27. Notice before inspection or audit.-(1) Before undertaking an inspection or audit under regulation 26, the Authority or its authorized representative or the auditor shall give ten working days’ notice to the pension fund:
 Provided that no notice shall be required if the Authority is satisfied that an inspection or audit is for immediate safe guarding of the interest of the subscribers.
 (2) During the course of an inspection or audit, the pension fund, against which the inspection or audit is being carried out, shall be bound to discharge its obligations as provided in these regulations.
+
+## Provision 28
+
 28. Obligations on inspection and audit.- (1) It shall be the duty of the pension fund, the affairs of which is being inspected or audited, and of every director, officer and employee thereof, to produce to the Authority, or its authorized representative or auditor, such books, accounts, records and other documents in its custody or control and furnish to the Authority or its authorized representative or the auditor with such statements and information relating to its activities entrusted to it by the Authority, as it or he may require, within such reasonable time may be specified.
 (2) The pension fund shall allow the Authority or its authorized representative or the auditor to have a reasonable access to the premises occupied by it or by any other person on its behalf and also extend reasonable facility for examining any books, records, documents and computer data in the possession of the pension fund or such other person and also provide copies of documents or other materials which in the opinion of the Authority or its authorized representative or auditor are relevant for the purpose of the inspection or audit.
 (3) It shall be the duty of the pension fund to give to the Authority, or its authorized representative or auditor all assistance in connection with the inspection and audit which the Authority or its authorized representative, National Pension System Trust or its authorized representative or auditor may reasonably require in connection with the inspection or audit.
+
+## Provision 29
+
 29. Procedure of audit (internal and scheme).- The manner in which the audit of the pension fund shall be conducted for internal audit scheme audit and other audits as may be, be specified by the Authority from time to time. 30 Submission of report.-(1) On completion of the inspection or audit, a report shall be submitted to the Authority, which after consideration of the report, may take such action as it may deem fit and appropriate in the interest of the subscribers.
 (2) The Authority may suomotu or after consideration of the inspection or audit report, as the case may be, order an investigation or inquiry to be conducted in the matter.
+
+## Provision 31
+
 31. Payment of inspection and audit fees.-The Authority shall be entitled to recover from the pension fund such expenses incurred by it for the purposes of inspection or audit undertaken directly or through its authorized representative under sub-regulation (1) of regulation 26.
+
+## Provision 32
+
 32. Inspection and audit by National Pension System Trust.- (1) The National Pension System Trust shall undertake directly or through its authorized representative, inspection or audit or both of the pension fund, on an annual basis or at such other period as may be specified by the Authority in relation to scheme audit in accordance with the provisions of Pension Fund Regulatory and Development Authority (National Pension System Trust) Regulations, 2015. The pension fund shall allow the National Pension System Trust, or its authorized representative to have a reasonable access to the premises occupied by it, books of accounts, records, and provide necessary information as may be required by it for the purpose of such inspection or audit, as the case may be. -
 (2) The National Pension System Trust shall be entitled to recover from the pension fund such expenses incurred by it for the purposes of inspection or audit undertaken directly or through its authorized representative
 (3) The scope of audit or inspection may be specified by the Authority from time to time.
 CHAPTER VI
 SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
+
+## Provision 33
+
 33. Cancellation or suspension of certificate of registration.-(1) Without prejudice to any other action which may be taken by the Authority, the certificate of a registration granted to a pension fund is liable to be suspended, cancelled or withdrawn upon happening any of the following events, namely:-
 (a) fails to comply with any of the terms and conditions subject to which a certificate of Registration has been granted to it;
 (b) contravenes any of the provisions of the Act or the rules or the regulations made or guidelines, notifications, directions, instructions or circulars issued by the Authority thereunder;
@@ -252,6 +315,9 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 (o) any other reason which in the opinion of the Authority warrants for suspension, cancellation or withdrawal of the certificate of registration granted.
 (2) The Authority may without prejudice to the powers under sub-regulation (1) instead of cancelling or suspending or withdrawing the certificate of registration, direct for varying or modifying the terms and conditions of the certificate of registration, as it may deem fit or pass any other order, as may be deemed beneficial in the interest of the subscribers, for reason to be recorded in writing.
 (3) No order of cancellation, termination or suspension of registration shall be made unless the person concerned has been given a reasonable opportunity of being heard under an inquiry conducted as per the Regulations.
+
+## Provision 34
+
 34. Effect of suspension or cancellation or withdrawal of certificate of registration.- (1) On and from the date of suspension or cancellation of the certificate of registration, the pension fund shall-
 (a) cease to transact fresh business under the National Pension System or other pension schemes, as the case may be;
 (b) take such action in respect of the assets, records, documents or information that may be in the custody or control of the pension fund, within the time limit and in the manner as may be required under the relevant regulations or as may be directed by the Authority..;
@@ -259,8 +325,14 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 (d) the pension fund or sponsor shall at its cost and expense provide all the necessary support in ensuring smooth transfer of all the assets under its management and where required by the National Pension System Trust or the Authority, and make such public announcement or disclosure as may be conducive to subscribers interest, regarding such transfer of assets. It shall also ensure that the transfer of all the relevant documents, record or information is made in accordance with the directions issued by the Authority. Any form of non-support or non-cooperation or obstructions from the pension fund or sponsor shall render the pension fund or its sponsor liable for penalty;
 (e) the transfer of such assets shall be undertaken in accordance with the guidelines as may be issued by the Authority;
 (f) the sponsor or pension fund shall be subject to the directions of the Authority until all such transfers or actions are completed or until, the certificate of registration remains suspended.
+
+## Provision 35
+
 35. Appointment of designated authority.- (1)Where it appears to the designated member that any pension fund which has been granted certificate of registration under the Act, these regulations or any other concerned person has committed any default of the nature specified in regulation 33, he may appoint an officer not below the rank of a Chief General Manager, or any other officer of an equivalent rank as a designated authority.
 (2) No officer who has conducted investigation or inspection in respect of the alleged violation shall be appointed as a designated authority.
+
+## Provision 36
+
 36. Issuance of notice.- (1) The designated authority shall, if it finds reasonable grounds to do so, issue a notice to the pension fund or any other concerned person requiring it to show cause as to why the certificate of registration granted to it, should not be suspended or cancelled or why any other action provided herein should not be taken.
 (2) Every notice under sub-regulation (1) shall specify the contravention alleged to have been committed by the noticee indicating the provisions of the Act, regulations, directions or circulars in respect of which the contravention is alleged to have taken place.
 (3) There shall be annexed to the notice issued under sub-regulation (1) copies of documents relied on in making of the imputations and extracts of relevant portions of documents, reports containing the findings arrived at in an investigation or inspection, if any, carried out.
@@ -271,6 +343,9 @@ SUSPENSION OR CANCELLATION OF CERTIFICATE AND ACTION IN CASE OF DEFAULT
 37. Reply by noticee. –(1 The noticee shall submit to the designated authority its written representation within the period specified in the notice along with documentary evidence, if any, in support thereof:
 Provided that the designated authority may extend the time specified in the notice for sufficient grounds shown by the noticee and after recording reasons of extension in writing.
 (2) If the noticee does not reply to the show-cause notice, within the time granted for the purpose, the designated authority may proceed with the matter exparte recording the reasons for doing so and make recommendation as the case may be on the basis of material facts available before him.
+
+## Provision 38
+
 38. Action in case of default.-After considering the representations, if any, of the noticee, the facts and circumstances of the case and applicable provisions of the Act, regulations, directions or circulars administered by the Authority, the designated authority shall submit a report, where the facts so warrant, recommending,-
 (a) suspension of certificate of registration for a specified period;
 (b) cancellation of certificate of registration;
@@ -278,12 +353,24 @@ Provided that the designated authority may extend the time specified in the noti
 (d) debarring the principal officer of the noticee from being employed or associated with any registered intermediary, for the period as may be specified;
 (e) imposition of any other condition, restrictions or compliances as may be deemed necessary upon the noticee or its principal officer or other officers or any other person concerned with it;
 (f) warning the noticee.
+
+## Provision 39
+
 39. Procedure for action on recommendation.- (1)On receipt of the report recommending measures from the designated authority, the designated member shall consider the same and issue a show-cause notice to the noticee enclosing a copy of the report submitted by the designated authority calling upon the noticee to submit its written representation as to why the action, including passing of appropriate direction, should not be taken.
 (2) The noticee may, within twenty-one days of receipt of the notice send a reply to the designated member who may pass appropriate order after considering the reply, if any received from the noticee and providing the person with an opportunity of being heard, as expeditiously as possible and endeavor shall be made to pass the order within one hundred and twenty days from the date of receipt of reply of the notice or hearing.
 (3) The designated member may pass a common order in respect of a number of noticees where the subject matter in question is substantially the same or similar in nature.
+
+## Provision 40
+
 40. Intimation of order.- (1)Every report made by a designated authority and every order passed by the designated member under these regulations shall be dated and signed.
 (2) A copy of the order passed under these regulations shall be sent to the pension fund or any person concerned with it and also placed on the website of the Authority.
+
+## Provision 41
+
 41. Penalty and adjudication.-The imposition of penalty, if any, on the pension fund or any person concerned shall be in accordance with the provisions of the Act and the Pension Fund Regulatory and Development Authority(Procedure for Inquiry by Adjudicating Officer) Regulations, 2015.
+
+## Provision 42
+
 42. Appeals to Securities Appellate Tribunal.-The pension fund or any person concerned, aggrieved by an order under these regulations, may prefer an appeal to the Securities Appellate Tribunal, against such order in accordance with the provisions of sub-section (1) of section 36 of the Act.
 Explanation.- For the purposes of this Chapter, the expression,-
 (a) “designated authority” means an officer of the Authority appointed under sub-regulation (1) of regulation 35;
@@ -291,7 +378,13 @@ Explanation.- For the purposes of this Chapter, the expression,-
 (c) “noticee” means the person to whom a notice has been issued under this Chapter.
 CHAPTER VII
 MISCELLANEOUS
+
+## Provision 43
+
 43. Power of the Authority to issue clarifications and directions.-In order to remove any difficulties in the application or interpretation of these regulations, the Authority shall have the power to issue clarifications and guidelines in the form of notes or circulars which shall be binding on the pension fund.
+
+## Provision 44
+
 44. Directions.-Without prejudice to any order under these regulations, and directions, guidelines and circulars as may be issued by the Authority including an order under Chapter VI of these regulations, the Authority may in the interest of the interest of the subscribers or for the purpose of securing the proper management of pension fund, issue necessary direction:
 Provided that before issuing any directions the Authority shall give a reasonable opportunity of being heard to the persons concerned:
 Provided further that if the circumstances warrant any interim direction is required to be passed immediately, the Authority may give a reasonable opportunity of hearing to the persons concerned after passing the direction, without any undue delay.
@@ -615,8 +708,4 @@ Provided that the National Pension System Trust may specify from time to time th
 49. Exclusivity-The key personnel of the pension fund shall exclusively service only the pension fund company and the schemes managed by them under the agreement. Any change in the key personnel shall be duly intimated to the National Pension System Trust or the Authority. Key personnel shall include the Chief Executive Officer, CEO cum Chief Investment Officer, Chief Investment Officer/Fund Manager, Compliance Officer and Operations Manager within 15 days of change.
 50. Where the pension fund or any its nominees, officers, servants have by any acts of omission or commission on its/their part, committed any breach of the Act, regulations or guidelines or have failed to discharge its duty with due care and diligence or have failed to observe or perform any representation, warranty or undertaking given under the agreement, thereby causing any loss to the fund, in any manner, either directly or indirectly, then besides any liability as provided elsewhere under this agreement, the pension fund shall be liable in terms of the provisions of the Act and the regulations.
 51. Ownership and Intellectual Property rights -The ownership rights, intellectual property rights and all other rights relating to ownership of all the record, data, statistical returns and information whether in electronic form, or physical form or in any other form obtained collected and/or required to be maintained by the pension fund and relating to the schemes managed by the pension fund shall vest in the Authority. No person other than the Authority shall have any ownership rights or any other rights over any data or information in the possession of the pension fund. The pension fund will not, without the prior permission of Authority, produce / share such data or information as evidence or for any other purpose except as required by the due process of law. It shall be the responsibility and duty of the pension fund to maintain absolute confidentiality of such records/data/information and to produce these as and when called for by the Authority. HEMANT G. CONTRACTOR, Chairperson ADVT-III/4/Exty./203/15/(52)
-
-**Citation candidates**
-
-- [[Provisions/central/2013-the-pension-fund-regulatory-and-development-authority-act-73cc167136-66ebb9032df4#Provision 27]]
 

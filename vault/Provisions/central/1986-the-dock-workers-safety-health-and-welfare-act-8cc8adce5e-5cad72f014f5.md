@@ -218,10 +218,6 @@ Explanation.—For the purposes of this section, in the case of a continuing off
 (3) Every rule and every regulation made under this Act by the Central Government shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation, as the case may be.
 (4) Every rule and every regulation, made under this Act by a State Government shall be laid, as soon as may be after it is made, before the State Legislature.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 23]]
-
 ## Provision 23
 
 23. Amendment of Act 9 of 1948.—In the Dock Workers (Regulation of Employment) Act, 1948, in section 3, in sub-section (2),—
@@ -235,4 +231,8 @@ Explanation.—For the purposes of this section, in the case of a continuing off
 ## Provision 25
 
 25. Savings.—The Indian Dock Labourers Regulations, 1948 made under section 5 of the Indian Dock Labourers Act, 1934 (19 of 1934) so repealed and the Dock Workers (Safety, Health and Welfare) Scheme 1961 made under section 4 of the Dock Workers (Regulation of Employment) Act, 1948 (9 of 1948) shall be deemed to be regulation framed under this Act and shall be in force unless they are altered or repealed under this Act.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/41ba8c8d8e5d66cd-ed794e817ced#Provision 4]]
 

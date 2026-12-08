@@ -33,10 +33,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (iv) such sums as the State Government may from time to time contribute to the fund under sub-section (2) of section 6 or otherwise; and
 (v) the interest which may from time to time accrue on the securities of the Fund invested or re-invested under section 5;
 
-**Citation candidates**
-
-- [[Statutes/central/1956-the-states-reorganisation-act-56f22da771-6d39f76b8032]]
-
 ## Provision 4
 
 4. Purpose for which the Fund may be utilised.—The Fund shall be expended only upon,—

@@ -35,7 +35,13 @@ Provided that the standing committee shall continue to function beyond one year 
 (2) The Secretary shall, with the approval of the Chairman, issue notice to -convene meetings of the Board and Keep the record of minutes -and shall take neces-saiy steps for carrying out the decisions of the Board.(cid:9) - 4
 CHAPTER III APPOINTMENT AND POWERS OF THE CHIEF EXECUTiVE
 AND OTHER STAFF OF THE BOARD
+
+## Provision 24
+
 24. The Chief Executive District Executive Officers and Inspectors.-(I) The Gov-ernment may appoint an officer of the Labour Department not below the rank of a Joint Labour Commissioner as the Chief Executive of the Board who shall be subject to the general control of the Board and shall be the Secretary to the Board. The Government may also appoint as many District Executive Officers as it may consider necessay to assist the Chief Executive. -Government may also appoint as many officers as Inspectors for the pur-pose of Implementing the Act and the Scheme. Reference relating to all appoiñiments of the Officers of the fund made by the Government shall be placed before the next meeting of the Board for information.
+
+## Provision 25
+
 25. Administrative and Financial Powers of the Chief Executive.-() The Chief Executive of the Board may, without reference to the Board, sanction expenditure on contingencies, supplies and services and purchase of articles required for administer-ing the fund subject to the limits up to which he may be authorised to sanction ex-penditure on any single item from time to time by the Board with the approval of the Government. The Chief Executive may also exercise such administrative and financial powers other than those specified in sub para (I) as may be delegated to him from(cid:9) •• time to time by the Board, with the approval of the Government. -The Board may, from time to time, delegate, subject to such conditions as it may deem fit, its administrative and financial powers to any other officer under its - -control and supervision to the extent considered necessary for the administration of the scheme.(cid:9) -minister the fund and exercise or discharge all or any of the powers or functionof the Board until the Board is constituted:
 Provided that on the constitution of the Board, the Government shall transfer - zany amount standing to the credit of the fund to the Board.
 CHAPTER IV
@@ -62,6 +68,9 @@ CHAPTER VII
 PAYMENT OF PENSION 0 41(cid:9) Eligibility for Pension:- ( I) A member of the fund who has been working in a cashew -factory fora period of three years immediately proceeding the date on which this scheme comes into force, shall be eligible for a monthly pension at he rate fixed by Government on their retirement on completion of sixty years of age. "(cid:9) AmendedasperAsnendmentNotificationNo. G.O. (RT)2172/91/LBR. dated.9. 1991. *(cid:9) Inserted as per Amendment Notification No, 0.0. (RT) 143/ 92/LBR dated 17.1.1992. (cid:9)(cid:9)
 (2) A member of the Fund who has been working in a cashw factory for not less than three years after the date of commencement of this scheme shall also be eligible for a monthly pension:(cid:9) -
 Provided that Members applying for pension shall be required to produce a certificate as proof of the age. A certificate issued by a qualified Government medical practitioner not below the rank of an Assistant Surgeon shall be sufficient proof of - age.
+
+## Provision 42
+
 42. Procedure for payment of pension. -( I) An application for pension shall be . submitted in Form No. X in duplicate to the Chief Executive or any other officer authorised by him in this behalf.
 (2) The Chief Executive or the Officers authorised by him in this behalf shall verify the application, caue such enquiry as he may deem fit and hear the applicant if he so desires. If the aplicant is found eligible for pension, the Chief Executive or the officers authorised by him in this behalf shall sanction the pension and communicate the sanction order to the applicant. If the applicant is found not eligible for pension,his application shall be rejected and the fact shall be intimated to him. An appeal against the order if the sanctioning authority shall lie with the par4! if made within 90 days from the date of receipt of the order by the applicant:
 Provided that the Board many condone any delay in filing the appeal for reason-able grounds to be recorded in writing. The amount of pension shall be decided by the Odvernment from time to time. A separate register as prescribed by the Board shall be maintained by the sanctioning authority for this prupose.
@@ -69,11 +78,23 @@ CHAPTER VIII
 LOANS AND ADVANCES the Board shall on an application from a member, sanction from the amount standing S(cid:9) to his credit an advance of an amount not exceeding his twelve months wiges or his total contribution whichever is less for the purchase of a house out right or on hire purchase basis from the Government or from a co-operative society, local body, Hous-- (cid:9) - ing Finance Corporation or from a dwelling site or for the construction of a dwelling hczsse:
 Provided that where the advance is in respect of a dwelling house it may be sanc-tioned in suchnumber of instalments as the Chief Executive may think fit:
 Provided further that the member shall produce such documents as the sanctioning authority considers necessary. No advance under sub-paragraph (1), shall be sanctioned unless a member has completed 3 years of membership in the fund and unless his own total contribution in -the fund standing to his credit at the time of application is Rs. 750 or more.(cid:9) S Where an advance is sanctioned as per sub-paragraph (1) the concession shall -* commence within six months of the withdrawal of the advance and a completion cer-tificate shall be submitted to the sanctioning authority within a period of one year from the date of the drawal of adsance.
+
+## Provision 44
+
 44. Advance for treatment ojiliness.- (I) A member may be allowed non-refund-able advance from his account in the fund not exceeding Rs. 500 (Rupees Five Hundered Only) at a time for-hospitalisation lasting for one month or more or for operation in a hos pital.(cid:9) -treatment of T.B., leprosy, paralysis, cancer or asthma and having been granted leave by his employer for treatment of the said illness.
 (2) The advance shall be granted only if a medical certificate in proof of the treatment is produced by the applicant.
 45. Advance for Education of Children-. The Chief Executive or any other Officer authorised by him in this behalf may, on an application from a member, sanction a non-refundable advance from his account in the Fund not exceeding Rs. 1,000 (Ru-pees One thousand only) during a calendar year for the education of his children studying in Standard X and above. Such advances shall not be granted for more than 3 occasions
+
+## Provision 46
+
 46. Advance for the marriage of a daughter of a member.- The Chief Executive or any other Officer authorised by him in this behalf may sanction a non-refundable advance from his account in the Fund not exceeding Rs. 2,000 (Rupess Two thousand S only) for the marriage of his daughter. Such advances shall not be granted on more than 2 occasions.(cid:9)
+
+## Provision 47
+
 47. Scholarships. - The Board may take appropriate decisions for the award of Scholarship to the children of members and fix the procedure therefore if it so con-sider, with the prior approval of Government. 15
+
+## Provision 48
+
 48. Non-refundable Advance.- Except as otherwise provided the Advances/Loans mentioned in this Chapter shall be non refundable:
 Provided the Board may take appropriate decisions if it so considers for the recovery of any advance long:
 Provided further that before taking such decision the Board may refer the mat--(cid:9) ter to Government for opinion. -(cid:9) 49. Payment of accumulation of a Deceased Member.- On the death of a member for reason other than that is Specified under sub-paragraph (1), of paragraph 40 the amount of contribution standing to the credit of the member shall be paid to his nomi-nees:
@@ -81,13 +102,31 @@ Provided that if he has filed no nomination the amount shall be paid in equal sh
 CHAPTER IX
 ADMINISTRATION OF THE FUND ACCOUNTS AND AUDIT
 50. AccountS- (I) The amount received by way of contribution to the Fund. from employees, emplyers and from Government shall be credited to an account to be called the "Cashew Workers Relief and Welfare Fund Account". All interest, rent and other income realised and all profit or loss if any from the sale of investments not including therein, the transaction of the administration accounts, shall be creditied or debited as the case may be, to an account called the 'Interest Suspenses Account'. Brokerage and commission on the purchase and sale of securities and other investments shall be included in the purchase and sale price, as the case may be and not separately charged to the Interest Suspense Account. All expenses incurred in respect of and los;, if any, raising out of any investment shall be charged to the fund. The Chief Executive of the Board shall prepare a classified summary of the assets of the Fund as on the 15th day of March every year or on such other date as the Government may specify and shall append it to the annual report to be submitted t Government under this scheme.
+
+## Provision 51
+
 51. Deposit of Amounts of the Board.- All moneys belonging to the Fund shall be deposited in District Co-operative Banks or State Bank of India or any Nationalised or Scheduled Banks as may be approved by the Government from time to time or in the securities mentioned or rvferred to in clause (a)to (d) of section 20 of the bxliaa in Trusts Act. 1882 (Central Act 2 of 1882) if such securities are payable both in respect of capital and in respect of interest in the State of Kerala or in Kerala Government bonds:(cid:9) -
 Provided that the Board may with the previous approval of Government grant loans to or invest money in institution's approved or sponsored by Government.(cid:9)
+
+## Provision 52
+
 52. Utilisation of the fund. - ( I) The fund shall not, except with the previous sanc-tion of Government, be expended for any purpose other than those mentioned in the -scheme.
 (2) The fund shall be operated by the Chief Executive of th; Board, provided that the limits of withdrawal and expenditure shall be decided by the Board from time to time, subject to approval of the Government.
+
+## Provision 53
+
 53. Expenditure from the fund. -(1) All expenses of administration of the Fund, including fees and also allowances of the Directors, Salaries, Leave joining time al-lowances, Travelling and Compensatory allowances, gratuty, compassionate allwances, Pension, Provident Fund Contributions and other benefit, if any instituted for the of-ficers and employees of the Board, The cost of audit of accounts, legal expenses, cost of stationery forms and all expenses incurred in respect of the construction of office buildings and staff quarters shall be met from the Administrative Account of the Fund. A part of the Fund for the purposes as mentioned in sub-paragraph, (I), not exceeding 10 per cent of the total contributions shall be earmarked as Administration Account.(cid:9) -The expenses incurred initially by the Government in connection with the establishment of the fund shall be treated as loan and such loan shall be repaid from the Administration Account within such time limit as the Government may direct.
+
+## Provision 54
+
 54. Maintenance of the fund.- The Chief Executive of the Board shall maintain the accounts of the fund in such form and matter as may be specified by the Board with the previous approval of Government.
+
+## Provision 55
+
 55. Audit ofthefund.- The Accounts of the Fund including the Administration Account shall be audited every year in accordance with the instruction issued by Gov-(cid:9) ernment from time to tome. 0
+
+## Provision 56
+
 56. Budget(1). - The Chief Executive of the Board shall place before the Boaid every year, before the first day of February, a budget showing the probable receipt from Contributions etc. and the expenditure proposed to be incurred during the finan-cial year. The budget shall be submitted for approval of Government within a month of its being placed before the Board-17 The Government may make such modifications or alterations in the budget as they consider desirable before approving the same. The Chief Executive may. at any time duing the year make reappropriation of the funds sanctioned in the budget.
 Provided that:-
 (a) the total amount sanctioned in the budget by the Government is not ex (cid:9) cetded. S it is utilised only for meeting such expenses as are provded in the budget; and every reappropriation so made shall be reported to the Board within a period of 15 days.

@@ -11,6 +11,50 @@ Original: [[Statutes/punjab/1987-punjab-consumer-protection-rules-1987-center-b9
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.-- (1) These rules may be called the Consumer Protection Rules,1987.
+(2) They shall come into force on the date of their publication in the Official Gazette.
+
+## Provision 2
+
+2. Definitions.-ln these rules, unless the context otherwise requires--
+(a) 'Act' means the Consumer Protection Act l986 (68 of 1986);
+(b) 'agent' means a person duly authorised by a party to present any complaint, appeal or reply on its behalf before the National Commission;
+(c) 'appellant' means a party which makes an appeal against the order of the State Commission;
+(d) 'chairman' means a chairman of the Central Consumer Protection Council established under sub-section (1 ) of the section 4 of the Act;
+(e) 'memorandum' means any memorandum of appeal filed by the appellant;
+(f) 'opposite party' means a person who answers complaint or claim;
+(g) 'president' means the President of the National Commission;
+(h) 'respondent' means the person who answers any memorandum of appeal;
+(i) 'section' means section of the Act;
+(j) 'state' includes Union territories also;
+(k) words and expressions used in the rules and not defined but defined in the Act shall have the meanings respectively assigned to them in the Act.
+
+## Provision 2A
+
+2A. State Governments to recognise a laboratory as an appropriate Iaboratory.-( 1 ) For the purpose of obtaining recognition as an appropriate laboratory, the applicant shall send application, in triplicate, in the proforma prescribed by the Bureau of Indian Standards with the relevant details to the Department concerned with the consumer protection work in the State Government.
+(2) The State Government on receiving the application from the applicant, shall forward its two copies to the Bureau of Indian Standards to assess the suitability of the laboratory from the standards prescribed by them (Bureau of Indian Standards). The fee charged by the Bureau of Indian Standards, for this purpose, shall be paid by the applicant.
+(3) The State Government on receiving the recommendations and approval of the Bureau of Indian Standards, shall notify that laboratory as an 'appropriate laboratory' for the purpose of Consumer Protection Act,1986 for a period of three years.
+3. The Constitution of the Central Consumer Protection Council and the Working Groups - (1) The Central Government shall, by notification in the Official Gazette constitute the Central Consumer Protection Council (herein after referred to as the Central Council) which shall consist of the following members, not exceeding 35, namely:—
+(a) the Minister in-charge of Consumer Affairs in the Central Government who shall be the Chairman of the Central Council;
+(b) the Minister of State (where he is not holding independent charge) or Deputy Minister in charge of Consumer Affairs in the Central Government who shall be the Vice-Chairman of the Central Council;
+(c) the Minister in-charge of Consumer Affairs of two of the States from each region as mentioned in Schedule I to be changed by rotation on expiration of the term of the Council on each occasion;
+(ca) an administrator (whether designated as administrator or Lieutenant Governor), of a Union Territory, to represent a Union Territory, as mentioned in Schedule II, to be changed by rotation on expiration of the term of the Council on each occasion;
+(d) two Members of Parliament—one from the Lok Sabha and one from the Rajya Sabha;
+(e) deleted;
+(f) representatives of the Central Government Departments and autonomous organisations concerned with consumer interests—not exceeding five;
+(fa) The Registrar, National Consumer Disputes Redressal Commission, New Delhi
+(g) representatives of consumer organisations from amongst the Indian members of the International Organization, namely, Consumer International – not exceeding six, to be nominated by the Central Government;
+(ga) representatives with proven expertise and experience who are capable of representing consumer interests, drawn from amongst consumer organisations, consumer activists, women, farmers, trade and industry – not exceeding five, one from each of the regions specified in schedule annexed to these rules;
+(h) deleted;
+(i) deleted;
+(j) the Secretaries in-charge of Consumer Affairs in the States to be nominated by the Central Government – not exceeding three;
+(k) the Secretary in-charge of Consumer Affairs in the Central Government shall be the member-secretary of the Central Council.
+(2) The term of the Council shall be three years.
+(3) Any member may, by writing under his hand to the Chairman of the Central Council, resign from the Council. The vacancies, so caused or otherwise, shall be filled from the same category by the Central Government and such person shall hold office so long as the member whose place he fills would have been entitled to hold office, if the vacancy had not occurred.
+(4) deleted.
+
 ## Provision 4
 
 4. Procedure of the Central Council.—Under sub-section (2) of section 5, the Central Council shall observe the following procedure in regard to the transaction of its business,—
@@ -75,6 +119,9 @@ Provided that such seizure shall be communicated to the National Commission, the
 (f) the members shall be entitled to fifteen days casual leave in a year.
 (2) The members shall be entitled to travelling and daily allowances on official tours at the same rates as are admissible to group 'A' Officers of the Central Government.
 (3) The honorarium or the salary, as the case may be, and other allowances shall be defrayed out of the Consolidated Fund of India.
+
+## Provision 12
+
 12. Terms and conditions of service of the President and members of the National Commission.--(1) Before appointment, the President and a member of the National Commission shall have to take an undertaking that he does not and will not have any such financial or other interest as is likely to affect prejudicially his functions as such member.
 (2) Deleted.
 (3) Notwithstanding anything contained in sub-rule (2) the President or a member may.—
@@ -129,8 +176,14 @@ Provided that notwithstanding anything contained in this sub-rule, the Selection
 (4) The National Commission may, on such terms as it deems fit and at any stage of the proceedings, adjourn the hearing of the complaint but the complaint shall be decided as far as possible within a period of three months from the date of notice received by opposite party where complaint does not require analysis or testing of commodities and within five months if it requires analysis or testing of commodities.
 (4A) In the event of a complaint being disposed of after the period specified in sub-rule (4), the National Commission shall record in writing, the reasons for the delay in such disposal.
 (5) If after the proceedings conducted under sub-rule (3), the National Commission is satisfied with the allegations contained in the complaint, it shall issue orders to the opposite party or parties, as the case may be, directing him or them to take one or more of the things as mentioned in sub-section ( 1 ) of section 14. The National Commission shall also have the power to direct that any order passed by it, where no appeal has been preferred under section 2 or where the order of the National Commission has been affirmed by the Supreme Court under that section, be published in the Official Gazette or through any other media and no legal proceedings shall lie against the National Commission or any media for such publication.
+
+## Provision 14A
+
 14A. Appeals before National Commission.- Every appeal filed in terms of section 19 shall be accompanied by such amount as specified in the second proviso to the said section and such amount may be remitted in the form of a crossed Demand Draft drawn on a nationalized bank in favour of the Registrar, National Commission, payable at Delhi. The National Commission dealing with the appeals filed before them shall follow the provisions of section 19 and 19A as may be required to hear the appeals filed before the Commission.
 Explanation.- In this rule, 'nationalized bank' means a corresponding new bank specified in the First Schedule to the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) or a corresponding new bank specified in the First Schedule to the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980).
+
+## Provision 15
+
 15. Procedure for hearing the appeal.-- ( 1 ) Memorandum shall be presented by the appellant or his agent to the National Commission in person or be sent by registered post addressed to the Commission.
 (2) Every memorandum filed under sub-rule (I) shall be in legible handwriting preferably typed and shall set forth concisely under distinct heads, the grounds of appeal without any argument or narrative and such grounds shall be numbered consecutively.
 (3) Each memorandum shall be accompanied by a crossed demand draft as referred to in rule 14A and by a certified copy of the order of the State Commission appealed against and such of the documents as may be required to support grounds of objection mentioned in the memorandum.
@@ -141,6 +194,9 @@ Explanation.- In this rule, 'nationalized bank' means a corresponding new bank s
 Provided that the Commission shall not rest its decision on any other ground other than those specified in the memorandum unless the party who may be affected thereby, has been given, an opportunity of being heard by the National Commission.
 (8) No adjournment shall ordinarily be granted by the National Commission, unless sufficient cause is shown and the reasons for grant of adjournment have been recorded in writing by the Commission. The National Commission may also adjourn the hearing of the appeal suo motu, on such terms as it may think fit and at any stage of the proceedings for reasons to be recorded in writing. The appeal shall be decided, as far as possible, within ninety days from the date of its admission. In the event of an appeal being disposed of after the period so specified, the National Commission shall record in writing the reasons of the same at the time of disposal of the said appeal.
 (9) The order of the National Commission shall be communicated to the parties concerned free of cost.
+
+## Provision 15A
+
 15A. Sitting of the National Commission and signing of orders.-- (1) Every proceeding of the National Commission shall be conducted by the President or the senior most member and at least two members thereof sitting together except when a bench is constituted by the President of the National Commission with one or more members as he may deem fit:
 Provided that one member or members for any reason are unable to conduct proceedings till it is completed, the President or the senior most member, as provided in section 22D of the Act, shall conduct such proceedings from the stage at which it was last heard by the previous member.
 (2) Every order made by the National Commission shall be signed by the President or the senior most member as provided under section 22D and at least two members who conducted the proceeding and if there is any difference of opinion among themselves, the opinion of majority shall be the order of the National Commission:

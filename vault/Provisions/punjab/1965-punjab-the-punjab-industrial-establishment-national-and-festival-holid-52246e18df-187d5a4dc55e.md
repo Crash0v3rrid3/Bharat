@@ -11,6 +11,37 @@ Original: [[Statutes/punjab/1965-punjab-the-punjab-industrial-establishment-nati
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement. -- (1) This Act may be called the Punjab Industrial Establishment (National and Festival Holidays and Casual and Sick Leave) Act, 1965.
+(2) It extends to the whole of the State of Punjab/Haryana.
+(3) It shall come into force on the 1st. day of July, 1965.
+
+## Provision 2
+
+2. Definitions. -- In this Act, unless the context otherwise requires:
+(a) “day” means a period of twenty-four hours beginning at mid-night.
+Provided that in the case of a worker who works in a shift which extends beyond mid-night, such period of twenty-four hours shall begin when his shift ends;
+(b) “worker” means—
+(i) any person (including an apprentice) employed in any industrial establishment to do any skilled or unskilled, manual, supervisory, technical or clerical work for hire or reward, whether the terms of employment be expressed or implied; or
+(ii) any other person employed in any industrial establishment whom the Government may, by notification, declare to be a worker for the purposes of this Act;
+(c) “employer” when used in relation to an industrial establishment, means the person who has ultimate control over the affairs of the industrial establishment, and, where the affairs of any industrial establishment are entrusted to any other person, whether called a managing agent, manager, superintendent, or by any other name, such other person shall be deemed to be the employer;
+(d) “Government means the Government of the State of Punjab;
+(e) Industrial establishment” means—
+(i) any factory as defined in clause (m) of section 2 of the Factories Act, 1948 (Central Act 63 of 1948), or any place which is deemed to be a factory under sub-section (2) of section 85 of that Act; or
+(ii) any plantation as defined in clause (f) of section 2 of the Plantation Labour Act, 1951 (Central Act 69 of 1951);
+(f) “inspector” means and Inspector appointed under sub-section (1) of section 7;
+(g) “prescribed” means prescribed by rules made under this Act;
+(h) “wages” means all remuneration (whether by way of salary, allowances or otherwise) expressed in terms of money or capable of being so expressed which would, of the term of employment, express or implied where fulfilled, be payable to a worker in respect of his employment or of work done in such employment, but does not include:
+(a) any bonus;
+(b) the value of any house accommodation, supply of light, water, medical facilities or other amenity or of any service or of any confessional supply of food grains or other articles;
+(c) any contribution paid or payable by the employer: -
+(i) to any pension or provident fund, and the interest which may have accrued thereon; or
+(ii) for the benefit of the worker under any law for the time being in force;
+(iii) any traveling allowance or the value of any traveling concession;
+(iv) any sum paid to the worker to defray special expenses entailed on him by the nature of his employment; or
+(f) any gratuity payable on the termination of employment.
+
 ## Provision 3
 
 3. National and festival holidays. – (1) Ever worker shall, in each calendar year, be allowed in such manner an don such conditions as may be prescribed—
@@ -23,6 +54,9 @@ Provided that for purposes of clause (b), where at least ten per centum of the w
 
 4. Casual and sick leave. – Every worker shall, in each calendar year, be allowed by the employer casual leave for seven days and six leave for fourteen days in such manner and on such conditions as may be prescribed.
 Explanation. – For purposes of this section, such conditions may provide that one kind of leave shall not be linked with another kind of leave, whether due under this Act, or under any other law for the time being in force.
+
+## Provision 5
+
 5. Wages. -- Notwithstanding any contract to the contrary, every worker shall, for each of the national and festival holidays and of the casual or sick leave, be paid by the employer wages at a rate equivalent to his average daily wage;
 Provided that –
 (a) no worker shall be entitled to be paid such wages for any holidays, or leave other than a national holiday, if his name was not on the rolls of the industrial establishment continuously for a period of one month immediately preceding such holidays or leave;
@@ -37,6 +71,9 @@ Provided that the average daily wage of worker who is paid wages by the day of a
 ## Provision 6
 
 6. Account of holydays and leave to be kept. – Every employer shall keep in such form and manner as may be prescribed an account of the festival holidays, casual leave and sick leave of every worker and every worker shall have access to such account.
+
+## Provision 7
+
 7. Inspectors.-- (1) The Government may, by notification, appoint such persons or class of persons as it may think fit to be Inspectors for carrying out the purposes of this Act for such areas as may be specified in the notification.
 (2) Every Inspector shall be deemed to be a public servant within the meaning of section 21 of Indian Penal Code (Central Act XLV of 160).
 
@@ -47,10 +84,22 @@ Provided that the average daily wage of worker who is paid wages by the day of a
 (b) make such examination of the premises and of any prescribed registers, records and notices and take on the spot or otherwise the evidence of such person as he may deem necessary for carrying out the purposes of this Act;
 (c) exercise such other powers as may be necessary for carrying on the purposes of this Act;
 Provided that no one shall be required under this section to answer any question or give any evidence tending to incriminate himself.
+
+## Provision 9
+
 9. Penalties. -- Any employer who contravenes any of the provisions of sections 3,4,5 and 6 shall be punishable, for the first offence, with fine, which may extend to one hundred rupees and for a second or subsequent offence, with fine which may extend to two hundred fifty rupees.
+
+## Provision 10
+
 10. Power to recover wages. -- (1) Where a Magistrate, while convicting an employer under section 9, is satisfied that the worker has not been paid his due wages under this Act, the amount of which shall be determined by the Magistrate, he shall direct the employer to pay such wages to the worker.
 (2) The amount of wages determined under sub-section (1) shall, for the purposes of recovery, shall be deemed to be a fine imposed under this Act, in addition to the penalty imposed under section 9 and shall be realized as such.
+
+## Provision 11
+
 11. Penalty for obstructing Inspector. -- Whoever willfully obstructs an Inspector in the exercise of any power conferred on him by or under this act or intentionally omits to produce on demand in writing by and Inspector any register, record or notice in his custody which may be required to keep in pursuance of this Act or of any rule made thereunder, shall be punishable with imprisonment for a term which may extend to three months, or with fine which may extend to five hundred rupees or with both.
+
+## Provision 12
+
 12. Cognizance of offences. -- (1) No court shall take cognizance of any offence under this Act or the rules made thereunder except on a complaint in writing by an aggrieved person or an Inspector.
 (2) No court below that of a Judicial Magistrate of the first class shall try any offence punishable under this Act or the rules made thereunder.
 

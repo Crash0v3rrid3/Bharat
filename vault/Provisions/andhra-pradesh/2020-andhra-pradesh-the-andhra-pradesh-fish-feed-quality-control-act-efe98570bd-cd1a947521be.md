@@ -219,7 +219,3 @@ MISCLLANEOUS
 29. Repeal of Ordinance No.7 of 2020 and Saving -(1) The Andhra Pradesh Fish Feed (Quality Control)Ordinance, 2020 is hereby repealed.
 (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under the corresponding provisions of this Act.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-

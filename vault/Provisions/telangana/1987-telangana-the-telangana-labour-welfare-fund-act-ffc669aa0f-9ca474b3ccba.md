@@ -50,10 +50,6 @@ Explanation.–An apprentice means a person who according to the Certified Stand
 (e) any gratuity payable on termination, of employment;
 (13) „Welfare Commissioner‟ means the Welfare Commissioner appointed under section 17.
 
-**Citation candidates**
-
-- [[Statutes/central/1948-the-factories-act-fd16135ddd-3321ef5a50a2]]
-
 ## Provision 3
 
 3. Constitution of Telangana Labour Welfare Fund.—(1) The Government shall constitute a fund to be called the Telangana Labour Welfare Fund, and notwithstanding anything contained in any other law for the time being in force or in any contract or instrument, all unpaid accumulations shall be paid, at such intervals as may be prescribed, to the Board, and be credited to the Fund and the Board shall keep a separate account therefor until claims thereto have been decided in the manner, provided for in section 8.
@@ -71,10 +67,6 @@ Explanation.–An apprentice means a person who according to the Certified Stand
 (j) grants or advances made by the Government.
 (k) any money deposited under sub-section (1) section 8 of the Workmens Compensatioin Act, 1923 as compensation in respect of a deceased workman where the Commissioner for Workmens‟ Compensation is satisfied after necessary enquiry that no dependent exists, subject however, to the deductions permissible under the said sub-section; as also any amount remaining undisbursed out of such deposits.
 (3) The sums specified in sub-section (2) shall be paid to, or collected by, such agencies at such intervals and in such manner, and the accounts of the Fund shall be maintained and audited in such manner as may be prescribed.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 9]]
 
 ## Provision 4
 
@@ -129,10 +121,6 @@ Provided that the Board shall not be liable to pay any sum in excess of that tra
 (7) Where a claim for payment is refused by the said authority, the employee shall have a right or appeal in the cities of Hyderabad and Secunderabad, to the Court or Small Causes, and elsewhere, to the District Court, and the Board shall comply with any order made by the Court in such appeal. Every appeal under this sub-section shall lie within sixty days from the date or communication of the order of refusal of the said authority.
 (8) The decision of the said authiority if no appeal is filed, and decision of the Court in appeal, shall be final and conclusive as to the right to receive payment, as to the liability of the Board to pay and also as to the amount, if any, so payable.
 (9) Where no claim is made with the time specified in sub-section (5) or a claim made has been refused as aforesaid by the said authority and no appeal has been made within the time allowed for such appeal or an appeal filed has been dismissed by the Court, as the case may be, then the unpaid accumulations in respect of such claim shall accrue to, and vest in, the State as bona vacantia, and shall thereafter, without further enquiry and declaration, be deemed to be transferred to, and form part of the Fund.
-
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 15]]
 
 ## Provision 9
 
@@ -189,6 +177,10 @@ Provided further that unpaid accumulations and fines shall be paid to the Board 
 ## Provision 15
 
 15. Investment of Fund.—Where the Fund or any portion thereof cannot be utilised within a period of ninety days for fulfilling the objects of the Act, the Board shall invest the same in any of the securities specified in clauses (a) to (d) of section 20 of the Indian Trusts Act, 1882 or in fixed deposit bonds of the State Co-operative Bank or such other Co-operative Bank as the Government may notify from time to time in this behalf, or in such other security as may be expressly authorised by the Government in this behalf.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 16
 
@@ -301,10 +293,6 @@ Provided that before issuing a notification under this sub-section, the Governme
 
 34. Members of Board Welfare Commissioner, Inspectors and all officers and servants of Board to be public servants. Central Act 45 of 1860.—All the members of the Board, the Welfare Commissioner, Inspectors and all Officers and servants of the Board shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860.
 
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 35
 
 35. Protection of action taken in good faith.—(1) No suit, prosecution or other legal proceedings shall lie against any person for anything which is in good faith, done or intended to be done in pursuance of this Act or any rule or order made thereunder.
@@ -351,15 +339,7 @@ Provided that before issuing a notification under this sub-section, the Governme
 
 39. Amendment of section 8 of Central Act 4 of 1936.—In sub-section (8) of section 8 of the Payment of Wages Act, 1936, before the Explanation, the following shall be inserted, namely:-“but in the case of any establishment to which the Telangana Labour Welfare Fund Act, 1987 applies, all such realisations shall be paid into the fund constituted under the said Act”.
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 8]]
-
 ## Provision 40
 
 40. Amendment of section 8 of Central Act 8 of 1923.—To sub-section (4) of section 8 of the Workmen's Compensation Act, 1923, the following proviso shall be added, namely:-“Provided that in respect of employees belonging to an establishment to which the Telangana Labour Welfare Fund Act, 1987 applies, the Commissioner shall pay the said balance of the money into the Fund constituted under that Act in lieu of repaying it to the employer”.
-
-**Citation candidates**
-
-- [[Statutes/punjab/1923-punjab-the-workmen-s-compensation-act-e6f7bd2beb-517e4807d873]]
 

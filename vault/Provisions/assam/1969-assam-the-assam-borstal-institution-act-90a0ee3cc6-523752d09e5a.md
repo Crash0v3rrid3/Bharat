@@ -64,7 +64,3 @@ Explanation. -Fcir the purpos • of this section and sections 26, 27 and 29 the
 (xxxi) defining the powers and duties of after-care societie:. and guardians and the condition on which financial assistance ma~· be given to them; (xxxii) the appointment of vhiting committees; (xxxi1i) generally for the purpo:ie of carrying out the provisions of this Act~ ~ -. ~ " '1 HE ASSAM GAZET~. E:XTRAORDINARY, FEB. 10, 1969 145
 (3) Every rule made under this section shall be laici as won as may be after ·it is made, before the Assam Legislative Assembly while it i~ in Session for a total period of fourteen days which may be com prised in one Session or in two successive Sessions, and if before the expiry of the Session in which it is so laid or the Sessions immediately following, the Assam Legislative Assembly agree in making any modification in the rule or the Assam Legislative Assem bly agree tha1-the rule sho·1ld not be made, the rule shali thereafter have effect! only in such modified form or be of no effect, as the case may be; so ho.wever, that any such modification or annulment shall be without prejudice to the validity of anything pre viously done under that rule. P. C. DAS, J oint Secy. to the Govt. of Assam, law Deptt. SHIL:LONG-Printeo and published by the Suoerintendent, Assam
 
-**Citation candidates**
-
-- [[Provisions/chandigarh/1912-chandigarh-the-indian-lunacy-act-c02999f16e-f7e812fb7a48#Provision 31]]
-

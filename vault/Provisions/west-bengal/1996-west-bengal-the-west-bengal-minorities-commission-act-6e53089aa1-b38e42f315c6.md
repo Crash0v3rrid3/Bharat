@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (d) "notification" means a notification published in the Official Gazette;
 (e) "prescribed" means prescribed by rules made under this Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1992-the-national-commission-for-minorities-act-4c049b4ce4-06e42e55f5ec#Provision 2]]
-
 ## Provision 3
 
 3. Constitution of the Commission.—(1) The State Government shall constitute a body to be known as the West Bengal Minorities' Commission to exercise the powers conferred on, and to perform the functions assigned to, it under this Act.

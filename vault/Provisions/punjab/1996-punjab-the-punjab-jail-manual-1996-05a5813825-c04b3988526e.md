@@ -190,10 +190,6 @@ PROHIBITION AGAINST MALES ENTERING THE JAIL ACCOMMODATING FEMALE PRISONERS AND D
 MONTHLY STATEMENT OF OFFENCES AND PUNISHMENT
 227. In the same statement (Form No. 87) shall be shown the offences committed by and the punishments (excluding formal reprimands) awarded to the warders. NOTE:- Temporary warders should not be entered on the list and warders officiating as Head Warders should be shown the grade to which they permanently belong. THE WORKING OF THE PROMOTION BOARD.
 
-**Citation candidates**
-
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 54]]
-
 ## Provision 228
 
 228. The Superintendent of the Head –quarters jails who conduct the Board shall, on receipt from all the jails in his circle of lists showing the punishments resignations deaths or particulars of any kind necessitating a change in the position of warders on the Board, proceed as follows:-
@@ -1356,16 +1352,6 @@ CHAPTER XXI LABOUR AND JAIL INDUSTRIES. LENGTH OF WORKING FORTNIGHTLY WEIGHMENTS
 613. (a) Subject to the provisions of Chapter VII of the prisons Act, 1894, the Inspector General may, when necessary in consultation with the Department of Industries, from time to time specify, generally in respect of all jails or specially in respect of any particular jail or class of jails, the descriptions of works to be carried on, and the labour-tasks to be fixed, in respect of each class of labour specified in the preceding rule.
 (b) Keeping in view the modern trends in penology reformation and rehabilitation of offenders care should be taken to install agro based and other small scale industries so that these can be easily perused, to rehabilitation them, after release. TASKS TO BE IMPOSED ON FEMALE AND JUVENILE CONVICTS.
 
-**Citation candidates**
-
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 24]]
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 27]]
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 35]]
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 42]]
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 46]]
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 59]]
-- [[Statutes/punjab/1926-punjab-the-good-conduct-prisoners-probational-release-act-ac6b6c73db-19f124f75872]]
-
 ## Provision 614
 
 614. enile convict, and time the maximum labour.—The task to be imposed on any adult female or ju for labour shall not in any case exceed two third o respectively prescribed in respect of adult male convict.
@@ -1797,10 +1783,6 @@ LUNATICS TO BE VISITED BY INSPECTOR-GENERAL
 800. When any person is confined under the provisions of section 330 or section 355 of the Criminal Procedure Code 1973, the Inspector-General of Prisons, if such person is confined in jail, or the visitors of the mental hospital, or any two of them, if he is confined, in a mental hospital, may visit him in order to ascertain his state of mind and he shall be visited once at least in every six months by such Inspector-General or by two of such visitors as aforesaid and such Inspector-General of visitors shall make a special report to the State Government as to state of mind of such person.
 PROCEDURE WHEN PRISONER IS REPORTED CAPABLE OF MAKING HIS DEFENE.
 
-**Citation candidates**
-
-- [[Provisions/central/1900-the-prisoners-act-726284621c-23c0ac5ba126#Provision 17]]
-
 ## Provision 801
 
 801. If such person is confined under the provisions of section 330 of the Criminal Procedure Code 1973, and such Inspector –General or visitors shall certify that in his or their opinion such person is capable of making his defence, he shall be taken before the Magistrate or Court, as the case may be at such timeas the Magistrate or court appoints, and the Magistrate or Court shall deal with such person under the provisions of section 331 and the certificate of such Inspector-General or visitors as aforesaid shall be to receivable as evidence.
@@ -2044,12 +2026,6 @@ SECTION II CONSERVANCY PREMISES TO BE KEPT CLEAN CESSPOOLS PROHIBTED. OTHER SANI
 SECTION III WATER SUPPLY
 SOURCE OF WATER SUPPLY 910 Water shall be obtained from the purest supply in the neighbourhood whence it can be obtained in sufficient quantity. Before deciding upon the source from which water shall be taken samples shall be sent to the Chemical Examiner for qualitative analysis. Every possible precaution should be taken to prevent contamination of the water whether at its source during its carriage or in its distribution. PRECAUTIONS TO PREVENT CONTAMINATION.
 
-**Citation candidates**
-
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 33]]
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 61]]
-- [[Statutes/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0]]
-
 ## Provision 911
 
 911. The masonry cylinder of every well/tubewell should be water –tight and a masonry platform and drain to prevent spill-water soaking into the ground in the neighbourhood of the well/tubewell should be provided Filth or refuse of any description should not be buried or allowed to lie on the surface within such a distance of any well/tubewell used for drinking or bathing purposes as to render contamination at all possible. WELL/TUBEWELL TO BE PROTECTED. PERIODICAL CLEANING.
@@ -2210,10 +2186,6 @@ REWARD TO BE KEPT BY SUPERINTENDENT
 (c) register of civil prisoner
 (2) The record of money and other property taken from prisoner, prescribed by section 12 of the same act shall be kept in appropriate columns of the registers referred to in clause (1). LIST OF REGISTER PRESCRIBED BY THE PRISON ACT AND RULES THEREUNDER.
 983. In addition to any register which the Inspector-General may, at any time by executive order, require to be maintained in any jail or class following registers shall be maintained in the jails specified in each case namely:-prisoners 3 Register of Civil All civil Jails and Jail in Ditto prisoner admitted which any civil prisoners may be confined. 4 Register of release of All Jails Ditto convicted criminal and civil prisoner(Release Diary) 5 Register of Ditto Ditto punishment inflected on prisoners for prison offences. 6 Register remarks of Ditto Ditto visitors. 7 Register for the entry Ditto Prescribed of the names of all visitors. 8 Medical Officer’s Ditto Ditto Journal 9 Superintendent’s Ditto Ditto Journal 10 Factory manager’s In jails having a report book Deputy Superintendent 11 Factory Manager’s All Jails Ditto report book 12 Sub –Assistant Ditto Ditto Suugeon’s report book European warder’s In jails having such warder report book 13 Hospital register All Jails Ditto 14 Lock-up-register of Ditto Ditto all classes of prisoner in the jail 16 Register of person Ditto Ditto passed in or out of jail. 16-A Register of persons Ditto Ditto passed in or out of jail 17 Register of articles Ditto Ditto passed in or out of the gate 18 General cash –book Ditto Ditto 19 Cash ledger Ditto Ditto 21 Diary of termination Ditto Ditto of jail punishment
-
-**Citation candidates**
-
-- [[Provisions/central/1894-the-prisons-act-93ab69a5cf-8618a80bd6c0#Provision 12]]
 
 ## Provision 984
 

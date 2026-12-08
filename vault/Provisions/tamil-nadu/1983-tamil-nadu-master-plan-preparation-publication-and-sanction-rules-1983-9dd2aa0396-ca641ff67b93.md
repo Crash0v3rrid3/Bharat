@@ -132,5 +132,5 @@ THE SCHEDULE Local Planning Authority Office of the Local Planning Authority, Da
 
 **Citation candidates**
 
-- [[Statutes/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-town-and-country-planning-act-c2a86cfe0d-6f254cc72eba]]
+- [[Provisions/tamil-nadu/1971-tamil-nadu-the-tamil-nadu-town-and-country-planning-act-c2a86cfe0d-6f254cc72eba#Provision 26]]
 

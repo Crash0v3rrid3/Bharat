@@ -49,10 +49,6 @@ Explanation.—For the purposes of sub-clause (ii), “public sector undertaking
 CHAPTER II
 THE ADVISORY COMMITTEES AND EXPERT COMMITTEES
 
-**Citation candidates**
-
-- [[Provisions/central/1936-the-payment-of-wages-act-35507da646-bdfaee7f9e1f#Provision 2]]
-
 ## Provision 3
 
 3. Central Advisory Committee.—(1) The Central Government shall, as soon as may be, constitute a Committee to be called the Central Building and Other Construction Workers’ Advisory Committee (hereinafter referred to as the Central Advisory Committee) to advise the Central Government on such matters arising out of the administration of this Act as may be referred to it.

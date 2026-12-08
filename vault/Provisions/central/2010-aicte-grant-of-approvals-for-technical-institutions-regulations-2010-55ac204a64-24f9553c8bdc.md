@@ -42,10 +42,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 2. 20 "Persons of Indian origin (PIO)" shall mean the Persons who are citizens of other countries (except Pakistan & Bangladesh) who at any time held an Indian Passport, or who or either of his/her parents or any of his/her grand parents was a citizen of India by virtue of the provisions of the Constitution of India of Sec.2 (b) of the Citizenship Act, (57 of 1955);
 2. 21 "Private-Self Financing Institution" means an Institution started by a Society/Trust/Company and does not received grant/fund from Central and/or State Government and/or Union Territory Administration for meeting its recurring expenditure;
 
-**Citation candidates**
-
-- [[Provisions/central/1987-the-all-india-council-for-technical-education-act-377b0b5b1d-baa54c155ad0#Provision 11]]
-
 ## Provision 2
 
 2. 22 "Program" means the field of Technical Education, u\ I engineering, Technology, MCA, Architecture, Town Planning, Management-MBA, Management—PGDM, Pharmacy, Hotel Management & Catering Technology, Applied Arts & Crafts and such other program and areas as notified by the Council from time to time;

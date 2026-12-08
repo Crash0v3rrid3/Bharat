@@ -1033,13 +1033,6 @@ SCHEDULE I (See section 16) S.No. Description of goods Conditions and exceptions
 34. All types of bread
 35. Salt
 
-**Citation candidates**
-
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 4]]
-- [[Provisions/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47#Provision 8]]
-- [[Provisions/central/1963-the-limitation-act-88f1f301ab-15268424113e#Provision 5]]
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
-
 ## Provision 36
 
 36. Water, other than –
@@ -1374,10 +1367,6 @@ SCHEDULE I (See section 16) S.No. Description of goods Conditions and exceptions
 83. Glycosides, natural or reproduced by synthesis and their salts, ethers esters and other derivatives
 84. Goods consumed in manufacture of goods by the units, situated in the state of Madhya Pradesh, of the defence production department of the Government of India
 85. Granulated slag (slag sand) from manufacturing of iron or steel
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 
 ## Provision 86
 
@@ -1834,8 +1823,4 @@ SCHEDULE I (See section 16) S.No. Description of goods Conditions and exceptions
 (194) Self-adhesive plates, sheets, film and strip of plastics
 (195) Stoppers, caps and lids
 (196) Such other goods as the State Government may, by notification, specify
-
-**Citation candidates**
-
-- [[Statutes/central/1956-the-central-sales-tax-act-b084c1a96d-0e3ba50acc47]]
 

@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) in respect of the Journey undertaken by him from Delhi to his constituency (headquarters) at the end of each session of the Council of States or the House of the People, as the case may be, and for the return journey to Delhi at the beginning of the next session, to travelling allowances (without daily allowances) at the rates admissible under clause (b);
 (d) in respect of tours undertaken by him outside India in the discharge of his official duties, to such travelling and daily allowances as the Central Government may, in each case, determine.
 
-**Citation candidates**
-
-- [[Provisions/central/1952-the-salaries-and-allowances-of-ministers-act-4c408750d8-eb4ada97eed9#Provision 11]]
-
 ## Provision 4A
 
 4A. Payment of advance of travelling allowance and daily allowance.— There may be paid to an Officer of Parliament an advance of any travelling allowance or daily allowance admissible to him under these Rules.

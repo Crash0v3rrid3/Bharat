@@ -11,6 +11,12 @@ Original: [[Statutes/karnataka/1960-karnataka-the-karnataka-societies-registrati
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, extent and commencement.- (1) This Act may be called the Karnataka Societies Registration Act, 1960.
+(2) It extends to the whole of the State of Karnataka.
+(3) It shall come into force on such date as the State Government may by notification in the official Gazette appoint.
+
 ## Provision 2
 
 2. Definitions.- In this Act, unless the context otherwise requires,—
@@ -32,7 +38,13 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) the foundation or maintenance of libraries or reading rooms for general use among the members or open to the public, or of public museums and galleries of painting and other works of art;
 (ff) the promotion of conservation and proper use of natural resources and scarce Infrastructural facilities like land, power, water, forest and such other resources and infrastructural facilities, as may be notified by the State Government from time to time.
 (g) the collection of natural history, mechanical and philosophical inventions, instruments or designs; and which intend to apply their profits, if any, or other income in promoting their objects and prohibit the payment of any dividend or distribution of any income or profits among their members.
+
+## Provision 4
+
 4. Conditions of registration.- No society, other than a society of which the State Government is a member, which does not consist of at least seven persons above the age of eighteen years shall be registered under this Act.
+
+## Provision 5
+
 5. Mode of forming societies.- Any seven or more persons, above the age of eighteen years associated for any purpose specified in section 3 may, by subscribing their names to a memorandum of association and otherwise complying with the requirements of this Act and the rules made thereunder, in respect of registration, form themselves into a society under this Act.
 
 ## Provision 6
@@ -45,18 +57,33 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) There shall be registered with the memorandum of association, the rules and regulations of the society, which shall contain provisions relating to admission of members, general meetings, proceedings at such meetings including voting by members, the governing body and proceedings of meetings of the governing body:
 Provided that save as otherwise provided in this Act, no rule or regulation of a society shall exclude any member from being entitled to vote.
 (3) The memorandum and rules and regulations of the society shall be printed or typewritten, be divided into paragraphs numbered consecutively and be signed by each subscriber to the memorandum of association (who shall add his address, description, age and occupation, if any) in the presence of at least one witness who shall attest the signature and shall likewise add his address, description and occupation.
+
+## Provision 7
+
 7. Societies not to be registered with undesirable names.- No society shall be registered by a name which, in the opinion of the Registrar, is undesirable. A name which is identical with, or too nearly resembles, the name by which a society in existence has been previously registered, may be deemed to be undesirable by the Registrar under this section.
+
+## Provision 8
+
 8. Registration of societies.- (1) There shall be presented to the Registrar for registration the memorandum of association and the rules and regulations of the society x x x.
 (2) If the Registrar is satisfied that all the requirements of this Act and the rules made thereunder have been complied with, he shall retain and register the memorandum of association and rules and regulations, and shall certify under his hand that the society is registered and issue a certificate of registration.
 (3) If the Registrar refuses to register a society, an appeal shall lie to the Karnataka Appellate Tribunal within sixty days from the date of communication of his refusal to register the society. x x x.
+
+## Provision 9
+
 9. Alteration of memorandum of association.- (1) Whenever it shall appear to the governing body of any society registered under this Act which has been established for any particular purpose or purposes that it is advisable to alter, extend or abridge such purpose or for other purposes specified in section 3, the governing body may submit the proposition to the members of the society in a written or printed report, and may convene a special general meeting for the consideration thereof according to the rules and regulations of the society. But no such proposition shall be deemed to have been approved unless such report has been delivered or sent by post to every member of the society twenty-one days previous to the date of the special general meeting convened by the governing body for the consideration thereof, and unless such proposition shall have been agreed to by the votes cast in favour of the proposition by members who being entitled so to do, vote in person, or where proxies are allowed, by proxy, and such votes are not less than three times the number of the votes, if any, cast against the resolution by members so entitled and voting and confirmed by a similar majority of votes at a second special general meeting convened by the governing body after an interval of thirty days after the former meeting.
 (2) Every change in the memorandum of association approved under sub-section (1) shall be filed with the Registrar within thirty days from the date of making thereof x x x and the Registrar may if he is satisfied that the change is in accordance with the provisions of this Act and the rules made thereunder register such change. Such change shall not have effect until it has been so registered.
 (3) If the Registrar refuses to register a change in the memorandum of association under sub-section (2) an appeal shall lie to the Karnataka Appellate Tribunal within sixty days from the date of communication of his refusal to register the change x x x.
+
+## Provision 10
+
 10. Change of name, rules and regulations.- (1) The name and the rules and regulations of a society may be amended by a resolution passed at a special general meeting convened for the purpose of which written or printed notice shall have been delivered or sent by post to every member of the society twenty-one days previous to the date of the special general meeting and the resolution proposing the amendment is passed by the votes cast in favour of the resolution by members who being entitled so to do, vote in person or where proxies are allowed, by proxy, and such votes are not less than three times the number of the votes, if any, cast against the resolution by members so entitled and voting.
 (2) every amendment made under sub-section (1) shall, within thirty days be filed with the Registrar. If the Registrar is satisfied that the amendment made under sub-section
 (1) is in accordance with the provisions of this Act and the rules made thereunder, he shall register it. Such amendment shall have effect from the date of resolution passed under sub-section(1).
 Provided that the Registrar if satisfied that there are sufficient cause for not filing the resolution within the said period, he may condone the delay in writing for a period not exceeding one year.
 (3) If the Registrar refuses to register the amendment under sub-section (2) an appeal shall lie to the Karnataka Appellate Tribunal within sixty days from the date of communication of his refusal to register the amendment. x x x.
+
+## Provision 11
+
 11. General meeting.- (1) Every society registered under this Act shall hold every year a general meeting called the annual general meeting at which the report of the management of the society for the previous year together with an audited copy of the balance sheet, income and expenditure account and the auditor’s report shall be submitted for approval.
 (2) The first annual general meeting shall be held by a society within eighteen months of its registration. The next annual general meeting of the society shall be held within nine months after the expiry of the x x x year in which the first annual general meeting was held; and thereafter an annual general meeting shall be held within nine months after the expiry of each x x x year:
 Provided that the Registrar may, for any special reason, extend the time within which an annual general meeting shall be held, by a further period not exceeding six months:
@@ -72,25 +99,64 @@ Provided further that except in the case referred to in the preceding proviso no
 (c) the assets and liabilities of the society.
 (2) Every balance sheet of a society shall give a true and fair view of the state of affairs of the society as at the end of the x x x year and every income and expenditure account shall give a true and fair view of the excess of income over expenditure, or excess of expenditure over income, of the society for the x x x year.
 (3) In the case of a society the accounts of which are made up with the previous sanction of the Registrar to any date other than the 31st day of December, the first balance sheet and the first income and expenditure account of such society after such previous sanction is accorded shall, for the purposes of sub-section (2), be for such period as the Registrar may specify in the order according previous sanction.
+
+## Provision 13
+
 13. Balance sheet and annual list of governing body to be filed with Registrar.-On or before the fourteenth day succeeding the day on which the annual general meeting of a society is held, there shall be filed with the Registrar a list of the names, addresses and occupations of the members of the governing body then entrusted with the management of the affairs of the society and a copy of the balance sheet and income and expenditure account audited by a person who under section 226 of the Companies Act, 1956 (Central Act 1 of 1956), can act as an auditor of companies registered in the State of Karnataka. x x x: “Provided that if for any sufficient reason a society has not filed the list of members of governing body and a copy of balance sheet and income and expenditure account on or before the fourteenth day of the Annual General Body meeting of the Society it may make an application to the Registrar to condone the delay and permit to file the records and the Registrar may if he is satisfied that there are sufficient reasons for the delay in filing such records, condone the delay and permit the society to file such records subject to payment of fine as may be prescribed and where no sufficient reasons are shown, he may after giving an opportunity of being heard to the society reject the application and return such records to the society:
 Provided further that, where a society has failed to file such records for a consecutive period of five years, the Registrar, may after giving a reasonable opportunity of being heard to the society, by an order cancel the registration of such society and direct dissolution of the society, and thereupon the assets of the society shall be distributed, and the liabilities discharged in the same manner as if the society had been dissolved under section 22.
 Explanation: For the purpose of this proviso, where the application filed by a society to condone the delay in filing records for any year is rejected and the records are returned under the first proviso, such society shall be deemed to have failed to file records for that year.”
+
+## Provision 14
+
 14. Property of society how vested.- The property, movable and immovable, belonging to a society registered under this Act, if not, vested in trustees, shall be deemed to be vested, for the time being in the governing body of such society, and in all proceedings, civil and criminal, the property may be described as the property of the governing body of such society by their proper title.
+
+## Provision 15
+
 15. Suits by and against society.- Every society registered under this Act may sue or be sued in the name of the president, chairman, or principal secretary or the trustees as shall be determined by the rules and regulations of the society, and, in default, of such determination, in the name of such person as shall be appointed by the governing body for the occasion:
 Provided that, it shall be competent for any person having a claim or demand against the society, to sue the president or chairman, or principal secretary or the trustees thereof, if, on application to the governing body, some other officer or person be not nominated to be the defendant.
+
+## Provision 16
+
 16. Suits not to abate.- No suit or proceeding in any civil court shall abate or discontinue by reason of the person by or against whom such suit or proceeding shall have been brought or continued, dying or ceasing to fill the character in the name whereof he shall have sued or been sued, but the same suit or proceeding shall be continued in the name of or against the successor of such person.
+
+## Provision 17
+
 17. Enforcement of judgment against society.- (1) If a judgment is passed against the person or officer named on behalf of the society, such judgment shall not be enforced against the person or property of such person or officer, but shall be enforced against the property of the society.
 (2) The application for execution shall set forth the judgment, the fact of the party against whom it shall have been passed having sued or having been sued, as the case may be, on behalf of the society only, and shall require to have the judgment enforced against the property of the society.
+
+## Provision 18
+
 18. Recovery of penalty accruing under bye-law.- Whenever by any bye-law duly made in accordance with the rules and regulations of the society, or, if the rules do not provide for the making of bye-laws, by any bye-law passed at a general meeting of the members of the society convened for the purpose by a majority of not less than three-fifths of the members present at such meeting, any pecuniary penalty is imposed for the breach of any rule or bye-law of the society, such penalty, when accrued, may be recovered in any court having jurisdiction where the defendant shall reside, or the society shall be situate, as the governing body thereof shall deem expedient.
+
+## Provision 19
+
 19. Members liable to be sued as strangers.- Any member who may be in arrear of a subscription which according to the rules of the society, he is bound to pay, or who shall possess himself of or detain any property of the society in a manner or for a time contrary to such rules, or shall injure or destroy any property of the society, may be sued for such arrear or for the damage accruing from such detention, injury or destruction of property in the manner hereinbefore provided.
+
+## Provision 20
+
 20. Members guilty of offences punishable as strangers.- Any member of the society who shall steal, purloin or embezzle any money or other property, or wilfully and maliciously destroy or injure any property of such society, or shall forge any deed, bond, security for money, receipt or other instrument, whereby the funds of the society may be exposed to loss, shall be subject to the same prosecution, and, if convicted, shall be liable to be punished in like manner, as any person not a member would be subject and liable to in respect of the like offence.
+
+## Provision 21
+
 21. Procedure for amalgamation of societies.- Whenever it shall appear to the governing body of any society registered under this Act, which has been established for any particular purpose or purposes, that it is advisable to amalgamate such society, either wholly or partially with any other society, such governing body may submit the proposition to the members of the society in a written or printed report, and may convene a special general meeting for the consideration thereof according to the rules and regulations of the society. But no such proposition shall be deemed to have been approved unless such report shall have been delivered or sent by post to every member of the society, twenty-one days previous to the date of the special general meeting convened by the governing body for the consideration thereof, and unless such proposition shall have been agreed to by the votes, cast in favour of the proposition by members who being entitled so to do, vote in person, or where proxies are allowed, by proxy, and such votes are not less than three times the number of votes, if any, cast against the resolution by members so entitled and voting and confirmed by a similar majority of votes at a second special general meeting convened by the governing body after an interval of thirty days after the former meeting.
+
+## Provision 22
+
 22. Provision for dissolution of societies and adjustment of their affairs.- Any number not less than three-fourths of the members of any society may determine that it shall be dissolved and thereupon it shall be dissolved forthwith, or at the time then agreed upon, and all necessary steps shall be taken for the disposal and settlement of the property of the society, its claims and liabilities, according to the rules of the said society applicable thereto, if any, and if there are no such rules, as the governing body shall find expedient, provided that, in the event of any dispute arising among the said governing body or the members of the society, the adjustment of its affairs shall be referred to the principal court of original civil jurisdiction of the district in which the registered office of the society is situate; and the court shall make such order in the matter as it shall deem requisite:
 Provided that no society shall be dissolved unless three-fourths of the members shall have expressed a wish for such dissolution by their votes delivered in person, or where proxies are allowed, by proxy, at a special general meeting convened for the purpose:
 Provided further that whenever the State Government is a member of, or a contributor to, or otherwise interested in any society registered under this Act, such society shall not be dissolved without the consent of the State Government.
+
+## Provision 23
+
 23. Upon dissolution, no member to receive profit.- (1) If upon the dissolution of any society registered under this Act, there shall remain, after the satisfaction of all its debts and liabilities, any property whatsoever, the same shall not be paid to or distributed among the members of the said society or any of them, but shall be given to some other society, to be determined by the votes of not less than three-fifths of the members present personally or where proxies are allowed, by proxy at the time of the dissolution, or in default thereof, by the principal civil court of original jurisdiction of the district.
 (2) Notwithstanding anything contained in sub-section (1), it shall be lawful for the members of any society dissolved, to determine by a majority of the votes of the members present personally or where proxies are allowed, by proxy, at the time of dissolution of such society that any property whatsoever remaining after the satisfaction of all its debts and liabilities shall be given to the State Government to be utilised for any of the purposes referred to in section 3.
+
+## Provision 24
+
 24. Inspection of documents.- Any person may inspect all documents filed with the Registrar under this Act on payment of such fee as may be prescribed and any person may require a copy or extract of any document or any part of any document to be certified by the Registrar, on payment of such fee as may be prescribed for every hundred words of such copy or extract; and such certified copy shall be prima facie evidence of the matters therein contained in all legal proceedings whatever.
+
+## Provision 25
+
 25. Enquiry by the Registrar, etc.- (1) The Registrar may on his own motion and shall on the application of the majority of the members of the governing body or of not less than one-third of the members of the society, hold an enquiry or direct some person authorised by him by order in writing in accordance with the rules made in this behalf to hold an enquiry into the constitution, working and financial condition of a registered society.
 (2) The Registrar or the person authorised by him under sub-section (1) shall have the following powers, namely,—
 (a) he shall, at all reasonable times, have free access to the books, accounts, documents, securities, cash and other properties belonging to or in the custody of the society and may summon any person in possession or responsible for the custody of any such books, accounts, documents securities, cash or other properties to produce the same at any place at the headquarters of the society or any branch thereof;
@@ -98,10 +164,16 @@ Provided further that whenever the State Government is a member of, or a contrib
 (c) (i) he may, notwithstanding anything contained in this Act or in any rule or regulation prescribing the period of notice for a general meeting of the society, require the governing body of the society to call a general meeting at such time and place at the headquarters of the society or any branch thereof and to determine such matters as may be directed by him. If the governing body of the society refuses or fails to call a meeting, he shall have power to call it himself;
 (ii) any meeting called under sub-clause (i) shall have all the powers of a general meeting called under the rules or regulations of the society and its proceedings shall be regulated by such rules or regulations;
 (iii) when an enquiry is made under this section, the Registrar shall communicate the result of the enquiry to the society concerned.
+
+## Provision 26
+
 26. Surcharge.- (1) Where, in the course of an enquiry under section 25, it appeals that any person who had taken part in the establishment or management of the society or any past or present president, secretary, member of the governing body or officer or any member of the staff of the society has misapplied or retained or become liable or accountable for any money or property of the society, or has been guilty of misfeasance or breach of trust in relation to the society, the Registrar may, on a report received from the officer or on an application received from the governing body of the society or of his own motion, examine into the conduct of such person and after giving reasonable opportunity to the person concerned to submit his explanation, make an order requiring him to repay or restore the money or property or any part thereof, respectively with interest at such rate as the Registrar thinks just or to contribute such sum to the assets of the society by way of compensation in regard to the misapplication, retainer, misfeasance or breach of trust as the Registrar thinks just.
 (2) The order of the Registrar under sub-section (1) shall be final unless it is set aside by the Karnataka Appellate Tribunal on an appeal filed before it within sixty days from the date of communication of the order. Every such appeal shall be accompanied by a fee of ten rupees.
 (3) Any sum ordered under this section to be repaid to a society or recovered as a contribution to its assets may on a requisition being made in this behalf by the Registrar, be recovered by the Deputy Commissioner, in the same manner as arrears of land revenue.
 (4) This section shall apply notwithstanding such person may have incurred criminal liability by his act.
+
+## Provision 27
+
 27. Cancellation of registration and dissolution of certain societies.- (1) If it appears to the Registrar that any society registered or deemed to be registered under this Act, is carrying on any unlawful activity or allows unlawful activity to be carried on within any premises under the control of the society, the Registrar may hold an enquiry or authorise any officer to hold an enquiry into the activities of such society and in respect of every such enquiry, the Registrar or the authorised officer shall have the same powers as are specified in sub-section (2) of section 25. The authorised officer shall, on completion of the enquiry, submit a report to the Registrar.
 (2) If on an enquiry under sub-section (1), the Registrar is satisfied that any such society has been carrying on any unlawful activity or has allowed any unlawful activity to be carried on within any premises under the control of the society, he shall, after giving reasonable notice to the society to show cause why the registration of the society should not be cancelled and the society dissolved, and after considering the representations, if any, made on behalf of the society, by order cancel the registration of the society and direct dissolution of the society; and thereupon the assets of the society shall be distributed, and the liabilities discharged, in the same manner as if the society had been dissolved under section 22.
 (3) An appeal shall lie to the Karnataka Appellate Tribunal against any order passed by the Registrar under sub-section (2), within sixty days from the date of communication of the order, and the decision on such appeal shall be final.
@@ -127,7 +199,13 @@ Provided that for reasons to be recorded in writing, the State Government may, b
 (a) the president, chairman, principal secretary or any member of the governing body or any officer of a society contravenes the provisions of sub-section (2) of section 9, or sub-section (2) of section 10, or sub-sections (1) and (2) of section 11, section 12 or section 13;
 (b) the president, chairman, principal secretary or an officer or member of the governing body of society wilfully makes or furnishes a false return or makes or furnishes a return or statement which he does not believe to be true; or
 (c) any person wilfully or without any reasonable excuse disobeys any summons, requisition or lawfully written order issued under the provisions of this Act or does not furnish any information lawfully required from him by a person authorised in this behalf under the provisions of this Act, -such president, chairman, principal secretary, member or person shall, on conviction, 1 1 be punishable with fine which may extend to one thousand rupees.
+
+## Provision 29
+
 29. Cognizance of offences.- No court inferior to that of a Magistrate of the First Class shall try an offence under this Act.
+
+## Provision 30
+
 30. Power to make rules.- (1) The State Government may by notification in the official Gazette make such rules as may be necessary for carrying out the purposes of this Act.
 (1A) Without prejudice to the generality of the provision of sub-section (1), the State Government may fix such fees and fines for the following, namely:-
 (a) For the registration of Societies under sub-section (1) of section 8.
@@ -138,12 +216,11 @@ Provided that for reasons to be recorded in writing, the State Government may, b
 (f) Fines under sections 13 and section 28.
 (g) Fee for enquiry under section 25.
 (2) All rules made under this Act shall be laid, as soon as may be, after they are made, before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two or more sessions and if before the expiry of the said period, either House of the State Legislature makes any modification in the rules or directs that the rules shall not have effect and if the modification or direction is agreed to by the other House, the rules shall thereafter have effect only in such modified form or be of no effect, as the case may be.
+
+## Provision 31
+
 31. Repeal and savings.- The Mysore Societies Registration Act, 1904 (Mysore Act No. III of 1904), as in force in the Mysore Area, the Societies Registration Act, 1860 (Central Act No. XXI of 1860), as in force in the Belgaum Area, the Mangalore and Kollegal Area and the Coorg District and the Public Societies Registration Act, 1350 Fasli (Hyderabad Act I of 1350 Fasli), as in force in the Gulbarga Area are hereby repealed:
 Provided that every society registered under any of the repealed enactments shall be deemed to be registered under this Act:
 Provided further that subject to the preceding proviso the provisions of section 6 of the Karnataka General Clauses Act, 1899, shall be applicable in respect of the repeal of the said enactments and sections 8 and 24 of the said Act shall be applicable as if the said enactments had been repealed and re-enacted by this act.
 NOTIFICATIONS I (D. NAGSETTI) II Bangalore dated 19th June, 1975. No. RD 70 EST 75 S.O. 1734.—In exercise of the powers conferred by sub-section (2) of section 1 of the Karnataka Societies Registration (Amendment) Act, 1975 (Karnataka Act No. 20 of 1975), the Government of Karnataka hereby appoints the 1st day of July, 1975 as the date on which the said Act shall come into force. By Order and in the name of the Governor of Karnataka, (MUDDUMALLAIAH) I/c, Under Secretary to Government, Revenue Department.
-
-**Citation candidates**
-
-- [[Statutes/karnataka/1899-karnataka-the-karnataka-general-clauses-act-31e04191ea-c0d817d8ca1c]]
 

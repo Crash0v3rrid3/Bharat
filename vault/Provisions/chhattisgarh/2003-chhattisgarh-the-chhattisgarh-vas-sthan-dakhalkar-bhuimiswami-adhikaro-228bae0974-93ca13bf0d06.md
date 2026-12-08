@@ -19,8 +19,3 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 9. Bar lo the jurisdiction of Ch-ii • Court.—No Civil Court shall have jurisd.iclion to entertain ~ny suit or try,my dispute or pass any interim injunction, in a matter for the decision of which tlie specific forum and procedure has been prescribed by tl1is.Act.
 
-## Provision 10
-
-10. Power to makt· n1lcs.—(I) 'Ille S~lle Government n\.ay make rules to carry out all or m1y of tl1c purposes of U1is Act.
-(2) Any rules made under tl1is Act shall be laid on tl1c table of the Legislalive Assembly.
-

@@ -46,15 +46,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) words and expressions used and not defined in this Act but defined in the Advocates Act, 1961 (25 of 1961) shall have the meanings respectively assigned to them in that Act.
 CHAPTER II CONSTITUTION OF ADVOCATES’ WELFARE FUND
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2]]
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 17]]
-- [[Provisions/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb#Provision 3]]
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 3
 
 3. Advocates’ Welfare Fund.—(1) The appropriate Government shall constitute a fund to be called the “Advocates’ Welfare Fund”.
@@ -176,10 +167,6 @@ Provided that the Trustee Committee may, on sufficient ground, condone the absen
 CHAPTER IV
 RECOGNITION OF ANY ASSOCIATION OF ADVOCATES
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 16
 
 16. Recognition by a State Bar Council of any association of advocates.—(1) Any association of advocates known by any name which is registered as an association before the date of commencement of this Act may, before the date to be notified by a State Bar Council in this behalf, apply for recognition to the State Bar Council in such form as may be prescribed.
@@ -220,10 +207,6 @@ Provided further that a senior advocate shall pay an annual subscription of one 
 (10) A member of the Fund may, at any time, cancel a nomination by sending a notice in writing to the Trustee Committee.
 (11) Every member of the Fund, who cancels his nomination under sub-section (10), shall make a fresh nomination along with registration fee of five rupees.
 (12) Every member of the Fund, whose name has been removed from the State roll under section 26A of the Advocates Act, 1961 (25 of 1961), or who voluntarily suspends practice, shall, within fifteen days of such removal or suspension, intimate such removal or suspension to the Trustee Committee and if any member of the Fund fails to do so without sufficient reason, the Trustee Committee may reduce, in accordance with such principles as may be prescribed, the amount payable to that member under this Act.
-
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
 
 ## Provision 19
 

@@ -11,6 +11,12 @@ Original: [[Statutes/rajasthan/2005-rajasthan-the-rajasthan-sports-registration-
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 1
+
+1. Short title, commencement and extent.- (1) This Act may be called The Rajasthan Sports (Registration, Recognition and Regulation of Associations) Act, 2005.
+(2) It extends to the whole of the State of Rajasthan.
+(3) It shall be deemed to have come into force on and from 18th August, 2004.
+
 ## Provision 2
 
 2. Definitions. – In this Act, unless the context otherwise requires,
@@ -38,26 +44,37 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (v) "State Level Sports Association” means an elected representative body of District Level Sports Associations, for particular game or sports in the State which is duly affiliated to the Rajasthan State Sports Council and affiliated to the Rajasthan Olympic Association and being eligible under Schedule 'B', has applied for registration under the Act to the Registrar.
 CHAPTER –II
 REGISTRATION AND CONSTITUTION
+
+## Provision 3
+
 3. Compulsory registration. - Every Sports Association defined under this Act, other than a Primary Sports Body, is required to be registered under the provisions of this Act
+
+## Provision 4
+
 4. Registrar. - (1) The Registrar of Co-operative Societies for the State shall be the Registrar for the purposes of this Act, and he may obtain the assistance of the Rajasthan State Sports Council for discharge of his functions under the provisions of this Act.
 (2) The Government may, by general or special order and subject to such conditions as it may think fit to impose, confer on any officer the power to perform the duties of Registrar under this Act.
 (3) The Registrar may, by general or special order and subject to such conditions as he may think fit to impose, delegate all or any of his powers or functions under this Act to an officer subordinate to him.
 (4) The officer to be appointed under sub-sections (2) and (3) above shall not be below the Rank of a Junior Scale Officer of Rajasthan Co-operative Services or equivalent.
+
+## Provision 5
+
 5. Application for Registration of Sports Associations.- (1) A State Level Sports Association enlisted in Schedule „B‟ and any other future State Level Sports Association for a game or sports not presently covered by Schedule „B‟ and added to the Schedule 'B' under the provisions of this Act and its affiliated District Level Sports Associations shall apply for registration of the Association, stating therein the name, address, area represented, game or sports represented by the Sports Association and with, complete details of the Executive Body and accompanied with the documents specified in Schedule 'A'.
 (2) A District Level Sports Association may be permitted a time of upto nine months for making an application for registration after its affiliating State Level Sports Association has received the Certificate of Registration.
 (3) Registration fee of rupees two hundred fifty or such other fee as may be re-determined and notified by the Government from time to time shall be chargeable for registration.
-
-**Citation candidates**
-
-- [[Statutes/rajasthan/2002-rajasthan-the-rajasthan-co-operative-societies-act-d8da191965-1ee646403031]]
 
 ## Provision 6
 
 6. Registration of Sports Associations. – (1) After the Registrar is satisfied that the proposed Sports Association complies with the provisions of this Act, he may, within thirty days from the date of receipt of application, register the Sports Association together with its bye-laws and issue a certificate thereof under his hand and seal.
 (2) If the Registrar finds that the requirement of sub-section (1) is not satisfied, he may, after giving a fifteen days' notice to the applicant and an opportunity of being heard, pass appropriate order.
+
+## Provision 7
+
 7. Framing of Constitution of a Sports Association. - Subject to the provisions of this Act, every Sports Association shall frame its Constitution which shall consist of the following:-
 (a) Part 'A' – Memorandum containing its aims and objectives and area of operation;
 (b) Part 'B' – Bye-Laws.
+
+## Provision 8
+
 8. Bye-laws.- (1) Subject to the provisions of this Act, every Sports Association which seeks registration under this Act shall make, amongst other things, the following provisions in its bye-laws:-
 (a) Executive Body of the Sports Association shall be elected in a democratic manner in periodical elections;
 (b) elections of the Executive Body shall be held atleast once in every four years;
@@ -71,6 +88,9 @@ REGISTRATION AND CONSTITUTION
 (e) provision for holding elections by Secret Ballot.
 (3) Subject to the provisions of sub-section(4), every amendment in the bye-laws shall be passed by a Special Resolution and shall be approved and registered by the Registrar under the provisions of this Act.
 (4) If the Registrar is of the opinion that the proposed amendment is not in accordance with the provisions of this Act, he may return the proposed amendment along with the reasons to the Sports Association for reconsidering the same. The Sports Association shall, thereafter, reconsider the proposed amendment and may resubmit fresh proposed amendments to the Registrar after bringing it in accordance with the provisions of this Act and after meeting the objections made. Thereafter the Registrar shall either approve or disapprove the proposed amendment and communicate his order with reasons to the concerned Sports Association.
+
+## Provision 9
+
 9. Membership of a Sports Association. - (1) A District Level Sports Association, registered under this Act, shall be a member of the concerned State Level Sports Association.
 (2) A Primary Sports Body shall be a member of the concerned District Level Sports Association.
 (3) Subject to the provisions of this Act, any addition, deletion or change in membership can be made only at a General Body meeting of a Sports Association.
@@ -81,7 +101,13 @@ REGISTRATION AND CONSTITUTION
 10. Minimum requirement of constituting a Sports Association. – (1) A State Level Sports Association shall be constituted by a minimum of six District Level Sports Associations.
 (2) A District Level Sports Association shall be constituted by a minimum of three Primary Sports Bodies.
 (3) A Primary Sports Body shall be constituted by a minimum of seven individuals.
+
+## Provision 11
+
 11. Composition of the Executive Body. - There shall be a minimum of five and a maximum of twenty one members including the Office Bearers in the Executive Body of a Sports Association.
+
+## Provision 12
+
 12. Rajasthan Olympic Association and District Olympic Association. -
 (1) Notwithstanding anything contained in this Act, the Rajasthan Olympic Association shall be given affiliation by the Rajasthan State Sports Council, and shall be considered as a State Level Sports Association and shall give affiliation to the State Level Sports Associations registered under this Act for the games or sports recognised for participation in the Olympic Games, Asian Games or Commonwealth Games, and for the purposes of representing the State of Rajasthan in the National Games or any other events conducted by the Indian Olympic Association.
 (2) District Olympic Associations shall affiliate the District Level Sports Associations registered under this Act.\
@@ -90,6 +116,9 @@ REGISTRATION AND CONSTITUTION
 (1) and sub-section (2) within thirty days of the application made by such an Association.
 CHAPTER – III
 ELECTIONS
+
+## Provision 13
+
 13. Elections.- (1) Election of the Executive Body of a State Level Sports Association shall be held in the presence of an Observer of the Rajasthan State Sports Council. Election of the Executive Body of a District Level Sports Association shall be held in the presence of Observer of its State Level Sports Association and Observer of the District Sports Council.
 (2) On conclusion of the election of the Executive Body of a Sports Association, the election officer shall issue a certificate, duly countersigned by the Observer(s) giving the names and addresses of the elected members. On issuance of such certificate the elected Executive Body shall take charge of the Sports Association. The election officer shall send the copies of such certificate to the Registrar and the Rajasthan State Sports Council.
 
@@ -109,6 +138,9 @@ ELECTIONS
 (4) Anyone contesting an election must possess the qualifications prescribed in Schedule „C‟ of this Act on the date of notification of the elections.
 CHAPTER – IV
 SETTLEMENT OF DISPUTES
+
+## Provision 16
+
 16. Conciliation and Arbitration.- (1) If any dispute arises touching the constitution, management activity, election or claim to affiliation of any Sports Association, the same shall be resolved through conciliation and arbitration.
 (2) The Arbitration and Conciliation Act, 1996 (Central Act No. 26 of 1996), as amended from time to time, shall apply to the conciliation and arbitration proceedings referred under sub-section (1).
 CHAPTER – V
@@ -117,14 +149,29 @@ ACCOUNTS, AUDIT AND INSPECTION
 ## Provision 17
 
 17. Accounts. – Every Sports Association shall keep its accounts up to date.
+
+## Provision 18
+
 18. Audit. - Every State Level Sports Association shall get its accounts audited by a Chartered Accountant and shall make appropriate arrangement for auditing of accounts of its affiliated District Level Sports Associations.
+
+## Provision 19
+
 19. Returns. - The statement of the audited accounts shall be sent within six months of the closing of the financial year by the Primary Sports Body to its District Level Sports Association by the District Level Sports Association to its State Level Sports Association; and by the State Level Sports Association to the Rajasthan State Sports Council.
+
+## Provision 20
+
 20. Power to call for Records and Inspection.- (1) The Registrar or the Rajasthan State Sports Council may call for any record of a Sports Association required for an enquiry under this Act.
 (2) The State Level Sports Association may call for any record of an affiliated District Level Sports Association required for an enquiry under this Act.
 CHAPTER – VI
 DISAFFILIATION, INQUIRY AND DISQUALIFICATION
+
+## Provision 21
+
 21. Disaffiliation.- (1) A State Level Sports Association may after giving due hearing, disaffiliate any District Level Sports Association which has not fulfilled any of the obligations laid down in the Chapter VIII of this Act for two years in succession and inform the Registrar, who may take appropriate action under section 24.
 (2) The Rajasthan State Sports Council may after giving due hearing, disaffiliate any State Level Sports Association which has not fulfilled any of the obligations laid down in the Chapter VIII of this Act for two years in succession and inform the Registrar, who may take appropriate action under section 24.
+
+## Provision 22
+
 22. Grounds for Disqualification. - (1) A Sports Association shall be liable to action on any of the following grounds: -
 (a) if the Sports Association fails to maintain accounts and submit the same under section 19 or fails to produce the same when called for inspection;
 (b) if the Sports Association fails to hold elections in accordance with its bye-laws, or, as the case may be, when enjoined by the provisions of Chapter VII;
@@ -135,11 +182,17 @@ DISAFFILIATION, INQUIRY AND DISQUALIFICATION
 (a) does not follow the directions of the State Level Sports Association in the matter of conducting tournaments and flouts its Regulations;
 (b) does not pay the affiliation fee;
 (c) otherwise violates the provisions of its own registered bye-laws.
+
+## Provision 23
+
 23. Inquiry.- (1) The Registrar may,-
 (a) on the request of a State Level Sports Association, or
 (b) on the request of not less than one tenth of the total members of a Sports Association, or
 (c) on his own motion, hold an enquiry, either himself or by a person duly authorised by him.
 (2) The Registrar or the person authorised by him shall, for the purpose of any inquiry, have all the powers to inspect records, direct production and take copy of any document of the concerned Sports Association for the purpose of the enquiry.
+
+## Provision 24
+
 24. Disqualification. - (1) After holding an inquiry the Registrar, after giving an opportunity of being heard to the affected Sports Association, may -
 (a) appoint an Adhoc Executive Committee and cause to hold fresh elections of the Executive Body within three months;
 (b) in the case of misappropriation of funds, take action in accordance with law.
@@ -154,6 +207,9 @@ DISAFFILIATION, INQUIRY AND DISQUALIFICATION
 (5) The Registrar may, for the reasons recorded in writing, compound any offence punishable under this section. On composition of any offence under this section, no proceedings shall be taken or continued in respect of such offence.
 CHAPTER VII
 TRANSITION
+
+## Provision 26
+
 26. Recognition.- (1) Notwithstanding anything contained in this Act, an Association undertaking games or sports activities at State or District level and is already registered under The Rajasthan Societies Registration Act, 1958 (Act No. 28 of 1958) shall be entitled, to opt to be registered and recognised under this Act, and to receive a certificate thereof on application to the Registrar, and within thirty days from the date of commencement of this Act shall amend its bye-laws to bring it in conformity with the provisions of this Act to the satisfaction of the Registrar, and submit all the documents specified in Schedule „A‟ of this Act.
 (2) If no such application is made within thirty days of the commencement of this Act or if the bye-laws of the Sports Association covered under sub-section (1) are not brought in conformity with the provisions of this Act at the expiry of thirty days from the commencement of this Act, the Executive Body of the Sports Association shall be superseded by the Registrar and an Adhoc Executive Committee shall be appointed to manage the affairs of the Sports Association. Such an Adhoc Executive Committee shall call an Extraordinary General Meeting and get amended bye-laws approved within thirty days of taking charge, apply for registration under the provisions of this Act and then proceed to conduct fresh elections.
 (3) After the amendment in bye-laws, fresh elections shall be held within thirty days of such amendment in the cases where-
@@ -172,12 +228,21 @@ Provided that the voting collegiums and eligibility of elected persons for conte
 (3) On cessation of registration of an Association under sub-section (1), the property of the association shall, subject to the bye-laws of the association, continue to vest in such persons or body of persons in whom the property vested immediately prior to the commencement of this Act.
 CHAPTER VIII
 RIGHTS AND OBLIGATIONS OF SPORTS ASSOCIATIONS
+
+## Provision 28
+
 28. Right to participate. - Every Sports Association shall have the right to participate in the sports activities conducted by the Sports Association to which it is affiliated, subject to the provisions in the bye-laws and Regulations of the affiliating Sports Association.
+
+## Provision 29
+
 29. Obligations of the State Level Sports Associations. - Every State Level Sports Association other than Rajasthan Olympic Association shall-
 (1) conduct at least one Inter-District State Championship, for the Seniors and Juniors every year;
 (2) send its players and teams to participate at the National Level;
 (3) arrange to provide round the year training and coaching facilities for the players either by itself or in association with Rajasthan State Sports Council;
 (4) arrange to give such prizes, scholarships, medals and other such facilities as would encourage the sportspersons.
+
+## Provision 30
+
 30. Obligations of the District Level Sports Associations. - Every District Level Sports Association other than a District Level Olympic Association shall-
 (1) conduct at least one District Level Championship each for the Seniors and Juniors every year;
 (2) send its players and teams to participate at the State Level;
@@ -185,18 +250,36 @@ RIGHTS AND OBLIGATIONS OF SPORTS ASSOCIATIONS
 (4) arrange to give such prizes, scholarships, medals and other such facilities as would encourage the sportspersons.
 CHAPTER IX
 MISCELLANEOUS
+
+## Provision 31
+
 31. Power to make rules. - (1) The State Government may, by notification in the Official Gazette, make rules for carrying into effect the provisions of this Act.
 (2) All rules made under this Act shall be laid, as soon as may be, after they are so made, before the House of the State Legislature, while it is in session, for a period not less than fourteen days which may be comprised in one session or in two successive sessions and, if before the expiry of the session in which they are so laid or of the session immediately following, the House of the State Legislature makes any modification in any of such rules or resolves that any such rule should not be made, such rules shall, thereafter, have effect only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done thereunder.
+
+## Provision 32
+
 32. Removal of difficulties.- If any difficulty arises in giving effect to the provisions of this Act, the State Government may, by general or special order published in the Official Gazette, give such directions as are not inconsistent with the provisions of this Act and may appear to be necessary or expedient for the purpose of removing such difficulty:
 Provided that the powers conferred under this section shall not be exercised after the lapse of three years from the date of enforcement of this Act.
+
+## Provision 33
+
 33. Protection of acts done under the Act.- No suit, prosecution or other legal proceeding shall lie against the State Government or any authority or officer or servant of the State Government for any act done or purported to be done, or for any action taken in carrying out the provisions of this Act or the rules made thereunder.
+
+## Provision 34
+
 34. Amendment in Schedule 'A', 'B' and 'D'.- The following procedure shall govern any addition or alteration to and deletion from the list provided under Schedule 'A', Schedule 'B' and Schedule 'D':-
 (1) the Rajasthan State Sports Council may send a written advice to the Registrar after passing a Special Resolution;
 (2) upon receiving the written advice, the Registrar shall publish a notice of the proposed addition, alteration or deletion;
 (3) upon expiry of thirty days from the publication of such notice, the proposed amendment shall be considered by the State Government, and if the State Government thinks it fit, it may, by notification in the Official Gazette, amend the concerned Schedule:
 Provided that all notifications issued under this sub-section shall be laid, as soon as may be after they are so issued, before the House of the State Legislature.
+
+## Provision 35
+
 35. Appeal. - (1) Any Sports Association or person aggrieved by an order made by the Registrar under the provisions of this Act may appeal against the order to the Secretary to the Government, Department of Youth Affairs and Sports within thirty days of such an order being made.
 (2) The decision of the Secretary to the Government, Department of Youth Affairs and Sports made in such an appeal shall be final and a revision against his order may lie with the High Court within thirty days of such an order.
+
+## Provision 36
+
 36. Savings.- All lawful actions taken or purported to have been taken by a Sports Association under the Rajasthan Societies Registration Act, 1958 (Act No. 28 of 1958) prior to the commencement of this Act, shall be deemed to have been taken by virtue of its being registered as a Sports Association under this Act.
 
 ## Provision 37
@@ -274,8 +357,4 @@ SCHEDULE 'D' (See sec. 34) Mandatory Record to be maintained by a Sports Associa
 3. Minute Book of the meetings of the General Body.
 4. Register of Accounts.
 5. Record of activities, events and achievements.
-
-**Citation candidates**
-
-- [[Statutes/rajasthan/1958-rajasthan-the-rajasthan-societies-registration-act-0c8b9fe017-a0bbefa1d593]]
 

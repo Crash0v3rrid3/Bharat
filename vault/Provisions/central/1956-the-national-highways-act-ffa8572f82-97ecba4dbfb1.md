@@ -52,10 +52,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 Explanation.—For the purposes of this sub-section, “legal practitioner” has the same meaning as in clause (i) of sub-section (1) of section 2 of the Advocates Act, 1961 (25 of 1.961).
 (3) Any order made by the competent authority under sub-section (2) shall be final.
 
-**Citation candidates**
-
-- [[Statutes/central/1961-the-advocates-act-d2f9f78ce9-d7ce558f6afb]]
-
 ## Provision 3D
 
 3D. Declaration of acquisition.—(1) Where no objection under sub-section (1) of section 3C has been made to the competent authority within the period specified therein or where the competent authority has disallowed the objection under sub-section (2) of that section, the competent authority shall, as soon as may be, submit a report accordingly to the Central Government and on receipt of such report, the Central Government shall declare, by notification in the Official Gazette, that the land should be acquired for the purpose or purposes mentioned in sub-section (1) of section 3A.

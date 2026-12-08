@@ -53,7 +53,7 @@ ESTABLISHMENT OF LIFE INSURANCE CORPORATION OF INDIA
 
 **Citation candidates**
 
-- [[Statutes/central/2013-the-companies-act-1c519c04a0-b785eac3fec6]]
+- [[Provisions/additional/act/central/ffc64f2e45164deb-e59165fdaf10#Provision 130]]
 
 ## Provision 3
 
@@ -93,6 +93,10 @@ Provided further that any act or proceeding of the collective body of members co
 Explanation.—For the purposes of this sub-section, —
 (a) notwithstanding anything contained in clause (7) of section 2, the expression “member” shall mean a member appointed to the Corporation constituted under section as it stood before the coming into force of section 130 of the Finance Act, 2021;
 (b) “appointed date” means the date on which the provisions of section 130 of the Finance Act, 2021 shall come into force.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/ffc64f2e45164deb-e59165fdaf10#Provision 130]]
 
 ## Provision 4A
 
@@ -205,6 +209,10 @@ Provided that and subject to any regulation made by the Securities and Exchange 
 Explanation. —Words and expressions used in this sub-section but not defined either in this Act or in the Insurance Act or in the Companies Act shall have the meanings respectively assigned to them in regulations made by the Securities and Exchange Board regarding issue of capital and disclosure requirements, to the extent not repugnant with the provisions of this Act.
 (10) The Corporation may issue other securities, including bonds, debentures, notes, commercial paper and other debt instruments, for the purpose of raising funds to meet its business requirements.
 
+**Citation candidates**
+
+- [[Provisions/additional/act/central/ffc64f2e45164deb-e59165fdaf10#Provision 131]]
+
 ## Provision 5A
 
 5A. Transferability of shares.—(1) Save as otherwise provided in sub-sections (2) and (3), the shares of the Corporation shall be freely transferable:
@@ -227,11 +235,6 @@ Explanation.—For the purposes of this section,—
 Provided that nothing in this section shall apply to a depository in respect of shares held by it as a registered owner on behalf of the beneficial owners.
 Explanation.—For the purposes of this section and section 5C, the expressions “beneficial owner”, “depository” and “registered owner” shall have the meanings respectively assigned to them in clauses (a),
 (e) and (j) of sub-section (1) of section 2 of the Depositories Act, 1996 (22 of 1996).
-
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 11]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
 
 ## Provision 5C
 
@@ -506,6 +509,13 @@ Provided that the Board may, in relation to any of the funds of the Corporation 
 (a) a participating policyholders fund, to which all receipts from participating policyholders shall be credited and from which all payments to such policyholders shall be made; and
 (b) a non-participating policyholders fund, to which all receipts from non-participating policyholders shall be credited and from which all payments to such policyholders shall be made:
 Provided that the members, by resolution in a general meeting, may exempt maintenance of such funds for one financial year at a time up to two financial years.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/ffc64f2e45164deb-e59165fdaf10#Provision 136]]
+
+## Provision 24A
+
 24A. Books of account, etc.---(1) The Corporation shall prepare and keep at its central office books of account and other relevant books and records and financial statement for every financial year which give a true and fair view of the state of its affairs, including that of its zonal offices, and which explain the transactions effected both at the central office and at its zonal offices.
 (2) The Corporation shall prepare and keep at each zonal office of the Corporation, books of account and other relevant books and records and financial statement for every financial year which give a true and fair view of the state of affairs of every divisional office established in the zone corresponding to such zonal office and which explain the transactions effected thereat.
 (3) The Corporation shall prepare and keep at each divisional office of the Corporation, books of account and other relevant books and records and financial statement for every financial year which give a true and fair view of the state of affairs of every branch established under such divisional office and which explain the transactions effected thereat.
@@ -562,10 +572,6 @@ Provided further that where the policy referred to in clause (e) is made availab
 Explanation.—For the purposes of this sub-section, the expression “internal financial controls” means the policies and procedures adopted for ensuring the orderly and efficient conduct of the Corporation’s business, including adherence to its policies, safeguarding of its assets, prevention and detection of errors, accuracy and completeness of accounting records, and timely preparation of reliable financial information.
 (3) The Board’s report and any annexures thereto under sub-section (1) shall be signed on behalf of the Board by two whole-time directors and one director other than a whole-time director.
 
-**Citation candidates**
-
-- [[Provisions/central/2003-the-central-vigilance-commission-act-6bfa575bab-842bc2244739#Provision 8]]
-
 ## Provision 24D
 
 24D. Penalties.—If the Chief Executive or the Managing Director in charge of finance or the head of the finance function of the Corporation or any other person of the Corporation charged by the Board with the duty of complying with the provisions of section 24A or section 24B or section 24C contravenes any of the said provisions, such Chief Executive or Managing Director or head of finance function or other person shall, for each section whose provisions have been contravened, be liable to pay penalty of a sum which shall not be less than fifty thousand rupees but which may extend to five lakh rupees.
@@ -596,7 +602,7 @@ Explanation.—For the purposes of this section, the word “firm” shall inclu
 
 **Citation candidates**
 
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 3]]
+- [[Provisions/additional/act/central/ffc64f2e45164deb-e59165fdaf10#Provision 137]]
 
 ## Provision 25A
 
@@ -786,10 +792,6 @@ Provided that nothing contained in this clause shall apply on and from the date 
 (f) any scheme in existence on the appointed day or any scheme framed after the appointed day with the approval of the Central Government whereby, in consideration of certain compulsory deductions made by Government from the salaries of its employees as part of the conditions of service, the payment of money is assured by Government on the death of the employee concerned or on the happening of any contingency dependent on his life.
 (g) any Family Pension Scheme Framed under the Coal Mines Provident Fund, Family Pension and Bonus Schemes Act, 1948 (46 of 1948), or the Employees Provident Funds and Family Pension Fund Act, 1952 (19 of 1952), for the purpose of providing family pension and life assurance benefits to the employees covered by the said Scheme.
 
-**Citation candidates**
-
-- [[Provisions/central/1938-the-insurance-act-ca539904d2-8d5aa3f36104#Provision 2E]]
-
 ## Provision 45
 
 45. Special provisions regarding transfer of controlled business of certain composite insurer.—Notwithstanding anything contained in clause (c) of section 44, the Central Government may, by notification in the Official Gazette, direct that on and with effect from such date as may be specified in the notification the assets and liabilities appertaining to the controlled business of a composite insurer in respect of the management of whose affairs an Administrator has been appointed under section 52A of the Insurance Act shall be transferred to the vested in the Corporation, and on the issue of such a notification the provisions of this Act shall, so far as may be, apply in relation to such insurer and to the transfer and vesting of the assets and liabilities of his controlled business in the Corporation as they apply in relation to all other insurers and to the transfer and vesting of assets and liabilities of their controlled business in the Corporation, subject to the modification that references in this Act to the appointed day shall be construed as references to the day specified in the notification.
@@ -867,6 +869,10 @@ Explanation.—For the purposes of this sub-section, the reference to “Board�
 (s) the form and manner in which the books and records referred to in section 24A may be kept;
 (2A) Any reference in the regulations as in force immediately before the coming into force of section 132 of the Finance Act, 2021 to “Investment Committee” shall be construed as a reference to the Investment Committee of the Board referred to in section 19A.
 (3) Every regulation made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the regulation or both Houses agree that the regulation should not be made, the regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that regulation.
+
+**Citation candidates**
+
+- [[Provisions/additional/act/central/ffc64f2e45164deb-e59165fdaf10#Provision 132]]
 
 ## Provision 50
 

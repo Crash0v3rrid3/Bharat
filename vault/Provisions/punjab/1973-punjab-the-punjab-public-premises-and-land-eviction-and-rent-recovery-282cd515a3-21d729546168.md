@@ -34,10 +34,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (g) "rent" in relation to any public premises, means the consideration payable periodically for the authorised occupation of the premises and includes— ( ) any charge for electricity, water or any other services in connec-tion with the occupation of the premises,
 (ii) any tax (by whatever name called) payable in respect of the premises, where such charge or tax is payable by the State Government or the corporate authority.
 
-**Citation candidates**
-
-- [[Provisions/central/1897-the-general-clauses-act-f875099d27-654ea7038940#Provision 3]]
-
 ## Provision 3
 
 3. Unautho- rised occu- pation of public pre- mises.—For the purposes of this Act, a person shall be deemed to be in unauthorised occupation of any public premises—

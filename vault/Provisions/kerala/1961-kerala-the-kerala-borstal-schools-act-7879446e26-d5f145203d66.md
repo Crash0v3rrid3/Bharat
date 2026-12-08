@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (2) For every borStal school a Visiting committee shall he appoin-ted by the Government. . Application of (be I’m»): Am and the Pmanm Arte—Subject to any alterations, adaptations and exceptions made by this Act and the rules made under it, the Prisons Act, 1894 (Central Act 9 of 1894) and the Prtsoners Act, 1900 (Central Act of 1900) and the rules made there-under, or: as the case may be, the Travancore-Cochin Prisons Act. 1950 (Act XVIII of 1950) and the Travanrmc-Cochm Prisoners Act, 1950 (Act XVII of 1950) and the rules made thereunder, shall apply in the case of every borstal school established under this Act as if it were a prison and the inmates prisoners.
 PART II Comtrrmt T Bonsr/u. SCHOOLS
 
-**Citation candidates**
-
-- [[Provisions/central/1958-the-probation-of-offenders-act-be5525add9-bd26e700fd2e#Provision 13]]
-
 ## Provision 5
 
 5. Pawn ofcaurl to pat: order q‘delertlzou m bouts! rcltonl.——(l) Where it appears to a court that an adolescent ofi‘endu should, by reason of his criminal habits on tendencies, or association with persons of bad charactet, be subject to detention for such term and under such instruc-tion and discipline as appears most conducive to his reformation and the prevention of crxme it shall be lawful for the court, in lieu of passing a sentence ofImprisonment, to pass an order of detention in a horstal school for a term which shall not be less than two years and shall not exceed seven years, but in no Case extending beyond the date on Which the adolescent offender will, in the opinion of the court, attain the age of twenty~three ycms '
@@ -86,17 +82,6 @@ PART IV CONTROL AND NIAhAGEMENT or BORSTAL Sex-toms
 (d) to consxdcr cases of release on ltccnce under sub-sectton (l) of semen l, and cases 01 release on parole unde: sub-section (l) of semen l7I placed before them by the Supenntendcnt,
 (e) to COHSlch such aeuon as may be necessary In tegard to the Inmate: whose term of detention ts about to cxpue, and (t‘) to constdcr and tepmt to the Government Cases of mmatcs who are fit to be dtschargcd under scctmn 27‘ ‘ (5) Subject to such rules a: may be made by the Government m that behalf, every membct of the vtsmng commtttce:ha'l be enmled to call for mformatton from the Supcnntendent, to cxamme the records of the school and to take such other acuon as he deems necessary {or the due discharge of hts duhs,
 
-## Provision 27
-
-27. Clam/nutter: gunman—(l) The mntaICS of a bolstal school shall be dxvtded by the Supermtendent accoxdmg to hell mdustry and good conduct Into three grades, namely.—
-(1) the urdmaty grade.
-(u) the star grade.
-(m) special star w-ade. 725
-(2) The privrlcgcs of each grade shall be 111th than those of the grade preceding, if any.
-(3) Every inmate shall, on reception m a horstal school, be placed‘ in the ordinary grade.
-(4) The Superintendent may promote or reduce any Inmate from one grade to anather m accordance With the proviuon: of sub—section (5), the rules made under this Act and the general instrucnons ofvmtmg
-(5) Promotions and reductions shall be regulated by close personal observation of the inmates and shall depend spcmally on their general behavroul amenabxhty to rlisc1p1ine and atlentmn to inatructions, both literacy and industrialt
-
 ## Provision 25
 
 25. Punxrhmmlfitr aenm.——(l) The punishments which may be inflicted on an inmate ofa borstal school for offences specified in the Prisons Act, 1894 (Central Act 9 of 189:) or the Travancore-Coehln Prisons Act, 1950 (Act XVIII of 1930), as the case may be, and the rules made thereunder, shall he in the following forms and no other:— (|) formal warning,
@@ -112,8 +97,6 @@ PART VI
 ## Provision 26
 
 26. Mmtmum age-11ml! Qfadalaunls m am: to which Ill: CAzIdmt,1th have not ban extended—In areas in which the provmons of the Madras Children Aer, 1920 (Act IV of 1920), or the Cochin Clnldren Act. XXXVI of 1111 or the Travancore Children Act, 1120 (Act XXXII of 1120), are not in force, the figures "16” appearing in section 2 (l) of this Act shallpe read as “15”. 726
-27. Pawn (3/Government to dot/mtg z:zmala.t.-The Government may at any time order the discharge of an inmate of any borstal school either absolutely or Subject to such conditions as they may think fit.
-28. Removal ofdtrqwzhftmlzou allarltmg Iv conviction:for affiznczr.~'l”he convrctton of an adolescent offender shall not be regarded as a convuc-tion for the purposes ofany dbquallficflflon attachtng to a ootwtetton for any offence.
 
 **Citation candidates**
 

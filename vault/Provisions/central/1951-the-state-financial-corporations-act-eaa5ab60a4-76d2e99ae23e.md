@@ -58,13 +58,6 @@ Explanation 2. —If any doubt arises as to whether a concern is an industrial c
 CHAPTER II
 INCORPORATION OF STATE FINANCIAL CORPORATIONS, THEIR CAPITAL AND MANAGEMENT
 
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 2]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
-- [[Provisions/central/1989-the-small-industries-development-bank-of-india-act-48c5cce734-4722760227e6#Provision 3]]
-
 ## Provision 3
 
 3. Establishment of State Financial Corporations.—(1) The State Government may, by notification in the Official Gazette, establish a Financial Corporation for the State under such name as may be specified in the notification.
@@ -98,10 +91,6 @@ Provided that the number of shares which may be allocated to parties referred to
 Provided further that no increase in the issued equity capital shall be made in such a manner that the parties referred to in clause (a) or clause (b) or clause (c) hold in aggregate, at any time less than fifty-one per cent. of the issued equity capital of the Financial Corporation.
 (4) Subject to the other provisions contained in this section, the allocation of shares among the parties referred to in clauses (c) and (d) of sub-section (3) and the allotment of such shares shall be made by the Financial Corporation in such manner as may be prescribed.
 (5) If any shares allocated to any of the parties referred to in clauses (c) and (d) of sub-section (3) remain unsubscribed, they shall be subscribed for equally by the State Government and the Small Industries Bank.
-
-**Citation candidates**
-
-- [[Provisions/central/1956-the-life-insurance-corporation-act-d02ef9f236-6ecabf830b16#Provision 3]]
 
 ## Provision 4A
 
@@ -188,11 +177,6 @@ Provided that nothing in this sub-section shall apply to a depository in respect
 Explanation.—For the purposes of sub-sections (6), (9) and this sub-section, the expressions “beneficial owner”, “depository” and “registered owner” shall have the meanings respectively assigned to them in clauses (a), (e) and (j) of sub-section (1) of section 2 of the Depositories Act, 1996 (22 of 1996).
 (11) Notwithstanding anything contained in the Indian Trusts Act, 1882 (2 of 1882), the shares of the Financial Corporation shall be deemed to be included among the securities enumerated in section 20 of that Act.
 
-**Citation candidates**
-
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 11]]
-- [[Provisions/central/1996-the-depositories-act-8ea4eaba51-1d9be4ad4878#Provision 2]]
-
 ## Provision 7
 
 7. Additional capital of Financial Corporation and its borrowing powers.—(1) The Financial Corporation may issue and sell bonds and debentures for the purpose of increasing its working capital.
@@ -207,6 +191,10 @@ Provided that the amount borrowed by the Financial Corporation under clause (b) 
 (5) The Financial Corporation may, for the purpose of carrying out its functions under this Act, borrow money from the State Government, any financial institution, scheduled bank, insurance company or any other person approved by the Board on such terms and conditions as may be agreed upon.
 (6) The total amount of bonds and debentures issued and outstanding, the amounts borrowed by the Financial Corporation under clause (b) of sub-section (4) and sub-section (5) and of the contingent liabilities of the Financial Corporation in the form of guarantees given by it or underwriting agreements entered into by it, shall not exceed ten times the amount of the paid-up share capital and reserve fund of the Financial Corporation:
 Provided that the Financial Corporation may, with the prior approval of the Small Industries Bank, exceed the aforesaid limit up to thirty time the amount of the paid-up share capital and reserve fund of the Financial Corporation.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/central/1680fc9521470689-0b8f7c063d89]]
 
 ## Provision 8
 
@@ -586,12 +574,6 @@ MISCELLANEOUS
 Explanation.—For the purposes of this sub-section, the expression “credit information” shall have the same meaning as in clause (c) of section 45A of the Reserve Bank of India Act, 1934 (2 of 1934), subject to the modification that the banking company referred to therein shall mean a bank referred to in clause (b) of this sub-section.
 (3) Every director, auditor, officer or other employee of the Financial Corporation shall, before entering upon his duties, make a declaration of fidelity and secrecy in the form set out in the Schedule.
 (4) Nothing contained in this section shall apply to the credit information disclosed under the Credit Information Companies (Regulation) Act, 2005 (30 of 2005).
-
-**Citation candidates**
-
-- [[Provisions/central/1934-the-reserve-bank-of-india-act-3ec139ebe8-05f8a224753a#Provision 45A]]
-- [[Provisions/central/1970-the-banking-companies-acquisition-and-transfer-of-undertakings-act-121050ec94-358365d03519#Provision 3]]
-- [[Provisions/central/1980-the-banking-companies-acquisition-and-transfer-of-undertakings-act-8a26ea483f-cd952b9a2b9d#Provision 3]]
 
 ## Provision 41
 

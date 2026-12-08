@@ -25,10 +25,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (c) when such an offender is found in the territory of a State other than the State referred to in clause (a) or clause (b).
 (5) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.
 
-**Citation candidates**
-
-- [[Provisions/central/1976-the-territorial-waters-continental-shelf-exclusive-economic-zone-and-o-6617275e2e-1b46135f7f0f#Provision 2]]
-
 ## Provision 2
 
 2. Definitions.—In this Act, unless the context otherwise requires,—
@@ -80,10 +76,6 @@ Provided that when a person is taken into custody under this sub-section, it sha
 4. Conferment of powers of investigation.—(1) Notwithstanding anything contained in the Code, for the purpose of this Act, the Central Government may, by notification in the Official Gazette, confer on any gazetted officer of the Coast Guard or any other gazetted officer of the Central Government powers of arrest, investigation and prosecution exercisable by a police officer under the Code.
 (2) All officers of police and all officers of Government are hereby required and empowered to assist the officer of the Central Government referred to in sub-section (1), in the execution of provisions of this Act.
 Explanation.—For the purpose of this section, “officer of the Coast Guard” means an officer as defined in clause (q) of section 2 of the Coast Guard Act, 1978 (30 of 1978).
-
-**Citation candidates**
-
-- [[Provisions/central/1978-the-coast-guard-act-ef2493e7d4-ff1a255a8b93#Provision 2]]
 
 ## Provision 5
 

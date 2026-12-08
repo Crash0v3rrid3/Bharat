@@ -11,17 +11,6 @@ Original: [[Statutes/karnataka/1962-karnataka-the-karnataka-ayurvedic-naturopath
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 1
-
-1. Short title, extent and commencement.—(1) This Act may be called the Karnataka Ayurvedic, Naturopathy, Siddha, Unani and Yoga Practitioners’ Registration and Medical Practitioners’ Miscellaneous Provisions Act, 1961.
-(2) It extends to the whole of the State of Karnataka.
-(3) (a) Chapters I and II of this Act shall come into force at once in the whole of the State of Karnataka; and
-(b) Chapter III shall come into force on such date as the State Government may by notification appoint.
-1. Adapted by the Karnataka Adaptations of Laws Order, 1973 w.e.f.
-01. 11.1973.
-2. Substituted by Act 11 of 1992 w.e.f. 24.04.1992.
-3. Chapter III of the Act came into force on 01.02.1973 by notification.
-
 ## Provision 2
 
 2. Definitions.—In Chapters I and II of this Act, unless the context otherwise requires,—
@@ -348,11 +337,10 @@ Explanation.—For the purpose of sub-section (2),-
 (b) shall sign or authenticate a medical or physical fitness certificate required by any law or rule to be signed or authenticated by a duly qualified medical practitioner; or 21
 (c) shall be qualified to give evidence at any inquest or in any court of law as an expert under section 45 of the Indian Evidence Act, 1872, on any matter relating to medicine, surgery or midwifery.
 1. Adapted by the Karnataka Adaptations of Laws Order 1973 w.e.f. 01.11.1973.
+
+## Provision 36
+
 36. Penalty.- Any person who act in contravention of the provisions of section 34 and 35 of this Act, shall on conviction, be punished with fine which may extend to rupees twenty five thousand for the first offence, to a fine of rupees two lakhs fifty thousand and imprisonment of one year for the second offence and a fine of rupees five lakhs and imprisonment for a term not exceeding three years for every subsequent offence after the conviction of such person for such subsequent offence. . Substituted by Act 03 of 2017 w.e.f. 04.01.2017.
-
-**Citation candidates**
-
-- [[Provisions/central/1872-the-indian-evidence-act-1872-repealed-replaced-by-the-bharatiya-sakshy-023b0b3ea7-fdabbf720380#Provision 45]]
 
 ## Provision 36A
 
@@ -669,6 +657,4 @@ SCHEDULE (Particulars as in the body of the Act coverd by Footnote 1 at page.536
 THE KARNATAKA AYURVEDIC, NATUROPATHY, SIDDHA, UNANI AND YOGA
 PRACTITIONERS REGISTRATION AND MEDICAL PRACTITIONERS MISCELLANEOUS PROVISIONS (AMENDMENT) ACT, 2016
 An Act further to amend the Karnataka Ayurvedic, Naturopathy, Siddha, Unani and Yoga Practitioners Registration and Medical Practitioners' Miscellaneous provisions Act, 1961. Whereas it is expedient further to amend the Karnataka Ayurvedic, Naturopathy, Siddha, Unani and Yoga Medical Practitioners Registration and Medical Practitioners Miscellaneous provisions Act, 1961 (Karnataka Act 9 of 1962), for the purposes hereinafter appearing; Be it enacted by the Karnataka State Legislature in the sixty-seventh year of the Republic of India, as follows:-
-1. Short title and commencement.- (1) This Act may be called the Karnataka Ayurvedic, Naturopathy, Siddha, Unani and Yoga Practitioners' Registration and Medical Practitioners Miscellaneous provisions (Amendment) Act, 2016.
-(2) It shall come into force at once.
 

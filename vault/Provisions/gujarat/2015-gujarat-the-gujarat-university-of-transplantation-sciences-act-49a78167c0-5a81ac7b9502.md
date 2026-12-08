@@ -288,10 +288,6 @@ FINANCE, ACCOUNTS AND AN NUAL REPORT
 CHAPTER VfI
 MISCELLANEOUS Acts and 33. No act or proceedings of the Board of Governors or any ings not authority of the University or any Committee or.Council constituted alidated under this Act or by regulations shall be questioned on the ground merely of the existence of any vacancy in or defect of, in the constitution of: such Board of Governors, authority or Committee or Council of the University. rns and 34. The University shall furnish to the State Government, University mation. Grants Commission and other statutory authorities such reports, returns, statements and other information as may be required by them or under any law for the time being in force, from time to time. cers and 35. Every officer, teacher and employee of the University shall be ees to be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code. Ecplanation.-For the purposes of this section, any person, who is appointed by the University for a specified period or a specified work of the University or, who receives any remuneration by way of allowances or fee for any work done from the University Fund, shall be deemed to be an officer or employee of the University while he is performing the duties and functions connected with such appointment or work. V GUJARAT GOVERNMENT GAZETTE, EX. -( - 9-19 . The State Government shall have power to issue directions from Power of time to time as may be required for compliance of the provisions Governme of this Act, the regulations and under any other law for the time give direc being in force and the University shall be bound to comply with such directions~
 
-**Citation candidates**
-
-- [[Provisions/central/1949-the-chartered-accountants-act-04c9f63f63-f985c87d07ff#Provision 2]]
-
 ## Provision 38
 
 38. make.—(I) Subject to the provisions of this Act, the Executive Council shall have, in addition to all other powers vested in it, the power to regulations make regulations to provide for the administration and management of the affairs of the University. The regulations shall be ratified by the Board of Governors.

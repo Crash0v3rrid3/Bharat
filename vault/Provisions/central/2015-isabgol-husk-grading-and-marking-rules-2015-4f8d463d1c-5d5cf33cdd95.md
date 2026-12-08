@@ -28,10 +28,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (f) "Schedule" means a Schedule appended to these rules.
 (2) Words and expressions used in these rules and not defined but defined in the Agricultural Produce (Grading and Marking) Act, 1937 (1 of 1937) and the General Grading and Marking Rules shall have the meanings respectively assigned to them in the said Act and the said rules.
 
-**Citation candidates**
-
-- [[Provisions/central/1937-the-agricultural-produce-grading-and-marking-act-0705278f7b-de6488515d66#Provision 3]]
-
 ## Provision 3
 
 3. Grade designations.—The grade designations to indicate the quality of Isabgol Husk shall be as specified in column 1 of the Table in Schedule II.
@@ -53,10 +49,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (5) Each package shall contain Isabgol Husk of the same type and of the same grade designation.
 (6) Each package shall be properly and securely closed and sealed.
 
-**Citation candidates**
-
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 52]]
-
 ## Provision 7
 
 7. Method of marking.— (1) The grade designation mark shall be securely affixed to or printed on each package in a manner approved by the Agricultural Marketing Adviser or an officer authorised by him in this behalf in accordance with rule 11 of the General Grading and Marking Rules.
@@ -74,10 +66,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (k) any other particulars as may be specified under the Legal Metrology (Packaged Commodities) Rules, 2011 made under sub-section (1), read with clauses (j) and (q) of sub-section (2) of section 52 of the Legal Metrology Act 2009 (1 of 2010), the Food Safety and Standards Act, 2006 (34 of 2006), any other law for the time being in force or instructions issued by the Agricultural Marketing Adviser or an officer authorised by him in this behalf in accordance with the General Grading and Marking Rules.
 (3) The ink used for marking on packages shall not contaminate the Isabgol Husk.
 (4) The authorised packer, may, after obtaining prior approval of the Agricultural Marketing Adviser or an officer authorised by him in this behalf in accordance with rule 11 of the General Grading and Marking Rules, mark his private trade mark or trade brand on the graded packages which do not indicate quality other than that indicated by the grade designation mark affixed to the graded packages in accordance with these rules.
-
-**Citation candidates**
-
-- [[Provisions/central/2010-the-legal-metrology-act-31eedf1181-8f6d53e7bfc9#Provision 52]]
 
 ## Provision 8
 

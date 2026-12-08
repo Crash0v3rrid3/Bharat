@@ -115,6 +115,9 @@ CHAPTER V: INSPECTION OF ANIMAL MARKET
 15. Inspection of animal markets.— (1) The Committee shall cause regular inspections of animal markets in its jurisdiction to be made by authorised officials, as may be required.
 (2) Every such inspection shall be followed by an inspection report, to be scrutinised by the Committee to recommend future action.
 (3) The Committee may remove from the animal market, any animal, if it has reason to believe that the animal is being treated cruelly at an animal market, and the animal so seized shall be kept in the custody of the local SPCA or an animal welfare organisation recognised by the Board.
+
+## Provision 16
+
 16. Action for non-compliance.-- If any animal market fails to comply with these rules, the Committee may recommend to the authority invested by law to licence or register an animal market in a State or Union territory--
 (a) for cancellation of licence or registration of such animal market;
 (b) for imposition of a bar on any person from entering an animal market, if non-compliance is owing to any act or omission by him for such time period as may, for reasons to be recorded in writing, be determined by the Committee.

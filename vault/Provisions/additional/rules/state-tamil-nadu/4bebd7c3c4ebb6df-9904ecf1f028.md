@@ -1,0 +1,148 @@
+---
+kind: "provision_index"
+verification: "unverified_heuristic_boundaries"
+source_id: "in:source:kanoon:a90f30403ffe1fca43e4eab3aef2f3f453ce559187818f6a3f17ef8418bb538f"
+source_text_sha256: "9904ecf1f02844b0e02a99b5a17c062484785f9a63ad9820a038a420da3e4e05"
+---
+
+# THE TAMIL NADU LEGISLATIVE ASSEMBLY MEMBERS AND FORMER MEMBERS (ACCOMMODATION) RULES, 2023
+
+Original: [[Additional Documents/rules/state-tamil-nadu/4bebd7c3c4ebb6df-9904ecf1f028]]
+
+Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
+
+## Provision 1
+
+1.
+Short title and commencement.- (1) These rules may be called the Tamil Nadu Legislative Assembly Members and Former Members (Accommodation) Rules, 2023.
+(2) These rules shall be deemed to have come into force on the 27th day of May 2018.
+2.
+In these rules, unless there is anything repugnant in the subject or context,-
+(1) “Act” means the Tamil Nadu Payment of Salaries Act, 1951 (Tamil Nadu Act XX of 1951);
+(2) “Apartment” means an apartment in the Quarters;
+(3) “Assembly” means the Tamil Nadu Legislative Assembly;
+Under Secretary, Tamil Nadu Legislative Assembly Secretariat authorised by the Secretary to counter-sign the rental charge bills of the Former Members for payment;
+2
+(5) “celebration” means Independence Day or Republic Day celebration held at Chennai;
+(6) “Council” means the erstwhile Tamil Nadu Legislative Council;
+(7) “day” means a period of twenty-four hours beginning at the hour of occupation of accommodation;
+(8) “family” means father, mother, spouse and children of the Member or Former Member;
+(9) “Form” means the Forms appended to these rules;
+(10) “Former Member” means Former Member of the Assembly or Former Member of the Council;
+(11) “Government” means the State Government;
+(12) “Hostel” means the Tamil Nadu Ex-Legislators’ Hostel;
+(13) “Member” means Member of the Assembly;
+(14) “Quarters” means Member’s Residential Apartment Quarters;
+(15) “room” means room in the Hostel; and
+(16) “Secretary” means the Secretary to the Tamil Nadu Legislative Assembly Secretariat;
+- 3. Charge for accommodation. (1) Every Member along with his family shall be entitled to allotment of an apartment on payment of monthly rent as specifi ed in sub-section (3) of section 12 of the Act.
+(2) Rental charges for accommodation in Hostel for Former Members shall be Rs 300/- (Rupees three hundred only) per day:
+Provided that the Former Members shall be entitled to accommodation in Hostel only upto fi ve days in a calendar month either continuously or in spells and they shall be permitted to stay in the Hostel either with his or her spouse or with an attendant:
+3
+Provided further that the Former Members who attend the celebrations shall be provided free accommodation in the Hostel on the day of the celebrations and one day before and one day after the celebrations on fi rst come and fi rst served basis and in case of non-availability of accommodation in the Hostel, they shall be paid at the rate prescribed above or the actual rent paid by them for private accommodation, whichever is less.
+
+## Provision 4
+
+4.
+Mode of recovery of Rental Charges.- The rent payable by the Members and the Former Members shall be deducted from their salary and pension respectively and credited to Government account.
+
+## Provision 5
+
+5.
+Claim of Rental Charges by Former Members.- (1) Every Former Member who attended the celebration and was not accommodated due to non-availability of room shall prefer a claim in Form-I appended to these Rules within two months to the offi ce of the Secretary.
+(2) All claims for rental charges preferred by Former Members after the expiry of two months from the date of it becoming due shall be regarded as time-barred and such claims shall be rejected summarily.
+competent to make the payment of rental charges to the Former Members.
+(4) On receipt of the claim from a Former Member under sub-rule (1), a bill for payment for such claim shall be prepared in Form-ll appended to these Rules, scrutinized and passed for payment by the Secretary or the Authorised Offi cer.
+(5) Rental Charges payable to Former Member will be credited to his bank account in which his monthly pension is credited.
+4
+(6) In the event of the death of a Former Member after claiming the rental charges within the stipulated period, the undisbursed amount of rental charges, if any, shall be credited to the bank account of his legal heir in which family pension is credited, after recovering the dues, if any, to the Legislative Assembly Secretariat or to the Government.
+(7) The Former Member or in the event of the death of a Former Member after claiming the rental charges within the stipulated period, his legal heir, shall furnish an advance receipt in duplicate for the receipt of the payment of rental charges in Form-lll appended to these Rules.
+
+## Provision 6
+
+6.
+Recovery of excess payments or wrong payments or outstanding dues.- In the event of excess payment or wrong payment or outstanding dues, if any, the dues from the Member or the Former Member, shall be deducted from the subsequent payment payable under these Rules. In the case of death of a Member or Former Member, the dues, if any, shall be recovered from the family pension or from his legal heir or recovered under the Tamil Nadu Revenue Recovery Act, 1864 (Tamil Nadu Act II of 1864) as if, it were an arrear of land revenue.
+
+## Provision 7
+
+7.
+Servants of Member.- Servants of the Member shall be allowed to stay in the Quarters subject to restrictions that may be imposed from time to time.
+
+## Provision 8
+
+8.
+Prohibition of public meeting.- No Member or Former Member is entitled to conduct public meeting inside the premises of the Quarters or Hostel.
+
+## Provision 9
+
+9.
+Prohibition of cooking.- No cooking shall be permitted in the Hostel rooms.
+
+## Provision 10
+
+10.
+Responsibility for loss of articles, etc.- A Member or a
+5
+Former Member shall, during his stay, shall be responsible for the loss or damage of articles including furniture, fi xtures provided in the apartment or Hostel room occupied by him.
+
+## Provision 11
+
+11.
+Use of Telephones.- A Member or a Former Member shall be entitled to the use of telephone in the apartment or Hostel room, subject to the condition as may be imposed in this regard, from time to time.
+
+## Provision 12
+
+12.
+Finality of orders.- in these Rules, the decision of the Secretary shall be fi nal.
+6
+APPENDIX
+FORM-I
+(See rule 5 (1))
+claiming the Rental charges
+1.
+Name of Former Member
+(In Block Letters):
+2.
+ID Card No.
+(Issued by the Tamil Nadu Legislative Assembly Secretariat):
+3.
+Legislative Constituency:
+4.
+Period of Membership:
+5.
+Residential Address:
+6.
+Period of stay
+(Specify date and time):
+7.
+Rental Charges paid:
+(Rupees ……………………………………………………….)
+Signature of Former Member
+CERTIFICATE
+Day Celebration held at Chennai and had actually stayed in Private accommodation* and that the above claim is correct to the best of my Knowledge
+Signature of Former Member
+*subject to the condition that accommodation is not available in the Hostel
+7
+FORM-II
+(See rule 5 (4))
+BILL FOR PAYMENT OF RENTAL CHARGES TO THE FORMER MEMBERS
+Month of…………Year………….. Voucher No…………………. Head of Account:___________________________________
+==> picture [398 x 144] intentionally omitted <==
+----- Start of picture text -----
+(Amount in Rupees) Sl. Name Rental Rental Deductions Net Remarks No. of Charges Charges if any amount former claimed admitted* Member Rs. Rs. Rs. (Amount in Rupees) ----- End of picture text -----
+Certified that the amount has not been drawn and paid previously. Passed for payment of Rs................ (R u p e e s … … … … … … … … … … … … … … … … … …………………………only)
+The Secretary
+Tamil Nadu Legislative Assembly Secretariat.
+*subject to the condition that accommodation is not available in the Hostel
+8
+FORM-III
+(See rule 5 (7)
+(Advance Receipt for Payment of Rental Charges)
+Name of Former Member:
+ID Card No.
+(issued by the Tamil Nadu Legislative Assembly Secretariat): Legislative Constituency:
+Receipt No. Dated:
+Received Rs…………./- (Rupees………………………………… …….only) from the Secretary, Tamil Nadu Legislative Assembly Secretariat or the Authorised Officer of the Tamil Nadu Legislative Assembly Secretariat, being the payment of Rental Charges* for participating in the Independence Day/Republic Day celebration held at Chennai on…………………………
+Signature of Former Member or in the death of Former Member, his legal heir
+*subject to the condition that accommodation is not available in the Hostel
+

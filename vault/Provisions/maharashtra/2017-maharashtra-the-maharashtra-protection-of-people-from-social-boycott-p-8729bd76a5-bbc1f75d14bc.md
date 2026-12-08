@@ -29,10 +29,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 (h) “victim” means any individual who has suffered or experienced physical or monetary harm or harm to his property as a result of the commission of social boycott and includes his relatives, legal guardian and legal heirs.
 (2) Words and expressions used but not defined in this Act and defined in “the Indian Penal Code (45 of 1860), the Indian Evidence Act, 1872 (1 of 1872), the Code of Criminal Procedure, 1973 (2 of 1974) or the Protection of Human Rights Act, 1993 (10 of 1994), or as defined in any other law for the time being in force, as the case may be, shall be deemed to have the meanings, respectively, assigned to them in those enactments.
 
-**Citation candidates**
-
-- [[Provisions/central/1994-the-protection-of-human-rights-act-48eb98b469-20f4922e90e1#Provision 2]]
-
 ## Provision 3
 
 3. Social boycott.— Any member or a group of members who commit any of the following act or acts shall be deemed to have imposed social boycott on a member or members of the community,—

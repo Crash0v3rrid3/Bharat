@@ -43,7 +43,3 @@ STATEMENT OF OBJECTS AND REASONS The Government of Tamil Nadu have undertaken a 
 PRINTED AND PUBLISHED BY THE DIRECTOR OF STATIONERY AND PRINTING, CHENNAI
 ON BEHALF OF THE GOVERNMENT OF TAMIL NADU
 
-**Citation candidates**
-
-- [[Provisions/central/2009-the-right-of-children-to-free-and-compulsory-education-act-83c13cd75c-bc1dee364251#Provision 29]]
-

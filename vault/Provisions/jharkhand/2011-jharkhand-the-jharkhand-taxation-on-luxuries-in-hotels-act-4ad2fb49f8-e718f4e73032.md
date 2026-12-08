@@ -46,11 +46,6 @@ Explanation 2 – Where charges are levied otherwise than on daily basis, then t
 (q) ‘Tribunal’ means the Tribunal constituted under section 3 of the Jharkhand Value Added Tax Act, 2005 (Jharkhand Act 05, 2006);
 (r) ‘Year’ means a financial year.
 
-**Citation candidates**
-
-- [[Provisions/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89#Provision 4]]
-- [[Statutes/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89]]
-
 ## Provision 3
 
 3. Levy of Tax. – (1) There shall be levied and paid to the State Government a tax on Hotels by the proprietor (s) on the rent, exceeding Rs. 200 per day or part thereof, for a room or suite of rooms provided with luxuries in a hotel at the rate(s), as specified in the schedule appended to this Act.
@@ -160,16 +155,15 @@ Provided further that no appeal shall be entertained by such authority unless it
 22. Revision – Subject to such rules as may prescribed an order passed on appeal under section 21 may, on application, be revised by the Tribunal:
 Provided that such an application shall be entertained only if made within 90 days from the date of communication of the order sought to be revised:
 Provided further that where the Tribunal is satisfied that the appellant had sufficient reason for not filing the application for revision in time, it may condone the delay.
+
+## Provision 23
+
 23. Power to call for records. - The Commissioner may on his own motion, call for and examine the records of any proceeding where an order has been passed by any authority under this Act, other than that mentioned in section 22, for the purposes of satisfying himself as to the legality or propriety of such order and may after making or causing to be made such inquiry as he may deem necessary revise any order passed by any such authority
 
 ## Provision 24
 
 24. Review – Subject to such rules as may prescribed, any authority appointed order sub-section (2) of Section 4 of Jharkhand Value Added Tax Act, 2005 (Act 05, 2006) or the Tribunal may review any order passed by it.
 Provided that no such review if it has effect of enhancing the tax or penalty or both, shall be made without giving the proprietor a reasonable opportunity of being heard.
-
-**Citation candidates**
-
-- [[Provisions/jharkhand/2006-jharkhand-the-jharkhand-value-added-tax-act-d7393add4d-c3a67364ef89#Provision 4]]
 
 ## Provision 25
 

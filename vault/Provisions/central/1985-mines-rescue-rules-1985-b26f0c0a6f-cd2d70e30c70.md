@@ -11,6 +11,51 @@ Original: [[Statutes/central/1985-mines-rescue-rules-1985-b26f0c0a6f-cd2d70e30c7
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 12
+
+12. Duties and responsibilities of Superintendent.- (1) The Superintendent shall be in overall control of the rescue station and the rescue rooms served by such rescue station.
+(2) The Superintendent shall ensure that all the rescue equipment and apparatus kept at the rescue station, rescue rooms and at the entrance of the below ground mines under his control are-
+(a) maintained in perfect working order;
+(b) inspected by Instructors at specified intervals; and
+(c) tests are conducted and adjustments are made.
+(3) The Superintendent shall ensure that adequate stock of spare parts and supplies are kept for maintaining rescue equipment and apparatus in perfect working order.
+(4) The Superintendent shall countersign the records maintained under sub-rule (1) of rule 13.
+(5) The Superintendent shall ensure that persons selected for initial training and those undergoing refresher training receive the prescribed course of instructions and practices and are issued the credit certificates for the same.
+(6) The Superintendent shall make periodical inspection rescue rooms and the apparatus and equipment under his control.
+(7) In the event of an emergency at a below ground mine, Superintendent shall perform such rescue and recovery work as may be assigned to him by the manager or in his absence by the principal official present at the surface. He shall within three days of completion of the rescue or recovery work send a report thereof to the Regional Inspector or the Chief Inspector.
+(8) The Superintendent shall maintain in a bound paged book a diary and shall record therein the results of each of his inspections and also the action taken by him to rectify the defects observed during inspection.
+(9) The Superintendent shall submit to the Chief Inspector and to the Regional Inspector detailed report on the functioning of the rescue station and rescue rooks under his control in the preceding year on or before the 20thl day of February of the succeeding year with particular reference to:-
+(a) type and number of equipment and apparatus provided and maintained;
+(b) Superintendent, instructors, rescue room Incharge and rescue brigades in position, as on the 31st December;
+(c) Number of rescue trained persons at each below ground mine served by the rescue station and number of such persons given refresher practices and medically examined, with results thereof;
+(d) Particulars of emergencies attended;
+(e) Any other relevant matter.
+13. Duties of Instructors:- (1) Under the direction of Superintendent the Instructor shall-
+(a) impart course of instructions and practices to persons selected for training in rescue and recovery work as well as to rescue trained persons and maintain a record thereof; and
+(b) make inspection, test and adjustment of rescue equipment and apparatus and maintain a record thereof.
+(2) In the event an emergency at a below ground mine, Instructors shall perform such rescue and recovery work as may be assigned to him by the manager or in his absence by the principal official present at the surface.
+(3) Instructor shall not leave the rescue station without prior permission of the Superintendent.
+(4) In the absence of the Superintendent, the Instructor shall be incharge of the rescue station.
+14. Duties and responsibilities of rescue room incharge:- Every rescue room incharge shall-
+(a) display prominently a list of mines served by his rescue room;
+(b) maintain the equipment and apparatus kept at the rescue room in perfect;order;
+(c) maintain a proper record of all rescue equipment and apparatus kept at the rescue room and inspection thereof; and
+(d) not allow any unauthorised person; to enter into, or permit any unauthorised person to take out any apparatus or equipment from the rescue room.
+15. Duties of rescue trained persons posted at rescue station:- The rescue trained person shall-
+(a) obey order of the Superintendent and Instructor and assist them in discharge of their functions;
+(b) attend to messages, telephone calls and wireless and maintain record thereof;
+(c) maintain the rescue station in neat and tidy condition;
+(d) maintain the equipment and apparatus kept at the rescue station in perfect order;
+(e) perform rescue and recovery work in mines; and
+(f) not leave rescue station without obtaining permission from the Superintendent.
+16. Duties of rescue room attendant:- Every rescue room attendant shall-
+(a) not leave the rescue room until relieved by a substitute;
+(b) not allow any unauthorised person to enter in or to take out any apparatus or equipment from the rescue room;
+(c) attend to telephone calls and maintain a record thereof;
+(d) maintain the rescue room in neat and tidy condition; and
+(e) obey orders of the rescue room incharge and assist him in discharge of his functions.
+CHAPTER IV Organisation and equipment in mines
+
 ## Provision 17
 
 17. Telephone Communication – Every mine shall be connected telephonically with the rescue room and rescue station serving the mine. Wherever practicable wireless communication shall also be provided:
@@ -28,6 +73,9 @@ Provided that where there is no telephonic communication system, the Chief Inspe
 (ii) he is certified by the Manager that he has sufficient underground experience for the purpose of rescue work;
 (iii) he is certified by a qualified medical practitioner, as may be designated by the Manager after examination in accordance with Schedule VI, to be free from any organic disease or weakness and to be fit for undertaking rescue work; and
 (iv) he is considered by the Superintendent of Rescue Station, after such examination and interview as he considers necessary, to be suitable for rescue work with breathing apparatus.
+
+## Provision 21
+
 21. Instructions and practices etc.-(1) Every person selected for training in rescue work shall undergo the course of instructions and practices as set out in Part I of Schedule VII until he has passed and has; been certified as efficient by the Superintendent.
 (2) Rescue trained person shall undergo practices and receive instructions as set out in Part II of Schedule VII.
 (3) A record shall be kept at every rescue station of all persons undergoing practices and receiving instructions. Such record shall contain:-

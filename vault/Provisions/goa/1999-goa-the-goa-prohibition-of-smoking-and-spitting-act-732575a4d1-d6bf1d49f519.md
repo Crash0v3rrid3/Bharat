@@ -32,7 +32,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 **Citation candidates**
 
-- [[Provisions/central/1988-the-motor-vehicles-act-47190884d0-9db5b3fd30de#Provision 2]]
 - [[Provisions/goa/1999-goa-the-goa-prohibition-of-smoking-and-spitting-act-732575a4d1-d6bf1d49f519#Provision 3]]
 - [[Provisions/goa/1999-goa-the-goa-prohibition-of-smoking-and-spitting-act-732575a4d1-d6bf1d49f519#Provision 4]]
 
@@ -44,10 +43,6 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 
 4. Power of Government to authorise officers to act under this Act.— (1) The Government may, by notification in the Official Gazette, authorise one or more persons who shall be competent to act under this Act.
 (2) Every person authorised under sub-section (1) shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).
-
-**Citation candidates**
-
-- [[Statutes/central/1860-the-indian-penal-code-1860-repealed-replaced-by-the-bharatiya-nyaya-sa-cb946199dd-45439f4ec079]]
 
 ## Provision 5
 

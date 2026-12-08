@@ -11,10 +11,6 @@ Original: [[Statutes/chhattisgarh/2006-chhattisgarh-the-chhattisgarh-agricultura
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
-## Provision 5
-
-5. Prohibition on Posses sion of heel".—No person shall possess beef of any Agricultural cattle slaughtered in contravention of the pro visions of this Act.
-
 ## Provision 6
 
 6. Prohibition on trans port of Agriculturnl cattle for slaughter.—No person shall sell, or transport or offer to transport or.cause to be transported any Agricul tural cattle from any place within the state to ahy place within the state or outside the State. for the purpose of its slaughter in contravention of the provision of this Act or with the knowle dge that it will be or is likely to be, so slaughtered.
@@ -67,13 +63,9 @@ SCHEDULE Section 2 (b) Agricultural cattle-
 2. Calves of cows and of she buffaloes.
 3. Bulls.
 4. Bullocks.
-5. Male ancl Female buffaloes. -~----- - - -- -- ~------~ it 3Rf1IB ~ ~~ t~'l_fffiR (~ ~ "{§i:11./:-P l~~/09/2010-2012.;' )itffl~~- ~ 2- 22-,.§tll(PI~ Tf51'c/38 fu. if. . ~ 30-5- 2001." ~, ~. fu:wn 13 ~ 2012-'lTJ1if 23, 7<Jcf> 1933 fcrf'tl ~ fclmm cfiT4 fcl-~ ~ ' ~ i:ti04101 ~ 'lf<R, ~ ~.~13~2012 0111f111~ ~~it -::rri:r if oil.TT 611~~11jfll{, ;};. ~. iHlllOl, ~ "flfuq_ 14 (5) ·, (~ ~ ) 0+t1w1~ ~ ~~ ~. ( ~ s 'W\ ) q:;r ~..ra~ '1Ff lf~ if;-~ i:i RITT t), cfil' mu if;- ~..JR n:, f11--'1 f f@a ~ fu;?:n ~ 3l2ffil:-". n:f:m~ i:i, ~ CTcfi ~'4 it Fiii"! 3'.fQf&m "ITT:-:m~ t
-(cfi) "~ <PIT' it ~ ~ i:i ~ ~; ('&) "~~~ 3TT'clcfi'ITT' 'B:m~t 'Q,m:m~~ ~ Jrf~ ~m if;- '&> fsti'- H:P:l tg; cfiT<T <RTTT:fiil ~ ~ cfil' ('fffiffi ~ -zjt, :m~ ~ cfil' ('fffiffi ~ -zjt cfi'RT, ~3TI cfiT ~ i:i &.TT~ 3-lf~ ~; ( ".s-") "~' "B:m~ t o?f1lf:nr~~ fcf,fl;m'tj f < f,:idl if;- 3-llTR ~ ~ cfiT 00, ~ ~ cliil \RUT-~ cfiB if;-~ if;- ft;r):fl fflc@, wrr ~ 3th: ~ ~ cfiT ~ ~. d'lcfiT m&TUT, ~'lfTB, ~u. (fii"! ~~if;-~ if;-~~ cfil' TTW i:f-,i½lq;a, ~ ~ 'fW.rr it t ( ~).. "~" it:m~ t n=r:m~ it zjw;, ~; ~ ~ ~ cflBf <:rr ~ ~ ~ ~ tjj flfa.ifcia ~. f;rm:f ~ -m~;· ~ ~ i:i m'l:R it B sifRT; ( ~) "qWJ" it:m~ t ~. ~ <:rT ~.wt it~ it~~ fflq,1 <:rT ~«1t1fcia ~.'.' {h lflll~ ~, ~ 13 ~ 2012 14 (7)
-3. ~.m~cITT mu 3, mu 13 ~ mu 17 if~"~ fi:ifcti,~I dlf~' ~~-.ft 3Wn um, um l!ftum 'ITT, *~-q-i:~,-~~cfiPTTUT3TT~'~~~- $ ~. . ( 1) 1Ff;m:.lf.p:rq cITT mu 6 cfil f'1l-rlljfll{:ff:~ fcfi'<TT ~; "6 ( 1 )" * ~
-(2) ~ an~cITT 'tlm cfi1-a'l-mu(1) f4l-rlfc1f@a~~ 3-T~:-R:nm "( 2) ~ ~ '>TT ~ ~ ~ if '-l~lfclf'1f~!". ~ ~ cfi '3cl c1) m 't.ffi **~~m*i~fl {~<frnlrl?:!Y~cRIBTt ~ ~3-TT ~ 1):m clr ?:IT~~~~~ nm mfllcfiTU ?:IT 3if'~ ~ "fficfin: ~ f.:lfi:@ ~ ~ &m ~ ~~~zynm'rr.
-(3) "3'1- mu (2) 3TTPIB~Vcfi"R~~,m:~?:!T~cfi1v:mzj *~if~: ~ cfi ~ * ~ o{~ <TI >ffu~ -q-i:...l.,llllli.' ll it-~ &TU ?:IT;::;,~Ill I i.' ll tj'i 3ffim f.Tum clcfi', -;;n '>TT ~ 'ITT, ~ ~ fcfi'<TT ~ "c1"2lT ~ ~ ~ cfi ~:f{ 3TT~ * ~ zyTT ffl." --~ · ~ ~ ~ -"~"Qcfi ~ mu 2 (cn)J ~~-
-1. rf'qT ~ cfi ~-
-2. ~-~ 3W ~ -~. m. 3.
+
+## Provision 4
+
 4. ~-imr, ~-" 5. ~,~13~2012 . ~ 2621:sT. 15/21-3-T/m.~. TT./12.-'ilmr*~~* ~ 348 *~ (3) * 3f:Iml {§'ffifl•I~ ~ -m~. c~ ~"9'fu:a.:rur Cmrt'tR) 2011 3 ~2012) cfil~ ~~*w~~~~~~ t ®'ffift•i~ ~ ~ ~ ~ o2lT,j,i,~WjfH(, -ai. ~- iH4tufl, ~ "frn;lq_ 14 ( 8)
 CHHAT IISGARH ACT (No. 3 of 2012)
 THE CHHATTISGARH AGRICULTURAL CATTLE PRESERVATION (AMENDMENT) ACT, 201l

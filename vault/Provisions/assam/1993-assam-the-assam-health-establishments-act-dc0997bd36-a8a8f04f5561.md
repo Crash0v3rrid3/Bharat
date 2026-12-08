@@ -11,6 +11,25 @@ Original: [[Statutes/assam/1993-assam-the-assam-health-establishments-act-dc0997
 
 Candidate headings and boundaries extracted mechanically; not a complete or authoritative section list.
 
+## Provision 3
+
+3. Director of Health Services~ (DHS) (FW),-~~~'"'ib~ Member! ;~.-A-~.... __,_._ GAZETTE. EXTRAORDI NA-R-Y-. D E C. . Director of M edica Education -- 1"1ember. . Principal-Cum-Chief Superintendent of one of the Medical Colleges of Assam (by rota tion) -- Member. . Two eminent medical profe ssionals to be nominated by the Government - Members. ( ) The first Health Authority shall be cons tituted within six months from the date of this Act cc mes into force, and the names of the members shall be published in the Official Gazette and such Authority shall.('unction fo r a period of three years. (4 ) Term of subsequent Health Authority shall be three years from the date of its first meeting:
+Provided that such subsequent. Health · Authority shall sit within forty-five days from the date of its constitution. ( ) The Government may, by notification, for sufficient reasons to be stated therein from time to time, extend. the term of the Health Authority by · such period not exceeding one year at a time, as may be specified in the notification:
+Provided that the total period of such extension shall not exceed two years. 5: ( ) \fhe first Health Authority shall, as soon as may be after its constitution and not later than six months from the coming into force of this Act, make orders for maintenance of a Register for the health establishment. ( ) The Register referred to in sub-section
+(1) shall contain the names of all the health establishments and shall be published in the Official Gazette.
+(3) The Register shall be maintained in such form as may be prescrjbed. 1182 THF. AS:>.~M GA?ETTE, EXTRAORDINARY, IJEC. 24,1993 Appoinft-R 6. The Government shall apnoint a Registrar staff. and also appoint the staff necessary for carrying out the purposes of this
+
+## Provision 7
+
+7. The qualificatio!1, function, duties, salary Establishm~.- 8. The Health Authority may, m any part of h-:.alth esta- or maintain health establishment for ieception, adm-bllshment. 1. ss.1 on, trea t ment an d c;ire c f p h _ ys · ca 11 y "1 1 persons, pregnant woman and carry-out laboratory proced ure for diagnosis of health and disease at such pla ces as it thinks fit. Applic~ ion 9. (1) Every. applicatk n fo: rtgistraticn in resp-f ti o o r n r e a g n i d s tra- ect o f any h ea l t h. e sta b l" i s h ment and '. 1.C' or t h e grant licl!nce. of a licence, therefor shall h.. made to Health Authority. Tbe applicatkn shall contain such parti culars and shall bt accompanied by such fees as may be prescribed.
+(2) The Heal th Authority, if satisfied that the applicant and the health establishment fulfil condi tions specified under Section 10 shall regi~ter the applicant in respect cf::n.i.t:tl heaid establishment and shall grant him a licence therefor and the regis tration and the licence shall be valid for a period of:-(a ) 5 years in ca$e of nursing home, Hospital, maternity home and R esearch Institute;
+(b) 3 years in case of clinical laboratory, physiotherapy establishment. ( ) The Health Authority shall reject an application if it is satisfied that-
+(a) the applicant or the health establish ment does not fulfil the conditions speci fied under section 1O;_ RDI !. RY DEC..
+(b) the real object of the applicant is to use or allow the health establishment to be used for immoral purposes;
+(c) there is no adequate provisions for main taining hygienic/rnnitr.r~r condition to the detriment of the locality jn which the health establishment is proposed to be established; ( d) in the case of a nursing home other than a maternity home that such nursing home is not or will not be under the charg~ of a medical practitioner re si<ient therein rcund the clock and that the nursing µersons receivl d, admitted and a.ccomffoda'·ed ther:::in is not or will not be unde-=- th · rnper intendence of a nurse n.. sident therein round the clock; or
+(e) in th e case of a m a '.ernity home that such maternity 1· me is not or will not be urdf!r t.he ch.rge cf a medical practiticner resident therein round the clock F.n d that the attenda ce on every woman before at, or after child-birth or on any child born is not or wi not be unde1"' the su perinter.dence o~ a midwife resident there in round the clock.
+(4) W ht re the aiJplic.tion is rejecte d under sub-section (3)the Health Authority shall reC<•rd the reason for such ~~je~tion a,.,d no aryplicc.tfr n shall be rejected unless the applicant has be: n given an o: portunity ol showing cause in support of his application.
+
 ## Provision 10
 
 10. Terms an conditions for r.rant- ing licences.—Every lict;,IlCI':ranted UPder sub-section(2) o f se~. l. l OE- 9..s ' r ia 1 1 b e su h J. ee t t o t' n e c 11 owm. g terms ao cond1t1•ns, ri.arr.dy:-

@@ -42,17 +42,9 @@ Candidate headings and boundaries extracted mechanically; not a complete or auth
 CHAPTER – II
 ESTABLISHMENT AND CONTROL
 
-**Citation candidates**
-
-- [[Provisions/telangana/1968-telangana-the-telangana-excise-act-df00199a04-94dd6e2f6bf1#Provision 3]]
-
 ## Provision 3
 
 3. Appointment of Commissioner. Act 17 of 1968.—The Commissioner of Prohibition and Excise for the State appointed under section 3 of the Telangana Excise Act, 1968 shall, subject to the general or special orders of the Government in this behalf, be, the Chief controlling authority in all matters connected with the administration of this Act.
-
-**Citation candidates**
-
-- [[Provisions/telangana/1968-telangana-the-telangana-excise-act-df00199a04-94dd6e2f6bf1#Provision 3]]
 
 ## Provision 4
 
@@ -61,10 +53,6 @@ ESTABLISHMENT AND CONTROL
 ## Provision 5
 
 5. Officers and staff. Act 17 of 1968.—The officers and staff referred to in section 5 of the Telangana Excise Act, 1968 shall be deemed to be officers and staff appointed also for the purposes of giving effect to this Act and for this purpose it shall be competent for the Government to give such directions and to make such rules as they may deem fit with regard to their powers and functions.
-
-**Citation candidates**
-
-- [[Statutes/telangana/1968-telangana-the-telangana-excise-act-df00199a04-94dd6e2f6bf1]]
 
 ## Provision 6
 
@@ -126,7 +114,6 @@ Provided that the Deputy Commissioner of Prohibition and Excise specially empowe
 **Citation candidates**
 
 - [[Provisions/telangana/1995-telangana-the-telangana-prohibition-act-6d02de17f3-ac230f4d636f#Provision 8]]
-- [[Statutes/telangana/1968-telangana-the-telangana-excise-act-df00199a04-94dd6e2f6bf1]]
 
 ## Provision 13A
 

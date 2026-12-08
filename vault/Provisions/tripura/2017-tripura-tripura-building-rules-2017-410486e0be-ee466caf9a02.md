@@ -183,11 +183,17 @@ Provided that no such sanction is required to be obtained from the Local Bodies 
 (0) first aid and other provisions for dealing with fire,
 (p) such other particulars as may be determined by the Municipality / Nagar Panchayat having jurisdiction.
 (q) A certificate undertaking design for hazard safety in Form B-A;
+
+## Provision 16
+
 16. Preparation of plan and supervision of execution of work.-
 (1) Every person who intends to erect, re-erect or add to or alter any building shall get its plan prepared and structural work designed and supervised by an architect, / structural engineer/licensed building Planner as required under Rule 17. While submitting the plan the architect/ licensed building Planner/ structural engineer should certify to the effect that the site has been personally inspected while planning the building and/or designing the structural members, as well as has taken into account the findings of/or recommendations of stability analysis as well as examined the Soil Tests Reports as and where necessary under this rule.
 (2) In all such cases, the licensed building Planner, structural engineer or geo—technical engineer shall have to be empanelled with the ULB.
 (3) The name and address and license or empanelment number of person so employed and serial number/ registration number in the case of architect shall be stated in the application in respect of such buildings.
 (4) In case of building plans /site plans submitted by central or state government or by organization controlled by Central or State Government, if the plans are prepared and submitted under the signature of Government Engineer or Architect who are employees of the applicant organization, the Rule 16 (1) and 16(3) shall not be applicable.
+
+## Provision 17
+
 17. Engagement of technical personnel. -
 (1) Every person who intends to erect, re-erect, add to or alter any building shall subject to the provisions of the Act and these rules, engage, -
 (a) for all buildings upto 4.5 M. in height, a technical personnel of at least a diploma holder Licensed Building Planner for planning, designing and construction of the building structure and the foundation;
@@ -200,39 +206,77 @@ Provided that no such sanction is required to be obtained from the Local Bodies 
 (5) A Licensed Building Planner shall have -
 (a) at least a diploma in Civil Engineering or Architecture from a recognized university or an equivalent engineering qualification recognized by the Government and shall not have less than 2 years experience in planning, designing and execution of building work including sanitary and plumbing works related to buildings, or
 (b) a degree in Civil Engineering or Architecture from a recognized university or an equivalent Engineering qualification recognized by the Government and shall not have less than 2 years’ experience in planning, designing and execution of building works including sanitary and plumbing works related to buildings.
-18. Time and manner of disposal of application under rule 13. -Within 15(fifteen) working days from the date of receipt of an application with building plan, the ULB may require the applicant -a) to furnish him with any information on matters referred to in these rules which has not already been given in the documents there under; b) to satisfy, him that there are no objections which may lawfully be taken to the approval of the building plans; c) if any requisition made under these rules is not complied with within 1(one) month, the application for approval of the building plans shall be treated as cancelled.
+
+## Provision 19
+
 19. Action to be taken while a building is under construction. -1(one) copy of the sanctioned building plan and copy of the documents mentioned in Part II A 14 (6) shall be kept at the site of the building at all times when building operations are in progress and such plans shall be made available at all such times for the inspection of the ULB or of any officer authorized by it in that behalf.
+
+## Provision 20
+
 20. Sanction of building Plan and permission to execute work.-
 (1) within 30 (thirty) days of the receipt of any application with building plan or of any information or documents which the ULB may reasonably require the applicant to furnish before deciding whether permission shall be granted to execute any work, the competent authority shall, by written order -a) accord sanction, in Form ‘C’, to the building plan conditionally or unconditionally give permission to execute the work, or b) refuse in Form ‘D’ on one or more of the grounds mentioned in section 126 of the Act to accord such sanction, or c) accord sanction but impose conditions for permission to execute the work, or d) accord provisional sanction under the proviso in section 125 of the Act:
 Provided further that in the case of a provisional sanction, the applicant shall furnish a statement to the effect that, if he is unable to produce the license or permission as required, the provisional sanction would be at his own risk and cost and shall not be made final and the Page 2 5 occupancy certificate under Rule 34 of this Rules shall not be issued in respect of the use other than that specified in the Building Plan.
 (2) The Building permit shall not be issued till a duly authenticated copy of a receipt showing payment to the ULB of the Building Permit Fees payable under rule 25 of these rules for the sanction of the buildings is produced before the Mayor/Chairperson of the Local Body.
+
+## Provision 21
+
 21. Power to cancel permission on the ground of material misrepresentation by applicant.-lf, at any time permission to erect any masonry or framed building has been given and the ULB is satisfied that such sanction, was granted in consequence of any material misrepresentation or fraudulent statement contained in the application or in the plans, elevations, sections or specifications submitted therewith in respect of such building the ULB may cancel such permission, and any work done there under shall be deemed to have been done without sanction.
+
+## Provision 22
+
 22. Appeal on refusal of sanction of building plan.-Where permission has been refused, the applicant may make further appeal to the Local Body for re-consideration.
+
+## Provision 23
+
 23. Sanction of plan in case of delays. -If within the period specified in these rules, the Local Body has neither sanctioned nor refused to accord sanction to execute any work, the applicant may represent to the Mayor/Chairperson in writing, in this regard and if the representation is not disposed of within 30(thirty) days from the date of receipt of the representation, such sanction or permission shall be deemed to have been granted and the applicant may proceed to execute the work. 80, however that nothing in the sanction shall be deemed to have permitted the applicant to contravene any of the provisions of this rule or any other rules or regulations applicable to such works.
+
+## Provision 24
+
 24. Duration and expiry of sanction of building plan. -
 (1) A sanction to erect a building accorded under these rules shall be valid for 3(three) years from the date on which it is sanctioned and may be renewed thereafter for a further period of 2(two) years on payment, in the form of cash or bank draft, of such fees as may be determined by the Local Body on the basis of rule 25, and on production of the previously sanctioned plan. A building plan may be revalidated for a further period of 5 years only in case a building has been partly completed and occupancy certificate in terms of rule 34 has been issued as well as on production of the previous sanctioned/revalidated building plan, the completion certificate and on receipt of fees required to be paid as to be determined by the ULB from time to time; provided that, if the application for renewal of a building is made after the expiry of 3(three) years, the same shall be accompanied by a renewal fee with a fine not being less than Rupees 2(two) thousand or as may be determined by the ULB concerned.
 (2) Any person who erects a building or continues the work of erection of a building after the permission sanctioned under these rules has expired, shall be deemed to erect such building or to continue such work without sanction;
 (3) The erection of a building or work shall be completed within the period specified by the Local Body under section 211 of the Act.
+
+## Provision 25
+
 25. Fees for sanction of building plans. -
 (1) The ULB shall levy a minimum fee for sanction of building plan at such rates, specified in the following on the basis of the sanctioned total covered area in all floors - however maximum fees will not exceed 5 (five) times the minimum specified fees as given hereunder -
 (a) for load bearing buildings the minimum rate of fees would be Rs. 20/—(twenty) per sq.mt. and
 (b) for buildings proposed to be constructed by R00 structure, the rate of fees would be Rs. 25/—(Twenty five) per sq. mt.
 (2) In the case of steel towers, the ULB shall levy fees at the rate of Rs.3/— (three) per cubic metre of the volume of such towers.
 (3) The ULB shall levy a development fee, in addition to the fees specified in sub-rule(1) or sub-rule(2), as the case may be, for passing the building whose Floor Area Ratio has been calculated on the basis of a means of access which is a National Highway, State Highway or any such access having an width of 15 metres or above, at such rates as may be determined by the ULB.
+
+## Provision 26
+
 26. fignature of approved plan.-When the Mayor/Chairperson of Local Body has given permission to execute any work, the approved plans of the work shall be signed by such officer as may be authorized in its behalf and 1(one) set of approved plan and 1(one) set of certified copy of the approved plan shall be handed over to the applicant.
+
+## Provision 27
+
 27. Retention of plan and submission of fresh applications.-When sanction to erect a new building (other than a hut) is refused,
 (a) the Mayor/Chairperson of the Local Body will retain two copies of plan and shall without charge, furnish applicant with its reason for such refusal in writing; and
 (b) the applicant may, at any time thereafter, send to Mayor/Chairperson of the Local Body a fresh application and fresh or modified documents under these rules with the object of meeting the objections for which such sanction was refused. C. COMMENCEMENT OF WORK
+
+## Provision 28
+
 28. Notice to the Mayor/Chairperson of the ULB before Commencement of work.-Not less than 7(seven) days before any person commences to erect or re-erect a building shall send to the Mayor/Chairperson a notice, in Form ‘E’, specifying the date on which he proposes to commence the work.
+
+## Provision 29
+
 29. Notice for completion of work up to plinth level.-
 (1) After the completion of the structural work up to the plinth level or up to 1(one) metre above ground level, whichever is higher, the applicant shall give a notice to the ULB in Form ‘F’ to enable him to inspect such work.
 (2) An officer of the ULB duly authorized in this behalf shall inspect the work at the site within 15(fifteen) days from the date of the receipt of the notice and within 7(seven) days of such inspection issue necessary direction, if any.
+
+## Provision 30
+
 30. Deviations during construction.-
 (1) No deviation from the sanctioned plan shall be made during erection or execution of any work.
 (2) Notwithstanding anything contained in sub-rule (1),-
 (a) if during erection or execution of work any internal alteration within the sanctioned covered space which does not violate the provisions of the Act or these rules, is intended to be made, the person referred to in sub-rule(1) of rule 13 shall inform the ULB by notice in writing along with a certificate from the Architect or the Licensed Building Planner, as the case may be, together with drawings incorporating the deviations and structural calculation in case of structural deviations, stating the nature and purpose of Plan’ under rule 33; of such deviations at east 15(fifteen) days prior to carrying out such erection or execution of work and may proceed with the execution of such work subject to the condition that such deviations shall be incorporated in the ‘Completion plan’ under rule 33;
 (b) if during the erection or execution of work any external deviation beyond sanctioned covered space is intended to be made and which does not violate the provisions of the Act or these rules, the person referred to sub-rule (1) of rule 13 shall, prior to carrying out such erection or execution of works, submit, in accordance, with the provisions of those rules, a revised plan incorporating the deviations intended to be carried out, for obtaining necessary sanction thereof.
 (3) If no notice is served under clause (a) of sub-rule (2) above, or the work of erection or execution is undertaken without the sanction referred to in clause( b) above, such erection or execution of work shall be deemed to be in contravention of the provisions of the Act and these rules and shall be dealt with accordingly.
+
+## Provision 31
+
 31. Demolition of unauthorized construction. -
 (1) The ULB may order for demolition or alteration of any building/buildings, if the competent authority is satisfied -
 (a) that the erection of any building -
@@ -243,6 +287,9 @@ Provided further that in the case of a provisional sanction, the applicant shall
 (a) be demolished by the owner thereof or altered by him to the satisfaction of the competent authority, as the case may require; or
 (b) be demolished or altered by the competent authority at the expense of the said owner; provided that prior to carrying out any demolition of any building or part thereof as described in the notice, the owner of the building shall be given a notice stipulating therein the date and time to appear himself or through his authorized representative before the ULB who will hear the circumstances under which such deviation/unauthorized construction work has been carried out and after hearing record the order of the ULB and the said order shall be communicated to the owner officially.
 (c) all demolished materials shall be removed by the ULB at the cost of the owner or to the satisfaction of the ULB within a maximum period of 30(thirty) days from the date of demolition.
+
+## Provision 32
+
 32. Stoppage of erection of new building in certain cases.-
 (1) In any case the construction of a new building (5) is sought to be erected on a soil which is recently filled up (known from the records of Settlement or ULB about topography of the soil) pond, lake, marshy and sub-soil, the Mayor/Chairperson of the concerned ULB may seek a Soil Test Report issued by a competent authority along with the proposed building plan. Considering the Soil Report, the Mayor/Chairperson may restrict the maximum height of the building or he/she may advice to change the structural design or reject the construction of the said building.
 (2) In any case in which the erection of a new building or any other work has been commenced or is being carried on unlawfully, the Mayor/Chairperson may, by written notice, require the person carrying on such erection or other unlawful work to discontinue the same.
@@ -253,6 +300,9 @@ Provided further that in the case of a provisional sanction, the applicant shall
 
 33. Completion of work. — After the completion of the erection of a building or the execution of any work, the owner of the building shall submit a notice of completion in Form ‘G'. In case of deviation as stated in clause (a) of sub-rule (2) of rule 30, the notice shall be accompanied by 3(three) sets of building plan and marked 'completion plan’ with all revisions and modifications including those referred to in sub-rule (2) of rule 30. The applicant shall duly sign the plans and also the concerned technical personnel specified in rule 17;
 Provided that for a residential or educational building in any municipal area, not exceeding 8.0 metre in height on a plot of 200 Sq. metre in area, application of this rule may not be insisted upon but the owner will have to intimate in writing to the ULB about the completion of such building.
+
+## Provision 34
+
 34. Occupancy certificate.-
 (1) Within 7 (seven) working days of receipt of the notice of completion of building or work, the ULB or the authorized representative in this behalf, shall inspect the building or work and shall satisfy itself or himself that the erection of the building or the execution of the work has been done in accordance with the sanctioned plan.
 (2) Within 10 (ten) working days from inspection, the ULB shall, if it is satisfied that the building or the work has been completed in accordance with the sanctioned plan, issue an occupancy certificate, in Form ‘H’;
@@ -263,14 +313,23 @@ Provided that such certificate shall not be issued in the case of a building or 
 (6) In case where, in the opinion of the ULB the building or the work has not been completed in accordance with the sanctioned plan, it may take necessary action in accordance with the provisions of the Act and these rules.
 (7) The ULB shall not permit connections to be made to municipal water mains and municipal drains, if any, from any new building in respect of which occupancy certificate has not been issued; provided that the ULB may order severance of such connections if he is of the opinion that the conditions of the partial occupancy certificate are being violated or if further erection of the building or execution of the work is proceeding contrary to the sanctioned plan.
 (8) The ULB shall not permit construction to be made to municipal water mains, if any, from any new building in respect of which water connection fee, as may be specified by the ULB from time to time, has not been paid in advance.
+
+## Provision 35
+
 35. Delay in issue of occupancy certificate.-
 (1) In case where, within a period of 30(thirty) days from the receipt of the notice of completion, the ULB fails to issue an occupancy certificate or to communicate refusal the applicant may make a representation in writing to the Mayor/ Chairperson.
 (2) The Mayor/ Chairperson shall, after such enquiry as he may think fit, and after giving the applicant an opportunity of being heard, issue the occupancy certificate or communicate refusal of the same to the applicant within a period of 30(thirty) days from the date of receipt by the Mayor/ Chairperson of the representation.
+
+## Provision 36
+
 36. Prohibition of use of Building without occupancy certificate.-No person shall occupy or permit to be occupied a building erected or re-erected or altered under the Act in respect of which an occupancy certificate or a partial occupancy certificate under these rules has not been issued by the ULB.
 
 ## Provision 37
 
 37. Work subsequent to issue of occupancy certificate,-If any re—erection or addition or alteration of a building in respect of which an occupancy certificate has been issued is intended, a fresh notice under the Act or these rules, as the case may be, shall be necessary.
+
+## Provision 38
+
 38. Notice for covering up drains, etc. -
 (1) Before proceeding to cover up drains or appliances connected with the drainage the applicant shall give a notice to the ULB in Form ‘|’ stating that such drains or appliances are ready for inspection and shall specify the date and hour not being a date earlier than 7(seven) days from the date of the notice on which he will proceed to cover up such drains or appliances.
 (2) An officer of the ULB duly authorized by the ULB in this behalf shall inspect the work at the site, within 3(three) days of such inspection, issue necessary direction, if any. Power of Mayor/ Chairperson of the ULB, to guard against accidents during construction or repairs. -
@@ -295,6 +354,9 @@ Explanation:- In this rule, the expression, brick, lime or cement shall mean res
 (a) sal, teak, and other hard timber, when used for beams or posts or in combination with steel, the timber and the steel(if any) being protected by plastering in cement or other incombustible or non-conducting external coating;
 (b) in the case of staircase, sal, teak or other hard timber, not less than four centimetres thick; and
 (c) in the case of staircase, sal, teak or other hard timber, the treads and risers being not less than four centimetres thick.
+
+## Provision 42
+
 42. Distance from electric lines.-No building, or veranda, or balcony or projection in any building shall be permitted to be erected, re-erected, added to or altered in any case where the distance between such construction and any overhead electric lines, in accordance with the provision of the Indian Electricity Act, 1910(9 of 1910) as amended time to time, and the rules made there under, is less than that specified hereinafter: - (“m” indicates metre) Vertical Clearance Horizontal Clearance
 (a) l_ow and Medium voltage lines 25 m. 12 m. Including servnce lines
 (b) High Voltage lines up to and including 11.000 volts 3'7 m' 1'2 m'
@@ -440,162 +502,9 @@ Provided that if any kitchen is to be used for eating purposes also, such shall 
 (c) a window of not less than 1 sq. meter in area opening directly to an interior or exterior open space, or into any shaft;
 (d) a flue, if necessary;
 (e) a refuse chute for discharge of solid wastes, in case of any building exceeding
-18. 0(eighteen) meters in height. Pantry.-
-(1) No pantry shall have a floor area of less than 3 sq. meters and a width of less than 1.4 meters.
-(2) Every pantry shall have -
-(a) a means of the washing kitchen utensils, if not provided in the kitchen, which shall lead directly or through a sink to grated and trapped connection to any waste pipe;
-(b) an impermeable floor. Bath room and water closet.-
-(1) No bathroom shall have a floor area of less than 1.8 sq. meters, with a width of less than a.2 meters and a height less than 2.2 meters measured from the surface of a floor to the lowest point of the ceiling or the underside of any slab:
-Provided that if it is combined bathroom and a water closet such floor area shall not be less than 2.6 sq. meters.
-(2) No water closet shall have a floor area of less than 1.1 sq. meters and a width less than 0.9 meter.
-(3) Notwithstanding the provisions of sub-rule (1) or sub-rule(2), the case of any building referred to in rule 54, -
-(a) an independent bathroom may have a floor area of 1.45 sq. meters;
-(b) a combined bathroom and water closet may have a floor area of 2.0 sq. meters, with a minimum width of 1.1 meters.
-(4) Every bathroom or water closet shall —
-(a) be so situated that at least one of its walls shall open to an interior or exterior open space or shaft and shall have an interior or exterior open space or shaft and shall have an opening in the form of window or ventilator or lurver not less than 0.37 sq. meter in area;
-(b) not be directly over any room other than a latrine or water closet or a washing place or a bathroom or a terrace unless it has a water tight floor;
-(c) have the platform or set made of water tight non-absorbent materials;
-(d) be enclosed by walls or partitions and the surface of every such wall or partition shall be finished with smooth impervious material to a height of not less than 1 meter above the floor of such room;
-(e) be provided with a door completely closing the entrance to it; and
-(f) be provided with an impervious floor covering with an impervious floor covering sloping towards any drain with a suitable grade and not towards any veranda or other room.
-(5) No room containing any water closet shall be used for any purpose except, as a lavatory and no such room shall open directly into any kitchen or cooking space or pantry by a door, window or other opening. Loft. -
-(1) A loft may be permitted in buildings of all use groups.
-(2) The area of any such loft shall be restricted to 25 percent of the area of the floor or any room other than inhabited room, provided that 100 percent of the area may be covered over any corridor.
-(3) Maximum height between any loft and ceiling shall be 1.20 meters and the clear height below the loft shall not be less than 2.10 meters. Ledge or tand. —
-(1) A ledge or tand in a habitable room shall not cover more than 15 percent of the floor on which it is constructed and shall not interfere with the ventilation of the room under any circumstances.
-(2) The ledge shall be provided at a minimum height of 2.1 meters from floor level.
-(4) The maximum width of any ledge or tand shall be 0.60 meter. Mezzanine floor. -
-(1) A mezzanine floor may be permitted only between the ground floor and first floor of any building.
-(2) A mezzanine floor may be permitted over a habitable room provided that —
-(a) it conforms to any standard for a habitable room as regards lighting and ventilation;
-(b) it is so constructed as not to interfere under any circumstances with the ventilation;
-(c) such mezzanine floor is not subdivided into smaller compartments;
-(d) such mezzanine floor or part of it shall not be used as kitchen; and
-(e) in no case a mezzanine floor shall be subdivided so as to make it liable to be converted into unventilated compartments.
-(3) An area up to 25 percent of the covered area on the ground floor shall be allowed.
-(5) The height of any mezzanine floor shall not be less than 2.1 meters. Store room:-No store room in any residential building shall have a floor area less than 1.5 sq. meters and a height of less than 2.1 meters. Garag. —
-(1) No garage for cars shall be less than 2.5 meters x 5 meters.
-(2) The minimum head room in a garage shall be 2.1 meters.
-(3) The size of any garage where more than one motorcar is parked shall be calculated on the basis of the number of vehicles to be parked there.
-(4) No garage for trucks shall be less than 3.75 meters x 10.00 meters with a minimum head room of 3.00 meters.
-(1) Subject to specifications, if any, made in this behalf under the Tripura Town and Country Planning Act,1975, the ULB may specify any area or ward where the construction of any basement shall not be permitted.
-(2) A basement may be used as —
-(a) a parking space;
-(b) an air-conditioning plant room or room for other machines used for any building service or for other purposes,
-(c) a space for a stand by generator for power supply,
-(d) a storage space for house hold or other goods of non-inflammable nature,
-(e) a strong room or bank locker,
-(f) a dark room,
-(g) a stack room in any library, or
-(h) a business building, or mercantile building (retail)., or assembly building, if it is air-conditioned.
-(3) Outer walls of a basement shall not extend to the exterior open spaces as required under these rules.
-(4) No basement or portion thereof shall be used for residential purpose.
-(5) No kitchen, bathroom or water closet shall be permitted in any basement unless the sewer levels permit the same and there is no chance of back flow and flooding of sewerage. lf permitted, such kitchen, bathroom or water closet shall be placed against an external wall of the basement, which shall also be the external wall of the building and shall be adequately lighted and ventilated. Detailed plans showing arrangement for drainage including pumping system shall be submitted in such cases.
-(6) Every basement shall -
-(a) in every part be at least 2.4 meters in height from the floor to the underside of the roof slab or ceiling or any false roofing;
-(b) have adequate arrangement so that surface drainage does not enter the basement, and have adequate arrangement for pumping out water, if necessary;
-(c) have water-tight walls and floors which shall be so designed that the effect of the surrounding soil and moisture, if any, is taken into account in design and adequate damp-proofing treatment is given;
-(d) have access by means of two or more ramps and a staircase, which are separated from the main and alternate staircase providing access and exit from higher level floors, the width of each ramp shall not be less than 3.5 meters and the slope shall not be steeper than 1(one) vertical to 6(six) horizontal and the distance between the ramps shall be such as may be determined by the Mayor/Chairperson of the ULB.
-(e) in the case of such basement being used for a purpose as referred to in clause(g) of sub-rule(2), have sufficient numbers of access ways and exit ways so that the travel distance is not more than 15 meters;
-(f) have adequate ventilation as required far any occupancy or use group under these rules: provided that any deficiency may be met by providing adequate mechanical ventilation in the form of bowlers, exhaust fans at the, rate of one exhaust fan for every 50 sq. meters of the basement area, or by air-conditioning;
-(g) comply with the requirements of the Tripura Fire Service Act as in forced in the State of Tripura and the rules and the directions made or issued there undeL Chimney.-
-(1) Any chimney shall conform to the requirements of the latest version of IS: 1645-1960 Code of practice for fire safety of buildings (general), chimneys, flues, flue pipes and hearths.
-(2) Any chimney shall be built at least 0.9 meter above any flat roof;
-Provided that the top of any chimney shall not be below the top of any adjacent wall and, in the case of a slopping roof, the top of the chimney shall not be less than 0.6 meters above the ridge thereof in which the chimney penetrates. Parapet.-A parapet wall and guardrails shall be provided on the edge of any roof terrace or balcony and it shall not be more than 1.5 meters in height. Boundary wal.-No boundary wall shall exceed 2 meter in height above the center/ine of the road abutting to the plot, the solid portion of compound walls shall not exceed 1.5 meters in height. The foundation of boundary wall, below ground level, shall not encroach upon any adjacent land outside the plot area. Qghting and ventilation of room.-
-(1) Every habitable room, kitchen/ staircase and bathroom or water closet shall have, for the admission of light and air one or more apparatuses, such as windows, glazed doors and fan lights, opening directly to the external/air or into an open verandah.
-(2) In any case where light and ventilation requirements are not met through day lighting and natural ventilation, the same shall be ensured through artificial lighting and mechanical ventilation as per the latest provisions of section 1 of Lighting and Ventilation of part VIII on Building Services of the latest edition of the National Building Code of India:
-Provided that the minimum aggregate area of the openings of habitable room and kitchens, excluding doors, shall in no case be less than one-tenth of the floor area.
-(3) No portion of any habitable room shall be assumed to be lighted if it is more than
-7. 5 meters from the opening assumed for lighting that portion.
-(4) The planning, design and installation of lighting and ventilation, electrical installations and fittings, air-conditioning and heating work, a caustics, sound insulations and noise control the number, type and installations of lifts and escalators shall be carried out in accordance with the provisions of building services of the latest edition of the National Electrical Code of India:
-Provided that for electrical installation in respect of any buildings the provisions of the latest edition of the National Electrical Code and Indian Electricity Rules shall apply:
-Provided further that the planning, design, construction and installation of water supply, drainage, sanitation and gas supply systems shall be in accordance with the provisions of planning services of the latest edition of National Code of India.
-PART VII Exit Requirements of Buildings In this Chapter unless the context otherwise requires, -
-(a) "exit" means a passage, channel or means of access from any building, storey’s or floor area to a street or other open space of safety and includes a vertical exit or a horizontal exit or an outside exit.
-(i) “vertical exit” means an exit used for ascension or descension between two or more levels including stairways smoke proof, ramps, lifts, escalators and fire escapes,
-(ii) “horizontal exit” means a protected opening through or around a fire wall or a bridge connecting two buildings,
-(iii) outside exit” means an exit from the building to a street or to an open area leading to a street or to an enclosed fire resistive passage leading to a
-(b) “travel distance” means the distance from the exit of any premises on a floor of a building to a place of safety, be it a vertical exit, a horizontal exit or an outside exit, measured along the line of travel. Every building of more than 12.50 meter height and/or having covered area of more than 500 sqm shall be provided with adequate means of exit and all arrangement for protection in case of fire in accordance with the provisions contained in the latest version of National Building Code. General exit requirements.-
-(1) The following general requirements shall apply to exit:-
-(a) all exits shall be free from obstructions;
-(b) no building shall be altered so as to reduce the number, with or protection of exits to less than what is required under these rules; (C) exits shall be clearly visible and routes to reach each exit shall be clearly marked;
-(d) all exits shall be properly illuminated;
-(e) fire-fighting equipments shall, where provided along exits, be suitably located and clearly marked so as not to obstruct the exit way and there shall be clear indication from either side of the exit;
-(f) alarm devices shall be installed to ensure prompt evacuation through exits;
-(9) all exits shall provide continuous means of access to the exterior of a building or to an exterior open leading to a street or means of access;
-(h) exits shall be so arranged that they may be reached without passing through another occupancy unit, except in the case of a building for residential and educational uses.
-(2) An exit may be a door-way, corridor, passage way to staircase, ramp or a verandah or terrace which has access to the street or to the roof of a building. An exit may also include a horizontal exit leading to building at the same level.
-(3) Lifts and escalators shall not be considered as exits.
-(4) All basements shall have a minimum of 2(two) exits.
-Explanation — Ramps to the basement shall be considered as exits.
-(1) Exits shall be so located that the distance between 2(two) exits on the floor shall not exceed-
-(a) 22.5 meters, in the case of a residential building or an educational building or institutional building or hazardous building; and
-(b) 30 meters, in the case if an assembly building or a business building or a mercantile building or an industrial building or a storage building.
-(2) For floors with sprinklers, which are not part of requirements for the floor and occupancy, the distance in sub-rule(1) may be increased by 50 percent.
-(3) The distance to an exit front the dead end of a corridor shall not exceed half the distance specified in sub-rule(1), except in an educational building or an assembly building or an institutional building in which case it shall not exceed 6 meters.
-(4) Whenever more than one exit is required for any room space or floor of building, exits shall be placed as remote from each other as possible and shall be arranged to provide direct access in separate directions from any part in the area served. Requirements regarding staircase. — All building referred to in rule 72 shall be provided with such number of staircase as the ULB require. Under no circumstances, the number of staircases shall be less than 2(two) in the case of a building of more than 14.0(fourteen) meters in height and one of them shall be on the external face of the building. The following provisions for minimum width for staircase(s) shall be made:-
-(a) for each stairway in a residential building having not more than 2(two) tenements per floor, the minimum width shall be -
-(i) 0.90metre in the case of a building having above 11 meters in height.
-(ii) 1.05 meters in the case of a building having above 11 meters and up to
-14. 0 meters in height.
-(iii) 1.25 meters for primary stairway in the case of building above 14.5 meters in height.
-(b) every additional tenements per floor to be served by the same staircase. The width of each stairway shall be increased by 0.15 meter, provided that for buildings constructed under the each of stairway shall not be less than 0.90 meter. (C) for each stairway in institutional or mercantile buildings, the minimum width shall be 2.0 meters;
-(d) for each stairway in educational or business or assembly buildings other than theatre, motion picture house, city hall, dance hall, auditorium, exhibition hall or similar other halls or such other places, the minimum width shall be 1.80 meters;
-(e) (i) for assembly buildings not included in clause (b) above, the minimum width of each stairways shall be 1.80 meters where not more than 300 persons are to be accommodated,
-(ii) for the accommodation of more than 300 persons, the minimum width of stairway as at (a) above shall be increased by 0.30 meter for every additional 100 persons or part thereof over 300 persons,
-(iii) notwithstanding anything contained in sub-clause(ii), instead of a single staircase, corridor or passageway of the width prescribed by the said sub-rule, there may be two or more staircases, corridors or passageways as may be sufficient for the number of persons that can accommodated in the building, each having a width as prescribed in sub-rule(i);
-(f) for all other buildings, the minimum width of each stainNay shall be 1.50 meters;
-(9) the minimum width of a passage or corridor shall be as follows:-
-(i) for passage connecting vertical exits and the apartments/ units, the width shall not be less than the width of each stainNays specified in clause(a) to
-(e) except for mercantile business buildings and assembly buildings;
-(ii) for a passage within a apartment, the width shall not be less than 0.90
-(iii) for a passage giving access to shops in a mercantile building, the width shall not be less than 2 meters if the shops are on one side only, and 3 meters if the shops are on both sides;
-(iv) for a passage in a business building, the width shall not be less than 2.50
-(v).for a passage in an assembly building, the width shall not be less than that as derived under sub-clause(i),(ii) and (iii) of clause (e). Provisions for doors for an assembly room or hall.-The doors of a room or a hall, where groups of people congregate or gather in any building, shall be made to open outside shall be affixed thereto. There shall be at least 2(two) such doors in every such room or hall if not more than 300 persons are intended to be accommodated therein and an additional door shall be provided for every 100 persons or part thereof in excess of 300 persons. The width of every such door shall not be less than 1.80 meters. In respect of matters relating to fire prevention and fire protection, for which provisions have not been made in this chapter, the provisions of the latest edition of the National Building Code and the latest edition of the National Electrical Code shall apply. Consultation with the Director of Fire Services before granting permission to erect a building.-No permission for erection, addition to or alteration of any building other than a building upto 12.50 meter in height and/or having covered area upto 500 sqm shall be granted unless the ULB in consultation with the Director, Fire Service of the Government of Tripura or any officer specially empowered by the Director, Fire Service for the purpose is satisfied about the provisions or means of exits and about the arrangements for protection against fire proposed for the building. Erection of Hoarding, Signboard etc.:-No hoarding, signboard or any permanent/temporary structure to be used in commercial or other purposes in any building or attaching two or more buildings shall be allowed without the prior permission of the respective ULB. Notwithstanding anything contained in these rules a building shall comply with special requirements, if any, laid down in Factories Act, 1948 (63 of 1948) or in any other law for the time being in force in relation to such building.
-PART VIII
-(1) Structural design and safety For any building under thejurisdiction ofthese regulations structural design/ retrofitting shall only be carried out by an empanelled Structural Engineer. Proofchecking ofvarious designs/reports shall be carried out by competent authority as per Table at clause (e) below wherever applicable.
-(a) Additionalprovisions in building regulations/bye—lawsfor natural hazardprone areas Generally, the structural design of foundations, elements of masonry, timber, plain concrete, reinforced concrete, pre-stressed concrete and structural steel shall confirm to the provisions ofPart 6: Structural Design -Section 7 I Loads, Forces and Effects Section 7 4 Masonry, Section 7 5 Concrete & Section 7 6 Steel Section 7 7 prefabrication System, building and Mixed/ Composite Construction of National Building Code ofIndia (NBC), taking into consideration the Indian Standards as amended upto date as given below: For General Structural Safety I) IS: 456:2000 “Code ofPracticefor Plain and Reinforced Concrete. ” 2) IS: 800-2007 “Code ofPracticefor General Construction in Steel. ” 3) IS: 801-1975 “Code ofPracticefor Use ofCold Formal Light Gauge Steel Structural Members in General Building Construction. ” 4) IS 875 (Part 2): I987 Design loads (other than earthquake)for buildings and structures Part 2 Imposed Loads. fleeference ofTable 4.1- ”Occupant Load ” may be consideredfor design load) 5) IS 875 (Part 3): I987 Design loads (other than earthquake)for buildings and structures Part 3 Wind Loads. 6) IS 875 (Part 4): I987 Design loads (other than earthquake)for buildings and structures Part 4 Snow Loads. 7) IS 875 (Part 5): I987 Design loads (other than earthquake)for buildings and structures Part 5 special loads and load combination. 8) IS: 883:I994 “Code ofPracticefor Design ofStructural Timber in Building. ” 9) IS: 1904:1986 (R 2005) “Code ofPracticefor Design ofStructural Safety of Buildings: Foundation ” 10) IS: 1905:1987 (R 2005) “Code ofPracticefor Design ofStructural Safety of Buildings: Masonry Walls ” 11) IS 2911 (Part 1): Section 1: 2010 “Code ofPracticefor design and Construction ofPile Foundation Section 1 For Cyclone/Wind Storm Protection 12) IS 875 (3): 1987 “Code ofPracticefor Design Loads (other than Earthquake) for Buildings and Structures, Part 3, Wind Loads ” 13) Guidelines (Based on IS 875 (3)-1987) for improving the Cyclonic Resistance ofLow rise houses and other building. For Earthquake Protection 14) IS: 1893 (Part I)- 2002 "Criteriafor Earthquake Resistant Design ofStructures (Fifth Revision) ” 15) IS: 13920-1993 “ Ductile Detailing ofReinforced Concrete Structures subjected to Seismic Forces 7 Code ofPractice” 16) IS: 4326-2013 “Earthquake Resistant Design and Construction ofBuildings 7 Code ofPractice (Second Revision) ” 1 7) IS: 13828-1993 “Improving Earthquake Resistance ofLow Strength Masonry Buildings 7 Guidelines ” 18) IS: 1382 7-1993 “Improving Earthquake Resistance ofEarthen Buildingsi Guidelines ” 19) IS: 13935-2009 ”Seismic Evaluation, Repair and Seismic Strengthening of Buildings 7 Guidelines ” For Protection ofLandslide Hazard 20) IS 14458 (Part 1): 1998 Guidelinesfor retaining wallfor hill area: Part 1 Selection oftype ofwall. 21) IS 14458 (Part 2): 1997 Guidelinesfor retaining wallfor hill area: Part 2 Design ofretaining/breast walls. 22) IS 14458 (Part 3): 1998 Guidelinesfor retaining wallfor hill area: Part 3 Construction ofdry stone walls. 23) IS 14496 (Part 2): 1998 Guidelinesforpreparation oflandslid -- Hazard zonation maps in mountainous terrains: Part 2 Macro-Zonation. (’1) Structural Design Basis Report (SDBR) In compliance ofthe design with the above Indian Standard, the empanelled Structural Engineer will submit a structural design basis report in the Proforma attached herewith covering the essential safety requirements specified in the standard. The “Structural Design Basis Report (SDBR) ” consists offourparts -Part 1: General Information /Data Part 2: Load bearing Masonry Buildings Part 3: Reinforced Concrete Buildings Part 4: Steel Buildings 1) Drawings and Documents to be submittedfor approval of appropriate authorities shall include SDBR as detailed bow: Part 1: Completed Part 2: (ifapplicable), completed Part 3: (if applicable), undertaking that completed Part 3 will be submitted before Part 4: (if applicable) - undertaking that completed Part 4 will be submitted before ii) SDBR as detailed below shall be submitted to the appropriate authority as soon as design offoundation is completed, but not later than one month prior to commencement of Part 1: Completed Part 2: Part 3: Part 4 (ifapplicable) Completed Seismic strengthening /retrofitting Prior to seismic strengthening /retrofitting of any existing structure, evaluation of the existing structure as regards structural vulnerability in the specified wind/seismic hazard zone shall be carried out. Ifas per the evaluation the seismic resistance is assessed to be less than the specified minimum seismic resistance as given in the note below, action will be initiated to carry out the upgrading of the seismic resistance of the building as per applicable standard guidelines. Note: ((0 Building with Soft Storey In case of buildings with a flexible storeys, such as the ground storey consisting ofopen spaces for parking that is “Still building” or any other storey with open halls, special arrangements are to be made to increase the lateral strength and stifi’ness ofthe soft/open storey such as Steel bracing/ Shear walls /Brick infills between columns. Dynamic analysis of building is to be carried out including the strength and stiffness eflects of infills and inelastic deformations in the members, particularly; those in the soft storey and the structural members are to be designed accordingly. Alternatively, the following design criteria are to be adopted afier carrying out the earthquake analysis, neglecting the effect of infill walls in other storeys: a. The column and beams ofthe soft storey shall be designedfor 2.5 times the storey shears and moments, calculated under seismic loads specified in the other relevant clauses: or b. Besides the columns designed and detailedfor the calculated storey shears and moments, shears walls shall be placed symmetrically in both directions ofthe building as far away from the centre of the building as feasible; to be designed exclusively for 1.5 times the lateral storey shear force calculated as before. For details of design and provisions, IS 1893, Part I shall be referred.
-(e) Review ofstructural design 1) The Competent Authority shall review and suggest addendum to the certificate or a new certificate in case ofsubsequent changes in structural design. iii) Table below gives requirements of empanelled Structural Engineer for different seismic zones namely III, IV and Vandfor structures ofdifferent complexities. iv) In seismic Zone II, buildings & structures greater than 40m in height will require proof checking as per details at Sl. No. 3 ofTable below. ProofChecking Requirementsfor Structural Design Sl. No. Type ofStructure Submission from To be Proof empanelled Structural Checked Engineer I Load Bearing Buildings SDBR* Not to be upto three storeys checked 2 Building upto seven storeys SDBR To be checked m. C. C/Steel framed Preliminary design To be checked structure) 3 Building greater than SDBR To be checked seven storey (R. C. C/Steel Preliminary design To be checked flamed structure) Detailed structural design To be checked and structural drawings 4 Special Structures SDBR To be checked Preliminary design To be checked Detailed structural design To be checked and structural drawings * SDBR 7 Structural Design Basis Report Notes: 0‘) Certification regarding structural safety in design Empanelled Structural Engineer shall give a certificate ofstructural safety ofdesign as per standardproforma.
-(g) Constructional safety
-(i) Supervision All construction except load bearing building upto 3 storeys shall be carried out under supervision under empanelled Construction Engineerfor various seismic zones.
-(ii) Certification ofstructural safety in construction Empanelled Construction Engineer shall give a certificate of structural safety of construction at the time ofcompletion.
-(h) Quality control and inspection All material and workmanship shall be of good quality conforming generally to accepted standards of Public Works Department and Indian standard specification and codes as included in part-V Building Materials and Part— VII Construction practices and safety ofNational Building Code OfIndia.
-(1) Inspection All the construction for high-rise buildings higher than seven storeys, public building and special structures shall be carried out under quality inspection program prepared and implemented under the empanelled Quality Auditor in seismic zones.
-(ii) Certification ofsafety in quality ofconstruction Empanelled Quality Auditor shall give a certificate of quality control. Quality Inspection Programme to be carried on the site shall be worked out by empanelled Quality Auditor in consultation with the owner, builder. (I) Control and signage & outdoor display structures, cellphone towers and telephone Followingprovisions shall applyfor telecommunication infrastructure-a) Location: The Telecommunication Infrastructure shall be either placed on the building rooftops or on the ground or open space within the premises subject to other regulations. b) Type ofStructure 1) Steelfabricated towers or antennae ’s on MS. pole. ii) Pre-fabricated shelters offiber glass or P. V. C. on the building rooftop/ iii) Masonry Structure/ Shelter on the groundfor equipment. iv) D. G set with soundproofcover to reduce the noise level. 0) Requirement: 1) Every applicant has to obtain/ procure the necessary permission from the “Standing Advisory Committee on Radio Frequency Allocation ” (SACFA) issued by Ministry ofTelecommunication. ii) Every applicant will have to produce the structural safety & stability certificate for the tower as well as the building from the empanelled Structural Engineer which shall be the liability of both owner and empanelled Structural Engineer. iii) Applicant has to produce/submitplans ofstructure to be erected. d) Projection: No pager and/ or Telephone tower shall project beyond the existing building line ofthe building on which it is erected in any direction.
-(2) Structural requirements oflow income housing Notwithstanding anything contained herein, for the structural safety and services for development of low income housing, the relevant provision of applicable IS: 8888 part I shall be enforced along with Annex C ofpart 3 NBC.
-(3) Alternative Materials, Methods ofDesign and Construction and Tests The provision of the Bye-Laws are not intended to prevent the use of any material or method of design or construction not specifically prescribed by the bye-law provided any such alternative has been approved. The building materials approved by B.I.S. or any statutory body willform part of the approved building material and technology as part ofthe Bye-Laws. The Authority shall promote and encourage use ofPre-fabricatedfactory made building components for medium to large scale projects that have significant impact. The use of ready mix concrete (RMC) shall also be encouragedfor in-situ concrete constructions.
-(4) While submitting the plan for Ground Floor /Basementfloor ofthe building, the plan should clearly specify the height ofthe buildingfor which foundation of the building has been designed and all relevant provisions of the Rules related to that designed height ofthe building should befollowedfrom the beginning i.e. from Ground Floor/ Basementfloor ofthe building.
-PART IX Building and Plumbing Services Building Services. —
-(1) The planning, design and installation of electrical fittings, air-conditioning and heating work, installation of lifts and escalators shall be carried out in accordance with the provisions of Lifts and Escalators on Building Services of the latest edition of the National Building Code of India. For electrical aspects of building services the provisions of the latest edition of National Electrical Code shall apply.
-(2) The number of types of lifts to be provided in educational building shall be as specified in the latest edition of National Building Code of India.
-(3) Electrical installation in respect of any building exceeding 14.5 (fourteen point five) meters in height shall conform to the provisions of the latest edition of National Electrical Code. Plumbing services.-The planning, design, construction and installation of water supply, drainage and sanitation and gas supply system shall be in accordance with provisions of the Water Supply, Drainage and Sanitation, Gas supply on Plumbing Services of the latest edition of National Building Code of India. Septic tank, pits of pit privy shall be so located in a premises or holding, that the same is easily accessible from the means of access to the plot. Single and outdoors display structures. —
-(1) The construction of advertising signs and outdoor display structure shall be in accordance with the provisions of the latest edition of the National Building code of India.
-(2) Every building shall display in a prominent place on the front side, the premises number as assigned to it by the ULB and the street name, so as to be conveniently visible from the street.
-PART- X Special provision. —
-(1) Notwithstanding anything contained elsewhere in these rules, the special provisions of this part shall apply only to the ULB in the hill areas or to supplementing, the other provisions elsewhere in this rule in there application to those ULBs in the hill areas. Anything not covered under the special provisions shall be guided by the provision made elsewhere in this rule or the Act.
-(2) For provisions not specifically covered in this part related provisions of other parts will apply. Power to relax rules. -Notwithstanding anything contained in these rules, a ULB or other concerned authorities may for reasons to be recorded in writing and with the previous approval of the State Government relax any provision of these rules for dealing with a case in a just and equitable manner. Criteria of using a piece of land as building site. —
-(1) No piece of land shall be used as a building site unless the ULB is satisfied that -
-(a) land record is in conformity with the proposed construction keeping in view specified land use, if any;
-(b) the site of such building abuts an all weather public street, a projected public street or a private street/ footpath, passage and is not less than 1.50 meters wide at any part, duly sanctioned and constructed and recorded in the Books of ULB in accordance with the provisions of the Act or any other law in force immediately before the commencement of the Act:
-Provided that, no building shall be erected so as to deprive any other building or buildings site of the means of access as specified above;
-(c) the site is at least 100 sq. meters in area for residential purposes and 40.0 sq.m in area for other than residential purposes.
-(d) the land is capable of being well drained by means of drainage facilities leading to the existing Public drainage, channel or natural jhora;
-(e) the site is reasonably secured from danger from hillside slips from above, below, or the sides;
-(f) the soil of the site is likely to sustain the construction of a building thereon; and for sites with inclinations of 30° and above or proposed building above 6.5 meters in height or 500 sq. meters in coverage, such sustainability shall be justified, at the cost of applicant, by prior testing of soil and certification of stability of slopes and buildings conforming to the latest relevant codes of Bureau of Indian Standards including IS 12070: IS Code of practice for design and construction of shallow foundation on rock. IS 13063: IS Code of practice for structural safety of building on shallow foundation on rock. IS 14243 (Part I & II): Selection and development of site in hiII areas guidelines; in addition to other relevant Indian Standards. A competent geo-technical engineering organization or firm, recognized by the ULB, shall carry out detailed geo—technical investigations, testing and certification in such cases.
-Explanation: Soil will also include rocks, boulders laterite etc.
-(g) the site does not contain any portion which forms a component of the open spaces prescribed under the regulation for any other building site thereof.
-(h) (i) no part of the land is located within 200 meters from the boundary of a sinking or probable slip zone, designated in a meeting by the ULB.
-(ii) within an area of distress or possible unequal settlements with wide fissures, regular cracks, faults, voids, rock, debris or landslides caused by subsidence or crosion, filling and disposal or organic materials, or;
-(iii) it is located within an area showing high water table and fully saturated soil with a possibility of liquefaction and settlement on exposure to earthquakes or of water seepage in the foundations and crosion, or,
-(iv) any other vulnerable area identified by the ULB as unsafe for environmental, geological, wind, drainage or any other reasons;
-(i) no piece of land is located within five meters in any direction of the outside edge of such water courses;
-(j) adequate drainage measurement and protection work as specified in rules shall be taken by the applicant at his own cost if it is located on the permanent shadow zones of ridges and spurs, at the bottom of the valleys or gorges or located by nature of its orientation in a zone as identified by the ULB to be inadequately sunlit so as to make it unfit human habitation, if any;
-(k) the side has not been subject to repeated blasting or, was a former quarry;
-(l) where the side is within 5.0 (five) meters of any side of a tank, the owner will take such measures as well prevent any risk of the drainage from such building passing into the tank;
-(m) where the site is within 5.0(five) meters of any side of a tank, water reservoir, jhora/ natural spring, water source or natural drain or within 2.0(two) meters from either side of water pipe, sewer line and / or other such underground utilities, the owner shall take such measures at his own cost, which shall prevent any risk of damage and / or landslide thereto by construction of such buildings. The distance shall be measured from outside edge of the jhora/drain / pipeline etc. as the case may be taken by the owner, at his own cost if the side is within 30 meters ofjhora;
-(n) no piece of land shall be used as building site if it is located on the permanent shadow zones of ridges and spurs at the bottom of the valleys or gorges or located by the natural or its orientation in a zone as identified by ULB to be inadequately sunlit so as to make it unfit for human habitation.
-(2) No piece of land located in central business area as determined by the ULB or in sinking zone or areas of distress with cracks caused by subsidence and /or slides or any other areas identified by ULB with reasons to be recorded in writing, shall be used as a building site without prior approval of the State Government.
-(3) No piece of land where a closed, sick or other industry was located or is in operation, shall be used as site for construction of any building, other than an industrial building, without the prior approval of the competent authority.
+
+## Provision 91
+
 91. Application for approval of sites and for permission to construct or reconstruct building other than huts.-
 (1) Before submission of the building plan, approval of the building site has to be obtained. However, the applicant may simultaneously submit the site plan and building plan to the ULB for approval at his own risk and cost. But the ULB shall consider the building plan submitted for approval only after the site plan is approved. In case the site is not approved, the submitted building plan shall also be treated as not approved.
 (2) Every application, specified in sub-rule(1) submitted in Form A, shall state inter alias the proposed use of the land as per use group provided in this rules.
@@ -664,6 +573,9 @@ Explanation: Soil will also include rocks, boulders laterite etc.
 Provided that in case a building is more than 14.00 meters in height prior approval of the State Government is required to be obtained. For building of residential (excluding a height of 4.5 meters), commercial, public and other uses the means of access of at least 3 meter wide should be available within a distance of 100 meters of foot-path length from the proposed plot.
 (3) The ULB may, if necessary, restrict the height of building in any area within the municipal limits, below that provided above for reasons to be recorded in writing.
 96. Ground coverage:-The maximum permissible ground coverage for buildings when a single building is proposed for a plot shall be regulated by the plot size, depending on the type of building use as given in the table below: maximum permissible ground Plot Size coverage 100 — 400 sq.m. 400 — 1200 sq.m. Over 1200 sq.m. Residential and Education 0 60% 50% 70 A) Uses L(finengmeraal, Public and other 60% 50% 40%
+
+## Provision 97
+
 97. Open spaces for building.-
 (1) Generally-
 (a) every room intended for human habitation shall abut an interior or exterior open space or an open verandah open to such interior or exterior open space. Open spaces shall be areas forming integral parts of the plot at ground level and shall be open to sky without any projection or overhang excepting cornices, chajja or weather-shades of not more than 0.50 meter width;
@@ -784,6 +696,13 @@ Explanation ll.- "Right of development of a heritage building” shall mean the 
 (1) to use the heritage building for any other purpose detrimental to its conservation.
 (2) to chase any fee for entry into, or inspection of, the heritage building, and
 (3) to build on or near the site of the heritage building.
+
+**Citation candidates**
+
+- [[Additional Documents/legislation-act/state-tripura/fbfc576136f1b5c2-5bb5f0167cda]]
+
+## Provision 103
+
 103. Repeal and Savings.-
 (1) All rules as to the use of building sites and execution of building works, made under the Tripura Municipal Act (herein after referred to as the former rules) and in force immediately before the coming into force of these rules, shall, with effect from the date of coming into force of these rules, cease to have effect.
 (2) Notwithstanding such ceaser, every building plan sanctioned under the former rules and remaining valid on date immediately before the date of coming into force of these rules, shall continue to remain valid till the expiry of the period of validity thereof. PART —XII buildings and Sustainability provisions like Roof top solar energy installation, solar assisted water-heating system. rainwater harvesting, wastewater recycling and insurance of functional building;
@@ -912,4 +831,8 @@ WHEREAS l/ we am/are submitting to the Municipality /Nagar Panchayat (hereinafte
 WHEREAS l/ we undertake that all precautionary measures shall be undertaken by me/us and no excavation shall be carried out beyond the boundaries of the plot. And damage occurring during the execution of the work or due to excavation made at site to the municipal/ public utility services or properties shall be made good by me/ us;
 WHEREAS l/ we further undertake and agree to indemnity the said Municipality/Nagar Panchayat to the full extent of any claim put up against the said Municipality/NP. either by way of damage, compensation or pay any, other way in case the said Municipality/NP. is required to pay any amount to any person or owner or owners of the adjoining properties;
 WHEREAS l / we further undertake and agree to indemnity the said Municipality/ Nagar Panchayat of all costs and expenses the said Municipality/NP. may require to defend any action in this regard to any court of law; NOW, THEREFORE, in consideration of the above matter, undertaking and indemnity given by the said owners, Municipality /Nagar Panchayat in this behalf, grant the sanction in the said basement to the said owners. IN WITNESS HEREOF, the owners above mentioned put their hands and seal to the said Indemnity Bond on this......................day of................. ...............................................(1) ............................................... (2) (Executants)
+
+**Citation candidates**
+
+- [[Additional Documents/rules/state-tripura/b6799afaa447e9a8-ee3cfe7f8e55]]
 
